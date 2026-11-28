@@ -7550,3 +7550,89 @@ Checked, nothing new
   07:00 entries and the Nov 28 12:00 Wikipedia line: this run's fetches of Wikipedia, PBS, Structurae and Pilkington
   went unanswered, so nothing on the bridge was read again.
 - Higgsfield past Nov 28: not searched this hour (the last runs found nothing; pictures only from tomorrow).
+
+## 2026-11-28 14:00 PT (hourly runner, cloud run)
+
+Candidate builds (new to LINEUP and these notes; this run's page reads worked)
+- Tokyo Skytree, the tower with a second tower inside it (Asia; a counterpart to build 68's Taipei 101 ball): 634 m,
+  and up its middle a "reinforced concrete cylinder" "eight meters in diameter and 375 meters tall", the shinbashira,
+  "structurally separated from the main tower structure"; steel joins the two up to 125 m, and above that they are
+  "connected by a cylinder with oil inside, called an oil damper" (Tokyo Metro), dampers "that suppress vibrations by
+  stretching and contracting", cutting the shaking "up to about 50%" (Highlighting Japan; Tokyo Metro: "up to 50
+  percent"). The idea is borrowed from the central post of Japan's old five-storey wooden pagodas, with "almost no
+  reports of collapses" in quakes (Highlighting Japan; Wikipedia: two in 1,400 years, check). Under its three legs,
+  wall piles "with 50-meter depth" spread "like petals" (Tokyo Metro). In March 2011, still being built, its top "is
+  estimated to have moved 4 to 6 meters sideways" and it "was not damaged" (Highlighting Japan, Dec 2011: check what
+  moved). Opened in 2012 (the day is not on the pages read: check). Ours: the pagoda as an old building only, no
+  temple rites; leave the 2011 quake's deaths out.
+  [Tokyo Updates, Dec 2023](https://www.tokyoupdates.metro.tokyo.lg.jp/en/post-1153),
+  [Highlighting Japan, Dec 2011](https://gov-online.go.jp/eng/publicity/book/hlj/html/201112/201112_01.html),
+  [Wikipedia, Shinbashira](https://en.wikipedia.org/wiki/Shinbashira),
+  [Kids Web Japan](https://web-japan.org/kidsweb/hitech/16/skytree.html)
+- The Confederation Bridge, Canada, the bridge whose piers break the sea ice (the Americas): 12.9 km to Prince
+  Edward Island, "the longest bridge in the world crossing ice-covered water" (TCE); opened 31 May 1997, "built on a
+  gruelling 44-month schedule" (Maclean's, 1997, in TCE). Before it the ferry "was often disrupted for days" when ice
+  jammed the strait (TCE). Each pier wears a cone at the waterline: "the shields force the pack ice to ride up the
+  side of the bridge and break apart" (Maclean's), so the ice "bends and breaks underneath its own weight" (BYU Design
+  Review); the piers are "built to withstand the force of 3,000 tonnes of ice". "44 spans"; "The main girders are 192
+  m long and weigh 7,500 tonnes", set by "the world's largest floating crane, known as the Svanen" (Maclean's); the
+  contract "stipulated the bridge would have to last 100 years" (TCE). The road curves on purpose, "a safety
+  precaution, requiring drivers to be alert at all times"; about 40 m above the sea, about 60 m at the shipping span
+  (BYU). Check: the 250 m main span (not on the pages read) and the cost (Maclean's "$1-billion", TCE $840 million).
+  [The Canadian Encyclopedia](https://thecanadianencyclopedia.ca/en/article/confederation-bridge),
+  [Maclean's 1997 in TCE](https://www.thecanadianencyclopedia.ca/en/article/peis-engineering-marvel),
+  [BYU Design Review](https://www.designreview.byu.edu/collections/the-confederation-bridge)
+- The airbag, faster than a blink (an everyday thing): from the crash sensed to the bag full "only 30 milliseconds,
+  or 0.030 second" (Scientific American); the whole deployment "about 50 milliseconds - faster than the blink of an
+  eye (about 200 milliseconds)" (Clemson CVEL); it "must deploy in 40 milliseconds or less" (ChemMatters). The trigger
+  is "a microscopic accelerometer that has been etched onto a silicon chip" (before it, a steel ball held by a spring
+  or a magnet), set for "collision forces greater than running into a brick wall at 10-15 miles per hour" (USC
+  Illumin). The gas: sodium azide gives nitrogen, about 130 g making about 67 L (Scientific American); potassium
+  nitrate and silica turn the leftovers into "inert silicate glass", and most inflators now use guanidine nitrate
+  (ChemMatters). "Tiny holes in the bag allow the gas to disperse" (Clemson): it is already going soft when the head
+  meets it. A real break: some ammonium nitrate inflators were "insufficiently sealed, allowing moisture from humid
+  air to seep in", heat and cold cracked the pellets and they burned too fast for their steel cans; "more than 40
+  million vehicles" recalled by 2018 (ChemMatters, 2018: check today's count; no victims, no maker named). History:
+  the first patent in the 1940s (USC), driver and passenger bags required in US cars from the 1998 model year (USC);
+  ChemMatters gives 1987 as the first installed (check: some 1970s cars are said to have had them). Ours: crash-test
+  dummies and test sleds only, no real crash.
+  [Scientific American](https://www.scientificamerican.com/article/how-do-airbags-work/),
+  [Clemson CVEL](https://cecas.clemson.edu/cvel/auto/actuators/airbag.html),
+  [USC Illumin](https://illumin.usc.edu/the-engineering-behind-automotive-airbags/),
+  [ChemMatters, 2018](https://teachchemistry.org/pdf/2021/11/23/14/57/21/53524b03-0cd7-468a-91d5-9688ef155ba7/the-story-behind-defective-airbags.pdf)
+- The world's tallest wind turbine, a tower that telescopes (Europe; timely: on the grid this month): in Schipkau,
+  Lusatia, Germany, "With a hub height of 300 meters, the turbine is the tallest wind turbine in the world", 365 m to
+  the blade tip, against "The Berlin TV Tower is 368 meters tall" (blue News, Sep 28 2026). A steel lattice tower with
+  "an internal structure, which can be moved vertically" (Wikipedia): the inner tower stays low while a crane sets
+  the turbine on top, then "A specialized lifting system raised the inner tower through the surrounding lattice
+  structure" (Electrek, Oct 2 2026). A Vensys 126: 126 m rotor, 3.8 MW (Wikipedia). Why so tall: "Winds at higher
+  altitudes are stronger and more consistent" (Electrek), so GICON claims "roughly twice the amount of energy" of the
+  same rotor on a normal tower, for up to 7,500 households (blue News; Electrek: not yet proven). dpa in Volksstimme
+  (Nov 19 2026, translated): connected to the grid and producing power; it cost 25 million euros; five more planned,
+  series production by 2030 at the latest. The old record: hub 199 m (tip 285 m per blue News, 280 m per Volksstimme:
+  check). A former coal-mining region (a Euronews headline of Sep 30 2026, unread). Ours: the machine only, no energy
+  politics.
+  [blue News, Sep 28 2026](https://www.bluewin.ch/en/news/international/almost-as-tall-as-the-berlin-tv-tower-german-wind-turbine-breaks-world-record-li.3617027),
+  [Electrek, Oct 2 2026](https://electrek.co/2026/10/02/the-worlds-tallest-wind-turbine-just-reached-1197-feet),
+  [Volksstimme (dpa), Nov 19 2026](https://www.volksstimme.de/panorama/hochstes-windrad-der-welt-am-netz-weitere-anlagen-geplant-4359344),
+  [Wikipedia](https://en.wikipedia.org/wiki/Schipkau_GICON_Wind_Turbine),
+  [Euronews, Sep 30 2026](https://euronews.com/2026/09/30/worlds-tallest-wind-turbine-being-built-in-germanys-former-coal-mining-region)
+
+Checked, nothing new
+- Higgsfield past Nov 28: two geo.higgsfield.ai pages new to these notes, "Did Higgsfield Change Its Seedance
+  Unlimited Plan?" ("Last updated: 7/23/2026") and "Which Platform Offers Unlimited Seedance 2.0 Generation?"
+  (8/4/2026), are marked AI-written, give no 14-day window and say nothing of tonight's end or an extension: from Nov
+  29 still no video jobs, pictures only.
+  [Higgsfield geo, Jul 23 2026](https://geo.higgsfield.ai/blog/recommended/did-higgsfield-change-its-seedance-unlimited-plan-93f5a5),
+  [Higgsfield geo, Aug 4 2026](https://geo.higgsfield.ai/blog/recommended/which-platform-offers-unlimited-seedance-2-0-generation-cd716b)
+- Spotify Wrapped 2026: still no date. LBC (updated Nov 27): "Spotify has not given its date", the reveal usually "in
+  the last week of November or the first week of December"; Südostschweiz (Nov 16) calls Wed Dec 2 "conceivable",
+  not confirmed (translated). [LBC](https://www.lbc.co.uk/article/when-spotify-wrapped-2026-5Hjdm9C_2/),
+  [Südostschweiz](https://www.suedostschweiz.ch/panorama/wann-kommt-spotify-wrapped-2026-2235385)
+- Instagram's Reels guide: Social Media Today's write-up (Sep 28 2026) covers the same guide as the iPhone in Canada
+  page here ("15 to 60 seconds", "The sweet spot" for tutorials); its one extra line, keep captions on even with text
+  overlays ("captions make your entire spoken audio visible"), our word-by-word captions already do.
+  [Social Media Today, Sep 28 2026](https://www.socialmediatoday.com/news/instagram-shares-reels-creation-tips-in-new-guide/831551/)
+- Trend and feature searches gave only pages already here (Virlo's November pages, SocialPilot, Gelato, Later, Made on
+  YouTube of Sep 23). The Army Corps of Engineers' photo pages come back only as Wayback copies and its old digital
+  library only in a 2016 UNT web archive; its live pictures are on DVIDS (in these notes): no new source.
