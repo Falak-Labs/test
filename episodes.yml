@@ -95,11 +95,11 @@ episodes:
   - {slug: pen-b90, kit: pen, look: sd, retired: true}
   - {slug: arch-b91, kit: arch, look: sd, retired: true}
   - {slug: seatbelt-b92, kit: seatbelt, look: sd, retired: true}
-  - {slug: ep94-smokealarm, kit: smokealarm, look: sd}
-  - {slug: ep95-falkirk, kit: falkirk, look: sd}
+  - {slug: ep94-smokealarm, kit: smokealarm, look: sd, retired: true}
+  - {slug: ep95-falkirk, kit: falkirk, look: sd, retired: true}
   - {slug: ep93-huajiang, kit: huajiang, look: sd, retired: true}
-  - {slug: ep96-handwarmer, kit: handwarmer, look: 2}
-  - {slug: ep97-museum, kit: museum, look: 2}
+  - {slug: ep96-handwarmer, kit: handwarmer, look: 2, retired: true}
+  - {slug: ep97-museum, kit: museum, look: 2, retired: true}
   - {slug: ep98-rainvortex, kit: rainvortex, look: 2}
   - {slug: ep99-noodles, kit: noodles, look: 2}
   - {slug: ep100-jeddahtower, kit: jeddahtower, look: 2}
@@ -114,3 +114,6 @@ episodes:
   - {slug: ep109-eastgate, kit: eastgate, look: 2}
   - {slug: ep110-bahrainwtc, kit: bahrainwtc, look: 2}
   - {slug: ep111-pinlock, kit: pinlock, look: 2}
+  - {slug: ep112-harbourbridge, kit: harbourbridge, look: 2}
+  - {slug: ep113-formularossa, kit: formularossa, look: 2}
+  - {slug: ep114-sodacan, kit: sodacan, look: 2}
