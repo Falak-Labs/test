@@ -1,0 +1,910 @@
+{
+ "voice": "elevenlabs:2LxhCRvenFtT95JOekmF",
+ "model": "eleven_v4",
+ "tempo": 1.1168,
+ "gap": 0.35,
+ "duration": 60.893,
+ "words": 167,
+ "words_per_sec": 2.74,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.336,
+   "text": "No columns. No river. No solid ground.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.124,
+     "end": 0.267
+    },
+    {
+     "w": "columns.",
+     "start": 0.338,
+     "end": 1.039
+    },
+    {
+     "w": "No",
+     "start": 1.18,
+     "end": 1.323
+    },
+    {
+     "w": "river.",
+     "start": 1.467,
+     "end": 1.932
+    },
+    {
+     "w": "No",
+     "start": 2.111,
+     "end": 2.326
+    },
+    {
+     "w": "solid",
+     "start": 2.47,
+     "end": 2.756
+    },
+    {
+     "w": "ground.",
+     "start": 2.828,
+     "end": 3.472
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.65,
+   "end": 8.569,
+   "text": "Just you, and four fights with the impossible that you are not supposed to win.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.936,
+     "end": 4.223
+    },
+    {
+     "w": "you,",
+     "start": 4.366,
+     "end": 4.796
+    },
+    {
+     "w": "and",
+     "start": 5.011,
+     "end": 5.154
+    },
+    {
+     "w": "four",
+     "start": 5.297,
+     "end": 5.512
+    },
+    {
+     "w": "fights",
+     "start": 5.584,
+     "end": 5.87
+    },
+    {
+     "w": "with",
+     "start": 5.942,
+     "end": 6.014
+    },
+    {
+     "w": "the",
+     "start": 6.049,
+     "end": 6.085
+    },
+    {
+     "w": "impossible",
+     "start": 6.157,
+     "end": 6.73
+    },
+    {
+     "w": "that",
+     "start": 6.802,
+     "end": 6.945
+    },
+    {
+     "w": "you",
+     "start": 7.016,
+     "end": 7.088
+    },
+    {
+     "w": "are",
+     "start": 7.16,
+     "end": 7.231
+    },
+    {
+     "w": "not",
+     "start": 7.375,
+     "end": 7.59
+    },
+    {
+     "w": "supposed",
+     "start": 7.661,
+     "end": 8.019
+    },
+    {
+     "w": "to",
+     "start": 8.091,
+     "end": 8.163
+    },
+    {
+     "w": "win.",
+     "start": 8.306,
+     "end": 8.736
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.883,
+   "end": 12.586,
+   "text": "Win all four, and congrats, you just beat the impossible.",
+   "words": [
+    {
+     "w": "Win",
+     "start": 9.026,
+     "end": 9.169
+    },
+    {
+     "w": "all",
+     "start": 9.241,
+     "end": 9.384
+    },
+    {
+     "w": "four,",
+     "start": 9.456,
+     "end": 9.85
+    },
+    {
+     "w": "and",
+     "start": 9.957,
+     "end": 10.1
+    },
+    {
+     "w": "congrats,",
+     "start": 10.208,
+     "end": 10.96
+    },
+    {
+     "w": "you",
+     "start": 11.032,
+     "end": 11.175
+    },
+    {
+     "w": "just",
+     "start": 11.246,
+     "end": 11.39
+    },
+    {
+     "w": "beat",
+     "start": 11.497,
+     "end": 11.605
+    },
+    {
+     "w": "the",
+     "start": 11.64,
+     "end": 11.676
+    },
+    {
+     "w": "impossible.",
+     "start": 11.748,
+     "end": 12.751
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.899,
+   "end": 22.283,
+   "text": "Level one. Jeddah. You want a tower a thousand meters tall, but the ground is soft rock full of seashells, and up top the wind can blow ten times faster.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 13.041,
+     "end": 13.256
+    },
+    {
+     "w": "one.",
+     "start": 13.399,
+     "end": 13.936
+    },
+    {
+     "w": "Jeddah.",
+     "start": 14.151,
+     "end": 14.619
+    },
+    {
+     "w": "You",
+     "start": 14.751,
+     "end": 14.823
+    },
+    {
+     "w": "want",
+     "start": 14.894,
+     "end": 14.966
+    },
+    {
+     "w": "a",
+     "start": 15.038,
+     "end": 15.109
+    },
+    {
+     "w": "tower",
+     "start": 15.288,
+     "end": 15.467
+    },
+    {
+     "w": "a",
+     "start": 15.575,
+     "end": 15.682
+    },
+    {
+     "w": "thousand",
+     "start": 15.754,
+     "end": 16.112
+    },
+    {
+     "w": "meters",
+     "start": 16.184,
+     "end": 16.47
+    },
+    {
+     "w": "tall,",
+     "start": 16.542,
+     "end": 16.936
+    },
+    {
+     "w": "but",
+     "start": 17.043,
+     "end": 17.115
+    },
+    {
+     "w": "the",
+     "start": 17.187,
+     "end": 17.258
+    },
+    {
+     "w": "ground",
+     "start": 17.402,
+     "end": 17.545
+    },
+    {
+     "w": "is",
+     "start": 17.652,
+     "end": 17.76
+    },
+    {
+     "w": "soft",
+     "start": 17.903,
+     "end": 18.046
+    },
+    {
+     "w": "rock",
+     "start": 18.118,
+     "end": 18.333
+    },
+    {
+     "w": "full",
+     "start": 18.476,
+     "end": 18.619
+    },
+    {
+     "w": "of",
+     "start": 18.691,
+     "end": 18.763
+    },
+    {
+     "w": "seashells,",
+     "start": 18.834,
+     "end": 19.571
+    },
+    {
+     "w": "and",
+     "start": 19.619,
+     "end": 19.667
+    },
+    {
+     "w": "up",
+     "start": 19.739,
+     "end": 19.81
+    },
+    {
+     "w": "top",
+     "start": 19.882,
+     "end": 20.097
+    },
+    {
+     "w": "the",
+     "start": 20.312,
+     "end": 20.383
+    },
+    {
+     "w": "wind",
+     "start": 20.455,
+     "end": 20.598
+    },
+    {
+     "w": "can",
+     "start": 20.67,
+     "end": 20.741
+    },
+    {
+     "w": "blow",
+     "start": 20.813,
+     "end": 21.028
+    },
+    {
+     "w": "ten",
+     "start": 21.171,
+     "end": 21.314
+    },
+    {
+     "w": "times",
+     "start": 21.494,
+     "end": 21.673
+    },
+    {
+     "w": "faster.",
+     "start": 21.744,
+     "end": 22.389
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 22.597,
+   "end": 30.953,
+   "text": "Level two. Dubai. You want a silver ring with no columns inside, and its windows are Arabic writing, so not one is a plain square.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 22.757,
+     "end": 23.044
+    },
+    {
+     "w": "two.",
+     "start": 23.187,
+     "end": 23.545
+    },
+    {
+     "w": "Dubai.",
+     "start": 23.867,
+     "end": 24.584
+    },
+    {
+     "w": "You",
+     "start": 24.718,
+     "end": 24.79
+    },
+    {
+     "w": "want",
+     "start": 24.861,
+     "end": 24.933
+    },
+    {
+     "w": "a",
+     "start": 25.004,
+     "end": 25.076
+    },
+    {
+     "w": "silver",
+     "start": 25.148,
+     "end": 25.434
+    },
+    {
+     "w": "ring",
+     "start": 25.506,
+     "end": 25.721
+    },
+    {
+     "w": "with",
+     "start": 25.828,
+     "end": 25.936
+    },
+    {
+     "w": "no",
+     "start": 26.007,
+     "end": 26.151
+    },
+    {
+     "w": "columns",
+     "start": 26.222,
+     "end": 26.58
+    },
+    {
+     "w": "inside,",
+     "start": 26.652,
+     "end": 27.297
+    },
+    {
+     "w": "and",
+     "start": 27.333,
+     "end": 27.368
+    },
+    {
+     "w": "its",
+     "start": 27.44,
+     "end": 27.583
+    },
+    {
+     "w": "windows",
+     "start": 27.655,
+     "end": 28.013
+    },
+    {
+     "w": "are",
+     "start": 28.121,
+     "end": 28.228
+    },
+    {
+     "w": "Arabic",
+     "start": 28.3,
+     "end": 28.586
+    },
+    {
+     "w": "writing,",
+     "start": 28.658,
+     "end": 29.088
+    },
+    {
+     "w": "so",
+     "start": 29.159,
+     "end": 29.302
+    },
+    {
+     "w": "not",
+     "start": 29.41,
+     "end": 29.517
+    },
+    {
+     "w": "one",
+     "start": 29.661,
+     "end": 29.876
+    },
+    {
+     "w": "is",
+     "start": 29.947,
+     "end": 30.019
+    },
+    {
+     "w": "a",
+     "start": 30.09,
+     "end": 30.162
+    },
+    {
+     "w": "plain",
+     "start": 30.27,
+     "end": 30.377
+    },
+    {
+     "w": "square.",
+     "start": 30.449,
+     "end": 31.093
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 31.266,
+   "end": 39.462,
+   "text": "Level three. Abu Dhabi. The desert sun bakes your glass offices, and dark glass leaves them gloomy, with the lights on at noon.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 31.421,
+     "end": 31.708
+    },
+    {
+     "w": "three.",
+     "start": 31.851,
+     "end": 32.487
+    },
+    {
+     "w": "Abu",
+     "start": 32.701,
+     "end": 32.916
+    },
+    {
+     "w": "Dhabi.",
+     "start": 32.988,
+     "end": 33.487
+    },
+    {
+     "w": "The",
+     "start": 33.597,
+     "end": 33.669
+    },
+    {
+     "w": "desert",
+     "start": 33.74,
+     "end": 34.027
+    },
+    {
+     "w": "sun",
+     "start": 34.17,
+     "end": 34.456
+    },
+    {
+     "w": "bakes",
+     "start": 34.6,
+     "end": 34.886
+    },
+    {
+     "w": "your",
+     "start": 34.958,
+     "end": 35.03
+    },
+    {
+     "w": "glass",
+     "start": 35.173,
+     "end": 35.316
+    },
+    {
+     "w": "offices,",
+     "start": 35.459,
+     "end": 36.068
+    },
+    {
+     "w": "and",
+     "start": 36.176,
+     "end": 36.319
+    },
+    {
+     "w": "dark",
+     "start": 36.391,
+     "end": 36.605
+    },
+    {
+     "w": "glass",
+     "start": 36.785,
+     "end": 36.964
+    },
+    {
+     "w": "leaves",
+     "start": 37.035,
+     "end": 37.25
+    },
+    {
+     "w": "them",
+     "start": 37.358,
+     "end": 37.465
+    },
+    {
+     "w": "gloomy,",
+     "start": 37.501,
+     "end": 38.074
+    },
+    {
+     "w": "with",
+     "start": 38.172,
+     "end": 38.316
+    },
+    {
+     "w": "the",
+     "start": 38.352,
+     "end": 38.387
+    },
+    {
+     "w": "lights",
+     "start": 38.459,
+     "end": 38.674
+    },
+    {
+     "w": "on",
+     "start": 38.746,
+     "end": 38.817
+    },
+    {
+     "w": "at",
+     "start": 38.889,
+     "end": 39.032
+    },
+    {
+     "w": "noon.",
+     "start": 39.211,
+     "end": 39.605
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 39.775,
+   "end": 47.343,
+   "text": "Final level. Singapore. You want a waterfall inside an airport, with no river, and falling water splashes everybody.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 39.853,
+     "end": 40.14
+    },
+    {
+     "w": "level.",
+     "start": 40.211,
+     "end": 40.802
+    },
+    {
+     "w": "Singapore.",
+     "start": 40.981,
+     "end": 41.7
+    },
+    {
+     "w": "You",
+     "start": 41.769,
+     "end": 41.913
+    },
+    {
+     "w": "want",
+     "start": 41.984,
+     "end": 42.056
+    },
+    {
+     "w": "a",
+     "start": 42.092,
+     "end": 42.128
+    },
+    {
+     "w": "waterfall",
+     "start": 42.199,
+     "end": 42.772
+    },
+    {
+     "w": "inside",
+     "start": 42.844,
+     "end": 43.274
+    },
+    {
+     "w": "an",
+     "start": 43.345,
+     "end": 43.417
+    },
+    {
+     "w": "airport,",
+     "start": 43.703,
+     "end": 44.062
+    },
+    {
+     "w": "with",
+     "start": 44.133,
+     "end": 44.277
+    },
+    {
+     "w": "no",
+     "start": 44.348,
+     "end": 44.563
+    },
+    {
+     "w": "river,",
+     "start": 44.635,
+     "end": 45.029
+    },
+    {
+     "w": "and",
+     "start": 45.136,
+     "end": 45.279
+    },
+    {
+     "w": "falling",
+     "start": 45.351,
+     "end": 45.709
+    },
+    {
+     "w": "water",
+     "start": 45.852,
+     "end": 45.996
+    },
+    {
+     "w": "splashes",
+     "start": 46.067,
+     "end": 46.64
+    },
+    {
+     "w": "everybody.",
+     "start": 46.712,
+     "end": 47.5
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 47.657,
+   "end": 60.892,
+   "text": "Four levels, and you never took the stairs. Your knees say thank you. You just beat the height, the shape, the desert sun and the splash, with three wings, a steel basket, two thousand umbrellas and a glass doughnut.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 48.265,
+     "end": 48.48
+    },
+    {
+     "w": "levels,",
+     "start": 48.623,
+     "end": 49.196
+    },
+    {
+     "w": "and",
+     "start": 49.268,
+     "end": 49.34
+    },
+    {
+     "w": "you",
+     "start": 49.411,
+     "end": 49.482
+    },
+    {
+     "w": "never",
+     "start": 49.697,
+     "end": 49.913
+    },
+    {
+     "w": "took",
+     "start": 49.985,
+     "end": 50.127
+    },
+    {
+     "w": "the",
+     "start": 50.163,
+     "end": 50.2
+    },
+    {
+     "w": "stairs.",
+     "start": 50.271,
+     "end": 50.772
+    },
+    {
+     "w": "Your",
+     "start": 50.96,
+     "end": 51.104
+    },
+    {
+     "w": "knees",
+     "start": 51.139,
+     "end": 51.391
+    },
+    {
+     "w": "say",
+     "start": 51.497,
+     "end": 51.605
+    },
+    {
+     "w": "thank",
+     "start": 51.748,
+     "end": 52.034
+    },
+    {
+     "w": "you.",
+     "start": 52.106,
+     "end": 52.349
+    },
+    {
+     "w": "You",
+     "start": 52.584,
+     "end": 52.607
+    },
+    {
+     "w": "just",
+     "start": 52.679,
+     "end": 52.823
+    },
+    {
+     "w": "beat",
+     "start": 52.93,
+     "end": 53.037
+    },
+    {
+     "w": "the",
+     "start": 53.073,
+     "end": 53.11
+    },
+    {
+     "w": "height,",
+     "start": 53.252,
+     "end": 53.673
+    },
+    {
+     "w": "the",
+     "start": 53.71,
+     "end": 53.746
+    },
+    {
+     "w": "shape,",
+     "start": 53.888,
+     "end": 54.371
+    },
+    {
+     "w": "the",
+     "start": 54.443,
+     "end": 54.516
+    },
+    {
+     "w": "desert",
+     "start": 54.587,
+     "end": 54.874
+    },
+    {
+     "w": "sun",
+     "start": 54.944,
+     "end": 55.231
+    },
+    {
+     "w": "and",
+     "start": 55.303,
+     "end": 55.518
+    },
+    {
+     "w": "the",
+     "start": 55.553,
+     "end": 55.589
+    },
+    {
+     "w": "splash,",
+     "start": 55.661,
+     "end": 56.306
+    },
+    {
+     "w": "with",
+     "start": 56.413,
+     "end": 56.52
+    },
+    {
+     "w": "three",
+     "start": 56.628,
+     "end": 56.735
+    },
+    {
+     "w": "wings,",
+     "start": 56.807,
+     "end": 57.308
+    },
+    {
+     "w": "a",
+     "start": 57.38,
+     "end": 57.452
+    },
+    {
+     "w": "steel",
+     "start": 57.596,
+     "end": 57.739
+    },
+    {
+     "w": "basket,",
+     "start": 57.811,
+     "end": 58.428
+    },
+    {
+     "w": "two",
+     "start": 58.499,
+     "end": 58.571
+    },
+    {
+     "w": "thousand",
+     "start": 58.786,
+     "end": 59.144
+    },
+    {
+     "w": "umbrellas",
+     "start": 59.216,
+     "end": 59.645
+    },
+    {
+     "w": "and",
+     "start": 59.789,
+     "end": 59.86
+    },
+    {
+     "w": "a",
+     "start": 59.896,
+     "end": 59.932
+    },
+    {
+     "w": "glass",
+     "start": 60.004,
+     "end": 60.362
+    },
+    {
+     "w": "doughnut.",
+     "start": 60.433,
+     "end": 61.078
+    }
+   ]
+  }
+ ]
+}
