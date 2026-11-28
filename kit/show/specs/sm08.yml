@@ -1,0 +1,73 @@
+# Survival Mode 8: You vs Impossible. Four buildings that sound impossible, all four with the Saudi narrator (Mansour) in
+# Arabic: a tower a kilometer tall on soft rock (the Jeddah Tower), a silver ring with no columns inside (the Museum of
+# the Future), glass offices in the desert sun that keep clear glass (the Al Bahar Towers) and a waterfall inside an
+# airport with no river (the Rain Vortex). "No columns. No river. No solid ground." names three of them; the splash is the
+# final boss. The first episode whose four builds are eleven_v4 ones (builds 96 on): J. Ballen reads the builds AND the
+# show's lines in English (one voice all through, `promo: survivalpromob`), and the Arabic lines are recorded WITHOUT the
+# `model` input of voice.yml, so Mansour is on eleven_v4 like the builds (their lines carry [audio tags], like the builds').
+levels:
+  - kit: jeddahtower
+    music: desert
+    color: "#FFD08A"
+    shot: 0.6                         # the tower close up at sunset, its crane on top, as the camera starts to pull back (the hook ends on bare ground with seashells)
+    still: 3.4                        # the whole tower over the city
+    en: {world: "JEDDAH", boss: "THE HEIGHT", sub: "A KILOMETER UP  ·  SOFT ROCK BELOW", unlocked: "THE JEDDAH TOWER",
+         stamp: "TOO TALL", chips: [["1,000 m", "OF TOWER"], ["270", "PILES"], ["3", "WINGS"]]}
+    ar: {world: "جدة", boss: "الارتفاع", sub: "كيلو كامل لفوق", unlocked: "برج جدة",      # a short sub: the deep tail of the ع runs into a longer one
+         stamp: "كيلو كامل", chips: [["1,000 m", "طول البرج"], ["270", "عمود تحت الأرض"], ["3", "أجنحة"]]}
+  - kit: museum
+    music: arctic
+    color: "#B9C6FF"
+    shot: 3.4                         # the camera pulls back from the glowing letters to the whole ring on its hill
+    still: 4.4
+    en: {world: "DUBAI", boss: "THE SHAPE", sub: "A SILVER RING  ·  NO COLUMNS INSIDE", unlocked: "THE MUSEUM OF THE FUTURE",
+         stamp: "NO COLUMNS", chips: [["0", "COLUMNS INSIDE"], ["2,400", "STEEL BEAMS"], ["1,024", "PANELS"]]}
+    ar: {world: "دبي", boss: "الشكل", sub: "خاتم فضي  ·  ولا عمود جوا", unlocked: "متحف المستقبل",
+         stamp: "ولا عمود", chips: [["0", "عمود جوا"], ["2,400", "عارضة حديد"], ["1,024", "لوح"]]}
+  - kit: albahar
+    music: oasis
+    color: "#FF9D5C"
+    shot: 3.2                         # both towers with their shades shut against the sun (the hook ends on three bare glass towers)
+    still: 4.0
+    en: {world: "ABU DHABI", boss: "THE DESERT SUN", sub: "GLASS OFFICES  ·  NO DARK GLASS", unlocked: "THE AL BAHAR TOWERS",
+         stamp: "BAKED OFFICES", chips: [["2", "TOWERS"], ["2,000", "UMBRELLAS"], ["~50%", "OF THE HEAT STOPPED"]]}
+    ar: {world: "أبوظبي", boss: "شمس الصحرا", sub: "مكاتب زجاج  ·  بدون زجاج غامق", unlocked: "أبراج البحر",
+         stamp: "مكاتب أفران", chips: [["2", "برجين"], ["2,000+", "مظلة"], ["~50%", "من حر الشمس"]]}
+  - kit: rainvortex
+    music: ondol
+    color: "#6FE0C0"
+    shot: 1.6                         # the waterfall pouring through the roof into the garden (the hook ends with the water switched off)
+    still: 3.0
+    en: {world: "SINGAPORE", boss: "THE SPLASH", sub: "A WATERFALL INDOORS  ·  NO RIVER", unlocked: "THE RAIN VORTEX",
+         stamp: "NO RIVER", chips: [["40 m", "OF WATERFALL"], ["10,000", "GALLONS A MINUTE"], ["2,000+", "TREES"]]}
+    ar: {world: "سنغافورة", boss: "الرذاذ", sub: "شلال داخل المطار  ·  وما فيه نهر", unlocked: "شلال المطر",
+         stamp: "ما فيه نهر", chips: [["40 m", "طول الشلال"], ["38,000 L", "بالدقيقة"], ["2,000+", "شجرة"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS IMPOSSIBLE"
+  ribbon: "YOU VS IMPOSSIBLE"
+  ribbon_icon: tower
+  ribbon_crossed: false
+  no_icons: [column, wave, rock]
+  result_label: "STAIRS CLIMBED"
+  result_value: "0"
+  promo: survivalpromob               # the closing lines read by J. Ballen (series/survivalpromob_lines.txt)
+  cues: {sub: beat, stat: stairs}
+  emph: [COLUMNS, RIVER, GROUND, FOUR, IMPOSSIBLE, WIN, CONGRATS, JEDDAH, THOUSAND, METERS, SEASHELLS, WIND, DUBAI, SILVER, RING,
+         WRITING, SQUARE, ABU, DHABI, SUN, GLASS, GLOOMY, NOON, SINGAPORE, WATERFALL, AIRPORT, SPLASHES, STAIRS, KNEES, HEIGHT,
+         SHAPE, SPLASH, WINGS, BASKET, UMBRELLAS, DOUGHNUT, BOSSES, YOUTUBE, SUBSCRIBE, ENGINEER, FINAL, ONE, TWO, THREE,
+         LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد المستحيل"
+  ribbon: "أنت ضد المستحيل"
+  ribbon_icon: tower
+  ribbon_crossed: false
+  no_icons: [column, wave, rock]
+  result_label: "كم درجة طلعت؟"
+  result_value: "0"
+  promo: survivalpromosa              # the closing lines in Saudi dialect, read by Mansour (series/survivalpromosa_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "غلبت", stat: "الدرج"}
+  emph: ["عمدان", "نهر", "صلبة", "أربع", "المستحيل", "ومبروك", "غلبت", "جدة", "كيلو", "صدف", "والهوا", "دبي", "خاتم", "عمود",
+         "حروف", "مربع", "أبوظبي", "الصحرا", "أفران", "كئيبة", "سنغافورة", "شلال", "المطار", "ترش", "الدرج", "رجولك",
+         "الارتفاع", "والشكل", "والرذاذ", "أجنحة", "وسلة", "مظلة", "ودونات", "زعماء", "يوتيوب", "اشترك", "الزعيم"]

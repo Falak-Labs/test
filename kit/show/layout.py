@@ -446,6 +446,38 @@ def icon_broom(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_column(c, x, y, s, col, a=1.0):
+    """A classical column with a fluted shaft: what holds a building up (sm08, "No columns")."""
+    c.save()
+    c.translate(x, y)
+    c.drawRRect(rr(-0.38 * s, -0.54 * s, 0.76 * s, 0.11 * s, 0.03 * s), P(col, a))                         # the slab on top
+    c.drawPath(_path([(-0.32, -0.43), (0.32, -0.43), (0.22, -0.33), (-0.22, -0.33)], s), P(col, a))          # the capital
+    c.drawRect(skia.Rect.MakeXYWH(-0.20 * s, -0.33 * s, 0.40 * s, 0.67 * s), P(col, a))                    # the shaft
+    for fx_ in (-0.10, 0.0, 0.10):                                                                           # its flutes
+        c.drawLine(fx_ * s, -0.27 * s, fx_ * s, 0.28 * s, P(NAVY, 0.40 * a, stroke=0.035 * s))
+    c.drawPath(_path([(-0.22, 0.34), (0.22, 0.34), (0.32, 0.43), (-0.32, 0.43)], s), P(col, a))              # the base
+    c.drawRRect(rr(-0.40 * s, 0.43 * s, 0.80 * s, 0.11 * s, 0.03 * s), P(col, a))                          # the plinth
+    c.restore()
+
+
+def icon_tower(c, x, y, s, col, a=1.0):
+    """A skyline: one very tall tower with a spire between two lower ones (sm08, the ribbon of "You vs Impossible").
+    A lone tapering tower with a ground line read as a traffic cone at ribbon size; three blocks with windows read as
+    buildings."""
+    c.save()
+    c.translate(x, y)
+    c.drawRect(skia.Rect.MakeXYWH(-0.47 * s, -0.02 * s, 0.26 * s, 0.48 * s), P(col, a))                    # the low block
+    c.drawRect(skia.Rect.MakeXYWH(-0.14 * s, -0.40 * s, 0.28 * s, 0.86 * s), P(col, a))                    # the tall tower
+    c.drawPath(_path([(-0.07, -0.40), (0.07, -0.40), (0.012, -0.64), (-0.012, -0.64)], s), P(col, a))        # its spire
+    c.drawRect(skia.Rect.MakeXYWH(0.21 * s, -0.20 * s, 0.26 * s, 0.66 * s), P(col, a))                     # the middle block
+    for bx, top, n in ((-0.41, 0.07, 3), (-0.08, -0.31, 6), (0.27, -0.11, 4)):                                # windows, two a floor
+        for r in range(n):
+            for k in (0, 1):
+                c.drawRect(skia.Rect.MakeXYWH((bx + 0.09 * k) * s, (top + 0.125 * r) * s, 0.055 * s, 0.07 * s), P(NAVY, 0.45 * a))
+    c.drawRRect(rr(-0.54 * s, 0.46 * s, 1.08 * s, 0.08 * s, 0.04 * s), P(col, a))                          # the ground
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -648,7 +680,7 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "snow": icon_snow, "clock": icon_clock, "coin": icon_coin, "boat": icon_boat, "bridge": icon_bridge,
         "rock": icon_rock, "flat": icon_flat, "down": icon_down, "pause": icon_pause, "rewind": icon_rewind,
         "hourglass": icon_hourglass, "umbrella": icon_umbrella, "shortcut": icon_shortcut, "lighthouse": icon_lighthouse,
-        "hand": icon_hand, "broom": icon_broom}
+        "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 
