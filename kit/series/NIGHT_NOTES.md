@@ -2778,9 +2778,10 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
   build's own water tanks, as posted on Nov 27.
 - Cuts (all -14.0 LUFS): English full 4:51.9 (true peak -2.2 dBFS, 93.8 MB at crf 22, chapters 0:00 0:14 1:20 2:23 3:26
   4:30), short 1:30.1 (-2.2, 38.6 MB); Arabic full 4:51.9 (-2.1, 91.0 MB at crf 22, chapters 0:00 0:14 1:18 2:23 3:30
-  4:32), short 1:27.6 (-2.1, 37.1 MB). Stills sheets and 170 frames pulled from the four finished files looked at
-  (words, Arabic right to left, the right boss on each level). Render: one full cut alone took about 6 minutes; the
-  final pass, both languages side by side, 13:58-14:14 for the four cuts.
+  4:32), short 1:27.6 (-2.1, 37.1 MB). Looked at: the stills sheets, about 120 frames pulled from the four final files
+  and 66 from the first Arabic render (words, Arabic right to left, the right boss on each level). Render: one full
+  cut alone took about 7 minutes to its master file and 10 with the smaller copy; the final pass, both languages side
+  by side, 13:58-14:14 for the four cuts.
 - Hand-off: media/sm08-en.mp4 + media/sm08-ar.mp4 and posts/sm08.yml on main with ALL six targets on hold (ca11744).
   THE COMMIT CARRIES [skip ci]: with every target on hold a posting run has nothing to send for the show and would
   still cost Arabic requests (2 to 3 of the 12); the builds waiting for queue places (113 and 114 English, 114's Arabic
@@ -2794,4 +2795,7 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
 - The session's clone again sat on a Nov 23 `main` with HEAD detached at the tip, and a plain `git fetch origin` hung
   for two minutes on the other branches. `git fetch origin main` (seconds), then `git checkout -B main origin/main`, and
   `git pull --rebase origin main` before every push, is enough; the 50-commit clone reached museum's retired video
-  (d791c1c^) without a deepen. The Whisper model (639 MB) downloaded and unpacked in under a minute.
+  (d791c1c^) without a deepen. The Whisper model (639 MB) downloaded and unpacked in about two minutes.
+- Message, push notification, the two short cuts and the two thumbnails went to the owner at 14:21 PT (top of the
+  message: sm07 overdue, sm05 to sm07 never uploaded, no desk round scheduled, the Arabic Buffer allowance);
+  claude/build-it-4-minute-show.md has episode 8 in its table.
