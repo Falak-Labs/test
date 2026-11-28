@@ -1,4 +1,4 @@
-# Post status 2026-11-28T19:32:05+00:00
+# Post status 2026-11-28T20:13:14+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -78,7 +78,7 @@
 | ep103-bubblewrap | ar.tiktok | scheduled |  | 2026-11-28T20:30:00.000Z |
 | ep103-bubblewrap | en.instagram | scheduled |  | 2026-11-28T21:30:00.000Z |
 | ep103-bubblewrap | en.tiktok | scheduled |  | 2026-11-28T21:30:00.000Z |
-| ep104-gcans | ar.instagram | scheduled |  | 2026-11-28T20:00:00.000Z |
+| ep104-gcans | ar.instagram | sent |  | 2026-11-28T20:03:50.760Z https://www.instagram.com/reel/DgTEO2AtIGN/ |
 | ep104-gcans | ar.tiktok | scheduled |  | 2026-11-28T23:30:00.000Z |
 | ep104-gcans | en.instagram | scheduled |  | 2026-11-29T00:00:00.000Z |
 | ep104-gcans | en.tiktok | scheduled |  | 2026-11-29T00:00:00.000Z |
