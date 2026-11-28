@@ -2634,3 +2634,91 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
   API upgrade, or fewer posts a day until the reset).
 - LINEUP: 109-111 taken; 118 the King Fahd Causeway, 119 Velcro, 120 Table Mountain's rotating cable car appended (nine
   entries ahead of 111: 112-120).
+
+## Nov 28 2026 (midday run, 11:23 PT): 112 the Sydney Harbour Bridge, 113 Formula Rossa, 114 an aluminum soda can (v2; post Mon Nov 30 PT)
+- TODAY Sat Nov 28 PT, TOMORROW Sun Nov 29 PT, but Sunday already carries six builds (106-111), so 112-114 take Monday's
+  first three slots, as the evening run of Nov 27 set out: EN 06:00 / 08:30 / 11:00 PT = 14:00Z / 16:30Z / 19:00Z Nov 30;
+  AR Instagram 00:00 / 03:00 / 06:00 PT = 08:00Z / 11:00Z / 14:00Z; AR TikTok 00:30 / 03:30 / 06:30 PT = 08:30Z / 11:30Z /
+  14:30Z (6 h after 111's 18:30 PT Sun). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the
+  push. YouTube: verified, so all three hold it with `studio: 1`.
+  NEXT FREE SLOTS (the evening run of Nov 28, builds 115-117; 114's line 10 promises the tower crane, "a crane that
+  makes itself taller"): Mon Nov 30 PT English 13:30 / 16:00 / 18:30, Arabic Instagram 09:00 / 12:00 / 15:00, Arabic
+  TikTok 12:30 / 15:30 / 18:30 PT (2 h after the show's 10:30 PT, 3 h apart).
+- Status at the start (tools.yml status, 19:32Z): Saturday's 100 and 101 all out; 102 out but its Arabic TikTok
+  ("potential spam", 06:30 PT); 103's Arabic Instagram out (09:00 PT), the rest of 103-105 scheduled for the afternoon;
+  Sunday's 106-108 all scheduled, 109's English + Arabic Instagram scheduled, 109's Arabic TikTok and 110-111 waiting for
+  queue places. Not requeued (102's Arabic TikTok and the older refusals): the Arabic Buffer allowance (below).
+- yt_desk check: OVERDUE sm07, all four (AR full 09:00, EN full 10:00, AR Short 10:30, EN Short 12:15 PT Sat): no desk
+  round ran (the ledger's newest entry is still 01:07Z Nov 25), so sm05-sm07 and builds 88 on are not on YouTube and
+  sm07's TikTok + Instagram targets stay held. Told the owner at the top of the message; not repaired here.
+- BUFFER API ALLOWANCE ("30d" r=): after the status run Arabic 29 / English 107; the 20:13Z status cron took about 5 more
+  each. The post push of 112-114 (20:56Z) cost Arabic 12 / English 8 requests: **Arabic 12, English 94 left** (resets
+  about Dec 10, t=991124 s). A status read costs about 5 Arabic requests (the status.yml cron and tools.yml status
+  alike) and a push about 3 plus 1 per new post, so the cron and the evening run use the Arabic rest tonight: after that
+  no new Arabic post reaches Buffer and no Arabic status read works until the reset. The owner was told again (his
+  call: Buffer's API upgrade, or pausing the status cron until the reset).
+- Pages: retired ep94-ep97 (TikTok + Instagram out or only a refused Arabic TikTok left; Studio dates more than a day
+  past, the desk no longer lists them): media/ 1.1 GB -> 889 MB, about 1.0 GB with 112-114. The retirement commit carried
+  [skip ci] so it started no posting run (saves Arabic requests). Next: 98-102 once their Studio dates are a day past.
+- Why v2: harbourbridge-A/B and formularossa-A/B were todo (the on-computer runner has made nothing since 13:24 Nov 26);
+  the four jobs are marked skipped in higgsfield/queue.yml. Free Seedance video ended Nov 28. The runner queued
+  towercrane-A/B for 115 at 12:15 PT.
+- Voices: Ballen v4 + Mansour v4. First takes (voice runs 222-224): harbourbridge EN 66.0 s (x1.09) / AR 66.0 s,
+  formularossa EN 66.0 s (x1.11) / AR 66.7 s (x1.12 cap), sodacan EN 66.2 s (x1.12 cap) / AR 66.0 s. Whisper small on
+  Ballen: harbourbridge line 7 "cranes" heard "clans" (tag [amused] -> [playful] and a "..." before "as it grew": heard
+  right), sodacan line 8 "pull tabs" heard "pool tabs" (now "old tabs came right off"): remade, only those lines (runs
+  225-226). Final: harbourbridge 66.0 / 66.0 s, formularossa 66.0 / 66.7 s, sodacan 66.4 / 66.0 s; hooks EN 4.7 / 3.8 /
+  3.9 s with the problem told by 9.3 / 8.4 / 8.6 s, AR 4.7 / 4.7 / 4.0 s by 9.3 / 9.2 / 9.4 s (only the known comma FAILs).
+  check_ar_voice: no weak lines but formularossa's digit lines 2 and 12 (32% / 40%; line 2 is 6% with the digits read
+  as words). ElevenLabs Pro 210,271 -> 213,187 of 613,234 (35%) by the counter.
+- Research: WebSearch titles plus the runner's sourced notes in higgsfield/ideas.md (Harbour Bridge: NMA, MHNSW, NSW
+  Government Dec 2024, Wikipedia, ICE, BridgeClimb, Technology in Australia; Formula Rossa: Guinness Apr 2026, Wikipedia
+  incl. Accelerator Coaster, RCDB, Popular Science 2011, How It Works, Eureka; soda can: CSMonitor and Hackaday Apr 2015,
+  Machine Design 2009, Penn State MATSE 81, Smithsonian). Safe forms kept: the arch "rises up to 18 cm" and "stands on
+  four giant pins" as two facts (no page ties them), "one night in August 1930"; "a launch like this" for the
+  accumulators, catch car and magnetic brakes (general Intamin accelerator design), "a Guinness World Record" for the
+  launch, never "the fastest coaster" (Falcons Flight passed it on Dec 31 2025); "about as thin as paper", "as hard as
+  a car tire" (normal fill about 45 psi), "up to ninety PSI".
+- Scenes (v2 look 2):
+  - harbourbridge.py (harbour, build, heat, close, tag, chair): a side elevation in screen space: yb()/yt() the bottom
+    and top chords (BEAR_Y 840, RISE 340, crown about y 466), half_arch(side, b) builds each half panel by panel from its
+    bearing (b 0..1), granite pylons with road arches, cables() fanning from the top chord over the pylon into a tunnel
+    cut in the sandstone, creeper() cranes riding the tips, a barge crane that falls short, a ferry, ghost pillars
+    crossed out, rotate() about the bearing for the tip-over (break2) and for the closing (reveal: the tips lowered
+    until they touch, sparks), a heat close-up (sun, thermometer, dashed cold arch, the arch raised, a ruler, a
+    hinge-pin lens), 22 locomotives on the deck for the stat, fireworks and the Opera House's sails in the front right
+    for the cover, a coat-hanger outline drawn over the arch for the tag, then a chair under a coat (AR: the thobe on the
+    couch). STAT_Y 1080 puts the stat cards over the water, below the bridge.
+  - formularossa.py (park, launch, brakes, goggles, tag): rider() heads in profile with goggles and blown hair; car() a
+    red race-car-shaped car (no badge), train(); the launch and brake sets use a close camera (Z_L 1.7) so two cars fill
+    the frame; ghost_hill() a 200 m hill and a 70-floor tower crossed out, carrier() a jet catapulted off a deck in a lens,
+    power_pole() + a two-bar gauge (what the wires give vs one launch), tanks() oil squeezing gas drawn as springs and a
+    winch, catch_cart() a yellow cart with its hook up into the front car, red-hot pads with sparks vs magnets with eddy
+    rings, speedo(); face() a big profile with goggles, sand and a fly that bounces off; tags EN a drive-thru line and a
+    spinning clock, AR a green light and the car in front lit by a phone.
+  - sodacan.py (table, pressure, factory, taste, coat, beach, lid, squeeze, tag): can() a plain can (silver, a teal wave
+    band of bubbles, no writing) with dents/crumple by squeezing the outline, drops and cold mist; lens() the wall's
+    edge beside a sheet of paper; xray_can() fizz and push arrows, the bottom flat-bulging vs domed; tire_gauge();
+    factory() disk -> press -> cup -> ironing rings -> tall body; drinker() with a nuts-and-bolts thought bubble; a
+    spray nozzle coating the inside; beach() old ring tabs and a foot; lid_top() the stay-on tab as a lever that pushes
+    the flap in; squeeze() two cans in hands (empty crumples, full barely dents); tag a friend shaking the can, a hand
+    reaching in, spray.
+  - Lessons: a wide subject (a bridge) in a 9:16 frame: move it up (crown near y 470) and fill the lower third with
+    foreground (water, ferry, Opera House) rather than zooming it off the pylons; put stat cards where the subject is not
+    (STAT_Y); Arabic stat cards: no Latin letters in the big value ("6M" -> "6" + "ملايين مسمار", "100B+" -> "100+" +
+    "مليار علبة بالسنة"); a run cancelled after its plan job still runs its collect job: cancel it again.
+- Produce (one slug per run; 113 dispatched 20:13Z, 112 and 114 again at 20:19Z after the Arabic stat fix; commits
+  5f7792c 20:40Z, 2ad8171 and eed401f 20:46Z): harbourbridge EN 69.1 s / AR 69.1 s, formularossa EN 69.1 s / AR 69.77 s,
+  sodacan EN 69.47 s / AR 69.1 s; -13.9 to -14.0 LUFS, peaks -2.0 to -2.2 dBFS, covers true (the lit bridge with fireworks
+  and the Opera House, the red train at night under the lit hill, the cold can). QA sheets and covers looked at in both
+  languages. Whisper small on the three English mixes: number formats, "Yo", "hope they" for "hoped they'd", formularossa
+  "fly" -> "flight" under the bounce sound (the voice alone and the caption are right), sodacan "tab" -> "tap"; CI's
+  base.en heard "as it grew" -> "as a group", "fizz" -> "fist", "shape" -> "shake": small hears all three right.
+  Anchors, sweeps and save checks clean in both languages.
+- LINEUP: 112-114 taken; 121 the yakhchal, 122 popcorn, 123 the cat's eye road stud appended (nine entries ahead of 114:
+  115-123).
+- State (posting run 20:56Z, after the Pages deploy of the produce commits succeeded): 112 all four scheduled (EN 06:00,
+  AR Instagram 00:00, AR TikTok 00:30 PT Mon); 113 AR Instagram 03:00 + AR TikTok 03:30 PT scheduled; 114 AR Instagram
+  06:00 PT scheduled. Waiting for queue places (10 of 10): 113 and 114 English Instagram + TikTok and 114's Arabic
+  TikTok; the evening run's push adds them in due-time order once Saturday's 103-105 have gone out. The same push
+  scheduled 109's Arabic TikTok and all eight Instagram + TikTok targets of 110-111.
