@@ -13,7 +13,7 @@ levels:
     still: 3.4                        # the whole tower over the city
     en: {world: "JEDDAH", boss: "THE HEIGHT", sub: "A KILOMETER UP  ·  SOFT ROCK BELOW", unlocked: "THE JEDDAH TOWER",
          stamp: "TOO TALL", chips: [["1,000 m", "OF TOWER"], ["270", "PILES"], ["3", "WINGS"]]}
-    ar: {world: "جدة", boss: "الارتفاع", sub: "كيلو كامل لفوق", unlocked: "برج جدة",      # a short sub: the deep tail of the ع runs into a longer one
+    ar: {world: "جدة", boss: "الارتفاع", sub: "كيلو لفوق", unlocked: "برج جدة",           # a short sub: the deep tail of the ع reaches down beside a longer one
          stamp: "كيلو كامل", chips: [["1,000 m", "طول البرج"], ["270", "عمود تحت الأرض"], ["3", "أجنحة"]]}
   - kit: museum
     music: arctic
@@ -53,7 +53,7 @@ en:
   promo: survivalpromob               # the closing lines read by J. Ballen (series/survivalpromob_lines.txt)
   cues: {sub: beat, stat: stairs}
   emph: [COLUMNS, RIVER, GROUND, FOUR, IMPOSSIBLE, WIN, CONGRATS, JEDDAH, THOUSAND, METERS, SEASHELLS, WIND, DUBAI, SILVER, RING,
-         WRITING, SQUARE, ABU, DHABI, SUN, GLASS, GLOOMY, NOON, SINGAPORE, WATERFALL, AIRPORT, SPLASHES, STAIRS, KNEES, HEIGHT,
+         WRITING, SQUARE, ABU, DHABI, SUN, GLASS, GLOOMY, NOON, SINGAPORE, WATERFALL, AIRPORT, DROP, STAIRS, KNEES, HEIGHT,
          SHAPE, SPLASH, WINGS, BASKET, UMBRELLAS, DOUGHNUT, BOSSES, YOUTUBE, SUBSCRIBE, ENGINEER, FINAL, ONE, TWO, THREE,
          LEVELS, WAITING, NEXT]
 ar:

@@ -1,8 +1,8 @@
 [playful] No columns. No river. No solid ground.
 [amused] Just you, and four fights with the impossible that you are not supposed to win.
 [proudly] Win all four, and congrats, you just beat the impossible.
-[playful] Level one. Jeddah. You want a tower a thousand meters tall, but the ground is soft rock full of seashells, and up top the wind can blow ten times faster.
+[playful] Level one. Jeddah. You're building a tower a thousand meters tall, but the ground is soft rock full of seashells, and up top the wind can blow ten times faster.
 [playful] Level two. Dubai. You want a silver ring with no columns inside, and its windows are Arabic writing, so not one is a plain square.
 [playful] Level three. Abu Dhabi. The desert sun bakes your glass offices, and dark glass leaves them gloomy, with the lights on at noon.
-[playful] Final level. Singapore. You want a waterfall inside an airport, with no river, and falling water splashes everybody.
+[playful] Final level. Singapore. You want a waterfall inside an airport, with no river, and a straight drop would splash everybody.
 [chuckles] Four levels, and you never took the stairs. Your knees say thank you. [proudly] You just beat the height, the shape, the desert sun and the splash, with three wings, a steel basket, two thousand umbrellas and a glass doughnut.
