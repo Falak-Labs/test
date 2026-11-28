@@ -1,12 +1,12 @@
-# Last Yallah Say posting run 2026-11-28T16:33:32+00:00
+# Last Yallah Say posting run 2026-11-28T22:38:47+00:00
 
 - ma: Buffer channels: youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
-- ep25 ma.instagram: handed to Buffer, goes out Sun 29 Nov 13:01 (id 6b0b025d44ee786c1d8463f4)
-- ep25 ma.tiktok: handed to Buffer, goes out Sun 29 Nov 13:00 (id 6b0b025df8adb18796e96106)
+- ep26 ma.instagram: handed to Buffer, goes out Sun 29 Nov 18:30 (id 6b0b57f85e276ead9fdc983d)
+- ep26 ma.tiktok: handed to Buffer, goes out Sun 29 Nov 18:32 (id 6b0b57f95d4376bde3e3ba76)
+- ep27 ma.instagram: handed to Buffer, goes out Sun 29 Nov 21:32 (id 6b0b57f964285fb33741abf6)
+- ep27 ma.tiktok: handed to Buffer, goes out Sun 29 Nov 21:30 (id 6b0b57fa6deb644351e56abf)
 - pa: Buffer channels: youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
-- ep25 pa.instagram: handed to Buffer, goes out Sun 29 Nov 13:30 (id 6b0b025e95c893f3f685a2b1)
-- ep25 pa.tiktok: handed to Buffer, goes out Sun 29 Nov 13:30 (id 6b0b025ef8adb18796e96203)
-- ep26 pa.instagram: handed to Buffer, goes out Sun 29 Nov 18:00 (id 6b0b025f44ee786c1d8464c5)
-- ep26 pa.tiktok: handed to Buffer, goes out Sun 29 Nov 18:02 (id 6b0b026044ee786c1d8464fb)
-- ma: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=899, "24h"; r=587; t=27754, "30d"; r=2835; t=2016971; ratelimit-policy="15m"; q=1
-- pa: 6 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=144; t=898, "24h"; r=587; t=27754, "30d"; r=2830; t=2016968; ratelimit-policy="15m"; q=1
+- ep27 pa.instagram: handed to Buffer, goes out Sun 29 Nov 21:01 (id 6b0b57fb64285fb33741ac5a)
+- ep27 pa.tiktok: handed to Buffer, goes out Sun 29 Nov 21:02 (id 6b0b57fc1a50ad4050725353)
+- ma: 6 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=144; t=898, "24h"; r=581; t=5837, "30d"; r=2829; t=1995054; ratelimit-policy="15m"; q=15
+- pa: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=899, "24h"; r=583; t=5838, "30d"; r=2826; t=1995052; ratelimit-policy="15m"; q=15
