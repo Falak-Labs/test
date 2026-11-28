@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-11-28T17:44:58+00:00
+# Yallah Say Buffer channels, checked 2026-11-28T22:31:03+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -6,6 +6,8 @@
 - en.tiktok: will post to thedarktoldme
 - abqar-p1-en en.instagram: scheduled, due 2026-11-30T17:02:53.000Z
 - abqar-p1-en en.tiktok: scheduled, due 2026-11-30T17:01:47.000Z
+- abqar-p2-en en.instagram: scheduled, due 2026-11-30T21:01:44.000Z
+- abqar-p2-en en.tiktok: scheduled, due 2026-11-30T21:01:23.000Z
 - bahla-p1-en en.instagram: scheduled, due 2026-11-29T17:02:46.000Z
 - bahla-p1-en en.tiktok: scheduled, due 2026-11-29T17:01:28.000Z
 - bahla-p2-en en.instagram: scheduled, due 2026-11-29T21:00:02.000Z
@@ -39,6 +41,7 @@
 - ep07-en-yt en.youtube: sent, sent 2026-11-26T00:52:05.801Z, https://www.youtube.com/shorts/DduobbPkxv8
 - ep07-en en.instagram: sent, sent 2026-11-22T19:13:27.620Z, https://www.instagram.com/reel/DgDh1chhXnm/
 - ep07-en en.tiktok: sent, sent 2026-11-22T19:14:08.239Z, https://www.tiktok.com/@thedarktoldme/video/7711075826048961805
+- ep08-en-yt en.youtube: scheduled, due 2026-11-30T20:40:47.000Z
 - ep08-en en.instagram: sent, sent 2026-11-22T09:53:11.729Z, https://www.instagram.com/reel/DgChfnfB_N7/
 - ep08-en en.tiktok: sent, sent 2026-11-22T09:54:15.380Z, https://www.tiktok.com/@thedarktoldme/video/7710931250768252173
 - ep09-en-tt en.tiktok: sent, sent 2026-11-23T07:47:46.684Z, https://www.tiktok.com/@thedarktoldme/video/7711269798449040671
@@ -55,7 +58,7 @@
 - ep16-en-yt en.youtube: sent, sent 2026-11-28T01:32:06.543Z, https://www.youtube.com/shorts/GrFcp3qK1QA
 - ep16-en en.instagram: sent, sent 2026-11-22T12:13:59.300Z, https://www.instagram.com/reel/DgCxn70KL3Z/
 - ep16-en en.tiktok: sent, sent 2026-11-22T12:11:31.179Z, https://www.tiktok.com/@thedarktoldme/video/7710966807842098446
-- ep17-en-yt en.youtube: scheduled, due 2026-11-28T20:02:18.000Z
+- ep17-en-yt en.youtube: sent, sent 2026-11-28T20:02:56.167Z, https://www.youtube.com/shorts/4vyCRfu3fnw
 - ep17-en en.instagram: sent, sent 2026-11-22T11:05:30.619Z, https://www.instagram.com/reel/DgCp9zhi913/
 - ep17-en en.tiktok: sent, sent 2026-11-22T11:04:55.655Z, https://www.tiktok.com/@thedarktoldme/video/7710949626613910798
 - ep18-en-yt en.youtube: sent, sent 2026-11-27T01:11:20.725Z, https://www.youtube.com/shorts/9Z5NTlzhawY
@@ -78,8 +81,8 @@
 - jazirah-p3-en en.tiktok: sent, sent 2026-11-28T00:03:55.639Z, https://tiktok.com/@thedarktoldme/video/7713006076458781966
 - mary-p1-en en.instagram: sent, sent 2026-11-28T17:11:38.539Z, https://www.instagram.com/reel/DgSwjcpS6Ch/
 - mary-p1-en en.tiktok: sent, sent 2026-11-28T17:08:24.197Z, https://tiktok.com/@thedarktoldme/video/7713270054317460750
-- mary-p2-en en.instagram: scheduled, due 2026-11-28T21:02:02.000Z
-- mary-p2-en en.tiktok: scheduled, due 2026-11-28T21:02:50.000Z
+- mary-p2-en en.instagram: sent, sent 2026-11-28T21:04:24.826Z, https://www.instagram.com/reel/DgTLSY0BHbm/
+- mary-p2-en en.tiktok: sent, sent 2026-11-28T21:03:52.616Z, https://tiktok.com/@thedarktoldme/video/7713330778893012238
 - mary-p3-en en.instagram: scheduled, due 2026-11-29T00:00:53.000Z
 - mary-p3-en en.tiktok: scheduled, due 2026-11-29T00:02:07.000Z
 - naddaha-p1-en en.instagram: sent, sent 2026-11-26T17:13:58.796Z, https://www.instagram.com/reel/DgNnRKOhQl4/
@@ -104,6 +107,8 @@
 - abqar-p1-ar ar.tiktok: scheduled, due 2026-11-30T15:01:20.000Z
 - abqar-p2-ar ar.instagram: scheduled, due 2026-11-30T17:32:55.000Z
 - abqar-p2-ar ar.tiktok: scheduled, due 2026-11-30T17:30:14.000Z
+- abqar-p3-ar ar.instagram: scheduled, due 2026-11-30T20:02:49.000Z
+- abqar-p3-ar ar.tiktok: scheduled, due 2026-11-30T20:02:33.000Z
 - bahla-p1-ar ar.instagram: scheduled, due 2026-11-29T15:02:19.000Z
 - bahla-p1-ar ar.tiktok: scheduled, due 2026-11-29T15:00:08.000Z
 - bahla-p2-ar ar.instagram: scheduled, due 2026-11-29T17:31:15.000Z
@@ -136,8 +141,10 @@
 - ep06-ar-yt ar.youtube: scheduled, due 2026-11-29T21:57:30.000Z
 - ep06-ar ar.instagram: sent, sent 2026-11-23T03:49:58.073Z, https://www.instagram.com/reel/DgEcx0JDGgd/
 - ep07-ar-tt ar.tiktok: sent, sent 2026-11-23T11:52:00.927Z, https://www.tiktok.com/@thedarktoldmear/video/7711332763667795213
+- ep07-ar-yt ar.youtube: scheduled, due 2026-11-30T19:57:51.000Z
 - ep07-ar ar.instagram: sent, sent 2026-11-23T04:57:40.564Z, https://www.instagram.com/reel/DgEksZMDSe-/
 - ep08-ar-tt ar.tiktok: sent, sent 2026-11-23T13:07:06.880Z, https://www.tiktok.com/@thedarktoldmear/video/7711352283274988813
+- ep08-ar-yt ar.youtube: scheduled, due 2026-11-30T22:15:38.000Z
 - ep08-ar ar.instagram: sent, sent 2026-11-23T06:07:42.098Z, https://www.instagram.com/reel/DgEstcogkwe/
 - ep09-ar-yt ar.youtube: sent, sent 2026-11-26T18:36:50.343Z, https://www.youtube.com/shorts/-xIRg3TkUOM
 - ep09-ar ar.instagram: sent, sent 2026-11-23T01:29:13.933Z, https://www.instagram.com/reel/DgEMpKdCTg_/
@@ -151,13 +158,13 @@
 - ep15-ar-yt ar.youtube: sent, sent 2026-11-24T20:16:35.453Z, https://www.youtube.com/shorts/eE77zhGlsLM
 - ep15-ar ar.instagram: sent, sent 2026-11-22T16:09:11.979Z, https://www.instagram.com/reel/DgDMkptDrVO/
 - ep15-ar ar.tiktok: sent, sent 2026-11-22T16:09:17.091Z, https://www.tiktok.com/@thedarktoldmear/video/7711028070060281118
-- ep16-ar-yt ar.youtube: scheduled, due 2026-11-28T21:37:41.000Z
+- ep16-ar-yt ar.youtube: sent, sent 2026-11-28T21:37:50.164Z, https://www.youtube.com/shorts/W51SllPGXy4
 - ep16-ar ar.instagram: sent, sent 2026-11-22T12:39:12.532Z, https://www.instagram.com/reel/DgC0fP9gPtF/
 - ep16-ar ar.tiktok: sent, sent 2026-11-22T12:37:30.908Z, https://www.tiktok.com/@thedarktoldmear/video/7710973552073182478
 - ep17-ar-yt ar.youtube: scheduled, due 2026-11-29T19:35:07.000Z
 - ep17-ar ar.instagram: sent, sent 2026-11-22T11:30:11.672Z, https://www.instagram.com/reel/DgCslu4kfc4/
 - ep17-ar ar.tiktok: sent, sent 2026-11-22T11:27:15.232Z, https://www.tiktok.com/@thedarktoldmear/video/7710955580688469261
-- ep18-ar-yt ar.youtube: scheduled, due 2026-11-28T19:16:18.000Z
+- ep18-ar-yt ar.youtube: sent, sent 2026-11-28T19:16:35.374Z, https://www.youtube.com/shorts/_F41_Hz9Ryg
 - ep18-ar ar.instagram: sent, sent 2026-11-22T13:50:14.783Z, https://www.instagram.com/reel/DgC8nXUEUGB/
 - ep18-ar ar.tiktok: sent, sent 2026-11-22T13:49:30.494Z, https://www.tiktok.com/@thedarktoldmear/video/7710991952845589790
 - ep19-ar ar.instagram: sent, sent 2026-11-22T19:39:57.658Z, https://www.instagram.com/reel/DgDko-fDRjb/
@@ -179,8 +186,8 @@
 - mary-p1-ar ar.tiktok: sent, sent 2026-11-28T15:06:49.513Z, https://tiktok.com/@thedarktoldmear/video/7713238735218855182
 - mary-p2-ar ar.instagram: sent, sent 2026-11-28T17:36:36.183Z, https://www.instagram.com/reel/DgSzYblhX8r/
 - mary-p2-ar ar.tiktok: sent, sent 2026-11-28T17:32:52.524Z, https://tiktok.com/@thedarktoldmear/video/7713276472785456398
-- mary-p3-ar ar.instagram: scheduled, due 2026-11-28T20:01:12.000Z
-- mary-p3-ar ar.tiktok: scheduled, due 2026-11-28T20:02:07.000Z
+- mary-p3-ar ar.instagram: sent, sent 2026-11-28T20:05:08.508Z, https://www.instagram.com/reel/DgTEe7rpgDz/
+- mary-p3-ar ar.tiktok: sent, sent 2026-11-28T20:05:32.591Z, https://tiktok.com/@thedarktoldmear/video/7713315516454046990
 - naddaha-p1-ar ar.instagram: sent, sent 2026-11-26T15:13:44.047Z, https://www.instagram.com/reel/DgNZkwXhbVs/
 - naddaha-p1-ar ar.tiktok: sent, sent 2026-11-26T15:11:40.457Z, https://tiktok.com/@thedarktoldmear/video/7712497694102654221
 - naddaha-p2-ar ar.instagram: sent, sent 2026-11-26T17:35:37.328Z, https://www.instagram.com/reel/DgNpyyXT6dL/
