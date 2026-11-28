@@ -2722,3 +2722,76 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
   06:00 PT scheduled. Waiting for queue places (10 of 10): 113 and 114 English Instagram + TikTok and 114's Arabic
   TikTok; the evening run's push adds them in due-time order once Saturday's 103-105 have gone out. The same push
   scheduled 109's Arabic TikTok and all eight Instagram + TikTok targets of 110-111.
+
+## Nov 28 2026 (show run, 13:17 PT): Survival Mode 8 "You vs Impossible" (sm08) for Sun Nov 29
+- TODAY Sat Nov 28 PT, TOMORROW Sun Nov 29 PT. Hand-off done 14:17 PT (the run took an hour).
+- Step 0. No `tools.yml cmd=status` dispatch: the state was 25 minutes old (posting run 20:56Z; status cron 20:13Z), the
+  Arabic Buffer allowance stood at 12 requests ("30d" r=12, English 94) and a status look costs about 5 of them, and no
+  target of the show is in Buffer at all: posts/sm05.yml, sm06.yml and sm07.yml still hold all six targets and their
+  state files are empty, so there was nothing to requeue. `yt_desk.py check`: OVERDUE sm07, all four (AR full 09:00, EN
+  full 10:00, AR Short 10:30, EN Short 12:15 PT Sat). The ledger's newest entry is still 01:07Z Nov 25. list_triggers
+  (one-shots, completed ones included): the main chat's "Build-It YouTube desk: afternoon round" last fired 00:45Z
+  Nov 27 (Thu 16:45 PT) and its "evening round" 05:30Z Nov 26; neither set its next day, so NO desk round is scheduled
+  today either. Told the owner at the top of the message. Nothing repaired, no trigger touched or fired.
+- For whoever picks sm07 up: its full cuts, thumbnails and sheet were kept on the branch `show-sm07` (b7333d0, the
+  commit of the Nov 27 hand-off; made with the GitHub MCP create_branch from `show`, no download) before handoff.py
+  replaced `show` with sm08. `show-sm05` and `show-sm06` keep the two before it. After this hand-off `yt_desk.py check`
+  says "nothing overdue" again, only because it reads the newest sheet.
+- Pick: jeddahtower, museum, albahar, rainvortex. THE FIRST EPISODE MADE ONLY OF eleven_v4 BUILDS (96 on): J. Ballen
+  reads the builds and the show's lines, so the English cut has one voice all through (the owner's choice of Nov 23);
+  the Arabic lines were recorded WITHOUT the `model` input, so Mansour is on eleven_v4 like the four builds, and each
+  Arabic line starts with one audio tag like the English ones. `build_show.py` cut the newer builds without a change
+  (their scene files give the same tl / spans / reveal / tag labels). Left out: 106-111 (they post as builds on Sunday),
+  112-114 (Monday), hagiasophia (show rule). Idea: four buildings that sound impossible. "No columns. No river. No solid
+  ground." (museum / rainvortex / jeddahtower); bosses the height, the shape, the desert sun, the splash (Arabic
+  الارتفاع / الشكل / شمس الصحرا / الرذاذ); joke row "STAIRS CLIMBED 0" ("كم درجة طلعت؟"); line 8 "you never took the
+  stairs. Your knees say thank you ... with three wings, a steel basket, two thousand umbrellas and a glass doughnut"
+  (Arabic "رجولك تشكرك": "ركبك" can be read two ways without vowels). Level 1 is the Jeddah Tower (build 100, a Saudi
+  story for Kef Tenbeni; its joke about glasses fogging up outside the car ends the short). metrics.json (02:58Z) is
+  older than builds 100-105, so the numbers did not help choose.
+- Stock after sm08 (stock.py): taipei, petronas, handwarmer, noodles, sprinkler, bubblewrap, gcans, brooklyn,
+  riyadhmetro, chairlift, resurfacer, eastgate, bahrainwtc, pinlock, harbourbridge, formularossa, sodacan = 17 builds,
+  four episodes, and it grows while the daily builds stay v2. Only taipei and petronas still play Easton in English and
+  eleven_multilingual_v2 in Arabic: an episode with them has two English voices again (ideas: the wind = taipei,
+  petronas, eastgate, bahrainwtc; small things in your pocket = handwarmer, bubblewrap, pinlock, sodacan or noodles;
+  crossings = brooklyn, harbourbridge, riyadhmetro, chairlift; water = gcans, sprinkler + two).
+- Voices. ElevenLabs read 213,187 before and 224,630 at 14:18 PT (36.6% of 613,234); this episode took 2,087 of those
+  (English 1,006 + a retake of lines 4 and 7, 302; Arabic 779 with the tags, in one pass), the rest of that hour was
+  other projects. Ballen eleven_v4 x1.117, 61.2 s; Mansour eleven_v4 x1.117, 57.8 s (runs 227 and 228, five minutes
+  each). Whisper small, Arabic: 0-11% a line, no weak lines. English take 1: line 4 "You want a tower" heard "You want
+  to tower" and line 7 "falling water" heard "fallen water", also in the lines' own takes at natural speed. Reworded
+  ("You're building a tower", "a straight drop would splash everybody"): line 4 clean; line 7 "would" heard "with" in
+  the sped-up voice file but right in its own take at natural speed, so it stayed. Lesson (in the README): Ballen
+  swallows small words; when only a little word differs, run Whisper on series/voice/<id>_lines/L0N.mp3 before a retake.
+  On the four finished files every new line is heard in its place (English: number formats, "four" as "for", "at noon"
+  as "that noon" under the music, "donut"; Arabic worst 13%, line 2 and the shared closing line under the flashes).
+- New in the layer: icons `column` and `tower` (layout.ICON). `tower` is a small skyline: a lone tapering tower on a
+  ground line read as a traffic cone at ribbon size. `flash_dim: 0.25` on albahar: its cream shades sat under the white
+  stamp ("BAKED OFFICES" / "مكاتب أفران") and under the boss name in the short's teaser; seen on frames of the first
+  render, so all four cuts were rendered twice. Shots: jeddahtower 0.6 (the tower close up at sunset, its crane on top;
+  the hook ends on bare ground with seashells), museum 3.4 (the pull-back from the glowing letters to the whole ring),
+  albahar 3.2 (both towers with their shades shut; the hook ends on three bare glass towers), rainvortex 1.6 (the
+  waterfall pouring through the roof; the hook ends with the water off). The same times fit both languages.
+- Arabic cards: the ع of "الارتفاع" reaches down beside the sub line, so the sub is two words ("كيلو لفوق"). Stat labels:
+  "270 عمود تحت الأرض" for the piles, because the cold open says "بدون عمدان" about the museum; "~50% HEAT STOPPED" /
+  "من الحر توقفه" (a long label is drawn very small). The blue boxes under the captions in the Rain Vortex level are the
+  build's own water tanks, as posted on Nov 27.
+- Cuts (all -14.0 LUFS): English full 4:51.9 (true peak -2.2 dBFS, 93.8 MB at crf 22, chapters 0:00 0:14 1:20 2:23 3:26
+  4:30), short 1:30.1 (-2.2, 38.6 MB); Arabic full 4:51.9 (-2.1, 91.0 MB at crf 22, chapters 0:00 0:14 1:18 2:23 3:30
+  4:32), short 1:27.6 (-2.1, 37.1 MB). Stills sheets and 170 frames pulled from the four finished files looked at
+  (words, Arabic right to left, the right boss on each level). Render: one full cut alone took about 6 minutes; the
+  final pass, both languages side by side, 13:58-14:14 for the four cuts.
+- Hand-off: media/sm08-en.mp4 + media/sm08-ar.mp4 and posts/sm08.yml on main with ALL six targets on hold (ca11744).
+  THE COMMIT CARRIES [skip ci]: with every target on hold a posting run has nothing to send for the show and would
+  still cost Arabic requests (2 to 3 of the 12); the builds waiting for queue places (113 and 114 English, 114's Arabic
+  TikTok, all due Monday) are added by the evening run's push as planned. So state/sm08.json does not exist yet
+  (`yt_desk.py release` does not need it; post.py falls back to the raw link if Pages has not built the media).
+  kit/show/youtube/sm08.yml -> handoff.py pushed the two full cuts, the two thumbnails and sheet.json to the `show`
+  branch; every raw link answers 200 with the right size, and `yt_desk.py plan` lists the four videos first on each
+  channel (then builds 106-111). For Sun Nov 29 PT: Arabic full 09:00, English full 10:00, Arabic Short 10:30, English
+  Short 12:15 (YouTube, the main chat); TikTok + Instagram Arabic 10:30 (18:30Z), English 12:15 (20:15Z) after
+  `yt_desk.py release sm08`. By then the Arabic Buffer account may have no requests left (resets about Dec 10).
+- The session's clone again sat on a Nov 23 `main` with HEAD detached at the tip, and a plain `git fetch origin` hung
+  for two minutes on the other branches. `git fetch origin main` (seconds), then `git checkout -B main origin/main`, and
+  `git pull --rebase origin main` before every push, is enough; the 50-commit clone reached museum's retired video
+  (d791c1c^) without a deepen. The Whisper model (639 MB) downloaded and unpacked in under a minute.
