@@ -1,4 +1,4 @@
-# Last posting run 2026-11-28T04:18:45+00:00
+# Last posting run 2026-11-28T20:56:07+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -142,22 +142,37 @@
 - ep108-resurfacer en.youtube: on hold in posts/ep108-resurfacer.yml
 - ep108-resurfacer ar.youtube: on hold in posts/ep108-resurfacer.yml
 - ep109-eastgate en.youtube: on hold in posts/ep109-eastgate.yml
-- ep109-eastgate en.instagram: scheduled (Sun 29 Nov 21:30 UTC) id 6b0a562870e80ae8f1cf8ff8
-- ep109-eastgate en.tiktok: scheduled (Sun 29 Nov 21:30 UTC) id 6b0a5629eada83daa6c42b44
 - ep109-eastgate ar.youtube: on hold in posts/ep109-eastgate.yml
-- ep109-eastgate ar.instagram: scheduled (Sun 29 Nov 17:00 UTC) id 6b0a562aeab081a3f5219a2f
-- ep109-eastgate ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep109-eastgate ar.tiktok: scheduled (Sun 29 Nov 20:30 UTC) id 6b0b3feac2c05b6cf49f6f34
 - ep110-bahrainwtc en.youtube: on hold in posts/ep110-bahrainwtc.yml
-- ep110-bahrainwtc en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep110-bahrainwtc en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep110-bahrainwtc en.instagram: scheduled (Mon 30 Nov 00:00 UTC) id 6b0b3fed1a50ad405067c869
+- ep110-bahrainwtc en.tiktok: scheduled (Mon 30 Nov 00:00 UTC) id 6b0b3fedc2c05b6cf49f6fd4
 - ep110-bahrainwtc ar.youtube: on hold in posts/ep110-bahrainwtc.yml
-- ep110-bahrainwtc ar.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep110-bahrainwtc ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep110-bahrainwtc ar.instagram: scheduled (Sun 29 Nov 20:00 UTC) id 6b0b3fef1a50ad405067c903
+- ep110-bahrainwtc ar.tiktok: scheduled (Sun 29 Nov 23:30 UTC) id 6b0b3ff01a50ad405067c92f
 - ep111-pinlock en.youtube: on hold in posts/ep111-pinlock.yml
-- ep111-pinlock en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep111-pinlock en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep111-pinlock en.instagram: scheduled (Mon 30 Nov 02:30 UTC) id 6b0b3ff15e276ead9fd27301
+- ep111-pinlock en.tiktok: scheduled (Mon 30 Nov 02:30 UTC) id 6b0b3ff1c2c05b6cf49f706d
 - ep111-pinlock ar.youtube: on hold in posts/ep111-pinlock.yml
-- ep111-pinlock ar.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep111-pinlock ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=898, "24h"; r=540; t=55002, "30d"; r=117; t=1044851; ratelimit-policy="15m"; q=15
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=539; t=55005, "30d"; r=39; t=1050979; ratelimit-policy="15m"; q=150
+- ep111-pinlock ar.instagram: scheduled (Sun 29 Nov 23:00 UTC) id 6b0b3ff264285fb33737d8b6
+- ep111-pinlock ar.tiktok: scheduled (Mon 30 Nov 02:30 UTC) id 6b0b3ff36deb644351db081c
+- ep112-harbourbridge en.youtube: on hold in posts/ep112-harbourbridge.yml
+- ep112-harbourbridge en.instagram: scheduled (Mon 30 Nov 14:00 UTC) id 6b0b3ff4c2c05b6cf49f712e
+- ep112-harbourbridge en.tiktok: scheduled (Mon 30 Nov 14:00 UTC) id 6b0b3ff56deb644351db08d1
+- ep112-harbourbridge ar.youtube: on hold in posts/ep112-harbourbridge.yml
+- ep112-harbourbridge ar.instagram: scheduled (Mon 30 Nov 08:00 UTC) id 6b0b3ff6c2c05b6cf49f716f
+- ep112-harbourbridge ar.tiktok: scheduled (Mon 30 Nov 08:30 UTC) id 6b0b3ff66deb644351db093a
+- ep113-formularossa en.youtube: on hold in posts/ep113-formularossa.yml
+- ep113-formularossa en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep113-formularossa en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep113-formularossa ar.youtube: on hold in posts/ep113-formularossa.yml
+- ep113-formularossa ar.instagram: scheduled (Mon 30 Nov 11:00 UTC) id 6b0b3ff85e276ead9fd27446
+- ep113-formularossa ar.tiktok: scheduled (Mon 30 Nov 11:30 UTC) id 6b0b3ff81a50ad405067cb1e
+- ep114-sodacan en.youtube: on hold in posts/ep114-sodacan.yml
+- ep114-sodacan en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep114-sodacan en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep114-sodacan ar.youtube: on hold in posts/ep114-sodacan.yml
+- ep114-sodacan ar.instagram: scheduled (Mon 30 Nov 14:00 UTC) id 6b0b3ffa1a50ad405067cb8f
+- ep114-sodacan ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 8 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=142; t=887, "24h"; r=587; t=83807, "30d"; r=94; t=984999; ratelimit-policy="15m"; q=150;
+- ar: 12 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=138; t=883, "24h"; r=583; t=83805, "30d"; r=12; t=991124; ratelimit-policy="15m"; q=150;

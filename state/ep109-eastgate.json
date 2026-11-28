@@ -26,6 +26,15 @@
    "dueAt": "2026-11-29T17:00:00.000Z",
    "mode": "customScheduled",
    "created": "2026-11-28T04:18:45+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b0b3feac2c05b6cf49f6f34",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-11-29T20:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-11-28T20:56:07+00:00"
   }
  }
 }
