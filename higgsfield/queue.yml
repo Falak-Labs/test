@@ -2097,3 +2097,72 @@ jobs:
       (25-30 s): funny slow motion, on a windy beach a man seen from behind clings to the pole of an open beach umbrella
       that spins round with every gust and drags him across the sand, his towel and sandals flying, a seagull watching,
       wide view.
+  - id: akashi-A
+    build: 116
+    kit: akashi
+    # Added Nov 28 13:05 PT by the hourly runner (cloud) with only 2 jobs todo (towercrane-A/B): 116 is the next LINEUP
+    # idea with no pair. Free Seedance video ends tonight (Nov 28 PT): these two can only run on a Chrome run before
+    # midnight PT; from Nov 29 they stay as written prompts (no video jobs), for whatever free video source comes next.
+    # Facts from ideas.md (Nov 27 00:00, quoting Wikipedia, Britannica, PBS Building Big and Structurae; Wikipedia read
+    # again Nov 28 12:00); this run could not open the pages again (its fetches went unanswered). A1 and B2: the towers
+    # were "the only structures that had been erected at the time" of the January 1995 earthquake, which "moved the
+    # towers ... such that the central span had to be increased by 1 m" (Wikipedia); "construction of the deck had not
+    # yet begun" (Structurae); no page gives each tower's own move, so no line says how far one tower moved. A2: a
+    # stormy, busy strait crossed by ferries, tides that exceed "7 knots (about 3.6 m/s)" (Wikipedia); the 1955 ferry
+    # sinking and the quake's deaths stay out. A3: round underwater caissons with rock laid around them against the
+    # tide (Wikipedia, as summed up in ideas.md); towers "282.8 m" above the sea (Wikipedia, Structurae, PBS; Britannica
+    # 297 m). A4 (ours, fixed by A5): typhoon winds sway the towers; design wind 286 km/h (Wikipedia, Structurae) or
+    # 290 km/h (Britannica): a script says "almost 290 km/h". A5: "20 tuned mass dampers (TMDs) in each tower" that
+    # "swing in the opposite direction of the wind sway" (PBS). A6 (ours, fixed by B1): the longest span needs cables
+    # stronger than any before. No flags, logos or writing; no faces: workers and onlookers only from behind; no
+    # collapse, no sinking and nobody hurt.
+    status: todo
+    file: buildit-akashi-sdA.mp4
+    shots: >-
+      Shot 1 (0-5 s): at dawn two giant bare steel bridge towers stand alone in a wide sea strait with no cables and no
+      road between them, then the sea floor shakes, the water shivers in rings around their bases and the two towers
+      drift slowly farther apart, wide aerial, slow push-in. Shot 2 (5-10 s): a wide sea strait in a storm, small
+      ferries pitch and roll in big grey waves while fast tidal currents swirl white around them, the two shores far
+      apart under low clouds, wide aerial. Shot 3 (10-15 s): two giant round steel caissons are lowered into the
+      strait, barges lay rock around their bases against the racing tide, then the first steel tower sections rise on
+      top of them, wide view. Shot 4 (15-20 s): a typhoon lashes a tall bare steel bridge tower standing in the sea, the
+      whole tower sways back and forth in the wind, inside its hollow steel shaft a worker seen from behind grabs a
+      ladder rail as his helmet lamp swings, close-up. Shot 5 (20-25 s): cutaway inside the top of a steel bridge tower
+      in a storm, rows of heavy steel weights hung on frames swing the opposite way to the tower's sway and the tower
+      settles and stands steady, close-up. Shot 6 (25-30 s): an ordinary steel cable strung between two giant towers
+      far apart over the sea sags lower and lower under a long heavy steel road deck, its outer wires stretching and
+      starting to fray with a creak, wide view.
+  - id: akashi-B
+    build: 116
+    kit: akashi
+    # Facts: B1: two main cables, each "112 centimetres (44 in) in diameter" with "36,830 strands of wire" (Wikipedia;
+    # Structurae's 290 strands of 127 wires, 5.23 mm thick, make the same 36,830 wires); "300,000 kilometers" of wire,
+    # "enough to circle the earth 7.5 times!" (PBS). How the wires were laid and squeezed is ours: no page read says.
+    # B2 (fixed by B3): the 1995 quake moved the two towers apart before any cable or deck was hung (see akashi-A), so
+    # the shot shows towers only, in the dark before dawn (ours: the hour was not checked, so no line gives it). B3: the
+    # central span made 1 m longer, "1,991 m" (Wikipedia); how the deck goes up in the shot is ours. B4 teases build
+    # 117, float glass: glass flows onto molten tin "starting at 1,100°C" and leaves "as a solid ribbon at 600°C"
+    # (Pilkington, step by step, in ideas.md Nov 27 07:00); no company name or logo. B5: the bridge today (opened April 5
+    # 1998), a ship passing under; "the longest for almost 24 years" (Wikipedia: now second to the 1915 Çanakkale
+    # Bridge of March 2022). A spare line: the deck "can expand because of heat by up to 2 m (6.6 ft) over the course
+    # of a day" (Wikipedia). B6 (ours): a cat that wakes and stretches a little longer, like the span. Line 12: "1,991 M"
+    # or "36,830 WIRES". Line 13 still: PAKUTASO No. 76833 (portrait, looking up at the cables) or No. 76733 / 76734 (the
+    # span at night), "free for both commercial and non-commercial use" (ideas.md Nov 27 23:00; the site's terms in
+    # its Nov 27 02:00 entry): look before use; otherwise an AI picture. No flags, logos or writing; no faces.
+    status: todo
+    file: buildit-akashi-sdB.mp4
+    shots: >-
+      Shot 1 (0-5 s): macro on top of a giant bridge tower, thousands of thin shiny steel wires run side by side over a
+      huge grooved steel saddle and a ring of machines squeezes them together into one thick round cable more than a
+      metre across, workers seen from behind on a catwalk beside it, close-up. Shot 2 (5-10 s): in the dark before dawn
+      two bare steel bridge towers stand alone in a wide sea strait with no cables and no road between them, the sea
+      floor shakes, the water trembles and the gap between the two towers slowly opens a little wider, wide aerial.
+      Shot 3 (10-15 s): time-lapse, a steel truss road deck grows out piece by piece from two giant towers under the
+      hanging cables until the two halves meet over the middle of the strait and lock together, wide aerial. Shot 4
+      (15-20 s): in a dark factory a glowing orange river of molten glass slides onto a long bath of liquid silver metal
+      and spreads out flat and smooth by itself, stretching away into the distance as a shining ribbon, slow push-in.
+      Shot 5 (20-25 s): the finished suspension bridge at sunset, a big cargo ship glides under the middle of its very
+      long span, cars stream across the deck and the tower lights come on, people seen from behind on a seaside park
+      lawn watching, wide aerial. Shot 6 (25-30 s): funny slow motion, a sleepy ginger cat wakes on a sofa and stretches
+      its front legs and back out longer and longer until its paws push a cup of tea and the TV remote off the far end
+      of the sofa, a dog watching.

@@ -7515,3 +7515,38 @@ Checked, nothing new
   [HSE, Tower crane slew brakes](https://www.hse.gov.uk/safetybulletins/tower-crane-slew-brakes.htm),
   [Wikipedia, Akashi Kaikyo Bridge](https://en.wikipedia.org/wiki/Akashi_Kaikyo_Bridge)
 - Higgsfield past Nov 28: not searched this hour (the last runs found nothing; pictures only from tomorrow).
+
+## 2026-11-28 13:00 PT (hourly runner, cloud run)
+
+Free sources (new to these notes: FLUX.1 [schnell] by API, a picture route with no browser, like Cloudflare's)
+- Together AI: its model page still heads "FLUX.1 [schnell] Free", "Free endpoint for the SOTA open-source image
+  generation model", but the same page now says "This model is not available on Together's Serverless API." under a
+  "Launching soon" box ("We'll email you when the endpoint goes live"; no date but "© 2026"): not a source today. A
+  DEV Community post whose title promises free FLUX on Together in 2026 has an unrelated body: not a source.
+- NVIDIA build: FLUX.1 [schnell] runs as a trial, "The trial service is governed by the NVIDIA API Trial Terms of
+  Service", called with an NVIDIA_API_KEY; "This model is ready for commercial use"; its sizes include 768x1344 (a
+  tall, nearly 9:16 frame); no quota or rate limit on the page (updated 2025-06-13). Ours: a candidate for build
+  stills only after the owner makes a key and reads the trial terms (unread here; a trial may be for evaluation
+  only), and after a look at the model's own licence (the page also cites a Llama 2 licence, so it is unclear there).
+- Puter.js: FLUX.1 [schnell] with "no API keys or setup required", but user-pays: "users cover their own AI usage
+  through their Puter account", "FLUX.1 [schnell] costs $0.0027 per image": not free for us (we would be the user).
+  [Together AI, FLUX.1 [schnell]](https://together.ai/models/flux-1-schnell),
+  [NVIDIA build, FLUX.1 [schnell]](https://build.nvidia.com/black-forest-labs/flux_1-schnell.md),
+  [Puter, FLUX.1 [schnell]](https://developer.puter.com/ai/black-forest-labs/flux-schnell/),
+  [DEV Community](https://dev.to/build996/together-ai-free-api-run-llama-33-deepseek-r1-and-flux-image-generation-for-free-in-2026-19of)
+
+Checked, nothing new
+- Two sound lists new to these notes are no use: Kontentino's "trending TikTok sounds right now" calls itself a
+  "(Weekly Update)" but is dated Apr 27 2026 (Djo's "End of Beginning", 6.3M videos, on top): stale, skip it.
+  Radaar's "most popular TikTok sounds ... this week" has no date and no list in its body. The trend searches gave
+  only pages already here (Virlo's November page, SocialPilot, Gelato, Sprout, Later); Spotify Wrapped still has only
+  the Official Charts and Techloy pages (no confirmed date); the record search gave Tianjin 117's lift and the
+  Huajiang bridge (both here) and an AOL title saying the Huajiang bridge was "Named One of the 'Greatest Places of
+  2026'" (unread; the list is not named): a peg for build 93 only if the main chat wants one.
+  [Kontentino](https://www.kontentino.com/blog/trending-tiktok-sounds-right-now/),
+  [Radaar](https://www.radaar.io/resources-121/blog-388/what-are-the-most-popular-tiktok-sounds-everyone-is-using-this-week-16843/),
+  [AOL](https://www.aol.com/worlds-tallest-bridge-cut-travel-164623343.html)
+- Build 116's new pair (queue.yml akashi-A/B; B4 teases 117, float glass) is written from the Nov 27 00:00 and
+  07:00 entries and the Nov 28 12:00 Wikipedia line: this run's fetches of Wikipedia, PBS, Structurae and Pilkington
+  went unanswered, so nothing on the bridge was read again.
+- Higgsfield past Nov 28: not searched this hour (the last runs found nothing; pictures only from tomorrow).
