@@ -7636,3 +7636,50 @@ Checked, nothing new
 - Trend and feature searches gave only pages already here (Virlo's November pages, SocialPilot, Gelato, Later, Made on
   YouTube of Sep 23). The Army Corps of Engineers' photo pages come back only as Wayback copies and its old digital
   library only in a 2016 UNT web archive; its live pictures are on DVIDS (in these notes): no new source.
+
+## 2026-11-28 15:00 PT (hourly runner, cloud run)
+
+Free sources (new to these notes: the open video models since September; none of them is free for us)
+- aiwiki's "Best open-weight video models" ("Updated: 2026-11-19") lists three new since Sep 1, and none has a free
+  hosted way named: Pika H3 Flex, LoRA adapters for MiniMax H3 (Hugging Face repo of Oct 29; "480p and 768p, 5 to 15
+  s, stereo audio", tested "on a single H100 with 80 GB"; 1080p and up "only through its hosted service"); Hyperflow
+  H3 by Video Rebirth, an 8-step LoRA for H3 (repo of Sep 17; its card says the weights are not licensed in the EU,
+  UK, South Korea or US without separate authorization); and Apple's FastFrames-L, 14B on Wan2.1 (repo of Nov 16;
+  "Research purposes only; no commercial exploitation or use in a product"). The two H3 add-ons fall under the
+  "MiniMax H3 Community License", like H3 itself (out for us since August): nothing to use.
+- The same page's text-to-video board (AA-Video-T2V v2.1): Wan 3.0 1174 (no open weights), Utopai X 1168 ("based on
+  MiniMax H3"), MiniMax H3 at 768p 1159, Dreamina Seedance 2.5 1156, Hyperflow H3 1154. Ours: Seedance 2.5 is 18
+  points off the top, so the clips already in ai-media (45 jobs done in queue.yml) stay our best footage after
+  tonight; a production run that wants motion should reuse one of them before trying a weaker free model.
+  emergent.sh's "Elo rankings" story (Nov 14 2026) names no model at all: skip it.
+  [aiwiki, upd. Nov 19 2026](https://aiwiki.ai/wiki/best_open_weight_video_models),
+  [emergent.sh, Nov 14 2026](https://emergent.sh/news/best-ai-video-models-2026-elo-rankings)
+- Google's free picture tools (new to these notes; for after Jan 13, when Higgsfield's 2K picture window closes): the
+  Gemini app with no paid plan has "Image generation with Nano Banana 2" but not "Redo images with Nano Banana Pro"
+  nor "Video generation"; its limits are "Standard limits" with no number, and "Your limit refreshes every five hours
+  until you reach your weekly limit" (Google's Gemini Apps limits page, undated; it says nothing on watermarks or
+  commercial use). ImageFX and Whisk are no longer separate tools: PicLumen (Jul 27 2026) says Google shut the
+  standalone ImageFX on April 30 2026 and merged it, Whisk and Flow into Google Flow (positioniseverything, Sep 8
+  2026: announced in February 2026; neither page is Google's). So Google's free pictures and clips are the Gemini app
+  and Flow's 50 credits a day (in these notes since the Nov 23 entries); both need the owner's Google sign-in in a
+  browser, and the owner reads Google's terms before anything goes into monetized posts.
+  [Google, Gemini Apps limits](https://support.google.com/gemini/answer/16275805?hl=en-GB),
+  [PicLumen, Jul 27 2026](https://www.piclumen.com/blog/google-imagefx-review/),
+  [positioniseverything, Sep 8 2026](https://www.positioniseverything.net/google-whisk-nano-banana-and-veo-3-1-whats-free-and-how-to-use-them/)
+
+Checked, nothing new
+- Trend and feature searches gave only pages already here: Virlo's November page, Gelato, SocialPilot, SocialBee,
+  Hootsuite, Kapwing's and NewEngen's 2025 pages; Made on YouTube 2026 and YouTube's Custom Feeds (Sep 23);
+  Instagram's 90-minute "Features" test and Edits' audio links; stackinfluence's November news; Metricool's TikTok
+  timeline. Spotify Wrapped 2026: still only the Official Charts and Techloy pages, no confirmed date.
+- Billboard's TikTok Top 50 (new to these notes: Billboard's weekly chart of the most popular songs on TikTok in the
+  US): the searches did not return this week's chart (only past No. 1 stories and the chart's video category), so no
+  sound to name; a later run can read the chart page itself.
+- Interesting Engineering's "best viral videos ... this week" is a 2024 page (its metadata says 2024-06-12) under a
+  "this week" title: stale, skip it.
+- Record openings: the Huajiang and Danjiang bridges again (here); seen as titles only: SCMP on record-breaking bridges
+  in eastern China, and Interesting Engineering on the Qinglongmen Grand Bridge's main-span closure: no peg now.
+  [Billboard, TikTok Top 50 videos](https://www.billboard.com/vcategory/tiktok-top-50/),
+  [Interesting Engineering](https://interestingengineering.com/videos/what-are-the-best-viral-videos-on-interesting-engineering-this-week),
+  [SCMP](https://www.scmp.com/economy/china-economy/article/3358219/record-breaking-bridges-eastern-china-boost-port-and-railway-connections),
+  [Interesting Engineering, Qinglongmen](https://interestingengineering.com/videos/chinas-qinglongmen-grand-bridge-achieves-main-span-closure)
