@@ -29,10 +29,11 @@ levels:
     color: "#FF9D5C"
     shot: 3.2                         # both towers with their shades shut against the sun (the hook ends on three bare glass towers)
     still: 4.0
+    flash_dim: 0.25                   # the cream shades fill the flash: darken it so the white stamp and the boss name read
     en: {world: "ABU DHABI", boss: "THE DESERT SUN", sub: "GLASS OFFICES  ·  NO DARK GLASS", unlocked: "THE AL BAHAR TOWERS",
-         stamp: "BAKED OFFICES", chips: [["2", "TOWERS"], ["2,000", "UMBRELLAS"], ["~50%", "OF THE HEAT STOPPED"]]}
+         stamp: "BAKED OFFICES", chips: [["2", "TOWERS"], ["2,000", "UMBRELLAS"], ["~50%", "HEAT STOPPED"]]}
     ar: {world: "أبوظبي", boss: "شمس الصحرا", sub: "مكاتب زجاج  ·  بدون زجاج غامق", unlocked: "أبراج البحر",
-         stamp: "مكاتب أفران", chips: [["2", "برجين"], ["2,000+", "مظلة"], ["~50%", "من حر الشمس"]]}
+         stamp: "مكاتب أفران", chips: [["2", "برجين"], ["2,000+", "مظلة"], ["~50%", "من الحر توقفه"]]}
   - kit: rainvortex
     music: ondol
     color: "#6FE0C0"
