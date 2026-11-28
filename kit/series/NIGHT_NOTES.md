@@ -2799,3 +2799,7 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
 - Message, push notification, the two short cuts and the two thumbnails went to the owner at 14:21 PT (top of the
   message: sm07 overdue, sm05 to sm07 never uploaded, no desk round scheduled, the Arabic Buffer allowance);
   claude/build-it-4-minute-show.md has episode 8 in its table.
+- Seen after the pushes (Actions list): [skip ci] kept the Post workflow from starting (no "Post episodes" run for
+  ca11744), but "pages build and deployment" still ran for every one of these commits, so Pages gets media/sm08-*.mp4
+  anyway. The Pages host itself is not reachable from the run's shell (the proxy answers 403 for falak-labs.github.io),
+  so only the raw links were checked; not retried.
