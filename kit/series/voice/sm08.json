@@ -3,9 +3,9 @@
  "model": "eleven_v4",
  "tempo": 1.1168,
  "gap": 0.35,
- "duration": 60.893,
- "words": 167,
- "words_per_sec": 2.74,
+ "duration": 61.17,
+ "words": 169,
+ "words_per_sec": 2.76,
  "lines": [
   {
    "line": 1,
@@ -194,715 +194,725 @@
   {
    "line": 4,
    "start": 12.899,
-   "end": 22.283,
-   "text": "Level one. Jeddah. You want a tower a thousand meters tall, but the ground is soft rock full of seashells, and up top the wind can blow ten times faster.",
+   "end": 22.489,
+   "text": "Level one. Jeddah. You're building a tower a thousand meters tall, but the ground is soft rock full of seashells, and up top the wind can blow ten times faster.",
    "words": [
     {
      "w": "Level",
-     "start": 13.041,
-     "end": 13.256
+     "start": 13.034,
+     "end": 13.249
     },
     {
      "w": "one.",
-     "start": 13.399,
-     "end": 13.936
+     "start": 13.392,
+     "end": 13.84
     },
     {
      "w": "Jeddah.",
-     "start": 14.151,
-     "end": 14.619
+     "start": 14.019,
+     "end": 14.502
     },
     {
-     "w": "You",
-     "start": 14.751,
-     "end": 14.823
+     "w": "You're",
+     "start": 14.628,
+     "end": 14.771
     },
     {
-     "w": "want",
-     "start": 14.894,
-     "end": 14.966
+     "w": "building",
+     "start": 14.914,
+     "end": 15.057
     },
     {
      "w": "a",
-     "start": 15.038,
-     "end": 15.109
+     "start": 15.093,
+     "end": 15.129
     },
     {
      "w": "tower",
-     "start": 15.288,
-     "end": 15.467
+     "start": 15.201,
+     "end": 15.487
     },
     {
      "w": "a",
-     "start": 15.575,
-     "end": 15.682
+     "start": 15.559,
+     "end": 15.774
     },
     {
      "w": "thousand",
-     "start": 15.754,
-     "end": 16.112
+     "start": 15.845,
+     "end": 16.203
     },
     {
      "w": "meters",
-     "start": 16.184,
-     "end": 16.47
+     "start": 16.275,
+     "end": 16.49
     },
     {
      "w": "tall,",
-     "start": 16.542,
-     "end": 16.936
+     "start": 16.562,
+     "end": 17.126
     },
     {
      "w": "but",
-     "start": 17.043,
-     "end": 17.115
+     "start": 17.162,
+     "end": 17.197
     },
     {
      "w": "the",
-     "start": 17.187,
-     "end": 17.258
+     "start": 17.269,
+     "end": 17.341
     },
     {
      "w": "ground",
-     "start": 17.402,
-     "end": 17.545
+     "start": 17.52,
+     "end": 17.699
     },
     {
      "w": "is",
-     "start": 17.652,
-     "end": 17.76
+     "start": 17.806,
+     "end": 17.914
     },
     {
      "w": "soft",
-     "start": 17.903,
-     "end": 18.046
+     "start": 17.985,
+     "end": 18.272
     },
     {
      "w": "rock",
-     "start": 18.118,
-     "end": 18.333
+     "start": 18.343,
+     "end": 18.558
     },
     {
      "w": "full",
-     "start": 18.476,
-     "end": 18.619
+     "start": 18.702,
+     "end": 18.845
     },
     {
      "w": "of",
-     "start": 18.691,
-     "end": 18.763
+     "start": 18.881,
+     "end": 18.917
     },
     {
      "w": "seashells,",
-     "start": 18.834,
-     "end": 19.571
+     "start": 18.988,
+     "end": 19.749
     },
     {
      "w": "and",
-     "start": 19.619,
-     "end": 19.667
+     "start": 19.785,
+     "end": 19.821
     },
     {
      "w": "up",
-     "start": 19.739,
-     "end": 19.81
+     "start": 19.893,
+     "end": 19.964
     },
     {
      "w": "top",
-     "start": 19.882,
-     "end": 20.097
+     "start": 20.036,
+     "end": 20.322
     },
     {
      "w": "the",
-     "start": 20.312,
-     "end": 20.383
+     "start": 20.501,
+     "end": 20.573
     },
     {
      "w": "wind",
-     "start": 20.455,
-     "end": 20.598
+     "start": 20.645,
+     "end": 20.788
     },
     {
      "w": "can",
-     "start": 20.67,
-     "end": 20.741
+     "start": 20.86,
+     "end": 20.931
     },
     {
      "w": "blow",
-     "start": 20.813,
-     "end": 21.028
+     "start": 21.003,
+     "end": 21.218
     },
     {
      "w": "ten",
-     "start": 21.171,
-     "end": 21.314
+     "start": 21.289,
+     "end": 21.504
     },
     {
      "w": "times",
-     "start": 21.494,
-     "end": 21.673
+     "start": 21.576,
+     "end": 21.862
     },
     {
      "w": "faster.",
-     "start": 21.744,
-     "end": 22.389
+     "start": 21.934,
+     "end": 22.65
     }
    ]
   },
   {
    "line": 5,
-   "start": 22.597,
-   "end": 30.953,
+   "start": 22.803,
+   "end": 31.159,
    "text": "Level two. Dubai. You want a silver ring with no columns inside, and its windows are Arabic writing, so not one is a plain square.",
    "words": [
     {
      "w": "Level",
-     "start": 22.757,
-     "end": 23.044
+     "start": 22.963,
+     "end": 23.249
     },
     {
      "w": "two.",
-     "start": 23.187,
-     "end": 23.545
+     "start": 23.393,
+     "end": 23.751
     },
     {
      "w": "Dubai.",
-     "start": 23.867,
-     "end": 24.584
-    },
-    {
-     "w": "You",
-     "start": 24.718,
+     "start": 24.073,
      "end": 24.79
     },
     {
+     "w": "You",
+     "start": 24.924,
+     "end": 24.996
+    },
+    {
      "w": "want",
-     "start": 24.861,
-     "end": 24.933
+     "start": 25.067,
+     "end": 25.139
     },
     {
      "w": "a",
-     "start": 25.004,
-     "end": 25.076
+     "start": 25.21,
+     "end": 25.282
     },
     {
      "w": "silver",
-     "start": 25.148,
-     "end": 25.434
+     "start": 25.354,
+     "end": 25.64
     },
     {
      "w": "ring",
-     "start": 25.506,
-     "end": 25.721
+     "start": 25.712,
+     "end": 25.927
     },
     {
      "w": "with",
-     "start": 25.828,
-     "end": 25.936
+     "start": 26.034,
+     "end": 26.142
     },
     {
      "w": "no",
-     "start": 26.007,
-     "end": 26.151
+     "start": 26.213,
+     "end": 26.357
     },
     {
      "w": "columns",
-     "start": 26.222,
-     "end": 26.58
+     "start": 26.428,
+     "end": 26.786
     },
     {
      "w": "inside,",
-     "start": 26.652,
-     "end": 27.297
+     "start": 26.858,
+     "end": 27.503
     },
     {
      "w": "and",
-     "start": 27.333,
-     "end": 27.368
+     "start": 27.539,
+     "end": 27.574
     },
     {
      "w": "its",
-     "start": 27.44,
-     "end": 27.583
+     "start": 27.646,
+     "end": 27.789
     },
     {
      "w": "windows",
-     "start": 27.655,
-     "end": 28.013
+     "start": 27.861,
+     "end": 28.219
     },
     {
      "w": "are",
-     "start": 28.121,
-     "end": 28.228
+     "start": 28.326,
+     "end": 28.434
     },
     {
      "w": "Arabic",
-     "start": 28.3,
-     "end": 28.586
+     "start": 28.506,
+     "end": 28.792
     },
     {
      "w": "writing,",
-     "start": 28.658,
-     "end": 29.088
+     "start": 28.864,
+     "end": 29.294
     },
     {
      "w": "so",
-     "start": 29.159,
-     "end": 29.302
+     "start": 29.365,
+     "end": 29.508
     },
     {
      "w": "not",
-     "start": 29.41,
-     "end": 29.517
+     "start": 29.616,
+     "end": 29.723
     },
     {
      "w": "one",
-     "start": 29.661,
-     "end": 29.876
+     "start": 29.867,
+     "end": 30.081
     },
     {
      "w": "is",
-     "start": 29.947,
-     "end": 30.019
+     "start": 30.153,
+     "end": 30.225
     },
     {
      "w": "a",
-     "start": 30.09,
-     "end": 30.162
+     "start": 30.296,
+     "end": 30.368
     },
     {
      "w": "plain",
-     "start": 30.27,
-     "end": 30.377
+     "start": 30.475,
+     "end": 30.583
     },
     {
      "w": "square.",
-     "start": 30.449,
-     "end": 31.093
+     "start": 30.655,
+     "end": 31.299
     }
    ]
   },
   {
    "line": 6,
-   "start": 31.266,
-   "end": 39.462,
+   "start": 31.472,
+   "end": 39.668,
    "text": "Level three. Abu Dhabi. The desert sun bakes your glass offices, and dark glass leaves them gloomy, with the lights on at noon.",
    "words": [
     {
      "w": "Level",
-     "start": 31.421,
-     "end": 31.708
+     "start": 31.627,
+     "end": 31.914
     },
     {
      "w": "three.",
-     "start": 31.851,
-     "end": 32.487
+     "start": 32.057,
+     "end": 32.693
     },
     {
      "w": "Abu",
-     "start": 32.701,
-     "end": 32.916
+     "start": 32.907,
+     "end": 33.122
     },
     {
      "w": "Dhabi.",
-     "start": 32.988,
-     "end": 33.487
+     "start": 33.194,
+     "end": 33.693
     },
     {
      "w": "The",
-     "start": 33.597,
-     "end": 33.669
+     "start": 33.803,
+     "end": 33.874
     },
     {
      "w": "desert",
-     "start": 33.74,
-     "end": 34.027
+     "start": 33.946,
+     "end": 34.233
     },
     {
      "w": "sun",
-     "start": 34.17,
-     "end": 34.456
+     "start": 34.376,
+     "end": 34.662
     },
     {
      "w": "bakes",
-     "start": 34.6,
-     "end": 34.886
+     "start": 34.806,
+     "end": 35.092
     },
     {
      "w": "your",
-     "start": 34.958,
-     "end": 35.03
+     "start": 35.164,
+     "end": 35.235
     },
     {
      "w": "glass",
-     "start": 35.173,
-     "end": 35.316
+     "start": 35.379,
+     "end": 35.522
     },
     {
      "w": "offices,",
-     "start": 35.459,
-     "end": 36.068
+     "start": 35.665,
+     "end": 36.274
     },
     {
      "w": "and",
-     "start": 36.176,
-     "end": 36.319
+     "start": 36.382,
+     "end": 36.525
     },
     {
      "w": "dark",
-     "start": 36.391,
-     "end": 36.605
+     "start": 36.597,
+     "end": 36.811
     },
     {
      "w": "glass",
-     "start": 36.785,
-     "end": 36.964
+     "start": 36.991,
+     "end": 37.17
     },
     {
      "w": "leaves",
-     "start": 37.035,
-     "end": 37.25
+     "start": 37.241,
+     "end": 37.456
     },
     {
      "w": "them",
-     "start": 37.358,
-     "end": 37.465
+     "start": 37.564,
+     "end": 37.671
     },
     {
      "w": "gloomy,",
-     "start": 37.501,
-     "end": 38.074
+     "start": 37.707,
+     "end": 38.28
     },
     {
      "w": "with",
-     "start": 38.172,
-     "end": 38.316
+     "start": 38.378,
+     "end": 38.522
     },
     {
      "w": "the",
-     "start": 38.352,
-     "end": 38.387
+     "start": 38.557,
+     "end": 38.593
     },
     {
      "w": "lights",
-     "start": 38.459,
-     "end": 38.674
+     "start": 38.665,
+     "end": 38.88
     },
     {
      "w": "on",
-     "start": 38.746,
-     "end": 38.817
+     "start": 38.951,
+     "end": 39.023
     },
     {
      "w": "at",
-     "start": 38.889,
-     "end": 39.032
+     "start": 39.095,
+     "end": 39.238
     },
     {
      "w": "noon.",
-     "start": 39.211,
-     "end": 39.605
+     "start": 39.417,
+     "end": 39.811
     }
    ]
   },
   {
    "line": 7,
-   "start": 39.775,
-   "end": 47.343,
-   "text": "Final level. Singapore. You want a waterfall inside an airport, with no river, and falling water splashes everybody.",
+   "start": 39.981,
+   "end": 47.615,
+   "text": "Final level. Singapore. You want a waterfall inside an airport, with no river, and a straight drop would splash everybody.",
    "words": [
     {
      "w": "Final",
-     "start": 39.853,
-     "end": 40.14
+     "start": 40.031,
+     "end": 40.318
     },
     {
      "w": "level.",
-     "start": 40.211,
-     "end": 40.802
+     "start": 40.462,
+     "end": 41.026
     },
     {
      "w": "Singapore.",
-     "start": 40.981,
-     "end": 41.7
+     "start": 41.205,
+     "end": 41.924
     },
     {
      "w": "You",
-     "start": 41.769,
-     "end": 41.913
+     "start": 42.002,
+     "end": 42.073
     },
     {
      "w": "want",
-     "start": 41.984,
-     "end": 42.056
+     "start": 42.145,
+     "end": 42.289
     },
     {
      "w": "a",
-     "start": 42.092,
-     "end": 42.128
+     "start": 42.324,
+     "end": 42.359
     },
     {
      "w": "waterfall",
-     "start": 42.199,
-     "end": 42.772
+     "start": 42.431,
+     "end": 43.004
     },
     {
      "w": "inside",
-     "start": 42.844,
-     "end": 43.274
+     "start": 43.077,
+     "end": 43.435
     },
     {
      "w": "an",
-     "start": 43.345,
-     "end": 43.417
+     "start": 43.541,
+     "end": 43.649
     },
     {
      "w": "airport,",
-     "start": 43.703,
-     "end": 44.062
+     "start": 43.9,
+     "end": 44.259
     },
     {
      "w": "with",
-     "start": 44.133,
-     "end": 44.277
+     "start": 44.366,
+     "end": 44.508
     },
     {
      "w": "no",
-     "start": 44.348,
-     "end": 44.563
+     "start": 44.581,
+     "end": 44.724
     },
     {
      "w": "river,",
-     "start": 44.635,
-     "end": 45.029
+     "start": 44.795,
+     "end": 45.19
     },
     {
      "w": "and",
-     "start": 45.136,
-     "end": 45.279
+     "start": 45.297,
+     "end": 45.368
     },
     {
-     "w": "falling",
-     "start": 45.351,
-     "end": 45.709
+     "w": "a",
+     "start": 45.44,
+     "end": 45.512
     },
     {
-     "w": "water",
-     "start": 45.852,
-     "end": 45.996
+     "w": "straight",
+     "start": 45.584,
+     "end": 45.87
     },
     {
-     "w": "splashes",
-     "start": 46.067,
-     "end": 46.64
+     "w": "drop",
+     "start": 45.941,
+     "end": 46.157
+    },
+    {
+     "w": "would",
+     "start": 46.263,
+     "end": 46.372
+    },
+    {
+     "w": "splash",
+     "start": 46.622,
+     "end": 46.872
     },
     {
      "w": "everybody.",
-     "start": 46.712,
-     "end": 47.5
+     "start": 46.945,
+     "end": 47.732
     }
    ]
   },
   {
    "line": 8,
-   "start": 47.657,
-   "end": 60.892,
+   "start": 47.928,
+   "end": 61.164,
    "text": "Four levels, and you never took the stairs. Your knees say thank you. You just beat the height, the shape, the desert sun and the splash, with three wings, a steel basket, two thousand umbrellas and a glass doughnut.",
    "words": [
     {
      "w": "Four",
-     "start": 48.265,
-     "end": 48.48
+     "start": 48.537,
+     "end": 48.752
     },
     {
      "w": "levels,",
-     "start": 48.623,
-     "end": 49.196
+     "start": 48.895,
+     "end": 49.468
     },
     {
      "w": "and",
-     "start": 49.268,
-     "end": 49.34
+     "start": 49.54,
+     "end": 49.611
     },
     {
      "w": "you",
-     "start": 49.411,
-     "end": 49.482
+     "start": 49.683,
+     "end": 49.755
     },
     {
      "w": "never",
-     "start": 49.697,
-     "end": 49.913
+     "start": 49.97,
+     "end": 50.184
     },
     {
      "w": "took",
-     "start": 49.985,
-     "end": 50.127
+     "start": 50.256,
+     "end": 50.399
     },
     {
      "w": "the",
-     "start": 50.163,
-     "end": 50.2
+     "start": 50.435,
+     "end": 50.471
     },
     {
      "w": "stairs.",
-     "start": 50.271,
-     "end": 50.772
+     "start": 50.543,
+     "end": 51.044
     },
     {
      "w": "Your",
-     "start": 50.96,
-     "end": 51.104
+     "start": 51.232,
+     "end": 51.375
     },
     {
      "w": "knees",
-     "start": 51.139,
-     "end": 51.391
+     "start": 51.411,
+     "end": 51.662
     },
     {
      "w": "say",
-     "start": 51.497,
-     "end": 51.605
+     "start": 51.769,
+     "end": 51.877
     },
     {
      "w": "thank",
-     "start": 51.748,
-     "end": 52.034
+     "start": 52.02,
+     "end": 52.307
     },
     {
      "w": "you.",
-     "start": 52.106,
-     "end": 52.349
+     "start": 52.378,
+     "end": 52.62
     },
     {
      "w": "You",
-     "start": 52.584,
-     "end": 52.607
+     "start": 52.855,
+     "end": 52.88
     },
     {
      "w": "just",
-     "start": 52.679,
-     "end": 52.823
+     "start": 52.951,
+     "end": 53.095
     },
     {
      "w": "beat",
-     "start": 52.93,
-     "end": 53.037
+     "start": 53.202,
+     "end": 53.309
     },
     {
      "w": "the",
-     "start": 53.073,
-     "end": 53.11
+     "start": 53.345,
+     "end": 53.381
     },
     {
      "w": "height,",
-     "start": 53.252,
-     "end": 53.673
+     "start": 53.524,
+     "end": 53.945
     },
     {
      "w": "the",
-     "start": 53.71,
-     "end": 53.746
+     "start": 53.981,
+     "end": 54.017
     },
     {
      "w": "shape,",
-     "start": 53.888,
-     "end": 54.371
+     "start": 54.16,
+     "end": 54.644
     },
     {
      "w": "the",
-     "start": 54.443,
-     "end": 54.516
+     "start": 54.715,
+     "end": 54.787
     },
     {
      "w": "desert",
-     "start": 54.587,
-     "end": 54.874
+     "start": 54.859,
+     "end": 55.145
     },
     {
      "w": "sun",
-     "start": 54.944,
-     "end": 55.231
+     "start": 55.217,
+     "end": 55.503
     },
     {
      "w": "and",
-     "start": 55.303,
-     "end": 55.518
+     "start": 55.575,
+     "end": 55.79
     },
     {
      "w": "the",
-     "start": 55.553,
-     "end": 55.589
+     "start": 55.826,
+     "end": 55.861
     },
     {
      "w": "splash,",
-     "start": 55.661,
-     "end": 56.306
+     "start": 55.933,
+     "end": 56.578
     },
     {
      "w": "with",
-     "start": 56.413,
-     "end": 56.52
+     "start": 56.685,
+     "end": 56.793
     },
     {
      "w": "three",
-     "start": 56.628,
-     "end": 56.735
+     "start": 56.9,
+     "end": 57.008
     },
     {
      "w": "wings,",
-     "start": 56.807,
-     "end": 57.308
+     "start": 57.079,
+     "end": 57.581
     },
     {
      "w": "a",
-     "start": 57.38,
-     "end": 57.452
+     "start": 57.652,
+     "end": 57.724
     },
     {
      "w": "steel",
-     "start": 57.596,
-     "end": 57.739
+     "start": 57.867,
+     "end": 58.01
     },
     {
      "w": "basket,",
-     "start": 57.811,
-     "end": 58.428
+     "start": 58.082,
+     "end": 58.7
     },
     {
      "w": "two",
-     "start": 58.499,
-     "end": 58.571
+     "start": 58.771,
+     "end": 58.843
     },
     {
      "w": "thousand",
-     "start": 58.786,
-     "end": 59.144
+     "start": 59.058,
+     "end": 59.416
     },
     {
      "w": "umbrellas",
-     "start": 59.216,
-     "end": 59.645
+     "start": 59.488,
+     "end": 59.918
     },
     {
      "w": "and",
-     "start": 59.789,
-     "end": 59.86
+     "start": 60.061,
+     "end": 60.133
     },
     {
      "w": "a",
-     "start": 59.896,
-     "end": 59.932
+     "start": 60.168,
+     "end": 60.204
     },
     {
      "w": "glass",
-     "start": 60.004,
-     "end": 60.362
+     "start": 60.276,
+     "end": 60.634
     },
     {
      "w": "doughnut.",
-     "start": 60.433,
-     "end": 61.078
+     "start": 60.706,
+     "end": 61.35
     }
    ]
   }
