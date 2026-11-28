@@ -1,0 +1,39 @@
+episode: sm08                     # Survival Mode 8: You vs Impossible (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-11-29
+video:
+  en: media/sm08-en.mp4
+  ar: media/sm08-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm08 after the YouTube uploads. No build run may take any target of this file off hold.
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-11-29T20:15:00Z"      # 12:15 PT Sun Nov 29; the full video goes public on YouTube at 10:00 PT
+  title: "A Tower One Kilometer Tall 🏗️ Survival Mode: You vs Impossible"
+  text: |
+    No columns. No river. No solid ground. 🏗️
+    Level 1: Jeddah. You want a tower a thousand meters tall, but the ground is soft rock full of seashells, so two hundred seventy piles go down as deep as a hundred five meters, and three wings hold up the middle like a tripod.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the height, the shape, the desert sun or the splash? 👇
+  tags:
+    tiktok: "#survival #engineering #jeddahtower #howitworks #learnontiktok"
+    instagram: "#survival #engineering #jeddahtower #howitworks #skyscraper"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-11-29T18:30:00Z"      # 10:30 PT Sun Nov 29 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "برج طوله كيلو كامل 🏗️ طور البقاء: أنت ضد المستحيل"
+  text:
+    default: |
+      بدون عمدان. بدون نهر. بدون أرض صلبة. 🏗️
+      المرحلة الأولى: جدة. تبي برج طوله كيلو كامل، وأرض جدة صخر لين مليان صدف، فتحط تحته ميتين وسبعين عمود، بعضها ينزل مية وخمسة متر، وثلاث أجنحة تسند النص.
+      باقي قدامك ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين كان بيغلبك أول: الارتفاع، الشكل، شمس الصحرا ولا الرذاذ؟ 👇
+    tiktok: |
+      بدون عمدان. بدون نهر. بدون أرض صلبة. 🏗️
+      المرحلة الأولى: جدة. تبي برج طوله كيلو كامل، وأرض جدة صخر لين مليان صدف، فتحط تحته ميتين وسبعين عمود، بعضها ينزل مية وخمسة متر، وثلاث أجنحة تسند النص.
+      باقي قدامك ثلاثة زعماء في الحلقة الكاملة.
+      مين كان بيغلبك أول: الارتفاع، الشكل، شمس الصحرا ولا الرذاذ؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #برج_جدة #السعودية #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #برج_جدة #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

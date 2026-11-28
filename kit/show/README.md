@@ -18,14 +18,20 @@ Episodes so far: `specs/sm01.yml` Zero Electricity (windtower, falaj, igloo, ond
 shibam, greatwall), `specs/sm05.yml` You vs the Sun (colosseum, stepwell, louvre, maraya; the first with the English
 lines read by J. Ballen: copy its `en:` and `ar:` blocks), `specs/sm06.yml` You vs the Sea (burjalarab, suez, pharos,
 barrier), `specs/sm07.yml` You vs Chores (dishwasher, washer, fridge, vacuum; the first whose worlds are rooms of a
-house, not places on a map). Never reuse a build.
+house, not places on a map), `specs/sm08.yml` You vs Impossible (jeddahtower, museum, albahar, rainvortex; the first
+whose four builds are eleven_v4 ones, so J. Ballen reads the whole English cut and the Arabic lines carry audio tags:
+copy its lines and its voice call for any episode made only of builds 96 on). Never reuse a build.
 
 Only v2 builds (`look: 2` in episodes.yml) fit: `build_show.py` cuts a build with its scene file `kit/episodes/<kit>.py`
 (the times of its four breaks and fixes, clean pictures for the cold open and the cards). The Seedance builds
 (`look: sd`, every build from 76 on except 96) have no scene file, so the show cannot use them until the builder
-learns to read `kit/episodes/<kit>_sd.json` + the voice file. After sm07 the Mansour group holds 15 v2 builds
-(every build from 96 to 108 was made in the v2 look; hagiasophia is left out: the show rule), and it grows for as long
+learns to read `kit/episodes/<kit>_sd.json` + the voice file. After sm08 the Mansour group holds 17 v2 builds
+(every build from 96 to 114 was made in the v2 look; hagiasophia is left out: the show rule), and it grows for as long
 as the daily builds stay v2. Leave out a build that posts as a build on the episode's own day or later.
+Two kinds of v2 build are in the stock. Builds up to 75 (taipei and petronas are the last two free ones): English by
+Easton, Arabic by Mansour on eleven_multilingual_v2. Builds from 96 on: English by J. Ballen, Arabic by Mansour on
+eleven_v4, lines with [audio tags]; `build_show.py` cuts them the same way (sm08 was the first to use them). Four
+builds of ONE kind give one narrator all through; mix the kinds only when an idea needs it (the two old ones).
 
 ## 1. Pick four builds
 - One idea that makes them one fight: an enemy (heat, water, gravity, time, ...) or a place.
@@ -51,7 +57,8 @@ language `world`, `boss`, `sub`, `unlocked`, `stamp` (one or two words: it is st
 thumbnail) and three `chips` (a number, then a label; numbers and units in Latin letters in both languages, because
 the big number is drawn with the Latin font). Every number must come from the build's own checked script.
 Per language: `chip`, `ribbon`, `ribbon_icon` (see `layout.ICON`; draw a new icon there when the idea needs one, as
-`rock`, `flat` and `down` were for sm03, `umbrella` for sm05, `shortcut` and `lighthouse` for sm06, `hand` and `broom` for sm07), `no_icons` (three), `result_label` / `result_value` (the joke row on the
+`rock`, `flat` and `down` were for sm03, `umbrella` for sm05, `shortcut` and `lighthouse` for sm06, `hand` and `broom` for sm07,
+`column` and `tower` (a small skyline) for sm08), `no_icons` (three), `result_label` / `result_value` (the joke row on the
 results card), `emph` (caption words to light up, written exactly as in the line: "والريح", not "الريح") and `cues`.
 `shot` / `still` (seconds into the build; optional, per level or inside `en:` / `ar:` when the two hooks differ): the
 cold open, the thumbnail and the short's boss flashes show each world from `shot`, the level card's backdrop is
@@ -63,7 +70,8 @@ the build's clearest picture instead, even its problem (the storm pushing the se
 thumbnail column sits behind the title, so a picture whose subject is high or low in the frame shows best.
 A world that is mostly white (sm07's washing machine close up) swallows the white stamp and the captions of its flash:
 give that level `flash_dim: 0.28` (it darkens the flashes only, not the thumbnail) and take its `still` from a moment
-where the machine is small on a dark wall, or the level card turns pale.
+where the machine is small on a dark wall, or the level card turns pale. A pale subject on a dark sky needs it too
+(sm08's Al Bahar towers, cream shades under the white stamp: `flash_dim: 0.25`).
 Arabic level card: a boss name that ends in a letter with a deep tail (ج ح ع ي) runs into the sub line under it, so
 keep that sub shorter than the name (sm06: "الموج" over "كله بحر"); look at the four cards before the long render.
 Dots under the name do the same (sm07: the ي of "الغسيل" and the ب of "الغبار" met a long sub and a shadda in it).
@@ -84,16 +92,21 @@ now (voices.yml, Nov 23): English is J. Ballen on eleven_v4 (about 850 character
 such as `[playful]`, `[amused]`, `[proudly]`, `[chuckles]`: they are performed, never shown), Arabic is Mansour (about
 600 characters). The `model` input only changes the Arabic: it keeps Mansour on eleven_multilingual_v2, the model of
 the v2 builds inside the episode and of the closing lines `survivalpromosa`, so the narrator sounds the same all
-through (drop it once the episode's builds are eleven_v4 ones). The English closing lines in Ballen's voice are kit
-`survivalpromob` (`promo: survivalpromob` in the spec's `en:` block); inside the levels the v2 builds still play Easton.
+through. When all four builds are eleven_v4 ones (96 on; `"model"` in `series/voice/<kit>_ar_sa.json` says which), leave
+the `model` input EMPTY: Mansour then reads the lines on eleven_v4 like the builds, and each Arabic line starts with one
+audio tag like the English ones (sm08: 779 characters with the tags; only the three closing lines stay on the older
+model). The English closing lines in Ballen's voice are kit `survivalpromob` (`promo: survivalpromob` in the spec's
+`en:` block); inside the levels the builds up to 75 still play Easton, the builds from 96 on play Ballen.
 Check both with Whisper small (`/home/claude/tts/asr/sherpa-onnx-whisper-small`; if missing, download
 `sherpa-onnx-whisper-small.tar.bz2` from the k2-fsa/sherpa-onnx GitHub release `asr-models`, 639 MB, and unpack it there):
 `python3 -I tools/check_en_voice.py series/voice/<id>` (only number formats may differ: "one" -> "1") and
 `python3 -I tools/check_ar_voice.py series/voice/<id>_ar_sa` (no weak lines). A misread word: reword that line and
 dispatch again with `langs=en force=true` (or `langs=ar force=true model=eleven_multilingual_v2`); only the changed
-lines are recorded again.
+lines are recorded again. Whisper is run on the voice file, which is sped up to the builds' pace (about x1.1), and
+Ballen swallows small words: when only a little word differs ("would" heard "with", "a" heard "to"), run
+Whisper on the line's own take first (`series/voice/<id>_lines/L07.mp3`, natural speed) before spending a retake.
 
-## 4. Build (about 25 minutes for the four cuts on 2 CPUs)
+## 4. Build (about 25 minutes for the four cuts on 2 CPUs; Nov 28: 16 minutes with the two languages side by side)
 ```
 cd kit
 python3 show/build_show.py <id> en <work> full          # fetch prep thumb audio stills video mux qa copy

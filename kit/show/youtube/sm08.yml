@@ -1,0 +1,51 @@
+# What YouTube shows for Survival Mode 8: You vs Impossible. show/handoff.py turns this into the upload sheet.
+date: 2026-11-29                 # the Pacific day it goes public
+chapters:
+  en: ["No columns. No river. No solid ground.", "Level 1: the Jeddah Tower vs the height", "Level 2: the Museum of the Future vs the shape",
+       "Level 3: the Al Bahar Towers vs the desert sun", "Final level: the Rain Vortex vs the splash", "Results"]
+  ar: ["بدون عمدان ولا نهر ولا أرض صلبة", "المرحلة الأولى: برج جدة والارتفاع", "المرحلة الثانية: متحف المستقبل والشكل",
+       "المرحلة الثالثة: أبراج البحر وشمس الصحرا", "المرحلة الأخيرة: شلال المطر والرذاذ", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs Impossible 🏗️ The 1 km Jeddah Tower + 3 More"
+    desc: |
+      No columns. No river. No solid ground. Four levels, four buildings that sound impossible, and you beat them with three wings, a steel basket, two thousand umbrellas and a glass doughnut.
+
+      {chapters}
+
+      Every level is a real building: in Jeddah they are building a tower a thousand meters tall, on 270 piles that go down as deep as 105 meters into soft rock full of seashells.
+      Dubai's Museum of the Future is a silver ring with no columns inside: 2,400 steel beams cross like a basket, and robot arms shaped its 1,024 panels one at a time.
+      Abu Dhabi's Al Bahar Towers open two thousand umbrellas that stop about half the sun's heat, and the Rain Vortex in Singapore's airport falls 40 meters through a glass roof, fed by rain.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "A Tower One Kilometer Tall 🏗️ Survival Mode: You vs Impossible"
+    desc: |
+      Level 1 of 4: Jeddah. You want a tower a thousand meters tall on soft rock full of seashells, so 270 piles go down as deep as 105 meters and three wings hold up the middle like a tripod.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs Impossible".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد المستحيل 🏗️ برج جدة ومتحف المستقبل وأبراج البحر"
+    desc: |
+      بدون عمدان. بدون نهر. بدون أرض صلبة. أربع مراحل وأربع مباني تحسبها مستحيلة، وأنت تغلبها بثلاث أجنحة وسلة حديد وألفين مظلة ودونات زجاج.
+
+      {chapters}
+
+      كل مرحلة مبنى حقيقي: في جدة قاعدين يبنون برج طوله كيلو كامل، وتحته ميتين وسبعين عمود، بعضها ينزل مية وخمسة متر في صخر لين مليان صدف.
+      ومتحف المستقبل في دبي خاتم فضي بدون ولا عمود جوا: ألفين وأربع مية عارضة حديد متشابكة مثل السلة، وألواحه ألف وأربعة وعشرين لوح، شكّلتها أذرع روبوت لوح لوح.
+      وأبراج البحر في أبوظبي تفتح أكثر من ألفين مظلة توقف تقريباً نص حر الشمس، وشلال المطر في مطار سنغافورة ينزل أربعين متر من فتحة في سقف زجاج، ومويته من المطر.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "برج طوله كيلو كامل 🏗️ طور البقاء: أنت ضد المستحيل"
+    desc: |
+      المرحلة الأولى من أربع: جدة. تبي برج طوله كيلو كامل فوق صخر لين مليان صدف، فتحط تحته ميتين وسبعين عمود، بعضها ينزل مية وخمسة متر، وثلاث أجنحة تسند النص.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد المستحيل".
+      #Shorts #هندسة #طور_البقاء
