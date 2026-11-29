@@ -98,7 +98,18 @@
   {"key": "ep101-sprinkler-ar", "id": "LrcihM4_KxE", "channel": "Kef Tenbeni", "at": "2026-11-29T16:29Z"},
   {"key": "ep102-albahar-ar", "id": "ih7mRYhj7WY", "channel": "Kef Tenbeni", "at": "2026-11-29T16:29Z"},
   {"key": "ep103-bubblewrap-ar", "id": "zQiOi4qIN6E", "channel": "Kef Tenbeni", "at": "2026-11-29T16:29Z"},
-  {"key": "ep104-gcans-ar", "id": "iQAdo0itcZU", "channel": "Kef Tenbeni", "at": "2026-11-29T16:29Z"}
+  {"key": "ep104-gcans-ar", "id": "iQAdo0itcZU", "channel": "Kef Tenbeni", "at": "2026-11-29T16:29Z"},
+  {"key": "ep105-brooklyn-ar", "id": "XlKwGDkvWis", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "ep106-riyadhmetro-ar", "id": "ubF2JVX-bhI", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "ep107-chairlift-ar", "id": "6SXO_ha34D0", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "ep108-resurfacer-ar", "id": "yuVrkuyoevM", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "ep109-eastgate-ar", "id": "J_jQP5OVW5s", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "ep110-bahrainwtc-ar", "id": "GiFDdN_X0xQ", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "ep111-pinlock-ar", "id": "fQ-LCN3Uv50", "channel": "Kef Tenbeni", "at": "2026-11-29T16:34Z"},
+  {"key": "sm06-ar-full", "id": "2XnPN2O2yTM", "channel": "Kef Tenbeni", "at": "2026-11-29T16:39Z"},
+  {"key": "sm06-ar-short", "id": "EjcimIjbdOk", "channel": "Kef Tenbeni", "at": "2026-11-29T16:39Z"},
+  {"key": "sm07-ar-full", "id": "yKWQ1xBtXsA", "channel": "Kef Tenbeni", "at": "2026-11-29T16:39Z"},
+  {"key": "sm07-ar-short", "id": "RHh8LUxSXIY", "channel": "Kef Tenbeni", "at": "2026-11-29T16:39Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
