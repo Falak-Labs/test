@@ -5,6 +5,5 @@ E | e1 | Can I have a coffee, please?
 E | e2 | With milk, no sugar.
 E | e3 | Can I have the check, please?
 E | wn | It's not soo-gar.
-E | ws | Shuh... ger.
 E | ww | Sugar.
 E | es | No sugar, please.

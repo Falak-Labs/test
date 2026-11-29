@@ -52,9 +52,9 @@ def situation(L, loc):
     y("wi", C["wi"], "wintro", common=True, scene="word", seg=n, pre=0.55, fx="whoosh")
     if W.get("not"):
         e("wn", W["not"], "wnot", scene="word", seg=n, pre=0.25)
-    e("ws", W["slow"], "wslow", scene="word", seg=n, pre=0.35, parts=len(W["parts"]))
+    e("ww", W["full"] + ".", "wslow", scene="word", seg=n, pre=0.35, parts=len(W["parts"]), slow=True, cuts=W.get("cuts"))
     y("rep", C["rep"], "wrep", common=True, scene="word", seg=n, pre=0.25)
-    gap("wturn", "ws", scene="word", seg=n, fx="ticks")
+    gap("wturn", "slow", scene="word", seg=n, fx="ticks")
     e("ww", W["full"] + ".", "wwhole", scene="word", seg=n, pre=0.12, fx="ding")
     e("es", E["sent"]["en"], "wsent", scene="word", seg=n, tr=D["sent"]["ar"], hot=E["sent"].get("hot", []), pre=0.45)
     y("st", D["sent"], "wtr", scene="word", seg=n, en=E["sent"]["en"], hot=E["sent"].get("hot", []), pre=0.25)
