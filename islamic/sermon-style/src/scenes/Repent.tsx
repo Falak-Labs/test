@@ -374,7 +374,8 @@ export const StepsClose: React.FC<SceneProps> = ({f, a, b, cue}) => {
         <path d={`M 360 ${G - 230} L 520 ${G - 230}`} stroke={C.red} strokeWidth={3} strokeDasharray="10 8" opacity={0.6} />
       </g>
       <Figure x={240} y={G} s={1.0} pose={pray > 0.5 && open < 0.5 ? 'bow' : 'stand'} color={pray > 0.5 ? WARM : C.line} o={1 - 0.4 * dim} />
-      <Orb x={240} y={G - 140} r={6} o={pray * (1 - 0.7 * dim)} />
+      {/* the light sits at the chest (the heart), never above the head */}
+      <Orb x={242} y={G - 57} r={5} o={pray * (1 - 0.7 * dim)} />
     </g>
   );
 };
