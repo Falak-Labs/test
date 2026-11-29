@@ -1,0 +1,69 @@
+{
+ "model": "klein4b",
+ "items": [
+  {
+   "group": "souk_ma",
+   "name": "souk_ma",
+   "w": 768,
+   "h": 1344,
+   "seed": 151,
+   "prompt": "A lively Moroccan souk street in the old medina of Fes, market stalls with pyramids of colourful spices, hanging brass lamps, stacks of painted tagine pots and leather babouche slippers, woven baskets of oranges and olives, a wooden lattice roof with sunbeams, terracotta walls, warm daylight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "street_ma",
+   "name": "street_ma",
+   "w": 768,
+   "h": 1344,
+   "seed": 161,
+   "prompt": "A sunny street in a Moroccan city, a small red taxi car parked at the kerb, pink terracotta buildings with green tiled roofs and arched doorways, tall palm trees, a clear blue sky, warm morning light, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "airport_ma",
+   "name": "airport_ma",
+   "w": 768,
+   "h": 1344,
+   "seed": 171,
+   "prompt": "The bright departure hall of a modern Moroccan airport, a high white ceiling with geometric Moroccan lattice patterns, large windows with a view of a plane on the tarmac, rows of seats, a luggage trolley with suitcases, potted palms, a polished floor, daylight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "home_ma",
+   "name": "home_ma",
+   "w": 768,
+   "h": 1344,
+   "seed": 181,
+   "prompt": "A cosy Moroccan living room salon, low sofas with colourful cushions along the walls, a round brass tea table with a silver teapot and tea glasses, zellige mosaic tiles on the lower wall, a carved wooden arch, a patterned Berber rug, warm lamp light and sunlight from a window, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "souk_pa",
+   "name": "souk_pa",
+   "w": 768,
+   "h": 1344,
+   "seed": 152,
+   "prompt": "A lively market street in the old city of Nablus in Palestine, pale limestone arches and a vaulted stone roof with sunbeams, stalls with sacks of spices, zaatar and olives, trays of knafeh and baklava sweets, bars of olive oil soap, hanging embroidered cushions and scarves, warm daylight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "street_pa",
+   "name": "street_pa",
+   "w": 768,
+   "h": 1344,
+   "seed": 162,
+   "prompt": "A sunny street in a Palestinian city on a hill, a yellow taxi car parked at the kerb, pale limestone buildings with arched windows and small balconies, an olive tree and flower pots, green hills in the distance, a clear blue sky, warm morning light, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "airport_pa",
+   "name": "airport_pa",
+   "w": 768,
+   "h": 1344,
+   "seed": 172,
+   "prompt": "The bright departure hall of a modern airport, a high ceiling with warm wooden beams, large windows with a view of a plane on the tarmac, rows of seats, a luggage trolley with suitcases, potted olive trees, a polished pale stone floor, daylight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  },
+  {
+   "group": "home_pa",
+   "name": "home_pa",
+   "w": 768,
+   "h": 1344,
+   "seed": 182,
+   "prompt": "A cosy Palestinian family living room, a sofa with red and black cross-stitch embroidered cushions, a low wooden table with a brass coffee pot, small coffee cups and a plate of dates, a window with a view of olive trees on a hill, a patterned rug, a pale stone wall, warm lamp light, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos, no screens"
+  }
+ ]
+}
