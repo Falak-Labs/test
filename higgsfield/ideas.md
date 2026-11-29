@@ -9101,8 +9101,8 @@ Checked, nothing new
 
 ## 2026-11-29 13:00 PT (hourly runner, cloud run)
 
-Builds (facts for LINEUP 124 and 125, the next two builds with no facts in these notes; neither LINEUP line names
-sources)
+Builds (facts for LINEUP 124-127, the next four builds with no facts in these notes; none of their LINEUP lines names
+sources; 126 and 127 were added after this entry's first push)
 - 124, the black box (new to these notes: no flight-recorder build here or in episodes.yml; cover question "Why is the
   black box orange?"). There are two, a flight data recorder and a cockpit voice recorder, "typically installed in the
   tail of the plane" (NPR, 2014; PBS NewsHour, Mar 26 2014: an "unpressurized compartment in the tail"), because the
@@ -9195,6 +9195,67 @@ sources)
   [TED-Ed, Jul 2022](https://www.ted.com/talks/charles_wallace_and_sajan_saini_why_a_sausage_can_do_what_your_gloves_cannot),
   [TrendHunter, Feb 13 2010](https://www.trendhunter.com/trends/sausage-as-iphone-stylus),
   [Embedded Computing Design, Jan 14 2021](https://embeddedcomputing.com/home-page/the-royal-air-force-and-the-invention-of-the-modern-touch-screen)
+- 126, GPS in your phone (new to these notes: the GPS lines here are about drones, a bridge and a tunnel; LINEUP asks
+  to tell it from the phone in the hand). The satellites: "31" (Britannica), "roughly 31 operational spacecraft" at
+  "about 20,200 kilometres" (MakeTechEasier, Jul 21 2026; Plus, Feb 13 2019: "32 ... but the exact number varies";
+  24 plus spares is the design: Physics Today, May 2002, read only in part, and Ohio State, Mar 2017), each with "one
+  or more very stable atomic clocks", sending "the transmission time and position of the satellite" (Physics Today).
+  The phone times the trip and multiplies by the speed of light (Britannica): one satellite puts you somewhere on "a
+  sphere" (Britannica), and a message 0.06 seconds old means 18,000 km away (Plus). Three give the point and the
+  fourth solves for "the time t on its clock" (Physics Today), the phone's own clock (LINEUP's "four give one point"
+  holds; Plus calls the fourth "error correction"). Why the timing matters: "a timing error of a single microsecond
+  translates into a positional error of about 300 metres" (MakeTechEasier). Relativity: speed makes the satellites'
+  clocks about "7 microseconds per day" slower, weaker gravity "45 microseconds per day" faster, net "about 38
+  microseconds per day" fast (Ohio State; MakeTechEasier and Plus agree), and uncorrected the error grows "about 10
+  kilometers each day" (Ohio State; Physics Today "more than 11 km"); so the clocks are "adjusted by this 'factory
+  offset' before launch" (Physics Today), made to "tick" at "a slower frequency" (Ohio State). How soon it would go
+  wrong differs (Ohio State: a fix "false after only 2 minutes"; MakeTechEasier: "a couple of hours"), so a script
+  says only that within a day the map would be kilometres off. Accuracy: "5 to 10 meters" for a hand-held receiver
+  (Ohio State); no page read covers phones' help from towers or Wi-Fi. The first satellite flew in 1977 (Physics
+  Today; MakeTechEasier: NTS-2, with the first caesium clock in orbit), for the US Air Force (Plus) and Defense
+  Department (Ohio State). Build-It use (our reading): hook "Your phone finds you by listening to clocks flying
+  20,000 kilometres overhead."; break1, a phone has no window to look out of: how does it know which street you are
+  on?; fixes, each satellite keeps calling out the time and where it is; the phone hears how late each call arrives,
+  and late means far (light covers 300 m in a millionth of a second); one satellite gives a ball of possible places,
+  three cross at one point; break, the phone's own clock is a little off, and a millionth of a second wrong is 300 m
+  wrong; fix, a fourth satellite, which the phone uses to correct its own clock; break, the satellites' clocks gain
+  38 millionths of a second a day, as Einstein worked out (a fast clock runs slow, a clock far from Earth's pull runs
+  fast); fix, they are set to tick slower before launch; line 12 "38" (millionths of a second a day) or "10 km"; tag,
+  one dry line (your phone uses Einstein to find a coffee). Satellites plain with no flags or names, Einstein unseen
+  (no real faces), the phone with no logo and an invented map.
+  [Britannica, How does GPS work](https://britannica.com/story/how-does-gps-work),
+  [Ohio State, Pogge, Mar 2017](https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps),
+  [MakeTechEasier, Jul 21 2026](https://maketecheasier.com/gps-needs-einstein-relativity/),
+  [Plus Magazine, Feb 13 2019](https://plus.maths.org/content/recognising-place-gps-has-our-lives),
+  [Physics Today, May 2002](https://physicstoday.aip.org/features/relativity-and-the-global-positioning-system)
+- 127, the golf ball's dimples (new to these notes; cover question "Why does a golf ball have dimples?"). A smooth
+  ball goes "about half as far" (Scientific American, Jan 5 2004; NZ Herald: "only half the distance"; Penn State, Jun
+  17 2007: dimpled balls "can travel nearly twice as far"; no page gives yards or metres): the air leaves the back of
+  a smooth ball early, and the wide, low-pressure wake behind it pulls it back (Penn State, Scientific American,
+  ScienceABC). Dimples stir the thin layer of air next to the ball into a turbulent one that clings on longer, so the
+  wake shrinks: "The ball pays a skin friction penalty, but gains a pressure drag advantage" (Penn State); a dimpled
+  ball has "about half the drag of a smooth ball" (Scientific American). Backspin gives "about one half of a golf
+  ball's lift" and the dimples the other half (Scientific American; ScienceABC and Mental Floss agree). "Most golf
+  balls have between 300 and 500 dimples", average depth "about 0.010 inch" (Scientific American; NZ Herald: "around
+  0.25 millimetres"), and 0.001 inch more or less "can produce a radical change" in the flight (Scientific American).
+  History: "golfers discovered that their old golf balls went farther than the new, smooth ones" (Penn State); "the
+  more a ball got nicked and damaged, the further it would travel" (Mental Floss, Sep 15 2021); the smooth "gutty" of
+  gutta-percha came in 1848, and in 1905 "the Englishman William Taylor patented the now-familiar dimple pattern"
+  (ScienceABC; Penn State: made with dimples "by 1905"; NZ Herald credits a late-1800s ball with "a dotted, uneven
+  surface"), so a script says "by 1905". Lines to borrow: "use the air against itself", "a sort of glove of air
+  around the ball" (Gizmodo, Aug 9 2010). Build-It use (our reading): hook "A perfectly smooth golf ball would fly
+  only about half as far."; break1, a ball hit hard slows down fast in the air: what is pulling it back?; fixes, the
+  air peels off the back early and leaves a big, low-pressure wake that drags the ball back; dimples stir a thin
+  layer of air into tiny swirls that hug the ball longer, so the wake is small; backspin lifts it, with the dimples
+  helping; the history, battered old balls flew farther than new smooth ones, so makers dented them on purpose; line
+  12 "300-500" (dimples) or "2x"; tag, one dry line (the one sport where a dented ball is the better ball). Balls
+  plain white with no brand, hands and clubs only, no players' faces.
+  [Scientific American, Jan 5 2004](https://www.scientificamerican.com/article/how-do-dimples-in-golf-ba/),
+  [Penn State, Jun 17 2007](https://www.psu.edu/news/research/story/probing-question-how-do-dimples-make-golf-balls-travel-farther),
+  [ScienceABC](https://www.scienceabc.com/sports/golf-balls-dimpled-reason-speed-air-aerodynamic-drag.html),
+  [Mental Floss, Sep 15 2021](https://www.mentalfloss.com/science/physics/why-golf-balls-have-dimples),
+  [Gizmodo, Aug 9 2010](https://gizmodo.com/why-golf-balls-have-dimples-5606110),
+  [NZ Herald](https://nzherald.co.nz/sport/golf/golf-dimples-made-game-smooth-sailing/SDMDFIYRMUHFH7IOVZT5XUAIKU)
 
 Free sources
 - DailySounds, licence now read (the 12:00 entry's lead). Its licence and terms pages ("Last updated November 5,
@@ -9233,6 +9294,7 @@ Checked, nothing new
 - Free AI pictures and free stock video: searches returned pages already here (Coverr, Uppbeat, Magnific, Krea,
   WaveSpeed, Dreamina) and two listings not read (Upsampler's no-sign-up generator, Inkfox AI).
 - Not read: PopSci's 2010 sausage-stylus page (the link now opens another page), noWiKnow's (its archive is gone) and
-  Wikipedia's Touchscreen page (it needed a permission nobody was there to give).
-- Not read yet, for a later run: contrails (still), and facts for LINEUP 126-129 (GPS, golf ball dimples, the
-  undersea internet cable, tap to pay) and 132-133 (manhole covers, the parachute's hole).
+  Wikipedia's Touchscreen page (it needed a permission nobody was there to give); Santa Clara University's GPS page
+  (it redirects to an archive copy, not followed).
+- Not read yet, for a later run: contrails (still), and facts for LINEUP 128-129 (the undersea internet cable, tap to
+  pay) and 132-133 (manhole covers, the parachute's hole).
