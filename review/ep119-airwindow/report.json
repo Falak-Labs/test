@@ -1,0 +1,235 @@
+{
+ "slug": "ep119-airwindow",
+ "kit": "airwindow",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Two nearly new jets broke apart in midair because of their windows.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how can a window tear a plane open?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Jets fly where the air is too thin to breathe, so the cabin is pumped full of air.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But each flight stretches the metal, and metal stretched over and over cracks, like a paper clip.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So engineers put a whole plane in a giant water tank and pumped it up and down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Why water? Squeezed air holds so much energy, a bursting cabin would explode.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "Water can't be squeezed, so a crack only leaks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "After about three thousand flights, real and pretend, it split open.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "It stayed in one piece, so they saw where the crack began: at a window's sharp corner.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a car airbag.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A sharp corner piles all the stretch into one spot, so the metal tears there. Round windows spread it out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In 1958, the Comet came back with rounded windows and flew people across the Atlantic.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a round airplane window yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Seventy years of round windows, and your window seat still faces a wall.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.47,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "7/191",
+   "mix_lines_off": [
+    "L 1 2 diff  | Two nearly new jets broke apart in mid-air because of their windows.",
+    "L 4 2 diff  | But each flight stretches the metal, and metal stretched over and over cracks, like a paperclip.",
+    "L 8 2 diff  | After about 3,000 flights, real and pretend, it's split open.",
+    "L14 1 diff  | 70 years of round windows and your window seat still faces a wall."
+   ],
+   "size_mb": 12.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "طائرتان جديدتان تحطّمتا في الجو بسبب نوافذهما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "فكيف تُسقط نافذةٌ طائرة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الطائرة تطير حيث الهواء خفيف جدًا، لذلك يضخّون الهواء داخلها لنتنفس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "لكن كل رحلة تشدّ المعدن، والشدّ المتكرر يشققه مثل مشبك الورق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لذلك وضعوا طائرة كاملة في حوض ماء ضخم، وملؤوها وأفرغوها مرارًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "لماذا الماء؟ لأن الهواء المضغوط لو انفلت، لانفجرت الطائرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "أما الماء فلا ينضغط، فالشق يسرّب الماء فقط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "وبعد نحو ثلاثة آلاف رحلة، انشقت الطائرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "وبقيت قطعة واحدة، فرأوا أن الشق بدأ عند زاوية نافذة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، ففي المرة القادمة نبني الوسادة الهوائية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الزاوية الحادة تجمع الشدّ في نقطة صغيرة، فيتمزق المعدن هناك. أما النافذة المستديرة فتوزّعه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وبعد أربع سنوات، عادت الطائرة بنوافذ مستديرة، وعبرت المحيط بالركاب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، لقد صنعتَ نافذة الطائرة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "سبعون عامًا من النوافذ المستديرة، ومقعد النافذة ما زال أمام جدار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.93,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.3,
+   "cover": true
+  }
+ }
+}

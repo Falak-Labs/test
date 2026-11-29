@@ -1,0 +1,7 @@
+airwindow_ar_sa: 78.92s, 2368 frames
+cover out/airwindow_ar_sa/cover.png: ['نافذة', 'الطائرة'] (frame 0 of the video)
+video done in 413s
+audio done
+final out/airwindow_ar_sa/airwindow_ar_sa_final.mp4
+QA  duration 78.93s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2368
+QA sheet out/airwindow_ar_sa/qa_sheet.png
