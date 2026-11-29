@@ -24,6 +24,7 @@ ap.add_argument("--tail", type=float, default=2.5, help="seconds after the last 
 ap.add_argument("--bed", default="")
 ap.add_argument("--bed-under", type=float, default=15.5)
 ap.add_argument("--duck", type=float, default=5.0)
+ap.add_argument("--extra", default="", help="silence added after listed lines on top of their natural pause, like 2:0.5,14:0.4")
 ap.add_argument("--keep", type=int, default=0, help="use only the first N lines of the take; the rest is cut off")
 a = ap.parse_args()
 os.makedirs(a.out, exist_ok=True)
@@ -37,6 +38,7 @@ if a.keep and a.keep < len(lines):
     dropped_next = lines[a.keep]   # first line left out: the take is cut in the pause before it
     lines = lines[:a.keep]
 want = {int(k): float(v) for k, v in (p.split(":") for p in a.gaps.split(",") if p.strip())}
+extra_after = {int(k): float(v) for k, v in (p.split(":") for p in a.extra.split(",") if p.strip())}
 
 # --- cut points between lines (middle of the silence), then rebuild with longer pauses
 pieces, shifts, t_cut_prev = [], [], 0.0
@@ -68,7 +70,7 @@ for i in range(len(lines) - 1):
     e, s = lines[i]["end"], lines[i + 1]["start"]
     c, gap = quiet_cut(e, s)
     target = max(a.min_gap, want.get(i + 1, 0.0))
-    cuts.append((c, max(0.0, target - gap)))
+    cuts.append((c, max(0.0, target - gap) + extra_after.get(i + 1, 0.0)))
 start0 = max(0.0, lines[0]["start"] - 0.08)
 seg_from = start0
 out = [np.zeros(int(a.lead * SR))]

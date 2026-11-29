@@ -27,7 +27,9 @@ const EndCard: React.FC<{card: NonNullable<Episode['card']>; layout: Layout}> = 
   const f = useCurrentFrame();
   const o = life(f, card.from, card.to, 14, 16);
   if (o <= 0) return null;
-  const size = layout.w > layout.h ? 36 : 46;
+  // the longest line must fit the frame's width (vertical frames are narrow): marks above and below letters take no room
+  const longest = Math.max(...card.lines.map((l) => l.replace(/[\u064B-\u065F\u0670\u06D6-\u06ED\u0640]/g, '').length));
+  const size = Math.min(layout.w > layout.h ? 36 : 46, Math.floor((layout.w * 0.88) / (longest * 0.385)));
   return (
     <div style={{position: 'absolute', left: 0, width: layout.w, top: layout.headY - size * 1.9, direction: 'rtl', opacity: o,
       display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6,
