@@ -1,0 +1,35 @@
+episode: 116
+date: 2026-11-30
+video:
+  en: media/ep116-akashi-en.mp4
+  ar: media/ep116-akashi-ar.mp4
+hold: [en.youtube, ar.youtube]    # both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat
+studio: 1
+en:
+  at: "2026-12-01T00:00:00Z"    # 16:00 PT Mon Nov 30, after 115 (115's line 10 promises it)
+  title: "Akashi Kaikyo Bridge: The Bridge an Earthquake Made Longer 🌉"
+  text: |
+    An earthquake made this bridge a meter longer… before it was even done. 🌉
+    In January 1995 only the two towers of Japan's Akashi Kaikyo Bridge stood in the sea, and the quake moved them about a meter apart. They were built for far bigger quakes, and each tower hides 20 swinging weights that push back against typhoon winds. Each of the two main cables is over a meter thick, almost 37,000 wires, and the road can stretch up to 2 m in a single hot day. The twist: the road wasn't hung yet, so they simply made the main span one meter longer: 1,991 m, the world's longest for almost 24 years.
+    Would you drive across it on a windy day? 👇
+  next: "glass that floats on melted metal 🪟"
+  seo: "How the Akashi Kaikyo Bridge works: a suspension bridge across Japan's Akashi Strait between Kobe and Awaji Island, opened on 5 April 1998. Its towers rise about 283 m above the sea. The January 1995 Great Hanshin earthquake moved the towers, the only parts built at the time, so the central span was increased by about 1 m to 1,991 m, the longest span in the world until 2022. It was designed for earthquakes up to magnitude 8.5 and for very strong winds, and each tower holds 20 tuned mass dampers that swing against the sway. Its two main cables are 112 cm thick with 36,830 wires each, about 300,000 km of wire in all, enough to circle the Earth about 7.5 times, and the deck can expand by up to 2 m over a day as it heats."
+  tags:
+    tiktok: "#japan #bridge #engineering #howitworks #learnontiktok"
+    instagram: "#japan #bridge #earthquake #engineering #howitworks"
+    youtube: "#japan #bridge #engineering"
+ar:
+  at:
+    default: "2026-11-30T20:00:00Z"    # Instagram 12:00 PT Mon Nov 30 = 23:00 Riyadh, after 115 (09:00 PT)
+    tiktok: "2026-11-30T23:30:00Z"     # 15:30 PT: 3 h after 115's Arabic TikTok (12:30 PT)
+  title: "جسر أكاشي كايكيو: الجسر اللي طوّله زلزال 🌉"
+  text: |
+    زلزال طوّل هالجسر متر كامل... قبل لا يخلص! 🌉
+    في يناير ١٩٩٥ ما كان واقف من جسر أكاشي كايكيو في اليابان إلا البرجين في البحر، والزلزال بعّدهم عن بعض حوالي متر. البرجين مبنيين لزلازل أقوى بكثير، وكل برج مخبّي داخله عشرين ثقل يتمرجح عكس الريح عشان يهدّي رياح الأعاصير. وكل واحد من الكيبلين الكبار أعرض من متر وفيه قريب ٣٧ ألف سلك، والطريق يتمدد لين مترين في يوم حار واحد. والمفاجأة: الطريق ما كان معلّق للحين، فبس طوّلوا الجسر متر: ١٩٩١ متر بين البرجين، أطول جسر معلّق بالعالم قريب ٢٤ سنة!
+    تقطعه بالسيارة في يوم فيه هوا قوي؟ 👇
+  next: "زجاج يطفو على معدن ذايب 🪟"
+  seo: "كيف يشتغل جسر أكاشي كايكيو: جسر معلّق فوق مضيق أكاشي في اليابان بين كوبي وجزيرة أواجي، انفتح في ٥ أبريل ١٩٩٨. برجينه طولهم حوالي ٢٨٣ متر فوق البحر. زلزال هانشين في يناير ١٩٩٥ حرّك البرجين، وكانوا الشي الوحيد المبني وقتها، فطوّلوا المسافة اللي بينهم حوالي متر وصارت ١٩٩١ متر، أطول مسافة بين برجين جسر بالعالم لين ٢٠٢٢. الجسر مصمم لزلازل لين قوة ٨٫٥ ورياح قوية مرة، وفي كل برج عشرين ثقل يتمرجح عكس الهزّة. والكيبلين الرئيسيين سماكة كل واحد ١١٢ سانتي وفيه ٣٦٨٣٠ سلك، ومجموع الأسلاك حوالي ٣٠٠ ألف كيلو، تلف الأرض حوالي سبع مرات ونص، والطريق يتمدد لين مترين في اليوم من الحرارة."
+  tags:
+    tiktok: "#اليابان #جسر #هندسة #كيف_يشتغل #تعلم_على_التيك_توك"
+    instagram: "#اليابان #جسور #زلزال #هندسة #معلومات"
+    youtube: "#اليابان #جسر #هندسة"
