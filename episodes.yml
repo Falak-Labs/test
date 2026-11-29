@@ -100,8 +100,8 @@ episodes:
   - {slug: ep93-huajiang, kit: huajiang, look: sd, retired: true}
   - {slug: ep96-handwarmer, kit: handwarmer, look: 2, retired: true}
   - {slug: ep97-museum, kit: museum, look: 2, retired: true}
-  - {slug: ep98-rainvortex, kit: rainvortex, look: 2}
-  - {slug: ep99-noodles, kit: noodles, look: 2}
+  - {slug: ep98-rainvortex, kit: rainvortex, look: 2, retired: true}
+  - {slug: ep99-noodles, kit: noodles, look: 2, retired: true}
   - {slug: ep100-jeddahtower, kit: jeddahtower, look: 2}
   - {slug: ep101-sprinkler, kit: sprinkler, look: 2}
   - {slug: ep102-albahar, kit: albahar, look: 2}
