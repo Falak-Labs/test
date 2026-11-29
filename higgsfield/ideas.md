@@ -7683,3 +7683,122 @@ Checked, nothing new
   [Interesting Engineering](https://interestingengineering.com/videos/what-are-the-best-viral-videos-on-interesting-engineering-this-week),
   [SCMP](https://www.scmp.com/economy/china-economy/article/3358219/record-breaking-bridges-eastern-china-boost-port-and-railway-connections),
   [Interesting Engineering, Qinglongmen](https://interestingengineering.com/videos/chinas-qinglongmen-grand-bridge-achieves-main-span-closure)
+
+## 2026-11-28 16:00 PT (hourly runner, cloud run)
+
+Candidate builds (new to LINEUP and these notes; this run's page reads worked)
+- A heat pump, the machine that heats a house with the cold air outside (both channels, a winter build; the machine
+  only, no energy politics): "a heat pump transfers heat rather than converting it from a fuel like combustion heating
+  systems" and "can deliver up to three times more heat energy to a home than the electrical energy it consumes"
+  (energy.gov); "for units with a COP of 5, 5 kilowatt hours (kWh) of heat are transferred for every kWh of
+  electricity supplied" (NRCan). The cycle: outdoors the "liquid refrigerant in the outside coil removes heat from the
+  air and evaporates into a gas" (energy.gov), since "Even when it's really cold out, there is still some amount of
+  heat energy in the air" (Energy Star) and "the heat content of air at -18°C equates to 85% of the heat contained at
+  21°C" (NRCan); then "the gas refrigerant can be pressurized, which raises the temperature" (Energy Star), and "The
+  indoor coil releases heat from the refrigerant as it condenses back into a liquid" (energy.gov). Breaks and fixes on
+  the pages: "moisture in the air passing over the outside coil will condense and freeze on it" and "This frost
+  buildup decreases the efficiency of the coil"; to defrost, "the reversing valve switches the device to the cooling
+  mode" and the outdoor fan is "shut off in order to reduce the amount of heat needed to melt the frost", a cycle that
+  "can be initiated every 30, 60 or 90 minutes" (NRCan). In deeper cold "the ability of the heat pump to absorb heat
+  also drops": COPs "typically" 2.0 to 5.4 at 8°C, "1.1 to 3.7" at -8°C, and a lowest working temperature that "For
+  newer models ... can range from between -15°C to -25°C", below which "a supplemental system must be used" (electric
+  elements, or "a furnace or boiler") (NRCan). The same valve "can change the direction of the refrigerant flow for
+  cooling mode" (energy.gov), so in summer the box cools the house. History: in 1852 "Lord Kelvin describes the theory
+  underlying heat pumps" (Wikipedia; ASHRAE: William Thomson "described the concept of a “heat pump,” for heating a
+  house"), and "Peter von Rittinger develops and builds the first heat pump" (Wikipedia, dated 1855-1857), for salt
+  production in Austria (ASHRAE: 1855; his own page: "In 1856 he recognized the principle" while working on "the
+  evaporation of salt brine": a script says "the 1850s"); one built "in 1937/38 to replace the wood stoves in the City
+  Hall of Zurich", and Geneva's city hall has been heated by one since 1928 "to this day" (Wikipedia). No page read
+  names the first air-source heat pump in a home. Check before a line uses them: Penn State's "approximately 50%" less
+  electricity than resistance heating came only through a summary; NRCan's booklet shows no date. A chain (breaks
+  marked "ours" are ours): A1 (ours, from "removes heat from the air"), a thermal view at night, a frosty box beside a
+  snowy house blows out air colder than the night while the house glows warm; A2 (ours), a cold room where a glowing
+  electric heater barely helps; A3, macro, cold liquid in an outdoor coil boils into gas in freezing air; A4 (ours),
+  the gas is still far too cold to warm a room; A5, a compressor squeezes it and it glows hot in the thermal view, the
+  indoor coil warms the room; A6, frost creeps over the outdoor coil until the fan blows through ice; B1, the valve
+  flips, the outdoor fan stops and the frost drips away; B2, a bitter night far below -15°C, the box straining and the
+  house cooling; B3, a backup heater clicks on beside it; B5 (ours), a snowy street at dusk, a humming box beside
+  every house; B6 (ours), funny slow motion, a man in shorts seen from behind stands in front of the outdoor box in
+  winter hoping for warm air and gets a freezing blast, his hair frosting white. Line 12: "85%" (air at -18°C) or "3X"
+  (energy.gov). No brand names or logos on the units.
+  [energy.gov, Air-Source Heat Pumps](https://www.energy.gov/energysaver/air-source-heat-pumps),
+  [ENERGY STAR, How does a heat pump work?](https://www.energystar.gov/products/ask-the-experts/how-does-heat-pump-work),
+  [Penn State Extension, Heat Pump Basics](https://extension.psu.edu/heat-pump-basics),
+  [Natural Resources Canada, Heating and Cooling With a Heat Pump](https://natural-resources.canada.ca/energy-efficiency/energy-star/heating-cooling-heat-pump),
+  [Wikipedia, Heat pump](https://en.wikipedia.org/wiki/Heat_pump),
+  [Wikipedia, Peter von Rittinger](https://en.wikipedia.org/wiki/Peter_von_Rittinger),
+  [ASHRAE, Air-Conditioning and Refrigeration Chronology](https://www.ashrae.org/File%20Library/About/Mission%20and%20Vision/ASHRAE%20and%20Industry%20History/Air-Conditioning-and-Refrigeration-Chronology.pdf)
+- The bridge that sprays its own de-icer before the ice comes (both channels, a winter build; not the road salt of the
+  Nov 25 10:00 entry): "bridge decks usually freeze sooner than the adjoining pavement" (Maryland, Apr 2005), so some
+  bridges carry "an automated system consisting of pumps, piping and nozzles" and "a computer that has an algorithm to
+  determine when adverse conditions have occurred" (Colorado DOT synthesis, Apr 2006); "The FAST system automatically
+  sprays de-icing material on the bridge when icing conditions are about to occur", with "surface and subsurface
+  sensors" in the shoulder near a road weather station (PennDOT, final report Aug 19 2011). "Upon activation, the
+  system energizes a motorized pump" and the nozzles are "individually controlled by solenoid valves" (Maryland).
+  History: in Germany "Some of these systems have been in operation since 1983"; Switzerland's A9 (1997) sprays "salt
+  brine" over "8.15 kilometers" (Colorado DOT). Breaks and fixes on the pages: "All parapet nozzles were consistently
+  blocked by snow during snow plowing operations" (Colorado DOT; the same bridge also had "68 flush mounted disk spray
+  nozzles" in the deck: ours, that those are the fix); "The salt brine was having an adverse effect on the plunger
+  disk" (PennDOT); potassium acetate "is compatible with stainless steel, not brass, aluminum or cast iron" (Alaska
+  DOT&PF, Jan 2007); "firing of the system when not required (6% of all events)" and "The system can be most effective
+  under frost conditions" (Maryland). Results: "a reduction in accidents of approximately 68%" (Minnesota) and
+  "approximately 40%" (Maryland's I-68) in the Colorado synthesis, but Maryland's own report (through a summary) found
+  its crash data too thin: check before a line uses either. Careful: the Minnesota system was on I-35W in Minneapolis,
+  the Mississippi River bridge that fell in August 2007; after the collapse the NTSB checked "whether the chemicals
+  used had any corrosive properties" of its "de-icing system installed on the bridge in 1997" ("other official reports
+  on the bridge said it was installed in 1999") (MPR News, AP, Aug 22 2007). So no script names or shows that bridge
+  or uses its 68%, and no line says the spray is harmless to steel: a generic bridge only, or the Swiss A9. A chain
+  (ours where marked): A1, night, discs set flush in an icy bridge deck spit fans of clear liquid across empty lanes;
+  A2, cars roll off a wet road onto a bridge glazed with frost and slow right down (no crash, no faces); A3, sensors
+  set in the road surface and a weather mast beside the bridge, a computer deciding; A4, a plow buries the side-wall
+  nozzles in snow; A5 (ours), disk nozzles set flush in the deck, the plow passing over them; A6 (PennDOT's line), the
+  brine wears out the valves' plunger disks; B1 (ours, from Alaska's line), potassium acetate fed through
+  stainless-steel parts; B2, the system sprays on a clear dry night for nothing (the 6%); B3 (ours, check: no fix
+  read), it waits for the deck sensor to agree with the weather mast; B5 (ours), a long bridge in falling snow, its
+  deck black and wet while the land on both sides is white, traffic flowing; B6 (ours), funny slow motion, a man's
+  lawn sprinkler comes on by itself on a frozen winter night and turns his front path into an ice rink as he steps out
+  with the bins. Line 12: "1983" (Germany) or "8.15 KM" (A9). No product names (Colorado's page names one), no logos
+  or road signs with writing.
+  [Maryland SHA / CERF, Apr 2005](https://www.roads.maryland.gov/OPR_Research/MD-03-SP208B4U-Freeze-Free-Automated-Anti-icing-System-I68-over-MD55-Report.pdf),
+  [Colorado DOT, Apr 2006](https://winter.codot.gov/programs/research/pdfs/2005/fast.pdf),
+  [PennDOT, Aug 2011](https://www.pa.gov/content/dam/copapwp-pagov/en/penndot/documents/research-planning-innovation/research-projects/fixed%20automated%20spray%20technology.pdf),
+  [Alaska DOT&PF, Jan 2007](https://dot.alaska.gov/creg/dev-csc/docs/200701%20Comprehensive%20Evaluation%20of%20Bridge%20Anti-Icing%20Technology.pdf),
+  [MPR News (AP), Aug 22 2007](https://www.mprnews.org/2007/08/22/bridgentsb/)
+
+Free sources (new to these notes)
+- Pexels and Pixabay by API, a route to real stock clips with no browser (new to these notes: the two APIs; the
+  libraries and their licences are in the Nov 23 21:55 and Nov 24 15:59 entries): "Anyone with a Pexels account can
+  request an API key, which you will receive instantly", and "By default, the API is rate-limited to 200 requests per
+  hour and 20,000 requests per month"; a video result lists its files with "file_type": "video/mp4", "width": 1080,
+  "height": 1920 and a "link" (the docs' own example is portrait); the rules: "make sure to show a prominent link to
+  Pexels" and "Always credit our photographers when possible" (the video search address and its portrait filter came
+  through a summary: check). Pixabay's key needs a login too; GET https://pixabay.com/api/videos/ returns large,
+  medium, small and tiny files (about 3840x2160 down to 960x540) with url, width, height and size, but no orientation
+  filter for video (read the width and height); "By default, you can make up to 100 requests per 60 seconds",
+  "requests must be cached for 24 hours", "Systematic mass downloads are not allowed", and for videos "we recommend
+  storing them on your server". Ours: the owner makes the two free keys once (a sign-in, so his step) and stores them
+  as repository secrets; a production run then searches on GitHub's runner and keeps the picked clip in ai-media, like
+  Fetch media (that workflow lets only Higgsfield's hosts through today, so this needs a small workflow change with
+  his OK). Use: real B-roll for B5-type "the real thing" shots and everyday builds (heat pumps, bridges in snow,
+  cranes), a few clips per build, never bulk; people only from behind or far away, and no logos.
+  [Pexels API documentation](https://www.pexels.com/api/documentation/?language=javascript),
+  [Pixabay API documentation](https://pixabay.com/api/docs/)
+- Meta Sound Collection (not for us), Meta's free music and sound effects: free, "commercial and non-commercial use,
+  but only in content on Meta's own products": "You may not perform, distribute, make available or otherwise use the
+  audio apart from Meta's products", so not on YouTube or TikTok (Lilach Bullock, Oct 25 2026, updated Nov 28 2026;
+  not Meta's own page). It needs a Facebook login at facebook.com/sound/collection and its terms accepted. Kill the
+  DJ's "over 14,000 royalty-free songs and sounds" gives no source; Meta's 2022 Reels song library was for "Carousel
+  Ads on Instagram Reels" only (MBW, Oct 6 2022). Ours: every Build-It cut goes to all three platforms, so none of it
+  goes in; an Instagram-only cut could use it, after the owner reads Meta's terms himself.
+  [Lilach Bullock, Oct 25 2026](https://www.lilachbullock.com/meta-sound-collection/),
+  [Kill the DJ](https://killthedj.com/meta-sound-collection),
+  [Music Business Worldwide, Oct 6 2022](https://musicbusinessworldwide.com/meta-offers-royalty-free-music-library-to-instagram-reels-advertisers)
+
+Checked, nothing new
+- Higgsfield past Nov 28: this hour's search gave only pages already here (the 14-day and 33-day Seedance posts,
+  "Seedance 4K unlimited 11 days", "New Unlimited", the geo.higgsfield.ai pages, trak.in, Indie Hackers) and two more
+  AI-written geo.higgsfield.ai copies of them (the "/task/" paths, "what creators really get", unread): no extension
+  found, so from Nov 29 no video jobs, pictures only.
+- Record openings: the Huajiang Grand Canyon Bridge, the Tianshan Shengli Tunnel and Taiwan's single-tower Danjiang
+  Bridge again (all here). Billboard's TikTok Top 50: the search again gave no current chart page, only old chart-beat
+  stories, so still no sound to name.
