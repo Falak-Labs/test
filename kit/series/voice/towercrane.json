@@ -1,0 +1,1003 @@
+{
+ "voice": "elevenlabs:2LxhCRvenFtT95JOekmF",
+ "model": "eleven_v4",
+ "tempo": 1.12,
+ "gap": 0.35,
+ "duration": 67.235,
+ "words": 176,
+ "words_per_sec": 2.62,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 5.003,
+   "text": "Y'all, this crane builds a skyscraper... and makes itself taller as it goes.",
+   "words": [
+    {
+     "w": "Y'all,",
+     "start": 0.095,
+     "end": 0.702
+    },
+    {
+     "w": "this",
+     "start": 0.88,
+     "end": 1.095
+    },
+    {
+     "w": "crane",
+     "start": 1.166,
+     "end": 1.452
+    },
+    {
+     "w": "builds",
+     "start": 1.523,
+     "end": 1.785
+    },
+    {
+     "w": "a",
+     "start": 1.833,
+     "end": 1.88
+    },
+    {
+     "w": "skyscraper...",
+     "start": 1.987,
+     "end": 2.916
+    },
+    {
+     "w": "and",
+     "start": 2.952,
+     "end": 3.095
+    },
+    {
+     "w": "makes",
+     "start": 3.202,
+     "end": 3.309
+    },
+    {
+     "w": "itself",
+     "start": 3.38,
+     "end": 3.737
+    },
+    {
+     "w": "taller",
+     "start": 3.773,
+     "end": 4.095
+    },
+    {
+     "w": "as",
+     "start": 4.166,
+     "end": 4.238
+    },
+    {
+     "w": "it",
+     "start": 4.309,
+     "end": 4.38
+    },
+    {
+     "w": "goes.",
+     "start": 4.523,
+     "end": 5.095
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.315,
+   "end": 9.617,
+   "text": "But that tall, it could tip over! And when it's done... who gets it down?",
+   "words": [
+    {
+     "w": "But",
+     "start": 5.434,
+     "end": 5.577
+    },
+    {
+     "w": "that",
+     "start": 5.648,
+     "end": 5.862
+    },
+    {
+     "w": "tall,",
+     "start": 5.934,
+     "end": 6.362
+    },
+    {
+     "w": "it",
+     "start": 6.505,
+     "end": 6.577
+    },
+    {
+     "w": "could",
+     "start": 6.648,
+     "end": 6.791
+    },
+    {
+     "w": "tip",
+     "start": 6.898,
+     "end": 7.005
+    },
+    {
+     "w": "over!",
+     "start": 7.077,
+     "end": 7.556
+    },
+    {
+     "w": "And",
+     "start": 7.595,
+     "end": 7.738
+    },
+    {
+     "w": "when",
+     "start": 7.809,
+     "end": 7.88
+    },
+    {
+     "w": "it's",
+     "start": 7.916,
+     "end": 8.095
+    },
+    {
+     "w": "done...",
+     "start": 8.273,
+     "end": 8.657
+    },
+    {
+     "w": "who",
+     "start": 8.729,
+     "end": 8.8
+    },
+    {
+     "w": "gets",
+     "start": 8.907,
+     "end": 9.014
+    },
+    {
+     "w": "it",
+     "start": 9.05,
+     "end": 9.086
+    },
+    {
+     "w": "down?",
+     "start": 9.157,
+     "end": 9.657
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.929,
+   "end": 13.994,
+   "text": "So it stands on a concrete slab heavier than a hundred cars.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.138,
+     "end": 10.281
+    },
+    {
+     "w": "it",
+     "start": 10.353,
+     "end": 10.496
+    },
+    {
+     "w": "stands",
+     "start": 10.567,
+     "end": 10.853
+    },
+    {
+     "w": "on",
+     "start": 10.888,
+     "end": 10.924
+    },
+    {
+     "w": "a",
+     "start": 10.996,
+     "end": 11.067
+    },
+    {
+     "w": "concrete",
+     "start": 11.138,
+     "end": 11.567
+    },
+    {
+     "w": "slab",
+     "start": 11.638,
+     "end": 11.996
+    },
+    {
+     "w": "heavier",
+     "start": 12.21,
+     "end": 12.496
+    },
+    {
+     "w": "than",
+     "start": 12.567,
+     "end": 12.638
+    },
+    {
+     "w": "a",
+     "start": 12.71,
+     "end": 12.853
+    },
+    {
+     "w": "hundred",
+     "start": 12.924,
+     "end": 13.21
+    },
+    {
+     "w": "cars.",
+     "start": 13.353,
+     "end": 14.067
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.306,
+   "end": 18.171,
+   "text": "But a heavy load out on the long arm... and it leans!",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.796,
+     "end": 14.939
+    },
+    {
+     "w": "a",
+     "start": 14.975,
+     "end": 15.011
+    },
+    {
+     "w": "heavy",
+     "start": 15.082,
+     "end": 15.368
+    },
+    {
+     "w": "load",
+     "start": 15.439,
+     "end": 15.725
+    },
+    {
+     "w": "out",
+     "start": 15.796,
+     "end": 15.868
+    },
+    {
+     "w": "on",
+     "start": 15.939,
+     "end": 16.011
+    },
+    {
+     "w": "the",
+     "start": 16.046,
+     "end": 16.082
+    },
+    {
+     "w": "long",
+     "start": 16.154,
+     "end": 16.439
+    },
+    {
+     "w": "arm...",
+     "start": 16.511,
+     "end": 16.975
+    },
+    {
+     "w": "and",
+     "start": 17.046,
+     "end": 17.118
+    },
+    {
+     "w": "it",
+     "start": 17.189,
+     "end": 17.332
+    },
+    {
+     "w": "leans!",
+     "start": 17.404,
+     "end": 18.332
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.483,
+   "end": 22.375,
+   "text": "So concrete blocks on the short arm balance it, like a seesaw.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.694,
+     "end": 18.837
+    },
+    {
+     "w": "concrete",
+     "start": 18.979,
+     "end": 19.408
+    },
+    {
+     "w": "blocks",
+     "start": 19.479,
+     "end": 19.765
+    },
+    {
+     "w": "on",
+     "start": 19.801,
+     "end": 19.837
+    },
+    {
+     "w": "the",
+     "start": 19.908,
+     "end": 19.979
+    },
+    {
+     "w": "short",
+     "start": 20.051,
+     "end": 20.265
+    },
+    {
+     "w": "arm",
+     "start": 20.337,
+     "end": 20.551
+    },
+    {
+     "w": "balance",
+     "start": 20.694,
+     "end": 21.051
+    },
+    {
+     "w": "it,",
+     "start": 21.122,
+     "end": 21.403
+    },
+    {
+     "w": "like",
+     "start": 21.542,
+     "end": 21.613
+    },
+    {
+     "w": "a",
+     "start": 21.685,
+     "end": 21.756
+    },
+    {
+     "w": "seesaw.",
+     "start": 21.792,
+     "end": 22.542
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 22.687,
+   "end": 26.106,
+   "text": "But the building keeps rising... right past the crane!",
+   "words": [
+    {
+     "w": "But",
+     "start": 22.812,
+     "end": 22.954
+    },
+    {
+     "w": "the",
+     "start": 23.026,
+     "end": 23.169
+    },
+    {
+     "w": "building",
+     "start": 23.347,
+     "end": 23.526
+    },
+    {
+     "w": "keeps",
+     "start": 23.597,
+     "end": 23.812
+    },
+    {
+     "w": "rising...",
+     "start": 23.883,
+     "end": 24.526
+    },
+    {
+     "w": "right",
+     "start": 24.74,
+     "end": 24.954
+    },
+    {
+     "w": "past",
+     "start": 25.026,
+     "end": 25.24
+    },
+    {
+     "w": "the",
+     "start": 25.312,
+     "end": 25.383
+    },
+    {
+     "w": "crane!",
+     "start": 25.454,
+     "end": 26.106
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.419,
+   "end": 32.471,
+   "text": "So it climbs! Rams push the top up six meters, and in goes a new tower piece.",
+   "words": [
+    {
+     "w": "So",
+     "start": 26.631,
+     "end": 26.846
+    },
+    {
+     "w": "it",
+     "start": 26.917,
+     "end": 27.06
+    },
+    {
+     "w": "climbs!",
+     "start": 27.131,
+     "end": 27.928
+    },
+    {
+     "w": "Rams",
+     "start": 28.131,
+     "end": 28.488
+    },
+    {
+     "w": "push",
+     "start": 28.56,
+     "end": 28.703
+    },
+    {
+     "w": "the",
+     "start": 28.774,
+     "end": 28.846
+    },
+    {
+     "w": "top",
+     "start": 28.917,
+     "end": 29.131
+    },
+    {
+     "w": "up",
+     "start": 29.238,
+     "end": 29.346
+    },
+    {
+     "w": "six",
+     "start": 29.488,
+     "end": 29.703
+    },
+    {
+     "w": "meters,",
+     "start": 29.845,
+     "end": 30.381
+    },
+    {
+     "w": "and",
+     "start": 30.488,
+     "end": 30.703
+    },
+    {
+     "w": "in",
+     "start": 30.773,
+     "end": 30.917
+    },
+    {
+     "w": "goes",
+     "start": 30.988,
+     "end": 31.203
+    },
+    {
+     "w": "a",
+     "start": 31.274,
+     "end": 31.345
+    },
+    {
+     "w": "new",
+     "start": 31.416,
+     "end": 31.56
+    },
+    {
+     "w": "tower",
+     "start": 31.63,
+     "end": 31.916
+    },
+    {
+     "w": "piece.",
+     "start": 31.987,
+     "end": 32.559
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.784,
+   "end": 37.38,
+   "text": "But up high, storms grab that long arm like a sail!",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.551,
+     "end": 33.694
+    },
+    {
+     "w": "up",
+     "start": 33.765,
+     "end": 33.908
+    },
+    {
+     "w": "high,",
+     "start": 34.087,
+     "end": 34.337
+    },
+    {
+     "w": "storms",
+     "start": 34.613,
+     "end": 35.042
+    },
+    {
+     "w": "grab",
+     "start": 35.113,
+     "end": 35.399
+    },
+    {
+     "w": "that",
+     "start": 35.506,
+     "end": 35.613
+    },
+    {
+     "w": "long",
+     "start": 35.685,
+     "end": 35.971
+    },
+    {
+     "w": "arm",
+     "start": 36.042,
+     "end": 36.328
+    },
+    {
+     "w": "like",
+     "start": 36.399,
+     "end": 36.471
+    },
+    {
+     "w": "a",
+     "start": 36.542,
+     "end": 36.685
+    },
+    {
+     "w": "sail!",
+     "start": 36.828,
+     "end": 37.542
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 37.693,
+   "end": 41.327,
+   "text": "So after work, it spins free... like a weathervane.",
+   "words": [
+    {
+     "w": "So",
+     "start": 37.836,
+     "end": 37.979
+    },
+    {
+     "w": "after",
+     "start": 38.121,
+     "end": 38.336
+    },
+    {
+     "w": "work,",
+     "start": 38.479,
+     "end": 38.979
+    },
+    {
+     "w": "it",
+     "start": 39.05,
+     "end": 39.193
+    },
+    {
+     "w": "spins",
+     "start": 39.264,
+     "end": 39.55
+    },
+    {
+     "w": "free...",
+     "start": 39.621,
+     "end": 40.237
+    },
+    {
+     "w": "like",
+     "start": 40.345,
+     "end": 40.452
+    },
+    {
+     "w": "a",
+     "start": 40.487,
+     "end": 40.523
+    },
+    {
+     "w": "weathervane.",
+     "start": 40.595,
+     "end": 41.452
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 41.639,
+   "end": 45.839,
+   "text": "Hit follow, 'cause next we're building a bridge an earthquake made longer.",
+   "words": [
+    {
+     "w": "Hit",
+     "start": 41.711,
+     "end": 41.854
+    },
+    {
+     "w": "follow,",
+     "start": 41.996,
+     "end": 42.532
+    },
+    {
+     "w": "'cause",
+     "start": 42.639,
+     "end": 42.854
+    },
+    {
+     "w": "next",
+     "start": 42.925,
+     "end": 43.211
+    },
+    {
+     "w": "we're",
+     "start": 43.354,
+     "end": 43.496
+    },
+    {
+     "w": "building",
+     "start": 43.639,
+     "end": 43.782
+    },
+    {
+     "w": "a",
+     "start": 43.854,
+     "end": 43.925
+    },
+    {
+     "w": "bridge",
+     "start": 44.068,
+     "end": 44.211
+    },
+    {
+     "w": "an",
+     "start": 44.318,
+     "end": 44.425
+    },
+    {
+     "w": "earthquake",
+     "start": 44.532,
+     "end": 44.854
+    },
+    {
+     "w": "made",
+     "start": 44.925,
+     "end": 45.211
+    },
+    {
+     "w": "longer.",
+     "start": 45.282,
+     "end": 45.996
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.152,
+   "end": 53.021,
+   "text": "The answer? It takes itself apart! A smaller crane lowers it... then a smaller one lowers that.",
+   "words": [
+    {
+     "w": "The",
+     "start": 46.366,
+     "end": 46.509
+    },
+    {
+     "w": "answer?",
+     "start": 46.58,
+     "end": 47.196
+    },
+    {
+     "w": "It",
+     "start": 47.411,
+     "end": 47.554
+    },
+    {
+     "w": "takes",
+     "start": 47.625,
+     "end": 47.839
+    },
+    {
+     "w": "itself",
+     "start": 47.911,
+     "end": 48.268
+    },
+    {
+     "w": "apart!",
+     "start": 48.339,
+     "end": 48.946
+    },
+    {
+     "w": "A",
+     "start": 49.625,
+     "end": 49.696
+    },
+    {
+     "w": "smaller",
+     "start": 49.768,
+     "end": 50.125
+    },
+    {
+     "w": "crane",
+     "start": 50.196,
+     "end": 50.411
+    },
+    {
+     "w": "lowers",
+     "start": 50.554,
+     "end": 50.839
+    },
+    {
+     "w": "it...",
+     "start": 50.911,
+     "end": 51.277
+    },
+    {
+     "w": "then",
+     "start": 51.312,
+     "end": 51.384
+    },
+    {
+     "w": "a",
+     "start": 51.455,
+     "end": 51.527
+    },
+    {
+     "w": "smaller",
+     "start": 51.598,
+     "end": 51.955
+    },
+    {
+     "w": "one",
+     "start": 52.027,
+     "end": 52.17
+    },
+    {
+     "w": "lowers",
+     "start": 52.241,
+     "end": 52.527
+    },
+    {
+     "w": "that.",
+     "start": 52.598,
+     "end": 53.098
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 53.333,
+   "end": 58.013,
+   "text": "Six meters a climb, eighty meters on its own, and eighteen tons a lift.",
+   "words": [
+    {
+     "w": "Six",
+     "start": 53.476,
+     "end": 53.69
+    },
+    {
+     "w": "meters",
+     "start": 53.762,
+     "end": 53.976
+    },
+    {
+     "w": "a",
+     "start": 54.047,
+     "end": 54.083
+    },
+    {
+     "w": "climb,",
+     "start": 54.119,
+     "end": 54.69
+    },
+    {
+     "w": "eighty",
+     "start": 54.833,
+     "end": 55.047
+    },
+    {
+     "w": "meters",
+     "start": 55.119,
+     "end": 55.404
+    },
+    {
+     "w": "on",
+     "start": 55.44,
+     "end": 55.476
+    },
+    {
+     "w": "its",
+     "start": 55.547,
+     "end": 55.69
+    },
+    {
+     "w": "own,",
+     "start": 55.762,
+     "end": 56.083
+    },
+    {
+     "w": "and",
+     "start": 56.19,
+     "end": 56.404
+    },
+    {
+     "w": "eighteen",
+     "start": 56.476,
+     "end": 56.904
+    },
+    {
+     "w": "tons",
+     "start": 57.047,
+     "end": 57.333
+    },
+    {
+     "w": "a",
+     "start": 57.404,
+     "end": 57.476
+    },
+    {
+     "w": "lift.",
+     "start": 57.547,
+     "end": 58.047
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 58.326,
+   "end": 61.459,
+   "text": "And congrats, you just built a tower crane yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 58.379,
+     "end": 58.521
+    },
+    {
+     "w": "congrats,",
+     "start": 58.629,
+     "end": 59.414
+    },
+    {
+     "w": "you",
+     "start": 59.521,
+     "end": 59.664
+    },
+    {
+     "w": "just",
+     "start": 59.771,
+     "end": 59.879
+    },
+    {
+     "w": "built",
+     "start": 59.986,
+     "end": 60.093
+    },
+    {
+     "w": "a",
+     "start": 60.129,
+     "end": 60.164
+    },
+    {
+     "w": "tower",
+     "start": 60.236,
+     "end": 60.521
+    },
+    {
+     "w": "crane",
+     "start": 60.593,
+     "end": 60.807
+    },
+    {
+     "w": "yourself.",
+     "start": 60.914,
+     "end": 61.664
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 61.771,
+   "end": 67.246,
+   "text": "It lifts steel to the sky... and the guy up top forgot his lunch.",
+   "words": [
+    {
+     "w": "It",
+     "start": 62.119,
+     "end": 62.547
+    },
+    {
+     "w": "lifts",
+     "start": 62.619,
+     "end": 62.94
+    },
+    {
+     "w": "steel",
+     "start": 62.976,
+     "end": 63.333
+    },
+    {
+     "w": "to",
+     "start": 63.404,
+     "end": 63.476
+    },
+    {
+     "w": "the",
+     "start": 63.547,
+     "end": 63.619
+    },
+    {
+     "w": "sky...",
+     "start": 63.69,
+     "end": 64.369
+    },
+    {
+     "w": "and",
+     "start": 65.197,
+     "end": 65.226
+    },
+    {
+     "w": "the",
+     "start": 65.262,
+     "end": 65.297
+    },
+    {
+     "w": "guy",
+     "start": 65.369,
+     "end": 65.583
+    },
+    {
+     "w": "up",
+     "start": 65.654,
+     "end": 65.797
+    },
+    {
+     "w": "top",
+     "start": 65.869,
+     "end": 66.083
+    },
+    {
+     "w": "forgot",
+     "start": 66.154,
+     "end": 66.44
+    },
+    {
+     "w": "his",
+     "start": 66.512,
+     "end": 66.583
+    },
+    {
+     "w": "lunch.",
+     "start": 66.654,
+     "end": 67.44
+    }
+   ]
+  }
+ ]
+}
