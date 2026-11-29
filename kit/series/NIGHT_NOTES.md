@@ -2989,7 +2989,7 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
   until about Dec 10. English allowance after the run: 64. The owner has been told both run out.
 - The rounds are re-armed (16:45 and 21:30 PT) and use the slim worktree /home/claude/bi and youtube/desk_fast.js
   (a queue that runs in the page; it clicks the calendar for another day's date).
-- 10:05 PT: the Arabic uploads of shows 6 and 7 (four files) had to be made again: their files were still sending when
+- 09:20 PT: the Arabic uploads of shows 6 and 7 (four files) had to be made again: their files were still sending when
   the chat switched channel, and Studio marked them "Upload interrupted". The new ones are scheduled as above and the
   ledger has their ids; the four interrupted stubs are still in Kef Tenbeni's Studio lists until the owner says to
   delete them. youtube/desk_fast.js now waits for the file before it schedules.
