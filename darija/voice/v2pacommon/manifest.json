@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 17,
+ "requested_characters": 10,
  "recorded_this_run": [
   "good"
  ],
@@ -97,10 +97,10 @@
    "id": "good",
    "speaker": "Y",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "يسلم تمّك! ممتاز!",
-   "characters": 17,
+   "text": "يسلم تمّك!",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 2.48
+   "seconds": 1.6
   }
  ]
 }
