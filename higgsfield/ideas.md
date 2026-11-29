@@ -8403,3 +8403,88 @@ Checked, nothing new
 - Free AI video: the lists (Higgsfield's own blog, invideo's 7-day offer, Dreamina, Scrimba, tech.co) and the
   open-weight models (MiniMax H3, LTX-2.5, Wan 3) are here; the Notion page "How to Get Free Unlimited AI Video
   Generation on 20 Top Models 2026" came up again, not read. Records: only the human catapult (02:00 entry).
+
+## 2026-11-29 04:00 PT (hourly runner, cloud run)
+
+Builds (candidates)
+- The Jiangyin-Jingjiang Yangtze River Tunnel in Jiangsu, the tunnel whose boring machine died under the river (new to
+  these notes; the Yangtze lines here so far are a bridge and the high-speed-rail shield records): a six-lane
+  expressway tunnel, "total length of 6.45 kilometers" and "design speed of 80 km/h", its crown "about 54 meters below
+  the water surface" (China Daily, Nov 14 2025; STDaily: "6.4km"). In "February 2023" its "16-meter-diameter" machine,
+  "$50 million equipment", stopped "at a depth of 54 meters" under the main shipping channel, water pressure near
+  "0.76 megapascals", with "no safe way to repair or reverse the machine" (VnExpress, Jan 24 2026; no cause given).
+  The fix: an identical second machine bored in from the far bank, starting "six months after the malfunction",
+  steered by cameras and sensors, and met the dead one with "just 2mm of vertical error and no horizontal deviation"
+  (STDaily, Jan 2026; VnExpress: "0 millimeters" and "2 millimeters"). Then "grout first, then freeze" (VnExpress): an
+  "asymmetric freezing method", "over 300 freezing pipes" in "363 boreholes", a frozen barrier "3.9 meters thick" at
+  an "average stable temperature of -13℃" (STDaily), and both machines were cut apart by hand inside the tunnel into
+  "roughly 2,000 components" each (VnExpress). China Daily calls it "the world's first shield-to-shield tunnel docking
+  under conditions of high water pressure and highly permeable ground". The pages disagree on when the machines met
+  ("In the summer of 2024", STDaily; "July 21, 2025", VnExpress); STDaily has the crews meeting "On March 26, 2025"
+  and the main structure done "On November 29, 2025"; none read says the tunnel has opened (VnExpress, Jan 2026:
+  "expected to fully open by the middle of this year"): check both before a script dates the meeting or says it
+  carries traffic. Pictures: Taizhou Television's and "Photo from X", not free, so AI pictures only. Build-It use (our
+  reading): "you just built a tunnel under the Yangtze"; build 27 (ep27-tunnel) already explains the boring machine,
+  so this one leads with the rescue: the machine dies under the shipping lane, fix: send its twin from the other bank
+  to meet it head-on; break (ours): the river pushes in at the joint, fix: freeze the ground; then both giants cut
+  apart by hand. Line 12 "2 MM" or "54 M DOWN"; crews from behind only.
+  [VnExpress, Jan 24 2026](https://e.vnexpress.net/news/tech/tech-news/how-china-rescued-highway-project-under-yangtze-river-after-a-us-50m-tunnel-boring-machine-stalled-5009399.html),
+  [STDaily, Jan 2026](https://www.stdaily.com/web/English/2026-01/26/content_466155.html),
+  [China Daily Taizhou, Nov 14 2025](https://subsites.chinadaily.com.cn/jiangsu/taizhou/2025-11/14/c_1143935.htm)
+- A newer machine for the same story or a remake of 27 (new to these notes): "Yuexi", a double-shield machine that
+  left the line in Chengdu on "Sept. 24" (2026), "13.01 meters" across, "220 meters" long, "3,500 tons", "83 19-inch
+  disc cutters", "more than 380 meters per month", "three to five times as efficient" as drilling and blasting, laser
+  errors "within three millimeters"; it can "brace itself against stable rock", changes how it holds on in weaker
+  rock, and bores, sets precast concrete segments and takes out the spoil at once, for the "18.4 km" Yuexi Tunnel of
+  the Jinkouhe-Xichang Expressway in Sichuan; "the largest of its kind in the world, China Daily reported" (VnExpress,
+  Oct 4 2026; "Photo courtesy of Shudao Group", not free).
+  [VnExpress, Oct 4 2026](https://e.vnexpress.net/news/tech/tech-news/china-unveils-world-s-largest-double-shield-tunnel-boring-machine-5126509.html)
+
+Sounds
+- CreatorDB's free "Instagram Trending Audio" chart (new to these notes; "CreatorDB Free Tools · Updated Weekly",
+  footer "East West International Marketing Group, Inc."; it reads without a login): sounds ranked by its own "Heat"
+  (0 to 100) from "Instagram-native trend evidence, reel counts, and cross-platform chart momentum", reel counts as
+  "approximate figures at publish time", no region filter; the newest week shown is "November 18, 2026" (eleven days
+  old). Christmas songs are climbing (Last Christmas, All I Want for Christmas Is You, It's Beginning to Look a Lot
+  Like Christmas: major-label releases, not for us); its calm instrumentals are "November" by Past Day (here already,
+  SocialPilot Nov 17-25), "The Blue Danube Waltz" (Royal Symphony Orchestra, rank 14) and, new here, "Christmas
+  Market" by Eoneun ("soft, twinkly instrumental", Heat 39). No licence text: check each in the app's library from the
+  posting account first. Buffer's trending-instagram-audio page is an evergreen how-to ("Published Jun 30, 2025"), not
+  a sound list.
+  [CreatorDB, week of Nov 18 2026](https://creatordb.app/free-tools/trending-instagram-audio/),
+  [Buffer](https://buffer.com/resources/trending-instagram-audio/)
+- A public-domain Blue Danube for the "chore ballet" B6 cut (Nov 28 12:00 entry), so it does not hang on the app's
+  library (new to these notes): Victor 31450, "Blue Danube waltz" by Sousa's Band and the Victor Orchestra (Arthur
+  Pryor conducting take 10), recorded "1912-05-17" in Camden, New Jersey (LoC National Jukebox; UCSB's discography,
+  matrix C-271). LoC Labs' Citizen DJ page for the Jukebox's classical set says "items in this collection that were
+  published prior to 1923 entered public domain on January 1, 2022" and are "free to use and reuse without
+  restriction", "even for commercial purposes" ("Attribution is recommended but not required": "Citizen DJ Project,
+  Library of Congress, National Jukebox"); but the item's own page still shows the Jukebox's "courtesy of Sony Music
+  Entertainment or EMI Music" notice and "You will need written permission from the rightsholders to copy, distribute,
+  or otherwise use copyrighted materials". So: take the file from the Citizen DJ set (not checked that this take is in
+  it) and expect a possible Content ID claim on YouTube. A 1912 acoustic recording sounds thin and scratchy (fine for
+  a joke), and another recording does not join the trend's own audio page. The US Air Force Band's "Strauss Waltz
+  Medley" on Commons (4 min 56 s, "As a work of the U.S. federal government ... in the public domain in the United
+  States") does not list its waltzes.
+  [Citizen DJ, National Jukebox: Classical Music](https://citizen-dj.labs.loc.gov/loc-jukebox-classical/use/),
+  [LoC, jukebox-118067](https://www.loc.gov/item/jukebox-118067/),
+  [UCSB ADP, Victor matrix C-271](https://adp.library.ucsb.edu/index.php/matrix/refer/200000465),
+  [Commons file, mirror](https://download.osmand.net/wiki/File:USAF_Band_Strauss_Waltz_Medley.ogg)
+
+Checked, nothing new
+- Higgsfield past Nov 28: a Cyber Monday search gave only pages already here (zplatform, dio.me, mydealz, the 11.11,
+  14-day and 33-day posts, the unlimited pages, Pillitteri's July day, geo.higgsfield.ai's title): no free video now.
+  The Cyber Monday AI video lists (cybernews, DIY AI, mootion, invideo's offers, Pixara) and Pixazo/BytePlus's toolkit
+  (2025) are here.
+- Trends: Virlo's November page and the weekly lists are here; Pinterest Predicts 2027 is not out (only the 2026
+  report); a science-explainer search gave studies and features already here (PsyPost, Physics Today, TheWrap, Dazed);
+  Shorts news gave only the Made on YouTube 2026 pages.
+- Openings and records: the Lansing bridge, the Gotthard road tunnel and the human catapult are here; new as titles
+  only, not read: the R.W. Bruhn Bridge's first lanes at Sicamous (Castanet), a U.S. 1 bridge in Jupiter partly open
+  (Yahoo), JCB's Hydromax hydrogen land-speed record (Construction Equipment Guide, undated in the result). Left out:
+  the Hudson Tunnel's boring machines starting into the Palisades at North Bergen (maketecheasier, Construction Review
+  Online; titles only), a project in a federal funding fight (our knowledge, not read this hour), like HS2's row. A
+  page titled "China's longest underwater highway tunnel opens" (myjoyonline) is the Taihu tunnel of Jan 2022, not the
+  Yangtze one.
+- Free AI video: SkyReels (Skywork; open V2 weights, a V4 page) is new as a name only: no free-tier or commercial-use
+  terms read, and open weights need a GPU.
