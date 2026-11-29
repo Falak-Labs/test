@@ -2993,3 +2993,20 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
   the chat switched channel, and Studio marked them "Upload interrupted". The new ones are scheduled as above and the
   ledger has their ids; the four interrupted stubs are still in Kef Tenbeni's Studio lists until the owner says to
   delete them. youtube/desk_fast.js now waits for the file before it schedules.
+
+## Nov 29 2026, 10:05 PT: Buffer's monthly budget (main chat; the owner asked "We have limits with buffer in a month?")
+- THE LIMIT: Buffer's free plan gives each account 3,000 API requests per 30 days (1,000 per connected channel, three
+  channels; Buffer's help center, read Nov 29). It counts every call our scripts make, not posts. Both windows reset
+  about Dec 10 (state/buffer-quota.json). Today: Arabic 1 left, English 64.
+- WHERE IT WENT: reads, not posts. The status cron ran every 6 hours (about 13 requests an account each time, about
+  1,560 a month), each run's step 0 read status again (13), plus metrics and the listings before Nov 27.
+  Posting itself needs about 20 a day (about 600 a month).
+- THE RULE FROM NOW ON (it keeps six builds a day and the show inside the free 3,000):
+  1. status.yml's cron is once a day (09:17 UTC). Do not put it back.
+  2. Only the EVENING run dispatches tools.yml cmd=status and cmd=metrics in its step 0. The MIDDAY run and the SHOW
+     run skip their step-0 status dispatch and go by the state files as the last read left them (a post that failed
+     waits for the evening run's requeue). This overrides step 0 of those two prompts.
+  3. One push for all of a run's post files (each push starts one posting run: about 2 requests an account plus 1 a
+     post). No extra post.yml dispatches except to add posts that wait for room in the 10-post queue.
+  4. Read state/buffer-quota.json before anything that talks to Buffer: under 60 left on an account, only posts.
+- Until Dec 10 the owner can lift the limit with Buffer's paid plan or its 14-day trial (his call; he was told Nov 29).
