@@ -1,4 +1,4 @@
-# Post status 2026-11-28T20:13:14+00:00
+# Post status 2026-11-29T02:51:51+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -71,34 +71,35 @@
 | ep101-sprinkler | en.instagram | sent |  | 2026-11-28T16:32:12.325Z https://www.instagram.com/reel/DgSsGSyz-yP/ |
 | ep101-sprinkler | en.tiktok | sent |  | 2026-11-28T16:31:42.113Z https://tiktok.com/@congratsengineer/video/7713260622007323917 |
 | ep102-albahar | ar.instagram | sent |  | 2026-11-28T14:03:40.157Z https://www.instagram.com/reel/DgSbGjwz5fN/ |
-| ep102-albahar | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-28T14:30:00.000Z |
+| ep102-albahar | ar.tiktok | error (not re-read) |  | 2026-11-28T14:30:00.000Z |
 | ep102-albahar | en.instagram | sent |  | 2026-11-28T19:03:28.674Z https://www.instagram.com/reel/DgS9W91hPZ5/ |
 | ep102-albahar | en.tiktok | sent |  | 2026-11-28T19:03:55.526Z https://tiktok.com/@congratsengineer/video/7713299601264020750 |
 | ep103-bubblewrap | ar.instagram | sent |  | 2026-11-28T17:04:59.529Z https://www.instagram.com/reel/DgSv4xIhDUn/ |
-| ep103-bubblewrap | ar.tiktok | scheduled |  | 2026-11-28T20:30:00.000Z |
-| ep103-bubblewrap | en.instagram | scheduled |  | 2026-11-28T21:30:00.000Z |
-| ep103-bubblewrap | en.tiktok | scheduled |  | 2026-11-28T21:30:00.000Z |
+| ep103-bubblewrap | ar.tiktok | scheduled (not re-read) |  | 2026-11-28T20:30:00.000Z |
+| ep103-bubblewrap | en.instagram | sent |  | 2026-11-28T21:31:52.967Z https://www.instagram.com/reel/DgTOZ6lhqeI/ |
+| ep103-bubblewrap | en.tiktok | sent |  | 2026-11-28T21:31:27.136Z https://tiktok.com/@congratsengineer/video/7713337875663703310 |
 | ep104-gcans | ar.instagram | sent |  | 2026-11-28T20:03:50.760Z https://www.instagram.com/reel/DgTEO2AtIGN/ |
-| ep104-gcans | ar.tiktok | scheduled |  | 2026-11-28T23:30:00.000Z |
-| ep104-gcans | en.instagram | scheduled |  | 2026-11-29T00:00:00.000Z |
-| ep104-gcans | en.tiktok | scheduled |  | 2026-11-29T00:00:00.000Z |
-| ep105-brooklyn | ar.instagram | scheduled |  | 2026-11-28T23:00:00.000Z |
-| ep105-brooklyn | ar.tiktok | scheduled |  | 2026-11-29T02:30:00.000Z |
-| ep105-brooklyn | en.instagram | scheduled |  | 2026-11-29T02:30:00.000Z |
-| ep105-brooklyn | en.tiktok | scheduled |  | 2026-11-29T02:30:00.000Z |
-| ep106-riyadhmetro | ar.instagram | scheduled |  | 2026-11-29T08:00:00.000Z |
-| ep106-riyadhmetro | ar.tiktok | scheduled |  | 2026-11-29T08:30:00.000Z |
+| ep104-gcans | ar.tiktok | scheduled (not re-read) |  | 2026-11-28T23:30:00.000Z |
+| ep104-gcans | en.instagram | sent |  | 2026-11-29T00:01:38.651Z https://www.instagram.com/reel/DgTflYABX7D/ |
+| ep104-gcans | en.tiktok | sent |  | 2026-11-29T00:02:27.339Z https://tiktok.com/@congratsengineer/video/7713376707855568141 |
+| ep105-brooklyn | ar.instagram | scheduled (not re-read) |  | 2026-11-28T23:00:00.000Z |
+| ep105-brooklyn | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T02:30:00.000Z |
+| ep105-brooklyn | en.instagram | sent |  | 2026-11-29T02:31:22.781Z https://www.instagram.com/reel/DgTwr4Itqc0/ |
+| ep105-brooklyn | en.tiktok | sent |  | 2026-11-29T02:31:53.223Z https://tiktok.com/@congratsengineer/video/7713415078250433805 |
+| ep106-riyadhmetro | ar.instagram | scheduled (not re-read) |  | 2026-11-29T08:00:00.000Z |
+| ep106-riyadhmetro | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T08:30:00.000Z |
 | ep106-riyadhmetro | en.instagram | scheduled |  | 2026-11-29T14:00:00.000Z |
 | ep106-riyadhmetro | en.tiktok | scheduled |  | 2026-11-29T14:00:00.000Z |
-| ep107-chairlift | ar.instagram | scheduled |  | 2026-11-29T11:00:00.000Z |
-| ep107-chairlift | ar.tiktok | scheduled |  | 2026-11-29T11:30:00.000Z |
+| ep107-chairlift | ar.instagram | scheduled (not re-read) |  | 2026-11-29T11:00:00.000Z |
+| ep107-chairlift | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T11:30:00.000Z |
 | ep107-chairlift | en.instagram | scheduled |  | 2026-11-29T16:30:00.000Z |
 | ep107-chairlift | en.tiktok | scheduled |  | 2026-11-29T16:30:00.000Z |
-| ep108-resurfacer | ar.instagram | scheduled |  | 2026-11-29T14:00:00.000Z |
-| ep108-resurfacer | ar.tiktok | scheduled |  | 2026-11-29T14:30:00.000Z |
+| ep108-resurfacer | ar.instagram | scheduled (not re-read) |  | 2026-11-29T14:00:00.000Z |
+| ep108-resurfacer | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T14:30:00.000Z |
 | ep108-resurfacer | en.instagram | scheduled |  | 2026-11-29T19:00:00.000Z |
 | ep108-resurfacer | en.tiktok | scheduled |  | 2026-11-29T19:00:00.000Z |
-| ep109-eastgate | ar.instagram | scheduled |  | 2026-11-29T17:00:00.000Z |
+| ep109-eastgate | ar.instagram | scheduled (not re-read) |  | 2026-11-29T17:00:00.000Z |
+| ep109-eastgate | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T20:30:00.000Z |
 | ep109-eastgate | en.instagram | scheduled |  | 2026-11-29T21:30:00.000Z |
 | ep109-eastgate | en.tiktok | scheduled |  | 2026-11-29T21:30:00.000Z |
 | ep11-airplane | ar.instagram | sent |  | 2026-11-10T16:43:04.064Z https://www.instagram.com/reel/DfkW8ZJAUGA/ |
@@ -107,6 +108,21 @@
 | ep11-airplane | en.instagram | sent |  | 2026-11-10T16:43:02.605Z https://www.instagram.com/reel/DfkW2dOCruI/ |
 | ep11-airplane | en.tiktok | sent |  | 2026-11-10T16:40:49.996Z https://www.tiktok.com/@congratsengineer/video/7706583338705865997?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep11-airplane | en.youtube | sent |  | 2026-11-11T16:50:05.501Z https://www.youtube.com/shorts/QO3QBJjIzYY |
+| ep110-bahrainwtc | ar.instagram | scheduled (not re-read) |  | 2026-11-29T20:00:00.000Z |
+| ep110-bahrainwtc | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T23:30:00.000Z |
+| ep110-bahrainwtc | en.instagram | scheduled |  | 2026-11-30T00:00:00.000Z |
+| ep110-bahrainwtc | en.tiktok | scheduled |  | 2026-11-30T00:00:00.000Z |
+| ep111-pinlock | ar.instagram | scheduled (not re-read) |  | 2026-11-29T23:00:00.000Z |
+| ep111-pinlock | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T02:30:00.000Z |
+| ep111-pinlock | en.instagram | scheduled |  | 2026-11-30T02:30:00.000Z |
+| ep111-pinlock | en.tiktok | scheduled |  | 2026-11-30T02:30:00.000Z |
+| ep112-harbourbridge | ar.instagram | scheduled (not re-read) |  | 2026-11-30T08:00:00.000Z |
+| ep112-harbourbridge | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T08:30:00.000Z |
+| ep112-harbourbridge | en.instagram | scheduled |  | 2026-11-30T14:00:00.000Z |
+| ep112-harbourbridge | en.tiktok | scheduled |  | 2026-11-30T14:00:00.000Z |
+| ep113-formularossa | ar.instagram | scheduled (not re-read) |  | 2026-11-30T11:00:00.000Z |
+| ep113-formularossa | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T11:30:00.000Z |
+| ep114-sodacan | ar.instagram | scheduled (not re-read) |  | 2026-11-30T14:00:00.000Z |
 | ep12-fireworks | ar.instagram | sent |  | 2026-11-10T16:50:56.780Z https://www.instagram.com/reel/DfkX-i2hN9l/ |
 | ep12-fireworks | ar.tiktok | sent |  | 2026-11-11T03:28:42.688Z https://www.tiktok.com/@kef.tenbeni/video/7706750422198897934?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep12-fireworks | ar.youtube | sent |  | 2026-11-11T17:04:42.252Z https://www.youtube.com/shorts/-I2vRPx1fZI |
@@ -283,31 +299,31 @@
 | ep40-panama | en.youtube | sent |  | 2026-11-21T23:28:44.964Z https://www.youtube.com/shorts/pH-JQQ-vxNw |
 | ep41-barrier | ar.instagram | sent |  | 2026-11-19T11:03:09.041Z https://www.instagram.com/reel/Df67TQ2pSDa/ |
 | ep41-barrier | ar.tiktok | sent |  | 2026-11-19T11:03:03.338Z https://www.tiktok.com/@kef.tenbeni/video/7709836056077634830?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep41-barrier | ar.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-19T11:00:00.000Z |
+| ep41-barrier | ar.youtube | error (not re-read) |  | 2026-11-19T11:00:00.000Z |
 | ep41-barrier | en.instagram | sent |  | 2026-11-19T05:40:50.468Z https://www.instagram.com/reel/Df6WcEbpIA9/ |
 | ep41-barrier | en.tiktok | sent |  | 2026-11-19T16:32:51.366Z https://www.tiktok.com/@congratsengineer/video/7709921165006949645?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep41-barrier | en.youtube | sent |  | 2026-11-20T21:43:50.386Z https://www.youtube.com/shorts/0OK1ZrM8zE8 |
 | ep42-venice | ar.instagram | sent |  | 2026-11-19T14:03:34.551Z https://www.instagram.com/reel/Df7P7GIz0xp/ |
 | ep42-venice | ar.tiktok | sent |  | 2026-11-24T04:32:16.169Z https://www.tiktok.com/@kef.tenbeni/video/7711590626713685261?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep42-venice | ar.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-19T14:00:00.000Z |
+| ep42-venice | ar.youtube | error (not re-read) |  | 2026-11-19T14:00:00.000Z |
 | ep42-venice | en.instagram | sent |  | 2026-11-19T05:41:00.776Z https://www.instagram.com/reel/Df6WdelprHI/ |
 | ep42-venice | en.tiktok | sent |  | 2026-11-19T19:04:33.374Z https://www.tiktok.com/@congratsengineer/video/7709960069793778957?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep42-venice | en.youtube | sent |  | 2026-11-20T03:12:03.548Z https://www.youtube.com/shorts/V79FxnVT4EQ |
 | ep43-greatwall | ar.instagram | sent |  | 2026-11-19T17:05:28.690Z https://www.instagram.com/reel/Df7krF_OPIN/ |
 | ep43-greatwall | ar.tiktok | sent |  | 2026-11-21T04:01:39.448Z https://www.tiktok.com/@kef.tenbeni/video/7710469774660226317?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep43-greatwall | ar.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-19T17:00:00.000Z |
+| ep43-greatwall | ar.youtube | error (not re-read) |  | 2026-11-19T17:00:00.000Z |
 | ep43-greatwall | en.instagram | sent |  | 2026-11-19T21:32:01.915Z https://www.instagram.com/reel/Df8DRusi6TT/ |
 | ep43-greatwall | en.tiktok | sent |  | 2026-11-19T05:40:49.636Z https://www.tiktok.com/@congratsengineer/video/7709753082191678733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep43-greatwall | en.youtube | sent |  | 2026-11-19T21:30:56.271Z https://www.youtube.com/shorts/3bQQK3nzerY |
 | ep44-falaj | ar.instagram | sent |  | 2026-11-19T20:03:02.694Z https://www.instagram.com/reel/Df75HkTsTFJ/ |
 | ep44-falaj | ar.tiktok | sent |  | 2026-11-21T06:01:23.431Z https://www.tiktok.com/@kef.tenbeni/video/7710500516630973710?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep44-falaj | ar.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-19T20:00:00.000Z |
+| ep44-falaj | ar.youtube | error (not re-read) |  | 2026-11-19T20:00:00.000Z |
 | ep44-falaj | en.instagram | sent |  | 2026-11-19T05:43:10.144Z https://www.instagram.com/reel/Df6WiGRBsHh/ |
 | ep44-falaj | en.tiktok | sent |  | 2026-11-19T05:41:53.378Z https://www.tiktok.com/@congratsengineer/video/7709753115062439182?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep44-falaj | en.youtube | sent |  | 2026-11-21T03:12:31.434Z https://www.youtube.com/shorts/GZxL7fZkwJg |
 | ep45-machupicchu | ar.instagram | sent |  | 2026-11-19T23:03:14.106Z https://www.instagram.com/reel/Df8Ns1YhtSj/ |
 | ep45-machupicchu | ar.tiktok | sent |  | 2026-11-22T04:30:57.587Z https://www.tiktok.com/@kef.tenbeni/video/7710848450694286605?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep45-machupicchu | ar.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-19T23:00:00.000Z |
+| ep45-machupicchu | ar.youtube | error (not re-read) |  | 2026-11-19T23:00:00.000Z |
 | ep45-machupicchu | en.instagram | sent |  | 2026-11-20T02:31:30.495Z https://www.instagram.com/reel/Df8liWLvOKJ/ |
 | ep45-machupicchu | en.tiktok | sent |  | 2026-11-19T05:41:59.472Z https://www.tiktok.com/@congratsengineer/video/7709753097454767374?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep45-machupicchu | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-21T23:29:20.781Z |
@@ -322,7 +338,7 @@
 | ep47-igloo | en.instagram | sent |  | 2026-11-20T16:33:29.870Z https://www.instagram.com/reel/Df-FznpQFmi/ |
 | ep47-igloo | en.tiktok | sent |  | 2026-11-20T16:33:08.692Z https://www.tiktok.com/@congratsengineer/video/7710292308058443022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep48-riad | ar.instagram | sent |  | 2026-11-20T21:05:08.519Z https://www.instagram.com/reel/Df-k6Kro2ui/ |
-| ep48-riad | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-23T01:30:00.000Z |
+| ep48-riad | ar.tiktok | error (not re-read) |  | 2026-11-23T01:30:00.000Z |
 | ep48-riad | en.instagram | sent |  | 2026-11-20T19:05:12.557Z https://www.instagram.com/reel/Df-XNADPkRO/ |
 | ep48-riad | en.tiktok | sent |  | 2026-11-20T19:03:23.189Z https://www.tiktok.com/@congratsengineer/video/7710330949552147726?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep49-hagiasophia | ar.instagram | sent |  | 2026-11-20T17:05:53.535Z https://www.instagram.com/reel/Df-JiqchH_O/ |
@@ -332,7 +348,7 @@
 | ep49-hagiasophia | en.tiktok | sent |  | 2026-11-20T21:32:13.490Z https://www.tiktok.com/@congratsengineer/video/7710369180746386702?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep49-hagiasophia | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-11-21T23:29:28.671Z |
 | ep50-ondol | ar.instagram | sent |  | 2026-11-20T20:03:49.297Z https://www.instagram.com/reel/Df-d6r8PTG_/ |
-| ep50-ondol | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-24T01:30:00.000Z |
+| ep50-ondol | ar.tiktok | error (not re-read) |  | 2026-11-24T01:30:00.000Z |
 | ep50-ondol | en.instagram | sent |  | 2026-11-21T00:03:41.305Z https://www.instagram.com/reel/Df-5X9ysK8Q/ |
 | ep50-ondol | en.tiktok | sent |  | 2026-11-21T00:03:38.198Z https://www.tiktok.com/@congratsengineer/video/7710408284296973582?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep51-burjalarab | ar.instagram | sent |  | 2026-11-20T23:02:39.126Z https://www.instagram.com/reel/Df-yZ_JsqPF/ |
@@ -348,7 +364,7 @@
 | ep53-fridge | en.instagram | sent |  | 2026-11-21T16:32:41.333Z https://www.instagram.com/reel/DgAqiLMPcQR/ |
 | ep53-fridge | en.tiktok | sent |  | 2026-11-21T16:32:36.207Z https://www.tiktok.com/@congratsengineer/video/7710663205067951373?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep54-eiffel | ar.instagram | sent |  | 2026-11-21T14:02:29.528Z https://www.instagram.com/reel/DgAZcRSJ70R/ |
-| ep54-eiffel | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-25T01:30:00.000Z |
+| ep54-eiffel | ar.tiktok | error (not re-read) |  | 2026-11-25T01:30:00.000Z |
 | ep54-eiffel | ar.youtube | sent |  | 2026-11-21T14:01:09.562Z https://www.youtube.com/shorts/fhkjfyrrCj0 |
 | ep54-eiffel | en.instagram | sent |  | 2026-11-21T19:03:25.040Z https://www.instagram.com/reel/DgA7yvUBPdI/ |
 | ep54-eiffel | en.tiktok | sent |  | 2026-11-21T19:03:39.426Z https://www.tiktok.com/@congratsengineer/video/7710702140372667662?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -358,7 +374,7 @@
 | ep55-suez | en.instagram | sent |  | 2026-11-21T21:33:51.385Z https://www.instagram.com/reel/DgBM3p6iAYV/ |
 | ep55-suez | en.tiktok | sent |  | 2026-11-21T21:31:58.874Z https://www.tiktok.com/@congratsengineer/video/7710740185788517646?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep56-escalator | ar.instagram | sent |  | 2026-11-21T20:02:51.861Z https://www.instagram.com/reel/DgBCqCwIFHA/ |
-| ep56-escalator | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-21T20:00:00.000Z |
+| ep56-escalator | ar.tiktok | error (not re-read) |  | 2026-11-21T20:00:00.000Z |
 | ep56-escalator | en.instagram | sent |  | 2026-11-22T00:02:22.607Z https://www.instagram.com/reel/DgBeGfZsgdg/ |
 | ep56-escalator | en.tiktok | sent |  | 2026-11-22T00:02:09.341Z https://www.tiktok.com/@congratsengineer/video/7710779095411461390?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep57-operahouse | ar.instagram | sent |  | 2026-11-21T23:03:10.617Z https://www.instagram.com/reel/DgBXQuMoVmJ/ |
@@ -378,7 +394,7 @@
 | ep59-liberty | en.tiktok | sent |  | 2026-11-22T16:31:31.341Z https://www.tiktok.com/@congratsengineer/video/7711034015494540557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep59-liberty | en.youtube | sent |  | 2026-11-22T16:30:26.613Z https://www.youtube.com/shorts/TMGgQJwx7fs |
 | ep60-microwave | ar.instagram | sent |  | 2026-11-22T14:02:37.149Z https://www.instagram.com/reel/DgC-LL6hV-N/ |
-| ep60-microwave | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T01:30:00.000Z |
+| ep60-microwave | ar.tiktok | error (not re-read) |  | 2026-11-26T01:30:00.000Z |
 | ep60-microwave | en.instagram | sent |  | 2026-11-22T19:03:37.028Z https://www.instagram.com/reel/DgDgsC5Bn0v/ |
 | ep60-microwave | en.tiktok | sent |  | 2026-11-22T19:02:29.506Z https://www.tiktok.com/@congratsengineer/video/7711072976526953741?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep61-pisa | ar.instagram | sent |  | 2026-11-22T17:03:50.257Z https://www.instagram.com/reel/DgDS0-MzSnZ/ |
@@ -388,7 +404,7 @@
 | ep61-pisa | en.tiktok | sent |  | 2026-11-22T21:31:13.030Z https://www.tiktok.com/@congratsengineer/video/7711111324666760462?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep61-pisa | en.youtube | sent |  | 2026-11-22T23:50:02.757Z https://www.youtube.com/shorts/QA33hM5A6gI |
 | ep62-tent | ar.instagram | sent |  | 2026-11-22T20:02:45.846Z https://www.instagram.com/reel/DgDndaSzUqa/ |
-| ep62-tent | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-22T20:30:00.000Z |
+| ep62-tent | ar.tiktok | error (not re-read) |  | 2026-11-22T20:30:00.000Z |
 | ep62-tent | en.instagram | sent |  | 2026-11-23T00:02:11.061Z https://www.instagram.com/reel/DgEC1yVteyj/ |
 | ep62-tent | en.tiktok | sent |  | 2026-11-23T00:02:13.077Z https://www.tiktok.com/@congratsengineer/video/7711150220087676190?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep63-washer | ar.instagram | sent |  | 2026-11-22T23:02:13.267Z https://www.instagram.com/reel/DgD78NwykZf/ |
@@ -404,19 +420,19 @@
 | ep65-shibam | en.instagram | sent |  | 2026-11-23T16:33:40.343Z https://www.instagram.com/reel/DgF0RKRM1Hb/ |
 | ep65-shibam | en.tiktok | sent |  | 2026-11-23T16:32:29.705Z https://www.tiktok.com/@congratsengineer/video/7711405361512582414?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep66-towerbridge | ar.instagram | sent |  | 2026-11-23T14:04:15.937Z https://www.instagram.com/reel/DgFjKxUNtkr/ |
-| ep66-towerbridge | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-23T14:00:00.000Z |
+| ep66-towerbridge | ar.tiktok | error (not re-read) |  | 2026-11-23T14:00:00.000Z |
 | ep66-towerbridge | en.instagram | sent |  | 2026-11-23T19:05:27.446Z https://www.instagram.com/reel/DgGFgTQh8Os/ |
 | ep66-towerbridge | en.tiktok | sent |  | 2026-11-23T19:05:18.089Z https://www.tiktok.com/@congratsengineer/video/7711444510085090574?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep67-colosseum | ar.instagram | sent |  | 2026-11-23T17:06:07.135Z https://www.instagram.com/reel/DgF4BhhvMRN/ |
-| ep67-colosseum | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-23T16:30:00.000Z |
+| ep67-colosseum | ar.tiktok | error (not re-read) |  | 2026-11-23T16:30:00.000Z |
 | ep67-colosseum | en.instagram | sent |  | 2026-11-23T21:31:47.570Z https://www.instagram.com/reel/DgGWa94ybJV/ |
 | ep67-colosseum | en.tiktok | sent |  | 2026-11-23T21:31:17.587Z https://www.tiktok.com/@congratsengineer/video/7711482410654797070?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep68-taipei | ar.instagram | sent |  | 2026-11-23T20:03:19.316Z https://www.instagram.com/reel/DgGMS_Vhhor/ |
-| ep68-taipei | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-23T20:30:00.000Z |
+| ep68-taipei | ar.tiktok | error (not re-read) |  | 2026-11-23T20:30:00.000Z |
 | ep68-taipei | en.instagram | sent |  | 2026-11-24T00:03:44.796Z https://www.instagram.com/reel/DgGnx_rBbuD/ |
 | ep68-taipei | en.tiktok | sent |  | 2026-11-24T00:03:34.251Z https://www.tiktok.com/@congratsengineer/video/7711521604181724430?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep69-dishwasher | ar.instagram | sent |  | 2026-11-23T23:03:52.667Z https://www.instagram.com/reel/DgGg70zBkLI/ |
-| ep69-dishwasher | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-23T23:00:00.000Z |
+| ep69-dishwasher | ar.tiktok | error (not re-read) |  | 2026-11-23T23:00:00.000Z |
 | ep69-dishwasher | en.instagram | sent |  | 2026-11-24T02:33:24.357Z https://www.instagram.com/reel/DgG4zDXqNxv/ |
 | ep69-dishwasher | en.tiktok | sent |  | 2026-11-24T02:31:56.987Z https://www.tiktok.com/@congratsengineer/video/7711559637815823629?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep70-louvre | ar.instagram | sent |  | 2026-11-24T08:01:40.814Z https://www.instagram.com/reel/DgHeix1hQNg/ |
@@ -428,15 +444,15 @@
 | ep71-vacuum | en.instagram | sent |  | 2026-11-24T16:32:37.500Z https://www.instagram.com/reel/DgIZAhWsWcl/ |
 | ep71-vacuum | en.tiktok | sent |  | 2026-11-24T16:32:15.783Z https://www.tiktok.com/@congratsengineer/video/7711776427976232206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep72-petronas | ar.instagram | sent |  | 2026-11-24T14:03:38.712Z https://www.instagram.com/reel/DgIH7o3hQNn/ |
-| ep72-petronas | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-24T14:00:00.000Z |
+| ep72-petronas | ar.tiktok | error (not re-read) |  | 2026-11-24T14:00:00.000Z |
 | ep72-petronas | en.instagram | sent |  | 2026-11-24T19:04:13.501Z https://www.instagram.com/reel/DgIqYX1hFmA/ |
 | ep72-petronas | en.tiktok | sent |  | 2026-11-24T19:04:13.990Z https://www.tiktok.com/@congratsengineer/video/7711815486765354254?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep73-pharos | ar.instagram | sent |  | 2026-11-24T17:05:43.032Z https://www.instagram.com/reel/DgIcovHB5Ht/ |
-| ep73-pharos | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-24T16:30:00.000Z |
+| ep73-pharos | ar.tiktok | error (not re-read) |  | 2026-11-24T16:30:00.000Z |
 | ep73-pharos | en.instagram | sent |  | 2026-11-24T21:31:32.588Z https://www.instagram.com/reel/DgI7NkKh7TW/ |
 | ep73-pharos | en.tiktok | sent |  | 2026-11-24T21:31:12.771Z https://www.tiktok.com/@congratsengineer/video/7711853488795389197?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep74-maraya | ar.instagram | sent |  | 2026-11-24T20:02:44.964Z https://www.instagram.com/reel/DgIxEvvgZNL/ |
-| ep74-maraya | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-24T20:30:00.000Z |
+| ep74-maraya | ar.tiktok | error (not re-read) |  | 2026-11-24T20:30:00.000Z |
 | ep74-maraya | en.instagram | sent |  | 2026-11-25T00:03:52.694Z https://www.instagram.com/reel/DgJMmUmuUSY/ |
 | ep74-maraya | en.tiktok | sent |  | 2026-11-25T00:03:15.796Z https://www.tiktok.com/@congratsengineer/video/7711892595084905742?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep75-stepwell | ar.instagram | sent |  | 2026-11-24T23:03:55.212Z https://www.instagram.com/reel/DgJFsuRBFXV/ |
@@ -444,11 +460,11 @@
 | ep75-stepwell | en.instagram | sent |  | 2026-11-25T02:31:25.854Z https://www.instagram.com/reel/DgJdgFfzoxm/ |
 | ep75-stepwell | en.tiktok | sent |  | 2026-11-25T02:31:54.536Z https://www.tiktok.com/@congratsengineer/video/7711930731504635150?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep76-cooker | ar.instagram | sent |  | 2026-11-26T16:33:46.898Z https://www.instagram.com/reel/DgNiusJuhsc/ |
-| ep76-cooker | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T20:30:00.000Z |
+| ep76-cooker | ar.tiktok | error (not re-read) |  | 2026-11-26T20:30:00.000Z |
 | ep76-cooker | en.instagram | sent |  | 2026-11-26T13:31:53.771Z https://www.instagram.com/reel/DgNN6tIBCPy/ |
 | ep76-cooker | en.tiktok | sent |  | 2026-11-26T13:31:55.330Z https://www.tiktok.com/@congratsengineer/video/7712471946658729230?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep77-goldengate | ar.instagram | sent |  | 2026-11-26T20:05:04.642Z https://www.instagram.com/reel/DgN60FKhhJL/ |
-| ep77-goldengate | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T23:30:00.000Z |
+| ep77-goldengate | ar.tiktok | error (not re-read) |  | 2026-11-26T23:30:00.000Z |
 | ep77-goldengate | en.instagram | sent |  | 2026-11-26T16:04:46.718Z https://www.instagram.com/reel/DgNfZcLgeWA/ |
 | ep77-goldengate | en.tiktok | sent |  | 2026-11-26T16:04:17.013Z https://www.tiktok.com/@congratsengineer/video/7712511370486467853?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep78-airfryer | ar.instagram | sent |  | 2026-11-25T08:03:46.932Z https://www.instagram.com/reel/DgKDgR0hfJR/ |
@@ -460,7 +476,7 @@
 | ep79-kuwaittowers | en.instagram | sent |  | 2026-11-25T07:31:47.220Z https://www.instagram.com/reel/DgJ_6OPMtRL/ |
 | ep79-kuwaittowers | en.tiktok | sent |  | 2026-11-25T07:30:58.738Z https://www.tiktok.com/@congratsengineer/video/7712007914365406478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep80-fountain | ar.instagram | sent |  | 2026-11-25T13:04:11.424Z https://www.instagram.com/reel/DgKl7nZSB1N/ |
-| ep80-fountain | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T16:30:00.000Z |
+| ep80-fountain | ar.tiktok | error (not re-read) |  | 2026-11-27T16:30:00.000Z |
 | ep80-fountain | en.instagram | sent |  | 2026-11-25T10:02:07.169Z https://www.instagram.com/reel/DgKRGonORKO/ |
 | ep80-fountain | en.tiktok | sent |  | 2026-11-25T10:02:32.773Z https://www.tiktok.com/@congratsengineer/video/7712047017408744718?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep81-zipper | ar.instagram | sent |  | 2026-11-25T15:33:06.588Z https://www.instagram.com/reel/DgK27KAhyXL/ |
@@ -468,11 +484,11 @@
 | ep81-zipper | en.instagram | sent |  | 2026-11-25T12:32:11.967Z https://www.instagram.com/reel/DgKiStjsTCI/ |
 | ep81-zipper | en.tiktok | sent |  | 2026-11-25T12:31:20.557Z https://www.tiktok.com/@congratsengineer/video/7712085483958013197?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep82-hzmb | ar.instagram | sent |  | 2026-11-25T18:05:27.346Z https://www.instagram.com/reel/DgLIY04OcDI/ |
-| ep82-hzmb | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-25T18:00:00.000Z |
+| ep82-hzmb | ar.tiktok | error (not re-read) |  | 2026-11-25T18:00:00.000Z |
 | ep82-hzmb | en.instagram | sent |  | 2026-11-25T15:04:22.302Z https://www.instagram.com/reel/DgKztGXMQHm/ |
 | ep82-hzmb | en.tiktok | sent |  | 2026-11-25T15:05:25.655Z https://www.tiktok.com/@congratsengineer/video/7712124938336914718?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep83-thermos | ar.instagram | sent |  | 2026-11-25T20:32:20.574Z https://www.instagram.com/reel/DgLZMkMiRWE/ |
-| ep83-thermos | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-25T20:30:00.000Z |
+| ep83-thermos | ar.tiktok | error (not re-read) |  | 2026-11-25T20:30:00.000Z |
 | ep83-thermos | en.instagram | sent |  | 2026-11-25T17:33:46.501Z https://www.instagram.com/reel/DgLEtoVKwPM/ |
 | ep83-thermos | en.tiktok | sent |  | 2026-11-25T17:33:00.153Z https://www.tiktok.com/@congratsengineer/video/7712163099251576077?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep84-hooverdam | ar.instagram | sent |  | 2026-11-25T23:04:39.922Z https://www.instagram.com/reel/DgLqe-IMUJJ/ |
@@ -480,7 +496,7 @@
 | ep84-hooverdam | en.instagram | sent |  | 2026-11-25T20:03:47.614Z https://www.instagram.com/reel/DgLV5REp7bV/ |
 | ep84-hooverdam | en.tiktok | sent |  | 2026-11-25T20:03:14.041Z https://www.tiktok.com/@congratsengineer/video/7712201930176548109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep85-dubaiframe | ar.instagram | sent |  | 2026-11-26T01:31:40.020Z https://www.instagram.com/reel/DgL7eG8Bp6f/ |
-| ep85-dubaiframe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T16:00:00.000Z |
+| ep85-dubaiframe | ar.tiktok | error (not re-read) |  | 2026-11-26T16:00:00.000Z |
 | ep85-dubaiframe | en.instagram | sent |  | 2026-11-25T22:31:19.624Z https://www.instagram.com/reel/DgLm29ltc9q/ |
 | ep85-dubaiframe | en.tiktok | sent |  | 2026-11-25T22:31:23.024Z https://www.tiktok.com/@congratsengineer/video/7712240098909228301?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep86-kettle | ar.instagram | sent |  | 2026-11-26T04:01:48.355Z https://www.instagram.com/reel/DgMMqvTBy9_/ |
@@ -500,11 +516,11 @@
 | ep89-noor | en.instagram | sent |  | 2026-11-26T08:31:33.182Z https://www.instagram.com/reel/DgMrjX8MYL5/ |
 | ep89-noor | en.tiktok | sent |  | 2026-11-26T08:31:05.197Z https://www.tiktok.com/@congratsengineer/video/7712394448302329102?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep90-pen | ar.instagram | sent |  | 2026-11-26T14:04:59.718Z https://www.instagram.com/reel/DgNRmjmI3RA/ |
-| ep90-pen | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T14:00:00.000Z |
+| ep90-pen | ar.tiktok | error (not re-read) |  | 2026-11-26T14:00:00.000Z |
 | ep90-pen | en.instagram | sent |  | 2026-11-26T11:06:07.122Z https://www.instagram.com/reel/DgM8_7fprjC/ |
 | ep90-pen | en.tiktok | sent |  | 2026-11-26T11:03:24.955Z https://www.tiktok.com/@congratsengineer/video/7712433617896525069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep91-arch | ar.instagram | sent |  | 2026-11-26T22:31:34.012Z https://www.instagram.com/reel/DgOLrBrSWFK/ |
-| ep91-arch | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T02:30:00.000Z |
+| ep91-arch | ar.tiktok | error (not re-read) |  | 2026-11-27T02:30:00.000Z |
 | ep91-arch | en.instagram | sent |  | 2026-11-26T18:32:45.318Z https://www.instagram.com/reel/DgNwTStBNd_/ |
 | ep91-arch | en.tiktok | sent |  | 2026-11-26T18:31:51.462Z https://www.tiktok.com/@congratsengineer/video/7712549407450877198?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep92-seatbelt | ar.instagram | sent |  | 2026-11-27T01:02:24.901Z https://www.instagram.com/reel/DgOc7TOhQlS/ |
@@ -520,15 +536,15 @@
 | ep94-smokealarm | en.instagram | sent |  | 2026-11-27T14:04:59.199Z https://www.instagram.com/reel/DgP2ZzoBnji/ |
 | ep94-smokealarm | en.tiktok | sent |  | 2026-11-27T14:04:40.297Z https://www.tiktok.com/@congratsengineer/video/7712851506642357518?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep95-falkirk | ar.instagram | sent |  | 2026-11-27T11:03:45.814Z https://www.instagram.com/reel/DgPhwqKJwlE/ |
-| ep95-falkirk | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T14:30:00.000Z |
+| ep95-falkirk | ar.tiktok | error (not re-read) |  | 2026-11-27T14:30:00.000Z |
 | ep95-falkirk | en.instagram | sent |  | 2026-11-27T16:32:23.095Z https://www.instagram.com/reel/DgQHXu3IlGE/ |
 | ep95-falkirk | en.tiktok | sent |  | 2026-11-27T16:32:16.454Z https://www.tiktok.com/@congratsengineer/video/7712889713308208397?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep96-handwarmer | ar.instagram | sent |  | 2026-11-27T14:04:28.003Z https://www.instagram.com/reel/DgP2R3eBGs2/ |
-| ep96-handwarmer | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T20:30:00.000Z |
+| ep96-handwarmer | ar.tiktok | error (not re-read) |  | 2026-11-27T20:30:00.000Z |
 | ep96-handwarmer | en.instagram | sent |  | 2026-11-27T19:03:52.382Z https://www.instagram.com/reel/DgQYrQpCvI6/ |
 | ep96-handwarmer | en.tiktok | sent |  | 2026-11-27T19:03:44.872Z https://www.tiktok.com/@congratsengineer/video/7712928614118952206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep97-museum | ar.instagram | sent |  | 2026-11-27T17:04:57.599Z https://www.instagram.com/reel/DgQLGN7h7sW/ |
-| ep97-museum | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T23:30:00.000Z |
+| ep97-museum | ar.tiktok | error (not re-read) |  | 2026-11-27T23:30:00.000Z |
 | ep97-museum | en.instagram | sent |  | 2026-11-27T21:34:03.639Z https://www.instagram.com/reel/DgQptv9SG2c/ |
 | ep97-museum | en.tiktok | sent |  | 2026-11-27T21:31:07.430Z https://www.tiktok.com/@congratsengineer/video/7712966724521348365?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep98-rainvortex | ar.instagram | sent |  | 2026-11-27T20:04:02.940Z https://www.instagram.com/reel/DgQfjXXBfi5/ |
@@ -546,10 +562,10 @@
 | sm02 | en.instagram | sent |  | 2026-11-22T20:16:16.547Z https://www.instagram.com/reel/DgDo_XSguAT/ |
 | sm02 | en.tiktok | sent |  | 2026-11-22T20:16:52.404Z https://www.tiktok.com/@congratsengineer/video/7711091895430024461?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm03 | ar.instagram | sent |  | 2026-11-23T18:32:33.518Z https://www.instagram.com/reel/DgGB6F5B1lE/ |
-| sm03 | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-25T02:00:00.000Z |
+| sm03 | ar.tiktok | error (not re-read) |  | 2026-11-25T02:00:00.000Z |
 | sm03 | en.instagram | sent |  | 2026-11-23T20:16:15.952Z https://www.instagram.com/reel/DgGNynth79K/ |
 | sm03 | en.tiktok | sent |  | 2026-11-23T20:16:55.822Z https://www.tiktok.com/@congratsengineer/video/7711462975671897357?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm04 | ar.instagram | sent |  | 2026-11-24T18:33:23.397Z https://www.instagram.com/reel/DgImuO-hc6f/ |
-| sm04 | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-24T18:30:00.000Z |
+| sm04 | ar.tiktok | error (not re-read) |  | 2026-11-24T18:30:00.000Z |
 | sm04 | en.instagram | sent |  | 2026-11-24T20:16:43.883Z https://www.instagram.com/reel/DgIynESSfO4/ |
 | sm04 | en.tiktok | sent |  | 2026-11-24T20:17:11.465Z https://www.tiktok.com/@congratsengineer/video/7711834144270994702?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
