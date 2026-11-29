@@ -38,7 +38,7 @@ export type Layout = {
 
 // 9:16 short: content kept above the bottom 40% (TikTok / Reels / Shorts UI), like the reference
 export const VERTICAL: Layout = {
-  w: 1080, h: 1920, headY: 245, headSize: 66, subY: 1075, subSize: 40,
+  w: 1080, h: 1920, headY: 245, headSize: 66, subY: 1085, subSize: 46,
   stageX: 540, stageY: 780, groundY: 884, scale: 1.3,
 };
 

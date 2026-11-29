@@ -1,0 +1,190 @@
+name: Islamic render
+# Renders the Islamic channel's sermon-style videos (islamic/sermon-style, Remotion) in parallel pieces, so a whole
+# day's videos take minutes instead of hours in a chat workspace.
+#   in:   the orphan branch isl-jobs, jobs/<name>/job.json (comp Long or Short, frames), episode.json, mix.m4a
+#         (packed and pushed by islamic/sermon-style/tools/pack_job.py and push_jobs.sh)
+#   code: main, islamic/sermon-style (push new scenes before starting a run)
+#   out:  the orphan branch isl-out: <name>.mp4 (always under 90 MB, so GitHub takes it and the YouTube Studio route
+#         can read it from a raw link) and manifest.json. Files older than keep_days are dropped; the branch is always one
+#         commit, so the repository does not grow. Raw links: raw.githubusercontent.com/<repo>/isl-out/<file>
+# No keys are used. Nothing is posted anywhere.
+on:
+  workflow_dispatch:
+    inputs:
+      names:
+        description: "job names, comma separated (folders under jobs/ on the isl-jobs branch)"
+        required: true
+      chunk:
+        description: "frames per piece"
+        default: "1500"
+      keep_days:
+        description: "days to keep older files on isl-out"
+        default: "4"
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: isl-jobs
+          fetch-depth: 1
+      - id: p
+        env:
+          NAMES: ${{ inputs.names }}
+          CHUNK: ${{ inputs.chunk }}
+        run: |
+          python3 - <<'EOF'
+          import json, os, re
+          names = [n.strip() for n in os.environ["NAMES"].split(",") if n.strip()]
+          chunk = max(200, int(os.environ["CHUNK"]))
+          m = []
+          for n in names:
+              assert re.fullmatch(r"[A-Za-z0-9_.-]+", n), n
+              j = json.load(open(f"jobs/{n}/job.json"))
+              assert j["comp"] in ("Long", "Short"), j
+              a, k = 0, 0
+              while a < j["frames"]:
+                  b = min(j["frames"] - 1, a + chunk - 1)
+                  if j["frames"] - 1 - b < chunk // 4:      # no tiny last piece
+                      b = j["frames"] - 1
+                  m.append({"name": n, "comp": j["comp"], "part": f"{k:03d}", "from": a, "to": b})
+                  a, k = b + 1, k + 1
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write("matrix=" + json.dumps({"include": m}) + "\n")
+          print(len(m), "pieces for", len(names), "videos")
+          EOF
+  render:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: islamic/sermon-style
+      - name: This video's data
+        run: |
+          git fetch -q --depth 1 origin isl-jobs
+          mkdir -p islamic/sermon-style/src/data
+          git show "FETCH_HEAD:jobs/${{ matrix.name }}/episode.json" > islamic/sermon-style/src/data/episode.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/cache@v4
+        id: nm
+        with:
+          path: islamic/sermon-style/node_modules
+          key: sermon-nm-v1-${{ hashFiles('islamic/sermon-style/package-lock.json') }}
+      - name: Libraries
+        if: steps.nm.outputs.cache-hit != 'true'
+        working-directory: islamic/sermon-style
+        run: |
+          npm ci --no-audit --no-fund
+          npx remotion browser ensure || echo "no own browser: the runner's Chrome will be used"
+      - name: Render the piece
+        working-directory: islamic/sermon-style
+        run: |
+          go() { npx remotion render "${{ matrix.comp }}" part.mp4 --muted --frames=${{ matrix.from }}-${{ matrix.to }} --concurrency=100% --log=error; }
+          go || { echo "second try with the runner's Chrome"; rm -f part.mp4; REMOTION_CHROME=/usr/bin/google-chrome go; }
+          ls -la part.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.name }}-${{ matrix.part }}
+          path: islamic/sermon-style/part.mp4
+          retention-days: 1
+          compression-level: 0
+          if-no-files-found: error
+  join:
+    needs: [plan, render]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    concurrency:
+      group: isl-out
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: isl-jobs
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          pattern: part-*
+      - name: ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg
+      - name: Join, add the sound, fit for upload
+        env:
+          NAMES: ${{ inputs.names }}
+        run: |
+          python3 - <<'EOF'
+          import glob, json, os, subprocess
+          os.makedirs("out", exist_ok=True)
+          run = lambda *c: subprocess.run(c, check=True)
+          dur = lambda p: float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                               capture_output=True, text=True).stdout)
+          for n in [x.strip() for x in os.environ["NAMES"].split(",") if x.strip()]:
+              j = json.load(open(f"jobs/{n}/job.json"))
+              parts = sorted(glob.glob(f"parts/part-{n}-*/part.mp4"))
+              assert parts, f"no pieces for {n}"
+              with open("list.txt", "w") as f:
+                  f.writelines(f"file '{os.path.abspath(p)}'\n" for p in parts)
+              run("ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", "list.txt", "-c", "copy", "silent.mp4")
+              d = dur("silent.mp4")
+              want = j["frames"] / j["fps"]
+              assert abs(d - want) < 0.2, f"{n}: {d:.2f} s of picture, expected {want:.2f}"
+              full, mix = f"out/{n}.mp4", f"jobs/{n}/mix.m4a"
+              tail = ["-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-af", "apad", "-t", f"{d:.3f}", "-movflags", "+faststart"]
+              head = ["ffmpeg", "-v", "error", "-y", "-i", "silent.mp4", "-i", mix, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium"]
+              # GitHub takes 100 MB a file, and the YouTube Studio route reads the file from a raw link: stay under 90 MB
+              guess = os.path.getsize("silent.mp4") / 1e6 * (0.5 if j["comp"] == "Short" else 0.72)
+              if guess <= 88:
+                  run(*head, "-crf", "23" if j["comp"] == "Short" else "21", *tail, full)
+              if guess > 88 or os.path.getsize(full) / 1e6 > 90:
+                  kbps = int(88 * 8000 / d) - 200
+                  run("ffmpeg", "-v", "error", "-y", "-i", "silent.mp4", "-c:v", "libx264", "-preset", "medium", "-b:v", f"{kbps}k",
+                      "-pass", "1", "-an", "-f", "null", "/dev/null")
+                  run(*head, "-b:v", f"{kbps}k", "-pass", "2", *tail, full)
+                  print(f"{n}: fitted at {kbps} kb/s")
+              print(f"{n}: {d:.1f} s, {os.path.getsize(full) / 1e6:.1f} MB")
+          EOF
+      - name: Put the videos on isl-out
+        env:
+          KEEP_DAYS: ${{ inputs.keep_days }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir pub && cd pub
+          git init -q && git checkout -q --orphan isl-out
+          git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          if git fetch -q --depth 1 origin isl-out 2>/dev/null; then git checkout -q FETCH_HEAD -- . ; fi
+          python3 - <<'EOF'
+          import datetime as dt, glob, json, os, shutil, subprocess
+          now = dt.datetime.now(dt.timezone.utc)
+          man = json.load(open("manifest.json")) if os.path.exists("manifest.json") else {}
+          keep = float(os.environ["KEEP_DAYS"])
+          for f, info in list(man.items()):
+              if (now - dt.datetime.fromisoformat(info["added"])).total_seconds() > keep * 86400 or not os.path.exists(f):
+                  if os.path.exists(f):
+                      os.remove(f)
+                  man.pop(f)
+          for p in sorted(glob.glob("../out/*.mp4")):
+              f = os.path.basename(p)
+              shutil.copy(p, f)
+              d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f],
+                                       capture_output=True, text=True).stdout)
+              man[f] = {"added": now.isoformat(timespec="seconds"), "bytes": os.path.getsize(f), "seconds": round(d, 2)}
+          json.dump(man, open("manifest.json", "w"), indent=1, sort_keys=True)
+          EOF
+          git add -A
+          git -c user.name="islamic-render" -c user.email="actions@users.noreply.github.com" commit -qm "videos $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -q --force origin isl-out
+          ls -la

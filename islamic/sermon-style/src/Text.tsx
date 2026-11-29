@@ -87,6 +87,7 @@ export const Subtitle: React.FC<{text: string; from: number; to: number; layout:
       style={{
         position: 'absolute', left: 0, width: layout.w, top: layout.subY - layout.subSize, height: layout.subSize * 2,
         display: 'flex', alignItems: 'center', justifyContent: 'center', direction: 'rtl', opacity: o * 0.92,
+        padding: `0 ${Math.round(layout.w * 0.075)}px`, boxSizing: 'border-box', textAlign: 'center', lineHeight: 1.5,
         fontFamily: FONT.sans, fontWeight: 600, fontSize: layout.subSize, color: col,
         textShadow: color === 'w' ? 'none' : `0 0 14px ${color === 'r' ? C.redGlow : C.goldGlow}`,
         filter: `blur(${((1 - ramp(f, from, from + 10)) * 6).toFixed(2)}px)`,
