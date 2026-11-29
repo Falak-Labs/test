@@ -1,0 +1,234 @@
+{
+ "slug": "ep120-airbag",
+ "kit": "airbag",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A car's airbag fills up faster than you can blink.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how can a bag be ready that fast?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "A tiny weight on a chip feels the crash: when the car stops hard, it keeps moving, like you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But potholes jolt the car too, and a bag fired then would hit you for nothing.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a computer fires it only in a real crash, like hitting a wall at bike speed.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "And pumping air in would be far too slow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a small pellet burns in a flash, making a burst of gas, mostly nitrogen, the main gas in air.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a bag as hard as a ball would bounce your head back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So it has small holes. The gas leaks out at once, so it is soft when you reach it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the World Cup's offside robot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "How is it ready that fast? Feeling, firing and filling take about one twentieth of a second, a quarter of a blink.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In America alone, front airbags saved over fifty thousand lives in thirty years.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built an airbag yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It fills in a blink. A beach float, sadly, still takes all afternoon.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.2,
+   "lufs": -14.0,
+   "peak": -1.7,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/200",
+   "mix_lines_off": [
+    "L 1 1 diff  | A car's airbag shows up faster than you can blink.",
+    "L10 1 diff  | Follow along, because next we are building the World Cups offside robot.",
+    "L12 3 diff  | In America alone, front airbags saved over 50,000 lives in 30 years."
+   ],
+   "size_mb": 10.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الوسادة الهوائية في سيارتك تمتلئ أسرع من رمشة عينك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "فكيف تكون جاهزة بهذه السرعة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "قطعة صغيرة في شريحة تشعر بالحادث، لأنها تندفع مثلك حين تقف السيارة فجأة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "لكن الحفرة تهز السيارة أيضًا، ولا نريد الوسادة عندها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لذلك يطلقها حاسوب صغير في الحادث الحقيقي فقط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "والمضخة أبطأ من أن تملأها في الوقت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "لذلك تحترق حبة صغيرة في لمح البصر، فتطلق غازًا يملأ الوسادة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "لكن لو كانت صلبة مثل الكرة، لارتدّ رأسك عنها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "لذلك فيها ثقوب يخرج منها الغاز، فتلين قبل أن تصل إليها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، ففي المرة القادمة نبني روبوت التسلل في كأس العالم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "كيف تكون جاهزة بهذه السرعة؟ كل هذا يحدث في ربع رمشة عين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وفي أمريكا وحدها، أنقذت أكثر من خمسين ألف شخص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، لقد صنعتَ الوسادة الهوائية بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "تمتلئ في رمشة عين. أما عوامة البحر، فتنفخها نصف ساعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.2,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 9.9,
+   "cover": true
+  }
+ }
+}
