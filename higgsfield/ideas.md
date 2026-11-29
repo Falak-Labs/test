@@ -8180,3 +8180,47 @@ Checked, nothing new
   2027", which failed to load twice before, and the 2026 pages of Sprout Social, SocialBee and keg).
 - Line 13 still for 118: the fetch of Wikimedia Commons' King Fahd Causeway category was refused (a permission prompt
   went unanswered), so its photos' licences are still unchecked and a Chrome run's AI picture stays the plan.
+
+## 2026-11-28 23:00 PT (hourly runner, cloud run)
+
+- AIR Media-Tech's "13 types of Shorts that always go viral" (new to these notes; the web-fetch agent read it this
+  hour; "Last updated 19 Jan 2026", a creator-services company's blog, so a vendor page). Its types: the "Wait for It"
+  reveal (a payoff in the last 1-3 s, which it says "pushes 90%+ completion rates", with no data shown), the Overheard
+  Moment, the Silent Hook (text or pictures only), the hyper-specific tip or "Did You Know", skits and PoV, "You're
+  Doing It Wrong" (a myth corrected, calm and educational), reactions, "Nobody Talks About This", the Process Speedrun
+  ("time compression is satisfying", building among its examples), the Looping Short (the end runs back into the
+  start), the relatable pain point, the Data Drop (one surprising number, explained) and humorous animations. None is
+  labelled science or engineering, and it names no example channel. For us, with no change to the 14 lines: cut line
+  14's last picture so it runs straight back into line 1's hook picture (a Looping Short: YouTube and Instagram count
+  every replay as a view, the TechCrunch note of Mar 26 2025 above, while YPP still goes by engaged views); the reveal
+  held to the end is already the v3 recipe, and line 12's three numbers are the Data Drop.
+  [AIR Media-Tech, upd. Jan 19 2026](https://air.io/en/youtube-hacks/13-types-of-shorts-that-always-go-viral-with-examples)
+- DPLA, the Digital Public Library of America (new to these notes; the web-fetch agent read its terms and the
+  University of Utah's guide to it this hour): one search across items held by US libraries, archives and museums,
+  most of them from special collections. The rights stay with each item: "items in DPLA may still be under
+  copyright", so use the "How Can I Use It?" filter at the upper left of the results (it links to
+  dp.la/about/rights-categories) and read the item's "Rights" or "Standardized Rights Statement" field (the guide,
+  "Last Updated: Nov 24, 2026"). DPLA's own metadata is CC0; its terms ("Last modified on May 3, 2016") put the site's
+  own content under CC BY 3.0 but tie the pictures in its exhibitions and source sets to the rights in each one's
+  record, and ask users to "refrain from scraping or copying any of the Visual Assets". For us: one place to search
+  US libraries' old photos (a bridge or dam by name) for the line 12-13 stills now that the clips stop, taking each
+  file from the holding library's own page and only when that item's own statement says no copyright or a free
+  licence.
+  [DPLA, Terms and Conditions](https://dp.la/about/terms-conditions),
+  [University of Utah, DPLA guide, upd. Nov 24 2026](https://campusguides.lib.utah.edu/dpla)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the search gave the same pages again (33-day, 14-day, 7-day bonus, 4K 11-day, plan change,
+  "Did Higgsfield Change Its Seedance Unlimited Plan?", "What Creators Really Get", New Unlimited, trak.in): midnight
+  PT tonight still ends free Seedance 2.5 video. The one page new to these notes, geo.higgsfield.ai's "Is Higgsfield
+  Seedance 2 Unlimited Worth It?" ("Last updated: 6/22/2026", marked AI-written), is about July's ended Seedance 2.0
+  Fast add-on (480p and 720p, "access ends July 17"; sold to annual plans at $35 for a day, $170 for 7 days and $299
+  for 14; "There's no hard cap on volume in Unlimited mode. The practical limit is queue time."): it does not show
+  annual Plus holding unlimited Seedance 2.0 today, so the 21:00 entry's lead stays a look on a Chrome run, with no
+  job.
+  [Higgsfield geo, upd. Jun 22 2026](https://geo.higgsfield.ai/blog/higgsfield-seedance-2-unlimited-worth-it-3)
+- Trends: no December 2026 Reels page yet (the search gave the 2026 pages of Later, SocialBee, Buffer, Sprout Social,
+  SocialPilot, Metricool, ManyChat and Vista Social, not read); Know Your Meme's "How X Works" meme page: the fetch
+  was refused (a permission prompt went unanswered), so that format stays unchecked.
+- Free AI video: the "launched this week" search gave only lists already here (tech.co, Digital Trends, HeyGen,
+  Google Vids with Veo 3.1) and a vendor press release (not read).
