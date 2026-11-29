@@ -23,7 +23,7 @@ levels:
     still: 59.0
     en: {world: "LUNCH TIME", boss: "THE HUNGER", sub: "NO POT  ·  NO STOVE", unlocked: "INSTANT NOODLES",
          stamp: "NO STOVE", chips: [["1958", "THE FIRST ONE"], ["1 YEAR", "IN A SHED"], ["124 B", "SERVINGS IN 2025"]]}
-    ar: {world: "وقت الغداء", boss: "الجوع", sub: "بلا مطبخ", unlocked: "النودلز السريعة",
+    ar: {world: "وقت الغداء", boss: "الجوع", sub: "بلا مطبخ", unlocked: "النودلز السريعة",                  # a short sub: it must stay right of the ع's deep tail
          stamp: "بلا مطبخ", chips: [["1958", "أول نودلز سريعة"], ["1", "سنة في المخزن"], ["124", "مليار وجبة في 2025"]]}
   - kit: bubblewrap
     music: desert
@@ -33,7 +33,7 @@ levels:
     en: {world: "5 PM", boss: "THE DROP", sub: "EVERY BOX  ·  ONE HARD FALL", unlocked: "BUBBLE WRAP",
          stamp: "FRAGILE", chips: [["2", "SHOWER CURTAINS"], ["1", "WALLPAPER FLOP"], ["1000s", "OF AIR BUBBLES"]]}
     ar: {world: "الخامسة مساءً", boss: "السقوط", sub: "كل صندوق  ·  وسقطة واحدة", unlocked: "غلاف الفقاعات",
-         stamp: "قابل للكسر", chips: [["2", "ستارتا حمّام"], ["1", "ورق جدران فاشل"], ["1000s", "فقاعة هواء"]]}
+         stamp: "قابل للكسر", chips: [["2", "ستارتا حمّام"], ["1", "ورق جدران فاشل"], ["1000+", "فقاعة هواء"]]}
   - kit: pinlock
     music: ondol
     color: "#C4B5FD"
@@ -41,7 +41,7 @@ levels:
     still: 59.6                       # the key in the lock at night, the pins lined up
     en: {world: "MIDNIGHT", boss: "THE WRONG KEY", sub: "ONE DOOR  ·  THOUSANDS OF KEYS", unlocked: "THE PIN TUMBLER LOCK",
          stamp: "ANY KEY", chips: [["5", "PINS"], ["1000s", "OF KEYS"], ["4,000", "YEARS OLD"]]}
-    ar: {world: "منتصف الليل", boss: "المفتاح الخطأ", sub: "باب واحد  ·  وآلاف المفاتيح", unlocked: "قفل الدبابيس",
+    ar: {world: "منتصف الليل", boss: "المفتاح الخطأ", sub: "آلاف المفاتيح", unlocked: "قفل الدبابيس",        # a short sub: the deep tail of the ح in the middle of the name reaches down into a longer one
          stamp: "أي مفتاح", chips: [["5", "دبابيس"], ["1000+", "مفتاح مختلف"], ["4,000", "سنة عمر الفكرة"]]}
 en:
   chip: "SURVIVAL MODE  ·  YOU VS A BAD DAY"
