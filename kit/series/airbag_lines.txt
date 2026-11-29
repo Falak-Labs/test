@@ -1,0 +1,14 @@
+A car's airbag fills up faster than you can blink.
+So how can a bag be ready that fast?
+A tiny weight on a chip feels the crash: when the car stops hard, it keeps moving, like you.
+But potholes jolt the car too, and a bag fired then would hit you for nothing.
+So a computer fires it only in a real crash, like hitting a wall at bike speed.
+And pumping air in would be far too slow.
+So a small pellet burns in a flash, making a burst of gas, mostly nitrogen, the main gas in air.
+But a bag as hard as a ball would bounce your head back.
+So it has small holes. The gas leaks out at once, so it is soft when you reach it.
+Follow along, because next we are building the World Cup's offside robot.
+How is it ready that fast? Feeling, firing and filling take about one twentieth of a second, a quarter of a blink.
+In America alone, front airbags saved over fifty thousand lives in thirty years.
+And congrats, you just built an airbag yourself.
+It fills in a blink. A beach float, sadly, still takes all afternoon.

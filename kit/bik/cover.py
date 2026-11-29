@@ -20,7 +20,8 @@ INK = "#070B1F"
 GRID_TOP, GRID_BOTTOM = 240, 1680
 MAX_W = 940
 
-_AR = re.compile(r"^\s*و?(مبروك)[،,]?\s*(.*?(?:بنيت|سويت لك|سويت))\s+(.+?)\s+(?:بإيدك|بإيديك|بايدك|بيدك|بإيدك)\s*[.!؟]?\s*$")
+# STYLE v4 (Nov 29 2026): the simple-Arabic closer "ومبروك، لقد صنعتَ ... بنفسك." as well as the old dialect ones
+_AR = re.compile(r"^\s*و?(مبروك)[،,]?\s*(.*?(?:بنيت|سويت لك|سويت|صنعتَ|صنعت))\s+(.+?)\s+(?:بإيدك|بإيديك|بايدك|بيدك|بإيدك|بنفسك)\s*[.!؟]?\s*$")
 _EN = re.compile(r"just built (.+?)(?: yourself)?\s*[.!]?\s*$", re.I)
 
 
