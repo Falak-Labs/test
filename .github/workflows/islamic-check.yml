@@ -1,0 +1,132 @@
+name: Islamic hadith check
+# Hears the hadith lines of a recorded voice with speech models that write Arabic vowel marks (and phonemes), so every
+# hadith is checked vowel by vowel before a video is finished. Owner's rule (Nov 29 2026): no mistake is ever allowed
+# in the pronunciation of a hadith or a verse. (Verses are never read by the voice: they are shown as text only.)
+#
+# In:  the orphan branch isl-check, folder <set>/ with clips/<id>.wav (16 kHz) and refs.json (the vowelled text);
+#      made by islamic/sermon-style/tools/vowel_set.py and pushed by tools/push_check.sh.
+# Out: one commit on the same branch with <set>/heard/<engine>.json (what each model heard, nothing else).
+#      islamic/sermon-style/tools/vowel_report.py compares it with the reference text.
+# No secret is used: the models are public and run on the runner's CPU.
+on:
+  workflow_dispatch:
+    inputs:
+      set:
+        description: "Folder on the branch isl-check"
+        required: true
+        default: "day"
+      engines:
+        description: "Which listeners (comma-separated): nemo, deepar, phones, cohere"
+        required: false
+        default: "nemo,deepar,phones,cohere"
+permissions:
+  contents: write
+concurrency:
+  group: islamic-check-${{ inputs.set }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    outputs:
+      engines: ${{ steps.m.outputs.engines }}
+    steps:
+      - id: m
+        env:
+          ENGINES: ${{ inputs.engines }}
+        run: |
+          python3 - <<'EOF' >> "$GITHUB_OUTPUT"
+          import json, os
+          ok = ["nemo", "deepar", "phones", "cohere"]
+          e = [x.strip() for x in os.environ["ENGINES"].split(",") if x.strip() in ok]
+          print("engines=" + json.dumps(e or ok))
+          EOF
+  hear:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: ${{ fromJson(needs.plan.outputs.engines) }}
+    env:
+      SET: ${{ inputs.set }}
+      HF_HUB_DISABLE_TELEMETRY: "1"
+      TOKENIZERS_PARALLELISM: "false"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            islamic/sermon-style/tools
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          ref: isl-check
+          fetch-depth: 1
+          path: chk
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Libraries
+        run: |
+          set -e
+          pip install --quiet --upgrade pip
+          pip install --quiet torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install --quiet numpy soundfile huggingface_hub
+          case "${{ matrix.engine }}" in
+            nemo)
+              sudo apt-get update -qq && sudo apt-get install -y -qq libsndfile1 ffmpeg sox >/dev/null
+              pip install --quiet Cython packaging
+              pip install --quiet "nemo_toolkit[asr]"
+              ;;
+            *)
+              pip install --quiet --upgrade transformers accelerate sentencepiece librosa
+              ;;
+          esac
+          pip list 2>/dev/null | grep -i -E "^(torch|transformers|nemo|numpy|huggingface)" || true
+      - name: Hear the clips
+        run: |
+          set -e
+          ls "chk/$SET/clips" | wc -l
+          python3 islamic/sermon-style/tools/hear_vowels.py "${{ matrix.engine }}" "chk/$SET/clips" "heard-${{ matrix.engine }}.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: heard-${{ matrix.engine }}
+          path: heard-${{ matrix.engine }}.json
+          if-no-files-found: ignore
+          retention-days: 3
+  save:
+    needs: hear
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      SET: ${{ inputs.set }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: isl-check
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: heard-*
+          path: got
+          merge-multiple: true
+      - name: Save what was heard
+        run: |
+          set -e
+          mkdir -p "$SET/heard"
+          ls -la got || true
+          for f in got/heard-*.json; do
+            [ -f "$f" ] || continue
+            n=$(basename "$f" .json); n=${n#heard-}
+            cp "$f" "$SET/heard/$n.json"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$SET/heard"
+          git diff --cached --quiet && { echo "nothing heard"; exit 0; }
+          git commit -q -m "heard: $SET $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do git push -q origin HEAD:isl-check && break; git pull -q --rebase origin isl-check; sleep 3; done
