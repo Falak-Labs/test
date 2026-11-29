@@ -8488,3 +8488,64 @@ Checked, nothing new
   Yangtze one.
 - Free AI video: SkyReels (Skywork; open V2 weights, a V4 page) is new as a name only: no free-tier or commercial-use
   terms read, and open weights need a GPU.
+
+## 2026-11-29 05:00 PT (hourly runner, cloud run)
+
+Formats
+- Mellow Hub's weekly page ("TikTok and Shorts trends this week: 24 November 2026", "Published November 24, 2026",
+  no author; new to these notes) has a building format on TikTok, "Build something with a built-in limit", tagline
+  "Start with the limit. Show it still works.": a DIY build opens on its limit (a landlord to please, a gap too
+  narrow for a house: @outdoorsavannah_us's cat wall through a stairwell and a closet, @bunkermind's two-storey home
+  in a narrow gap); the limit is the hook and the build proves it can be done. Its "your version": say the limit
+  (budget, space, time) in the first line, show the build in a few clear steps, end on the finished result. On
+  Shorts, "Five moments. Number them. Best one last.": a ranked countdown, the number on screen for each, the best
+  saved for last. No view counts or dates on either. Build-It use (our reading): the limit-first hook is our line 1
+  with the build's hardest constraint said first and the reveal as the proof (121's yakhchal: no electricity, ice
+  kept through a desert summer; 123's cat's eye: no power, no bulb; 119's Velcro: no glue, no buttons; check each
+  against its own facts first); the countdown fits a December "five strangest builds of 2026" Short cut from the
+  clips already in ai-media, now that free video has ended.
+  [Mellow Hub, Nov 24 2026](https://www.mellow.world/hub/blog/trends-this-week)
+
+Pictures
+- Three public-domain picture archives for the "then" shots of historic builds (new to these notes; terms pages read
+  this hour, none dated): Old Book Illustrations ("We do not try to limit the use of the Illustrations available on
+  OBI, but we cannot guarantee these Illustrations are noninfringing"; no credit asked for pictures; "as many
+  pictures as you wish", but no "offline browsing software, or website downloaders"; search, tags, subjects); the
+  Public Domain Image Archive by The Public Domain Review ("more than 10,000 out-of-copyright historical images" from
+  "more than 200 source institutions", rights labelled per image; commercial use "In most cases, yes", not for images
+  "only in the US public domain" or with attribution requirements; credit not required); From Old Books ("Commercial
+  Use Allowed. You can use the images commercially"; web-size files free, high-resolution ones "for a fee"; the site
+  warns "This site may be going away", "December 2026 hosting: 0% paid"). Build-It use (our reading): a real
+  engraving with a slow push-in instead of an AI picture for a history line (the 1783 balloon, Roman aqueducts,
+  early bridges), after reading that picture's own rights line; whether they hold our subjects was not checked.
+  [Old Book Illustrations, Terms of Use](https://www.oldbookillustrations.com/terms-of-use/),
+  [PDIA, Reusing Images](https://pdimagearchive.org/reusing-images), [PDIA, About](https://pdimagearchive.org/about),
+  [From Old Books, image licence](https://www.fromoldbooks.org/imagelicence.html)
+
+Sounds
+- The Blue Danube for the chore-ballet B6 (04:00 entry), followed up: Musopen's FAQ says public-domain works are
+  "free to be used, copied, performed and distributed by anyone for any purpose, even if sold for profit", "without
+  attribution, permission, license or royalty payment", but a recording "may remain under copyright protection" and
+  Musopen "cannot guarantee" its uploads are public domain; a user thread on its Goldberg page (not Musopen policy)
+  says YouTube still matches its files and advises to "file disputes against these matches each time you receive
+  one", and one dispute there was rejected. Two web searches turned up no Musopen page for the Blue Danube. The Air
+  Force file on Commons is "performed by The US Air Force Strings", "Arr. MSgt (Ret.) Charles Granofsky", taken from
+  the band's own site, and neither it nor the 2009 blog post that carries it lists the waltzes in the medley. So the
+  1912 Victor take (04:00 entry) is still the only Blue Danube here with its rights read.
+  [Musopen FAQ](https://musopen.org:443/faq/),
+  [Musopen, Goldberg Variations question 70](https://musopen.org/music/4107-goldberg-variations-bwv-988/questions/70/),
+  [Commons file, mirror](https://download.osmand.net/wiki/File:USAF_Band_Strauss_Waltz_Medley.ogg),
+  [Public Domain Audio & Video, May 13 2009](https://publicdomainaudiovideo.blogspot.com/2009/05/strauss-waltz-medley.html?m=0)
+
+Checked, nothing new
+- Trends: Virlo ("Updated November 28, 2026"; the week of Nov 23-29 "So far this week (6 of 7 days counted)") is
+  couple montages, party memes, a Thanksgiving song and "Boom Clap confetti pop" (here), nothing for science;
+  Postdom's 23-29 Nov section and its new formats ("Tell me you're X without telling me you're X", "Reaction") are
+  here. TokConnect (new as a page; "Data pulled 27 November 2026"): its Science list is three typed searches ("sheep
+  and goat farming practices" 252.6K, ▲ 335%; "GlowingJellyfish" 1.4K, ▲ 367%, 273 videos; "science formulas" 100),
+  and it says TikTok's Trending tab showed no science topics on 27 Nov (nor on 31 Oct). Our reading: science does not
+  trend as a topic there, so our posts ride the general formats.
+  [Virlo](https://virlo.ai/trends), [Postdom](https://postdom.com/blog/tiktok-trends),
+  [TokConnect, science](https://tokconnect.com/trends/science/)
+- Openings: the Tianshan Shengli Tunnel, the Huajiang Grand Canyon Bridge and Zaha Hadid's Danjiang Bridge came up
+  again and are here.
