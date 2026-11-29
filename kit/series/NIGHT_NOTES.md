@@ -3102,3 +3102,10 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
   at in both languages. Whisper small on the three English mixes: number formats only (CI's base.en heard "rusts" ->
   "rests", "King Fahd" -> "Kingfaihaed", "fills" -> "shows" under the airbag's boom: small hears all three right).
 - LINEUP: 118-120 taken; fourteen entries ahead (121-134), nothing appended.
+- Posts (e7513a4, pushed 20:54Z after Pages run 2036 on ea985e4 succeeded; Post episodes run 141, 20:56Z): the six
+  English Instagram + TikTok targets of 118-120 WAIT for room in Buffer's 10-post queue (English is 10 of 10 with
+  Sunday evening's 109-111 + sm08 and Monday's 112-115; 116-117's English still wait too). The evening run's push adds
+  them in due-time order (116, 117 first) once Sunday's posts are out; the runs of Nov 30 add the rest (118 is due
+  06:00 PT Tue). If none of 118-120 is on Buffer by Tue 00:00 PT, dispatch post.yml once. Arabic: the account is
+  blocked (allowance 0) and the targets are held anyway; YouTube held for Studio. state/ep118-120.json: no targets yet.
+  English allowance 60 -> 58 (this push cost 2); at about 15-20 a day it runs out around Dec 2 (reset about Dec 10).
