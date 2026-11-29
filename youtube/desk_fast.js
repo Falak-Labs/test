@@ -50,12 +50,12 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=do
   for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800); } }
   if(!vis(d.querySelector('ytcp-datetime-picker'))){ d.querySelector('#second-container-expand-button').click(); await sleep(1500); }
   const dp=d.querySelector('ytcp-datetime-picker'); const trig=dp.querySelector('#datepicker-trigger'); let date=norm(trig.innerText);
-  if(date!==m.date){ trig.click(); await sleep(1500);            // another day than the picker's own (catch-up uploads, Nov 29): type the date
-    const di=Array.from(document.querySelectorAll('ytcp-date-picker input, tp-yt-paper-dialog input, ytcp-popup-container input')).filter(x=>vis(x)&&!x.closest('#time-of-day-container'))[0];
-    if(!di) throw new Error('no date box: '+Array.from(document.querySelectorAll('ytcp-date-picker, #date-picker')).map(x=>x.outerHTML.replace(/\s+/g,' ').slice(0,300)).join(' ## '));
-    di.focus(); di.select(); document.execCommand('insertText', false, m.date); di.dispatchEvent(new Event('input',{bubbles:true})); await sleep(500);
-    for(const t of ['keydown','keypress','keyup']) di.dispatchEvent(new KeyboardEvent(t,{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true}));
-    di.dispatchEvent(new Event('change',{bubbles:true})); await sleep(1500); date=norm(trig.innerText); }
+  if(date!==m.date){ if(!vis(document.querySelector('ytcp-date-picker .calendar-month'))){ trig.click(); await sleep(1500); }   // another day than the picker's own (catch-up uploads): click the day in the calendar (typing the date does not take)
+    const [mon,dayc,yr]=m.date.replace(',','').split(' ');
+    const mo=Array.from(document.querySelectorAll('ytcp-date-picker .calendar-month')).find(x=>norm(x.querySelector('.calendar-month-label').innerText).toLowerCase()===(mon+' '+yr).toLowerCase());
+    const cell=mo&&Array.from(mo.querySelectorAll('span.calendar-day')).find(x=>norm(x.innerText)===dayc&&!x.classList.contains('disabled'));
+    if(!cell) throw new Error('no day cell for '+m.date);
+    cell.click(); await sleep(1500); date=norm(trig.innerText); }
   if(date!==m.date||U.chan()!==m.channel) throw new Error('date or channel: '+date);
   const inp=dp.querySelector('#time-of-day-container input'); inp.focus(); inp.select(); document.execCommand('insertText', false, m.time); inp.dispatchEvent(new Event('input',{bubbles:true})); await sleep(600);
   inp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true})); inp.dispatchEvent(new KeyboardEvent('keyup',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true}));
@@ -66,4 +66,8 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=do
   btn.click(); let ans='';
   for(let i=0;i<14&&!ans;i++){ await sleep(1000); const t=Array.from(document.querySelectorAll('ytcp-dialog, ytcp-video-share-dialog')).filter(vis).map(e=>norm(e.innerText)).join(' || '); const mm=t.match(/will be set to public on .*? (AM|PM)/); if(mm) ans=mm[0]; else { const g=Array.from(document.querySelectorAll('ytcp-dialog ytcp-button, ytcp-dialog button')).filter(x=>vis(x)&&norm(x.innerText)==='Got it')[0]; if(g) g.click(); } }
   await U.closeAll(); const o={key:KEY,id:link.split('/').pop(),date,time,ans}; U.res[KEY]=o; return JSON.stringify(o); };
+// A queue that runs in the page while the chat only looks in now and then (a browser_batch stops answering after about 3 minutes, the page goes on):
+//   window.__U.run(['key1','key2', ...])   then every minute or two   window.__U.stat()   until busy is false; err names the video that stopped it.
+U.run=(keys)=>{ U.q=keys.slice(); U.err=null; U.busy=true; (async()=>{ for(const k of keys){ try{ const m=(await U.meta())[k]; await U.up1(k); if(m.thumb) await U.thumb(k); await U.up2(k); U.q.shift(); }catch(e){ U.err={key:k,msg:String(e.message||e).slice(0,300)}; break; } } U.busy=false; })(); return 'started '+keys.length; };
+U.stat=()=>JSON.stringify({busy:U.busy, left:U.q, err:U.err, n:Object.keys(U.res).length, last:Object.values(U.res).slice(-1).map(o=>o.key+' '+o.id+' '+o.date+' '+o.time)});
 JSON.stringify({ready:true, chan:U.chan(), n:Object.keys(await U.meta()).length})
