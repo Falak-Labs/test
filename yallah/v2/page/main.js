@@ -193,7 +193,8 @@
 
     // who is speaking, and how open the mouth is
     const who = b.sil ? null : b.sp, was = prev ? (prev.sil ? null : prev.sp) : null;
-    const f = Math.floor(p * 30), lvl = (!b.sil && f >= 0 && f < tl.env.length) ? (+tl.env[f]) / 9 : 0;
+    const f = Math.floor(p * 30), envAt = n => (!b.sil && n >= 0 && n < tl.env.length) ? (+tl.env[n]) / 9 : 0;
+    const lvl = envAt(f), big = lvl >= 0.8 && Math.max(envAt(f - 1), envAt(f + 1)) >= 0.8;      // wide only on the loud peaks, never for one frame
     const em = ease(k / 0.22);
     for (const key of ['Y', 'E']) {
       const C = CH[key], x = key === 'Y' ? lay.yx : lay.ex, s = key === 'Y' ? lay.ys : lay.es;
@@ -205,8 +206,8 @@
       C.d.style.opacity = key === 'E' ? lay.eo.toFixed(3) : 1;
       C.d.style.filter = e < -0.02 ? `brightness(${(1 + 0.2 * e).toFixed(3)}) saturate(${(1 + 0.12 * e).toFixed(3)})` : 'none';
       C.d.style.zIndex = e > 0 ? 3 : 2;
-      const wide = talking && lvl >= 0.62 && C.t2.ok, small = talking && lvl >= 0.3 && !wide;      // three mouths: closed, a little open, wide
-      C.t1.style.opacity = (small && C.t1.ok) || (talking && lvl >= 0.62 && !C.t2.ok && C.t1.ok) ? 1 : 0;
+      const wide = talking && big && C.t2.ok, small = talking && lvl >= 0.3 && !wide;      // three mouths: closed, a little open, wide
+      C.t1.style.opacity = small && C.t1.ok ? 1 : 0;
       C.t2.style.opacity = wide || (small && !C.t1.ok && C.t2.ok) ? 1 : 0;
       C.blink.style.opacity = blinkAt(t, key === 'Y' ? 3.7 : 4.3, key === 'Y' ? 0.9 : 2.3) ? 1 : 0;
     }

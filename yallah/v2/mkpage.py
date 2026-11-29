@@ -1,6 +1,7 @@
 """Make the page folder of one v2 Short: the page, its fonts and the pictures this lesson uses.
 usage: python3 mkpage.py <page_dir>      (script.js must already be there: it names the cast, the scene and the icon)
-Pictures: yallah/v2/art/<sprite>/{base,talk1,talk2,blink}.png (a character), yallah/v2/art/bg/<name>.jpg (a scene)."""
+Pictures: yallah/v2/art/<sprite>/{base,talk1,talk2,blink}.png (a character), yallah/v2/art/bg/<name>.jpg (a scene).
+A character without its two mouths and its blink stops the build, unless YS_PLAIN_OK=1 (tests with stand-in art)."""
 import json, os, shutil, sys
 from PIL import Image
 
@@ -12,6 +13,7 @@ for f in ("index.html", "main.js"):
     shutil.copy(os.path.join(HERE, "page", f), f"{page}/{f}")
 shutil.copytree(os.path.join(HERE, "page", "fonts"), f"{page}/fonts", dirs_exist_ok=True)
 os.makedirs(f"{page}/art", exist_ok=True)
+plain = []
 for key, c in S["cast"].items():
     for part in ("base", "talk1", "talk2", "blink"):
         src = os.path.join(ART, c["sprite"], part + ".png")
@@ -19,6 +21,10 @@ for key, c in S["cast"].items():
             shutil.copy(src, f"{page}/art/{key}_{part}.png")
         elif part == "base":
             sys.exit(f"the picture of {c['sprite']} is missing: {src}")
+        else:
+            plain.append(f"{c['sprite']}/{part}")
+if plain and not os.environ.get("YS_PLAIN_OK"):      # a face that cannot move must never reach a published Short
+    sys.exit("mouths or blink are missing: " + ", ".join(plain) + " (make them in the art lab, or set YS_PLAIN_OK=1 for a test)")
 bg = os.path.join(ART, "bg", S["bg"] + ".jpg")
 if not os.path.exists(bg):
     sys.exit(f"the scene {S['bg']} is missing: {bg}")
