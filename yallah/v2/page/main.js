@@ -60,7 +60,7 @@
   let wordHTML = '';
   if (W) {
     const f = W.full, tr = W.trap;
-    const big = tr ? esc(f.slice(0, tr.from)) + `<span class="trap">${esc(f.slice(tr.from, tr.to))}<span class="reads" id="reads">= ${esc(tr.reads)}</span></span>` + esc(f.slice(tr.to)) : esc(f);
+    const big = tr ? esc(f.slice(0, tr.from)) + `<span class="trap">${esc(f.slice(tr.from, tr.to))}<span class="reads" id="reads"><bdi class="en">${esc(f.slice(tr.from, tr.to))}</bdi> = <bdi class="ar">${esc(tr.reads)}</bdi></span></span>` + esc(f.slice(tr.to)) : esc(f);
     const parts = W.parts.map((p, k) => `<div class="part"><div class="p1">${esc(p)}</div><div class="p2">${esc(W.say[k] || '')}</div>${W.ar && W.ar[k] ? `<div class="p3">${esc(W.ar[k])}</div>` : ''}</div>`).join('');
     const not = B.find(b => b.mode === 'wnot');
     const wrong = not ? (not.en.match(/not\s+["“]?([^."”]+)/i) || [0, ''])[1] : '';
@@ -119,6 +119,7 @@
     CC.push({ c, ws, st: ws.map(() => 'f'), pinhot: c.querySelector('.pin .hot'), same: i > 0 && viewKey(b) && viewKey(b) === viewKey(B[i - 1]) });
   });
 
+  const QF = {};
   function fit() {       // every bubble's words must fit inside it: shrink the ones that do not
     for (const o of CC) {
       o.c.style.display = 'block';
@@ -132,6 +133,17 @@
     }
     const wb = $('wordbig'), wi = $('wordin');
     if (wb) { $('bw').style.display = 'block'; let fs = 150; while (wi.offsetWidth > 880 && fs > 70) { fs -= 6; wb.style.fontSize = fs + 'px'; } $('bw').style.display = 'none'; }
+    // quiz answers: each one must fit inside its pill
+    const qt = $('qtxt'), qa = $('qans');
+    if (qt && qa) {
+      $('bq').style.display = 'block';
+      for (const x of B) if (x.mode === 'qa') {
+        qt.style.fontSize = '60px'; qt.textContent = x.en;
+        const room = qa.clientWidth - 62 - 18 - 64;
+        QF[x.j] = Math.max(34, Math.min(60, Math.floor(60 * room / Math.max(1, qt.offsetWidth))));
+      }
+      qt.textContent = ''; $('bq').style.display = 'none';
+    }
   }
 
   /* ---------- one frame ---------- */
@@ -259,7 +271,7 @@
       wb.style.transform = i === iWhole && p >= 0 ? `scale(${(1 + 0.07 * Math.sin(clamp(p / 0.5, 0, 1) * Math.PI)).toFixed(4)})` : 'none';
     }
     if (b.scene === 'quiz') {
-      if (lastQ !== b.j) { lastQ = b.j; $('qlab').textContent = L.quiz + ' ' + (b.j + 1); $('qshow').textContent = b.show; const a = B.find(x => x.mode === 'qa' && x.j === b.j); $('qtxt').textContent = a ? a.en : ''; }
+      if (lastQ !== b.j) { lastQ = b.j; $('qlab').textContent = L.quiz + ' ' + (b.j + 1); $('qshow').textContent = b.show; const a = B.find(x => x.mode === 'qa' && x.j === b.j); $('qtxt').textContent = a ? a.en : ''; $('qtxt').style.fontSize = (QF[b.j] || 60) + 'px'; }
       const iq = B.findIndex(x => x.mode === 'q' && x.j === b.j);
       $('qshow').style.opacity = ease((t - show[iq]) / 0.25).toFixed(3);
       $('qshow').style.transform = `translateY(${((1 - out((t - show[iq]) / 0.3)) * 24).toFixed(2)}px)`;

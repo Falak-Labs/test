@@ -72,7 +72,9 @@ html,body{margin:0;background:#111;overflow:hidden}
 #board .mean{position:absolute;top:28px;left:38px;font-size:40px;font-weight:700;color:var(--yel);direction:rtl}
 #wordbig{position:absolute;left:0;right:0;top:86px;text-align:center;font-size:150px;font-weight:700;line-height:1.05;letter-spacing:2px;white-space:nowrap}
 #wordbig .trap{color:var(--yel);position:relative;display:inline-block}
-#wordbig .reads{position:absolute;left:50%;top:-34px;transform:translateX(-50%);background:var(--yel);color:var(--ink);font-size:38px;line-height:1;padding:9px 16px;border-radius:18px;letter-spacing:0;white-space:nowrap}
+#wordbig .reads{position:absolute;left:50%;top:-34px;transform:translateX(-50%);background:var(--yel);color:var(--ink);font-size:38px;line-height:1;padding:9px 16px;border-radius:18px;letter-spacing:0;white-space:nowrap;direction:ltr;unicode-bidi:isolate}
+#wordbig .reads bdi{display:inline-block}
+#qtxt{white-space:nowrap}
 #wnot{position:absolute;left:0;right:0;top:262px;text-align:center;font-size:54px;font-weight:600;opacity:0}
 #wnot span{display:inline-block;background:rgba(42,28,23,.55);padding:8px 30px;border-radius:30px}
 #wnot b{color:#FFB3B8;text-decoration:line-through;text-decoration-thickness:5px}
