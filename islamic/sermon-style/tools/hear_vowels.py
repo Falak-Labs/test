@@ -32,7 +32,7 @@ def guard(name, fn):
         for k, v in r.items():
             res["heard"][k] = v
             print(f"--- {k}", flush=True)
-            for i in ids[:6]:
+            for i in ids:                                  # everything goes to the log too: it is the fallback copy
                 print(i, "|", v.get(i), flush=True)
     except Exception:
         res["errors"][name] = traceback.format_exc()[-3000:]
@@ -65,11 +65,13 @@ def whisper_like(repo, key):
         p = pipeline("automatic-speech-recognition", model=repo, device=-1)
         o = {}
         for i, f in zip(ids, files):
+            t0 = time.time()
             try:
-                r = p({"raw": audio(f), "sampling_rate": 16000}, generate_kwargs={"language": "arabic", "task": "transcribe"})
+                r = p({"raw": audio(f), "sampling_rate": 16000}, generate_kwargs={"language": "arabic", "task": "transcribe", "max_new_tokens": 160, "num_beams": 1})
             except Exception:
                 r = p({"raw": audio(f), "sampling_rate": 16000})
             o[i] = r["text"].strip()
+            print(f"{i} ({time.time() - t0:.0f} s) | {o[i]}", flush=True)
         return {key: o}
     return go
 
