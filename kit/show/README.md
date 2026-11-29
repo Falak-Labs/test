@@ -1,5 +1,11 @@
 # The 4-minute show ("Survival Mode")
 
+> **STYLE v4 (owner, Nov 29 2026).** The show's own narration lines follow kit/series/NIGHT_NOTES.md, "Nov 29 2026, 07:50 PT:
+> STYLE v4", rules 2-4: no audio tags, no slang, a calm narrator who explains in full plain sentences, and simple Arabic
+> everyone understands (not Saudi dialect). The voices come from voices.yml (Miles and Mansour, normal speed). Keep one
+> light line of humour at the end; no laughing.
+
+
 The owner, Nov 21 2026: "daily 4 mins videos for yt 'ar & en' plus the min short", and "the one you post on ig and tk
 post it on yt shorts too". So every day, in English (@congratsengineer) and Arabic (@kef.tenbeni):
 

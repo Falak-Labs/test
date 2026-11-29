@@ -2918,7 +2918,7 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
 (the free video ended Nov 28): every build is a v2 cartoon build.
 1. VOICES (voices.yml, switched). English: Miles (ElevenLabs nqaA40rgmx8bErepAi0Y, warm natural American), eleven_v4,
    no tags. Arabic: Mansour stays (5HAezIQAaoSgJypcI0NP), eleven_v4, no tags. Normal speed: the voice job no longer
-   squeezes a build into 66 s (voices.yml max: 80 English, 84 Arabic). Aim for 60-78 s of English voice (Miles reads about 2.9 words a second) and 66-82 s of Arabic; if a voice runs over, cut words and
+   squeezes a build into 66 s (voices.yml max: 75 English, 77 Arabic; scripts/produce.py GATE now takes an English video of 61-78.5 s, Arabic stays 60.5-80 s). Aim for 61-70 s of English voice (Miles reads about 2.9 words a second) and 64-75 s of Arabic (Mansour reads simple Arabic at about 1.75); if a voice runs over, cut words and
    re-voice those lines, never speed it up.
 2. NO AUDIO TAGS, NO ACT. Not one "[...]" in any line. No "Y'all", "'cause", "gonna", no "..." for effect, at most two
    exclamation marks in a script. The narrator is a calm friend who knows the subject and explains it clearly.
@@ -2934,7 +2934,7 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
    - cta: "Follow along, because next we are building X." reveal: answers break1's question in its first sentence.
      stat: one or two numbers that prove it. closer: "And congrats, you just built X yourself." (the only "congrats").
    - tag: ONE light, dry closing line (he wants humour at the end of every video), said calmly, no laughing.
-   - English: 180-210 words, reading grade 5 or lower, no sentence over 22 words.
+   - English: 180-205 words, reading grade 5 or lower, no sentence over 22 words.
    Model: series/sample_v4_lines.txt (build 117 retold; compare it with series/floatglass_lines.txt).
 4. ARABIC = SIMPLE ARABIC EVERYONE UNDERSTANDS. This replaces the Saudi-dialect script rule of Nov 22 (LINEUP.md). The
    file is still <kit>_lines_ar_sa.txt and voices.yml still says dialect: saudi, only because the tools use those names.
@@ -2947,7 +2947,7 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
      إنجليزي" to a foreign name; one name at most.
    - Not a line-by-line translation: the same facts in the same 14 lines, told the way a patient teacher would.
    - cta: "تابعنا، ففي المرة القادمة نبني ...". closer: "ومبروك، لقد صنعتَ ... بنفسك." Diacritics only where the voice could
-     misread a word. 120-140 words: Mansour reads about 1.8 words a second, so 140 words is about 80 s. tools/check_ar_voice.py as before.
+     misread a word. 110-130 words (measured Nov 29: 139 words took 80 s, so 130 words is about 75 s of voice). tools/check_ar_voice.py as before.
    Model: series/sample_v4_lines_ar_sa.txt.
 5. THE CHECK: from the kit folder, `python3 -I tools/check_plain.py <kit>` after writing both scripts. It must print no
    FAIL before the voice job. check_hook.py still runs; a FAIL that only says line 1 lacks the "congrats" frame is
@@ -2967,3 +2967,10 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
    The cover title is the question a viewer would ask ("Why are airplane windows round?").
 8. What the owner has heard: an English sample (Miles) and an Arabic sample (Mansour, simple Arabic) in the main chat,
    Nov 29. If he changes a voice, voices.yml changes and these notes get a line.
+9. WHERE THIS OVERRIDES THE RUN PROMPTS (written Nov 22; they still describe Easton and dialect scripts): the VOICES
+   paragraph's "Use the dialect's own words and humour, never formal Arabic" and its dialect frames (now rule 4); step
+   3's word counts and "a joke from that dialect's everyday life" (now rules 3 and 4: the tag is one light line);
+   step 4's "English voice over about 67 s or Arabic over about 76 s" (now 70 s and 75 s); step 6's length check (the
+   gate is English 61-78.5 s now). "look: 2" stays in episodes.yml: the look-3 finish is switched on by LOOK = 3 in the
+   scene class. The show's own narration lines follow rules 2-4 too (kit/show/README.md has the note). Everything else
+   in the prompts stands.

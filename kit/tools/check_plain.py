@@ -41,7 +41,7 @@ def check(path, lang):
         low = text.lower()
         fails += [f"slang: {w}" for w in EN_BAN if w in low]
         why = len(re.findall(r"\b(because|so|that is why|that's why)\b", low))
-        lo, hi = 180, 210
+        lo, hi = 180, 205
         if "congrats" in lines[0].lower():
             fails.append("line 1 carries 'congrats' (it belongs to line 13 only)")
     else:
@@ -54,12 +54,12 @@ def check(path, lang):
         if any(t.startswith("هال") and len(t) > 4 for t in toks):
             fails.append("dialect: هالـ")
         why = len(re.findall(r"لأن|لذلك|ولهذا|لهذا", plain))
-        lo, hi = 120, 140
+        lo, hi = 110, 130
     if why < 3:
         fails.append(f"the reason is said only {why} times (at least 3: because / so, لأن / لذلك)")
     print(f"== {lang}: {words} words, {len(lines)} lines, reasons said {why} times")
     if not lo <= words <= hi:
-        print(f"   aim: {lo}-{hi} words (voice 60-78 s in English, 66-82 s in Arabic, at normal speed)")
+        print(f"   aim: {lo}-{hi} words (voice 61-70 s in English, 64-75 s in Arabic, at normal speed)")
     for f in fails:
         print("   FAIL " + f)
     return len(fails)

@@ -23,7 +23,7 @@ KIT = os.path.join(ROOT, "kit")
 OUT = os.path.join(ROOT, "ci_out")
 LANG = {"en": {"lines": "{kit}_lines.txt", "voice": "{kit}", "out": "{kit}", "arg": []},
         "ar": {"lines": "{kit}_lines_ar_sa.txt", "voice": "{kit}_ar_sa", "out": "{kit}_ar_sa", "arg": ["lang=ar_sa"]}}
-GATE = {"en": (61.0, 70.5), "ar": (60.5, 80.0)}
+GATE = {"en": (61.0, 78.5), "ar": (60.5, 80.0)}      # Nov 29 (STYLE v4): English at normal speed runs up to 78.5 s
 
 
 def episodes():
