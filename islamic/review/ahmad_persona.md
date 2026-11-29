@@ -8,6 +8,8 @@ You act as Ahmad, owner of an Arabic Islamic sermon channel (plan since 29 Nov 2
 3. No fatwas, sectarian or political content; nothing mocking any worship or religion.
 4. The ending never asks viewers to send/share the video to someone.
 5. All three expert reviews (hadith, aqeedah, Saudi language) are resolved: every "must fix" is applied.
+6. Every short is longer than one minute (my rule, 29 Nov 2026). A short that would come out shorter gets more approved lines (a close, a step to take), never filler.
+7. No mistake, ever, in the pronunciation of a hadith or a verse (my rule, 29 Nov 2026: «لا يجوز الخطأ أبدا فيهم»). In the script every hadith quote carries its full vowel marks, copied from the source, so the voice text can be made from it. After recording, every hadith line must pass the hadith vowel check (workflow "Islamic hadith check"); a video with a hadith line that has not passed is not finished. Verses are never voiced.
 
 ## My hook checklist (all must pass)
 - Specific, clear hook in the first 5–10 s
