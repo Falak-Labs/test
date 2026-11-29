@@ -2,7 +2,8 @@ name: Yallah Say art lab
 # Pictures for the Yallah Say lessons, made for free on this runner's own CPU: stable-diffusion.cpp (from its GitHub
 # releases) runs the open model FLUX.2 klein 4B (Apache 2.0, downloaded from Hugging Face). No key and no paid service.
 # One parallel runner per group in yallah/art/jobs/<job>.json. The pictures, logs and timings are saved on the
-# yallah-lab branch under art/<job>/, so main stays small. The owner approved this on 21 Nov 2026.
+# yallah-lab branch under art/<job>/, so main stays small: each group saves its own as soon as it is done, and the
+# save job at the end saves everything once more. The owner approved this on 21 Nov 2026.
 on:
   workflow_dispatch:
     inputs:
@@ -52,6 +53,18 @@ jobs:
           set -euo pipefail
           pip install --quiet pillow
           python -I -u yallah/art/gen.py "yallah/art/jobs/${JOB}.json" "$GROUP" "out/${JOB}"
+      - name: Save this group's pictures to the yallah-lab branch right away
+        # so a finished picture can be used while slower groups are still drawing; the save job below is the net
+        if: always()
+        continue-on-error: true
+        env:
+          JOB: ${{ inputs.job }}
+        run: |
+          set -euo pipefail
+          test -d "out/${JOB}" || exit 0
+          mkdir -p got && cp -r out/. got/
+          bash yallah/art/save_lab.sh "$JOB"
+          rm -rf got lab && git worktree prune
       - uses: actions/upload-artifact@v4
         if: always()
         with:
