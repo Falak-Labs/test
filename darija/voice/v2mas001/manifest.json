@@ -15,14 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 244,
+ "requested_characters": 120,
  "recorded_this_run": [
   "h1",
-  "p1",
-  "p2",
-  "mid",
-  "p3",
-  "st",
   "q1",
   "q2"
  ],
@@ -32,10 +27,10 @@
    "id": "h1",
    "speaker": "Y",
    "voice": "C5sH6vPhsC46AKaQmXXJ",
-   "text": "فهمتي شنو گالت؟ ثلاثة د العبارات… وغادي تطلب قهوتك بالإنجليزية!",
-   "characters": 63,
+   "text": "فهمتي شنو گالت؟ تلاتة ديال العبارات… وغادي تطلب قهوتك بالإنجليزية!",
+   "characters": 66,
    "model": "eleven_v4",
-   "seconds": 5.2
+   "seconds": 5.28
   },
   {
    "id": "p1",
@@ -86,19 +81,19 @@
    "id": "q1",
    "speaker": "Y",
    "voice": "C5sH6vPhsC46AKaQmXXJ",
-   "text": "كيفاش تقول: الحساب، عافاك؟",
+   "text": "كيفاش تگول: الحساب، عافاك؟",
    "characters": 26,
    "model": "eleven_v4",
-   "seconds": 2.64
+   "seconds": 2.88
   },
   {
    "id": "q2",
    "speaker": "Y",
    "voice": "C5sH6vPhsC46AKaQmXXJ",
-   "text": "وكيفاش تقول: بلا سكر، عافاك؟",
+   "text": "وكيفاش تگول: بلا سكر، عافاك؟",
    "characters": 28,
    "model": "eleven_v4",
-   "seconds": 3.12
+   "seconds": 3.04
   }
  ]
 }
