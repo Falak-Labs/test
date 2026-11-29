@@ -75,6 +75,8 @@ for lang in langs:
         except Exception as e:  # noqa: BLE001
             print(f"== voice lookup failed: {type(e).__name__}", flush=True)
         fit = ["--min", "0", "--max", "9999"] if kit.startswith("sample") else []      # samples keep natural speed
+        if not fit and ("min" in eng or "max" in eng):                                 # STYLE v4 (Nov 29): normal speed up to `max` seconds
+            fit = ["--min", str(eng.get("min", 0)), "--max", str(eng.get("max", 9999))]
         pace = show_tempo(kit)                              # the 4-minute show: the pace of the builds around the lines
         if pace:
             fit = ["--tempo", f"{pace:.4f}"]

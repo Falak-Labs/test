@@ -11,11 +11,19 @@
 # 15 other samples: "Baller for sure, let's try it". English now costs ElevenLabs credits (~1,000 per build).
 # Nov 23 22:04 PT, owner: "make his role kinda funny, like he is almost gonna laugh while talking, and add some humor
 # words like he is talking to the viewers" -> eleven_v4 (acts on [audio tags] like [amused] [chuckles] [laughs softly]).
-en: {engine: eleven, voice: 2LxhCRvenFtT95JOekmF, model: eleven_v4, stability: 0.5}
+# Nov 29 2026, owner: "I wanna change the way it talks, make it normal that people like to heard it. People getting
+# annoyed from the way it sounds and talk." -> STYLE v4 (kit/series/NIGHT_NOTES.md, Nov 29): a calm natural voice at
+# normal speed and NO audio tags. English is Miles (warm, natural American). min/max: the voice job changes the speed
+# only when a voice is shorter / longer than this many seconds (it used to squeeze every build into 66 s).
+en: {engine: eleven, voice: nqaA40rgmx8bErepAi0Y, model: eleven_v4, stability: 0.5, min: 0, max: 80, pause: 0.3}
+# previous (Nov 23-29, J. Ballen with funny audio tags): en: {engine: eleven, voice: 2LxhCRvenFtT95JOekmF, model: eleven_v4, stability: 0.5}
 # previous: en: {engine: phonon, voice: Easton}
 # Nov 22 11:35 PT, owner: "only ElevenLabs for Arabic, not the Egyptian one". From build 64 every NEW Arabic voice is Saudi
 # Mansour (below). Egyptian voice IES4nrmZdUBHByLBde0P stays only for the old builds that already have it.
-ar: {engine: eleven, voice: 5HAezIQAaoSgJypcI0NP, model: eleven_v4, stability: 0.5, dialect: saudi}  # funny style approved Nov 23 23:01 PT
+# Nov 29 2026, owner: "the Arabic explainer needs an explanation too ... simplify the wording in Arabic" -> simple
+# Arabic everyone understands, no tags, normal speed (STYLE v4 rule 4). Mansour stays; `dialect: saudi` is kept only
+# because the tools use it to find <kit>_lines_ar_sa.txt.
+ar: {engine: eleven, voice: 5HAezIQAaoSgJypcI0NP, model: eleven_v4, stability: 0.5, dialect: saudi, min: 0, max: 80, pause: 0.3}
 # (A/B test over: Mansour won. ar_alt.kits stays as the list of builds already made with him.)
 # A/B test from Nov 17 22:15 PT (owner picked Gulf voice 1, Mansour): the Arabic of every ODD-numbered build from 41 on
 # uses this voice with a Saudi-dialect script; even builds keep the Egyptian voice above. A run adds the kit name of
