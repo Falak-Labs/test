@@ -190,6 +190,7 @@ if __name__ == "__main__":
     ep, loc, page, lines_path = sys.argv[1:5]
     me = build(ep, loc)
     L, WORD, PH, B = me["L"], me["WORD"], me["PH"], me["B"]
+    EP, X = me["EP"], me["X"]
     LINES = groups(ep, loc)["own"]
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
     out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', '"word":' + J(WORD) + ',', *(['"hookcard":' + J({"word": EP["hookword"]["word"], "mark": EP["hookword"]["mark"], "q": X["hookq"], "stay": X["stay"]}) + ','] if EP.get("hookword") else []), '"phrases":[',

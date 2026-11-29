@@ -570,10 +570,10 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     if (!HK.g) return;
     const h = BI.h1, end = h.b - .05, v = t < end + .3;
     show('gHook', v); if (!v) return;
-    const k = pop(t, .05, .4), out = 1 - clamp((t - end) / .3);
+    const k = Math.max(.35, pop(t, 0, .4)), out = 1 - clamp((t - end) / .3);
     HK.g.setAttribute('opacity', r2(out));
-    HK.dim.setAttribute('fill-opacity', r2(.62 * clamp(t / .15)));
-    tf(HK.q, `translate(0,${r2(-40 * (1 - eo(t / .35)))})`); op(HK.q, t / .2);
+    HK.dim.setAttribute('fill-opacity', r2(.62 * 1));
+    tf(HK.q, `translate(0,${r2(-30 * (1 - eo(t / .3)))})`); op(HK.q, 1);
     tf(HK.card, zoom(k, 540, 830)); tf(HK.w, zoom(k, 540, 830));
     const m = clamp((t - Math.max(.9, h.a + .5)) / .25);
     op(HK.mk, m); tf(HK.mk, `translate(${r2(5 * Math.sin(t * 38) * m * (1 - clamp((t - h.a - 1.4) / .5)))},0)`);
