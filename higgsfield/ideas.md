@@ -8224,3 +8224,45 @@ Checked, nothing new
   was refused (a permission prompt went unanswered), so that format stays unchecked.
 - Free AI video: the "launched this week" search gave only lists already here (tech.co, Digital Trends, HeyGen,
   Google Vids with Veo 3.1) and a vendor press release (not read).
+
+## 2026-11-29 00:00 PT (hourly runner, cloud run)
+
+- NASA's Gateway to Astronaut Photography of Earth (eol.jsc.nasa.gov; new to these notes; the web-fetch agent read its
+  FAQ and NASA's media guidelines this hour): photos taken by astronauts from the ISS and earlier missions, searched
+  by place name (the "Features" field), by country, or by a centre point's latitude and longitude (plus a tool for
+  uncatalogued photos of an area by coordinates). Terms: "NASA material is not protected by copyright unless noted"
+  and "You are welcome to use our photos or videos, for which NASA does not maintain a copyright"; the credit it asks
+  for is "Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center", with the photo
+  number (mission-roll-frame) and eol.jsc.nasa.gov. NASA's media page: its content "generally are not subject to
+  copyright in the United States", "NASA should be acknowledged as the source of the material", commercial use "must
+  not explicitly or implicitly convey NASA's endorsement", no NASA insignia or logotype, and an identifiable person
+  needs that person's permission (Earth photos show none). Neither page says "commercial use allowed" in so many
+  words; the FAQ sends buyers of prints and custom sizes to JSC Communications. Detail: "The most detail we have
+  observed is 3-meter pixels", so a 25 km causeway shows as a line across the sea, with no cars. For us, now that the
+  clips stop: the real thing seen from orbit as a line 12-13 still for the big builds (causeways, dams, canals,
+  artificial islands, airports), with a slow zoom and the credit line in the description.
+  This hour's pages of the Gulf, none of them our causeway: "Eight Countries, One Photo" (ISS069-E-92132, Sep 26 2023,
+  a highly oblique view of the whole Gulf that names Bahrain; Image of the Day Mar 10 2024; one JPEG of 3.30 MB),
+  Durrat Al Bahrain (ISS026-E-20126, Jan 23 2011, the artificial islands at the southern end of Bahrain Island) and
+  the Manifa Field Causeway (ISS069-E-82337, Aug 25 2023, an oil-field causeway off Saudi Arabia, 720x480 only). So
+  for 118's line 13 a run with a browser searches the Gateway's Features for the causeway (or Bahrain's photos) and
+  checks that the frame shows it. ESA's photo of Bahrain from the ISS (Nov 22 2019, credit "ESA/NASA-L.Parmitano",
+  5584 x 3728) carries the "ESA Standard Licence" (its terms not read: not cleared).
+  [NASA JSC, Gateway FAQ](https://eol.jsc.nasa.gov/FAQ/),
+  [NASA, images and media guidelines](https://nasa.gov/nasa-brand-center/images-and-media),
+  [NASA Earth Observatory, Eight Countries, One Photo, Mar 10 2024](https://science.nasa.gov/earth/earth-observatory/eight-countries-one-photo-152531),
+  [NASA Earth Observatory, Durrat Al Bahrain, Feb 7 2011](https://science.nasa.gov/earth/earth-observatory/durrat-al-bahrain-persian-gulf-49117/),
+  [NASA Science, Manifa Field Causeway](https://science.nasa.gov/image-detail/iss069e082337),
+  [ESA, Kingdom of Bahrain, Nov 22 2019](https://www.esa.int/ESA_Multimedia/Images/2019/11/Kingdom_of_Bahrain)
+
+Checked, nothing new
+- Free Seedance 2.5 video ended at midnight PT, during this run (not searched again this hour): pictures only from now.
+- Trends: the searches gave pages already here (Virlo's weekly and November pages, SocialPilot, SocialBee, Later,
+  Sprout Social, Clipchamp, Kapwing, que.es; for YouTube, the Made on YouTube 2026 pages on Shorts series and the
+  2026 Culture & Trends report of Sep 10). New as a title only: B&T's TikTok round-up ("dancing boyfriends, outraged
+  mums"), not read.
+- Free AI video: lists already here (HeyGen, Scrimba, aumiqx, Dreamina, Krea, invideo's 7-day offer); new as titles
+  only, not read: Digital Trends' "Google just made its powerful AI video generator free for everyone" (undated in
+  the results) and Atlas Cloud's guide headed "Seedance 2.5 Flash now 35% off - ends Nov 30" (a discount, not free).
+- The Met's Lewis Hine photographs of the Empire State Building came up (Met 265382 and 265154; the George Eastman
+  Museum holds many more): their rights fields were not read, and no Empire State build is in LINEUP.
