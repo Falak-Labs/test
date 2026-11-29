@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T02:58Z",
+ "generated": "2026-11-29T02:57Z",
  "channels": {
   "en.tiktok": {
    "id": "6af2d49862b70b94b0df5758",
@@ -39,10 +39,10 @@
   }
  },
  "posts": {
-  "ep99-noodles": {
+  "ep105-brooklyn": {
    "en.tiktok": {
-    "sentAt": "2026-11-28T02:32:05.117Z",
-    "metricsUpdatedAt": "2026-11-26T20:54:10.382Z",
+    "sentAt": "2026-11-29T02:31:53.223Z",
+    "metricsUpdatedAt": "2026-11-27T19:52:05.090Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -111,13 +111,579 @@
       "value": 0
      }
     ],
+    "link": "https://tiktok.com/@congratsengineer/video/7713415078250433805"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-29T02:31:22.781Z",
+    "metricsUpdatedAt": "2026-11-27T19:52:04.530Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgTwr4Itqc0/"
+   }
+  },
+  "ep104-gcans": {
+   "en.tiktok": {
+    "sentAt": "2026-11-29T00:02:27.339Z",
+    "metricsUpdatedAt": "2026-11-27T19:52:00.557Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementrate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 0,
+     "averagetimewatched": 0
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 0
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 0
+     }
+    ],
+    "link": "https://tiktok.com/@congratsengineer/video/7713376707855568141"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-29T00:01:38.651Z",
+    "metricsUpdatedAt": "2026-11-27T19:52:00.126Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgTflYABX7D/"
+   }
+  },
+  "ep103-bubblewrap": {
+   "en.tiktok": {
+    "sentAt": "2026-11-28T21:31:27.136Z",
+    "metricsUpdatedAt": "2026-11-27T04:43:57.162Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementrate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 0,
+     "averagetimewatched": 0
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 0
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 0
+     }
+    ],
+    "link": "https://tiktok.com/@congratsengineer/video/7713337875663703310"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-28T21:31:52.967Z",
+    "metricsUpdatedAt": "2026-11-27T04:43:56.750Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgTOZ6lhqeI/"
+   }
+  },
+  "ep102-albahar": {
+   "en.tiktok": {
+    "sentAt": "2026-11-28T19:03:55.526Z",
+    "metricsUpdatedAt": "2026-11-26T21:25:16.070Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementrate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 0,
+     "averagetimewatched": 0
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 0
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 0
+     }
+    ],
+    "link": "https://tiktok.com/@congratsengineer/video/7713299601264020750"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-28T19:03:28.674Z",
+    "metricsUpdatedAt": "2026-11-26T21:25:15.663Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgS9W91hPZ5/"
+   }
+  },
+  "ep101-sprinkler": {
+   "en.tiktok": {
+    "sentAt": "2026-11-28T16:31:42.113Z",
+    "metricsUpdatedAt": "2026-11-26T21:11:17.454Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementrate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 0,
+     "averagetimewatched": 0
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 0
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 0
+     }
+    ],
+    "link": "https://tiktok.com/@congratsengineer/video/7713260622007323917"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-28T16:32:12.325Z",
+    "metricsUpdatedAt": "2026-11-26T21:11:16.969Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgSsGSyz-yP/"
+   }
+  },
+  "ep100-jeddahtower": {
+   "en.tiktok": {
+    "sentAt": "2026-11-28T14:03:18.416Z",
+    "metricsUpdatedAt": "2026-11-26T21:11:14.412Z",
+    "metrics": {
+     "reactions": 0,
+     "comments": 0,
+     "engagementrate": 0,
+     "views": 0,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 0,
+     "averagetimewatched": 0
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 0
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 0
+     }
+    ],
+    "link": "https://tiktok.com/@congratsengineer/video/7713222322093559054"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-28T14:03:39.607Z",
+    "metricsUpdatedAt": "2026-11-26T21:11:13.822Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgSbHTcM9iK/"
+   }
+  },
+  "ep99-noodles": {
+   "en.tiktok": {
+    "sentAt": "2026-11-28T02:32:05.117Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
+    "metrics": {
+     "reactions": 1,
+     "comments": 0,
+     "engagementrate": 0.81,
+     "views": 123,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 17.03,
+     "averagetimewatched": 7.74
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 1
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 0.81
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 123
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 17.03
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 7.74
+     }
+    ],
     "link": "https://tiktok.com/@congratsengineer/video/7713044016710913311"
    },
    "en.instagram": {
     "sentAt": "2026-11-28T02:33:51.026Z",
-    "metricsUpdatedAt": "2026-11-26T20:54:09.904Z",
-    "metrics": {},
-    "raw": null,
+    "metricsUpdatedAt": "2026-11-28T11:10:22.998Z",
+    "metrics": {
+     "reactions": 4,
+     "comments": 0,
+     "engagementrate": 2.37,
+     "views": 201,
+     "shares": 0,
+     "saves": 0,
+     "totaltimewatched": 39.52,
+     "averagetimewatched": 13.79,
+     "reach": 169
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 4
+     },
+     {
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 2.37
+     },
+     {
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "name": "Views",
+      "type": "views",
+      "unit": "count",
+      "value": 201
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "name": "Saves",
+      "type": "saves",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "Total time watched in minutes",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 39.52
+     },
+     {
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 13.79
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 169
+     }
+    ],
     "link": "https://www.instagram.com/reel/DgRL_S_sVAd/"
    },
    "ar.instagram": {
@@ -131,16 +697,16 @@
   "ep98-rainvortex": {
    "en.tiktok": {
     "sentAt": "2026-11-28T00:02:32.592Z",
-    "metricsUpdatedAt": "2026-11-26T19:41:00.148Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
-     "reactions": 0,
+     "reactions": 4,
      "comments": 0,
-     "engagementrate": 0,
-     "views": 0,
+     "engagementrate": 2.42,
+     "views": 165,
      "shares": 0,
      "reach": 0,
-     "totaltimewatched": 0,
-     "averagetimewatched": 0
+     "totaltimewatched": 24.28,
+     "averagetimewatched": 8.09
     },
     "raw": [
      {
@@ -148,7 +714,7 @@
       "name": "Reactions",
       "type": "reactions",
       "unit": "count",
-      "value": 0
+      "value": 4
      },
      {
       "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
@@ -162,14 +728,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 0
+      "value": 2.42
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 0
+      "value": 165
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -190,23 +756,97 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 0
+      "value": 24.28
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 0
+      "value": 8.09
      }
     ],
     "link": "https://tiktok.com/@congratsengineer/video/7713005701320183053"
    },
    "en.instagram": {
     "sentAt": "2026-11-28T00:02:58.463Z",
-    "metricsUpdatedAt": "2026-11-26T19:40:59.594Z",
-    "metrics": {},
-    "raw": null,
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
+    "metrics": {
+     "reactions": 2,
+     "comments": 0,
+     "engagementrate": 1.31,
+     "views": 165,
+     "shares": 0,
+     "saves": 0,
+     "totaltimewatched": 32.25,
+     "averagetimewatched": 12.48,
+     "reach": 153
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 2
+     },
+     {
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 1.31
+     },
+     {
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "name": "Views",
+      "type": "views",
+      "unit": "count",
+      "value": 165
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "name": "Saves",
+      "type": "saves",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "Total time watched in minutes",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 32.25
+     },
+     {
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 12.48
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 153
+     }
+    ],
     "link": "https://www.instagram.com/reel/DgQ67gDoOas/"
    },
    "ar.tiktok": {
@@ -293,23 +933,97 @@
   "ep97-museum": {
    "en.instagram": {
     "sentAt": "2026-11-27T21:34:03.639Z",
-    "metricsUpdatedAt": "2026-11-26T19:40:56.446Z",
-    "metrics": {},
-    "raw": null,
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
+    "metrics": {
+     "reactions": 1,
+     "comments": 1,
+     "engagementrate": 1.52,
+     "views": 145,
+     "shares": 0,
+     "saves": 0,
+     "totaltimewatched": 37.39,
+     "averagetimewatched": 16.74,
+     "reach": 132
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 1
+     },
+     {
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 1
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 1.52
+     },
+     {
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "name": "Views",
+      "type": "views",
+      "unit": "count",
+      "value": 145
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "name": "Saves",
+      "type": "saves",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "Total time watched in minutes",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 37.39
+     },
+     {
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 16.74
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 132
+     }
+    ],
     "link": "https://www.instagram.com/reel/DgQptv9SG2c/"
    },
    "en.tiktok": {
     "sentAt": "2026-11-27T21:31:07.430Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.177Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
-     "reactions": 0,
+     "reactions": 1,
      "comments": 0,
-     "engagementrate": 0,
-     "views": 111,
-     "shares": 0,
+     "engagementrate": 1.15,
+     "views": 174,
+     "shares": 1,
      "reach": 0,
-     "totaltimewatched": 12.5,
-     "averagetimewatched": 7.43
+     "totaltimewatched": 26.7,
+     "averagetimewatched": 8.76
     },
     "raw": [
      {
@@ -317,7 +1031,7 @@
       "name": "Reactions",
       "type": "reactions",
       "unit": "count",
-      "value": 0
+      "value": 1
      },
      {
       "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
@@ -331,14 +1045,96 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 0
+      "value": 1.15
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 111
+      "value": 174
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 1
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The total time people spent watching your video, added up over every view.",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 26.7
+     },
+     {
+      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 8.76
+     }
+    ],
+    "link": "https://www.tiktok.com/@congratsengineer/video/7712966724521348365?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "ar.instagram": {
+    "sentAt": "2026-11-27T17:04:57.599Z",
+    "metricsUpdatedAt": "2026-11-26T19:40:57.983Z",
+    "metrics": {},
+    "raw": null,
+    "link": "https://www.instagram.com/reel/DgQLGN7h7sW/"
+   }
+  },
+  "ep96-handwarmer": {
+   "en.tiktok": {
+    "sentAt": "2026-11-27T19:03:44.872Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
+    "metrics": {
+     "reactions": 21,
+     "comments": 0,
+     "engagementrate": 5.33,
+     "views": 394,
+     "shares": 0,
+     "reach": 0,
+     "totaltimewatched": 85.48,
+     "averagetimewatched": 12.45
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 21
+     },
+     {
+      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 5.33
+     },
+     {
+      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
+      "name": "Video Views",
+      "type": "views",
+      "unit": "count",
+      "value": 394
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -359,39 +1155,120 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 12.5
+      "value": 85.48
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 7.43
+      "value": 12.45
      }
     ],
-    "link": "https://www.tiktok.com/@congratsengineer/video/7712966724521348365?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+    "link": "https://www.tiktok.com/@congratsengineer/video/7712928614118952206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+   },
+   "en.instagram": {
+    "sentAt": "2026-11-27T19:03:52.382Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
+    "metrics": {
+     "reactions": 4,
+     "comments": 0,
+     "engagementrate": 1.16,
+     "views": 380,
+     "shares": 0,
+     "saves": 0,
+     "totaltimewatched": 94.36,
+     "averagetimewatched": 16.46,
+     "reach": 346
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 4
+     },
+     {
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 1.16
+     },
+     {
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "name": "Views",
+      "type": "views",
+      "unit": "count",
+      "value": 380
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "name": "Saves",
+      "type": "saves",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "Total time watched in minutes",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 94.36
+     },
+     {
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 16.46
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 346
+     }
+    ],
+    "link": "https://www.instagram.com/reel/DgQYrQpCvI6/"
    },
    "ar.instagram": {
-    "sentAt": "2026-11-27T17:04:57.599Z",
-    "metricsUpdatedAt": "2026-11-26T19:40:57.983Z",
+    "sentAt": "2026-11-27T14:04:28.003Z",
+    "metricsUpdatedAt": "2026-11-26T19:40:54.493Z",
     "metrics": {},
     "raw": null,
-    "link": "https://www.instagram.com/reel/DgQLGN7h7sW/"
+    "link": "https://www.instagram.com/reel/DgP2R3eBGs2/"
    }
   },
-  "ep96-handwarmer": {
+  "ep95-falkirk": {
    "en.tiktok": {
-    "sentAt": "2026-11-27T19:03:44.872Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.300Z",
+    "sentAt": "2026-11-27T16:32:16.454Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
-     "engagementrate": 4.02,
-     "views": 174,
+     "engagementrate": 2.5,
+     "views": 280,
      "shares": 0,
      "reach": 0,
-     "totaltimewatched": 33.28,
-     "averagetimewatched": 10.92
+     "totaltimewatched": 72.87,
+     "averagetimewatched": 14.92
     },
     "raw": [
      {
@@ -413,14 +1290,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 4.02
+      "value": 2.5
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 174
+      "value": 280
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -441,57 +1318,42 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 33.28
+      "value": 72.87
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 10.92
+      "value": 14.92
      }
     ],
-    "link": "https://www.tiktok.com/@congratsengineer/video/7712928614118952206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
+    "link": "https://www.tiktok.com/@congratsengineer/video/7712889713308208397?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
-    "sentAt": "2026-11-27T19:03:52.382Z",
-    "metricsUpdatedAt": "2026-11-26T19:40:52.592Z",
-    "metrics": {},
-    "raw": null,
-    "link": "https://www.instagram.com/reel/DgQYrQpCvI6/"
-   },
-   "ar.instagram": {
-    "sentAt": "2026-11-27T14:04:28.003Z",
-    "metricsUpdatedAt": "2026-11-26T19:40:54.493Z",
-    "metrics": {},
-    "raw": null,
-    "link": "https://www.instagram.com/reel/DgP2R3eBGs2/"
-   }
-  },
-  "ep95-falkirk": {
-   "en.tiktok": {
-    "sentAt": "2026-11-27T16:32:16.454Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.172Z",
+    "sentAt": "2026-11-27T16:32:23.095Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
-     "reactions": 5,
+     "reactions": 1,
      "comments": 0,
-     "engagementrate": 2.19,
-     "views": 228,
+     "engagementrate": 0.53,
+     "views": 211,
      "shares": 0,
-     "reach": 0,
-     "totaltimewatched": 56.5,
-     "averagetimewatched": 14.3
+     "saves": 0,
+     "totaltimewatched": 39.68,
+     "averagetimewatched": 12.73,
+     "reach": 187
     },
     "raw": [
      {
-      "description": "Also called Likes on TikTok. This shows how many people reacted to your post.",
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
       "name": "Reactions",
       "type": "reactions",
       "unit": "count",
-      "value": 5
+      "value": 1
      },
      {
-      "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
       "name": "Comments",
       "type": "comments",
       "unit": "count",
@@ -502,14 +1364,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 2.19
+      "value": 0.53
      },
      {
-      "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
-      "name": "Video Views",
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 228
+      "value": 211
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -519,34 +1381,34 @@
       "value": 0
      },
      {
-      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
-      "name": "Reach",
-      "type": "reach",
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "name": "Saves",
+      "type": "saves",
       "unit": "count",
       "value": 0
      },
      {
-      "description": "The total time people spent watching your video, added up over every view.",
+      "description": "Total time watched in minutes",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 56.5
+      "value": 39.68
      },
      {
-      "description": "How long people watched your video for on average. Shows how well the video holds attention.",
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 14.3
+      "value": 12.73
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 187
      }
     ],
-    "link": "https://www.tiktok.com/@congratsengineer/video/7712889713308208397?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
-   },
-   "en.instagram": {
-    "sentAt": "2026-11-27T16:32:23.095Z",
-    "metricsUpdatedAt": "2026-11-26T03:31:03.070Z",
-    "metrics": {},
-    "raw": null,
     "link": "https://www.instagram.com/reel/DgQHXu3IlGE/"
    },
    "ar.instagram": {
@@ -634,14 +1496,88 @@
   "ep94-smokealarm": {
    "en.instagram": {
     "sentAt": "2026-11-27T14:04:59.199Z",
-    "metricsUpdatedAt": "2026-11-26T03:31:01.460Z",
-    "metrics": {},
-    "raw": null,
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
+    "metrics": {
+     "reactions": 2,
+     "comments": 0,
+     "engagementrate": 1.08,
+     "views": 212,
+     "shares": 0,
+     "saves": 0,
+     "totaltimewatched": 47.46,
+     "averagetimewatched": 15.23,
+     "reach": 185
+    },
+    "raw": [
+     {
+      "description": "Also called Likes on Instagram. This shows how many people reacted to your post.",
+      "name": "Reactions",
+      "type": "reactions",
+      "unit": "count",
+      "value": 2
+     },
+     {
+      "description": "The number of comments and replies your post received. Shows when your post is starting conversations, not just getting seen.",
+      "name": "Comments",
+      "type": "comments",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "The percentage of people who interacted with your post compared to how many saw it. Balances views and actions to show how compelling your posts are.",
+      "name": "Eng. Rate",
+      "type": "engagementRate",
+      "unit": "percentage",
+      "value": 1.08
+     },
+     {
+      "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
+      "name": "Views",
+      "type": "views",
+      "unit": "count",
+      "value": 212
+     },
+     {
+      "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
+      "name": "Shares",
+      "type": "shares",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "How many times people saved your post. A strong signal that your content is worth revisiting.",
+      "name": "Saves",
+      "type": "saves",
+      "unit": "count",
+      "value": 0
+     },
+     {
+      "description": "Total time watched in minutes",
+      "name": "Watch Time (min)",
+      "type": "totalTimeWatched",
+      "unit": "count",
+      "value": 47.46
+     },
+     {
+      "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
+      "name": "Avg. Watch Time (sec)",
+      "type": "averageTimeWatched",
+      "unit": "count",
+      "value": 15.23
+     },
+     {
+      "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
+      "name": "Reach",
+      "type": "reach",
+      "unit": "count",
+      "value": 185
+     }
+    ],
     "link": "https://www.instagram.com/reel/DgP2ZzoBnji/"
    },
    "en.tiktok": {
     "sentAt": "2026-11-27T14:04:40.297Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.174Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -870,7 +1806,7 @@
   "ep93-huajiang": {
    "en.tiktok": {
     "sentAt": "2026-11-26T23:31:21.486Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.143Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -878,8 +1814,8 @@
      "views": 6,
      "shares": 0,
      "reach": 0,
-     "totaltimewatched": 2.18,
-     "averagetimewatched": 18.81
+     "totaltimewatched": 2.53,
+     "averagetimewatched": 19.03
     },
     "raw": [
      {
@@ -929,31 +1865,31 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 2.18
+      "value": 2.53
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 18.81
+      "value": 19.03
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712626618027592973?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-26T23:31:48.599Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.746Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
-     "engagementrate": 2.11,
-     "views": 212,
+     "engagementrate": 2.05,
+     "views": 217,
      "shares": 0,
      "saves": 1,
-     "totaltimewatched": 36.47,
-     "averagetimewatched": 11.52,
-     "reach": 190
+     "totaltimewatched": 37.68,
+     "averagetimewatched": 11.54,
+     "reach": 195
     },
     "raw": [
      {
@@ -975,14 +1911,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 2.11
+      "value": 2.05
      },
      {
       "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 212
+      "value": 217
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -1003,21 +1939,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 36.47
+      "value": 37.68
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 11.52
+      "value": 11.54
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 190
+      "value": 195
      }
     ],
     "link": "https://www.instagram.com/reel/DgOShJKykil/"
@@ -1180,17 +2116,17 @@
   "ep92-seatbelt": {
    "en.instagram": {
     "sentAt": "2026-11-26T21:04:14.423Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 209,
+     "views": 214,
      "shares": 0,
      "saves": 0,
-     "totaltimewatched": 38.62,
-     "averagetimewatched": 12.59,
-     "reach": 183
+     "totaltimewatched": 39.5,
+     "averagetimewatched": 12.54,
+     "reach": 188
     },
     "raw": [
      {
@@ -1219,7 +2155,7 @@
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 209
+      "value": 214
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -1240,37 +2176,37 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 38.62
+      "value": 39.5
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 12.59
+      "value": 12.54
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 183
+      "value": 188
      }
     ],
     "link": "https://www.instagram.com/reel/DgOBnm_BJH7/"
    },
    "en.tiktok": {
     "sentAt": "2026-11-26T21:02:43.978Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.220Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 5,
+     "views": 6,
      "shares": 0,
      "reach": 1,
-     "totaltimewatched": 0.12,
-     "averagetimewatched": 1.91
+     "totaltimewatched": 0.13,
+     "averagetimewatched": 1.23
     },
     "raw": [
      {
@@ -1299,7 +2235,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 5
+      "value": 6
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -1320,14 +2256,14 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 0.12
+      "value": 0.13
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 1.91
+      "value": 1.23
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712588264007421197?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
@@ -1490,7 +2426,7 @@
   "ep91-arch": {
    "en.tiktok": {
     "sentAt": "2026-11-26T18:31:51.462Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.201Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -1563,17 +2499,17 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-26T18:32:45.318Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
-     "engagementrate": 1.06,
-     "views": 212,
+     "engagementrate": 1,
+     "views": 223,
      "shares": 0,
      "saves": 0,
-     "totaltimewatched": 35.69,
-     "averagetimewatched": 11.39,
-     "reach": 189
+     "totaltimewatched": 37.95,
+     "averagetimewatched": 11.38,
+     "reach": 201
     },
     "raw": [
      {
@@ -1595,14 +2531,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 1.06
+      "value": 1
      },
      {
       "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 212
+      "value": 223
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -1623,21 +2559,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 35.69
+      "value": 37.95
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 11.39
+      "value": 11.38
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 189
+      "value": 201
      }
     ],
     "link": "https://www.instagram.com/reel/DgNwTStBNd_/"
@@ -1727,17 +2663,17 @@
   "ep77-goldengate": {
    "en.instagram": {
     "sentAt": "2026-11-26T16:04:46.718Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 164,
+     "views": 165,
      "shares": 0,
      "saves": 0,
-     "totaltimewatched": 20.26,
-     "averagetimewatched": 8.21,
-     "reach": 147
+     "totaltimewatched": 20.37,
+     "averagetimewatched": 8.2,
+     "reach": 148
     },
     "raw": [
      {
@@ -1766,7 +2702,7 @@
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 164
+      "value": 165
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -1787,28 +2723,28 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 20.26
+      "value": 20.37
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 8.21
+      "value": 8.2
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 147
+      "value": 148
      }
     ],
     "link": "https://www.instagram.com/reel/DgNfZcLgeWA/"
    },
    "en.tiktok": {
     "sentAt": "2026-11-26T16:04:17.013Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.140Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.951Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -1964,17 +2900,17 @@
   "ep76-cooker": {
    "en.instagram": {
     "sentAt": "2026-11-26T13:31:53.771Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
-     "engagementrate": 1.05,
-     "views": 206,
+     "engagementrate": 1.02,
+     "views": 209,
      "shares": 0,
      "saves": 0,
-     "totaltimewatched": 43.83,
-     "averagetimewatched": 13.77,
-     "reach": 191
+     "totaltimewatched": 45.45,
+     "averagetimewatched": 13.98,
+     "reach": 196
     },
     "raw": [
      {
@@ -1996,14 +2932,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 1.05
+      "value": 1.02
      },
      {
       "description": "How many times your post was viewed. Helps you understand how much attention your content gets.",
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 206
+      "value": 209
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -2024,37 +2960,37 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 43.83
+      "value": 45.45
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 13.77
+      "value": 13.98
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 191
+      "value": 196
      }
     ],
     "link": "https://www.instagram.com/reel/DgNN6tIBCPy/"
    },
    "en.tiktok": {
     "sentAt": "2026-11-26T13:31:55.330Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.259Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 3,
+     "views": 4,
      "shares": 0,
      "reach": 2,
-     "totaltimewatched": 0.83,
-     "averagetimewatched": 16.71
+     "totaltimewatched": 0.87,
+     "averagetimewatched": 13.09
     },
     "raw": [
      {
@@ -2083,7 +3019,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 3
+      "value": 4
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -2104,14 +3040,14 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 0.83
+      "value": 0.87
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 16.71
+      "value": 13.09
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712471946658729230?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
@@ -2201,16 +3137,16 @@
   "ep90-pen": {
    "en.tiktok": {
     "sentAt": "2026-11-26T11:03:24.955Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.252Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 47,
+     "views": 50,
      "shares": 0,
      "reach": 29,
-     "totaltimewatched": 7.52,
-     "averagetimewatched": 8.07
+     "totaltimewatched": 8.88,
+     "averagetimewatched": 9.04
     },
     "raw": [
      {
@@ -2239,7 +3175,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 47
+      "value": 50
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -2260,21 +3196,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 7.52
+      "value": 8.88
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 8.07
+      "value": 9.04
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712433617896525069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-26T11:06:07.122Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -2438,16 +3374,16 @@
   "ep89-noor": {
    "en.tiktok": {
     "sentAt": "2026-11-26T08:31:05.197Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.186Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 3,
+     "views": 4,
      "shares": 0,
      "reach": 0,
-     "totaltimewatched": 0.87,
-     "averagetimewatched": 17.55
+     "totaltimewatched": 0.97,
+     "averagetimewatched": 14.73
     },
     "raw": [
      {
@@ -2476,7 +3412,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 3
+      "value": 4
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -2497,21 +3433,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 0.87
+      "value": 0.97
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 17.55
+      "value": 14.73
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712394448302329102?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-26T08:31:33.182Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -2748,16 +3684,16 @@
   "ep88-pontdugard": {
    "en.tiktok": {
     "sentAt": "2026-11-26T06:01:34.585Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.189Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 5,
+     "views": 6,
      "shares": 0,
      "reach": 3,
-     "totaltimewatched": 1.52,
-     "averagetimewatched": 15.25
+     "totaltimewatched": 1.55,
+     "averagetimewatched": 13.31
     },
     "raw": [
      {
@@ -2786,7 +3722,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 5
+      "value": 6
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -2807,31 +3743,31 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 1.52
+      "value": 1.55
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 15.25
+      "value": 13.31
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712356028104396046?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-26T06:02:36.118Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 151,
+     "views": 152,
      "shares": 0,
      "saves": 0,
-     "totaltimewatched": 16.27,
-     "averagetimewatched": 6.88,
-     "reach": 141
+     "totaltimewatched": 16.28,
+     "averagetimewatched": 6.83,
+     "reach": 142
     },
     "raw": [
      {
@@ -2860,7 +3796,7 @@
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 151
+      "value": 152
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -2881,21 +3817,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 16.27
+      "value": 16.28
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 6.88
+      "value": 6.83
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 141
+      "value": 142
      }
     ],
     "link": "https://www.instagram.com/reel/DgMaZMMJi3h/"
@@ -3058,7 +3994,7 @@
   "ep87-balloon": {
    "en.instagram": {
     "sentAt": "2026-11-26T03:31:22.560Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -3139,7 +4075,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-26T03:32:01.359Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.272Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -3368,7 +4304,7 @@
   "ep86-kettle": {
    "en.tiktok": {
     "sentAt": "2026-11-26T01:02:39.342Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.207Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -3441,7 +4377,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-26T01:02:26.688Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -3678,7 +4614,7 @@
   "ep85-dubaiframe": {
    "en.tiktok": {
     "sentAt": "2026-11-25T22:31:23.024Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.132Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -3751,7 +4687,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-25T22:31:19.624Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -3915,7 +4851,7 @@
   "ep84-hooverdam": {
    "en.tiktok": {
     "sentAt": "2026-11-25T20:03:14.041Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.163Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -3988,7 +4924,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-25T20:03:47.614Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -4225,7 +5161,7 @@
   "ep83-thermos": {
    "en.tiktok": {
     "sentAt": "2026-11-25T17:33:00.153Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.197Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -4298,7 +5234,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-25T17:33:46.501Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -4462,16 +5398,16 @@
   "ep82-hzmb": {
    "en.tiktok": {
     "sentAt": "2026-11-25T15:05:25.655Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.183Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 24,
+     "views": 25,
      "shares": 0,
      "reach": 17,
-     "totaltimewatched": 4.35,
-     "averagetimewatched": 7.26
+     "totaltimewatched": 4.67,
+     "averagetimewatched": 7.19
     },
     "raw": [
      {
@@ -4500,7 +5436,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 24
+      "value": 25
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -4521,21 +5457,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 4.35
+      "value": 4.67
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 7.26
+      "value": 7.19
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712124938336914718?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-25T15:04:22.302Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
@@ -4699,7 +5635,7 @@
   "ep81-zipper": {
    "en.instagram": {
     "sentAt": "2026-11-25T12:32:11.967Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -4780,7 +5716,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-25T12:31:20.557Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.224Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -5009,16 +5945,16 @@
   "ep80-fountain": {
    "en.tiktok": {
     "sentAt": "2026-11-25T10:02:32.773Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.216Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 8,
+     "views": 10,
      "shares": 0,
      "reach": 4,
-     "totaltimewatched": 2.72,
-     "averagetimewatched": 11.69
+     "totaltimewatched": 3.03,
+     "averagetimewatched": 11.4
     },
     "raw": [
      {
@@ -5047,7 +5983,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 8
+      "value": 10
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -5068,21 +6004,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 2.72
+      "value": 3.03
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 11.69
+      "value": 11.4
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712047017408744718?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-25T10:02:07.169Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:22.999Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -5246,16 +6182,16 @@
   "ep79-kuwaittowers": {
    "en.tiktok": {
     "sentAt": "2026-11-25T07:30:58.738Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.255Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 4,
+     "views": 5,
      "shares": 0,
      "reach": 2,
-     "totaltimewatched": 0.22,
-     "averagetimewatched": 2.77
+     "totaltimewatched": 0.27,
+     "averagetimewatched": 2.67
     },
     "raw": [
      {
@@ -5284,7 +6220,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 4
+      "value": 5
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -5305,21 +6241,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 0.22
+      "value": 0.27
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 2.77
+      "value": 2.67
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7712007914365406478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-25T07:31:47.220Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -5556,16 +6492,16 @@
   "ep78-airfryer": {
    "en.tiktok": {
     "sentAt": "2026-11-25T05:01:27.659Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.262Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
-     "engagementrate": 9.09,
-     "views": 11,
+     "engagementrate": 8.33,
+     "views": 12,
      "shares": 0,
      "reach": 5,
-     "totaltimewatched": 6.63,
-     "averagetimewatched": 24.93
+     "totaltimewatched": 6.67,
+     "averagetimewatched": 23.56
     },
     "raw": [
      {
@@ -5587,14 +6523,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 9.09
+      "value": 8.33
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 11
+      "value": 12
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -5615,21 +6551,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 6.63
+      "value": 6.67
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 24.93
+      "value": 23.56
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7711969467135282445?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-25T05:01:26.824Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 13,
      "comments": 0,
@@ -5866,16 +6802,16 @@
   "ep75-stepwell": {
    "en.tiktok": {
     "sentAt": "2026-11-25T02:31:54.536Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.307Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
-     "engagementrate": 1.16,
-     "views": 172,
+     "engagementrate": 1.08,
+     "views": 185,
      "shares": 0,
      "reach": 125,
-     "totaltimewatched": 13.4,
-     "averagetimewatched": 4.1
+     "totaltimewatched": 13.8,
+     "averagetimewatched": 3.94
     },
     "raw": [
      {
@@ -5897,14 +6833,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 1.16
+      "value": 1.08
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 172
+      "value": 185
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -5925,21 +6861,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 13.4
+      "value": 13.8
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 4.1
+      "value": 3.94
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7711930731504635150?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-25T02:31:25.854Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
@@ -6176,12 +7112,12 @@
   "ep74-maraya": {
    "en.tiktok": {
     "sentAt": "2026-11-25T00:03:15.796Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.293Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
-     "engagementrate": 12.5,
-     "views": 8,
+     "engagementrate": 11.11,
+     "views": 9,
      "shares": 0,
      "reach": 4,
      "totaltimewatched": 1.52,
@@ -6207,14 +7143,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 12.5
+      "value": 11.11
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 8
+      "value": 9
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -6249,7 +7185,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-25T00:03:52.694Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -6413,16 +7349,16 @@
   "ep73-pharos": {
    "en.tiktok": {
     "sentAt": "2026-11-24T21:31:12.771Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.247Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
-     "engagementrate": 33.33,
-     "views": 6,
+     "engagementrate": 28.57,
+     "views": 7,
      "shares": 0,
      "reach": 5,
-     "totaltimewatched": 1.6,
-     "averagetimewatched": 8.03
+     "totaltimewatched": 1.62,
+     "averagetimewatched": 7.5
     },
     "raw": [
      {
@@ -6444,14 +7380,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 33.33
+      "value": 28.57
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 6
+      "value": 7
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -6472,21 +7408,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 1.6
+      "value": 1.62
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 8.03
+      "value": 7.5
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7711853488795389197?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-24T21:31:32.588Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -6650,7 +7586,7 @@
   "sm04": {
    "en.instagram": {
     "sentAt": "2026-11-24T20:16:43.883Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.747Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -6731,7 +7667,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-24T20:17:11.465Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.166Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -6887,7 +7823,7 @@
   "ep72-petronas": {
    "en.tiktok": {
     "sentAt": "2026-11-24T19:04:13.990Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.291Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.952Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -6960,7 +7896,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-24T19:04:13.501Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 14,
      "comments": 0,
@@ -7124,16 +8060,16 @@
   "ep71-vacuum": {
    "en.tiktok": {
     "sentAt": "2026-11-24T16:32:15.783Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.137Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
-     "engagementrate": 33.33,
-     "views": 3,
+     "engagementrate": 20,
+     "views": 5,
      "shares": 0,
      "reach": 2,
-     "totaltimewatched": 1.1,
-     "averagetimewatched": 16.65
+     "totaltimewatched": 1.45,
+     "averagetimewatched": 14.56
     },
     "raw": [
      {
@@ -7155,14 +8091,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 33.33
+      "value": 20
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 3
+      "value": 5
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -7183,21 +8119,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 1.1
+      "value": 1.45
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 16.65
+      "value": 14.56
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7711776427976232206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-24T16:32:37.500Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -7434,7 +8370,7 @@
   "ep70-louvre": {
    "en.tiktok": {
     "sentAt": "2026-11-24T14:05:06.538Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.365Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -7507,7 +8443,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-24T14:03:39.735Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -7744,16 +8680,16 @@
   "ep68-taipei": {
    "en.tiktok": {
     "sentAt": "2026-11-24T00:03:34.251Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.303Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
-     "engagementrate": 13.64,
-     "views": 44,
+     "engagementrate": 12.77,
+     "views": 47,
      "shares": 0,
      "reach": 31,
-     "totaltimewatched": 3.6,
-     "averagetimewatched": 4.16
+     "totaltimewatched": 4.63,
+     "averagetimewatched": 4.88
     },
     "raw": [
      {
@@ -7775,14 +8711,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 13.64
+      "value": 12.77
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 44
+      "value": 47
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -7803,21 +8739,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 3.6
+      "value": 4.63
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 4.16
+      "value": 4.88
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7711521604181724430?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-24T00:03:44.796Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -7981,17 +8917,17 @@
   "ep69-dishwasher": {
    "en.instagram": {
     "sentAt": "2026-11-24T02:33:24.357Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 40,
      "comments": 0,
      "engagementrate": 2.89,
-     "views": 1603,
+     "views": 1604,
      "shares": 0,
      "saves": 1,
-     "totaltimewatched": 636.84,
-     "averagetimewatched": 27.29,
-     "reach": 1418
+     "totaltimewatched": 636.86,
+     "averagetimewatched": 27.27,
+     "reach": 1419
     },
     "raw": [
      {
@@ -8020,7 +8956,7 @@
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 1603
+      "value": 1604
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -8041,28 +8977,28 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 636.84
+      "value": 636.86
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 27.29
+      "value": 27.27
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 1418
+      "value": 1419
      }
     ],
     "link": "https://www.instagram.com/reel/DgG4zDXqNxv/"
    },
    "en.tiktok": {
     "sentAt": "2026-11-24T02:31:56.987Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.287Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -8218,7 +9154,7 @@
   "ep67-colosseum": {
    "en.tiktok": {
     "sentAt": "2026-11-23T21:31:17.587Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.210Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -8291,7 +9227,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-23T21:31:47.570Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
@@ -8455,7 +9391,7 @@
   "sm03": {
    "en.tiktok": {
     "sentAt": "2026-11-23T20:16:55.822Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.368Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -8528,7 +9464,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-23T20:16:15.952Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -8692,7 +9628,7 @@
   "ep65-shibam": {
    "en.tiktok": {
     "sentAt": "2026-11-23T16:32:29.705Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.265Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -8765,7 +9701,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-23T16:33:40.343Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -9002,7 +9938,7 @@
   "ep66-towerbridge": {
    "en.tiktok": {
     "sentAt": "2026-11-23T19:05:18.089Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.168Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -9075,7 +10011,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-23T19:05:27.446Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -9239,7 +10175,7 @@
   "ep64-bigben": {
    "en.instagram": {
     "sentAt": "2026-11-23T14:03:09.526Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -9320,7 +10256,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-23T14:08:52.221Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.269Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -9549,7 +10485,7 @@
   "ep63-washer": {
    "en.tiktok": {
     "sentAt": "2026-11-23T02:32:04.373Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.193Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -9622,7 +10558,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-23T02:31:32.683Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 9,
      "comments": 0,
@@ -9859,7 +10795,7 @@
   "ep62-tent": {
    "en.instagram": {
     "sentAt": "2026-11-23T00:02:11.061Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 21,
      "comments": 0,
@@ -9940,16 +10876,16 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-23T00:02:13.077Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.213Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
-     "engagementrate": 3.41,
-     "views": 205,
+     "engagementrate": 3.21,
+     "views": 218,
      "shares": 0,
      "reach": 193,
-     "totaltimewatched": 33.7,
-     "averagetimewatched": 8.64
+     "totaltimewatched": 34.87,
+     "averagetimewatched": 8.47
     },
     "raw": [
      {
@@ -9971,14 +10907,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 3.41
+      "value": 3.21
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 205
+      "value": 218
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -9999,14 +10935,14 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 33.7
+      "value": 34.87
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 8.64
+      "value": 8.47
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7711150220087676190?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
@@ -10096,7 +11032,7 @@
   "ep61-pisa": {
    "en.instagram": {
     "sentAt": "2026-11-22T21:31:51.352Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -10177,7 +11113,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-22T23:50:02.757Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 23,
      "comments": 1,
@@ -10218,7 +11154,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-22T21:31:13.030Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.204Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -10488,7 +11424,7 @@
   "sm02": {
    "en.instagram": {
     "sentAt": "2026-11-22T20:16:16.547Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
@@ -10569,7 +11505,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-22T20:16:52.404Z",
-    "metricsUpdatedAt": "2026-11-27T22:16:02.296Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -10798,7 +11734,7 @@
   "sm01-survival": {
    "en.tiktok": {
     "sentAt": "2026-11-21T22:46:45.499Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -10871,7 +11807,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-21T22:45:58.891Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -10954,7 +11890,7 @@
   "ep60-microwave": {
    "en.tiktok": {
     "sentAt": "2026-11-22T19:02:29.506Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -11027,7 +11963,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-22T19:03:37.028Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -11191,7 +12127,7 @@
   "ep59-liberty": {
    "en.instagram": {
     "sentAt": "2026-11-22T16:31:26.746Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 9,
      "comments": 0,
@@ -11272,12 +12208,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-22T16:30:26.613Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 36,
      "comments": 0,
      "engagementrate": 3.4,
-     "views": 1060
+     "views": 1059
     },
     "raw": [
      {
@@ -11306,21 +12242,21 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 1060
+      "value": 1059
      }
     ],
     "link": "https://www.youtube.com/shorts/TMGgQJwx7fs"
    },
    "en.tiktok": {
     "sentAt": "2026-11-22T16:31:31.341Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
      "engagementrate": 41.67,
      "views": 12,
      "shares": 0,
-     "reach": 11,
+     "reach": 12,
      "totaltimewatched": 0.83,
      "averagetimewatched": 2.78
     },
@@ -11365,7 +12301,7 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 11
+      "value": 12
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
@@ -11583,7 +12519,7 @@
   "ep58-ferriswheel": {
    "en.instagram": {
     "sentAt": "2026-11-22T14:04:46.931Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -11664,14 +12600,14 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-22T14:04:27.832Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
      "engagementrate": 36.36,
      "views": 11,
      "shares": 0,
-     "reach": 10,
+     "reach": 11,
      "totaltimewatched": 1.1,
      "averagetimewatched": 2.9
     },
@@ -11716,7 +12652,7 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 10
+      "value": 11
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
@@ -11893,16 +12829,16 @@
   "ep57-operahouse": {
    "en.tiktok": {
     "sentAt": "2026-11-22T02:32:04.401Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
-     "engagementrate": 50,
-     "views": 10,
+     "engagementrate": 45.45,
+     "views": 11,
      "shares": 0,
      "reach": 10,
      "totaltimewatched": 1.72,
-     "averagetimewatched": 3.83
+     "averagetimewatched": 3.71
     },
     "raw": [
      {
@@ -11924,14 +12860,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 50
+      "value": 45.45
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 10
+      "value": 11
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -11959,14 +12895,14 @@
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 3.83
+      "value": 3.71
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7710817547301457165?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-22T02:33:40.746Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -12244,7 +13180,7 @@
   "ep56-escalator": {
    "en.tiktok": {
     "sentAt": "2026-11-22T00:02:09.341Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.953Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -12317,7 +13253,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-22T00:02:22.607Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.000Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -12481,16 +13417,16 @@
   "ep55-suez": {
    "en.tiktok": {
     "sentAt": "2026-11-21T21:31:58.874Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
-     "engagementrate": 31.25,
-     "views": 16,
+     "engagementrate": 27.78,
+     "views": 18,
      "shares": 0,
      "reach": 12,
-     "totaltimewatched": 2.97,
-     "averagetimewatched": 7.13
+     "totaltimewatched": 3.25,
+     "averagetimewatched": 6.99
     },
     "raw": [
      {
@@ -12512,14 +13448,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 31.25
+      "value": 27.78
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 16
+      "value": 18
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -12540,21 +13476,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 2.97
+      "value": 3.25
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 7.13
+      "value": 6.99
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7710740185788517646?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-21T21:33:51.385Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 56,
      "comments": 0,
@@ -12791,7 +13727,7 @@
   "ep54-eiffel": {
    "en.tiktok": {
     "sentAt": "2026-11-21T19:03:39.426Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 88,
      "comments": 0,
@@ -12864,7 +13800,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-21T19:03:25.040Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -13069,7 +14005,7 @@
   "ep53-fridge": {
    "en.tiktok": {
     "sentAt": "2026-11-21T16:32:36.207Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -13142,7 +14078,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-21T16:32:41.333Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -13379,16 +14315,16 @@
   "ep52-palmjumeirah": {
    "en.tiktok": {
     "sentAt": "2026-11-21T14:05:32.451Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
-     "reactions": 5,
+     "reactions": 6,
      "comments": 0,
-     "engagementrate": 22.73,
-     "views": 22,
+     "engagementrate": 25,
+     "views": 24,
      "shares": 0,
-     "reach": 21,
-     "totaltimewatched": 3.88,
-     "averagetimewatched": 6.88
+     "reach": 22,
+     "totaltimewatched": 5.07,
+     "averagetimewatched": 8.46
     },
     "raw": [
      {
@@ -13396,7 +14332,7 @@
       "name": "Reactions",
       "type": "reactions",
       "unit": "count",
-      "value": 5
+      "value": 6
      },
      {
       "description": "The number of comments your post received. Shows when your post is starting conversations, not just getting seen.",
@@ -13410,14 +14346,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 22.73
+      "value": 25
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 22
+      "value": 24
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -13431,28 +14367,28 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 21
+      "value": 22
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 3.88
+      "value": 5.07
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 6.88
+      "value": 8.46
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7710624726070201630?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-21T14:02:51.185Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 53,
      "comments": 0,
@@ -13689,7 +14625,7 @@
   "ep51-burjalarab": {
    "en.tiktok": {
     "sentAt": "2026-11-21T02:31:14.892Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 10,
      "comments": 0,
@@ -13762,7 +14698,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-21T02:31:39.926Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 9,
      "comments": 0,
@@ -13999,16 +14935,16 @@
   "ep50-ondol": {
    "en.tiktok": {
     "sentAt": "2026-11-21T00:03:38.198Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 11,
      "comments": 0,
-     "engagementrate": 6.08,
-     "views": 181,
+     "engagementrate": 5.91,
+     "views": 186,
      "shares": 0,
-     "reach": 173,
-     "totaltimewatched": 63.43,
-     "averagetimewatched": 19.52
+     "reach": 175,
+     "totaltimewatched": 64.57,
+     "averagetimewatched": 19.37
     },
     "raw": [
      {
@@ -14030,14 +14966,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 6.08
+      "value": 5.91
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 181
+      "value": 186
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -14051,28 +14987,28 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 173
+      "value": 175
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 63.43
+      "value": 64.57
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 19.52
+      "value": 19.37
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7710408284296973582?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-21T00:03:41.305Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.748Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 36,
      "comments": 0,
@@ -14236,7 +15172,7 @@
   "ep49-hagiasophia": {
    "en.instagram": {
     "sentAt": "2026-11-20T21:31:35.800Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -14317,7 +15253,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-20T21:32:13.490Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 9,
      "comments": 0,
@@ -14587,7 +15523,7 @@
   "ep48-riad": {
    "en.instagram": {
     "sentAt": "2026-11-20T19:05:12.557Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 41,
      "comments": 0,
@@ -14668,7 +15604,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-20T19:03:23.189Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.958Z",
     "metrics": {
      "reactions": 21,
      "comments": 0,
@@ -14824,14 +15760,14 @@
   "ep47-igloo": {
    "en.tiktok": {
     "sentAt": "2026-11-20T16:33:08.692Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 62,
      "comments": 0,
-     "engagementrate": 8.96,
-     "views": 692,
+     "engagementrate": 8.92,
+     "views": 695,
      "shares": 0,
-     "reach": 659,
+     "reach": 660,
      "totaltimewatched": 255.25,
      "averagetimewatched": 21.04
     },
@@ -14855,14 +15791,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 8.96
+      "value": 8.92
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 692
+      "value": 695
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -14876,7 +15812,7 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 659
+      "value": 660
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
@@ -14897,7 +15833,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-20T16:33:29.870Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -15134,14 +16070,14 @@
   "ep46-aswan": {
    "en.tiktok": {
     "sentAt": "2026-11-20T14:05:22.596Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 9,
      "comments": 0,
      "engagementrate": 6.08,
      "views": 148,
      "shares": 0,
-     "reach": 138,
+     "reach": 139,
      "totaltimewatched": 64.6,
      "averagetimewatched": 24.54
     },
@@ -15186,7 +16122,7 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 138
+      "value": 139
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
@@ -15207,7 +16143,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-20T14:04:17.474Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 60,
      "comments": 0,
@@ -15485,16 +16421,16 @@
   "ep45-machupicchu": {
    "en.tiktok": {
     "sentAt": "2026-11-19T05:41:59.472Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
      "engagementrate": 8.11,
      "views": 37,
      "shares": 0,
-     "reach": 33,
-     "totaltimewatched": 9.45,
-     "averagetimewatched": 12.08
+     "reach": 34,
+     "totaltimewatched": 7.48,
+     "averagetimewatched": 9.55
     },
     "raw": [
      {
@@ -15537,28 +16473,28 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 33
+      "value": 34
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 9.45
+      "value": 7.48
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 12.08
+      "value": 9.55
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7709753097454767374?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-20T02:31:30.495Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 14,
      "comments": 0,
@@ -15795,7 +16731,7 @@
   "ep44-falaj": {
    "en.tiktok": {
     "sentAt": "2026-11-19T05:41:53.378Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -15803,8 +16739,8 @@
      "views": 111,
      "shares": 0,
      "reach": 104,
-     "totaltimewatched": 24.77,
-     "averagetimewatched": 12.6
+     "totaltimewatched": 23.83,
+     "averagetimewatched": 12.12
     },
     "raw": [
      {
@@ -15854,21 +16790,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 24.77
+      "value": 23.83
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 12.6
+      "value": 12.12
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7709753115062439182?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-19T05:43:10.144Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 98,
      "comments": 2,
@@ -15949,12 +16885,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-21T03:12:31.434Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 21,
      "comments": 0,
-     "engagementrate": 1.96,
-     "views": 1073
+     "engagementrate": 1.95,
+     "views": 1077
     },
     "raw": [
      {
@@ -15976,14 +16912,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 1.96
+      "value": 1.95
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 1073
+      "value": 1077
      }
     ],
     "link": "https://www.youtube.com/shorts/GZxL7fZkwJg"
@@ -16146,7 +17082,7 @@
   "ep43-greatwall": {
    "en.tiktok": {
     "sentAt": "2026-11-19T05:40:49.636Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -16154,8 +17090,8 @@
      "views": 104,
      "shares": 0,
      "reach": 96,
-     "totaltimewatched": 18.3,
-     "averagetimewatched": 9.81
+     "totaltimewatched": 17.07,
+     "averagetimewatched": 9.14
     },
     "raw": [
      {
@@ -16205,21 +17141,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 18.3
+      "value": 17.07
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 9.81
+      "value": 9.14
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7709753082191678733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-19T21:32:01.915Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
@@ -16300,7 +17236,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-19T21:30:56.271Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -16497,7 +17433,7 @@
   "ep42-venice": {
    "en.tiktok": {
     "sentAt": "2026-11-19T19:04:33.374Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -16570,7 +17506,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-19T05:41:00.776Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 83,
      "comments": 0,
@@ -16651,12 +17587,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-20T03:12:03.548Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
-     "engagementrate": 2.05,
-     "views": 146
+     "engagementrate": 2.04,
+     "views": 147
     },
     "raw": [
      {
@@ -16678,14 +17614,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 2.05
+      "value": 2.04
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 146
+      "value": 147
      }
     ],
     "link": "https://www.youtube.com/shorts/V79FxnVT4EQ"
@@ -16848,7 +17784,7 @@
   "ep41-barrier": {
    "en.tiktok": {
     "sentAt": "2026-11-19T16:32:51.366Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -16921,7 +17857,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-20T21:43:50.386Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 27,
      "comments": 0,
@@ -16962,7 +17898,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-19T05:40:50.468Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
@@ -17199,16 +18135,16 @@
   "ep40-panama": {
    "en.tiktok": {
     "sentAt": "2026-11-19T05:40:11.523Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 14,
      "comments": 0,
-     "engagementrate": 7.33,
-     "views": 191,
+     "engagementrate": 7.25,
+     "views": 193,
      "shares": 0,
      "reach": 191,
-     "totaltimewatched": 76.25,
-     "averagetimewatched": 22
+     "totaltimewatched": 69.92,
+     "averagetimewatched": 20.17
     },
     "raw": [
      {
@@ -17230,14 +18166,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 7.33
+      "value": 7.25
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 191
+      "value": 193
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -17258,21 +18194,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 76.25
+      "value": 69.92
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 22
+      "value": 20.17
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7709752915430231309?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.youtube": {
     "sentAt": "2026-11-21T23:28:44.964Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 47,
      "comments": 0,
@@ -17313,7 +18249,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-19T05:40:42.704Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 28,
      "comments": 0,
@@ -17591,16 +18527,16 @@
   "ep39-pagoda": {
    "en.tiktok": {
     "sentAt": "2026-11-19T00:04:16.980Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 17,
      "comments": 0,
-     "engagementrate": 5.45,
-     "views": 312,
+     "engagementrate": 5.2,
+     "views": 327,
      "shares": 0,
      "reach": 250,
-     "totaltimewatched": 71.65,
-     "averagetimewatched": 15.47
+     "totaltimewatched": 85.05,
+     "averagetimewatched": 15.56
     },
     "raw": [
      {
@@ -17622,14 +18558,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 5.45
+      "value": 5.2
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 312
+      "value": 327
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -17650,21 +18586,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 71.65
+      "value": 85.05
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 15.47
+      "value": 15.56
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7709666226531749133?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-19T00:03:31.548Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
@@ -17745,12 +18681,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-19T00:01:55.480Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 28,
      "comments": 0,
-     "engagementrate": 3.7,
-     "views": 757
+     "engagementrate": 3.69,
+     "views": 758
     },
     "raw": [
      {
@@ -17772,14 +18708,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 3.7
+      "value": 3.69
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 757
+      "value": 758
      }
     ],
     "link": "https://www.youtube.com/shorts/jGzFhArOIVo"
@@ -17983,7 +18919,7 @@
   "ep38-petra": {
    "en.tiktok": {
     "sentAt": "2026-11-18T18:04:03.308Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -17991,8 +18927,8 @@
      "views": 104,
      "shares": 0,
      "reach": 100,
-     "totaltimewatched": 15.12,
-     "averagetimewatched": 7.96
+     "totaltimewatched": 14.02,
+     "averagetimewatched": 7.25
     },
     "raw": [
      {
@@ -18042,21 +18978,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 15.12
+      "value": 14.02
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 7.96
+      "value": 7.25
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7709573594275138830?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-18T18:05:23.882Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 56,
      "comments": 0,
@@ -18137,12 +19073,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-18T18:02:54.058Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
-     "engagementrate": 4.88,
-     "views": 41
+     "engagementrate": 4.76,
+     "views": 42
     },
     "raw": [
      {
@@ -18164,14 +19100,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 4.88
+      "value": 4.76
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 41
+      "value": 42
      }
     ],
     "link": "https://www.youtube.com/shorts/KnS6lV4ZKKc"
@@ -18375,12 +19311,12 @@
   "ep37-windtower": {
    "en.tiktok": {
     "sentAt": "2026-11-18T14:05:41.977Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 38,
      "comments": 0,
-     "engagementrate": 10.33,
-     "views": 368,
+     "engagementrate": 10.3,
+     "views": 369,
      "shares": 0,
      "reach": 361,
      "totaltimewatched": 94.47,
@@ -18406,14 +19342,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 10.33
+      "value": 10.3
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 368
+      "value": 369
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -18448,7 +19384,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-18T14:03:06.680Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 91,
      "comments": 0,
@@ -18529,12 +19465,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-18T14:01:26.936Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.854Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
      "engagementrate": 0.83,
-     "views": 120
+     "views": 121
     },
     "raw": [
      {
@@ -18563,7 +19499,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 120
+      "value": 121
      }
     ],
     "link": "https://www.youtube.com/shorts/oUTQjr8Nf1Q"
@@ -18767,7 +19703,7 @@
   "ep36-pyramid": {
    "en.tiktok": {
     "sentAt": "2026-11-18T05:30:46.755Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 11,
      "comments": 0,
@@ -18840,7 +19776,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-18T05:30:59.644Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 14,
      "comments": 0,
@@ -18921,12 +19857,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-18T05:30:08.839Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
-     "engagementrate": 0.65,
-     "views": 155
+     "engagementrate": 0.64,
+     "views": 157
     },
     "raw": [
      {
@@ -18948,14 +19884,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 0.65
+      "value": 0.64
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 155
+      "value": 157
      }
     ],
     "link": "https://www.youtube.com/shorts/NBpVVXvwBd4"
@@ -19159,7 +20095,7 @@
   "ep35-phone": {
    "en.tiktok": {
     "sentAt": "2026-11-18T04:01:11.281Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -19232,7 +20168,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-18T04:01:49.414Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -19313,7 +20249,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-18T04:00:27.627Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -19551,7 +20487,7 @@
   "ep34-evcar": {
    "en.tiktok": {
     "sentAt": "2026-11-18T02:41:44.996Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 41,
      "comments": 0,
@@ -19624,7 +20560,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-18T02:43:00.051Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 62,
      "comments": 0,
@@ -19705,7 +20641,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-18T02:40:04.911Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 32,
      "comments": 0,
@@ -19943,7 +20879,7 @@
   "ep33-camel": {
    "en.instagram": {
     "sentAt": "2026-11-17T00:02:39.724Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -20024,7 +20960,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-17T00:03:37.440Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -20097,7 +21033,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-17T00:01:35.801Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -20335,7 +21271,7 @@
   "ep32-telescope": {
    "en.tiktok": {
     "sentAt": "2026-11-16T18:04:44.946Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
@@ -20408,7 +21344,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-16T18:04:32.919Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 41,
      "comments": 0,
@@ -20489,7 +21425,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-16T22:24:52.112Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 12,
      "comments": 0,
@@ -20727,7 +21663,7 @@
   "ep31-turbine": {
    "en.instagram": {
     "sentAt": "2026-11-16T14:02:38.526Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 98,
      "comments": 0,
@@ -20808,16 +21744,16 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-16T14:04:33.883Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 63,
      "comments": 0,
-     "engagementrate": 8.85,
-     "views": 712,
+     "engagementrate": 8.81,
+     "views": 715,
      "shares": 0,
-     "reach": 656,
-     "totaltimewatched": 254.88,
-     "averagetimewatched": 20.39
+     "reach": 657,
+     "totaltimewatched": 254.9,
+     "averagetimewatched": 20.31
     },
     "raw": [
      {
@@ -20839,14 +21775,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 8.85
+      "value": 8.81
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 712
+      "value": 715
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -20860,28 +21796,28 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 656
+      "value": 657
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 254.88
+      "value": 254.9
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 20.39
+      "value": 20.31
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7708769477931879694?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.youtube": {
     "sentAt": "2026-11-16T22:24:58.564Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 41,
      "comments": 0,
@@ -21119,16 +22055,16 @@
   "ep30-stadium": {
    "en.tiktok": {
     "sentAt": "2026-11-16T00:01:33.512Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 24,
      "comments": 0,
-     "engagementrate": 7.33,
-     "views": 341,
+     "engagementrate": 7.31,
+     "views": 342,
      "shares": 1,
-     "reach": 309,
+     "reach": 316,
      "totaltimewatched": 90.13,
-     "averagetimewatched": 15.45
+     "averagetimewatched": 15.32
     },
     "raw": [
      {
@@ -21150,14 +22086,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 7.33
+      "value": 7.31
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 341
+      "value": 342
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -21171,7 +22107,7 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 309
+      "value": 316
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
@@ -21185,14 +22121,14 @@
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 15.45
+      "value": 15.32
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7708552394774285581?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-16T00:02:29.439Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 69,
      "comments": 0,
@@ -21273,7 +22209,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-16T22:25:09.434Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 16,
      "comments": 0,
@@ -21511,7 +22447,7 @@
   "ep29-humanoid": {
    "en.tiktok": {
     "sentAt": "2026-11-15T18:03:56.504Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.704Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -21520,7 +22456,7 @@
      "shares": 0,
      "reach": 122,
      "totaltimewatched": 11.67,
-     "averagetimewatched": 5.26
+     "averagetimewatched": 5.22
     },
     "raw": [
      {
@@ -21577,14 +22513,14 @@
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 5.26
+      "value": 5.22
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7708459767638936845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-15T18:03:27.869Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -21665,12 +22601,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-15T18:01:13.780Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
-     "engagementrate": 1.27,
-     "views": 395
+     "engagementrate": 1.26,
+     "views": 397
     },
     "raw": [
      {
@@ -21692,14 +22628,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 1.27
+      "value": 1.26
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 395
+      "value": 397
      }
     ],
     "link": "https://www.youtube.com/shorts/a-2pWKyoNFg"
@@ -21903,16 +22839,16 @@
   "ep28-bullettrain": {
    "en.tiktok": {
     "sentAt": "2026-11-15T14:02:24.368Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.959Z",
     "metrics": {
      "reactions": 50,
      "comments": 0,
-     "engagementrate": 8.18,
-     "views": 611,
+     "engagementrate": 8.17,
+     "views": 612,
      "shares": 0,
      "reach": 564,
-     "totaltimewatched": 208.22,
-     "averagetimewatched": 19.89
+     "totaltimewatched": 208.23,
+     "averagetimewatched": 19.86
     },
     "raw": [
      {
@@ -21934,14 +22870,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 8.18
+      "value": 8.17
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 611
+      "value": 612
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -21962,21 +22898,21 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 208.22
+      "value": 208.23
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 19.89
+      "value": 19.86
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7708397691822247182?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.youtube": {
     "sentAt": "2026-11-15T14:00:32.270Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 20,
      "comments": 0,
@@ -22017,7 +22953,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-15T14:01:55.401Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.749Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 171,
      "comments": 0,
@@ -22295,7 +23231,7 @@
   "ep27-tunnel": {
    "en.instagram": {
     "sentAt": "2026-11-15T00:01:48.369Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 19,
      "comments": 0,
@@ -22376,12 +23312,12 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-15T00:02:29.933Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 58,
      "comments": 0,
-     "engagementrate": 6.16,
-     "views": 941,
+     "engagementrate": 6.15,
+     "views": 943,
      "shares": 0,
      "reach": 858,
      "totaltimewatched": 299.68,
@@ -22407,14 +23343,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 6.16
+      "value": 6.15
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 941
+      "value": 943
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -22449,7 +23385,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-15T00:01:05.496Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 32,
      "comments": 2,
@@ -22687,7 +23623,7 @@
   "ep26-tower": {
    "en.instagram": {
     "sentAt": "2026-11-14T18:02:17.595Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 95,
      "comments": 1,
@@ -22768,7 +23704,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-14T18:02:59.961Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 21,
      "comments": 0,
@@ -22841,7 +23777,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-14T18:01:19.220Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 31,
      "comments": 1,
@@ -23079,7 +24015,7 @@
   "ep25-carrier": {
    "en.tiktok": {
     "sentAt": "2026-11-14T00:03:36.104Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 15,
      "comments": 0,
@@ -23152,7 +24088,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-14T01:46:02.256Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -23233,7 +24169,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-14T00:00:56.699Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 36,
      "comments": 0,
@@ -23471,12 +24407,12 @@
   "ep24-nuclear": {
    "en.tiktok": {
     "sentAt": "2026-11-13T18:02:37.770Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 40,
      "comments": 0,
-     "engagementrate": 0.57,
-     "views": 7256,
+     "engagementrate": 0.56,
+     "views": 7257,
      "shares": 1,
      "reach": 7019,
      "totaltimewatched": 889.03,
@@ -23502,14 +24438,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 0.57
+      "value": 0.56
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 7256
+      "value": 7257
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -23544,7 +24480,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-13T18:03:53.880Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 104,
      "comments": 0,
@@ -23625,7 +24561,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-13T18:01:59.505Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 41,
      "comments": 1,
@@ -23863,7 +24799,7 @@
   "ep23-desal": {
    "en.tiktok": {
     "sentAt": "2026-11-13T00:02:53.514Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -23936,7 +24872,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-13T00:04:15.370Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
@@ -24017,12 +24953,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-13T00:01:04.202Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 7,
      "comments": 0,
-     "engagementrate": 2.87,
-     "views": 244
+     "engagementrate": 2.8,
+     "views": 250
     },
     "raw": [
      {
@@ -24044,14 +24980,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 2.87
+      "value": 2.8
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 244
+      "value": 250
      }
     ],
     "link": "https://www.youtube.com/shorts/WZa91FYM6oY"
@@ -24255,7 +25191,7 @@
   "ep22-datacenter": {
    "en.tiktok": {
     "sentAt": "2026-11-12T18:02:30.666Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 4,
      "comments": 0,
@@ -24328,7 +25264,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-12T18:02:53.973Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 102,
      "comments": 0,
@@ -24409,7 +25345,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-12T18:01:20.767Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -24647,7 +25583,7 @@
   "ep21-cruise": {
    "en.tiktok": {
     "sentAt": "2026-11-12T14:03:28.997Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 45,
      "comments": 0,
@@ -24720,7 +25656,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-12T14:02:59.889Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 60,
      "comments": 0,
@@ -24801,12 +25737,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-12T22:01:02.256Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 37,
      "comments": 0,
      "engagementrate": 2.98,
-     "views": 1240
+     "views": 1241
     },
     "raw": [
      {
@@ -24835,7 +25771,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 1240
+      "value": 1241
      }
     ],
     "link": "https://www.youtube.com/shorts/rZJXBckNN4Q"
@@ -25039,7 +25975,7 @@
   "ep20-racecar": {
    "en.tiktok": {
     "sentAt": "2026-11-12T02:21:47.864Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -25112,12 +26048,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T18:20:06.913Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 24
+     "views": 25
     },
     "raw": [
      {
@@ -25146,14 +26082,14 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 24
+      "value": 25
      }
     ],
     "link": "https://www.youtube.com/shorts/bpjcPQGFwpU"
    },
    "en.instagram": {
     "sentAt": "2026-11-10T18:10:57.646Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 78,
      "comments": 0,
@@ -25431,7 +26367,7 @@
   "ep19-dam": {
    "en.tiktok": {
     "sentAt": "2026-11-12T02:20:42.922Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -25504,7 +26440,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T18:10:08.688Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -25545,7 +26481,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T18:02:13.785Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 49,
      "comments": 0,
@@ -25823,12 +26759,12 @@
   "ep18-metro": {
    "en.tiktok": {
     "sentAt": "2026-11-12T02:19:42.556Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
-     "engagementrate": 3.19,
-     "views": 188,
+     "engagementrate": 3.16,
+     "views": 190,
      "shares": 0,
      "reach": 168,
      "totaltimewatched": 38.2,
@@ -25854,14 +26790,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 3.19
+      "value": 3.16
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 188
+      "value": 190
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -25896,7 +26832,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T18:01:24.009Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -25937,7 +26873,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T17:51:09.817Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 10,
      "comments": 0,
@@ -26215,16 +27151,16 @@
   "ep17-vending": {
    "en.tiktok": {
     "sentAt": "2026-11-12T02:18:42.138Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 57,
      "comments": 0,
      "engagementrate": 6.6,
      "views": 864,
      "shares": 0,
-     "reach": 793,
-     "totaltimewatched": 252.95,
-     "averagetimewatched": 17.38
+     "reach": 794,
+     "totaltimewatched": 252.98,
+     "averagetimewatched": 17.35
     },
     "raw": [
      {
@@ -26267,28 +27203,28 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 793
+      "value": 794
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 252.95
+      "value": 252.98
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 17.38
+      "value": 17.35
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7707103247839841549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-10T17:41:03.314Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 8,
      "comments": 0,
@@ -26369,7 +27305,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T17:50:08.700Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -26607,7 +27543,7 @@
   "ep16-bridge": {
    "en.tiktok": {
     "sentAt": "2026-11-12T02:17:42.977Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 9,
      "comments": 1,
@@ -26680,7 +27616,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T17:31:33.915Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -26761,12 +27697,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T17:40:11.085Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
-     "engagementrate": 1.85,
-     "views": 54
+     "engagementrate": 1.82,
+     "views": 55
     },
     "raw": [
      {
@@ -26788,14 +27724,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 1.85
+      "value": 1.82
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 54
+      "value": 55
      }
     ],
     "link": "https://www.youtube.com/shorts/3A8ovnXV9gE"
@@ -26999,7 +27935,7 @@
   "ep15-station": {
    "en.tiktok": {
     "sentAt": "2026-11-10T17:20:48.361Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
@@ -27072,7 +28008,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T17:23:05.175Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.001Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -27153,7 +28089,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T17:31:23.622Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -27391,7 +28327,7 @@
   "ep14-aircon": {
    "en.instagram": {
     "sentAt": "2026-11-10T17:12:21.621Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 47,
      "comments": 0,
@@ -27472,12 +28408,12 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-10T17:11:16.402Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 17,
      "comments": 0,
-     "engagementrate": 7.33,
-     "views": 232,
+     "engagementrate": 7.26,
+     "views": 234,
      "shares": 0,
      "reach": 232,
      "totaltimewatched": 57.92,
@@ -27503,14 +28439,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 7.33
+      "value": 7.26
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 232
+      "value": 234
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -27545,7 +28481,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T17:20:08.624Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -27783,7 +28719,7 @@
   "ep13-vault": {
    "en.instagram": {
     "sentAt": "2026-11-10T17:02:20.290Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 5,
      "comments": 0,
@@ -27864,12 +28800,12 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-10T17:04:00.913Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 170,
      "comments": 0,
      "engagementrate": 2.15,
-     "views": 7969,
+     "views": 7970,
      "shares": 1,
      "reach": 7670,
      "totaltimewatched": 1076.88,
@@ -27902,7 +28838,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 7969
+      "value": 7970
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -27937,12 +28873,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T17:12:00.828Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 20
+     "views": 21
     },
     "raw": [
      {
@@ -27971,7 +28907,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 20
+      "value": 21
      }
     ],
     "link": "https://www.youtube.com/shorts/vTAqyFKXt1k"
@@ -28175,7 +29111,7 @@
   "ep12-fireworks": {
    "en.instagram": {
     "sentAt": "2026-11-10T16:51:00.537Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 68,
      "comments": 0,
@@ -28256,7 +29192,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-10T16:50:44.135Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -28329,12 +29265,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T17:04:49.731Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 60
+     "views": 63
     },
     "raw": [
      {
@@ -28363,7 +29299,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 60
+      "value": 63
      }
     ],
     "link": "https://www.youtube.com/shorts/gmBtVpFG5G4"
@@ -28567,7 +29503,7 @@
   "ep11-airplane": {
    "en.tiktok": {
     "sentAt": "2026-11-10T16:40:49.996Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -28640,7 +29576,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T16:43:02.605Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 33,
      "comments": 0,
@@ -28721,7 +29657,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-11T16:50:05.501Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -28959,7 +29895,7 @@
   "ep10-toilet": {
    "en.tiktok": {
     "sentAt": "2026-11-10T16:31:35.772Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -29032,7 +29968,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T16:32:37.108Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 27,
      "comments": 0,
@@ -29113,12 +30049,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T16:30:32.781Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
-     "engagementrate": 6.25,
-     "views": 16
+     "engagementrate": 5.88,
+     "views": 17
     },
     "raw": [
      {
@@ -29140,14 +30076,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 6.25
+      "value": 5.88
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 16
+      "value": 17
      }
     ],
     "link": "https://www.youtube.com/shorts/zdZV6e-YG0w"
@@ -29351,7 +30287,7 @@
   "ep09-submarine": {
    "en.instagram": {
     "sentAt": "2026-11-10T16:23:07.769Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 52,
      "comments": 0,
@@ -29432,7 +30368,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-10T16:20:51.400Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 56,
      "comments": 0,
@@ -29505,12 +30441,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T16:20:11.482Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
      "engagementrate": 0,
-     "views": 7
+     "views": 8
     },
     "raw": [
      {
@@ -29539,7 +30475,7 @@
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 7
+      "value": 8
      }
     ],
     "link": "https://www.youtube.com/shorts/grPQCgleIig"
@@ -29743,16 +30679,16 @@
   "ep08-claw": {
    "en.tiktok": {
     "sentAt": "2026-11-10T16:10:45.348Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.960Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
      "engagementrate": 9.09,
      "views": 11,
      "shares": 0,
-     "reach": 7,
-     "totaltimewatched": 4.33,
-     "averagetimewatched": 17.33
+     "reach": 8,
+     "totaltimewatched": 4.78,
+     "averagetimewatched": 16.88
     },
     "raw": [
      {
@@ -29795,28 +30731,28 @@
       "name": "Reach",
       "type": "reach",
       "unit": "count",
-      "value": 7
+      "value": 8
      },
      {
       "description": "The total time people spent watching your video, added up over every view.",
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 4.33
+      "value": 4.78
      },
      {
       "description": "How long people watched your video for on average. Shows how well the video holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 17.33
+      "value": 16.88
      }
     ],
     "link": "https://www.tiktok.com/@congratsengineer/video/7706575644141817101?utm_campaign=tt4d_open_api&utm_source=7103819247981182978"
    },
    "en.instagram": {
     "sentAt": "2026-11-10T16:10:59.212Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 46,
      "comments": 0,
@@ -29897,7 +30833,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T16:10:03.818Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -30135,7 +31071,7 @@
   "ep07-castle": {
    "en.instagram": {
     "sentAt": "2026-11-10T16:01:55.796Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -30216,7 +31152,7 @@
    },
    "en.tiktok": {
     "sentAt": "2026-11-10T16:02:17.491Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.961Z",
     "metrics": {
      "reactions": 2,
      "comments": 0,
@@ -30289,7 +31225,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T16:00:31.236Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -30527,7 +31463,7 @@
   "ep06-rocket": {
    "en.tiktok": {
     "sentAt": "2026-11-10T15:50:45.693Z",
-    "metricsUpdatedAt": "2026-11-27T14:53:20.705Z",
+    "metricsUpdatedAt": "2026-11-28T13:55:08.961Z",
     "metrics": {
      "reactions": 6,
      "comments": 0,
@@ -30600,7 +31536,7 @@
    },
    "en.instagram": {
     "sentAt": "2026-11-10T15:50:59.386Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 65,
      "comments": 0,
@@ -30681,7 +31617,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T15:50:05.482Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 0,
      "comments": 0,
@@ -30919,7 +31855,7 @@
   "ep05-waterslide": {
    "en.instagram": {
     "sentAt": "2026-11-10T07:22:56.901Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 67,
      "comments": 0,
@@ -31000,12 +31936,12 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T07:18:01.669Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 3,
      "comments": 0,
-     "engagementrate": 9.68,
-     "views": 31
+     "engagementrate": 9.38,
+     "views": 32
     },
     "raw": [
      {
@@ -31027,14 +31963,14 @@
       "name": "Eng. Rate",
       "type": "engagementRate",
       "unit": "percentage",
-      "value": 9.68
+      "value": 9.38
      },
      {
       "description": "How many times your video was watched. Helps you understand how much attention your video content gets.",
       "name": "Video Views",
       "type": "views",
       "unit": "count",
-      "value": 31
+      "value": 32
      }
     ],
     "link": "https://www.youtube.com/shorts/rwEmHVnoQTM"
@@ -31238,16 +32174,16 @@
   "ep04-coaster": {
    "en.instagram": {
     "sentAt": "2026-11-10T07:21:56.231Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 48,
      "comments": 0,
      "engagementrate": 2.25,
-     "views": 2413,
+     "views": 2414,
      "shares": 0,
      "saves": 0,
-     "totaltimewatched": 1165.35,
-     "averagetimewatched": 32.43,
+     "totaltimewatched": 1166.13,
+     "averagetimewatched": 32.44,
      "reach": 2130
     },
     "raw": [
@@ -31277,7 +32213,7 @@
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 2413
+      "value": 2414
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -31298,14 +32234,14 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 1165.35
+      "value": 1166.13
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 32.43
+      "value": 32.44
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
@@ -31319,7 +32255,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T07:17:02.671Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.998Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 1,
      "comments": 0,
@@ -31557,7 +32493,7 @@
   "ep03-pool": {
    "en.instagram": {
     "sentAt": "2026-11-10T07:22:57.510Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 43,
      "comments": 0,
@@ -31638,7 +32574,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T07:16:01.811Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.999Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 25,
      "comments": 0,
@@ -31876,7 +32812,7 @@
   "ep02-skyscraper": {
    "en.instagram": {
     "sentAt": "2026-11-10T07:21:55.142Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 121,
      "comments": 2,
@@ -31957,7 +32893,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T07:15:05.165Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.999Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 23,
      "comments": 2,
@@ -32195,16 +33131,16 @@
   "ep01-elevator": {
    "en.instagram": {
     "sentAt": "2026-11-10T07:12:58.645Z",
-    "metricsUpdatedAt": "2026-11-27T12:10:12.750Z",
+    "metricsUpdatedAt": "2026-11-28T11:10:23.002Z",
     "metrics": {
      "reactions": 79,
      "comments": 0,
      "engagementrate": 3.55,
-     "views": 2719,
+     "views": 2724,
      "shares": 1,
      "saves": 1,
-     "totaltimewatched": 1019.62,
-     "averagetimewatched": 25.59,
+     "totaltimewatched": 1021.21,
+     "averagetimewatched": 25.62,
      "reach": 2310
     },
     "raw": [
@@ -32234,7 +33170,7 @@
       "name": "Views",
       "type": "views",
       "unit": "count",
-      "value": 2719
+      "value": 2724
      },
      {
       "description": "How many times your post was shared by others. A sign your content is reaching beyond your immediate audience.",
@@ -32255,14 +33191,14 @@
       "name": "Watch Time (min)",
       "type": "totalTimeWatched",
       "unit": "count",
-      "value": 1019.62
+      "value": 1021.21
      },
      {
       "description": "How long people watched your Reel for on average. Shows how well it holds attention.",
       "name": "Avg. Watch Time (sec)",
       "type": "averageTimeWatched",
       "unit": "count",
-      "value": 25.59
+      "value": 25.62
      },
      {
       "description": "How many unique people saw your post. Unlike impressions, each person is only counted once. Gives you a sense of how far your content spread.",
@@ -32276,7 +33212,7 @@
    },
    "en.youtube": {
     "sentAt": "2026-11-10T07:12:03.539Z",
-    "metricsUpdatedAt": "2026-11-27T08:39:02.999Z",
+    "metricsUpdatedAt": "2026-11-28T06:07:50.855Z",
     "metrics": {
      "reactions": 14,
      "comments": 0,
@@ -32512,5 +33448,8 @@
    }
   }
  },
- "metric_fields": "description name type unit value"
+ "metric_fields": "description name type unit value",
+ "kept": {
+  "ar": "2026-11-28T02:58Z"
+ }
 }
