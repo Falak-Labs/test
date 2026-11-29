@@ -1,0 +1,58 @@
+// The desk's fast calls (Nov 29 2026). Tested on 4 uploads. Three javascript calls per video instead of a page load each.
+// HOW: 1) open studio.youtube.com/channel/<CHANNEL ID>/videos once per channel (a page load forgets window.__U);
+//      2) run this whole file ONCE in that tab with META set to the sheet's raw link on the `uploads` branch;
+//      3) per video, two tiny calls:   await window.__U.up1('<key>')    then    await window.__U.up2('<key>')
+//         (a full video with "thumb": await window.__U.thumb('<key>') between the two);
+//      4) up2 answers {key, id, date, time, ans}: record it with  python3 scripts/yt_desk.py done <key> <id>.
+// Several videos fit in one browser_batch (up1, up2, up1, up2, ...): an error throws and stops the batch.
+// A call that is stopped by the user may still finish in the page: read JSON.stringify(window.__U.res) before uploading again.
+// It never clicks "Verify", never types a password, and stops when YouTube shows an error (daily limit).
+const META='https://raw.githubusercontent.com/Falak-Labs/test/uploads/SHEET.json';
+const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const norm=s=>(s||'').replace(/\s+/g,' ').trim(); const vis=e=>!!e&&e.getClientRects().length>0;
+const U=window.__U={res:{}};
+U.meta=async()=>U.m||(U.m=await (await fetch(META)).json());
+U.chan=()=>Array.from(document.querySelectorAll('ytcp-navigation-drawer #entity-name')).map(e=>e.textContent.trim())[0];
+U.closeAll=async()=>{ for(let i=0;i<4;i++){ const b=Array.from(document.querySelectorAll('ytcp-dialog ytcp-button, ytcp-dialog button, ytcp-video-share-dialog ytcp-button, ytcp-video-share-dialog button')).filter(x=>vis(x)&&/^(Got it|Close)$/.test(norm(x.innerText))); if(!b.length) break; b[0].click(); await sleep(900);} };
+U.picker=()=>{ const d=document.querySelector('ytcp-uploads-dialog'); const p=d&&d.querySelector('ytcp-uploads-file-picker'); const i=p&&p.querySelector('input[type=file]'); return (i&&vis(p))?i:null; };
+U.up1=async(KEY)=>{ const m=(await U.meta())[KEY]; if(!m) throw new Error('no entry '+KEY); if(U.chan()!==m.channel) throw new Error('wrong channel '+U.chan());
+  await U.closeAll(); let inp=U.picker();
+  if(!inp){ document.querySelector('ytcp-header button[aria-label="Create"]').click(); await sleep(1500);
+    const it=Array.from(document.querySelectorAll('tp-yt-paper-item, [role=menuitem]')).filter(vis).find(e=>/^Upload videos?$/.test(norm(e.innerText))); if(!it) throw new Error('no Upload videos item');
+    it.click(); for(let i=0;i<20&&!(inp=U.picker());i++) await sleep(500); }
+  if(!inp) throw new Error('no upload box');
+  const r=await fetch(m.url); const b=await r.blob(); if(r.status!==200||b.size<1e6) throw new Error('file '+r.status+' '+b.size);
+  const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.mp4',{type:'video/mp4'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
+  return JSON.stringify({key:KEY,size:b.size}); };
+U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(3500); const b=await (await fetch(m.thumb)).blob(); const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.jpg',{type:'image/jpeg'}));
+  const inp=document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader input#file-loader'); if(!inp) throw new Error('no thumbnail box');
+  inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await sleep(4000);
+  return JSON.stringify({size:b.size, shown:!!document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader img')}); };
+U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=document.querySelector('ytcp-uploads-dialog');
+  const errs=()=>d?Array.from(d.querySelectorAll('.error-short, .error-details')).filter(vis).map(e=>norm(e.innerText)).filter(Boolean):[];
+  const tb=d&&d.querySelector('#title-textarea #textbox'); if(errs().length||!tb) throw new Error('refused or no form: '+errs().join(' | '));
+  if(!norm(tb.innerText).includes(KEY.replace(/-/g,' '))&&!norm(tb.innerText).includes(KEY)) throw new Error('dialog is not '+KEY+': '+norm(tb.innerText).slice(0,40));   // Studio titles a new upload after its file name, dashes as spaces
+  const setBox=(sel,txt)=>{ const el=d.querySelector(sel); el.focus(); const s=getSelection(); const r=document.createRange(); r.selectNodeContents(el); s.removeAllRanges(); s.addRange(r); document.execCommand('insertText', false, txt); return el.innerText; };
+  const title=setBox('#title-textarea #textbox', m.title); setBox('#description-textarea #textbox', m.desc);
+  d.querySelector('tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]').click();
+  const more=d.querySelector('#toggle-button'); if(more && /more/i.test(more.innerText)) more.click(); await sleep(1500);
+  const q=n=>d.querySelector('tp-yt-paper-radio-button[name='+n+']');
+  q('VIDEO_PAID_PRODUCT_PLACEMENT_NO').click(); await sleep(300); q('VIDEO_HAS_ALTERED_CONTENT_NO').click(); await sleep(400);
+  d.querySelector('#language-input ytcp-dropdown-trigger, #language-input ytcp-text-dropdown-trigger').click(); await sleep(1500);
+  const it=Array.from(document.querySelectorAll('ytcp-text-menu tp-yt-paper-item, tp-yt-paper-listbox tp-yt-paper-item')).filter(vis).find(e=>e.innerText.trim()===m.language); if(it) it.click(); await sleep(2000);
+  const st=n=>q(n).getAttribute('aria-checked'); const lang=norm(d.querySelector('#language-input').innerText);
+  if(errs().length) throw new Error('refused: '+errs().join(' | '));
+  if(title.trim()!==m.title||st('VIDEO_MADE_FOR_KIDS_NOT_MFK')!=='true'||st('VIDEO_HAS_ALTERED_CONTENT_NO')!=='true'||!lang.includes(m.language)) throw new Error('form not as planned: '+lang);
+  for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800); }
+  d.querySelector('#second-container-expand-button').click(); await sleep(1500);
+  const dp=d.querySelector('ytcp-datetime-picker'); const date=norm(dp.querySelector('#datepicker-trigger').innerText);
+  if(date!==m.date||U.chan()!==m.channel) throw new Error('date or channel: '+date);
+  const inp=dp.querySelector('#time-of-day-container input'); inp.focus(); inp.select(); document.execCommand('insertText', false, m.time); inp.dispatchEvent(new Event('input',{bubbles:true})); await sleep(600);
+  inp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true})); inp.dispatchEvent(new KeyboardEvent('keyup',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true}));
+  inp.dispatchEvent(new Event('change',{bubbles:true})); inp.blur(); await sleep(1000); const time=norm(inp.value);
+  for(let i=0;i<8;i++){ if(!/Uploading/i.test((d.querySelector('.progress-label')||{innerText:''}).innerText)) break; await sleep(2000); }
+  const link=[...new Set(Array.from(d.querySelectorAll('a')).map(a=>a.href).filter(h=>/youtu\.be|youtube\.com\/(watch|shorts)/.test(h)).map(h=>h.split('?')[0]))][0]||'';
+  const btn=d.querySelector('#done-button'); if(time!==m.time||norm(btn.innerText)!=='Schedule'||!link) throw new Error('time/button/link: '+time+' '+norm(btn.innerText)+' '+link);
+  btn.click(); let ans='';
+  for(let i=0;i<14&&!ans;i++){ await sleep(1000); const t=Array.from(document.querySelectorAll('ytcp-dialog, ytcp-video-share-dialog')).filter(vis).map(e=>norm(e.innerText)).join(' || '); const mm=t.match(/will be set to public on .*? (AM|PM)/); if(mm) ans=mm[0]; else { const g=Array.from(document.querySelectorAll('ytcp-dialog ytcp-button, ytcp-dialog button')).filter(x=>vis(x)&&norm(x.innerText)==='Got it')[0]; if(g) g.click(); } }
+  await U.closeAll(); const o={key:KEY,id:link.split('/').pop(),date,time,ans}; U.res[KEY]=o; return JSON.stringify(o); };
+JSON.stringify({ready:true, chan:U.chan(), n:Object.keys(await U.meta()).length})

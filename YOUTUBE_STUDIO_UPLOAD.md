@@ -219,3 +219,11 @@ desk uploads them all.
 ## Known limits
 - The tappable "Related video" link on a Short is refused for this login ("Only channel owner can gain access").
 - End screens and cards were not tried.
+
+## The desk, fast calls (Nov 29 2026)
+`youtube/desk_fast.js` holds the three calls as page functions: run the file once per channel page (set META to the
+sheet's raw link), then per video `await window.__U.up1('<key>')` and `await window.__U.up2('<key>')` (`thumb` between
+them for a full video). No page load per video, so one browser_batch carries several. Its header says the rest.
+Working copy since Nov 29: `/home/claude/bi` (a slim worktree of /home/claude/test: no media, no voices). Pull with
+`git fetch -q --filter=blob:none origin main && git rebase -q FETCH_HEAD`, push with `git push -q origin HEAD:main`.
+Never run a plain `git pull` or `git gc` there: the old copy's object store fills the disk.
