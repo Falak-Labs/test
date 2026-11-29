@@ -1,0 +1,13 @@
+{
+ "targets": {
+  "ar.youtube": {
+   "id": "6b0c9fc429c771e720deb551",
+   "channel": "6b028e5d8541f09ecb5fe26b",
+   "service": "youtube",
+   "status": "scheduled",
+   "dueAt": "2026-12-01T20:15:37.000Z",
+   "planned": "2026-12-01T12:15:00-08:00",
+   "created": "2026-11-29T21:57:17+00:00"
+  }
+ }
+}
