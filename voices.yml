@@ -23,7 +23,7 @@ en: {engine: eleven, voice: nqaA40rgmx8bErepAi0Y, model: eleven_v4, stability: 0
 # Nov 29 2026, owner: "the Arabic explainer needs an explanation too ... simplify the wording in Arabic" -> simple
 # Arabic everyone understands, no tags, normal speed (STYLE v4 rule 4). Mansour stays; `dialect: saudi` is kept only
 # because the tools use it to find <kit>_lines_ar_sa.txt.
-ar: {engine: eleven, voice: 5HAezIQAaoSgJypcI0NP, model: eleven_v4, stability: 0.5, dialect: saudi, min: 0, max: 80, pause: 0.3}
+ar: {engine: eleven, voice: 5HAezIQAaoSgJypcI0NP, model: eleven_v4, stability: 0.5, dialect: saudi, min: 0, max: 84, pause: 0.3}
 # (A/B test over: Mansour won. ar_alt.kits stays as the list of builds already made with him.)
 # A/B test from Nov 17 22:15 PT (owner picked Gulf voice 1, Mansour): the Arabic of every ODD-numbered build from 41 on
 # uses this voice with a Saudi-dialect script; even builds keep the Egyptian voice above. A run adds the kit name of

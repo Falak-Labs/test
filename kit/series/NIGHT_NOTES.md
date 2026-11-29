@@ -2905,3 +2905,65 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
   take about 6 of the 7: from Tuesday (118 on) Arabic posts cannot reach Buffer unless the owner upgrades its API.
 - LINEUP: 115-117 taken; 124 Tokyo Skytree, 125 the car airbag, 126 the Dubai Fountain appended (nine entries ahead of
   117: 118-126).
+
+## Nov 29 2026, 07:50 PT: STYLE v4 (owner): a normal voice, plain talking, simple Arabic, the pro look, new topics
+Owner, Nov 29, three messages from his phone: "I wanna change the way it talks, make it normal that people like to
+heard it. People getting annoyed from the way it sounds and talk." / "Since we no longer have the video free. You gonna
+go back and make the old style you used to do, but make it from professional and high top level videos and talking.
+change the topics to something people will like to watch it and learn" / "Some people said the Arabic explainer needs
+an explanation too cuz it's not clear for a lot of people! Can you simplify the wording in Arabic". Asked what to fix,
+he chose both: a calmer natural voice at normal speed AND plain conversational scripts.
+THIS REPLACES the Nov 23 "funny Ballen" rules (audio tags, "Y'all", a joke in every line, Saudi slang) for EVERY build
+made from now on, in both runs, and for the show's own lines. Builds already made are not redone. Seedance is over
+(the free video ended Nov 28): every build is a v2 cartoon build.
+1. VOICES (voices.yml, switched). English: Miles (ElevenLabs nqaA40rgmx8bErepAi0Y, warm natural American), eleven_v4,
+   no tags. Arabic: Mansour stays (5HAezIQAaoSgJypcI0NP), eleven_v4, no tags. Normal speed: the voice job no longer
+   squeezes a build into 66 s (voices.yml max: 80 English, 84 Arabic). Aim for 60-78 s of English voice (Miles reads about 2.9 words a second) and 66-82 s of Arabic; if a voice runs over, cut words and
+   re-voice those lines, never speed it up.
+2. NO AUDIO TAGS, NO ACT. Not one "[...]" in any line. No "Y'all", "'cause", "gonna", no "..." for effect, at most two
+   exclamation marks in a script. The narrator is a calm friend who knows the subject and explains it clearly.
+3. THE SCRIPT keeps its 14 lines and labels (hook, break1, fix1 ... fix4, cta, reveal, stat, closer, tag), so scenes,
+   tools and the show keep working; the wording changes:
+   - hook: one surprising TRUE sentence about the thing, said plainly, that does not give the answer (18 words at most).
+   - break1: the first problem in plain words, ending with the ONE question the video answers.
+   - every "break" line says what goes wrong AND why; every "fix" line says what people did AND why it works
+     ("because", "so"). A line may be two or three short sentences. Someone who has never heard of the subject must be
+     able to follow with eyes closed. If a line needs one more fact to make sense, give it that fact and drop a weaker one.
+   - every technical word is explained the first time with an everyday comparison ("melted tin, a soft metal",
+     "it floats like oil on water"). Five numbers at most in a script, each compared with something a child knows.
+   - cta: "Follow along, because next we are building X." reveal: answers break1's question in its first sentence.
+     stat: one or two numbers that prove it. closer: "And congrats, you just built X yourself." (the only "congrats").
+   - tag: ONE light, dry closing line (he wants humour at the end of every video), said calmly, no laughing.
+   - English: 180-210 words, reading grade 5 or lower, no sentence over 22 words.
+   Model: series/sample_v4_lines.txt (build 117 retold; compare it with series/floatglass_lines.txt).
+4. ARABIC = SIMPLE ARABIC EVERYONE UNDERSTANDS. This replaces the Saudi-dialect script rule of Nov 22 (LINEUP.md). The
+   file is still <kit>_lines_ar_sa.txt and voices.yml still says dialect: saudi, only because the tools use those names.
+   - Easy Modern Standard words that a Moroccan, an Egyptian, a Palestinian and a Saudi child all understand at first
+     listen, in a warm spoken rhythm. Not heavy fusha, not any local dialect.
+   - Never: وش، ليش، كذا، الحين، يبي، لين، شوي، اللي، عشان، هالـ، يا جماعة, nor Egyptian or Levantine words. Use: ماذا، لماذا،
+     هكذا، الآن، يريد، حتى، قليلًا، الذي، لأن، جدًا.
+   - Short full sentences (14 words at most), one idea each. Say the reason: "لأن ..." / "لذلك ..." three times or more.
+   - Explain every hard word in three to five words the first time ("القصدير، وهو معدن يذوب بسهولة"). Prefer "مهندس
+     إنجليزي" to a foreign name; one name at most.
+   - Not a line-by-line translation: the same facts in the same 14 lines, told the way a patient teacher would.
+   - cta: "تابعنا، ففي المرة القادمة نبني ...". closer: "ومبروك، لقد صنعتَ ... بنفسك." Diacritics only where the voice could
+     misread a word. 120-140 words: Mansour reads about 1.8 words a second, so 140 words is about 80 s. tools/check_ar_voice.py as before.
+   Model: series/sample_v4_lines_ar_sa.txt.
+5. THE CHECK: from the kit folder, `python3 -I tools/check_plain.py <kit>` after writing both scripts. It must print no
+   FAIL before the voice job. check_hook.py still runs; a FAIL that only says line 1 lacks the "congrats" frame is
+   expected now (line 1 no longer carries it): note it, do not rewrite for it.
+6. THE LOOK ("professional, top level"): every new scene class sets LOOK = 3 (the film-grade finish, v2.Post3; name
+   each set's light as episodes/taipei2.py does). And the picture must explain as clearly as the words:
+   - the thing is recognisable in the first frame: draw its real shape and proportions, not a symbol of it;
+   - one idea on screen at a time; every part the narrator names gets a callout the moment it is named; arrows show
+     what moves (air, heat, force, water);
+   - cause and effect: the failure happens on screen, then the fix visibly stops it;
+   - something changes every 2-4 s (a camera move, a new part, a callout); the camera never rests for 3 s;
+   - fill the frame: the subject is large, and no flat empty area bigger than a sixth of the picture above the captions.
+   Read the stills sheet as a stranger with the sound off: a frame that does not say what is happening gets redrawn.
+7. TOPICS (LINEUP.md rewritten from 119 on): things a normal person uses, rides or watches every week and has wondered
+   about (planes, cars, phones, football, food, money, the home), and famous places only when there is a gripping true
+   story. One clear lesson a viewer can retell in a sentence. No niche industrial process, no little-known building.
+   The cover title is the question a viewer would ask ("Why are airplane windows round?").
+8. What the owner has heard: an English sample (Miles) and an Arabic sample (Mansour, simple Arabic) in the main chat,
+   Nov 29. If he changes a voice, voices.yml changes and these notes get a line.

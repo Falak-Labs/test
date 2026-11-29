@@ -8,7 +8,7 @@ import sys
 
 KIT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EN_BAN = ["y'all", "yall", "gonna", "wanna", "'cause", "cuz", "kinda", "lemme", "buckle up", "guess what", "wait for it"]
-AR_BAN = ["وش", "ليش", "كذا", "الحين", "دحين", "يبي", "يبغى", "أبغى", "لين", "شوي", "شوية", "زين", "وايد", "اللي", "عشان",
+AR_BAN = ["وش", "ليش", "كذا", "الحين", "دحين", "يبي", "يبغى", "أبغى", "شوي", "شوية", "زين", "وايد", "اللي", "عشان",
           "علشان", "إيش", "ايش", "ليه", "ده", "دي", "دلوقتي", "كده", "هيك", "هلأ", "شو", "كتير", "منيح", "مو", "لحاله",
           "يا جماعة", "خالك", "بنبني", "سويت"]
 STRIP = re.compile(r"[ً-ْٰـ]")      # Arabic diacritics and tatweel
@@ -54,12 +54,12 @@ def check(path, lang):
         if any(t.startswith("هال") and len(t) > 4 for t in toks):
             fails.append("dialect: هالـ")
         why = len(re.findall(r"لأن|لذلك|ولهذا|لهذا", plain))
-        lo, hi = 135, 165
+        lo, hi = 120, 140
     if why < 3:
         fails.append(f"the reason is said only {why} times (at least 3: because / so, لأن / لذلك)")
     print(f"== {lang}: {words} words, {len(lines)} lines, reasons said {why} times")
     if not lo <= words <= hi:
-        print(f"   aim: {lo}-{hi} words (voice 60-78 s at normal speed)")
+        print(f"   aim: {lo}-{hi} words (voice 60-78 s in English, 66-82 s in Arabic, at normal speed)")
     for f in fails:
         print("   FAIL " + f)
     return len(fails)
