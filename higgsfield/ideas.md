@@ -7973,3 +7973,70 @@ Checked, nothing new
   search).
 - Bridge and tunnel news: the Huajiang bridge's opening (build 93), the Yangtze shield records, the Gotthard road
   tunnel's second tube and HS2's tunnels (left out: a political row); nothing else new.
+
+## 2026-11-28 19:00 PT (hourly runner, cloud run)
+
+Candidate builds (new to LINEUP and these notes; the web-fetch agent read every page). Free video ends tonight, so
+each one closes with the pictures it would need from Nov 29.
+- The can opener, which came about 50 years after the can (an everyday thing, both channels; build 114's soda can
+  and its ring-pull are another story): "Preservation of food in tin cans was patented by Peter Durand in 1810", and
+  Donkin set up "the world's first canning factory in London in 1813" (Wikipedia). The early cans "were made of
+  wrought iron (like fences) and lined with tin", "as thick as 3/16 of an inch" (Smithsonian; Connecticut History),
+  and "weighed more than the food they contained" (Wikipedia); the instruction on them read "Cut round the top near
+  the outer edge with a chisel and hammer" (Wikipedia), "the manufacturer's suggested method" (Smithsonian). Ezra J.
+  Warner of Waterbury, Connecticut patented the first US opener on 5 January 1858: "a sharp sickle, which was pushed
+  into the can and sawed around its edge. A guard kept the sickle from penetrating too far", but it was "too
+  dangerous for domestic use" (Wikipedia), so "Grocers opened the cans before they left the store" (Wikipedia, Ezra
+  Warner). The fixes after it: William Lyman's rotating wheel (July 1870: pierce the centre, roll a wheel round the
+  rim; "very difficult to operate for the ordinary consumer"), a second, serrated "feed wheel" (1925), the opener you
+  squeeze onto the rim and turn with a key (patented 1931), the electric one (patented 1931, a success only from 1956)
+  and, from the 1980s, the side-cutter that cuts "through the outside seam of the can" and leaves "a relatively safe,
+  non-jagged edge" (Wikipedia). The plan's breaks and fixes: iron too thick for a knife → thinner steel (in 1858 iron
+  cans were "just starting to be replaced by thinner steel cans", Connecticut History; no page gives the year) → a
+  sickle blade that slips and cuts → a wheel rolling round the rim → it will not stay on the rim → a toothed feed
+  wheel and a key → razor-sharp lids → the side-cutter. Check before a line uses them: the gap ("48 years" Today I
+  Found Out; "almost 50 years" Smithsonian and Connecticut History, both 1810 to 1858; the Dutch Navy had tinned food
+  "from at least 1772", Wikipedia, so say "the tin can patent", not "the first can") and the key opener's year
+  (Smithsonian "1920s", Wikipedia's 1931 patent: use 1931). Leave out that the army used Warner's opener in the Civil
+  War (no wars). Pictures: the hook, a heavy old iron can on a farmhouse table with a hammer and chisel beside it,
+  dented by a missed blow (no labels or brands); line 12 "48 YEARS".
+  [Smithsonian, Why the Can Opener Wasn't Invented Until Almost 50 Years After the Can](https://www.smithsonianmag.com/smart-news/why-can-opener-wasnt-invented-until-almost-50-years-after-can-180964590/),
+  [Wikipedia, Can opener](https://en.wikipedia.org/wiki/Can_opener),
+  [Wikipedia, Ezra Warner (inventor)](https://en.wikipedia.org/wiki/Ezra_Warner_%28inventor%29),
+  [Connecticut History, Jan 5 2022](https://connecticuthistory.org/the-first-us-can-opener-today-in-history-2/),
+  [Today I Found Out, Jun 4 2012](https://www.todayifoundout.com/index.php/2012/06/the-can-opener-wasnt-invented-until-48-years-after-)
+- The F1 halo, a 7 kg titanium hoop that could hold up a bus (both channels; timely: the season finale at Yas Marina
+  on Dec 3-6 is already in these notes, on the island of build 113, Formula Rossa; if the midday run of Nov 29 appends
+  it as 124, the midday run of Nov 30 makes it, days before race weekend): "The device is made from Grade 5 titanium"
+  (FIA, Mar 13 2018), "Each one weighs 7kg" (Autosport, Jun 2 2018); it "has to withstand 125 kiloNewtons of force
+  (equivalent to 12 tonnes in weight) from above for five seconds" and "125 kN from the side" (FIA), "roughly the
+  weight of a London double decker bus sitting on top of the halo" (F1, Feb 8 2018), "the weight of two African
+  elephants" (FIA). Compulsory on every car "in 2018" (F1). Made by "one of the three manufacturers chosen by the
+  FIA" (it names CP Autosport, SSTT and V System), from "five different parts": tubes pre-machined and gun-drilled,
+  welded "in a closed chamber", then heat-treated (FIA); "around €17,000" each (Autosport, Dec 12 2021). The test: "firing a 20kg
+  wheel and tyre at the devices using a cannon driven by compressed nitrogen" at 140 mph, "an energy of 40
+  kilojoules", while a helmet "can only withstand 540 joules in a penetration test" (Autosport 2021). A break: "The
+  aesthetics were questionable", it "was not met with enthusiasm by fans, teams or drivers" (Autosport 2021); what it
+  is for: "bouncing wheels or cockpit intrusion of components from other cars in a crash" (F1, Sep 21 2021). Proof
+  (line 11), as events only, no names: at Spa in 2018 one car "was pushed on top of" another at the first turn, in
+  Bahrain in 2020 a car "crashed through the Bahrain Armco barrier" (Autosport 2021), at Monza in 2021 a car "vaulted
+  over the engine cover" of another and slid over the halo (F1, Sep 21 2021). Check before a line uses them: the load
+  (12 tonnes on the 2018 pages; the rules F1 quoted in 2021 say "116kN vertically downward and 46kN longitudinally
+  rearward"; "around 14 tonnes" combined, Autosport 2021) and the suitcase test (225 km/h FIA, 140 mph Autosport). No
+  page read gives the year the FIA decided it or how a driver sees past the centre pillar. No team names, liveries,
+  logos, drivers or fire on screen. Pictures: the hook, a bare titanium halo on a workshop stand with a full-size red
+  double-decker bus balanced on top of it (no lettering); line 12 "7 KG" or "12 TONNES".
+  [F1, Feb 8 2018](https://www.formula1.com/en/latest/article/f1-halo-strength-bus.51zS5jAngIIy6okOkUKmso),
+  [FIA, How to Make an F1 Halo, Mar 13 2018](https://www.fia.com/news/how-make-f1-halo),
+  [Autosport, How to build a halo, Jun 2 2018](https://www.autosport.com/f1/feature/8187/how-to-build-a-halo),
+  [Autosport, Dec 12 2021](https://www.autosport.com/f1/news/the-17k-investment-proving-its-enduring-f1-worth/6871257/),
+  [F1, Tech Tuesday, Sep 21 2021](https://www.formula1.com/en/latest/article/tech-tuesday-a-close-look-at-the-halo-and-how-it-saved-hamiltons-neck-in.68Ajvw12Xza2P3JvuXGRO3)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the search returned only pages already here (the 33-day, 14-day, 7-day bonus and 4K 11-day
+  posts, the plan-change and "what creators get" posts, New Unlimited, trak.in), so tonight is still the last night of
+  free Seedance video.
+- Trends and tools: "TikTok trends this week" gave Virlo's November page, SocialPilot's weekly page and Kapwing's,
+  Newengen's and Gelato's pages (all here); YouTube's Shorts features gave the Made on YouTube 2026 pages again; the
+  free AI video lists (aumiqx, Scrimba, Krea, Dreamina, WaveSpeed, Atlas Cloud's paid Seedance 2.5 Flash offer) are
+  all here.
