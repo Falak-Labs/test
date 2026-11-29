@@ -8611,3 +8611,84 @@ Checked, nothing new
   seedance.tv) are here; Adobe's Firefly "unlimited generations" offers came up again as titles (paid plans, here).
 - Builds: the bridge, tunnel and record searches gave the Lansing bridge, the Panama Canal tunnel, the Gotthard road
   tube, Brenner and the human catapult, all here.
+
+## 2026-11-29 07:00 PT (hourly runner, cloud run)
+
+Builds (candidates: everyday things with a surprise, the kind claude/build-it-performance.md of Nov 29 says led both
+English platforms on Fri Nov 27 with the hand warmer, "it gets hot by freezing")
+- The pop-up toaster, older than sliced bread (new to these notes: no toaster in LINEUP, episodes.yml or here). Break,
+  the wire: "The primary technical problem in toaster development at the turn of the 20th century was the development
+  of a heating element that would be able to sustain repeated heating to red-hot temperatures without breaking or
+  becoming too brittle" (Wikipedia); fix: "In 1905 Albert Marsh created "Nichrome," a filament wire with an alloy of
+  nickel and chromium that was safe and durable when heated" (Hagley, Jun 19 2017). Break, one side at a time: the
+  first, "the Eclipse, was made in 1893 by Crompton & Company of Chelmsford, Essex"; "Its bare wires toasted bread on
+  one side at a time" (Wikipedia); GE's "D-12" of 1909 was "the first commercially successful electric toaster"
+  (Hagley); a 1910 Westinghouse "toasted bread on one side at a time, and users carefully monitored their toast to avoid
+  burning it" (MNopedia). Break, the burnt toast: at "the Stillwater, Minnesota, factory" where Charles Strite worked,
+  "The cafeteria frequently delivered burned toast because busy cooks neglected to turn off the toaster in time"; fix:
+  "a timer that automatically turned off the heat, and springs that pushed up multiple pieces of perfectly browned
+  toast" (MNopedia), "heating elements on both sides of the toast, and a spring to make the toast "pop-up" when it was
+  done", "U.S. patent #1,394,450 on October 18, 1921" (Wikipedia, Charles Strite). Home: the Waters-Genter Toastmaster
+  "was being sold in 1926" (Hagley); "By 1930, more than one million toasters were sold annually" (Wikipedia, Strite).
+  The twist: "on July 7, 1928, the first loaf of commercially sliced bread was sold" (Otto Frederick Rohwedder's machine,
+  the Chillicothe Baking Company, Missouri), which "helped to further expand the demand for toasters" (Hagley): the
+  pop-up patent is seven years older than sliced bread (our arithmetic). Toasters now stop on "a timer (sometimes
+  manually set) or by a thermal sensor, such as a bimetallic strip, located close to the toast" (Wikipedia). Check
+  before a script uses them: the home model's year (Wikipedia's Toaster page: the "Model 1-A-1 Toastmaster" in 1925),
+  which 1921 patent is the pop-up (MNopedia: #1,387,670 of Aug 16 for the first model, #1,394,450 of Oct 18 for the
+  second), Strite's birth (1878 in Springville, Iowa, MNopedia; 1879 in "Cardiff", Wikipedia). Line 13 still: the 1921
+  patent drawing (published 1921, public domain in the US; the Commons copy's page did not load). Build-It use (our
+  reading): hook, a slice flying out of a toaster in slow motion, "this machine is older than sliced bread"; line 12
+  "1921" or "7 YEARS"; B6, toast popping up and landing butter side down. No brands or logos; Strite and Marsh unseen.
+  [Hagley, Jun 19 2017](https://www.hagley.org/librarynews/history-making-toast),
+  [Wikipedia, Toaster](https://en.wikipedia.org/wiki/Toaster),
+  [Wikipedia, Charles Strite](https://en.wikipedia.org/wiki/Charles_Strite),
+  [MNopedia, Toastmaster (modified Apr 15 2026)](https://www.mnhs.org/mnopedia/search/index/thing/toastmaster-bread-toaster)
+- The winter tyre, whose little slits carry a man's name (new to these notes: no sipe, winter tyre or snow tyre here, in
+  LINEUP or episodes.yml; seasonal for December). Sipes: "Siping was invented and patented in 1923 under the name of
+  John F. Sipe"; the story "told on various websites", marked "[citation needed]", is that "in the 1920s, Sipe worked in
+  a slaughterhouse and grew tired of slipping on the wet floors" and that "cutting slits in the tread on the bottoms of
+  his shoes provided better traction than the uncut tread"; "Up to a point, more sipes give more traction in snow or
+  mud" (Wikipedia; RevZilla, Aug 26 2020, gives patent 1,452,099 in a part the agent could not read word for word, and a
+  Google Patents search found only a later tread-slitting patent). Wikipedia also says "John Sipe's invention was
+  unsuccessful", and its 1978 "22 percent" shorter stops on glare ice were retracted by the council: leave that number
+  out. The rubber: "Below around 7°C, for example, the rubber compound of a summer tire begins to harden
+  significantly"; "The tire becomes stiff and is no longer able to hug the road surface"; a winter tyre "uses a compound
+  that remains flexible even at sub-zero temperatures" that "can contain up to 20 different materials"; "a summer tire
+  and a winter tire have about as much in common as the sole of a sneaker and the sole of a work boot" (Continental,
+  undated). The first: the "Kelirengas", "1934", by "Suomen Gummitehdas Osakeyhtiö", "developed for lorries"; "In 1936,
+  the company developed and manufactured a smaller winter tire for passenger cars"; "The current studded tyre with
+  hardened metal tips was created in the early 1960s"; Finland's winter-tyre law "entered into force in Finland in 1978"
+  (Nokian, undated). Continental's page also says "Continental first introduced special tires for winter road
+  conditions in 1934", so no script should call either one "the first". Not on the pages read: how sipes grip ice, a
+  sipe count, the 45 °F figure, the snowflake mark. Build-It use (our reading): hook, a work boot with slit soles
+  gripping a wet floor while a car slides on ice; break, the cold hardens the rubber below 7 °C; fix, the winter
+  compound; break, ice; fix, the slits (check how they grip first); the studs; line 12 "7 °C"; B6, someone on a frozen
+  pavement in slow motion. No brands, tyre logos or faces.
+  [Wikipedia, Siping (rubber)](https://en.wikipedia.org/wiki/Siping_(rubber)),
+  [RevZilla, Aug 26 2020](https://www.revzilla.com/common-tread/a-brief-history-of-tire-siping),
+  [Nokian, the first winter tire](https://www.nokiantires.com/company/nokian-tyres-in-brief/history/over-80-years-since-the-invention-of-the-winter-tire/first-winter-tire/),
+  [Continental, The Rubber Code](https://www.continental-tires.com/about-us/stories/the-rubber-code/)
+
+Pictures
+- Deutsches Museum Digital, the online catalogue of Munich's museum of science and technology (new to these notes):
+  "the central platform for the scientific cataloguing and presentation of the museum's collections" (About page,
+  undated, no counts). The object page read (2024-131) shows the rights notice "CC BY-SA 4.0"; "Individual images can
+  be downloaded via the arrow icon in the menu bar below the image view", as "the displayed image in medium resolution
+  JPEG format, embedded in a ZIP container", and "high-resolution images and 3D models" come "upon request". No page
+  read mentions commercial use; CC BY-SA 4.0 allows it with credit, but its share-alike term may reach a video built on
+  the picture (our reading: prefer the CC0 and public-domain sources here; a BY-SA picture in a monetized post is the
+  owner's call). Its aggregator, the Deutsche Digitale Bibliothek, gives metadata "under a CC0 license" and says "the
+  data providers themselves are responsible for ensuring that they are entitled to grant the rights", so read each
+  item's own notice. For us: real photos of historic machines for line 13 of an invention build.
+  [Deutsches Museum Digital, About](https://digital.deutsches-museum.de/en/ueber-uns/),
+  [DMD, object 2024-131](https://digital.deutsches-museum.de/en/digital-catalogue/collection-object/2024-131/),
+  [DDB, Terms of Use](https://www.deutsche-digitale-bibliothek.de/content/nutzungsbedingungen?lang=en)
+
+Checked, nothing new
+- Space, timely but against LINEUP's rule ("Avoid ... far-away space pictures"; the space telescope of Nov 16 was among
+  the weakest builds): result titles this run say ESA's BepiColombo "begins Mercury arrival with MTM separation
+  success", Hera is "in 'rectangular orbit' around target asteroids", NASA's Roman telescope "launches" (blog posts of
+  Aug 30 2026) and PLATO is set "to launch in late 2026 onboard Ariane 6" (DLR); pages not read, not proposed.
+- Trends: no "Year on TikTok 2026" yet (only TikTok Next 2026 of Jan 14, here). Cooper Hewitt is a Smithsonian museum
+  and the Smithsonian's open access release is here: not read further.
