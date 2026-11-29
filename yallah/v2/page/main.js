@@ -148,6 +148,16 @@
   }
 
   /* ---------- one frame ---------- */
+  // paper for the 'well done' moments: always the same pieces, so every render of a Short is identical
+  const rnd = k => { const x = Math.sin(k * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+  const PARTY = ['bravo', 'wgood'];
+  const CONF = Array.from({ length: 34 }, (_, j) => {
+    const c = document.createElement('i'), w = 20 + Math.round(rnd(j + 3) * 20);
+    c.style.width = w + 'px'; c.style.height = Math.round(w * (0.45 + 0.5 * rnd(j + 7))) + 'px';
+    c.style.background = ['#FFD76A', '#FFFBEF', THEME.hi, '#22A45D', '#3FB6C9', '#FFC233'][j % 6];
+    $('confetti').appendChild(c); return c;
+  });
+  let confOn = false;
   let lastBeat = -1, lastQ = -1;
   const setCls = (o, k, s) => { if (o.st[k] !== s) { o.st[k] = s; const w = o.ws[k]; w.classList.remove('f', 'c', 'd'); w.classList.add(s); } };
   const blinkAt = (t, per, off) => ((t + off) % per) < 0.13;
@@ -238,6 +248,20 @@
       ban.style.opacity = Math.min(ease(q / 0.12), ease(left / 0.15)).toFixed(3);
       ban.style.transform = `rotate(${(-3 + 1.2 * Math.sin(t * 3)).toFixed(2)}deg) scale(${(0.6 + 0.4 * back(q / 0.32)).toFixed(4)})`;
     } else ban.style.opacity = 0;
+
+    // well done, said out loud: a small burst of paper
+    let ci = -1;
+    for (let n = i; n >= 0 && n >= i - 2; n--) if (PARTY.includes(B[n].mode) && t >= T[n].a && t < T[n].a + 1.7) { ci = n; break; }
+    if (ci >= 0) {
+      const q = t - T[ci].a, word = B[ci].scene === 'word', ox = 540, oy = word ? 980 : 700;
+      CONF.forEach((c, j) => {
+        const a = -Math.PI / 2 + (rnd(j) - 0.5) * 2.3, v = 760 + 1100 * rnd(j + 50);
+        const x = ox + Math.cos(a) * v * q * (1 - 0.18 * q), y = oy + Math.sin(a) * v * q + 1250 * q * q;
+        c.style.opacity = clamp((1.7 - q) / 0.5, 0, 1).toFixed(3);
+        c.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${((rnd(j + 9) * 900 - 450) * q).toFixed(1)}deg) scale(${clamp(q / 0.08, 0, 1).toFixed(3)})`;
+      });
+      confOn = true;
+    } else if (confOn) { CONF.forEach(c => { c.style.opacity = 0; }); confOn = false; }
 
     // well done: a tick after the model says it again
     const tick = $('tick');
