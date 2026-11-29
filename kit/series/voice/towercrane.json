@@ -3,984 +3,974 @@
  "model": "eleven_v4",
  "tempo": 1.12,
  "gap": 0.35,
- "duration": 66.698,
- "words": 173,
- "words_per_sec": 2.59,
+ "duration": 66.255,
+ "words": 171,
+ "words_per_sec": 2.58,
  "lines": [
   {
    "line": 1,
    "start": 0.0,
-   "end": 4.445,
+   "end": 4.29,
    "text": "Y'all, this crane builds a skyscraper... and makes itself taller.",
    "words": [
     {
      "w": "Y'all,",
-     "start": 0.126,
-     "end": 0.733
+     "start": 0.081,
+     "end": 0.617
     },
     {
      "w": "this",
-     "start": 0.912,
-     "end": 1.126
+     "start": 0.796,
+     "end": 1.01
     },
     {
      "w": "crane",
-     "start": 1.197,
-     "end": 1.483
+     "start": 1.081,
+     "end": 1.367
     },
     {
      "w": "builds",
-     "start": 1.554,
-     "end": 1.769
+     "start": 1.438,
+     "end": 1.617
     },
     {
      "w": "a",
-     "start": 1.84,
-     "end": 1.912
+     "start": 1.653,
+     "end": 1.796
     },
     {
      "w": "skyscraper...",
-     "start": 2.019,
-     "end": 2.947
+     "start": 1.903,
+     "end": 2.822
     },
     {
      "w": "and",
-     "start": 2.983,
-     "end": 3.197
+     "start": 2.858,
+     "end": 3.072
     },
     {
      "w": "makes",
-     "start": 3.304,
-     "end": 3.412
+     "start": 3.179,
+     "end": 3.287
     },
     {
      "w": "itself",
-     "start": 3.483,
-     "end": 3.84
+     "start": 3.358,
+     "end": 3.715
     },
     {
      "w": "taller.",
-     "start": 3.876,
-     "end": 4.626
+     "start": 3.751,
+     "end": 4.429
     }
    ]
   },
   {
    "line": 2,
-   "start": 4.757,
-   "end": 9.059,
-   "text": "But that tall, it could tip over! And when it's done... who gets it down?",
+   "start": 4.603,
+   "end": 8.61,
+   "text": "But tall things tip over! And when it's done... who gets it down?",
    "words": [
     {
      "w": "But",
-     "start": 4.876,
-     "end": 5.019
+     "start": 4.817,
+     "end": 5.031
     },
     {
-     "w": "that",
-     "start": 5.09,
-     "end": 5.304
+     "w": "tall",
+     "start": 5.103,
+     "end": 5.317
     },
     {
-     "w": "tall,",
-     "start": 5.376,
-     "end": 5.804
-    },
-    {
-     "w": "it",
-     "start": 5.947,
-     "end": 6.019
-    },
-    {
-     "w": "could",
-     "start": 6.09,
-     "end": 6.233
+     "w": "things",
+     "start": 5.388,
+     "end": 5.674
     },
     {
      "w": "tip",
-     "start": 6.34,
-     "end": 6.447
+     "start": 5.746,
+     "end": 5.888
     },
     {
      "w": "over!",
-     "start": 6.519,
-     "end": 6.998
+     "start": 6.031,
+     "end": 6.612
     },
     {
      "w": "And",
-     "start": 7.037,
-     "end": 7.179
+     "start": 6.683,
+     "end": 6.754
     },
     {
      "w": "when",
-     "start": 7.251,
-     "end": 7.322
+     "start": 6.826,
+     "end": 6.897
     },
     {
      "w": "it's",
-     "start": 7.358,
-     "end": 7.537
+     "start": 6.933,
+     "end": 7.112
     },
     {
      "w": "done...",
-     "start": 7.715,
-     "end": 8.099
+     "start": 7.254,
+     "end": 7.621
     },
     {
      "w": "who",
-     "start": 8.171,
-     "end": 8.242
+     "start": 7.692,
+     "end": 7.763
     },
     {
      "w": "gets",
-     "start": 8.349,
-     "end": 8.456
+     "start": 7.871,
+     "end": 7.978
     },
     {
      "w": "it",
-     "start": 8.492,
-     "end": 8.528
+     "start": 8.049,
+     "end": 8.121
     },
     {
      "w": "down?",
-     "start": 8.599,
-     "end": 9.099
+     "start": 8.299,
+     "end": 8.763
     }
    ]
   },
   {
    "line": 3,
-   "start": 9.371,
-   "end": 13.436,
+   "start": 8.922,
+   "end": 12.987,
    "text": "So it stands on a concrete slab heavier than a hundred cars.",
    "words": [
     {
      "w": "So",
-     "start": 9.579,
-     "end": 9.722
+     "start": 9.13,
+     "end": 9.273
     },
     {
      "w": "it",
-     "start": 9.794,
-     "end": 9.937
+     "start": 9.345,
+     "end": 9.487
     },
     {
      "w": "stands",
-     "start": 10.008,
-     "end": 10.294
+     "start": 9.559,
+     "end": 9.845
     },
     {
      "w": "on",
-     "start": 10.329,
-     "end": 10.365
+     "start": 9.88,
+     "end": 9.916
     },
     {
      "w": "a",
-     "start": 10.437,
-     "end": 10.508
+     "start": 9.987,
+     "end": 10.059
     },
     {
      "w": "concrete",
-     "start": 10.579,
-     "end": 11.008
+     "start": 10.13,
+     "end": 10.559
     },
     {
      "w": "slab",
-     "start": 11.079,
-     "end": 11.437
+     "start": 10.63,
+     "end": 10.987
     },
     {
      "w": "heavier",
-     "start": 11.651,
-     "end": 11.937
+     "start": 11.202,
+     "end": 11.487
     },
     {
      "w": "than",
-     "start": 12.008,
-     "end": 12.079
+     "start": 11.559,
+     "end": 11.63
     },
     {
      "w": "a",
-     "start": 12.151,
-     "end": 12.294
+     "start": 11.702,
+     "end": 11.845
     },
     {
      "w": "hundred",
-     "start": 12.365,
-     "end": 12.651
+     "start": 11.916,
+     "end": 12.202
     },
     {
      "w": "cars.",
-     "start": 12.794,
-     "end": 13.508
+     "start": 12.345,
+     "end": 13.059
     }
    ]
   },
   {
    "line": 4,
-   "start": 13.748,
-   "end": 17.612,
+   "start": 13.299,
+   "end": 17.163,
    "text": "But a heavy load out on the long arm... and it leans!",
    "words": [
     {
      "w": "But",
-     "start": 14.238,
-     "end": 14.381
+     "start": 13.789,
+     "end": 13.932
     },
     {
      "w": "a",
-     "start": 14.417,
-     "end": 14.453
+     "start": 13.968,
+     "end": 14.004
     },
     {
      "w": "heavy",
-     "start": 14.524,
-     "end": 14.81
+     "start": 14.075,
+     "end": 14.361
     },
     {
      "w": "load",
-     "start": 14.881,
-     "end": 15.167
+     "start": 14.432,
+     "end": 14.718
     },
     {
      "w": "out",
-     "start": 15.238,
-     "end": 15.31
+     "start": 14.789,
+     "end": 14.861
     },
     {
      "w": "on",
-     "start": 15.381,
-     "end": 15.453
+     "start": 14.932,
+     "end": 15.004
     },
     {
      "w": "the",
-     "start": 15.488,
-     "end": 15.524
+     "start": 15.039,
+     "end": 15.075
     },
     {
      "w": "long",
-     "start": 15.596,
-     "end": 15.881
+     "start": 15.146,
+     "end": 15.432
     },
     {
      "w": "arm...",
-     "start": 15.953,
-     "end": 16.417
+     "start": 15.504,
+     "end": 15.968
     },
     {
      "w": "and",
-     "start": 16.488,
-     "end": 16.56
+     "start": 16.039,
+     "end": 16.111
     },
     {
      "w": "it",
-     "start": 16.631,
-     "end": 16.774
+     "start": 16.182,
+     "end": 16.325
     },
     {
      "w": "leans!",
-     "start": 16.846,
-     "end": 17.774
+     "start": 16.396,
+     "end": 17.325
     }
    ]
   },
   {
    "line": 5,
-   "start": 17.925,
-   "end": 21.816,
+   "start": 17.476,
+   "end": 21.367,
    "text": "So concrete blocks on the short arm balance it, like a seesaw.",
    "words": [
     {
      "w": "So",
-     "start": 18.135,
-     "end": 18.278
+     "start": 17.686,
+     "end": 17.829
     },
     {
      "w": "concrete",
-     "start": 18.421,
-     "end": 18.849
+     "start": 17.971,
+     "end": 18.4
     },
     {
      "w": "blocks",
-     "start": 18.921,
-     "end": 19.206
+     "start": 18.471,
+     "end": 18.757
     },
     {
      "w": "on",
-     "start": 19.242,
-     "end": 19.278
+     "start": 18.793,
+     "end": 18.829
     },
     {
      "w": "the",
-     "start": 19.349,
-     "end": 19.421
+     "start": 18.9,
+     "end": 18.971
     },
     {
      "w": "short",
-     "start": 19.492,
-     "end": 19.706
+     "start": 19.043,
+     "end": 19.257
     },
     {
      "w": "arm",
-     "start": 19.778,
-     "end": 19.992
+     "start": 19.329,
+     "end": 19.543
     },
     {
      "w": "balance",
-     "start": 20.135,
-     "end": 20.492
+     "start": 19.686,
+     "end": 20.043
     },
     {
      "w": "it,",
-     "start": 20.563,
-     "end": 20.845
+     "start": 20.114,
+     "end": 20.396
     },
     {
      "w": "like",
-     "start": 20.983,
-     "end": 21.054
+     "start": 20.534,
+     "end": 20.605
     },
     {
      "w": "a",
-     "start": 21.126,
-     "end": 21.197
+     "start": 20.677,
+     "end": 20.748
     },
     {
      "w": "seesaw.",
-     "start": 21.233,
-     "end": 21.983
+     "start": 20.784,
+     "end": 21.534
     }
    ]
   },
   {
    "line": 6,
-   "start": 22.129,
-   "end": 25.547,
+   "start": 21.679,
+   "end": 25.099,
    "text": "But the building keeps rising... right past the crane!",
    "words": [
     {
      "w": "But",
-     "start": 22.253,
-     "end": 22.396
+     "start": 21.804,
+     "end": 21.946
     },
     {
      "w": "the",
-     "start": 22.467,
-     "end": 22.61
+     "start": 22.018,
+     "end": 22.161
     },
     {
      "w": "building",
-     "start": 22.788,
-     "end": 22.967
+     "start": 22.339,
+     "end": 22.518
     },
     {
      "w": "keeps",
-     "start": 23.038,
-     "end": 23.253
+     "start": 22.589,
+     "end": 22.804
     },
     {
      "w": "rising...",
-     "start": 23.324,
-     "end": 23.967
+     "start": 22.875,
+     "end": 23.518
     },
     {
      "w": "right",
-     "start": 24.181,
-     "end": 24.396
+     "start": 23.732,
+     "end": 23.946
     },
     {
      "w": "past",
-     "start": 24.467,
-     "end": 24.681
+     "start": 24.018,
+     "end": 24.232
     },
     {
      "w": "the",
-     "start": 24.753,
-     "end": 24.824
+     "start": 24.304,
+     "end": 24.375
     },
     {
      "w": "crane!",
-     "start": 24.896,
-     "end": 25.547
+     "start": 24.446,
+     "end": 25.098
     }
    ]
   },
   {
    "line": 7,
-   "start": 25.86,
-   "end": 31.912,
+   "start": 25.412,
+   "end": 31.463,
    "text": "So it climbs! Rams push the top up six meters, and in goes a new tower piece.",
    "words": [
     {
      "w": "So",
-     "start": 26.072,
-     "end": 26.287
+     "start": 25.623,
+     "end": 25.837
     },
     {
      "w": "it",
-     "start": 26.358,
-     "end": 26.501
+     "start": 25.909,
+     "end": 26.052
     },
     {
      "w": "climbs!",
-     "start": 26.572,
-     "end": 27.369
+     "start": 26.123,
+     "end": 26.921
     },
     {
      "w": "Rams",
-     "start": 27.572,
-     "end": 27.929
+     "start": 27.123,
+     "end": 27.48
     },
     {
      "w": "push",
-     "start": 28.001,
-     "end": 28.144
+     "start": 27.552,
+     "end": 27.695
     },
     {
      "w": "the",
-     "start": 28.215,
-     "end": 28.287
+     "start": 27.766,
+     "end": 27.838
     },
     {
      "w": "top",
-     "start": 28.358,
-     "end": 28.572
+     "start": 27.909,
+     "end": 28.123
     },
     {
      "w": "up",
-     "start": 28.679,
-     "end": 28.787
+     "start": 28.23,
+     "end": 28.338
     },
     {
      "w": "six",
-     "start": 28.929,
-     "end": 29.144
+     "start": 28.48,
+     "end": 28.695
     },
     {
      "w": "meters,",
-     "start": 29.287,
-     "end": 29.822
+     "start": 28.838,
+     "end": 29.373
     },
     {
      "w": "and",
-     "start": 29.929,
-     "end": 30.144
+     "start": 29.48,
+     "end": 29.695
     },
     {
      "w": "in",
-     "start": 30.215,
-     "end": 30.358
+     "start": 29.766,
+     "end": 29.909
     },
     {
      "w": "goes",
-     "start": 30.429,
-     "end": 30.644
+     "start": 29.98,
+     "end": 30.195
     },
     {
      "w": "a",
-     "start": 30.715,
-     "end": 30.787
+     "start": 30.266,
+     "end": 30.338
     },
     {
      "w": "new",
-     "start": 30.858,
-     "end": 31.001
+     "start": 30.409,
+     "end": 30.552
     },
     {
      "w": "tower",
-     "start": 31.072,
-     "end": 31.358
+     "start": 30.623,
+     "end": 30.909
     },
     {
      "w": "piece.",
-     "start": 31.429,
-     "end": 32.001
+     "start": 30.98,
+     "end": 31.552
     }
    ]
   },
   {
    "line": 8,
-   "start": 32.225,
-   "end": 36.822,
+   "start": 31.776,
+   "end": 36.373,
    "text": "But up high, storms grab that long arm like a sail!",
    "words": [
     {
      "w": "But",
-     "start": 32.993,
-     "end": 33.136
+     "start": 32.544,
+     "end": 32.687
     },
     {
      "w": "up",
-     "start": 33.207,
-     "end": 33.35
+     "start": 32.758,
+     "end": 32.901
     },
     {
      "w": "high,",
-     "start": 33.529,
-     "end": 33.779
+     "start": 33.079,
+     "end": 33.329
     },
     {
      "w": "storms",
-     "start": 34.055,
-     "end": 34.484
+     "start": 33.606,
+     "end": 34.035
     },
     {
      "w": "grab",
-     "start": 34.555,
-     "end": 34.841
+     "start": 34.106,
+     "end": 34.392
     },
     {
      "w": "that",
-     "start": 34.948,
-     "end": 35.055
+     "start": 34.499,
+     "end": 34.606
     },
     {
      "w": "long",
-     "start": 35.127,
-     "end": 35.412
+     "start": 34.678,
+     "end": 34.963
     },
     {
      "w": "arm",
-     "start": 35.484,
-     "end": 35.77
+     "start": 35.035,
+     "end": 35.321
     },
     {
      "w": "like",
-     "start": 35.841,
-     "end": 35.912
+     "start": 35.392,
+     "end": 35.463
     },
     {
      "w": "a",
-     "start": 35.984,
-     "end": 36.127
+     "start": 35.535,
+     "end": 35.678
     },
     {
      "w": "sail!",
-     "start": 36.27,
-     "end": 36.984
+     "start": 35.821,
+     "end": 36.535
     }
    ]
   },
   {
    "line": 9,
-   "start": 37.135,
-   "end": 40.768,
+   "start": 36.686,
+   "end": 40.319,
    "text": "So after work, it spins free... like a weathervane.",
    "words": [
     {
      "w": "So",
-     "start": 37.278,
-     "end": 37.421
+     "start": 36.829,
+     "end": 36.971
     },
     {
      "w": "after",
-     "start": 37.563,
-     "end": 37.778
+     "start": 37.114,
+     "end": 37.329
     },
     {
      "w": "work,",
-     "start": 37.921,
-     "end": 38.421
+     "start": 37.471,
+     "end": 37.971
     },
     {
      "w": "it",
-     "start": 38.492,
-     "end": 38.635
+     "start": 38.043,
+     "end": 38.186
     },
     {
      "w": "spins",
-     "start": 38.706,
-     "end": 38.992
+     "start": 38.257,
+     "end": 38.543
     },
     {
      "w": "free...",
-     "start": 39.063,
-     "end": 39.679
+     "start": 38.614,
+     "end": 39.23
     },
     {
      "w": "like",
-     "start": 39.787,
-     "end": 39.894
+     "start": 39.337,
+     "end": 39.445
     },
     {
      "w": "a",
-     "start": 39.929,
-     "end": 39.965
+     "start": 39.48,
+     "end": 39.516
     },
     {
      "w": "weathervane.",
-     "start": 40.037,
-     "end": 40.894
+     "start": 39.587,
+     "end": 40.445
     }
    ]
   },
   {
    "line": 10,
-   "start": 41.08,
-   "end": 45.281,
+   "start": 40.631,
+   "end": 44.832,
    "text": "Hit follow, 'cause next we're building a bridge an earthquake made longer.",
    "words": [
     {
      "w": "Hit",
-     "start": 41.152,
-     "end": 41.295
+     "start": 40.703,
+     "end": 40.846
     },
     {
      "w": "follow,",
-     "start": 41.437,
-     "end": 41.973
+     "start": 40.988,
+     "end": 41.524
     },
     {
      "w": "'cause",
-     "start": 42.08,
-     "end": 42.295
+     "start": 41.631,
+     "end": 41.846
     },
     {
      "w": "next",
-     "start": 42.366,
-     "end": 42.652
+     "start": 41.917,
+     "end": 42.203
     },
     {
      "w": "we're",
-     "start": 42.795,
-     "end": 42.938
+     "start": 42.346,
+     "end": 42.488
     },
     {
      "w": "building",
-     "start": 43.08,
-     "end": 43.223
+     "start": 42.631,
+     "end": 42.774
     },
     {
      "w": "a",
-     "start": 43.295,
-     "end": 43.366
+     "start": 42.846,
+     "end": 42.917
     },
     {
      "w": "bridge",
-     "start": 43.509,
-     "end": 43.652
+     "start": 43.06,
+     "end": 43.203
     },
     {
      "w": "an",
-     "start": 43.759,
-     "end": 43.866
+     "start": 43.31,
+     "end": 43.417
     },
     {
      "w": "earthquake",
-     "start": 43.973,
-     "end": 44.295
+     "start": 43.524,
+     "end": 43.846
     },
     {
      "w": "made",
-     "start": 44.366,
-     "end": 44.652
+     "start": 43.917,
+     "end": 44.203
     },
     {
      "w": "longer.",
-     "start": 44.723,
-     "end": 45.437
+     "start": 44.274,
+     "end": 44.988
     }
    ]
   },
   {
    "line": 11,
-   "start": 45.594,
-   "end": 52.462,
+   "start": 45.145,
+   "end": 52.012,
    "text": "The answer? It takes itself apart! A smaller crane lowers it... then a smaller one lowers that.",
    "words": [
     {
      "w": "The",
-     "start": 45.808,
-     "end": 45.951
+     "start": 45.359,
+     "end": 45.502
     },
     {
      "w": "answer?",
-     "start": 46.022,
-     "end": 46.638
+     "start": 45.573,
+     "end": 46.189
     },
     {
      "w": "It",
-     "start": 46.853,
-     "end": 46.996
+     "start": 46.404,
+     "end": 46.546
     },
     {
      "w": "takes",
-     "start": 47.067,
-     "end": 47.281
+     "start": 46.618,
+     "end": 46.832
     },
     {
      "w": "itself",
-     "start": 47.353,
-     "end": 47.71
+     "start": 46.904,
+     "end": 47.261
     },
     {
      "w": "apart!",
-     "start": 47.781,
-     "end": 48.388
+     "start": 47.332,
+     "end": 47.939
     },
     {
      "w": "A",
-     "start": 49.067,
-     "end": 49.138
+     "start": 48.618,
+     "end": 48.689
     },
     {
      "w": "smaller",
-     "start": 49.21,
-     "end": 49.567
+     "start": 48.761,
+     "end": 49.118
     },
     {
      "w": "crane",
-     "start": 49.638,
-     "end": 49.853
+     "start": 49.189,
+     "end": 49.404
     },
     {
      "w": "lowers",
-     "start": 49.996,
-     "end": 50.281
+     "start": 49.546,
+     "end": 49.832
     },
     {
      "w": "it...",
-     "start": 50.353,
-     "end": 50.719
+     "start": 49.904,
+     "end": 50.27
     },
     {
      "w": "then",
-     "start": 50.754,
-     "end": 50.826
+     "start": 50.305,
+     "end": 50.377
     },
     {
      "w": "a",
-     "start": 50.897,
-     "end": 50.969
+     "start": 50.448,
+     "end": 50.52
     },
     {
      "w": "smaller",
-     "start": 51.04,
-     "end": 51.397
+     "start": 50.591,
+     "end": 50.948
     },
     {
      "w": "one",
-     "start": 51.469,
-     "end": 51.612
+     "start": 51.02,
+     "end": 51.162
     },
     {
      "w": "lowers",
-     "start": 51.683,
-     "end": 51.969
+     "start": 51.234,
+     "end": 51.52
     },
     {
      "w": "that.",
-     "start": 52.04,
-     "end": 52.54
+     "start": 51.591,
+     "end": 52.091
     }
    ]
   },
   {
    "line": 12,
-   "start": 52.774,
-   "end": 57.454,
+   "start": 52.325,
+   "end": 57.005,
    "text": "Six meters a climb, eighty meters on its own, and eighteen tons a lift.",
    "words": [
     {
      "w": "Six",
-     "start": 52.917,
-     "end": 53.131
+     "start": 52.468,
+     "end": 52.682
     },
     {
      "w": "meters",
-     "start": 53.203,
-     "end": 53.417
+     "start": 52.754,
+     "end": 52.968
     },
     {
      "w": "a",
-     "start": 53.488,
-     "end": 53.524
+     "start": 53.039,
+     "end": 53.075
     },
     {
      "w": "climb,",
-     "start": 53.56,
-     "end": 54.131
+     "start": 53.111,
+     "end": 53.682
     },
     {
      "w": "eighty",
-     "start": 54.274,
-     "end": 54.488
+     "start": 53.825,
+     "end": 54.039
     },
     {
      "w": "meters",
-     "start": 54.56,
-     "end": 54.846
+     "start": 54.111,
+     "end": 54.396
     },
     {
      "w": "on",
-     "start": 54.881,
-     "end": 54.917
+     "start": 54.432,
+     "end": 54.468
     },
     {
      "w": "its",
-     "start": 54.988,
-     "end": 55.131
+     "start": 54.539,
+     "end": 54.682
     },
     {
      "w": "own,",
-     "start": 55.203,
-     "end": 55.524
+     "start": 54.754,
+     "end": 55.075
     },
     {
      "w": "and",
-     "start": 55.631,
-     "end": 55.846
+     "start": 55.182,
+     "end": 55.396
     },
     {
      "w": "eighteen",
-     "start": 55.917,
-     "end": 56.346
+     "start": 55.468,
+     "end": 55.896
     },
     {
      "w": "tons",
-     "start": 56.488,
-     "end": 56.774
+     "start": 56.039,
+     "end": 56.325
     },
     {
      "w": "a",
-     "start": 56.846,
-     "end": 56.917
+     "start": 56.396,
+     "end": 56.468
     },
     {
      "w": "lift.",
-     "start": 56.988,
-     "end": 57.488
+     "start": 56.539,
+     "end": 57.039
     }
    ]
   },
   {
    "line": 13,
-   "start": 57.767,
-   "end": 60.9,
+   "start": 57.318,
+   "end": 60.452,
    "text": "And congrats, you just built a tower crane yourself.",
    "words": [
     {
      "w": "And",
-     "start": 57.82,
-     "end": 57.962
+     "start": 57.371,
+     "end": 57.513
     },
     {
      "w": "congrats,",
-     "start": 58.07,
-     "end": 58.855
+     "start": 57.621,
+     "end": 58.406
     },
     {
      "w": "you",
-     "start": 58.962,
-     "end": 59.105
+     "start": 58.513,
+     "end": 58.656
     },
     {
      "w": "just",
-     "start": 59.212,
-     "end": 59.32
+     "start": 58.763,
+     "end": 58.871
     },
     {
      "w": "built",
-     "start": 59.427,
-     "end": 59.534
+     "start": 58.978,
+     "end": 59.085
     },
     {
      "w": "a",
-     "start": 59.57,
-     "end": 59.605
+     "start": 59.121,
+     "end": 59.156
     },
     {
      "w": "tower",
-     "start": 59.677,
-     "end": 59.962
+     "start": 59.228,
+     "end": 59.513
     },
     {
      "w": "crane",
-     "start": 60.034,
-     "end": 60.248
+     "start": 59.585,
+     "end": 59.799
     },
     {
      "w": "yourself.",
-     "start": 60.355,
-     "end": 61.105
+     "start": 59.906,
+     "end": 60.656
     }
    ]
   },
   {
    "line": 14,
-   "start": 61.212,
-   "end": 66.688,
+   "start": 60.764,
+   "end": 66.239,
    "text": "It lifts steel to the sky... and the guy up top forgot his lunch.",
    "words": [
     {
      "w": "It",
-     "start": 61.561,
-     "end": 61.989
+     "start": 61.112,
+     "end": 61.54
     },
     {
      "w": "lifts",
-     "start": 62.061,
-     "end": 62.382
+     "start": 61.612,
+     "end": 61.933
     },
     {
      "w": "steel",
-     "start": 62.418,
-     "end": 62.775
+     "start": 61.969,
+     "end": 62.326
     },
     {
      "w": "to",
-     "start": 62.846,
-     "end": 62.918
+     "start": 62.397,
+     "end": 62.469
     },
     {
      "w": "the",
-     "start": 62.989,
-     "end": 63.061
+     "start": 62.54,
+     "end": 62.612
     },
     {
      "w": "sky...",
-     "start": 63.132,
-     "end": 63.811
+     "start": 62.683,
+     "end": 63.362
     },
     {
      "w": "and",
-     "start": 64.639,
-     "end": 64.668
+     "start": 64.19,
+     "end": 64.219
     },
     {
      "w": "the",
-     "start": 64.704,
-     "end": 64.739
+     "start": 64.254,
+     "end": 64.29
     },
     {
      "w": "guy",
-     "start": 64.811,
-     "end": 65.025
+     "start": 64.362,
+     "end": 64.576
     },
     {
      "w": "up",
-     "start": 65.096,
-     "end": 65.239
+     "start": 64.647,
+     "end": 64.79
     },
     {
      "w": "top",
-     "start": 65.311,
-     "end": 65.525
+     "start": 64.862,
+     "end": 65.076
     },
     {
      "w": "forgot",
-     "start": 65.596,
-     "end": 65.882
+     "start": 65.147,
+     "end": 65.433
     },
     {
      "w": "his",
-     "start": 65.954,
-     "end": 66.025
+     "start": 65.504,
+     "end": 65.576
     },
     {
      "w": "lunch.",
-     "start": 66.096,
-     "end": 66.882
+     "start": 65.647,
+     "end": 66.433
     }
    ]
   }
