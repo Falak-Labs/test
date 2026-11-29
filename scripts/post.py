@@ -16,7 +16,7 @@ import requests
 import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from buffer import Buffer, BufferError, unwrap  # noqa: E402
+from buffer import Buffer, BufferError, save_left, unwrap  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLATFORMS = ("youtube", "instagram", "tiktok")
@@ -386,6 +386,7 @@ def main():
         save_state(slug, st)
     for lang, acc in accounts.items():
         log(f"{lang}: {acc.buf.calls} Buffer API requests this run; allowance left: {Buffer.quota.get(lang, 'not reported')}")
+    save_left()
     with open(os.path.join(ROOT, "state", "last-run.md"), "w", encoding="utf-8") as f:
         f.write(f"# Last posting run {NOW.isoformat(timespec='seconds')}\n\n" + "\n".join(f"- {m}" for m in LOG) + "\n")
 

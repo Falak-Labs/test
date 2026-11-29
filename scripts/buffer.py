@@ -3,6 +3,7 @@ small changes in Buffer's beta API (type names, enum values, union members) don'
 import datetime as dt
 import json
 import os
+import re
 import time
 
 import requests
@@ -10,6 +11,9 @@ import requests
 API = "https://api.buffer.com"
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "buffer-schema.json")
 CACHE_DAYS = 3      # the schema is re-read after this many days (it costs ~15 of the 3,000 monthly API requests)
+# Nov 28 2026: what each account has left of Buffer's 30-day API allowance, as its last answer said (see save_left).
+QUOTA = os.path.join(os.path.dirname(CACHE), "buffer-quota.json")
+READ_RESERVE = 20   # status and metrics reads skip an account with fewer requests left than this: posts come first
 TYPE_REF = "kind name ofType { kind name ofType { kind name ofType { kind name } } }"
 
 
@@ -32,9 +36,38 @@ def _load_cache():
         return {}
 
 
+def save_left():
+    """Merge what this run saw of each account's 30-day allowance into state/buffer-quota.json."""
+    if not Buffer.left:
+        return
+    try:
+        d = json.load(open(QUOTA, encoding="utf-8"))
+    except (OSError, ValueError):
+        d = {}
+    d.update(Buffer.left)
+    try:
+        with open(QUOTA, "w", encoding="utf-8") as f:
+            json.dump(d, f, indent=1)
+    except OSError:
+        pass
+
+
+def low_allowance(label, reserve=READ_RESERVE):
+    """(True, n) when the account's last answer left fewer than `reserve` requests of the 30-day allowance and that
+    window has not reset since; (False, n or None) otherwise (also when nothing was recorded yet)."""
+    try:
+        rec = json.load(open(QUOTA, encoding="utf-8")).get(label) or {}
+        left = int(rec["left"])
+        resets = dt.datetime.fromisoformat(rec["resets"])
+    except (OSError, ValueError, KeyError, TypeError):
+        return False, None
+    return left < reserve and dt.datetime.now(dt.timezone.utc) < resets, left
+
+
 class Buffer:
     _schema = None          # the API schema is the same for every account: one cache per process, saved in state/
     quota = {}              # label -> the rate-limit header Buffer sent last (what is left of the API allowance)
+    left = {}               # label -> {"left": n, "resets": iso, "seen": iso}: the 30-day window from that header
     page_size = "100"       # posts per page when listing (see posts())
 
     def __init__(self, key, label=""):
@@ -53,6 +86,11 @@ class Buffer:
             seen = [f"{hk}={hv}" for hk, hv in r.headers.items() if "ratelimit" in hk.lower() and "reset" not in hk.lower()]
             if seen:
                 Buffer.quota[self.label] = "; ".join(seen)[:300]
+                m = re.search(r'"30d";\s*r=(\d+);\s*t=(\d+)', " ".join(seen))
+                if m and self.label:
+                    now = dt.datetime.now(dt.timezone.utc)
+                    Buffer.left[self.label] = {"left": int(m.group(1)), "seen": now.isoformat(timespec="seconds"),
+                                               "resets": (now + dt.timedelta(seconds=int(m.group(2)))).isoformat(timespec="seconds")}
             if r.status_code == 429 or r.status_code >= 500:
                 wait = int(r.headers.get("Retry-After", "0") or 0) or 10 * (attempt + 1)
                 if r.status_code == 429 and wait > 900:
