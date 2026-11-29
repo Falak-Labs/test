@@ -2186,7 +2186,7 @@ jobs:
     # B1): what a hot, salty sea does to ordinary concrete and its steel ("Salinity represents one of the main challenges",
     # Click); no page read says the causeway's pillars rusted. No flags, emblems, uniforms, portraits, logos or writing; no
     # faces: people only from behind; the border only as plain booths.
-    status: todo
+    status: "skipped (build 118 is made as a v2 cartoon build under STYLE v4 by the Build-It midday run of Nov 29 PT: no clip was made, and free Seedance video ended Nov 28)"
     file: buildit-causeway-sdA.mp4
     shots: >-
       Shot 1 (0-5 s): golden-hour aerial over a shallow turquoise sea, a long straight road crosses the water to
@@ -2220,7 +2220,7 @@ jobs:
     # room. Line 12: "25 KM" or "536 PILLARS". Line 13 still: an AI picture (Commons has a category for the causeway,
     # licences not checked). Leave out the cost and the steel tonnage (the pages disagree). No flags, emblems, uniforms,
     # logos or writing; no faces.
-    status: todo
+    status: "skipped (build 118 is made as a v2 cartoon build under STYLE v4 by the Build-It midday run of Nov 29 PT: no clip was made, and free Seedance video ended Nov 28)"
     file: buildit-causeway-sdB.mp4
     shots: >-
       Shot 1 (0-5 s): on a steel test platform in a hot sea, grey concrete test blocks hang on racks at three
@@ -2237,8 +2237,12 @@ jobs:
       from behind with a big bowl of popcorn crosses a living room on a path of sofa cushions laid like a road
       over the sea, the last cushion slides away and popcorn flies everywhere, a cat on the sofa watching.
   - id: velcro-A
-    build: 119
+    build: 131
     kit: velcro
+    # Nov 29 12:05 PT (hourly runner, cloud): LINEUP was renumbered for STYLE v4, so Velcro is now build 131 (119 is the
+    # round airplane window, taken by the midday run of Nov 29), and velcro-B's B4 teases Table Mountain's cable car,
+    # which is parked now, not the next build (132, manhole covers): rewrite B4 before any use. Under v4 every build is
+    # a v2 cartoon build and no video job starts from Nov 29, so this pair stays as written prompts only.
     # Added Nov 28 21:15 PT by the hourly runner (cloud) with only 2 jobs todo (causeway-A/B): 119 is the next LINEUP
     # idea with no pair and no taken mark. Free Seedance video ends at midnight PT tonight: these two can only run on a
     # Chrome run before then; from Nov 29 they stay as written prompts (no video jobs), for whatever free video source
@@ -2269,8 +2273,9 @@ jobs:
       by two bands of tape that both carry only soft nylon loops, the flap springs open as a hand lifts the bag and
       apples tumble out across a wooden floor, close-up.
   - id: velcro-B
-    build: 119
+    build: 131
     kit: velcro
+    # Nov 29 12:05 PT: build 131 now (see velcro-A); Shot 4 below teases the parked Table Mountain cable car, not 132.
     # Facts: B1 (fixes A6): "He designed a loom to make loops and then trimmed the tops off some with scissors to create
     # the hooks" (History.com, Sep 1 2026; Wikipedia: "a pair of shears"); the US patent US2717437 (filed 1952, granted
     # Sep 13 1955) draws loops formed on heated bars, then cut (ideas.md Nov 28). B2 (fixed by B3): it was "the source

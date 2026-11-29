@@ -8996,3 +8996,105 @@ Checked, nothing new
 - A search for this week's TikTok and Reels trends (to Nov 30) returned Virlo's November page and its week pages
   (here already) and last year's lists; no new format or sound.
 - Not read yet, for a later run: why planes leave white lines in the sky (contrails); nothing on it here.
+
+## 2026-11-29 12:00 PT (hourly runner, cloud run)
+
+Builds (facts for LINEUP 121 and 122, which the evening run of Nov 29 takes next; neither LINEUP line names sources)
+- 121, the offside robot (new to these notes: no offside build here or in episodes.yml; cover question "How does the
+  offside robot work?"). LINEUP's figures hold (FIFA, 2022): "12 dedicated tracking cameras mounted underneath the
+  roof of the stadium" follow the ball and "up to 29 data points of each individual player, 50 times per second",
+  covering "all limbs and extremities that are relevant for making offside calls"; "an inertial measurement unit
+  (IMU) sensor", "positioned in the centre of the ball", sends its data "500 times per second", "allowing a very
+  precise detection of the kick point". Together they make "an automated offside alert" for the video officials,
+  who check "the automatically selected kick point and the automatically created offside line" before the referee
+  hears it, "within a few seconds" (the old checks were "sometimes lengthy", FIFA's FAQ). The line sits at the
+  second-last defender's nearest body part "in accordance with Law 11", and whether an offside player got involved is
+  still "up to the referee to make a judgement call". Fans see a 3D animation made from "the exact same positional
+  data points" on "the giant screens in the stadium" and on TV. Trials at the "FIFA Arab Cup 2021" and the "FIFA Club
+  World Cup 2021", then the World Cup in Qatar "starting on 21 November" 2022 (FIFA media release, Jul 1 2022): the
+  Arab World Cup story LINEUP wants for Kef Tenbeni. FIFA's referees chief Pierluigi Collina in that release: "I know
+  that someone called it 'robot offside'; it's not." (the cover keeps the viewer's question; the reveal or the tag
+  can say people still make the call). World Cup 2026 (FIFA, Jun 3 2026): "advanced" semi-automated offside, used
+  "for the first time at a FIFA World Cup", sends a clear offside "directly to the match officials on the pitch" so
+  the assistant can flag at once (positional offside only), with "16 optical tracking cameras installed in each of
+  the 16 stadiums", over "150 million tracking data points per match", and every player "3D-scanned" into an avatar.
+  The moment a viewer will remember (AP on Fox Sports, updated Jul 3 2026; beIN Sports): Portugal v Croatia in the
+  round of 32, Croatia's equaliser "deep in added time" was called off; the replays were "visually inconclusive", but
+  the ball's "heartbeat graphic" showed "a clear spike" as the ball "apparently grazed" a Croatian forward's head,
+  which left a teammate offside; "Portugal won 2-1 in Toronto and advanced to the round of 16" (AP). The 2026 ball's
+  sensor "operates at around 500Hz" (AP). beIN's page tags the match 02/07/2026 while its link says 2026-06-18, so
+  a script says "at the 2026 World Cup", no date. A Georgia Tech professor to AP: "The position of the ball is
+  99.99% accurate", down to "even the tip of a shoe". Build-It use (our reading): hook "In 2026 a World Cup goal was
+  cancelled because the ball itself felt a tiny touch."; break1, a pass takes a blink, the attacker and the last
+  defender are both running, and one assistant cannot watch the kick and the line at once: who was ahead at the
+  exact moment of the pass?; fixes, cameras under the roof turn every player into a stick figure of 29 points, 50
+  times a second; a motion chip in the middle of the ball (like the one that turns a phone's screen) marks the kick to
+  a five-hundredth of a second; the computer draws the line at the defender's nearest knee or shoulder and tells the
+  video officials in seconds; the break no camera sees, a touch too light to spot, fixed by the ball's own spike;
+  line 12 "500" (times a second) or "29" (points); tag, one dry line on "it's not a robot". Players drawn plain with
+  no badges, numbers, team names or kit logos, the ball plain with no brand; no player named, no faces.
+  [FIFA, semi-automated offside technology (World Cup 2022)](https://inside.fifa.com/technical/football-technology/football-technologies-and-innovations-at-the-fifa-world-cup-2022/semi-automated-offside-technology),
+  [FIFA media release, Jul 1 2022](https://inside.fifa.com/media-releases/semi-automated-offside-technology-to-be-used-at-fifa-world-cup-2022-tm),
+  [FIFA, World Cup 2026 innovations, Jun 3 2026](https://inside.fifa.com/innovation/news/offside-decisions-referee-body-cams-innovation-world-cup-2026),
+  [AP on Fox Sports, Jul 2026](https://www.foxsports.com/articles/soccer/this-hightech-ball-was-involved-in-one-of-the-most-dramatic-moments-in-world-cup-history),
+  [beIN Sports](https://www.beinsports.com/en-us/soccer/fifa-world-cup-2026/articles-video/how-does-the-ball-sensor-that-denied-croatia-an-equalizer-against-portugal-work-2026-06-18)
+- 122, noise-cancelling headphones (new to these notes; cover question "How do headphones delete noise?"). How
+  (HowStuffWorks; MakeTechEasier, Jul 22 2026): a microphone listens to the noise (HSW puts it "inside the ear cup",
+  MTE "on the outside of each cup", so a script says only "a tiny microphone"), and the electronics make a wave "180
+  degrees out of phase" (HSW), the noise turned upside down, so each crest meets a trough: "destructive
+  interference" (HSW). It has to be quick: anti-noise "even a fraction of a millisecond late" spoils it (MTE; the
+  Broadcast Bridge: made "within a fraction of a millisecond"), and the microphone is read "many thousands of times
+  per second" (MTE). Why the deep hum: the electronics erase "lower-frequency sound waves" while the cushions block
+  "especially those at higher frequencies" (HSW); "above roughly 1,000 Hz the headphones lean on passive isolation"
+  (MTE), and a 100 Hz hum is a wave about 3.4 m long (MTE), taller than a door. Figures (HSW): cushions "about 15 to
+  20 decibels (dB)", a jet cabin "75 to 80 dB", the electronics "an additional reduction in noise of 20 decibels"
+  (HSW's summary box says "about 80 decibels": a conflict, not used). No page read mentions claps, voices or a crying
+  baby, so LINEUP's clap is ours: a script keeps to "a steady low hum" against "high sounds the cushions block". The
+  story: on April 19 1978, on an eight-hour flight from Zurich to Boston (the maker's own timeline; AIN: "a Swissair
+  jet flying to Boston from Switzerland"; HowStuffWorks' "a 1978 flight to Europe" is the odd one out), Amar Bose, an
+  engineer and professor, "took off the headphones and got out a note pad" (the Broadcast Bridge); making it work
+  "took over 15 years" (the Broadcast Bridge). The first headsets went to the two pilots of Voyager, the 1986 flight
+  around the world without landing, in a plane with "no insulation" (AOPA, 2014; MTE: "nine days in the air"); the
+  first one on sale, in 1989, was for pilots: "the first commercially available active noise reduction system in the
+  world" (AOPA); airline passengers got them in 1999 and everyone in 2000 (the Broadcast Bridge; no airline or product
+  names in a script). Earlier: Paul Lueg patented the idea in 1936 (MTE only: check before a line says so). AIN
+  (2026, paywalled) has the maker marking "the 40th anniversary of its active noise-reduction (ANR) headsets"; 1986,
+  Voyager, fits (our reading). Lines a viewer keeps (MTE): "Slip the headphones off mid-flight and the roar comes
+  back"; "A metre away, the anti-noise is just more noise"; the "pressure" some people feel: "Nothing has actually
+  happened to the air pressure". Build-It use (our reading): hook "The quiet inside noise-cancelling headphones is
+  made of sound."; break1, a jet's roar is a deep, slow wave that soaks through any cushion: how do you stop a sound
+  you cannot block?; fixes, a microphone hears it, a chip flips the wave upside down and plays it back, crest meets
+  trough and both go flat (two equal pushes on a swing from opposite sides); the break, a copy a fraction of a
+  millisecond late adds noise instead, fixed by a chip that answers thousands of times a second; high sounds left to
+  the soft cushions; reveal, the 1978 flight and the 1986 pilots; line 12 "20 dB" or "1978"; tag, one dry line (take
+  them off and the plane is still there). Headphones drawn plain with no logo; Bose is also the brand, so a script
+  may say "an engineer" instead of his name; no faces.
+  [HowStuffWorks, How noise-canceling headphones work](https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headphone.htm/printable),
+  [MakeTechEasier, Jul 22 2026](https://maketecheasier.com/how-noise-cancelling-headphones-work/),
+  [The Broadcast Bridge](https://thebroadcastbridge.com/content/entry/1946/how-a-genius-engineer-designed-the-first-noise-cancelling-headsets),
+  [AOPA, May 13 2014](https://www.aopa.org/news-and-media/all-news/2014/may/13/bose-celebrates-25-years-in-aviation.aspx),
+  [Bose timeline, the seventies](https://timeline.bose.com/decade/the-seventies),
+  [AIN, 2026 (paywalled)](https://www.ainonline.com/aviation-news/business-aviation/2026-10-01/bose-celebrates-40th-anniversary-history-anr)
+
+Free sources
+- DailySounds (a lead only: its licence page was not read). Its own forum posts (Godot forum, Sep 30 2026; three.js
+  forum, Oct 4 2026; the account says its posts "are written by an AI assistant for DailySounds") offer 1,150 MP3
+  sound effects, "UI clicks and beeps, coins and power-ups, hits and impacts, ... footsteps and other foley, and
+  ambience loops", with no account and no download limit, "free to use in commercial projects. Credit is appreciated
+  but not required", and "We add a new sound every day." The licence page (dailysounds.org/license) could not be
+  fetched this run (a permission prompt with nobody there to answer it), so no file is used until a run reads it:
+  what it says about videos, resale and where the sounds come from. Our reading: clicks and pops for v4's callouts,
+  if the kit's own sounds run short.
+  [three.js forum, Oct 4 2026](https://discourse.threejs.org/t/free-sound-effects-for-three-js-games-1-150-sfx-mp3-free-for-commercial-use/94992),
+  [Godot forum, Sep 30 2026](https://forum.godotengine.org/t/free-sound-effects-library-for-games-1-150-sfx-mp3-free-for-commercial-use/144844)
+
+Checked, nothing new
+- Virlo's November page ("Updated November 29, 2026"; 89 trends from 33,397 TikTok and Instagram videos, 26 of them
+  new, rising or peaking): its top ten are couple, party, dance, makeup and selfie formats, and none of the 89 is a
+  science, how-it-works or explainer trend. [Virlo, November 2026](https://virlo.ai/trends/2026-11)
+- Cinevva's free game-audio guide (updated Nov 8 2026) lists nothing new to these notes (Kenney CC0; Sonniss's 2026
+  GDC bundle, no credit needed but not CC0 and no AI training; Pixabay Music; ZapSplat without credit only on
+  Premium; Freesound per file); it says Purple Planet's current site shows no licence it could verify.
+  [Cinevva](https://app.cinevva.com/guides/free-sound-effects-music)
+- A search for new Shorts features returned Made on YouTube (Sep 23) again; ESPN's semi-automated offside page
+  loaded empty.
