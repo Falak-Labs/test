@@ -1,0 +1,236 @@
+{
+ "slug": "ep115-towercrane",
+ "kit": "towercrane",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[playful] Y'all, this crane builds a skyscraper... and makes itself taller.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[amused] But tall things tip over! And when it's done... who gets it down?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] So it stands on a concrete slab heavier than a hundred cars.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] But a heavy load out on the long arm... and it leans!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] So concrete blocks on the short arm balance it, like a seesaw.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] But the building keeps rising... right past the crane!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] So it climbs! Rams push the top up six meters, and in goes a new tower piece.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] But up high, storms grab that long arm like a sail!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] So after work, it spins free... like a weathervane.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] Hit follow, 'cause next we're building a bridge an earthquake made longer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] The answer? It takes itself apart! [chuckles] A smaller crane lowers it... then a smaller one lowers that.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] Six meters a climb, eighty meters on its own, and eighteen tons a lift.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] And congrats, you just built a tower crane yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] It lifts steel to the sky... [laughs harder] and the guy up top forgot his lunch.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.33,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "13/171",
+   "mix_lines_off": [
+    "L 3 2 diff  | So it stands on a concrete slab heavier than 100 cars.",
+    "L 7 2 diff  | So it climbs! Rams push the top up 6 meters and N goes a new tower piece.",
+    "L 9 3 diff  | After work, it spins free, like a weather vane.",
+    "L10 2 diff  | Hit follow, cause next we're building a bridge and earthquake made longer.",
+    "L12 4 diff  | 6 meters a climb, 80 meters on its own, and 18 tons of lift."
+   ],
+   "size_mb": 15.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] يا جماعة، هالرافعة تبني ناطحة سحاب... وتطوّل نفسها وهي تشتغل!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] بس بهالطول، ممكن تطيح! وإذا خلص البرج... مين ينزّلها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] فتوقف على قاعدة خرسانة أثقل من مية سيارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] بس علّق حمل ثقيل في آخر الذراع الطويل... وتميل!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] فيحطون بلوكات خرسانة على الذراع القصير، توزن الحمل مثل الميزان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] بس العمارة تطلع وتطلع... لين تعدّي الرافعة!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] فتتسلق! مكابس ترفع راسها ستة متر، وتدخّل قطعة برج جديدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] بس فوق، العاصفة تمسك الذراع مثل الشراع!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] فبعد الدوام يخلونها تدور على راحتها... وتلف مع الهوا مثل دوارة الريح.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] اضغط متابعة، لأن الجاي بنبني جسر طوّله زلزال!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] الجواب؟ تفكك برجها بنفسها! [chuckles] وبعدين رافعة أصغر تنزّلها... ووحدة أصغر تنزّل هذيك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] ستة متر كل طلعة، ثمانين متر لحالها، وثمنطعش طن على الخطاف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] ومبروك، كذا سويت لك رافعة برجية بيدك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] ترفع أطنان حديد للسما... [laughs harder] وأمك تتصل: انزل جيب خبز!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.57,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 15.7,
+   "cover": true
+  }
+ }
+}
