@@ -8739,3 +8739,71 @@ Checked, nothing new
   the four pages read on it (IEEE Spectrum May 2 2016, APS, Lemelson-MIT, Library of Congress Jan 25 2021) disagree on
   the first Radarange's year (1946 or 1947) and price ($3,000 or $5,000), and none explains the door mesh or 2.45 GHz.
 - A search for this month's Shorts features returned the Made on YouTube items of Sep 2026 again (here already).
+
+## 2026-11-29 09:00 PT (hourly runner, cloud run)
+
+Builds (two things people ride or walk through every week, for STYLE v4's topics rule)
+- Why a moving bike does not fall over, and why the old answers are wrong (new to these notes: no bicycle build here,
+  in LINEUP or episodes.yml; cover question "Why doesn't a moving bike fall over?"). The old answers were the spinning
+  wheels' gyroscope effect and the "trail" of the front fork. A team led by Andy Ruina (Cornell) and Arend Schwab
+  (Delft), with colleagues in the Netherlands and at the University of Wisconsin (Science, issue of Apr 15 2011;
+  Kooijman, Meijaard, Papadopoulos, Ruina and Schwab in Wikipedia's reference), built a riderless test bike with "two
+  small wheels, each matched with a counter-rotating disk to eliminate the gyro effects", its steering axis "located
+  behind the front wheel's point of contact, giving the machine a slightly negative trail", and it still balanced:
+  "neither gyro nor trail effects are needed for self-stability" (Cornell Chronicle, Apr 14 2011). What does it: "the
+  riderless bike turns the handlebars in the direction of a fall", because the front assembly's centre of mass is
+  "lower than that of the rear frame and forward of the steering axis", so "the front tends to fall faster, and this
+  causes it to turn in the direction of the fall" (Cornell); a bike "stays upright when it is steered to keep its
+  center of mass over its wheels" (Wikipedia). Speed: the test bike balances "if it is going fast enough (more than
+  about 5 mph)" (Cornell); Wikipedia's example bike is self-stable at "5.3–8.0 m/s (12–18 mph)", weaves and falls when
+  slower and slowly capsizes when faster (read from a summary of the page's later part: check; the bikes differ, so do
+  not merge the figures). The older story: the British chemist David Jones "in 1970 recounted in Physics Today his
+  efforts to construct an unrideable bicycle"; with its front wheel moved "forward by four inches" one "crashed
+  gratifyingly to the ground when released at speed" (Scientific American, undated). Turning: "To initiate a turn and
+  the necessary lean in the direction of that turn, a bike must momentarily steer in the opposite direction"
+  (Wikipedia). "Scientists and engineers have been trying to explain bicycle self-stability ever since the 19th
+  century" (Cornell). Build-It use (our reading): hook, a riderless bike given a push that rolls on upright by itself;
+  break1, a parked bike falls at a touch: why not a moving one?; fixes, steering into the fall (like balancing a broom
+  on a hand), the low, heavy front end that turns first, the 2011 bike with counter-spinning wheels as the twist;
+  line 12 "5 MPH"; tag, a bike rolling away from its owner in slow motion (Cornell recalls a 1949 film's postman
+  chasing his bike: take the idea, not the film). No brands or logos; the researchers unseen.
+  [Cornell Chronicle, Apr 14 2011](https://news.cornell.edu/node/270218),
+  [Scientific American, A Bicycle Built for None](https://www.scientificamerican.com/article/self-stable-bike/),
+  [Wikipedia, Bicycle and motorcycle dynamics](https://en.wikipedia.org/wiki/Bicycle_and_motorcycle_dynamics) (read in part)
+- How an automatic door knows you are coming (new to these notes: no automatic door here, in LINEUP or episodes.yml;
+  cover question "How does the door know you're coming?"). The first: "In the 1st century AD, mathematician Heron of
+  Alexandria in Roman Egypt invented the first known automatic door" (Wikipedia; per its text a fire heated a brass
+  vessel and the pressure pushed water into containers that pulled the doors open on ropes and pulleys; the doors
+  part is marked "citation needed": check, and leave any temple rites out). In 1931 a door at "Wilcox's Pier
+  Restaurant in West Haven, Connecticut" opened on a light beam (Wikipedia, ScienceABC). The sliding one: "In 1954, Dee
+  Horton and Lew Hewitt invented the first sliding automatic door. The automatic door used a mat actuator. In 1960,
+  they co-founded Horton Automatics Inc and placed the first commercial automatic sliding door on the market"
+  (Wikipedia; How It Works, Mar 25 2021, agrees: "invented six years previously"); why: "the wind made their swing
+  doors difficult to operate" in "windy Corpus Christi, Texas" (Horton's blog and About page, which say "mid-1950s").
+  The sensors: "A person can be detected by microwave pulses, infrared sensors, or pressure-sensing pads"; microwave
+  motion detectors "became common in automatic doors in the 1970s"; "In 1980, the first automatic door using an
+  infrared sensor was introduced" (Wikipedia). The microwave beam ("10.5 GHz") comes from "an antenna that is installed
+  on the door header", aimed "downward and outward"; such sensors "can only detect motion", so "a person who is
+  standing still or walking very slowly (like senior citizens) might not be detected"; on a mat "the doors remain open
+  so long as there is pressure on the mat"; a safety beam "shines a beam of light (usually from an infrared LED) from
+  an emitter across to a receiver"; the panels run on "an electronic drive train", "rubber belts" and "rollers"
+  (ScienceABC, undated). Not on the pages read: the word Doppler (how a moving person changes the echo) and any safety
+  standard; ScienceABC and USC Illumin also call the beam a "sound wave" in places, so check a sensor maker's page
+  before a script says how the echo works. Left out: Illumin's line that these sensors came from the search for enemy
+  aircraft in the Second World War (no wars). Build-It use (our reading): hook "The first automatic door is about
+  2,000 years old."; break1, the wind slams a swing door on someone with full shopping bags: how does a door see
+  you?; fixes, the mat, the light beam, the microwave echo; break, a person standing still and the door starts to
+  close; fix, the safety beam across the opening; line 12 "1954"; tag, someone waving at a door that will not open,
+  slow motion. "Automatic Door Day is on March 19" (Horton's blog): too far off for timing. No brands or logos on the
+  doors; faces unseen.
+  [Wikipedia, Automatic door](https://en.wikipedia.org/wiki/Automatic_door),
+  [Horton Automatics, About us](https://hortondoors.com/about-us/),
+  [Horton, Celebrate Automatic Door Day](https://www.hortondoors.com/resources/blog/celebrate-automatic-door-day/),
+  [ScienceABC](https://www.scienceabc.com/innovation/automatic-sliding-doors-working-motion-detector-pressure-sensor-infrared),
+  [How It Works, Mar 25 2021](https://www.howitworksdaily.com/how-automatic-door-mechanisms-work/),
+  [USC Illumin, upd. Nov 11 2017](https://illumin.usc.edu/motion-sensors/)
+
+Checked, nothing new
+- YouTube's 2026 year-end lists (the Shorts recap, Culture & Trends) are not out: the search returned last year's,
+  whose Tubefilter links are dated Dec 2 and Dec 15 2025, so look again from Dec 1. Metricool's study of 799,718 videos
+  came up again (here, Jul 29 2026).
