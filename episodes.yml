@@ -102,9 +102,9 @@ episodes:
   - {slug: ep97-museum, kit: museum, look: 2, retired: true}
   - {slug: ep98-rainvortex, kit: rainvortex, look: 2, retired: true}
   - {slug: ep99-noodles, kit: noodles, look: 2, retired: true}
-  - {slug: ep100-jeddahtower, kit: jeddahtower, look: 2}
-  - {slug: ep101-sprinkler, kit: sprinkler, look: 2}
-  - {slug: ep102-albahar, kit: albahar, look: 2}
+  - {slug: ep100-jeddahtower, kit: jeddahtower, look: 2, retired: true}
+  - {slug: ep101-sprinkler, kit: sprinkler, look: 2, retired: true}
+  - {slug: ep102-albahar, kit: albahar, look: 2, retired: true}
   - {slug: ep103-bubblewrap, kit: bubblewrap, look: 2}
   - {slug: ep104-gcans, kit: gcans, look: 2}
   - {slug: ep105-brooklyn, kit: brooklyn, look: 2}
