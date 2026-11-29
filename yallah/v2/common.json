@@ -23,10 +23,18 @@
  },
  "bg": {
   "ma": {
-   "cafe": "cafe_ma"
+   "cafe": "cafe_ma",
+   "street": "street_ma",
+   "airport": "airport_ma",
+   "home": "home_ma",
+   "souk": "souk_ma"
   },
   "pa": {
-   "cafe": "cafe_pa"
+   "cafe": "cafe_pa",
+   "souk": "souk_pa",
+   "street": "street_pa",
+   "airport": "airport_pa",
+   "home": "home_pa"
   }
  },
  "lines": {
