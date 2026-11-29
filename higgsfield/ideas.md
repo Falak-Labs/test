@@ -8308,3 +8308,60 @@ Checked, nothing new
   the Oct 30 bonus) and a Notion page "How to Get Free Unlimited AI Video Generation on 20 Top Models 2026".
 - The 00:00 entry's Digital Trends title ("Google just made its powerful AI video generator free for everyone") is
   most likely the Sep 23 Google Vids launch already here (Omni 1.1 Flash for every Google account); not re-read.
+
+## 2026-11-29 02:00 PT (hourly runner, cloud run)
+
+- A trending stunt build (new to these notes; a web-fetch agent read three pages, Boing Boing's refused): the human
+  catapult records of Nov 5 2026, launched inside the 360 m chimney at Trbovlje, Slovenia (Red Bull: "360m - Europe's
+  tallest"). Guinness (published Nov 16) logs "greatest height by human catapult", one rider, "329 ft 3 in (100.36 m)",
+  and "greatest combined height by human catapult", two riders' heights added, "497 ft 9 in (151.72 m)" (Red Bull's
+  75.97 m and 75.75 m sum to it), at 112 mph (180 km/h). Red Bull (Nov 9): "Catapult length: 60m", 0 to 180 km/h "in
+  2.15 seconds", "forces of up to 4.2G", a "highest flight point" of 456.7 m above the ground (Guinness's adjudicator:
+  "1,500 ft (460 m)"); then parachutes. Built over "two and a half years" by DD Squad, a Slovenian stunt and
+  engineering team, tested on small units over water, then 6 m ones, then a 12 m version at Sass Pordoi, Italy
+  ("approximately 4 g-force"). How it stores its energy is on none of the pages (Guinness: "a mechanical launch").
+  Our arithmetic for the script: 50 m/s in 2.15 s is about 23 m/s2, 2.4 g on average, plus 1 g of gravity straight
+  up, so about 3.4 g felt, peaking at the reported 4.2; at that rate 50 m/s takes about 54 m, which fits the 60 m
+  machine; and 50 m/s would coast about 127 m up with no air, so about 100 m with drag holds. Build-It use (our
+  reading): "you just built a human catapult" for both channels while it is fresh, a cousin of 113's hydraulic
+  coaster launch; line 12 "4.2 G" or "2.15 SECONDS"; helmets and backs only, no faces, and the drink brand and the
+  riders' names stay out of prompts and captions.
+  [Guinness World Records, Nov 16 2026](https://www.guinnessworldrecords.com/news/2026/11/red-bull-launches-two-athletes-out-of-a-human-catapult-and-into-record-books-at-112-mph),
+  [Red Bull, Nov 9 2026](https://www.redbull.com/int-en/human-catapult),
+  [Emol (EFE), Nov 10 2026](https://www.emol.com/noticias/Tendencias/2026/11/10/1216636/espanol-frances-record-vuelo-catapulta.html)
+- A candidate build with no Alpine base tunnel among the builds or in LINEUP (new to these notes; a web-fetch agent
+  read five pages): the Brenner Base Tunnel, Innsbruck (Austria) to Fortezza/Franzensfeste (Italy). Both main tubes
+  broke through at the border on 28 July 2026, almost at once, at about 10:35 (Railway Journal, Railtarget), after
+  the exploratory tunnel's breakthrough on 18 Sep 2025 (BBT). With the 12.7 km Innsbruck bypass the line is "64
+  kilometres", "the longest underground railway connection in the world" (BBT; Webuild: "world's longest underground
+  railway"). The trick for the script: a small exploratory tunnel about 12 m below the two main tubes, dug first, it
+  "provides information about the rock quality" ahead and later serves for drainage, maintenance and escape (BBT
+  gives it as "55 km long" and as "around 57.5 kilometres"); nine tunnel boring machines in all (BBT) plus
+  drill-and-blast stretches on the Austrian side; about 1,408 m of rock overhead at the border, in "central gneiss"
+  (Railtarget). What it changes: Fortezza-Innsbruck "from 80 minutes to just 25 minutes" (Webuild); freight about 35
+  minutes instead of about 1 h 45, and 740 m trains with one locomotive instead of a limit of about 450 m (Railtarget);
+  in service "at the end of 2032" (Railway Journal). Not on the pages: the main tunnel's own length, the gap between
+  the tubes, the cross-passage spacing, the gradient, the cost. Pictures: Railtarget credits one photo "BBT / Public
+  domain", but BBT's own page has no free-use wording: not cleared. Build-It use (our reading): "you just built a
+  tunnel under the Alps" for both channels; A1 two boring machines meeting head-on deep in the rock, the last wall
+  crumbling into light; line 12 "1,400 M OF ROCK" or "25 MINUTES"; crews from behind only; leave the funding
+  politics out.
+  [Webuild, Jul 28 2026](https://www.webuildgroup.com/en/media/press-notes/webuild-italy-and-austria-united-beneath-alps-brenner-base-tunnel/),
+  [BBT SE, Sep 18 2025](https://www.bbt-se.com/en/newsroom/detail/historical-breakthrough-for-the-brenner-base-tunnel-a-milestone-for-austria-italy-and-europe/),
+  [Railway Journal](https://www.railjournal.com/passenger/main-line/brenner-base-tunnel-project-achieves-cross-border-connection/),
+  [Tunneling Online](https://tunnelingonline.com/final-breakthroughs-achieved-in-brenner-base-pass-main-tunnels/),
+  [Railtarget](https://www.railtarget.eu/technologies-and-infrastructure/brenner-tunnel-breakthrough-freight-access-routes-12477.html)
+
+Checked, nothing new
+- Higgsfield past Nov 28: a Cyber Monday search gave the pages already here (zplatform, dio.me, mydealz, the 11.11,
+  33-day and 14-day posts, the unlimited pages): no free video now. New as a title only, not read: geo.higgsfield.ai's
+  "Which AI Video Platform Offers a Genuinely Unlimited Generation Plan?".
+- Yearly reports: TikTok's forecast is still "TikTok Next 2026" (Jan 14 2026), next year's not out; no Instagram 2027
+  report (eMarketer's "Social Trends to Watch in 2027" again). Shorts features: only the Made on YouTube 2026 pages.
+  Weekly trend pages: Virlo's week of Nov 16 is still the newest.
+- Free AI video: list pages and press releases like those here (tech.co, HeyGen, Dreamina, SourceForge,
+  hackceleration, a Wan 2.6 launch page); nothing new that is free.
+- Openings and records: Gordie Howe (July), the Annenberg crossing (Dec 2) and the Panama Canal tunnel are here; new
+  as titles only, not read: a $165M bridge across the Mississippi at Lansing opened five months early (KTTC, Nov 6
+  2026), the HRBT expansion's first new tunnel bored (WHRO), the Mt Messenger Bypass tunnel breakthrough (NZTA); HS2's
+  last London tunnels left out again (a political row).
