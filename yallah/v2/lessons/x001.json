@@ -1,0 +1,174 @@
+{
+ "id": "x001",
+ "kind": "expression",
+ "place": "cafe",
+ "icon": "coffee",
+ "title_en": "Expression: a piece of cake",
+ "en": {
+  "cold": "Don't worry, the exam was a piece of cake!",
+  "expr": {
+   "en": "a piece of cake",
+   "hot": [
+    1,
+    3
+   ]
+  },
+  "lines": [
+   {
+    "en": "It's a piece of cake."
+   },
+   {
+    "en": "The exam was a piece of cake."
+   },
+   {
+    "en": "Don't worry, it's easy.",
+    "hot": [
+     1
+    ]
+   }
+  ],
+  "word": {
+   "full": "Worry",
+   "parts": [
+    "Wor",
+    "ry"
+   ],
+   "say": [
+    "WUR",
+    "ee"
+   ],
+   "not": "It's not wo-ree.",
+   "trap": {
+    "from": 1,
+    "to": 2,
+    "reads": "ـَ"
+   }
+  },
+  "sent": {
+   "en": "Don't worry about it.",
+   "hot": [
+    1
+   ]
+  }
+ },
+ "ma": {
+  "title": "عبارة اليوم",
+  "hook": {
+   "ar": "هاد العبارة فيها 3 كلمات… وما فيها حتى حلوى! شنو كتعني؟",
+   "say": "هاد العبارة فيها تلاتة ديال الكلمات… وما فيها حتى حلوى! شنو كتعني؟",
+   "lat": "Had l-3ibara fiha 3 kelmat… w ma fiha 7tta 7elwa! Chnou kat3ni?",
+   "banner": "حلوى؟ لا!"
+  },
+  "x1": {
+   "ar": "كلمة بكلمة: طرف ديال الحلوى.",
+   "lat": "Kelma b kelma: terf dyal l-7elwa."
+  },
+  "x2": {
+   "ar": "ولكن كتعني: ساهلة ماهلة!",
+   "lat": "Walakin kat3ni: sahla mahla!"
+  },
+  "means_banner": "= ساهلة ماهلة!",
+  "lines": [
+   {
+    "ar": "ساهلة ماهلة.",
+    "lat": "Sahla mahla."
+   },
+   {
+    "ar": "الامتحان كان ساهل ماهل.",
+    "lat": "L-imti7an kan sahel mahel."
+   },
+   {
+    "ar": "ما تخافش، راها ساهلة.",
+    "lat": "Ma tkhafch, raha sahla."
+   }
+  ],
+  "mid": {
+   "ar": "ردّ بالك! هاد الكلمة ما كتقراش كيف ما مكتوبة. دابا نشرح ليك!",
+   "lat": "Redd balek! Had l-kelma ma kat9rach kif ma mktouba. Daba nchre7 lik!"
+  },
+  "sent": {
+   "ar": "ما تهزش الهم.",
+   "lat": "Ma thezzch l-hemm."
+  },
+  "word_ar": [
+   "وَر",
+   "ي"
+  ],
+  "word_mean": "الهم",
+  "quiz": [
+   {
+    "ar": "كيفاش تگول: ساهلة ماهلة؟",
+    "lat": "Kifach tgoul: sahla mahla?",
+    "show": "ساهلة ماهلة",
+    "answer": "l1"
+   },
+   {
+    "ar": "وكيفاش تگول: ما تهزش الهم؟",
+    "lat": "W kifach tgoul: ma thezzch l-hemm?",
+    "show": "ما تهزش الهم",
+    "answer": "sent"
+   }
+  ],
+  "cold_tr": "ما تخافش، الامتحان كان ساهل ماهل!"
+ },
+ "pa": {
+  "title": "عبارة اليوم",
+  "hook": {
+   "ar": "هاي العبارة فيها 3 كلمات… وما فيها ولا كيكة! شو معناها؟",
+   "say": "هاي العبارة فيها تلات كلمات… وما فيها ولا كيكة! شو معناها؟",
+   "lat": "Hay el-3ibara fiha 3 kilmat… w ma fiha wala keke! Shu ma3naha?",
+   "banner": "كيكة؟ لأ!"
+  },
+  "x1": {
+   "ar": "كلمة كلمة: قطعة كيك.",
+   "lat": "Kilme kilme: 2it3et kek."
+  },
+  "x2": {
+   "ar": "بس معناها: زي شربة المي!",
+   "lat": "Bas ma3naha: zay sharbet el-mayy!"
+  },
+  "means_banner": "= زي شربة المي!",
+  "lines": [
+   {
+    "ar": "زي شربة المي.",
+    "lat": "Zay sharbet el-mayy."
+   },
+   {
+    "ar": "الامتحان كان زي شربة المي.",
+    "lat": "El-imti7an kan zay sharbet el-mayy."
+   },
+   {
+    "ar": "ما تقلق، سهلة.",
+    "lat": "Ma te2la2, sahle."
+   }
+  ],
+  "mid": {
+   "ar": "دير بالك! هاي الكلمة ما بتنقرا زي ما هي مكتوبة. هلأ بشرحلك!",
+   "lat": "Dir balak! Hay el-kilme ma btin2ara zay ma hiyye maktube. Halla2 bashra7lak!"
+  },
+  "sent": {
+   "ar": "ما تحمل هم.",
+   "lat": "Ma te7mel hamm."
+  },
+  "word_ar": [
+   "وَر",
+   "ي"
+  ],
+  "word_mean": "الهم",
+  "quiz": [
+   {
+    "ar": "كيف بتحكي: زي شربة المي؟",
+    "lat": "Kif bte7ki: zay sharbet el-mayy?",
+    "show": "زي شربة المي",
+    "answer": "l1"
+   },
+   {
+    "ar": "وكيف بتحكي: ما تحمل هم؟",
+    "lat": "W kif bte7ki: ma te7mel hamm?",
+    "show": "ما تحمل هم",
+    "answer": "sent"
+   }
+  ],
+  "cold_tr": "ما تقلق، الامتحان كان زي شربة المي!"
+ }
+}

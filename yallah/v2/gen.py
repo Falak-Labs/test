@@ -125,7 +125,39 @@ def situation(L, loc, quiz=None):
     return m.B, word, m.segs
 
 
-KINDS = {"situation": situation}
+def hardword(L, loc, quiz=None):
+    """The hard word of the day: a real line with the word in it, a hook, the word itself straight away (the answer
+    comes early), then the word in phrases the viewer can use, the first line again, a quiz, follow."""
+    m = Maker(L, loc)
+    m.cold()
+    word = m.word()
+    for k, (le, ld) in enumerate(zip(m.E["lines"], m.D["lines"])):
+        m.sentence(k, le, ld)
+    m.listen()
+    m.quiz(keep=quiz)
+    m.cta()
+    return m.B, word, m.segs
+
+
+def expression(L, loc, quiz=None):
+    """The expression of the day: it is heard in a real line, the host says what it does NOT mean and then what it
+    means (with the expression kept on screen), phrases with it, the hard word, the first line again, a quiz, follow."""
+    m = Maker(L, loc)
+    m.cold()
+    x = m.E["expr"]
+    for tid, banner in (("x1", m.LB.get("literal")), ("x2", m.D.get("means_banner") or m.LB.get("meaning"))):
+        if tid in m.D:
+            m.y(tid, m.D[tid], "note", scene="talk", seg=-1, en=x["en"], hot=x.get("hot", []), pre=0.35, banner=banner)
+    for k, (le, ld) in enumerate(zip(m.E["lines"], m.D["lines"])):
+        m.sentence(k, le, ld)
+    word = m.word()
+    m.listen()
+    m.quiz(keep=quiz)
+    m.cta()
+    return m.B, word, m.segs
+
+
+KINDS = {"situation": situation, "word": hardword, "expression": expression}
 
 
 def script(lid, loc, quiz=None):
