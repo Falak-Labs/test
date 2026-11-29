@@ -8040,3 +8040,46 @@ Checked, nothing new
   Newengen's and Gelato's pages (all here); YouTube's Shorts features gave the Made on YouTube 2026 pages again; the
   free AI video lists (aumiqx, Scrimba, Krea, Dreamina, WaveSpeed, Atlas Cloud's paid Seedance 2.5 Flash offer) are
   all here.
+
+## 2026-11-28 20:00 PT (hourly runner, cloud run)
+
+- Build 118, the King Fahd Causeway, how it was built (new to these notes; the web-fetch agent read Wikipedia, Creamer
+  Media, Click Petróleo e Gás and the ACI abstract this hour; used in causeway-A/B): the seven embankments are "in the
+  gulf's shallower water" (Wikipedia), and Creamer Media's project entry of Sep 9 2011 (on the causeway's upgrade) gives
+  "7 770 000 m3 of sand for embankments and 3 140 000 m3 of rock for embankments" (check that these are the 1980s
+  figures, not the upgrade's): about 10.9 million m3 together, which explains Saudipedia's "11 million m" (cubic
+  metres) noted on Nov 28, while Road Traffic Technology's "five million tons of rock" is a weight. Wikipedia: the
+  longest span is 150 m and the last box-girder span went in on 11 April 1985 (Structurae's date); 23 m wide and
+  350,000 m3 of concrete (Wikipedia and Creamer Media). Why some stretches are bridges, only on Click Petróleo e Gás (a
+  Brazilian news portal, lower reliability): "Shallow areas received embankments, while channels and deeper points were
+  overcome by bridges supported by pillars", placed "where it was necessary to preserve water circulation or maintain
+  passages for certain vessels"; "Stone coverings were used to reduce this wear" (waves, currents, erosion); "Pre-produced
+  segments were used in the bridge decks". Check those against a primary source before a script line leans on them; no
+  page read gives the ship clearance, the water depths or how the segments were lifted. The ACI abstract (SP-109, 1988):
+  "Phase II includes long term investigations on concrete specimens exposed to submerged, tidal, and atmospheric zones of
+  the Arabian Gulf" (the picture for B1).
+  [Wikipedia](https://en.wikipedia.org/wiki/King_Fahd_Causeway),
+  [Creamer Media, Sep 9 2011](https://newsletter.en.creamermedia.com/article/king-fahd-causeway-upgrade-saudi-arabia-and-bahrain-2011-09-09),
+  [Click Petróleo e Gás](https://en.clickpetroleoegas.com.br/instead-of-crossing-the-sea-only-by-boat-or-plane-engineers-built-the-king-fahd-causeway-with-25-kilometers-five-bridges-seven-embankments-a-ctl01/),
+  [ACI SP-109, 1988](https://concrete.org/publications/internationalconcreteabstractsportal/m/details/id/3308)
+- PICRYL, a public-domain search engine (new to these notes): "a search engine for public domain images, documents,
+  music, and videos, with over 5 million public domain images", drawing "on a number of digitized public domain media
+  sites, including Europeana"; "All content is free for commercial and non-commercial use, copyright free and with no
+  attribution required" (Europeana's page about it). Its own terms page did not open for the fetch, so read each item's
+  source and rights line before use. For us: old construction photos of bridges, machines and factories for lines 12-13.
+  [Europeana Pro, PICRYL](https://pro.europeana.eu/data/picryl), [PICRYL terms](https://picryl.com/terms) (not read)
+- TikTok in November 2026 (Clipchamp, "Updated November 20, 2026"; new to these notes): three new trends, the "'You spin
+  me around' dance trend" (a remix of an Alvin and the Chipmunks song), the "'Be the good' trend" (a warm score under a
+  mischievous act) and the "'Housewife POV' trend" (a Tate McRae audio); none is about science or making things. Only the
+  "Be the good" shape carries over: a B6 tag joke played under warm music instead of the storm bed (the trend sounds
+  themselves are commercial songs: not in our mixes).
+  [Clipchamp, TikTok trends and challenges](https://clipchamp.com/en/blog/tiktok-trends-challenges/)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the search gave the same pages again (33-day, 14-day and 7-day bonus, 4K 11-day, plan-change,
+  Indie Hackers' OpenArt guide), plus a Higgsfield blog page "best 5 platforms seedance 2 5 2026" (not read): no
+  extension found, so midnight PT tonight still ends free Seedance video.
+- Year-ahead reports: TikTok Next 2027 and Pinterest Predicts 2027 are not out yet (the searches return the 2026
+  editions, already here); YouTube Shorts news gave the Made on YouTube 2026 pages again; Shopify's TikTok trends page is
+  dated Aug 27 2026; the free AI video lists (Scrimba, aumiqx, Dreamina, Atlas Cloud, invideo's 7-day offer, dev.to) are
+  all here.

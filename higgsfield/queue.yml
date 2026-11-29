@@ -2166,3 +2166,73 @@ jobs:
       lawn watching, wide aerial. Shot 6 (25-30 s): funny slow motion, a sleepy ginger cat wakes on a sofa and stretches
       its front legs and back out longer and longer until its paws push a cup of tea and the TV remote off the far end
       of the sofa, a dog watching.
+  - id: causeway-A
+    build: 118
+    kit: causeway
+    # Added Nov 28 20:05 PT by the hourly runner (cloud) with no job left todo: the Build-It evening run of Nov 28 took
+    # builds 115-117 and set towercrane-A/B and akashi-A/B to skipped, so 118 is the next LINEUP idea with no pair and no
+    # taken mark (117, float glass, is taken). Free Seedance video ends at midnight PT tonight: these two can only run on
+    # a Chrome run before then; from Nov 29 they stay as written prompts (no video jobs), for whatever free video source
+    # comes next. Facts from ideas.md (Nov 28 entry on build 118 and this run's 20:00 entry; Wikipedia, Creamer Media,
+    # Click Petroleo e Gas and the ACI abstract read again this hour). A1: about 25 km over the sea (every page);
+    # "embankment No. 4", "a total area of 660,000 square metres", with "two 65-metre-high (213 ft) tower restaurants"
+    # (Wikipedia). A2: Bahrain is an island; before 1986 the trip meant "vessels and flights" (Click, a lower-reliability
+    # page). A3: "seven embankments in the gulf's shallower water" (Wikipedia), built of "7 770 000 m3 of sand" and
+    # "3 140 000 m3 of rock" (Creamer Media). A4 (ours, fixed by A5): a solid wall stops the boats and the sea's flow;
+    # bridges went "where it was necessary to preserve water circulation or maintain passages for certain vessels" (Click
+    # only: check before a line says so). A5: "five bridges, totalling 12.43km" (Road Traffic Technology) on "536 concrete
+    # pylons" (Wikipedia), decks of "pre-produced segments" (Click), the last box-girder span placed on 11 April 1985
+    # (Structurae, Wikipedia), longest span 150 m (Wikipedia); how the segments were lifted is ours. A6 (ours, fixed by
+    # B1): what a hot, salty sea does to ordinary concrete and its steel ("Salinity represents one of the main challenges",
+    # Click); no page read says the causeway's pillars rusted. No flags, emblems, uniforms, portraits, logos or writing; no
+    # faces: people only from behind; the border only as plain booths.
+    status: todo
+    file: buildit-causeway-sdA.mp4
+    shots: >-
+      Shot 1 (0-5 s): golden-hour aerial over a shallow turquoise sea, a long straight road crosses the water to
+      the horizon on low bridges and rock embankments, and in the middle of the sea sits a flat man-made island
+      with two tall slender towers, slow push-in. Shot 2 (5-10 s): a wide shallow sea between a desert coast and a
+      low green island on the horizon, no road between them, a small ferry with a few cars crosses slowly in the
+      heat haze, wide aerial. Shot 3 (10-15 s): time-lapse, dump trucks seen from behind tip sand and grey
+      boulders off the end of a long new embankment growing out across the shallow sea, a dredger pumping sand
+      beside it, wide view. Shot 4 (15-20 s): a small fishing boat with two fishermen seen from behind stops at a
+      solid rock embankment that cuts the sea in two, the water on their side still and murky green, gulls
+      circling, wide view. Shot 5 (20-25 s): the embankment ends and a concrete bridge on thick round pillars
+      carries the road over a deep blue channel, a huge precast concrete box segment is lowered into the last gap
+      of the deck as a fishing boat passes under, wide aerial. Shot 6 (25-30 s): close-up at the waterline of a
+      concrete pillar in a hot salty sea, the tide rising and falling, white salt crust drying in the blazing sun,
+      then a crack opens and orange rust bleeds out from the steel inside, slow push-in.
+  - id: causeway-B
+    build: 118
+    kit: causeway
+    # Facts: B1 (fixes A6): "Concrete durability considerations for the causeway are outlined in selection of concrete
+    # materials and mixes", and "long term investigations on concrete specimens exposed to submerged, tidal, and
+    # atmospheric zones of the Arabian Gulf" (ACI SP-109 abstract, 1988); the racks in the shot are ours (no picture of
+    # them read). B2 (ours, fixed by B3): in the middle of the sea there is no land for the border stop. B3: embankment
+    # No. 4 made into an island of "660,000 square metres", "the west side designated as Saudi Arabian and the east as
+    # Bahraini", with "two Coast Guard towers and two 65-metre-high (213 ft) tower restaurants" (Wikipedia); how it grows
+    # in the shot is ours. B4 teases build 119, Velcro: after a 1941 walk (WIPO, NIHF, Wikipedia) George de Mestral saw
+    # under a microscope that "the burr had tiny hooks all over it that were able to hold tightly to the fabric loops in
+    # his clothing or strands of hair in animal fur" (Lemelson-MIT); no brand name or logo. B5: "about 45,000 vehicles a
+    # day that increases to about 60,000 vehicles during weekends" (Road Traffic Technology, undated; Wikipedia's 2010
+    # figure is 25,104 a day) and a record "about 136,498" travellers on 4 March 2023 (Saudipedia); opened 26 November
+    # 1986 (Wikipedia; Structurae says 25 November): script "November 1986". B6 (ours): a cushion causeway across a living
+    # room. Line 12: "25 KM" or "536 PILLARS". Line 13 still: an AI picture (Commons has a category for the causeway,
+    # licences not checked). Leave out the cost and the steel tonnage (the pages disagree). No flags, emblems, uniforms,
+    # logos or writing; no faces.
+    status: todo
+    file: buildit-causeway-sdB.mp4
+    shots: >-
+      Shot 1 (0-5 s): on a steel test platform in a hot sea, grey concrete test blocks hang on racks at three
+      levels, under the water, in the splash of the tide and in the dry air, an engineer seen from behind lifts
+      one out to check it, close-up. Shot 2 (5-10 s): on a long narrow road over the open sea a line of cars stops
+      nose to tail with nowhere to pull over, water on both sides, heat haze over the asphalt, wide view. Shot 3
+      (10-15 s): time-lapse, in the middle of the sea a wide rock embankment spreads into a flat man-made island,
+      rows of plain booths appear on it, two tall slender towers with round tops rise in the middle and cars flow
+      through, wide aerial. Shot 4 (15-20 s): macro after a mountain walk, a spiky green burr caught in a dog's
+      fur and a wool sleeve, the camera zooms in until hundreds of tiny hooks appear, each caught in a little loop
+      of thread, slow push-in. Shot 5 (20-25 s): a weekend evening at sunset, an endless river of headlights
+      crosses the long sea road and fills the booths on the middle island, the two towers lit up, people seen from
+      behind on a viewing deck in one tower watching, wide aerial. Shot 6 (25-30 s): funny slow motion, a man seen
+      from behind with a big bowl of popcorn crosses a living room on a path of sofa cushions laid like a road
+      over the sea, the last cushion slides away and popcorn flies everywhere, a cat on the sofa watching.
