@@ -8,6 +8,33 @@
    "dueAt": "2026-11-30T14:00:00.000Z",
    "mode": "customScheduled",
    "created": "2026-11-28T20:56:07+00:00"
+  },
+  "en.instagram": {
+   "id": "6b0ba57e64285fb3375fe7b4",
+   "channel": "6af2b48e62b70b94b0ddc2f3",
+   "service": "instagram",
+   "status": "scheduled",
+   "dueAt": "2026-11-30T19:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-11-29T04:09:28+00:00"
+  },
+  "en.tiktok": {
+   "id": "6b0ba57f64285fb3375fe7df",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-11-30T19:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-11-29T04:09:28+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b0ba5806deb644351031ac5",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-11-30T14:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-11-29T04:09:28+00:00"
   }
  }
 }
