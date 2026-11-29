@@ -8083,3 +8083,57 @@ Checked, nothing new
   editions, already here); YouTube Shorts news gave the Made on YouTube 2026 pages again; Shopify's TikTok trends page is
   dated Aug 27 2026; the free AI video lists (Scrimba, aumiqx, Dreamina, Atlas Cloud, invideo's 7-day offer, dev.to) are
   all here.
+
+## 2026-11-28 21:00 PT (hourly runner, cloud run)
+
+- Build 119, Velcro, how it holds and how it caught on (new to these notes; the web-fetch agent read McGill OSS, the
+  maker's own blog, Live Science and History.com this hour, but not Wikipedia's hook-and-loop page, whose fetch was
+  refused; used in velcro-A/B). How it holds, from the maker (Feb 23 2023, modified Apr 21 2025): "a series of woven
+  or extruded hooks that connect to textile-based loops"; "Shear strength is defined by sliding the hook and loop
+  apart from each other in opposing directions" and "Peel is the force applied to the fastener as defined by
+  disengaging the loops from each individual row of hooks", with sample figures of "12 PSI" in shear against "4.2 PIW"
+  (pounds per inch of width) in peel: why it will not slide apart yet peels open row by row, with the rip (the figures
+  are examples in the definitions, not a product's rating: no stat line from them). Wear: cycle life is "how many
+  times" it opens and closes "before it loses 50% of its initial closure strength", "thousands of cycles" (the maker);
+  "usable thousands of times (tens of thousands if it's made of stronger materials like Teflon)", "weight ratings up
+  to 120 kg for some of its products", and wet, it "will absorb water and grow mold" (McGill, May 21 2019). How it was
+  made: "He designed a loom to make loops and then trimmed the tops off some with scissors to create the hooks"; "they
+  used cotton, but it wore out too quickly", then "nylon was durable" (History.com, upd. Sep 1 2026). How it caught
+  on: "the source of much ridicule", it "came in few colors and often looked quite ugly" (Live Science, undated); sold
+  as a "zipperless zipper" it "failed to gain mainstream popularity due to its less than ideal appearance", and
+  "NASA's use of Velcro in space suit designs prompted skiers to begin to utilize it, followed by Scuba divers and
+  children's clothing makers" (McGill); it "caught NASA's eye in the early 1960s" and "the skiing and scuba industries
+  quickly picked up on it" (History.com); "In the 1960s, Apollo astronauts used Velcro to secure all manner of devices
+  in space for easy retrieval", children's shoes "Starting in 1968", and "more than 60 million yards of Velcro per
+  year during de Mestral's lifetime" (Live Science, which gives the walk as 1948 against 1941 on four pages: script
+  1941). The Smithsonian's Apollo 11 meal packages list "Exterior: 4-ply laminate film, aluminized Mylar, velcro"
+  ("Transferred from the National Aeronautics and Space Administration"), but their images say "Usage conditions
+  apply": a fact for B3, not a free still. Left out: the Army's 2004 complaints about the noise and dust (Live
+  Science; military), and the shoe brands.
+  [Velcro company blog, Feb 23 2023](https://www.velcro.com/news-and-blog/2023/02/how-do-velcro-brand-fasteners-work/),
+  [McGill OSS, May 21 2019](https://mcgill.ca/oss/article/under-microscope-velcro),
+  [Live Science](https://www.livescience.com/34572-velcro.html),
+  [History.com, upd. Sep 1 2026](https://www.history.com/articles/velcro-invention),
+  [Smithsonian NASM, Apollo 11 meal package](https://airandspace.si.edu/collection-objects/space-food-meal-package-day-3-meal-c-apollo-11-blue/nasm_A19860447000)
+- Higgsfield, a lead on video after tonight (new to these notes): the blog page "Seedance 2.5 on Higgsfield" (Aug 6
+  2026, "Updated Nov 10, 2026", "Prices verified in November 2026") gives no end date and no extension past Nov 28,
+  but says "Unlimited access now runs 33 days on Seedance 2.5, with exact duration and per-clip second limits varying
+  by plan" and "Some plans add unlimited Seedance 2.0 on top, up to 1080p, available on Ultra monthly and on Plus,
+  Max, and Ultra annual". The owner is on annual Plus, but on Nov 23 the site showed the UNLIMITED badge on Seedance
+  2.5 only (HIGGSFIELD.md rule 3), and the pricing page of October lists no video model in Plus's 365-day set (the Nov
+  26 03:00 entry). So the first chat with Chrome after midnight should look, without generating, at the video model list for
+  an UNLIMITED badge on Seedance 2.0 and at Manage Account > Subscription > "Active unlimited models" (the Nov 23
+  21:55 to-do), and tell the owner what it sees: from Nov 29 no video job starts without his word.
+  [Higgsfield blog, upd. Nov 10 2026](https://higgsfield.ai/blog/seedance-2-5-on-higgsfield-2026)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the search gave the same pages again (33-day, 7-day bonus, 14-day, 4K 11-day, plan-change,
+  best-5-platforms, design-offset, Indie Hackers' OpenArt guide, trak.in, Dreamina's Seedance 2.5 pricing), plus the
+  old "Seedance 2.5 coming soon" launch page (not read): midnight PT tonight still ends free Seedance 2.5 video.
+- Trends: Year on TikTok 2026 is not out (the searches give TikTok Next 2026 and Year on TikTok 2025); this week's
+  TikTok trend pages (Virlo's November page, SocialPilot, Gelato, Kapwing, Newengen, Clipchamp, Exploding Topics,
+  SocialBee, Hootsuite) are all here; YouTube Shorts news gave the Made on YouTube 2026 pages again; Physics Today's
+  "TikTok your science" feature looks to be from 2022 (not read).
+- Free sources: the free AI video lists (Freepik/Magnific, Renderforest, Atlas Cloud) and the public-domain footage
+  lists (CyberLink, Coverr, the Public Domain Review, ProVideo Coalition) are here; pollo.ai's list and AIVideoFree's
+  relaunch release (Macau Business) are vendor pages, not read.

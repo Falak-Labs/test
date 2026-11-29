@@ -2236,3 +2236,71 @@ jobs:
       behind on a viewing deck in one tower watching, wide aerial. Shot 6 (25-30 s): funny slow motion, a man seen
       from behind with a big bowl of popcorn crosses a living room on a path of sofa cushions laid like a road
       over the sea, the last cushion slides away and popcorn flies everywhere, a cat on the sofa watching.
+  - id: velcro-A
+    build: 119
+    kit: velcro
+    # Added Nov 28 21:15 PT by the hourly runner (cloud) with only 2 jobs todo (causeway-A/B): 119 is the next LINEUP
+    # idea with no pair and no taken mark. Free Seedance video ends at midnight PT tonight: these two can only run on a
+    # Chrome run before then; from Nov 29 they stay as written prompts (no video jobs), for whatever free video source
+    # comes next. Facts from ideas.md (Nov 27 entry on build 119, the Nov 28 patent entry, and this run's 21:00 entry:
+    # McGill OSS, the fastener maker's own blog, Live Science and History.com read this hour). A1 (echoes causeway-B4):
+    # under a microscope "the burr had tiny hooks all over it that were able to hold tightly to the fabric loops in his
+    # clothing or strands of hair in animal fur" (Lemelson-MIT). A2: the walk was in 1941 (WIPO, NIHF, Wikipedia,
+    # McGill: "first conceptualized Velcro in 1941 after examining the burrs"; Live Science says 1948: script 1941), in
+    # "the mountains" (the Jura per WIPO, the Alps per Wikipedia), the dog "an Irish Pointer" (NIHF only). A3: "woven or
+    # extruded hooks that connect to textile-based loops" (the maker's blog, Feb 2023). A4: "they used cotton, but it
+    # wore out too quickly" (History.com; Wikipedia: "the cotton wore out quickly"). A5: nylon "forms hooks that were
+    # perfect for the hook side of the fastener when sewn under hot infrared light" (Wikipedia), "nylon was durable"
+    # (History.com). A6 (ours, fixed by B1): a loop cannot catch a loop. The word "strip" is kept out of the prompts
+    # (safety filter). No brand names, logos or writing; no faces: people only from behind, hands.
+    status: todo
+    file: buildit-velcro-sdA.mp4
+    shots: >-
+      Shot 1 (0-5 s): extreme macro after a mountain walk, a spiky brown burr caught in a dog's coat, the camera pushes
+      in until hundreds of tiny hooks appear on its spines, each one gripping a single hair or a loop of wool thread,
+      slow push-in. Shot 2 (5-10 s): 1941, a wild mountain meadow of tall burdock plants at dusk, a man in a wool jacket
+      and his pointer dog walk out of it seen from behind, the dog's coat and his trousers covered in hundreds of burrs,
+      wide view. Shot 3 (10-15 s): two narrow bands of fabric tape on a workbench under a lamp, one covered in tiny
+      stiff hooks and one in soft little loops, a hand presses them together and they grab tight, macro. Shot 4 (15-20
+      s): a band of soft cotton hooks on a coat is pulled open and pressed shut again and again, the little hooks bend
+      flat and fray until it lets go by itself and the coat flap droops open, close-up. Shot 5 (20-25 s): in a 1950s
+      weaving workshop, shiny nylon thread is woven into rows of tiny loops over thin metal bars and slides under
+      glowing red infrared lamps, the loops setting stiff and shiny, close-up. Shot 6 (25-30 s): a canvas bag held shut
+      by two bands of tape that both carry only soft nylon loops, the flap springs open as a hand lifts the bag and
+      apples tumble out across a wooden floor, close-up.
+  - id: velcro-B
+    build: 119
+    kit: velcro
+    # Facts: B1 (fixes A6): "He designed a loom to make loops and then trimmed the tops off some with scissors to create
+    # the hooks" (History.com, Sep 1 2026; Wikipedia: "a pair of shears"); the US patent US2717437 (filed 1952, granted
+    # Sep 13 1955) draws loops formed on heated bars, then cut (ideas.md Nov 28). B2 (fixed by B3): it was "the source
+    # of much ridicule" and "often looked quite ugly" (Live Science); sold as a "zipperless zipper" it "failed to gain
+    # mainstream popularity due to its less than ideal appearance" (McGill). B3: it "caught NASA's eye in the early
+    # 1960s" (History.com); "In the 1960s, Apollo astronauts used Velcro to secure all manner of devices in space for
+    # easy retrieval" (Live Science); "approximately 3,300 square inches" on Apollo 11 (WIPO). B4 teases build 120,
+    # Table Mountain's rotating cable car: round cars "with revolving floors" (the cableway's blog), "a 360-degree view"
+    # (its media kit), a 3,000-litre water tank in the base "used as ballast in windy conditions" (blog; ideas.md Nov
+    # 27). B5: "NASA's use of Velcro in space suit designs prompted skiers to begin to utilize it, followed by Scuba
+    # divers and children's clothing makers" (McGill; History.com: "the skiing and scuba industries quickly picked up on
+    # it"); children's shoes "Starting in 1968" and "more than 60 million yards of Velcro per year during de Mestral's
+    # lifetime" (Live Science; the shoe brands left out). B6 (ours): the rip is the hooks letting go one row at a time
+    # ("Peel is the force applied to the fastener as defined by disengaging the loops from each individual row of
+    # hooks", the maker's blog). Line 12: "1941" or "3,300 SQ IN". Line 13 still: Fig. 1 of US2717437 (the USPTO rule of
+    # ideas.md Nov 23 22:56) or an AI picture. Leave out the Army's noise complaints (Live Science, 2004). No brand
+    # names, logos or writing; no faces.
+    status: todo
+    file: buildit-velcro-sdB.mp4
+    shots: >-
+      Shot 1 (0-5 s): macro, small scissors snip the top off every stiff nylon loop on one band of tape, leaving rows of
+      tiny J-shaped hooks, then the band is pressed onto soft loops and locks tight, close-up. Shot 2 (5-10 s): a 1950s
+      clothing shop, an elegant coat on a rack has a rough grey fuzzy band where its buttons should be, a shopper's
+      gloved hand touches the scratchy band, pulls away and pushes the coat back along the rack, close-up. Shot 3 (10-15
+      s): inside a cramped 1960s spacecraft cabin in zero gravity, a pen, a food pouch and a checklist drift in the air,
+      a gloved hand presses each one onto a small fuzzy patch on the wall and they stay put, close-up. Shot 4 (15-20 s):
+      a round cable car with big windows glides up a steel cable toward the sheer cliffs of a flat-topped mountain above
+      a city and a bay, passengers seen from behind slowly turning past the windows as its floor revolves, golden hour,
+      slow aerial orbit. Shot 5 (20-25 s): a bright ski slope in falling snow, skiers seen from behind press shut the
+      hook-and-loop straps on their gloves and boots with one hand and push off downhill, a crowd at the lodge watching,
+      wide view. Shot 6 (25-30 s): funny slow motion, in a silent library a man seen from behind very slowly peels open
+      the hook-and-loop flap of his wallet, it rips loudly anyway and a cat asleep on the next chair leaps straight up,
+      papers flying.
