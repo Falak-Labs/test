@@ -2634,6 +2634,9 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
   API upgrade, or fewer posts a day until the reset).
 - LINEUP: 109-111 taken; 118 the King Fahd Causeway, 119 Velcro, 120 Table Mountain's rotating cable car appended (nine
   entries ahead of 111: 112-120).
+- Check-in 15:30Z Nov 29 (07:31 PT Sun, trig_01LQ3CoRmeEGZ6qq8sqJwb1d): all twelve Instagram + TikTok targets of 109-111
+  are on Buffer at their Sun Nov 29 PT slots (added by the pushes of Nov 28); nothing waits or failed, nothing
+  dispatched, no notification. Allowance at the 04:09Z Nov 29 posting run: Arabic 7, English 75.
 
 ## Nov 28 2026 (midday run, 11:23 PT): 112 the Sydney Harbour Bridge, 113 Formula Rossa, 114 an aluminum soda can (v2; post Mon Nov 30 PT)
 - TODAY Sat Nov 28 PT, TOMORROW Sun Nov 29 PT, but Sunday already carries six builds (106-111), so 112-114 take Monday's
