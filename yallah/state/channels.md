@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-11-28T03:25:52+00:00
+# Yallah Say Buffer channels, checked 2026-11-29T03:26:45+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -54,12 +54,18 @@
 - ep20 ma.tiktok: sent, sent 2026-11-27T18:34:06.699Z, https://tiktok.com/@yallah.say/video/7712920824872848653
 - ep21 ma.instagram: sent, sent 2026-11-27T21:32:10.544Z, https://www.instagram.com/reel/DgQppg5hmAj/
 - ep21 ma.tiktok: sent, sent 2026-11-27T21:33:42.016Z, https://tiktok.com/@yallah.say/video/7712967376236547341
-- ep22 ma.instagram: scheduled, due 2026-11-28T13:01:33.000Z
-- ep22 ma.tiktok: scheduled, due 2026-11-28T13:01:03.000Z
-- ep23 ma.instagram: scheduled, due 2026-11-28T18:30:07.000Z
-- ep23 ma.tiktok: scheduled, due 2026-11-28T18:32:36.000Z
-- ep24 ma.instagram: scheduled, due 2026-11-28T21:31:37.000Z
-- ep24 ma.tiktok: scheduled, due 2026-11-28T21:31:12.000Z
+- ep22 ma.instagram: sent, sent 2026-11-28T13:05:45.652Z, https://www.instagram.com/reel/DgSUezsB3o9/
+- ep22 ma.tiktok: sent, sent 2026-11-28T13:05:01.530Z, https://tiktok.com/@yallah.say/video/7713207217683451149
+- ep23 ma.instagram: sent, sent 2026-11-28T18:35:49.369Z, https://www.instagram.com/reel/DgS6Es3OWDg/
+- ep23 ma.tiktok: sent, sent 2026-11-28T18:34:26.585Z, https://tiktok.com/@yallah.say/video/7713292015710113038
+- ep24 ma.instagram: sent, sent 2026-11-28T21:32:44.575Z, https://www.instagram.com/reel/DgTOhnBBsDP/
+- ep24 ma.tiktok: sent, sent 2026-11-28T21:32:57.390Z, https://tiktok.com/@yallah.say/video/7713338057398734093
+- ep25 ma.instagram: scheduled, due 2026-11-29T13:01:28.000Z
+- ep25 ma.tiktok: scheduled, due 2026-11-29T13:00:08.000Z
+- ep26 ma.instagram: scheduled, due 2026-11-29T18:30:56.000Z
+- ep26 ma.tiktok: scheduled, due 2026-11-29T18:32:44.000Z
+- ep27 ma.instagram: scheduled, due 2026-11-29T21:32:17.000Z
+- ep27 ma.tiktok: scheduled, due 2026-11-29T21:30:17.000Z
 - pa: Buffer sees youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
 - pa.youtube: will post to Yalla Say 🇵🇸
 - pa.instagram: will post to yallahsaypa
@@ -114,9 +120,15 @@
 - ep20 pa.tiktok: sent, sent 2026-11-27T16:08:33.270Z, https://tiktok.com/@yallahsaypa/video/7712883534314179853
 - ep21 pa.instagram: sent, sent 2026-11-27T19:07:52.578Z, https://www.instagram.com/reel/DgQZFhmBSg1/
 - ep21 pa.tiktok: sent, sent 2026-11-27T19:06:35.343Z, https://tiktok.com/@yallahsaypa/video/7712929459862621454
-- ep22 pa.instagram: scheduled, due 2026-11-28T11:32:46.000Z
-- ep22 pa.tiktok: scheduled, due 2026-11-28T11:30:47.000Z
-- ep23 pa.instagram: scheduled, due 2026-11-28T16:00:05.000Z
-- ep23 pa.tiktok: scheduled, due 2026-11-28T16:02:03.000Z
-- ep24 pa.instagram: scheduled, due 2026-11-28T19:00:59.000Z
-- ep24 pa.tiktok: scheduled, due 2026-11-28T19:00:11.000Z
+- ep22 pa.instagram: sent, sent 2026-11-28T11:33:57.949Z, https://www.instagram.com/reel/DgSKARmtwYg/
+- ep22 pa.tiktok: sent, sent 2026-11-28T11:33:01.207Z, https://tiktok.com/@yallahsaypa/video/7713183454485171469
+- ep23 pa.instagram: sent, sent 2026-11-28T16:07:44.417Z, https://www.instagram.com/reel/DgSpV_6t4wi/
+- ep23 pa.tiktok: sent, sent 2026-11-28T16:06:51.148Z, https://tiktok.com/@yallahsaypa/video/7713254143657381151
+- ep24 pa.instagram: sent, sent 2026-11-28T19:06:00.943Z, https://www.instagram.com/reel/DgS9vTKh-FA/
+- ep24 pa.tiktok: sent, sent 2026-11-28T19:04:41.086Z, https://tiktok.com/@yallahsaypa/video/7713299945180253454
+- ep25 pa.instagram: scheduled, due 2026-11-29T11:30:29.000Z
+- ep25 pa.tiktok: scheduled, due 2026-11-29T11:30:14.000Z
+- ep26 pa.instagram: scheduled, due 2026-11-29T16:00:45.000Z
+- ep26 pa.tiktok: scheduled, due 2026-11-29T16:02:37.000Z
+- ep27 pa.instagram: scheduled, due 2026-11-29T19:01:30.000Z
+- ep27 pa.tiktok: scheduled, due 2026-11-29T19:02:55.000Z
