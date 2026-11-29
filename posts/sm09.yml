@@ -1,0 +1,40 @@
+episode: sm09                     # Survival Mode 9: You vs a Bad Day (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-11-30
+video:
+  en: media/sm09-en.mp4
+  ar: media/sm09-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm09 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Nov 29: Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-11-30T20:15:00Z"      # 12:15 PT Mon Nov 30; the full video goes public on YouTube at 10:00 PT
+  title: "It Gets Hot by Freezing 🧊🔥 Survival Mode: You vs a Bad Day"
+  text: |
+    No fire. No kitchen. No guard. ⛈️
+    Level 1: 6 AM. Frozen fingers and no fire in your pocket, so you click a little disc in a pouch of salty liquid, one crystal starts, and the rest follow like dominoes: fifty four degrees.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the cold, the hunger, the drop or the wrong key? 👇
+  tags:
+    tiktok: "#survival #engineering #handwarmer #howitworks #learnontiktok"
+    instagram: "#survival #engineering #handwarmer #howitworks #winter"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-11-30T18:30:00Z"      # 10:30 PT Mon Nov 30 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "كيس يسخن لأنه يتجمد 🧊🔥 طور البقاء: أنت ضد يوم صعب"
+  text:
+    default: |
+      بدون نار. بدون مطبخ. بدون حارس. ⛈️
+      المرحلة الأولى: السادسة صباحًا. أصابعك متجمدة ولا نار في جيبك، فتضغط قرصًا صغيرًا في كيس فيه سائل مالح، فتبدأ بلورة واحدة وتتبعها البقية مثل الدومينو: أربع وخمسون درجة.
+      ينتظرك ثلاثة زعماء آخرون. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      من كان سيهزمك أولًا: البرد، الجوع، السقوط أم المفتاح الخطأ؟ 👇
+    tiktok: |
+      بدون نار. بدون مطبخ. بدون حارس. ⛈️
+      المرحلة الأولى: السادسة صباحًا. أصابعك متجمدة ولا نار في جيبك، فتضغط قرصًا صغيرًا في كيس فيه سائل مالح، فتبدأ بلورة واحدة وتتبعها البقية مثل الدومينو: أربع وخمسون درجة.
+      ينتظرك ثلاثة زعماء آخرون في الحلقة الكاملة.
+      من كان سيهزمك أولًا: البرد، الجوع، السقوط أم المفتاح الخطأ؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #مدفأة_اليد #الشتاء #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #مدفأة_اليد #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

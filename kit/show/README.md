@@ -4,6 +4,13 @@
 > STYLE v4", rules 2-4: no audio tags, no slang, a calm narrator who explains in full plain sentences, and simple Arabic
 > everyone understands (not Saudi dialect). The voices come from voices.yml (Miles and Mansour, normal speed). Keep one
 > light line of humour at the end; no laughing.
+> `specs/sm09.yml` is the first episode written this way: copy its lines (`series/sm09_lines*.txt`), its `en:` / `ar:`
+> blocks and its closing lines, kit `survivalpromov4` (the same three lines read by Miles and, in simple Arabic, by
+> Mansour: `promo: survivalpromov4` in BOTH blocks, with `or_boss: "وإلا سيفوز الزعيم"` and `next: "العالم القادم قريب"`).
+> Voice call under v4: `voice.yml` with kit `<id>`, langs `en,ar` and NO `model` input. scripts/make_voices.py then
+> records the show's lines at normal speed (tempo 1.0, not the builds' x1.1) for as long as voices.yml carries min/max.
+> Where sections 1 to 3 below still speak of Saudi dialect, audio tags, J. Ballen or `survivalpromosa` / `survivalpromob`,
+> this note wins. Until the stock holds four v4 builds (118 on), the levels still play the older voices.
 
 
 The owner, Nov 21 2026: "daily 4 mins videos for yt 'ar & en' plus the min short", and "the one you post on ig and tk
@@ -26,18 +33,24 @@ lines read by J. Ballen: copy its `en:` and `ar:` blocks), `specs/sm06.yml` You 
 barrier), `specs/sm07.yml` You vs Chores (dishwasher, washer, fridge, vacuum; the first whose worlds are rooms of a
 house, not places on a map), `specs/sm08.yml` You vs Impossible (jeddahtower, museum, albahar, rainvortex; the first
 whose four builds are eleven_v4 ones, so J. Ballen reads the whole English cut and the Arabic lines carry audio tags:
-copy its lines and its voice call for any episode made only of builds 96 on). Never reuse a build.
+copy its lines and its voice call for any episode made only of builds 96 on), `specs/sm09.yml` You vs a Bad Day
+(handwarmer, noodles, bubblewrap, pinlock; the first in STYLE v4, and the first whose worlds are times of day: 6 AM,
+lunch time, 5 PM, midnight). Never reuse a build.
 
 Only v2 builds (`look: 2` in episodes.yml) fit: `build_show.py` cuts a build with its scene file `kit/episodes/<kit>.py`
 (the times of its four breaks and fixes, clean pictures for the cold open and the cards). The Seedance builds
 (`look: sd`, every build from 76 on except 96) have no scene file, so the show cannot use them until the builder
-learns to read `kit/episodes/<kit>_sd.json` + the voice file. After sm08 the Mansour group holds 17 v2 builds
-(every build from 96 to 114 was made in the v2 look; hagiasophia is left out: the show rule), and it grows for as long
+learns to read `kit/episodes/<kit>_sd.json` + the voice file. After sm09 the Mansour group holds 19 v2 builds
+(every build from 96 on was made in the v2 look; hagiasophia is left out: the show rule), and it grows for as long
 as the daily builds stay v2. Leave out a build that posts as a build on the episode's own day or later.
-Two kinds of v2 build are in the stock. Builds up to 75 (taipei and petronas are the last two free ones): English by
-Easton, Arabic by Mansour on eleven_multilingual_v2. Builds from 96 on: English by J. Ballen, Arabic by Mansour on
-eleven_v4, lines with [audio tags]; `build_show.py` cuts them the same way (sm08 was the first to use them). Four
-builds of ONE kind give one narrator all through; mix the kinds only when an idea needs it (the two old ones).
+Three kinds of v2 build are in the stock. Builds up to 75 (taipei and petronas are the last two free ones): English by
+Easton, Arabic by Mansour on eleven_multilingual_v2. Builds 96 to 117: English by J. Ballen, Arabic by Mansour on
+eleven_v4, lines with [audio tags], sped up about x1.1; `build_show.py` cuts them the same way (sm08 was the first to
+use them). Builds from 118 on (STYLE v4, the look-3 finish): English by Miles, Arabic by Mansour in simple Arabic, no
+tags, normal speed: the first four of those that share an idea give an episode with one calm narrator all through, the
+show's own lines included (`load_ep` and `chapter_cuts` read builds 118 to 120 in both languages, tried Nov 29; no
+episode has been rendered from them yet, so look at `prep` and the stills first). Four builds of ONE kind give one narrator inside the levels; mix the kinds only when an idea
+needs it.
 
 ## 1. Pick four builds
 - One idea that makes them one fight: an enemy (heat, water, gravity, time, ...) or a place.
@@ -64,7 +77,8 @@ thumbnail) and three `chips` (a number, then a label; numbers and units in Latin
 the big number is drawn with the Latin font). Every number must come from the build's own checked script.
 Per language: `chip`, `ribbon`, `ribbon_icon` (see `layout.ICON`; draw a new icon there when the idea needs one, as
 `rock`, `flat` and `down` were for sm03, `umbrella` for sm05, `shortcut` and `lighthouse` for sm06, `hand` and `broom` for sm07,
-`column` and `tower` (a small skyline) for sm08), `no_icons` (three), `result_label` / `result_value` (the joke row on the
+`column` and `tower` (a small skyline) for sm08, `pot` (a pot on a burner: a kitchen), `shield` (a guard) and `storm`
+(a cloud with a bolt: a bad day) for sm09), `no_icons` (three), `result_label` / `result_value` (the joke row on the
 results card), `emph` (caption words to light up, written exactly as in the line: "والريح", not "الريح") and `cues`.
 `shot` / `still` (seconds into the build; optional, per level or inside `en:` / `ar:` when the two hooks differ): the
 cold open, the thumbnail and the short's boss flashes show each world from `shot`, the level card's backdrop is
@@ -81,6 +95,11 @@ where the machine is small on a dark wall, or the level card turns pale. A pale 
 Arabic level card: a boss name that ends in a letter with a deep tail (ج ح ع ي) runs into the sub line under it, so
 keep that sub shorter than the name (sm06: "الموج" over "كله بحر"); look at the four cards before the long render.
 Dots under the name do the same (sm07: the ي of "الغسيل" and the ب of "الغبار" met a long sub and a shadda in it).
+A deep tail in the MIDDLE of a two-word name counts too (sm09: the ح of "المفتاح الخطأ" came down into "باب واحد · وآلاف
+المفاتيح"; the sub is now "آلاف المفاتيح", which ends before the tail).
+The builds draw their pictures in the upper two thirds of the frame, so a subject that sits mid-frame hides behind the
+thumbnail's title: look for a moment where it is high (sm09: the finger clicking the hand warmer's disc, the fork over
+the noodle cup, the whole front door) and check the cold-open flash with the same `shot`, where the stamp crosses y 700.
 
 Narration, 8 lines in `series/<id>_lines.txt` and `series/<id>_lines_ar_sa.txt`:
 1. Three short sentences ("No boat. No bridge. No dry land."): one icon slams in per sentence.
