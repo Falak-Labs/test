@@ -8266,3 +8266,45 @@ Checked, nothing new
   the results) and Atlas Cloud's guide headed "Seedance 2.5 Flash now 35% off - ends Nov 30" (a discount, not free).
 - The Met's Lewis Hine photographs of the Empire State Building came up (Met 265382 and 265154; the George Eastman
   Museum holds many more): their rights fields were not read, and no Empire State build is in LINEUP.
+
+## 2026-11-29 01:00 PT (hourly runner, cloud run)
+
+- A timely build that brings its own free pictures (new to these notes; a web-fetch agent read four pages): NASA ends
+  Terra's science observations on December 1 2026 (NewSpace Economy, Nov 18; Gulf Today, Nov 19, via WAM; Earthdata's
+  banner "Terra satellite observations to cease on December 1, 2026"), after "a planned six-year mission" that ran
+  "nearly 27" years; then it will "use Terra's remaining propellant to lower its orbit, then switch off all spacecraft
+  systems in January 2027". Why: "aging spacecraft systems and an orbit that has been drifting". NASA's own page
+  (Dec 29 2025, upd. Mar 20 2026) still says February 2027: go by the November pages. Hook facts on NASA's page:
+  launched "Dec. 18, 1999, from Vandenberg Air Force Base"; "705 km (438 mi)" up, crossing at "10:30 AM mean local
+  time"; five instruments (ASTER, CERES, MISR, MOPITT, MODIS); "MISR trains its nine cameras on Earth"; MODIS has
+  "36 spectral bands"; it "outlasted its life expectancy by nearly two decades". No satellite is in LINEUP. Build-It
+  use (our reading): a farewell build this week, with Terra's own MODIS pictures (CC0, next line) as the real thing
+  proving it (line 11); fits the 4-minute show too. Earthdata names VIIRS as the stand-in for MODIS products.
+- NASA Earthdata's terms (new to these notes; the earlier NASA lines are JSC's Gateway and NASA's media page): "no
+  restrictions on the use of these data"; data from NASA-led missions are "licensed as Creative Commons Zero (CC0)"
+  unless marked otherwise, and non-NASA data follow the sponsor's licence; it asks to cite the dataset and to credit
+  NASA as the source, with no implied endorsement. GIBS asks for an acknowledgement that opens "We acknowledge the use
+  of imagery provided by services from NASA's Global Imagery Browse Services (GIBS)" (full sentence on its API page).
+  From-orbit stills: Worldview Snapshots (no account mentioned) takes only MODIS and VIIRS layers, too coarse for a
+  causeway; Worldview itself has the 30 m HLS layer (HLS_S30_Nadir_BRDF_Adjusted_Reflectance, made from Sentinel-2,
+  so add the Copernicus credit, our reading) for a browser run. A cloud run cannot fetch these: the proxy refused
+  wvs.earthdata.nasa.gov (403) this hour, and fetch-media.yml takes only cloudfront.net, higgsfield.ai and higgs.ai
+  (adding a host would be the owner's call).
+  [NewSpace Economy, Nov 18 2026](https://newspaceeconomy.ca/2026/11/18/nasa-terra-science-observations-end-december-2026/),
+  [Gulf Today, Nov 19 2026](https://www.gulftoday.ae/news/2026/11/19/nasa-to-end-terra-satellite-mission-after-27-years-of-earth-observation),
+  [NASA Science, Terra: The End of an Era](https://science.nasa.gov/science-research/earth-science/terra-the-end-of-an-era),
+  [Earthdata, MODIS to VIIRS](https://www.earthdata.nasa.gov/data/alerts-outages/transition-from-modis-viirs),
+  [Earthdata, data use guidance](https://www.earthdata.nasa.gov/learn/use-data/data-use-policy),
+  [Earthdata, GIBS](https://www.earthdata.nasa.gov/gibs),
+  [Earthdata, Worldview Snapshots](https://www.earthdata.nasa.gov/data/tools/worldview-snapshots),
+  [Earthdata, daily 30 m imagery, Jan 25 2021](https://www.earthdata.nasa.gov/news/blog/introducing-daily-30m-resolution-imagery)
+
+Checked, nothing new
+- Trends: the weekly pages already here (Virlo's November page, Gelato, SocialPilot, Kapwing, NewEngen, SocialBee,
+  Hootsuite); YouTube Shorts gave only the Made on YouTube 2026 pages; Instagram gave Edits' audio links and reference
+  reels, "Your Algorithm" and the 90-minute test (all here).
+- Higgsfield after Nov 28: the 7-day bonus, 11.11, "New Unlimited", annual-plan and plan-change pages (here). New as
+  titles only, not read: RuntimeWire's "Higgsfield offers seven days of unlimited generation on four models" (likely
+  the Oct 30 bonus) and a Notion page "How to Get Free Unlimited AI Video Generation on 20 Top Models 2026".
+- The 00:00 entry's Digital Trends title ("Google just made its powerful AI video generator free for everyone") is
+  most likely the Sep 23 Google Vids launch already here (Omni 1.1 Flash for every Google account); not re-read.
