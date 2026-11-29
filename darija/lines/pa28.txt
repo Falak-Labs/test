@@ -6,7 +6,7 @@ T | p02t | البحر دافي.
 T | p03t | جيب البشكير.
 T | p04t | بحب الرمل.
 T | p05t | شوف المركب!
-T | tw | Eyeland..
-T | w6 | Good job! Eyeland.!
+T | tw | Eyeland.
+T | w6 | Good job! Eyeland!
 T | v2 | زرنا جزيرة زغيرة.
 T | Tsl | Eye... lund.
