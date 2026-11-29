@@ -1,4 +1,4 @@
-# Post status 2026-11-29T02:51:51+00:00
+# Post status 2026-11-29T07:34:43+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -122,7 +122,16 @@
 | ep112-harbourbridge | en.tiktok | scheduled |  | 2026-11-30T14:00:00.000Z |
 | ep113-formularossa | ar.instagram | scheduled (not re-read) |  | 2026-11-30T11:00:00.000Z |
 | ep113-formularossa | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T11:30:00.000Z |
+| ep113-formularossa | en.instagram | scheduled |  | 2026-11-30T16:30:00.000Z |
+| ep113-formularossa | en.tiktok | scheduled |  | 2026-11-30T16:30:00.000Z |
 | ep114-sodacan | ar.instagram | scheduled (not re-read) |  | 2026-11-30T14:00:00.000Z |
+| ep114-sodacan | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T14:30:00.000Z |
+| ep114-sodacan | en.instagram | scheduled |  | 2026-11-30T19:00:00.000Z |
+| ep114-sodacan | en.tiktok | scheduled |  | 2026-11-30T19:00:00.000Z |
+| ep115-towercrane | ar.instagram | scheduled (not re-read) |  | 2026-11-30T17:00:00.000Z |
+| ep115-towercrane | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T20:30:00.000Z |
+| ep115-towercrane | en.instagram | scheduled |  | 2026-11-30T21:30:00.000Z |
+| ep115-towercrane | en.tiktok | scheduled |  | 2026-11-30T21:30:00.000Z |
 | ep12-fireworks | ar.instagram | sent |  | 2026-11-10T16:50:56.780Z https://www.instagram.com/reel/DfkX-i2hN9l/ |
 | ep12-fireworks | ar.tiktok | sent |  | 2026-11-11T03:28:42.688Z https://www.tiktok.com/@kef.tenbeni/video/7706750422198897934?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep12-fireworks | ar.youtube | sent |  | 2026-11-11T17:04:42.252Z https://www.youtube.com/shorts/-I2vRPx1fZI |
