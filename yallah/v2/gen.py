@@ -24,60 +24,105 @@ def lesson(lid):
     return json.load(open(os.path.join(HERE, "lessons", lid + ".json"), encoding="utf-8"))
 
 
-def situation(L, loc, quiz=None):
-    """A real situation: cold open, hook, three sentences (meaning, model, your turn, again), the hard word (not this, slowly in
-    parts, your turn, the whole word, well done, then in a sentence with its meaning), the cold open again at full speed, two quiz questions, follow."""
-    E, D, C, LB = L["en"], L[loc], COMMON["lines"][loc], COMMON["labels"][loc]
-    B = []
+class Maker:
+    """The beats of one Short, built from blocks every kind of Short shares: sentence (meaning, model, your turn,
+    again), hard word, listen again, quiz, follow. A kind is a function that calls the blocks in its own order."""
 
-    def y(tid, src, mode, common=False, **kw):
-        B.append(dict(id=tid, sp="Y", mode=mode, ar=src["ar"], lat=src.get("lat", ""), say=src.get("say", src["ar"]), common=common, **kw))
+    def __init__(self, L, loc):
+        self.L, self.loc = L, loc
+        self.E, self.D, self.C, self.LB = L["en"], L[loc], COMMON["lines"][loc], COMMON["labels"][loc]
+        self.B, self.segs = [], []
 
-    def e(tid, text, mode, **kw):
-        B.append(dict(id=tid, sp="E", mode=mode, en=text, **kw))
+    def y(self, tid, src, mode, common=False, **kw):
+        self.B.append(dict(id=tid, sp="Y", mode=mode, ar=src["ar"], lat=src.get("lat", ""), say=src.get("say", src["ar"]), common=common, **kw))
 
-    def gap(mode, of, **kw):
-        B.append(dict(sil="auto", of=of, mode=mode, **kw))
+    def e(self, tid, text, mode, **kw):
+        self.B.append(dict(id=tid, sp="E", mode=mode, en=text, **kw))
 
-    e("c0", E["cold"], "cold", scene="talk", seg=-1, pre=0.2, banner=LB["understood"])
-    y("h1", D["hook"], "hook", scene="talk", seg=-1, pre=0.3, banner=D["hook"].get("banner"))
-    for k, (le, ld) in enumerate(zip(E["lines"], D["lines"])):
-        y(f"p{k + 1}", ld, "say", scene="talk", seg=k, k=k, pre=0.5, fx="whoosh")
-        e(f"e{k + 1}", le["en"], "en", scene="talk", seg=k, k=k, tr=ld["ar"], hot=le.get("hot", []), pre=0.3)
-        y(f"turn{k + 1}", C[f"turn{k % 3 + 1}"], "tprompt", common=True, scene="talk", seg=k, k=k, en=le["en"], tr=ld["ar"], pre=0.2)
-        gap("turn", f"e{k + 1}", scene="talk", seg=k, k=k, en=le["en"], tr=ld["ar"], hot=le.get("hot", []), fx="ticks")
-        e(f"e{k + 1}", le["en"], "again", scene="talk", seg=k, k=k, tr=ld["ar"], hot=le.get("hot", []), pre=0.12, fx="ding")
+    def gap(self, mode, of, **kw):
+        self.B.append(dict(sil="auto", of=of, mode=mode, **kw))
+
+    def seg(self, name):
+        """Open the next part of the Short (one pill in the progress row); returns its number."""
+        self.segs.append(name)
+        return len(self.segs) - 1
+
+    # ---- blocks ----
+    def cold(self):
+        E, D, LB = self.E, self.D, self.LB
+        self.e("c0", E["cold"], "cold", scene="talk", seg=-1, pre=0.2, banner=LB["understood"])
+        self.y("h1", D["hook"], "hook", scene="talk", seg=-1, pre=0.3, banner=D["hook"].get("banner"))
+
+    def sentence(self, k, le, ld):
+        """One phrase: the host gives the meaning, Emma says it, the viewer's turn, Emma again."""
+        C, D, LB = self.C, self.D, self.LB
+        g = self.seg(str(k + 1))
+        self.y(f"p{k + 1}", ld, "say", scene="talk", seg=g, k=k, pre=0.5, fx="whoosh")
+        self.e(f"e{k + 1}", le["en"], "en", scene="talk", seg=g, k=k, tr=ld["ar"], hot=le.get("hot", []), pre=0.3)
+        self.y(f"turn{k + 1}", C[f"turn{k % 3 + 1}"], "tprompt", common=True, scene="talk", seg=g, k=k, en=le["en"], tr=ld["ar"], pre=0.2)
+        self.gap("turn", f"e{k + 1}", scene="talk", seg=g, k=k, en=le["en"], tr=ld["ar"], hot=le.get("hot", []), fx="ticks")
+        self.e(f"e{k + 1}", le["en"], "again", scene="talk", seg=g, k=k, tr=ld["ar"], hot=le.get("hot", []), pre=0.12, fx="ding")
         if "mid" in D and le.get("hot"):
-            y("mid", D["mid"], "mid", scene="talk", seg=k, k=k, en=le["en"], hot=le.get("hot", []), pre=0.3, banner=LB["careful"])
-    W, n = E["word"], len(E["lines"])
-    word = dict(full=W["full"], parts=W["parts"], say=W["say"], ar=D.get("word_ar", []), mean=D.get("word_mean", ""), trap=W.get("trap"))
-    y("wi", C["wi"], "wintro", common=True, scene="word", seg=n, pre=0.55, fx="whoosh")
-    if W.get("not"):
-        e("wn", W["not"], "wnot", scene="word", seg=n, pre=0.25)
-    e("ww", W["full"] + ".", "wslow", scene="word", seg=n, pre=0.35, parts=len(W["parts"]), slow=True, cuts=W.get("cuts"))
-    y("rep", C["rep"], "wrep", common=True, scene="word", seg=n, pre=0.25)
-    gap("wturn", "slow", scene="word", seg=n, fx="ticks")
-    e("ww", W["full"] + ".", "wwhole", scene="word", seg=n, pre=0.12, fx="ding")
-    if "good" in C:
-        y("good", C["good"], "wgood", common=True, scene="word", seg=n, pre=0.2)
-    e("es", E["sent"]["en"], "wsent", scene="word", seg=n, tr=D["sent"]["ar"], hot=E["sent"].get("hot", []), pre=0.45)
-    y("st", D["sent"], "wtr", scene="word", seg=n, en=E["sent"]["en"], hot=E["sent"].get("hot", []), pre=0.25)
-    y("ls", C["ls"], "listen", common=True, scene="talk", seg=n + 1, pre=0.55, fx="whoosh")
-    e("c0", E["cold"], "replay", scene="talk", seg=n + 1, tr=D.get("cold_tr", ""), pre=0.3)
-    y("bravo", C["bravo"], "bravo", common=True, scene="talk", seg=n + 1, pre=0.3, fx="tada0", banner=LB["bravo"])
-    ans = {f"l{k + 1}": (f"e{k + 1}", E["lines"][k]["en"]) for k in range(n)}
-    ans["sent"] = ("es", E["sent"]["en"])
-    qs = list(enumerate(D["quiz"]))
-    if quiz:
-        qs = qs[-quiz:]                 # when one must go, the question on the hard word's sentence stays
-    for j, (j0, q) in enumerate(qs):    # j0 names the take (it was recorded as question j0 + 1), j is what the viewer counts
-        tid, text = ans[q["answer"]]
-        y(f"q{j0 + 1}", q, "q", scene="quiz", seg=n + 2, j=j, show=q["show"], pre=0.55 if j == 0 else 0.45, fx="whoosh" if j == 0 else None)
-        B.append(dict(sil=2.6, mode="qwait", scene="quiz", seg=n + 2, j=j, show=q["show"], fx="ticks"))
-        e(tid, text, "qa", scene="quiz", seg=n + 2, j=j, show=q["show"], pre=0.1, fx="ding")
-    y("cta", C["cta"], "cta", common=True, scene="end", seg=n + 3, pre=0.5, post=1.1, fx="jingle")
-    segs = [str(k + 1) for k in range(n)] + ["word", "listen", "quiz"]
-    return B, word, segs
+            self.y("mid", D["mid"], "mid", scene="talk", seg=g, k=k, en=le["en"], hot=le.get("hot", []), pre=0.3, banner=LB["careful"])
+
+    def word(self):
+        """The hard word: not like this, slowly in parts, your turn, the whole word, well done, then in a sentence
+        close to the viewer's life, with its meaning."""
+        E, D, C = self.E, self.D, self.C
+        W, n = E["word"], self.seg("word")
+        self.y("wi", C["wi"], "wintro", common=True, scene="word", seg=n, pre=0.55, fx="whoosh")
+        if W.get("not"):
+            self.e("wn", W["not"], "wnot", scene="word", seg=n, pre=0.25)
+        self.e("ww", W["full"] + ".", "wslow", scene="word", seg=n, pre=0.35, parts=len(W["parts"]), slow=True, cuts=W.get("cuts"))
+        self.y("rep", C["rep"], "wrep", common=True, scene="word", seg=n, pre=0.25)
+        self.gap("wturn", "slow", scene="word", seg=n, fx="ticks")
+        self.e("ww", W["full"] + ".", "wwhole", scene="word", seg=n, pre=0.12, fx="ding")
+        if "good" in C:
+            self.y("good", C["good"], "wgood", common=True, scene="word", seg=n, pre=0.2)
+        self.e("es", E["sent"]["en"], "wsent", scene="word", seg=n, tr=D["sent"]["ar"], hot=E["sent"].get("hot", []), pre=0.45)
+        self.y("st", D["sent"], "wtr", scene="word", seg=n, en=E["sent"]["en"], hot=E["sent"].get("hot", []), pre=0.25)
+        return dict(full=W["full"], parts=W["parts"], say=W["say"], ar=D.get("word_ar", []), mean=D.get("word_mean", ""), trap=W.get("trap"))
+
+    def listen(self):
+        """The first line again at full speed, now with its meaning: the open loop closes."""
+        E, D, C, LB = self.E, self.D, self.C, self.LB
+        n = self.seg("listen")
+        self.y("ls", C["ls"], "listen", common=True, scene="talk", seg=n, pre=0.55, fx="whoosh")
+        self.e("c0", E["cold"], "replay", scene="talk", seg=n, tr=D.get("cold_tr", ""), pre=0.3)
+        self.y("bravo", C["bravo"], "bravo", common=True, scene="talk", seg=n, pre=0.3, fx="tada0", banner=LB["bravo"])
+
+    def quiz(self, keep=None):
+        """How do you say ...? The phrase in the dialect on the board, a few seconds to answer, Emma says it."""
+        E, D = self.E, self.D
+        n = self.seg("quiz")
+        ans = {f"l{k + 1}": (f"e{k + 1}", le["en"]) for k, le in enumerate(E.get("lines", []))}
+        if "sent" in E:
+            ans["sent"] = ("es", E["sent"]["en"])
+        qs = list(enumerate(D["quiz"]))
+        if keep:
+            qs = qs[-keep:]                 # when one must go, the question on the hard word's sentence stays
+        for j, (j0, q) in enumerate(qs):    # j0 names the take (it was recorded as question j0 + 1), j is what the viewer counts
+            tid, text = ans[q["answer"]]
+            self.y(f"q{j0 + 1}", q, "q", scene="quiz", seg=n, j=j, show=q["show"], pre=0.55 if j == 0 else 0.45, fx="whoosh" if j == 0 else None)
+            self.B.append(dict(sil=2.6, mode="qwait", scene="quiz", seg=n, j=j, show=q["show"], fx="ticks"))
+            self.e(tid, text, "qa", scene="quiz", seg=n, j=j, show=q["show"], pre=0.1, fx="ding")
+
+    def cta(self):
+        self.y("cta", self.C["cta"], "cta", common=True, scene="end", seg=len(self.segs), pre=0.5, post=1.1, fx="jingle")
+
+
+def situation(L, loc, quiz=None):
+    """A real situation: a line of real English first, a hook, three phrases, the hard word, the first line again at
+    full speed, two quiz questions, follow."""
+    m = Maker(L, loc)
+    m.cold()
+    for k, (le, ld) in enumerate(zip(m.E["lines"], m.D["lines"])):
+        m.sentence(k, le, ld)
+    word = m.word()
+    m.listen()
+    m.quiz(keep=quiz)
+    m.cta()
+    return m.B, word, m.segs
 
 
 KINDS = {"situation": situation}
