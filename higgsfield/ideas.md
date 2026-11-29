@@ -7887,3 +7887,89 @@ Checked, nothing new
 - Platform features: YouTube (the Made on YouTube 2026 pages), TikTok (Stack Influence's November roundup, Metricool's
   timeline, AI Outline and Smart Split) and Instagram ("Your Algorithm", reference reels, Edits' audio links) are all
   here already; t3n's Instagram "90 Minuten" item was not read.
+
+## 2026-11-28 18:00 PT (hourly runner, cloud run)
+
+Candidate builds (new to LINEUP and these notes; the web-fetch agent read every page but Wikipedia's two, whose
+redirects it did not follow, and Norway's government page). Free video ends tonight, so each one closes with the
+pictures it would need from Nov 29.
+- The tunnel under the Panama Canal, timely (both channels; build 40 was the canal's locks): Panama's Metro Line 3 is
+  a monorail ("the trains run on a wide concrete beam") that dives under the canal in a bored tunnel of about 4.5 km,
+  "in places around 65 m below sea level"; a Herrenknecht Mixshield with a 13.46 m cutterhead, about 93 m long,
+  passed the Balboa shaft on 2 February 2026 and broke through at Albrook on 26 October 2026, through sandstone,
+  claystone, tuff, basalt and volcanic rock at up to about 6.5 bar (ENR's figure); 2,295 rings of nine precast
+  segments each; its best month was 150 rings (about 300 m) in October 2025; the cutting tools can be changed at
+  atmospheric pressure; passenger service is aimed for 2028, the line about 82 % done at the end of October
+  (ingenieur.de, Nov 12 2026, in German: quotes are the agent's translations). Tunnelbuilder (dated 08/02/2026, read
+  as Feb 8, at the Balboa breakthrough) calls it "the first time a mechanised tunnelling operation has passed below
+  this globally critical waterway", "approaching 60 m below sea level" with groundwater "up to 7 bar", and expects
+  "more than 500,000 passengers per day". Why under and not over: the tunnel was chosen "primarily to avoid delays
+  to the subway expansion", officials also citing "compatibility between the bridge and the metro" (AP via Design
+  Development Today, Feb 14 2020: one tunnel "divided in half", "42 feet (13 meters) in diameter"; Newsroom Panama
+  that day: "a depth greater than 50 meters"). Check before a line uses them: the depth (65 or about 60 m below sea
+  level) and the pressure (6.5 or 7 bar). Pictures: the hook as a cutaway, a giant cargo ship gliding along the
+  canal while far below its keel a lit tunnel machine grinds through the rock (no ship, line or company names, no
+  flags); line 12 "65 M" or "13.46 M".
+  [ingenieur.de, Nov 12 2026](https://www.ingenieur.de/13-5-m-breit-93-m-lang-deutsche-riesenmaschine-bezwingt-den-panamakanal-b15ac817-0664-41c8-9510-6c12b725ba8f/),
+  [Tunnelbuilder, Feb 2026](https://tunnelbuilder.com/News/TBM-Completes-Historic-Breakthrough-Beneath-the-Panama-Canal.aspx),
+  [AP via Design Development Today, Feb 14 2020](https://www.designdevelopmenttoday.com/news/news/21116142/subway-expansion-to-tunnel-under-panama-canal),
+  [Newsroom Panama, Feb 14 2020](https://newsroompanama.com/business/metro-line-3-tunnel-will-be-50-meters-under-canal)
+- The maglev, the train that floats (both channels): in the German Transrapid kind, "Electromagnets attached to the
+  train's undercarriage are directed up toward the guideway" with a gap of "about 1/3 of an inch (1 centimeter)",
+  while "the Japanese trains levitate nearly 4 inches (10 centimeters) above the guideway", pushed along by "the
+  electrified coils in the guideway walls" (HowStuffWorks, undated). Japan's SCMaglev "uses liquid helium to cool the
+  coils to minus 269°C (minus 516°F)", and "The train runs on rubber tires at first, beginning to levitate at
+  approximately 160 km/h (100 mph)"; "in April 2015 the current world speed record of 603 km/h (375 mph) was attained"
+  (Japan's government, Tomodachi, spring 2017). Shanghai's line, "Operational since 2004, it reaches commercial speeds
+  of up to 431 kilometers per hour" (Science Times, Nov 6 2026). Timely: the Tokyo-Nagoya Chuo Shinkansen, "expected
+  to take around 40 minutes", "was originally expected to open in 2027, but that date can no longer be achieved", as
+  "excavation has not yet begun in the Shizuoka section of the Southern Alps Tunnel", its cost estimate raised "to
+  ¥11 trillion" in October 2025 (JRailPass, updated Sep 22 2026); now "the earliest the line is expected to open is
+  2036" (Nippon.com, Jul 30 2026, updated Oct 23 2026). The plan's breaks and fixes: wheels at 600 km/h →
+  magnets; magnets that strong would overheat in copper → superconducting coils in liquid helium; no lift at low
+  speed → rubber tyres until it floats; no wheels to push on → coils in the guideway walls. Check before a line uses
+  them: the lift-off speed ("about 93 mph (150 kph)" HowStuffWorks and JRailPass, 160 km/h Japan's page, about 30
+  km/h Science Times) and Shanghai's top speed (460 km/h in JRailPass's table); no page read gives Shanghai's length
+  or journey time. Pictures: the hook, a white long-nosed train hovering a hand's width above a U-shaped concrete
+  guideway at dusk, nothing touching (no company names or logos); line 12 "603 KM/H" or "-269 °C".
+  [HowStuffWorks, How Maglev Trains Work](https://science.howstuffworks.com/engineering/structural/maglev-train.htm),
+  [Nippon.com, Jul 30 2026](https://www.nippon.com/en/articles/-/54206),
+  [Japan's government, Tomodachi, spring 2017](https://japan.go.jp/tomodachi/2017/spring2017/the_japanese_technology.html),
+  [JRailPass, updated Sep 22 2026](https://www.jrailpass.com/blog/maglev-bullet-train/amp),
+  [Science Times, Nov 6 2026](https://www.sciencetimes.com/articles/62864/20261106/what-maglev-technology-science-magnetic-levitation-explained.htm)
+- The Svalbard Global Seed Vault, the "doomsday" freezer dug into an Arctic mountain (both channels): "opened on 26
+  February 2008", "carved into a hillside above Longyearbyen airport, 130 meters above sea level", its store "more
+  than 100 meters inside the mountain, and under layers of rock that range between 40 and 60 meters thick"; "The
+  mountain mass has permafrost, with a stable temperature of between minus 3 and 4°C", and "an additional cooling
+  system" brings the seeds to "minus 18°C"; three halls of "about 1.5 million seed samples" each, "a total capacity
+  to store 4.5 million", now "more than1 200,000 seed samples" [sic], with generators "in the case of a power
+  outage" (the vault's own site, updated Mar 21 2024). The seeds "are sealed in three-ply foil packages and then
+  sealed inside boxes"; "If the electricity goes out or the refrigeration fails, the seeds will also still stay cold
+  due to their location"; the site is "high up to prevent flooding"; the vault "doesn't own or govern the seeds
+  within it" (Live Science, undated). Break 4 and fix 4: after "unusually high temperatures and substantial rainfall"
+  in 2016, "Water seeped into the tunnel's entrance in 2017", "stopping just before it reached the vault's doors";
+  Statsbygg "built a 45-meter access tunnel, layering icing pipes and mats between soil" (a "waterproof concrete
+  tunnel"), and a service building was "constructed in 2018" (Commercial Observer, Nov 29 2023). Check before a line
+  uses them: how far in it goes ("more than 100 meters" the vault, "120 meters" Commercial Observer, "nearly 500 feet
+  (152 meters)" Live Science), the sample count (1.1 million in 2023, 1.2 million on the vault's 2024 page) and the
+  rebuild's cost and finish year (on no page read). Keep the 2016 thaw as weather; no flags, no war stories.
+  Pictures: the hook, a lone concrete wedge sticking out of a snowy mountainside in the blue polar night, a cold glow
+  at its tip, a small town's lights far below (no lettering); line 12 "-18 °C" or "4.5 MILLION".
+  [Svalbard Global Seed Vault, The Facility](https://www.seedvault.no/about/the-facility/),
+  [Live Science, Global Seed Vault](https://www.livescience.com/56247-global-seed-vault.html),
+  [Commercial Observer, Nov 29 2023](https://commercialobserver.com/2023/11/norways-global-seed-vault-steels-itself-against-climate-change/)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the same pages again (the "33 days", "14 days", "4K 11 days" and "7-day bonus" posts, the
+  plan-change pages, "Seedance 2.5 on Higgsfield 2026" and its copies, OpenArt's Indie Hackers post, trak.in) and two
+  not read before that add nothing: design-offset's Japanese post (Aug 7 2026, updated Aug 11) has the 7/14/14/33-day
+  tiers and says the campaign's end is "未定" (undecided), and Higgsfield's "best 5 platforms" post (Aug 6 2026) gives
+  no end date; design-offset also lists "Higgsfield Black Friday Sale 2026 が開始 最大 75% OFF" (Nov 18, not opened;
+  its title names no unlimited video). So tonight is still the last night of free Seedance video.
+- Trend pages: Teleprompter's TikTok trends (Feb 2 2026: "60 to 180 second range", "Part 1, Part 2, Part 3" series,
+  "Say the main topic out loud in the first few seconds") and Adobe Express's 2026 trends (Dec 12 2025: short-form
+  "evolving away from being polished", "24% of people are directly searching on social platforms", keywords in
+  "captions, titles, and scripts"): older pages making points already here (up to 180 s for edutainment, TikTok
+  search).
+- Bridge and tunnel news: the Huajiang bridge's opening (build 93), the Yangtze shield records, the Gotthard road
+  tunnel's second tube and HS2's tunnels (left out: a political row); nothing else new.
