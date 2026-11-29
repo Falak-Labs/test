@@ -1,0 +1,38 @@
+episode: 120
+date: 2026-12-01
+video:
+  en: media/ep120-airbag-en.mp4
+  ar: media/ep120-airbag-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-01T19:00:00Z"    # 11:00 PT Tue Dec 1, after 119 (119's line 10 promises it)
+  title: "How Does an Airbag Fill Faster Than a Blink? 🚗"
+  text: |
+    A car's airbag fills up faster than you can blink. 🚗
+    A tiny weight on a chip feels the crash: when the car stops hard, it keeps moving, just like you. A computer fires the bag only in a real crash, about as hard as hitting a wall at bike speed, not for a pothole. A pump would be far too slow, so a small pellet burns in a flash and makes a burst of gas, mostly nitrogen. And small holes let the gas out at once, so the bag is already soft when you reach it. Feeling, firing and filling take about one twentieth of a second: a quarter of a blink.
+    Tag the friend who still can't fold a beach float 👇
+  next: "the World Cup's offside robot ⚽"
+  seo: "How a car airbag works: a microscopic accelerometer etched onto a silicon chip senses the sudden stop; the control unit fires the airbag only for a crash about as hard as hitting a brick wall at roughly 10-15 mph, not for potholes or bumps. A small charge (sodium azide in older inflators, mostly guanidine nitrate today) burns and fills the bag with gas, mostly nitrogen, in a few hundredths of a second; compressed air alone was too slow. Vent holes let the gas escape, so the bag is already softening when the occupant meets it. The whole deployment takes about 50 milliseconds, a quarter of a typical blink (about 200 ms). NHTSA estimates frontal airbags saved 50,457 lives in the United States from 1987 to 2017. Shown with crash-test dummies only."
+  tags:
+    tiktok: "#cars #carsafety #engineering #howitworks #learnontiktok"
+    instagram: "#cars #carsafety #engineering #science #howitworks"
+    youtube: "#cars #carsafety #engineering"
+ar:
+  at:
+    default: "2026-12-01T14:00:00Z"    # Instagram 06:00 PT Tue Dec 1 = 17:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-01T14:30:00Z"     # 06:30 PT, 3 h after 119's Arabic TikTok (on hold, see above)
+  title: "كيف تمتلئ الوسادة الهوائية أسرع من رمشة عين؟ 🚗"
+  text: |
+    الوسادة الهوائية في سيارتك تمتلئ أسرع من رمشة عينك! 🚗
+    قطعة صغيرة في شريحة تشعر بالحادث، لأنها تندفع مثلك حين تقف السيارة فجأة. ويطلق حاسوب صغير الوسادة في الحادث الحقيقي فقط، لا عند الحفرة. والمضخة بطيئة جدًا، لذلك تحترق حبة صغيرة في لمح البصر فتطلق غازًا يملأ الوسادة. وفيها ثقوب يخرج منها الغاز، فتلين قبل أن تصل إليها. وكل هذا يحدث في ربع رمشة عين.
+    منشن صديقك الذي ينفخ عوامة البحر نصف ساعة 👇
+  next: "روبوت التسلل في كأس العالم ⚽"
+  seo: "كيف تعمل الوسادة الهوائية في السيارة: مستشعر تسارع صغير جدًا على شريحة يشعر بالتوقف المفاجئ، ووحدة التحكم لا تطلق الوسادة إلا في حادث قوي، مثل الاصطدام بجدار بسرعة دراجة تقريبًا، لا عند الحفر والمطبات. تحترق مادة صغيرة فتملأ الوسادة بغاز معظمه نيتروجين في جزء من الثانية، لأن الهواء المضغوط وحده أبطأ من اللازم. وفي الوسادة ثقوب يخرج منها الغاز، فتكون قد بدأت تلين حين يصل إليها الراكب. العملية كلها نحو خمسين جزءًا من ألف من الثانية، أي ربع رمشة عين تقريبًا. وفي الولايات المتحدة وحدها أنقذت الوسائد الأمامية أكثر من خمسين ألف شخص بين ١٩٨٧ و٢٠١٧. الفيديو بدمى اختبار الحوادث فقط."
+  tags:
+    tiktok: "#سيارات #سلامة #هندسة #كيف_يعمل #معلومات"
+    instagram: "#سيارات #سلامة_الطريق #هندسة #علوم #معلومات"
+    youtube: "#سيارات #سلامة #هندسة"

@@ -23,9 +23,10 @@ cta:                    # last caption line(s); {next} comes from the episode fi
     default: "Next build: {next} Follow so you don't miss it.\nFollow us on YouTube for more builds: @congratsengineer"
     youtube: "Next build: {next} Subscribe so you don't miss it."
   ar:
-    default: "البناء الجاي: {next} تابعنا عشان ما يفوتكش."
-    instagram: "البناء الجاي: {next} تابعنا عشان ما يفوتكش.\nوتابعنا على يوتيوب لفيديوهات أكثر: @kef.tenbeni"
-    youtube: "البناء الجاي: {next} اشترك عشان ما يفوتكش."
+    # Nov 29 2026 (STYLE v4 rule 4, simple Arabic everyone understands): the same lines without dialect words.
+    default: "البناء القادم: {next} تابعنا حتى لا يفوتك."
+    instagram: "البناء القادم: {next} تابعنا حتى لا يفوتك.\nوتابعنا على يوتيوب لمزيد من الفيديوهات: @kef.tenbeni"
+    youtube: "البناء القادم: {next} اشترك حتى لا يفوتك."
 pages_base: https://falak-labs.github.io/test
 raw_base: https://raw.githubusercontent.com/Falak-Labs/test/main
 test_only: false        # true = only the targets listed under "now:" are posted

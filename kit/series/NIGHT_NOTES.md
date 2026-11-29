@@ -3013,3 +3013,92 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
 - 11:12 PT (main chat): show 8's English TikTok + Instagram short moved from 13:30 to 15:00 PT and is scheduled (it had
   waited for room in the 10-post queue). Builds 116-117 English still wait for room: a later posting run adds them.
   Buffer allowance after that run: English 60, Arabic 0.
+
+## Nov 29 2026 (midday run, 11:23 PT): 118 the King Fahd Causeway, 119 the round airplane window, 120 the car airbag (the first STYLE v4 builds; post Tue Dec 1 PT)
+- TODAY Sun Nov 29 PT, TOMORROW Mon Nov 30 PT, but Monday already carries six builds (112-117), so 118-120 take Tuesday's
+  first three slots, as the evening run of Nov 28 set out: EN 06:00 / 08:30 / 11:00 PT = 14:00Z / 16:30Z / 19:00Z Dec 1;
+  AR Instagram 00:00 / 03:00 / 06:00 PT = 08:00Z / 11:00Z / 14:00Z; AR TikTok 00:30 / 03:30 / 06:30 PT = 08:30Z / 11:30Z /
+  14:30Z (6 h after 117's 18:30 PT Mon). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the
+  push. YouTube: verified, so all three hold it with `studio: 1`.
+  NEXT FREE SLOTS (the evening run of Nov 29, builds 121-123; 120's line 10 promises the World Cup's offside robot, 121):
+  Tue Dec 1 PT EN 13:30 / 16:00 / 18:30, AR Instagram 09:00 / 12:00 / 15:00, AR TikTok 12:30 / 15:30 / 18:30 PT.
+- ARABIC INSTAGRAM + TIKTOK ON HOLD (new for builds; the main chat holds the show's Arabic shorts the same way): Buffer's
+  Arabic allowance is 0 until about Dec 10 (state/buffer-quota.json). post.py skips an account whose allowance is used
+  up and leaves its targets waiting, unheld; the first post run after the reset would then send every waiting Arabic
+  post at once (past times go out 2 minutes from now, 10 per channel): a burst of Arabic TikToks invites "potential
+  spam". So 118-120 carry `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]` with their Tuesday times written
+  in. RELEASE when the Arabic account has requests again (the owner upgrades Buffer, or the reset): take ar.instagram
+  and ar.tiktok off hold and give each a time ahead in the usual grid (Arabic TikToks 3 h apart). The evening run
+  should hold its Arabic Instagram + TikTok targets the same way. The Arabic videos are still made: the main chat
+  uploads them to YouTube in Studio.
+- Step 0: no status dispatch (rule of Nov 29 10:05). A tools.yml status dispatched by habit at 19:26Z was cancelled
+  during its checkout, before any Buffer request. By the state files: Saturday's posts out except 102's refused Arabic
+  TikTok; Sunday's 106-111 English scheduled (106-108 due already, not re-read since 07:34Z); Arabic not re-read since
+  Nov 28. Nothing requeued. yt_desk check: nothing overdue (plan: nothing to upload now).
+- Pages: retired ep100-ep102 (TikTok + Instagram sent or a refused Arabic TikTok; Studio uploads in the ledger): media/
+  1.1 GB -> 950 MB, about 1.0 GB with 118-120 (36 MB in all: the v4 cartoons compress well). Next: 103-105 once their
+  Arabic posts are known to be out (not re-read: Arabic reads are off until the reset), then 106-111.
+- ElevenLabs Pro 238,076 of 613,234 (39%) before the voices; Miles + Mansour, both eleven_v4, no tags.
+- STYLE v4 in practice (these are the first builds written to it):
+  - Scripts: EN 201 / 191 / 200 words, AR 127 / 126 / 129 words, check_plain OK. The first drafts ran 224-260 EN and
+    151-158 AR words: write short from the start (14 lines of 12-16 words).
+  - Voices (voice runs 239-241, airwindow remade in run 242 for its changed lines only): causeway EN 68.9 s / AR 73.7 s,
+    airwindow EN 73.3 -> 70.4 s / AR 77.0 -> 75.8 s (EN lines 5, 6, 11, 12 and AR 9, 11 shortened; the restated question
+    at the start of line 11 cut in both), airbag EN 67.1 s / AR 70.1 s. Miles reads about 2.9 words a second with the
+    pauses (201 words = 68.9 s), Mansour about 1.7 (127 words = 73.7 s). Whisper small on the English voices: number
+    formats, "seafloor", "Newland", "King Fahd Qasway" (the voice alone; the mix is heard right); check_ar_voice: no
+    weak lines but causeway's digit line 12 (30%, numbers written as digits).
+  - Hooks (check_hook with the voices, all pass): EN 4.0 / 4.3 / 3.0 s, problem told by 8.0 / 7.5 / 5.8 s; AR 4.7 / 4.3 /
+    4.8 s by 8.4 / 6.8 / 7.6 s. Line 1 has no "congrats" now, and check_hook raised no FAIL for it.
+  - bik/cover.py: the Arabic regex now also reads the v4 closer "ومبروك، لقد صنعتَ ... بنفسك." (small line
+    "مبروك، لقد صنعتَ", the name from the closer); without it the Arabic covers fell back to TITLE.
+  - config.yml: the Arabic cta is simple Arabic ("البناء القادم: {next} تابعنا حتى لا يفوتك." and "اشترك حتى لا يفوتك")
+    instead of the Egyptian "عشان ما يفوتكش".
+  - Rule 7's "cover title is the question": used as the post TITLE ("Why Are Airplane Windows Round?", "How Does an
+    Airbag Fill Faster Than a Blink?", "King Fahd Causeway: How Do You Drive to an Island Country?"). The cover picture
+    keeps "Congrats, you just built" + the name, as the run prompts' COVERS paragraph still asks (rule 9 lists what v4
+    overrides, and covers are not on it). If the owner wants the question on the cover itself, bik/cover.py needs a
+    question mode.
+- Research: WebSearch (titles only, no agents) plus higgsfield/ideas.md (causeway: Wikipedia, Road Traffic Technology,
+  Structurae, Saudipedia, Creamer Media, ACI SP-109 1988; airbag: Scientific American, Clemson CVEL, USC Illumin,
+  ChemMatters 2018; NHTSA's 50,457 lives 1987-2017) and the Comet story (FAA lessons learned, Smithsonian, Engineers
+  Ireland titles; the tank test: 3,057 cycles, the crack from a window opening's corner; Comet 4 with rounded windows
+  flew the first transatlantic jet service on 4 Oct 1958). Safe forms kept: "the sea there is mostly shallow" (the
+  embankments are in the shallower water), "a wall of sand would block its flow" (no page says it was the design
+  reason: said as plain physics), "tested it in the sea for years" (ACI: specimens in submerged, tidal and air zones),
+  "nearly square windows", "the crack began at a window's sharp corner", "about three thousand flights, real and
+  pretend", "like hitting a wall at bike speed" (USC: 10-15 mph), "mostly nitrogen", "a quarter of a blink" (50 of
+  about 200 ms).
+- Scenes (LOOK = 3, each set names its light: self.post.light / rays / dust):
+  - causeway.py (sea, map, build, deep, salt, tag): the sea set projects the world through a simple camera (Cam: X
+    across, Z along the road, Y up, in km; p() and k()); SEGS lays the 25 km out with real proportions (7 land strips
+    incl. the border island No. 4, 5 bridges, Umm an Nasan); band() draws strips along the road, blob() islands; the
+    island gets parking lots, customs halls and canopies, two towers exaggerated about 4x with shadows; ISLAND_CAM
+    (0.4, 10.25, 1.1) for the hook, the camera pulls back to WIDE_CAM on "sea"; break1 from the Saudi shore with no road;
+    LONG_CAM (0.35, 9.35, 1.0) along the long bridge to the island for the closer and the cover. The map set (reveal,
+    stat) is a top-down diagram on a Bezier (map_pt) where the land strips, then the bridges, then the island light up.
+    build: a cut across an embankment (a dredger's sand arc, waves eroding the side, two rows of boulders); deep: from
+    above, a sand wall stops the current arrows and the bridge lets them through; salt: a cut leg with rebar rusting
+    and cracks, then dense concrete the salt bounces off and test blocks on a rope; tag: the four-year bar and a holiday
+    queue on the bridge.
+  - airwindow.py (sky, window, cabin, tank, burst, flow, tag): jet() a 1950s airliner (square or oval windows, split,
+    crack, swell, wings optional); soft_cloud() for a sea of clouds (v2.cloud drew dark puffs at this size);
+    window_frame() an airliner window from inside (the cover); the cabin cut with air molecules and a paper clip that
+    snaps; the tank with the wings out through its walls on jacks and a flight counter to 3,057; burst: a tube of
+    squeezed air explodes, under water it only leaks; flow: streamlines bunch red at a square window's corners and
+    spread around a round one; tag: a window seat beside a blank panel.
+  - airbag.py (lab, chip, road, inflate, bounce, timeline, tag): car_interior(), dummy() (target marks), bag() (seam,
+    vents, soft/hard), eye() (a blink in slow motion beside a 0.030 s timer); chip: a MEMS weight on springs; road: a
+    pothole and a meter with the firing line; inflate: a pump and a clock, then a pellet and N2 pairs; timeline: the
+    blink bar against the airbag bar, split in quarters.
+  - Lessons: sfx has no boom (it is v2set's, imported by v2_base as `boom`); Poppins has no ◯ ✓ → ✈ ★ for stat cards
+    (digits, + % ° × ½ • — only); a low perspective camera flattens an island into a plate (lift it to about 1 km for the
+    hook and the cover); verify_vo.py loads base.en file names, so for Whisper small point WHISPER_DIR at a folder of
+    links (base.en-encoder/decoder.int8.onnx -> small-*.int8.onnx, base.en-tokens.txt -> small-tokens.txt).
+- Checks: anchors all found, sweeps clean, save/restore balanced, covers inside the grid crop, in both languages.
+  Produce (one slug per run, dispatched 20:25Z; commits da27926 20:44Z causeway, b3781ba 20:47Z airbag, ea985e4 20:49Z
+  airwindow): causeway EN 71.97 s / AR 76.83 s, airwindow EN 73.47 s / AR 78.93 s, airbag EN 70.2 s / AR 73.2 s; all
+  -14.0 LUFS, peaks -1.7 to -2.0 dBFS, covers true; 13.5 / 13.8, 12.1 / 12.3, 10.0 / 9.9 MB. QA sheets and covers looked
+  at in both languages. Whisper small on the three English mixes: number formats only (CI's base.en heard "rusts" ->
+  "rests", "King Fahd" -> "Kingfaihaed", "fills" -> "shows" under the airbag's boom: small hears all three right).
+- LINEUP: 118-120 taken; fourteen entries ahead (121-134), nothing appended.

@@ -1,0 +1,38 @@
+episode: 118
+date: 2026-12-01
+video:
+  en: media/ep118-causeway-en.mp4
+  ar: media/ep118-causeway-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-01T14:00:00Z"    # 06:00 PT Tue Dec 1 (Monday Nov 30 carries 112-117)
+  title: "King Fahd Causeway: How Do You Drive to an Island Country? 🌊"
+  text: |
+    Saudi Arabia and Bahrain meet on a man-made island in the middle of the sea. 🌊
+    Bahrain is an island country, so how do you drive there? Where the sea is shallow, machines piled sand on the sea floor until it rose above the water, and big rocks on its sides break the waves. Where the sea is deeper, a wall of sand would block the water, so the road becomes a bridge and the sea flows underneath. The hot, salty Gulf rusts steel inside concrete, so the engineers chose a concrete that keeps salt out and tested it in the sea for years. The result: a road about 25 km long, half new land and half bridges, with an island in the middle just for the border.
+    Have you driven across it? How long was the line? 👇
+  next: "the round window of an airplane ✈️"
+  seo: "How the King Fahd Causeway between Saudi Arabia and Bahrain was built: about 25 km long, with five bridges (about 12.4 km in all) and seven embankments of sand and rock in the shallower water of the Gulf. The bridges cross the deeper water, so the sea keeps flowing under the road. The border posts of both countries stand on embankment No. 4, a man-made island in the middle (about 660,000 square metres) with two tower restaurants and coast guard towers. The concrete was chosen to resist the hot, salty sea, and test pieces were kept underwater, in the tidal zone and in the air. Construction ran from 1982 and the causeway opened in November 1986."
+  tags:
+    tiktok: "#bahrain #saudiarabia #engineering #howitworks #learnontiktok"
+    instagram: "#bahrain #saudiarabia #engineering #bridge #howitworks"
+    youtube: "#bahrain #saudiarabia #engineering"
+ar:
+  at:
+    default: "2026-12-01T08:00:00Z"    # Instagram 00:00 PT Tue Dec 1 = 11:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-01T08:30:00Z"     # 00:30 PT, 6 h after 117's Arabic TikTok (on hold, see above)
+  title: "جسر الملك فهد: كيف تصل بالسيارة إلى جزيرة؟ 🌊"
+  text: |
+    تلتقي السعودية والبحرين على جزيرة بناها الناس وسط البحر! 🌊
+    البحرين جزيرة، فكيف تصل إليها بالسيارة؟ حيث البحر قليل العمق، صبّوا الرمل في البحر حتى ارتفع فوق الماء، وغطّوا جوانبه بصخور كبيرة تكسر الأمواج. وحيث البحر أعمق، صار الطريق جسرًا يجري الماء تحته، لأن الجدار يمنع الماء من الجريان. والبحر هنا حار ومالح، والملح يُصدئ الحديد داخل الخرسانة، لذلك اختاروا خرسانة تمنع الملح واختبروها في البحر سنوات. والنتيجة: طريق طوله نحو خمسة وعشرين كيلومترًا، نصفه أرض جديدة ونصفه جسور، وفي وسطه جزيرة للحدود.
+    هل عبرت الجسر؟ كم انتظرت في الزحمة؟ 👇
+  next: "نافذة الطائرة المستديرة ✈️"
+  seo: "كيف بُني جسر الملك فهد بين السعودية والبحرين: طوله نحو ٢٥ كيلومترًا، وفيه خمسة جسور طولها معًا نحو ١٢٫٤ كيلومترًا، وسبعة أجزاء من الرمل والصخر في المياه الضحلة. الجسور فوق المياه الأعمق، فيبقى ماء البحر يجري تحت الطريق. ومراكز الحدود للبلدين على جزيرة صناعية في الوسط، فيها برجان. اختيرت الخرسانة لتقاوم البحر الحار المالح، واختُبرت قطع منها تحت الماء وبين الأمواج وفي الهواء. بدأ البناء سنة ١٩٨٢ وافتُتح الجسر في نوفمبر ١٩٨٦."
+  tags:
+    tiktok: "#البحرين #السعودية #هندسة #كيف_يعمل #معلومات"
+    instagram: "#جسر_الملك_فهد #البحرين #السعودية #هندسة #معلومات"
+    youtube: "#البحرين #السعودية #هندسة"
