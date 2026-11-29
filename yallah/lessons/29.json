@@ -1,0 +1,164 @@
+{
+ "title": "Nice things",
+ "slow_take": true,
+ "word": {
+  "full": "Beautiful",
+  "parts": [
+   "Beau",
+   "ti",
+   "ful"
+  ],
+  "say": [
+   "BYOO",
+   "tih",
+   "ful"
+  ],
+  "tts": [
+   "Byoo",
+   "tih",
+   "full"
+  ],
+  "slow": "Byoo... tih... full.",
+  "mean": "زوين",
+  "ar": {
+   "ma": "بيوتيفُل",
+   "pa": "بيوتيفُل"
+  }
+ },
+ "en": [
+  [
+   "What a nice day!",
+   "A",
+   "fe:sun",
+   {}
+  ],
+  [
+   "I like your shirt.",
+   "L",
+   "fe:shirt",
+   {}
+  ],
+  [
+   "The food is delicious.",
+   "A",
+   "fe:plate",
+   {}
+  ],
+  [
+   "This place is amazing.",
+   "L",
+   "fe:house",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Beautiful fiha 3 d l-7rouf mlsoqin: E, A, U! Kifach kat9rahom?",
+    "Beautiful فيها 3 د الحروف ملصقين: E، A، U! كيفاش كتقراهم؟",
+    "Beautiful has 3 vowels in a row: E, A, U! How do you read them?"
+   ]
+  ],
+  "board": [
+   "زوين",
+   "= ? ? ?"
+  ],
+  "ph": [
+   [
+    "Ina nhar zwin!",
+    "إينا نهار زوين!"
+   ],
+   [
+    "3jbatni l-9amija dyalek.",
+    "عجباتني القاميجة ديالك."
+   ],
+   [
+    "L-makla bnina.",
+    "الماكلة بنينة."
+   ],
+   [
+    "Had l-blasa wa3ra.",
+    "هاد البلاصة واعرة."
+   ],
+   [
+    "Chokran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "heart",
+   {}
+  ],
+  "sent": {
+   "en": "Morocco is a beautiful country!",
+   "hot": [
+    3
+   ],
+   "dz": "L-Maghrib blad zwina!",
+   "ar": "المغرب بلاد زوينة!"
+  },
+  "ah": [
+   "بيو",
+   "تي",
+   "فل"
+  ],
+  "mean": "زوين"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Beautiful fiha 3 7aruf wara ba3d: E, A, U! Kif bin2rahom?",
+    "Beautiful فيها 3 حروف ورا بعض: E، A، U! كيف بنقراهم؟",
+    "Beautiful has 3 vowels in a row: E, A, U! How do you read them?"
+   ]
+  ],
+  "board": [
+   "حلو",
+   "= ? ? ?"
+  ],
+  "ph": [
+   [
+    "Shu hal-yom el-7elu!",
+    "شو هاليوم الحلو!"
+   ],
+   [
+    "3ajbatni blouztak.",
+    "عجبتني بلوزتك."
+   ],
+   [
+    "El-akel tayyeb.",
+    "الأكل طيب."
+   ],
+   [
+    "Hal-mahal ktir 7elu.",
+    "هالمحل كتير حلو."
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "heart",
+   {}
+  ],
+  "sent": {
+   "en": "Palestine is a beautiful country!",
+   "hot": [
+    3
+   ],
+   "dz": "Falastin balad 7elu!",
+   "ar": "فلسطين بلد حلو!"
+  },
+  "ah": [
+   "بيو",
+   "تي",
+   "فل"
+  ],
+  "mean": "حلو"
+ }
+}

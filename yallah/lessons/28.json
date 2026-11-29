@@ -1,0 +1,159 @@
+{
+ "title": "At the beach",
+ "slow_take": true,
+ "word": {
+  "full": "Island",
+  "parts": [
+   "Is",
+   "land"
+  ],
+  "say": [
+   "EYE",
+   "lund"
+  ],
+  "tts": [
+   "Eye",
+   "lund"
+  ],
+  "slow": "Eye... lund.",
+  "mean": "الجزيرة",
+  "ar": {
+   "ma": "آيلَند",
+   "pa": "آيلَند"
+  }
+ },
+ "en": [
+  [
+   "Let's go swimming.",
+   "A",
+   "water",
+   {}
+  ],
+  [
+   "The sea is warm.",
+   "L",
+   "fe:sun",
+   {}
+  ],
+  [
+   "Bring a towel.",
+   "A",
+   "fe:towel",
+   {}
+  ],
+  [
+   "I love the sand.",
+   "L",
+   "heart",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Island fiha S, walakin ma katnte9hach! Kifach kat9raha?",
+    "Island فيها S، ولكن ما كتنطقهاش! كيفاش كتقراها؟",
+    "Island has an S, but you don't say it! How do you read it?"
+   ]
+  ],
+  "board": [
+   "الجزيرة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Yallah n3oumou.",
+    "يالله نعومو."
+   ],
+   [
+    "L-b7ar sokhoun.",
+    "البحر سخون."
+   ],
+   [
+    "Jib l-fouta.",
+    "جيب الفوطة."
+   ],
+   [
+    "Kanbghi r-rmla.",
+    "كنبغي الرملة."
+   ],
+   [
+    "Chouf l-flouka!",
+    "شوف الفلوكة!"
+   ]
+  ],
+  "ph5": [
+   "Look at the boat!",
+   "A",
+   "fe:boat",
+   {}
+  ],
+  "sent": {
+   "en": "We visited a small island.",
+   "hot": [
+    4
+   ],
+   "dz": "Zerna wa7d l-jazira sghira.",
+   "ar": "زرنا واحد الجزيرة صغيرة."
+  },
+  "ah": [
+   "آي",
+   "لند"
+  ],
+  "mean": "الجزيرة"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Island fiha S, bas ma bnilfozha! Kif bin2raha?",
+    "Island فيها S، بس ما بنلفظها! كيف بنقراها؟",
+    "Island has an S, but you don't say it! How do you read it?"
+   ]
+  ],
+  "board": [
+   "الجزيرة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Yalla nisba7.",
+    "يلا نسبح."
+   ],
+   [
+    "El-ba7r dafi.",
+    "البحر دافي."
+   ],
+   [
+    "Jib il-bashkir.",
+    "جيب البشكير."
+   ],
+   [
+    "B7ebb er-ramel.",
+    "بحب الرمل."
+   ],
+   [
+    "Shuf el-markab!",
+    "شوف المركب!"
+   ]
+  ],
+  "ph5": [
+   "Look at the boat!",
+   "A",
+   "fe:boat",
+   {}
+  ],
+  "sent": {
+   "en": "We visited a small island.",
+   "hot": [
+    4
+   ],
+   "dz": "Zurna jazire zghire.",
+   "ar": "زرنا جزيرة زغيرة."
+  },
+  "ah": [
+   "آي",
+   "لند"
+  ],
+  "mean": "الجزيرة"
+ }
+}

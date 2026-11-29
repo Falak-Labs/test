@@ -1,0 +1,159 @@
+{
+ "title": "Music time",
+ "slow_take": true,
+ "word": {
+  "full": "Listen",
+  "parts": [
+   "Lis",
+   "ten"
+  ],
+  "say": [
+   "LISS",
+   "un"
+  ],
+  "tts": [
+   "Liss",
+   "un"
+  ],
+  "slow": "Liss... sun.",
+  "mean": "سمع",
+  "ar": {
+   "ma": "ليسِن",
+   "pa": "ليسِن"
+  }
+ },
+ "en": [
+  [
+   "Turn up the music!",
+   "A",
+   "fe:music",
+   {}
+  ],
+  [
+   "I love this song.",
+   "L",
+   "heart",
+   {}
+  ],
+  [
+   "Can you sing?",
+   "A",
+   "fe:mic",
+   {}
+  ],
+  [
+   "Let's dance!",
+   "L",
+   "smile",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Listen fiha T, walakin 7ta wa7d ma kaynte9ha! Kifach?",
+    "Listen فيها T، ولكن حتى واحد ما كينطقها! كيفاش؟",
+    "Listen has a T, but nobody says it! How do you read it?"
+   ]
+  ],
+  "board": [
+   "سمع",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Tle3 l-mosi9a!",
+    "طلع الموسيقى!"
+   ],
+   [
+    "Kanbghi had l-ghniya.",
+    "كنبغي هاد الغنية."
+   ],
+   [
+    "Wach kat3ref tghenni?",
+    "واش كتعرف تغني؟"
+   ],
+   [
+    "Yallah nchet7ou!",
+    "يالله نشطحو!"
+   ],
+   [
+    "Tfih 3afak.",
+    "طفيه عافاك."
+   ]
+  ],
+  "ph5": [
+   "Turn it off, please.",
+   "A",
+   "fe:stop",
+   {}
+  ],
+  "sent": {
+   "en": "Listen to me, please!",
+   "hot": [
+    0
+   ],
+   "dz": "Sme3 liya 3afak!",
+   "ar": "سمع ليا عافاك!"
+  },
+  "ah": [
+   "ليس",
+   "ن"
+  ],
+  "mean": "سمع"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Listen fiha T, bas wala 7ada byilfozha! Kif?",
+    "Listen فيها T، بس ولا حدا بيلفظها! كيف؟",
+    "Listen has a T, but nobody says it! How do you read it?"
+   ]
+  ],
+  "board": [
+   "اسمع",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "3alli el-musi2a!",
+    "علّي الموسيقى!"
+   ],
+   [
+    "B7ebb hal-ghinniye.",
+    "بحب هالغنية."
+   ],
+   [
+    "Bti3ref tghanni?",
+    "بتعرف تغني؟"
+   ],
+   [
+    "Yalla nur2os!",
+    "يلا نرقص!"
+   ],
+   [
+    "Tfih law sama7t.",
+    "طفيه لو سمحت."
+   ]
+  ],
+  "ph5": [
+   "Turn it off, please.",
+   "A",
+   "fe:stop",
+   {}
+  ],
+  "sent": {
+   "en": "Listen to me, please!",
+   "hot": [
+    0
+   ],
+   "dz": "Isma3ni law sama7t!",
+   "ar": "اسمعني لو سمحت!"
+  },
+  "ah": [
+   "ليس",
+   "ن"
+  ],
+  "mean": "اسمع"
+ }
+}

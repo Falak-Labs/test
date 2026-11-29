@@ -1,0 +1,12 @@
+# Yallah Say, episode 28 (ma): five phrases, quiz, hard word (Island) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Island فيها S، ولكن ما كتنطقهاش! كيفاش كتقراها؟
+T | p01t | يالله نعومو.
+T | p02t | البحر سخون.
+T | p03t | جيب الفوطة.
+T | p04t | كنبغي الرملة.
+T | p05t | شوف الفلوكة!
+T | tw | Island.
+T | w6 | Good job! Island!
+T | v2 | زرنا واحد الجزيرة صغيرة.
+T | Tsl | Eye... lund.

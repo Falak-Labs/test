@@ -1,0 +1,12 @@
+# Yallah Say, episode 28 (pa): five phrases, quiz, hard word (Island) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Island فيها S، بس ما بنلفظها! كيف بنقراها؟
+T | p01t | يلا نسبح.
+T | p02t | البحر دافي.
+T | p03t | جيب البشكير.
+T | p04t | بحب الرمل.
+T | p05t | شوف المركب!
+T | tw | Island.
+T | w6 | Good job! Island!
+T | v2 | زرنا جزيرة زغيرة.
+T | Tsl | Eye... lund.

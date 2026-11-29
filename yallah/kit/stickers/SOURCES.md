@@ -7,6 +7,7 @@ Microsoft Fluent Emoji, MIT licence (LICENSE-FluentEmoji.txt), from github.com/m
 | airplane | assets/Airplane/3D/airplane_3d.png |
 | alarm | assets/Alarm clock/3D/alarm_clock_3d.png |
 | ball | assets/Soccer ball/3D/soccer_ball_3d.png |
+| boat | assets/Sailboat/3D/sailboat_3d.png |
 | book | assets/Open book/3D/open_book_3d.png |
 | boy | assets/Boy/Default/3D/boy_3d_default.png |
 | bulb | assets/Light bulb/3D/light_bulb_3d.png |
@@ -30,8 +31,10 @@ Microsoft Fluent Emoji, MIT licence (LICENSE-FluentEmoji.txt), from github.com/m
 | leafy | assets/Leafy green/3D/leafy_green_3d.png |
 | luggage | assets/Luggage/3D/luggage_3d.png |
 | man | assets/Man/Default/3D/man_3d_default.png |
+| mic | assets/Microphone/3D/microphone_3d.png |
 | mirror | assets/Mirror/3D/mirror_3d.png |
 | moon | assets/Crescent moon/3D/crescent_moon_3d.png |
+| music | assets/Musical notes/3D/musical_notes_3d.png |
 | party | assets/Party popper/3D/party_popper_3d.png |
 | passport | assets/Passport control/3D/passport_control_3d.png |
 | pencil | assets/Pencil/3D/pencil_3d.png |
@@ -54,6 +57,7 @@ Microsoft Fluent Emoji, MIT licence (LICENSE-FluentEmoji.txt), from github.com/m
 | thermo | assets/Thermometer/3D/thermometer_3d.png |
 | thumbs_up | assets/Thumbs up/Default/3D/thumbs_up_3d_default.png |
 | tomato | assets/Tomato/3D/tomato_3d.png |
+| towel | assets/Beach with umbrella/3D/beach_with_umbrella_3d.png |
 | trophy | assets/Trophy/3D/trophy_3d.png |
 | turtle | assets/Turtle/3D/turtle_3d.png |
 | woman | assets/Woman/Default/3D/woman_3d_default.png |

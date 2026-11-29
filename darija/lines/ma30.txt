@@ -1,0 +1,12 @@
+# Yallah Say, episode 30 (ma): five phrases, quiz, hard word (Listen) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Listen فيها T، ولكن حتى واحد ما كينطقها! كيفاش؟
+T | p01t | طلع الموسيقى!
+T | p02t | كنبغي هاد الغنية.
+T | p03t | واش كتعرف تغني؟
+T | p04t | يالله نشطحو!
+T | p05t | طفيه عافاك.
+T | tw | Listen.
+T | w6 | Good job! Listen!
+T | v2 | سمع ليا عافاك!
+T | Tsl | Liss... sun.
