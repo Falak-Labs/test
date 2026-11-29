@@ -78,6 +78,8 @@ for lang in langs:
         if not fit and ("min" in eng or "max" in eng):                                 # STYLE v4 (Nov 29): normal speed up to `max` seconds
             fit = ["--min", str(eng.get("min", 0)), "--max", str(eng.get("max", 9999))]
         pace = show_tempo(kit)                              # the 4-minute show: the pace of the builds around the lines
+        if pace and ("min" in eng or "max" in eng):         # STYLE v4 (Nov 29): the show's own lines and its closing lines are read
+            pace = 1.0                                      # at normal speed too (kit/show/README.md), whatever the pace of its builds
         if pace:
             fit = ["--tempo", f"{pace:.4f}"]
         run([sys.executable, "-I", "-u", "tools/make_vo_eleven.py", lines, vo, "--voice", str(eng["voice"]),

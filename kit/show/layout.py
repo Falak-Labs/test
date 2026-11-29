@@ -478,6 +478,64 @@ def icon_tower(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_pot(c, x, y, s, col, a=1.0):
+    """A cooking pot with its lid on a burner with three flames: a kitchen (sm09, "No kitchen")."""
+    c.save()
+    c.translate(x, y)
+    body = skia.Path()                                                                                       # the pot: square shoulders, round bottom
+    body.moveTo(-0.36 * s, -0.20 * s)
+    body.lineTo(0.36 * s, -0.20 * s)
+    body.lineTo(0.36 * s, 0.14 * s)
+    body.cubicTo(0.36 * s, 0.22 * s, 0.30 * s, 0.26 * s, 0.24 * s, 0.26 * s)
+    body.lineTo(-0.24 * s, 0.26 * s)
+    body.cubicTo(-0.30 * s, 0.26 * s, -0.36 * s, 0.22 * s, -0.36 * s, 0.14 * s)
+    body.close()
+    c.drawPath(body, P(col, a))
+    for sx in (-1, 1):                                                                                       # two handles
+        c.drawRRect(rr((sx * 0.45 - 0.10) * s, -0.15 * s, 0.20 * s, 0.09 * s, 0.045 * s), P(col, a))
+    c.drawRRect(rr(-0.42 * s, -0.34 * s, 0.84 * s, 0.09 * s, 0.045 * s), P(col, a))                          # the lid
+    c.drawRRect(rr(-0.08 * s, -0.45 * s, 0.16 * s, 0.12 * s, 0.05 * s), P(col, a))                           # its knob
+    for fx_ in (-0.23, 0.0, 0.23):                                                                           # the burner's flames
+        f = skia.Path()
+        f.moveTo(fx_ * s, 0.30 * s)
+        f.cubicTo((fx_ + 0.10) * s, 0.40 * s, (fx_ + 0.08) * s, 0.50 * s, fx_ * s, 0.50 * s)
+        f.cubicTo((fx_ - 0.08) * s, 0.50 * s, (fx_ - 0.10) * s, 0.40 * s, fx_ * s, 0.30 * s)
+        c.drawPath(f, P(col, 0.85 * a))
+    c.drawRRect(rr(-0.42 * s, 0.52 * s, 0.84 * s, 0.065 * s, 0.03 * s), P(col, a))                           # the hob
+    c.restore()
+
+
+def icon_shield(c, x, y, s, col, a=1.0):
+    """A guard's shield with a star: somebody watching the door (sm09, "No guard")."""
+    c.save()
+    c.translate(x, y)
+    p = skia.Path()
+    p.moveTo(0, -0.56 * s)
+    p.cubicTo(0.16 * s, -0.46 * s, 0.32 * s, -0.42 * s, 0.46 * s, -0.42 * s)
+    p.lineTo(0.46 * s, 0.02 * s)
+    p.cubicTo(0.46 * s, 0.30 * s, 0.24 * s, 0.48 * s, 0, 0.58 * s)
+    p.cubicTo(-0.24 * s, 0.48 * s, -0.46 * s, 0.30 * s, -0.46 * s, 0.02 * s)
+    p.lineTo(-0.46 * s, -0.42 * s)
+    p.cubicTo(-0.32 * s, -0.42 * s, -0.16 * s, -0.46 * s, 0, -0.56 * s)
+    p.close()
+    c.drawPath(p, P(col, a))
+    star(c, 0, -0.01 * s, 0.25 * s, NAVY, 0.55 * a)
+    c.restore()
+
+
+def icon_storm(c, x, y, s, col, a=1.0):
+    """A cloud with a lightning bolt and rain: a bad day (sm09, the ribbon of "You vs a Bad Day")."""
+    c.save()
+    c.translate(x, y)
+    for cx_, cy_, r in ((-0.27, -0.16, 0.19), (-0.02, -0.30, 0.25), (0.26, -0.18, 0.20)):                   # the cloud
+        c.drawCircle(cx_ * s, cy_ * s, r * s, P(col, a))
+    c.drawRRect(rr(-0.48 * s, -0.20 * s, 0.96 * s, 0.24 * s, 0.12 * s), P(col, a))
+    c.drawPath(_path([(0.07, 0.10), (-0.13, 0.36), (-0.01, 0.36), (-0.09, 0.60), (0.17, 0.27), (0.04, 0.27), (0.14, 0.10)], s), P(col, a))    # the bolt
+    for dx in (-0.34, 0.33):                                                                                 # two streaks of rain
+        c.drawLine(dx * s, 0.14 * s, (dx - 0.07) * s, 0.36 * s, P(col, 0.8 * a, stroke=0.065 * s))
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -680,7 +738,8 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "snow": icon_snow, "clock": icon_clock, "coin": icon_coin, "boat": icon_boat, "bridge": icon_bridge,
         "rock": icon_rock, "flat": icon_flat, "down": icon_down, "pause": icon_pause, "rewind": icon_rewind,
         "hourglass": icon_hourglass, "umbrella": icon_umbrella, "shortcut": icon_shortcut, "lighthouse": icon_lighthouse,
-        "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower}
+        "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower, "pot": icon_pot,
+        "shield": icon_shield, "storm": icon_storm}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 

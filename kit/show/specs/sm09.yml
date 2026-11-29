@@ -1,0 +1,73 @@
+# Survival Mode 9: You vs a Bad Day. Four small everyday things, told as one bad day by the clock, all four with Mansour
+# in Arabic: 6 AM and freezing (the hand warmer), lunch time with no kitchen (instant noodles), 5 PM and a box that falls
+# (bubble wrap), midnight and a door any key could open (the pin tumbler lock). The worlds are times of day, not places. "No fire. No
+# kitchen. No guard." names three of them. THE FIRST EPISODE WRITTEN TO STYLE v4 (owner, Nov 29 2026): the show's own
+# lines have no audio tags and no slang, the Arabic is simple Arabic everyone understands, and they are read at normal
+# speed by Miles (English) and Mansour (Arabic), like the closing lines `survivalpromov4`. The four builds are still
+# pre-v4 ones (96-111: J. Ballen and Mansour with audio tags, about x1.1), so the voice changes inside the levels until
+# the stock holds v4 builds (118 on).
+levels:
+  - kit: handwarmer
+    music: arctic
+    color: "#8FD3FF"
+    shot: 0.7                         # the finger clicking the disc in the cold blue liquid (the pouch in its red mittens sits mid-frame, behind the thumbnail's title)
+    still: 4.4                        # the glowing pouch in red mittens under a dark sky
+    en: {world: "6 AM", boss: "THE COLD", sub: "FROZEN FINGERS  ·  NO FIRE IN YOUR POCKET", unlocked: "THE HAND WARMER",
+         stamp: "TOO COLD", chips: [["1", "CLICK"], ["54°C", "IN SECONDS"], ["10 h", "THROWAWAY KIND"]]}
+    ar: {world: "السادسة صباحًا", boss: "البرد", sub: "أصابع متجمدة  ·  ولا نار في الجيب", unlocked: "مدفأة اليد",
+         stamp: "برد شديد", chips: [["1", "ضغطة واحدة"], ["54°C", "في ثوانٍ"], ["10 h", "من الدفء"]]}
+  - kit: noodles
+    music: oasis
+    color: "#FFC46B"
+    shot: 58.6                        # the steaming cup with a fork lifting the noodles (the hook is a bare block, then one strand under a lens)
+    still: 59.0
+    en: {world: "LUNCH TIME", boss: "THE HUNGER", sub: "NO POT  ·  NO STOVE", unlocked: "INSTANT NOODLES",
+         stamp: "NO STOVE", chips: [["1958", "THE FIRST ONE"], ["1 YEAR", "IN A SHED"], ["124 B", "SERVINGS IN 2025"]]}
+    ar: {world: "وقت الغداء", boss: "الجوع", sub: "بلا مطبخ", unlocked: "النودلز السريعة",
+         stamp: "بلا مطبخ", chips: [["1958", "أول نودلز سريعة"], ["1", "سنة في المخزن"], ["124", "مليار وجبة في 2025"]]}
+  - kit: bubblewrap
+    music: desert
+    color: "#7FE8C8"
+    shot: 0.6                         # the wall of bubbles behind an armchair, close up
+    still: 4.0                        # the whole room: the bubble wallpaper nobody wanted
+    en: {world: "5 PM", boss: "THE DROP", sub: "EVERY BOX  ·  ONE HARD FALL", unlocked: "BUBBLE WRAP",
+         stamp: "FRAGILE", chips: [["2", "SHOWER CURTAINS"], ["1", "WALLPAPER FLOP"], ["1000s", "OF AIR BUBBLES"]]}
+    ar: {world: "الخامسة مساءً", boss: "السقوط", sub: "كل صندوق  ·  وسقطة واحدة", unlocked: "غلاف الفقاعات",
+         stamp: "قابل للكسر", chips: [["2", "ستارتا حمّام"], ["1", "ورق جدران فاشل"], ["1000s", "فقاعة هواء"]]}
+  - kit: pinlock
+    music: ondol
+    color: "#C4B5FD"
+    shot: 43.0                        # the whole front door on its wall (the hook's lens with the five pins sits right under the red stamp)
+    still: 59.6                       # the key in the lock at night, the pins lined up
+    en: {world: "MIDNIGHT", boss: "THE WRONG KEY", sub: "ONE DOOR  ·  THOUSANDS OF KEYS", unlocked: "THE PIN TUMBLER LOCK",
+         stamp: "ANY KEY", chips: [["5", "PINS"], ["1000s", "OF KEYS"], ["4,000", "YEARS OLD"]]}
+    ar: {world: "منتصف الليل", boss: "المفتاح الخطأ", sub: "باب واحد  ·  وآلاف المفاتيح", unlocked: "قفل الدبابيس",
+         stamp: "أي مفتاح", chips: [["5", "دبابيس"], ["1000+", "مفتاح مختلف"], ["4,000", "سنة عمر الفكرة"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS A BAD DAY"
+  ribbon: "YOU VS A BAD DAY"
+  ribbon_icon: storm
+  ribbon_crossed: false
+  no_icons: [flame, pot, shield]
+  result_label: "TIMES YOU COMPLAINED"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: survived, stat: complain}
+  emph: [FIRE, KITCHEN, GUARD, FOUR, PROBLEMS, DAY, CONGRATS, SURVIVED, MORNING, FREEZING, FROZEN, POCKET, LUNCH, HUNGRY,
+         NOODLES, POT, STOVE, AFTERNOON, BOX, FALL, MIDNIGHT, SLEEP, LOCK, KEY, COMPLAIN, HOME, COLD, HUNGER, DROP, WRONG,
+         SALTY, HOLES, AIR, PINS, BOSSES, YOUTUBE, SUBSCRIBE, ENGINEER, FINAL, ONE, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد يوم صعب"
+  ribbon: "أنت ضد يوم صعب"
+  ribbon_icon: storm
+  ribbon_crossed: false
+  no_icons: [flame, pot, shield]
+  result_label: "كم مرة اشتكيت؟"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines in simple Arabic, read by Mansour at normal speed (series/survivalpromov4_lines_ar_sa.txt)
+  or_boss: "وإلا سيفوز الزعيم"
+  next: "العالم القادم قريب"
+  cues: {sub: "نجوت", stat: "تشتك"}
+  emph: ["نار", "مطبخ", "حارس", "أربع", "مشكلات", "ومبروك", "نجوتَ", "صباحًا", "بارد", "متجمدة", "جيبك", "الغداء", "جائع",
+         "النودلز", "مساءً", "صندوق", "وسقطة", "الليل", "تنام", "القفل", "مفتاح", "تشتكِ", "أهلك", "البرد", "والجوع",
+         "والسقوط", "والمفتاح", "مالح", "وثقوب", "وهواء", "دبابيس", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
