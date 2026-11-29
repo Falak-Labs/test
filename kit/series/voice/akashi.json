@@ -3,9 +3,9 @@
  "model": "eleven_v4",
  "tempo": 1.12,
  "gap": 0.35,
- "duration": 66.664,
- "words": 173,
- "words_per_sec": 2.6,
+ "duration": 66.404,
+ "words": 170,
+ "words_per_sec": 2.56,
  "lines": [
   {
    "line": 1,
@@ -88,899 +88,884 @@
   {
    "line": 2,
    "start": 5.312,
-   "end": 10.269,
-   "text": "Its two towers stood alone in the sea, and the quake shoved them apart! Did they start over?",
+   "end": 9.168,
+   "text": "The quake shoved its two lonely towers apart! Did they start over?",
    "words": [
     {
-     "w": "Its",
-     "start": 5.496,
-     "end": 5.526
-    },
-    {
-     "w": "two",
-     "start": 5.597,
-     "end": 5.74
-    },
-    {
-     "w": "towers",
-     "start": 5.812,
-     "end": 6.24
-    },
-    {
-     "w": "stood",
-     "start": 6.347,
-     "end": 6.454
-    },
-    {
-     "w": "alone",
-     "start": 6.669,
-     "end": 6.883
-    },
-    {
-     "w": "in",
-     "start": 6.919,
-     "end": 6.954
-    },
-    {
-     "w": "the",
-     "start": 7.026,
-     "end": 7.097
-    },
-    {
-     "w": "sea,",
-     "start": 7.169,
-     "end": 7.669
-    },
-    {
-     "w": "and",
-     "start": 7.704,
-     "end": 7.74
-    },
-    {
-     "w": "the",
-     "start": 7.812,
-     "end": 7.883
+     "w": "The",
+     "start": 5.414,
+     "end": 5.435
     },
     {
      "w": "quake",
-     "start": 7.954,
-     "end": 8.169
+     "start": 5.506,
+     "end": 5.792
     },
     {
      "w": "shoved",
-     "start": 8.312,
-     "end": 8.526
+     "start": 5.863,
+     "end": 6.078
     },
     {
-     "w": "them",
-     "start": 8.597,
-     "end": 8.669
+     "w": "its",
+     "start": 6.149,
+     "end": 6.363
+    },
+    {
+     "w": "two",
+     "start": 6.471,
+     "end": 6.578
+    },
+    {
+     "w": "lonely",
+     "start": 6.649,
+     "end": 6.935
+    },
+    {
+     "w": "towers",
+     "start": 7.006,
+     "end": 7.363
     },
     {
      "w": "apart!",
-     "start": 8.74,
-     "end": 9.169
+     "start": 7.471,
+     "end": 8.078
     },
     {
      "w": "Did",
-     "start": 9.24,
-     "end": 9.383
+     "start": 8.149,
+     "end": 8.292
     },
     {
      "w": "they",
-     "start": 9.454,
-     "end": 9.526
+     "start": 8.363,
+     "end": 8.435
     },
     {
      "w": "start",
-     "start": 9.597,
-     "end": 9.812
+     "start": 8.506,
+     "end": 8.721
     },
     {
      "w": "over?",
-     "start": 9.883,
-     "end": 10.454
+     "start": 8.792,
+     "end": 9.292
     }
    ]
   },
   {
    "line": 3,
-   "start": 10.581,
-   "end": 14.137,
+   "start": 9.48,
+   "end": 13.037,
    "text": "Well, those towers were built for way bigger quakes.",
    "words": [
     {
      "w": "Well,",
-     "start": 10.792,
-     "end": 11.291
+     "start": 9.691,
+     "end": 10.191
     },
     {
      "w": "those",
-     "start": 11.505,
-     "end": 11.72
+     "start": 10.405,
+     "end": 10.62
     },
     {
      "w": "towers",
-     "start": 11.791,
-     "end": 12.077
+     "start": 10.691,
+     "end": 10.977
     },
     {
      "w": "were",
-     "start": 12.148,
-     "end": 12.292
+     "start": 11.048,
+     "end": 11.191
     },
     {
      "w": "built",
-     "start": 12.398,
-     "end": 12.506
+     "start": 11.298,
+     "end": 11.405
     },
     {
      "w": "for",
-     "start": 12.684,
-     "end": 12.862
+     "start": 11.584,
+     "end": 11.762
     },
     {
      "w": "way",
-     "start": 12.935,
-     "end": 13.22
+     "start": 11.834,
+     "end": 12.12
     },
     {
      "w": "bigger",
-     "start": 13.291,
-     "end": 13.505
+     "start": 12.191,
+     "end": 12.405
     },
     {
      "w": "quakes.",
-     "start": 13.577,
-     "end": 14.22
+     "start": 12.477,
+     "end": 13.12
     }
    ]
   },
   {
    "line": 4,
-   "start": 14.449,
-   "end": 18.995,
-   "text": "But typhoons slam towers almost as tall as the Eiffel Tower!",
+   "start": 13.348,
+   "end": 18.48,
+   "text": "But typhoon winds push on towers almost as tall as the Eiffel Tower!",
    "words": [
     {
      "w": "But",
-     "start": 15.134,
-     "end": 15.277
+     "start": 14.05,
+     "end": 14.193
     },
     {
-     "w": "typhoons",
-     "start": 15.348,
-     "end": 15.92
+     "w": "typhoon",
+     "start": 14.264,
+     "end": 14.764
     },
     {
-     "w": "slam",
-     "start": 15.991,
-     "end": 16.205
+     "w": "winds",
+     "start": 14.836,
+     "end": 15.193
+    },
+    {
+     "w": "push",
+     "start": 15.336,
+     "end": 15.55
+    },
+    {
+     "w": "on",
+     "start": 15.621,
+     "end": 15.693
     },
     {
      "w": "towers",
-     "start": 16.277,
-     "end": 16.705
+     "start": 15.764,
+     "end": 16.193
     },
     {
      "w": "almost",
-     "start": 16.848,
-     "end": 17.205
+     "start": 16.264,
+     "end": 16.621
     },
     {
      "w": "as",
-     "start": 17.277,
-     "end": 17.348
+     "start": 16.693,
+     "end": 16.836
     },
     {
      "w": "tall",
-     "start": 17.42,
-     "end": 17.634
+     "start": 16.871,
+     "end": 17.121
     },
     {
      "w": "as",
-     "start": 17.705,
-     "end": 17.777
+     "start": 17.193,
+     "end": 17.264
     },
     {
      "w": "the",
-     "start": 17.848,
-     "end": 17.92
+     "start": 17.336,
+     "end": 17.407
     },
     {
      "w": "Eiffel",
-     "start": 18.062,
-     "end": 18.42
+     "start": 17.55,
+     "end": 17.836
     },
     {
      "w": "Tower!",
-     "start": 18.491,
-     "end": 19.134
+     "start": 17.979,
+     "end": 18.621
     }
    ]
   },
   {
    "line": 5,
-   "start": 19.307,
-   "end": 23.424,
+   "start": 18.793,
+   "end": 22.91,
    "text": "So each tower hides twenty swinging weights that fight the sway.",
    "words": [
     {
      "w": "So",
-     "start": 19.521,
-     "end": 19.736
+     "start": 19.007,
+     "end": 19.221
     },
     {
      "w": "each",
-     "start": 19.879,
-     "end": 20.093
+     "start": 19.364,
+     "end": 19.579
     },
     {
      "w": "tower",
-     "start": 20.164,
-     "end": 20.45
+     "start": 19.65,
+     "end": 19.936
     },
     {
      "w": "hides",
-     "start": 20.521,
-     "end": 20.807
+     "start": 20.007,
+     "end": 20.293
     },
     {
      "w": "twenty",
-     "start": 20.95,
-     "end": 21.236
+     "start": 20.436,
+     "end": 20.721
     },
     {
      "w": "swinging",
-     "start": 21.307,
-     "end": 21.664
+     "start": 20.793,
+     "end": 21.15
     },
     {
      "w": "weights",
-     "start": 21.736,
-     "end": 22.021
+     "start": 21.221,
+     "end": 21.507
     },
     {
      "w": "that",
-     "start": 22.236,
-     "end": 22.379
+     "start": 21.721,
+     "end": 21.864
     },
     {
      "w": "fight",
-     "start": 22.521,
-     "end": 22.736
+     "start": 22.007,
+     "end": 22.221
     },
     {
      "w": "the",
-     "start": 22.807,
-     "end": 22.879
+     "start": 22.293,
+     "end": 22.364
     },
     {
      "w": "sway.",
-     "start": 22.986,
-     "end": 23.593
+     "start": 22.471,
+     "end": 23.079
     }
    ]
   },
   {
    "line": 6,
-   "start": 23.737,
-   "end": 26.931,
+   "start": 23.222,
+   "end": 26.417,
    "text": "But a span that long needs super strong cables!",
    "words": [
     {
      "w": "But",
-     "start": 23.86,
-     "end": 24.003
+     "start": 23.346,
+     "end": 23.488
     },
     {
      "w": "a",
-     "start": 24.074,
-     "end": 24.146
+     "start": 23.56,
+     "end": 23.631
     },
     {
      "w": "span",
-     "start": 24.324,
-     "end": 24.503
+     "start": 23.81,
+     "end": 23.988
     },
     {
      "w": "that",
-     "start": 24.574,
-     "end": 24.788
+     "start": 24.06,
+     "end": 24.274
     },
     {
      "w": "long",
-     "start": 24.86,
-     "end": 25.146
+     "start": 24.346,
+     "end": 24.631
     },
     {
      "w": "needs",
-     "start": 25.288,
-     "end": 25.431
+     "start": 24.774,
+     "end": 24.917
     },
     {
      "w": "super",
-     "start": 25.574,
-     "end": 25.86
+     "start": 25.06,
+     "end": 25.346
     },
     {
      "w": "strong",
-     "start": 25.931,
-     "end": 26.217
+     "start": 25.417,
+     "end": 25.703
     },
     {
      "w": "cables!",
-     "start": 26.288,
-     "end": 27.003
+     "start": 25.774,
+     "end": 26.488
     }
    ]
   },
   {
    "line": 7,
-   "start": 27.244,
-   "end": 32.675,
+   "start": 26.729,
+   "end": 32.161,
    "text": "So each cable is over a meter thick... almost thirty-seven thousand wires!",
    "words": [
     {
      "w": "So",
-     "start": 27.458,
-     "end": 27.672
+     "start": 26.944,
+     "end": 27.158
     },
     {
      "w": "each",
-     "start": 27.815,
-     "end": 28.029
+     "start": 27.301,
+     "end": 27.515
     },
     {
      "w": "cable",
-     "start": 28.101,
-     "end": 28.387
+     "start": 27.587,
+     "end": 27.872
     },
     {
      "w": "is",
-     "start": 28.458,
-     "end": 28.601
+     "start": 27.944,
+     "end": 28.087
     },
     {
      "w": "over",
-     "start": 28.708,
-     "end": 28.815
+     "start": 28.194,
+     "end": 28.301
     },
     {
      "w": "a",
-     "start": 28.887,
-     "end": 28.958
+     "start": 28.372,
+     "end": 28.444
     },
     {
      "w": "meter",
-     "start": 29.101,
-     "end": 29.387
+     "start": 28.587,
+     "end": 28.872
     },
     {
      "w": "thick...",
-     "start": 29.529,
-     "end": 30.092
+     "start": 29.015,
+     "end": 29.578
     },
     {
      "w": "almost",
-     "start": 30.271,
-     "end": 30.449
+     "start": 29.756,
+     "end": 29.935
     },
     {
      "w": "thirty-seven",
-     "start": 30.592,
-     "end": 31.235
+     "start": 30.078,
+     "end": 30.721
     },
     {
      "w": "thousand",
-     "start": 31.449,
-     "end": 31.878
+     "start": 30.935,
+     "end": 31.363
     },
     {
      "w": "wires!",
-     "start": 32.021,
-     "end": 32.806
+     "start": 31.506,
+     "end": 32.292
     }
    ]
   },
   {
    "line": 8,
-   "start": 32.987,
-   "end": 36.184,
-   "text": "But summer sun makes all that steel grow!",
+   "start": 32.473,
+   "end": 35.604,
+   "text": "But summer sun makes all that metal grow!",
    "words": [
     {
      "w": "But",
-     "start": 33.552,
-     "end": 33.695
+     "start": 33.036,
+     "end": 33.179
     },
     {
      "w": "summer",
-     "start": 33.766,
-     "end": 33.98
+     "start": 33.321,
+     "end": 33.536
     },
     {
      "w": "sun",
-     "start": 34.052,
-     "end": 34.338
+     "start": 33.607,
+     "end": 33.893
     },
     {
      "w": "makes",
-     "start": 34.409,
-     "end": 34.623
+     "start": 33.964,
+     "end": 34.179
     },
     {
      "w": "all",
-     "start": 34.766,
-     "end": 34.98
+     "start": 34.321,
+     "end": 34.536
     },
     {
      "w": "that",
-     "start": 35.052,
-     "end": 35.195
+     "start": 34.607,
+     "end": 34.75
     },
     {
-     "w": "steel",
-     "start": 35.266,
-     "end": 35.552
+     "w": "metal",
+     "start": 34.821,
+     "end": 35.036
     },
     {
      "w": "grow!",
-     "start": 35.623,
-     "end": 36.409
+     "start": 35.107,
+     "end": 35.821
     }
    ]
   },
   {
    "line": 9,
-   "start": 36.496,
-   "end": 39.593,
+   "start": 35.917,
+   "end": 39.013,
    "text": "So the road stretches up to two meters a day!",
    "words": [
     {
      "w": "So",
-     "start": 36.637,
-     "end": 36.78
+     "start": 36.058,
+     "end": 36.201
     },
     {
      "w": "the",
-     "start": 36.852,
-     "end": 36.995
+     "start": 36.272,
+     "end": 36.415
     },
     {
      "w": "road",
-     "start": 37.066,
-     "end": 37.28
+     "start": 36.487,
+     "end": 36.701
     },
     {
      "w": "stretches",
-     "start": 37.352,
-     "end": 37.709
+     "start": 36.772,
+     "end": 37.129
     },
     {
      "w": "up",
-     "start": 37.78,
-     "end": 37.852
+     "start": 37.201,
+     "end": 37.272
     },
     {
      "w": "to",
-     "start": 37.959,
-     "end": 38.066
+     "start": 37.379,
+     "end": 37.487
     },
     {
      "w": "two",
-     "start": 38.173,
-     "end": 38.28
+     "start": 37.594,
+     "end": 37.701
     },
     {
      "w": "meters",
-     "start": 38.423,
-     "end": 38.709
+     "start": 37.844,
+     "end": 38.129
     },
     {
      "w": "a",
-     "start": 38.78,
-     "end": 38.923
+     "start": 38.201,
+     "end": 38.344
     },
     {
      "w": "day!",
-     "start": 39.137,
-     "end": 39.488
+     "start": 38.558,
+     "end": 38.908
     }
    ]
   },
   {
    "line": 10,
-   "start": 39.905,
-   "end": 44.186,
+   "start": 39.326,
+   "end": 43.606,
    "text": "Hit follow, 'cause next we're building glass that floats on melted metal.",
    "words": [
     {
      "w": "Hit",
-     "start": 39.977,
-     "end": 40.12
+     "start": 39.397,
+     "end": 39.54
     },
     {
      "w": "follow,",
-     "start": 40.262,
-     "end": 40.834
+     "start": 39.683,
+     "end": 40.254
     },
     {
      "w": "'cause",
-     "start": 40.977,
-     "end": 41.191
+     "start": 40.397,
+     "end": 40.612
     },
     {
      "w": "next",
-     "start": 41.262,
-     "end": 41.548
+     "start": 40.683,
+     "end": 40.969
     },
     {
      "w": "we're",
-     "start": 41.691,
-     "end": 41.834
+     "start": 41.112,
+     "end": 41.254
     },
     {
      "w": "building",
-     "start": 41.977,
-     "end": 42.12
+     "start": 41.397,
+     "end": 41.54
     },
     {
      "w": "glass",
-     "start": 42.191,
-     "end": 42.477
+     "start": 41.612,
+     "end": 41.897
     },
     {
      "w": "that",
-     "start": 42.548,
-     "end": 42.691
+     "start": 41.969,
+     "end": 42.112
     },
     {
      "w": "floats",
-     "start": 42.762,
-     "end": 43.048
+     "start": 42.183,
+     "end": 42.469
     },
     {
      "w": "on",
-     "start": 43.12,
-     "end": 43.262
+     "start": 42.54,
+     "end": 42.683
     },
     {
      "w": "melted",
-     "start": 43.334,
-     "end": 43.691
+     "start": 42.754,
+     "end": 43.112
     },
     {
      "w": "metal.",
-     "start": 43.762,
-     "end": 44.334
+     "start": 43.183,
+     "end": 43.754
     }
    ]
   },
   {
    "line": 11,
-   "start": 44.498,
-   "end": 50.06,
+   "start": 43.919,
+   "end": 49.48,
    "text": "The answer? Nope! The road wasn't hung yet... so they just made the bridge a meter longer.",
    "words": [
     {
      "w": "The",
-     "start": 44.641,
-     "end": 44.784
+     "start": 44.062,
+     "end": 44.204
     },
     {
      "w": "answer?",
-     "start": 44.855,
-     "end": 45.462
+     "start": 44.276,
+     "end": 44.883
     },
     {
      "w": "Nope!",
-     "start": 45.641,
-     "end": 46.212
+     "start": 45.062,
+     "end": 45.633
     },
     {
      "w": "The",
-     "start": 46.427,
-     "end": 46.498
+     "start": 45.847,
+     "end": 45.919
     },
     {
      "w": "road",
-     "start": 46.57,
-     "end": 46.784
+     "start": 45.99,
+     "end": 46.204
     },
     {
      "w": "wasn't",
-     "start": 46.855,
-     "end": 47.07
+     "start": 46.276,
+     "end": 46.49
     },
     {
      "w": "hung",
-     "start": 47.177,
-     "end": 47.284
+     "start": 46.597,
+     "end": 46.704
     },
     {
      "w": "yet...",
-     "start": 47.355,
-     "end": 47.677
+     "start": 46.776,
+     "end": 47.097
     },
     {
      "w": "so",
-     "start": 48.07,
-     "end": 48.141
+     "start": 47.49,
+     "end": 47.562
     },
     {
      "w": "they",
-     "start": 48.212,
-     "end": 48.355
+     "start": 47.633,
+     "end": 47.776
     },
     {
      "w": "just",
-     "start": 48.427,
-     "end": 48.57
+     "start": 47.847,
+     "end": 47.99
     },
     {
      "w": "made",
-     "start": 48.641,
-     "end": 48.712
+     "start": 48.062,
+     "end": 48.133
     },
     {
      "w": "the",
-     "start": 48.784,
-     "end": 48.855
+     "start": 48.204,
+     "end": 48.276
     },
     {
      "w": "bridge",
-     "start": 48.998,
-     "end": 49.141
+     "start": 48.419,
+     "end": 48.562
     },
     {
      "w": "a",
-     "start": 49.212,
-     "end": 49.284
+     "start": 48.633,
+     "end": 48.704
     },
     {
      "w": "meter",
-     "start": 49.427,
-     "end": 49.57
+     "start": 48.847,
+     "end": 48.99
     },
     {
      "w": "longer.",
-     "start": 49.677,
-     "end": 50.212
+     "start": 49.097,
+     "end": 49.633
     }
    ]
   },
   {
    "line": 12,
-   "start": 50.372,
-   "end": 57.069,
-   "text": "Nearly two kilometers between towers, wire to wrap the Earth seven times, and open since nineteen ninety-eight.",
+   "start": 49.793,
+   "end": 56.813,
+   "text": "Nearly two kilometers between towers, enough wire to wrap the Earth seven times, and open since nineteen ninety-eight.",
    "words": [
     {
      "w": "Nearly",
-     "start": 50.444,
-     "end": 50.729
+     "start": 50.15,
+     "end": 50.221
     },
     {
      "w": "two",
-     "start": 50.801,
-     "end": 50.944
+     "start": 50.329,
+     "end": 50.436
     },
     {
      "w": "kilometers",
-     "start": 51.087,
-     "end": 51.587
+     "start": 50.507,
+     "end": 51.007
     },
     {
      "w": "between",
-     "start": 51.658,
-     "end": 51.944
+     "start": 51.079,
+     "end": 51.364
     },
     {
      "w": "towers,",
-     "start": 52.015,
-     "end": 52.658
+     "start": 51.507,
+     "end": 52.079
+    },
+    {
+     "w": "enough",
+     "start": 52.221,
+     "end": 52.507
     },
     {
      "w": "wire",
-     "start": 52.828,
-     "end": 53.113
+     "start": 52.579,
+     "end": 52.793
     },
     {
      "w": "to",
-     "start": 53.185,
-     "end": 53.256
+     "start": 52.864,
+     "end": 52.936
     },
     {
      "w": "wrap",
-     "start": 53.363,
-     "end": 53.471
+     "start": 53.007,
+     "end": 53.15
     },
     {
      "w": "the",
-     "start": 53.542,
-     "end": 53.613
+     "start": 53.221,
+     "end": 53.293
     },
     {
      "w": "Earth",
-     "start": 53.756,
-     "end": 53.899
+     "start": 53.364,
+     "end": 53.65
     },
     {
      "w": "seven",
-     "start": 53.971,
-     "end": 54.256
+     "start": 53.829,
+     "end": 54.007
     },
     {
      "w": "times,",
-     "start": 54.328,
-     "end": 54.935
+     "start": 54.4,
+     "end": 54.802
     },
     {
      "w": "and",
-     "start": 55.042,
-     "end": 55.185
+     "start": 54.873,
+     "end": 54.945
     },
     {
      "w": "open",
-     "start": 55.256,
-     "end": 55.542
+     "start": 55.016,
+     "end": 55.302
     },
     {
      "w": "since",
-     "start": 55.613,
-     "end": 55.828
+     "start": 55.373,
+     "end": 55.587
     },
     {
      "w": "nineteen",
-     "start": 55.971,
-     "end": 56.399
+     "start": 55.659,
+     "end": 56.087
     },
     {
      "w": "ninety-eight.",
-     "start": 56.435,
-     "end": 57.185
+     "start": 56.159,
+     "end": 56.945
     }
    ]
   },
   {
    "line": 13,
-   "start": 57.381,
-   "end": 61.096,
+   "start": 57.126,
+   "end": 60.84,
    "text": "And congrats, you just built the Akashi Kaikyo Bridge yourself.",
    "words": [
     {
      "w": "And",
-     "start": 57.504,
-     "end": 57.524
+     "start": 57.248,
+     "end": 57.269
     },
     {
      "w": "congrats,",
-     "start": 57.596,
-     "end": 58.488
+     "start": 57.34,
+     "end": 58.233
     },
     {
      "w": "you",
-     "start": 58.667,
-     "end": 58.81
+     "start": 58.412,
+     "end": 58.554
     },
     {
      "w": "just",
-     "start": 58.917,
-     "end": 59.024
+     "start": 58.662,
+     "end": 58.769
     },
     {
      "w": "built",
-     "start": 59.131,
-     "end": 59.238
+     "start": 58.876,
+     "end": 58.983
     },
     {
      "w": "the",
-     "start": 59.274,
-     "end": 59.31
+     "start": 59.019,
+     "end": 59.054
     },
     {
      "w": "Akashi",
-     "start": 59.417,
-     "end": 59.738
+     "start": 59.162,
+     "end": 59.483
     },
     {
      "w": "Kaikyo",
-     "start": 59.81,
-     "end": 60.167
+     "start": 59.554,
+     "end": 59.912
     },
     {
      "w": "Bridge",
-     "start": 60.238,
-     "end": 60.453
+     "start": 59.983,
+     "end": 60.197
     },
     {
      "w": "yourself.",
-     "start": 60.56,
-     "end": 61.238
+     "start": 60.304,
+     "end": 60.983
     }
    ]
   },
   {
    "line": 14,
-   "start": 61.408,
-   "end": 66.649,
+   "start": 61.153,
+   "end": 66.393,
    "text": "It grew a meter in one quake... and you still can't reach the top shelf.",
    "words": [
     {
      "w": "It",
-     "start": 61.944,
-     "end": 62.087
+     "start": 61.688,
+     "end": 61.831
     },
     {
      "w": "grew",
-     "start": 62.158,
-     "end": 62.301
+     "start": 61.903,
+     "end": 62.046
     },
     {
      "w": "a",
-     "start": 62.372,
-     "end": 62.444
+     "start": 62.117,
+     "end": 62.188
     },
     {
      "w": "meter",
-     "start": 62.587,
-     "end": 62.944
+     "start": 62.331,
+     "end": 62.688
     },
     {
      "w": "in",
-     "start": 63.015,
-     "end": 63.158
+     "start": 62.76,
+     "end": 62.903
     },
     {
      "w": "one",
-     "start": 63.301,
-     "end": 63.444
+     "start": 63.046,
+     "end": 63.188
     },
     {
      "w": "quake...",
-     "start": 63.587,
-     "end": 64.104
+     "start": 63.331,
+     "end": 63.849
     },
     {
      "w": "and",
-     "start": 64.733,
-     "end": 64.747
+     "start": 64.478,
+     "end": 64.492
     },
     {
      "w": "you",
-     "start": 64.819,
-     "end": 64.962
+     "start": 64.563,
+     "end": 64.706
     },
     {
      "w": "still",
-     "start": 65.14,
-     "end": 65.319
+     "start": 64.885,
+     "end": 65.063
     },
     {
      "w": "can't",
-     "start": 65.39,
-     "end": 65.604
+     "start": 65.135,
+     "end": 65.349
     },
     {
      "w": "reach",
-     "start": 65.712,
-     "end": 65.819
+     "start": 65.456,
+     "end": 65.563
     },
     {
      "w": "the",
-     "start": 65.89,
-     "end": 65.962
+     "start": 65.635,
+     "end": 65.706
     },
     {
      "w": "top",
-     "start": 66.069,
-     "end": 66.176
+     "start": 65.813,
+     "end": 65.921
     },
     {
      "w": "shelf.",
-     "start": 66.247,
-     "end": 66.89
+     "start": 65.992,
+     "end": 66.635
     }
    ]
   }
