@@ -1,0 +1,104 @@
+{
+ "episode": "v2pas001",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 237,
+ "recorded_this_run": [
+  "h1",
+  "p1",
+  "p2",
+  "mid",
+  "p3",
+  "st",
+  "q1",
+  "q2"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "فهمت شو حكت؟ تلات عبارات… وبتطلب قهوتك بالإنجليزي!",
+   "characters": 50,
+   "model": "eleven_v4",
+   "seconds": 4.72
+  },
+  {
+   "id": "p1",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "ممكن قهوة، لو سمحت؟",
+   "characters": 19,
+   "model": "eleven_v4",
+   "seconds": 2.32
+  },
+  {
+   "id": "p2",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "مع حليب، بدون سكر.",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "mid",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "دير بالك! هاي الكلمة ما بتنقرا زي ما هي مكتوبة. هلأ بشرحلك!",
+   "characters": 59,
+   "model": "eleven_v4",
+   "seconds": 5.28
+  },
+  {
+   "id": "p3",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "الحساب، لو سمحت.",
+   "characters": 16,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  },
+  {
+   "id": "st",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بدون سكر، لو سمحت.",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 2.0
+  },
+  {
+   "id": "q1",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "كيف بتحكي: الحساب، لو سمحت؟",
+   "characters": 27,
+   "model": "eleven_v4",
+   "seconds": 3.12
+  },
+  {
+   "id": "q2",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "وكيف بتحكي: بدون سكر، لو سمحت؟",
+   "characters": 30,
+   "model": "eleven_v4",
+   "seconds": 3.52
+  }
+ ]
+}

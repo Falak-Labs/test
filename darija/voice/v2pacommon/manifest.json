@@ -1,0 +1,104 @@
+{
+ "episode": "v2pacommon",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 131,
+ "recorded_this_run": [
+  "turn1",
+  "turn2",
+  "turn3",
+  "wi",
+  "rep",
+  "ls",
+  "bravo",
+  "cta"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "turn1",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "دورك!",
+   "characters": 5,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "turn2",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "يلا، احكيها!",
+   "characters": 12,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "turn3",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "عيدها!",
+   "characters": 6,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "wi",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "هلأ الكلمة الصعبة!",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  },
+  {
+   "id": "rep",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "عيدها معها!",
+   "characters": 11,
+   "model": "eleven_v4",
+   "seconds": 1.12
+  },
+  {
+   "id": "ls",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "وهلأ… اسمع منيح!",
+   "characters": 16,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "bravo",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "فهمت كل إشي؟ برافو عليك!",
+   "characters": 24,
+   "model": "eleven_v4",
+   "seconds": 2.72
+  },
+  {
+   "id": "cta",
+   "speaker": "Y",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "تابعونا عشان تتعلم إنجليزي كل يوم… يلا!",
+   "characters": 39,
+   "model": "eleven_v4",
+   "seconds": 3.68
+  }
+ ]
+}
