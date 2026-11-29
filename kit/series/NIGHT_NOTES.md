@@ -3010,3 +3010,6 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
      post). No extra post.yml dispatches except to add posts that wait for room in the 10-post queue.
   4. Read state/buffer-quota.json before anything that talks to Buffer: under 60 left on an account, only posts.
 - Until Dec 10 the owner can lift the limit with Buffer's paid plan or its 14-day trial (his call; he was told Nov 29).
+- 11:12 PT (main chat): show 8's English TikTok + Instagram short moved from 13:30 to 15:00 PT and is scheduled (it had
+  waited for room in the 10-post queue). Builds 116-117 English still wait for room: a later posting run adds them.
+  Buffer allowance after that run: English 60, Arabic 0.
