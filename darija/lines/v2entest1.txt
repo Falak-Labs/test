@@ -3,3 +3,5 @@ E | s2 | Shoog... er.
 E | s3 | Su... gar.
 E | s4 | Shug... er.
 E | n2 | It's not "soogar".
+E | w07 | Sugar. | speed=0.7
+E | w08 | Sugar. | speed=0.8
