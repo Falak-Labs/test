@@ -1,0 +1,10 @@
+# Yallah Say v2: the host's lines every lesson uses.
+# SPEAKER | id | text to say      (Y the local host, E the English-speaking friend)
+Y | turn1 | دورك!
+Y | turn2 | يلا، احكيها!
+Y | turn3 | عيدها!
+Y | wi | هلأ الكلمة الصعبة!
+Y | rep | عيدها معها!
+Y | ls | وهلأ… اسمع منيح!
+Y | bravo | فهمت كل إشي؟ برافو عليك!
+Y | cta | تابعونا عشان تتعلم إنجليزي كل يوم… يلا!
