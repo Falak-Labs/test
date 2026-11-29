@@ -1,0 +1,7 @@
+floatglass_ar_sa: 70.53s, 2116 frames
+cover out/floatglass_ar_sa/cover.png: ['زجاج', 'الشبابيك'] (frame 0 of the video)
+video done in 293s
+audio done
+final out/floatglass_ar_sa/floatglass_ar_sa_final.mp4
+QA  duration 70.53s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2116
+QA sheet out/floatglass_ar_sa/qa_sheet.png
