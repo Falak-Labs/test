@@ -20,8 +20,9 @@
   const STAR = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.4 5.9 20.8l1.4-6.8L2.2 9.3l6.9-.8z"/></svg>';
   const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>';
 
-  /* when each beat takes the screen: a moment before it is heard */
-  const show = B.map((b, i) => i === 0 ? 0 : Math.max(T[i - 1].b + 0.04, T[i].a - 0.22));
+  /* when each beat takes the screen: a moment before it is heard (the first is there from the very first frame,
+     so the frame a platform may use as the cover is a finished picture) */
+  const show = B.map((b, i) => i === 0 ? -1 : Math.max(T[i - 1].b + 0.04, T[i].a - 0.22));
   const beatAt = t => { let i = 0; for (let k = 0; k < B.length; k++) { if (show[k] <= t) i = k; else break; } return i; };
   const TURNV = ['tprompt', 'turn', 'wrep', 'wturn', 'qwait'];
   const viewKey = b => TURNV.includes(b.mode) ? 'turn:' + (b.mode[0] === 'w' ? 'w' : b.mode === 'qwait' ? 'q' + b.j : 'k' + b.k) : null;

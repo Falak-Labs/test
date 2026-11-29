@@ -113,7 +113,8 @@ def sheet():
     try:
         from PIL import Image
         times = sorted({round(min(DUR - 0.2, b["a"] + (b["b"] - b["a"]) * 0.6), 2) for b in TL["beats"]})
-        times = times[::max(1, len(times) // 24)][:24]
+        if len(times) > 24:      # 24 moments spread over the whole Short, the last one included
+            times = [times[round(i * (len(times) - 1) / 23)] for i in range(24)]
         run("frames", [PY, os.path.join(HERE, "shoot.py"), "stills", PAGE, os.path.join(OUT, "fr"), *[str(x) for x in times]])
         ims = [Image.open(os.path.join(OUT, "fr", f)).convert("RGB") for f in sorted(os.listdir(os.path.join(OUT, "fr")))]
         cols, cw = 8, 270
