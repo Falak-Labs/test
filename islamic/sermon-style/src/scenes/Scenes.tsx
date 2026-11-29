@@ -387,7 +387,12 @@ export const Tree: React.FC<SceneProps> = ({f, a, b}) => {
 export const SCENES: Record<string, React.FC<SceneProps>> = {
   ThreeLights, Sunset, Procession, Book, ThreeFollow, FamilyHome, WealthSplit, OneThing, Grave, Checklist, Tree,
   ShadeCrowd, SevenIcons, Unseen, EighthPlace,
+  CaveHook, CaveInside, CaveOut, Cousin, Parents, ThreeDeeds, Worker, YourRock,
   Hook99, Sleepless, MonkCell, Despair, ScholarDoor, YourLand, Rights, Road, Measure, OneLight, Mother, StepsClose,
 };
 import {EighthPlace, SevenIcons, ShadeCrowd, Unseen} from './Seven';
+import {CaveHook, CaveInside, CaveOut, Cousin, Parents, ThreeDeeds, Worker, YourRock} from './Cave';
 import {Despair, Hook99, Measure, MonkCell, Mother, OneLight, Rights, Road, ScholarDoor, Sleepless, StepsClose, YourLand} from './Repent';
+
+// scenes whose drawing is wider than the vertical frame shows (it shows x from about 125 to 955): scale used there
+export const VERTICAL_FIT: Record<string, number> = {CaveHook: 0.86, CaveInside: 0.84, CaveOut: 0.86, Parents: 0.9, Worker: 0.9};

@@ -4,7 +4,7 @@ import {loadFont} from '@remotion/fonts';
 import {staticFile} from 'remotion';
 import {Background, PALETTES} from './Background';
 import {Headline, Seg, Subtitle} from './Text';
-import {SCENES} from './scenes/Scenes';
+import {SCENES, VERTICAL_FIT} from './scenes/Scenes';
 import {Defs} from './scenes/Primitives';
 import {C, FONT, Layout} from './theme';
 import {life, ramp} from './anim';
@@ -39,7 +39,8 @@ const EndCard: React.FC<{card: NonNullable<Episode['card']>; layout: Layout}> = 
           lineHeight: 1.75, textShadow: i === card.lines.length - 1 ? `0 0 18px ${C.goldGlow}` : '0 0 12px rgba(220,225,231,0.2)',
           whiteSpace: 'nowrap', opacity: ramp(f, card.from + i * 8, card.from + i * 8 + 14)}}>{ln}</div>
       ))}
-      <div style={{fontFamily: FONT.sans, fontWeight: 600, fontSize: size * 0.56, color: C.muted, marginTop: 10,
+      <div style={{fontFamily: FONT.sans, fontWeight: 600, fontSize: size * 0.56, color: C.muted, marginTop: 10, whiteSpace: 'pre-line',
+        textAlign: 'center', lineHeight: 1.7, padding: `0 ${Math.round(layout.w * 0.06)}px`,
         opacity: ramp(f, card.from + 30, card.from + 44)}}>{card.ref}</div>
     </div>
   );
@@ -59,7 +60,11 @@ export const Sermon: React.FC<{episode: Episode; layout: Layout}> = ({episode, l
           {episode.scenes.map((s, i) => {
             if (f < s.from - 2 || f > s.to + 2) return null;
             const S = SCENES[s.id];
-            return S ? <S key={i} f={f} a={s.from} b={s.to} cue={s.cue} labels={s.labels} /> : null;
+            if (!S) return null;
+            // scenes drawn wider than the vertical frame are pulled in a little there (around the middle of the ground line)
+            const fit = vertical ? VERTICAL_FIT[s.id] : undefined;
+            const el = <S key={i} f={f} a={s.from} b={s.to} cue={s.cue} labels={s.labels} />;
+            return fit ? <g key={i} transform={`translate(540 860) scale(${fit}) translate(-540 -860)`}>{el}</g> : el;
           })}
         </g>
       </svg>

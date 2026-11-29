@@ -24,6 +24,7 @@ ap.add_argument("--tail", type=float, default=2.5, help="seconds after the last 
 ap.add_argument("--bed", default="")
 ap.add_argument("--bed-under", type=float, default=15.5)
 ap.add_argument("--duck", type=float, default=5.0)
+ap.add_argument("--bed-end", type=float, default=-1.0, help="the bed fades out to silence this many seconds after the last word (for a Quran card at the end); default: it runs to the end")
 ap.add_argument("--extra", default="", help="silence added after listed lines on top of their natural pause, like 2:0.5,14:0.4")
 ap.add_argument("--keep", type=int, default=0, help="use only the first N lines of the take; the rest is cut off")
 a = ap.parse_args()
@@ -69,6 +70,8 @@ def quiet_cut(e, s):
 for i in range(len(lines) - 1):
     e, s = lines[i]["end"], lines[i + 1]["start"]
     c, gap = quiet_cut(e, s)
+    if gap < 0.06:
+        print(f"WARNING: no real silence found after line {i + 1} (json end {e:.2f}, next start {s:.2f}, cut {c:.2f}): a pause here may fall inside a word")
     target = max(a.min_gap, want.get(i + 1, 0.0))
     cuts.append((c, max(0.0, target - gap) + extra_after.get(i + 1, 0.0)))
 start0 = max(0.0, lines[0]["start"] - 0.08)
@@ -148,7 +151,12 @@ if a.bed:
     gain_db = np.concatenate([gain_db, np.full(len(v) - len(gain_db), gain_db[-1] if len(gain_db) else 0)])
     b = b * (10 ** (gain_db / 20))[:, None]
     fo = min(len(b), int(3.0 * SR))   # let the bed breathe out at the very end
-    b[-fo:] *= (np.linspace(1, 0, fo) ** 1.6)[:, None]
+    if a.bed_end >= 0:                # ... or right after the last word, so that the end card sits in silence
+        stop = min(len(b), int((timeline[-1]["end"] + a.bed_end) * SR))
+        b[stop:] = 0.0
+        b[max(0, stop - fo):stop] *= (np.linspace(1, 0, min(fo, stop)) ** 1.6)[:, None]
+    else:
+        b[-fo:] *= (np.linspace(1, 0, fo) ** 1.6)[:, None]
     mix = mix + b
 with tempfile.TemporaryDirectory() as td:
     raw = os.path.join(td, "raw.wav")
