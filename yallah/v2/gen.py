@@ -2,7 +2,9 @@
 """Yallah Say, new style (v2): the script of one Short, from its lesson file.
 
 usage:
-  gen.py <lesson> <ma|pa> <page_dir>     writes <page_dir>/script.js (what the page shows and which take each beat plays)
+  gen.py <lesson> <ma|pa> <page_dir> [--quiz N]
+                                         writes <page_dir>/script.js (what the page shows and which take each beat plays);
+                                         --quiz N keeps only the last N quiz questions (make.py uses it when a Short runs long)
   gen.py --lines <lesson>                writes the voice scripts: darija/lines/v2ma<lesson>.txt, v2pa<lesson>.txt (the
                                          host's own lines), v2en<lesson>.txt (the English friend's lines, shared by both
                                          dialects) and v2macommon.txt / v2pacommon.txt (the host's lines every lesson uses)
@@ -22,7 +24,7 @@ def lesson(lid):
     return json.load(open(os.path.join(HERE, "lessons", lid + ".json"), encoding="utf-8"))
 
 
-def situation(L, loc):
+def situation(L, loc, quiz=None):
     """A real situation: cold open, hook, three sentences (meaning, model, your turn, again), the hard word (not this, slowly in
     parts, your turn, the whole word, well done, then in a sentence with its meaning), the cold open again at full speed, two quiz questions, follow."""
     E, D, C, LB = L["en"], L[loc], COMMON["lines"][loc], COMMON["labels"][loc]
@@ -65,9 +67,12 @@ def situation(L, loc):
     y("bravo", C["bravo"], "bravo", common=True, scene="talk", seg=n + 1, pre=0.3, fx="tada0", banner=LB["bravo"])
     ans = {f"l{k + 1}": (f"e{k + 1}", E["lines"][k]["en"]) for k in range(n)}
     ans["sent"] = ("es", E["sent"]["en"])
-    for j, q in enumerate(D["quiz"]):
+    qs = list(enumerate(D["quiz"]))
+    if quiz:
+        qs = qs[-quiz:]                 # when one must go, the question on the hard word's sentence stays
+    for j, (j0, q) in enumerate(qs):    # j0 names the take (it was recorded as question j0 + 1), j is what the viewer counts
         tid, text = ans[q["answer"]]
-        y(f"q{j + 1}", q, "q", scene="quiz", seg=n + 2, j=j, show=q["show"], pre=0.55 if j == 0 else 0.45, fx="whoosh" if j == 0 else None)
+        y(f"q{j0 + 1}", q, "q", scene="quiz", seg=n + 2, j=j, show=q["show"], pre=0.55 if j == 0 else 0.45, fx="whoosh" if j == 0 else None)
         B.append(dict(sil=2.6, mode="qwait", scene="quiz", seg=n + 2, j=j, show=q["show"], fx="ticks"))
         e(tid, text, "qa", scene="quiz", seg=n + 2, j=j, show=q["show"], pre=0.1, fx="ding")
     y("cta", C["cta"], "cta", common=True, scene="end", seg=n + 3, pre=0.5, post=1.1, fx="jingle")
@@ -78,9 +83,9 @@ def situation(L, loc):
 KINDS = {"situation": situation}
 
 
-def script(lid, loc):
+def script(lid, loc, quiz=None):
     L = lesson(lid)
-    B, word, segs = KINDS[L["kind"]](L, loc)
+    B, word, segs = KINDS[L["kind"]](L, loc, quiz=quiz)
     for b in B:
         for k in [k for k, v in b.items() if v is None]:
             del b[k]
@@ -134,10 +139,11 @@ if __name__ == "__main__":
         write_lines(a[1])
     elif a and a[0] == "--takes":
         print(json.dumps(takes(a[1], a[2]), ensure_ascii=False))
-    elif len(a) == 3:
+    elif len(a) in (3, 5):
+        quiz = int(a[4]) if len(a) == 5 and a[3] == "--quiz" else None
         os.makedirs(a[2], exist_ok=True)
-        open(os.path.join(a[2], "script.js"), "w", encoding="utf-8").write("window.SCRIPT=" + json.dumps(script(a[0], a[1]), ensure_ascii=False, separators=(",", ":")) + ";\n")
-        s = script(a[0], a[1])
+        s = script(a[0], a[1], quiz=quiz)
+        open(os.path.join(a[2], "script.js"), "w", encoding="utf-8").write("window.SCRIPT=" + json.dumps(s, ensure_ascii=False, separators=(",", ":")) + ";\n")
         print(f"script {a[0]} {a[1]}: {len(s['beats'])} beats, hard word {s['word']['full']}")
     else:
         sys.exit(__doc__)

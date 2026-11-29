@@ -12,7 +12,7 @@
   const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
   const stage = $('stage'), L = S.labels;
   const THEME = { ma: { brand: '#D93A45', brand2: '#A81E2C', hi: '#EE5560' }, pa: { brand: '#1E9E57', brand2: '#0E6A38', hi: '#3CC47C' } }[S.theme];
-  stage.style.setProperty('--brand', THEME.brand); stage.style.setProperty('--brand2', THEME.brand2);
+  stage.style.setProperty('--brand', THEME.brand); stage.style.setProperty('--brand2', THEME.brand2); stage.style.setProperty('--hi', THEME.hi);
   $('endbg').style.background = `radial-gradient(circle at 50% 30%,${THEME.hi} 0,${THEME.brand} 38%,${THEME.brand2} 100%)`;
 
   const MIC = '<svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor"><path d="M12 15a4 4 0 0 0 4-4V6a4 4 0 0 0-8 0v5a4 4 0 0 0 4 4zm7-4a1 1 0 1 0-2 0 5 5 0 0 1-10 0 1 1 0 1 0-2 0 7 7 0 0 0 6 6.92V21H8a1 1 0 1 0 0 2h8a1 1 0 1 0 0-2h-3v-3.08A7 7 0 0 0 19 11z"/></svg>';

@@ -19,6 +19,7 @@ import hashlib, json, os, re, subprocess, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
 PER, FPS = 450, 30
+SHORTEST, LONGEST = 80.0, 89.5      # the length Alex chose: 1:20 to 1:30
 
 args = sys.argv[1:]
 flags = [a for a in args if a.startswith("--")]
@@ -82,11 +83,30 @@ if not DRY:
     if missing or changed:
         finish(1)
 run("page", [PY, os.path.join(HERE, "mkpage.py"), PAGE])
-run("sound", [PY, os.path.join(HERE, "build.py"), PAGE, OUT, *(["--dry"] if DRY else [])], keep=8)
-tl = open(os.path.join(PAGE, "tl.js"), encoding="utf-8").read()
-TL = json.loads(tl[len("window.TL="):].rstrip().rstrip(";"))
+
+
+def sound(step="sound"):
+    run(step, [PY, os.path.join(HERE, "build.py"), PAGE, OUT, *(["--dry"] if DRY else [])], keep=8)
+    tl = open(os.path.join(PAGE, "tl.js"), encoding="utf-8").read()
+    return json.loads(tl[len("window.TL="):].rstrip().rstrip(";"))
+
+
+TL = sound()
+if TL["dur"] > LONGEST:      # too long: keep one quiz question (the one on the hard word's sentence) instead of two
+    sc = open(os.path.join(PAGE, "script.js"), encoding="utf-8").read()
+    nq = sc.count('"mode":"q"')
+    if nq > 1:
+        was = TL["dur"]
+        run("script, shorter", [PY, os.path.join(HERE, "gen.py"), LESSON, LOC, PAGE, "--quiz", "1"])
+        TL = sound("sound, shorter")
+        REPORT["fit"] = f"one quiz question instead of {nq}: with {nq} it ran {was:.1f} s, now {TL['dur']:.1f} s"
+        print("[fit] " + REPORT["fit"], flush=True)
 NF, DUR = TL["nf"], TL["dur"]
 REPORT.update(frames=NF, duration=DUR)
+if DUR > 90.0:
+    REPORT["problems"].append(f"the Short runs {DUR:.1f} s, over 1:30: shorten a line in the lesson")
+elif DUR < SHORTEST:
+    REPORT["problems"].append(f"the Short runs {DUR:.1f} s, under 1:20: the lesson needs a little more")
 
 
 def sheet():
