@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-11-29T03:26:45+00:00
+# Yallah Say Buffer channels, checked 2026-11-29T16:00:12+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -38,30 +38,30 @@
 - ep13 ma.instagram: sent, sent 2026-11-25T13:08:38.506Z, https://www.instagram.com/reel/DgKmdgIMT-J/
 - ep13 ma.tiktok: sent, sent 2026-11-25T13:07:07.530Z, https://www.tiktok.com/@yallah.say/video/7712094590630645005
 - ep14 ma.instagram: sent, sent 2026-11-25T18:33:39.734Z, https://www.instagram.com/reel/DgLLqapBWx8/
-- ep14 ma.tiktok: sent, sent 2026-11-25T18:32:41.337Z, https://tiktok.com/@yallah.say/video/7712178608709586190
+- ep14 ma.tiktok: sent, sent 2026-11-25T18:32:41.337Z, https://www.tiktok.com/@yallah.say/video/7712178608709586190
 - ep15 ma.youtube: sent, sent 2026-11-25T21:32:02.531Z, https://www.youtube.com/shorts/8nBUqNxngjY
 - ep15 ma.instagram: sent, sent 2026-11-25T21:33:26.594Z, https://www.instagram.com/reel/DgLgOjNTJEN/
-- ep15 ma.tiktok: sent, sent 2026-11-25T21:31:29.331Z, https://tiktok.com/@yallah.say/video/7712224698326699277
+- ep15 ma.tiktok: sent, sent 2026-11-25T21:31:29.331Z, https://www.tiktok.com/@yallah.say/video/7712224698326699277
 - ep16 ma.instagram: sent, sent 2026-11-26T13:09:37.921Z, https://www.instagram.com/reel/DgNLW42hsTP/
-- ep16 ma.tiktok: sent, sent 2026-11-26T13:09:17.013Z, https://tiktok.com/@yallah.say/video/7712466082392591629
+- ep16 ma.tiktok: sent, sent 2026-11-26T13:09:17.013Z, https://www.tiktok.com/@yallah.say/video/7712466082392591629
 - ep17 ma.instagram: sent, sent 2026-11-26T18:34:14.247Z, https://www.instagram.com/reel/DgNwejgJe3G/
-- ep17 ma.tiktok: sent, sent 2026-11-26T18:34:07.442Z, https://tiktok.com/@yallah.say/video/7712549799832161549
+- ep17 ma.tiktok: sent, sent 2026-11-26T18:34:07.442Z, https://www.tiktok.com/@yallah.say/video/7712549799832161549
 - ep18 ma.instagram: sent, sent 2026-11-26T21:32:19.013Z, https://www.instagram.com/reel/DgOE3I4J_6w/
-- ep18 ma.tiktok: sent, sent 2026-11-26T21:32:39.054Z, https://tiktok.com/@yallah.say/video/7712595795647679758
+- ep18 ma.tiktok: sent, sent 2026-11-26T21:32:39.054Z, https://www.tiktok.com/@yallah.say/video/7712595795647679758
 - ep19 ma.instagram: sent, sent 2026-11-27T13:11:02.302Z, https://www.instagram.com/reel/DgPwSz_s4gO/
-- ep19 ma.tiktok: sent, sent 2026-11-27T13:09:57.055Z, https://tiktok.com/@yallah.say/video/7712837272906878239
+- ep19 ma.tiktok: sent, sent 2026-11-27T13:09:57.055Z, https://www.tiktok.com/@yallah.say/video/7712837272906878239
 - ep20 ma.instagram: sent, sent 2026-11-27T18:33:13.661Z, https://www.instagram.com/reel/DgQVMfhT3Xh/
-- ep20 ma.tiktok: sent, sent 2026-11-27T18:34:06.699Z, https://tiktok.com/@yallah.say/video/7712920824872848653
+- ep20 ma.tiktok: sent, sent 2026-11-27T18:34:06.699Z, https://www.tiktok.com/@yallah.say/video/7712920824872848653
 - ep21 ma.instagram: sent, sent 2026-11-27T21:32:10.544Z, https://www.instagram.com/reel/DgQppg5hmAj/
-- ep21 ma.tiktok: sent, sent 2026-11-27T21:33:42.016Z, https://tiktok.com/@yallah.say/video/7712967376236547341
+- ep21 ma.tiktok: sent, sent 2026-11-27T21:33:42.016Z, https://www.tiktok.com/@yallah.say/video/7712967376236547341
 - ep22 ma.instagram: sent, sent 2026-11-28T13:05:45.652Z, https://www.instagram.com/reel/DgSUezsB3o9/
-- ep22 ma.tiktok: sent, sent 2026-11-28T13:05:01.530Z, https://tiktok.com/@yallah.say/video/7713207217683451149
+- ep22 ma.tiktok: sent, sent 2026-11-28T13:05:01.530Z, https://www.tiktok.com/@yallah.say/video/7713207217683451149
 - ep23 ma.instagram: sent, sent 2026-11-28T18:35:49.369Z, https://www.instagram.com/reel/DgS6Es3OWDg/
-- ep23 ma.tiktok: sent, sent 2026-11-28T18:34:26.585Z, https://tiktok.com/@yallah.say/video/7713292015710113038
+- ep23 ma.tiktok: sent, sent 2026-11-28T18:34:26.585Z, https://www.tiktok.com/@yallah.say/video/7713292015710113038
 - ep24 ma.instagram: sent, sent 2026-11-28T21:32:44.575Z, https://www.instagram.com/reel/DgTOhnBBsDP/
-- ep24 ma.tiktok: sent, sent 2026-11-28T21:32:57.390Z, https://tiktok.com/@yallah.say/video/7713338057398734093
-- ep25 ma.instagram: scheduled, due 2026-11-29T13:01:28.000Z
-- ep25 ma.tiktok: scheduled, due 2026-11-29T13:00:08.000Z
+- ep24 ma.tiktok: sent, sent 2026-11-28T21:32:57.390Z, https://www.tiktok.com/@yallah.say/video/7713338057398734093
+- ep25 ma.instagram: sent, sent 2026-11-29T13:07:50.007Z, https://www.instagram.com/reel/DgU5SaHItL-/
+- ep25 ma.tiktok: sent, sent 2026-11-29T13:05:00.599Z, https://tiktok.com/@yallah.say/video/7713578258515725581
 - ep26 ma.instagram: scheduled, due 2026-11-29T18:30:56.000Z
 - ep26 ma.tiktok: scheduled, due 2026-11-29T18:32:44.000Z
 - ep27 ma.instagram: scheduled, due 2026-11-29T21:32:17.000Z
@@ -107,28 +107,30 @@
 - ep14 pa.tiktok: sent, sent 2026-11-25T16:08:36.923Z, https://www.tiktok.com/@yallahsaypa/video/7712141408311807246
 - ep15 pa.youtube: sent, sent 2026-11-25T19:06:17.870Z, https://www.youtube.com/shorts/9cmQVXMGNV8
 - ep15 pa.instagram: sent, sent 2026-11-25T19:08:46.995Z, https://www.instagram.com/reel/DgLPoTEhWE8/
-- ep15 pa.tiktok: sent, sent 2026-11-25T19:07:58.234Z, https://tiktok.com/@yallahsaypa/video/7712187449547525390
+- ep15 pa.tiktok: sent, sent 2026-11-25T19:07:58.234Z, https://www.tiktok.com/@yallahsaypa/video/7712187449547525390
 - ep16 pa.instagram: sent, sent 2026-11-26T11:33:47.158Z, https://www.instagram.com/reel/DgNAWj3KJsd/
-- ep16 pa.tiktok: sent, sent 2026-11-26T11:32:47.625Z, https://tiktok.com/@yallahsaypa/video/7712441219514682638
+- ep16 pa.tiktok: sent, sent 2026-11-26T11:32:47.625Z, https://www.tiktok.com/@yallahsaypa/video/7712441219514682638
 - ep17 pa.instagram: sent, sent 2026-11-26T16:11:40.500Z, https://www.instagram.com/reel/DgNgLqdh-qr/
-- ep17 pa.tiktok: sent, sent 2026-11-26T16:10:21.954Z, https://tiktok.com/@yallahsaypa/video/7712512911255538957
+- ep17 pa.tiktok: sent, sent 2026-11-26T16:10:21.954Z, https://www.tiktok.com/@yallahsaypa/video/7712512911255538957
 - ep18 pa.instagram: sent, sent 2026-11-26T19:07:32.076Z, https://www.instagram.com/reel/DgN0TzxiRey/
-- ep18 pa.tiktok: sent, sent 2026-11-26T19:07:18.258Z, https://tiktok.com/@yallahsaypa/video/7712558394686590221
+- ep18 pa.tiktok: sent, sent 2026-11-26T19:07:18.258Z, https://www.tiktok.com/@yallahsaypa/video/7712558394686590221
 - ep19 pa.instagram: sent, sent 2026-11-27T11:35:43.457Z, https://www.instagram.com/reel/DgPlN2JI2L1/
-- ep19 pa.tiktok: sent, sent 2026-11-27T11:31:57.242Z, https://tiktok.com/@yallahsaypa/video/7712812279997222158
+- ep19 pa.tiktok: sent, sent 2026-11-27T11:31:57.242Z, https://www.tiktok.com/@yallahsaypa/video/7712812279997222158
 - ep20 pa.instagram: sent, sent 2026-11-27T16:08:57.748Z, https://www.instagram.com/reel/DgQEp-bOPjO/
-- ep20 pa.tiktok: sent, sent 2026-11-27T16:08:33.270Z, https://tiktok.com/@yallahsaypa/video/7712883534314179853
+- ep20 pa.tiktok: sent, sent 2026-11-27T16:08:33.270Z, https://www.tiktok.com/@yallahsaypa/video/7712883534314179853
 - ep21 pa.instagram: sent, sent 2026-11-27T19:07:52.578Z, https://www.instagram.com/reel/DgQZFhmBSg1/
-- ep21 pa.tiktok: sent, sent 2026-11-27T19:06:35.343Z, https://tiktok.com/@yallahsaypa/video/7712929459862621454
+- ep21 pa.tiktok: sent, sent 2026-11-27T19:06:35.343Z, https://www.tiktok.com/@yallahsaypa/video/7712929459862621454
 - ep22 pa.instagram: sent, sent 2026-11-28T11:33:57.949Z, https://www.instagram.com/reel/DgSKARmtwYg/
-- ep22 pa.tiktok: sent, sent 2026-11-28T11:33:01.207Z, https://tiktok.com/@yallahsaypa/video/7713183454485171469
+- ep22 pa.tiktok: sent, sent 2026-11-28T11:33:01.207Z, https://www.tiktok.com/@yallahsaypa/video/7713183454485171469
 - ep23 pa.instagram: sent, sent 2026-11-28T16:07:44.417Z, https://www.instagram.com/reel/DgSpV_6t4wi/
-- ep23 pa.tiktok: sent, sent 2026-11-28T16:06:51.148Z, https://tiktok.com/@yallahsaypa/video/7713254143657381151
+- ep23 pa.tiktok: sent, sent 2026-11-28T16:06:51.148Z, https://www.tiktok.com/@yallahsaypa/video/7713254143657381151
 - ep24 pa.instagram: sent, sent 2026-11-28T19:06:00.943Z, https://www.instagram.com/reel/DgS9vTKh-FA/
-- ep24 pa.tiktok: sent, sent 2026-11-28T19:04:41.086Z, https://tiktok.com/@yallahsaypa/video/7713299945180253454
-- ep25 pa.instagram: scheduled, due 2026-11-29T11:30:29.000Z
-- ep25 pa.tiktok: scheduled, due 2026-11-29T11:30:14.000Z
+- ep24 pa.tiktok: sent, sent 2026-11-28T19:04:41.086Z, https://www.tiktok.com/@yallahsaypa/video/7713299945180253454
+- ep25 pa.instagram: sent, sent 2026-11-29T11:32:14.519Z, https://www.instagram.com/reel/DgUuoUKi4Qf/
+- ep25 pa.tiktok: sent, sent 2026-11-29T11:31:55.241Z, https://tiktok.com/@yallahsaypa/video/7713554188239670542
 - ep26 pa.instagram: scheduled, due 2026-11-29T16:00:45.000Z
 - ep26 pa.tiktok: scheduled, due 2026-11-29T16:02:37.000Z
 - ep27 pa.instagram: scheduled, due 2026-11-29T19:01:30.000Z
 - ep27 pa.tiktok: scheduled, due 2026-11-29T19:02:55.000Z
+- ep28 pa.instagram: scheduled, due 2026-11-30T11:32:07.000Z
+- ep28 pa.tiktok: scheduled, due 2026-11-30T11:30:54.000Z
