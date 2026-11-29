@@ -15,12 +15,10 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 51,
+ "requested_characters": 12,
  "recorded_this_run": [
-  "s2",
-  "s3",
-  "s4",
-  "n2"
+  "w07",
+  "w08"
  ],
  "notes": [],
  "lines": [
@@ -59,6 +57,24 @@
    "characters": 18,
    "model": "eleven_v4",
    "seconds": 1.68
+  },
+  {
+   "id": "w07",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Sugar.",
+   "characters": 6,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "w08",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Sugar.",
+   "characters": 6,
+   "model": "eleven_v4",
+   "seconds": 0.88
   }
  ]
 }
