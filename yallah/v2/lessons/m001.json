@@ -1,0 +1,117 @@
+{
+ "id": "m001",
+ "kind": "mistake",
+ "place": "cafe",
+ "icon": "coffee",
+ "title_en": "Fix the mistake: I am, not I have",
+ "en": {
+  "items": [
+   {
+    "wrong": "I have 25 years.",
+    "right": "I am 25 years old.",
+    "hot": [
+     1,
+     4
+    ]
+   },
+   {
+    "wrong": "I am agree.",
+    "right": "I agree.",
+    "hot": [
+     1
+    ]
+   },
+   {
+    "wrong": "I'm boring.",
+    "right": "I'm bored.",
+    "hot": [
+     1
+    ]
+   }
+  ],
+  "word": {
+   "full": "Agree",
+   "parts": [
+    "A",
+    "gree"
+   ],
+   "say": [
+    "uh",
+    "GREE"
+   ],
+   "not": "It's not ag-ray."
+  },
+  "sent": {
+   "en": "I agree with you.",
+   "hot": [
+    1
+   ]
+  }
+ },
+ "ma": {
+  "title": "صحّح الغلط",
+  "hook": {
+   "ar": "3 أغلاط كيديروهم بزاف ديال الناس… واش كتدير شي وحدة منهم؟",
+   "say": "تلاتة ديال الأغلاط كيديروهم بزاف ديال الناس… واش كتدير شي وحدة منهم؟",
+   "lat": "3 aghlat kaydirouhom bezzaf dyal n-nas… wach katdir chi we7da menhom?",
+   "banner": "3 أغلاط!"
+  },
+  "items": [
+   {
+    "ar": "عندي 25 عام.",
+    "say": "عندي خمسة وعشرين عام.",
+    "lat": "3endi 25 3am."
+   },
+   {
+    "ar": "أنا متافق.",
+    "lat": "Ana mettafe9."
+   },
+   {
+    "ar": "أنا مليت.",
+    "lat": "Ana mellit."
+   }
+  ],
+  "sent": {
+   "ar": "أنا متافق معاك.",
+   "lat": "Ana mettafe9 m3ak."
+  },
+  "word_ar": [
+   "أَ",
+   "گري"
+  ],
+  "word_mean": "متافق"
+ },
+ "pa": {
+  "title": "صلّح الغلط",
+  "hook": {
+   "ar": "3 أغلاط بيعملوها كتير ناس… بتعمل وحدة منهم؟",
+   "say": "تلات أغلاط بيعملوها كتير ناس… بتعمل وحدة منهم؟",
+   "lat": "3 aghlat bye3maluha ktir nas… bte3mal wa7de minhom?",
+   "banner": "3 أغلاط!"
+  },
+  "items": [
+   {
+    "ar": "عمري 25 سنة.",
+    "say": "عمري خمسة وعشرين سنة.",
+    "lat": "3omri 25 sane."
+   },
+   {
+    "ar": "أنا موافق.",
+    "lat": "Ana mwafe2."
+   },
+   {
+    "ar": "أنا زهقان.",
+    "lat": "Ana zah2an."
+   }
+  ],
+  "sent": {
+   "ar": "أنا موافق معك.",
+   "lat": "Ana mwafe2 ma3ak."
+  },
+  "word_ar": [
+   "أَ",
+   "غري"
+  ],
+  "word_mean": "موافق"
+ }
+}

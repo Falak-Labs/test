@@ -157,7 +157,49 @@ def expression(L, loc, quiz=None):
     return m.B, word, m.segs
 
 
-KINDS = {"situation": situation, "word": hardword, "expression": expression}
+def _drill(m, items_en, items_loc, wrong=False):
+    """Question after question on the board: the host says it in the dialect, a few seconds to answer, Emma says it,
+    the viewer's turn, Emma again. With wrong=True the board shows a wrong English sentence to fix."""
+    LB = m.LB
+    for j, (ie, il) in enumerate(zip(items_en, items_loc)):
+        g = m.seg(str(j + 1))
+        show = ie["wrong"] if wrong else il.get("show", il["ar"].rstrip(".!؟?"))
+        en = ie["right"] if wrong else ie["en"]
+        extra = dict(wrong=True, qlabel=LB.get("fix", LB["quiz"])) if wrong else {}
+        m.y(f"p{j + 1}", il, "q", scene="quiz", seg=g, j=j, show=show, pre=0.55 if j == 0 else 0.45, fx="whoosh", **extra)
+        m.B.append(dict(sil=2.6, mode="qwait", scene="quiz", seg=g, j=j, show=show, fx="ticks", prompt=LB.get("fix_it") if wrong else None, **extra))
+        m.e(f"e{j + 1}", en, "qa", scene="quiz", seg=g, j=j, show=show, tr=il["ar"], hot=ie.get("hot", []), pre=0.1, fx="ding", **extra)
+        if il.get("why"):
+            m.y(f"y{j + 1}", il["why"], "qwhy", scene="quiz", seg=g, j=j, en=en, hot=ie.get("hot", []), pre=0.25, **extra)
+        m.gap("qturn", f"e{j + 1}", scene="quiz", seg=g, j=j, en=en, tr=il["ar"], hot=ie.get("hot", []), fx="ticks", **extra)
+        m.e(f"e{j + 1}", en, "qagain", scene="quiz", seg=g, j=j, tr=il["ar"], hot=ie.get("hot", []), pre=0.12, fx="ding", **extra)
+
+
+def quickquiz(L, loc, quiz=None):
+    """A quick quiz: the host opens with how many questions, then each one on the board (how do you say it?), the
+    hard word, follow. --quiz N keeps the first N questions when the Short runs long."""
+    m = Maker(L, loc)
+    m.y("h1", m.D["hook"], "hook", scene="talk", seg=-1, pre=0.25, banner=m.D["hook"].get("banner"))
+    n = quiz or len(m.E["items"])
+    _drill(m, m.E["items"][:n], m.D["items"][:n])
+    word = m.word()
+    m.cta()
+    return m.B, word, m.segs
+
+
+def mistake(L, loc, quiz=None):
+    """Fix a common mistake: a wrong sentence on the board (never said out loud), the host gives what is meant, a
+    few seconds to fix it, Emma says it right, the viewer's turn, Emma again; then the hard word, follow."""
+    m = Maker(L, loc)
+    m.y("h1", m.D["hook"], "hook", scene="talk", seg=-1, pre=0.25, banner=m.D["hook"].get("banner"))
+    n = quiz or len(m.E["items"])
+    _drill(m, m.E["items"][:n], m.D["items"][:n], wrong=True)
+    word = m.word()
+    m.cta()
+    return m.B, word, m.segs
+
+
+KINDS = {"situation": situation, "word": hardword, "expression": expression, "quiz": quickquiz, "mistake": mistake}
 
 
 def script(lid, loc, quiz=None):

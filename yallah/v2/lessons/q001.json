@@ -1,0 +1,131 @@
+{
+ "id": "q001",
+ "kind": "quiz",
+ "place": "cafe",
+ "icon": "coffee",
+ "title_en": "Quick quiz: at the market",
+ "en": {
+  "items": [
+   {
+    "en": "How much is this?"
+   },
+   {
+    "en": "It's too expensive.",
+    "hot": [
+     2
+    ]
+   },
+   {
+    "en": "What's your best price?"
+   },
+   {
+    "en": "I'll take it."
+   },
+   {
+    "en": "Keep the change."
+   }
+  ],
+  "word": {
+   "full": "Expensive",
+   "parts": [
+    "Ex",
+    "pen",
+    "sive"
+   ],
+   "say": [
+    "ik",
+    "SPEN",
+    "siv"
+   ],
+   "not": "It's not ex-pon-seev."
+  },
+  "sent": {
+   "en": "Everything is expensive now!",
+   "hot": [
+    2
+   ]
+  }
+ },
+ "ma": {
+  "title": "فالسوق",
+  "hook": {
+   "ar": "5 أسئلة فالسوق… واش تقدر تشري بالإنجليزية؟",
+   "say": "خمسة ديال الأسئلة فالسوق… واش تقدر تشري بالإنجليزية؟",
+   "lat": "5 as2ila f s-sou9… wach t9der tchri b l-ingliziya?",
+   "banner": "5 أسئلة!"
+  },
+  "items": [
+   {
+    "ar": "بشحال هادي؟",
+    "lat": "Bch7al hadi?"
+   },
+   {
+    "ar": "غالية بزاف.",
+    "lat": "Ghalya bezzaf."
+   },
+   {
+    "ar": "شحال آخر ثمن؟",
+    "lat": "Ch7al akher taman?"
+   },
+   {
+    "ar": "غادي ناخدها.",
+    "lat": "Ghadi nakhodha."
+   },
+   {
+    "ar": "خلي الصرف عندك.",
+    "lat": "Khelli s-serf 3endek."
+   }
+  ],
+  "sent": {
+   "ar": "كلشي غالي دابا!",
+   "lat": "Kolchi ghali daba!"
+  },
+  "word_ar": [
+   "إك",
+   "سپِن",
+   "سِڤ"
+  ],
+  "word_mean": "غالي"
+ },
+ "pa": {
+  "title": "بالسوق",
+  "hook": {
+   "ar": "5 أسئلة بالسوق… بتعرف تشتري بالإنجليزي؟",
+   "say": "خمس أسئلة بالسوق… بتعرف تشتري بالإنجليزي؟",
+   "lat": "5 as2ile bis-su2… bta3ref tishtri bil-inglizi?",
+   "banner": "5 أسئلة!"
+  },
+  "items": [
+   {
+    "ar": "قديش هاي؟",
+    "lat": "2addesh hay?"
+   },
+   {
+    "ar": "غالية كتير.",
+    "lat": "Ghalye ktir."
+   },
+   {
+    "ar": "قديش آخر سعر؟",
+    "lat": "2addesh akher si3r?"
+   },
+   {
+    "ar": "باخدها.",
+    "lat": "Bakhodha."
+   },
+   {
+    "ar": "خلي الباقي.",
+    "lat": "Khalli el-ba2i."
+   }
+  ],
+  "sent": {
+   "ar": "كل إشي غالي هالأيام!",
+   "lat": "Kull ishi ghali hal-ayyam!"
+  },
+  "word_ar": [
+   "إك",
+   "سبِن",
+   "سِف"
+  ],
+  "word_mean": "غالي"
+ }
+}

@@ -24,8 +24,8 @@
      so the frame a platform may use as the cover is a finished picture) */
   const show = B.map((b, i) => i === 0 ? -1 : Math.max(T[i - 1].b + 0.04, T[i].a - 0.22));
   const beatAt = t => { let i = 0; for (let k = 0; k < B.length; k++) { if (show[k] <= t) i = k; else break; } return i; };
-  const TURNV = ['tprompt', 'turn', 'wrep', 'wturn', 'qwait'];
-  const viewKey = b => TURNV.includes(b.mode) ? 'turn:' + (b.mode[0] === 'w' ? 'w' : b.mode === 'qwait' ? 'q' + b.j : 'k' + b.k) : null;
+  const TURNV = ['tprompt', 'turn', 'wrep', 'wturn', 'qwait', 'qturn'];
+  const viewKey = b => TURNV.includes(b.mode) ? 'turn:' + (b.mode[0] === 'w' ? 'w' : b.mode === 'qwait' ? 'q' + b.j : b.mode === 'qturn' ? 'qt' + b.j : 'k' + b.k) : null;
 
   /* where things stand in each kind of scene */
   const LAY = {
@@ -87,7 +87,7 @@
   const NAME = { Y: S.cast.Y.name, E: S.cast.E.name };
   function tagOf(b) {
     if (b.scene === 'word') return L.word;
-    if (b.scene === 'quiz') return L.quiz + ' ' + (b.j + 1);
+    if (b.scene === 'quiz') return (b.qlabel || L.quiz) + ' ' + (b.j + 1);
     if (['listen', 'replay', 'bravo'].includes(b.mode)) return L.listen;
     if (b.k !== undefined && b.mode !== 'mid') return L.phrase + ' ' + (b.k + 1);
     return '';
@@ -97,14 +97,14 @@
     let h;
     if (TURNV.includes(m)) {
       let main, sub;
-      if (m === 'qwait') { main = `<div class="main en" style="text-align:center;letter-spacing:16px;color:#C9BFB6">? ? ?</div>`; sub = `<div class="sub ar" style="text-align:center">${esc(L.say_it)}</div>`; }
+      if (m === 'qwait') { main = `<div class="main en" style="text-align:center;letter-spacing:16px;color:#C9BFB6">? ? ?</div>`; sub = `<div class="sub ar" style="text-align:center">${esc(b.prompt || L.say_it)}</div>`; }
       else if (m[0] === 'w') { main = `<div class="main en" style="text-align:center">${esc(W.full)}</div>`; sub = `<div class="sub ar" style="text-align:center">${esc(L.say_it)}</div>`; }
       else { main = `<div class="main en">${wspans(b.en, b.hot, 'd')}</div>`; sub = `<div class="sub ar">${esc(b.tr || '')}</div>`; }
       c.className = 'cc turnv';
       h = `<div class="hd"><span class="chip go">${MIC}<span class="ar">${esc(L.turn)}</span></span></div>${main}${sub}`;
     } else if (b.sp === 'E') {
       let main = m === 'wslow' ? W.parts.map(p => `<span class="w f">${esc(p)}</span>`).join('<span style="color:#C9BFB6"> · </span>') : wspans(b.en, b.hot, 'f');
-      let sub = m === 'cold' ? '؟؟؟' : m === 'wwhole' || m === 'wslow' ? (W.mean || '') : m === 'qa' ? (b.show || '') : (b.tr || '');
+      let sub = m === 'cold' ? '؟؟؟' : m === 'wwhole' || m === 'wslow' ? (W.mean || '') : m === 'qa' ? (b.tr || b.show || '') : (b.tr || '');
       c.className = 'cc';
       h = `<div class="hd"><span class="chip who en">${esc(NAME.E)}</span>${tag ? `<span class="chip tagc ar">${esc(tag)}</span>` : ''}</div>
         <div class="main en"${m === 'wslow' || m === 'wwhole' ? ' style="text-align:center"' : ''}>${main}</div>${sub ? `<div class="sub ar"${m === 'wslow' || m === 'wwhole' ? ' style="text-align:center"' : ''}>${esc(sub)}</div>` : ''}`;
@@ -120,7 +120,8 @@
     CC.push({ c, ws, st: ws.map(() => 'f'), pinhot: c.querySelector('.pin .hot'), same: i > 0 && viewKey(b) && viewKey(b) === viewKey(B[i - 1]) });
   });
 
-  const QF = {};
+  const QF = {}, QS = {};
+  const showHTML = x => x.wrong ? `<span class="x">✗</span><span class="s">${esc(x.show)}</span>` : esc(x.show);
   function fit() {       // every bubble's words must fit inside it: shrink the ones that do not
     for (const o of CC) {
       o.c.style.display = 'block';
@@ -134,6 +135,16 @@
     }
     const wb = $('wordbig'), wi = $('wordin');
     if (wb) { $('bw').style.display = 'block'; let fs = 150; while (wi.offsetWidth > 880 && fs > 70) { fs -= 6; wb.style.fontSize = fs + 'px'; } $('bw').style.display = 'none'; }
+    // quiz questions: one line each, as large as fits
+    const qsh = $('qshow');
+    if (qsh) {
+      $('bq').style.display = 'block';
+      for (const x of B) if (x.mode === 'q') {
+        qsh.className = x.wrong ? 'en wrong' : 'ar'; qsh.style.fontSize = '84px'; qsh.innerHTML = showHTML(x);
+        QS[x.j] = Math.max(44, Math.min(84, Math.floor(84 * qsh.clientWidth / Math.max(1, qsh.scrollWidth))));
+      }
+      qsh.innerHTML = ''; $('bq').style.display = 'none';
+    }
     // quiz answers: each one must fit inside its pill
     const qt = $('qtxt'), qa = $('qans');
     if (qt && qa) {
@@ -296,13 +307,19 @@
       wb.style.transform = i === iWhole && p >= 0 ? `scale(${(1 + 0.07 * Math.sin(clamp(p / 0.5, 0, 1) * Math.PI)).toFixed(4)})` : 'none';
     }
     if (b.scene === 'quiz') {
-      if (lastQ !== b.j) { lastQ = b.j; $('qlab').textContent = L.quiz + ' ' + (b.j + 1); $('qshow').textContent = b.show; const a = B.find(x => x.mode === 'qa' && x.j === b.j); $('qtxt').textContent = a ? a.en : ''; $('qtxt').style.fontSize = (QF[b.j] || 60) + 'px'; }
-      const iq = B.findIndex(x => x.mode === 'q' && x.j === b.j);
+      const iq = B.findIndex(x => x.mode === 'q' && x.j === b.j), q0 = B[iq] || b;
+      if (lastQ !== b.j) {
+        lastQ = b.j; $('qlab').textContent = (q0.qlabel || L.quiz) + ' ' + (b.j + 1);
+        const qs = $('qshow'); qs.className = q0.wrong ? 'en wrong' : 'ar'; qs.innerHTML = showHTML(q0); qs.style.fontSize = (QS[b.j] || 84) + 'px';
+        const a = B.find(x => x.mode === 'qa' && x.j === b.j); $('qtxt').textContent = a ? a.en : ''; $('qtxt').style.fontSize = (QF[b.j] || 60) + 'px';
+      }
       $('qshow').style.opacity = ease((t - show[iq]) / 0.25).toFixed(3);
       $('qshow').style.transform = `translateY(${((1 - out((t - show[iq]) / 0.3)) * 24).toFixed(2)}px)`;
       const fill = $('qfill'), bar = $('qbar'), ans = $('qans');
+      let answered = false; for (let n = iq; n < i; n++) if (B[n].mode === 'qa' && B[n].j === b.j) answered = true;
       if (b.mode === 'qwait') { const d = tl.b - tl.a; fill.style.transform = `scaleX(${(1 - clamp(p / d, 0, 1)).toFixed(4)})`; bar.style.opacity = 1; ans.style.opacity = 0; }
       else if (b.mode === 'qa') { bar.style.opacity = 0; ans.style.opacity = ease(k / 0.15).toFixed(3); ans.style.transform = `scale(${(0.85 + 0.15 * back(k / 0.3)).toFixed(4)})`; }
+      else if (answered) { bar.style.opacity = 0; ans.style.opacity = 1; ans.style.transform = 'none'; }      // the answer stays while it is practised
       else { fill.style.transform = 'scaleX(1)'; bar.style.opacity = ease(k / 0.3).toFixed(3); ans.style.opacity = 0; }
     }
 
