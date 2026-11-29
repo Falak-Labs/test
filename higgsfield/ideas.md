@@ -8692,3 +8692,50 @@ Checked, nothing new
   Aug 30 2026) and PLATO is set "to launch in late 2026 onboard Ariane 6" (DLR); pages not read, not proposed.
 - Trends: no "Year on TikTok 2026" yet (only TikTok Next 2026 of Jan 14, here). Cooper Hewitt is a Smithsonian museum
   and the Smithsonian's open access release is here: not read further.
+
+## 2026-11-29 08:00 PT (hourly runner, cloud run)
+
+Builds (a winter question everyone has asked, for STYLE v4's topics rule; cover question "Why is ice slippery?")
+- Why ice is slippery, and the school answer that is wrong (new to these notes: no slippery-ice or ice-skate build
+  here, in LINEUP or episodes.yml; the ice resurfacer, build 108, is another subject). The old answer: "For over a
+  hundred years, schoolchildren around the world have learned that ice melts when pressure and friction are applied",
+  "a paradigm established nearly two centuries ago by the brother of Lord Kelvin, James Thompson" (ScienceDaily, Sep 12
+  2025; the page's spelling: check the name before a script uses it). The new one, from computer simulations by Achraf
+  Atila, Sergey V. Sukhomlinov and Martin H. Müser of Saarland University ("Cold Self-Lubrication of Sliding Ice",
+  Physical Review Letters, 7 Aug 2025): "It turns out that neither pressure nor friction plays a particularly
+  significant part in forming the thin liquid layer on ice" (Müser); what does is "the interaction between molecular
+  dipoles in the ice and those in the contacting surface, such as a shoe sole", and "A molecular dipole arises when a
+  molecule has regions of partial positive and partial negative charge". The cold: "Until now, it was assumed that
+  skiing below –40°C is impossible because it's simply too cold for a thin lubricating liquid film to form", but "a
+  liquid film still forms at the interface between ice and ski—even near absolute zero", where "the film is more
+  viscous than honey" (ScienceDaily). The pages give no film thickness and no measurement; say "scientists now think",
+  not "proved", and check whether other explanations are still argued (the pages read name only pressure and friction).
+  The thing to build around it (our reading): the ice skate. The first ones were "made of animal bones", "usually made
+  from the bones of horses", "about 5,000 years ago" in southern Finland, where they gave "an energy savings of up to
+  10 percent" over walking ("just 1 percent" elsewhere) at "about four or five kilometers per hour" (LiveScience, on
+  Federico Formenti of Oxford and Alberto E. Minetti of Milan, Biological Journal of the Linnean Society; ScienceDaily,
+  Dec 26 2007: "dating back to 3000 BC"); "It wasn't until the 13th century that metal blades were developed" (Formenti,
+  LiveScience). The blade: "Skaters use the edges of their skate blades to push against the ice"; a hockey or figure
+  blade is "grooved, with a hollow running down the middle", and "The hollow creates an inside and outside edge";
+  "Deep hollows will give you more bite"; "Blades are shaped to curve gently along the bottom edge, which is called the
+  rocker"; "Figure skates have a toe pick in the front to help grip the ice and launch skaters high into the air for
+  jumps" (AIP Inside Science, Feb 25 2010). Not on the pages read: the Dutch part of the story, how thin a blade is
+  (Wikipedia's Ice skate page was refused this run). Build-It use (our reading): hook "For over a hundred years,
+  schools have taught the wrong reason ice is slippery."; break1, a shoe sliding on a frozen pavement: why does hard
+  ice act wet?; fixes, horse-bone skates, then metal blades, the hollow's two edges, the rocker; reveal, in plain words
+  (check against the paper), the tiny charged ends of the molecules in a sole or blade tug the top of the ice loose
+  into a thin slippery film, even far below -40 °C; line 12 "5,000 YEARS" or "-40 °C"; tag, someone stepping onto an
+  icy step very carefully. December timing. No brands, logos or faces; the researchers unseen.
+  [ScienceDaily, Sep 12 2025](https://www.sciencedaily.com/releases/2025/09/250912081323.htm),
+  [SciTechDaily, Sep 5 2025](https://scitechdaily.com/why-is-ice-slippery-new-study-overturns-200-year-old-physics-theory),
+  [Saarland University, Aug 29 2025](https://www.uni-saarland.de/en/news/why-we-slip-on-ice-physicists-challenge-centuries-old-assumptions-39295.html)
+  (its text only partly read),
+  [LiveScience](https://www.livescience.com/2202-5-000-year-origin-ice-skating.html),
+  [ScienceDaily, Dec 26 2007](https://www.sciencedaily.com/releases/2007/12/071224124656.htm),
+  [AIP Inside Science, Feb 25 2010](https://www.aip.org/inside-science/winter-olympics-science-notes-skate-blades)
+
+Checked, nothing new
+- The microwave oven: already build 60 (LINEUP "taken: midday run of 2026-11-21", ep60-microwave), so not proposed;
+  the four pages read on it (IEEE Spectrum May 2 2016, APS, Lemelson-MIT, Library of Congress Jan 25 2021) disagree on
+  the first Radarange's year (1946 or 1947) and price ($3,000 or $5,000), and none explains the door mesh or 2.45 GHz.
+- A search for this month's Shorts features returned the Made on YouTube items of Sep 2026 again (here already).
