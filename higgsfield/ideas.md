@@ -8894,3 +8894,105 @@ Checked, nothing new
 - The Shorts-features search returned Made on YouTube (Sep 2026) again. Google's Year in Search 2026: a Windows
   Report page with that title refused the fetch; last year's came out on Dec 4 2025 (TechCrunch's link carries that
   date), so look again from Dec 1. SocialPilot's TikTok page is still on its Nov 17-25 update (here already).
+
+## 2026-11-29 11:00 PT (hourly runner, cloud run)
+
+Builds (everyday questions for STYLE v4's topics rule: money, football, food)
+- Why do coins have ridges on the edge? (new to these notes: no coin-edge build here, in LINEUP or episodes.yml;
+  cover question "Why do coins have ridges on the edge?"). Silver and gold coins were worth their own metal, and
+  clippers "would shave off a tiny amount of metal all the way around the rims of a bunch of coins, collect the
+  shavings, then sell them" (Mental Floss; Wikipedia: "scraping off the precious metals from the edge of the coin").
+  With ridges all round, "a shaved edge would be immediately obvious and alert anyone who received one that something
+  was wrong" (Mental Floss). Isaac Newton put them on England's coins as warden of the Royal Mint, in 1696 (Mental
+  Floss) or 1698 (Wikipedia), so a script says "in the 1690s"; he did not invent them: "Other European coins from as
+  far back as the early 1500s also feature reeded edges" (Mental Floss). How they are made: "When the coins are
+  struck, a part of the die called the collar holds the blank in place and applies the edge" (Mental Floss; the Perth
+  Mint's page, read only in part, also names a serrated collar). Why cheap coins keep them: after the 1965 Act took
+  the silver in US dimes, quarters and halves "down to the present-day 0%", "reeding continued to be used as a matter
+  of tradition and backwards compatibility" (Mental Floss), and it "helps people with visual impairment to identify
+  different coin denominations by means of touch alone" (Wikipedia). Counts, from the US Mint's spec as Mental Floss
+  quotes it (APMEX agrees): "dimes, 118; quarters, 119; half dollars, 150"; the cent and the nickel are smooth, being
+  "mainly composed of inexpensive metals, so the chances that they would be tampered with are low" (Mental Floss).
+  Wikipedia also lists the 1 euro coin and Australia's 5, 10 and 20 cent, $1 and $2 coins as reeded. Build-It use
+  (our reading): hook "The tiny ridges on a coin were never meant for your fingers."; break1, a silver coin is worth
+  its weight, and a thin ring shaved off its edge cannot be seen: how do you prove no one shaved your coin?; fixes, a
+  ring of ridges pressed into the edge by the collar as the coin is struck, so any shave leaves a smooth patch you
+  can see and feel; break, coins today hold no silver, so why keep them?; fix, habit, and a finger can tell a ridged
+  coin from a smooth one in the dark; line 12 "119" (a quarter's ridges); tag, one dry line about the dime getting
+  118 and the quarter 119. Coins drawn plain, with no portrait and no real design (real coins carry real faces);
+  Newton unseen (from behind, a hand holding a coin).
+  [Mental Floss, How many ridges are on a quarter](https://www.mentalfloss.com/article/28044/how-many-ridges-are-quarter-and-why-are-they-there-first-place),
+  [Wikipedia, Reeding](https://en.wikipedia.org/wiki/Reeding),
+  [APMEX, How many ridges are on U.S. coins](https://learn.apmex.com/answers/how-many-ridges-are-on-u-s-coins/),
+  [Perth Mint, serrations](https://www.perthmint.com/news/collector/coin-collecting/why-do-coins-have-serrations-or-grooves-around-their-edges/)
+- How does the referee's spray disappear? (new to these notes: no vanishing-spray build here, in LINEUP or
+  episodes.yml; cover question "How does the referee's spray disappear?"). Its job: "preventing the defensive team
+  from encroaching closer than the mandated 10 yards (9.15 meters) from the ball during a free kick" (Wikipedia),
+  because "The tendency for the wall of defenders to creep forward during a free kick is a common cause of dispute"
+  (CBS News, running Live Science's article of Jun 18 2014). The referee marks the ball's spot, paces the 10 yards,
+  "then spray a line marking that distance" (Wikipedia). The can: "water (~80%), butane gas (~17%), surfactant (~1%),
+  and other ingredients including vegetable oil (~2%)" (Wikipedia; Live Science has "butane, isobutane and propane
+  gas; a foaming agent; water; and other chemicals"). Why it vanishes: "the gas depressurizes and expands, creating
+  small, water-covered droplets on the field. The butane mixture later evaporates, leaving only water and surfactant
+  residue behind" (Live Science), and "It completely disappears within a minute" (Wikipedia). History: "In 2000,
+  Brazilian inventor Heine Allemagne developed the spray under the name "Spuni"", first used in the 2001 Brazilian
+  championship; Argentina's "9-15", by Pablo Silva, went into production in 2008 (Wikipedia; Core77, Jun 17 2014,
+  calls Silva a journalist whose free kick was spoiled when the wall closed in to "a mere three meters"). "The 2011
+  Copa América tournament was the first tournament for national teams to use the spray"; at the World Cup it came in
+  with the opening game on 12 June 2014 (Wikipedia). The pages credit different inventors and Wikipedia records a
+  patent fight with FIFA (Dec 2017): a script names no inventor and leaves the fight out. Build-It use (our reading):
+  hook "The white line a referee sprays on the grass is made to vanish in about a minute."; break1, the wall creeps
+  forward when the referee looks away, and paint would stay on the pitch for days: how do you draw a line that cleans
+  itself up?; fixes, a can that is mostly water with gas squeezed in under pressure, the gas that boils out and blows
+  the water into tiny bubbles (it "appears similar to white paint or watered-down shaving foam", Wikipedia), a drop
+  of soap-like surfactant that keeps them white for a minute; then the gas escapes, the bubbles pop and only a little
+  water is left; line 12 "80%" (water) or "9.15 M"; reveal, the 2014 World Cup's opening game; tag, one dry line
+  (players still argue about the line, they just have less time to). Players from behind; no badges, kit logos, team
+  names or a brand on the can.
+  [Wikipedia, Vanishing spray](https://en.wikipedia.org/wiki/Vanishing_spray),
+  [CBS News (Live Science), Jun 18 2014](https://www.cbsnews.com/news/world-cup-2014-what-is-that-foaming-spray-used-by-referees),
+  [Core77, Jun 17 2014](https://www.core77.com/posts/27161/that-foamy-stuff-you-see-world-cup-refs-spraying-was-invented-by-a-fed-up-journalist-27161)
+- Why does cutting an onion make you cry? (new to these notes: no onion build here, in LINEUP or episodes.yml; cover
+  question "Why do onions make you cry?"). The chemical: "a chemical irritant called propanethial S-oxide is what
+  pushes cooks to tears" (Cornell Chronicle, Oct 7 2025); "Slicing the onion ruptures its cells, triggering a
+  chemical reaction that forms this compound" (Science News Explores, Jan 14 2026), and it can "irritate the nerves in
+  the cornea to produce tears" (Physics World, Oct 10 2025). No page read names the enzyme, so a script names none.
+  The new part: Sunghwan Jung's lab at Cornell cut onions in "a guillotine-like apparatus and used high-speed video"
+  (Physics World; the paper is in PNAS, October 2025, doi 10.1073/pnas.2512779122): "when the knife penetrates the
+  top skin, the pent-up pressure within the layer forces out a mist of tiny droplets", at "5 to 40 meters per
+  second", while a cough sends droplets "at speeds of only up to 20 meters per second", and "up to two-thirds of a
+  meter into the air" (Cornell). "A blunt blade requires more force to break an onion's skin than a sharp one. That
+  extra force squashes a greater number of cells" (SN Explores); "The duller blades produced as much as 40 times more
+  particles than the sharper blades" and "Faster cutting speeds produced up to four times as many droplets as slower
+  speeds" (Smithsonian, written at the preprint stage). The old fridge tip came out backwards: onions chilled for 12
+  hours released more droplets (Physics World, Smithsonian). Advice: "Cut onions slowly with a sharpened blade"
+  (Cornell); Smithsonian, citing New Scientist, says slow cutting itself was not tested, so a script gives the sharp
+  blade as the finding and the slow cut as the researchers' advice. Build-It use (our reading): hook "Cutting an
+  onion fires a mist of tiny drops, some twice as fast as a cough."; break1, a cook in tears over a chopping board:
+  what in an onion makes you cry?; fixes, the cut breaks cells and makes a stinging chemical; each layer holds its
+  juice under pressure, so the blade pops it like a water balloon; a sharp edge slips through with little push and
+  crushes fewer cells; break, the cold onion from the fridge sprayed more, not less; the thing built is a tear-free
+  cut (a sharp knife and a slow hand); line 12 "40×" (dull blade against sharp); tag, one dry line (next time you
+  cry over an onion, blame the knife). Hands only, no faces, no brand names.
+  [Cornell Chronicle, Oct 7 2025](https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry),
+  [Physics World, Oct 10 2025](https://physicsworld.com/a/the-physics-behind-why-cutting-onions-makes-us-cry/),
+  [Smithsonian](https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/),
+  [Science News Explores, Jan 14 2026](https://www.snexplores.org/article/slow-sharp-cuts-onion-crying)
+
+Free sources (sound and drawings for v4's cartoon builds)
+- Kenney's "Interface Sounds" pack: "License Creative Commons CC0", "Files 100×", free to download with an optional
+  donation ("Consider a donation"); the page shows "11/02/2020 1.0" with no label and names no file format and no
+  other sound pack (the site's other packs not read). CC0 asks for no credit. Our reading: soft clicks and pops for a
+  callout appearing on screen, if the kit's own sounds run short; listen before use.
+  [Kenney, Interface Sounds](https://kenney.nl/assets/interface-sounds)
+- Openclipart: "more than 180,000 vectorial graphics, entirely in the public domain" under "the Creative Commons Zero
+  license"; "you may use all clipart from Openclipart even for unlimited commercial use" and "there is no need to
+  cite Openclipart" (its FAQ); files are SVG; a picture in doubt carries a "pd_issue" tag. Our reading: an SVG of a
+  coin, a knife or a ball as a reference for the real shape and proportions STYLE v4 rule 6 asks for; skip anything
+  tagged pd_issue and anything with a logo or a real person.
+  [Openclipart FAQ](https://openclipart.org/faq)
+
+Checked, nothing new
+- A search for this week's TikTok and Reels trends (to Nov 30) returned Virlo's November page and its week pages
+  (here already) and last year's lists; no new format or sound.
+- Not read yet, for a later run: why planes leave white lines in the sky (contrails); nothing on it here.
