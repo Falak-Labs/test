@@ -1,0 +1,234 @@
+{
+ "slug": "ep118-causeway",
+ "kit": "causeway",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Saudi Arabia and Bahrain meet on a man-made island in the sea.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Bahrain is an island country. So how do you drive there?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "The sea there is mostly shallow, so machines piled sand on the sea floor until it rose above the water.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But waves hit that sand all day, and carry it away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So its sides were covered with big rocks, which break the waves first.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Farther out, the sea is deeper, and a wall of sand would block its flow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So there, the road becomes a bridge, and the sea flows underneath.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But this sea is hot and salty, and salt rusts the steel inside concrete.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So engineers chose a concrete that keeps salt out, and tested it in the sea for years.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the round window of an airplane.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "How do you drive there? On a road made half of new land and half of bridges, with a border island in the middle.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It is twenty-five kilometers long, with five bridges, and it opened in 1986.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built the King Fahd Causeway yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It took four years to build. On a holiday weekend, crossing can feel just as long.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.97,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/203",
+   "mix_lines_off": [
+    "L 8 1 diff  | But this sea is hot and salty, and salt rests the steel inside concrete.",
+    "L12 2 diff  | It is 25 kilometers long with five bridges and it opened in 1986.",
+    "L13 2 diff  | And congrats, you just built the Kingfaihaed Causeway yourself."
+   ],
+   "size_mb": 13.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "تلتقي السعودية والبحرين على جزيرة بناها الناس وسط البحر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "البحرين جزيرة. فكيف تصل إليها بالسيارة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "البحر هناك قليل العمق، لذلك صبّوا فيه الرمل حتى ارتفع فوق الماء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "لكن الأمواج تضرب الرمل كل يوم، وتأخذه معها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لذلك غطّوا جوانبه بصخور كبيرة تكسر الأمواج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "وفي الوسط البحر أعمق، والجدار يمنع الماء من الجريان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "لذلك صار الطريق هناك جسرًا، والماء يجري تحته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "لكن البحر هنا مالح وحار، والملح يُصدئ الحديد داخل الخرسانة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "لذلك اختاروا خرسانة تمنع الملح، واختبروها في البحر سنوات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، ففي المرة القادمة نبني نافذة الطائرة المستديرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "كيف تصل بالسيارة؟ على طريق نصفه أرض جديدة ونصفه جسور، وفي وسطه جزيرة للحدود.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "طوله خمسة وعشرون كيلومترًا، وافتُتح قبل أربعين عامًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، لقد صنعتَ جسر الملك فهد بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "بنوه في أربع سنوات. وفي زحمة العطلة، تشعر أن عبوره يأخذ مثلها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.83,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.8,
+   "cover": true
+  }
+ }
+}
