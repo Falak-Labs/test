@@ -1,7 +1,7 @@
-# Last posting run 2026-11-29T19:12:35+00:00
+# Last posting run 2026-11-29T20:56:41+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
-- ar: Buffer error: Buffer API allowance used up; it frees up in about 254 h
+- ar: Buffer error: Buffer API allowance used up; it frees up in about 252 h
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep48-riad en.youtube: on hold in posts/ep48-riad.yml
 - ep50-ondol en.youtube: on hold in posts/ep50-ondol.yml
@@ -70,8 +70,6 @@
 - ep108-resurfacer en.youtube: on hold in posts/ep108-resurfacer.yml
 - ep109-eastgate en.youtube: on hold in posts/ep109-eastgate.yml
 - sm08 en.youtube: on hold in posts/sm08.yml
-- sm08 en.instagram: scheduled (Sun 29 Nov 23:00 UTC) id 6b0c792529c771e720cc945a
-- sm08 en.tiktok: scheduled (Sun 29 Nov 23:00 UTC) id 6b0c7926ccd886702820cd18
 - ep110-bahrainwtc en.youtube: on hold in posts/ep110-bahrainwtc.yml
 - ep111-pinlock en.youtube: on hold in posts/ep111-pinlock.yml
 - ep112-harbourbridge en.youtube: on hold in posts/ep112-harbourbridge.yml
@@ -84,4 +82,13 @@
 - ep117-floatglass en.youtube: on hold in posts/ep117-floatglass.yml
 - ep117-floatglass en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep117-floatglass en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=898, "24h"; r=553; t=3629, "30d"; r=60; t=904822; ratelimit-policy="15m"; q=150; 
+- ep118-causeway en.youtube: on hold in posts/ep118-causeway.yml
+- ep118-causeway en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep118-causeway en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep119-airwindow en.youtube: on hold in posts/ep119-airwindow.yml
+- ep119-airwindow en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep119-airwindow en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep120-airbag en.youtube: on hold in posts/ep120-airbag.yml
+- ep120-airbag en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep120-airbag en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=598; t=86400, "30d"; r=58; t=898578; ratelimit-policy="15m"; q=150;
