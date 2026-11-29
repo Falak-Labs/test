@@ -23,8 +23,8 @@ def lesson(lid):
 
 
 def situation(L, loc):
-    """A real situation: cold open, hook, three sentences (meaning, model, your turn, again), the hard word,
-    the cold open again at full speed, two quiz questions, follow."""
+    """A real situation: cold open, hook, three sentences (meaning, model, your turn, again), the hard word (not this, slowly in
+    parts, your turn, the whole word, well done, then in a sentence with its meaning), the cold open again at full speed, two quiz questions, follow."""
     E, D, C, LB = L["en"], L[loc], COMMON["lines"][loc], COMMON["labels"][loc]
     B = []
 
@@ -56,6 +56,8 @@ def situation(L, loc):
     y("rep", C["rep"], "wrep", common=True, scene="word", seg=n, pre=0.25)
     gap("wturn", "slow", scene="word", seg=n, fx="ticks")
     e("ww", W["full"] + ".", "wwhole", scene="word", seg=n, pre=0.12, fx="ding")
+    if "good" in C:
+        y("good", C["good"], "wgood", common=True, scene="word", seg=n, pre=0.2)
     e("es", E["sent"]["en"], "wsent", scene="word", seg=n, tr=D["sent"]["ar"], hot=E["sent"].get("hot", []), pre=0.45)
     y("st", D["sent"], "wtr", scene="word", seg=n, en=E["sent"]["en"], hot=E["sent"].get("hot", []), pre=0.25)
     y("ls", C["ls"], "listen", common=True, scene="talk", seg=n + 1, pre=0.55, fx="whoosh")

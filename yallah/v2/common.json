@@ -51,6 +51,10 @@
     "ar": "عاود معاها!",
     "lat": "3awed m3aha!"
    },
+   "good": {
+    "ar": "تبارك الله عليك!",
+    "lat": "Tbarkellah 3lik!"
+   },
    "ls": {
     "ar": "ودابا… سمع مزيان!",
     "lat": "W daba… sme3 mezyan!"
@@ -88,6 +92,10 @@
    "rep": {
     "ar": "عيد وراها!",
     "lat": "3id waraha!"
+   },
+   "good": {
+    "ar": "يسلم تمّك! ممتاز!",
+    "lat": "Yislam tummak! Mumtaz!"
    },
    "ls": {
     "ar": "وهلأ… اسمع منيح!",
