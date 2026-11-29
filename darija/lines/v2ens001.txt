@@ -1,0 +1,10 @@
+# Yallah Say v2, lesson s001 (At the café): the English friend's lines, shared by both dialects.
+# SPEAKER | id | text to say      (Y the local host, E the English-speaking friend)
+E | c0 | Hi! Can I have a coffee with milk, no sugar, please?
+E | e1 | Can I have a coffee, please?
+E | e2 | With milk, no sugar.
+E | e3 | Can I have the check, please?
+E | wn | It's not soo-gar.
+E | ws | Shuh... ger.
+E | ww | Sugar.
+E | es | No sugar, please.

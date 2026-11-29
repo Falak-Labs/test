@@ -1,0 +1,148 @@
+{
+ "id": "s001",
+ "kind": "situation",
+ "place": "cafe",
+ "icon": "coffee",
+ "title_en": "At the café",
+ "en": {
+  "cold": "Hi! Can I have a coffee with milk, no sugar, please?",
+  "lines": [
+   {
+    "en": "Can I have a coffee, please?"
+   },
+   {
+    "en": "With milk, no sugar.",
+    "hot": [
+     3
+    ]
+   },
+   {
+    "en": "Can I have the check, please?"
+   }
+  ],
+  "word": {
+   "full": "Sugar",
+   "parts": [
+    "Su",
+    "gar"
+   ],
+   "say": [
+    "SHUG",
+    "er"
+   ],
+   "slow": "Shuh... ger.",
+   "not": "It's not soo-gar.",
+   "trap": {
+    "from": 0,
+    "to": 1,
+    "reads": "SH"
+   }
+  },
+  "sent": {
+   "en": "No sugar, please.",
+   "hot": [
+    1
+   ]
+  }
+ },
+ "ma": {
+  "title": "فالقهوة",
+  "hook": {
+   "ar": "فهمتي شنو گالت؟ 3 د العبارات… وغادي تطلب قهوتك بالإنجليزية!",
+   "say": "فهمتي شنو گالت؟ ثلاثة د العبارات… وغادي تطلب قهوتك بالإنجليزية!",
+   "lat": "Fhemti chnou galt? 3 d l-3ibarat… w ghadi ttleb 9ahwtek b l-ingliziya!"
+  },
+  "lines": [
+   {
+    "ar": "واش ممكن قهوة، عافاك؟",
+    "lat": "Wach momkin 9ahwa, 3afak?"
+   },
+   {
+    "ar": "بالحليب، بلا سكر.",
+    "lat": "B l-7lib, bla sokkar."
+   },
+   {
+    "ar": "الحساب، عافاك.",
+    "lat": "L-7sab, 3afak."
+   }
+  ],
+  "mid": {
+   "ar": "ردّ بالك! هاد الكلمة ما كتقراش كيف ما مكتوبة. دابا نشرح ليك!",
+   "lat": "Redd balek! Had l-kelma ma kat9rach kif ma mktouba. Daba nchre7 lik!"
+  },
+  "sent": {
+   "ar": "بلا سكر، عافاك.",
+   "lat": "Bla sokkar, 3afak."
+  },
+  "word_ar": [
+   "شُ",
+   "گَر"
+  ],
+  "word_mean": "السكر",
+  "quiz": [
+   {
+    "ar": "كيفاش تقول: الحساب، عافاك؟",
+    "lat": "Kifach tgoul: l-7sab, 3afak?",
+    "show": "الحساب، عافاك",
+    "answer": "l3"
+   },
+   {
+    "ar": "وكيفاش تقول: بلا سكر، عافاك؟",
+    "lat": "W kifach tgoul: bla sokkar, 3afak?",
+    "show": "بلا سكر، عافاك",
+    "answer": "sent"
+   }
+  ],
+  "cold_tr": "سلام! واش ممكن قهوة بالحليب، بلا سكر، عافاك؟"
+ },
+ "pa": {
+  "title": "بالقهوة",
+  "hook": {
+   "ar": "فهمت شو حكت؟ 3 عبارات… وبتطلب قهوتك بالإنجليزي!",
+   "say": "فهمت شو حكت؟ تلات عبارات… وبتطلب قهوتك بالإنجليزي!",
+   "lat": "Fhimt shu 7akat? 3 3ibarat… w btutlob 2ahwtak bil-inglizi!"
+  },
+  "lines": [
+   {
+    "ar": "ممكن قهوة، لو سمحت؟",
+    "lat": "Mumken 2ahwe, law sama7t?"
+   },
+   {
+    "ar": "مع حليب، بدون سكر.",
+    "lat": "Ma3 7alib, bidun sukkar."
+   },
+   {
+    "ar": "الحساب، لو سمحت.",
+    "lat": "El-7sab, law sama7t."
+   }
+  ],
+  "mid": {
+   "ar": "دير بالك! هاي الكلمة ما بتنقرا زي ما هي مكتوبة. هلأ بشرحلك!",
+   "lat": "Dir balak! Hay el-kilme ma btin2ara zay ma hiyye maktube. Halla2 bashra7lak!"
+  },
+  "sent": {
+   "ar": "بدون سكر، لو سمحت.",
+   "lat": "Bidun sukkar, law sama7t."
+  },
+  "word_ar": [
+   "شُ",
+   "چَر"
+  ],
+  "word_mean": "السكر",
+  "quiz": [
+   {
+    "ar": "كيف بتحكي: الحساب، لو سمحت؟",
+    "lat": "Kif bte7ki: el-7sab, law sama7t?",
+    "show": "الحساب، لو سمحت",
+    "answer": "l3"
+   },
+   {
+    "ar": "وكيف بتحكي: بدون سكر، لو سمحت؟",
+    "lat": "W kif bte7ki: bidun sukkar, law sama7t?",
+    "show": "بدون سكر، لو سمحت",
+    "answer": "sent"
+   }
+  ],
+  "cold_tr": "مرحبا! ممكن قهوة مع حليب، بدون سكر، لو سمحت؟"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "cast": {
+  "ma": {"Y": {"name": "ياسمين", "sprite": "yasmine"}, "E": {"name": "Emma", "sprite": "emma"}},
+  "pa": {"Y": {"name": "نور", "sprite": "nour"}, "E": {"name": "Emma", "sprite": "emma"}}
+ },
+ "bg": {"ma": {"cafe": "cafe_ma"}, "pa": {"cafe": "cafe_pa"}},
+ "lines": {
+  "ma": {
+   "turn1": {"ar": "دورك!", "lat": "Dawrek!"},
+   "turn2": {"ar": "دابا نتا!", "lat": "Daba nta!"},
+   "turn3": {"ar": "عاودها!", "lat": "3awedha!"},
+   "wi": {"ar": "دابا الكلمة الصعيبة!", "lat": "Daba l-kelma s-s3iba!"},
+   "rep": {"ar": "عاود معاها!", "lat": "3awed m3aha!"},
+   "ls": {"ar": "ودابا… سمع مزيان!", "lat": "W daba… sme3 mezyan!"},
+   "bravo": {"ar": "فهمتي كلشي؟ برافو عليك!", "lat": "Fhemti kolchi? Bravo 3lik!"},
+   "qz": {"ar": "سؤال!", "lat": "So2al!"},
+   "cta": {"ar": "تابعنا باش تتعلم الإنجليزية كل نهار!", "lat": "Tab3na bach tt3ellem l-ingliziya koll nhar!"}
+  },
+  "pa": {
+   "turn1": {"ar": "دورك!", "lat": "Dorak!"},
+   "turn2": {"ar": "هلأ إنت!", "lat": "Halla2 inta!"},
+   "turn3": {"ar": "عيدها!", "lat": "3idha!"},
+   "wi": {"ar": "هلأ الكلمة الصعبة!", "lat": "Halla2 el-kilme es-sa3be!"},
+   "rep": {"ar": "عيدها معها!", "lat": "3idha ma3ha!"},
+   "ls": {"ar": "وهلأ… اسمع منيح!", "lat": "W halla2… isma3 mni7!"},
+   "bravo": {"ar": "فهمت كل إشي؟ برافو عليك!", "lat": "Fhimt kull ishi? Bravo 3alek!"},
+   "qz": {"ar": "سؤال!", "lat": "Su2al!"},
+   "cta": {"ar": "تابعونا عشان تتعلم إنجليزي كل يوم!", "lat": "Tab3una 3ashan tit3allam inglizi kull yom!"}
+  }
+ },
+ "labels": {
+  "ma": {"turn": "دورك!", "word": "الكلمة الصعيبة", "quiz": "سؤال", "listen": "سمع مزيان", "follow": "تابعنا", "more": "دروس جداد كل نهار", "meaning": "المعنى", "say_it": "گولها بصوت عالي", "phrase": "العبارة"},
+  "pa": {"turn": "دورك!", "word": "الكلمة الصعبة", "quiz": "سؤال", "listen": "اسمع منيح", "follow": "تابعونا", "more": "دروس جديدة كل يوم", "meaning": "المعنى", "say_it": "احكيها بصوت عالي", "phrase": "العبارة"}
+ }
+}

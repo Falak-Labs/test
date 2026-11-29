@@ -1,0 +1,10 @@
+# Yallah Say v2: the host's lines every lesson uses.
+# SPEAKER | id | text to say      (Y the local host, E the English-speaking friend)
+Y | turn1 | دورك!
+Y | turn2 | دابا نتا!
+Y | turn3 | عاودها!
+Y | wi | دابا الكلمة الصعيبة!
+Y | rep | عاود معاها!
+Y | ls | ودابا… سمع مزيان!
+Y | bravo | فهمتي كلشي؟ برافو عليك!
+Y | cta | تابعنا باش تتعلم الإنجليزية كل نهار!
