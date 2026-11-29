@@ -11,6 +11,9 @@
 // Several videos fit in one browser_batch (up1, up2, up1, up2, ...): an error throws and stops the batch.
 // A call that is stopped by the user may still finish in the page: read JSON.stringify(window.__U.res) before uploading again.
 // It never clicks "Verify", never types a password, and stops when YouTube shows an error (daily limit).
+// LESSON of Nov 29: four big uploads were still sending in the background when the chat switched channel, and Studio marked them
+// "Upload interrupted" (its "Resume upload" needs a real click on a file chooser, a script cannot do it). up2 now waits for the file
+// before it schedules. Before leaving a channel page, look at the Videos and Shorts lists once: no row may say Uploading or interrupted.
 const META='https://raw.githubusercontent.com/Falak-Labs/test/uploads/SHEET.json';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const norm=s=>(s||'').replace(/\s+/g,' ').trim(); const vis=e=>!!e&&e.getClientRects().length>0;
 const U=window.__U={res:{}};
@@ -60,7 +63,8 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=do
   const inp=dp.querySelector('#time-of-day-container input'); inp.focus(); inp.select(); document.execCommand('insertText', false, m.time); inp.dispatchEvent(new Event('input',{bubbles:true})); await sleep(600);
   inp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true})); inp.dispatchEvent(new KeyboardEvent('keyup',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true}));
   inp.dispatchEvent(new Event('change',{bubbles:true})); inp.blur(); await sleep(1000); const time=norm(inp.value);
-  for(let i=0;i<8;i++){ if(!/Uploading/i.test((d.querySelector('.progress-label')||{innerText:''}).innerText)) break; await sleep(2000); }
+  let prog=''; for(let i=0;i<150;i++){ prog=norm((d.querySelector('.progress-label')||{innerText:''}).innerText); if(!/Uploading/i.test(prog)) break; await sleep(2000); }   // wait for the file itself (up to 5 minutes): a video scheduled while its file still uploads is lost when the page is left
+  if(/Uploading/i.test(prog)) throw new Error('still uploading after 5 minutes: '+prog);
   const link=[...new Set(Array.from(d.querySelectorAll('a')).map(a=>a.href).filter(h=>/youtu\.be|youtube\.com\/(watch|shorts)/.test(h)).map(h=>h.split('?')[0]))][0]||'';
   const btn=d.querySelector('#done-button'); if(time!==m.time||norm(btn.innerText)!=='Schedule'||!link) throw new Error('time/button/link: '+time+' '+norm(btn.innerText)+' '+link);
   btn.click(); let ans='';
