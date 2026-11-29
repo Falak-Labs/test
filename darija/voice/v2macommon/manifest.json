@@ -1,0 +1,104 @@
+{
+ "episode": "v2macommon",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 128,
+ "recorded_this_run": [
+  "turn1",
+  "turn2",
+  "turn3",
+  "wi",
+  "rep",
+  "ls",
+  "bravo",
+  "cta"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "turn1",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "دورك!",
+   "characters": 5,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "turn2",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "دابا نتا!",
+   "characters": 9,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "turn3",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "عاودها!",
+   "characters": 7,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "wi",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "دابا الكلمة الصعيبة!",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 1.68
+  },
+  {
+   "id": "rep",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "عاود معاها!",
+   "characters": 11,
+   "model": "eleven_v4",
+   "seconds": 1.04
+  },
+  {
+   "id": "ls",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "ودابا… سمع مزيان!",
+   "characters": 17,
+   "model": "eleven_v4",
+   "seconds": 2.4
+  },
+  {
+   "id": "bravo",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "فهمتي كلشي؟ برافو عليك!",
+   "characters": 23,
+   "model": "eleven_v4",
+   "seconds": 2.48
+  },
+  {
+   "id": "cta",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "تابعنا باش تتعلم الإنجليزية كل نهار!",
+   "characters": 36,
+   "model": "eleven_v4",
+   "seconds": 3.04
+  }
+ ]
+}
