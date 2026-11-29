@@ -2974,3 +2974,18 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
    gate is English 61-78.5 s now). "look: 2" stays in episodes.yml: the look-3 finish is switched on by LOOK = 3 in the
    scene class. The show's own narration lines follow rules 2-4 too (kit/show/README.md has the note). Everything else
    in the prompts stands.
+
+## Nov 29 2026, 09:10 PT: the YouTube desk caught up (main chat): 64 uploads, shows 6-8 included
+- Why it was behind: the main chat's upload rounds stopped on Nov 25 (its disk was full, the rounds were not re-armed).
+  Owner, Nov 29: "post all the videos you created and we gonna start the new style with the new videos".
+- Uploaded and scheduled in Studio today (youtube/ledger.json has every id): builds 112-117 at their own slots on
+  Nov 30; builds 93-111 in both languages and 78-79 in English as extra slots on Nov 30 - Dec 3 (English 07:15, 09:45,
+  14:45, 17:15, 19:45, 21:00 PT; Arabic 01:30, 04:30, 07:30, 13:30, 16:30, 18:00 PT, six a day, oldest first); show 8
+  today (Arabic full 11:30, short 13:00; English full 12:30, short 14:15 PT); show 6 on Nov 30 and show 7 on Dec 1
+  (English full 15:15, short 22:15; Arabic full 20:00, short 22:00 PT). Retired videos came from git history and the
+  old shows from earlier commits of the `show` branch (GitHub's activity API lists them).
+- TikTok + Instagram: the ENGLISH shorts of shows 6-8 were released (posts/sm06-08.yml: sm08 today 13:30 PT, sm06
+  Nov 30 21:15 PT, sm07 Dec 1 21:15 PT). Their ARABIC shorts stay on hold: the Arabic Buffer allowance is 1 request
+  until about Dec 10. English allowance after the run: 64. The owner has been told both run out.
+- The rounds are re-armed (16:45 and 21:30 PT) and use the slim worktree /home/claude/bi and youtube/desk_fast.js
+  (a queue that runs in the page; it clicks the calendar for another day's date).
