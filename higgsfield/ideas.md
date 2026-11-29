@@ -8137,3 +8137,46 @@ Checked, nothing new
 - Free sources: the free AI video lists (Freepik/Magnific, Renderforest, Atlas Cloud) and the public-domain footage
   lists (CyberLink, Coverr, the Public Domain Review, ProVideo Coalition) are here; pollo.ai's list and AIVideoFree's
   relaunch release (Macau Business) are vendor pages, not read.
+
+## 2026-11-28 22:00 PT (hourly runner, cloud run)
+
+- Poly Haven and ambientCG, free CC0 textures, HDRI skies and 3D models (new to these notes; the web-fetch agent read
+  both licence pages and ambientCG's home page this hour; no page shows a date). Poly Haven: "Our assets are all
+  licensed as CC0", "You can use our assets for any purpose", "You do not need to give credit"; its logo and the rest
+  of the site are not CC0 ("All content on this website, excluding the CC0 assets themselves, is protected", its terms,
+  4.1). ambientCG: downloads and preview renders are under the "Creative Commons CC0 1.0 Universal License"; "You can
+  copy, modify, distribute and perform the assets, even for commercial purposes, all without asking permission", "You
+  don't need to give credit", and its page description offers "2000+ PBR Materials, HDRIs and more". Poly Haven's page
+  gives no asset count, and neither page says anything about AI training or what an HDRI may show. For us, now that
+  the clips stop at midnight: real surfaces and skies for the v2 look's scenes and the line 12-13 stills (weathered
+  concrete and rust for the causeway's sea pillar, 118; wool and rough cloth for the burr, 119; asphalt and rubber for
+  the cat's eye, 123), with no credit line needed; look over an HDRI for people, signs or logos before using it.
+  [Poly Haven, License](https://polyhaven.com/license), [ambientCG, License](https://docs.ambientcg.com/license),
+  [ambientCG](https://ambientcg.com)
+- AI ASMR, the sound-first trend (new to these notes; the web-fetch agent read Kapwing, Fast Company, YouTube's blog
+  and the 2026 study's page this hour). YouTube's "Trending Now: August 2025" (Aug 15 2025) lists "Surreal ASMR", made
+  with AI: "physically impossible scenarios" such as cutting glass fruit. Fast Company (Jun 23 2025): glass-fruit clips
+  at 4.5M, 26M and 67.4M TikTok views, "Veo 3 with native sound is such a huge unlock here" (an a16z partner), and the
+  ASMR crowd's "grudging appreciation" ("Finally ai used correctly"). Kapwing (Apr 20 2026, modified Sep 24 2026; a
+  survey of 2,100 people, per its page description) scored five AI ASMR formats: snow-bed jumping best (average 3.6,
+  58% gave it 4-5), glass-fruit cutting second but split ("The glass-cutting sound felt far too invasive for me";
+  #glassfruit has "more than 57,000 posts"), pearl-jam spreading last (about 3.12), honey keyboard typing and the
+  balloon staircase the most divided: in its results the clean, predictable sounds with a calm outcome did best and the
+  harsh or unclear ones worst. A 2026 study of 89,241 ASMR videos from 18,024 YouTube channels (2008 to July 2026; Alam
+  and Bazilinskyy) has sleep (17.62%), whisper (15.49%) and role-play (14.09%) on top, and its abstract names no tool,
+  machine or making theme. For us: one sound-led beat per build in the mix (the kit's own sound effects; AI sound costs
+  credits), a clean sound the eye can predict: the Velcro rip in 119's B6, the popcorn hull's pop (122), the cat's eye
+  pressed down under a tyre (123); nothing like scraping glass.
+  [YouTube Blog, Aug 15 2025](https://blog.youtube/culture-and-trends/trending-now-august-2025/),
+  [Fast Company, Jun 23 2025](https://www.fastcompany.com/91353440/ai-generated-asmr-is-taking-over-tiktok),
+  [Kapwing, upd. Sep 24 2026](https://www.kapwing.com/resources/ai-asmr-the-most-liked-and-hated-ai-sounds-on-social-media/),
+  [Alam and Bazilinskyy, 2026](https://bazilinskyy.github.io/p/alam2026nineteen)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the search gave the same pages again (33-day, 14-day, 4K 11-day, plan-change, New Unlimited,
+  "what creators get", "Which Platform Offers Unlimited Seedance 2.0", trak.in, Indie Hackers' OpenArt guide): midnight
+  PT tonight still ends free Seedance 2.5 video.
+- Instagram's year-end trend report: no 2027 edition found (the search gave eMarketer's "Social Trends to Watch in
+  2027", which failed to load twice before, and the 2026 pages of Sprout Social, SocialBee and keg).
+- Line 13 still for 118: the fetch of Wikimedia Commons' King Fahd Causeway category was refused (a permission prompt
+  went unanswered), so its photos' licences are still unchecked and a Chrome run's AI picture stays the plan.
