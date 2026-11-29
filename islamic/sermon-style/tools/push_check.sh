@@ -2,7 +2,7 @@
 # Push a vowel-check set (tools/vowel_set.py) to the orphan branch isl-check of Falak-Labs/test: one commit, replaced
 # every time, so the repository does not grow.  usage: tools/push_check.sh <set dir> [set name]
 set -e
-D=$1; N=${2:-day}
+D=$(realpath "$1"); N=${2:-day}
 rm -rf /tmp/isl-check && mkdir -p /tmp/isl-check/$N && cd /tmp/isl-check
 git init -q && git checkout -q --orphan isl-check
 cp -r "$D/clips" "$D/refs.json" $N/
