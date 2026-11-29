@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 165,
+ "requested_characters": 65,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
-  "tw",
-  "w6",
-  "v2",
-  "Tsl"
+  "h1"
  ],
  "notes": [],
  "lines": [
@@ -34,10 +25,10 @@
    "id": "h1",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Listen فيها T، ولكن حتى واحد ما كينطقها! كيفاش؟",
-   "characters": 47,
+   "text": "Listen فيها T، ولكن حتى واحد ما كينطقها! شنو السر؟ بقا حتى للآخر!",
+   "characters": 65,
    "model": "eleven_v4",
-   "seconds": 4.56
+   "seconds": 6.08
   },
   {
    "id": "p01t",
