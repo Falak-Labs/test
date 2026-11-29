@@ -23,7 +23,9 @@ a = ap.parse_args()
 
 MARK = {"َ": "a", "ُ": "u", "ِ": "i", "ْ": "o", "ً": "an", "ٌ": "un", "ٍ": "in", "ۡ": "o"}
 SHADDA = "ّ"
-LET = {"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي"}
+# ض is compared as ظ: this narrator (like most Saudi speakers) says both as the same sound, and a listener that
+# spells by habit can write either; the vowels on the letter are still compared
+LET = {"أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا", "ى": "ي", "ة": "ه", "ؤ": "و", "ئ": "ي", "ض": "ظ"}
 NAME = {"a": "fatha", "u": "damma", "i": "kasra", "o": "sukun", "an": "fathatan", "un": "dammatan", "in": "kasratan", None: "none"}
 
 
