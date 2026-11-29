@@ -1,0 +1,67 @@
+{
+ "lesson": "s001",
+ "dialect": "ma",
+ "file": "yallah-say-ma-s001.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "script s001 ma: 37 beats, hard word Sugar"
+   ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "page /home/runner/work/test/test/out/v2mas001/page cast yasmine emma scene cafe_ma"
+   ]
+  },
+  "sound": {
+   "seconds": 4.2,
+   "says": [
+    "duration 1:28.50 (2655 frames) | 37 beats | -14.0 LUFS, peak 0.665",
+    "first sentence 9.7 | hard word 44.0 | listen 58.9 | quiz 68.4 | end 83.7",
+    "note: slow word: cut at [0.305] s, parts [[0.0, 0.399], [0.759, 1.164]]"
+   ]
+  },
+  "picture": {
+   "seconds": 147.5,
+   "pieces": 6,
+   "at_once": 4,
+   "frames_per_second": 18.0
+  },
+  "join": {
+   "seconds": 0.2,
+   "says": []
+  },
+  "mux": {
+   "seconds": 2.5,
+   "says": []
+  },
+  "frames": {
+   "seconds": 2.8,
+   "says": [
+    "[error] Failed to load resource: net::ERR_FILE_NOT_FOUND",
+    "[error] Failed to load resource: net::ERR_FILE_NOT_FOUND",
+    "[error] Failed to load resource: net::ERR_FILE_NOT_FOUND"
+   ]
+  }
+ },
+ "voice_lines": {
+  "lines": 24,
+  "characters": 571
+ },
+ "frames": 2655,
+ "duration": 88.5,
+ "video": {
+  "size": 19989967,
+  "frames": 2655,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 88.5
+ },
+ "sha256": "3ea4b9d602b0b27de2a457f702af984628e2e3bd4822df27eaee3b04114992bd",
+ "seconds": 158.3
+}

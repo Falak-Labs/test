@@ -1,0 +1,82 @@
+{
+ "lesson": "s001",
+ "dialect": "pa",
+ "file": "yallah-say-pa-s001.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "script s001 pa: 37 beats, hard word Sugar"
+   ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "page /home/runner/work/test/test/out/v2pas001/page cast nour emma scene cafe_pa"
+   ]
+  },
+  "sound": {
+   "seconds": 3.5,
+   "says": [
+    "duration 1:31.13 (2734 frames) | 37 beats | -14.0 LUFS, peak 0.659",
+    "first sentence 9.2 | hard word 45.2 | listen 60.5 | quiz 70.1 | end 86.4",
+    "note: slow word: cut at [0.305] s, parts [[0.0, 0.399], [0.759, 1.164]]"
+   ]
+  },
+  "script, shorter": {
+   "seconds": 0.0,
+   "says": [
+    "script s001 pa: 34 beats, hard word Sugar"
+   ]
+  },
+  "sound, shorter": {
+   "seconds": 3.0,
+   "says": [
+    "duration 1:23.23 (2497 frames) | 34 beats | -14.0 LUFS, peak 0.659",
+    "first sentence 9.2 | hard word 45.2 | listen 60.5 | quiz 70.1 | end 78.5",
+    "note: slow word: cut at [0.305] s, parts [[0.0, 0.399], [0.759, 1.164]]"
+   ]
+  },
+  "picture": {
+   "seconds": 126.9,
+   "pieces": 6,
+   "at_once": 4,
+   "frames_per_second": 19.7
+  },
+  "join": {
+   "seconds": 0.2,
+   "says": []
+  },
+  "mux": {
+   "seconds": 2.1,
+   "says": []
+  },
+  "frames": {
+   "seconds": 2.7,
+   "says": [
+    "[error] Failed to load resource: net::ERR_FILE_NOT_FOUND",
+    "[error] Failed to load resource: net::ERR_FILE_NOT_FOUND",
+    "[error] Failed to load resource: net::ERR_FILE_NOT_FOUND"
+   ]
+  }
+ },
+ "voice_lines": {
+  "lines": 24,
+  "characters": 546
+ },
+ "fit": "one quiz question instead of 2: with 2 it ran 91.1 s, now 83.2 s",
+ "frames": 2497,
+ "duration": 83.2333,
+ "video": {
+  "size": 17541308,
+  "frames": 2497,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 83.233
+ },
+ "sha256": "38cbece27128b43b04566afae6228de1e3493c57db20cda308cb869c6baf73ef",
+ "seconds": 139.2
+}
