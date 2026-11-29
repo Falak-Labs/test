@@ -65,10 +65,11 @@ const Icon: React.FC<{k: number; f: number; c: string}> = ({k, f, c}) => {
         <path d="M 0 0 C -10 -14 -32 -12 -32 -28 C -32 -42 -14 -48 0 -34 C 14 -48 32 -42 32 -28 C 32 -12 10 -14 0 0 Z" fill={c} fillOpacity={0.25}
           transform={`translate(0 ${2 * Math.sin(f / 15)})`} />
       </g>);
-    case 3: // two who love each other for Allah: two figures, one light between them
+    case 3: // two who love each other for Allah: two figures, one light between them at the height of the heart
+      // (review rule: never a light above a head)
       return (<g transform="translate(0 70)">
         <Figure x={-38} y={0} s={1.35} color={c} /><Figure x={38} y={0} s={1.35} color={c} dir={-1} />
-        <circle cx={0} cy={-150} r={9} fill={C.gold} filter="url(#glowGold)" />
+        <circle cx={0} cy={-77} r={8} fill={C.gold} filter="url(#glowGold)" />
       </g>);
     case 4: // "I fear Allah": a man walking away from a red-lit door
       return (<g transform="translate(0 70)">
@@ -134,7 +135,8 @@ export const Unseen: React.FC<SceneProps> = ({f, a, b, cue}) => {
     fans.push(<Figure key={i} x={x} y={G} s={0.62 + 0.1 * rnd(i, 8)} color={C.line} dir={x < 540 ? 1 : -1}
       o={(0.45 + 0.25 * rnd(i, 1)) * (1 - crowdGone)} />);
   }
-  const pts = [[440, G - 190], [540, G - 230], [640, G - 190]];
+  // the tear beside the face, the coin at the hand, the heart at the chest: none of the three lights is above the head
+  const pts = [[452, G - 118], [652, G - 66], [541, G - 63]];
   return (
     <g opacity={o}>
       <Ground y={G} x0={250} x1={830} o={0.7} />
@@ -165,7 +167,8 @@ export const EighthPlace: React.FC<SceneProps> = ({f, a, b, cue}) => {
         return (<g key={i} opacity={show}>
           <Figure x={x} y={G} s={0.82} color={last ? (fill > 0.5 ? '#f3e2b8' : C.lineDim) : '#f3e2b8'} o={last ? 0.5 + 0.5 * fill : 0.9} />
           {last && fill < 0.98 && <Label x={x} y={G - 110} t="؟" size={38} color={C.gold} weight={800} o={(1 - fill) * (0.6 + 0.4 * pulse(f, 36))} />}
-          {(!last || fill > 0) && <circle cx={x} cy={G - 118} r={6} fill={C.gold} opacity={last ? fill : 0.9} filter="url(#glowGold)" />}
+          {/* each one's light sits at the chest (review rule: never a light above a head) */}
+          {(!last || fill > 0) && <circle cx={x + 1} cy={G - 47} r={4.5} fill={C.gold} opacity={last ? fill : 0.9} filter="url(#glowGold)" />}
         </g>);
       })}
     </g>
