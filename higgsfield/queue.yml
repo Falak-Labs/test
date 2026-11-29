@@ -2044,7 +2044,7 @@ jobs:
     # by B1): the building outgrows the crane; "Maximum unsupported height: 265 feet (80 meters)", more "if it is tied
     # into the building" (HowStuffWorks). No brand names (no maker's name on the jib), no logos, flags or writing; no
     # faces: workers only from behind; no collapse and nobody hurt.
-    status: skipped (build 115 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)
+    status: "skipped (build 115 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)"
     file: buildit-towercrane-sdA.mp4
     shots: >-
       Shot 1 (0-5 s): high above the clouds at dawn, the whole top of a tall steel tower crane slowly rises on a steel
@@ -2079,7 +2079,7 @@ jobs:
     # that turns with the wind. Line 12: "6 M" (the climb) or "182,000 KG" (the pad), HowStuffWorks. Line 13 still: an
     # AI picture (no free photo checked). End of the job, for a script line: "the crane disassembles its own mast and
     # then smaller cranes disassemble the rest" (HowStuffWorks). No brand names, logos, flags or writing; no faces.
-    status: skipped (build 115 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)
+    status: "skipped (build 115 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)"
     file: buildit-towercrane-sdB.mp4
     shots: >-
       Shot 1 (0-5 s): close-up at the top of a tower crane, a steel climbing frame wraps around the tower and big
@@ -2116,7 +2116,7 @@ jobs:
     # "swing in the opposite direction of the wind sway" (PBS). A6 (ours, fixed by B1): the longest span needs cables
     # stronger than any before. No flags, logos or writing; no faces: workers and onlookers only from behind; no
     # collapse, no sinking and nobody hurt.
-    status: skipped (build 116 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)
+    status: "skipped (build 116 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)"
     file: buildit-akashi-sdA.mp4
     shots: >-
       Shot 1 (0-5 s): at dawn two giant bare steel bridge towers stand alone in a wide sea strait with no cables and no
@@ -2149,7 +2149,7 @@ jobs:
     # or "36,830 WIRES". Line 13 still: PAKUTASO No. 76833 (portrait, looking up at the cables) or No. 76733 / 76734 (the
     # span at night), "free for both commercial and non-commercial use" (ideas.md Nov 27 23:00; the site's terms in
     # its Nov 27 02:00 entry): look before use; otherwise an AI picture. No flags, logos or writing; no faces.
-    status: skipped (build 116 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)
+    status: "skipped (build 116 is made in the v2 look by the Build-It evening run of Nov 28 PT: no clip was made and free Seedance video ended Nov 28. Next LINEUP build without a pair: 117, float glass)"
     file: buildit-akashi-sdB.mp4
     shots: >-
       Shot 1 (0-5 s): macro on top of a giant bridge tower, thousands of thin shiny steel wires run side by side over a
