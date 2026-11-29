@@ -1,0 +1,1128 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.291,
+ "words": 201,
+ "words_per_sec": 2.74,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.276,
+   "text": "Two nearly new jets broke apart in midair because of their windows.",
+   "words": [
+    {
+     "w": "Two",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "nearly",
+     "start": 0.4,
+     "end": 0.72
+    },
+    {
+     "w": "new",
+     "start": 0.8,
+     "end": 0.96
+    },
+    {
+     "w": "jets",
+     "start": 1.12,
+     "end": 1.44
+    },
+    {
+     "w": "broke",
+     "start": 1.6,
+     "end": 1.76
+    },
+    {
+     "w": "apart",
+     "start": 1.84,
+     "end": 2.16
+    },
+    {
+     "w": "in",
+     "start": 2.24,
+     "end": 2.32
+    },
+    {
+     "w": "midair",
+     "start": 2.48,
+     "end": 2.96
+    },
+    {
+     "w": "because",
+     "start": 3.04,
+     "end": 3.28
+    },
+    {
+     "w": "of",
+     "start": 3.32,
+     "end": 3.36
+    },
+    {
+     "w": "their",
+     "start": 3.44,
+     "end": 3.52
+    },
+    {
+     "w": "windows.",
+     "start": 3.6,
+     "end": 4.4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.626,
+   "end": 7.525,
+   "text": "So how can a window tear a plane open?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.626,
+     "end": 4.856
+    },
+    {
+     "w": "how",
+     "start": 5.096,
+     "end": 5.256
+    },
+    {
+     "w": "can",
+     "start": 5.336,
+     "end": 5.416
+    },
+    {
+     "w": "a",
+     "start": 5.496,
+     "end": 5.576
+    },
+    {
+     "w": "window",
+     "start": 5.656,
+     "end": 6.056
+    },
+    {
+     "w": "tear",
+     "start": 6.216,
+     "end": 6.536
+    },
+    {
+     "w": "a",
+     "start": 6.576,
+     "end": 6.616
+    },
+    {
+     "w": "plane",
+     "start": 6.696,
+     "end": 7.016
+    },
+    {
+     "w": "open?",
+     "start": 7.096,
+     "end": 7.656
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.875,
+   "end": 12.764,
+   "text": "Jets fly where the air is too thin to breathe, so the cabin is pumped full of air.",
+   "words": [
+    {
+     "w": "Jets",
+     "start": 7.875,
+     "end": 8.275
+    },
+    {
+     "w": "fly",
+     "start": 8.435,
+     "end": 8.595
+    },
+    {
+     "w": "where",
+     "start": 8.675,
+     "end": 8.755
+    },
+    {
+     "w": "the",
+     "start": 8.795,
+     "end": 8.835
+    },
+    {
+     "w": "air",
+     "start": 8.915,
+     "end": 9.075
+    },
+    {
+     "w": "is",
+     "start": 9.195,
+     "end": 9.315
+    },
+    {
+     "w": "too",
+     "start": 9.435,
+     "end": 9.555
+    },
+    {
+     "w": "thin",
+     "start": 9.635,
+     "end": 9.795
+    },
+    {
+     "w": "to",
+     "start": 9.875,
+     "end": 9.955
+    },
+    {
+     "w": "breathe,",
+     "start": 10.035,
+     "end": 10.605
+    },
+    {
+     "w": "so",
+     "start": 10.685,
+     "end": 10.765
+    },
+    {
+     "w": "the",
+     "start": 10.845,
+     "end": 10.925
+    },
+    {
+     "w": "cabin",
+     "start": 10.965,
+     "end": 11.325
+    },
+    {
+     "w": "is",
+     "start": 11.405,
+     "end": 11.565
+    },
+    {
+     "w": "pumped",
+     "start": 11.605,
+     "end": 11.965
+    },
+    {
+     "w": "full",
+     "start": 12.085,
+     "end": 12.205
+    },
+    {
+     "w": "of",
+     "start": 12.245,
+     "end": 12.285
+    },
+    {
+     "w": "air.",
+     "start": 12.365,
+     "end": 12.925
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.114,
+   "end": 19.289,
+   "text": "But each flight stretches the metal, and metal stretched over and over cracks, like a paper clip.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.114,
+     "end": 13.342
+    },
+    {
+     "w": "each",
+     "start": 13.462,
+     "end": 13.582
+    },
+    {
+     "w": "flight",
+     "start": 13.662,
+     "end": 13.902
+    },
+    {
+     "w": "stretches",
+     "start": 13.982,
+     "end": 14.462
+    },
+    {
+     "w": "the",
+     "start": 14.542,
+     "end": 14.622
+    },
+    {
+     "w": "metal,",
+     "start": 14.702,
+     "end": 15.242
+    },
+    {
+     "w": "and",
+     "start": 15.322,
+     "end": 15.482
+    },
+    {
+     "w": "metal",
+     "start": 15.562,
+     "end": 15.802
+    },
+    {
+     "w": "stretched",
+     "start": 15.962,
+     "end": 16.362
+    },
+    {
+     "w": "over",
+     "start": 16.442,
+     "end": 16.762
+    },
+    {
+     "w": "and",
+     "start": 16.842,
+     "end": 17.002
+    },
+    {
+     "w": "over",
+     "start": 17.082,
+     "end": 17.402
+    },
+    {
+     "w": "cracks,",
+     "start": 17.642,
+     "end": 18.362
+    },
+    {
+     "w": "like",
+     "start": 18.442,
+     "end": 18.522
+    },
+    {
+     "w": "a",
+     "start": 18.562,
+     "end": 18.602
+    },
+    {
+     "w": "paper",
+     "start": 18.722,
+     "end": 18.842
+    },
+    {
+     "w": "clip.",
+     "start": 18.922,
+     "end": 19.402
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.639,
+   "end": 25.025,
+   "text": "So engineers put a whole plane in a giant tank of water, and pumped it up and down.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.639,
+     "end": 19.879
+    },
+    {
+     "w": "engineers",
+     "start": 20.119,
+     "end": 20.599
+    },
+    {
+     "w": "put",
+     "start": 20.679,
+     "end": 20.759
+    },
+    {
+     "w": "a",
+     "start": 20.839,
+     "end": 20.919
+    },
+    {
+     "w": "whole",
+     "start": 20.999,
+     "end": 21.239
+    },
+    {
+     "w": "plane",
+     "start": 21.319,
+     "end": 21.719
+    },
+    {
+     "w": "in",
+     "start": 21.799,
+     "end": 21.879
+    },
+    {
+     "w": "a",
+     "start": 21.959,
+     "end": 22.039
+    },
+    {
+     "w": "giant",
+     "start": 22.119,
+     "end": 22.439
+    },
+    {
+     "w": "tank",
+     "start": 22.559,
+     "end": 22.679
+    },
+    {
+     "w": "of",
+     "start": 22.719,
+     "end": 22.759
+    },
+    {
+     "w": "water,",
+     "start": 22.839,
+     "end": 23.319
+    },
+    {
+     "w": "and",
+     "start": 23.359,
+     "end": 23.399
+    },
+    {
+     "w": "pumped",
+     "start": 23.559,
+     "end": 23.799
+    },
+    {
+     "w": "it",
+     "start": 23.879,
+     "end": 23.959
+    },
+    {
+     "w": "up",
+     "start": 24.039,
+     "end": 24.279
+    },
+    {
+     "w": "and",
+     "start": 24.359,
+     "end": 24.519
+    },
+    {
+     "w": "down.",
+     "start": 24.719,
+     "end": 25.159
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.375,
+   "end": 30.884,
+   "text": "Why water? Squeezed air holds so much energy that a bursting cabin would explode.",
+   "words": [
+    {
+     "w": "Why",
+     "start": 25.375,
+     "end": 25.695
+    },
+    {
+     "w": "water?",
+     "start": 25.775,
+     "end": 26.255
+    },
+    {
+     "w": "Squeezed",
+     "start": 26.555,
+     "end": 26.955
+    },
+    {
+     "w": "air",
+     "start": 27.035,
+     "end": 27.275
+    },
+    {
+     "w": "holds",
+     "start": 27.475,
+     "end": 27.675
+    },
+    {
+     "w": "so",
+     "start": 27.755,
+     "end": 27.835
+    },
+    {
+     "w": "much",
+     "start": 27.915,
+     "end": 28.155
+    },
+    {
+     "w": "energy",
+     "start": 28.235,
+     "end": 28.635
+    },
+    {
+     "w": "that",
+     "start": 28.715,
+     "end": 28.795
+    },
+    {
+     "w": "a",
+     "start": 28.875,
+     "end": 28.955
+    },
+    {
+     "w": "bursting",
+     "start": 29.035,
+     "end": 29.435
+    },
+    {
+     "w": "cabin",
+     "start": 29.515,
+     "end": 29.835
+    },
+    {
+     "w": "would",
+     "start": 29.915,
+     "end": 29.995
+    },
+    {
+     "w": "explode.",
+     "start": 30.355,
+     "end": 31.035
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.234,
+   "end": 34.988,
+   "text": "Water can't be squeezed, so a crack only leaks.",
+   "words": [
+    {
+     "w": "Water",
+     "start": 31.234,
+     "end": 31.554
+    },
+    {
+     "w": "can't",
+     "start": 31.634,
+     "end": 31.874
+    },
+    {
+     "w": "be",
+     "start": 31.954,
+     "end": 32.034
+    },
+    {
+     "w": "squeezed,",
+     "start": 32.114,
+     "end": 32.874
+    },
+    {
+     "w": "so",
+     "start": 32.954,
+     "end": 33.194
+    },
+    {
+     "w": "a",
+     "start": 33.354,
+     "end": 33.514
+    },
+    {
+     "w": "crack",
+     "start": 33.594,
+     "end": 33.914
+    },
+    {
+     "w": "only",
+     "start": 34.074,
+     "end": 34.314
+    },
+    {
+     "w": "leaks.",
+     "start": 34.394,
+     "end": 35.114
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.338,
+   "end": 39.866,
+   "text": "After about three thousand flights, real and pretend, it split open.",
+   "words": [
+    {
+     "w": "After",
+     "start": 35.338,
+     "end": 35.626
+    },
+    {
+     "w": "about",
+     "start": 35.786,
+     "end": 35.946
+    },
+    {
+     "w": "three",
+     "start": 36.026,
+     "end": 36.186
+    },
+    {
+     "w": "thousand",
+     "start": 36.346,
+     "end": 36.666
+    },
+    {
+     "w": "flights,",
+     "start": 36.746,
+     "end": 37.386
+    },
+    {
+     "w": "real",
+     "start": 37.466,
+     "end": 37.786
+    },
+    {
+     "w": "and",
+     "start": 37.866,
+     "end": 38.026
+    },
+    {
+     "w": "pretend,",
+     "start": 38.146,
+     "end": 38.806
+    },
+    {
+     "w": "it",
+     "start": 38.886,
+     "end": 38.966
+    },
+    {
+     "w": "split",
+     "start": 39.046,
+     "end": 39.366
+    },
+    {
+     "w": "open.",
+     "start": 39.566,
+     "end": 40.006
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 40.216,
+   "end": 45.421,
+   "text": "It stayed in one piece, so they saw where the crack began: at a window's sharp corner.",
+   "words": [
+    {
+     "w": "It",
+     "start": 40.216,
+     "end": 40.376
+    },
+    {
+     "w": "stayed",
+     "start": 40.416,
+     "end": 40.616
+    },
+    {
+     "w": "in",
+     "start": 40.696,
+     "end": 40.776
+    },
+    {
+     "w": "one",
+     "start": 40.856,
+     "end": 40.936
+    },
+    {
+     "w": "piece,",
+     "start": 41.016,
+     "end": 41.656
+    },
+    {
+     "w": "so",
+     "start": 41.736,
+     "end": 41.976
+    },
+    {
+     "w": "they",
+     "start": 42.056,
+     "end": 42.216
+    },
+    {
+     "w": "saw",
+     "start": 42.256,
+     "end": 42.456
+    },
+    {
+     "w": "where",
+     "start": 42.536,
+     "end": 42.616
+    },
+    {
+     "w": "the",
+     "start": 42.656,
+     "end": 42.696
+    },
+    {
+     "w": "crack",
+     "start": 42.776,
+     "end": 43.016
+    },
+    {
+     "w": "began:",
+     "start": 43.096,
+     "end": 43.746
+    },
+    {
+     "w": "at",
+     "start": 43.826,
+     "end": 43.906
+    },
+    {
+     "w": "a",
+     "start": 43.946,
+     "end": 43.986
+    },
+    {
+     "w": "window's",
+     "start": 44.146,
+     "end": 44.546
+    },
+    {
+     "w": "sharp",
+     "start": 44.706,
+     "end": 44.866
+    },
+    {
+     "w": "corner.",
+     "start": 44.946,
+     "end": 45.586
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.771,
+   "end": 49.387,
+   "text": "Follow along, because next we are building a car airbag.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.771,
+     "end": 46.074
+    },
+    {
+     "w": "along,",
+     "start": 46.314,
+     "end": 46.714
+    },
+    {
+     "w": "because",
+     "start": 46.874,
+     "end": 47.034
+    },
+    {
+     "w": "next",
+     "start": 47.114,
+     "end": 47.434
+    },
+    {
+     "w": "we",
+     "start": 47.594,
+     "end": 47.674
+    },
+    {
+     "w": "are",
+     "start": 47.754,
+     "end": 47.834
+    },
+    {
+     "w": "building",
+     "start": 47.994,
+     "end": 48.154
+    },
+    {
+     "w": "a",
+     "start": 48.234,
+     "end": 48.314
+    },
+    {
+     "w": "car",
+     "start": 48.394,
+     "end": 48.714
+    },
+    {
+     "w": "airbag.",
+     "start": 48.794,
+     "end": 49.514
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 49.737,
+   "end": 58.166,
+   "text": "How can a window tear a plane open? A sharp corner piles all the stretch into one spot, so it tears there. Round windows spread it out.",
+   "words": [
+    {
+     "w": "How",
+     "start": 49.737,
+     "end": 49.897
+    },
+    {
+     "w": "can",
+     "start": 49.977,
+     "end": 50.057
+    },
+    {
+     "w": "a",
+     "start": 50.137,
+     "end": 50.217
+    },
+    {
+     "w": "window",
+     "start": 50.297,
+     "end": 50.697
+    },
+    {
+     "w": "tear",
+     "start": 50.777,
+     "end": 50.937
+    },
+    {
+     "w": "a",
+     "start": 51.017,
+     "end": 51.097
+    },
+    {
+     "w": "plane",
+     "start": 51.177,
+     "end": 51.497
+    },
+    {
+     "w": "open?",
+     "start": 51.697,
+     "end": 52.037
+    },
+    {
+     "w": "A",
+     "start": 52.167,
+     "end": 52.247
+    },
+    {
+     "w": "sharp",
+     "start": 52.327,
+     "end": 52.567
+    },
+    {
+     "w": "corner",
+     "start": 52.647,
+     "end": 52.967
+    },
+    {
+     "w": "piles",
+     "start": 53.047,
+     "end": 53.447
+    },
+    {
+     "w": "all",
+     "start": 53.527,
+     "end": 53.607
+    },
+    {
+     "w": "the",
+     "start": 53.687,
+     "end": 53.767
+    },
+    {
+     "w": "stretch",
+     "start": 53.847,
+     "end": 54.167
+    },
+    {
+     "w": "into",
+     "start": 54.247,
+     "end": 54.487
+    },
+    {
+     "w": "one",
+     "start": 54.567,
+     "end": 54.727
+    },
+    {
+     "w": "spot,",
+     "start": 54.807,
+     "end": 55.367
+    },
+    {
+     "w": "so",
+     "start": 55.447,
+     "end": 55.527
+    },
+    {
+     "w": "it",
+     "start": 55.607,
+     "end": 55.687
+    },
+    {
+     "w": "tears",
+     "start": 55.767,
+     "end": 56.087
+    },
+    {
+     "w": "there.",
+     "start": 56.207,
+     "end": 56.597
+    },
+    {
+     "w": "Round",
+     "start": 56.717,
+     "end": 56.837
+    },
+    {
+     "w": "windows",
+     "start": 56.917,
+     "end": 57.397
+    },
+    {
+     "w": "spread",
+     "start": 57.557,
+     "end": 57.717
+    },
+    {
+     "w": "it",
+     "start": 57.757,
+     "end": 57.797
+    },
+    {
+     "w": "out.",
+     "start": 57.877,
+     "end": 58.357
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 58.516,
+   "end": 64.383,
+   "text": "In 1958, the Comet jet came back with rounded windows and flew people across the Atlantic.",
+   "words": [
+    {
+     "w": "In",
+     "start": 58.516,
+     "end": 58.627
+    },
+    {
+     "w": "1958,",
+     "start": 58.707,
+     "end": 59.827
+    },
+    {
+     "w": "the",
+     "start": 59.907,
+     "end": 59.987
+    },
+    {
+     "w": "Comet",
+     "start": 60.067,
+     "end": 60.307
+    },
+    {
+     "w": "jet",
+     "start": 60.387,
+     "end": 60.627
+    },
+    {
+     "w": "came",
+     "start": 60.747,
+     "end": 60.867
+    },
+    {
+     "w": "back",
+     "start": 60.947,
+     "end": 61.107
+    },
+    {
+     "w": "with",
+     "start": 61.187,
+     "end": 61.267
+    },
+    {
+     "w": "rounded",
+     "start": 61.347,
+     "end": 61.667
+    },
+    {
+     "w": "windows",
+     "start": 61.747,
+     "end": 62.227
+    },
+    {
+     "w": "and",
+     "start": 62.307,
+     "end": 62.467
+    },
+    {
+     "w": "flew",
+     "start": 62.547,
+     "end": 62.787
+    },
+    {
+     "w": "people",
+     "start": 62.947,
+     "end": 63.107
+    },
+    {
+     "w": "across",
+     "start": 63.227,
+     "end": 63.587
+    },
+    {
+     "w": "the",
+     "start": 63.627,
+     "end": 63.667
+    },
+    {
+     "w": "Atlantic.",
+     "start": 63.987,
+     "end": 64.547
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.733,
+   "end": 68.391,
+   "text": "And congrats, you just built a round airplane window yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.733,
+     "end": 64.864
+    },
+    {
+     "w": "congrats,",
+     "start": 64.944,
+     "end": 65.744
+    },
+    {
+     "w": "you",
+     "start": 65.824,
+     "end": 65.904
+    },
+    {
+     "w": "just",
+     "start": 65.984,
+     "end": 66.144
+    },
+    {
+     "w": "built",
+     "start": 66.264,
+     "end": 66.384
+    },
+    {
+     "w": "a",
+     "start": 66.464,
+     "end": 66.544
+    },
+    {
+     "w": "round",
+     "start": 66.704,
+     "end": 66.864
+    },
+    {
+     "w": "airplane",
+     "start": 66.944,
+     "end": 67.344
+    },
+    {
+     "w": "window",
+     "start": 67.504,
+     "end": 67.664
+    },
+    {
+     "w": "yourself.",
+     "start": 67.784,
+     "end": 68.544
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.741,
+   "end": 73.291,
+   "text": "Seventy years of round windows, and your window seat still faces a wall.",
+   "words": [
+    {
+     "w": "Seventy",
+     "start": 68.741,
+     "end": 69.221
+    },
+    {
+     "w": "years",
+     "start": 69.381,
+     "end": 69.621
+    },
+    {
+     "w": "of",
+     "start": 69.701,
+     "end": 69.781
+    },
+    {
+     "w": "round",
+     "start": 69.861,
+     "end": 70.101
+    },
+    {
+     "w": "windows,",
+     "start": 70.181,
+     "end": 70.901
+    },
+    {
+     "w": "and",
+     "start": 70.981,
+     "end": 71.061
+    },
+    {
+     "w": "your",
+     "start": 71.141,
+     "end": 71.221
+    },
+    {
+     "w": "window",
+     "start": 71.381,
+     "end": 71.541
+    },
+    {
+     "w": "seat",
+     "start": 71.621,
+     "end": 71.861
+    },
+    {
+     "w": "still",
+     "start": 71.941,
+     "end": 72.261
+    },
+    {
+     "w": "faces",
+     "start": 72.341,
+     "end": 72.661
+    },
+    {
+     "w": "a",
+     "start": 72.741,
+     "end": 72.821
+    },
+    {
+     "w": "wall.",
+     "start": 73.021,
+     "end": 73.461
+    }
+   ]
+  }
+ ]
+}
