@@ -8807,3 +8807,90 @@ Checked, nothing new
 - YouTube's 2026 year-end lists (the Shorts recap, Culture & Trends) are not out: the search returned last year's,
   whose Tubefilter links are dated Dec 2 and Dec 15 2025, so look again from Dec 1. Metricool's study of 799,718 videos
   came up again (here, Jul 29 2026).
+
+## 2026-11-29 10:00 PT (hourly runner, cloud run)
+
+Builds (things drivers use every week, for STYLE v4's topics rule)
+- How do the wipers know it is raining? (new to these notes: no wiper or rain-sensor build here, in LINEUP or
+  episodes.yml; LINEUP's parked cat's eye idea only names its rubber wiper; cover question "How do wipers know it's
+  raining?"). The sensor: "An infrared light shone at a 45-degree angle on a clear area of the windshield is
+  reflected and is sensed by the sensor inside the car"; "When it rains, the wet glass causes the light to scatter
+  and a lesser amount of light gets reflected back to the sensor" (Wikipedia); by its figures dry glass turns back
+  light that meets it at more than about 42° and wet glass only past about 60°, so a 45° beam stays inside dry glass
+  and leaks out under a drop. "If the sensor sees less return light, it turns on the wipers"; "the whole assembly
+  sits behind the windshield somewhere near the rearview mirror"; it must not be "prone to false positives due to
+  dirt or debris" (Hackaday, Aug 25 2022). Wikipedia has one American make fitting a rain sensor that starts the
+  wipers "for the 1996 model year" ("once again": its 1950s experiment shut a convertible top and windows instead;
+  check). Not on the pages read: how the wipe speed follows the light, ice, the intermittent wiper. The first wiper:
+  Mary Anderson of Alabama saw a New York streetcar driver who "would wipe down the snow and ice off the windshields
+  with his hands"; her "lever that could be operated from inside a car by the driver" swung "a spring-loaded arm with
+  a rubber blade", and "the device could be easily removed if so desired, after winter was over"; she "was teased
+  and laughed at", and "Many felt the movement of the windshield wipers would distract the drivers" (Lemelson-MIT).
+  Patent US 743,801, granted Nov 10 1903 (Wikipedia, History.com); a firm she offered it to in 1905 answered "we do
+  not consider it to be of such commercial value as would warrant our undertaking its sale" (Wikipedia); her patent
+  ran out before anyone took it up (History.com; Wikipedia says 1920), and wipers were standard "by around 1913"
+  (History.com; Wikipedia's own dates disagree). The trip is in 1902 or 1903 depending on the page, so a script says
+  "1903" only for the patent. Build-It use (our reading): hook "Some cars switch their wipers on by themselves, with
+  a beam of light you cannot see."; break1, a sudden downpour and a driver who cannot see out: how does the car know
+  it is raining?; fixes, Anderson's lever and rubber blade, then the hidden beam that bounces along inside the glass,
+  a drop that lets some of it out, less light back so the wipers start; break, dirt on the glass that could fool it;
+  line 12 "45°" or "1903"; tag, one dry line about the people who laughed at her wiper. No brands or logos; faces
+  unseen (Anderson from behind).
+  [Wikipedia, Rain sensor](https://en.wikipedia.org/wiki/Rain_sensor),
+  [Hackaday, Aug 25 2022](https://hackaday.com/2022/08/25/tech-in-plain-sight-rain-sensing-wipers),
+  [Lemelson-MIT, Mary Anderson](https://lemelson.mit.edu/resources/mary-anderson),
+  [Wikipedia, Mary Anderson](https://en.wikipedia.org/wiki/Mary_Anderson_(inventor)),
+  [History.com, Nov 10](https://www.history.com/this-day-in-history/november-10/mary-anderson-patents-windshield-wiper)
+- How cruise control holds your speed, invented by a man who could not see the road (new to these notes: no cruise
+  control build here, in LINEUP or episodes.yml; cover question "How does cruise control hold your speed?"). Ralph
+  Teetor hurt an eye at five and "within a year, he had completely lost his sight in both eyes"; at 12 "he designed
+  and built a 3 hp motor car capable of reaching a speed of 12 mph" (National Inventors Hall of Fame; with a cousin,
+  1902, Penn Engineering). The idea came on drives with his family's lawyer, Harry Lindsay (spellings differ): "The
+  lawyer would slow down while talking and speed up while listening" (Wikipedia; NIHF dates it 1936). How it worked:
+  a dial on the dashboard set the speed, and a governor driven by the drive shaft "overcame spring tension to
+  activate a vacuum-driven piston capable of pushing back against the gas pedal", so the driver's foot "would feel
+  resisting pressure from the accelerator as a warning"; a later "speed lock" held the speed "until the driver tapped
+  the brake pedal" (Smithsonian). Patent US 2,519,859, "Speed Control Device For Resisting Operation of the
+  Accelerator", granted Aug 22 1950 (filed 1945 or 1948: the pages differ); trial names "Controlmatic",
+  "Touchomatic", "Pressomatic" and "Speedostat" (Wikipedia, 99% Invisible); on sale from the 1958 model year as
+  "Auto-Pilot", and another maker gave it the name "Cruise Control" (NIHF: 1959); NIHF inductee 2024. Left out: the
+  wartime 35 mph limit (no wars). Build-It use (our reading): hook "The man who invented cruise control could not see
+  the road."; break1, a driver whose speed creeps up and down while chatting: how can a car hold one speed by
+  itself?; fixes, a part spun by the drive shaft that feels the speed (Wikipedia's spinning-weights governor is
+  marked "citation needed": check), the dial, a pedal that pushes back, then the lock that lets go at a tap on the
+  brake; line 12 "1950" or "12 MPH" (the car he built at 12); tag, a long story from the passenger seat while the
+  speedometer needle stays perfectly still. Teetor unseen (from behind, hands on a part); no maker names or logos.
+  [NIHF, Ralph Teetor](https://www.invent.org/inductees/ralph-teetor),
+  [Smithsonian](https://www.smithsonianmag.com/innovation/sightless-visionary-who-invented-cruise-control-180968418/),
+  [99% Invisible](https://99percentinvisible.org/article/speed-lock-the-blind-engineer-who-brought-cruise-control-to-modern-cars/),
+  [Penn Engineering](https://www.engineering.upenn.edu/stories/ralph-teetor-the-blind-penn-engineer-who-changed-the-way-we-drive/),
+  [Wikipedia, Ralph Teetor](https://en.wikipedia.org/wiki/Ralph_Teetor)
+- A lead, not a build yet: the crown bottle cap (new to these notes; cover question "Why does a bottle cap have 21
+  teeth?"). William Painter of Baltimore patented it on Feb 2 1892 (US 468,258); before it, stoppers "had a tendency
+  to break down, to release gases, release product" (ASME) and corks "can and will pop out if carbonation is
+  involved" (BYO); the cap is steel "crimped underneath the bottle's lip" over "a thin cork liner" (ASME). "It had 24
+  teeth"; "The current version has 21 teeth" (Wikipedia), but none of the three pages says when or why it became 21,
+  so the cover question has no sourced answer yet: find a closure maker's or packaging historian's page before it
+  goes into LINEUP. Side facts: an 1898 machine let workers "fill anywhere from one to two dozen bottles within a
+  minute or two", later "60 to 100 bottles a minute" (ASME); King Gillette, "a former Crown Cork and Seal Company
+  salesman", made "the world's first disposable razorblade" after the cap's success (BYO).
+  [ASME, One Cap to Bottle Them All](https://www.asme.org/topics-resources/content/one-cap-to-bottle-them-all),
+  [BYO, a brief history of crown caps](https://byo.com/articles/crowing-glory-a-brief-history-of-crown-caps/),
+  [Wikipedia, Bottle cap](https://en.wikipedia.org/wiki/Bottle_cap)
+
+Format
+- The "Actually…" photo carousel (new to these notes), item 11 on Buffer's "11 Trending Songs on TikTok in November
+  2026" (published Nov 18): each swipe reveals one more detail that changes the story. Our reading: an extra post
+  made from a finished build's stills, five frames, each caption starting "Actually," (e.g. "Wipers just wipe.
+  Actually, they can see."). Buffer warns "For business use on TikTok, only use songs from TikTok's Commercial Music
+  Library", so post it with a library track, not the trend's own sound. The rest of Buffer's list is talking clips
+  and meme voiceovers, nothing calm enough to sit under our narration.
+  [Buffer, Nov 18 2026](https://buffer.com/resources/trending-songs-tiktok/)
+
+Checked, nothing new
+- Higgsfield: a search for a Cyber Monday unlimited offer returned pages already here (the 11.11 deals, "New
+  Unlimited", the plan-change explainers, mydealz's expired MCP deals, Pillitteri's 24-hour promo), so the free
+  website video stays over (Nov 28).
+- The Shorts-features search returned Made on YouTube (Sep 2026) again. Google's Year in Search 2026: a Windows
+  Report page with that title refused the fetch; last year's came out on Dec 4 2025 (TechCrunch's link carries that
+  date), so look again from Dec 1. SocialPilot's TikTok page is still on its Nov 17-25 update (here already).
