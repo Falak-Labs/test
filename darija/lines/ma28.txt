@@ -6,7 +6,7 @@ T | p02t | البحر سخون.
 T | p03t | جيب الفوطة.
 T | p04t | كنبغي الرملة.
 T | p05t | شوف الفلوكة!
-T | tw | Island.
-T | w6 | Good job! Island!
+T | tw | Eyeland..
+T | w6 | Good job! Eyeland.!
 T | v2 | زرنا واحد الجزيرة صغيرة.
 T | Tsl | Eye... lund.
