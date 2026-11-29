@@ -15,16 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 131,
+ "requested_characters": 10,
  "recorded_this_run": [
-  "turn1",
-  "turn2",
-  "turn3",
-  "wi",
-  "rep",
-  "ls",
-  "bravo",
-  "cta"
+  "rep"
  ],
  "notes": [],
  "lines": [
@@ -68,8 +61,8 @@
    "id": "rep",
    "speaker": "Y",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "عيدها معها!",
-   "characters": 11,
+   "text": "عيد وراها!",
+   "characters": 10,
    "model": "eleven_v4",
    "seconds": 1.12
   },
