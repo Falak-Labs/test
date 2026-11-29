@@ -9453,3 +9453,134 @@ Checked, nothing new
 - Not read yet, for a later run: contrails (still); for 129, phone wallets' tokens, how long a tap takes and the
   first contactless cards; for 132, a real street with Reuleaux-triangle covers; for 133, two more fixes (the vent's
   size, what it costs in speed) and the year of Leonardo's drawing.
+
+## 2026-11-29 15:00 PT (hourly runner, cloud run)
+
+Builds (one new everyday build for v4's topics rule, and the gaps the 14:00 entry left for 129, 132 and 133; seven
+web-fetch agents read 21 of 24 pages, the three not read are listed at the end)
+- Why planes leave white lines in the sky, the contrail (new to these notes as a build: the 11:00 and 14:00 entries
+  only listed it as "not read yet"; no contrail build in LINEUP or episodes.yml; cover question "Why do planes leave
+  white lines in the sky?"; for the build runs to decide). How it forms: "Aeroplane jet engines produce water vapour as
+  a bi-product of burning fuel", "Above 20,000 feet, the air surrounding the aircraft is well below freezing", and
+  "Tiny particles from the engine, known as condensation nuclei, act as a starting point for condensation" (Met
+  Office, undated); "frozen water vapor crystallized on soot particles", "about 35,000 feet up" (Popular Science, Sep
+  12 2024); "at around an altitude of 10-11km", "the few hundred kilograms of water vapour and the dozens of grams of
+  soot released every minute of flight", and "even engines that emit very few soot particles still generate
+  contrails" (University of Reading, Apr 28 2026, from The Conversation). The FAA (updated Jul 21 2025): "Airplanes
+  create contrails by releasing hot, moist engine exhaust into very cold air"; its "71% carbon dioxide and 28% water
+  vapor" counts only what the burning makes (most of what leaves an engine is air that passed through it: ours), so
+  a script says "burning fuel makes water" and skips the percentages. Why some vanish and some stay: "If the air is
+  very dry, the ice crystals will sublime" and "become invisible", while "Trails may last for many hours leaving the
+  sky criss-crossed with lines, and mixing with cirrus cloud" (Met Office); "Most contrails quickly dissipate in the
+  atmosphere in a matter of seconds-to-minutes. However, some contrails may persist for hours to days under extremely
+  humid atmospheric conditions", in "invisible pockets of humid air", and a trail overhead "could have been created by
+  an airplane that is hundreds of miles away" (FAA); air "cold enough or humid enough is called ice supersaturated",
+  which "only happens about five to 10 percent of the time" (PopSci, quoting a researcher); contrail cirrus "can cover
+  large areas, sometimes spanning entire countries" (Reading). A weather sign: "A thin, short-lived contrail indicates
+  low-humidity air at high altitude, a sign of fair weather", while a "thick, long-lasting contrail" can be "an early
+  indicator of a storm" (Scientific American, undated). No page read gives -40 C or why the line starts a little
+  behind the engine: a script says "far below freezing" and leaves the gap out. Build-It use (our reading): hook "The
+  white line behind a plane is not smoke. It is a cloud the plane makes."; break1, two planes cross the same sky, one
+  leaves a line that is gone in seconds and the other one that stays all afternoon: why?; fixes, burning fuel makes
+  water vapour (like your breath on a cold morning: ours); up there the air is far below freezing; specks of soot are
+  seeds the vapour freezes onto, so the line is tiny ice crystals, a thin cloud; in dry air the ice turns straight
+  back into invisible vapour within seconds; reveal, how wet the air is up there decides it: in the rare humid air
+  (five to ten percent of the time) the ice lasts for hours and spreads; line 12, "10-11 km" up or "5 to 10 percent";
+  tag, a long line that stays in a blue sky can be "an early indicator of a storm", said dry. Planes drawn plain, no
+  airline names or logos, no war history.
+  [Met Office](https://www.metoffice.gov.uk/learning/clouds/other-clouds/contrails),
+  [FAA, Jul 21 2025](https://www.faa.gov/contrails),
+  [Popular Science, Sep 12 2024](https://www.popsci.com/science/airplane-contrails-white-streaks-in-sky),
+  [Scientific American](https://www.scientificamerican.com/article/why-do-jets-leave-a-white/),
+  [University of Reading, Apr 28 2026](https://research.reading.ac.uk/research-blog/?p=32605)
+- The same build's newest fix, flying round the wet air (new to these notes; 2026 trials, so a script can say "this
+  year"): Air France, "Between February and April 2026", "nearly 4,300 commercial flights operated over the North
+  Atlantic", "245 flights with a high potential climate impact" picked out and "130 flights were effectively
+  rerouted", for those "a 57% reduction in the climate impact of contrails", and "3% of flights accounted for 25% of
+  the total climate impact associated with contrails" (Air France, Sep 17 2026). A randomised trial of avoidance
+  planned by dispatchers: "an 11.6% reduction in contrail formation rate for the 1232 flights marked as eligible", "a
+  62.0% lower contrail formation rate" for the "112 flights that flew contrail avoidance as planned", and "No
+  statistically significant difference in fuel usage was observed between the two groups" (arXiv 2603.06909, Mar 6
+  2026, abstract only; no airline named there). An Asia-Pacific trial: "More than 80 flights followed
+  contrail-avoidance routes", a "roughly 40% estimated reduction in the warming impact of contrails" (Google's blog,
+  Sep 7 2026, about its own forecasts). Next: a UK-backed trial in the Shanwick Oceanic airspace north-west of
+  Ireland, the first "during the winter of 2026-27", "requiring only small adjustments to aircraft altitude" (Imperial
+  College London, undated). How big a change: "it might only take an adjustment of 1,000 or so feet" (PopSci). How
+  much contrails warm: "about as much warming as all the CO2 from aviation" (PopSci, one researcher's words),
+  "roughly one-third of aviation's total climate impact" (Google), "carbon dioxide will dominate a few years after the
+  flight" (Reading): the pages differ, so a script gives no share. Build-It use (our reading): the fix line "Now some
+  pilots climb or drop about 300 metres to miss the wet air, and the line never forms" (1,000 ft converted: ours),
+  told as a plain engineering fix, no blame and no policy; airline and company names left out of scripts.
+  [Air France, Sep 17 2026](https://corporate.airfrance.com/en/node/5986),
+  [arXiv 2603.06909, Mar 6 2026](https://arxiv.org/abs/2603.06909),
+  [Google, Sep 7 2026](https://blog.google/innovation-and-ai/models-and-research/google-research/contrail-avoidance-ultra-long-haul-flights/),
+  [Imperial College London](https://www.imperial.ac.uk/news/articles/natural-sciences/physics/2026/worlds-first-trial-to-test-if-flightpath-changes-could-cut-aviations-climate-impact-/)
+- 129, tap to pay (the three things the 14:00 entry could not find). How long: "Brand specifications for this
+  technology require a tap to execute in less than half a second", against "approximately 11 seconds" on average for a
+  chip card pushed into the reader, "4.4 seconds as the fastest recorded and 22.6 seconds as the slowest" (Banking
+  Exchange, Dec 7 2016, after a UL study; old figures, so a script says "meant to take less than half a second"); a
+  card-reader seller tells shops to hold the card "for 1-2 seconds" (myPOS, updated Jun 26 2026). Phones: "Google
+  Wallet creates a device-specific virtual account number, or device token, for each payment method you add, so your
+  real card number isn't stored on your device or shared with merchants" (Google, Jun 27 2024); "Tokenization turns
+  your 16-digit card number into a different number stored on your device", which "generates a one-time code, or
+  cryptogram, for every transaction", unlocked "by tapping in a code or using your fingerprint or face scan"
+  (Mastercard, Mar 31 2026, first published Mar 19 2024; both are company pages). The first ones: Mobil's
+  "'Speedpass' contactless payment system ... as early as 1997", the "Octopus card was launched in the same year in
+  Hong Kong for fare payment on public transports", and "The first contactless cards in the UK were issued by
+  Barclaycard in September 2007" (Wikipedia, read in part). Build-It use (our reading): a fix line, "Your phone never
+  sends your card number at all. It keeps a stand-in number and makes a new secret code for every purchase."; the
+  history in one line, "People in Hong Kong were already tapping cards on buses and trains in 1997"; wallet, bank,
+  card-network and fuel brands left out of scripts.
+  [Banking Exchange, Dec 7 2016](https://m.bankingexchange.com/payments/item/6592-that-chip-card-wait-may-not-be-so-bad),
+  [myPOS, Jun 26 2026](https://www.mypos.com/en-gb/blog/payments/how-long-do-contactless-payments-take-to-process),
+  [Google, Jun 27 2024](https://blog.google/products-and-platforms/platforms/google-pay/device-tokens-google-wallet/),
+  [Mastercard, Mar 31 2026](https://www.mastercard.com/global/en/news-and-trends/stories/2025/what-is-tokenization.html),
+  [Wikipedia, Contactless payment](https://en.wikipedia.org/wiki/Contactless_payment)
+- 132, manhole covers: the street with curved-triangle covers is a myth (the 14:00 entry's open question). "I can't
+  find any evidence that anyone anywhere has ever actually used a Reuleaux triangle shaped manhole cover"; the San
+  Francisco picture that goes round "It's not a manhole cover" but "a valve cover in San Francisco", "far too small
+  for a man to fit through" (David Eppstein's blog, Apr 17 2018); a gallery of San Francisco covers (David Magney,
+  2007-2008) shows none. So the tag never says a city uses them: "A curved triangle would not fall in either, but no
+  city seems to have tried it", or the square-hole drill alone (Science News, 14:00 entry).
+  [Eppstein, Apr 17 2018](https://11011110.github.io/blog/2018/04/17/mythical-reuleaux-manhole.html),
+  [Magney](https://magney.org/photofiles/ManholeCovers-SanFrancisco.htm)
+- 133, the parachute's vent, and what it costs: a hole too big makes the jumper fall faster. In a student study of a
+  rigid model canopy (computer flow models and drops from "9.2m"), "The vent ratio ... refers to the ratio of the area
+  of the vent hole to the reference area of the canopy and was varied from 0% to 7%", the drag coefficient fell from
+  "0.56" with no hole to "0.45" at 5% and "0.39" at 7%, and "past an optimal vent ratio, it is shown that the
+  parachute transitions into a phase of greater instability" (a project report on DSTA Singapore's site, undated; a
+  model, not a cloth canopy). Jumpers on a forum say it in words: "By having too much venting, you will ensure a stable
+  canopy, but you will increase the rate of descent", and the vent calms the swing without ending it: "a flat
+  unmodified round oscillates. A lot." (dropzone.com, Aug 2005, forum posts, not a source for a number). The year:
+  "around 1485", "circa 1485, from his Codex Atlanticus" (On Verticality, a blog, no year on the post), against DITC's
+  1495, so "over 500 years ago" stands; the size he wrote, "12 arms wide and 12 tall", in "reinforced cloth and
+  wooden poles", and the 2000 jump from a balloon at 10,000 feet over South Africa, about five minutes under the
+  replica, a "conventional parachute shortly before landing" (History Hit, Jan 26 2021). Build-It use (our reading):
+  a break line, "Cut the hole too big and the canopy holds less air, so the jumper falls faster."; its fix, "So the
+  hole stays small, a few percent of the canopy: big enough to calm the swing, small enough to keep the brake.";
+  LINEUP's "the fall is straight" reads "the swinging calms down".
+  [DSTA (YDSP report)](https://dsta.gov.sg/staticfile/ydsp/projects/files/reports/Aerodynamic_Drag_and_Stability_Characterisation_of_a_Rigid_Parachute.pdf),
+  [dropzone.com, Aug 2005](https://www.dropzone.com/forums/topic/13172-apex-vent-in-round-canopies/),
+  [On Verticality](https://onverticality.com/blog/early-history-of-the-parachute),
+  [History Hit, Jan 26 2021](https://www.historyhit.com/leonardo-da-vincis-most-important-inventions/)
+
+Platform notes (new to these notes)
+- Video length (Tubefilter, Feb 12 2026, on a Little Dot whitepaper from its 800+ managed channels): "the average
+  length of YouTube's most popular videos dropped 21%, from ~35 minutes to ~28 minutes" (Dec 2024 to May 2025),
+  recommended videos' average length "went from 80 minutes to 40 minutes", and "By 2025, average views per video had
+  evened out across short-form, long-form, and ultra-long-form"; its advice: "avoid over-indexing on a single
+  structural bet, whether that's length, cadence or format". No Shorts figures. Build-It use (our reading): nothing to
+  change; it backs keeping both the Shorts and the 4-minute show.
+  [Tubefilter, Feb 12 2026](https://www.tubefilter.com/2026/02/12/little-dot-youtube-video-length-whitepaper-viewer-habits-2026/amp/)
+
+Checked, nothing new
+- This hour's searches for short-form trends, Shorts formats and new free stock video or unlimited AI tools returned
+  pages already here (Magnific, Coverr, Dazed's explainer piece, fluxnote, kineclip, Stack Influence's November page)
+  and Made on YouTube 2026 (here); no new free source found.
+
+Not read
+- Wikipedia's Reuleaux triangle page (its redirect needed a permission nobody could give), UTS's "After da Vinci"
+  parachute page (it now opens a general UTS page), Choly AI's Jan 20 2026 post on AI videos of everyday objects
+  ("This account no longer exists").
+- For a later run: for 133, the vent of a real cloth round canopy (its size and the descent rate); for the contrail
+  idea, why the line starts a little behind the engine.
