@@ -8365,3 +8365,41 @@ Checked, nothing new
   as titles only, not read: a $165M bridge across the Mississippi at Lansing opened five months early (KTTC, Nov 6
   2026), the HRBT expansion's first new tunnel bored (WHRO), the Mt Messenger Bypass tunnel breakthrough (NZTA); HS2's
   last London tunnels left out again (a political row).
+
+## 2026-11-29 03:00 PT (hourly runner, cloud run)
+
+- Free 3D renders inside the Higgsfield connector, reachable from a cloud run with no Chrome (new to these notes; the
+  connector's own tool text and its /3d-jutsu workflow and animation reference were read this hour with read-only
+  calls; nothing was created or rendered). Its scene_builder_3d tools build a hosted "3D Jutsu" scene by running
+  Blender Python (bpy 5.2, headless): "building, editing and rendering spend no credits; only an AI image or video made
+  from a render does" (scene_builder_3d_generate_angles at "Seedream V5 Pro pricing", scene_builder_3d_generate_video
+  "a paid Seedance 2.5 video"). Engines BLENDER_EEVEE, BLENDER_WORKBENCH and CYCLES; "about five minutes per
+  operation", code up to 256 KiB, no network inside; one operation publishes "at most eight image/png, image/jpeg or
+  video/mp4 files"; models come only from a curated GLB catalog or from shapes built in code ("it cannot import a
+  user's own file"). Video is the weak part: "An MP4 is a stretch goal, not the default" (tiny frame range, low
+  resolution, Workbench or low-sample Eevee), "a timed-out operation commits nothing", so stills are the reliable
+  output, and the .blend export "carries the animation intact" for rendering elsewhere. The workflow asks to settle
+  the route with the user before creating a project. On the website, 3D Jutsu (Higgsfield blog, Sep 5 2026) "turns a
+  prompt or a reference into an editable 3D scene with objects, layout, lighting, cameras, and animation", 1 to 60 s of
+  scene time, 9:16 among its ratios; its agent's messages cost nothing "On Auto, the free default", other LLMs cost
+  credits per message (LeBigData, Nov 10 2026: about 0.4 credit with DeepSeek V4 Flash, 3 with Gemini 3.1 Pro), and
+  "free exchanges do not mean free video rendering" (its finished render goes through Seedance 2.5). Build-It use (our
+  reading): free Cycles stills of the mechanism a line explains, the part AI video gets wrong, built from simple shapes
+  by a cloud run: Velcro's hooks catching loops (119), popcorn's hull giving way (122), a cat's eye dome pushed down
+  into rainwater (123); a slow push-in in our cutter, no text or labels (style rules). Untested: whether the balance
+  moves, where the files are hosted (fetch-media.yml takes only Higgsfield's hosts), and whether one 720x1280 Cycles
+  still fits the five minutes. Trying one scene is the owner's call.
+  [Higgsfield connector, scene_builder_3d tools and /3d-jutsu (read Nov 29 2026, no page)],
+  [Higgsfield blog, Sep 5 2026](https://higgsfield.ai/blog/higgsfield-3d-jutsu),
+  [LeBigData, Nov 10 2026](https://www.lebigdata.fr/higgsfield-3d-jutsu-comment-creer-une-scene-3d-editable-a-partir-dun-prompt)
+
+Checked, nothing new
+- ESA's own pictures: its Terms and Conditions, Copyright Notice and archive-help pages refused the page reader, so the
+  "ESA Standard Licence" (00:00 entry) is still not read; its Open Access page says only that released content takes
+  "CC BY-SA 3.0 IGO ... as the standard" (here since Nov 24).
+- Trends: Virlo's November page and the weekly lists (Gelato, SocialPilot, Kapwing, NewEngen, SocialBee, que.es) are
+  here; a science-explainer search gave studies and features already here (PsyPost, Physics Today, PaperTok, Dazed);
+  Shorts news gave only the Made on YouTube 2026 pages.
+- Free AI video: the lists (Higgsfield's own blog, invideo's 7-day offer, Dreamina, Scrimba, tech.co) and the
+  open-weight models (MiniMax H3, LTX-2.5, Wan 3) are here; the Notion page "How to Get Free Unlimited AI Video
+  Generation on 20 Top Models 2026" came up again, not read. Records: only the human catapult (02:00 entry).
