@@ -9098,3 +9098,141 @@ Checked, nothing new
   [Cinevva](https://app.cinevva.com/guides/free-sound-effects-music)
 - A search for new Shorts features returned Made on YouTube (Sep 23) again; ESPN's semi-automated offside page
   loaded empty.
+
+## 2026-11-29 13:00 PT (hourly runner, cloud run)
+
+Builds (facts for LINEUP 124 and 125, the next two builds with no facts in these notes; neither LINEUP line names
+sources)
+- 124, the black box (new to these notes: no flight-recorder build here or in episodes.yml; cover question "Why is the
+  black box orange?"). There are two, a flight data recorder and a cockpit voice recorder, "typically installed in the
+  tail of the plane" (NPR, 2014; PBS NewsHour, Mar 26 2014: an "unpressurized compartment in the tail"), because the
+  tail hits last and the front of the plane acts as a crush zone (AerospaceWeb, Apr 15 2007). The colour: "It is
+  painted bright orange in order for it to be more easily spotted in wreckage" (NPR), "bright high-visibility orange
+  with white reflecting strips" (AerospaceWeb). The name: Museums Victoria and IEEE Spectrum give wartime RAF slang
+  for secret electronics and Mental Floss lists three stories, so a script says nobody is sure. What they keep: at
+  least "25 hours" of flight data and "2 hours" of cockpit sound (NPR; SlashGear, Jul 12 2025: "the last two hours of
+  sound"; older voice recorders kept 30 minutes: Ingenia, Mental Floss, AerospaceWeb); planes built after August 2002
+  log "at least 88" parameters (Mental Floss, AerospaceWeb), digital units "often" "over 1,000" (AerospaceWeb). The
+  tests: 3,400 g "for up to 6.5 milliseconds" (AerospaceWeb; NPR, Mental Floss and SlashGear give 3,400 g too,
+  Ingenia's "1,000 g-force" is the odd one out); "flames up to 2,000 degrees F for one hour" (NPR; AerospaceWeb
+  1,100 C "for up to an hour"; Ingenia half an hour); "5,000 psi of crush force across six axes" (SlashGear);
+  "20,000 feet of saltwater for 30 days" (NPR). The memory went from steel wire to magnetic tape to solid-state chips
+  (Ingenia), armoured as a "crash-survivable memory unit" (Mental Floss, AerospaceWeb). The pinger sends "an
+  ultrasonic pulse at 37.5 kHz every second" (SKYbrary), started by "a built-in 'water switch'" (Wikipedia), for "at
+  least 30 days" (SKYbrary), and on newer planes 90: ICAO, "not later than 1 January 2019, this device shall operate
+  for a minimum of 90 days" (BCAA, Jul 5 2018; SKYbrary gives the EU's deadline as 1 January 2020), so LINEUP's "at
+  least 30 days" reads "30 days, 90 on newer planes"; the range is disputed (Wikipedia 1-2 km, NPR "about 15 miles"),
+  so a script gives none. Proof for lines 12-13: a recorder brought up "from 13,000 feet after almost two years" with
+  its memory intact (SlashGear; no airline named in a script). The inventor: David Warren (1925-2010: Wikipedia, AOPA
+  May 2024), at Australia's Aeronautical Research Laboratories "investigating the 1953 crash of the world's first
+  commercial jet airliner" (Wikipedia): the Comet, the jet of build 119's round windows. He "had seen a new recording
+  device, called a Minifon, at a trade fair" (Museums Victoria; "the first pocket recorder", Spectrum); the idea came
+  in 1954 (NMA; Spectrum dates his memo April 1954; DST says 1953), a working model in 1957-58 (DST 1957; Spectrum
+  and AOPA 1958), on "0.05-millimeter-diameter magnetized steel wire" with "up to 4 hours of voice" (Spectrum). At
+  home the civil aviation authorities wrote "Dr Warren's instrument has little immediate direct use in civil
+  aircraft", the Australian air force said "the recorder would yield more expletives than explanations" (both quoted
+  by Spectrum), and Spectrum's headline has him "told to drop the idea and get on with blowing up fuel tanks";
+  Britain took it up first (DST: "received enthusiastically in Britain"). The pages give 1960, 1963 and 1967 for
+  Australia making recorders compulsory (DST and AOPA, Spectrum, NMA), so a script says only "one of the first
+  countries". His father died in a 1934 air crash (Wikipedia, Spectrum), but Warren said that was not why he made it
+  (Spectrum): left out. Build-It use (our reading): hook "Every airliner carries two black boxes, and neither of them
+  is black."; break1, after a crash the plane may be in pieces or deep under the sea: how do you find out what
+  happened in the last minutes?; fixes, two recorders in the tail, which hits last; a memory core in armour that takes
+  a hit of 3,400 times its own weight and an hour in a fire of 1,100 C (hot enough to melt copper: ours); bright
+  orange with white strips, so searchers see it in the wreckage; a water switch that starts a ping once a second, too
+  high for people to hear, for 30 days (90 on newer planes); reveal, Warren's pocket-recorder idea after the Comet
+  crashes, waved away at home and taken up in Britain; line 12 "3,400 g" or "90 days"; tag, the air force's "more
+  expletives than explanations", said dry. Boxes drawn plain orange with no maker's name; planes whole or in cutaway,
+  no wreckage with people, no crash; Warren unseen (hands, a wire spool, a desk).
+  [NPR, 2014](https://www.npr.org/sections/thetwo-way/2014/03/11/289189214/what-would-it-take-to-destroy-a-black-box),
+  [PBS NewsHour, Mar 26 2014](https://www.pbs.org/newshour/science/unpacking-black-box),
+  [AerospaceWeb, Apr 15 2007](https://aerospaceweb.org/question/investigations/q0302.shtml),
+  [SlashGear, Jul 12 2025](https://www.slashgear.com/1907916/black-box-explained-how-survive-airplane-crash),
+  [Ingenia](https://ingenia.org.uk/articles/how-does-that-work-black-boxes-from-a-suggestion-by-richard-walder/),
+  [Mental Floss](https://mentalfloss.com/article/24904/whats-deal-black-box),
+  [SKYbrary, ULB](https://skybrary.aero/articles/underwater-locator-beacon-ulb),
+  [Wikipedia, Underwater locator beacon](https://en.wikipedia.org/wiki/Underwater_locator_beacon),
+  [BCAA, Jul 5 2018](https://bcaa.bm/fdr-cvr-ulb-90-day-requirement),
+  [IEEE Spectrum](https://spectrum.ieee.org/the-inventor-of-the-black-box-was-told-to-drop-the-idea-and-get-on-with-blowing-up-fuel-tanks),
+  [Museums Victoria](https://museumsvictoria.com.au/article/innovation-stories/the-black-box-flight-recorder/),
+  [NMA, Defining moments](https://www.nma.gov.au/defining-moments/resources/black-box-invented),
+  [DST, Black box flight recorder](https://www.dst.defence.gov.au/node/74),
+  [AOPA, May 2024](https://aopa.org/news-and-media/all-news/2024/may/pilot/milestones-who-was-david-warren),
+  [Wikipedia, David Warren](https://en.wikipedia.org/wiki/David_Warren_(inventor))
+- 125, the touchscreen (new to these notes: no touchscreen build here or in episodes.yml; cover question "How does a
+  screen feel your finger?"). Under the glass is "a thin coating of a metal called indium tin oxide (ITO)" (USC
+  Illumin, Aug 28 2023; it is really a see-through oxide, and McGill's Office for Science and Society, Sep 26 2025,
+  says "copper or tin oxide", so a script says "a see-through layer that carries electricity"), laid as "many
+  hair-thin lines of conductive metal", "driving lines" one way and sensing lines the other (USC Illumin, Oct 30
+  2018). A finger "distorts the electrostatic field of the screen" and the processor "can detect these field changes
+  and map out the exact location" (USC 2018); McGill: "a very small electrical charge is then transferred to your
+  finger" and the software "recognizes where this voltage drop point occurs". Why a glove fails: "the gloves cannot
+  conduct electricity", and touchscreen gloves use "conductive thread" (McGill); "Capacitive technology works because
+  of the amount of water in our bodies" (TED-Ed). The sausage: "In 2010, South Korea experienced a particularly cold
+  winter. People couldn't activate their smartphones while wearing gloves, so they began wielding snack sausages—
+  causing one company to see a 40% rise in sausage sales" (TED-Ed, "Why a sausage can do what your gloves cannot",
+  Charles Wallace and Sajan Saini, Jul 2022); TrendHunter, Feb 13 2010: "small snack sausages have seen a spike in
+  sales". No page read says why a sausage works (ours: it is wet and salty inside, like a finger; check before a line
+  says so), and none covers fingernails or how often the screen is scanned. The "before": resistive screens, a
+  flexible layer pressed onto a stiff one, which "can only recognize the push of one finger at a time" (USC 2018;
+  Embedded Computing Design, Jan 14 2021: "only able register a single-touch"), while capacitive screens "can detect
+  multiple touches at a time" (USC 2018), which pinch-to-zoom needs (ours). The first: "the very first touch screen
+  was invented in 1965 in Malvern, England at the Royal Radar Establishment (RRE)" by Eric A. Johnson, for "air
+  traffic control operators" (Embedded Computing Design; USC 2018 agrees on 1965, Malvern and Johnson), patented 1966
+  (Embedded). Build-It use (our reading): hook "One cold winter, people in South Korea started tapping their phones
+  with sausages."; break1, a glass screen has no buttons and nothing in it moves when you touch it: how does it know
+  where your finger is?; fixes, a grid of hair-thin see-through lines under the glass, one set sending and one set
+  listening, holds a tiny electric field; your finger carries electricity like a wire and pulls some of that field
+  away at one crossing; the chip checks every crossing again and again and finds the spot; break, in gloves nothing
+  happens, because wool and leather do not carry electricity; fix, gloves sewn with conductive thread, or a snack
+  sausage; break, the old screens pressed two layers together and felt one finger at a time; fix, the grid feels each
+  crossing on its own, so two fingers can pinch to zoom; reveal, Johnson's 1965 screen for air traffic controllers;
+  line 12 "40%" (the sausage sales) or "1965"; tag, one dry line (the only stylus you can eat afterwards). The phone
+  drawn plain with no logo and invented icons, hands only, a plain sausage, no brands.
+  [USC Illumin, Aug 28 2023](https://illumin.usc.edu/?p=3985),
+  [USC Illumin, Oct 30 2018](https://illumin.usc.edu/touchscreen-an-engineered-harmony-between-humans-and-machines/),
+  [McGill OSS, Sep 26 2025](https://www.mcgill.ca/oss/node/11574),
+  [TED-Ed, Jul 2022](https://www.ted.com/talks/charles_wallace_and_sajan_saini_why_a_sausage_can_do_what_your_gloves_cannot),
+  [TrendHunter, Feb 13 2010](https://www.trendhunter.com/trends/sausage-as-iphone-stylus),
+  [Embedded Computing Design, Jan 14 2021](https://embeddedcomputing.com/home-page/the-royal-air-force-and-the-invention-of-the-modern-touch-screen)
+
+Free sources
+- DailySounds, licence now read (the 12:00 entry's lead). Its licence and terms pages ("Last updated November 5,
+  2026"): "Credit isn't required, but it's always appreciated", and "Use the sounds in YouTube videos, Shorts, Reels,
+  TikToks, streams and other social content, including monetized content"; a sound's page: "Free for personal and
+  commercial projects. No sign-up needed." Not allowed: to "Sell, share or re-upload the raw sound files on their own,
+  or bundle them into another sound pack, library or marketplace", to claim the recordings as yours, or to register
+  them "with a content-ID system (such as YouTube Content ID) as your own"; the terms add "don't resell or
+  redistribute the raw files", sounds "as is", liability "limited to $0". Where they come from: "Original sound
+  effects, most of them recorded and made by Jayden Hertz" (footer); "others are original sounds uploaded by
+  DailySounds creators" (licence); some are "fan-made, meme-style or 'inspired by'" clips. MP3, 16-bit WAV and OGG.
+  Our reading: cleared for v4's callout clicks and pops in our monetized Shorts, Reels and TikToks; take plain
+  recorded sounds only, never an "inspired by" or meme clip (it may copy a famous sound), and keep each file's page
+  link in the kit's notes anyway.
+  [DailySounds licence](https://dailysounds.org/license), [DailySounds terms](https://dailysounds.org/terms),
+  [a DailySounds sound page](https://dailysounds.org/sounds/885)
+
+Trends
+- TikTok's own holiday picture (Social Media Today, Nov 23 2026): "Posts with #diychristmas are up over 80%, and
+  TikTok users in the US are almost twice as likely as non-users to make their own decorations this season";
+  #cozychristmas "up over 170%". Our reading: December's lift is in making things and in cosy winter scenes, which
+  suits a how-it-works build about something warm or wintry; keep Christmas itself out (the no-religion rule).
+  [Social Media Today, Nov 23 2026](https://www.socialmediatoday.com/news/tiktok-highlights-2026-holiday-trends/875560/)
+- Three vendor pages (their figures cite no study). Anijam (updated Nov 4 2026): "Most individual trends have a real
+  lift window of roughly three to seven days", and "a large share of viewers watch with sound off, so on-screen text
+  needs to carry the story on its own" (v4 rule 6's sound-off test). Envato (Aug 27 2026): a "sketch-to-life" format,
+  a scene built up step by step with each new element sketched in (the reader's words), close to how v4's cartoon
+  builds add one callout at a time. Viryze (Apr 6 2026; it sells TikTok promotion): "Sub-60-second tutorials now
+  outperform longer formats by 2.3X in completion rate", unsourced, so no reason to cut v4's 61-78 s builds.
+  [Anijam](https://www.anijam.ai/blog/tiktok-trends/), [Envato](https://elements.envato.com/learn/tiktok-trends),
+  [Viryze](https://viryze.com/blog/tiktok-education-trends-2026)
+
+Checked, nothing new
+- Higgsfield past Nov 28: a search for a December offer returned only pages already here (the "33 days" and "7-day
+  bonus" posts, the 11.11 deals, "New Unlimited", Unlimited MCP, the plan-change explainers, mydealz).
+- Free AI pictures and free stock video: searches returned pages already here (Coverr, Uppbeat, Magnific, Krea,
+  WaveSpeed, Dreamina) and two listings not read (Upsampler's no-sign-up generator, Inkfox AI).
+- Not read: PopSci's 2010 sausage-stylus page (the link now opens another page), noWiKnow's (its archive is gone) and
+  Wikipedia's Touchscreen page (it needed a permission nobody was there to give).
+- Not read yet, for a later run: contrails (still), and facts for LINEUP 126-129 (GPS, golf ball dimples, the
+  undersea internet cable, tap to pay) and 132-133 (manhole covers, the parachute's hole).
