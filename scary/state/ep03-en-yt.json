@@ -4,10 +4,12 @@
    "id": "6b08e2ce70e2a88e2cea49eb",
    "channel": "6b0287e98541f09ecb5f9fae",
    "service": "youtube",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-11-29T01:51:24.000Z",
    "planned": "2026-11-28T17:50:00-08:00",
-   "created": "2026-11-27T01:54:20+00:00"
+   "created": "2026-11-27T01:54:20+00:00",
+   "sentAt": "2026-11-29T01:51:35.427Z",
+   "link": "https://www.youtube.com/shorts/NNLIshpnukk"
   }
  }
 }
