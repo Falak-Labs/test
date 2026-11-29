@@ -1,0 +1,988 @@
+{
+ "voice": "elevenlabs:2LxhCRvenFtT95JOekmF",
+ "model": "eleven_v4",
+ "tempo": 1.12,
+ "gap": 0.35,
+ "duration": 68.417,
+ "words": 173,
+ "words_per_sec": 2.53,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.706,
+   "text": "Y'all, almost every window you look through... was floated on melted metal.",
+   "words": [
+    {
+     "w": "Y'all,",
+     "start": 0.139,
+     "end": 0.746
+    },
+    {
+     "w": "almost",
+     "start": 0.925,
+     "end": 1.354
+    },
+    {
+     "w": "every",
+     "start": 1.425,
+     "end": 1.639
+    },
+    {
+     "w": "window",
+     "start": 1.711,
+     "end": 1.996
+    },
+    {
+     "w": "you",
+     "start": 2.068,
+     "end": 2.211
+    },
+    {
+     "w": "look",
+     "start": 2.318,
+     "end": 2.425
+    },
+    {
+     "w": "through...",
+     "start": 2.675,
+     "end": 2.979
+    },
+    {
+     "w": "was",
+     "start": 3.05,
+     "end": 3.121
+    },
+    {
+     "w": "floated",
+     "start": 3.193,
+     "end": 3.55
+    },
+    {
+     "w": "on",
+     "start": 3.621,
+     "end": 3.764
+    },
+    {
+     "w": "melted",
+     "start": 3.8,
+     "end": 4.121
+    },
+    {
+     "w": "metal.",
+     "start": 4.264,
+     "end": 4.836
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.019,
+   "end": 9.343,
+   "text": "Old glass came out wavy! So why doesn't hot glass just sink?",
+   "words": [
+    {
+     "w": "Old",
+     "start": 5.162,
+     "end": 5.304
+    },
+    {
+     "w": "glass",
+     "start": 5.376,
+     "end": 5.662
+    },
+    {
+     "w": "came",
+     "start": 5.733,
+     "end": 5.947
+    },
+    {
+     "w": "out",
+     "start": 6.019,
+     "end": 6.233
+    },
+    {
+     "w": "wavy!",
+     "start": 6.304,
+     "end": 7.082
+    },
+    {
+     "w": "So",
+     "start": 7.215,
+     "end": 7.358
+    },
+    {
+     "w": "why",
+     "start": 7.572,
+     "end": 7.715
+    },
+    {
+     "w": "doesn't",
+     "start": 7.787,
+     "end": 8.072
+    },
+    {
+     "w": "hot",
+     "start": 8.179,
+     "end": 8.287
+    },
+    {
+     "w": "glass",
+     "start": 8.358,
+     "end": 8.645
+    },
+    {
+     "w": "just",
+     "start": 8.716,
+     "end": 8.859
+    },
+    {
+     "w": "sink?",
+     "start": 8.929,
+     "end": 9.501
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.655,
+   "end": 13.404,
+   "text": "So they ground it flat and polished it, like sanding a table.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.87,
+     "end": 10.084
+    },
+    {
+     "w": "they",
+     "start": 10.191,
+     "end": 10.298
+    },
+    {
+     "w": "ground",
+     "start": 10.477,
+     "end": 10.655
+    },
+    {
+     "w": "it",
+     "start": 10.727,
+     "end": 10.798
+    },
+    {
+     "w": "flat",
+     "start": 10.87,
+     "end": 11.155
+    },
+    {
+     "w": "and",
+     "start": 11.262,
+     "end": 11.37
+    },
+    {
+     "w": "polished",
+     "start": 11.477,
+     "end": 11.798
+    },
+    {
+     "w": "it,",
+     "start": 11.87,
+     "end": 12.271
+    },
+    {
+     "w": "like",
+     "start": 12.343,
+     "end": 12.414
+    },
+    {
+     "w": "sanding",
+     "start": 12.45,
+     "end": 12.7
+    },
+    {
+     "w": "a",
+     "start": 12.771,
+     "end": 12.843
+    },
+    {
+     "w": "table.",
+     "start": 13.057,
+     "end": 13.486
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.716,
+   "end": 17.777,
+   "text": "But grinding threw away a fifth of the glass... as sand!",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.252,
+     "end": 14.395
+    },
+    {
+     "w": "grinding",
+     "start": 14.466,
+     "end": 14.895
+    },
+    {
+     "w": "threw",
+     "start": 14.966,
+     "end": 15.109
+    },
+    {
+     "w": "away",
+     "start": 15.216,
+     "end": 15.323
+    },
+    {
+     "w": "a",
+     "start": 15.395,
+     "end": 15.609
+    },
+    {
+     "w": "fifth",
+     "start": 15.68,
+     "end": 15.895
+    },
+    {
+     "w": "of",
+     "start": 15.93,
+     "end": 15.966
+    },
+    {
+     "w": "the",
+     "start": 16.037,
+     "end": 16.073
+    },
+    {
+     "w": "glass...",
+     "start": 16.109,
+     "end": 16.832
+    },
+    {
+     "w": "as",
+     "start": 16.939,
+     "end": 17.046
+    },
+    {
+     "w": "sand!",
+     "start": 17.118,
+     "end": 17.975
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.089,
+   "end": 24.079,
+   "text": "So Alastair Pilkington poured hot glass onto melted tin... and it spread flat by itself!",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.304,
+     "end": 18.446
+    },
+    {
+     "w": "Alastair",
+     "start": 18.589,
+     "end": 19.018
+    },
+    {
+     "w": "Pilkington",
+     "start": 19.089,
+     "end": 19.589
+    },
+    {
+     "w": "poured",
+     "start": 19.875,
+     "end": 20.089
+    },
+    {
+     "w": "hot",
+     "start": 20.232,
+     "end": 20.446
+    },
+    {
+     "w": "glass",
+     "start": 20.518,
+     "end": 20.875
+    },
+    {
+     "w": "onto",
+     "start": 20.946,
+     "end": 21.161
+    },
+    {
+     "w": "melted",
+     "start": 21.232,
+     "end": 21.589
+    },
+    {
+     "w": "tin...",
+     "start": 21.661,
+     "end": 22.179
+    },
+    {
+     "w": "and",
+     "start": 22.25,
+     "end": 22.321
+    },
+    {
+     "w": "it",
+     "start": 22.393,
+     "end": 22.464
+    },
+    {
+     "w": "spread",
+     "start": 22.643,
+     "end": 22.821
+    },
+    {
+     "w": "flat",
+     "start": 22.893,
+     "end": 23.179
+    },
+    {
+     "w": "by",
+     "start": 23.25,
+     "end": 23.321
+    },
+    {
+     "w": "itself!",
+     "start": 23.429,
+     "end": 24.25
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.391,
+   "end": 28.175,
+   "text": "But hot tin goes crusty in air... and sticks to the glass!",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.496,
+     "end": 24.638
+    },
+    {
+     "w": "hot",
+     "start": 24.71,
+     "end": 24.924
+    },
+    {
+     "w": "tin",
+     "start": 24.996,
+     "end": 25.21
+    },
+    {
+     "w": "goes",
+     "start": 25.281,
+     "end": 25.496
+    },
+    {
+     "w": "crusty",
+     "start": 25.567,
+     "end": 25.996
+    },
+    {
+     "w": "in",
+     "start": 26.067,
+     "end": 26.138
+    },
+    {
+     "w": "air...",
+     "start": 26.21,
+     "end": 26.763
+    },
+    {
+     "w": "and",
+     "start": 26.835,
+     "end": 26.906
+    },
+    {
+     "w": "sticks",
+     "start": 27.049,
+     "end": 27.263
+    },
+    {
+     "w": "to",
+     "start": 27.335,
+     "end": 27.406
+    },
+    {
+     "w": "the",
+     "start": 27.442,
+     "end": 27.478
+    },
+    {
+     "w": "glass!",
+     "start": 27.549,
+     "end": 28.335
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.487,
+   "end": 32.501,
+   "text": "So the tin hides under a blanket of gas. No air allowed!",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.696,
+     "end": 28.911
+    },
+    {
+     "w": "the",
+     "start": 28.982,
+     "end": 29.125
+    },
+    {
+     "w": "tin",
+     "start": 29.268,
+     "end": 29.411
+    },
+    {
+     "w": "hides",
+     "start": 29.482,
+     "end": 29.768
+    },
+    {
+     "w": "under",
+     "start": 29.875,
+     "end": 29.982
+    },
+    {
+     "w": "a",
+     "start": 30.054,
+     "end": 30.125
+    },
+    {
+     "w": "blanket",
+     "start": 30.268,
+     "end": 30.482
+    },
+    {
+     "w": "of",
+     "start": 30.554,
+     "end": 30.625
+    },
+    {
+     "w": "gas.",
+     "start": 30.696,
+     "end": 31.455
+    },
+    {
+     "w": "No",
+     "start": 31.562,
+     "end": 31.67
+    },
+    {
+     "w": "air",
+     "start": 31.741,
+     "end": 31.884
+    },
+    {
+     "w": "allowed!",
+     "start": 32.134,
+     "end": 32.67
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.813,
+   "end": 36.367,
+   "text": "But cool that glass too fast... and it cracks!",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.376,
+     "end": 33.519
+    },
+    {
+     "w": "cool",
+     "start": 33.59,
+     "end": 33.804
+    },
+    {
+     "w": "that",
+     "start": 33.876,
+     "end": 34.019
+    },
+    {
+     "w": "glass",
+     "start": 34.09,
+     "end": 34.376
+    },
+    {
+     "w": "too",
+     "start": 34.447,
+     "end": 34.59
+    },
+    {
+     "w": "fast...",
+     "start": 34.662,
+     "end": 35.313
+    },
+    {
+     "w": "and",
+     "start": 35.349,
+     "end": 35.385
+    },
+    {
+     "w": "it",
+     "start": 35.456,
+     "end": 35.599
+    },
+    {
+     "w": "cracks!",
+     "start": 35.671,
+     "end": 36.456
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 36.679,
+   "end": 40.522,
+   "text": "So it cools slowly, through a long, warm tunnel.",
+   "words": [
+    {
+     "w": "So",
+     "start": 36.894,
+     "end": 37.037
+    },
+    {
+     "w": "it",
+     "start": 37.108,
+     "end": 37.251
+    },
+    {
+     "w": "cools",
+     "start": 37.322,
+     "end": 37.679
+    },
+    {
+     "w": "slowly,",
+     "start": 37.858,
+     "end": 38.358
+    },
+    {
+     "w": "through",
+     "start": 38.537,
+     "end": 38.679
+    },
+    {
+     "w": "a",
+     "start": 38.751,
+     "end": 38.822
+    },
+    {
+     "w": "long,",
+     "start": 38.894,
+     "end": 39.501
+    },
+    {
+     "w": "warm",
+     "start": 39.608,
+     "end": 39.965
+    },
+    {
+     "w": "tunnel.",
+     "start": 40.037,
+     "end": 40.679
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 40.835,
+   "end": 46.382,
+   "text": "Hit follow, 'cause next we're building a road over the sea, from Saudi Arabia to Bahrain.",
+   "words": [
+    {
+     "w": "Hit",
+     "start": 40.906,
+     "end": 41.049
+    },
+    {
+     "w": "follow,",
+     "start": 41.192,
+     "end": 41.763
+    },
+    {
+     "w": "'cause",
+     "start": 41.906,
+     "end": 42.121
+    },
+    {
+     "w": "next",
+     "start": 42.263,
+     "end": 42.549
+    },
+    {
+     "w": "we're",
+     "start": 42.621,
+     "end": 42.763
+    },
+    {
+     "w": "building",
+     "start": 42.906,
+     "end": 43.049
+    },
+    {
+     "w": "a",
+     "start": 43.121,
+     "end": 43.156
+    },
+    {
+     "w": "road",
+     "start": 43.192,
+     "end": 43.478
+    },
+    {
+     "w": "over",
+     "start": 43.549,
+     "end": 43.763
+    },
+    {
+     "w": "the",
+     "start": 43.799,
+     "end": 43.835
+    },
+    {
+     "w": "sea,",
+     "start": 43.978,
+     "end": 44.406
+    },
+    {
+     "w": "from",
+     "start": 44.469,
+     "end": 44.612
+    },
+    {
+     "w": "Saudi",
+     "start": 44.683,
+     "end": 44.969
+    },
+    {
+     "w": "Arabia",
+     "start": 45.04,
+     "end": 45.469
+    },
+    {
+     "w": "to",
+     "start": 45.54,
+     "end": 45.612
+    },
+    {
+     "w": "Bahrain.",
+     "start": 45.683,
+     "end": 46.54
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.695,
+   "end": 52.632,
+   "text": "The answer? Melted tin is almost three times heavier than glass... so the glass just floats!",
+   "words": [
+    {
+     "w": "The",
+     "start": 46.909,
+     "end": 47.052
+    },
+    {
+     "w": "answer?",
+     "start": 47.123,
+     "end": 47.704
+    },
+    {
+     "w": "Melted",
+     "start": 47.918,
+     "end": 48.275
+    },
+    {
+     "w": "tin",
+     "start": 48.346,
+     "end": 48.561
+    },
+    {
+     "w": "is",
+     "start": 48.632,
+     "end": 48.704
+    },
+    {
+     "w": "almost",
+     "start": 48.882,
+     "end": 49.061
+    },
+    {
+     "w": "three",
+     "start": 49.132,
+     "end": 49.346
+    },
+    {
+     "w": "times",
+     "start": 49.418,
+     "end": 49.704
+    },
+    {
+     "w": "heavier",
+     "start": 49.775,
+     "end": 50.061
+    },
+    {
+     "w": "than",
+     "start": 50.132,
+     "end": 50.204
+    },
+    {
+     "w": "glass...",
+     "start": 50.275,
+     "end": 50.918
+    },
+    {
+     "w": "so",
+     "start": 51.132,
+     "end": 51.275
+    },
+    {
+     "w": "the",
+     "start": 51.346,
+     "end": 51.418
+    },
+    {
+     "w": "glass",
+     "start": 51.596,
+     "end": 51.775
+    },
+    {
+     "w": "just",
+     "start": 51.882,
+     "end": 51.989
+    },
+    {
+     "w": "floats!",
+     "start": 52.204,
+     "end": 52.704
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 52.945,
+   "end": 59.121,
+   "text": "Eleven hundred degrees, seven years of trying, and factories that run nonstop for over ten years.",
+   "words": [
+    {
+     "w": "Eleven",
+     "start": 53.176,
+     "end": 53.36
+    },
+    {
+     "w": "hundred",
+     "start": 53.431,
+     "end": 53.646
+    },
+    {
+     "w": "degrees,",
+     "start": 53.717,
+     "end": 54.396
+    },
+    {
+     "w": "seven",
+     "start": 54.574,
+     "end": 54.788
+    },
+    {
+     "w": "years",
+     "start": 54.86,
+     "end": 55.074
+    },
+    {
+     "w": "of",
+     "start": 55.146,
+     "end": 55.217
+    },
+    {
+     "w": "trying,",
+     "start": 55.431,
+     "end": 55.753
+    },
+    {
+     "w": "and",
+     "start": 55.86,
+     "end": 56.003
+    },
+    {
+     "w": "factories",
+     "start": 56.074,
+     "end": 56.503
+    },
+    {
+     "w": "that",
+     "start": 56.574,
+     "end": 56.717
+    },
+    {
+     "w": "run",
+     "start": 56.788,
+     "end": 57.003
+    },
+    {
+     "w": "nonstop",
+     "start": 57.074,
+     "end": 57.646
+    },
+    {
+     "w": "for",
+     "start": 57.717,
+     "end": 57.788
+    },
+    {
+     "w": "over",
+     "start": 57.86,
+     "end": 58.146
+    },
+    {
+     "w": "ten",
+     "start": 58.288,
+     "end": 58.431
+    },
+    {
+     "w": "years.",
+     "start": 58.574,
+     "end": 59.217
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 59.434,
+   "end": 62.527,
+   "text": "And congrats, you just built float glass yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 59.492,
+     "end": 59.635
+    },
+    {
+     "w": "congrats,",
+     "start": 59.742,
+     "end": 60.492
+    },
+    {
+     "w": "you",
+     "start": 60.635,
+     "end": 60.778
+    },
+    {
+     "w": "just",
+     "start": 60.849,
+     "end": 60.992
+    },
+    {
+     "w": "built",
+     "start": 61.099,
+     "end": 61.206
+    },
+    {
+     "w": "float",
+     "start": 61.278,
+     "end": 61.492
+    },
+    {
+     "w": "glass",
+     "start": 61.563,
+     "end": 61.849
+    },
+    {
+     "w": "yourself.",
+     "start": 61.956,
+     "end": 62.706
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 62.839,
+   "end": 68.413,
+   "text": "Glass so clear it's invisible... ask anyone who's walked into a glass door.",
+   "words": [
+    {
+     "w": "Glass",
+     "start": 63.125,
+     "end": 63.857
+    },
+    {
+     "w": "so",
+     "start": 63.964,
+     "end": 64.071
+    },
+    {
+     "w": "clear",
+     "start": 64.143,
+     "end": 64.357
+    },
+    {
+     "w": "it's",
+     "start": 64.429,
+     "end": 64.536
+    },
+    {
+     "w": "invisible...",
+     "start": 64.571,
+     "end": 65.464
+    },
+    {
+     "w": "ask",
+     "start": 66.336,
+     "end": 66.393
+    },
+    {
+     "w": "anyone",
+     "start": 66.536,
+     "end": 66.821
+    },
+    {
+     "w": "who's",
+     "start": 66.893,
+     "end": 67.036
+    },
+    {
+     "w": "walked",
+     "start": 67.107,
+     "end": 67.286
+    },
+    {
+     "w": "into",
+     "start": 67.321,
+     "end": 67.536
+    },
+    {
+     "w": "a",
+     "start": 67.571,
+     "end": 67.607
+    },
+    {
+     "w": "glass",
+     "start": 67.679,
+     "end": 67.964
+    },
+    {
+     "w": "door.",
+     "start": 68.036,
+     "end": 68.536
+    }
+   ]
+  }
+ ]
+}
