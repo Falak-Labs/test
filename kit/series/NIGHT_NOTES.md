@@ -2803,3 +2803,102 @@ The show run of Nov 23 stopped at 13:36 PT on Claude's usage limit (ROUTINE_RUN_
   ca11744), but "pages build and deployment" still ran for every one of these commits, so Pages gets media/sm08-*.mp4
   anyway. The Pages host itself is not reachable from the run's shell (the proxy answers 403 for falak-labs.github.io),
   so only the raw links were checked; not retried.
+
+## Nov 28 2026 (evening run, 18:37 PT): 115 a tower crane, 116 the Akashi Kaikyo Bridge, 117 float glass (v2; post Mon Nov 30 PT)
+- TODAY Sat Nov 28 PT, TOMORROW Sun Nov 29 PT, but Sunday already carries six builds (106-111) and the midday run put
+  112-114 on Monday's first three slots, so 115-117 take Monday's evening slots: EN 13:30 / 16:00 / 18:30 PT = 21:30Z
+  Nov 30 / 00:00Z / 02:30Z Dec 1; AR Instagram 09:00 / 12:00 / 15:00 PT = 17:00Z / 20:00Z / 23:00Z Nov 30; AR TikTok
+  12:30 / 15:30 / 18:30 PT = 20:30Z / 23:30Z Nov 30 / 02:30Z Dec 1 (6 h after 114's 06:30 PT, 2 h after the show's 10:30
+  PT, then 3 h apart). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push. YouTube:
+  verified, so all three hold it with `studio: 1`.
+  NEXT FREE SLOTS (the runs of Nov 29, builds 118-123; 117's line 10 promises the King Fahd Causeway, "a road across the
+  sea to Bahrain"): Tue Dec 1 PT, the usual grid (midday EN 06:00 / 08:30 / 11:00, AR 00:00 / 03:00 / 06:00, AR TikTok
+  00:30 / 03:30 / 06:30 PT, 6 h after 117's 18:30 PT Mon; evening EN 13:30 / 16:00 / 18:30, AR 09:00 / 12:00 / 15:00, AR
+  TikTok from 12:30 PT). BUT the Arabic Buffer account will have about 1 request left (below): Tuesday's Arabic posts
+  cannot reach Buffer unless the owner upgrades Buffer's API or the window resets (about Dec 10).
+- BUFFER ALLOWANCE, NEW RULE IN THE SCRIPTS: Arabic had 12 requests left (20:56Z), a status read costs about 5 and the
+  Arabic posts of 114-117 need about 2 + 7. So scripts/buffer.py now records what every answer leaves of the 30-day
+  window in state/buffer-quota.json (post.py, status.py and metrics.py save it), and status.py and metrics.py skip an
+  account with fewer than 20 left (`--reserve N` overrides, 0 always reads). A skipped (or failed) read no longer marks
+  that account's targets "not listed": they keep their state, status.md shows "(not re-read)", and metrics.json keeps
+  the last numbers of the unread account ("kept": {"ar": "2026-11-28T02:58Z"}). The status.yml cron and post.yml's
+  status step use the same rule, so they no longer spend Arabic requests. English reads stop too once English is under
+  20. Posting (post.py) is never held back by it.
+- Status at the start (tools.yml status, English only, 02:51Z): Saturday's English Instagram + TikTok all twelve out
+  (100-105). Arabic (last read 20:13Z): Instagram 100-104 out, TikTok 100-101 out, 102 refused ("potential spam"); 105's
+  Instagram and the TikToks of 103-105 not re-read. Nothing requeued (Arabic allowance; refused posts keep being
+  refused). English allowance 94 -> 89.
+- yt_desk check: "nothing overdue", only because it reads the newest sheet (sm08, due Sun): sm05-sm07 were never uploaded
+  and the ledger's newest entry is still 01:07Z Nov 25 (builds 88 on are not on YouTube). Told the owner; not repaired.
+- Metrics (02:57Z, English only): 245,822 views (+2,086); English TikTok stayed awake (94-99 median 170 views, the hand
+  warmer 394), English Instagram flat at about 206 a post. Entry in claude/build-it-performance.md.
+- Pages: retired ep98 and ep99 (all TikTok + Instagram sent, Studio date Fri Nov 27 a day past): media/ 1.1 GB -> 984 MB
+  (the show's sm01-sm08 are about 570 MB of it and are never retired by these runs). Next: 100-102 once their Saturday
+  Studio date is a day past, then 103-105.
+- Why v2: towercrane-A/B and akashi-A/B were still todo (free Seedance video ended Nov 28); the four jobs are marked
+  skipped in higgsfield/queue.yml. Lesson: a status text with ": " in it must be quoted in queue.yml (my first edit broke
+  the YAML for a minute; fixed in cedb94f).
+- Research: WebSearch (titles only) plus the runner's sourced notes in higgsfield/ideas.md (tower crane: HowStuffWorks
+  "How Tower Cranes Work" and "How do tower cranes grow?", HSE FOD 5-2014 and 2-2014, Vertikal 2006; Akashi: Wikipedia,
+  Britannica, PBS Building Big, Structurae; float glass: Pilkington "Invention of float glass", "Plate process" and "The
+  float process step by step", Wikipedia "Float glass", Vaclav Smil in IEEE Spectrum Mar 2022). Safe forms kept: "a
+  concrete slab heavier than a hundred cars" (182,000 kg in HowStuffWorks' example), "eighty meters on its own" and
+  "eighteen tons a lift" as a typical crane's figures, "after work it spins free... like a weathervane" (HSE: jibs free
+  slew out of service); Akashi "built for way bigger quakes" (design M8.5, the 1995 quake M7.3), "almost as tall as the
+  Eiffel Tower" (283 m against 300-330 m), "almost thirty-seven thousand wires" (36,830), "up to two meters a day",
+  "wire to wrap the Earth seven times" (PBS: 7.5), no deaths of 1955 or 1995; float glass "about a fifth ... as sand"
+  (Pilkington), "almost three times heavier" (tin about 7.0 g/cm3, glass about 2.5), "eleven hundred degrees" (the glass
+  entering the bath), "seven years of trying" (1952-1959), "lines that run over ten years nonstop" (Smil: 11 to 15).
+- Voices: Ballen v4 + Mansour v4. First takes (voice runs 229-231): crane EN 67.2 s (line 2 ended 9.6 s) / AR 69.5 s,
+  Akashi EN 66.6 s (line 2 ended 10.3 s) / AR 66.6 s, float glass EN 68.4 s / AR 68.4 s (line 2 ended 10.1 s). Whisper
+  small: Akashi "typhoons slam towers" heard "Typhoon Slam Tower is", "steel" heard "still" (again: say "metal"), "wire to
+  wrap" heard "wired to wrap"; float glass "tin" heard "Tim" and "melted tin" heard "note to 10" (Ballen's "tin": the
+  reveal now says "That metal"), the closer "float glass" heard "Float Blast" (now "[proudly] ... a float glass window
+  yourself", heard right); crane "makes itself taller" heard "makes it so taller" and "that tall" heard "that's all"
+  (line 1 [amused] -> [playful], line 2 "But tall things tip over!"). Remakes: runs 232-234 and 235 (only changed lines).
+  Final: crane EN 66.2 s / AR 69.5 s, Akashi 66.4 / 66.6 s, float glass 66.0 / 67.4 s; hooks EN 4.3 / 5.0 / 4.7 s with the
+  problem told by 8.6 / 9.2 / 9.4 s, AR 4.7 / 4.5 / 5.0 s by 9.3 / 9.6 / 9.1 s (only the known comma FAILs). Left as
+  heard: "Hit follow 'cause" -> "It followed because", "Y'all" -> "Yo", "Old glass" -> "Oh, glass", number formats.
+  check_ar_voice: no weak lines but Akashi's digit lines 7 and 12 (31% / 29%: Whisper writes the numbers as digits); the
+  float glass closer 25% on the second pass (12% on the first, same audio).
+- Lesson (English length): 176 / 173 / 173 spoken words came out 66-68 s at the x1.12 cap; for the v2 gate (video =
+  voice + about 3 s, at most 70.5 s) keep Ballen scripts near 170 words and line 2 short (the problem by 9.5 s).
+- Scenes (v2 look 2):
+  - towercrane.py (site, base, balance, climb, storm, down, tag): crane(c, t, mast_y, slew, trolley, load, drop, lean,
+    weights, gap, frame, piece, lit, a, x, base_y, s, strain, cab_glow) draws the crane in side view with lattice() for the
+    mast, truss_h() arms, the apex and ties, three counterweight blocks that drop in, the slewing unit and cab, a trolley
+    and hook, a climbing frame with rams and a loose mast piece; slew turns the arms through cos (side view of a swing);
+    scale s is about the base, so mast_y for a small crane is base_y - (height / s). tower_block() a rising concrete
+    building with formwork; the stat cards at STAT_Y 1010 (the crane's top stays clear); the closer crane at mast_y 610 so
+    the arm sits under the cover badge; tags EN the lunch box left on a bench, AR a phone ringing in the cab and a loaf of
+    bread ("وأمك تتصل: انزل جيب خبز!").
+  - akashi.py (strait, tower, cable, heat, deck, tag): cable_y() a parabola between tower tops with straight backstays;
+    bridge(c, t, night, lit, cables, deck, segs, apart, sway, heat, strain, day) with towers on round caissons, suspenders,
+    a truss deck hung piece by piece (segs) and a necklace of lights at night; the hook: two bare towers in the sea, quake
+    ripples, a tape 1,990 -> 1,991 (no "M" in Arabic); a tower with a window of twenty pendulums swinging against the sway;
+    a cable cut through (hex-packed wires appearing from the rim in) with a person 1.6x its width for scale; a lens on the
+    joint at the tower opening and closing; tag: a kid on tiptoe under the top shelf.
+  - floatglass.py (window, old, bath, lehr, float, tag): bath_top() the float bath from above with the ribbon pouring from
+    the furnace lip and spreading (ribbon_x), dross spots and a gas blanket with bubbles; window_scene() a window at
+    sunset whose view bends when wavy; grinders and a sand pile; side_line() rollers, a lehr tunnel, a cold blast, cracks
+    and stacked sheets; a cut through the bath and a scale (tin vs glass); tag: someone walks into a glass door (AR: a
+    mall). Colours: the first sheet bloomed the hot ribbon and the tin to white; mid-tone tin (#B4BFCC / #8C99A8 /
+    #5F6B7A), an orange-to-teal ribbon and a mid-tone wall fixed it.
+  - Lessons: Arabic labels must not carry multi-digit numbers (Arabic-Indic "٣٧" drew as "٧٣"): write them as words;
+    bump() takes (t, a, b); a stat line needs three anchor words for the three cards.
+- Produce (one slug per run, dispatched 03:18Z / 03:23Z / 03:28Z; commits 82c8fe0 03:45Z float glass, dbf1346 03:50Z
+  Akashi, 453d940 03:55Z crane): crane EN 69.33 s / AR 72.57 s, Akashi EN 69.5 s / AR 69.67 s, float glass EN 69.1 s / AR
+  70.53 s; all -14.0 LUFS, peaks -2.0 to -2.2 dBFS, covers true (the lit crane at night beside the finished tower, the
+  bridge lit at night, a window at sunset). QA sheets and covers looked at in both languages. Whisper small on the three
+  English mixes: number formats, "Yo", "It followed because", crane "So it" -> "The solid" under the slab's thud, Akashi
+  "lonely" -> "long" and "winds" -> "wins", float glass "Old glass" -> "Whole glass" (the voice alone and the captions
+  are right). Anchors, sweeps and save checks clean in both languages.
+- Posts (aab9da4 04:08Z, pushed after Pages run 1907 on b2c14f2 succeeded; Post episodes run 138, 04:09Z): 115's
+  four IG/TikTok targets scheduled Mon Nov 30 PT (EN 13:30, AR Instagram 09:00, AR TikTok 12:30); the same run added
+  113-114's waiting English posts and 114's Arabic TikTok. 116 and 117 (all eight IG/TikTok targets) wait for room in
+  Buffer's 10-post queue: the next post run adds them (the midday run's push of Nov 29; if no post run happens by
+  Monday morning PT, dispatch post.yml). Allowance after it: English 75, Arabic 7 (resets about Dec 10). A post run
+  spends about 2 requests per account besides 1 a post (tonight Arabic 5 for 3 posts), so 116-117's four Arabic posts
+  take about 6 of the 7: from Tuesday (118 on) Arabic posts cannot reach Buffer unless the owner upgrades its API.
+- LINEUP: 115-117 taken; 124 Tokyo Skytree, 125 the car airbag, 126 the Dubai Fountain appended (nine entries ahead of
+  117: 118-126).
