@@ -15,15 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 128,
+ "requested_characters": 56,
  "recorded_this_run": [
-  "turn1",
   "turn2",
-  "turn3",
-  "wi",
-  "rep",
-  "ls",
-  "bravo",
   "cta"
  ],
  "notes": [],
@@ -41,10 +35,10 @@
    "id": "turn2",
    "speaker": "Y",
    "voice": "C5sH6vPhsC46AKaQmXXJ",
-   "text": "دابا نتا!",
-   "characters": 9,
+   "text": "يالله، گولها!",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 1.36
   },
   {
    "id": "turn3",
@@ -95,10 +89,10 @@
    "id": "cta",
    "speaker": "Y",
    "voice": "C5sH6vPhsC46AKaQmXXJ",
-   "text": "تابعنا باش تتعلم الإنجليزية كل نهار!",
-   "characters": 36,
+   "text": "تابعنا باش تتعلم الإنجليزية كل نهار… يالله!",
+   "characters": 43,
    "model": "eleven_v4",
-   "seconds": 3.04
+   "seconds": 3.84
   }
  ]
 }
