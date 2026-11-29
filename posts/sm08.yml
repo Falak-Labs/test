@@ -8,7 +8,7 @@ video:
 # scripts/yt_desk.py release sm08 after the YouTube uploads. No build run may take any target of this file off hold.
 hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]    # Nov 29: the English TikTok + Instagram posts were released after the YouTube uploads; the Arabic ones wait (Buffer's Arabic allowance: 7 requests until about Dec 10, kept for the builds)
 en:
-  at: "2026-11-29T21:30:00Z"      # 13:30 PT Sun Nov 29, after the full video went public on YouTube at 12:30 PT (uploaded late, Nov 29)
+  at: "2026-11-29T23:00:00Z"      # 15:00 PT Sun Nov 29 (moved from 13:30 PT: it waited for room in Buffer's 10-post queue); the full video goes public on YouTube at 12:30 PT
   title: "A Tower One Kilometer Tall 🏗️ Survival Mode: You vs Impossible"
   text: |
     No columns. No river. No solid ground. 🏗️
