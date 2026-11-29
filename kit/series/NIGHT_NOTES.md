@@ -3109,3 +3109,81 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
   06:00 PT Tue). If none of 118-120 is on Buffer by Tue 00:00 PT, dispatch post.yml once. Arabic: the account is
   blocked (allowance 0) and the targets are held anyway; YouTube held for Studio. state/ep118-120.json: no targets yet.
   English allowance 60 -> 58 (this push cost 2); at about 15-20 a day it runs out around Dec 2 (reset about Dec 10).
+
+## Nov 29 2026 (show run, 13:17 PT): Survival Mode 9 "You vs a Bad Day" (sm09) for Mon Nov 30; the show's first STYLE v4 lines
+- TODAY Sun Nov 29 PT, TOMORROW Mon Nov 30 PT. Run 13:20-14:35 PT; hand-off done 14:22 PT.
+- Step 0. No `tools.yml cmd=status` dispatch (the rule of Nov 29 10:05: the show run goes by the state files). By the
+  state files: sm08's English Instagram + TikTok are scheduled for 23:00Z (15:00 PT today), its Arabic ones held;
+  nothing failed, nothing requeued. `yt_desk.py check`: nothing overdue; the ledger has all sixteen videos of sm05 to
+  sm08. list_triggers: the main chat's afternoon round is set for 00:45Z Nov 30 (16:45 PT today), its evening round for
+  05:30Z (21:30 PT). ONE THING LEFT FROM LAST WEEK, not touched: posts/sm05.yml still holds all six targets and
+  state/sm05.json is empty, so sm05's TikTok + Instagram shorts never went out (the Nov 29 catch-up released the English
+  shorts of sm06 to sm08 only). The main chat decides; its `at:` times are long past.
+- Pick: handwarmer (96), noodles (99), bubblewrap (103), pinlock (111): four small everyday things, the owner's topic
+  rule of Nov 29, and the hand warmer is the best of the recent builds in state/metrics.json (394 TikTok / 380 Instagram
+  views; the others about 150). Idea: ONE BAD DAY BY THE CLOCK. The worlds are times, not places: 6 AM, lunch time,
+  5 PM, midnight (Arabic السادسة صباحًا / وقت الغداء / الخامسة مساءً / منتصف الليل); bosses the cold, the hunger, the drop,
+  the wrong key (البرد / الجوع / السقوط / المفتاح الخطأ). "No fire. No kitchen. No guard." (hand warmer / noodles /
+  lock); joke row "TIMES YOU COMPLAINED 0" ("كم مرة اشتكيت؟"); line 8 "you did not complain once. Nobody at home will
+  believe it ... All it took was a salty liquid, tiny holes, trapped air and five little pins." Left out: 112-117 (they
+  post Monday), 118-120 (Tuesday), hagiasophia (show rule).
+- Stock after sm09 (stock.py, 19 without hagiasophia): free now taipei, petronas, sprinkler, gcans, brooklyn,
+  riyadhmetro, chairlift, resurfacer, eastgate, bahrainwtc; free for the run of Nov 30 also harbourbridge,
+  formularossa, sodacan, towercrane, akashi, floatglass; for the run of Dec 1 also causeway, airwindow, airbag (v4) and
+  whatever the evening run of Nov 29 posts on Dec 1. Ideas: the city (riyadhmetro, brooklyn, gcans, sprinkler),
+  crossings (brooklyn, harbourbridge, akashi + riyadhmetro or chairlift), the wind (taipei, petronas, eastgate,
+  bahrainwtc), the factory (sodacan, floatglass, towercrane + one). THE FIRST v4-ONLY EPISODE (one calm voice all
+  through) needs four of 118 on: possible for Wed Dec 2. `load_ep` and `chapter_cuts` already read causeway, airwindow
+  and airbag in both languages (tried; nothing rendered from them yet).
+- STYLE v4 in the show (kit/show/README.md has the how-to at its top):
+  - Lines: 8 per language, no tags, full plain sentences, EN 785 characters / 155 words, AR 655 / 112 words in simple
+    Arabic (no dialect word; check_plain's word lists and sentence limits applied by hand, since the tool wants 14 lines).
+  - Voices: voices.yml as it stands, NO `model` input: Miles eleven_v4 54.9 s (2.8 words a second), Mansour eleven_v4
+    65.6 s (1.7). scripts/make_voices.py: `show_tempo` would have sped the show's lines up to the builds' mean (about
+    x1.11); under v4 (voices.yml carries min/max) the show's lines and its closing lines now get tempo 1.0. So inside
+    this episode Miles and the calm Mansour introduce levels that still play Ballen / the tagged Mansour at x1.1.
+  - NEW CLOSING LINES, kit `survivalpromov4` (both languages; `promo: survivalpromov4` in both blocks): the same three
+    English lines read by Miles (10.2 s), and in simple Arabic "ينتظرك ثلاثة زعماء آخرون. / شاهد المراحل الأربع كلها على
+    قناتنا في يوتيوب، كيف تنبني. / العالم القادم قريب. اشترك، وإلا سيفوز الزعيم." by Mansour (13.0 s). The pill and the
+    results card say "وإلا سيفوز الزعيم" and "العالم القادم قريب" (`or_boss`, `next`). Recorded once; reuse them.
+  - Voice runs 243-246 (three minutes each). Whisper small: English, number formats only ("Level 1, 6 in the
+    morning", "lunchtime"). Arabic take 1: no weak lines, but line 6 "قوية" was heard "أوية" (also on the line's own
+    take: a glottal stop for the qaf) and the closing line "ما زال أمامك" was heard "مزان أمامك" twice. Both reworded
+    ("وسقطة واحدة تكسرها"; "ينتظرك ثلاثة زعماء آخرون") and remade with `langs=ar force=true`: 0-6% a line, the closing
+    lines 0-1%. This episode cost 1,827 characters (EN 785, AR 655 + 87 for the retake, closing lines 148 + 127 + 25);
+    the account read 240,959 before and 252,134 after (41.1%), the rest of that hour was other projects.
+- New in the layer: icons `pot` (a pot on a burner: "No kitchen"), `shield` ("No guard") and `storm` (a cloud with a
+  bolt: the ribbon of "You vs a Bad Day"). build_show.py is unchanged.
+- Shots (the same times fit both languages): handwarmer 0.7 (the finger clicking the disc in the blue liquid),
+  noodles 58.6 (the steaming cup with the fork: the hook is a bare block), bubblewrap 0.6 (the wall of bubbles),
+  pinlock 43.0 (the whole front door). LESSON: these builds draw in the upper two thirds of the frame, so a subject in
+  the middle (the pouch in its mittens, the lens with the pins) hides behind the thumbnail's title and under the red
+  stamp of the cold-open flash; take a moment where the subject is high or fills the frame. Stamps of two short words
+  ("TOO COLD", not "FROZEN FINGERS": a long one shrinks to nothing in its thumbnail column).
+- Arabic cards: the ح in the middle of "المفتاح الخطأ" came down into a long sub, so the sub is "آلاف المفاتيح"; "الجوع"
+  sits over "بلا مطبخ". Arabic chips say "1000+" where the English say "1000s".
+- Cuts (all -14.0 LUFS): English full 4:48.2 (true peak -2.3 dBFS, 77.5 MB at crf 24: crf 22 gave 97.0 MB, over the
+  95 MB line; chapters 0:00 0:13 1:17 2:19 3:22 4:26), short 1:27.8 (-2.1, 37.2 MB); Arabic full 5:01.7 (-2.0, 77.2 MB
+  at crf 24; chapters 0:00 0:15 1:22 2:26 3:29 4:35), short 1:35.3 (-2.1, 38.5 MB). The normal-speed lines make each
+  cut 5 to 10 s longer than sm08's. Looked at: the four stills sheets, 236 frames pulled from the four final files
+  (words, Arabic right to left, the right boss on each level), the cards drawn alone before the voices came. Whisper on
+  the four FINAL files, line by line at the plan's times: every new line is heard in its place (English worst 6%,
+  number formats; Arabic worst 5%). Render 13:50-14:18 PT for the four cuts, the two languages side by side.
+- Hand-off: media/sm09-en.mp4 + media/sm09-ar.mp4, posts/sm09.yml with ALL six targets on hold and
+  kit/show/youtube/sm09.yml on main (7326ded, [skip ci] like sm08: no posting run, no Buffer request; English
+  allowance still 58, Arabic 0). handoff.py put the two full cuts, the two thumbnails and sheet.json on `show` (it
+  replaced sm08, whose four videos are in the ledger); every raw link answers 200 with the right size, and
+  `yt_desk.py plan` lists the four videos first. For Mon Nov 30 PT: Arabic full 09:00, English full 10:00, Arabic
+  Short 10:30, English Short 12:15 (YouTube, the main chat); TikTok + Instagram English 12:15 (20:15Z) after
+  `yt_desk.py release sm09`; the Arabic TikTok + Instagram short (10:30 PT, 18:30Z) has to stay held until Buffer's
+  Arabic allowance is back, like those of sm06 to sm08. Monday also carries sm06 on YouTube (15:15 / 20:00 / 22:00 /
+  22:15 PT): two shows on each channel that day, at different hours.
+- media/ is at 1.1 GB again with sm09 (the show's shorts sm01 to sm09 are about 615 MB of it). sm01's and sm02's
+  TikTok + Instagram posts are all sent (state/sm01-survival.json, state/sm02.json) and their YouTube Shorts are long
+  up, so a build run may retire those three files (86 MB) under the show rule in LINEUP.md; not done here.
+- The session's clone again sat on an old `main` with HEAD detached at the tip; a plain `git fetch origin` hung for two
+  minutes, `git fetch origin main` took seconds. handwarmer's and noodles' retired videos needed the README's
+  `--filter=blob:none --deepen=400` (d791c1c^, 41fc83f^). Whisper's 639 MB came down in about two minutes.
+- claude/build-it-4-minute-show.md: episode 9 in the table, and episodes 5 to 8 brought up to what the ledger and the
+  main chat's notes of Nov 29 say. Message, push notification, the two short cuts and the two thumbnails went to the
+  owner at about 14:35 PT.
