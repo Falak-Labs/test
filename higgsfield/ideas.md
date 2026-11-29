@@ -8549,3 +8549,65 @@ Checked, nothing new
   [TokConnect, science](https://tokconnect.com/trends/science/)
 - Openings: the Tianshan Shengli Tunnel, the Huajiang Grand Canyon Bridge and Zaha Hadid's Danjiang Bridge came up
   again and are here.
+
+## 2026-11-29 06:00 PT (hourly runner, cloud run)
+
+Footage (real, free, for after the Seedance window)
+- Google Earth Timelapse's ready-made videos, real satellite time-lapses under an open licence (new to these notes; a
+  web-fetch agent read Google's videos page, its About page, "Last updated 2026-09-16 UTC", and the blog post of Apr 15
+  2021): "Videos for each location can be downloaded in various 4k formats, including 3D and 2D (with/without labels)
+  MP4s, and 2D GIFs"; "This dataset is licensed under Creative Commons Attribution 4.0 International License" with the
+  credit "Google Earth Timelapse (Google, Landsat, Copernicus)" and "Contains modified Copernicus Sentinel data
+  [2015-present]. See the Sentinel Data Legal Notice." (videos page); the blog counted "more than 800 Timelapse videos
+  in both 2D and 3D", each "a ready-to-use MP4 video". Years from 1984 (the About page ends them at 2022 in one place
+  and at 2014 / "2015–Present" in others: check each file). Places read word for word include "Three Gorges Dam,
+  China", "Tehri Dam, Uttarakhand, India", "Tokyo Haneda Airport, Japan", "Berlin Brandenburg Airport, Germany" and
+  "Al Khiran Pearl City Construction, Kuwait". No page gives sizes, a vertical version or file links (each place has a
+  "Download" button), and this workspace cannot open the page (the proxy refused developers.google.com), so the links
+  have to be read once in a browser; then the Fetch media workflow can pull them like any clip, with no sign-in. Build-
+  It use (our reading): the real version of our "time-lapse, it grows out across the sea" shots, cut to 9:16 from the
+  "2D (No labels)" file (no writing in frame), the credit line in the post text and the crop said, as CC BY asks (it
+  allows commercial use); also candidate builds with their own footage (the Three Gorges Dam, Haneda's sea runway).
+  [Timelapse videos](https://developers.google.com/earth-engine/timelapse/videos),
+  [Timelapse, About](https://developers.google.com/earth-engine/timelapse/about),
+  [Google blog, Apr 15 2021](https://blog.google/products/earth/timelapse-in-google-earth/)
+- Google Earth Studio, flyovers of the real place in Google's 3D imagery (new to these notes; the agent read its FAQ,
+  its attribution page and Google's Geo Guidelines, none dated, no price on them): it "requires a Google account and
+  currently works in Google Chrome only", and access is by request ("To request access, please fill out the form";
+  "You will receive an email whether or not you are accepted"). The Geo Guidelines: "If you're using Google Earth
+  content in an online video (e.g. YouTube) primarily for educational, instructional, recreational, or entertainment
+  purposes, you don't need to request permission, even if your work is monetized"; never in "promotional films,
+  advertisements or commercials" ("Google Earth content may not be used for any commercial or promotional purposes");
+  no big changes "without providing clear context that it's a simulation, projection, or fictional content"; "Don't
+  remove, obscure, or crop out the attribution information". The FAQ also says "We currently do not offer a license to
+  use Google Earth imagery for commercial applications". Earth Studio burns the credit in ("we automatically generate
+  this attribution for each frame and watermark it onto the rendered image", placed with "the Attribution drop-down in
+  the Render Setting"), and it must stay "visible when Earth Studio content is shown". Build-It use (our reading, the
+  owner's call): real A2 and B5 shots of the real place for 118 (the causeway), 120 (Table Mountain), 124 (Tokyo
+  Skytree) and 126 (the Dubai Fountain) where Google has 3D coverage (not checked), never in a sponsored post, the
+  credit placed where the app buttons and our captions do not cover it. It needs the owner: his Google sign-in and the
+  access form, then a Chrome run on his computer.
+  [Earth Studio FAQ](https://www.google.com/earth/studio/faq/),
+  [Earth Studio, Attribution](https://earth.google.com/studio/docs/attribution/),
+  [Google, Geo Guidelines](https://about.google/brand-resource-center/products-and-services/geo-guidelines/)
+
+Pictures
+- Sketchfab's public-domain shelf of museum 3D models (new to these notes; its blog post of 25 Feb 2020): "27 cultural
+  organisations from 13 different countries" at launch (the Smithsonian, the Science Museum Group, the Cleveland
+  Museum of Art among them), CC0, so use is allowed "even for commercial purposes, all without asking permission" and
+  "without any need to credit the original creator"; whether a download needs an account was not read. The
+  Smithsonian's own CC0 3D list (here since Nov 23 for the Wright Flyer, the Bell X-1 and the Apollo 11 command module)
+  now shows "Your search found 3,565 result(s)", with a "Morse-Vail Telegraph Key" and a "Page induction coil from US
+  Patent #76,654" among them. For us: a still of the real object for an invention build, rendered in free Blender
+  (not tried here).
+  [Sketchfab, Feb 25 2020](https://sketchfab.com/blogs/community/sketchfab-launches-public-domain-dedication-for-3d-cultural-heritage),
+  [3D Smithsonian, CC0](https://3d.si.edu/cc0)
+
+Checked, nothing new
+- Trends: no "TikTok Next 2027" yet (the 2026 edition of Jan 14 is here) and no Instagram "Trend Talk" for 2027 turned
+  up; the weekly TikTok and Reels pages the searches gave (Virlo's November page, SocialPilot, Gelato, SocialBee,
+  Buffer's October sounds, Kapwing's 2025 pages) are here.
+- Free AI video: the lists the search gave (Dreamina's recurring credits list, Pollo, WaveSpeed, Atlas Cloud, Scrimba,
+  seedance.tv) are here; Adobe's Firefly "unlimited generations" offers came up again as titles (paid plans, here).
+- Builds: the bridge, tunnel and record searches gave the Lansing bridge, the Panama Canal tunnel, the Gotthard road
+  tube, Brenner and the human catapult, all here.
