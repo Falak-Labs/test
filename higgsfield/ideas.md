@@ -7802,3 +7802,88 @@ Checked, nothing new
 - Record openings: the Huajiang Grand Canyon Bridge, the Tianshan Shengli Tunnel and Taiwan's single-tower Danjiang
   Bridge again (all here). Billboard's TikTok Top 50: the search again gave no current chart page, only old chart-beat
   stories, so still no sound to name.
+
+## 2026-11-28 17:00 PT (hourly runner, cloud run)
+
+Candidate builds (new to LINEUP and these notes; every page read through the web-fetch agent worked except WET's
+Wikipedia page). Free video ends tonight, so each one closes with the pictures it would need from Nov 29.
+- The Dubai Fountain, a lake whose jets dance to music (Kef Tenbeni first, a Gulf build like 97, 102 and 110; build
+  80 was Jeddah's fountain, the tallest, so this one is about the dance: the robots, the air and the music): "275 m
+  (902 ft) long and shoots water up to 500 ft (152.4 m) into the air", "22,000 gallons (83,000 litres)" in the air
+  "at any moment", "More than 6,600 lights and 25 colour projectors", a beam "seen from over 20 miles away"; its jets
+  are "Shooters, Oarsmen and water robots", the "Super Shooters" reaching "73 m (240 feet)"; "Dhs 800 million (US$218
+  million)", "officially inaugurated on 8 May 2009"; shut from "19 April 2025" and reopened "1 October 2025" after
+  "repairing and treating its entire concrete base with sealants to limit leakage", a "Phase 2" planned for 2026
+  (Wikipedia). WET's own release: "Five rings of high-powered water jets span the length of the lake", "over 1, 000
+  individually choreographed elements", and a job that "typically requires three years from start to finish" done
+  "in just 18 months" (blooloop, Jan 4 2010). How such jets fire, from WET's Bellagio fountain: "It runs on air",
+  and "It can actually collect air pressure between shows and do these staccato movements that last only like three
+  seconds"; the oarsmen "are xyz robots"; of Dubai only "here we had fan oarsmen" (ASME, Eric Butterman, Dec 17
+  2015). Check before a line uses them: the height (Wikipedia's 152 m line is marked "citation needed"; "140 meters"
+  in WET's release; "50 stories" in Architect, Feb 6 2015), the lake ("12-hectare (30-acre)" or "thirty-two-acre"),
+  whether Dubai's shooters are air-driven, and where the water comes from (no page read says). Pictures: the hook, a
+  white column of water as tall as a skyscraper over a black lake at night (no tower names, no logos); line 12 "6,600
+  LIGHTS" or "152 M" once checked. No product names (XtreamShooters is WET's trademark).
+  [Wikipedia, Dubai Fountain](https://en.wikipedia.org/wiki/Dubai_Fountain),
+  [blooloop (WET release), Jan 4 2010](https://blooloop.com/uncategorised/news/design-wet-unveils-worlds-largest-performing-fountain/),
+  [Architect, Feb 6 2015](https://www.architectmagazine.com/project-gallery/the-dubai-fountain-6510/),
+  [ASME, Dec 17 2015](https://www.asme.org/topics-resources/content/the-engineering-behind-a-spectacle)
+- The Lærdal Tunnel in Norway, the world's longest road tunnel, with three fake sunrises inside (both channels):
+  "24.5 km long and was opened in November 2000", still "the longest road tunnel in the world" (Statens vegvesen, the
+  Norwegian roads agency); "Construction started in 1995", "1.082 billion Norwegian kroner ($113.1M USD)",
+  "2,500,000 cubic metres" of rock removed, "the 20-minute drive" (Wikipedia). Fixes: "three large mountain caves ...
+  at 6-kilometre (3.7 mi) intervals", "meant to break the monotony" and also turnaround points and break areas, "lit
+  in blue with yellow at the fringes to give an impression of sunrise" (Wikipedia), "in order to prevent drivers from
+  falling asleep" (Atlas Obscura, Jun 3 2013); "the first in the world to be equipped with an air treatment plant", in
+  "a 100-metre (330 ft)-wide cavern": "two large fans", "an electrostatic filter" for dust and soot and "a large
+  carbon filter" for nitrogen dioxide (Wikipedia); "Emergency cabinets with telephone and fire extinguishers every
+  250 metres" (Statens vegvesen; Wikipedia adds extinguishers "every 125 metres" and says it "does not have emergency
+  exits"). Timely: "Upgrading of the E16 Lærdal Tunnel will start in the autumn of 2026", running "until 2030/31" with
+  the tunnel shut at night (Statens vegvesen; the 18:00-06:00 hours are only Wikipedia's: check). No page read says
+  how it was dug or who studied the drivers. Pictures: the hook, a lone car in a long grey tunnel driving into a huge
+  rock cave glowing blue with a yellow dawn along its floor; line 12 "24.5 KM" (no number plates).
+  [Wikipedia, Lærdal Tunnel](https://en.wikipedia.org/wiki/L%C3%A6rdal_Tunnel),
+  [Statens vegvesen, E16 Lærdal Tunnel](https://www.vegvesen.no/en/road-projects/project/e16lardalstunnelen/),
+  [Atlas Obscura, Jun 3 2013](https://atlasobscura.com/places/laerdal-tunnel)
+
+New facts for an old build (Petra was build 38, ep38-petra in the v2 look, with its dam, tunnel and clay pipes: not a
+new build; this run read up on it before finding that)
+- For a remake or the 4-minute show: the floods since, "the winter of 1963, when floods took people at the site by
+  surprise and killed dozens of locals and tourists", and in Dec 2022 "1,700 tourists and staff were evacuated from
+  Petra in a matter of hours, with no reported injuries" (National Geographic, Apr 26 2024); the flood tunnel is "an
+  82-meter long rock-cut tunnel", and today's dam was "constructed in 1964 over the original Nabataean one, which was
+  larger" (Petra's tourism authority, PDTRA); found in "a 2023 excavation" and reported this year, a second main
+  conduit of the 'Ain Braq aqueduct, a lead pipe "encased in mortar", "roughly 380 feet (116 meters)" long, probably
+  an inverted siphon (Popular Mechanics, Feb 17 2026, on a paper in Levant). The city's size differs by source:
+  "from 30,000 to 40,000 inhabitants" (ASCE) against "~20,000" (Ortloff, Water, Dec 12 2020; build 38 said twenty
+  thousand). No victims on screen.
+  [PDTRA, The Dam](https://padc.pdtra.gov.jo/en/sitesdtls/16/The-Dam),
+  [National Geographic, Apr 26 2024](https://www.nationalgeographic.com/premium/article/petra-ancient-technology-climate-change-floods),
+  [Popular Mechanics via Yahoo, Feb 17 2026](https://www.yahoo.com/news/articles/archaeologists-found-architectural-marvel-one-130000693.html),
+  [ASCE, Petra](https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/petra),
+  [Ortloff, Water, Dec 12 2020](https://www.mdpi.com/2073-4441/12/12/3498)
+
+Free sources (new to these notes)
+- Stable Audio Open 1.0, Stability AI's open text-to-sound model (not for us yet): it "generates variable-length (up
+  to 47s) stereo audio at 44.1kHz from text prompts", is "better at generating sound effects and field recordings
+  than music" and "not able to generate realistic vocals", about 1B parameters, trained on "486492 audio recordings"
+  from Freesound and the Free Music Archive, "licensed under CC0, CC BY, or CC Sampling+" (its Hugging Face card).
+  The catch is the licence: the card says "License: stable-audio-community" and sends commercial use to
+  stability.ai/license, whose free tier is for those "with less than $1M in annual revenue" and asks commercial users
+  to "register with Stability AI" (that page names Stable Audio 3.0, not Open), while TechCrunch wrote at launch that
+  it "can't be used commercially; its terms of service prohibit it" (Jun 5 2024). Ours: the kit's storm bed, thud and
+  whoosh stay as they are; only if the owner reads the licence and registers (his step) could a GitHub runner make
+  wind, rain or machine beds with no browser (the paper's "consumer-grade GPUs" came through a summary; speed on a
+  runner's CPU untested).
+  [Hugging Face, stable-audio-open-1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0),
+  [Stability AI licence](https://stability.ai/license),
+  [TechCrunch, Jun 5 2024](https://techcrunch.com/2024/06/05/stability-ai-releases-a-sound-generator),
+  [Evans et al., arXiv 2407.14358](https://arxiv.org/html/2407.14358v2)
+
+Checked, nothing new
+- Higgsfield past Nov 28: the same pages again (the "33 days", "14 days", "4K 11 days" and "7-day bonus" posts, the
+  plan-change pages, "Seedance 2.5 on Higgsfield 2026" and its Japanese, Spanish and German copies, OpenArt's Indie
+  Hackers post): no extension found, so tonight is the last night of free Seedance video.
+- Platform features: YouTube (the Made on YouTube 2026 pages), TikTok (Stack Influence's November roundup, Metricool's
+  timeline, AI Outline and Smart Split) and Instagram ("Your Algorithm", reference reels, Edits' audio links) are all
+  here already; t3n's Instagram "90 Minuten" item was not read.
