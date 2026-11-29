@@ -9298,3 +9298,158 @@ Checked, nothing new
   (it redirects to an archive copy, not followed).
 - Not read yet, for a later run: contrails (still), and facts for LINEUP 128-129 (the undersea internet cable, tap to
   pay) and 132-133 (manhole covers, the parachute's hole).
+
+## 2026-11-29 14:00 PT (hourly runner, cloud run)
+
+Builds (facts for LINEUP 128-129 and 132-133, the four the 13:00 entry left for a later run; none of their LINEUP
+lines names sources; seven web-fetch agents read 20 of 25 pages, the five not read are listed at the end)
+- 128, the internet cable under the sea (new to these notes: no cable build here or in episodes.yml; cover question
+  "Where does the internet really travel?"). LINEUP's first figures hold: "About 99 percent of international internet
+  traffic uses these undersea cables", "Each cable is roughly as thick as a garden hose", with "strands of glass fiber
+  no thicker than a human hair" inside (Engadget, Jun 5 2026; WEF, Nov 24 2016: "roughly the size of a garden hose",
+  "layers of tubing and steel"). LINEUP's repeater spacing does not: no page gives "every 70 to 100 km"; Hackaday (Aug
+  8 2023) has "every 50 km or so" on TAT-8, the first fibre cable across the Atlantic (1988), and SubTel Forum (Jul 14
+  2026) "spaced according to system design", so a script says "every few dozen kilometres". Their power comes from
+  the shore: the landing station "injects high DC voltage" down a copper layer, "typically in the 10- to 15-kilovolt
+  range and between 1 and 2 amps", "with every repeater connected in series", the current returning through the
+  seawater, and they lie "up to 8,000 meters below the surface" (Hackaday). Near the coast the cable wears "steel
+  wires around the cable core" and may be buried against "fishing gear, anchors, dredging"; the deep sea takes
+  "lightweight cable" (SubTel). Ships lay "100-150km of cable per day" (WEF), at "6 miles per hour", crews "at sea for
+  months" (Engadget). Breaks: "about 150 to 200 'cable incidents' per year", "about 80 percent" from "ship anchors or
+  fishing trawlers" (the UN, quoted by Engadget); WEF shows a shark "filmed attempting to take a bite out of the
+  cable", which no page counts as a cause. "Over 500" cables, "over a million miles" laid end to end (Engadget; WEF's
+  "fewer than 300 cable systems" is from 2016). The 1858 cable (IEEE Spectrum, Oct 31 2019; History.com, updated May
+  28 2025): open on 16 August 1858, the queen's "98-word greeting of goodwill took almost 16 hours to send through the
+  3,200-kilometer cable" (Spectrum), "a total of 732 messages during the three weeks it was active" (History),
+  finished off by "up to 2,000 volts" (both); it was "about five-eighths of an inch in diameter" (Spectrum; 16 mm, a
+  garden hose again: ours); a lasting cable came in 1866 (both). Build-It use (our reading): hook "The video you just
+  watched from another continent did not come from space."; break1, an ocean is thousands of kilometres of deep
+  water: how does a message cross it in a blink?; fixes, glass threads as thin as a hair that carry light; amplifiers
+  every few dozen kilometres, fed by a wire that carries power out from the shore; steel armour and burial near the
+  coast, where the anchors and trawlers are; ships that lay it and fish it back up to mend it; reveal, about 99
+  percent of it runs on the sea floor; line 12, "98 words in 16 hours" in 1858; tag, the shark caught biting a cable
+  on camera gets the blame, while anchors and fishing nets do most of the damage. Cables, ships and the sea floor
+  drawn plain, no company names or logos; the queen and the president unseen.
+  [Engadget, Jun 5 2026](https://www.engadget.com/2187834/how-transatlantic-internet-cables-work/),
+  [WEF, Nov 24 2016](https://www.weforum.org/stories/2016/11/this-map-shows-how-undersea-cables-move-internet-traffic-around-the-world/),
+  [Hackaday, Aug 8 2023](https://hackaday.com/2023/08/08/under-the-sea-optical-repeaters-for-submarine-cables/),
+  [SubTel Forum, Jul 14 2026](https://subtelforum.com/how-submarine-cables-work/),
+  [IEEE Spectrum, Oct 31 2019](https://spectrum.ieee.org/the-first-transatlantic-telegraph-cable-was-a-bold-beautiful-failure),
+  [History.com, May 28 2025](https://www.history.com/articles/first-transatlantic-telegraph-cable)
+- 129, tap to pay (new to these notes: no contactless build here or in episodes.yml). LINEUP holds, from two vendor
+  pages (so their security claims are their own word): the card has no battery, its chip "drawing its operating
+  power from the reader rather than a battery": "A chip entering that field induces a current in its own antenna"
+  (Microblink glossary, updated Nov 12 2026); "The card's microprocessor chip is powered wirelessly by proximity to
+  the POS (up to 4 cm)", at "13.56Mhz", and "Typically the optimum distance is 4 centimetres or less - beyond, the
+  signal is rapidly decreasing and can never exceed 10 centimetres" (Thales, undated; Microblink's "~10 cm" is the
+  ISO/IEC 14443 proximity class, so a script says "a few centimetres"). The one-time code: "the card uses one key to
+  generate a valid cryptographic code sent back to the terminal", "unique to that transaction" (Thales); "a
+  per-transaction cryptogram rather than exposing reusable data" (Microblink). Thales answers three fears: reading a
+  card from across the room ("impossible" with long-range readers), copying it in a crowd ("impossible"), and a
+  stolen card tapped again and again (taps in a row are limited, and "The issuing bank will cover small amounts");
+  "Scaremongering stories almost always follow new technology". And "Metal shields it, which is why metal card
+  holders block the read entirely" (Microblink). Not on these pages: how long a tap takes, phone wallets' tokens, the
+  first contactless cards. Build-It use (our reading): hook "Your bank card has no battery, yet it wakes up a tiny
+  computer every time you tap."; break1, no battery and no plug: where does the chip get its power, and what stops
+  someone copying it?; fixes, a loop of wire inside the card (the antenna, which runs round the card's edge: ours)
+  turns the reader's magnetic field into a little electricity; it works only within a few centimetres, so nobody
+  reads it from across the room; the chip makes a new code for every purchase, so a copied code is no use the second
+  time; a limit on taps in a row for a lost card; reveal, the reader lends the card its power for the moment of the
+  tap; line 12, "4 cm"; tag, Microblink's metal card holder that blocks it, said dry. Cards and readers drawn plain,
+  no bank or card-network names or logos.
+  [Thales](https://www.thalesgroup.com/en/node/2729834),
+  [Microblink, Nov 12 2026](https://microblink.com/resources/glossary/what-is-a-contactless-chip/)
+- 132, why manhole covers are round (new to these notes). LINEUP holds: "Round covers can't fall through a circular
+  opening", "no matter how you position it, the cover is wider than the hole", while "a square, rectangular, or oval
+  manhole cover could fall in if it was inserted diagonally into the hole" (Mental Floss, Jan 7 2015, updated Jul 10
+  2023, quoting the science teacher Larry Scheckel); it rests on "a 'lip' around the rim of the hole, holding up the
+  cover, which means that the underlying hole is smaller than the cover", workers need not line it up, and round is
+  "the best shape to resist the compression of Earth around it" (Scheckel, same page). A removed cover "can be
+  transported easily, simply by rolling it along the ground"; New York's "generally weigh between 200 and 300 pounds
+  (90 and 136 kilograms) and are made from concrete or cast iron"; a round one is cheaper, its "surface area is
+  smaller than a square cover of comparable width" (Live Science, Jan 25 2013, rewritten Jun 23 2022, the weights
+  after Untapped Cities). The twist: "a circle has a constant diameter", but "any shape of constant width would do":
+  "The simplest example is the Reuleaux triangle", a triangle with bulging sides that cannot fall in either, the
+  shape behind a drill that "bores square holes" (Science News, Sep 18 2003). Not on these pages: a real street with
+  Reuleaux covers (check before a line says so), how square covers are kept safe. The question became a famous
+  job-interview puzzle in the 1990s (Live Science; no company named in a script). Build-It use (our reading): hook
+  "Almost every manhole cover is round, and it has nothing to do with looks."; break1, a lid that can weigh more than
+  a grown man (ours) sits over a deep hole that workers climb into: what stops it from falling in on them?; fixes, a
+  lip inside the hole holds the lid, so the hole is smaller than the lid; a circle is the same width whichever way
+  you turn it, so it can never slip through (a square is wider corner to corner than side to side, so tipped on edge
+  it drops in: ours); one worker can roll it instead of lifting it and drop it back without lining it up; a round
+  shaft holds back the earth pressing on it; reveal, the constant width; line 12, "90 to 136 kg"; tag, the curved
+  triangle that cannot fall in either and drills square holes, said dry. Covers drawn plain, no city crest or writing.
+  [Mental Floss](https://www.mentalfloss.com/transportation/roads/why-are-manhole-covers-round),
+  [Live Science](https://www.livescience.com/32441-why-are-manhole-covers-round.html),
+  [Science News, Sep 18 2003](https://www.sciencenews.org/article/rolling-reuleaux)
+- 133, the hole in the top of a parachute (new to these notes). The vent: early round canopies "lacked a vent at the
+  top or apex", so "the chute violently swayed and oscillated during descent", the air "forming alternating eddies
+  behind the canopy, first on one side and then on the other"; "Adding a vent there produces a vertical stream of air
+  in the middle of the wake", and "Oscillations are dampened and chute descent becomes more stable" (Design in the
+  Classroom, CCNY, © 2004 Georgia Tech Research Corporation); without holes the air "will rush out one side, then
+  another" and the canopy may "twist unpredictably" (Gizmodo, Aug 14 2010; its "without slowing the jumper down" has
+  no figure, and no page gives the vent's size, swing angles or speeds). Leonardo: the drawing is in the Codex
+  Atlanticus, "a pyramid-shaped parachute" in "coated cloth", with his note that a man "will be able to throw himself
+  from any great height without hurting himself" (Britannica's translation), though it is "unlikely that he actually
+  tested his idea" (Britannica); PBS (Secrets of the Dead, Apr 4 2017) says he "is the first to write about the
+  material needed", "cloth made of waxed flax, so that the air doesn't come through", but calls an older design "the
+  oldest known to us"; the US Air Force: "no record is available of it being constructed". The year: DITC says 1495
+  and no other page gives one, so LINEUP's "about 1485" is unconfirmed: a script says "over 500 years ago" and never
+  "the first parachute". The 2000 test: "On June 26, 2000, British balloonist Adrian Nicholas proved da Vinci right",
+  "hoisted to 10,000 feet (3,000 metres) by a hot-air balloon", the parachute "some 185 pounds (84 kg)"; "He slowly
+  and gently floated downward in da Vinci's parachute", then let it go "at 2,000 feet (600 metres)" and landed under
+  "a conventional parachute" (Britannica; Wikipedia says July 2000, so a script says "in 2000"). So LINEUP's "came
+  down safely" reads "floated down gently, then finished the jump under a modern parachute". Wikipedia adds a Swiss
+  jumper, Olivier Vietti-Teppa, who later flew "a modified pyramidal design" (2008, after its FOX News citation, not
+  read). Build-It use (our reading): hook "Most round parachutes have a hole cut in the very top, on purpose.";
+  break1, a canopy full of air has to let it out somewhere: why did early parachutes swing their jumpers like a
+  pendulum?; fixes, the trapped air spilled out one edge, then the other, rocking the canopy; a hole at the top lets
+  a steady stream out of the middle, so the swinging dies down; cloth the air cannot pass through (Leonardo's waxed
+  flax); two more fixes still to find (not on these pages); reveal, the 2000 test of Leonardo's pyramid from 3,000 m,
+  told with the cut-away; line 12, "84 kg" of wood and cloth; tag, Leonardo drew it and left the jumping to someone
+  born about 500 years later (ours), said dry. Jumpers drawn small and faceless; the 2000 jumper unseen (a balloon,
+  the pyramid in the sky).
+  [DITC, CCNY](https://ditc.ccny.cuny.edu/designTasks/parachute/howParaWork/howParWork2.html),
+  [Gizmodo, Aug 14 2010](https://gizmodo.com/5612765/why-do-parachutes-have-holes),
+  [Britannica](https://www.britannica.com/topic/Leonardo-da-Vincis-parachute-1704849),
+  [PBS, Apr 4 2017](https://www.pbs.org/wnet/secrets/leonardo-man-saved-science-leonardo-really-invent-parachute/3479/),
+  [Wikipedia, Adrian Nicholas](https://en.wikipedia.org/wiki/Adrian_Nicholas),
+  [US Air Force, History of Parachutes](https://www.wpafb.af.mil/News/Art/igphoto/2002560261/)
+
+Platform notes (new to these notes)
+- Shorts custom thumbnails, the open questions of the Nov 25 note (line 1662) answered in part (Peggy K's Creator
+  Weekly, Nov 28 2026): "thumbnails do not appear in the Shorts feed"; "YouTube recommends keeping any important text
+  or images in the 2x3 area in the middle of the thumbnail"; "There's no A/B testing (that's only for long-form
+  videos)"; now in the mobile Studio app too ("This option has been available on desktop since July"). Still no size
+  or aspect ratio, and nothing on the channel page or search. Our reading: the covers the YouTube desk puts on Shorts
+  are not seen in the swiping feed, so they count for less than on long videos; keep their words in the middle area.
+  [Peggy K, Nov 28 2026](https://www.peggyktc.com/2026/11/creator-weekly-youtube-live-watch-with.html)
+- Showing sources builds trust in short videos (Nieman Lab, Oct 27 2026, by Julia Angwin, Annie Gilbertson and Rina
+  Palta: Proof News with researchers at Sciences Po, about 2,000 US adults shown short-form news videos at random):
+  "labeling videos did increase trust", most of all a label naming the video's sources "in the description", "a
+  consistent positive effect"; a label on end cards "like a credits reel" was tested too, and text articles gained
+  less ("fewer statistically significant increases"). Build-It use (our reading): our post texts name no sources (none
+  in posts/ or youtube/); a closing "Sources:" line in each YouTube description, from the pages behind the script's
+  facts (LINEUP's "check:" pages), would cost nothing. For the production runs to decide.
+  [Nieman Lab, Oct 27 2026](https://www.niemanlab.org/2026/10/creators-who-show-their-sources-build-trust-survey-finds/)
+- Meta's Edits on desktop "now lets you check your audio for copyright issues" before posting (The Month in Digital,
+  Nov 29 2026; the item has no date of its own): a free check of a build's sound bed before it goes to Reels (ours).
+  [The Month in Digital, Nov 29 2026](https://monthindigital.substack.com/p/november-2026-everything-went-down)
+
+Checked, nothing new
+- Already here: Instagram's Content protection (Nov 17), Buffer's Reels-length study, YouTube's inauthentic-content
+  rule, Instagram for TV; snowmaking and Ski Dubai as a winter build (line 1339).
+- Not for us: TikTok's AI-content detection (in preview; it reads "C2PA watermarking metadata" left by TikTok's own
+  AI tools, CapCut, Dreamina, Pippit and Hypic, and v4 builds are drawn by our own kit) and its Likeness Detection
+  (faces, which our builds never show); Tidal removing "wholly AI-generated tracks" (music; both Peggy K, Nov 28); a
+  Scientific Reports study, "Real people received 67% more positive comments than AI influencers" (The Month in
+  Digital; about virtual influencers, and our channels have no on-screen persona).
+- Trending-sound lists (Virlo's November page, SocialPilot, vidIQ, tokchart) are the kind already here (line 3847)
+  and were not read.
+- Not read: Maketecheasier's garden-hose page (refused), the bananas-for-scale cable cross-section (it moved to
+  another host, not followed), Wikipedia's Contactless smart card page (a redirect, not followed), Alibaba's
+  contactless page (404), SocialBee's YouTube-updates page (server error).
+- Not read yet, for a later run: contrails (still); for 129, phone wallets' tokens, how long a tap takes and the
+  first contactless cards; for 132, a real street with Reuleaux-triangle covers; for 133, two more fixes (the vent's
+  size, what it costs in speed) and the year of Leonardo's drawing.
