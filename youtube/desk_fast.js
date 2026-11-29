@@ -1,6 +1,10 @@
 // The desk's fast calls (Nov 29 2026). Tested on 4 uploads. Three javascript calls per video instead of a page load each.
 // HOW: 1) open studio.youtube.com/channel/<CHANNEL ID>/videos once per channel (a page load forgets window.__U);
-//      2) run this whole file ONCE in that tab with META set to the sheet's raw link on the `uploads` branch;
+//      2) run this whole file ONCE in that tab with META set to the sheet's raw link on the `uploads` branch. Cheapest: one
+//         javascript call that fetches this file by its commit SHA and runs it (tested Nov 29):
+//           const src=await (await fetch('https://raw.githubusercontent.com/Falak-Labs/test/<SHA>/youtube/desk_fast.js')).text();
+//           const AF=Object.getPrototypeOf(async function(){}).constructor;
+//           await new AF(src.replace('uploads/SHEET.json','uploads/<sheet file>')+'\n;return 1')(); window.__U.chan()
 //      3) per video, two tiny calls:   await window.__U.up1('<key>')    then    await window.__U.up2('<key>')
 //         (a full video with "thumb": await window.__U.thumb('<key>') between the two);
 //      4) up2 answers {key, id, date, time, ans}: record it with  python3 scripts/yt_desk.py done <key> <id>.
@@ -30,9 +34,10 @@ U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(3500); const b=
 U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=document.querySelector('ytcp-uploads-dialog');
   const errs=()=>d?Array.from(d.querySelectorAll('.error-short, .error-details')).filter(vis).map(e=>norm(e.innerText)).filter(Boolean):[];
   const tb=d&&d.querySelector('#title-textarea #textbox'); if(errs().length||!tb) throw new Error('refused or no form: '+errs().join(' | '));
-  if(!norm(tb.innerText).includes(KEY.replace(/-/g,' '))&&!norm(tb.innerText).includes(KEY)) throw new Error('dialog is not '+KEY+': '+norm(tb.innerText).slice(0,40));   // Studio titles a new upload after its file name, dashes as spaces
+  const cur=norm(tb.innerText); const fresh=cur.includes(KEY.replace(/-/g,' '))||cur.includes(KEY);   // Studio titles a new upload after its file name, dashes as spaces
+  if(!fresh&&cur!==norm(m.title)) throw new Error('dialog is not '+KEY+': '+cur.slice(0,40));   // already titled = a second try of up2 on the same dialog: the form is not filled again
   const setBox=(sel,txt)=>{ const el=d.querySelector(sel); el.focus(); const s=getSelection(); const r=document.createRange(); r.selectNodeContents(el); s.removeAllRanges(); s.addRange(r); document.execCommand('insertText', false, txt); return el.innerText; };
-  const title=setBox('#title-textarea #textbox', m.title); setBox('#description-textarea #textbox', m.desc);
+  if(fresh){ const title=setBox('#title-textarea #textbox', m.title); setBox('#description-textarea #textbox', m.desc);
   d.querySelector('tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]').click();
   const more=d.querySelector('#toggle-button'); if(more && /more/i.test(more.innerText)) more.click(); await sleep(1500);
   const q=n=>d.querySelector('tp-yt-paper-radio-button[name='+n+']');
@@ -42,9 +47,15 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=do
   const st=n=>q(n).getAttribute('aria-checked'); const lang=norm(d.querySelector('#language-input').innerText);
   if(errs().length) throw new Error('refused: '+errs().join(' | '));
   if(title.trim()!==m.title||st('VIDEO_MADE_FOR_KIDS_NOT_MFK')!=='true'||st('VIDEO_HAS_ALTERED_CONTENT_NO')!=='true'||!lang.includes(m.language)) throw new Error('form not as planned: '+lang);
-  for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800); }
-  d.querySelector('#second-container-expand-button').click(); await sleep(1500);
-  const dp=d.querySelector('ytcp-datetime-picker'); const date=norm(dp.querySelector('#datepicker-trigger').innerText);
+  for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800); } }
+  if(!vis(d.querySelector('ytcp-datetime-picker'))){ d.querySelector('#second-container-expand-button').click(); await sleep(1500); }
+  const dp=d.querySelector('ytcp-datetime-picker'); const trig=dp.querySelector('#datepicker-trigger'); let date=norm(trig.innerText);
+  if(date!==m.date){ trig.click(); await sleep(1500);            // another day than the picker's own (catch-up uploads, Nov 29): type the date
+    const di=Array.from(document.querySelectorAll('ytcp-date-picker input, tp-yt-paper-dialog input, ytcp-popup-container input')).filter(x=>vis(x)&&!x.closest('#time-of-day-container'))[0];
+    if(!di) throw new Error('no date box: '+Array.from(document.querySelectorAll('ytcp-date-picker, #date-picker')).map(x=>x.outerHTML.replace(/\s+/g,' ').slice(0,300)).join(' ## '));
+    di.focus(); di.select(); document.execCommand('insertText', false, m.date); di.dispatchEvent(new Event('input',{bubbles:true})); await sleep(500);
+    for(const t of ['keydown','keypress','keyup']) di.dispatchEvent(new KeyboardEvent(t,{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true}));
+    di.dispatchEvent(new Event('change',{bubbles:true})); await sleep(1500); date=norm(trig.innerText); }
   if(date!==m.date||U.chan()!==m.channel) throw new Error('date or channel: '+date);
   const inp=dp.querySelector('#time-of-day-container input'); inp.focus(); inp.select(); document.execCommand('insertText', false, m.time); inp.dispatchEvent(new Event('input',{bubbles:true})); await sleep(600);
   inp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true})); inp.dispatchEvent(new KeyboardEvent('keyup',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true}));
