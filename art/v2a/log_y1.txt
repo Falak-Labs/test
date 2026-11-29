@@ -1,0 +1,26 @@
+runner: AMD EPYC 9V74 80-Core Processor, 4 threads, 15 GB RAM
+sd.cpp master-1106-532d2c1 built in 330 s -> /home/runner/work/_temp/art/sdcpp-src/build/bin/sd-cli
+model klein4b:
+  klein4b_diffusion: leejet/FLUX.2-klein-4B-GGUF: 4 files: flux-2-klein-4b-Q4_0.gguf, flux-2-klein-4b-Q8_0.gguf
+  klein4b_diffusion: leejet/FLUX.2-klein-4B-GGUF/flux-2-klein-4b-Q8_0.gguf  4.30 GB in 13 s
+  klein4b_llm: unsloth/Qwen3-4B-GGUF: 32 files: Qwen3-4B-BF16.gguf, Qwen3-4B-IQ4_NL.gguf, Qwen3-4B-IQ4_XS.gguf, Qwen3-4B-Q2_K.gguf, Qwen3-4B-Q2_K_L.gguf, Qwen3-4B-Q3_K_M.gguf, Qwen3-4B-Q3_K_S.gguf, Qwen3-4B-Q4_0.gguf, Qwen3-4B-Q4_1.gguf, Qwen3-4B-Q4_K_M.gguf, Qwen3-4B-Q4_K_S.gguf, Qwen3-4B-Q5_K_M.gguf, Qwen3-4B-Q5_K_S.gguf, Qwen3-4B-Q6_K.gguf, Qwen3-4B-Q8_0.gguf, Qwen3-4B-UD-IQ1_M.gguf, Qwen3-4B-UD-IQ1_S.gguf, Qwen3-4B-UD-IQ2_M.gguf, Qwen3-4B-UD-IQ2_XXS.gguf, Qwen3-4B-UD-IQ3_XXS.gguf, Qwen3-4B-UD-Q2_K_XL.gguf, Qwen3-4B-UD-Q3_K_XL.gguf, Qwen3-4B-UD-Q4_K_XL.gguf, Qwen3-4B-UD-Q5_K_XL.gguf, Qwen3-4B-UD-Q6_K_XL.gguf, Qwen3-4B-UD-Q8_K_XL.gguf
+  klein4b_llm: unsloth/Qwen3-4B-GGUF/Qwen3-4B-Q4_K_M.gguf  2.50 GB in 12 s
+  klein4b_vae: Comfy-Org/flux2-klein-4B: 7 files: split_files/diffusion_models/flux-2-klein-4b.safetensors, split_files/diffusion_models/flux-2-klein-base-4b.safetensors, split_files/text_encoders/qwen_3_4b.safetensors, split_files/text_encoders/qwen_3_4b_fp4_flux2.safetensors, split_files/vae/flux2-vae.safetensors
+  klein4b_vae: Comfy-Org/flux2-klein-4B/split_files/vae/flux2-vae.safetensors  0.34 GB in 2 s
+  weights ready in 27 s
+yasmine_a: ok in 1078 s  (768x1024, 4 steps, 0 refs)
+    [I] flux build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:1032
+    [I] loading tensors completed, taking 1.01s (read: 0.89s, memcpy: 0.00s, convert: 0.00s, copy_to_backend: 0.00s) --- model_loader.cpp:1437
+    |============>                                     | 1/4 - 237.76s/it - ETA 11:53[K[I] flux build cached graph cut plan done (taking 2 ms) --- ggml_graph_cut.cpp:1032
+    |=========================>                        | 2/4 - 238.28s/it - ETA 07:56[K
+    |=====================================>            | 3/4 - 238.38s/it - ETA 03:58[K
+    |==================================================| 4/4 - 237.84s/it[K
+    [I] sampling completed, taking 952.38s --- image.cpp:1038
+    [I] generating 1 latent images completed, taking 952.38s --- image.cpp:1050
+    [I] vae build cached graph cut plan done (taking 1 ms) --- ggml_graph_cut.cpp:1032
+    [I] loading tensors completed, taking 0.20s (read: 0.01s, memcpy: 0.00s, convert: 0.05s, copy_to_backend: 0.00s) --- model_loader.cpp:1437
+    [V] computing vae decode graph completed, taking 118.88s --- vae.hpp:386
+    [I] latent 1 decoded, taking 118.88s --- image.cpp:755
+    [I] decode_first_stage completed, taking 118.88s --- image.cpp:759
+    [I] generate_image completed in 1076.93s --- image.cpp:1227
+done: 1 ok, 0 failed []
