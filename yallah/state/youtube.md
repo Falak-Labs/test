@@ -70,3 +70,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: lesson 25 y16KtJsuLok (3:30), 26 AwURjZwmDzs (8:00), 27 durYvnau_Xc (11:00), Day 9 long Eb6TBvZnmRI (7:00)
 - Lesson 27's hard word changed from Ambulance to Emergency: the Moroccan teacher voice could not say "Ambulance" even as a whole word.
 - Studio was left on The Dark Told Me (where it was at the start of the run).
+
+## Nov 28 2026 (night PT run): scheduled for Nov 30 in Studio (Pacific times)
+- ma: lesson 28 Qe2kZ-nsGs8 (5:00), 29 uzWYriC8Nwc (10:30), 30 4lkQ6XXJg7g (13:30), Day 10 long sjQkld3s96A (9:00)
+- pa: lesson 28 4ZxP-2YUny0 (3:30), 29 a64hgh06VQE (8:00), 30 -PH8GCixzJE (11:00), Day 10 long TDNrUDpxVWg (7:00)
+- Lesson 28: both teachers said "Iceland" for Island, fixed with teacher_says "Eyeland".
+- Studio was left on The Dark Told Me (where it was at the start of the run).
