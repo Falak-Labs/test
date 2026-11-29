@@ -5,6 +5,7 @@
   const TL = window.TL, SC = window.SCRIPT, A = window.A, C = window.C, P = A.P, FPS = 30, WD = SC.word, PH = SC.phrases, L = SC.L, NP = PH.length, PA = SC.theme === 'pa', SN = WD.sent;
   const NS = 'http://www.w3.org/2000/svg';
   const E = id => document.getElementById(id);
+  const HK = {};
   const S = E('stage');
   const clamp = (x, a, b) => Math.min(b == null ? 1 : b, Math.max(a == null ? 0 : a, x));
   const lerp = (a, b, u) => a + (b - a) * u;
@@ -315,6 +316,25 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
       o.k = el('g', {}, g); o.k.innerHTML = `<circle r="25" fill="#2BB673"/><path d="${tick}" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>`;
     });
 
+    // hook card: the first seconds, over the teacher: the question as a big word with its trap marked, and a promise to stay
+    const HC = SC.hookcard;
+    if (HC) {
+      const g = el('g', { id: 'gHook' }, S); HK.g = g;
+      HK.dim = el('rect', { x: 0, y: 0, width: 1080, height: 1920, fill: '#0E1B44' }, g);
+      HK.q = el('g', {}, g); arLine(HK.q, { x: 540, y: 520, 'font-size': 104, fill: '#FFD23F' }, HC.q, 900);
+      HK.card = el('g', { filter: 'url(#fSh)' }, g); el('rect', { x: 60, y: 640, width: 960, height: 380, rx: 56, fill: '#FFFBF1' }, HK.card);
+      HK.w = el('text', { x: 540, y: 880, 'font-size': 190, 'text-anchor': 'middle', fill: P.navy, class: 'fat' }, g); HK.w.textContent = HC.word; fit(HK.w, 880);
+      const fs = parseFloat(HK.w.getAttribute('font-size')), i0 = HC.mark[0], i1 = HC.mark[1] - 1;
+      const p0 = HK.w.getStartPositionOfChar(i0), p1 = HK.w.getEndPositionOfChar(i1);
+      HK.mk = el('g', {}, g);
+      el('rect', { x: r2(p0.x - 6), y: r2(880 - fs * .78), width: r2(p1.x - p0.x + 12), height: r2(fs * 1.02), rx: 18, fill: '#E4572E', 'fill-opacity': .22 }, HK.mk);
+      el('path', { d: `M${r2(p0.x - 14)} ${r2(880 - fs * .28)}L${r2(p1.x + 14)} ${r2(880 - fs * .34)}`, stroke: '#E4572E', 'stroke-width': 14, 'stroke-linecap': 'round' }, HK.mk);
+      HK.st = el('g', { filter: 'url(#fSh2)' }, g);
+      el('rect', { x: 150, y: 1090, width: 780, height: 112, rx: 56, fill: '#F2B134' }, HK.st);
+      HK.stt = arLine(HK.st, { x: 540, y: 1166, 'font-size': 64, fill: P.ink }, HC.stay, 700);
+      HK.bar = el('rect', { x: 150, y: 1226, width: 780, height: 14, rx: 7, fill: '#fff', 'fill-opacity': .85 }, g);
+    }
+
     // end card
     const gC = E('gC');
     CC.t = el('g', {}, gC); arLine(CC.t, { x: 540, y: 486, 'font-size': 84, fill: '#fff' }, L.endQ, 760);
@@ -546,6 +566,19 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     } else tf(c.big, zoom(1 + .1 * mouthOf(b, t) + .25 * (1 - eo((t - b.a + .1) / .18)), 540, 1330));
   }
 
+  function hookCard(t) {       // up to the end of the hook's own sentence
+    if (!HK.g) return;
+    const h = BI.h1, end = h.b - .05, v = t < end + .3;
+    show('gHook', v); if (!v) return;
+    const k = pop(t, .05, .4), out = 1 - clamp((t - end) / .3);
+    HK.g.setAttribute('opacity', r2(out));
+    HK.dim.setAttribute('fill-opacity', r2(.62 * clamp(t / .15)));
+    tf(HK.q, `translate(0,${r2(-40 * (1 - eo(t / .35)))})`); op(HK.q, t / .2);
+    tf(HK.card, zoom(k, 540, 830)); tf(HK.w, zoom(k, 540, 830));
+    const m = clamp((t - Math.max(.9, h.a + .5)) / .25);
+    op(HK.mk, m); tf(HK.mk, `translate(${r2(5 * Math.sin(t * 38) * m * (1 - clamp((t - h.a - 1.4) / .5)))},0)`);
+    tf(HK.st, zoom(pop(t, h.a + 1.2, .34) + .001, 540, 1146)); HK.bar.setAttribute('width', r2(780 * clamp(1 - t / Math.max(1, end))));
+  }
   window.renderFrame = function (t) {
     t = clamp(t, 0, TL.dur - 0.0001);
     let sh = SH[SH.length - 1];
@@ -557,6 +590,7 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     else { blueBg(t, sh); (k === 'R' ? drawR : k === 'X' ? drawX : drawC)(t, sh, b); }
     if (carded) card(t, sh, b);
     hud(t, b, k);
+    hookCard(t);
     op('fl', k === 'T' || k === 'K' ? 0 : .5 * (1 - (t - sh.a) / .22));
   };
   window.RENDER_DURATION = TL.dur;

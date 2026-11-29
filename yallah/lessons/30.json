@@ -51,9 +51,9 @@
  "ma": {
   "hook": [
    [
-    "Listen fiha T, walakin 7ta wa7d ma kaynte9ha! Kifach?",
-    "Listen فيها T، ولكن حتى واحد ما كينطقها! كيفاش؟",
-    "Listen has a T, but nobody says it! How do you read it?"
+    "Listen fiha T, walakin 7ta wa7d ma kaynte9ha! Chno s-ser? Bqa 7ta l-akhir!",
+    "Listen فيها T، ولكن حتى واحد ما كينطقها! شنو السر؟ بقا حتى للآخر!",
+    "Listen has a T, but nobody says it! What's the secret? Stay to the end!"
    ]
   ],
   "board": [
@@ -100,14 +100,16 @@
    "ليس",
    "ن"
   ],
-  "mean": "سمع"
+  "mean": "سمع",
+  "hookq": "علاش هاد الحرف ساكت؟",
+  "stay": "بقا حتى للآخر!"
  },
  "pa": {
   "hook": [
    [
-    "Listen fiha T, bas wala 7ada byilfozha! Kif?",
-    "Listen فيها T، بس ولا حدا بيلفظها! كيف؟",
-    "Listen has a T, but nobody says it! How do you read it?"
+    "Listen fiha T, bas wala 7ada byilfozha! Shu es-sirr? Dallak la-akher!",
+    "Listen فيها T، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!",
+    "Listen has a T, but nobody says it! What's the secret? Stay to the end!"
    ]
   ],
   "board": [
@@ -154,6 +156,15 @@
    "ليس",
    "ن"
   ],
-  "mean": "اسمع"
+  "mean": "اسمع",
+  "hookq": "ليش هاد الحرف ساكت؟",
+  "stay": "ضلك للآخر!"
+ },
+ "hookword": {
+  "word": "Listen",
+  "mark": [
+   3,
+   4
+  ]
  }
 }

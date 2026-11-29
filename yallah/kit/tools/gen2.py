@@ -192,7 +192,7 @@ if __name__ == "__main__":
     L, WORD, PH, B = me["L"], me["WORD"], me["PH"], me["B"]
     LINES = groups(ep, loc)["own"]
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
-    out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', '"word":' + J(WORD) + ',', '"phrases":[',
+    out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', '"word":' + J(WORD) + ',', *(['"hookcard":' + J({"word": EP["hookword"]["word"], "mark": EP["hookword"]["mark"], "q": X["hookq"], "stay": X["stay"]}) + ','] if EP.get("hookword") else []), '"phrases":[',
            *[J({"dz": p[0], "ar": p[1], "en": p[2], "who": p[3], "icon": p[4], **p[5]}) + ("," if i < len(PH) - 1 else "") for i, p in enumerate(PH)], '],', '"beats":[',
            *[J(b) + ("," if i < len(B) - 1 else "") for i, b in enumerate(B)], ']};']
     open(f"{page}/script.js", "w", encoding="utf-8").write("\n".join(out) + "\n")
