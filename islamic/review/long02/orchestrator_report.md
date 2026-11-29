@@ -34,6 +34,6 @@
 
 **Length:** 1,154 voiced words: 10:02 at 115 wpm, 10:05 with its extra line breaks. v2 (1,145, 9:57) was already in range, so nothing was cut. Shorts: 2:02 and 2:06.
 
-**Build:** `/home/claude/build/sermon/episodes/long02_make.py` stops on v3 until two lookups change: «إن كنت سوّيت هذا لوجهك» → «سوّيتها عشانك.. ففرّج عني», «وبعدين قال: يا رب» → «وهالرجل.. قال: يا رب». Its card ref is shorter than the approved End card line.
+**Build:** the 09:30 `/home/claude/build/sermon/episodes/long02_make.py` resolves every lookup on v3; its line files and long02.yml equal a fresh build from v3. Its card ref still omits Ibn Umar and «وبعض ألفاظه من البخاري (2215، 2333، 3465، 5974)» (hadith fix 8).
 
 **v3: APPROVED.** `/home/claude/test/islamic/review/long02/script_v3.md`
