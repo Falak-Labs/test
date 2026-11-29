@@ -6,9 +6,9 @@ video:
 # YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
 # targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
 # scripts/yt_desk.py release sm06 after the YouTube uploads. No build run may take any target of this file off hold.
-hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]    # Nov 29: the English TikTok + Instagram posts were released after the YouTube uploads; the Arabic ones wait (Buffer's Arabic allowance: 7 requests until about Dec 10, kept for the builds)
 en:
-  at: "2026-11-27T20:15:00Z"      # 12:15 PT Fri Nov 27; the full video goes public on YouTube at 10:00 PT
+  at: "2026-12-01T05:15:00Z"      # 21:15 PT Mon Nov 30; the full video goes public on YouTube at 15:15 PT (catch-up upload of Nov 29)
   title: "A Hotel Standing in the Open Sea ⚓ Survival Mode: You vs the Sea"
   text: |
     No land. No shortcut. No light. ⚓
