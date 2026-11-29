@@ -49,7 +49,8 @@
   "hook": {
    "ar": "فهمتي شنو گالت؟ 3 د العبارات… وغادي تطلب قهوتك بالإنجليزية!",
    "say": "فهمتي شنو گالت؟ ثلاثة د العبارات… وغادي تطلب قهوتك بالإنجليزية!",
-   "lat": "Fhemti chnou galt? 3 d l-3ibarat… w ghadi ttleb 9ahwtek b l-ingliziya!"
+   "lat": "Fhemti chnou galt? 3 d l-3ibarat… w ghadi ttleb 9ahwtek b l-ingliziya!",
+   "banner": "3 عبارات وصافي!"
   },
   "lines": [
    {
@@ -99,7 +100,8 @@
   "hook": {
    "ar": "فهمت شو حكت؟ 3 عبارات… وبتطلب قهوتك بالإنجليزي!",
    "say": "فهمت شو حكت؟ تلات عبارات… وبتطلب قهوتك بالإنجليزي!",
-   "lat": "Fhimt shu 7akat? 3 3ibarat… w btutlob 2ahwtak bil-inglizi!"
+   "lat": "Fhimt shu 7akat? 3 3ibarat… w btutlob 2ahwtak bil-inglizi!",
+   "banner": "3 عبارات وبس!"
   },
   "lines": [
    {

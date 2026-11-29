@@ -63,6 +63,8 @@ html,body{margin:0;background:#111;overflow:hidden}
 /* your-turn ring */
 #ring{position:absolute;width:200px;height:200px;opacity:0;transform-origin:50% 50%}
 #ring .lab{position:absolute;left:-60px;width:320px;top:206px;text-align:center;font-size:46px;font-weight:800;color:#fff;text-shadow:0 4px 12px rgba(0,0,0,.6)}
+#banner{position:absolute;left:0;top:262px;width:1080px;text-align:center;opacity:0;transform-origin:50% 50%}
+#banner span{display:inline-block;background:var(--yel);color:var(--ink);font-size:70px;font-weight:800;line-height:1.25;padding:10px 44px 14px;border-radius:40px;box-shadow:0 10px 0 rgba(42,28,23,.25),0 20px 40px rgba(0,0,0,.35)}
 /* boards */
 #board{position:absolute;left:56px;top:250px;width:968px;height:452px;border-radius:54px;opacity:0;background:linear-gradient(160deg,#E84853 0,var(--brand) 45%,var(--brand2) 100%);box-shadow:0 14px 0 rgba(0,0,0,.25),0 30px 60px rgba(0,0,0,.4);color:#fff;overflow:hidden;transform-origin:50% 40%}
 #board .inner{position:absolute;inset:0;display:none}
@@ -107,6 +109,7 @@ html,body{margin:0;background:#111;overflow:hidden}
  <div id="end"></div>
  <div id="board"></div>
  <div id="chars"></div>
+ <div id="banner" class="ar"><span></span></div>
  <div id="ring"></div>
  <div id="tick"></div>
  <div id="card"><div id="tail"></div><div id="mine"></div></div>

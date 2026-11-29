@@ -25,7 +25,7 @@ def lesson(lid):
 def situation(L, loc):
     """A real situation: cold open, hook, three sentences (meaning, model, your turn, again), the hard word,
     the cold open again at full speed, two quiz questions, follow."""
-    E, D, C = L["en"], L[loc], COMMON["lines"][loc]
+    E, D, C, LB = L["en"], L[loc], COMMON["lines"][loc], COMMON["labels"][loc]
     B = []
 
     def y(tid, src, mode, common=False, **kw):
@@ -37,8 +37,8 @@ def situation(L, loc):
     def gap(mode, of, **kw):
         B.append(dict(sil="auto", of=of, mode=mode, **kw))
 
-    e("c0", E["cold"], "cold", scene="talk", seg=-1, pre=0.2)
-    y("h1", D["hook"], "hook", scene="talk", seg=-1, pre=0.3)
+    e("c0", E["cold"], "cold", scene="talk", seg=-1, pre=0.2, banner=LB["understood"])
+    y("h1", D["hook"], "hook", scene="talk", seg=-1, pre=0.3, banner=D["hook"].get("banner"))
     for k, (le, ld) in enumerate(zip(E["lines"], D["lines"])):
         y(f"p{k + 1}", ld, "say", scene="talk", seg=k, k=k, pre=0.5, fx="whoosh")
         e(f"e{k + 1}", le["en"], "en", scene="talk", seg=k, k=k, tr=ld["ar"], hot=le.get("hot", []), pre=0.3)
@@ -46,7 +46,7 @@ def situation(L, loc):
         gap("turn", f"e{k + 1}", scene="talk", seg=k, k=k, en=le["en"], tr=ld["ar"], hot=le.get("hot", []), fx="ticks")
         e(f"e{k + 1}", le["en"], "again", scene="talk", seg=k, k=k, tr=ld["ar"], hot=le.get("hot", []), pre=0.12, fx="ding")
         if "mid" in D and le.get("hot"):
-            y("mid", D["mid"], "mid", scene="talk", seg=k, k=k, en=le["en"], hot=le.get("hot", []), pre=0.3)
+            y("mid", D["mid"], "mid", scene="talk", seg=k, k=k, en=le["en"], hot=le.get("hot", []), pre=0.3, banner=LB["careful"])
     W, n = E["word"], len(E["lines"])
     word = dict(full=W["full"], parts=W["parts"], say=W["say"], ar=D.get("word_ar", []), mean=D.get("word_mean", ""), trap=W.get("trap"))
     y("wi", C["wi"], "wintro", common=True, scene="word", seg=n, pre=0.55, fx="whoosh")
@@ -60,7 +60,7 @@ def situation(L, loc):
     y("st", D["sent"], "wtr", scene="word", seg=n, en=E["sent"]["en"], hot=E["sent"].get("hot", []), pre=0.25)
     y("ls", C["ls"], "listen", common=True, scene="talk", seg=n + 1, pre=0.55, fx="whoosh")
     e("c0", E["cold"], "replay", scene="talk", seg=n + 1, tr=D.get("cold_tr", ""), pre=0.3)
-    y("bravo", C["bravo"], "bravo", common=True, scene="talk", seg=n + 1, pre=0.3, fx="tada0")
+    y("bravo", C["bravo"], "bravo", common=True, scene="talk", seg=n + 1, pre=0.3, fx="tada0", banner=LB["bravo"])
     ans = {f"l{k + 1}": (f"e{k + 1}", E["lines"][k]["en"]) for k in range(n)}
     ans["sent"] = ("es", E["sent"]["en"])
     for j, q in enumerate(D["quiz"]):

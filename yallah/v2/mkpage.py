@@ -1,6 +1,6 @@
 """Make the page folder of one v2 Short: the page, its fonts and the pictures this lesson uses.
 usage: python3 mkpage.py <page_dir>      (script.js must already be there: it names the cast, the scene and the icon)
-Pictures: yallah/v2/art/<sprite>/{base,talk,blink}.png (a character), yallah/v2/art/bg/<name>.jpg (a scene)."""
+Pictures: yallah/v2/art/<sprite>/{base,talk1,talk2,blink}.png (a character), yallah/v2/art/bg/<name>.jpg (a scene)."""
 import json, os, shutil, sys
 from PIL import Image
 
@@ -13,7 +13,7 @@ for f in ("index.html", "main.js"):
 shutil.copytree(os.path.join(HERE, "page", "fonts"), f"{page}/fonts", dirs_exist_ok=True)
 os.makedirs(f"{page}/art", exist_ok=True)
 for key, c in S["cast"].items():
-    for part in ("base", "talk", "blink"):
+    for part in ("base", "talk1", "talk2", "blink"):
         src = os.path.join(ART, c["sprite"], part + ".png")
         if os.path.exists(src):
             shutil.copy(src, f"{page}/art/{key}_{part}.png")

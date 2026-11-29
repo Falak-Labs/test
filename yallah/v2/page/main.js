@@ -38,16 +38,16 @@
 
   /* ---------- build the page once ---------- */
   const imgs = [];
-  const img = (src, cls) => { const e = new Image(); e.className = cls || ''; imgs.push(new Promise(r => { e.onload = r; e.onerror = () => { e.style.display = 'none'; r(); }; })); e.src = src; return e; };
+  const img = (src, cls) => { const e = new Image(); e.className = cls || ''; e.ok = true; imgs.push(new Promise(r => { e.onload = r; e.onerror = () => { e.ok = false; e.style.display = 'none'; r(); }; })); e.src = src; return e; };
   const bgimg = $('bgimg'); imgs.push(new Promise(r => { if (bgimg.complete) r(); else { bgimg.onload = r; bgimg.onerror = r; } }));
   const CH = {};
   for (const k of ['Y', 'E']) {
     const d = document.createElement('div'); d.className = 'ch';
-    const talk = img(`art/${k}_talk.png`), blink = img(`art/${k}_blink.png`);
-    d.appendChild(img(`art/${k}_base.png`)); d.appendChild(talk); d.appendChild(blink);
-    talk.style.opacity = 0; blink.style.opacity = 0;
+    const t1 = img(`art/${k}_talk1.png`), t2 = img(`art/${k}_talk2.png`), blink = img(`art/${k}_blink.png`);
+    d.appendChild(img(`art/${k}_base.png`)); d.appendChild(t1); d.appendChild(t2); d.appendChild(blink);
+    t1.style.opacity = 0; t2.style.opacity = 0; blink.style.opacity = 0;
     $('chars').appendChild(d);
-    CH[k] = { d, talk, blink };
+    CH[k] = { d, t1, t2, blink };
   }
 
   // top bar
@@ -171,7 +171,9 @@
       C.d.style.opacity = key === 'E' ? lay.eo.toFixed(3) : 1;
       C.d.style.filter = e < -0.02 ? `brightness(${(1 + 0.2 * e).toFixed(3)}) saturate(${(1 + 0.12 * e).toFixed(3)})` : 'none';
       C.d.style.zIndex = e > 0 ? 3 : 2;
-      C.talk.style.opacity = talking && lvl >= 0.34 ? 1 : 0;
+      const wide = talking && lvl >= 0.62 && C.t2.ok, small = talking && lvl >= 0.3 && !wide;      // three mouths: closed, a little open, wide
+      C.t1.style.opacity = (small && C.t1.ok) || (talking && lvl >= 0.62 && !C.t2.ok && C.t1.ok) ? 1 : 0;
+      C.t2.style.opacity = wide || (small && !C.t1.ok && C.t2.ok) ? 1 : 0;
       C.blink.style.opacity = blinkAt(t, key === 'Y' ? 3.7 : 4.3, key === 'Y' ? 0.9 : 2.3) ? 1 : 0;
     }
 
@@ -214,6 +216,15 @@
       ring.style.transform = `translate(${(lay.rx - 100).toFixed(1)}px,${(lay.ry - 100).toFixed(1)}px) scale(${(lay.rs * (0.9 + 0.1 * back(k / 0.3))).toFixed(4)})`;
       $('rarc').setAttribute('stroke-dashoffset', (502.65 * r).toFixed(2));
     } else ring.style.opacity = 0;
+
+    // a short banner over the heads (the hook in two words)
+    const ban = $('banner');
+    if (b.banner) {
+      if (ban.dataset.t !== b.banner) { ban.dataset.t = b.banner; ban.firstChild.textContent = b.banner; }
+      const q = t - show[i] - 0.08, left = (i + 1 < B.length ? show[i + 1] : TL.dur) - t;
+      ban.style.opacity = Math.min(ease(q / 0.12), ease(left / 0.15)).toFixed(3);
+      ban.style.transform = `rotate(${(-3 + 1.2 * Math.sin(t * 3)).toFixed(2)}deg) scale(${(0.6 + 0.4 * back(q / 0.32)).toFixed(4)})`;
+    } else ban.style.opacity = 0;
 
     // well done: a tick after the model says it again
     const tick = $('tick');
