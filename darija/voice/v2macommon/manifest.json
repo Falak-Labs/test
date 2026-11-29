@@ -15,10 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 56,
+ "requested_characters": 16,
  "recorded_this_run": [
-  "turn2",
-  "cta"
+  "good"
  ],
  "notes": [],
  "lines": [
@@ -93,6 +92,15 @@
    "characters": 43,
    "model": "eleven_v4",
    "seconds": 3.84
+  },
+  {
+   "id": "good",
+   "speaker": "Y",
+   "voice": "C5sH6vPhsC46AKaQmXXJ",
+   "text": "تبارك الله عليك!",
+   "characters": 16,
+   "model": "eleven_v4",
+   "seconds": 1.52
   }
  ]
 }
