@@ -11011,7 +11011,7 @@ Not read
 
 ## 2026-11-30 04:00 PT (hourly runner, cloud run)
 
-Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 18 of 19 pages)
+Builds (two new everyday ideas for v4's TOPICS rule; five web-fetch agents read 22 of 23 pages)
 - A new planes build, "Where does the oxygen in a plane's masks come from?" (no oxygen mask, oxygen generator or
   decompression in LINEUP or these notes). Not a tank: "the majority of transport aircraft use chemical oxygen
   generators to provide emergency oxygen for occupants of the passenger cabin" (SKYbrary, Mar 5 2026), "because of the
@@ -11071,20 +11071,37 @@ Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 
   channels"; time is "divided into 625 microsecond slots, giving 1600 slot boundaries per second" and a new frequency
   "can be selected for each slot", so a script says "up to 1,600 times a second"; adaptive hopping "classifies channels
   as used or unused, excludes channels that are performing poorly and can return them to the usable set when
-  conditions improve", though it "does not guarantee an error-free link" (EverythingRF, Sep 2 2026). Build-It use (our
-  reading): hook "Bluetooth is named after a Viking king who died more than a thousand years ago." (14 words); break1,
-  your earbuds, your phone, the neighbour's speaker and the Wi-Fi all talk on the same small slice of radio: so why
-  does your music not get jammed?; fix, Bluetooth cuts that slice into 79 narrow lanes and jumps lanes up to 1,600
-  times a second, so a clash lasts a blink; break, one Wi-Fi network is as wide as about 20 of those lanes; fix,
-  adaptive hopping marks the busy lanes, skips them and tries them again later; breaks and fixes three and four still
-  to research (how the paired pair agree on the hop order; Low Energy's 40 wider lanes for a watch battery); reveal,
-  a placeholder that stayed because both real names failed; stat "79 LANES, 1,600 JUMPS A SECOND"; tag one light line.
+  conditions improve", though it "does not guarantee an error-free link" (EverythingRF, Sep 2 2026). Adaptive hopping
+  "was introduced in Bluetooth version 1.2, ratified in 2003"; the order "is not random – it is pseudo random", worked
+  out from the address of the "master" device (the phone; "central" in today's wording) and "Bits 1-26 of the clock
+  index" of an "internal 28-bit 3200Hz clock"; with bad channels dropped it keeps "a minimum hop set of 20 channels"
+  and "the same hopping rate, 1600 per second" (Lowe et al., arXiv, Feb 12 2020). Microwave ovens: "both microwave
+  ovens and Wi-Fi operate on the same frequency, 2.4 GHz", ovens "leak quite a bit", and the band's noise comes from
+  routers, "Bluetooth devices, baby monitors, cordless telephones, video senders, and microwave ovens" (Gizmodo, Dec 3
+  2014). Range: "anywhere from more than a kilometer down to less than a meter", because "it depends" on the radio, a
+  power of "0.01 mW" to "100 mW" and obstacles of "glass, wood, metal, or concrete" (the SIG's range page), so a script
+  gives no single range. Build-It use (our reading): hook "Bluetooth is named after a Viking king who died more than a
+  thousand years ago." (14 words); break1, your earbuds, your phone, the neighbour's speaker and the Wi-Fi all talk on
+  the same small slice of radio: so why does your music not get jammed?; fix, Bluetooth cuts that slice into 79 narrow
+  lanes and jumps lanes up to 1,600 times a second, so a clash lasts a blink; break, if the jumps were random, how
+  would the earbuds know where the phone goes next?; fix, the order only looks random: both work it out from the
+  phone's address and its clock, so they land on the same lane together; break, one Wi-Fi network is as wide as about
+  20 of those lanes, and a running microwave oven leaks noise onto the same band; fix, adaptive hopping (since 2003)
+  marks the noisy lanes and skips them, keeping as few as 20 lanes and still 1,600 jumps a second; break, the
+  engineers wanted a proper name, RadioWire or PAN; fix, PAN was everywhere online and RadioWire's trademark check ran
+  late, so the placeholder stayed; reveal, your music never jams because it never stays in one lane long enough to be
+  hit; stat "79 LANES, 1,600 JUMPS A SECOND"; tag one light line (the nickname came from a dead blue-grey tooth). Not
+  found: Low Energy's battery figures and a yearly device count (the SIG's 2026 market dashboard showed no numbers in
+  its page text).
   No logos (the Bluetooth mark included), no faces, and nothing about Harald and the church (religion).
   [Bluetooth SIG, the origin of the name](https://bluetooth.com/about-us/bluetooth-origin/),
   [Mental Floss, Mar 26 2026](https://www.mentalfloss.com/article/91462/bluetooth-name-has-its-roots-viking-history),
   [Snopes](https://www.snopes.com/bluetooth-etymology/),
   [Creative Bloq, Mar 5 2021](https://creativebloq.com/news/bluetooth-logo-secret),
-  [EverythingRF, Sep 2 2026](https://www.everythingrf.com/community/how-bluetooth-avoids-wi-fi-interference-adaptive-frequency-hopping-and-coexistence-explained)
+  [EverythingRF, Sep 2 2026](https://www.everythingrf.com/community/how-bluetooth-avoids-wi-fi-interference-adaptive-frequency-hopping-and-coexistence-explained),
+  [Lowe et al., arXiv, Feb 12 2020](https://arxiv.org/pdf/2002.05126),
+  [Gizmodo, Dec 3 2014](https://gizmodo.com/why-does-your-microwave-oven-mess-with-the-wi-fi-connec-1666117933),
+  [Bluetooth SIG, range](https://www.bluetooth.com/learn-about-bluetooth/key-attributes/range/)
 
 Trends (new numbers; all four pages are vendors' marketing pages)
 - Metricool's own analysis of "6M+ videos" from 375,000+ accounts (Emerson Tyler, Aug 26 2026, updated Nov 26 2026):
@@ -11120,5 +11137,5 @@ Checked, nothing new
 Not read
 - RSC Education's "The science behind emergency oxygen" (paywalled teaser only) and the capitalised Wikipedia URL for
   time of useful consciousness (needed a permission nobody was there to give; the lowercase URL loaded).
-- For a later run: Bluetooth's hop order, the year adaptive hopping came in, its range and microwave ovens on 2.4 GHz
-  (none on the pages read); the FAA AC's TUC table read from the PDF itself.
+- For a later run: Bluetooth Low Energy's battery figures and a yearly device count (the SIG's 2026 market dashboard
+  showed none in its page text); the FAA AC's TUC table read from the PDF itself.
