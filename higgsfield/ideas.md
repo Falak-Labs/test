@@ -10233,3 +10233,135 @@ Not read
   to NHTSA from 1970 and gives no year) and a rescue service's page on laminated side windows; for the breaker idea, a
   maker's trip-time chart (how long the strip takes at twice its rated current) and, if a run wants a second device,
   the RCD that trips on a leak of current to earth.
+
+## 2026-11-29 22:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; ten web-fetch agents read 16 of the 20 pages they were given)
+- A new everyday build for the planes topic, the airplane toilet (not in LINEUP or these notes; LINEUP's retired build
+  10 is the home toilet, a tank and gravity, so this is its version in the sky; cover question "Why is an airplane
+  toilet so loud?"). Why not water: a bowl of water "would splash out every time a little turbulence came along"
+  (HowStuffWorks, "How does the toilet in a commercial airliner work?", undated). Before: "Early commercial aircraft
+  often used chemical recirculation systems (a water tank and a chemical blue solution)", "heavy and smelly" (Airways,
+  Harshdeep Singh, 6/2/25 as printed); "hundreds of gallons of Anotec on every flight", and "the systems were prone to
+  leaking" (Gizmodo, Andrew Tarantola, Oct 23 2012). The leaks: "'Blue ice' refers to waste that somehow escapes the
+  tank", and "at high altitude, any such waste freezes immediately" (PopSci, Tom Hawking, Jul 6 2025); "at least 27
+  wads of 'blue ice' fell from the sky in the United States alone" between 1979 and 2003 (Gizmodo); nothing is let out
+  on purpose: "There is no way to jettison the contents of the lavatories during a flight" (the pilot Patrick Smith in
+  The Telegraph, Oliver Smith, read in Yahoo's copy, updated Nov 4 2018). The fix: "Pressing the flush button opens a
+  valve in the bottom of the bowl, exposing the contents to a pneumatic vacuum" (Gizmodo); "When you go up to high
+  altitude and you're flying fast, the pressure outside the cabin is a lot lower than it is inside" (PopSci, quoting
+  Crossley), so "the air from the higher pressure environment floods into the lower pressure area to create powerful
+  suction" (Islands, Michael Barthelemy, Jul 23 2025). Low down: "On the ground, Crossley says, the system uses a
+  vacuum pump", which "remains in use until the plane reaches an altitude where the atmospheric pressure allows the
+  system to work without it" (PopSci); Boeing's patent says the same, "When the aircraft is below this altitude or on
+  the ground, the vacuum is provided by a blower" (no page read gives the altitude). Who and when: "In 1975, inventor
+  James Kemper patented the modern system" and "In 1982, the apparatus was installed on a plane for the first time"
+  (Islands); "First installed by Boeing in 1982" (Gizmodo; the Telegraph too); but Boeing's own US patent 3,995,328,
+  "Vacuum Toilet System", by Raymond J. Carolan and Bjorn R. Kristoffersen (filed Dec 13 1974, issued Dec 7 1976; its
+  abstract read word for word, the rest in summary), is "A vacuum flush waste diposal [sic] system for aircraft" moved
+  "by the differential pressure acting upon it" that "decreases the weight penalty of conventional gravity drain
+  systems". So a script says "patented in the 1970s, first fitted to an airliner in 1982" and names no one. The rest:
+  "A Teflon-like non-stick coating around the inside of the bowl assists in the transfer" (Gizmodo; the Telegraph:
+  "non-stick coating and vacuum suction"); bends in the pipe, without which the waste "would hit the wall of the tank
+  with considerable force" (PopSci); a tank "at either the front or back of the plane", emptied after landing by
+  "honey wagons" (Islands), whose "lav agents" "pump the onboard tanks' contents into the truck" (Airways). The
+  liquid: "Most vacuum systems flush with just half a gallon (2 liters) of fluid or less", against "1.6 gallons (6
+  liters) for a water-saving toilet and up to 5 gallons (19 liters) for an older toilet" (HowStuffWorks); "a fraction
+  of a gallon" (Gizmodo); a pilot in Airways says "no water is used", so a script says "a small splash, at most a
+  third of a water-saving flush at home". Left out (one page each): Gizmodo's "200-gallon holding tank" and Airways'
+  "up to 50% lighter". The noise: no page read explains it beyond the air that "floods into the lower pressure area"
+  (Islands) and "a slight turbine-like whine" (Airways); our reading: the roar is cabin air rushing through the open
+  valve into the pipe. Build-It use (our reading): hook "That roar when you flush on a plane is not water."; break1, a
+  plane cannot carry a tank of water for every flush, and a bowl of water would slosh out in turbulence: so how do you
+  flush a toilet in the sky?; fix, a tank of blue liquid that went round and round; break, heavy, smelly and leaky,
+  and the leaks froze on the outside into "blue ice"; fix, a valve and a pipe to a tank, and the thin air outside does
+  the pulling; break, on the ground the air outside is not thin; fix, a pump pulls until the plane is high enough;
+  break, waste moving that fast would slam into the tank; fix, bends in the pipe and a non-stick bowl; reveal, the
+  roar is the cabin's air rushing into the pipe, pulled by the sky; stat "2 LITRES" against about 6 for a water-saving
+  toilet; tag one light line. No airline or maker on screen; people small and faceless, or not shown.
+  [PopSci, Jul 6 2025](https://www.popsci.com/science/how-do-airplane-toilets-work/),
+  [Islands, Jul 23 2025](https://www.islands.com/1914247/how-do-airplane-toilets-work/),
+  [The Telegraph via Yahoo, upd. Nov 4 2018](https://www.yahoo.com/lifestyle/really-happens-flush-plane-loo-150000867.html),
+  [Gizmodo, Oct 23 2012](https://gizmodo.com/what-happens-when-you-flush-a-toilet-on-an-airplane-5953877),
+  [Airways, 6/2/25](https://airwaysmag.com/new-post/untold-story-airplane-lavatories),
+  [HowStuffWorks, airliner toilet](https://science.howstuffworks.com/transport/flight/modern/question314.htm),
+  [US 3,995,328](https://patentimages.storage.googleapis.com/10/19/a8/c14be72c4c0988/US3995328.pdf)
+- A new everyday build for the home and food topics, the induction hob (not in LINEUP, episodes.yml or these notes;
+  cover question "Why doesn't an induction hob get hot?"). The coil: "Inside each cooking zone, there's a tightly
+  wound coil of metal", and "an alternating current flows through the coil and produces an invisible, high-frequency,
+  alternating magnetic field"; the mains "alternates at about 50–60Hz" and the hob "boosts this by about 500–1000
+  times (typically to 20–40kHz)" (Explain that Stuff, Chris Woodford, updated Aug 18 2023); "typically ~25-50 kHz"
+  (Wikipedia, "Induction cooker", read in Wikiwand's copy, undated); "roughly 1,000 times higher than that of a wall
+  socket" (HowStuffWorks, "How Induction Cooktops Work", no date, its sources of Oct 2009). So a script says "tens of
+  thousands of times a second". The pan heats itself: "the coil inside an induction cooktop does not itself generate
+  heat"; the field makes "small currents" in the metal, and "The pan itself then acts like a traditional heating coil,
+  resisting those currents" (PBS NOVA, Attabey Rodríguez Benítez, Mar 7 2023); "whirling electrical (eddy) currents
+  inside the pan, turning it into a heater", with "Magnetic hysteresis" helping a little (Explain that Stuff). The
+  glass: "You can put your hand on top of it and you won't feel a thing", and "the cooktop itself can never get any
+  hotter than the pan sitting on top of it" (Explain that Stuff); "The surface of the cooker is heated only by the
+  pot", and in glass ceramic "the heat does not spread far" (Wikipedia). So a script says the glass under a pan gets
+  hot from the pan, never that it stays cold. Which pans: "If a magnet sticks well to the bottom of the pan, it is
+  compatible" (Wikipedia; HowStuffWorks: "If it sticks, you're in business"); "Induction tops typically will not heat
+  copper or aluminum vessels" (Wikipedia); "Glass doesn't conduct electricity so it doesn't work at all" (Explain that
+  Stuff). Safety: "Unless there's a pan on the cooking zone, no heat is produced", and "most will cut the power out
+  automatically if they're left on by mistake or if a pan starts to boil dry" (Explain that Stuff). Speed: "25–50
+  percent faster than other methods" (Explain that Stuff; HowStuffWorks, after Consumer Reports, "than radiant
+  stovetops"). Efficiency, where the pages disagree: "roughly about 85%" of the electricity into the food against
+  "75-80%" for ordinary electric and "32%" for gas (PBS, after Energy Star); "around 85 percent compared to 71
+  percent" (Explain that Stuff); the US Department of Energy's "72.2%" against "71.2% of electric coil units" and
+  "about 40%" for gas, and a 2014 ACEEE test that found ordinary electric higher, "83%" against "77%" (Wikipedia). So
+  a script says only that a gas flame sends much of its heat into the kitchen, where all the pages agree, and gives no
+  figure against ordinary electric. History: "The first patents were issued in the early 1900s" (Wikipedia; BSH's own
+  wiki: "registered in the U.S. at the beginning of the 1900s"); the first show is disputed ("the first commercial
+  models being exhibited at Chicago World's Fair in 1933", BSH's wiki, last edited Aug 21 2023, a maker's page that
+  also calls its own Neff "The front runner in Europe at the time"; "Demonstration stoves were shown by the Frigidaire
+  division of General Motors in the mid-1950s", Wikipedia); the first home range in the US, the "Cool Top Induction
+  Range": "Production began in 1973 and stopped in 1975", "priced at US$1,500 ($11,050 in 2023 dollars)" (Wikipedia).
+  A script says "patents from the early 1900s" and "the first home ones, in the 1970s, cost over ten thousand dollars
+  in today's money", and names no company. Build-It use (our reading): hook "You can put your hand on a switched-on
+  induction hob and feel nothing."; break1, a flame or a red-hot ring heats the pan from outside and warms the kitchen
+  too: so how can a cooker heat the pan but not itself?; fix, a coil of metal wire under the glass; break, a magnet on
+  its own heats nothing; fix, current that flips tens of thousands of times a second makes a magnetic field that flips
+  too; break, aluminium, copper and glass pans stay cold; fix, the fridge-magnet test; break, a hot plate left on is a
+  danger; fix, no pan, no heat, and it cuts out if a pan boils dry; reveal, the heat is made inside the bottom of the
+  pan itself, because the iron fights the swirling currents; stat "25-50 % FASTER"; tag one light line. No brand on
+  screen.
+  [PBS NOVA, Mar 7 2023](https://www.pbs.org/wgbh/nova/article/how-induction-stoves-work/),
+  [Explain that Stuff, upd. Aug 18 2023](https://explainthatstuff.com/induction-cooktops.html),
+  [HowStuffWorks, induction cooktops](https://home.howstuffworks.com/induction-cooktops.htm/printable),
+  [Wikipedia via Wikiwand, Induction cooker](https://wikiwand.com/en/articles/Induction_cooker),
+  [BSH wiki, Aug 21 2023](https://wiki.bsh-group.com/de/wiki/Translations:BSH-Induktionskochfelder/4/en)
+- For the windscreen idea (21:00 entry), the US rule in part: "Federal Motor Vehicle Safety Standard (FMVSS) No. 205,
+  issued by NHTSA in January 1968"; the "High Penetration Resistant" windscreen has been "standard equipment in
+  American-made vehicles since 1966", and "The primary benefit of the HPR design was a large reduction in the more
+  severe facial lacerations and fractures" (NHTSA report DOT HS 808 062, Glenn G. Parsons, Nov 1993, read in a mirror
+  copy; it gives no number for that, and on its own subject, glass-plastic windscreens, it "found no reduction in
+  bleeding (or lacerative) injuries"); today's rule says glazing "must conform to ANSI/SAE Z26.1-1996" (49 CFR
+  571.205, S5.1, Cornell LII), a standard the page does not show. So a script may say "since 1966 American cars have
+  had a windscreen made to stop a head going through it" and gives no injury figure; the first law that asked for
+  laminated glass is still not found.
+  [NHTSA, DOT HS 808 062, Nov 1993](https://corpora.tika.apache.org/base/docs/govdocs1/550/550743.html),
+  [49 CFR 571.205](https://www.law.cornell.edu/cfr/text/49/571.205)
+
+Checked, nothing new
+- Trends: the Shorts searches gave SocialBee's Nov 23 page, Peggy K's Creator Weekly of Nov 28 (custom Shorts
+  thumbnails and TikTok's AI tools, both in the 15:00 entry), Anijam's November page (vendor, here) and HeyOrca's and
+  Taggbox's monthly YouTube lists (not read); the TikTok search gave this month's pages already here (stackinfluence,
+  TT Calculator) and PPC Land's "premier creator partner badge" tied to TikTok One, brands' marketplace (seen as a
+  title only, not for us); a science-explainer search gave PsyPost's study (line 19; Pulse.bot's copy of Mar 30 2026
+  adds nothing), Physics Today, Dazed and arXiv 2601.18218 (all here). TopShorts' "Top Shorts Winners - November 2026"
+  (Nov 29) is a short-film festival's winners list, not YouTube Shorts.
+- Free sources: the free-AI-video search gave the roundups already here (Scrimba, Dreamina, Krea, dev.to/Genra,
+  WaveSpeed, Atlas Cloud, invideo, fast.io, pctechmag) and three vendor roundups not read (HeyGen, Designbeep,
+  PodcastVideos); no new free video window, so the rule stands: pictures only, on the website with the Unlimited
+  switch; no video jobs from Nov 29.
+
+Not read
+- CNN Style's "How an airplane toilet works at 40,000 feet" (its KTVZ copy refuses automated readers), Virgin
+  Atlantic's "Toilet talk" page (it now redirects to a general page), The Conversation's induction piece (refuses
+  automated readers), Wikipedia's "Induction cooking" (the reader needed a permission nobody was there to give;
+  Wikiwand's copy of "Induction cooker" was read instead).
+- For a later run: for the toilet idea, the altitude where the pump stops and a maker's or airline's own words on the
+  noise; for the induction idea, the 1933 fair against the mid-1950s demonstration (a museum or newspaper page); for
+  the windscreen idea, the first law that asked for laminated glass; for the breaker idea, still the trip-time chart
+  and the RCD.
