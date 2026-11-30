@@ -12056,3 +12056,123 @@ Checked, nothing new
 Not read
 - ESPN Africa's "World Cup 1970 - Morocco scare the giants" (the permission request timed out) and WLV's "A history
   of the World Cup in ten objects, part four: the Telstar ball" (page not found).
+
+## 2026-11-30 13:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 16 of 21 pages, Flying's and Nature's
+only in part: Popular Science's 2011 Tampa page gave its index, and PubMed's abstract and the DOI page did not load)
+- A new planes build, "Why do airports repaint their runway numbers?" (the runway number; no runway number, magnetic
+  north, magnetic pole or compass in LINEUP, kit/series or these notes; 124's black box and 135's wings are the other
+  planes builds). The rule: "By FAA rules, runways are numbered according to the points on a compass, from 1–36,
+  reflecting the magnetic compass reading to the nearest 10 degrees and dropping the last digit" (NOAA NCEI, Nov 20
+  2017, updated 2021); "The runway number is the whole number nearest one-tenth the magnetic azimuth of the
+  centerline of the runway, measured clockwise from the magnetic north" (Flying, Jun 28 2023). The other end: "south
+  corresponds to 180 degrees, or 18 in runway terms" (NCEI), so the two ends differ by 18; side by side, "L or R for
+  the left or right runway in a parallel pair" (NCEI). Why it changes: "The magnetic north pole shifts toward Russia
+  at a rate of about 40 miles a year" (NPR, Jan 10 2011); it "moves by around 64 km (40 miles) a year because of
+  changes within the Earth's core" (phys.org, Jan 2011); "drifting toward Siberia at an irregular speed", and
+  "Magnetic shifts happen faster the closer to the poles you go" (NCEI); the World Magnetic Model is made by NCEI and
+  the British Geological Survey "every five years" and the FAA names runways from it (NCEI). Tampa, January 2011: the
+  main runway, "designated 18R/36L", became 19R/1L and was "closed until January 13th"; "Over 100 sign panels and 40
+  signs will need to be changed, along with painted signs on the runways"; an FAA spokesman: "absolutely no effect
+  on passenger safety" (phys.org and NPR, Jan 2011); the reason, to "match the new readings on cockpit compasses" (NPR). Cork, Apr 26
+  2018: "The 2.1km strip, which was designated Runway 17/35 in 1961, is now Runway 16/34"; the work was "set in
+  motion two years ago" with "updating of pilot charts and airport directories, along with briefings to air-traffic
+  controllers"; the painting began "as soon as the final flight landed" and was done "in time for the first
+  departure this morning at 6am"; the next change is "due in 2068" (Irish Times). Others: Fairbanks "renamed runway
+  1L-19R to 2L-20R in 2009" (NCEI), Stansted's 23/05 became 22/04 in 2009 (phys.org), Austin's 17L/35R was to become
+  18L/36R (The Drive, Sep 18 2020). Build-It use (our reading): hook "Airports repaint their runway numbers because
+  the North Pole moves." (10 words); break1, from the air every strip of concrete looks the same; fix, the number is
+  the compass direction with the last zero dropped, 27 points to 270 degrees; break, a runway has two ends; fix, the
+  other end is 18 apart, so one strip is 09 and 27; break, two runways side by side point the same way; fix, L and R;
+  break, the compass follows magnetic north, and magnetic north drifts about 40 miles (64 km) a year toward Siberia;
+  fix, when the drift is big enough the runway gets a new number, new paint, new signs and new charts; reveal, Cork
+  in April 2018, painted overnight between the last landing and the 6 am departure, 17/35 to 16/34 (or Tampa's main
+  runway closed in January 2011 to become 19R/1L); stat "40 MILES A YEAR" (or "64 KM A YEAR"); line 13, Cork's next
+  repaint is due in 2068; tag one light line (ours: a pilot tapping a compass that points a few degrees off). A
+  made-up airport, painters from behind, no airline liveries, logos or real charts. Care: the trigger differs, "more
+  than three degrees" (FAA's Bergen in phys.org) against FAA Order 8260's "within 1 degree, plus or minus" (NCEI), so
+  a script says only "when the drift is big enough"; no page gives Tampa's cost or why there is a 36 and no 0, so
+  neither goes in; The Drive ties a wrong-runway line-up to a fatal 2006 crash: kept out. For Kef Tenbeni, no
+  renumbering in the Arab world was searched this hour.
+  [NOAA NCEI](https://www.ncei.noaa.gov/news/airport-runway-names-shift-magnetic-field),
+  [NPR, Jan 10 2011](https://www.npr.org/sections/talk/2011/01/10/132811432/airport-runways-shift-with-the-magnetic-north-pole),
+  [phys.org, Jan 2011](https://phys.org/news/2011-01-tampa-airport-runways-renumbered-due.amp),
+  [Irish Times, Apr 26 2018](https://www.irishtimes.com/business/transport-and-tourism/pulling-power-cork-runway-renamed-as-earth-s-poles-shift-1.3475393),
+  [Flying, Jun 28 2023](https://flyingmag.com/why-do-runways-get-renumbered),
+  [The Drive, Sep 18 2020](https://www.thedrive.com/news/36549/airports-have-to-change-runway-names-when-magnetic-north-moves)
+- A new cars build, "Why does your car's indicator click?" (the turn signal; no indicator, flasher, blinker or turn
+  signal in LINEUP, kit/series or these notes). The old flasher: "a bi-metallic spring would heat up as soon as you
+  activated the turn signal", the two metals having "different thermal expansion coefficients", and "That bi-metallic
+  spring bending as it heats up and cools down to touch the two different contacts is what creates the clicky noise"
+  (Jalopnik, Mar 17 2017); "The core of this switch includes a resistor that heats up when current flows through
+  it" and "the clicking noise you hear is just this bimetallic spring snapping back and forth" (Today I Found Out,
+  Apr 2 2015). A dead bulb: with the old flasher "the flash rate of your blinkers will slow down" (TIFO), while an
+  electronic one is "designed so that when a light bulb is out, the other one blinks at twice the normal speed" (USC
+  Illumin, Dec 10 2014). Then: "an electronic style flasher, which uses a little chip to send a pulse to a relay";
+  today "The sound is sometimes simulated through speakers, and sometimes there's a relay under the dash" (Jalopnik);
+  "it's actually just being broadcast through the vehicle's audio system" (Mental Floss, Jul 4 2019); "a digital
+  recording played in time with the actual light pulse" (EngineerFix, Jan 6 2026). Why keep it: the click "wasn't
+  intentional, but rather a mechanical byproduct of the mechanism" (SlashGear, Apr 28 2025); "The ticking sound acts
+  as a reminder for the driver that the signal is on" (USC); "drivers might be unsettled if they heard nothing after
+  activating their blinkers" (Mental Floss). History: "In 1909, a British man named Percy Douglas-Hamilton patented a
+  set of mechanical hands" (USC); "The first modern directional signal was patented in 1925 by Edgar A. Walz, Jr."
+  and "in 1939, the U.S. automaker Buick first introduced the 'Flash–Way Directional Signal'" (TIFO); "Other car
+  manufacturers followed Buick after they added the self-canceling mechanism" (USC); "The Society of Automotive
+  Engineers, in 1965, established that the car turn signal frequency should be between 60-120 flashes per minute"
+  (USC). Build-It use (our reading): hook "The click of your car's indicator is a recording." (9 words); break1, an
+  arm out of the window is useless in rain and at night; fix, a flashing lamp (1939); break, what switches a lamp on
+  and off 60 to 120 times a minute with no computer?; fix, a strip of two metals that heats, bends away from the
+  contact, cools and springs back, and snaps every time: that snap is the click; break, a bulb burns out and nobody
+  outside sees your turn; fix, the blink speed changes, a warning inside the car (an electronic flasher doubles it on
+  purpose); break, chips and LED lamps make no sound, so drivers forget the signal on; fix, the car plays the click
+  through a speaker, in time with the lamp; reveal, the click was an accident of the metal strip, and people missed
+  it so much it is now a recording; stat "60-120 FLASHES A MINUTE" (or "1939"); tag one light line (ours: the car
+  ahead with its indicator ticking for the whole motorway). A made-up car, no badges or logos, a cutaway of the
+  flasher drawn plain. Care: the pages differ on which way the strip moves (heat opens the contact in one, cooling in
+  another), so a script says only "heats, bends and springs back"; USC gives both "slower" (old) and "twice the
+  normal speed" (electronic) for a dead bulb, so a script names the electronic warning only; no page says a law
+  requires the sound, so never "by law"; Joseph Bell's flasher patent is dated only "the late 30's" (USC), so no Bell.
+  [Jalopnik, Mar 17 2017](https://jalopnik.com/heres-why-your-turn-signals-make-that-clicking-noise-1793380845),
+  [Today I Found Out, Apr 2 2015](https://www.todayifoundout.com/?p=40064),
+  [USC Illumin](https://illumin.usc.edu/car-turns-signals-why-they-blink-make-sounds-and-look-a-certain-way/),
+  [Mental Floss, Jul 4 2019](https://mentalfloss.com/article/587091/reason-why-your-cars-turn-signal-makes-clicking-sound),
+  [SlashGear, Apr 28 2025](https://www.slashgear.com/1840909/turn-signals-clicking-sound-reason/),
+  [EngineerFix, Jan 6 2026](https://engineerfix.com/why-cant-i-hear-my-turn-signal/)
+
+Trends and formats (new to these notes)
+- Shorts and the long video: Upfluence's study of "250 prominent creators" (100,000+ subscribers, videos to Dec 31
+  2023) found "a mean decrease per channel in long form content views by 743,589 since the first Shorts video
+  published on those respective channels" (p = 0.011), significant for the 179 long-form-first channels and the band
+  over 5 million subscribers, not for the 71 Shorts-first ones; likes and comments showed no significant drop; a
+  before-and-after comparison with no control group, so it cannot show cause (Rajendran, Creusy and Garnes,
+  arXiv 2402.18208v2, Apr 8 2024). For us (our reading): Build-It is Shorts-first, the group with no significant
+  drop, so nothing changes for the 4-minute show; worth watching if the long videos stall.
+  [arXiv 2402.18208](https://arxiv.org/pdf/2402.18208)
+- A Zaragoza conference paper (Villares and Vivas Peraza, AEDEAN, Nov 18-20 2026, on Zenodo Nov 21 2026) studied six
+  student science shorts and reports, as preliminary, "enhanced scientific communication for non-specialist audiences
+  through the strategic deployment of multimodal resources (i.e., images, voice, editing and body language)": too
+  small to steer anything. [Zenodo 24417347](https://zenodo.org/records/24417347)
+- Leads for a later run: Bunquin and Cohen, "When scientists 'Tok: Memetic communication and scientific information
+  engagement in short video-based social media" (Public Understanding of Science, 2026; PubMed 42533308; the abstract
+  did not load this hour), and Moran-Alvarez's short-video tips for scientists (Lab Animal 55, Nov 16 2026; only the
+  abstract is free).
+- Kef Tenbeni's calendar: the AFC Asian Cup 2027 is in Saudi Arabia "from January 7 to February 5, 2027" (Asharq
+  Al-Awsat, Jan 7 2025), "24 national teams competing in 51 matches across eight stadiums in Riyadh, Jeddah, and
+  Al-Khobar", the opening match and the final at King Fahd Sports City Stadium in Riyadh, "approximately 72,000
+  spectators" (Malay Mail, Oct 27 2026; Wikipedia: 70,000 after renovation), and a new 45,000-seat Aramco Stadium in
+  Khobar (Wikipedia). For us (our reading): football builds (121's offside robot, the ball, the 05:00 and 12:00
+  entries) could post in the first week of January for the Arabic channel; no page read gives a stadium's roof or
+  cooling, so no stadium build from these pages.
+  [Malay Mail, Oct 27 2026](https://www.malaymail.com/news/sports/2026/10/27/afc-asian-cup-2027-match-schedule-finalised-kickoff-times-and-venues-confirmed/240806),
+  [Asharq Al-Awsat](https://english.aawsat.com/sports/5098830-afc-asian-cup-saudi-arabia-2027-dates-and-venues-announced),
+  [Wikipedia, 2027 AFC Asian Cup](https://en.wikipedia.org/wiki/2027_AFC_Asian_Cup)
+
+Checked, nothing new
+- Cyber Monday AI video searches gave pages already here (Pixazo and BytePlus's 2025 toolkit, cybernews, DIY AI,
+  mootion, Pixara, invideo's offers page), and Higgsfield's own sale pages (zplatform, dio.me, mydealz, the 11.11
+  deals, New Unlimited, the plan-change posts) are here too: no new free video window, so pictures only and no video
+  jobs. TikTok's STEM feed pages are 2023-2025; Year on TikTok 2026 is still not out (TikTok Next 2026 only); the
+  free stock lists (Coverr, TechRadar, Wyzowl, Colorlib, Swarmify, Vecteezy, Picsart) and Made on YouTube 2026 are
+  here. New as titles only, not read: Autodesk's "Free AI Video Generation With Flow Studio" and basantkshaw's "Best
+  Free AI Video Generator November 2026" list.
