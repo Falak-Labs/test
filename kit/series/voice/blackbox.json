@@ -1,0 +1,1078 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.693,
+ "words": 191,
+ "words_per_sec": 2.78,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.505,
+   "text": "The black box on every airliner is not black. It is bright orange.",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.064
+    },
+    {
+     "w": "black",
+     "start": 0.144,
+     "end": 0.384
+    },
+    {
+     "w": "box",
+     "start": 0.464,
+     "end": 0.704
+    },
+    {
+     "w": "on",
+     "start": 0.784,
+     "end": 0.864
+    },
+    {
+     "w": "every",
+     "start": 0.944,
+     "end": 1.264
+    },
+    {
+     "w": "airliner",
+     "start": 1.344,
+     "end": 1.904
+    },
+    {
+     "w": "is",
+     "start": 2.024,
+     "end": 2.144
+    },
+    {
+     "w": "not",
+     "start": 2.224,
+     "end": 2.464
+    },
+    {
+     "w": "black.",
+     "start": 2.544,
+     "end": 3.184
+    },
+    {
+     "w": "It",
+     "start": 3.224,
+     "end": 3.264
+    },
+    {
+     "w": "is",
+     "start": 3.344,
+     "end": 3.424
+    },
+    {
+     "w": "bright",
+     "start": 3.504,
+     "end": 3.824
+    },
+    {
+     "w": "orange.",
+     "start": 3.904,
+     "end": 4.704
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.855,
+   "end": 9.292,
+   "text": "After an accident, it holds the answers. So why paint it orange?",
+   "words": [
+    {
+     "w": "After",
+     "start": 4.855,
+     "end": 5.113
+    },
+    {
+     "w": "an",
+     "start": 5.193,
+     "end": 5.273
+    },
+    {
+     "w": "accident,",
+     "start": 5.353,
+     "end": 6.073
+    },
+    {
+     "w": "it",
+     "start": 6.153,
+     "end": 6.233
+    },
+    {
+     "w": "holds",
+     "start": 6.353,
+     "end": 6.473
+    },
+    {
+     "w": "the",
+     "start": 6.553,
+     "end": 6.593
+    },
+    {
+     "w": "answers.",
+     "start": 6.633,
+     "end": 7.335
+    },
+    {
+     "w": "So",
+     "start": 7.543,
+     "end": 7.783
+    },
+    {
+     "w": "why",
+     "start": 8.023,
+     "end": 8.263
+    },
+    {
+     "w": "paint",
+     "start": 8.343,
+     "end": 8.503
+    },
+    {
+     "w": "it",
+     "start": 8.583,
+     "end": 8.663
+    },
+    {
+     "w": "orange?",
+     "start": 8.743,
+     "end": 9.463
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.642,
+   "end": 13.647,
+   "text": "It sits in the tail, because the tail usually takes the least damage.",
+   "words": [
+    {
+     "w": "It",
+     "start": 9.642,
+     "end": 9.772
+    },
+    {
+     "w": "sits",
+     "start": 9.852,
+     "end": 10.012
+    },
+    {
+     "w": "in",
+     "start": 10.092,
+     "end": 10.132
+    },
+    {
+     "w": "the",
+     "start": 10.172,
+     "end": 10.252
+    },
+    {
+     "w": "tail,",
+     "start": 10.332,
+     "end": 10.892
+    },
+    {
+     "w": "because",
+     "start": 11.012,
+     "end": 11.132
+    },
+    {
+     "w": "the",
+     "start": 11.212,
+     "end": 11.292
+    },
+    {
+     "w": "tail",
+     "start": 11.372,
+     "end": 11.692
+    },
+    {
+     "w": "usually",
+     "start": 11.852,
+     "end": 12.252
+    },
+    {
+     "w": "takes",
+     "start": 12.372,
+     "end": 12.492
+    },
+    {
+     "w": "the",
+     "start": 12.532,
+     "end": 12.572
+    },
+    {
+     "w": "least",
+     "start": 12.732,
+     "end": 12.972
+    },
+    {
+     "w": "damage.",
+     "start": 13.052,
+     "end": 13.772
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.997,
+   "end": 17.617,
+   "text": "But a crash still hits it with thousands of times its own weight.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.997,
+     "end": 14.114
+    },
+    {
+     "w": "a",
+     "start": 14.154,
+     "end": 14.194
+    },
+    {
+     "w": "crash",
+     "start": 14.274,
+     "end": 14.594
+    },
+    {
+     "w": "still",
+     "start": 14.674,
+     "end": 14.994
+    },
+    {
+     "w": "hits",
+     "start": 15.074,
+     "end": 15.314
+    },
+    {
+     "w": "it",
+     "start": 15.394,
+     "end": 15.474
+    },
+    {
+     "w": "with",
+     "start": 15.594,
+     "end": 15.714
+    },
+    {
+     "w": "thousands",
+     "start": 15.794,
+     "end": 16.274
+    },
+    {
+     "w": "of",
+     "start": 16.354,
+     "end": 16.434
+    },
+    {
+     "w": "times",
+     "start": 16.594,
+     "end": 16.754
+    },
+    {
+     "w": "its",
+     "start": 16.834,
+     "end": 16.914
+    },
+    {
+     "w": "own",
+     "start": 16.994,
+     "end": 17.154
+    },
+    {
+     "w": "weight.",
+     "start": 17.354,
+     "end": 17.794
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.967,
+   "end": 23.023,
+   "text": "So its memory chips sit inside steel armor, tested by firing it from a cannon.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.967,
+     "end": 18.127
+    },
+    {
+     "w": "its",
+     "start": 18.247,
+     "end": 18.367
+    },
+    {
+     "w": "memory",
+     "start": 18.527,
+     "end": 18.687
+    },
+    {
+     "w": "chips",
+     "start": 18.767,
+     "end": 19.087
+    },
+    {
+     "w": "sit",
+     "start": 19.167,
+     "end": 19.327
+    },
+    {
+     "w": "inside",
+     "start": 19.407,
+     "end": 19.807
+    },
+    {
+     "w": "steel",
+     "start": 19.887,
+     "end": 20.207
+    },
+    {
+     "w": "armor,",
+     "start": 20.367,
+     "end": 20.977
+    },
+    {
+     "w": "tested",
+     "start": 21.177,
+     "end": 21.377
+    },
+    {
+     "w": "by",
+     "start": 21.457,
+     "end": 21.617
+    },
+    {
+     "w": "firing",
+     "start": 21.697,
+     "end": 22.017
+    },
+    {
+     "w": "it",
+     "start": 22.097,
+     "end": 22.177
+    },
+    {
+     "w": "from",
+     "start": 22.257,
+     "end": 22.337
+    },
+    {
+     "w": "a",
+     "start": 22.377,
+     "end": 22.417
+    },
+    {
+     "w": "cannon.",
+     "start": 22.497,
+     "end": 23.217
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.373,
+   "end": 27.621,
+   "text": "Then comes the fire. Burning jet fuel can get as hot as lava.",
+   "words": [
+    {
+     "w": "Then",
+     "start": 23.373,
+     "end": 23.693
+    },
+    {
+     "w": "comes",
+     "start": 23.853,
+     "end": 24.093
+    },
+    {
+     "w": "the",
+     "start": 24.134,
+     "end": 24.173
+    },
+    {
+     "w": "fire.",
+     "start": 24.333,
+     "end": 24.884
+    },
+    {
+     "w": "Burning",
+     "start": 25.063,
+     "end": 25.383
+    },
+    {
+     "w": "jet",
+     "start": 25.463,
+     "end": 25.623
+    },
+    {
+     "w": "fuel",
+     "start": 25.703,
+     "end": 25.943
+    },
+    {
+     "w": "can",
+     "start": 26.023,
+     "end": 26.103
+    },
+    {
+     "w": "get",
+     "start": 26.183,
+     "end": 26.263
+    },
+    {
+     "w": "as",
+     "start": 26.343,
+     "end": 26.423
+    },
+    {
+     "w": "hot",
+     "start": 26.503,
+     "end": 26.743
+    },
+    {
+     "w": "as",
+     "start": 26.823,
+     "end": 26.903
+    },
+    {
+     "w": "lava.",
+     "start": 27.063,
+     "end": 27.783
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 27.971,
+   "end": 32.513,
+   "text": "So a thick layer keeps the heat out, like a thermos, for a whole hour.",
+   "words": [
+    {
+     "w": "So",
+     "start": 27.971,
+     "end": 28.196
+    },
+    {
+     "w": "a",
+     "start": 28.356,
+     "end": 28.476
+    },
+    {
+     "w": "thick",
+     "start": 28.596,
+     "end": 28.756
+    },
+    {
+     "w": "layer",
+     "start": 28.836,
+     "end": 29.076
+    },
+    {
+     "w": "keeps",
+     "start": 29.156,
+     "end": 29.396
+    },
+    {
+     "w": "the",
+     "start": 29.436,
+     "end": 29.476
+    },
+    {
+     "w": "heat",
+     "start": 29.556,
+     "end": 29.716
+    },
+    {
+     "w": "out,",
+     "start": 29.796,
+     "end": 30.196
+    },
+    {
+     "w": "like",
+     "start": 30.276,
+     "end": 30.356
+    },
+    {
+     "w": "a",
+     "start": 30.409,
+     "end": 30.463
+    },
+    {
+     "w": "thermos,",
+     "start": 30.516,
+     "end": 31.156
+    },
+    {
+     "w": "for",
+     "start": 31.236,
+     "end": 31.316
+    },
+    {
+     "w": "a",
+     "start": 31.356,
+     "end": 31.396
+    },
+    {
+     "w": "whole",
+     "start": 31.556,
+     "end": 31.796
+    },
+    {
+     "w": "hour.",
+     "start": 31.956,
+     "end": 32.676
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.863,
+   "end": 36.446,
+   "text": "And if the plane goes down at sea, the box sinks out of sight.",
+   "words": [
+    {
+     "w": "And",
+     "start": 32.863,
+     "end": 32.967
+    },
+    {
+     "w": "if",
+     "start": 33.007,
+     "end": 33.047
+    },
+    {
+     "w": "the",
+     "start": 33.127,
+     "end": 33.207
+    },
+    {
+     "w": "plane",
+     "start": 33.327,
+     "end": 33.447
+    },
+    {
+     "w": "goes",
+     "start": 33.527,
+     "end": 33.687
+    },
+    {
+     "w": "down",
+     "start": 33.767,
+     "end": 33.927
+    },
+    {
+     "w": "at",
+     "start": 34.007,
+     "end": 34.087
+    },
+    {
+     "w": "sea,",
+     "start": 34.167,
+     "end": 34.797
+    },
+    {
+     "w": "the",
+     "start": 34.837,
+     "end": 34.877
+    },
+    {
+     "w": "box",
+     "start": 34.957,
+     "end": 35.357
+    },
+    {
+     "w": "sinks",
+     "start": 35.397,
+     "end": 35.677
+    },
+    {
+     "w": "out",
+     "start": 35.757,
+     "end": 35.837
+    },
+    {
+     "w": "of",
+     "start": 35.917,
+     "end": 35.997
+    },
+    {
+     "w": "sight.",
+     "start": 36.077,
+     "end": 36.637
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 36.796,
+   "end": 41.318,
+   "text": "So a small beacon wakes up in water and beeps every second for a month.",
+   "words": [
+    {
+     "w": "So",
+     "start": 36.796,
+     "end": 37.024
+    },
+    {
+     "w": "a",
+     "start": 37.264,
+     "end": 37.304
+    },
+    {
+     "w": "small",
+     "start": 37.344,
+     "end": 37.584
+    },
+    {
+     "w": "beacon",
+     "start": 37.664,
+     "end": 38.064
+    },
+    {
+     "w": "wakes",
+     "start": 38.144,
+     "end": 38.384
+    },
+    {
+     "w": "up",
+     "start": 38.464,
+     "end": 38.544
+    },
+    {
+     "w": "in",
+     "start": 38.584,
+     "end": 38.624
+    },
+    {
+     "w": "water",
+     "start": 38.704,
+     "end": 39.104
+    },
+    {
+     "w": "and",
+     "start": 39.184,
+     "end": 39.344
+    },
+    {
+     "w": "beeps",
+     "start": 39.384,
+     "end": 39.744
+    },
+    {
+     "w": "every",
+     "start": 39.824,
+     "end": 40.064
+    },
+    {
+     "w": "second",
+     "start": 40.144,
+     "end": 40.544
+    },
+    {
+     "w": "for",
+     "start": 40.624,
+     "end": 40.704
+    },
+    {
+     "w": "a",
+     "start": 40.784,
+     "end": 40.864
+    },
+    {
+     "w": "month.",
+     "start": 41.064,
+     "end": 41.504
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 41.668,
+   "end": 46.297,
+   "text": "Follow along, because next we are building a touchscreen that feels your finger.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 41.668,
+     "end": 41.977
+    },
+    {
+     "w": "along,",
+     "start": 42.217,
+     "end": 42.617
+    },
+    {
+     "w": "because",
+     "start": 42.777,
+     "end": 42.937
+    },
+    {
+     "w": "next",
+     "start": 43.017,
+     "end": 43.417
+    },
+    {
+     "w": "we",
+     "start": 43.497,
+     "end": 43.577
+    },
+    {
+     "w": "are",
+     "start": 43.657,
+     "end": 43.737
+    },
+    {
+     "w": "building",
+     "start": 43.897,
+     "end": 44.057
+    },
+    {
+     "w": "a",
+     "start": 44.137,
+     "end": 44.217
+    },
+    {
+     "w": "touchscreen",
+     "start": 44.377,
+     "end": 44.857
+    },
+    {
+     "w": "that",
+     "start": 44.937,
+     "end": 45.017
+    },
+    {
+     "w": "feels",
+     "start": 45.257,
+     "end": 45.577
+    },
+    {
+     "w": "your",
+     "start": 45.697,
+     "end": 45.817
+    },
+    {
+     "w": "finger.",
+     "start": 46.017,
+     "end": 46.457
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.647,
+   "end": 52.195,
+   "text": "So searchers can find it fast. In black, burnt wreckage, bright orange stands out.",
+   "words": [
+    {
+     "w": "So",
+     "start": 46.647,
+     "end": 46.807
+    },
+    {
+     "w": "searchers",
+     "start": 46.887,
+     "end": 47.287
+    },
+    {
+     "w": "can",
+     "start": 47.367,
+     "end": 47.447
+    },
+    {
+     "w": "find",
+     "start": 47.527,
+     "end": 47.687
+    },
+    {
+     "w": "it",
+     "start": 47.767,
+     "end": 47.847
+    },
+    {
+     "w": "fast.",
+     "start": 47.927,
+     "end": 48.557
+    },
+    {
+     "w": "In",
+     "start": 48.677,
+     "end": 48.757
+    },
+    {
+     "w": "black,",
+     "start": 48.837,
+     "end": 49.477
+    },
+    {
+     "w": "burnt",
+     "start": 49.557,
+     "end": 49.797
+    },
+    {
+     "w": "wreckage,",
+     "start": 49.877,
+     "end": 50.597
+    },
+    {
+     "w": "bright",
+     "start": 50.677,
+     "end": 50.917
+    },
+    {
+     "w": "orange",
+     "start": 50.997,
+     "end": 51.397
+    },
+    {
+     "w": "stands",
+     "start": 51.477,
+     "end": 51.797
+    },
+    {
+     "w": "out.",
+     "start": 51.877,
+     "end": 52.357
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 52.545,
+   "end": 59.704,
+   "text": "An Australian scientist, David Warren, built the first one in the 1950s, after jet crashes nobody could explain.",
+   "words": [
+    {
+     "w": "An",
+     "start": 52.545,
+     "end": 52.66
+    },
+    {
+     "w": "Australian",
+     "start": 52.94,
+     "end": 53.22
+    },
+    {
+     "w": "scientist,",
+     "start": 53.3,
+     "end": 54.1
+    },
+    {
+     "w": "David",
+     "start": 54.18,
+     "end": 54.42
+    },
+    {
+     "w": "Warren,",
+     "start": 54.5,
+     "end": 55.06
+    },
+    {
+     "w": "built",
+     "start": 55.18,
+     "end": 55.3
+    },
+    {
+     "w": "the",
+     "start": 55.38,
+     "end": 55.46
+    },
+    {
+     "w": "first",
+     "start": 55.58,
+     "end": 55.7
+    },
+    {
+     "w": "one",
+     "start": 55.78,
+     "end": 55.94
+    },
+    {
+     "w": "in",
+     "start": 55.98,
+     "end": 56.02
+    },
+    {
+     "w": "the",
+     "start": 56.06,
+     "end": 56.1
+    },
+    {
+     "w": "1950s,",
+     "start": 56.18,
+     "end": 57.3
+    },
+    {
+     "w": "after",
+     "start": 57.42,
+     "end": 57.54
+    },
+    {
+     "w": "jet",
+     "start": 57.7,
+     "end": 57.86
+    },
+    {
+     "w": "crashes",
+     "start": 57.94,
+     "end": 58.42
+    },
+    {
+     "w": "nobody",
+     "start": 58.5,
+     "end": 58.82
+    },
+    {
+     "w": "could",
+     "start": 58.9,
+     "end": 58.98
+    },
+    {
+     "w": "explain.",
+     "start": 59.06,
+     "end": 59.86
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 60.054,
+   "end": 63.821,
+   "text": "And congrats, you just built an airplane's black box yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 60.054,
+     "end": 60.214
+    },
+    {
+     "w": "congrats,",
+     "start": 60.294,
+     "end": 61.174
+    },
+    {
+     "w": "you",
+     "start": 61.254,
+     "end": 61.414
+    },
+    {
+     "w": "just",
+     "start": 61.494,
+     "end": 61.574
+    },
+    {
+     "w": "built",
+     "start": 61.654,
+     "end": 61.814
+    },
+    {
+     "w": "an",
+     "start": 61.894,
+     "end": 61.974
+    },
+    {
+     "w": "airplane's",
+     "start": 62.094,
+     "end": 62.534
+    },
+    {
+     "w": "black",
+     "start": 62.654,
+     "end": 62.774
+    },
+    {
+     "w": "box",
+     "start": 62.854,
+     "end": 63.094
+    },
+    {
+     "w": "yourself.",
+     "start": 63.214,
+     "end": 63.974
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 64.171,
+   "end": 68.693,
+   "text": "It's orange so it's easy to find. Somebody please paint the TV remote.",
+   "words": [
+    {
+     "w": "It's",
+     "start": 64.171,
+     "end": 64.406
+    },
+    {
+     "w": "orange",
+     "start": 64.486,
+     "end": 64.886
+    },
+    {
+     "w": "so",
+     "start": 64.966,
+     "end": 65.126
+    },
+    {
+     "w": "it's",
+     "start": 65.206,
+     "end": 65.366
+    },
+    {
+     "w": "easy",
+     "start": 65.486,
+     "end": 65.606
+    },
+    {
+     "w": "to",
+     "start": 65.646,
+     "end": 65.686
+    },
+    {
+     "w": "find.",
+     "start": 65.766,
+     "end": 66.261
+    },
+    {
+     "w": "Somebody",
+     "start": 66.476,
+     "end": 66.876
+    },
+    {
+     "w": "please",
+     "start": 66.956,
+     "end": 67.356
+    },
+    {
+     "w": "paint",
+     "start": 67.436,
+     "end": 67.596
+    },
+    {
+     "w": "the",
+     "start": 67.676,
+     "end": 67.756
+    },
+    {
+     "w": "TV",
+     "start": 67.836,
+     "end": 68.076
+    },
+    {
+     "w": "remote.",
+     "start": 68.156,
+     "end": 68.796
+    }
+   ]
+  }
+ ]
+}
