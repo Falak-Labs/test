@@ -144,7 +144,9 @@
   {"key": "ep110-bahrainwtc-en", "id": "Y91YKXCYuVc", "channel": "Congrats Engineer", "at": "2026-11-29T17:05Z"},
   {"key": "ep111-pinlock-en", "id": "D7kjL2-aq5o", "channel": "Congrats Engineer", "at": "2026-11-29T17:05Z"},
   {"key": "sm09-ar-full", "id": "-16X3W8ZgiA", "channel": "Kef Tenbeni", "at": "2026-11-30T00:51Z"},
-  {"key": "sm09-ar-short", "id": "l-ZZeLeD6lo", "channel": "Kef Tenbeni", "at": "2026-11-30T00:53Z"}
+  {"key": "sm09-ar-short", "id": "l-ZZeLeD6lo", "channel": "Kef Tenbeni", "at": "2026-11-30T00:53Z"},
+  {"key": "sm09-en-full", "id": "fcyv6m9L0aM", "channel": "Congrats Engineer", "at": "2026-11-30T00:58Z"},
+  {"key": "sm09-en-short", "id": "eFXZwYa5nBo", "channel": "Congrats Engineer", "at": "2026-11-30T00:58Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},

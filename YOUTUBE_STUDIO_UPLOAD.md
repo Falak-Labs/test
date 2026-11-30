@@ -220,10 +220,34 @@ desk uploads them all.
 - The tappable "Related video" link on a Short is refused for this login ("Only channel owner can gain access").
 - End screens and cards were not tried.
 
-## The desk, fast calls (Nov 29 2026)
-`youtube/desk_fast.js` holds the three calls as page functions: run the file once per channel page (set META to the
-sheet's raw link), then per video `await window.__U.up1('<key>')` and `await window.__U.up2('<key>')` (`thumb` between
-them for a full video). No page load per video, so one browser_batch carries several. Its header says the rest.
-Working copy since Nov 29: `/home/claude/bi` (a slim worktree of /home/claude/test: no media, no voices). Pull with
-`git fetch -q --filter=blob:none origin main && git rebase -q FETCH_HEAD`, push with `git push -q origin HEAD:main`.
-Never run a plain `git pull` or `git gc` there: the old copy's object store fills the disk.
+## The desk, fast calls: a round's procedure (Nov 29 2026; it replaces the per-video page loads above)
+Working copy: `/home/claude/bi` (a slim worktree of /home/claude/test: no media, no voices). Never run a plain
+`git pull` or `git gc` there: the old copy's object store fills the disk.
+1. `df -h .` (under 400 MB free: delete only the chat's own temp files: /tmp/up2, /tmp/yt_sheet_*, tmp_pack_* in
+   /home/claude/test/.git/objects/pack). `git fetch -q --filter=blob:none origin main && git rebase -q FETCH_HEAD`.
+   Push with `git push -q origin HEAD:main` (refused: fetch and rebase again, then push).
+2. `python3 scripts/yt_desk.py plan` (the evening round: `plan --last`). "Nothing to upload now" ends the upload part.
+   Push the sheet to the `uploads` branch (orphan commit in /tmp/up2); its raw link is .../uploads/<the sheet's name>.
+3. Chrome (ONE ToolSearch: tabs_context_mcp, navigate, javascript_tool, browser_batch, computer). Other chats use the
+   same Chrome and leave Studio on their own channel, so: navigate to studio.youtube.com (the root), read the channel
+   name (`ytcp-navigation-drawer #entity-name`) and switch from THERE: Account button, "Switch account", click the
+   `ytd-account-item-renderer` whose text holds the @handle, wait 10 s, read the name again. From a page that just
+   uploaded, Chrome's "Leave site?" guard can swallow the switch and the next channel URL shows "Oops".
+   Congrats Engineer UCDkfxHa7q5Ea0OoiSSi8DHA @congratsengineer; Kef Tenbeni UC8qDuZpMDQXRrowaNp29vow @kef.tenbeni.
+4. Paste the code of `youtube/desk_fast.js` (`grep -v '^//' youtube/desk_fast.js`) into one javascript call with META
+   set to the sheet's raw link (the page refuses to run fetched text; do not work around that). Then
+   `window.__U.run([that channel's keys, full videos first])` and look at `window.__U.stat()` every minute or two
+   (a Bash sleep between looks) until busy is false. `err` names the video that stopped the queue: read it, fix, run
+   the rest. An entry dated another day than tomorrow works too: the code clicks the day in the calendar.
+5. Record each one: `python3 scripts/yt_desk.py done <key> <id>` (an id may start with "-": pass it as it is).
+6. Before switching channel or leaving the page, every upload must have ended: its stat line says "Upload complete"
+   or "Checks complete". (Nov 29: four uploads still sending were lost to a channel switch; Studio's "Resume upload"
+   needs a real click on a file chooser.) Then the other channel, from step 3.
+7. Shows: when both full videos of a show are in the ledger, release its TikTok + Instagram shorts. While the Arabic
+   Buffer allowance is 0 (state/buffer-quota.json; until about Dec 10 unless NIGHT_NOTES says the owner lifted it),
+   release ENGLISH only: set `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]` in posts/<show>.yml.
+   Otherwise `python3 scripts/yt_desk.py release <show>`.
+8. Commit youtube/ledger.json and any posts file, push. Empty the `uploads` branch (an orphan commit with a README).
+9. "Daily upload limit reached": close the box, `python3 scripts/yt_desk.py refused en|ar`, set `verified: false` in
+   youtube/desk.yml, stop, tell the owner. Never click "Verify", never type a password or code, never print a URL
+   containing "?".

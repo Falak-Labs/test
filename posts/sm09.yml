@@ -7,7 +7,7 @@ video:
 # targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
 # scripts/yt_desk.py release sm09 after the YouTube uploads. No build run may take any target of this file off hold.
 # (Nov 29: Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway.)
-hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]    # Nov 29: the English TikTok + Instagram posts were released after the YouTube uploads; the Arabic ones wait (Buffer's Arabic allowance is 0 until about Dec 10)
 en:
   at: "2026-11-30T20:15:00Z"      # 12:15 PT Mon Nov 30; the full video goes public on YouTube at 10:00 PT
   title: "It Gets Hot by Freezing 🧊🔥 Survival Mode: You vs a Bad Day"
