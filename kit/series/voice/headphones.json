@@ -1,0 +1,1143 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.342,
+ "words": 204,
+ "words_per_sec": 2.78,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.819,
+   "text": "The quiet inside noise-cancelling headphones is made of sound.",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.146
+    },
+    {
+     "w": "quiet",
+     "start": 0.346,
+     "end": 0.546
+    },
+    {
+     "w": "inside",
+     "start": 0.626,
+     "end": 1.026
+    },
+    {
+     "w": "noise-cancelling",
+     "start": 1.106,
+     "end": 1.906
+    },
+    {
+     "w": "headphones",
+     "start": 2.026,
+     "end": 2.546
+    },
+    {
+     "w": "is",
+     "start": 2.626,
+     "end": 2.786
+    },
+    {
+     "w": "made",
+     "start": 2.866,
+     "end": 3.026
+    },
+    {
+     "w": "of",
+     "start": 3.106,
+     "end": 3.186
+    },
+    {
+     "w": "sound.",
+     "start": 3.266,
+     "end": 3.986
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.169,
+   "end": 10.766,
+   "text": "A plane's deep engine hum soaks right through soft ear pads. So how do you stop a sound you can't block?",
+   "words": [
+    {
+     "w": "A",
+     "start": 4.169,
+     "end": 4.24
+    },
+    {
+     "w": "plane's",
+     "start": 4.32,
+     "end": 4.72
+    },
+    {
+     "w": "deep",
+     "start": 4.8,
+     "end": 5.04
+    },
+    {
+     "w": "engine",
+     "start": 5.12,
+     "end": 5.44
+    },
+    {
+     "w": "hum",
+     "start": 5.52,
+     "end": 5.84
+    },
+    {
+     "w": "soaks",
+     "start": 5.92,
+     "end": 6.24
+    },
+    {
+     "w": "right",
+     "start": 6.4,
+     "end": 6.64
+    },
+    {
+     "w": "through",
+     "start": 6.76,
+     "end": 6.88
+    },
+    {
+     "w": "soft",
+     "start": 6.96,
+     "end": 7.2
+    },
+    {
+     "w": "ear",
+     "start": 7.28,
+     "end": 7.44
+    },
+    {
+     "w": "pads.",
+     "start": 7.52,
+     "end": 8.069
+    },
+    {
+     "w": "So",
+     "start": 8.25,
+     "end": 8.41
+    },
+    {
+     "w": "how",
+     "start": 8.65,
+     "end": 8.73
+    },
+    {
+     "w": "do",
+     "start": 8.81,
+     "end": 8.85
+    },
+    {
+     "w": "you",
+     "start": 8.89,
+     "end": 8.97
+    },
+    {
+     "w": "stop",
+     "start": 9.05,
+     "end": 9.29
+    },
+    {
+     "w": "a",
+     "start": 9.33,
+     "end": 9.37
+    },
+    {
+     "w": "sound",
+     "start": 9.45,
+     "end": 9.77
+    },
+    {
+     "w": "you",
+     "start": 9.85,
+     "end": 9.93
+    },
+    {
+     "w": "can't",
+     "start": 10.01,
+     "end": 10.25
+    },
+    {
+     "w": "block?",
+     "start": 10.45,
+     "end": 10.89
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 11.116,
+   "end": 16.536,
+   "text": "Sound is air pushing and pulling. So a tiny microphone listens to the hum.",
+   "words": [
+    {
+     "w": "Sound",
+     "start": 11.116,
+     "end": 11.583
+    },
+    {
+     "w": "is",
+     "start": 11.663,
+     "end": 11.823
+    },
+    {
+     "w": "air",
+     "start": 11.983,
+     "end": 12.223
+    },
+    {
+     "w": "pushing",
+     "start": 12.383,
+     "end": 12.863
+    },
+    {
+     "w": "and",
+     "start": 12.943,
+     "end": 13.023
+    },
+    {
+     "w": "pulling.",
+     "start": 13.103,
+     "end": 13.823
+    },
+    {
+     "w": "So",
+     "start": 13.943,
+     "end": 14.063
+    },
+    {
+     "w": "a",
+     "start": 14.143,
+     "end": 14.303
+    },
+    {
+     "w": "tiny",
+     "start": 14.463,
+     "end": 14.623
+    },
+    {
+     "w": "microphone",
+     "start": 14.703,
+     "end": 15.343
+    },
+    {
+     "w": "listens",
+     "start": 15.423,
+     "end": 15.823
+    },
+    {
+     "w": "to",
+     "start": 15.863,
+     "end": 15.903
+    },
+    {
+     "w": "the",
+     "start": 15.983,
+     "end": 16.063
+    },
+    {
+     "w": "hum.",
+     "start": 16.143,
+     "end": 16.703
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.886,
+   "end": 20.921,
+   "text": "But the hum keeps changing, every time the engines or the wind change.",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.886,
+     "end": 17.03
+    },
+    {
+     "w": "the",
+     "start": 17.07,
+     "end": 17.11
+    },
+    {
+     "w": "hum",
+     "start": 17.19,
+     "end": 17.43
+    },
+    {
+     "w": "keeps",
+     "start": 17.51,
+     "end": 17.75
+    },
+    {
+     "w": "changing,",
+     "start": 17.91,
+     "end": 18.57
+    },
+    {
+     "w": "every",
+     "start": 18.65,
+     "end": 18.81
+    },
+    {
+     "w": "time",
+     "start": 18.89,
+     "end": 19.05
+    },
+    {
+     "w": "the",
+     "start": 19.13,
+     "end": 19.21
+    },
+    {
+     "w": "engines",
+     "start": 19.29,
+     "end": 19.77
+    },
+    {
+     "w": "or",
+     "start": 19.85,
+     "end": 19.93
+    },
+    {
+     "w": "the",
+     "start": 20.01,
+     "end": 20.05
+    },
+    {
+     "w": "wind",
+     "start": 20.09,
+     "end": 20.33
+    },
+    {
+     "w": "change.",
+     "start": 20.41,
+     "end": 21.05
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 21.271,
+   "end": 26.497,
+   "text": "So a chip copies the wave and flips it upside down, thousands of times a second.",
+   "words": [
+    {
+     "w": "So",
+     "start": 21.271,
+     "end": 21.509
+    },
+    {
+     "w": "a",
+     "start": 21.749,
+     "end": 21.829
+    },
+    {
+     "w": "chip",
+     "start": 21.909,
+     "end": 22.149
+    },
+    {
+     "w": "copies",
+     "start": 22.229,
+     "end": 22.629
+    },
+    {
+     "w": "the",
+     "start": 22.669,
+     "end": 22.709
+    },
+    {
+     "w": "wave",
+     "start": 22.789,
+     "end": 23.109
+    },
+    {
+     "w": "and",
+     "start": 23.189,
+     "end": 23.269
+    },
+    {
+     "w": "flips",
+     "start": 23.429,
+     "end": 23.669
+    },
+    {
+     "w": "it",
+     "start": 23.749,
+     "end": 23.829
+    },
+    {
+     "w": "upside",
+     "start": 23.949,
+     "end": 24.229
+    },
+    {
+     "w": "down,",
+     "start": 24.309,
+     "end": 24.949
+    },
+    {
+     "w": "thousands",
+     "start": 25.029,
+     "end": 25.429
+    },
+    {
+     "w": "of",
+     "start": 25.509,
+     "end": 25.549
+    },
+    {
+     "w": "times",
+     "start": 25.589,
+     "end": 25.829
+    },
+    {
+     "w": "a",
+     "start": 25.869,
+     "end": 25.909
+    },
+    {
+     "w": "second.",
+     "start": 25.989,
+     "end": 26.549
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.847,
+   "end": 31.727,
+   "text": "But if the flipped wave is a fraction of a millisecond late, it can add noise instead.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.847,
+     "end": 26.99
+    },
+    {
+     "w": "if",
+     "start": 27.03,
+     "end": 27.07
+    },
+    {
+     "w": "the",
+     "start": 27.15,
+     "end": 27.23
+    },
+    {
+     "w": "flipped",
+     "start": 27.31,
+     "end": 27.55
+    },
+    {
+     "w": "wave",
+     "start": 27.63,
+     "end": 27.87
+    },
+    {
+     "w": "is",
+     "start": 27.95,
+     "end": 28.03
+    },
+    {
+     "w": "a",
+     "start": 28.11,
+     "end": 28.19
+    },
+    {
+     "w": "fraction",
+     "start": 28.27,
+     "end": 28.67
+    },
+    {
+     "w": "of",
+     "start": 28.71,
+     "end": 28.75
+    },
+    {
+     "w": "a",
+     "start": 28.79,
+     "end": 28.83
+    },
+    {
+     "w": "millisecond",
+     "start": 28.91,
+     "end": 29.39
+    },
+    {
+     "w": "late,",
+     "start": 29.55,
+     "end": 30.11
+    },
+    {
+     "w": "it",
+     "start": 30.15,
+     "end": 30.19
+    },
+    {
+     "w": "can",
+     "start": 30.27,
+     "end": 30.43
+    },
+    {
+     "w": "add",
+     "start": 30.55,
+     "end": 30.67
+    },
+    {
+     "w": "noise",
+     "start": 30.75,
+     "end": 31.07
+    },
+    {
+     "w": "instead.",
+     "start": 31.15,
+     "end": 31.87
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.077,
+   "end": 37.949,
+   "text": "So it works best on deep, slow hums, because a tiny delay hardly matters to a long wave.",
+   "words": [
+    {
+     "w": "So",
+     "start": 32.077,
+     "end": 32.227
+    },
+    {
+     "w": "it",
+     "start": 32.307,
+     "end": 32.387
+    },
+    {
+     "w": "works",
+     "start": 32.507,
+     "end": 32.627
+    },
+    {
+     "w": "best",
+     "start": 32.707,
+     "end": 32.947
+    },
+    {
+     "w": "on",
+     "start": 33.027,
+     "end": 33.187
+    },
+    {
+     "w": "deep,",
+     "start": 33.347,
+     "end": 33.827
+    },
+    {
+     "w": "slow",
+     "start": 33.907,
+     "end": 34.227
+    },
+    {
+     "w": "hums,",
+     "start": 34.307,
+     "end": 34.947
+    },
+    {
+     "w": "because",
+     "start": 35.107,
+     "end": 35.267
+    },
+    {
+     "w": "a",
+     "start": 35.347,
+     "end": 35.507
+    },
+    {
+     "w": "tiny",
+     "start": 35.667,
+     "end": 35.827
+    },
+    {
+     "w": "delay",
+     "start": 35.907,
+     "end": 36.307
+    },
+    {
+     "w": "hardly",
+     "start": 36.427,
+     "end": 36.707
+    },
+    {
+     "w": "matters",
+     "start": 36.747,
+     "end": 37.107
+    },
+    {
+     "w": "to",
+     "start": 37.147,
+     "end": 37.187
+    },
+    {
+     "w": "a",
+     "start": 37.267,
+     "end": 37.347
+    },
+    {
+     "w": "long",
+     "start": 37.467,
+     "end": 37.587
+    },
+    {
+     "w": "wave.",
+     "start": 37.667,
+     "end": 38.227
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.299,
+   "end": 42.062,
+   "text": "But high, sharp sounds wiggle too fast for the chip to keep up.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.299,
+     "end": 38.418
+    },
+    {
+     "w": "high,",
+     "start": 38.578,
+     "end": 39.058
+    },
+    {
+     "w": "sharp",
+     "start": 39.138,
+     "end": 39.378
+    },
+    {
+     "w": "sounds",
+     "start": 39.458,
+     "end": 39.858
+    },
+    {
+     "w": "wiggle",
+     "start": 39.938,
+     "end": 40.258
+    },
+    {
+     "w": "too",
+     "start": 40.378,
+     "end": 40.498
+    },
+    {
+     "w": "fast",
+     "start": 40.578,
+     "end": 40.898
+    },
+    {
+     "w": "for",
+     "start": 40.978,
+     "end": 41.058
+    },
+    {
+     "w": "the",
+     "start": 41.098,
+     "end": 41.138
+    },
+    {
+     "w": "chip",
+     "start": 41.218,
+     "end": 41.378
+    },
+    {
+     "w": "to",
+     "start": 41.418,
+     "end": 41.458
+    },
+    {
+     "w": "keep",
+     "start": 41.538,
+     "end": 41.698
+    },
+    {
+     "w": "up.",
+     "start": 41.778,
+     "end": 42.178
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.412,
+   "end": 45.995,
+   "text": "So the soft cushions block those the old way, like earmuffs.",
+   "words": [
+    {
+     "w": "So",
+     "start": 42.412,
+     "end": 42.563
+    },
+    {
+     "w": "the",
+     "start": 42.643,
+     "end": 42.723
+    },
+    {
+     "w": "soft",
+     "start": 42.803,
+     "end": 43.043
+    },
+    {
+     "w": "cushions",
+     "start": 43.123,
+     "end": 43.523
+    },
+    {
+     "w": "block",
+     "start": 43.603,
+     "end": 43.923
+    },
+    {
+     "w": "those",
+     "start": 44.043,
+     "end": 44.163
+    },
+    {
+     "w": "the",
+     "start": 44.243,
+     "end": 44.323
+    },
+    {
+     "w": "old",
+     "start": 44.403,
+     "end": 44.563
+    },
+    {
+     "w": "way,",
+     "start": 44.643,
+     "end": 45.043
+    },
+    {
+     "w": "like",
+     "start": 45.123,
+     "end": 45.283
+    },
+    {
+     "w": "earmuffs.",
+     "start": 45.403,
+     "end": 46.163
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.345,
+   "end": 49.725,
+   "text": "Follow along, because next we are building popcorn.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.345,
+     "end": 46.592
+    },
+    {
+     "w": "along,",
+     "start": 46.832,
+     "end": 47.232
+    },
+    {
+     "w": "because",
+     "start": 47.392,
+     "end": 47.552
+    },
+    {
+     "w": "next",
+     "start": 47.632,
+     "end": 48.032
+    },
+    {
+     "w": "we",
+     "start": 48.192,
+     "end": 48.272
+    },
+    {
+     "w": "are",
+     "start": 48.352,
+     "end": 48.512
+    },
+    {
+     "w": "building",
+     "start": 48.712,
+     "end": 48.912
+    },
+    {
+     "w": "popcorn.",
+     "start": 48.992,
+     "end": 49.872
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.075,
+   "end": 55.796,
+   "text": "You add its opposite. Where the hum pushes the air, the speaker pulls it, so the two cancel out.",
+   "words": [
+    {
+     "w": "You",
+     "start": 50.075,
+     "end": 50.224
+    },
+    {
+     "w": "add",
+     "start": 50.304,
+     "end": 50.464
+    },
+    {
+     "w": "its",
+     "start": 50.584,
+     "end": 50.704
+    },
+    {
+     "w": "opposite.",
+     "start": 50.784,
+     "end": 51.355
+    },
+    {
+     "w": "Where",
+     "start": 51.464,
+     "end": 51.624
+    },
+    {
+     "w": "the",
+     "start": 51.664,
+     "end": 51.704
+    },
+    {
+     "w": "hum",
+     "start": 51.784,
+     "end": 52.024
+    },
+    {
+     "w": "pushes",
+     "start": 52.104,
+     "end": 52.504
+    },
+    {
+     "w": "the",
+     "start": 52.584,
+     "end": 52.624
+    },
+    {
+     "w": "air,",
+     "start": 52.664,
+     "end": 53.144
+    },
+    {
+     "w": "the",
+     "start": 53.184,
+     "end": 53.224
+    },
+    {
+     "w": "speaker",
+     "start": 53.304,
+     "end": 53.624
+    },
+    {
+     "w": "pulls",
+     "start": 53.784,
+     "end": 54.104
+    },
+    {
+     "w": "it,",
+     "start": 54.184,
+     "end": 54.474
+    },
+    {
+     "w": "so",
+     "start": 54.554,
+     "end": 54.634
+    },
+    {
+     "w": "the",
+     "start": 54.714,
+     "end": 54.794
+    },
+    {
+     "w": "two",
+     "start": 54.874,
+     "end": 55.034
+    },
+    {
+     "w": "cancel",
+     "start": 55.114,
+     "end": 55.434
+    },
+    {
+     "w": "out.",
+     "start": 55.514,
+     "end": 55.994
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.146,
+   "end": 64.747,
+   "text": "An engineer sketched it on a noisy flight in 1978. In 1986, two pilots wore his headsets around the world, nonstop.",
+   "words": [
+    {
+     "w": "An",
+     "start": 56.146,
+     "end": 56.272
+    },
+    {
+     "w": "engineer",
+     "start": 56.432,
+     "end": 56.752
+    },
+    {
+     "w": "sketched",
+     "start": 56.832,
+     "end": 57.152
+    },
+    {
+     "w": "it",
+     "start": 57.232,
+     "end": 57.312
+    },
+    {
+     "w": "on",
+     "start": 57.392,
+     "end": 57.472
+    },
+    {
+     "w": "a",
+     "start": 57.552,
+     "end": 57.592
+    },
+    {
+     "w": "noisy",
+     "start": 57.632,
+     "end": 58.032
+    },
+    {
+     "w": "flight",
+     "start": 58.112,
+     "end": 58.432
+    },
+    {
+     "w": "in",
+     "start": 58.472,
+     "end": 58.512
+    },
+    {
+     "w": "1978.",
+     "start": 58.592,
+     "end": 59.802
+    },
+    {
+     "w": "In",
+     "start": 59.882,
+     "end": 59.962
+    },
+    {
+     "w": "1986,",
+     "start": 60.002,
+     "end": 61.242
+    },
+    {
+     "w": "two",
+     "start": 61.282,
+     "end": 61.322
+    },
+    {
+     "w": "pilots",
+     "start": 61.482,
+     "end": 61.802
+    },
+    {
+     "w": "wore",
+     "start": 61.882,
+     "end": 62.042
+    },
+    {
+     "w": "his",
+     "start": 62.122,
+     "end": 62.202
+    },
+    {
+     "w": "headsets",
+     "start": 62.322,
+     "end": 62.682
+    },
+    {
+     "w": "around",
+     "start": 62.762,
+     "end": 63.162
+    },
+    {
+     "w": "the",
+     "start": 63.202,
+     "end": 63.242
+    },
+    {
+     "w": "world,",
+     "start": 63.322,
+     "end": 63.912
+    },
+    {
+     "w": "nonstop.",
+     "start": 63.992,
+     "end": 64.872
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.097,
+   "end": 68.635,
+   "text": "And congrats, you just built noise-cancelling headphones yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.097,
+     "end": 65.247
+    },
+    {
+     "w": "congrats,",
+     "start": 65.327,
+     "end": 66.127
+    },
+    {
+     "w": "you",
+     "start": 66.207,
+     "end": 66.367
+    },
+    {
+     "w": "just",
+     "start": 66.447,
+     "end": 66.527
+    },
+    {
+     "w": "built",
+     "start": 66.607,
+     "end": 66.767
+    },
+    {
+     "w": "noise-cancelling",
+     "start": 66.847,
+     "end": 67.487
+    },
+    {
+     "w": "headphones",
+     "start": 67.567,
+     "end": 67.967
+    },
+    {
+     "w": "yourself.",
+     "start": 68.087,
+     "end": 68.767
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.985,
+   "end": 73.342,
+   "text": "They can hush a jet engine, but your mom calling you for dinner still gets through.",
+   "words": [
+    {
+     "w": "They",
+     "start": 68.985,
+     "end": 69.117
+    },
+    {
+     "w": "can",
+     "start": 69.197,
+     "end": 69.277
+    },
+    {
+     "w": "hush",
+     "start": 69.357,
+     "end": 69.517
+    },
+    {
+     "w": "a",
+     "start": 69.597,
+     "end": 69.677
+    },
+    {
+     "w": "jet",
+     "start": 69.757,
+     "end": 69.917
+    },
+    {
+     "w": "engine,",
+     "start": 69.997,
+     "end": 70.637
+    },
+    {
+     "w": "but",
+     "start": 70.717,
+     "end": 70.797
+    },
+    {
+     "w": "your",
+     "start": 70.877,
+     "end": 70.957
+    },
+    {
+     "w": "mom",
+     "start": 71.037,
+     "end": 71.197
+    },
+    {
+     "w": "calling",
+     "start": 71.277,
+     "end": 71.517
+    },
+    {
+     "w": "you",
+     "start": 71.597,
+     "end": 71.677
+    },
+    {
+     "w": "for",
+     "start": 71.717,
+     "end": 71.757
+    },
+    {
+     "w": "dinner",
+     "start": 71.837,
+     "end": 72.157
+    },
+    {
+     "w": "still",
+     "start": 72.317,
+     "end": 72.557
+    },
+    {
+     "w": "gets",
+     "start": 72.637,
+     "end": 72.797
+    },
+    {
+     "w": "through.",
+     "start": 72.877,
+     "end": 73.517
+    }
+   ]
+  }
+ ]
+}
