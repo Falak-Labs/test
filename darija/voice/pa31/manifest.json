@@ -1,0 +1,134 @@
+{
+ "episode": "pa31",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 238,
+ "recorded_this_run": [
+  "h1",
+  "p01t",
+  "p02t",
+  "p03t",
+  "p04t",
+  "p05t",
+  "tw",
+  "w6",
+  "v1",
+  "v2",
+  "Tsl"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Daughter فيها GH، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!",
+   "characters": 57,
+   "model": "eleven_v4",
+   "seconds": 6.0
+  },
+  {
+   "id": "p01t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "كم ولد عندك؟",
+   "characters": 12,
+   "model": "eleven_v4",
+   "seconds": 1.36
+  },
+  {
+   "id": "p02t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "عندي بنت وحدة بس.",
+   "characters": 17,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "عمرها خمس سنين.",
+   "characters": 15,
+   "model": "eleven_v4",
+   "seconds": 1.68
+  },
+  {
+   "id": "p04t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بتحب تلعب كتير.",
+   "characters": 15,
+   "model": "eleven_v4",
+   "seconds": 1.68
+  },
+  {
+   "id": "p05t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بتروح عالمدرسة.",
+   "characters": 15,
+   "model": "eleven_v4",
+   "seconds": 1.44
+  },
+  {
+   "id": "tw",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Daughter.",
+   "characters": 9,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "w6",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Good job! Daughter!",
+   "characters": 19,
+   "model": "eleven_v4",
+   "seconds": 2.0
+  },
+  {
+   "id": "v1",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "My daughter loves her grandmother's maqluba!",
+   "characters": 44,
+   "model": "eleven_v4",
+   "seconds": 3.2
+  },
+  {
+   "id": "v2",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بنتي بتحب مقلوبة جدّتها!",
+   "characters": 24,
+   "model": "eleven_v4",
+   "seconds": 2.24
+  },
+  {
+   "id": "Tsl",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Daw... ter.",
+   "characters": 11,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  }
+ ]
+}
