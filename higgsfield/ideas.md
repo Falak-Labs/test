@@ -11940,3 +11940,119 @@ Not read
 - Intertek's "SASO Implements Standard 2203:2015" (a client error), the second half of the release tracker (its
   entries 49-74 came only as a summary, unverified: Gemini Omni 1.2 Flash, Seedream 5.5, MiniMax-H3-Image, Images
   2.6, P-H3-Image) and the Computer History Museum's "2000: Portable Personal Storage Devices" (title only).
+
+## 2026-11-30 12:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 17 of 19 pages: ESPN's Morocco 1970
+page timed out on its permission request and WLV's Telstar blog was not found)
+- A new money build, "Why does the cash machine give your card back first?" (the cash machine; no ATM, cash machine,
+  PIN or Shepherd-Barron in LINEUP, kit/series or these notes; 129's tap to pay and the 11:00 entry's card stripe are
+  the same card's other tricks, so the three can sit together). The first one: "on 27 June 1967, when the world's
+  first ATM (automated teller machine) was ceremoniously unveiled at a branch of Barclays Bank in Enfield, north
+  London" (Barclays, "From the archives: the ATM is 50", Jun 27 2017); its inventor, John Shepherd-Barron, was
+  "Managing Director at banknote manufacturer De La Rue" (Barclays). The idea: unable to cash cheques "after his bank
+  closed on a Saturday morning", he was "inspired by chocolate vending machines" (Barclays); in his words, "I hit upon
+  the idea of a chocolate bar dispenser, but replacing chocolate with cash" (Guinness World Records, Matthew White,
+  Aug 19 2015), a "chocolate bar dispenser that used to be on the station platforms" (NPR, 2007 interview). How it
+  knew you: "a cheque impregnated with carbon 14 (a mildly radioactive substance)" went "into a drawer before
+  entering their unique PIN", and it "only permitted users to withdraw £10 at a time" (Barclays; NPR: "10 British
+  pounds at a time"). The PIN: he first suggested "a six-figure identifier" from his army number (Barclays), then "I
+  took it out to Caroline, my wife, and said, could you remember six figures? Oh, I could never remember that. So,
+  because my wife said she could remember four, that became the world standard" (NPR, Shepherd-Barron to Steve
+  Inskeep, 2007). The order: cards were left behind "Because most users leave once they get their cash, and many
+  ATMs give users their cash first before they get their credit card back" (UX Movement, Oct 11 2011); design
+  writers call it "a postcompletion error", "primarily because the [ATM dispensed the cash] before the card was
+  returned", and "the majority of current ATMs feature an interlock forcing function" (Lockton et al. 2010, quoted
+  by Nicole Radziwill, Quality and Innovation, Jul 28 2018); a "card-returned-then-cash-dispensed" design was "at
+  least 22% more efficient (in withdrawal time)" with "100% fewer lost cards" (Zimmerman and Bridger 2000, same
+  page). For Kef Tenbeni: Saudi Arabia "Launched the Saudi Payment Network (SPAN) services for ATMs" in 1990 and
+  "Accepted SPAN transactions in the countries of the Gulf Cooperation Council" in 1994 (mada, "mada onset",
+  undated); "The updated identity of the Saudi Payments Network (Mada) was launched" in 2015 (Saudipedia, page dated
+  07/10/2023). Build-It use (our reading): hook "The cash machine gives your card back first, on purpose." (10
+  words); break1, the bank shuts on Saturday morning with your money inside: how do you get cash with nobody at the
+  counter?; fix, a machine in the wall that hands out notes the way a chocolate machine hands out bars; break, how
+  does it know the money is yours?; fix, a paper cheque with a trace of carbon-14 the machine can check, plus a
+  secret number; break, six digits are too many to remember; fix, four, the most his wife said she could; break,
+  once machines took plastic cards, people grabbed the cash and walked off with the card still in the slot; fix,
+  card first, cash second: no card out, no cash out; reveal, London, June 27 1967, £10 at a time; stat "1967" (or
+  "4 DIGITS"); tag one light line (ours: patting every pocket for the card that is already in your hand). A made-up
+  machine, no bank names or logos on screen, no real card numbers, hands only, no faces. Care: "first" is contested
+  (Wikipedia names the patented Chubb/Goodfellow system and says "Shepherd-Barron's machine was the first to be
+  installed, if only for a few days"; Guinness says Luther Simjian's 1961 "Bankograph" was "essentially a deposit box
+  without a cash-dispensing facility"), so a script says "one of the first cash machines" or just "London, 1967";
+  the trigger differs (Barclays the Saturday, The National "Having failed to reach the bank in time to withdraw his
+  money for the week" in 1965, Guinness and NPR the bath), so a script keeps to the closed bank and the chocolate
+  machine; no page says what order the 1967 machine used (it kept the cheque, so there was no card to hand back), so
+  the cash-first break belongs to the card machines that came later; Guinness's "an estimated 3 million ATMs
+  worldwide" is from 2015, so a script says "millions" or nothing; UX Movement's byline is muddled (Claudio or
+  Aaron Rikower) and its Argentina claim has no source, so it is never quoted on screen.
+  [Barclays, Jun 27 2017](https://home.barclays/news/2017/06/from-the-archives-the-atm-is-50),
+  [Guinness World Records, Aug 19 2015](https://www.guinnessworldrecords.com/news/2015/8/60/1967-first-cash-dispenser-392981),
+  [NPR, 2007](https://www.npr.org/transcripts/11382973),
+  [Wikipedia, John Shepherd-Barron](https://en.wikipedia.org/wiki/John_Shepherd-Barron),
+  [The National](https://www.thenationalnews.com/uae/john-adrian-shepherd-barron-atm-inventor-inspired-while-taking-his-bath-1.503721),
+  [UX Movement, Oct 11 2011](https://uxmovement.com/thinking/preventing-user-errors-in-automated-teller-machines/),
+  [Quality and Innovation, Jul 28 2018](https://qualityandinnovation.com/2018/07/28/practical-poka-yoke/),
+  [mada, mada onset](https://www.mada.com.sa/en/about-mada/mada-onset),
+  [Saudipedia, the mada timeline](https://saudipedia.com/en/the-timeline-for-the-mada-system)
+- A new football build, "Why was the football black and white?" (the 32-panel ball and television; no Telstar,
+  32-panel ball or pentagon in LINEUP, kit/series or these notes; the 05:00 entry's "football bend" has the seams,
+  the Jabulani and the 2026 ball's four panels, so the two can sit together). Before: "Up until the 1966 World Cup,
+  soccer balls looked like this: That bland color was simply the natural color of the leather" (Core77, Rain Noe,
+  Jun 18 2018); "an 18-panel ball was used in the 1954 Final, and a number of variations thereof used until 1966"
+  (FIFA, "The adidas Telstar begins ball chain", May 31 2020), most "made up of parallel and perpendicular leather
+  strips", and heading "a wet leather ball... can be dangerous and painful" (99% Invisible, Kurt Kohlstedt, Jun 11
+  2018). The shape: "In 1962 SELECT introduced one of the greatest inventions in soccer history – the 32-panel ball,
+  which ensured that balls were perfectly round" (Select Sport, history page, undated; Wikipedia: "based on the work
+  of Eigil Nielsen"); at the World Cup, "A total of 32 special leather panels made it the roundest ball of its time"
+  (FIFA), "12 black pentagonal and 20 white hexagonal panels", "the first World Cup ball to use the now-familiar
+  truncated icosahedron" (99PI). The colours: "the pattern was designed to stand out on black-and-white TVs" (FIFA);
+  "this design was chosen specifically so spectators watching black-and-white televisions could clearly see the
+  ball" (Core77); "colour television was still rare worldwide during this time" (Wikipedia, "Adidas Telstar"); in
+  the US "Most households had TVs, but the majority of those were still black-and-white sets" (99PI). The name: "The
+  name of the original Telstar came from its status as 'the star of television'" (FIFA); 99PI: "A portmanteau of
+  'television' and 'star'", after the satellite that "transmitted the first live transatlantic TV feed". After it,
+  fewer panels: the Jabulani "was made up of just eight synthetic panels", the Brazuca "six identical panels", and
+  the 2018 Telstar "included an embedded NFC chip" (FIFA) and "features just six textured panels, glued rather than
+  stitched together" (99PI). Build-It use (our reading): hook "The black and white football was made for black and
+  white TV." (12 words); break1, a ball sewn from long leather strips is never quite round; fix, 32 panels, 12
+  pentagons and 20 hexagons, the roundest ball of its time; break, on a black and white TV a brown ball on grass is a
+  grey dot on grey; fix, the 12 pentagons black and the 20 hexagons white, so the ball stands out on a grey screen;
+  break, stitched leather soaks up rain and hurts to head; fix, a waterproof coat (the 1974 ball's "Durlast"
+  polyurethane, Wikipedia; not the 1970 ball, which "was made of leather"); break and fix, panels glued instead of
+  stitched (eight in 2010, six in 2014 and 2018, twenty in 2022, four in 2026, so not a straight countdown: the seams
+  story is the football-bend note's); reveal, Mexico 1970, the
+  World Cup's first black and white ball; stat "32" (or "1970"); tag one light line (ours: a grandad tapping the old
+  TV set to find the ball). A made-up ball and a generic match on an old TV: no maker's logo, no team crests, no
+  players' faces. Care: FIFA calls the Telstar "the first ball to be decorated with black panels", but Wikipedia
+  says the pattern "was also well established before the Telstar" and "Some 1970 matches were played with a brown
+  ball", so a script says "the World Cup's first black and white ball" and never "every game"; FIFA ties the name to
+  "the star of television" and 99PI and Wikipedia to the 1962 satellite, so a script says only that the name means
+  "TV star"; 99PI finds "no evidence" that Buckminster Fuller designed it, so no Fuller; no page gives a wet ball's
+  weight or the 1970 TV audience, so no numbers for those. For Kef Tenbeni, Morocco's 1970 World Cup is the likely
+  Arabic angle, but ESPN's page on it could not be read this hour, so nothing about it is checked yet.
+  [99% Invisible, Jun 11 2018](https://99percentinvisible.org/article/turning-point-the-original-goal-of-soccers-iconic-black-and-white-ball-design/),
+  [FIFA, May 31 2020](https://inside.fifa.com/tournaments/mens/worldcup/1970mexico/news/telstar-story-fifa-world-cup-ball-3073424),
+  [Wikipedia, Adidas Telstar](https://en.wikipedia.org/wiki/Adidas_Telstar),
+  [Core77, Jun 18 2018](https://www.core77.com/posts/78250),
+  [Select Sport, history](https://us.select-sport.com/pages/history)
+
+Free sources (new to these notes; nothing free to act on)
+- invideo's home page banner now reads "Nano Banana 2.1, Ideogram 4.5 & more image models unlimited for 30 days"
+  ("Unlimited images for 30 days", "Applicable on all annual plans"): a paid annual plan, so nothing for us (the
+  banner read on Nov 27 named "Seedream 5.5, Nano Banana 2.1 & more" with no terms shown). Its offers page is still
+  last year's ("Offer lasts from November 27th to December 1st, 2025", "Sign up for any paid plan"), and a search
+  snippet's "Kling O1 free till Dec 8" is on neither page. No new free video window: pictures only, on Higgsfield's
+  website with the Unlimited switch; no video jobs.
+  [invideo](https://invideo.io/), [invideo offers](https://invideo.io/offers)
+
+Checked, nothing new
+- Year on TikTok 2026 is still not out (the search gives TikTok Next 2026 of Jan 14 2026, here already); a search
+  for short-form science trends gave pages already here (Physics Today, TheWrap, Dazed, PsyPost, Facts a Day, Little
+  Dot's whitepaper, arXiv 2601.18218), one for TikTok's creator features gave stackinfluence's November roundup,
+  Metricool and heyorca, also here, and YouTube's still leads with Made on YouTube 2026 (Sep 23). Higgsfield's own
+  unlimited posts (the 7-day bonus, the 11.11 deals, New Unlimited, Unlimited MCP of Jul 28, mydealz) are here.
+
+Not read
+- ESPN Africa's "World Cup 1970 - Morocco scare the giants" (the permission request timed out) and WLV's "A history
+  of the World Cup in ten objects, part four: the Telstar ball" (page not found).
