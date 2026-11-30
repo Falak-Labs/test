@@ -3,1134 +3,1059 @@
  "model": "eleven_v4",
  "tempo": 1.0,
  "gap": 0.35,
- "duration": 71.104,
- "words": 203,
- "words_per_sec": 2.85,
+ "duration": 66.415,
+ "words": 188,
+ "words_per_sec": 2.83,
  "lines": [
   {
    "line": 1,
    "start": 0.0,
-   "end": 5.629,
-   "text": "A World Cup goal in 2026 was cancelled because the ball felt a touch too small to see.",
+   "end": 4.007,
+   "text": "A World Cup goal was cancelled because the ball felt a tiny touch.",
    "words": [
     {
      "w": "A",
      "start": 0.0,
-     "end": 0.112
+     "end": 0.106
     },
     {
      "w": "World",
-     "start": 0.232,
-     "end": 0.352
+     "start": 0.186,
+     "end": 0.346
     },
     {
      "w": "Cup",
-     "start": 0.432,
-     "end": 0.592
+     "start": 0.426,
+     "end": 0.586
     },
     {
      "w": "goal",
-     "start": 0.672,
-     "end": 0.912
-    },
-    {
-     "w": "in",
-     "start": 0.992,
-     "end": 1.072
-    },
-    {
-     "w": "2026",
-     "start": 1.192,
-     "end": 2.032
+     "start": 0.666,
+     "end": 0.906
     },
     {
      "w": "was",
-     "start": 2.152,
-     "end": 2.272
+     "start": 1.026,
+     "end": 1.146
     },
     {
      "w": "cancelled",
-     "start": 2.552,
-     "end": 2.832
+     "start": 1.426,
+     "end": 1.706
     },
     {
      "w": "because",
-     "start": 2.912,
-     "end": 3.152
+     "start": 1.866,
+     "end": 2.026
     },
     {
      "w": "the",
-     "start": 3.232,
-     "end": 3.312
+     "start": 2.106,
+     "end": 2.186
     },
     {
      "w": "ball",
-     "start": 3.432,
-     "end": 3.552
+     "start": 2.306,
+     "end": 2.426
     },
     {
      "w": "felt",
-     "start": 3.632,
-     "end": 3.872
+     "start": 2.506,
+     "end": 2.746
     },
     {
      "w": "a",
-     "start": 3.992,
-     "end": 4.112
+     "start": 2.866,
+     "end": 2.986
     },
     {
-     "w": "touch",
-     "start": 4.272,
-     "end": 4.432
+     "w": "tiny",
+     "start": 3.186,
+     "end": 3.386
     },
     {
-     "w": "too",
-     "start": 4.512,
-     "end": 4.672
-    },
-    {
-     "w": "small",
-     "start": 4.752,
-     "end": 5.072
-    },
-    {
-     "w": "to",
-     "start": 5.152,
-     "end": 5.232
-    },
-    {
-     "w": "see.",
-     "start": 5.312,
-     "end": 5.792
+     "w": "touch.",
+     "start": 3.466,
+     "end": 4.186
     }
    ]
   },
   {
    "line": 2,
-   "start": 5.979,
-   "end": 13.29,
-   "text": "Offside is about one moment, the pass. Everyone is sprinting, so was the attacker past the last defender right then?",
+   "start": 4.357,
+   "end": 8.792,
+   "text": "Everyone is sprinting. At the pass, who was ahead of the last defender?",
    "words": [
     {
-     "w": "Offside",
-     "start": 5.979,
-     "end": 6.531
+     "w": "Everyone",
+     "start": 4.357,
+     "end": 4.917
     },
     {
      "w": "is",
-     "start": 6.611,
-     "end": 6.691
+     "start": 4.997,
+     "end": 5.077
     },
     {
-     "w": "about",
-     "start": 6.851,
-     "end": 7.011
+     "w": "sprinting.",
+     "start": 5.157,
+     "end": 5.887
     },
     {
-     "w": "one",
-     "start": 7.171,
-     "end": 7.331
-    },
-    {
-     "w": "moment,",
-     "start": 7.411,
-     "end": 7.891
+     "w": "At",
+     "start": 5.987,
+     "end": 6.147
     },
     {
      "w": "the",
-     "start": 7.971,
-     "end": 8.051
+     "start": 6.187,
+     "end": 6.227
     },
     {
-     "w": "pass.",
-     "start": 8.291,
-     "end": 8.699
+     "w": "pass,",
+     "start": 6.307,
+     "end": 7.027
     },
     {
-     "w": "Everyone",
-     "start": 8.881,
-     "end": 9.201
-    },
-    {
-     "w": "is",
-     "start": 9.281,
-     "end": 9.361
-    },
-    {
-     "w": "sprinting,",
-     "start": 9.401,
-     "end": 10.081
-    },
-    {
-     "w": "so",
-     "start": 10.201,
-     "end": 10.321
+     "w": "who",
+     "start": 7.107,
+     "end": 7.187
     },
     {
      "w": "was",
-     "start": 10.561,
-     "end": 10.721
+     "start": 7.267,
+     "end": 7.347
+    },
+    {
+     "w": "ahead",
+     "start": 7.427,
+     "end": 7.667
+    },
+    {
+     "w": "of",
+     "start": 7.707,
+     "end": 7.747
     },
     {
      "w": "the",
-     "start": 10.761,
-     "end": 10.801
-    },
-    {
-     "w": "attacker",
-     "start": 10.921,
-     "end": 11.361
-    },
-    {
-     "w": "past",
-     "start": 11.521,
-     "end": 11.681
-    },
-    {
-     "w": "the",
-     "start": 11.721,
-     "end": 11.761
+     "start": 7.827,
+     "end": 7.867
     },
     {
      "w": "last",
-     "start": 11.841,
-     "end": 12.081
+     "start": 7.907,
+     "end": 8.147
     },
     {
-     "w": "defender",
-     "start": 12.161,
-     "end": 12.561
-    },
-    {
-     "w": "right",
-     "start": 12.641,
-     "end": 12.881
-    },
-    {
-     "w": "then?",
-     "start": 13.001,
-     "end": 13.441
+     "w": "defender?",
+     "start": 8.227,
+     "end": 8.947
     }
    ]
   },
   {
    "line": 3,
-   "start": 13.64,
-   "end": 17.074,
+   "start": 9.142,
+   "end": 12.577,
    "text": "So cameras under the stadium roof follow every player.",
    "words": [
     {
      "w": "So",
-     "start": 13.64,
-     "end": 13.771
+     "start": 9.142,
+     "end": 9.274
     },
     {
      "w": "cameras",
-     "start": 13.851,
-     "end": 14.331
+     "start": 9.354,
+     "end": 9.834
     },
     {
      "w": "under",
-     "start": 14.411,
-     "end": 14.651
+     "start": 9.914,
+     "end": 10.154
     },
     {
      "w": "the",
-     "start": 14.691,
-     "end": 14.731
+     "start": 10.194,
+     "end": 10.234
     },
     {
      "w": "stadium",
-     "start": 14.811,
-     "end": 15.211
+     "start": 10.314,
+     "end": 10.714
     },
     {
      "w": "roof",
-     "start": 15.291,
-     "end": 15.611
+     "start": 10.794,
+     "end": 11.114
     },
     {
      "w": "follow",
-     "start": 15.771,
-     "end": 16.091
+     "start": 11.274,
+     "end": 11.594
     },
     {
      "w": "every",
-     "start": 16.251,
-     "end": 16.491
+     "start": 11.754,
+     "end": 11.994
     },
     {
      "w": "player.",
-     "start": 16.571,
-     "end": 17.211
+     "start": 12.074,
+     "end": 12.714
     }
    ]
   },
   {
    "line": 4,
-   "start": 17.424,
-   "end": 21.864,
-   "text": "But a player isn't a dot. A knee can be ahead while the feet are behind.",
+   "start": 12.927,
+   "end": 17.043,
+   "text": "But a player isn't a dot. A knee can be ahead while the feet aren't.",
    "words": [
     {
      "w": "But",
-     "start": 17.424,
-     "end": 17.554
+     "start": 12.927,
+     "end": 13.057
     },
     {
      "w": "a",
-     "start": 17.594,
-     "end": 17.634
+     "start": 13.097,
+     "end": 13.137
     },
     {
      "w": "player",
-     "start": 17.714,
-     "end": 18.114
+     "start": 13.217,
+     "end": 13.617
     },
     {
      "w": "isn't",
-     "start": 18.194,
-     "end": 18.434
+     "start": 13.777,
+     "end": 13.937
     },
     {
      "w": "a",
-     "start": 18.514,
-     "end": 18.594
+     "start": 14.017,
+     "end": 14.097
     },
     {
      "w": "dot.",
-     "start": 18.674,
-     "end": 19.174
+     "start": 14.177,
+     "end": 14.667
     },
     {
      "w": "A",
-     "start": 19.294,
-     "end": 19.374
+     "start": 14.787,
+     "end": 14.867
     },
     {
      "w": "knee",
-     "start": 19.454,
-     "end": 19.614
+     "start": 14.947,
+     "end": 15.107
     },
     {
      "w": "can",
-     "start": 19.694,
-     "end": 19.774
+     "start": 15.187,
+     "end": 15.267
     },
     {
      "w": "be",
-     "start": 19.854,
-     "end": 19.934
+     "start": 15.347,
+     "end": 15.427
     },
     {
      "w": "ahead",
-     "start": 20.174,
-     "end": 20.414
+     "start": 15.667,
+     "end": 15.907
     },
     {
      "w": "while",
-     "start": 20.494,
-     "end": 20.654
+     "start": 15.987,
+     "end": 16.147
     },
     {
      "w": "the",
-     "start": 20.694,
-     "end": 20.734
+     "start": 16.187,
+     "end": 16.227
     },
     {
      "w": "feet",
-     "start": 20.814,
-     "end": 21.054
+     "start": 16.307,
+     "end": 16.547
     },
     {
-     "w": "are",
-     "start": 21.134,
-     "end": 21.214
-    },
-    {
-     "w": "behind.",
-     "start": 21.294,
-     "end": 22.014
+     "w": "aren't.",
+     "start": 16.627,
+     "end": 17.187
     }
    ]
   },
   {
    "line": 5,
-   "start": 22.214,
-   "end": 26.87,
+   "start": 17.393,
+   "end": 22.048,
    "text": "So the computer tracks every body part, and the line starts at the defender's nearest one.",
    "words": [
     {
      "w": "So",
-     "start": 22.214,
-     "end": 22.374
+     "start": 17.393,
+     "end": 17.553
     },
     {
      "w": "the",
-     "start": 22.414,
-     "end": 22.454
+     "start": 17.593,
+     "end": 17.633
     },
     {
      "w": "computer",
-     "start": 22.654,
-     "end": 22.854
+     "start": 17.833,
+     "end": 18.033
     },
     {
      "w": "tracks",
-     "start": 22.934,
-     "end": 23.254
+     "start": 18.113,
+     "end": 18.433
     },
     {
      "w": "every",
-     "start": 23.334,
-     "end": 23.574
+     "start": 18.513,
+     "end": 18.753
     },
     {
      "w": "body",
-     "start": 23.654,
-     "end": 23.894
+     "start": 18.833,
+     "end": 19.073
     },
     {
      "w": "part,",
-     "start": 23.974,
-     "end": 24.454
+     "start": 19.153,
+     "end": 19.633
     },
     {
      "w": "and",
-     "start": 24.494,
-     "end": 24.534
+     "start": 19.673,
+     "end": 19.713
     },
     {
      "w": "the",
-     "start": 24.614,
-     "end": 24.654
+     "start": 19.793,
+     "end": 19.833
     },
     {
      "w": "line",
-     "start": 24.694,
-     "end": 24.934
+     "start": 19.873,
+     "end": 20.113
     },
     {
      "w": "starts",
-     "start": 25.014,
-     "end": 25.334
+     "start": 20.193,
+     "end": 20.513
     },
     {
      "w": "at",
-     "start": 25.374,
-     "end": 25.414
+     "start": 20.553,
+     "end": 20.593
     },
     {
      "w": "the",
-     "start": 25.494,
-     "end": 25.534
+     "start": 20.673,
+     "end": 20.713
     },
     {
      "w": "defender's",
-     "start": 25.574,
-     "end": 26.134
+     "start": 20.753,
+     "end": 21.313
     },
     {
      "w": "nearest",
-     "start": 26.334,
-     "end": 26.534
+     "start": 21.513,
+     "end": 21.713
     },
     {
      "w": "one.",
-     "start": 26.614,
-     "end": 27.014
+     "start": 21.793,
+     "end": 22.193
     }
    ]
   },
   {
    "line": 6,
-   "start": 27.22,
-   "end": 31.173,
+   "start": 22.398,
+   "end": 26.352,
    "text": "But cameras take pictures in steps, and a pass can fall between them.",
    "words": [
     {
      "w": "But",
-     "start": 27.22,
-     "end": 27.359
+     "start": 22.398,
+     "end": 22.537
     },
     {
      "w": "cameras",
-     "start": 27.439,
-     "end": 27.839
+     "start": 22.617,
+     "end": 23.017
     },
     {
      "w": "take",
-     "start": 27.959,
-     "end": 28.079
+     "start": 23.137,
+     "end": 23.257
     },
     {
      "w": "pictures",
-     "start": 28.279,
-     "end": 28.479
+     "start": 23.457,
+     "end": 23.657
     },
     {
      "w": "in",
-     "start": 28.519,
-     "end": 28.559
+     "start": 23.697,
+     "end": 23.737
     },
     {
      "w": "steps,",
-     "start": 28.719,
-     "end": 29.439
+     "start": 23.897,
+     "end": 24.617
     },
     {
      "w": "and",
-     "start": 29.479,
-     "end": 29.519
+     "start": 24.657,
+     "end": 24.697
     },
     {
      "w": "a",
-     "start": 29.599,
-     "end": 29.639
+     "start": 24.777,
+     "end": 24.817
     },
     {
      "w": "pass",
-     "start": 29.679,
-     "end": 29.999
+     "start": 24.857,
+     "end": 25.177
     },
     {
      "w": "can",
-     "start": 30.119,
-     "end": 30.239
+     "start": 25.297,
+     "end": 25.417
     },
     {
      "w": "fall",
-     "start": 30.319,
-     "end": 30.399
+     "start": 25.497,
+     "end": 25.577
     },
     {
      "w": "between",
-     "start": 30.479,
-     "end": 30.799
+     "start": 25.657,
+     "end": 25.977
     },
     {
      "w": "them.",
-     "start": 30.919,
-     "end": 31.279
+     "start": 26.097,
+     "end": 26.457
     }
    ]
   },
   {
    "line": 7,
-   "start": 31.523,
-   "end": 37.157,
+   "start": 26.702,
+   "end": 32.335,
    "text": "So a motion chip inside the ball, like the one that turns your phone's screen, marks every kick.",
    "words": [
     {
      "w": "So",
-     "start": 31.523,
-     "end": 31.763
+     "start": 26.702,
+     "end": 26.942
     },
     {
      "w": "a",
-     "start": 32.003,
-     "end": 32.043
+     "start": 27.182,
+     "end": 27.222
     },
     {
      "w": "motion",
-     "start": 32.083,
-     "end": 32.403
+     "start": 27.262,
+     "end": 27.582
     },
     {
      "w": "chip",
-     "start": 32.483,
-     "end": 32.643
+     "start": 27.662,
+     "end": 27.822
     },
     {
      "w": "inside",
-     "start": 32.723,
-     "end": 33.123
+     "start": 27.902,
+     "end": 28.302
     },
     {
      "w": "the",
-     "start": 33.203,
-     "end": 33.283
+     "start": 28.382,
+     "end": 28.462
     },
     {
      "w": "ball,",
-     "start": 33.443,
-     "end": 33.763
+     "start": 28.622,
+     "end": 28.942
     },
     {
      "w": "like",
-     "start": 33.843,
-     "end": 33.923
+     "start": 29.022,
+     "end": 29.102
     },
     {
      "w": "the",
-     "start": 34.003,
-     "end": 34.083
+     "start": 29.182,
+     "end": 29.262
     },
     {
      "w": "one",
-     "start": 34.163,
-     "end": 34.243
+     "start": 29.342,
+     "end": 29.422
     },
     {
      "w": "that",
-     "start": 34.323,
-     "end": 34.403
+     "start": 29.502,
+     "end": 29.582
     },
     {
      "w": "turns",
-     "start": 34.523,
-     "end": 34.696
+     "start": 29.702,
+     "end": 29.875
     },
     {
      "w": "your",
-     "start": 34.75,
-     "end": 34.803
+     "start": 29.929,
+     "end": 29.982
     },
     {
      "w": "phone's",
-     "start": 34.923,
-     "end": 35.123
+     "start": 30.102,
+     "end": 30.302
     },
     {
      "w": "screen,",
-     "start": 35.363,
-     "end": 35.843
+     "start": 30.542,
+     "end": 31.022
     },
     {
      "w": "marks",
-     "start": 35.923,
-     "end": 36.323
+     "start": 31.102,
+     "end": 31.502
     },
     {
      "w": "every",
-     "start": 36.403,
-     "end": 36.643
+     "start": 31.582,
+     "end": 31.822
     },
     {
      "w": "kick.",
-     "start": 36.803,
-     "end": 37.283
+     "start": 31.982,
+     "end": 32.462
     }
    ]
   },
   {
    "line": 8,
-   "start": 37.507,
-   "end": 40.638,
-   "text": "But some touches are too light for any camera to see.",
+   "start": 32.685,
+   "end": 35.627,
+   "text": "But some touches are too light for cameras to see.",
    "words": [
     {
      "w": "But",
-     "start": 37.507,
-     "end": 37.645
+     "start": 32.685,
+     "end": 32.835
     },
     {
      "w": "some",
-     "start": 37.725,
-     "end": 37.885
+     "start": 32.915,
+     "end": 33.075
     },
     {
      "w": "touches",
-     "start": 37.965,
-     "end": 38.365
+     "start": 33.155,
+     "end": 33.635
     },
     {
      "w": "are",
-     "start": 38.445,
-     "end": 38.605
+     "start": 33.715,
+     "end": 33.875
     },
     {
      "w": "too",
-     "start": 38.685,
-     "end": 38.845
+     "start": 33.995,
+     "end": 34.115
     },
     {
      "w": "light",
-     "start": 38.925,
-     "end": 39.165
+     "start": 34.195,
+     "end": 34.435
     },
     {
      "w": "for",
-     "start": 39.245,
-     "end": 39.405
+     "start": 34.515,
+     "end": 34.595
     },
     {
-     "w": "any",
-     "start": 39.485,
-     "end": 39.645
-    },
-    {
-     "w": "camera",
-     "start": 39.725,
-     "end": 40.045
+     "w": "cameras",
+     "start": 34.675,
+     "end": 34.995
     },
     {
      "w": "to",
-     "start": 40.125,
-     "end": 40.205
+     "start": 35.075,
+     "end": 35.235
     },
     {
      "w": "see.",
-     "start": 40.285,
-     "end": 40.845
+     "start": 35.395,
+     "end": 35.795
     }
    ]
   },
   {
    "line": 9,
-   "start": 40.988,
-   "end": 44.792,
+   "start": 35.977,
+   "end": 39.782,
    "text": "The chip feels them anyway, because even a brush jolts the ball.",
    "words": [
     {
      "w": "The",
-     "start": 40.988,
-     "end": 41.038
+     "start": 35.977,
+     "end": 36.028
     },
     {
      "w": "chip",
-     "start": 41.198,
-     "end": 41.358
+     "start": 36.188,
+     "end": 36.348
     },
     {
      "w": "feels",
-     "start": 41.518,
-     "end": 41.758
+     "start": 36.508,
+     "end": 36.748
     },
     {
      "w": "them",
-     "start": 41.838,
-     "end": 41.918
+     "start": 36.828,
+     "end": 36.908
     },
     {
      "w": "anyway,",
-     "start": 41.998,
-     "end": 42.718
+     "start": 36.988,
+     "end": 37.708
     },
     {
      "w": "because",
-     "start": 42.878,
-     "end": 43.038
+     "start": 37.868,
+     "end": 38.028
     },
     {
      "w": "even",
-     "start": 43.118,
-     "end": 43.278
+     "start": 38.108,
+     "end": 38.268
     },
     {
      "w": "a",
-     "start": 43.358,
-     "end": 43.438
+     "start": 38.348,
+     "end": 38.428
     },
     {
      "w": "brush",
-     "start": 43.518,
-     "end": 43.838
+     "start": 38.508,
+     "end": 38.828
     },
     {
      "w": "jolts",
-     "start": 43.918,
-     "end": 44.238
+     "start": 38.908,
+     "end": 39.228
     },
     {
      "w": "the",
-     "start": 44.278,
-     "end": 44.318
+     "start": 39.268,
+     "end": 39.308
     },
     {
      "w": "ball.",
-     "start": 44.398,
-     "end": 44.958
+     "start": 39.388,
+     "end": 39.948
     }
    ]
   },
   {
    "line": 10,
-   "start": 45.142,
-   "end": 49.202,
+   "start": 40.132,
+   "end": 44.191,
    "text": "Follow along, because next we are building noise-cancelling headphones.",
    "words": [
     {
      "w": "Follow",
-     "start": 45.142,
-     "end": 45.414
+     "start": 40.132,
+     "end": 40.404
     },
     {
      "w": "along,",
-     "start": 45.654,
-     "end": 46.054
+     "start": 40.644,
+     "end": 41.044
     },
     {
      "w": "because",
-     "start": 46.214,
-     "end": 46.374
+     "start": 41.204,
+     "end": 41.364
     },
     {
      "w": "next",
-     "start": 46.454,
-     "end": 46.854
+     "start": 41.444,
+     "end": 41.844
     },
     {
      "w": "we",
-     "start": 47.014,
-     "end": 47.094
+     "start": 42.004,
+     "end": 42.084
     },
     {
      "w": "are",
-     "start": 47.174,
-     "end": 47.254
+     "start": 42.164,
+     "end": 42.244
     },
     {
      "w": "building",
-     "start": 47.414,
-     "end": 47.574
+     "start": 42.404,
+     "end": 42.564
     },
     {
      "w": "noise-cancelling",
-     "start": 47.654,
-     "end": 48.374
+     "start": 42.644,
+     "end": 43.364
     },
     {
      "w": "headphones.",
-     "start": 48.454,
-     "end": 49.334
+     "start": 43.444,
+     "end": 44.324
     }
    ]
   },
   {
    "line": 11,
-   "start": 49.552,
-   "end": 57.569,
-   "text": "The ball says when, the cameras say where. In 2026, a brush on a head was the pass, with a teammate past the line.",
+   "start": 44.541,
+   "end": 52.56,
+   "text": "The ball says when, the cameras say where. In 2026, a brush on a head was the pass, and a teammate was offside.",
    "words": [
     {
      "w": "The",
-     "start": 49.552,
-     "end": 49.685
+     "start": 44.541,
+     "end": 44.676
     },
     {
      "w": "ball",
-     "start": 49.805,
-     "end": 49.925
+     "start": 44.796,
+     "end": 44.916
     },
     {
      "w": "says",
-     "start": 50.005,
-     "end": 50.245
+     "start": 44.996,
+     "end": 45.236
     },
     {
      "w": "when,",
-     "start": 50.325,
-     "end": 50.965
+     "start": 45.316,
+     "end": 45.956
     },
     {
      "w": "the",
-     "start": 51.045,
-     "end": 51.125
+     "start": 46.036,
+     "end": 46.116
     },
     {
      "w": "cameras",
-     "start": 51.205,
-     "end": 51.685
+     "start": 46.236,
+     "end": 46.676
     },
     {
      "w": "say",
-     "start": 51.805,
-     "end": 51.925
+     "start": 46.796,
+     "end": 46.916
     },
     {
      "w": "where.",
-     "start": 52.005,
-     "end": 52.502
+     "start": 47.076,
+     "end": 47.521
     },
     {
      "w": "In",
-     "start": 52.625,
-     "end": 52.785
+     "start": 47.616,
+     "end": 47.776
     },
     {
      "w": "2026,",
-     "start": 52.905,
-     "end": 53.905
+     "start": 47.896,
+     "end": 48.896
     },
     {
      "w": "a",
-     "start": 53.945,
-     "end": 53.985
+     "start": 48.936,
+     "end": 48.976
     },
     {
      "w": "brush",
-     "start": 54.065,
-     "end": 54.305
+     "start": 49.056,
+     "end": 49.296
     },
     {
      "w": "on",
-     "start": 54.385,
-     "end": 54.465
+     "start": 49.376,
+     "end": 49.456
     },
     {
      "w": "a",
-     "start": 54.545,
-     "end": 54.585
+     "start": 49.536,
+     "end": 49.576
     },
     {
      "w": "head",
-     "start": 54.625,
-     "end": 54.945
+     "start": 49.616,
+     "end": 49.936
     },
     {
      "w": "was",
-     "start": 55.025,
-     "end": 55.105
+     "start": 50.016,
+     "end": 50.096
     },
     {
      "w": "the",
-     "start": 55.185,
-     "end": 55.265
+     "start": 50.176,
+     "end": 50.256
     },
     {
      "w": "pass,",
-     "start": 55.505,
-     "end": 55.905
+     "start": 50.496,
+     "end": 50.896
     },
     {
-     "w": "with",
-     "start": 55.985,
-     "end": 56.065
+     "w": "and",
+     "start": 50.936,
+     "end": 50.976
     },
     {
      "w": "a",
-     "start": 56.118,
-     "end": 56.172
+     "start": 51.056,
+     "end": 51.096
     },
     {
      "w": "teammate",
-     "start": 56.225,
-     "end": 56.625
+     "start": 51.136,
+     "end": 51.696
     },
     {
-     "w": "past",
-     "start": 56.705,
-     "end": 56.945
+     "w": "was",
+     "start": 51.776,
+     "end": 51.856
     },
     {
-     "w": "the",
-     "start": 56.985,
-     "end": 57.025
-    },
-    {
-     "w": "line.",
-     "start": 57.105,
-     "end": 57.745
+     "w": "offside.",
+     "start": 51.936,
+     "end": 52.736
     }
    ]
   },
   {
    "line": 12,
-   "start": 57.919,
-   "end": 63.371,
-   "text": "The chip checks five hundred times a second, and it was first tested in Qatar in 2021.",
+   "start": 52.91,
+   "end": 58.683,
+   "text": "The chip checks five hundred times a second. It was first tested at the 2021 Arab Cup.",
    "words": [
     {
      "w": "The",
-     "start": 57.919,
-     "end": 58.049
+     "start": 52.91,
+     "end": 52.959
     },
     {
      "w": "chip",
-     "start": 58.169,
-     "end": 58.289
+     "start": 53.119,
+     "end": 53.279
     },
     {
      "w": "checks",
-     "start": 58.369,
-     "end": 58.689
+     "start": 53.359,
+     "end": 53.679
     },
     {
      "w": "five",
-     "start": 58.769,
-     "end": 59.009
+     "start": 53.839,
+     "end": 54.079
     },
     {
      "w": "hundred",
-     "start": 59.089,
-     "end": 59.329
+     "start": 54.159,
+     "end": 54.399
     },
     {
      "w": "times",
-     "start": 59.409,
-     "end": 59.649
+     "start": 54.479,
+     "end": 54.799
     },
     {
      "w": "a",
-     "start": 59.729,
-     "end": 59.889
+     "start": 54.839,
+     "end": 54.879
     },
     {
-     "w": "second,",
-     "start": 60.089,
-     "end": 60.529
+     "w": "second.",
+     "start": 55.039,
+     "end": 55.519
     },
     {
-     "w": "and",
-     "start": 60.569,
-     "end": 60.609
-    },
-    {
-     "w": "it",
-     "start": 60.649,
-     "end": 60.689
+     "w": "It",
+     "start": 55.749,
+     "end": 55.829
     },
     {
      "w": "was",
-     "start": 60.769,
-     "end": 60.849
+     "start": 55.909,
+     "end": 55.989
     },
     {
      "w": "first",
-     "start": 60.929,
-     "end": 61.169
+     "start": 56.069,
+     "end": 56.309
     },
     {
      "w": "tested",
-     "start": 61.369,
-     "end": 61.569
+     "start": 56.509,
+     "end": 56.709
     },
     {
-     "w": "in",
-     "start": 61.649,
-     "end": 61.729
+     "w": "at",
+     "start": 56.789,
+     "end": 56.869
     },
     {
-     "w": "Qatar",
-     "start": 61.769,
-     "end": 62.209
+     "w": "the",
+     "start": 56.949,
+     "end": 57.029
     },
     {
-     "w": "in",
-     "start": 62.289,
-     "end": 62.449
+     "w": "2021",
+     "start": 57.149,
+     "end": 57.829
     },
     {
-     "w": "2021.",
-     "start": 62.569,
-     "end": 63.489
+     "w": "Arab",
+     "start": 57.989,
+     "end": 58.229
+    },
+    {
+     "w": "Cup.",
+     "start": 58.309,
+     "end": 58.789
     }
    ]
   },
   {
    "line": 13,
-   "start": 63.721,
-   "end": 67.211,
+   "start": 59.033,
+   "end": 62.523,
    "text": "And congrats, you just built the offside robot yourself.",
    "words": [
     {
      "w": "And",
-     "start": 63.721,
-     "end": 63.881
+     "start": 59.033,
+     "end": 59.193
     },
     {
      "w": "congrats,",
-     "start": 64.001,
-     "end": 64.841
+     "start": 59.313,
+     "end": 60.153
     },
     {
      "w": "you",
-     "start": 64.921,
-     "end": 65.001
+     "start": 60.233,
+     "end": 60.313
     },
     {
      "w": "just",
-     "start": 65.081,
-     "end": 65.241
+     "start": 60.393,
+     "end": 60.553
     },
     {
      "w": "built",
-     "start": 65.361,
-     "end": 65.481
+     "start": 60.673,
+     "end": 60.793
     },
     {
      "w": "the",
-     "start": 65.561,
-     "end": 65.641
+     "start": 60.873,
+     "end": 60.953
     },
     {
      "w": "offside",
-     "start": 65.721,
-     "end": 66.121
+     "start": 61.033,
+     "end": 61.433
     },
     {
      "w": "robot",
-     "start": 66.201,
-     "end": 66.521
+     "start": 61.513,
+     "end": 61.833
     },
     {
      "w": "yourself.",
-     "start": 66.641,
-     "end": 67.401
+     "start": 61.953,
+     "end": 62.713
     }
    ]
   },
   {
    "line": 14,
-   "start": 67.561,
-   "end": 71.104,
+   "start": 62.873,
+   "end": 66.415,
    "text": "Fans call it a robot. The referee still gets the blame.",
    "words": [
     {
      "w": "Fans",
-     "start": 67.561,
-     "end": 67.954
+     "start": 62.873,
+     "end": 63.266
     },
     {
      "w": "call",
-     "start": 68.034,
-     "end": 68.114
+     "start": 63.346,
+     "end": 63.426
     },
     {
      "w": "it",
-     "start": 68.194,
-     "end": 68.274
+     "start": 63.506,
+     "end": 63.586
     },
     {
      "w": "a",
-     "start": 68.314,
-     "end": 68.354
+     "start": 63.626,
+     "end": 63.666
     },
     {
      "w": "robot.",
-     "start": 68.434,
-     "end": 69.114
+     "start": 63.746,
+     "end": 64.426
     },
     {
      "w": "The",
-     "start": 69.154,
-     "end": 69.194
+     "start": 64.466,
+     "end": 64.506
     },
     {
      "w": "referee",
-     "start": 69.274,
-     "end": 69.754
+     "start": 64.586,
+     "end": 65.066
     },
     {
      "w": "still",
-     "start": 69.994,
-     "end": 70.234
+     "start": 65.306,
+     "end": 65.546
     },
     {
      "w": "gets",
-     "start": 70.314,
-     "end": 70.474
+     "start": 65.626,
+     "end": 65.786
     },
     {
      "w": "the",
-     "start": 70.554,
-     "end": 70.594
+     "start": 65.866,
+     "end": 65.906
     },
     {
      "w": "blame.",
-     "start": 70.634,
-     "end": 71.274
+     "start": 65.946,
+     "end": 66.586
     }
    ]
   }
