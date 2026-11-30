@@ -3,9 +3,9 @@
  "model": "eleven_v4",
  "tempo": 1.0,
  "gap": 0.35,
- "duration": 73.342,
- "words": 204,
- "words_per_sec": 2.78,
+ "duration": 67.337,
+ "words": 189,
+ "words_per_sec": 2.81,
  "lines": [
   {
    "line": 1,
@@ -63,1079 +63,1004 @@
   {
    "line": 2,
    "start": 4.169,
-   "end": 10.766,
-   "text": "A plane's deep engine hum soaks right through soft ear pads. So how do you stop a sound you can't block?",
+   "end": 8.681,
+   "text": "A plane's deep hum soaks through ear pads. So how do you stop it?",
    "words": [
     {
      "w": "A",
      "start": 4.169,
-     "end": 4.24
+     "end": 4.233
     },
     {
      "w": "plane's",
-     "start": 4.32,
-     "end": 4.72
+     "start": 4.313,
+     "end": 4.793
     },
     {
      "w": "deep",
-     "start": 4.8,
-     "end": 5.04
-    },
-    {
-     "w": "engine",
-     "start": 5.12,
-     "end": 5.44
+     "start": 4.953,
+     "end": 5.113
     },
     {
      "w": "hum",
-     "start": 5.52,
-     "end": 5.84
+     "start": 5.193,
+     "end": 5.593
     },
     {
      "w": "soaks",
-     "start": 5.92,
-     "end": 6.24
-    },
-    {
-     "w": "right",
-     "start": 6.4,
-     "end": 6.64
+     "start": 5.833,
+     "end": 6.153
     },
     {
      "w": "through",
-     "start": 6.76,
-     "end": 6.88
-    },
-    {
-     "w": "soft",
-     "start": 6.96,
-     "end": 7.2
+     "start": 6.233,
+     "end": 6.393
     },
     {
      "w": "ear",
-     "start": 7.28,
-     "end": 7.44
+     "start": 6.473,
+     "end": 6.553
     },
     {
      "w": "pads.",
-     "start": 7.52,
-     "end": 8.069
+     "start": 6.633,
+     "end": 7.333
     },
     {
      "w": "So",
-     "start": 8.25,
-     "end": 8.41
+     "start": 7.413,
+     "end": 7.573
     },
     {
      "w": "how",
-     "start": 8.65,
-     "end": 8.73
+     "start": 7.813,
+     "end": 7.893
     },
     {
      "w": "do",
-     "start": 8.81,
-     "end": 8.85
+     "start": 7.933,
+     "end": 7.973
     },
     {
      "w": "you",
-     "start": 8.89,
-     "end": 8.97
+     "start": 8.053,
+     "end": 8.133
     },
     {
      "w": "stop",
-     "start": 9.05,
-     "end": 9.29
+     "start": 8.293,
+     "end": 8.453
     },
     {
-     "w": "a",
-     "start": 9.33,
-     "end": 9.37
-    },
-    {
-     "w": "sound",
-     "start": 9.45,
-     "end": 9.77
-    },
-    {
-     "w": "you",
-     "start": 9.85,
-     "end": 9.93
-    },
-    {
-     "w": "can't",
-     "start": 10.01,
-     "end": 10.25
-    },
-    {
-     "w": "block?",
-     "start": 10.45,
-     "end": 10.89
+     "w": "it?",
+     "start": 8.533,
+     "end": 8.853
     }
    ]
   },
   {
    "line": 3,
-   "start": 11.116,
-   "end": 16.536,
+   "start": 9.031,
+   "end": 14.451,
    "text": "Sound is air pushing and pulling. So a tiny microphone listens to the hum.",
    "words": [
     {
      "w": "Sound",
-     "start": 11.116,
-     "end": 11.583
+     "start": 9.031,
+     "end": 9.498
     },
     {
      "w": "is",
-     "start": 11.663,
-     "end": 11.823
+     "start": 9.578,
+     "end": 9.738
     },
     {
      "w": "air",
-     "start": 11.983,
-     "end": 12.223
+     "start": 9.898,
+     "end": 10.138
     },
     {
      "w": "pushing",
-     "start": 12.383,
-     "end": 12.863
+     "start": 10.298,
+     "end": 10.778
     },
     {
      "w": "and",
-     "start": 12.943,
-     "end": 13.023
+     "start": 10.858,
+     "end": 10.938
     },
     {
      "w": "pulling.",
-     "start": 13.103,
-     "end": 13.823
+     "start": 11.018,
+     "end": 11.738
     },
     {
      "w": "So",
-     "start": 13.943,
-     "end": 14.063
+     "start": 11.858,
+     "end": 11.978
     },
     {
      "w": "a",
-     "start": 14.143,
-     "end": 14.303
+     "start": 12.058,
+     "end": 12.218
     },
     {
      "w": "tiny",
-     "start": 14.463,
-     "end": 14.623
+     "start": 12.378,
+     "end": 12.538
     },
     {
      "w": "microphone",
-     "start": 14.703,
-     "end": 15.343
+     "start": 12.618,
+     "end": 13.258
     },
     {
      "w": "listens",
-     "start": 15.423,
-     "end": 15.823
+     "start": 13.338,
+     "end": 13.738
     },
     {
      "w": "to",
-     "start": 15.863,
-     "end": 15.903
+     "start": 13.778,
+     "end": 13.818
     },
     {
      "w": "the",
-     "start": 15.983,
-     "end": 16.063
+     "start": 13.898,
+     "end": 13.978
     },
     {
      "w": "hum.",
-     "start": 16.143,
-     "end": 16.703
+     "start": 14.058,
+     "end": 14.618
     }
    ]
   },
   {
    "line": 4,
-   "start": 16.886,
-   "end": 20.921,
-   "text": "But the hum keeps changing, every time the engines or the wind change.",
+   "start": 14.801,
+   "end": 18.605,
+   "text": "But the hum keeps changing, as the engines and the wind change.",
    "words": [
     {
      "w": "But",
-     "start": 16.886,
-     "end": 17.03
+     "start": 14.801,
+     "end": 14.956
     },
     {
      "w": "the",
-     "start": 17.07,
-     "end": 17.11
+     "start": 14.996,
+     "end": 15.036
     },
     {
      "w": "hum",
-     "start": 17.19,
-     "end": 17.43
+     "start": 15.116,
+     "end": 15.356
     },
     {
      "w": "keeps",
-     "start": 17.51,
-     "end": 17.75
+     "start": 15.436,
+     "end": 15.676
     },
     {
      "w": "changing,",
-     "start": 17.91,
-     "end": 18.57
+     "start": 15.836,
+     "end": 16.556
     },
     {
-     "w": "every",
-     "start": 18.65,
-     "end": 18.81
-    },
-    {
-     "w": "time",
-     "start": 18.89,
-     "end": 19.05
+     "w": "as",
+     "start": 16.636,
+     "end": 16.716
     },
     {
      "w": "the",
-     "start": 19.13,
-     "end": 19.21
+     "start": 16.796,
+     "end": 16.876
     },
     {
      "w": "engines",
-     "start": 19.29,
-     "end": 19.77
+     "start": 16.956,
+     "end": 17.436
     },
     {
-     "w": "or",
-     "start": 19.85,
-     "end": 19.93
+     "w": "and",
+     "start": 17.516,
+     "end": 17.596
     },
     {
      "w": "the",
-     "start": 20.01,
-     "end": 20.05
+     "start": 17.636,
+     "end": 17.676
     },
     {
      "w": "wind",
-     "start": 20.09,
-     "end": 20.33
+     "start": 17.756,
+     "end": 17.996
     },
     {
      "w": "change.",
-     "start": 20.41,
-     "end": 21.05
+     "start": 18.076,
+     "end": 18.796
     }
    ]
   },
   {
    "line": 5,
-   "start": 21.271,
-   "end": 26.497,
+   "start": 18.955,
+   "end": 24.181,
    "text": "So a chip copies the wave and flips it upside down, thousands of times a second.",
    "words": [
     {
      "w": "So",
-     "start": 21.271,
-     "end": 21.509
+     "start": 18.955,
+     "end": 19.193
     },
     {
      "w": "a",
-     "start": 21.749,
-     "end": 21.829
+     "start": 19.433,
+     "end": 19.513
     },
     {
      "w": "chip",
-     "start": 21.909,
-     "end": 22.149
+     "start": 19.593,
+     "end": 19.833
     },
     {
      "w": "copies",
-     "start": 22.229,
-     "end": 22.629
+     "start": 19.913,
+     "end": 20.313
     },
     {
      "w": "the",
-     "start": 22.669,
-     "end": 22.709
+     "start": 20.353,
+     "end": 20.393
     },
     {
      "w": "wave",
-     "start": 22.789,
-     "end": 23.109
+     "start": 20.473,
+     "end": 20.793
     },
     {
      "w": "and",
-     "start": 23.189,
-     "end": 23.269
+     "start": 20.873,
+     "end": 20.953
     },
     {
      "w": "flips",
-     "start": 23.429,
-     "end": 23.669
+     "start": 21.113,
+     "end": 21.353
     },
     {
      "w": "it",
-     "start": 23.749,
-     "end": 23.829
+     "start": 21.433,
+     "end": 21.513
     },
     {
      "w": "upside",
-     "start": 23.949,
-     "end": 24.229
+     "start": 21.633,
+     "end": 21.913
     },
     {
      "w": "down,",
-     "start": 24.309,
-     "end": 24.949
+     "start": 21.993,
+     "end": 22.633
     },
     {
      "w": "thousands",
-     "start": 25.029,
-     "end": 25.429
+     "start": 22.713,
+     "end": 23.113
     },
     {
      "w": "of",
-     "start": 25.509,
-     "end": 25.549
+     "start": 23.193,
+     "end": 23.233
     },
     {
      "w": "times",
-     "start": 25.589,
-     "end": 25.829
+     "start": 23.273,
+     "end": 23.513
     },
     {
      "w": "a",
-     "start": 25.869,
-     "end": 25.909
+     "start": 23.553,
+     "end": 23.593
     },
     {
      "w": "second.",
-     "start": 25.989,
-     "end": 26.549
+     "start": 23.673,
+     "end": 24.233
     }
    ]
   },
   {
    "line": 6,
-   "start": 26.847,
-   "end": 31.727,
+   "start": 24.531,
+   "end": 29.411,
    "text": "But if the flipped wave is a fraction of a millisecond late, it can add noise instead.",
    "words": [
     {
      "w": "But",
-     "start": 26.847,
-     "end": 26.99
+     "start": 24.531,
+     "end": 24.675
     },
     {
      "w": "if",
-     "start": 27.03,
-     "end": 27.07
+     "start": 24.715,
+     "end": 24.755
     },
     {
      "w": "the",
-     "start": 27.15,
-     "end": 27.23
+     "start": 24.835,
+     "end": 24.915
     },
     {
      "w": "flipped",
-     "start": 27.31,
-     "end": 27.55
+     "start": 24.995,
+     "end": 25.235
     },
     {
      "w": "wave",
-     "start": 27.63,
-     "end": 27.87
+     "start": 25.315,
+     "end": 25.555
     },
     {
      "w": "is",
-     "start": 27.95,
-     "end": 28.03
+     "start": 25.635,
+     "end": 25.715
     },
     {
      "w": "a",
-     "start": 28.11,
-     "end": 28.19
+     "start": 25.795,
+     "end": 25.875
     },
     {
      "w": "fraction",
-     "start": 28.27,
-     "end": 28.67
+     "start": 25.955,
+     "end": 26.355
     },
     {
      "w": "of",
-     "start": 28.71,
-     "end": 28.75
+     "start": 26.395,
+     "end": 26.435
     },
     {
      "w": "a",
-     "start": 28.79,
-     "end": 28.83
+     "start": 26.475,
+     "end": 26.515
     },
     {
      "w": "millisecond",
-     "start": 28.91,
-     "end": 29.39
+     "start": 26.595,
+     "end": 27.075
     },
     {
      "w": "late,",
-     "start": 29.55,
-     "end": 30.11
+     "start": 27.235,
+     "end": 27.795
     },
     {
      "w": "it",
-     "start": 30.15,
-     "end": 30.19
+     "start": 27.835,
+     "end": 27.875
     },
     {
      "w": "can",
-     "start": 30.27,
-     "end": 30.43
+     "start": 27.955,
+     "end": 28.115
     },
     {
      "w": "add",
-     "start": 30.55,
-     "end": 30.67
+     "start": 28.235,
+     "end": 28.355
     },
     {
      "w": "noise",
-     "start": 30.75,
-     "end": 31.07
+     "start": 28.435,
+     "end": 28.755
     },
     {
      "w": "instead.",
-     "start": 31.15,
-     "end": 31.87
+     "start": 28.835,
+     "end": 29.555
     }
    ]
   },
   {
    "line": 7,
-   "start": 32.077,
-   "end": 37.949,
-   "text": "So it works best on deep, slow hums, because a tiny delay hardly matters to a long wave.",
+   "start": 29.761,
+   "end": 35.361,
+   "text": "So it works best on deep hums: their waves are long, so a tiny delay hardly matters.",
    "words": [
     {
      "w": "So",
-     "start": 32.077,
-     "end": 32.227
+     "start": 29.761,
+     "end": 29.921
     },
     {
      "w": "it",
-     "start": 32.307,
-     "end": 32.387
+     "start": 30.081,
+     "end": 30.161
     },
     {
      "w": "works",
-     "start": 32.507,
-     "end": 32.627
+     "start": 30.241,
+     "end": 30.481
     },
     {
      "w": "best",
-     "start": 32.707,
-     "end": 32.947
+     "start": 30.641,
+     "end": 30.801
     },
     {
      "w": "on",
-     "start": 33.027,
-     "end": 33.187
+     "start": 30.881,
+     "end": 30.961
     },
     {
-     "w": "deep,",
-     "start": 33.347,
-     "end": 33.827
+     "w": "deep",
+     "start": 31.121,
+     "end": 31.361
     },
     {
-     "w": "slow",
-     "start": 33.907,
-     "end": 34.227
+     "w": "hums:",
+     "start": 31.401,
+     "end": 32.081
     },
     {
-     "w": "hums,",
-     "start": 34.307,
-     "end": 34.947
+     "w": "their",
+     "start": 32.161,
+     "end": 32.241
     },
     {
-     "w": "because",
-     "start": 35.107,
-     "end": 35.267
+     "w": "waves",
+     "start": 32.361,
+     "end": 32.481
+    },
+    {
+     "w": "are",
+     "start": 32.561,
+     "end": 32.641
+    },
+    {
+     "w": "long,",
+     "start": 32.841,
+     "end": 33.201
+    },
+    {
+     "w": "so",
+     "start": 33.321,
+     "end": 33.441
     },
     {
      "w": "a",
-     "start": 35.347,
-     "end": 35.507
+     "start": 33.521,
+     "end": 33.601
     },
     {
      "w": "tiny",
-     "start": 35.667,
-     "end": 35.827
+     "start": 33.761,
+     "end": 33.921
     },
     {
      "w": "delay",
-     "start": 35.907,
-     "end": 36.307
+     "start": 34.001,
+     "end": 34.321
     },
     {
      "w": "hardly",
-     "start": 36.427,
-     "end": 36.707
+     "start": 34.401,
+     "end": 34.721
     },
     {
-     "w": "matters",
-     "start": 36.747,
-     "end": 37.107
-    },
-    {
-     "w": "to",
-     "start": 37.147,
-     "end": 37.187
-    },
-    {
-     "w": "a",
-     "start": 37.267,
-     "end": 37.347
-    },
-    {
-     "w": "long",
-     "start": 37.467,
-     "end": 37.587
-    },
-    {
-     "w": "wave.",
-     "start": 37.667,
-     "end": 38.227
+     "w": "matters.",
+     "start": 34.801,
+     "end": 35.441
     }
    ]
   },
   {
    "line": 8,
-   "start": 38.299,
-   "end": 42.062,
+   "start": 35.711,
+   "end": 39.474,
    "text": "But high, sharp sounds wiggle too fast for the chip to keep up.",
    "words": [
     {
      "w": "But",
-     "start": 38.299,
-     "end": 38.418
+     "start": 35.711,
+     "end": 35.83
     },
     {
      "w": "high,",
-     "start": 38.578,
-     "end": 39.058
+     "start": 35.99,
+     "end": 36.47
     },
     {
      "w": "sharp",
-     "start": 39.138,
-     "end": 39.378
+     "start": 36.55,
+     "end": 36.79
     },
     {
      "w": "sounds",
-     "start": 39.458,
-     "end": 39.858
+     "start": 36.87,
+     "end": 37.27
     },
     {
      "w": "wiggle",
-     "start": 39.938,
-     "end": 40.258
+     "start": 37.35,
+     "end": 37.67
     },
     {
      "w": "too",
-     "start": 40.378,
-     "end": 40.498
+     "start": 37.79,
+     "end": 37.91
     },
     {
      "w": "fast",
-     "start": 40.578,
-     "end": 40.898
+     "start": 37.99,
+     "end": 38.31
     },
     {
      "w": "for",
-     "start": 40.978,
-     "end": 41.058
+     "start": 38.39,
+     "end": 38.47
     },
     {
      "w": "the",
-     "start": 41.098,
-     "end": 41.138
+     "start": 38.51,
+     "end": 38.55
     },
     {
      "w": "chip",
-     "start": 41.218,
-     "end": 41.378
+     "start": 38.63,
+     "end": 38.79
     },
     {
      "w": "to",
-     "start": 41.418,
-     "end": 41.458
+     "start": 38.83,
+     "end": 38.87
     },
     {
      "w": "keep",
-     "start": 41.538,
-     "end": 41.698
+     "start": 38.95,
+     "end": 39.11
     },
     {
      "w": "up.",
-     "start": 41.778,
-     "end": 42.178
+     "start": 39.19,
+     "end": 39.59
     }
    ]
   },
   {
    "line": 9,
-   "start": 42.412,
-   "end": 45.995,
+   "start": 39.824,
+   "end": 43.407,
    "text": "So the soft cushions block those the old way, like earmuffs.",
    "words": [
     {
      "w": "So",
-     "start": 42.412,
-     "end": 42.563
+     "start": 39.824,
+     "end": 39.975
     },
     {
      "w": "the",
-     "start": 42.643,
-     "end": 42.723
+     "start": 40.055,
+     "end": 40.135
     },
     {
      "w": "soft",
-     "start": 42.803,
-     "end": 43.043
+     "start": 40.215,
+     "end": 40.455
     },
     {
      "w": "cushions",
-     "start": 43.123,
-     "end": 43.523
+     "start": 40.535,
+     "end": 40.935
     },
     {
      "w": "block",
-     "start": 43.603,
-     "end": 43.923
+     "start": 41.015,
+     "end": 41.335
     },
     {
      "w": "those",
-     "start": 44.043,
-     "end": 44.163
+     "start": 41.455,
+     "end": 41.575
     },
     {
      "w": "the",
-     "start": 44.243,
-     "end": 44.323
+     "start": 41.655,
+     "end": 41.735
     },
     {
      "w": "old",
-     "start": 44.403,
-     "end": 44.563
+     "start": 41.815,
+     "end": 41.975
     },
     {
      "w": "way,",
-     "start": 44.643,
-     "end": 45.043
+     "start": 42.055,
+     "end": 42.455
     },
     {
      "w": "like",
-     "start": 45.123,
-     "end": 45.283
+     "start": 42.535,
+     "end": 42.695
     },
     {
      "w": "earmuffs.",
-     "start": 45.403,
-     "end": 46.163
+     "start": 42.815,
+     "end": 43.575
     }
    ]
   },
   {
    "line": 10,
-   "start": 46.345,
-   "end": 49.725,
+   "start": 43.757,
+   "end": 47.137,
    "text": "Follow along, because next we are building popcorn.",
    "words": [
     {
      "w": "Follow",
-     "start": 46.345,
-     "end": 46.592
+     "start": 43.757,
+     "end": 44.004
     },
     {
      "w": "along,",
-     "start": 46.832,
-     "end": 47.232
+     "start": 44.244,
+     "end": 44.644
     },
     {
      "w": "because",
-     "start": 47.392,
-     "end": 47.552
+     "start": 44.804,
+     "end": 44.964
     },
     {
      "w": "next",
-     "start": 47.632,
-     "end": 48.032
+     "start": 45.044,
+     "end": 45.444
     },
     {
      "w": "we",
-     "start": 48.192,
-     "end": 48.272
+     "start": 45.604,
+     "end": 45.684
     },
     {
      "w": "are",
-     "start": 48.352,
-     "end": 48.512
+     "start": 45.764,
+     "end": 45.924
     },
     {
      "w": "building",
-     "start": 48.712,
-     "end": 48.912
+     "start": 46.124,
+     "end": 46.324
     },
     {
      "w": "popcorn.",
-     "start": 48.992,
-     "end": 49.872
+     "start": 46.404,
+     "end": 47.284
     }
    ]
   },
   {
    "line": 11,
-   "start": 50.075,
-   "end": 55.796,
-   "text": "You add its opposite. Where the hum pushes the air, the speaker pulls it, so the two cancel out.",
+   "start": 47.487,
+   "end": 52.807,
+   "text": "You add its opposite. Where the hum pushes the air, the speaker pulls, so the two cancel.",
    "words": [
     {
      "w": "You",
-     "start": 50.075,
-     "end": 50.224
+     "start": 47.487,
+     "end": 47.642
     },
     {
      "w": "add",
-     "start": 50.304,
-     "end": 50.464
+     "start": 47.722,
+     "end": 47.882
     },
     {
      "w": "its",
-     "start": 50.584,
-     "end": 50.704
+     "start": 48.002,
+     "end": 48.122
     },
     {
      "w": "opposite.",
-     "start": 50.784,
-     "end": 51.355
+     "start": 48.202,
+     "end": 48.777
     },
     {
      "w": "Where",
-     "start": 51.464,
-     "end": 51.624
+     "start": 48.862,
+     "end": 49.022
     },
     {
      "w": "the",
-     "start": 51.664,
-     "end": 51.704
+     "start": 49.062,
+     "end": 49.102
     },
     {
      "w": "hum",
-     "start": 51.784,
-     "end": 52.024
+     "start": 49.182,
+     "end": 49.422
     },
     {
      "w": "pushes",
-     "start": 52.104,
-     "end": 52.504
+     "start": 49.542,
+     "end": 49.822
     },
     {
      "w": "the",
-     "start": 52.584,
-     "end": 52.624
+     "start": 49.902,
+     "end": 49.982
     },
     {
      "w": "air,",
-     "start": 52.664,
-     "end": 53.144
+     "start": 50.062,
+     "end": 50.462
     },
     {
      "w": "the",
-     "start": 53.184,
-     "end": 53.224
+     "start": 50.502,
+     "end": 50.542
     },
     {
      "w": "speaker",
-     "start": 53.304,
-     "end": 53.624
+     "start": 50.622,
+     "end": 50.942
     },
     {
-     "w": "pulls",
-     "start": 53.784,
-     "end": 54.104
-    },
-    {
-     "w": "it,",
-     "start": 54.184,
-     "end": 54.474
+     "w": "pulls,",
+     "start": 51.022,
+     "end": 51.742
     },
     {
      "w": "so",
-     "start": 54.554,
-     "end": 54.634
+     "start": 51.822,
+     "end": 51.902
     },
     {
      "w": "the",
-     "start": 54.714,
-     "end": 54.794
+     "start": 51.942,
+     "end": 51.982
     },
     {
      "w": "two",
-     "start": 54.874,
-     "end": 55.034
+     "start": 52.062,
+     "end": 52.222
     },
     {
-     "w": "cancel",
-     "start": 55.114,
-     "end": 55.434
-    },
-    {
-     "w": "out.",
-     "start": 55.514,
-     "end": 55.994
+     "w": "cancel.",
+     "start": 52.302,
+     "end": 52.942
     }
    ]
   },
   {
    "line": 12,
-   "start": 56.146,
-   "end": 64.747,
-   "text": "An engineer sketched it on a noisy flight in 1978. In 1986, two pilots wore his headsets around the world, nonstop.",
+   "start": 53.157,
+   "end": 58.742,
+   "text": "An engineer sketched it on a noisy flight in 1978, and the first headsets went to pilots.",
    "words": [
     {
      "w": "An",
-     "start": 56.146,
-     "end": 56.272
+     "start": 53.157,
+     "end": 53.27
     },
     {
      "w": "engineer",
-     "start": 56.432,
-     "end": 56.752
+     "start": 53.43,
+     "end": 53.75
     },
     {
      "w": "sketched",
-     "start": 56.832,
-     "end": 57.152
+     "start": 53.83,
+     "end": 54.15
     },
     {
      "w": "it",
-     "start": 57.232,
-     "end": 57.312
+     "start": 54.23,
+     "end": 54.31
     },
     {
      "w": "on",
-     "start": 57.392,
-     "end": 57.472
+     "start": 54.39,
+     "end": 54.47
     },
     {
      "w": "a",
-     "start": 57.552,
-     "end": 57.592
+     "start": 54.51,
+     "end": 54.55
     },
     {
      "w": "noisy",
-     "start": 57.632,
-     "end": 58.032
+     "start": 54.63,
+     "end": 54.95
     },
     {
      "w": "flight",
-     "start": 58.112,
-     "end": 58.432
+     "start": 55.03,
+     "end": 55.27
     },
     {
      "w": "in",
-     "start": 58.472,
-     "end": 58.512
+     "start": 55.35,
+     "end": 55.43
     },
     {
-     "w": "1978.",
-     "start": 58.592,
-     "end": 59.802
+     "w": "1978,",
+     "start": 55.47,
+     "end": 56.71
     },
     {
-     "w": "In",
-     "start": 59.882,
-     "end": 59.962
-    },
-    {
-     "w": "1986,",
-     "start": 60.002,
-     "end": 61.242
-    },
-    {
-     "w": "two",
-     "start": 61.282,
-     "end": 61.322
-    },
-    {
-     "w": "pilots",
-     "start": 61.482,
-     "end": 61.802
-    },
-    {
-     "w": "wore",
-     "start": 61.882,
-     "end": 62.042
-    },
-    {
-     "w": "his",
-     "start": 62.122,
-     "end": 62.202
-    },
-    {
-     "w": "headsets",
-     "start": 62.322,
-     "end": 62.682
-    },
-    {
-     "w": "around",
-     "start": 62.762,
-     "end": 63.162
+     "w": "and",
+     "start": 56.75,
+     "end": 56.79
     },
     {
      "w": "the",
-     "start": 63.202,
-     "end": 63.242
+     "start": 56.87,
+     "end": 56.95
     },
     {
-     "w": "world,",
-     "start": 63.322,
-     "end": 63.912
+     "w": "first",
+     "start": 57.07,
+     "end": 57.19
     },
     {
-     "w": "nonstop.",
-     "start": 63.992,
-     "end": 64.872
+     "w": "headsets",
+     "start": 57.27,
+     "end": 57.75
+    },
+    {
+     "w": "went",
+     "start": 57.83,
+     "end": 57.91
+    },
+    {
+     "w": "to",
+     "start": 57.99,
+     "end": 58.07
+    },
+    {
+     "w": "pilots.",
+     "start": 58.11,
+     "end": 58.87
     }
    ]
   },
   {
    "line": 13,
-   "start": 65.097,
-   "end": 68.635,
+   "start": 59.092,
+   "end": 62.63,
    "text": "And congrats, you just built noise-cancelling headphones yourself.",
    "words": [
     {
      "w": "And",
-     "start": 65.097,
-     "end": 65.247
+     "start": 59.092,
+     "end": 59.242
     },
     {
      "w": "congrats,",
-     "start": 65.327,
-     "end": 66.127
+     "start": 59.322,
+     "end": 60.122
     },
     {
      "w": "you",
-     "start": 66.207,
-     "end": 66.367
+     "start": 60.202,
+     "end": 60.362
     },
     {
      "w": "just",
-     "start": 66.447,
-     "end": 66.527
+     "start": 60.442,
+     "end": 60.522
     },
     {
      "w": "built",
-     "start": 66.607,
-     "end": 66.767
+     "start": 60.602,
+     "end": 60.762
     },
     {
      "w": "noise-cancelling",
-     "start": 66.847,
-     "end": 67.487
+     "start": 60.842,
+     "end": 61.482
     },
     {
      "w": "headphones",
-     "start": 67.567,
-     "end": 67.967
+     "start": 61.562,
+     "end": 61.962
     },
     {
      "w": "yourself.",
-     "start": 68.087,
-     "end": 68.767
+     "start": 62.082,
+     "end": 62.762
     }
    ]
   },
   {
    "line": 14,
-   "start": 68.985,
-   "end": 73.342,
+   "start": 62.98,
+   "end": 67.337,
    "text": "They can hush a jet engine, but your mom calling you for dinner still gets through.",
    "words": [
     {
      "w": "They",
-     "start": 68.985,
-     "end": 69.117
+     "start": 62.98,
+     "end": 63.112
     },
     {
      "w": "can",
-     "start": 69.197,
-     "end": 69.277
+     "start": 63.192,
+     "end": 63.272
     },
     {
      "w": "hush",
-     "start": 69.357,
-     "end": 69.517
+     "start": 63.352,
+     "end": 63.512
     },
     {
      "w": "a",
-     "start": 69.597,
-     "end": 69.677
+     "start": 63.592,
+     "end": 63.672
     },
     {
      "w": "jet",
-     "start": 69.757,
-     "end": 69.917
+     "start": 63.752,
+     "end": 63.912
     },
     {
      "w": "engine,",
-     "start": 69.997,
-     "end": 70.637
+     "start": 63.992,
+     "end": 64.632
     },
     {
      "w": "but",
-     "start": 70.717,
-     "end": 70.797
+     "start": 64.712,
+     "end": 64.792
     },
     {
      "w": "your",
-     "start": 70.877,
-     "end": 70.957
+     "start": 64.872,
+     "end": 64.952
     },
     {
      "w": "mom",
-     "start": 71.037,
-     "end": 71.197
+     "start": 65.032,
+     "end": 65.192
     },
     {
      "w": "calling",
-     "start": 71.277,
-     "end": 71.517
+     "start": 65.272,
+     "end": 65.512
     },
     {
      "w": "you",
-     "start": 71.597,
-     "end": 71.677
+     "start": 65.592,
+     "end": 65.672
     },
     {
      "w": "for",
-     "start": 71.717,
-     "end": 71.757
+     "start": 65.712,
+     "end": 65.752
     },
     {
      "w": "dinner",
-     "start": 71.837,
-     "end": 72.157
+     "start": 65.832,
+     "end": 66.152
     },
     {
      "w": "still",
-     "start": 72.317,
-     "end": 72.557
+     "start": 66.312,
+     "end": 66.552
     },
     {
      "w": "gets",
-     "start": 72.637,
-     "end": 72.797
+     "start": 66.632,
+     "end": 66.792
     },
     {
      "w": "through.",
-     "start": 72.877,
-     "end": 73.517
+     "start": 66.872,
+     "end": 67.512
     }
    ]
   }
