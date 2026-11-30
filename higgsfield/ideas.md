@@ -11517,3 +11517,99 @@ Not read
 - Wikipedia's Face ID page and Business Insider's infrared-camera test on Yahoo (both redirected and the second fetch
   was blocked), so the depth camera's history before 2017 and any mask that fooled it stay unchecked; Ahram Online's
   page on Egypt's polymer note (site error).
+
+## 2026-11-30 08:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; five web-fetch agents read 19 of 22 pages, see "Not read")
+- A new food build, "Why does a chocolate bar snap?" (tempering and bloom; no chocolate, cocoa or tempering in LINEUP
+  or these notes; 99's noodles and 123's popcorn are other foods). The crystals: melted chocolate "can recrystallize
+  six different ways" (Smithsonian magazine, "What Physics Tells Us About Making the Perfect Chocolate"), and "only one
+  of these (V) produces the snap and gloss desired by consumers"; Wikipedia's table gives Form V 34 C (93 F), "melts
+  near body temperature (37 °C)" ("Tempered chocolate"); it is "the type that melts in your mouth and not in your
+  hand" and "the type that has that sharp snap when you break a piece" (Smithsonian); cocoa butter "makes up almost
+  30% of chocolate" (Meeri Kim, AIP Inside Science, Aug 31 2021). Tempering: heat "to about 130 degrees Fahrenheit to
+  melt any existing crystals", cool "to 80 to 82 degrees, where the Form IV crystals can't exist but Form V can", then
+  warm to "about 90 degrees" (Smithsonian; Wikipedia's steps give other numbers, so a script names only 34 and 37 C).
+  Smooth first: "Before the invention of conching, chocolate had a gritty texture", conching "developed by Swiss
+  confectioner Rodolphe Lindt in 1879" (University of Edinburgh physics news, May 8 2019); "Conching can last from one
+  to four days" (Smithsonian NMAH, a conche of about 1920; Edinburgh says "several hours"); the machine left running
+  from Friday to Monday is told "as legend has it", and "The actual events leading to the discovery remain a mystery"
+  (Andy Boyd, Engines of Our Ingenuity 3079, Jul 28 2016). Bloom: fat bloom when "the cocoa butter inside melts and
+  separates", sugar bloom when "an excess of moisture" makes the sugar crystallize, and "it is harmless and safe to
+  eat" (Canadian Food Inspection Agency, Jul 2020); "Sugar bloom is the result of chocolate stored in a damp area like
+  the refrigerator", "Do not put chocolate in the refrigerator", keep it at "70-75 degrees Fahrenheit" (Jeannie
+  Nichols, MSU Extension, Mar 20 2015); fat bloom "feels slick and melts", sugar bloom "feels dry and does not melt to
+  the touch" (Wikipedia, "Chocolate bloom"). Build-It use (our reading): hook "Every chocolate bar is built to melt in
+  your mouth but not in your hand." (15 words); break1, early chocolate was gritty; fix, a machine that stirs it for
+  hours or days (1879; the weekend story told as a legend); break, melted chocolate that simply cools sets dull, soft
+  and crumbly, because its fat can freeze into six kinds of crystal; fix, tempering: melt it all, cool it, warm it a
+  little so only crystal number five is left, glossy, with a clean snap, melting at about 34 C, just under the mouth's
+  37; break, in a hot car the fat melts and comes up as grey streaks; fix, keep it cool and steady; break, in the
+  fridge damp air dissolves sugar on the surface, which dries as white dust; fix, a cool dry cupboard; reveal, the
+  white bar is still safe to eat, and a fingertip tells which bloom it is; stat "6 CRYSTALS" (or "34 °C"); tag one
+  light line (someone "saves" a bar in the fridge and pulls out a white one). December's gift boxes make it timely.
+  A made-up bar: no brand, no wrapper writing.
+  [Smithsonian magazine](https://www.smithsonianmag.com/science-nature/what-physics-tells-us-about-making-perfect-chocolate-180954252/),
+  [Wikipedia, Tempered chocolate](https://en.wikipedia.org/wiki/Tempered_chocolate),
+  [AIP Inside Science, Aug 31 2021](https://www.aip.org/inside-science/an-easier-way-to-temper-chocolate),
+  [University of Edinburgh, May 8 2019](https://www.ph.ed.ac.uk/news/2019/great-chocolate-is-a-complex-mix-of-science-physicists-reveal-19-05-08),
+  [Smithsonian NMAH, Chocolate-Making Conch](https://www.si.edu/object/nmah_1301436),
+  [Engines of Our Ingenuity 3079, Jul 28 2016](https://engines.egr.uh.edu/episode/3079),
+  [CFIA, Jul 2020](https://inspection.canada.ca/en/food-safety-consumers/fact-sheets/specific-products-and-risks/commonly-occurring-issues-food/chocolate-bloom),
+  [MSU Extension, Mar 20 2015](https://www.canr.msu.edu/news/blooming_chocolate),
+  [Wikipedia, Chocolate bloom](https://en.wikipedia.org/wiki/Chocolate_bloom)
+- A new planes build, "How does a plane land when the pilots can't see the runway?" (fog landings: the instrument
+  landing system and autoland; no autoland, instrument landing, glide slope or localizer in LINEUP or these notes;
+  119's windows and 124's black box are other planes builds). Why Britain built it: winter fogs when "Visibility at
+  these times could become as low as a few feet", and BEA's home base, Heathrow, "could effectively be closed for days
+  at a time" (Wikipedia, "Autoland"). How: "The localizer signal of the ILS may be used for lateral control even after
+  touchdown", "the vertical element (glideslope) originates from the projected touchdown point", a "radar altimeter"
+  gives the height "very precisely", and at "usually about 50 feet (15 m)" "the flight control computer will retard the
+  throttles and initiate a pitch-up maneuver"; "At least two and often three independent autopilot systems work in
+  concert" (Wikipedia). If one fails: with a fail-operational system "Approach, flare and landing can be completed by
+  the remaining part of the automatic system", and only that kind may land with "75 m" of runway visual range, a
+  fail-passive one "125 m" (Airbus's Julien Bernage, "LVO", ICAO WACAF seminar, Dakar, Jun 30-Jul 5 2025, slides of
+  2019); Business Today also gives "75 meters for CAT III (B) landing". First with passengers: "flight BE 343 on 10
+  June 1965", Trident G-ARPR, Paris to Heathrow (Wikipedia; Lee Cross, Airways), "the first automatic landing by a
+  civil airliner in scheduled passenger service" (Connor Kerr, MiGFlug, Sep 1 2026). Why fog still means delays:
+  planes "cannot be allowed to rely on that signal until the first aircraft is well clear of the runway and the 'Cat. 3
+  protected area'", Heathrow in Dec 2006 "from approximately 60 to 30 landings per hour" (Wikipedia); "every 1 min a
+  flight takes off/land, during fog the duration shifts to 3 min per flight", and in India a CAT III captain needs
+  "500 hours" (Richa Sharma, Business Today, Dec 18 2025). Timely: fog cancelled "at least 24 departures from
+  Heathrow and London City" on Monday Nov 9 2026, with "about 160 feet (50 m)" of visibility overnight, because
+  "Wider gaps between arrivals mean fewer landings each hour" (AeroCorner, Nov 9 2026); for Kef Tenbeni, Kuwait's
+  visibility "dropped to less than 100 metres" and incoming flights went to neighbouring countries on Nov 9 2025:
+  "Dense fog is common during Kuwait's winter season" (Sakina Fatima, Siasat; Arab Times, same day). Build-It use (our
+  reading): hook "On the foggiest days, the plane lands itself while the pilots watch." (12 words); break1, London's
+  winter fogs could close Heathrow for days: how do you land when you cannot see the ground?; fix, two radio beams
+  from the runway, one for left and right, one for up and down, which the autopilot follows down like a rail; break,
+  the last few metres need the exact height; fix, a radio altimeter, and at about 15 m the computer pulls the power
+  back and lifts the nose; break, what if the autopilot fails just above the runway?; fix, two or three autopilots
+  work together, and if one fails the others still land; break, a plane near the antennas spoils the beam; fix, on
+  fog days that area is kept clear and landings are spaced out, which is why fog means delays; reveal, Paris to
+  London on June 10 1965, the first automatic landing with passengers, and today an airliner can land with only about
+  75 m of runway in sight, less than a football pitch (our comparison); stat "75 M" (or "1965"); tag one light line
+  (the passengers clap for the pilots). The FAA dropped the IIIa/IIIb/IIIc labels ("These definitions are outdated",
+  AC 120-118, Jul 2 2018), so a script says "the thickest fog", not "CAT IIIB". A made-up airliner, no airline
+  colours or logo; no faces.
+  [Wikipedia, Autoland](https://en.wikipedia.org/wiki/Autoland),
+  [Airways, Lee Cross](https://airwaysmag.com/new-post/6-10-1965-worlds-first-automatic-landing),
+  [MiGFlug, Sep 1 2026](https://migflug.com/afterburner/hawker-siddeley-trident-first-airliner-autoland-bea/),
+  [Airbus at ICAO WACAF, 2025](https://www2023.icao.int/WACAF/Documents/Meetings/2025/Regional-Seminar-Aircraft-2025/ICAO_WACAF_Workshop_LVO.pdf),
+  [FAA AC 120-118, Jul 2 2018](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_120-118.pdf),
+  [Business Today, Dec 18 2025](https://www.businesstoday.in/india/story/explained-why-even-cat-iii-compliant-flights-get-hit-by-low-visibility-during-fog-507230-2025-12-18),
+  [AeroCorner, Nov 9 2026](https://aerocorner.com/news/heathrow-london-city-fog-flight-cancellations/),
+  [Siasat, Nov 9 2025](https://www.siasat.com/kuwait-flights-back-on-schedule-after-fog-disruption-3293645/),
+  [Arab Times, Nov 9 2025](https://www.arabtimesonline.com/news/dense-fog-causes-flight-diversions-kuwait-airport-operations-now-stable)
+
+Checked, nothing new
+- Year on TikTok 2026 is not out (the search gave TikTok Next 2026 of Jan 14 and the 2025 recap, here); the free AI
+  video search gave pages here (Higgsfield's free-unlimited 2026 post, Dreamina's recurring-credit lists, invideo's
+  7-day Seedance offer, Scrimba, Atlas Cloud, Film Daily); the YouTube Shorts feature search gave Made on YouTube 2026
+  (Sep 23, here). No new free video window: pictures only, on the website with the Unlimited switch; no video jobs.
+
+Not read
+- Smithsonian's "The First Autolanding" (site error), CASA's low-visibility page (robots.txt unreachable) and the UK
+  CAA's GM1 SPA.LVO.100 (a login page), so the 75 m rests on Airbus's slides and Business Today, not on EASA's own
+  text. Wikipedia's "less than one in a million" for autoland's failure rate came back as a fragment: check its
+  sentence before a script uses it.
