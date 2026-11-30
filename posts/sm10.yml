@@ -1,0 +1,40 @@
+episode: sm10                     # Survival Mode 10: You vs the City (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-01
+video:
+  en: media/sm10-en.mp4
+  ar: media/sm10-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm10 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-01T20:15:00Z"      # 12:15 PT Tue Dec 1; the full video goes public on YouTube at 10:00 PT
+  title: "21 Elephants Crossed This Bridge 🐘 Survival Mode: You vs the City"
+  text: |
+    No bridge. No driver. No drain. 🌆
+    Level 1: Brooklyn. A river blocks the way, and the engineer who planned the bridge died before the work even started. So who finished it? His wife, Emily. She learned the math, ran the job, and rode across first.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the river, the traffic, the flood or the fire? 👇
+  tags:
+    tiktok: "#survival #engineering #brooklynbridge #howitworks #learnontiktok"
+    instagram: "#survival #engineering #brooklynbridge #howitworks #history"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-01T18:30:00Z"      # 10:30 PT Tue Dec 1 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "21 فيل مشوا على هالجسر 🐘 طور البقاء: أنت ضد المدينة"
+  text:
+    default: |
+      بدون جسر. بدون سواق. بدون بلاعة. 🌆
+      المرحلة الأولى: بروكلين. نهر في الطريق، والمهندس اللي خطّط الجسر مات قبل ما يبدأ الشغل. فمين كمّله؟ زوجته إميلي. تعلّمت الحساب، وأدارت الشغل، وأول وحدة عبرته.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يهزمك أول: النهر، ولا الزحمة، ولا الفيضان، ولا الحريق؟ 👇
+    tiktok: |
+      بدون جسر. بدون سواق. بدون بلاعة. 🌆
+      المرحلة الأولى: بروكلين. نهر في الطريق، والمهندس اللي خطّط الجسر مات قبل ما يبدأ الشغل. فمين كمّله؟ زوجته إميلي. تعلّمت الحساب، وأدارت الشغل، وأول وحدة عبرته.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يهزمك أول: النهر، ولا الزحمة، ولا الفيضان، ولا الحريق؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #جسر_بروكلين #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #جسر_بروكلين #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"
