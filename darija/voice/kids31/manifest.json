@@ -15,17 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 149,
+ "requested_characters": 26,
  "recorded_this_run": [
-  "p01k",
-  "p02k",
-  "p03k",
-  "p04k",
-  "p05k",
-  "w5",
-  "Lw",
-  "Asl",
-  "Lsl"
+  "p01k"
  ],
  "notes": [],
  "lines": [
@@ -33,10 +25,10 @@
    "id": "p01k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "How many children do you have?",
-   "characters": 30,
+   "text": "How many kids do you have?",
+   "characters": 26,
    "model": "eleven_v4",
-   "seconds": 2.08
+   "seconds": 1.84
   },
   {
    "id": "p02k",
