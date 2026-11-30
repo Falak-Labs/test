@@ -1,4 +1,4 @@
-# Post status 2026-11-29T07:34:43+00:00
+# Post status 2026-11-30T19:41:31+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -88,20 +88,20 @@
 | ep105-brooklyn | en.tiktok | sent |  | 2026-11-29T02:31:53.223Z https://tiktok.com/@congratsengineer/video/7713415078250433805 |
 | ep106-riyadhmetro | ar.instagram | scheduled (not re-read) |  | 2026-11-29T08:00:00.000Z |
 | ep106-riyadhmetro | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T08:30:00.000Z |
-| ep106-riyadhmetro | en.instagram | scheduled |  | 2026-11-29T14:00:00.000Z |
-| ep106-riyadhmetro | en.tiktok | scheduled |  | 2026-11-29T14:00:00.000Z |
+| ep106-riyadhmetro | en.instagram | sent |  | 2026-11-29T14:02:59.718Z https://www.instagram.com/reel/DgU_1TPKbli/ |
+| ep106-riyadhmetro | en.tiktok | sent |  | 2026-11-29T14:04:59.141Z https://tiktok.com/@congratsengineer/video/7713593551199948045 |
 | ep107-chairlift | ar.instagram | scheduled (not re-read) |  | 2026-11-29T11:00:00.000Z |
 | ep107-chairlift | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T11:30:00.000Z |
-| ep107-chairlift | en.instagram | scheduled |  | 2026-11-29T16:30:00.000Z |
-| ep107-chairlift | en.tiktok | scheduled |  | 2026-11-29T16:30:00.000Z |
+| ep107-chairlift | en.instagram | sent |  | 2026-11-29T16:31:27.464Z https://www.instagram.com/reel/DgVQ25IOq0f/ |
+| ep107-chairlift | en.tiktok | sent |  | 2026-11-29T16:31:46.635Z https://tiktok.com/@congratsengineer/video/7713631641108876557 |
 | ep108-resurfacer | ar.instagram | scheduled (not re-read) |  | 2026-11-29T14:00:00.000Z |
 | ep108-resurfacer | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T14:30:00.000Z |
-| ep108-resurfacer | en.instagram | scheduled |  | 2026-11-29T19:00:00.000Z |
-| ep108-resurfacer | en.tiktok | scheduled |  | 2026-11-29T19:00:00.000Z |
+| ep108-resurfacer | en.instagram | sent |  | 2026-11-29T19:04:25.211Z https://www.instagram.com/reel/DgViNLcRJLL/ |
+| ep108-resurfacer | en.tiktok | sent |  | 2026-11-29T19:03:13.924Z https://tiktok.com/@congratsengineer/video/7713670840470015246 |
 | ep109-eastgate | ar.instagram | scheduled (not re-read) |  | 2026-11-29T17:00:00.000Z |
 | ep109-eastgate | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T20:30:00.000Z |
-| ep109-eastgate | en.instagram | scheduled |  | 2026-11-29T21:30:00.000Z |
-| ep109-eastgate | en.tiktok | scheduled |  | 2026-11-29T21:30:00.000Z |
+| ep109-eastgate | en.instagram | sent |  | 2026-11-29T21:32:00.530Z https://www.instagram.com/reel/DgVzKO9Tqbj/ |
+| ep109-eastgate | en.tiktok | sent |  | 2026-11-29T21:31:05.760Z https://tiktok.com/@congratsengineer/video/7713708887232236814 |
 | ep11-airplane | ar.instagram | sent |  | 2026-11-10T16:43:04.064Z https://www.instagram.com/reel/DfkW8ZJAUGA/ |
 | ep11-airplane | ar.tiktok | sent |  | 2026-11-11T03:27:42.554Z https://www.tiktok.com/@kef.tenbeni/video/7706750193227681038?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep11-airplane | ar.youtube | sent |  | 2026-11-11T16:50:05.034Z https://www.youtube.com/shorts/AX26IJw5a7w |
@@ -110,28 +110,38 @@
 | ep11-airplane | en.youtube | sent |  | 2026-11-11T16:50:05.501Z https://www.youtube.com/shorts/QO3QBJjIzYY |
 | ep110-bahrainwtc | ar.instagram | scheduled (not re-read) |  | 2026-11-29T20:00:00.000Z |
 | ep110-bahrainwtc | ar.tiktok | scheduled (not re-read) |  | 2026-11-29T23:30:00.000Z |
-| ep110-bahrainwtc | en.instagram | scheduled |  | 2026-11-30T00:00:00.000Z |
-| ep110-bahrainwtc | en.tiktok | scheduled |  | 2026-11-30T00:00:00.000Z |
+| ep110-bahrainwtc | en.instagram | sent |  | 2026-11-30T00:02:35.248Z https://www.instagram.com/reel/DgWEc7GSqdO/ |
+| ep110-bahrainwtc | en.tiktok | sent |  | 2026-11-30T00:01:45.323Z https://tiktok.com/@congratsengineer/video/7713747712608374030 |
 | ep111-pinlock | ar.instagram | scheduled (not re-read) |  | 2026-11-29T23:00:00.000Z |
 | ep111-pinlock | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T02:30:00.000Z |
-| ep111-pinlock | en.instagram | scheduled |  | 2026-11-30T02:30:00.000Z |
-| ep111-pinlock | en.tiktok | scheduled |  | 2026-11-30T02:30:00.000Z |
+| ep111-pinlock | en.instagram | sent |  | 2026-11-30T02:32:09.915Z https://www.instagram.com/reel/DgWVigjCT-h/ |
+| ep111-pinlock | en.tiktok | sent |  | 2026-11-30T02:40:19.133Z https://tiktok.com/@congratsengineer/video/7713786216201637134 |
 | ep112-harbourbridge | ar.instagram | scheduled (not re-read) |  | 2026-11-30T08:00:00.000Z |
 | ep112-harbourbridge | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T08:30:00.000Z |
-| ep112-harbourbridge | en.instagram | scheduled |  | 2026-11-30T14:00:00.000Z |
-| ep112-harbourbridge | en.tiktok | scheduled |  | 2026-11-30T14:00:00.000Z |
+| ep112-harbourbridge | en.instagram | sent |  | 2026-11-30T14:06:46.883Z https://www.instagram.com/reel/DgXk1C1ILlV/ |
+| ep112-harbourbridge | en.tiktok | sent |  | 2026-11-30T14:04:31.775Z https://tiktok.com/@congratsengineer/video/7713964933536369934 |
 | ep113-formularossa | ar.instagram | scheduled (not re-read) |  | 2026-11-30T11:00:00.000Z |
 | ep113-formularossa | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T11:30:00.000Z |
-| ep113-formularossa | en.instagram | scheduled |  | 2026-11-30T16:30:00.000Z |
-| ep113-formularossa | en.tiktok | scheduled |  | 2026-11-30T16:30:00.000Z |
+| ep113-formularossa | en.instagram | sent |  | 2026-11-30T16:32:51.411Z https://www.instagram.com/reel/DgX1zBTB3f3/ |
+| ep113-formularossa | en.tiktok | sent |  | 2026-11-30T16:32:23.501Z https://tiktok.com/@congratsengineer/video/7714002996098649357 |
 | ep114-sodacan | ar.instagram | scheduled (not re-read) |  | 2026-11-30T14:00:00.000Z |
 | ep114-sodacan | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T14:30:00.000Z |
-| ep114-sodacan | en.instagram | scheduled |  | 2026-11-30T19:00:00.000Z |
-| ep114-sodacan | en.tiktok | scheduled |  | 2026-11-30T19:00:00.000Z |
+| ep114-sodacan | en.instagram | sent |  | 2026-11-30T19:05:12.859Z https://www.instagram.com/reel/DgYHNzUzFsv/ |
+| ep114-sodacan | en.tiktok | sent |  | 2026-11-30T19:04:58.363Z https://tiktok.com/@congratsengineer/video/7714042310454938894 |
 | ep115-towercrane | ar.instagram | scheduled (not re-read) |  | 2026-11-30T17:00:00.000Z |
 | ep115-towercrane | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T20:30:00.000Z |
 | ep115-towercrane | en.instagram | scheduled |  | 2026-11-30T21:30:00.000Z |
 | ep115-towercrane | en.tiktok | scheduled |  | 2026-11-30T21:30:00.000Z |
+| ep116-akashi | ar.instagram | scheduled (not re-read) |  | 2026-11-30T20:00:00.000Z |
+| ep116-akashi | ar.tiktok | scheduled (not re-read) |  | 2026-11-30T23:30:00.000Z |
+| ep116-akashi | en.instagram | scheduled |  | 2026-12-01T00:00:00.000Z |
+| ep116-akashi | en.tiktok | scheduled |  | 2026-12-01T00:00:00.000Z |
+| ep117-floatglass | ar.instagram | scheduled (not re-read) |  | 2026-11-30T23:00:00.000Z |
+| ep117-floatglass | ar.tiktok | scheduled (not re-read) |  | 2026-12-01T02:30:00.000Z |
+| ep117-floatglass | en.instagram | scheduled |  | 2026-12-01T02:30:00.000Z |
+| ep117-floatglass | en.tiktok | scheduled |  | 2026-12-01T02:30:00.000Z |
+| ep118-causeway | en.instagram | scheduled |  | 2026-12-01T14:00:00.000Z |
+| ep118-causeway | en.tiktok | scheduled |  | 2026-12-01T14:00:00.000Z |
 | ep12-fireworks | ar.instagram | sent |  | 2026-11-10T16:50:56.780Z https://www.instagram.com/reel/DfkX-i2hN9l/ |
 | ep12-fireworks | ar.tiktok | sent |  | 2026-11-11T03:28:42.688Z https://www.tiktok.com/@kef.tenbeni/video/7706750422198897934?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep12-fireworks | ar.youtube | sent |  | 2026-11-11T17:04:42.252Z https://www.youtube.com/shorts/-I2vRPx1fZI |
@@ -578,3 +588,11 @@
 | sm04 | ar.tiktok | error (not re-read) |  | 2026-11-24T18:30:00.000Z |
 | sm04 | en.instagram | sent |  | 2026-11-24T20:16:43.883Z https://www.instagram.com/reel/DgIynESSfO4/ |
 | sm04 | en.tiktok | sent |  | 2026-11-24T20:17:11.465Z https://www.tiktok.com/@congratsengineer/video/7711834144270994702?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| sm06 | en.instagram | scheduled |  | 2026-12-01T05:15:00.000Z |
+| sm06 | en.tiktok | scheduled |  | 2026-12-01T05:15:00.000Z |
+| sm07 | en.instagram | scheduled |  | 2026-12-02T05:15:00.000Z |
+| sm07 | en.tiktok | scheduled |  | 2026-12-02T05:15:00.000Z |
+| sm08 | en.instagram | sent |  | 2026-11-29T23:01:54.249Z https://www.instagram.com/reel/DgV9gIqpXzC/ |
+| sm08 | en.tiktok | sent |  | 2026-11-29T23:01:39.871Z https://tiktok.com/@congratsengineer/video/7713732117842234637 |
+| sm09 | en.instagram | scheduled |  | 2026-11-30T20:15:00.000Z |
+| sm09 | en.tiktok | scheduled |  | 2026-11-30T20:15:00.000Z |
