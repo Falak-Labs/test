@@ -10925,3 +10925,86 @@ Not read
 - For a later run: a phone maker's current night-mode numbers (all the numbers above are 2017-2019 phones); a
   cookware maker's own page on the coating steps and the baking heat; a planes idea with no page read yet, "What
   happens when lightning hits a plane?" (not in LINEUP or these notes).
+
+## 2026-11-30 03:00 PT (hourly runner, cloud run)
+
+Builds (one new everyday idea for v4's TOPICS rule and one new angle; two web-fetch agents read 19 of 21 pages)
+- A new planes build, "What happens when lightning hits a plane?" (the 02:00 entry's "for a later run"; not in LINEUP,
+  episodes.yml or these notes). How often: "an average of one or two times a year" (NWS, 2018); "at least once a
+  year, on average" (Smithsonian Air & Space, Jack Williams); "about twice a year" (Boeing, in the Seattle Times, Mar 5
+  2006), so a script says "once or twice a year". The plane often starts it: aircraft "often initiate the strike"
+  (NWS). In at one end, out at another: "the nose, wingtips, engine cowlings, and tip of the vertical tail"
+  (Smithsonian); it leaves "off some other extremity, such as the tail" (Scientific American, Edward J. Rupke, Aug 20
+  2001). Why the people inside are safe: the aluminium skin "conducts the charge harmlessly from entry point to exit"
+  (Smithsonian); "most of the lightning current will remain on the exterior"; passengers "may see a flash and hear a
+  loud noise" (Scientific American). The current: a bolt can reach about 200,000 amps (Boeing in the Seattle Times;
+  KLM's blog; the FAA: strokes "can sometimes exceed 200,000 Amperes"). Carbon-fibre planes: a composite skin gets "an embedded layer
+  of conductive fibers or screens designed to carry lightning currents" (Scientific American), a mesh "almost as fine
+  as a window screen", of aluminium or copper (Smithsonian); each fastener sealed "to ensure a snug, spark-free fit",
+  and nitrogen that "reduces flammable vapor in the wing tanks" (Seattle Times 2006: Boeing's plans before the 787
+  flew). The story: Pan Am 214, a Boeing 707, near Elkton, Maryland, Dec 8 1963, "73 passengers and a crew of eight",
+  all killed; the CAB's probable cause, "lightning-induced ignition of the fuel/air mixture in the number 1 reserve fuel
+  tank", though "The source of the fuel vapor ignition was not found" (FAA Lessons Learned, upd. Dec 19 2022). After
+  it: static dischargers ordered "Within a week" (critics said they "were not designed to handle the effects of
+  lightning"), thicker aluminium wing skins, flame arrestors in the fuel vents, and from 1967 a rule that fuel systems
+  be designed so lightning cannot light the vapour (Wikipedia; the FAA: panels, caps and drains "are electrically
+  bonded to surrounding structure"). "1963 was the last year a strike caused an airliner to crash in the United
+  States" (Smithsonian; NWS: none "in many decades"; Scientific American says 1967), so a script says "for decades".
+  After landing: a visual inspection before the next flight; the entry mark "may be as tiny as a pencil tip!" (KLM).
+  Static wicks, the little sticks on the wings' back edges, bleed off static and "are not lightning arresters"
+  (Wikipedia; KLM says they release the lightning's charge: leave them out). Left out: KLM's "90%" self-started
+  strikes, "50 times a day" and "30,000°C" (one page each). Build-It use (our reading): hook "Every airliner is hit
+  by lightning about once or twice a year, and it usually just flies on." (Seattle Times: "airplanes fly on to their
+  destinations"); break1, a bolt that can reach 200,000 amps hits a metal tube full of people and fuel: so why is
+  nobody hurt?; fix, the metal skin carries it around the outside, nose
+  to tail; break, new planes are carbon fibre, which does not carry it away like aluminium; fix, a metal mesh as fine
+  as a window screen inside the skin; break, one spark in a wing full of fuel vapour (1963); fix, every bolt, cap and
+  panel sealed and bonded so no spark can jump, and nitrogen in the tanks; reveal, a flash, a bang, a pencil-tip mark
+  and an inspection; stat "1-2 STRIKES A YEAR"; tag one light line. No airline names or logos, no faces.
+  [NWS](https://www.weather.gov/safety/lightning-planes),
+  [Smithsonian Air & Space](https://www.smithsonianmag.com/air-space-magazine/how-things-work-lightning-protection-161993347/),
+  [Scientific American, Aug 20 2001](https://www.scientificamerican.com/article/what-happens-when-lightni/),
+  [Seattle Times, Mar 5 2006](https://archive.seattletimes.com/archive/20060305/boeing05/building-the-787--when-lightning-strikes),
+  [FAA Lessons Learned, N709PA](https://www.faa.gov/lessons_learned/transport_airplane/accidents/N709PA),
+  [Wikipedia, Pan Am Flight 214](https://en.wikipedia.org/wiki/Pan_Am_Flight_214),
+  [Wikipedia, Static wick](https://en.wikipedia.org/wiki/Static_wick),
+  [KLM blog](https://blog.klm.com/lightning/)
+- A new cars angle, "Why do race cars have tyres with no grooves?" (no slick, aquaplaning or hydroplaning in these
+  notes, LINEUP or episodes.yml; the sipes are in the winter-tyre entry of Nov 29). Slicks "have no tread pattern on
+  them, in order to provide optimal contact between the rubber and the road" (Pirelli, Sep 29 2020). In rain a tyre
+  meets "more water on a road surface than they are able to push aside", and "A wedge of water is driven under the
+  tire, lifting it away from the roadway" (Pirelli US, undated); the slick "can become like a water ski" (Pirelli
+  2020); "all tires will be forced to hydroplane at some speed" (Tire Rack). Grooves are the water's way out: "At
+  300kph, a single intermediate tyre can disperse around 35 to 40 litres of water per second", the car "around 150
+  litres", "doubled" on the full wet (Pirelli 2020; its 2016 page gives 25 and 65 litres a tyre, so a script says
+  "about"). A road tyre: "In heavy rain, each tyre can shift one gallon of water every second" (RAC, Barney Cotton,
+  Sep 7 2026; which gallon is not said). Worn grooves: "The legal tyre tread depth limit for cars in the UK and Europe
+  is 1.6mm", "most recommend a minimum tread depth of 3mm for tyre replacement", and between 3 mm and 1.6 mm the wet braking distance can grow "as much as
+  44%" (RAC, after MIRA; no speed given). Slowing down helps: under 35 mph "will significantly decrease your chances"
+  (Pirelli US). New for the sipes: BFGoodrich gives Sipe's patent as "U.S. Patent #1452099 in 1923", "as legend would
+  have it" (Shan Fletcher, Jun 1 2025, upd. Apr 7 2026). Build-It use (our reading): hook "The fastest race cars in
+  the world drive on tyres with no grooves at all."; break1, so why does every car on your street have grooves?; fix,
+  in the dry, more rubber on the road means more grip; break, rain: the water cannot get out from under the tyre fast
+  enough and lifts it like a water ski; fix, grooves give the water a way out, and a racing rain tyre throws out
+  buckets of it every second; break, grooves wear down; fix, the 1.6 mm law and the 3 mm advice; stat "150 LITRES A
+  SECOND" (one car on intermediates at 300 km/h); tag one light line. No tyre brands or logos on screen, no faces.
+  [Pirelli, Sep 29 2020](https://www.pirelli.com/global/en-ww/race/racingspot/formula-1/when-it-s-time-to-change-from-slick-to-wet-tyres-in-formula-1-52943/),
+  [Pirelli, Jan 25 2016](https://www.pirelli.com/global/en-ww/road/cars/tyres/driving-safety-aquaplaning-the-help-comes-from-car-races-49725/),
+  [Pirelli US](https://www.pirelli.com/tires/en-us/car/driving-and-tire-tips/safety/hydroplaning),
+  [Tire Rack](https://www.tirerack.com/upgrade-garage/what-causes-tire-hydroplaning),
+  [RAC, Sep 7 2026](https://www.rac.co.uk/drive/advice/driving-advice/checking-tyre-tread),
+  [BFGoodrich, upd. Apr 7 2026](https://www.bfgoodrichtires.com/auto/garage/articles/the-science-of-grip)
+
+Free sources
+- FAA Lessons Learned accident pages (new to these notes) are fact sources, not free pictures: the N709PA page's
+  photos say "Photo copyright Clive Dyball - used with permission"; faa.gov's disclaimer page, where the reuse terms
+  would be, was not read.
+
+Checked, nothing new
+- Higgsfield's Cyber Monday search (zplatform, dio.me, mydealz's expired "72h unlimited über MCP", the 11.11 page),
+  the December TikTok trend pages (still December 2025: NewEngen, Kapwing), the YouTube Shorts feature search (Made on
+  YouTube, Sep 23), this week's new AI video model search (oakgen, letsdatascience's VideoGen, already here). No new
+  free video window: pictures only, on the website with the Unlimited switch; no video jobs.
+
+Not read
+- Wikipedia's Aquaplaning page and faa.gov/web_policies/disclaimer (both needed a permission nobody was there to give).
