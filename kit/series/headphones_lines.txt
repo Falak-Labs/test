@@ -1,0 +1,14 @@
+The quiet inside noise-cancelling headphones is made of sound.
+A plane's deep engine hum soaks right through soft ear pads. So how do you stop a sound you can't block?
+Sound is air pushing and pulling. So a tiny microphone listens to the hum.
+But the hum keeps changing, every time the engines or the wind change.
+So a chip copies the wave and flips it upside down, thousands of times a second.
+But if the flipped wave is a fraction of a millisecond late, it can add noise instead.
+So it works best on deep, slow hums, because a tiny delay hardly matters to a long wave.
+But high, sharp sounds wiggle too fast for the chip to keep up.
+So the soft cushions block those the old way, like earmuffs.
+Follow along, because next we are building popcorn.
+You add its opposite. Where the hum pushes the air, the speaker pulls it, so the two cancel out.
+An engineer sketched it on a noisy flight in 1978. In 1986, two pilots wore his headsets around the world, nonstop.
+And congrats, you just built noise-cancelling headphones yourself.
+They can hush a jet engine, but your mom calling you for dinner still gets through.

@@ -105,9 +105,9 @@ episodes:
   - {slug: ep100-jeddahtower, kit: jeddahtower, look: 2, retired: true}
   - {slug: ep101-sprinkler, kit: sprinkler, look: 2, retired: true}
   - {slug: ep102-albahar, kit: albahar, look: 2, retired: true}
-  - {slug: ep103-bubblewrap, kit: bubblewrap, look: 2}
-  - {slug: ep104-gcans, kit: gcans, look: 2}
-  - {slug: ep105-brooklyn, kit: brooklyn, look: 2}
+  - {slug: ep103-bubblewrap, kit: bubblewrap, look: 2, retired: true}
+  - {slug: ep104-gcans, kit: gcans, look: 2, retired: true}
+  - {slug: ep105-brooklyn, kit: brooklyn, look: 2, retired: true}
   - {slug: ep106-riyadhmetro, kit: riyadhmetro, look: 2}
   - {slug: ep107-chairlift, kit: chairlift, look: 2}
   - {slug: ep108-resurfacer, kit: resurfacer, look: 2}

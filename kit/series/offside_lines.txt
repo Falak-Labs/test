@@ -1,0 +1,14 @@
+A World Cup goal in 2026 was cancelled because the ball felt a touch too small to see.
+Offside is about one moment, the pass. Everyone is sprinting, so was the attacker past the last defender right then?
+So cameras under the stadium roof follow every player.
+But a player isn't a dot. A knee can be ahead while the feet are behind.
+So the computer tracks every body part, and the line starts at the defender's nearest one.
+But cameras take pictures in steps, and a pass can fall between them.
+So a motion chip inside the ball, like the one that turns your phone's screen, marks every kick.
+But some touches are too light for any camera to see.
+The chip feels them anyway, because even a brush jolts the ball.
+Follow along, because next we are building noise-cancelling headphones.
+The ball says when, the cameras say where. In 2026, a brush on a head was the pass, with a teammate past the line.
+The chip checks five hundred times a second, and it was first tested in Qatar in 2021.
+And congrats, you just built the offside robot yourself.
+Fans call it a robot. The referee still gets the blame.
