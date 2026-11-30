@@ -1,16 +1,27 @@
 """STYLE v4 plain-talk check (Nov 29 2026, NIGHT_NOTES "STYLE v4"). From the kit folder:
     python3 -I tools/check_plain.py <kit>
 Reads series/<kit>_lines.txt and series/<kit>_lines_ar_sa.txt (either may be missing). Prints FAIL / aim lines and
-exits 1 when a FAIL is found. It checks the wording only: no audio tags, no slang, short full sentences, the reason said."""
+exits 1 when a FAIL is found. It checks the wording only: no audio tags, no slang, short full sentences, the reason said.
+Arabic since Nov 30 2026: the narrator's white Saudi dialect with easy words: no formal-only words, no other dialect,
+no heavy local words."""
 import os
 import re
 import sys
 
 KIT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EN_BAN = ["y'all", "yall", "gonna", "wanna", "'cause", "cuz", "kinda", "lemme", "buckle up", "guess what", "wait for it"]
-AR_BAN = ["وش", "ليش", "كذا", "الحين", "دحين", "يبي", "يبغى", "أبغى", "شوي", "شوية", "زين", "وايد", "اللي", "عشان",
-          "علشان", "إيش", "ايش", "ليه", "ده", "دي", "دلوقتي", "كده", "هيك", "هلأ", "شو", "كتير", "منيح", "مو", "لحاله",
-          "يا جماعة", "خالك", "بنبني", "سويت"]
+# Arabic (owner, Nov 30 2026: "no fusha; keep the voice's original dialect, but easy words people understand"):
+# the narrator's own WHITE SAUDI dialect. Three lists, all FAIL: formal-only words (it must not sound like fusha),
+# words of other dialects (one narrator, one dialect), and heavy local words (what listeners did not understand before
+# Nov 29). NIGHT_NOTES "Nov 30 2026: ARABIC = the narrator's white Saudi dialect" has the rule and the word choices.
+AR_FUSHA = ["لماذا", "ماذا", "هكذا", "الذي", "التي", "الذين", "لذلك", "لقد", "سوف", "ليس", "ليست", "أيضا", "حيث", "ثم",
+            "نحن", "هؤلاء", "أين", "عندما", "حينما", "كلما", "لم", "لن", "فقط", "هذه", "أما", "إذ", "مازال"]
+AR_OTHER = ["ده", "دي", "دلوقتي", "كده", "عايز", "عاوز", "ازاي", "إزاي", "أوي", "بتاع", "مش", "هيك", "هلأ", "هلق", "شو",
+            "كتير", "منيح", "بدي", "بدو", "بدنا", "هاد", "بزاف", "دابا", "علاش", "واش"]
+AR_HEAVY = ["لين", "وايد", "حيل", "دحين", "ذحين", "زين", "دريشة", "القايلة", "يا جماعة", "يا رجال", "ياخي", "طال عمرك",
+            "خالك", "ما عاد", "ما زال"]
+AR_OWN = ["اللي", "عشان", "مو", "ليش", "كذا", "بس", "لسا", "فيه", "لحد", "راح", "بنبني", "وين", "مين", "كمان", "شوي",
+          "شوية", "موية", "ايش", "إيش", "وش", "لما", "طيب", "زمان", "بعدين", "كويس", "هذي"]
 STRIP = re.compile(r"[ً-ْٰـ]")      # Arabic diacritics and tatweel
 
 
@@ -47,16 +58,23 @@ def check(path, lang):
     else:
         plain = STRIP.sub("", text)
         toks = set(re.findall(r"[ء-ي]+", plain))
-        for w in AR_BAN:
-            hit = (w in plain) if " " in w else (w in toks or any(t in ("و" + w, "ف" + w) for t in toks))
-            if hit:
-                fails.append(f"dialect word: {w} (simple Arabic everyone understands; see STYLE v4 rule 4)")
-        if any(t.startswith("هال") and len(t) > 4 for t in toks):
-            fails.append("dialect: هالـ")
-        why = len(re.findall(r"لأن|لذلك|ولهذا|لهذا", plain))
-        lo, hi = 110, 130
+        bare = toks | {t[1:] for t in toks if t[0] in "وف" and len(t) > 2}
+
+        def hit(w):
+            w = STRIP.sub("", w)
+            return (w in plain) if " " in w else (w in bare)
+        fails += [f"formal word: {w} (no fusha: say it the way the narrator would say it to a friend)" for w in AR_FUSHA if hit(w)]
+        fails += [f"another dialect's word: {w} (the narrator is Saudi)" for w in AR_OTHER if hit(w)]
+        fails += [f"heavy local word: {w} (use the easy word every Arab understands)" for w in AR_HEAVY if hit(w)]
+        if sum(1 for t in toks if t.startswith("هال") and len(t) > 4) > 1:
+            fails.append("هالـ more than once (say هذا / هذي)")
+        own = sorted(w for w in AR_OWN if hit(w))
+        if len(own) < 4:
+            fails.append(f"reads like fusha: only {len(own)} dialect words ({' '.join(own)}); write it in the white Saudi dialect")
+        why = len(re.findall(r"لأن|لان|عشان", plain))
+        lo, hi = 118, 138
     if why < 3:
-        fails.append(f"the reason is said only {why} times (at least 3: because / so, لأن / لذلك)")
+        fails.append(f"the reason is said only {why} times (at least 3: because / so, لأن / عشان / عشان كذا)")
     print(f"== {lang}: {words} words, {len(lines)} lines, reasons said {why} times")
     if not lo <= words <= hi:
         print(f"   aim: {lo}-{hi} words (voice 61-70 s in English, 64-75 s in Arabic, at normal speed)")
