@@ -12176,3 +12176,160 @@ Checked, nothing new
   free stock lists (Coverr, TechRadar, Wyzowl, Colorlib, Swarmify, Vecteezy, Picsart) and Made on YouTube 2026 are
   here. New as titles only, not read: Autodesk's "Free AI Video Generation With Flow Studio" and basantkshaw's "Best
   Free AI Video Generator November 2026" list.
+
+## 2026-11-30 14:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; eight web-fetch agents read 36 of 39 pages; Satura's second page,
+autonolab's list and SocialBee's Nov 23 list did not load)
+- A new football build, "Why is a football pitch striped?" (the mowing stripes; no stripe, roller, mower or groundsman
+  build in LINEUP, kit/series or these notes; 121's offside robot and the real grass under a roof of the Nov 30 01:00
+  entry are the other pitch builds). What makes them: not paint and not two grasses, the blades lean. UMN Turfgrass
+  Science (Florence Sessoms, May 1 2023): grass leaning back, away from a viewer behind the mower, looks lighter and
+  grass leaning forward looks darker (flipped blades are an unlikely cause); NDSU's student paper (undated): "When the
+  grass is leaning away from you it looks lighter, and towards you it looks darker." What leans it is a roller.
+  Wembley's head of grounds, Karl Standley (Wild Tales podcast transcript, undated): reel mowers with an "eight blade
+  cassette", "a roller with grooves in", and brushes behind that "stand the leaf up"; Ingenia (Dominic Joyeux, adapted
+  from Ingenia 89, Dec 2021): a "three-section rear roller", and Edwin Budding's cylinder-mower patent of 1830; Yahoo
+  (James Williams, head groundsman at London Stadium, in a home-lawn piece): "the stripes come from the direction the
+  grass is rolled or brushed"; the FA (Standley, Apr 2020): a roller on the mower or "a yard brush and brush in
+  different directions". The swap: Scag, a mower maker (page undated, file dated Mar 2022): "a light-colored stripe
+  will appear dark if you view it from the opposing direction"; no other page says it, and the UMN and NDSU rule
+  implies it (our reading; no football page says it). Why: Standley puts "Is it safe? Is it playable?" first and the
+  looks third, "probably more important for people watching it at home, for broadcast"; BrightView (May 10 2016) says
+  bending the blades does not change how a ball rolls; no page says stripes help players, referees or cameras.
+  Numbers: "22 millimetres is normally what we'll play at" (Standley: FA Cup final, Champions League, internationals);
+  Ingenia: in summer a cut "once or twice a day, seven days a week to a height of between 22 and 25 millimetres", in
+  winter 24 to 30 mm; Wembley's surface is "97% organic and 3% artificial" and "nearly every club in the top two
+  divisions of the English league has got some kind of hybrid pitch" (Ingenia). A checkerboard is north-south lines in
+  alternating directions, then east-west (Today I Found Out, Mar 2 2012, about baseball). Build-It use (our reading):
+  hook "The stripes on a football pitch are not paint." (9 words); break1, one flat green field cannot hold bands of
+  two colours, and it is not two kinds of grass; fix, a roller behind the mower presses the blades over one way;
+  break, pressed blades are still the same green; fix, grass leaning away from you looks lighter and toward you
+  darker, and the mower comes back the other way, so the next strip leans the other way; break, now walk to the other
+  end of the pitch; fix, light and dark swap (Scag); reveal, Wembley's head groundsman ranks the look third, after
+  safe and playable, and says it matters "probably more" for people at home, for broadcast (the full quote above);
+  stat "22 MM" (the grass at Wembley on match day); line 13, in summer a pitch is cut once or twice a day, seven days
+  a week; tag one light line (ours: a man stripes his own lawn, then runs next door to see it from the neighbour's
+  window). A made-up stadium, no badges, kit, sponsors or names. Care: the transcript spells the groundsman "Carl
+  Stanley" once (use the FA's "Karl Standley"); no football page gives a stripe width, a number of passes or how long
+  stripes last, and lawn pages disagree on width ("about a metre", Irish Times, Jun 24 1999, against "5 yard
+  patterns", NDSU), so no width goes in; the Irish Times explains the light look as sunlight on slanted blades and UMN
+  as blade lean: the script follows UMN; Topend Sports ("24-28 mm", "only horizontal and vertical stripes", no source,
+  other doubtful lines) is not used; Ingenia's dates are mixed (print credit 2021, text on 2022 events and "by 2025");
+  warm-season grass shows stripes badly ("Warm season grasses like Bermuda and zoysia don't bend as much", Home Depot,
+  May 7 2026; "typically more difficult to stripe", Scag), so a hot-country stadium needs its own page: none found, a
+  lead for Kef Tenbeni's Asian Cup 2027 builds (Jan 7 to Feb 5 2027, Saudi Arabia).
+  [UMN Turf, May 1 2023](https://turf.umn.edu/light-reflection-and-mowing-patterns),
+  [NDSU, Turf Striping](https://ndsu.edu/pubweb/chiwonlee/plsc211/student%20papers/article10/Christensen,%20Derek%20Samuel/striping.html),
+  [Wild Tales transcript, Wembley's perfect pitch](https://audioboom.com/posts/8910760-wembley-stadium-football-s-perfect-pitch/transcript),
+  [Ingenia, Creating pitch perfect sports grounds](https://ingenia.org.uk/articles/creating-pitch-perfect-sports-grounds/),
+  [The FA, Apr 2020](https://www.thefa.com/news/2020/apr/17/gardening-with-the-wembley-grounds-team-180420),
+  [Yahoo UK](https://uk.news.yahoo.com/premier-league-groundsman-perfect-striped-130508218.html),
+  [Scag, Lawn striping and lawn patterns](https://www.scag.com/pro-tip/lawn-striping-and-lawn-patterns/),
+  [BrightView, May 10 2016](https://www.brightview.com/resources/article/secret-getting-lawn-stripes-your-athletic-field),
+  [Home Depot, May 7 2026](https://www.homedepot.com/c/ah/how-to-stripe-your-lawn/9ba683603be9fa5395fab901cc6a9b83),
+  [Today I Found Out, Mar 2 2012](https://www.todayifoundout.com/index.php/2012/03/how-baseball-groundskeepers-achieve-checkerboard-patterns-in-the-ballpark-grass/),
+  [Irish Times, Jun 24 1999](https://www.irishtimes.com/news/any-colour-you-like-as-long-as-it-s-green-1.199354)
+- A new trains build, "Why are train wheels cone-shaped?" (how a train steers; cover question "How does a train turn
+  with no steering wheel?"; no train wheel, axle, rail or flange in LINEUP, kit/series or these notes). The problem:
+  "the length of the outer portion of track in any given curve is longer than the inside of the curve"; "most railway
+  cars use solid axles attached to both wheels called a wheelset" and "A solid axle means both wheels turn at the same
+  rate"; plain cylinder wheels "would always experience some degree of slipping around a turn" (Practical Engineering,
+  Wesley Crump, Oct 3 2023); "The outside of a curve is slightly longer than the inside" (Scientific American, a
+  Science Buddies classroom activity, undated). The fix: "The outer wheel will ride on the thicker part of its tread
+  nearest to the flange" (Practical Engineering); a wheel pushed toward the outer rail "presents a bigger
+  circumference to the rail than when centred on the track", so the wheelset is "self-steering" (Wikipedia, Train
+  wheel, undated); "One standard in the US uses a 1:20 ratio" (Practical Engineering), "typically about 1 in 20"
+  (ScienceABC, undated), and "A steeper cone can navigate sharper curves" (Practical Engineering). A proof a child can
+  build (Science Buddies): two cups taped top to top (wide in the middle) rolled down two rulers "should have stayed
+  on the track—even if you off-centered it" and "automatically corrected its course toward the center"; two cups taped
+  base to base "should have derailed almost every time" (a classroom model, not a measurement; the page states no
+  result for a cylinder). The lip: "a raised edge on the inner side to prevent the train from falling off" (Scientific
+  American); it matters under "a strong sideways force" (Wikipedia) and is a "last-resort guard rail" (ScienceABC),
+  but Practical Engineering calls it "a big surface that creates a lot of friction around every curve": the pages
+  disagree on how often it touches, so a script says only that it keeps the wheel on. The wobble: "This is called
+  hunting behavior": the taper that steers also lets the pair sway side to side; it "usually only happens at higher
+  speeds" and is "worst with empty cars", so engineers develop wheel profiles and truck designs "that raise the
+  hunting onset speed" (Practical Engineering; no speed figure on any page); Grunge (Jun 23 2025) says the reverse
+  (cylinders wobble, the flange stops it) and that the inner part "moves slightly faster": an outlier against three
+  pages, not used. History: the self-centring was "first explained mathematically by the German engineer Johannes
+  Klingel in 1883" (ScienceABC; one page, an explanation and not the first use); Grunge's George Stephenson 1814 and
+  William Jessup 1789 have no second page: not used. Numbers: the patch where a wheel meets the rail is "roughly the
+  size of a small coin" and a railcar carries "upwards of 100 tons per vehicle" (Practical Engineering); the UIC's
+  standard wheel diameter is 920 mm and a wheel "may reach a tread temperature of 550 °C" (Wikipedia). Build-It use
+  (our reading): hook "A train steers with the shape of its wheels." (9 words); break1, both wheels sit on one axle
+  and turn at the same rate, but on a bend the outer rail is longer; fix, the wheels are slight cones, wide side
+  inward, about 1 in 20; break, how does a cone know which way to go; fix, on a bend the pair slides toward the
+  outside, the outer wheel rides its wide part and covers more ground a turn, the inner wheel its narrow part, and the
+  pair swings back to the middle by itself; break, faster trains: the same cone makes the pair sway side to side; fix,
+  engineers shape the wheel and the suspension so the sway starts at a higher speed; reveal, the cup test, ours to
+  draw (two cups taped top to top stay on two rulers, two taped base to base fall off); stat "1 IN 20" (or "A COIN");
+  line 13, a railcar of 100 tons rides on patches the size of a coin; tag one light line (ours: a man pushes a
+  cone-wheeled shopping trolley and it steers itself home). A made-up train, no brands. Care: Practical Engineering's
+  "6 millimeters" cannot be checked against its 1:20 (no wheel width is given): not used; no page gives how much
+  longer the outer rail is, a curve radius or a hunting speed, so no such number goes in; the rails' own inward tilt
+  is not on the pages; the wheel-shape wording is "most wheels, with a slight taper" (Wikipedia "most", ScienceABC
+  "many (not all)", Scientific American "slightly semi-conical"); Klingel rests on one page. No Arab-world rail page
+  was searched.
+  [Practical Engineering, Oct 3 2023](https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that),
+  [Wikipedia, Train wheel](https://en.wikipedia.org/wiki/Train_wheel),
+  [ScienceABC, How do train wheels turn](https://www.scienceabc.com/eyeopeners/how-do-train-wheels-turn.html),
+  [Scientific American, Train Wheel Science (Science Buddies)](https://scientificamerican.com/article/train-wheel-science),
+  [Grunge, Jun 23 2025](https://www.grunge.com/1879759/why-trains-have-wheels-shaped-like-cones)
+
+Trends and free sources (new to these notes only; the format pages are vendor or course copy, so read them as leads)
+- Free picture and video lists (RefVid, file dated Nov 27, a vendor; FreakyJolly, Oct 22, modified Nov 7; Morphed, Apr
+  8, a vendor; Tech Insider, Oct 4; Masai, Nov 4, a course seller): no tool launched, changed its free tier or ended
+  it after Nov 1. Small new details: a Google Flow clip, a 4-second 720p one, costs 7 of the 50 daily credits (RefVid;
+  the notes at the top of this file, from Dreamina's Oct 24 page, have Veo 3.1 Lite at 10 credits, about 5 clips:
+  count in the app before planning); the visible watermark is optional in Flow and on by default only in India, South
+  Korea and Vietnam, while the invisible SynthID stays on all video (RefVid); up to 20 Nano Banana Pro pictures a day
+  in Flow (FreakyJolly); FrameCompose, 7 free scenes a week with no card, a captioned story picture and not a clip
+  (RefVid); the local FLUX 3 Image Klein model, whose licence FreakyJolly words as "FLUX Kommunity License allows free
+  commercial use for individuals and companies under $5M annual revenue" (a listing page's words: read the licence
+  itself first); Microsoft's Copilot and Bing picture tool, "Microsoft's consumer image terms are for personal,
+  non-commercial use" (FreakyJolly): not for our posts.
+  [RefVid](https://refvid.com/best-free-ai-video-generators),
+  [FreakyJolly](https://freakyjolly.com/best-free-ai-image-generator/),
+  [Morphed](https://morphed.app/blog/best-free-ai-video-generators),
+  [Tech Insider](https://tech-insider.org/5-best-free-ai-image-generators-2026/),
+  [Masai School](https://www.masaischool.com/resources/tools/free-ai-image-generators)
+- Creator news of Nov 25-27 (all small): X's update (TechCrunch, Nov 25) gives vertical video a new editor (segmented
+  recording, green screen, horizontal-to-vertical conversion, auto-captions, custom thumbnails, up to 20 photos or
+  videos a post) and an invitation-only "Video Kickstart Bonus" that "rewards selected creators for publishing
+  original vertical videos under three minutes long and without watermarks": X only, and ours would need an invite;
+  YouTube Shorts thumbnails can now be set from the Studio phone app (upload or pick a frame) and "Thumbnail A/B
+  testing is still long form only" (Jade Beason's newsletter, Nov 27; the custom Shorts thumbnail item itself is in
+  these notes already); brands are writing "no AI" clauses into creator deals (Digiday, via the same newsletter, which
+  adds "'no AI' doesn't always say if it covers brainstorming, scripts or digging into your data"), which matters only
+  if a brand deal comes: get the clause defined in writing first. None of the pages read sets an AI-label,
+  "inauthentic" or "mass-produced" rule for Shorts, TikTok or Reels.
+  [TechCrunch, Nov 25 2026](https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/),
+  [Jade Beason, The Lowdown no. 69, Nov 27 2026](https://jadebeason.substack.com/p/youtube-shorts-get-thumbnails-on)
+- Format notes (three vendor or course pages, so leads and not data): Real Engineering's recipe per a course seller
+  (becomeviral, May 2026, figures labelled "estimated"): "technical system + geopolitical or civilizational stakes + a
+  clear villain or constraint", 2-4 long videos a month at 3-6 weeks each (ours: the "constraint" is each build's
+  break line); vidIQ's TubeTalk with Jared Owen (Jun 1 2026): "Blender is open source, which means it's free", a goal
+  of one video a month, evergreen topics ("if I can make a banger video, this will still be getting views years in the
+  future"), and a retention aim of over 50% past 30 seconds (from a summary of the transcript, not verbatim); Satura
+  (May 26 2026) on an "AI mechanical toy" channel: ten concepts per prompt, two 9:16 stills per concept, keep the
+  cleaner one and only then animate (a vendor; its "34M views" is the creator's claim with no data). Our reading: that
+  is the right order for the picture days too, free pictures first and only the keepers moved with a slow zoom. No
+  page gives a retention or view figure for 65-70 second videos.
+  [becomeviral, Real Engineering, May 2026](https://becomeviral.com/blog/real-engineering-case-study),
+  [TubeTalk, Jared Owen, Jun 1 2026](https://tubetalk.buzzsprout.com/271511/episodes/19196651-how-jared-owen-builds-3d-videos-that-last),
+  [Satura, May 26 2026](https://saturaai.com/blog/how-to-build-viral-ai-mechanical-toy-channel-format-that-compresses-ideation-produ-hutvhm)
+- Leads for a later run (no page read yet; each searched at 0 hits in LINEUP, kit/series and these notes): the side
+  mirror's "objects in mirror are closer than they appear" (cars: why the passenger mirror is curved), the ceiling
+  fan's reverse switch (the home), why the cabin lights dim for take-off and landing (planes); a football-pitch page
+  with real passes and widths (a groundsman interview, UEFA's or the Premier League's pitch guide) and a page on how
+  Gulf stadiums keep stripes on warm-season grass; a second page for Klingel's 1883 and the 1:20 taper from a rail
+  source (UK or AAR wheel profile); Pinterest Predicts 2027 (the 2026 report came Dec 9 2025, Axios; not out yet).
+
+Checked, nothing new
+- Sound pages in this hour's search (Buffer Nov 18, Website Builder Expert, SocialBee, Kapwing, Tokchart) and the
+  open-weight video pages (LTX 2.5, MiniMax H3, Wan) are here already. NewsCopper's "latest YouTube monetization
+  changes" (Nov 25, updated Nov 27) is a promotional page with no YouTube source, dates its changes to Jan 1 and Oct
+  2026 and contradicts itself: do not act on its Shorts Fund line ("1,000+ Shorts views per month"), ad shares or
+  tiers. Not loaded: Satura's "free tools won't make 3D shorts work" page (client error), autonolab's faceless
+  engineering channels list (robots.txt unreachable) and SocialBee's Nov 23 YouTube list (server error).
