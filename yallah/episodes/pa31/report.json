@@ -12,7 +12,7 @@
    ]
   },
   "slow T": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
     "/home/runner/work/test/test/darija/voice/pa31/Tsl.mp3 → 0.81s 0.50s"
    ]
@@ -36,20 +36,20 @@
    ]
   },
   "sound": {
-   "seconds": 3.4,
+   "seconds": 3.8,
    "says": [
-    "duration 1:27.87 (2636 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.660",
-    "quiz 31.9 | hard word 46.1667 | end card 77.4333 | word parts (s): {'T': [0.81, 0.5], 'A': [0.75, 0.52], 'L': [0.85, 0.65]}"
+    "duration 1:27.47 (2624 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.659",
+    "quiz 31.7 | hard word 45.7333 | end card 77.0333 | word parts (s): {'T': [0.81, 0.5], 'A': [0.75, 0.52], 'L': [0.85, 0.65]}"
    ]
   },
   "picture": {
-   "seconds": 119.4,
+   "seconds": 120.3,
    "pieces": 6,
    "at_once": 4,
-   "frames_per_second": 22.1
+   "frames_per_second": 21.8
   },
   "join": {
-   "seconds": 0.2,
+   "seconds": 0.1,
    "says": []
   },
   "mux": {
@@ -59,8 +59,8 @@
   "takes": {
    "seconds": 3.0,
    "says": [
-    "ok   o2      at   84.70s len 1.19s  match 0.945  (take offset +0.03s)",
-    "ok   o3      at   86.14s len 0.62s  match 0.993  (take offset +0.01s)",
+    "ok   o2      at   84.28s len 1.19s  match 0.945  (take offset +0.03s)",
+    "ok   o3      at   85.72s len 0.62s  match 0.993  (take offset +0.01s)",
     "below 0.9: none"
    ]
   },
@@ -78,7 +78,7 @@
   "kids": {
    "folder": "darija/voice/kids31",
    "lines": 9,
-   "characters": 149
+   "characters": 145
   },
   "common": {
    "folder": "darija/voice/pacommon",
@@ -91,44 +91,44 @@
    "characters": 22
   }
  },
- "frames": 2636,
- "duration": 87.8667,
+ "frames": 2624,
+ "duration": 87.4667,
  "sha256": {
-  "page/script.js": "e2e1c9231447fee263157f556542f865099876ed4ffd0e791e2571b586e01803",
-  "page/tl.js": "eb0716e648bfe97e6facccf90434deb362f258ad48e5c251dfb81253c3c4ea70",
-  "final.wav": "99f640f61e8dced52301170d39c06e1dad6b64d66c97b29df8f0c06c1cde13f6",
-  "yallah-say-pa-ep31.mp4": "7aed615a57ea4c8228568bafff9cd74e94c69422fb9f015dbb365a27bd3621f6"
+  "page/script.js": "9db81b777608466c6d2c3d58da3df3a01cc1975260b4c2b1c142cd3e92bf9c19",
+  "page/tl.js": "1b8fd58ff56c65560a6eaa49932f04d2bedbd7581df7a02d73d79091dd93cd2c",
+  "final.wav": "1d3455fa0fc1ee7fc26dabad86b0d29db3daddc197d0d29e113ee76ba6569866",
+  "yallah-say-pa-ep31.mp4": "67b47803d78acd0c0e81f5ae09602a0228bdc573553a5c35c7a2122895bc6c13"
  },
  "video": {
-  "size": 17798189,
-  "frames": 2636,
+  "size": 17817753,
+  "frames": 2624,
   "width": 1080,
   "height": 1920,
   "rate": "30/1",
-  "audio_seconds": 87.866,
+  "audio_seconds": 87.466,
   "audio_rate": "48000"
  },
  "takes_below_0.9": "none",
  "sheet_times": [
   1.6,
   9.27,
-  12.6,
-  15.13,
-  17.85,
-  20.17,
-  23.08,
-  25.4,
-  28.29,
-  30.53,
-  33.5,
-  47.77,
-  79.03,
-  87.37
+  12.37,
+  14.9,
+  17.65,
+  19.97,
+  22.88,
+  25.2,
+  28.06,
+  30.3,
+  33.3,
+  47.33,
+  78.63,
+  86.97
  ],
  "made_with": {
   "python": "3.13.18",
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 132.4
+ "seconds": 133.5
 }

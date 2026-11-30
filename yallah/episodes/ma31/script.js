@@ -3,7 +3,7 @@ window.SCRIPT={"theme":"ma","ep":"31","L":{"lang":"Darija","TAB":"DARIJA","think
 "word":{"full":"Daughter","parts":["Daugh","ter"],"say":["DAW","ter"],"tts":["Daw","ter"],"slow":"Daw... ter.","ah":["دو","تر"],"sent":{"en":"My daughter loves her grandmother's couscous!","hot":[1],"dz":"Bentti kat7eb kesksou dyal jeddtha!","ar":"بنتي كتحب الكسكس ديال جدتها!"}},
 "hookcard":{"word":"Daughter","mark":[3,5],"q":"علاش هاد الحروف ساكتين؟","stay":"بقا حتى للآخر!"},
 "phrases":[
-{"dz":"Chhal mn weld 3ndek?","ar":"شحال من ولد عندك؟","en":"How many children do you have?","who":"A","icon":"girl"},
+{"dz":"Chhal mn weld 3ndek?","ar":"شحال من ولد عندك؟","en":"How many kids do you have?","who":"A","icon":"girl"},
 {"dz":"3ndi ghir bent wa7da.","ar":"عندي غير بنت وحدة.","en":"I have one daughter.","who":"L","icon":"heart"},
 {"dz":"3ndha khams snin.","ar":"عندها خمس سنين.","en":"She is five years old.","who":"A","icon":"star"},
 {"dz":"Katbghi tl3eb bzzaf.","ar":"كتبغي تلعب بزاف.","en":"She loves to play.","who":"L","icon":"smile"},
@@ -12,7 +12,7 @@ window.SCRIPT={"theme":"ma","ep":"31","L":{"lang":"Darija","TAB":"DARIJA","think
 "beats":[
 {"id":"h1","sp":"T","shot":"T","p":-1,"dz":"Daughter fiha GH, walakin 7ta wa7d ma kaynte9ha! Chno s-ser? Bqa 7ta l-akhir!","ar":"Daughter فيها GH، ولكن حتى واحد ما كينطقها! شنو السر؟ بقا حتى للآخر!","gl":"Daughter has GH, but nobody says it! What's the secret? Stay to the end!","board":["بنت","= ? ?"],"pre":0.25},
 {"id":"p01t","sp":"T","shot":"T","p":0,"dz":"Chhal mn weld 3ndek?","ar":"شحال من ولد عندك؟","pre":0.4},
-{"id":"p01k","sp":"A","shot":"K","p":0,"en":"How many children do you have?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
+{"id":"p01k","sp":"A","shot":"K","p":0,"en":"How many kids do you have?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p02t","sp":"T","shot":"T","p":1,"dz":"3ndi ghir bent wa7da.","ar":"عندي غير بنت وحدة.","pre":0.4},
 {"id":"p02k","sp":"L","shot":"K","p":1,"en":"I have one daughter.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p03t","sp":"T","shot":"T","p":2,"dz":"3ndha khams snin.","ar":"عندها خمس سنين.","pre":0.4},
@@ -23,7 +23,7 @@ window.SCRIPT={"theme":"ma","ep":"31","L":{"lang":"Darija","TAB":"DARIJA","think
 {"id":"p05k","sp":"A","shot":"K","p":4,"en":"She goes to school.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"rb0","shot":"R","round":0,"sil":0.7,"fx":"jingle","pre":0.25},
 {"id":"rc0","clip":"r0","sp":"T","shot":"R","round":0,"dz":"N3awdou!","ar":"نعاودو!","gl":"Quick quiz!","pre":0.05},
-{"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"How many children do you have?","fx":"ding2","pre":0.8,"post":0.12},
+{"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"How many kids do you have?","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_1","clip":"p02k","sp":"L","shot":"R","round":0,"row":1,"p":1,"en":"I have one daughter.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"She is five years old.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_3","clip":"p04k","sp":"L","shot":"R","round":0,"row":3,"p":3,"en":"She loves to play.","fx":"ding2","pre":0.8,"post":0.12},

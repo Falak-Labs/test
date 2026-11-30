@@ -3,7 +3,7 @@ window.SCRIPT={"theme":"pa","ep":"31","L":{"lang":"Palestinian","TAB":"PALESTINI
 "word":{"full":"Daughter","parts":["Daugh","ter"],"say":["DAW","ter"],"tts":["Daw","ter"],"slow":"Daw... ter.","ah":["دو","تر"],"sent":{"en":"My daughter loves her grandmother's maqluba!","hot":[1],"dz":"Binti bti7ibb maqlubet jiddetha!","ar":"بنتي بتحب مقلوبة جدّتها!"}},
 "hookcard":{"word":"Daughter","mark":[3,5],"q":"ليش هاد الحروف ساكتين؟","stay":"ضلك للآخر!"},
 "phrases":[
-{"dz":"Kam walad 3indak?","ar":"كم ولد عندك؟","en":"How many children do you have?","who":"A","icon":"girl"},
+{"dz":"Kam walad 3indak?","ar":"كم ولد عندك؟","en":"How many kids do you have?","who":"A","icon":"girl"},
 {"dz":"3indi bint wa7de bas.","ar":"عندي بنت وحدة بس.","en":"I have one daughter.","who":"L","icon":"heart"},
 {"dz":"3umrha khamis snin.","ar":"عمرها خمس سنين.","en":"She is five years old.","who":"A","icon":"star"},
 {"dz":"Bti7ibb tel3ab ktir.","ar":"بتحب تلعب كتير.","en":"She loves to play.","who":"L","icon":"smile"},
@@ -12,7 +12,7 @@ window.SCRIPT={"theme":"pa","ep":"31","L":{"lang":"Palestinian","TAB":"PALESTINI
 "beats":[
 {"id":"h1","sp":"T","shot":"T","p":-1,"dz":"Daughter fiha GH, bas wala 7ada byilfozha! Shu es-sirr? Dallak la-akher!","ar":"Daughter فيها GH، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!","gl":"Daughter has GH, but nobody says it! What's the secret? Stay to the end!","board":["بنت","= ? ?"],"pre":0.25},
 {"id":"p01t","sp":"T","shot":"T","p":0,"dz":"Kam walad 3indak?","ar":"كم ولد عندك؟","pre":0.4},
-{"id":"p01k","sp":"A","shot":"K","p":0,"en":"How many children do you have?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
+{"id":"p01k","sp":"A","shot":"K","p":0,"en":"How many kids do you have?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p02t","sp":"T","shot":"T","p":1,"dz":"3indi bint wa7de bas.","ar":"عندي بنت وحدة بس.","pre":0.4},
 {"id":"p02k","sp":"L","shot":"K","p":1,"en":"I have one daughter.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p03t","sp":"T","shot":"T","p":2,"dz":"3umrha khamis snin.","ar":"عمرها خمس سنين.","pre":0.4},
@@ -23,7 +23,7 @@ window.SCRIPT={"theme":"pa","ep":"31","L":{"lang":"Palestinian","TAB":"PALESTINI
 {"id":"p05k","sp":"A","shot":"K","p":4,"en":"She goes to school.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"rb0","shot":"R","round":0,"sil":0.7,"fx":"jingle","pre":0.25},
 {"id":"rc0","clip":"r0","sp":"T","shot":"R","round":0,"dz":"Ta3alu n3id!","ar":"تعالوا نعيد!","gl":"Quick quiz!","pre":0.05},
-{"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"How many children do you have?","fx":"ding2","pre":0.8,"post":0.12},
+{"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"How many kids do you have?","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_1","clip":"p02k","sp":"L","shot":"R","round":0,"row":1,"p":1,"en":"I have one daughter.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"She is five years old.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_3","clip":"p04k","sp":"L","shot":"R","round":0,"row":3,"p":3,"en":"She loves to play.","fx":"ding2","pre":0.8,"post":0.12},
