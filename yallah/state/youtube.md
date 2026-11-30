@@ -76,3 +76,10 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: lesson 28 4ZxP-2YUny0 (3:30), 29 a64hgh06VQE (8:00), 30 -PH8GCixzJE (11:00), Day 10 long TDNrUDpxVWg (7:00)
 - Lesson 28: both teachers said "Iceland" for Island, fixed with teacher_says "Eyeland".
 - Studio was left on The Dark Told Me (where it was at the start of the run).
+
+## Nov 29 2026 (night PT run): scheduled for Dec 1 in Studio (Pacific times)
+- New: every video now opens with the hook card (the question, the word with its trap marked, "stay to the end"): lessons 31-33 are the first. The owner said on Nov 29 to go back to this classroom style, better, with a hook.
+- ma: lesson 31 tBA2l6asCUo (5:00), 32 dHNkz5p_Y0Y (10:30), 33 Bv4MWp3IVIA (13:30), Day 11 long P9syEp25ehY (9:00)
+- pa: lesson 31 0uBLq_NGfQw (3:30), 32 qfKTuizuoOk (8:00), 33 bSmbFToXtM8 (11:00), Day 11 long V1lX3hXO7Tg (7:00)
+- Studio shows each as Scheduled for Dec 1. To schedule a date later than tomorrow: set the date in the picker (input, Enter, Escape) before the time; the first press of Schedule shows "still checking" - click "Got it" and press Schedule again.
+- Studio was switched back to The Dark Told Me (UCXm0SVD8jw0hv7dhL2KsjXA).
