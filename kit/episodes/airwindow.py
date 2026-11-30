@@ -212,7 +212,7 @@ class AirWindow(EpisodeV2):
     CLEAR = "#0B1430"
     STAT_Y = 1090
     COVER_T = ("closer", 0.6)
-    TITLE = {"en": "ROUND WINDOWS", "ar_sa": "نوافذ الطائرة"}
+    TITLE = {"en": "ROUND WINDOWS", "ar_sa": "شبابيك الطيارة"}
     EMPH = {"en": ["JETS", "APART", "WINDOWS", "WINDOW", "TEAR", "THIN", "BREATHE", "PUMPED", "STRETCHES", "CRACKS",
                    "CLIP", "TANK", "WATER", "EXPLODE", "SQUEEZED", "LEAKS", "THOUSAND", "SPLIT", "CORNER", "SHARP",
                    "FOLLOW", "AIRBAG", "TEARS", "ROUND", "1958", "COMET", "ATLANTIC", "CONGRATS", "YOURSELF",
