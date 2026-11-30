@@ -9725,3 +9725,101 @@ Not read
   the reader.
 - For a later run: for the fireworks idea, a temperature for blue's limit and how high shells burst; for 133, a page
   that gives a reason for the vent on a round jump canopy, if a script needs more than the 14:00-16:00 entries.
+
+## 2026-11-29 18:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule, and the two gaps the 17:00 entry left; four web-fetch agents read
+all 19 pages they were given)
+- A new everyday build for the planes topic, the tiny hole in an airplane window (not in LINEUP; 119's round-window
+  script never mentions it, so it could follow it; cover question "Why is there a tiny hole in the airplane window?").
+  A cabin window has "outer, middle, and inner panes": the outer one is "the primary structural window, and carries
+  the cabin pressure during flight", the middle one a failsafe "designed to hold the cabin pressure in the event that
+  the outer [pane] is fractured", the inner one a "scratch pane" (Marlowe Moncur, director of technology at GKN
+  Aerospace, in io9/Gizmodo, Robbie Gonzalez, May 11 2015). The hole is in the middle pane: "the purpose of the small
+  bleed hole in the [middle] pane is to allow pressure to equilibrate" (Moncur again, ScienceAlert, Josh Hrala, Aug 5
+  2016), so the cabin's push lands on the outer pane and the middle one is kept for emergencies (Mental Floss, Jun 26
+  2015, a rewrite of io9). Numbers (io9): at 35,000 ft the air outside is at 3.4 psi and the cabin at about 11 psi,
+  like being at about 7,000 ft, and the middle pane is rated to 1.5 times the operating pressure; sea level is 14.6
+  psi (ScienceAlert). Its second job: the Boeing 737 maintenance manual says the design is meant to "preclude fogging
+  and frosting" (io9, whose own photos show fog and frost anyway); "The breather hole also keeps the window fog-free
+  by wicking moisture that gets stuck between the panes" (TIME / Travel + Leisure, Erika Owen, Apr 5 2017); "These
+  holes also aid in preventing condensation or fog from forming between the panes" (AFAR, Nicholas DeRenzo, Nov 20
+  2023, which quotes the pilot-creator Captain Joe on the pressure). The pages call it a bleed, breather or breathing
+  hole; TIME counts two panes, the others three; none gives the hole's size. Build-It use (our reading): the pumped-up
+  cabin pushes on every window (problem); a strong outer pane takes the push (fix); if it cracked (break), a second
+  pane waits behind it (fix); the tiny hole keeps that second pane out of the load, so it is still whole when needed
+  (fix); damp air caught between the panes fogs and frosts (break); the same hole lets it out (fix). Check before a
+  script says why the spare must stay unloaded: no page says it in those words. No airline or maker named on screen.
+  [io9 / Gizmodo, May 11 2015](https://gizmodo.com/why-is-there-a-hole-in-airplane-windows-1703660371),
+  [ScienceAlert, Aug 5 2016](https://www.sciencealert.com/here-s-why-there-s-a-tiny-hole-in-airplane-windows),
+  [Mental Floss, Jun 26 2015](https://www.mentalfloss.com/transportation/planes-airports/why-do-airplane-windows-have-tiny-holes),
+  [TIME, Apr 5 2017](https://time.com/4725944/tiny-hole-airplane-windows-travel),
+  [AFAR, Nov 20 2023](https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes)
+- A new everyday build for the phones topic and the winter, why a phone dies in the cold (not in LINEUP; cover
+  question "Why does your phone die in the cold?"). "The electrolyte within the battery moves slower when temperatures
+  are colder" (The Weather Network, Cheryl Santa Maria, Jan 24 2020); "At low temperature the [lithium ion] battery
+  resistance grows dramatically", which "decreases the battery operating voltage sometimes to a level that the phone
+  functionality is crippled", so the cold can make it "simply shut off — even when there is charge left" (Mic, AJ
+  Dellinger, Feb 25 2020). The charge was there all along: a writer's phone that died at 3 F (-16 C) read "94%" once
+  warm again, because "The ions hadn't gone anywhere. They just couldn't move properly in the cold" (Live Science,
+  undated), and "as soon as you return to room temperature, your phone should turn back on without issue" (Mic).
+  Apple's range, as Mic quotes it: "temperatures between 32 and 95 degrees Fahrenheit (0 and 35 degrees Celsius)"; the
+  cells themselves "typically function between -20 and 60 degrees Celsius" (Weather Network). The break for a later
+  line, charging it frozen: "the lithium-ion charging process can fail horribly", as ions "plate across the surface of
+  the graphite as solid lithium", which "can wreck the performance and life of a battery" (Live Science); charging
+  below 32 F "can cause damage" (BGR, Briley Kenney, Nov 25 2025). The tag: "keeping it in your pocket near your body
+  is perhaps the best simple fix" (Mic). The pages explain the shutdown two ways (too little current for the phone,
+  Live Science, which also says the mechanism is not fully understood; resistance pushing the voltage too low, Mic),
+  and none gives the share of capacity lost at a given cold, so a script says "the cold makes the battery sluggish, so
+  the phone switches itself off" and gives no loss figure; 0 to 35 C reads as "from freezing to a hot summer day".
+  [The Weather Network, Jan 24 2020](https://www.theweathernetwork.com/en/news/nature/outdoors/lithium-and-your-cell-phone-battery-cold-weather-brave-the-elements),
+  [Mic, Feb 25 2020](https://www.mic.com/impact/why-your-phone-dies-in-really-cold-weather-19299547),
+  [Live Science](https://www.livescience.com/61334-batteries-die-cold-weather.html),
+  [BGR, Nov 25 2025](https://www.bgr.com/2030416/why-phone-batteries-battery-life-shorter-cold-explained)
+- For the fireworks idea (17:00 entry), how high a shell bursts: "Pyrotechnician formulas approximate 100 feet of the
+  shell's maximum flight height per every inch of its diameter" (EBSCO Research Starters, "Firework mathematics",
+  Maria Droujkova, 2022); "A common rule of thumb is roughly 100 feet of altitude per inch of shell diameter", which
+  "works better for common display shells than for giant showcase shells" (Pyro Innovations, page modified Apr 4
+  2026). A seller's blog runs higher at the small end: shells "in the 3-inch to 12-inch class" "generally land in the
+  600 to 1,200-foot range", consumer aerials burst "roughly 100 to 400 feet" (Red Apple Fireworks, Dec 7 2025), where
+  the rule gives about 300 ft for a 3-inch shell (our arithmetic). So a script uses the rule: about 30 m, roughly a
+  10-storey building, for every inch (2.5 cm) of shell width (our arithmetic). Blue's limit, still no number: "Copper
+  Chloride is instable at high temperatures and it must be ensured that the firework does not get too hot" (Imperial
+  College, Reema Gondhia, undated student page); "it's easily destroyed in high temperatures" (Nautilus, Shannon Hall,
+  Jul 2 2015); "Copper(1)chloride | CuCl | Turquoise" in Bristol's colour table (undated student page). The same
+  Imperial page also says "Blues and greens require much higher temperatures (ones which are impractical for
+  fireworks)", against the others, so a script keeps the 17:00 entry's "too hot and the blue washes out to white" and
+  gives no temperature.
+  [EBSCO, Firework mathematics](https://ebsco.com/research-starters/chemistry/firework-mathematics),
+  [Pyro Innovations](https://pyroinnovations.com/display-fireworks-facts.html),
+  [Red Apple Fireworks, Dec 7 2025](https://www.redapplefireworks.com/blogs/we-love-fireworks/how-high-do-fireworks-go),
+  [Imperial College, Light and colour](https://ch.ic.ac.uk/local/projects/gondhia/lightcolour.html),
+  [Nautilus, Jul 2 2015](https://nautil.us/why-fireworks-displays-cant-include-a-perfect-red-white-and-blue-235531),
+  [Bristol, The Chemistry of Fireworks](https://www.chm.bris.ac.uk/webprojects1997/RebeccaH/)
+- For 133, how much the vent really does, from people who jump round canopies (dropzone.com thread "Apex vent in round
+  canopies", Aug 2005; posters' opinions): "Every unmodified round canopy oscillates" (mjosparky, who holds that the
+  vent is for opening shock and "does not prevent oscillations"); "It alleviates it, but definitely doesn't prevent"
+  (Wendy W.); "The apex vent WAS designed to reduce oscillations and does so to some extent" (ripcord4); "By having
+  too much venting, you will ensure a stable canopy, but you will increase the rate of descent" (CReWLL). A 1966
+  patent agrees that trapped air unsettles a canopy: when "the dynamic airflow finds difficulty in escaping fast
+  enough through the central vent", "This is detrimental to the stability of the parachute during descent" (US
+  3,228,636, Pierre Marcel Lemoigne, filed 1963). History: a poster quotes parachutehistory.com, "Lalandes suggested
+  cutting a small hole near the apex of the canopy to inhibit the oscillations", while the 16:00 entry's NWE credits
+  Garnerin with "the vented parachute", so a script names neither. Build-It use (our reading): LINEUP 133's "so the
+  fall is straight" becomes "so the swinging calms down", and the trade-off gives a last break-and-fix pair: a bigger
+  hole is steadier but falls faster, so the hole stays small (about half a metre in a canopy over ten metres wide,
+  17:00 entry). The MIT Rocket Team wiki only repeats AGARD's "flow-through relief" (16:00 entry).
+  [dropzone.com, Aug 2005](https://www.dropzone.com/forums/topic/13172-apex-vent-in-round-canopies/),
+  [US 3,228,636](https://patents.google.com/patent/US3228636),
+  [MIT Rocket Team wiki](https://wikis.mit.edu/confluence/x/_ghxCQ)
+
+Checked, nothing new
+- Free sources: this hour's Higgsfield Black Friday / Cyber Monday results (dio.me, DemandSage, zplatform,
+  Higgsfield's own 11.11 and "New Unlimited" posts) and the free picture-generator lists (Krea, Aumiqx, WaveSpeed and
+  others) are all in these notes already. The rule stands: the website with the Unlimited switch only.
+- Trends: TikTok and YouTube searches gave only items already here (Made on YouTube, Sep 2026; TikTok's Bulletin
+  Board, Smart Split and AI Outline, One Pay).
+
+For a later run
+- Apple's own support page for the 0-35 C range, and a capacity-loss figure, for the phone idea; the window hole's
+  size and a maker's page newer than 2015; a temperature for copper chloride's limit (still none).
