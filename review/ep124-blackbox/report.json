@@ -1,0 +1,230 @@
+{
+ "slug": "ep124-blackbox",
+ "kit": "blackbox",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The black box on every airliner is not black. It is bright orange.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "After an accident, it holds the answers. So why paint it orange?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "It sits in the tail, because the tail usually takes the least damage.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a crash still hits it with thousands of times its own weight.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So its memory chips sit inside steel armor, tested by firing it from a cannon.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Then comes the fire. Burning jet fuel can get as hot as lava.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a thick layer keeps the heat out, like a thermos, for a whole hour.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "And if the plane goes down at sea, the box sinks out of sight.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a small beacon wakes up in water and beeps every second for a month.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a touchscreen that feels your finger.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "So searchers can find it fast. In black, burnt wreckage, bright orange stands out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "An Australian scientist, David Warren, built the first one in the 1950s, after jet crashes nobody could explain.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built an airplane's black box yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It's orange so it's easy to find. Somebody please paint the TV remote.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.8,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "0/191",
+   "mix_lines_off": [],
+   "size_mb": 11.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الصندوق الأسود في كل طيارة مو أسود. لونه برتقالي فاقع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بعد أي حادث، الأجوبة كلها فيه. ليش برتقالي؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "مكانه في ذيل الطيارة، لأن الذيل غالبًا يتضرر أقل شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الصدمة تضربه بقوة أكبر من وزنه بآلاف المرات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "عشان كذا ذاكرته داخل درع حديد، ويجربونه وهم يطلقونه من مدفع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بعدها تجي النار، ووقود الطيارة يولّع بحرارة مثل البركان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فيلفّون الذاكرة بطبقة سميكة تصد الحرارة، مثل ترمس القهوة، لمدة ساعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "ولو طاحت الطيارة في البحر، الصندوق يغرق ويختفي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالحل جهاز صغير يشتغل أول ما يتبلل، ويصفّر كل ثانية لمدة شهر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني شاشة اللمس اللي تحس بإصبعك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "عشان يلقونه بسرعة. وسط حطام أسود ومحروق، البرتقالي أول لون يبان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وأول واحد صنعه عالم أسترالي في الخمسينات، بعد حوادث طيارات محيّرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت الصندوق الأسود بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "لونه برتقالي عشان يلقونه بسهولة. ليت أحد يسوي كذا لريموت التلفزيون.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.93,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.4,
+   "cover": true
+  }
+ }
+}
