@@ -3205,3 +3205,71 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
   English posts as usual while requests last. A run that sees Arabic above 0 in state/buffer-quota.json (the trial
   started) releases the held Arabic targets as the midday note of Nov 29 says (fresh times, TikToks 3 h apart) and
   says so in its message.
+
+## Nov 29 2026 (evening run, 18:37 PT): 121 the World Cup's offside robot, 122 noise-cancelling headphones, 123 popcorn (STYLE v4; post Tue Dec 1 PT afternoon)
+- TODAY Sun Nov 29 PT, TOMORROW Mon Nov 30 PT, but Monday already carries six builds (112-117) and Tuesday's first three
+  slots hold 118-120, so 121-123 take Tuesday's last three, as the midday note set out: EN 13:30 / 16:00 / 18:30 PT
+  (21:30Z Dec 1 / 00:00Z / 02:30Z Dec 2), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 1), AR
+  TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z Dec 1 / 02:30Z Dec 2: 6 h after 120's, 2 h after the show's 10:30 PT,
+  then 3 h apart). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push.
+  NEXT FREE SLOTS (the runs of Nov 30, builds 124-129; 123's line 10 promises 124, the airplane's black box that is
+  orange): Wed Dec 2 PT, midday run EN 06:00 / 08:30 / 11:00, AR Instagram 00:00 / 03:00 / 06:00, AR TikTok 00:30 / 03:30 /
+  06:30 PT (6 h after 123's 18:30 PT); evening run EN 13:30 / 16:00 / 18:30, AR Instagram 09:00 / 12:00 / 15:00, AR TikTok
+  12:30 / 15:30 / 18:30 PT.
+- Step 0: NO Buffer reads. English had 50 of its 30-day requests left, Arabic 0 (state/buffer-quota.json, reset about
+  Dec 10), and the rule of Nov 29 10:05 says an account under 60 gets posts only, so the evening run's status + metrics
+  were skipped too. A tools.yml status dispatched by habit at 02:49Z was cancelled during its checkout (run 152), before
+  any Buffer request: read buffer-quota.json BEFORE the first dispatch. By the state files: Sunday's 106-111 were in
+  Buffer's queue at all twelve slots per language and sm08's English short at 15:00 PT; not re-read, nothing requeued.
+  `yt_desk.py check`: nothing overdue (the plan lists only 118-120 for the main chat, public Dec 1).
+- Pages: retired 103-105 (all Studio uploads in the ledger, posts due more than a day ago; the Arabic account cannot
+  requeue before Dec 10 anyway): media/ 1.1 GB -> 990 MB. sm* untouched (the run prompt forbids it). Next: 106-108,
+  then 109-111 (all in the ledger).
+- LINEUP: 121-123 taken (pushed first); eleven entries ahead (124-134), nothing appended.
+- STYLE v4 in practice, second run:
+  - Miles read slower than the midday run measured: 203 / 204 / 200 words came out 71.1 / 73.3 / 72.3 s (2.8 words a
+    second with the pauses). After cuts: EN 188 / 189 / 195 words = 66.4 / 67.3 / 70.6 s; AR 128 / 121 / 129 words =
+    71.5 / 72.4 / 73.5 s. Write the English at about 185-190 words from the start.
+  - check_hook with the real voices: line 2 must END by 9.5 s (EN) / 10.0 s (AR), the hook at most 5.0 / 5.5 s. With
+    Miles that means line 1 at most about 13 words and line 2 about 13; Arabic line 2 about 6-8 words. offside went
+    from 13.3 s to 8.8 s (EN) and 11.0 to 9.3 s (AR), headphones from 10.8 to 8.7 s (EN) and 10.5 to 8.7 s (AR).
+  - Whisper small on the English voices: "Qatar" was heard "Kapar" (line 12; reworded to "the 2021 Arab Cup"), "past
+    the line" heard "pass the line" (reworded "and a teammate was offside"); the rest spelling ("canceling") and
+    digits. Arabic: no weak lines (worst 14%, digits).
+  - tools/check_keys.py is broken (it calls `self.cap.find`; the finder is `self._finder` now): use v2_check's
+    "anchors: all found" with the real voices instead.
+- Scenes (LOOK = 3, each set names its light):
+  - offside.py (pitch, roof, body, frames, brush, line, tag): `runner()` a side-view footballer built from joint angles
+    (returns the joints in screen space, "front" = the body part nearest the goal with arms left out, "top"); skel=1
+    draws the tracking dots and bones, ghost=1 the see-through replay look, fold=(thigh, bend) a swing leg (knee forward,
+    foot folded back: the only pose where "a knee ahead while the feet are behind" reads); `stadium()` side view with
+    three crowd tiers and roof cameras; `goal()`, `offside_line()`, `heartbeat()` (the ball sensor's trace with a spike),
+    `camera_box()` (eyes=1 for the tag's innocent 'robot'), `ball()` (xray=1 shows the chip on its suspension).
+    `zoom_in()` / `zp()`: draw the side view zoomed 1.3 around a world x and map joints back to the screen for labels
+    (at zoom 1 the players were only 300 px tall). The hook story (a cross brushes A's head, B scores, NO GOAL, the ball's
+    heartbeat) is one function, `story()`, reused frozen at the brush for the 3D replay in the reveal.
+  - headphones.py (cabin, cup, timing, cushion, sum, tag): `wave_path()/draw_wave()`, `headphones_on()` a head from the
+    side with over-ear cups, `cabin()` airliner wall with two windows and an engine, `cup_cut()` the ear cup cut open
+    (microphone outside, chip, speaker cone, cushion, ear); the timing graph draws the hum, the flipped copy and their sum
+    (2·A·|sin(lag/2)|) so a late copy visibly grows the noise and a long wave forgives it; row labels say which is which.
+  - popcorn.py (pan, kernel, fire, burst, tag): `kernel()` (cut, water, steam, crack, char, swell, thick), `popped()`,
+    `rings()` (sound rings from the steam, not the hull), `steam_puff()`, `dial()` a pressure gauge, `pan()`.
+  - Lessons: near-white foam (popcorn, starch) and light cabin walls bloom under look 3: keep foam at cream tones (about
+    #FBEFD2 at most) and backgrounds mid-dark; two dark flakes on a round white piece read as a pair of eyes: put flakes
+    on the rim; a big still subject wants a dark frame around it.
+- Checks: anchors all found, sweeps clean, save/restore balanced in both languages for all three; covers inside the grid
+  crop (EN "THE OFFSIDE ROBOT" 148 px, "NOISE-CANCELLING HEADPHONES" 92 px, "POPCORN" 156 px; AR "روبوت التسلل",
+  "سماعات إلغاء الضجيج", "الفشار"). ElevenLabs Pro 256,333 of 613,234 (41.8%) after the voices.
+- Produce (one slug per run; commits 2ea9112 03:47Z offside, 22cf9c8 / 8878173 03:59Z headphones and popcorn):
+  offside EN 69.5 s / AR 74.63 s, headphones EN 70.43 s / AR 75.47 s, popcorn EN 73.67 s / AR 76.63 s; all -14.0 LUFS,
+  peaks -1.9 to -2.1 dBFS, covers true; 13.9 / 13.7, 12.7 / 12.9, 11.2 / 11.0 MB. QA sheets and covers looked at in
+  both languages. Whisper small on the three English mixes (verify_mix.py with WHISPER_DIR=/home/claude/tts/asr/
+  small-as-base, a folder of base.en-named links to the small model): spelling and digits only; CI's base.en heard "deep
+  hums" as "D-Pumps", small hears it right. media/ 990 MB -> about 1.06 GB.
+- Posts (33722ac, pushed 04:07Z after Pages run 2093 on 027c848, which holds all three produce commits, succeeded;
+  Post episodes run 143): 118's English Instagram + TikTok went on Buffer (Tue 14:00Z); the English Instagram + TikTok
+  of 119-123 WAIT for room in the 10-post queue (Monday's 112-117, sm09 and the shows' shorts fill it). The runs of
+  Nov 30 add them in due-time order with their pushes (the midday push after 112-114 are out, the evening push after
+  sm09 and 115-117); a check-in of this session at 11:00 PT Tue Dec 1 (trig_01Njc84cbpD4Vv8EQ8j3GmFj) dispatches
+  post.yml once if any of 121-123 still
+  waits. Arabic held (allowance 0) and YouTube held for Studio. Buffer allowance after the run: English 46, Arabic 0.
