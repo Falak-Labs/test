@@ -11245,8 +11245,39 @@ Checked, nothing new
   STEM piece, Physics Today). Free stock video: the lists the search gave (Coverr, Colorlib, Wyzowl, Swarmify,
   Magnific) are here.
 
+Follow-ups (about 05:03; two more web-fetch agents read 6 of 6 pages)
+- For the plane-food idea, why the cabin is so dry: "Cold air at cruising altitude contains virtually no water vapor",
+  and compressing it "heats it to cabin temperature" but "the heating doesn't add moisture"; "Aircraft cabin humidity
+  typically hovers between 10-20% during cruise flight", against 30-60% indoors (The Flying Engineer, no byline or
+  date); the WHO, quoted by Business Traveller (Tom Otley, undated): "The humidity in aircraft cabins is low, usually
+  less than 20 per cent (in the home it's normally over 30 per cent)", and Otley measured "10 per cent on average" on
+  long flights. Why no humidifier: it "could require carrying hundreds of pounds of water", and condensation "promotes
+  corrosion, mold growth, and potential electrical system issues" (The Flying Engineer); damp air "condenses and forms
+  a layer of frost" on the cold skin (AVweb, "Rain In The Desert", Aug 6 2000). Newer jets: "Boeing's B787 and
+  Airbus's A350 offer slightly higher levels of air moisture", but "they have not solved the problem" (Business
+  Traveller; The Flying Engineer's 15-16% and about 20% for them cite nothing, so no figure). Lufthansa's claim for its
+  humidified first-class cabin, "food tastes better", is the airline's own. Build-It use (our reading): a stronger
+  break-fix pair than "so just add salt?": break, why not add water to the air?; fix, hundreds of pounds of water to
+  carry, and damp air would frost and rust inside the cold walls, so only the newest carbon-fibre jets, which do not
+  rust, allow a little more. A script says "under 20 percent, where a home is over 30", not "drier than the Sahara".
+  [The Flying Engineer](https://theflyingengineer.com/why-aircraft-cabins-dry/),
+  [Business Traveller](https://www.businesstraveller.com/features/the-air-we-breathe-2/),
+  [AVweb, Aug 6 2000](https://avweb.com/features_old/rain-in-the-desert/)
+- For the football idea, the 2026 World Cup ball (new to these notes by name): "stitched together from just four
+  panels, the smallest number yet for a FIFA World Cup ball", after 20 panels in 2022 (Scientific American, Emma R.
+  Hasson, after the Oct 2 2025 unveiling); "intentionally deep seams" for "optimal in-flight stability by ensuring
+  sufficient and evenly distributed drag", and "embossed icons" that "elevate grip" (FIFA's release, Oct 2 2025); its
+  seams are "longer, deeper and wider than the Jabulani's", measured with lasers by John Eric Goff (University of
+  Puget Sound), who says the roughness is "going to lead to a bit more drag for high-speed kicks" (BBC Science Focus,
+  Rob Banino, Jun 12 2026). Its "500Hz motion sensor chip" is the offside robot's ball (Nov 29 12:00 entry). Build-It
+  use (our reading): the knuckleball fix ends on the newest ball, "four panels, the fewest ever, so the seams are
+  cut deep to give the air something to grip"; panels by year 8, 6, 20, 4 (one number on screen at most). No ball
+  maker's name or logo.
+  [Scientific American](https://scientificamerican.com/article/the-surprising-math-and-physics-behind-the-2026-trionda-world-cup-soccer-ball),
+  [FIFA, Oct 2 2025](https://inside.fifa.com/en/news/fifa-celebrates-launch-official-match-ball-world-cup-26-trionda),
+  [BBC Science Focus, Jun 12 2026](https://www.sciencefocus.com/science/world-cup-2026-ball)
+
 Not read
 - Fraunhofer's page past its first part (only a summary came back), so the 16 m A310 section and the October 2011
-  date need a check before a caption uses them.
-- For a later run: why the cabin air is kept so dry, with a humidity figure; the 2026 World Cup ball's panels and
-  seams (none of this hour's pages had them); a Lufthansa page with its own tomato-juice figure.
+  date need a check before a caption uses them; the MDPI study behind Science Focus's Trionda piece (not fetched).
+- For a later run: a Lufthansa page with its own tomato-juice figure; Goff's measured drag numbers for the 2026 ball.
