@@ -3187,3 +3187,21 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
 - claude/build-it-4-minute-show.md: episode 9 in the table, and episodes 5 to 8 brought up to what the ledger and the
   main chat's notes of Nov 29 say. Message, push notification, the two short cuts and the two thumbnails went to the
   owner at about 14:35 PT.
+
+## Nov 29 2026, 17:35 PT: main chat, after the afternoon YouTube round (Buffer: where it stands, what was tried)
+- YOUTUBE: show 9 (sm09) is uploaded and scheduled on both channels for Mon Nov 30 (youtube/ledger.json). Its English
+  TikTok + Instagram short is scheduled (12:15 PT Mon); its Arabic short stays on hold like sm06-sm08. Builds 116-117
+  English found room in the queue and are scheduled. STYLE v4 check of 118-120: no FAIL, LOOK = 3.
+- ALLOWANCE NOW: English 50, Arabic 0 (both reset Dec 10). Every posting run costs 2 requests an account even with
+  nothing to post, plus 1 a post, so at full volume English lasts about two more days of posts. One push per run.
+- THE LIMIT, CHECKED AGAIN (Buffer's help center, "Troubleshooting Buffer's API"): 30 days = 1,000 a channel on Free
+  (3,000 at most), 3,000 a channel on Essentials (30,000 at most). The plan decides it, so the free 14-day trial of
+  Essentials should lift it (not yet seen in our own numbers).
+- ONLY THE OWNER CAN START IT (asked Nov 29, twice; no answer yet). Tried from his Chrome, read-only: Buffer's site and
+  Instagram are signed in as another brand of his (the scary Arabic one), TikTok is signed out, and the Higgsfield
+  connector has no TikTok account. So there is no browser route for Build-It's Instagram or TikTok: do not open those
+  sites to try, and never sign in.
+- UNTIL HE ANSWERS nothing changes for the runs: Arabic Instagram + TikTok stay on hold with their times written in;
+  English posts as usual while requests last. A run that sees Arabic above 0 in state/buffer-quota.json (the trial
+  started) releases the held Arabic targets as the midday note of Nov 29 says (fresh times, TikToks 3 h apart) and
+  says so in its message.
