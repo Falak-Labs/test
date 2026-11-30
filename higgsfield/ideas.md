@@ -11281,3 +11281,127 @@ Not read
 - Fraunhofer's page past its first part (only a summary came back), so the 16 m A310 section and the October 2011
   date need a check before a caption uses them; the MDPI study behind Science Focus's Trionda piece (not fetched).
 - For a later run: a Lufthansa page with its own tomato-juice figure; Goff's measured drag numbers for the 2026 ball.
+
+## 2026-11-30 06:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 12 of 14 pages, see "Not read")
+- A new phones build, "How does your phone know what song is playing?" (song recognition; no Shazam, audio fingerprint
+  or song-finding in LINEUP or these notes). The start: "users could identify songs by dialing "2580" on their phone
+  and holding it up as a song played", then got a text with the title and artist (Apple Newsroom, "Shazam turns 20",
+  upd. Aug 19 2022; launched in the UK in "August 2002"). StereoNET (Marc Rushton, Aug 18 2026) gives the day, 19
+  August 2002, and the rest: dial "2-5-8-0 and hold the handset up towards the speaker", the line drops after about
+  half a minute, the text comes about 15 seconds later, 50p a go at launch (60p by 2006), nothing to pay without a
+  match, about a million tracks at launch; PhoneArena (no byline or date) says the servers listened to up to 30
+  seconds. Why it was hard: a mono phone call, "a narrowband channel of roughly 300Hz to 3.4kHz", squeezed by a speech
+  codec and picked up by a cheap mouthpiece microphone among chatter and cutlery (StereoNET). How it works (Avery
+  Li-Chun Wang, "An Industrial-Strength Audio Search Algorithm", Shazam Entertainment; the PDF shows no date or venue,
+  so a script gives no year for it): the sound becomes a spectrogram, "a representation of the frequencies and their
+  magnitude" over time (DXOMARK, Marie Georgescu De Hillerin, Sep 3 2020); "A time-frequency point is a candidate peak
+  if it has a higher energy content than all its neighbors", "the amplitude component has been eliminated", and the
+  dots left, the "constellation map", "often resemble a star field"; "Anchor points are chosen, each anchor point
+  having a target zone associated with it", each pair gives "two frequency components plus the time difference
+  between the points", a hash that "can be packed into a 32-bit unsigned integer" and holds no clock time; the peaks
+  were picked because they "survive GSM encoding in the presence of noise", and it works "in the presence of
+  foreground voices and other dominant noise"; matching: "If the files match, matching features should occur at
+  similar relative offsets from the beginning of the file", so a histogram of the time shifts shows the true song as
+  "a significant cluster of points forming a diagonal line" (Wang's picture: "slide the latter over the former, at
+  some point a significant number of points will coincide"); a heavily corrupted 15-second sample can still match
+  with "only about 1-2%" of its hashes surviving; users "sample up to 15 seconds of audio"; "a database of over a
+  million tracks" (abstract; "over 1.8M tracks" in the introduction); a search "on the order of 5-500 milliseconds" on
+  a 20,000-track PC database (all Wang). Since then: "Back in October 2014, ultra-popular song recognition app Shazam
+  reported having identified some 15 billion songs" (PhoneArena); it "has officially surpassed 70 billion song
+  recognitions", "more than 225 million global monthly users", "September 2018: Shazam joins the Apple family"
+  (Apple, Aug 2022); "More than 100 billion songs have now been tagged since 2002" (StereoNET, Aug 2026). Build-It
+  use (our reading): hook "In 2002 you dialled 2580, held your phone up to a song, and got its name by text." (18
+  words); break1, a phone call carries only a thin slice of sound, squeezed for speech, with chatter and cutlery
+  around it: how could a computer find one song in a million from that?; fix, turn the sound into a picture of which
+  notes are loud at each moment and keep only the brightest dots, which survive the noise and the phone line: a map
+  that looks like a star field; break, comparing star maps with a million songs one by one would take forever; fix,
+  pair each dot with the dots just after it: two notes and the gap between them make a tiny code, looked up like a
+  word in a dictionary; break, a common code turns up in thousands of songs, and you started in the middle of the
+  song; fix, for the right song all the matching codes share one time shift and line up on a straight diagonal,
+  while chance matches scatter; break, in a loud bar most of the dots are lost; fix, a clear match can come from as
+  little as 1-2% of the codes; reveal, the same trick, in your phone now, has named more than 100 billion songs since
+  2002; stat "100 BILLION SONGS" (or "1-2% IS ENOUGH"); tag one light line (someone holding a phone up to a wedding
+  speaker). The app may be named once; no logo, singers or album covers on screen.
+  [Apple Newsroom, upd. Aug 19 2022](https://www.apple.com/uk/newsroom/2022/08/shazam-turns-20/),
+  [StereoNET, Aug 18 2026](https://www.stereonet.com/features/2580-shazams-first-killer-app-was-a-phone-call),
+  [PhoneArena](https://www.phonearena.com/news/Trivia-In-its-early-days-Shazam-was-a-call-in-service-not-an-app_id69084),
+  [Wang, "An Industrial-Strength Audio Search Algorithm"](https://www.princeton.edu/~cuff/ele201/files/Wang03-shazam.pdf),
+  [DXOMARK, Sep 3 2020](https://dxomark.com/how-do-algorithms-listen-to-music)
+- A new cars build, "Why are tyres always black?" (no tyre colour, carbon black or whitewall in LINEUP or these notes;
+  the 03:00 entry's grooveless race tyres are another build). Rubber starts light: natural rubber is "closer to an
+  off-white shade", and early makers "added zinc oxide to their natural rubber as a way to strengthen the material,
+  resulting in white tires" (Mental Floss, Jake Rossen, May 15 2025, first published 2019); white tyres "would get
+  soft and tacky when hot and rigid when cold" (The Drive, Robert Bacon, Mar 3 2023). The change: carbon black, a fine
+  soot, "was added to the rubber compound in circa 1917" and "produced a tenfold increase in wear resistance"
+  (Michelin to Jalopnik, David Tracy, Nov 15 2018); a tyre without it "would likely last 5000 miles or less"
+  (Goodyear's page, citing Koenig; Jalopnik and SlashGear give the same), against "50,000 miles or more" with it
+  (Mental Floss) or 10-12 times as far (SlashGear, Nate Williams, Jul 7 2025). What it does: it made tyres "more
+  durable, more stable, and allowed the tire to shed heat more easily", and "more electrically conductive", so less
+  static (Goodyear); it blocks the UV rays "that can cause rubber to crack" (Mental Floss); it helps "dissipate the
+  heat generated by the friction of tires on the road" (SlashGear). How much: "about a quarter to 30 percent of the
+  composition of the rubber used in tires today" (a Michelin spokesperson to Jalopnik), and over 90% of the "18
+  billion pounds" of carbon black made each year goes into rubber (SlashGear). Who and when is murky: Sidney Charles
+  Mote of the India Rubber Company in London, 1904 (The Drive; SlashGear's whitewall piece), B.F. Goodrich, 1910 (the
+  same piece), Goodrich asking Binney & Smith for a million pounds a year in 1911 and Diamond Rubber of Akron using it
+  in 1912 (Jalopnik, after Birla and a 1992 Melsom article), a WWI zinc shortage (Mental Floss says so; Jalopnik calls
+  the history "murky" and the munitions story "partly right"), so a script names no one and says "about a hundred
+  years ago". Whitewalls: carbon black went "only to the treads" to save money, "inadvertently creating the whitewall
+  tire" (Mental Floss; eBay Motors, Benjamin Hunting, Feb 15 2018, says the same), but SlashGear's whitewall piece
+  (Eli Shayotovich, Mar 30 2025) calls that unproven, so a script says "the story goes"; Ford offered them from 1934
+  "for as little as $11.25", the 1950s were their heyday, and they left the brochures of Pontiac in 1989, Ford in
+  1991, Chrysler in 1994 and Cadillac, Chevrolet and Buick in 1996 (SlashGear's whitewall piece); whitewalls "show
+  dirt and discoloration easily" (Goodyear). Colour today: silica, a "cream-colored powder", might one day allow
+  coloured tyres (SlashGear); no page says coloured tyres wear faster. Build-It use (our reading): hook "The first car
+  tyres were white, and many wore out before 5,000 miles." (13 words; Arabic in kilometres); break1, natural rubber
+  is milky white, soft and sticky in the heat and stiff in the cold; fix, a white powder, zinc oxide, made it
+  stronger, so the tyres stayed white; break, they still wore out after a few thousand miles; fix, a fine black soot,
+  carbon black, bonds into the rubber and makes it wear about ten times better; break, a rolling tyre gets hot, and
+  heat weakens rubber; fix, the soot helps carry the heat out of the tread; break, sunlight cracks rubber; fix, the
+  soot blocks the sun's UV; reveal, a quarter to 30% of a tyre's rubber is now carbon black, which is why every tyre
+  is black, and the last white ones, whitewalls with no soot in the sidewall, left the carmakers' brochures by 1996;
+  stat "10 TIMES THE WEAR" (or "5,000 MILES"); tag one light line (someone scrubbing a whitewall that is dirty again
+  at once). No tyre or car makers' names or logos on screen.
+  [Mental Floss, May 15 2025](https://www.mentalfloss.com/article/586576/reason-why-car-tires-are-black),
+  [Jalopnik, Nov 15 2018](https://jalopnik.com/heres-why-tires-are-black-1828925177),
+  [Goodyear](https://www.goodyear.com/en-US/learn/tire-basics/why-are-tires-black),
+  [SlashGear, Jul 7 2025](https://www.slashgear.com/1729001/car-tires-always-black-reason/),
+  [SlashGear, Mar 30 2025](https://www.slashgear.com/1818299/whitewall-tires-what-happened/),
+  [eBay Motors, Feb 15 2018](https://www.ebay.com/motors/blog/diy/history-of-whitewall-tires),
+  [The Drive, Mar 3 2023](https://thedrive.com/news/why-car-tires-are-black)
+
+Free pictures, checked and not usable (one web-fetch agent read 4 of 4 pages)
+- Microsoft's MAI Image 2.6 (new to these notes): launched "Aug 10, 2026", "ranked second on the Arena text-to-image
+  leaderboard"; a Flash version followed (Sep 4 2026: "ranks No. 2 for both text to image and image editing on
+  Arena", as of that day); since Oct 27 2026 both are "now generally available in Microsoft Foundry", Microsoft's paid
+  developer platform. The only place named for trying them is "MAI Playground" ("Try both models in MAI Playground"),
+  free or not unstated; neither page names Copilot, Bing Image Creator, Designer or PowerPoint. The Bing Image Creator
+  and Bing Video Creator terms ("Last Updated: March, 2026") say "The Online Services are for entertainment purposes"
+  and give no warranty that a creation "does not infringe the rights of any third party in any subsequent use"; the
+  Microsoft Q&A thread on commercial use (Jan 31 2024) has only community answers. Our reading: not a source for
+  posts that earn money; the Higgsfield unlimited image models stay the picture source (to Jan 13 2027).
+  [Microsoft AI, Aug 10 2026, upd. Oct 27](https://microsoft.ai/news/mai-image-2-6-launches-at-no-2-on-arena-ahead-of-google-meta-and-xai),
+  [Microsoft AI, Sep 4 2026](https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6),
+  [Bing Image Creator terms, Mar 2026](https://www.bing.com/new/termsofuseimagecreator?mdl=7&ar=1),
+  [Microsoft Q&A, Jan 31 2024](https://learn.microsoft.com/en-us/answers/questions/2346822/commercial-use-of-images-generated-using-copilot-b)
+
+Checked, nothing new
+- Higgsfield: the unlimited pages the search gave (free unlimited video 2026, the 7-day bonus, all-unlimited explained,
+  New Unlimited, Unlimited MCP of Jul 28, the 24-hour free day, IBTimes on the trial, the 11.11 deals, the plan-change
+  pages) are here; no December video window.
+- Cyber Monday (today): the AI-video deal pages the search gave (Pixazo and BytePlus's free Seedance and Seedream
+  toolkit, zplatform, Mootion, Pixara, DIYAI, Cybernews, invideo) are here; new as a title only: GlobalGPT's "Best AI
+  Video Generator Cyber Monday Deals 2026" (not read).
+- Trends: the TikTok trend pages (Gelato, Kapwing, NewEngen, SocialBee, Later, Unum's weekly report, TikTok Next
+  2026), TikTok's bulletin boards and One Pay, Made on YouTube 2026, and Instagram's Features, 90-minute test,
+  reference reels and Edits pages are here. Science explainers: Physics Today, Dazed, PsyPost, TheWrap, JCOM's TikTok
+  accuracy study and PaperTok are here; new as titles only (not read): Facts a Day's "Short viral videos are turning
+  complex physics into snack-sized lessons for millions", a Columbia Teachers College working paper on explainer
+  videos (Billy Collins), a Leiden thesis (2025-2026).
+- Open video models: MiniMax H3, LTX-2.5 and Wan 3.0 are here. Images: OpenAI's Images 2.6 is GPT Image 2.6, which
+  Higgsfield already gives unlimited.
+
+Not read
+- ANSI's blog on tyre colour (the fetch failed); a spare text copy of Wang's paper (not needed). Still open: the year
+  and venue of Wang's paper (the PDF shows none) and PhoneArena's date.
