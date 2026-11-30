@@ -12,6 +12,9 @@
 // LESSON of Nov 29: four big uploads were still sending in the background when the chat switched channel, and Studio marked them
 // "Upload interrupted" (its "Resume upload" needs a real click on a file chooser, a script cannot do it). up2 now waits for the file
 // before it schedules. Before leaving a channel page, look at the Videos and Shorts lists once: no row may say Uploading or interrupted.
+// SWITCHING CHANNEL: go to studio.youtube.com (the root) first, then Account > Switch account there. From a page that just
+// uploaded, Chrome's "Leave site?" guard can swallow the switch and the next channel URL shows "Oops". The root opens on whatever
+// channel another chat left active (often The Dark Told Me): always read the channel name before uploading.
 const META='https://raw.githubusercontent.com/Falak-Labs/test/uploads/SHEET.json';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const norm=s=>(s||'').replace(/\s+/g,' ').trim(); const vis=e=>!!e&&e.getClientRects().length>0;
 const U=window.__U={res:{}};
@@ -43,9 +46,10 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=do
   const more=d.querySelector('#toggle-button'); if(more && /more/i.test(more.innerText)) more.click(); await sleep(1500);
   const q=n=>d.querySelector('tp-yt-paper-radio-button[name='+n+']');
   q('VIDEO_PAID_PRODUCT_PLACEMENT_NO').click(); await sleep(300); q('VIDEO_HAS_ALTERED_CONTENT_NO').click(); await sleep(400);
-  d.querySelector('#language-input ytcp-dropdown-trigger, #language-input ytcp-text-dropdown-trigger').click(); await sleep(1500);
-  const it=Array.from(document.querySelectorAll('ytcp-text-menu tp-yt-paper-item, tp-yt-paper-listbox tp-yt-paper-item')).filter(vis).find(e=>e.innerText.trim()===m.language); if(it) it.click(); await sleep(2000);
-  const st=n=>q(n).getAttribute('aria-checked'); const lang=norm(d.querySelector('#language-input').innerText);
+  const li=d.querySelector('#language-input');   // 239 languages: the list needs about 3 s to draw (Nov 29: "Video language Select" after 1.5 s), so wait and try twice
+  for(let t=0;t<2&&!norm(li.innerText).includes(m.language);t++){ const lt=li.querySelector('ytcp-dropdown-trigger, ytcp-text-dropdown-trigger'); lt.scrollIntoView({block:'center'}); await sleep(500); lt.click(); await sleep(3000);
+    const it=Array.from(document.querySelectorAll('ytcp-text-menu tp-yt-paper-item, tp-yt-paper-listbox tp-yt-paper-item')).filter(vis).find(e=>norm(e.innerText)===m.language); if(it){ it.scrollIntoView({block:'center'}); await sleep(300); it.click(); } await sleep(2000); }
+  const st=n=>q(n).getAttribute('aria-checked'); const lang=norm(li.innerText);
   if(errs().length) throw new Error('refused: '+errs().join(' | '));
   if(title.trim()!==m.title||st('VIDEO_MADE_FOR_KIDS_NOT_MFK')!=='true'||st('VIDEO_HAS_ALTERED_CONTENT_NO')!=='true'||!lang.includes(m.language)) throw new Error('form not as planned: '+lang);
   for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800); } }
