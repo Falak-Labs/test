@@ -10789,3 +10789,139 @@ Not read
 - For a later run: for the nozzle idea, how fast the valve shuts and a nozzle maker's own explanation; for the grass
   idea, the hours of grow light a night and how Atlanta, Houston, Vancouver and Los Angeles lit their pitches;
   YouTube's page that defines "qualified" views.
+
+## 2026-11-30 02:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; five web-fetch agents read 21 of the 22 pages they were given)
+- A new everyday build for the home and food topics, the non-stick pan (not in LINEUP, episodes.yml or these notes;
+  cover question "If nothing sticks to a non-stick pan, how does the coating stick?"). Why nothing sticks: the coating
+  is PTFE, sold as Teflon; "These fluorine atoms repel almost all other materials, preventing them from adhering to
+  Teflon" (Scientific American, Andrew J. Lovinger answering, undated); "the lowest coefficient of friction of any
+  substance yet manufactured" (Wikipedia, Non-stick surface); "teflon doesn't bond to anything in a chemical way" (I'm
+  a Scientist, scientists' answers of Jun 14 2010). The answer is a grip, not a glue. Rough first: "The metallic
+  substrate is roughened by abrasive blasting" (Wikipedia); "sandblast the pan to create a lot of micro-scratches on
+  its surface or give it an acid bath" (I'm a Scientist, Paula Salgado). Then a primer baked on: "A primer layer of
+  Teflon is sprayed on, then baked at high heat", "a mechanical, and not chemical, adherence", "followed by one or two
+  more rounds of spraying and baking" (Today I Found Out, Melissa, Oct 27 2014; Gizmodo ran the same text, so one
+  source); the polymer can "seep into the nooks and crannies" and "heating it (sintering) completes the process"
+  (Science Notes, Anne Helmenstine, Jul 7 2021, upd. May 9 2026); "one to seven layers of PTFE are sprayed or rolled
+  on" (Wikipedia), so a script says "a few thin coats". Only one answer gives a baking heat ("800 celsius for 5 mins",
+  I'm a Scientist), so a script gives none. The limits: "all manufacturers recommend that temperatures be kept below,
+  typically, 260 °C (500 °F)"; the coating "starts to break down when heated to 260 °C", and its fumes "can cause
+  polymer fume fever in humans and can be lethal to birds"; utensils "can scratch the coating if the utensils are
+  harder than the coating" (Wikipedia); Today I Found Out's "over 350-400 F" fume line (after EWG) is a different
+  claim, left out. The story: on Apr 6 1938 Roy Plunkett, a DuPont chemist "attempting to make a new
+  chlorofluorocarbon refrigerant", opened a cylinder of tetrafluoroethylene gas and "nothing happened" (Plunkett,
+  quoted by Wikipedia), "yet the cylinder weighed the same as before" (Science History Institute, undated); cut open,
+  "out came a whitish powder" (Wikipedia), found to be "heat resistant and chemically inert, and to have very low
+  surface friction" (Science History Institute); his assistant was Jack Rebok (Wikipedia, APS News, Lemelson-MIT);
+  patent 1941 (Cosmos, Lemelson-MIT). The year of the name Teflon differs (1941 Lemelson-MIT, 1944 Wikipedia, 1945 APS
+  News and Cosmos), so a script gives none. Onto pans: "a French engineer had begun coating his fishing gear with
+  Teflon to prevent tangles", "His wife Colette suggested using the same method to coat her cooking pans", "a French
+  patent was granted for the process in 1954", "The Tefal company was formed in 1956" (Wikipedia); APS News names him
+  (as "Marc Grigoire") and dates the first US non-stick cookware to 1961 (Leah Poffenberger, Apr 1 2021). For line 13
+  or the tag: at Plunkett's 1951 medal dinner "each guest at the banquet went home with a Teflon-coated muffin tin"
+  (Science History Institute). PFOA, which PTFE making "used to include" and which is "now being phased out"
+  (Wikipedia), stays out of a script (one page, a health claim). Build-It use (our reading): hook "Nothing sticks to a
+  non-stick pan. So how did they stick the coating on?"; break1, the coating's outside is all fluorine atoms that push
+  everything away, even glue: so how does it stay on the metal?; fix, the pan is blasted with sand until it is covered
+  in tiny scratches and pits; fix, a thin first coat is sprayed on and runs into them; fix, it is baked so it settles
+  into the pits and sets there, held like roots in rock: a grip, not a glue; break, one coat wears through; fix, more
+  thin coats sprayed and baked on top; break, a metal fork is harder than the coating and scratches it; fix, wooden or
+  plastic spoons; break, an empty pan left on high heat; fix, makers say stay under about 260 C (500 F); reveal, it is
+  not glued at all, it is locked into a rough surface; stat "260 °C" or "1938"; line 13, a gas cylinder that seemed
+  empty but still weighed full, and a wife who wanted it on her pans; tag one light line. No brand names or logos on
+  screen, no faces; a script says "non-stick" and "a French engineer".
+  [Scientific American](https://www.scientificamerican.com/article/if-nothing-sticks-to-tefl/),
+  [Wikipedia, Non-stick surface](https://en.wikipedia.org/wiki/Non-stick_surface),
+  [I'm a Scientist, Jun 14 2010](https://archive.imascientist.org.uk/aluminiumj10-zone/question/if-nothing-ever-sticks-to-teflon-how-do-they-make-teflon-stick-to-the-pan.html),
+  [Today I Found Out, Oct 27 2014](https://www.todayifoundout.com/index.php/2014/10/get-teflon-stick-pans/),
+  [Science Notes, upd. May 9 2026](https://sciencenotes.org/how-teflon-works-and-how-it-sticks-to-pans/),
+  [Science History Institute, Roy J. Plunkett](https://sciencehistory.org/education/scientific-biographies/roy-j-plunkett/),
+  [Wikipedia, Roy J. Plunkett](https://en.wikipedia.org/wiki/Roy_J._Plunkett),
+  [APS News, Apr 1 2021](https://www.aps.org/apsnews/2021/04/physics-history-teflon),
+  [Lemelson-MIT, Roy Plunkett](https://lemelson.mit.edu/resources/roy-plunkett),
+  [Cosmos, Roy Plunkett's accident](https://cosmosmagazine.com/technology/science-history-roy-plunketts-accident-that-stuck)
+- A new everyday build for the phones topic, the camera's night mode (not in LINEUP, episodes.yml or these notes;
+  cover question "How does your phone take bright photos in the dark?"). The problem: "a major source of noise is the
+  natural variation of the number of photons entering the lens", worse in phones, "which have small lenses and
+  sensors"; "Smartphone cameras that take a single picture begin to struggle at 30 lux"; a longer exposure brings
+  "motion blur, which might be due to handshake or to moving objects in the scene" (Google Research, Marc Levoy and
+  Yael Pritch, "Night Sight: Seeing in the Dark on Pixel Phones", Nov 14 2018). The fix: "Instead of capturing one
+  bright and blurry photo", it "captures an equal amount of light over a burst of many photos that are dark but
+  sharp" and "merges many dark but sharp photos into one bright photo" (Google's blog, Alexander Schiffhauer, Nov 14
+  2018). How many: "6 if the phone is on a tripod and up to 15 if it is handheld", for example "333ms x 15 frames =
+  5.0 seconds of capture" in the hand and "1.0 second x 6 frames = 6.0 seconds" on a tripod (Levoy and Pritch). It
+  measures first: "Before you press the shutter button, Night Sight measures your natural hand shake"; "If Pixel is
+  stable and the scene is still, Night Sight will spend more time capturing light", and "if Pixel is moving or
+  there's significant scene motion, Night Sight will use shorter exposures" (Schiffhauer). Line up and average:
+  "merging multiple pictures also reduces the impact of shot noise and read noise", and "We also reject pieces of
+  frames for which we can't find a good alignment" (Levoy and Pritch); "While individual frames may be fairly grainy,
+  the combined, averaged image looks much cleaner" (Google Research, Florian Kainz and Kiran Murthy, Nov 26 2019);
+  in Kainz's own night test, "computing the mean of all 32 frames cleaned up most of the grain" (Google Research,
+  Apr 25 2017). How dark: merging phones "can do well down to 3 lux", and "Below 0.3 lux, autofocus begins to fail"
+  (Levoy and Pritch); no page read gives moonlight in lux, so a script compares with nothing. Colour: "a
+  learning-based AWB algorithm" (Levoy and Pritch), so "objects show their natural color at night" (Schiffhauer).
+  Still night: "Artists have known for centuries how to make a painting look like night"; the painter Joseph Wright of
+  Derby "increases contrast, surrounds the scene with darkness, and drops shadows to black", and Night Sight copies
+  him "partly by throwing an S-curve into our tone mapping" (Levoy and Pritch); MacRumors on Apple's version: "it
+  also preserves the night time feeling" (Juli Clover, Sep 30 2019). Stars: "at most 15 frames with up to 16 seconds
+  per frame", "exposures up to 4 minutes on Pixel 4, and 1 minute on Pixel 3 and 3a" (Kainz and Murthy). On iPhone:
+  "Night mode automatically turns on when the camera detects a low-light environment", "a number appears next to the
+  Night mode icon to indicate how long the shot will take", "iPhone 11 and later", "hold your iPhone steady until the
+  capture completes" (Apple Support, Feb 18 2026; no seconds given); "1 to 30 second intervals", a 30-second shot
+  needs "a tripod", and it "aligns them to account for movement, tosses out the images that are too blurry" and
+  "fuses all the sharpest images", best with no "moving people, pets, or objects" (MacRumors, 2019). All these
+  numbers are 2017-2019 phones: a script says "in 2018, one phone took up to 15" or gives none. Build-It use (our
+  reading): hook "A night photo on your phone is not one picture. It can be fifteen dark ones, added together.";
+  break1, in the dark only a few specks of light reach the tiny sensor, so the photo comes out dark and grainy: so how
+  does the phone make it bright and clear?; fix, keep the shutter open longer to catch more light; break, your hand
+  shakes and everything smears; fix, take many short photos instead, dark but sharp, after measuring how much your
+  hand moves; break, each one is full of grain; fix, line them up and average them: the scene is the same in every
+  photo and adds up, the grain is random and cancels out; break, someone walks through and leaves a ghost; fix, the
+  pieces that do not line up are thrown away; break, street lights turn everything orange; fix, a program trained on
+  many photos puts the colours back; reveal, many dark, sharp photos merged into one bright one, with the shadows kept
+  dark so it still looks like night; stat "15 PHOTOS" or "5 SECONDS"; line 13, hold still while the counter runs, and
+  on a tripod a phone can gather light for minutes and photograph the stars; tag one light line. No phone brands or
+  logos on screen, no faces.
+  [Google Research, Nov 14 2018](https://research.google/blog/night-sight-seeing-in-the-dark-on-pixel-phones/),
+  [Google blog, Nov 14 2018](https://blog.google/products/pixel/see-light-night-sight/),
+  [Google Research, Nov 26 2019](https://research.google/blog/astrophotography-with-night-sight-on-pixel-phones/),
+  [Google Research, Apr 25 2017](https://research.google/blog/experimental-nighttime-photography-with-nexus-and-pixel/),
+  [Apple Support, Feb 18 2026](https://support.apple.com/102519),
+  [MacRumors, Sep 30 2019](https://www.macrumors.com/guide/night-mode)
+
+Trends (new to these notes: what helps people remember a short explainer)
+- Chopped clips are remembered worse: a Communications Psychology study (Meiting Wei and five co-authors, doi
+  10.1038/s44271-026-00476-x), told by PsyPost (Karina Petrova, Jul 6 2026): a ten-minute travel documentary was cut
+  into "five to seven brief clips" with "non-informative filler shots, like silent aerial drone footage"; those viewers
+  "scored lower on the immediate quiz than those who viewed the continuous documentary", and students who studied the
+  clips on purpose "forgot a much higher percentage of their initial knowledge overnight" (180 and 185 students, and
+  59 more in an MRI scanner); limits: it "relied entirely on healthy college students", and "Participants could not
+  swipe or scroll". Build-It use (our reading): our builds already tell one continuous story; keep every shot tied to
+  the line being said, with no filler shots between ideas.
+- Two smaller studies (abstracts only): students in a survey preferred "videos between 90 seconds and 4 minutes" and
+  stressed "the video's pace, clarity of fonts and colours, and limiting the video's background music in video
+  segments when dealing with complex material" (Franco and Brent Saccucci, Pedagogical Inquiry and Practice, Jul 15
+  2026; opinions, not a memory test); 68 students given four 1-minute videos or one 8-minute video on the same
+  content: "short-form videos elicit higher engagement and satisfaction ratings" "while retention differences were
+  not significant" (J. McKeown, NC State, INTED2026, Mar 2026). Build-It use (our reading): keep the music bed low
+  under the explaining lines.
+  [PsyPost, Jul 6 2026](https://psypost.org/the-illusion-of-learning-from-short-videos),
+  [Pedagogical Inquiry and Practice, Jul 15 2026](https://journals.macewan.ca/pip/article/view/2974),
+  [INTED2026, McKeown](https://library.iated.org/view/MCKEOWN2026DES)
+
+Checked, nothing new
+- Trends: this week's TikTok and Reels feature searches gave pages already here (Stack Influence's November page,
+  Metricool's timeline, Canaltech's "Your Algorithm" page of Jan 14 2026); the December TikTok trend pages are last
+  year's (Kapwing, NewEngen, Dec 2025); YouTube feature searches still return Made on YouTube (Sep 23).
+- Free sources: Higgsfield's unlimited pages (New Unlimited, the plan-change explainers, Unlimited MCP of Jul 28) and
+  the free stock video lists (Colorlib, TechRadar, Wyzowl, Swarmify, Coverr's 4K comparison) are here already. No new
+  free video window: pictures only, on the website with the Unlimited switch; no video jobs.
+
+Not read
+- Liba et al.'s Night Sight paper (its PDF refused the reader) and the MacEwan paper's full text (it needed a
+  permission nobody was there to give).
+- For a later run: a phone maker's current night-mode numbers (all the numbers above are 2017-2019 phones); a
+  cookware maker's own page on the coating steps and the baking heat; a planes idea with no page read yet, "What
+  happens when lightning hits a plane?" (not in LINEUP or these notes).
