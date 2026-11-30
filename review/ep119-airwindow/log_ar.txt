@@ -1,7 +1,13 @@
-airwindow_ar_sa: 78.92s, 2368 frames
-cover out/airwindow_ar_sa/cover.png: ['نافذة', 'الطائرة'] (frame 0 of the video)
-video done in 413s
+airwindow_ar_sa: 75.78s, 2273 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/airwindow_ar_sa/cover.png: ['شباك', 'الطيارة'] (frame 0 of the video)
+video done in 393s
 audio done
 final out/airwindow_ar_sa/airwindow_ar_sa_final.mp4
-QA  duration 78.93s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2368
+QA  duration 75.77s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2273
 QA sheet out/airwindow_ar_sa/qa_sheet.png

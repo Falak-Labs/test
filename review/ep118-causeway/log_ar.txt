@@ -1,7 +1,13 @@
-causeway_ar_sa: 76.84s, 2305 frames
+causeway_ar_sa: 71.13s, 2134 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
 cover out/causeway_ar_sa/cover.png: ['جسر', 'الملك فهد'] (frame 0 of the video)
-video done in 323s
+video done in 300s
 audio done
 final out/causeway_ar_sa/causeway_ar_sa_final.mp4
-QA  duration 76.83s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2305
+QA  duration 71.13s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2134
 QA sheet out/causeway_ar_sa/qa_sheet.png

@@ -1,7 +1,13 @@
-offside_ar_sa: 74.63s, 2239 frames
+offside_ar_sa: 70.09s, 2103 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
 cover out/offside_ar_sa/cover.png: ['روبوت', 'التسلل'] (frame 0 of the video)
-video done in 285s
+video done in 326s
 audio done
 final out/offside_ar_sa/offside_ar_sa_final.mp4
-QA  duration 74.63s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2239
+QA  duration 70.10s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2103
 QA sheet out/offside_ar_sa/qa_sheet.png
