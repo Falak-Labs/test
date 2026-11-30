@@ -1,0 +1,233 @@
+{
+ "slug": "ep123-popcorn",
+ "kit": "popcorn",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The pop of popcorn is not the sound of its shell breaking.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Most corn just burns in a hot pan. So why does popcorn burst?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Popcorn is special: its hard, shiny shell seals a little water inside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a kernel that dries out has no water left to work with.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So popcorn is kept in a sealed jar, because one seventh of it must be water.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "And a kernel with a tiny crack lets its steam hiss away. It never pops.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So good popcorn has strong shells that hold the steam until it pushes ten times harder than air.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "Popped over a fire, some kernels burned while others stayed hard.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So in 1893, a steam machine stirred them in a kettle to heat them evenly.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building an airplane's black box, which is orange.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The water turns to steam. Near 180 degrees the shell bursts, the steam escapes with a pop, and the starch puffs up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The oldest popcorn ever found, in Peru, is over six thousand years old.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built popcorn yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It flips like a gymnast, then sticks in your teeth for the whole movie.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.67,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/195",
+   "mix_lines_off": [
+    "L 3 1 diff  | Popcorn is special. It's hard, shiny shell seals a little water inside.",
+    "L12 2 diff  | The oldest popcorn ever found in Peru is over 6,000 years old."
+   ],
+   "size_mb": 11.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "صوت الفشار ليس صوت قشرته وهي تنكسر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "أغلب الذرة تحترق في المقلاة الساخنة. فلماذا تنفجر حبة الفشار؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الفشار نوع خاص، قشرته صلبة وتحبس الماء داخلها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "لكن الحبة التي تجف لا يبقى فيها ماء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لذلك يُحفظ الفشار في وعاء مغلق، لأن سُبع وزنه يجب أن يبقى ماءً.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "وإن كان في القشرة شق، يتسرب البخار ولا تنفجر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "لذلك قشرة الفشار الجيد أقوى، فتحبس البخار حتى يشتد ضغطه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "وقديمًا حمّصوه فوق النار، فاحترق بعضه وبقي بعضه صلبًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "لذلك صنعوا آلة بخارية تقلّبه، فتسخن الحبات بالتساوي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، ففي المرة القادمة نبني الصندوق الأسود، وهو برتقالي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "يصير الماء بخارًا. وعند مئة وثمانين درجة تنفتح القشرة، فيندفع البخار بفرقعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وأقدم فشار وُجد في البيرو، عمره أكثر من ستة آلاف سنة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، لقد صنعتَ الفشار بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "يقفز مثل لاعب جمباز، ثم يعلق في أسنانك طوال الفيلم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.63,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.0,
+   "cover": true
+  }
+ }
+}
