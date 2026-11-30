@@ -1,0 +1,64 @@
+# Survival Mode 10: You vs the City. Four things a big city cannot live without, all four builds of one kind (96-117: J.
+# Ballen in English, Mansour on eleven_v4 in Arabic, about x1.1, so one narrator inside the levels in each language):
+# a river in the way (the Brooklyn Bridge), a city stuck in traffic (the Riyadh Metro), a typhoon flood (Tokyo's flood
+# tunnel) and a fire in the office (the fire sprinkler). The worlds are places again. "No bridge. No driver. No drain."
+# names three of them. THE FIRST SHOW EPISODE WITH THE NOV 30 ARABIC RULE (owner: no fusha, the narrator's white Saudi
+# dialect with easy words): the show's own lines are written that way and read by Mansour at normal speed, the closing
+# lines are `survivalpromov5`. English: STYLE v4 (no tags, no slang), read by Miles at normal speed (`survivalpromov4`).
+levels:
+  - kit: brooklyn
+    music: arctic
+    color: "#7CC4FF"
+    en: {world: "BROOKLYN", boss: "THE RIVER", sub: "ONE RIVER  ·  NO BRIDGE YET", unlocked: "THE BROOKLYN BRIDGE",
+         stamp: "NO BRIDGE", chips: [["21", "ELEPHANTS"], ["4", "GIANT CABLES"], ["5,000+", "WIRES EACH"]]}
+    ar: {world: "بروكلين", boss: "النهر", sub: "بدون جسر", unlocked: "جسر بروكلين",
+         stamp: "بدون جسر", chips: [["21", "فيل"], ["4", "كيابل ضخمة"], ["5,000+", "سلك في كل كيبل"]]}
+  - kit: riyadhmetro
+    music: desert
+    color: "#FFD08A"
+    en: {world: "RIYADH", boss: "THE TRAFFIC", sub: "MILLIONS STUCK IN TRAFFIC", unlocked: "THE RIYADH METRO",
+         stamp: "NO DRIVER", chips: [["176 km", "OF METRO"], ["85", "STATIONS"], ["2.5 min", "BETWEEN TRAINS"]]}
+    ar: {world: "الرياض", boss: "الزحمة", sub: "ملايين عالقين", unlocked: "مترو الرياض",
+         stamp: "بدون سواق", chips: [["176 km", "طول المترو"], ["85", "محطة"], ["2.5", "دقيقة بين كل قطار"]]}
+  - kit: gcans
+    music: oasis
+    color: "#6FE0C0"
+    en: {world: "TOKYO", boss: "THE FLOOD", sub: "TYPHOONS  ·  RIVERS OVERFLOW", unlocked: "TOKYO'S FLOOD TUNNEL",
+         stamp: "TYPHOON", chips: [["6 km", "OF TUNNEL"], ["59", "PILLARS"], ["4", "JET-ENGINE PUMPS"]]}
+    ar: {world: "طوكيو", boss: "الفيضان", sub: "أعاصير وأنهار", unlocked: "نفق طوكيو للفيضانات",
+         stamp: "إعصار", chips: [["6 km", "طول النفق"], ["59", "عمود"], ["4", "مضخات بمحركات طيارات"]]}
+  - kit: sprinkler
+    music: ondol
+    color: "#FF8F6B"
+    en: {world: "THE OFFICE", boss: "THE FIRE", sub: "ONE FIRE  ·  ONE SPRINKLER", unlocked: "THE FIRE SPRINKLER",
+         stamp: "ON FIRE", chips: [["1874", "A PIANO MAKER'S IDEA"], ["70°C", "A RED BULB POPS"], ["1", "USUALLY ENOUGH"]]}
+    ar: {world: "المكتب", boss: "الحريق", sub: "رشاش واحد", unlocked: "رشاش الحريق",
+         stamp: "حريق", chips: [["1874", "فكرة صانع بيانوهات"], ["70°C", "تنكسر الحبة الحمرا"], ["1", "رشاش يكفي غالبًا"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE CITY"
+  ribbon: "YOU VS THE CITY"
+  ribbon_icon: tower
+  ribbon_crossed: false
+  no_icons: [bridge, person, drop]
+  result_label: "TIMES YOU SAT IN TRAFFIC"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: survived, stat: honked}
+  emph: [BRIDGE, DRIVER, DRAIN, FOUR, PROBLEMS, CITY, CONGRATS, SURVIVED, BROOKLYN, RIVER, ENGINEER, DIED, RIYADH, MILLIONS,
+         TRAFFIC, TOKYO, TYPHOONS, FLOOD, OVERFLOW, OFFICE, FIRE, HUNDRED, SPRINKLERS, ONE, HONKED, ELEPHANTS, CABLES, TRAIN,
+         PILLARS, GLASS, BULB, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد المدينة"
+  ribbon: "أنت ضد المدينة"
+  ribbon_icon: tower
+  ribbon_crossed: false
+  no_icons: [bridge, person, drop]
+  result_label: "كم مرة علقت في الزحمة؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "نجوت", stat: "بوري"}
+  emph: ["جسر", "سواق", "بلاعة", "أربع", "مشاكل", "مدينة", "ومبروك", "نجوت", "بروكلين", "نهر", "مات", "الرياض", "ملايين",
+         "الزحمة", "طوكيو", "الأعاصير", "تفيض", "المكتب", "حريق", "رشاش", "بوري", "الفيلة", "والعشرين", "النهر", "والزحمة",
+         "والفيضان", "والحريق", "كيابل", "قطار", "عمود", "زجاج", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
