@@ -3398,3 +3398,56 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 1. Every new video (builds, 4-minute show, Higgsfield runner) follows STYLE v4 and the Nov 30 Arabic rule (Mansour's white Saudi dialect, easy words, no fusha). Run tools/check_plain.py before pushing.
 2. The scheduled production tasks (midday, evening, show, footage runner) now run on claude-sonnet-5-5. Where a task prompt says "Claude Opus 5.5" in commit trailers, use "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" instead.
 3. Schedule unchanged: six builds a day (midday 11:23 PT makes the first three, evening 18:37 PT the last three), show 13:17 PT, YouTube desk rounds 16:45 and 21:30 PT.
+
+## Nov 30 2026 (show run, 13:17 PT): Survival Mode 10 "You vs the City" (sm10) for Tue Dec 1; the first show episode with the Nov 30 Arabic rule
+- TODAY Mon Nov 30 PT, TOMORROW Tue Dec 1 PT. Run 13:20-14:25 PT; hand-off done 14:20 PT (main 537daaf6, `show` branch 48c86e71).
+- Step 0. No `tools.yml cmd=status` dispatch (the Nov 29 rule: the show run goes by the state files). `yt_desk.py check`:
+  nothing overdue (the main chat uploaded sm09 on both channels today). state/sm09.json: the English Instagram + TikTok are
+  "scheduled" for 20:15Z (12:15 PT today); only the evening run reads Buffer, so "sent" shows later. Buffer allowance (state of
+  19:52Z): English 33 requests left, Arabic 0, both reset about Dec 10. list_triggers: the main chat's afternoon round is set
+  for 00:45Z (16:45 PT today), its evening round for 05:30Z (21:30 PT). ONE THING LEFT FROM LAST WEEK, not touched: posts/sm05.yml
+  still holds all six targets (its TikTok + Instagram shorts never went out).
+- Pick: brooklyn (Brooklyn Bridge), riyadhmetro (Riyadh Metro), gcans (Tokyo's flood tunnel), sprinkler (fire sprinkler): four
+  builds of 96-117 (Ballen in English, Mansour on eleven_v4 in Arabic, about x1.1, so one narrator inside the levels in each
+  language). Idea: FOUR THINGS A BIG CITY CANNOT LIVE WITHOUT, the worlds are places again (BROOKLYN / RIYADH / TOKYO / THE OFFICE;
+  Arabic بروكلين / الرياض / طوكيو / المكتب); bosses THE RIVER, THE TRAFFIC, THE FLOOD, THE FIRE (النهر / الزحمة / الفيضان / الحريق).
+  "No bridge. No driver. No drain." (بدون جسر. بدون سواق. بدون بلاعة.); joke row "TIMES YOU SAT IN TRAFFIC 0" ("كم مرة علقت في
+  الزحمة؟"); line 8 "nobody honked once. Not even the twenty-one elephants ... four cables, a train with no driver, fifty-nine pillars and
+  one little glass bulb." Left out: hagiasophia (show rule), 112-117 and the v4 builds (they post later).
+- Lines (STYLE v4 + the Nov 30 Arabic rule, kit/show/README.md top note): EN 765 characters / 139 words, read by Miles at normal speed
+  (52.6 s); AR 626 characters / 104 words in the narrator's white Saudi dialect with easy words, read by Mansour at normal speed
+  (57.2 s). check_plain, check_en_voice and check_ar_voice passed. Closing lines: `survivalpromov4` (Miles) and
+  `survivalpromov5` (Mansour, dialect, `or_boss: "ولا الزعيم يفوز"`, `next: "العالم الجاي قريب"`), both already recorded: this episode
+  cost 1,391 voice characters (EN 765 + AR 626, no retakes). One voice run, commit a660c49a.
+- Shots (cold-open flash and thumbnail), stamps ELEPHANTS / STUCK / TYPHOON / ONLY ONE (AR فيلة / زحمة / إعصار / واحد بس): brooklyn 4.2
+  (the wide bridge at sunset), riyadhmetro 7.0 (the traffic jam under the towers: the build's hook is the driver's train, the jam is
+  the problem), gcans 6.4 (the typhoon over the houses: the hook, a hall of pillars, does not say flood), sprinkler 8.0 (the brick
+  wall with the sprinkler on its pipe, flames below; the default 5.4 s sat on the cut from the wide office to this wall).
+  LESSON: a `shot` is shared by both languages but each language's build runs its own timing. The flash plays 25 frames (0.83 s)
+  from `shot`, and brooklyn's Arabic build cuts from the bridge to the engineer's desk at 5.05 s (the English one at 5.5 s), so the
+  first `shot: 4.6` showed the desk under the "فيلة" stamp in Arabic. Look at `<work>/<lang>/cache/shotN_00..24.jpg` in BOTH
+  languages (a contact sheet of the 25 frames) or the flash window every 4 frames, and take a moment where the picture lasts 0.9 s
+  in both. `d.update(lv[lang])` in load_spec lets a level's `en:` / `ar:` block carry its own `shot:` / `still:` if one time cannot fit both.
+- Cards (looked at full size before the long render): no boss name runs into its sub in Arabic (الزحمة / ملايين عالقين, الفيضان /
+  أعاصير وأنهار are fine).
+- Cuts (QA): English full 4:47.9 (-14.0 LUFS, true peak -1.9 dBFS, 82.6 MB at crf 24: the first copy at crf 22 was over 95 MB; chapters
+  0:00 0:12 1:16 2:19 3:21 4:25), short 1:26.7 (-13.9, -2.0, 36.5 MB); Arabic full 4:57.2 (-14.0, -2.1, 85.2 MB at crf 24; chapters
+  0:00 0:14 1:17 2:20 3:25 4:31), short 1:28.6 (-14.0, -2.2, 36.7 MB). Looked at: the four stills sheets, the cards, clears and cold-open
+  frames at full size, the flash window of both languages, and frames pulled from the four FINAL files (a frame every 5 s from the
+  full cuts and every 3 s from the shorts, plus the last 10 s of both full cuts): words readable, Arabic right to left, the right boss
+  on each level, the subscribe pill on the last frame. Render 13:56-14:19 PT on 2 CPUs: both full cuts side by side took 9 minutes
+  of frames plus 5 for the crf search, the two shorts 5 minutes.
+- Hand-off: media/sm10-en.mp4 + media/sm10-ar.mp4, posts/sm10.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back with `TZ=America/Los_Angeles date -d`), kit/show/youtube/sm10.yml (date 2026-12-01) on main
+  with [skip ci] (no posting run, no Buffer request); handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00,
+  Arabic short 10:30, English short 12:15 on Tue Dec 1; sheet.json and both thumbnails answer 200. The Arabic post and YouTube texts
+  are in the narrator's easy dialect (the descriptions use only the builds' own facts: Emily, twenty-one elephants, 176 km, 85
+  stations, 59 pillars, four jet-engine pumps, the red bulb at about seventy degrees, 1874).
+- Stock after sm10 (stock.py): the Mansour group lists 22 builds (21 without hagiasophia): taipei, petronas, chairlift, resurfacer,
+  eastgate, bahrainwtc free now; harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass posted today; causeway, airwindow,
+  airbag, offside, headphones, popcorn (v4) post Dec 1; blackbox, touchscreen, gps (v4) Dec 2. Ideas: the wind (taipei, petronas,
+  eastgate, bahrainwtc), crossings (harbourbridge, akashi + chairlift), the factory (sodacan, floatglass, towercrane + one). The first
+  v4-only episode (one calm voice all through) needs four of 118 on that have posted.
+- Process notes: `git fetch origin main` only (a plain fetch hangs on the huge `show*` branches); `git checkout -B main origin/main` when a
+  stale local main shows only old specs; handoff.py prints "push negotiation failed; proceeding anyway" for the 170 MB push and it still
+  works (check the link); a Bash call runs 10 minutes at most, so every render ran under nohup.
