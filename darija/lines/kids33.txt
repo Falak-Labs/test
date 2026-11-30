@@ -7,5 +7,5 @@ L | p04k | I'm tired. Let's rest.
 A | p05k | Take a photo of me, please.
 A | w5 | Mountain!
 L | Lw | Mountain!
-A | Asl | Mown... tin.
-L | Lsl | Mown... tin.
+A | Asl | Mount... in.
+L | Lsl | Mount... in.

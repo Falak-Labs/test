@@ -10,4 +10,4 @@ T | tw | Daughter.
 T | w6 | Good job! Daughter!
 L | v1 | My daughter loves her grandmother's maqluba!
 T | v2 | بنتي بتحب مقلوبة جدّتها!
-T | Tsl | Daw... ter.
+T | Tsl | Dor... ter.

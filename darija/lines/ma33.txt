@@ -10,4 +10,4 @@ T | tw | Mountain.
 T | w6 | Good job! Mountain!
 L | v1 | The Atlas mountains are beautiful!
 T | v2 | جبال الأطلس زوينين!
-T | Tsl | Mown... tin.
+T | Tsl | Mount... in.
