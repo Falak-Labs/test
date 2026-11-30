@@ -10105,3 +10105,131 @@ Not read
   own", Epidemic Sound's "YouTube trends 2026" predictions.
 - For a later run: for the ABS idea, a regulator's page for Europe's 2004 rule and a maker's figure for the pulse rate;
   for the cabin idea, a plane maker's page on the 6,000 ft cabin and the outflow valve.
+
+## 2026-11-29 21:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; seven web-fetch agents read 28 of the 29 pages they were given)
+- A new everyday build for the cars topic, the windscreen that cracks but does not shatter (not in LINEUP or
+  episodes.yml; cover question "Why doesn't a car windscreen shatter?"). What it is: "a thin layer of polyvinyl
+  butyral (PVB) inserted between two layers of solid glass" (HowStuffWorks, "How Automotive Glass Works", undated);
+  "A typical laminated makeup is 2.5 mm glass, 0.38 mm interlayer, and 2.5 mm glass", a car's panel "around 6.5 mm
+  (0.26 inches) thick" (Wikipedia, "Laminated glass"). How it breaks: "Breaking produces a characteristic 'spider web'
+  cracking pattern" (Wikipedia); "the glass pieces stick to the resin instead of scattering" (Jalopnik, Kiran Menon,
+  Jan 18 2026). The story: in 1903 Édouard Bénédictus dropped a glass flask that had held a coating, and it "broke but
+  did not splinter" (VILLUM Window Collection, undated); the coating was cellulose nitrate (Wikipedia, VILLUM, Today I
+  Found Out) or "an alcohol solution of collodion" (McGill OSS, Joe Schwarcz, Jul 2 2021); his patent came in 1909
+  (all four pages), and he called it "triplex" "since it consisted of a sandwich of two sheets of glass" (McGill). The
+  pages disagree on what turned him to cars ("a car accident where two women were severely injured by glass debris",
+  Wikipedia; "a story about a young girl being cut by glass", McGill) and on when cars took it up ("by the 1920s",
+  McGill; 1927, Today I Found Out, Daven Hiskey, Nov 8 2011; slow and costly at first in Wikipedia, until US makers
+  found by 1936 that PVB "would not discolor", and "Within five years" it had "substantially replaced" the old kind),
+  so a script tells the dropped flask and the patent and says "by the 1930s". Its first big use, gas-mask eyepieces in
+  the First World War (all three history pages), is left out (no wars). The side windows are the second trick,
+  toughened glass: heated "to a temperature of more than 600 degrees Celsius. (The industry standard is 620 degrees
+  Celsius.)", then "high-pressure air blasts the surface" in a quench that "lasts just seconds", and "the center
+  remains in tension, and the outer surfaces go into compression" (Scientific American, Mark Ford of AFG Industries,
+  undated). Strength: "about four times stronger" than ordinary glass (Scientific American; Wikipedia, "Tempered
+  glass"; AGC's TSD-146 of Aug 18 2016), "3 to 4 times" (Guardian Glass), "five to 10 times" (HowStuffWorks), "4-5
+  times" (ScienceABC), so a script says "about four times"; it "cannot be re-worked once tempered" (Wikipedia). When it
+  goes, "the core tension shatters the glass and breaks it into small partials sometimes referred to as dice" (AGC);
+  side windows "shatter into glass pebbles for emergency egress and to reduce the chances of serious lacerations"
+  (Jalopnik, Marko Mikulic, Dec 26 2025). The windscreen's other jobs: "During a head-on collision, the laminated glass
+  acts as a barrier, preventing the occupants from being ejected through the front" (Jalopnik, Jan 18 2026); it keeps
+  "the roof from buckling" in a rollover, and the passenger airbag "bounces off the windshield toward the passenger"
+  (HowStuffWorks). Newer cars: laminated side windows are now common after the US rollover "Ejection Mitigation" rule,
+  in AAA's "one in three cars sold since 2018" (Jalopnik, Jan 18 2026), so a script says "most side windows"; laminated
+  glass "is difficult to cut through" for rescue crews (Today I Found Out). Build-It use (our reading): a stone hits
+  plain glass and it bursts into knives (problem); glue a clear plastic film between two sheets, the dropped flask
+  (fix); the first film turned yellow (break; McGill, and Wikipedia's "would not discolor"); a new clear plastic, PVB
+  (fix); now nobody can break out of a crashed car (break); make the side windows toughened, heated to about 620 C and
+  blasted with cold air for a few seconds, about four times stronger (fix); when one does break, it all goes at once
+  (break); into small blunt cubes, not shards (fix); reveal: the windscreen even holds the roof up, and the airbag
+  leans on it; stat "620 °C" or "4 TIMES STRONGER". No car maker, no crash on screen, no death figures (Jalopnik quotes
+  an NHTSA estimate of 1985: left out).
+  [HowStuffWorks, automotive glass](https://auto.howstuffworks.com/auto-glass.htm),
+  [Wikipedia, Laminated glass](https://en.wikipedia.org/wiki/Laminated_glass),
+  [Jalopnik, Jan 18 2026](https://jalopnik.com/2074590/why-car-windshields-switched-from-tempered-to-laminated-glass),
+  [Jalopnik, Dec 26 2025](https://jalopnik.com/2059403/why-car-windows-shatter-into-glass-pebbles-but-windshields-dont),
+  [VILLUM Window Collection](https://en.villumwindowcollection.com/all-about-windows/persons/édouard-bénédictus/),
+  [McGill OSS, Jul 2 2021](https://www.mcgill.ca/oss/node/8774),
+  [Today I Found Out, Nov 8 2011](https://www.todayifoundout.com/index.php/2011/11/laminated-glass-was-invented-by-accident/),
+  [Scientific American](https://www.scientificamerican.com/article/how-is-tempered-glass-mad/),
+  [Wikipedia, Tempered glass](https://en.wikipedia.org/wiki/Tempered_glass),
+  [AGC, TSD-146](https://www.agc-yourglass.com/sites/default/files/technical_documents/original/Heat_Treated_Glass_Overview.pdf),
+  [Guardian Glass](https://www.guardianglass.com/ap/en/why-glass/understand-glass/heat-strengthened-vs-tempered-glass),
+  [ScienceABC](https://www.scienceabc.com/eyeopeners/tempered-laminated-car-windshield-glass-why-break-such-small-pieces.html)
+- A new everyday build for the home topic, the circuit breaker (not in LINEUP or episodes.yml; cover question "Why
+  does the power trip when you plug in too much?"). The danger: "The heat released with high currents is what leads to
+  thermal damage and fire potential" (Control.com, Seth Price, Dec 27 2023); "the breaker will trip if you overload
+  the circuit with too many things plugged in" (Hackaday, Al Williams, Jan 26 2021). Before it came the fuse, "where a
+  metal wire melts when too much current flows through it" (ABB, "One billion ABB miniature circuit breakers",
+  undated, about 2014 by its text), which "interrupts once and then must be replaced" (Wikipedia, "Circuit breaker");
+  a fuse you rewire yourself carries "a risk of using incorrect wire gauges, potentially compromising safety"
+  (Electronics Notes, Ian Poole, undated). Edison's US patent 439,392, "Electric-lighting system" (filed Aug 22 1882,
+  issued Oct 28 1890), claims a "safety-catch" that burns out when the generators are overloaded, with an alarm bell
+  (Google Patents); Circuit Cellar (Robert Lacoste, Aug 15 2019) calls that "The first patent on a fuse" and, after
+  Wikipedia, dates the first fuses to telegraphs in 1864; Wikipedia has Edison describing a breaker "in an 1879 patent
+  application, although his commercial power distribution system used fuses". The two triggers: for too much current
+  for a while, a bimetallic strip that "contains two pieces of metal welded together" and bends as it warms, thermal
+  trips taking "less than a second to a few seconds, depending on the 'curve'" (Control.com); for a short circuit, "a
+  solenoid (electromagnet)" that "trips the circuit breaker with no intentional additional delay" (Wikipedia). The
+  speed: "within 10 milliseconds, 10 times faster than the blink of an eye" (ABB press release, Jun 28 2024; ABB
+  innomag 2024 vol. 3: "high currents in just 10 milliseconds"). The spark: "When the breaker opens at high currents,
+  an arc forms" (Hackaday); a home breaker uses "air alone to extinguish the arc", in arc chutes, "a stack of mutually
+  insulated parallel metal plates that divide and cool the arc" (Wikipedia), against "intense heat ranging from 5,000
+  degrees to 6,000 degrees Celsius" (ABB, about 2014). History: Hugo Stotz "patented the world's first resettable
+  Miniature Circuit Breaker (MCB)" (ABB innomag), "patented in November 1924" (ABB, Jun 28 2024), "patented in Germany
+  in November 1924 by Hugo Stotz and his chief engineer, Heinrich Schachtner" (ABB's one-billion page; the US patent
+  1,629,640 of May 24 1927 is in Schachtner's name); "The first serial production began in 1928" (the same page, whose
+  timeline caption says 1923); "more than 950 million" made by about 2014 (the same). A script says "patented in
+  Germany in 1924 by Hugo Stotz", the first fuses "in Edison's day", and names no company. Build-It use (our
+  reading): a heater, a kettle and a hair dryer on one socket and the wires in the wall heat up (problem); a thin fuse
+  wire melts first and cuts the power (fix); then it is gone, and people put in thicker wire (break); a switch that
+  turns itself off and that you just flick back on, 1924 (fix); how does it know? a strip of two metals bends as it
+  warms and lets go of a latch (fix); a short circuit is far too fast for warming (break); a coil turns into a magnet
+  and yanks the latch (fix); the contacts part and a spark of thousands of degrees jumps the gap (break); metal plates
+  chop the spark up and cool it (fix); reveal: that click in the cupboard is the house saving itself; stat "10
+  MILLISECONDS". No brand on screen.
+  [Control.com, Dec 27 2023](https://control.com/technical-articles/what-is-a-circuit-breaker/),
+  [Hackaday, Jan 26 2021](https://hackaday.com/2021/01/26/how-does-a-circuit-breaker-break),
+  [Wikipedia, Circuit breaker](https://en.wikipedia.org/wiki/Circuit_breaker),
+  [ABB, Jun 28 2024](https://new.abb.com/news/detail/117219/miniature-circuit-breaker-hidden-hero-marks-100-years-of-safety-in-enabling-energy-transition),
+  [ABB innomag 2024 vol. 3](https://www.abb.com/global/en/areas/electrification/innomag/innomag-2024-vol-3/100-years-of-mcbs),
+  [ABB, one billion MCBs](https://new.abb.com/low-voltage/news/news-archive/one-billion-mcb),
+  [Electronics Notes](https://www.electronics-notes.com/articles/electronic_components/fuses/electrical-fuses-101-basics.php),
+  [Circuit Cellar, Aug 15 2019](https://circuitcellar.com/archive-article/the-fundamentals-of-fuseology/),
+  [Google Patents, US 439,392](https://patents.google.com/patent/US439392)
+
+Trends
+- "niche explainers offer clear narratives: viewers can follow a goal, see a transformation or get an answer to a
+  specific question" (PodcastVideos.com, "YouTube's 2026 Trends: Formats Creators Can Make Their Own", Staff Report,
+  Oct 27 2026; it sums up a YouTube guide and sells a book; no numbers of its own): it fits v4's rule that the cover
+  title is the viewer's question. The same page: "YouTube requires disclosure for realistic altered or synthetic
+  content, according to the guide", and for AI-assisted animation "an original script and distinct point of view
+  help"; Shorts "can be up to three minutes", which "is not a target"; "Test the idea before building a series", by
+  "audience retention, especially at the opening".
+- Epidemic Sound, "YouTube trends 2026: Key predictions for the year" (Jan 9 2026, updated Mar 30 2026; from YouTube's
+  Culture & Trends Report, mostly 2025 data): "Non-verbal YouTube Shorts help creators break through" and "Busy
+  on-screen content is on the rise"; its "94%" music figure is its own survey and a sales pitch, so it is left out.
+  [PodcastVideos.com, Oct 27 2026](https://www.podcastvideos.com/youtubes-2026-trends-formats-creators-can-make-their-own.md),
+  [Epidemic Sound](https://www.epidemicsound.com/blog/youtube-trends-2026/)
+
+Checked, nothing new
+- Free sources: the Higgsfield Cyber Monday search gave pages already here (the Black Friday pages, the 11.11 deals,
+  the 24-hour free day, mydealz, the 33-day Seedance offer); no new free video window, so the rule stands: pictures
+  only, on the website with the Unlimited switch; no video jobs from Nov 29. New pages with nothing to use: Film
+  Daily's free-tool roundup (Simone Barbon, Jul 1 2026; no sources, SEO; its Luma, Meta AI, Veo-in-Shorts and Wan 2.2
+  lines are older news here); a Product Hunt listing, "Generate free 1080p videos with Wan 2.6" (Dec 27 2025), that
+  links to wan2-6ai.com, not shown to be the model's maker, so not cleared; Krea's blog link now opens its feature
+  page (the free 100 units a day with no commercial licence, already here).
+  [Film Daily, Jul 1 2026](https://filmdaily.co/news/get-ani-video-grab-an-ai-video-generator-free/),
+  [Product Hunt, Wan 2.6](https://www.producthunt.com/products/wan-2-6-9/launches)
+- Trends: the TikTok search gave Virlo's November page and SocialPilot's weekly page (both here) and last year's
+  Kapwing and Newengen months; Tubefilter's Little Dot story (Feb 12 2026) is here (15:00 entry).
+
+Not read
+- Wikipedia's "Fuse (electrical)" page (the reader needed a permission nobody was there to give).
+- For a later run: for the windscreen idea, the year US rules first asked for laminated windscreens (Jalopnik ties it
+  to NHTSA from 1970 and gives no year) and a rescue service's page on laminated side windows; for the breaker idea, a
+  maker's trip-time chart (how long the strip takes at twice its rated current) and, if a run wants a second device,
+  the RCD that trips on a leak of current to earth.
