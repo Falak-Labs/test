@@ -10607,3 +10607,185 @@ Not read
   patent 6,398,001 (the reader needed a permission nobody was there to give).
 - For a later run: for the slide idea, the year slides became compulsory and a slide's weight; for the coin idea, the
   Royal Mint's own count of fakes just before the switch and how many round pounds came back.
+
+## 2026-11-30 01:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; eight web-fetch agents read 37 of the 39 pages they were given)
+- A new everyday build for the cars topic, the fuel nozzle that stops by itself (not in LINEUP or these notes; cover
+  question "How does the gas pump know your tank is full?"). No electronics: "The process is purely mechanical -- and
+  ingenious", "not a miniature camera inside the nozzle hooked to a microprocessor" (HowStuffWorks, undated). The
+  sensor: "Near the tip of the gas pump nozzle is a small hole, and a small pipe leads back from the hole into the
+  handle" (HowStuffWorks); "The hole is called a sensing hole; the tube connects it to a diaphragm near the shut-off
+  valve in the nozzle" (Mental Floss, Stacy Conradt, Jun 29 2011). The suction: the fuel runs through "a tube with a
+  narrow throat that changes the speed and pressure of the liquid passing through", and "As long as the tank is not
+  completely full, air flows unimpeded up into the handle, and nothing much happens" (ABC News, Answer Geek, Todd
+  Campbell, Sep 7 2000); the Venturi effect was "discovered way back in 1797" by Giovanni Venturi (HowStuffWorks). The
+  stop: "When gasoline in the tank rises high enough to block the hole, a mechanical linkage in the handle senses the
+  change in suction and flips the nozzle off" (HowStuffWorks); the air pressure then moves "the diaphragm, which flips
+  a switch" (Mental Floss). In a patent's words: "Fluid flows through a Venturi tube which has its suction opening
+  connected to a chamber having a movable wall", and when "the liquid reaches the predetermined level and covers the
+  end of said tube, it cuts off the air supply to the chamber" (US 2,138,380, "Automatic nozzle", Robert T. and Thomas
+  A. Killman, filed Apr 14 1937, granted Nov 29 1938; the scan reads "cuts oil"); fifteen years later the same trick:
+  "upon submersion of the air hole in the liquid in the tank filling spout, the negative pressure is suddenly
+  increased" (US 2,679,967, Keith W. Morrison, filed Apr 5 1952, granted Jun 1 1954). Who was first is muddled: Mental
+  Floss credits "Olean, New York, resident Richard Corson" in 1939 with a float idea that "paved the way for the
+  automatic shut-off used on most pumps today", but the Killman filing is two years older, and US 2,053,005
+  ("Automatic shut-off for delivery nozzles", John A. Lippert and Raymond J. Maller, filed Jun 18 1934, granted Sep 1
+  1936) already shut off "the fuel supply to the tank 39 before the latter overflows" with a pump-made vacuum: a
+  script names no one and says "by the 1930s". The early click: "Most commonly, the culprit is just some gasoline
+  splashing back enough to block that hole momentarily" (Jalopnik, Jason Torchinsky, Mar 2 2020, upd. Mar 3 2022); a
+  bent spout can "splash back onto the venturi intake", and a full tank's float valve stops it venting (SlashGear,
+  Shane Schmid, Aug 8 2025); an unnamed carmaker's fuel-system engineer in Jalopnik: "The most common culprit that we
+  see for a PSO [premature shut-off] is a damaged nozzle from the gas station" and "Most fuel nozzles have a shelf
+  life around 3 years"; the advice: "pump gas a little bit slower", a lower notch, angle the nozzle, or flip it
+  "upside down" (Jalopnik; SlashGear; Mental Floss, Jake Rossen, May 5 2020: "even if a little splash-back occurs").
+  The speed limit: US gasoline nozzles for cars at "a maximum fuel flow rate not to exceed 10 gallons per minute (37.9
+  liters per minute)", from Jul 1 1996 for stations selling over 10,000 gallons a month and from Jan 1 1998 for all,
+  pumps only for "heavy-duty vehicles, boats, or airplanes" exempt (40 CFR 80.22(j), 1999 edition); still "10
+  gallons per minute" in today's 40 CFR 1090.1550 (CustomsMobile's copy); Canada's "38 L/min" (SOR/2000-43,
+  registered Feb 1 2000). Why: "The spitback test procedure was designed to ensure that no spillage occurs when a
+  vehicle is refueled at a rate of up to 10gpm", and spitback comes when "the design of the fuel filler neck is
+  inadequate", "both an environmental and a safety hazard" (Federal Register, Jun 26 1996). No page gives how fast the
+  valve snaps shut; ScienceABC's "half-inch hole" is left out (the same page calls petrol "oil" and argues from its
+  density). Build-It use (our reading): hook "The pump stops the second your tank is full, and there is no computer
+  inside."; break1, you cannot see into the tank and fuel pours in at up to about 38 litres a minute: so how does the
+  nozzle know?; fix, a tiny hole near the tip and a thin tube up to the handle, and the fuel rushing through a narrow
+  throat sucks air in through that hole the whole time; break, the fuel rises over the hole and the air stops; fix,
+  the suction pulls a soft rubber wall, the diaphragm, which lets go of a latch: click, the valve snaps shut; break,
+  it clicks when the tank is half empty; fix, a splash covered the hole for a moment: pump slower or tilt the nozzle;
+  break, pour too fast and fuel spits back out of the filler pipe; fix, the law caps car pumps at 10 gallons (about 38
+  litres) a minute; reveal, the hole at the tip is the sensor: air in, keep pumping; fuel in, stop; stat "10 GALLONS A
+  MINUTE" (Arabic: 38 litres); line 13, patents of the 1930s already worked this way; tag one light line. No fuel
+  brands or logos, no faces.
+  [HowStuffWorks, How Does a Gas Pump Know When to Stop?](https://auto.howstuffworks.com/question25.htm),
+  [ABC News, Answer Geek, Sep 7 2000](https://abcnews.go.com/Technology/story?id=119483),
+  [Mental Floss, Jun 29 2011](https://www.mentalfloss.com/article/28113/how-gas-pump-knows-when-shut),
+  [US 2,138,380](https://patents.google.com/patent/US2138380),
+  [US 2,053,005](https://patents.google.com/patent/US2053005),
+  [US 2,679,967](https://patents.google.com/patent/US2679967),
+  [Jalopnik, Mar 2 2020](https://jalopnik.com/this-is-why-the-gas-pump-keeps-shutting-off-on-you-all-1842036809),
+  [SlashGear, Aug 8 2025](https://www.slashgear.com/1929977/why-does-the-gas-pump-keep-stopping-while-filling-tank),
+  [Mental Floss, May 5 2020](https://www.mentalfloss.com/article/624098/reason-why-gas-pump-nozzle-always-shuts-off),
+  [40 CFR 80.22, 1999 edition](https://www.govinfo.gov/content/pkg/CFR-1999-title40-vol11/pdf/CFR-1999-title40-vol11-sec80-22.pdf),
+  [40 CFR 1090.1550, CustomsMobile](https://www.customsmobile.com/regulations/40/1090.1550),
+  [Canada, SOR/2000-43](https://laws-lois.justice.gc.ca/eng/regulations/SOR-2000-43/FullText.html),
+  [Federal Register, Jun 26 1996](https://www.govinfo.gov/content/pkg/FR-1996-06-26/html/96-16205.htm)
+- A new everyday build for the football topic, real grass under a stadium roof, told from the 2026 World Cup (not in
+  LINEUP or these notes; cover question "How do you grow real grass inside a stadium with a roof?"). The problem:
+  "Eight of the 16 stadiums typically use artificial turf—and five of those have roofs that limit the sunlight that
+  reaches the pitch" (Scientific American, undated); FIFA's pitch chief in 2024: "In a domed environment, Mother
+  Nature can't get in natural sunlight, rain, air, etc." (Fox Sports, Doug McIntyre, Apr 15 2024); FIFA's stadium
+  guide: natural grass is "best suited to an open environment where there is free circulation of natural air and no
+  significant shadowing", and a roof "will create a microclimate within the stadium bowl" (FIFA Football Stadiums
+  Guidelines, 2.4 Turf and Pitch Design). The research: the Universities of Tennessee and Michigan State, a
+  "seven-figure research project" (Fox Sports, 2024); "more than 170 independent research projects", a "shade house"
+  built "to replicate conditions inside a domed stadium", and "a 23,000-square-foot asphalt pad" at Michigan State
+  (UT Torchbearer, Rhiannon Potkey, Jul 10 2025). Fix one, grow it outside: "The two-inch-thick sod is grown on
+  plastic so it can be transported without rooting into the stadium" (Scientific American); New Jersey's pitch for
+  the final came from a sod farm (Carolina Green) and went in in early May (AP via the Boston Globe, Jul 18 2026).
+  Fix two, hold it down: "Synthetic fibers, stitched into the base, act like rebar for the natural grass" (Scientific
+  American); "a line of fibres approximately every 20mm" (FIFA guide); hybrid grass first appeared "in the 1990s"
+  (Wikipedia, Hybrid grass); one system puts in "20 million" plastic fibres: "The 20 cm (7.9 in) long PP fibres are
+  injected by computer-controlled machines, 18 cm (7.1 in) deep so 2 cm (0.8 in) remains above the surface", and "The
+  grass roots entwine with the fibres and grow deeper and wider" (Wikipedia, GrassMaster, whose list includes
+  Wembley, Anfield, Old Trafford, Camp Nou and San Siro). Fix three, sunlight on wheels: "Dallas has 18
+  ceiling-mounted grow-light rigs that lower, open over the grass and then fold away before matches; other stadiums
+  have nine to 12 wheeled rigs"; for the roofed stadiums the plan was "a grass native to the British Isles that's
+  suited to low light" (Scientific American, after Tennessee's lead researcher). Fix four, wind: "Large pitchside fans
+  can be used to compensate for the lack of natural airflow in a stadium as they help to dry and cool the grass" (FIFA
+  guide). The tests: balls fired "at 55 miles per hour and a 17-degree angle", "50 areas on each pitch" tracked
+  (Scientific American). Between matches in Dallas, FIFA's pitch manager: "We've got to do a lot of repair work",
+  crews "fixing any divots, we're bringing the lights back down", sprinklers "close to kickoff and at halftime", the
+  grass cut "two or three times on match days", and the grass "completely removed" after the last semi-final (Fox 4,
+  Steven Dial, Jun 29 2026). The verdict was mixed: a US defender in Los Angeles, "It's probably the best field I've
+  ever played on in the States" (Fox Sports, Doug McIntyre, Jun 15 2026); a France midfielder, "It felt more like an
+  artificial surface quite hard and quite rigid", and France's coach, "It's different, so the bounce is different
+  too" (Reuters via Dawn, Jun 20 2026); Norway's coach in Boston, "The ball almost stuck to the grass" (StadiumDB,
+  Paulina Skóra, Jun 2026); England's coach on the New Jersey pitch, "very short and a bit uneven because you see
+  still the different layers of the grass" (AP via the Boston Globe); FIFA: the pitches "remain in excellent
+  condition from both a playability and player safety perspective" (Reuters). Afterwards the artificial turf went
+  back into New Jersey's stadium for American football (Boston Globe). Build-It use (our reading): hook "At the 2026
+  World Cup, five stadiums with roofs had to grow real grass where the sun never shines."; break1, grass needs sun,
+  wind and rain, and a roof blocks all three; fix, grow it outside on a farm, on plastic, so it can be lifted and
+  carried in; break, football studs rip young grass out by the roots; fix, plastic fibres stitched into the ground
+  hold the roots like steel bars in concrete; break, under the roof there is almost no sun; fix, giant grow lights
+  open over the pitch every night (Dallas had 18 hanging from the ceiling); break, no wind, so the grass stays hot
+  and wet; fix, huge fans blow across it; break, players said it felt hard and the ball bounced differently; fix,
+  after every match crews fixed divots, watered, mowed and brought the lights back; reveal, real grass for a whole
+  World Cup under a roof; stat "18 LIGHT RIGS" (or "8 OF 16 STADIUMS"); line 13, when the tournament ended the grass
+  came out and the plastic turf went back; tag one light line. The players' words without their names; no club,
+  league or FIFA logos, no faces. A second build for later from the same pages, the London stadium that hides its
+  grass: three sections of "33 metal trays", "over 9,000 tonnes", "598 wheels", "Sixty-eight electric motors", "seven
+  metres per minute", and "it takes two people just 25 minutes to roll the pitch away" under the south stand, where
+  "LED lights provide the grass with just enough light to stay alive but not enough to cause it to grow" and "A
+  ventilation system also pushes air over it" (Ingenia, Richard Gray, Ingenia 77, Dec 2018); "approximately 25
+  minutes" in the club's own news of May 23 2018; sliding pitches came first at Arnhem (1998), Gelsenkirchen and
+  Sapporo (2001) and Arizona (2006) (Ingenia). Ingenia's "more than the Eiffel Tower" stays out until a second page
+  gives the tower's weight.
+  [Scientific American](https://www.scientificamerican.com/article/how-fifa-is-engineering-natural-grass-for-the-2026-world-cup/),
+  [Fox Sports, Apr 15 2024](https://www.foxsports.com/stories/soccer/fifa-tackling-unique-problem-2026-world-cup-natural-grass-in-5-indoor-stadiums),
+  [UT Torchbearer, Jul 10 2025](https://torchbearer.utk.edu/2025/07/bringing-tennessee-turfgrass-to-the-world/),
+  [FIFA Football Stadiums Guidelines, Turf and Pitch Design](https://publications.fifa.com/fr/football-stadiums-guidelines/general-process-guidelines/design/turf-and-pitch-design/),
+  [Wikipedia, GrassMaster](https://en.wikipedia.org/wiki/GrassMaster),
+  [Wikipedia, Hybrid grass](https://en.wikipedia.org/wiki/Hybrid_grass),
+  [Fox 4, Jun 29 2026](https://www.fox4news.com/sports/dallas-stadium-live-grass),
+  [Fox Sports, Jun 15 2026](https://amp.foxsports.com/stories/soccer/usmnt-world-cup-stadium-los-angeles-grass),
+  [Reuters via Dawn, Jun 20 2026](https://www.dawn.com/news/2009329/pitch-not-perfect-fifa-world-cup-players-find-weirdness-underfoot-on-innovative-grass),
+  [StadiumDB, Jun 2026](https://stadiumdb.com/news/2026/06/wc_2026_pitch_conditions_in_boston_and_new_york_come_under_fire_from_players_and_coaches),
+  [AP via the Boston Globe, Jul 18 2026](https://www.bostonglobe.com/2026/07/18/sports/world-cup-final-will-be-played-on-turf-with-mixed-reviews/),
+  [Ingenia, Dec 2018](https://ingenia.org.uk/articles/tottenham-hotspur-stadium-the-football-pitch-in-three-pieces/),
+  [Tottenham Hotspur, May 23 2018](https://www.tottenhamhotspur.com/news/998095/retractable-pitch-test-a-success-at-new-stadium)
+
+Trends and rules (new to these notes)
+- YouTube's Partner Program bar doubles for new channels on Feb 1 2027: "New creators applying for YPP will need 8,000
+  qualified watch hours in the last 365 days, or 20 million qualified Shorts views in the last 90 days", and
+  "Beginning February 1, 2027, creators who have 10 million qualified Shorts views over the last 90 days will be
+  eligible for ads and subscription revenue sharing on Shorts"; "Channels below this threshold remain in YPP and
+  continue earning on long-form content", the Shorts share "automatically resuming once they cross 10 million views
+  again"; "This update won't impact creators already in YPP" (YouTube Blog, Aug 10 2026). Today's bar, per
+  Tubefilter: "1,000 subscribers and either 4,000 hours of yearly public watch time or ten million Shorts views over
+  90 days", and "Current members of the Partner Program will be grandfathered in" (Sam Gutelle, Aug 10 2026). Also:
+  the Premium pool split "55% for long-form videos and 45% for Shorts", and new "earnings boosts for starting and
+  growing trends" (YouTube Blog). Build-It use (our reading): a channel that can reach today's bar gains by applying
+  before Feb 1 2027; from then a channel under 10 million Shorts views in 90 days earns nothing from its Shorts, so
+  the long videos (the 4-minute show) carry the earnings; the main chat's money plan decides.
+  [YouTube Blog, Aug 10 2026](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/),
+  [Tubefilter, Aug 10 2026](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)
+- The Shorts player changed on Jun 26 2026: "the removal of the 'dislike' button", "The 'not interested' button will
+  be paired with a heart icon for beloved Shorts", "an option titled Clear Screen brings the same text-free,
+  icon-free look to YouTube Shorts", and playback speed controls (Tubefilter, Sam Gutelle, Jun 26 2026). Fliki's dated
+  list (Shivam Aggarwal, upd. Nov 9 2026) adds that from Aug 24 2026 views count from the first frame in every format,
+  "a counting change and not an algorithm change" (after YouTube's blog of Aug 19 2026, not read here), and that
+  "YouTube staff said they do not optimize for two loops" (its label: creator observation). Build-It use (our
+  reading): nothing to change; our captions are burned in, so Clear Screen hides YouTube's own buttons and keeps ours.
+  [Tubefilter, Jun 26 2026](https://www.tubefilter.com/2026/06/26/youtube-shorts-new-layout-features-no-distractions-dislikes/),
+  [Fliki, upd. Nov 9 2026](https://fliki.ai/blog/youtube-shorts-algorithm)
+
+Free sources (new to these notes; AI pictures for a gap or for after Jan 13 2027, not needed while the Higgsfield
+website gives unlimited pictures)
+- Vizologi's list (Jan 20 2026), whose rule is "The free tier must permit commercial use": Perchance (unlimited, no
+  sign-up, no watermark; its terms quoted as "in any way you want"), Duck.ai (a daily limit, about 25 images in its
+  test; a "royalty-free license for personal or commercial use"), Playground AI (1,000 generations in all and 10
+  high-resolution downloads a day; "may use it commercially without attribution") and Canva Magic Media ("50 lifetime
+  text-to-image credits"; "commercial use allowed within Canva terms"). Not for us: Recraft, "30 credits per day"
+  (Vizologi) but free generations for "Personal Use Only" (Sunil's Substack, Feb 15 2026, mod. Apr 1 2026). Read each
+  tool's own terms page before any use; none was read here.
+  [Vizologi, Jan 20 2026](https://vizologi.com/free-ai-image-generator-no-watermark/),
+  [Sunil, Substack, Feb 15 2026](https://globalrule.substack.com/p/the-best-ai-image-generators-with)
+
+Checked, nothing new
+- Trends: Sprout Social's YouTube trends guide (McCall Lanman, Jun 10 2026, mod. Aug 24 2026) gives no dated change;
+  TunePocket's "freshness" page (undated) says Shorts "older than roughly 30 days are now much less likely to be
+  pushed" but also "YouTube has not officially confirmed these algorithm changes", and YouTube's Help page (quoted by
+  Fliki) says only that the feed "may tune up on the recency of content"; the Oct 1 2026 original-content change for
+  Shorts is in these notes already.
+- Free sources: PromptSpace's list (Apr 24 2026) repeats Pollinations, Leonardo and Ideogram (here already) and says
+  Bing's free images allow "No commercial use without Microsoft Designer paid plan". No new free video window:
+  pictures only, on the website with the Unlimited switch; no video jobs.
+
+Not read
+- NBC News's World Cup grass page (its robots.txt refuses readers) and UT's Mar 3 2026 field-day news (a redirect
+  needed a permission nobody was there to give).
+- For a later run: for the nozzle idea, how fast the valve shuts and a nozzle maker's own explanation; for the grass
+  idea, the hours of grow light a night and how Atlanta, Houston, Vancouver and Los Angeles lit their pitches;
+  YouTube's page that defines "qualified" views.
