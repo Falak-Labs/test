@@ -9584,3 +9584,54 @@ Not read
   ("This account no longer exists").
 - For a later run: for 133, the vent of a real cloth round canopy (its size and the descent rate); for the contrail
   idea, why the line starts a little behind the engine.
+
+## 2026-11-29 16:00 PT (hourly runner, cloud run)
+
+Builds (the two gaps the 15:00 entry left; four web-fetch agents read 8 of 11 pages, the three not read are listed
+at the end)
+- The contrail idea: why the line starts a little behind the engine. "The time taken for the vapor to cool enough to
+  condense accounts for the contrail forming some distance behind the aircraft" (Wikipedia, "Contrail"); trails
+  "usually start a distance back from the engines – this is because the engine exhaust is very hot and travels a
+  short distance through the air before cooling down" "enough for the steam to freeze" (AIAA microlesson 43,
+  undated). No page gives the gap in metres or seconds, so a script says "a short way behind the engine". The cold
+  the 15:00 entry could not find: contrails "usually form at very high altitudes (usually above 8 km - about 26,000
+  ft) where the air is extremely cold (less than -40ºC)" (NASA's GLOBE contrail FAQ, undated); Wikipedia gives
+  "below −36.5 °C (−34 °F)" above 8,000 m, so a script says "about minus 40". Build-It use (our reading): a fix
+  line, "The exhaust leaves the engine too hot to freeze. A moment later the icy air has cooled it, and the white
+  line appears."
+  [Wikipedia, Contrail](https://en.wikipedia.org/wiki/Contrail),
+  [AIAA, microlesson 43](https://www.aiaa.org/microlesson43/),
+  [GLOBE, Contrail FAQ](https://www.globe.gov/web/s-cool/home/contrail-investigation/contrail-faq)
+- 133, the parachute's vent: a second job, and a descent rate. The vent "serves to simplify fabrication and provides
+  flowthrough relief for the initial surge of air" (AGARDograph 319, Maydew and Peterson of Sandia, NATO, Nov 1991,
+  p. 12), so the hole also takes the edge off the first rush of air when the canopy fills (our reading of
+  "relief"). Descent: the US Army's newer T-11 "will reduce the rate of descent by 30 percent from 21 feet per
+  second (6.4 m/s) to 15.75 feet per second (4.80 m/s)", but the same page also says it is "14 percent slower than
+  the T-10D" (New World Encyclopedia, "Parachute", a Wikipedia-based page, links retrieved Nov 2 2025): the shares
+  disagree, so a script gives none, and "about 6 metres a second" for a big round canopy needs a second source first
+  (and no soldiers or army framing on screen). History: "Garnerin also invented the vented parachute, which improved
+  the stability of the fall" (NWE; check before a line uses it). Still not found: the vent's size on a real cloth
+  canopy.
+  [AGARD AG-319, Nov 1991](https://www.sto.nato.int/publications/AGARD/AGARD-AG-319/AGARD-AG-319.pdf),
+  [New World Encyclopedia, Parachute](https://www.newworldencyclopedia.org/entry/Parachute)
+
+Free sources
+- Shapeforms Audio's free sound-effects pack on itch.io was updated (devlog posted "9 days ago" when read on Nov 29
+  PT): 180 sounds, "20% more than the previous version", a 115 MB zip, and a licence updated "to add clarity to the
+  section about distribution" with "a note prohibiting use of the files in AI training". The licence itself is not on
+  that page, so the pack is NOT cleared for our videos until someone reads the licence file in the zip (attribution,
+  use in videos); the post does not list what kinds of sounds it holds.
+  [Shapeforms devlog, itch.io](https://itch.io/devlog/1038893/shapeforms-free-sounds-new-content-added.amp)
+
+Checked, nothing new
+- Matt Navarra's Instagram tracker (Geekout, updated Nov 20 2026): its tool that "finds copies of your Reels,
+  including AI-edited ones" is the Content protection already here (Nov 17); the other Nov 20 items (Stories editable
+  for 15 minutes, a 30-slide carousel test, Edits on iPad) do not change how we post Reels. TikTok's Likeness
+  Detection and public AI-content checker (news of Nov 23) are already here (14:00 entry). Gain's November edition
+  (Nov 5) has no item dated after Nov 20. A search for YouTube's 2026 year-end lists found only 2025's (last year's
+  came on Dec 2).
+
+Not read
+- Wikipedia's T-10 parachute page (its redirect needed a permission nobody could give), AGARD 319 past about page 17,
+  and OpenGameArt's two CC0 audio pages (qubodup's and rubberduck's: their robots rules block automated readers).
+- For a later run: the vent's size on a real cloth round canopy, and a second source for the 21 ft/s figure.
