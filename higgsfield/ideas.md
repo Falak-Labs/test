@@ -10365,3 +10365,118 @@ Not read
   noise; for the induction idea, the 1933 fair against the mid-1950s demonstration (a museum or newspaper page); for
   the windscreen idea, the first law that asked for laminated glass; for the breaker idea, still the trip-time chart
   and the RCD.
+
+## 2026-11-29 23:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; seven web-fetch agents read 21 of the 22 pages they were given)
+- A new everyday build for the food topic, decaf coffee (not in LINEUP or these notes; cover question "How do they
+  take the caffeine out of coffee?"). Green beans: the methods are "all of which are done while they are still green"
+  (Britannica, undated); decaf is made by "stripping green, unroasted coffee beans of their caffeine content" (Lauren
+  Ball and Emily Burch, University of Queensland, 1 Nov 2023, from The Conversation); Scientific American's answer
+  (Fergus Clydesdale, undated) says "the green or roasted beans are first moistened, making the caffeine soluble", so
+  a script says green. The ways: a solvent "circulated through a bed of moist, green coffee beans" (methylene
+  chloride, coffee oil or ethyl acetate; SciAm), or the indirect way, where "the chemical agent never touches the
+  beans" (Britannica); the water way, "based solely on water and carbon filtration" (Britannica): hot water pulls out
+  the caffeine and the taste, a carbon filter keeps the caffeine, and that caffeine-free extract soaks the next batch,
+  so only the caffeine can leave it (UQ; 8 to 10 hours a batch, Wikipedia); carbon dioxide in vessels "at roughly 250
+  to 300 times atmospheric pressure" (SciAm) "for several hours" (Britannica), because the taste compounds "are
+  largely insoluble in CO2 and remain in the bean" (Wikipedia). How much goes: water 94-96 %, methylene chloride
+  96-97 %, CO2 96-98 % (SciAm); "A caffeine content reduction of at least 97% is required under United States FDA
+  standards", and the EU's "99.9% caffeine-free by mass" (Wikipedia). What is left: an 8-ounce cup of decaf
+  "typically has 2 to 15 milligrams of caffeine" against about 80-100 for regular (Live Science, after the FDA); "You
+  would need to drink more than ten cups of decaf" to match one cup of regular (UQ); a Florida State study's 16 oz
+  cups held 8.6-13.9 mg, and "Fourteen to twenty cups of such decaffeinated coffee would contain as much caffeine as
+  one cup of regular coffee" (Wikipedia). History, where the pages disagree: caffeine first isolated by Runge in 1820,
+  at Goethe's request (Wikipedia; Max Planck Society, Aug 13 2014); the first decaf "invented by Ludwig Roselius in
+  1905", with benzene on "premoistened, green coffee beans" (SciAm), patented 1905 (MPG) or 1906 (Wikipedia), after
+  beans "accidentally soaked in sea water" in 1903 (Wikipedia), a story Live Science calls "one bit of lore"; benzene
+  dropped "because of health concerns" (Wikipedia: a carcinogen); the CO2 way from Kurt Zosel of the Max Planck
+  Institute for Coal Research, who saw caffeine dissolve in supercritical CO2 in 1967 and filed three years later
+  (MPG: 70 C and 162 bar in his patent; Wikipedia: "300 atm and 65 °C"); the water way "first developed in
+  Switzerland in 1933" and sold from 1980 (Wikipedia; Live Science: "first used commercially in the 1970s"). Atlas
+  Obscura's page on the first maker (its address names the Nazi party; not read) is a second reason, after the dates,
+  for a script to name no one and say only "more than a hundred years ago". Build-It use (our reading): hook "Every
+  decaf bean took a bath before it was roasted."; break1, the caffeine sits inside the bean with the taste: so how do
+  you pull out one and keep the other?; fix, steam or soak the green beans so the caffeine dissolves; break, plain
+  water pulls the taste out too; fix, water already full of coffee taste, so only the caffeine leaves, and a carbon
+  filter catches it; break, the first decaf used benzene, a poison; fix, carbon dioxide squeezed to about 250-300
+  times the push of the air grabs the caffeine and leaves the taste; break, no way gets it all; reveal, a cup of decaf
+  still has a little, so ten or more cups match one cup of regular; stat "97 %"; tag one light line. No brand and no
+  names on screen.
+  [Scientific American, Q&A](https://www.scientificamerican.com/article/how-is-caffeine-removed-t/),
+  [Britannica, How is coffee decaffeinated?](https://www.britannica.com/story/how-is-coffee-decaffeinated),
+  [UQ Public Health, 1 Nov 2023](https://public-health.uq.edu.au/node/11382),
+  [Wikipedia, Decaffeination](https://en.wikipedia.org/wiki/Decaffeination),
+  [Max Planck Society, Aug 13 2014](https://www.mpg.de/8365156/coffee-decaffeination-processes),
+  [Live Science](https://www.livescience.com/65278-how-decaf-coffee-is-made.html)
+- A new everyday build for the cars topic, regenerative braking (not in LINEUP or these notes; cover question "How
+  does an electric car charge itself when it brakes?"). The fix: "The electric motor that moves the EV forward can
+  also work in reverse as a generator", which "converts some of that motion into electricity and sends it back to the
+  battery" (Rivian, Nov 6 2026, a maker's page); the motor "becomes a generator during braking", while with friction
+  brakes the heat "is lost to the atmosphere" (IMI MotorPro, Tom Denton, undated). How much: the US Department of
+  Energy's "about 22% of driving energy" back on the EPA city-highway cycle (Rivian), "5-9% for hybrids and 22% for
+  electric vehicles" (Mazda's page, after the DOE); IMI's "net efficiency of 80% x 80% = 64%" is the round trip of the
+  energy caught, not a share of the trip, so a script gives only the 22 %. The breaks: "When the battery is full or
+  nearly full, it can't accept as much recovered energy", "A cold battery may not be able to accept as much energy
+  right away, limiting regen until things warm up", "Regenerative braking can't provide all the stopping force needed
+  in an emergency", and "Regen becomes less effective as the vehicle approaches a complete stop" (Rivian); a 2026
+  Hyundai plug-in hybrid's manual shows "Regenerative braking not available. Battery fully charged.", and the limit
+  "lasts longer if the battery temperature is too low or too high"; "On snow, ice, gravel, or standing water, the
+  available tyre grip may be lower than the requested lift-off torque" and "Regeneration often becomes weak near
+  walking speed" (evkx.net, undated). The handoff: "Once you've reached maximum regeneration, any more brake pedal
+  pressure will cue your friction braking system to initiate" (Mazda); the pedal "requests a deceleration rather than
+  a fixed amount of hydraulic pressure" (evkx); in Europe, slowing harder than "1.3 meters per second squared" must
+  light the brake lights (Mazda). History, older than the car: "In 1886 the Sprague Electric Railway & Motor Company,
+  founded by Frank J. Sprague, introduced two important inventions", the second of them regenerative braking
+  (Wikipedia via Wikiwand; HandWiki, last edited Mar 5 2023), made practical on the streetcars of Richmond, Virginia,
+  from 1888 (Electronic Design, Cabe Atwell, Feb 26 2025, which dates the company to 1884); Louis Antoine Krieger's
+  converted cabs "in Paris in the 1890s"; Formula One's KERS from the 2009 season, 60 kW (Wikiwand); trains: London
+  Underground's S7/S8 stock returns about a fifth of its energy to the supply (HandWiki's caption after TfL, read
+  partly through the fetch tool's summary). Build-It use (our reading): hook "Every time this car slows down, it puts
+  power back in its battery."; break1, brakes turn speed into heat and throw it away: so how can slowing down make
+  power?; fix, the motor that turns the wheels runs backwards as a generator; break, a full battery has no room; fix,
+  the car hands the stop to the brake pads, and the dash says so; break, a cold battery takes less until it warms;
+  break, a hard stop needs more force than the motor can give; fix, the pedal asks for a slowdown and the car mixes
+  motor and pads; reveal, on the government's test drive about 22 percent of the energy came back; stat "22 %"; line
+  13, streetcars did it in the 1880s; tag one light line. No brand on screen.
+  [Rivian, Nov 6 2026](https://rivian.com/stories/how-does-regenerative-braking-work-in-electric-vehicles),
+  [IMI MotorPro, How it works](https://tide.theimi.org.uk/industry-latest/motorpro/how-it-works-regenerative-braking),
+  [Hyundai owner's manual, 2026](https://ownersmanual.hyundai.com/full_webhelp/NX4PHEV/2026/en_US/topic_zg4_xft_t5b.html),
+  [evkx.net, regen limits](https://evkx.net/en/technology/regen/),
+  [Mazda USA](https://www.mazdausa.com/resource-center/what-is-regenerative-braking),
+  [Wikiwand, Regenerative brake](https://wikiwand.com/en/Regenerative_brake),
+  [HandWiki, Mar 5 2023](https://handwiki.org/wiki/Engineering:Regenerative_brake),
+  [Electronic Design, Feb 26 2025](https://electronicdesign.com/technologies/industrial/article/55270922/key-moments-in-engineering-history-frank-j-sprague)
+
+Trends (new to these notes)
+- Sources for viewers: a JCOM study of science TikTok (Ricardo Morais and Clara Eloïse Fernandes, "Scrolling through
+  science: how accurate is science content on TikTok", JCOM 25(02) A03, Feb 11 2026; the last 10 videos of each of 21
+  creators, June 2025) found that most videos credit no source a viewer can check, and its authors suggest sources in
+  the description or as tags (read partly through the fetch tool's summary; it measures accuracy, not views).
+  Build-It use (our reading): two or three source links from these notes in each YouTube and Instagram description,
+  a trust signal that costs nothing.
+- Length, for the numbers study: Giulia Isabella Guerra's "The Short Video Format" (International Journal of
+  Communication 20, 2026; a theory paper) cites Violot et al. (2024): "Videos up to 60 seconds typically perform
+  better", with more views and likes per view for Shorts. Our builds run 61-78.5 s under v4's gate, just past that
+  line; it is a cited finding, not a test of ours, so nothing changes unless claude/build-it-performance.md says so.
+  [JCOM, Feb 11 2026](https://jcom.sissa.it/article/1655/galley/6798/download),
+  [IJOC 20 (2026)](https://ijoc.org/index.php/ijoc/article/download/25524/5256/107082?inline=1)
+
+Checked, nothing new
+- Trends: Klap's "10 Short Form Video Trends to Watch in 2026" (vendor; Aug 24, modified Nov 4 2026): "A useful
+  educational clip answers one question" and "lead with the strongest moment, not the chronological beginning", which
+  v4 already asks (one clear lesson, the open loop); its percentages have no sources. AcademicJobs' page of Jan 18
+  2026: unsourced figures and general advice (a hook "in 3 seconds", 3-5 posts a week).
+- Free sources: tech.co's roundup (updated May 13 2026) and PixVerse's own guide (Nov 23 2026) are here; one line is
+  new from PixVerse's: Pika's free plan has "no commercial license", the only plain licence line on the three pages.
+  seedance.tv's "free unlimited" post (Apr 1, modified Apr 11 2026), read now, is a third-party seller's (no owner
+  named; it sells other makers' models), so its "zero watermarks" daily free tier is not for us. PixVerse's Nov 30
+  and Dec 7 deals are paid. No new free video window: pictures only, on the website with the Unlimited switch; no
+  video jobs.
+
+Not read
+- Wikipedia's "Regenerative braking" (the reader needed a permission nobody was there to give; Wikiwand's and
+  HandWiki's copies were read instead) and Atlas Obscura's page on decaf's first maker (address only).
+- For a later run: for the decaf idea, a museum or company-history page on the sea-water story, and the EU's own
+  wording; for the regen idea, the first mass-market hybrid's year from a maker's page, and a page on a car that
+  reaches the foot of a mountain with more charge than it had at the top.
