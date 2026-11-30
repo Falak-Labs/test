@@ -1,0 +1,234 @@
+{
+ "slug": "ep121-offside",
+ "kit": "offside",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A World Cup goal was cancelled because the ball felt a tiny touch.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Everyone is sprinting. At the pass, who was ahead of the last defender?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So cameras under the stadium roof follow every player.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a player isn't a dot. A knee can be ahead while the feet aren't.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the computer tracks every body part, and the line starts at the defender's nearest one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But cameras take pictures in steps, and a pass can fall between them.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a motion chip inside the ball, like the one that turns your phone's screen, marks every kick.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But some touches are too light for cameras to see.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "The chip feels them anyway, because even a brush jolts the ball.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building noise-cancelling headphones.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The ball says when, the cameras say where. In 2026, a brush on a head was the pass, and a teammate was offside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The chip checks five hundred times a second. It was first tested at the 2021 Arab Cup.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built the offside robot yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Fans call it a robot. The referee still gets the blame.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.5,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/189",
+   "mix_lines_off": [
+    "L 1 1 diff  | A World Cup goal was canceled because the ball felt a tiny touch.",
+    "L12 2 diff  | The chip checks 500 times a second. It was first tested at the 2021 Arab Cup.",
+    "L13 2 diff  | And congrats, you just built the off-side robot yourself."
+   ],
+   "size_mb": 13.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "في كأس العالم الأخيرة أُلغي هدف لأن الكرة شعرت بلمسة صغيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الجميع يركضون. فمن كان متقدمًا لحظة التمرير؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "لذلك تتابع كاميرات في سقف الملعب كل لاعب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "لكن اللاعب ليس نقطة، فقد تتقدم ركبته وقدماه في الخلف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لذلك يتابع الحاسوب كل أجزاء الجسم، ويرسم الخط من أقرب جزء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "لكن الكاميرا تصوّر صورة بعد صورة، وقد تقع التمريرة بينهما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "لذلك وضعوا في الكرة شريحة تشعر بلحظة الركلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "لكن بعض اللمسات خفيفة، لا تراها الكاميرا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "والشريحة تشعر بها، لأن أي لمسة تهزّ الكرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، ففي المرة القادمة نبني سماعات تُلغي الضجيج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الكرة تحدد متى، والكاميرات تحدد أين. وفي ذلك الهدف، لمست الكرة رأسًا وزميله متقدم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "تفحص الشريحة الكرة خمسمئة مرة في الثانية، وجُرّبت أولًا في قطر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، لقد صنعتَ روبوت التسلل بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "يسمّيه الناس روبوتًا، لكن اللوم ما زال على الحكم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.63,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.7,
+   "cover": true
+  }
+ }
+}

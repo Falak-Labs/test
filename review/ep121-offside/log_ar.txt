@@ -1,0 +1,7 @@
+offside_ar_sa: 74.63s, 2239 frames
+cover out/offside_ar_sa/cover.png: ['روبوت', 'التسلل'] (frame 0 of the video)
+video done in 285s
+audio done
+final out/offside_ar_sa/offside_ar_sa_final.mp4
+QA  duration 74.63s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2239
+QA sheet out/offside_ar_sa/qa_sheet.png
