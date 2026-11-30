@@ -108,9 +108,9 @@ episodes:
   - {slug: ep103-bubblewrap, kit: bubblewrap, look: 2, retired: true}
   - {slug: ep104-gcans, kit: gcans, look: 2, retired: true}
   - {slug: ep105-brooklyn, kit: brooklyn, look: 2, retired: true}
-  - {slug: ep106-riyadhmetro, kit: riyadhmetro, look: 2}
-  - {slug: ep107-chairlift, kit: chairlift, look: 2}
-  - {slug: ep108-resurfacer, kit: resurfacer, look: 2}
+  - {slug: ep106-riyadhmetro, kit: riyadhmetro, look: 2, retired: true}
+  - {slug: ep107-chairlift, kit: chairlift, look: 2, retired: true}
+  - {slug: ep108-resurfacer, kit: resurfacer, look: 2, retired: true}
   - {slug: ep109-eastgate, kit: eastgate, look: 2}
   - {slug: ep110-bahrainwtc, kit: bahrainwtc, look: 2}
   - {slug: ep111-pinlock, kit: pinlock, look: 2}
