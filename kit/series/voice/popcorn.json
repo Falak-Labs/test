@@ -3,9 +3,9 @@
  "model": "eleven_v4",
  "tempo": 1.0,
  "gap": 0.35,
- "duration": 72.314,
- "words": 200,
- "words_per_sec": 2.77,
+ "duration": 70.552,
+ "words": 195,
+ "words_per_sec": 2.76,
  "lines": [
   {
    "line": 1,
@@ -292,830 +292,805 @@
   {
    "line": 5,
    "start": 17.422,
-   "end": 22.5,
-   "text": "So popcorn is kept in a sealed jar, because a seventh of its weight must stay water.",
+   "end": 22.343,
+   "text": "So popcorn is kept in a sealed jar, because one seventh of it must be water.",
    "words": [
     {
      "w": "So",
      "start": 17.422,
-     "end": 17.639
+     "end": 17.644
     },
     {
      "w": "popcorn",
-     "start": 17.799,
-     "end": 18.199
+     "start": 17.884,
+     "end": 18.284
     },
     {
      "w": "is",
-     "start": 18.279,
-     "end": 18.359
+     "start": 18.364,
+     "end": 18.444
     },
     {
      "w": "kept",
-     "start": 18.439,
-     "end": 18.599
+     "start": 18.564,
+     "end": 18.684
     },
     {
      "w": "in",
-     "start": 18.679,
-     "end": 18.759
+     "start": 18.764,
+     "end": 18.844
     },
     {
      "w": "a",
-     "start": 18.799,
-     "end": 18.839
+     "start": 18.924,
+     "end": 19.004
     },
     {
      "w": "sealed",
-     "start": 18.919,
-     "end": 19.239
+     "start": 19.164,
+     "end": 19.324
     },
     {
      "w": "jar,",
-     "start": 19.319,
-     "end": 19.799
+     "start": 19.404,
+     "end": 19.964
     },
     {
      "w": "because",
-     "start": 19.919,
-     "end": 20.039
+     "start": 20.124,
+     "end": 20.284
     },
     {
-     "w": "a",
-     "start": 20.119,
-     "end": 20.199
+     "w": "one",
+     "start": 20.364,
+     "end": 20.524
     },
     {
      "w": "seventh",
-     "start": 20.279,
-     "end": 20.599
+     "start": 20.684,
+     "end": 21.004
     },
     {
      "w": "of",
-     "start": 20.679,
-     "end": 20.759
+     "start": 21.044,
+     "end": 21.084
     },
     {
-     "w": "its",
-     "start": 20.839,
-     "end": 20.919
-    },
-    {
-     "w": "weight",
-     "start": 20.999,
-     "end": 21.239
+     "w": "it",
+     "start": 21.164,
+     "end": 21.324
     },
     {
      "w": "must",
-     "start": 21.399,
-     "end": 21.639
+     "start": 21.404,
+     "end": 21.644
     },
     {
-     "w": "stay",
-     "start": 21.719,
-     "end": 21.959
+     "w": "be",
+     "start": 21.724,
+     "end": 21.804
     },
     {
      "w": "water.",
-     "start": 22.039,
-     "end": 22.679
+     "start": 21.884,
+     "end": 22.524
     }
    ]
   },
   {
    "line": 6,
-   "start": 22.85,
-   "end": 27.721,
+   "start": 22.693,
+   "end": 27.564,
    "text": "And a kernel with a tiny crack lets its steam hiss away. It never pops.",
    "words": [
     {
      "w": "And",
-     "start": 22.85,
-     "end": 22.963
+     "start": 22.693,
+     "end": 22.806
     },
     {
      "w": "a",
-     "start": 23.003,
-     "end": 23.043
+     "start": 22.846,
+     "end": 22.886
     },
     {
      "w": "kernel",
-     "start": 23.123,
-     "end": 23.443
+     "start": 22.966,
+     "end": 23.286
     },
     {
      "w": "with",
-     "start": 23.523,
-     "end": 23.603
+     "start": 23.366,
+     "end": 23.446
     },
     {
      "w": "a",
-     "start": 23.683,
-     "end": 23.763
+     "start": 23.526,
+     "end": 23.606
     },
     {
      "w": "tiny",
-     "start": 23.963,
-     "end": 24.163
+     "start": 23.806,
+     "end": 24.006
     },
     {
      "w": "crack",
-     "start": 24.243,
-     "end": 24.643
+     "start": 24.086,
+     "end": 24.486
     },
     {
      "w": "lets",
-     "start": 24.723,
-     "end": 24.963
+     "start": 24.566,
+     "end": 24.806
     },
     {
      "w": "its",
-     "start": 25.043,
-     "end": 25.123
+     "start": 24.886,
+     "end": 24.966
     },
     {
      "w": "steam",
-     "start": 25.203,
-     "end": 25.603
+     "start": 25.046,
+     "end": 25.446
     },
     {
      "w": "hiss",
-     "start": 25.683,
-     "end": 25.923
+     "start": 25.526,
+     "end": 25.766
     },
     {
      "w": "away.",
-     "start": 26.123,
-     "end": 26.44
+     "start": 25.966,
+     "end": 26.283
     },
     {
      "w": "It",
-     "start": 26.553,
-     "end": 26.713
+     "start": 26.396,
+     "end": 26.556
     },
     {
      "w": "never",
-     "start": 26.873,
-     "end": 27.113
+     "start": 26.716,
+     "end": 26.956
     },
     {
      "w": "pops.",
-     "start": 27.193,
-     "end": 27.833
+     "start": 27.036,
+     "end": 27.676
     }
    ]
   },
   {
    "line": 7,
-   "start": 28.071,
-   "end": 34.331,
-   "text": "So the best popcorn has the strongest shells, holding the steam until it pushes ten times harder than air.",
+   "start": 27.914,
+   "end": 33.919,
+   "text": "So good popcorn has strong shells that hold the steam until it pushes ten times harder than air.",
    "words": [
     {
      "w": "So",
-     "start": 28.071,
-     "end": 28.226
+     "start": 27.914,
+     "end": 28.142
     },
     {
-     "w": "the",
-     "start": 28.306,
-     "end": 28.386
-    },
-    {
-     "w": "best",
-     "start": 28.506,
-     "end": 28.626
+     "w": "good",
+     "start": 28.382,
+     "end": 28.542
     },
     {
      "w": "popcorn",
-     "start": 28.706,
-     "end": 29.186
+     "start": 28.622,
+     "end": 29.102
     },
     {
      "w": "has",
-     "start": 29.266,
-     "end": 29.426
+     "start": 29.182,
+     "end": 29.422
+    },
+    {
+     "w": "strong",
+     "start": 29.622,
+     "end": 29.822
+    },
+    {
+     "w": "shells",
+     "start": 29.902,
+     "end": 30.302
+    },
+    {
+     "w": "that",
+     "start": 30.382,
+     "end": 30.462
+    },
+    {
+     "w": "hold",
+     "start": 30.622,
+     "end": 30.782
     },
     {
      "w": "the",
-     "start": 29.506,
-     "end": 29.586
-    },
-    {
-     "w": "strongest",
-     "start": 29.666,
-     "end": 30.146
-    },
-    {
-     "w": "shells,",
-     "start": 30.226,
-     "end": 30.946
-    },
-    {
-     "w": "holding",
-     "start": 31.106,
-     "end": 31.266
-    },
-    {
-     "w": "the",
-     "start": 31.346,
-     "end": 31.386
+     "start": 30.822,
+     "end": 30.862
     },
     {
      "w": "steam",
-     "start": 31.426,
-     "end": 31.746
+     "start": 30.942,
+     "end": 31.262
     },
     {
      "w": "until",
-     "start": 31.866,
-     "end": 31.986
+     "start": 31.382,
+     "end": 31.502
     },
     {
      "w": "it",
-     "start": 32.066,
-     "end": 32.146
+     "start": 31.582,
+     "end": 31.662
     },
     {
      "w": "pushes",
-     "start": 32.226,
-     "end": 32.626
+     "start": 31.742,
+     "end": 32.142
     },
     {
      "w": "ten",
-     "start": 32.786,
-     "end": 32.946
+     "start": 32.262,
+     "end": 32.382
     },
     {
      "w": "times",
-     "start": 33.107,
-     "end": 33.266
+     "start": 32.462,
+     "end": 32.782
     },
     {
      "w": "harder",
-     "start": 33.346,
-     "end": 33.666
+     "start": 32.942,
+     "end": 33.262
     },
     {
      "w": "than",
-     "start": 33.746,
-     "end": 33.826
+     "start": 33.342,
+     "end": 33.422
     },
     {
      "w": "air.",
-     "start": 33.906,
-     "end": 34.466
+     "start": 33.502,
+     "end": 34.062
     }
    ]
   },
   {
    "line": 8,
-   "start": 34.681,
-   "end": 38.676,
+   "start": 34.269,
+   "end": 38.263,
    "text": "Popped over a fire, some kernels burned while others stayed hard.",
    "words": [
     {
      "w": "Popped",
-     "start": 34.681,
-     "end": 34.958
+     "start": 34.269,
+     "end": 34.545
     },
     {
      "w": "over",
-     "start": 35.038,
-     "end": 35.118
+     "start": 34.625,
+     "end": 34.705
     },
     {
      "w": "a",
-     "start": 35.198,
-     "end": 35.278
+     "start": 34.785,
+     "end": 34.865
     },
     {
      "w": "fire,",
-     "start": 35.358,
-     "end": 36.068
+     "start": 34.945,
+     "end": 35.655
     },
     {
      "w": "some",
-     "start": 36.148,
-     "end": 36.308
+     "start": 35.735,
+     "end": 35.895
     },
     {
      "w": "kernels",
-     "start": 36.388,
-     "end": 36.708
+     "start": 35.975,
+     "end": 36.295
     },
     {
      "w": "burned",
-     "start": 36.788,
-     "end": 37.188
+     "start": 36.375,
+     "end": 36.775
     },
     {
      "w": "while",
-     "start": 37.268,
-     "end": 37.508
+     "start": 36.855,
+     "end": 37.095
     },
     {
      "w": "others",
-     "start": 37.588,
-     "end": 37.908
+     "start": 37.175,
+     "end": 37.495
     },
     {
      "w": "stayed",
-     "start": 37.948,
-     "end": 38.148
+     "start": 37.535,
+     "end": 37.735
     },
     {
      "w": "hard.",
-     "start": 38.228,
-     "end": 38.868
+     "start": 37.815,
+     "end": 38.455
     }
    ]
   },
   {
    "line": 9,
-   "start": 39.026,
-   "end": 45.208,
-   "text": "So in 1893, a steam machine stirred them in a hot kettle, heating every kernel evenly.",
+   "start": 38.613,
+   "end": 43.723,
+   "text": "So in 1893, a steam machine stirred them in a kettle to heat them evenly.",
    "words": [
     {
      "w": "So",
-     "start": 39.026,
-     "end": 39.266
+     "start": 38.613,
+     "end": 38.849
     },
     {
      "w": "in",
-     "start": 39.426,
-     "end": 39.586
+     "start": 39.009,
+     "end": 39.169
     },
     {
      "w": "1893,",
-     "start": 39.706,
-     "end": 40.866
+     "start": 39.249,
+     "end": 40.449
     },
     {
      "w": "a",
-     "start": 40.906,
-     "end": 40.946
+     "start": 40.489,
+     "end": 40.529
     },
     {
      "w": "steam",
-     "start": 41.026,
-     "end": 41.266
+     "start": 40.609,
+     "end": 40.929
     },
     {
      "w": "machine",
-     "start": 41.346,
-     "end": 41.666
+     "start": 41.129,
+     "end": 41.329
     },
     {
      "w": "stirred",
-     "start": 41.746,
-     "end": 42.066
+     "start": 41.489,
+     "end": 41.729
     },
     {
      "w": "them",
-     "start": 42.146,
-     "end": 42.226
+     "start": 41.809,
+     "end": 41.889
     },
     {
      "w": "in",
-     "start": 42.306,
-     "end": 42.386
+     "start": 41.929,
+     "end": 41.969
     },
     {
      "w": "a",
-     "start": 42.426,
-     "end": 42.466
+     "start": 42.049,
+     "end": 42.129
     },
     {
-     "w": "hot",
-     "start": 42.546,
-     "end": 42.706
+     "w": "kettle",
+     "start": 42.169,
+     "end": 42.529
     },
     {
-     "w": "kettle,",
-     "start": 42.866,
-     "end": 43.386
+     "w": "to",
+     "start": 42.609,
+     "end": 42.769
     },
     {
-     "w": "heating",
-     "start": 43.426,
-     "end": 43.786
+     "w": "heat",
+     "start": 42.849,
+     "end": 42.929
     },
     {
-     "w": "every",
-     "start": 43.866,
-     "end": 44.106
-    },
-    {
-     "w": "kernel",
-     "start": 44.186,
-     "end": 44.506
+     "w": "them",
+     "start": 43.009,
+     "end": 43.169
     },
     {
      "w": "evenly.",
-     "start": 44.666,
-     "end": 45.386
+     "start": 43.329,
+     "end": 43.889
     }
    ]
   },
   {
    "line": 10,
-   "start": 45.558,
-   "end": 50.672,
+   "start": 44.073,
+   "end": 49.187,
    "text": "Follow along, because next we are building an airplane's black box, which is orange.",
    "words": [
     {
      "w": "Follow",
-     "start": 45.558,
-     "end": 45.872
+     "start": 44.073,
+     "end": 44.387
     },
     {
      "w": "along,",
-     "start": 45.952,
-     "end": 46.512
+     "start": 44.467,
+     "end": 45.027
     },
     {
      "w": "because",
-     "start": 46.672,
-     "end": 46.832
+     "start": 45.187,
+     "end": 45.347
     },
     {
      "w": "next",
-     "start": 46.912,
-     "end": 47.232
+     "start": 45.427,
+     "end": 45.747
     },
     {
      "w": "we",
-     "start": 47.392,
-     "end": 47.472
+     "start": 45.907,
+     "end": 45.987
     },
     {
      "w": "are",
-     "start": 47.552,
-     "end": 47.632
+     "start": 46.067,
+     "end": 46.147
     },
     {
      "w": "building",
-     "start": 47.792,
-     "end": 47.952
+     "start": 46.307,
+     "end": 46.467
     },
     {
      "w": "an",
-     "start": 48.032,
-     "end": 48.112
+     "start": 46.547,
+     "end": 46.627
     },
     {
      "w": "airplane's",
-     "start": 48.232,
-     "end": 48.752
+     "start": 46.747,
+     "end": 47.267
     },
     {
      "w": "black",
-     "start": 48.912,
-     "end": 49.072
+     "start": 47.427,
+     "end": 47.587
     },
     {
      "w": "box,",
-     "start": 49.152,
-     "end": 49.712
+     "start": 47.667,
+     "end": 48.227
     },
     {
      "w": "which",
-     "start": 49.792,
-     "end": 49.872
+     "start": 48.307,
+     "end": 48.387
     },
     {
      "w": "is",
-     "start": 49.952,
-     "end": 50.032
+     "start": 48.467,
+     "end": 48.547
     },
     {
      "w": "orange.",
-     "start": 50.112,
-     "end": 50.832
+     "start": 48.627,
+     "end": 49.347
     }
    ]
   },
   {
    "line": 11,
-   "start": 51.022,
-   "end": 59.013,
-   "text": "The water turns to steam. Near 180 degrees the shell gives way, the steam bursts out with a pop, and the starch foams up.",
+   "start": 49.537,
+   "end": 57.251,
+   "text": "The water turns to steam. Near 180 degrees the shell bursts, the steam escapes with a pop, and the starch puffs up.",
    "words": [
     {
      "w": "The",
-     "start": 51.022,
-     "end": 51.166
+     "start": 49.537,
+     "end": 49.65
     },
     {
      "w": "water",
-     "start": 51.246,
-     "end": 51.486
+     "start": 49.73,
+     "end": 49.97
     },
     {
      "w": "turns",
-     "start": 51.646,
-     "end": 51.966
+     "start": 50.05,
+     "end": 50.37
     },
     {
      "w": "to",
-     "start": 52.006,
-     "end": 52.046
+     "start": 50.45,
+     "end": 50.53
     },
     {
      "w": "steam.",
-     "start": 52.206,
-     "end": 52.686
+     "start": 50.61,
+     "end": 51.09
     },
     {
      "w": "Near",
-     "start": 52.856,
-     "end": 53.016
+     "start": 51.29,
+     "end": 51.45
     },
     {
      "w": "180",
-     "start": 53.096,
-     "end": 53.776
+     "start": 51.53,
+     "end": 52.21
     },
     {
      "w": "degrees",
-     "start": 53.816,
-     "end": 54.376
+     "start": 52.25,
+     "end": 52.81
     },
     {
      "w": "the",
-     "start": 54.536,
-     "end": 54.616
+     "start": 52.97,
+     "end": 53.05
     },
     {
      "w": "shell",
-     "start": 54.696,
-     "end": 54.936
+     "start": 53.13,
+     "end": 53.37
     },
     {
-     "w": "gives",
-     "start": 54.976,
-     "end": 55.176
-    },
-    {
-     "w": "way,",
-     "start": 55.256,
-     "end": 55.736
+     "w": "bursts,",
+     "start": 53.45,
+     "end": 54.17
     },
     {
      "w": "the",
-     "start": 55.776,
-     "end": 55.816
+     "start": 54.21,
+     "end": 54.25
     },
     {
      "w": "steam",
-     "start": 55.896,
-     "end": 56.216
+     "start": 54.33,
+     "end": 54.57
     },
     {
-     "w": "bursts",
-     "start": 56.296,
-     "end": 56.616
-    },
-    {
-     "w": "out",
-     "start": 56.696,
-     "end": 56.776
+     "w": "escapes",
+     "start": 54.69,
+     "end": 54.97
     },
     {
      "w": "with",
-     "start": 56.856,
-     "end": 56.936
+     "start": 55.05,
+     "end": 55.13
     },
     {
      "w": "a",
-     "start": 56.989,
-     "end": 57.043
+     "start": 55.17,
+     "end": 55.21
     },
     {
      "w": "pop,",
-     "start": 57.096,
-     "end": 57.576
+     "start": 55.29,
+     "end": 55.85
     },
     {
      "w": "and",
-     "start": 57.616,
-     "end": 57.656
+     "start": 55.89,
+     "end": 55.93
     },
     {
      "w": "the",
-     "start": 57.736,
-     "end": 57.816
+     "start": 56.01,
+     "end": 56.09
     },
     {
      "w": "starch",
-     "start": 57.896,
-     "end": 58.216
+     "start": 56.17,
+     "end": 56.49
     },
     {
-     "w": "foams",
-     "start": 58.376,
-     "end": 58.616
+     "w": "puffs",
+     "start": 56.65,
+     "end": 56.89
     },
     {
      "w": "up.",
-     "start": 58.696,
-     "end": 59.176
+     "start": 56.97,
+     "end": 57.37
     }
    ]
   },
   {
    "line": 12,
-   "start": 59.363,
-   "end": 64.625,
+   "start": 57.601,
+   "end": 62.864,
    "text": "The oldest popcorn ever found, in Peru, is over six thousand years old.",
    "words": [
     {
      "w": "The",
-     "start": 59.363,
-     "end": 59.492
+     "start": 57.601,
+     "end": 57.731
     },
     {
      "w": "oldest",
-     "start": 59.572,
-     "end": 59.892
+     "start": 57.811,
+     "end": 58.131
     },
     {
      "w": "popcorn",
-     "start": 59.972,
-     "end": 60.452
+     "start": 58.211,
+     "end": 58.691
     },
     {
      "w": "ever",
-     "start": 60.612,
-     "end": 60.852
+     "start": 58.851,
+     "end": 59.091
     },
     {
      "w": "found,",
-     "start": 60.932,
-     "end": 61.572
+     "start": 59.171,
+     "end": 59.811
     },
     {
      "w": "in",
-     "start": 61.612,
-     "end": 61.652
+     "start": 59.851,
+     "end": 59.891
     },
     {
      "w": "Peru,",
-     "start": 61.732,
-     "end": 62.452
+     "start": 59.971,
+     "end": 60.691
     },
     {
      "w": "is",
-     "start": 62.532,
-     "end": 62.612
+     "start": 60.771,
+     "end": 60.851
     },
     {
      "w": "over",
-     "start": 62.692,
-     "end": 63.012
+     "start": 60.931,
+     "end": 61.251
     },
     {
      "w": "six",
-     "start": 63.092,
-     "end": 63.332
+     "start": 61.331,
+     "end": 61.571
     },
     {
      "w": "thousand",
-     "start": 63.492,
-     "end": 63.892
+     "start": 61.731,
+     "end": 62.131
     },
     {
      "w": "years",
-     "start": 63.972,
-     "end": 64.212
+     "start": 62.211,
+     "end": 62.451
     },
     {
      "w": "old.",
-     "start": 64.292,
-     "end": 64.772
+     "start": 62.531,
+     "end": 63.011
     }
    ]
   },
   {
    "line": 13,
-   "start": 64.975,
-   "end": 67.915,
+   "start": 63.214,
+   "end": 66.153,
    "text": "And congrats, you just built popcorn yourself.",
    "words": [
     {
      "w": "And",
-     "start": 64.975,
-     "end": 65.108
+     "start": 63.214,
+     "end": 63.346
     },
     {
      "w": "congrats,",
-     "start": 65.188,
-     "end": 66.068
+     "start": 63.426,
+     "end": 64.306
     },
     {
      "w": "you",
-     "start": 66.148,
-     "end": 66.228
+     "start": 64.386,
+     "end": 64.466
     },
     {
      "w": "just",
-     "start": 66.308,
-     "end": 66.468
+     "start": 64.546,
+     "end": 64.706
     },
     {
      "w": "built",
-     "start": 66.588,
-     "end": 66.708
+     "start": 64.826,
+     "end": 64.946
     },
     {
      "w": "popcorn",
-     "start": 66.788,
-     "end": 67.188
+     "start": 65.026,
+     "end": 65.426
     },
     {
      "w": "yourself.",
-     "start": 67.268,
-     "end": 68.068
+     "start": 65.506,
+     "end": 66.306
     }
    ]
   },
   {
    "line": 14,
-   "start": 68.265,
-   "end": 72.314,
+   "start": 66.503,
+   "end": 70.552,
    "text": "It flips like a gymnast, then sticks in your teeth for the whole movie.",
    "words": [
     {
      "w": "It",
-     "start": 68.265,
-     "end": 68.425
+     "start": 66.503,
+     "end": 66.663
     },
     {
      "w": "flips",
-     "start": 68.505,
-     "end": 68.745
+     "start": 66.743,
+     "end": 66.983
     },
     {
      "w": "like",
-     "start": 68.825,
-     "end": 68.905
+     "start": 67.063,
+     "end": 67.143
     },
     {
      "w": "a",
-     "start": 68.945,
-     "end": 68.985
+     "start": 67.183,
+     "end": 67.223
     },
     {
      "w": "gymnast,",
-     "start": 69.145,
-     "end": 69.945
+     "start": 67.383,
+     "end": 68.183
     },
     {
      "w": "then",
-     "start": 70.065,
-     "end": 70.185
+     "start": 68.303,
+     "end": 68.423
     },
     {
      "w": "sticks",
-     "start": 70.345,
-     "end": 70.585
+     "start": 68.583,
+     "end": 68.823
     },
     {
      "w": "in",
-     "start": 70.665,
-     "end": 70.705
+     "start": 68.903,
+     "end": 68.943
     },
     {
      "w": "your",
-     "start": 70.745,
-     "end": 70.905
+     "start": 68.983,
+     "end": 69.143
     },
     {
      "w": "teeth",
-     "start": 70.985,
-     "end": 71.225
+     "start": 69.223,
+     "end": 69.463
     },
     {
      "w": "for",
-     "start": 71.265,
-     "end": 71.305
+     "start": 69.503,
+     "end": 69.543
     },
     {
      "w": "the",
-     "start": 71.385,
-     "end": 71.545
+     "start": 69.623,
+     "end": 69.783
     },
     {
      "w": "whole",
-     "start": 71.665,
-     "end": 71.785
+     "start": 69.903,
+     "end": 70.023
     },
     {
      "w": "movie.",
-     "start": 71.865,
-     "end": 72.505
+     "start": 70.103,
+     "end": 70.743
     }
    ]
   }
