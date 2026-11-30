@@ -11818,3 +11818,125 @@ Not read
   "Aeroelasticity: why aircraft are elastic" (a video page, no transcript), Aviation Week's Jan 30 1995 "777 passes
   full-scale wing destruct test" (cited by MiGFlug) and most of the Marraffino patent (about 40,000 of 163,000
   characters read); titles only: Colorlib's and CapCut's free stock lists and tech.co's free AI video list.
+
+## 2026-11-30 11:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 12 of 13 pages, Intertek's SASO
+2203 page failed to load)
+- A new home build, "Why is one pin on the plug longer?" (the British three-pin plug, BS 1363, which Saudi Arabia's
+  standard follows; no plug, socket, BS 1363 or Type G in LINEUP, kit/series or these notes). The key: "The neutral
+  and line slots are protected by shutters, which are opened by insertion of the longer earth pin" (Museum of Plugs
+  and Sockets, BS 1363 page, undated); the earth pin goes in first, "pushing back plastic shutters that sit over the
+  live and neutral entrances", "making it very difficult for a child to push anything dangerous into the socket"
+  (Drax, undated). The fuse: an IEE committee that first met in June 1942 wrote "Post War Building Study No. 11"
+  (January 1944), and the system was "introduced into the UK in 1947" (Malcolm Mullins, IET Wiring Matters, Spring
+  2006); a house was wired as a ring, one loop of cable on "one 30 amp fuse" where nine 15 A fuses had been (a 1957
+  Ministry of Works pamphlet quoted by the IET; "32 A circuit breakers" today, WorldStandards), so "each plug
+  requires a fuse, rated to protect the flexible cord attached to the plug" (museum): "a 3 A cartridge fuse" for a
+  phone charger, "13 amp" for heavy appliances "such as coffee makers" (WorldStandards, updated Nov 8 2025). The
+  sleeves: "From 1984 line and neutral pins must have insulating sleeves", "to minimize the risk of a shock when
+  pushing the plug in" (museum); "The 9-mm long insulated sleeves prevent accidental contact with a bare connector
+  while the plug is partially inserted" (WorldStandards). For Kef Tenbeni: "The Saudi standard No. 2203 relies on
+  the British standard BS 1363", and Council of Ministers Resolution No. 425 of 1431 H (2010) moved homes from
+  "(127/220V) to (230/400V)" "in order to reduce dangers arising from duplicating voltages", over "a 10-year
+  introductory period" (SASO, page modified Jun 22 2021); Type G is "mainly used in the United Kingdom, Ireland,
+  Cyprus, Malta, Malaysia, Singapore, Hong Kong and the Arabian Peninsula" (WorldStandards). Build-It use (our
+  reading): hook "The long pin on this plug opens the socket for the other two." (12 words); break1, a socket is two
+  live holes at a child's height: how do you make a hole only a plug can open?; fix, shutters close both holes and
+  only the long pin, which goes in first, slides them aside; break, after the war a whole house hung on one loop of
+  cable with one 30-amp fuse, far too big to save a lamp's thin cord; fix, a small fuse inside every plug, sized for
+  its own cord: 3 amps for a phone charger, 13 for a coffee maker; break, a plug pulled halfway out leaves bare metal
+  at your fingertips; fix, since 1984 the two power pins wear plastic sleeves, 9 mm long, so only their tips are
+  bare; reveal, no long pin, no way in: the shutters stay shut for anything but a plug; stat "1947" (or "13 A", or
+  "9 MM"); tag one light line (on the floor it lands pins up: "a perfect caltrop" in WorldStandards' words, "the
+  perfect household booby trap" in Drax's; ours to phrase). A made-up white plug and socket, no brand names or
+  logos, hands only; never a child's hand at a socket and never a pin, key or hairpin pushed into one (nothing a
+  child could copy). The copper story is disputed: Science Focus has Britain "facing a chronic copper shortage"
+  (Gareth Mitchell, Feb 5 2010, upd. Jul 12 2023) and Drax "Copper was short in supply during World War Two", but
+  the museum says "ring wiring was not driven by copper shortage" and the IET writes of "a massive shortage of raw
+  materials" and a ring about 25% cheaper, so a script says "materials were short after the war" or leaves the why
+  out. The 1984 date is the museum's alone. "One of the safest plugs in the world" is the sites' opinion
+  (WorldStandards: "among the safest"; Mullins: "cannot be equalled"), so a script says "often called" or nothing.
+  No page names the Gulf countries one by one, so the Arabic names Saudi Arabia (SASO) and otherwise says "the
+  Arabian Peninsula"; SASO's page pairs 23/2/2010 with 03/09/1431H, which are not the same day, so a script dates the
+  change "2010" only.
+  [Museum of Plugs and Sockets, BS 1363](https://plugsocketmuseum.nl/British1.html),
+  [Museum of Plugs and Sockets, ring circuits](https://plugsocketmuseum.nl/RadialRingCircuit.html),
+  [IET Wiring Matters, Spring 2006](https://electrical.theiet.org/media/1688/the-origin-of-the-bs-1363-plug-and-socket-outlet-system.pdf),
+  [Drax](https://drax.com/?p=11219),
+  [Science Focus, Feb 5 2010](https://www.sciencefocus.com/science/why-are-uk-plugs-different/),
+  [WorldStandards, Type G](https://www.worldstandards.eu/electricity/plugs-and-sockets/G/),
+  [SASO, plugs and sockets campaign](https://saso.gov.sa/en/consumer_awareness/awareness_campaigns/plugs_and_sockets_campaign/pages/campagine_about.aspx)
+- A new money build, "Why does your bank card have a black stripe?" (the magnetic stripe; no magnetic stripe, swipe
+  or Parry in LINEUP or these notes; 129's tap to pay is the same card's newest trick, so the two can sit together).
+  Before it, a shop used a "tiny printing press to record raised letters and numbers from a card onto a form ...
+  with carbon copies" (IBM, "The magnetic stripe", page of Nov 10 2025). The stripe holds "tiny iron-based components
+  whose magnetism can be modified and used to store information" (IBM): iron oxide in three tracks "0.28 cm wide",
+  the first with the account number "(19 digits)" and the name "(26 alphanumeric characters)" (Jerome Svigals, IEEE
+  Spectrum, May 30 2012). The iron: IBM's Forrest Parry "had trouble finding a reliable way to attach the stripe to
+  the card", and "his wife ... suggested that he use the iron to melt the stripe onto the card. It worked" (IBM,
+  "early 1960s"; Mastercard: "her flat iron"); IEEE tells it as a binder that "when heated would melt and attach the
+  iron oxide to the plastic card". The first swipes: "In January 1970, American Express issued 250 000 mag-stripe
+  cards" to Chicago-area customers, read by American Airlines' ticket machines at O'Hare (IEEE); the airline did not
+  take it up "because of a recession" (historyofinformation, upd. Oct 24 2026); it was "adopted as a US standard in
+  1969 and as an international standard two years later" (IBM). The weakness: "Counterfeiters can use a card
+  skimmer to make a magnetic copy of a card swiped through it and then transfer that information to a blank card"
+  (IEEE); the stripe carries "static data", while chip cards "encrypt cardholder data" (IBM). The end (Vicki Hyman,
+  Mastercard, Aug 12 2021, upd. Aug 26 2026): new Mastercard cards "were not required to have a stripe in most
+  markets starting in 2024", US banks not "starting in 2027", "By 2029, no new Mastercard credit or debit cards will
+  be issued with a magnetic stripe" and "By 2033, no Mastercard credit and debit cards will have magnetic stripes";
+  chips ran "97.8% of face-to-face card transactions globally" at the end of 2025 (EMVCo, via Mastercard); "Prepaid
+  cards in the U.S. and Canada are currently exempt". Build-It use (our reading): hook "The first card stripe was
+  stuck on with a clothes iron." (11 words); break1, a shop copied your card by pressing its raised numbers onto
+  carbon paper, and no machine could read it: how does a machine read a card by itself?; fix, a strip of iron grains
+  magnetised into the numbers, like the tape in a cassette; break, the strip would not stay on the plastic; fix, his
+  wife's idea: iron it on; break, every bank and airline has to read the same stripe; fix, three tracks, the first
+  with up to 19 digits and your name, a US standard in 1969 and a world one two years later; break, a skimmer copies
+  the stripe to a blank card in one swipe; fix, the chip, which encrypts what it sends instead of keeping it written
+  on a stripe; reveal, a machine reads it in one swipe: January 1970, 250,000 cards at Chicago's airport; stat "1970"
+  (or "250,000"); the closer can add that the stripe is leaving, by 2033 on Mastercard cards; tag one light line
+  (wiping the card on your shirt before the third swipe; ours). A made-up card, no bank or network logos, no real
+  numbers; hands only, no faces. IBM says the first card was for "CIA officials", so a script says "an ID badge" and
+  names no agency; the wife's name is not on the pages read, so a script says "his wife"; IBM says it "didn't patent"
+  the card and historyofinformation says "IBM patented the technology", so a script says neither; IEEE's 2012
+  forecast that the stripe "will fade away" over "the next few years" was early (IBM, 2025: "demand for magnetic
+  stripe cards remains strong"), so the end is told only with Mastercard's own dates, for Mastercard.
+  [IBM, The magnetic stripe](https://www.ibm.com/history/magnetic-stripe),
+  [IEEE Spectrum, May 30 2012](https://spectrum.ieee.org/the-long-life-and-imminent-death-of-the-magstripe-card),
+  [historyofinformation](https://www.historyofinformation.com/detail.php?id=2318),
+  [Mastercard, Aug 12 2021, upd. Aug 26 2026](https://www.mastercard.com/news/perspectives/2021/magnetic-stripe/)
+
+Trends (new to these notes)
+- "Scrolling Science: Understanding how Audiences Engage with Short Science Videos on Social Media" (Edite
+  Felgueiras, University of Porto, a conference paper of May 25 2026, not peer reviewed): a PRISMA review of studies
+  from 2019 to 2024, "29 high-quality studies were included in the final synthesis"; storytelling, humour and
+  animation "significantly enhance viewer retention and engagement", and the platforms keep "prioritising videos
+  that generate high interaction metrics such as likes, comments, and shares". Our reading: it backs v4's story
+  order (a problem, then its fix) and its one light tag line; no reason to add jokes inside the explanation.
+  [Sciforum, May 25 2026](https://sciforum.net/paper/31204)
+- YouTube's "Edit with AI" for Shorts "identifies the strongest clips, and assembles a draft Short automatically",
+  next to a beat-sync tool "taking the headache out of manual syncing" (Gadget Hacks, Jun 25 2026; the Jun 26 player
+  changes are here already). Nothing for us, since our builds are cut by code; noted so a later run does not chase it.
+  [Gadget Hacks, Jun 25 2026](https://android.gadgethacks.com/news/youtube-shorts-new-features-whats-live-limited-and-changing-for-creators/)
+
+Free sources (new to these notes; nothing free to act on)
+- The November 2026 release tracker ("Updated November 30, 2026"; about 40,000 of 64,000 characters read): AMD's
+  Nitro-P text-to-image of Nov 20 ("AMD says it is releasing the model weights and training code"), Microsoft's
+  MAI-Image-2.7-Flash of Nov 17 ("in public preview on Microsoft Foundry"), SenseTime's SenseNova U1.6 of Nov 24 and
+  Sand AI's MAGI-2 video of Nov 24 ("public weights are planned for a later release"; its preview needed eight
+  Hopper GPUs, per these notes); no "free tier", "free credits" or "unlimited" wording in the part read. Open weights
+  still need a GPU that neither this workspace nor GitHub's runners have, so pictures stay on Higgsfield's unlimited
+  website models until Jan 13 2027.
+  [nocode.mba, AI Models Released in November 2026](https://www.nocode.mba/ai-release-tracker/2026/11)
+
+Checked, nothing new
+- Year on TikTok 2026 is not out (2025's came on Dec 5 2025); the weekly sound lists (Buffer, SocialPilot, Virlo,
+  tokchart, vidIQ) gave pages already here; YouTube's Jun 25 2026 Shorts post (Clear Screen, 2x speed, the dislike
+  button retired) is here already, and TechCrunch's Shorts features are from Jul 11 2024; VideoGen's Model 1 credits
+  (Oct 20) and Public Domain Day 2027 are here already; the "free unlimited image generator" lists gave nothing new.
+  No new free video window: pictures only, on the website with the Unlimited switch; no video jobs.
+
+Not read
+- Intertek's "SASO Implements Standard 2203:2015" (a client error), the second half of the release tracker (its
+  entries 49-74 came only as a summary, unverified: Gemini Omni 1.2 Flash, Seedream 5.5, MiniMax-H3-Image, Images
+  2.6, P-H3-Image) and the Computer History Museum's "2000: Portable Personal Storage Devices" (title only).
