@@ -9977,3 +9977,131 @@ Not read
 - For a later run: for airplane mode, the FCC's own words on why a phone in the air troubles the networks below, and
   a second source for the battery drain; for goal-line technology, the accuracy FIFA's tests ask for and the cameras'
   frame rate.
+
+## 2026-11-29 20:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule, and the two gaps the 19:00 entry left; five web-fetch agents read
+24 of the 28 pages they were given)
+- A new everyday build for the cars topic, anti-lock brakes (not in LINEUP or episodes.yml; cover question "Why does
+  the brake pedal shake when you slam on the brakes?"). What it is for: "You'll stop faster, and you'll be able to
+  steer while you stop" (HowStuffWorks, "How Anti-Lock Brakes Work", undated); "your car maintains directional control
+  around hazards" (a US government consumer sheet, "Antilock Brake Systems (ABS)", in the govdocs1 corpus, undated).
+  The parts: "Speed sensors", "Pump", "Valves", "Controller"; "The controller is a computer in the car. It watches the
+  speed sensors and controls the valves"; "when a valve reduces the pressure in a line, the pump is there to get the
+  pressure back up"; "Some ABS systems can cycle up to 15 times per second" (HowStuffWorks). The shake: "you will feel
+  a pulsing in the brake pedal", which "comes from the rapid opening and closing of the valves" (HowStuffWorks); "The
+  valves in the ABS unit may make a grinding, scraping or buzzing noise" (the government sheet). What to do: "Continue
+  to apply firm pressure and steer", "Do not take your foot off the brake pedal", "Practice NOT pumping the brake" (the
+  sheet). The catch: "On very soft surfaces, such as gravel or unpacked snow, ABS may actually lengthen stopping
+  distances", though it "may shorten stopping distances on wet or slippery roads" (the sheet). History: planes first,
+  "Dunlop introduced its Maxaret ABS system in 1952" (Jalopnik, Logan K. Carter, Oct 26 2026), a system that "could
+  reduce stopping distances by 30 per cent" (PistonHeads, Lewis Kingston, Jan 22 2018); the first production car to
+  offer it was the Jensen FF of 1966 (both pages); 1978 brought "the first four-wheel multi-channel anti-lock brake
+  system to use digital microelectronics" (Jalopnik, on the Mercedes S-Class; Motor1, undated, the same);
+  "European officials made ABS mandatory on all new cars in 2004" (Digital Trends, Ronan Glon, Jul 11 2019). The pages
+  disagree on the FF's last year and on whether the 1978 system was an option or standard, and the US year both give
+  (2013) is tied by Jalopnik to FMVSS 126, which is the stability-control standard (our note), so a script gives 1952,
+  1978 and Europe's 2004 only, with no car maker or model. Build-It use (our reading): stamp on the brakes and the
+  wheels lock, and a skidding tyre cannot steer (problem); a sensor on every wheel watches how fast it turns (fix); one
+  wheel is about to lock (break); a computer opens a valve and lets that one brake off for a split second (fix); now
+  the car would not stop (break); a pump pushes the pressure straight back, again and again, up to about 15 times a
+  second (fix); the pedal shakes and buzzes and drivers lift off in fright (break); press hard, hold it and steer
+  (fix); reveal: it is there so you can steer round the danger, and on gravel or fresh snow it can even stop later;
+  stat "15 TIMES A SECOND".
+  [HowStuffWorks, anti-lock brakes](https://science.howstuffworks.com/anti-lock-brake.htm),
+  [Antilock Brake Systems (ABS), govdocs1](https://corpora.tika.apache.org/base/docs/govdocs1/144/144771.html),
+  [Motor1](https://www.motor1.com/news/801786/anti-lock-brakes-explained/),
+  [Jalopnik, Oct 26 2026](https://www.jalopnik.com/2293691/anti-lock-brakes-abs-airplanes-1940s-production-cars-1960s-jensen-ff/),
+  [Digital Trends, Jul 11 2019](https://digitaltrends.com/cars/the-history-of-abs-brakes-from-airplanes-to-cars),
+  [PistonHeads, Jan 22 2018](https://www.pistonheads.com/news/general/ph-origins-anti-lock-brakes/37433)
+- A new everyday build for the planes topic, the pressurized cabin, told from "Why do your ears pop on a plane?" (not
+  in LINEUP; it could follow 119, the round windows, or pair with the 18:00 entry's window-hole idea). The air: the
+  plane "uses some of the excess air that's pulled in by the compressors in its jet engines", which "is cooled, and
+  then pumped into the cabin" (HowStuffWorks, "How Are Airplane Cabins Pressurized?", Patrick J. Kiger, undated); the
+  Boeing 787 uses "electrically powered compressors rather than engine bleed air" (Airways, Meelad Aslam, Jul 9 2025).
+  The valve: "An automatically regulated outflow valve then dumps excess pressure to ensure the cabin remains at the
+  target pressure" (Flightradar24's "Bleed air" explainer, undated); the outflow valves are "located in the aft
+  fuselage, where they automatically open and close in response to the cabin pressure controllers" (Airways). The
+  level: the US rule asks for "a cabin pressure altitude of not more than 8,000 feet under normal operating
+  conditions" (14 CFR 25.841 on Cornell LII; latest amendment Jul 11 2023); "at a cruising altitude of 36,000 feet
+  (10,973 meters), most commercial jets simulate the air pressure at an elevation of 8,000 feet", the 787 "the
+  equivalent of air pressure at 6,000 feet" (HowStuffWorks), the A350 too (Airways); why not sea level: "Pressurizing
+  an aircraft too much could put its fuselage under too much stress from differential pressure" (HowStuffWorks).
+  Outside at cruise "approximately 3.5 psi at this altitude, compared to about 14.7 psi at sea level" (Airways), the
+  cabin "between approximately 11 and 12" psi (Flightradar24), which agrees with io9's "about 11 psi" (18:00 entry).
+  The pace: "A rate of pressure change, between 300 and 500 ft/min, is often selected" (Airways); "Airliners have to
+  be careful to pressurize gradually" (HowStuffWorks). The ear: "The eardrum separates the outer ear from the
+  air-filled middle ear" (Popular Science, Sarah Lindenfeld Hall, Jul 16 2025); the Eustachian tube is "a narrow tube
+  lined with membranes that connects the back of the nose to the middle ear" (TIME, Kate Samuelson, Aug 18 2017), and
+  it "responds by forcibly opening to equalize these pressures, creating that familiar 'popping' sound" (PopSci). The
+  way down is the hard part: "When the airplane descends, the pressure in the cabin increases", and "If the eustachian
+  tube won't open as the cabin pressure is increasing during descent, the middle ear pressure starts to drop" (HuffPost
+  UK, quoting Dr Bradley B. Block, undated); with a cold the bottom of the tube "can become irritated or inflamed"
+  (PopSci). What helps: "swallowing or chewing gum"; "babies often cry on takeoff and landing because they don't know
+  to chew or swallow" (Indiana Public Media, A Moment of Science, Sep 6 2024); "sucking on a pacifier or feeding during
+  takeoff and landing can help" (PopSci); yawning (TIME). TIME gives the nose-pinch blow with a caution and Mental
+  Floss (Sean Hutchinson, Nov 15 2012) says "it may cause barotrauma", so a script leaves it and any medicine out.
+  Build-It use (our reading): at 36,000 feet the air is far too thin (problem); take air from the engines'
+  compressors, cool it and pump it in (fix); the cabin would swell like a balloon (break); a valve at the back lets air
+  out to hold the pressure (fix); sea-level pressure would strain the hull (break); hold it like a mountain town, 8,000
+  feet at most, 6,000 on the newest jets (fix); every change pushes on your eardrums (break); change it slowly, a few
+  hundred feet a minute (fix); reveal: your ear has its own valve, a tube to your nose, and a swallow opens it: that is
+  the pop; tag: a baby's bottle on landing. Stat "8,000 FEET". No airline or plane maker on screen.
+  [Cornell LII, 14 CFR 25.841](https://www.law.cornell.edu/cfr/text/14/25.841),
+  [HowStuffWorks, cabins](https://science.howstuffworks.com/transport/flight/modern/question15.htm),
+  [Flightradar24, Bleed air](https://www.flightradar24.com/blog/aviation-explainer-series/bleed-air/),
+  [Airways, Jul 9 2025](https://airwaysmag.com/new-post/how-aircraft-pressurization-systems),
+  [TIME, Aug 18 2017](https://time.com/4901296/why-do-your-ears-pop-on-airplanes/),
+  [Popular Science, Jul 16 2025](https://www.popsci.com/science/why-do-ears-pop-on-plane/),
+  [Indiana Public Media, Sep 6 2024](https://www.ipm.org/show/amomentofscience/2024-09-06/what-makes-our-ears-pop),
+  [HuffPost UK](https://huffingtonpost.co.uk/entry/so-thats-why-your-ears-pop-on-airplanes_uk_64ae7874e4b02fb0e6fc0bf3),
+  [Mental Floss, Nov 15 2012](https://www.mentalfloss.com/science/biology/why-do-our-ears-pop-when-we-ride-airplanes)
+- For goal-line technology (19:00 entry), its two gaps. Accuracy: "GoalControl claims an accuracy of plus-or-minus 5
+  millimeters, well under FIFA's minimum requirement of plus or minus 3 centimeters" (VOA, Rosanne Skirble, Jun 12
+  2013), yet in 2010 IFAB "had stipulated that the technology must be accurate to within 5mm" (WIPO Magazine, Aug
+  2010); The Conversation (no date shown) has "a margin of error of five millimetres" and Hawk-Eye's own figure is 3.6
+  mm (IEEE Spectrum, Willie D. Jones, Aug 31 2011). The pages disagree on the rule, so a script says "accurate to about
+  half a centimetre", as a maker's figure. Frame rate: "The GoalControl system uses 14 high-speed cameras (seven for
+  each goal). These cameras film at 500 frames per second" (The Conversation); "The cameras will record 500 images per
+  seconds" (CBS San Francisco, AP, Jun 9 2014); Hawk-Eye's cameras "operate at 500 frames per second" (WIPO 2010). The
+  hidden ball: Hawk-Eye works by "triangulation", and "As long as the ball is 25 percent visible, Hawk-Eye can track
+  it" (WIPO 2010). The cost: "FIFA says it's confidential" (AP, 2014). All five pages date from 2010-2014, before the
+  systems in use now, so a script puts these in the past ("the cameras of 2014 took 500 pictures a second"); stat line
+  "500 PICTURES A SECOND".
+  [VOA, Jun 12 2013](https://www.voanews.com/a/goal-line-technology-debuts-in-world-soccer/1680442.html),
+  [WIPO Magazine, Aug 2010](https://www.wipo.int/web/wipo-magazine/articles/goal-line-technology-getting-it-right-37357),
+  [The Conversation](https://theconversation.com/explainer-goal-line-technology-and-the-world-cup-28036),
+  [CBS San Francisco (AP), Jun 9 2014](https://www.cbsnews.com/sanfrancisco/news/new-technology-to-end-debate-over-close-calls-on-goal-line-during-world-cup-soccer-camera-network-cost/),
+  [IEEE Spectrum, Aug 31 2011](https://spectrum.ieee.org/will-soccerball-tracking-ever-reach-its-goal)
+- For airplane mode (19:00 entry), its two gaps. The FCC's own fact sheets in the UNT web archive (the 2009 and 2012
+  PDFs) came back as the archive's frame only, so the FCC's words are still second-hand: the rule was "adopted more
+  than 20 years ago to protect against radio interference to cellphone networks on the ground" (Travel + Leisure in
+  Fortune, Dec 19 2016, quoting the FCC's site), as "your cell phone signal bounces off multiple towers and sends out a
+  stronger signal", which "might congest the networks on the ground" (the same); in a moving plane phones would be
+  "pinging different cell towers" (AFAR, Billie Cohen, Aug 28 2026, after a Penn State professor). The battery: no
+  page read backs AeroCorner's drain line (AFAR has only "Phones use less power when in airplane mode and that means
+  longer battery life"), so a script leaves the battery out. The risk: "almost no direct evidence of cell phones or
+  other electronic devices interfering with aircraft systems" (Live Science, Jeremy Hsu, no date shown); "there has
+  never been a case of a cell phone causing a plane to crash" (Fortune, 2016); "These emissions could cause
+  fluctuations in navigation readouts" (Scientific American's blog, Larry Greenemeier, an editor's note of Dec 22 2011).
+  [Fortune (Travel + Leisure), Dec 19 2016](https://fortune.com/2016/12/19/cell-phone-turned-off-airplane/),
+  [AFAR, Aug 28 2026](https://www.afar.com/magazine/what-does-airplane-mode-do-and-why-do-you-need-to-use-it),
+  [Live Science](https://www.livescience.com/5947-real-reason-cell-phone-banned-airlines.html),
+  [Scientific American](https://www.scientificamerican.com/blog/observations/10-facts-about-portable-electronics-and-airplanes/)
+
+Checked, nothing new
+- Free sources: the free and unlimited AI video searches gave pages already here (Higgsfield's "free unlimited AI video
+  generation 2026" blog, invideo's offers page, Dreamina's recurring-credits lists, Scrimba, Atlas Cloud, tech.co,
+  pctechmag); no new free video window. The rule stands: pictures only, on the website with the Unlimited switch; no
+  video jobs from Nov 29.
+- Trends: the YouTube searches gave the Made on YouTube 2026 pages and last year's year-end lists (the 2025 recap came
+  on Dec 2 2025, here), so the 2026 lists may come this week; the Reels and TikTok search gave Instagram's 90-minute
+  "Features" test and stackinfluence's November news; the science-explainer search gave TheWrap's STEM column, Dazed's
+  "explainer epidemic", fluxnote and Virlo (all here).
+
+Not read
+- Wikipedia's "Anti-lock braking system" and "Cabin pressurization" pages (the reader needed a permission nobody was
+  there to give). Seen as titles only: podcastvideos.com's "YouTube's 2026 trends: formats creators can make their
+  own", Epidemic Sound's "YouTube trends 2026" predictions.
+- For a later run: for the ABS idea, a regulator's page for Europe's 2004 rule and a maker's figure for the pulse rate;
+  for the cabin idea, a plane maker's page on the 6,000 ft cabin and the outflow valve.
