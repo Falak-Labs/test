@@ -11392,15 +11392,29 @@ Checked, nothing new
   pages) are here; no December video window.
 - Cyber Monday (today): the AI-video deal pages the search gave (Pixazo and BytePlus's free Seedance and Seedream
   toolkit, zplatform, Mootion, Pixara, DIYAI, Cybernews, invideo) are here; new as a title only: GlobalGPT's "Best AI
-  Video Generator Cyber Monday Deals 2026" (not read).
+  Video Generator Cyber Monday Deals 2026" (read in the follow-ups below).
 - Trends: the TikTok trend pages (Gelato, Kapwing, NewEngen, SocialBee, Later, Unum's weekly report, TikTok Next
   2026), TikTok's bulletin boards and One Pay, Made on YouTube 2026, and Instagram's Features, 90-minute test,
   reference reels and Edits pages are here. Science explainers: Physics Today, Dazed, PsyPost, TheWrap, JCOM's TikTok
-  accuracy study and PaperTok are here; new as titles only (not read): Facts a Day's "Short viral videos are turning
-  complex physics into snack-sized lessons for millions", a Columbia Teachers College working paper on explainer
-  videos (Billy Collins), a Leiden thesis (2025-2026).
+  accuracy study and PaperTok are here; new as titles: Facts a Day's "Short viral videos are turning complex physics
+  into snack-sized lessons for millions" and a Columbia Teachers College working paper on explainer videos (Billy
+  Collins), both read in the follow-ups below, and a Leiden thesis (2025-2026, not read).
 - Open video models: MiniMax H3, LTX-2.5 and Wan 3.0 are here. Images: OpenAI's Images 2.6 is GPT Image 2.6, which
   Higgsfield already gives unlimited.
+
+Follow-ups (about 06:06; one more web-fetch agent read 3 of 3 pages, one only in part)
+- The new titles above, read: Facts a Day's page (Mar 2026) shows two paragraphs and hides the rest behind its app,
+  with no study or numbers; GlobalGPT's "Cyber Monday Deals 2026" is a 2025 article refreshed on Aug 7 2026 whose
+  newest check is "August 5, 2026", so it shows no offer that runs now; the Columbia Teachers College working paper
+  (Billy Collins, "Expanding Possibilities: Explainer Videos in Social Science Communication", © 2026) calls the genre
+  "often short, between one to five minutes in length", says "short documentary and animation were the most popular
+  genres" (after Munoz et al. 2016), and cites a 2021 study where explainer videos "improved their test scores by
+  21%" against 13% for photos and text, a gap its authors did not call significant. Nothing to change: v4's cartoon
+  builds already sit in the animation genre, and the calm voice is the owner's choice, whatever the paper says of
+  voiceovers that are "often informal, fast spoken".
+  [Facts a Day, Mar 2026](https://factsaday.com/en/fact/3364/short-viral-videos-are-turning-complex-physics-into-snack-sized-lessons-for),
+  [GlobalGPT, upd. Aug 7 2026](https://www.glbgpt.com/hub/best-ai-video-generator-cyber-monday-deals-2025/),
+  [Columbia TC Digital Futures Institute](https://www.tc.columbia.edu/digitalfuturesinstitute/dfi-working-papers/explainer-videos/)
 
 Not read
 - ANSI's blog on tyre colour (the fetch failed); a spare text copy of Wang's paper (not needed). Still open: the year
