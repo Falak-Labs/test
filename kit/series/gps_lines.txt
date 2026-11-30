@@ -1,0 +1,14 @@
+Your phone finds you by listening to clocks in space.
+It never sends them a thing. So how does it know where you are?
+About thirty satellites circle Earth, each sending the exact time from its atomic clock.
+But the phone needs distances, and there's no tape measure to space.
+So it checks how late each time signal arrives. Signals travel at light speed, so late means far.
+One distance isn't a place. You could be anywhere on a giant circle.
+So it uses more satellites. Where their circles cross is where you are.
+But your phone's clock is cheap. A millionth of a second off puts you 300 metres away.
+So a fourth satellite helps it fix its own clock.
+Follow along, because next we are building a golf ball, dimples and all.
+It times the signals. Each delay gives a distance, and four distances meet at one spot: you.
+Up there, clocks tick a little fast, as Einstein said. Uncorrected, maps would drift about ten kilometres a day.
+And congrats, you just built GPS yourself.
+All those satellites and Einstein's math, and you still spin around to see which way to walk.
