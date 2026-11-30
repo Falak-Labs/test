@@ -3392,3 +3392,9 @@ reason said, the look-3 picture, the topics.
   commits, succeeded): no posting run, so state/ep124-126.json have no targets yet. The six English Instagram + TikTok
   targets wait for room in the 10-post queue (the evening run's push adds 122-125 once 115-117 and sm09 are out; 126
   follows); Arabic held; YouTube held for Studio (the main chat). Check-in trig_01DXJ6XDutesstHDGj6Wz8hh at 06:30Z Dec 2.
+
+## Nov 30 2026, 21:00 Casablanca: STYLE v4 + ARABIC DIALECT ARE FINAL; MODEL = SONNET 5.5
+Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل الجديد لكل الفيديوهات القادمه. استخدم Sonnet 5.5 لكل الفيديوهات").
+1. Every new video (builds, 4-minute show, Higgsfield runner) follows STYLE v4 and the Nov 30 Arabic rule (Mansour's white Saudi dialect, easy words, no fusha). Run tools/check_plain.py before pushing.
+2. The scheduled production tasks (midday, evening, show, footage runner) now run on claude-sonnet-5-5. Where a task prompt says "Claude Opus 5.5" in commit trailers, use "Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" instead.
+3. Schedule unchanged: six builds a day (midday 11:23 PT makes the first three, evening 18:37 PT the last three), show 13:17 PT, YouTube desk rounds 16:45 and 21:30 PT.
