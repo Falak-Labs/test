@@ -11419,3 +11419,101 @@ Follow-ups (about 06:02; one more web-fetch agent read 3 of 3 pages, one only in
 Not read
 - ANSI's blog on tyre colour (the fetch failed); a spare text copy of Wang's paper (not needed). Still open: the year
   and venue of Wang's paper (the PDF shows none) and PhoneArena's date.
+
+## 2026-11-30 07:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; three web-fetch agents read 12 of 17 pages, see "Not read")
+- A new phones build, "Why can't a photo of you unlock your phone?" (face unlock; no Face ID, dot projector, depth
+  map or face unlock in LINEUP or these notes; 125's touchscreen is another build). How it sees: by "projecting and
+  analyzing thousands of invisible dots to create a depth map of your face and also captures an infrared image"
+  (Apple Support, "About Face ID advanced technology", Sep 18 2026); on the first phone "over 30,000 infrared dots"
+  (Apple, "Face ID Security", Nov 2017); "A Dot Projector projects more than 30,000 invisible dots onto your face to
+  map its structure", "read by an infrared camera" (MacRumors, Juli Clover, Sep 13 2017). Why a photo fails: "Face ID
+  always requires depth information, which isn't found in print or 2D digital photographs" (Apple Support), and "An
+  additional neural network that's trained to spot and resist spoofing defends against attempts to unlock your phone
+  with photos or masks" (Apple, 2017); "Apple trained Face ID with hyperrealistic masks created by Hollywood studios"
+  (MacRumors). In the dark: the "Flood Illuminator", "an infrared light that illuminates your face in the dark"
+  (MacRumors); it works "indoors, outdoors, and even in total darkness" (Apple Support). Asleep: it is
+  "attention-aware" and "recognizes if your eyes are open" (Apple Support). Changes: it "automatically adapts to
+  changes in your appearance, such as wearing cosmetic makeup or growing facial hair" and works "with hats, scarves,
+  glasses, contact lenses, and many sunglasses" (Apple Support). Odds: "less than 1 in 1,000,000 with a single
+  enrolled appearance" (Apple Support), "approximately 1 in 1,000,000 (versus 1 in 50,000 for Touch ID)" (Apple,
+  2017), higher "for twins and siblings that look like you, and among children under the age of 13" (Apple Support).
+  Privacy: "Face ID data doesn't leave your device" (Apple Support). Build-It use (our reading): hook "Each time you
+  unlock your phone with your face, it covers you in thousands of invisible dots." (16 words); break1, to a normal
+  camera a photo of you looks just like you, so how does the phone tell your face from a picture of it?; fix, a tiny
+  projector sends out a grid of infrared dots, light our eyes cannot see, and a second camera reads where each one
+  lands: on a real face they curve over the nose and cheeks, which gives a map of depth, like feeling a face with your
+  fingers, while on a flat photo they lie flat; break, at night there is no light; fix, an invisible infrared lamp
+  lights the face; break, someone could hold your phone up to you while you sleep; fix, it checks that your eyes are
+  open and looking at it; break, faces change (a beard, glasses, a hat); fix, it updates its map of you little by
+  little; reveal, the chance that a stranger's face opens your phone is about one in a million, against one in 50,000
+  for a fingerprint, and the map never leaves the phone; stat "1 IN A MILLION"; tag one light line (unless you have an
+  identical twin: then keep a passcode, Apple's own caveat). The phone drawn plain, no logo or brand on screen; the
+  face a cartoon.
+  [Apple Support, Sep 18 2026](https://support.apple.com/en-us/102381),
+  [Apple, Face ID Security, Nov 2017](https://apple.com/business-docs/FaceID_Security_Guide.pdf),
+  [MacRumors, Sep 13 2017](https://www.macrumors.com/2017/09/13/how-iphone-x-face-id-works/)
+- A new money build, "Why are some banknotes made of plastic?" (polymer notes; no polymer or plastic note in LINEUP
+  or these notes; the coin-edge and coin-slot entries and the euro-bridges note are other subjects). The crime:
+  Australia's decimal notes came out in February 1966, and "by the end of the year the $10 banknote had been
+  counterfeited" (RBA Museum, "The Risk of Counterfeit"); "in less than a year quality forgeries of the $10 note
+  appeared" (CSIROpedia); "a team of amateurs" made fakes worth "almost A$800,000", though theirs had "no intaglio
+  printing, no watermark and no metal thread" (Tom Spurling and David Solomon, The Conversation, republished by
+  Swinburne, Nov 27 2014). The answer: the Governor "sought a long-term solution from Australia's scientific
+  community" (RBA Museum); "The research began in 1968 following a request from the Reserve Bank of Australia"
+  (CSIROpedia; seven scientists "met on April 1, 1968" and "By February 1972, CSIRO and the RBA had agreed to commence
+  a project", Swinburne; the RBA Museum says the Bank engaged CSIRO "By 1974", so a script says "more than ten years
+  of work"). Why a copier fails: "a clear plastic film as the substrate to replace traditional, fibrous paper" (RBA
+  Museum); "The presence of a clear area alone would force the forger to use plastic", and the optically variable
+  devices "could not be photographed and hence made it difficult to forge" (CSIROpedia). First and since: "Australia
+  issued a polymer $10 commemorative banknote in January 1988 to mark Australia's bicentenary", "The first polymer
+  series of Australian banknotes was issued between 1992 and 1996", and old notes "can be recycled at the end of their
+  useful life into a range of plastic products" (RBA Banknotes, "History of Banknotes"); "more durable than the
+  traditional 'rag notes'" and "less likely to carry dirt and disease", "in 22 countries worldwide" (Swinburne, 2014)
+  against "25 countries" by 2009 (CSIROpedia), so a script says "more than twenty countries"; "polymer banknotes last
+  2.5 times longer than paper money" (Esquire Middle East, Thomas Shambler, Oct 8 2020; no central-bank page read
+  gives a number). The Gulf angle for Kef Tenbeni: with a five-riyal note in October 2020, "Saudi Arabia has become
+  the first Arab country to make and circulate plastic banknotes" (Gulf News, Samir Salama, upd. Oct 6 2020); the
+  UAE's central bank "issued two new polymer banknotes in five and 10 dirham denominations" (Arab News, Apr 21 2022).
+  Build-It use (our reading): hook "Australia's new ten-dollar note of 1966 was being faked before the year was out."
+  (14 words); break1, a paper note is a flat printed picture, and as cameras and copiers got better so did the fakes:
+  how do you make money a camera cannot copy?; fix, print it on clear plastic film and leave a see-through window,
+  which no paper copy can have; break, a forger could still buy clear plastic; fix, a small picture in the window
+  that changes as you tilt it, which a camera cannot photograph; break, paper notes tear, get dirty and wear out, so
+  new ones must be printed all the time; fix, plastic lasts about two and a half times as long and is recycled at the
+  end; reveal, Australia's first plastic note in 1988 and all its notes by 1996, then more than twenty countries, and
+  in 2020 Saudi Arabia's five riyals, the first Arab plastic note; stat "1988" (or "2.5 TIMES LONGER"); tag one light
+  line (someone holding a note up to the light and seeing straight through it, then checking twice). Draw a made-up
+  note, not a real one (central banks' reproduction rules, as in the euro-bridges note), and no portraits.
+  [RBA Museum, The Risk of Counterfeit](https://museum.rba.gov.au/exhibitions/pocket-guides/the-reinvention-of-banknotes/the-risk-of-counterfeit.html),
+  [CSIROpedia, Polymer banknotes](https://csiropedia.csiro.au/polymer-banknotes/),
+  [Swinburne (The Conversation), Nov 27 2014](https://www.swinburne.edu.au/news/2014/11/proceeds-of-crime-how-polymer-banknotes-were-invented/),
+  [RBA Banknotes, History of Banknotes](https://www.banknotes.rba.gov.au/australias-banknotes/history),
+  [Gulf News, upd. Oct 6 2020](https://gulfnews.com/world/gulf/saudi/saudi-arabia-introduces-arab-worlds-first-plastic-banknote-1.74365230),
+  [Esquire Middle East, Oct 8 2020](https://www.esquireme.com/news/finance-why-saudi-arabia-now-uses-plastic-banknotes),
+  [Arab News, Apr 21 2022](https://www.arabnews.com/business/uae-launches-new-polymer-banknotes-in-a-sustainability-push-2067951)
+
+Free video, checked (one web-fetch agent; 2 of 4 pages had content)
+- Higgsfield's own "Is Higgsfield's Unlimited Plan a Good Deal?" ("Last updated: 11/6/2026", prices "checked on
+  November 2, 2026"): the year-long set is images ("365-day set of image models"); video "Unlimited comes as a 7-day
+  bonus on some plans and as Marketplace bundles on Seedance 2.0 and Kling 3.0"; the Marketplace sells "bundles from
+  $5 for 1, 7 or 14 days on Nano Banana Pro, Seedance 2.0, Kling 3.0, GPT Image 2", with "up to 15 seconds per
+  generation" and "one video generation at a time". New to these notes: the bundle prices and lengths. Our reading:
+  after Nov 28, unlimited video means a paid bundle (the owner's call; this runner never buys one), and nothing free
+  replaces it. Its sister page, "Which AI Video Platform Offers a Genuinely Unlimited Generation Plan?" ("Last
+  updated: 8/4/2026"), names older models ("Seedance 1.5 Pro, Wan 2.6, and Kling 2.6 on higher tiers"): out of date.
+  [Higgsfield, upd. Nov 6 2026](https://geo.higgsfield.ai/blog/higgsfields-unlimited-plan-good-deal),
+  [Higgsfield, upd. Aug 4 2026](https://geo.higgsfield.ai/blog/recommended/which-ai-video-platform-offers-a-genuinely-unlimited-generation-plan-27f4d5)
+
+Checked, nothing new
+- YouTube Shorts features this week: the search gave the Made on YouTube 2026 pages again (Sep 23, here).
+- RuntimeWire's "Higgsfield offers seven days of unlimited generation on four models" served a JSON manifest with
+  purchase and consent instructions instead of an article (not followed; the 7-day bonus is here from Higgsfield's own
+  page); a Notion guide, "How to Get Free Unlimited AI Video Generation on 20 Top Models 2026", shows nothing without
+  JavaScript.
+
+Not read
+- Wikipedia's Face ID page and Business Insider's infrared-camera test on Yahoo (both redirected and the second fetch
+  was blocked), so the depth camera's history before 2017 and any mask that fooled it stay unchecked; Ahram Online's
+  page on Egypt's polymer note (site error).
