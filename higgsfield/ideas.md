@@ -11613,3 +11613,105 @@ Not read
   CAA's GM1 SPA.LVO.100 (a login page), so the 75 m rests on Airbus's slides and Business Today, not on EASA's own
   text. Wikipedia's "less than one in a million" for autoland's failure rate came back as a fragment: check its
   sentence before a script uses it.
+
+## 2026-11-30 09:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; six web-fetch agents read 14 of 14 pages, Wikipedia's "Gorilla
+Glass" twice and only about 70% of it word for word)
+- A new phones build, "Why doesn't your phone screen shatter like a window?" (strengthened cover glass; no Gorilla,
+  Corning, Chemcor or ion exchange in LINEUP or these notes; 125's touchscreen is the other screen build, and the
+  windscreen idea of Nov 29 is laminated glass, another trick). Why glass breaks: "Glass will break from flaws on its
+  surface. These flaws will propagate when there is tension on the glass" (Corning, "How It Works: Strengthening
+  Glass", undated). The fix: the glass "soaks in a molten salt solution. Potassium ions in the solution migrate into
+  the glass surface, replacing the smaller sodium ions", and "These larger potassium ions create a compressive stress
+  layer that forms a tough surface" (Corning); the bath is "a molten alkaline potassium salt at a temperature of
+  approximately 400 °C (750 °F)" (Wikipedia, "Gorilla Glass"). The story: "Corning experimented with chemically
+  strengthened glass in 1960 as part of a "Project Muscle" initiative", sold as Chemcor and "used until the early
+  1990s", "notably in approximately 100 Dodge Dart and Plymouth Barracuda racing cars in 1968" (Wikipedia, which says
+  neither which windows nor why it stopped); Physics World adds windscreens, planes, drug vials and phone booths
+  (paraphrased). The first iPhone's prototype had "a plastic screen, which was mechanically strong but very easy to
+  scratch"; Steve Jobs's own got "tiny nicks" after the January 2007 unveiling, and the June launch had glass "just
+  five months later" (James McKenzie, Physics World, Jun 29 2022; Fortune says "within six months" and names Corning's
+  plant in Harrodsburg, Kentucky: Dave Smith, Oct 23 2025); "Gorilla Glass, first used on the original iPhone upon its
+  release in June 2007" (Wikipedia). Since then: early Gorilla Glass "about 1 mm thick", the seventh generation
+  "0.3–0.5 mm" (Physics World); "As of October 2017, Gorilla Glass was used in approximately five billion devices
+  worldwide" (Wikipedia; "nearly six billion" by a 2020 estimate, Physics World); Gorilla Armor 2 (January 2025)
+  "survived drops of up to 2.2 meters (7.2 ft) onto a surface replicating concrete" in "Corning's lab tests"
+  (Wikipedia). Build-It use (our reading): hook "Your phone's screen was soaked in melted salt at 400 degrees." (11
+  words); break1, glass breaks from tiny scratches on its skin, which open when it bends; fix, a bath of melted
+  potassium salt: big potassium atoms take the places of small sodium atoms, and the crowded skin squeezes every
+  scratch shut; break, months before the first iPhone went on sale its screen was plastic, and it scratched; fix,
+  Corning went back to its 1960s glass, once in race cars, and reworked it in time; break, phones got thinner and so
+  did the glass, from about 1 mm to under half that; fix, each new version is dropped onto rough, concrete-like
+  surfaces in the lab; reveal, five billion devices by 2017, and the newest glass survived 2.2 m drops in the lab;
+  stat "400 C" (or "2.2 M"); tag one light line (the phone lands face down and the whole room gasps; ours). The
+  sources disagree on the deadline (five or six months), so a script says "months"; the pages name no keys, so a
+  script says only that it scratched. A made-up phone, no logos or brand names in the pictures; hands only, no faces.
+  Fortune's line on what the Kentucky plant was first built for is left out on purpose (the no-wars rule).
+  [Corning, How It Works: Strengthening Glass](https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html),
+  [Wikipedia, Gorilla Glass](https://en.wikipedia.org/wiki/Gorilla_Glass),
+  [Physics World, Jun 29 2022](https://www.physicsworld.com/a/gorilla-glass-the-unsung-hero-of-the-smartphone/),
+  [Fortune, Oct 23 2025](https://fortune.com/2025/10/23/steve-jobs-pressured-corning-wendell-weeks-first-apple-iphone-screens-youre-afraid/)
+- A new cars build for the winter, "Why does the air conditioning clear a foggy windscreen, even in winter?" (no dew
+  point, defog or demist in LINEUP or these notes; the windscreen idea of Nov 29 is laminated glass, and 08:00's fog
+  is a plane's). Why the glass fogs: "Water will condense on a surface if the temperature of the surface is below the
+  dew point of the air next to that surface" (Tom, Physics Van Q&A, University of Illinois, Oct 22 2007); "Your
+  breath, damp clothing, wet floor mats, and the car's ventilation settings can all contribute" (Dan Mihalascu,
+  Motor1, Nov 15, year not shown); "The air in the car is fairly isolated from the outdoors" (Allison Bailes, Green
+  Building Advisor, Jan 23 2019). Why the A/C clears it: "The air conditioner dehumidifies air because water
+  condenses inside it" (Physics Van); "When defrost mode is activated, the vehicle automatically engages the A/C
+  system", then "The dehumidified air is warmed by the engine heat inside the heater core", and "Even in winter, the
+  A/C system is key to keeping your car windows fog-free" (Rohaan Sakrani, Jalopnik, Feb 21 2026); "Conditioned air
+  works best for defogging, even in winter, because it is drier", though it "increases your fuel consumption" (SAAQ,
+  Quebec's public auto insurer and road-safety agency, updated Jul 23 2026). Fresh air, not recirculation: "You want
+  the fresh air setting because cold air is dry air" (Bailes); turning recirculation off "will pull dry air in from
+  outside your vehicle instead of recirculating the humid air trapped inside" (Matt Hill, AAA Club Alliance, Oct 7
+  2021); "recirculation can be a problem because of moisture from breath" (Mike W., Physics Van, Jan 31 2012). In
+  deep cold, Bailes says in a reply under his article that the compressor is "locked out below a certain
+  temperature", so there the dry outside air does the work (our reading). Safety: fogged glass can be "unsafe... or
+  even illegal in some states" (AAA Club Alliance); "never drive off with a windshield or side windows so fogged up
+  that you can't see clearly" (Motor1). For Kef Tenbeni, a humid Gulf summer turns it round: with the A/C cold and
+  the air outside wet, "the fogging will occur on the exterior of your windshield rather than the inside"; "The
+  wipers may help", and "Lower the air conditioning to its least-cool setting" (Nissan USA parts blog, Mar 4 2022).
+  Build-It use (our reading): hook "On a cold morning, the fastest way to clear a foggy windscreen is the air
+  conditioning." (16 words); break1, you breathe and the glass turns white from the inside, because the water in your
+  breath lands on glass colder than the air's dew point; fix, warm air on the glass; break, recirculation keeps
+  blowing your own breath back at it; fix, fresh air, because cold air holds little water; break, wet coats and mats
+  keep adding water; fix, the A/C's cold coil pulls the water out of the air, it drips away under the car, and the
+  heater warms the dried air; reveal, that is why a car turns the A/C on by itself when you press defrost (Jalopnik),
+  even in winter (SAAQ); stat "95%" ("Your eyes process 95% of the information you need to make decisions", SAAQ);
+  tag one light line (the smiley face drawn on the glass last winter comes back with the fog; ours, no explanation in
+  the script). A made-up car, no badges or brand names; people only from behind, hands.
+  [Physics Van, University of Illinois](https://van.physics.illinois.edu/qa/listing.php?id=1511),
+  [Green Building Advisor, Jan 23 2019](https://greenbuildingadvisor.com/article/defogging-windshield-psychrometrics),
+  [Jalopnik, Feb 21 2026](https://www.jalopnik.com/2104200/car-defrost-air-conditioner-hvac),
+  [SAAQ, updated Jul 23 2026](https://saaq.gouv.qc.ca/en/road-safety/modes-transportation/automobile/maintenance-safety/air-conditioning),
+  [AAA Club Alliance, Oct 7 2021](https://cluballiance.aaa.com/the-extra-mile/advice/car/defog-your-vehicles-windows),
+  [Motor1](https://motor1.com/features/814937/why-car-windows-fog-up-when-not-raining/),
+  [Nissan USA parts blog, Mar 4 2022](https://parts.nissanusa.com/blog/defog-windshield-in-humidity)
+
+Free sources
+- Incompetech, Kevin MacLeod's music (new to these notes): "Licensed under Creative Commons: By Attribution 4.0",
+  credit "Title Kevin MacLeod (incompetech.com)", and "YouTube and Vimeo credits should be placed in the video
+  description" (FAQ); "Yes. Please use my music to make money on YouTube." (YouTube FAQ). The music is
+  "pre-registered" with Content ID, so a claim can come: add the credit, dispute it, and it is released "within 72
+  hours" (Content ID page). "Do I have to put the credit where people can see it? Yes."; nothing on TikTok or
+  Instagram, and "Is this music Copyright Free? No." Our reading: it fits the 4-minute show's long YouTube cut with
+  the credit in the description, not the daily Shorts that Buffer posts (a claim to dispute on every upload, a credit
+  in every caption); Build-It's own wind bed needs none of it.
+  [Incompetech FAQ](https://incompetech.com/music/royalty-free/faq.html),
+  [YouTube FAQ](https://incompetech.com/music/royalty-free/youtubeFAQ.html),
+  [Content ID](https://incompetech.com/music/royalty-free/youtube-contentid.html)
+
+Checked, nothing new
+- The trend searches gave pages already here: Metricool's YouTube trends, Kapwing's short-form numbers, Epidemic
+  Sound, Opus, Shortsync and Kineclip; Virlo's November page, SocialPilot, SocialBee and NewEngen for TikTok;
+  Instagram's 90-minute "Features" test and the Edits reference reels; Made on YouTube 2026 and the YPP bar of Feb 1
+  2027. Free AI video: Scrimba, Dreamina's lists, Atlas Cloud, invideo's 7-day Seedance, Picsart's Seedance page and
+  OpenArt; Higgsfield's Cyber Monday gave zplatform, dio.me, mydealz (expired), Pillitteri's 24-hour day and the 33-,
+  14- and 11-day posts. No new free video window: pictures only, on the website with the Unlimited switch; no video
+  jobs.
+
+Not read
+- Consumer Reports' defog pages (a membership wall in the results), and the titles-only trend lists from Klap,
+  ShortGenius and Gelato.
