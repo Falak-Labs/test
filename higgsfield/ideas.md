@@ -9635,3 +9635,93 @@ Not read
 - Wikipedia's T-10 parachute page (its redirect needed a permission nobody could give), AGARD 319 past about page 17,
   and OpenGameArt's two CC0 audio pages (qubodup's and rubberduck's: their robots rules block automated readers).
 - For a later run: the vent's size on a real cloth round canopy, and a second source for the 21 ft/s figure.
+
+## 2026-11-29 17:00 PT (hourly runner, cloud run)
+
+Builds (the two gaps the 16:00 entry left for 133, both closed, and one new everyday idea for the New Year window;
+six web-fetch agents read 23 of 25 pages, the two not read are at the end)
+- 133, the parachute's vent: its real size, and a second source for the fall rate, from the manual of the round
+  canopy the T-11 replaces, read word for word: "The apex vent is 20 inches in diameter and expands to 22 inches in
+  diameter when the canopy is inflated"; "Nominal diameter is 35 feet (measured 3 feet up from the skirt) and 24.5
+  feet at the skirt"; "Depending on the jumper's total weight and relative air density, the average rates of descent
+  [...] T-10C, 19 to 23 feet per second" (MCWP 3-15.7 / FM 57-220, "Static Line Parachuting Techniques and
+  Training", pp. 2-6 and 2-7, undated). The maker agrees: "Descent Rate: Avg. 22 ft/sec (6.7 m/s)", "Diameter
+  (nominal): 35 feet (10.7m)", "Inflated Diameter: 25.7 feet (7.8m)" (Mills Manufacturing's T-10 page, modified Nov 1
+  2018), and "the T-10 at an average of 22 feet per second" (Task & Purpose, Aug 9 2024). So the 16:00 entry's
+  21 ft/s sits inside the manual's range, and a script says "about 6 to 7 metres a second" (about 24 km/h). Our
+  arithmetic: a hole about half a metre across in a canopy more than ten metres wide (about 5 percent of the width,
+  about 0.2 percent of the cloth disc), and 19-23 ft/s lands like a jump off a wall 1.7-2.5 m high (v²/2g), so
+  "like jumping off a wall about two metres high". An engineers' rule from another kind of canopy: on a 65 ft
+  disc-gap-band parachute for NASA's Planetary Entry Parachute Program, "The area of the vent is equal to 0.5
+  percent of So" (the cloth's area), a vent 4.732 ft across (Schjeldahl design report, NTRS 19680010850, late 1960s,
+  year not legible). None of these pages says why the vent is there (the 14:00-16:00 entries have that). Keep
+  soldiers and any army framing off the screen.
+  [MCWP 3-15.7](https://www.marines.mil/portals/1/MCWP%203-15.7.pdf),
+  [Mills Manufacturing, T-10](https://www.millsmanufacturing.com/products/t-10-parachute/),
+  [Task & Purpose, Aug 9 2024](https://taskandpurpose.com/military-life/ride-to-work-parachutes/),
+  [NTRS 19680010850](https://ntrs.nasa.gov/api/citations/19680010850/downloads/19680010850.pdf)
+- A new everyday build for the New Year window (not in LINEUP; fits v4's TOPICS rule, since nearly everyone watches
+  fireworks on New Year's Eve; the cover question "How does a firework draw a heart in the sky?"). The shape is packed
+  in: "stars are arranged on a piece of cardboard in the desired configuration. If the stars are placed in a smiley
+  face pattern on the cardboard... they will explode into a smiley face in the sky", but "Spectators with the
+  cardboard lined up along their line of sight may only see a burst of light or stars", so "pyrotechnicians often set
+  off several at the same instant to ensure the shape can be seen from all angles" (HowStuffWorks, Karen
+  Kirkpatrick, undated). The stars "range in size from a pea to a golf ball", and "Creating perfect alphabet letters in
+  the sky is still a challenge" (AIP Inside Science, Karin Heineman, Jun 30 2017). The trip up: "A pouch of that black
+  powder called the lifting charge ignites at the base of the firework, sending the aerial shell rocketing out of the
+  tube", and a fuse runs to "a bursting or break charge that goes kablooie in a few seconds when the shell reaches a
+  desired height" (Live Science, "How Do Fireworks Work?", undated). The colours: "strontium [...] produces a red
+  flame; copper, blue; barium, green; and sodium for yellow" (Paul E. Smith, Purdue, The Conversation, undated).
+  Blue is the hard one: "It's by far the hardest color to produce [...] if your temperature gets too high, you lose
+  the color. You wash out the color" (John Conkling, American Pyrotechnics Association, NPR, Jul 4 2013); too hot
+  turns it "from blue to white" (PBS NOVA, undated); and "the evening sky is a shade of blue, which means that most
+  blues do not show up as well" (Smith). A tag: gold willow stars "go down almost to the ground before it goes out"
+  (Live Science). The pages disagree on the first fireworks (China "around 800 CE" in NOVA and The Conversation,
+  China or India "about 1,000 years ago" in HowStuffWorks, "the seventh century B.C.E." in Live Science), so a
+  script says only "more than a thousand years ago, in China". Build-It use (our reading): it has the break-and-fix
+  rhythm built in: a shell that bursts every way (the problem), stars laid out as a heart (fix), the heart seen
+  edge-on as a line (break), several fired at once (fix), a blue that turns white (break), copper in a flame just
+  hot enough (fix). Leave out HowStuffWorks's story of the first shaped fireworks (a homecoming for troops) and any
+  named city show or brand. Not found yet: a temperature for blue's limit, burst heights, a shell-size rule.
+  [HowStuffWorks, firework shapes](https://science.howstuffworks.com/innovation/everyday-innovations/firework-shapes.htm),
+  [AIP Inside Science, Jun 30 2017](https://www.aip.org/inside-science/firework-shapes-smiley-faces-hearts-and-stars-oh-my),
+  [Live Science, How do fireworks work](https://www.livescience.com/37894-how-do-fireworks-work.html),
+  [The Conversation](https://theconversation.com/red-white-but-rarely-blue-the-science-of-fireworks-colors-explained-119284),
+  [NPR, Jul 4 2013](https://www.npr.org/transcripts/198781855),
+  [PBS NOVA](https://www.pbs.org/wgbh/nova/article/fireworks-chemistry-colors)
+
+Platform notes
+- Shorts custom thumbnails, the size the Nov 28 note lacked: "YouTube recommends a 9:16 aspect ratio and a
+  resolution of 2160 x 3840 pixels", and "Custom thumbnails require a verified account" (Netinfluencer, Nov 27 2026,
+  on Neal Mohan's post of Nov 23). Creator Insider's video of Nov 27 (PPC Land, Nov 28 2026): the phone's Studio app
+  takes one now, "you can also now pick from a suggested frame from the short", "just keep all the important parts
+  inside that 2x3 sweet spot", "no AB testing for short thumbnails, at least for now"; PPC Land's reading is that
+  the picture works "on grids, shelves, search results and the Shorts tab of a channel page", not in the swiping
+  feed. Build-It use (our reading): the 1080x1920 BUILD #N cover has the right shape at half the recommended size;
+  if Studio shows it soft, render the cover at 2160x3840 for the YouTube desk. The main chat decides.
+  [Netinfluencer, Nov 27 2026](https://netinfluencer.com/youtube-opens-custom-shorts-thumbnails-to-all-creators),
+  [PPC Land, Nov 28 2026](https://ppc.land/youtube-lets-creators-add-shorts-thumbnails-from-their-phones)
+
+Checked, nothing new
+- Free sources: Bottle Rocket's Cyber Monday list (Nov 29 2026) has nothing free (Runway's new Max and Team plans
+  "also get three days of unlimited Kling 4.0 generations in Tool Mode", a paid perk); AIDeals' Cyber Monday page
+  (deals checked Nov 16-26) has nothing free for pictures or video; AI Video Bootcamp's free list (updated Apr 30
+  2026) and AITuber's own-product page (updated Sep 25 2026: "Is there a free unlimited AI video generator? No.")
+  name only tools already here; SimplyCodes' Higgsfield page says "No Higgsfield AI promo code is verified right
+  now", and a search for Higgsfield's Cyber Monday gave the expired "72h unlimited über MCP" deals already here. The
+  rule stands: the website with the Unlimited switch only.
+  [Bottle Rocket, Nov 29 2026](https://www.bottlerocketcontent.com/cyber-monday-2026-ai-filmmaking-deals-elevenlabs-artlist-runway-adobe-firefly-topaz-curious-refuge/),
+  [AIDeals](https://aideals.app/deals/cyber-monday),
+  [AI Video Bootcamp](https://aivideobootcamp.com/blog/free-ai-video-tools-2026/),
+  [AITuber](https://aituber.app/blog/unlimited-ai-video-generators/),
+  [SimplyCodes](https://simplycodes.com/store/higgsfield.ai)
+- Trends: this hour's TikTok searches gave the weekly pages already here (Virlo, NewEngen, Postdom's 23-29 Nov,
+  Epidemic Sound and others); TikTok's next trend report is not out (the 2026 one came on Jan 14 2026); GoPurplefish's
+  November YouTube list (Nov 17) has nothing after Nov 16.
+  [GoPurplefish, Nov 17 2026](https://gopurplefish.com/blog/youtube-updates-november-2026/)
+
+Not read
+- Mezha's "Short Series" article and APS News's "The showy science of fireworks" (June 2026): both sites refused
+  the reader.
+- For a later run: for the fireworks idea, a temperature for blue's limit and how high shells burst; for 133, a page
+  that gives a reason for the vent on a round jump canopy, if a script needs more than the 14:00-16:00 entries.
