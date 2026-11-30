@@ -11715,3 +11715,106 @@ Checked, nothing new
 Not read
 - Consumer Reports' defog pages (a membership wall in the results), and the titles-only trend lists from Klap,
   ShortGenius and Gelato.
+
+## 2026-11-30 10:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 20 pages, AIN's 2006 article came
+back as headline and deck only, DLR's video page has no transcript)
+- A new planes build, "Why do airplane wings bend so much?" (no wing bending, ultimate load or 1.5 factor in LINEUP
+  or these notes; 119's windows, 124's black box and today's lightning and fog-landing ideas are the other plane
+  stories). Why it bends: wings are "designed with flexibility to help absorb and soften some of the force"; a stiff
+  one would send "the force from turbulence ... straight to the cabin", and too much force "could break the wings
+  like an oak tree that snaps in high winds" (Chris Littlechild, SlashGear, Jul 28 2025); "the wings are built like
+  giant springs", and a 737's wing was measured moving "10 centimeters (nearly 4 inches)" about every 0.3 s in flight
+  (a WIRED writer, via Michele Debczak, Mental Floss, Nov 18 2015). "Most wings are made of aluminium alloys"; the
+  A350's and 787's are "about 50% composites" (Turbli, undated). The rule: "The structure must be able to support
+  limit loads without detrimental permanent deformation" and "ultimate loads without failure for at least 3 seconds"
+  (14 CFR 25.305); ultimate is the limit load times "a factor of safety of 1.5" (MiGFlug, quoting 25.303; Mental
+  Floss says "4 seconds", the rule says 3). The proof: Toulouse, February 2006, the A380's test wing, "the first set
+  of wings built", broke "between 1.45 and 1.5 times the limit load" after "a wing deflection of 7.4m (24.3ft)",
+  "within 3% of the 1.5 target, which shows the accuracy of the FEM" (Alain Garcia, FlightGlobal, Feb 16 2006); the
+  break came "in a place where it will only add a few kilos" if it needs strengthening (HeraldNet, Feb 22 2006). The 787's
+  tips rose "roughly 25 feet" in its test of Mar 28 2010 (Max Grünwald, MiGFlug, Nov 1 2026; "26 feet" per John Cox
+  in SlashGear). The 777's 1995 test proved "150% of the highest loads any airplane would encounter in service"
+  (Boeing); the viral "154 per cent" could not be traced to a primary Boeing or FAA document (MiGFlug), so a script
+  never says it. Build-It use (our reading): hook "Engineers bent the wing of the world's biggest airliner upward by
+  7.4 metres before it snapped." (16 words; 7.4 m is about a two-storey house); break1, on a bumpy flight the wing
+  bounces outside the window: why build a wing that bends?; fix, it works like a spring, soaking up a gust and
+  springing back, so the jolt never reaches your seat; a stiff wing passes on every bump and can snap like an oak in
+  a storm; break, bend too far and it stays bent or breaks; fix, the rule: spring back undamaged from the worst load
+  expected in service, and hold one and a half times that load for 3 seconds without breaking; break, no flight can
+  prove that; fix, a full-size wing is bent in a giant rig; break, in 2006 the giant's first test wing broke just
+  short of the target; fix, the computer had predicted it to within 3 percent (what changed afterwards is not on the
+  pages read, so a script stops there); reveal, wings bend so they do not break: a 787's tips rose about 25 feet in
+  its test; stat "1.5 TIMES" (or "7.4 M"); tag one light line (the wing waves at you on a bumpy flight, so you can
+  wave back; ours). A made-up jet, no airline or maker logos; no faces. Turbli's last wing break in service (1981) is
+  a crash: leave it out. Airways' Jul 20 2025 page puts the 787's "up to 25 feet" in flight, a test-rig number, so it
+  is not used.
+  [SlashGear, Jul 28 2025](https://www.slashgear.com/1921313/why-do-airplane-wings-bend-so-much-and-how-far-can-they-go-commercial-jet),
+  [Mental Floss, Nov 18 2015](https://mentalfloss.com/article/71375/science-behind-why-airplane-wings-wobble-turbulence),
+  [Turbli](https://turbli.com/blog/how-much-can-an-airplane-wing-bend/),
+  [14 CFR 25.305, Cornell LII](https://www.law.cornell.edu/cfr/text/14/25.305),
+  [MiGFlug, Nov 1 2026](https://migflug.com/afterburner/?p=30696032),
+  [FlightGlobal, Feb 16 2006](https://flightglobal.com/airbus-a380-test-wing-breaks-just-below-ultimate-load-target/65521.article),
+  [HeraldNet, Feb 22 2006](https://www.heraldnet.com/?p=357917),
+  [Boeing, 777 Quality Information](https://www.boeing.com/commercial/777/quality-information)
+- A new home build, "How do they get the stripes into toothpaste?" (no toothpaste in LINEUP, kit/series or these
+  notes). The myths: "The tube is divided with barriers preventing the mixing of stripes", but a tube cut open
+  "revealed only one interior chamber", and a rinsed Colgate tube showed "no such mechanism" at the nozzle (Haley
+  Weiss, Inside Science, Dec 10 2021). Today: the colours go in "the top", side by side, in sections that look "like
+  slices of pizza" (Inside Science); "the thickness and viscosity of toothpaste are key to keeping the stripes in
+  tact" (Colgate, January 2022); "Toothpaste is not as easy to mix as you'd think" (Sergio Leite, in Inside Science);
+  its viscosity "causes the product on the edges of the tube to be pushed down and out first", and squeezing the
+  middle "may look like you're mixing, but you're not really mixing"; ketchup and mayonnaise squeezed in one bag:
+  "they were unable to fully mix with one another" (Inside Science). The first striped tube: Leonard L. Marraffino's
+  "Striping dispenser", US 2,789,731, filed Jun 6 1955, granted Apr 23 1957: a hollow tube in the neck, the stripe
+  paste "charged into the head end ... around the hollow tube", the white filling "the balance", and on a squeeze
+  "the striping material is forced through the striping ports transversely into the stream of base material"
+  (Google Patents). The story (h2g2, May 16 2013, no sources given): the patent bought by Lever "from a New York
+  inventor in the late 1950s", "Around 1960 the new toothpaste 'Stripe' was introduced into the American market",
+  "Signal" in the UK and Europe in 1965, "8% market share in its second year", and "The stripes didn't come out
+  right in every third tube". Build-It use (our reading): hook "There is no wall inside a striped toothpaste tube."
+  (9 words); break1, three colours share one tube with nothing between them: so why don't they mix?; fix, 1955: the
+  colour sat in the neck around a little pipe, the white flowed up the pipe and a squeeze pushed the colour in
+  through holes in its side; break, the stripes did not always come out right (h2g2's "every third tube" is
+  unsourced, so a script says "not always"); fix, today the colours are filled in side by side like pizza slices, in
+  one chamber; break, then squeezing should stir them; fix, toothpaste is thick, so it slides out in one piece, the
+  outside first, like ketchup and mayonnaise that will not mix in a squeezed bag; reveal, no wall and no pipe:
+  thick paste and careful filling keep the stripes; stat "1 CHAMBER" (or "1955"); tag one light line (squeezing from
+  the middle still starts the family argument; ours). A made-up tube, no brand names or logos; hands only. The two
+  mechanisms belong to two eras (h2g2's pipe, Inside Science's plain 2021 tube), so a script dates them. No page
+  says "laminar", "plug flow" or "Bingham", so a script keeps to "thick".
+  [Inside Science, Dec 10 2021](https://www.aip.org/inside-science/how-the-toothpaste-got-its-stripes),
+  [Colgate, January 2022](https://www.colgatepalmolive.com/en-us/news/toothpaste-stripes-innovation-explained),
+  [US 2,789,731, Google Patents](https://patents.google.com/patent/US2789731),
+  [h2g2, May 16 2013](https://h2g2.com/entry/A1047836)
+
+Trends (new to these notes)
+- Physics Today, "TikTok your science: How to cultivate a digital audience" (Alexander Qualls, a Brown University
+  PhD student with "more than 100 videos", Nov 17 2026; one creator's advice, not a study): "On TikTok, users see a
+  few seconds of your video before they decide whether to keep scrolling"; "An obviously planned hook will turn
+  viewers away (it can be cringe!)"; "Leave your nuggets of science tantalizingly incomplete." Our reading: it backs
+  v4's plain true hook over a formula hook; "incomplete" fits only the cta's tease of the next build, never the
+  reveal (v4: the reveal answers break1).
+  [Physics Today, Nov 17 2026](https://physicstoday.aip.org/features/tiktok-your-science-how-to-cultivate-a-digital-audience)
+- Leiden MSc thesis "Science on the Feed: How science is represented on TikTok" (Amber van der Tuin, Jan 16 2026;
+  30 videos collected Oct 13 2025; not peer reviewed): "professional creators tend to use more neutral tones and
+  clearer references yet often receive lower engagement than non-professionals"; median length "112.5 seconds";
+  "Hyperlinks are not clickable in TikTok captions or the comment section". Our reading: a small sample and no
+  reason to change v4's calm voice, but a reason to keep the picture changing every few seconds (v4 rule 6) and to
+  name sources in plain words in a caption, not as links.
+  [Leiden thesis, Jan 16 2026](https://theses.liacs.nl/pdf/2025-2026-TuinAvanderAmber.pdf)
+
+Checked, nothing new
+- JCOM 25(2) A03, "Scrolling through science" (Feb 11 2026), is article 1655, here since the Nov 29 23:00 entry; the
+  University of Toronto Science Communication Club's TikTok page (no date) has nothing to act on. The Cyber Monday
+  and "free unlimited" searches gave pages already here (Pixazo/BytePlus's 2025 toolkit, invideo's 7-day Seedance,
+  Mootion, diyai, Pixara, freevisuals' Envato post, Higgsfield's free-unlimited, plan-change and 33-, 14- and 11-day
+  posts); "YouTube Shorts this week" gave only Made on YouTube 2026 pages. No new free video window: pictures only,
+  on the website with the Unlimited switch; no video jobs.
+
+Not read
+- AIN's Dec 6 2006 "Airbus thinks it has overcome A380 structural test failure" (headline and deck only), DLR's
+  "Aeroelasticity: why aircraft are elastic" (a video page, no transcript), Aviation Week's Jan 30 1995 "777 passes
+  full-scale wing destruct test" (cited by MiGFlug) and most of the Marraffino patent (about 40,000 of 163,000
+  characters read); titles only: Colorlib's and CapCut's free stock lists and tech.co's free AI video list.
