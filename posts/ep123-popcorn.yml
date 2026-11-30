@@ -1,0 +1,38 @@
+episode: 123
+date: 2026-12-01
+video:
+  en: media/ep123-popcorn-en.mp4
+  ar: media/ep123-popcorn-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-02T02:30:00Z"    # 18:30 PT Tue Dec 1, after 122 (122's line 10 promises it)
+  title: "Why Does Popcorn Pop? 🍿"
+  text: |
+    The pop of popcorn is not the sound of its shell breaking. 🍿
+    Popcorn is a special corn: its hard, shiny shell seals a little water inside, about one seventh of its weight, so it's kept in a sealed jar. Heated, that water turns to steam, and a strong shell holds it until it pushes about ten times harder than the air. Near 180 degrees the shell bursts, the steam escapes with the pop, and the starch puffs up. A kernel with a crack lets its steam hiss away and never pops.
+    Tag the friend who finishes the popcorn before the movie starts 👇
+  next: "an airplane's black box, which is orange ✈️"
+  seo: "Why popcorn pops: a popcorn kernel's hard, waterproof hull (the pericarp) seals in moisture, about 13 to 14.5 percent of its weight. Heated, the water turns to steam and the pressure inside rises to about 10 bar; near 180 °C the hull gives way, the starch foams out and the kernel turns inside out. High-speed filming (Virot and Ponomarenko, 2015) showed that the pop comes from the release of water vapour, not from the hull cracking, and that the kernel jumps on a leg of starch, a flip like a gymnast's. Kernels with cracks or weak hulls leak steam and stay unpopped. Charles Cretors' steam-powered machine stirred the corn evenly in a kettle at the 1893 Chicago World's Fair. The oldest popcorn found, from coastal Peru, is about 6,700 years old."
+  tags:
+    tiktok: "#popcorn #food #science #howitworks #learnontiktok"
+    instagram: "#popcorn #food #science #foodscience #howitworks"
+    youtube: "#popcorn #food #science"
+ar:
+  at:
+    default: "2026-12-01T23:00:00Z"    # Instagram 15:00 PT Tue Dec 1 = 02:00 Riyadh Wed (on hold, see above)
+    tiktok: "2026-12-02T02:30:00Z"     # 18:30 PT, 3 h after 122's Arabic TikTok (on hold, see above)
+  title: "لماذا ينفجر الفشار؟ 🍿"
+  text: |
+    صوت الفشار ليس صوت قشرته وهي تنكسر! 🍿
+    الفشار نوع خاص من الذرة، قشرته صلبة لامعة وتحبس قليلًا من الماء داخلها، نحو سُبع وزنه، لذلك يُحفظ في وعاء مغلق. وعند التسخين يصير الماء بخارًا، والقشرة القوية تحبسه حتى يشتد ضغطه نحو عشرة أضعاف ضغط الهواء. وعند مئة وثمانين درجة تقريبًا تنفتح القشرة، فيندفع البخار بفرقعة وينتفخ النشا. أما الحبة التي في قشرتها شق، فيتسرب بخارها ولا تنفجر.
+    منشن صديقك الذي يُنهي الفشار قبل أن يبدأ الفيلم 👇
+  next: "الصندوق الأسود للطائرة، وهو برتقالي ✈️"
+  seo: "لماذا ينفجر الفشار: قشرة حبة الفشار الصلبة تحبس الماء داخلها، نحو ثلاثة عشر إلى أربعة عشر ونصف بالمئة من وزنها. وعند التسخين يتحول الماء إلى بخار ويرتفع الضغط داخل الحبة إلى نحو عشرة أضعاف ضغط الهواء، وعند نحو ١٨٠ درجة مئوية تنفتح القشرة وينتفخ النشا. وأظهر تصوير سريع جدًا عام ٢٠١٥ أن صوت الفرقعة يأتي من خروج البخار لا من انكسار القشرة، وأن الحبة تقفز على ساق من النشا مثل لاعب جمباز. والحبات التي في قشرتها شق يتسرب منها البخار فلا تنفجر. وفي عام ١٨٩٣ عُرضت في شيكاغو آلة بخارية تقلّب الذرة بالتساوي في قدر ساخن. وأقدم فشار عُثر عليه في ساحل البيرو، وعمره نحو ستة آلاف وسبعمئة سنة."
+  tags:
+    tiktok: "#فشار #أكل #علوم #كيف_يعمل #معلومات"
+    instagram: "#فشار #أكل #علوم #مطبخ #معلومات"
+    youtube: "#فشار #أكل #علوم"

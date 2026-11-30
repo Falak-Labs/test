@@ -1,0 +1,38 @@
+episode: 122
+date: 2026-12-01
+video:
+  en: media/ep122-headphones-en.mp4
+  ar: media/ep122-headphones-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-02T00:00:00Z"    # 16:00 PT Tue Dec 1, after 121 (121's line 10 promises it)
+  title: "How Do Headphones Delete Noise? 🎧"
+  text: |
+    The quiet inside noise-cancelling headphones is made of sound. 🎧
+    A plane's deep hum soaks through ear pads. So a tiny microphone listens to the hum, and a chip copies the wave and flips it upside down, thousands of times a second. The speaker plays that opposite: where the hum pushes the air, the speaker pulls, so the two cancel. It works best on deep, steady hums, because their long waves forgive a tiny delay, while high, sharp sounds are blocked by the soft cushions, like earmuffs.
+    Tag the friend who never hears you calling 👇
+  next: "popcorn 🍿"
+  seo: "How active noise cancelling works: a microphone on each ear cup picks up the surrounding noise, the electronics create the same sound wave turned upside down (180 degrees out of phase) and the speaker plays it, so the crests of the noise meet the troughs of the anti-noise and cancel out (destructive interference). The anti-noise has to arrive within a fraction of a millisecond, so it works best on low, steady sounds such as an aircraft engine's hum, whose waves are long; higher, sharper sounds are reduced passively by the ear cushions. An engineer sketched the idea on a noisy flight in 1978, and the first noise-cancelling headsets were made for pilots. No brands shown."
+  tags:
+    tiktok: "#headphones #tech #science #howitworks #learnontiktok"
+    instagram: "#headphones #tech #science #engineering #howitworks"
+    youtube: "#headphones #tech #science"
+ar:
+  at:
+    default: "2026-12-01T20:00:00Z"    # Instagram 12:00 PT Tue Dec 1 = 23:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-01T23:30:00Z"     # 15:30 PT, 3 h after 121's Arabic TikTok (on hold, see above)
+  title: "كيف تُلغي السماعات الضجيج؟ 🎧"
+  text: |
+    الهدوء داخل سماعات إلغاء الضجيج مصنوع من صوت! 🎧
+    طنين الطائرة يعبر وسائد الأذن. لذلك يسمع ميكروفون صغير الطنين، وتنسخ شريحة الموجة وتقلبها آلاف المرات في الثانية، ثم تشغّل السماعة العكس: حين يدفع الطنين الهواء تسحبه السماعة، فيلغي أحدهما الآخر. وتنجح أكثر مع الطنين العميق لأن موجته طويلة، أما الأصوات الحادة فتحجبها وسائد الأذن مثل غطاء الأذنين.
+    منشن صديقك الذي لا يسمعك حين تناديه 👇
+  next: "حبة الفشار 🍿"
+  seo: "كيف تعمل سماعات إلغاء الضجيج: ميكروفون على كل سماعة يلتقط الضجيج حولك، والدوائر الإلكترونية تصنع الموجة نفسها مقلوبة وتشغّلها السماعة، فتلتقي قمة موجة الضجيج بقاع الموجة المقلوبة فيلغي أحدهما الآخر. ويجب أن تصل الموجة المقلوبة في جزء صغير جدًا من الثانية، لذلك تنجح أكثر مع الأصوات المنخفضة الثابتة مثل طنين محرك الطائرة لأن موجاتها طويلة، أما الأصوات الحادة فتخففها وسائد الأذن. رسم مهندس الفكرة في رحلة طيران مزعجة عام ١٩٧٨، وكانت أول سماعات من هذا النوع للطيارين. دون علامات تجارية."
+  tags:
+    tiktok: "#سماعات #تقنية #علوم #كيف_يعمل #معلومات"
+    instagram: "#سماعات #تقنية #علوم #هندسة #معلومات"
+    youtube: "#سماعات #تقنية #علوم"
