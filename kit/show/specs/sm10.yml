@@ -9,20 +9,26 @@ levels:
   - kit: brooklyn
     music: arctic
     color: "#7CC4FF"
+    shot: 4.6                         # the bridge towers at sunset with the elephants marching across the deck (the hook)
+    still: 4.6
     en: {world: "BROOKLYN", boss: "THE RIVER", sub: "ONE RIVER  ·  NO BRIDGE YET", unlocked: "THE BROOKLYN BRIDGE",
-         stamp: "NO BRIDGE", chips: [["21", "ELEPHANTS"], ["4", "GIANT CABLES"], ["5,000+", "WIRES EACH"]]}
+         stamp: "ELEPHANTS", chips: [["21", "ELEPHANTS"], ["4", "GIANT CABLES"], ["5,000+", "WIRES EACH"]]}
     ar: {world: "بروكلين", boss: "النهر", sub: "بدون جسر", unlocked: "جسر بروكلين",
-         stamp: "بدون جسر", chips: [["21", "فيل"], ["4", "كيابل ضخمة"], ["5,000+", "سلك في كل كيبل"]]}
+         stamp: "فيلة", chips: [["21", "فيل"], ["4", "كيابل ضخمة"], ["5,000+", "سلك في كل كيبل"]]}
   - kit: riyadhmetro
     music: desert
     color: "#FFD08A"
+    shot: 7.0                         # the traffic jam under the towers (the hook is the train with its driver; the jam is the problem)
+    still: 7.4
     en: {world: "RIYADH", boss: "THE TRAFFIC", sub: "MILLIONS STUCK IN TRAFFIC", unlocked: "THE RIYADH METRO",
-         stamp: "NO DRIVER", chips: [["176 km", "OF METRO"], ["85", "STATIONS"], ["2.5 min", "BETWEEN TRAINS"]]}
+         stamp: "STUCK", chips: [["176 km", "OF METRO"], ["85", "STATIONS"], ["2.5 min", "BETWEEN TRAINS"]]}
     ar: {world: "الرياض", boss: "الزحمة", sub: "ملايين عالقين", unlocked: "مترو الرياض",
-         stamp: "بدون سواق", chips: [["176 km", "طول المترو"], ["85", "محطة"], ["2.5", "دقيقة بين كل قطار"]]}
+         stamp: "زحمة", chips: [["176 km", "طول المترو"], ["85", "محطة"], ["2.5", "دقيقة بين كل قطار"]]}
   - kit: gcans
     music: oasis
     color: "#6FE0C0"
+    shot: 6.4                         # the typhoon over the houses, the water rising (the hook, a hall of pillars, does not say flood)
+    still: 6.8
     en: {world: "TOKYO", boss: "THE FLOOD", sub: "TYPHOONS  ·  RIVERS OVERFLOW", unlocked: "TOKYO'S FLOOD TUNNEL",
          stamp: "TYPHOON", chips: [["6 km", "OF TUNNEL"], ["59", "PILLARS"], ["4", "JET-ENGINE PUMPS"]]}
     ar: {world: "طوكيو", boss: "الفيضان", sub: "أعاصير وأنهار", unlocked: "نفق طوكيو للفيضانات",
@@ -31,9 +37,9 @@ levels:
     music: ondol
     color: "#FF8F6B"
     en: {world: "THE OFFICE", boss: "THE FIRE", sub: "ONE FIRE  ·  ONE SPRINKLER", unlocked: "THE FIRE SPRINKLER",
-         stamp: "ON FIRE", chips: [["1874", "A PIANO MAKER'S IDEA"], ["70°C", "A RED BULB POPS"], ["1", "USUALLY ENOUGH"]]}
+         stamp: "ONLY ONE", chips: [["1874", "A PIANO MAKER'S IDEA"], ["70°C", "A RED BULB POPS"], ["1", "USUALLY ENOUGH"]]}
     ar: {world: "المكتب", boss: "الحريق", sub: "رشاش واحد", unlocked: "رشاش الحريق",
-         stamp: "حريق", chips: [["1874", "فكرة صانع بيانوهات"], ["70°C", "تنكسر الحبة الحمرا"], ["1", "رشاش يكفي غالبًا"]]}
+         stamp: "واحد بس", chips: [["1874", "فكرة صانع بيانوهات"], ["70°C", "تنكسر الحبة الحمرا"], ["1", "رشاش يكفي غالبًا"]]}
 en:
   chip: "SURVIVAL MODE  ·  YOU VS THE CITY"
   ribbon: "YOU VS THE CITY"
