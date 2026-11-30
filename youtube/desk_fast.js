@@ -1,10 +1,8 @@
 // The desk's fast calls (Nov 29 2026). Tested on 4 uploads. Three javascript calls per video instead of a page load each.
 // HOW: 1) open studio.youtube.com/channel/<CHANNEL ID>/videos once per channel (a page load forgets window.__U);
-//      2) run this whole file ONCE in that tab with META set to the sheet's raw link on the `uploads` branch. Cheapest: one
-//         javascript call that fetches this file by its commit SHA and runs it (tested Nov 29):
-//           const src=await (await fetch('https://raw.githubusercontent.com/Falak-Labs/test/<SHA>/youtube/desk_fast.js')).text();
-//           const AF=Object.getPrototypeOf(async function(){}).constructor;
-//           await new AF(src.replace('uploads/SHEET.json','uploads/<sheet file>')+'\n;return 1')(); window.__U.chan()
+//      2) run this whole file ONCE in that tab with META set to the sheet's raw link on the `uploads` branch: paste its code into
+//         one javascript call (print it with: grep -v '^//' youtube/desk_fast.js). Fetching the file in the page and running the
+//         text does NOT work: Studio's Trusted Types refuse it (tried Nov 29), and that is not to be worked around;
 //      3) per video, two tiny calls:   await window.__U.up1('<key>')    then    await window.__U.up2('<key>')
 //         (a full video with "thumb": await window.__U.thumb('<key>') between the two);
 //      4) up2 answers {key, id, date, time, ans}: record it with  python3 scripts/yt_desk.py done <key> <id>.
