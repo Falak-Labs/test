@@ -1,0 +1,234 @@
+{
+ "slug": "ep122-headphones",
+ "kit": "headphones",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The quiet inside noise-cancelling headphones is made of sound.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A plane's deep hum soaks through ear pads. So how do you stop it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Sound is air pushing and pulling. So a tiny microphone listens to the hum.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the hum keeps changing, as the engines and the wind change.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a chip copies the wave and flips it upside down, thousands of times a second.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But if the flipped wave is a fraction of a millisecond late, it can add noise instead.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it works best on deep hums: their waves are long, so a tiny delay hardly matters.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But high, sharp sounds wiggle too fast for the chip to keep up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the soft cushions block those the old way, like earmuffs.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building popcorn.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "You add its opposite. Where the hum pushes the air, the speaker pulls, so the two cancel.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "An engineer sketched it on a noisy flight in 1978, and the first headsets went to pilots.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built noise-cancelling headphones yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "They can hush a jet engine, but your mom calling you for dinner still gets through.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.43,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/191",
+   "mix_lines_off": [
+    "L 7 2 diff  | So it works best on D-Pumps. Their waves are long, so a tiny delay hardly matters.",
+    "L 9 2 diff  | So the soft cushions block those the old way, like ear muffs.",
+    "L13 1 diff  | And congrats, you just built noise canceling headphones yourself."
+   ],
+   "size_mb": 12.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الهدوء داخل سماعات إلغاء الضجيج مصنوع من صوت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طنين الطائرة يعبر وسائد الأذن. فكيف توقفه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الصوت هواء يدفع ويسحب. لذلك يسمع ميكروفون صغير الطنين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "لكن الطنين يتغير، كلما تغيّر المحرك أو الريح.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لذلك تنسخ شريحة الموجة وتقلبها، آلاف المرات في الثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "لكن لو تأخرت الموجة المقلوبة قليلًا، قد تزيد الضجيج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "لذلك تنجح أكثر مع الطنين العميق، لأن موجته طويلة وبطيئة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "لكن الأصوات الحادة سريعة جدًا، فلا تلحقها الشريحة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "لذلك تحجبها وسائد الأذن، مثل غطاء الأذنين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، ففي المرة القادمة نبني حبة الفشار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "تضيف عكسه. حين يدفع الطنين الهواء، تسحبه السماعة، فيلغي أحدهما الآخر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "رسم مهندس الفكرة في طائرة قبل نحو خمسين سنة، ولبسها الطيارون أولًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، لقد صنعتَ سماعات إلغاء الضجيج بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "تُسكت محرك الطائرة، لكن نداء أمك للغداء يصل دائمًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.47,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.9,
+   "cover": true
+  }
+ }
+}
