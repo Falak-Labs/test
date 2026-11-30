@@ -6,17 +6,22 @@ Two runs a day make three builds each (Nov 17 2026, the owner: "Let's start post
 
 Rules:
 - STYLE v4 (owner, Nov 29 2026): every build is a v2 cartoon build with the look-3 finish, a calm natural voice at
-  normal speed, plain talking and simple Arabic. Read kit/series/NIGHT_NOTES.md, "Nov 29 2026, 07:50 PT: STYLE v4",
-  before you write anything: it replaces the Seedance rule and the funny-voice rules of Nov 23 (no audio tags, no
-  slang). Run tools/check_plain.py on every script. Seedance is over (the free video ended Nov 28).
+  normal speed and plain talking. Read kit/series/NIGHT_NOTES.md, "Nov 29 2026, 07:50 PT: STYLE v4", before you write
+  anything: it replaces the Seedance rule and the funny-voice rules of Nov 23 (no audio tags, no slang). Its rule 4
+  (standard Arabic) lasted one day: see ARABIC WORDING below. Run tools/check_plain.py on every script. Seedance is
+  over (the free video ended Nov 28).
 - TOPICS (owner, Nov 29: "change the topics to something people will like to watch it and learn"): when you add
   entries, pick things a normal person uses, rides or watches every week and has wondered about (planes, cars, phones,
   football, food, money, the home), and famous places only with a gripping true story. One clear lesson a viewer can
   retell in a sentence; the cover title is the question a viewer would ask. No niche industrial process, no
   little-known building. This replaces "famous mega-structures" in the rule about new ideas below.
-- ARABIC WORDING (owner, Nov 29): simple Arabic everyone understands (STYLE v4 rule 4). It replaces the Saudi-dialect
-  script style and frames described in the "Arabic voice" rule below; the voice (Mansour), the file names and
-  tools/check_ar_voice.py stay.
+- ARABIC WORDING (owner, Nov 30 2026: "لا تخلي عربي فصحى، خلي لهجة الاصلية للصوت ولكن كلام سهل ومفهوم للناس"): every
+  Arabic script is written in the narrator's own WHITE SAUDI DIALECT with easy words every Arab understands. Not
+  fusha (his "no" of Nov 30) and not the heavy dialect of before Nov 29 (people did not understand it). The rule, the
+  word lists and the models are in kit/series/NIGHT_NOTES.md, "Nov 30 2026, 02:10 PT: ARABIC"; read it before you
+  write a line, and copy the manner of series/sample_v5_lines_ar_sa.txt and of builds 118-123. It replaces STYLE v4
+  rule 4 and the frames and word list of the "Arabic voice" rule below; the voice (Mansour), the file names and
+  tools/check_ar_voice.py stay. tools/check_plain.py fails formal-only words, other dialects and heavy local words.
 - Each run takes the three lowest-numbered entries below that are not in episodes.yml yet and not taken, in this order.
   As soon as you pick them, add "(taken: midday|evening run of <TODAY in PT>)" to their lines and push this file, so
   the other run skips them. A mark older than a day whose build is still not in episodes.yml is free again.

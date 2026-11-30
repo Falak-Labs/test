@@ -1,16 +1,23 @@
 # The 4-minute show ("Survival Mode")
 
-> **STYLE v4 (owner, Nov 29 2026).** The show's own narration lines follow kit/series/NIGHT_NOTES.md, "Nov 29 2026, 07:50 PT:
-> STYLE v4", rules 2-4: no audio tags, no slang, a calm narrator who explains in full plain sentences, and simple Arabic
-> everyone understands (not Saudi dialect). The voices come from voices.yml (Miles and Mansour, normal speed). Keep one
-> light line of humour at the end; no laughing.
-> `specs/sm09.yml` is the first episode written this way: copy its lines (`series/sm09_lines*.txt`), its `en:` / `ar:`
-> blocks and its closing lines, kit `survivalpromov4` (the same three lines read by Miles and, in simple Arabic, by
-> Mansour: `promo: survivalpromov4` in BOTH blocks, with `or_boss: "وإلا سيفوز الزعيم"` and `next: "العالم القادم قريب"`).
+> **STYLE v4 (owner, Nov 29 2026) and the Arabic rule of Nov 30.** The show's own narration lines follow
+> kit/series/NIGHT_NOTES.md, "Nov 29 2026, 07:50 PT: STYLE v4", rules 2-3: no audio tags, no slang, a calm narrator who
+> explains in full plain sentences. ARABIC (owner, Nov 30: "no fusha; keep the voice's original dialect, but easy words
+> people understand"): write the Arabic lines in the narrator's white Saudi dialect with easy words, as NIGHT_NOTES
+> "Nov 30 2026, 02:10 PT: ARABIC" says; not standard Arabic, not the heavy dialect of before Nov 29. Run
+> `python3 -I tools/check_plain.py <id>` on the lines. The voices come from voices.yml (Miles and Mansour, normal speed).
+> Keep one light line of humour at the end; no laughing.
+> `specs/sm09.yml` is the first episode written the v4 way: copy its shape (`series/sm09_lines*.txt`, its `en:` / `ar:`
+> blocks). Closing lines: English `promo: survivalpromov4` (Miles). Arabic `promo: survivalpromov5` (the dialect closing
+> lines read by Mansour at normal speed, series/survivalpromov5_lines_ar_sa.txt) with `or_boss: "ولا الزعيم يفوز"` and
+> `next: "العالم الجاي قريب"`. sm09's own Arabic block (`survivalpromov4`, `or_boss: "وإلا سيفوز الزعيم"`,
+> `next: "العالم القادم قريب"`) and its Arabic lines were the one standard-Arabic day: do not copy their wording.
+> The Arabic cards (world, boss, sub, stamp, chips, result_label) are short written labels: plain words, but say them
+> as the narrator would ("الساعة ستة الصبح", not "السادسة صباحًا").
 > Voice call under v4: `voice.yml` with kit `<id>`, langs `en,ar` and NO `model` input. scripts/make_voices.py then
 > records the show's lines at normal speed (tempo 1.0, not the builds' x1.1) for as long as voices.yml carries min/max.
-> Where sections 1 to 3 below still speak of Saudi dialect, audio tags, J. Ballen or `survivalpromosa` / `survivalpromob`,
-> this note wins. Until the stock holds four v4 builds (118 on), the levels still play the older voices.
+> Where sections 1 to 3 below still speak of audio tags, J. Ballen, the old heavy dialect frames or `survivalpromosa` /
+> `survivalpromob`, this note wins. Until the stock holds four v4 builds (118 on), the levels still play the older voices.
 
 
 The owner, Nov 21 2026: "daily 4 mins videos for yt 'ar & en' plus the min short", and "the one you post on ig and tk
@@ -46,7 +53,7 @@ as the daily builds stay v2. Leave out a build that posts as a build on the epis
 Three kinds of v2 build are in the stock. Builds up to 75 (taipei and petronas are the last two free ones): English by
 Easton, Arabic by Mansour on eleven_multilingual_v2. Builds 96 to 117: English by J. Ballen, Arabic by Mansour on
 eleven_v4, lines with [audio tags], sped up about x1.1; `build_show.py` cuts them the same way (sm08 was the first to
-use them). Builds from 118 on (STYLE v4, the look-3 finish): English by Miles, Arabic by Mansour in simple Arabic, no
+use them). Builds from 118 on (STYLE v4, the look-3 finish): English by Miles, Arabic by Mansour (118-123 in the white Saudi dialect since Nov 30), no
 tags, normal speed: the first four of those that share an idea give an episode with one calm narrator all through, the
 show's own lines included (`load_ep` and `chapter_cuts` read builds 118 to 120 in both languages, tried Nov 29; no
 episode has been rendered from them yet, so look at `prep` and the stills first). Four builds of ONE kind give one narrator inside the levels; mix the kinds only when an idea

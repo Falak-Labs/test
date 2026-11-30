@@ -3273,3 +3273,57 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
   sm09 and 115-117); a check-in of this session at 11:00 PT Tue Dec 1 (trig_01Njc84cbpD4Vv8EQ8j3GmFj) dispatches
   post.yml once if any of 121-123 still
   waits. Arabic held (allowance 0) and YouTube held for Studio. Buffer allowance after the run: English 46, Arabic 0.
+
+## Nov 30 2026, 02:10 PT: ARABIC = the narrator's white Saudi dialect, easy words, NO fusha (owner; replaces STYLE v4 rule 4)
+Owner, Nov 30 01:40 PT, after hearing build 119 in standard Arabic: "لا تخلي عربي فصحى، خلي لهجة الاصلية للصوت ولكن كلام
+سهل ومفهوم للناس" (no fusha; keep the voice's original dialect, but easy words people understand). Mansour is a Saudi
+voice (his own description: "neutral Saudi Arabic, white Saudi dialect"), so from now on EVERY Arabic script, and the
+show's own Arabic lines, are written in WHITE SAUDI DIALECT. He has now said no to both ends: the heavy dialect before
+Nov 29 (fragments, local slang, jokes in every line: "not clear for a lot of people") and standard Arabic (Nov 29-30:
+a news reader, not the narrator). Everything else of STYLE v4 stands: no audio tags, normal speed, the 14 lines, the
+reason said, the look-3 picture, the topics.
+1. HOW IT SOUNDS: a calm Saudi explaining something to a friend from another Arab country. Saudi sentence shapes and
+   small words, but only vocabulary an Egyptian, a Moroccan and a Palestinian also understand at first listen. Full
+   sentences that say what happens and why (STYLE v4 rule 3), never the old fragments.
+2. USE: اللي، ليش، عشان، عشان كذا، كذا، مو، ما + verb، فيه / ما فيه، بس، لسّا، كمان، شوي، لما، لحد ما، راح / بـ for the
+   future (بنبني)، هذا / هذي، وين، مين، طيب، زمان، بعدين، كويّس، جدًا. Verbs every Arab knows: يحط، يشيل، يطلع، ينزل،
+   يصير، يقدر، يشوف، يحس، يخلّي، يرجع، يلقى، ياخذ. Everyday nouns: طيارة، شباك، موية، كورة، كمبيوتر، مايك، راس.
+3. NEVER (tools/check_plain.py fails most of these):
+   - formal-only words: لماذا، ماذا، هكذا، الذي / التي، لذلك، لقد، سوف، ليس، أيضًا، حيث، ثم، نحن، أين، عندما، كلما،
+     لم / لن، فقط، هذه، أما ... فـ; the dual (طائرتان تحطّمتا -> طيارتين تحطّمت); adverbs in ـًا that have a spoken
+     word (قديمًا -> زمان، قليلًا -> شوي، مرارًا -> مرات كثيرة، دائمًا -> دايمًا); the vowelled passive (تُصنع ->
+     يصنعونها / تنصنع، أُلغي -> انلغى);
+   - heavy local words, the reason listeners got lost before Nov 29: لين (say لحد ما)، وايد، حيل، دحين، زين، دريشة،
+     يا جماعة، هالـ more than once، مرّة for "very" (say جدًا)، حق for "of"، يبي / يبغى where لازم works, proverbs,
+     idioms, a joke inside a fix line;
+   - other dialects: ده، دلوقتي، كده، عايز، ازاي، مش، هيك، هلأ، شو، كتير، بدّي، بزاف، دابا.
+   A technical word stays the plain word everyone knows (الضغط، المعدن، الخرسانة، الوسادة الهوائية، الشريحة) and gets
+   three to five words of explanation the first time.
+4. SHAPE: short full sentences (14 words at most), one idea each. Say the reason three times or more: "لأن ..." /
+   "عشان ..." / "عشان كذا ..."; vary the fix lines ("فـ ..."، "فالحل ..."), do not open every one with "عشان كذا".
+   Line 2 ends on the question in the way a Saudi asks it ("طيب، كيف توصل لها بالسيارة؟" / "ليش حبة الفشار تنفجر؟").
+   cta: "تابعنا، لأن المرة الجاية بنبني ...". closer: "ومبروك، كذا صنعت ... بنفسك." (بنيت for a structure). Numbers as
+   he says them (خمسة وعشرين كيلو، أربع سنين، سبعين سنة). Diacritics only where the voice could misread: نُصّه، سُبع،
+   يسقّط، لسّا، قدّامه.
+5. LENGTH: 122-138 words. Mansour reads the dialect at about 1.9 words a second, a little faster than standard Arabic
+   (measured Nov 30 on six builds: 131-136 words came out at 67.0-72.8 s, hooks 2.9-5.1 s, line 2 ending by 8.8 s).
+   Aim for 64-74 s of voice; over 75 s, cut words and re-voice those lines, never speed it up.
+6. MODELS: series/sample_v5_lines_ar_sa.txt (float glass; sample_v4_lines_ar_sa.txt is the same story in the fusha he
+   rejected) and the rewritten scripts of builds 118-123: series/causeway|airwindow|airbag|offside|headphones|popcorn
+   _lines_ar_sa.txt. A script before 118 (towercrane) shows the heavy style to stay away from.
+7. THE SCENE FILE: KEYS["ar_sa"] and EMPH["ar_sa"] hold the spoken words as they are now said (طيارتين, شبابيكها,
+   موية); an Arabic label that quotes the narration says it the same way ("كيف شباك يكسّر طيارة؟", "مو صوت القشرة",
+   "الجاي: ..." on the follow card). The title and plain noun labels may stay written Arabic.
+8. CHECKS: `python3 -I tools/check_plain.py <kit>` (rewritten Nov 30: fails formal-only words, other dialects, heavy
+   local words, and a script with fewer than four dialect words), then check_hook.py and check_ar_voice.py as before.
+   Whisper writes a dialect line in its own spelling, so read what it heard before you call a line misread.
+9. THE SHOW: its own Arabic lines follow this rule; Arabic closing lines are kit survivalpromov5 (dialect, normal
+   speed) with or_boss "ولا الزعيم يفوز" and next "العالم الجاي قريب" (kit/show/README.md, top note). sm09, made Nov 29,
+   went out with standard-Arabic lines; it is not redone.
+10. POST TEXTS: config.yml's Arabic caption lines are back in the dialect ("البناء الجاي: {next} تابعنا عشان ما
+    يفوتك."). Titles and descriptions stay plain written Arabic.
+11. REDONE BY THE MAIN CHAT (Nov 30): the Arabic of builds 118-123. New scripts, scene words (KEYS, EMPH, labels), voices
+    (67.0-72.8 s) and Arabic videos, all before their YouTube upload; the English of those builds is untouched.
+    What the speech check taught: Mansour says qaf as "g" in dialect text (قشرته, قدّامه, بفرقعة), which is right for
+    him, and Whisper then writes odd words; two emphatic letters in a row slur ("يسقّط طيارة", "يسدّ طريق": reworded to
+    "يكسّر طيارة", "يوقّف الموية"), and so can "بس ال..." before a ح ("بس الحبة" -> "بس لو الحبة نشفت").

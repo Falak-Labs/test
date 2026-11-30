@@ -21,7 +21,8 @@ AR_OTHER = ["ده", "دي", "دلوقتي", "كده", "عايز", "عاوز", "�
 AR_HEAVY = ["لين", "وايد", "حيل", "دحين", "ذحين", "زين", "دريشة", "القايلة", "يا جماعة", "يا رجال", "ياخي", "طال عمرك",
             "خالك", "ما عاد", "ما زال"]
 AR_OWN = ["اللي", "عشان", "مو", "ليش", "كذا", "بس", "لسا", "فيه", "لحد", "راح", "بنبني", "وين", "مين", "كمان", "شوي",
-          "شوية", "موية", "ايش", "إيش", "وش", "لما", "طيب", "زمان", "بعدين", "كويس", "هذي"]
+          "شوية", "موية", "ايش", "إيش", "وش", "لما", "طيب", "زمان", "بعدين", "كويس", "هذي", "شوف", "الجاي", "الجاية",
+          "باقي", "ورا", "ياخذ", "يصير", "تصير", "كورة", "الكورة", "طيارة", "الطيارة", "شباك", "الشباك"]
 STRIP = re.compile(r"[ً-ْٰـ]")      # Arabic diacritics and tatweel
 
 
@@ -35,7 +36,8 @@ def check(path, lang):
     lines = [ln.strip() for ln in open(path, encoding="utf-8") if ln.strip()]
     fails, text = [], " ".join(lines)
     words = len(text.split())
-    if len(lines) != 14:
+    show = bool(re.match(r"(sm\d+|survivalpromo)", os.path.basename(path)))     # the 4-minute show's own lines: wording only
+    if len(lines) != 14 and not show:
         fails.append(f"{len(lines)} lines, the scene needs 14")
     for i, ln in enumerate(lines, 1):
         if "[" in ln or "]" in ln:
@@ -69,10 +71,15 @@ def check(path, lang):
         if sum(1 for t in toks if t.startswith("هال") and len(t) > 4) > 1:
             fails.append("هالـ more than once (say هذا / هذي)")
         own = sorted(w for w in AR_OWN if hit(w))
-        if len(own) < 4:
+        if len(own) < (1 if show else 4):
             fails.append(f"reads like fusha: only {len(own)} dialect words ({' '.join(own)}); write it in the white Saudi dialect")
         why = len(re.findall(r"لأن|لان|عشان", plain))
-        lo, hi = 118, 138
+        lo, hi = 122, 138
+    if show:
+        print(f"== {lang}: {words} words, {len(lines)} lines (the show's own lines: wording checked, no length or reason rule)")
+        for f in fails:
+            print("   FAIL " + f)
+        return len(fails)
     if why < 3:
         fails.append(f"the reason is said only {why} times (at least 3: because / so, لأن / عشان / عشان كذا)")
     print(f"== {lang}: {words} words, {len(lines)} lines, reasons said {why} times")

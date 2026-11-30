@@ -160,7 +160,7 @@ class Popcorn(EpisodeV2):
                    "SEALED", "JAR", "SEVENTH", "CRACK", "STEAM", "NEVER", "STRONG", "TEN", "FIRE", "BURNED", "HARD",
                    "1893", "MACHINE", "EVENLY", "FOLLOW", "BLACK", "ORANGE", "180", "BURSTS", "PUFFS", "OLDEST",
                    "PERU", "THOUSAND", "CONGRATS", "YOURSELF", "GYMNAST", "TEETH", "MOVIE"],
-            "ar_sa": ["صوت", "الفشار", "قشرته", "تنكسر", "تحترق", "تنفجر", "خاص", "قاسية", "موية", "تنشف", "مقفلة",
+            "ar_sa": ["صوت", "الفشار", "قشرته", "تنكسر", "تحترق", "تنفجر", "خاص", "قاسية", "موية", "نشفت", "مقفلة",
                       "سُبع", "شق", "البخار", "أقوى", "ضغطه", "النار", "فيحترق", "قاسي", "مكينة", "تابعنا", "الأسود",
                       "برتقالي", "بخار", "وثمانين", "بفرقعة", "البيرو", "آلاف", "مبروك", "بنفسك", "جمباز", "أسنانك",
                       "الفيلم"]}
@@ -168,7 +168,7 @@ class Popcorn(EpisodeV2):
         ("hook", "POP"): "صوت", ("hook", "SHELL"): "قشرته", ("hook", "BREAKING"): "تنكسر",
         ("break1", "CORN"): "الذره", ("break1", "BURNS"): "تحترق", ("break1", "BURST"): "تنفجر",
         ("fix1", "SPECIAL"): "خاص", ("fix1", "SHELL"): "قشرته", ("fix1", "WATER"): "مويه",
-        ("break2", "DRIES"): "تنشف", ("break2", "WATER"): "مويه",
+        ("break2", "DRIES"): "نشفت", ("break2", "WATER"): "مويه",
         ("fix2", "JAR"): "علبه", ("fix2", "SEVENTH"): "سبع",
         ("break3", "CRACK"): "شق", ("break3", "STEAM"): "البخار", ("break3", "NEVER"): "تنفجر",
         ("fix3", "STRONG"): "اقوي", ("fix3", "STEAM"): "البخار", ("fix3", "TEN"): "ضغطه",
