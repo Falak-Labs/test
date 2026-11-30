@@ -1,0 +1,38 @@
+episode: 125
+date: 2026-12-02
+video:
+  en: media/ep125-touchscreen-en.mp4
+  ar: media/ep125-touchscreen-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-02T16:30:00Z"    # 08:30 PT Wed Dec 2, after 124 (124's line 10 promises it)
+  title: "How Does a Screen Feel Your Finger? 📱"
+  text: |
+    Your phone's screen works with a sausage, but not with a warm glove. 📱
+    Under the glass is a grid of invisible wires in rows and columns, holding a tiny electric charge. Your finger is salty and wet, so it carries electricity: it pulls a little charge away right where you touch, and a chip that checks every crossing, over and over, finds the spot. Each crossing is read on its own, so two fingers make two spots: that's pinch to zoom. Wool doesn't carry electricity, so touchscreen gloves have metal threads sewn into the fingertips. In South Korea in 2010, people in the cold really tapped their phones with snack sausages.
+    Tag the friend whose cheek always mutes the call 👇
+  next: "GPS, the way your phone knows where you are 🛰️"
+  seo: "How does a touchscreen work? Most phone screens are projected capacitive touchscreens: a grid of transparent electrodes in rows and columns under the glass holds a small electric field. A finger conducts electricity, so it changes the charge at the crossings under it, and the touch controller, scanning every crossing many times a second, works out where. Because each crossing is measured on its own, the screen can see several touches at once (multi-touch, pinch to zoom). Older resistive screens needed pressure and read one touch. Wool and leather are insulators, so touchscreen gloves use conductive thread. In the winter of 2010, people in South Korea used snack sausages to work their phones in the cold."
+  tags:
+    tiktok: "#touchscreen #phone #science #howitworks #learnontiktok"
+    instagram: "#touchscreen #smartphone #science #tech #howitworks"
+    youtube: "#touchscreen #phone #science"
+ar:
+  at:
+    default: "2026-12-02T11:00:00Z"    # Instagram 03:00 PT Wed Dec 2 = 14:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-02T11:30:00Z"     # 03:30 PT, 3 h after 124's Arabic TikTok (on hold, see above)
+  title: "كيف الشاشة تحس بإصبعك؟ 📱"
+  text: |
+    شاشة جوالك تشتغل بالسجق، بس ما تشتغل بالقفاز! 📱
+    تحت الزجاج شبكة أسلاك رفيعة ما تنشاف، صفوف وأعمدة، وفيها شحنة كهربا صغيرة. وإصبعك فيه ملح وموية، عشان كذا يوصّل الكهربا ويسحب شوية من الشحنة في المكان اللي لمسته، وشريحة تفحص كل تقاطع بدون توقف وتعرف وين. وكل تقاطع تحس فيه لحاله، فالإصبعين يصيرون نقطتين، وكذا تكبّر الصورة. والصوف ما يوصّل الكهربا، عشان كذا قفازات الشاشة فيها خيوط معدن في أطراف الأصابع. وفي كوريا الجنوبية سنة ألفين وعشرة، ناس في البرد لمسوا جوالاتهم بالسجق.
+    منشن صاحبك اللي خدّه دايمًا يسكّت المكالمة 👇
+  next: "الجي بي إس، كيف جوالك يعرف وين أنت 🛰️"
+  seo: "كيف تعمل شاشة اللمس؟ معظم شاشات الجوال شاشات لمس سعوية: شبكة من الأقطاب الشفافة في صفوف وأعمدة تحت الزجاج تحمل مجالًا كهربائيًا صغيرًا. والإصبع موصل للكهرباء، فيغيّر الشحنة عند التقاطعات التي تحته، وتفحص الشريحة كل تقاطع مرات كثيرة في الثانية فتعرف مكان اللمس. ولأن كل تقاطع يُقاس وحده، تحس الشاشة بأكثر من إصبع معًا، وهذا ما يسمح بتكبير الصورة بإصبعين. وكانت الشاشات المقاومة القديمة تحتاج ضغطًا وتحس بلمسة واحدة. والصوف والجلد عازلان، لذلك تُصنع قفازات الشاشة بخيوط موصلة. وفي شتاء ٢٠١٠ استخدم ناس في كوريا الجنوبية السجق لتشغيل جوالاتهم في البرد."
+  tags:
+    tiktok: "#شاشة_اللمس #جوال #علوم #كيف_يعمل #معلومات"
+    instagram: "#شاشة_اللمس #جوال #تقنية #علوم #معلومات"
+    youtube: "#شاشة_اللمس #جوال #علوم"
