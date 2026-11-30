@@ -9823,3 +9823,157 @@ Checked, nothing new
 For a later run
 - Apple's own support page for the 0-35 C range, and a capacity-loss figure, for the phone idea; the window hole's
   size and a maker's page newer than 2015; a temperature for copper chloride's limit (still none).
+
+## 2026-11-29 19:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule, and the three gaps the 18:00 entry left; seven web-fetch agents
+read 33 of the 36 pages they were given)
+- A new everyday build for the football topic, goal-line technology (not in LINEUP; it could follow 121, the offside
+  robot; cover question "How does the referee know it's a goal?"). The rule it judges: "a goal is scored if the whole
+  of the ball crosses the goal line between the goalposts and under the crossbar" (Wikipedia, "Goal-line
+  technology"); the system is "a technical means of instantly determining whether the whole of the ball has crossed
+  the goal line" (Inside FIFA, World Cup 2022 page, updated Nov 8 2022). The cameras: "Currently licensed systems work
+  with seven cameras per goal installed as high up as possible within the stadium structure" (FIFA Quality Programme
+  page, updated Oct 16 2023); at the 2022 World Cup "The system uses 14 high-speed cameras mounted on the catwalk of
+  the stadium/under the roof" (FIFA); their "images are used to triangulate the position of the ball" (Wikipedia, on
+  Hawk-Eye). The other kind: "cables are placed underground and around the goal, and the ball has elements of the
+  technology inside" (FIFA Quality Programme); at the 2022 World Cup "The data from the sensor inside the ball is not
+  involved in determining whether the ball has crossed the goal line" (FIFA's FAQ). The referee: "The information is
+  transmitted within one second which ensures an immediate response from the referee", and "The match officials are
+  the only ones to receive the signal on their watches" (FIFA), "via vibration and visual alert on the referee's
+  watch" (Wikipedia). Trust: "All competition stadiums are tested by an independent test institutes before the start
+  of the tournament", and "the referee checks the system before the start of each match to see if it is turned on and
+  correctly calibrated" (FIFA, 2022). History: "The IFAB decided on 5 July 2012" (FIFA); "in July 2012 IFAB voted
+  unanimously to officially amend the Laws of the Game to permit (but not require) goal-line technology"
+  (Wikipedia); "first implemented in 2014" (FIFA); "The first goal given by the technology was on 15 June 2014"
+  (Wikipedia: France v Honduras at the 2014 World Cup). What pushed it: the 2010 World Cup's "disallowed goal in
+  Germany's 4–1 victory over England", disallowed "because the assistant referee did not call for a goal"
+  (Wikipedia), and FIFA's own page: "Two incidents involving England and Germany in 1966 and 2010 tend to dominate
+  discussions". The 2012 trial systems (Bleacher Report, Jul 5 2012, before the decision): six cameras per goal and
+  "less than 0.5 seconds", or a "microchip implanted in the ball, accompanied by low magnetic waves around the goal".
+  No page gives the cameras' frame rate or the accuracy in centimetres. Build-It use (our reading): the whole ball
+  must cross the whole line, too fast and too often hidden by players for the eye (problem); cameras high under the
+  roof (fix); one camera cannot judge depth (break); seven per goal together find the ball in 3D (fix); the referee
+  needs the answer at once (break); his watch buzzes within a second (fix); a machine must be trusted (break); every
+  stadium is tested and the referee checks it before each match (fix); reveal: the 2014 World Cup's first goal given
+  by the machine. A script names no player, team crest or maker, and tells 2010 as "a World Cup goal that was not
+  given".
+  [Inside FIFA, World Cup 2022](https://inside.fifa.com/innovation/world-cup-2022/goal-line-technology),
+  [FIFA Quality Programme](https://inside.fifa.com/en/innovation/standards/goal-line-technology/fifa-quality-programme-for-goal-line-technology),
+  [Inside FIFA, Women's World Cup 2023](https://inside.fifa.com/en/innovation/womens-world-cup-2023/goal-line-technology),
+  [Wikipedia, Goal-line technology](https://en.wikipedia.org/wiki/Goal-line_technology),
+  [Bleacher Report, Jul 5 2012](https://bleacherreport.com/articles/1248536-world-football-how-will-goal-line-technology-work)
+- A new everyday build for the planes and phones topics, airplane mode (not in LINEUP; cover question "Why do you
+  have to put your phone in airplane mode?"). The US rule: "Cellular telephones installed in or carried aboard
+  airplanes, balloons or any other type of aircraft must not be operated while such aircraft are airborne (not
+  touching the ground)" (47 CFR 22.925, the FCC's rule, Cornell LII). Why: "Cell phones are different from other PEDs
+  on aircraft in that they can interfere with the cellular networks on the ground", and "For this reason, in 1991,
+  the FCC issued a rule that prohibited the use of certain cell phones on aircraft during flight"; the FAA's part is
+  "to prevent potential interference with aircraft communications and navigation equipment" (FAA testimony, Nicholas
+  A. Sabatini, DOT, Jul 14 2005); "The former is issued by the FAA and the latter by the FCC" (PopSci, Tom Hawking,
+  Dec 24 2024). What pilots hear: "there's this really annoying buzz going through the headset and it kind of sounds
+  like there's a mosquito in my ear" (a pilot's TikTok, in Australian Traveller, Kassia Byrnes, Jan 31 2025); "If the
+  phone receives a call or text, that could trigger the noise in the pilot's headset" (CBS Minnesota, Jeff Wagner,
+  Feb 25 2025); on landing "cell phones approach closer to the range of cell towers" (SlashGear, Chris Littlechild,
+  Nov 11 2025). Not a crash risk: "the plane will not fall out of the sky" (HuffPost UK, a pilot, undated); "I'm not
+  going to say the odds [...] are zero, but they're next to zero" (Levy, in PopSci); but "if too many passengers on
+  the plane fail to toggle on Airplane Mode on their phones, it could lead to issues" for pilots talking to air
+  traffic control (PhoneArena, Alan Friedman, Dec 9 2024, on a pilot's video). Europe's way round it: "Passengers
+  aboard flights in the EU will be able to use their mobile phones to the maximum of their capacity and features";
+  "The service is provided within the cabin of an equipped aircraft using special network equipment, the so-called
+  'pico-cell'", "to connect the users and route calls, texts, and data, typically via a satellite network" (European
+  Commission release, Nov 24 2022; RCR Wireless, Nov 28 2022, the same). PopSci dates the EU change 2022 and CBS
+  "Since 2023", so a script says "Europe changed its rules" with no year. The battery: "it ramps its transmitter to
+  full power and keeps searching", and "a forgotten phone often lands with a startlingly dead battery" (AeroCorner,
+  Tim de Vries, Aug 10 2026, updated Oct 15 2026, no source given; a script uses it only with a second source).
+  Build-It use (our reading): a phone keeps calling out for a mast, and it cannot crash the plane, so why switch it
+  off (problem + question); high in the air it upsets the phone networks on the ground (break), so a 1991 rule keeps
+  it off in flight (fix); near the ground its signal buzzes in the pilots' headsets while they talk to the tower
+  (break); airplane mode stops the phone sending (fix); people still want to be online (break); approved Wi-Fi on
+  board, and in Europe a tiny phone mast in the cabin that talks to the ground by satellite (fix); reveal: it is
+  about radio noise, not about crashing. No airline, phone maker or pilot named on screen.
+  [Cornell LII, 47 CFR 22.925](https://www.law.cornell.edu/cfr/text/47/22.925),
+  [DOT, Jul 14 2005](https://www.transportation.gov/content/cell-phones-aircraft-nuisance-or-necessity),
+  [PopSci, Dec 24 2024](https://www.popsci.com/science/is-airplane-mode-necessary/),
+  [Australian Traveller, Jan 31 2025](https://australiantraveller.com/australia/aeroplane-mode),
+  [CBS Minnesota, Feb 25 2025](https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode),
+  [SlashGear, Nov 11 2025](https://www.slashgear.com/2019375/what-happens-if-dont-put-phone-on-airplane-mode-during-fight),
+  [HuffPost UK](https://huffingtonpost.co.uk/entry/aeroplane-mode-purpose-explained_uk_6756dd0be4b0a775f3921789),
+  [PhoneArena, Dec 9 2024](https://www.phonearena.com/news/pilot-explains-why-you-need-to-put-your-phone-in-airplane-mode-when-flying_id165666),
+  [European Commission, Nov 24 2022](https://digital-strategy.ec.europa.eu/en/news/5g-planes-wi-fi-road-commission-decision-opens-new-opportunities-innovation),
+  [RCR Wireless, Nov 28 2022](https://www.rcrwireless.com/20221128/featured/europe-authorizes-in-flight-5g-services),
+  [AeroCorner, Oct 15 2026](https://aerocorner.com/blog/what-is-the-point-of-airplane-mode/)
+- For the phone-in-the-cold idea (18:00 entry), Apple's own words and a figure. "iPhone, iPad, and iPod work best at
+  0° to 35° C (32° to 95° F) ambient temperatures"; "When using your device in a very cold environment, you may notice
+  a decrease in battery life"; "Once the battery's temperature returns to its normal operating range, its performance
+  will return to normal as well" (Apple, "Batteries - Maximizing Performance", undated, read on its Kenya English
+  page); Apple Support adds "ideally 16° to 22°C (62° to 72°F)" and "This condition is temporary" ("Charge and
+  maintain your iPhone battery", Apr 8 2025). The figure: "A battery that provides 100 percent capacity at 27°C (80°F)
+  will typically deliver only 50 percent at –18°C (0°F)", and "At –20°C (–4°F) most batteries are at about 50 percent
+  performance level", because "Cold temperature increases the internal resistance and lowers the capacity"; "The
+  reduced capacity at low temperature only applies while the cell is in that condition" and "will recover in room
+  temperature" (Battery University, BU-502, updated Oct 27 2021; it adds that the drop "differs with battery
+  chemistry", so the figure is for batteries in general). Neither page covers charging a frozen phone, so the 18:00
+  entry's Live Science and BGR lines stay the sources for that break. Build-It use (our reading): the stat line can
+  say "in a hard frost, about minus 18, a battery gives only about half its power", and the reveal "it comes back once
+  it is warm", in Apple's own words.
+  [Apple, Maximizing Performance](https://www.apple.com/ke/batteries/maximizing-performance/),
+  [Apple Support, Apr 8 2025](https://support.apple.com/en-gb/105105?os=a),
+  [Battery University, BU-502](https://batteryuniversity.com/article/bu-502-discharging-at-high-and-low-temperatures)
+- For the airplane-window idea (18:00 entry), the hole's size and newer pages. "The hole, which is the size of a
+  pinprick, can be found at the lower centre of the window" (NZ Herald, undated, written from news.com.au and AFAR);
+  "The middle pane is where you'll find the small hole", with the cabin "usually equivalent to about 6,000–8,000 feet
+  above sea level" (GlobalAir, Divinity Price, Aug 22 2025); "If the outer pane were ever to fail — which is an
+  extremely rare occurrence — the middle pane is still sturdy enough to take over the job of bearing the pressure"
+  (IFLScience, Tom Hale, Feb 3 2026). Still no maker's page newer than GKN's 2015 interview and no size in
+  millimetres. IFLScience's cabin "around 3.6 kilograms (8 pounds) per square inch" does not agree with io9's "about
+  11 psi" (18:00 entry), so a script keeps io9's comparison or GlobalAir's range and calls the hole "the size of a
+  pinprick".
+  [NZ Herald](https://nzherald.co.nz/travel/reason-for-mysterious-tiny-hole-on-aeroplane-windows/27GNS3466ZB2VMD25CBNZWLDUQ),
+  [GlobalAir, Aug 22 2025](https://www.globalair.com/articles/why-do-airplane-windows-have-tiny-holes?id=11063),
+  [IFLScience, Feb 3 2026](https://www.iflscience.com/why-is-there-a-tiny-hole-in-airplane-windows-82433)
+- For the fireworks idea (17:00 and 18:00 entries), a temperature for blue at last, and a disputed one. "The problem
+  is that it decomposes above roughly 1,200°C" (Galactic Fireworks blog, James Turver, May 17 2023, no source given).
+  A 2020 paper: blue is "limited by a maximum reaction temperature; for example, Conkling and Shidlovsky supposed
+  1500 K" (about 1,230 C, our arithmetic, so the blog's figure is the old textbook one), but "according to Sturman
+  they should be wrong", and the paper's own modelling keeps "copper(I) chloride up to 2500 K" (Glück, Klapötke,
+  Küblböck, "Fine-Tuning: Advances in Chlorine-Free Blue-Light-Generating Pyrotechnics", Eur. J. Inorg. Chem. 2020).
+  "At higher temperatures CuCl dissociates and lines of atomic copper are present in the spectrum", so "Adequate
+  control of temperature is therefore required for blue-burning compositions" (Wikipedia, "Pyrotechnic colorant").
+  The blue itself: "435–480 nm and 428–452 nm" (the 2020 paper). A cleaner blue is still a research problem: "Only
+  copper salts in combination with chlorine seem to be high-performing blue light emitters" (the same paper).
+  Build-It use (our reading): a script keeps "too hot and the blue falls apart" and gives no temperature; if a number
+  is wanted, "about 1,200 degrees" only as "the old rule of thumb".
+  [Galactic Fireworks, May 17 2023](https://www.galacticfireworks.co.uk/blogs/learn-about-fireworks/the-science-behind-fireworks-how-different-chemicals-create-explosive-colours),
+  [Glück et al., EJIC 2020 (LMU copy)](https://epub.ub.uni-muenchen.de/71295/1/ejic.201901097.pdf),
+  [Wikipedia, Pyrotechnic colorant](https://en.wikipedia.org/wiki/Pyrotechnic_colorant)
+
+Platform notes
+- Revid's study of TikToks made with its own tool (vendor data; in its words "they show what well-performing videos
+  share, not what causes views"; page updated Nov 6 2026; 176,367 videos with 1,000+ likes posted Oct 1 2025 to Oct
+  16 2026): "faceless tutorials, at a 156K median against 52K for on-camera tutorials"; "16 to 30 second videos had
+  the highest median views (about 141K)" (a larger index), yet "every length bucket from under 15 seconds to 10
+  minutes had a median between 58K and 76K views"; "videos with under 40 characters of speech had a 123K median and
+  20.2% passed 1M views", against a 68K median and 11.9% for videos talking throughout. Build-It use (our reading):
+  faceless explainers do best there, which is what Build-It is; length alone is no reason to cut the 61-78 s builds;
+  the little-speech result goes against narration, so it is a note, not a change: the main chat decides.
+  [Revid, updated Nov 6 2026](https://www.revid.ai/blog/the-anatomy-of-a-viral-short-2026)
+
+Checked, nothing new
+- Sounds: Website Builder Expert's "sounds to use this December" page is still last year's list ("Updated on
+  November 28, 2025"), so it says nothing of December 2026; Social Media Examiner's "science of attention" (May 7
+  2026) gives no sourced numbers; Socialinsider's Reels audio page (updated Sep 29 2026) gives no data.
+- Free sources: searches for Higgsfield's unlimited video in December and for new free stock video returned only
+  pages already here (Higgsfield's own unlimited and Seedance pages, Coverr, Colorlib, Wyzowl, TechRadar, Vecteezy,
+  Magnific); no new free video window found. The rule stands: the website with the Unlimited switch only, and no
+  video jobs from Nov 29.
+- Trends: YouTube searches gave the Made on YouTube 2026 pages (here); TikTok searches gave Virlo's November page
+  and the monthly lists already here.
+
+Not read
+- ScienceBlog's window page (the site refused the reader), the FCC's 2009 consumer page in the UNT web archive (only
+  the archive's frame came back), fifa.com's standards page (a redirect to inside.fifa.com, not followed; the Quality
+  Programme page covers it).
+- For a later run: for airplane mode, the FCC's own words on why a phone in the air troubles the networks below, and
+  a second source for the battery drain; for goal-line technology, the accuracy FIFA's tests ask for and the cameras'
+  frame rate.
