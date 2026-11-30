@@ -4,10 +4,12 @@
    "id": "6b0b56265d4376bde3e31316",
    "channel": "6b0287e98541f09ecb5f9fae",
    "service": "youtube",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-11-30T20:40:47.000Z",
    "planned": "2026-11-30T12:40:00-08:00",
-   "created": "2026-11-28T22:30:53+00:00"
+   "created": "2026-11-28T22:30:53+00:00",
+   "sentAt": "2026-11-30T20:41:05.998Z",
+   "link": "https://www.youtube.com/shorts/z90EkgMFOxk"
   }
  }
 }
