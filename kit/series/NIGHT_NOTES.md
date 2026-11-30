@@ -3331,3 +3331,64 @@ reason said, the look-3 picture, the topics.
     What the speech check taught: Mansour says qaf as "g" in dialect text (قشرته, قدّامه, بفرقعة), which is right for
     him, and Whisper then writes odd words; two emphatic letters in a row slur ("يسقّط طيارة", "يسدّ طريق": reworded to
     "يكسّر طيارة", "يوقّف الموية"), and so can "بس ال..." before a ح ("بس الحبة" -> "بس لو الحبة نشفت").
+
+## Nov 30 2026 (midday run, 11:23 PT): 124 the black box, 125 the touchscreen, 126 GPS (STYLE v4, Saudi-dialect Arabic; post Wed Dec 2 PT)
+- TODAY Mon Nov 30 PT, TOMORROW Tue Dec 1 PT, but Tuesday already carries six builds (118-123), so 124-126 take
+  Wednesday's first three slots, as the evening run of Nov 29 set out: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z /
+  19:00Z Dec 2), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT
+  (08:30Z / 11:30Z / 14:30Z; 6 h after 123's 18:30 PT Tue). Every at: turned back into PT with `TZ=America/Los_Angeles
+  date -d`. YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the evening run of Nov 30, builds 127-129; 126's line 10 promises 127, a golf ball, "dimples and
+  all"): Wed Dec 2 PT EN 13:30 / 16:00 / 18:30, AR Instagram 09:00 / 12:00 / 15:00, AR TikTok 12:30 / 15:30 / 18:30 PT.
+- Step 0, a mistake to avoid: a tools.yml status was dispatched by habit at 19:38Z (third run in a row; the rule of
+  Nov 29 10:05 says only the evening run reads Buffer). Cancelling it was refused by this session's permission check, so
+  it ran: English read (46 -> 41 requests), Arabic skipped (0 left, under READ_RESERVE). DO NOT DISPATCH STATUS FROM THE
+  MIDDAY RUN: read state/buffer-quota.json and the state files only. What it showed: 112-114 English Instagram + TikTok
+  sent at 06:00 / 08:30 / 11:00 PT; 115-117 and sm09 English scheduled; Arabic not re-read since Nov 30 04:10Z.
+  Nothing requeued. yt_desk check: nothing overdue.
+- A second lesson: a commit that touches media/ (the Pages retirement, `git rm media/...`) starts a posting run unless
+  its message carries [skip ci]. The retirement commit fcced138 did (run 19:49Z): it scheduled 119-121's English
+  Instagram + TikTok (Tue 16:30Z / 19:00Z / 21:30Z), the job this run's push was meant to do, for 8 requests (41 -> 33).
+  The English queues are 10 of 10 again (115-121, sm06, sm07, sm09), so the post files of 124-126 went up with
+  [skip ci]: a posting run now would only spend 2 requests. The evening run's push adds the waiting English targets in
+  due-time order (122, 123 first); a check-in of this session at 06:30Z Dec 2 (22:30 PT Tue) dispatches post.yml once
+  if any English target of 124-126 still waits. English allowance 33 (reset about Dec 10): about two more days.
+- Pages: retired 106-108 (English all sent, Arabic due Nov 29 and not re-read, Studio uploads in the ledger): media/
+  1.1 GB -> 977 MB, about 1.05 GB with 124-126 (about 23 MB per build in both languages). Next: 109-111, then 112-114.
+- Repo size: GitHub's API reports the repo at about 11.3 GB (11,314,669 KB; 2.1 GB on Nov 17, GitHub asks for under
+  5 GB): every project's videos stay in history. Moving the videos to Releases is still the open technical task.
+- LINEUP: 124-126 taken (pushed first); 135 why airplane wings bend, 136 the stripes in toothpaste, 137 the long pin on
+  the plug appended from higgsfield/ideas.md (eleven entries ahead: 127-137).
+- Scripts: EN 191 / 191 / 194 words, AR 137 / 136 / 138 words (white Saudi dialect, NIGHT_NOTES Nov 30 02:10);
+  check_plain OK; check_hook passes (EN hooks 4.5 / 4.0 / 3.4 s, problem told by 9.3 / 8.4 / 7.4 s; AR hooks 5.2 /
+  4.3 / 4.0 s, line 2 ending by about 9.6 / 7.9 / 7.0 s). One check_hook FAIL on the first drafts: a comma in line 1
+  ("works with a sausage, but not with a glove") counts as two pictures; dropping the comma passes.
+- Voices (voice runs at 19:48Z, one per kit): blackbox EN 68.69 s / AR 73.85 s, touchscreen EN 68.62 / AR 71.07, gps EN
+  70.58 / AR 69.01 (kept: popcorn shipped at 70.6 s). Credits asked: EN 1,012 + 1,053 + 1,054, AR 781 + 756 + 733
+  characters. Whisper small on the English voices: blackbox 0/191, touchscreen "phone's" -> "phone" and "pinch to zoom"
+  -> "pinched to zoom" (kept; the mix is heard right), gps number formats only. check_ar_voice: no weak lines (max 19%,
+  the 2010 line; Whisper writes Mansour's dialect qaf as g: يلغونه).
+- Scenes (LOOK = 3, each set names its light):
+  - blackbox.py (sky, desk, lab, fire, sea, field, lab50, couch): recorder() a three-quarter flight recorder (paint
+    black -> orange, white reflective stripes, the armoured memory end on, the beacon on the side, soot), core() the
+    memory cut open (steel, insulation, board; heat and cool), board() a bare board that shatters, flames(), ship(),
+    remote(); airwindow.jet(oval=True) for the night jet. Hook: an x-ray circle finds the box in the tail while the
+    camera zooms there and brings the tail to the middle (translate to lerp(tail, centre), scale, translate back).
+  - touchscreen.py (phone, glass, grid, old, glove, circuit, snow, call): sausage(), wool_finger(smart=silver tip),
+    ripple(), Sheet (a layer seen at an angle with pt(u, v)), grid_on() (rows, columns, charge dots, scan ring, lit
+    crossings, drain), mitten(); phone.phone() and phone.finger(). finger() draws down from its tip: a finger pressing
+    from above needs ang about 168.
+  - gps.py (street, orbit, measure, map, clocks, corner): city_map(), clock_face(rate), blue_dot(), hand_phone();
+    circles() draws distance circles from fixed ground points through P0, err grows them all (the cheap clock);
+    phone.phone / satellite / earth.
+- Checks: anchors all found, sweeps clean, save/restore balanced in both languages for all three; covers inside the
+  grid crop (EN "AIRPLANE'S BLACK BOX", "TOUCHSCREEN", "GPS"; AR "الصندوق الأسود", "شاشة اللمس", "الجي بي إس").
+- Produce (one slug per run; commits a28dd9d 20:37Z blackbox, 6941012 / f7a8b18 20:47Z touchscreen and gps): blackbox
+  EN 71.8 s / AR 76.93 s, touchscreen EN 71.73 / AR 74.17, gps EN 73.67 / AR 72.1; all -14.0 LUFS, peaks -1.8 to -2.1
+  dBFS, covers true; 11.9 / 12.4, 11.4 / 11.2, 12.0 / 11.4 MB. QA sheets looked at in both languages. Whisper small on
+  the mixes: blackbox 0/191, touchscreen 1/191 ("phone's"), gps number formats plus "It" -> "Hit" under the reveal's
+  whoosh (CI's base.en heard the gps tag as "have you still been around"; small hears it right).
+- Posts (d826ef6, pushed 20:54Z with [skip ci] after Pages run 46509986625 on f7a8b18, which holds all three produce
+  commits, succeeded): no posting run, so state/ep124-126.json have no targets yet. The six English Instagram + TikTok
+  targets wait for room in the 10-post queue (the evening run's push adds 122-125 once 115-117 and sm09 are out; 126
+  follows); Arabic held; YouTube held for Studio (the main chat). Check-in trig_01DXJ6XDutesstHDGj6Wz8hh at 06:30Z Dec 2.
