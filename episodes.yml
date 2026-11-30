@@ -124,3 +124,5 @@ episodes:
   - {slug: ep119-airwindow, kit: airwindow, look: 2}
   - {slug: ep120-airbag, kit: airbag, look: 2}
   - {slug: ep121-offside, kit: offside, look: 2}
+  - {slug: ep122-headphones, kit: headphones, look: 2}
+  - {slug: ep123-popcorn, kit: popcorn, look: 2}
