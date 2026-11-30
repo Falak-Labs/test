@@ -1,0 +1,170 @@
+{
+ "title": "My kids",
+ "slow_take": true,
+ "word": {
+  "full": "Daughter",
+  "parts": [
+   "Daugh",
+   "ter"
+  ],
+  "say": [
+   "DAW",
+   "ter"
+  ],
+  "tts": [
+   "Daw",
+   "ter"
+  ],
+  "slow": "Daw... ter.",
+  "mean": "بنت",
+  "ar": {
+   "ma": "دوتر",
+   "pa": "دوتر"
+  }
+ },
+ "en": [
+  [
+   "How many children do you have?",
+   "A",
+   "girl",
+   {}
+  ],
+  [
+   "I have one daughter.",
+   "L",
+   "heart",
+   {}
+  ],
+  [
+   "She is five years old.",
+   "A",
+   "star",
+   {}
+  ],
+  [
+   "She loves to play.",
+   "L",
+   "smile",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Daughter",
+  "mark": [
+   3,
+   5
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Daughter fiha GH, walakin 7ta wa7d ma kaynte9ha! Chno s-ser? Bqa 7ta l-akhir!",
+    "Daughter فيها GH، ولكن حتى واحد ما كينطقها! شنو السر؟ بقا حتى للآخر!",
+    "Daughter has GH, but nobody says it! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بنت",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Chhal mn weld 3ndek?",
+    "شحال من ولد عندك؟"
+   ],
+   [
+    "3ndi ghir bent wa7da.",
+    "عندي غير بنت وحدة."
+   ],
+   [
+    "3ndha khams snin.",
+    "عندها خمس سنين."
+   ],
+   [
+    "Katbghi tl3eb bzzaf.",
+    "كتبغي تلعب بزاف."
+   ],
+   [
+    "Katmchi l-lmedrasa.",
+    "كتمشي للمدرسة."
+   ]
+  ],
+  "ph5": [
+   "She goes to school.",
+   "A",
+   "school",
+   {}
+  ],
+  "sent": {
+   "en": "My daughter loves her grandmother's couscous!",
+   "hot": [
+    1
+   ],
+   "dz": "Bentti kat7eb kesksou dyal jeddtha!",
+   "ar": "بنتي كتحب الكسكس ديال جدتها!"
+  },
+  "ah": [
+   "دو",
+   "تر"
+  ],
+  "mean": "بنت",
+  "hookq": "علاش هاد الحروف ساكتين؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Daughter fiha GH, bas wala 7ada byilfozha! Shu es-sirr? Dallak la-akher!",
+    "Daughter فيها GH، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!",
+    "Daughter has GH, but nobody says it! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بنت",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Kam walad 3indak?",
+    "كم ولد عندك؟"
+   ],
+   [
+    "3indi bint wa7de bas.",
+    "عندي بنت وحدة بس."
+   ],
+   [
+    "3umrha khamis snin.",
+    "عمرها خمس سنين."
+   ],
+   [
+    "Bti7ibb tel3ab ktir.",
+    "بتحب تلعب كتير."
+   ],
+   [
+    "Bturo7 3al-madrase.",
+    "بتروح عالمدرسة."
+   ]
+  ],
+  "ph5": [
+   "She goes to school.",
+   "A",
+   "school",
+   {}
+  ],
+  "sent": {
+   "en": "My daughter loves her grandmother's maqluba!",
+   "hot": [
+    1
+   ],
+   "dz": "Binti bti7ibb maqlubet jiddetha!",
+   "ar": "بنتي بتحب مقلوبة جدّتها!"
+  },
+  "ah": [
+   "دو",
+   "تر"
+  ],
+  "mean": "بنت",
+  "hookq": "ليش هاد الحروف ساكتين؟",
+  "stay": "ضلك للآخر!"
+ }
+}

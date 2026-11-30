@@ -1,0 +1,11 @@
+# Yallah Say, episode 33: the pupils' English lines that both dialects share (hard word: Mountain).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Let's go to the mountains!
+L | p02k | It's very cold up here.
+A | p03k | Look at the view!
+L | p04k | I'm tired. Let's rest.
+A | p05k | Take a photo of me, please.
+A | w5 | Mountain!
+L | Lw | Mountain!
+A | Asl | Mown... tin.
+L | Lsl | Mown... tin.

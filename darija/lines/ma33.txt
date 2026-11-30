@@ -1,0 +1,13 @@
+# Yallah Say, episode 33 (ma): five phrases, quiz, hard word (Mountain) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Mountain ما كينطقش بتين! كيفاش كينطق؟ بقا حتى للآخر!
+T | p01t | يالله نطلعو للجبل!
+T | p02t | برد بزاف هنا.
+T | p03t | شوف شحال زوين المنظر!
+T | p04t | عييت. نرتاحو شوية.
+T | p05t | صورني عافاك.
+T | tw | Mountain.
+T | w6 | Good job! Mountain!
+L | v1 | The Atlas mountains are beautiful!
+T | v2 | جبال الأطلس زوينين!
+T | Tsl | Mown... tin.

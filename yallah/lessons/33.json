@@ -1,0 +1,170 @@
+{
+ "title": "In the mountains",
+ "slow_take": true,
+ "word": {
+  "full": "Mountain",
+  "parts": [
+   "Moun",
+   "tain"
+  ],
+  "say": [
+   "MOWN",
+   "tin"
+  ],
+  "tts": [
+   "Mown",
+   "tin"
+  ],
+  "slow": "Mown... tin.",
+  "mean": "جبل",
+  "ar": {
+   "ma": "ماونتن",
+   "pa": "ماونتن"
+  }
+ },
+ "en": [
+  [
+   "Let's go to the mountains!",
+   "A",
+   "sun",
+   {}
+  ],
+  [
+   "It's very cold up here.",
+   "L",
+   "snow",
+   {}
+  ],
+  [
+   "Look at the view!",
+   "A",
+   "star",
+   {}
+  ],
+  [
+   "I'm tired. Let's rest.",
+   "L",
+   "sleepy",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Mountain",
+  "mark": [
+   4,
+   8
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Mountain ma kaynte9ch b-tain! Kifach kaynte9? Bqa 7ta l-akhir!",
+    "Mountain ما كينطقش بتين! كيفاش كينطق؟ بقا حتى للآخر!",
+    "Mountain isn't said 'tain'! How is it said? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جبل",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Yallah nitle3o l-jbel!",
+    "يالله نطلعو للجبل!"
+   ],
+   [
+    "Berd bzzaf hna.",
+    "برد بزاف هنا."
+   ],
+   [
+    "Chouf chhal zwin l-mandar!",
+    "شوف شحال زوين المنظر!"
+   ],
+   [
+    "3yit. Nertahou chwiya.",
+    "عييت. نرتاحو شوية."
+   ],
+   [
+    "Sewwerni 3afak.",
+    "صورني عافاك."
+   ]
+  ],
+  "ph5": [
+   "Take a photo of me, please.",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The Atlas mountains are beautiful!",
+   "hot": [
+    2
+   ],
+   "dz": "Jbal l-atlas zwinin!",
+   "ar": "جبال الأطلس زوينين!"
+  },
+  "ah": [
+   "ماون",
+   "تن"
+  ],
+  "mean": "جبل",
+  "hookq": "كيفاش كنقراو هاد الجزء؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Mountain ma btinlafez b-tain! Kif btinlafez? Dallak la-akher!",
+    "Mountain ما بتنلفظ بتين! كيف بتنلفظ؟ ضلك للآخر!",
+    "Mountain isn't said 'tain'! How is it said? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جبل",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Yalla nitla3 3al-jabal!",
+    "يلا نطلع عالجبل!"
+   ],
+   [
+    "Ktir bard hon.",
+    "كتير برد هون."
+   ],
+   [
+    "Shuf shu 7ilu el-mandar!",
+    "شوف شو حلو المنظر!"
+   ],
+   [
+    "T3ibt. Nirtaa7 shwayy.",
+    "تعبت. نرتاح شوي."
+   ],
+   [
+    "Sawwirni law sama7t.",
+    "صوّرني لو سمحت."
+   ]
+  ],
+  "ph5": [
+   "Take a photo of me, please.",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The mountains of Palestine are beautiful!",
+   "hot": [
+    1
+   ],
+   "dz": "Jbal Filasteen 7ilwe!",
+   "ar": "جبال فلسطين حلوة!"
+  },
+  "ah": [
+   "ماون",
+   "تن"
+  ],
+  "mean": "جبل",
+  "hookq": "كيف بنقرا هاد الجزء؟",
+  "stay": "ضلك للآخر!"
+ }
+}
