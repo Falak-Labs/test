@@ -3322,8 +3322,10 @@ reason said, the look-3 picture, the topics.
 9. THE SHOW: its own Arabic lines follow this rule; Arabic closing lines are kit survivalpromov5 (dialect, normal
    speed) with or_boss "ولا الزعيم يفوز" and next "العالم الجاي قريب" (kit/show/README.md, top note). sm09, made Nov 29,
    went out with standard-Arabic lines; it is not redone.
-10. POST TEXTS: config.yml's Arabic caption lines are back in the dialect ("البناء الجاي: {next} تابعنا عشان ما
-    يفوتك."). Titles and descriptions stay plain written Arabic.
+10. POST TEXTS: the Arabic title and caption text of a build are written the way the narrator talks (the hook line
+    as he says it, "ليش شبابيك الطيارة مدوّرة؟", "منشن صاحبك اللي ..."), as they were before Nov 29; the `seo` paragraph
+    and the hashtags stay plain written Arabic, because that is what people type into search. config.yml's Arabic
+    caption lines are back in the dialect ("البناء الجاي: {next} تابعنا عشان ما يفوتك."). Posts of 118-123 rewritten.
 11. REDONE BY THE MAIN CHAT (Nov 30): the Arabic of builds 118-123. New scripts, scene words (KEYS, EMPH, labels), voices
     (67.0-72.8 s) and Arabic videos, all before their YouTube upload; the English of those builds is untouched.
     What the speech check taught: Mansour says qaf as "g" in dialect text (قشرته, قدّامه, بفرقعة), which is right for
