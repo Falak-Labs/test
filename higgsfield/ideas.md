@@ -10480,3 +10480,130 @@ Not read
 - For a later run: for the decaf idea, a museum or company-history page on the sea-water story, and the EU's own
   wording; for the regen idea, the first mass-market hybrid's year from a maker's page, and a page on a car that
   reaches the foot of a mountain with more charge than it had at the top.
+
+## 2026-11-30 00:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; seven web-fetch agents read 23 of the 26 pages they were given)
+- A new everyday build for the planes topic, the escape slide behind "arm doors and cross-check" (not in LINEUP or
+  these notes; cover question "What does 'arm the doors and cross-check' mean?"). Arming: pushing the door lever "arms
+  the slide mechanism by linking the slide to the door sill. When the lever is in the 'armed' position, opening the
+  door pulls the slide out of its pack" (Smithsonian Air & Space, "How Things Work: Evacuation Slides", Mark Huber,
+  Nov 2007 per Wikipedia's citation); "the girt bar (a metal bar attached to the door end of the slide) is physically
+  attached to brackets either in or adjacent to the door sill" (Wikipedia); on some planes crews "insert or remove a
+  bar into or out of floor brackets" (a flight attendant's column, Los Angeles Times, Nov 26 2017, via PressReader).
+  Cross-check: "it's the second confirmation" (Islands, Mina Elwell, Aug 23 2025); "A second crew member physically
+  looks at the door and confirms the indication" (OpenExamPrep's cabin-crew study guide, updated Aug 2026). Disarm:
+  "disarming disconnects it so the door opens normally" (OpenExamPrep). The air: "an initial boost from a canister of
+  compressed carbon dioxide and nitrogen" that "provides only about one-third the volume needed", and "The remaining
+  volume is supplied by ambient air, channeled into the slides through aspirators" (Smithsonian; Gizmodo, May 9 2014:
+  "only a third of the air needed"); the bottle at "about 3,000 pounds per square inch", and a "750-cubic-inch
+  (12.3-litre) gas cylinder can fill a slide with about 850 cu ft (24 m3) of air" (Wikipedia; our comparison: a
+  bucket of gas fills a bedroom); the jet makes "a low-pressure area that opens valves and pulls in ambient air",
+  "two-thirds of the slide's volume" (SlashGear, Jul 14 2025). How fast: "Today's slides must deploy in six seconds",
+  from "–65 to 160 degrees Fahrenheit", against "25 seconds" in the early 1960s, and "unfurl in winds up to 25 knots"
+  (Smithsonian); "within 6 seconds of deployment starting (10 seconds at Type C exits)" (MiGFlug, Connor Kerr, Nov 17
+  2026). Why so fast: the US rule, 14 CFR 25.803(c): a plane of more than 44 seats "can be evacuated from the airplane
+  to the ground under simulated emergency conditions within 90 seconds", tested with "one exit from each exit pair",
+  outside light "no greater than 0.3 foot-candles" and only the plane's emergency lights (Appendix J, Cornell LII);
+  "An aircraft cannot empty in a minute and a half if it waits ten seconds at every door for the slides" (MiGFlug).
+  Slides are needed where the floor is "6 feet (1.8 m) or more above the ground" (Wikipedia, after the FAA). The
+  break at the gate: "Opening a door that is still armed is the most common cause of accidental slide deployments"
+  (MiGFlug); on a 757 "the slide pack fell 20 feet to the tarmac" and "The flight was delayed two hours", and IATA's
+  cost "can reach up to $200,000 for a single event" (LA Times); "Repack of an undamaged slide up to $12,000"
+  (MiGFlug); accidental deployments cost "$20 million in North America by cabin crew alone" (Wikipedia); the risk of
+  "serious injury or fatality to ground personnel" (OpenExamPrep). On water: slides "must often function as life rafts
+  for as many as 87 people" (Smithsonian); the slide-raft was put to IATA in 1965 by Jack Grant of Qantas
+  (Wikipedia). First slide: "developed and produced by Air Cruisers, founded by James F. Boyle", patent filed 1954,
+  granted 1956 (Wikipedia). Proof: Air France 358 ran off the end of a Toronto runway in 2005 and "all 309 aboard
+  escaped", mostly down the slides, with one slide not working (Smithsonian); a China Airlines 737 at Okinawa: "all
+  165 aboard escaped safely on inflatable slides" (Smithsonian; Aug 20 2007 per SlashGear); LOT 16 at Warsaw, Nov 1
+  2011, "in which all 231 people on board survived", and the Hudson ditching of Jan 15 2009, "About 64 people were
+  rescued from" its slide-rafts (MiGFlug). The fabric: "urethane-coated nylon" (MiGFlug) against "carbon fiber and
+  urethane-coated nylon" (SlashGear), so a script says only "a strong coated fabric". Build-It use (our reading):
+  hook "Every door on a plane can turn into a slide in about six seconds."; break1, the crew wants that only in an
+  emergency, never at the gate: so what does "arm the doors and cross-check" mean?; fix, "arm" clips a metal bar on
+  the slide's end into brackets in the floor, so the opening door drags the slide out; break, a bottle small enough to
+  hide in the door holds only a third of the air; fix, its fast jet sucks in outside air, so the slide stands up in
+  about six seconds; break, a door left armed at the gate fires its slide at the ground crew; fix, "cross-check", a
+  second crew member looks at each door, and "disarm" unhooks the bar before anyone opens it; break, a landing on
+  water; fix, the slide comes off and floats as a raft; reveal, "arm" means the slide is hooked to the floor, and in
+  Toronto in 2005 all 309 people got out, mostly down the slides; stat "6 SECONDS", with the 90-second rule; tag one
+  light line. No airline names or logos on screen, no faces.
+  [Smithsonian Air & Space, How Things Work: Evacuation Slides](https://www.smithsonianmag.com/air-space-magazine/how-things-work-evacuation-slides-22196601/),
+  [Wikipedia, Evacuation slide](https://en.wikipedia.org/wiki/Evacuation_slide),
+  [MiGFlug, Nov 17 2026](https://migflug.com/afterburner/?p=33237194),
+  [SlashGear, Jul 14 2025](https://www.slashgear.com/1909357/airplane-emergency-slides-use/),
+  [Gizmodo, May 9 2014](https://gizmodo.com/how-airplane-evacuation-slides-deploy-in-under-6-second-1573987089),
+  [14 CFR 25.803, Cornell LII](https://www.law.cornell.edu/cfr/text/14/25.803),
+  [14 CFR Part 25 Appendix J, Cornell LII](https://www.law.cornell.edu/cfr/text/14/appendix-J_to_part_25),
+  [Islands, Aug 23 2025](https://www.islands.com/1943339/meaning-of-cross-check-to-flight-attendants/),
+  [OpenExamPrep, Aug 2026](https://open-exam-prep.com/study-guides/ng-ncaa-cabin-crew-member/aircraft-exits/exits-slides-normal-operation),
+  [Los Angeles Times via PressReader, Nov 26 2017](https://www.pressreader.com/usa/los-angeles-times/20171126/282806421621637)
+- A new everyday build for the money topic, the coin slot that spots a fake (not in LINEUP or these notes; cover
+  question "How does a vending machine know a coin is fake?"). The tests: "Vending machines use light sensors to
+  measure the size of a coin" and "electromagnets to detect the metal type" (Gizmodo, Casey Chan, Mar 22 2016, a short
+  piece); a coil makes "an alternating electromagnetic field", the coin's effect on it "depends upon the coin's
+  diameter, thickness, conductivity and permeability", and a coin it does not know "is diverted onto reject track 24
+  which leads to a coin return window" (US patent 4,488,116, "Inductive coin sensor for measuring more than one
+  parameter of a moving coin", George A. Plesko for Mars, Inc., filed Sep 22 1981, granted Dec 11 1984, whose "coin"
+  covers "genuine coins, tokens, counterfeit coins, slugs, washers"); an earlier design has "a pair of substantially
+  identical sensing coils wound around tube chutes", and a match "is accepted as valid. If not, the coin is rejected
+  as invalid" (US 4,448,297, Lewis I. Mendelsohn, filed Jun 18 1981, published May 15 1984). Where refused fakes go:
+  "rogue coins are rejected and consumers tend to use them elsewhere" (Government Business, undated, from the time of
+  the 2014 budget). The true story, Britain's round pound (issued "21 April 1983", Royal Mint, undated; "over 2.2
+  billion" made since, HM Treasury and Royal Mint, Jan 1 2017, whose fakes "cost taxpayers and businesses millions
+  every year"): "about 31 per 1,000 £1 coins were counterfeit" in 2011, "3.04% in 2013" and "just over 3%" in 2014
+  (Wikipedia, One pound coin), "about 3 percent" (NPR, Mar 18 2015), "one in 40 (2.55%)" in a Royal Mint survey of
+  May 2015 (HuffPost UK, undated), "As many as 45 million, or 3%" (Vending Times, Emily Jed, Oct 31 2016), "one in
+  30" (Entrepreneur, Rose Leadem, Mar 28 2017, after CNBC): the share moves with the year, so a script says "about
+  three in every hundred" and gives no year. The fix: "The new 12-sided £1 will be the most secure coin in the world"
+  and "it will enter circulation on 28 March 2017" (HM Treasury and Royal Mint, Jan 1 2017); "micro-lettering and
+  milled edges" and "a hologram-like image that changes from a '£' symbol to the number '1'", and round pounds had to
+  come back "before 15 October 2017 when they lose their legal tender status" (gov.uk, Mar 27 2017); two metals
+  ("Outer ring: nickel-brass", "Inner planchet: nickel-plated alloy") and "an undisclosed hidden security feature
+  called "iSIS"" (Wikipedia), "detectable by payment machines and coin counting systems" (Entrepreneur). The break for
+  the machines: "because of its shape and the different metal composition that gives it a different weight, most
+  existing vending machines cannot accept the new coin", at "as much as £32 million ($40 million)" for "the estimated
+  500,000 vending machines in the UK" (Vending Times, after the Automatic Vending Association); The Register's "the
+  grand total could rise to £100m" with "450,000 vending machines and 60,000 payphones" (Lester Haines, Mar 20 2014),
+  against the Royal Mint's "closer to a modest £15m to £20m" for the whole refit (same page); "an engineer will need
+  to visit each machine and upgrade the software" (Government Business); "not all machines will accept the new coin
+  from the date of introduction" (gov.uk, Mar 27 2017). The design on its back came from a public competition won by
+  a 15-year-old (Royal Mint; Wikipedia): a script names no one. Build-It use (our reading): hook "In Britain, about
+  three in every hundred pound coins were once fake."; break1, a machine has no eyes and no hands: so how does it know
+  a coin is real?; fix, the coin rolls past a light that measures its size; break, a fake can be the same size; fix,
+  a small coil makes a magnetic field, and each metal changes it in its own way, like a fingerprint, so a wrong one
+  drops to the return slot; break, good copies still fooled people and shops; fix, a 12-sided coin of two metals with
+  a hidden feature only machines can read; break, half a million machines could not take its new shape and weight;
+  fix, an engineer visited each one to update it; reveal, a real coin's size, thickness and metal change the field
+  exactly as they should; stat "3 IN 100" or "500,000"; line 13, the round pound stopped being money on 15 October
+  2017; tag one light line. Coins drawn plain, with no monarch's portrait (a real face), no logos.
+  [Gizmodo, Mar 22 2016](https://gizmodo.com/how-do-vending-machines-tell-the-difference-between-fak-1766392922),
+  [US 4,488,116](https://patents.google.com/patent/US4488116A/en),
+  [US 4,448,297](https://patents.google.com/patent/US4448297),
+  [Government Business, How will a new pound coin affect vending?](https://governmentbusiness.co.uk/node/30130),
+  [HM Treasury and Royal Mint, Jan 1 2017](https://www.gov.uk/government/news/2017-new-quid-on-the-block),
+  [HM Treasury and Royal Mint, Mar 27 2017](https://www.gov.uk/government/news/new-1-coin-becomes-legal-tender),
+  [Royal Mint, The UK £1 Coin](https://www.royalmint.com/stories/collect/the-uk-1-coin-the-most-secure-coin-in-the-world/),
+  [Wikipedia, One pound coin](https://en.wikipedia.org/wiki/One_pound_coin),
+  [NPR, Mar 18 2015](https://www.npr.org/sections/thetwo-way/2015/03/18/393849984/britain-unveils-a-new-1-pound-coin),
+  [HuffPost UK](https://huffingtonpost.co.uk/entry/how-many-fake-pound-coins-are-there-and-how-can-i-spot-one_uk_581896bce4b04660a43a5021),
+  [Vending Times, Oct 31 2016](https://www.vendingtimes.com/news/uk-vending-industry-rushes-to-convert-machines-before-new-a1-coin-begins-circulating-in-march/),
+  [The Register, Mar 20 2014](https://www.theregister.com/2014/03/20/12_sided_1_pound_coin_will_cost_100m/),
+  [Entrepreneur, Mar 28 2017](https://www.entrepreneur.com/article/292052)
+
+Checked, nothing new
+- Trends: this week's YouTube Shorts and Instagram Reels feature news (TechCrunch's "Short series" of Sep 23 2026,
+  Instagram's "Your Algorithm" controls, reference reels, the "Features" long-video test and "First Draft" are all in
+  these notes).
+- Free sources: the Cyber Monday AI video pages (Higgsfield's own free-unlimited post, invideo's offers, Pixazo and
+  BytePlus's toolkit, DIY AI's deal list, Picsart's Seedance page, Atlas Cloud's list) and the free stock video
+  roundups (Coverr, Colorlib, Wyzowl, TechRadar, Vecteezy) are here already, or paid. No new free video window:
+  pictures only, on the website with the Unlimited switch; no video jobs.
+
+Not read
+- traveller.com.au's "What does 'arm doors and cross check' mean on a plane?" (the reader called its address
+  invalid), the Royal Mint's "Counterfeit one pound coins" page (it opened the collecting homepage instead) and US
+  patent 6,398,001 (the reader needed a permission nobody was there to give).
+- For a later run: for the slide idea, the year slides became compulsory and a slide's weight; for the coin idea, the
+  Royal Mint's own count of fakes just before the switch and how many round pounds came back.
