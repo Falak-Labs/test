@@ -11402,7 +11402,7 @@ Checked, nothing new
 - Open video models: MiniMax H3, LTX-2.5 and Wan 3.0 are here. Images: OpenAI's Images 2.6 is GPT Image 2.6, which
   Higgsfield already gives unlimited.
 
-Follow-ups (about 06:06; one more web-fetch agent read 3 of 3 pages, one only in part)
+Follow-ups (about 06:02; one more web-fetch agent read 3 of 3 pages, one only in part)
 - The new titles above, read: Facts a Day's page (Mar 2026) shows two paragraphs and hides the rest behind its app,
   with no study or numbers; GlobalGPT's "Cyber Monday Deals 2026" is a 2025 article refreshed on Aug 7 2026 whose
   newest check is "August 5, 2026", so it shows no offer that runs now; the Columbia Teachers College working paper
