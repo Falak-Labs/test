@@ -1,6 +1,6 @@
 # Yallah Say, episode 31: the pupils' English lines that both dialects share (hard word: Daughter).
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | How many children do you have?
+A | p01k | How many kids do you have?
 L | p02k | I have one daughter.
 A | p03k | She is five years old.
 L | p04k | She loves to play.
