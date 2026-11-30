@@ -2936,7 +2936,8 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
    - tag: ONE light, dry closing line (he wants humour at the end of every video), said calmly, no laughing.
    - English: 180-205 words, reading grade 5 or lower, no sentence over 22 words.
    Model: series/sample_v4_lines.txt (build 117 retold; compare it with series/floatglass_lines.txt).
-4. ARABIC = SIMPLE ARABIC EVERYONE UNDERSTANDS. This replaces the Saudi-dialect script rule of Nov 22 (LINEUP.md). The
+4. [REPLACED Nov 30: the owner does not want fusha. Read "Nov 30 2026, 02:10 PT: ARABIC" further down instead of this rule.]
+   ARABIC = SIMPLE ARABIC EVERYONE UNDERSTANDS. This replaces the Saudi-dialect script rule of Nov 22 (LINEUP.md). The
    file is still <kit>_lines_ar_sa.txt and voices.yml still says dialect: saudi, only because the tools use those names.
    - Easy Modern Standard words that a Moroccan, an Egyptian, a Palestinian and a Saudi child all understand at first
      listen, in a warm spoken rhythm. Not heavy fusha, not any local dialect.
@@ -2968,7 +2969,8 @@ made from now on, in both runs, and for the show's own lines. Builds already mad
 8. What the owner has heard: an English sample (Miles) and an Arabic sample (Mansour, simple Arabic) in the main chat,
    Nov 29. If he changes a voice, voices.yml changes and these notes get a line.
 9. WHERE THIS OVERRIDES THE RUN PROMPTS (written Nov 22; they still describe Easton and dialect scripts): the VOICES
-   paragraph's "Use the dialect's own words and humour, never formal Arabic" and its dialect frames (now rule 4); step
+   paragraph's "Use the dialect's own words and humour, never formal Arabic" and its dialect frames (now the Arabic
+   rule of Nov 30: the white Saudi dialect with easy words; "never formal Arabic" holds again, the humour stays out); step
    3's word counts and "a joke from that dialect's everyday life" (now rules 3 and 4: the tag is one light line);
    step 4's "English voice over about 67 s or Arabic over about 76 s" (now 70 s and 75 s); step 6's length check (the
    gate is English 61-78.5 s now). "look: 2" stays in episodes.yml: the look-3 finish is switched on by LOOK = 3 in the
