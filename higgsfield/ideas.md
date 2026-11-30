@@ -11139,3 +11139,114 @@ Not read
   time of useful consciousness (needed a permission nobody was there to give; the lowercase URL loaded).
 - For a later run: Bluetooth Low Energy's battery figures and a yearly device count (the SIG's 2026 market dashboard
   showed none in its page text); the FAA AC's TUC table read from the PDF itself.
+
+## 2026-11-30 05:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 13 of 13 pages, one only in part)
+- A new planes-and-food build, "Why does food taste bland on a plane?" (no airline food, tomato juice or umami in
+  LINEUP or these notes; the cabin's pressure is the Nov 29 20:00 entry's ears-pop idea). The test: "A 2010 study
+  funded by Lufthansa" (Chowhound, David Bugg, Aug 5 2025), run by the Fraunhofer Institute for Building Physics in a
+  low-pressure chamber around a 16 m section of an A310 airliner (Fraunhofer's own page, whose later part came back
+  only as a summary, so not quoted; that page says October 2011). What drops: salt, "Perception is reduced by between
+  20 and 30 per cent", sugar "between 15 and 20 per cent" (Gulf News, Malavika Kamaraju, upd. Dec 6 2019, Lufthansa's
+  figures; Chowhound rounds both to "around 30%"); "Innately strong tastes such as the sour, bitter and the spicy are
+  less affected", "the taste threshold of acids remains the same", and umami "was the most unaffected by altitude"
+  (Gulf News). Why: "At cruising altitude humidity levels in the cabin are kept low, drying out the nose" (Gulf
+  News); Chowhound's "Approximately 80% of our sense of taste is influenced by our sense of smell" names no study, so
+  a script says only "much of flavour is smell". Gulf News quotes Lufthansa that the cabin "is equivalent to being at
+  a height of 3,000 metres", above the US limit of 8,000 ft (about 2,400 m; 14 CFR 25.841, Nov 29 20:00 entry), so a
+  script says "like a mountain town" with no figure. Noise: Robin Dando and Kimberly Yan of Cornell ("A Crossmodal
+  Role for Audition in Taste Perception", Journal of Experimental Psychology: Human Perception and Performance, online
+  March 2015): "in noisy situations – like the 85 decibels aboard a jetliner – umami-rich foods become your taste
+  bud's best buds", "with sweet taste inhibited and umami taste significantly enhanced" (Cornell Chronicle, Blaine
+  Friedlander, May 12 2015). Tomato juice: Lufthansa "had noticed that passengers were consuming as much tomato juice
+  as beer" (Cornell); in the air it "tastes far less acidic and more round and perhaps even a touch sweet" (Gulf
+  News). The kitchens, two ways: Lufthansa "did not add more salt or alternatively more sugar" but used "tomato
+  concentrate, orange oil, coffee oil", and "Dry herbs don't work very well. They turn into a hay flavour up there"
+  (its chef Ernst Derenthal); "Cardamom, lemon grass, curry flavours, these maintain their profile"; Emirates' chef:
+  "Foods need to be well-seasoned but not necessarily over-seasoned" (all Gulf News); airlines "intentionally
+  over-season their food" (an American Airlines spokesperson to the BBC, per Chowhound). Build-It use (our reading):
+  hook "On a plane, salt can taste up to 30 percent weaker, and the chef is not to blame." (18 words); break1, a meal
+  that tastes good in the kitchen tastes flat at cruising height: what changes between the kitchen and your seat?;
+  fix, the cabin is pumped up only to the pressure of a mountain town, because sea-level pressure would strain the
+  hull; break, that thin air is also very dry, the nose dries out, and much of flavour is smell; fix, scientists
+  rebuilt a slice of a cabin in a low-pressure chamber and served meals in it: salt 20-30% weaker, sugar 15-20%, while
+  sour, bitter and spicy held up; break, so just add salt?; fix, the kitchens pick flavours that survive the height
+  (tomato, citrus oil, curry, cardamom, lemongrass), and dried herbs, which taste like hay up there, stay off; break,
+  the engines roar at about 85 decibels, and noise dulls sweetness; fix, the same noise makes umami, the savoury taste
+  of tomatoes and cheese, stronger; reveal, the food is not worse up there, your nose and tongue are, which is why
+  tomato juice, sour on the ground, tastes round and almost sweet in the air; stat "UP TO 30% WEAKER"; tag one light
+  line (passengers drinking as much tomato juice as beer). No airline names, liveries or logos on screen; no faces.
+  [Chowhound, Aug 5 2025](https://www.chowhound.com/1925946/how-much-taste-you-lose-on-plane),
+  [Gulf News, upd. Dec 6 2019](https://gulfnews.com/uae/science/currying-flavour-at-10000-metres-1.68075705),
+  [Cornell Chronicle, May 12 2015](https://www.news.cornell.edu/stories/2015/05/planes-savory-tomato-becomes-favored-flavor),
+  [Fraunhofer IBP](https://www.ibp.fraunhofer.de/en/press-media/research-in-focus/a-feast-for-research.html)
+- A new football build, "Why does a football bend in the air?" (the curling free kick and the knuckleball; no Magnus
+  effect, knuckleball or World Cup ball design in LINEUP or these notes). The goal: in "1997's Tournoi de France",
+  "a year before the French won the World Cup", a free kick "from 35m with a powerful curling banana trajectory",
+  and "a ball-boy ten metres from the goal did duck to safety" (IOP release on EurekAlert and ScienceDaily, Sep 2
+  2010); "On that early summer night in Lyon" (Physics World, James Dacey, Sep 2 2010, "around 35 m"; Scientific
+  American's blog says "about 30 meters", so a script says 35 m with the IOP). The late hook: Guillaume Dupeux, Anne
+  Le Goff, David Quéré and Christophe Clanet ("The spinning ball spiral", New Journal of Physics, 2010; École
+  Polytechnique and ESPCI): "The friction exerted on a ball by its surrounding atmosphere slows it down enough for the
+  spin to take on a greater role" (IOP); "the ball's velocity decreases more quickly than its spin rate, and at a
+  certain point the spin becomes dominant" (SciAm), so the curve tightens into a spiral; it takes a kick "from a large
+  enough distance, and with enough power to keep an appreciable velocity as approaching the goal", "a necessary
+  condition for generating a spiral trajectory" (Clanet and Quéré, IOP); SciAm: "a gentle arc followed by a sharp
+  hook at about 50 meters", and on a baseball not "for 160 meters". The lab: "tiny plastic (polypropylene and
+  polyacetal) balls and a slingshot", fired through water (IOP; no sizes or speeds given). The bend itself, in a
+  physicist's words: "As the ball rotates, one side moves with the oncoming airflow while the other moves against
+  it", "This accelerates the air on one side and decelerates it on the other", "the pressure in the faster-moving air
+  is lower", and the ball goes "toward the lower-pressure, faster-moving air"; "Slower, heavily spinning balls tend to
+  curve more dramatically than fast, lightly spinning ones" (Arun Bansil to Northeastern Global News, Cyrus Moulton,
+  Jul 9 2026). Illinois MechSE (Veronica Holloway, Oct 11 2018) says the same from the other side ("increasing the
+  pressure on the side that is spinning into the air") and adds that the wake is thrown to one side, "pushing the ball
+  in the opposite direction" (the page reader thought the two disagree; read closely, they agree). No spin, the
+  knuckleball: "there is a critical velocity at which the wake behind the sphere and the drag force acting on the
+  ball sharply decrease" (the drag crisis), "the zigzag effect is due to the asymmetry of the wake behind a sphere";
+  "you need to kick the ball at a velocity close to that of the drag crisis and to do so with no spin"; "The smoother
+  the sphere, the more zigzag you observe" (Caroline Cohen, with Baptiste Darbois Texier and Christophe Clanet:
+  "steel, glass, and plastic beads" dropped in a water tank and filmed with a high-speed camera, shown at the APS
+  fluid dynamics meeting in San Diego; AIP Inside Science, Peter Gwynne, Nov 28 2012); "Volleyball players experience
+  knuckling as a spiked ball closes on them" (same). The balls: the 2010 World Cup ball "uses only eight panels (as
+  opposed to the traditional soccer ball's 32)" (USC Illumin, Paul C. Martinez, Oct 24 2011), so its maker "had to
+  texture the surface"; the 2014 ball "has just six panels", but "boomerang-shaped seams give it a 68% longer total
+  seam length", and its drag crisis comes at "around 38 mph" against "about 54 mph" for the 2010 ball (John Eric Goff,
+  JHU Press guest post, about June 2014; USC gives the 2010 ball "45- 50 MPH", so a script gives no speed). Build-It
+  use (our reading): hook "In 1997 a free kick bent so hard that a ball boy ten metres from the goal ducked." (18
+  words); break1, nothing pushes a kicked ball sideways, so how can it turn in the air?; fix, spin: one side of the
+  ball runs with the passing air and speeds it up, the other runs against it and slows it, and faster air pushes
+  less, so the ball moves toward the fast side; break, most curling kicks make a gentle arc, so why did this one hook
+  late?; fix, the air slows the ball faster than it slows the spin, so late in the flight the spin takes over and the
+  curve tightens into a spiral; break, then why not do it from close in?; fix, the spiral needs a long, hard kick:
+  close in, the ball reaches the goal before the spin takes over; break, a ball kicked with no spin should fly
+  straight, yet it dances; fix, near one speed the air peels off the back unevenly, first one side then the other,
+  and pushes the ball left and right, and smoother balls dance more, so World Cup balls got longer seams; reveal,
+  the 1997 goal was no fluke: physicists showed the spiral with tiny plastic balls fired through water from a
+  slingshot; stat "35 METRES" (or "68% LONGER SEAMS"); tag one light line (the ball boy's duck). The kicker, a famous
+  Brazilian defender, is named in the IOP headline: v4 allows one name at most and no face; no kits, crests or ball
+  maker's logo.
+  [EurekAlert (IOP), Sep 2 2010](https://www.eurekalert.org/news-releases/685497),
+  [ScienceDaily, Sep 2 2010](https://www.sciencedaily.com/releases/2010/09/100902073509.htm),
+  [Physics World, Sep 2 2010](https://physicsworld.com/?p=1840),
+  [Scientific American blog](https://www.scientificamerican.com/blog/observations/physics-of-free-kicks-the-hidden-advantage-of-long-distance-soccer-shots/),
+  [Northeastern Global News, Jul 9 2026](https://news.northeastern.edu/2026/07/09/how-to-bend-it-like-beckham/),
+  [Illinois MechSE, Oct 11 2018](https://mechse.illinois.edu/news/blogs/bend-it-bernoulli),
+  [AIP Inside Science, Nov 28 2012](https://www.aip.org/inside-science/unraveling-the-secrets-of-the-knuckleball),
+  [USC Illumin, Oct 24 2011](https://illumin.usc.edu/the-naughty-jabulani),
+  [JHU Press, about Jun 2014](https://www.press.jhu.edu/newsroom/world-cup-soccer-balls-can-be-drag)
+
+Checked, nothing new
+- Higgsfield: the unlimited pages the search gave (the 33-day, 14-day and 4K 11-day Seedance posts, the 7-day bonus,
+  the plan-change pages, New Unlimited) are here; no December video window. New as a title only: an Intercom help
+  article, "Higgsfield AI Unlimited: what it really is and how to get it" (insideverdict; not read).
+- Trends: the TikTok weekly pages (Gelato, Virlo's November page, SocialPilot, que.es) and the Made on YouTube 2026
+  pages are here; the science-explainer searches gave pages here too (Dazed's "thoughtfluencers", PsyPost, TheWrap's
+  STEM piece, Physics Today). Free stock video: the lists the search gave (Coverr, Colorlib, Wyzowl, Swarmify,
+  Magnific) are here.
+
+Not read
+- Fraunhofer's page past its first part (only a summary came back), so the 16 m A310 section and the October 2011
+  date need a check before a caption uses them.
+- For a later run: why the cabin air is kept so dry, with a humidity figure; the 2026 World Cup ball's panels and
+  seams (none of this hour's pages had them); a Lufthansa page with its own tomato-juice figure.
