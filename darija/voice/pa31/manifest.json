@@ -15,18 +15,8 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 238,
+ "requested_characters": 11,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
-  "tw",
-  "w6",
-  "v1",
-  "v2",
   "Tsl"
  ],
  "notes": [],
@@ -125,10 +115,10 @@
    "id": "Tsl",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Daw... ter.",
+   "text": "Dor... ter.",
    "characters": 11,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.92
   }
  ]
 }
