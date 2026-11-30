@@ -11008,3 +11008,117 @@ Checked, nothing new
 
 Not read
 - Wikipedia's Aquaplaning page and faa.gov/web_policies/disclaimer (both needed a permission nobody was there to give).
+
+## 2026-11-30 04:00 PT (hourly runner, cloud run)
+
+Builds (two new everyday ideas for v4's TOPICS rule; four web-fetch agents read 18 of 19 pages)
+- A new planes build, "Where does the oxygen in a plane's masks come from?" (no oxygen mask, oxygen generator or
+  decompression in LINEUP or these notes). Not a tank: "the majority of transport aircraft use chemical oxygen
+  generators to provide emergency oxygen for occupants of the passenger cabin" (SKYbrary, Mar 5 2026), "because of the
+  weight and maintenance considerations associated with carrying a large supply of compressed oxygen" (Wikipedia,
+  Emergency oxygen system). The core is "mainly of Sodium Chlorate (NaClO3)" with a little barium peroxide and
+  potassium perchlorate (SKYbrary; Wikipedia: "sodium chlorate and iron powder"; Gizmodo, Apr 13 2015, calls them
+  "oxygen candles"). The pull starts it: pulling the mask down "releases the firing pin and activates the generator"
+  (SKYbrary: a spring-loaded striker, a percussion cap and a small charge whose heat starts the core), and one pull
+  makes "the oxygen supply for all the masks in the compartment" (Wikipedia). It cannot be stopped: "Oxygen production
+  cannot be shut off once a mask is pulled" (Wikipedia); it runs "typically in the range 12 to 20 minutes" (SKYbrary;
+  Wikipedia: "at least 15 minutes"), enough to get down to "generally 10,000 feet amsl, where supplementary oxygen is no
+  longer necessary" (SKYbrary; no page gives how long that descent takes, so a script gives it no minutes). Hot and
+  smelly, and that is normal: the canister "can reach temperatures above 250°C" and "an often-unanticipated burning
+  smell may become apparent in the passenger cabin and cause alarm" (SKYbrary); "This is a normal consequence of the
+  chemical reaction" (Wikipedia). The bag: these are "continuous flow" masks, oxygen "flowing constantly, whether or
+  not you're inhaling"; breathe fast or deep and "the bag won't get a chance to inflate" (Travel + Leisure on Yahoo,
+  Nov 7 2019); it "can lead passengers to mistakenly believe that the mask is not providing oxygen" (Wikipedia). When
+  they fall: at a cabin altitude where "14,000' is standard", or by the crew (SKYbrary); "at least 10% more masks than
+  there are seats" (SKYbrary; Wikipedia: a spare in each row "such as an infant being held"). Why your own mask first:
+  the FAA's average times of useful consciousness, 35,000 ft "30 to 60 seconds", "15 to 30 seconds" after a rapid
+  decompression, 40,000 ft "15 to 20 seconds" (Wikipedia's table); after a decompression between 25,000 and 43,000 ft
+  the time "will be reduced by 50 percent", and "A common misconception among pilots is that it is easy to recognize
+  the symptoms of hypoxia" (FAA AC 61-107B CHG 1, 2013/2015; these two from the later part of the PDF, read by a model
+  summary: check the PDF before quoting). The dark side: ValuJet 592, 1996, expired generators shipped in the cargo
+  hold without hazmat labels "caught fire in flight", all 110 killed (Wikipedia; Gizmodo: "missing their safety
+  caps"); in a cabin fire the masks "should not be deployed" (SKYbrary). No page read names the rule that followed,
+  so a script names none. Build-It use (our reading): hook "The oxygen in a plane's drop-down masks is not in a tank.
+  You make it when you pull." (18 words); break1, the cabin loses pressure high up and the air is too thin: how does
+  everyone get oxygen within seconds, with no big tanks on board?; fix, small chemical cans over each row, light and
+  needing little care; break, a chemical reaction cannot run all flight; fix, it waits for the pull: a pin, a spring,
+  a tiny cap, and the heat starts it for the whole panel; break, it gets as hot as an oven and smells of burning;
+  fix, that is normal, and it only has to last 12 to 20 minutes while the pilots go down to about 10,000 ft; break,
+  the bag does not fill and people think it is broken; fix, the oxygen flows all the time and the bag only stores a
+  little, so keep breathing; reveal, a small chemical fire above your seat makes the air you breathe; stat "30-60
+  SECONDS" (35,000 ft), the reason for "your own mask first"; tag one light line. No airline names or logos, no faces.
+  [SKYbrary, Chemical Oxygen Generators](https://skybrary.aero/articles/chemical-oxygen-generators),
+  [Wikipedia, Emergency oxygen system](https://en.wikipedia.org/wiki/Emergency_oxygen_system),
+  [Gizmodo, Apr 13 2015](https://gizmodo.com/planes-dont-carry-tanks-of-oxygen-so-whats-in-your-em-1697413912),
+  [Travel + Leisure on Yahoo, Nov 7 2019](https://www.yahoo.com/lifestyle/happens-oxygen-mask-doesnt-inflate-120001794.html),
+  [Wikipedia, Time of useful consciousness](https://en.wikipedia.org/wiki/Time_of_useful_consciousness),
+  [FAA AC 61-107B CHG 1](https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_61-107B_CHG_1_FAA.pdf)
+- A new phones build, "Why is it called Bluetooth?" (no Bluetooth in LINEUP or these notes). The name: in 1996 "three
+  industry leaders, Intel, Ericsson, and Nokia, met to plan the standardization" of short-range radio, and "Jim Kardach
+  from Intel suggested Bluetooth as a temporary code name" (bluetooth.com, the Bluetooth SIG; Snopes dates the name
+  1997, so a script says "in the nineties"). It was "only intended as a placeholder until marketing could come up with
+  something really cool", to become "either RadioWire or PAN (Personal Area Networking)"; PAN "already had tens of
+  thousands of hits throughout the internet", and "A full trademark search on RadioWire couldn't be completed in time
+  for launch, making Bluetooth the only choice" (bluetooth.com). Harald "Bluetooth", a "10th-century king" (Mental
+  Floss, Mar 26 2026), known for "Uniting Denmark and Norway in 958" (bluetooth.com), died "around the year 986"
+  (Snopes); the nickname from "His dead tooth, which was a dark blue/grey color" (bluetooth.com; Mental Floss:
+  "reportedly"). The logo is "a bind rune merging the Younger Futhark runes (Hagall) (ᚼ) and (Bjarkan) (ᛒ), Harald's
+  initials" (bluetooth.com; Creative Bloq, Mar 5 2021): the joined mark is a trademark, so a build draws the two runes
+  apart, never the logo. Snopes tells the Viking-book part two ways (Kardach, or Ericsson's Sven Mattisson, reading
+  Bengtsson's The Long Ships), so a script leaves the book out. How it works: Bluetooth and 2.4 GHz Wi-Fi "share the
+  industrial, scientific and medical (ISM) band"; "Most 2.4 GHz Wi-Fi networks use a 20 megahertz (MHz) channel",
+  while "Bluetooth Classic uses 79 channels from 2402 to 2480 MHz" (1 MHz each) and "Bluetooth LE defines 40
+  channels"; time is "divided into 625 microsecond slots, giving 1600 slot boundaries per second" and a new frequency
+  "can be selected for each slot", so a script says "up to 1,600 times a second"; adaptive hopping "classifies channels
+  as used or unused, excludes channels that are performing poorly and can return them to the usable set when
+  conditions improve", though it "does not guarantee an error-free link" (EverythingRF, Sep 2 2026). Build-It use (our
+  reading): hook "Bluetooth is named after a Viking king who died more than a thousand years ago." (14 words); break1,
+  your earbuds, your phone, the neighbour's speaker and the Wi-Fi all talk on the same small slice of radio: so why
+  does your music not get jammed?; fix, Bluetooth cuts that slice into 79 narrow lanes and jumps lanes up to 1,600
+  times a second, so a clash lasts a blink; break, one Wi-Fi network is as wide as about 20 of those lanes; fix,
+  adaptive hopping marks the busy lanes, skips them and tries them again later; breaks and fixes three and four still
+  to research (how the paired pair agree on the hop order; Low Energy's 40 wider lanes for a watch battery); reveal,
+  a placeholder that stayed because both real names failed; stat "79 LANES, 1,600 JUMPS A SECOND"; tag one light line.
+  No logos (the Bluetooth mark included), no faces, and nothing about Harald and the church (religion).
+  [Bluetooth SIG, the origin of the name](https://bluetooth.com/about-us/bluetooth-origin/),
+  [Mental Floss, Mar 26 2026](https://www.mentalfloss.com/article/91462/bluetooth-name-has-its-roots-viking-history),
+  [Snopes](https://www.snopes.com/bluetooth-etymology/),
+  [Creative Bloq, Mar 5 2021](https://creativebloq.com/news/bluetooth-logo-secret),
+  [EverythingRF, Sep 2 2026](https://www.everythingrf.com/community/how-bluetooth-avoids-wi-fi-interference-adaptive-frequency-hopping-and-coexistence-explained)
+
+Trends (new numbers; all four pages are vendors' marketing pages)
+- Metricool's own analysis of "6M+ videos" from 375,000+ accounts (Emerson Tyler, Aug 26 2026, updated Nov 26 2026):
+  TikTok videos "average more than 32,000 views per video", about 46% more than Reels and 518.3% more than Shorts;
+  Reels "has the highest overall engagement rate"; for 10k-100k accounts "Reels average 21 comments per video, nearly
+  4x" Shorts; Instagram "overtakes TikTok in the views department once an account reaches over 1 million followers".
+  For us (our reading): TikTok for reach at our size, Instagram for talk, so an Instagram caption can end on a question.
+- Length, still no answer for 60-75 s explainers: Kapwing's roundup (Jul 2026) says "21-34 seconds" for the most
+  engagement and "Videos under 90 seconds retain approximately 50% of viewers"; OpusClip (Feb 17 2026, no source)
+  "45 to 90 seconds for educational content"; ShortSync (updated Jun 7 2026, no source) 60-90 s for Shorts. None
+  measures completion for explainers, so v4's 61-75 s stands. Kapwing also: "65% of viewers who watch the first 3
+  seconds will watch for at least 10 seconds" (Facebook research, via Brandefy), "74% of Shorts views come from
+  non-subscribers", and captions give "12% more watch time" (sources listed per section, not per figure).
+  [Metricool, upd. Nov 26 2026](https://metricool.com/the-state-of-short-form-social-media/),
+  [Kapwing, Jul 2026](https://www.kapwing.com/resources/short-form-video-statistics-tiktok-reels-and-shorts-by-the-numbers-in-2026/),
+  [OpusClip, Feb 17 2026](https://opus.pro/blog/short-form-video-trends-reshaping-creator-marketing-2026),
+  [ShortSync, upd. Jun 7 2026](https://www.shortsync.app/resources/short-form-video-trends-2026)
+
+Free sources
+- The BBC Sound Effects archive (new to these notes), "over 33,000 samples in WAV or MP3 formats, completely free"
+  (MusicRadar, Oct 1 2024), is NOT for us: under its RemArc licence "you're legally unable to use them in any track
+  that you want to make a profit out of"; the BBC's Jake Berger: "free use of the online archive not make you any
+  money" (CDM, Apr 24 2018). Single files sell through Pro Sound Effects "typically for a $5.00 fee". A monetized
+  channel leaves it alone (the BBC's own terms page not read).
+  [MusicRadar, Oct 1 2024](https://www.musicradar.com/music-tech/samples/want-33000-classic-sound-effects-for-free-the-bbc-have-just-opened-up-the-ultimate-resource-of-nostalgia-inducing-samples),
+  [CDM, Apr 24 2018](https://cdm.link/bbc-gives-away-16k-wav-sound-effects-disallows-using/)
+
+Checked, nothing new
+- A "December 2026" short-form trend search found only year-round 2026 roundups (Adobe Express, Sendible,
+  ContentStudio, Kineclip; not read). No new free video window: pictures only, on the website with the Unlimited
+  switch; no video jobs.
+
+Not read
+- RSC Education's "The science behind emergency oxygen" (paywalled teaser only) and the capitalised Wikipedia URL for
+  time of useful consciousness (needed a permission nobody was there to give; the lowercase URL loaded).
+- For a later run: Bluetooth's hop order, the year adaptive hopping came in, its range and microwave ovens on 2.4 GHz
+  (none on the pages read); the FAA AC's TUC table read from the PDF itself.
