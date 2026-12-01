@@ -83,3 +83,12 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: lesson 31 0uBLq_NGfQw (3:30), 32 qfKTuizuoOk (8:00), 33 bSmbFToXtM8 (11:00), Day 11 long V1lX3hXO7Tg (7:00)
 - Studio shows each as Scheduled for Dec 1. To schedule a date later than tomorrow: set the date in the picker (input, Enter, Escape) before the time; the first press of Schedule shows "still checking" - click "Got it" and press Schedule again.
 - Studio was switched back to The Dark Told Me (UCXm0SVD8jw0hv7dhL2KsjXA).
+
+## Dec 1 2026 (night PT run): scheduled for Dec 2 in Studio (Pacific times)
+- Lessons 34 Stomach, 35 Chocolate, 36 Receipt; hook styles varied (a letter that is not said; syllables on paper vs said).
+- ma: lesson 34 z02jlQyUg4s (5:00), 35 _FofC0XtzIw (10:30), 36 boHpUh99t94 (13:30), Day 12 long dkXzHhudhnA (9:00)
+- pa: lesson 34 xOYMDl6F7Qo (3:30), 35 lo_N36QTrGI (8:00), 36 smUSxRac-yI (11:00), Day 12 long fRm6tt86dws (7:00)
+- Lessons 34 and 36 needed accept_takes (short kid takes under the ding; heard whole). Lesson 35 parts fixed to Choco+late (board had shown "Choclate").
+- gh workflow run fails (GraphQL blocked): dispatch with gh api -X POST repos/Falak-Labs/test/actions/workflows/<file>/dispatches -f ref=main -f inputs[...]=...
+- In Studio batches: wait 1 s after opening the date picker and after typing "Arabic" in the language list, or the date/language does not take.
+- Studio was switched back to The Dark Told Me (UCXm0SVD8jw0hv7dhL2KsjXA).
