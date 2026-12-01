@@ -14630,7 +14630,7 @@ opinion; every number is secondhand.
 - (3) Google Trends. The API is still alpha-only in everything read: "The API will be available only to a very limited number of testers" (Search
   Central blog, Jul 24 2025; the fetch gave a summary, not verbatim), "going back 1800 days (5 years)", daily to yearly aggregation, regions and
   sub-regions "as defined in the ISO 3166-2 standard", scaling "consistent across requests", a form to apply; Search Engine Journal (Aug 18 2025)
-  says in its title that Mueller confirmed a small pilot group; cost not stated, and no page read is dated after Aug 2025, so whether it has opened
+  has "mueller-confirms-small-pilot-group" in its URL (its text was not quoted); cost not stated, and no page read is dated after Aug 2025, so whether it has opened
   since is unknown. The human page "Trending now" (Google help page, undated): "100+ countries and regions", windows Past 4 hours, 24 hours
   (default), 48 hours and 7 days, categories Sports, Entertainment, Technology, Business and Finance, Politics and Health (no Science), sort by
   relevance, title, recency or search volume, a "Trend breakdown" with related queries and "In the news" articles, and an Export button with "Export
