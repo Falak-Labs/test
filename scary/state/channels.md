@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-11-30T22:39:09+00:00
+# Yallah Say Buffer channels, checked 2026-12-01T06:02:35+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -8,8 +8,8 @@
 - abqar-p1-en en.tiktok: sent, sent 2026-11-30T17:11:08.034Z, https://tiktok.com/@thedarktoldme/video/7714012999140363534
 - abqar-p2-en en.instagram: sent, sent 2026-11-30T21:05:11.286Z, https://www.instagram.com/reel/DgYU-PHT14k/
 - abqar-p2-en en.tiktok: sent, sent 2026-11-30T21:05:12.930Z, https://tiktok.com/@thedarktoldme/video/7714073112320412942
-- abqar-p3-en en.instagram: scheduled, due 2026-12-01T00:00:32.000Z
-- abqar-p3-en en.tiktok: scheduled, due 2026-12-01T00:01:31.000Z
+- abqar-p3-en en.instagram: sent, sent 2026-12-01T00:05:52.335Z, https://www.instagram.com/reel/DgYppkkTQ7t/
+- abqar-p3-en en.tiktok: sent, sent 2026-12-01T00:06:22.481Z, https://tiktok.com/@thedarktoldme/video/7714119774975905038
 - bahla-p1-en en.instagram: sent, sent 2026-11-29T17:10:04.355Z, https://www.instagram.com/reel/DgVVQ_BpkCI/
 - bahla-p1-en en.tiktok: sent, sent 2026-11-29T17:08:11.194Z, https://tiktok.com/@thedarktoldme/video/7713641051931675917
 - bahla-p2-en en.instagram: sent, sent 2026-11-29T21:04:28.129Z, https://www.instagram.com/reel/DgVwGEKt459/
@@ -26,6 +26,8 @@
 - borley-p1-en en.tiktok: scheduled, due 2026-12-02T17:02:44.000Z
 - borley-p2-en en.instagram: scheduled, due 2026-12-02T21:01:46.000Z
 - borley-p2-en en.tiktok: scheduled, due 2026-12-02T21:02:52.000Z
+- borley-p3-en en.instagram: scheduled, due 2026-12-03T00:01:44.000Z
+- borley-p3-en en.tiktok: scheduled, due 2026-12-03T00:02:44.000Z
 - ep01-en-yt en.youtube: sent, sent 2026-11-24T00:11:03.841Z, https://www.youtube.com/shorts/wM39ojvsH_c
 - ep01-en en.instagram: sent, sent 2026-11-23T01:04:41.839Z, https://www.instagram.com/reel/DgEKAIUpN1I/
 - ep01-en en.tiktok: sent, sent 2026-11-23T01:04:25.012Z, https://www.tiktok.com/@thedarktoldme/video/7711166052100492558
@@ -53,7 +55,7 @@
 - ep09-en-tt en.tiktok: sent, sent 2026-11-23T07:47:46.684Z, https://www.tiktok.com/@thedarktoldme/video/7711269798449040671
 - ep09-en-yt en.youtube: sent, sent 2026-11-25T00:31:07.421Z, https://www.youtube.com/shorts/lzTR7z2YG3c
 - ep09-en en.instagram: sent, sent 2026-11-23T02:13:41.832Z, https://www.instagram.com/reel/DgERsyVNKnR/
-- ep10-en-yt en.youtube: scheduled, due 2026-12-01T02:31:15.000Z
+- ep10-en-yt en.youtube: sent, sent 2026-12-01T02:31:19.923Z, https://www.youtube.com/shorts/8Bt80z66wNo
 - ep10-en en.instagram: sent, sent 2026-11-22T07:22:56.953Z, https://www.instagram.com/reel/DgCQhYXvdZq/
 - ep10-en en.tiktok: sent, sent 2026-11-22T07:22:15.515Z, https://www.tiktok.com/@thedarktoldme/video/7710892351392091423
 - ep12-en en.instagram: sent, sent 2026-11-22T18:07:11.103Z, https://www.instagram.com/reel/DgDaOM8BAJp/
