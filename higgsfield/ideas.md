@@ -13292,7 +13292,7 @@ Quotes are the pages' words as the agents copied them.)
   the paper was stuck to" (TIFO); the fix, "a coating that could be put on the paper to make the adhesive stay bonded to it"
   (TIFO; Fry in NPR: "We had to develop the primers, the backside coating and the machines"); TIFO and MNopedia credit Roger
   Merrill and Henry Courtney (no page gives a year). The market: test sales in four cities in 1977 as "Press 'n Peel" had "mixed
-  results" (3M's own timeline; History.com); a large test in Boise, Idaho in 1978 (MNopedia): "Ninety percent of those who tried
+  results" (3M's own timeline; the four cities and 1977: History.com); a large test in Boise, Idaho in 1978 (MNopedia): "Ninety percent of those who tried
   the product said they'd buy it" (3M); sales across the US began April 6 1980 as "Post-it Notes" (History.com; Lemelson and
   MNopedia say 1980). The yellow: "chosen by happenstance" (3M); "their lab only had scrap yellow paper on hand" (NPR); "a pure
   accident" (TIFO, quoting a former 3M official). A figure: "more than 50 billion Post-it note products are sold every year" (CU
@@ -13319,7 +13319,7 @@ Quotes are the pages' words as the agents copied them.)
   story. How it works: "By pushing the crosswalk button, you're putting a call into the cycle to get the next available light",
   and on a 60-second cycle the wait can be "anywhere between one second to 59" (WHYY, Jul 23 2015). A "semi-actuated" signal keeps
   the main road green "until someone pressed the button or a sensor in the roadway detected a car on the minor street" (a Feb 27
-  2004 newspaper article, reprinted by the City of Alexandria, Va., "the 2004 article" below); a pre-timed signal runs the same
+  2004 article kept as a PDF by the City of Alexandria, Va., "the 2004 article" below); a pre-timed signal runs the same
   cycle press or no press, and the walk sign still comes up "since the signal operates on a regular interval" (ABC News, Jul 31
   2014). New York: "More than 2,500 of the 3,250 walk buttons that still exist function essentially as mechanical placebos" (the
   2004 article, "city figures") and "There are 750 locations where the buttons actually do work" (city traffic official Michael
@@ -13362,8 +13362,8 @@ Quotes are the pages' words as the agents copied them.)
   [US Access Board](https://www.access-board.gov/research/prow/interfacing-aps/traffic-signal-controllers-aps-technologies/),
   [the 2004 article, City of Alexandria](https://media.alexandriava.gov/docs-archives/localmotion/info/pushbuttonarticle.pdf),
   [Reason, Feb 27 2004](https://reason.com/?p=104495)
-- Espresso machine, "Why does an espresso machine need nine bars of pressure?" (food; no Gulf page read). Start: Luigi Bezzera's
-  1901 machine "came up with a workable solution" (Home-Barista, no date) and was "the first patented espresso machine" (Counter
+- Espresso machine, "Why does an espresso machine need nine bars of pressure?" (food; no Gulf page read). Start: Luigi Bezzera
+  "came up with a workable solution" in 1901 (Home-Barista, no date) and made "the first patented espresso machine" (Counter
   Culture); "Pavoni manufactured these first espresso machines in 1905" (Home-Barista); steam gave "at best, 1.5 bars" (Counter
   Culture) or "1-2 bar at the group head" (Clive Coffee). Moriondo is on no page read: leave 1884 out. "Espresso" "means coffee
   made to order, expressly for the person ordering it" (Home-Barista). The lever: Achille Gaggia's spring lever, dated 1938,
