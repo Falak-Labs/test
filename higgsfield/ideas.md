@@ -14051,3 +14051,18 @@ Checked, nothing new
   return domains already here (scrimba, WaveSpeed and Renderforest; MiniMax H3 pages; Made on YouTube; the Dazed "thoughtfluencers"
   piece; JCOM and PsyPost). New domains seen and left unread: programminginsider.com (a hands-on test of
   eight no-watermark free video generators; a MiniMax H3 open-weight release page) and DataCamp's "top video generation models".
+
+Platform (read-only Higgsfield MCP calls at 05:06 PT, nothing generated; new to these notes: models_explore and get_presets had no hit)
+- models_explore with unlim=true: the top-level "unlim" block reads {"available":false,"remaining":null,"expires_at":null}, so the
+  MCP cannot spend free-trial unlimited generations for this account now (the rule "never use the MCP generate tools" stands).
+  It flags supports_unlim (the trial's unlimited set, not the owner's website windows): GPT Image 2.6, 2.5 and 2, Nano Banana Pro,
+  Nano Banana 2 and 2.1, Seedream 5.0 Pro, Soul 2.0, Seedance 2.5 and 2.0, Seed Audio 1.0 and Text to Speech V2 (engines
+  elevenlabs, minimax, seed_speech, vibe_voice, cozy_voice); on the MCP, Seedance 2.5's "generate_audio" defaults to true.
+- get_presets source=viral (87 presets in the "effects" category; categories motion, product-shot, effects; the first 12 came back,
+  no ranking is stated): Floating fall, Vanish, Eyes in, Cutout, Wild ride, Lidar transition, Smash and grab, Incline, Clones,
+  Infinite clones, Selfception, Act natural. All are people, fashion or product transitions ("Built for viral hooks, comedic
+  reveals, and surreal visual effects" is the Vanish text); none is science or engineering, and a preset run costs credits: not
+  used. Ours (an idea, on no page): two translate to our drawn builds as cuts rather than effects. "Eyes in" ("The camera dives
+  directly into the subject's eye, seamlessly passing through the dark void of the pupil to transport the viewer into an entirely
+  new scene") becomes a dive through a keyhole, a valve or a lens into the explanation; "Cutout" ("The surroundings break apart
+  into floating cutout layers, revealing a clean white void around the subject") becomes an exploded view.
