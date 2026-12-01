@@ -1,0 +1,1063 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 62.985,
+ "words": 188,
+ "words_per_sec": 2.98,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.851,
+   "text": "Your bank card has no battery but still runs a tiny computer.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.133
+    },
+    {
+     "w": "bank",
+     "start": 0.213,
+     "end": 0.373
+    },
+    {
+     "w": "card",
+     "start": 0.453,
+     "end": 0.693
+    },
+    {
+     "w": "has",
+     "start": 0.813,
+     "end": 0.933
+    },
+    {
+     "w": "no",
+     "start": 1.013,
+     "end": 1.093
+    },
+    {
+     "w": "battery",
+     "start": 1.173,
+     "end": 1.653
+    },
+    {
+     "w": "but",
+     "start": 1.893,
+     "end": 2.053
+    },
+    {
+     "w": "still",
+     "start": 2.133,
+     "end": 2.373
+    },
+    {
+     "w": "runs",
+     "start": 2.453,
+     "end": 2.693
+    },
+    {
+     "w": "a",
+     "start": 2.773,
+     "end": 2.853
+    },
+    {
+     "w": "tiny",
+     "start": 3.013,
+     "end": 3.173
+    },
+    {
+     "w": "computer.",
+     "start": 3.253,
+     "end": 3.973
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.201,
+   "end": 7.823,
+   "text": "There is no plug either. So where does the power come from?",
+   "words": [
+    {
+     "w": "There",
+     "start": 4.201,
+     "end": 4.356
+    },
+    {
+     "w": "is",
+     "start": 4.436,
+     "end": 4.516
+    },
+    {
+     "w": "no",
+     "start": 4.596,
+     "end": 4.676
+    },
+    {
+     "w": "plug",
+     "start": 4.756,
+     "end": 5.076
+    },
+    {
+     "w": "either.",
+     "start": 5.156,
+     "end": 5.701
+    },
+    {
+     "w": "So",
+     "start": 5.936,
+     "end": 6.176
+    },
+    {
+     "w": "where",
+     "start": 6.416,
+     "end": 6.576
+    },
+    {
+     "w": "does",
+     "start": 6.656,
+     "end": 6.736
+    },
+    {
+     "w": "the",
+     "start": 6.776,
+     "end": 6.816
+    },
+    {
+     "w": "power",
+     "start": 6.896,
+     "end": 7.136
+    },
+    {
+     "w": "come",
+     "start": 7.216,
+     "end": 7.376
+    },
+    {
+     "w": "from?",
+     "start": 7.456,
+     "end": 8.016
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.173,
+   "end": 13.715,
+   "text": "The reader makes an invisible magnetic field. A wire loop in your card turns it into electricity.",
+   "words": [
+    {
+     "w": "The",
+     "start": 8.173,
+     "end": 8.313
+    },
+    {
+     "w": "reader",
+     "start": 8.473,
+     "end": 8.633
+    },
+    {
+     "w": "makes",
+     "start": 8.753,
+     "end": 8.873
+    },
+    {
+     "w": "an",
+     "start": 8.953,
+     "end": 9.033
+    },
+    {
+     "w": "invisible",
+     "start": 9.313,
+     "end": 9.593
+    },
+    {
+     "w": "magnetic",
+     "start": 9.673,
+     "end": 10.153
+    },
+    {
+     "w": "field.",
+     "start": 10.233,
+     "end": 10.813
+    },
+    {
+     "w": "A",
+     "start": 10.893,
+     "end": 10.973
+    },
+    {
+     "w": "wire",
+     "start": 11.093,
+     "end": 11.213
+    },
+    {
+     "w": "loop",
+     "start": 11.293,
+     "end": 11.453
+    },
+    {
+     "w": "in",
+     "start": 11.533,
+     "end": 11.573
+    },
+    {
+     "w": "your",
+     "start": 11.613,
+     "end": 11.773
+    },
+    {
+     "w": "card",
+     "start": 12.013,
+     "end": 12.253
+    },
+    {
+     "w": "turns",
+     "start": 12.373,
+     "end": 12.533
+    },
+    {
+     "w": "it",
+     "start": 12.573,
+     "end": 12.653
+    },
+    {
+     "w": "into",
+     "start": 12.733,
+     "end": 12.893
+    },
+    {
+     "w": "electricity.",
+     "start": 12.973,
+     "end": 13.933
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.065,
+   "end": 17.207,
+   "text": "But what if someone tries to read your card across the room?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.065,
+     "end": 14.216
+    },
+    {
+     "w": "what",
+     "start": 14.456,
+     "end": 14.616
+    },
+    {
+     "w": "if",
+     "start": 14.656,
+     "end": 14.696
+    },
+    {
+     "w": "someone",
+     "start": 14.776,
+     "end": 15.016
+    },
+    {
+     "w": "tries",
+     "start": 15.176,
+     "end": 15.336
+    },
+    {
+     "w": "to",
+     "start": 15.376,
+     "end": 15.416
+    },
+    {
+     "w": "read",
+     "start": 15.576,
+     "end": 15.736
+    },
+    {
+     "w": "your",
+     "start": 15.816,
+     "end": 15.896
+    },
+    {
+     "w": "card",
+     "start": 15.976,
+     "end": 16.216
+    },
+    {
+     "w": "across",
+     "start": 16.296,
+     "end": 16.536
+    },
+    {
+     "w": "the",
+     "start": 16.616,
+     "end": 16.696
+    },
+    {
+     "w": "room?",
+     "start": 16.776,
+     "end": 17.336
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.557,
+   "end": 22.498,
+   "text": "They can't, because the field only reaches a few centimeters, about two thumbs wide.",
+   "words": [
+    {
+     "w": "They",
+     "start": 17.557,
+     "end": 17.774
+    },
+    {
+     "w": "can't,",
+     "start": 17.894,
+     "end": 18.414
+    },
+    {
+     "w": "because",
+     "start": 18.534,
+     "end": 18.654
+    },
+    {
+     "w": "the",
+     "start": 18.734,
+     "end": 18.814
+    },
+    {
+     "w": "field",
+     "start": 18.974,
+     "end": 19.134
+    },
+    {
+     "w": "only",
+     "start": 19.214,
+     "end": 19.374
+    },
+    {
+     "w": "reaches",
+     "start": 19.454,
+     "end": 19.694
+    },
+    {
+     "w": "a",
+     "start": 19.774,
+     "end": 19.854
+    },
+    {
+     "w": "few",
+     "start": 19.934,
+     "end": 20.014
+    },
+    {
+     "w": "centimeters,",
+     "start": 20.174,
+     "end": 21.054
+    },
+    {
+     "w": "about",
+     "start": 21.254,
+     "end": 21.454
+    },
+    {
+     "w": "two",
+     "start": 21.534,
+     "end": 21.614
+    },
+    {
+     "w": "thumbs",
+     "start": 21.694,
+     "end": 22.014
+    },
+    {
+     "w": "wide.",
+     "start": 22.214,
+     "end": 22.654
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 22.848,
+   "end": 25.829,
+   "text": "And what if a thief records the signal when you tap?",
+   "words": [
+    {
+     "w": "And",
+     "start": 22.848,
+     "end": 23.045
+    },
+    {
+     "w": "what",
+     "start": 23.285,
+     "end": 23.445
+    },
+    {
+     "w": "if",
+     "start": 23.485,
+     "end": 23.525
+    },
+    {
+     "w": "a",
+     "start": 23.605,
+     "end": 23.685
+    },
+    {
+     "w": "thief",
+     "start": 23.765,
+     "end": 24.005
+    },
+    {
+     "w": "records",
+     "start": 24.085,
+     "end": 24.565
+    },
+    {
+     "w": "the",
+     "start": 24.645,
+     "end": 24.725
+    },
+    {
+     "w": "signal",
+     "start": 24.805,
+     "end": 25.125
+    },
+    {
+     "w": "when",
+     "start": 25.205,
+     "end": 25.285
+    },
+    {
+     "w": "you",
+     "start": 25.325,
+     "end": 25.365
+    },
+    {
+     "w": "tap?",
+     "start": 25.445,
+     "end": 26.085
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.179,
+   "end": 30.837,
+   "text": "The chip makes a new secret code for every purchase, so a copy is useless.",
+   "words": [
+    {
+     "w": "The",
+     "start": 26.179,
+     "end": 26.309
+    },
+    {
+     "w": "chip",
+     "start": 26.429,
+     "end": 26.549
+    },
+    {
+     "w": "makes",
+     "start": 26.669,
+     "end": 26.789
+    },
+    {
+     "w": "a",
+     "start": 26.829,
+     "end": 26.869
+    },
+    {
+     "w": "new",
+     "start": 27.029,
+     "end": 27.189
+    },
+    {
+     "w": "secret",
+     "start": 27.269,
+     "end": 27.589
+    },
+    {
+     "w": "code",
+     "start": 27.669,
+     "end": 27.909
+    },
+    {
+     "w": "for",
+     "start": 27.989,
+     "end": 28.149
+    },
+    {
+     "w": "every",
+     "start": 28.229,
+     "end": 28.469
+    },
+    {
+     "w": "purchase,",
+     "start": 28.549,
+     "end": 29.269
+    },
+    {
+     "w": "so",
+     "start": 29.349,
+     "end": 29.429
+    },
+    {
+     "w": "a",
+     "start": 29.469,
+     "end": 29.509
+    },
+    {
+     "w": "copy",
+     "start": 29.589,
+     "end": 29.909
+    },
+    {
+     "w": "is",
+     "start": 29.989,
+     "end": 30.069
+    },
+    {
+     "w": "useless.",
+     "start": 30.229,
+     "end": 30.949
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.187,
+   "end": 34.49,
+   "text": "Phones do it too, but a phone has no card inside.",
+   "words": [
+    {
+     "w": "Phones",
+     "start": 31.187,
+     "end": 31.587
+    },
+    {
+     "w": "do",
+     "start": 31.627,
+     "end": 31.667
+    },
+    {
+     "w": "it",
+     "start": 31.747,
+     "end": 31.907
+    },
+    {
+     "w": "too,",
+     "start": 32.067,
+     "end": 32.527
+    },
+    {
+     "w": "but",
+     "start": 32.607,
+     "end": 32.687
+    },
+    {
+     "w": "a",
+     "start": 32.767,
+     "end": 32.847
+    },
+    {
+     "w": "phone",
+     "start": 32.927,
+     "end": 33.247
+    },
+    {
+     "w": "has",
+     "start": 33.327,
+     "end": 33.407
+    },
+    {
+     "w": "no",
+     "start": 33.487,
+     "end": 33.647
+    },
+    {
+     "w": "card",
+     "start": 33.767,
+     "end": 33.887
+    },
+    {
+     "w": "inside.",
+     "start": 33.967,
+     "end": 34.687
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 34.84,
+   "end": 38.529,
+   "text": "So it keeps a stand-in number, and the shop never sees your real one.",
+   "words": [
+    {
+     "w": "So",
+     "start": 34.84,
+     "end": 35.0
+    },
+    {
+     "w": "it",
+     "start": 35.04,
+     "end": 35.08
+    },
+    {
+     "w": "keeps",
+     "start": 35.16,
+     "end": 35.32
+    },
+    {
+     "w": "a",
+     "start": 35.4,
+     "end": 35.48
+    },
+    {
+     "w": "stand-in",
+     "start": 35.64,
+     "end": 35.96
+    },
+    {
+     "w": "number,",
+     "start": 36.12,
+     "end": 36.52
+    },
+    {
+     "w": "and",
+     "start": 36.56,
+     "end": 36.6
+    },
+    {
+     "w": "the",
+     "start": 36.68,
+     "end": 36.72
+    },
+    {
+     "w": "shop",
+     "start": 36.76,
+     "end": 37.08
+    },
+    {
+     "w": "never",
+     "start": 37.24,
+     "end": 37.48
+    },
+    {
+     "w": "sees",
+     "start": 37.56,
+     "end": 37.8
+    },
+    {
+     "w": "your",
+     "start": 37.88,
+     "end": 37.96
+    },
+    {
+     "w": "real",
+     "start": 38.04,
+     "end": 38.12
+    },
+    {
+     "w": "one.",
+     "start": 38.2,
+     "end": 38.68
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 38.879,
+   "end": 43.939,
+   "text": "Follow along, because next we are building the halo that protects a Formula 1 driver.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 38.879,
+     "end": 39.182
+    },
+    {
+     "w": "along,",
+     "start": 39.422,
+     "end": 39.822
+    },
+    {
+     "w": "because",
+     "start": 39.982,
+     "end": 40.142
+    },
+    {
+     "w": "next",
+     "start": 40.222,
+     "end": 40.542
+    },
+    {
+     "w": "we",
+     "start": 40.702,
+     "end": 40.782
+    },
+    {
+     "w": "are",
+     "start": 40.862,
+     "end": 40.942
+    },
+    {
+     "w": "building",
+     "start": 41.102,
+     "end": 41.262
+    },
+    {
+     "w": "the",
+     "start": 41.302,
+     "end": 41.342
+    },
+    {
+     "w": "halo",
+     "start": 41.422,
+     "end": 41.822
+    },
+    {
+     "w": "that",
+     "start": 41.902,
+     "end": 41.982
+    },
+    {
+     "w": "protects",
+     "start": 42.182,
+     "end": 42.462
+    },
+    {
+     "w": "a",
+     "start": 42.542,
+     "end": 42.702
+    },
+    {
+     "w": "Formula",
+     "start": 42.902,
+     "end": 43.102
+    },
+    {
+     "w": "1",
+     "start": 43.182,
+     "end": 43.342
+    },
+    {
+     "w": "driver.",
+     "start": 43.422,
+     "end": 44.062
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 44.289,
+   "end": 48.611,
+   "text": "The reader lends the card power for a moment, and the chip answers with its code.",
+   "words": [
+    {
+     "w": "The",
+     "start": 44.289,
+     "end": 44.449
+    },
+    {
+     "w": "reader",
+     "start": 44.609,
+     "end": 44.769
+    },
+    {
+     "w": "lends",
+     "start": 44.809,
+     "end": 45.089
+    },
+    {
+     "w": "the",
+     "start": 45.129,
+     "end": 45.169
+    },
+    {
+     "w": "card",
+     "start": 45.249,
+     "end": 45.489
+    },
+    {
+     "w": "power",
+     "start": 45.689,
+     "end": 45.889
+    },
+    {
+     "w": "for",
+     "start": 45.969,
+     "end": 46.049
+    },
+    {
+     "w": "a",
+     "start": 46.102,
+     "end": 46.156
+    },
+    {
+     "w": "moment,",
+     "start": 46.209,
+     "end": 46.769
+    },
+    {
+     "w": "and",
+     "start": 46.809,
+     "end": 46.849
+    },
+    {
+     "w": "the",
+     "start": 46.929,
+     "end": 47.009
+    },
+    {
+     "w": "chip",
+     "start": 47.089,
+     "end": 47.329
+    },
+    {
+     "w": "answers",
+     "start": 47.409,
+     "end": 47.809
+    },
+    {
+     "w": "with",
+     "start": 47.889,
+     "end": 47.969
+    },
+    {
+     "w": "its",
+     "start": 48.049,
+     "end": 48.129
+    },
+    {
+     "w": "code.",
+     "start": 48.209,
+     "end": 48.769
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 48.961,
+   "end": 54.525,
+   "text": "A tap should take under half a second. Hong Kong's trains took tap cards in 1997.",
+   "words": [
+    {
+     "w": "A",
+     "start": 48.961,
+     "end": 49.039
+    },
+    {
+     "w": "tap",
+     "start": 49.119,
+     "end": 49.439
+    },
+    {
+     "w": "should",
+     "start": 49.519,
+     "end": 49.599
+    },
+    {
+     "w": "take",
+     "start": 49.679,
+     "end": 49.919
+    },
+    {
+     "w": "under",
+     "start": 50.039,
+     "end": 50.159
+    },
+    {
+     "w": "half",
+     "start": 50.319,
+     "end": 50.479
+    },
+    {
+     "w": "a",
+     "start": 50.559,
+     "end": 50.639
+    },
+    {
+     "w": "second.",
+     "start": 50.719,
+     "end": 51.261
+    },
+    {
+     "w": "Hong",
+     "start": 51.359,
+     "end": 51.519
+    },
+    {
+     "w": "Kong's",
+     "start": 51.559,
+     "end": 51.839
+    },
+    {
+     "w": "trains",
+     "start": 51.879,
+     "end": 52.239
+    },
+    {
+     "w": "took",
+     "start": 52.319,
+     "end": 52.479
+    },
+    {
+     "w": "tap",
+     "start": 52.599,
+     "end": 52.719
+    },
+    {
+     "w": "cards",
+     "start": 52.799,
+     "end": 53.119
+    },
+    {
+     "w": "in",
+     "start": 53.199,
+     "end": 53.279
+    },
+    {
+     "w": "1997.",
+     "start": 53.359,
+     "end": 54.719
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 54.875,
+   "end": 58.073,
+   "text": "And congrats, you just built a tap-to-pay card yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 54.875,
+     "end": 55.035
+    },
+    {
+     "w": "congrats,",
+     "start": 55.115,
+     "end": 55.915
+    },
+    {
+     "w": "you",
+     "start": 55.995,
+     "end": 56.075
+    },
+    {
+     "w": "just",
+     "start": 56.155,
+     "end": 56.315
+    },
+    {
+     "w": "built",
+     "start": 56.395,
+     "end": 56.475
+    },
+    {
+     "w": "a",
+     "start": 56.555,
+     "end": 56.635
+    },
+    {
+     "w": "tap-to-pay",
+     "start": 56.755,
+     "end": 57.195
+    },
+    {
+     "w": "card",
+     "start": 57.275,
+     "end": 57.435
+    },
+    {
+     "w": "yourself.",
+     "start": 57.515,
+     "end": 58.235
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 58.423,
+   "end": 62.985,
+   "text": "Paying takes half a second. Finding the card in your bag takes much longer.",
+   "words": [
+    {
+     "w": "Paying",
+     "start": 58.423,
+     "end": 58.809
+    },
+    {
+     "w": "takes",
+     "start": 58.889,
+     "end": 59.129
+    },
+    {
+     "w": "half",
+     "start": 59.209,
+     "end": 59.449
+    },
+    {
+     "w": "a",
+     "start": 59.489,
+     "end": 59.529
+    },
+    {
+     "w": "second.",
+     "start": 59.609,
+     "end": 60.153
+    },
+    {
+     "w": "Finding",
+     "start": 60.239,
+     "end": 60.559
+    },
+    {
+     "w": "the",
+     "start": 60.599,
+     "end": 60.639
+    },
+    {
+     "w": "card",
+     "start": 60.719,
+     "end": 60.879
+    },
+    {
+     "w": "in",
+     "start": 60.959,
+     "end": 61.039
+    },
+    {
+     "w": "your",
+     "start": 61.119,
+     "end": 61.199
+    },
+    {
+     "w": "bag",
+     "start": 61.279,
+     "end": 61.599
+    },
+    {
+     "w": "takes",
+     "start": 61.759,
+     "end": 61.999
+    },
+    {
+     "w": "much",
+     "start": 62.159,
+     "end": 62.399
+    },
+    {
+     "w": "longer.",
+     "start": 62.479,
+     "end": 63.119
+    }
+   ]
+  }
+ ]
+}
