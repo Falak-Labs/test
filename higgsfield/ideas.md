@@ -13930,9 +13930,9 @@ Checked, nothing new
 
 ## 2026-12-01 05:00 PT (hourly runner, cloud run)
 
-Free sources (new only; one agent read Google's own pages, whose URLs came out of a search first: the 03:00 agent's four came back
-PROVENANCE_REQUIRED. The pricing and Veo pages arrived partly as a model-extracted summary of the truncated remainder, marked
-[summary]: a chat with Chrome can confirm those cells on the page)
+Free sources (new only; two agents read Google's own pages (6 of 6 and 4 of 5), whose URLs came out of a search first: the 03:00
+agent's four came back PROVENANCE_REQUIRED. The pricing and Veo pages arrived partly as a model-extracted summary of the
+truncated remainder, marked [summary]: a chat with Chrome can confirm those cells on the page)
 - Closed: the 03:00 lead of a free Veo in Google AI Studio. Pricing page ("Last updated 2026-06-02 UTC" [summary]): the Free Tier
   cell is "Not available" for every Veo row [summary]; paid "$0.40" a second for Veo 3.1 at 720p and 1080p ("$0.60" at 4k), 3.1
   Fast "$0.10" / "$0.12" / "$0.30", 3.1 Lite "$0.05" / "$0.08", Veo 3 "$0.40", Veo 2 "$0.35". The Veo page ("Last updated
@@ -13975,12 +13975,12 @@ PROVENANCE_REQUIRED. The pricing and Veo pages arrived partly as a model-extract
   [aliteq](https://aliteq.com/higgsfield-short-drama),
   [resourify](https://resourify.com/resources/higgsfield-ai)
 
-Builds (two new everyday ideas, no hit in these notes before 05:00; neither is in LINEUP.md, which runs to build 141. Two agents
-read 11 of 13 pages; misses: both Space Force infrared-satellite fact sheets (client_error: do not retry). Quotes are the pages'
-words as the agents copied them; "ours" marks our own arithmetic)
-- How NORAD tracks Santa ("How does NORAD track Santa?"). Seasonal: the story runs Dec 1-24, so a build must post before about
-  Dec 20; a Christmas topic may not suit the Arabic channel (LINEUP avoids religious rituals; Santa is a cultural figure):
-  decide English first. The story: a Sears, Roebuck and Co. store's newspaper ad (AF) gave a phone number "printed one digit off"
+Builds (two new everyday ideas, no hit in these notes before 05:00; neither is in LINEUP.md, which runs to build 141. Three agents
+read 18 of 20 pages (NORAD 7 of 7, radar 3 of 5, pipes 8 of 8); misses: both Space Force infrared-satellite fact sheets
+(client_error: do not retry). Quotes are the pages' words as the agents copied them; "ours" marks our own arithmetic)
+- How NORAD tracks Santa ("How does NORAD track Santa?"). Seasonal: the pages put the tracking on Christmas Eve ("on the
+  24th"), so a build must post before about Dec 20; a Christmas topic may not suit the Arabic channel (LINEUP avoids religious
+  rituals; Santa is a cultural figure): decide English first. The story: a Sears, Roebuck and Co. store's newspaper ad (AF) gave a phone number "printed one digit off"
   (Sun-Times; "a misprint" NPR, "a typo" Smithsonian magazine, "misprinted or misdialed" Snopes) and the calls rang on "Col.
   Harry Shoup's secret hotline at the Continental Air Defense Command" (NPR; "Shoup's red phone", Sun-Times). First caller: "a
   small voice that just asked, 'Is this Santa Claus?'" (NPR; a little girl in Smithsonian magazine only). He "put a couple of
@@ -14048,6 +14048,6 @@ Checked, nothing new
   (TechCrunch's URL date): look again from Dec 3.
   [Similarweb, Nov 12](https://www.similarweb.com/blog/marketing/content-marketing/top-trending-keywords/)
 - Searches for new free video lists, open video models (MiniMax H3, LTX-2.5, Wan 2.7), TikTok science formats and Shorts news
-  return pages already here (the scrimba, WaveSpeed, Renderforest and MiniMax pages; Made on YouTube; the Dazed "thoughtfluencers"
-  piece; JCOM and PsyPost's viral-science study). New domains seen and left unread: programminginsider.com (a hands-on test of
+  return domains already here (scrimba, WaveSpeed and Renderforest; MiniMax H3 pages; Made on YouTube; the Dazed "thoughtfluencers"
+  piece; JCOM and PsyPost). New domains seen and left unread: programminginsider.com (a hands-on test of
   eight no-watermark free video generators; a MiniMax H3 open-weight release page) and DataCamp's "top video generation models".
