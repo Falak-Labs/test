@@ -13267,3 +13267,170 @@ Checked, nothing new
 - Free-video lists and deal pages (Dreamina, Digital Trends, Scrimba, GLBGPT, HeyGen's Nov 17 free-credit page, Pixazo + BytePlus,
   Picsart, OpenArt) and open-weight pages (LTX-2.5, MiniMax H3, FLUX 3): every scheme named is already in these notes; Seed Audio and
   Editing Room above are the only new names, and neither is free.
+
+## 2026-12-01 00:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule. "Post-it" and "espresso machine" were only names on the Nov 30 21:00 and
+23:00 candidate lists; the crosswalk button was on no list. LINEUP.md, NIGHT_NOTES.md, episodes.yml and the kit names have no
+build for any of the three (the lowercase "post it" hits are the verb). Three web-fetch agents read 23 of 26 pages; the misses:
+Smithsonian's espresso history (client error), Wikipedia's Post-it page (the address redirected from en.wikipedia.com to
+en.wikipedia.org and the agent did not follow it) and a tcbmag Post-it page (blocked). The US manual's Part 4E came back cut at
+39,939 of 48,692 characters, so its sections 4E.12-4E.13 are unverified. Pick by strength: the Post-it has the story, the
+crosswalk button the widest everyday pull but its answer changes with the city, the espresso machine the simplest picture.
+Quotes are the pages' words as the agents copied them.)
+- Post-it note, "Why does a Post-it stick, and then come off clean?" (the office and the home; no Gulf page read). Story: in 1968
+  Spencer Silver, "a 3M research chemist" (History.com), was "trying to create super strong adhesives for use in the aerospace
+  industry" and made "an incredibly weak, pressure sensitive adhesive agent called Acrylate Copolymer Microspheres" (Today I Found
+  Out, Nov 9 2011, "TIFO" below). What it is: "tiny, indestructible acrylic spheres that would stick only where they were tangent
+  to a given surface", "weak enough to allow the papers to be pulled apart again without being torn" (Lemelson-MIT); "Made out of
+  tiny bubbles" (CU Coloradan); no page gives a sphere size, so no number. It had no use for years ("Over the next five years",
+  Lemelson; "for five years straight", TIFO); Silver in NPR: "It took close to seven years before I had this adhesive on a
+  prototype product". Art Fry, a 3M product developer (History.com; other pages call him an engineer or a scientist), sang in a
+  church choir whose paper bookmarks were "forever falling out of his hymnal" (NPR); "Recalling Silver's adhesive from a company
+  seminar, he realized it could anchor a bookmark" (History.com); the year is 1973 (MNopedia's chronology) or "the 1970s"
+  (Lemelson): say "the 1970s". The glue's first failure: "the adhesive would often detach from the paper and stay on the object
+  the paper was stuck to" (TIFO); the fix, "a coating that could be put on the paper to make the adhesive stay bonded to it"
+  (TIFO; Fry in NPR: "We had to develop the primers, the backside coating and the machines"); TIFO and MNopedia credit Roger
+  Merrill and Henry Courtney (no page gives a year). The market: test sales in four cities in 1977 as "Press 'n Peel" had "mixed
+  results" (3M's own timeline; History.com); a large test in Boise, Idaho in 1978 (MNopedia): "Ninety percent of those who tried
+  the product said they'd buy it" (3M); sales across the US began April 6 1980 as "Post-it Notes" (History.com; Lemelson and
+  MNopedia say 1980). The yellow: "chosen by happenstance" (3M); "their lab only had scrap yellow paper on hand" (NPR); "a pure
+  accident" (TIFO, quoting a former 3M official). A figure: "more than 50 billion Post-it note products are sold every year" (CU
+  Coloradan, Dec 1 2013, so old: say "billions"). Leave out: the patent count (37 on Lemelson, 22 on three pages), the countries
+  (3M's page says both "more than 100" and "more than 150"), the number of products (1,000 and 4,000 on the same 3M page), and the
+  bulletin-board prototype that failed from dust (History.com says so, TIFO says "no such problem"). One page only: the Boise
+  re-order rate "double the best initial rate" (TIFO).
+  Build-It use (ours): hook "The man who invented the Post-it was trying to make the strongest glue in the world."; break1 a
+  paper bookmark keeps falling out of a hymn book; fix, a very weak glue of tiny spheres that touch the paper only at their tips,
+  so it holds and peels off clean; break, the weak glue lets go of the note and stays on the wall; fix, a coating on the paper
+  that locks the glue to the note; break, the first test sales in four cities (1977) get mixed results; fix, free samples in
+  Boise and nine in ten who try it say they would buy it; the fourth pair needs a page (what dust or grease on the wall does to
+  the spheres: no page read says); reveal, a cutaway of the spheres touching the paper at their tips; stat "TWELVE YEARS" (1968 to
+  April 6 1980, both dates History.com; the sum is ours); tag, a note on the fridge says "buy glue" and falls to the floor.
+  [Lemelson-MIT](https://lemelson.mit.edu/resources/art-fry-spencer-silver),
+  [NPR, Jul 26 2014](https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note),
+  [MNopedia](https://www.mnhs.org/mnopedia/search/index/thing/post-it-notes),
+  [History.com](https://www.history.com/this-day-in-history/april-6/post-it-notes-debut),
+  [CU Coloradan, Dec 1 2013](https://www.colorado.edu/coloradan/2013/12/01/origins-post-it-note-adhesive),
+  [3M, Post-it timeline](https://post-it.com/3M/en_US/post-it/contact-us/about-us/),
+  [Today I Found Out, Nov 9 2011](https://www.todayifoundout.com/index.php/2011/11/post-it-notes-were-invented-by-accident/)
+- Crosswalk button, "Does the crosswalk button actually do anything?" (the street; no Gulf page read: no page says how Saudi or
+  other Gulf crossings are set, so a Gulf script must not claim either way). The answer depends on the city, and that is the
+  story. How it works: "By pushing the crosswalk button, you're putting a call into the cycle to get the next available light",
+  and on a 60-second cycle the wait can be "anywhere between one second to 59" (WHYY, Jul 23 2015). A "semi-actuated" signal keeps
+  the main road green "until someone pressed the button or a sensor in the roadway detected a car on the minor street" (a Feb 27
+  2004 newspaper article, reprinted by the City of Alexandria, Va., "the 2004 article" below); a pre-timed signal runs the same
+  cycle press or no press, and the walk sign still comes up "since the signal operates on a regular interval" (ABC News, Jul 31
+  2014). New York: "More than 2,500 of the 3,250 walk buttons that still exist function essentially as mechanical placebos" (the
+  2004 article, "city figures") and "There are 750 locations where the buttons actually do work" (city traffic official Michael
+  Primeggia, same article); "Only about 9 percent of crosswalk buttons in New York actually work" (a city DOT spokeswoman to ABC,
+  2014; about 100 working, about 1,000 intersections with "decommissioned buttons"); "around 100 of the 1,000" (an official to
+  CNN, quoted by Popular Science, May 24 2026). The totals differ (3,250 in 2004, about 1,000 in 2014 and 2026; about 500 were
+  taken out in street rebuilds) and no page reconciles them: say "most", give no count. Why they stay: removal costs "$300 or
+  $400 per intersection" (Primeggia) or "$400-500 per button" (Untapped Cities, Jul 24 2013, from Kate Ascher's book The Works),
+  and "there's always a better need for the money" (the 2004 article). Other cities, one page each: Dallas, "nearly all of the
+  200 traffic signals operate on a pre-timed basis" (ABC, citing the Dallas Morning News); Center City Philadelphia is
+  "essentially crosswalk button free" while Roosevelt Boulevard's work by day only (WHYY); downtown Boston and central London by
+  day do nothing, London's work in the evening (Popular Science; TIFO); Erie, Bethlehem and Victoria, BC, work (WHYY; TIFO). The
+  rules (US manual, 2009 edition, Part 4E, FHWA; the current edition not read: check it before a number goes in a script): the
+  button sits "approximately 3.5 feet, but no more than 4 feet, above the sidewalk" and "Between 1.5 and 6 feet from the edge of
+  the curb"; a sign must explain it; Walk "should be at least 7 seconds"; the flashing "don't walk" clearance assumes "a walking
+  speed of 3.5 feet per second"; a countdown is required if the change interval is over 7 seconds. For blind and deaf-blind
+  walkers (US Access Board; the manual): the button can carry a speaker with a locator tone "repeating once per second" and a
+  vibrating arrow; "each pushbutton shall activate both the walk interval and the accessible pedestrian signals" (Standard
+  4E.09), so where a crossing has them the press matters. More presses: "pressing them multiple times isn't going to make the
+  light change faster" (TIFO, Jul 7 2012); a maker's engineer: "People like to press buttons 20 times" (ABC); WHYY calls it "the
+  illusion of control" and adds "There doesn't seem to be any studies or experiments on this idea directly" (Popular Science cites
+  a 1976 Rodin and Langer nursing-home study: about control, not crosswalks). Care: Spokane's engineer calls crossing without the
+  Walk signal "ticket-able" (TIFO, one page), and the script must never tell anyone to cross without a Walk sign. Leave out:
+  "first invented" in 1964 (Untapped; the 2004 article only says the first semi-actuated signal "is believed to have appeared"
+  then), "an estimated 90%" with no source (TIFO), New Zealand "28%" (TIFO, uncited) and Reason's terror-alert joke.
+  Build-It use (ours): hook "New York City's own officials have said most of its crosswalk buttons do nothing."; break1 cars
+  wait at a red for nobody on an empty side street; fix, a button or a road sensor "puts a call in" and the main road stays green
+  until it arrives; break, a walker presses and still waits, because the signal must finish the cars' green first; fix, the call
+  joins the cycle and Walk comes at the next gap; break, a slow walker is still crossing when the light changes; fix, a flashing
+  "don't walk" timed for a walking speed of 3.5 feet per second, with a countdown; break, a blind walker cannot see the sign;
+  fix, the button speaks and its arrow vibrates while Walk is on; reveal, the box on the pole as a phone line to the signal's
+  computer; stat "9 PERCENT" (the share that work in New York, 2014) or "7 SECONDS" (the shortest Walk); tag, a kid presses the
+  button twenty times and the light does not care.
+  [ABC News, Jul 31 2014](https://abcnews.com/Business/idea-citys-crosswalk-buttons-work/story?id=24796722),
+  [Untapped Cities, Jul 24 2013](https://untappedcities.com/2013/07/24/cities-101-do-crosswalk-buttons-nycactually-work/),
+  [WHYY, Jul 23 2015](https://whyy.org/articles/streetsplainer-do-crosswalk-buttons-do-anything/),
+  [Today I Found Out, Jul 7 2012](https://www.todayifoundout.com/?p=12077),
+  [Popular Science, May 24 2026](https://www.popsci.com/health/buttons-that-dont-do-anything/),
+  [FHWA, MUTCD 2009 Part 4E](https://mutcd.fhwa.dot.gov/htm/2009/part4/part4e.htm),
+  [US Access Board](https://www.access-board.gov/research/prow/interfacing-aps/traffic-signal-controllers-aps-technologies/),
+  [the 2004 article, City of Alexandria](https://media.alexandriava.gov/docs-archives/localmotion/info/pushbuttonarticle.pdf),
+  [Reason, Feb 27 2004](https://reason.com/?p=104495)
+- Espresso machine, "Why does an espresso machine need nine bars of pressure?" (food; no Gulf page read). Start: Luigi Bezzera's
+  1901 machine "came up with a workable solution" (Home-Barista, no date) and was "the first patented espresso machine" (Counter
+  Culture); "Pavoni manufactured these first espresso machines in 1905" (Home-Barista); steam gave "at best, 1.5 bars" (Counter
+  Culture) or "1-2 bar at the group head" (Clive Coffee). Moriondo is on no page read: leave 1884 out. "Espresso" "means coffee
+  made to order, expressly for the person ordering it" (Home-Barista). The lever: Achille Gaggia's spring lever, dated 1938,
+  1945, 1946, 1947 (patent) or "late 1940s" across the pages, so say "the late 1940s"; "The spring that powers the piston is
+  compressed by a lever forced down by the barista" and the shot ran at "about 8 to 9 bar (120 to 135 PSI)" (Home-Barista; Decent
+  Espresso says 7-11 depending on the spring, Cliff & Pebble 8-10, Counter Culture a 14-bar peak: say "about 8 to 9"); it made "a
+  nice layer of foam over the coffee called crema"; "Not enough pressure = no crema" (Clive Coffee). The "scum" story ("What's
+  this scum (sciuma - foam) on my coffee?", and Gaggia renaming it "caffe crema") is marked "Legend has it" on Home-Barista:
+  leave it out or tell it as a legend. The pump: in 1961 the Faema E61 "used an electric pump to move cold water through a heat
+  exchanger" (Home-Barista) and "set the pressure to a now-standard 9 bars" (Clive Coffee). Why nine: "Nine bar came from the
+  size of a lever spring, with no documented testing behind it" (Decent Espresso, Aug 25 2026); "accidentally produced around 9
+  bars" (Gear Patrol, Jul 10 2026; its address names a Physics of Fluids study that questions the standard: not read, a lead);
+  Cliff & Pebble (Oct 7 2025) says "decades of testing" proved it a sweet spot but cites none. The pages disagree on whether 9 is
+  an accident that stuck or a tested optimum, so a script says "it started with a spring and stayed because it makes a balanced
+  shot". Too little: "water takes the path of least resistance and misses some grounds"; too much: "the puck collapses, causing
+  uneven flow" (Cliff & Pebble, a shop blog, no source). Water "just below boiling (195-205 F or 90-96 C)" (Home-Barista); a
+  shot of "about 25-30 seconds" (Seattle Coffee Gear, Oct 29 2026; Cliff & Pebble; neither cites a source); no page gives grams
+  of coffee. "15 bar" and "20 bar" on a home machine: "the maximum pressure the pump can produce when fully blocked, with zero
+  water flowing", and "There's not any real benefit to a 20 bar pump over a 15 bar one" (Seattle Coffee Gear); the pump is
+  "internally regulated down to around 9 bars" (Cliff & Pebble) and a valve sets the ceiling (Seattle Coffee Gear). Our
+  arithmetic, no page says it: 1 bar is about the pressure of the air around you and 10 metres of water add about 1 bar, so 9
+  bars pushes like about 90 metres of water.
+  Build-It use (ours): hook "The nine bars inside every espresso machine started out as the strength of a spring."; break1 steam
+  can push the water through the coffee at only about 1.5 bars; fix, a lever that squeezes a spring that drives a piston at about
+  8 to 9 bars, and the first crema; break, every pull is different, a tired arm and a tired spring (Decent Espresso: 7 to 11 bars
+  by spring); fix, an electric pump that holds nine bars (1961); break, the box says 15 or 20 bars; fix, a valve that holds it
+  near nine; the fourth pair needs a page (packing the coffee tight so the water cannot find a gap: no page read says); reveal, a
+  cutaway of pump, hot water, a puck of coffee and the cup with foam on top; stat "NINE BARS" or "ABOUT 90 METRES OF WATER"
+  (ours); tag, a man yanks a lever and a spring flings his cup into the air, slow motion, no face.
+  [Home-Barista](https://www.home-barista.com/espresso-guide-short-history.html),
+  [Clive Coffee](https://clivecoffee.com/blogs/learn/nine-bar-pressure-espresso-s-greatest-accident),
+  [Decent Espresso, Aug 25 2026](https://decentespresso.com/blog/the_nine_bar_question),
+  [Seattle Coffee Gear, Oct 29 2026](https://www.seattlecoffeegear.com/blogs/scg-blog/espresso-machine-pressure-explained),
+  [Counter Culture](https://counterculturecoffee.com/blogs/counter-culture-coffee/history-of-espresso-machines),
+  [Gear Patrol, Jul 10 2026](https://www.gearpatrol.com/food/physics-of-fluids-study-paper-9-bar-espresso-standard-research/),
+  [Cliff & Pebble, Oct 7 2025](https://cliffandpebble.com/blogs/our-blog/espresso-pressure-how-9-bars-became-the-gold-standard-and-when-to-break-the-rules)
+- Next candidates (nothing read: from memory, check each before use). Still unread from the Nov 30 21:00 list: Band-Aid, lightning
+  rod, Fresnel lens, pacemaker, X-rays and ultrasound (why the gel: air blocks sound), stethoscope; from the 22:00 zero-hit scan:
+  satellite dish, life jacket, spark plug, ring pull, zoom lens, eraser, stapler, snorkel, lifeboat. New this hour, from a second
+  scan with zero hits in ideas.md, LINEUP.md, NIGHT_NOTES.md, episodes.yml and the kit names for each: hearing aid (why it
+  whistles), carbon monoxide alarm, water filter jug (activated carbon), 3D printer. Read this hour: Post-it, crosswalk button,
+  espresso machine. Lesson kept: grep both words of a pair first ("Post-it" and "sticky note"), and mind case ("post it" is also
+  the verb).
+
+Trends (new only)
+- Four vendor blogs read (4 of 4 pages: Teleprompter, Feb 26 and Feb 2 2026; Kineclip, Apr 10 2026; Anijam, Jul 28 2026, updated
+  Nov 4 2026): all sell a tool, none is a source, and none names a platform change dated October to December 2026. Explainer
+  formats they name: "Learn something in 60 seconds" and "Vertical Mini-Documentaries" of 90 seconds to 3 minutes (Kineclip; the
+  length between our 1:20 short and the 4:30 show), "Problem in 1 second / Steps in 3-5 cuts / Result in 1 second" (Teleprompter's
+  DIY structure: a how-to, not our explainer) and "Name the problem, give the steps, show an example, wrap with one key tip"
+  (Teleprompter, TikTok page); a script length of 45-80 words (Teleprompter, no source; our English builds run 180-205 words, so it
+  does not apply). One figure names a source but the pages disagree on its year: "Shorts now average over 200 billion daily
+  views" (Anijam credits YouTube's CEO letter of 2026; Teleprompter gives the same number for 2025 from YouTube's Cannes 2025
+  post): read the letter before any script uses it. Named Nov 2026 trends on Anijam: a "Friend Group POV" skit and the "Dame
+  Hombro" dance (song released Oct 7): neither is science or how-it-works. Left out: Anijam's unsourced numbers (76% watch-through
+  at 50-60 seconds, 38% faceless share, 58% higher retention, 21% reach from trending audio, 44% growth after six months).
+  [Teleprompter, Shorts, Feb 26 2026](https://www.teleprompter.com/blog/trending-youtube-shorts),
+  [Teleprompter, TikTok, Feb 2 2026](https://www.teleprompter.com/blog/tiktok-trends),
+  [Kineclip, Apr 10 2026](https://kineclip.com/blog/short-form-video-trends-2026/),
+  [Anijam, upd. Nov 4 2026](https://www.anijam.ai/blog/youtube-shorts-trends/)
+
+Checked, nothing new
+- Free sources: no new free source of footage or pictures this hour. A search for a December 2026 Higgsfield free or unlimited
+  window (extended mode) returned only third-party pricing pages (roborhythms, imagine.art, voyager.so, sloptv, aifunnelinsider,
+  insideverdict, zolyp, cirrela; titles only, not read) and Higgsfield's own Jul 22 and Jul 27 posts, already here; the real
+  windows are the ones under Manage Account > Subscription (noted before).
+- Year-end trend pages, searched at 00:05 PT Dec 1: the results are Google's Year in Search 2025 (its blog and press; betanews'
+  address is dated Dec 5 2025) and one title with "2026" in it ("A Quick Look At Google's Year in Search 2026", windowsreport.com)
+  whose page returned a client error, so it is unread and no 2026 edition is confirmed (a guess, not a finding: it may come a few
+  days into December, as the 2025 one did); no TikTok year-end page came up. Try again from Dec 3.
