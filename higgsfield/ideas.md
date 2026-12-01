@@ -12333,3 +12333,66 @@ Checked, nothing new
   2026 and contradicts itself: do not act on its Shorts Fund line ("1,000+ Shorts views per month"), ad shares or
   tiers. Not loaded: Satura's "free tools won't make 3D shorts work" page (client error), autonolab's faceless
   engineering channels list (robots.txt unreachable) and SocialBee's Nov 23 YouTube list (server error).
+
+## 2026-11-30 18:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule; none had a hit in LINEUP, kit/series or these notes before; three
+web-fetch agents read 22 of 23 pages, NCBI's Webvision page served a reCAPTCHA)
+- Side mirror, "Why does your car's side mirror say objects are closer than they appear?" (cars). Why: the passenger
+  mirror is convex, so it gives "a wider field of view than a flat one" (HowStuffWorks) and "minifies the objects
+  shown"; at that distance from the driver's eye "a useful field of view can be achieved only with a convex or
+  aspheric mirror" (Wikipedia, Side-view mirror). Why it fools you: "Your brain reads 'smaller' as 'farther away'"
+  (ScienceABC); "we judge distance by the relative size of objects" (HowStuffWorks). Rules: US FMVSS 111 wants "unit
+  magnification" (flat) on the driver side and lets the passenger side be convex, with the warning marked on the
+  mirror (letters 4.8 to 6.4 mm high, Wikipedia footnote); curve radius 889 to 1651 mm US, 890 to 1800 mm Canada;
+  Europe's ECE R46 "permits planar, convex, and/or aspheric mirrors on either side" and "Warnings of this nature are not
+  required in Europe" (Wikipedia). Detail: Hicks's 2012 patent mirror, "many smaller mirrors turned to different
+  angles, like a disco ball", 45-degree view (IFLScience). Care: no page gives the year the warning became law, who
+  made the first convex side mirror, or a percentage for the shrink; YourMechanic's "eliminate blind spots" overstates
+  (others say "smaller"/"reduces"); the Australia warning line is [citation needed]; no Saudi standard read: check
+  before a Saudi line. Build use (ours): hook "That warning on your mirror is a trick of the brain."; fix = a driver's
+  look over the shoulder.
+  [Wikipedia, Objects in mirror...](https://en.wikipedia.org/wiki/Objects_in_mirror_are_closer_than_they_appear),
+  [Wikipedia, Side-view mirror](https://en.wikipedia.org/wiki/Side-view_mirror),
+  [HowStuffWorks](https://science.howstuffworks.com/innovation/science-questions/why-objects-in-mirror-closer-than-they-appear.htm),
+  [ScienceABC](https://www.scienceabc.com/pure-sciences/why-objects-in-the-mirror-are-closer-than-they-appear),
+  [IFLScience](https://www.iflscience.com/why-are-objects-in-a-cars-side-view-mirror-closer-than-they-appear-76723)
+- Ceiling fan switch, "What is the little switch on your ceiling fan for?" (the home). Summer: counterclockwise
+  seen from below, a downdraft (DOE: "operate the ceiling fan in a counterclockwise direction"). Winter: clockwise on
+  low, a gentle updraft that moves warm air from the ceiling down (DOE, ENERGY STAR); the motor simply turns the other
+  way, switch on the motor housing (UF/IFAS, Bob Vila); blades pitched about "between 12 and 14 degrees" (Bob Vila).
+  "Fans cool people, not rooms" (UF/IFAS and Virginia Tech): the fan does not lower the temperature, it lets you raise
+  the thermostat about 4 F (DOE; UF "up to four"; Virginia Tech "2 to 4"), and two degrees can cut cooling cost 4 to 6%
+  (UF, VT); turn it off when you leave (DOE, ENERGY STAR). Fans need ceilings of at least 8 ft (DOE). Care: no
+  agency page gives a winter saving or doubts it; "up to 15 percent" off heating is a maker's claim relayed by Bob
+  Vila, whose mechanism ("pulls cold air up") differs from DOE's; ENERGY STAR's efficiency figures disagree (DOE 40%,
+  VT 20%; fan-light 50 to 60%); no page gave the fan's history; Hunter is a seller. Gulf fit: the "raise the
+  thermostat" half is the useful one in an air-conditioned country.
+  [DOE](https://www.energy.gov/energysaver/articles/fans-cooling),
+  [UF/IFAS](https://ask.ifas.ufl.edu/publication/FY1029),
+  [Virginia Tech](https://pubs.ext.vt.edu/2901/2901-9002/2901-9002.html),
+  [ENERGY STAR](https://www.energystar.gov/products/holiday/ceiling_fans),
+  [Bob Vila](https://www.bobvila.com/articles/ceiling-fan-direction/)
+- Cabin lights, "Why do planes dim the lights for take-off and landing?" (planes). Reason: so eyes are ready if the
+  exit has to be used; "By pre-adjusting your eyes, you won't be suddenly blinded while dashing for the doors in
+  darkness or smoke" (pilot Patrick Smith, AFAR, Nov 15 2023); the exit signs show better in low light (AFAR). Eyes:
+  dark adaptation "typically takes between 20 and 30 minutes to reach its maximum"; cones adapt first, rods later;
+  rods "can respond reliably to a single visible light photon" (Scientific American, NEI's Rafael Caruso). Care: no
+  page cites a rule that requires dimming (AFAR's 14 CFR 25.812 is about exit-path lighting; its "must be dimmed" line
+  is unsourced); it is a night rule on the pages that say so; Mental Floss alone adds runway glare; the "critical eleven
+  minutes" figure appears on none of the six pages read: do not use it; Grunge contradicts itself (20-30 min vs "a few
+  minutes"); Time and Fortune are one syndicated text; the red-light fact is unread (NCBI blocked).
+  [AFAR](https://www.afar.com/magazine/why-airplanes-dim-cabin-lights-for-takeoff-and-landing),
+  [Scientific American](https://www.scientificamerican.com/article/experts-eyes-adjust-to-darkness/),
+  [Mental Floss, May 20 2026](https://mentalfloss.com/transportation/planes-and-airports/why-planes-dim-lights-during-takeoff-and-landing)
+
+Trends and free sources (new only)
+- Creator news: seven roundup pages (Kontentino, Stack Influence, Open Influence, PR Daily, Tubefilter) had nothing
+  platform-related dated Nov 20 2026 or later (two Kontentino "December week 48" pages are Dec 2025 posts with wrong
+  display dates; Open Influence and PR Daily are 2025). One headline only: Tubefilter, Nov 23 2026, "Facebook is paying
+  college creators to post Reels" (terms unread). Searches for Dec 2026 TikTok/Shorts/Reels trend pages returned only
+  2025 or Sep 2026 pages already here. Higgsfield, Seedance, Flow and Cyber Monday searches returned only pages already in
+  these notes (the "33 days", 11-day 4K, 1-day/72 h MCP trial, Artlist, OpenArt): still no free Seedance after Nov 28.
+  Unread, new to these notes: stackverdict.org Black Friday AI deals, aitoolsbridge's free-daily-credits list,
+  aitoolsbakery's price table (a lead for a run with spare agents).
+  [Tubefilter](https://www.tubefilter.com/?p=195089)
