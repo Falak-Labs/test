@@ -2,10 +2,8 @@
  "lesson": "34",
  "dialect": "pa",
  "file": "yallah-say-pa-ep34.mp4",
- "ok": false,
- "problems": [
-  "a voice take is not intact in the finished file: ['p03k', 'rc0_2']"
- ],
+ "ok": true,
+ "problems": [],
  "steps": {
   "script": {
    "seconds": 0.0,
@@ -14,19 +12,19 @@
    ]
   },
   "slow T": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
     "/home/runner/work/test/test/darija/voice/pa34/Tsl.mp3 → 0.93s 0.69s"
    ]
   },
   "slow A": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
     "/home/runner/work/test/test/darija/voice/kids34/Asl.mp3 → 0.83s 0.46s"
    ]
   },
   "slow L": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
     "/home/runner/work/test/test/darija/voice/kids34/Lsl.mp3 → 0.94s 0.59s"
    ]
@@ -38,28 +36,28 @@
    ]
   },
   "sound": {
-   "seconds": 4.4,
+   "seconds": 3.6,
    "says": [
     "duration 1:24.53 (2536 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.664",
     "quiz 29.4667 | hard word 42.5 | end card 74.1 | word parts (s): {'T': [0.93, 0.69], 'A': [0.83, 0.46], 'L': [0.94, 0.59]}"
    ]
   },
   "picture": {
-   "seconds": 169.6,
+   "seconds": 113.2,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 15.0
+   "frames_per_second": 22.4
   },
   "join": {
-   "seconds": 0.2,
+   "seconds": 0.1,
    "says": []
   },
   "mux": {
-   "seconds": 2.7,
+   "seconds": 2.0,
    "says": []
   },
   "takes": {
-   "seconds": 4.0,
+   "seconds": 3.0,
    "says": [
     "ok   o2      at   81.36s len 1.19s  match 0.945  (take offset +0.03s)",
     "ok   o3      at   82.80s len 0.62s  match 0.993  (take offset +0.01s)",
@@ -67,7 +65,7 @@
    ]
   },
   "frames": {
-   "seconds": 3.2,
+   "seconds": 2.3,
    "says": []
   }
  },
@@ -98,11 +96,11 @@
  "sha256": {
   "page/script.js": "7b6223fa916037942efda742e286239719463d03161da85a802d11f90fa82eab",
   "page/tl.js": "f20ee52071bf798ed7735d8a9e1686a6adc29890d8a78225b55ac3a91c21ec0f",
-  "final.wav": "41cf387d89e7e84860ea2a0c0d98212cd784be57e9863f888f7c78cabcc07cab",
-  "yallah-say-pa-ep34.mp4": "e05e3c4f4d22b689d34538e881e8cb0ec3c5259b0cd7a1f4cf9e83aba58d7309"
+  "final.wav": "4924e353318d9654af56c15a40e659c1b84acff8235632fd56a5c9f0d34a2efd",
+  "yallah-say-pa-ep34.mp4": "1d8336cdee0059120f2b0012f3a562b947fea65112d72e06a6dc19da49729b77"
  },
  "video": {
-  "size": 16836398,
+  "size": 16836004,
   "frames": 2536,
   "width": 1080,
   "height": 1920,
@@ -111,6 +109,10 @@
   "audio_rate": "48000"
  },
  "takes_below_0.9": "['p03k', 'rc0_2']",
+ "takes_accepted": [
+  "p03k",
+  "rc0_2"
+ ],
  "sheet_times": [
   1.6,
   9.3,
@@ -132,5 +134,5 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 186.8
+ "seconds": 126.2
 }
