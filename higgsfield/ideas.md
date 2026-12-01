@@ -12586,3 +12586,141 @@ Checked, nothing new
   Google's own Year in Search page when it lands, about Dec 3-4. Not readable: the Notion page "How to Get Free Unlimited AI Video Generation on 20 Top Models
   2026" (needs JavaScript) and plainenglish's "Best 6 Free AI Video Generators" (client error). Open-weight video (LTX
   2.5, MiniMax H3) and Sora's closing (Apr 26 2026) are here already.
+
+## 2026-11-30 20:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule; none had a hit in LINEUP, episodes.yml or these notes; six
+web-fetch agents read 23 of the 28 pages they were given: the FHWA PDF in the UNT archive gave only the archive
+viewer, the APPEL winglets page redirected to a landing page, Wikipedia's Winglets page was refused at a permission
+step, Genspark gave a client error and Choly Tech's newsletter says "Account no longer exists"). Pick by strength:
+the windshield dots are the question every driver has asked, the roundabout has the cleanest numbers (32 to 8), the
+winglet has the best true story (an engineer, an oil crisis, a test plane).
+- Windshield dots, "What are the black dots around your car's windshield?" (cars; ours: the Gulf's sun makes the heat
+  half a good fit). What: "frit", "a baked-on ceramic paint that's essentially impossible to scrape off" (Jalopnik,
+  Feb 3 2017, mod. Mar 16 2023), "a ceramic-based baked-on enamel" (Hackaday, Jan 18 2024), "silkscreen printed onto
+  the windshield and then baked on" (The Drive, Feb 3 2023); the glass is "placed in an oven and bent against a jig"
+  (Hackaday); the dots are a halftone pattern (Jalopnik, The Drive), SlashGear (Jul 14 2025) calls them "dot matrix"
+  and says the band starts as a full black panel and fades into dots. Why, page by page: the black band shields the
+  glue from UV (Jalopnik, Hackaday, Mental Floss, SlashGear); gives the glue a surface to bond to (Jalopnik, Hackaday,
+  The Drive, SlashGear); hides the glue (Jalopnik, Hackaday, The Drive, Mental Floss); and the fading dots spread the
+  heat, since black enamel "turns into heat" and the dots give "an even temperature gradient", where a hard edge "at
+  worst, it might crack the glass" (Hackaday; Jalopnik's engineer note, The Drive and SlashGear say the same). The dots
+  behind the mirror: a "third visor frit" blocks sun between the visors (Jalopnik, Mental Floss). When: frit became
+  common "in the '50s and '60s", when makers moved from chrome trim and gaskets to glued glass (Jalopnik; Mental Floss
+  copies Jalopnik). Care: the pages rank the reasons differently (Jalopnik's first text put looks first, its later
+  engineer note heat; SlashGear adds "reinforce the glass" and glare, unsourced); Hackaday's "both sides" is ambiguous
+  and its commenters question it; no page gives a temperature, thickness, dot count or inventor, and none says the band
+  hides defroster or antenna wires, so do not script that; myth: the dots do not hold the windshield in, the glue does
+  and the band protects the glue (Hackaday's point). Build-It use (ours): hook "The black dots on your windshield are
+  protecting a glue."; break1 old windshields sat in rubber and chrome and leaked; fix, glue the glass in; break, sun
+  through the clear glass eats the glue; fix, a black ceramic band baked on the edge; break, a hard black edge soaks up
+  the sun and strains the glass; fix, fade the band into dots so the heat ramps up slowly; reveal, you only ever see
+  the dots; tag, the dot you tried to rub off with your thumb.
+  [Hackaday](https://hackaday.com/2024/01/18/tech-in-plain-sight-windshield-frit),
+  [Jalopnik](https://jalopnik.com/heres-what-those-little-dots-are-on-the-edges-of-your-c-1791075995),
+  [The Drive](https://www.thedrive.com/news/heres-why-your-windshield-has-those-little-black-dots-around-it),
+  [SlashGear](https://www.slashgear.com/1909533/little-black-dots-car-windows-windshield-purpose-explained-what-used-for/),
+  [Mental Floss](https://mentalfloss.com/article/582588/reason-for-tiny-black-dots-car-windshield)
+- Roundabout, "Why is a circle safer than a traffic light?" (cars; ours: roundabouts are common on Gulf roads, no page
+  read says so). Why (IIHS, "Roundabouts", "Updated July 2026"): converting US signal or stop-sign junctions cut
+  injury crashes "72%-80%" and all crashes "35%-47%" (it cites Retting 2001, Eisenman 2004, Rodegerdts 2007); at 19
+  higher-speed rural sites (Isebrands & Hallmark 2012) all crashes fell 62% and injury crashes 85%; IIHS prints no
+  fatal-crash percent for US conversions. The 32 and the 8: a four-way crossing has "32" potential conflict points and a
+  four-leg roundabout "8" (City of Lincoln; San Diego County's sheet, which cites NCHRP 1043); walkers' conflict spots
+  go from 16 to 8 (Lincoln). How: cars circle counterclockwise round a raised island, "entering traffic yielding the
+  right-of-way to circulating traffic"; speed is held down by "deflection of traffic around the center island", so
+  urban entries slow to "about 15-20 mph" (rural "30-35 mph"); splitter islands give walkers a refuge; right-angle,
+  left-turn and head-on crashes are "essentially eliminated" (IIHS). Extras: fuel and CO2 down 23%-34%, average delay
+  down 89% at 3 sites and 65% at 11 Kansas sites (IIHS); one 15,000-cars-a-day roundabout saves 15,000 gallons of fuel
+  a year (WSDOT, via Lincoln). History: developed in the UK "in the 1960s", the first modern US ones "in Nevada in
+  1990" (IIHS; no page read gives the year of the UK priority rule). Care: Lincoln and Austin print a 90% cut in deaths
+  and San Diego "78% reduction in fatal and injury crashes" with no study named: use IIHS's ranges and do not mix the
+  labels (serious, injury, fatal and injury); "essentially eliminated" is for right-angle, left-turn and head-on crashes
+  only; two-lane roundabouts show "smaller reductions" and some studies found increases; over 40% of surveyed
+  Bellingham drivers were unsure about speed, lane or yield at multilane ones, and drivers failed to yield to walkers
+  2-3 times more there (IIHS); no page read mentions Saudi Arabia or the Gulf (get a Gulf source before a line says
+  "like in Riyadh"). Build-It use (ours): hook "A circle is safer than a green light."; break1 a four-way crossing has
+  32 places where cars can hit; fix, send every car the same way round an island: 8; break, a fast car still flies
+  in; fix, the curve forces about 15-20 mph; break, nobody knows who goes first; fix, yield to the car already in the
+  circle; break, walkers; fix, a splitter island to stand on; reveal, head-on and side-on crashes nearly vanish; tag,
+  going round twice because you missed your exit; stat "32 TO 8".
+  [IIHS](https://www.iihs.org/topics/roundabouts),
+  [City of Lincoln](https://lincoln.ne.gov/city/ltu/engine/roundabout/safety.htm),
+  [San Diego County](https://sandiegocounty.gov/content/dam/sdc/dpw/capital_projects/riverford/Nationwide_statistics_roundabouts.pdf),
+  [City of Austin](https://austintexas.gov/node/34664)
+- Winglets, "Why do plane wings curl up at the tips?" (planes; the picture is on every flight). Why (NASA Spinoff
+  2010, "Winglets Save Billions of Dollars in Fuel Costs"): "A significant source of drag is actually derived from the
+  high pressure under the wing, which causes air to flow up over the wingtip and spin off in a vortex", and vortices
+  "produce what is called induced drag"; Smithsonian Air & Space ("How Things Work: Winglets", undated): winglets
+  "reduce wingtip vortices, the twin tornados formed by the difference between the pressure on the upper surface ...
+  and that on the lower surface", strong enough "to flip airplanes that blunder into them". Who: Richard Whitcomb of
+  NASA Langley, after the 1973 oil crisis; his 1976 paper predicted induced drag down "by approximately 20 percent"
+  and lift-to-drag up "6 to 9 percent"; a NASA, Air Force and Boeing KC-135 test with "a pair of 9-foot-high
+  winglets" gave "a 7-percent increase in lift-drag ratio with a 20-percent decrease in induced drag" (Spinoff). Why
+  not just longer wings: they "would require weight-adding strengthening of the wings and could render a plane too
+  wide for airport gates" (Spinoff). Pay-off: "between 4- and 6-percent fuel savings"; a Southwest 737-700 "saves
+  about 100,000 gallons of fuel each year"; blended winglets "saved 2 billion gallons" (Spinoff, 2010 figures). First
+  airliners: the 747-400 in 1989 and the MD-11 in 1990 (Spinoff). Care: the 20% is INDUCED drag (Spinoff, Smithsonian)
+  while Jalopnik's "approximately 5 percent" is total drag: do not mix them; the test year differs (Jalopnik 1977 and 1979,
+  Spinoff's caption "1979 and 1980"); Jalopnik says Learjet was first, in 1977, and Spinoff names no single first;
+  Jalopnik's "billions of gallons" has no figure: use Spinoff's 2 billion and say 2010; Spinoff's "Lanchester" is
+  "Lancaster" on Jalopnik; "sharklets" is on no page read and none names a Gulf airline; the APPEL page and Wikipedia's
+  were not read (see above). Build-It use (ours): hook "The curl on a plane's wing is worth billions of dollars in
+  fuel."; break1 air under the wing spills over the tip and spins a tornado off each wingtip that drags the plane
+  back; fix, a longer wing; break, too heavy and too wide for the gate; fix, bend the tip up into a winglet; reveal,
+  the same plane burns about 4-6% less fuel; tag, a paper plane with its tips folded up (test it before a line says it
+  flies farther).
+  [NASA Spinoff 2010](https://spinoff.nasa.gov/node/10666),
+  [Smithsonian Air & Space](https://www.smithsonianmag.com/air-space-magazine/how-things-work-winglets-2468375/),
+  [Jalopnik](https://jalopnik.com/1851436599)
+- Care for the anti-lock brakes idea of the Nov 29 20:00 entry (five pages read again; the AA page is updated Nov 19
+  2026): the AA says both "ABS doesn't change your stopping distance" and that it "can increase overall stopping
+  distances", and calls ABS "most effective on dry, solid road surfaces" while elsewhere saying it works better in
+  wet and slippery conditions: keep our line "on gravel or fresh snow it can stop later" with the government sheet
+  already there; K24 Digital (Jun 29 2026) says the valves cycle "hundreds of times per second" against HowStuffWorks
+  and Mobil's "up to 15 times per second": keep 15, and keep "up to"; K24's "35% less likely" to be in a collision is
+  second-hand (Monash, via another site) and unchecked: do not use it; iFixit's user guide (2019, upd. 2024) says
+  warped discs or dirty wheel sensors also make a pulsing pedal, which is a fault and not ABS working: do not mix the
+  two; "pump the brakes" is advice for cars without ABS (the AA says so).
+  [AA](https://www.theaa.com/car-care/advice/repairs/anti-lock-brakes),
+  [K24 Digital](https://k24.digital/lifestyle/technology/how-abs-brakes-work-why-your-car-shudders-when-you-slam-on-the-brakes),
+  [iFixit](https://www.ifixit.com/Guide/ABS+brake+pulsations/124598),
+  [Mobil](https://mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/anti-lock-braking-system-abs-problems)
+
+Trends (new only)
+- Made on YouTube 2026, as reported by Analytics Insight (independent news, Sep 24 2026; no rollout dates): Shorts
+  Series lets creators "organize related Shorts into seasons and episodes", watched "across mobile, desktop and TV",
+  with custom thumbnails (the series part is in these notes). New here: Gemini conversational editing in Shorts and
+  YouTube Create "with the ability to" "test up to three different video cuts", and AI comment moderation under test.
+  A check for the YouTube desk: look for the cut test in Studio before a plan relies on it.
+  [Analytics Insight](https://www.analyticsinsight.net/news/youtube-2026-update-ai-editing-ask-youtube-shopping-shorts-series-announced)
+
+Free sources (new only)
+- ImagineArt's own page (a vendor; no date, footer 2026) puts numbers on its free video plan: "100 credits / day" and
+  "3k credits per month", "720p exports", "No watermark", clips "5-30 seconds" (not free-tier specific), but "Free plan
+  videos are for non-commercial use." and "A free account is required to generate videos.": the same non-commercial
+  verdict as the Nov 16 note above, so not for posts.
+  [ImagineArt](https://www.imagine.art/ai-video-generator)
+- Newer comparison pages (WaveSpeed, Apr 6 2026, upd. Nov 16; Higgsfield's own, Nov 25-26; both vendors, each lists
+  itself) disagree with the May fast.io list kept in the 19:00 entry: Kling has no free daily credits on them and the
+  "66" is a purchase rate; Hailuo's free downloads carry a watermark and its free pack is one-time and lapses after 3
+  days; Luma's free trial has no published quota; Pika's free plan has "no monthly credits". Treat Hailuo "3-5 a day",
+  Luma "about 30 a month" and Pika "about 150" as stale until the tool's own page says so. Dreamina's US free credit is
+  "120 credits per day" on WaveSpeed's page and unpublished on Higgsfield's (a conflict; free downloads carry its mark
+  and its terms restrict commercial use). Local open weights stay the only free video with rights for posts: Wan 2.2
+  (Apache 2.0, about 24 GB of GPU memory, 480p-720p) and LTX 2.5 Fast (free commercial use "under $10M" revenue).
+  [WaveSpeed, upd. Nov 16 2026](https://wavespeed.ai/blog/posts/best-free-ai-video-generators-2026/),
+  [Higgsfield, Nov 25 2026](https://higgsfield.ai/blog/best-free-ai-video-generators)
+
+Checked, nothing new
+- Higgsfield after Nov 28: searches for "Seedance 2.5 unlimited" or a December window and for Cyber Monday returned the
+  pages already here (the 7-day bonus, "33 days", mydealz, pepper.pl, zplatform, dio.me, 11.11 deals, the new-unlimited
+  explainer). New and unread: freeaiapi.org's "Higgsfield 33-Day Unlimited Seedance 2.5 Campaign" article, about the
+  "33 days" offer that was for accounts that activated it before August 9. Nov 28 stands.
+- Format lists add nothing checkable: Virvid (Nov 7 2025) and Miraflow (Jan 13 2026) sell tools and list generic
+  formats ("Did You Know" 20-30 s, "Top-X", "3 Quick Tips in 30 Seconds", "POV", pattern-break twists) with no accounts
+  and unsourced numbers (an "82% average completion rate" for under-minute how-tos from "one study"); Choly Tech's Jan
+  20 newsletter on "everyday objects" AI videos with millions of views is gone ("Account no longer exists").
+- Free stock footage and free picture listicles (Colorlib, TechRadar, Wyzowl, Swarmify, Vecteezy, Coverr, CapCut,
+  Hootsuite, Speckyboy; WP Tavern, Fotor, Krea, Overchat, Zoviz, Sozee) list the sites and tools already here; the free
+  picture routes stay Higgsfield's unlimited models until Jan 13 and Flow's daily Nano Banana Pro pictures.
