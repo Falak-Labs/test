@@ -9,6 +9,11 @@
 # 4) Research helpers (web-fetch agents) refuse any URL, or redirect target, that has not appeared verbatim in a WebSearch
 #    result of the same session (PROVENANCE_REQUIRED): pass URLs exactly as returned, never edited or copied from these
 #    notes; for Wikipedia run WebSearch with allowed_domains ["en.wikipedia.org"] first (ideas.md, Dec 1 15:10 entry).
+# 5) ideas.md is 15,000+ lines and already holds almost every well-known free source, tool and trend page: grep a name
+#    (case-insensitive) before researching it and write only what is new, a few lines each (the owner's rule). What was
+#    new on Dec 1 came from pages dated Nov 27 to Dec 1 (monthly trend roundups, Geekout's tracker, deal pages) and from
+#    Wikipedia plus news pages for everyday builds (static shock and the piezo click went in at 15:57; eSIM, Starlink,
+#    incognito mode and the washing machine's spin are still at zero).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

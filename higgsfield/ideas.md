@@ -15269,3 +15269,123 @@ one from these notes.
   exact URL); no Apple page gives the AirTag's battery life or beep timing (only Wikipedia does); the year thermal print
   heads reached cash registers (Wikipedia names NCR and 3M without one); New Year's Eve pegs beyond the Times Square ball
   (line 2820) are still unchecked.
+
+## 2026-12-01 15:57 PT (hourly runner, cloud run)
+
+New only (6 web-fetch agent reports on this run's own search results: 22 pages tried, 20 read, after 17 searches; the two
+failures were firgelliauto.com, "robots_disallowed", and windowsreport.com/?p=1482283, "client_error", both permanent).
+No Chrome tools again (the 185th run: ToolSearch by the eight exact Claude in Chrome names, by the keywords "chrome
+browser tabs navigate" and "claude-in-chrome", and for enable__mcp__claude-in-chrome and browser_repl found none);
+nothing generated; read-only Higgsfield call: balance 12.49 credits (plan plus, unchanged). Dropped because already here:
+Flow's 50 credits a day, its optional watermark and Veo 3.1 Fast and Quality retiring Dec 5 (lines 3155-3162), Runway's
+three unlimited Kling 4.0 days (9707), PixVerse's sign-up and daily credits to 540p (7242), Mage.Space's 300 Gems (7499),
+Firefly's daily generations (371), custom Shorts thumbnails for all creators (1662), Instagram's "15 to 60 seconds" (155),
+"Dame Hombro" (13421). Stale, skipped: Net Influencer's "Instagram algorithm reset" is dated "December 22, 2025".
+
+Trends and platform changes (new only)
+- December formats, mean.ceo "Viral Trends on Social Media December 2026" (byline "December 1, 2026"; a helper read the
+  part after the FAQ heading, about 10,900 characters, only through a summary). Formats it names: "Polls in Stories and
+  short video captions", "Advent calendar unboxings with daily suspense", "Shoppable reviews with direct product
+  context", "Year-end recap videos"; topics "Christmas content started on November 1", "Girlsmas", "themed trees"; hook
+  advice "searchable spoken hooks"; for teachers: "An educator can post a 12-day advent series with mini-lessons." and
+  "Film process, not just result." No numbers, no sounds, nothing on science or engineering. Ours, untested: a "Day N of
+  12" label on 12 daily builds (say Dec 13 to 24) is the page's advent idea at no cost, and a "2026 in builds" recap (the
+  page's "year-end recap" format) could reuse finished clips on Dec 28 to 31.
+  [mean.ceo](https://blog.mean.ceo/viral-trends-on-social-media-december-2026/)
+- Volume's whole-November page, "Final as of November 29, 2026" (its Nov 23 tech-and-ai page is at line 153): "5,101
+  TikTok posts from 2,723 accounts" that beat their usual views by 2x or more, posted Nov 1 to 29; "Talking head" is 56.9%
+  of them; the top format for Tech and AI is "Show the finished result in second one" (4 accounts), for Learning and
+  careers "Advice pinned to a month or grade" (8 accounts); food formats that show the result before the work run 8.1x to
+  22.6x (9 to 11 accounts each); "Sounds are not tracked"; nothing on science, engineering or explainers, and no length
+  or watch-through figure. It backs our hook rule (the strangest true picture first) as a hint only: 4 to 11 accounts a
+  format.
+  [Volume](https://tryvolume.app/trends/2026-11)
+- Anijam's TikTok page (published "Aug 11, 2026", modified Nov 4 2026, "Updated monthly - last refreshed November 2026";
+  Anijam sells AI video tools): November trends "It's Time: Mariah Has Defrosted" (a Christmas audio, "spooky-to-festive
+  before-and-afters") and "Angel of My Dreams Runway Walk" (JADE's 2024 single); undated sections "Quick Educational and
+  Explainer Videos" ("Short how-to content is having a real moment") and "Behind-the-Scenes and Unfiltered Moments"
+  ("Polish is losing ground to process"); "A 2026 Adobe report found 49% of consumers now use TikTok as a search engine"
+  (Adobe's report not read). Neither audio suits a business-type account (line 15094) or our voice-led builds; our covers
+  are already the question.
+  [Anijam](https://www.anijam.ai/blog/tiktok-trends/)
+- Platform items from the Geekout tracker (geekout.mattnavarra.com, "Updated Fri 27 Nov 2026", "8 of the 40 updates since
+  20 Nov"): TikTok, Nov 27, live: "TikTok launches a checker for content made with its AI tools" (details sit behind the
+  page's unlock); Instagram, Nov 27, testing: "Edits music copyright checks have been spotted" (the Edits app, not Reels);
+  YouTube, testing, no date: "YouTube starts showing a one-tap mute button on mobile". A search for TikTok's own post
+  found only its AI-label newsroom pages of Nov 19 and 24 2025, Mar 10 and Jul 13 2026 (titles and dates only, not
+  opened), so what the checker tests is unconfirmed. It touches the open item at line 4402 (post.py and buffer.py set no
+  AI-generated flag; for a production run or the main chat, not this runner).
+  [Geekout](https://geekout.mattnavarra.com/social-media-updates)
+
+Free tools and deals (new only)
+- Dreamina's free credits, closing the open gap at lines 70-71 ("does not state watermark or commercial terms"):
+  resident.com (URL path 2026/11/29, no date in the text) says the free daily credits come under terms "generally provided
+  for private, non-commercial use" that bar advertising (the article's reading; Dreamina's own terms page not read). Ours:
+  do not use Dreamina's free credits for a posted clip until that page is read. The same article: Atria, 1,000 one-time
+  credits and no card; Creatify, 10 credits a month ("covers up to 2 video ads or 20 image ads"), exports watermarked: ad
+  tools, not for us.
+  [resident.com](https://resident.com/technology-and-digital-resources/2026/11/29/ai-video-ad-generators-8-free-and-cheap-options-for-2026)
+- Pexo's table ("Last updated Oct 29, 2026"): Adobe Firefly free daily generations, number unpublished, no watermark,
+  commercial "Yes, Firefly models"; Canva's AI video exports are watermark-free "as long as you don't add Pro assets"
+  (commercial "Generally yes"); the page names no stock source with licence words.
+  [Pexo](https://pexo.ai/blog/best-ai-video-creator-free-7637)
+- Not live yet: this run's results show only last year's Google "Year in Search" (TechCrunch's URL is dated 2025/12/04, so
+  look from Dec 3; a Windows Report page titled "A Quick Look At Google's Year in Search 2026" could not be fetched) and
+  only the 2026 edition of Pinterest Predicts.
+- Paid, FYI, no action here: ElevenLabs Creator annual, "$99" the first year against "$220" regular, ends "December 1 at
+  11:59 p.m. ET" (Bottle Rocket Content, "29 Nov 2026"); the English voice (Miles) runs on ElevenLabs (STYLE v4). Same
+  page: Artlist 40% off annual AI plans to Dec 2, Adobe Creative Cloud Pro $29.99 a month the first year to Dec 6. No free
+  or unlimited generation offer on that page or on AIDeals' Cyber Monday guide ("Published 2026-11-26").
+  [Bottle Rocket Content](https://www.bottlerocketcontent.com/cyber-monday-2026-ai-filmmaking-deals-elevenlabs-artlist-runway-adobe-firefly-topaz-curious-refuge/),
+  [AIDeals](https://aideals.app/guides/ai-cyber-monday-guide)
+
+Builds (the two topics the 15:10 entry left at zero; a grep at 15:55 PT finds neither in LINEUP.md, episodes.yml, queue.yml
+or these notes; read by helpers, quotes are the pages' words)
+- Static shock, "Why does a door handle zap you, mostly in winter?" (the home). Charge: "A static electric charge can be
+  created whenever two surfaces contact and/or slide against each other and then separate" (Wikipedia, Static electricity;
+  no edit date shown). Dry air: "Low relative humidity increases the charge buildup" (same page); McGill (Feb 20 2020):
+  "The number one factor influencing how many zaps you get is humidity" and its heating example, 57% relative humidity at
+  -16 C becomes 7% at 20 C (cold air heated indoors goes bone dry); UMBC (Jan 9 2017): "Drier air
+  is the culprit for increased static in the winter"; Valley News Live (Nov 9 2026): "In more humid air, that charge can
+  gradually spread out. But when the air is dry, it can build up", and "the EPA recommends keeping indoor humidity between
+  30 and 50 percent" (the station's words). Numbers, Wikipedia only: "Potentials below 3000 volts are not typically
+  detectable by humans"; in its body model a person is "charged to a voltage of 4,000 to 35,000 volts"; walking on vinyl
+  builds "up to 12 kV" at 15% humidity and "only 1.5 kV" at 80%; "500 millijoules" (50,000 V, 400 pF) and "60 mJ" (20,000
+  V) for two experimenters' sparks; our arithmetic, half of C times V squared with the page's "100 picofarads" at 20,000 V,
+  is 20 mJ. Air breaks down at "around 10,000 volts per centimeter" there, but its Electrostatic discharge page says
+  "approximately 4 million V/m" and "4-30 kV/cm": the pages disagree, so no breakdown figure. None of the five pages gives
+  a shock's current. Fixes (McGill): "run a humidifier", touch "a coin, key or paper clip" to the metal first, "leather
+  soles", "surround yourself with more cotton", dryer sheets, "Anti-static sprays". Care: which way the electrons jump is
+  told two ways (McGill: "electrons from the knob will 'jump' to your hair"; UMBC: from the finger onto the knob), so leave
+  the direction out. History (UMBC): "The first known recorded observation of static electricity is from the sixth century
+  B.C." Build use (ours): hook "Your finger just made a spark big enough to jump through air, and your heater helped.";
+  fix 1, humid air lets the charge leak away; break 2, a heated room can sit near 7% humidity; fix 2, the key trick; stat,
+  you cannot feel a spark below about 3,000 volts, so every zap you feel is thousands of volts (our reading of the
+  Wikipedia line).
+  [Wikipedia, Static electricity](https://en.wikipedia.org/wiki/Static_electricity), [Wikipedia, Electrostatic discharge](https://en.wikipedia.org/wiki/Electrostatic_discharge),
+  [McGill](https://www.mcgill.ca/oss/article/environment-general-science/how-can-i-stop-getting-static-shocks), [UMBC](https://umbc.edu/?p=33133),
+  [Valley News Live](https://www.valleynewslive.com/2026/11/10/why-do-we-get-electric-shocks-wintertime/)
+- The click of a gas stove or lighter, "How does a click make a spark?" (the kitchen). Wikipedia (Piezo ignition, Gas
+  lighter, Piezoelectricity; no edit dates shown): "It consists of a small, spring-loaded hammer which, when a button is
+  pressed, hits a crystal of PZT"; ignition "produces a high voltage and subsequent electrical discharge, which ignites the
+  gas"; the spark crosses "a small region of air gap between two metallic points" where "the air is ionized and acts as a
+  path for the discharge"; PZT (lead zirconate titanate) is "the most common material used in piezo ignition systems",
+  chosen for "low cost and high sensitivity"; "An electric spark is usually generated once per turn of the knob or press
+  of the button". History: "The first demonstration of the direct piezoelectric effect was in 1880 by the brothers Pierre
+  Curie and Jacques Curie"; "Before piezo-electric lighters became available, gas stove burners were often lit with a flint
+  spark lighter"; "piezoelectric igniters usually stop sparking after several tens of thousands of strikes". Voltage, the
+  pages disagree: Gas lighter says "a high voltage is generated in the range of 800 volts"; Piezoelectricity says quartz
+  "can generate potential differences of thousands of volts" and "a 1 cm3 cube of quartz with 2 kN (500 lbf) of correctly
+  applied force can produce a voltage of 12500 V": no voltage in a script. Not on any page read: the year and maker of the
+  first piezo igniter, why a cooker keeps clicking until the flame lights (these pages say one spark per press or turn, so
+  a repeating click is probably a separate electronic part: my guess, unsourced), what revives a dead igniter, the gap
+  size; firgelliauto.com's mechanism page was refused ("robots_disallowed"). Build use (ours): hook "That click is a tiny
+  hammer hitting a crystal."; fix 1, a spring stores the push and lets go at once, so every strike is equally hard; break 2,
+  air does not conduct, so a spark needs a huge voltage; fix 2, squeezing some crystals makes voltage (the Curies, 1880);
+  break 3, it wears out after tens of thousands of clicks.
+  [Wikipedia, Piezo ignition](https://en.wikipedia.org/wiki/Piezo_ignition), [Gas lighter](https://en.wikipedia.org/wiki/Gas_lighter),
+  [Piezoelectricity](https://en.wikipedia.org/wiki/Piezoelectricity)
+
+- Gaps left: TikTok's own post on the Nov 27 AI-content checker, Adobe's search-engine report, Dreamina's own terms page,
+  the first piezo igniter (year, maker) and why a stove keeps clicking are unread; eSIM, Starlink, incognito mode and the
+  washing machine's spin are still at zero.
