@@ -14196,3 +14196,193 @@ kit/series or these notes before 06:00; three agents read 13 of 14 pages, Gizmoc
   [Xenospectrum, Sep 1 2026](https://xenospectrum.com/en/mobile-battery-fire-mechanism/),
   [Wevolver, Jul 2 2026](https://www.wevolver.com/article/lithium-ion-battery-fires-science-and-safety-guide),
   [Southampton review, 2021](https://eprints.soton.ac.uk/448068/1/aesr.202000059.pdf)
+
+## 2026-12-01 07:00 PT (hourly runner, cloud run)
+
+Free sources (new only; 2 web-fetch agents read 6 pages, none failed. Quotes are the pages' words as the agents copied them;
+[summary] marks text an agent had only as a model-extracted summary; "ours" marks our own arithmetic or opinion)
+- Seedance 2.5 after the Higgsfield window (Dreamina's own page; Hokai, upd. Nov 17; Sayso, Nov 27, the newest): no page confirms
+  a free route with 9:16, 720p and no watermark, so none is cleared for the channels. Dreamina's FAQ, as Sayso quotes it:
+  "Dreamina provides free daily credits to test out Seedance 2.5 before you commit to a subscription plan"; the amount is on no
+  page. Hokai puts 2.5 at 37 credits a second at 720p against 17 for 2.0 (his reading of Dreamina's pricing page). Region:
+  Dreamina says 2.5 is "officially live worldwide", while Sayso and Hokai read the rollout as leaving out the US. SeeGen AI: a
+  free card of 200 credits "after sign up + joining Discord", about 4 s of 2.5 Pro at 720p (Hokai's sum; Hokai alone also says "no
+  watermark" and "commercial use allowed"; SeeGen's page was not read). fal's "up to 180 free Seedance 2.5 videos" is a Black
+  Friday bonus on a purchase and ends today, Dec 1 (Sayso). Krea's free card has no video model (Hokai, Nov 15); CapCut's free
+  plan lacks 2.5; BytePlus needs a balance above $30, a savings plan or a resource pack to enable it (Sayso). Nothing here to try.
+- Open weights (Eden AI, upd. Nov 18; Fuser, Oct 23; Thunder Compute, Nov 25): no model the pages offer as free to run, and none
+  names a free hosted way to run one. New detail only: Eden's free-API list gives Cloudflare Workers AI "10,000 Neurons per day"
+  (a key is needed), Pollinations' old keyless endpoint as "SANA model, 768 px, watermarked", and no free image allowance on
+  Replicate, Leonardo or the Gemini API. LongCat-Video-Avatar 1.6 (Meituan, Nov 13, MIT) makes talking portraits from audio;
+  Thunder's table lists an RTX A6000 (48 GB) as the minimum: not a fit. Kandinsky 6.0 Video and H3-Image (its licence leaves out
+  the US, per Eden [summary]) are already in these notes.
+  [Hokai](https://hokai.io/guides/seedance-2-free-where-to-use-2026),
+  [Sayso, Nov 27](https://www.sayso.ai/blog/can-you-use-seedance-2-5-free),
+  [Dreamina](https://dreamina.capcut.com/seedance/seedance-2-5),
+  [Eden AI](https://www.edenai.co/post/top-free-image-generation-tools-apis-and-open-source-models),
+  [Fuser](https://fuser.studio/articles/best-open-source-video-models),
+  [Thunder Compute](https://www.thundercompute.com/blog/best-open-source-ai-video-generation-models)
+
+Trends and platform news (new only; 3 web-fetch agents read 8 pages, none failed)
+- Instagram "Series" for Reels (new to these notes, and the one item that fits a numbered series): still a test. Meta confirmed it
+  to TechCrunch on June 2 (CreatorFlow, upd. Oct 30); it is for "select creators and content producers who have already shared
+  this type of content" (Meta's words as CreatorFlow quotes them), on Facebook too; RUSSH (Jul 17): "limited testing", no official
+  word on a wider rollout; Gain's November list and CreatorFlow (citing Social Media Today): "working on a wider global rollout";
+  Gigazine, as CreatorFlow reports it: a US launch "by the end of this year or early 2027". How it works (CreatorFlow, from
+  creators' screenshots and tutorials unless noted): the + menu or the Professional dashboard, a cover image, a title and a
+  description; older Reels can be added (Meta confirmed that); up to 25 Reels a series (tutorials; Meta has not confirmed it);
+  "Episode 1" labels and a "Watch this series" button (from launch images Meta supplied); no series-level analytics yet and no
+  application form; "Meta has made no statement that Series changes ranking or recommendations" (CreatorFlow). Ours: nothing to do
+  until it shows in a channel's + menu, then put the numbered builds in one series (the "BUILD #N" badge already reads as an
+  episode number).
+- TikTok (Social Media Today, Nov 22, Andrew Hutchinson): an AI-transparency check in its Transparency Center: anyone, "even if
+  they don't have a TikTok account", can upload an image or video to see whether it "was generated or edited with TikTok's AI
+  creation features" (it looks for "TikTok's digital watermarking"); likeness detection is "now available to eligible creators and
+  public figures" (ID check with a partner). Nothing on what creators must label, so the Nov 24 entry stands. Linked, not read:
+  newsroom.tiktok.com/TikTok-more-tools-to-provide-clarity-and-control-around-ai-generated-content?lang=en-150
+- Instagram, Gain's November list (Nov 5; its Oct and Nov sections read verbatim): a "Clips as Reels" test links "up to eight
+  Reels clips to a longer video"; videos up to 90 minutes are in a test with select US creators; "Instagram will limit the reach
+  of profiles featuring AI-generated people that do not use the label" (not our case: v4 builds show no AI people). Gain, vidpros
+  (Feb 25) and Disrupt Marketing (Feb 27, upd. Oct 8) have no October-December item on repetitious or reused content, auto-dubbing
+  or multi-language audio, or Arabic tools. The searches for science and engineering Shorts hooks, TikTok and Reels December
+  sounds and free stock footage returned mostly sites already cited here (vidIQ, AIR, fluxnote, Buffer, socialpilot, Coverr,
+  Colorlib, Wyzowl, TechRadar), not re-read; Buffer's newest sound list in the results was November's.
+  [RUSSH, Jul 17](https://www.russh.com/what-is-instagram-series/),
+  [Social Samosa, Jun 3](https://www.socialsamosa.com/news-2/meta-episodic-reels-facebook-instagram-11902540),
+  [CreatorFlow, upd. Oct 30](https://creatorflow.so/blog/instagram-series-feature/),
+  [Gizbot](https://www.gizbot.com/social-media/news/metas-series-feature-reels-instagram-facebook-explained-help-create-episodic-content-014-126023.html),
+  [Social Media Today, Nov 22](https://www.socialmediatoday.com/news/tiktok-adds-new-ai-transparency-and-parental-controls/875424/),
+  [Gain, Nov 5](https://blog.gainapp.com/social-media-updates/),
+  [vidpros](https://vidpros.com/youtube-shorts-update/),
+  [Disrupt Marketing](https://disruptmarketing.co/blog/tiktok-updates/)
+
+Builds (one new everyday idea for v4's TOPICS rule, cars; "TPMS", "tire pressure" and "tyre pressure" had no hit in LINEUP.md (it
+runs to 141), in the .md and .txt files of kit/series or in these notes at 06:52; taken from the 06:00 entry's zero-hit list. 5
+web-fetch agents read 20 pages, none failed. Cut short: the Federal Register page is verbatim to about 40,000 of 421,670
+characters, Wikipedia's Firestone page to 40,000 of 86,455, NHTSA's 2024 report to about 80,000 of 539,861; the rest is [summary])
+- The tyre-pressure warning light (the yellow tyre cross-section with "!"): "Why does my tyre light come on when it gets cold?"
+  (cover title, ours).
+  The problem. "A tire can lose up to half of its air pressure and not appear to be flat" (Cars.com, Nov 3 2020, giving the Rubber
+  Manufacturers Association as its source). NHTSA's 2005 rule: "Under-inflation of tires increases the likelihood of many
+  different types of crashes" (skidding, hydroplaning, longer stopping distances, flat tires, blowouts). AAA (Jun 2 2026): a soft
+  tyre can "generate excess heat, weakening the tire's internal structure and increasing the risk of a blowout." Tyres leak on
+  their own: "about 1–2 PSI" a month (AAA Auto Club Group, Jun 5 2025), "as much as 1.5 psi per month" (Brake & Front End,
+  undated).
+  Fix 1, a sensor in each wheel (direct). Tire Rack (Aug 3 2026): "usually attached to the valve stem", "a sealed battery",
+  readings sent "several times each minute" (Tire Review, undated: "15-, 30- or 60-second intervals" while moving, waking when
+  "the accelerometer is activated by movement"; "Sensors only transmit – they do not receive"). The car learns which sensor is
+  which wheel in a "relearn" (Tire Rack); Jalopnik (Jul 12 2026): "drive the vehicle for 30 minutes or more at speeds of 30 to 60
+  mph"; Brake & Front End: "Less than 40% of the vehicles can re-set themselves" (Tire Rack says some do it on their own). No page
+  gives a radio frequency ("There is no common standard", Brake & Front End).
+  Break 2, the sealed battery. Tire Rack: "Most TPMS sensors last seven to 10 years"; Jalopnik: "5 to 10 years"; Tire Review:
+  "three to 10 years" and "the general consensus is 70,000-100,000 miles or seven to 10 years"; Brake & Front End: some "three to
+  five years". "Unlike your key fob, the battery inside a TPMS sensor isn't designed to be replaced" (Tire Rack), so the whole
+  sensor goes: Jalopnik "roughly $70 to $150 each, with labor costing $50 to $100 per tire" (the only price on any page). Brake &
+  Front End: "more than 200 million TPMS sensors now on the road".
+  Fix 2, no sensor at all (indirect). Tire Rack: "the system monitors wheel speed using the vehicle's ABS sensors"; "A tire that's
+  low on air becomes slightly smaller in diameter, causing it to rotate faster than the others" (Edmunds, 8/27/2024: "smaller
+  circumference"). Break 3, its limits: Edmunds "greater margin of error, especially when using different-sized tires", "don't
+  show you which tire is low on pressure", and, in the agent's partial quote, it may not "warn you if all four tires are losing
+  pressure at the same rate" [summary, the words before it were not copied]; Tire Rack "the tradeoff is accuracy". NHTSA's 2024
+  report: "about 9 percent of vehicles with indirect TPMS showing a warning or lack of warning inconsistent with the measured
+  pressure" ("could be related to calibration").
+  Fix 3, the rule (FMVSS No. 138, final rule Apr 8 2005, 70 FR 18136). The light must come on when a tyre is "25 percent or more
+  below the vehicle manufacturer's recommended cold inflation pressure" "or a minimum level of pressure specified in the standard,
+  whichever pressure is higher", "within 20 minutes of additional travel within a speed range of 50-100 km/hr" (ours: 31-62 mph),
+  for "up to a total of all four tires", as a "yellow telltale". Phase-in: 20% of a maker's light vehicles from Oct 5 2005 to Aug
+  31 2006, 70% to Aug 31 2007, and "all new light vehicles must be equipped ... by September 1, 2007" (final-stage makers 2008);
+  HowStuffWorks and Cars.com say 2008 or the 2008 model year, so the pages differ. The rule is "technology-neutral" (verbatim);
+  that direct sensing is not required and that the spare need not be monitored come from the model summary [summary]. A light that
+  flashes "60-90 seconds" at start-up and then stays on means a fault in the system (the rule, Brake & Front End, Tire Rack,
+  Jalopnik; Edmunds only says flashing "could be" a malfunction or a spare), and a separate fault lamp must read "TPMS".
+  Break 4, the cold. AAA: "Tire pressure decreases about 1 PSI for every 10-degree Fahrenheit drop in temperature"; "Even a mild
+  cold snap of 20 to 30 degrees can drop your car's tire pressure below the recommended level overnight." AAA Auto Club Group says
+  "1–2 PSI" for every 10 F, as HowStuffWorks quotes the Car Care Council ("1-2 PSI"): the pages differ. Worked examples: Motor1,
+  35 psi at 70 F and a front to 30 F "could reduce pressure by about 4 PSI"; O'Reilly, 30 psi at 70 F "may drop to 26 pounds at 30
+  degrees". Ours (gas law on absolute pressure): 35 psi gauge at 70 F is 34.06 at 60 F and 31.25 at 30 F, about 0.94 psi per 10 F,
+  so "about 1 psi" fits a car tyre. No page names a gas law and they disagree on why (Motor1: "the amount of air inside the tire
+  hasn't changed"; HowStuffWorks quoting the Car Care Council: "what's shrinking is the volume of the air").
+  The catch (ours): 25% under 32 psi is 8 psi down, about 85 F of cooling alone, and AAA says the system "typically doesn't alert
+  you until a tire is already about 25 percent below". So a light on the first cold morning most likely means the tyre was already
+  a few psi low (four months of 1-2 psi a month is 4-8 psi) or the carmaker set the light earlier than the legal 25% (no page says
+  how early). A winter morning in the desert: a 20 C swing from day to night (36 F) is about 3.4 psi on a 35 psi tyre (ours).
+  The hot side. No page gives a psi rise for heat or driving, only the same rule upward. AAA: "driving heats up your tires and
+  temporarily increases pressure"; AAA Auto Club Group: "on a hot summer day, your tires might become overinflated even if you
+  haven't added air." Ours: 35 psi at 77 F becomes 40.8 psi when the air in the tyre reaches 140 F (+5.8). Four Gulf pages (UAE;
+  none Saudi; none mentions a dashboard light or TPMS; none gives a psi or road-temperature figure): Gulf News (Sep 3 2026, a
+  "Native"-tagged, sponsored-style page crediting Michelin): "Check it when the tyres are cold, before driving rather than after",
+  "set it against the figure on the door jamb sticker rather than the number moulded into the sidewall", "Drivers who bleed air
+  out to bring the reading back down end up under inflated" (the page's own claim, and the only line on not letting air out of a
+  hot tyre). The National (Aug 4 2026): "65 accidents were caused by tyre blowouts on the nation's roads between 2023 and 2025"
+  (Ministry of Interior statistics, as the article says); an expert at Road Safety UAE, not an official body: tyre-related
+  accidents "caused 2 per cent of the road deaths in 2024"; "more than 37,900 motorists were fined in 2024 for driving vehicles
+  with unsafe or worn-out tyres". Khaleej Times (Jun 12 2024): "22 accidents were reported in the UAE that were caused by tyre
+  explosions" in 2023 (Ministry of Interior); the 22 and the 65 do not reconcile (different words and years). How often to check:
+  "Every six weeks" (the expert) against "once a month" (Gulf News). The Abu Dhabi Police page (Gulf News, Jul 19 2026) has no
+  number.
+  Fix 4, what to do. The number is on the door-jamb sticker, "not the number printed on the tire sidewall", which "lists the
+  tire's maximum pressure" (AAA; Motor1 says the same; AAA Auto Club Group and Cars.com give the door jamb or the owner's manual;
+  O'Reilly says the sidewall; HowStuffWorks does not say). "Cold" is "the vehicle hasn't been driven for at least three hours"
+  (AAA; others say overnight or "several hours"). Check all four, and the spare if it has a sensor (Motor1, Cars.com); inflate to
+  the sticker; drive a few miles and the light should go out (Edmunds: "after a few miles"; HowStuffWorks: if not "after about 10
+  miles", reset it "as per the instructions in the owner's manual"); if it comes back, "a slow leak, damaged valve stem, or
+  puncture" (Motor1). Pages differ on ignoring it (HowStuffWorks quotes an expert: within 1 psi of the number "you can ignore the
+  light"; Motor1: the light "is doing exactly what it's supposed to do"); ours: fill it. HowStuffWorks' FAQ suggests overinflating
+  "by 2 or 3 PSI", which no other page does.
+  Reveal, the real thing. A US tyre recall and a law. CRS (Jan 24 2001): "On August 9, 2000, Firestone issued a voluntary safety
+  recall of 14.4 million, 15-inch tires", "about 6.5 million of these tires might still be in use", "148 deaths and more than 500
+  injuries allegedly related"; Wikipedia gives 238 killed in its intro and "271 known deaths" in its body (and, [summary], "As of
+  September 2001, NHTSA had reported that 271 people were killed"): the counts differ by date and scope. The TREAD Act passed the
+  House Oct 10 and the Senate Oct 11 and was signed Nov 1 2000 (Wikipedia's TREAD page; the Firestone page says only "October
+  2000"); CRS says it required "a rulemaking to revise and update NHTSA's tire standards", and the 2005 rule "responds to a
+  mandate" in it (Federal Register). The two companies argued over the cause; on pressure, Wikipedia says Ford recommended 26 psi
+  for the Explorer, that "Firestone argued" it "should have been 30 psi", and that "increased tire temperatures ... could lead to
+  a tire failure". Ours: do not say low pressure caused the crashes; say a tyre recall in 2000 led to a law.
+  The numbers. NHTSA expected "119-121 fatalities would be prevented each year" and "8,373-8,568 injuries prevented or reduced in
+  severity each year" once all light vehicles meet it, and said that skipping the first year would lose "24 lives" and "1,675 more
+  injuries" (Federal Register, 2005). Measured since: NHTSA's report DOT HS 813 617 (Kindelberger, Nov 2024): a 2010-2011 survey
+  "found direct TPMS to be 55.6 percent effective at reducing severe underinflation" (severe: "more than 25 percent under the
+  recommended pressure"); "Low pressure in 8 to 12 percent of passenger vehicles with TPMS" against "the 20 to 25 percent of
+  passenger vehicles without TPMS found to have low pressure in earlier surveys" (different surveys, not matched); in the 2018
+  field survey (4,477 vehicles: 4,185 direct, 292 indirect) "about 87 percent" had a working system with no telltale lit, 8.3% had
+  the low-pressure warning on and 3.8% the fault warning (Table 3-4); "562 people died on the road in tire-related crashes in
+  2022" (all tyre-related crashes, not a TPMS figure). The part read has no crash or death comparison, and indirect systems "did
+  not have enough cases for analysis" in the 55.6 figure.
+  Stat and tag. "49% of younger drivers and 39% of drivers overall could not recognize the TPMS warning symbol" (Edmunds, citing a
+  2018 Goodyear survey); "A tire that's underinflated by just 5 psi can potentially fail" (Edmunds). Tag joke (ours): someone
+  kicks a tyre, "the oldest pressure gauge", in slow motion.
+  Outline (A/B shape, ours): hook, a yellow light on the first cold morning and every tyre looks fine; problem, you cannot see a
+  soft tyre ("up to half"); fix 1, a sensor in each wheel radios the pressure; break 2, its battery is sealed in and the whole
+  sensor is replaced; fix 2, some cars have none and a soft tyre spins faster; break 3, it cannot say which tyre and can miss four
+  slow leaks; fix 3, the rule (25% below, within 20 minutes, up to four tyres); break 4, the cold (about 1 psi per 10 F) plus
+  months of slow leaks; fix 4, cold tyres, the sticker number, a short drive, a reset; tease; reveal, a 2000 recall, a law, a
+  measured 55.6%; tag joke. For Arabic use Celsius and bar: 32-35 psi is 2.2-2.4 bar and about 1 psi per 5.6 C is about 0.07 bar
+  (ours); the Gulf angle is heat (pressure rises; do not let air out of hot tyres), and no Saudi page was read. No politics, wars,
+  religion or real people's faces; leave out brand names (logos rule) and say "a big tyre recall in 2000" and "a US law of 2000".
+  Caution: the pages disagree on 1 against 1-2 psi, on sensor battery years and on the death counts, so say "about" and "since
+  2007"; no page says how early carmakers set the light.
+  Zero-hit candidates left for later runs (the 06:00 list, re-checked at about 07:05 against ideas.md before that entry and
+  against LINEUP.md): parking sensor and reversing camera, catalytic converter, smart meter, electric blanket, space heater (and
+  the extension cord), doorbell, smart lock, speed bump, fuel gauge and odometer, water cooler, ice maker. Dropped from that list:
+  the residual-current breaker, because the GFCI idea ("What are the two little buttons on a bathroom outlet?") is already in
+  these notes.
+  [Federal Register, Apr 8 2005](https://www.federalregister.gov/documents/2005/04/08/05-6741/federal-motor-vehicle-safety-standards-tire-pressure-monitoring-systems-controls-and-displays),
+  [CRS, Jan 24 2001](https://www.everycrsreport.com/reports/RL30710.html),
+  [Wikipedia, TREAD Act](https://en.wikipedia.org/wiki/Transportation_Recall_Enhancement,_Accountability_and_Documentation_Act),
+  [Wikipedia, Firestone and Ford](https://en.wikipedia.org/wiki/Firestone_and_Ford_tire_controversy),
+  [NHTSA DOT HS 813 617, Nov 2024](https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813617),
+  [Tire Rack, Aug 3 2026](https://www.tirerack.com/upgrade-garage/how-tire-pressure-sensors-work),
+  [Tire Review](https://www.tirereview.com/inside-replacement-sensors/),
+  [Jalopnik, Jul 12 2026](https://jalopnik.com/2211332/how-long-are-direct-tpms-sensors-designed-to-last/),
+  [Edmunds, 8/27/2024](https://www.edmunds.com/car-safety/tire-pressure-monitors-can-you-rely-on-them.html),
+  [Brake & Front End](https://www.brakeandfrontend.com/tpms-q-a-common-questions-and-answers-about-tire-pressure-monitoring-systems/),
+  [AAA, Jun 2 2026](https://cluballiance.aaa.com/the-extra-mile/advice/car/how-temperature-changes-affect-your-tire-pressure),
+  [AAA Auto Club Group, Jun 5 2025](https://www.acg.aaa.com/connect/blogs/5c/auto/understanding-tire-pressure-and-temperature-change),
+  [Motor1](https://www.motor1.com/features/802717/why-tire-pressure-light-comes-on-when-cold/),
+  [HowStuffWorks](https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/why-does-my-tire-pressure-light-come-on-when-it-s-cold.htm),
+  [Cars.com, Nov 3 2020](https://www.cars.com/articles/why-do-my-tires-lose-pressure-in-cold-weather-429617),
+  [O'Reilly](https://oreillyauto.com/how-to-hub/winter-low-tire-pressure-explained),
+  [The National, Aug 4 2026](https://www.thenationalnews.com/news/uae/2026/08/04/tread-carefully-uae-drivers-warned-over-tyre-blowout-risk-as-summer-temperatures-soar/),
+  [Gulf News (Native, Michelin), Sep 3 2026](https://gulfnews.com/uae/five-minutes-before-you-drive-the-summer-tyre-checks-that-matter-1.500660735),
+  [Gulf News, Abu Dhabi Police, Jul 19 2026](https://gulfnews.com/uae/transport/abu-dhabi-police-urge-drivers-to-check-tyres-as-summer-heat-raises-blowout-risk-1.500612933),
+  [Khaleej Times, Jun 12 2024](https://www.khaleejtimes.com/uae-police-warn-motorists-to-watch-out-for-tyre-bursts-after-22-traffic-accidents-recorded-in-2023)
