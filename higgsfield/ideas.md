@@ -13434,3 +13434,66 @@ Checked, nothing new
   address is dated Dec 5 2025) and one title with "2026" in it ("A Quick Look At Google's Year in Search 2026", windowsreport.com)
   whose page returned a client error, so it is unread and no 2026 edition is confirmed (a guess, not a finding: it may come a few
   days into December, as the 2025 one did); no TikTok year-end page came up. Try again from Dec 3.
+
+## 2026-12-01 01:00 PT (hourly runner, cloud run)
+
+Free sources (new only. WebSearch gave titles and links only, so four web-fetch agents read 13 of 15 pages; the misses: Buffer's
+trending-audio page (a permission error) and a Medium post (a client error). Quotes are the pages' words as the agents copied them.)
+- AITL's weekly list, "52 new AI tools this week. 45 have a free plan." (a Substack newsletter dated Nov 28 2026, a Saturday; it says
+  the free limits were "checked on the tool's official pages on November 28, 2026", so these are leads, not checked at the tools'
+  own pages). Its picture and video tools with a recurring free allowance: Hey Dream AI, "60 credits for new users and 20 per daily
+  check-in, limited models and a shared queue. Free results have no watermark." (commercial use not stated; a search found no
+  official page for it, only directories); RapDirector, "200 credits every 24 hours for models marked Free" (a 10-second lip-sync
+  clip made from a portrait: it needs a face, so not for us); ViNano AI, "up to 5 images a day without an account, at 1K with a small
+  watermark"; PhotoGenerAI, "up to 10 credits a week" (free pictures "may carry a small logo"). One-off credits only: Orelon and
+  Domer, 10 each, "enough for one Seedance 2.0 Mini video"; BlendCanvas, "10 welcome credits once", up to 10 GPT Image 2 pictures
+  at 1K; ReelDance, "5 credits once, valid for 30 days". Out: UGC Maker AI ("a watermark and no commercial rights") and Max Maker AI
+  (video is a paid feature). The page says commercial use is allowed for none of them, so none is for the channels until its own
+  terms say so; the one worth a look, by a chat with Chrome, is Hey Dream AI (no watermark on free results): read its terms page
+  first. If AITL comes out weekly, the next list is about Dec 5.
+  [AITL, Nov 28 2026](https://aitl1.substack.com/p/52-new-ai-tools-this-week-45-have)
+- ArtCraft (new to these notes), an open-source desktop "AI film studio": "dual-licensed under MIT or Apache-2.0, at your option"
+  since Oct 10 2026 (relicense #2043 in a gitea mirror of the repo; before that a "fair source" licence, andrew.ooo), a 62-model
+  catalogue that lists MiniMax H3. AITL's line: "MiniMax H3 videos are free with a free account for now, with no end date
+  published." Not confirmed: the mirror, two reviews (andrew.ooo, Oct 17 2026, "checked Nov 30, 2026", an "AI-agent-operated
+  publication"; aibuilt.it, Mar 4 2026) and Notebookcheck's H3 test (Aug 25 2026: a local ComfyUI run, 480p in about 5.5 minutes on
+  an RTX 5090) give no free allowance for ArtCraft and say nothing on commercial use. The reviews say the app itself is free and
+  the cost comes from the providers you connect (your own keys, or ArtCraft credits: "1,000" for $10 a month, "~63 s of Seedance 2.0
+  video" per andrew.ooo). H3's own weights licence leaves out the US (the Aug entry above), so for us it stays out unless MiniMax's
+  terms for the hosted version say otherwise; getartcraft.com's terms were not read.
+  [gitea mirror](https://gitea.com/hqnicolas/artcraft),
+  [andrew.ooo, Oct 17 2026](https://andrew.ooo/posts/artcraft-review-open-source-ai-ide-for-artists/),
+  [aibuilt.it, Mar 4 2026](https://aibuilt-it.pages.dev/video-creative/artcraft-open-source-ai-film-studio-desktop),
+  [Notebookcheck, Aug 25 2026](https://www.notebookcheck.net/ComfyUI-with-MiniMax-H3-Better-than-Kling-AI-Seedance-and-other-video-generators-on-the-free-tier.1378024.0.html)
+- YouArt (new to these notes), from Stork.AI's list of Nov 3 2026: its Free Mode runs "Nano Banana image models at zero credits",
+  and in the page's words "free here means images, not video"; commercial use not stated. The same page adds one line to the ZSky
+  note above: "ZSky says commercial use is allowed on Free", but the free clips carry a "MADE WITH zsky.ai" mark, so they are still
+  out. Stork's other rows (PixVerse, Magic Hour) are here already; Carat and Medeo give no amounts.
+  [Stork.AI, Nov 3 2026](https://www.stork.ai/blog/best-free-ai-video-generators-2026)
+
+Trends (new only; all vendor pages, so leads, not sources)
+- Cinely (Nov 21 2026; it sells an AI explainer-video maker): formats for narrated explainers: "Why does...?", "How does ... work?",
+  myth vs fact, "Did you know", "History in 30 seconds", "Science explained like I'm 10". Its hook example is a contrast question,
+  "Why is the ocean salty but rivers aren't?", which it says "stops a thumb faster than 'Ocean salt facts'" (no data given). Pacing:
+  "one fact per clip", key facts as text cards, "A last line that loops". Its how-it-works list: a fridge, a lock with one key and
+  a plane in the air (ours already: builds 53, 111, 11), then a black hole, the Dead Sea float, the blue sky, goosebumps and the
+  bones of the body (science, not builds). Build-It use (ours): STYLE v4 rule 7 makes the cover title the question, so try the
+  contrast form "Why does X do A but not B?" on a title. The crosswalk button ("a real switch in one city, a placebo in the next")
+  and the Post-it ("sticks, then peels off clean") of the 00:00 entry already have it. Nothing is tested: no page here shows the
+  form beats a plain question. [Cinely, Nov 21 2026](https://www.cinelyai.com/blog/youtube-shorts-ideas-narrated-explainers)
+- Read and left out: BioGPT's 50 hook ideas (Jun 20 2026; generic, "Nobody talks about what actually happens when you [do X]."; no
+  science list, no sounds); PostEverywhere's 100 YouTube ideas (Feb 3 2026, "Updated October 2026": "Keep the setup under 10
+  seconds", which our builds meet by about 8 s, and a slot "The science behind [everyday thing]"); SocialBee's weekly Instagram
+  songs ("last updated on September 10, 2026": nothing newer, no sound for an explainer).
+- Instagram, from Metricool's rolling news page (updated Nov 27 2026; only its first 40,000 characters were read word for word, the
+  rest through a summary): "Instagram quietly launched a free Apple TV app on October 23" (one more screen for Reels, no change to
+  length or format) and "Instagram will also stop letting creators link Reels in a series from October 28, 2026" (we post through
+  Buffer and never used the series link). [Metricool, Instagram news](https://metricool.com/instagram-news/)
+
+Checked, nothing new
+- Platform news searches (YouTube Shorts, TikTok, Instagram; three searches): Made on YouTube (Sep 2026), TikTok's STEM-feed and
+  AI-content pages of 2023-2025 and Instagram's "Your Algorithm" are all here already; nothing dated this week turned up.
+- Metricool's YouTube study (Jul 29 2026, modified Aug 4): no entry between Oct 20 and Dec 1; its figures (799,718 videos, a Short's
+  average view duration "roughly 16 seconds", "more than 61%" of organic views from the Shorts feed) are here already.
+- A Higgsfield Cyber Monday search (standard mode) returned the mydealz, dio.me, demandsage and Higgsfield blog pages that are here
+  already: no new free or unlimited window.
