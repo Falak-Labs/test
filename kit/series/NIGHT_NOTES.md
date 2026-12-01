@@ -3451,3 +3451,70 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Process notes: `git fetch origin main` only (a plain fetch hangs on the huge `show*` branches); `git checkout -B main origin/main` when a
   stale local main shows only old specs; handoff.py prints "push negotiation failed; proceeding anyway" for the 170 MB push and it still
   works (check the link); a Bash call runs 10 minutes at most, so every render ran under nohup.
+
+## Nov 30 2026 (evening run, 18:37 PT): 127 the golf ball, 128 the undersea internet cable, 129 tap to pay (STYLE v4, Saudi-dialect Arabic; post Wed Dec 2 PT afternoon)
+- TODAY Mon Nov 30 PT (`TZ=America/Los_Angeles date`), TOMORROW Tue Dec 1 PT is full (118-123) and Wednesday's first three
+  slots hold the midday run's 124-126 (126's line 10 promises 127), so 127-129 take Wednesday's last three: EN 13:30 / 16:00 /
+  18:30 PT (21:30Z Dec 2 / 00:00Z / 02:30Z Dec 3), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 2), AR
+  TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z Dec 2 / 02:30Z Dec 3: 6 h after 126's 06:30 PT, then 3 h apart). Every at:
+  turned back into PT with `TZ=America/Los_Angeles date -d` before the push.
+  NEXT FREE SLOTS (the runs of Dec 1, builds 130-135; 129's line 10 promises 130, the halo of a Formula 1 car): Thu Dec 3 PT,
+  midday run EN 06:00 / 08:30 / 11:00, AR Instagram 00:00 / 03:00 / 06:00, AR TikTok 00:30 / 03:30 / 06:30 PT (6 h after 129's
+  18:30 PT); evening run EN 13:30 / 16:00 / 18:30, AR Instagram 09:00 / 12:00 / 15:00, AR TikTok 12:30 / 15:30 / 18:30 PT.
+- Step 0: NO Buffer reads and no dispatch at all. English had 28 of its 30-day requests left, Arabic 0 (state/buffer-quota.json,
+  reset about Dec 10), and the rule of Nov 29 10:05 says an account under 60 gets posts only. This time buffer-quota.json was
+  read BEFORE anything was dispatched (the habit status dispatch of the last two runs did not happen). `yt_desk.py check`:
+  nothing overdue. By the state files Monday's 112-117 were in the queue at their slots; not re-read, nothing requeued.
+- Pages: retired 109-111 (English sent, Arabic due Nov 29 and not requeueable before Dec 10, Studio uploads in the ledger):
+  media/ 1.1 GB -> 1019 MB, about 1.09 GB with 127-129. The retirement commit (04dbcf3) carried [skip ci]: a commit touching
+  media/ starts a posting run otherwise (the lesson of the midday run). Next: 112-114.
+- LINEUP: 127-129 taken (pushed first); 138 why a car's side mirror says objects are closer than they appear, 139 the little
+  switch on a ceiling fan, 140 why planes dim the cabin lights for take-off, 141 contrails appended (twelve entries ahead:
+  130-141).
+- STYLE v4, third run with the real numbers: the three English scripts came out at 203 / 195 / 191 words (reading grade 3.3 /
+  3.8 / 3.9) and the first voices fitted every gate: no remakes, ElevenLabs 1,853 + 1,851 + 1,736 characters (both languages
+  on Pro; the job log does not show the counter). check_hook with the real voices: EN hook 3.8 / 3.5 / 3.9 s, the problem
+  told by 8.3 / 8.0 / 7.8 s; AR hook 3.5 / 3.6 / 5.1 s, by 7.9 / 7.3 / 8.0 s.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean, save/restore balanced in both
+  languages, covers inside the grid crop; EN "GOLF BALL" 156 px, "UNDERSEA / INTERNET CABLE" 112, "TAP-TO-PAY / CARD" 136; AR
+  "كورة الجولف", "كابل الإنترنت / تحت البحر", "بطاقة الدفع / بالتقريب"):
+  - golfball.py (range, tee, wind, shop, spin, paper, pond; sources Scientific American 2004, Penn State 2007, ScienceABC,
+    Mental Floss, Gizmodo): `ball()` with a dimple pattern that turns, `flight()`, `stream()` + `swirl()` for the air going
+    round a ball and the wake behind it, `draw_flow()` (smooth or dimpled, a thin calm layer that lets go early or a layer
+    stirred into tiny swirls; the reveal runs two side by side); a spin bar "spin = half, dimples = half"; no brand, no person.
+  - seacable.py (seabed, cable, line, power, anchor, telegram, call; Engadget 2026, WEF 2016, Hackaday 2023, SubTel Forum
+    2026, IEEE Spectrum 2019, History.com 2025): `cable_section()` and `hose_section()` (a cable cut open beside a garden
+    hose), `repeater()`, `pulse_dot()`, `ship()`, `anchor_icon()`, `envelope()`, a sea floor `floor_y()`; the hook cuts through
+    the ocean, the envelope thrown at the sea sinks, repeaters flash, current runs from the shore, an anchor and a net drag
+    the floor, a telegram for 1858, a call that freezes. No company names or logos.
+  - tappay.py (desk, field, codes, phone, watch; EMVCo and NFC Forum notes, card-network contactless pages, Octopus history):
+    helpers `card()` (a generic blue "BANK" card with a wire-loop coil, electricity dots and a glowing chip), `reader()`
+    (states idle / ok / no / code), `ticket()` for the secret codes, `waves()` the contactless symbol, `stopwatch()`,
+    `train()`, `thief()`, `recorder()`, `die()` (a magnifier on the chip), `eye()`, `padlock()`; the field is drawn as dashed
+    domes over the card. The stat cards are its own list (`TEXT["stat"] = []` and a "stat2" list drawn in ui_watch at x 340 /
+    740, reversed for RTL) because it has two numbers (under half a second, 1997) and the base ui_common draws three at x
+    190 / 540 / 890.
+  - Lessons: (1) Arabic anchors match as SUBSTRINGS of the normalized text, so a key must not sit inside another word:
+    "طاقة" is inside "البطاقة" (the card) and fired early; tappay's reveal POWER uses "لحظة". (2) Poppins has no ✓ ◯ ✈ ★:
+    draw checks and crosses as lines (`badge("check")` and own strokes). (3) A field that must show over a card has to be
+    redrawn AFTER the card (the fix2 domes were hidden behind it). (4) `xxd` is not installed here: do not guard a newline
+    with `tail -c1 | xxd -p` (it always appended a blank line: ep126/ep127 got an empty line in episodes.yml; fixed with a
+    Python rewrite in the seacable commit).
+- Produce (one slug per run; golfball run 46567415281 on 0a8a1b3, collect e54e643 03:43Z; seacable run 46569106726 on
+  ca4ee32, collect 2cbef15 03:55Z; tappay run 46570202718 on fb8a57c, collect 9c4b689 04:00Z): golfball EN 74.67 s / AR
+  75.0 s, seacable EN 74.87 / AR 75.27, tappay EN 66.1 / AR 71.7; all -14.0 LUFS, peaks -1.4 to -2.2 dBFS, covers true;
+  15.0 / 14.6, 13.0 / 12.6, 12.2 / 12.7 MB. QA sheets and covers looked at in both languages (tappay's English chip "YOUR
+  REAL ONE STAYS HIDDEN" auto-shrinks but reads). Whisper small on the English mixes: golfball 3/203, seacable 9/195
+  (number formats, "dents" -> "dense", "sea" -> "C" under the music), tappay 0/191.
+- Posts (29c2670, pushed 04:12Z WITHOUT [skip ci] after Pages run 46573385920 on f38d04b, which holds all three produce
+  commits, succeeded; Post run 46574089504 finished 04:16Z, state saved in 4030360): English Instagram + TikTok of 122-125
+  scheduled (122 Dec 2 00:00Z, 123 02:30Z, 124 14:00Z, 125 16:30Z); 126-129 wait for room in Buffer's 10-post queue
+  (state/ep126-129.json have no targets): a push of posts/ without [skip ci] starts post.yml and adds them in due-time
+  order as 118-121 go out, and the check-in trig_01DXJ6XDutesstHDGj6Wz8hh at 06:30Z Dec 2 (covers 124-126) dispatches it
+  once if 126 still waits. Arabic Instagram + TikTok held (allowance 0, frees in about 220 h, Dec 10 08:15Z); YouTube
+  held for Studio. English allowance after the run: 18 (10 used: 8 targets + 2; resets Dec 10 06:33Z): enough for 126-129
+  and one or two more builds at most, so English Instagram + TikTok posts run out around builds 130-131 until the reset.
+- For the Dec 1 runs: push the posts of 130-132 and 133-135 WITHOUT [skip ci] once 118-121 have gone out (118-120 about
+  19:00Z, 121 21:30Z), so post.yml puts 126-129 on Buffer before their Dec 2 slots (it adds in due-time order, so the new
+  builds come after them); read state/buffer-quota.json first and, under 10 English requests, do not dispatch anything and
+  say so at the top of the owner message.
