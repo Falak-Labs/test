@@ -1,0 +1,234 @@
+{
+ "slug": "ep127-golfball",
+ "kit": "golfball",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A perfectly smooth golf ball would fly only about half as far.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Dents should slow it down. So why do dimples help it fly?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "At the back of a smooth ball the air lets go, and a messy swirl behind pulls the ball back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "The thin layer of air touching the ball is calm and weak, so it lets go early.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Dimples stir that layer into tiny swirls. Swirling air holds on longer, so the mess behind is small.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Early makers sold smooth balls, because nobody guessed dents could help.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "Then players noticed old, scuffed balls flew farther, so makers began denting new ones.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "Backspin lifts the ball like a wing. But spin gives only half the lift.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Dimples give the other half, because the clinging air helps the spin push the ball up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the internet cable under the sea.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Dimples help the air cling, so the swirl behind is small and the ball flies about twice as far.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Most balls have 300 to 500 dimples, each only as deep as a few sheets of paper.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a golf ball yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Dimples can fix the air, but they can't fix your swing.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.67,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/203",
+   "mix_lines_off": [
+    "L 2 1 diff  | Dense should slow it down, so why do dimples help it fly?",
+    "L 6 1 diff  | Early makers sold smooth balls because nobody guessed dense could help.",
+    "L10 1 diff  | Follow along, because next we are building the internet cable under the C."
+   ],
+   "size_mb": 15.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "لو كورة الجولف ناعمة تطير نص المسافة بس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الحفر المفروض تبطّئها. ليش تخليها تطير أبعد؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الهوا يترك الكورة الناعمة من ورا بدري، وتتكوّن وراها دوامة تسحبها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "طبقة الهوا اللي تلمس الكورة هادية وضعيفة، عشان كذا تتركها بدري.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالحفر تلخبط هذي الطبقة لدوامات صغيرة، والهوا الدوّار يمسك الكورة أطول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "زمان الكور ناعمة، لأن ما أحد يتوقع إن الحفر تفيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "بعدين لاحظوا إن الكور القديمة المخدوشة تطير أبعد. فصاروا يحفرون الجديدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "الكورة تدور للخلف، وهذا يرفعها مثل جناح الطيارة. بس هو نص الرفع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "والحفر تعطي النص الثاني، لأن الهوا يلصق فيها ويخلّي الدوران يرفعها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كابل الإنترنت تحت البحر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الحفر تخلّي الهوا يلصق بالكورة، فتصغر الدوامة، وتطير حوالي ضعف المسافة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الكور فيها ثلاث مية لخمس مية حفرة، وعمق الحفرة مثل كم ورقة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كورة الجولف بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الحفر تصلح الهوا، بس ما تصلح ضربتك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.0,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 14.6,
+   "cover": true
+  }
+ }
+}
