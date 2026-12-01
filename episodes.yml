@@ -132,3 +132,6 @@ episodes:
   - {slug: ep127-golfball, kit: golfball, look: 2}
   - {slug: ep128-seacable, kit: seacable, look: 2}
   - {slug: ep129-tappay, kit: tappay, look: 2}
+  - {slug: ep130-halo, kit: halo, look: 2}
+  - {slug: ep131-velcro, kit: velcro, look: 2}
+  - {slug: ep132-manhole, kit: manhole, look: 2}
