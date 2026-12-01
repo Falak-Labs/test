@@ -1,0 +1,65 @@
+# Survival Mode 11: You vs the Trip. Four things that keep a trip alive: a car crash (the airbag), an island across the sea
+# (the King Fahd Causeway), a jet that breaks apart (the round window) and a deep engine hum (noise-cancelling headphones).
+# THE FIRST EPISODE MADE ONLY OF STYLE v4 BUILDS (118-123): Miles in English and Mansour in Arabic read the show's own
+# lines AND the four builds, all at normal speed, so one calm voice per language runs through the whole cut. The Arabic
+# is Mansour's white Saudi dialect with easy words (the Nov 30 rule); English has no tags and no slang.
+# "No airbag. No bridge. No headphones." names three of the four; the round window is the surprise of level 3.
+# Worlds: the road, Bahrain, the sky, your seat. Bosses: the crash, the sea, the crack, the noise. Joke row: the question
+# nobody asks on this trip, "are we there yet" (the causeway's own joke is the holiday weekend).
+levels:
+  - kit: airbag
+    music: desert
+    color: "#FFD08A"
+    en: {world: "THE ROAD", boss: "THE CRASH", sub: "ONE WALL  ·  ONE BLINK", unlocked: "THE AIRBAG",
+         stamp: "A BLINK", chips: [["1/20 s", "TO FILL THE BAG"], ["1/4", "OF A BLINK"], ["50,000+", "LIVES SAVED IN THE USA"]]}
+    ar: {world: "الطريق", boss: "الحادث", sub: "رمشة عين", unlocked: "الوسادة الهوائية",
+         stamp: "رمشة", chips: [["1/20 s", "تنتفخ الوسادة"], ["1/4", "من رمشة عين"], ["50,000+", "أنقذتهم في أمريكا"]]}
+  - kit: causeway
+    music: oasis
+    color: "#6FE0C0"
+    en: {world: "BAHRAIN", boss: "THE SEA", sub: "AN ISLAND  ·  NO ROAD YET", unlocked: "THE KING FAHD CAUSEWAY",
+         stamp: "NEW LAND", chips: [["25 km", "OF ROAD ON THE SEA"], ["5", "BRIDGES"], ["1986", "THE YEAR IT OPENED"]]}
+    ar: {world: "البحرين", boss: "البحر", sub: "جزيرة", unlocked: "جسر الملك فهد",
+         stamp: "أرض جديدة", chips: [["25 km", "طول الطريق"], ["5", "جسور"], ["40", "سنة على افتتاحه"]]}
+  - kit: airwindow
+    music: arctic
+    color: "#7CC4FF"
+    en: {world: "THE SKY", boss: "THE CRACK", sub: "THIN AIR  ·  ONE WINDOW", unlocked: "THE ROUND WINDOW",
+         stamp: "SPLIT OPEN", chips: [["3,000", "FLIGHTS BEFORE IT SPLIT"], ["1958", "THE COMET FLIES AGAIN"], ["70", "YEARS OF ROUND WINDOWS"]]}
+    ar: {world: "السما", boss: "الشق", sub: "هوا خفيف", unlocked: "الشباك المدوّر",
+         stamp: "انشقّت", chips: [["3,000", "رحلة قبل ما تنشق"], ["1958", "رجعت الطيارة تطير"], ["70", "سنة والشباك مدوّر"]]}
+  - kit: headphones
+    music: ondol
+    color: "#FF8F6B"
+    en: {world: "YOUR SEAT", boss: "THE NOISE", sub: "A DEEP HUM", unlocked: "NOISE-CANCELLING HEADPHONES",
+         stamp: "THE HUM", chips: [["1978", "A NOISY FLIGHT"], ["1000s", "OF FLIPS A SECOND"], ["1", "TINY MICROPHONE"]]}
+    ar: {world: "مقعدك", boss: "الضجيج", sub: "صوت غليظ", unlocked: "سماعات إلغاء الضجيج",
+         stamp: "الطنين", chips: [["1978", "رسمها مهندس في طيارة"], ["1000+", "قلبة في الثانية"], ["1", "مايك صغير"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE TRIP"
+  ribbon: "YOU VS THE TRIP"
+  ribbon_icon: plane
+  ribbon_crossed: false
+  no_icons: [airbag, bridge, headphones]
+  result_label: "TIMES YOU ASKED \"ARE WE THERE YET\""
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: survived, stat: asked}
+  emph: [AIRBAG, BRIDGE, HEADPHONES, FOUR, PROBLEMS, TRIP, CONGRATS, SURVIVED, ROAD, WALL, BAG, BAHRAIN, ISLAND, SEA, SALTY,
+         SKY, CRACK, WINDOW, SEAT, HUM, ASKED, HOLIDAY, CRASH, NOISE, CHIP, ROCKS, ROUND, WAVE, BOSSES, YOUTUBE, SUBSCRIBE,
+         FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد السفرة"
+  ribbon: "أنت ضد السفرة"
+  ribbon_icon: plane
+  ribbon_crossed: false
+  no_icons: [airbag, bridge, headphones]
+  result_label: "كم مرة سألت: متى نوصل؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "نجوت", stat: "سأل"}
+  emph: ["وسادة", "جسر", "سماعات", "أربع", "مشاكل", "السفرة", "ومبروك", "نجوت", "الطريق", "جدار", "الوسادة", "البحرين", "جزيرة",
+         "بحر", "السما", "الهوا", "شق", "الشباك", "مقعدك", "صوت", "سأل", "العطلة", "الحادث", "والبحر", "والشق", "والضجيج",
+         "شريحة", "صخور", "مدوّر", "موجة", "زعماء", "يوتيوب", "اشترك", "الزعيم"]

@@ -536,6 +536,47 @@ def icon_storm(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_airbag(c, x, y, s, col, a=1.0):
+    """A seated person with a big round bag in front of them: an airbag (sm11, "No airbag")."""
+    c.save()
+    c.translate(x, y - 0.04 * s)
+    c.drawCircle(-0.20 * s, -0.30 * s, 0.12 * s, P(col, a))                                                  # the head
+    c.drawLine(-0.20 * s, -0.10 * s, -0.12 * s, 0.20 * s, P(col, a, stroke=0.20 * s))                        # the body
+    c.drawLine(-0.12 * s, 0.22 * s, 0.14 * s, 0.26 * s, P(col, a, stroke=0.12 * s))                          # the thighs
+    c.drawLine(0.14 * s, 0.28 * s, 0.18 * s, 0.50 * s, P(col, a, stroke=0.10 * s))                           # the shins
+    c.drawCircle(0.16 * s, -0.04 * s, 0.34 * s, P(NAVY, 1.0))                                                # a gap round the bag
+    c.drawCircle(0.16 * s, -0.04 * s, 0.30 * s, P(col, a))                                                   # the bag
+    c.drawCircle(0.16 * s, -0.04 * s, 0.16 * s, P(NAVY, 0.30 * a))                                           # its soft hollow
+    c.restore()
+
+
+def icon_plane(c, x, y, s, col, a=1.0):
+    """An airliner seen from above, climbing to the upper right: a flight (sm11, the ribbon of "You vs the Trip")."""
+    c.save()
+    c.translate(x, y)
+    c.rotate(45)
+    c.scale(0.86, 0.86)
+    c.drawRRect(rr(-0.075 * s, -0.52 * s, 0.15 * s, 1.04 * s, 0.075 * s), P(col, a))                         # the fuselage
+    for sx in (-1, 1):
+        c.drawPath(_path([(sx * 0.06, -0.02), (sx * 0.54, 0.26), (sx * 0.54, 0.38), (sx * 0.06, 0.20)], s), P(col, a))    # a wing
+        c.drawPath(_path([(sx * 0.06, 0.36), (sx * 0.24, 0.52), (sx * 0.24, 0.60), (sx * 0.06, 0.52)], s), P(col, a))     # a tail fin
+    c.restore()
+
+
+def icon_headphones(c, x, y, s, col, a=1.0):
+    """Over-ear headphones: the quiet of a flight (sm11, "No headphones")."""
+    c.save()
+    c.translate(x, y - 0.03 * s)
+    band = skia.Path()
+    band.moveTo(-0.36 * s, 0.06 * s)
+    band.cubicTo(-0.36 * s, -0.56 * s, 0.36 * s, -0.56 * s, 0.36 * s, 0.06 * s)
+    c.drawPath(band, P(col, a, stroke=0.085 * s))                                                            # the band
+    for sx in (-1, 1):
+        c.drawRRect(rr((sx * 0.37 - 0.115) * s, -0.04 * s, 0.23 * s, 0.46 * s, 0.10 * s), P(col, a))         # an ear cup
+        c.drawRRect(rr((sx * 0.37 - 0.045) * s, 0.06 * s, 0.09 * s, 0.26 * s, 0.045 * s), P(NAVY, 0.55 * a))  # its cushion
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -739,7 +780,8 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "rock": icon_rock, "flat": icon_flat, "down": icon_down, "pause": icon_pause, "rewind": icon_rewind,
         "hourglass": icon_hourglass, "umbrella": icon_umbrella, "shortcut": icon_shortcut, "lighthouse": icon_lighthouse,
         "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower, "pot": icon_pot,
-        "shield": icon_shield, "storm": icon_storm}
+        "shield": icon_shield, "storm": icon_storm, "airbag": icon_airbag, "plane": icon_plane,
+        "headphones": icon_headphones}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 
