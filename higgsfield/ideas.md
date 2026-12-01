@@ -15065,3 +15065,15 @@ secondhand; "summary" marks the later part of a long page that the fetch tool ga
   list of "Next candidates still unread" in the 12:00 entry stands (lightning rod, Fresnel lens, pacemaker, X-rays, zoom lens, eraser, stapler, snorkel,
   lifeboat, water filter jug, 3D printer); with this pass, the stethoscope, ultrasound gel, carbon monoxide alarm and hearing-aid whistle each have enough
   read pages for LINEUP, and the life jacket stays the weakest.
+
+## 2026-12-01 13:15 PT (hourly runner, cloud run)
+
+New only (3 web-fetch agents read 8 of 8 pages tried; a fourth, for Wikipedia's "2027 in public domain" page, was stopped before it ran, so the open gap at the Public Domain Day 2027 entry stays open; not retried). No Chrome tools again; nothing generated; read-only Higgsfield calls: balance 12.49 credits (plan plus, unchanged), show_generations shows nothing generating.
+- Trends: Year on TikTok 2026 and Pinterest Predicts 2027 are still not out (searches at 12:55 PT return only TikTok Next 2026 and Pinterest Predicts 2026).
+- Instagram changelog (new page to the notes, Keywords Everywhere, updated Nov 27 2026, checked Nov 30): Aug 31 2026, unlabelled AI-generated profiles lose recommendations (the agent saw this line only in a summary of an unread part, so secondhand); Nov 17 2026, content protection opens to Instagram creators, reach limits for repeated AI copies are "exploring", no date. Ours: our cartoon builds show no AI-made person, but label AI footage where a platform asks.
+  [Keywords Everywhere](https://keywordseverywhere.com/news/instagram-algorithm-updates/)
+- Explainer length (vendor claim, no source, MakeViral, undated): "The classic 3D explainer shorts run 27 to 39 seconds. The new TikTok explainer accounts run 60 to 114 seconds." Same page's recipe: hook in the first 2 seconds, a cutaway or x-ray, labelled steps, a "So..." line, a loop-back ending. It backs our 65-70 s only as a claim. The same page names Blender MCP ("a free, open source community plugin"), Poly Haven and Sketchfab as 3D sources (licences not checked).
+  [MakeViral](https://www.makeviral.ai/tools/3d-explainer-video-generator)
+- Free tools, thin terms, none to rely on: TikTok Symphony Creative Studio (free for TikTok Ad Manager users, "a small watermark" per Geeky Gadgets, May 5 2026), BytePlus ("2 million free tokens" to new users, serves Seedance; HitPaw, undated), Arena (free to test and vote), Synthesia and Lumen5 ("unlimited" free tiers in an Apr 1 2026 listicle, no terms). Commercial use is not stated for any of them.
+  [HitPaw](https://online.hitpaw.com/learn/unlimited-ai-video-generator.html), [Geeky Gadgets](https://www.geeky-gadgets.com/truth-about-free-ai-video/), [veo3ai](https://www.veo3ai.io/blog/free-unlimited-ai-video-generator-2026)
+- llm-stats.com/llm-updates: only page 1 of 7 (Nov 12-20) was read, all text models; no image or video release seen; Nov 1-11 unread.
