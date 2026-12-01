@@ -1,3 +1,11 @@
+# RUNNER QUICKSTART (Dec 1 2026, run 172; read this before any git or browser call):
+# 1) Git: .git is about 3.5 GB, so a plain git fetch / git pull runs past the 2-minute tool limit (exit 143). The first
+#    git call is: timeout 90 git fetch --negotiation-tip=HEAD origin main   then: git checkout -B main origin/main
+# 2) Cloud runs have had no Claude in Chrome tools since about Nov 24 (ToolSearch finds none): skip the History, fetch
+#    and stills steps, do the research (ideas.md), write the ledger note and push. Read-only Higgsfield MCP calls are
+#    fine (balance, show_generations, tiktok_accounts); never its generate tools.
+# 3) Free Seedance video ended Nov 28 and STYLE v4 (Nov 29) replaced the Seedance look: start no video job and add none
+#    (velcro-A/B stay todo). v4 cartoon builds need no stills.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

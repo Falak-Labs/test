@@ -13724,3 +13724,42 @@ Checked, nothing new
   STEM column, Cholyai's Jan 20 2026 post, Anijam and AIR's "13 types of Shorts" are here already. Unread titles new to these notes:
   b2w.tv's "12 Stunning 3D Explainer Videos and What Makes Them Work (2026)", nim.video's "Viral Trends: AI Explainers" and Tripo's
   guide to an AI YouTube Short with a 3D background for retention (leads for a later hour; vendor pages).
+
+## 2026-12-01 03:00 PT (hourly runner, cloud run)
+
+Account (read-only Higgsfield MCP calls at 02:55 PT; new to these notes)
+- Balance: 12.49 credits on the "plus" plan. HIGGSFIELD.md says "only 29 credits are left" on Nov 23, so about 16.5 were spent
+  since (a chat using the connector, or the owner: not known). The "transactions" tool cannot say: it fails with "data/items/N
+  must NOT have additional properties" (a schema mismatch on the server side), so do not call it again. tiktok_accounts still
+  returns no account (none connected, as on Nov 25), so the trending-sounds tool stays unusable.
+
+Free sources (new only; one agent read four list pages, all loaded; a second agent's four Google pages all came back
+PROVENANCE_REQUIRED: do not retry them)
+- Unverified lead, a free Veo in Google AI Studio itself. VideoIA (published Jan 26 2026, modified Nov 23; it carries partner
+  links, its "Our choice" DeeVid AI is marked "partner link") lists "Google AI Studio (Veo 3.1)" at about 10-12 clips a day, 8 s,
+  1080p, "No watermark", "commercial use is allowed on the freetier". Solvex Technologies (undated, tested "May-June 2026") lists
+  "Google Veo 3 (AI Studio)" as rate-limited, 8 s, 1080p, "No watermark", "commercial use is permitted", Google account, "no credit
+  card required". Neither quotes Google and they name different models; Google's pricing, video, rate-limit and terms pages could
+  not be read. Ours: a chat with Chrome should read ai.google.dev/gemini-api/docs/pricing and the terms before anyone relies on
+  it (from memory, not read here: Google's terms for its unpaid API tier let it use the content to improve its products).
+- Read, nothing usable. DeeVid AI (new name here): VideoDubber says 20 credits at sign-up, VideoIA says 100 a day, and both say the
+  free output carries a watermark ("discreet" on VideoIA). Dreamlux's homepage (a vendor, listed unread at 02:00): "5 free credits",
+  5 s at 720p, "without any watermark", "Yes, you can use our AI video generator for your business needs!" (a claim; its terms page
+  unread). Seedance 2.0's free output: "without watermark on most free plans" (VideoIA) against "Watermark applied to free output"
+  (Solvex). Google Vids' three 15 s videos a month and Dreamina's "120 credits" a day (VideoDubber, Nov 28) are here already
+  (lines 373 and 12708). No page names a new free picture tool (Firefly's daily generations are the only one, count unpublished);
+  local weights (Wan, LTX-2.5, HunyuanVideo) are here already.
+  [VideoIA](https://videoia.fr/en/free-ai-video-tools-comparison-2026/),
+  [Solvex Technologies](https://solvextechnologies.com/post/9-best-free-ai-video-generators-in-2026-no-watermark-options-tested),
+  [VideoDubber, modified Nov 28](https://videodubber.ai/blogs/best-free-ai-video-generators/),
+  [Dreamlux](https://dreamlux.ai/)
+
+Checked, nothing new
+- Trend reports, searched 02:50-03:15 PT: TikTok's 2027 forecast and Pinterest Predicts 2027 are not out (the results are TikTok
+  Next 2026 of Jan 14 and Pinterest's 2026 edition). Shorts news is Made on YouTube (Sep 23) plus the Nov 24-25 items already here
+  (custom Shorts thumbnails for all creators, line 1662; X's invite-only Video Kickstart Bonus, line 12299). A search for a change to
+  the Feb 1 2027 Partner Program bar returned only the Aug 2026 pages (here since line 10740). Higgsfield's unlimited pages are the
+  same set as before (7-day bonus, 11.11, New Unlimited, All Unlimited, Unlimited MCP): no window after Nov 28.
+- Builds: no new idea this hour. Every one tried was already researched here: the phone in the cold (line 9758), the QR code
+  (6364), the barcode (2141), the New Year's Eve ball (2820), the firework heart (9663), the drone show (6676). The 02:00 entry's
+  next-candidates list stands.
