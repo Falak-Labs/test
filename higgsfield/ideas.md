@@ -14580,3 +14580,94 @@ repeated). Quotes are the pages' words as the agents copied them; "ours" marks o
   [Skottie](https://skia.org/docs/user/modules/skottie/)
 - Higgsfield: no new free or unlimited window. A search for new unlimited announcements returned only the changelog (read in the 06:00
   entry), the plan-change and 7-day-bonus pages and the free 72-hour trial page, all already here.
+
+## 2026-12-01 11:00 PT (hourly runner, cloud run)
+
+New only (9 web-fetch agents tried 29 pages and read 25; failed, do not retry: Google's trending RSS URL, support.google.com/trends/answer/4365538
+and the base URL of support.google.com/youtube/answer/15575509 (PROVENANCE_REQUIRED; the ?hl=en-YE form that a search returned did load),
+Tubefilter's ?p=193511 (a redirect stub; its dated URL loaded)). Quotes are the pages' words as the agents copied them; "ours" marks our own
+opinion; every number is secondhand.
+- Trends, free AI tools, free footage: nothing new. The first eight searches returned only sources already here (SocialPilot, Metricool, Kapwing,
+  Newengen, VidIQ, Tubefilter; LTX-2.5, MiniMax H3, Wan 2.7, FLUX 3) or list pages not read this hour (aicomparison.ai, atlascloud.ai,
+  nemovideo.com). "Year on TikTok 2026" is still not out (the search shows only TikTok's year-in-music post of Dec 9 2025). Higgsfield was not
+  searched (10:00 entry: no new window).
+- New vein, zero hits before: free demand signals, so a build's topic is chosen from what people search and watch now instead of being guessed
+  (v4 rule 7: the cover title is the question). Nothing below costs credits and none of it was run: this shell got no reply from wikimedia.org or
+  en.wikipedia.org (three curl tries, HTTP 000, cause not shown), so a script would have to run on a GitHub Actions runner, as fetch-media does.
+  Ranked by use to us:
+- (1) YouTube Studio's new Research tab (the owner's own Studio, desktop, free as far as the pages say): the best find. Relevant Audience
+  (Nov 15) headline: "YouTube Studio turns Analytics into Insights and Trends into Research"; PPC Land (Nov 14) quotes the Help Community
+  post: "We are updating the Trends tab to a personalized, content-first destination called Research!"; both date the announcement Nov 13 2026; a
+  limited test began in July 2026 (PPC Land, citing Net Influencer) and Tubefilter (Aug 5) called it "an experiment" with "a small number of
+  users". Research lists outlier videos "performing significantly above a channel's typical averages" (a 5x score on a long video = five times that
+  channel's earlier long-form views; Tubefilter saw multipliers "from 4x ... up to 132x"), with filters Type (Videos or Shorts), Views, "Watched by my
+  viewers" (what the audience watched on other channels "in the last month"), Outlier Score, Upload date, Subscribers, Duration and Channel age.
+  Insights and Research are "available on desktop devices". Ask Studio (the Studio mobile app, up to 10 images a prompt) can "uncover recurring
+  title patterns and packaging strategies" and is "available to eligible creators globally" (TeamYouTube, via PPC Land); a Help Center list of
+  exclusions was reported (Official Artist Channels, Made for Kids channels, creators under 18), and which tool it covers is not clear. The
+  Inspiration tab is on its way out: "Starting in August 2026, we are gradually deprecating the Inspiration tab" (nine ideas, English only; Google
+  points to Ask Studio). The older Trends help page (undated, banner "Starting July 2026") names the cards "Top searches", "Breakout videos",
+  "Recent videos" and "Content gaps for Shorts" (Shorts search terms tied to the audience's last-28-days topics); whether they survived inside
+  Research is not stated. Not stated on any page read: country and language limits for Research, channel-size or program limits, any cost.
+  Ours: once a week the owner opens Studio > Research on a desktop in each channel (English and Arabic), Type = Shorts, sorted by Outlier Score,
+  plus "Watched by my viewers", and copies the three best "how it works" questions that are not yet in LINEUP.md into its candidates. Topics and
+  angles only, never titles or thumbnails; a runner cannot see Studio.
+  [Relevant Audience, Nov 15](https://www.relevantaudience.com/youtube/youtube-studio-insights-research-ask-studio-mobile/),
+  [PPC Land, Nov 14](https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/),
+  [Tubefilter, Aug 5](https://www.tubefilter.com/2026/08/05/youtube-research-tab-outlier-multipliers-viewer-comparison-data/),
+  [Google Help, Inspiration tab](https://support.google.com/youtube/answer/15575509?hl=en-YE),
+  [Google Help, Explore trends (the older Trends page)](https://support.google.com/youtube/answer/11962757)
+- (2) YouTube Data API, a free daily chart by country (Google's reference, undated). videos.list with chart=mostPopular: "Return the most popular
+  videos for the specified content region and video category"; regionCode (ISO 3166-1 alpha-2) and videoCategoryId (default 0: "charts are not
+  restricted to a particular category") work only together with chart; maxResults "1 to 50", default 5; "A call to this method has a quota cost
+  of 1 unit" against "10,000 units per day" by default, reset "at midnight Pacific Time (PT)"; the error videoChartNotFound: "The requested video
+  chart is not supported or is not available". Not stated on the two pages read: whether an API key is enough for a chart request (authorization is
+  named only for myRating), the id of Science & Technology (28, as far as we know; the pages list no ids), whether every country has that chart,
+  Shorts. Ours: a daily job for SA, AE, EG and US (4 units a day) that lists the 50 most popular science-and-technology videos is cheap, but it
+  needs a free API key from the owner's Google project and a first test that SA returns a chart for the category.
+  [videos.list](https://developers.google.com/youtube/data/reference/rest/v3/videos/list),
+  [quota cost](https://developers.google.com/youtube/data/determine_quota_cost)
+- (3) Google Trends. The API is still alpha-only in everything read: "The API will be available only to a very limited number of testers" (Search
+  Central blog, Jul 24 2025; the fetch gave a summary, not verbatim), "going back 1800 days (5 years)", daily to yearly aggregation, regions and
+  sub-regions "as defined in the ISO 3166-2 standard", scaling "consistent across requests", a form to apply; Search Engine Journal (Aug 18 2025)
+  says in its title that Mueller confirmed a small pilot group; cost not stated, and no page read is dated after Aug 2025, so whether it has opened
+  since is unknown. The human page "Trending now" (Google help page, undated): "100+ countries and regions", windows Past 4 hours, 24 hours
+  (default), 48 hours and 7 days, categories Sports, Entertainment, Technology, Business and Finance, Politics and Health (no Science), sort by
+  relevance, title, recency or search volume, a "Trend breakdown" with related queries and "In the news" articles, and an Export button with "Export
+  to Google Sheets", "Download CSV", "Copy to clipboard" and "RSS feed" (desktop and tablet). The feed's URL is not on that page, the fetch tool
+  refused the one tried, and Google's page on citing or reusing the data (answer/4365538) was refused too. Ours: Technology + Past 7 days in SA
+  and US, opened by hand, shows this week's questions (the breakdown lists related queries people typed, real cover-title wording); the RSS option
+  would let a runner job read it; reuse terms unread, so take ideas from it, not text.
+  [Search Central blog](https://developers.google.com/search/blog/2025/07/trends-api),
+  [alpha page](https://developers.google.com/search/apis/trends),
+  [Search Engine Journal](https://www.searchenginejournal.com/google-trends-api-alpha-mueller-confirms-small-pilot-group/554078/),
+  [Trending now help](https://support.google.com/trends/answer/3076011)
+- (4) Wikipedia as a demand signal (no key). Per-article daily views, from the docs' own examples:
+  https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{project}/{access}/{agent}/{article}/daily/{start}/{end} (dates YYYYMMDD, titles
+  percent-encoded; a single-day example exists; the examples use all-agents; "spider" ("user agents that self-identify as bots") and "automated"
+  ("other automated traffic ... based on a set of heuristics") are defined, and the pages do not say which value leaves bots out). Top articles: the
+  docs show only the monthly form, "top 1000 most-viewed articles on English Wikipedia in March 2023" at
+  .../metrics/pageviews/top/en.wikipedia.org/all-access/2023/03/all-days; a single-day form, a rate limit, the data licence and the delay are not
+  stated on the pages read (the changelog's last entry is 2023-08-01). The Pageviews tool's menu links a "Topviews" page (pageviews.wmcloud.org/topviews;
+  what it shows was not read). The wikifeeds README (production host not given) lists .../page/featured/YYYY/MM/DD, .../page/most-read/YYYY/MM/DD,
+  .../page/news and .../feed/onthisday/{type}/MM/DD (births, deaths, events, selected, holidays, all; "day and month need to be 2 digits");
+  Phabricator T336761 (onthisday moved from RESTbase to wikifeeds) is Resolved while T262315 "API Migration & RESTBase Sunset" is still open, so test
+  a public URL before relying on one. MediaWiki REST API page: "Wikimedia sites require an HTTP User-Agent header for all API requests"
+  ("<client name>/<version> (<contact information>) <library/framework name>/<version>"); "There is no fixed limit on requests to the API, but your
+  client may be blocked if you endanger the stability of a site"; requests "in series instead of in parallel"; English Wikipedia text is under
+  "Creative Commons Attribution Share-Alike" (the feeds' own licence is not stated). Ours: (a) once a week one job asks the per-article endpoint for 30
+  days of views of the next 20 candidate topics and ranks them (free, no key; a spike after a news event is a reason to move a topic up); (b)
+  onthisday could give a build an anniversary line for its post date, checked against the article itself.
+  [Pageview examples](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/examples/page-metrics.html),
+  [project metrics](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/examples/project-metrics.html),
+  [changelog](https://doc.wikimedia.org/generated-data-platform/aqs/analytics-api/changelog.html),
+  [wikifeeds](https://github.com/wikimedia/mediawiki-services-wikifeeds), [T336761](https://phabricator.wikimedia.org/T336761),
+  [MediaWiki REST API](https://www.mediawiki.org/wiki/API:REST_API)
+- (5) Reddit: skip. Three vendor pages (dev.to, metadata updated Nov 28 2026; apiserpent, Oct 23 2026; data365, Nov 4 2026): a free tier of "100 queries
+  per minute per OAuth client" for "approved, non-commercial use" (apiserpent marks the number "unverified"); "Since November 11, 2025, every new
+  Reddit Data API client needs Reddit's approval" and new requests "closed on October 31, 2026"; commercial use is "any use by a business, on behalf
+  of a business, or inside a monetized product" (apiserpent, paraphrasing Reddit); they disagree about anonymous .json (dev.to: "around 60 requests
+  per minute per IP"; the other two: blocked) and none tested one. All three sell scrapers or APIs and none opened Reddit's own wiki or terms.
+  Ours: a monetized channel may count as "inside a monetized product" and new access is closed, so (1) to (4) cover the same need.
+  [dev.to](https://dev.to/agenthustler/reddit-data-api-2026-after-the-pricing-change-heres-what-developers-actually-use-4o2h),
+  [apiserpent](https://apiserpent.com/blog/free-reddit-api), [data365](https://data365.co/blog/reddit-api-pricing)
