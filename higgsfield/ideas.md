@@ -14444,3 +14444,74 @@ pages' words as the agents copied them; "ours" marks our own opinion.
   [Waymo blog, Feb 12 2026](https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver),
   [Waymo support page](https://support.google.com/waymo/answer/9190838?hl=en),
   [Waymo blog, Aug 19 2024](https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/)
+
+## 2026-12-01 09:00 PT (hourly runner, cloud run)
+
+New only (4 web-fetch agents read 17 pages, none failed). Quotes are the pages' words as the agents copied them; "ours" marks our own
+opinion or a test I ran this hour.
+- Trends and free AI video: nothing new. Searches for Shorts, Reels and TikTok features and trends, free AI video tiers, new open weights
+  and Higgsfield unlimited returned only pages already here (Made on YouTube, TikTok Next 2026, the "33 days", "14 days", "11 days 4K"
+  and plan-change pages, MiniMax H3, LTX-2.5, Wan 2.7). Pinterest Predicts 2027 and Year on TikTok 2026 are not out (the results are the
+  2026 and 2025 editions). New as titles only, not read: getaiperks.com (free video credits), aireiter.com and whichoneisreal.com (Kling
+  free tier), two Telegram hook-tip channels, Metricool's newsletter "8 ideas for your short videos".
+- New vein: free vector icons for the skia cartoon kit. Zero hits before for Lucide, Phosphor, OpenMoji, Manim, Motion Canvas, Remotion or
+  Quaternius (Kenney was here only as the Interface Sounds pack). Gap (ours): kit/bik has no SVG helper ("svg" appears nowhere in
+  kit/bik, make.py or kit/tools; draw.py has rect, circle, poly, line and text only).
+  Test I ran in a scratch folder, nothing added to the repo: pip install skia-python worked here (144.1) and skia.SVGDOM drew four icons
+  correctly on a 1080 x 1920 surface in gold #FFC93C (Lucide zap and battery-charging, Phosphor lightning and battery-charging-duotone,
+  whose 0.2-opacity fill showed), 0.03-0.17 ms a draw at 360 px, after replacing the text "currentColor" with the hex colour. Catch:
+  Phosphor files carry only a viewBox (0 0 256 256), so without setContainerSize nothing is drawn (my first try drew nothing); Lucide
+  files carry width and height 24. The files came from raw.githubusercontent.com (HTTP 200). The helper below ran on all four icons:
+
+      import re, skia
+      _ICONS = {}
+      def svg_icon(c, path, x, y, size, color="#FFC93C"):
+          if (path, color) not in _ICONS:
+              data = open(path, "rb").read().replace(b"currentColor", color.encode())
+              vb = [float(v) for v in re.search(rb'viewBox="([\d.\s-]+)"', data).group(1).split()]
+              _ICONS[(path, color)] = (skia.SVGDOM.MakeFromStream(skia.MemoryStream(data)), vb)
+          dom, vb = _ICONS[(path, color)]
+          dom.setContainerSize(skia.Size(vb[2], vb[3]))
+          c.save(); c.translate(x, y); c.scale(size / vb[2], size / vb[2]); dom.render(c); c.restore()
+
+  Licences, as the pages read today (none shows a date unless stated):
+  Lucide: "ISC License", "Copyright (c) 2026 Lucide Icons and Contributors"; the grant needs "the above copyright notice and this
+  permission notice appear in all copies"; a short list of Feather-derived icons is under MIT (Cole Bemis). Discussion #4236 (Mar 31 2026)
+  asks whether the notice is needed in a final design: no maintainer has answered; one reply (Aug 4 2026, not a maintainer) says not to
+  rely on a "final design" exception and "this is not legal advice".
+  Phosphor: "MIT (c) Phosphor Icons"; "all icons as SVG assets, grouped by weight"; the pages give no icon count (a dev.to post says
+  "9,000+"). That dev.to post (page metadata: last-updated 2026-11-25; the agent did not check it against the repos) lists Heroicons,
+  Tabler and Bootstrap Icons as MIT, Material Symbols as Apache 2.0 (credit "recommended", not required), and Font Awesome Free as CC BY
+  4.0 + SIL OFL 1.1 + MIT with attribution required.
+  Kenney (support page): "all game assets on the asset pages are public domain licensed (CC0)", "You're free to use them, even in
+  commercial projects", "Attribution is not required", "Do not use our logo".
+  Quaternius (two pack pages): "Free to use in personal, educational and commercial projects. (CC0 License)"; Fantasy Props MegaKit 211
+  models, Sci-Fi Essentials Kit 65; FBX, OBJ and glTF (Blend in a source tier). 3D, not vector.
+  OpenMoji: graphics "CC BY-SA 4.0", code LGPL-3.0; the FAQ asks for the credit "All emojis designed by OpenMoji - the open-source emoji
+  and icon project. License: CC BY-SA 4.0" in the video description (or the credits, the voice track or a footnote) and says "If you
+  remix, transform, or build upon the material, you must distribute your contributions under the same license"; it does not say how
+  that applies to a video that uses the emoji unchanged.
+  Animation frameworks, licence only: Manim Community is "double-licensed under the MIT license" (3blue1brown LLC and Manim Community
+  Developers); Motion Canvas shows "MIT license" (the maintainer's Mar 29 2024 proposal to move to GPLv3 was "postponed indefinitely" on
+  Apr 4 2024, and his post said the licences "do not apply to the works created with Motion Canvas"); Remotion's free licence covers "an
+  individual", "a for-profit organization with up to 3 employees" and "a non-profit or not-for-profit organization", others need a
+  Company License (Creators "$25 per month per seat", Automators "$0.01 per render" with "a minimum of $100 per month", Enterprise
+  "Starting at $500 per month"); "Individuals and small companies are allowed to use Remotion to create videos for free (even
+  commercial)"; "In Remotion 5.0, the license will slightly change"; "Still renders don't count as renders (new as of November 2026)".
+  Ours, in order: (1) if a production run wants richer frames (v4 says the bottom third is still dark), add the helper to bik/draw.py and
+  take icons CC0 first (Kenney: no credit needed), then MIT or ISC (Lucide, Phosphor) with a kit/THIRD_PARTY_NOTICES.md holding each
+  licence text, since whether a rendered video counts as a "copy" is exactly what Lucide's open question is about; not legal advice.
+  (2) Skip Font Awesome Free (attribution) and OpenMoji (credit line plus share-alike with no word on unchanged use) unless the owner
+  decides. (3) Skip Quaternius: 3D (no Blender or 3D renderer in the kit) and medieval and sci-fi themes, not v4's everyday topics.
+  (4) No reason to move to Manim, Motion Canvas or Remotion: the licences allow it today, but each would replace bik/core.py's Timeline,
+  Camera and easing and the skia drawing that already make the v4 builds; Remotion's terms change in 5.0.
+  [Lucide licence](https://lucide.dev/license), [Lucide discussion 4236](https://github.com/lucide-icons/lucide/discussions/4236),
+  [dev.to, icon licences](https://dev.to/usapopopooon/what-i-didnt-know-about-icon-library-licenses-and-you-might-not-either-30of),
+  [Phosphor core](https://github.com/phosphor-icons/core), [Kenney support](https://kenney.nl/support),
+  [Quaternius Fantasy Props](https://quaternius.com/packs/fantasypropsmegakit.html),
+  [Quaternius Sci-Fi](https://quaternius.com/packs/scifiessentialskit.html), [OpenMoji FAQ](https://openmoji.org/faq),
+  [OpenMoji repo](https://github.com/hfg-gmuend/openmoji), [Manim](https://github.com/ManimCommunity/manim),
+  [Motion Canvas repo](https://github.com/motion-canvas/motion-canvas),
+  [Motion Canvas GPL discussion](https://github.com/orgs/motion-canvas/discussions/1015),
+  [Remotion LICENSE](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md),
+  [Remotion FAQ](https://www.remotion.dev/docs/license/faq.md), [Remotion pricing](https://www.remotion.dev/docs/license/pricing)
