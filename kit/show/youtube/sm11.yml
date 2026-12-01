@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 11: You vs the Trip. show/handoff.py turns this into the upload sheet.
+date: 2026-12-02                 # the Pacific day it goes public
+chapters:
+  en: ["No airbag. No bridge. No headphones.", "Level 1: the airbag vs the crash", "Level 2: the King Fahd Causeway vs the sea",
+       "Level 3: the round window vs the crack", "Final level: noise-cancelling headphones vs the noise", "Results"]
+  ar: ["بدون وسادة هوائية ولا جسر ولا سماعات", "المرحلة الأولى: الوسادة الهوائية والحادث", "المرحلة الثانية: جسر الملك فهد والبحر",
+       "المرحلة الثالثة: الشباك المدوّر والشق", "المرحلة الأخيرة: سماعات إلغاء الضجيج والضجيج", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Trip ✈️ Why Plane Windows Are Round + 3 More"
+    desc: |
+      No airbag. No bridge. No headphones. Four levels, four problems that can ruin a trip, and you beat them with a tiny chip, some big rocks, a round window and a flipped wave.
+
+      {chapters}
+
+      Every level is a real build. A car's airbag fills in about one twentieth of a second, a quarter of a blink, and front airbags saved over fifty thousand lives in America alone. The King Fahd Causeway between Saudi Arabia and Bahrain is 25 kilometers long, with five bridges and a man-made island in the middle.
+      Two nearly new jets broke apart in midair because of their windows: a plane in a water tank split open after about three thousand flights, and in 1958 the Comet flew again with round windows. Noise-cancelling headphones flip a sound wave upside down thousands of times a second, an idea an engineer sketched on a noisy flight in 1978.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Your Airbag Is Faster Than a Blink 💥 Survival Mode: You vs the Trip"
+    desc: |
+      Level 1 of 4: The road. A car's airbag fills up faster than you can blink. So how can a bag be ready that fast? A tiny weight on a chip feels the crash, a small pellet burns, and a burst of gas fills the bag.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Trip".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد السفرة ✈️ الوسادة الهوائية وجسر الملك فهد وأكثر"
+    desc: |
+      بدون وسادة هوائية. بدون جسر. بدون سماعات. أربع مراحل وأربع مشاكل تقدر تخرّب عليك السفرة، وأنت تهزمها بشريحة صغيرة وصخور كبيرة وشباك مدوّر وموجة مقلوبة.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. الوسادة الهوائية تنتفخ في ربع رمشة عين، وفي أمريكا لوحدها أنقذت أكثر من خمسين ألف شخص. وجسر الملك فهد بين السعودية والبحرين طوله خمسة وعشرين كيلو، وفيه خمسة جسور وجزيرة بناها الناس في الوسط.
+      وطيارتين جديدة تحطّمت في الجو بسبب شبابيكها: طيارة في حوض موية انشقّت بعد حوالي ثلاثة آلاف رحلة، وبعد أربع سنين رجعت بشبابيك مدوّرة. وسماعات إلغاء الضجيج تقلب الموجة آلاف المرات في الثانية، والفكرة رسمها مهندس في طيارة قبل حوالي خمسين سنة.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "الوسادة الهوائية أسرع من رمشة عينك 💥 طور البقاء: أنت ضد السفرة"
+    desc: |
+      المرحلة الأولى من أربع: الطريق. الوسادة الهوائية في سيارتك تنتفخ أسرع من رمشة عينك. طيب، كيف تكون جاهزة بالسرعة هذي؟ قطعة صغيرة داخل شريحة تحس بالحادث، وحبة صغيرة تحترق في لحظة، وغاز ينفخ الوسادة.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد السفرة".
+      #Shorts #هندسة #طور_البقاء

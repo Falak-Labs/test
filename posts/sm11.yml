@@ -1,0 +1,40 @@
+episode: sm11                     # Survival Mode 11: You vs the Trip (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-02
+video:
+  en: media/sm11-en.mp4
+  ar: media/sm11-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm11 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-02T20:15:00Z"      # 12:15 PT Wed Dec 2; the full video goes public on YouTube at 10:00 PT
+  title: "Your Airbag Is Faster Than a Blink 💥 Survival Mode: You vs the Trip"
+  text: |
+    No airbag. No bridge. No headphones. ✈️
+    Level 1: The road. A car's airbag fills up faster than you can blink. So how can a bag be ready that fast? A tiny weight on a chip feels the crash, a small pellet burns, and a burst of gas fills the bag in about one twentieth of a second.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the crash, the sea, the crack or the noise? 👇
+  tags:
+    tiktok: "#survival #engineering #airbag #howitworks #learnontiktok"
+    instagram: "#survival #engineering #airbag #howitworks #cars"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-02T18:30:00Z"      # 10:30 PT Wed Dec 2 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "الوسادة الهوائية أسرع من رمشة عينك 💥 طور البقاء: أنت ضد السفرة"
+  text:
+    default: |
+      بدون وسادة هوائية. بدون جسر. بدون سماعات. ✈️
+      المرحلة الأولى: الطريق. الوسادة الهوائية في سيارتك تنتفخ أسرع من رمشة عينك. طيب، كيف تكون جاهزة بالسرعة هذي؟ قطعة صغيرة داخل شريحة تحس بالحادث، وحبة صغيرة تحترق في لحظة، وغاز ينفخ الوسادة في ربع رمشة عين.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يهزمك أول: الحادث، ولا البحر، ولا الشق، ولا الضجيج؟ 👇
+    tiktok: |
+      بدون وسادة هوائية. بدون جسر. بدون سماعات. ✈️
+      المرحلة الأولى: الطريق. الوسادة الهوائية في سيارتك تنتفخ أسرع من رمشة عينك. طيب، كيف تكون جاهزة بالسرعة هذي؟ قطعة صغيرة داخل شريحة تحس بالحادث، وحبة صغيرة تحترق في لحظة، وغاز ينفخ الوسادة في ربع رمشة عين.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يهزمك أول: الحادث، ولا البحر، ولا الشق، ولا الضجيج؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #الوسادة_الهوائية #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #الوسادة_الهوائية #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

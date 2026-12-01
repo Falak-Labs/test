@@ -539,14 +539,14 @@ def icon_storm(c, x, y, s, col, a=1.0):
 def icon_airbag(c, x, y, s, col, a=1.0):
     """A seated person with a big round bag in front of them: an airbag (sm11, "No airbag")."""
     c.save()
-    c.translate(x, y - 0.04 * s)
-    c.drawCircle(-0.20 * s, -0.30 * s, 0.12 * s, P(col, a))                                                  # the head
-    c.drawLine(-0.20 * s, -0.10 * s, -0.12 * s, 0.20 * s, P(col, a, stroke=0.20 * s))                        # the body
-    c.drawLine(-0.12 * s, 0.22 * s, 0.14 * s, 0.26 * s, P(col, a, stroke=0.12 * s))                          # the thighs
-    c.drawLine(0.14 * s, 0.28 * s, 0.18 * s, 0.50 * s, P(col, a, stroke=0.10 * s))                           # the shins
-    c.drawCircle(0.16 * s, -0.04 * s, 0.34 * s, P(NAVY, 1.0))                                                # a gap round the bag
-    c.drawCircle(0.16 * s, -0.04 * s, 0.30 * s, P(col, a))                                                   # the bag
-    c.drawCircle(0.16 * s, -0.04 * s, 0.16 * s, P(NAVY, 0.30 * a))                                           # its soft hollow
+    c.translate(x - 0.02 * s, y - 0.04 * s)
+    c.drawCircle(-0.22 * s, -0.31 * s, 0.11 * s, P(col, a))                                                  # the head
+    c.drawLine(-0.22 * s, -0.14 * s, -0.18 * s, 0.16 * s, P(col, a, stroke=0.15 * s))                        # the body
+    c.drawLine(-0.18 * s, 0.17 * s, 0.04 * s, 0.19 * s, P(col, a, stroke=0.11 * s))                          # the thighs
+    c.drawLine(0.04 * s, 0.19 * s, 0.07 * s, 0.45 * s, P(col, a, stroke=0.10 * s))                           # the shins
+    c.drawCircle(0.17 * s, -0.08 * s, 0.31 * s, P(NAVY, 1.0))                                                # a gap round the bag
+    c.drawCircle(0.17 * s, -0.08 * s, 0.26 * s, P(col, a))                                                   # the bag
+    c.drawCircle(0.09 * s, -0.17 * s, 0.07 * s, P("#FFFFFF", 0.35 * a))                                      # a soft shine
     c.restore()
 
 
