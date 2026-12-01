@@ -1,7 +1,7 @@
-# Last posting run 2026-11-30T19:52:05+00:00
+# Last posting run 2026-12-01T04:16:16+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
-- ar: Buffer error: Buffer API allowance used up; it frees up in about 229 h
+- ar: Buffer error: Buffer API allowance used up; it frees up in about 220 h
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep48-riad en.youtube: on hold in posts/ep48-riad.yml
 - ep50-ondol en.youtube: on hold in posts/ep50-ondol.yml
@@ -81,18 +81,33 @@
 - ep117-floatglass en.youtube: on hold in posts/ep117-floatglass.yml
 - ep118-causeway en.youtube: on hold in posts/ep118-causeway.yml
 - ep119-airwindow en.youtube: on hold in posts/ep119-airwindow.yml
-- ep119-airwindow en.instagram: scheduled (Tue 01 Dec 16:30 UTC) id 6b0dd3e8062c171fc0ad009a
-- ep119-airwindow en.tiktok: scheduled (Tue 01 Dec 16:30 UTC) id 6b0dd3e8bc4a143a84a4b7bc
 - ep120-airbag en.youtube: on hold in posts/ep120-airbag.yml
-- ep120-airbag en.instagram: scheduled (Tue 01 Dec 19:00 UTC) id 6b0dd3eac28125b0ae90c948
-- ep120-airbag en.tiktok: scheduled (Tue 01 Dec 19:00 UTC) id 6b0dd3ebc28125b0ae90c97a
 - ep121-offside en.youtube: on hold in posts/ep121-offside.yml
-- ep121-offside en.instagram: scheduled (Tue 01 Dec 21:30 UTC) id 6b0dd3ec94bdb4cca7a49b1e
-- ep121-offside en.tiktok: scheduled (Tue 01 Dec 21:30 UTC) id 6b0dd3edbc4a143a84a4b8dd
+- sm10 en.youtube: on hold in posts/sm10.yml
+- sm10 en.instagram: on hold in posts/sm10.yml
+- sm10 en.tiktok: on hold in posts/sm10.yml
 - ep122-headphones en.youtube: on hold in posts/ep122-headphones.yml
-- ep122-headphones en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep122-headphones en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep122-headphones en.instagram: scheduled (Wed 02 Dec 00:00 UTC) id 6b0e4a12ea667602cb86ebe9
+- ep122-headphones en.tiktok: scheduled (Wed 02 Dec 00:00 UTC) id 6b0e4a130da1630b29c0b2f1
 - ep123-popcorn en.youtube: on hold in posts/ep123-popcorn.yml
-- ep123-popcorn en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep123-popcorn en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 8 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=137; t=255, "24h"; r=573; t=3869, "30d"; r=33; t=816047; ratelimit-policy="15m"; q=150; 
+- ep123-popcorn en.instagram: scheduled (Wed 02 Dec 02:30 UTC) id 6b0e4a14ea667602cb86eca5
+- ep123-popcorn en.tiktok: scheduled (Wed 02 Dec 02:30 UTC) id 6b0e4a15cf30ce2bf03bf4e0
+- ep124-blackbox en.youtube: on hold in posts/ep124-blackbox.yml
+- ep124-blackbox en.instagram: scheduled (Wed 02 Dec 14:00 UTC) id 6b0e4a1610c83b182a8d6ace
+- ep124-blackbox en.tiktok: scheduled (Wed 02 Dec 14:00 UTC) id 6b0e4a1748bc0a8b6edbe0b1
+- ep125-touchscreen en.youtube: on hold in posts/ep125-touchscreen.yml
+- ep125-touchscreen en.instagram: scheduled (Wed 02 Dec 16:30 UTC) id 6b0e4a1848bc0a8b6edbe10b
+- ep125-touchscreen en.tiktok: scheduled (Wed 02 Dec 16:30 UTC) id 6b0e4a19cf30ce2bf03bf5de
+- ep126-gps en.youtube: on hold in posts/ep126-gps.yml
+- ep126-gps en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep126-gps en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep127-golfball en.youtube: on hold in posts/ep127-golfball.yml
+- ep127-golfball en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep127-golfball en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep128-seacable en.youtube: on hold in posts/ep128-seacable.yml
+- ep128-seacable en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep128-seacable en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep129-tappay en.youtube: on hold in posts/ep129-tappay.yml
+- ep129-tappay en.instagram: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep129-tappay en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 10 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=140; t=892, "24h"; r=585; t=66079, "30d"; r=18; t=785795; ratelimit-policy="15m"; q=150;
