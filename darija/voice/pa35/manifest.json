@@ -1,0 +1,134 @@
+{
+ "episode": "pa35",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 234,
+ "recorded_this_run": [
+  "h1",
+  "p01t",
+  "p02t",
+  "p03t",
+  "p04t",
+  "p05t",
+  "tw",
+  "w6",
+  "v1",
+  "v2",
+  "Tsl"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Chocolate فيها 3 مقاطع بالكتابة، بس بنقولها بـ2 بس! كيف؟ ضلك للآخر!",
+   "characters": 67,
+   "model": "eleven_v4",
+   "seconds": 6.96
+  },
+  {
+   "id": "p01t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بدك شوي؟",
+   "characters": 8,
+   "model": "eleven_v4",
+   "seconds": 1.12
+  },
+  {
+   "id": "p02t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بس شوي.",
+   "characters": 7,
+   "model": "eleven_v4",
+   "seconds": 1.04
+  },
+  {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "كتير حلو.",
+   "characters": 9,
+   "model": "eleven_v4",
+   "seconds": 1.04
+  },
+  {
+   "id": "p04t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "رح آخذ اثنين.",
+   "characters": 13,
+   "model": "eleven_v4",
+   "seconds": 1.44
+  },
+  {
+   "id": "p05t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بتعطيني كيس لو سمحت؟",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 2.24
+  },
+  {
+   "id": "tw",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Chocolate.",
+   "characters": 10,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "w6",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Good job! Chocolate!",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "v1",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "I love chocolate with Arabic coffee!",
+   "characters": 36,
+   "model": "eleven_v4",
+   "seconds": 3.36
+  },
+  {
+   "id": "v2",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "بحب الشوكولا مع القهوة العربية!",
+   "characters": 31,
+   "model": "eleven_v4",
+   "seconds": 2.48
+  },
+  {
+   "id": "Tsl",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "Chock... lit.",
+   "characters": 13,
+   "model": "eleven_v4",
+   "seconds": 2.0
+  }
+ ]
+}
