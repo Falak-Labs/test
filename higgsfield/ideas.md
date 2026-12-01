@@ -13437,6 +13437,95 @@ Checked, nothing new
 
 ## 2026-12-01 01:00 PT (hourly runner, cloud run)
 
+Builds (one new everyday idea for v4's TOPICS rule. "Band-Aid" was only a name on the Nov 30 21:00 candidate list; LINEUP.md,
+NIGHT_NOTES.md, episodes.yml and the kit names have no build for it or for "plaster", "bandage" or "gauze". Two web-fetch agents
+read 9 of 14 pages; the misses: both Johnson & Johnson Band-Aid history pages (each came back as J&J's "Our history" index, so
+nothing from the maker itself), the Scouting blog (its address redirects to onscouting.org, not followed), a Google patents page
+(a permission error) and a PMC article (a reCAPTCHA page). Partial reads: the 2021 PMC review was cut at 39,942 of 118,185
+characters, the 1963 Nature letter is an abstract only (paywalled) and the 1962 PubMed record has no abstract. Quotes are the
+pages' words as the agents copied them (the ® mark after Band-Aid is left out). Pick by strength: the Dickson story is the chain; the 1962 pig study and the patent are
+different inventions from the brand and only feed the reveal.)
+- Band-Aid, "Why did a cotton buyer invent the Band-Aid?" (the kitchen and the first-aid box; no Gulf page read, and the Arabic
+  word people use for it was not checked). Story: Earle Dickson was "working for Johnson & Johnson as a cotton buyer in New
+  Brunswick, New Jersey" (Lemelson-MIT; Wikipedia, Dickson: "a cotton buyer"). His wife Josephine cut her fingers "while working
+  in the kitchen" (Lemelson), "while doing housework and cooking" (Wikipedia, Dickson) or "while cooking" (Wikipedia, Band-Aid);
+  no page gives her job. The year is 1920 (both Wikipedia pages; Lemelson and Smithsonian give none). The cause: "the big
+  bandages he was using to help her treat them were too large and clumsy" (Lemelson); gauze held on with tape "did not stay on
+  her active fingers" (Wikipedia, Dickson). What people did before (Smithsonian, quoting J&J's chief historian Margaret Gurowitz):
+  leave the cut bare, which "slows healing and risks infection"; tie gauze one-handed; use "a strip of fabric" from "the rag
+  bag"; or a "bulky makeshift bandage"; verdict: "they don't stay on to protect the cut while it heals". The first version:
+  "small pieces of the sterile gauze to the center of strips of surgical tape" (Lemelson); "a strip of gauze down the middle of a
+  long piece of surgical tape" (Wikipedia, Band-Aid), plus crinoline, a loose cloth: Lemelson says it kept "the tape from
+  sticking to itself", Wikipedia (Dickson) says it held the gauze in place; the pages disagree on its job, so say only "a cloth
+  strip". The pitch: "The Johnsons weren't overly impressed initially, but then Dickson showed them that he could easily apply
+  his bandage to himself" (Lemelson; a fellow employee had urged him to go to management). Wikipedia (Dickson) says "James Wood
+  Johnson, his boss, liked the idea and put it into production" (one page: name no one). The bad first year: "only $3,000 worth
+  of the product was sold during their first year" (Lemelson, repeated by Smithsonian; Wikipedia, Band-Aid says "In 1921", the
+  other three pages give no year: say "the first year"); in those years it came in "sections that were 2 1/2 inches wide and 18
+  inches long" (Lemelson and Smithsonian; Wikipedia agrees). The rescue: "an unlimited number of free Band-Aids to Boy Scout troops
+  across the country" (Lemelson, no year; Smithsonian: into Scout first-aid kits "in the 1920s"); salesmen: "they sent out
+  salesmen to show the people how to use them" (Wikipedia, Dickson, one page only). No page read says butchers or any other
+  trade bought first. Machines: "By 1924, Johnson & Johnson was producing different sizes
+  of Band-Aids by machine" (Lemelson; both Wikipedia pages agree). Sterile: "completely sterilized in 1939" (Lemelson), "began
+  the sale of sterilized Band-Aids in 1939" (Wikipedia, Band-Aid); but Lemelson calls the first gauze "sterile", so do not say
+  the first ones were unsterile. Later changes: vinyl in 1958 (Lemelson "spun out in sheer vinyl in 1958"; Wikipedia agrees; no
+  page says "plastic strips" or "clear"); a red pull string "added in 1940 to help open the packaging", kept until 1992
+  (Wikipedia, Band-Aid, one page; none says "red thread"); the first decorative ones in 1956 (Wikipedia, Band-Aid, one page);
+  a patent in 1926 for a bandage that "looks essentially the same as Band-Aids today" (Smithsonian, one page; no colours on any
+  page). Dickson: made a vice president, "until his retirement in 1957", and on the board "until his death in 1961" (Lemelson;
+  Wikipedia, Band-Aid agrees). Figures: "At the time of his death, Johnson & Johnson was selling over $30,000,000 worth of
+  Band-Aids each year" (Lemelson, one page; so 1961); "over one hundred billion" made (Lemelson and Wikipedia, neither gives a
+  year, so no script uses it until a dated source is found). Leave out: the place of the invention (Highland Park on one
+  page, New Brunswick as his job on another), the wartime "millions" (Wikipedia, no number or year), and the boss's name.
+  Reveal source (a patent, not a Band-Aid page): US 3,024,786, George T. Fuzak, "Porous waterproof bandage", filed Dec 26 1957,
+  published Mar 13 1962 (Google Patents): a "sheet or strip of fabric or plastic" with "pressure sensitive adhesive", an
+  "absorbent surgical compress", and "Facing Strips of paper or other suitable material" overlapping the compress "to prevent
+  adhesion of the bandage to its wrapper". On holes: "it has been customary to provide apertures or vent holes in the adhesive
+  strip immediately adjacent to the compress", but "providing such apertures in the bandage in large measure defeats the basic
+  purpose of the bandage since external infectants of various types gain ready access"; its fix is perforations "sufficient in
+  size to transmit air but insufficient in size to transmit Water and other liquids", set in an adhesive-free area because "the
+  adhesive tends to flow into and close the perforations". On water: hands "frequently immersed in water" make the compress
+  "absorb liquid and the wound becomes wet and soft", and then "bacteria or irritants" become a hazard. Say "a 1962 patent",
+  not "the Band-Aid".
+  Build-It use (ours): hook "The Band-Aid was invented by a cotton buyer." ("cotton buyer" is on two pages; the rest is ours);
+  break1 a cut finger in the kitchen and the big bandages are too clumsy; fix, a bit of gauze stuck on the middle of a strip of
+  tape with a cloth strip over the sticky part; break, his bosses are not impressed; fix, he shows them he can put it on himself; break, only $3,000 worth sells in the first year; fix, free Band-Aids to Boy Scout troops across the country; break, one
+  size only, 2 1/2 by 18 inches (the link to what people did with it is ours: no page says they cut it); fix, machines make
+  different sizes by 1924; reveal, a cutaway of the pad, the glue and the tiny holes (say "a 1962 patent"); stat "$30,000,000"
+  (a year, by 1961, Lemelson, one page; "ten thousand times the first year" is ours and the two figures are years apart, so
+  say "in his lifetime"); tag, a child shows a cartoon bandage on a knee with no cut under it, slow motion, no face.
+  [Lemelson-MIT, Earle Dickson](https://lemelson.mit.edu/resources/earle-dickson),
+  [Smithsonian Magazine](https://www.smithsonianmag.com/smart-news/get-stuck-band-aid-history-180965157/),
+  [Wikipedia, Band-Aid](https://en.wikipedia.org/wiki/Band-Aid),
+  [Wikipedia, Earle Dickson](https://en.wikipedia.org/wiki/Earle_Dickson),
+  [Google Patents, US 3,024,786](https://patents.google.com/patent/US3024786)
+- A second build from the same read, "Does a cut heal faster if you let it air out?" (the home; a health topic, so a script says
+  "in a 1962 study on pigs", gives no advice and checks today's medical guidance first; no hit in ideas.md, LINEUP.md,
+  NIGHT_NOTES.md or episodes.yml for "air out", "scab" or "moist"). George D. Winter, Nature, Jan 20 1962, vol. 193, pp. 293-4,
+  "Formation of the scab and the rate of epithelization of superficial wounds in the skin of the young domestic pig" (PubMed;
+  DOI 10.1038/193293a0; no abstract there): "multiple partial thickness wounds on the backs of pigs, half left open to the air
+  and half covered with a polymer film" (Wikipedia, Winter); the covered ones "healed faster, as measured by the migration of new
+  epithelium on the wound bed" (Wikipedia, Winter). No number on the pages read for the 1962 paper. The 1963 letter by Winter
+  and Scales, "Effect of Air Drying and Dressings on the Surface of a Wound" (Nature 197:91-92, Jan 5 1963, abstract only),
+  says "migration of the epidermis is twice as rapid as when it is forced to pass through the fibrous tissue" and "Epidermis
+  migrates below the dehydrated fibrous tissue where there is sufficient moisture for the cells to live": a different paper, so
+  any "twice as fast" must name the 1963 letter. A 2021
+  review (Nuutila and Eriksson, Advances in Wound Care, Sep 21 2021, issue Dec 1 2021) says Winter "was the first to demonstrate
+  in a porcine model that wounds heal faster when kept moist", that "in a dry environment, they need to migrate under the dry
+  crust on the wound surface", that "force is often required to remove dry dressings, causing severe pain" and that moist
+  dressings "do not adhere firmly to the wound bed"; it also notes moist environments can carry more microbes while the cited
+  studies report lower infection rates with moist dressings. One page for the pig detail (Wikipedia, Winter); the review calls his
+  dressing "an impermeable polyethylene membrane" (a different wording from "polymer film": say "a plastic film").
+  [Wikipedia, George D. Winter](https://en.wikipedia.org/wiki/George_D._Winter),
+  [PubMed, Nature 193:293-4](https://pubmed.ncbi.nlm.nih.gov/14007593/),
+  [Nature 197:91-92, Jan 5 1963](https://www.nature.com/articles/197091b0),
+  [Nuutila and Eriksson, Adv Wound Care 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8568799/)
+- Next candidates (nothing read: from memory, check each before use). Still unread from the Nov 30 21:00 list: lightning rod,
+  Fresnel lens, pacemaker, X-rays and ultrasound (why the gel: air blocks sound), stethoscope; from the 22:00 zero-hit scan:
+  satellite dish, life jacket, spark plug, ring pull, zoom lens, eraser, stapler, snorkel, lifeboat; from the 00:00 second scan:
+  hearing aid (why it whistles), carbon monoxide alarm, water filter jug (activated carbon), 3D printer. Read this hour:
+  Band-Aid. Retry later: the two J&J Band-Aid pages (the maker's own account), the Scouting blog at onscouting.org.
+
 Free sources (new only. WebSearch gave titles and links only, so four web-fetch agents read 13 of 15 pages; the misses: Buffer's
 trending-audio page (a permission error) and a Medium post (a client error). Quotes are the pages' words as the agents copied them.)
 - AITL's weekly list, "52 new AI tools this week. 45 have a free plan." (a Substack newsletter dated Nov 28 2026, a Saturday; it says
