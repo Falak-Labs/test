@@ -3605,3 +3605,57 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   the top of the owner message. (4) When English requests are back: move the `at:` of the waiting posts to free future
   slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so several posts would go out together and the
   `next:` chain would be out of order).
+
+## Dec 1 2026 (show run, 13:17 PT): Survival Mode 11 "You vs the Trip" (sm11) for Wed Dec 2; the first show episode made only of STYLE v4 builds
+- TODAY Tue Dec 1 PT, TOMORROW Wed Dec 2 PT. Run 13:17-14:10 PT; hand-off done 14:01 PT (main f3eb353, `show` branch c14d606).
+- Step 0. No `tools.yml cmd=status` dispatch (the Nov 29 rule, repeated at 538688d). state/buffer-quota.json read at the start: English 14,
+  Arabic 0; the midday build run's posting run (21:33-21:39Z) then spent 12 English requests: **English 2 left, Arabic 0, both reset
+  about Dec 10** (read again at 14:05 PT). `yt_desk.py check`: nothing overdue (twice). list_triggers: the main chat's afternoon round
+  is set for 00:45Z Dec 2 (16:45 PT today), its evening round for 05:30Z (21:30 PT). state/sm10.json: English Instagram + TikTok
+  scheduled for 12:15 PT today. posts/sm05.yml still holds all six targets (its TikTok + Instagram shorts never went out).
+- Pick: causeway (118), airwindow (119), airbag (120), headphones (122): four STYLE v4 builds (Miles in English, Mansour on eleven_v4
+  in Arabic, normal speed), so one calm voice runs through the whole cut in each language. Idea: FOUR THINGS THAT KEEP A TRIP ALIVE,
+  "No airbag. No bridge. No headphones." (بدون وسادة هوائية. بدون جسر. بدون سماعات.), the round window is the surprise of level 3.
+  Order airbag, causeway, airwindow, headphones; worlds THE ROAD / BAHRAIN / THE SKY / YOUR SEAT (الطريق / البحرين / السما / مقعدك);
+  bosses THE CRASH / THE SEA / THE CRACK / THE NOISE (الحادث / البحر / الشق / الضجيج); stamps A BLINK / NEW LAND / SPLIT OPEN / THE HUM;
+  joke row `TIMES YOU ASKED "ARE WE THERE YET" 0` (كم مرة سألت: متى نوصل؟); line 8 "nobody asked if we were there yet. Not even on a
+  holiday weekend" (the causeway's own joke). Chips only from the builds' scripts (1/20 s, a quarter of a blink, 50,000+ lives; 25 km, 5
+  bridges, 1986 / "forty years ago" in Arabic; about three thousand flights, 1958, seventy years of round windows; 1978, thousands of
+  flips a second, one microphone).
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 726 characters / 149 words, read by Miles (50.7 s); AR 631 characters / 105 words in
+  Mansour's white Saudi dialect with easy words (60.1 s). check_plain OK; check_en_voice 3/149 (only "one/two/three" heard as digits);
+  check_ar_voice: weak lines none (0-6%; Whisper hears "نجوت" as "أنا جاوت", as it did in sm10). Closing lines reused
+  (`survivalpromov4` / `survivalpromov5`): this episode cost 1,357 voice characters (EN 726 + AR 631, no retakes). One voice run (e438318).
+- Icons: three new ones in kit/show/layout.py (`icon_airbag`, `icon_plane`, `icon_headphones`). LESSON: the first airbag icon (thick body,
+  a hollow gap round the bag) read as a blob on the cold-open card and the head was clipped by the gap ring. Redrawn thin, with a solid
+  bag and a small shine, and looked at on a test sheet at the cold-open size BEFORE the long render. Draw every new crossed-out icon
+  and look at it small first.
+- Shots (flash + thumbnail), picked from contact sheets of both languages (three of the four defaults were poor: the bag cropped, a
+  bare beach, a plain window pane): airbag 3.1 / still 3.6 (the bag fully white in front of the dummy from 3.1 s in both languages;
+  the Arabic build inflates it about a second later than the English one), causeway 2.0 / 2.8 (the island with the road at sunset),
+  airwindow 2.3 / 3.0 (the jet breaking apart in the clouds), headphones 6.2 / 7.0 (the seat and the red hum wave). The 25-frame flash
+  windows were looked at in both languages. Cards looked at at full size in both languages: no boss name runs into its sub line.
+- Cuts (QA): English full 4:55.2 (-14.0 LUFS, true peak -2.0 dBFS, 83.0 MB at crf 22 the first time; chapters 0:00 0:12 1:16 2:21 3:29
+  4:33), short 1:26.3 (-14.0, -1.9, 25.2 MB); Arabic full 5:09.5 (-14.0, -2.0, 81.4 MB at crf 22; chapters 0:00 0:14 1:19 2:25 3:38
+  4:45), short 1:31.2 (-14.0, -2.3, 25.2 MB). Looked at: the stills sheets, the cards, and frames pulled from the four FINAL files (every
+  5 s from the full cuts, every 3 s from the shorts, plus full-size frames of the clear panels, the results card and the end cards):
+  words readable, Arabic right to left, the right boss on each level, the subscribe pill on the last frame, the YouTube card on both
+  shorts. Render: both full cuts side by side 7.5 and 8 minutes of frames, the two shorts 3 minutes, 13:46-13:59 PT on 2 CPUs.
+- Hand-off: media/sm11-en.mp4 + media/sm11-ar.mp4, posts/sm11.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back with `TZ=America/Los_Angeles date -d`), kit/show/youtube/sm11.yml (date 2026-12-02), on main with
+  [skip ci] (no posting run, no Buffer request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic
+  short 10:30, English short 12:15 on Wed Dec 2 (it also printed "push negotiation failed; proceeding anyway" and pushed). sheet.json and
+  the four video links answer 200 with the right sizes. The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's
+  easy dialect; the Arabic TikTok text has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** With English at 2 requests and Arabic at 0 until about Dec 10 (06:33Z / 08:15Z), Buffer
+  cannot queue sm11's TikTok + Instagram shorts in EITHER language (a posting run needs about 2 requests to open the account plus 1 per
+  target, and the English queue holds 10 posts), the same wall as 131-133. They stay on hold in posts/sm11.yml (its header says so); a
+  release now would only spend the last 2 requests. The owner's call: upgrade Buffer's API, or post media/sm11-en.mp4 and
+  media/sm11-ar.mp4 by hand (the captions are in posts/sm11.yml). YouTube is not affected: all four videos go up through Studio.
+  The next show run: do not dispatch status, and expect the same for sm12.
+- Stock after sm11 (stock.py): the Mansour group lists 23 builds without hagiasophia. Free at the next run: taipei, petronas, chairlift,
+  resurfacer, eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all posted), offside (121) and
+  popcorn (123) (post today); blackbox, touchscreen, gps (124-126) post Dec 2 morning; golfball, seacable, tappay (127-129) later on
+  Dec 2; halo, velcro, manhole (130-132) on Dec 3. A second v4-only episode is possible from 121, 123 and 124-126. Ideas from sm10 still
+  stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift), the factory (sodacan,
+  floatglass, towercrane + one).

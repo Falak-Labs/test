@@ -6,7 +6,10 @@ video:
 # YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
 # targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
 # scripts/yt_desk.py release sm11 after the YouTube uploads. No build run may take any target of this file off hold.
-# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway.)
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, after the midday build run's posts, and a posting run needs about 2 to open the
+# account plus 1 per target: the English TikTok + Instagram posts cannot be queued before Dec 10 either, unless the owner
+# upgrades Buffer or posts media/sm11-en.mp4 by hand. Read state/buffer-quota.json before a release.)
 hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
 en:
   at: "2026-12-02T20:15:00Z"      # 12:15 PT Wed Dec 2; the full video goes public on YouTube at 10:00 PT
