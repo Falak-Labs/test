@@ -14386,3 +14386,61 @@ characters, Wikipedia's Firestone page to 40,000 of 86,455, NHTSA's 2024 report 
   [Gulf News (Native, Michelin), Sep 3 2026](https://gulfnews.com/uae/five-minutes-before-you-drive-the-summer-tyre-checks-that-matter-1.500660735),
   [Gulf News, Abu Dhabi Police, Jul 19 2026](https://gulfnews.com/uae/transport/abu-dhabi-police-urge-drivers-to-check-tyres-as-summer-heat-raises-blowout-risk-1.500612933),
   [Khaleej Times, Jun 12 2024](https://www.khaleejtimes.com/uae-police-warn-motorists-to-watch-out-for-tyre-bursts-after-22-traffic-accidents-recorded-in-2023)
+
+## 2026-12-01 08:00 PT (hourly runner, cloud run)
+
+New only (5 web-fetch agents tried 17 pages and read 15; failed: quasa.io (client_error) and TikTok's own Creator Rewards support page
+(PROVENANCE_REQUIRED, tried once, not repeated); the Hugging Face dataset page loaded but its viewer showed an error). Quotes are the
+pages' words as the agents copied them; "ours" marks our own opinion.
+- Prelinger Archives (Internet Archive; new to the notes), free vintage industrial and educational films. Terms, from IA's own help
+  page: films are "available for reuse according to the Creative Commons licenses, if any" shown on each film's page; credit is
+  appreciated, they "do not require it"; IA "does not comment on the rights status of a given film". The descriptions (metadata) are
+  "copyrighted jointly by Prelinger Archives and Getty Images" and "may not be reproduced for commercial purposes of any kind without
+  permission". Wikipedia: "About 65% of the Archive's holdings are in the public domain"; the counts disagree (Open Culture, 2016:
+  "more than 6600 films"; Wikipedia: "Over 8,500 public domain films"). Quality: mostly 480 x 480 or 368 x 480 at 2.75-3.5 Mbps (IA
+  help page), a small picture for a 1080 x 1920 frame; "a written license agreement" or stock footage "in a physical format" goes
+  through Getty Images. Ours: not full-bleed footage; at best a small vintage inset or a "then and now" beat, after reading that
+  film's licence line; the v4 cartoon builds need none. Titles Public Domain Review lists: "How to use the Dial Telephone" (1927),
+  "Autobiography of a 'Jeep'" (1943). The Hugging Face index davanstrien/prelinger-archives-open (1.9k rows) was not readable.
+  [IA help](https://help.archive.org/help/prelinger-archive/), [Wikipedia](https://en.wikipedia.org/wiki/Prelinger_Archives),
+  [Open Culture](https://openculture.com/2016/05/download-6600-free-films-from-the-prelinger-archives-and-use-them-however-you-like.html),
+  [Public Domain Review](https://publicdomainreview.org/collections/source/prelinger-archives/)
+- Check of the money plan's TikTok Creator Rewards countries: only a secondary page was read, TT Calculator (Jul 9 2026): US, Canada,
+  UK, Germany, France, Italy, Spain, Australia; "most of Africa and the Middle East" not yet eligible; it calls its own list
+  "directional" and says the older Creator Fund is "no longer available". Its requirements: 10,000 followers, 100,000 views in 30 days,
+  18+, only videos "over one minute" earn. That list differs from the money plan's (US, UK, Germany, France, Japan, South Korea,
+  Brazil, Mexico); neither comes from TikTok's page. Both leave out every Arab country. Ours: quote no country list to the owner
+  until TikTok's page is read in a browser. [TT Calculator](https://ttcalculator.net/learn/creator-fund-countries/)
+- Trends and formats: nothing new. A search for a TikTok 2027 forecast returned only "TikTok Next 2026" (newsroom posts dated Jan 14
+  and Jan 15 2026; titles only, not read), and last year's came Jan 8 2025, so a 2027 edition is not due before January (ours).
+  Searches for new Shorts and Reels features again return Made on YouTube (Sep 23), First Draft and the Edits assistant, all here.
+- New build idea (ours): a car with nobody in the driver's seat, and how it sees (robotaxi). Zero hits for robotaxi, Waymo, WeRide
+  or self-driving in these notes, LINEUP.md and episodes.yml. STYLE v4 fit: a ride people in the Gulf can now take and a plain
+  "how does it work" question; a Kef Tenbeni angle. LINEUP is full to 141, so the production runs choose. Hook (ours, 16 words):
+  "Abu Dhabi has taxis with nobody behind the wheel. So how do they see at night?"
+  Gulf facts (page, date): WeRide + Uber in Abu Dhabi, "open to the public", from Yas Island, "will no longer have a human safety
+  operator behind the wheel" (TechCrunch, Nov 25 2025). Abu Dhabi's mobility office (Nov 13 2025) names the first two permits,
+  WeRide/Uber/Tawasul and AutoGo-K2 with Apollo Go (Baidu), AutoGo's cars with "no safety operator inside the vehicle". Dubai: WeRide
+  + Uber "launched fully driverless robotaxi fare-charging operations" in Jumeirah and Umm Suqeim (Automotive World, Mar 31 2026; the
+  Feb pilot still had "a specialist driver on board", Khaleej Times, Feb 6 2026). Fleet: "more than 200" cars (Khaleej Times,
+  Automotive World; TechCrunch said "more than 150" in Nov 2025) and a commitment of "at least 1,200" across Dubai, Abu Dhabi and
+  Riyadh (Automotive World); Khaleej Times' headline says "until 2027" but its body says "as soon as 2027", with "key regulatory
+  approvals" needed. Riyadh is unclear (Khaleej Times: "passenger operations"; Semafor, Apr 2 2026: "another driverless route"):
+  never say Riyadh rides have no operator. Semafor also mentions a regional conflict: keep it out of any script.
+  How it sees: ALL of this is WAYMO's own pages. No Gulf page names a sensor or a car model, so a script says "robotaxis" and never
+  gives Waymo's numbers as the Gulf cars'. Lidar "paints a 3D picture" with laser beams up to 300 m and works day and night; radar
+  gives speed and direction and works in rain, fog and snow; cameras read signs and lights (5th generation: pedestrians and stop
+  signs "greater than 500 meters away") but "struggle with raindrops, road grime, and ice"; "external audio receivers" hear emergency
+  vehicles; the views overlap "all around the vehicle"; wipers and nozzles clean the sensors (Waymo support page, Waymo blog Feb 12
+  2026, Waymo blog Aug 19 2024). "13 cameras, 4 lidar, 6 radar" is the 2024 pre-launch post for the 6th generation; the 2026 essay
+  gives no counts (only "less than half" the cameras of the 5th), so use no count or name the 2024 post. Break/fix map (ours, each
+  tied to a page above): a camera struggles with rain, grime and ice, so lidar and radar give a second view; a truck blocks the view,
+  so the views overlap all around; dirt on a sensor, so wipers and nozzles; a siren round a corner, so the audio receivers.
+  [TechCrunch](https://techcrunch.com/2025/11/25/uber-and-werides-robotaxi-service-in-abu-dhabi-is-officially-driverless/),
+  [Abu Dhabi mobility office](https://admobility.gov.ae/en/news/abu-dhabi-operates-fully-autonomous-vehicles),
+  [Khaleej Times, Feb 6 2026](https://www.khaleejtimes.com/world/mena/1200-robotaxis-rolls-out-in-uae-and-ksa-until-2027),
+  [Automotive World, Mar 31 2026](https://www.automotiveworld.com/news/weride-and-uber-launch-driverless-robotaxi-service-in-dubai/),
+  [Semafor, Apr 2 2026](https://www.semafor.com/article/04/02/2026/gulf-countries-roll-out-more-autonomous-taxis),
+  [Waymo blog, Feb 12 2026](https://waymo.com/blog/2026/02/ro-on-6th-gen-waymo-driver),
+  [Waymo support page](https://support.google.com/waymo/answer/9190838?hl=en),
+  [Waymo blog, Aug 19 2024](https://waymo.com/blog/2024/08/meet-the-6th-generation-waymo-driver/)
