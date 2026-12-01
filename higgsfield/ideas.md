@@ -14671,3 +14671,239 @@ opinion; every number is secondhand.
   Ours: a monetized channel may count as "inside a monetized product" and new access is closed, so (1) to (4) cover the same need.
   [dev.to](https://dev.to/agenthustler/reddit-data-api-2026-after-the-pricing-change-heres-what-developers-actually-use-4o2h),
   [apiserpent](https://apiserpent.com/blog/free-reddit-api), [data365](https://data365.co/blog/reddit-api-pricing)
+
+## 2026-12-01 12:00 PT (hourly runner, cloud run)
+
+New only (9 web-fetch agents tried 60 pages and read 54; failed, do not retry: amplifon.com's hearing-aid whistling page (a country picker), PMC4172233
+(a reCAPTCHA page), cdc.gov/co/faqs.htm (client error), CyberLink's public-domain video page (client error), vidiq.com/es's viral-hooks page (the
+fetch returned "[binary data]"), arabnews.pk/node/1789471 (a 302 to arabnews.com; the agent's fetch of that target was refused by the permission
+classifier, so it was not retried); Krea's "best free image generators" URL returned its product page, not an article). Quotes are the pages' words as
+the agents copied them; "ours" marks our own opinion; every number is secondhand. No Chrome tools again (the eight exact names, two keyword searches, "enable__mcp__claude-in-chrome" and browser_repl found none), so no Higgsfield page was opened and nothing was generated.
+- Higgsfield: nothing new. A search for new unlimited offers returned Higgsfield blog pages already cited here (slugs checked: 7-day-unlimited-bonus,
+  new-unlimited-more-models, all-unlimited-explained, best-unlimited-ai-video-generators, unlimited-plan-change, annual-unlimited-ai-video-plans,
+  11-11-deals, unlimited-mcp, free-unlimited-ai-video-generation-2026); a Notion page, an insideverdict help article and two geo.higgsfield.ai
+  posts were not opened. No new unlimited window found.
+- Builds: five everyday ideas with zero hits before (no stethoscope, Laennec, ultrasound gel, Diasonograph, carbon monoxide alarm or life jacket in
+  LINEUP, episodes.yml or these notes; the hearing-aid whistle was only a name on the Nov 30 "next candidates" lists). LINEUP is at its floor
+  (133-141 are left after 130-132 were taken), so these are for its next append. Ranked by story and by how well the pages hold up:
+- (1) The stethoscope, "How does a stethoscope hear a heart?" (every doctor's visit; seven pages read, all loaded). The story: in 1816 René Laennec, a
+  French doctor, examined a young woman with signs of heart disease and could not put his ear to her chest. Where: "while working at the Hôpital
+  Necker" (Lemelson-MIT; Wikipedia and PBS agree; EBSCO names the Charité only as his place of study; Linda Hall and Snopes name no hospital). Why he
+  could not: the pages split. Lemelson, obesity made hearing hard and it was "awkward, if not impermissible" with "female patients"; Wikipedia,
+  "inadmissible by the age and sex of the patient" and "great degree of fatness", the patient "a young woman laboring under general symptoms of diseased heart" (quoted from his 1819 treatise); Science Museum, "considered it improper" and "without jeopardising her modesty"; Linda Hall, "since the woman was obese, percussion
+  was useless, and it seemed inappropriate... given the patient's age and gender"; PBS gives obesity and hygiene and no modesty. No page says "shy".
+  What he did: "rolled sheets of paper into a cylinder" (Lemelson), "a quire of paper" (Wikipedia, PBS), "rolled up a few sheets of paper tightly into
+  a tube" and "heard the heart more clearly and loudly" (EBSCO, 2023), "worked remarkably well" (Linda Hall, Feb 17 2021). The first wooden tube: "a
+  hollowed-out cylinder of wood, about a foot long and an inch and a half wide" (Lemelson), "a 25 cm by 2.5 cm hollow wooden cylinder" (Wikipedia),
+  "cedar or ebony" (PBS, Aug 19 2013), "about the size of a flashlight" (EBSCO). The name is Greek for chest and look ("stethos", Lemelson; EBSCO
+  "stêthos (chest) and skopos (one who watches)"). The book, "De l'Auscultation Médiate" (1819; EBSCO "two volumes"; PBS "On Aug. 19, 1819", "13
+  francs"), named sounds doctors still use ("rhonci and rale", Lemelson; "rales, rhonchi, crepitance, and egophony", Wikipedia). The two-ear model came
+  in the 1850s: Lemelson, Cammann "in 1852"; Wikipedia, Leared 1851 and Cammann "perfected the design" in 1852; EBSCO, "during the 1850's" (Leared,
+  Cammann), with "a bell, a diaphragm" and "about 35 centimeters (14 inches) of flexible tubing"; Snopes, Leared "in 1850" but "that honor more
+  properly belongs to Dr. Charles J.B. Williams, who had in 1829 sketched" it. The man: born "Feb. 17, 1781" in Quimper, died of tuberculosis "Aug. 13,
+  1826" aged 45 (Lemelson, Wikipedia, Linda Hall and EBSCO agree on 45; the death place is Kerlouanec or Ploaré and his mother died when he was six or
+  five, depending on the page). The children story (he saw children playing with a long piece of wood and a pin or nails): Lemelson "a children's
+  game", Wikipedia "is said to have seen", PBS "Whether or not this instructive event ever occurred"; EBSCO, Science Museum, Linda Hall and Snopes
+  leave it out, so it is a story, not a fact. Build-It use (our reading): hook "The stethoscope began as a roll of paper." (8 words); break1, a
+  heartbeat is quiet behind a chest wall and an ear on the chest was not an option; fix, a tube of rolled paper, heard "more clearly and loudly";
+  break2, paper is floppy; fix, a wooden tube about 25 cm long (the pages say "about a foot" or 25 cm: use "about 25 cm"); break3, one ear and
+  bending over the patient; fix, two tubes, one for each ear (1850s); reveal, the 1819 book that named the lung sounds doctors still use; stat "1816"
+  (or "25 CM"); line 13, one patient's problem became a tool in every clinic; tag, a child holds a kitchen-roll tube to a dad's chest (ours). Care:
+  NO page read says why a tube makes the sound louder, or what the bell and the diaphragm each pick up, so the next run reads one acoustics page
+  before a script states a mechanism; say "he could not" put his ear there, never "shy"; the children story only as "it is said"; a made-up doctor and
+  patient, no portrait of Laennec, no brand; the Snopes fetch had no title, date or rating, so it is used only for the binaural dispute.
+  [Lemelson-MIT](https://lemelson.mit.edu/resources/rene-laennec),
+  [EBSCO](https://ebsco.com/research-starters/history/laennec-invents-stethoscope),
+  [Wikipedia](https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec),
+  [PBS NewsHour, Aug 19 2013](https://www.pbs.org/newshour/health/a-curious-inspiration-for-the-first-stethoscope),
+  [Science Museum Group](https://collection.sciencemuseumgroup.org.uk/people/cp37490/rene-theophile-hyacinthe-laennec),
+  [Linda Hall Library](https://www.lindahall.org/about/news/scientist-of-the-day/rene-theophile-hyacinthe-laennec),
+  [Snopes](https://www.snopes.com/fact-check/stethoscope/)
+- (2) Ultrasound, "Why is there cold gel on your belly at a baby scan?" (seven pages read; the PMC article and the Save My Exams page loaded only in
+  part, so their later text reached us as a model summary and is marked). The story: Ian Donald ("the regius professor of midwifery", Scotsman; "Regius Professor
+  of Obstetrics and Gynaecology", Smithsonian), the obstetrician John MacVicar (Scotsman, Smithsonian) or McVicar (Glasgow 2008, Campbell, NMS), and
+  Tom Brown, a young engineer at the Glasgow instrument makers Kelvin & Hughes (NMS: "a 23-year-old engineer at instrument maker Kelvin & Hughes" who
+  "rang up Professor Donald"; the Scotsman says he "invited himself along"). Their machine began as an industrial flaw detector, the kind that finds
+  cracks in welds and boilers. Smithsonian: "In the spring of 1955" a patient's husband from "a boiler fabrication outfit" let Donald test one on
+  "tissue samples (including an ovarian cyst and a juicy steak)". NMS: "In 1955, Donald borrowed one of these ultrasound metal flaw detectors at a
+  local boilermaker, Babcock & Wilcox in Renfrew", testing "tumour, cysts, and – apparently – a steak". Scotsman: a worker at "Babcock and Wilcox"
+  tested "a flaw detector by bouncing it off his thumb", and the prototype was a "clapped-out black-crackle-painted flaw detector". Glasgow University
+  (Apr 26 2013): experiments "in Glasgow in 1956", "based on the industrial flaw detector, an instrument readily available to them in the shipbuilding
+  city". Glasgow University (Jun 5 2008): a prototype built "from a disused flaw detector to bits of Meccano and a hospital bed table", Brown saying "It
+  was a case of scrounging for parts wherever I could", and a paper in The Lancet dated "8th June 1958" on "over 100 patients"; Scotsman gives the
+  title "Investigation of Abdominal Masses by Pulsed Ultrasound", a 1957 prototype and the paper "the following year". Campbell (PMC, 2013): the 1958
+  paper "contained the first ultrasound images of the fetus and also gynaecological masses"; the machine was the Diasonograph, "the world's first
+  contact compound 2D ultrasound scanning machine", "8 ft in height"; Smithsonian dates the Diasonograph "In 1963" and calls it "the world's first
+  commercial ultrasound scanner", NMS says 1965. Earlier steps (Campbell): "The first simple A-scan metal flaw detectors... were used medically in 1949 by George Ludwig at MIT" and Howry made "the first tomographic images of human anatomy" in 1952, so every "first" needs care. The gel: Smithsonian, "the substrate
+  between the transducer wand and the baby bump was olive oil, a messy medium since replaced by a clear, water-based gel"; Scotsman, "the intake of
+  breath as cold gel hits bare flesh", and a first demonstration with "water jugs and jars of Vaseline". How early pictures looked: "a series of
+  virtually indecipherable spikes" (Scotsman), "a dark oval with crackling shadows" (Smithsonian), "crude and bistable... and static" (Campbell). The
+  WHY of the gel is on one page only, and as a model summary: Save My Exams (updated Oct 13 2026) says that with air between probe and body "almost
+  all the ultrasound energy will be reflected", so a coupling gel is used; air to soft tissue reflects about 1 (100%) and gel to soft tissue about
+  0.001 (0.1%); speeds 330 m/s in air, 1500 in gel, 1600 in soft tissue, 4100 in bone (the summary also says skin and gel have "a similar density",
+  which sits oddly with its impedance story). No page read gives, verbatim, how much sound air reflects, how echo time becomes depth, or that the scan
+  uses no radiation (the Scotsman says only that its "safety is rarely challenged"). Build-It use (our reading): hook "A baby scan began as a way to
+  find cracks in steel." (12 words); break1, how do you see inside a body without cutting it (the Scotsman's own comparison: "bats to locate their prey
+  and ships to avoid collisions"); fix, send a pulse of sound and listen for the echo; break2, on dry skin the echo never gets in, because a thin layer
+  of air stops the sound; fix, gel (olive oil first); break3, one echo line is "indecipherable spikes"; fix, sweep the probe and build a picture from
+  many; reveal, the 1958 Lancet paper with the first pictures of a fetus; stat "100 PATIENTS" or "1958"; line 13, a tool made for boilers now meets
+  almost every baby; tag, the gel is cold and dad flinches (ours). Care: the pages disagree on the first tests (1955 or 1956), the Diasonograph
+  (1963 or 1965), Donald's title, who called whom and where the flaw detector came from, so a script gives no day and says "in the 1950s"; do not
+  call the team the inventors of ultrasound (Ludwig 1949, Howry 1952); the air-reflection number needs a second page; a made-up patient, the screen
+  and the probe in frame, nothing intimate, no real faces.
+  [Scotsman](https://www.scotsman.com/news/how-clyde-shipyard-technology-created-ultrasound-1575635),
+  [Glasgow University, Apr 26 2013](https://www.gla.ac.uk/news/archiveofnews/2013/april/headline_276369_en.html),
+  [Glasgow University, Jun 5 2008](https://www.gla.ac.uk/news/archiveofnews/2008/june/headline_80163_en.html),
+  [Smithsonian](https://www.smithsonianmag.com/innovation/a-brief-history-of-the-sonogram-180978732/),
+  [Campbell, PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC3987368),
+  [National Museums Scotland](https://blog.nms.ac.uk/?p=22278),
+  [Save My Exams](https://savemyexams.com/a-level/physics/aqa/17/revision-notes/10-medical-physics/10-4-non-ionising-imaging/10-4-3-ultrasound-imaging)
+- (3) The carbon monoxide alarm, "How does an alarm warn you about a gas you can't smell?" (seven pages read; it is December, the Saudi Ministry of Health has a "Safe Camping in Winter" page, and no page gives a Saudi number). What it is: NIST (created Mar 4 2025, updated Feb 20 2026), "You can't see it, smell it or taste
+  it", "a gaseous byproduct of incomplete combustion"; CPSC, "deadly, colorless, odorless, poisonous gas", early symptoms "similar to the flu (but
+  without the fever)". How the alarm senses it: NIST, electrochemical is "The most common type" (metal-oxide and biomimetic-gel types also exist; HowStuffWorks
+  describes all three); "70 ppm will trigger an alarm" over "a few hours" and "above 400 ppm" after "just a few minutes" (HowStuffWorks, UL 2034: "about 70
+  ppm in as little as an hour" and "400 ppm in as little as four minutes"; This Old House, updated Jun 11 2026: "at least 70 parts per million, or
+  ppm, over a 4-hour period"); a loud alarm "of 85 decibels or more" (This Old House); replace it "every 5 to 7 years" (HowStuffWorks) and "Newer alarms
+  have an end-of-life signal" (CPSC); the test button "tests whether the circuitry is operating correctly, not the accuracy of the sensor" (CPSC).
+  Where to put it: NIST, NFPA advice, "a central location outside each room where people sleep and on every floor"; CPSC, "CPSC does not recommend
+  installing CO alarms in kitchens or above fuel-burning appliances"; This Old House, "only one third of houses have CO alarms". Why it is dangerous:
+  HowStuffWorks, "Carbon monoxide enters red blood cells, quickly taking the place of the oxygen"; This Old House, it forms carboxyhemoglobin, "200
+  times stronger than regular hemoglobin"; CPSC's 2021 report (Feb 2025; the first 40,000 characters read verbatim, the rest a model summary), CO has
+  "an affinity about 250 times that of oxygen" (two different comparisons, so a script says "hundreds of times"); "Charcoal briquettes and pressed
+  wood-chip logs produce relatively smokeless fires," so victims "receive no obvious sensory warning". Numbers (all US): CPSC fact sheet (no date),
+  "more than 200 people in the United States die every year" from consumer products, in 2020 "92" generator and "33" portable-heater deaths, "Never burn
+  charcoal inside a home, garage, vehicle, or tent"; CPSC 2021 report, "an estimated 204" deaths in 2021, a 2019-2021 average of "227", generators
+  "102", heating "63 deaths (31%)", charcoal and grills "8 CO deaths (4%)", "more than half (56%)" of deaths in November to February; NIST, "kills hundreds of people and hospitalizes tens of thousands every year in the U.S." and a generator makes "more than a
+  hundred times more carbon monoxide than a car exhaust"; HowStuffWorks (no date) says "about 20,000 people" reach emergency rooms and "an average of
+  400 people die" a year, citing CDC (ours: a wider count than CPSC's consumer-product 204, not a clash; CDC's Tracking page, Jun 30 2026, says only
+  "hundreds of people" and gives no figure). Saudi: the Ministry of Health page "Safe Camping in Winter" ("Last Update: 10 December 2023", its footer
+  "Last Modified Date: 30/11/2026") calls CO "an odorless gas that can lead to death without realizing it" from burning "wood and coal, especially in
+  closed places" and says "Keep grills and camp stoves outside the camp to avoid exposure to carbon monoxide poisoning"; it names no heater, tent,
+  caravan or closed car, and no page gives a Saudi count. Build-It use (our reading): hook "Carbon monoxide has no color, no smell and no taste." (10 words); break1, a fire or heater with too little air makes a gas none of your senses can find; fix, a sensor in a box that finds it for you
+  (electrochemical); break2, a little for hours is as dangerous as a lot for minutes, because the gas takes the place of oxygen in your blood; fix,
+  the alarm watches both (about 70 ppm for hours, 400 ppm within minutes); break3, charcoal burns almost without smoke, so nothing warns you; fix,
+  never burn it inside a home, garage, car or tent; break4, the alarm's sensor wears out; fix, replace it in 5 to 7 years and heed the end-of-life
+  beep; reveal, the US counted an estimated 204 deaths from consumer products in 2021 (227 a year on average for 2019-2021), more than half from November to February (CPSC); stat "70 PPM" or "HUNDREDS OF TIMES"; line 13, an alarm is the
+  one sense you can add to a house; tag, the 3 a.m. chirp for a new battery (ours). Care: counts only, no death story; no page explains why a smoke
+  alarm cannot do the job (ours: they sense different things; a second page needed before a script says it); the Saudi Civil Defense page (Arab News)
+  was not read and no Saudi figure exists in these notes, so the Saudi angle rests on the Ministry's page; US numbers must say "in the United States";
+  a cartoon tent and house, no brand, and the one safe action is "go outside and call for help".
+  [NIST](https://www.nist.gov/how-do-you-measure-it/how-do-carbon-monoxide-detectors-work),
+  [CPSC fact sheet](https://www.cpsc.gov/id/node/12),
+  [CPSC 2021 estimates, Feb 2025](https://www.cpsc.gov/s3fs-public/Non-Fire-Carbon-Monoxide-Deaths-Associated-with-the-Use-of-Consumer-Products-2021-Annual-Estimates-FY24.pdf),
+  [CDC Tracking, Jun 30 2026](https://www.cdc.gov/environmental-health-tracking/php/data-research/carbon-monoxide-poisoning.html),
+  [Saudi MOH, Safe Camping in Winter](https://www.moh.gov.sa/en/HealthAwareness/EducationalContent/PublicHealth/Pages/Safe-Camping-in-Winter.aspx),
+  [This Old House, Jun 11 2026](https://www.thisoldhouse.com/home-safety/how-it-works-carbon-monoxide-alarms),
+  [HowStuffWorks](https://home.howstuffworks.com/home-improvement/household-safety/carbon-monoxide-detector.htm)
+- (4) The life jacket, "Why does a life jacket turn you face up?" (four pages; the weakest story of the five, no origin tale, and the pages disagree on
+  the design). Lift: USCG (footer "Last Modified: December 2026"), "Most adults only need 7 to 12 pounds of buoyancy (31 to 53 Newton)" and an adult
+  jacket's foam is "22 lb." (Type I) or "15.5 lb." (Types II and III); MapQuest (a HowStuffWorks copy, sources 2005-2008) says the same 7 to 12 pounds
+  and "15.5 pounds to 22 pounds"; American Nautical Services (Aug 1 2026) says adult jackets give "approximately 100 to 150 Newtons" (about 22 to 34
+  pounds), a clash with the USCG table. The turn: USCG, a Type I "turns most unconscious persons... from a face down position to a vertical and slightly
+  backward position", Type III is "not required to turn an unconscious person"; MapQuest, a Type I "will turn an unconscious person into a face-up
+  position most of the time" because "more buoyant material is positioned near the front"; BOATERexam, Type I jackets use "buoyancy chambers around
+  the chest and collar area"; American Nautical, extra volume "near the shoulders and behind the neck" makes "a turning moment", and "The LSA Code
+  requires that a life jacket turn an unconscious wearer's mouth above water within 5 seconds" (one page, no test named); it adds that the head is "one
+  of the densest parts of the body" and an unconscious person "will typically float face-down". No page reports a test of the turn. Wearing: "87% of
+  drowning victims in recreational boating accidents were not wearing a life jacket" (American Nautical, citing the USCG 2024 boating statistics, the
+  PDF not fetched; BOATERexam, "87% of drowning deaths occurred without a life jacket", "2024"); MapQuest's older figure is "90 percent" in 2006.
+  History (MapQuest only): "Norwegian sailors in the 1700s used parts of their wooden ships or pieces of cork", "cork belts used in the 1850s",
+  inflatables "since World War II", and the Coast Guard "did not approve them for recreational use until the 1990s". Inflatables: a "compressed CO2 cartridge", triggered by hand or by
+  a water-sensing element that "has an expiration date" (American Nautical); the USCG says "all status indicators on the inflator must be green, or
+  the device is NOT serviceable". Build-It use (ours): hook "You only need about 10 pounds of lift to float." (10 words; the pages say "7 to 12 pounds"); break1, a body is almost as heavy as water; fix, foam, which is lighter than water; break2, an unconscious person floats face
+  down; fix, extra foam up high around the chest and neck (the pages disagree on front or back, so no arrow); reveal, 87% of drowning victims in
+  recreational boating were not wearing one (2024, US). Care: do not draw where the foam sits beyond "up high"; the 5-second rule is one page; the
+  87% is a US figure for recreational boating; no Gulf page was read.
+  [USCG](https://uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php),
+  [American Nautical Services, Aug 1 2026](https://www.amnautical.com/blogs/the-mariners-blog/how-do-life-jackets-work),
+  [BOATERexam](https://www.boaterexam.com/blog/how-life-jackets-work-and-why-you-should-wear-one/),
+  [MapQuest](https://mapquest.com/travel/outdoor-activities/water-sports/life-jacket.htm)
+- (5) Why a hearing aid whistles (thin: not yet a build; five of seven pages read, none gives a hearing-aid mechanism beyond the loop). Widex (created Aug 8
+  2019, updated Mar 31 2021): "Hearing aid feedback occurs when sound that was supposed to go into your ear canal leaves your ear and jumps back into
+  the hearing aid microphone. The sound then gets reamplified."; five causes in its order, "A poor fit" (earmolds loosen as ears change), "Too high
+  volume", "Broken tubing" (can "harden and shrink"), "Too much earwax", "Dislodged microphones"; "Many hearing aids come with feedback cancellation,
+  but this doesn't completely safeguard you from feedback." Wikipedia, Audio feedback (no date): the howl's pitch "is determined by resonance
+  frequencies in the microphone, amplifier, and loudspeaker, the acoustics of the room, [...] and the distance between them"; a loop needs gain "equal
+  to 1" and phase delay "an integer multiple of 360 degrees"; suppressors, "Some of these work by shifting the frequency slightly, with this upshift
+  resulting in a chirp-sound", "sharp notch filters" tuned by "Adaptive algorithms", "automatic feedback suppressors" "since the 1990s"; named after
+  "Danish scientist Søren Absalon Larsen" (no year given). Scientific American (Sep 15 2003, Robert L. Clark, Duke): "the loop between the input and
+  output closes when the sound radiated from the amplified speaker reaches the microphone and is subsequently amplified again". Shure (Jan 25 2013):
+  howls "around 250-500 Hz", singing "around 1 kHz", "Whistles and screeches typically occur above 2 kHz", "Each time this distance is doubled; the
+  sound system output can be increased by 6dB", Paul McCartney and the feedback in "I Feel Fine" (1964). Mental Floss (Jan 6 2014): "the uncomfortable,
+  high-pitched screech". Not found on any page: that a hearing-aid canceller makes an inverted ("anti") copy of the sound, so a line saying "the same
+  trick as noise-cancelling headphones (build 122)" is NOT supported (the pages say notch filters, a small frequency shift and adaptive filters); how
+  many wearers hear whistling; any hearing-aid frequency or loudness; the first electric hearing aid. Build-It use (ours, once a maker's page and a
+  history page are read): hook "A hearing aid whistles for the same reason a wedding microphone squeals."; one loop, mic to speaker to mic. Retry list:
+  a hearing-aid maker's page on feedback cancellers (Starkey, Phonak, Oticon, Signia), one on the first electric hearing aid.
+  [Widex](https://www.widex.com/en/blog/global/5-reasons-why-your-hearing-aids-are-whistling/),
+  [Wikipedia](https://en.wikipedia.org/wiki/Audio_feedback),
+  [Scientific American](https://www.scientificamerican.com/article/what-causes-feedback-in-a/),
+  [Shure](https://www.shure.com/en-us/insights/how-to-control-feedback-in-a-sound-system/),
+  [Mental Floss](https://www.mentalfloss.com/article/54249/what-causes-audio-feedback)
+
+Trends (new to these notes only)
+- Instagram stops recommending accounts that mostly repost (Social Media Today, Apr 30 2026; PetaPixel, URL dated 2026/04/30; the Nov 17 "content
+  protection" note and the YouTube Oct 1 re-upload note are already here, this rule is not). The rule: Instagram "will no longer recommend photos and
+  carousel posts from aggregator accounts within Explore and other surfaces" and judges a rolling window, "If most of what an account posts within that
+  30-day period are re-posts, it will be considered an aggregator account"; the penalty is less recommendation, and followers' feeds do not change; it
+  widens the 2024 Reels rule to photos and carousels. Adam Mosseri (PetaPixel): "If most of what you post to Instagram is someone else's content, your
+  account is no longer going to be recommendable." PetaPixel's own voice (not a quote of Meta): watermarks, minor crops and basic reposts are "unlikely
+  to qualify" as original; creators can check an "Account Status" tool and appeal; Meta gave no "detailed guidance" on meme and fan-page cases. Social
+  Media Today: adding "real value beyond just simply restating or referencing the third-party content" is fine, and remix, collab and the paid
+  partnership label are the suggested routes. Not on any page read (8 pages): how Instagram picks the original copy, anything about voice-over, dubbing
+  or translation, anything about one creator posting the same video on two accounts, and any repost news for Oct-Dec 2026. Ours: each Instagram account posts only its own language's cut (English with Miles, Arabic with Mansour: different voices and captions), so the 30-day test should not apply, but the safe habit is that no account posts another account's file, and the owner can read "Account Status" in each Instagram account's settings once.
+  [Social Media Today](https://www.socialmediatoday.com/news/instagram-expands-originality-reach-penalties/819016/),
+  [PetaPixel](https://petapixel.com/2026/04/30/new-instagram-policies-target-reposted-content/)
+- YouTube's reused-content wording, from one roundup (StackInfluence, dated Nov 3 2026, refreshed weekly; it cites Android Authority, which was not read):
+  "voice-over descriptions, minor technical edits, and template-based bulk changes don't make a reused clip original". This is about reusing other
+  people's clips; our builds are our own drawings and scripts. The same page lists the Oct news in short: Shorts recommendations favour original
+  content and cut mass re-uploaders (dated Oct 1 in its FAQ and "Week of October 8" in its list), TikTok's guidelines took effect Sep 24 with exclusion
+  from For You as one enforcement step, Instagram tests opening straight to Reels (week of Oct 8) and a 90-minute "Features" test with select US
+  creators (Oct 26), Threads "Gems" and a Facebook "Your Algorithm" rollout (Oct 13 or the week of Oct 15). Single source. [StackInfluence](https://stackinfluence.com/blog/october-2026-social-media-news-and-updates-for-creators)
+- Headlines seen only in page sidebars (not read, dated by the pages): Instagram TV app in India (Nov 30 2026), TikTok 18-hour LIVE (Dec 1 2026), X
+  creator video bonuses (Nov 3 2026), Whatnot and Meta against TikTok Shop for Black Friday (Nov 23 2026). Leads only, none touches explainer Shorts.
+- Instagram's April 2026 ranking tweak, two HowSociable pages (Apr 8 and Apr 18, both updated Apr 20) that disagree: accounts under 50k saw median Reels
+  reach "increase 22 percent week-over-week since April 8" and over 1M "a 14 percent decline" (Social Blade, Later, Hootsuite, single outlet); the other
+  page says Social Blade and Later logged "15-to-30 percent declines in non-follower impressions" and that mid-tier accounts fell hardest, where the
+  first says mid-tier was "roughly flat". Eight months old and contradictory: a lead, not a number.
+- Hook pages (six read, all vendor or blog copy; no page is dated after Oct 22 2026; vidIQ's did not load): nothing contradicts our checklist. Numbers
+  with a named source are few: TrueFuture Media (Jul 14 2026) cites Itti and Baldi (72% of gaze shifts went to "more surprising than average"
+  places, in natural video, not Shorts), Kang et al. (curiosity helps recall "one to two weeks later") and TikTok ad research ("1.5 times" "hooking
+  power" for showing people in the first two seconds, 90% of ad recall within six seconds, state the offer "within three seconds"); it
+  labels its own formula "not a validated scientific equation". Unsourced claims: OpusClip (May 12 2026, its own "34,635 clips": "The first 1.5
+  seconds of a TikTok decide whether it gets 1,000 views or 1,000,000", "90% of underperforming videos fail in the hook"), Eliro (Apr 7 2026, almost
+  every number) and TLinky (Jan 19, updated Jul 15 2026: "more than 50% of viewers are still watching at the three-second mark, the hook is doing its
+  job"). They clash on the end: Eliro puts a call to action in the last 5 seconds, Social Media Examiner (May 21 2026) advises against asking for
+  "likes, comments, or subscriptions" at the end; on the TikTok hook window (1.5 s, 2-3 s, 3 s and 6 s). What is useful for explainers: "If a
+  layman wouldn't get it, the loop won't open" and educational Shorts "end on the key insight or takeaway" (Social Media Examiner); the text "should
+  support the spoken line" and the opening "should also work with sound off" (TrueFuture); "A dip alone does not tell you why viewers left. A spike
+  can include rewatching a confusing section" (ShortsFast, Jun 29, updated Oct 22 2026, which says "No version has been published or tested with
+  viewers"); Eliro's frame "Hook 0-3s, Problem 3-15s, Solution 15-45s" with "change scenes every 2-4 seconds" (the same 2-4 s as v4 rule 6, but
+  unsourced). Ours: our own measured numbers (claude/build-it-hook-checklist.md: short hooks held about 4 s more on English Instagram) are a better guide than any of these figures.
+  [OpusClip](https://www.opus.pro/blog/tiktok-hooks-hijacking-algorithm-2026),
+  [TrueFuture Media](https://www.truefuturemedia.com/articles/science-of-short-form-video-hooks),
+  [Eliro](https://eliro.pro/blog/short-form-video-hooks-script-guide-2026), [TLinky](https://tlinky.com/3-second-hook/),
+  [ShortsFast](https://shortsfast.com/blog/faceless-shorts-hooks-retention-2026/),
+  [Social Media Examiner](https://www.socialmediaexaminer.com/youtube-shorts-hooks-and-curiosity-loops-that-explode-your-views/)
+
+Free footage and pictures (new names only; all vendor lists, so read each site's own terms before use)
+- Stock video, five list pages (four read; TechRadar's is dated "Last updated 23 April 2025" under a 2026 title, so it is stale: it says Pexels has "No 4K
+  video" where Coverr's Sep 14 2026 page says "Mostly" 4K). New names: Free Nature Stock (CapCut's list, Dec 31 2025: nature only, "No credit is required",
+  free for commercial and non-commercial use), Motionelements (Guru99, modified Oct 9 2026: "free weekly downloads", "Unlimited Usage", plans "start at $16.50 a month"), 123RF ("free weekly videos to registered users"), Depositphotos ("Lifetime free basic plan", no licence detail), Bigstock
+  ("very limited" free video). Mixkit is "43,000+" clips with no watermark (CapCut). Ours: nothing here beats Pexels, Pixabay, Mixkit and Coverr for
+  B-roll in the 4-minute show; v4 builds are drawings and need none. [CapCut](https://www.capcut.com/resource/free-videos-for-commercial-use),
+  [Guru99](https://www.guru99.com/stock-video-footage.html), [Coverr, Sep 14 2026](https://coverr.co/de/blog/free-4k-stock-footage-sites-compared-2026),
+  [TechRadar](https://www.techradar.com/best/free-stock-videos)
+- Free AI pictures, six list pages (five read). New names: NightCafe ("Daily free creation, no signup required", WP Tavern; 5 free credits a day and credit expiry dates since early 2026, DataCamp), Craiyon (unlimited, no account, a visible watermark on downloads, DataCamp), getimg.ai (trial credits,
+  watermarked), "Nano Banana Bingo" (WP Tavern: free access "subject to daily/weekly caps", 1K, commercial only on paid plans; what it is was not
+  checked). DataCamp (Jun 17 2026), single source: OpenAI retired DALL-E 3 on May 12 2026 and launched ChatGPT Images 2.0 (gpt-image-2) on Apr 21 2026, free at "around 2 to 3 images in a 24-hour rolling window"; xAI removed free image generation in March 2026. The pages contradict each other on free
+  allowances and rights (Ideogram "10 per week" DataCamp against "10 per day" dev.to and Aivora; Ideogram free commercial use permitted (DataCamp) against "doesn't grant commercial rights" (Aivora); Microsoft Designer watermarked and non-commercial DataCamp against no watermarks and commercial Aivora; Playground
+  "approximately 100 images per day" Aivora against "10 edits per 3-hour window" DataCamp), so none of these numbers is safe to rely on. Ours: our pictures come from Higgsfield's unlimited window to Jan 13 2027; after it, the only free route here with a stated commercial licence is open weights: FLUX.1 Schnell and FLUX.2 Klein 4B are "Apache 2.0" (DataCamp), but they must run on our own or a rented machine, not on a free website. [DataCamp](https://www.datacamp.com/blog/best-free-ai-image-generators),
+  [WP Tavern](https://wptavern.com/author/Top-10-Best-Free-AI-Image-Generators-in-2026),
+  [Aivora AI](https://aivoraai.github.io/blog/best-free-ai-image-generators-2026.html),
+  [dev.to](https://dev.to/dylan_huang_2686f6cef827a/7-best-free-ai-image-generators-in-2026-tested-compared-17p1),
+  [WPS](https://www.wps.com/blog/best-free-ai-image-generators-you-should-try/)
+- Next candidates still unread: lightning rod, Fresnel lens, pacemaker, X-rays (the dentist's apron), zoom lens, eraser, stapler, snorkel, lifeboat, water
+  filter jug, 3D printer; read this hour: stethoscope, ultrasound gel, carbon monoxide alarm, life jacket, hearing-aid whistle. Gaps to close for (1)-(3):
+  one acoustics page for the stethoscope tube, one second page for air reflecting sound (a medical-physics or radiology page), one page on why a smoke
+  alarm is not a CO alarm, and the Saudi Civil Defense camping advice (arabnews.com, which the agent could not fetch).
