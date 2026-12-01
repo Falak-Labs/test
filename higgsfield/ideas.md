@@ -12904,3 +12904,210 @@ Checked, nothing new
 - Searches for December 2026 trends gave Made on YouTube, vidIQ, AIR Media-Tech's "13 types of Shorts", Anijam, Epidemic
   Sound, Podcastvideos, TikTok Next and Kapwing pages, the same family as the earlier entries; WebSearch returns titles
   only, and the pages that named a date were Sep 2026 or older.
+
+## 2026-11-30 22:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule. All three were on the 21:00 entry's "next candidates" list, which was
+from memory; none has a hit in LINEUP.md, episodes.yml or NIGHT_NOTES.md. Nine web-fetch agents read 44 of 51 pages; the
+seven misses: three Wikipedia pages refused (E Ink, Electronic paper, Fenestron), one Wikipedia redirect not followed, an
+NCBI page that was a captcha, the CPSC 1995 news release and one SFDA page (client errors)). Pick by strength: the medicine
+cap has the most checkable numbers and the only Saudi source, the helicopter has the best picture, the e-reader the cleanest
+mechanism.
+- Child-resistant cap, "Why can't a toddler open the medicine bottle?" (the home; Gulf: the one Saudi page, SFDA's, holds no
+  Saudi poisoning figure). The law: the Poison Prevention Packaging Act, "Enacted in 1970", "requires a number of household
+  substances to be packaged in child-resistant packaging" (CPSC); "a law passed in 1970 to help protect children under 5
+  years old from being poisoned by household chemicals or medicines", and "Child poisoning deaths have decreased by more
+  than 80% since 1970 because of the PPPA" (CPSC brochure, code 385-112018; US, CPSC's own claim, no year printed). The
+  test (CPSC FAQ; 16 CFR 1700.20): groups of 50 children aged 42 to 51 months (30% 42-44, 40% 45-48, 30% 49-51, so about
+  3.5 to 4.25 years by our conversion); "at least 85% of tested children must not be able to open the package during the
+  first 5 minutes" and "at least 80% ... during the full 10 minutes"; adults must open it too: "at least 90% of adults must
+  be able to open a package within 5 minutes" and re-close a second one within 1 minute (a panel of 100 older adults, the
+  largest group aged 60-70, and one of 100 adults aged 18-45). How it opens: "push down and turn the cap" (Hall of Fame).
+  Origin: Dr Henri J. Breault, a Canadian paediatrician and director of the poison control centre in Windsor, Ontario,
+  "faced daily cases of children poisoned by medicines", "especially the aspirin bottles which could be easily opened"
+  (Canadian Medical Hall of Fame); Mental Floss quotes him: "I am tired of pumping children's stomachs when they're taking
+  pills that they shouldn't be having!" The "Palm N' Turn" cap was patented in 1967; his poison association ran a design
+  contest ("over 200 submissions", US$1500 prize money raised: BMJ Injury Prevention commentary by Milton Tenenbein); the
+  Hall of Fame says that afterwards "the incidence of child poisoning quickly dropped by 91%" in the Windsor area. Saudi
+  Arabia: SFDA, "Child Resistant Packaging requirements" v1.0 (DS-G-089-V01/230518), issued 6 Aug 2023, effective 6 Feb
+  2025 (18 months): oral medicines in a re-closable pack that hold a listed substance (the list names paracetamol "all
+  solid dosage forms and liquid preparations", aspirin, iron compounds, fluoride salts, opioids, antibiotics, nicotine,
+  camphor and some essential oils); hospital use and "bulk medicine pack" are out; the cap must be "plastic material only",
+  "Remain fit for its purpose until the expiry date" and "Retain its child-resistant properties for the expected number of
+  openings"; it names no ISO or GSO standard (its references are Australia's TGA 2018 rules and the US regulations Part
+  1700); it says "child-resistant" should not be equated with "child-proof"; and "SFDA recommends that all drugs,
+  irrespective of the type of packaging, be stored safely out of reach and sight of children".
+  Care: never script "child-proof": CPSC "The special packaging is child resistant, not childproof, and your child may be
+  able to open the container", and SFDA says the same. The test only measures minutes (a pass is 85% failing for 5
+  minutes), so no line may say "a toddler can't open it". The 91% is one area (Windsor), from the Hall of Fame and its
+  biography PDF, with no source for it (Mental Floss repeats it as "local"); the 80% is CPSC's US claim, not a Saudi one.
+  The pages disagree on who patented the cap (Hall of Fame and the BMJ commentary: the designer Peter Hedgewick, whose
+  entry won the contest; Mental Floss: Breault "invented and patented a device"), on the year his group began (1962 or
+  1964) and on the scale of the problem (Mental Floss "100,000 annual cases ... at least 100 kids each year" for Canada;
+  Hall of Fame "some 1,000 cases and at least 1 death each year in Windsor"): say "a doctor's contest", name no one unless
+  a line needs it. No page says why two moves beat a toddler. The reason for the 1995 "easy open" rule is not read (CPSC's
+  release failed to load; the CFR only cites 60 FR 37735, Jul 22 1995; CPSC's Act page says one non-complying size may be
+  sold "for the sake of the elderly and handicapped"), so do not script arthritis or caps left off. The US poison line
+  (1-800-222-1222) and "85,000 children to emergency departments ... 31 deaths" (an average, US, no year) are not for a
+  Saudi viewer: get the Saudi poison-centre number and figures from a Saudi source. SFDA's page does not say whether it is
+  a law ("requirements", "must", "shall come into effect after a period of 18 months"). Picture: a cartoon cap, hands only,
+  no child at a bottle, no real medicine named.
+  Build-It use (ours): hook "A medicine cap that a three-year-old can't open but you can."; break1 children open ordinary
+  bottles and swallow what is inside (a doctor's daily cases; aspirin bottles that opened too easily); fix, a cap you must
+  push down and turn at the same time; break, a cap that stops everybody is useless, so adults must open it too; fix, the
+  test: children of about 3.5 to 4.25 years get 5 minutes and at least 85% must fail, grown-ups get 5 minutes and at least
+  90% must succeed; break, a cap only helps where it is used; fix, 1970: the US makes it a rule for a list of medicines and
+  household chemicals, and Saudi Arabia's SFDA rule applies from 6 Feb 2025 (paracetamol, aspirin, iron ...); break, "child-
+  resistant" is not "child-proof": a cap left loose, or a bottle left in a handbag, does nothing; fix, close it every time,
+  keep it out of reach and sight, in a cabinet with a lock or latch; reveal, the cap buys minutes, the lock is you; stat
+  "85% FAIL FOR 5 MINUTES" (or "OVER 80%" with "US" in the line); tag, a grown man losing a fight with a cap while the cat
+  watches.
+  [CPSC, the Act](https://cpsc.gov/Poison-Prevention-Packaging-Act),
+  [CPSC FAQ](https://www.cpsc.gov/Regulations-Laws--Standards/Statutes/Poison-Prevention-Packaging-Act/PPPA-FAQ),
+  [16 CFR 1700.20](https://www.law.cornell.edu/cfr/text/16/1700.20),
+  [CPSC brochure](https://cpsc.gov/s3fs-public/PPPA%20Brochure%20385-112018-FINAL_0.PDF),
+  [Canadian Medical Hall of Fame](https://www.cdnmedhall.ca/laureates/henribreault),
+  [Hall of Fame biography PDF](https://www.cdnmedhall.ca/sites/default/files/2021-07/Breault_biography_resource.pdf),
+  [Mental Floss, Feb 14 2014](https://mentalfloss.com/article/54410/surprising-origins-child-proof-lids),
+  [BMJ Injury Prevention commentary](https://injuryprevention.bmj.com/content/early/2017/10/26/injuryprev-2017-042577.full.pdf),
+  [SFDA, Aug 6 2023](https://www.sfda.gov.sa/sites/default/files/2023-08/Child%20Resistant%20Packaging.pdf)
+- Helicopter tail rotor, "Why does a helicopter have a little propeller on its tail?" (air; Gulf: no page read mentions the
+  Gulf). Physics (FAA Helicopter Flying Handbook, ch. 3, p. 3-4): "Newton's Third Law ... for every action there is an equal
+  and opposite reaction. This law applies to the helicopter fuselage and its rotation in the opposite direction of the main
+  rotor blades unless counteracted and controlled", and "To make flight possible and to compensate for this torque, most
+  helicopter designs incorporate an antitorque rotor or tail rotor." Pedals (p. 3-5): "applying right pedal causes the nose
+  of the helicopter to yaw right and the tail to swing to the left" (left pedal the reverse); "the tail rotor thrust
+  approximately equals the torque of the main rotor during cruise flight, so the helicopter maintains a constant heading in
+  level flight"; "Helicopters that are designed with tandem rotors do not have an antitorque rotor." Power: "About 10% of the
+  engine power goes to the tail rotor" (Wikipedia, "Tail rotor", citing a 2013 page; the only page with a figure). History:
+  the VS-300, designed by Igor Sikorsky and built at Stratford, Connecticut, first rose on its tether on September 14 1939
+  (ASME, Lockheed Martin, Sikorsky Archives and Connecticut History agree) and first flew free on May 13 1940 (Sikorsky
+  Archives, Connecticut History); Sikorsky Archives: it began with "a 40-inch single blade tail rotor", went through forms
+  with small rotors on outriggers for pitch and roll ("Their attempts to fly forward resulted in severe vibration and loss of
+  control"), and ended in its "single main rotor and single anti-torque tail rotor final configuration"; ASME: it "pioneered
+  the single main rotor concept that became the predominant helicopter configuration throughout the world"; Wikipedia: Sikorsky
+  "designed and perfected" that layout. Other answers: Fenestron, a fan inside a ring in the tail fin, "invented by Paul Fabre
+  and René Mouille", first flown on 12 April 1968 on the second prototype of the Gazelle (Airbus: "On the 12th of April 1968, the first Fenestron ... took to the skies"), made "to provide additional safeguards for
+  workers on the ground" and against wires (Airbus, Apr 12 2018; AIN, Apr 12 2018; Airbus story, 2022); NOTAR, no tail rotor:
+  air along the tail boom "utilizing the Coandă effect", first flown on a Hughes OH-6A on December 17 1981, the production
+  NOTAR 520N on May 1 1990 (Wikipedia, "NOTAR"). Dangers: "Tail rotor strikes against trees, power lines, and other obstructions
+  are one of the most common causes of helicopter crashes" (Aerospaceweb, Jan 23 2005); tail rotors "are painted with stripes
+  of alternating colors" (Wikipedia); losing the tail rotor "does not necessarily result in a fatal crash" (Wikipedia: near the
+  ground the pilot may land, in cruise a running landing); Airbus's safety notice says loss of tail-rotor effectiveness "can be
+  seen on any single rotor helicopter, regardless of the anti-torque design" (rev. 0, 2020-09-15).
+  Care: "about 10%" is one page (say "a tenth" only if a line needs it); ASME says "America's first practical helicopter"
+  and Connecticut History "the world's first": do not script "world's first"; the tethered hop is "a few seconds" (Lockheed,
+  Connecticut History) or "approximately 10 seconds" (Sikorsky Archives): give no length; the VS-300 went through four forms
+  (Sikorsky Archives), so say "in its final form" before saying it had one main rotor and one tail rotor; no page says where the "whop whop" comes from, and two say the tail
+  rotor makes much of the noise (NOTAR page: "tail rotors on helicopters produce much of the aircraft's sound"; Aerospaceweb:
+  "the majority of the noise generated by a helicopter tends to come from the tail rotor"): leave the sound out; Airbus pages
+  are the maker's own ("safety-enhancing", "sound-reducing"; no noise or accident figure; "1.5 million flight hours" of US
+  Coast Guard aircraft is hours, not a safety record); the first production Fenestron helicopter is not stated (Airbus: "first
+  certified on the Gazelle in 1972", the first single-engine Dauphin prototype flew in June 1972) and the blade count differs
+  (Aerospaceweb "eight to thirteen", PilotTeacher "8-18"; Airbus's 11-blade trial on a Puma was dropped as it "required too much
+  power"); the Airbus 2022 story's body says 1 July 2022 but its metadata says 2026-08-10; the Aerospaceweb page is from 2005;
+  the Wikipedia "Tail rotor" page carries an "article needs" banner, so quote the FAA first. Picture: a cartoon helicopter, no
+  maker's name or logo.
+  Build-It use (ours): hook "A helicopter's body would spin the other way if it were not for the little propeller on its
+  tail."; break1 the big rotor turns one way and pushes the body the other way (equal and opposite); fix, a small rotor on the
+  tail pushes the tail sideways; break, how does the pilot turn the nose; fix, the pedals change the tail rotor's push (right
+  pedal swings the tail left and points the nose right); break, the tail rotor sits in the open next to ground crew, trees and
+  wires; fix, stripes painted on it, and a fan inside a ring in the tail fin (first flown 12 April 1968); break, even so it
+  takes engine power and makes noise; fix, no tail rotor at all: air blown along the tail boom bends around it (first flown 17
+  December 1981), or two big rotors that turn opposite ways cancel each other; reveal, the VS-300 rose on its tether on 14
+  September 1939 and flew free on 13 May 1940, and one big rotor plus a small one on the tail is still the usual shape; stat
+  "14 SEPTEMBER 1939"; tag, a man on a swivel chair throws a ball and spins the other way (the same law, no brand).
+  [FAA, Helicopter Flying Handbook ch. 3](https://www.faa.gov/sites/faa.gov/files/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook/hfh_ch03.pdf),
+  [Wikipedia, Tail rotor](https://en.wikipedia.org/wiki/Tail_rotor),
+  [Wikipedia, NOTAR](https://en.wikipedia.org/wiki/NOTAR),
+  [Aerospaceweb, Jan 23 2005](https://aerospaceweb.org/question/helicopters/q0212a.shtml),
+  [PilotTeacher](https://pilotteacher.com/helicopter-tail-rotors-the-different-types-explained/),
+  [Airbus safety notice, rev. 0](https://www.airbus.com/sites/g/files/jlcbta136/files/2021-10/IN-3540-00-Rev0-EN.pdf),
+  [ASME landmark](https://www.asme.org/about-asme/who-we-are/engineering-history/landmarks/95-sikorsky-vs-300-helicopter),
+  [Lockheed Martin, Sep 12 2014](https://news.lockheedmartin.com/2014-09-12-Igor-Sikorsky-s-VS-300-Helicopter-Transformed-Aviation-75-Years-Ago),
+  [Sikorsky Archives](https://sikorskyarchives.com/vs-300-helicopter-design/),
+  [Connecticut History](https://connecticuthistory.org/worlds-first-helicopter-today-in-history/),
+  [AIN, Apr 12 2018](https://ainonline.com/aviation-news/business-aviation/2018-04-12/fenestron-turns-50),
+  [Airbus, Apr 12 2018](https://www.airbus.com/en/newsroom/press-releases/2018-04-50th-anniversary-of-the-trademark-fenestron),
+  [Airbus story, 2022](https://www.airbus.com/en/newsroom/stories/2022-07-safety-innovation-2-the-fenestron)
+- E-ink reader, "Why can you read an e-reader in the sun?" (gadgets; Gulf: no page read mentions the Gulf; the question is
+  the sun). The screen: capsules "roughly the diameter of a human hair" (Interesting Engineering, Oct 4 2026), "smaller than the
+  width of a human hair" (The World, 2016; Science Friday, May 10 2016), "about the width of a human hair" (IEEE Spectrum, Jan 22
+  2022); inside, "positively charged white particles and negatively charged black particles suspended in oil" (Science
+  Friday), black is carbon black and white is titanium dioxide (The World); "Apply one polarity and the white particles move
+  toward the top of a capsule. Reverse the field and the black particles move upward instead. What the viewer sees therefore
+  depends on which particles are positioned at the surface." (Interesting Engineering); a change "typically takes less than half
+  a second" and "When the field stops, the particles stop in their tracks", which makes greys (IEEE Spectrum). Sun: "Instead of
+  producing the light you see, it uses ambient light." (Interesting Engineering); "There is no backlighting." (USC Illumin);
+  e-paper is "easy on the eyes, even outdoors and in bright sunlight, where other portable displays became unreadable", and
+  reflective displays are "enhanced rather than washed out by bright sunlight" (IEEE Spectrum). Power: "Once the pigment particles
+  move into position, they can stay there without continuously applying power." (Interesting Engineering); "the devices draw
+  power only when the text or image is changed." (USC Illumin); "requires no power to maintain the image" (MIT Technology Review,
+  Dec 21 2009); "It could go weeks between charges while mobiles equipped with other displays barely made it through a day."
+  (IEEE Spectrum). Weak points (MakeUseOf, 2016, updated Jan 2023): "the screen flashes completely black, then white" and ghosting
+  is "usually fixed by a full-page refresh"; "unsuitable for playing animations and videos"; the first Kindle had "four grayscale
+  levels", later ones "16". History: Joseph Jacobson, an MIT Media Lab professor, and his students Barrett Comiskey (then an
+  undergraduate) and JD Albert; the first proof came on "January 23, 1997" in a "windowless basement laboratory" (Science
+  Friday); E Ink Corporation, "Year Founded: 1997", Cambridge, MA (MIT Technology Review, 2009); a 1998 Nature paper (Interesting
+  Engineering); "a Japanese product from Sony in 2004" was the first e-reader to use it (The World; MakeUseOf: Sony's Librie, Japan
+  only), the first Kindle 2007 (The World, USC, MakeUseOf "late 2007"); Science Friday: success came "about a decade after the
+  team first developed the concept". Colour: until 2010 "images could appear only in black and white"; the first colour product,
+  Triton (2010), used a colour filter that cut resolution from 300 to 100 pixels per inch (IEEE Spectrum).
+  Care: two Wikipedia pages (E Ink, Electronic paper) could not be read. A reader comment under the IEEE piece says the MIT claim
+  "is just plain false" and credits Nicholas Sheridon at Xerox PARC in the late 1960s or early 1970s: not verified, so say "the
+  ink in today's readers began at MIT in 1997", never "the first electronic paper". The capsule width is "about a hair" (three
+  wordings); no page gives a micrometre size or a unit for the "-15, 0, or 15" drive levels (IEEE), so say no volts. Battery:
+  "weeks" only (MakeUseOf's "up to one month" and "around two weeks" with the light, and USC's unclear "four-hour charge", are
+  loose); company-only numbers stay out ("120 milliseconds", "40 percent less power", "300 pixels per inch"). USC (2011) says
+  colour uses a filter and Interesting Engineering says the newer Advanced Color uses coloured particles: both exist (IEEE explains
+  both), so give no one-line colour story. USC's "little touch screen capability" is from 2011. "Kindle" is Amazon's name: show a
+  generic reader, no logo, and keep "Kindle" only as the word people search.
+  Build-It use (ours): hook "You can read an e-reader in the sun, where your phone screen fades out."; break1 a screen that makes
+  its own light is washed out by sunlight; fix, a screen that makes no light and reflects the room's light like paper; break, how
+  do you turn a spot black or white with electricity and no light; fix, tiny capsules, each about as wide as a hair, with black and
+  white particles of opposite charge in clear oil, and a field that pulls the white or the black to the top; break, a screen that
+  draws power all the time drains a battery in a day; fix, the particles stay where they were put, so power is used only when the
+  page changes and a charge lasts weeks; break, a page turn flashes black then white and old words can ghost; fix, that flash is the
+  full-page refresh that cleans the ghosts; reveal, a page made of millions of tiny black and white balls; stat "WEEKS ON ONE
+  CHARGE"; tag, a man on a beach turns his phone toward the sun like a sunflower while his friend reads on an e-reader.
+  [Interesting Engineering, Oct 4 2026](https://interestingengineering.com/science/how-do-e-ink-displays-work),
+  [USC Illumin](https://illumin.usc.edu/?p=2726),
+  [The World, 2016](https://theworld.org/stories/2016-05-18/how-kindles-e-ink-system-works),
+  [MakeUseOf](https://www.makeuseof.com/tag/e-ink-works-every-ebook-fan-needs/),
+  [Science Friday, May 10 2016](https://www.sciencefriday.com/articles/how-electronic-ink-was-invented/),
+  [IEEE Spectrum, Jan 22 2022](https://spectrum.ieee.org/how-e-ink-developed-full-color-epaper),
+  [MIT Technology Review, Dec 21 2009](https://www.technologyreview.com/2009/12/21/207264/e-ink/amp/)
+- Next candidates (nothing read: the stories are from memory, check each before use). A scan of about 70 more everyday words
+  at 22:00 PT found zero hits in LINEUP.md, episodes.yml, NIGHT_NOTES.md and these notes for: satellite dish (why it is curved;
+  a common rooftop sight across the region, from memory), wireless charging, life jacket (why it turns you face up), spark plug,
+  the ring pull on a drink can, zoom lens, eraser, stapler, snorkel, lifeboat. Still unread from the 21:00 list: contact lenses,
+  Post-it, Band-Aid, lightning rod, Fresnel lens, pacemaker, espresso machine, X-rays and ultrasound, stethoscope.
+
+Trends (new only)
+- Length: vidIQ's Shorts-algorithm post (published Dec 29 2025, updated Oct 9 2026; a vendor blog) says "Shorts that are either 13
+  or 60 seconds long tend to perform best", credited to Nate Black's analysis of "35 billion Shorts views" (named; no dataset or
+  method on the page). New to these notes. Our builds run about 63-73 s (v4: English 180-205 words at about 2.9 words a second,
+  Arabic 122-138 words at about 1.9). One test, not a rule (one creator's data): cut one English build to about 170 words (about
+  59 s) and compare its retention with a normal one. [vidIQ](https://vidiq.com/blog/post/youtube-shorts-algorithm/)
+
+Checked, nothing new
+- Higgsfield's Unlimited pages, re-read (one agent, 7 pages, all loaded). The Jul 28 "Unlimited MCP" post says unlimited works
+  inside Claude and ChatGPT (a free trial "until July 31"), but the Jul 27 post says the unlimited models are "not included on
+  MCP", the Jul 22 post says MCP generations "always deduct credits", and the Oct 30 "7-Day Unlimited Bonus" "does not apply to
+  generations through MCP": the newest word is that MCP costs credits, the owner's Nov 23 check agrees, so the rule stands (never
+  the connector's generate tools). No window after Oct 30: that bonus has no start or end date ("available for a limited time");
+  the real dates are under Manage Account > Subscription > "Active unlimited models" (a chat with Chrome should read it; never
+  activate an offer from a run). Pattern for the owner's weekly look: Higgsfield has run a new time-limited unlimited window every
+  one to three weeks (a 30-day Seedance sale closed Jul 12 with access to Jul 17; a 24-hour free day Jul 21; "Seedance 4K 11 days"
+  Aug 2; Wan 3.0 for 7 days in mid-October; the 7-day bonus Oct 30; the 11.11 bonus; the owner's 14-day Seedance 2.5 that ended
+  Nov 28), so another may come before Jan 13 (a guess from the pattern, not an announcement). [Unlimited MCP, Jul 28 2026](https://higgsfield.ai/blog/unlimited-mcp),
+  [New Unlimited, Jul 27 2026](https://higgsfield.ai/blog/new-unlimited-more-models),
+  [All Unlimited explained, Jul 22 2026](https://higgsfield.ai/blog/higgsfield-all-unlimited-explained),
+  [7-Day Unlimited Bonus, Oct 30 2026](https://higgsfield.ai/blog/higgsfield-7-day-unlimited-bonus),
+  [Plan change, Jul 7 2026](https://geo.higgsfield.ai/blog/higgsfield-unlimited-plan-change)
+- Short-video "hook" and retention pages (dev.to, OpusClip Nov 11 2025, Aibrify Apr 22 2026, LBB, vidIQ): no page gives a sourced
+  first-3-second, swipe-away, completion or best-length figure for educational videos; the "30-50% drop in seconds 1-3", "25-40
+  seconds works" for educational lists, "70% already swiped away" and the like are unsourced, and four of the five are vendor
+  blogs. LBB's "Edu-tainment" piece sorts formats into how-to, explainer, myth-bust, mistakes and comparison ("format often
+  explains performance better than topic", unsourced): our cover questions are already explainers; a myth-bust cover ("Do birds
+  ... ?") is a test. Nothing in them is a 2026 platform change. No new free source of footage or pictures turned up this hour.
