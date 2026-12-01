@@ -3518,3 +3518,90 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   19:00Z, 121 21:30Z), so post.yml puts 126-129 on Buffer before their Dec 2 slots (it adds in due-time order, so the new
   builds come after them); read state/buffer-quota.json first and, under 10 English requests, do not dispatch anything and
   say so at the top of the owner message.
+
+## Dec 1 2026 (midday run, 11:23 PT): 130 the halo, 131 Velcro, 132 manhole covers (STYLE v4, Saudi-dialect Arabic; post Thu Dec 3 PT morning)
+- TODAY Tue Dec 1 PT (`TZ=America/Los_Angeles date`), TOMORROW Wed Dec 2 PT is full (124-129: the midday run of Nov 30
+  took its first three slots, the evening run its last three), so 130-132 take Thursday's first three slots, as the
+  evening run of Nov 30 set out: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 3), AR Instagram 00:00 /
+  03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z; 6 h after
+  129's 18:30 PT Wed). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push. YouTube
+  verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the evening run of Dec 1, builds 133-135; 132's line 10 promises 133, a parachute with a hole in the
+  top): Thu Dec 3 PT EN 13:30 / 16:00 / 18:30 (21:30Z / 00:00Z / 02:30Z Dec 4), AR Instagram 09:00 / 12:00 / 15:00
+  (17:00Z / 20:00Z / 23:00Z), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z / 02:30Z Dec 4).
+- Step 0, the habit again: a tools.yml status was dispatched at 19:28Z (11:28 PT, run 46726615351) although the rule of
+  Nov 29 10:05 says the midday run reads no Buffer. Cancelling it was refused by this session's permission check, so it
+  ran to the end (19:31Z). It cost nothing this time: "en: not read: 14 Buffer API requests left in this 30-day window
+  (under 20)" and "ar: not read: 0 left", so it only rewrote state/status.md (cc0ec9e) and every Buffer row says "not
+  re-read". DO NOT DISPATCH STATUS FROM THE MIDDAY RUN: read state/buffer-quota.json and the state files only. By the
+  state files the English Instagram + TikTok of 118-125 are scheduled at their slots; nothing requeued. yt_desk check:
+  nothing overdue.
+- Pages: retired 112-114 (English sent, Arabic due Nov 30 and not requeueable before Dec 10, Studio uploads in the
+  ledger): media/ about 1.1 GB -> 1.01 GB, 1.08 GB with 130-132. The retirement commit (4233114) carried [skip ci]. Next:
+  115-117. Pages run 46744273153 on 2bdfb97 (all three produce commits) succeeded at 21:07Z.
+- LINEUP: 130-132 taken (pushed first, 287fa92); 142 the stethoscope, 143 the cold gel at a baby scan, 144 the carbon
+  monoxide alarm and 145 why a hearing aid whistles appended from higgsfield/ideas.md, with the runner's second pass of
+  12:16 PT (91ee838: the tube carries sound and keeps the room out and never "amplifies", the air figure "almost 99%",
+  why a smoke alarm is not a carbon monoxide alarm, six Saudi pages, a correction on the hearing aid): thirteen entries
+  ahead (133-145).
+- Scripts: EN 191 / 190 / 204 words (reading grade 3.4 / 3.5 / 3.7), AR 133 / 131 / 138 words (white Saudi dialect);
+  check_plain OK; check_hook passes (EN hooks 3.9 / 3.3 / 3.4 s, the problem told by 7.8 / 6.6 / 7.1 s; AR hooks 3.9 /
+  3.8 / 3.8 s, by 7.0 / 8.3 / 7.3 s). A comma inside line 1 counts as two pictures (as on Nov 30): none left.
+- Voices (one voice run per kit at 19:48-19:50Z, first takes all kept, no remakes): halo EN 63.47 s / AR 66.83 s, velcro
+  EN 64.52 / AR 71.14, manhole EN 66.34 / AR 71.32. ElevenLabs characters asked: EN 939 + 942 + 1,019, AR 710 + 741 +
+  744. Whisper small on the English voices: number formats only in halo (5/191: "1", "twelve", "five", "seven") and
+  manhole (3/204: "we're", "60"), and in velcro "onto" and "Georges" (the engineer's first name as the voice says it; the
+  captions spell George); check_ar_voice: no weak lines (the digit line 12 of velcro and manhole at 18%).
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean, save/restore balanced in both
+  languages, covers inside the grid crop; EN "FORMULA 1 HALO", "VELCRO", "MANHOLE COVER"; AR "حلقة حماية الفورمولا",
+  "الفيلكرو", "غطاء منهول"):
+  - halo.py (cockpit, build, press, escape, bahrain, kitchen; sources Formula 1 / FIA "How to make an F1 halo" and "halo
+    strong enough to hold a bus", Autocar and ESPN on Bahrain 2020): `f1_front()` a made-up blue car from the front with
+    an orange helmet, `halo()` (hoop, three arms, numbered bolts, a glow when a hit spreads through the car), `bus()`,
+    `dial()` (the 12-tonne press gauge), `flag()`; the Bahrain set weighs the hoop (7 KG) and a steel barrier parts.
+  - velcro.py (walk, strip, cotton, peel, shoe, patent, library; sources Lemelson-MIT, APS News, WIPO, History.com):
+    `hook()`, `loop()`, `band()`, `pair()` (two strips with a peel angle `ang`, a front that travels along them, wear),
+    `burr()`, `dog()`, `fur_patch()`, `sneaker()`, `lens_open()` / `lens_close()`, `wire_flag()`. The hook goes dog ->
+    burrs -> a lens on one burr; the patent set ends velours + crochet = VELCRO.
+  - manhole.py (top, roll, cut, grip, tape): `round_lid()` / `square_lid()` with a thickness that shows when they tilt,
+    `round_hole()` / `square_hole()`, `slab()` (sag, crack), `truck()`, `balance()` (a lid against a man), `tire()`,
+    `shoe()`, `tread()`. The truck is one model: `self.hits[key] = (time the front wheel hits the lid, speed in px/s)`, the
+    rear wheels follow 310 and 410 px later, and `wheel_times(key)` feeds the lid's dip, the shakes and the clunk
+    sounds, so picture, shake and sound agree.
+  - Lessons: (1) Arabic anchors match as SUBSTRINGS of the normalized text, and the normalization drops diacritics: write
+    keys without shadda or tashkeel and keep a key from sitting inside another word (as on Nov 30). English anchors match
+    the START of the spoken word. (2) Chips and badges follow the order the words are spoken: where the Arabic puts them
+    in another order than the English, sort the chips by their spoken time (halo AR). (3) A flat disc must not take an
+    off-centre radial highlight: the first manhole lid read like a disco ball; `lid_face` now has a gentle gradient (a
+    flat plate, not a ball). (4) Velcro's peel: the band's angle falls as the peel moves on, the peeled strip leaves to
+    the left, and the flat band is skipped once the front has passed the strip's end (xa >= x1 + 30). (5) Contact
+    sheets caught a badge sitting on the halo's kitchen cabinet (moved to y 930) and a scale label (HEAVY -> KG).
+    (6) The status dispatch by habit, again (see Step 0).
+- Produce (one slug per run, all three dispatched at 20:31Z on 06c92f6; halo run 46738731445, collect c71c85a 20:57Z;
+  manhole 46738760521, collect 7da2cca 20:58Z; velcro 46738747280, collect 2bdfb97 21:01Z): halo EN 66.57 s / AR 69.93 s,
+  velcro EN 67.63 / AR 74.23, manhole EN 69.43 / AR 74.43; all -14.0 LUFS, peaks -2.0 to -2.2 dBFS, covers true; 11.3 /
+  11.4, 12.4 / 12.9, 11.8 / 12.0 MB. QA sheets and covers looked at in both languages (the right picture under every
+  beat). Whisper small on the English mixes: halo 5/191 (line 3 "as strong as steel" heard "a strongest steel" under the
+  music, right in the voice alone and in the caption), velcro 1/190 (the engineer's name), manhole 3/204 (number formats).
+- Posts (90b00ad, pushed 21:33:09Z WITHOUT [skip ci], after Pages run 46744273153 on 2bdfb97 (21:07Z) and the Pages run on
+  9bbc3e5 had succeeded and 121's 21:30Z slot had passed; state/buffer-quota.json read first: English 14 left, Arabic 0):
+  posts/ep130-halo.yml, ep131-velcro.yml, ep132-manhole.yml, each `date: 2026-12-03`, `hold: [en.youtube, ar.youtube,
+  ar.instagram, ar.tiktok]`, `studio: 1`; EN at 14:00Z / 16:30Z / 19:00Z, AR at.default 08:00Z / 11:00Z / 14:00Z, at.tiktok
+  08:30Z / 11:30Z / 14:30Z; titles "Why Do F1 Cars Have a Halo Over the Driver's Head? 🏎️", "How Does Velcro Hold So Tight
+  Yet Open So Easily? 🐕", "Why Are Manhole Covers Round? ⭕"; `next:` halo -> Velcro -> manhole -> "a parachute with a
+  hole in the top 🪂" (133); capcheck.py: all 18 captions OK.
+  RESULT (Post episodes run 46750118053, job 143010575719, 21:33-21:39Z, state commit 0aab9e1): English Instagram + TikTok
+  SCHEDULED for 126 (Dec 2 19:00Z), 127 (21:30Z), 128 (Dec 3 00:00Z), 129 (02:30Z) and 130 (Dec 3 14:00Z). 131 and 132 English
+  WAIT ("10 posts already queued on this channel (Buffer's limit); a later run adds it"; state/ep131-132.json have no
+  targets). **English allowance after the run: 2** (12 requests: 2 channel reads + 10 targets; resets Dec 10 06:33Z), Arabic
+  0 (frees Dec 10 08:15Z). Arabic Instagram + TikTok and every YouTube target stay on hold. The check-in
+  trig_01DXJ6XDutesstHDGj6Wz8hh (06:30Z Dec 2) now finds 126-130 scheduled and has nothing to add; no new check-in.
+  WHAT THIS MEANS: (1) Buffer takes no more English Instagram/TikTok posts (131, 132, 133 and on, the show's sm11) before
+  Dec 10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/
+  and posts/); he is told in the message. (2) post.py opens each language's account (about 2 requests) on EVERY run, so a
+  posting run with 2 left only spends them on channel reads; and once 126's slot passes (Dec 2 19:00Z) a queue place is
+  free, so a run would try 131/132, get "allowance used up" and count one of their 3 tries. (3) THE EVENING RUN OF DEC 1
+  (133-135) finds English at 2 (under 10): push its posts with [skip ci] (no posting run), dispatch nothing, and say so at
+  the top of the owner message. (4) When English requests are back: move the `at:` of the waiting posts to free future
+  slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so several posts would go out together and the
+  `next:` chain would be out of order).
