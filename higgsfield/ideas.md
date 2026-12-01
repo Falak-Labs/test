@@ -13586,3 +13586,141 @@ Checked, nothing new
   average view duration "roughly 16 seconds", "more than 61%" of organic views from the Shorts feed) are here already.
 - A Higgsfield Cyber Monday search (standard mode) returned the mydealz, dio.me, demandsage and Higgsfield blog pages that are here
   already: no new free or unlimited window.
+
+## 2026-12-01 02:00 PT (hourly runner, cloud run)
+
+Builds (one new everyday idea for v4's TOPICS rule. "Satellite dish" was only a name on the Nov 30 22:00 zero-hit list; a grep at
+01:53 PT found no build for it in LINEUP.md (its only "satellite" lines are builds 126 and 128), NIGHT_NOTES.md or episodes.yml.
+One web-fetch agent read 9 of 11 pages in about six minutes; the misses: Wikipedia's "Rain fade" and "Nilesat" (both
+"PROVENANCE_REQUIRED", a permission request nobody answers: do not retry them). Partial: the "Geostationary orbit" page was cut at
+about 40,000 of 64,000 characters; only Science Friday (segment of Mar 4 2022) and Viasat (Mar 23 2020) show a date. Quotes are the
+pages' words as the agent copied them.)
+- The satellite dish, "Why do all the dishes on your street point the same way?" (the roof and the family TV). The orbit:
+  "35,786 km (22,236 mi) in altitude above Earth's equator" (Wikipedia, Geostationary orbit; Science Friday rounds to "22,000
+  miles"), a lap takes "1436 minutes (one sidereal day)", "An inclination of zero ensures that the orbit remains over the equator
+  at all times", and such satellites "appear stationary in the sky, which eliminates the need for ground stations to have movable
+  antennas" (same page). So a dish is aimed once and never follows anything; that every dish in a town faces one patch of sky is
+  our reading, no page says it for a street. Who: Arthur C. Clarke's 1945 article in Wireless World (the MIT page is about him):
+  the Wikipedia page's body says "a 1945 paper entitled Extra-Terrestrial Relays..., published in Wireless World", the MIT page "a
+  1945 letter to the publication Wireless World", and Wikipedia's reference list "October 1945" and the title "Extraterrestrial
+  Relays: Can Rocket Stations Give World-wide Radio Coverage?": say "an article" and "1945". Wikipedia adds that Herman Potočnik
+  described these orbits in "1928" for space stations. The first satellite: the same page contradicts itself, its intro says
+  "launched in 1963" and its body "The first satellite placed in a geostationary orbit was Syncom 3... in 1964", with Syncom 2 in
+  "a geosynchronous orbit in 1963", an inclined one that "still required moving antennas": say Syncom 3, 1964.
+  The curve: "The parabolic shape of a dish reflects the signal to the dish's focal point" (Wikipedia, Satellite dish);
+  HowStuffWorks: the parabola "reflects the radio signal inward onto a particular point, just like a concave mirror". The
+  receiver is "Mounted on brackets at the dish's focal point" (Satellite dish); the LNB is "usually a small box suspended on one or
+  more short booms... at its focus" (Wikipedia, LNB). What it does: "a combination of low-noise amplifier, frequency mixer, local
+  oscillator and intermediate frequency (IF) amplifier": it boosts the weak signal, then moves it from "10.70-12.75 GHz" down to
+  "950-2,150 MHz" so "relatively cheap coaxial cable" can carry it ("if the signal remained at its original microwave frequency
+  it would require an expensive and impractical waveguide line"; both ranges also on Satellite dish). HowStuffWorks: it
+  "amplifies the radio signal bouncing off the dish and filters out the noise". Several satellites: "Every standard-size dish
+  enables simultaneous reception from multiple different satellite positions... by adding additional LNB"; a dish "at least 120
+  centimetres (47 in)" is needed for distant ones; home dishes are "43 cm (18 in) to 80 cm (31 in)" (Satellite dish).
+  Breaks. The Sun: "Sun outages occur before the March equinox (in February and March)" and after the September equinox for the
+  Northern Hemisphere, "affecting any specific location for less than 12 minutes a day for a few consecutive days" (Wikipedia, Sun
+  outage; Science Friday: "a maximum of 12 minutes at any given location for several days in a row"); why: "The Sun radiates
+  strongly across the entire spectrum, including the microwave frequencies", its noise "can be hundreds of times more than the
+  background noise power" (Science Friday). Rain: "Higher-frequency bands tend to be more affected by rain because the wavelength
+  itself is close in size to water molecules" and "Longer wavelengths are less susceptible to rain fade" (Viasat; it says molecules,
+  and rain fade is usually put down to the drops: confirm on a second page before a line uses it, Wikipedia's "Rain fade" was not
+  readable); "C-band signals are less prone to rain fade than Ku band signals" (Satellite dish).
+  History: "Taylor Howard of San Andreas, California, adapted an ex-military dish in 1976 and became the first person to receive
+  satellite television signals using it"; the 1979 Neiman-Marcus catalog "featured the first home satellite TV stations on sale",
+  "The dishes were nearly 20 feet (6.1 m) in diameter" (Satellite dish; no price on any page). Arab angle, thin: Arabsat has "eight
+  satellites at 3 orbital positions, 20°, 26°, and 30.5° East" (arabsat.com, the fleet page; its satellite list did not come
+  through); Nilesat unread. Not on any page read, so leave out until found: the aim angles, how exact the aim must be, why home
+  dishes are "offset" (tilted up), any Nilesat position, any homes-using-satellite-TV figure.
+  Build-It use (ours, nothing tested): hook "Every dish on your street points at the same empty patch of sky."; break1, the signal
+  left a satellite 35,786 km up and is far too weak to use; fix1, a curved dish bounces all of it to one point; break2, a weak
+  microwave signal cannot travel down a cable; fix2, the small box at that point boosts it and drops its frequency to what cheap
+  cable carries; break3, a satellite that moved would need a dish that follows it; fix3, up at 35,786 km a lap takes one day, over
+  the equator, so it hangs still and you aim once (Clarke 1945, Syncom 3 in 1964); break4, rain or the Sun drowns the signal (the
+  Sun for under 12 minutes a day, a few days twice a year); fix4, none: it passes (no rain fix is on a page read); reveal, the dish
+  is a mirror for radio waves; stat "35,786 km"; tag, a man on the roof, "left a bit... stop!", while someone shouts that the
+  picture is gone. No page read gives a channel position: name no channel.
+  [Wikipedia, Geostationary orbit](https://en.wikipedia.org/wiki/Geostationary_orbit),
+  [MIT, Arthur C. Clarke and the Global Communications Satellite](https://web.mit.edu/m-i-t/science_fiction/jenkins/jenkins_4.html),
+  [Wikipedia, Satellite dish](https://en.wikipedia.org/wiki/Satellite_dish),
+  [HowStuffWorks, Satellite TV](https://electronics.howstuffworks.com/satellite-tv6.htm),
+  [Wikipedia, LNB](https://en.wikipedia.org/wiki/Low-noise_block_downconverter),
+  [Wikipedia, Sun outage](https://en.wikipedia.org/wiki/Sun_outage),
+  [Science Friday, Mar 4 2022](https://www.sciencefriday.com/segments/solar-satellite-outages/),
+  [Viasat, Mar 23 2020](https://www.viasat.com/perspectives/corporate/2020/how-weather-can-affect-satellite-communications/),
+  [Arabsat, fleet](https://arabsat.com/the-fleet)
+- Next candidates (nothing read: from memory, check each before use). Still unread from the Nov 30 21:00 list: lightning rod,
+  Fresnel lens, pacemaker, X-rays and ultrasound (why the gel: air blocks sound), stethoscope; from the 22:00 zero-hit scan: life
+  jacket, spark plug, ring pull, zoom lens, eraser, stapler, snorkel, lifeboat; from the 00:00 second scan: hearing aid (why it
+  whistles), carbon monoxide alarm, water filter jug (activated carbon), 3D printer. Read this hour: satellite dish. Retry later:
+  the Arab angle by another route (a search returned Eutelsat's "7/8° West" and "Two Eutelsat satellites co-located ... reaching
+  95% of satellite TV homes in the region" pages, titles only, unread), the two J&J Band-Aid pages, the Scouting blog.
+
+Free sources (new only. One web-fetch agent read all 10 pages; no page gives a Strix Halo picture time. FLUX.2 klein 4B's Apache 2.0
+licence is here since the Nov 28 09:00 entry (Cloudflare Workers AI), so it is not repeated.)
+- Open-weights pictures on the owner's own computer, the picture side of the Nov 30 21:00 video lead (new to these notes:
+  "Z-Image" and "Qwen-Image" had no hit). Z-Image-Turbo (Alibaba's Tongyi lab): Apache 2.0 (invideo's licence matrix, Aug 6 2026,
+  modified Oct 5; MindStudio, Feb 13 2026: "completely free to use, modify, and deploy commercially"); 6B parameters, "fits within
+  16GB VRAM consumer devices", 8 steps, "sub-second inference latency" on a datacentre H800 (ComfyUI docs); native sizes up to
+  1536x1536 and "1024x1024 in 15 seconds or less on consumer hardware", no card named (MindStudio); the ComfyUI page says "Accurate
+  Bilingual Text Rendering", MindStudio lists "small text in images" as a limit. On the machine: a Medium post (Dec 6 2025; its
+  address says Framework Desktop) runs Z-Image-Turbo (Q8_0 GGUF) through stable-diffusion.cpp on Vulkan on a Ryzen AI Max+ 395,
+  defaults 1024x1024, 8 steps, CFG 1; the text read gives no time and no licence. No page names a 9:16 size for any model. The
+  official Tongyi-MAI model card was not read (a mirror was): read its licence line first. Out: Qwen-Image 2.1 (7B; pages of Sep 20-22 2026) is
+  under the "Qwen Research License", "FOR NON-COMMERCIAL PURPOSES ONLY" ("for research or evaluation purposes only"; commercial use
+  only by a negotiated licence, Chinese governing law; creativeainews, modified Oct 9 2026; eesel, Sep 22), its 8-step Turbo (Oct 9)
+  too; the older Qwen-Image-2512 (20B, a 40.9 GB BF16 transformer) and Edit-2511 stay Apache 2.0 and downloadable. The same invideo
+  matrix lists FLUX.2 [dev] and [klein] 9B as "FLUX Non-Commercial", Krea's K2 weights as "permissive per Krea, verify model card"
+  and Ideogram 4's weights as gated and non-commercial. Strix Halo picture speed: LTT Labs' Nov 19 2026 "RTX Spark bonus image and
+  text round" says only that the Ryzen AI Halo "will be much slower" (its times are in charts the agent could not read); AMD's SDXL
+  (18.41 s) and Flux.1-dev (77.56 s) times are in the Nov 30 21:00 entry. Verdict (ours, untested): Z-Image-Turbo is the one to try
+  on the owner's computer for covers, backgrounds and stills with no credits, no queue and no website: a chat that has the device
+  runs it once at 9:16 (720x1280 divides by 16, our pick), times it and reads the licence line on Tongyi-MAI's own card first.
+  [invideo, licence matrix](https://invideo.io/blog/open-source-image-models-licenses/),
+  [MindStudio, Feb 13 2026](https://www.mindstudio.ai/blog/what-is-z-image-turbo-qwen),
+  [ComfyUI docs, Z-Image-Turbo](https://docs.comfy.org/tutorials/image/z-image/z-image-turbo.md),
+  [Medium, Dec 6 2025](https://medium.com/@jmdevita/z-image-turbo-on-amd-ryzen-ai-max-395-local-ai-image-generation-with-vulkan-framework-desktop-b577b798b6ca),
+  [creativeainews](https://www.creativeainews.com/articles/qwen-image-2-1-research-license-commercial-use-2026/),
+  [eesel](https://www.eesel.ai/blog/qwen-image-2-1),
+  [LTT Labs, Nov 19 2026](https://www.lttlabs.com/articles/2026/11/19/rtx-spark-bonus-image-and-text-round)
+
+Pay programs (new only; Tubefilter pages, one agent, all four read)
+- YouTube Shorts Bonus Program (Tubefilter, Oct 23 2026, "Consistency is key"): a test during an "ongoing trial period", invitation
+  only by e-mail (creators cannot opt in), for select YouTube Partner Program members in the US, UK, Germany, Brazil, Japan and South
+  Korea; the creator keeps a consistent Shorts upload schedule (no number on the page) and keeps Shorts monetization on all month;
+  the bonus is "calculated based on your total valid engaged Shorts views for that month"; no amounts, no start or end date. Ours:
+  nothing to do but watch the owner's inbox; no page names a rule for a small channel, and whether our two channels are in the
+  Partner Program is not known here. [Tubefilter](https://tubefilter.com/2026/10/23/youtube-shorts-pilot-program-consistency-bonus-test/)
+- Meta's Creator Fast Track (Tubefilter, Mar 18 2026, the date from its address): at least 15 Facebook Reels in each 30-day period,
+  posted on at least 10 different days, reposts from Instagram, TikTok and YouTube count, Facebook's original-content rules apply;
+  for "established creators": $1,000 a month with 100,000 or more followers on Instagram, TikTok or YouTube, $3,000 with over one
+  million on one ("up to $3,000 a month"; the bonus "only last[s] three months"); the agent's reading of the page is that the lasting value is access to
+  Facebook Content Monetization with no follower criteria. Ours: our 60-70 s videos could be reposted to a Facebook page; whether
+  the owner has one, and what Buffer's free plan allows for Facebook, is open (not checked). [Tubefilter](https://www.tubefilter.com/2026/03/18/meta-creator-fast-track-payouts/amp/)
+- Read and left out: TikTok's Specialized Rewards Program (invite only; film and TV, automotive, education, sports; the newsletter
+  page is dated Apr 11 2025, over a year old); X's "original content rewards program" (a headline of Aug 11 2026, X only, the
+  article unread).
+
+Trends (new only: nothing in the window)
+- Five pages searched for a Shorts, TikTok or Reels algorithm change dated Oct 1 - Dec 1 2026 are all older: Mia Macnair's Substack
+  (Mar 10 2026), Vexub (Mar 20 2026, a vendor), PPC Land (Dec 2 2025), Tubefilter's algorithm tag (one headline, Dec 5 2025) and Lia
+  Haberman's newsletter (undated; its "Monday, Dec. 1st" fits 2025). One line each, none a platform source: Macnair, a creator's
+  own observation for TikTok, "you need a 70% completion rate to go viral in 2026. That's up from 50% in 2024"; PPC Land, YouTube
+  moved Shorts distribution on "September 7, 2025" from "expected watch time per impression" to "expected satisfied watch time per
+  click from impressions" (analyst Mario Joos' reading; the page says YouTube gave no official explanation); Haberman, TikTok testing a control over "how much AI content you see in your FYP"
+  in the feed (a test; it could matter for AI-narrated posts).
+- Tubefilter headlines of Nov 2026 seen on a sidebar, titles only, unread: "Google just filed a patent for a future without
+  content creators" (Nov 23); "Facebook is paying college creators to post Reels" (Nov 23; here already).
+
+Checked, nothing new
+- Free AI video lists searched again (extended mode): Fast.io, Krea, WaveSpeed, Wireflow, Vuela, Dreamina's recurring-credits page
+  and Atlas Cloud are here already; four titles are new to these notes and unread (VideoDubber, Dreamlux, JAI Portal, Imgveo).
+  "HappyHorse 1.1" (Alibaba, a June 2026 model on OpenRouter, Atlas Cloud, Artlist, Picsart and Magnific; titles only) is a
+  paid-API model with no free allowance in any title. A Higgsfield search (standard) returned the "33 days", "7-day bonus", "14
+  days", "4K 11 days", "new unlimited", plan-change and 11.11 pages again: no window after Nov 28. Year in Search 2026 is not out
+  (the results are the 2025 pages and Windows Report's title). Free stock-footage lists (Colorlib, Coverr, Wyzowl, TechRadar,
+  Swarmify, Vecteezy) and royalty-free music lists (Soundstripe, Google's Audio Library help page, vidIQ, Epidemic, Tunepocket): the
+  same pages as before; Foxi Music's "YouTube Shorts Music Licensing: Safe Use Guide (2026)" is a new title, unread.
+- Trend searches (animated explainer case studies; 3D cutaway explainers): AIR Media-Tech's kids-channel cases, Outlier Kit, TheWrap's
+  STEM column, Cholyai's Jan 20 2026 post, Anijam and AIR's "13 types of Shorts" are here already. Unread titles new to these notes:
+  b2w.tv's "12 Stunning 3D Explainer Videos and What Makes Them Work (2026)", nim.video's "Viral Trends: AI Explainers" and Tripo's
+  guide to an AI YouTube Short with a 3D background for retention (leads for a later hour; vendor pages).
