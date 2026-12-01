@@ -1,0 +1,170 @@
+{
+ "title": "Sweets",
+ "slow_take": true,
+ "word": {
+  "full": "Chocolate",
+  "parts": [
+   "Choc",
+   "late"
+  ],
+  "say": [
+   "CHOK",
+   "lit"
+  ],
+  "tts": [
+   "Chock",
+   "lit"
+  ],
+  "slow": "Chock... lit.",
+  "mean": "شوكولا",
+  "ar": {
+   "ma": "شوكليت",
+   "pa": "شوكليت"
+  }
+ },
+ "en": [
+  [
+   "Do you want some?",
+   "A",
+   "smile",
+   {}
+  ],
+  [
+   "Just a little.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "It's too sweet.",
+   "L",
+   "heart",
+   {}
+  ],
+  [
+   "I'll take two.",
+   "A",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Chocolate",
+  "mark": [
+   4,
+   5
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Chocolate fiha 3 syllabes f-lkitaba, walakin kan9olouha b-2 bess! Kifach? Bqa 7ta l-akhir!",
+    "Chocolate فيها 3 مقاطع فالكتابة، ولكن كنقولوها بـ2 غير! كيفاش؟ بقا حتى للآخر!",
+    "Chocolate has 3 syllables on paper, but we say only 2! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "شوكولا",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wach bghiti chwiya?",
+    "واش بغيتي شوية؟"
+   ],
+   [
+    "Ghir chwiya.",
+    "غير شوية."
+   ],
+   [
+    "7lou bzzaf.",
+    "حلو بزاف."
+   ],
+   [
+    "Ghadi nakhod jouj.",
+    "غادي ناخد جوج."
+   ],
+   [
+    "3tini lkis 3afak.",
+    "عطيني الكيس عافاك."
+   ]
+  ],
+  "ph5": [
+   "Can I have a bag, please?",
+   "A",
+   "hug",
+   {}
+  ],
+  "sent": {
+   "en": "I love chocolate with Moroccan tea!",
+   "hot": [
+    2
+   ],
+   "dz": "Kan7eb chocolat m3a atay!",
+   "ar": "كنحب الشوكولا مع أتاي!"
+  },
+  "ah": [
+   "شوك",
+   "ليت"
+  ],
+  "mean": "شوكولا",
+  "hookq": "كيفاش كنقراوها؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Chocolate fiha 3 maqati3 bil-kitabe, bas bin2ulha b-2 bas! Kif? Dallak la-akher!",
+    "Chocolate فيها 3 مقاطع بالكتابة، بس بنقولها بـ2 بس! كيف؟ ضلك للآخر!",
+    "Chocolate has 3 syllables on paper, but we say only 2! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "شوكولا",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bidak shwayy?",
+    "بدك شوي؟"
+   ],
+   [
+    "Bas shwayy.",
+    "بس شوي."
+   ],
+   [
+    "Ktir 7ilu.",
+    "كتير حلو."
+   ],
+   [
+    "Ra7 akhod ithnein.",
+    "رح آخذ اثنين."
+   ],
+   [
+    "Bti3tini kis law sama7t?",
+    "بتعطيني كيس لو سمحت؟"
+   ]
+  ],
+  "ph5": [
+   "Can I have a bag, please?",
+   "A",
+   "hug",
+   {}
+  ],
+  "sent": {
+   "en": "I love chocolate with Arabic coffee!",
+   "hot": [
+    2
+   ],
+   "dz": "Bi7ibb el-shokola ma3 el-qahwe el-3arabiyye!",
+   "ar": "بحب الشوكولا مع القهوة العربية!"
+  },
+  "ah": [
+   "شوك",
+   "ليت"
+  ],
+  "mean": "شوكولا",
+  "hookq": "كيف بنقرأها؟",
+  "stay": "ضلك للآخر!"
+ }
+}

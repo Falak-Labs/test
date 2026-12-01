@@ -1,0 +1,170 @@
+{
+ "title": "I don't feel well",
+ "slow_take": true,
+ "word": {
+  "full": "Stomach",
+  "parts": [
+   "Stom",
+   "ach"
+  ],
+  "say": [
+   "STUM",
+   "ik"
+  ],
+  "tts": [
+   "Stum",
+   "ik"
+  ],
+  "slow": "Stum... ik.",
+  "mean": "كرش",
+  "ar": {
+   "ma": "ستوماك",
+   "pa": "ستوماك"
+  }
+ },
+ "en": [
+  [
+   "What's wrong?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I have a headache.",
+   "L",
+   "thermo",
+   {}
+  ],
+  [
+   "Take some rest.",
+   "A",
+   "sleepy",
+   {}
+  ],
+  [
+   "Drink more water.",
+   "L",
+   "sun",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Stomach",
+  "mark": [
+   5,
+   7
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Stomach fiha CH, walakin ma kaynte9ch 'ch'! Chno s-ser? Bqa 7ta l-akhir!",
+    "Stomach فيها CH، ولكن ما كينطقش تش! شنو السر؟ بقا حتى للآخر!",
+    "Stomach has CH, but it isn't said 'ch'! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "كرش",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Chno bik?",
+    "شنو بيك؟"
+   ],
+   [
+    "Rasi kaydorrni.",
+    "راسي كيضرني."
+   ],
+   [
+    "Rtah chwiya.",
+    "ارتاح شوية."
+   ],
+   [
+    "Chrab lma bzzaf.",
+    "شرب الماء بزاف."
+   ],
+   [
+    "Wlit mzyan daba.",
+    "ولّيت مزيان دابا."
+   ]
+  ],
+  "ph5": [
+   "I feel better now.",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My stomach hurts after couscous!",
+   "hot": [
+    1
+   ],
+   "dz": "Kerchi katdorrni mn l-kesksou!",
+   "ar": "كرشي كتضرني من الكسكس!"
+  },
+  "ah": [
+   "ستوم",
+   "اك"
+  ],
+  "mean": "كرش",
+  "hookq": "علاش CH ما كتقراش تش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Stomach fiha CH, bas ma btinlafez 'ch'! Shu es-sirr? Dallak la-akher!",
+    "Stomach فيها CH، بس ما بتنلفظ تش! شو السر؟ ضلك للآخر!",
+    "Stomach has CH, but it isn't said 'ch'! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "معدة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Shu fiik?",
+    "شو فيك؟"
+   ],
+   [
+    "Rasi byuja3ni.",
+    "راسي بيوجعني."
+   ],
+   [
+    "Irta7 shwayy.",
+    "ارتاح شوي."
+   ],
+   [
+    "Ishrab mayy ktir.",
+    "اشرب مي كتير."
+   ],
+   [
+    "Sirt a7san halla2.",
+    "صرت أحسن هلأ."
+   ]
+  ],
+  "ph5": [
+   "I feel better now.",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My stomach hurts after maqluba!",
+   "hot": [
+    1
+   ],
+   "dz": "Ma3idti btewja3ni men el-maqluba!",
+   "ar": "معدتي بتوجعني من المقلوبة!"
+  },
+  "ah": [
+   "ستوم",
+   "اك"
+  ],
+  "mean": "معدة",
+  "hookq": "ليش CH ما بتنلفظ تش؟",
+  "stay": "ضلك للآخر!"
+ }
+}

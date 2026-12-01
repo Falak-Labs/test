@@ -1,0 +1,170 @@
+{
+ "title": "Paying",
+ "slow_take": true,
+ "word": {
+  "full": "Receipt",
+  "parts": [
+   "Re",
+   "ceipt"
+  ],
+  "say": [
+   "ri",
+   "SEET"
+  ],
+  "tts": [
+   "Ri",
+   "seet"
+  ],
+  "slow": "Ri... seet.",
+  "mean": "وصل",
+  "ar": {
+   "ma": "ريسيت",
+   "pa": "ريسيت"
+  }
+ },
+ "en": [
+  [
+   "How much is it?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "That is too expensive.",
+   "L",
+   "cross",
+   {}
+  ],
+  [
+   "Can I pay by card?",
+   "A",
+   "thumbs_up",
+   {}
+  ],
+  [
+   "Keep the change.",
+   "L",
+   "smile",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Receipt",
+  "mark": [
+   5,
+   6
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Receipt fiha P, walakin 7ta wa7d ma kaynte9ha! Chno s-ser? Bqa 7ta l-akhir!",
+    "Receipt فيها P، ولكن حتى واحد ما كينطقها! شنو السر؟ بقا حتى للآخر!",
+    "Receipt has a P, but nobody says it! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "وصل",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bchhal hada?",
+    "بشحال هادا؟"
+   ],
+   [
+    "Ghali bzzaf.",
+    "غالي بزاف."
+   ],
+   [
+    "Wach kankhlles bl-kart?",
+    "واش كنخلص بالكارط؟"
+   ],
+   [
+    "Khlliha lik.",
+    "خليها ليك."
+   ],
+   [
+    "Chokran, nchoufek qrib.",
+    "شكرا، نشوفك قريب."
+   ]
+  ],
+  "ph5": [
+   "Thank you, see you soon!",
+   "A",
+   "hug",
+   {}
+  ],
+  "sent": {
+   "en": "I always ask for a receipt.",
+   "hot": [
+    5
+   ],
+   "dz": "Dima kanTlb l-wesl.",
+   "ar": "ديما كنطلب الوصل."
+  },
+  "ah": [
+   "ري",
+   "سيت"
+  ],
+  "mean": "وصل",
+  "hookq": "علاش P ما كتقراش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Receipt fiha P, bas wala 7ada byilfozha! Shu es-sirr? Dallak la-akher!",
+    "Receipt فيها P، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!",
+    "Receipt has a P, but nobody says it! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "إيصال",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bikam hada?",
+    "بكم هاد؟"
+   ],
+   [
+    "Ktir ghali.",
+    "كتير غالي."
+   ],
+   [
+    "Baqdar adfa3 bil-kart?",
+    "بقدر أدفع بالكرت؟"
+   ],
+   [
+    "Khalliha ma3ak.",
+    "خلّيها معك."
+   ],
+   [
+    "Shukran, mnshufak 2arib.",
+    "شكرا، منشوفك قريب."
+   ]
+  ],
+  "ph5": [
+   "Thank you, see you soon!",
+   "A",
+   "hug",
+   {}
+  ],
+  "sent": {
+   "en": "I always ask for a receipt.",
+   "hot": [
+    5
+   ],
+   "dz": "Dayman batlob el-iysal.",
+   "ar": "دايما بطلب الإيصال."
+  },
+  "ah": [
+   "ري",
+   "سيت"
+  ],
+  "mean": "إيصال",
+  "hookq": "ليش P ما بتنلفظ؟",
+  "stay": "ضلك للآخر!"
+ }
+}
