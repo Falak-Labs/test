@@ -10,6 +10,8 @@ levels:
   - kit: airbag
     music: desert
     color: "#FFD08A"
+    shot: 3.1                         # the bag fully inflated in front of the dummy: white in both languages from 3.1 s (the Arabic build inflates it a second later than the English one)
+    still: 3.6
     en: {world: "THE ROAD", boss: "THE CRASH", sub: "ONE WALL  ·  ONE BLINK", unlocked: "THE AIRBAG",
          stamp: "A BLINK", chips: [["1/20 s", "TO FILL THE BAG"], ["1/4", "OF A BLINK"], ["50,000+", "LIVES SAVED IN THE USA"]]}
     ar: {world: "الطريق", boss: "الحادث", sub: "رمشة عين", unlocked: "الوسادة الهوائية",
@@ -17,6 +19,8 @@ levels:
   - kit: causeway
     music: oasis
     color: "#6FE0C0"
+    shot: 2.0                         # the man-made island with the road and the sunset (the hook; the default 6.4 s sits on a bare beach)
+    still: 2.8
     en: {world: "BAHRAIN", boss: "THE SEA", sub: "AN ISLAND  ·  NO ROAD YET", unlocked: "THE KING FAHD CAUSEWAY",
          stamp: "NEW LAND", chips: [["25 km", "OF ROAD ON THE SEA"], ["5", "BRIDGES"], ["1986", "THE YEAR IT OPENED"]]}
     ar: {world: "البحرين", boss: "البحر", sub: "جزيرة", unlocked: "جسر الملك فهد",
@@ -24,6 +28,8 @@ levels:
   - kit: airwindow
     music: arctic
     color: "#7CC4FF"
+    shot: 2.3                         # the jet breaking apart in the clouds (the hook, "broke apart"); the default 5.2 s is only a window pane
+    still: 3.0
     en: {world: "THE SKY", boss: "THE CRACK", sub: "THIN AIR  ·  ONE WINDOW", unlocked: "THE ROUND WINDOW",
          stamp: "SPLIT OPEN", chips: [["3,000", "FLIGHTS BEFORE IT SPLIT"], ["1958", "THE COMET FLIES AGAIN"], ["70", "YEARS OF ROUND WINDOWS"]]}
     ar: {world: "السما", boss: "الشق", sub: "هوا خفيف", unlocked: "الشباك المدوّر",
@@ -31,6 +37,8 @@ levels:
   - kit: headphones
     music: ondol
     color: "#FF8F6B"
+    shot: 6.2                         # the seat, the windows and the red hum wave crossing the frame
+    still: 7.0
     en: {world: "YOUR SEAT", boss: "THE NOISE", sub: "A DEEP HUM", unlocked: "NOISE-CANCELLING HEADPHONES",
          stamp: "THE HUM", chips: [["1978", "A NOISY FLIGHT"], ["1000s", "OF FLIPS A SECOND"], ["1", "TINY MICROPHONE"]]}
     ar: {world: "مقعدك", boss: "الضجيج", sub: "صوت غليظ", unlocked: "سماعات إلغاء الضجيج",
