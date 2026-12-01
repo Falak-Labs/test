@@ -1,0 +1,1088 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.778,
+ "words": 193,
+ "words_per_sec": 2.69,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.47,
+   "text": "Most of the internet between countries runs along the sea floor.",
+   "words": [
+    {
+     "w": "Most",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "of",
+     "start": 0.36,
+     "end": 0.4
+    },
+    {
+     "w": "the",
+     "start": 0.48,
+     "end": 0.56
+    },
+    {
+     "w": "internet",
+     "start": 0.76,
+     "end": 0.96
+    },
+    {
+     "w": "between",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "w": "countries",
+     "start": 1.36,
+     "end": 2.0
+    },
+    {
+     "w": "runs",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "w": "along",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "w": "the",
+     "start": 2.72,
+     "end": 2.8
+    },
+    {
+     "w": "sea",
+     "start": 2.88,
+     "end": 2.96
+    },
+    {
+     "w": "floor.",
+     "start": 3.04,
+     "end": 3.6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.82,
+   "end": 8.028,
+   "text": "But oceans are deep. So how does a message cross one in a blink?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.82,
+     "end": 3.936
+    },
+    {
+     "w": "oceans",
+     "start": 4.016,
+     "end": 4.416
+    },
+    {
+     "w": "are",
+     "start": 4.456,
+     "end": 4.496
+    },
+    {
+     "w": "deep.",
+     "start": 4.656,
+     "end": 5.24
+    },
+    {
+     "w": "So",
+     "start": 5.376,
+     "end": 5.536
+    },
+    {
+     "w": "how",
+     "start": 5.776,
+     "end": 5.936
+    },
+    {
+     "w": "does",
+     "start": 6.016,
+     "end": 6.096
+    },
+    {
+     "w": "a",
+     "start": 6.136,
+     "end": 6.176
+    },
+    {
+     "w": "message",
+     "start": 6.256,
+     "end": 6.576
+    },
+    {
+     "w": "cross",
+     "start": 6.656,
+     "end": 6.976
+    },
+    {
+     "w": "one",
+     "start": 7.056,
+     "end": 7.216
+    },
+    {
+     "w": "in",
+     "start": 7.296,
+     "end": 7.376
+    },
+    {
+     "w": "a",
+     "start": 7.416,
+     "end": 7.456
+    },
+    {
+     "w": "blink?",
+     "start": 7.536,
+     "end": 8.176
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.378,
+   "end": 14.933,
+   "text": "The cable is as thick as a garden hose. Inside, glass threads thinner than a hair carry flashes of light.",
+   "words": [
+    {
+     "w": "The",
+     "start": 8.378,
+     "end": 8.502
+    },
+    {
+     "w": "cable",
+     "start": 8.542,
+     "end": 8.902
+    },
+    {
+     "w": "is",
+     "start": 8.982,
+     "end": 9.062
+    },
+    {
+     "w": "as",
+     "start": 9.142,
+     "end": 9.302
+    },
+    {
+     "w": "thick",
+     "start": 9.462,
+     "end": 9.622
+    },
+    {
+     "w": "as",
+     "start": 9.662,
+     "end": 9.702
+    },
+    {
+     "w": "a",
+     "start": 9.782,
+     "end": 9.862
+    },
+    {
+     "w": "garden",
+     "start": 9.942,
+     "end": 10.262
+    },
+    {
+     "w": "hose.",
+     "start": 10.342,
+     "end": 10.972
+    },
+    {
+     "w": "Inside,",
+     "start": 11.252,
+     "end": 11.772
+    },
+    {
+     "w": "glass",
+     "start": 11.972,
+     "end": 12.172
+    },
+    {
+     "w": "threads",
+     "start": 12.252,
+     "end": 12.572
+    },
+    {
+     "w": "thinner",
+     "start": 12.652,
+     "end": 12.892
+    },
+    {
+     "w": "than",
+     "start": 12.972,
+     "end": 13.052
+    },
+    {
+     "w": "a",
+     "start": 13.092,
+     "end": 13.132
+    },
+    {
+     "w": "hair",
+     "start": 13.212,
+     "end": 13.532
+    },
+    {
+     "w": "carry",
+     "start": 13.612,
+     "end": 13.932
+    },
+    {
+     "w": "flashes",
+     "start": 13.972,
+     "end": 14.332
+    },
+    {
+     "w": "of",
+     "start": 14.412,
+     "end": 14.492
+    },
+    {
+     "w": "light.",
+     "start": 14.572,
+     "end": 15.052
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.283,
+   "end": 20.026,
+   "text": "But light fades. After a few dozen kilometers, the message is too faint.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.283,
+     "end": 15.515
+    },
+    {
+     "w": "light",
+     "start": 15.835,
+     "end": 16.075
+    },
+    {
+     "w": "fades.",
+     "start": 16.155,
+     "end": 16.873
+    },
+    {
+     "w": "After",
+     "start": 17.005,
+     "end": 17.245
+    },
+    {
+     "w": "a",
+     "start": 17.325,
+     "end": 17.405
+    },
+    {
+     "w": "few",
+     "start": 17.485,
+     "end": 17.565
+    },
+    {
+     "w": "dozen",
+     "start": 17.645,
+     "end": 17.805
+    },
+    {
+     "w": "kilometers,",
+     "start": 17.885,
+     "end": 18.685
+    },
+    {
+     "w": "the",
+     "start": 18.725,
+     "end": 18.765
+    },
+    {
+     "w": "message",
+     "start": 18.845,
+     "end": 19.165
+    },
+    {
+     "w": "is",
+     "start": 19.245,
+     "end": 19.325
+    },
+    {
+     "w": "too",
+     "start": 19.445,
+     "end": 19.565
+    },
+    {
+     "w": "faint.",
+     "start": 19.605,
+     "end": 20.205
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.376,
+   "end": 25.634,
+   "text": "So boosters called repeaters, spaced along the cable, make the light strong again.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.376,
+     "end": 20.6
+    },
+    {
+     "w": "boosters",
+     "start": 20.84,
+     "end": 21.4
+    },
+    {
+     "w": "called",
+     "start": 21.64,
+     "end": 21.88
+    },
+    {
+     "w": "repeaters,",
+     "start": 22.08,
+     "end": 22.72
+    },
+    {
+     "w": "spaced",
+     "start": 22.84,
+     "end": 23.16
+    },
+    {
+     "w": "along",
+     "start": 23.28,
+     "end": 23.4
+    },
+    {
+     "w": "the",
+     "start": 23.44,
+     "end": 23.48
+    },
+    {
+     "w": "cable,",
+     "start": 23.56,
+     "end": 24.2
+    },
+    {
+     "w": "make",
+     "start": 24.32,
+     "end": 24.44
+    },
+    {
+     "w": "the",
+     "start": 24.48,
+     "end": 24.52
+    },
+    {
+     "w": "light",
+     "start": 24.6,
+     "end": 24.76
+    },
+    {
+     "w": "strong",
+     "start": 24.84,
+     "end": 25.16
+    },
+    {
+     "w": "again.",
+     "start": 25.32,
+     "end": 25.8
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.984,
+   "end": 30.34,
+   "text": "But the sea floor has no power outlets. So what runs the repeaters?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.984,
+     "end": 26.127
+    },
+    {
+     "w": "the",
+     "start": 26.167,
+     "end": 26.207
+    },
+    {
+     "w": "sea",
+     "start": 26.287,
+     "end": 26.447
+    },
+    {
+     "w": "floor",
+     "start": 26.527,
+     "end": 26.767
+    },
+    {
+     "w": "has",
+     "start": 26.887,
+     "end": 27.007
+    },
+    {
+     "w": "no",
+     "start": 27.127,
+     "end": 27.247
+    },
+    {
+     "w": "power",
+     "start": 27.407,
+     "end": 27.567
+    },
+    {
+     "w": "outlets.",
+     "start": 27.647,
+     "end": 28.527
+    },
+    {
+     "w": "So",
+     "start": 28.687,
+     "end": 28.847
+    },
+    {
+     "w": "what",
+     "start": 29.087,
+     "end": 29.247
+    },
+    {
+     "w": "runs",
+     "start": 29.367,
+     "end": 29.487
+    },
+    {
+     "w": "the",
+     "start": 29.527,
+     "end": 29.567
+    },
+    {
+     "w": "repeaters?",
+     "start": 29.767,
+     "end": 30.527
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.69,
+   "end": 33.788,
+   "text": "A wire inside the cable carries power from the shore.",
+   "words": [
+    {
+     "w": "A",
+     "start": 30.69,
+     "end": 30.785
+    },
+    {
+     "w": "wire",
+     "start": 30.865,
+     "end": 31.185
+    },
+    {
+     "w": "inside",
+     "start": 31.385,
+     "end": 31.585
+    },
+    {
+     "w": "the",
+     "start": 31.625,
+     "end": 31.665
+    },
+    {
+     "w": "cable",
+     "start": 31.745,
+     "end": 32.145
+    },
+    {
+     "w": "carries",
+     "start": 32.225,
+     "end": 32.545
+    },
+    {
+     "w": "power",
+     "start": 32.625,
+     "end": 32.945
+    },
+    {
+     "w": "from",
+     "start": 33.025,
+     "end": 33.185
+    },
+    {
+     "w": "the",
+     "start": 33.225,
+     "end": 33.265
+    },
+    {
+     "w": "shore.",
+     "start": 33.345,
+     "end": 33.905
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.138,
+   "end": 38.573,
+   "text": "But anchors and fishing nets drag across the sea floor and cause most breaks.",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.138,
+     "end": 34.29
+    },
+    {
+     "w": "anchors",
+     "start": 34.37,
+     "end": 34.77
+    },
+    {
+     "w": "and",
+     "start": 34.81,
+     "end": 34.85
+    },
+    {
+     "w": "fishing",
+     "start": 34.93,
+     "end": 35.25
+    },
+    {
+     "w": "nets",
+     "start": 35.33,
+     "end": 35.57
+    },
+    {
+     "w": "drag",
+     "start": 35.65,
+     "end": 35.97
+    },
+    {
+     "w": "across",
+     "start": 36.05,
+     "end": 36.37
+    },
+    {
+     "w": "the",
+     "start": 36.45,
+     "end": 36.53
+    },
+    {
+     "w": "sea",
+     "start": 36.61,
+     "end": 36.77
+    },
+    {
+     "w": "floor",
+     "start": 36.85,
+     "end": 37.17
+    },
+    {
+     "w": "and",
+     "start": 37.25,
+     "end": 37.33
+    },
+    {
+     "w": "cause",
+     "start": 37.41,
+     "end": 37.65
+    },
+    {
+     "w": "most",
+     "start": 37.73,
+     "end": 37.97
+    },
+    {
+     "w": "breaks.",
+     "start": 38.05,
+     "end": 38.69
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.923,
+   "end": 44.569,
+   "text": "So near the coast, cables wear steel armor and get buried. Ships haul them up for repairs.",
+   "words": [
+    {
+     "w": "So",
+     "start": 38.923,
+     "end": 39.163
+    },
+    {
+     "w": "near",
+     "start": 39.323,
+     "end": 39.483
+    },
+    {
+     "w": "the",
+     "start": 39.563,
+     "end": 39.643
+    },
+    {
+     "w": "coast,",
+     "start": 39.723,
+     "end": 40.283
+    },
+    {
+     "w": "cables",
+     "start": 40.363,
+     "end": 40.683
+    },
+    {
+     "w": "wear",
+     "start": 40.803,
+     "end": 40.923
+    },
+    {
+     "w": "steel",
+     "start": 41.003,
+     "end": 41.323
+    },
+    {
+     "w": "armor",
+     "start": 41.403,
+     "end": 41.723
+    },
+    {
+     "w": "and",
+     "start": 41.803,
+     "end": 41.883
+    },
+    {
+     "w": "get",
+     "start": 42.003,
+     "end": 42.123
+    },
+    {
+     "w": "buried.",
+     "start": 42.203,
+     "end": 42.783
+    },
+    {
+     "w": "Ships",
+     "start": 42.863,
+     "end": 43.103
+    },
+    {
+     "w": "haul",
+     "start": 43.183,
+     "end": 43.343
+    },
+    {
+     "w": "them",
+     "start": 43.423,
+     "end": 43.503
+    },
+    {
+     "w": "up",
+     "start": 43.583,
+     "end": 43.663
+    },
+    {
+     "w": "for",
+     "start": 43.743,
+     "end": 43.823
+    },
+    {
+     "w": "repairs.",
+     "start": 43.943,
+     "end": 44.703
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.919,
+   "end": 49.196,
+   "text": "Follow along, because next we are building a card that has no battery.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 44.919,
+     "end": 45.201
+    },
+    {
+     "w": "along,",
+     "start": 45.441,
+     "end": 45.841
+    },
+    {
+     "w": "because",
+     "start": 46.001,
+     "end": 46.161
+    },
+    {
+     "w": "next",
+     "start": 46.241,
+     "end": 46.641
+    },
+    {
+     "w": "we",
+     "start": 46.801,
+     "end": 46.881
+    },
+    {
+     "w": "are",
+     "start": 46.961,
+     "end": 47.041
+    },
+    {
+     "w": "building",
+     "start": 47.161,
+     "end": 47.281
+    },
+    {
+     "w": "a",
+     "start": 47.361,
+     "end": 47.441
+    },
+    {
+     "w": "card",
+     "start": 47.601,
+     "end": 47.761
+    },
+    {
+     "w": "that",
+     "start": 47.841,
+     "end": 47.921
+    },
+    {
+     "w": "has",
+     "start": 48.001,
+     "end": 48.241
+    },
+    {
+     "w": "no",
+     "start": 48.401,
+     "end": 48.561
+    },
+    {
+     "w": "battery.",
+     "start": 48.641,
+     "end": 49.361
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 49.546,
+   "end": 55.071,
+   "text": "Messages cross the ocean as flashes of light in glass, boosted and powered all the way.",
+   "words": [
+    {
+     "w": "Messages",
+     "start": 49.546,
+     "end": 50.017
+    },
+    {
+     "w": "cross",
+     "start": 50.097,
+     "end": 50.337
+    },
+    {
+     "w": "the",
+     "start": 50.417,
+     "end": 50.497
+    },
+    {
+     "w": "ocean",
+     "start": 50.577,
+     "end": 50.977
+    },
+    {
+     "w": "as",
+     "start": 51.057,
+     "end": 51.217
+    },
+    {
+     "w": "flashes",
+     "start": 51.297,
+     "end": 51.697
+    },
+    {
+     "w": "of",
+     "start": 51.777,
+     "end": 51.857
+    },
+    {
+     "w": "light",
+     "start": 51.937,
+     "end": 52.177
+    },
+    {
+     "w": "in",
+     "start": 52.257,
+     "end": 52.337
+    },
+    {
+     "w": "glass,",
+     "start": 52.417,
+     "end": 53.117
+    },
+    {
+     "w": "boosted",
+     "start": 53.197,
+     "end": 53.677
+    },
+    {
+     "w": "and",
+     "start": 53.757,
+     "end": 53.837
+    },
+    {
+     "w": "powered",
+     "start": 54.077,
+     "end": 54.317
+    },
+    {
+     "w": "all",
+     "start": 54.397,
+     "end": 54.557
+    },
+    {
+     "w": "the",
+     "start": 54.637,
+     "end": 54.677
+    },
+    {
+     "w": "way.",
+     "start": 54.717,
+     "end": 55.277
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 55.421,
+   "end": 62.539,
+   "text": "About 99 percent of it goes this way. In 1858, ninety-eight words took almost sixteen hours.",
+   "words": [
+    {
+     "w": "About",
+     "start": 55.421,
+     "end": 55.731
+    },
+    {
+     "w": "99",
+     "start": 55.891,
+     "end": 56.291
+    },
+    {
+     "w": "percent",
+     "start": 56.451,
+     "end": 56.691
+    },
+    {
+     "w": "of",
+     "start": 56.771,
+     "end": 56.851
+    },
+    {
+     "w": "it",
+     "start": 56.891,
+     "end": 56.931
+    },
+    {
+     "w": "goes",
+     "start": 57.011,
+     "end": 57.251
+    },
+    {
+     "w": "this",
+     "start": 57.331,
+     "end": 57.491
+    },
+    {
+     "w": "way.",
+     "start": 57.571,
+     "end": 57.811
+    },
+    {
+     "w": "In",
+     "start": 58.011,
+     "end": 58.171
+    },
+    {
+     "w": "1858,",
+     "start": 58.291,
+     "end": 59.451
+    },
+    {
+     "w": "ninety-eight",
+     "start": 59.531,
+     "end": 59.931
+    },
+    {
+     "w": "words",
+     "start": 60.091,
+     "end": 60.411
+    },
+    {
+     "w": "took",
+     "start": 60.491,
+     "end": 60.651
+    },
+    {
+     "w": "almost",
+     "start": 60.731,
+     "end": 61.051
+    },
+    {
+     "w": "sixteen",
+     "start": 61.211,
+     "end": 61.771
+    },
+    {
+     "w": "hours.",
+     "start": 61.931,
+     "end": 62.651
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.889,
+   "end": 66.776,
+   "text": "And congrats, you just built an undersea internet cable yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.889,
+     "end": 63.049
+    },
+    {
+     "w": "congrats,",
+     "start": 63.129,
+     "end": 63.929
+    },
+    {
+     "w": "you",
+     "start": 64.009,
+     "end": 64.169
+    },
+    {
+     "w": "just",
+     "start": 64.249,
+     "end": 64.329
+    },
+    {
+     "w": "built",
+     "start": 64.409,
+     "end": 64.569
+    },
+    {
+     "w": "an",
+     "start": 64.689,
+     "end": 64.809
+    },
+    {
+     "w": "undersea",
+     "start": 64.969,
+     "end": 65.289
+    },
+    {
+     "w": "internet",
+     "start": 65.369,
+     "end": 65.689
+    },
+    {
+     "w": "cable",
+     "start": 65.769,
+     "end": 66.009
+    },
+    {
+     "w": "yourself.",
+     "start": 66.089,
+     "end": 66.889
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.126,
+   "end": 71.778,
+   "text": "It crosses an ocean in a blink, and your call still freezes mid-sentence.",
+   "words": [
+    {
+     "w": "It",
+     "start": 67.126,
+     "end": 67.284
+    },
+    {
+     "w": "crosses",
+     "start": 67.444,
+     "end": 67.684
+    },
+    {
+     "w": "an",
+     "start": 67.764,
+     "end": 67.924
+    },
+    {
+     "w": "ocean",
+     "start": 68.004,
+     "end": 68.324
+    },
+    {
+     "w": "in",
+     "start": 68.404,
+     "end": 68.444
+    },
+    {
+     "w": "a",
+     "start": 68.484,
+     "end": 68.564
+    },
+    {
+     "w": "blink,",
+     "start": 68.644,
+     "end": 69.264
+    },
+    {
+     "w": "and",
+     "start": 69.344,
+     "end": 69.424
+    },
+    {
+     "w": "your",
+     "start": 69.504,
+     "end": 69.584
+    },
+    {
+     "w": "call",
+     "start": 69.664,
+     "end": 69.904
+    },
+    {
+     "w": "still",
+     "start": 70.064,
+     "end": 70.304
+    },
+    {
+     "w": "freezes",
+     "start": 70.464,
+     "end": 70.864
+    },
+    {
+     "w": "mid-sentence.",
+     "start": 70.944,
+     "end": 71.904
+    }
+   ]
+  }
+ ]
+}
