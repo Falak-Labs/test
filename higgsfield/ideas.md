@@ -14066,3 +14066,133 @@ Platform (read-only Higgsfield MCP calls at 05:06 PT, nothing generated; new to 
   directly into the subject's eye, seamlessly passing through the dark void of the pupil to transport the viewer into an entirely
   new scene") becomes a dive through a keyhole, a valve or a lens into the explanation; "Cutout" ("The surroundings break apart
   into floating cutout layers, revealing a clean white void around the subject") becomes an exploded view.
+
+## 2026-12-01 06:00 PT (hourly runner, cloud run)
+
+Free sources (new only; 11 web-fetch agents read 43 of 49 pages. Misses, none worth a retry from a cloud run: both Agnes
+terms-of-service pages (PROVENANCE_REQUIRED, the permission request was not answered; two searches did not surface them either),
+freellm's agnes-video-v2.0 page and aiimagetovideo.pro (client_error), a Juejin post (placeholder text only), Gizmochina's airline
+list (client_error). Quotes are the pages' words as the agents copied them; [summary] marks text an agent had only as a
+model-extracted summary; "ours" marks our own arithmetic or opinion)
+- Agnes AI, a free-video lead that is NOT cleared for the channels (new to these notes). It is an "OpenAI-compatible API gateway"
+  (base address apihub.agnes-ai.com/v1; a key from platform.agnes-ai.com: "just register with an email and get an API key", "No
+  credit card required", dev.to). The only company name found is the seller of its app Pavo on the App Store, "SINGAPORE SAPIENS
+  TECHNOLOGY PTE. LTD."; no page names founders or investors. Oldest claims first: a Show HN post by a self-described team member
+  (undated mirror) lists three free models "without limits" (text, image, Agnes-Video-V2.0); BestHub (Jun 3) "unlimited free access"
+  from Jun 1; Chinese promo posts (Jun 30) "unlimited time". Then GlobalGPT, a rival that sells Seedance and Kling (Aug 24, updated
+  Oct 10): "Agnes Video 2.0 is unavailable for new generation". For the successor, Agnes Video 2.5 Flash, GlobalGPT and OpenClaw
+  Launch (a hosting seller; Aug 28) say "time-limited $0-per-second promotion", with no end date on any page ("No permanent-free
+  guarantee has been published"); paid is $0.025 a second at 720P ($0.040 at 960P, $0.055 at 2K). Clips are 4-12 s (default 5), 720P
+  only; 9:16 gives "720x1280" (OpenClaw Launch) while the open-source wrapper's notes mention a "9:16 rotation defect" [summary].
+  Limits disagree: about 16 requests a minute [summary], 1 a minute for free users (a docs index), "2 RPM" (freellm); the free queue
+  can answer 503 video_queue_full. Quality: no head-to-head on any page; one single-run test saw "unrequested Chinese sign text";
+  the wrapper's builder says "Agnes's video model isn't perfect yet". Rights and data: no terms page was read; the only line on
+  output rights is a rival's paraphrase ("may own output where applicable law permits"); the wrapper (agnes-video-generator, MIT
+  licence on its code, GitHub user lcy362, v8.2.1 of Nov 23) says "For commercial use, check the upstream model's terms" [summary];
+  no page says what happens to prompts and uploads. Pavo's App Store page: free with in-app buys from $11.99 a month up to $989.99 a
+  year, 2.9 of 5 from 14 ratings, version 1.2.4, a note "Subscribers can now save creations without watermarks" (so free output may
+  carry one), and two different privacy-policy addresses (app.pavo-ai.work and app.pixa-ai.work). Verdict (ours, untested): one test
+  is worth it, by a chat that has the owner's browser, but only after someone has read the terms (output rights, prompts and
+  uploads, the promotion's end) and the owner has decided to sign up with an email; at best a few 5 s vertical 720p hero shots, a
+  small stand-in for the Seedance window. Until the terms are read it touches no channel.
+- Ant Group's Ming-Image, for pictures, not a fit now (new here; five pages read). Ming-Image-0.1-Design and its Design-Layer
+  sibling: weights on Hugging Face since Sep 17 (RITS), announced Sep 22; MIT licence ("without conditions" for commercial use,
+  DataNorth); about 6B parameters; made for "UI, infographics, posters, and other text-rich visual designs", and the Layer model
+  splits a flat design into RGBA layers. TechNode (Nov 30) says the weights of Ming-Image-0.2-Design were released (only that page
+  read for 0.2: no spec or licence). Ours: output is square, "1024 by 1024 and 2048 by 2048", and no page mentions 9:16; the only
+  validated machine is "one CUDA GPU with 80 GiB of VRAM" (the owner's mini PC is AMD: untested); no page says anything on Arabic or
+  right-to-left text; its ranking (Elo 1,082 on Artificial Analysis' UI/UX Design open-weights board, above Ideogram 4.0 and Z-Image
+  Turbo) is inclusionAI's own screenshot (RITS). Look again only if a 9:16 or Arabic test appears.
+- Higgsfield's changelog (the official page; the first 39,947 of 105,417 characters verbatim, the rest a summary): nothing dated
+  after Oct 21 2026 (entries carry no dates, the texts do). Read: Wan 3.0 unlimited for 7 days on Pro and above ("Terms as of
+  October 13, 2026"; API 60% off to Oct 31), the Kling 4.0 launch discount, plan discounts. Nothing on a Seedance 2.5 window,
+  365-day unlimited, models leaving the list or Plus changes, so no new free video window after Nov 28 shows there. Summary only
+  [summary]: an "Unlimited Models Marketplace" with 1, 7 or 14-day windows for Pro, Plus and above (line 3361 already has it as
+  web-only).
+- YouTube Shorts image posts (new angle; four Sep 23 pages and a Jan 21 page read): YouTube said it is "expanding access to image
+  carousel posts in the Shorts feed" (Social Media Today) and that the feed "will start to recommend posts" (9to5Google); the CEO's
+  January letter promised "image posts" in the feed (Digital Camera World). No page gives a launch date, who gets it, the number of
+  pictures, ratios, music or monetisation, so it is not confirmed that @congratsengineer has it: a chat with Chrome can look for a
+  Post option under Create in Studio. Ours: while pictures are unlimited (to Jan 13), one carousel per build (the hero still plus
+  two cartoon frames) would be free extra content. No new AI label or monetisation rule appears in those pages (the CEO's "tools to
+  manage AI slop" is from January).
+  [Agnes: Show HN mirror](https://hn.svelte.dev/item/48657403),
+  [dev.to, Jun 3](https://dev.to/tenglongai2026/meet-agnes-ai-the-first-completely-free-multi-modal-api-text-images-video-5b3p),
+  [BestHub, Jun 3](https://besthub.dev/articles/will-free-multimodal-apis-redefine-ai-development-costs-c1ba42417ae6),
+  [GlobalGPT, Video 2.0, Oct 10](https://www.glbgpt.com/hub/agnes-video-2-0-free/),
+  [GlobalGPT, 2.5 Flash, Aug 28](https://www.glbgpt.com/hub/agnes-video-2-5-flash-review/),
+  [OpenClaw Launch](https://openclawlaunch.com/guides/agnes-video-2-5-flash),
+  [agnes-video-generator](https://github.com/lcy362/agnes-video-generator),
+  [Agnes docs index](https://docsearch.algolia.com/mcp/docs/repo/agnesai-labs/agnesai-models),
+  [Pavo, App Store](https://apps.apple.com/app/id6759694050),
+  [WaveSpeed, Jun 22](https://wavespeed.ai/blog/posts/what-is-agnes-ai/),
+  [TechNode, Nov 30](https://technode.com/2026/11/30/ant-group-opens-weights-for-ming-image-model-targeting-design-work),
+  [DataNorth, Sep 23](https://datanorth.ai/news/ant-group-releases-ming-image-0-1-design),
+  [RITS, Sep 23](https://rits.shanghai.nyu.edu/ai/ant-ming-image-0-1-design/),
+  [Digital Applied, Sep 25](https://www.digitalapplied.com/blog/ming-image-design-layer-open-weights-editable-graphics),
+  [Higgsfield changelog](https://higgsfield.ai/creator-hub/changelog),
+  [Social Media Today, Sep 23](https://socialmediatoday.com/news/youtube-presents-new-ai-and-engagement-features-at-made-on-2026/831216),
+  [9to5Google, Sep 23](https://9to5google.com/2026/09/23/made-on-youtube-2026/),
+  [YouTube blog, Sep 23](https://blog.youtube/news-and-events/innovation-youtube-era-made-on-viewers-creators/),
+  [Digital Camera World, Jan 21](https://www.digitalcameraworld.com/uk/tech/social-media/youtube-is-adding-support-for-still-photos-as-ceo-says-shorts-will-gain-support-for-image-posts-in-2026)
+
+Trends (new only)
+- Nothing new this hour: the searches for short-form science and engineering trends, for the December TikTok and Reels sound lists
+  and for new free video generators returned roundups already in these notes (Buffer's November songs, Kapwing, Fast.io, Krea,
+  WaveSpeed) and undated listicles; one December sound page (Website Builder Expert, undated URL) was not read. Google's Year in
+  Search 2026 was not looked at this hour (the 05:00 entry says look again from Dec 3).
+
+Builds (one new everyday idea for v4's TOPICS rule, phones and planes; "power bank" had no hit in LINEUP.md (it runs to 141),
+kit/series or these notes before 06:00; three agents read 13 of 14 pages, Gizmochina's airline list gave client_error)
+- The power bank: "Why doesn't my 10,000 mAh power bank charge my phone as many times as the box says?", and why a plane caps it at
+  100 Wh. The numbers. A cell is at "nominal voltage of 3.7V" (Anker) and the port gives 5 V, so mAh is not energy: Anker's own
+  example is "37 Wh / 5V = 7.4Ah = 7,400mAh" (ours: 10,000 mAh x 3.7 V = 37 Wh; the formula Anker prints is "Wh = (mAh / 1,000) x
+  Voltage"). Then the boost converter turns some energy into heat: 80-85% (Anker service page, which assumes 82%), "roughly 85% to
+  90%" (Anker blog, Jul 20 2026), DC-DC chips "85% to 98%" (Android Authority). What the phone gets: "6,000mAh to 6,500mAh" (Anker
+  blog FAQ), but "only at least 70% is normally usable", "roughly 7,000mAh" (Anker Canada blog, Aug 6 2025); Android Authority says
+  to plan for "75% extra capacity" and calls "a charge and a half, or thereabouts" realistic for a 5,000 mAh phone. The pages
+  disagree with one another (60-65%, 70%, 74%) and none reports a measured test, so every "you get X charges" is an estimate (ours:
+  37 Wh x 0.85 = about 31 Wh against a 4,000 mAh phone cell of about 15 Wh, 4 Ah x 3.85 V: about two charges at best; Anker's usable
+  mAh give 1.5 to 1.75).
+  The plane rule. ICAO's release says the rules "become effective on 27 March 2026": power banks in carry-on only, "limited to two
+  per passenger", and passengers "prohibited from recharging them during flights" (crew exempt). The UK CAA and IATA's guidance
+  (dated Mar 31 2026) agree on the date and say: up to 100 Wh needs no approval, 100-160 Wh "requires approval from the operator",
+  "must not be recharged on board"; IATA calls using one to charge another device a "new recommendation", and says the approval
+  route "will not be carried into the 68th edition" (in force Jan 1 2027), whose table marks power banks over 100 Wh "Forbidden".
+  Frommer's (Aug 27) says "as of January 2027, nearly all airlines" will bar recharging the bank on board, using it to charge other
+  devices, and more than two banks: the pages disagree on "should not" against "may not". Why: IATA, "increasing concern with the
+  threat of thermal runaway and fire risk in aircraft"; the counts disagree (Frommer's: the FAA logged "58 incidents" so far in 2026
+  and "more than 756" since 2006; a seller's page: "97 incidents in the US alone in a single year", no year or source). Airlines:
+  Frommer's names Lufthansa, Swiss, Austrian, Brussels and Eurowings as already banning use on board, Delta and American at two
+  banks, Southwest at one per person, Emirates with a one-bank limit; no page read names Saudia, Qatar, Etihad, flynas or Gulf Air.
+  Ours: 100 Wh / 3.7 V = about 27,000 mAh, which is why the printed Wh figure is the one the airline reads.
+  The fire. The film on the anode breaks down from about 80 C (Southampton review p.2; Wevolver says about 57 C), the separator
+  melts at "usually 130-160 C" (Southampton p.6; Wevolver: polyethylene 130 C, polypropylene 170 C), the cathode then releases
+  oxygen ("the step that makes the cell highly flammable"), above 150 C the heat feeds itself, and in a short circuit "as much as
+  70% of the cell energy can be released in less than 1min" (Southampton p.2; a 2021 review about electric-vehicle packs, not power
+  banks). Triggers: a defect or contaminant (Xenospectrum puts it first), crushing or piercing, overcharge. Guards: a circuit that
+  cuts charging at 4.2 V and discharge near 3.0 V on cobalt cells (Southampton p.2), fuses and short-circuit detection, a vent
+  (Wevolver, Xenospectrum). Xenospectrum (Sep 1) calls "burns because it contains lithium metal" "not accurate". Not found on these
+  pages: Sony 1991 and the 2019 Nobel, why a cabin fire is worse, and a verbatim line on how a shutdown separator works
+  (Southampton's lines on it are [summary]). On fighting one, Wevolver: halon "can briefly suppress open flames, but they do not
+  halt thermal runaway", and large amounts of water cool the battery.
+  Outline (A/B shape, ours): hook, "10,000" on the box and under two charges on the phone; break 1: the box counts charge, the phone
+  wants energy (3.7 V against 5 V); fix: watt-hours; break 2: heat in the boost converter; fix: the 70% rule; break 3: a cell that
+  holds its own fuel; fix: the protection circuit and the vent; reveal: the airline's 100 Wh and two-bank rule; tag joke: a security
+  tray full of power banks. No politics, religion or people. Caution: the rules move again in January 2027, so say "since March
+  2026" and "airlines differ". Zero-hit candidates left for later runs (grep of ideas.md and LINEUP.md at 06:00): parking sensor and
+  reversing camera, tyre-pressure warning light, catalytic converter, smart meter, electric blanket, space heater (and the extension
+  cord), doorbell, smart lock, residual-current breaker, speed bump, fuel gauge and odometer, water cooler, ice maker.
+  [Anker service](https://service.anker.com/article-description/Why-is-the-Rated-Capacity-of-Power-Banks-Lower-Than-Expected),
+  [Anker blog, Jul 20 2026](https://www.anker.com/blogs/power-banks/why-10000mah-power-bank-not-actually-10000mah),
+  [Anker Canada, Aug 6 2025](https://ca.anker.com/blogs/power-banks/10000-mah-power-bank-how-many-charges),
+  [Android Authority](https://androidauthority.com/why-your-power-bank-feels-small-3675437),
+  [PhoneArena](https://phonearena.com/news/Heres-why-power-banks-arent-as-big-as-they-seem-to-be_id67153),
+  [ICAO](https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation),
+  [UK CAA](https://www.caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks/),
+  [IATA guidance, Mar 31 2026](https://www.iata.org/contentassets/90f8038b0eea42069554b2f4530f49ea/guidance-to-operators---power-banks.pdf),
+  [Frommer's, Aug 27 2026](https://www.frommers.com/tips/airfare/airline-rules-for-lithium-batteries-are-changing-in-2027-be-prepared/),
+  [Clutch, Jun 1 2026 (a seller)](https://clutchcharger.com/blogs/travel/icao-power-bank-rules-2026-what-changed),
+  [Xenospectrum, Sep 1 2026](https://xenospectrum.com/en/mobile-battery-fire-mechanism/),
+  [Wevolver, Jul 2 2026](https://www.wevolver.com/article/lithium-ion-battery-fires-science-and-safety-guide),
+  [Southampton review, 2021](https://eprints.soton.ac.uk/448068/1/aesr.202000059.pdf)
