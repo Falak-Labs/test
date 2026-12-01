@@ -13763,3 +13763,167 @@ Checked, nothing new
 - Builds: no new idea this hour. Every one tried was already researched here: the phone in the cold (line 9758), the QR code
   (6364), the barcode (2141), the New Year's Eve ball (2820), the firework heart (9663), the drone show (6676). The 02:00 entry's
   next-candidates list stands.
+
+## 2026-12-01 04:00 PT (hourly runner, cloud run)
+
+Builds (one new everyday idea for v4's cars-and-home TOPICS. "Spark plug" was only a name on the zero-hit lists since Nov 30 22:00;
+a grep at 04:05 PT found no build for it in LINEUP.md, NIGHT_NOTES.md, episodes.yml or kit/series/. Two web-fetch agents read 20 of
+23 pages; misses: HowStuffWorks "How Spark Plugs Work" (HTTP 200, no text), engineerfix.com (client error) and Wikipedia's "Delco
+ignition system" (PROVENANCE_REQUIRED: do not retry). Quotes are the pages' words as the agents copied them; "ours" marks our own
+arithmetic or wording. The ring pull is no new idea: it is inside build 114's soda can.)
+- The spark plug, "Your car makes lightning thousands of times a minute. How?" (the car everyone rides every week).
+  Voltage: the pages differ, but every figure is in the tens of thousands, so say "tens of thousands of volts": Denso (Oct 13 2023)
+  "typically in the range of 10,000 to 40,000 volts"; AMSOIL (Sep 7 2022) a plug "usually require[s] 12,000-25,000 volts or more to
+  fire", "as high as 45,000 volts"; Mobil (footer 2003-2021) the gap is breached at "approximately 20,000 volts"; TP Auto Repair
+  (Nov 9 2025) "commonly 20,000 to 45,000 volts in modern systems"; HowStuffWorks and Clemson (both undated) "40,000 to 100,000
+  volts". The Gale text's "up to 18,000 volts" (MadeHow and Encyclopedia, one text) is a stress the plug survives, not the firing
+  figure. Skip Firgelli's idle and boost figures (8-15 kV, 25-35 kV): its printed formula gives about 81,800 V and the page never
+  states the correction behind its "16.4 kV".
+  Gap: "0.6 to 1.1 mm" (TP Auto Repair, Firgelli), ".4mm and 1.7mm" (Georgia Tech student wiki), "0.020 - 0.080 inch" (Gale text):
+  say "about a millimetre". A wide gap is a misfire cause (NGK: "Too large of gap size"); Gale: "As electrodes erode, the gap between
+  them widens, and it takes more voltage than the ignition system can provide to fire them."
+  How often: no page ties a rate to engine speed; only "thousands of times per minute" (TP Auto Repair, AmericanTrucks). Ours,
+  ordinary four-stroke arithmetic, on no page: a cylinder needs one spark per two turns of the crankshaft (a "wasted spark" coil
+  system fires a second, idle one), so at 3,000 rpm a plug fires 1,500 times a minute, 25 a second. Find a page before a line uses it.
+  What it survives: "corrosive gases at 4,500 degrees Fahrenheit, crushing pressures of 2,000 pounds per square inch" (Gale text;
+  about 2,480 C, the agent's arithmetic) against "typically around 1500 degrees Celcius" (Georgia Tech wiki, the chamber): a line
+  names one. The ceramic is there "to ensure that the spark only happens at the tip of the electrode and nowhere else on the plug"
+  (HowStuffWorks); "generally made of aluminum oxide ceramic" (Gale), "porcelain" (Hagerty; Gas Engine Magazine, Dec 9 2020, which also
+  dates a 1915 Frenchtown "775" porcelain formula that handled heat and vibration better: the agent's paraphrase). No page credits
+  a named inventor or a date to the ceramic insulator.
+  Heat range (NGK, "Spark Plug Basics", page of May 2019; every number here is on this page only): self-cleaning at "approximately
+  450C (842F)", best "approximately 500C (932F) to 800C (1472F)"; colder is carbon fouling, above 800C "pre-ignition originating from
+  the overheated insulator ceramic"; "lower numbers indicate a hotter type", a step is "approximately 70C to 100C"; "A hot-type
+  spark plug has a longer insulator nose". Hagerty (undated) puts the ideal at "between 900 and 1500 degrees Fahrenheit", another
+  floor. HowStuffWorks: too hot, "it would ignite the fuel before the spark even fired". NGK and Hagerty both say heat range has
+  nothing to do with spark energy (paraphrase).
+  Who was first: the pages do not agree, so say "the first plug you could buy". Edmond Berger 1839 ("According to several sources",
+  never patented: Gas Engine Magazine; the Georgia Tech wiki repeats it); Lenoir 1860 ("French engineer Jean Lenoir created what most
+  closely resembles the spark plug of today", Gale; "patented an electric ignition in 1860", Gas Engine Magazine; the wiki says
+  "Belgian" and 1859); Tesla 1898 (Gas Engine Magazine only); Bosch and Honold 1902 ("the first commercially successful spark plug
+  was patented by the Robert Bosch company in 1902. Designed by Bosch engineer Gottlob Honold", Gas Engine Magazine; Jalopnik, Mar
+  29 2026: "In 1902, Bosch was awarded a patent for the first-ever spark plug" and "It only took Honold a few months" after Bosch's
+  1901 request: that page only).
+  Kettering (the battery-and-coil ignition; no page uses that phrase): Dayton Daily News (undated) the application "filed June 15,
+  1911", "patented on Aug. 17, 1915" as No. 1,150,523, "By 1912, the electric starters had been installed on 8,000 new Cadillacs";
+  Lemelson-MIT (undated) "first installed in the 1912 Cadillac"; Franklin Institute (May 27 2016, edited Feb 9 2023) the patent was
+  "issued to Charles Kettering and Clyde Coleman", Delco went to General Motors "in 1916", hand cranking was "cumbersome - and
+  sometimes dangerous" and (this page only) Cadillac's Henry Leland "had lost a friend who was injured and later died from such a"
+  kick-back, the friend not named. Disagreement: ETHW (edited 2019) "In July 1909, Cadillac purchased 8,000 units", the Dayton page
+  an order of "5,000 units": say "the 1912 Cadillac" and give no counts.
+  Replacement (the pages disagree, so a line says "check the manual"): copper "every 20,000 miles or so" and iridium "twice as long
+  (40,000 miles)" (AmericanTrucks, Oct 13 2023); "Conventional plugs often 20,000-40,000 miles", platinum and iridium "60,000-120,000+
+  miles" (TP Auto Repair). No page gives a fuel-use number for a worn plug (only "excessive fuel consumption", Denso) and none
+  mentions coil-on-plug.
+  Build-It use (ours, nothing tested): hook "Your car makes lightning thousands of times a minute."; break1, fuel and air squeezed in
+  a cylinder will not light themselves; fix1, a coil turns the battery's few volts into tens of thousands so a spark jumps the gap
+  (Kettering's ignition, the 1912 Cadillac, and no more hand crank); break2, the plug sits in gas at thousands of degrees and crushing
+  pressure and the spark must not leak down its side; fix2, a ceramic insulator round the centre wire; break3, too cold and soot
+  fouls it, too hot and it lights the fuel early; fix3, the heat range (a longer ceramic nose runs hotter); break4, the gap wears
+  wider until the coil cannot push a spark across; fix4, tougher electrodes (platinum, iridium: Hagerty) and a new set on schedule;
+  reveal, a spark plug is a lightning bolt with a one-millimetre gap; stat "tens of thousands of volts"; tag, a man turns the key,
+  hears click-click and says "it started fine yesterday". Name no mileage, no fuel saving and no single inventor.
+  [Denso, Oct 13 2023](https://www.denso-am.eu/news/what-does-a-spark-plug-do-and-how-does-it-work),
+  [AMSOIL, Sep 7 2022](https://blog.amsoil.com/what-do-spark-plugs-do),
+  [Mobil](https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/how-do-spark-plugs-work),
+  [TP Auto Repair, Nov 9 2025](https://tpautorepair.net/how-exactly-does-a-spark-plug-work/),
+  [Clemson](https://cecas.clemson.edu/cvel/auto/actuators/spark-plugs.html),
+  [HowStuffWorks, hot and cold plugs](https://auto.howstuffworks.com/hot-cold-plugs-different.htm),
+  [Gale text on MadeHow](https://www.madehow.com/Volume-1/Spark-Plug.html),
+  [Georgia Tech Physics Book](https://www.physicsbook.gatech.edu/Spark_Plugs),
+  [Firgelli](https://www.firgelliauto.com/en-fr/blogs/mechanisms/ignition-plug),
+  [NGK, Spark Plug Basics](https://www.ngksparkplugs.com/about-ngk/spark-plug-basics),
+  [Hagerty](https://www.hagerty.com/media/?p=142208),
+  [Gas Engine Magazine, Dec 9 2020](https://www.gasenginemagazine.com/gas-engines/humble-spark-plug-zmtz20amzhur/),
+  [Jalopnik, Mar 29 2026](https://www.jalopnik.com/2130496/boschs-magneto-ignition-device-made-spark-plugs-possible),
+  [Dayton Daily News](https://www.daytondailynews.com/local/the-day-charles-kettering-earned-the-paperwork-that-helped-change-the-world/IK6TARCEOUABXEPZBER5RHY3WA/),
+  [Lemelson-MIT](https://lemelson.mit.edu/resources/charles-kettering),
+  [Franklin Institute](https://fi.edu/en/news/case-files-charles-f-kettering),
+  [ETHW](https://ethw.org/Charles_F._Kettering),
+  [AmericanTrucks, Oct 13 2023](https://www.americantrucks.com/what-do-spark-plugs-do-at-tech-guides.html)
+- The satellite dish idea of the 02:00 entry, its Arab angle found (one agent, 3 of 4 pages; satnews.com answered a redirect to an
+  http address and was not followed). Eutelsat's own pages (operator marketing, undated): "EUTELSAT 7 West A" at 7 degrees West
+  (launched "24/09/2011") and "EUTELSAT 8 West B" at 8 degrees West (launched "20/08/2015"), shared with the Egyptian operator
+  Nilesat; "Over 66 million homes in North Africa and the Middle East are already equipped for DTH reception of around 1000 Arabic
+  and international channels" and "reaching 95% of satellite TV homes in the region" (the 7/8 West page, which also says "300 HD
+  channels broadcasting at 7/8° West in 2023"); the broadcast page says "60 million homes receive TV channels from MENA's leading
+  7/8° West neighbourhood": 66 against 60 million, neither dated. The one dated figure is Advanced Television (Chris Forrester, Nov 16
+  2016): "52.3 million homes in the MENA region", "1,264 Arabic and international channels, of which 149 in HD", "44 per cent of
+  channels are exclusive to this position", from Eutelsat's TV Observatory ("March-April 2016", "over 10,000 consumers in six
+  markets": operator-commissioned). No page gives a home dish's aim for these satellites; its one dish line ("HOTBIRD", "dual-feed
+  dishes") is not about 7/8 West. Ours: "tens of millions of rooftops in the Arab world aim at the same two spots in the sky" is our
+  reading of the operator's numbers, not a count: a line with a figure says "the operator says".
+  [Eutelsat, MENA broadcast](https://www.eutelsat.com/broadcast/mena),
+  [Eutelsat, 7/8 West](https://eutelsat.com/es/home/satellites/78-west.html),
+  [Advanced Television, Nov 16 2016](https://www.advanced-television.com/2016/11/16/eutelsats-mena-coverage-tops-50m-homes/)
+- Next candidates (nothing read: from memory, check each before use): lightning rod, Fresnel lens, pacemaker, X-rays and ultrasound
+  (why the gel), stethoscope, life jacket, zoom lens, eraser, stapler, snorkel, lifeboat, hearing aid (why it whistles), carbon
+  monoxide alarm, water filter jug, 3D printer. Read this hour: spark plug, and the dish's Arab angle. Retry later: the two J&J
+  Band-Aid pages, the Scouting blog.
+
+Free sources (new only; one agent read 5 of 5 pages on three new picture models, another 5 of 5 on Z-Image's licence)
+- Z-Image-Turbo's licence, the open item of the 02:00 entry, is still not read from the maker: Hugging Face's official card answered
+  PROVENANCE_REQUIRED again (do not retry). Third-party lines, all Apache 2.0: CGWORLD (Japanese, Dec 9 2025) names "Apache-2.0"; the
+  T5B FP8 repack's licence field says "apache-2.0" and "This model strictly follows the original licensing terms" (the repacker's
+  words, undated); invideo's Z-Image page (Aug 6 2026, modified Oct 5; a vendor) "released Nov 2025 under Apache 2.0", commercial
+  use "Yes". The xlite-dev GitHub fork ("forked from Tongyi-MAI/Z-Image") lists a LICENSE file whose text the agent could not
+  see. Its README: "6B" parameters, Turbo "8 NFEs", a diffusers example at 1024x1024 with 9 steps ("This actually results in 8 DiT
+  forwards") and "Guidance should be 0 for the Turbo models", "fits comfortably within 16G VRAM consumer devices",
+  stable-diffusion.cpp "with as little as 4GB of VRAM", released 2025-11-26 (CGWORLD says Nov 27). No page names a portrait size.
+  So the step stays: a chat on the owner's computer opens the maker's card or LICENSE before anyone relies on it.
+- Three open picture models, new to these notes (weights to download; all need a GPU; the stacks named are NVIDIA CUDA, and the
+  owner's machine is the AMD Ryzen AI Max+ 395 mini PC of the Nov 30 21:00 entry: whether they run there is not checked).
+  SenseNova U1 (SenseTime; Gigazine, Apr 30 2026): "The license is the Apache License 2.0", 8B, "can run on home GPUs such as the
+  NVIDIA GeForce RTX 5090", for 2048x2048 "pre-processing time is 0.415 seconds and the generation time is 23.04 seconds", "scored
+  higher than Qwen-Image-2512 and Z-Image in quality tests for images containing text" (benchmark unnamed; only 2048x2048 named, no
+  9:16). The Nov 30 tracker (line 11925) lists a newer "SenseNova U1.6" of Nov 24: unread.
+  Boogu-Image-0.1 (the Boogu team; its README as reposted on Hugging Face, and aiweekly.co, Jul 16 2026, updated Aug 11): "License:
+  apache-2.0", 10B, Base, Turbo and Edit of 2026-06-16, 9:16 among the ratios ("1:1, 2:3, 3:2, 3:4, 4:3, 1:2, 2:1, 9:16, and 16:9")
+  at "1K, 1.5K, 2K" (Turbo 1K), the maker's VRAM table from 12 GB (fp8 weights and CPU offload) to 80 GB, tested on CUDA 12.6; its
+  text note: "long text, dense typography, small fonts, and complex design layouts can still produce typos". The same README calls
+  it "a research project only, and not an official model release" and "not intended for production deployment without additional
+  safeguards": the Apache tag and that sentence disagree, so read the repository's LICENSE before any commercial use. aiweekly's
+  "6 to 24 GB" does not match the maker's table; the benchmarks (Qwen-Image-Bench 53.58 against Qwen-Image-2512's 52.06) are the
+  maker's own, as aiweekly reports them.
+  Out: GLM-Image (Z.ai; VentureBeat, Jan 14 2026): 16B, MIT on Hugging Face against Apache 2.0 on GitHub, "approximately 252
+  seconds" for one 2048x2048 on an H100, and the author's own test met "maybe 20% or less" of the prompt. PRX (Photoroom, Nov 12
+  2025): Apache 2.0, 1.3B, a "1024-pixel" beta with nothing on text, sizes or VRAM: leave it.
+  Verdict (ours, untested): for credit-free pictures on the owner's computer, Z-Image-Turbo stays first once its card is read;
+  SenseNova U1 is next (the only one of the three with a home-card time); Boogu only after its LICENSE is read.
+  [Gigazine, SenseNova U1, Apr 30 2026](https://gigazine.net/gsc_news/en/20260430-sensenova-u1-image-generation-ai),
+  [aiweekly, Boogu-Image-0.1](https://aiweekly.co/alerts/boogu-image-01-open-sources-10b-apache-20-image-model-family),
+  [Boogu README (repost)](https://huggingface.co/Yanlis/Boogu-Image-0.1-Base-fp8),
+  [VentureBeat, GLM-Image, Jan 14 2026](https://venturebeat.com/technology/z-ais-open-source-glm-image-beats-googles-nano-banana-pro-at-complex-text),
+  [Photoroom, PRX, Nov 12 2025](https://huggingface.co/blog/Photoroom/prx-open-source-t2i-model),
+  [CGWORLD, Dec 9 2025](https://cgworld.jp/flashnews/01-202512-Z-Image.html),
+  [T5B Z-Image-Turbo-FP8](https://huggingface.co/T5B/Z-Image-Turbo-FP8),
+  [xlite-dev/Z-Image](https://github.com/xlite-dev/Z-Image),
+  [invideo, Z-Image](https://invideo.io/blog/z-image-ai-image-generator/)
+
+Trends (new only; one agent read 5 of 5 pages, all vendors selling a tool)
+- ClipSpeedAI (dev.to, last updated Nov 27 2026 per its metadata; its own data, no sample size for the percentages): a direct
+  statement in the first 2 seconds will "hold 67% more viewers through to 30 seconds" than a soft open; "face-centered" clips get
+  "34% higher average watch time"; clips with "more than 12% 'bridge language'" do "significantly worse"; its shape is "0-3 seconds:
+  The hook", "3-45 seconds: The payload", "45-60 seconds: The resolution with a hook forward" (ours: our builds are hook, then
+  breaks and fixes, then reveal and tag, the same shape). Argil (May 10 2026, modified Jun 4; opinion, unsourced): "Completion rate
+  above 60% - the hook is working", "Drop at the 3-second mark - the hook is failing", "Shares-to-views ratio above 5%", "Give any
+  new hook or format at least 5 videos before judging it", Reels "7 to 30 seconds for highest organic reach" (our 65-70 s builds are
+  longer: one unsourced line), one horror video "3.2 million views with 72% completion rate" (a third party's figure), and "TikTok,
+  YouTube, and Meta all have AI content labels, and some are becoming mandatory for realistic synthetic content" with the opinion
+  that "honest framing like 'AI-assisted'... typically outperforms hiding the production method": no platform page is cited, so read
+  YouTube's and TikTok's own label rules before relying on it. B2W (Sep 10 2026, a studio's B2B page), Nim (undated) and SubSub
+  (Sep 5 2025) hold nothing checkable. Argil's POV examples ("POV: You wake up in 1351 during the Black Plague", a Chernobyl one at
+  "21.8 million views") only echo the POV hook type already here (line 78).
+  [ClipSpeedAI on dev.to](https://dev.to/kyle_clipspeedai/the-science-of-viral-moments-what-ai-found-after-analyzing-10000-short-form-clips-861),
+  [Argil](https://www.argil.ai/blog/ai-videos-that-went-viral-58d69),
+  [B2W](https://www.b2w.tv/blog/best-3d-explainer-video-examples),
+  [Nim](https://nim.video/viralexplanations),
+  [SubSub](https://www.subsub.io/blog/how-to-find-viral-patterns-in-short-form-videos)
+
+Checked, nothing new
+- Higgsfield's unlimited pages are the same titles as before (7-day bonus, 11.11, New Unlimited, All Unlimited, Unlimited MCP,
+  plan change, 33 days): no window after Nov 28. YouTube Shorts news: only the Made on YouTube (Sep 23) pages. TikTok "December 2026"
+  trend pages: the results are the December 2025 pages (Kapwing, NewEngen). Year in Search 2026: not out (the 2025 pages and Windows
+  Report's title). Tubefilter: old archive pages. Free picture lists: the same pages (Krea, WaveSpeed, Overchat and others); new
+  domains seen and left unread: WP Tavern's "Top 10" (a tag address), Neuraplus, Jotform, AZ Big Media. A search for AMD's "Nitro-P"
+  (the nocode.mba tracker's Nov 20 line) returned only AMD's older Nitro-E, -T, -AR and SD2.1-Nitro pages: no Nitro-P page found.
