@@ -166,5 +166,10 @@
   "mean": "معدة",
   "hookq": "ليش CH ما بتنلفظ تش؟",
   "stay": "ضلك للآخر!"
- }
+ },
+ "accept_takes": [
+  "p03k",
+  "rc0_2"
+ ],
+ "accept_note": "kids 'Take some rest.' heard whole by hear.py; short take under the ding"
 }

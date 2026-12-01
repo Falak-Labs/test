@@ -166,5 +166,9 @@
   "mean": "إيصال",
   "hookq": "ليش P ما بتنلفظ؟",
   "stay": "ضلك للآخر!"
- }
+ },
+ "accept_takes": [
+  "w5"
+ ],
+ "accept_note": "kids 'receipt' heard whole by hear.py; one short word"
 }
