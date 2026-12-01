@@ -14515,3 +14515,68 @@ opinion or a test I ran this hour.
   [Motion Canvas GPL discussion](https://github.com/orgs/motion-canvas/discussions/1015),
   [Remotion LICENSE](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md),
   [Remotion FAQ](https://www.remotion.dev/docs/license/faq.md), [Remotion pricing](https://www.remotion.dev/docs/license/pricing)
+
+## 2026-12-01 10:00 PT (hourly runner, cloud run)
+
+New only (6 web-fetch agents tried 15 pages and read 14; failed: wizstar.com's front page, PROVENANCE_REQUIRED, tried once and not
+repeated). Quotes are the pages' words as the agents copied them; "ours" marks our own opinion; every number below is secondhand.
+- Trends: nothing new. Year on TikTok 2026 and Pinterest Predicts 2027 are still not out (the searches return TikTok Next 2026 of Jan 14
+  2026 and the 2026 Pinterest edition). The Shorts originality and freshness changes are already here (the Oct 1 2026 re-upload cut and
+  TunePocket's freshness page). No hook or format page was read this hour.
+  [TikTok Next 2026](https://newsroom.tiktok.com/introducing-tiktok-next-2026-our-trend-forecast-for-marketers-for-the-year-ahead?lang=en),
+  [Pinterest Predicts 2026](https://newsroom.pinterest.com/en-au/news/pinterest-predicts-nonconformity-self-preservation-and-escapism-drive-21-trends-for-2026/)
+- Wizstar (wizstar.com), new here (zero hits before); its own front page could not be read, so these are three third-party pages:
+  (1) Aug 7 2026 press release (PRNewswire via TechNode): it launched Seedance 2.5 and MiniMax H3. H3 is "available free of charge with
+  unlimited access for all platform users" (up to 15 seconds, up to 2K); Seedance 2.5 needs "paying US$0.99 or subscribing to any Wizstar
+  membership plan" and gives "native 30-second video generation". (2) Stork.AI review (modified Nov 11 2026, prices checked Nov 10): the free
+  plan is "20 credits to try"; Seedance 2.5 costs "22 credits/second" at 720p only; H3 costs "6 credits/second" at 720p, which does not match
+  August's "free ... unlimited" line (a launch offer that ended, or Stork leaving it out: unknown); Starter $18.05 a month ($10.99 the first
+  month), Plus $36.27, Pro $166.32; paid plans export "without a watermark" and commercial use is "subject to terms". (3) Nov 30 2026 press
+  release: Wizstar R1, a new video model with native audio and video, is "available to all users who log in to Wizstar, with no paid
+  subscription required", plus a "limited-time Unlimited generation benefit" for annual and Plus-or-higher members; $0.06 a second (the fetch
+  tool's summary of a truncated page, not verbatim). Not stated on any page read: R1's free credits or limits, a watermark on free output,
+  9:16, commercial terms for free output, any end date. Ours: Seedance 2.5 is paid there, so it does not replace the free Seedance window;
+  R1 and H3 are leads to try once in a browser with a login (the Dreamina list of Oct 24 2026 does not name Wizstar), not pipeline sources.
+  [TechNode, Aug 7](https://technode.global/prnasia/wizstar-launches-seedance-2-5-and-minimax-h3-further-expanding-its-ai-video-capabilities/),
+  [Stork.AI](https://www.stork.ai/en/wizstar),
+  [PR Newswire, Nov 30](https://prnewswire.com/news-releases/making-ai-video-creation-more-affordable-wizstar-r1-takes-1-spot-on-product-hunt-302952479.html)
+- Creen (creen.ai), new here (zero hits before): "Free and unlimited daily generations on select models" (it names Z-Image Turbo, Seedream
+  5.0 Lite and Nano Banana 2); premium models (Sora 2 Pro, VEO 3.1) "consume credits when you opt in"; "No sign up, no login"; "no watermark
+  on select tiers" (which tiers: not stated); its FAQ: "Yes. Outputs you generate are yours to use for personal and commercial work,
+  subject to our content policy"; operator CODESAIL LIMITED, Kwun Tong, Hong Kong; the daily quota is not stated. Ours: the same picture
+  models are unlimited for us on Higgsfield, so Creen is only a backup in a browser, and an unknown operator means no logo or brand art.
+  [Creen](https://www.creen.ai/)
+- Google Vids allowance, a conflict: BigGo (Sep 26 2026, secondhand; Google's own announcement of Sep 23 not read) says personal Google
+  accounts get "six video generations a month" at 1080p in Google Vids (model Gemini Omni 1.1 Flash; resets on the 1st at 12:00 AM Pacific;
+  Flow draws on the same allowance; invisible SynthID; "promotional and subject to change"); clip length, audio, 9:16, countries and
+  commercial use are not stated. These notes already hold "up to three 15-second videos a month" for Vids (the Nov 24 07:05 and Nov 25 20:05 PT entries).
+  Quote neither number until Google's own page is read. [BigGo](https://finance.biggo.com/news/07c65cc5-d4c3-44a6-a1cd-cf009de26a8d)
+- Sound-effect licences (reference only: kit/bik/sfx.py makes every effect in code, so no licence is needed). Two 2026 comparisons, the
+  sites' own licence pages not read: Pixabay is not CC0 (Sonilo) but CC0-like (AssetHoard), and Sonilo says some Pixabay audio is
+  registered with Content ID (our line "try any Pixabay music on one upload first" stands); BBC Sound Effects: "The free license allows
+  non-commercial, personal or research use" (so not for monetised YouTube or social); ZapSplat needs a credit on the free tier; ElevenLabs
+  free-plan output is not for commercial use (all per the articles). New names here (all unread beyond one line): Sonilo's own library (says commercial use incl.
+  monetised video and paid ads, no credit, no account, not Content ID registered: its own claim), OpenGameArt (CC0, CC BY or GPL per
+  item), Incompetech (CC BY), ccMixter, Free Music Archive and Orange Free Sounds (Creative Commons, varies per item), SoundBible
+  (largely CC0 or credit), Freesfx.co.uk and Fesliyan Studios (free with credit), Adobe's free SFX ("royalty-free"), 99Sounds, A Sound Effect, GameSounds.xyz, FindSounds, Tabletop Audio.
+  [Sonilo, Sep 29 2026](https://sonilo.com/blog/comparisons/best-free-sound-effects-sites-2026),
+  [AssetHoard, Aug 12 2026](https://assethoard.com/blog/free-sound-effects-2026), [Mixkit](https://mixkit.co/free-sound-effects/)
+- New vein: Lottie animations (animated vector icons and effects) for the skia kit, new here (zero hits before). LottieFiles' help
+  article says free animations are "covered under the Lottie Simple License", which "allows anyone to download public animation files from
+  LottieFiles and use them for both personal and commercial purposes, free of charge", and lists "Display them publicly or use them in
+  digital content" and "Download, reproduce, modify, publish, and distribute animations"; a rendered video is not named, and attribution,
+  redistribution of the JSON, resale and AI-training terms are not stated on the two pages read (the licence text itself was not read;
+  the page is undated). Render path: rlottie-python (a wrapper of Samsung's rlottie; the 1.0.2 page, Feb 11 2023, says "Newer release
+  available (1.3.8)") has render_pillow_frame(frame_num, buffer_size, width, height, bytes_per_line), which returns a PIL image, and
+  save_animation (APNG, GIF or WebP); 1.0.2 has manylinux wheels for CPython 3.8 to 3.11; its licence and the rlottie licence are not
+  stated on the pages read, and a numpy output is not stated. Skia's own Lottie player is Skottie (skia.org page; skia-safe and SkiaSharp
+  have it, from search titles only): whether skia-python 144.1 exposes it is untested, because the pip install of skia-python meant to
+  test it was refused by this run's permission check (not retried, no workaround). Ours: a later option for polished check marks, arrows
+  and confetti in v4 builds; before any use read the Lottie Simple License text, each animation's own page and rlottie's licence, and
+  test Skottie in a scratch folder.
+  [LottieFiles help](https://help.lottiefiles.com/hc/en-us/articles/900002438343-Can-I-use-a-free-animation-on-Lottiefiles-for-commercial-business-use),
+  [rlottie-python 1.0.2](https://pypi.org/project/rlottie-python/1.0.2),
+  [rlottie-python docs](https://rlottie-python.readthedocs.io/en/latest/rlottie_python.html),
+  [Skottie](https://skia.org/docs/user/modules/skottie/)
+- Higgsfield: no new free or unlimited window. A search for new unlimited announcements returned only the changelog (read in the 06:00
+  entry), the plan-change and 7-day-bonus pages and the free 72-hour trial page, all already here.
