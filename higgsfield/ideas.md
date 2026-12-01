@@ -12399,8 +12399,8 @@ Trends and free sources (new only)
 
 ## 2026-11-30 19:00 PT (hourly runner, cloud run)
 
-Builds (three new everyday ideas for v4's TOPICS rule; none had a hit in LINEUP, kit/series or these notes before; seven
-web-fetch agents read 41 of the 45 pages they were given; the gas-pump idea the search turned up again is in the 01:00
+Builds (three new everyday ideas for v4's TOPICS rule; none had a hit in LINEUP, kit/series or these notes before; eight
+web-fetch agents read 42 of the 48 pages they were given; the gas-pump idea the search turned up again is in the 01:00
 entry already)
 - Chicken gun, "Why do plane makers fire dead chickens at their own planes?" (planes; the strongest hook of the three).
   Why: "The first recorded chicken gun was built in 1942 by the US Civil Aeronautics Administration", after a DC-3
@@ -12532,6 +12532,14 @@ Trends (new only; most pages are vendors, marked)
   [CapCut](https://www.capcut.com/create/short-form-video-algorithm-changes-2026),
   [Social Media Examiner](https://www.socialmediaexaminer.com/the-science-of-attention-creating-short-form-videos-people-wont-skip/),
   [Fueler](https://fueler.io/blog/top-tiktok-trends-in-europe)
+- Search demand (Similarweb, "Most Searched Things on Google in 2026", published Nov 12 2026, October data; a vendor's own
+  estimates, a monthly list and not Year in Search; its trending table is a model summary): in the worldwide top 100,
+  22 soccer queries make 31.2% of the volume; in the US top 100, 49 NFL or college-football queries make about 37%;
+  trending #1 "cricbuzz" and #10 "f1"; no "how" or "why" question and no science, plane, food, money or home term
+  appears (it is a keyword list). Our reading: football and F1 are where the searches are, which fits builds 121 (the
+  offside robot) and 130 (the halo), a football-pitch build and the F1 weekend; the page cannot say how a how-it-works
+  video should be titled.
+  [Similarweb](https://www.similarweb.com/blog/marketing/content-marketing/top-trending-keywords/)
 
 Calendar pegs (new; headlines only, pages unread)
 - F1's season finale is at Yas Marina, Abu Dhabi, Dec 3-6 2026 (Gulf Today, Nov 13: "Abu Dhabi set to host 18th
@@ -12572,9 +12580,9 @@ Checked, nothing new
 - Year in Search 2026, Pinterest Predicts 2027 and Year on TikTok 2026 are not out (searches returned the 2025 and 2026
   editions) and no December 2026 trend page exists yet; weekly roundups of Nov 20-30 (FINN Partners, Social Ketchup,
   Emplifi, SocialBee, Month in Digital) held nothing on Arabic features, scheduler or API changes, or AI-label rules
-  for YouTube or TikTok uploads. Unread leads: Windows Report's "A Quick Look At Google's Year in Search 2026" and
-  Similarweb's "Most Searched Things on Google in 2026" (read both when Year in Search lands, about Dec 3-4), YouTube's
-  full animation report (youtube.com/trends/report/tr26-animation-trends-report/, named in its blog), Saudi Gazette's
-  chicken-gun article. Not readable: the Notion page "How to Get Free Unlimited AI Video Generation on 20 Top Models
+  for YouTube or TikTok uploads. Unread leads: Windows Report's "A Quick Look At Google's Year in Search 2026" (client
+  error on the one try), YouTube's full animation report (youtube.com/trends/report/tr26-animation-trends-report/,
+  named in its blog; the fetch tool's permission step was not answered), Saudi Gazette's chicken-gun article; read
+  Google's own Year in Search page when it lands, about Dec 3-4. Not readable: the Notion page "How to Get Free Unlimited AI Video Generation on 20 Top Models
   2026" (needs JavaScript) and plainenglish's "Best 6 Free AI Video Generators" (client error). Open-weight video (LTX
   2.5, MiniMax H3) and Sora's closing (Apr 26 2026) are here already.
