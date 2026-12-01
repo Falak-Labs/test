@@ -1,0 +1,233 @@
+{
+ "slug": "ep131-velcro",
+ "kit": "velcro",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Velcro was copied from a seed that stuck to a dog.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "How do you copy a grip that lets go with one tug?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "You make a strip of thousands of tiny hooks, because one hook holds almost nothing.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But hooks need something to grab. What do they hold on to?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "You add a second strip covered in soft loops, so the hooks slip in and hold.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the first strips were made of cotton, and cotton wore out after a few uses.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So he switched to nylon, because nylon is tough and springy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But if it holds so well, how do you ever get it open?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Peel it from one end. That lifts one row of hooks at a time, so it opens easily.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a manhole cover.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Thousands of tiny hooks lock into soft loops, and a peel opens them row by row.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "A Swiss engineer, George de Mestral, patented it in 1955. The name joins two French words, velvet and hook.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built Velcro yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It can hold a shoe shut, but it can't open quietly in a library.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 67.63,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/190",
+   "mix_lines_off": [
+    "L11 2 diff  | Thousands of tiny hooks lock into soft loops, and appeal opens them, row by row.",
+    "L12 2 diff  | A Swiss engineer Georges de Mistral patented it in 1955. The name joins two French words, velvet and hook."
+   ],
+   "size_mb": 12.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "نسخوا فكرة الفيلكرو من بذرة علقت بكلب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "كيف تسوي شريط يمسك قوي، وبعدين يفتح بسحبة وحدة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "تسوي شريط فيه آلاف الخطاطيف الصغيرة، لأن الخطاف الواحد ما يمسك شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الخطاطيف تحتاج شي تمسكه. وش هو؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "تحط شريط ثاني مغطى بحلقات ناعمة، فتدخل الخطاطيف فيها وتمسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس أول الشرايط كانت من القطن، والقطن يتلف بسرعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فجرّب النايلون، لأنه قوي ويرجع لشكله بعد كل شدّة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "طيب، ولو مسكها قوي كذا، كيف تفتحها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "تقشرها من الطرف، ترفع صف خطاطيف كل مرة، عشان كذا تنفتح بسهولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني غطاء المنهول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "آلاف الخطاطيف الصغيرة تدخل في الحلقات الناعمة، والتقشير يفتحها صف صف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "المهندس السويسري جورج دو ميسترال سجّل براءته سنة ألف وتسعمية وخمسة وخمسين. والاسم من كلمتين فرنسيتين: المخمل والخطاف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت الفيلكرو بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "يقفل الحذاء، بس ما يفتح بهدوء في المكتبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.23,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.9,
+   "cover": true
+  }
+ }
+}
