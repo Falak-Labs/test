@@ -129,3 +129,5 @@ episodes:
   - {slug: ep124-blackbox, kit: blackbox, look: 2}
   - {slug: ep125-touchscreen, kit: touchscreen, look: 2}
   - {slug: ep126-gps, kit: gps, look: 2}
+
+  - {slug: ep127-golfball, kit: golfball, look: 2}
