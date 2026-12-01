@@ -1,0 +1,14 @@
+Most of the internet between countries runs along the sea floor.
+But oceans are deep. So how does a message cross one in a blink?
+The cable is as thick as a garden hose. Inside, glass threads thinner than a hair carry flashes of light.
+But light fades. After a few dozen kilometers, the message is too faint.
+So boosters called repeaters, spaced along the cable, make the light strong again.
+But the sea floor has no power outlets. So what runs the repeaters?
+A wire inside the cable carries power from the shore.
+But anchors and fishing nets drag across the sea floor and cause most breaks.
+So near the coast, cables wear steel armor and get buried. Ships haul them up for repairs.
+Follow along, because next we are building a card that has no battery.
+Messages cross the ocean as flashes of light in glass, boosted and powered all the way.
+About 99 percent of it goes this way. In 1858, ninety-eight words took almost sixteen hours.
+And congrats, you just built an undersea internet cable yourself.
+It crosses an ocean in a blink, and your call still freezes mid-sentence.

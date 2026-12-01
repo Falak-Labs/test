@@ -1,0 +1,14 @@
+Your bank card has no battery but still runs a tiny computer.
+There is no plug either. So where does the power come from?
+The reader makes an invisible magnetic field. A wire loop in your card turns it into electricity.
+But what if someone tries to read your card across the room?
+They can't, because the field only reaches a few centimeters, about two thumbs wide.
+And what if a thief records the signal when you tap?
+The chip makes a new secret code for every purchase, so a copy is useless.
+Phones do it too, but a phone has no card inside.
+So it keeps a stand-in number, and the shop never sees your real one.
+Follow along, because next we are building the halo that protects a Formula 1 driver.
+The reader lends the card power for a moment, and the chip answers with its code.
+A tap should take under half a second. Hong Kong's trains took tap cards in 1997.
+And congrats, you just built a tap-to-pay card yourself.
+Paying takes half a second. Finding the card in your bag takes much longer.
