@@ -12724,3 +12724,183 @@ Checked, nothing new
 - Free stock footage and free picture listicles (Colorlib, TechRadar, Wyzowl, Swarmify, Vecteezy, Coverr, CapCut,
   Hootsuite, Speckyboy; WP Tavern, Fotor, Krea, Overchat, Zoviz, Sozee) list the sites and tools already here; the free
   picture routes stay Higgsfield's unlimited models until Jan 13 and Flow's daily Nano Banana Pro pictures.
+
+## 2026-11-30 21:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule; none had a hit in LINEUP, episodes.yml, the kit names or these
+notes; four web-fetch agents read all 29 pages they were given for these and for the free-source lead below, but
+Wikipedia's Tetra Pak page was summarised by the tool after its first part and LTX-2.5's binding LICENSE file was not
+read). Pick by strength: the power line has the cleanest
+proof (one wire is one voltage) and a real loss number, the Plimsoll line has the best story (a fight to stop ships being
+overloaded), the carton is the most everyday (every home has one).
+- Power line, "Why don't birds get shocked on a power line?" (the home; ours: no page read mentions Saudi Arabia or the
+  Gulf, so get a Gulf source before a line says "like in Riyadh"). One wire is safe: BBC Science Focus, "It's not voltages
+  per se that kill, but voltage differences" (its bird sits on a line "at, say 35,000 volts"); MIT: feet at "the same
+  electrical potential", so "No moving electrons means no electric current" (a bowling-ball picture); Physics Van
+  (Illinois): "It's not the bird that has negligible resistance, it's the wire"; NIEHS: birds "do not create a path of
+  lower resistance than the wire itself" and sit there "even in the rain". When it kills: a second wire (MIT; Physics
+  Van: larger hawks and eagles "stand with one foot on each of two different power lines", "wing tips may brush across
+  two phases") or a wire plus something grounded (SCE: "equipment or other metal that is grounded"; NIEHS: "a grounded
+  object (such as a wooden pole)"); SCE's bird program adds "greater spacing of wires or protective covers on
+  distribution poles". Why the voltage is so high: Practical Engineering, "Reducing the current by half will cut the lost
+  power to one-fourth" and transformers "boost the voltage up to 100,000 volts and sometimes much higher"; Energy
+  Education: loss is current squared times resistance, overhead lines run "between 100 kV and 800 kV", "about 6% of the
+  electricity is lost" (US, EIA, all lines to the home); EEPower's worked example (assumed 0.05 ohm a km, 100 MW sent 200
+  km): at 11 kV the loss is "827MW" (more than was sent, so that line could not work), at 220 kV "2.07MW", "97.93%"
+  delivered (the arithmetic holds for one phase: about 9,091 A and 454.5 A through 10 ohms). Spacing: "Each phase is
+  spaced far enough from the other two to avoid arcing" (Practical Engineering); "9 discs" on "a 138 kilovolt line" with
+  the rule "multiply the number of discs by 15" (about 135, so approximate); Physics Van "3-12 feet of ceramic
+  insulators". Care: "400,000 volts" is on no page, use "up to 500,000 volts" (Physics Van) or "between 100 kV and 800
+  kV" (Energy Education); Physics Van's first answer says the lines are insulated and is marked "incorrect" on its own
+  page (a reader says they "are NOT insulated", Practical Engineering agrees long lines carry bare wire), so do not
+  script "insulated wire"; no page says wet feathers kill, or compares death rates of long lines and street lines; the 6%
+  is the US, long lines and street lines together; Harvard's bird demo runs on 120 volts; the 11 kV loss is an assumed
+  example, not a real line. Build-It use (ours): hook "Birds sit on a wire that could kill you, and nothing happens.";
+  break1 the power station is far away and a big current heats the wire and wastes the power; fix, push the voltage up so
+  the current is small (half the current, a quarter of the loss); break, that voltage tries to jump through the air; fix,
+  stacks of insulator discs and wide gaps between the three wires; break, a bird that touches two wires gets the
+  difference; fix, one wire is one voltage, so nothing flows through a bird that touches only it; reveal, a difference
+  hurts, not the number; tag, a cat at the window counting the birds on the wire; stat "100 TO 800 KV".
+  [BBC Science Focus](https://www.sciencefocus.com/science/why-dont-birds-get-electrocuted-while-perching-on-power-lines/),
+  [MIT](https://engineering.mit.edu/ask-an-engineer/how-do-birds-sit-on-high-voltage-power-lines-without-getting-electrocuted),
+  [Physics Van](https://van.physics.illinois.edu/ask/listing/1341),
+  [NIEHS](https://www.niehs.nih.gov/health/kids/topics/natural-world/wildlife/animals/high-wire),
+  [Harvard](https://sciencedemonstrations.fas.harvard.edu/presentations/bird-high-voltage-transmission-line),
+  [SCE](https://energized.edison.com/stories/why-can-birds-sit-safely-on-power-lines),
+  [Practical Engineering](https://www.practical.engineering/blog/2019/9/24/how-do-electric-transmission-lines-work),
+  [Energy Education](https://energyeducation.ca/encyclopedia/Electrical_transmission),
+  [EEPower](https://eepower.com/technical-articles/principles-of-high-voltage-transmission/)
+- Plimsoll line, "Why is there a line painted on the side of every ship?" (ships; ours: no page read mentions the Gulf,
+  so get a Gulf source before a line says it). The problem: overloaded "coffin ships" (RMG, History Hit, Victorian Web);
+  no page gives a death toll: History Hit has "over 2,000 cases" of sailors tried for refusing to board, RMG says "nine
+  out of 12 prisoners" in south-west England jails were sailors. Who: Samuel Plimsoll (1824-1898), Liberal MP for Derby
+  from 1867 (History Hit), began investigating in 1870 (RMG); his book "Our Seamen" is 1872 (History Hit, Irish Times)
+  or 1873 (Wikipedia), the Royal Commission on Unseaworthy Ships 1872 (RMG, Wikipedia) or 1873 (History Hit); a
+  government bill was dropped in 1875 (History Hit). The Merchant Shipping Act 1876 made a load line compulsory for
+  British foreign-going ships and coasters "over 80 tons" (History Hit; Wikipedia "over 80 GRT", the disc "twelve inches
+  in diameter"), but it "allowed the shipowners to paint the line where they saw fit" and "some painted it on the
+  funnel" (Victorian Web; History Hit "left to ship owners to decide"). Fixed place by law: 1890 (History Hit, Victorian
+  Web) or 1894 (RMG, Wikipedia); foreign ships in British ports 1906 (RMG, History Hit, Wikipedia); the first
+  international convention 1930, another 1966 (History Hit, Wikipedia). The marks: a circle with a line through its
+  centre at the summer level, and the letters TF (tropical fresh water), F (fresh water), T (tropical), S (summer), W
+  (winter), WNA (winter North Atlantic) (Wikipedia, NOAA, Victorian Web, History Hit agree). Why they differ: "warm water
+  is less dense than cold water, providing less buoyancy" and fresh water (1,000 kg/m3) is less dense than seawater
+  (about 1,025), so a ship at her fresh-water mark "will float at her summer mark" in the sea (Wikipedia); "LR" are
+  Lloyd's Register's letters (Victorian Web, Wikipedia); Lloyd's own earlier rule of 1835 was "three inches of freeboard
+  per foot of hold depth" (Wikipedia, History Hit). Care: Wikipedia says the mark "was invented in 1876 by Samuel
+  Plimsoll" but it and RMG describe older Venetian and other marks, so say he got it made law, not that he invented the
+  idea; RMG calls Plimsoll a "coal merchant" while History Hit says he failed to become a London coal merchant; the
+  "plimsoll shoe" name story is on none of the six pages (Wikipedia only links the shoe): find a source before a line
+  uses it; NOAA's "disappear below the waterline" is on no other page; the Irish Times (1998) alone gives Bristol as his
+  birthplace. Build-It use (ours): hook "A painted line on a ship's side was won in a fight over drowning sailors.";
+  break1 owners load old ships past what is safe; fix, Lloyd's rule of three inches of freeboard per foot of hold;
+  break, owners paint the line wherever they like, even on the funnel; fix, the line goes in one fixed place by law;
+  break, a ship sits lower in fresh or warm water than in cold salt water; fix, extra marks for fresh, tropical, winter
+  and the North Atlantic winter; reveal, a ship may load only until the right mark meets the water; tag, a suitcase
+  packed until it will not close, a line drawn on its side (no text).
+  [RMG](https://www.rmg.co.uk/stories/maritime-history/samuel-plimsoll-ship-safety),
+  [History Hit](https://www.historyhit.com/the-plimsoll-line-how-samuel-plimsoll-made-sailing-safer/),
+  [Victorian Web](https://victorianweb.org/victorian/history/plimsoll.html),
+  [NOAA](https://oceanservice.noaa.gov/facts/plimsoll-line.html),
+  [Wikipedia](https://en.wikipedia.org/wiki/Load_line_(watercraft)),
+  [Irish Times](https://www.irishtimes.com/news/plimsoll-was-sailors-saviour-1.159303)
+- Milk carton, "Why can milk in a box sit on a shelf for months?" (food; ours: the two Tetra Pak Saudi pages (en-sa)
+  hold no Saudi or Gulf fact, so get one before a line says "in Saudi shops"). Layers: "six-layer technology" (Tetra Pak
+  UHT page); the sheet's drawing labels four polyethylene, one aluminium, one paperboard (Tetra Pak US sheet); paperboard
+  "about 70 percent" and it "gives the package its rigidity and strength", "the polymers keep moisture out", aluminium
+  "protects against light and oxygen" and is "eight times thinner than a human hair" (Tetra Pak materials page), "up to
+  5%" of the material (Wikipedia); no Tetra Pak page prints a polyethylene percent. UHT: "heated to at least 275 F for
+  four seconds, then immediately cooled to 68 F" (Tetra Pak US sheet; only Fahrenheit is printed, so about 135 C and 20 C
+  by our conversion); aseptic: "the product and the package are sterilized separately and then combined and sealed in a
+  sterile atmosphere" (Wikipedia). After opening it "must be consumed or refrigerated" (US sheet; no page gives days).
+  Unopened shelf life differs: "up to four months" (en-sa facts page), "up to six months" (en-sa UHT page), "up to 12
+  months" depending on the raw milk and the climate (US sheet), "one year" (Wikipedia): say "months", not a number.
+  History: Ruben Rausing (1895-1983) co-founded Akerlund & Rausing in 1929; the tetrahedron patent was filed 27 March
+  1944 (Wikipedia, Rausing page); AB Tetra Pak, Lund, 1951; the Tetra Classic pack 1952; its aseptic version 1961; the
+  Tetra Brik, "a package in the shape of a rectangular cuboid", 1963, aseptic 1969 (Wikipedia, Tetra Pak page) or 1968
+  (Wikipedia, Rausing page); the two Wikipedia pages name the first dairy differently (Lundaortens Mejeriforening, Lundabygdens Mejeri): do
+  not name it. Care: a campaign page for India says milk "does not require boiling before use" and "no refrigeration
+  needed" while the US sheet says refrigerate after opening: never script "never needs a fridge"; no page says why the
+  brick shape was chosen (do not say "it stacks better" without a source); no page says how fast fresh milk spoils.
+  Build-It use (ours): hook "Milk in a paper box can sit on a shelf for months."; break1 fresh milk goes off in days
+  without a fridge (needs a source line); fix, heat it to 135 C for four seconds and chill it at once (UHT); break, one
+  germ from an ordinary bottle or lid brings it back; fix, sterilise milk and carton separately and seal them in sterile
+  air; break, paper alone soaks through; fix, plastic layers keep the wet in; break, light and air still slowly spoil it;
+  fix, a foil layer eight times thinner than a hair; reveal, six layers, about 70% of it paper; tag, the carton corner
+  that never opens straight and splashes you.
+  [Tetra Pak, long-life milk (en-sa)](https://www.tetrapak.com/en-sa/about-tetra-pak/who-we-are/facts-figures/facts-about-long-life-milk),
+  [Tetra Pak, UHT (en-sa)](https://www.tetrapak.com/en-sa/solutions/categories/dairy/white-milk/uht-milk/facts-about-uht-milk),
+  [Tetra Pak, materials](https://www.tetrapak.com/en-gb/solutions/packaging/packaging-material),
+  [Tetra Pak, India campaign](https://www.tetrapak.com/en-in/campaigns/milk-in-tetra-pak-needs-no-boiling),
+  [Tetra Pak US sheet](https://www.tetrapak.com/content/dam/tetrapak/publicweb/us/en/packaging/Good%20P_P_P%20Infographic_US.pdf),
+  [Wikipedia, Tetra Pak](https://en.wikipedia.org/wiki/Tetra_Pak),
+  [Wikipedia, Ruben Rausing](https://en.wikipedia.org/wiki/Ruben_Rausing)
+- Next candidates, from a scan of about 250 everyday words that had zero hits in LINEUP.md, episodes.yml, the kit names
+  and these notes on Nov 30 21:00 PT (nothing read, the stories below are from memory: check each before use): contact
+  lenses (Otto Wichterle, 1961, a home-built machine; the Science History Institute's article and Radio Prague's
+  "Contact lenses - 1961's Christmas present to the world" came up in a search, keep the politics out), e-ink (reading a
+  Kindle in the sun), child-proof pill caps, Post-it (the glue that failed), Band-Aid (Earle Dickson, 1920), the
+  helicopter's tail rotor, the lightning rod, the Fresnel lens, the pacemaker, the espresso machine, X-rays and
+  ultrasound, the stethoscope. Not zero: "tyre" has other hits, so check LINEUP before a tyre-tread idea.
+  [Science History Institute](https://www.sciencehistory.org/stories/magazine/politically-unreliable-the-state-v-otto-wichterle/),
+  [Radio Prague](https://english.radio.cz/node/8736952)
+
+Trends (new only)
+- Made on YouTube 2026, the Middle East edition (Google's regional blog, Sep 23 2026, read with Google's global summary
+  and Uppbeat, Sep 30): the regional page calls itself "an amended version" and holds no Arabic or Saudi item and no
+  Middle East dates, so nothing there changes the Arabic channel's plan. It links two stories not read, one on YouTube
+  Shopping arriving in the Middle East (its address names Saudi Arabia, the UAE and Egypt) and one on changes to the
+  Partner Program: leads for claude/build-it-money-plan.md, whose YPP lines come from Aug 2026 and Nov 19. Not in these
+  notes yet, all about money or tools rather than Shorts reach (Uppbeat unless noted): "YouTube Creator Partnerships"
+  "now available in 20 countries"; shopping affiliate "expanding to 35 countries by the end of the year"; "Insights" and
+  "Research" areas that show past video performance and "outlier videos" (its "rolling out now" is unclear for this
+  one); thumbnail generation that matches the channel's style (Google). Already here, same status: real-time auto
+  dubbing (announced; Uppbeat says piloted from early 2027; Arabic not named), Custom Feeds (US viewers first: "outside
+  the US" it "won't reach your viewers yet"), likeness detection on mobile.
+  [Google, Middle East edition](https://blog.google/intl/en-mena/product-updates/connect-communicate/innovation-for-the-youtube-era-whats-new-for-viewers-and-creators/),
+  [Google, global](https://blog.google/products-and-platforms/products/youtube/made-on-youtube-updates-2026/),
+  [Uppbeat, Sep 30 2026](https://uppbeat.io/blog/creator-news/made-on-youtube-2026-brings-new-youtube-tools-for-editing-earning-and-more)
+
+Free sources (new only)
+- Local open-weights video on the owner's own computer (new to these notes: "EVO-X", "Ryzen" and "Strix" had no hit; the
+  biggest lead since the Nov 28 end). list_triggers names the computer bound to the Scary daily round and the Yallah Say
+  check "alex-EVO-X3". GMKtec's EVO-X3 is a real mini PC: Ryzen AI Max+ 395 (16 cores), Radeon 8060S (40 compute units),
+  128 GB LPDDR5X-8000 soldered, "up to 96GB can be allocated as graphics memory", 2 or 4 TB, $3,799.99 for 128GB/2TB
+  (TechRadar review, Sep 12 2026; T3, Jul 15 2026, gives the same price). That the owner's machine is this model is a
+  name match only, not verified: one system-info line in a chat that has the device would settle it. If it is, open
+  weights run there with no credits, no queue and no window. AMD's ROCm blog (Jul 14 2026) runs ComfyUI natively on
+  Windows (ROCm 7.2.1, PyTorch 2.9.1, installed with pip, no WSL) and times Wan 2.2 text-to-video (14B fp8 with a 4-step
+  LoRA) at 640x640, 81 frames: 26 min 51 s steady, 36 min 14 s cold, about 42 GB of GPU memory at peak (clip length in
+  seconds is not printed); SDXL 1024x1024 took 18.41 s and Flux.1-dev 1024x1024 77.56 s. AMD's Jan 5 2026 post offers a
+  one-click Windows installer and recommends a "128GB system (set to 64GB VGM)". A GitHub user on a 128 GB Strix Halo
+  GMKtec (post says "NUC EVO 2", Ubuntu 25.10, ROCm nightlies) reports "10-second video with audio in ~10 minutes" with
+  LTX-2 (resolution not stated; ROCm/TheRock discussion 2845, Jan 10 2026); an Aug 22 comment with LTX-2.3 (22B bf16,
+  544x960) gives about 49 s a step at 97 frames and a much slower run at 233 frames. Rights: the LTX-2.5 model card
+  (Lightricks, gated behind a form) says "Commercial and production use at no cost" under $10M annual revenue (the
+  binding LICENSE file was not read); LTX-2.5 makes native audio and native multi-shot, width and height must divide by
+  32 and frames must be 8n+1; ComfyUI 0.32 or newer has templates (ComfyUI post, Aug 12 2026; its hosted LTX nodes are
+  paid). Care: TechRadar "couldn't complete a comparable video-generation test" and its title says "the software still
+  needs work" (its bundled manager called the chip "unsupported by its current runtime manifests", and the NPU stayed
+  at 0% until Lemonade was installed): that is setup, not a block; the AMD and GitHub routes use different ROCm
+  versions and operating systems; the LTX-2.5 model card lists CUDA 12.7 or newer (Nvidia), so an AMD run depends on
+  ROCm builds like the GitHub thread's; none of this is tested by us. Verdict: slow (a few clips an hour, not six-shot
+  30 s jobs) but unlimited and with rights for posts, so it is a way to make the hero shots a v4 build could use; a
+  one-hour test for the chat that has the device (the Scary chat).
+  [TechRadar](https://www.techradar.com/pro/gmktec-evo-x3-mini-pc-review),
+  [T3](https://www.t3.com/us/tech/computers-pcs/fizzing-with-power-and-built-for-ai-the-gmktec-evo-x3-makes-a-mockery-of-the-components-crisis-128gb-ram-4tb-ssd-and-strix-halo-processing),
+  [AMD ROCm blog](https://rocm.blogs.amd.com/artificial-intelligence/comfyui-windows/README.html),
+  [AMD x ComfyUI](https://www.amd.com/en/blogs/2026/amd-comfyui-advancing-professional-quality-generative-ai-ryzen-radeon.html),
+  [ROCm/TheRock 2845](https://github.com/ROCm/TheRock/discussions/2845),
+  [LTX-2.5 model card](https://huggingface.co/Lightricks/LTX-2.5),
+  [ComfyUI](https://blog.comfy.org/p/ltx-25-day-0-support-in-comfyui)
+
+Checked, nothing new
+- Free AI video lists searched again (Scrimba, Dreamina's "recurring credits vs one-time trials", Renderforest, WaveSpeed,
+  Programming Insider, CapCut, Artlist, Krea, fast.io, HeyGen, Atlas Cloud, CrePal): the same pages and vendors as the
+  earlier entries, not re-read. The Cyber Monday AI deal lists (Cybernews, DIY AI, Mootion, invideo's offers, Pixazo and
+  BytePlus's toolkit) are the pages the earlier notes marked last year's or paid. Open-weights news pages came up again
+  (LTX-2.5, MiniMax H3, HunyuanVideo 1.5, MOVA), all already here; "Wan 2.7" is still only a title (a Programming Insider
+  piece, unread).
+- Searches for December 2026 trends gave Made on YouTube, vidIQ, AIR Media-Tech's "13 types of Shorts", Anijam, Epidemic
+  Sound, Podcastvideos, TikTok Next and Kapwing pages, the same family as the earlier entries; WebSearch returns titles
+  only, and the pages that named a date were Sep 2026 or older.
