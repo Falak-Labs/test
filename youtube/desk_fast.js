@@ -31,8 +31,8 @@ U.up1=async(KEY)=>{ const m=(await U.meta())[KEY]; if(!m) throw new Error('no en
   const r=await fetch(m.url); const b=await r.blob(); if(r.status!==200||b.size<1e6) throw new Error('file '+r.status+' '+b.size);
   const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.mp4',{type:'video/mp4'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
   return JSON.stringify({key:KEY,size:b.size}); };
-U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(3500); const b=await (await fetch(m.thumb)).blob(); const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.jpg',{type:'image/jpeg'}));
-  const inp=document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader input#file-loader'); if(!inp) throw new Error('no thumbnail box');
+U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; const b=await (await fetch(m.thumb)).blob(); const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.jpg',{type:'image/jpeg'}));
+  let inp=null; for(let i=0;i<40&&!inp;i++){ inp=document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader input#file-loader'); if(!inp) await sleep(500); } if(!inp) throw new Error('no thumbnail box');
   inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await sleep(4000);
   return JSON.stringify({size:b.size, shown:!!document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader img')}); };
 U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=document.querySelector('ytcp-uploads-dialog');
