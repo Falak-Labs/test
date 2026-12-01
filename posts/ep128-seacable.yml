@@ -1,0 +1,38 @@
+episode: 128
+date: 2026-12-02
+video:
+  en: media/ep128-seacable-en.mp4
+  ar: media/ep128-seacable-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-03T00:00:00Z"    # 16:00 PT Wed Dec 2, after 127 (127's line 10 promises it)
+  title: "How Does the Internet Cross the Ocean? 🌊"
+  text: |
+    Most of the internet between countries runs along the sea floor. 🌊
+    The cable is as thick as a garden hose, and inside it glass threads thinner than a hair carry flashes of light. Light fades, so boosters called repeaters, spaced along the cable, make it strong again. There are no power outlets down there, so a wire inside the cable carries power from the shore. Anchors and fishing nets cause most breaks, so near the coast cables wear steel armor and get buried, and ships haul them up for repairs. About 99 percent of it goes this way. In 1858, ninety-eight words took almost sixteen hours.
+    Tag the friend whose call always freezes mid-sentence 👇
+  next: "a card that has no battery 💳"
+  seo: "How do undersea internet cables work? About 99 percent of international data travels through submarine cables on the sea floor. A cable is about as thick as a garden hose and holds optical fibers, glass threads thinner than a human hair, that carry data as flashes of light. Light fades after a few dozen kilometers, so repeaters that boost the signal are placed along the cable. They are powered through a wire inside the cable that carries current from stations on the shore, because there are no power outlets on the sea floor. Ship anchors and fishing nets cause most cable breaks, so near the coast cables get steel armor and are buried, and cable ships haul them up for repair. The first transatlantic telegraph cable, in 1858, took almost 16 hours to send a 98-word message."
+  tags:
+    tiktok: "#internet #undersea #cables #howitworks #learnontiktok"
+    instagram: "#internet #oceans #technology #engineering #howitworks"
+    youtube: "#internet #undersea #cables"
+ar:
+  at:
+    default: "2026-12-02T20:00:00Z"    # Instagram 12:00 PT Wed Dec 2 = 23:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-02T23:30:00Z"     # 15:30 PT, 3 h after 127's Arabic TikTok (on hold, see above)
+  title: "كيف الإنترنت يعبر المحيط؟ 🌊"
+  text: |
+    أغلب الإنترنت بين الدول يمشي في قاع البحر! 🌊
+    الكابل مثل خرطوم الماء، وداخله خيوط زجاج أرفع من الشعرة، تمشي فيها الرسائل نبضات ضوء. بس الضوء يضعف، فعلى طول الكابل فيه أجهزة تقوّيه من جديد. وما فيه كهربا في القاع، فسلك داخل الكابل يوصّل لها الكهربا من الشاطئ. وأغلب الانقطاعات سببها مراسي السفن وشباك الصيد، عشان كذا قرب الشاطئ يلبّسون الكابل حديد ويدفنونه، وسفن خاصة تصلحه. وتسعة وتسعين بالمية من الإنترنت يمشي كذا. وقبل حوالي مية وسبعين سنة، ثمانية وتسعين كلمة أخذت ستة عشر ساعة.
+    منشن صاحبك اللي مكالمته تعلق في نص الجملة 👇
+  next: "بطاقة بدون بطارية 💳"
+  seo: "كيف تعمل كابلات الإنترنت البحرية؟ يمرّ نحو ٩٩٪ من البيانات بين الدول عبر كابلات في قاع البحر. يشبه الكابل في سماكته خرطوم الماء، وفيه ألياف زجاجية أرفع من الشعرة تنقل البيانات على شكل نبضات ضوء. يضعف الضوء بعد عشرات الكيلومترات، لذلك توضع على طول الكابل مكرّرات تقوّي الإشارة، وتصلها الكهرباء عبر سلك داخل الكابل من محطات على الشاطئ، لأنه لا توجد مصادر كهرباء في قاع البحر. وتسبب مراسي السفن وشباك الصيد معظم الأعطال، لذلك تُغلَّف الكابلات قرب الشاطئ بدرع من الحديد وتُدفن، وتصلحها سفن متخصصة. وفي عام ١٨٥٨ استغرق إرسال رسالة من ٩٨ كلمة عبر أول كابل تلغراف بين أمريكا وأوروبا نحو ١٦ ساعة."
+  tags:
+    tiktok: "#الإنترنت #كابلات #البحر #كيف_يعمل #معلومات"
+    instagram: "#الإنترنت #كابلات_بحرية #تقنية #هندسة #معلومات"
+    youtube: "#الإنترنت #كابلات #تقنية"

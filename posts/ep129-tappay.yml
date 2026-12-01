@@ -1,0 +1,38 @@
+episode: 129
+date: 2026-12-02
+video:
+  en: media/ep129-tappay-en.mp4
+  ar: media/ep129-tappay-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-03T02:30:00Z"    # 18:30 PT Wed Dec 2, after 128 (128's line 10 promises it)
+  title: "How Does Tap to Pay Work Without a Battery? 💳"
+  text: |
+    Your bank card has no battery, but it still runs a tiny computer. 💳
+    There is no plug either. The card reader makes an invisible magnetic field, and a wire loop in your card turns it into electricity. The field only reaches a few centimeters, about two thumbs wide, so nobody can read your card across the room. If a thief records the signal when you tap, the copy is useless, because the chip makes a new secret code for every purchase. Phones tap too, with a stand-in number, so the shop never sees your real one. A tap should take under half a second, and Hong Kong's trains took tap cards in 1997.
+    Tag the friend who needs a minute to find their card in the bag 👇
+  next: "the halo that protects a Formula 1 driver 🏎️"
+  seo: "How does contactless tap to pay work? A contactless bank card has no battery. The payment terminal makes a magnetic field (13.56 MHz, the same kind of radio link as NFC), and a loop of wire in the card picks it up and turns it into a small electric current that powers the chip. The field only reaches a few centimeters, so a card cannot be read from across a room. For every payment the chip makes a new one-time code (a cryptogram), so a recorded signal cannot be used again. Phones pay with a stand-in number (a token) instead of the real card number, so the shop never sees it. A tap should take under half a second, and Hong Kong's Octopus card brought tap cards to the city's trains in 1997."
+  tags:
+    tiktok: "#tapandpay #contactless #nfc #howitworks #learnontiktok"
+    instagram: "#contactless #nfc #payments #technology #howitworks"
+    youtube: "#contactless #nfc #payments"
+ar:
+  at:
+    default: "2026-12-02T23:00:00Z"    # Instagram 15:00 PT Wed Dec 2 = 02:00 Riyadh Thu (on hold, see above)
+    tiktok: "2026-12-03T02:30:00Z"     # 18:30 PT, 3 h after 128's Arabic TikTok (on hold, see above)
+  title: "كيف بطاقتك تدفع بدون بطارية؟ 💳"
+  text: |
+    بطاقتك البنكية ما فيها بطارية، ومع كذا تشغّل كمبيوتر صغير! 💳
+    وما فيها سلك كمان. جهاز الدفع يسوي مجال مغناطيسي ما ينشاف، ولفة سلك داخل البطاقة تحوّله لكهربا. والمجال ضعيف ويوصل كم سنتيمتر بس، فما أحد يقدر يقرأ بطاقتك من بعيد. ولو سارق سجّل الإشارة وقت ما تقرّب، النسخة ما تنفع، لأن الشريحة تسوي رمز سري جديد لكل عملية. والجوال يدفع كذا كمان، بس يحط رقم بديل، فالمحل ما يشوف رقمك الحقيقي. والتقريب ياخذ أقل من نص ثانية، وقطارات هونغ كونغ قبلته قبل ثلاثين سنة تقريباً.
+    منشن صاحبك اللي يدوّر على بطاقته في الشنطة دقيقة 👇
+  next: "حلقة الحماية فوق راس سائق الفورمولا 🏎️"
+  seo: "كيف تعمل بطاقة الدفع بالتقريب؟ لا تحتوي البطاقة على بطارية. يولّد جهاز الدفع مجالًا مغناطيسيًا، ويلتقطه ملف سلكي داخل البطاقة ويحوّله إلى تيار كهربائي صغير يشغّل الشريحة. ولا يتجاوز مدى المجال بضعة سنتيمترات، لذلك لا يمكن قراءة البطاقة من بعيد. وتنشئ الشريحة رمزًا سريًا جديدًا لكل عملية دفع، فلا تنفع نسخة الإشارة المسجّلة. وتستخدم الهواتف رقمًا بديلًا بدل رقم البطاقة الحقيقي، فلا يرى المتجر رقمك. ويستغرق التقريب أقل من نصف ثانية، وقد عرفت قطارات هونغ كونغ بطاقات التقريب عام ١٩٩٧ مع بطاقة أوكتوبس."
+  tags:
+    tiktok: "#الدفع_بالتقريب #بطاقة #تقنية #كيف_يعمل #معلومات"
+    instagram: "#الدفع_بالتقريب #بطاقة_بنكية #تقنية #مدفوعات #معلومات"
+    youtube: "#الدفع_بالتقريب #بطاقة #تقنية"

@@ -1,0 +1,38 @@
+episode: 127
+date: 2026-12-02
+video:
+  en: media/ep127-golfball-en.mp4
+  ar: media/ep127-golfball-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-02T21:30:00Z"    # 13:30 PT Wed Dec 2, after 126 (126's line 10 promises it)
+  title: "Why Does a Golf Ball Have Dimples? ⛳"
+  text: |
+    A perfectly smooth golf ball would fly only about half as far. ⛳
+    It sounds backwards, because dents should slow a ball down. But dimples help the air cling. On a smooth ball, the thin layer of air touching it lets go early, and a messy swirl behind pulls the ball back. Dimples stir that layer into tiny swirls that hold on longer, so the mess behind is small and the ball flies about twice as far. Players found it by accident: old, scuffed balls flew farther, so makers began denting new ones. Most balls have 300 to 500 dimples, each only as deep as a few sheets of paper.
+    Tag the friend who blames the ball for the swing 👇
+  next: "the internet cable under the sea 🌊"
+  seo: "Why do golf balls have dimples? A smooth golf ball would fly only about half as far as a dimpled one. On a smooth ball the thin layer of air next to the surface separates early from the back, leaving a wide, low-pressure wake that pulls the ball back. Dimples turn that layer turbulent, so it clings to the ball longer, the wake gets smaller and the drag drops. Backspin gives a golf ball about half of its lift and the dimples the other half. Most golf balls have 300 to 500 dimples, each about 0.25 mm (0.010 inch) deep. Golfers noticed that old, nicked balls flew farther than new smooth ones, so makers began to mark new balls on purpose, and dimpled balls were in use by about 1905."
+  tags:
+    tiktok: "#golf #golfball #science #howitworks #learnontiktok"
+    instagram: "#golf #golfball #physics #science #howitworks"
+    youtube: "#golf #golfball #physics"
+ar:
+  at:
+    default: "2026-12-02T17:00:00Z"    # Instagram 09:00 PT Wed Dec 2 = 20:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-02T20:30:00Z"     # 12:30 PT, 6 h after 126's Arabic TikTok (on hold, see above)
+  title: "ليش كورة الجولف فيها حفر؟ ⛳"
+  text: |
+    لو كورة الجولف ناعمة، تطير نص المسافة بس! ⛳
+    وهذا غريب، لأن الحفر المفروض تبطّئها. بس الحفر تخلّي الهوا يلصق بالكورة. في الكورة الناعمة، طبقة الهوا الرفيعة اللي تلمسها تتركها بدري، وتتكوّن وراها دوامة تسحبها للخلف. والحفر تلخبط هذي الطبقة لدوامات صغيرة تمسك الكورة أطول، فتصغر الدوامة وتطير الكورة حوالي ضعف المسافة. واللاعبين اكتشفوا هذا بالصدفة: لاحظوا إن الكور القديمة المخدوشة تطير أبعد، فصاروا يحفرون الكور الجديدة. وأغلب الكور فيها من ثلاث مية لخمس مية حفرة، وعمق الحفرة مثل كم ورقة بس.
+    منشن صاحبك اللي يلوم الكورة على ضربته 👇
+  next: "كابل الإنترنت تحت البحر 🌊"
+  seo: "لماذا تحتوي كرة الجولف على حفر؟ لو كانت كرة الجولف ناعمة لطارت نحو نصف المسافة فقط مقارنة بالكرة ذات الحفر. في الكرة الناعمة تنفصل طبقة الهواء الرقيقة الملامسة لسطحها مبكرًا عن الجزء الخلفي، فتتكوّن خلفها دوامة واسعة منخفضة الضغط تسحب الكرة إلى الوراء. أما الحفر فتجعل هذه الطبقة مضطربة فتلتصق بالكرة مدة أطول، فتصغر الدوامة ويقل الاحتكاك. ويعطي الدوران الخلفي نحو نصف قوة الرفع، وتعطي الحفر النصف الآخر. وفي أغلب الكرات من ٣٠٠ إلى ٥٠٠ حفرة، عمق كل حفرة نحو ربع مليمتر. ولاحظ اللاعبون أن الكرات القديمة المخدوشة تطير أبعد من الجديدة الناعمة، فبدأ المصنّعون يحفرون الكرات الجديدة عمدًا، وكانت الكرات ذات الحفر مستخدمة بحلول عام ١٩٠٥ تقريبًا."
+  tags:
+    tiktok: "#كورة_الجولف #جولف #علوم #كيف_يعمل #معلومات"
+    instagram: "#كورة_الجولف #جولف #فيزياء #علوم #معلومات"
+    youtube: "#كورة_الجولف #جولف #علوم"
