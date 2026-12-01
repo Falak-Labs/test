@@ -13111,3 +13111,159 @@ Checked, nothing new
   blogs. LBB's "Edu-tainment" piece sorts formats into how-to, explainer, myth-bust, mistakes and comparison ("format often
   explains performance better than topic", unsourced): our cover questions are already explainers; a myth-bust cover ("Do birds
   ... ?") is a test. Nothing in them is a 2026 platform change. No new free source of footage or pictures turned up this hour.
+
+## 2026-11-30 23:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule; none has a hit in LINEUP.md, episodes.yml or NIGHT_NOTES.md,
+and in these notes each is only a name on a candidate list.
+Five web-fetch agents read 39 of 45 pages; the six misses: the EPA smoke-alarm page (only the Wayback shell loaded), a Notion
+page (needs JavaScript), appscribed and technobezz (client errors), an issuu magazine page (no text) and an NCBI page (captcha);
+three Qi pages came back truncated or as a summary, marked "(sum)"). Pick by strength: the lens has the story, the water heater
+the cleanest mechanism, the wireless pad the most-used object.
+- Water heater, "Why is there a metal rod in your water heater that is built to dissolve?" (the home; no Gulf page read). The
+  tank is steel with a glass (porcelain) lining that is never perfect: heating and cooling cause microscopic cracks and
+  pinholes, and bare steel then rusts (Rick's, a personal blog, no source); rust can "eat a hole straight through the side"
+  (Benjamin Franklin Plumbing, a company). The rod, a sacrificial anode: magnesium most often, also aluminum and zinc (Thumbtack
+  adds titanium, Angi an aluminum-zinc alloy). It is a more reactive metal than steel, so it gives up electrons first and the
+  tank is spared (Rick's and Benjamin Franklin: galvanic, electrochemical; Thumbtack and Angi say the rod "attracts" minerals and
+  corrosive elements: the pages conflict, script the electrochemical version). When it is mostly gone "the steel becomes the
+  anode" (Rick's). Life: inspect every 6-12 months, replace every 3-5 years or at over 50% gone (Thumbtack, upd. Mar 25 2024);
+  "about five years" (Benjamin Franklin); 5-6 years in hard, cool water and 1-2 in softened, hot water (Rick's, his own
+  experience): say "years", no figure. A powered anode is the non-sacrificial option (Angi). The rotten-egg smell: Thumbtack
+  lists it as a sign of a failing rod, Rick's blames magnesium rods in some water: two causes, so leave the smell out. The
+  valve: heated water expands, "approximately 1/2 gallon" in a 40-gallon heater, and with a backflow device in the supply
+  "pressure will dramatically increase" (Watts, a valve maker). The temperature-and-pressure relief valve opens at 210 F (99 C) or
+  150 psi (This Old House, upd. Jun 3 2026; Watts); the Washington DOH leaflet ((c) 2009) says a preset of "125 psi or 150 psi":
+  say "about 150 psi". Its pipe runs to the floor and ends 6 inches above it (This Old House), pitched down with no traps
+  (Watts); never plug it, a plug makes the heater "a bomb" (Trethewey, quoted in This Old House). Leave out: "flies hundreds of
+  feet" and "about a quarter of residential ones fail every year" (Water Heater Rescue, an anode seller; it credits unnamed MythBusters and Watts tests, no
+  source) and any safe-temperature figure (no page gives a scald or bacteria limit; about 130 F, 54 C, is only a typical setting,
+  WA DOH and the City of Wilsonville). Balance: Bob Vila (Dec 19 2023) calls an explosion "extremely rare".
+  Build-It use (ours): hook "There is a metal rod inside your water heater, and it is built to dissolve."; break1 a steel tank
+  full of hot water rusts through; fix, a glass lining; break, the glass cracks into tiny pinholes as it heats and cools; fix, the
+  rod, a softer metal that rusts first so the steel does not; break, the rod is used up after some years and the tank is next;
+  fix, check it every year or two and swap it; break, hot water expands in a closed tank and the pressure climbs; fix, a spring
+  valve that opens at about 150 psi, with a pipe to the floor; reveal, the glass, the rod and the valve in one cutaway; stat "ABOUT
+  HALF A GALLON" (the extra water in a 40-gallon heater, Watts); tag, the rod, half gone, gets a tiny medal from the tank.
+  [Thumbtack, upd. Mar 25 2024](https://www.thumbtack.com/guide/content/water-heater-anode-rod),
+  [Angi](https://www.angi.com/articles/what-does-water-heater-anode-rod-do.htm),
+  [Rick's](https://ricksfreeautorepairadvice.com/how-an-anode-rod-works-inside-a-water-heater-tank/),
+  [Benjamin Franklin Plumbing](https://www.benjaminfranklinplumbing.com/expert-tips/water-heaters/how-can-a-metal-rod-save-your-water-heater/),
+  [This Old House](https://www.thisoldhouse.com/plumbing/how-and-why-to-maintain-a-temperature-and-pressure-valve),
+  [Watts](https://www.watts.com/resources/references-tools/t-and-p-relief-valves),
+  [WA DOH leaflet](https://doh.wa.gov/sites/default/files/2025-08/water_heater.pdf),
+  [Bob Vila, Dec 19 2023](https://bobvila.com/articles/can-a-water-heater-explode),
+  [Water Heater Rescue](https://www.waterheaterrescue.com/water-heaters-101/temperature-pressure-relief-valves.html),
+  [City of Wilsonville](https://www.wilsonvilleoregon.gov/sites/default/files/fileattachments/public_works/page/1141/thermal_expansion.pdf)
+- Wireless charging, "How does a phone charge with no wire?" (phones; no Gulf page read). The pad has a coil driven by
+  high-frequency alternating current, which makes a changing magnetic field (Anker UK); Qi transmitters start near 140 kHz and
+  the phone's coil gets an AC voltage by "Faraday's law of induction" (Wikipedia); a chip turns it into steady DC (Anker;
+  Wikipedia: a full-wave bridge rectifier and a capacitor). Signalling goes one way, receiver to transmitter, by backscatter
+  modulation (Wikipedia): do not say "two-way" (Anker only says the coils "exchange a quick set of signals"). Qi works "up to 4
+  cm", low-power coils "typically 5 mm apart" (Wikipedia, citing a YouTube video); poor alignment reduces power or stops the
+  charge (Anker). Efficiency: "Around 70%-80%" against "Around 90%-95%" for a cable (Anker UK; Ugreen (sum): 70-85% against
+  85-95%; neither names a test): a company claim, so say "most of the power, not all". Lost energy is lost as heat (Anker).
+  Foreign-object detection, added in v1.1 "to prevent heating of metal objects near transmitter" (Wikipedia): no page says
+  why a coin heats up, so find a source before the script says it (the usual physics is eddy currents). Qi2: announced by the
+  Wireless Power Consortium at CES, January 2023 (Macworld, TechRadar); Wikipedia lists v2.0 as April 2023 and Android Central a
+  WPC release of November 2023: dates conflict, say "2023". It adds a ring of magnets around the coil, the Magnetic Power Profile,
+  based on Apple's MagSafe (Macworld, TechRadar, Wikipedia): 15 W at first, 25 W from v2.2 (April 2025; "Qi2 25W" branding from
+  v2.2.1, July 2025, Wikipedia). Android Central (Aug 24 2024, updated Aug 28) first reported magnets were not required, then
+  quoted the WPC: a device without magnets "cannot call itself Qi2". History: Qi v1.0 in 2010 (Wikipedia, Anker; Macworld says
+  2008), run by the Wireless Power Consortium; first phone the Nokia Lumia 920, then the Galaxy S3 (2012, a back cover), then
+  iPhone 8, 8 Plus and X (from Sep 12 2017); 351 makers by December 2023; HMD Skyline the first Android with magnets (July
+  2024), Galaxy S25 "Qi2 Ready" with none built in (Jan 2025), Pixel 10 the first major Android with them (Aug 2025): all
+  Wikipedia, one source. The name is from the Chinese "qi", life force (Wikipedia). None of the pages read covers Faraday 1831
+  or Tesla beyond the law's name. The original Qi watts conflict (5 W base and 15 W extended, Wikipedia; 7.5 W, Android Central;
+  15 W, Macworld): give no watt figure for old Qi.
+  Build-It use (ours): hook "Your phone fills its battery with nothing plugged in."; break1 how do you push power across a gap of
+  air; fix, a coil makes a changing magnetic field and a second coil in the phone turns it back into current; break, the phone
+  sits a little off-centre and little power gets across; fix, Qi2's ring of magnets snaps it into place; break, some power turns
+  into heat and a metal object between them could get warm; fix, the pad spots metal and stops; break, how does the pad know
+  what the phone needs; fix, the phone signals the pad by changing how much it loads the field; reveal, two coils across a thin
+  gap; stat "ABOUT 70 TO 80 PERCENT" (a company claim, Anker); tag, a man lays his keys on the pad and the pad politely refuses
+  to warm them.
+  [Anker UK](https://www.anker.com/uk/blogs/chargers/how-do-wireless-chargers-work),
+  [Anker UK guide](https://uk.anker.com/blogs/wireless-chargers/a-comprehensive-guide-to-qi-wireless-charging),
+  [Ugreen (sum)](https://us.ugreen.com/blogs/wireless-charger/how-does-wireless-charging-work),
+  [Belkin (truncated)](https://www.belkin.com/us/clp-what-is-qi2-wireless-charging-blog.html),
+  [Android Central, Aug 24 2024](https://www.androidcentral.com/phones/qi2-does-not-require-magnets),
+  [Macworld](https://www.macworld.com/article/1445626/magsafe-iphone-qi2-wireless-charging-standard-magnetic-power-profile.html),
+  [TechRadar](https://techradar.com/news/new-qi2-standard-set-to-improve-wireless-charging-with-a-bit-of-help-from-apple),
+  [Wikipedia, Qi](https://en.wikipedia.org/wiki/Qi_(standard))
+- Soft contact lens, "Who built the first soft contact lens on a kitchen table?" (the eye; the story is the strength, the
+  mechanism pages are thin). Otto Wichterle, a Czech chemist (born Oct 27 1913, died Aug 18 1998; Wikipedia, Inventors Hall of
+  Fame). The plastic, pHEMA, made with Drahoslav Lim: synthesised 1952 (Contact Lens Spectrum), patented 1953 (Wikipedia) or
+  "mid-1950s" (Science History Institute): dates conflict. The machine: a Merkur (Erector-type) toy construction set (five of the six
+  pages; the Hall of Fame says "an old phonograph and an Erector set"); the motor a bicycle dynamo first and a gramophone motor later (Radio Prague, Dec 16 2021;
+  Wikipedia adds a bell transformer), a bicycle-light generator (Contact Lens Spectrum) or a gramophone motor (Science History):
+  conflict, "a bicycle dynamo" has the most pages; the place the kitchen table (four pages; Radio Prague, Mar 4 2021, says his
+  bedroom). The machine was built on Christmas Eve 1961 and the first four usable lenses came on Christmas Day (Contact Lens
+  Spectrum; "in time for Christmas dinner", Science History); a patent application followed right after Christmas (Radio Prague,
+  Wikipedia). He wore one himself: "wrong for his prescription" but comfortable (Science History); an eye doctor, Dr.
+  Dreifus, tried them the next day (Contact Lens Spectrum). Do not say "his son's toy": Contact Lens Spectrum thinks the
+  Christmas-gift story is likely wrong (the sons were in their early twenties). The spin idea came from stirring cream into coffee and
+  watching the cup's edge (Contact Lens Spectrum); liquid plastic was fed through glass tubes into spinning moulds over a hot
+  plate (Science History); spinning gave control of shape and thickness and avoided the ragged edges of earlier moulded lenses
+  (Science History); no page says how the gel sets or what sets the curve, so keep it to "the spin shapes it". Why a soft one
+  works: the first gel "absorbed up to 40% water" (Wikipedia, the material not a lens figure, one source); the cornea "does not
+  possess any blood vessels, it relies directly on air" and acrylic lenses "starved the eyes of oxygen" (Science History); the
+  tear film, silicone hydrogel and any oxygen-permeability figure are in no readable page (the NCBI page was a captcha): read an
+  eye-health page before the script goes past "water-filled plastic lets oxygen through". The market: the Czech state sold the
+  patent to a US firm; buyers, price and year conflict (Hall of Fame: $330,000 to an optometrist, then Bausch & Lomb in 1966 for
+  $3 million; Wikipedia: NPDC bought US rights in 1965 and sublicensed B&L; Science History: "a relative pittance"); US approval
+  1971 (Radio Prague, Dec 2021; Science History) or 1972 (Radio Prague, Mar 2021): say "early 1970s", no money. Wearers: "more than
+  100 million" (Hall of Fame) or "hundreds of millions" (Radio Prague): give no number. Care (Radio Prague, quoting Jiri
+  Michalek): safe if the hygiene rules and the doctor's advice are followed, "bad care and handling" causes infection; nothing on
+  sleeping in lenses or water in the readable pages. Politics: Science History's main story is the state's persecution of him:
+  leave it out. Only two clean break/fix pairs come out of these pages; the other two need an eye-health page first.
+  Build-It use (ours): hook "The first soft contact lens was made on a kitchen table, with a toy construction set and a bicycle
+  dynamo."; break1 the old lenses were glass, then hard plastic, and the hard plastic starved the eye of oxygen; fix, a plastic
+  that swells with water and lets oxygen through; break, a moulded gel lens comes out with ragged edges; fix, spin it: liquid
+  plastic in a spinning mould is pulled out into a smooth curve; reveal, a spinning mould made of toy parts; stat "FOUR LENSES
+  BY CHRISTMAS DAY"; tag, a whole family on the bathroom floor hunting for one lens.
+  [Radio Prague, Dec 16 2021](https://english.radio.cz/node/8736952),
+  [Radio Prague, Mar 4 2021](https://english.radio.cz/node/8711020),
+  [Inventors Hall of Fame](https://www.invent.org/inductees/otto-wichterle),
+  [Science History Institute, Oct 3 2014](https://www.sciencehistory.org/stories/magazine/politically-unreliable-the-state-v-otto-wichterle/),
+  [Contact Lens Spectrum, Jun 1 2021](https://www.clspectrum.com/issues/2021/june/history-of-contact-lenses/),
+  [Wikipedia, Otto Wichterle](https://en.wikipedia.org/wiki/Otto_Wichterle)
+- Next candidates (nothing read: from memory, check each before use). Still unread from the 21:00 list: Post-it, Band-Aid,
+  lightning rod, Fresnel lens, pacemaker, espresso machine, X-rays and ultrasound (why the gel: air blocks sound), stethoscope;
+  from the 22:00 zero-hit scan: satellite dish, life jacket, spark plug, ring pull, zoom lens, eraser, stapler, snorkel,
+  lifeboat. Read this hour: water heater, wireless charging, soft contact lens. A lesson for the next scan: grep both words of a
+  pair ("smoke alarm" and "smoke detector") before sending agents: this hour's smoke-detector agent re-read LINEUP 94, already
+  built and posted Nov 27.
+
+Free sources (new only)
+- Higgsfield's changelog (latest entry Nov 30; the same list at both addresses) shows no new free or unlimited window since the
+  owner's Seedance 2.5 one: Nov 30 Seed Audio 1.5 (an audio model, 1 to 4 variants, lip-synced translation into 18 languages),
+  Nov 26 Seedream 5.5 adds 4K (not available in the US), Nov 24 MAGI-2 (4 to 30 s, 1080p, "exclusive first access"), Nov 20
+  Editing Room (a video-to-video editor for your own footage); the Talent Contest's Audience Choice voting (Nov 30 to Dec 2) is for
+  paid plans only. None states free or unlimited terms (new to these notes: Seed Audio 1.5 and Editing Room, both paid).
+  [Higgsfield changelog](https://higgsfield.ai/changelog)
+- A lead for a chat with Chrome, not for a run: a third-party review (future-stack-reviews.com, Oct 17 2026 pricing recheck)
+  says Higgsfield plans carry "free generation pools" given once at purchase and not renewed: Plus 5,000 Soul generations, 30 AI
+  Influencer, 3 Genjutsu at 720p (the review's Starter list reads "AI Influencer 10, Ads Studio 10, Soul V2 and Cinema 300"; Ultra: Soul 10,000). If
+  the owner's Plus account shows such counters, Soul pictures would be a stock not touched so far: read Manage Account >
+  Subscription for them and press nothing from a run; the review is third-party and Higgsfield's changelog (Oct 2) only confirms
+  5 free AI Influencer generations. [FSR review](https://future-stack-reviews.com/higgsfield-tirec/)
+- Paid options to price before Jan 13 (Higgsfield's own comparison, so slanted; terms "verified Sep 11 2026"): Midjourney Relax
+  has no end date on Standard and above (new to these notes), Hailuo annual makes its image models unlimited for 365 days from
+  purchase (a promo window), Magnific Premium+ annual has Nano Banana 2, Kling 2.5, Seedream 5.0 Pro and Hailuo 2.3 Fast all year, Adobe Firefly Pro
+  Plus and Premium have 18 or 19 models unlimited for the first subscription year only. Not free: a price check, not a source.
+  [Higgsfield, Sep 11 2026](https://higgsfield.ai/blog/annual-unlimited-ai-video-plans)
+
+Checked, nothing new
+- Smoke alarm (LINEUP 94, posted Nov 27), re-read in seven pages (NRC reviewed Aug 27 2026, McGill Jan 8 2022, ANS, Today I Found
+  Out, First Alert, Kidde, Selectra Oct 8 2026): the americium, Jaeger and night-chirp facts already stand above (lines 510-521);
+  one figure not yet noted, only for a remake: McGill, citing Babrauskas 2008, says photoelectric alarms gave "31, 59, 68, or 113
+  minutes" more warning in slow fires, and ionization was faster on fast fires "but faster by seconds".
+  [McGill](https://www.mcgill.ca/oss/article/technology-general-science/smoke-alarms-are-not-created-equal),
+  [NRC](https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html)
+- Year on TikTok 2026 and Pinterest Predicts 2027, searched again at 22:50 PT: still only the 2026 editions come up (TikTok Next 2026,
+  Jan 14 2026; Pinterest Predicts 2026), so neither is out. A search for Shorts changes finds only Made on YouTube 2026 (Sep 23) and
+  January items, all noted. Trends: no new item this hour.
+- Free-video lists and deal pages (Dreamina, Digital Trends, Scrimba, GLBGPT, HeyGen's Nov 17 free-credit page, Pixazo + BytePlus,
+  Picsart, OpenArt) and open-weight pages (LTX-2.5, MiniMax H3, FLUX 3): every scheme named is already in these notes; Seed Audio and
+  Editing Room above are the only new names, and neither is free.
