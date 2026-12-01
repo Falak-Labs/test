@@ -1,0 +1,13 @@
+seacable: 74.88s, 2246 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/seacable/cover.png: ['UNDERSEA', 'INTERNET CABLE'] (frame 0 of the video)
+video done in 348s
+audio done
+final out/seacable/seacable_final.mp4
+QA  duration 74.87s  loudness -14.0 LUFS  true peak -1.4 dBFS  1080x1920 @ 30/1  frames 2246
+QA sheet out/seacable/qa_sheet.png

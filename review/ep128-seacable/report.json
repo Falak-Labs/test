@@ -1,0 +1,235 @@
+{
+ "slug": "ep128-seacable",
+ "kit": "seacable",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Most of the internet between countries runs along the sea floor.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But oceans are deep. So how does a message cross one in a blink?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "The cable is as thick as a garden hose. Inside, glass threads thinner than a hair carry flashes of light.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But light fades. After a few dozen kilometers, the message is too faint.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So boosters called repeaters, spaced along the cable, make the light strong again.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the sea floor has no power outlets. So what runs the repeaters?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "A wire inside the cable carries power from the shore.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But anchors and fishing nets drag across the sea floor and cause most breaks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So near the coast, cables wear steel armor and get buried. Ships haul them up for repairs.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a card that has no battery.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Messages cross the ocean as flashes of light in glass, boosted and powered all the way.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "About 99 percent of it goes this way. In 1858, ninety-eight words took almost sixteen hours.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built an undersea internet cable yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It crosses an ocean in a blink, and your call still freezes mid-sentence.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.87,
+   "lufs": -14.0,
+   "peak": -1.4,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "9/195",
+   "mix_lines_off": [
+    "L 1 2 diff  | Most of the internet between countries runs along the seafloor.",
+    "L 6 2 diff  | But the seafloor has no power outlets, so what runs the repeaters?",
+    "L11 1 diff  | Messages crossed the ocean as flashes of light in glass, boosted and powered all the way.",
+    "L12 4 diff  | About 99% of it goes this way. In 1858, 98 words took almost 16 hours."
+   ],
+   "size_mb": 13.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "أغلب الإنترنت بين الدول يمشي في قاع البحر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "المحيط عميق. كيف توصل الرسالة بسرعة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الكابل مثل خرطوم الماء. داخله خيوط زجاج أرفع من الشعرة، تمشي فيها الرسائل نبضات ضوء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الضوء يضعف، فبعد عشرات الكيلومترات تصير الرسالة ضعيفة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "عشان كذا فيه أجهزة على طول الكابل تقوّي الضوء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس ما فيه كهربا في القاع. من وين تشتغل هذي الأجهزة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "سلك داخل الكابل يوصّل لها الكهربا من الشاطئ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس أغلب الانقطاعات سببها مراسي السفن وشباك الصيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فقرب الشاطئ يلبّسون الكابل حديد ويدفنونه، وسفن خاصة تصلحه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الدفع بتقريب البطاقة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "تعبر الرسالة المحيط نبضات ضوء، تتقوّى بالأجهزة وتجيها الكهربا من الشاطئ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "تسعة وتسعين بالمية من الإنترنت يمشي كذا. وقبل مية وسبعين سنة، ثمانية وتسعين كلمة أخذت ستة عشر ساعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كابل الإنترنت تحت البحر بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "يقطع المحيط بسرعة، ومع كذا مكالمتك تعلق في نص الجملة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.27,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.6,
+   "cover": true
+  }
+ }
+}
