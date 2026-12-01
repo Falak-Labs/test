@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.552,
+ "words": 203,
+ "words_per_sec": 2.84,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.825,
+   "text": "A perfectly smooth golf ball would fly only about half as far.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "perfectly",
+     "start": 0.36,
+     "end": 0.64
+    },
+    {
+     "w": "smooth",
+     "start": 0.72,
+     "end": 1.04
+    },
+    {
+     "w": "golf",
+     "start": 1.12,
+     "end": 1.36
+    },
+    {
+     "w": "ball",
+     "start": 1.44,
+     "end": 1.68
+    },
+    {
+     "w": "would",
+     "start": 1.8,
+     "end": 1.92
+    },
+    {
+     "w": "fly",
+     "start": 2.08,
+     "end": 2.24
+    },
+    {
+     "w": "only",
+     "start": 2.32,
+     "end": 2.56
+    },
+    {
+     "w": "about",
+     "start": 2.76,
+     "end": 2.96
+    },
+    {
+     "w": "half",
+     "start": 3.08,
+     "end": 3.2
+    },
+    {
+     "w": "as",
+     "start": 3.28,
+     "end": 3.36
+    },
+    {
+     "w": "far.",
+     "start": 3.44,
+     "end": 4.0
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.175,
+   "end": 8.304,
+   "text": "Dents should slow it down. So why do dimples help it fly?",
+   "words": [
+    {
+     "w": "Dents",
+     "start": 4.175,
+     "end": 4.575
+    },
+    {
+     "w": "should",
+     "start": 4.695,
+     "end": 4.815
+    },
+    {
+     "w": "slow",
+     "start": 4.935,
+     "end": 5.055
+    },
+    {
+     "w": "it",
+     "start": 5.135,
+     "end": 5.215
+    },
+    {
+     "w": "down.",
+     "start": 5.415,
+     "end": 5.955
+    },
+    {
+     "w": "So",
+     "start": 6.035,
+     "end": 6.195
+    },
+    {
+     "w": "why",
+     "start": 6.435,
+     "end": 6.595
+    },
+    {
+     "w": "do",
+     "start": 6.675,
+     "end": 6.755
+    },
+    {
+     "w": "dimples",
+     "start": 6.915,
+     "end": 7.395
+    },
+    {
+     "w": "help",
+     "start": 7.475,
+     "end": 7.635
+    },
+    {
+     "w": "it",
+     "start": 7.715,
+     "end": 7.795
+    },
+    {
+     "w": "fly?",
+     "start": 7.995,
+     "end": 8.515
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.654,
+   "end": 14.421,
+   "text": "At the back of a smooth ball the air lets go, and a messy swirl behind pulls the ball back.",
+   "words": [
+    {
+     "w": "At",
+     "start": 8.654,
+     "end": 8.782
+    },
+    {
+     "w": "the",
+     "start": 8.862,
+     "end": 8.942
+    },
+    {
+     "w": "back",
+     "start": 9.062,
+     "end": 9.182
+    },
+    {
+     "w": "of",
+     "start": 9.222,
+     "end": 9.262
+    },
+    {
+     "w": "a",
+     "start": 9.342,
+     "end": 9.422
+    },
+    {
+     "w": "smooth",
+     "start": 9.622,
+     "end": 9.822
+    },
+    {
+     "w": "ball",
+     "start": 9.902,
+     "end": 10.222
+    },
+    {
+     "w": "the",
+     "start": 10.302,
+     "end": 10.462
+    },
+    {
+     "w": "air",
+     "start": 10.542,
+     "end": 10.702
+    },
+    {
+     "w": "lets",
+     "start": 10.783,
+     "end": 10.942
+    },
+    {
+     "w": "go,",
+     "start": 11.022,
+     "end": 11.582
+    },
+    {
+     "w": "and",
+     "start": 11.622,
+     "end": 11.662
+    },
+    {
+     "w": "a",
+     "start": 11.742,
+     "end": 11.822
+    },
+    {
+     "w": "messy",
+     "start": 11.902,
+     "end": 12.142
+    },
+    {
+     "w": "swirl",
+     "start": 12.302,
+     "end": 12.622
+    },
+    {
+     "w": "behind",
+     "start": 12.742,
+     "end": 13.182
+    },
+    {
+     "w": "pulls",
+     "start": 13.262,
+     "end": 13.582
+    },
+    {
+     "w": "the",
+     "start": 13.622,
+     "end": 13.662
+    },
+    {
+     "w": "ball",
+     "start": 13.742,
+     "end": 13.902
+    },
+    {
+     "w": "back.",
+     "start": 13.982,
+     "end": 14.542
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.771,
+   "end": 19.702,
+   "text": "The thin layer of air touching the ball is calm and weak, so it lets go early.",
+   "words": [
+    {
+     "w": "The",
+     "start": 14.771,
+     "end": 14.901
+    },
+    {
+     "w": "thin",
+     "start": 14.981,
+     "end": 15.141
+    },
+    {
+     "w": "layer",
+     "start": 15.221,
+     "end": 15.461
+    },
+    {
+     "w": "of",
+     "start": 15.541,
+     "end": 15.621
+    },
+    {
+     "w": "air",
+     "start": 15.701,
+     "end": 15.941
+    },
+    {
+     "w": "touching",
+     "start": 16.021,
+     "end": 16.261
+    },
+    {
+     "w": "the",
+     "start": 16.341,
+     "end": 16.381
+    },
+    {
+     "w": "ball",
+     "start": 16.421,
+     "end": 16.741
+    },
+    {
+     "w": "is",
+     "start": 16.821,
+     "end": 16.981
+    },
+    {
+     "w": "calm",
+     "start": 17.061,
+     "end": 17.461
+    },
+    {
+     "w": "and",
+     "start": 17.541,
+     "end": 17.621
+    },
+    {
+     "w": "weak,",
+     "start": 17.781,
+     "end": 18.331
+    },
+    {
+     "w": "so",
+     "start": 18.411,
+     "end": 18.651
+    },
+    {
+     "w": "it",
+     "start": 18.731,
+     "end": 18.811
+    },
+    {
+     "w": "lets",
+     "start": 18.891,
+     "end": 19.051
+    },
+    {
+     "w": "go",
+     "start": 19.131,
+     "end": 19.211
+    },
+    {
+     "w": "early.",
+     "start": 19.291,
+     "end": 19.851
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.052,
+   "end": 26.712,
+   "text": "Dimples stir that layer into tiny swirls. Swirling air holds on longer, so the mess behind is small.",
+   "words": [
+    {
+     "w": "Dimples",
+     "start": 20.052,
+     "end": 20.532
+    },
+    {
+     "w": "stir",
+     "start": 20.612,
+     "end": 20.852
+    },
+    {
+     "w": "that",
+     "start": 20.972,
+     "end": 21.092
+    },
+    {
+     "w": "layer",
+     "start": 21.252,
+     "end": 21.412
+    },
+    {
+     "w": "into",
+     "start": 21.572,
+     "end": 21.732
+    },
+    {
+     "w": "tiny",
+     "start": 21.932,
+     "end": 22.132
+    },
+    {
+     "w": "swirls.",
+     "start": 22.212,
+     "end": 22.942
+    },
+    {
+     "w": "Swirling",
+     "start": 23.072,
+     "end": 23.472
+    },
+    {
+     "w": "air",
+     "start": 23.552,
+     "end": 23.792
+    },
+    {
+     "w": "holds",
+     "start": 23.912,
+     "end": 24.032
+    },
+    {
+     "w": "on",
+     "start": 24.112,
+     "end": 24.272
+    },
+    {
+     "w": "longer,",
+     "start": 24.392,
+     "end": 24.912
+    },
+    {
+     "w": "so",
+     "start": 24.992,
+     "end": 25.072
+    },
+    {
+     "w": "the",
+     "start": 25.112,
+     "end": 25.152
+    },
+    {
+     "w": "mess",
+     "start": 25.232,
+     "end": 25.392
+    },
+    {
+     "w": "behind",
+     "start": 25.472,
+     "end": 25.952
+    },
+    {
+     "w": "is",
+     "start": 26.032,
+     "end": 26.192
+    },
+    {
+     "w": "small.",
+     "start": 26.392,
+     "end": 26.912
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.062,
+   "end": 31.337,
+   "text": "Early makers sold smooth balls, because nobody guessed dents could help.",
+   "words": [
+    {
+     "w": "Early",
+     "start": 27.062,
+     "end": 27.329
+    },
+    {
+     "w": "makers",
+     "start": 27.409,
+     "end": 27.809
+    },
+    {
+     "w": "sold",
+     "start": 27.969,
+     "end": 28.129
+    },
+    {
+     "w": "smooth",
+     "start": 28.209,
+     "end": 28.529
+    },
+    {
+     "w": "balls,",
+     "start": 28.609,
+     "end": 29.169
+    },
+    {
+     "w": "because",
+     "start": 29.249,
+     "end": 29.489
+    },
+    {
+     "w": "nobody",
+     "start": 29.649,
+     "end": 29.969
+    },
+    {
+     "w": "guessed",
+     "start": 30.049,
+     "end": 30.369
+    },
+    {
+     "w": "dents",
+     "start": 30.449,
+     "end": 30.689
+    },
+    {
+     "w": "could",
+     "start": 30.769,
+     "end": 30.849
+    },
+    {
+     "w": "help.",
+     "start": 30.929,
+     "end": 31.489
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.687,
+   "end": 37.442,
+   "text": "Then players noticed old, scuffed balls flew farther, so makers began denting new ones.",
+   "words": [
+    {
+     "w": "Then",
+     "start": 31.687,
+     "end": 31.927
+    },
+    {
+     "w": "players",
+     "start": 32.167,
+     "end": 32.487
+    },
+    {
+     "w": "noticed",
+     "start": 32.567,
+     "end": 32.967
+    },
+    {
+     "w": "old,",
+     "start": 33.047,
+     "end": 33.367
+    },
+    {
+     "w": "scuffed",
+     "start": 33.447,
+     "end": 33.687
+    },
+    {
+     "w": "balls",
+     "start": 33.767,
+     "end": 34.087
+    },
+    {
+     "w": "flew",
+     "start": 34.167,
+     "end": 34.407
+    },
+    {
+     "w": "farther,",
+     "start": 34.487,
+     "end": 35.077
+    },
+    {
+     "w": "so",
+     "start": 35.157,
+     "end": 35.397
+    },
+    {
+     "w": "makers",
+     "start": 35.557,
+     "end": 35.877
+    },
+    {
+     "w": "began",
+     "start": 35.957,
+     "end": 36.197
+    },
+    {
+     "w": "denting",
+     "start": 36.357,
+     "end": 36.677
+    },
+    {
+     "w": "new",
+     "start": 36.757,
+     "end": 36.917
+    },
+    {
+     "w": "ones.",
+     "start": 36.997,
+     "end": 37.557
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 37.792,
+   "end": 42.284,
+   "text": "Backspin lifts the ball like a wing. But spin gives only half the lift.",
+   "words": [
+    {
+     "w": "Backspin",
+     "start": 37.792,
+     "end": 38.352
+    },
+    {
+     "w": "lifts",
+     "start": 38.432,
+     "end": 38.752
+    },
+    {
+     "w": "the",
+     "start": 38.792,
+     "end": 38.832
+    },
+    {
+     "w": "ball",
+     "start": 38.912,
+     "end": 39.152
+    },
+    {
+     "w": "like",
+     "start": 39.232,
+     "end": 39.392
+    },
+    {
+     "w": "a",
+     "start": 39.432,
+     "end": 39.472
+    },
+    {
+     "w": "wing.",
+     "start": 39.552,
+     "end": 40.072
+    },
+    {
+     "w": "But",
+     "start": 40.222,
+     "end": 40.302
+    },
+    {
+     "w": "spin",
+     "start": 40.382,
+     "end": 40.702
+    },
+    {
+     "w": "gives",
+     "start": 40.782,
+     "end": 41.022
+    },
+    {
+     "w": "only",
+     "start": 41.142,
+     "end": 41.262
+    },
+    {
+     "w": "half",
+     "start": 41.422,
+     "end": 41.662
+    },
+    {
+     "w": "the",
+     "start": 41.702,
+     "end": 41.742
+    },
+    {
+     "w": "lift.",
+     "start": 41.822,
+     "end": 42.462
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.634,
+   "end": 47.424,
+   "text": "Dimples give the other half, because the clinging air helps the spin push the ball up.",
+   "words": [
+    {
+     "w": "Dimples",
+     "start": 42.634,
+     "end": 43.112
+    },
+    {
+     "w": "give",
+     "start": 43.192,
+     "end": 43.272
+    },
+    {
+     "w": "the",
+     "start": 43.352,
+     "end": 43.432
+    },
+    {
+     "w": "other",
+     "start": 43.512,
+     "end": 43.672
+    },
+    {
+     "w": "half,",
+     "start": 43.752,
+     "end": 44.232
+    },
+    {
+     "w": "because",
+     "start": 44.352,
+     "end": 44.472
+    },
+    {
+     "w": "the",
+     "start": 44.552,
+     "end": 44.632
+    },
+    {
+     "w": "clinging",
+     "start": 44.672,
+     "end": 45.032
+    },
+    {
+     "w": "air",
+     "start": 45.112,
+     "end": 45.352
+    },
+    {
+     "w": "helps",
+     "start": 45.472,
+     "end": 45.672
+    },
+    {
+     "w": "the",
+     "start": 45.712,
+     "end": 45.752
+    },
+    {
+     "w": "spin",
+     "start": 45.912,
+     "end": 46.232
+    },
+    {
+     "w": "push",
+     "start": 46.392,
+     "end": 46.632
+    },
+    {
+     "w": "the",
+     "start": 46.672,
+     "end": 46.712
+    },
+    {
+     "w": "ball",
+     "start": 46.792,
+     "end": 47.032
+    },
+    {
+     "w": "up.",
+     "start": 47.112,
+     "end": 47.592
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.774,
+   "end": 52.178,
+   "text": "Follow along, because next we are building the internet cable under the sea.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.774,
+     "end": 48.094
+    },
+    {
+     "w": "along,",
+     "start": 48.334,
+     "end": 48.734
+    },
+    {
+     "w": "because",
+     "start": 48.894,
+     "end": 49.054
+    },
+    {
+     "w": "next",
+     "start": 49.134,
+     "end": 49.534
+    },
+    {
+     "w": "we",
+     "start": 49.694,
+     "end": 49.774
+    },
+    {
+     "w": "are",
+     "start": 49.854,
+     "end": 49.934
+    },
+    {
+     "w": "building",
+     "start": 50.094,
+     "end": 50.254
+    },
+    {
+     "w": "the",
+     "start": 50.334,
+     "end": 50.414
+    },
+    {
+     "w": "internet",
+     "start": 50.494,
+     "end": 50.814
+    },
+    {
+     "w": "cable",
+     "start": 50.894,
+     "end": 51.294
+    },
+    {
+     "w": "under",
+     "start": 51.374,
+     "end": 51.614
+    },
+    {
+     "w": "the",
+     "start": 51.694,
+     "end": 51.774
+    },
+    {
+     "w": "sea.",
+     "start": 51.854,
+     "end": 52.334
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 52.528,
+   "end": 58.234,
+   "text": "Dimples help the air cling, so the swirl behind is small and the ball flies about twice as far.",
+   "words": [
+    {
+     "w": "Dimples",
+     "start": 52.528,
+     "end": 53.008
+    },
+    {
+     "w": "help",
+     "start": 53.128,
+     "end": 53.248
+    },
+    {
+     "w": "the",
+     "start": 53.288,
+     "end": 53.328
+    },
+    {
+     "w": "air",
+     "start": 53.408,
+     "end": 53.568
+    },
+    {
+     "w": "cling,",
+     "start": 53.648,
+     "end": 54.288
+    },
+    {
+     "w": "so",
+     "start": 54.368,
+     "end": 54.448
+    },
+    {
+     "w": "the",
+     "start": 54.488,
+     "end": 54.528
+    },
+    {
+     "w": "swirl",
+     "start": 54.608,
+     "end": 54.928
+    },
+    {
+     "w": "behind",
+     "start": 55.048,
+     "end": 55.328
+    },
+    {
+     "w": "is",
+     "start": 55.408,
+     "end": 55.488
+    },
+    {
+     "w": "small",
+     "start": 55.568,
+     "end": 56.048
+    },
+    {
+     "w": "and",
+     "start": 56.128,
+     "end": 56.208
+    },
+    {
+     "w": "the",
+     "start": 56.288,
+     "end": 56.328
+    },
+    {
+     "w": "ball",
+     "start": 56.368,
+     "end": 56.608
+    },
+    {
+     "w": "flies",
+     "start": 56.688,
+     "end": 56.928
+    },
+    {
+     "w": "about",
+     "start": 57.088,
+     "end": 57.248
+    },
+    {
+     "w": "twice",
+     "start": 57.328,
+     "end": 57.568
+    },
+    {
+     "w": "as",
+     "start": 57.648,
+     "end": 57.728
+    },
+    {
+     "w": "far.",
+     "start": 57.808,
+     "end": 58.368
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 58.584,
+   "end": 64.347,
+   "text": "Most balls have 300 to 500 dimples, each only as deep as a few sheets of paper.",
+   "words": [
+    {
+     "w": "Most",
+     "start": 58.584,
+     "end": 58.904
+    },
+    {
+     "w": "balls",
+     "start": 59.064,
+     "end": 59.224
+    },
+    {
+     "w": "have",
+     "start": 59.304,
+     "end": 59.544
+    },
+    {
+     "w": "300",
+     "start": 59.664,
+     "end": 59.784
+    },
+    {
+     "w": "to",
+     "start": 59.864,
+     "end": 60.424
+    },
+    {
+     "w": "500",
+     "start": 60.544,
+     "end": 60.904
+    },
+    {
+     "w": "dimples,",
+     "start": 60.984,
+     "end": 61.784
+    },
+    {
+     "w": "each",
+     "start": 61.944,
+     "end": 62.104
+    },
+    {
+     "w": "only",
+     "start": 62.184,
+     "end": 62.424
+    },
+    {
+     "w": "as",
+     "start": 62.504,
+     "end": 62.584
+    },
+    {
+     "w": "deep",
+     "start": 62.664,
+     "end": 62.904
+    },
+    {
+     "w": "as",
+     "start": 62.944,
+     "end": 62.984
+    },
+    {
+     "w": "a",
+     "start": 63.064,
+     "end": 63.224
+    },
+    {
+     "w": "few",
+     "start": 63.304,
+     "end": 63.384
+    },
+    {
+     "w": "sheets",
+     "start": 63.464,
+     "end": 63.624
+    },
+    {
+     "w": "of",
+     "start": 63.704,
+     "end": 63.784
+    },
+    {
+     "w": "paper.",
+     "start": 63.864,
+     "end": 64.504
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.697,
+   "end": 67.808,
+   "text": "And congrats, you just built a golf ball yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.697,
+     "end": 64.857
+    },
+    {
+     "w": "congrats,",
+     "start": 64.937,
+     "end": 65.817
+    },
+    {
+     "w": "you",
+     "start": 65.897,
+     "end": 66.057
+    },
+    {
+     "w": "just",
+     "start": 66.177,
+     "end": 66.297
+    },
+    {
+     "w": "built",
+     "start": 66.377,
+     "end": 66.457
+    },
+    {
+     "w": "a",
+     "start": 66.537,
+     "end": 66.577
+    },
+    {
+     "w": "golf",
+     "start": 66.617,
+     "end": 66.857
+    },
+    {
+     "w": "ball",
+     "start": 66.937,
+     "end": 67.097
+    },
+    {
+     "w": "yourself.",
+     "start": 67.217,
+     "end": 67.977
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.158,
+   "end": 71.552,
+   "text": "Dimples can fix the air, but they can't fix your swing.",
+   "words": [
+    {
+     "w": "Dimples",
+     "start": 68.158,
+     "end": 68.558
+    },
+    {
+     "w": "can",
+     "start": 68.638,
+     "end": 68.718
+    },
+    {
+     "w": "fix",
+     "start": 68.798,
+     "end": 69.038
+    },
+    {
+     "w": "the",
+     "start": 69.078,
+     "end": 69.118
+    },
+    {
+     "w": "air,",
+     "start": 69.278,
+     "end": 69.838
+    },
+    {
+     "w": "but",
+     "start": 69.958,
+     "end": 70.078
+    },
+    {
+     "w": "they",
+     "start": 70.198,
+     "end": 70.318
+    },
+    {
+     "w": "can't",
+     "start": 70.398,
+     "end": 70.638
+    },
+    {
+     "w": "fix",
+     "start": 70.758,
+     "end": 70.878
+    },
+    {
+     "w": "your",
+     "start": 70.958,
+     "end": 71.038
+    },
+    {
+     "w": "swing.",
+     "start": 71.118,
+     "end": 71.758
+    }
+   ]
+  }
+ ]
+}
