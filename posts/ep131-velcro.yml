@@ -1,0 +1,38 @@
+episode: 131
+date: 2026-12-03
+video:
+  en: media/ep131-velcro-en.mp4
+  ar: media/ep131-velcro-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-03T16:30:00Z"    # 08:30 PT Thu Dec 3, after 130 (130's line 10 promises it)
+  title: "How Does Velcro Hold So Tight Yet Open So Easily? 🐕"
+  text: |
+    Velcro was copied from a seed that stuck to a dog. 🐕
+    Velcro is a strip of thousands of tiny hooks, plus a second strip covered in soft loops, so the hooks slip in and hold. The first strips were made of cotton, and cotton wore out after a few uses, so the Swiss engineer George de Mestral switched to nylon, which is tough and springy. A peel lifts one row of hooks at a time, so it opens easily. He patented it in 1955, and the name joins two French words, velvet and hook.
+    Tag the friend who rips Velcro open in a quiet library 👇
+  next: "a manhole cover that can never fall in ⭕"
+  seo: "How does Velcro work? Velcro is a hook and loop fastener: one strip is covered in thousands of tiny hooks and the other in soft loops. The hooks slip into the loops and hold, and peeling the strip from one end lifts one row of hooks at a time, so it opens easily. Swiss engineer George de Mestral copied the idea from burrs that stuck to his dog's fur. The first strips were made of cotton, which wore out after a few uses, so he switched to nylon, which is tough and springy. He patented it in 1955, and the name joins two French words, velours (velvet) and crochet (hook)."
+  tags:
+    tiktok: "#velcro #inventions #howitworks #engineering #learnontiktok"
+    instagram: "#velcro #inventions #biomimicry #engineering #howitworks"
+    youtube: "#velcro #inventions #engineering"
+ar:
+  at:
+    default: "2026-12-03T11:00:00Z"    # Instagram 03:00 PT Thu Dec 3 = 14:00 Riyadh, after 130 (00:00 PT; on hold, see above)
+    tiktok: "2026-12-03T11:30:00Z"     # 03:30 PT: 3 h after 130's Arabic TikTok (00:30 PT; on hold, see above)
+  title: "كيف يمسك الفيلكرو قوي وينفتح بسهولة؟ 🐕"
+  text: |
+    نسخوا فكرة الفيلكرو من بذرة علقت بكلب! 🐕
+    تسوي شريط فيه آلاف الخطاطيف الصغيرة، وشريط ثاني مغطى بحلقات ناعمة، فتدخل الخطاطيف فيها وتمسك. أول الشرايط كانت من القطن وتلفت بسرعة، فجرّب النايلون لأنه قوي ويرجع لشكله. وإذا قشرته من الطرف يرفع صف خطاطيف كل مرة، عشان كذا ينفتح بسهولة. المهندس السويسري جورج دو ميسترال سجّل براءته سنة ألف وتسعمية وخمسة وخمسين، والاسم من كلمتين فرنسيتين: المخمل والخطاف.
+    منشن صاحبك اللي يفتح الفيلكرو بصوت عالي في المكتبة 👇
+  next: "غطاء المنهول اللي ما يسقط أبداً ⭕"
+  seo: "كيف يعمل الفيلكرو؟ الفيلكرو شريطان: أحدهما مغطى بآلاف الخطاطيف الصغيرة والآخر بحلقات ناعمة، فتدخل الخطاطيف في الحلقات وتمسك. وعند تقشير الشريط من طرفه يُرفع صف واحد من الخطاطيف كل مرة، ولهذا ينفتح بسهولة. استوحى المهندس السويسري جورج دو ميسترال الفكرة من بذور علقت بفرو كلبه. وكانت الشرائط الأولى من القطن فتلفت بعد استعمالات قليلة، فانتقل إلى النايلون لأنه قوي ويرجع لشكله. وسجّل براءة الاختراع عام ١٩٥٥، والاسم مأخوذ من كلمتين فرنسيتين معناهما المخمل والخطاف."
+  tags:
+    tiktok: "#الفيلكرو #اختراعات #كيف_يعمل #هندسة #معلومات"
+    instagram: "#الفيلكرو #اختراعات #هندسة #علوم #معلومات"
+    youtube: "#الفيلكرو #اختراعات #هندسة"

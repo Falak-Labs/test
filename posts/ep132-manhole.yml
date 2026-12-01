@@ -1,0 +1,38 @@
+episode: 132
+date: 2026-12-03
+video:
+  en: media/ep132-manhole-en.mp4
+  ar: media/ep132-manhole-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-03T19:00:00Z"    # 11:00 PT Thu Dec 3, after 131 (131's line 10 promises it)
+  title: "Why Are Manhole Covers Round? ⭕"
+  text: |
+    A round manhole cover can never fall into its own hole. ⭕
+    A square one can, because it drops in along its long diagonal. A circle is the same width every way, so it never can. A worker rolls the heavy iron lid on its edge like a wheel. It is thick cast iron on a ring that carries the weight of the trucks, and raised lines on top grip shoes and tires when it is wet, because the water runs away between the lines. Most covers are about sixty centimeters wide, and some weigh more than a hundred kilos.
+    Tag the friend who jumps at the clunk every time a truck drives over one 👇
+  next: "a parachute with a hole in the top 🪂"
+  seo: "Why are manhole covers round? A round manhole cover can never fall into its own hole, because a circle is the same width in every direction. A square cover can drop in along its long diagonal. Cast iron covers can weigh more than 100 kilograms, so a worker can roll one on its edge like a wheel. A thick lid resting on a ring carries the weight of trucks, and raised lines on top grip shoes and tires when it is wet, because the water runs away between the lines. Most covers are about 60 centimeters (24 inches) wide."
+  tags:
+    tiktok: "#manholecover #engineering #math #howitworks #learnontiktok"
+    instagram: "#manholecover #engineering #math #infrastructure #howitworks"
+    youtube: "#manholecover #engineering #math"
+ar:
+  at:
+    default: "2026-12-03T14:00:00Z"    # Instagram 06:00 PT Thu Dec 3 = 17:00 Riyadh, after 131 (03:00 PT; on hold, see above)
+    tiktok: "2026-12-03T14:30:00Z"     # 06:30 PT: 3 h after 131's Arabic TikTok (03:30 PT; on hold, see above)
+  title: "ليش غطاء المنهول مدوّر؟ ⭕"
+  text: |
+    غطاء المنهول المدوّر عمره ما يسقط في فتحته! ⭕
+    المربع يسقط لأنه ينزل من قطره الطويل، والدائرة عرضها واحد في كل جهة فما تنزل. والغطاء الحديد ثقيل، فالعامل يدحرجه على حافته مثل العجلة. وهو حديد سميك يقعد على حلقة تشيل وزن الشاحنات، وعليه خطوط بارزة تمسك الأحذية والإطارات لأن الموية تمشي بين الخطوط. أغلب الأغطية عرضها ستين سنتيمتر، وبعضها يزن أكثر من مية كيلو.
+    منشن صاحبك اللي يتفاجأ بصوت الغطاء كل ما تمر شاحنة 👇
+  next: "باراشوت فيه فتحة فوق 🪂"
+  seo: "لماذا غطاء المنهول مدوّر؟ الغطاء المدوّر لا يمكن أن يسقط داخل فتحته أبدًا لأن عرض الدائرة واحد في كل الاتجاهات، أما الغطاء المربع فيمكن أن ينزل من قطره الطويل. وغطاء الحديد الزهر قد يزن أكثر من مئة كيلوغرام، فيدحرجه العامل على حافته مثل العجلة. والغطاء السميك يستقر على حلقة تحمل وزن الشاحنات، وعليه خطوط بارزة تمسك الأحذية والإطارات عند البلل لأن الماء يمر بين الخطوط. وعرض أغلب الأغطية نحو ٦٠ سنتيمترًا."
+  tags:
+    tiktok: "#غطاء_المنهول #هندسة #رياضيات #كيف_يعمل #معلومات"
+    instagram: "#غطاء_المنهول #هندسة #رياضيات #بنية_تحتية #معلومات"
+    youtube: "#غطاء_المنهول #هندسة #رياضيات"
