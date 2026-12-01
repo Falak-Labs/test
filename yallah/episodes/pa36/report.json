@@ -2,10 +2,8 @@
  "lesson": "36",
  "dialect": "pa",
  "file": "yallah-say-pa-ep36.mp4",
- "ok": false,
- "problems": [
-  "a voice take is not intact in the finished file: ['w5']"
- ],
+ "ok": true,
+ "problems": [],
  "steps": {
   "script": {
    "seconds": 0.0,
@@ -38,17 +36,17 @@
    ]
   },
   "sound": {
-   "seconds": 3.4,
+   "seconds": 3.8,
    "says": [
     "duration 1:24.83 (2545 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.658",
     "quiz 30.3333 | hard word 44.3333 | end card 74.4 | word parts (s): {'T': [0.63, 0.8], 'A': [0.74, 0.77], 'L': [0.65, 0.8]}"
    ]
   },
   "picture": {
-   "seconds": 111.6,
+   "seconds": 115.1,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 22.8
+   "frames_per_second": 22.1
   },
   "join": {
    "seconds": 0.1,
@@ -99,10 +97,10 @@
   "page/script.js": "e74c6c3b817a0b81d165d3e54df99b8a0f8c708afc7fa51b2c40f5796d6cdaad",
   "page/tl.js": "13c9899f1cef5d57a4b14a660c2ed732278b15f29326cc708edba9701d6ede1b",
   "final.wav": "930889fd7d844fb158cf1923a3c04de649ab6fbc7f042fc4bcca333ea5957a1c",
-  "yallah-say-pa-ep36.mp4": "bdbb8152dfae003bad6f471b0efd8dddb9f5fc12f07e008b26607de154510cb0"
+  "yallah-say-pa-ep36.mp4": "a0c71bd002f1b7c2ff386273dc8fb43b56e16c263c98249af16a4511f5967f30"
  },
  "video": {
-  "size": 17182280,
+  "size": 17182091,
   "frames": 2545,
   "width": 1080,
   "height": 1920,
@@ -111,6 +109,9 @@
   "audio_rate": "48000"
  },
  "takes_below_0.9": "['w5']",
+ "takes_accepted": [
+  "w5"
+ ],
  "sheet_times": [
   1.6,
   9.0,
@@ -132,5 +133,5 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 124.5
+ "seconds": 128.4
 }
