@@ -15099,3 +15099,173 @@ New only (two research helpers: 27 of 35 pages loaded; then a 6-page re-check an
   [NYU RITS](https://rits.shanghai.nyu.edu/ai/minimax-opens-music-3-0-weights-no-territorial-carve-out-this-time/)
 - Nothing new dated Nov 24 to Dec 1 on hook patterns, AI labels, reused-content rules or length limits (hook guides from Social Media Examiner, Opus and vidIQ were search results only). Year on TikTok 2026, Year in Search 2026 and Pinterest Predicts 2027 are still not live. No free or unlimited deal beyond what is here (diyai.io, updated Nov 30: Adobe UK Pro "£9.98/month for six months", offer ends Dec 6, paid; Higgsfield's Black Friday deal ended Nov 18 to 20).
 - Gaps left: New Year's Eve and winter topic pegs were not checked; the Public Domain Day 2027 lists are still unread (Duke's 2027 page and Wikipedia's list were blocked for the helpers again: the fetch tool asks for an approval nobody can give in a scheduled run).
+
+## 2026-12-01 15:10 PT (hourly runner, cloud run)
+
+New only (9 web-fetch agent reports: 33 pages tried, 29 read; the 4 failures were Time.com and SocialPilot, refused, and
+two Wikipedia redirects that loaded on a second try: see the fetch note at the end). No Chrome tools again; nothing
+generated; read-only Higgsfield calls: balance 12.49 credits (plan plus, unchanged), tiktok_accounts empty (the
+trending-sounds tool stays unusable). The three builds below had no hit in these notes, LINEUP or episodes.yml (grep at
+15:00 PT); still at zero and not researched: eSIM, Starlink, the piezo click of a gas stove, static shock, incognito mode,
+the spin of a washing machine.
+
+Builds (everyday topics for v4's TOPICS rule)
+- Jet lag, "Why does flying east wreck you more than flying west?" (planes). Why: "it is easier to delay than advance the
+  circadian rhythm since the average period of the intrinsic circadian rhythm is slightly longer than 24 hours", and "When
+  traveling east, the 'clock on the wall' shifts later" (CDC Yellow Book, the page shows "Apr. 23, 2025"). Rates: "average
+  rate of adaptation of 1.5 hrs/day for westward travel and 1 hr/day for eastward travel" (CDC), so five zones take about
+  3 days west and 5 days east (our arithmetic); Mayo's rule is simpler, "about a day to recover for each time zone
+  crossed", and "You may find it harder to fly east, when you 'lose' time, than to fly west, when you 'gain' time" (Mayo
+  Clinic, May 21 2026). Light: after an eastward flight "expose yourself to morning light" (Mayo); CDC says morning light
+  "promotes phase advances" and evening light "generally promotes phase delays"; Mayo's exception: "If you've traveled
+  more than eight time zones to the east, wear sunglasses and avoid bright light in the morning." Cleveland Clinic (last
+  updated 05/12/2024): eastward is worse "because your body can adapt more quickly to staying up late than going to bed
+  earlier". Hook candidate: "68% of international business travelers experienced negative symptoms on a regular basis"
+  (CDC, from "one recent survey" that the sentence does not name). Care: the entry threshold differs (CDC and Mayo "at
+  least two time zones", Cleveland "more than three"); no page read says who measured the body clock or its exact length
+  (the 24 h 11 min figure that circulates, Czeisler's 1999 study, is my memory, not on any of them: source it before use);
+  Far & Wide via AOL (Nov 27 2025) says "approximately 75%" of people run longer than 24 hours, with no source: do not
+  use; Time.com's article is unread; melatonin: CDC gives doses ("0.5-1 mg is often sufficient") while Cleveland says
+  there are no clinical trials, so leave it out of a script (health advice); CDC's page shows Apr 23 2025 but its metadata
+  says last published 2026-07-21; no sports study was found on the pages. Build use (ours): hook "Flying east costs you
+  more than flying west, and your own body clock is why."; the Gulf fit is the flight home from the US or Europe, the
+  eastward one; fix = morning light and an early start after an eastbound flight.
+  [CDC](https://www.cdc.gov/yellow-book/hcp/travel-air-sea/jet-lag-disorder.html), [Mayo Clinic](https://www.mayoclinic.org/diseases-conditions/jet-lag/symptoms-causes/syc-20374026),
+  [Cleveland Clinic](https://my.clevelandclinic.org/health/diseases/12781-jet-lag), [Far & Wide via AOL](https://www.aol.com/articles/real-reason-jet-lag-worse-163337564.html)
+- AirTag and the Find My network, "How does a little tag with no internet and no GPS show up on a map?" (phones).
+  Mechanism, in Apple's words (Apple Platform Security guide "Find My security", published Feb 18 2021; it describes Find
+  My in general and never names AirTag): the lost device "begins periodically broadcasting the derived public key Pi ...
+  in a Bluetooth payload"; "Approximately every 15 minutes, the public key is replaced by a new one", so "the user can't
+  be tracked by a persistent identifier"; nearby devices "relay the detected location" to iCloud, "end-to-end encrypted,
+  anonymous"; "Apple doesn't know who the finder is or whose device has been found". Apple Newsroom, Jan 26 2026 (the
+  second-generation AirTag): the Find My network is "a crowdsourced network of Apple devices that use Bluetooth technology
+  to detect the location of an accessory or device, and report their approximate location back to the owner"; "No one,
+  including Apple, knows the identity or location of any device that helped find it"; new: "Apple's second-generation
+  Ultra Wideband chip", Precision Finding "from up to 50 percent farther away than the previous generation", a speaker "50
+  percent louder ... from up to 2x farther than before", "$29 for a single AirTag and $99 for a four-pack" (U.S., "the
+  same price as its predecessor"), needs iOS 26 or iPadOS 26; footnote: "Precision Finding is not available in countries
+  and regions where Ultra Wideband technology is restricted" (no list: check before a Saudi line). Wikipedia "AirTag" (no
+  page date): first generation Apr 30 2021, second Jan 26 2026 (Apple's page agrees); "If an AirTag is out of range of any
+  Apple device for a random duration between 8 and 24 hours, it will begin to beep" (it replaced a three-day delay in the
+  firmware of Jun 3 2021, per the page's table; only Wikipedia gives the hours); a CR2032 cell "with one year of battery
+  life"; limits: "AirTags are not satellite navigation devices", "still reliant on someone with an iOS device walking past
+  your tracker", and Which? calls it "unlikely to be much help if you've lost it somewhere really rural". Safeguards:
+  Google Security Blog, May 13 2024: Android alerts "Tracker traveling with you" and "today Apple is implementing this
+  capability in iOS 17.5", on the specification "Detecting Unwanted Location Trackers" (Google and Apple "will continue to
+  work with the Internet Engineering Task Force"); Google's help page: "you only will receive one alert per tracker each
+  day" and "You can't stop a tracker's ability to share its location when you turn on airplane mode or turn off Bluetooth
+  or location services on your phone." Care: network size disagrees ("approximately one billion devices", Wikipedia, early
+  2021, against Apple's "hundreds of millions", Feb 2021; Apple's 2026 page gives none: use no number); the Bluetooth
+  range "around 30 meters" is a Wikipedia estimate while Tom's Guide (Apr 28 2021) says Apple "hasn't disclosed any
+  concrete details on the range"; Apple's Jan 2026 page gives no battery life or beep timing; the Washington Post
+  "frighteningly easy" line is Wikipedia's secondhand quote. Build use (ours): problem, lost keys; fix 1, a Bluetooth tag
+  shouting a code that changes about every 15 minutes; break 2, it cannot reach the internet by itself; fix 2, any passing
+  phone hears it and sends up the encrypted place, and nobody, Apple included, can read it; break 3, the same trick can
+  follow a person; fix 3, the "traveling with you" alert and the beep; reveal: the new one finds from 50 percent farther;
+  tag: the keys were in the other pocket.
+  [Apple Platform Security](https://support.apple.com/guide/security/sec6cbc80fd0/web), [Apple Newsroom, Jan 26 2026](https://www.apple.com/newsroom/2026/01/apple-introduces-new-airtag-with-expanded-range-and-improved-findability/),
+  [Wikipedia, AirTag](https://en.wikipedia.org/wiki/AirTag), [Tom's Guide](https://www.tomsguide.com/news/how-apple-airtags-work-and-how-they-thwart-stalkers),
+  [Google Security Blog](https://security.googleblog.com/2024/05/google-and-apple-deliver-support-for.html), [Google help](https://support.google.com/android/answer/13658562)
+- Receipts, "Why do store receipts fade?" (money; a printer with no ink). Why: the paper carries a colourless dye and a
+  weak acid kept apart, and heat joins them. Chemistry Views (undated): "ink- and color-developer molecules are
+  encapsulated by long-chain solvent molecules, for example, tetradecanol", the dye e.g. crystal violet lactone
+  ("colorless to dark violet"), the developer "a weak acid", and "A print head consisting of many small heating elements"
+  turns one on where a dot goes. Wikipedia "Thermal paper" (no edit date; a "multiple issues" banner): four chemicals,
+  leuco dyes (e.g. "Pergascript Black 2C"), developers (BPA and BPS named), sensitizers that "melt at approximately 100
+  °C, which is a practical lower limit for thermal coloration", and stabilizers; True Image (Jun 25 2025, a seller):
+  "typically between 65°C and 100°C". Black or faded: the same reaction runs by accident when the paper warms, "A hot car,
+  a sunny windowsill, or a back pocket warmed by your body sets off the same reaction the print head used" (Shoeboxed,
+  updated Jun 12 2026, a seller); a fingernail "may generate enough heat from friction to produce a mark" and a coffee cup
+  "can discolour the paper" (Wikipedia); a dashboard receipt "will probably turn black and unreadable" (True Image).
+  Fading is the other direction: plasticizers from "transparent films or tanning agents from wallets can diffuse into the
+  thermal paper" and the dye "returns to its colorless leuco form" (Chemistry Views); a topcoat resists "UV light, water,
+  oils and fats, plasticizers" (Wikipedia). History (Wikipedia, "Thermal paper" and "Thermal printing"): "Texas
+  Instruments invented the thermal print head in 1965", the Silent 700 of 1969 "was the first thermal print system that
+  printed on thermal paper"; thermal printing "was first used in the 1930s in electrocardiograph recorders" and "In 1950,
+  this technology was used by 3M in the Thermofax copy machine" (the Thermofax page calls it an infrared copier, so
+  "thermal printing" in 1950 is loose); the Game Boy Printer of 1998 printed this way (both pages). BPA: "As of the 2nd of
+  January 2020, thermal paper ... with a Bisphenol A (BPA) concentration equal to or higher than 0.02%" cannot be sold in
+  Europe (Planet Ark, Jan 13 2020, citing Regulation 2016/2235); BPS "is currently being investigated by the European
+  Chemicals Agency (ECHA)" and "is likely to present the same risks"; Switzerland "became the first country in Europe to
+  prohibit both"; newer papers use "urea-based compounds or vitamin C" and "cost more" (Wikipedia). Care: Chemistry Views
+  says "greater than 0.02 %" and Planet Ark "equal to or higher", so read the regulation before quoting; how long a print
+  lasts is not settled (Wikipedia's only figure, "at least 50 days", is marked [citation needed]; the National Archives,
+  quoted by Shoeboxed and so secondhand, "as few as six months"; True Image "months or even years"): give no number; none
+  of the first five pages mentions hand sanitizer; the DigiKey tutorial loaded only in part; Wikipedia's skin-transfer
+  figures for BPA are its own and unchecked: leave health claims out. Build use (ours): hook "This printer has no ink.";
+  fix 1, heated dots turn the dye dark; break 2, a warm car or a fingernail does it too; break 3, wallet plastic and age
+  wipe it back to colourless; fix 3, a coating and, for the health worry, the EU rule of 2020; reveal: the Game Boy
+  Printer; tag: the proof of purchase fades the day the warranty is needed.
+  [Chemistry Views](https://www.chemistryviews.org/?p=41618), [Wikipedia, Thermal paper](https://en.wikipedia.org/wiki/Thermal_paper),
+  [Wikipedia, Thermal printing](https://en.wikipedia.org/wiki/Thermal_printing), [Wikipedia, Thermofax](https://en.wikipedia.org/wiki/Thermofax),
+  [True Image](https://trueimagetech.com/blogs/all/how-does-thermal-paper-work), [Shoeboxed](https://www.shoeboxed.com/blog/how-to-preserve-receipts/),
+  [Planet Ark](https://planetark.org/news/display/4892)
+
+Free footage and pictures (new only)
+- CC0 and no-attribution picture sets for the v2 cartoon scenes (none of these names was here; a muz.li page of Feb 16
+  2026, a BloggingWizard page of Feb 11 2026, freesvg.org and a GitHub repo, all read; the words are the pages' own, so
+  read each library's own licence page before use).
+  - CC0 or public domain: freesvg.org, "CC0 Public Domain (Free for Commercial Use)", "172,857+ Free SVG Vectors", "You
+    can copy, modify, distribute and perform the work, even for commercial purposes, all without asking permission"
+    (undated; footer "Free SVG 2019-2026"; the page does not say where the files come from, thumbnails carry uploader
+    names and some start "openclipart-", so look at an item's own page first); Open Peeps, "CC0 (public domain). Use
+    however you want." (muz.li); 3D Icons, "CC0. Completely free. No attribution needed.", "1,000+ 3D rendered icons"
+    (muz.li); cc0-icons on GitHub, "CC0-1.0 license", "without having to worry about attribution" (no count; one commit).
+  - Called no-attribution, but the pages differ on the label: unDraw ("MIT ... Full commercial use", "500+ scenes" on
+    muz.li; BloggingWizard: "You don't even need to attribute the designer"); ManyPixels ("No attribution required",
+    2,500+); Lukasz Adam and IRA Design ("MIT"); DrawKit (BloggingWizard "MIT-licensed ... without the need for
+    attribution" against muz.li "Free tier with attribution. Premium for full commercial use": they disagree); Absurd
+    Design (muz.li "Free for commercial use" against BloggingWizard "attribute them with a link", membership "$57 per
+    quarter": they disagree); SVG Repo ("freely available for commercial use", "over 300,000 SVG Vectors and Icons", no
+    attribution wording).
+  - Not for us without paying or crediting: Storyset ("Free with attribution. Premium for attribution-free use."), Ouch!
+    by Icons8 (attribution-free "$19.90 per month"), Freepik ("provided you attribute Freepik with a link"), Paper
+    Illustrations ("you must be sure to credit Iconscout"), Noun Project ("To use icons in commercial projects without
+    providing attribution, a Pro plan is required"; its list page is dated Oct 11 2024, modified Apr 21 2026).
+  No page says anything about AI-made items inside a library or about use inside a video. Our use: CC0 first (freesvg.org,
+  Open Peeps, 3D Icons, cc0-icons), the rest only after the licence page is read.
+  [muz.li](https://muz.li/blog/best-free-illustration-libraries-for-designers-2026/), [BloggingWizard](https://bloggingwizard.com/free-vector-illustrations/),
+  [freesvg.org](https://freesvg.org/?page=5594), [cc0-icons](https://github.com/cc0-icons/cc0-icons), [Noun Project blog](https://blog.thenounproject.com/?p=8190)
+- Public Domain Day 2027 (closes the gap left at 13:15 and 14:05; Wikipedia's "2027 in public domain" and "Public Domain
+  Day" read in full, no edit dates on either). Jan 1 2027, US: "books published in 1931, films released in 1931, and other
+  works published in 1931", sound recordings "published in 1926", and unpublished works of authors who died in 1956;
+  life-plus-70 countries: authors who died in 1956; the page's other terms: 60 years (Bangladesh, India, Venezuela: death
+  1966), 50 years (most of Africa and Asia, Belarus, Bolivia, New Zealand, Egypt: death 1976), 80 years (Colombia,
+  Equatorial Guinea: death 1946), and Russia adds "4 years for authors who fought in or worked during the 1941-1945 war".
+  Named: films Frankenstein, Dracula, City Lights, M, Dr. Jekyll and Mr. Hyde, Tabu, and Disney's The Moose Hunt
+  ("featuring Pluto in his first appearance under his familiar name"); books The Good Earth, The Waves, Tintin in the
+  Congo, The Story of Babar; songs "As Time Goes By", "Minnie the Moocher", "All of Me", "Brother, Can You Spare a Dime?";
+  Dali's The Persistence of Memory; died 1956: A. A. Milne, Emile Borel, Michael Ventris, Paul Renner (Futura). Caveats
+  the pages give: Disney "might still claim trademark rights on Mickey Mouse", with "only Mickey's earliest appearances
+  being public domain" (about Steamboat Willie); Dick Tracy "was already in the public domain due to lack of proper
+  copyright renewal". No newsreel, documentary or engineering book is named, and neither page mentions the Empire State
+  Building or the George Washington Bridge (both 1931): no footage for builds comes from this list. A peg only (our idea):
+  a Jan 1 2027 post on what became free.
+  [Wikipedia, 2027 in public domain](https://en.wikipedia.org/wiki/2027_in_public_domain), [Wikipedia, Public Domain Day](https://en.wikipedia.org/wiki/Public_Domain_Day)
+
+Trends and sounds (new only)
+- Later's Reels trend page is now "Updated on November 27, 2026" (our last read was the Nov 20 edition). Its November list
+  still opens with original-audio formats ("My coffee sounded weird this morning", "Candle makeup transformation",
+  "Appointment timestamps", "5 stages of being...") and adds "Last Christmas (Instrumental)" (Wham!) beside "The Blue
+  Danube Waltz" (Royal Symphony Orchestra, in the Nov 20 note); no usage counts; original audio is again "not technically
+  royalty-free". Buffer's "13 Trending Sounds on Instagram in November 2026" (published Nov 3 2026) leads with "DROP IT
+  LIKE ITS HOT x STAYIN ALIVE (ALTEGO MIX)" and "All I Want For Christmas Is You", with no business-account note. Neither
+  page labels an educational, science or how-it-works trend; the nearest is still Later's "The process" (Sep 18). Stale,
+  skip: WebsiteBuilderExpert's "this December" list is the Dec 2025 edition (updated Nov 28 2025) and SocialBee's weekly
+  list stops at Sep 10 2026. SocialPilot could not be read (below). Nothing dated after Nov 27.
+  [Later](https://later.com/blog/instagram-reels-trends), [Buffer](https://buffer.com/resources/trending-audio-instagram/)
+
+Fetch-tool note for the next run
+Why pages like Wikipedia's 2027 list were "blocked" at 13:15 and 14:05, and the fix that worked at 15:00 PT: the web-fetch
+helper refuses any URL, and any redirect target, that has not appeared verbatim in a web search result of the same session
+("PROVENANCE_REQUIRED ... did not answer an earlier permission request in time"). The first try with
+"Www.Wikipedia.org/wiki/2027_in_public_domain" redirected to en.wikipedia.org and was refused; time.com (the search
+result's URL with its trailing text cut off) and socialpilot.co (a URL copied from our own notes) failed the same way.
+Fix: for Wikipedia, run WebSearch with allowed_domains ["en.wikipedia.org"] and pass the canonical URL it returns (the
+2027 list, Thermal paper, Thermal printing and Thermofax then loaded at once); never edit a returned URL and never reuse
+one from these notes.
+
+- Gaps left: Time.com's jet-lag article and SocialPilot's pages are unread (each needs a fresh search first, with the
+  exact URL); no Apple page gives the AirTag's battery life or beep timing (only Wikipedia does); the year thermal print
+  heads reached cash registers (Wikipedia names NCR and 3M without one); New Year's Eve pegs beyond the Times Square ball
+  (line 2820) are still unchecked.
