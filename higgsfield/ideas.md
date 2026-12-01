@@ -12396,3 +12396,185 @@ Trends and free sources (new only)
   Unread, new to these notes: stackverdict.org Black Friday AI deals, aitoolsbridge's free-daily-credits list,
   aitoolsbakery's price table (a lead for a run with spare agents).
   [Tubefilter](https://www.tubefilter.com/?p=195089)
+
+## 2026-11-30 19:00 PT (hourly runner, cloud run)
+
+Builds (three new everyday ideas for v4's TOPICS rule; none had a hit in LINEUP, kit/series or these notes before; seven
+web-fetch agents read 41 of the 45 pages they were given; the gas-pump idea the search turned up again is in the 01:00
+entry already)
+- Chicken gun, "Why do plane makers fire dead chickens at their own planes?" (planes; the strongest hook of the three).
+  Why: "The first recorded chicken gun was built in 1942 by the US Civil Aeronautics Administration", after a DC-3
+  windshield's "panels were penetrated completely by a 4-pound (1.8 kg) bird traveling at only 75 miles per hour"
+  (Wikipedia, Chicken gun). How: compressed air held in a tank, "about 35 psi" gives a 4 lb bird about 350 mph
+  (Wikipedia); "simple pneumatic cannons" of an air tank, a barrel and a firing mechanism, Canada's NRC has two with
+  17 ft barrels (Lab Manager). Which bird: the carcass "must be completely thawed before firing" (Lab Manager); the
+  FAA says the birds should not be frozen, and chickens are used because they are cheap and available (Wikipedia); a
+  4 lb farm carcass "feathers and all" (Task & Purpose); engines get gelatin dummy birds, "consistent, moral, and
+  repeatable" (Airways Magazine; BAE shoots gelatin cylinders, Air & Space). The pass mark for an engine is
+  "controlled thrust reduction, steady run, and no uncontained failure": a 1.8-3.65 kg bird must cause no fire or
+  uncontained failure and leave 50% thrust for 14 minutes (Airways; it names "14 CFR Part 33.77" and EASA CS-E 800:
+  the bird section is 33.76 as far as I know, so check eCFR before a line names a section). Numbers: "more than $1
+  billion each year" for US commercial aviation (Air & Space); "More than 17,000 bird strikes happen annually in the
+  United States", per the FAA (Airways); Hudson, 2009: "several Canada geese, as heavy as 4.5 kg each" into both
+  engines of an A320 (Airways; show geese and engines only, no people). Myth for the tag: the British story of a
+  chicken cannon testing train windscreens is a legend, punchline "Use a thawed chicken." (Snopes). Care: Saudi
+  Gazette's "How dead chickens keep airplanes safe" did not load (a Saudi page: try it for the Arabic script);
+  speeds disagree (Wikipedia 350 km/h in its intro and 350 mph in its body; Lab Manager "more than Mach 1 (600 miles
+  per hour)"; Task & Purpose "700"); the NRC dates differ (asked 1963, facility 1967 or 1968); USAF strikes 2,500
+  (Air & Space) against 3,000 birds (Snopes); no page gives a windshield or tail bird weight or its rule. Build-It
+  use (ours): hook "Plane makers fire dead chickens at their own planes."; break1 a 1942 windshield pierced by a 4 lb
+  bird at 75 mph; fix, a compressed-air gun to test windows before flights; break, frozen or dummy birds prove
+  nothing; fix, a thawed chicken, then gelatin birds you can repeat; break, geese into both engines; fix, engine
+  rules that must survive a big bird; tag, the train-windscreen legend.
+  [Wikipedia](https://en.wikipedia.org/wiki/Chicken_gun),
+  [Air & Space](https://www.smithsonianmag.com/air-space-magazine/strike-out-121131632/),
+  [Snopes](https://www.snopes.com/science/cannon.htm),
+  [Lab Manager](https://www.labmanager.com/the-national-research-council-of-canada-s-bird-guns-ensure-safe-air-travel-4221),
+  [Task & Purpose](https://taskandpurpose.com/history/air-force-chicken-gun-test/),
+  [Airways](https://airwaysmag.com/new-post/testing-jet-engines-bird-strike)
+- GFCI, "What are the two little buttons on a bathroom outlet?" (the home). How: "A GFCI monitors the amount of
+  current flowing from hot to neutral. If there is any imbalance, it trips the circuit." (HowStuffWorks); it trips at
+  about 5 milliamps (UW facilities "approximately 5"; eLCOSH "5 milliamperes, plus or minus 1"; CPSC "0.006 amperes";
+  HowStuffWorks "4 or 5") in "as little as 1/40 of a second" (UW; HowStuffWorks says 1/30 in its text and 1/40 in its
+  FAQ). Why so small: "Shock in the range of 6 to 30 milliamps can be very painful, and the person in contact cannot
+  let go"; "Ventricular fibrillation starts around 67 milliamperes" (eLCOSH, a Nov 2000 reprint, no source for the
+  figures). When it became a rule (CPSC Pub. 099, Sep 2010, citing the NEC, no edition given): pool lighting 1968,
+  outdoor outlets 1973, bathrooms 1975, garages 1978, kitchens 1987, crawl spaces and unfinished basements 1990, wet
+  bar sinks 1993, laundry and utility sinks 2005; the code "typically only applies to new construction/major
+  renovations". The buttons: TEST "creates a difference of 5 milliamperes" (eLCOSH); test "At least once a month" and
+  after a power failure, plug in a lamp, press test, "Did the light go out?" then press reset (CPSC). A dead one: the
+  light stays on after TEST or it will not reset (HowStuffWorks); a surge-worn part can leave it "still allowing
+  current to flow" (eLCOSH); life "around 10 years" (This Old House, HowStuffWorks) against "as little as 5" or up to
+  15 (HowStuffWorks FAQ). Against a breaker: "The GFCI is not an overcurrent device" (eLCOSH); a fuse protects the
+  building, the GFCI the person (HowStuffWorks); a breaker-type GFCI does both (CPSC). Care: none of the six pages
+  names an inventor or mentions RCDs, UK or EU rules or Saudi rules (get a second source before a line uses them);
+  HowStuffWorks's "800 deaths a year down to 200" cites a supplier and a paper with no year: do not use it as a
+  number; the Harvard sheet served another page. Build-It use (ours): hook "That little TEST button in your bathroom
+  is saving a life."; fix, the outlet compares the current going out with the current coming back and cuts the power
+  in a fortieth of a second when a few milliamps go missing through you; ends on "press TEST once a month"; pairs with
+  137 (the BS 1363 plug), the same socket system.
+  [HowStuffWorks](https://home.howstuffworks.com/question117.htm),
+  [CPSC Pub. 099](https://www.cpsc.gov/s3fs-public/099_0.pdf),
+  [This Old House](https://www.thisoldhouse.com/electrical/all-about-gfci-receptacles),
+  [eLCOSH](https://elcosh.org/document/2026/d000285/Why+GFCIs+Fail.html),
+  [UW facilities](https://facilities.uw.edu/orgrel/files/documents/safety/gfci.pdf)
+- Crumple zone, "Why is a car that crumples safer than one that doesn't?" (cars). Physics: crumple zones "slow down the
+  collision to increase the time over which the occupants decelerate" (Wikipedia, Crumple zone); the only worked
+  number on six pages: "Changing the deceleration time from .2 seconds to .8 seconds will result in a 75 percent
+  reduction in total force." (HowStuffWorks, 2008). Who: Béla Barényi, "originally invented and patented by Barényi in
+  1937", "Mercedes-Benz patent number 854157, granted in 1952" (Wikipedia, both pages); he "questioned the opinion
+  that had prevailed until then that a safe car had to be rigid"; the first Mercedes bodywork built with it was the
+  1959 W111 "Tail Fin" (Wikipedia, Jalopnik Jun 2 2026, HowStuffWorks). The rest of the car: a rigid passenger cabin, a
+  "safety cell" of "more reinforcing beams and higher strength steels"; the order of work in a crash: "crumple zones
+  → seat belt → airbags → padded/deformable interior" (Wikipedia). A picture a viewer can hold: the IIHS crash of a
+  2009 Chevrolet Malibu into a 1959 Chevrolet Bel Air, offset head-on (Wikipedia, Jalopnik; ABC News showed it). Care:
+  dates differ (idea 1937 on four pages, "according to Mercedes ... 1951" in Jalopnik; production "1958-59" in Physics
+  Today and SlashGear; Wikipedia's Barényi page calls the 1953 Ponton the first to use his basic "three-box"
+  design); patent counts differ (over 2,000; 1,244 at the EPO; over 2,500); no page gives g-forces, stopping
+  distances or crash-test speeds; "hundreds of thousands of lives each year" (HowStuffWorks FAQ) has no source: do
+  not use it; the NHTSA "50%" for belts is [citation needed] on Wikipedia. Build-It use (ours): hook "A car built to
+  break is the car that saves you."; break1 a stiff car stops in a blink and your body takes it all; fix, a long
+  soft front that crushes slowly; break, the crush must not reach you; fix, a rigid cell around the seats; break,
+  you are still moving forward; fix, the belt stretches; fix, the airbag; 120 (airbag) and 130 (halo) are close
+  neighbours in LINEUP, so the three make a safety run.
+  [Wikipedia, Crumple zone](https://en.wikipedia.org/wiki/Crumple_zone),
+  [Wikipedia, Béla Barényi](https://en.wikipedia.org/wiki/B%C3%A9la_Bar%C3%A9nyi),
+  [Physics Today](https://physicstoday.aip.org/opinion/crumple-zones),
+  [Jalopnik, Jun 2 2026](https://www.jalopnik.com/2183859/mercedes-benz-fintail-1959-first-modern-crumple-zone/),
+  [HowStuffWorks](https://auto.howstuffworks.com/car-driving-safety/safety-regulatory-devices/crumple-zone.htm),
+  [SlashGear](https://www.slashgear.com/1953369/why-do-cars-have-crumple-zones/)
+- Care for the gas-pump idea of the 01:00 entry (a second read of Jalopnik, Jason Torchinsky, 2020, upd. 2022): its
+  unnamed carmaker fuel-system engineer says "We don't design our systems to have fuel back up the pipe and block the
+  venturi" and that the usual trigger is a float valve in the tank that raises the filler-pipe pressure: "tank
+  pressure alone shuts off the nozzle"; the same page's main text, HowStuffWorks, ScienceABC, Hagerty and ABC News say
+  a covered sensing hole does it (Hagerty: the vacuum spike "moves a diaphragm which changes the pivot point of the
+  trigger"). Our script's reveal "the hole at the tip is the sensor" is the textbook story: word it "usually" or show
+  both the hole and the tank's own pressure. Not on those five pages: a flow rate, the hold-open latch, foam, the
+  vapor sleeve or Gulf pumps (the 01:00 entry has the flow rate from the CFR).
+  [Jalopnik](https://www.jalopnik.com/1814744/this-is-why-the-gas-pump-keeps-shutting-off-on-you-all-1842036809/),
+  [Hagerty](https://www.hagerty.com/media/maintenance-and-tech/how-the-venturi-effect-enables-gas-pump-shutoffs-and-carburetors/)
+
+Trends (new only; most pages are vendors, marked)
+- YouTube's own animation numbers (blog.youtube, Apr 9 2026; a Google/SmithGeiger US survey of Apr 2025; the full report
+  page was not read): 63% of fans aged 14-24 watch YouTube-made animated series weekly or more (N=358), 61% of
+  them rate indie YouTube series as much as or more than studio ones (N=358), and 50% of online fans aged 14-49
+  watch series in a language other than their own (N=671): a number for the cartoon look and for the English plus
+  Arabic plan.
+  [YouTube blog](https://blog.youtube/culture-and-trends/independent-animation-trends-report/)
+- Series tools arriving: Instagram is testing "link up to eight Reels to a longer video and group Reels into series
+  for episodic content" (Brandwatch, Nov 23; US-only test); Instagram is developing a "Series" feature (SocialBee,
+  Nov); YouTube "Shorts can now be organized into seasons and episodes" (Emplifi's Made on YouTube 2026 list, no day).
+  Our daily "Build #N" shorts and the 4-minute show fit: the short's last card sends people to the full video, and
+  these would do it natively; a check for the YouTube desk: group the builds as a season.
+  [Brandwatch](https://www.brandwatch.com/blog/5-social-media-news-stories-you-need-to-read-this-week/),
+  [SocialBee](https://socialbee.com/blog/latest-social-media-news/),
+  [Emplifi](https://emplifi.io/resources/social-media-updates/)
+- Protection, Nov 20 (Matt Navarra's tracker, both LIVE; the tracker body is behind a sign-up): Instagram "Creators can
+  now block or credit stolen Reels"; TikTok "Likeness Detection now flags deepfakes of creators worldwide". TikTok and
+  YouTube "cracking down on non-original and mass reposting content" has no date (The Month in Digital, Nov 29).
+  [Navarra](https://geekout.mattnavarra.com/social-media-updates),
+  [The Month in Digital](https://monthindigital.substack.com/p/november-2026-everything-went-down)
+- What YouTube's mainstream study says viewers reward (AIR, Sep 18 2026, quoting NRG, US, Apr 2026, N=939, ages 14-44;
+  AIR sells tools): participation 46%, comprehension 41%, visibility 41%. AIR's own 18,000-channel study (method not
+  shown): channels mixing Shorts with long videos "consistently out-subscribed long-form-only channels in most
+  niches", and "what nobody tells you" and "the real reason" titles did better.
+  [AIR](https://air.io/en/trending/youtubes-2026-culture-trends-report-decoded-for-creators)
+- Instagram numbers (Metricool, Jun 16 2026, its own 24,364,803 posts; a vendor): Reel watch time up 117% on 2025, days
+  1-3 carry 65% of a Reel's views, posts with hashtags get 31% fewer views (a correlation), asking for comments +203%,
+  asking for likes -4.9%. Hooks (dev.to, Jun 20, upd. Nov 30; the author sells a hook tool): five types, curiosity gap,
+  pattern interrupt, bold claim, relatable pain point, visual shock; its "68% of views start with sound off" and "scroll
+  decision at 1.4-2.3 s" cite unnamed studies: use only as a reason for words on frame 0 (ours has them). CapCut (Jun
+  12): "not enough public evidence" that AI-edited shorts do better or worse. Social Media Examiner (May 7): posting
+  frequency, trending audio and challenges "weren't consistent predictors of performance". Fueler (Jan 21) names
+  diagram and map explainers "Curiosity Detours" and ends them on an open question.
+  [Metricool](https://metricool.com/instagram-trends/),
+  [dev.to](https://dev.to/bulkdl/hook-engineering-the-science-of-the-first-3-seconds-in-short-form-video-2026-2jp9),
+  [CapCut](https://www.capcut.com/create/short-form-video-algorithm-changes-2026),
+  [Social Media Examiner](https://www.socialmediaexaminer.com/the-science-of-attention-creating-short-form-videos-people-wont-skip/),
+  [Fueler](https://fueler.io/blog/top-tiktok-trends-in-europe)
+
+Calendar pegs (new; headlines only, pages unread)
+- F1's season finale is at Yas Marina, Abu Dhabi, Dec 3-6 2026 (Gulf Today, Nov 13: "Abu Dhabi set to host 18th
+  Formula 1 Grand Prix from December 3 to 6"; Arab News: "reaffirms Yas Marina Circuit as host of 2026 season finale,
+  from Dec. 3-6"; Khaleej Times: "to take place as scheduled in December"). Build 130, the halo, is next in LINEUP's
+  order: check that it lands inside the race weekend.
+- The Dakar Rally 2027 moved: "Dakar Rally 2027 to be held in Portugal, Morocco as Saudi hosting revoked" (Al Jazeera,
+  Oct 30 2026; AutoGuide, Racer and RacingNews365 headlines agree); the reason was not read. Do not use an older Saudi
+  Dakar route page or a "Dakar in Saudi in January" peg.
+- The AFC Asian Cup 2027 in Saudi Arabia stays on (The National, Oct 26 2026: "to go ahead as planned"; Malay Mail, Oct
+  27: schedule, kick-off times and venues confirmed); the dates (Jan 7 to Feb 5 2027) are in the notes above.
+  [Gulf Today](https://www.gulftoday.ae/sport/2026/11/13/abu-dhabi-set-to-host-18th-formula-1-grand-prix-from-december-3-to-6),
+  [Arab News](https://www.arabnews.pk/node/2655631/sport),
+  [Khaleej Times](https://www.khaleejtimes.com/sports/f1/f1-abu-dhabi-grand-prix-confirmed-december-on-schedule),
+  [Al Jazeera](https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked),
+  [The National](https://www.thenationalnews.com/sport/2026/10/26/asian-cup-2027-to-go-ahead-as-planned-in-saudi-arabia/),
+  [Malay Mail](https://www.malaymail.com/news/sports/2026/10/27/afc-asian-cup-2027-match-schedule-finalised-kickoff-times-and-venues-confirmed/240806)
+
+Free sources (new only)
+- Nothing new and free for pictures: Firefly's "unlimited generations special offer" needs a paid Firefly Pro, Pro Plus
+  or Premium plan (or a 4,000-50,000 credit plan) and "runs for 12 consecutive months" from the plan's start (Adobe help
+  page, updated Oct 27 2026; about 40% of the page read, the offer text is a model summary); Freepik's unlimited images
+  need Premium+ at $39 a month (Tom's Guide, Jul 3 2025). The free picture routes stay Higgsfield's unlimited models
+  until Jan 13 and Flow's daily Nano Banana Pro pictures (14:00 entry).
+- Video leads from lists, none verified: freellm.net (Nov 8 2026, no sources) names Haiper AI with 10 free HD credits
+  a day (table only), CogVideoX 5B on Hugging Face and ModelScope (12 GB of VRAM, 720p) and "unlimited" self-hosted Wan
+  2.1 and HunyuanVideo (the page says to check each model card for commercial use); fast.io (May 17 2026) gives Kling
+  3.0 66 daily credits (3-6 clips of 5 s, 720p, watermark, no commercial use; freellm also says 66 a day), Hailuo
+  3-5 a day, Luma about 30 a month, Runway 125 credits once, Pika about 150 at sign-up; its only free tier with "no
+  watermark, commercial yes" is Seedance 2.0's own claim of 100 daily credits (a vendor blog, 4 s clips): worth a look
+  at Seedance's own site now that the Higgsfield window is over.
+  [Adobe](https://helpx.adobe.com/firefly/web/get-started/learn-the-basics/current-firefly-promotions.html),
+  [Tom's Guide](https://www.tomsguide.com/ai/freepik-is-now-offering-unlimited-ai-image-generations-heres-why-that-makes-it-so-good),
+  [fast.io](https://fast.io/resources/best-free-ai-video-generators-2026/),
+  [freellm.net](https://freellm.net/blog/6-best-free-ai-video-generators-models-2026)
+
+Checked, nothing new
+- Year in Search 2026, Pinterest Predicts 2027 and Year on TikTok 2026 are not out (searches returned the 2025 and 2026
+  editions) and no December 2026 trend page exists yet; weekly roundups of Nov 20-30 (FINN Partners, Social Ketchup,
+  Emplifi, SocialBee, Month in Digital) held nothing on Arabic features, scheduler or API changes, or AI-label rules
+  for YouTube or TikTok uploads. Unread leads: Windows Report's "A Quick Look At Google's Year in Search 2026" and
+  Similarweb's "Most Searched Things on Google in 2026" (read both when Year in Search lands, about Dec 3-4), YouTube's
+  full animation report (youtube.com/trends/report/tr26-animation-trends-report/, named in its blog), Saudi Gazette's
+  chicken-gun article. Not readable: the Notion page "How to Get Free Unlimited AI Video Generation on 20 Top Models
+  2026" (needs JavaScript) and plainenglish's "Best 6 Free AI Video Generators" (client error). Open-weight video (LTX
+  2.5, MiniMax H3) and Sora's closing (Apr 26 2026) are here already.
