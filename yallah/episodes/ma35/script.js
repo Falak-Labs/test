@@ -1,6 +1,6 @@
 window.SCRIPT={"theme":"ma","ep":"35","L":{"lang":"Darija","TAB":"DARIJA","think":"شنو هي بالإنجليزية؟","quizAr":"نعاودو!","quizSub":"N3awdou!  ·  Quick quiz","hardAr":"الكلمة الصعيبة","turnAr":"دورك! قولها بصوت عالي","endQ":"عجبك الدرس؟","endWord":"الكلمة الصعيبة ديال اليوم","cta":"كتبها فالتعليقات!","ctaEn":"Write the hard word in the comments!","follow":"تابعنا","sub":"باش تتعلم كل نهار","handle":"@YallahSayMa","meanAr":"المعنى: شوكولا","endEq":"شوكليت = شوكولا"},
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Yassine","look":"boy2"},{"name":"Imane","look":"girl2"},{"name":"Mehdi","look":"boy3"},{"name":"Kenza","look":"girl3"}],
-"word":{"full":"Chocolate","parts":["Choc","late"],"say":["CHOK","lit"],"tts":["Chock","lit"],"slow":"Chock... lit.","ah":["شوك","ليت"],"sent":{"en":"I love chocolate with Moroccan tea!","hot":[2],"dz":"Kan7eb chocolat m3a atay!","ar":"كنحب الشوكولا مع أتاي!"}},
+"word":{"full":"Chocolate","parts":["Choco","late"],"say":["CHOK","lit"],"tts":["Chock","lit"],"slow":"Chock... lit.","ah":["شوك","ليت"],"sent":{"en":"I love chocolate with Moroccan tea!","hot":[2],"dz":"Kan7eb chocolat m3a atay!","ar":"كنحب الشوكولا مع أتاي!"}},
 "hookcard":{"word":"Chocolate","mark":[4,5],"q":"كيفاش كنقراوها؟","stay":"بقا حتى للآخر!"},
 "phrases":[
 {"dz":"Wach bghiti chwiya?","ar":"واش بغيتي شوية؟","en":"Do you want some?","who":"A","icon":"smile"},

@@ -1,6 +1,6 @@
 window.SCRIPT={"theme":"pa","ep":"35","L":{"lang":"Palestinian","TAB":"PALESTINIAN","think":"شو يعني بالإنجليزي؟","quizAr":"تعالوا نعيد!","quizSub":"Ta3alu n3id!  ·  Quick quiz","hardAr":"كلمة اليوم الصعبة","turnAr":"دورك! احكيها بصوت عالي","endQ":"عجبك الدرس؟","endWord":"كلمة اليوم الصعبة","cta":"اكتبها بالتعليقات!","ctaEn":"Write the hard word in the comments!","follow":"تابعنا","sub":"عشان تتعلم كل يوم","handle":"@YallahSayPa","meanAr":"المعنى: شوكولا","endEq":"شوكليت = شوكولا"},
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Omar","look":"boy2"},{"name":"Yara","look":"girl2"},{"name":"Kareem","look":"boy3"},{"name":"Tala","look":"girl3"}],
-"word":{"full":"Chocolate","parts":["Choc","late"],"say":["CHOK","lit"],"tts":["Chock","lit"],"slow":"Chock... lit.","ah":["شوك","ليت"],"sent":{"en":"I love chocolate with Arabic coffee!","hot":[2],"dz":"Bi7ibb el-shokola ma3 el-qahwe el-3arabiyye!","ar":"بحب الشوكولا مع القهوة العربية!"}},
+"word":{"full":"Chocolate","parts":["Choco","late"],"say":["CHOK","lit"],"tts":["Chock","lit"],"slow":"Chock... lit.","ah":["شوك","ليت"],"sent":{"en":"I love chocolate with Arabic coffee!","hot":[2],"dz":"Bi7ibb el-shokola ma3 el-qahwe el-3arabiyye!","ar":"بحب الشوكولا مع القهوة العربية!"}},
 "hookcard":{"word":"Chocolate","mark":[4,5],"q":"كيف بنقرأها؟","stay":"ضلك للآخر!"},
 "phrases":[
 {"dz":"Bidak shwayy?","ar":"بدك شوي؟","en":"Do you want some?","who":"A","icon":"smile"},
