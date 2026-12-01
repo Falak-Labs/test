@@ -1,0 +1,1073 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 64.523,
+ "words": 190,
+ "words_per_sec": 2.94,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.311,
+   "text": "Velcro was copied from a seed that stuck to a dog.",
+   "words": [
+    {
+     "w": "Velcro",
+     "start": 0.0,
+     "end": 0.56
+    },
+    {
+     "w": "was",
+     "start": 0.68,
+     "end": 0.8
+    },
+    {
+     "w": "copied",
+     "start": 0.92,
+     "end": 1.2
+    },
+    {
+     "w": "from",
+     "start": 1.28,
+     "end": 1.36
+    },
+    {
+     "w": "a",
+     "start": 1.44,
+     "end": 1.52
+    },
+    {
+     "w": "seed",
+     "start": 1.72,
+     "end": 1.92
+    },
+    {
+     "w": "that",
+     "start": 2.04,
+     "end": 2.16
+    },
+    {
+     "w": "stuck",
+     "start": 2.2,
+     "end": 2.48
+    },
+    {
+     "w": "to",
+     "start": 2.52,
+     "end": 2.56
+    },
+    {
+     "w": "a",
+     "start": 2.64,
+     "end": 2.72
+    },
+    {
+     "w": "dog.",
+     "start": 2.96,
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.661,
+   "end": 6.622,
+   "text": "How do you copy a grip that lets go with one tug?",
+   "words": [
+    {
+     "w": "How",
+     "start": 3.661,
+     "end": 3.815
+    },
+    {
+     "w": "do",
+     "start": 3.855,
+     "end": 3.895
+    },
+    {
+     "w": "you",
+     "start": 3.975,
+     "end": 4.055
+    },
+    {
+     "w": "copy",
+     "start": 4.215,
+     "end": 4.375
+    },
+    {
+     "w": "a",
+     "start": 4.415,
+     "end": 4.455
+    },
+    {
+     "w": "grip",
+     "start": 4.615,
+     "end": 4.935
+    },
+    {
+     "w": "that",
+     "start": 5.015,
+     "end": 5.095
+    },
+    {
+     "w": "lets",
+     "start": 5.175,
+     "end": 5.335
+    },
+    {
+     "w": "go",
+     "start": 5.415,
+     "end": 5.575
+    },
+    {
+     "w": "with",
+     "start": 5.655,
+     "end": 5.815
+    },
+    {
+     "w": "one",
+     "start": 5.895,
+     "end": 6.055
+    },
+    {
+     "w": "tug?",
+     "start": 6.135,
+     "end": 6.775
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.972,
+   "end": 11.985,
+   "text": "You make a strip of thousands of tiny hooks, because one hook holds almost nothing.",
+   "words": [
+    {
+     "w": "You",
+     "start": 6.972,
+     "end": 7.116
+    },
+    {
+     "w": "make",
+     "start": 7.196,
+     "end": 7.276
+    },
+    {
+     "w": "a",
+     "start": 7.316,
+     "end": 7.356
+    },
+    {
+     "w": "strip",
+     "start": 7.436,
+     "end": 7.676
+    },
+    {
+     "w": "of",
+     "start": 7.756,
+     "end": 7.916
+    },
+    {
+     "w": "thousands",
+     "start": 8.076,
+     "end": 8.556
+    },
+    {
+     "w": "of",
+     "start": 8.596,
+     "end": 8.636
+    },
+    {
+     "w": "tiny",
+     "start": 8.716,
+     "end": 9.036
+    },
+    {
+     "w": "hooks,",
+     "start": 9.116,
+     "end": 9.676
+    },
+    {
+     "w": "because",
+     "start": 9.836,
+     "end": 9.996
+    },
+    {
+     "w": "one",
+     "start": 10.156,
+     "end": 10.316
+    },
+    {
+     "w": "hook",
+     "start": 10.396,
+     "end": 10.636
+    },
+    {
+     "w": "holds",
+     "start": 10.716,
+     "end": 11.036
+    },
+    {
+     "w": "almost",
+     "start": 11.116,
+     "end": 11.436
+    },
+    {
+     "w": "nothing.",
+     "start": 11.516,
+     "end": 12.156
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.335,
+   "end": 15.652,
+   "text": "But hooks need something to grab. What do they hold on to?",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.335,
+     "end": 12.495
+    },
+    {
+     "w": "hooks",
+     "start": 12.575,
+     "end": 12.895
+    },
+    {
+     "w": "need",
+     "start": 13.015,
+     "end": 13.135
+    },
+    {
+     "w": "something",
+     "start": 13.295,
+     "end": 13.455
+    },
+    {
+     "w": "to",
+     "start": 13.535,
+     "end": 13.615
+    },
+    {
+     "w": "grab.",
+     "start": 13.855,
+     "end": 14.285
+    },
+    {
+     "w": "What",
+     "start": 14.425,
+     "end": 14.585
+    },
+    {
+     "w": "do",
+     "start": 14.625,
+     "end": 14.665
+    },
+    {
+     "w": "they",
+     "start": 14.745,
+     "end": 14.825
+    },
+    {
+     "w": "hold",
+     "start": 14.905,
+     "end": 15.065
+    },
+    {
+     "w": "on",
+     "start": 15.145,
+     "end": 15.225
+    },
+    {
+     "w": "to?",
+     "start": 15.305,
+     "end": 15.785
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.002,
+   "end": 20.745,
+   "text": "You add a second strip covered in soft loops, so the hooks slip in and hold.",
+   "words": [
+    {
+     "w": "You",
+     "start": 16.002,
+     "end": 16.162
+    },
+    {
+     "w": "add",
+     "start": 16.242,
+     "end": 16.322
+    },
+    {
+     "w": "a",
+     "start": 16.362,
+     "end": 16.402
+    },
+    {
+     "w": "second",
+     "start": 16.482,
+     "end": 16.802
+    },
+    {
+     "w": "strip",
+     "start": 16.882,
+     "end": 17.202
+    },
+    {
+     "w": "covered",
+     "start": 17.362,
+     "end": 17.602
+    },
+    {
+     "w": "in",
+     "start": 17.682,
+     "end": 17.762
+    },
+    {
+     "w": "soft",
+     "start": 17.842,
+     "end": 18.162
+    },
+    {
+     "w": "loops,",
+     "start": 18.242,
+     "end": 18.722
+    },
+    {
+     "w": "so",
+     "start": 18.802,
+     "end": 18.882
+    },
+    {
+     "w": "the",
+     "start": 18.922,
+     "end": 18.962
+    },
+    {
+     "w": "hooks",
+     "start": 19.042,
+     "end": 19.362
+    },
+    {
+     "w": "slip",
+     "start": 19.442,
+     "end": 19.762
+    },
+    {
+     "w": "in",
+     "start": 19.842,
+     "end": 20.082
+    },
+    {
+     "w": "and",
+     "start": 20.162,
+     "end": 20.242
+    },
+    {
+     "w": "hold.",
+     "start": 20.322,
+     "end": 20.882
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 21.095,
+   "end": 25.756,
+   "text": "But the first strips were made of cotton, and cotton wore out after a few uses.",
+   "words": [
+    {
+     "w": "But",
+     "start": 21.095,
+     "end": 21.234
+    },
+    {
+     "w": "the",
+     "start": 21.314,
+     "end": 21.394
+    },
+    {
+     "w": "first",
+     "start": 21.514,
+     "end": 21.634
+    },
+    {
+     "w": "strips",
+     "start": 21.754,
+     "end": 22.034
+    },
+    {
+     "w": "were",
+     "start": 22.114,
+     "end": 22.194
+    },
+    {
+     "w": "made",
+     "start": 22.274,
+     "end": 22.354
+    },
+    {
+     "w": "of",
+     "start": 22.434,
+     "end": 22.514
+    },
+    {
+     "w": "cotton,",
+     "start": 22.594,
+     "end": 23.234
+    },
+    {
+     "w": "and",
+     "start": 23.314,
+     "end": 23.554
+    },
+    {
+     "w": "cotton",
+     "start": 23.634,
+     "end": 23.954
+    },
+    {
+     "w": "wore",
+     "start": 24.034,
+     "end": 24.194
+    },
+    {
+     "w": "out",
+     "start": 24.274,
+     "end": 24.434
+    },
+    {
+     "w": "after",
+     "start": 24.514,
+     "end": 24.754
+    },
+    {
+     "w": "a",
+     "start": 24.794,
+     "end": 24.834
+    },
+    {
+     "w": "few",
+     "start": 24.914,
+     "end": 24.994
+    },
+    {
+     "w": "uses.",
+     "start": 25.154,
+     "end": 25.874
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.106,
+   "end": 29.852,
+   "text": "So he switched to nylon, because nylon is tough and springy.",
+   "words": [
+    {
+     "w": "So",
+     "start": 26.106,
+     "end": 26.266
+    },
+    {
+     "w": "he",
+     "start": 26.346,
+     "end": 26.426
+    },
+    {
+     "w": "switched",
+     "start": 26.546,
+     "end": 26.746
+    },
+    {
+     "w": "to",
+     "start": 26.786,
+     "end": 26.826
+    },
+    {
+     "w": "nylon,",
+     "start": 26.906,
+     "end": 27.626
+    },
+    {
+     "w": "because",
+     "start": 27.746,
+     "end": 27.866
+    },
+    {
+     "w": "nylon",
+     "start": 27.946,
+     "end": 28.346
+    },
+    {
+     "w": "is",
+     "start": 28.426,
+     "end": 28.586
+    },
+    {
+     "w": "tough",
+     "start": 28.666,
+     "end": 28.986
+    },
+    {
+     "w": "and",
+     "start": 29.066,
+     "end": 29.146
+    },
+    {
+     "w": "springy.",
+     "start": 29.226,
+     "end": 30.026
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 30.202,
+   "end": 33.436,
+   "text": "But if it holds so well, how do you ever get it open?",
+   "words": [
+    {
+     "w": "But",
+     "start": 30.202,
+     "end": 30.36
+    },
+    {
+     "w": "if",
+     "start": 30.4,
+     "end": 30.44
+    },
+    {
+     "w": "it",
+     "start": 30.52,
+     "end": 30.6
+    },
+    {
+     "w": "holds",
+     "start": 30.68,
+     "end": 31.0
+    },
+    {
+     "w": "so",
+     "start": 31.12,
+     "end": 31.24
+    },
+    {
+     "w": "well,",
+     "start": 31.36,
+     "end": 31.88
+    },
+    {
+     "w": "how",
+     "start": 31.96,
+     "end": 32.04
+    },
+    {
+     "w": "do",
+     "start": 32.08,
+     "end": 32.12
+    },
+    {
+     "w": "you",
+     "start": 32.2,
+     "end": 32.28
+    },
+    {
+     "w": "ever",
+     "start": 32.36,
+     "end": 32.52
+    },
+    {
+     "w": "get",
+     "start": 32.6,
+     "end": 32.76
+    },
+    {
+     "w": "it",
+     "start": 32.8,
+     "end": 32.84
+    },
+    {
+     "w": "open?",
+     "start": 32.92,
+     "end": 33.56
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 33.786,
+   "end": 38.579,
+   "text": "Peel it from one end. That lifts one row of hooks at a time, so it opens easily.",
+   "words": [
+    {
+     "w": "Peel",
+     "start": 33.786,
+     "end": 34.021
+    },
+    {
+     "w": "it",
+     "start": 34.06,
+     "end": 34.1
+    },
+    {
+     "w": "from",
+     "start": 34.181,
+     "end": 34.341
+    },
+    {
+     "w": "one",
+     "start": 34.42,
+     "end": 34.581
+    },
+    {
+     "w": "end.",
+     "start": 34.661,
+     "end": 35.106
+    },
+    {
+     "w": "That",
+     "start": 35.221,
+     "end": 35.38
+    },
+    {
+     "w": "lifts",
+     "start": 35.46,
+     "end": 35.78
+    },
+    {
+     "w": "one",
+     "start": 35.861,
+     "end": 35.941
+    },
+    {
+     "w": "row",
+     "start": 36.021,
+     "end": 36.181
+    },
+    {
+     "w": "of",
+     "start": 36.261,
+     "end": 36.341
+    },
+    {
+     "w": "hooks",
+     "start": 36.46,
+     "end": 36.581
+    },
+    {
+     "w": "at",
+     "start": 36.621,
+     "end": 36.661
+    },
+    {
+     "w": "a",
+     "start": 36.74,
+     "end": 36.82
+    },
+    {
+     "w": "time,",
+     "start": 37.021,
+     "end": 37.38
+    },
+    {
+     "w": "so",
+     "start": 37.46,
+     "end": 37.541
+    },
+    {
+     "w": "it",
+     "start": 37.621,
+     "end": 37.701
+    },
+    {
+     "w": "opens",
+     "start": 37.861,
+     "end": 38.021
+    },
+    {
+     "w": "easily.",
+     "start": 38.1,
+     "end": 38.74
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 38.929,
+   "end": 42.494,
+   "text": "Follow along, because next we are building a manhole cover.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 38.929,
+     "end": 39.207
+    },
+    {
+     "w": "along,",
+     "start": 39.447,
+     "end": 39.847
+    },
+    {
+     "w": "because",
+     "start": 40.007,
+     "end": 40.167
+    },
+    {
+     "w": "next",
+     "start": 40.247,
+     "end": 40.647
+    },
+    {
+     "w": "we",
+     "start": 40.807,
+     "end": 40.887
+    },
+    {
+     "w": "are",
+     "start": 40.967,
+     "end": 41.047
+    },
+    {
+     "w": "building",
+     "start": 41.207,
+     "end": 41.367
+    },
+    {
+     "w": "a",
+     "start": 41.447,
+     "end": 41.527
+    },
+    {
+     "w": "manhole",
+     "start": 41.607,
+     "end": 42.007
+    },
+    {
+     "w": "cover.",
+     "start": 42.087,
+     "end": 42.647
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 42.844,
+   "end": 48.322,
+   "text": "Thousands of tiny hooks lock into soft loops, and a peel opens them row by row.",
+   "words": [
+    {
+     "w": "Thousands",
+     "start": 42.844,
+     "end": 43.319
+    },
+    {
+     "w": "of",
+     "start": 43.399,
+     "end": 43.479
+    },
+    {
+     "w": "tiny",
+     "start": 43.559,
+     "end": 43.879
+    },
+    {
+     "w": "hooks",
+     "start": 43.959,
+     "end": 44.279
+    },
+    {
+     "w": "lock",
+     "start": 44.359,
+     "end": 44.599
+    },
+    {
+     "w": "into",
+     "start": 44.719,
+     "end": 44.839
+    },
+    {
+     "w": "soft",
+     "start": 44.919,
+     "end": 45.239
+    },
+    {
+     "w": "loops,",
+     "start": 45.319,
+     "end": 45.959
+    },
+    {
+     "w": "and",
+     "start": 45.999,
+     "end": 46.039
+    },
+    {
+     "w": "a",
+     "start": 46.119,
+     "end": 46.159
+    },
+    {
+     "w": "peel",
+     "start": 46.199,
+     "end": 46.599
+    },
+    {
+     "w": "opens",
+     "start": 46.679,
+     "end": 46.999
+    },
+    {
+     "w": "them",
+     "start": 47.079,
+     "end": 47.239
+    },
+    {
+     "w": "row",
+     "start": 47.479,
+     "end": 47.639
+    },
+    {
+     "w": "by",
+     "start": 47.719,
+     "end": 47.879
+    },
+    {
+     "w": "row.",
+     "start": 47.959,
+     "end": 48.439
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 48.672,
+   "end": 56.86,
+   "text": "A Swiss engineer, George de Mestral, patented it in 1955. The name joins two French words, velvet and hook.",
+   "words": [
+    {
+     "w": "A",
+     "start": 48.672,
+     "end": 48.772
+    },
+    {
+     "w": "Swiss",
+     "start": 48.852,
+     "end": 49.092
+    },
+    {
+     "w": "engineer,",
+     "start": 49.252,
+     "end": 49.892
+    },
+    {
+     "w": "George",
+     "start": 49.972,
+     "end": 50.212
+    },
+    {
+     "w": "de",
+     "start": 50.292,
+     "end": 50.372
+    },
+    {
+     "w": "Mestral,",
+     "start": 50.412,
+     "end": 51.172
+    },
+    {
+     "w": "patented",
+     "start": 51.252,
+     "end": 51.652
+    },
+    {
+     "w": "it",
+     "start": 51.732,
+     "end": 51.812
+    },
+    {
+     "w": "in",
+     "start": 51.892,
+     "end": 51.972
+    },
+    {
+     "w": "1955.",
+     "start": 52.052,
+     "end": 53.352
+    },
+    {
+     "w": "The",
+     "start": 53.392,
+     "end": 53.432
+    },
+    {
+     "w": "name",
+     "start": 53.512,
+     "end": 53.752
+    },
+    {
+     "w": "joins",
+     "start": 53.832,
+     "end": 54.232
+    },
+    {
+     "w": "two",
+     "start": 54.312,
+     "end": 54.392
+    },
+    {
+     "w": "French",
+     "start": 54.552,
+     "end": 54.792
+    },
+    {
+     "w": "words,",
+     "start": 54.872,
+     "end": 55.512
+    },
+    {
+     "w": "velvet",
+     "start": 55.592,
+     "end": 56.072
+    },
+    {
+     "w": "and",
+     "start": 56.272,
+     "end": 56.432
+    },
+    {
+     "w": "hook.",
+     "start": 56.592,
+     "end": 56.992
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 57.21,
+   "end": 60.136,
+   "text": "And congrats, you just built Velcro yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 57.21,
+     "end": 57.366
+    },
+    {
+     "w": "congrats,",
+     "start": 57.446,
+     "end": 58.246
+    },
+    {
+     "w": "you",
+     "start": 58.326,
+     "end": 58.486
+    },
+    {
+     "w": "just",
+     "start": 58.606,
+     "end": 58.726
+    },
+    {
+     "w": "built",
+     "start": 58.846,
+     "end": 58.966
+    },
+    {
+     "w": "Velcro",
+     "start": 59.046,
+     "end": 59.446
+    },
+    {
+     "w": "yourself.",
+     "start": 59.566,
+     "end": 60.326
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 60.486,
+   "end": 64.523,
+   "text": "It can hold a shoe shut, but it can't open quietly in a library.",
+   "words": [
+    {
+     "w": "It",
+     "start": 60.486,
+     "end": 60.585
+    },
+    {
+     "w": "can",
+     "start": 60.665,
+     "end": 60.745
+    },
+    {
+     "w": "hold",
+     "start": 60.825,
+     "end": 60.985
+    },
+    {
+     "w": "a",
+     "start": 61.065,
+     "end": 61.145
+    },
+    {
+     "w": "shoe",
+     "start": 61.185,
+     "end": 61.385
+    },
+    {
+     "w": "shut,",
+     "start": 61.465,
+     "end": 62.025
+    },
+    {
+     "w": "but",
+     "start": 62.145,
+     "end": 62.265
+    },
+    {
+     "w": "it",
+     "start": 62.345,
+     "end": 62.505
+    },
+    {
+     "w": "can't",
+     "start": 62.585,
+     "end": 62.825
+    },
+    {
+     "w": "open",
+     "start": 62.905,
+     "end": 63.145
+    },
+    {
+     "w": "quietly",
+     "start": 63.225,
+     "end": 63.625
+    },
+    {
+     "w": "in",
+     "start": 63.665,
+     "end": 63.705
+    },
+    {
+     "w": "a",
+     "start": 63.785,
+     "end": 63.865
+    },
+    {
+     "w": "library.",
+     "start": 64.145,
+     "end": 64.665
+    }
+   ]
+  }
+ ]
+}
