@@ -13927,3 +13927,127 @@ Checked, nothing new
   Report's title). Tubefilter: old archive pages. Free picture lists: the same pages (Krea, WaveSpeed, Overchat and others); new
   domains seen and left unread: WP Tavern's "Top 10" (a tag address), Neuraplus, Jotform, AZ Big Media. A search for AMD's "Nitro-P"
   (the nocode.mba tracker's Nov 20 line) returned only AMD's older Nitro-E, -T, -AR and SD2.1-Nitro pages: no Nitro-P page found.
+
+## 2026-12-01 05:00 PT (hourly runner, cloud run)
+
+Free sources (new only; one agent read Google's own pages, whose URLs came out of a search first: the 03:00 agent's four came back
+PROVENANCE_REQUIRED. The pricing and Veo pages arrived partly as a model-extracted summary of the truncated remainder, marked
+[summary]: a chat with Chrome can confirm those cells on the page)
+- Closed: the 03:00 lead of a free Veo in Google AI Studio. Pricing page ("Last updated 2026-06-02 UTC" [summary]): the Free Tier
+  cell is "Not available" for every Veo row [summary]; paid "$0.40" a second for Veo 3.1 at 720p and 1080p ("$0.60" at 4k), 3.1
+  Fast "$0.10" / "$0.12" / "$0.30", 3.1 Lite "$0.05" / "$0.08", Veo 3 "$0.40", Veo 2 "$0.35". The Veo page ("Last updated
+  2026-10-22 UTC") calls all five models deprecated: "Migrate to Gemini Omni Flash (`gemini-omni-1.1-flash`) or the GA models
+  available through the Gemini Enterprise Agent Platform"; the 3.1 model page: the two preview models "were shut down on October
+  22, 2026". So VideoIA (published Jan 26, modified Nov 23) and Solvex (tested May-June), which list a free Veo, are wrong for
+  the API today (they may describe an older allowance). Terms ("Last updated 2026-04-28 UTC"): "Google won't claim ownership
+  over that content."; "Use of Google AI Studio and Gemini API is for developers building with Google AI models for professional
+  or business purposes, not for consumer use."; Unpaid Services: Google uses what you submit and the answers "to provide, improve"
+  its products and "human reviewers may read, annotate, and process your API input and output"; Paid Services: "Google doesn't
+  use your prompts ... or responses to improve our products".
+- Gemini Omni Flash in the API is paid too, as far as the pages say. Blog of Jun 30 2026 (public preview): "$0.10 per second of
+  video output"; blog of Nov 5 2026 (Omni 1.2 Flash): "$0.07 per second for 720p video", 30% under 1.1, "up to 15 seconds" in
+  one-second steps from 3, drafts at "360p or 720p", upscaled "to 1080p or 4K", "an imperceptible SynthID watermark". Ours: one
+  15 s clip at 720p is 15 x $0.07 = $1.05. No page read gives the API a free allowance, a 9:16 option or commercial-use words for
+  Omni output (its model page redirects to aistudio.google.com/docs: PROVENANCE_REQUIRED, do not retry; the pricing text read has
+  no Omni rows). A forum post (Oct 29): a paid Tier 2 project has "100 requests per day (RPD) and 8 requests per minute (RPM)"
+  for `gemini-omni-1.1-flash`; its "1,000" is what the poster asked for through a quota form, unanswered after 14 days. The free
+  route stays Google Vids (blog Nov 5: "15-second clips at no additional cost ... with a Google account"), here since line 3110.
+- Higgsfield, pages of Dec 1 (5 of 6 read; the official "Black Friday Market" post gave SERVER_ERROR, no status code: one retry
+  in a later hour is fair). No page lists an unlimited window after Nov 28 for the owner's plan. One new claim, on one affiliate
+  page: demandsage (Nov 30, modified Dec 1) lists Cyber Monday deals "live till December 1, 2026 only" with "365 days of unlimited
+  Kling O1, Nano Banana Pro, and Z-Image generations" and "a 3-day free trial in MCP with unlimited usage"; no other page
+  confirms it, the page also says "These deals have no expiry date", and Higgsfield's own plan pages (line 3410) list Plus's
+  365-day set as image models. thepostflow (affiliate, Nov 23): Team gets 14 days and Scale 30 days of Unlimited Seedance after
+  business verification on annual billing; "Unlimited applies to specific models, and only on the website". Short Drama (aliteq,
+  Dec 1): "There is no fixed price per episode"; Higgsfield's launch post says "$60-$100 per finished minute"; episodes made
+  through Claude or ChatGPT are capped at 180 s and "MCP always uses credits". resourify (Nov 23): API "Kling 3.0 currently shows
+  50% off" and "Seedance 2.5 currently shows 30% off", "Do not assume the launch discounts continue". The pages disagree on Plus
+  annual ($30, $33, $45) and on the biggest discount (75%, 65-70%, 65%); none states commercial-use rights for free output.
+  [Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing),
+  [Veo page](https://ai.google.dev/gemini-api/docs/veo),
+  [Veo 3.1 model page](https://ai.google.dev/gemini-api/docs/models/veo-3.1-generate-preview),
+  [Gemini API terms](https://ai.google.dev/gemini-api/terms),
+  [Omni 1.2 Flash, Nov 5](https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/),
+  [Omni Flash launch, Jun 30](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/),
+  [AI Developers Forum, Oct 29](https://discuss.ai.google.dev/t/gemini-omni-1-1-flash-1-000-daily-video-requests-and-the-quota-request-route-for-a-business-using-gmail/196633),
+  [demandsage](https://www.demandsage.com/higgsfield-black-friday/),
+  [thepostflow](https://thepostflow.com/ai/higgsfield-pricing/),
+  [aliteq](https://aliteq.com/higgsfield-short-drama),
+  [resourify](https://resourify.com/resources/higgsfield-ai)
+
+Builds (two new everyday ideas, no hit in these notes before 05:00; neither is in LINEUP.md, which runs to build 141. Two agents
+read 11 of 13 pages; misses: both Space Force infrared-satellite fact sheets (client_error: do not retry). Quotes are the pages'
+words as the agents copied them; "ours" marks our own arithmetic)
+- How NORAD tracks Santa ("How does NORAD track Santa?"). Seasonal: the story runs Dec 1-24, so a build must post before about
+  Dec 20; a Christmas topic may not suit the Arabic channel (LINEUP avoids religious rituals; Santa is a cultural figure):
+  decide English first. The story: a Sears, Roebuck and Co. store's newspaper ad (AF) gave a phone number "printed one digit off"
+  (Sun-Times; "a misprint" NPR, "a typo" Smithsonian magazine, "misprinted or misdialed" Snopes) and the calls rang on "Col.
+  Harry Shoup's secret hotline at the Continental Air Defense Command" (NPR; "Shoup's red phone", Sun-Times). First caller: "a
+  small voice that just asked, 'Is this Santa Claus?'" (NPR; a little girl in Smithsonian magazine only). He "put a couple of
+  airmen on the phones to act like Santa Claus" (NPR). The map: "big glass board" (NPR), "three-story clear, Lucite map of North
+  America" (Sun-Times). NORAD, formed in 1958, "took over Santa-tracking duties" (AF; ABC7 also says 1958). Numbers by date:
+  "nearly 55,000 phone calls and 35,000 e-mails" the prior Christmas Eve and 912 million website hits in Dec 2004 (AF, about
+  2005); "more than 12,000 e-mails and more than 70,000 telephone calls" as of 2009 (Smithsonian magazine, citing The Atlantic);
+  "roughly 1,500 program volunteers received more than 126,000 calls" and "18 million visits to its website" in 2017 (Sun-Times,
+  Dec 24 2018). The pages disagree on the day (Nov 30 1955 in the Smithsonian blog, December in NPR and the Sun-Times), the ad's
+  words (Smithsonian blog "Call me direct on my telephone"; Snopes "Call me on my private phone and I will talk to you
+  personally any time day or night"), Shoup's first reply and whether one child or several called (Snopes notes
+  "inconsistencies"). NPR, ABC7 and the Sun-Times all rest on his family (Terri Van Keuren, Rick Shoup, Pam Farrell).
+  Real tracking, in NORAD people's words: "We use the satellites to track Santa, we use the radar, we use jet fighters, but all of
+  those exact same things are what we use to monitor the aerospace of North America." (Master Sgt. John Tomassi, AF); "On a
+  day-to-day basis, we use those same satellites to monitor missile activity throughout the globe ... However, on the 24th, these
+  same infrared sensors can also detect the heat from Rudolph's nose." (Capt. Cameron Hillier, Sun-Times: the nose and the jet
+  escort are the joke). The only altitude is Sun-Times' "heat-detecting infrared sensors that hover 23,000 miles above the
+  Earth" (one page). The mechanism for the lesson comes from weather radars, not NORAD's, and none of the three radar pages
+  mentions NORAD or aircraft: NOAA JetStream (Sep 27 2023) "By calculating the amount of time it takes for a pulse to be
+  transmitted, strike a target, and return to the radar antenna, the system can determine the range (or distance) of the target
+  from the radar."; pulses "1.57 millionths of a second" long, "repeated around 1300 times per second", so it transmits "a little
+  more than 7 seconds" an hour and listens "59 minutes and 53 seconds"; NWS Birmingham: direction comes from "the direction in
+  which the antenna was pointed". No radar page gives a worked distance (ours, on no page: an echo that comes back a thousandth of
+  a second late came from about 150 km away, since light covers about 300 km out and back in that time). Infrared missile
+  warning has no readable page yet.
+  [NPR, 2014](https://www.npr.org/2014/12/19/371647099/norads-santa-tracker-began-with-a-typo-and-a-good-sport),
+  [AF](https://www.af.mil/News/Article-Display/Article/132400/norad-observes-50th-anniversary-of-tracking-santa),
+  [Smithsonian blog, 2020](https://www.smithsonianmag.com/blogs/air-space-museum/2020/12/21/why-norad-tracks-santa-claus/),
+  [Smithsonian magazine](https://www.smithsonianmag.com/smart-news/how-the-north-american-aerospace-defense-command-got-into-the-business-of-tracking-santa-180948196/),
+  [Snopes](https://www.snopes.com/holidays/christmas/santa/norad.asp),
+  [ABC7](https://abc7.com/norad-santa-tracker-christmas/448262/),
+  [Sun-Times, 2018](https://chicago.suntimes.com/entertainment/norad-santa-tracker-started-with-air-force-colonel-harry-shoup-1955/),
+  [NOAA JetStream](https://www.noaa.gov/jetstream/doppler/how-radar-works),
+  [NWS Birmingham](https://www.weather.gov/bmx/radar_aboutnwsradar_howdoesitwork)
+- Why pipes burst when they freeze ("Why do frozen pipes burst?"; home, winter, a myth to bust: the ice does not split the pipe
+  where it sits). Where: LiveScience "ruptures under the pressure, usually at a spot where there's little or no ice"; UAF
+  Geophysical Institute (page of Dec 1 1980) "frozen water pipes typically burst at locations where freezing last occurs" and
+  John Houk's 1974 tests, "The pipe always burst under the insulation". Why: JLC (2022) "Expanding ice doesn't push against the
+  pipe walls to cause the rupture; instead, it's high-pressure liquid water that does the damage"; HowStuffWorks "Downstream from
+  the ice blockage, the water is trapped between the blockage and the closed faucet"; ice takes "about 9%" more room (JLC; This
+  Old House "approximately 9% in volume"). Dr. Drang (leancrew, Jan 2026) tested a 3/4" copper pipe in an unheated attic:
+  "pressure rose to about 4,000 psi"; he quotes Jeffrey Gordon's 1996 report for the Insurance Institute for Property Loss
+  Reduction, "freezing water pipes do not burst directly from physical pressure applied by growing ice" (GreenBuildingAdvisor
+  cites it too; its body is paywalled). The pressure figures do not agree and no page reconciles them (4,000, leancrew; 8,000 near
+  -5 C to 28,000 at -21 C, UAF; 25,000, This Old House; 43,511, JLC): a line says "thousands of pounds per square inch" at most.
+  A dripping tap relieves pressure (LiveScience "prevent the water pressure from building to dangerous levels"; HowStuffWorks
+  "The real benefit is relieving the pressure") against This Old House "drips can prevent pipes from freezing"; HowStuffWorks and
+  Dr. Drang say moving water can still freeze. Cold: LiveScience "about 20 degrees Fahrenheit (minus 7 degrees Celsius)",
+  HowStuffWorks "below 20 degrees Fahrenheit", GreenBuildingAdvisor "sustained temperatures below 32°F". One page each: the leak
+  shows only after the thaw (HowStuffWorks: the ice "had been acting as a plug"), the toilet float valve and the 43,511 figure
+  (JLC). A Northern winter topic (a Gulf viewer rarely sees it): English first.
+  [LiveScience](https://www.livescience.com/43408-why-do-freezing-pipes-burst.html),
+  [JLC](https://www.jlconline.com/how-to/plumbing/understanding-how-water-pipes-freeze_o),
+  [This Old House](https://www.thisoldhouse.com/plumbing/how-a-frozen-pipe-bursts),
+  [UAF Alaska Science Forum](https://www.gi.alaska.edu/alaska-science-forum/where-pipes-freeze),
+  [leancrew, Jan 2026](https://leancrew.com/all-this/2026/01/freezing-pipes/),
+  [GreenBuildingAdvisor](https://www.greenbuildingadvisor.com/article/why-pipes-freeze-and-how-to-prevent-it),
+  [HowStuffWorks](https://home.howstuffworks.com/home-improvement/plumbing/what-causes-pipes-to-burst-when-they-freeze-.htm)
+
+Checked, nothing new
+- Google's Year in Search 2026: not confirmed. Windows Report's page (a title only at 03:00) returned client_error: do not retry.
+  Similarweb's "Most Searched Keywords On Google in 2026" (Nov 12, October 2026 data; a vendor page, no sample size) has "maps"
+  (about 57.3M searches worldwide) and "gemini" (about 16.7M in the US) on top, "cricbuzz" (+69%), "mlb" (+58%) and the US "wnba"
+  (+124%) as the fastest growers, and no "how does X work" query: no build idea. The 2025 edition came out on Dec 4 2025
+  (TechCrunch's URL date): look again from Dec 3.
+  [Similarweb, Nov 12](https://www.similarweb.com/blog/marketing/content-marketing/top-trending-keywords/)
+- Searches for new free video lists, open video models (MiniMax H3, LTX-2.5, Wan 2.7), TikTok science formats and Shorts news
+  return pages already here (the scrimba, WaveSpeed, Renderforest and MiniMax pages; Made on YouTube; the Dazed "thoughtfluencers"
+  piece; JCOM and PsyPost's viral-science study). New domains seen and left unread: programminginsider.com (a hands-on test of
+  eight no-watermark free video generators; a MiniMax H3 open-weight release page) and DataCamp's "top video generation models".
