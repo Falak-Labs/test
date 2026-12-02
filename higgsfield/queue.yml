@@ -1,6 +1,8 @@
 # RUNNER QUICKSTART (Dec 1 2026, run 172; read this before any git or browser call):
 # 1) Git: .git is about 3.5 GB, so a plain git fetch / git pull runs past the 2-minute tool limit (exit 143). The first
 #    git call is: timeout 90 git fetch --negotiation-tip=HEAD origin main   then: git checkout -B main origin/main
+#    (the stored task prompt says "git pull --rebase": do not run it, it cost the Dec 1 19:00 run two minutes; before a
+#    push use the same fetch, then git rebase origin/main).
 # 2) Cloud runs have had no Claude in Chrome tools since about Nov 24 (ToolSearch finds none): skip the History, fetch
 #    and stills steps, do the research (ideas.md), write the ledger note and push. Read-only Higgsfield MCP calls are
 #    fine (balance, show_generations, tiktok_accounts); never its generate tools.
@@ -14,14 +16,22 @@
 #    new on Dec 1 came from pages dated Nov 27 to Dec 1 (monthly trend roundups, Geekout's tracker, deal pages) and from
 #    Wikipedia plus news pages for everyday builds (static shock and the piezo click went in at 15:57; eSIM, Starlink and
 #    incognito mode at 17:00; two-factor codes, the turbocharger, video buffering and the robot vacuum at 18:02; the washing
-#    machine is LINEUP 63, taken). Everyday topics still at zero in ideas.md, LINEUP.md and episodes.yml (grep 17:53 PT):
-#    electric toothbrush, autocorrect, screen refresh rate, ZIP files, "recommendation algorithm".
+#    machine is LINEUP 63, taken; the electric toothbrush, autocorrect, ZIP files, screen refresh rate and the recommendation
+#    algorithm at 19:07). All five everyday topics that were at zero (grep 17:53 PT) are now in ideas.md. Still at zero in
+#    ideas.md, LINEUP.md and episodes.yml (grep 19:07 PT, about 110 everyday words tried): QWERTY, Unicode, encryption,
+#    the pedometer, the spirit level, the hourglass, the smart speaker, a bar of soap; grep again before picking one.
 # 6) Research helpers return only about the first 40,000 characters of a long Wikipedia page word for word and the rest as
 #    a summary: quote the first part, mark anything else [S], say so in the entry (ideas.md, Dec 1 17:00 entry).
 # 7) TikTok's own AI-content page does not say whether cartoons or computer voices need the label ("realistic" is never
 #    defined): the Community Guidelines page it links to is the next read (ideas.md, Dec 1 18:02 entry). Tokchart's free
 #    pages hide the rising sounds behind a paywall and NewEngen's weekly TikTok page (updated Mondays) holds no science or
 #    3D trend, so neither needs a re-read before its next update.
+# 8) Year-end recaps (ideas.md, Dec 1 19:07 entry): YouTube Recap 2026 started Dec 1 (YouTube's own help page,
+#    support.google.com/youtube/answer/16723638: 189 regions, 17 languages including Arabic, Shorts count, creators cannot
+#    see a viewer's Recap; the "top-fan badge" and "13 cards" are only in two news pages, so promise no badge). Spotify
+#    Wrapped 2026 has no confirmed date (LBC guesses Wed Dec 2). Year on TikTok and Year in Search 2026 are not live yet.
+#    OpenAI's image-model API retirements (gpt-image-1.5 and two more shut Dec 1; gpt-image-2 on Feb 10 2027) do not touch
+#    this repo; GPT Image 2.6 Sunburst/Flare is OpenAI's named replacement and our unlimited still model.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

@@ -15835,3 +15835,232 @@ Gaps left
   streaming and 39,955 of 55,200 of Roomba word for word (the rest is the reference list, nothing in it was used);
   Swfte's list word for word only through its first five entries. For these sources the helpers keep quotes short, so
   several long quotes above are given in pieces. A fetch that failed with "client_error" was not retried.
+
+## 2026-12-01 19:07 PT (hourly runner, cloud run)
+
+New only (18 web-fetch helper reports on this run's own search results: 29 pages tried, 29 loaded, none failed; five
+read only in part: OpenAI's deprecations page (the helper could not read past about 40,000 characters, so its image rows
+come from the fetch tool's summary: [S]), Wikipedia's ZIP page (first 39,944 of 76,663 characters word for word) and
+Recommender system page (first 39,943 of 123,134), the reference-list tail of Electric toothbrush, and The Decoder's
+Ideogram 4.0 article (paywalled after its lede); 22 searches, two in extended mode). No Chrome tools again (the 188th
+run: ToolSearch by the eight exact Claude in Chrome names, by "claude-in-chrome tabs_context_mcp", by
+enable__mcp__claude-in-chrome, by "browser_repl Claude_Browser remote-devices" and by "chrome browser navigate tabs"
+found none); nothing generated; read-only Higgsfield call: balance 12.49 credits (plan plus, unchanged). Dropped because
+already here: MAGI-2 (Nov 24; lines 11926, 13241) and SenseNova U1.6 (line 11925), MiniMax H3, LTX-2.5, FLUX 3 and Wan
+3.0 (lines 14053, 14454, 15083), Higgsfield's Black Friday, Cyber Monday and Unlimited MCP pages (lines 13095-13106,
+13239, 13587, 13955: no window after Nov 28 for the owner's plan), TikTok Next 2026, Made on YouTube 2026, Metricool's
+Instagram news and PR Daily's Nov 17 issue (line 2024), Ideogram 4 (line 13673: weights gated and non-commercial; The
+Decoder's Jun 3 2026 description agrees: "Commercial use requires a paid license") and Krea 2 (June 22 2026, 12 billion
+parameters, "Krea 2 Community License", licence text not on DEV's repost; named at line 15679). Stale, skipped: Lia
+Haberman's two newsletter pages (dated Dec 2 2024 and Sep 20 2024, though the search showed a 2026 footer) and DEV's
+"The Week in AI: November 30, 2026" (research and chip news only). Not read: six "best free AI video generators 2026"
+lists (their sites are already here: Dreamina, Krea, Scrimba, PCTechMag). Three searches for a video or image model
+launched Nov 30 to Dec 2 returned only pages from 2025 and the first half of 2026 (Runway Gen-4.5 and Kling O1 of Dec
+2025, Qwen Image 2512, FLUX 2, Krea 2 and Ideogram 4.0 of June 2026), so no new launch is dated this week.
+
+Trends and platform changes (new only)
+- YouTube Recap 2026 started Dec 1 2026 (this answers the open question at line 15554, "no date on any page"). YouTube's
+  own Help Center page "Find & share your YouTube Recap" is the 2026 edition (it says "Your 2026 Recap" and watch
+  history "from January 2026 to November 2026"; no date stamp). It says: "available for about a month starting December
+  1, 2026" (a later FAQ line says "until the end of the year" and that Recaps are "automatically deleted for everyone
+  after the end of the year", so the page disagrees with itself); "available in 189 regions and in 17 languages", Arabic
+  among them (the others: Chinese, English, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish,
+  Portuguese, Russian, Spanish, Thai, Turkish, Vietnamese), so viewers of our Arabic channel get an Arabic Recap; the
+  phone app (latest version) and computer, and views on phone, computer and TV count; "Your Recap includes both
+  long-form videos and YouTube Shorts"; not counted: YouTube TV, made-for-kids and age-restricted videos, Incognito,
+  likes and comments; it needs "sufficient eligible watch history" (paused history, or auto-delete after 3 months, means
+  none), age 13 or older, supervised accounts are out, and a Brand Account counts only when signed in as its primary
+  owner; the named cards are Top Artists, Top Songs, Top Podcasts, Top Movies & TV and "interactive Trivia" (not on
+  every device); every card has a Share and a Download icon and "only the card you pick is shared"; "Creators, including
+  the ones in your Recap, can't see your personal Recap."; "Recap uses AI to summarize your watch history, and AI can
+  make mistakes." Two news pages of Dec 1 (Android Central, Jay Bonggolto, 15:47 UTC; Finchannel, "The FINANCIAL", 22:20
+  UTC) add what YouTube's pages do NOT say: "up to 13 personalized cards", a scrapbook back to 2020 (Android Central:
+  "up to six years"), scratch-off trivia of three questions, and a shareable top-fan badge: "If you're one of a
+  creator's top 5,000 fans (or subscribe early enough), you can also earn a shareable top-fan badge." Neither YouTube
+  page mentions a badge, no page says what "early" means, and the Recap's data stops in November, so a December call to
+  action must not promise one. YouTube's blog post of Dec 3 2025 ("How to find, share and save your YouTube Recap") is
+  the 2025 edition. Ours, untested: each Recap card is made to be shared alone, so the format that rides it is one big
+  card per Short, not a long recap (our "2026 in builds" recap of Dec 28-31, 15:57 entry, still fits, but Recaps are
+  deleted after the year ends); the three-question trivia is a ready-made ending for one build in place of the question
+  call to action. [YouTube Help](https://support.google.com/youtube/answer/16723638), [YouTube blog,
+  2025](https://blog.youtube/news-and-events/how-to-find-share-and-save-your-youtube-recap/), [Android
+  Central](https://androidcentral.com/apps-software/youtube/youtube-recap-2026-is-here-with-six-years-of-viewing-history-and-new-trivia),
+  [Finchannel](https://finchannel.com/youtube-recap-2026-adds-a-six-year-scrapbook-trivia-and-top-fan-badges/143800/entertainment/2026/12/)
+- Spotify Wrapped 2026 still has no confirmed date. LBC (30 Nov 2026, William Mata): Spotify "has not given its date for
+  releasing Wrapped for this year and does not typically announce it ahead of time"; the paper's own guess is Wednesday
+  Dec 2 ("History shows round-up will be this week"); releases it cites: Dec 4 2024 and Dec 3 2025 (Dec 1 2021, Nov 30
+  2022, Nov 29 2023); listening counts for "their past 11 months" (the cut-off is only "thought" to fall between
+  mid-October and mid-November); the one 2026 change it names is a pre-release tool to "exclude individual tracks and
+  playlists from your taste profile". Ours: expect Wrapped and Recap cards to fill the feeds Dec 2-5; our own recap
+  stays on Dec 28-31. [LBC](https://www.lbc.co.uk/article/when-spotify-wrapped-2026-5Hjdm9C_2/)
+- OpenAI's image-model retirements (API only; no page says whether the ChatGPT app is touched). From OpenAI's
+  deprecations page (the image rows are the fetch tool's summary of the part it could not read: [S]): gpt-image-1 shut
+  Oct 23 2026 (notice Apr 22; replacement "gpt-image-2.5-sunburst or gpt-image-2.5-flare"); gpt-image-1-mini,
+  gpt-image-1.5 and chatgpt-image-latest shut Dec 1 2026 (notice Jun 2; replacement "gpt-image-2.6-sunburst or
+  gpt-image-2.6-flare"); gpt-image-2 (and gpt-image-2-2026-04-21) notice Nov 10 2026, shutdown Feb 10 2027 (same
+  replacement); DALL-E 2 and 3 shut May 12 2026; image models get "At least 3 months" of notice. Ecorpit (Nov 17) adds
+  that 2.6 Sunburst and Flare launched Nov 4 2026 (not checked at OpenAI); AI Weekly's Jun 3 alert says the three
+  migrate to gpt-image-2 (stale: OpenAI now names 2.6). Ours: no script in this repo calls an OpenAI image endpoint (a
+  grep of .py, .js, .sh, .yml, .json, .toml and .txt files outside higgsfield/ for gpt-image, dall-e, images.generate,
+  openai imports and api.openai.com found none), so nothing breaks; our stills come from Higgsfield's picker, where "GPT
+  Image 2.6 Sunburst / Flare" is unlimited to Jan 13 2027 and is the pair OpenAI names as the replacement for every
+  retired image model, so it is the longest-lived pick (a name match only [S]: no page says Higgsfield's picker runs
+  OpenAI's model, and OpenAI's list as summarised has no 2.5 row to retire). [OpenAI
+  deprecations](https://developers.openai.com/api/docs/deprecations),
+  [Ecorpit](https://ecorpit.com/gpt-image-1-5-deprecation-december-2026-gpt-image-2-6-migration/), [AI
+  Weekly](https://aiweekly.co/alerts/openai-deprecates-three-image-apis-by-december-2026)
+- Roundups of Nov 23 to Dec 1 read for new free tools (all four came up empty on free video, free pictures and platform
+  changes). The Slightly Moody Creative, "Last Week in AI Tools for Creatives (Nov 23rd to Nov 29th, 2026)", published
+  Nov 30: MAGI-2 and SenseNova U1.6 (both here already) and one new name, Tencent's Hy3D 3.6 (a 3D-model update,
+  "available through Tencent Cloud", no free terms). Kelly Abbott's Nov 30 digest ("This is not Average"): Mistral's
+  Clipstral, "a small open-weight model for image and video search" (Nov 29-30; a search model, not a generator; no
+  licence or price on the page). AI Weekly's rolling page (it showed Tuesday Dec 1): open-weight text and science models
+  only (Amazon Ergo, Nvidia Nemotron 4, StepFun Step 5, China Telecom's Xing4.1-Preview). DEV's "The Week in AI":
+  nothing on media. [Slightly Moody](https://slightlymoody.substack.com/p/last-week-in-ai-tools-for-creatives-6aa),
+  [Kelly Abbott](https://kellyabbott1.substack.com/p/ai-frontier-daily-2026-11-30), [AI
+  Weekly](https://aiweekly.co/ai-news-today), [DEV](https://dev.to/rpgbyters/the-week-in-ai-november-30-2026-4iee)
+
+Free sources (new only)
+- ChatGPT's free plan makes pictures, but no page gives a count (this updates line 14899, where DataCamp of Jun 17 gave
+  "around 2 to 3 images in a 24-hour rolling window"). OpenAI's own free-plan FAQ (help.openai.com; "Updated: 3 days
+  ago", no absolute date) lists "Create images in ChatGPT" and says image generation has "separate usage limits" with no
+  number or window, and that "The default model and available limits can change over time"; it names only the text model
+  for free users (GPT-5.6 Luna). Engadget (Aug 12 2026): "OpenAI doesn't share exact limits publicly"; it names a single
+  weekly limit for chat and says separate limits stay for other uses "including image generation" (it does not say the
+  weekly limit covers pictures). Apidog (Nov 5 2026, the day after the launch it names): "ChatGPT Images 2.6 is free
+  only inside ChatGPT, with a limit OpenAI doesn't quantify"; OpenAI does not say which API model free accounts get;
+  Apidog says free pictures carry C2PA metadata and an invisible mark it calls SynthID, none visible [unverified:
+  SynthID is a Google name; OpenAI's system card was not read]. None of the three pages states a resolution, aspect
+  ratios or any commercial-use or ownership rule: read OpenAI's Terms before a free picture goes into a posted video.
+  Ours: Higgsfield's unlimited GPT Image 2.6 to Jan 13 2027 stays the plan; this is a backup with no stated count and no
+  stated licence. [OpenAI free plan FAQ](https://help.openai.com/en/articles/9275245-using-chatgpt-s-free-plan),
+  [Engadget](https://engadget.com/2234173/chatgpt-free-features-2026),
+  [Apidog](https://apidog.com/blog/chatgpt-images-2-6-for-free/)
+
+Everyday builds with sourced engineering (new: the five topics that were still at zero in ideas.md, LINEUP.md and
+episodes.yml at the 17:53 PT grep; re-grepped at about 19:00 PT: still zero in LINEUP.md and episodes.yml). Facts are
+from the pages named, as a helper read them; "Ours, untested" marks our own break and fix ideas, not facts.
+- Electric toothbrush (Wikipedia "Electric toothbrush": body word for word, reference-list tail [S]). Origin: infobox
+  inventor "Philippe-Guy Woog", "First produced: 1954 (as the Broxodent)" for Broxo S.A. in Switzerland, a plug-in brush
+  on line voltage; earlier, Tomlinson Moseley's Motodent (the page gives a Motodent Inc. patent filing of Dec 13 1937
+  and also "patented by Motodent in 1940" and does not reconcile them); General Electric's cordless "automatic
+  toothbrush" of the early 1960s on rechargeable NiCad cells (long charging shortened their life; sealed in, "the whole
+  unit had to be discarded when the batteries failed"). Safety: by the early 1990s UL and CSA "no longer certified
+  line-voltage appliances for bathroom use"; modern brushes run at "generally 12 V or less" from a sealed handle, newer
+  ones with inductive charging (no year; the NiCad ones used "metal tabs to connect with the charging base"), step-down
+  transformers of 12, 16 or 24 V; GFCI outlets "required in the US since the 1970s on bathroom outlets in new
+  construction". Motion: sonic "200 to 400 Hz, that is, 12,000-24,000 oscillations per minute"; ultrasonic at least
+  "20,000 Hz or 2.4 million movements per minute", FDA-approved units about 1.6 MHz, "192 million movements per minute",
+  with low amplitude, the first one (Ultima, later Ultrasonex) patented and FDA-approved for home use in 1992;
+  oscillating-rotating is a small round head that reverses direction (no Hz on the page). Timer: buzzes or briefly cuts
+  power "typically after two minutes", sometimes every 30 seconds (one per quadrant); pressure sensors "prevent users
+  from brushing too aggressively" (no year). Evidence: a 2014 Cochrane review found plaque down 11% and gingival
+  inflammation down 6% after 1 to 3 months, plaque down 21% and inflammation down 11% after three months, and only
+  oscillating-rotating heads "consistently" significant; the page calls the clinical size "questionable" and says the
+  benefit faded with use (Hawthorne effect or novelty); change the head every three months; its climate impact was
+  "reportedly" 11 times a bamboo brush (Lyne et al., British Dental Journal, 2020). Not on the page: NiMH or Li-ion
+  years, any recall, Oral-B and Sonicare dates. Ours, untested: break 1 mains voltage in a wet bathroom (fix: 12 V,
+  sealed handle, step-down transformer), break 2 bare charging contacts in water (inductive charging), break 3 scrubbing
+  too hard (pressure sensor), break 4 stopping at 20 seconds (the two-minute buzz, 30 seconds a quadrant); the real
+  thing: the Cochrane 21%; tag: the two minutes that feel like twenty. LINEUP 136 is toothpaste stripes, so this is a
+  neighbour, not a duplicate. [Wikipedia](https://en.wikipedia.org/wiki/Electric_toothbrush)
+- Autocorrect (Wikipedia "Autocorrection", "Dean Hachamovitch", "Cupertino effect" and "Spelling suggestion", all read
+  whole). Who: the Autocorrection page names no inventor and says "One of the first autocorrect programs was Ways for
+  Windows by Hannes Keller" [citation needed]; the Hachamovitch page says he was "involved in the invention of several
+  technologies which were subsequently patented by Microsoft", AutoComplete and AutoCorrect among them (it cites US
+  5761689 of Jun 2 1998 for AutoCorrect and does not say the patent is the whole invention [S]); he joined Microsoft
+  after Harvard (mathematics) in 1990; the system-wide Mac version came with OS X Snow Leopard 10.6; T9 and the phone
+  era are not on the pages. How it picks a word: the edit distance from the typed word to each dictionary word,
+  Levenshtein (insert, delete or swap one letter) or Damerau-Levenshtein (adds swapping two neighbours); distance 1 is
+  "highly likely", 2 "less likely", 3 "sometimes included"; among equals the most frequent word in a corpus ranks first;
+  Peter Norvig's method makes every possible edit and looks each up, "54*n+25" lookups for a word of n letters at
+  distance 1, and Wolf Garbe's SymSpell pre-computes the deletions ("1000x Faster Spelling Correction algorithm
+  (2012)"); n-grams of up to five words (Google's database, 2006) add context; keyboard neighbours and spelling by ear
+  are named as common errors with no scoring method; no accuracy figure and no Soundex on the pages. The famous failure,
+  the Cupertino effect: older spell checkers changed the unhyphenated "cooperation" to "Cupertino" because their
+  dictionaries held only "co-operation"; Word's dictionaries had "Cupertino" "since at least 1989"; the page quotes
+  "presentation on African-German Cupertino" from an official document and "definately" turning into "defiantly"
+  (Cupertino is where Apple is based). Fun: Damn You Auto Correct (Jillian Madison, 2010; "about one million page views"
+  in its first week; a 2011 book; defunct at the end of Nov 2018). Sensitive, check before use: the page says
+  autocorrect "disproportionately perceives names of African and Asian origin as errors" (CBC Radio, 2024); its 2008
+  news example names a real sprinter, so skip it. Ours, untested: break 1 typos (dictionary plus edit distance), break 2
+  a million candidates per word (Norvig's 54n+25, SymSpell), break 3 right spelling, wrong word (frequency, n-grams),
+  break 4 "cooperation" and unusual names get "fixed" (the Cupertino effect; learn new words); the real thing: Damn You
+  Auto Correct; tag: the text you did not mean to send. [Autocorrection](https://en.wikipedia.org/wiki/Autocorrection),
+  [Dean Hachamovitch](https://en.wikipedia.org/wiki/Dean_Hachamovitch), [Cupertino
+  effect](https://en.wikipedia.org/wiki/Autoincorrect), [Spelling
+  suggestion](https://en.wikipedia.org/wiki/Spelling_suggestion)
+- ZIP files (Wikipedia "ZIP (file format)": first 39,944 of 76,663 characters word for word, the rest [S]; "Deflate":
+  whole). Who: PKWARE; infobox initial release 14 Feb 1989; created by Phil Katz (PKWARE) and Gary Conway (Infinity
+  Design Concepts) after Systems Enhancement Associates sued PKWARE, calling its PKARC a derivative of SEA's ARC; ZIP
+  replaced ARC (Thom Henderson's format); the name "zip" ("move at high speed") came from Katz's friend Robert Mahoney;
+  a joint press release of 14 Feb 1989 put the format into the public domain; the "PK" at the start of every header is
+  Phil Katz's initials (0x4b50). Layout: each file is stored and compressed on its own, so a program can add or extract
+  one file without unpacking the rest (the page contrasts tar); "A directory is placed at the end of a ZIP file", so a
+  reader lists the files without reading the archive and an update rewrites only the end (the page ties it to
+  floppy-disk speed); a CRC-32 per file and "two copies of each entry metadata"; 2-second timestamps inherited from FAT;
+  limits of 4 GiB per file and archive and 65,535 entries until ZIP64 (spec 4.5, 2001; 16 EiB). Deflate (Katz, for PKZIP
+  2; RFC 1951, 1996; the infobox says first release 21 Aug 1990, and the ZIP page's table says PKZIP 2.0 was 1993: the
+  pages differ): LZ77 matches of 3 to 258 bytes at a distance of 1 to 32,768 bytes (a 32 KiB window) plus Huffman codes
+  (288 literal and length symbols, 32 distance symbols) in blocks that are stored, static or dynamic ("Most compressible
+  data will end up being encoded using method 10", dynamic); the same engine sits in gzip, zlib and PNG; the core patent
+  (US 5,051,745) expired in late 2010. Everyday: the infobox lists "Extended to: JAR, .ipa, .apk ...; Office Open XML;
+  OpenDocument ...", so Office files, Android apps and Java archives are ZIP files (the 2005 and 2006 dates for
+  OpenDocument and Office are [S]). Security: the original ZipCrypto is "known to be seriously flawed" and "vulnerable
+  to known-plaintext attacks"; WinZip's AES-256 came in a 2003 beta; zip bombs appear only in the [S] part (a
+  theoretical ceiling of about 1032 to 1 for one Deflate stream, "billions to one" with nesting; no named example).
+  Ours, untested: break 1 files too big (Deflate), break 2 one bad byte (per-file CRC-32, two copies of the metadata),
+  break 3 a 5 GB file (ZIP64), break 4 a cracked password (AES-256); the real thing: a .docx is a ZIP (rename it and
+  look: our idea, not on the page); tag: the folder you zip and never open again.
+  [ZIP](<https://en.wikipedia.org/wiki/ZIP_(file_format)>), [Deflate](https://en.wikipedia.org/wiki/Deflate)
+- Screen refresh rate (Wikipedia "Refresh rate", read whole). Definition: "the number of times per second that a
+  raster-based display device displays a new image", separate from frame rate. Why 60 Hz: the AC power-line frequency
+  was used for the vertical refresh for two reasons, to keep interference ("hum bars") from drifting and because filming
+  at another rate "would cause strobing", so sets ran at 60 Hz in America and 50 Hz in Europe ("This accident of
+  chance"); 50 Hz flickers more, hence 100 Hz sets. CRT comfort: tubes up to about 15 in "between 60-72 Hz", 17 in and
+  up "mild discomfort unless the refresh is set to 72 Hz or higher", "100 Hz is comfortable at almost any size". LCD:
+  pixels hold their state, "no intrinsic flicker regardless of refresh rate", with the backlight at about 200 Hz or
+  more. Frame time: 16.7 ms at 60 Hz, about 6.9 ms at 144 Hz, 4.2 ms at 240 Hz, 1.85 ms at 540 Hz. Firsts: 144 Hz
+  displays in 2012 (ASUS VG248QE, 2013), 240 Hz ASUS PG258Q in 2017, 360 Hz PG259QN in 2020, 540 Hz PG248QP in 2023 (an
+  overclock of a 360 Hz panel), and LG's UltraGear 25G590B "marketed as the world's first gaming monitor with a native
+  1000 Hz" (announced May 2026, due in the second half of 2026). Variable refresh rate: "change their refresh rate
+  on-the-fly", showing a frame when the graphics card sends it (FreeSync is AMD's, G-Sync Nvidia's); phones and laptops
+  use it to save power (no figures). Defaults: Windows 95 and 98 picked the highest rate the display supported; NT-based
+  Windows, Windows 11 included, defaults to "usually 60 Hz"; macOS is "locked to 60 Hz with exceptions like later
+  MacBook Pro models"; 24 fps film is sped up "by 4%" for 50 Hz. Not on the page: LTPO, Adaptive-Sync and HDMI VRR
+  years, battery numbers. The page contradicts itself on where the beam returns ("top right" in one paragraph, "upper
+  left" in another). Ours, untested: break 1 flicker (60 Hz to 72-100 Hz), break 2 smear on an LCD (a higher rate
+  shrinks the frame time from 16.7 to 6.9 ms), break 3 a frame that arrives late (variable refresh waits for it), break
+  4 the battery (a lower rate when nothing moves); the real thing: the 1000 Hz monitor; tag: a 120 Hz phone playing a 30
+  fps video. [Wikipedia](https://en.wikipedia.org/wiki/Refresh_rate)
+- Recommendation algorithm (Wikipedia "Recommender system": first 39,943 of 123,134 characters word for word, the rest
+  [S]; "Netflix Prize": whole). Beginnings: Grundy (1979, Elaine Rich) asked users questions and sorted them into
+  "stereotypes" to pick books; Jussi Karlgren's "digital bookshelf" (1990, Columbia); Paul Resnick's GroupLens work "was
+  awarded the 2010 ACM Software Systems Award"; Tapestry, Usenet and Amazon's item-to-item method are not on the page.
+  Methods: collaborative filtering ("people who agreed in the past will agree in the future"), content-based (a
+  description of the item plus a profile of your taste), hybrids ("Most recommender systems now use a hybrid approach");
+  cold start: "For a new user or item, there is not enough data to make accurate recommendations", with a multi-armed
+  bandit named as a common fix. Netflix Prize: began Oct 2 2006; $1,000,000 for a 10% better score than Netflix's own
+  Cinematch (RMSE 0.8572 on the test set; Cinematch scored 0.9514 on the quiz data); 100,480,507 ratings from 480,189
+  users on 17,770 movies; 44,014 submissions from 5,169 teams; the winner, BellKor's Pragmatic Chaos (test RMSE 0.8567,
+  announced Sep 18 2009), beat The Ensemble because it sent its entry 20 minutes earlier; the 2007 progress-prize winner
+  blended "107 different algorithmic approaches"; leading teams used singular value decomposition; privacy: researchers
+  matched the "anonymous" ratings to IMDb in 2007, a class action followed on Dec 17 2009 (settled Mar 19 2010) and a
+  second contest ($500,000 plus $500,000) was cancelled on Mar 12 2010; the page does not say Netflix put the winning
+  code into production (a reference title says it never did: unverified). Also on the page: click-through 5.93% for
+  "Sponsored", 8.86% for "Organic" and 9.87% for unlabelled results. Not on the page: filter bubbles or popularity bias
+  as text (only See also links) and any share of watching that comes from recommendations. Ours, untested: break 1 a new
+  user (cold start: ask questions, as Grundy did in 1979), break 2 "people like you" (collaborative filtering), break 3
+  too few ratings per person (latent factors), break 4 anonymous data that was not (the Netflix Prize privacy suit); the
+  real thing: the 20-minute tie-break; tag: it recommends what you just watched. [Recommender
+  system](https://en.wikipedia.org/wiki/Recommender_system), [Netflix
+  Prize](https://en.wikipedia.org/wiki/Netflix_Prize)
+
+Gaps for the next run: YouTube's own pages do not mention the top-fan badge, the 13 cards or the scrapbook (only two
+news pages do): a search for YouTube's creator-side post on the badge would settle it; Year on TikTok 2026, Year in
+Search 2026 and Pinterest Predicts 2027 were still not found (this run's searches returned only TikTok Next 2026 and
+2025 pages); Spotify's own newsroom page for Wrapped 2026 (the searches listed only the 2025 pages); TikTok's Community
+Guidelines page on AI content (the 18:02 entry's open item) is still unread; Wikipedia pages not yet read for the five
+seeds: Matrix factorization (recommender systems), Collaborative filtering, Zip bomb, Sonicare, Oral-B, Edit distance,
+T9, LTPO and Adaptive-Sync; Ideogram's own page for the Ideogram 4.0 licence (The Decoder's article is paywalled) and
+Krea 2's Hugging Face licence.
