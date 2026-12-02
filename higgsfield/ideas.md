@@ -19405,3 +19405,314 @@ Open after this pass
   monitor, stroller, brake pad, car horn, Wi-Fi router, key duplicating machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk,
   glue stick, mousetrap, fly swatter, bug zapper, nail gun, great circle (flight paths on a flat map), Mentos; passing hits to check first: compass, water tower, monorail, popcorn machine
   (a kit exists), hair dryer, scissors.
+
+## 2026-12-02 05:07 PT (hourly runner, cloud run, 198th without Chrome; ten everyday builds that were at zero everywhere (flight paths, Wi-Fi, bug zappers, cola and candy, brakes, jeans, the horn, the swatter, the mousetrap, the iron), and Spotify Wrapped 2026 is live)
+
+Fourteen page-reader reports on 50 addresses (35 read whole, 4 in part, 11 failed) and 26 searches for the ten builds below and the timed items. Same conventions as the 03:08 to 04:17
+entries: quotes are the pages' words as the readers relayed them (the readers kept quotes under 125 characters, so long sentences are cut), "not on the page" means not in the part read, [S]
+is a summary that is not used as a fact, "ours" is our own arithmetic or wording. The ten builds were at zero in ideas.md, LINEUP.md, episodes.yml and the kit/series file names
+(word-boundary grep at about 04:50 PT; the only earlier hits were the zero lists themselves) and fit the owner's topic rule of Nov 29 (a normal person uses it every week and has wondered
+about it; one lesson a viewer can retell). Lesson for the readers: an address that answers 302 (a mixed-case Wikipedia host, abcnews.go.com, www.ncbi.nlm.nih.gov/pmc/) leaves the reader
+blocked on the target; re-run WebSearch with allowed_domains for the host and pass the canonical address it returns (https://en.wikipedia.org/wiki/Soda_geyser read whole on the second try).
+The trend and free-tool searches of this run (science explainer trends December 2026, free AI video, free stock footage, YouTube Shorts December 2026, animated explainer formats) returned
+addresses mostly already in this file (checked by grep, name by name); what was new is under "Timed" and "Leads" below. Nothing here needs a video job or a still.
+
+Everyday builds
+
+- Why flights curve on the map, "Why do planes fly in curves?" (Wikipedia "Great-circle navigation", whole, 15,893 characters; "Rhumb line", whole, 21,608; "Great circle", whole, 7,540;
+  "Gnomonic projection", whole, 15,355; "Longest flights", only the first 39,946 of 239,450 characters word for word, its summary is not used because it contradicted the table). Great-circle
+  navigation: "Such routes yield the shortest distance between two points on the globe." A great circle is cut by "a plane passing through the sphere's center point"; the shorter arc "is the
+  shortest surface-path between them"; "there is a unique great circle passing through both" points, except opposite points: "there are infinitely many great circles through two antipodal
+  points." Why the route looks bent: "A straight line drawn on a gnomonic chart is a portion of a great circle. When this is transferred to a Mercator chart, it becomes a curve." Rhumb line:
+  "an arc crossing all meridians of longitude at the same angle"; "The course of a rhumb line is given by a straight line in the Mercator projection."; "it is possible to follow a rhumb line
+  using only a magnetic compass." Numbers (rhumb page): on the equator the two distances are equal ("10,000 kilometres"); at 20 degrees N "the great circle distance is 9,254 km (4,997 nmi)
+  while the rhumb line distance is 9,397 km (5,074 nmi)", "about 1.5% further"; at 60 degrees N "4,602 km (2,485 nmi) while the rhumb line is 5,000 km (2,700 nmi), a difference of 8.5%"; New
+  York City to Hong Kong: "the rhumb line path is 18,000 km (9,700 nmi)" and "The great circle route over the North Pole is 13,000 km (7,000 nmi)" with "5+1/2 hours less flying time" (ours:
+  5,000 km, about 28% shorter; the "Longest flights" page gives 12,990 km for JFK to Hong Kong). Gnomonic: "Great circles transform to straight lines via the gnomonic projection.";
+  "distortion increases rapidly away from" the centre; "a gnomonic map can represent less than half of the area of the sphere." Real flights bend the arc: routings may avoid great circles
+  "to avoid headwinds and/or use tailwinds to save time and fuel"; "sometimes fuel savings are achieved by taking advantage of the jet stream"; ETOPS appears only as a named constraint,
+  never defined. Longest flights table, rank 1: New York (JFK) to Singapore, SQ 23, "15,349 km (9,537 mi; 8,288 nmi)", A350-900ULR, first flown "November 9, 2020"; Air Tahiti Nui TN64
+  Papeete to Paris "15,715 kilometres ... in a scheduled duration of 16 hours, 20 minutes" (table date 2020-03-15). Earth radius used: "R = R1 ≈ 6,371 km (3,959 mi)", "within 1% of the
+  geodesic length for the WGS84 ellipsoid". Not on the pages: any fuel saving in litres or percent (the SQ 23 fuel line is tagged [citation needed]); why the arc is shortest (only "found
+  using spherical trigonometry"); a named real flight compared with its rhumb-line length (18,000 km is the page's illustration); what ETOPS means. Avoid: the [citation needed] lines (SQ
+  21/22 "passing within 130 kilometres (81 mi; 70 nmi) of the North Pole", SQ 24 and SQ 23 distances, AI173 and AI183, Cathay's "15,000 km", LH716); the Swiss LX161 line and its airspace-ban
+  reroute (politics: the series keeps clear); the Air India Delhi to San Francisco line (its flight numbers are tagged and its two distances are for one eastbound routing); "the Coriolis
+  force bends the route" (on no page read); any "percent of fuel" claim. Ours (untested): hook "If you want the shortest flight from New York to Hong Kong, congrats, you just built a route
+  over the North Pole."; the cover question "Why do planes fly in curves?"; break "On a flat map the straight line is 18,000 km, the real shortest path is 13,000 km"; fix "Pull a string
+  tight on a globe: that arc is the great circle" (our picture, no page says it); break "The wind pushes back"; fix "Dispatchers bend the arc to ride the jet stream"; tag "I followed the
+  straight line on my map to the shop. It was a lake."
+  [Great-circle navigation](https://en.wikipedia.org/wiki/Great-circle_navigation), [Rhumb line](https://en.wikipedia.org/wiki/Rhumb_line),
+  [Great circle](https://en.wikipedia.org/wiki/Great_circle), [Gnomonic projection](https://en.wikipedia.org/wiki/Gnomonic_projection),
+  [Longest flights](https://en.wikipedia.org/wiki/Longest_flights)
+
+- Where Wi-Fi came from, "Why is it called Wi-Fi, and who invented it?" (Wikipedia "Wi-Fi", only the first 39,956 of 143,953 characters word for word, the rest a summary [S] not used; "Wi-Fi
+  Alliance", whole, 38,088; CSIRO's page "Bringing WiFi to the world", whole, 10,359, posted 9 Nov 2016; CSIRO's alumni page, whole, 9,895, posted 2 Nov 2020, a repost of a Tech Times item
+  of 30 Oct 2020; ETHW "John O'Sullivan", whole, 6,103, last edited 1 May 2018; an IEEE Milestone proposal, whole, 39,756, edited 9 July 2025 and "submitted for review", so not an adopted
+  Milestone; Wikipedia's own O'Sullivan page answered url_not_found: do not retry). Name: "coined by the brand-consulting firm Interbrand", hired for something "a little catchier than 'IEEE
+  802.11b Direct Sequence'"; "It is disputed whether the name Wi-Fi is short-form for 'Wireless Fidelity'"; the Alliance used "The Standard for Wireless Fidelity" for a short time; IEEE has
+  stated "WiFi is a short name for Wireless Fidelity."; the name was partly chosen because it sounds like Hi-Fi. Why a home radio was allowed: "A 1985 ruling by the U.S. Federal
+  Communications Commission released parts of the ISM bands for unlicensed use for communications in the United States", bands that include "the same 2.4 GHz bands used by equipment such as
+  microwave ovens, and are thus subject to interference." The echo problem and the fix (CSIRO and the proposal): "Reverberation occurs where radio waves bounce around the surrounding
+  environment"; "Radio waves bounce off surfaces causing multipath transmission"; "CSIRO solved this using orthogonal frequency-division multiplexing (OFDM) with error correction"; "the
+  incoming bitstream representing the data to be sent is divided into multiple streams". Patent: "A patent for Wireless LAN was lodged by the CSIRO in 1992", "granted in 1996", US patent
+  5,487,069 ("granted 23 January 1996" in the reference list). Team (CSIRO's page): "Dr John O'Sullivan, Dr Terry Percival, Mr Diet Ostry, Mr Graham Daniels and Mr John Deane"; ETHW:
+  O'Sullivan "initiated and led the early efforts", Percival "took over and led the CSIRO project that modeled and prototyped the high-speed modulation schemes and hardware". Origin: CSIRO's
+  own page says only that it "came out of our pioneering research in radioastronomy"; the alumni page says the patent "was a by-product of an unsuccessful experiment for detecting exploding
+  atomic-size black holes"; the proposal says the team "was initially working on a problem in radio astronomy" about "signals distorted by interstellar dispersion" and never mentions black
+  holes: the pages do not reconcile. Money: Wikipedia and the proposal's background: "In 2009, the Australian CSIRO was awarded $200 million after a patent settlement with 14 technology
+  companies, with a further $220 million awarded in 2012 after legal proceedings with 23 companies." (ours: $420 million); the proposal's abstract says "over AUD 430 million", and two Ars
+  Technica headlines in its references say "$229 million" and "$430 million": the figures do not match, so a script says "hundreds of millions of dollars" at most. Standards: "The first
+  version of the 802.11 protocol was released in 1997, and provided up to 2 Mbit/s link speeds"; 802.11b (1999) 11 Mbit/s; the page's table: Wi-Fi 4 (802.11n, 2009) up to 600 Mbit/s, Wi-Fi 5
+  (802.11ac, 2013) up to 6,933, Wi-Fi 6 (802.11ax, 2021) up to 9,608, Wi-Fi 7 (802.11be, 2024) up to 23,059, Wi-Fi 8 "TBA"; the numbered names came "In 2018". First radios: NCR and AT&T's
+  WaveLAN (1991, "intended for use in cashier systems"); Apple "for their iBook series of laptops in 1999", branded AirPort; ETHW: "In 2000 Radiata demonstrated the first working Wi-Fi
+  system based on the IEEE 802.11a 5-GHz standard." In the house: "about 20 m (66 ft) indoors"; "Common obstructions, such as walls, pillars, home appliances, etc., may greatly reduce
+  range."; 5 GHz "are absorbed to a greater degree by common building materials than the 2.4 GHz bands and usually give a shorter range"; "interference from microwave ovens, cordless
+  telephones, USB 3.0 hubs, Bluetooth and other devices." Devices: "As of 2019, over 3.05 billion Wi-Fi-enabled devices are shipped globally each year" (old). Already in this file (the
+  Bluetooth build, about lines 11068 to 11103): "Most 2.4 GHz Wi-Fi networks use a 20 megahertz (MHz) channel" and the microwave-oven interference (Gizmodo, Dec 3 2014), so they are not
+  repeated here. Disputed on the pages: "Australia, the US and the Netherlands simultaneously claim the invention of Wi-Fi" ("a consensus has not been reached globally"); the proposal says
+  CSIRO "does not own ... OFDM, the Fast Fourier Transform, forward error correction", only the combination. Not on the pages: who got the money; a meaning of "Wi-Fi" on CSIRO's pages; the
+  2012 European Inventor Award or the Prime Minister's Prize (on no page read). Avoid: "Wi-Fi stands for Wireless Fidelity" as a fact; "CSIRO invented Wi-Fi" without the dispute; the
+  black-hole origin as fact; any settlement total; a "2.4 GHz is always better through walls" rule (the page says only that 5 GHz is absorbed more). Ours (untested): hook "If you want to
+  send data through a house full of walls, congrats, you just built Wi-Fi."; the cover question "Why is it called Wi-Fi?"; break "The signal arrives many times, bounced off every wall, and
+  smears itself"; fix "Cut the message into many slow streams sent at once, with error correction, so one echo cannot ruin it"; break "Walls and a microwave oven eat the signal"; fix "Keep
+  the router in the open and pick the band to suit the room"; B5 "a lab in Australia, 1992"; tag "My router lives in the cupboard. The cupboard has the best signal."
+  [Wi-Fi](https://en.wikipedia.org/wiki/Wi-Fi), [Wi-Fi Alliance](https://en.wikipedia.org/wiki/Wi-Fi_Alliance),
+  [CSIRO, Bringing WiFi to the world](https://research.csiro.au/wireless/bringing-wifi-world/),
+  [CSIRO alumni, 10 fascinating Wi-Fi facts](https://alumni.csiro.au/10-fascinating-wi-fi-facts-and-inventions-from-what-it-means-to-the-woman-who-claims-allergic-to-it/),
+  [ETHW, John O'Sullivan](https://ethw.org/John_O'Sullivan),
+  [IEEE Milestone proposal, OFDM 1992](https://ieeemilestones.ethw.org/Milestone-Proposal:Orthogonal_Frequency-Division_Multiplexing_(OFDM)_with_error_correction_for_wireless_networks,_1992)
+
+- Why bugs fly at lights, and why a bug zapper misses the mosquitoes, "Do bug zappers work?" (Wikipedia "Bug zapper", whole, 11,609 characters; Imperial College London's news page, dated 2
+  Feb 2024, whole, 18,294; NPR, 30 Jan 2024 (the date is from the address), whole, 13,056; the paper itself on PMC answered a reCAPTCHA page: not read, do not retry). The zapper: "A light
+  source attracts insects to an electrical grid" and "they are electrocuted by touching two wires with a high voltage between them."; the lamp is "designed to emit both visible and
+  ultraviolet light"; the supply "can generate a voltage of 2 kilovolts or more" yet "not high enough to spark across the air gap"; wires "typically about 2 mm (0.079 in)" apart; the name is
+  the "zap" sound. The count: "A study by the University of Delaware showed that over a period of 15 summer nights, 13,789 insects were killed among six devices." "Of those insects killed,
+  only 31 were biting insects." (ours: 0.22 percent, about 1 in 445; the page gives no year for the study); "Mosquitoes are attracted to carbon dioxide and water vapor in the breath of
+  mammals, not ultraviolet light."; the devices are "much more effective at attracting and killing other harmless and beneficial insects." FDA guidance on the page: a zapper "should not be
+  installed above a food preparation area"; zapping can spread a mist "up to about 2 metres (6 feet 7 inches)". The 2024 study (Imperial; the paper is "Why flying insects gather at
+  artificial light", Nature Communications): the old ideas: "Popular theories have proposed that insects mistake the light for a gap in foliage and incorrectly use it to escape." and, NPR,
+  "Maybe insects use the moon to navigate and the artificial light confuses that strategy." The finding: flying insects are "not attracted to light, but become disorientated by it as they
+  think it is the sky."; "Most flying insects display the dorsal-light-response, a behaviour that keeps their top side to the brightest visual region."; NPR: they "try to fly so that their
+  back is always facing the light source."; the behaviours "orbiting," "stalling," and "inversion (where the insect flips upside down and crashes.)"; filmed with "stereo-videography in Costa
+  Rica, and high-resolution motion capture and computer analyses in the lab", five species with position markers (common darter and migrant hawker dragonflies, yellow underwing and Lorquin's
+  atlas moths, Oleander hawkmoths). What to do: "Light at night is pollution, and we need to think of it as such."; "reducing unnecessary, unshielded, upward-facing lights and ground
+  reflections can reduce our impact on flying insects at night."; NPR's Owens: "people shouldn't point lights up at the sky." and "no one knows just how bad artificial light is for insects
+  from a conservation perspective." Not on the pages: frames per second, how many insects or flights, the paper's exact date (PMC unread), advice for warm-coloured lamps, a claim that light
+  causes insect decline, the Delaware study's year. Avoid: "insects love light" as the cause (the study says disorientation); "zappers keep mosquitoes away" (31 of 13,789); the [citation
+  needed] line on carbon-dioxide or octenol zappers. Ours (untested): hook "If you hang a glowing grid on your porch to kill mosquitoes, congrats, you just built a machine that kills
+  everything else."; break "Mosquitoes follow your breath, not the light"; fix "Count what the zapper really catches: 31 biters out of 13,789"; break "Bugs do not love the light, they think
+  it is the sky and keep their backs to it, so they circle, stall and flip"; fix "Shield the lamp and point it down"; tag "My porch light has more guests than I do."
+  [Bug zapper](https://en.wikipedia.org/wiki/Bug_zapper),
+  [Imperial College London, Feb 2024](https://www.imperial.ac.uk/news/251217/flying-insects-become-disorientated-trapped-artificial/),
+  [NPR, 30 Jan 2024](https://www.npr.org/2024/01/30/1227172719/moths-to-a-flame-insects-fly-in-circles-around-artificial-light)
+
+- Why a candy turns a cola bottle into a geyser, "Why does a mint candy make cola explode?" (Wikipedia "Soda geyser", whole, 32,026 characters; Mental Floss, Daven Hiskey, 6 Feb 2013, whole,
+  11,040; the Molecules paper by Thomas S. Kuntzleman and Jacob T. Kuntzleman, published 17 March 2021, only the first 39,951 of 141,561 characters word for word (title, abstract,
+  introduction, start of the results), the rest [S] not used; not read: the PMC copy (reCAPTCHA), two ACS pages (client_error), the ADS page for Coffey 2008 (ROBOTS_UNREACHABLE) and, on the
+  first try, the ABC News story, PMC and a mixed-case Wikipedia address (302, then blocked)). Cause: "The eruption is caused by a physical reaction, rather than any chemical reaction." "The
+  addition of the Mentos leads to the rapid nucleation of carbon dioxide gas bubbles, degassing the solution"; "The physical characteristics of Mentos (surface roughness) have the effect of
+  drastically reducing the activation energy" (the page gives 25 kJ mol-1 for the release of CO2 from Diet Coke with the candy); "as many as 14 million bubbles are produced per liter of soda
+  in this experiment." The surface, three counts that differ: Wikipedia "millions of cavities, roughly 1-3 μm in size" with "only about 100,000 cavities actively nucleate bubbles on any
+  single Mentos candy"; the paper's abstract "between 50,000 and 300,000 of these sites actively nucleate bubbles on a single Mentos candy", sites "1–3 μm in size", and its introduction "The
+  surface of a Mentos candy contains enormous numbers of pits and pockets, each of which can serve as nucleation sites when submerged in a carbonated drink."; Mental Floss "thousands of
+  small pores" (a script says "tens of thousands of tiny pits", ours, or quotes the paper's range). Smooth or crushed (Mental Floss): "If you use a smooth surfaced Mentos candy, you won't
+  get nearly same the reaction."; "If you crush the Mentos, so it doesn't sink much at all, you won't get a very dramatic reaction."; "The faster it sinks, the faster the reaction can
+  happen"; "the warmer your soda is, the bigger your Mentos-induced geyser will be."; not acid: "the level of acidity in the Coke before and after the Mentos geyser does not change". Still
+  argued: Wikipedia says Tonya Coffey "suggested that aspartame in diet drinks lowers the surface tension in the water and causes a bigger reaction, but that caffeine does not accelerate the
+  process", and that sugars, which raise surface tension, also raise fountain heights; the paper: "Our results indicate that current descriptions of the effects of surface tension and
+  viscosity are not completely understood." Gum arabic and gelatin: Mental Floss says they help; Wikipedia says "It has been claimed that gelatin and gum arabic in the Mentos candy enhance
+  the fountain, but experiments have shown that these candy additives do not affect the fountain." (the paper's summary [S] agrees with Wikipedia): a script leaves them out. Coffey's study
+  is cited on Wikipedia as "Diet Coke and Mentos: What is really behind this physical reaction?", American Journal of Physics 76(6): 551-557 (June 2008); none of its numbers are on the pages
+  read. History: Wikipedia's dates conflict (the lead credits a 2005 television demonstration by Steve Spangler; the body says "In March 2002, Steve Spangler ... did the demonstration on
+  KUSA-TV"; "an internet sensation in September 2005"; Lee Marek on the Late Show with David Letterman in 1999; MythBusters 2006); the record: "In October 2010, a Guinness World Record of
+  2,865 simultaneous geysers was set" at SM Mall of Asia, Manila, beaten in November 2014 in León, Guanajuato, Mexico, with 4,334. Not on the pages: the names and counts of the 2006
+  viral-video makers, any safety note, a home test. Avoid: "gum arabic makes it erupt"; "it is a chemical reaction" (Wikipedia: physical); "the candy reacts with the acid" (acidity
+  unchanged); "caffeine does it" (Mental Floss: "this is not actually the case"); Wikipedia's [citation needed] line (Wint-O-Green Life Savers in the 1910s); a brand name on screen (say
+  "diet cola" and "mint candies"). Ours (untested): hook "If you drop a rough candy into a bottle of cola, congrats, you just built a geyser."; break "The gas is already squeezed into the
+  drink and it needs somewhere to start"; fix "A rough candy gives it tens of thousands of starting points at once"; break "Crush the candy or pick a smooth one and nothing much happens";
+  fix "A whole, rough candy that sinks fast"; B5 "2,865 geysers at once in Manila, 2010"; safety: outdoors, stand back (ours, no page gives safety advice); tag "I did it in the kitchen. My
+  ceiling still remembers."
+  [Soda geyser](https://en.wikipedia.org/wiki/Soda_geyser),
+  [Mental Floss, 2013](https://www.mentalfloss.com/science/chemistry/why-do-diet-coke-and-mentos-react),
+  [Kuntzleman and Kuntzleman, Molecules 2021](https://www.mdpi.com/1420-3049/26/6/1691)
+
+- How brakes stop a car, and why they squeal, "How do brakes stop a car?" (Wikipedia "Brake pad", whole, 28,768 characters; "Herbert Frood", whole, 4,263; "Brake lining", whole, 8,861;
+  "Ferodo", whole, 8,980). What a pad does: "Brake pads convert the kinetic energy of a vehicle to thermal energy through friction." The only temperature on the four pages is in the asbestos
+  passage ("absorb the heat (which can reach 500 °F)"); disc brakes "provide better resistance to 'brake fade' caused by the overheating of brake pads" and outgassing "causes brake fade, a
+  decrease in the stopping power of the brake". The first lining (Brake lining): in August 1888 Bertha Benz "told a shoemaker to nail leather onto the brake blocks". Frood: "Frood was born
+  in Doncaster, a town in the West Riding of Yorkshire" (1864; died 1 May 1931); "Frood was one of the few to simply look at the type of material being used for contacting the wheel's
+  surface"; "His invention initially used solid woven cotton impregnated with natural resins for brake pads (friction linings)", later "phenol formaldehyde resins"; "Frood started a new
+  company called Ferodo (based on the letters of his name, with an additional "E" which was his wife's initial (Elizabeth)."; "The first asbestos brake linings were developed in 1908 by
+  Herbert Frood."; "On 21 January 1920, Ferodo Ltd. was floated on the London Stock Exchange." The pages disagree on the start: the Frood page says he started in engineering in 1897 and his
+  company "in around 1905", the Ferodo page says "Ferodo was founded in 1897 by Herbert Frood". Materials: "Non-metallic", "Semi-metallic", "Fully metallic", "Ceramic" ("Composed of clay and
+  porcelain bonded to copper flakes and filaments"); "Asbestos was added as a common ingredient to brake pads post-WWI"; "Asbestos brake pads have largely been replaced by non-asbestos
+  organic (NAO) materials in first world countries."; "chrysotile has been banned in many developed countries, such as Australia in late 2003". The squeal is on purpose: "placing a thin
+  strip of soft metal in a groove, such that when exposed (due to wear) the brakes squeal audibly."; "An annoying squeal caused by the warning tang is designed as a typical audible alert
+  that the pads need to be replaced"; "Brake pads should be checked at least every 5,000 miles" and "it is generally recommended that brake pads be replaced every 50,000 miles" (generic
+  advice; no thickness in millimetres). Dust: "The U.S. states of Washington and California enacted the 'Better Brakes' regulations"; "Copper content is required to fall below 5% by weight
+  by 2021 and 0.5% by 2025." (Washington's bill SSB 6557, 2010); brake wear particles "can represent up to 55 percent of total non-exhaust PM2.5 and PM10 emissions in urban environments";
+  "Public health authorities generally recommend against inhaling brake dust." Not on the pages: Frood's horse-cart story, the year of his first sale, a patent number for him (the Brake pad
+  page names an 1902 disc-brake patent by Lanchester), regenerative braking, a pad thickness limit, the year pads went non-asbestos. Avoid: the [citation needed] lines (the brake-booster
+  sentence; the Cambridge heat-dissipation sentence; the lifetime-warranty sentence); "Frood invented the brake pad" (the pages say he made the lining, first woven cotton, later asbestos);
+  one founding year. Ours (untested): hook "If you want to stop a car, congrats, you just built a heater."; break "All that speed has to go somewhere"; fix "Press a pad on a spinning disc:
+  friction turns the motion into heat"; break "Too hot and the brakes fade"; fix "A disc that sheds the heat"; break "How do you know the pad is gone?"; fix "A strip of soft metal that
+  squeals on purpose"; tag "My brakes squeal at red lights. So do my passengers."
+  [Brake pad](https://en.wikipedia.org/wiki/Brake_pad), [Herbert Frood](https://en.wikipedia.org/wiki/Herbert_Frood),
+  [Brake lining](https://en.wikipedia.org/wiki/Brake_lining), [Ferodo](https://en.wikipedia.org/wiki/Ferodo)
+
+- Why jeans have tiny metal rivets, "Why do jeans have little metal studs on the pockets?" (Wikipedia "Jacob W. Davis", whole, 10,858 characters; "Jeans", only the first 39,956 of 66,854
+  characters word for word, the rest a reference list [S]; "Denim" (the address is Jean_(fabric)), whole, 27,541). Story (Davis page): "By 1868, the family had moved, this time to Reno,
+  Nevada, which at that time was a tiny railroad town."; "In December 1870, Davis was asked by a customer to make a pair of strong working pants for her husband who was a woodcutter."; he
+  "reinforced the weak points in the seams and pockets with the copper rivets"; he "approached Levi Strauss ... and asked for his financial backing in the filing of a patent application";
+  "on May 20, 1873, US Patent No. 139,121 for "Improvements in fastening pocket openings" was issued in the name of Jacob W. Davis and Levi Strauss and Company." Jeans page: "The copper
+  rivets were to reinforce the points of stress, such as pocket corners and at the bottom of the button fly."; the 1873 model had "two pockets in the front and a patch pocket on the back
+  right reinforced with copper rivets"; the watch pocket came "in the late 1870s"; "In 1901, Levi Strauss added the back left pocket to their 501 model."; until "1960" the maker called its
+  product "waist overalls". Cloth (Denim page): "Denim is a sturdy, cotton, warp-faced textile in which the weft passes under two or more warp threads."; "the warp threads are dyed while the
+  weft threads are left white."; "indigo primarily adheres to the outer surface of the cotton yarns. This is what gives denim its distinctive aging characteristics."; names: "Denim
+  originated as a contraction of the French phrase sergé de Nîmes."; "Gênes, the French word for Genoa, is the origin of the word "jeans"" (lead-in: "Research on the trade of jean fabric
+  shows that it emerged in the city of Genoa."). Numbers: "A typical pair of blue jeans uses 3,479 litres (919 US gal) of water during its life cycle." (no year on the page; it cites a 2011
+  reference); washing "90 litres per jeans" in traditional machines and "about 27 litres" in modern front-loaders; "Approximately 20 thousand tons of indigo are produced annually for this
+  purpose, though only a few grams of the dye are required for each pair." (cited to a 2004 source; no year on the tonnage); "In 2020, the worldwide denim market equaled US$57.3 billion."
+  The pages disagree on the rivets' date (the Jeans lead says 1871, the Davis page puts the request in December 1870, the Denim page says "in 1873 when Jacob W. Davis manufactured the first
+  pair"), on whether the maker's denim came from Nîmes (the Jeans page: "Popular legend incorrectly states that it was imported from Nîmes"; the Denim page: first produced in Nîmes) and on
+  the patent holder (Davis page: "in the name of" both men; Jeans page: "the two men received" it). Not on the pages: the patent fee or who paid it, the patent's claim text, pairs made a
+  year, cotton per pair. Avoid: the Denim page's "[better source needed]" railway-uniform line and the Jeans page's "[vague]" line; the water figure without "life cycle"; any maker's name or
+  logo on screen (say "a famous jeans maker"). Ours (untested): hook "If you need trousers that survive a woodcutter, congrats, you just built jeans."; break "The pocket corners tear first";
+  fix "A copper rivet at every stress point"; break "The blue wears off where you bend"; fix "The dye sits on the outside of the thread, so the white inside shows as it ages"; tag "I washed
+  my jeans once. They are smaller and a different blue. Both are my fault."
+  [Jacob W. Davis](https://en.wikipedia.org/wiki/Jacob_W._Davis), [Jeans](https://en.wikipedia.org/wiki/Jeans),
+  [Denim](https://en.wikipedia.org/wiki/Jean_(fabric))
+
+- Why a car horn sounds so ugly, "Why does a car horn sound like that?" (Wikipedia "Vehicle horn", whole, 17,181 characters; "Miller Reese Hutchison", whole, 30,723). How: "Modern car horns
+  are usually electric, driven by a flat circular steel diaphragm" with "an electromagnet acting on it in one direction and a spring pulling in the opposite direction."; "This arrangement
+  opens and closes the circuit hundreds of times per second". Loudness: ducted horns "approximately 107–109 decibels", flat-diaphragm horns "approximately 109–112 decibels". Pairs: "500 Hz
+  and 405–420 Hz" (ducted), "420–440 Hz and 340–370 Hz" (diaphragm); "often arranged in pairs to produce an interval consisting of two notes sounded together"; "although this doubles the
+  sound volume, the use of two differing frequencies is more perceptible to the human ear" (than two horns on one note), "particularly in an environment with a high ambient noise level."
+  Rules: "Motor vehicles, ships and trains are required by law in some countries to have horns."; under the Vienna Convention warnings are "allowed only in two cases": "To avoid an accident"
+  and "Outside built-up areas to warn a driver that they are about to be overtaken"; no decibel limit for cars on the page (only US trains: "minimum sound level of 96 dB and a maximum sound
+  level of 110 dB at 100 ft (30 m)"). The Klaxon: "American inventor Miller Reese Hutchison (later chief engineer of Thomas Edison) patented the mechanism in 1908."; "Klaxons were first
+  fitted to automobiles and bicycles in 1908."; the sound is "often transcribed onomatopoeically in English as "awooga""; Hutchison's page: "Warning devices at the time were either bells or
+  horns essentially derived from musical instruments." and he "realized that a more obnoxious sound would serve as a better warning"; the name comes from the Greek for "shriek" (the pages
+  spell the root differently, "klaxo" on his page and "klazō" on the horn page, which credits Franklyn Hallett Lovell Jr. with the name). Not on the pages: a legal decibel limit for cars,
+  any history of bulb horns before 1908. Avoid: "ah-oo-gah" (the page writes "awooga"); a one-note horn; the Edison link as more than the page's one line. Ours (untested): hook "If you want
+  a warning nobody can ignore, congrats, you just built an ugly noise on purpose."; break "A bell or a trumpet sounds pleasant, so people shrug it off"; fix "A harsh buzz from a steel disc
+  that vibrates hundreds of times a second"; break "One note gets lost in city noise"; fix "Two notes together, which the ear picks out better"; tag "I honked to say thank you. The whole
+  street checked its mirrors."
+  [Vehicle horn](https://en.wikipedia.org/wiki/Vehicle_horn), [Miller Reese Hutchison](https://en.wikipedia.org/wiki/Miller_Reese_Hutchison)
+
+- Why a fly swatter has holes, and why flies are so hard to hit, "Why does a fly swatter have holes?" (Wikipedia "Fly-killing device", whole, 22,399 characters; PopSci's copy of a
+  Conversation article by Jamie Theobald and Ravindra Palavalli-Nettimi, 20 Aug 2022, whole, 25,853). The holes (Wikipedia gives two reasons): "The venting or perforations minimize the
+  disruption of air currents, which are detected by an insect and allow escape," and "reduces air resistance, making it easier to hit a fast-moving target."; a swatter "usually works by
+  mechanically crushing the fly against a hard surface."; on reaction time Wikipedia says "the fast reaction time of the fly (six to ten times faster than a human)" (no study named). PopSci:
+  "Humans discern a maximum of about 60 discrete flashes of light per second."; "some flies can see as many as 250 flashes per second, around four times more flashes per second than people
+  can perceive."; "a brain roughly 1 million times smaller than yours"; "fruit flies, for example, adjust their posture in one-fifth of a second before takeoff." (ours: 200 ms; the page
+  gives no milliseconds); a video caption names "Florian Muijres et al, 2014 Science"; "To outmaneuver a fly, you must strike faster than it can detect your approaching hand."; the advice:
+  "instead of swatting, using other ways to manage flies, such as installing fly traps and cleaning backyards, is a better bet." History (Wikipedia): "a schoolteacher named Frank H. Rose
+  created the "fly bat", a device consisting of a yardstick attached to a piece of screen"; "The origin of the name "flyswatter" comes from Dr. Samuel Crumbine, a member of the Kansas board
+  of health, who wanted to raise public awareness of the health issues caused by flies."; he "exhorted Kansans to "swat the fly""; "An early patent on a commercial flyswatter was issued in
+  1900 to Robert R. Montgomery who called it a fly-killer." Not on the pages: the year of Crumbine's campaign, which disease it was about, a trick of aiming where the fly will jump, a
+  milliseconds figure. Avoid: the six [citation needed] lines on the Wikipedia page (the Egyptian pharaohs line, also tagged "disputed"; the fly-gun toys; four in the flypaper section); any
+  other name for the fly bat's maker (this run's first search used "Frank Wilcox" from memory: wrong, the page says Frank H. Rose). Ours (untested): hook "If you swing a solid board at a
+  fly, congrats, you just built a gust of wind that warns it."; break "The air in front of the board tells the fly something is coming"; fix "Holes let the air through"; break "It still gets
+  away: it sees about four times as many flashes a second as you do"; fix "Be faster than its eyes, or give up and use a trap"; tag "I swung in slow motion. The fly watched in slow motion
+  too."
+  [Fly-killing device](https://en.wikipedia.org/wiki/Fly-killing_device),
+  [PopSci, why it's so hard to swat flies](https://www.popsci.com/environment/swatting-flies/)
+
+- The mousetrap, "Why has nobody built a better mousetrap?" (Wikipedia "Mousetrap", whole, 35,667 characters; "James Henry Atkinson", whole, 3,659; "Build a better mousetrap, and the world
+  will beat a path to your door", whole, 5,590). How: "It is a simple device with a heavily spring-loaded bar and a trip to release it."; "The spring-loaded bar swings down rapidly and with
+  great force when anything, usually a mouse, touches the trip."; bait: "Cheese may be placed on the trip as bait, but other food such as oats, chocolate, bread, meat, butter and peanut
+  butter are also used."; "In one tested brand, the mouse mortality rate was 98% with peanut butter, but 70% with chocolate."; effectiveness "spanning 74% to 99% across trap types and bait
+  used"; "some models delivering striking forces 6–8 times greater than others" (2012 studies). Patents: "The trap that is credited as the first patented lethal mousetrap was a set of
+  spring-loaded, cast-iron jaws dubbed "Royal No. 1"" (4 Nov 1879, James M. Keep of New York, US patent 221,320); "William C. Hooker of Abingdon, Illinois, who received US patent 528671 for
+  his design in 1894."; "James Henry Atkinson (c. 1849–1942) was a British ironmonger from Leeds", "cited by some as the inventor of the classic spring-loaded mousetrap"; the Little Nipper's
+  year differs (Mousetrap page 1898, Atkinson page 1899); "In 1913, James Atkinson sold his mousetrap patent for 1,000 pounds to Procter, the company that has been producing the "Little
+  Nipper" ever since."; John Mast of Lititz, Pennsylvania got his patent "on 17 November 1903". The count: "more than 4,400 patents issued by the United States Patent and Trademark Office
+  for new mousetraps, with thousands more unsuccessful applicants" (no year; the page's source is Kassinger 2002); the mousetrap is the "most frequently invented device in U.S. history". The
+  saying: "It originated, in a somewhat different form, with Ralph Waldo Emerson."; Emerson's journal of Feb 1855 has no mousetrap (it names corn, wood, boards, pigs, chairs, knives and
+  church organs); the first mousetrap wording the page finds is May 1882, "a month after his death", attributed "(with no date or source)" by The Cincinnati Enquirer; the Mousetrap page says
+  "credited (apparently incorrectly)". Glue traps "do not kill" and are "regulated or banned in several places, including New Zealand, Ireland, and parts of Australia." Not on the pages: how
+  many of the 4,400 patents made money; a closing time (only the Atkinson page's 38/1000 of a second, tagged [citation needed]); a cheese-only figure. Avoid: the Atkinson page's two
+  [citation needed] lines (38/1000 of a second; a 60 percent British market share); the saying as Emerson's own words (say "attributed to Emerson"); one year for the Little Nipper; gore.
+  Ours (untested): hook "If you build a better mousetrap, congrats, you just joined the most reinvented machine in American history."; break "How does the trap know the mouse is there?"; fix
+  "A trip the mouse must touch, with the bait on it"; break "A slow trap lets it escape"; fix "A heavy spring swings the bar down fast"; tag "I set the trap. I caught my thumb. The mouse is
+  fine."
+  [Mousetrap](https://en.wikipedia.org/wiki/Mousetrap), [James Henry Atkinson](https://en.wikipedia.org/wiki/James_Henry_Atkinson),
+  [Build a better mousetrap](https://en.wikipedia.org/wiki/Build_a_better_mousetrap,_and_the_world_will_beat_a_path_to_your_door)
+
+- The clothes iron, "How does an iron remove wrinkles?" (Wikipedia "Clothes iron", whole, 14,514 characters). History: "Metal pans filled with hot coals were used for smoothing fabrics in
+  China in the 1st century BC."; "From the 17th century, sadirons or sad irons ... began to be used", "thick slabs of cast iron, triangular and with a handle."; "An "electric flatiron" was
+  invented by American Henry W. Seely and patented on June 6, 1882." (it weighed "almost 15 pounds (6.8 kg)"; the page also spells the name "Seeley"; a French carbon-arc iron of 1880 is
+  "considered doubtful"); "the first thermostatically controlled electric iron appeared in the 1920s" (no name); "The first commercially available electric steam iron was introduced in 1926
+  by ... Eldec," but it "was not a commercial success"; Max Skolnik of Chicago had a patent issued in 1934; "the Steam-O-Matic Corporation of New York" got exclusive rights in 1938: "This
+  was the first steam iron to achieve any degree of popularity." How it works: a water reservoir; the sole plate "is made of aluminium or stainless steel"; a thermostat "switches the current
+  on and off to maintain the selected temperature."; a button "sends a burst of steam through the clothes". Why it flattens: "loosening the ties between the long chains of molecules that
+  exist in polymer fiber materials."; "With the heat and the weight of the ironing plate, the fibers are stretched and the fabric maintains its new shape when cool."; cotton "require[s] the
+  use of water to loosen the intermolecular bonds."; "Domestic irons generally range in operating temperature from 121 °C (250 °F) to 182 °C (360 °F)." Safety: some irons shut off "if the
+  iron is left undisturbed for several (10 or 15) minutes"; "Despite the risk of fire, liquid-fuel irons were sold in U.S. rural areas up through World War II." Not on the page: hydrogen
+  bonds, the holes in the sole plate, temperatures per fabric, fire or burn statistics, the year of any safety feature. Avoid: the Seely patent year without the spelling note; "the first
+  steam iron was 1938" (the page says 1938 was the first to get "any degree of popularity"; 1926 was the first "commercially available"); the 1880 carbon-arc iron. Ours (untested): hook "If
+  you want a shirt to forget its wrinkles, congrats, you just built a hot, heavy plate that resets the cloth."; break "Cloth remembers its crease: its long molecules are locked in it"; fix
+  "Heat and steam loosen the ties between the chains, the weight stretches them flat, and they set as they cool"; break "Too hot and the cloth scorches"; fix "A thermostat that clicks the
+  heat on and off at the dial's setting"; tag "Every shirt I iron has one perfect side. The other side is a rumour."
+  [Clothes iron](https://en.wikipedia.org/wiki/Clothes_iron)
+
+Timed
+
+- Spotify Wrapped 2026 is live (Yahoo's copy of the Cincinnati Enquirer, by Kaycee Sloan, "Updated Wed, December 2, 2026 at 12:25 PM UTC", whole, 16,077 characters; Tom's Guide, by Kaycee
+  Hill, "Published 2 December 2026", whole, 18,732; The National, by William Mullally, dated 02 Dec 2026 and "Updated: December 02, 2026, 12:30 PM" (no zone), whole, 31,607; the MacObserver
+  page answered client_error: do not retry). Yahoo: "Spotify officially released Wrapped 2026 on Wednesday, Dec. 2." (2025: "On Dec. 3"; 2024: "on Dec. 4"; Apple Music's version "Nov. 30");
+  Tom's Guide: "Spotify Wrapped 2026 has officially arrived."; The National: "is going live globally". Not on any of the three pages: a launch clock time, a country list, a Spotify post
+  announcing the launch (all three cite only Spotify's Nov 5 newsroom guide, already in this file), the 2026 data window or a minimum listening time (Yahoo: "The platform has not confirmed
+  when exactly it stopped tracking listener data for Wrapped this year."), a list of new features (Tom's Guide: "Wrapped relies on new interactive story features"; "Tap Share on any card to
+  post your results straight to Instagram, TikTok, or your group chat."), any Spotify statistic for 2026, privacy terms. The pages disagree on the rollout: Tom's Guide "Spotify's staggered
+  rollout means Wrapped rarely hits every phone at the exact same time" against The National "there is no confirmed staggered introduction". Fixes the pages give when it is missing: update
+  the app and close it fully, look for the banner on Home or the Wrapped filter next to Music and Podcasts, spotify.com/wrapped (The National: spotify.com/us/wrapped/), clear the cache; The
+  National: errors ("Something went wrong", "Story not available") when traffic surges. Use: this closes the 04:17 open item "whether Wrapped is out"; the music-shuffle build is the one to
+  schedule this week (no logo or card look on screen, per the 04:17 note); a "how Wrapped counts" build has no mechanism on any page (Spotify's own pages say only "an account and a few hours
+  of listening", 23:05 note), so none is proposed.
+  [Yahoo, Wrapped 2026 is officially here](https://www.yahoo.com/entertainment/music/articles/spotify-wrapped-2026-officially-see-122528490.html),
+  [Tom's Guide](https://www.tomsguide.com/entertainment/music-streaming/spotify-wrapped-2026-just-dropped-heres-where-to-find-yours-and-how-to-make-it-appear-if-its-missing),
+  [The National, Dec 2](https://www.thenationalnews.com/arts-culture/music-stage/2026/12/02/why-wont-my-spotify-wrapped-2026-load/)
+
+Leads on free tools and creator features (nothing here changes the plan: the video queue is closed and no still is needed)
+- Free video (diyai.io, an affiliate-supported review, whole, 44,990 characters; its own dates conflict: published 2026-06-29, "Updated on November 17, 2026", limits "checked on 20 September
+  2026", a "19 November 2026 update", a "23 November 2026 test"): Vidu has "unlimited free generation in Off-Peak Mode with no credits required", jobs pending "for up to 48 hours", output
+  watermarked and "isn't suitable for commercial publishing" (the non-commercial line is already in this file; the off-peak unlimited is new): not usable for the channels. Same page: Google
+  Flow "50 daily credits for eligible users without a subscription" (in this file), Runway "125 credits once" and "All Free-plan videos carry a Runway watermark.", Firefly "a limited
+  allotment of free generations resets each day" with no number and Adobe's own video model "intended for commercial use", Hailuo's welcome package "expires after three days" with
+  watermarked downloads, Luma's free output "watermarked and licensed for personal use only", Pika "0 credits/month", Kling Basic "doesn't grant commercial use"; no free-tier resolution
+  number for any tool. Genspark's page answered client_error (do not retry). Verdict: nothing replaces the Seedance window; Firefly is the only one with a commercial-use line and its free
+  count is unknown.
+  [DIY AI, best free AI video generators](https://diyai.io/ai-tools/video-generation/best-free-ai-video-generators/)
+- YouTube pages (whole): the Made on YouTube blog of Sep 23 2026 (Kurt Wilms): "Starting today, Shorts series is rolling out to creators, across web, mobile, and TV." (Shorts series is in
+  this file since September; its other figures are about microdramas: "microdramas on YouTube surpassed 6.5 billion views", no source); Search Engine Journal and Dexerto, both 21 Jan 2026,
+  on Neal Mohan's letter: "Shorts now averages 200 billion daily views." (in this file), "More than 1 million channels used YouTube's AI creation tools daily in December.", "Creators will be
+  able to make Shorts using their own likeness" (planned; "Most features don't have specific launch dates", so whether it shipped is unknown), "building on spam and clickbait detection
+  systems to reduce ... "AI slop"", and, Dexerto, YouTube "will continue labeling content created with its AI tools" and "require creators to disclose realistic altered, or synthetic media"
+  (in this file). Not on the pages: a Shorts length change, any rule on animated or science content, any monetization change for AI content, Mohan's letter itself (not fetched). Nothing new
+  for the plan.
+  [YouTube Blog, Sep 23 2026](https://blog.youtube/news-and-events/made-on-youtube-creators-shorts-series-tv-features/),
+  [Search Engine Journal, Jan 21 2026](https://www.searchenginejournal.com/youtube-ceo-announces-ai-creation-tools-in-app-shopping-for-2026/565588/),
+  [Dexerto, Jan 21 2026](https://www.dexerto.com/youtube/youtube-plans-to-let-creators-make-ai-shorts-using-their-own-likeness-3307551/)
+
+Unread leads (addresses from this run's searches; none was opened; vendor blogs, read them only for a number that is not in this file): [FlowShorts, Shorts
+ideas](https://flowshorts.app/blog/youtube-shorts-ideas),
+[Luna Bloom, YouTube Short viral playbook](https://blog.lunabloomai.com/youtube-short-video-viral/), [Advids, engineering animation
+examples](https://advids.co/blog/30-engineering-animation-video-examples-to-showcase-innovation),
+[Shortify, 3D how-it-works Shorts](https://shortify.now/ai-explainer-video-generator), [Klap, short-form trends](https://klap.app/blog/short-form-video-trends),
+[WaveSpeed, free AI video generator 2026](https://www.wavespeed.ai/blog/posts/free-ai-video-generator-2026/), [Colorlib, free stock video
+sites](https://colorlib.com/wp/best-free-stock-video-sites/),
+[DEV, free AI video without watermarks](https://dev.to/cliprise/best-free-ai-video-generator-online-in-2026-without-watermarks-or-lock-in-3p58).
+
+Open after this pass
+- Soda geyser: Coffey's 2008 abstract and numbers (ADS answered ROBOTS_UNREACHABLE; no AIP address came back); the rest of the Molecules 2021 paper (only its abstract, introduction and the
+  start of the results are word for word; fountain heights and fits are [S]); the 2018 "tribonucleation" paper (ACS client_error). Bug zapper: the PMC copy of the Nature Communications paper
+  (reCAPTCHA: frames per second, flight counts and exact date unconfirmed) and the year of the Delaware study. Wi-Fi: the patent's claims; the Federal Register page of the 1985 order; the 5
+  GHz channel widths from a standards or maker page (the 2.4 GHz width is in the Bluetooth build). Flights: the last 85 percent of "Longest flights" (a summary [S]); a source for fuel saved
+  by polar or wind routes (none on any page). Brakes: the year Ferodo first sold a lining, and the cart story (not on the four pages). Swatter: the year of Crumbine's campaign. Mousetrap:
+  the year behind the 4,400 patents (Kassinger 2002 is only the page's source). Iron: per-fabric temperatures; the 1926 Eldec claim from a second page.
+- Zero list now (the 04:17 list of 27 names minus the ten built here: 17 names): hair straightener, curling iron, baby monitor, stroller, key duplicating machine, sump pump, bidet, inhaler,
+  deodorant, shampoo, nail clipper, tweezers, shower head, crayon, chalk, glue stick, nail gun; new from this run's pages (zero in ideas.md, LINEUP.md, episodes.yml and the kit/series names
+  at 05:02 PT): the Mercator projection (maps and size), the Coriolis effect (does the flush turn the other way?), the jet stream, why chalk squeaks (stick-slip), indigo (the dye); passing
+  hits to check first: compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors, microwave oven (4 hits in ideas.md, 1 in LINEUP.md).

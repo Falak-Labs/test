@@ -157,6 +157,30 @@
 #    lie, the pages disagree on lifespan). Lead pages only: Grok Imagine's free tier (a directory listing, no limits), Kling's free tier (a
 #    vendor blog: watermark, no commercial use), a 2023 Meta Reels page (old). Zero list now 27 names. No video job, no stills, no new pair
 #    (point 3).
+# 20) Dec 2 05:07 entry (run 198): ten more everyday builds went into ideas.md, all at zero in the repo (grep about 04:50 and
+#    05:02 PT): why flights curve on the map (great circle against rhumb line: New York to Hong Kong 13,000 km over the Pole
+#    against 18,000 km on the constant-bearing line, Wikipedia's rhumb-line page), Wi-Fi (Interbrand named it and it is
+#    "disputed" whether it means Wireless Fidelity; CSIRO's patent was lodged in 1992 and granted in 1996, US 5,487,069; the
+#    settlement figures disagree between pages: $200 million and $220 million in Wikipedia and in the IEEE proposal's body,
+#    "over AUD 430 million" in its abstract, so a script says "hundreds of millions"), the bug zapper (University of Delaware:
+#    31 biting insects among 13,789 killed in 15 summer nights, about 0.22%) with the 2024 Imperial study of why insects circle
+#    lights ("not attracted to light, but become disorientated by it"), the soda geyser (a physical reaction; surface roughness
+#    nucleates the bubbles; Wikipedia says gum arabic and gelatin do not matter and Mental Floss says they do: leave them out;
+#    Guinness record 2,865 at once in Manila, Oct 2010), brake pads (motion to heat; the wear squeal is on purpose; Frood and
+#    Ferodo, whose start the pages date 1897 and about 1905), jeans (Davis's patent No. 139,121 of May 20 1873; strong trousers
+#    for a woodcutter, Dec 1870), the car horn (Klaxon 1908: "a more obnoxious sound would serve as a better warning"), the fly
+#    swatter (two reasons for the holes on Wikipedia; the fly bat's maker there is Frank H. Rose), the mousetrap ("more than
+#    4,400 patents"; Emerson's saying is only attributed) and the clothes iron (Seely 1882, Eldec 1926; heat and steam loosen
+#    the ties between the long molecules). Spotify Wrapped 2026 went live on Wed Dec 2 (Yahoo, Tom's Guide, The National); none
+#    of the three gives a launch time, a country list, a data window or a new-feature list, and they disagree on a staggered
+#    rollout. list_triggers at 05:08: the sibling "Higgsfield runner (this computer)" (trig_016hZ7y3HSktsrgbo86WDWGP) fired
+#    04:09 PT and succeeded; this task still has no Chrome. New reader lessons: (a) an address that answers 302 (a mixed-case
+#    Wikipedia host, abcnews.go.com, www.ncbi.nlm.nih.gov/pmc/) leaves the helper blocked on the target: re-run WebSearch with
+#    allowed_domains for the host and pass the canonical address it returns; (b) pages that came back empty (do not retry): PMC
+#    copies of papers (a reCAPTCHA page of 376 characters), pubs.acs.org (client_error), ui.adsabs.harvard.edu
+#    (ROBOTS_UNREACHABLE), MacObserver and Genspark (client_error), Wikipedia's John_O'Sullivan_(engineer) (url_not_found;
+#    ethw.org/John_O'Sullivan works). Zero list now 22 names (end of the 05:07 entry). No video job, no stills, no new pair
+#    (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
