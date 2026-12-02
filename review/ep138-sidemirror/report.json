@@ -1,0 +1,232 @@
+{
+ "slug": "ep138-sidemirror",
+ "kit": "sidemirror",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your car's passenger mirror shrinks the road on purpose.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A flat mirror shows true sizes. So why does this one shrink things?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "A flat mirror shows a thin slice of road. A mirror curved like the back of a spoon shows much more.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a wider view makes everything look smaller. Why is that a problem?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Your brain reads small as far away. So a car that looks far back may be close.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "So why not use a flat mirror on both sides?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "The driver's mirror is close to your eyes, so flat works. The far mirror would show only a strip, so it curves.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But even a curved mirror cannot show everything. A car can hide beside you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So glance over your shoulder before you change lanes. It shows what the mirror cannot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the little switch on a ceiling fan.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A curve shows more road, but smaller, so things look farther than they are.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In the United States, the driver's mirror must be flat. In Europe, the warning is not even required.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a side mirror yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It warns you every day, and you still park by the beeping.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.17,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/201",
+   "mix_lines_off": [
+    "L14 2 diff  | It warns you every day and you still park by the beep bin."
+   ],
+   "size_mb": 12.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "مراية الراكب في سيارتك تصغّر الشارع عن قصد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "المسطحة تعرض الأحجام صح. طيب، ليش هذي تصغّر؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "المسطحة تعرض شريحة ضيقة. والمقوسة مثل ظهر الملعقة تعرض أكثر بكثير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس المنظر الواسع يخلي كل شي يبان أصغر. وش المشكلة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "مخك يحسب الصغير بعيد. فالسيارة اللي تبان بعيدة ممكن تكون قريبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "طيب، ليش ما نخليها مسطحة على الجهتين؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "مراية السواق قريبة من عينك، فالمسطحة تكفي. والبعيدة تعرض شريط بس، عشان كذا نقوّسها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس المقوسة ما تعرض كل شي. سيارة ممكن تختبي جنبك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "التفت فوق كتفك قبل ما تغير المسار، لأنه يعرض اللي تخفيه المراية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني المفتاح الصغير في مروحة السقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "المقوسة تعرض شارع أكثر بس أصغر، فتبان الأشياء أبعد من حقيقتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "في أمريكا مراية السواق مسطحة بالقانون. وفي أوروبا التحذير مو مطلوب أصلا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مراية جانبية بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "تحذرك كل يوم، ولسا تركن على صوت الصفير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.7,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.5,
+   "cover": true
+  }
+ }
+}

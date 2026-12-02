@@ -1,0 +1,233 @@
+{
+ "slug": "ep137-plugpin",
+ "kit": "plugpin",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The longest pin on this plug carries no electricity at all.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "It only helps when something goes wrong. So why is it the longest?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Power waits behind two holes with plastic shutters. The long pin opens them.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But what if a wire touches a toaster's metal case? It could shock you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "The long pin links the case to the ground. The extra current flows away, and a fuse melts.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a fuse must match its wire. After World War Two, one big fuse guarded a house, too big for a lamp cord.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So every plug got its own fuse, small for a lamp and bigger for a kettle.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a plug can slip half out. Then bare metal sits by your fingers.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Since 1984, the power pins wear plastic sleeves, so only the tips are bare.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a side mirror with a warning on it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The long pin goes in first and opens the shutters, so only a plug gets in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "This plug began in Britain in 1947. It is used from Ireland to Saudi Arabia.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a three-pin plug yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It protects you in the wall, and ambushes your bare foot on the floor.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.37,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/206",
+   "mix_lines_off": [
+    "L 3 1 diff  | Power weights behind two holes with plastic shutters. The long pin opens them.",
+    "L 6 1 diff  | But a fuse must match its wire. After World War II, one big fuse guarded a house. Too big for a lamp cord."
+   ],
+   "size_mb": 12.3,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "أطول رجل في هذي الفيشة ما تشيل كهرباء أبد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "تنفع بس لما يصير شي غلط. ليش هي الأطول؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الكهرباء ورا فتحتين عليهم أغطية بلاستيك. والرجل الطويلة تفتحها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لو سلك لمس جسم التوستر المعدني؟ ممكن يكهربك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "الرجل الطويلة توصل الجسم بالأرض. الكهرباء الزايدة تهرب لها، وفيوز صغير يحترق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الفيوز لازم يناسب سلكه، وفيوز البيت بعد الحرب كان أكبر من سلك لمبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "عشان كذا لكل فيشة فيوزها، صغير للمبة وأكبر للغلاية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ممكن تطلع الفيشة نصها. وقتها المعدن العاري عند أصابعك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "من الثمانينات، رجلين الكهرباء مغطاة ببلاستيك ما عدا الطرف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني مراية جانبية عليها تحذير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الرجل الطويلة تدخل أول وتفتحها، عشان كذا ما يدخل إلا فيشة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "هذي الفيشة بدت في بريطانيا قبل ثمانين سنة. وتستخدمها بيوت من أيرلندا للسعودية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت فيشة ثلاثية بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "تحميك وهي في الجدار، وتفاجئ رجلك الحافية على الأرض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.1,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.1,
+   "cover": true
+  }
+ }
+}

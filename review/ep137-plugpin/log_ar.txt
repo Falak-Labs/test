@@ -1,0 +1,7 @@
+plugpin_ar_sa: 75.12s, 2253 frames
+cover out/plugpin_ar_sa/cover.png: ['فيشة ثلاثية'] (frame 0 of the video)
+video done in 409s
+audio done
+final out/plugpin_ar_sa/plugpin_ar_sa_final.mp4
+QA  duration 75.10s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2253
+QA sheet out/plugpin_ar_sa/qa_sheet.png
