@@ -1,0 +1,1123 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 66.184,
+ "words": 200,
+ "words_per_sec": 3.02,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.567,
+   "text": "A parachute has a hole in the top. It is there on purpose.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.061
+    },
+    {
+     "w": "parachute",
+     "start": 0.141,
+     "end": 0.621
+    },
+    {
+     "w": "has",
+     "start": 0.701,
+     "end": 0.781
+    },
+    {
+     "w": "a",
+     "start": 0.861,
+     "end": 0.941
+    },
+    {
+     "w": "hole",
+     "start": 1.021,
+     "end": 1.261
+    },
+    {
+     "w": "in",
+     "start": 1.301,
+     "end": 1.341
+    },
+    {
+     "w": "the",
+     "start": 1.421,
+     "end": 1.461
+    },
+    {
+     "w": "top.",
+     "start": 1.501,
+     "end": 1.901
+    },
+    {
+     "w": "It",
+     "start": 2.101,
+     "end": 2.181
+    },
+    {
+     "w": "is",
+     "start": 2.261,
+     "end": 2.341
+    },
+    {
+     "w": "there",
+     "start": 2.421,
+     "end": 2.661
+    },
+    {
+     "w": "on",
+     "start": 2.741,
+     "end": 2.821
+    },
+    {
+     "w": "purpose.",
+     "start": 2.901,
+     "end": 3.701
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.917,
+   "end": 7.34,
+   "text": "A parachute catches air. So why cut a hole in it?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.917,
+     "end": 4.016
+    },
+    {
+     "w": "parachute",
+     "start": 4.096,
+     "end": 4.576
+    },
+    {
+     "w": "catches",
+     "start": 4.656,
+     "end": 5.056
+    },
+    {
+     "w": "air.",
+     "start": 5.136,
+     "end": 5.587
+    },
+    {
+     "w": "So",
+     "start": 5.776,
+     "end": 6.016
+    },
+    {
+     "w": "why",
+     "start": 6.256,
+     "end": 6.416
+    },
+    {
+     "w": "cut",
+     "start": 6.496,
+     "end": 6.576
+    },
+    {
+     "w": "a",
+     "start": 6.656,
+     "end": 6.696
+    },
+    {
+     "w": "hole",
+     "start": 6.736,
+     "end": 6.976
+    },
+    {
+     "w": "in",
+     "start": 7.016,
+     "end": 7.056
+    },
+    {
+     "w": "it?",
+     "start": 7.136,
+     "end": 7.536
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.69,
+   "end": 14.853,
+   "text": "Trapped air spills out one edge, then the other, so the parachute swings. A hole lets it out the top, so it stays steady.",
+   "words": [
+    {
+     "w": "Trapped",
+     "start": 7.69,
+     "end": 8.01
+    },
+    {
+     "w": "air",
+     "start": 8.17,
+     "end": 8.33
+    },
+    {
+     "w": "spills",
+     "start": 8.49,
+     "end": 8.73
+    },
+    {
+     "w": "out",
+     "start": 8.81,
+     "end": 8.97
+    },
+    {
+     "w": "one",
+     "start": 9.05,
+     "end": 9.21
+    },
+    {
+     "w": "edge,",
+     "start": 9.29,
+     "end": 9.77
+    },
+    {
+     "w": "then",
+     "start": 9.85,
+     "end": 9.93
+    },
+    {
+     "w": "the",
+     "start": 10.01,
+     "end": 10.09
+    },
+    {
+     "w": "other,",
+     "start": 10.25,
+     "end": 10.57
+    },
+    {
+     "w": "so",
+     "start": 10.65,
+     "end": 10.73
+    },
+    {
+     "w": "the",
+     "start": 10.77,
+     "end": 10.81
+    },
+    {
+     "w": "parachute",
+     "start": 10.89,
+     "end": 11.37
+    },
+    {
+     "w": "swings.",
+     "start": 11.45,
+     "end": 12.08
+    },
+    {
+     "w": "A",
+     "start": 12.22,
+     "end": 12.3
+    },
+    {
+     "w": "hole",
+     "start": 12.38,
+     "end": 12.62
+    },
+    {
+     "w": "lets",
+     "start": 12.7,
+     "end": 12.78
+    },
+    {
+     "w": "it",
+     "start": 12.86,
+     "end": 12.9
+    },
+    {
+     "w": "out",
+     "start": 12.94,
+     "end": 13.02
+    },
+    {
+     "w": "the",
+     "start": 13.1,
+     "end": 13.18
+    },
+    {
+     "w": "top,",
+     "start": 13.26,
+     "end": 13.82
+    },
+    {
+     "w": "so",
+     "start": 13.86,
+     "end": 13.9
+    },
+    {
+     "w": "it",
+     "start": 13.98,
+     "end": 14.06
+    },
+    {
+     "w": "stays",
+     "start": 14.14,
+     "end": 14.38
+    },
+    {
+     "w": "steady.",
+     "start": 14.58,
+     "end": 15.02
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.203,
+   "end": 18.58,
+   "text": "But a hole lets air out. Won't the jumper fall faster?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.203,
+     "end": 15.363
+    },
+    {
+     "w": "a",
+     "start": 15.403,
+     "end": 15.443
+    },
+    {
+     "w": "hole",
+     "start": 15.603,
+     "end": 15.843
+    },
+    {
+     "w": "lets",
+     "start": 15.923,
+     "end": 16.163
+    },
+    {
+     "w": "air",
+     "start": 16.243,
+     "end": 16.483
+    },
+    {
+     "w": "out.",
+     "start": 16.603,
+     "end": 16.933
+    },
+    {
+     "w": "Won't",
+     "start": 17.013,
+     "end": 17.173
+    },
+    {
+     "w": "the",
+     "start": 17.213,
+     "end": 17.253
+    },
+    {
+     "w": "jumper",
+     "start": 17.333,
+     "end": 17.573
+    },
+    {
+     "w": "fall",
+     "start": 17.653,
+     "end": 17.893
+    },
+    {
+     "w": "faster?",
+     "start": 17.973,
+     "end": 18.773
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.93,
+   "end": 25.366,
+   "text": "Yes, if it is too big. So it stays small, half a metre across on cloth over ten metres wide.",
+   "words": [
+    {
+     "w": "Yes,",
+     "start": 18.93,
+     "end": 19.546
+    },
+    {
+     "w": "if",
+     "start": 19.626,
+     "end": 19.706
+    },
+    {
+     "w": "it",
+     "start": 19.746,
+     "end": 19.786
+    },
+    {
+     "w": "is",
+     "start": 19.866,
+     "end": 19.946
+    },
+    {
+     "w": "too",
+     "start": 20.066,
+     "end": 20.186
+    },
+    {
+     "w": "big.",
+     "start": 20.346,
+     "end": 20.63
+    },
+    {
+     "w": "So",
+     "start": 20.806,
+     "end": 20.886
+    },
+    {
+     "w": "it",
+     "start": 20.926,
+     "end": 20.966
+    },
+    {
+     "w": "stays",
+     "start": 21.046,
+     "end": 21.286
+    },
+    {
+     "w": "small,",
+     "start": 21.366,
+     "end": 22.006
+    },
+    {
+     "w": "half",
+     "start": 22.126,
+     "end": 22.246
+    },
+    {
+     "w": "a",
+     "start": 22.273,
+     "end": 22.299
+    },
+    {
+     "w": "metre",
+     "start": 22.326,
+     "end": 22.566
+    },
+    {
+     "w": "across",
+     "start": 22.646,
+     "end": 23.046
+    },
+    {
+     "w": "on",
+     "start": 23.126,
+     "end": 23.286
+    },
+    {
+     "w": "cloth",
+     "start": 23.366,
+     "end": 23.846
+    },
+    {
+     "w": "over",
+     "start": 23.926,
+     "end": 24.246
+    },
+    {
+     "w": "ten",
+     "start": 24.326,
+     "end": 24.406
+    },
+    {
+     "w": "metres",
+     "start": 24.486,
+     "end": 24.806
+    },
+    {
+     "w": "wide.",
+     "start": 24.886,
+     "end": 25.446
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.716,
+   "end": 29.243,
+   "text": "But the first rush of air hits hard. What softens it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.716,
+     "end": 25.838
+    },
+    {
+     "w": "the",
+     "start": 25.878,
+     "end": 25.918
+    },
+    {
+     "w": "first",
+     "start": 26.078,
+     "end": 26.318
+    },
+    {
+     "w": "rush",
+     "start": 26.398,
+     "end": 26.558
+    },
+    {
+     "w": "of",
+     "start": 26.638,
+     "end": 26.718
+    },
+    {
+     "w": "air",
+     "start": 26.798,
+     "end": 27.038
+    },
+    {
+     "w": "hits",
+     "start": 27.118,
+     "end": 27.358
+    },
+    {
+     "w": "hard.",
+     "start": 27.518,
+     "end": 28.126
+    },
+    {
+     "w": "What",
+     "start": 28.308,
+     "end": 28.468
+    },
+    {
+     "w": "softens",
+     "start": 28.548,
+     "end": 28.948
+    },
+    {
+     "w": "it?",
+     "start": 29.028,
+     "end": 29.428
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.593,
+   "end": 32.928,
+   "text": "The hole lets some air out then, so the jolt is softer.",
+   "words": [
+    {
+     "w": "The",
+     "start": 29.593,
+     "end": 29.744
+    },
+    {
+     "w": "hole",
+     "start": 29.864,
+     "end": 29.984
+    },
+    {
+     "w": "lets",
+     "start": 30.104,
+     "end": 30.224
+    },
+    {
+     "w": "some",
+     "start": 30.304,
+     "end": 30.384
+    },
+    {
+     "w": "air",
+     "start": 30.464,
+     "end": 30.624
+    },
+    {
+     "w": "out",
+     "start": 30.704,
+     "end": 30.864
+    },
+    {
+     "w": "then,",
+     "start": 30.944,
+     "end": 31.424
+    },
+    {
+     "w": "so",
+     "start": 31.544,
+     "end": 31.664
+    },
+    {
+     "w": "the",
+     "start": 31.744,
+     "end": 31.824
+    },
+    {
+     "w": "jolt",
+     "start": 31.904,
+     "end": 32.144
+    },
+    {
+     "w": "is",
+     "start": 32.224,
+     "end": 32.304
+    },
+    {
+     "w": "softer.",
+     "start": 32.384,
+     "end": 33.104
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.278,
+   "end": 36.124,
+   "text": "But you still have to land. How hard is that?",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.278,
+     "end": 33.396
+    },
+    {
+     "w": "you",
+     "start": 33.476,
+     "end": 33.556
+    },
+    {
+     "w": "still",
+     "start": 33.636,
+     "end": 33.876
+    },
+    {
+     "w": "have",
+     "start": 33.956,
+     "end": 34.036
+    },
+    {
+     "w": "to",
+     "start": 34.116,
+     "end": 34.196
+    },
+    {
+     "w": "land.",
+     "start": 34.356,
+     "end": 34.996
+    },
+    {
+     "w": "How",
+     "start": 35.156,
+     "end": 35.316
+    },
+    {
+     "w": "hard",
+     "start": 35.396,
+     "end": 35.556
+    },
+    {
+     "w": "is",
+     "start": 35.636,
+     "end": 35.796
+    },
+    {
+     "w": "that?",
+     "start": 35.916,
+     "end": 36.356
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 36.474,
+   "end": 41.615,
+   "text": "You come down six or seven metres a second, like jumping off a wall as high as a door.",
+   "words": [
+    {
+     "w": "You",
+     "start": 36.474,
+     "end": 36.616
+    },
+    {
+     "w": "come",
+     "start": 36.696,
+     "end": 36.776
+    },
+    {
+     "w": "down",
+     "start": 36.856,
+     "end": 37.016
+    },
+    {
+     "w": "six",
+     "start": 37.176,
+     "end": 37.416
+    },
+    {
+     "w": "or",
+     "start": 37.496,
+     "end": 37.576
+    },
+    {
+     "w": "seven",
+     "start": 37.696,
+     "end": 37.816
+    },
+    {
+     "w": "metres",
+     "start": 37.896,
+     "end": 38.216
+    },
+    {
+     "w": "a",
+     "start": 38.296,
+     "end": 38.376
+    },
+    {
+     "w": "second,",
+     "start": 38.456,
+     "end": 39.096
+    },
+    {
+     "w": "like",
+     "start": 39.216,
+     "end": 39.336
+    },
+    {
+     "w": "jumping",
+     "start": 39.456,
+     "end": 39.656
+    },
+    {
+     "w": "off",
+     "start": 39.736,
+     "end": 39.816
+    },
+    {
+     "w": "a",
+     "start": 39.896,
+     "end": 39.976
+    },
+    {
+     "w": "wall",
+     "start": 40.056,
+     "end": 40.296
+    },
+    {
+     "w": "as",
+     "start": 40.376,
+     "end": 40.456
+    },
+    {
+     "w": "high",
+     "start": 40.616,
+     "end": 40.776
+    },
+    {
+     "w": "as",
+     "start": 40.816,
+     "end": 40.856
+    },
+    {
+     "w": "a",
+     "start": 40.936,
+     "end": 41.096
+    },
+    {
+     "w": "door.",
+     "start": 41.296,
+     "end": 41.736
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 41.965,
+   "end": 46.543,
+   "text": "Follow along, because next we are building a fountain that dances to music.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 41.965,
+     "end": 42.208
+    },
+    {
+     "w": "along,",
+     "start": 42.288,
+     "end": 42.848
+    },
+    {
+     "w": "because",
+     "start": 43.008,
+     "end": 43.168
+    },
+    {
+     "w": "next",
+     "start": 43.248,
+     "end": 43.648
+    },
+    {
+     "w": "we",
+     "start": 43.808,
+     "end": 43.888
+    },
+    {
+     "w": "are",
+     "start": 43.968,
+     "end": 44.048
+    },
+    {
+     "w": "building",
+     "start": 44.168,
+     "end": 44.288
+    },
+    {
+     "w": "a",
+     "start": 44.368,
+     "end": 44.448
+    },
+    {
+     "w": "fountain",
+     "start": 44.528,
+     "end": 45.008
+    },
+    {
+     "w": "that",
+     "start": 45.128,
+     "end": 45.248
+    },
+    {
+     "w": "dances",
+     "start": 45.328,
+     "end": 45.728
+    },
+    {
+     "w": "to",
+     "start": 45.808,
+     "end": 45.888
+    },
+    {
+     "w": "music.",
+     "start": 45.968,
+     "end": 46.688
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.893,
+   "end": 50.75,
+   "text": "A wide cloth catches air and a small hole keeps you steady.",
+   "words": [
+    {
+     "w": "A",
+     "start": 46.893,
+     "end": 46.995
+    },
+    {
+     "w": "wide",
+     "start": 47.075,
+     "end": 47.315
+    },
+    {
+     "w": "cloth",
+     "start": 47.395,
+     "end": 47.795
+    },
+    {
+     "w": "catches",
+     "start": 47.875,
+     "end": 48.275
+    },
+    {
+     "w": "air",
+     "start": 48.355,
+     "end": 48.755
+    },
+    {
+     "w": "and",
+     "start": 48.835,
+     "end": 48.915
+    },
+    {
+     "w": "a",
+     "start": 48.955,
+     "end": 48.995
+    },
+    {
+     "w": "small",
+     "start": 49.075,
+     "end": 49.395
+    },
+    {
+     "w": "hole",
+     "start": 49.475,
+     "end": 49.795
+    },
+    {
+     "w": "keeps",
+     "start": 49.875,
+     "end": 50.115
+    },
+    {
+     "w": "you",
+     "start": 50.195,
+     "end": 50.275
+    },
+    {
+     "w": "steady.",
+     "start": 50.475,
+     "end": 50.915
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 51.1,
+   "end": 59.367,
+   "text": "Leonardo drew a pyramid parachute over 500 years ago. In 2000 a man floated down in a copy, then landed under a modern one.",
+   "words": [
+    {
+     "w": "Leonardo",
+     "start": 51.1,
+     "end": 51.633
+    },
+    {
+     "w": "drew",
+     "start": 51.713,
+     "end": 51.873
+    },
+    {
+     "w": "a",
+     "start": 51.953,
+     "end": 52.033
+    },
+    {
+     "w": "pyramid",
+     "start": 52.113,
+     "end": 52.433
+    },
+    {
+     "w": "parachute",
+     "start": 52.513,
+     "end": 52.993
+    },
+    {
+     "w": "over",
+     "start": 53.153,
+     "end": 53.313
+    },
+    {
+     "w": "500",
+     "start": 53.393,
+     "end": 53.633
+    },
+    {
+     "w": "years",
+     "start": 53.673,
+     "end": 54.193
+    },
+    {
+     "w": "ago.",
+     "start": 54.273,
+     "end": 54.763
+    },
+    {
+     "w": "In",
+     "start": 54.843,
+     "end": 54.923
+    },
+    {
+     "w": "2000",
+     "start": 55.003,
+     "end": 55.643
+    },
+    {
+     "w": "a",
+     "start": 55.803,
+     "end": 55.883
+    },
+    {
+     "w": "man",
+     "start": 55.963,
+     "end": 56.123
+    },
+    {
+     "w": "floated",
+     "start": 56.203,
+     "end": 56.523
+    },
+    {
+     "w": "down",
+     "start": 56.643,
+     "end": 56.763
+    },
+    {
+     "w": "in",
+     "start": 56.803,
+     "end": 56.843
+    },
+    {
+     "w": "a",
+     "start": 56.923,
+     "end": 57.003
+    },
+    {
+     "w": "copy,",
+     "start": 57.203,
+     "end": 57.643
+    },
+    {
+     "w": "then",
+     "start": 57.763,
+     "end": 57.883
+    },
+    {
+     "w": "landed",
+     "start": 58.003,
+     "end": 58.363
+    },
+    {
+     "w": "under",
+     "start": 58.483,
+     "end": 58.603
+    },
+    {
+     "w": "a",
+     "start": 58.643,
+     "end": 58.683
+    },
+    {
+     "w": "modern",
+     "start": 58.843,
+     "end": 59.003
+    },
+    {
+     "w": "one.",
+     "start": 59.083,
+     "end": 59.483
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 59.717,
+   "end": 62.595,
+   "text": "And congrats, you just built a parachute yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 59.717,
+     "end": 59.864
+    },
+    {
+     "w": "congrats,",
+     "start": 59.944,
+     "end": 60.744
+    },
+    {
+     "w": "you",
+     "start": 60.824,
+     "end": 60.904
+    },
+    {
+     "w": "just",
+     "start": 60.984,
+     "end": 61.144
+    },
+    {
+     "w": "built",
+     "start": 61.224,
+     "end": 61.304
+    },
+    {
+     "w": "a",
+     "start": 61.384,
+     "end": 61.464
+    },
+    {
+     "w": "parachute",
+     "start": 61.544,
+     "end": 61.944
+    },
+    {
+     "w": "yourself.",
+     "start": 62.024,
+     "end": 62.744
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 62.945,
+   "end": 66.184,
+   "text": "Nobody wants a bucket with a hole, but you want this one.",
+   "words": [
+    {
+     "w": "Nobody",
+     "start": 62.945,
+     "end": 63.345
+    },
+    {
+     "w": "wants",
+     "start": 63.385,
+     "end": 63.585
+    },
+    {
+     "w": "a",
+     "start": 63.638,
+     "end": 63.692
+    },
+    {
+     "w": "bucket",
+     "start": 63.745,
+     "end": 63.985
+    },
+    {
+     "w": "with",
+     "start": 64.065,
+     "end": 64.145
+    },
+    {
+     "w": "a",
+     "start": 64.185,
+     "end": 64.225
+    },
+    {
+     "w": "hole,",
+     "start": 64.305,
+     "end": 64.815
+    },
+    {
+     "w": "but",
+     "start": 64.895,
+     "end": 65.135
+    },
+    {
+     "w": "you",
+     "start": 65.295,
+     "end": 65.375
+    },
+    {
+     "w": "want",
+     "start": 65.455,
+     "end": 65.615
+    },
+    {
+     "w": "this",
+     "start": 65.735,
+     "end": 65.855
+    },
+    {
+     "w": "one.",
+     "start": 65.935,
+     "end": 66.415
+    }
+   ]
+  }
+ ]
+}
