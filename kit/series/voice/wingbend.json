@@ -1,0 +1,1133 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 67.658,
+ "words": 202,
+ "words_per_sec": 2.99,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.122,
+   "text": "Engineers bent an airplane wing up as high as a two-storey house.",
+   "words": [
+    {
+     "w": "Engineers",
+     "start": 0.0,
+     "end": 0.56
+    },
+    {
+     "w": "bent",
+     "start": 0.64,
+     "end": 0.8
+    },
+    {
+     "w": "an",
+     "start": 0.88,
+     "end": 0.96
+    },
+    {
+     "w": "airplane",
+     "start": 1.04,
+     "end": 1.44
+    },
+    {
+     "w": "wing",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "w": "up",
+     "start": 1.84,
+     "end": 2.0
+    },
+    {
+     "w": "as",
+     "start": 2.04,
+     "end": 2.08
+    },
+    {
+     "w": "high",
+     "start": 2.24,
+     "end": 2.48
+    },
+    {
+     "w": "as",
+     "start": 2.56,
+     "end": 2.64
+    },
+    {
+     "w": "a",
+     "start": 2.72,
+     "end": 2.8
+    },
+    {
+     "w": "two-storey",
+     "start": 2.88,
+     "end": 3.44
+    },
+    {
+     "w": "house.",
+     "start": 3.52,
+     "end": 4.24
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.472,
+   "end": 8.343,
+   "text": "Then it snapped. So why build a wing that bends?",
+   "words": [
+    {
+     "w": "Then",
+     "start": 4.472,
+     "end": 4.872
+    },
+    {
+     "w": "it",
+     "start": 5.112,
+     "end": 5.192
+    },
+    {
+     "w": "snapped.",
+     "start": 5.352,
+     "end": 5.982
+    },
+    {
+     "w": "So",
+     "start": 6.152,
+     "end": 6.392
+    },
+    {
+     "w": "why",
+     "start": 6.632,
+     "end": 6.792
+    },
+    {
+     "w": "build",
+     "start": 6.872,
+     "end": 7.032
+    },
+    {
+     "w": "a",
+     "start": 7.112,
+     "end": 7.192
+    },
+    {
+     "w": "wing",
+     "start": 7.272,
+     "end": 7.432
+    },
+    {
+     "w": "that",
+     "start": 7.512,
+     "end": 7.672
+    },
+    {
+     "w": "bends?",
+     "start": 7.752,
+     "end": 8.552
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.693,
+   "end": 14.768,
+   "text": "A wing works like a spring. It soaks up a gust and springs back, so your seat feels less of the bump.",
+   "words": [
+    {
+     "w": "A",
+     "start": 8.693,
+     "end": 8.794
+    },
+    {
+     "w": "wing",
+     "start": 8.874,
+     "end": 9.114
+    },
+    {
+     "w": "works",
+     "start": 9.194,
+     "end": 9.434
+    },
+    {
+     "w": "like",
+     "start": 9.514,
+     "end": 9.594
+    },
+    {
+     "w": "a",
+     "start": 9.634,
+     "end": 9.674
+    },
+    {
+     "w": "spring.",
+     "start": 9.754,
+     "end": 10.444
+    },
+    {
+     "w": "It",
+     "start": 10.524,
+     "end": 10.684
+    },
+    {
+     "w": "soaks",
+     "start": 10.724,
+     "end": 10.924
+    },
+    {
+     "w": "up",
+     "start": 11.004,
+     "end": 11.084
+    },
+    {
+     "w": "a",
+     "start": 11.124,
+     "end": 11.164
+    },
+    {
+     "w": "gust",
+     "start": 11.244,
+     "end": 11.644
+    },
+    {
+     "w": "and",
+     "start": 11.724,
+     "end": 11.804
+    },
+    {
+     "w": "springs",
+     "start": 11.884,
+     "end": 12.284
+    },
+    {
+     "w": "back,",
+     "start": 12.364,
+     "end": 12.844
+    },
+    {
+     "w": "so",
+     "start": 12.924,
+     "end": 13.004
+    },
+    {
+     "w": "your",
+     "start": 13.084,
+     "end": 13.244
+    },
+    {
+     "w": "seat",
+     "start": 13.404,
+     "end": 13.564
+    },
+    {
+     "w": "feels",
+     "start": 13.604,
+     "end": 13.884
+    },
+    {
+     "w": "less",
+     "start": 14.004,
+     "end": 14.124
+    },
+    {
+     "w": "of",
+     "start": 14.164,
+     "end": 14.204
+    },
+    {
+     "w": "the",
+     "start": 14.284,
+     "end": 14.364
+    },
+    {
+     "w": "bump.",
+     "start": 14.404,
+     "end": 14.924
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.118,
+   "end": 18.356,
+   "text": "But a spring can bend too far. How much is safe?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.118,
+     "end": 15.278
+    },
+    {
+     "w": "a",
+     "start": 15.318,
+     "end": 15.358
+    },
+    {
+     "w": "spring",
+     "start": 15.438,
+     "end": 15.758
+    },
+    {
+     "w": "can",
+     "start": 15.878,
+     "end": 15.998
+    },
+    {
+     "w": "bend",
+     "start": 16.078,
+     "end": 16.238
+    },
+    {
+     "w": "too",
+     "start": 16.318,
+     "end": 16.478
+    },
+    {
+     "w": "far.",
+     "start": 16.638,
+     "end": 17.278
+    },
+    {
+     "w": "How",
+     "start": 17.358,
+     "end": 17.438
+    },
+    {
+     "w": "much",
+     "start": 17.518,
+     "end": 17.598
+    },
+    {
+     "w": "is",
+     "start": 17.678,
+     "end": 17.838
+    },
+    {
+     "w": "safe?",
+     "start": 18.038,
+     "end": 18.558
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.706,
+   "end": 23.724,
+   "text": "A wing must hold one and a half times the worst load it will meet, for three seconds.",
+   "words": [
+    {
+     "w": "A",
+     "start": 18.706,
+     "end": 18.815
+    },
+    {
+     "w": "wing",
+     "start": 18.895,
+     "end": 19.135
+    },
+    {
+     "w": "must",
+     "start": 19.255,
+     "end": 19.375
+    },
+    {
+     "w": "hold",
+     "start": 19.455,
+     "end": 19.695
+    },
+    {
+     "w": "one",
+     "start": 19.855,
+     "end": 19.935
+    },
+    {
+     "w": "and",
+     "start": 20.015,
+     "end": 20.095
+    },
+    {
+     "w": "a",
+     "start": 20.135,
+     "end": 20.175
+    },
+    {
+     "w": "half",
+     "start": 20.295,
+     "end": 20.415
+    },
+    {
+     "w": "times",
+     "start": 20.495,
+     "end": 20.815
+    },
+    {
+     "w": "the",
+     "start": 20.895,
+     "end": 20.975
+    },
+    {
+     "w": "worst",
+     "start": 21.135,
+     "end": 21.375
+    },
+    {
+     "w": "load",
+     "start": 21.455,
+     "end": 21.695
+    },
+    {
+     "w": "it",
+     "start": 21.735,
+     "end": 21.775
+    },
+    {
+     "w": "will",
+     "start": 21.855,
+     "end": 21.935
+    },
+    {
+     "w": "meet,",
+     "start": 22.015,
+     "end": 22.465
+    },
+    {
+     "w": "for",
+     "start": 22.585,
+     "end": 22.705
+    },
+    {
+     "w": "three",
+     "start": 22.785,
+     "end": 22.945
+    },
+    {
+     "w": "seconds.",
+     "start": 23.105,
+     "end": 23.825
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.074,
+   "end": 27.869,
+   "text": "But nobody can fly into a storm that bad. How do you prove it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.074,
+     "end": 24.176
+    },
+    {
+     "w": "nobody",
+     "start": 24.336,
+     "end": 24.736
+    },
+    {
+     "w": "can",
+     "start": 24.856,
+     "end": 24.976
+    },
+    {
+     "w": "fly",
+     "start": 25.096,
+     "end": 25.216
+    },
+    {
+     "w": "into",
+     "start": 25.336,
+     "end": 25.456
+    },
+    {
+     "w": "a",
+     "start": 25.496,
+     "end": 25.536
+    },
+    {
+     "w": "storm",
+     "start": 25.616,
+     "end": 25.936
+    },
+    {
+     "w": "that",
+     "start": 26.016,
+     "end": 26.256
+    },
+    {
+     "w": "bad.",
+     "start": 26.336,
+     "end": 26.854
+    },
+    {
+     "w": "How",
+     "start": 26.996,
+     "end": 27.076
+    },
+    {
+     "w": "do",
+     "start": 27.156,
+     "end": 27.196
+    },
+    {
+     "w": "you",
+     "start": 27.236,
+     "end": 27.316
+    },
+    {
+     "w": "prove",
+     "start": 27.396,
+     "end": 27.636
+    },
+    {
+     "w": "it?",
+     "start": 27.716,
+     "end": 28.036
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.219,
+   "end": 31.72,
+   "text": "You bend a real wing in a giant rig until it breaks.",
+   "words": [
+    {
+     "w": "You",
+     "start": 28.219,
+     "end": 28.374
+    },
+    {
+     "w": "bend",
+     "start": 28.414,
+     "end": 28.614
+    },
+    {
+     "w": "a",
+     "start": 28.654,
+     "end": 28.694
+    },
+    {
+     "w": "real",
+     "start": 28.854,
+     "end": 29.094
+    },
+    {
+     "w": "wing",
+     "start": 29.174,
+     "end": 29.494
+    },
+    {
+     "w": "in",
+     "start": 29.574,
+     "end": 29.654
+    },
+    {
+     "w": "a",
+     "start": 29.694,
+     "end": 29.734
+    },
+    {
+     "w": "giant",
+     "start": 29.894,
+     "end": 30.214
+    },
+    {
+     "w": "rig",
+     "start": 30.294,
+     "end": 30.614
+    },
+    {
+     "w": "until",
+     "start": 30.694,
+     "end": 30.934
+    },
+    {
+     "w": "it",
+     "start": 31.014,
+     "end": 31.094
+    },
+    {
+     "w": "breaks.",
+     "start": 31.254,
+     "end": 31.894
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.07,
+   "end": 36.033,
+   "text": "But a wing can only break once. How do you know the answer first?",
+   "words": [
+    {
+     "w": "But",
+     "start": 32.07,
+     "end": 32.229
+    },
+    {
+     "w": "a",
+     "start": 32.269,
+     "end": 32.309
+    },
+    {
+     "w": "wing",
+     "start": 32.389,
+     "end": 32.709
+    },
+    {
+     "w": "can",
+     "start": 32.829,
+     "end": 32.949
+    },
+    {
+     "w": "only",
+     "start": 33.029,
+     "end": 33.189
+    },
+    {
+     "w": "break",
+     "start": 33.269,
+     "end": 33.589
+    },
+    {
+     "w": "once.",
+     "start": 33.669,
+     "end": 34.31
+    },
+    {
+     "w": "How",
+     "start": 34.449,
+     "end": 34.529
+    },
+    {
+     "w": "do",
+     "start": 34.609,
+     "end": 34.689
+    },
+    {
+     "w": "you",
+     "start": 34.729,
+     "end": 34.769
+    },
+    {
+     "w": "know",
+     "start": 34.849,
+     "end": 34.929
+    },
+    {
+     "w": "the",
+     "start": 34.969,
+     "end": 35.009
+    },
+    {
+     "w": "answer",
+     "start": 35.089,
+     "end": 35.409
+    },
+    {
+     "w": "first?",
+     "start": 35.489,
+     "end": 36.209
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 36.383,
+   "end": 43.003,
+   "text": "A computer predicts it. In 2006 a giant airliner's test wing broke within three percent of the target.",
+   "words": [
+    {
+     "w": "A",
+     "start": 36.383,
+     "end": 36.453
+    },
+    {
+     "w": "computer",
+     "start": 36.533,
+     "end": 36.933
+    },
+    {
+     "w": "predicts",
+     "start": 37.013,
+     "end": 37.333
+    },
+    {
+     "w": "it.",
+     "start": 37.413,
+     "end": 37.643
+    },
+    {
+     "w": "In",
+     "start": 37.793,
+     "end": 37.873
+    },
+    {
+     "w": "2006",
+     "start": 37.913,
+     "end": 38.753
+    },
+    {
+     "w": "a",
+     "start": 38.993,
+     "end": 39.073
+    },
+    {
+     "w": "giant",
+     "start": 39.233,
+     "end": 39.553
+    },
+    {
+     "w": "airliner's",
+     "start": 39.673,
+     "end": 40.193
+    },
+    {
+     "w": "test",
+     "start": 40.353,
+     "end": 40.513
+    },
+    {
+     "w": "wing",
+     "start": 40.633,
+     "end": 40.753
+    },
+    {
+     "w": "broke",
+     "start": 40.833,
+     "end": 41.073
+    },
+    {
+     "w": "within",
+     "start": 41.273,
+     "end": 41.473
+    },
+    {
+     "w": "three",
+     "start": 41.553,
+     "end": 41.713
+    },
+    {
+     "w": "percent",
+     "start": 41.873,
+     "end": 42.273
+    },
+    {
+     "w": "of",
+     "start": 42.353,
+     "end": 42.433
+    },
+    {
+     "w": "the",
+     "start": 42.473,
+     "end": 42.513
+    },
+    {
+     "w": "target.",
+     "start": 42.593,
+     "end": 43.233
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 43.353,
+   "end": 48.219,
+   "text": "Follow along, because next we are building a tube that puts stripes in toothpaste.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 43.353,
+     "end": 43.648
+    },
+    {
+     "w": "along,",
+     "start": 43.888,
+     "end": 44.288
+    },
+    {
+     "w": "because",
+     "start": 44.448,
+     "end": 44.608
+    },
+    {
+     "w": "next",
+     "start": 44.688,
+     "end": 45.088
+    },
+    {
+     "w": "we",
+     "start": 45.168,
+     "end": 45.248
+    },
+    {
+     "w": "are",
+     "start": 45.328,
+     "end": 45.408
+    },
+    {
+     "w": "building",
+     "start": 45.528,
+     "end": 45.648
+    },
+    {
+     "w": "a",
+     "start": 45.728,
+     "end": 45.808
+    },
+    {
+     "w": "tube",
+     "start": 45.888,
+     "end": 46.208
+    },
+    {
+     "w": "that",
+     "start": 46.288,
+     "end": 46.368
+    },
+    {
+     "w": "puts",
+     "start": 46.448,
+     "end": 46.688
+    },
+    {
+     "w": "stripes",
+     "start": 46.888,
+     "end": 47.248
+    },
+    {
+     "w": "in",
+     "start": 47.328,
+     "end": 47.408
+    },
+    {
+     "w": "toothpaste.",
+     "start": 47.488,
+     "end": 48.368
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.569,
+   "end": 53.825,
+   "text": "A wing bends like a spring to soak up bumps, and tests show it will not break.",
+   "words": [
+    {
+     "w": "A",
+     "start": 48.569,
+     "end": 48.697
+    },
+    {
+     "w": "wing",
+     "start": 48.857,
+     "end": 49.017
+    },
+    {
+     "w": "bends",
+     "start": 49.097,
+     "end": 49.417
+    },
+    {
+     "w": "like",
+     "start": 49.497,
+     "end": 49.577
+    },
+    {
+     "w": "a",
+     "start": 49.657,
+     "end": 49.737
+    },
+    {
+     "w": "spring",
+     "start": 49.977,
+     "end": 50.217
+    },
+    {
+     "w": "to",
+     "start": 50.297,
+     "end": 50.377
+    },
+    {
+     "w": "soak",
+     "start": 50.457,
+     "end": 50.617
+    },
+    {
+     "w": "up",
+     "start": 50.697,
+     "end": 50.857
+    },
+    {
+     "w": "bumps,",
+     "start": 50.897,
+     "end": 51.497
+    },
+    {
+     "w": "and",
+     "start": 51.617,
+     "end": 51.737
+    },
+    {
+     "w": "tests",
+     "start": 51.897,
+     "end": 52.297
+    },
+    {
+     "w": "show",
+     "start": 52.457,
+     "end": 52.617
+    },
+    {
+     "w": "it",
+     "start": 52.697,
+     "end": 52.857
+    },
+    {
+     "w": "will",
+     "start": 52.977,
+     "end": 53.097
+    },
+    {
+     "w": "not",
+     "start": 53.217,
+     "end": 53.337
+    },
+    {
+     "w": "break.",
+     "start": 53.417,
+     "end": 53.977
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.175,
+   "end": 59.978,
+   "text": "That wing rose 7.4 metres. It broke at almost one and a half times the worst load.",
+   "words": [
+    {
+     "w": "That",
+     "start": 54.175,
+     "end": 54.415
+    },
+    {
+     "w": "wing",
+     "start": 54.495,
+     "end": 54.735
+    },
+    {
+     "w": "rose",
+     "start": 54.815,
+     "end": 55.135
+    },
+    {
+     "w": "7.4",
+     "start": 55.255,
+     "end": 55.935
+    },
+    {
+     "w": "metres.",
+     "start": 56.095,
+     "end": 56.835
+    },
+    {
+     "w": "It",
+     "start": 56.915,
+     "end": 56.995
+    },
+    {
+     "w": "broke",
+     "start": 57.035,
+     "end": 57.235
+    },
+    {
+     "w": "at",
+     "start": 57.315,
+     "end": 57.395
+    },
+    {
+     "w": "almost",
+     "start": 57.595,
+     "end": 57.795
+    },
+    {
+     "w": "one",
+     "start": 57.875,
+     "end": 57.955
+    },
+    {
+     "w": "and",
+     "start": 58.035,
+     "end": 58.115
+    },
+    {
+     "w": "a",
+     "start": 58.195,
+     "end": 58.275
+    },
+    {
+     "w": "half",
+     "start": 58.395,
+     "end": 58.515
+    },
+    {
+     "w": "times",
+     "start": 58.595,
+     "end": 58.995
+    },
+    {
+     "w": "the",
+     "start": 59.075,
+     "end": 59.155
+    },
+    {
+     "w": "worst",
+     "start": 59.235,
+     "end": 59.475
+    },
+    {
+     "w": "load.",
+     "start": 59.555,
+     "end": 60.115
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 60.328,
+   "end": 63.615,
+   "text": "And congrats, you just built an airplane wing yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 60.328,
+     "end": 60.488
+    },
+    {
+     "w": "congrats,",
+     "start": 60.568,
+     "end": 61.448
+    },
+    {
+     "w": "you",
+     "start": 61.528,
+     "end": 61.608
+    },
+    {
+     "w": "just",
+     "start": 61.688,
+     "end": 61.848
+    },
+    {
+     "w": "built",
+     "start": 61.928,
+     "end": 62.008
+    },
+    {
+     "w": "an",
+     "start": 62.088,
+     "end": 62.168
+    },
+    {
+     "w": "airplane",
+     "start": 62.248,
+     "end": 62.648
+    },
+    {
+     "w": "wing",
+     "start": 62.728,
+     "end": 62.888
+    },
+    {
+     "w": "yourself.",
+     "start": 63.008,
+     "end": 63.688
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 63.965,
+   "end": 67.658,
+   "text": "It waves at you on a bumpy flight, and that is a good sign.",
+   "words": [
+    {
+     "w": "It",
+     "start": 63.965,
+     "end": 64.1
+    },
+    {
+     "w": "waves",
+     "start": 64.18,
+     "end": 64.42
+    },
+    {
+     "w": "at",
+     "start": 64.5,
+     "end": 64.58
+    },
+    {
+     "w": "you",
+     "start": 64.66,
+     "end": 64.74
+    },
+    {
+     "w": "on",
+     "start": 64.78,
+     "end": 64.82
+    },
+    {
+     "w": "a",
+     "start": 64.9,
+     "end": 64.94
+    },
+    {
+     "w": "bumpy",
+     "start": 64.98,
+     "end": 65.3
+    },
+    {
+     "w": "flight,",
+     "start": 65.38,
+     "end": 65.95
+    },
+    {
+     "w": "and",
+     "start": 66.07,
+     "end": 66.19
+    },
+    {
+     "w": "that",
+     "start": 66.27,
+     "end": 66.59
+    },
+    {
+     "w": "is",
+     "start": 66.67,
+     "end": 66.75
+    },
+    {
+     "w": "a",
+     "start": 66.83,
+     "end": 66.91
+    },
+    {
+     "w": "good",
+     "start": 66.99,
+     "end": 67.15
+    },
+    {
+     "w": "sign.",
+     "start": 67.23,
+     "end": 67.87
+    }
+   ]
+  }
+ ]
+}
