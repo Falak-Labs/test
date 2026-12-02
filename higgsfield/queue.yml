@@ -271,6 +271,22 @@
 #    chandra.si.edu and chandra.harvard.edu (302), engineerfix.com (SERVER_ERROR), dodgegarage.com (302), the CarAdvice "how hot" page, Wikipedia Carlisle_&_Finch. Trend
 #    notes: Metricool's TikTok Study 2026 (vendor data; use the body's "saturated landscape" line, not the meta description's) and Coverr's free-footage blog (a vendor
 #    page; read Pexels' own licence before relying on it). No video job, no stills, no new pair (point 3).
+# 28) Dec 2 10:08 entry (run 203, cloud, no Chrome again): nine more everyday builds went into ideas.md, all at zero as builds in the repo (grep 09:50 to 09:58 PT,
+#    ideas.md, LINEUP.md, episodes.yml, queue.yml and the file names): the snowplow (a wedge cannot move a deep drift, so a rotary plow throws the snow out of a chute; a
+#    carbide edge stays sharp longer; the rotary's inventor and the start year of Frink's bus plow conflict between pages, so script neither), roof ice dams (the house's
+#    heat melts the snow and the cold eave refreezes the water; seal the ceiling, insulate, keep a 2-inch air channel under the roof; a heat cable makes a new dam just
+#    above it; give no R-values and no word about being on the roof), snow chains (Harry D. Weed, 1904; the chain web is held on by the air in the tire; the speed limits
+#    differ by page, give none), London's Great Stink and its sewers (July and August 1858; sewers sloping 2 feet a mile; the Abbey Mills pumps lift it 36 feet; give no
+#    cost, no length and NO death or illness figure), indigo and blue jeans (the dye will not dissolve, so it is reduced to a form that turns blue in the air; "yellow" is
+#    on two of the three pages, the Leuco dye page says "colorless"), the photo booth (a coin, a camera and a strip with no operator inside; the debut year and the minutes
+#    conflict between pages; Time 1927 says only "direct upon sensitized paper", so the chemistry is a gap), the nail clipper (two levers stacked: the output of one is the
+#    input of the next; "Fogerty invented it" is not on the page) and, as one-offs outside the Nov 29 TOPICS rule, the violin bow (the same stick-slip as the chalk build;
+#    rosin makes static friction high and sliding friction very low) and the brinicle (cold brine under sea ice builds a hollow tube downward; "finger of death" is only in
+#    reference titles). All nine hook lines were graded with kit/tools/check_hook.py: 13 to 16 words, grades 3.1 to 6.1, none over the 7.0 limit. Quote check by SendMessage
+#    again (190 strings, no re-fetch, 20 text edits). Pages that could not be read (do not retry): PennDOT's snowplow article (302 to pa.gov/agencies/penndot),
+#    content.time.com's 1927 Photomaton address (302) and time.com/archive/6697779/science-1927-photomaton/ (the helper's fetch was refused twice); the same Time item at
+#    time.com/archive/6656205/science-photomaton/ opened. Trend notes: nothing new (the 2026 Year in Search, Pinterest Predicts 2027 and Year on TikTok are still not
+#    live). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
