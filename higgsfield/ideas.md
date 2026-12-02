@@ -15556,3 +15556,282 @@ as the helpers returned them, Wikipedia pages show no edit date)
   toothbrush, autocorrect, two-factor codes, screen refresh rate, ZIP files, video buffering, "recommendation algorithm"
   (why the app shows what you like); one hit each in ideas.md and none in LINEUP.md: fire extinguisher, chip-and-PIN
   (EMV), hair dryer, solar panel, autofocus.
+
+## 2026-12-01 18:02 PT (hourly runner, cloud run)
+
+New only (12 web-fetch agent reports on this run's own search results: 22 pages tried, 20 read, three of them only in
+part (Swfte's list, and the reference-list tails of Wikipedia's Adaptive bitrate streaming and Roomba pages); the 2 that
+failed with "client_error" and were not retried are almcorp.com's Instagram Reels design update and Cyberlink's
+public-domain video list; 20 searches). No Chrome tools again (the 187th run: ToolSearch by the eight exact Claude in
+Chrome names, by enable__mcp__claude-in-chrome and browser_repl, and by the keywords "chrome browser tabs navigate"
+found none); nothing generated; read-only Higgsfield call: balance 12.49 credits (plan plus, unchanged). Dropped because
+already here: Girlsmas, themed trees and the "Day N" advent idea (15:57 entry), the zombie series and the Kung Fu
+Fighting bottle stack (lines 7482-7484), "A Random Day In..." (360), Spotify Wrapped having no date (7628), Swfte's free
+tiers (6356), the YouTube inauthentic-content policy (579) and the names Pexels, Pixabay, Mixkit, Coverr, Freepik,
+Videezy, Vecteezy, Envato, Artlist, Adobe Stock and Storyblocks. This hour's searches for YouTube Recap, Year in Search
+and Pinterest Predicts returned only the 2025 pages (YouTube Recap launched Dec 2 2025 and Year in Search came Dec 4
+2025, by TechCrunch's URL dates; the Pinterest pages are Predicts 2026), so no year-end page has a 2026 date yet. Stale,
+skipped: FluxNote's science list is dated Mar 4 2026.
+
+Trends and platform changes (new only)
+- TikTok's own page on AI-generated content (support.tiktok.com, no date on the page) answers the 17:00 entry's open
+  question only in part: does a cartoon with a computer voice need the label? A helper read the whole page (about 6,700
+  characters). "Realistic" is never defined; there is no exemption for cartoon, fantasy or clearly unrealistic content
+  and no list of examples that need no label; text-to-speech, AI narrators and AI music are not named. What it says:
+  creators must "label all AI-generated content that contains realistic images, audio, and video" and "we encourage
+  creators to label content that has been either completely generated or significantly edited by AI"; its definition of
+  AI-generated content takes in "depictions created in a particular artistic style (e.g. painting, cartoons, and anime)"
+  (a scope line, not an exemption); its examples: "Entirely AI-generated videos or images of real or fictional people,
+  places, and events" and "Video featuring a real person speaking, whose image, voice, and/or words are altered or
+  modified by AI"; "if you made your AI-generated content using only TikTok effects, you may not need to label it" [S
+  for the rest of that sentence]; minor corrections or enhancements are outside "significantly edited" [S]. How to
+  label: Add post +, upload, Next, More options, "turn on the AI-generated content setting" (photo posts: Post
+  settings). Reach: the label "won't affect the distribution of your video as long as it doesn't violate our Community
+  Guidelines"; labelling unaltered content "is a violation of our Terms of Service and may result in the removal of
+  content". Auto-labels come from TikTok's AI effects or "Content Credentials attached, a technology from the Coalition
+  for Content Provenance and Authenticity (C2PA)", and "you won't be able to remove the label from your post". Ours,
+  untested: our pictures are drawings, but Miles and Mansour are realistic-sounding computer voices, which the page's
+  "realistic ... audio" may cover, and by the page's own words the label costs no reach, so switch it on for every build
+  (the penalty named is for labelling content that has no AI in it). Not read: the Community Guidelines page on
+  realistic AI content and the "prohibited" page this one links to; they may define "realistic" (next run). [TikTok
+  support](https://support.tiktok.com/en/using-tiktok/creating-videos/ai-generated-content)
+- NewEngen, "TikTok Trends: December 2026 | Updated Weekly" (header "12.01.26", "Last updated: December 1, 2026",
+  "Updated every Monday"; Shayla Crowder). Twelve trends; new to these notes: "Tries to Act Nonchalant" Throwback (Mozzy
+  and Iamsu!'s "Famous (I'm the One)"), Gossip Girl Thanksgiving (Jason Derulo's "Whatcha Say"), "My Moon My Man" Soft
+  Launch (Finneas's cover of Feist's song), Mariah's "It's Time" ("The audio features Mariah's voice, so business
+  accounts should check availability in-app."), Chipmunks Dance (a sped-up "You Spin Me Round" mashup, groups of three),
+  "Paid Me No Mind" Overthinking, Go, Go, Go (a frantic "go" audio) and Kylie Jenner's Runway Hip Pop (JADE's "Angel of
+  My Dreams"). Nothing on science, engineering or 3D. The one animated format is the zombie-outbreak series (here),
+  whose advice is "Narrate it as a voiceover over simple animation or illustrations, and end each part with a question
+  or cliffhanger that invites comments." and to "label AI-generated visuals with TikTok's AI-generated content setting".
+  Its sounds list is MusicMaestro's chart "for the week of November 6 to November 12" (stale). Brand rule on the page:
+  "Not every trending TikTok sound is cleared for commercial use. Check TikTok's Commercial Music Library before using
+  copyrighted audio in branded content." [NewEngen, TikTok trends](https://newengen.com/insights/tiktok-trends/)
+- NewEngen, "Christmas Social Media Trends 2026: TikTok & Instagram" (header "11.19.26", "Last updated: November 19,
+  2026", so a November page): twelve Christmas trends, among them "Christmas on TikTok and Instagram now starts on
+  November 1", advent-calendar value checks (the SKIMS accessories calendar "launched on October 29 at $148 with twelve
+  small accessories"; SKIMS "responded by offering buyers a refund or store credit") and hauls that "arrive December 25"
+  ("Plan content for December 26 and after"). Nothing on science or 3D explainers; the only length rule is "keep the
+  video under 15 seconds" (for the transitions). Step formats that carry over (applying them to a build is ours): "Open
+  one door at a time on camera and name the item" and "Film the process in close-up with text for the key steps. End on
+  a clean final shot of the finished item." Sounds: Christmas classics (Andy Williams, Brenda Lee, Dean Martin, Bing
+  Crosby ...) with "Many of these tracks are commercial recordings. Business accounts are generally limited to TikTok's
+  Commercial Music Library for organic posts and ads." [NewEngen,
+  Christmas](https://newengen.com/insights/christmas-tiktok-instagram-trends/)
+- Tokchart's weekly worldwide chart, "Trending TikTok Songs This Week (30 November 2026)" ("Updated 30 November 2026";
+  the search listed it as Dec 1; ten of the top 20 are free): 1 "All I Want for Christmas Is You" (Mariah Carey, +28,698
+  videos a day, +9.0% in 7 days), 2 "Bonito" (Thiago Navarro Music, +33,631, +83.7%), 3 "Last Christmas" (Wham!, +7,452,
+  +57.1%), 4 "Rechazame" (Prince Royce), 5 "Dilruba Dilnasheen" (Siddhant Kaushal, Rito Riba), 6 "Mooo!" (Doja Cat,
+  +57.5%), 7 "Resenha dos Amigos 2.0" (Arapuca Hits), 8 "BbY WOW" (Rusowsky, KAROL G, Judeline, +48,353 a day), 9
+  "Olimpo" (Neton Vega, Fuerza Regida), 10 "Dame Hombro" (Kevin Wai, Bulin 47, Breyco En Producidera). No
+  Arabic-language song in the visible ten (the Nov 27 "Ghazali" note is at line 5310). The home page's audio chart (Dec
+  1, 05:01 UTC) is led by "boom clap" (Charli xcx, 106,346 videos a day, +27.0%). Neither page says anything on music
+  licensing, and its "About to blow up" list hides every title as "Hidden audio" (6 of 50 visible; 90-day growth +85% to
+  +584%), so the free pages cannot name the next sound. [Tokchart](https://tokchart.com/tiktok-trending-songs),
+  [Tokchart home](https://tokchart.com/)
+- CapCut's 2026 changes, from Pixflow's changelog "What's New in CapCut 2026: Every Major Feature Update Explained"
+  (published 2026-09-27, modified 2026-10-21; affiliate-supported; it cites CapCut help pages and PCMag, which the
+  helper did not open). Seedance 2.5 and Seedream 5.0 Pro came into CapCut on Jul 31 ("Clips up to 30 seconds, double
+  the 2.0 ceiling", desktop and web) but they cost credits, so this is no free road back to Seedance: the page, citing
+  PCMag, puts an 8-second VEO 3 generation at around 416 credits and says Seedance 2.5 costs more [S]; Pro has 1,200 AI
+  credits a cycle since Apr 8 (from 550), an Ultra tier sits above it since about Jun 22 ("$79", unverified), and
+  "credits only work on desktop and web". The free account keeps the timeline, trimming, keyframes, speed, background
+  removal and a template library, and lacks the AI toolset, many effects, fonts, transitions and soundtracks, and
+  watermark-free export when a project uses Pro-tagged assets [S]. Also: Director Mode (Jun 28; character, scene and
+  prop continuity for AI short dramas), EditPilot (Sep 11; a PC "first-pass editor" that trims, removes filler words and
+  pauses, reorders scenes [S]) and Design Studio's infinite canvas (Aug 14; "remains free on the web"). CapCut puts
+  "invisible watermarks, C2PA Content Credentials, and visible AI labels" on what it generates (the page's words), which
+  could make TikTok auto-label an upload (if the credentials survive the export) and, by TikTok's page above, the label
+  then cannot be removed. [Pixflow](https://pixflow.net/blog/capcut-2026-update/)
+- FluxNote, "Viral Science Shorts Ideas [2026]: 45+ STEM Topics" (a vendor guide, "Updated Mar 4, 2026"; 30 items
+  although the title says 45+; none of its figures has a source). The items are lab demos (oobleck on a speaker,
+  ferrofluid, elephant toothpaste, dry ice, slime mold, the Cave of Crystals ...), none about engineering or how
+  everyday things work. Its hook lines: "You have seen this a thousand times and never thought about why." (our
+  everyday-topic angle), "[Time-lapse of process], [X hours/days/years] in 60 seconds." and "This breaks the laws of
+  physics (or does it?)." Its claims, all unsourced: "show the surprising result in the first 3 seconds before any
+  explanation", "45-75 seconds is optimal", "science Shorts with 70%+ completion rate are primed for algorithmic push",
+  "Post 4-5 per week and track completion rate". Our 65-70 s builds already sit inside its 45-75 s.
+  [FluxNote](https://fluxnote.io/guides/viral-science-youtube-shorts-ideas-2026)
+
+Free footage and pictures (new only)
+- Stock-footage lists read this hour: FreeConvert, "Best Stock Video Sites for Free Footage (2026)" (published
+  2026-06-16); Vecteezy, "9 Best Free Stock Video Websites" (published 2026-01-17, modified 2026-04-14); Uppbeat, "The 7
+  Best Stock Video Sites for Creators in 2026" (Sep 10 2026). Almost every name is here already. New: Pikwizard
+  (Vecteezy: "more than one million free stock photos and videos"; free content "under a CC0 or proprietary Pikwizard
+  license, premium content from Adobe Stock is mixed in the search results", so check each clip's licence); Uppbeat's
+  stock video, "three free downloads which get topped up every single month", 1080p for creators and 4K on Pro and
+  Business, "licensed for use across all social platforms, including YouTube" and "Every asset on Uppbeat is human-made
+  and fully rights-cleared" (line 6966 had Uppbeat only as "here already or paid"); Vecteezy's "AI Generated" filter
+  ("Only AI Videos, Non-AI Videos, or All") and "Videos containing brand logos or trademarks are clearly marked for
+  editorial use only"; Mixkit's "Mixkit Free License (commercial use permitted, no resale)" (FreeConvert). CONFLICT on
+  Coverr: FreeConvert says "All downloads are free under CC0"; Vecteezy says "Free license requires attribution", "Some
+  of the free videos are AI-generated" and "1,000 AI video generation credits" for free users (the credits match line
+  2872). Coverr's own commercial-use page (line 34) stands: read it again before relying on either list.
+  [FreeConvert](https://www.freeconvert.com/blog/best-stock-video-sites/),
+  [Vecteezy](https://www.vecteezy.com/blog/video/best-free-stock-video-websites),
+  [Uppbeat](https://uppbeat.io/blog/best-stock-video-sites)
+- Sogni, a free image generator ("Generate images with 160+ open-source AI models, free online"; the page is undated and
+  promotional, and says "See the full catalog of 173 models" elsewhere). The free part is small: "Free monthly Spark and
+  Supernet rendering up to 1MP on every account" (about 1024 x 1024; our video frame is 1080 x 1920), "A free 3-day
+  trial unlocks your monthly Spark", and "credit-free fair-use rendering" from $20/mo. Licence: "Many models on Sogni,
+  including Z-Image Turbo and Chroma, are Apache-2.0 licensed and permit commercial use of what you create." and
+  "Licensing varies by model, so check the license note on each model's page and Sogni's terms for your use case."
+  Models named: Krea 2 Turbo, Z-Image Turbo, Qwen Image, Chroma, FLUX 3 Image Klein, Qwen Image 2512, Dark Beast Krea 2
+  v3, FLUX.1 [schnell], Chroma1-HD. Not needed while Higgsfield's 2K pictures stay unlimited to Jan 13 2027.
+  [Sogni](https://www.sogni.ai/ai-image-generator)
+- Swfte's May 6 2026 list of free AI video tools (here at 6356): new numbers only, all unchecked and older than the Nov
+  16 pages that say no free cloud tier gives clear commercial rights. "Veo 3 Free": "3 generations per 24 hours", "8
+  seconds at 1080p", "watermark-free" ("Google opened a free Veo 3 tier inside the Gemini app in March 2026"); "Sora
+  Free": "150 credits on signup, 50 credits refilled weekly", a 5-second 720p clip costs 25 credits, "small Sora corner
+  mark"; its Kling line ("6 generations per day") is contradicted by the Nov 16 pages quoted at line 161 ("no longer
+  advertises daily credits"); the page also contradicts itself on Luma (listed among tools with "full commercial
+  rights", yet its entry says "with watermark"). Only the first five entries were read word for word, the rest is a
+  summary [S]. [Swfte](https://www.swfte.com/blog/best-free-ai-video-generators-2026)
+
+Builds (everyday topics for v4's TOPICS rule; no hit in these notes, LINEUP.md or episodes.yml, grep 17:53 PT)
+- Two-factor codes, "How does the 6-digit code on your phone work?" (phones, accounts). Wikipedia, Time-based one-time
+  password (7,259 characters) and HMAC-based one-time password (15,765), both read whole. TOTP "generates a one-time
+  password (OTP) using the current time as a source of uniqueness." and "uses the HOTP algorithm, replacing the counter
+  with a non-decreasing value based on the current time." Defaults: a time step "(default is 30 seconds)", 6 digits
+  ("the number of digits (which defaults to 6)"), a hash that "defaults to SHA1", counting from Unix time 0. "TOTP
+  credentials are also based on a shared secret known to both the client and the server." Setup: "At setup time, a
+  client and server share a secret and other initialization settings." and "Some implementations of TOTP for smartphones
+  allow users to scan QR codes to add HOTP and TOTP tokens to their authenticator apps." (the secret is "encoded as RFC
+  4648 Base32, with padding omitted."). Dates: HOTP "was published as an informational IETF RFC 4226 in December 2005";
+  "In 2008, OATH submitted a draft version of the specification to the IETF."; "In May 2011, TOTP officially became RFC
+  6238." Limits the pages name: "users must enter TOTP codes into an authentication page, which creates the potential
+  for phishing attacks."; "due to the short window in which TOTP codes are valid, attackers must proxy the credentials
+  in real time."; the shared secret means "multiple locations from which a secret can be stolen" ("a particular problem
+  if the attacker breaches a large authentication database"); clock: "Some authenticators allow values that should have
+  been generated before or after the current time in order to account for slight clock skews, network latency and user
+  delays." (no number of steps given); NIST, as the HOTP page cites it (SP 800-63B-4, July 2025): one-time password
+  authenticators "are not considered sufficient on their own to reach the highest level, AAL3, since they are not
+  resistant to verifier impersonation attacks." Not on the pages: text-message codes and SIM swaps, passkeys, Google
+  Authenticator's history (only a 2018 reference), any adoption figure, a drift tolerance in steps; a script needs one
+  more source for "why app codes beat text-message codes". Build use (ours): hook "Your phone and a website have never
+  spoken, and still they pick the same six numbers."; fix 1, one secret is shared once at setup (the QR code) and every
+  later code is worked out on both sides, so nothing secret is sent at login; break 2, a password alone can be copied;
+  fix 2, a second thing you have: a code made from the secret and the clock, new every 30 seconds; break 3, a fake site
+  can ask for the code and pass it on at once, and a breach of the website's database can leak the secrets; fix 3 and
+  break 4 need a source (passkeys; text-message codes and SIM swaps); stat, 30 seconds and 6 digits, standard since May
+  2011 (RFC 6238); everyday comparison: two friends with the same recipe and the same kitchen clock who always cook the
+  same dish at the same minute. [Wikipedia, TOTP](https://en.wikipedia.org/wiki/Time-based_one-time_password),
+  [Wikipedia, HOTP](https://en.wikipedia.org/wiki/HMAC-based_one-time_password)
+- Turbocharger, "How does a small engine get big-engine power?" (cars). Wikipedia, Turbocharger and Wastegate, both read
+  whole. A "forced induction device that compresses the intake air, forcing more air into the engine" for "more power
+  for a given displacement"; "a turbocharger is powered by the kinetic energy of the engine's exhaust gases"; the
+  turbine "uses a series of blades to convert kinetic energy from the flow of exhaust gases to mechanical energy of a
+  rotating shaft", a shaft joins it to the compressor, which "draws in outside air through the engine's intake system,
+  pressurizes it"; "the turbine itself can spin at speeds of up to 250,000 rpm". Intercooler: "a radiator used to cool
+  the intake air after it has been pressurized by the turbocharger" (the page does not say why that helps). Wastegate:
+  "A wastegate is a valve that controls the flow of exhaust gases to the turbine wheel", used "to regulate the maximum
+  boost pressure in turbocharger systems, to protect the engine and turbocharger"; the internal kind "uses a bypass
+  valve/flapper which allows excess exhaust pressure to bypass the turbine"; a fault is "boost creep, an uncontrolled
+  boost rise"; a blow-off valve is "to prevent compressor stall when the throttle is closed". Turbo lag: "the delay that
+  occurs between pressing the throttle and the turbocharger spooling up to provide boost pressure"; fixes the page
+  lists: twin-scroll, variable geometry (adjustable vanes) and an "electrically-assisted turbocharger" [S for the
+  descriptions], "Using multiple turbochargers sequentially or in parallel", "Using an antilag system". History: "The
+  1905 patent by Alfred Büchi" (a Swiss engineer at Sulzer) is "often considered the birth of the turbocharger"; a first
+  aircraft prototype in 1915 "was not reliable and did not reach production"; a 1917 NACA test with the Liberty L-12 at
+  Pikes Peak ran "up to 4,250 m (13,944 ft)"; first commercial use June 1924 (a VT402 from Brown, Boveri & Cie delivered
+  to SLM in Winterthur); the B-17 in 1938; "The first turbocharged cars" were the "Chevrolet Corvair Monza and the
+  Oldsmobile Jetfire, both introduced in 1962" (the page does not say "first production road car"); the 1968
+  Indianapolis 500 was "the first recorded and large scale race to be won using a turbocharged engine"; wide use in cars
+  from the 1980s "to increase the performance of smaller displacement engines". Numbers: "In Europe 67% of all vehicles
+  were turbocharged in 2014"; "In 2017, 27% of vehicles sold in the US were turbocharged". Downsides: "Turbocharger
+  failures and resultant high exhaust temperatures are among the many causes of car fires"; seal failure sends "oil to
+  leak into the exhaust system, often causing blue-gray smoke"; "turbochargers place exhaust back pressure on engines,
+  increasing pumping losses". Not on the pages: boost pressure and temperature figures, fuel-economy gains, cost, why
+  the intercooler matters (hot compressed air), the word "downsizing". Build use (ours): hook "A car throws its exhaust
+  away, and a turbo catches it and spins a fan at up to 250,000 rpm."; fix 1, use that waste exhaust to spin a turbine
+  on a shaft that drives a compressor, so more air goes into the engine and a small engine makes more power; break 2,
+  turbo lag, the pause between pedal and push; fix 2, twin-scroll, adjustable vanes or an electric helper; break 3, too
+  much boost can hurt the engine; fix 3, the wastegate lets extra exhaust bypass the turbine; break 4, squeezed air gets
+  hot (not on the pages: needs a source); fix 4, the intercooler, a radiator for the air; stat, 67% of vehicles in
+  Europe were turbocharged in 2014; reveal, Büchi's 1905 patent. [Wikipedia,
+  Turbocharger](https://en.wikipedia.org/wiki/Turbocharger), [Wikipedia,
+  Wastegate](https://en.wikipedia.org/wiki/Wastegate)
+- Video buffering, "Why does a video stop to load, and how does the app fix it?" (phones, TVs, streaming). Wikipedia,
+  Adaptive bitrate streaming (the first 39,935 of 55,223 characters word for word; the rest is its reference list) and
+  Progressive download (whole, 10,183 characters). The stall: "The file will stutter or stop playback if the rate of
+  playback exceeds the rate at which the file is downloaded." and "The file will begin to play again after further
+  download."; the player needs "a local buffer of the digital media file as it is downloaded from a web server." The
+  fix: the player "switches between streaming the different encodings depending on available resources"; "the source
+  content is encoded at multiple bit rates" and "Each of the different bit rate streams are segmented into small
+  multi-second parts." (no segment length is given); "the client downloads a manifest file that describes the available
+  stream segments and their respective bit rates"; at start-up "the client usually requests the segments from the lowest
+  bit rate stream"; when throughput is higher than the segment's bit rate it asks for a higher one, when it drops a
+  lower one [S]; the client's algorithm "performs the key function of deciding which bit rate segments to download" and
+  "all adaptation logic resides at the client"; the result is "very little buffering, faster start times". Copies near
+  the viewer: "A scalable CDN is used to deliver media streaming to an Internet audience.", the origin "replicates it to
+  many or all of its Edge cache servers" and the viewer "is redirected to the "closest" Edge server". Dates and names:
+  "Modern adaptive bitrate streaming over HTTP was developed by Move Networks between 2004 and 2006."; Microsoft
+  "demonstrated a prototype of ABR streaming on NBC's Olympics website" in August 2008 and released Smooth Streaming in
+  2009 [S]; Apple "first released HTTP Live Streaming (HLS) in June 2009"; Adobe "released HTTP Dynamic Streaming (HDS)
+  in June 2010"; MPEG "published the first version of the Dynamic Adaptive Streaming over HTTP (DASH) standard in April
+  2012"; "the only ones still actively developed and used in 2026 are Apple HLS and MPEG DASH." Costs and limits the
+  page names: "additional storage and encoding costs" and "interactions between complex adaptive bit rate logic
+  competing with complex TCP flow control logic". Not on the pages: segment lengths, any adoption or traffic figure, a
+  stated start-up-delay or latency problem. Build use (ours): hook "A video stops for one reason: your phone plays it
+  faster than it arrives."; fix 1, a buffer, the phone downloads a little ahead of what you watch; break 2, the
+  connection slows below what the picture needs and the buffer drains; fix 2, the video is kept in several qualities cut
+  into short pieces, and after each piece the player checks its own speed and picks the quality for the next one; break
+  3, the video is far away; fix 3, copies on servers near you (the "closest" edge server); break 4, the service pays for
+  it: "additional storage and encoding costs"; stat, HLS June 2009, DASH April 2012. Everyday comparison: a waiter who
+  brings the next course as fast as you eat, and brings smaller portions when you slow down. [Wikipedia, Adaptive
+  bitrate streaming](https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming), [Wikipedia, Progressive
+  download](https://en.wikipedia.org/wiki/Progressive_download)
+- Robot vacuum, "How does a robot vacuum find its way around your home?" (the home). Wikipedia, Robotic vacuum cleaner
+  (whole, 15,412 characters, with "multiple issues" tags on the page) and Roomba (the first 39,955 of 55,200 characters
+  word for word, which is the whole body; the rest is references). Moving: early Roombas "use a random algorithm by
+  'bumping' to achieve total room coverage", with "spiraling, room crossing, wall following, and random walk angle
+  changing after bumping"; the result is that "they take several times longer to do the job than a human would"; sixth
+  generation and newer use a back-and-forth pattern "which is faster and more efficient". Sensors: "A Roomba's bumper
+  allows it to sense when it has bumped into an obstacle, after which it will reverse or change paths."; "Infrared
+  'cliff sensors' on the bottom of the unit similarly prevent them from falling off ledges such as stairs."; forward
+  infrared sensors (3rd generation and newer) "slow down the Roomba's speed when nearing obstacles to reduce its force
+  of impact"; "internal acoustic-based dirt sensors that allow them to detect and focus on particularly dirty spots"; an
+  upward camera (6th generation and newer) used "periodically to identify waypoints or 'landmarks'"; infrared virtual
+  walls are treated "as a physical wall, prompting it to stop and turn around"; brushes that "can reverse their brushes'
+  rotation direction to escape entangled cords and tassels". Mapping: the Roomba 980 "contains a new iAdapt 2.0 visual
+  vSLAM navigation system, which allows the robot to clean an entire level of a home more efficiently"; of the 900
+  series, "the maps are not retained between cleaning runs. Each time the Roomba vacuums, it builds a new map from
+  scratch."; the i7 (2018) "retains the map after the Roomba has run, and uses subsequent runs to improve the map";
+  Neato's XV-11 (2010) was "one of the first robot vacuums to utilize laser-based mapping" with "navigation in
+  systematic straight lines rather than random navigation"; "Dyson and iRobot both introduced camera-based mapping" in
+  2015. History: Tomy's Dustbot (1985) "was the first robot to feature a built in vacuum"; "Electrolux introduced the
+  first robotic vacuum cleaner, the Electrolux Trilobite" in 1996 (the page itself puts the Trilobite's $1,800 launch
+  under 2001, so the year needs a second source) and it "failed in the market and was discontinued"; the Roomba launched
+  in September 2002 (infobox: "17 September 2002"), was first called "DustPuppy", was conceived by Joe Jones in 1989 at
+  MIT [S], and "proved to be the first commercially successful robot vacuum"; S.C. Johnson funded it from 1999 and
+  pulled out after US$1-2 million [S]. Numbers: "iRobot claimed that 20% of vacuum cleaners sales worldwide were robots"
+  (2016, cited to TechCrunch); "iRobot claimed to have sold more than 40 million robots worldwide" (2021); a Roomba is
+  disc-shaped, 338-353 mm across and 86-94 mm high; e5: "60 to 90 minutes of run time on hardwood floors". Problems
+  named: random bumping risked "rolling over dog feces and spreading them through the room" (newer models "avoid ... pet
+  waste"); the i3 "received criticism for its poor navigation"; "Concerns over privacy and security have also been
+  raised around robotic vacuums." (no detail); "relatively expensive". Not on the pages: lidar by name (only
+  "laser-based mapping"), what the gyroscope stops, Roomba's own sales, home-map privacy details. Build use (ours): hook
+  "The first Roomba had no map and no plan. It bumped into things until the room was clean."; fix 1, a bumper that feels
+  contact, reverses and turns; break 2, stairs and ledges; fix 2, infrared cliff sensors under the body; break 3, random
+  bumping is slow, "several times longer" than a person; fix 3, a camera and a map (vSLAM) so it cleans in
+  back-and-forth rows; break 4, cords, pet waste and getting stuck; fix 4, brushes that reverse, a camera that spots
+  cables and pet waste; stat, 20% of vacuum sales worldwide in 2016 (iRobot's claim); reveal, the Roomba of September
+  2002. Careful: the Trilobite (1996 on this page) is the "first robotic vacuum cleaner" on this page and the Roomba the
+  "first commercially successful" one; do not say "first" without that split. [Wikipedia, Robotic vacuum
+  cleaner](https://en.wikipedia.org/wiki/Robotic_vacuum_cleaner), [Wikipedia,
+  Roomba](https://en.wikipedia.org/wiki/Roomba)
+
+Gaps left
+- The two Community Guidelines pages that TikTok's support page links to (the realistic-AI-content page and the
+  prohibited page) may define "realistic", which decides the cartoon-plus-computer-voice question; Instagram's side of
+  the platform news (Almcorp's Reels design page failed) and Cyberlink's public-domain video list (failed,
+  "client_error") are unread; no source yet for why compressed air must be cooled (the intercooler), why app codes beat
+  text-message codes (SIM swaps) or what passkeys are; no year-end page has a 2026 date yet (YouTube Recap, Year in
+  Search, Pinterest Predicts 2027, Spotify Wrapped). Still at zero in ideas.md, LINEUP.md and episodes.yml (grep 17:53
+  PT): electric toothbrush, autocorrect, screen refresh rate, ZIP files, "recommendation algorithm" (turbocharger,
+  two-factor codes, video buffering and the robot vacuum are filled in above).
+- Fetch note: the helpers got whole pages for TikTok's support page (about 6,700 characters), TOTP, HOTP, Turbocharger,
+  Wastegate, Progressive download and Robotic vacuum cleaner; the first 39,935 of 55,223 characters of Adaptive bitrate
+  streaming and 39,955 of 55,200 of Roomba word for word (the rest is the reference list, nothing in it was used);
+  Swfte's list word for word only through its first five entries. For these sources the helpers keep quotes short, so
+  several long quotes above are given in pieces. A fetch that failed with "client_error" was not retried.
