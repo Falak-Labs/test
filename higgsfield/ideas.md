@@ -18603,3 +18603,153 @@ Open after this pass: Blu-ray's unread 80% (sales, the name, the 8K line) and VH
   01:23 entry stand (Auto-Tune's wife, Thaler v. Perlmutter, Pixabay's terms, the Spotify Wrapped date). Zero list now (the 01:57 PT list minus the
   eight above): synthesizer, AirPods and true wireless earbuds, smartwatch.
 
+## 2026-12-02 02:15 PT (hourly runner, cloud run, third pass: the last three zero-list everyday builds, and a refilled zero list)
+
+Three page-reader reports on six Wikipedia pages (each item gives how much of its page was read). Quotes are the pages' words as the readers relayed
+  them; "not on the page" means not in the part read; [S] marks a part seen only as a summary (none is used below). Word-boundary grep at about 02:14
+  PT (ideas.md outside the zero lists, kit/series including LINEUP.md, kit/episodes, episodes.yml), under the topic's own name and under Moog,
+  Minimoog, MIDI, Prophet-5, DX7, Theremin, earbud, earphone, Bragi, hearable, EarPods, Datalink, Timex, Pulsar and Garmin: no item exists for the
+  synthesizer or for AirPods ("synthesizer" appears once, in Auto-Tune's item, where Hildebrand composes with sampling synthesizers; "earbuds" appears
+  in the Bluetooth item, the Viking king and the frequency hopping, and in a hearing-aid-history link). The smartwatch's sensor side is already here
+  (the green-light heart-rate item from Apple Support of Sept 14 2026, the photoplethysmogram and heart-rate-monitor pages, the step-counter lines),
+  so its item below is the origin and the problems; "Pebble" in older entries is the espresso blog Cliff & Pebble, not the watch. Nothing here needs a
+  video job or a still.
+
+- The synthesizer (Wikipedia "Synthesizer", 76,365 characters, 39,950 read, about 52%, the text stops mid-sentence in the Filters paragraph and the
+  last 36,415 characters came only as a summary [S] that is not used; "Moog synthesizer", 44,256, no truncation or summary reported; neither text came
+  with section headings). Origin: Moog page, "invented by the American engineer Robert Moog in 1964"; in 1963 he was "a doctoral student at Cornell
+  University" and "Moog received a grant of $16,000" (the grantor and the purpose were not relayed); the hook is on the same page, "the choreographer
+  Alwin Nikolais became the first person to purchase a commercially made Moog synthesizer"; another line says he "had not known what a balance sheet
+  was" (the page says he pursued it as a hobby; the sentence's subject was not relayed: check). Synthesizer page: "Synthesizer-like instruments
+  emerged in the United States in the mid-20th century." The word: "The classical meaning of 'to synthesize' is to assemble a whole out of parts";
+  "Moog initially avoided the word, as it was associated with the RCA synthesizer"; "He used the word in print for the first time in 1966." How it
+  works [P: an oscillator makes a waveform, a filter removes or boosts frequencies, an amplifier sets the volume, and control voltages from envelopes,
+  LFOs and the keyboard shape all three]: the oscillator is "a waveform whose pitch could be adjusted by changing the voltage" and "Its oscillators
+  produce waveforms, which can be modulated and filtered to shape their sounds"; "Filters remove frequencies from the audio signal" (the Moog filter
+  "attenuates frequencies above a level set by the user"); "Voltage-controlled amplifiers (VCAs) control the volume or gain of the audio signal";
+  "control voltage (CV), coming from an envelope generator, an LFO" (the relay cuts the sentence); "Envelopes control how sounds change over time,"
+  with "Attack is the time taken for the initial run-up of level from nil to peak, beginning when the note is triggered"; "Low-frequency oscillators
+  (LFOs) produce waveforms used to modulate parameters"; "Synthesizers are typically played with keyboards or controlled by sequencers"; Moog page:
+  "The Moog synthesizer consists of separate modules which create and shape sounds" and "They do not produce sound until a workable combination of
+  modules are connected"; "Moog designed his synthesizer around a standard of one volt per octave". Breaks and fixes: drift, "The oscillators are
+  difficult to keep in tune, and small temperature changes cause them to drift rapidly" (the page names no fix and says Moog "did not consider keeping
+  the oscillators stable a priority"); one note at a time, "Early synthesizers were monophonic, meaning they could only play one note at a time" ->
+  the Prophet-5 (1978), "the first fully programmable polyphonic synthesizer"; recall, "previous synthesizers required users to adjust cables and
+  knobs to change sounds" -> "the Prophet-5 used microprocessors to store sounds in patch memory"; no way to save settings, "With no books and no way
+  to save or share settings" (users learned "by word of mouth, or from seminars": a workaround, not a fix); price and size, the Moog was "much smaller
+  than previous synthesizers, and much cheaper, at US$10,000 compared to the six-figure sums of other synthesizers" and "the smaller, cheaper Minimoog
+  standardized synthesizers as self-contained instruments" (Synthesizer page); the Synclavier, "With a starting price of $13,000, its use was limited
+  to universities, studios and wealthy artists"; a union ban, "For a period, the Moog was banned from use in commercial work in the US" -> "persuaded
+  the AFM that the synthesizer demanded skill" (Synthesizer page; who persuaded was not relayed); decline, "The advent of digital synthesizers led to
+  a downturn in interest in analog synthesizers in the following decade" -> "In the 21st century, analog synthesizers returned to popularity with the
+  advent of cheaper manufacturing." Numbers: the ladder-filter patent "granted on October 28, 1969" (as relayed: check its subject); "By 1970, only 28
+  were owned by musicians" (the subject was not relayed: check); "It won three Grammy Awards" (relayed for Switched-On Bach; the sentence was not
+  relayed in full: check); the infobox "Dates: 1965-1981, 2014-present"; "In 1948" (Hugh Le Caine's electronic sackbut); the RCA Mark II "containing
+  750 vacuum tubes"; the Novachord "powered by 72 voltage-controlled amplifiers and 146 vacuum tubes" (as relayed: check); "The DX7 was the first
+  synthesizer to sell more than 100,000 units"; the Korg M1, "With more than 250,000 units sold, it was the bestselling synthesizer in history as of
+  2002"; granular-synthesis grains "usually between one hundredth and one tenth of a second in length"; the Synclavier's "16-bit sampling". Not on the
+  page: oscillator frequencies, voltages other than one volt per octave, the Moog's size. Avoid: no tagged line in the verbatim text of either page
+  (the summary part was not checked); the Moog page's "The Moog's 24db" has no value after it. Ours (untested): hook "Early synthesizers could only
+  play one note at a time." (10 words) or "The first synthesizer buyer was a choreographer." (7 words); line 2 "Raise the voltage and the pitch goes
+  up."; closer "By 1970, only 28 were owned by musicians." (check the subject first); tag joke "I pressed two keys. The synthesizer picked one."
+  [Synthesizer](https://en.wikipedia.org/wiki/Synthesizer), [Moog synthesizer](https://en.wikipedia.org/wiki/Moog_synthesizer)
+
+- AirPods and true wireless earbuds (Wikipedia "AirPods", 61,096 characters, the first 39,954 verbatim, about 65%, the last 21,142 (the tail of the
+  reference list) only as a summary [S] that is not used, no section headings; "Hearables", 28,961, whole). Origin: "wireless Bluetooth earbuds
+  designed by Apple"; "They were first announced on September 7, 2016, alongside the iPhone 7"; "On December 13, 2016, Apple began taking online
+  orders for AirPods," with stores and resellers from "December 20, 2016"; "Apple originally planned to release the AirPods in late October, but
+  delayed the release date." Before them: the page names "the Samsung Gear IconX and Bragi Dash" as "true wireless" earbuds that were priced higher
+  (the Reception paragraph); the first true wireless earbud is not on the page. Hearables page: "The first hearable product to enter the marketplace
+  was the iriverON Bluetooth headset, launched in late 2013"; "The term was introduced in April 2014 simultaneously by Apple" (the relay cuts the
+  sentence: check); a 2014 Guardian report of an Apple health-headphone leak was "totally fabricated" (not a story for a script). The odd part is the
+  first reaction: The Verge, "They look... just like the old EarPods, with the wires cut off"; CNN in 2016, "Would people actually wear these?" How it
+  works: "built-in accelerometers and optical sensors capable of detecting taps and pinches" and "placement within the ear" (how the sensors tell: not
+  on the page); infobox "Dual beam-forming microphones, dual optical sensors"; "There are two microphones inside each AirPod, one facing outward at
+  ear level and another at the bottom of the stem"; "They can also function as standard Bluetooth headphones" while "automatic switching between
+  devices are only available on Apple devices using iCloud"; the chip, "proprietary Apple W1 SoC processor which helps optimize battery use as well as
+  the Bluetooth 4.2 and audio connections" (infobox chips: W1, H1, H2); the case, "The charging case provides 24 hours of total usage time" (charging
+  by Qi, MagSafe, Lightning or USB-C per the infobox; the AirPods 4 case has "a charging case with a speaker for Find My tracking"); noise cancelling:
+  only "the AirPods contain a microphone that filters out background noise" and "active noise cancellation" for the AirPods 4, with no mechanism on
+  the page. Hearables page, the parts of any hearable: "Speakers, to convert analog signals to sound"; "Bluetooth IC, to communicate with other
+  devices typically a smartphone"; "Sensors, to track heart rate, cadence, or to detect proximity". Breaks and fixes: battery wear, "with two-year-old
+  sets lasting for less than half of the advertised five hours" -> "Apple has a program to service batteries and purchase replacement individual
+  AirPods and charging cases"; idle drain, "the charging case battery to deplete at a rapid rate despite the AirPods not being used" ("upwards of 30%
+  idle discharge per day") -> a "firmware update (version 3.5.1)... which addressed connectivity and battery drain problems"; repair, "AirPods cannot
+  be repaired without destroying their outer case" (iFixit's "0/10 repairability score" for the first, second and fourth); recycling, per the
+  Financial Times "difficult, if not impossible, to recycle" (no fix named); losing one earbud, fit, sound leakage and pairing failures: not on the
+  page (only "The replacement of one or both AirPods or the charging case has a lower price with AppleCare+"). Numbers: second generation "March 20,
+  2019"; third "October 26, 2021"; fourth announced "September 9, 2024"; battery "around five hours" a charge, "Charging them for fifteen minutes in
+  the case gives three hours of listening time", third generation "AirPods lasting six hours and the charging case providing up to 30 hours"; the
+  teardown, "each AirPod was found to contain a 93 milliwatt hour battery in its stem" and the case "a 1.52 watt hour or 398 mAh at 3.81 V battery";
+  each AirPod "0.14 ounces (4.0 g)", the case "1.34 ounces (38 g)", each AirPod "0.65 x 0.71 x 1.59 in (16.5 x 18.0 x 40.5 mm)"; the third generation
+  "priced at $179" (the table's first-generation price was not matched to its column); sales, "Analysts estimate Apple sold between 14 million and 16
+  million AirPods in 2017", "35 million units sold" in 2018, "60 million units were sold in 2019", "approximately 120 million pairs" in 2021, and
+  "AirPods make up 60% of the global wireless headphone market" (an analyst estimate); Hearables, "Now more than 50 hearable devices exist or are in
+  crowdfunding stages" and Bragi's The Dash "roughly 3.3 million dollars". A row "AirPods 5: September 9, 2026" was relayed as the page's own: not
+  used (check the page). Avoid: no [citation needed] or similar tag and no banner in either page; the spec table has "[data missing]" cells and
+  Hearables a "[dead link]"; the page's controversies (the idle drain, a George Washington University line on fewer daily social interactions, the
+  "manufactured demand" critique) are left out except the idle drain. The Bluetooth item already holds the radio side (the Viking king, the frequency
+  hopping), so an AirPods script leaves that out. Ours (untested): hook "An earbud that knows when it's in your ear." (9 words); line 2 "Two
+  microphones in each one: one at ear level, one in the stem."; closer "Sixty million sold in 2019."; tag joke "I lost one. Now I own a very nice
+  case."
+  [AirPods](https://en.wikipedia.org/wiki/AirPods), [Hearables](https://en.wikipedia.org/wiki/Hearables)
+
+- The smartwatch (Wikipedia "Smartwatch", 92,592 characters, 39,951 read, about 43%, the text stops mid-sentence in the InfiniTime paragraph and the
+  last 52,641 characters came only as a summary [S] that is not used; "Timex Datalink", 55,699, 39,947 read, about 72%, the last 15,752 only as a
+  summary [S], not used; the reader's tool capped every quote at 125 characters, so the quotes are short). Origin: "With the introduction of personal
+  computers in the 1980s, Seiko began to develop computers in the form of watches"; the Seiko RC-1000 (1984), "it was the first Seiko model to
+  interface with a computer", with "2 KB of storage, a two-line, 12-character display" and a price "around £100"; the 1972 Pulsar is "The first
+  digital watch" (the page does not call it a smartwatch; the Pulsar NL C01 (1982) "could store 24 digits"); the Seiko Ruputer (1998, Japan), "This
+  watch is sometimes considered the first smartwatch, as it was the first to display graphics", which "failed to achieve wide success" (a "3.6 MHz
+  processor", "poor battery life", a "small, hard-to-read screen", a "cumbersome joystick method of navigation and text input"); the first one that
+  sold widely: the page names none, and its nearest figure is Pebble ("his company has sold 190,000 smartwatches", relayed as a paraphrase [P]). Timex
+  Datalink page: "It is the first watch capable of downloading information wirelessly from a computer"; the data moved by "illuminating a computer
+  screen with a changing display encoding information to transfer", with the watch pointed "at a distance of between six and twelve inches"; "the
+  mechanism required the use of a cathode-ray tube monitor"; "The Datalink 150 was also offered as a mail-in gift upon purchase of Office 95"; "was
+  demonstrated by Bill Gates on 21 June 1994" (the subject was not relayed: check); PC World, "Depending on your point of view, it was either
+  seriously cool or deeply disturbing". How it works: "Most modern smartwatches are operated via a touchscreen, and rely on mobile apps that run on a
+  connected device"; "most smartwatches have a backlit liquid-crystal display (LCD) or OLED display"; "powered by a rechargeable lithium-ion battery";
+  "Bluetooth and Wi-Fi connectivity" and, for "Some high-end models," "cellular capabilities"; "a mobile operating system" (the read text names
+  Android Wear and Palm OS; a processor for modern watches: not on the page); sensors, "thermometers, accelerometers, altimeters, barometers,
+  gyroscopes, and ambient light sensors", body sensors "pedometers, heart rate monitors, galvanic skin response sensors, and ECG sensors"; "They are
+  paired to a smartphone, usually via Bluetooth" and "Paired, the watch may function as a remote to the phone"; heart rate, "devices use optical
+  sensors to track the presence of blood in the wrist, indicating a heart beat" (the page's source is a Healthcare Degree article); how steps are
+  measured: not on the page. Breaks and fixes: battery, "Insufficient battery life is an ongoing problem for smartwatch developers" (Mims); the IBM
+  WatchPad had "only 6 hours of battery life, which was later extended to 12" (how: not on the page); dual-boot watches run WearOS and a second system
+  "usually to conserve bettery [sic] due to the simplicity of FreeRTOS"; Pebble's display is "ultra low-power" (a transflective LCD) with "seven days"
+  of battery in an April 2012 report; water, "Based on feedback from Kickstarter backers, the developers added water resistance" (Pebble: "5 atm", "40
+  metres (130 ft)"); phone dependence, the Sony Ericsson MBW-100 "struggled to gain popularity... due to its exclusivity to Sony Ericsson phones" ->
+  LTE watches, "without the need to carry a paired smartphone" (from about 2015); small screens, the Fossil Wrist PDA used "a built in stylus," and a
+  Samsung Gear S quote says "we're finally starting to see displays that wrap around the contours of the wrist"; privacy, Which? found "excessive data
+  collection, insecure data storage," and UK law "specifies security standards that manufacturers, importers and distributors" must meet; new sensors,
+  the Apple Watch Series 4 "an EKG feature which is built to detect abnormal heart function" and "sleep apnea detection" on newer watches (accuracy:
+  no fix on the page); Timex, "In most cases data was lost when the battery expired" -> the data is re-sent after a battery change, "Timex introduced
+  a notebook adapter that incorporated a red LED" (1997, for flat laptop screens: as relayed, check) and the 2003 USB model gave "two way
+  communication between the watch and computer". Numbers: Pebble "$10.3 million between 12 April and 18 May 2012" (Kickstarter; our arithmetic: about
+  five weeks); its "32-millimetre (1.26 in) 144 × 168 pixel" display; Apple Watch shipped "24 April 2015"; Fossil Wrist PDA (2003) "8 MB of RAM and 4
+  MB of flash memory", "160×160 pixels", "108 grams"; Microsoft SPOT (2004) "90×126 pixel" monochrome screen, subscription "between $39 and $59"; IBM
+  WatchPad "8 MB of memory", "320 × 240 QVGA", "around $399"; Microsoft Band "$199"; "over US$300" retail; Datalink, "around 1 KB or 70 entries ... in
+  less than a minute" ("about twenty seconds" for seventy numbers on the Datalink 70), battery "approximately three years under normal use", water "to
+  a depth of 100 metres" (the USB dress edition "30 metres"), "around one-and-a-half inches in diameter", and "$130" in a 1996 magazine quote; market
+  revenue "$44.15 billion by 2023" and "$62.46 billion by 2028" (a forecast on the page: dated). Avoid: the banner "This article needs to be
+  updated.(June 2024)"; [citation needed] on "In Qualcomm's September 2018 presentation, it unveiled its Snapdragon 3100 chip"; [excessive citations]
+  on the Burg and Canton Fair paragraph; [user-generated source?] on "Today, they are often used as fitness trackers, and smartphone 'companions'";
+  [better source needed] on the heart-rate line about darker-skinned individuals; on the Timex page [citation needed] on the Microsoft-logo line, the
+  strap cipher ("Listen To The Light"), "The 150 and 150s models are essentially the same", the Antikythera app's accuracy line and the award lines;
+  the summary-only parts may hold more tags. The page's PFAS-in-straps lines are left out (a health claim, not checked). Ours (untested): hook "A
+  watch that downloads data from screen flashes." (8 words); line 2 "Point it at a tube monitor, six to twelve inches away."; break "It needed a tube
+  monitor." with the fix "A notebook adapter with a red LED." (1997, check); closer "Pebble raised $10.3 million in five weeks."; tag joke "My watch
+  says stand up. I was already standing."
+  [Smartwatch](https://en.wikipedia.org/wiki/Smartwatch), [Timex Datalink](https://en.wikipedia.org/wiki/Timex_Datalink)
+
+Open after this pass: the synthesizer page's last 48% (filters and resonance, arpeggiators, controllers, clones; summary only), and MIDI, which the
+  read text does not cover, and Wendy Carlos's Switched-On Bach (only the Grammy line was relayed); the AirPods page's last 35% (reference tail only)
+  and what the first true wireless earbud was; the smartwatch page's last 57% (everything after the InfiniTime paragraph), a page that says how steps
+  are counted, and the Timex page's last 28%; the subjects the relays lost (Moog's "only 28", "three Grammy Awards", the Novachord's 146 tubes, Bill
+  Gates's 21 June 1994 demonstration); the older questions in the 01:23 entry stand (Auto-Tune's wife, Thaler v. Perlmutter, Pixabay's terms, the
+  Spotify Wrapped date). Zero list now: empty (the synthesizer, AirPods and the smartwatch were its last three). A word-boundary grep of 63
+  everyday-machine names at about 02:14 PT found three with no hit anywhere (parking meter, garbage disposal, ice cream machine) and ten with one to
+  three hits, mostly passing mentions (fire extinguisher 2, compass 1, windshield wiper 1, water tower 2, monorail 2, popcorn machine 2, hair dryer 3,
+  scissors 3, can opener 3, speed camera 3); the next zero list is those thirteen (check each hit first); the other 50 names in that grep (elevator,
+  zipper, kettle, dam and so on) are covered.
+

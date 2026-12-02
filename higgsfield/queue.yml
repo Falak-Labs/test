@@ -117,6 +117,12 @@
 #    page [vendor] and KDnuggets' Oct 2025 list, the latter outdated: do not re-read). Zero list now: synthesizer, AirPods and true
 #    wireless earbuds, smartwatch. The open-model note is an idea only: the owner's graphics memory and the licence files are unchecked,
 #    so nothing in the pipeline changes. No video job, no stills, no new pair (point 3).
+# 16) Dec 2 02:15 entry (run 195, third pass): the last three zero-list builds went into ideas.md (synthesizer with the Moog page, AirPods
+#    with the Hearables page, smartwatch with the Timex Datalink page; Wikipedia, readers' quotes, summary-only parts not used). The zero
+#    list is now empty; the entry ends with the next one: parking meter, garbage disposal, ice cream machine (no hit anywhere) and ten names
+#    with one to three hits (fire extinguisher, compass, windshield wiper, water tower, monorail, popcorn machine, hair dryer, scissors, can
+#    opener, speed camera): check each hit first. The smartwatch's sensor side was already in ideas.md (the green-light heart-rate item).
+#    No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
