@@ -4,19 +4,23 @@
    "id": "6b0cc5463e3c740122ff1da0",
    "channel": "6b0287c28541f09ecb5f9e1b",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-02T00:01:04.000Z",
    "planned": "2026-12-01T16:00:00-08:00",
-   "created": "2026-11-30T00:37:23+00:00"
+   "created": "2026-11-30T00:37:23+00:00",
+   "sentAt": "2026-12-02T00:07:40.688Z",
+   "link": "https://www.instagram.com/reel/DgbOojgsdZ3/"
   },
   "en.tiktok": {
    "id": "6b0cc54729c771e720f12325",
    "channel": "6b02882f8541f09ecb5fa9fe",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-02T00:00:36.000Z",
    "planned": "2026-12-01T16:00:00-08:00",
-   "created": "2026-11-30T00:37:23+00:00"
+   "created": "2026-11-30T00:37:23+00:00",
+   "sentAt": "2026-12-02T00:05:40.356Z",
+   "link": "https://tiktok.com/@thedarktoldme/video/7714490929087925518"
   }
  }
 }
