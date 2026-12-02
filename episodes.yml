@@ -117,9 +117,9 @@ episodes:
   - {slug: ep112-harbourbridge, kit: harbourbridge, look: 2, retired: true}
   - {slug: ep113-formularossa, kit: formularossa, look: 2, retired: true}
   - {slug: ep114-sodacan, kit: sodacan, look: 2, retired: true}
-  - {slug: ep115-towercrane, kit: towercrane, look: 2}
-  - {slug: ep116-akashi, kit: akashi, look: 2}
-  - {slug: ep117-floatglass, kit: floatglass, look: 2}
+  - {slug: ep115-towercrane, kit: towercrane, look: 2, retired: true}
+  - {slug: ep116-akashi, kit: akashi, look: 2, retired: true}
+  - {slug: ep117-floatglass, kit: floatglass, look: 2, retired: true}
   - {slug: ep118-causeway, kit: causeway, look: 2}
   - {slug: ep119-airwindow, kit: airwindow, look: 2}
   - {slug: ep120-airbag, kit: airbag, look: 2}
