@@ -17214,3 +17214,287 @@ TikTok 2026 (re-search from Dec 3); a real fridge manual for the ice-maker contr
 the fuel gauge; tamper alerts for video doorbells and the history of smart locks; why makers set speedometers high; the authentic
 UNECE text of R39 and ADR 18/03 from a page the helpers can read; a wake-word source for Amazon or Google if the build is about the
 Echo (Wikipedia has none).
+
+## 2026-12-02 00:03 PT (hourly runner, cloud run)
+
+Run: 14 page-reader reports on 32 pages (17 read whole; 14 only in part: the first 39,900 or so characters word for word and the
+rest a summary I did not use; 1 failed: Wikipedia's "Torricelli's experiment" answered url_not_found, do not retry it); 28
+searches, two extended. Each item says which. Already in this file, so not re-read: Higgsfield's Black Friday, 11.11, Unlimited
+MCP, 7-day bonus and plan-change pages and the mydealz deals; the free-AI-video lists (Scrimba, Dreamina, Krea, WaveSpeed,
+fast.io, Atlas Cloud); open-weight video (LTX-2.5, MiniMax H3); the faceless-channel niche pages (autonolab, fluxnote); the
+Pixabay and Pexels licence pages; the stock lists (Coverr, Uppbeat); Wrapped and Year in Search (no Spotify date, no Google page
+yet). Balance 12.49 credits (plus plan, unchanged); show_generations (all states, six newest) shows nothing generating; the
+sibling task "Higgsfield runner (this computer)" fired at 23:09 PT and succeeded. Facts are from the pages named, as a helper
+read them; "Ours" lines are our own notes, not the pages'.
+
+- Dreamina's three Seedance 2.5 pages (not read before: "what is Seedance 2.5 free online", "credits", "Draft"; all whole; dated
+  Oct 23 and Oct 24 2026, the Draft page has no date). None gives a free-credit number, a watermark rule, a resolution or clip
+  cap, or a queue rule: "Dreamina may offer free trial credits for eligible users, but exact credit amounts and access can
+  vary." Commercial use is not stated; the credits page only says "For high-stakes brand or client work, review output rights,
+  quality standards, and approval requirements before using generated clips externally." Draft mode: "First, create 480p previews
+  to explore different ideas", then "submit its Draft task ID for a fresh native 1080p generation"; "Each 480p Draft uses fewer
+  credits than a 1080p generation". The FAQ's US$0.514 (5 s, 480p Draft) and US$2.843 (5 s, native 1080p) are "separately billed
+  BytePlus ModelArk API tasks" that "do not establish Dreamina credit prices". Draft task IDs "created on or after October 28,
+  2026, at 10:00 AM (UTC+8) remain valid for 14 days" (seven days before). Banners: "98% OFF—Limited time", and "Dreamina
+  Unlimited is live!" (a paid plan). Verdict: still no free Seedance for a monetised channel is confirmed; the plan is unchanged.
+  Note for the owner, not an action: if a paid Dreamina month is ever tested, make 480p Drafts first and one 1080p final.
+  [free online](https://dreamina.capcut.com/seedance/what-is-seedance-2-5-free-online),
+  [credits](https://dreamina.capcut.com/seedance/seedance-2-5-credits),
+  [Draft](https://dreamina.capcut.com/seedance/seedance-2-5-draft)
+
+Ten everyday builds that were at zero (the 23:05 list). Wikipedia pages; "part" = first 39,900 or so characters verbatim.
+
+- Rumble strips and the musical road, "the road that sings" (Rumble strip: part, 39,949 of 71,770; Musical road: part, 39,949 of
+  56,226, the rest references). A rumble strip is a "traffic calming" feature that works "to alert inattentive drivers of
+  potential danger, by causing a tactile vibration and audible rumbling"; "Rumble strips were first implemented on the Garden
+  State Parkway in New Jersey in 1952" (an earlier use, "in 1943 on New Jersey's Route 6 near Great Notch"; no inventor named).
+  Crash numbers as printed: "A one-third reduction rate is commonly cited"; Montana 2003 "a 14% reduction in crashes on
+  Interstate highways"; FHWA 1999 "20% to 30% reduction in single-vehicle run-off-road crashes on rural freeways"; Pennsylvania
+  Turnpike 60% (the "classic study"); New York Thruway 1997 "a 65% to 70% reduction" (the page calls that test impure); on rural
+  freeways edgeline strips 28.8% against 8.9% for the others. Kinds: rolled-in, milled-in, formed, raised units, profiled
+  thermoplastic; groove depth, width and spacing are not on the rumble-strip page (the musical-road page has one milled design,
+  "½ inch deep and 7 inches by 16 inches", without saying what 7 and 16 measure). The tune: "Each note is produced by varying
+  the spacing of strips in, or on, the road"; "strips 2.4 in (61 mm) apart will produce an E note in a vehicle travelling at 45
+  mph (72 km/h)"; "the closer the grooves are, the higher the pitch". First musical road: Denmark, October 1995, the
+  Asphaltophone in Gylling. Lancaster, California: "built on Avenue K ... on 5 September 2008", the William Tell Overture finale,
+  paved over on 23 September after noise complaints, rebuilt from 15 October 2008 on Avenue G, "two miles away from any
+  residence". Near our Arabic audience: Al Ain, UAE (January 2023, the national anthem, temporary strips) and Fujairah, UAE
+  (2025, Beethoven's "Ode to Joy", 750 m); Mumbai (February 2026, "Jai Ho", at 80 km/h); Saudi Arabia is only in a list, with no
+  description. Not on the pages: the inventor, the speed Lancaster's road needed, a rumble-strip groove size. Avoid
+  ([citation needed]): "A safe driver population has more potential for negative behavior adaptation"; the Henan/Yantai line
+  "One song is paved into each side of the road at both locations." Ours: the page's example checks out: 45 mph is 20.1 m/s,
+  and 20.1 m/s over 0.061 m is about 330 Hz, the E above middle C (329.6 Hz); pitch is speed divided by spacing, so at 30 mph
+  the same road plays the same tune two thirds as high (a fifth lower) and one and a half times slower. Hook: "A road that only
+  sings at the right speed." Tag: a hummed tune slides flat as the car slows for the red light.
+  [Rumble strip](https://en.wikipedia.org/wiki/Rumble_strip), [Musical road](https://en.wikipedia.org/wiki/Musical_road)
+
+- The garage door opener, "the door that is not allowed to hurt you" (Garage door opener: whole, 21,624 characters; Electric
+  eye: whole, 4,162). "The electric overhead garage door opener was invented by C.G. Johnson in 1926 in" Hartford City, Indiana
+  (the quote the helper could give stops at "in"; the town is its reading). Remote: two US inventors, "one in Illinois and the
+  other in Washington state, around 1930", developed wireless openers "at the same time" and did not know of each other
+  (helper's paraphrase). Safety: the Consumer Product Safety Improvement Act of 1990 covered "automatic residential garage door
+  operators manufactured on or after 1 January 1991", which had to meet "the entrapment protection requirements of the 1988
+  version of ANSI/UL standard 325"; "Garage door openers manufactured since 1991 are also required to reverse the garage door if
+  it strikes a solid object"; "A requirement for redundant entrapment-prevention devices was added in 1993", which "can use an
+  electric eye, a door edge sensor, or any other device" (so the page does not say an electric eye is required); a trolley
+  quick-release for entrapment on openers made since 1982. The eye: "a light transmitter and receiver at the bottom of the
+  door", "to prevent closing if there is any obstruction in the way that breaks the light beam"; modern ones use an infrared LED
+  "modulated at a few kilohertz". Remotes: fixed codes set with 8 to 12 DIP switches (the page's 256 to 4,096 codes; the
+  exponents were lost in the page text, 2^8 = 256 and 2^12 = 4,096 fit) "were not designed with security in mind" (brute force,
+  a "black box master key", replay with a "code grabber"); rolling code (code hopping) "immediately expires" after use; the page's
+  tables date Genie's Intellicode (rolling) from 1995 and Chamberlain's Security+ (rolling, 390 MHz) 1997-2005, with no year for
+  the invention of rolling code. Not on the pages: the test-object size, the beam height, any injury count for the reversal rule.
+  Avoid: a "[when?]" tag follows the jackshaft-opener sentence; the page's only death count belongs to another rule (the 2017
+  California wildfires and a battery-backup law): leave it out. Ours: B-line link to the car key fob, same rolling-code trick
+  (ideas.md 21:06 entry). Hook: "A law from 1990 makes your garage door bounce back." Tag: the dog crosses the beam and the door
+  bobs up and down like a drummer. [Garage door opener](https://en.wikipedia.org/wiki/Garage_door_opener),
+  [Electric eye](https://en.wikipedia.org/wiki/Electric_eye)
+
+- Tower Bridge and the bascule, "the bridge that is also a seesaw" (Tower Bridge: part, 39,949 of 97,951; Drawbridge: whole,
+  8,363). "officially opened on 30 June 1894"; "The central span of 200 feet (61 m) between the towers"; the bascules are
+  "counterbalanced to minimise the force required and allow raising in five minutes", each "weighing about 1,070 tons each
+  including ballast and paving"; first "powered by pressurised water stored in six hydraulic accumulators" filled "by a pair of
+  stationary steam engines"; "the original operating mechanism was largely replaced by a new electro-hydraulic drive system" in
+  1974 (the lead says 1972: the page disagrees with itself, say "in the 1970s"); "the bascules are raised about a thousand times a
+  year" (no year printed) against "6,160 times" in "the first twelve months after the opening"; "24 hours' notice is required
+  before opening the bridge"; the Act's design clearance "135 feet above Trinity high water when open ... 29 feet when closed"
+  (a requirement, not a measurement). The bus: "On 30 December 1952, a number 78 double-decker bus was crossing Tower Bridge" as a
+  bascule began to rise; the driver "made a split-second decision to accelerate the bus, clearing a 1.8 m (6 ft) drop onto the
+  north bascule"; the conductor broke a leg and "twelve of the twenty passengers aboard received minor injuries" (no name needed on
+  screen). The Drawbridge page does not define "bascule" and names no record bridge; it lists "bascule bridges, vertical-lift
+  bridges and swing bridges" as American usage for movable bridges. Not on the pages: a trunnion for Tower Bridge. Not used: the
+  helper's unverified summary of the unread tail (it lists a 2021 stuck-open episode of about 12 hours). Ours: hook "The bus that
+  jumped a bridge" (1952); fix 1 the counterweight; break 2 the steam-pumped water "battery" of 1894; tag: a boat books 24 hours
+  ahead, a pigeon on the road does not. [Tower Bridge](https://en.wikipedia.org/wiki/Tower_Bridge),
+  [Drawbridge](https://en.wikipedia.org/wiki/Drawbridge)
+
+- The vinyl record, "one groove, two speakers" (Phonograph record: part, 39,944 of 126,781; Stereophonic sound: part, 39,943 of
+  108,768; the summaries of the rest, with their sales figures, are unconfirmed and not used). A record is "a disc-shaped analog
+  sound storage medium with an inscribed, modulated spiral groove", "made from polyvinyl chloride (PVC)". Stereo uses "the two
+  walls of the groove at right angles to each other", the channels turned "45 degrees from horizontal"; consumer stylus "3 mils
+  (76 μm)"; Alan Blumlein of EMI: UK patent 394,325, applied for December 14, 1931, accepted June 14, 1933; "In November 1957, the
+  small Audio Fidelity Records label released the first mass-produced stereophonic disc"; stereo "became widely available in
+  1958". Speeds: "In 1912, the Gramophone Company set 78 rpm as their recording standard" (standardised "By 1925"); "Columbia
+  Records unveiled the LP at a press conference in the Waldorf-Astoria on 21 June 1948" (12 in, 33 1/3 rpm); "in February 1949,
+  RCA Victor released the first 45 rpm single". Playing time "from a few minutes to around 30 minutes per side"; "the record left
+  the mainstream in 1991" and has had "a niche resurgence in the early 21st century". Not in the text read: groove length of an LP
+  side, groove pitch, the pressing steps, any sales number (source RIAA or BPI before using one). Avoid ([citation needed]): the
+  Sarnoff/Hutchison sentence; "only one demo record is known to have been produced in this format"; "Other noise-reduction
+  systems for vinyl records were dbx and CX"; the Fantasound sentence; "are the only recordings still known to exist."; "they
+  have long been available on pirated LPs and CDs." (a "[failed verification]" tags the early 7-inch playing-time sentence).
+  Ours: hook "The left wall of the groove is the left speaker." [Phonograph record](https://en.wikipedia.org/wiki/Phonograph_record),
+  [Stereophonic sound](https://en.wikipedia.org/wiki/Stereophonic_sound)
+
+- The fitness tracker's heart-rate light (Photoplethysmogram: whole, 28,599; Heart rate monitor: whole, 15,434). PPG works by
+  "illuminating the skin with the light from a light-emitting diode (LED)" and measuring light "either transmitted or reflected
+  to a photodiode" ("changes in light absorption"); "With each cardiac cycle the heart pumps blood to the periphery", the pulse
+  "is enough to distend the arteries and arterioles in the subcutaneous tissue", and "Each cardiac cycle appears as a peak."
+  Error: "Motion artifacts are often a limiting factor preventing accurate readings during exercise and free living conditions";
+  wrist monitors have "achieved almost identical levels of accuracy as their chest strap counterparts" with "independent tests
+  showing up to 95% accuracy, but sometimes more than 30% error can persist for several minutes" (that sentence is tagged
+  "[better source needed]": do not state it as fact). History: "The first wireless EKG heart rate monitor was invented in 1977 by
+  Polar Electro as a training aid for the Finnish National Cross Country Ski team" (shops sold wireless personal heart monitors
+  from 1983). The strap reads "the bio-potential generated by electrical signals that control the expansion and contraction of
+  heart chambers": "When a heartbeat is detected, a radio signal is transmitted." NOT on either page: the colour or wavelength
+  (green, red, infrared) and why green; skin tone, tattoos and cold as error causes; who named photoplethysmography; the first
+  wrist sensor in a product. So the "green light" hook needs one more page (a maker's or a paper) before any script uses it.
+  [Photoplethysmogram](https://en.wikipedia.org/wiki/Photoplethysmogram),
+  [Heart rate monitor](https://en.wikipedia.org/wiki/Heart_rate_monitor)
+
+- The inkjet printer, "invented by a soldering iron" (Inkjet printing: part, 39,946 of 86,338; Inkjet technology: part, 39,944 of
+  58,728, the rest references). Thermal ("bubble jet"): "a pulse of current is passed through the heating element causing a rapid
+  vaporization of the ink in the chamber and forming a bubble", which "causes a large pressure increase, propelling a droplet of ink
+  onto the paper"; the heater's temperature and the heating time are not on the pages; "5-picoliter drop volume" (by 2000);
+  "firing range of 8-12 kHz per chamber and as high as 18 kHz"; piezo heads push the drop with "a pressure pulse in the fluid",
+  take a wider range of inks and have "no issue with kogation" but cost more. History: Ichiro Endo (Canon) and John Vaught (HP)
+  found thermal ejection independently; in 1977 Endo's team, trying the piezoelectric effect, saw ink shoot out "when it was
+  accidentally heated with a soldering iron"; Vaught's work began "in late 1978"; two years later the teams learned of each other.
+  Canon's name is Bubble Jet. Earlier: a piezo drop-on-demand patent by Clarence W. Hansell in 1950 ("never developed into a
+  commercial product"); the first commercial inkjet devices were Siemens medical strip-chart recorders, 1951; "Early thermal
+  heads ran at just 600-700 dpi". Cartridges (verbatim): "The high cost of OEM ink cartridges and the intentional obstacles to
+  refilling them have been addressed by the growth of third-party ink suppliers"; "Epson embeds a chip which prevents printing when
+  the chip claims the cartridge is empty, although a researcher who over-rode the system found that in one case he could print up
+  to 38% more good quality pages". Not on the pages: nozzle counts as a number, the first consumer inkjet. Avoid
+  ([citation needed]): "between zero and eight droplets of ink per dot"; the "at least 10-30% off ... up to 95% ... around 50%"
+  third-party price sentence; the software workaround for a clogged nozzle; the single-nozzle "early stages" sentence; the "3D
+  printing ... in the 1960-1980s" sentence. Ours: hook "The first thermal inkjet was an accident with a soldering iron" (page words);
+  the boiling temperature and microseconds need a maker's page. [Inkjet printing](https://en.wikipedia.org/wiki/Inkjet_printing),
+  [Inkjet technology](https://en.wikipedia.org/wiki/Inkjet_technology)
+
+- The laser printer, "a printer that draws with static electricity" (Laser printing: part, 39,947 of 56,215, the body is whole and
+  the rest references; Xerography: whole, 23,468). Steps: a charge on the drum, "a DC bias on the drum surface to ensure a uniform
+  negative potential" (the Xerography page: "An electrostatic charge of −600 volts is uniformly distributed over the surface of the
+  drum"); the drum is "coated with selenium, or more recently, with an organic photoconductor"; "The laser beam neutralizes (or
+  reverses) the charge on the surface of the drum" (an AlGaAs diode laser, red or infrared, "up to sixty-five million times per
+  second"); negatively charged toner "will not adhere to the drum where the negative charge... remains" and sticks where the laser
+  discharged it; "The toner particles have a very weak attraction to both the drum and the paper"; "temperatures up to 427 °C
+  (801 °F) and pressure are used to permanently bond the toner to the paper" (that is "up to": check a maker's fuser figure before
+  a script says it). "There are typically seven steps." History: "Xerography was invented by American physicist Chester Carlson",
+  "U.S. patent 2,297,691 on October 6, 1942"; "The laser printer was invented at Xerox PARC in the 1970s"; Gary Starkweather "had the
+  idea of using a laser beam" in 1969; Lampson and Rider's EARS in 1972 (later the Xerox 9700); "the first commercial implementation
+  of a laser printer, the IBM 3800, was released" in 1976; Canon's LBP-10 desktop printer developed 1979; HP LaserJet 1984; Apple
+  LaserWriter 1985. Toner is "fine particles of dry plastic powder mixed with carbon black or coloring agents" (no particle size).
+  Smell: the printer "generates a small amount of ionized oxygen and nitrogen, which react to form ozone"; a 2012 Queensland study
+  of 63 printers found "sub-micrometer particles", one printer "emitted as many particles as a burning cigarette"; a 2011 Safe Work
+  Australia review found the risk "negligible". Not on the pages: the first xerographic copy (1938), why the paper is warm.
+  Avoid ([citation needed]): "Laser printers brought exceptionally fast and high-quality text printing in multiple fonts..." and
+  the sentence after it; "Different manufacturers claim that their toners are specifically developed for their printers".
+  [Laser printing](https://en.wikipedia.org/wiki/Laser_printing), [Xerography](https://en.wikipedia.org/wiki/Xerography)
+
+- The bicycle derailleur, "the gears the Tour de France refused until 1937" (Derailleur: whole, 34,976; Bicycle gearing: whole,
+  41,729; 1937 Tour de France: whole, 32,735). "They have a cage that holds two pulleys that guide the chain in an S-shaped
+  pattern" (the "jockey pulley or guide pulley (top) and the tension pulley (bottom)"); "The arm is usually implemented with a
+  parallelogram mechanism to keep the cage properly aligned with the chain"; operated "by a Bowden cable": "the change in cable
+  tension moves the chain-guide from side to side"; "The cage rotates in its plane and is spring-loaded to take up chain slack";
+  "Derailleurs require the chain to be in movement in order to shift from one ring or sprocket to another" (you cannot shift
+  standing still). History: "Various derailleur systems were designed and built in the late 19th century"; Vélocio (the page's
+  name for him; Paul de Vivie is our addition) "invented a two-speed rear derailleur in 1905"; Campagnolo's Gran Sport 1949; "In 1937, the derailleur system was introduced to
+  the Tour de France" (Derailleur page); "Prior to 1937" the flip-flop hub was "the only permitted form of gear changing on the Tour
+  de France" (Bicycle gearing page); the 1937 page says Jacques Goddet, who took over in 1937, changed rules and "one of the first
+  rules that he changed was to allow gear changes" (it does not name derailleurs); Simplex's cable-shifted derailleur 1938;
+  Suntour's slant parallelogram 1964; "the successful introduction and promotion of indexed shifting by Shimano in 1985" (not
+  called the first). Numbers: "Most road bicycles have two chainrings, and touring bicycles commonly have three"; "typically
+  between 5 and 12 sprockets"; with 3 chainrings and 8 sprockets "the number of possible gear ratios is 24", "usable" 22, "distinct"
+  "typically 16 to 18"; "Metres of development corresponds to the distance (in metres) traveled by the bicycle for one rotation of
+  the pedals". Not on the pages: the first electronic or wireless shifting, Campagnolo's quick release. Avoid ([citation
+  needed], Derailleur page): "Therefore high-normal types, which allow a quick change to a higher gear, remain the preference."
+  and "Typical cross-country mountain bikes with three front chainrings will use a long cage rear derailleur." Ours: for a 700x25C
+  wheel (about 2.1 m round, not on the page) a 53/11 gear moves the bike about 10 m per pedal turn. Hook: "Riders were not allowed
+  to change gear in the Tour de France until 1937." [Derailleur](https://en.wikipedia.org/wiki/Derailleur),
+  [Bicycle gearing](https://en.wikipedia.org/wiki/Bicycle_gearing),
+  [1937 Tour de France](https://en.wikipedia.org/wiki/1937_Tour_de_France)
+
+- The barometer, "weighing the air with a tube of mercury" (Barometer: part, 39,952 of 61,442; the unread rest is a table and
+  references per its summary, unverified; Torricelli's experiment: url_not_found). "a vertical glass
+  tube closed at the top sitting in an open mercury-filled basin at the bottom"; "Mercury in the tube adjusts until the weight of
+  it balances the atmospheric force exerted on the reservoir"; "One atmosphere (1 atm) is equivalent to 29.92 inches (760 mm) of
+  mercury"; "The average atmospheric pressure at sea level is 1013 hPa (mbar)"; "1 torr = 133.3 Pa"; "a water column of roughly 10.3
+  m (33.8 ft) would be needed" (the same page also says "not 10.5 m": use 10.3). History: the page credits Torricelli with the
+  barometer in 1643 but says the more likely date is 1644, "when Torricelli first reported his experiments"; Pascal had his
+  brother-in-law Florin Perier carry one up the Puy de Dôme: "In September 1648, Perier carefully and meticulously carried out the
+  experiment" ("The column of mercury stood lower"; no height difference printed); aneroid barometer: Lucien Vidi, 1844 (Leibniz
+  "first proposed the concept" about 1700); phones listed: Samsung Galaxy Nexus, Galaxy S3 to S6, Motorola Xoom, and "Apple iPhone 6
+  'and newer iPhones'" (no year, no "first"). Weather: "The larger the change in pressure, especially if more than 3.5 hPa (0.1
+  inHg), the greater the change in weather that can be expected"; a rapid drop means "a low pressure system is approaching, and
+  there is a greater chance of rain"; moved to "an altitude of 1,000 feet (305 m), about 1 inch of mercury (~35 hPa) must be added
+  on to the reading"; its San Francisco table: 1013 hPa at 0 m, 1001 hPa at 106 m, 980 hPa at 283 m. Ours: that table is about 12 hPa per 100 m, so a phone barometer sees about a third of a
+  hectopascal per 3 m storey: how a phone tells which floor you are on. No [citation needed] in the text read (one
+  "[clarification needed]" after the formula). [Barometer](https://en.wikipedia.org/wiki/Barometer)
+
+- The LED bulb, "a blue light painted yellow" (LED lamp: part, 39,953 of 91,144; History of the LED: part, 39,943 of 80,573, body
+  through 2024, the rest references). "The most common method is to combine a blue LED emitter with a yellow phosphor"; the driver
+  turns mains AC into "controlled direct current (DC) electrical power"; heat is "conducted through the back of the die to a
+  suitably designed heat sink or cooling fin, from where it is dissipated via convection"; "increased temperature reduces light
+  output and can cause catastrophic failure"; "LED drivers are essential components of LED lamps to ensure acceptable lifetime and
+  performance". Numbers: LED lamps "exceeding 200 lumens per watt (lm/W)", incandescent "10-17 lm/W", fluorescent "50 to 100 lm/W"
+  (its table: LED 85.8-210, CFL 55.4, incandescent 14.3 lm/W); lifespans "30,000 or more hours, reduced if operated at a higher
+  temperature than specified", incandescent "typically 1000 hours", CFL "about 8,000 hours"; the best "convert more than half the
+  input power into light". History: Nick Holonyak showed a GaAsP red LED on October 9, 1962 at General Electric in Syracuse; earlier
+  ones: Oleg Losev 1927, Biard and Pittman 1961 (infrared); the first blue is inconsistent on the page (lead: Nakamura, Amano and
+  Akasaki "in the early 1990s"; body: Maruska and Rhines, Stanford, 1972, the first blue-violet; Cree's first commercial blue LED,
+  August 1989, silicon carbide; Nakamura's bright blue is "1993" in one page and "1994" in the other); 2014 Nobel Prize in Physics,
+  Isamu Akasaki, Hiroshi Amano and Shuji Nakamura, for "the invention of efficient blue light-emitting diodes, which has enabled
+  bright and energy-saving white light sources"; Toshiba's "first commercial white LED lamp for homes" 2007 (company claims as the
+  page prints them). Not on the pages: the first LED bulb on sale. Avoid ([citation needed]): the incandescent colour-rendering
+  sentence; the "about 80 ... over 95 ... (100 is the ideal value)" CRI sentence; "Higher CRI values can be obtained using more than
+  three LED colors"; the greenhouse sentences (the CFL comparison is "[better source needed]"). Ours: from the table, an LED
+  lamp makes 85.8 / 14.3, six times, up to about 15 times, the light per watt of an incandescent one; 30,000 hours against 1,000 is
+  30 times the life; a bulb that "dies" early is a hot driver more often than a dead chip (the page says heat and driver decide
+  life; it does not rank them). Hook: "The Nobel Prize in Physics went to a blue light." [LED lamp](https://en.wikipedia.org/wiki/Led_lamp),
+  [History of the LED](https://en.wikipedia.org/wiki/History_of_the_LED)
+
+Already in this file (string lights about line 1370, road salt about line 2372, the Times Square ball about line 2820): only the
+additions from this run's reads (Holiday lighting technology whole, 35,404; Christmas lights part, 39,945 of 51,410; Road salt part,
+39,952 of 69,112; Freezing-point depression whole, 22,141; Black ice whole, 17,081; Times Square Ball part, 39,944 of 169,626; the
+Times Square Alliance history page whole, 20,173; List of objects dropped on New Year's Eve whole, 27,311, an old revision, no ball
+data).
+
+- String lights, added: the shunt is "an internal shunt that is intended to activate when the bulb's filament burns out" and "if
+  one shunt fails to close properly, the whole string will fail to light" (what the shunt is made of, and its voltage, are not on
+  these pages: the HowStuffWorks wording at line 1370 stays the source); the old way: "the series circuit connected light sets
+  would go completely dark when a single bulb failed". Numbers: "Traditional C6 bulbs were typically 15 volts, and used in series
+  strings of eight bulbs, or multiples of 8"; "Incandescent miniatures now usually come in sets of 50 or 100" at "2.5 V 170 mA
+  bulbs"; LED sets: "Common is a set of 60 (2 volts per bulb)" and "only 4 watts for a 70-light string"; C7 and C9 bulbs "typically
+  come in sets of 25", "wired in parallel" on 120 V (the page says its notes may be particular to North America; no 230 V figure).
+  History: Edward H. Johnson, "an associate of Thomas Edison", December 1882, "80 red, white and blue electric incandescent light
+  bulbs" ("widely regarded as the Father of Electric Christmas Tree Lights"); the first commercial strings, "in strings of
+  multiples of eight sockets", by General Electric of Harrison, New Jersey (no year); a White House tree with "over a hundred
+  multicolored lights" in 1895. Not on the pages: fire temperatures, the teenager and safety-light story. Avoid: 16 "[citation
+  needed]" sentences on the Holiday page (bubble lights "acquired some popularity during the 1950s", "Many animated displays now
+  use RGB lighting", the fibre-optic tree sentence, the daisy-chain limits, among them). Ours: 50 bulbs at 2.5 V is 125 V, about
+  the 120 V mains, so each bulb takes 120 / 50 = 2.4 V, and with one working shunt 120 / 49 = 2.45 V on each of the rest; a 50-bulb
+  string at 170 mA takes 120 V x 0.17 A = 20.4 W against the page's 4 W for 70 LEDs, about five times as much for fewer lights (a
+  100-bulb set at 2.5 V must be two such strings side by side: our inference).
+  [Holiday lighting technology](https://en.wikipedia.org/wiki/Holiday_lighting_technology),
+  [Christmas lights](https://en.wikipedia.org/wiki/Christmas_lights)
+
+- Road salt, added: the pages give three limits, so quote one. Road salt: "ordinary rock salt is only effective down to a range of −6
+  to −10 °C (21 to 14 °F)" and below that "it can have the opposite effect"; Freezing-point depression: sodium chloride "can depress
+  the freezing point of water to about −21 °C (−6 °F)" (the lab limit); Black ice: salt is "effective down to temperatures of about
+  −18 °C (0 °F)". History: "The use of salt for deicing roads began in the United States in the late 1930s, when New Hampshire
+  experimented ... in 1938"; "about 5,000 tons of salt were applied on U.S. highways" in the 1941-42 winter; "from about 1 million
+  tons in the mid-1950s to nearly 10 million tons less than a decade later"; its table, thousand tonnes a year: United States
+  20,910 (2024), Canada 3,939.9 (2024), Germany 1,590 (2010), Japan 941 (2024), China 600 (2025). Cost and harm: calcium chloride
+  "melts ice almost three times quicker" but costs "five times more" to make; magnesium chloride "$100–180 per ton in comparison
+  to $20–30 for regular sodium chloride"; the EPA "approximates" "$5 billion in repairs to cars, trucks, bridges, and roads" a
+  year; on unsalted roads "cosmetic corrosion damages decreased by 50%"; "Water starts to taste salty when chloride concentrations
+  exceed 250 mg/L". Black ice: "a coating of glaze ice ... The ice itself is not black, but visually transparent"; "often
+  interleaved with wet pavement, which is nearly identical in appearance"; "most prevalent during the early morning hours". The
+  only [citation needed] read is a lauric-acid line on the freezing-point page. [Road salt](https://en.wikipedia.org/wiki/Road_salt),
+  [Freezing-point depression](https://en.wikipedia.org/wiki/Freezing-point_depression),
+  [Black ice](https://en.wikipedia.org/wiki/Black_ice)
+
+- Times Square ball, added (line 2820 stays the main entry): Wikipedia calls the Constellation Ball "the seventh iteration which
+  debuted for 2025–26", so the official page's "the ninth Ball" is the odd one out (the same page says "Seven versions"): write
+  "seventh". The 1907 ball was built by Artkraft Strauss, "headed by a Ukrainian metalworker named Jacob Starr" (Wikipedia; the
+  official page: "a young immigrant metalworker named Jacob Starr"). The drop begins "at 11:59:00 p.m. ET" and rests "at 12:00:00
+  a.m.", down "a specially designed flagpole" (about a minute: our inference; the page gives no seconds); the helper's paraphrase: it
+  is started from a control room and synchronised to a NIST time signal by satellite. Still not on the pages: the pole's height, the
+  LED count of this ball, a new ball for 2026-27 (the 2026-27 guest is "TBA").
+  [Times Square Ball](https://en.wikipedia.org/wiki/Times_Square_Ball),
+  [Times Square Alliance](https://timessquarenyc.org/nye/nye-history-times-square-ball)
+
+Zero list after this entry (unchanged from the 23:02 grep; confirm with grep before picking): AirPods and true wireless earbuds,
+electric razor, lawn mower, paper shredder, smartwatch; one hit only: loudspeaker, treadmill, windshield wiper. Still to source:
+a maker's page for the heart-rate "green light" and for the inkjet heater temperature; the first xerographic copy (1938); sales
+numbers for vinyl (RIAA or BPI); the pole height and LED count of the Times Square ball.

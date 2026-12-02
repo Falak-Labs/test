@@ -70,6 +70,19 @@
 #    Voice Trigger (2023) pages are a primary source for the wake-word build (say "Apple describes", not "every speaker does");
 #    NHTSA's rear-visibility rule (79 FR 19178): a 10 by 20 ft zone, image within 2.0 s of reverse, all new cars under 10,000 lb
 #    from May 1 2018 (only the first 39,872 of 491,900 characters read; the S5 text is still unread).
+# 12) Dec 2 00:03 entry: ten more zero-list builds went into ideas.md (rumble strips and the musical road, garage door opener,
+#    Tower Bridge and the bascule, vinyl record, fitness-tracker heart-rate light, inkjet (Canon's soldering-iron accident),
+#    laser printer (xerography), derailleur (Tour de France gears from 1937), barometer, LED bulb (blue LED, 2014 Nobel)).
+#    Still at zero from the 23:02 list: AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder,
+#    smartwatch; one hit only: loudspeaker, treadmill, windshield wiper. Gaps to close before a script: the heart-rate "green
+#    light" is NOT on the Wikipedia pages (needs a maker's or a paper page); the inkjet heater temperature and microseconds;
+#    the first xerographic copy (1938); the laser fuser's "427 C" is an "up to" figure (check a maker); Wikipedia's
+#    "Torricelli's experiment" answered url_not_found (do not retry). The three December ideas (string lights, road salt,
+#    Times Square ball) were ALREADY in ideas.md (about lines 1370, 2372, 2820): grep "shunt", "road salt", "Constellation"
+#    before reading them again; only small additions went in. Dreamina's Seedance 2.5 pages (free online, credits, Draft) give
+#    no free-tier number and no commercial-use line. The sibling task "Higgsfield runner (this computer)"
+#    (trig_016hZ7y3HSktsrgbo86WDWGP, bound to the owner's computer, 8 * * * *) fired at 23:09 PT and succeeded; this cloud task
+#    (trig_01NPjox2BW13X1wFiNq8vZ6Q, 44 * * * *) still has no Chrome.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
