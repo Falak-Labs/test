@@ -1,0 +1,1128 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 69.075,
+ "words": 201,
+ "words_per_sec": 2.91,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.301,
+   "text": "Your car's passenger mirror shrinks the road on purpose.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "car's",
+     "start": 0.28,
+     "end": 0.56
+    },
+    {
+     "w": "passenger",
+     "start": 0.68,
+     "end": 1.04
+    },
+    {
+     "w": "mirror",
+     "start": 1.12,
+     "end": 1.44
+    },
+    {
+     "w": "shrinks",
+     "start": 1.52,
+     "end": 1.84
+    },
+    {
+     "w": "the",
+     "start": 1.92,
+     "end": 2.0
+    },
+    {
+     "w": "road",
+     "start": 2.08,
+     "end": 2.32
+    },
+    {
+     "w": "on",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "w": "purpose.",
+     "start": 2.56,
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.651,
+   "end": 8.238,
+   "text": "A flat mirror shows true sizes. So why does this one shrink things?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.651,
+     "end": 3.731
+    },
+    {
+     "w": "flat",
+     "start": 3.811,
+     "end": 4.051
+    },
+    {
+     "w": "mirror",
+     "start": 4.131,
+     "end": 4.451
+    },
+    {
+     "w": "shows",
+     "start": 4.531,
+     "end": 4.771
+    },
+    {
+     "w": "true",
+     "start": 4.851,
+     "end": 5.091
+    },
+    {
+     "w": "sizes.",
+     "start": 5.171,
+     "end": 5.931
+    },
+    {
+     "w": "So",
+     "start": 6.131,
+     "end": 6.291
+    },
+    {
+     "w": "why",
+     "start": 6.531,
+     "end": 6.691
+    },
+    {
+     "w": "does",
+     "start": 6.771,
+     "end": 6.851
+    },
+    {
+     "w": "this",
+     "start": 6.931,
+     "end": 7.091
+    },
+    {
+     "w": "one",
+     "start": 7.171,
+     "end": 7.331
+    },
+    {
+     "w": "shrink",
+     "start": 7.411,
+     "end": 7.731
+    },
+    {
+     "w": "things?",
+     "start": 7.931,
+     "end": 8.371
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.588,
+   "end": 14.678,
+   "text": "A flat mirror shows a thin slice of road. A mirror curved like the back of a spoon shows much more.",
+   "words": [
+    {
+     "w": "A",
+     "start": 8.588,
+     "end": 8.7
+    },
+    {
+     "w": "flat",
+     "start": 8.78,
+     "end": 9.02
+    },
+    {
+     "w": "mirror",
+     "start": 9.1,
+     "end": 9.42
+    },
+    {
+     "w": "shows",
+     "start": 9.5,
+     "end": 9.74
+    },
+    {
+     "w": "a",
+     "start": 9.82,
+     "end": 9.94
+    },
+    {
+     "w": "thin",
+     "start": 10.06,
+     "end": 10.22
+    },
+    {
+     "w": "slice",
+     "start": 10.3,
+     "end": 10.62
+    },
+    {
+     "w": "of",
+     "start": 10.66,
+     "end": 10.7
+    },
+    {
+     "w": "road.",
+     "start": 10.78,
+     "end": 11.238
+    },
+    {
+     "w": "A",
+     "start": 11.36,
+     "end": 11.44
+    },
+    {
+     "w": "mirror",
+     "start": 11.52,
+     "end": 11.76
+    },
+    {
+     "w": "curved",
+     "start": 11.92,
+     "end": 12.24
+    },
+    {
+     "w": "like",
+     "start": 12.32,
+     "end": 12.4
+    },
+    {
+     "w": "the",
+     "start": 12.48,
+     "end": 12.56
+    },
+    {
+     "w": "back",
+     "start": 12.68,
+     "end": 12.8
+    },
+    {
+     "w": "of",
+     "start": 12.84,
+     "end": 12.88
+    },
+    {
+     "w": "a",
+     "start": 12.92,
+     "end": 12.96
+    },
+    {
+     "w": "spoon",
+     "start": 13.04,
+     "end": 13.52
+    },
+    {
+     "w": "shows",
+     "start": 13.6,
+     "end": 13.84
+    },
+    {
+     "w": "much",
+     "start": 14.0,
+     "end": 14.24
+    },
+    {
+     "w": "more.",
+     "start": 14.32,
+     "end": 14.88
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.028,
+   "end": 19.138,
+   "text": "But a wider view makes everything look smaller. Why is that a problem?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.028,
+     "end": 15.188
+    },
+    {
+     "w": "a",
+     "start": 15.228,
+     "end": 15.268
+    },
+    {
+     "w": "wider",
+     "start": 15.428,
+     "end": 15.748
+    },
+    {
+     "w": "view",
+     "start": 15.828,
+     "end": 16.068
+    },
+    {
+     "w": "makes",
+     "start": 16.148,
+     "end": 16.388
+    },
+    {
+     "w": "everything",
+     "start": 16.548,
+     "end": 16.948
+    },
+    {
+     "w": "look",
+     "start": 17.028,
+     "end": 17.108
+    },
+    {
+     "w": "smaller.",
+     "start": 17.188,
+     "end": 17.748
+    },
+    {
+     "w": "Why",
+     "start": 18.028,
+     "end": 18.188
+    },
+    {
+     "w": "is",
+     "start": 18.268,
+     "end": 18.348
+    },
+    {
+     "w": "that",
+     "start": 18.388,
+     "end": 18.428
+    },
+    {
+     "w": "a",
+     "start": 18.508,
+     "end": 18.548
+    },
+    {
+     "w": "problem?",
+     "start": 18.588,
+     "end": 19.308
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.488,
+   "end": 24.999,
+   "text": "Your brain reads small as far away. So a car that looks far back may be close.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 19.488,
+     "end": 19.669
+    },
+    {
+     "w": "brain",
+     "start": 19.829,
+     "end": 19.989
+    },
+    {
+     "w": "reads",
+     "start": 20.149,
+     "end": 20.309
+    },
+    {
+     "w": "small",
+     "start": 20.389,
+     "end": 20.869
+    },
+    {
+     "w": "as",
+     "start": 20.989,
+     "end": 21.109
+    },
+    {
+     "w": "far",
+     "start": 21.189,
+     "end": 21.349
+    },
+    {
+     "w": "away.",
+     "start": 21.429,
+     "end": 22.119
+    },
+    {
+     "w": "So",
+     "start": 22.239,
+     "end": 22.359
+    },
+    {
+     "w": "a",
+     "start": 22.439,
+     "end": 22.519
+    },
+    {
+     "w": "car",
+     "start": 22.639,
+     "end": 22.759
+    },
+    {
+     "w": "that",
+     "start": 22.839,
+     "end": 22.919
+    },
+    {
+     "w": "looks",
+     "start": 23.039,
+     "end": 23.159
+    },
+    {
+     "w": "far",
+     "start": 23.239,
+     "end": 23.479
+    },
+    {
+     "w": "back",
+     "start": 23.719,
+     "end": 23.959
+    },
+    {
+     "w": "may",
+     "start": 24.039,
+     "end": 24.119
+    },
+    {
+     "w": "be",
+     "start": 24.199,
+     "end": 24.279
+    },
+    {
+     "w": "close.",
+     "start": 24.519,
+     "end": 25.079
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.349,
+   "end": 28.188,
+   "text": "So why not use a flat mirror on both sides?",
+   "words": [
+    {
+     "w": "So",
+     "start": 25.349,
+     "end": 25.509
+    },
+    {
+     "w": "why",
+     "start": 25.749,
+     "end": 25.909
+    },
+    {
+     "w": "not",
+     "start": 25.989,
+     "end": 26.069
+    },
+    {
+     "w": "use",
+     "start": 26.149,
+     "end": 26.229
+    },
+    {
+     "w": "a",
+     "start": 26.309,
+     "end": 26.469
+    },
+    {
+     "w": "flat",
+     "start": 26.629,
+     "end": 26.789
+    },
+    {
+     "w": "mirror",
+     "start": 26.949,
+     "end": 27.109
+    },
+    {
+     "w": "on",
+     "start": 27.229,
+     "end": 27.349
+    },
+    {
+     "w": "both",
+     "start": 27.469,
+     "end": 27.589
+    },
+    {
+     "w": "sides?",
+     "start": 27.669,
+     "end": 28.309
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.538,
+   "end": 35.66,
+   "text": "The driver's mirror is close to your eyes, so flat works. The far mirror would show only a strip, so it curves.",
+   "words": [
+    {
+     "w": "The",
+     "start": 28.538,
+     "end": 28.652
+    },
+    {
+     "w": "driver's",
+     "start": 28.812,
+     "end": 29.052
+    },
+    {
+     "w": "mirror",
+     "start": 29.132,
+     "end": 29.452
+    },
+    {
+     "w": "is",
+     "start": 29.532,
+     "end": 29.692
+    },
+    {
+     "w": "close",
+     "start": 29.852,
+     "end": 30.012
+    },
+    {
+     "w": "to",
+     "start": 30.052,
+     "end": 30.092
+    },
+    {
+     "w": "your",
+     "start": 30.172,
+     "end": 30.252
+    },
+    {
+     "w": "eyes,",
+     "start": 30.332,
+     "end": 30.892
+    },
+    {
+     "w": "so",
+     "start": 31.012,
+     "end": 31.132
+    },
+    {
+     "w": "flat",
+     "start": 31.292,
+     "end": 31.532
+    },
+    {
+     "w": "works.",
+     "start": 31.612,
+     "end": 32.162
+    },
+    {
+     "w": "The",
+     "start": 32.242,
+     "end": 32.322
+    },
+    {
+     "w": "far",
+     "start": 32.402,
+     "end": 32.562
+    },
+    {
+     "w": "mirror",
+     "start": 32.642,
+     "end": 32.962
+    },
+    {
+     "w": "would",
+     "start": 33.082,
+     "end": 33.202
+    },
+    {
+     "w": "show",
+     "start": 33.322,
+     "end": 33.442
+    },
+    {
+     "w": "only",
+     "start": 33.522,
+     "end": 33.682
+    },
+    {
+     "w": "a",
+     "start": 33.762,
+     "end": 33.842
+    },
+    {
+     "w": "strip,",
+     "start": 33.922,
+     "end": 34.522
+    },
+    {
+     "w": "so",
+     "start": 34.682,
+     "end": 34.842
+    },
+    {
+     "w": "it",
+     "start": 34.922,
+     "end": 35.002
+    },
+    {
+     "w": "curves.",
+     "start": 35.082,
+     "end": 35.802
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.01,
+   "end": 40.706,
+   "text": "But even a curved mirror cannot show everything. A car can hide beside you.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.01,
+     "end": 36.159
+    },
+    {
+     "w": "even",
+     "start": 36.239,
+     "end": 36.479
+    },
+    {
+     "w": "a",
+     "start": 36.519,
+     "end": 36.559
+    },
+    {
+     "w": "curved",
+     "start": 36.639,
+     "end": 37.039
+    },
+    {
+     "w": "mirror",
+     "start": 37.119,
+     "end": 37.439
+    },
+    {
+     "w": "cannot",
+     "start": 37.519,
+     "end": 37.839
+    },
+    {
+     "w": "show",
+     "start": 37.919,
+     "end": 38.079
+    },
+    {
+     "w": "everything.",
+     "start": 38.159,
+     "end": 38.799
+    },
+    {
+     "w": "A",
+     "start": 39.029,
+     "end": 39.189
+    },
+    {
+     "w": "car",
+     "start": 39.349,
+     "end": 39.509
+    },
+    {
+     "w": "can",
+     "start": 39.589,
+     "end": 39.749
+    },
+    {
+     "w": "hide",
+     "start": 39.829,
+     "end": 39.989
+    },
+    {
+     "w": "beside",
+     "start": 40.109,
+     "end": 40.389
+    },
+    {
+     "w": "you.",
+     "start": 40.469,
+     "end": 40.869
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.056,
+   "end": 45.889,
+   "text": "So glance over your shoulder before you change lanes. It shows what the mirror cannot.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.056,
+     "end": 41.212
+    },
+    {
+     "w": "glance",
+     "start": 41.452,
+     "end": 41.772
+    },
+    {
+     "w": "over",
+     "start": 41.852,
+     "end": 41.932
+    },
+    {
+     "w": "your",
+     "start": 42.012,
+     "end": 42.172
+    },
+    {
+     "w": "shoulder",
+     "start": 42.292,
+     "end": 42.572
+    },
+    {
+     "w": "before",
+     "start": 42.732,
+     "end": 42.892
+    },
+    {
+     "w": "you",
+     "start": 42.972,
+     "end": 43.052
+    },
+    {
+     "w": "change",
+     "start": 43.172,
+     "end": 43.292
+    },
+    {
+     "w": "lanes.",
+     "start": 43.372,
+     "end": 44.092
+    },
+    {
+     "w": "It",
+     "start": 44.172,
+     "end": 44.332
+    },
+    {
+     "w": "shows",
+     "start": 44.492,
+     "end": 44.652
+    },
+    {
+     "w": "what",
+     "start": 44.732,
+     "end": 44.812
+    },
+    {
+     "w": "the",
+     "start": 44.892,
+     "end": 44.932
+    },
+    {
+     "w": "mirror",
+     "start": 44.972,
+     "end": 45.212
+    },
+    {
+     "w": "cannot.",
+     "start": 45.292,
+     "end": 46.012
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.239,
+   "end": 50.523,
+   "text": "Follow along, because next we are building the little switch on a ceiling fan.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.239,
+     "end": 46.502
+    },
+    {
+     "w": "along,",
+     "start": 46.742,
+     "end": 47.142
+    },
+    {
+     "w": "because",
+     "start": 47.302,
+     "end": 47.462
+    },
+    {
+     "w": "next",
+     "start": 47.542,
+     "end": 47.862
+    },
+    {
+     "w": "we",
+     "start": 48.022,
+     "end": 48.102
+    },
+    {
+     "w": "are",
+     "start": 48.182,
+     "end": 48.262
+    },
+    {
+     "w": "building",
+     "start": 48.422,
+     "end": 48.582
+    },
+    {
+     "w": "the",
+     "start": 48.622,
+     "end": 48.662
+    },
+    {
+     "w": "little",
+     "start": 48.822,
+     "end": 48.982
+    },
+    {
+     "w": "switch",
+     "start": 49.062,
+     "end": 49.462
+    },
+    {
+     "w": "on",
+     "start": 49.502,
+     "end": 49.542
+    },
+    {
+     "w": "a",
+     "start": 49.622,
+     "end": 49.702
+    },
+    {
+     "w": "ceiling",
+     "start": 49.782,
+     "end": 50.022
+    },
+    {
+     "w": "fan.",
+     "start": 50.102,
+     "end": 50.662
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.873,
+   "end": 55.365,
+   "text": "A curve shows more road, but smaller, so things look farther than they are.",
+   "words": [
+    {
+     "w": "A",
+     "start": 50.873,
+     "end": 51.022
+    },
+    {
+     "w": "curve",
+     "start": 51.182,
+     "end": 51.342
+    },
+    {
+     "w": "shows",
+     "start": 51.422,
+     "end": 51.662
+    },
+    {
+     "w": "more",
+     "start": 51.742,
+     "end": 51.982
+    },
+    {
+     "w": "road,",
+     "start": 52.062,
+     "end": 52.622
+    },
+    {
+     "w": "but",
+     "start": 52.702,
+     "end": 52.782
+    },
+    {
+     "w": "smaller,",
+     "start": 52.942,
+     "end": 53.532
+    },
+    {
+     "w": "so",
+     "start": 53.612,
+     "end": 53.692
+    },
+    {
+     "w": "things",
+     "start": 53.772,
+     "end": 53.932
+    },
+    {
+     "w": "look",
+     "start": 54.012,
+     "end": 54.172
+    },
+    {
+     "w": "farther",
+     "start": 54.252,
+     "end": 54.572
+    },
+    {
+     "w": "than",
+     "start": 54.652,
+     "end": 54.812
+    },
+    {
+     "w": "they",
+     "start": 54.892,
+     "end": 54.972
+    },
+    {
+     "w": "are.",
+     "start": 55.092,
+     "end": 55.532
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 55.715,
+   "end": 61.582,
+   "text": "In the United States, the driver's mirror must be flat. In Europe, the warning is not even required.",
+   "words": [
+    {
+     "w": "In",
+     "start": 55.715,
+     "end": 55.83
+    },
+    {
+     "w": "the",
+     "start": 55.87,
+     "end": 55.91
+    },
+    {
+     "w": "United",
+     "start": 56.07,
+     "end": 56.23
+    },
+    {
+     "w": "States,",
+     "start": 56.39,
+     "end": 56.95
+    },
+    {
+     "w": "the",
+     "start": 56.99,
+     "end": 57.03
+    },
+    {
+     "w": "driver's",
+     "start": 57.11,
+     "end": 57.51
+    },
+    {
+     "w": "mirror",
+     "start": 57.59,
+     "end": 57.91
+    },
+    {
+     "w": "must",
+     "start": 58.07,
+     "end": 58.31
+    },
+    {
+     "w": "be",
+     "start": 58.39,
+     "end": 58.47
+    },
+    {
+     "w": "flat.",
+     "start": 58.55,
+     "end": 59.055
+    },
+    {
+     "w": "In",
+     "start": 59.17,
+     "end": 59.25
+    },
+    {
+     "w": "Europe,",
+     "start": 59.33,
+     "end": 59.89
+    },
+    {
+     "w": "the",
+     "start": 59.93,
+     "end": 59.97
+    },
+    {
+     "w": "warning",
+     "start": 60.05,
+     "end": 60.29
+    },
+    {
+     "w": "is",
+     "start": 60.37,
+     "end": 60.45
+    },
+    {
+     "w": "not",
+     "start": 60.53,
+     "end": 60.61
+    },
+    {
+     "w": "even",
+     "start": 60.69,
+     "end": 60.85
+    },
+    {
+     "w": "required.",
+     "start": 61.17,
+     "end": 61.73
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 61.932,
+   "end": 64.972,
+   "text": "And congrats, you just built a side mirror yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 61.932,
+     "end": 62.092
+    },
+    {
+     "w": "congrats,",
+     "start": 62.212,
+     "end": 63.052
+    },
+    {
+     "w": "you",
+     "start": 63.132,
+     "end": 63.212
+    },
+    {
+     "w": "just",
+     "start": 63.292,
+     "end": 63.452
+    },
+    {
+     "w": "built",
+     "start": 63.532,
+     "end": 63.612
+    },
+    {
+     "w": "a",
+     "start": 63.692,
+     "end": 63.772
+    },
+    {
+     "w": "side",
+     "start": 63.892,
+     "end": 64.012
+    },
+    {
+     "w": "mirror",
+     "start": 64.092,
+     "end": 64.332
+    },
+    {
+     "w": "yourself.",
+     "start": 64.452,
+     "end": 65.132
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.322,
+   "end": 69.075,
+   "text": "It warns you every day, and you still park by the beeping.",
+   "words": [
+    {
+     "w": "It",
+     "start": 65.322,
+     "end": 65.479
+    },
+    {
+     "w": "warns",
+     "start": 65.559,
+     "end": 65.839
+    },
+    {
+     "w": "you",
+     "start": 65.879,
+     "end": 66.119
+    },
+    {
+     "w": "every",
+     "start": 66.319,
+     "end": 66.519
+    },
+    {
+     "w": "day,",
+     "start": 66.599,
+     "end": 67.209
+    },
+    {
+     "w": "and",
+     "start": 67.289,
+     "end": 67.369
+    },
+    {
+     "w": "you",
+     "start": 67.449,
+     "end": 67.609
+    },
+    {
+     "w": "still",
+     "start": 67.809,
+     "end": 68.009
+    },
+    {
+     "w": "park",
+     "start": 68.129,
+     "end": 68.249
+    },
+    {
+     "w": "by",
+     "start": 68.329,
+     "end": 68.409
+    },
+    {
+     "w": "the",
+     "start": 68.449,
+     "end": 68.489
+    },
+    {
+     "w": "beeping.",
+     "start": 68.569,
+     "end": 69.289
+    }
+   ]
+  }
+ ]
+}
