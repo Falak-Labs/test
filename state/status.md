@@ -1,4 +1,4 @@
-# Post status 2026-12-01T19:31:39+00:00
+# Post status 2026-12-02T06:56:58+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -162,12 +162,22 @@
 | ep124-blackbox | en.tiktok | scheduled (not re-read) |  | 2026-12-02T14:00:00.000Z |
 | ep125-touchscreen | en.instagram | scheduled (not re-read) |  | 2026-12-02T16:30:00.000Z |
 | ep125-touchscreen | en.tiktok | scheduled (not re-read) |  | 2026-12-02T16:30:00.000Z |
+| ep126-gps | en.instagram | scheduled (not re-read) |  | 2026-12-02T19:00:00.000Z |
+| ep126-gps | en.tiktok | scheduled (not re-read) |  | 2026-12-02T19:00:00.000Z |
+| ep127-golfball | en.instagram | scheduled (not re-read) |  | 2026-12-02T21:30:00.000Z |
+| ep127-golfball | en.tiktok | scheduled (not re-read) |  | 2026-12-02T21:30:00.000Z |
+| ep128-seacable | en.instagram | scheduled (not re-read) |  | 2026-12-03T00:00:00.000Z |
+| ep128-seacable | en.tiktok | scheduled (not re-read) |  | 2026-12-03T00:00:00.000Z |
+| ep129-tappay | en.instagram | scheduled (not re-read) |  | 2026-12-03T02:30:00.000Z |
+| ep129-tappay | en.tiktok | scheduled (not re-read) |  | 2026-12-03T02:30:00.000Z |
 | ep13-vault | ar.instagram | sent |  | 2026-11-10T17:01:58.958Z https://www.instagram.com/reel/DfkZO4whSgv/ |
 | ep13-vault | ar.tiktok | sent |  | 2026-11-11T03:29:41.924Z https://www.tiktok.com/@kef.tenbeni/video/7706750676319227150?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep13-vault | ar.youtube | sent |  | 2026-11-11T17:12:00.982Z https://www.youtube.com/shorts/RPJuxXnDTRI |
 | ep13-vault | en.instagram | sent |  | 2026-11-10T17:02:20.290Z https://www.instagram.com/reel/DfkZPeCRuka/ |
 | ep13-vault | en.tiktok | sent |  | 2026-11-10T17:04:00.913Z https://www.tiktok.com/@congratsengineer/video/7706588826172476685?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep13-vault | en.youtube | sent |  | 2026-11-11T17:12:00.828Z https://www.youtube.com/shorts/vTAqyFKXt1k |
+| ep130-halo | en.instagram | scheduled (not re-read) |  | 2026-12-03T14:00:00.000Z |
+| ep130-halo | en.tiktok | scheduled (not re-read) |  | 2026-12-03T14:00:00.000Z |
 | ep14-aircon | ar.instagram | sent |  | 2026-11-10T17:12:22.703Z https://www.instagram.com/reel/DfkaaotRbha/ |
 | ep14-aircon | ar.tiktok | sent |  | 2026-11-11T03:31:06.416Z https://www.tiktok.com/@kef.tenbeni/video/7706751049536736526?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep14-aircon | ar.youtube | sent |  | 2026-11-11T17:20:09.935Z https://www.youtube.com/shorts/zktlzsXnk9Q |
