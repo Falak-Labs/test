@@ -298,6 +298,26 @@
 #    WaterSense product page answers 302 and its target is refused (PROVENANCE_REQUIRED); the 2017 snapshot FAQ opens. Hook grading: check_hook.py takes a
 #    kit name; for a bare line import its grade() with importlib under python3 -I (the marshmallow's "full of air" wording graded 8.5 and failed, "half
 #    air" 6.0). No video job, no stills, no new pair (point 3).
+# 30) Dec 2 12:06 entry (run 205, cloud, no Chrome again): three more everyday builds went into ideas.md, all at zero in the
+#    repo (grep 11:45 to 12:00 PT, ideas.md, LINEUP.md, episodes.yml, queue.yml and the file names): the weather balloon
+#    (NWS, NOAA and HowStuffWorks pages: launched twice a day, "simultaneously" from 92 stations; a 5-foot balloon swells to
+#    20-25 feet and bursts at around 100,000 feet; GPS gives the wind; the pages disagree on the top height, on whether the
+#    sonde has a pressure sensor and on what happens to the box afterwards), the pulse oximeter (two colours of light
+#    through a fingertip; the heartbeat "noise" Aoyagi turned into the signal, 1972 on two pages while the years 1971 to
+#    1975 disagree; no health number goes in a script) and braces (compression on one side of the root, tension on the
+#    other; a nickel-titanium wire; the pages disagree on how the wire works, so say "a wire that springs back"). The two
+#    builds left open at 11:30 are read: windshield washer fluid (numbers only, no page says why a mix freezes lower, so it
+#    needs one more page before it is a job) and the poinsettia (a plant trick: a one-off for the Christmas weeks). The
+#    traffic light's loop was already an item (about line 4672): only the FHWA numbers (a 6 by 6 ft loop) went in. Nothing
+#    new for trends or free sources: all 18 searches returned pages ideas.md already holds. Reader lessons: five readers in
+#    parallel, each with at most 5 pages and a 900-word limit, all reported in 71 to 111 seconds (the 11:30 reader that
+#    failed had 9 pages and a 1,500-word limit); the quote check by SendMessage to the five finished readers (about 110
+#    strings) found no wording error; electronics.howstuffworks.com/question234.htm answers client_error and RevZilla gives
+#    only navigation text word for word (do not retry either); the FHWA chapter and the Google Patents page come back at
+#    about 40,000 characters. Git: do NOT run the stored prompt's "git pull --rebase" or a plain checkout of the stale local
+#    main (it ran past 2 minutes, exit 143, and moved HEAD off the newest commit): point 1 (a fetch started with nohup in
+#    the background) finished in under 20 seconds. Read-only MCP: balance 12.49 (unchanged). No video job, no stills, no new
+#    pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
