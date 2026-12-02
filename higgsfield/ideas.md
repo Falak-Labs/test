@@ -18971,3 +18971,108 @@ Open after this pass
   sump pump, bidet, inhaler, deodorant or antiperspirant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk, glue stick, mousetrap, fly swatter, bug zapper,
   nail gun; one to seven passing hits to check first: compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors. Pick the ones a normal person uses
   every week and has wondered about (the STYLE v4 topic rule).
+
+## 2026-12-02 03:14 PT (hourly runner, cloud run, second pass: the SPF and extinguisher gaps closed, and four more everyday builds)
+
+Three page-reader reports on 11 addresses (all read; the mouse page and the AAD page only in part, counts below) and 7 searches (Wikipedia searches with allowed_domains first, as the
+  QUICKSTART says). Same conventions as the 03:08 entry: quotes are the pages' words as the readers relayed them, "not on the page" means not in the part read, [S] is a summary
+  that is not used as a fact, "ours" is our own arithmetic. Word-boundary grep at about 03:05 PT found no item for the computer mouse, the bicycle helmet, the clothes dryer or the
+  light switch in ideas.md, LINEUP.md, episodes.yml or the kit/series file names. A grep of the audio sources (freesound, Zapsplat, Sonniss, Mixkit, Incompetech, YouTube's audio
+  library, Uppbeat, Epidemic, Artlist) found every one already in this file, so no new search was made for them. Nothing here needs a video job or a still.
+
+Gaps from the 03:08 entry, closed
+- SPF numbers (AAD page "How to decode a sunscreen label", read to 39,883 of 48,773 characters; its "Last updated: 9/21/26" comes from the summary of the unread tail). Word for word:
+  "SPF 15 filters out 93% of the sun's UVB rays." and "SPF 30 filters out 97% of the sun's UVB rays." SPF 50: not on the page (ours: 1/50 reaches the skin, so 98% is blocked, which
+  matches the page's other two figures: 1/15 gives 93.3% and 1/30 gives 96.7%). Reapply "Every 2 hours", and after toweling off, sweating or swimming; water-resistant products every
+  40 or 80 minutes; "Broad spectrum means the sunscreen can protect you from both types of harmful UV rays, ultraviolet A (UVA) and ultraviolet B (UVB) rays."; "The AAD recommends using
+  an SPF 30 or higher." The amount: the page's own line is only in the summary ("applied liberally and often"). FDA's consumer page (content current as of 10/16/2026): "Higher SPF values
+  (up to 50) provide greater sunburn protection", "An average-sized adult or child needs at least one ounce of sunscreen" (ours: about 30 ml; the Wikipedia summary in the first pass said
+  about 35 ml for a body: [S], unchecked), "Apply 15 minutes before sun exposure", "Reapply at least every two hours, and more often if you're swimming or sweating", and it recommends "SPF
+  values of 15 or higher" for regular use (AAD says 30 or higher: a different minimum, not a contradiction). FDA's SPF page (content current as of 07/14/2017): "SPF is a measure of how
+  much solar energy (UV radiation) is required to produce sunburn on protected skin" and "As the SPF value increases, sunburn protection increases"; no percentages. All of this is each
+  page's own guidance, not checked by us.
+  [AAD](https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/understand-sunscreen-labels), [FDA, consumer page](https://fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun), [FDA, SPF](https://www.fda.gov/about-fda/center-drug-evaluation-and-research-cder/sun-protection-factor-spf)
+- How a fire extinguisher is released. NSW Fire and Rescue (no date on the page): "Pull pin at the top of the extinguisher, breaking the seal. When in place, the pin keeps the handle from
+  being pressed and accidentally operating the extinguisher."; "Squeeze the handles together to discharge the extinguishing agent inside. To stop discharge, release the handles.";
+  "Aim the nozzle or outlet towards the base of the fire."; PASS is Pull (Pin), Aim, Squeeze, Sweep (this page does not spell the letters out); "Approach the fire standing at a safe
+  distance."; "Only ever operate an extinguisher if safe to do so. If in doubt, get out."; "a water extinguisher must never be used on any fire involving electrical equipment." Florida
+  Tech: "Squeeze the top handle or lever. This depresses a button that releases the pressurized extinguishing agent in the extinguisher." and PASS "stands for Pull, Aim, Squeeze, and
+  Sweep". Boston University (metadata last updated 2017-04-25): "Pull the safety pin", "Squeeze the handle to discharge the material", "Aim the hose of the extinguisher at the base of the
+  fire." No page gives a distance in feet or metres, a discharge time, or a rule for the letter classes. So the mechanism for a script is: the pin blocks the handle, squeezing the handle
+  presses a button that releases the pressurised agent, you aim at the base and sweep.
+  [NSW Fire and Rescue](https://fire.nsw.gov.au/page.php?id=632), [Florida Tech](https://www.fit.edu/security/safety-and-security-tips/fire-extinguishers/), [Boston University](https://www.bu.edu/ehs/ehs-topics/fire-safety/fire-extinguisher/the-pass-method-for-fire-extinguishers)
+
+Everyday builds
+
+- The computer mouse (Wikipedia "Computer mouse", 39,947 of 156,296 characters word for word, about 26%, the rest [S] not used; "The Mother of All Demos", whole; with the helpers' notes).
+  Origin: Douglas Engelbart (SRI's Augmentation Research Center) first noted the idea on 14 Nov 1963; Bill English joined in 1964 and "helped Engelbart build the first mouse prototype";
+  the first mouse was "a bulky device" with two potentiometers and wheels (the materials are not on the page); English's July 1965 publication is the earliest known written use of the
+  name, which "likely originated" from the device's look, a mouse with the cord as its tail (Roger Bates: the cursor was called "CAT" and seemed to chase it); the first public showing,
+  9 Dec 1968 (ours: next Wednesday is its 58th anniversary); Telefunken in Germany showed a ball mouse in a sales brochure on 2 Oct 1968 (46 systems sold or leased; the mouse added DM 1,500
+  a unit); earlier ideas: Ralph Benjamin's "roller ball" (1946, patented 1947, kept secret) and Kenyon Taylor's DATAR trackball (1952), which used a standard five-pin bowling ball. How it works:
+  the ball mouse (Xerox PARC, Bill English, 1972) has two rollers 90 degrees apart and a spring-loaded third roller at 45 degrees that presses the ball against them; each roller's encoder
+  wheel has slots that interrupt infrared beams, and two offset beams per disc give the direction; the ball is "mostly steel, with a precision spherical rubber surface"; the optical sensor
+  is "essentially, a tiny low-resolution video camera" taking successive images (images per second and DPI: not in the part read). Breaks and fixes: early optical mice needed pre-printed
+  pads; LED mice are "usually unable to detect movement on specular surfaces like polished stone" and laser diodes do better; early mice were corded, many are now radio (no dates on the
+  page); milestones: Xerox Alto 1973, Logitech P4 1982, Microsoft Mouse 1983, Macintosh 1984, Amiga 1000 and Atari ST 1985. The demo page: Fall Joint Computer Conference, Civic Auditorium,
+  San Francisco, about 1,000 attendees, a 90-minute live demo of NLS (oN-Line System), an Eidophor projector with a 6.7 m (22 ft) screen, two homemade 1,200-baud modems (one per
+  direction) on a leased line to a computer in Menlo Park, two microwave links for video; windows, hypertext, graphics, video conferencing, word processing and a real-time editor in one
+  system; the mouse moved the pointer, highlighted text, resized windows, and clicking underlined text followed a link; funded by NASA and ARPA over six years; the name "Mother of All Demos"
+  was applied later; "limited" impact at the time (van Dam, 2019: "There was almost no further impact"). The "But": the page says Engelbart never received royalties because SRI held the
+  patent and it expired before mice were widespread. Avoid: "Anecdotal reports claim" that Telefunken's patent was rejected (hedged); the "Gestural interfaces" section (filler); "the first to
+  publicly demonstrate all of these elements in a single system" (uncited superlative); "Engelbart's influence peaked at the conference" (opinion); the demo page's footnote saying Telefunken's
+  mouse came "several months prior" (the mouse page says two months: use it); the LSD sentence (private); every [S] tag on the mouse page (mousepads, game ports, ergonomics banner).
+  Ours (untested): hook "If you steer a cursor with a rolling ball, congrats, you just built a computer mouse." (16); break "Early optical mice needed special pads."; fix "A better sensor, then a laser."; tag "I lost my cursor. It was under my hand."
+  [Computer mouse](https://en.wikipedia.org/wiki/Computer_mouse), [The Mother of All Demos](https://en.wikipedia.org/wiki/The_Mother_of_All_Demos)
+
+- The light switch (Wikipedia "Light switch", whole). Origin: John Henry Holmes invented the "quick-break" switch in 1884 in Shieldfield, Newcastle upon Tyne (the page's "first" claim cites a
+  local history site: say "an early quick-break switch"); William J. Newton invented the toggle switch in 1916 (the patent with Morris Goldberg is cited as published 17 Jul 1917: the two
+  years need a check). How it works: in a toggle switch the actuator stretches a spring and past the "center point" the spring snaps the contacts closed with an audible click; in the
+  quick-break a compression spring drives an actuator bar and the copper contact bar (with a harder inlay) flips when the actuator passes mid-position. Breaks and fixes: slow contact makes
+  arcing, which "would cause pitting on one contact and the build-up of residue on the other" -> the quick-break (1884); noisy toggles -> mercury "quiet" switches (mid-20th century),
+  replaced by non-mercury designs by the 1970s; lit switches with CFL or LED lamps can flash the lamp. Facts: "on" is up in the US and Canada and down in the UK; UK bathrooms required
+  pull-cord switches until 2001; Decora is a Leviton trademark that became generic. Avoid: "In Europe, Brazil, Hong Kong, Malaysia, Singapore, and India this type is near-universal"
+  ([citation needed]); the [update] line "As of 1986"; the uncited "numbering in the billions", "almost every ordinary light switch in the world today" and "century-old light switches";
+  the weak sources (a north-east England local-history site for Holmes, trade blogs). Ours (untested): hook "If a spring snaps your light on with a click, congrats, you just built a light
+  switch." (17); break "Slow contacts make sparks that burn them."; fix "A spring that snaps it shut fast."; tag "I flipped the switch. The room had opinions."
+  [Light switch](https://en.wikipedia.org/wiki/Light_switch)
+
+- The bicycle helmet (Wikipedia "Bicycle helmet", 39,947 of 72,508 characters word for word, about 55%; the reference list only summarised; the banners' wording was stripped; an effectiveness
+  dispute: attribute everything). Origin: until the 1970s the "hairnet" style, rubber bars covered in leather; in the 1970s boom MSR and Bell Sports made two of the first modern helmets,
+  spin-offs of motorcycle and motorsport foam liners; the first commercially successful purpose-designed helmet was the Bell Biker (polystyrene-lined hard shell, 1975); Bell V1-Pro 1983, Lil
+  Bell Shell 1984; ANSI Z80.4 was created in 1984 and "In 1985, Snell B85 was introduced, the first widely adopted standard for bicycle helmets"; the first mandatory US standard was the CPSC rule,
+  effective March 1999 (the page gives no "first law" and no "first foam helmet"). How it works: an expanded polystyrene liner (the sentence "is crushed against the head" is tagged [unreliable
+  source?]: find a maker's page before a script says it); CPSC and EN 1078 test only linear acceleration, not rotational, and MIPS-type helmets target rotational impacts; liner thickness,
+  drop heights and speeds are not on the page. Breaks and fixes: little ventilation in the 1980s -> micro-shell construction about 1990 allowed bigger vents; hard shells nearly gone from road
+  helmets by the end of the 1990s; cradle retention replaced pad systems in the late 1990s; the CPSC warns children not to wear helmets on playground equipment (strangulation); in one study of
+  children aged 4 to 18, 96% were fitted wrongly; counterfeits: 90% of US counterfeit seizures came from Hong Kong and China. The "But" (all contested, attribute): the Netherlands and Denmark have
+  low helmet use and strong safety records (tagged [citation needed]); wearing on major streets: Boston 32%, Paris 2.4%, Amsterdam 0.1%; the 1991 UCI compulsory-helmet attempt at Paris-Nice
+  caused a riders' strike and was dropped; Walker's study found vehicles passed helmeted cyclists 8.5 cm closer. Disputants named by the page: Robinson, Hillman, Franklin, the European Cyclists'
+  Federation (1998), Cycling UK, the Dutch Fietsersbond. Avoid: every injury-reduction, public-health and "8,000 years" line (they are the dispute); the [citation needed] Snell 1998 sentence;
+  the "fat cyclists" quote; the named rider who died in 2003; "single-use foam" is not on the page. Because the topic is a live argument, a script sticks to the foam and the test, not to
+  whether helmets save lives. Ours (untested): hook "If your hat is made to crush, congrats, you just built a bicycle helmet." (14); break "Early ones were hot and had few vents."; fix "A thin shell and bigger vents."; tag "I wear it for safety. My hair wears it for chaos."
+  [Bicycle helmet](https://en.wikipedia.org/wiki/Bicycle_helmet)
+
+- The clothes dryer (Wikipedia "Clothes dryer", whole). Origin: a hand-cranked dryer in 1800 by "M. Pochon from France" (cites a 2003 interior-design textbook: weak); George T. Sampson's 1892
+  frame over a stove, "first patented automatic" dryer (US 476,416; "automatic" is debatable and uncited); Henry W. Altorfer's electric dryer patent, 1937; J. Ross Moore (North Dakota)
+  published an electric design in 1938; Brooks Stevens built an electric dryer with a glass window in the early 1940s; the first gas dryer is not on the page. How it works: a rotating drum
+  with heated air (a gas flame, or nichrome wire or PTC heaters); vented dryers push the hot humid air outside, and a fan pulls lint and moisture through the exhaust duct; condenser dryers
+  condense the vapour in a heat exchanger and "typically require around 2 kW.h" per average load; heat-pump dryers "use about 1 kW.h of energy to dry an average load" against 3 to 9 kWh for
+  a conventional electric dryer (energy figures cite Miele product pages and Canstar Blue: check). Breaks and fixes: a blocked vent raises the temperature and may cause a fire -> clean the
+  filter after every cycle (UL) and the duct regularly; the US Fire Administration's 2012 report (data 2008-2010): about 2,900 residential dryer fires a year, 5 deaths, 100 injuries, $35
+  million in property loss, and "Failure to clean" in 34% of causes; tumbling "may cause clothes to shrink or become less soft" (steam dryers de-shrink); over-drying causes static cling ->
+  moisture sensors switch the dryer off and dryer sheets are sold against static. The "But": dust mites, bed bugs and scabies mites die at 60 C for 30 minutes (the page); clothes dryers are
+  "second only to refrigerators and freezers" among the largest residential electricity users in America (cites a 2010 GE page: weak); over 80% of US and Canadian homes have one. Avoid: the
+  centrifuge claim (a retailer blog), the lint-trap humidity drawback (a training blog), Pochon's date (a textbook), the 2021 snake-in-the-dryer story (a family); the page has no
+  [citation needed] tags, so the weak sources above are the warning. Ours (untested): hook "If you tumble wet clothes in hot air, congrats, you just built a clothes dryer." (15); break "Lint
+  blocks the vent and the heat builds."; fix "A trap you empty every load."; tag "I lost a sock. The dryer found it a home."
+  [Clothes dryer](https://en.wikipedia.org/wiki/Clothes_dryer)
+
+Open after this pass
+- Mouse: the last 74% of the page (images per second, DPI or CPI, dirty rollers) came only as a summary; a maker page on optical sensors would close it. Helmet: the reference list and the
+  banners; a maker or test-lab page for the liner and the drop test numbers. AAD page: the last 18% (the amount line). Extinguishers: no page read gives a distance or a discharge time; the
+  Wikipedia "Fire extinguisher" tail (inspection intervals) is still summary-only. Light switch: the 1916 and 1917 dates. Dryer: UL or NFPA pages for the lint-fire numbers (the 2012 report is
+  second-hand through Wikipedia).
+- Zero list now (the 03:08 list minus the four done here; grep 03:05 PT, zero everywhere): steam iron, hair straightener, curling iron, baby monitor, stroller, brake pad, car horn, Wi-Fi
+  router, key duplicating machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk, glue stick, mousetrap, fly swatter, bug zapper, nail
+  gun; passing hits to check first: compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors.

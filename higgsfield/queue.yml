@@ -136,6 +136,16 @@
 #    2025-12-03), free video or trends (on4t.com and tikaccss.com were read; viryze.com, Vexbolts and "2026 is the new 2016" are not worth a
 #    re-read). Pages that came back empty (do not retry): the patent EP3439484B1 on Google Patents (SERVER_ERROR), the foodsci.wisc.edu PDF (302 to
 #    fns.wisc.edu), Berkeley's mechanical-engineering news page (blocked). No video job, no stills, no new pair (point 3).
+# 18) Dec 2 03:14 entry (run 196, second pass): the two gaps from point 17 are closed and four more everyday builds went into ideas.md. SPF: the
+#    AAD's own words ("SPF 15 filters out 93%" and "SPF 30 filters out 97%" of UVB; SPF 50 at 98% is our arithmetic), reapply every 2 hours, and
+#    FDA's page (at least one ounce; SPF 15 or higher against the AAD's 30 or higher: two minimums, not a contradiction). Fire extinguisher: NSW
+#    Fire and Rescue, Florida Tech and Boston University agree on the mechanism (the pin blocks the handle, squeezing presses a button that
+#    releases the pressurised agent, aim at the base and sweep); no page gives a distance or a discharge time. New items: the computer mouse with
+#    the Mother of All Demos (9 Dec 1968; ours: next Wednesday is its 58th anniversary), the light switch (quick-break 1884; the toggle's 1916 or
+#    1917 date needs a check), the bicycle helmet (Bell Biker 1975, Snell B85, CPSC rule March 1999; whether helmets save lives is a live dispute,
+#    so a script sticks to the foam and the test), the clothes dryer (Altorfer 1937; the US Fire Administration's 2012 report: about 2,900 fires a
+#    year; the page's weak sources are listed in the entry). Zero list now 25 names (point 17 minus tumble dryer, bicycle helmet, computer mouse,
+#    light switch). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
