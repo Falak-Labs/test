@@ -15389,3 +15389,170 @@ or these notes; read by helpers, quotes are the pages' words)
 - Gaps left: TikTok's own post on the Nov 27 AI-content checker, Adobe's search-engine report, Dreamina's own terms page,
   the first piezo igniter (year, maker) and why a stove keeps clicking are unread; eSIM, Starlink, incognito mode and the
   washing machine's spin are still at zero.
+
+## 2026-12-01 17:00 PT (hourly runner, cloud run)
+
+New only (9 web-fetch agent reports on this run's own search results: 25 pages tried, 25 read, five of them only in part:
+the helpers got the first 39,900 of 344,063 characters of Wikipedia's Starlink page, 39,950 of 66,490 of Phased array,
+39,933 of 108,290 of Privacy concerns with Google, about 53% of the Opus Mark Rober page and about 60% of TechRadar's
+TikTok page word for word and the rest as a summary, marked [S] below; 16 searches). No Chrome tools again (the 186th run:
+ToolSearch by the eight exact Claude in Chrome names, by the exact name mcp__claude-in-chrome__tabs_context_mcp and by the
+keywords "chrome browser tabs navigate" found none); nothing generated; read-only Higgsfield call: balance 12.49 credits
+(plan plus, unchanged). Dropped because already here: custom Shorts thumbnails (lines 1663, 9694), Instagram's Content
+protection (362), YouTube's "Replace song" and TikTok's Must Eat guide (1907), the Stories edit window (9628), Higgsfield's
+"33 days", "14 days", plan-change and 7-day pages (97-101, 3786: Nov 28 stands), Spotify Wrapped having no date (7628) and
+the free AI video lists (Dreamina's, Scrimba, PixVerse, hackceleration, pctechmag, seedance.tv, atlascloud: lines 27-238,
+1280, 6156-6164). Stale, skipped: We Are Social's Monday Mashup #758 is dated 26 Jan 2026 and openinfluence's TikTok Awards
+page Nov 25 2025. The washing machine's spin on the QUICKSTART's "still at zero" list is closed: LINEUP 63 is a washing
+machine (taken Nov 21).
+
+Trends and platform changes (new only)
+- TikTok on AI-generated content, new to these notes (they hold only the Nov 2025 "AI-generated content" slider at line 654
+  and the open flag question at 4402). TikTok newsroom, July 10 2026: TikTok has "labeled over 3 billion videos as AIGC
+  using a combination of Content Credentials, creator labeling tools" and invisible watermarking, "was the first video
+  platform to implement C2PA Content Credentials" two years earlier, is testing "Manage Topics" so users "choose how much
+  AIGC they see", and is testing detection of "accounts dedicated to posting AI-generated spam" (focus: politics and
+  current events, financial advice, medical content), both "in the coming weeks". Uppbeat (Jul 20 2026): "You can already
+  label your own AI-generated content using TikTok's creator tools"; TikTok "is still testing rather than rolling these
+  tools out in full". eWeek (Nov 20 2025) called the slider "rolling out" and the Jul 2026 post calls it a test: the pages
+  disagree on its status. TechRadar (Jul 22 2026, the first ~60% word for word): AI spam "crowds out original creators".
+  None of the four pages names AI voices or cartoons, says which content must be labelled, or says what happens to
+  unlabelled content (reach, Creator Rewards): the open question at line 4402 stays open.
+  [TikTok newsroom](https://newsroom.tiktok.com/helping-people-spot-and-understand-ai-generated-content-on-tiktok?lang=en-GB),
+  [Uppbeat](https://uppbeat.io/blog/creator-news/tiktok-cracks-down-on-ai-spam-so-real-creators-can-stand-out-more),
+  [TechRadar](https://techradar.com/tech/tiktok-says-ai-generated-spam-crowds-out-original-creators-so-its-teaching-users-how-to-spot-ai),
+  [eWeek](https://www.eweek.com/news/tiktok-ai-transparency/)
+- YouTube's November items not yet here (SocialPilot's "Social Media Updates 2026", page date Nov 30 2026, items grouped
+  under "November 2026" with no day dates): "The Clips tool in YouTube Studio can now cut a widescreen segment into a
+  vertical Short" (auto-captions included; AI-suggested clips in 10 countries); "Public view counts on Shorts, long videos
+  and live streams now add an estimate of extra people watching on the same TV" (co-viewers do not count toward engaged
+  views or unique viewers, so a public count can differ from Studio's). Ours, untested: if the 4-minute YouTube show is
+  16:9 (kit/show/README.md names no aspect, so check first), its best minute can become a Short with captions and no
+  re-edit. Same page, nothing for us: Instagram's Edits editor on macOS only, its free web "Effect Builder" for AI Story
+  effects (US only, 18+), TikTok Symphony's ads labelled "AI-generated". [SocialPilot](https://www.socialpilot.co/?p=729111)
+- Year-end recaps (the format the 15:57 entry took from mean.ceo). Spotify Wrapped 2026, nothing announced on any page dated
+  up to Nov 30: Official Charts (Nov 30 2026) "Spotify has not yet announced an official release date", its Wed Dec 2 is
+  "our prediction rather than a date confirmed by Spotify", earlier years on that page 2025 Dec 3, 2024 Dec 4, 2023 Nov 29,
+  2022 Nov 30, 2021 Dec 1, 2020 Dec 1, 2019 Dec 5, 2018 Dec 6; mystats.music (changed Nov 9) "expected Wednesday, December
+  2", "usually rolls out in the morning in the US"; Techloy's Nov 10 brief says "set to launch on December 2" but says it
+  was written with AI from headlines and "may contain errors". YouTube Recap (no hit in these notes until now): the first
+  edition launched Dec 2 2025, "available starting today for YouTube users in North America" and the rest of the world
+  "this week" (TechCrunch and YouTube's blog, both Dec 2 2025; MacRumors says the U.S. and Canada), "up to 12 personalized
+  cards" (top channels, interests, how viewing habits changed, a personality type such as "Skill Builder", "Sunshiner",
+  "Wonder Seeker"), and MacRumors: "You can share your personal highlights on social media platforms like Instagram and
+  TikTok." No page mentions a 2026 edition. Ours, untested: if both land in the first days of December, card-style recaps
+  fill the feeds, and a "2026 in builds" recap (Dec 28-31, 15:57 entry) would sit among them.
+  [Official Charts](https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/),
+  [mystats.music](https://mystats.music/blog/when-does-spotify-wrapped-2026-come-out),
+  [Techloy](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/),
+  [TechCrunch](https://techcrunch.com/2025/12/02/youtube-releases-its-first-ever-recap-of-videos-youve-watched),
+  [YouTube blog](https://blog.youtube/news-and-events/youtube-recap-2025/), [MacRumors](https://www.macrumors.com/2025/12/02/youtube-recap/)
+- Mark Rober's structure, two blog pages with no source and no numbers (folk wisdom, not data). livecounts.io (no date):
+  "He shows you the glorious, slow-motion result in the first thirty seconds."; a seven-step run (Impossible Goal,
+  Brainstorm, First Prototype, Escalation, Catastrophic Failure, Redesign, Grand Finale) of which "The most important step
+  in this sequence is the failure."; "He rarely speaks directly to the camera for more than ten seconds."; "When the
+  engineering gets complicated, the music drops out entirely." Opus (May 16 2025): "Lead with a hook, establish the
+  stakes, delay the resolution." and he "paces his videos like thrillers, layering curiosity, setbacks, and reveals". It
+  matches our hook-first rule and the break/fix rhythm; nothing here changes a script.
+  [livecounts.io](https://livecounts.io/blog/youtube/mark-robers-engineering-paradox-making-complex-physics-feel-like-a-toy-commercial),
+  [Opus](https://www.opus.pro/de-de/blog/mark-robers-growth-playbook-how-he-engineered-one-of-youtubes-most-trusted-brands)
+
+Free footage and pictures (new only)
+- Dreamina's own terms read (the gap of the 15:57 entry). The page is "General Terms - All United States Users", with
+  TikTok USDS Joint Venture LLC as the contracting party, "Last updated: January 22, 2026". Section 8: "you own the Inputs
+  you upload, and the Outputs generated in response", if you comply with the terms; the platform and "other users of the
+  Platform" get a licence to use assets "for the purpose of providing the Services"; it speaks of "an image (Output)" and
+  names no video. Free credits: Section 6 only says "Some of the Services are provided to you free-of-charge", with no
+  output condition; Section 2 mentions "your access or use of the certain content for commercial purposes (if
+  permitted)"; Section 7 bars "access or use the Services or any content therein for any commercial or unauthorized
+  purposes" (general wording, not about outputs). The word "non-commercial" is on none of the three pages and the terms set
+  no watermark rule for outputs, so resident.com's "private, non-commercial" (15:57 entry) is not in the terms. Dreamina's
+  own guide (shown "Nov 6, 2026"): "Free credits and output ownership do not by themselves establish commercial
+  permission" and "commercial publishing subject to the terms that apply to your region and selected service". A
+  third-party guide (st-hakky, "Last updated on Dec 01, 2026"): "Free plans may include watermarks on downloaded assets",
+  "commercial rights depend on the latest Dreamina Terms of Service"; Dreamina's guide says US Free accounts get "120
+  daily credits" and the blog gives 120 a day as its August 2026 baseline.
+  Reading (ours): ownership yes, commercial use of free-credit outputs is stated nowhere, so nothing made on Dreamina's free
+  credits goes onto a monetised channel until Dreamina says so in writing.
+  [Dreamina terms](https://dreamina.capcut.com/clause/dreamina-terms-of-service),
+  [Dreamina guide](https://dreamina.capcut.com/ai-video/free-ai-video-commercial-use),
+  [st-hakky](https://book.st-hakky.com/en/data-science/dreamina-free-credits-guide)
+
+Builds (the three topics the QUICKSTART left at zero; a grep at 16:54 PT finds none of eSIM, Starlink, incognito or
+"private browsing" in LINEUP.md, episodes.yml, queue.yml or kit/series/*.md; read by helpers, quotes are the pages' words
+as the helpers returned them, Wikipedia pages show no edit date)
+- eSIM, "How does a phone get its SIM card without a card?" (phones). Wikipedia, eSIM, Remote SIM provisioning, eUICC: an
+  eSIM is "embedded directly into a device as software installed onto an eUICC chip"; the chip "is installed via
+  surface-mount technology at the factory", "small format of 6 mm × 5 mm"; the phone's software (the Local Profile
+  Assistant) "contacts a subscription manager (SM) service on the internet via HTTPS", whose address can come "in a QR code
+  scanned by the user", as a typed activation code, from the maker, or from "a universal discovery service operated by the
+  GSMA"; the profile is sent "encrypted in a way that only the eUICC can decrypt/install"; "Devices can hold upwards of 20
+  eSIM plans simultaneously, with 1 or 2 active"; "Most phones and tablets released in 2018 or later support eSIM
+  technology". History, the pages disagree: "The eSIM was released in March 2016" (eSIM) against a complete spec "realized
+  in February, 2016" (Remote SIM), and eSIM itself calls the Samsung Gear S2 Classic 3G (February 2016) "the first device
+  to implement an eSIM", before its own March date; "the first mobile phone to use an eSIM" was the Google Pixel 2
+  (unveiled October 2017, sold via Google Fi); "The first iPhone models lacking a SIM card tray and requiring use of eSIMs
+  were the US-sold iPhone 14 and iPhone 14 Pro" (2022); iPhone 17 and 17 Pro are eSIM-only "in a number of countries"
+  (September 2025). Downsides: a locked phone "can only add eSIMs from the carrier that locked the phone, even after a
+  carrier unlock"; "many eSIM plans only provide data and do not include a phone number". Not on the three pages: the name
+  SM-DP+, profile size, shipments, switching phones, travel; Wikipedia tags eUICC "may rely excessively on sources" and
+  Remote SIM "needs additional citations", so a script wants a second source. Build use (ours): hook "Your phone's SIM card
+  is a chip 6 millimetres by 5, and you never saw it."; fix 1, the chip is fitted at the factory, so there is no tray to
+  open and no card to swap; break 2, then how does it learn your phone plan?; fix 2, the phone downloads the plan over
+  the internet, often from a QR code; break 3, it is encrypted so only that one chip can install it; stat, one phone can
+  hold 20 or more plans, with 1 or 2 active.
+  [Wikipedia, eSIM](https://en.wikipedia.org/wiki/ESIM), [Remote SIM provisioning](https://en.wikipedia.org/wiki/Remote_SIM_provisioning),
+  [eUICC](https://en.wikipedia.org/wiki/EUICC)
+- Starlink, "How does a flat dish with no moving parts follow satellites?" (the internet). Wikipedia, Starlink and Phased
+  array ([S] = from the summary of the unread rest): "As of October 2026" "approximately 11,150 satellites in orbit
+  (roughly 10,800-11,100 operational, depending on the tracking source)"; [S] "10,895 active units" on Aug 1 2026, so a
+  script says "more than 10,000", not an exact count; altitude: the 2022 FCC approval "at 525, 530, and 535 km (326, 329
+  and 332 miles) altitude" and [S] a January 2026 plan to lower about 4,400 satellites "from their current 550 km orbit to
+  480 km", so no single altitude in a script; an antenna "can be electronically steered to point in different directions
+  without moving the antennas" and "the user terminals of the system use phased array antennas" (Phased array);
+  "Typical latency is less than that of traditional geostationary satellite internet systems because Starlink's satellites
+  operate in low Earth orbit" and "Service speeds and latency vary based on network load, location, and service plan"
+  ([S] "around 25 to 35 ms", undated); beta testers saw "over 150 Mbit/s" (October 2020); "After launching two test
+  satellites in February 2018, the first batch of 60 operational Starlink satellites was launched on May 24, 2019";
+  astronomers "criticized ... for increasing light pollution and orbital congestion"; the FCC plan has satellites that "will
+  re-enter the Earth's atmosphere within approximately one year after completion of their mission". Not on the pages: the
+  satellites' speed, how the dish hands over from one satellite to the next, rain, the dish's power use; laser links only
+  as [S] "The satellites employ optical inter-satellite links" (undated). Build use (ours): hook "A flat dish with no motor
+  follows satellites across the whole sky."; fix 1, an antenna made of many small elements aims its beam electronically;
+  break 2, low-orbit satellites keep leaving the sky, so the dish must switch to the next (the hand-over is not on these
+  pages: read a source before scripting it); break 3, a sky full of satellites brightens the night for astronomers (their
+  criticism); stat, more than 10,000 satellites in orbit (Oct 2026).
+  [Wikipedia, Starlink](https://en.wikipedia.org/wiki/Starlink_(satellite_constellation)),
+  [Phased array](https://en.wikipedia.org/wiki/Phased_array)
+- Incognito mode, "What does incognito mode actually hide?" (phones and computers). Wikipedia, Private browsing and Privacy
+  concerns with Google: "The browsing history is not recorded, and local data related to the session, like Cookies and Web
+  cache, are deleted once the session ends."; such modes "do not necessarily protect users from being tracked by other
+  websites or their Internet service provider (ISP)"; sites and ISPs "can still use information such as IP addresses and
+  user accounts to uniquely identify users"; "the individual websites visited can still track and store information about
+  visits"; searches while signed in to a Google account "will be saved as part of the account's web history". First dates
+  and names (the Private browsing table): Safari "Private Browsing" 29 April 2005, Chrome "Incognito" 11 December 2008,
+  Internet Explorer 8 "InPrivate Browsing" 19 March 2009, Firefox "Private Browsing" 30 June 2009, Edge "InPrivate
+  Browsing" 29 July 2015. "In December 2023, Google settled a $5 billion consumer privacy lawsuit that alleged that its
+  practices allowed it to track users in private browsing mode in various browsers" (the page names neither the case nor
+  the terms: Brown v. Google and Chrome's changed splash-screen wording are on neither page, so a script needs a news
+  page first). Leaks: a Newcastle University study found "Data erasure by the browser alone is found to be insufficient"
+  (traces stay in memory and the system's DNS cache); file timestamps "may reveal if the private mode was previously turned
+  on and when"; "Browser extensions could still record history if they were active in private mode"; sites can detect
+  the mode from "the color of the hyperlinks or measuring the time of writing cookies". Not on the pages: an employer's or
+  school's network (only that they can switch the mode off), bookmarks, form data. Build use (ours): hook "Incognito mode
+  does not hide you. It makes your own phone forget."; fix 1, the browser keeps no history and wipes cookies and cache
+  when the window closes; break 2, the websites and your internet provider still see you (IP address, signed-in
+  account); fix 2, the next person who picks up the phone finds nothing; break 3, traces can stay in the computer's
+  memory and an extension can still record; stat, Safari had it in 2005, Chrome has since December 2008.
+  [Wikipedia, Private browsing](https://en.wikipedia.org/wiki/Private_browsing),
+  [Privacy concerns with Google](https://en.wikipedia.org/wiki/Privacy_concerns_with_Google)
+
+- Gaps left: Adobe's search-engine report, the first piezo igniter (year, maker) and why a stove keeps clicking are still
+  unread; TikTok's Nov 27 AI-content checker has no page (two searches found only the Jul 10 2026 post and older ones) and
+  nothing says whether TikTok's labels cover cartoons or AI voices; not on the pages read: Starlink's hand-over between
+  satellites, the satellites' speed, rain fade and dish power, eSIM's SM-DP+ name, switching phones and travel, and a news
+  page for the Dec 2023 incognito settlement; Spotify Wrapped 2026 and YouTube Recap 2026 have no date on any page dated up
+  to Nov 30. Still at zero in ideas.md, LINEUP.md and episodes.yml (grep 16:54 PT): turbocharger, robot vacuum, electric
+  toothbrush, autocorrect, two-factor codes, screen refresh rate, ZIP files, video buffering, "recommendation algorithm"
+  (why the app shows what you like); one hit each in ideas.md and none in LINEUP.md: fire extinguisher, chip-and-PIN
+  (EMV), hair dryer, solar panel, autofocus.

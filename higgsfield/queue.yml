@@ -12,8 +12,12 @@
 # 5) ideas.md is 15,000+ lines and already holds almost every well-known free source, tool and trend page: grep a name
 #    (case-insensitive) before researching it and write only what is new, a few lines each (the owner's rule). What was
 #    new on Dec 1 came from pages dated Nov 27 to Dec 1 (monthly trend roundups, Geekout's tracker, deal pages) and from
-#    Wikipedia plus news pages for everyday builds (static shock and the piezo click went in at 15:57; eSIM, Starlink,
-#    incognito mode and the washing machine's spin are still at zero).
+#    Wikipedia plus news pages for everyday builds (static shock and the piezo click went in at 15:57; eSIM, Starlink and
+#    incognito mode at 17:00; the washing machine is LINEUP 63, taken). Everyday topics still at zero in ideas.md, LINEUP.md
+#    and episodes.yml (grep 16:54 PT): turbocharger, robot vacuum, electric toothbrush, autocorrect, two-factor codes, screen
+#    refresh rate, ZIP files, video buffering, "recommendation algorithm".
+# 6) Research helpers return only about the first 40,000 characters of a long Wikipedia page word for word and the rest as
+#    a summary: quote the first part, mark anything else [S], say so in the entry (ideas.md, Dec 1 17:00 entry).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
