@@ -1,0 +1,233 @@
+{
+ "slug": "ep134-dubaifountain",
+ "kit": "dubaifountain",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A fountain in Dubai can shoot water higher than a thirty-floor tower.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how do you throw water that high?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Strong pressure squeezes it through a narrow nozzle, so it leaves fast and flies up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But one jet just goes up. How do you make it dance?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "You line the lake with jets, and a computer switches each one on and off to the beat.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But jets that only go up look stiff. How can water sway?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "Some jets sit on robots that turn them side to side, so the water sweeps and sways.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a lake at night is dark. How do people see it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Thousands of lights and colour projectors light the water, so every jet glows.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building an airplane wing that bends.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Pressure throws water up, a computer plays the jets to music, robots sway them, and lights make them glow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The lake is 275 metres long. More than eighty thousand litres of water hang in the air at once.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built the Dubai Fountain yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It dances with tons of water, and it has never stepped on a toe.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.13,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/193",
+   "mix_lines_off": [
+    "L 1 1 diff  | A fountain in Dubai can shoot water higher than a 30-floor tower.",
+    "L12 2 diff  | The lake is 275 meters long. More than 80,000 liters of water hang in the air at once."
+   ],
+   "size_mb": 17.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "نافورة في دبي ترمي الموية أعلى من برج ثلاثين دور.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف نرمي الموية كذا عالي؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "ضغط قوي يدفع الموية في فوهة ضيقة، عشان كذا تطلع بسرعة وتطير لفوق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس فوهة وحدة تطلّع الموية لفوق وبس. كيف نخليها ترقص؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "نحط الفوهات على طول البحيرة، وكمبيوتر يشغّل كل واحدة ويطفيها مع الموسيقى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الموية تطلع مستقيمة وبس. كيف نخليها تتمايل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "بعض الفوهات فوق روبوتات تحركها يمين ويسار، عشان كذا الموية تتمايل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس البحيرة بالليل مظلمة. كيف يشوف الناس العرض؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "آلاف الأضواء الملونة تنوّر الموية، فيلمع كل شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني جناح طيارة ينحني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "ضغط قوي يرمي الموية لفوق، وكمبيوتر يشغّل الفوهات، وروبوتات تحركها، وأضواء تنوّرها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "طول البحيرة ميتين وخمسة وسبعين متر. وفي الهوا أكثر من ثمانين ألف لتر موية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا بنيت نافورة دبي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ترقص بأطنان من الموية، وعمرها ما داست على رجل أحد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.03,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 18.0,
+   "cover": true
+  }
+ }
+}
