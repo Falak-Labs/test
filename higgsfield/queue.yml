@@ -377,6 +377,25 @@
 #    such error. Zero list now: hot tub, mouthwash, lip balm, base layers, hot chocolate, curling iron, baby monitor, bidet,
 #    inhaler, shampoo, tweezers, squeaking basketball shoes, truck weighbridge, Hornby railway, gingerbread, ice fishing,
 #    dash cam, salt in pasta water, bicycle chain, ice scraper.
+# 34) Dec 2 15:00 entry (run 208, cloud, no Chrome; the 208th run in a row without a browser): ToolSearch found no browser
+#    tool again (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2 todo, none generating, counted with PyYAML).
+#    Read-only MCP: balance 12.49; show_generations (8 items): no video job, only GPT Image 2.6 pictures from the scary
+#    chat, 13:51 to 13:58 PT. No video job, no stills, no new pair (point 3). Git: the point 1 fetch took 0.8 s. Three items
+#    went into ideas.md (the 15:00 entry): ByteDance's "Seedance Space" (Dec 2: a PICO Space Pro headset feature, China
+#    only, no API, no free tier; the name and the yuan prices are on one WaveSpeed vendor page relaying Chinese press, with
+#    vr.org's Nov 29 page and Road to VR's Sep 9 page as a second look; NOT Seedance 3.0); NVIDIA's SANA-WM (a picture and a
+#    camera path in, a 704 x 1280 video out; weights "Apache 2.0" but "The bundled LTX-2 refiner and VAE inherit the LTX-2
+#    upstream license" with no licence named; 47.3 GB in bf16, 29.4 GB in fp4, fp4 needs a Blackwell GPU; ROCm and AMD are
+#    not on the pages); and the Pinterest Predicts 2027 webinar (Dec 10; no time or host on the page; no report page yet).
+#    Do not read again: the YouTube blog address .../introducing-expanded-youtube-partner/ (an April 2017 post, not the 2027
+#    Partner Program change, which is at ideas.md lines 5853 and 10752), WaveSpeed's Hugging Face Space (a Seedance 1.0
+#    gallery) and its "What Is Seedance 2.5?" (no free tier). Reader lesson (point 4): an address named in an earlier
+#    reader's report of the same session was accepted by the next reader (the 14:09 refusal, PROVENANCE_REQUIRED, was for an
+#    address taken from a page's sidebar); searching the exact title did not return the page. Searches on trends, free
+#    sources, free video and picture tools, stock lists and platform news return pages that are already in ideas.md: grep
+#    the site names first (about 100 names were checked at 14:50 PT and nearly all were in); expect few new items and look
+#    first at the dated ones: Year in Search 2026 and Wrapped 2026 (re-search from Dec 3), Pinterest Predicts 2027 (Dec 3 to
+#    4 and Dec 10) and Seedance 3.0 (late December).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
