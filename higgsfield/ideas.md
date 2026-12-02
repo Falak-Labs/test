@@ -17139,3 +17139,78 @@ PT, all three files, nothing at all): AirPods and true wireless earbuds, baromet
 razor, fitness-tracker heart rate (photoplethysmography), garage door opener, inkjet printer, laser printer, lawn mower, paper
 shredder, rumble strip, smartwatch, vinyl record; one hit only (probably a list line): LED bulb, loudspeaker, treadmill,
 windshield wiper. Grep two phrasings before picking one.
+
+## 2026-12-01 23:05 PT (hourly runner, cloud run; second pass on the 23:02 entry's gaps)
+
+Run: 3 more helper reports, 5 pages tried: 4 whole, 1 in part (the Federal Register page: first 39,872 of 491,900 characters verbatim,
+the rest a summary that disagrees with the verbatim text in two places, so only verbatim figures are used below); 3 more searches
+(each limited to the source's own domains), standard. Whole run: 15 helper reports, 25 pages tried, 21 searches (3 extended).
+Gaps closed from the 23:02 entry: Spotify's own pages, a vendor source for the wake word, the backup-camera rule's own text.
+
+- Spotify Wrapped 2026, Spotify's own pages (both whole). Newsroom, "Get Ready for Your Spotify Wrapped" (dated Nov 5 2026): "Wrapped
+  season is almost here!", "before the big reveal.", "when it arrives": no date and no window. US landing page (undated, about 2,400
+  characters): "Keep playing what you love, and we'll get in touch when it's ready." (not live; "Until then, revisit the top songs of
+  2025."); the only eligibility line: "To make sure you get your Wrapped, all you need is an account and a few hours of listening."
+  (no minimum is given). The data cut-off is on neither page. Get-ready steps [S]: update the app; "Exclude from your taste profile" for
+  a track or playlist (undo with "Include in your taste profile."); a kids and family music switch ("Include kids and family music in
+  taste profile", under profile picture > Settings and privacy > Content and display): with it off those streams "won't count toward
+  your Wrapped top songs or artists" (the newsroom links its Sep 15 2026 post on it). No new format, language or market is named;
+  sharing is only "Share your Wrapped highlights with friends, and the world."; no user or share figures. So, as read this run (Dec 1
+  about 23:05 PT), it is not live and Spotify has given no date. Ours: a tag for the "year in music" build: keep the kids'
+  songs out of your Wrapped (the kids switch).
+  [Spotify newsroom, Nov 5](https://newsroom.spotify.com/2026-11-05/spotify-wrapped-ready/),
+  [Wrapped landing page](https://www.spotify.com/us/wrapped/)
+
+- Wake word, a vendor source (closes the 23:02 gap; two Apple Machine Learning Research pages, both whole). One maker's design, not
+  every speaker's, and the 2017 page describes the iPhone 6S era while the 2023 page describes a newer design: do not merge them into
+  "how Siri works today". "Hey Siri: An On-device DNN-powered Voice Trigger for Apple's Personal Assistant" (published October 1, 2017):
+  "A very small speech recognizer runs all the time and listens for just those two words."; it runs on the iPhone's Always On
+  Processor, "the embedded Motion Coprocessor" (microphone access on the 6S and later), using "a small proportion of the AOP's limited
+  processing power" [S]; the microphone gives 16,000 samples a second, a spectrum stage makes frames of about 0.01 s and about 20
+  frames (0.2 s) go to the network at a time [S]; the network has "five hidden layers, all the same size: 32, 128, or 192 units", and
+  the iPhone uses two networks, a smaller first and a larger second; two thresholds: a score between them puts the system "into a more
+  sensitive state for a few seconds" so a repeat is caught; "When the score exceeds a threshold the motion coprocessor wakes up the main
+  processor, which analyzes the signal using a larger DNN."; the Apple Watch uses one pass, only after a wrist raise, about 5% of the
+  compute budget [S]; the owner's voice is checked against five "Hey Siri" phrases saved on the device [S] and the server's
+  recognizer can send a cancel signal [S]; the false-alarm target is "as low as one per week" (no false-reject figure is given);
+  privacy: "This article concentrates on the part that runs on your local device."; enrolment examples stay "on the device"; once the
+  phone's stages pass, "the waveform arrives at the Siri server" [S]. "Voice Trigger System for Siri" (published August 11, 2023): stage
+  1 runs on the AOP "in a streaming fashion" into an on-device ring buffer, and "any audio that does not contain the trigger keywords
+  is discarded."; stage 1 is a DNN-HMM keyword spotter with "23 states" (21 for seven phonemes, one silence, one background) and its
+  network is compressed "to 4 bits per weight"; stage 2, a "Conformer encoder" on the Application Processor, answers trigger or not; later
+  stages check who is speaking and whether the speech was meant for Siri; keywords "Hey Siri" and "Siri" on iOS 17 and later; "The
+  voice trigger system is implemented entirely on-device for recent hardware-capable devices supporting on-device automatic speech
+  recognition." After a trigger "the system starts processing user audio using a full-blown ASR system": the page does not say where
+  that runs, so do not say it. Ours (replaces the two "[ours, needs a source]" lines of the wake-word seed): fix 1 a very small
+  recognizer that knows only the trigger words and throws the rest away; break 2 a slightly low score would make you repeat yourself;
+  fix 2 two thresholds: a middling score makes it more alert for a few seconds; break 3 a small model can be fooled by look-alike
+  sounds; fix 3 it wakes a bigger network on the main processor to check; tag: "any audio that does not contain the trigger keywords
+  is discarded." Say "Apple describes ...", not "every speaker does ...".
+  [Hey Siri, 2017](https://machinelearning.apple.com/research/hey-siri),
+  [Voice Trigger System for Siri, 2023](https://machinelearning.apple.com/research/voice-trigger)
+
+- Backup camera, the rule's own text (closes the 23:02 gap on the US rule's numbers; Federal Register, "Federal Motor Vehicle Safety
+  Standards; Rear Visibility", 79 FR 19178, published 2014-04-07; read in part, see above; the regulatory text S5 was not reached and
+  the page calls itself an unofficial rendition, to be checked against govinfo.gov). Zone: "a 10-foot by 20-foot zone directly behind
+  the vehicle" (summary) but "the 20-foot by 10-foot zone" (conclusion): the page does not say which is the width. Speed: the image
+  must show "within 2.0 seconds after the driver places the vehicle in the reverse direction". Image size, how long it lingers, lens
+  and dirt tests wait for the end of the phase-in ("delays the aforementioned requirements until the end of the 48 month phase-in
+  period"); durability is checked "at a component level"; a luminance test was not adopted. Cars covered: "with a gross vehicle weight
+  rating (GVWR) of 10,000 pounds or less", "except motorcycles and trailers". Phase-in: "0% of the vehicles manufactured before May
+  1, 2016"; "10%" from May 1, 2016; "40%" from May 1, 2017; "100% of the vehicles manufactured on or after May 1, 2018." "This rule
+  is effective June 6, 2014." Backover crashes, each year: "267 fatalities and 15,000 injuries (6,000 of which are incapacitating)", of
+  which light vehicles "210 fatalities and 15,000 injuries"; "children under 5 years old account for 31 percent of the fatalities each
+  year, and adults 70 years of age and older account for 26 percent." (the summary of the unread part said 39% and 29%: use the
+  verbatim). The rule is "expected to save 58 to 69 lives each year" once the fleet is equipped (the helper lists it as verbatim);
+  cost "$132 to $142" a vehicle for the whole system and "$43 to $45" for a camera alone on cars that already have a screen. This
+  agrees with Wikipedia's "required on all new cars since 2018". Ours: the real thing for the camera build: since May 1 2018 every
+  new US car under 10,000 lb has had to show a 10 by 20 foot zone behind it within 2 seconds of shifting into reverse; use the child
+  share (31%) only with care. Next: the S5 text (this Federal Register page from character 139,872, or 49 CFR 571.111) for image size
+  and the lens test.
+  [Federal Register](https://www.federalregister.gov/documents/2014/04/07/2014-07469/federal-motor-vehicle-safety-standards-rear-visibility)
+
+Gaps still open from the 23:02 entry: Spotify's launch (date, data cut-off); Year in Search 2026, Pinterest Predicts 2027 and Year on
+TikTok 2026 (re-search from Dec 3); a real fridge manual for the ice-maker control (timer or thermostat); damping and tank shape for
+the fuel gauge; tamper alerts for video doorbells and the history of smart locks; why makers set speedometers high; the authentic
+UNECE text of R39 and ADR 18/03 from a page the helpers can read; a wake-word source for Amazon or Google if the build is about the
+Echo (Wikipedia has none).

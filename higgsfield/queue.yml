@@ -65,7 +65,11 @@
 #    signs were lost in the PDF); Emoji 18.0 came out Sep 16 2026 with nine new emoji (3,972 with all variants, a German news
 #    page); Virlo's week of Nov 30, startups.co.uk's December list and NewEngen's Instagram page hold no science, explainer or
 #    animated trend (their formats run 5-20 s); 1min.ai's Dec 1 free-video page gives no credit number and no commercial-use
-#    line for the free plan, so keep it out of free-for-monetised lists.
+#    line for the free plan, so keep it out of free-for-monetised lists. Second pass at 23:05: Spotify's own pages (newsroom Nov 5,
+#    landing page) give no date and no data cut-off (only "an account and a few hours of listening"); Apple's Hey Siri (2017) and
+#    Voice Trigger (2023) pages are a primary source for the wake-word build (say "Apple describes", not "every speaker does");
+#    NHTSA's rear-visibility rule (79 FR 19178): a 10 by 20 ft zone, image within 2.0 s of reverse, all new cars under 10,000 lb
+#    from May 1 2018 (only the first 39,872 of 491,900 characters read; the S5 text is still unread).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
