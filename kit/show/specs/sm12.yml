@@ -11,29 +11,37 @@ levels:
   - kit: touchscreen
     music: desert
     color: "#FFD08A"
+    shot: 2.2                         # the sausage lands on the phone's screen and a ripple opens (the hook, identical in both languages; the default 6.9 s is a plain glass slab)
+    still: 2.8
     en: {world: "YOUR HAND", boss: "THE GLASS", sub: "A SAUSAGE  ·  NO GLOVES", unlocked: "THE TOUCHSCREEN",
-         stamp: "A SAUSAGE", chips: [["2", "FINGERS AT ONCE"], ["1", "CHIP CHECKS THE GRID"], ["2010", "SAUSAGES TAPPED PHONES"]]}
+         stamp: "A SAUSAGE", chips: [["2", "FINGERS AT ONCE"], ["1", "CHIP READS THE GRID"], ["2010", "SAUSAGES ON SCREENS"]]}
     ar: {world: "يدك", boss: "الزجاج", sub: "بدون قفاز", unlocked: "شاشة اللمس",
-         stamp: "سجق", chips: [["2", "إصبعين مع بعض"], ["1", "شريحة تفحص الشبكة"], ["2010", "لمسوا جوالاتهم بالسجق"]]}
+         stamp: "سجق", chips: [["2", "إصبعين مع بعض"], ["1", "شريحة تفحص الشبكة"], ["2010", "سجق على الشاشات"]]}
   - kit: gps
     music: oasis
     color: "#6FE0C0"
+    shot: 3.8                         # the satellites and their clocks above the phone in the city (they arrive 0.6 s later in Arabic; from 3.6 s both are there; the default 5.7 s has a red X)
+    still: 4.2
     en: {world: "SPACE", boss: "THE CLOCK", sub: "NO TAPE MEASURE", unlocked: "GPS",
-         stamp: "LOST", chips: [["30", "SATELLITES OVERHEAD"], ["300 m", "OFF IF THE CLOCK SLIPS"], ["4", "SATELLITES TO FIND YOU"]]}
+         stamp: "LOST", chips: [["30", "SATELLITES OVERHEAD"], ["300 m", "OFF IF CLOCK SLIPS"], ["4", "SATELLITES NEEDED"]]}
     ar: {world: "الفضاء", boss: "الساعة", sub: "ما فيه متر", unlocked: "الجي بي إس",
-         stamp: "ضايع", chips: [["30", "قمر صناعي"], ["300 m", "تبعدك لو غلطت الساعة"], ["4", "أقمار تحدد مكانك"]]}
+         stamp: "ضايع", chips: [["30", "قمر صناعي"], ["300 m", "لو غلطت الساعة"], ["4", "أقمار تحدد مكانك"]]}
   - kit: tappay
     music: arctic
     color: "#FF8F6B"
+    shot: 7.4                         # the card with the battery AND the plug crossed out (the Arabic build crosses the plug about a second after the English one: both are done by 7.3 s)
+    still: 7.8
     en: {world: "THE SHOP", boss: "THE THIEF", sub: "NO BATTERY  ·  NO PLUG", unlocked: "TAP TO PAY",
-         stamp: "NO BATTERY", chips: [["1/2 s", "TO TAP AND PAY"], ["1", "NEW SECRET CODE EACH TIME"], ["1997", "HONG KONG TRAINS TAKE TAPS"]]}
+         stamp: "NO BATTERY", chips: [["1/2 s", "TO TAP AND PAY"], ["1", "NEW CODE EACH TIME"], ["1997", "HONG KONG TRAINS"]]}
     ar: {world: "المحل", boss: "السارق", sub: "بدون سلك", unlocked: "الدفع بالتقريب",
-         stamp: "بدون بطارية", chips: [["1/2 s", "أقل من نص ثانية"], ["1", "رمز سري جديد كل مرة"], ["30", "سنة على قطارات هونغ كونغ"]]}
+         stamp: "بدون بطارية", chips: [["1/2 s", "أقل من نص ثانية"], ["1", "رمز جديد كل مرة"], ["30", "سنة على قطارات هونغ كونغ"]]}
   - kit: seacable
     music: ondol
     color: "#7CC4FF"
+    shot: 5.7                         # the deep trench with the depth arrow, cable lights, city and ship; no envelope yet
+    still: 6.0
     en: {world: "THE SEA FLOOR", boss: "THE OCEAN", sub: "A GARDEN HOSE  ·  LIGHT INSIDE", unlocked: "THE SEA CABLE",
-         stamp: "THE DEEP", chips: [["99%", "OF IT RUNS UNDER THE SEA"], ["16 h", "FOR 98 WORDS IN 1858"], ["1", "WIRE CARRIES THE POWER"]]}
+         stamp: "THE DEEP", chips: [["99%", "GOES UNDER THE SEA"], ["16 h", "98 WORDS IN 1858"], ["1", "WIRE CARRIES POWER"]]}
     ar: {world: "قاع البحر", boss: "المحيط", sub: "مثل الخرطوم", unlocked: "كابل البحر",
          stamp: "العمق", chips: [["99%", "من الإنترنت تحت البحر"], ["16 h", "لإرسال 98 كلمة"], ["1", "سلك يوصّل الكهربا"]]}
 en:

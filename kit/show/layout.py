@@ -577,6 +577,49 @@ def icon_headphones(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_phone(c, x, y, s, col, a=1.0):
+    """A smartphone, upright, with its screen: your phone (sm12, the ribbon of "You vs Your Phone")."""
+    c.save()
+    c.translate(x, y)
+    c.drawRRect(rr(-0.25 * s, -0.50 * s, 0.50 * s, 1.0 * s, 0.10 * s), P(col, a))                           # the body
+    c.drawRRect(rr(-0.19 * s, -0.40 * s, 0.38 * s, 0.76 * s, 0.045 * s), P(NAVY, 0.62 * a))                 # the screen
+    c.drawRRect(rr(-0.065 * s, -0.465 * s, 0.13 * s, 0.028 * s, 0.014 * s), P(NAVY, 0.55 * a))              # the speaker slot
+    c.drawCircle(0, 0.435 * s, 0.032 * s, P(NAVY, 0.55 * a))                                                 # the home dot
+    c.restore()
+
+
+def icon_pin(c, x, y, s, col, a=1.0):
+    """A map pin: where you are (sm12, "No GPS")."""
+    c.save()
+    c.translate(x, y - 0.02 * s)
+    pin = skia.Path()
+    pin.moveTo(0, 0.52 * s)
+    pin.cubicTo(-0.10 * s, 0.30 * s, -0.36 * s, 0.06 * s, -0.36 * s, -0.17 * s)
+    pin.cubicTo(-0.36 * s, -0.40 * s, -0.19 * s, -0.54 * s, 0, -0.54 * s)
+    pin.cubicTo(0.19 * s, -0.54 * s, 0.36 * s, -0.40 * s, 0.36 * s, -0.17 * s)
+    pin.cubicTo(0.36 * s, 0.06 * s, 0.10 * s, 0.30 * s, 0, 0.52 * s)
+    pin.close()
+    c.drawPath(pin, P(col, a))
+    c.drawCircle(0, -0.18 * s, 0.14 * s, P(NAVY, 0.62 * a))                                                  # the hole
+    c.restore()
+
+
+def icon_card(c, x, y, s, col, a=1.0):
+    """A bank card with the contactless waves: tap to pay (sm12, "No tap to pay")."""
+    c.save()
+    c.translate(x, y)
+    c.rotate(-10)
+    c.drawRRect(rr(-0.47 * s, -0.31 * s, 0.94 * s, 0.62 * s, 0.09 * s), P(col, a))                           # the card
+    c.drawRect(R(-0.47 * s, -0.19 * s, 0.94 * s, 0.10 * s), P(NAVY, 0.55 * a))                               # a dark stripe
+    c.drawRRect(rr(-0.36 * s, 0.03 * s, 0.17 * s, 0.13 * s, 0.03 * s), P(NAVY, 0.55 * a))                    # the chip
+    for k in (1, 2, 3):                                                                                       # the contactless waves
+        r = 0.065 * k * s
+        w = skia.Path()
+        w.arcTo(R(0.20 * s - r, 0.095 * s - r, 2 * r, 2 * r), -55, 110, True)
+        c.drawPath(w, P(NAVY, 0.55 * a, stroke=0.034 * s))
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -781,7 +824,7 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "hourglass": icon_hourglass, "umbrella": icon_umbrella, "shortcut": icon_shortcut, "lighthouse": icon_lighthouse,
         "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower, "pot": icon_pot,
         "shield": icon_shield, "storm": icon_storm, "airbag": icon_airbag, "plane": icon_plane,
-        "headphones": icon_headphones}
+        "headphones": icon_headphones, "phone": icon_phone, "pin": icon_pin, "card": icon_card}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 

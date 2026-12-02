@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 12: You vs Your Phone. show/handoff.py turns this into the upload sheet.
+date: 2026-12-03                 # the Pacific day it goes public
+chapters:
+  en: ["No touchscreen. No GPS. No tap to pay.", "Level 1: the touchscreen vs the glass", "Level 2: GPS vs the clock",
+       "Level 3: tap to pay vs the thief", "Final level: the undersea cable vs the ocean", "Results"]
+  ar: ["بدون شاشة لمس ولا جي بي إس ولا دفع بالتقريب", "المرحلة الأولى: شاشة اللمس والزجاج", "المرحلة الثانية: الجي بي إس والساعة",
+       "المرحلة الثالثة: الدفع بالتقريب والسارق", "المرحلة الأخيرة: كابل البحر والمحيط", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs Your Phone 📱 Why Sausages Work on Screens + 3 More"
+    desc: |
+      No touchscreen. No GPS. No tap to pay. Four levels, four problems that can stop your phone, and you beat them with a grid of wires, four satellites, a secret code and a cable of light.
+
+      {chapters}
+
+      Every level is a real build. A touchscreen is a grid of invisible wires under the glass, and a chip checks every crossing over and over, so two fingers make two spots and a wool glove makes none. GPS listens to the time from about thirty satellites, and a phone clock that is a millionth of a second off puts you 300 meters away.
+      A tap-to-pay card has no battery and no plug: a wire loop turns the reader's invisible magnetic field into power, and the chip makes a new secret code for every purchase. And most of the internet between countries runs along the sea floor, in a cable as thick as a garden hose, with glass threads thinner than a hair carrying flashes of light.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Your Phone Works With a Sausage 📱 Survival Mode: You vs Your Phone"
+    desc: |
+      Level 1 of 4: Your hand. Your phone's screen works with a sausage but not with a warm glove. So how does glass feel a finger? Under it is a grid of invisible wires, and a chip checks every crossing, over and over.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs Your Phone".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد جوالك 📱 شاشة اللمس والجي بي إس والدفع بالتقريب وأكثر"
+    desc: |
+      بدون شاشة لمس. بدون جي بي إس. بدون دفع بالتقريب. أربع مراحل وأربع مشاكل تقدر توقّف جوالك عن الشغل، وأنت تهزمها بشبكة أسلاك وأربعة أقمار ورمز سري وكابل ضوء.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. شاشة اللمس شبكة أسلاك رفيعة ما تنشاف تحت الزجاج، وشريحة تفحص كل تقاطع بدون توقف، عشان كذا الإصبعين نقطتين وقفاز الصوف ما يشتغل. والجي بي إس يسمع الوقت من حوالي ثلاثين قمر صناعي، وغلطة في ساعة الجوال بجزء من مليون من الثانية تبعدك ثلاث مية متر.
+      وبطاقة الدفع بالتقريب ما فيها بطارية ولا سلك: لفة سلك داخلها تحوّل المجال المغناطيسي لكهربا، والشريحة تسوي رمز سري جديد لكل عملية. وأغلب الإنترنت بين الدول يمشي في قاع البحر، في كابل مثل خرطوم الماء، فيه خيوط زجاج أرفع من الشعرة تمشي فيها نبضات ضوء.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "شاشة جوالك تشتغل بالسجق 📱 طور البقاء: أنت ضد جوالك"
+    desc: |
+      المرحلة الأولى من أربع: يدك. شاشة جوالك تشتغل بالسجق بس ما تشتغل بالقفاز. طيب، كيف يحس الزجاج بإصبعك؟ تحته شبكة أسلاك رفيعة ما تنشاف، وشريحة تفحص كل تقاطع بدون توقف.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد جوالك".
+      #Shorts #هندسة #طور_البقاء

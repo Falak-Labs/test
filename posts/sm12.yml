@@ -1,0 +1,43 @@
+episode: sm12                     # Survival Mode 12: You vs Your Phone (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-03
+video:
+  en: media/sm12-en.mp4
+  ar: media/sm12-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm12 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, and a posting run needs about 2 to open the account plus 1 per target: the
+# English TikTok + Instagram posts of sm11 and sm12 cannot be queued before Dec 10 either, unless the owner upgrades Buffer
+# or posts media/sm12-en.mp4 and media/sm12-ar.mp4 by hand. Read state/buffer-quota.json before a release.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-03T20:15:00Z"      # 12:15 PT Thu Dec 3; the full video goes public on YouTube at 10:00 PT
+  title: "Your Phone Works With a Sausage 📱 Survival Mode: You vs Your Phone"
+  text: |
+    No touchscreen. No GPS. No tap to pay. 📱
+    Level 1: Your hand. Your phone's screen works with a sausage but not with a warm glove. So how does glass feel a finger? Under it is a grid of invisible wires, a chip checks every crossing over and over, and your salty finger pulls a little charge away at one spot.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the glass, the clock, the thief or the ocean? 👇
+  tags:
+    tiktok: "#survival #engineering #touchscreen #howitworks #learnontiktok"
+    instagram: "#survival #engineering #touchscreen #howitworks #phones"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-03T18:30:00Z"      # 10:30 PT Thu Dec 3 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "شاشة جوالك تشتغل بالسجق 📱 طور البقاء: أنت ضد جوالك"
+  text:
+    default: |
+      بدون شاشة لمس. بدون جي بي إس. بدون دفع بالتقريب. 📱
+      المرحلة الأولى: يدك. شاشة جوالك تشتغل بالسجق بس ما تشتغل بالقفاز. طيب، كيف يحس الزجاج بإصبعك؟ تحته شبكة أسلاك رفيعة ما تنشاف، وشريحة تفحص كل تقاطع بدون توقف، وإصبعك فيه ملح وموية فيسحب شوية من الشحنة.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يهزمك أول: الزجاج، ولا الساعة، ولا السارق، ولا المحيط؟ 👇
+    tiktok: |
+      بدون شاشة لمس. بدون جي بي إس. بدون دفع بالتقريب. 📱
+      المرحلة الأولى: يدك. شاشة جوالك تشتغل بالسجق بس ما تشتغل بالقفاز. طيب، كيف يحس الزجاج بإصبعك؟ تحته شبكة أسلاك رفيعة ما تنشاف، وشريحة تفحص كل تقاطع بدون توقف، وإصبعك فيه ملح وموية فيسحب شوية من الشحنة.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يهزمك أول: الزجاج، ولا الساعة، ولا السارق، ولا المحيط؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #شاشة_اللمس #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #شاشة_اللمس #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"
