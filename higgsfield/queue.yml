@@ -257,6 +257,20 @@
 #    microphone has 28 hits): leads only, and the numbers are Google's search growth, not sales. Quote check by SendMessage again (105 strings, no re-fetch): 27
 #    needed a fix, mostly a period the page does not have, a sentence cut short, or narration taken for a quotation; the readers write curly apostrophes as straight
 #    ones, so ask them for the page's own punctuation. No video job, no stills, no new pair (point 3).
+# 27) Dec 2 09:27 entry (run 202): nine more everyday builds went into ideas.md, all at zero as builds in the repo (grep 08:55 to 09:05 PT, ideas.md, LINEUP.md,
+#    episodes.yml, queue.yml and the file names): the bathroom scale (a strain-gauge bridge turns bending into a voltage; ScienceInsights: "Electric scales don't
+#    actually measure mass directly."), the highlighter (the dye takes in unseen UV and gives back visible light; the inventor's first name conflicts between pages, so
+#    do not script it), sticky tape and X-rays (Nature 455, 1089-1092, 2008; X-rays only in a vacuum, none in normal air), the key-duplicating machine (the "Do Not
+#    Duplicate" stamp has no legal weight in the US, but the page goes on "(unless it is an owned key)."), the hot-water bottle (the daisy mark; the pages disagree on how
+#    to read the month and on whether it is an expiry date), deodorant against antiperspirant (the aluminium gel plug; "not fully understood" is on no page; the
+#    health-claim lines are not for scripts), the shower curtain (the pages disagree on how sure we are: say "the best-supported idea; nobody has proved it"), the heated
+#    car seat (the 1966 Cadillac on one page against "since the 1970s" on another) and the toy train set (a third rail in the middle carries the power; the first-train
+#    date conflicts, 1900 against 1901). All nine hook lines were graded with kit/tools/check_hook.py; two (highlighter 8.4, hot-water bottle 7.8) failed the 7.0 limit and
+#    were reworded to 6.7 and 6.3. Quote check by SendMessage again (153 strings, no re-fetch, two wording fixes). A page-reader returns only the first ~39,900
+#    characters of a long Wikipedia page word for word; the rest is a summary [S] and is never quoted. Pages that could not be read (do not retry): wtamu.edu (302),
+#    chandra.si.edu and chandra.harvard.edu (302), engineerfix.com (SERVER_ERROR), dodgegarage.com (302), the CarAdvice "how hot" page, Wikipedia Carlisle_&_Finch. Trend
+#    notes: Metricool's TikTok Study 2026 (vendor data; use the body's "saturated landscape" line, not the meta description's) and Coverr's free-footage blog (a vendor
+#    page; read Pexels' own licence before relying on it). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
