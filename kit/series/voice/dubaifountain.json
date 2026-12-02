@@ -1,0 +1,1083 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 67.024,
+ "words": 192,
+ "words_per_sec": 2.86,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.168,
+   "text": "A fountain in Dubai can shoot water higher than a thirty-floor tower.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.101
+    },
+    {
+     "w": "fountain",
+     "start": 0.181,
+     "end": 0.501
+    },
+    {
+     "w": "in",
+     "start": 0.581,
+     "end": 0.661
+    },
+    {
+     "w": "Dubai",
+     "start": 0.821,
+     "end": 1.221
+    },
+    {
+     "w": "can",
+     "start": 1.301,
+     "end": 1.461
+    },
+    {
+     "w": "shoot",
+     "start": 1.581,
+     "end": 1.701
+    },
+    {
+     "w": "water",
+     "start": 1.901,
+     "end": 2.101
+    },
+    {
+     "w": "higher",
+     "start": 2.181,
+     "end": 2.501
+    },
+    {
+     "w": "than",
+     "start": 2.581,
+     "end": 2.661
+    },
+    {
+     "w": "a",
+     "start": 2.781,
+     "end": 2.901
+    },
+    {
+     "w": "thirty-floor",
+     "start": 2.941,
+     "end": 3.541
+    },
+    {
+     "w": "tower.",
+     "start": 3.621,
+     "end": 4.341
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.518,
+   "end": 6.757,
+   "text": "So how do you throw water that high?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.518,
+     "end": 4.714
+    },
+    {
+     "w": "how",
+     "start": 4.954,
+     "end": 5.034
+    },
+    {
+     "w": "do",
+     "start": 5.114,
+     "end": 5.154
+    },
+    {
+     "w": "you",
+     "start": 5.194,
+     "end": 5.274
+    },
+    {
+     "w": "throw",
+     "start": 5.394,
+     "end": 5.514
+    },
+    {
+     "w": "water",
+     "start": 5.674,
+     "end": 5.994
+    },
+    {
+     "w": "that",
+     "start": 6.074,
+     "end": 6.154
+    },
+    {
+     "w": "high?",
+     "start": 6.234,
+     "end": 6.874
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.107,
+   "end": 12.376,
+   "text": "Strong pressure squeezes it through a narrow nozzle, so it leaves fast and flies up.",
+   "words": [
+    {
+     "w": "Strong",
+     "start": 7.107,
+     "end": 7.502
+    },
+    {
+     "w": "pressure",
+     "start": 7.582,
+     "end": 7.982
+    },
+    {
+     "w": "squeezes",
+     "start": 8.142,
+     "end": 8.622
+    },
+    {
+     "w": "it",
+     "start": 8.702,
+     "end": 8.782
+    },
+    {
+     "w": "through",
+     "start": 8.862,
+     "end": 8.942
+    },
+    {
+     "w": "a",
+     "start": 9.022,
+     "end": 9.102
+    },
+    {
+     "w": "narrow",
+     "start": 9.182,
+     "end": 9.502
+    },
+    {
+     "w": "nozzle,",
+     "start": 9.582,
+     "end": 10.222
+    },
+    {
+     "w": "so",
+     "start": 10.302,
+     "end": 10.382
+    },
+    {
+     "w": "it",
+     "start": 10.422,
+     "end": 10.462
+    },
+    {
+     "w": "leaves",
+     "start": 10.542,
+     "end": 10.782
+    },
+    {
+     "w": "fast",
+     "start": 10.862,
+     "end": 11.342
+    },
+    {
+     "w": "and",
+     "start": 11.462,
+     "end": 11.582
+    },
+    {
+     "w": "flies",
+     "start": 11.662,
+     "end": 11.982
+    },
+    {
+     "w": "up.",
+     "start": 12.062,
+     "end": 12.542
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.726,
+   "end": 15.804,
+   "text": "But one jet just goes up. How do you make it dance?",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.726,
+     "end": 12.95
+    },
+    {
+     "w": "one",
+     "start": 13.03,
+     "end": 13.19
+    },
+    {
+     "w": "jet",
+     "start": 13.27,
+     "end": 13.51
+    },
+    {
+     "w": "just",
+     "start": 13.59,
+     "end": 13.75
+    },
+    {
+     "w": "goes",
+     "start": 13.83,
+     "end": 13.99
+    },
+    {
+     "w": "up.",
+     "start": 14.07,
+     "end": 14.386
+    },
+    {
+     "w": "How",
+     "start": 14.53,
+     "end": 14.69
+    },
+    {
+     "w": "do",
+     "start": 14.73,
+     "end": 14.77
+    },
+    {
+     "w": "you",
+     "start": 14.81,
+     "end": 14.85
+    },
+    {
+     "w": "make",
+     "start": 14.93,
+     "end": 15.01
+    },
+    {
+     "w": "it",
+     "start": 15.09,
+     "end": 15.17
+    },
+    {
+     "w": "dance?",
+     "start": 15.41,
+     "end": 15.97
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.154,
+   "end": 21.018,
+   "text": "You line the lake with jets, and a computer switches each one on and off to the beat.",
+   "words": [
+    {
+     "w": "You",
+     "start": 16.154,
+     "end": 16.314
+    },
+    {
+     "w": "line",
+     "start": 16.434,
+     "end": 16.554
+    },
+    {
+     "w": "the",
+     "start": 16.594,
+     "end": 16.634
+    },
+    {
+     "w": "lake",
+     "start": 16.714,
+     "end": 16.874
+    },
+    {
+     "w": "with",
+     "start": 16.954,
+     "end": 17.034
+    },
+    {
+     "w": "jets,",
+     "start": 17.114,
+     "end": 17.754
+    },
+    {
+     "w": "and",
+     "start": 17.794,
+     "end": 17.834
+    },
+    {
+     "w": "a",
+     "start": 17.874,
+     "end": 17.914
+    },
+    {
+     "w": "computer",
+     "start": 17.994,
+     "end": 18.394
+    },
+    {
+     "w": "switches",
+     "start": 18.474,
+     "end": 18.954
+    },
+    {
+     "w": "each",
+     "start": 19.074,
+     "end": 19.194
+    },
+    {
+     "w": "one",
+     "start": 19.274,
+     "end": 19.514
+    },
+    {
+     "w": "on",
+     "start": 19.594,
+     "end": 19.834
+    },
+    {
+     "w": "and",
+     "start": 19.914,
+     "end": 19.994
+    },
+    {
+     "w": "off",
+     "start": 20.074,
+     "end": 20.314
+    },
+    {
+     "w": "to",
+     "start": 20.394,
+     "end": 20.474
+    },
+    {
+     "w": "the",
+     "start": 20.514,
+     "end": 20.554
+    },
+    {
+     "w": "beat.",
+     "start": 20.634,
+     "end": 21.194
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 21.368,
+   "end": 25.59,
+   "text": "But jets that only go up look stiff. How can water sway?",
+   "words": [
+    {
+     "w": "But",
+     "start": 21.368,
+     "end": 21.528
+    },
+    {
+     "w": "jets",
+     "start": 21.608,
+     "end": 21.848
+    },
+    {
+     "w": "that",
+     "start": 21.928,
+     "end": 22.088
+    },
+    {
+     "w": "only",
+     "start": 22.208,
+     "end": 22.328
+    },
+    {
+     "w": "go",
+     "start": 22.408,
+     "end": 22.568
+    },
+    {
+     "w": "up",
+     "start": 22.728,
+     "end": 23.048
+    },
+    {
+     "w": "look",
+     "start": 23.128,
+     "end": 23.368
+    },
+    {
+     "w": "stiff.",
+     "start": 23.448,
+     "end": 24.068
+    },
+    {
+     "w": "How",
+     "start": 24.228,
+     "end": 24.388
+    },
+    {
+     "w": "can",
+     "start": 24.468,
+     "end": 24.628
+    },
+    {
+     "w": "water",
+     "start": 24.708,
+     "end": 25.028
+    },
+    {
+     "w": "sway?",
+     "start": 25.108,
+     "end": 25.748
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 25.94,
+   "end": 31.25,
+   "text": "Some jets sit on robots that turn them side to side, so the water sweeps and sways.",
+   "words": [
+    {
+     "w": "Some",
+     "start": 25.94,
+     "end": 26.18
+    },
+    {
+     "w": "jets",
+     "start": 26.26,
+     "end": 26.58
+    },
+    {
+     "w": "sit",
+     "start": 26.66,
+     "end": 26.82
+    },
+    {
+     "w": "on",
+     "start": 26.9,
+     "end": 26.98
+    },
+    {
+     "w": "robots",
+     "start": 27.06,
+     "end": 27.54
+    },
+    {
+     "w": "that",
+     "start": 27.62,
+     "end": 27.7
+    },
+    {
+     "w": "turn",
+     "start": 27.82,
+     "end": 27.94
+    },
+    {
+     "w": "them",
+     "start": 28.06,
+     "end": 28.18
+    },
+    {
+     "w": "side",
+     "start": 28.3,
+     "end": 28.42
+    },
+    {
+     "w": "to",
+     "start": 28.5,
+     "end": 28.58
+    },
+    {
+     "w": "side,",
+     "start": 28.66,
+     "end": 29.14
+    },
+    {
+     "w": "so",
+     "start": 29.22,
+     "end": 29.3
+    },
+    {
+     "w": "the",
+     "start": 29.34,
+     "end": 29.38
+    },
+    {
+     "w": "water",
+     "start": 29.46,
+     "end": 29.7
+    },
+    {
+     "w": "sweeps",
+     "start": 29.86,
+     "end": 30.34
+    },
+    {
+     "w": "and",
+     "start": 30.42,
+     "end": 30.5
+    },
+    {
+     "w": "sways.",
+     "start": 30.58,
+     "end": 31.38
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.6,
+   "end": 34.728,
+   "text": "But a lake at night is dark. How do people see it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 31.6,
+     "end": 31.754
+    },
+    {
+     "w": "a",
+     "start": 31.794,
+     "end": 31.834
+    },
+    {
+     "w": "lake",
+     "start": 31.914,
+     "end": 32.154
+    },
+    {
+     "w": "at",
+     "start": 32.234,
+     "end": 32.314
+    },
+    {
+     "w": "night",
+     "start": 32.394,
+     "end": 32.634
+    },
+    {
+     "w": "is",
+     "start": 32.754,
+     "end": 32.874
+    },
+    {
+     "w": "dark.",
+     "start": 32.954,
+     "end": 33.644
+    },
+    {
+     "w": "How",
+     "start": 33.724,
+     "end": 33.804
+    },
+    {
+     "w": "do",
+     "start": 33.884,
+     "end": 33.964
+    },
+    {
+     "w": "people",
+     "start": 34.124,
+     "end": 34.284
+    },
+    {
+     "w": "see",
+     "start": 34.364,
+     "end": 34.444
+    },
+    {
+     "w": "it?",
+     "start": 34.524,
+     "end": 34.844
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 35.078,
+   "end": 40.081,
+   "text": "Thousands of lights and colour projectors light the water, so every jet glows.",
+   "words": [
+    {
+     "w": "Thousands",
+     "start": 35.078,
+     "end": 35.548
+    },
+    {
+     "w": "of",
+     "start": 35.628,
+     "end": 35.708
+    },
+    {
+     "w": "lights",
+     "start": 35.788,
+     "end": 36.108
+    },
+    {
+     "w": "and",
+     "start": 36.148,
+     "end": 36.188
+    },
+    {
+     "w": "colour",
+     "start": 36.348,
+     "end": 36.508
+    },
+    {
+     "w": "projectors",
+     "start": 36.588,
+     "end": 37.148
+    },
+    {
+     "w": "light",
+     "start": 37.308,
+     "end": 37.468
+    },
+    {
+     "w": "the",
+     "start": 37.508,
+     "end": 37.548
+    },
+    {
+     "w": "water,",
+     "start": 37.628,
+     "end": 38.188
+    },
+    {
+     "w": "so",
+     "start": 38.268,
+     "end": 38.508
+    },
+    {
+     "w": "every",
+     "start": 38.588,
+     "end": 38.908
+    },
+    {
+     "w": "jet",
+     "start": 38.988,
+     "end": 39.228
+    },
+    {
+     "w": "glows.",
+     "start": 39.388,
+     "end": 40.268
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 40.431,
+   "end": 44.684,
+   "text": "Follow along, because next we are building an airplane wing that bends.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 40.431,
+     "end": 40.736
+    },
+    {
+     "w": "along,",
+     "start": 40.816,
+     "end": 41.376
+    },
+    {
+     "w": "because",
+     "start": 41.536,
+     "end": 41.696
+    },
+    {
+     "w": "next",
+     "start": 41.776,
+     "end": 42.096
+    },
+    {
+     "w": "we",
+     "start": 42.256,
+     "end": 42.336
+    },
+    {
+     "w": "are",
+     "start": 42.416,
+     "end": 42.496
+    },
+    {
+     "w": "building",
+     "start": 42.656,
+     "end": 42.816
+    },
+    {
+     "w": "an",
+     "start": 42.896,
+     "end": 42.976
+    },
+    {
+     "w": "airplane",
+     "start": 43.056,
+     "end": 43.456
+    },
+    {
+     "w": "wing",
+     "start": 43.536,
+     "end": 43.776
+    },
+    {
+     "w": "that",
+     "start": 43.896,
+     "end": 44.016
+    },
+    {
+     "w": "bends.",
+     "start": 44.096,
+     "end": 44.816
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 45.034,
+   "end": 51.595,
+   "text": "Pressure throws water up, a computer plays the jets to music, robots sway them, and lights make them glow.",
+   "words": [
+    {
+     "w": "Pressure",
+     "start": 45.034,
+     "end": 45.407
+    },
+    {
+     "w": "throws",
+     "start": 45.487,
+     "end": 45.727
+    },
+    {
+     "w": "water",
+     "start": 45.807,
+     "end": 46.127
+    },
+    {
+     "w": "up,",
+     "start": 46.207,
+     "end": 46.567
+    },
+    {
+     "w": "a",
+     "start": 46.647,
+     "end": 46.727
+    },
+    {
+     "w": "computer",
+     "start": 46.967,
+     "end": 47.207
+    },
+    {
+     "w": "plays",
+     "start": 47.287,
+     "end": 47.527
+    },
+    {
+     "w": "the",
+     "start": 47.567,
+     "end": 47.607
+    },
+    {
+     "w": "jets",
+     "start": 47.687,
+     "end": 47.927
+    },
+    {
+     "w": "to",
+     "start": 48.007,
+     "end": 48.087
+    },
+    {
+     "w": "music,",
+     "start": 48.327,
+     "end": 48.757
+    },
+    {
+     "w": "robots",
+     "start": 48.837,
+     "end": 49.317
+    },
+    {
+     "w": "sway",
+     "start": 49.397,
+     "end": 49.637
+    },
+    {
+     "w": "them,",
+     "start": 49.757,
+     "end": 50.037
+    },
+    {
+     "w": "and",
+     "start": 50.117,
+     "end": 50.197
+    },
+    {
+     "w": "lights",
+     "start": 50.277,
+     "end": 50.677
+    },
+    {
+     "w": "make",
+     "start": 50.757,
+     "end": 50.917
+    },
+    {
+     "w": "them",
+     "start": 50.997,
+     "end": 51.077
+    },
+    {
+     "w": "glow.",
+     "start": 51.157,
+     "end": 51.717
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 51.945,
+   "end": 58.767,
+   "text": "The lake is 275 metres long. More than eighty thousand litres of water hang in the air at once.",
+   "words": [
+    {
+     "w": "The",
+     "start": 51.945,
+     "end": 52.079
+    },
+    {
+     "w": "lake",
+     "start": 52.198,
+     "end": 52.319
+    },
+    {
+     "w": "is",
+     "start": 52.399,
+     "end": 52.639
+    },
+    {
+     "w": "275",
+     "start": 52.719,
+     "end": 53.838
+    },
+    {
+     "w": "metres",
+     "start": 53.919,
+     "end": 54.239
+    },
+    {
+     "w": "long.",
+     "start": 54.319,
+     "end": 54.899
+    },
+    {
+     "w": "More",
+     "start": 54.978,
+     "end": 55.058
+    },
+    {
+     "w": "than",
+     "start": 55.179,
+     "end": 55.298
+    },
+    {
+     "w": "eighty",
+     "start": 55.379,
+     "end": 55.658
+    },
+    {
+     "w": "thousand",
+     "start": 55.779,
+     "end": 56.179
+    },
+    {
+     "w": "litres",
+     "start": 56.258,
+     "end": 56.499
+    },
+    {
+     "w": "of",
+     "start": 56.579,
+     "end": 56.658
+    },
+    {
+     "w": "water",
+     "start": 56.739,
+     "end": 57.058
+    },
+    {
+     "w": "hang",
+     "start": 57.139,
+     "end": 57.379
+    },
+    {
+     "w": "in",
+     "start": 57.418,
+     "end": 57.459
+    },
+    {
+     "w": "the",
+     "start": 57.539,
+     "end": 57.618
+    },
+    {
+     "w": "air",
+     "start": 57.698,
+     "end": 57.938
+    },
+    {
+     "w": "at",
+     "start": 58.019,
+     "end": 58.099
+    },
+    {
+     "w": "once.",
+     "start": 58.258,
+     "end": 58.899
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 59.117,
+   "end": 62.467,
+   "text": "And congrats, you just built the Dubai Fountain yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 59.117,
+     "end": 59.26
+    },
+    {
+     "w": "congrats,",
+     "start": 59.34,
+     "end": 60.22
+    },
+    {
+     "w": "you",
+     "start": 60.3,
+     "end": 60.46
+    },
+    {
+     "w": "just",
+     "start": 60.58,
+     "end": 60.7
+    },
+    {
+     "w": "built",
+     "start": 60.78,
+     "end": 60.86
+    },
+    {
+     "w": "the",
+     "start": 60.9,
+     "end": 60.94
+    },
+    {
+     "w": "Dubai",
+     "start": 61.02,
+     "end": 61.26
+    },
+    {
+     "w": "Fountain",
+     "start": 61.42,
+     "end": 61.74
+    },
+    {
+     "w": "yourself.",
+     "start": 61.86,
+     "end": 62.62
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 62.817,
+   "end": 67.024,
+   "text": "It dances with tons of water, and it has never stepped on a toe.",
+   "words": [
+    {
+     "w": "It",
+     "start": 62.817,
+     "end": 62.977
+    },
+    {
+     "w": "dances",
+     "start": 63.057,
+     "end": 63.457
+    },
+    {
+     "w": "with",
+     "start": 63.577,
+     "end": 63.697
+    },
+    {
+     "w": "tons",
+     "start": 63.777,
+     "end": 64.177
+    },
+    {
+     "w": "of",
+     "start": 64.257,
+     "end": 64.337
+    },
+    {
+     "w": "water,",
+     "start": 64.417,
+     "end": 64.977
+    },
+    {
+     "w": "and",
+     "start": 65.097,
+     "end": 65.217
+    },
+    {
+     "w": "it",
+     "start": 65.297,
+     "end": 65.377
+    },
+    {
+     "w": "has",
+     "start": 65.457,
+     "end": 65.617
+    },
+    {
+     "w": "never",
+     "start": 65.777,
+     "end": 66.017
+    },
+    {
+     "w": "stepped",
+     "start": 66.097,
+     "end": 66.337
+    },
+    {
+     "w": "on",
+     "start": 66.417,
+     "end": 66.497
+    },
+    {
+     "w": "a",
+     "start": 66.537,
+     "end": 66.577
+    },
+    {
+     "w": "toe.",
+     "start": 66.657,
+     "end": 67.217
+    }
+   ]
+  }
+ ]
+}
