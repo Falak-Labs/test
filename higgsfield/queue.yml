@@ -318,6 +318,21 @@
 #    main (it ran past 2 minutes, exit 143, and moved HEAD off the newest commit): point 1 (a fetch started with nohup in
 #    the background) finished in under 20 seconds. Read-only MCP: balance 12.49 (unchanged). No video job, no stills, no new
 #    pair (point 3).
+# 31) Dec 2 12:15 entry (run 205, second pass, cloud, no Chrome): three more everyday builds went into ideas.md, all
+#    at zero in LINEUP.md and episodes.yml (NOTE: episodes.yml is at the REPO ROOT, not under kit/; a grep with a
+#    wrong path prints nothing and looks like a clean zero, so run a grep for a word that must exist, like slug,
+#    beside it): the police radar gun (a radio beam bounced off a car; the echo comes back with its pitch shifted in
+#    proportion to the speed; mixed with the beam sent, the difference is a beat; the first tickets were Connecticut,
+#    February 1949 on Wikipedia; the pages give different cone widths for different bands, so a script gives no angle;
+#    no detector or ticket talk), snow that squeaks (about 14 F, -10 C on CIMSS, Montana and MPR; three different
+#    mechanisms on the pages, so "nobody agrees why" is allowed; weak for the Arabic channel, a one-off for cold
+#    weeks) and dry winter air with the humidifier (HowStuffWorks: 5 grams a cubic metre at 0 C, 22 possible at 25 C,
+#    a share of 23 percent; three kinds; white dust; the comfort range differs by page, so name the page; no health or
+#    bacteria line). The quote check by SendMessage to the three finished readers found one wrong stop; what failed
+#    was "not on the pages" claims and scope (Wikipedia has a 1948 Garden City sentence first reported absent; the
+#    22-degree cone is one band and one antenna), so ask each reader to confirm every "absent" claim too. Higgsfield's
+#    own pages: all already in ideas.md; nothing new for trends or free sources. Statuses unchanged (80 jobs, 44 done,
+#    34 skipped, 2 todo, none generating). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
