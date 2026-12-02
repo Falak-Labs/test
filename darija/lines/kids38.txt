@@ -1,0 +1,12 @@
+# Yallah Say, episode 38: the pupils' English lines that both dialects share (hard word: Salmon).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | A table for two, please.
+L | p02k | What do you recommend?
+A | p03k | I would like fish.
+L | p04k | The bill, please.
+A | p05k | It was delicious!
+A | w5 | Salmon!
+L | v1 | I love grilled salmon with lemon!
+L | Lw | Salmon!
+A | Asl | Sam... un.
+L | Lsl | Sam... un.

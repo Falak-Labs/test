@@ -1,0 +1,12 @@
+# Yallah Say, episode 39 (pa): five phrases, quiz, hard word (Answer) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | كلمة Answer فيها 1 حرف ما بتنلفظ. بتقدر تلاقيه؟ ضلك للآخر!
+T | p01t | شو السؤال؟
+T | p02t | ما بعرف شي.
+T | p03t | بتقدر تكرر؟
+T | p04t | احكي ببطء، من فضلك.
+T | p05t | فهمت هلأ!
+T | tw | Answer.
+T | w6 | Good job! Answer!
+T | v2 | بتعرف الجواب؟
+T | Tsl | An... ser.

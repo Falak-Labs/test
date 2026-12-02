@@ -1,0 +1,12 @@
+# Yallah Say, episode 38 (pa): five phrases, quiz, hard word (Salmon) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Salmon فيها 6 حروف، بس 5 بس بتنسمع! وين الL؟ ضلك للآخر!
+T | p01t | طاولة للاثنين، من فضلك.
+T | p02t | شو بتنصحني؟
+T | p03t | بدي سمك.
+T | p04t | الحساب، من فضلك.
+T | p05t | كانت كتير لذيذة!
+T | tw | Salmon.
+T | w6 | Good job! Salmon!
+T | v2 | بحب السلمون المشوي مع ليمون!
+T | Tsl | Sam... un.

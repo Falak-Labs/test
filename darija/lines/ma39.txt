@@ -1,0 +1,12 @@
+# Yallah Say, episode 39 (ma): five phrases, quiz, hard word (Answer) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | الكلمة Answer فيها 1 حرف ما كينطقش. واش تقدر تلقاه؟ بقا حتى للآخر!
+T | p01t | اشناهو السؤال؟
+T | p02t | ما عرفتش.
+T | p03t | تقدر تعاود؟
+T | p04t | تكلم بشوية، عافاك.
+T | p05t | فهمت دابا!
+T | tw | Answer.
+T | w6 | Good job! Answer!
+T | v2 | واش عرفتي الجواب؟
+T | Tsl | An... ser.

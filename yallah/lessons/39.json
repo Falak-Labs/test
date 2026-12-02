@@ -1,0 +1,170 @@
+{
+ "title": "Questions",
+ "slow_take": true,
+ "word": {
+  "full": "Answer",
+  "parts": [
+   "An",
+   "swer"
+  ],
+  "say": [
+   "AN",
+   "ser"
+  ],
+  "tts": [
+   "An",
+   "ser"
+  ],
+  "slow": "An... ser.",
+  "mean": "جواب",
+  "ar": {
+   "ma": "أنسر",
+   "pa": "أنسر"
+  }
+ },
+ "en": [
+  [
+   "What is the question?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I don't know.",
+   "L",
+   "cross",
+   {}
+  ],
+  [
+   "Can you repeat that?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Speak slowly, please.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Answer",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "L-kelma Answer fiha 1 7arf ma kaynte9ch. Wach t9dar tl9ah? Bqa 7ta l-akhir!",
+    "الكلمة Answer فيها 1 حرف ما كينطقش. واش تقدر تلقاه؟ بقا حتى للآخر!",
+    "The word Answer has 1 letter that is not said. Can you find it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جواب",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Achnahouwa s-soual?",
+    "اشناهو السؤال؟"
+   ],
+   [
+    "Ma 3reftch.",
+    "ما عرفتش."
+   ],
+   [
+    "T9dar t3awd?",
+    "تقدر تعاود؟"
+   ],
+   [
+    "Tkellem b-chwiya, 3afak.",
+    "تكلم بشوية، عافاك."
+   ],
+   [
+    "Fhemt daba!",
+    "فهمت دابا!"
+   ]
+  ],
+  "ph5": [
+   "I understand now!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "Do you know the answer?",
+   "hot": [
+    4
+   ],
+   "dz": "Wach 3refti l-jawab?",
+   "ar": "واش عرفتي الجواب؟"
+  },
+  "ah": [
+   "آن",
+   "سر"
+  ],
+  "mean": "جواب",
+  "hookq": "شمن حرف ما كينطقش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Kilmet Answer fiha 1 7arf ma btinlafez. Btiqdar tilaqih? Dallak la-akher!",
+    "كلمة Answer فيها 1 حرف ما بتنلفظ. بتقدر تلاقيه؟ ضلك للآخر!",
+    "The word Answer has 1 letter that is not said. Can you find it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جواب",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Shu es-su2al?",
+    "شو السؤال؟"
+   ],
+   [
+    "Ma b3rif shi.",
+    "ما بعرف شي."
+   ],
+   [
+    "Btiqdar tkarrir?",
+    "بتقدر تكرر؟"
+   ],
+   [
+    "I7ki bi-but2, min fadlak.",
+    "احكي ببطء، من فضلك."
+   ],
+   [
+    "Fhimt halla2!",
+    "فهمت هلأ!"
+   ]
+  ],
+  "ph5": [
+   "I understand now!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "Do you know the answer?",
+   "hot": [
+    4
+   ],
+   "dz": "Bta3rif el-jawab?",
+   "ar": "بتعرف الجواب؟"
+  },
+  "ah": [
+   "آن",
+   "سر"
+  ],
+  "mean": "جواب",
+  "hookq": "أي حرف ما بتنلفظ؟",
+  "stay": "ضلك للآخر!"
+ }
+}

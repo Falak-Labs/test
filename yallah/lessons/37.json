@@ -1,0 +1,170 @@
+{
+ "title": "Days",
+ "slow_take": true,
+ "word": {
+  "full": "Wednesday",
+  "parts": [
+   "Wednes",
+   "day"
+  ],
+  "say": [
+   "WENZ",
+   "day"
+  ],
+  "tts": [
+   "Wenz",
+   "day"
+  ],
+  "slow": "Wenz... day.",
+  "mean": "الأربعاء",
+  "ar": {
+   "ma": "وينزداي",
+   "pa": "وينزداي"
+  }
+ },
+ "en": [
+  [
+   "What day is today?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Today is Monday.",
+   "L",
+   "sun",
+   {}
+  ],
+  [
+   "See you on Friday.",
+   "A",
+   "smile",
+   {}
+  ],
+  [
+   "I work every day.",
+   "L",
+   "school",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Wednesday",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Kolchi kay9ra Wed-nes-day, walakin ghalat! Kifach kat-tn9at? Bqa 7ta l-akhir!",
+    "كولشي كيقرا Wed-nes-day، ولكن غلط! كيفاش كتنطق؟ بقا حتى للآخر!",
+    "Everyone reads it Wed-nes-day, but that's wrong! How is it said? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الأربعاء",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Chnou l-nhar lyoum?",
+    "شنو النهار اليوم؟"
+   ],
+   [
+    "Lyoum nhar tnin.",
+    "اليوم نهار الاثنين."
+   ],
+   [
+    "Nchoufek nhar jem3a.",
+    "نشوفك نهار الجمعة."
+   ],
+   [
+    "Kankhdem koll nhar.",
+    "كنخدم كل نهار."
+   ],
+   [
+    "L-weekend 9rib.",
+    "الويكند قريب."
+   ]
+  ],
+  "ph5": [
+   "The weekend is near.",
+   "A",
+   "star",
+   {}
+  ],
+  "sent": {
+   "en": "My mom visits us on Wednesday!",
+   "hot": [
+    5
+   ],
+   "dz": "Mama kat-zorna nhar l-arb3a!",
+   "ar": "ماما كتزورنا نهار الأربعاء!"
+  },
+  "ah": [
+   "وينز",
+   "داي"
+  ],
+  "mean": "الأربعاء",
+  "hookq": "علاش D ما كتتقراش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Kil wa7ad bi2ra Wed-nes-day, bas ghalat! Kif btinlafez? Dallak la-akher!",
+    "كل واحد بيقرا Wed-nes-day، بس غلط! كيف بتنلفظ؟ ضلك للآخر!",
+    "Everyone reads it Wed-nes-day, but that's wrong! How is it said? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الأربعاء",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ayy yom il-yom?",
+    "أي يوم اليوم؟"
+   ],
+   [
+    "El-yom yom el-ithnein.",
+    "اليوم يوم الاثنين."
+   ],
+   [
+    "Bashufak yom el-jum3a.",
+    "بشوفك يوم الجمعة."
+   ],
+   [
+    "Bishtighil kol yom.",
+    "بشتغل كل يوم."
+   ],
+   [
+    "El-weekend 2arib.",
+    "الويكند قريب."
+   ]
+  ],
+  "ph5": [
+   "The weekend is near.",
+   "A",
+   "star",
+   {}
+  ],
+  "sent": {
+   "en": "My mom visits us on Wednesday!",
+   "hot": [
+    5
+   ],
+   "dz": "Mama btizurna yom el-arba3a!",
+   "ar": "ماما بتزورنا يوم الأربعاء!"
+  },
+  "ah": [
+   "وينز",
+   "داي"
+  ],
+  "mean": "الأربعاء",
+  "hookq": "ليش D ما بتنلفظ؟",
+  "stay": "ضلك للآخر!"
+ }
+}

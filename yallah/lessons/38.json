@@ -1,0 +1,170 @@
+{
+ "title": "At the restaurant",
+ "slow_take": true,
+ "word": {
+  "full": "Salmon",
+  "parts": [
+   "Sal",
+   "mon"
+  ],
+  "say": [
+   "SAM",
+   "un"
+  ],
+  "tts": [
+   "Sam",
+   "un"
+  ],
+  "slow": "Sam... un.",
+  "mean": "سلمون",
+  "ar": {
+   "ma": "سالمون",
+   "pa": "سالمون"
+  }
+ },
+ "en": [
+  [
+   "A table for two, please.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "What do you recommend?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "I would like fish.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "The bill, please.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Salmon",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Salmon fiha 6 7rouf, walakin 5 bess kaytsm3ou! Fin l-L? Bqa 7ta l-akhir!",
+    "Salmon فيها 6 حروف، ولكن 5 غير كيتسمعو! فين الL؟ بقا حتى للآخر!",
+    "Salmon has 6 letters, but only 5 are heard! Where is the L? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سلمون",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Tabla dial jouj, 3afak.",
+    "طابلة ديال جوج، عافاك."
+   ],
+   [
+    "Chno katnssa7ni?",
+    "شنو كتنصحني؟"
+   ],
+   [
+    "Bghit l7out.",
+    "بغيت الحوت."
+   ],
+   [
+    "L-7sab, 3afak.",
+    "الحساب، عافاك."
+   ],
+   [
+    "Kant bnina bzzaf!",
+    "كانت بنينة بزاف!"
+   ]
+  ],
+  "ph5": [
+   "It was delicious!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I love grilled salmon with lemon!",
+   "hot": [
+    3
+   ],
+   "dz": "Kan7eb salmon mchwi m3a l7amed!",
+   "ar": "كنحب السلمون مشوي مع الحامض!"
+  },
+  "ah": [
+   "سام",
+   "ون"
+  ],
+  "mean": "سلمون",
+  "hookq": "فين الحرف L؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Salmon fiha 6 7uruf, bas 5 bas btinsama3! Wein el-L? Dallak la-akher!",
+    "Salmon فيها 6 حروف، بس 5 بس بتنسمع! وين الL؟ ضلك للآخر!",
+    "Salmon has 6 letters, but only 5 are heard! Where is the L? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سلمون",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Tawle la-ithnein, min fadlak.",
+    "طاولة للاثنين، من فضلك."
+   ],
+   [
+    "Shu btinsa7ni?",
+    "شو بتنصحني؟"
+   ],
+   [
+    "Biddi samak.",
+    "بدي سمك."
+   ],
+   [
+    "El-7isab, min fadlak.",
+    "الحساب، من فضلك."
+   ],
+   [
+    "Kanet ktir latheetha!",
+    "كانت كتير لذيذة!"
+   ]
+  ],
+  "ph5": [
+   "It was delicious!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I love grilled salmon with lemon!",
+   "hot": [
+    3
+   ],
+   "dz": "Bi7ibb el-salmon el-mashwi ma3 laymoun!",
+   "ar": "بحب السلمون المشوي مع ليمون!"
+  },
+  "ah": [
+   "سام",
+   "ون"
+  ],
+  "mean": "سلمون",
+  "hookq": "وين حرف الL؟",
+  "stay": "ضلك للآخر!"
+ }
+}
