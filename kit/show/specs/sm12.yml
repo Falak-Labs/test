@@ -1,0 +1,66 @@
+# Survival Mode 12: You vs Your Phone. Four things your phone does for you in one day: it feels your finger through glass
+# (the touchscreen), it finds you with clocks in space (GPS), it pays with a card that has no battery (tap to pay) and it
+# sends your voice across an ocean (the undersea cable). The order is the day: tap, find, pay, call.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (125, 126, 128, 129): Miles in English and Mansour in Arabic read the show's own lines AND
+# the four builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white
+# Saudi dialect with easy words (the Nov 30 rule); English has no tags and no slang.
+# "No touchscreen. No GPS. No tap to pay." names three of the four; the undersea cable is the surprise of level 4.
+# Worlds: your hand, space, the shop, the sea floor. Bosses: the glass, the clock, the thief, the ocean.
+# Joke row: a call that freezes mid-sentence (the sea cable's own joke); line 8 says nobody's call froze, not even across an ocean.
+levels:
+  - kit: touchscreen
+    music: desert
+    color: "#FFD08A"
+    en: {world: "YOUR HAND", boss: "THE GLASS", sub: "A SAUSAGE  ·  NO GLOVES", unlocked: "THE TOUCHSCREEN",
+         stamp: "A SAUSAGE", chips: [["2", "FINGERS AT ONCE"], ["1", "CHIP CHECKS THE GRID"], ["2010", "SAUSAGES TAPPED PHONES"]]}
+    ar: {world: "يدك", boss: "الزجاج", sub: "بدون قفاز", unlocked: "شاشة اللمس",
+         stamp: "سجق", chips: [["2", "إصبعين مع بعض"], ["1", "شريحة تفحص الشبكة"], ["2010", "لمسوا جوالاتهم بالسجق"]]}
+  - kit: gps
+    music: oasis
+    color: "#6FE0C0"
+    en: {world: "SPACE", boss: "THE CLOCK", sub: "NO TAPE MEASURE", unlocked: "GPS",
+         stamp: "LOST", chips: [["30", "SATELLITES OVERHEAD"], ["300 m", "OFF IF THE CLOCK SLIPS"], ["4", "SATELLITES TO FIND YOU"]]}
+    ar: {world: "الفضاء", boss: "الساعة", sub: "ما فيه متر", unlocked: "الجي بي إس",
+         stamp: "ضايع", chips: [["30", "قمر صناعي"], ["300 m", "تبعدك لو غلطت الساعة"], ["4", "أقمار تحدد مكانك"]]}
+  - kit: tappay
+    music: arctic
+    color: "#FF8F6B"
+    en: {world: "THE SHOP", boss: "THE THIEF", sub: "NO BATTERY  ·  NO PLUG", unlocked: "TAP TO PAY",
+         stamp: "NO BATTERY", chips: [["1/2 s", "TO TAP AND PAY"], ["1", "NEW SECRET CODE EACH TIME"], ["1997", "HONG KONG TRAINS TAKE TAPS"]]}
+    ar: {world: "المحل", boss: "السارق", sub: "بدون سلك", unlocked: "الدفع بالتقريب",
+         stamp: "بدون بطارية", chips: [["1/2 s", "أقل من نص ثانية"], ["1", "رمز سري جديد كل مرة"], ["30", "سنة على قطارات هونغ كونغ"]]}
+  - kit: seacable
+    music: ondol
+    color: "#7CC4FF"
+    en: {world: "THE SEA FLOOR", boss: "THE OCEAN", sub: "A GARDEN HOSE  ·  LIGHT INSIDE", unlocked: "THE SEA CABLE",
+         stamp: "THE DEEP", chips: [["99%", "OF IT RUNS UNDER THE SEA"], ["16 h", "FOR 98 WORDS IN 1858"], ["1", "WIRE CARRIES THE POWER"]]}
+    ar: {world: "قاع البحر", boss: "المحيط", sub: "مثل الخرطوم", unlocked: "كابل البحر",
+         stamp: "العمق", chips: [["99%", "من الإنترنت تحت البحر"], ["16 h", "لإرسال 98 كلمة"], ["1", "سلك يوصّل الكهربا"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS YOUR PHONE"
+  ribbon: "YOU VS YOUR PHONE"
+  ribbon_icon: phone
+  ribbon_crossed: false
+  no_icons: [hand, pin, card]
+  result_label: "TIMES YOUR CALL FROZE"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: survived, stat: froze}
+  emph: [TOUCHSCREEN, GPS, TAP, PAY, FOUR, PROBLEMS, PHONE, CONGRATS, SURVIVED, HAND, FINGER, GLASS, SPACE, TAPE, MEASURE,
+         SHOP, BATTERY, PLUG, THIEF, SIGNAL, SEA, FLOOR, OCEAN, OUTLETS, FROZE, CLOCK, WIRES, SATELLITES, SECRET, CODE,
+         CABLE, LIGHT, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد جوالك"
+  ribbon: "أنت ضد جوالك"
+  ribbon_icon: phone
+  ribbon_crossed: false
+  no_icons: [hand, pin, card]
+  result_label: "كم مرة علقت مكالمتك؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "نجوت", stat: "علقت"}
+  emph: ["شاشة", "الشاشة", "لمس", "جي", "إس", "دفع", "بالتقريب", "جوالك", "أربع", "مشاكل", "ومبروك", "نجوت", "يدك", "إصبعك",
+         "الزجاج", "الفضاء", "متر", "المحل", "بطارية", "سلك", "سارق", "إشارتها", "قاع", "البحر", "محيط", "كهربا", "علقت",
+         "والساعة", "والسارق", "والمحيط", "أسلاك", "أقمار", "سري", "كابل", "ضوء", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
