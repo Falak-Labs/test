@@ -17973,3 +17973,190 @@ one domain the 01:08 entry listed as not yet read. Quotes are the pages' words a
 Open after this pass: the colleague-or-distributor question for Auto-Tune's wife (Milner's book is the origin of both, not read); Thaler v. Perlmutter
 "March 2026" and the New York June 9 2026 law (Coverr only); Pixabay's own terms; the Spotify Wrapped 2026 date; the zero list in the 01:08 entry is
 unchanged.
+
+## 2026-12-02 01:23 PT (hourly runner, cloud run, third pass: December and gift-season everyday builds)
+
+Eight page-reader reports on eleven Wikipedia pages read (eight whole, three in part) and two fetches that failed: the snowboard (from the Snurfer),
+snowmaking, the Slinky, duct tape, the Tesla coil and the Rubik's Cube (its article loads through the alias URL Rubix_Cube, not under its own name).
+Quotes are the pages' words as the readers relayed them; [P] marks a reader's paraphrase and [S] a part the reader saw only as a summary. The Slinky,
+duct tape, the Tesla coil and the snowboard had no hit in LINEUP.md or episodes.yml, and none in ideas.md except the zero lists (word-boundary grep,
+01:14 PT); snowmaking has an older entry inside the Ski Dubai item (line 1339, with Park City Mountain's wet-bulb line), which this one extends.
+Nothing here needs a video job or a still.
+
+- The snowboard, from the Snurfer (Wikipedia "Snurfer", whole, 4,324 characters; "Sherm Poppen", whole, 5,490). Origin: Sherman Poppen, "an American
+  engineer and inventor"; the Snurfer page says he "originally created the device on Christmas Day in 1965, for the amusement of his children"; the
+  Sherm page says "In 1965, Poppen invented a toy for his daughters by lashing a pair of 36-inch wooden snow skis side by side." The name: the Snurfer
+  page says his wife Nancy "named the invention" because the board "allowed the rider to surf on snow"; the Sherm page says only "The toy was named
+  the snurfer." What it was (the Snurfer page, citing the 1966 patent): "wider and shorter than a pair of skis, with an anti-skid foot rest"; "Like a
+  sled, it had a lanyard attached to the front"; "it had no binding". Business: "In 1966, Poppen licensed the product to the Brunswick Corporation",
+  which "marketed the snurfer as a novelty item, not sports equipment" (distribution help came from Cee-J Wholesale Toy Company); Brunswick
+  "discontinued production in 1972" (no reason given) and JEM Corporation continued "until the early 1980s". Races: "From 1968 through the late 1970s,
+  snurfer racing competitions were held in Muskegon, Michigan"; "In 1968 more than 200 spectators watched a snurfing championship." Fixes, dated:
+  1977, Jake Burton Carpenter "began developing an improved model without the rope and with the addition of rigid bindings for ski boots"; 1980,
+  Ostatnigrosh and Melnikov (with Kovalev's help) added "a bungee cord to the Snurfer tail which the rider could grab before jumping"; 1982, a foot
+  binding attached and patented by the same two (that sentence is [citation needed]). Then "As more resorts began allowing snowboards on their ski
+  lifts, the popularity of the snurfer waned" (no date). The pages disagree: the Snurfer page calls it "the predecessor of the snowboard", the Sherm
+  page says Poppen is "known for inventing snowboarding in 1965": write "the toy that led to the snowboard", never "invented the snowboard"; also "his
+  children" (Snurfer) against "his daughters" (Sherm): say "his kids". Avoid: the Moscow club sentence ("This club had around 30 members.") and the
+  1982 patent sentence (both [citation needed]). Not on the pages: a price, sales or units, the board's length (only the 36-inch skis), the rope's
+  length, speed, steel edges, any date for the resorts opening their lifts, Burton's company name, why Brunswick stopped. Ours: hook "On Christmas Day
+  1965, a dad lashed two skis together." (10 words); line 2 "His wife named it the Snurfer, because you surf on snow." (11); closer "In 1968, more
+  than 200 spectators watched a snurfing championship." (10); tag joke "Sold as a toy, and I still fall over on it." (our wording).
+  [Snurfer](https://en.wikipedia.org/wiki/Snurfer), [Sherm Poppen](https://en.wikipedia.org/wiki/Sherm_Poppen)
+
+- Snowmaking (Wikipedia "Snowmaking", whole, 40,146 characters; it adds the origin and the numbers to the Ski Dubai item at line 1339). Origin:
+  Ukichiro Nakaya made "The first artificial snowflake" in 1936, "three years after his first attempt." "Americans Art Hunt, Dave Richey, and Wayne
+  Pierce invented the snow cannon in 1950, but secured a patent sometime later." The reference list cites US 2676471, W. M. Pierce, Jr., "Method for
+  Making and Distributing Snow", dated 1950-12-14 (that reads like a filing date, and the page's own text says "sometime later": write no patent
+  year). 1952: Grossinger's Catskill Resort Hotel, New York, "became the first in the world to use artificial snow" [P] (the page's reference gives
+  1952). "Snowmaking began to be used extensively in the early 1970s." No accidental-discovery story is on this page: do not tell the popular one.
+  How: "forcing water and pressurized air through a 'snow gun'"; the start needs "a wet-bulb temperature of −2.5 °C (27.5 °F)" and fan guns can work
+  "when the wet-bulb temperature of the air is as high as −1 °C (30 °F)". The page's examples: 0 °C at 90% humidity gives a wet-bulb of −0.6 °C, 0 °C
+  at 30% gives −4.3 °C, and +2.0 °C at 30% gives −2.8 °C (our reading: dry air can make snow above freezing; the page also says "The threshold
+  temperature for snowmaking increases as humidity decreases" and "once temperatures approach 6 °C (43 °F), snowmaking is not viable given the current
+  technology"). Nucleators: ina proteins from Pseudomonas syringae; nucleating agents are "non-toxic and biodegradable". Numbers: "approximately 106
+  gallons (400 litres) of water to produce one cubic meter of snow"; machines use "about 107 gallons (405 litres) of water per minute"; "3,000 and
+  4,000 cubic meters of water per hectare of slope covered"; snow density "between 400 and 500 kg/m3" (only roughly consistent with 400 litres a cubic
+  metre: quote one); fan guns have "anywhere from 12 to 360 water nozzles"; lances are "up to 12 meter long" at "20-60 bar". Energy: the page
+  contradicts itself ("0.6–0.7 kW h/m3 for lances and 1–2 kW h/m3 for fan guns" early, "3.5 to 4.3 kWh" per cubic metre later, "as high as 14 kWh, or
+  as low as 1 kWh"): use no energy number. Problems (the page dates none of them): air too warm or humid; wind (lances have "greater sensitivity to
+  wind"); "a significant amount of this water is lost due to evaporation"; cost, "approximately US$131,000" for one gun plus infrastructure (a 2008
+  estimate); snowmaking is "50% of the average American ski resort's energy costs" (the reader gave only this fragment: check the verb before writing
+  "half"). Fixes: a "maximum wet-bulb temperature in which to operate" is a setting on modern cannons; computer control, so "a snow gun operates only
+  when snowmaking is optimal" (its opening "Today," is [when?]); ina-protein nucleators; "modern fan guns do not require compressed air from an
+  external source"; lances use "half the energy consumption for the same amount of snow" and are "much quieter"; indoor slopes "can generally do so
+  year-round as they have climate-controlled environments." Avoid: "Many ski resorts depend heavily upon snowmaking." ([citation needed]); the section
+  marked "needs expansion" (Nov 2022). Not on the page: an accidental-discovery story, droplet size, Snomax by name, per-gun output, dates for fan
+  guns, lances, nucleators, computer control or indoor slopes, any current cost, hang-time figures. Ours: hook "Ski resorts can make snow when it's
+  above freezing." (9 words; our reading of the three examples); line 2 "It depends on the wet-bulb temperature, which dry air lowers." (10); closer
+  "About 400 litres of water make one cubic metre of snow." (11); tag joke "A machine makes snow from water and air, and I still can't build a
+  snowman." (our wording).
+  [Snowmaking](https://en.wikipedia.org/wiki/Snowmaking)
+
+- The Slinky (Wikipedia "Slinky", whole, 29,222 characters; "Richard T. James", whole, 8,085). Origin: "invented and developed by American naval
+  engineer Richard T. James in 1943" (Slinky page); the RTJ page puts the invention "in Haverford Township, Pennsylvania in 1943". The accident
+  differs by page: the Slinky page says he "observed a spring "stepping" downward after being knocked off a shelf", the RTJ page that he "was working
+  with torsion springs when he accidentally dropped one": say only "a spring fell". Name: "The following year, Betty came up with the name Slinky
+  after leafing through the dictionary." (RTJ page; the Slinky page does not cover the name). First sale: a demonstration at "Gimbels department store
+  in Philadelphia on November 27, 1945" and "the first 400 units were sold in 90 minutes" (Slinky page, which calls the demo an "inclined plane"; the
+  reader gave these as two sentences: check they are one event before writing "at Gimbels, 400 sold"; the RTJ page says someone "stepped up to
+  demonstrate the toy in action on a ramp", subject not relayed: name nobody); price "$1 each" (RTJ page). The toy: "98 coils of high-grade blue-black
+  Swedish steel" and "2+1/2 inches (64 mm) tall" (the 1945 model); "The whole spring descends end over end in a periodic motion as if it were
+  "walking" down one step at a time"; it "transfers energy along its length in a longitudinal wave"; "a suspension time of ~0.3 s for an original
+  Slinky" (the drop test); "Metal Slinkys can be used as an antenna; it resonates between 7 and 8 MHz." Breaks and fixes: "They initially had
+  difficulty selling Slinky to toy stores"; "Originally displayed in a static position, none of the toys sold" (RTJ) → the ramp demonstration; he
+  "bought a coil-winding machine and started the James Spring & Wire Company" (no date); "sales peaked in the late 1950s, then began to decline" and
+  prices rose "due to price increases for spring steel in Pennsylvania" (no date) → Betty took over the company and moved it to "Hollidaysburg,
+  Pennsylvania in 1964"; a plastic version by Donald James Reum of Avon Plastics, Albany, Minnesota, patent 4120929 "filed on December 28, 1976, and
+  issued" October 17, 1978. Closing number: "In its first 60 years, about 300 million Slinkys were sold." Avoid: "In 1946, Slinky was introduced at
+  the American Toy Fair." ([citation needed]); "The physical laws that govern the mechanics of a Slinky are Hooke's law and gravitation." ([citation
+  needed]); the RTJ page's "about a quarter million still sold world-wide every year" ([citation needed]); the 1960 Bolivia departure and divorce (the
+  Slinky page ties company money to a religious group: not for our channel). Not on either page: the wire's length in feet (the "80 feet" figure),
+  tangles or any fix for them, a date or maker for the coil-winding machine, where it was first made, annual sales beyond that [citation needed] line,
+  steel or later retail prices. Ours: hook "Nobody bought a Slinky until they saw it move." (9 words; our join of the two pages: static display, none
+  sold, then the demonstration); line 2 "Then the first 400 sold in 90 minutes." (8); closer "In its first 60 years, about 300 million Slinkys were
+  sold." (11); tag joke "It walks down any stairs, and it never makes it back up." (our wording).
+  [Slinky](https://en.wikipedia.org/wiki/Slinky), [Richard T. James](https://en.wikipedia.org/wiki/Richard_T._James)
+
+- Duct tape (Wikipedia "Duct tape", whole, 43,643 characters; "Vesta Stoudt", whole, 6,002). Origin [P]: Vesta Stoudt worked at the Green River
+  Ordnance Plant in Amboy, Illinois, in 1943, packing ammunition boxes; cartridges were "packed eleven to a box" and the paper tabs "often wore off".
+  She wrote to Roosevelt on February 10, 1943: "I suggested we use a strong cloth tape to close seams." The War Production Board's Ordnance Department
+  replied on March 26, 1943 that the idea "is of exceptional merit"; the Stoudt page: "They tasked the Revolite Corporation to create the product"
+  (the Duct tape page says the letter went to the War Production Board, "which put Johnson & Johnson on the job": name a company only as the page you
+  cite does). The product: "a rubber-based gray adhesive" on "duck cloth", "designed to be ripped by hand, not cut with scissors". After the war "The
+  Melvin A. Anderson Company... acquired the rights to the tape in 1950". The name: "Duck tape" is in the OED from 1899 and "duct tape" from 1965;
+  "the name "duct tape" came into use in the 1950s, along with tape products that were colored silvery gray like tin ductwork"; in 1975 Jack Kahl's
+  firm trademarked "Duck Tape" with "a yellow cartoon duck logo", "a play on the fact that people often refer to duct tape as "duck tape"". What it
+  is: a scrim, "a very thin gauze", laminated to low-density polyethylene; grey from "powdered aluminum"; fabrics "cotton, polyester, nylon, rayon, or
+  fiberglass mesh"; widths "1.9 in (48 mm) and 2 in (51 mm)"; the largest roll "3.78 inches (9.6 cm)" wide, "64 inches (160 cm)" across, "650 pounds
+  (290 kg)" (the reader did not relay the sentence around it: check it before calling it a record). Breaks and fixes, dated: 1943, paper tabs wore
+  off, so soldiers were "frantically trying to open the box while under fire" → cloth tape. 1960: Albert Arno's Ductape was "capable of holding
+  together at 350–400 °F (177–204 °C)"; 3M's heat-resistant duct tape by 1977. 1970, Apollo 13: square CO2 filters did not fit round receptacles; "A
+  workaround used duct tape" and the scrubbers "started working again". 1998, a Lawrence Berkeley National Laboratory study: under realistic
+  conditions duct tape "becomes brittle, fails, and may even fall off completely", and "Its use in ducts has been prohibited by the state of
+  California and by building codes." 2010, iPhone 4: duct tape "temporarily fix[ed]" the "dropped call issue" "as an alternative to Apple's own rubber
+  case". "Common duct tape carries no safety certifications such as UL... may burn violently, producing toxic smoke." Manco "eventually controlled 40%
+  of the duct tape market in the US". The pages disagree on small things: the Stoudt infobox says "Factory worker", the Duct page "ordnance worker"
+  (say "a factory worker"); the 1942 layer is "green polyethylene" in one passage and grey from aluminum elsewhere (state no original colour). Avoid:
+  her father's name and her death at the nursing home (both [citation needed]); the EB Green claim ([unreliable source?]); duct tape for warts (the
+  page's evidence is "poor"). Not on the pages: patent details, the first sale date or price, the date it turned silver, water failures (only that the
+  1942 tape "resisted water"), the date of the Apollo 17 fender repair, Stoudt's life beyond the letter and her 1966 death. Ours: hook "Duct tape
+  started with a letter to the President." (9 words); line 2 "Paper tabs on ammunition boxes kept wearing off." (8); closer "One roll weighs 650
+  pounds." (5; see the check above); tag joke "It helped save Apollo 13, and now it holds my shoe together." (our wording).
+  [Duct tape](https://en.wikipedia.org/wiki/Duct_tape), [Vesta Stoudt](https://en.wikipedia.org/wiki/Vesta_Stoudt)
+
+- The Tesla coil (Wikipedia "Tesla coil", the first 39,951 of 101,142 characters verbatim, about 39%; the other 61% the reader saw only as a
+  model-written summary [S], so the uses (including 2016 Rice University work), the safety section and the references are unverified). Origin:
+  "designed by inventor Nikola Tesla in 1891"; he "patented his Tesla coil circuit April 25, 1891" and "first publicly demonstrated it May 20, 1891",
+  in a lecture before the American Institute of Electrical Engineers "at Columbia College, New York". Elihu Thomson "invented the Tesla coil circuit
+  independently at the same time Tesla did"; Henry Rowland "built a resonant transformer in 1889". Purposes listed: lighting, phosphorescence, X-ray
+  generation, electrotherapy and "the wireless transmission of electrical energy"; coil circuits were used in spark-gap radio transmitters "until the
+  1920s" (no single 1891 purpose is given: state none). Other dates: 1898 (magnifier experiments), 1899–1900 (Colorado Springs laboratory), 1902
+  (magnifier patent). How, with the page's numbers: the supply transformer's "Typical voltages are between 5 and 30 kilovolts (kV)" (a spark-gap
+  primary is later given as "6,000 to 25,000 volts", solid-state "155 and 800 volts", vacuum-tube "1500 and 6000 volts": the ranges disagree at the
+  edges, so pick one); the primary has "relatively few turns of heavy copper wire or tubing", the secondary "hundreds to thousands of turns"; coupling
+  "typically 0.05 to 0.2"; frequency "usually between 50 kHz and 1 MHz"; output "from 50 kilovolts to several million volts for large coils"; air
+  breaks down at "about 30 kV per centimeter"; "there are more than a hundred sparks per second" (the text then says the spark "appears continuous";
+  the condition of that sentence was not relayed, so check which coil it describes); oscillations die out "in a time of the order of a millisecond";
+  in modern coils "over 85% of the energy ends up in the secondary"; power "up to many megawatts". Breaks and fixes (the page dates none of the
+  fixes): the spark gap loses energy as noise, ozone and heat [P] and "reduces the Q factor and the output voltage" → solid-state drivers "without the
+  disadvantages of a spark gap" and the DRSSTC, whose "Performance of a DRSSTC can be comparable to a medium-power spark-gap Tesla coil"; "The output
+  voltage of open-air Tesla coils is limited to a few million volts by air breakdown" → a top load, whose "large surface area suppresses premature air
+  breakdown and arc discharges"; earlier coils "needed large and long insulators at their high-voltage terminals to prevent discharge in air" → "coils
+  immersed in pressurized tanks of insulating oil"; improper tuning can make a discharge "break out and damage or destroy the coil wire"; "without
+  shielding" it "can be a significant source of RFI" (radio interference). Avoid: the [clarification needed] after the leak-detector sentence; the
+  summary's "debunked skin-effect myth" [S] (unverified). Not in the text read: the Wardenclyffe tower, dates for the oil, top-load, solid-state or
+  DRSSTC steps, arc lengths, sizes of the largest coils, resonant frequency values. Tesla is a real person: show the coil, never a face. Ours: hook
+  "That steady spark is really over a hundred sparks a second." (11 words; the page's word is "appears continuous"); line 2 "A spark gap loses energy
+  as noise, ozone and heat." (10); closer "Over 85% of the energy ends up in the secondary." (10); tag joke "A few million volts of lightning, and my
+  phone charger still won't reach the couch." (our wording).
+  [Tesla coil](https://en.wikipedia.org/wiki/Tesla_coil)
+
+- The Rubik's Cube (Wikipedia "Rubik's Cube", read through the alias URL Rubix_Cube: the first 39,951 of 111,274 characters verbatim, the rest only a
+  summary [S] that contradicts the verbatim text, so nothing is used from it; "Speedcubing", the first 39,950 of 50,887 verbatim, the last part a
+  summary [S] that also contradicts the text, so nothing is used from it; "Ernő Rubik", whole, 25,516). The URLs Rubik's_Cube and Rubik%E2%80%99s_cube
+  both failed with url_not_found: use Rubix_Cube, which serves the full article. Origin: "Invented 19 May 1974 by Ernő Rubik, a Hungarian architecture
+  professor" (Speedcubing page; the others give 1974 only); first called the "Magic Cube"; a Hungarian patent applied for on 30 January 1975; test
+  batches in Budapest toy shops in late 1977; at the Nuremberg Toy Fair in February 1979 Tibor Laczi showed it and Tom Kremer of Seven Towns saw it;
+  Ideal is 1979 on the Speedcubing and Ernő Rubik pages, "September 1979" on the cube page, which also says Ideal licensed it in 1980 (the dates
+  conflict: write the year only, or nothing); renamed Rubik's Cube in 1980, with the first officially branded batch exported in May 1980. Before him:
+  Larry D. Nichols's US patent 3,655,201 (granted 11 April 1972, a magnet-held 2x2x2) and Terutoshi Ishigi's Japanese patent of 1976 for a nearly
+  identical mechanism, "treated as an independent reinvention"; Rubik's US patent 4,378,116 was granted 29 March 1983; patents expired in 2000 and
+  knockoffs appeared [P]. The hook is on the pages: Rubik "did not immediately realise that he had created a puzzle" and it took him "about a month of
+  trial and error to solve his own creation" (the Ernő Rubik page: "it took Rubik a month to solve the cube after scrambling it"). The prototype was
+  27 wooden blocks and rubber bands, made by hand; a small company that made chess pieces then made it in plastic, because of Hungary's "rigid planned
+  economy" [P]. How it works: each side is 5.6 cm; six faces of nine stickers; "26 unique miniature cubes", which the page then counts as 21 pieces, a
+  core plus 20 plastic pieces (the reader's parenthetical "6 centres, 12 edges, 8 corners" adds to 26, not 20: check that sentence before using either
+  count); an internal pivot lets each layer turn alone. Numbers: corners 8! (40,320) arrangements and 3^7 (2,187) orientations; edges 12!/2
+  (239,500,800) arrangements and 2^11 (2,048) orientations; about 43 quintillion in all (the product checked by script: 43,252,003,274,489,856,000);
+  God's number is 20 (2010), with earlier bounds of 26 (2007), 22 (2008) and a 1982 guess of "the low twenties" (the reader said the fetched text is
+  garbled here: check before use); moves per method on the Speedcubing page: CFOP 55–60, ZZ about 53.5, Roux 45–50. Records (the WCA list "as of 31
+  August 2026", so they may have fallen since: check the WCA before filming): 3x3x3 single 2.76 s, Teodor Zajder (POL), GLS Big Cubes Gdańsk 2026 (7–8
+  February); average 3.51 s, Yiheng Wang (CHN), Hefei Cubing League 3x3 III 2026 (17 June). Earlier: the first world championship, Budapest, 5 June
+  1982, 19 competitors, won by Minh Thai (USA) with a single of 22.95 s, "then the fastest ever recorded" (the reader's wording); the first
+  Guinness-organized contest was in Munich in March 1981 (winners only in a summary [S]). Championship winning averages, which are not records: 2003
+  Dan Knights 20.00; 2011 Michał Pleskowicz 8.65; 2019 Philipp Weyer 6.74; 2023 Max Park 5.31; 2025 Yiheng Wang 4.23 (the 2003 field is 83 on the cube
+  page and 88 in the Speedcubing table). Breaks and fixes: early cubes varied in colour positions, standardised from 1988; screws could be tightened
+  or loosened, newer official cubes use non-adjustable rivets and clones only a plastic clip; Nichols's magnet-held cube was "less robust under
+  repeated twisting", and Rubik's interlocking plastic was chosen for durability; in 1980 the launch paused for Western safety and packaging rules and
+  a lighter cube was made and renamed [P]; the 1982–83 slump, when the NYT reported "the craze has died" in October 1982 and the Speedcubing page says
+  no official competitions were held after 1983 (its list resumes with the 2003 championship). Sales conflict, so say "hundreds of millions": "over
+  350 million" (Ernő Rubik page, undated) against "around 500 million cubes had been sold worldwide" (cube page, "As of January 2024", marked [needs
+  update]). Avoid: Marc Waterman's corners-first "averaged 18 seconds in the mid-late 1980s" ([citation needed]); "Currently," before the
+  corners-first sentence ([when?]); "widely reported that the Cube was initially built as a teaching tool" (hedged on the page); "widely believed"
+  that Tymon Kolasiński is the best pseudoslotting cuber; the "debate as to whether the ZB method is actually faster overall" (and ZB's 795 against
+  "400+" algorithms on two lines); the banner "This section needs additional citations" over the dimensions paragraph. Not on the pages: lubrication,
+  locking or popping failures (popping appears only in a summary), a record progression before 2026, the Munich 1981 winners, a price. Ours: hook "He
+  didn't immediately realise he'd made a puzzle." (8 words); line 2 "It took him a month to solve it." (8); closer "In 1982, the fastest solve ever
+  recorded took 22.95 seconds. By 2026, 2.76." (13; check the WCA first); tag joke "I solved one side, called it done, and put it back on the shelf."
+  (our wording).
+  [Rubik's Cube (read as Rubix_Cube)](https://en.wikipedia.org/wiki/Rubix_Cube), [Speedcubing](https://en.wikipedia.org/wiki/Speedcubing), [Ernő Rubik](https://en.wikipedia.org/wiki/Ern%C5%91_Rubik)
+
+Open after this pass: the last 71,323 characters of the Rubik's Cube article (only a summary was seen: the other solving methods, the 1980s craze,
+legal history); the Tesla coil's second 61% (uses, safety, references: only a summary was seen); the snowmaking patent year (the reference's
+1950-12-14 against the page's "sometime later"); and the older questions (Auto-Tune's wife in Milner's book, Thaler v. Perlmutter "March 2026" and the
+New York June 9 2026 law, Pixabay's own terms, the Spotify Wrapped 2026 date). Zero list now (the 01:00 PT grep minus Tesla coil, Slinky, duct tape
+and the Rubik's Cube, which have entries above; the snowboard and snowmaking were not on it): ejection seat, metal detector, seismograph, sewing
+machine, Walkman, Blu-ray, VHS and Betamax, megaphone, synthesizer, rail switch (turnout), trampoline, traffic cone, camera obscura, USB flash drive,
+reverse osmosis, EV charger or supercharger; and the older five (AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder,
+smartwatch).

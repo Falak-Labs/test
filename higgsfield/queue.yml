@@ -91,9 +91,13 @@
 #    Wikipedia has none of it; the pages say "shared technologies" (Hildebrand to NOVA), none says "same maths", and they
 #    disagree on whose wife made the remark (a colleague's or a distributor's): quote only what each page says. Sprout Social's
 #    TikTok trends page was read in the 01:11 second pass (nothing for 3D or science; do not re-read). Zero list now (grep 01:00 PT, all three files, two phrasings): ejection
-#    seat, metal detector, seismograph, sewing machine, Rubik's Cube, Walkman, Blu-ray, VHS and Betamax, megaphone, synthesizer,
-#    rail switch (turnout), Tesla coil, Slinky, duct tape, trampoline, traffic cone, camera obscura, USB flash drive, reverse
-#    osmosis, EV charger; plus the older five (earbuds, electric razor, lawn mower, paper shredder, smartwatch). Pages that came
+#    seat, metal detector, seismograph, sewing machine, Walkman, Blu-ray, VHS and Betamax, megaphone, synthesizer,
+#    rail switch (turnout), trampoline, traffic cone, camera obscura, USB flash drive, reverse
+#    osmosis, EV charger; plus the older five (earbuds, electric razor, lawn mower, paper shredder, smartwatch). Third pass (01:23 PT): the snowboard (from the Snurfer), snowmaking (it extends the Ski Dubai
+#    item), the Slinky, duct tape, the Tesla coil and the Rubik's Cube went into ideas.md (the cube is off the zero list too).
+#    Wikipedia's Rubik's Cube article loads only through https://en.wikipedia.org/wiki/Rubix_Cube (Rubik's_Cube and
+#    Rubik%E2%80%99s_cube both fail with url_not_found: do not retry them); Wikipedia pages over about 40,000 characters come back
+#    with the rest only as a summary [S]. Pages that came
 #    back empty: plainenglish's "bait-and-switch" article and National World's Wrapped page (client_error: do not retry), AAPG
 #    Explorer (302, then PROVENANCE_REQUIRED: do not retry), World Oil (paywalled preview), the Pixabay FAQ (SERVER_ERROR once:
 #    one more try later). explainx.ai (Aug 9 2026): Higgsfield's Seedance window "starts the moment you activate it" (22-33 days,
