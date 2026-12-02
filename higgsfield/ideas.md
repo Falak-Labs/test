@@ -17927,3 +17927,49 @@ seismograph, sewing machine, Rubik's Cube, Walkman, Blu-ray, VHS and Betamax, me
 duct tape, trampoline, traffic cone, camera obscura, USB flash drive, reverse osmosis, EV charger or supercharger; and the older five (AirPods and true
 wireless earbuds, electric razor, lawn mower, paper shredder, smartwatch: their grep hits are only the zero lists themselves). Wi-Fi, padlock, canal
 lock, windmill, shock absorber, gearbox and spacesuit or space toilet have hits: grep before picking.
+
+## 2026-12-02 01:11 PT (hourly runner, cloud run, second pass: the gaps the 01:08 entry left open)
+
+Two page-reader reports on three pages (all whole): the Auto-Tune oil story from two more sources, and Sprout Social's TikTok trends page, the
+one domain the 01:08 entry listed as not yet read. Quotes are the pages' words as the readers relayed them.
+
+- Auto-Tune, the oil-industry link from two more pages (Business Insider India, "How An Oil Engineer Discovered Auto-Tune And Changed The Music
+  Industry Forever", whole, 5,832 characters, no byline or date in the fetched text; Boing Boing, "How the oil industry accidentally created
+  Autotune", whole, 2,602 characters, URL dated 2021/01/08. Both name their sources: Greg Milner's book "Perfecting Sound Forever" and PBS NOVA;
+  Business Insider also names NPR (2004), the Seattle Times, Billboard (2004) and The Verge.) Gap closed, in part. The work: Business Insider,
+  "Working for Exxon Production Research and then Landmark Graphics, a company he co-founded", on software for "processing data from reflection
+  seismology" ("they reportedly made him a lot of money": no years, no amounts); Boing Boing, "ended up working for Exxon Production Research for a
+  while" and "helped to develop a software to process data from reflection seismology". The link, in Hildebrand's own words as both pages quote
+  NOVA: "All of these technologies are shared amongst music and geophysical applications." (the same NOVA passage lists "correlation (statics
+  determination)" among the "similar" technologies); Business Insider [P]: he "realized that the type of processing he used in the oil industry could
+  also correct pitch"; Boing Boing [P]: he "flashed back to the technology he'd worked on at Exxon". So say "shared technologies", not "the same
+  maths": no page calls it pitch detection, autocorrelation or "the same math". The wife: Business Insider, "a distributor's wife mentioned how great
+  it would be to have a device that kept her singing in tune" (from Milner's book; timing "1996 or 1997"; a "fluke comment"); Boing Boing, "he overheard
+  the wife of a colleague saying how great it would be to have a device that would keep her on pitch"; Wikipedia, a colleague's wife who "joked". The
+  pages disagree on colleague or distributor and on joke or comment: write "someone's wife" or "a friend's wife" if a script needs her. Antares: Business
+  Insider, in 1990 he "launched Antares Audio Technologies, a company originally focused on digital music processing and sampling software" (agrees
+  with the ECE page); the software debuted "in the late 90s" (no product year, no release date). Hildebrand to the Seattle Times, quoted there: "Most
+  major studios were using this software for pitch correction". Time's "one of the 50 worst inventions" (no year on this page; Wikipedia says 2013).
+  Not on either page: Exxon's start year or Texas, Landmark's founding year, a release date, how pitch detection works, sales, patents, price.
+  The oil link now stands on three pages (ECE Illinois, Business Insider India, Boing Boing) plus World Oil's metadata, and the 01:08 entry's hook
+  "Auto-Tune's inventor spent years processing seismic data for an oil company." stands; its line 2 should read "Then someone's wife said how great it
+  would be to have a device that kept her singing in tune." (our compression of the three versions).
+  [Business Insider India](https://www.businessinsider.in/how-an-oil-engineer-discovered-auto-tune-and-changed-the-music-industry-forever/articleshow/39324675.cms),
+  [Boing Boing](https://boingboing.net/2021/01/08/how-the-oil-industry-accidentally-created-autotune.html)
+
+- Sprout Social's TikTok trends (sproutsocial.com/insights/tiktok-trends/, "The biggest TikTok marketing trends shaping your strategy in 2026",
+  McCall Lanman, "Published on April 22, 2026", metadata modified 2026-11-24, whole, 24,342 characters). Eight trends, all framed "in 2026" and
+  none tied to a month: crowdsourcing the creative (Dr Pepper and a creator's "raw, 11-second organic jingle"); the underdog brand journey (Behave
+  Candy); skill-based play (Duracell, with an "AI-generated brand protagonist" and "AI-generated animations"); the unfiltered brand personality
+  (Duolingo); long-term challenge arcs (#Gymshark66); niche daily routines (#ProductivityTok, "Sunday Reset"); "Authority through personality-driven
+  explainers" (the Washington Post, "translating complex global news into accessible, personality-driven explainers"); platform-native sensory
+  hooks ("oddly satisfying", ASMR-adjacent sounds). Also the "TikTok Viral" sounds category (tracks with "a rising arrow icon") and Creative Center
+  "breakout" badges. Statistics: "93% of consumers expect brands to keep up with online culture" (2025 Sprout Social Index); "Most trends peak within
+  3 to 7 days before fading" (an FAQ line with no source: do not use it as a statistic); trend-forecasting creators give "a 24- to 48-hour head start"
+  (no source). Only the seventh trend is in our lane (an explainer with a personality: our narrator and the tag joke). Not on the page: 3D, any length
+  guidance, Reels or Shorts, sound titles, TikTok's AI label or AI rules. Do not re-read.
+  [Sprout Social](https://sproutsocial.com/insights/tiktok-trends/)
+
+Open after this pass: the colleague-or-distributor question for Auto-Tune's wife (Milner's book is the origin of both, not read); Thaler v. Perlmutter
+"March 2026" and the New York June 9 2026 law (Coverr only); Pixabay's own terms; the Spotify Wrapped 2026 date; the zero list in the 01:08 entry is
+unchanged.
