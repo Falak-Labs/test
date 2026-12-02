@@ -92,3 +92,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - gh workflow run fails (GraphQL blocked): dispatch with gh api -X POST repos/Falak-Labs/test/actions/workflows/<file>/dispatches -f ref=main -f inputs[...]=...
 - In Studio batches: wait 1 s after opening the date picker and after typing "Arabic" in the language list, or the date/language does not take.
 - Studio was switched back to The Dark Told Me (UCXm0SVD8jw0hv7dhL2KsjXA).
+
+## Dec 3 (Day 13, lessons 37-39: Wednesday, Salmon, Answer) - scheduled Dec 2
+- ma: 37 8m4y_42YiWw (5:00), 38 qFcBK5qTJbc (10:30), 39 DooWQoRXwGY (13:30), long IsfXSP952O4 (9:00)
+- pa: 37 xuOXMNZSTac (3:30), 38 csrQTJQT8XI (8:00), 39 PDOmdK2Q8_c (11:00), long HSpUa6r5fqM (7:00). Pacific times.
+- Dec 1 videos (ma and pa) confirmed public. Day 13 long titles use the "🇲🇦/🇵🇸 الدرس 37-39 | ..." form.
