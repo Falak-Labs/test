@@ -243,6 +243,20 @@
 #    page. The AAA jump-start page came back as navigation text plus a summary only (do not retry it). Searches for Higgsfield offers, short-form trends, Year in
 #    Search 2026 and Pinterest Predicts 2027 found nothing new (both still not live); Google's Holiday 100 gift list and Black Friday trends pages are new leads (second
 #    pass). No video job, no stills, no new pair (point 3).
+# 26) Dec 2 08:16 entry (run 201, second pass): the gaps point 25 left were read by six page-readers (the jump start, Reynolds on foil, the candy cane's stripes,
+#    toilet paper wet, the diaper's first year, Google's Holiday 100 and Black Friday pages) and went into ideas.md as one entry. The clamp order of a jump start is
+#    now on three consumer pages that agree (Edmunds, Carfax Canada, KBB: red to the dead battery's +, red to the donor's +, black to the donor's -, the last black to
+#    unpainted metal on the dead car's engine; none gives amps; script it only with "check your manual first"). Reynolds' "either side" is relayed by EatingWell and
+#    All Recipes (Reynolds' own page was not read); two foil lines first taken as the food scientists' quotations (the shiny side touches the polished rollers; the
+#    heat radiation) are the articles' narration. The candy-cane pages disagree on how the stripes go on (a script says only the shared parts). Toilet paper: US
+#    patent 4,981,557 (P&G; publication date 1991-01-01) says untreated paper loses 95 to 97 percent of its strength wet, that its resins are "particularly useful"
+#    for toilet paper, facial tissue and paper towels, and that it wants at least about 65 percent decay after 90 minutes. The diaper pages give four start dates and
+#    different credits for Pampers (1956 is P&G's research on disposable diapers in general; superabsorbent polymer 1984 on the Diaper page, thin diapers with it 1986
+#    on the Pampers page: say "the mid-1980s"). Google's Holiday 100 (Nov 09, 2026): classic toy train set +240%, adjustable roller skates +180%, podcast microphone
+#    +115%; Black Friday (Nov 30, 2026): return-policy searches +5,000%. The toy train set and the roller skate are at zero as builds in the repo (grep 08:03 PT; the
+#    microphone has 28 hits): leads only, and the numbers are Google's search growth, not sales. Quote check by SendMessage again (105 strings, no re-fetch): 27
+#    needed a fix, mostly a period the page does not have, a sentence cut short, or narration taken for a quotation; the readers write curly apostrophes as straight
+#    ones, so ask them for the page's own punctuation. No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
