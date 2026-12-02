@@ -1,0 +1,1148 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.274,
+ "words": 205,
+ "words_per_sec": 2.92,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.58,
+   "text": "The longest pin on this plug carries no electricity at all.",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.14
+    },
+    {
+     "w": "longest",
+     "start": 0.22,
+     "end": 0.54
+    },
+    {
+     "w": "pin",
+     "start": 0.62,
+     "end": 0.78
+    },
+    {
+     "w": "on",
+     "start": 0.82,
+     "end": 0.86
+    },
+    {
+     "w": "this",
+     "start": 0.94,
+     "end": 1.02
+    },
+    {
+     "w": "plug",
+     "start": 1.18,
+     "end": 1.42
+    },
+    {
+     "w": "carries",
+     "start": 1.58,
+     "end": 1.9
+    },
+    {
+     "w": "no",
+     "start": 2.06,
+     "end": 2.22
+    },
+    {
+     "w": "electricity",
+     "start": 2.46,
+     "end": 2.94
+    },
+    {
+     "w": "at",
+     "start": 3.02,
+     "end": 3.1
+    },
+    {
+     "w": "all.",
+     "start": 3.18,
+     "end": 3.66
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.93,
+   "end": 8.243,
+   "text": "It only helps when something goes wrong. So why is it the longest?",
+   "words": [
+    {
+     "w": "It",
+     "start": 3.93,
+     "end": 4.077
+    },
+    {
+     "w": "only",
+     "start": 4.157,
+     "end": 4.397
+    },
+    {
+     "w": "helps",
+     "start": 4.557,
+     "end": 4.877
+    },
+    {
+     "w": "when",
+     "start": 4.957,
+     "end": 5.037
+    },
+    {
+     "w": "something",
+     "start": 5.117,
+     "end": 5.357
+    },
+    {
+     "w": "goes",
+     "start": 5.437,
+     "end": 5.597
+    },
+    {
+     "w": "wrong.",
+     "start": 5.677,
+     "end": 6.257
+    },
+    {
+     "w": "So",
+     "start": 6.457,
+     "end": 6.697
+    },
+    {
+     "w": "why",
+     "start": 6.937,
+     "end": 7.097
+    },
+    {
+     "w": "is",
+     "start": 7.177,
+     "end": 7.257
+    },
+    {
+     "w": "it",
+     "start": 7.297,
+     "end": 7.337
+    },
+    {
+     "w": "the",
+     "start": 7.417,
+     "end": 7.497
+    },
+    {
+     "w": "longest?",
+     "start": 7.577,
+     "end": 8.377
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.593,
+   "end": 13.31,
+   "text": "Power waits behind two holes with plastic shutters. The long pin opens them.",
+   "words": [
+    {
+     "w": "Power",
+     "start": 8.593,
+     "end": 8.898
+    },
+    {
+     "w": "waits",
+     "start": 8.978,
+     "end": 9.218
+    },
+    {
+     "w": "behind",
+     "start": 9.298,
+     "end": 9.618
+    },
+    {
+     "w": "two",
+     "start": 9.698,
+     "end": 9.858
+    },
+    {
+     "w": "holes",
+     "start": 9.938,
+     "end": 10.338
+    },
+    {
+     "w": "with",
+     "start": 10.418,
+     "end": 10.498
+    },
+    {
+     "w": "plastic",
+     "start": 10.578,
+     "end": 10.978
+    },
+    {
+     "w": "shutters.",
+     "start": 11.058,
+     "end": 11.663
+    },
+    {
+     "w": "The",
+     "start": 11.788,
+     "end": 11.868
+    },
+    {
+     "w": "long",
+     "start": 11.948,
+     "end": 12.188
+    },
+    {
+     "w": "pin",
+     "start": 12.268,
+     "end": 12.508
+    },
+    {
+     "w": "opens",
+     "start": 12.668,
+     "end": 12.988
+    },
+    {
+     "w": "them.",
+     "start": 13.108,
+     "end": 13.468
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.66,
+   "end": 17.733,
+   "text": "But what if a wire touches a toaster's metal case? It could shock you.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.66,
+     "end": 13.9
+    },
+    {
+     "w": "what",
+     "start": 14.06,
+     "end": 14.14
+    },
+    {
+     "w": "if",
+     "start": 14.22,
+     "end": 14.3
+    },
+    {
+     "w": "a",
+     "start": 14.34,
+     "end": 14.38
+    },
+    {
+     "w": "wire",
+     "start": 14.54,
+     "end": 14.86
+    },
+    {
+     "w": "touches",
+     "start": 14.94,
+     "end": 15.18
+    },
+    {
+     "w": "a",
+     "start": 15.26,
+     "end": 15.34
+    },
+    {
+     "w": "toaster's",
+     "start": 15.38,
+     "end": 15.82
+    },
+    {
+     "w": "metal",
+     "start": 15.94,
+     "end": 16.06
+    },
+    {
+     "w": "case?",
+     "start": 16.14,
+     "end": 16.7
+    },
+    {
+     "w": "It",
+     "start": 16.82,
+     "end": 16.9
+    },
+    {
+     "w": "could",
+     "start": 16.98,
+     "end": 17.06
+    },
+    {
+     "w": "shock",
+     "start": 17.14,
+     "end": 17.38
+    },
+    {
+     "w": "you.",
+     "start": 17.46,
+     "end": 17.86
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.083,
+   "end": 23.429,
+   "text": "The long pin links the case to the ground. The extra current flows away, and a fuse melts.",
+   "words": [
+    {
+     "w": "The",
+     "start": 18.083,
+     "end": 18.22
+    },
+    {
+     "w": "long",
+     "start": 18.34,
+     "end": 18.46
+    },
+    {
+     "w": "pin",
+     "start": 18.54,
+     "end": 18.86
+    },
+    {
+     "w": "links",
+     "start": 18.94,
+     "end": 19.18
+    },
+    {
+     "w": "the",
+     "start": 19.26,
+     "end": 19.34
+    },
+    {
+     "w": "case",
+     "start": 19.5,
+     "end": 19.66
+    },
+    {
+     "w": "to",
+     "start": 19.7,
+     "end": 19.74
+    },
+    {
+     "w": "the",
+     "start": 19.78,
+     "end": 19.82
+    },
+    {
+     "w": "ground.",
+     "start": 19.9,
+     "end": 20.58
+    },
+    {
+     "w": "The",
+     "start": 20.62,
+     "end": 20.66
+    },
+    {
+     "w": "extra",
+     "start": 20.74,
+     "end": 20.98
+    },
+    {
+     "w": "current",
+     "start": 21.06,
+     "end": 21.3
+    },
+    {
+     "w": "flows",
+     "start": 21.38,
+     "end": 21.62
+    },
+    {
+     "w": "away,",
+     "start": 21.7,
+     "end": 22.207
+    },
+    {
+     "w": "and",
+     "start": 22.233,
+     "end": 22.26
+    },
+    {
+     "w": "a",
+     "start": 22.34,
+     "end": 22.42
+    },
+    {
+     "w": "fuse",
+     "start": 22.5,
+     "end": 22.82
+    },
+    {
+     "w": "melts.",
+     "start": 22.9,
+     "end": 23.54
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.779,
+   "end": 31.003,
+   "text": "But a fuse must match its wire. After World War Two, one big fuse guarded a house, too big for a lamp cord.",
+   "words": [
+    {
+     "w": "But",
+     "start": 23.779,
+     "end": 23.918
+    },
+    {
+     "w": "a",
+     "start": 23.958,
+     "end": 23.998
+    },
+    {
+     "w": "fuse",
+     "start": 24.078,
+     "end": 24.478
+    },
+    {
+     "w": "must",
+     "start": 24.638,
+     "end": 24.878
+    },
+    {
+     "w": "match",
+     "start": 24.958,
+     "end": 25.198
+    },
+    {
+     "w": "its",
+     "start": 25.278,
+     "end": 25.358
+    },
+    {
+     "w": "wire.",
+     "start": 25.438,
+     "end": 25.949
+    },
+    {
+     "w": "After",
+     "start": 26.098,
+     "end": 26.338
+    },
+    {
+     "w": "World",
+     "start": 26.418,
+     "end": 26.578
+    },
+    {
+     "w": "War",
+     "start": 26.658,
+     "end": 26.738
+    },
+    {
+     "w": "Two,",
+     "start": 26.898,
+     "end": 27.458
+    },
+    {
+     "w": "one",
+     "start": 27.538,
+     "end": 27.698
+    },
+    {
+     "w": "big",
+     "start": 27.858,
+     "end": 28.018
+    },
+    {
+     "w": "fuse",
+     "start": 28.098,
+     "end": 28.418
+    },
+    {
+     "w": "guarded",
+     "start": 28.578,
+     "end": 28.738
+    },
+    {
+     "w": "a",
+     "start": 28.778,
+     "end": 28.818
+    },
+    {
+     "w": "house,",
+     "start": 28.898,
+     "end": 29.568
+    },
+    {
+     "w": "too",
+     "start": 29.648,
+     "end": 29.728
+    },
+    {
+     "w": "big",
+     "start": 29.888,
+     "end": 30.048
+    },
+    {
+     "w": "for",
+     "start": 30.128,
+     "end": 30.208
+    },
+    {
+     "w": "a",
+     "start": 30.248,
+     "end": 30.288
+    },
+    {
+     "w": "lamp",
+     "start": 30.368,
+     "end": 30.528
+    },
+    {
+     "w": "cord.",
+     "start": 30.608,
+     "end": 31.168
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.353,
+   "end": 36.172,
+   "text": "So every plug got its own fuse, small for a lamp and bigger for a kettle.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.353,
+     "end": 31.593
+    },
+    {
+     "w": "every",
+     "start": 31.753,
+     "end": 31.913
+    },
+    {
+     "w": "plug",
+     "start": 32.073,
+     "end": 32.313
+    },
+    {
+     "w": "got",
+     "start": 32.393,
+     "end": 32.473
+    },
+    {
+     "w": "its",
+     "start": 32.553,
+     "end": 32.713
+    },
+    {
+     "w": "own",
+     "start": 32.793,
+     "end": 32.953
+    },
+    {
+     "w": "fuse,",
+     "start": 33.033,
+     "end": 33.753
+    },
+    {
+     "w": "small",
+     "start": 33.833,
+     "end": 34.073
+    },
+    {
+     "w": "for",
+     "start": 34.153,
+     "end": 34.233
+    },
+    {
+     "w": "a",
+     "start": 34.313,
+     "end": 34.353
+    },
+    {
+     "w": "lamp",
+     "start": 34.393,
+     "end": 34.793
+    },
+    {
+     "w": "and",
+     "start": 34.873,
+     "end": 35.113
+    },
+    {
+     "w": "bigger",
+     "start": 35.193,
+     "end": 35.433
+    },
+    {
+     "w": "for",
+     "start": 35.513,
+     "end": 35.593
+    },
+    {
+     "w": "a",
+     "start": 35.673,
+     "end": 35.713
+    },
+    {
+     "w": "kettle.",
+     "start": 35.753,
+     "end": 36.313
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.522,
+   "end": 41.107,
+   "text": "But a plug can slip half out. Then bare metal sits by your fingers.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.522,
+     "end": 36.677
+    },
+    {
+     "w": "a",
+     "start": 36.73,
+     "end": 36.784
+    },
+    {
+     "w": "plug",
+     "start": 36.837,
+     "end": 37.077
+    },
+    {
+     "w": "can",
+     "start": 37.157,
+     "end": 37.317
+    },
+    {
+     "w": "slip",
+     "start": 37.397,
+     "end": 37.637
+    },
+    {
+     "w": "half",
+     "start": 37.717,
+     "end": 37.957
+    },
+    {
+     "w": "out.",
+     "start": 38.037,
+     "end": 38.547
+    },
+    {
+     "w": "Then",
+     "start": 38.627,
+     "end": 38.867
+    },
+    {
+     "w": "bare",
+     "start": 39.187,
+     "end": 39.427
+    },
+    {
+     "w": "metal",
+     "start": 39.507,
+     "end": 39.747
+    },
+    {
+     "w": "sits",
+     "start": 39.827,
+     "end": 40.067
+    },
+    {
+     "w": "by",
+     "start": 40.147,
+     "end": 40.227
+    },
+    {
+     "w": "your",
+     "start": 40.307,
+     "end": 40.387
+    },
+    {
+     "w": "fingers.",
+     "start": 40.467,
+     "end": 41.187
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.457,
+   "end": 46.768,
+   "text": "Since 1984, the power pins wear plastic sleeves, so only the tips are bare.",
+   "words": [
+    {
+     "w": "Since",
+     "start": 41.457,
+     "end": 41.697
+    },
+    {
+     "w": "1984,",
+     "start": 41.777,
+     "end": 42.897
+    },
+    {
+     "w": "the",
+     "start": 42.937,
+     "end": 42.977
+    },
+    {
+     "w": "power",
+     "start": 43.057,
+     "end": 43.297
+    },
+    {
+     "w": "pins",
+     "start": 43.377,
+     "end": 43.617
+    },
+    {
+     "w": "wear",
+     "start": 43.737,
+     "end": 43.857
+    },
+    {
+     "w": "plastic",
+     "start": 43.937,
+     "end": 44.337
+    },
+    {
+     "w": "sleeves,",
+     "start": 44.417,
+     "end": 45.137
+    },
+    {
+     "w": "so",
+     "start": 45.257,
+     "end": 45.377
+    },
+    {
+     "w": "only",
+     "start": 45.457,
+     "end": 45.697
+    },
+    {
+     "w": "the",
+     "start": 45.737,
+     "end": 45.777
+    },
+    {
+     "w": "tips",
+     "start": 45.937,
+     "end": 46.177
+    },
+    {
+     "w": "are",
+     "start": 46.257,
+     "end": 46.337
+    },
+    {
+     "w": "bare.",
+     "start": 46.497,
+     "end": 46.897
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.118,
+   "end": 51.459,
+   "text": "Follow along, because next we are building a side mirror with a warning on it.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.118,
+     "end": 47.385
+    },
+    {
+     "w": "along,",
+     "start": 47.625,
+     "end": 48.025
+    },
+    {
+     "w": "because",
+     "start": 48.185,
+     "end": 48.345
+    },
+    {
+     "w": "next",
+     "start": 48.425,
+     "end": 48.825
+    },
+    {
+     "w": "we",
+     "start": 48.905,
+     "end": 48.985
+    },
+    {
+     "w": "are",
+     "start": 49.065,
+     "end": 49.145
+    },
+    {
+     "w": "building",
+     "start": 49.305,
+     "end": 49.465
+    },
+    {
+     "w": "a",
+     "start": 49.545,
+     "end": 49.625
+    },
+    {
+     "w": "side",
+     "start": 49.705,
+     "end": 49.945
+    },
+    {
+     "w": "mirror",
+     "start": 50.025,
+     "end": 50.345
+    },
+    {
+     "w": "with",
+     "start": 50.425,
+     "end": 50.505
+    },
+    {
+     "w": "a",
+     "start": 50.585,
+     "end": 50.665
+    },
+    {
+     "w": "warning",
+     "start": 50.745,
+     "end": 51.065
+    },
+    {
+     "w": "on",
+     "start": 51.145,
+     "end": 51.225
+    },
+    {
+     "w": "it.",
+     "start": 51.305,
+     "end": 51.625
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.809,
+   "end": 56.445,
+   "text": "The long pin goes in first and opens the shutters, so only a plug gets in.",
+   "words": [
+    {
+     "w": "The",
+     "start": 51.809,
+     "end": 51.937
+    },
+    {
+     "w": "long",
+     "start": 52.057,
+     "end": 52.177
+    },
+    {
+     "w": "pin",
+     "start": 52.257,
+     "end": 52.417
+    },
+    {
+     "w": "goes",
+     "start": 52.497,
+     "end": 52.657
+    },
+    {
+     "w": "in",
+     "start": 52.737,
+     "end": 52.897
+    },
+    {
+     "w": "first",
+     "start": 52.977,
+     "end": 53.377
+    },
+    {
+     "w": "and",
+     "start": 53.497,
+     "end": 53.617
+    },
+    {
+     "w": "opens",
+     "start": 53.777,
+     "end": 53.937
+    },
+    {
+     "w": "the",
+     "start": 54.017,
+     "end": 54.057
+    },
+    {
+     "w": "shutters,",
+     "start": 54.097,
+     "end": 54.817
+    },
+    {
+     "w": "so",
+     "start": 54.937,
+     "end": 55.057
+    },
+    {
+     "w": "only",
+     "start": 55.137,
+     "end": 55.297
+    },
+    {
+     "w": "a",
+     "start": 55.377,
+     "end": 55.457
+    },
+    {
+     "w": "plug",
+     "start": 55.537,
+     "end": 55.777
+    },
+    {
+     "w": "gets",
+     "start": 55.857,
+     "end": 56.097
+    },
+    {
+     "w": "in.",
+     "start": 56.217,
+     "end": 56.577
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.795,
+   "end": 62.37,
+   "text": "This plug began in Britain in 1947. It is used from Ireland to Saudi Arabia.",
+   "words": [
+    {
+     "w": "This",
+     "start": 56.795,
+     "end": 57.035
+    },
+    {
+     "w": "plug",
+     "start": 57.115,
+     "end": 57.355
+    },
+    {
+     "w": "began",
+     "start": 57.435,
+     "end": 57.755
+    },
+    {
+     "w": "in",
+     "start": 57.795,
+     "end": 57.835
+    },
+    {
+     "w": "Britain",
+     "start": 57.915,
+     "end": 58.315
+    },
+    {
+     "w": "in",
+     "start": 58.395,
+     "end": 58.475
+    },
+    {
+     "w": "1947.",
+     "start": 58.555,
+     "end": 59.925
+    },
+    {
+     "w": "It",
+     "start": 59.965,
+     "end": 60.005
+    },
+    {
+     "w": "is",
+     "start": 60.085,
+     "end": 60.165
+    },
+    {
+     "w": "used",
+     "start": 60.245,
+     "end": 60.405
+    },
+    {
+     "w": "from",
+     "start": 60.485,
+     "end": 60.645
+    },
+    {
+     "w": "Ireland",
+     "start": 60.725,
+     "end": 61.205
+    },
+    {
+     "w": "to",
+     "start": 61.285,
+     "end": 61.365
+    },
+    {
+     "w": "Saudi",
+     "start": 61.445,
+     "end": 61.685
+    },
+    {
+     "w": "Arabia.",
+     "start": 61.765,
+     "end": 62.485
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.72,
+   "end": 65.903,
+   "text": "And congrats, you just built a three-pin plug yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.72,
+     "end": 62.88
+    },
+    {
+     "w": "congrats,",
+     "start": 62.96,
+     "end": 63.76
+    },
+    {
+     "w": "you",
+     "start": 63.84,
+     "end": 63.92
+    },
+    {
+     "w": "just",
+     "start": 64.0,
+     "end": 64.16
+    },
+    {
+     "w": "built",
+     "start": 64.24,
+     "end": 64.32
+    },
+    {
+     "w": "a",
+     "start": 64.4,
+     "end": 64.48
+    },
+    {
+     "w": "three-pin",
+     "start": 64.56,
+     "end": 64.96
+    },
+    {
+     "w": "plug",
+     "start": 65.04,
+     "end": 65.2
+    },
+    {
+     "w": "yourself.",
+     "start": 65.28,
+     "end": 66.08
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.253,
+   "end": 70.274,
+   "text": "It protects you in the wall, and ambushes your bare foot on the floor.",
+   "words": [
+    {
+     "w": "It",
+     "start": 66.253,
+     "end": 66.354
+    },
+    {
+     "w": "protects",
+     "start": 66.554,
+     "end": 66.794
+    },
+    {
+     "w": "you",
+     "start": 66.834,
+     "end": 66.914
+    },
+    {
+     "w": "in",
+     "start": 66.954,
+     "end": 66.994
+    },
+    {
+     "w": "the",
+     "start": 67.034,
+     "end": 67.074
+    },
+    {
+     "w": "wall,",
+     "start": 67.154,
+     "end": 67.714
+    },
+    {
+     "w": "and",
+     "start": 67.834,
+     "end": 67.954
+    },
+    {
+     "w": "ambushes",
+     "start": 68.034,
+     "end": 68.594
+    },
+    {
+     "w": "your",
+     "start": 68.714,
+     "end": 68.834
+    },
+    {
+     "w": "bare",
+     "start": 68.954,
+     "end": 69.074
+    },
+    {
+     "w": "foot",
+     "start": 69.234,
+     "end": 69.394
+    },
+    {
+     "w": "on",
+     "start": 69.474,
+     "end": 69.554
+    },
+    {
+     "w": "the",
+     "start": 69.634,
+     "end": 69.714
+    },
+    {
+     "w": "floor.",
+     "start": 69.914,
+     "end": 70.434
+    }
+   ]
+  }
+ ]
+}
