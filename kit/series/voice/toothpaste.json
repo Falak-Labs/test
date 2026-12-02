@@ -1,0 +1,1143 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 69.303,
+ "words": 204,
+ "words_per_sec": 2.94,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.48,
+   "text": "Nothing inside a striped toothpaste tube keeps the colors apart.",
+   "words": [
+    {
+     "w": "Nothing",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "inside",
+     "start": 0.52,
+     "end": 0.72
+    },
+    {
+     "w": "a",
+     "start": 0.76,
+     "end": 0.8
+    },
+    {
+     "w": "striped",
+     "start": 0.88,
+     "end": 1.28
+    },
+    {
+     "w": "toothpaste",
+     "start": 1.36,
+     "end": 1.84
+    },
+    {
+     "w": "tube",
+     "start": 1.92,
+     "end": 2.16
+    },
+    {
+     "w": "keeps",
+     "start": 2.24,
+     "end": 2.48
+    },
+    {
+     "w": "the",
+     "start": 2.52,
+     "end": 2.56
+    },
+    {
+     "w": "colors",
+     "start": 2.64,
+     "end": 2.88
+    },
+    {
+     "w": "apart.",
+     "start": 2.96,
+     "end": 3.6
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.83,
+   "end": 8.456,
+   "text": "The white paste and the stripes touch all the way down. So why don't they mix?",
+   "words": [
+    {
+     "w": "The",
+     "start": 3.83,
+     "end": 3.91
+    },
+    {
+     "w": "white",
+     "start": 3.99,
+     "end": 4.23
+    },
+    {
+     "w": "paste",
+     "start": 4.31,
+     "end": 4.63
+    },
+    {
+     "w": "and",
+     "start": 4.67,
+     "end": 4.71
+    },
+    {
+     "w": "the",
+     "start": 4.79,
+     "end": 4.87
+    },
+    {
+     "w": "stripes",
+     "start": 4.95,
+     "end": 5.43
+    },
+    {
+     "w": "touch",
+     "start": 5.59,
+     "end": 5.75
+    },
+    {
+     "w": "all",
+     "start": 5.83,
+     "end": 5.99
+    },
+    {
+     "w": "the",
+     "start": 6.03,
+     "end": 6.07
+    },
+    {
+     "w": "way",
+     "start": 6.15,
+     "end": 6.23
+    },
+    {
+     "w": "down.",
+     "start": 6.31,
+     "end": 6.98
+    },
+    {
+     "w": "So",
+     "start": 7.1,
+     "end": 7.22
+    },
+    {
+     "w": "why",
+     "start": 7.46,
+     "end": 7.54
+    },
+    {
+     "w": "don't",
+     "start": 7.62,
+     "end": 7.78
+    },
+    {
+     "w": "they",
+     "start": 7.86,
+     "end": 7.94
+    },
+    {
+     "w": "mix?",
+     "start": 8.14,
+     "end": 8.58
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.806,
+   "end": 14.772,
+   "text": "Toothpaste is thick, a bit like ketchup. A thick paste does not swirl, so the colors stay put.",
+   "words": [
+    {
+     "w": "Toothpaste",
+     "start": 8.806,
+     "end": 9.315
+    },
+    {
+     "w": "is",
+     "start": 9.395,
+     "end": 9.555
+    },
+    {
+     "w": "thick,",
+     "start": 9.715,
+     "end": 10.355
+    },
+    {
+     "w": "a",
+     "start": 10.395,
+     "end": 10.435
+    },
+    {
+     "w": "bit",
+     "start": 10.515,
+     "end": 10.595
+    },
+    {
+     "w": "like",
+     "start": 10.675,
+     "end": 10.835
+    },
+    {
+     "w": "ketchup.",
+     "start": 10.875,
+     "end": 11.376
+    },
+    {
+     "w": "A",
+     "start": 11.515,
+     "end": 11.595
+    },
+    {
+     "w": "thick",
+     "start": 11.675,
+     "end": 11.835
+    },
+    {
+     "w": "paste",
+     "start": 11.915,
+     "end": 12.315
+    },
+    {
+     "w": "does",
+     "start": 12.395,
+     "end": 12.555
+    },
+    {
+     "w": "not",
+     "start": 12.635,
+     "end": 12.875
+    },
+    {
+     "w": "swirl,",
+     "start": 12.955,
+     "end": 13.515
+    },
+    {
+     "w": "so",
+     "start": 13.595,
+     "end": 13.675
+    },
+    {
+     "w": "the",
+     "start": 13.715,
+     "end": 13.755
+    },
+    {
+     "w": "colors",
+     "start": 13.835,
+     "end": 14.155
+    },
+    {
+     "w": "stay",
+     "start": 14.275,
+     "end": 14.395
+    },
+    {
+     "w": "put.",
+     "start": 14.475,
+     "end": 14.955
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.122,
+   "end": 18.372,
+   "text": "But squeezing a tube should stir it up. Why doesn't it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.122,
+     "end": 15.247
+    },
+    {
+     "w": "squeezing",
+     "start": 15.327,
+     "end": 15.727
+    },
+    {
+     "w": "a",
+     "start": 15.807,
+     "end": 15.887
+    },
+    {
+     "w": "tube",
+     "start": 15.967,
+     "end": 16.287
+    },
+    {
+     "w": "should",
+     "start": 16.407,
+     "end": 16.527
+    },
+    {
+     "w": "stir",
+     "start": 16.607,
+     "end": 16.767
+    },
+    {
+     "w": "it",
+     "start": 16.847,
+     "end": 16.927
+    },
+    {
+     "w": "up.",
+     "start": 17.007,
+     "end": 17.447
+    },
+    {
+     "w": "Why",
+     "start": 17.607,
+     "end": 17.767
+    },
+    {
+     "w": "doesn't",
+     "start": 17.847,
+     "end": 18.087
+    },
+    {
+     "w": "it?",
+     "start": 18.167,
+     "end": 18.567
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.722,
+   "end": 25.053,
+   "text": "Squeezing only pushes it along. Even ketchup and mayonnaise in one squeezed bag do not fully mix.",
+   "words": [
+    {
+     "w": "Squeezing",
+     "start": 18.722,
+     "end": 19.345
+    },
+    {
+     "w": "only",
+     "start": 19.425,
+     "end": 19.665
+    },
+    {
+     "w": "pushes",
+     "start": 19.745,
+     "end": 20.065
+    },
+    {
+     "w": "it",
+     "start": 20.145,
+     "end": 20.225
+    },
+    {
+     "w": "along.",
+     "start": 20.465,
+     "end": 20.872
+    },
+    {
+     "w": "Even",
+     "start": 21.045,
+     "end": 21.285
+    },
+    {
+     "w": "ketchup",
+     "start": 21.325,
+     "end": 21.685
+    },
+    {
+     "w": "and",
+     "start": 21.725,
+     "end": 21.765
+    },
+    {
+     "w": "mayonnaise",
+     "start": 21.845,
+     "end": 22.325
+    },
+    {
+     "w": "in",
+     "start": 22.405,
+     "end": 22.485
+    },
+    {
+     "w": "one",
+     "start": 22.565,
+     "end": 22.725
+    },
+    {
+     "w": "squeezed",
+     "start": 22.805,
+     "end": 23.205
+    },
+    {
+     "w": "bag",
+     "start": 23.285,
+     "end": 23.605
+    },
+    {
+     "w": "do",
+     "start": 23.685,
+     "end": 23.765
+    },
+    {
+     "w": "not",
+     "start": 23.925,
+     "end": 24.165
+    },
+    {
+     "w": "fully",
+     "start": 24.245,
+     "end": 24.405
+    },
+    {
+     "w": "mix.",
+     "start": 24.485,
+     "end": 25.205
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.403,
+   "end": 28.188,
+   "text": "But how do the colors get in side by side?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.403,
+     "end": 25.545
+    },
+    {
+     "w": "how",
+     "start": 25.705,
+     "end": 25.865
+    },
+    {
+     "w": "do",
+     "start": 25.905,
+     "end": 25.945
+    },
+    {
+     "w": "the",
+     "start": 26.025,
+     "end": 26.105
+    },
+    {
+     "w": "colors",
+     "start": 26.185,
+     "end": 26.505
+    },
+    {
+     "w": "get",
+     "start": 26.585,
+     "end": 26.665
+    },
+    {
+     "w": "in",
+     "start": 26.825,
+     "end": 27.065
+    },
+    {
+     "w": "side",
+     "start": 27.305,
+     "end": 27.465
+    },
+    {
+     "w": "by",
+     "start": 27.545,
+     "end": 27.705
+    },
+    {
+     "w": "side?",
+     "start": 27.905,
+     "end": 28.345
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.538,
+   "end": 33.537,
+   "text": "At the factory, the tube is filled with the colors side by side, like slices of pizza.",
+   "words": [
+    {
+     "w": "At",
+     "start": 28.538,
+     "end": 28.654
+    },
+    {
+     "w": "the",
+     "start": 28.694,
+     "end": 28.734
+    },
+    {
+     "w": "factory,",
+     "start": 28.814,
+     "end": 29.534
+    },
+    {
+     "w": "the",
+     "start": 29.614,
+     "end": 29.694
+    },
+    {
+     "w": "tube",
+     "start": 29.814,
+     "end": 29.934
+    },
+    {
+     "w": "is",
+     "start": 30.014,
+     "end": 30.094
+    },
+    {
+     "w": "filled",
+     "start": 30.174,
+     "end": 30.414
+    },
+    {
+     "w": "with",
+     "start": 30.454,
+     "end": 30.494
+    },
+    {
+     "w": "the",
+     "start": 30.574,
+     "end": 30.654
+    },
+    {
+     "w": "colors",
+     "start": 30.854,
+     "end": 31.054
+    },
+    {
+     "w": "side",
+     "start": 31.214,
+     "end": 31.374
+    },
+    {
+     "w": "by",
+     "start": 31.454,
+     "end": 31.614
+    },
+    {
+     "w": "side,",
+     "start": 31.694,
+     "end": 32.254
+    },
+    {
+     "w": "like",
+     "start": 32.334,
+     "end": 32.414
+    },
+    {
+     "w": "slices",
+     "start": 32.494,
+     "end": 32.814
+    },
+    {
+     "w": "of",
+     "start": 32.894,
+     "end": 32.974
+    },
+    {
+     "w": "pizza.",
+     "start": 33.054,
+     "end": 33.694
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.887,
+   "end": 38.187,
+   "text": "But stripes started in the 1950s with a different trick. What was it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.887,
+     "end": 33.987
+    },
+    {
+     "w": "stripes",
+     "start": 34.067,
+     "end": 34.467
+    },
+    {
+     "w": "started",
+     "start": 34.667,
+     "end": 34.867
+    },
+    {
+     "w": "in",
+     "start": 34.907,
+     "end": 34.947
+    },
+    {
+     "w": "the",
+     "start": 35.027,
+     "end": 35.107
+    },
+    {
+     "w": "1950s",
+     "start": 35.147,
+     "end": 36.147
+    },
+    {
+     "w": "with",
+     "start": 36.307,
+     "end": 36.387
+    },
+    {
+     "w": "a",
+     "start": 36.467,
+     "end": 36.547
+    },
+    {
+     "w": "different",
+     "start": 36.627,
+     "end": 36.947
+    },
+    {
+     "w": "trick.",
+     "start": 37.027,
+     "end": 37.547
+    },
+    {
+     "w": "What",
+     "start": 37.627,
+     "end": 37.707
+    },
+    {
+     "w": "was",
+     "start": 37.787,
+     "end": 37.947
+    },
+    {
+     "w": "it?",
+     "start": 38.027,
+     "end": 38.427
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.537,
+   "end": 45.213,
+   "text": "The color sat around a little pipe in the neck. White paste ran up the pipe, and the squeeze pushed color in through holes.",
+   "words": [
+    {
+     "w": "The",
+     "start": 38.537,
+     "end": 38.697
+    },
+    {
+     "w": "color",
+     "start": 38.857,
+     "end": 39.017
+    },
+    {
+     "w": "sat",
+     "start": 39.097,
+     "end": 39.257
+    },
+    {
+     "w": "around",
+     "start": 39.337,
+     "end": 39.577
+    },
+    {
+     "w": "a",
+     "start": 39.617,
+     "end": 39.657
+    },
+    {
+     "w": "little",
+     "start": 39.737,
+     "end": 39.897
+    },
+    {
+     "w": "pipe",
+     "start": 39.977,
+     "end": 40.297
+    },
+    {
+     "w": "in",
+     "start": 40.337,
+     "end": 40.377
+    },
+    {
+     "w": "the",
+     "start": 40.417,
+     "end": 40.457
+    },
+    {
+     "w": "neck.",
+     "start": 40.537,
+     "end": 40.987
+    },
+    {
+     "w": "White",
+     "start": 41.107,
+     "end": 41.347
+    },
+    {
+     "w": "paste",
+     "start": 41.427,
+     "end": 41.747
+    },
+    {
+     "w": "ran",
+     "start": 41.827,
+     "end": 41.987
+    },
+    {
+     "w": "up",
+     "start": 42.067,
+     "end": 42.147
+    },
+    {
+     "w": "the",
+     "start": 42.227,
+     "end": 42.267
+    },
+    {
+     "w": "pipe,",
+     "start": 42.307,
+     "end": 42.787
+    },
+    {
+     "w": "and",
+     "start": 42.827,
+     "end": 42.867
+    },
+    {
+     "w": "the",
+     "start": 42.907,
+     "end": 42.947
+    },
+    {
+     "w": "squeeze",
+     "start": 43.027,
+     "end": 43.427
+    },
+    {
+     "w": "pushed",
+     "start": 43.507,
+     "end": 43.827
+    },
+    {
+     "w": "color",
+     "start": 43.987,
+     "end": 44.147
+    },
+    {
+     "w": "in",
+     "start": 44.227,
+     "end": 44.387
+    },
+    {
+     "w": "through",
+     "start": 44.507,
+     "end": 44.627
+    },
+    {
+     "w": "holes.",
+     "start": 44.867,
+     "end": 45.347
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.563,
+   "end": 50.165,
+   "text": "Follow along, because next we are building a plug with one extra long pin.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.563,
+     "end": 45.83
+    },
+    {
+     "w": "along,",
+     "start": 46.07,
+     "end": 46.47
+    },
+    {
+     "w": "because",
+     "start": 46.63,
+     "end": 46.79
+    },
+    {
+     "w": "next",
+     "start": 46.87,
+     "end": 47.27
+    },
+    {
+     "w": "we",
+     "start": 47.35,
+     "end": 47.43
+    },
+    {
+     "w": "are",
+     "start": 47.51,
+     "end": 47.59
+    },
+    {
+     "w": "building",
+     "start": 47.71,
+     "end": 47.83
+    },
+    {
+     "w": "a",
+     "start": 47.91,
+     "end": 47.95
+    },
+    {
+     "w": "plug",
+     "start": 47.99,
+     "end": 48.23
+    },
+    {
+     "w": "with",
+     "start": 48.31,
+     "end": 48.55
+    },
+    {
+     "w": "one",
+     "start": 48.63,
+     "end": 48.87
+    },
+    {
+     "w": "extra",
+     "start": 49.03,
+     "end": 49.35
+    },
+    {
+     "w": "long",
+     "start": 49.43,
+     "end": 49.67
+    },
+    {
+     "w": "pin.",
+     "start": 49.75,
+     "end": 50.31
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.515,
+   "end": 55.082,
+   "text": "Thick paste does not swirl, so the stripes stay apart with no wall at all.",
+   "words": [
+    {
+     "w": "Thick",
+     "start": 50.515,
+     "end": 50.75
+    },
+    {
+     "w": "paste",
+     "start": 50.83,
+     "end": 51.15
+    },
+    {
+     "w": "does",
+     "start": 51.23,
+     "end": 51.31
+    },
+    {
+     "w": "not",
+     "start": 51.39,
+     "end": 51.55
+    },
+    {
+     "w": "swirl,",
+     "start": 51.71,
+     "end": 52.35
+    },
+    {
+     "w": "so",
+     "start": 52.43,
+     "end": 52.51
+    },
+    {
+     "w": "the",
+     "start": 52.55,
+     "end": 52.59
+    },
+    {
+     "w": "stripes",
+     "start": 52.67,
+     "end": 52.99
+    },
+    {
+     "w": "stay",
+     "start": 53.07,
+     "end": 53.23
+    },
+    {
+     "w": "apart",
+     "start": 53.35,
+     "end": 53.71
+    },
+    {
+     "w": "with",
+     "start": 53.79,
+     "end": 53.95
+    },
+    {
+     "w": "no",
+     "start": 54.03,
+     "end": 54.19
+    },
+    {
+     "w": "wall",
+     "start": 54.27,
+     "end": 54.51
+    },
+    {
+     "w": "at",
+     "start": 54.59,
+     "end": 54.67
+    },
+    {
+     "w": "all.",
+     "start": 54.83,
+     "end": 55.23
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 55.432,
+   "end": 61.707,
+   "text": "A patent for a striped tube was filed in 1955. Cut one open today, and you find one chamber.",
+   "words": [
+    {
+     "w": "A",
+     "start": 55.432,
+     "end": 55.564
+    },
+    {
+     "w": "patent",
+     "start": 55.684,
+     "end": 55.964
+    },
+    {
+     "w": "for",
+     "start": 56.044,
+     "end": 56.124
+    },
+    {
+     "w": "a",
+     "start": 56.177,
+     "end": 56.231
+    },
+    {
+     "w": "striped",
+     "start": 56.284,
+     "end": 56.684
+    },
+    {
+     "w": "tube",
+     "start": 56.764,
+     "end": 57.084
+    },
+    {
+     "w": "was",
+     "start": 57.204,
+     "end": 57.324
+    },
+    {
+     "w": "filed",
+     "start": 57.444,
+     "end": 57.644
+    },
+    {
+     "w": "in",
+     "start": 57.724,
+     "end": 57.804
+    },
+    {
+     "w": "1955.",
+     "start": 57.844,
+     "end": 59.144
+    },
+    {
+     "w": "Cut",
+     "start": 59.224,
+     "end": 59.304
+    },
+    {
+     "w": "one",
+     "start": 59.384,
+     "end": 59.464
+    },
+    {
+     "w": "open",
+     "start": 59.584,
+     "end": 59.704
+    },
+    {
+     "w": "today,",
+     "start": 59.784,
+     "end": 60.344
+    },
+    {
+     "w": "and",
+     "start": 60.384,
+     "end": 60.424
+    },
+    {
+     "w": "you",
+     "start": 60.504,
+     "end": 60.584
+    },
+    {
+     "w": "find",
+     "start": 60.704,
+     "end": 60.824
+    },
+    {
+     "w": "one",
+     "start": 60.984,
+     "end": 61.144
+    },
+    {
+     "w": "chamber.",
+     "start": 61.224,
+     "end": 61.864
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.057,
+   "end": 65.784,
+   "text": "And congrats, you just built a striped toothpaste tube yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.057,
+     "end": 62.217
+    },
+    {
+     "w": "congrats,",
+     "start": 62.337,
+     "end": 63.177
+    },
+    {
+     "w": "you",
+     "start": 63.257,
+     "end": 63.337
+    },
+    {
+     "w": "just",
+     "start": 63.417,
+     "end": 63.577
+    },
+    {
+     "w": "built",
+     "start": 63.657,
+     "end": 63.737
+    },
+    {
+     "w": "a",
+     "start": 63.817,
+     "end": 63.897
+    },
+    {
+     "w": "striped",
+     "start": 64.017,
+     "end": 64.297
+    },
+    {
+     "w": "toothpaste",
+     "start": 64.377,
+     "end": 64.857
+    },
+    {
+     "w": "tube",
+     "start": 64.977,
+     "end": 65.097
+    },
+    {
+     "w": "yourself.",
+     "start": 65.177,
+     "end": 65.897
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.134,
+   "end": 69.304,
+   "text": "Squeezing it from the middle still starts a family argument.",
+   "words": [
+    {
+     "w": "Squeezing",
+     "start": 66.134,
+     "end": 66.614
+    },
+    {
+     "w": "it",
+     "start": 66.654,
+     "end": 66.694
+    },
+    {
+     "w": "from",
+     "start": 66.774,
+     "end": 66.854
+    },
+    {
+     "w": "the",
+     "start": 66.934,
+     "end": 67.014
+    },
+    {
+     "w": "middle",
+     "start": 67.094,
+     "end": 67.414
+    },
+    {
+     "w": "still",
+     "start": 67.574,
+     "end": 67.894
+    },
+    {
+     "w": "starts",
+     "start": 67.974,
+     "end": 68.214
+    },
+    {
+     "w": "a",
+     "start": 68.254,
+     "end": 68.294
+    },
+    {
+     "w": "family",
+     "start": 68.374,
+     "end": 68.614
+    },
+    {
+     "w": "argument.",
+     "start": 68.694,
+     "end": 69.494
+    }
+   ]
+  }
+ ]
+}
