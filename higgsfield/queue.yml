@@ -104,6 +104,14 @@
 #    720p cap, web app only); whether the owner's account can still activate one is unknown: a run must NOT click any activate or
 #    upgrade button (payment risk), only tell the owner if a banner offers it; rule 1 still decides every press. No video job,
 #    no stills, no new pair (point 3). The sibling task fired at 00:09 PT and ended in 9.5 s.
+# 14) Dec 2 01:57 entry (run 195, first pass): ten more zero-list builds went into ideas.md (ejection seat, metal detector, seismograph,
+#    sewing machine, Walkman, megaphone, USB flash drive, reverse osmosis, traffic cone, camera obscura; Wikipedia, readers' quotes with
+#    the page's own [citation needed] lines to avoid). Zero list now: Blu-ray, VHS and Betamax, synthesizer, rail switch (turnout),
+#    trampoline, EV charger or supercharger; plus the older five (AirPods and true wireless earbuds, electric razor, lawn mower, paper
+#    shredder, smartwatch). Wikipedia pages come back at about 40,000 characters (the rest a summary [S]); gaps to close are listed at the
+#    end of that entry (USB drive's last 61%, camera obscura's last 55%, a cassette-mechanism page for the Walkman, why a cone is wide at the
+#    base). Searches for Higgsfield offers, Spotify Wrapped 2026 and Year in Search 2026 found nothing new (cined.com/?p=435652, getblockify,
+#    freeyourmusic and yeniasir were not read). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

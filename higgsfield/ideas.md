@@ -18160,3 +18160,238 @@ and the Rubik's Cube, which have entries above; the snowboard and snowmaking wer
 machine, Walkman, Blu-ray, VHS and Betamax, megaphone, synthesizer, rail switch (turnout), trampoline, traffic cone, camera obscura, USB flash drive,
 reverse osmosis, EV charger or supercharger; and the older five (AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder,
 smartwatch).
+
+## 2026-12-02 01:57 PT (hourly runner, cloud run, 195th without Chrome; first pass: ten zero-list everyday builds)
+
+Ten page-reader reports on ten Wikipedia pages (all loaded; the megaphone and traffic cone read whole, the other eight in part; the ejection seat came
+  back as 40,394 characters with no summary and no cut-off marker, so near the helper's 40,000 limit that it may be longer: unconfirmed; the unread
+  rest of each other page was only a summary that no line below uses). Quotes are the pages' words as the readers relayed them; "not on the page"
+  means not in the part read; [S] marks a part seen only as a summary. Word-boundary grep at about 01:57 PT (ideas.md outside the zero lists,
+  LINEUP.md, episodes.yml, kit/series, kit/episodes), under the topic's own name and under ejector seat, detectorist, seismometer, lockstitch,
+  personal stereo, bullhorn, thumb drive, desalination, road cone and pinhole: no hit for any of the ten (the stray hits were an odometer entry naming
+  Zhang Heng as a cart-maker, a pinhole-leak line in the water-heater item and an icon note in NIGHT_NOTES). Searches at about 01:50 PT for the
+  Higgsfield offers, Spotify Wrapped 2026 and Google's Year in Search 2026 returned only pages already in this file (the Higgsfield blog addresses,
+  techloy, Official Charts, LBC, Windows Report), except four addresses not read: cined.com/?p=435652 (title not shown, in the Seedance results),
+  getblockify.com, freeyourmusic.com and yeniasir.com.tr (Wrapped date guesses). No page says Wrapped is live; Spotify still gives no date. Nothing
+  here needs a video job or a still.
+
+- The ejection seat (Wikipedia "Ejection seat", about 40,394 characters, read as returned). Origin: "In 1916, Everard Calthrop, an early inventor of
+  parachutes, patented an ejector seat using compressed air."; "The modern layout for an ejection seat was first introduced by Romanian inventor
+  Anastase Dragomir in the late 1920s," tested "on 25 August 1929 at the Paris-Orly Airport." First live flight test of Martin-Baker's system: "24
+  July 1946," when fitter Bernard Lynch ejected from a Gloster Meteor (the reader's "fitter" is the page's job word: check). The first escape from a
+  jet with a seat was a German test flight (He 280, "towed aloft from" Rechlin "in a heavy snow-shower"; Helmut Schenk, "13 January 1942," after his
+  controls iced up): a wartime date, so a script uses at most "a test pilot, 1942". How it works, the page's sentences: the canopy "or hatch above the
+  aviator is opened, shattered, or jettisoned"; "The seat cannon clears the seat from the aircraft"; "then the under-seat rocket pack fires to lift
+  the seat to altitude"; "Once clear of the aircraft, the ejection seat deploys a parachute." Breaks and fixes: "Parachutes require a minimum altitude
+  for opening," so early ejections "could only be performed above minimum altitudes and airspeeds" -> zero-zero seats, "to help aircrews escape upward
+  from unrecoverable emergencies during low-altitude or low-speed flight"; "Increasing the amount of propellant risked damaging the occupant's spine,
+  so experiments with rocket propulsion began" -> "Zero-zero rocket seats also reduced forces on the pilot during any ejection" (and still
+  "Compression fractures of vertebrae are a recurrent side effect of ejection"). Numbers: "about 12–14" g (Soviet seats of the 1960s-70s "often goes
+  up to 20–22 g"); "Six pilots have ejected at speeds exceeding 700 knots (1,300 km/h; 810 mph)"; highest Martin-Baker deployment "57,000 ft (17,400
+  m)"; "two Lockheed M-21 crew members ejected at Mach 3.25 at an altitude of 80,000 ft (24,000 m)"; as of 20 June 2011 "7,402" lives from "93 air
+  forces" (the company's own 2026 line, "saved over 7,700 lives," is its About Us page: a claim). Avoid (tagged on the page): the 1910 bungee escape,
+  the first emergency use in 1949 (A.W.52), Martin-Baker's multiple-rocket ground-level claim, "most ejections occur at fairly low speeds", the AERCAB
+  section and the Yak-38 auto-ejection line [citation needed]; Larry Lambert as first US live ejectee [failed verification]; Lynch's 1948 newspaper
+  demonstration [pages needed]. Ours (untested): hook "Your seat is a rocket with a chair on top." (9 words); closer "By 2011, one maker's seats had
+  saved 7,402 lives."; tag joke "My office chair has one lever. It only goes down."
+  [Ejection seat](https://en.wikipedia.org/wiki/Ejection_seat)
+
+- The metal detector (Wikipedia "Metal detector", 51,938 characters, 39,947 read, about 77%; the text stops inside the discrimination section at "tin
+  foil and gold"). Origin: "The first metal detector was likely the simple electric conduction metal detector ca. 1830" (no inventor named); "In 1841,
+  Professor Heinrich Wilhelm Dove published an invention he called the 'differential inductor'"; Gerhard Fischer: "In 1925 he applied for, and was
+  granted, the first patent for an electronic metal detector," an idea that grew from radio ("if a radio beam could be distorted by metal, then it
+  should be possible to design a machine", cut off in the relay). The wartime Kosacki story and the Montgomery shipment are on the page and are left
+  out (war). How it works: "an oscillator producing an alternating current that passes through a coil"; "If a piece of electrically conductive metal
+  is close to the coil, eddy currents will be induced"; "this produces a magnetic field of its own"; with "another coil" to measure the field, "the
+  change in the magnetic field due to the metallic object can be detected"; the control box "signals its presence with a tone, numerical reading,
+  light, or needle movement." Breaks and fixes: "high frequency is also sensitive to ground mineralization interference" -> "the invention of
+  detectors which could cancel out the effect of mineralization in the ground" (the page does not use the term "ground balance"); pulse-induction
+  units "were mostly impervious to the effects of mineralization"; discrimination was hard because some metals "have similar phase responses" ("tin
+  foil and gold") and "they reduced the sensitivity of the machines"; "longer waves (low frequency) penetrate deeper into the ground." Salt water: not
+  on the page. Numbers: "these can be tuned to between 3 and 100 kHz"; "frequencies of 3 to 20 kHz were found to produce the best results"; "It was
+  effective up to a depth of eight feet" (the 1933 Byrd expedition, as relayed); "very small metal contaminates of 1 mm or smaller" (food industry;
+  the subject of that sentence was not relayed: check); "led the United States in 1972 to adopt metal detector technology" (airports; subject not
+  relayed). Avoid: the pulse-induction paragraph ("heavy mineral content may even help the PI detector function better" is tagged [citation needed],
+  and the VLF sentence after it), the French-law sentence [citation needed], a hobby-lingo line [importance?]; the banners "This section needs..." and
+  "The examples and perspectives in this section deal primarily with the United States." Ours (untested): hook "Metal changes the song of a coil." (7
+  words); line "The same coil checks your food for a 1-millimetre speck." (only after the sentence is checked).
+  [Metal detector](https://en.wikipedia.org/wiki/Metal_detector)
+
+- The seismograph (Wikipedia "Seismometer", 53,082 characters, 39,950 read, about 75%, the lead through the last body section; the rest is
+  references). Origin: "The first seismometer was made in China during the 2nd century," "invented by Zhang Heng, a Chinese mathematician and
+  astronomer" ("the earliest well-documented seismoscope was invented in China by Zhang Heng in AD 132"; the page later calls it a seismoscope). The
+  bronze vessel had "dragon's heads holding bronze balls," and "one of the dragons' mouths would open and drop its ball into a bronze toad at the
+  base"; the page hedges: the drop "supposedly" showed direction, and the device is "said to have" been invented in AD 132, so a script says "said
+  to". West: "The first Western description of the device comes from the French physicist and priest Jean de Hautefeuille in 1703," but "there is no
+  evidence that he actually constructed the device." Modern: "In 1880, the first horizontal pendulum seismometer was developed by the team of" John
+  Milne, James Alfred Ewing and Thomas Gray, "who worked as foreign-government advisors in Japan" (the page ties it to "an Earthquake that took place
+  on February 22, 1880, at Yokohama": the reader's phrase, check the link). How it works: "is like a weight hanging from a spring, both suspended from
+  a frame that moves along with any motion detected"; "The mass tends not to move because of its inertia," so the ground's motion is read from the
+  frame-to-mass movement; "A rotating drum is attached to the frame and a pen is attached to the weight"; modern ones use "a magnetic or electrostatic
+  force to keep the mass nearly motionless" and "The voltage needed to produce this force is the output of the seismometer"; "Seismic observatories
+  usually have instruments measuring three axes." Breaks and fixes: wind "can easily change the density of the air in a room enough to cause a
+  vertical seismograph to show spurious signals" -> "most professional seismographs are sealed in rigid gas-tight enclosures"; ground noise and tilt
+  -> "deep boreholes, which avoid thermal effects, ground noise and tilting from weather and tides"; a magnet as the mass errs when the Earth's field
+  moves -> a mass "constructed from a material that interacts minimally with magnetic fields"; heat -> "low expansion materials such as nonmagnetic
+  invar"; older types "'clip' the signal or go off-scale for ground motion that is strong enough to be felt by people" -> strong-motion instruments
+  "stay on scale during the strongest seismic shaking." Numbers: "Some seismometers can measure motions with frequencies from 500 Hz to 0.00118 Hz";
+  amateurs' instruments "usually oscillate once per ten seconds"; a three-sensor design has "three identical motion sensors" "set at the same angle to
+  the vertical but 120 degrees apart on the horizontal." Avoid: "It was Milne who coined the word seismometer in 1841" (the relay gives no first name
+  and 1841 is before John Milne's time: our knowledge, born 1850, not from the page: do not script a coiner); the Ancient Egypt claims (the page's
+  "unverified claims"); Maragheh ("it is unclear whether these were constructed independently"); a one-axis sentence tagged [citation needed]. Ours
+  (untested): hook "A bronze dragon dropped a ball when the ground shook." (10 words, with "said to" in the next line); the age is 1,894 years (2026
+  minus 132); tag joke "My phone buzzed. It was only my phone."
+  [Seismometer](https://en.wikipedia.org/wiki/Seismometer)
+
+- The sewing machine (Wikipedia "Sewing machine", 56,216 characters, 39,947 read, about 71%: history, mechanism, breaks and numbers; the rest is
+  references). Origin: "generally considered to have been the work of Englishman Thomas Saint in 1790"; "The first practical and widely used sewing
+  machine was invented by Barthélemy Thimonnier, a French tailor, in 1829" ("The patent for his machine was issued on 17 July 1830"; "the factory was
+  burned down, reportedly by workers fearful of losing their livelihood, following the issuing of the patent"); "The first American lockstitch sewing
+  machine was invented by Walter Hunt in 1832," with "a needle with the eye and the point on the same end carrying the upper thread"; "When Howe
+  learned of Singer's machine he took him to court, where Howe won and Singer was forced to pay a lump sum for all machines already produced." Any
+  dream or legend story: not on the page (so none goes in a script). How it works (lockstitch): "using two threads, one passed through a needle and
+  one coming from a bobbin or shuttle"; "Each thread stays on its own side of the material while being sewn, interlacing with the other thread at each
+  needle hole by means of a bobbin driver"; "a set of 'feed dogs' is pushed up through slots in the machine surface, then dragged horizontally past
+  the needle"; "a 'presser foot' is used to keep the material in contact with the dogs"; "Tension in a sewing machine refers to the pull of the thread
+  between the needle and the bobbin." The page has no step-by-step for the loop locking or the take-up lever. Breaks and fixes: the chain stitch "is
+  not self-locking" and "the whole length of stitching comes out" -> "A better stitch was found in the lockstitch"; Hunt's "The feed was unreliable,
+  requiring the machine to be stopped frequently and reset up" -> "Wilson also invented the four-motion feed mechanism that is still used on every
+  sewing machine today"; "Early sewing machines were powered by either constantly turning a flywheel handle or with a foot-operated treadle mechanism"
+  -> the treadle "was adapted to drive the sewing machine, leaving both hands free." Numbers: Gibbs "patented the first chain stitch single-thread
+  sewing machine on June 2, 1857"; "all other manufacturers had to obtain a license for $15 per machine. This lasted until 1877 when the last patent
+  expired"; Singer "paid him US$1.15 per machine"; "A sewing machine could produce a man's shirt in about one hour, compared to 14+1/2 hours by hand";
+  "The first electric machines were developed by Singer Sewing Co. and introduced in 1889." Avoid (tagged [citation needed]): Saint's purpose,
+  Madersperger's 1839 chain-stitch machine, Thimonnier's barbed-needle description, Wilson finding Saint's drawings in 1874. Ours (untested): hook "A
+  sewing machine uses two threads, not one." (8 words); line 2 "They lock inside the cloth."; closer "A shirt took fourteen and a half hours by hand.
+  One hour by machine."; tag joke "I sewed my sleeve to my jeans. Perfect stitch."
+  [Sewing machine](https://en.wikipedia.org/wiki/Sewing_machine)
+
+- The Walkman (Wikipedia "Walkman", 48,106 characters, 39,954 read, about 83%; the rest is references). Origin: "In March 1979, at the request of
+  Masaru Ibuka, the audio department modified the small recorder used by journalists, 'Pressman', into a smaller recorder"; Ibuka used "the company's
+  bulky TC-D5 cassette recorder" and "asked the executive deputy president Norio Ohga to design a playback-only stereo version optimized for walking";
+  "went on sale in Japan on 1 July 1979" as the TPS-L2; names: "Sound-about in the United States, Freestyle in Australia and Sweden, and Stowaway in
+  the UK." The recording part being taken out: not on the page. How it works: the page does not explain the cassette, motor, capstan, head or
+  amplifier (a gap: needs a "Compact Cassette" or tape-head page); only that it "featured a headphone jack but no external speaker," "ran on two AA
+  batteries" (a Time quote) and that the WM-2 (1981) was smaller "thanks to the 'inverse' mounting of the power-operated magnetic head and soft-touch
+  buttons." Breaks and fixes: launch doubts are not on the page, only "predicted it would sell about 5,000 units a month, it sold more than 30,000 in
+  the first two months"; "This caused safety controversies in the US, which in 1982 led to the mayor of Woodbridge, New Jersey banning Walkman from
+  being worn in public" (no engineering fix given); the WM-101 (October 1985) was "the first in its class with a 'gum stick' rechargeable battery."
+  Numbers: price "around ¥33,000 (or $150.00)"; the units conflict on the page: "385 million (all editions, as of 31 March 2009)" in the infobox
+  against "more than 250 million units worldwide" in the body, plus "approximately 220 million cassette-based Walkman units" before 2010 and "186
+  million cassette Walkmans" by 1999: write "hundreds of millions". Weight: not on the page. Ours (untested): hook "He wanted a cassette player made
+  for walking." (8 words); closer "They expected 5,000 a month. They sold 30,000 in two months."; the product name is a trademark: the title may need
+  "a pocket cassette player" (the owner's call).
+  [Walkman](https://en.wikipedia.org/wiki/Walkman)
+
+- The megaphone (Wikipedia "Megaphone", about 17,900 characters, whole, references included). Origin: in ancient Greece (5th century B.C.), "wearing
+  masks with cones protruding from the mouth in order to amplify their voices in theatres" (the reader did not relay who wore them); "Both Samuel
+  Morland and Athanasius Kircher have been credited with inventing megaphones around the same time in the 17th century" and "The initial inventor of
+  the speaking trumpet is a subject of historical controversy"; Kircher's device could be used "for 'overhearing' people speaking outside a house";
+  Morland's largest "consisted of over 6 m of copper tube and could reportedly project a person's voice a mile and a half" (1672). Edison, 1878, a
+  device "similar to the speaking trumpet in hopes of benefiting the deaf and hard of hearing": "The two outer funnels, which were 2,030 mm long, were
+  made of paper", "a low whisper could be heard a 300 m away", "a normal tone of voice could be heard roughly 3 km away" (Edison's figures; the
+  reference point of the 3 km was not relayed); "In 1954, TOA Corporation developed the EM-202, the world's first transistorized megaphone." How it
+  works: "The sound is introduced into the narrow end of the megaphone"; the cone is "matching the impedance of the vocal cords to the air, so that
+  more sound power is radiated" and "serves to direct the sound waves in the direction the horn is pointing"; the electric one "uses a microphone, an
+  electrically-powered amplifier and a folded horn loudspeaker to amplify the voice," with "an amplifier powered by a battery." Breaks and fixes: "It
+  somewhat distorts the sound of the voice" (no fix on the page); Edison's was too big ("The principal drawback at present is the large size of the
+  apparatus") and portable electric ones "had to await the development of solid-state electronics which followed the invention of the transistor in
+  1947"; "narrower horns compensate for lower power by concentrating sound more sharply than wide horns." Feedback squeal: not on the page. Numbers:
+  electric megaphones "can amplify the voice to a higher level, to over 90 dB"; Minnesota cheerleaders "are credited with first using acoustic
+  megaphones in routines in 1898." Avoid: the Rudy Vallée line [citation needed], the Tiwanaku stones (purpose "is today unknown"), the Greek
+  architects who "may have" used acoustics, and the legal, rally and protest sections. Ours (untested): hook "The first megaphone was six metres of
+  copper tube." (9 words); line 2 "It carried a voice a mile and a half, in 1672." ("reportedly" on the page: say "said to"); tag joke "I cheered all
+  game. Now I whisper like a megaphone with no battery."
+  [Megaphone](https://en.wikipedia.org/wiki/Megaphone)
+
+- The USB flash drive (Wikipedia "USB flash drive", 101,081 characters, 39,946 read, about 40%; the text stops in the MP3 player section: safe-eject,
+  the floppy's origin and the speed fixes, if they are there, lie in the unread 61%). Origin: "On April 5, 1999," Amir Ban, Dov Moran and Oron Ogdan
+  of M-Systems, "an Israeli company," filed a patent application, "subsequently granted on November 14, 2000"; rivals: IBM engineer Shimon Shmueli's
+  1999 invention disclosure, Netac Technology "on November 14, 1999" (that sentence carries "disputed"), and Trek 2000, "the first company known to
+  have sold a USB flash drive, which it trademarked as 'ThumbDrive'" (no date); the page says "the question of who was the first to invent the USB
+  flash drive has multiple claims persists" and settles nothing: a script says "one of the first" and names no inventor. "Since first offered for sale
+  in late 2000." How it works: "one end of the device is fitted with a single Standard-A USB plug"; "USB flash drives draw power from the computer via
+  the USB connection"; one chip "provides an interface between the USB connector and the onboard memory, while the other is the flash memory"; "Flash
+  memory uses floating-gate MOSFET transistors as memory cells"; "the controller system has full control over where information is actually stored";
+  "more durable due to a lack of moving parts." Breaks and fixes: wear -> "the device fails by refusing to write new data to specific cells," with a
+  fix "built into the software controller to prolong device life" (some drives only); fakes -> "Counterfeit USB flash drives are sometimes sold with
+  claims of having higher capacities than they actually possess," and "in some cases it is possible to repair these devices to remove the false
+  capacity information." Numbers: capacities "from 8 megabytes to 1 terabyte (TB)" and "As of 2024, 4 TB flash drives were the largest currently in
+  production"; "Some allow up to 100,000 write/erase cycles"; MLC "good for around 3,000-5,000 program-erase cycles"; "the USB connector hardware is
+  specified to withstand only around 1,500 insert-removal cycles." Avoid: USB 2.0's "35 MB/s" and two other lines tagged [citation needed], the
+  speed-review figures (banner "This section may be"). Ours (untested): hook "Nobody agrees who invented the USB stick." (7 words).
+  [USB flash drive](https://en.wikipedia.org/wiki/USB_flash_drive)
+
+- Reverse osmosis (Wikipedia "Reverse osmosis", 63,162 characters, 39,946 read, about 63%, including the history section). Origin: "A process of
+  osmosis through semi-permeable membranes was first observed in 1748 by Jean-Antoine Nollet"; "For the following 200 years, osmosis was only a
+  laboratory phenomenon"; "In 1950, the University of California at Los Angeles (UCLA) first investigated osmotic desalination"; mid-1950s seawater
+  tests had flux "too low to be commercially viable"; the asymmetric membranes came from Sidney Loeb (UCLA) and Srinivasa Sourirajan (National
+  Research Council of Canada, Ottawa); John Cadotte of Filmtec found that "membranes with particularly high flux and low salt passage could be made by
+  interfacial polymerization"; "In 1977 Cape Coral, Florida became the first US municipality to use RO at scale." No odd story and no first
+  desalination plant on the page. How it works: osmosis moves "the solvent" from low to high solute concentration; "Applying an external pressure to
+  reverse the natural flow of pure solvent, thus, is reverse osmosis"; "The high pressure pump pushes water through the membrane" against "around 27
+  bar (390 psi) natural osmotic pressure" for seawater; "RO retains the solute on the pressurized side of the membrane and the purified solvent passes
+  to the other side"; "Only part of the water pumped onto the membrane passes through" (the reject is "concentrate": the page does not say "brine" or
+  "permeate"). Breaks and fixes: "it is susceptible to fouling (loss of production capacity)" -> "pretreatment is a necessity for any RO or
+  nanofiltration system"; "the thin-film composite membrane breaks down in the presence of chlorine" -> bisulfite dosing "to deactivate the chlorine
+  that can destroy a thin-film composite membrane" and "carbon filters are used as pre-treatment"; the energy bill -> "Energy recovery can reduce
+  energy consumption by 50% or more" (turbines, turbochargers, pressure exchangers); the older cellulose triacetate membrane "rots unless protected by
+  chlorinated water" -> thin-film composite, "higher rejection". Numbers: "40–82 bar (600–1200 psi) for seawater"; "2–17 bar (30–250 psi) for fresh
+  and brackish water"; "seawater RO systems typically require 2.9-5.5 kWh/m3, although state-of-the-art systems are around 2.3 kWh/m3"; TFC "rejection
+  rate of 95–98%" (the page does not say salt); "As of 2013 the world's largest RO desalination plant was in Sorek, Israel, outputting 624 thousand
+  cubic metres per day"; "By 2019, approximately 16,000 desalination plants operated around the world, producing around 95 million cubic metres per
+  day" and "Around half of this capacity was in the Middle East and North Africa region"; recovery "typically 20% for small seawater systems, 40% –
+  50% for larger seawater systems, and 80% – 85% for brackish water." Avoid: the military ROWPU passages, the India household-ban proposal, the
+  household drinking-water section (banner "needs additional citations"), the membrane-research section (banner "needs to be updated"). Best fit for
+  the Gulf audience. Ours (untested): hook "Around half the world's desalination is in our region." (8 words; 2019, the page's year); line "Seawater
+  pushes back with 27 bar. The pump pushes harder."
+  [Reverse osmosis](https://en.wikipedia.org/wiki/Reverse_osmosis)
+
+- The traffic cone (Wikipedia "Traffic cone", about 16,189 characters, whole). Origin: "Traffic cones were invented by Charles D. Scanlon" while
+  "working as a painter for the Street Painting Department of the City of Los Angeles," "unimpressed with the traditional wooden tripods and
+  barriers"; "The patent for his invention was granted in 1943"; "He was awarded $45 for his suggestion" (the subject of that sentence was not
+  relayed: check it is Scanlon's reward before use). Conflicting claims, unreconciled on the page: "Traffic cones were first used in the United
+  Kingdom in 1958," in place of lanterns on the Preston Bypass; David Morgan "believes that he constructed the first experimental plastic traffic
+  cones in 1961"; "In the United States on May 1, 1959, the Pacific Gas and Electric Company in Oakland, California adopted the policy of placing
+  orange safety cones." Charles P. Rudabaker is a name from our memory (the search query used it), unverified and not on the page read: check before a
+  script names an inventor. How it works: "Traffic cones are designed to be highly visible and easily movable"; Scanlon's cone "was designed to return
+  to an upright position when struck by a glancing blow"; "Modern traffic cones are usually made of brightly colored thermoplastic"; "Typical traffic
+  cones are fluorescent" "safety" orange; "Reflective collars, white strips made from white reflective plastic, slip over cones snugly." The page
+  gives no reason for the wide base or the weight at the bottom ("heavyweight rubber bases" appear only for bollards): that needs another source.
+  Breaks and fixes: wooden barriers were "easily broken, hard to see, and a hazard to passing traffic" -> the rubber cone that stands back up; at
+  night cones "are usually fitted with a retroreflective sleeve to increase visibility," and the US manual (MUTCD) requires "reflective white bands to
+  increase night-time visibility." Wind and truck blow-over: not on the page. Numbers: sizes "commonly ranging from around 30 cm (11.8 in) to a little
+  over 1 m (39.4 in)"; "12 in (305 mm), 1.5 lb (0.68 kg)"; "28 in (711 mm), 10 lb (4.5 kg)" for freeway work; a 2007 sculpture of "five 20-foot-tall
+  (6.1 m) cones." Nothing on the page is tagged. Ours (untested): hook "Traffic cones are built to be hit." (6 words); line "One glancing blow, and it
+  stands back up."; tag joke "I parked next to a cone. It stayed. I did not."
+  [Traffic cone](https://en.wikipedia.org/wiki/Traffic_cone)
+
+- The camera obscura (Wikipedia "Camera obscura", 88,626 characters, 39,947 read, about 45%; the text ends mid-sentence in the 1685 Zahn passage; the
+  rest only a summary, with one [S] item below). Origin: "One of the earliest known written records of a pinhole image is found in the Chinese text
+  called Mozi, dated to the 4th century BC" (the work is traditionally ascribed to Mozi, c. 470 BC to c. 391 BC); "Aristotle is also thought to have
+  used camera obscura for observing solar eclipses"; Ibn al-Haytham (965–1040) "provided the first experimental and mathematical analysis of the
+  phenomenon" (his treatise "On the shape of the eclipse"), and his Book of Optics (c. 1027) explained "that rays of light travel in straight lines
+  and are distinguished by the body that reflected the rays"; the odd line: "its invention was much later attributed to Egyptian astronomer and
+  mathematician Ibn Yunus around 1000 AD." Later: Anthemius, "a light-ray diagram he constructed in 555 AD"; Leonardo "wrote the oldest known clear
+  description of the camera obscura, in 1502" and left "approximately 270 diagrams of the camera obscura in his notebooks"; Frisius used one for "the
+  solar eclipse of 24 January 1544"; "The earliest use of the term camera obscura is found in the 1604 book Ad Vitellionem Paralipomena" (Kepler). How
+  it works: "A camera obscura consists of a box, tent, or room with a small hole in one side or the top"; "A small enough opening in a barrier admits
+  only the rays that travel directly from different points in the scene"; the result is "an inverted (upside down) and reversed (left to right)
+  projection of the view outside"; "As the pinhole is made smaller, the image gets sharper, but dimmer"; "the aperture is typically smaller than 1/100
+  the distance from the screen"; "camera obscuras use a lens rather than a pinhole because it makes a larger aperture work which achieves a usable
+  brightness while maintaining focus." Breaks and fixes: dim or blurry -> the lens; upside down -> Benedetti "proposed to use a mirror in a 45-degree
+  angle to project the image upright" ("This leaves the image reversed"); no way to keep the picture -> Della Porta "suggested to use a convex lens to
+  project the image onto paper and to use this as a drawing aid", and the lead says the boxes "were used to expose light-sensitive materials to the
+  projected image"; [S] the step to Niépce, Daguerre and Fox Talbot was only a summary. Avoid: "supposedly" (Yu Chao-Lung), "falsely" (Bacon, Peckham)
+  and the Hockney–Falco claim about artists tracing (the page calls it "a matter of fierce contention"); keep the hedge "thought to" on Aristotle and
+  Drebbel. Best fit for the Arabic channel (Ibn al-Haytham). Ours (untested): hook "A hole in a wall turns the world upside down." (10 words); line
+  "Ibn al-Haytham worked out why, around the year 1027." (the page's "c. 1027" is for the Book of Optics); tag joke "I made the hole bigger to see
+  more. Now it's just a window."
+  [Camera obscura](https://en.wikipedia.org/wiki/Camera_obscura)
+
+Open after this pass: the USB drive's unread 61% (safe-eject, the floppy, speeds); the camera obscura's unread 55% (Zahn onward, the photographic
+  step); a page on the cassette mechanism for the Walkman; a source for why a cone is wide at the base; the metal detector's discrimination tail;
+  which Milne coined "seismometer"; Martin-Baker's own pages for the ejection seat (the 2026 lives-saved line is the company's claim). Zero list now
+  (the 01:23 PT list minus these ten): Blu-ray, VHS and Betamax, synthesizer, rail switch (turnout), trampoline, EV charger or supercharger; and the
+  older five (AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder, smartwatch).
+
