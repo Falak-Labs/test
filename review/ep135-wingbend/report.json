@@ -1,0 +1,232 @@
+{
+ "slug": "ep135-wingbend",
+ "kit": "wingbend",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Engineers bent an airplane wing up as high as a two-storey house.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Then it snapped. So why build a wing that bends?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "A wing works like a spring. It soaks up a gust and springs back, so your seat feels less of the bump.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a spring can bend too far. How much is safe?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "A wing must hold one and a half times the worst load it will meet, for three seconds.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But nobody can fly into a storm that bad. How do you prove it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "You bend a real wing in a giant rig until it breaks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a wing can only break once. How do you know the answer first?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "A computer predicts it. In 2006 a giant airliner's test wing broke within three percent of the target.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a tube that puts stripes in toothpaste.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A wing bends like a spring to soak up bumps, and tests show it will not break.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "That wing rose 7.4 metres. It broke at almost one and a half times the worst load.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built an airplane wing yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It waves at you on a bumpy flight, and that is a good sign.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.77,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/204",
+   "mix_lines_off": [
+    "L 9 1 diff  | A computer predicts it. In 2006, a giant airliner's test wing broke within 3% of the target."
+   ],
+   "size_mb": 12.6,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "المهندسين ثنّوا جناح طيارة لفوق بارتفاع بيت من دورين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بعدين انكسر. طيب، ليش نسوي جناح ينحني؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الجناح مثل الزنبرك. يمتص الهزة ويرجع، عشان كذا مقعدك يحس بهزة أقل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لو انحنى زيادة؟ كم الحد الآمن؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لازم يتحمل الجناح مرة ونص من أكبر حمل ممكن، لمدة ثلاث ثواني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس ما أحد يقدر يطير في عاصفة قوية كذا. كيف تثبت؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "تثني جناح حقيقي في جهاز ضخم لحد ما ينكسر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الجناح ينكسر مرة وحدة. كيف تعرف النتيجة قبل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "الكمبيوتر يتوقعها. وفي ألفين وستة انكسر جناح الاختبار بفرق ثلاثة في المية عن الهدف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني معجون أسنان بخطوط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الجناح ينحني مثل الزنبرك عشان يمتص الهزات، والاختبارات تثبت قوته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "ارتفع الجناح سبعة أمتار وأربعين سنتي. وانكسر قريب من مرة ونص من أكبر حمل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت جناح طيارة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "يلوّح لك لما تهتز الطيارة، وهذي علامة كويسة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.53,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.7,
+   "cover": true
+  }
+ }
+}
