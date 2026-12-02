@@ -3659,3 +3659,121 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   Dec 2; halo, velcro, manhole (130-132) on Dec 3. A second v4-only episode is possible from 121, 123 and 124-126. Ideas from sm10 still
   stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift), the factory (sodacan,
   floatglass, towercrane + one).
+
+## Dec 1 2026 (evening run, 18:37 PT): 133 the parachute's hole, 134 the Dubai Fountain, 135 why an airplane wing bends (STYLE v4, Saudi-dialect Arabic; post Thu Dec 3 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first). The English Instagram + TikTok of 133-135 cannot go on Buffer (the same wall as 131
+  and 132); nothing was dispatched (no status, no metrics, no post run) and the post files went up with [skip ci].**
+- TODAY Tue Dec 1 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 2), TOMORROW Wed Dec 2 PT is full
+  (124-129) and Thursday's first three slots hold 130-132, so 133-135 take Thursday's last three: EN 13:30 / 16:00 / 18:30
+  PT (21:30Z / 00:00Z / 02:30Z Dec 4), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z), AR TikTok 12:30 /
+  15:30 / 18:30 PT (20:30Z / 23:30Z / 02:30Z Dec 4; 6 h after 132's 06:30 PT, then 3 h apart). Every at: turned back into
+  PT with `TZ=America/Los_Angeles date -d` before the push. YouTube verified: all three hold it with `studio: 1`; Arabic
+  Instagram + TikTok held (allowance 0). `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]` as in 130-132: English
+  Instagram + TikTok are NOT held, so post.py leaves them waiting ("10 posts already queued") like 131-132. A posting run
+  before Dec 10 would only spend a try on each: if one is expected, put en.instagram and en.tiktok of 131-135 on hold first.
+  NEXT FREE SLOTS (the midday run of Dec 2, builds 136-138; 135's line 10 promises 136, a tube that puts stripes in
+  toothpaste): Thu Dec 3 PT is full (130-135), so Fri Dec 4 PT's first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z /
+  19:00Z Dec 4), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z /
+  11:30Z / 14:30Z; 6 h after 135's 18:30 PT Thu). The evening run of Dec 2 takes Friday's last three (EN 13:30 / 16:00 /
+  18:30 PT = 21:30Z / 00:00Z Dec 5 / 02:30Z Dec 5, AR Instagram 17:00Z / 20:00Z / 23:00Z, AR TikTok 20:30Z / 23:30Z / 02:30Z
+  Dec 5). Verify every one with `TZ=America/Los_Angeles date -d` before writing it.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads).
+  Entry in claude/build-it-performance.md (no new numbers).
+- Pages: retired 115-117 (English sent, Arabic due Nov 30 and not requeueable before Dec 10, Studio uploads in the ledger;
+  8d3a1cc with [skip ci], because a commit touching media/ starts a posting run): media/ 1.19 GB -> 1.10 GB (1,104,526,921
+  bytes) before 133-135 (the result with them is under Pages below). Deployments at 1.19 GB (36bc125, 03:08Z) and 1.10 GB
+  (1d87bb5, 03:45Z) succeeded tonight. Next: 118-120, once their Studio uploads are in youtube/ledger.json.
+- LINEUP: 133-135 taken (f1e1a0b); ten entries ahead (136-145: 136 the toothpaste stripes, 137 the long plug pin, 138 the side
+  mirror, 139 the ceiling fan switch, 140 dimmed cabin lights, 141 contrails, 142 the stethoscope, 143 the baby-scan gel, 144
+  the carbon monoxide alarm, 145 the hearing-aid whistle); nothing appended.
+- Scripts (5d55fe3): EN 200 / 193 / 204 words (reading grade 2.9 / 3.2 / 1.5), AR 138 / 136 / 136 (white Saudi dialect);
+  check_plain OK; check_hook passes (EN hooks 3.6 / 4.2 / 4.1 s with the problem told by 7.3 / 6.8 / 8.3 s; AR hooks 3.1 /
+  4.3 / 4.6 s by 6.5 / 6.8 / 8.8 s). Facts: 133 the vent keeps a canopy from swinging (air spilling out one edge, then the
+  other), the hole is about half a meter on cloth over ten meters wide, it softens the first jolt, a landing is six or
+  seven meters a second (a door-high wall), Leonardo's pyramid parachute and the 2000 copy (the LINEUP note); 134 the Dubai
+  Fountain (Wikipedia, WET's release in blooloop, ASME: a 275 m lake, more than 80,000 liters in the air at once, jets
+  higher than a thirty-floor tower, thousands of lights and color projectors); 135 why a wing bends (14 CFR 25.305: hold 1.5
+  times the limit load for 3 seconds; the A380's first test wing, Toulouse, Feb 2006: it rose 7.4 m and broke at about 1.5
+  times, within 3% of the prediction). WebSearch returns titles only here, so the figures come from the LINEUP notes'
+  sources.
+- Voices (one voice run per kit at 03:01-03:06Z, first takes all kept, no remakes; voice lengths, the video is 3.1 s
+  longer): parachute EN 66.18 s / AR 69.73 s, dubaifountain EN 67.02 / AR 70.92, wingbend EN 67.66 / AR 71.44. ElevenLabs characters asked: EN 977 + 984 + 983, AR 745 +
+  762 + 734 (2,944 + 2,241). Whisper small on the English voices: number formats only; check_ar_voice: no weak lines but the
+  digit line 12 of dubaifountain (31%).
+- AMERICAN SPELLING (found late, fixed before the scenes went out): the three English scripts had "metre", "litre", "colour"
+  and "two-storey" (the series is American: "meters" 85 times in the doc, "liters"). The audio is the same, but the word
+  has to change in FIVE places together: series/<kit>_lines.txt, the voice json (`lines[].text` and `words[].w`, timings
+  untouched; sed on the raw file does it), the scene file's English anchor keys (METRES, LITRES, COLOUR: an English key
+  matches the START of the spoken word, so it must follow the json), its TEXT labels and its T names. `grep -i
+  "metre\|litre\|colour\|storey\|centre\|tyre\|grey"` over the lines and the scene BEFORE the voices are made. Commit
+  4a15999 carries the change.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean, save/restore balanced in both
+  languages, covers inside the grid crop; EN "PARACHUTE", "DUBAI FOUNTAIN", "AIRPLANE WING"; AR "الباراشوت", "نافورة دبي",
+  "جناح الطيارة"):
+  - parachute.py (sky, swing, size, open, land, history, bucket; 792 lines; a made-up canopy and a faceless jumper, no
+    marks): the hook shows the canopy with a callout on the vent; swing: no hole, the air spills out one edge, then the
+    other, and the canopy swings, then the hole opens, a stream leaves the top and it settles; size: a big hole and a fast
+    jumper, then the hole shrinks to half a meter against ten meters; open: the snap-open jolt on a tall bar gauge
+    (`meter()`, with a ghost mark of the first value); land: the same impact as a jump off a door-high wall; history:
+    Leonardo's sheet, a balloon, a copy, a modern canopy; the tag is a bucket with a hole against a canopy with one.
+  - dubaifountain.py (lake, nozzle, beat, sway, night, length, toe; 811 lines; a made-up skyline and a faceless crowd, no
+    brand marks): lake: a water column above a thirty-floor tower (the whole show at the reveal and the closer); nozzle: an
+    open pipe only gushes, then pressure and a narrow nozzle; beat: one jet, then a row switched by a computer; sway: stiff
+    jets, then robots turn them; night: a dark lake, then lights and color projectors; length: the lake's length and the
+    water hanging in the air; toe: a jet dances beside a shoe and never touches it. Helpers: `jet_up()`, `jet_arc()`,
+    `jet()`, `night_bg()`, `tower()`, `crowd()`, `person_sil()`, `projector()`, `uw_light()`, `show()`.
+  - wingbend.py (bend, flex, limit, proof, predict, flight, tests, window; 790 lines; a made-up plane, no maker or airline
+    marks, no faces): bend: a wing in a test rig bent up as high as a two-story house, then it snaps; flex: the wing as a
+    spring under a gust; limit: bent too far, then one and a half times the worst load for three seconds; proof: a storm
+    nobody flies into, then a real wing bent in a giant rig until it breaks; predict: a computer predicts the break (2006);
+    flight: the plane; tests: 7.4 m and 1.5 x; window: the wing waves. Helpers: `wing_shape()`, `wing()`, `tip_of()` (a
+    wing bent along a curve), `rig_frame()`, `house()`, `gauge()`, `plane_front()`, `plane_side()`, `coil()`, `monitor()`,
+    `snap_pieces()`.
+  - Lessons: (1) A scene file of 800 lines does NOT fit one tool call: the first dubaifountain.py write was cut off at the
+    output limit and never ran. Write the file in chunks (Write for the first part, then `cat >> file <<'EOF'` appends)
+    and check the syntax after each. (2) Contact sheets caught: jets too thin to read (widths up), sway arrows on the
+    captions (moved to y 1210), a stat chip on the crowd (y 650), a bracket drawn under the crowd (draw it after), an
+    engine fan that looked like a car logo (now 14 thin blades), a plane seen from the front whose three round windows read
+    as a FACE (now a windshield band and a cutaway seat with a passenger), a tag-set wing mostly clipped (root raised to y
+    960, amplitude 100), a gauge on a chip, and a "3%" bracket that read as an "H" (a translucent gap, a leader line and
+    the text at y 1222). (3) English anchors must come in the same order in both languages: out-of-order ones were
+    skipped. (4) Round windows in a row, a three-pointed fan and similar shapes turn into "faces" and "logos" by accident:
+    look at every first contact sheet for them.
+- Produce (one slug per run, all three dispatched at 03:52Z on 4a15999; parachute run 46805788246, collect df85c04 04:14Z;
+  dubaifountain 46805794895, collect 2bd860d 04:17Z; wingbend 46805801497, collect 8ed1eb5 04:24Z; 22, 25 and 33 minutes,
+  of which each job's actions/checkout alone took 1-4 minutes now that media/ is 1.2 GB): parachute EN 69.3 s / AR 72.83,
+  dubaifountain EN 70.13 / AR 74.03, wingbend EN 70.77 / AR 74.53; all -14.0 LUFS, peaks -1.9 to -2.1 dBFS, covers true;
+  14.8 / 15.2, 17.4 / 18.0, 12.6 / 12.7 MB. QA sheets and covers looked at in both languages (the right picture under
+  every beat; two frames of 134 looked at full size to check the small labels: fine). 134's English cover wraps "THE DUBAI
+  FOUNTAIN" onto two lines, so the small "CONGRATS, YOU JUST BUILT" line sits over the crowd's feet: readable, not remade
+  (the cover is frame 0, so a new one is a new produce run). Whisper small on the English mixes (report.json
+  `mix_word_errors`): parachute 2/200 ("6 or 7 meters"), dubaifountain 3/193 ("30-floor", "80,000"), wingbend 1/204 ("3%"):
+  number formats only.
+- Pages: media/ is 1,195,201,515 bytes (1.20 GB) with 133-135. The Pages runs on 2bd860d (133 + 134; 04:17-04:23Z) and on
+  8ed1eb5 (all three; run 46809682434, build 04:25-04:30Z, deploy 04:30-04:31Z) succeeded, so the site carries 1.20 GB.
+  EVERY push to main starts a Pages run, even one with [skip ci] and even one outside media/ (the posts commit d08edfc
+  started 46810575292), each about 6 minutes, and a newer push cancels the older run: only the newest one has to succeed.
+  The next run retires 118-120 first (1.19 GB deployed tonight, 1.20 GB now).
+- Posts (d08edfc, pushed 04:32:18Z WITH [skip ci], after the Pages run on 8ed1eb5 had succeeded; state/buffer-quota.json
+  read first: English 2, Arabic 0, seen 21:39Z Dec 1, resets Dec 10 06:32:59Z / 08:15:09Z): posts/ep133-parachute.yml,
+  ep134-dubaifountain.yml, ep135-wingbend.yml, each `date: 2026-12-03`,
+  `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`, `studio: 1`; EN at 21:30Z Dec 3 / 00:00Z / 02:30Z Dec 4, AR
+  at.default 17:00Z / 20:00Z / 23:00Z, at.tiktok 20:30Z / 23:30Z / 02:30Z Dec 4; titles "Why Does a Parachute Have a Hole in
+  the Top? 🪂", "How Does the Dubai Fountain Dance? ⛲", "Why Does an Airplane Wing Bend? ✈️"; `next:` parachute -> fountain
+  -> wing -> "a tube that puts stripes in toothpaste 🪥" (136); capcheck2.py: all 18 captions OK; no other post file uses
+  these slots (scanned posts/*.yml for Dec 3-5).
+  RESULT: no posting run started (the push carried [skip ci]: the Actions list shows only the Pages run 46810575292 on
+  d08edfc) and no state/ep133-135.json exists, so the English Instagram + TikTok of 133-135 are NOT on Buffer, like 131-132
+  (state/ep131-132.json have no targets); Arabic Instagram + TikTok and every YouTube target stay on hold (`studio: 1`:
+  the main chat uploads 133-135 in Studio); English 2 / Arabic 0 unchanged (nothing read, nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-135 (nor 136 on, nor the show's sm11) before Dec
+  10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/ and
+  posts/); he is told first in the message. (2) 131-135 do NOT have en.instagram / en.tiktok on hold, so post.py would try
+  them on any posting run: with 2 requests left a run only spends them on channel reads, and once a queue place is free it
+  would try 131, get "allowance used up" and count one of its 3 tries. If a posting run is expected before Dec 10, put
+  en.instagram and en.tiktok of 131-135 on hold first. (3) THE RUNS OF DEC 2 (136-141) find English at 2 as well: push their
+  posts with [skip ci], dispatch nothing, say so first in the owner message. (4) When English requests are back: move the
+  `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so several
+  posts would go out together and the `next:` chain would be out of order).
