@@ -3777,3 +3777,117 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   posts with [skip ci], dispatch nothing, say so first in the owner message. (4) When English requests are back: move the
   `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so several
   posts would go out together and the `next:` chain would be out of order).
+
+## Dec 2 2026 (midday run, 11:23 PT): 136 the toothpaste stripes, 137 the long plug pin, 138 the side mirror (STYLE v4, Saudi-dialect Arabic; post Fri Dec 4 PT morning)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 136-138 cannot go on Buffer
+  (the same wall as 131-135); nothing was dispatched (no status, no metrics, no post run) and the post files went up with
+  [skip ci].**
+- TODAY Wed Dec 2 PT (`TZ=America/Los_Angeles date`; the run began 11:23 PT = 19:23Z), TOMORROW Thu Dec 3 PT is full (130-135: the
+  midday run of Dec 1 took its first three slots, the evening run its last three), so 136-138 take Friday's first three
+  slots, as the evening run of Dec 1 set out: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 4), AR Instagram
+  00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z; 6 h after
+  135's 18:30 PT Thu). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push. YouTube verified:
+  all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the evening run of Dec 2, builds 139-141; 138's line 10 promises 139, the little switch on a ceiling fan):
+  Fri Dec 4 PT EN 13:30 / 16:00 / 18:30 (21:30Z Dec 4 / 00:00Z Dec 5 / 02:30Z Dec 5), AR Instagram 09:00 / 12:00 / 15:00
+  (17:00Z / 20:00Z / 23:00Z), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z / 02:30Z Dec 5; 6 h after 138's 06:30 PT, then
+  3 h apart). Verify every one with `TZ=America/Los_Angeles date -d` before writing it.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads). By
+  the state files (last written Dec 1 21:39Z) the English Instagram + TikTok of 118-130 are scheduled at their slots (124-129
+  today, 130 on Dec 3 14:00Z); 131-132 have no targets; not re-read from Buffer.
+- Pages: retired 118-120 (English sent Dec 1 14:00Z / 16:30Z / 19:00Z, Arabic due Dec 1 and not requeueable before Dec 10, Studio
+  uploads in youtube/ledger.json at 05:39Z / 05:45Z Dec 1; 56fa2722 with [skip ci], because a commit touching media/ starts a
+  posting run): media/ 1.2 GB -> 1.1 GB before 136-138 (the result with them is under Pages below). Next: 121-123, once their Studio
+  uploads are in youtube/ledger.json (121 is in it: check 122 and 123 first).
+- LINEUP: 136-138 taken (pushed first, 50594fe1); 146 the highlighter, 147 the bathroom scale and 148 sticky tape that flashes
+  X-rays appended; ten entries ahead (139-148: 139 the ceiling fan switch, 140 dimmed cabin lights, 141 contrails, 142 the
+  stethoscope, 143 the baby-scan gel, 144 the carbon monoxide alarm, 145 the hearing-aid whistle, 146-148 as above).
+- Scripts (ad9241f4): EN 204 / 206 / 201 words (reading grade 2.7 / 2.9 / 2.9), AR 138 / 138 / 138 (white Saudi dialect);
+  check_plain OK; check_hook passes (EN hooks 3.5 / 3.6 / 3.3 s with the problem told by 8.5 / 8.2 / 8.2 s; AR hooks 4.0 /
+  3.4 / 3.9 s by 8.8 / 7.3 / 8.4 s). Facts: 136 (the LINEUP note: no wall inside the tube, a thick paste does not swirl, colors
+  filled side by side like pizza slices, the 1950s pipe in the neck with holes, a patent filed in 1955, one chamber today);
+  137 (BS 1363: the long earth pin opens the shutters and links a metal case to the ground so a fuse melts; a fuse must match
+  its wire, a fuse per plug after World War Two; sleeved pins since 1984; the plug began in 1947 and is used from Ireland
+  to Saudi Arabia); 138 (a flat mirror shows a thin slice, a curved one much more but smaller, the brain reads small as far;
+  FMVSS 111: the US driver's mirror must be flat; Europe does not require the "closer than they appear" warning). WebSearch
+  returns titles only here, so the figures come from the LINEUP notes' sources.
+- AN ARABIC "YEARS AGO" LINE IS A SUM: plugpin AR line 12 first said "قبل سبعين سنة" for 1947, which is 79 years ago on Dec 2
+  2026: now "قبل ثمانين سنة" (127aef27 script, voice remade with force=true, run 8b5d8020; the scene's KEYS, EMPH and L followed).
+  Toothpaste says "قبل سبعين سنة" for 1955 (71 years: fine). Work out every "N years ago" from the date of the run.
+- Voices (one voice run per kit, first takes kept except the plugpin Arabic remake above; voice lengths, the video is 3.1 s
+  longer): toothpaste EN 69.30 s / AR 69.16 s, plugpin EN 70.27 / AR 72.02, sidemirror EN 69.08 / AR 73.60. ElevenLabs
+  characters asked: EN 1,085 + 1,049 + 1,061, AR 771 + 795 + 781 (+ 795 for the remake). Whisper small on the English voices:
+  toothpaste 6/204 ("ketchup" heard "catch up", "stripes" "stripe", "we are" "we're"), plugpin 2/206 ("two" "ii", "three"
+  "3"), sidemirror 0/201; check_ar_voice: no weak lines (max 12% / 13% / 9%).
+- WHISPER IS NOT IN A FRESH CLOUD SESSION: check_en_voice.py and check_ar_voice.py crash with "small-encoder.int8.onnx failed:
+  File doesn't exist". Fetch it first (609 MB, about 45 s through the GitHub allowlist): `mkdir -p /home/claude/tts/asr && cd
+  /home/claude/tts/asr && curl -fL -o w.tar.bz2 https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/
+  sherpa-onnx-whisper-small.tar.bz2 && tar xjf w.tar.bz2 && rm w.tar.bz2`.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean, save/restore balanced in both
+  languages, covers inside the grid crop; EN "STRIPED TOOTHPASTE TUBE", "THREE-PIN PLUG", "SIDE MIRROR"; AR "معجون أسنان
+  بخطوط", "فيشة ثلاثية", "مراية جانبية"):
+  - toothpaste.py (tube, thick, squeeze, factory, pipe, done, patent, bath; 885 lines; a made-up tube, no brand marks, no
+    faces): `tube()` (a striped tube with a squeeze `sq`), `ribbon()`, `lens()` on the line where red meets white, `brush()`;
+    thick: thin liquid mixes and thick paste stays put; squeeze: a bag of ketchup and mayo; factory: filled side by side
+    like pizza slices; pipe: the cutaway of the neck (white paste up the pipe, color in through holes); patent: 1955 and
+    one chamber; bath: the family argument about squeezing.
+  - plugpin.py (plug, shutter, toaster, fuses, slip, done, map, floor; 1,143 lines; a made-up plug, nothing but the plug in
+    a socket, no hands, no faces): `plug_side()` (seam, grip ridges, sleeves, power dots UNDER the sleeves, a bare glow on
+    the power pin only), `socket_cut()` with shutters that open for the long pin, `toaster()`, `fuse()`, `lamp()`,
+    `kettle()`, `house()`, `plug_front()`, `plug_box()`, `foot_side()` (hover, then stomp, the burst drawn first), `ll()` + GB /
+    IE / SA coastlines from lon/lat for the map; the closer shows the plug going in, then the plug itself.
+  - sidemirror.py (mirror, curve, brain, both, blind, done, law, park; 892 lines; made-up cars, no brand marks, no faces):
+    `mirror_glass()` (flat or convex, cars, the warning text on the glass), `road_top()`, `car_top()`, `rear_car()`, `wedge()`
+    (the view cone), `mirror_td()` (a mirror from above, flat or bent), `eye()`, `spoon()`, `brain()`; curve: a thin slice
+    against a wide view; blind: the hatched zone beside the car and the glance over the shoulder; law: the US flat driver's
+    mirror, a mirror with the warning and the EU one without; park: seven check dots and the beeping bar.
+  - Lessons: (1) A plastic body in white-grey blooms to a white blob under the look-3 finish: use a mid-tone gradient and
+    draw a seam and ridges on it. (2) Draw anything that sits on a part (current dots on a pin) BEFORE the part. (3) Blobs do not
+    read as countries: build the coastline from lon/lat points with `ll()`. (4) A foot needs a hover, then a stomp, and the
+    burst goes under it. (5) A stat set with three mirrors needs room under its chip (sidemirror's `law` set: first mirror
+    at y 840 under the chip at 640, labels at y 1264, captions start near y 1330). (6) The first contact sheet of a scene
+    this size found layout only, no crash: look at it before the sweep.
+- Produce (ONE run for all three kits this time: `only=ep136-toothpaste,ep137-plugpin,ep138-sidemirror`, langs en,ar,
+  dispatched 20:37Z on 542e6cf5, run 46965313133; the three make jobs ran side by side: sidemirror 13.5 min, toothpaste
+  15.5, plugpin 18.2 (the slowest sets the time), collect f13cb9f6 at 20:58Z; 22 minutes in all, against 22-33 minutes
+  EACH for three one-slug runs the night before, and one collect commit instead of three): toothpaste EN 72.4 s / AR
+  72.27, plugpin EN 73.37 / AR 75.1, sidemirror EN 72.17 / AR 76.7; all -14.0 LUFS, peaks -1.9 to -2.1 dBFS, covers true;
+  11.7 / 11.3, 12.3 / 12.1, 12.5 / 12.5 MB. QA sheets and all six covers looked at in both languages (the right picture
+  under every beat, no overlaps). Whisper small on the English mixes (report.json `mix_word_errors`): toothpaste 2/204
+  ("we are" heard "we're"), plugpin 2/206 ("waits" heard "weights", "World War Two" written "II"), sidemirror 2/201
+  ("beeping" heard "beep bin"): none is a defect of the voice.
+- Pages: media/ is 1,197,212,617 bytes (1.20 GB) with 136-138 (1.1 GB after retiring 118-120). The Pages run on f13cb9f6 (the
+  collect commit; run 46969339061, build 20:59-21:03Z, deploy 21:03-21:04Z) succeeded, so the site carries 136-138 (a second
+  run on f13cb9f6, 46969335587, was cancelled by it: collect POSTs a Pages build AND its push starts one). The posts commit
+  f00985bd started another (46970479781). Next retirement: 121-123, once their Studio uploads are in youtube/ledger.json
+  (121 is in it: check 122 and 123 first).
+- Posts (f00985bd, pushed 21:05:14Z WITH [skip ci], after the Pages run on f13cb9f6 had succeeded; state/buffer-quota.json
+  read first: English 2, Arabic 0, seen 21:39Z Dec 1, resets Dec 10 06:32:59Z / 08:15:09Z): posts/ep136-toothpaste.yml,
+  ep137-plugpin.yml, ep138-sidemirror.yml, each `date: 2026-12-04`,
+  `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`, `studio: 1`; EN at 14:00Z / 16:30Z / 19:00Z Dec 4, AR
+  at.default 08:00Z / 11:00Z / 14:00Z, at.tiktok 08:30Z / 11:30Z / 14:30Z; titles "Why Don't Striped Toothpaste Colors Mix?
+  🪥", "Why Is One Pin on a Plug Longer? 🔌", "Why Does Your Side Mirror Shrink the Road? 🚗"; `next:` toothpaste -> plug ->
+  mirror -> "the little switch on a ceiling fan 🌀" (139); capcheck3.py: BAD 0 on all 18 captions; no other post file uses
+  these slots (scanned posts/*.yml for Dec 4-5; every `at:` turned back into PT once more before the push).
+  RESULT: no posting run started (the push carried [skip ci]: the Actions list shows only the Pages run 46970479781 on
+  f00985bd) and no state/ep136-138.json exists, so the English Instagram + TikTok of 136-138 are NOT on Buffer, like
+  131-135 (state/ep131-132.json have no targets, 133-135 have no state files); Arabic Instagram + TikTok and every YouTube
+  target stay on hold (`studio: 1`: the main chat uploads 136-138 in Studio); English 2 / Arabic 0 unchanged (nothing read,
+  nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-138 (nor 139 on, nor the show's sm11) before
+  Dec 10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/
+  and posts/); he is told first in the message. (2) 131-138 do NOT have en.instagram / en.tiktok on hold, so post.py would
+  try them on any posting run: with 2 requests left a run only spends them on channel reads, and once a queue place is free
+  it would try 131, get "allowance used up" and count one of its 3 tries. If a posting run is expected before Dec 10, put
+  en.instagram and en.tiktok of 131-138 on hold first. (3) THE EVENING RUN OF DEC 2 (139-141) finds English at 2 as well:
+  push its posts with [skip ci], dispatch nothing, say so first in the owner message. (4) When English requests are back:
+  move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so
+  several posts would go out together and the `next:` chain would be out of order).
+- THE HANDOFF DOC IN THE PROJECT IS BIG AND GUARDED: `project_read` of claude/build-it-series-handoff.md returns all of it
+  inline (about 265 KB, roughly 70K tokens) and saves no file, and `project_write` (even with `local_path`) is REFUSED
+  unless a `project_read` of the current text is in THIS conversation: a compaction drops it. So: make the entry first
+  (the text is in the session transcript JSONL, or the previous `project_read`), do the doc LAST after the owner message,
+  and read + write back to back. The doc keeps the newest entry on top, right under the "## Daily production log" line,
+  and its title line carries an "updated" stamp.
