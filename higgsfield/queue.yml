@@ -25,13 +25,13 @@
 #    machine is LINEUP 63, taken; the electric toothbrush, autocorrect, ZIP files, screen refresh rate and the recommendation
 #    algorithm at 19:07). All five everyday topics that were at zero (grep 17:53 PT) are now in ideas.md, and QWERTY, the
 #    pedometer with "10,000 steps", a bar of soap and the hourglass went in at 20:05; the car key fob (rolling code,
-#    KeeLoq), the ambulance siren (Doppler), phone portrait mode and the catalytic converter at 21:06. Four topics that
+#    KeeLoq), the ambulance siren (Doppler), phone portrait mode and the catalytic converter at 21:06; the speedometer,
+#    emoji, space heater, speed bump, electricity meter, odometer, electric blanket and spirit level at 22:02. Four topics that
 #    looked new at 21:00 were already in ideas.md under other words (plane food as "bland on a plane", ears popping as the
 #    pressurized cabin, vanishing spray, the striped pitch): grep two or three phrasings before calling a topic new. Still
-#    at zero in ideas.md, LINEUP.md and episodes.yml (grep 21:01 PT; the first ones appear only in the zero-hit lists at
-#    ideas.md lines 14184 and 14365): parking sensor and reversing camera, smart meter, electric blanket, space heater,
-#    doorbell, smart lock, speed bump, fuel gauge and odometer, water cooler, ice maker, Unicode, the spirit level, the
-#    smart speaker; grep again before picking one.
+#    at zero in ideas.md, LINEUP.md and episodes.yml (grep 21:55 PT; they appear only in the zero-hit lists at ideas.md
+#    lines 14184 and 14365): parking sensor and reversing camera, doorbell, smart lock, fuel gauge, water cooler, ice maker,
+#    the smart speaker (wake word); grep again before picking one.
 # 6) Research helpers return only about the first 40,000 characters of a long Wikipedia page word for word and the rest as
 #    a summary: quote the first part, mark anything else [S], say so in the entry (ideas.md, Dec 1 17:00 entry).
 # 7) TikTok's AI label (ideas.md, Dec 1 20:05 entry): "realistic" is defined only in the March 2023 copy of the Community
@@ -43,14 +43,20 @@
 # 8) Year-end recaps (ideas.md, Dec 1 19:07 entry): YouTube Recap 2026 started Dec 1 (YouTube's own help page,
 #    support.google.com/youtube/answer/16723638: 189 regions, 17 languages including Arabic, Shorts count, creators cannot
 #    see a viewer's Recap; the "top-fan badge" and "13 cards" are only in two news pages, so promise no badge). Spotify
-#    Wrapped 2026 has no confirmed date (LBC and Official Charts guess Wed Dec 2; Spotify has said nothing). Year on TikTok
-#    and Year in Search 2026 are not live yet.
+#    Wrapped 2026 has no confirmed date (LBC and Official Charts guess Wed Dec 2; one writer says Spotify posted a teaser and a
+#    refreshed landing page on Nov 30, ideas.md 22:02 entry, unverified; no date from Spotify itself). Year on TikTok,
+#    Year in Search 2026 and Pinterest Predicts 2027 were not live in searches of Dec 1 about 21:50 PT.
 #    OpenAI's image-model API retirements (gpt-image-1.5 and two more shut Dec 1; gpt-image-2 on Feb 10 2027) do not touch
 #    this repo; GPT Image 2.6 Sunburst/Flare is OpenAI's named replacement and our unlimited still model.
-# 9) Not tried yet (ideas.md, Dec 1 21:06 entry): Wikipedia's weekly Top 25 Report as a free list of what people look up
-#    (read "Category:Wikipedia Top 25 Reports in 2026" for the latest week's exact title, search that title, then read
-#    the week). Science-video studies: only the Aiger et al. paper (ideas.md line 17) has data; the digest pages
-#    (SciCommBites) disagree with it, so use PsyPost or the paper.
+# 9) Science-video studies: only the Aiger et al. paper (ideas.md line 17) has data; the digest pages (SciCommBites)
+#    disagree with it, so use PsyPost or the paper. Wikipedia's weekly Top 25 Report is CLOSED for the helpers (ideas.md,
+#    Dec 1 22:02 entry): the main page came back as a Jan 2015 report and the category, "2026 Top 50 Report/daily" and
+#    "Number-one articles" addresses returned url_not_found; reopen only if a search returns a late-2026 weekly address.
+# 10) Dec 1 22:02 entry: Ideogram has no free credits for new accounts (its docs: accounts made after Nov 26 2026 03:30 UTC
+#    get none unless they hold a creator badge), so leave it out of free-picture lists; the US Copyright Office pages
+#    (Jan 29 2025) say protection needs human expression "but not the mere provision of prompts" and say nothing on
+#    commercial use or copying; a timed candidate is a "year
+#    in music" build for Wrapped week, sourced from four Spotify pages (needs a swap with a LINEUP slot, not a new queue job).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

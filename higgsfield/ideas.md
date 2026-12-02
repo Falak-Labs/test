@@ -16591,3 +16591,321 @@ LINEUP.md and episodes.yml (grep 21:01 PT; the items before Unicode appear only 
 doorbell, smart lock, speed bump, fuel gauge and odometer, water cooler, ice maker, Unicode, the spirit level and the
 smart speaker (each only in a zero-list line), and encryption (one passing mention). Grep two phrasings of a topic
 before picking it.
+
+## 2026-12-01 22:02 PT (hourly runner, cloud run)
+
+New only (15 web-fetch helper reports on this run's own search results: 38 pages tried, 32 read, two of them only in part:
+Wikipedia's Emoji (the first 39,956 of 134,756 characters word for word, the rest a summary, marked [S]) and Electricity
+meter (the first 39,944 of 72,875, same rule); not read: GB News and News24 (client_error), Trusted Reviews (robots
+unreachable), and Wikipedia's Top 25 category page, its "2026 Top 50 Report/daily" page and its "Number-one articles" page
+(all url_not_found, not retried); the Top 25 main page loaded but held a Jan 18-24 2015 report, and the Speed_table address
+returned the Speed bump article text; 24 searches, four of them extended, none refused). No Chrome tools again (the
+191st run: ToolSearch by the eight exact Claude in Chrome names, by "tabs_context_mcp tabs_create_mcp chrome browser", by
+"enable__mcp__claude-in-chrome" and by "remote-devices Claude_Browser browser_repl built-in browser" found none); nothing
+generated; read-only Higgsfield calls: balance 12.49 credits (plan plus, unchanged) and show_generations (all states, six
+newest: nothing generating; the six are the scary chat's Al Qasimi Palace pictures of Dec 1 about 13:50 PT, ledger line 293).
+Dropped because already here: the Higgsfield pages the search returned (blog pages cited above, creatify's "Is Higgsfield
+free?" at line 4154 and the Notion "20 Top Models" guide at lines 8308 and 11513: nothing new for free video), Instagram's 90-minute "Features" (line 2681), kineclip and Metricool, the Techloy "Dec 2" guess (lines 2179, 5484),
+string lights with the shunt (line 1370), the hand warmer (LINEUP 96; lines 689-870) and Perchance (line 10766). Grep before
+calling anything new: emoji, odometer, "electricity meter", "speed hump", "spirit level" and "traffic calming" had no hit
+except the zero-hit lists (lines 14184, 14365 and the 21:06 entry's last paragraph).
+
+Trends and platform changes (new only)
+
+- Spotify Wrapped 2026: still no date from Spotify itself. Only one of four pages loaded: That Eric Alper (Dec 1 2026,
+  published 16:41 UTC; an opinion piece, not a Spotify statement) says "On November 30, Spotify released a teaser announcing
+  that this year's recap was coming soon, complete with a refreshed Wrapped landing page" (the writer's account: no link and
+  no Spotify quote), "The company has yet to confirm an exact release date", and "Wednesday, December 2, is the most likely
+  date" (his guess from the recent schedule). Past launch days as that writer gives them, not checked against Spotify: 2022
+  Nov 30, 2023 Nov 29, 2024 Dec 4, 2025 Dec 3. Seen only as search-result titles (the pages did not load): GB News, "Will
+  Spotify Wrapped 2026 release today, as streamer promises end-of-year recap 'drops soon'", and News24 (Australia), "expected
+  to drop this week as streaming giant teases annual listening recap". Use: expect it Dec 2-4; a recap-themed build has to go
+  out that week (see "Timed candidate" below). Spotify's own newsroom was not among the pages read.
+  [That Eric Alper, Dec 1 2026](https://www.thatericalper.com/2026/12/01/is-spotify-wrapped-2026-out-yet-heres-when-its-coming-and-why-everyone-loves-it/)
+
+- Not live yet (searched Dec 1, about 21:50 PT): Pinterest Predicts 2027 (every result is the 2026 edition) and Google's Year
+  in Search 2026 (every result is the 2025 edition; TechCrunch's 2025 story carries 2025/12/04 in its address, so last year's
+  came on Dec 4: from the address only, the page was not read). Year on TikTok 2026 was not searched.
+
+- Free picture tools, what changed (three roundups read whole: FindSkill, "10 Tools Ranked", published Mar 12 2026 with notes
+  re-checked Nov 9, Nov 23 and Nov 30; PixMind, a vendor page, Jul 18 and Aug 15; Rangy, a vendor page, May 15; only
+  FindSkill's notes are recent). NEW: Ideogram has no free plan for a new account. Ideogram's own docs (available plans page; it
+  says "Prices were last verified on October 15, 2026" but also cites Nov 15 and Nov 26): "New accounts without a creator badge
+  start with zero free credits, regardless of sign-in method." and "accounts created before November 26, 2026 at 03:30 UTC keep
+  30 credits a week if they were already eligible." Creator badges (Leading, Top, Elite) get 250, 500 and 1,250 weekly credits.
+  Pricingsaas (a price tracker, week of Oct 12-19): "The Free plan ($0) column in the comparison table was replaced by a new
+  Pay as you go plan at 1¢ per credit"; docs: "One credit is one US cent of list price"; Plus $20 a month ($15 a year), Pro $60
+  ($42), Team $30 ($20) a user, with 2,400, 7,500 and 3,600 credits a month; "Generations using pay-as-you-go credits, weekly
+  free credits or legacy Basic are public." None of the three pages speaks of commercial use, so PixMind (Aug) and Rangy (May:
+  "explicit commercial use rights even on the free plan") are out of date for a new account.
+  More from the roundups: Bing Image Creator has three limits in three pages (PixMind "15 boosts per week", FindSkill's Nov 9
+  note "15 fast/day, then up to 200 prompts/day", Rangy "effectively unlimited") and FindSkill says it runs MAI-Image models
+  where Rangy says DALL-E 3; Nano Banana Pro: FindSkill (Nov 9) says free Google accounts get Nano Banana 2 and Pro is for paid
+  Google AI plans in the Gemini app, PixMind (Aug) says "~4 to 70 images per day" (its dagger marks an estimate); Imagen 4 shut
+  down in the Gemini API on Aug 17 2026 (PixMind, FindSkill); Adobe Firefly's free credits were cut from 500 to 25 a month in
+  June 2025 (PixMind) against FindSkill's "Free daily generations (not published)"; self-hosted Flux Schnell is "Yes (Apache
+  2.0)" (Rangy) but FLUX.2 [dev] "Outputs can be used commercially; using the weights commercially needs a license from Black
+  Forest Labs" (FindSkill); DeepAI "Unlimited (low resolution)", sometimes watermarked (PixMind); Raphael AI's image site
+  "Unlimited (watermarked)" and "free images are watermarked and for personal, non-commercial use" (FindSkill); Meta AI Imagine
+  "Unlimited (US only)" with visible and invisible watermarks (PixMind). Our rule stands: Higgsfield's unlimited pictures (GPT
+  Image 2.6, Nano Banana Pro, Seedream 5.0 Pro) run to Jan 13 2027 and none of these beats them; the roundups disagree on most
+  rows, so read a tool's own terms before using its picture on a monetised channel.
+  [Ideogram docs, plans](https://docs.ideogram.ai/plans-and-pricing/available-plans),
+  [Pricingsaas, 2026W43](https://pricingsaas.com/companies/ideogram/diffs/2026W43),
+  [FindSkill](https://findskill.ai/blog/best-free-ai-image-generators/),
+  [PixMind](https://www.pixmind.io/posts/best-free-ai-image-generator-2026),
+  [Rangy](https://rangy.ai/blog/best-free-ai-image-generator/)
+
+- US Copyright Office, checked at the source (FindSkill cites it; two pages read whole: NewsNet issue 1060 of Jan 29 2025 and
+  the Library of Congress blog post of Feb 6 2025 on Part 2, "Copyrightability"): protection needs human expression, "but not
+  the mere provision of prompts"; outputs are protected "only where a human author has determined sufficient expressive
+  elements"; "a human makes creative arrangements or modifications of the output" counts; using AI "to assist in the process of
+  creation" does not bar protection. NOT in either page: whether purely AI pictures may be copied, and whether using AI pictures
+  commercially or on a monetised channel is allowed (the report is about protection and registration, not use). Our reading, not
+  legal advice: a picture a generator makes alone is not ours to protect, while the title text, layout and edits we add are;
+  the generator's own terms (Higgsfield's, not read here) decide commercial use. The Office says a later part "will address the
+  legal implications of training AI models on copyrighted works".
+  [Copyright Office NewsNet 1060](https://copyright.gov/newsnet/2025/1060.html),
+  [Library of Congress blog, Feb 6 2025](https://blogs.loc.gov/copyright/2025/02/inside-the-copyright-offices-report-copyright-and-artificial-intelligence-part-2-copyrightability/)
+
+- Wikipedia's weekly Top 25 Report (open item of QUICKSTART point 9): closed for the helpers. The main page came back as the
+  Jan 18-24 2015 report; the category page, "2026 Top 50 Report/daily" and "Number-one articles" returned url_not_found.
+  The 2015 text says its counts leave out the Wikipedia main page and non-article pages and drop articles with almost no
+  mobile views (2% or less) or almost only mobile views (95% or more) as likely automated. Reopen only if a search returns a
+  weekly address dated late 2026.
+
+Timed candidate: Wrapped week (not in LINEUP; a production run may swap it in or skip it)
+
+- "How does a music app build your whole year?" Four Spotify pages read whole (Tyson Singer's interview, newsroom, Feb 18 2020;
+  the engineering post "Spotify Unwrapped: How we brought you a decade of data", Feb 18 2020; the engineering post "Inside the
+  Archive: The Tech Behind Your 2025 Wrapped Highlights", Mar 12 2026; InfoQ's Apr 8 2026 news piece). 2019: "this year the power
+  required to deliver Wrapped to all of our users clocked in at 844 years of processing time"; "monthly active users (MAU), of
+  which we have over 248 million" (the interview says "more than 200 million users": they disagree); "Having one row per user in
+  Bigtable and storing the output from different data story jobs to that same row"; yearly jobs were computed separately and the
+  decade list was built by combining the yearly outputs; "while spending 25% less overall for processing" than 2018; "we ran the
+  largest set of Cloud Dataflow jobs for a single campaign" (2018: "our largest Dataflow job ever run on GCP to date"). 2025
+  highlights ("Archive"): "Around 350 million eligible users, each getting up to five reports, totaling roughly 1.4 billion
+  reports"; "we narrowed hundreds of millions of listening events down to up to five standout days per user"; "For four days
+  straight, the generation engine ran without pause!"; "all pre-generated before Wrapped launch day"; "There's no gradual
+  rollout"; "We pre-scaled compute pods and database node capacity hours before launch"; load tests "warmed connection pools
+  and caches"; "thousands of requests per second for days, under strict latency constraints"; one bug named: "a subtle
+  timezone bug in the upstream data pipeline occasionally surfaced the wrong top discovery day" (and a hypothetical, "even a
+  0.1% failure rate would translate to millions of 'broken' stories"). Privacy (InfoQ, paraphrasing Spotify's policy):
+  "technical and organizational safeguards, including pseudonymization, encryption"; users can request erasure of certain data
+  and "enable a private session". NOT on any of the four pages: the fields logged per play, what counts as a play (seconds),
+  why the data stops in the autumn, a CDN; Scio, Beam and BigQuery are named nowhere (only Dataflow, Bigtable and GCP). Marketing
+  lines with no number: "without skipping a beat", "When real traffic arrived, nothing was cold".
+  Ours, untested: cover "How does an app know your whole year?"; hook "It finished your year weeks ago."; break 1 a year of
+  plays is billions of lines and nobody can add them up while you wait; fix 1 count it ahead of time in batches on rented
+  computers (844 years of processing time in 2019, spread over many machines); break 2 every listener at once; fix 2 one row
+  per person that every job writes into; break 3 launch minute: everyone taps together; fix 3 everything made before launch,
+  servers scaled hours ahead, no gradual rollout; break 4 a timezone bug picks the wrong day for some; fix 4 checks that catch
+  what slips through; the real thing: the 2025 highlights numbers; tag: your top song was the one you played asleep. No logo
+  in any shot: say "a music app" on screen. Needs the owner's nod only if it displaces a LINEUP slot.
+  [Singer interview](https://newsroom.spotify.com/2020-02-18/unwrapping-wrapped-2019-spotify-vp-of-engineering-tyson-singer-explains/),
+  [Spotify Unwrapped](https://engineering.atspotify.com/2020/2/spotify-unwrapped-how-we-brought-you-a-decade-of-data),
+  [Inside the Archive](https://engineering.atspotify.com/2026/3/inside-the-archive-2025-wrapped),
+  [InfoQ](https://www.infoq.com/news/2026/04/spotify-wrapped-privacy)
+
+Everyday builds, seven with a first sourced seed and one thin (Wikipedia, every page read whole except where marked; best
+first for a video: speedometer, emoji, space heater, speed bump, electricity meter, odometer, electric blanket, spirit level)
+
+- Speedometer, "Why does your speedometer read a little high on purpose?" (Wikipedia Speedometer, 26,500 characters): "The
+  electric speedometer was invented by the Croat Josip Belušić in 1888 and was originally called a velocimeter" (he showed it
+  at the 1889 Exposition Universelle; the page also prints "Giuseppe Bellussich"); "German inventor Otto Schultze patented his
+  version (which, like Belušić's, ran on eddy currents) on 7 October 1902" (spelled Schultze); "Charles Babbage is credited with
+  creating an early type of a speedometer, which was usually fitted to locomotives". Magnetic type: "A small permanent magnet
+  affixed to the speedometer cable interacts with a small aluminium cup" (the "speedcup"), "The pointer shaft is held toward
+  zero by a fine torsion spring", the cable is driven "by gearing linked to the vehicle's transmission". Electronic: "a rotation
+  sensor mounted in the transmission delivers a series of electronic pulses". The rule (EU bullets, "similar to the UNECE
+  regulation"; the 110% + 4 figure is not printed as Regulation 39's own text): "The indicated speed must never be less than
+  the actual speed." and "must not be more than 110 percent of the true speed plus 4 km/h (2.5 mph) at specified test speeds";
+  for mass-produced cars the limit rises to "110 percent plus 6 km/h (3.7 mph)"; UK 110% plus 6.25 mph; US commercial vehicles
+  "a maximum 5 mph error at a speed of 50 mph". Tyre example on the page: 100 km/h reads about 106.7 km/h ("6.7% higher"). The
+  page gives no year when speedometers became compulsory ("standard equipment from about 1910 onwards"). Avoid: [citation
+  needed] on "tolerances of some ±10%", and on "calibrate speedometers to read high ... to ensure they are not liable" (the
+  reason for reading high is unsourced); the NHTSA 1979/1982 paragraph cites a PDF titled "Child Restraint Law Adopted in
+  Virginia". Ours: hook "Your car may legally say you are faster than you are. It may never say slower."; break 1 you cannot
+  feel speed; fix 1 a magnet on a spinning cable drags an aluminium cup against a spring (eddy currents); break 2 a different
+  tyre size changes the wheel's turns per kilometre; fix 2 a sensor counting pulses; break 3 a reading that is too low gets
+  you a ticket; fix 3 the rule: never low, up to 10% plus a few km/h high; the real thing: Belušić 1888; tag: the GPS app
+  saying 98 while the car says 100.
+  [Wikipedia, Speedometer](https://en.wikipedia.org/wiki/Speedometer)
+
+- Emoji, "How does a smiley get from my phone to yours?" (Wikipedia Emoji, first 39,956 of 134,756 characters, and Shigetaka
+  Kurita, whole): "The more well-known DoCoMo emoji set was created by Shigetaka Kurita in 1999 for NTT DoCoMo's i-mode";
+  "He designed a set of 176 pictograms using a grid of 12x12 pixels"; "The word emoji comes from Japanese e (絵; 'picture') +
+  moji (文字; 'character')" and "the resemblance to the English words emotion and emoticon is purely coincidental". Into
+  Unicode: Mark Davis, Kat Momoi and Markus Scherer "began petitioning the Unicode Technical Committee (UTC)"; "Unicode accepted
+  the proposal in 2010"; "agreed on a set of 722 emoji as the standard set. This would be released in October 2010 in Unicode
+  6.0." What travels: "it is normally encoded in a non-graphical manner during the transmission", so each phone draws its own
+  picture ("the calendar emoji on Apple products always shows July 17"). Skin tones: "This introduced the mechanism of skin
+  tone indicators" (Emoji 1.0, June 2015); joined pictures: "the use of the zero-width joiner to indicate that a sequence of
+  emoji could be shown as a single equivalent grapheme". "In 2016, the original set of 176 emojis was added to the collection
+  of the Museum of Modern Art (MoMA)". Count: "As of July 2017, there were 2,666 Unicode emoji listed" ([S] only: Unicode
+  18.0 "specifies 3,972 emoji", dated "(2026)": check before use). Approval is the Unicode Emoji Subcommittee; in 2022 the
+  Consortium "decided to stop accepting proposals for flag emoji". Care: "first emoji" is disputed: the Emoji page says the
+  first sets "are a matter of contention due to differing definitions and poor early documentation" and names SoftBank's 1997
+  set and Sharp's 1988 PA-8500 as earlier, and the Kurita page says "Many refer to him as the creator of the emoji, a claim
+  that has been corrected and clarified in recent years": say "made the best-known first set". The helper's summary wrongly
+  said the Emoji page does not name Kurita (it does). Ours: hook "What you send is not a picture. It is a number."; break 1 a
+  tiny message can carry only text; fix 1 Kurita's 176 pictures on a 12 by 12 grid; break 2 every company had its own set, so a
+  smiley between networks was a blank box; fix 2 Unicode gives each one a number (722 in 2010); break 3 the same number looks
+  different on each phone; fix 3 shared meaning, own artwork; break 4 skin tones and families would need thousands of numbers;
+  fix 4 modifiers and the zero-width joiner glue pieces; the real thing: MoMA 2016.
+  [Wikipedia, Emoji](https://en.wikipedia.org/wiki/Emoji), [Shigetaka Kurita](https://en.wikipedia.org/wiki/Shigetaka_Kurita)
+
+- Space heater and extension cord, "Why can a small heater melt a cord?" (Wikipedia Space heater, Extension cord, Thermal
+  cutoff, all whole): "Electric space heaters convert electricity into heat through the process of Joule heating."; "virtually
+  100% energy efficient, as they convert 100% of electricity into heat energy" (halogen radiant units "convert up to 86 percent
+  of their input power to radiant energy": the radiant share only); oil heaters "transfer heat by convection and radiation" and
+  "take longer to heat up". Safety parts: New York City law asks for "a thermostat and a feature to automatically shut off if
+  the heater tips over or overheats" (the only tip-over line, a city rule); "A thermal cutoff is an electrical safety device
+  (either a thermal fuse or thermal switch) that interrupts electric current when heated to a specific temperature"; a thermal
+  fuse is "a single-use device that cannot be reset" built on "a small meltable pellet that holds down a spring. When the pellet
+  melts, the spring is released, separating the contacts and breaking the circuit". Cords: "the more power needed by the
+  appliance, the thicker the cord needs to be"; the US code "prohibits the use of extension cords in a 20 A circuit unless they
+  are of 16 AWG or larger"; a coiled reel traps heat ("leading to the fire or shock"); "Overloading can cause an extension
+  cord to heat up to the point that its insulation either melts or carbonizes"; the page's list says to plug heaters "directly
+  into a wall outlet and not an extension cord or relocatable power tap, as they can overheat and cause fires" (cites CPSC,
+  2025). Numbers: "About 25,000 fires are caused by space heaters in the United States each year, resulting in about 300
+  deaths" and "Roughly 6,000 hospital emergency department visits annually" (US Department of Energy, "Portable Heaters",
+  retrieved 2017; no year on the figures: old). The pages give NO heater wattage or amps (only 120 V in the US and about 230 V
+  in Europe with "lower current"): at 120 V a 1,500 W heater draws 12.5 A (our arithmetic, power over voltage; find a source
+  for the 1,500 W). Avoid: the NEC outlet-spacing line and "a large proportion of structure fires are caused by extension
+  cords" (no figure, a studylib source); the ESFI cord advice (dead link); "No one type of heater is safer than any other
+  type" against "The risk is sometimes less with oil-filled heaters". Ours: hook "A small heater can pull more current than
+  a thin cord was built for."; break 1 the element is just a wire that gets hot (Joule heating); fix 1 a thermostat; break 2 a
+  heater that tips over keeps heating the floor; fix 2 a switch that cuts power when it tips; break 3 the plug-in cord is
+  thinner than the heater needs; fix 3 plug straight into the wall, or a thicker cord; break 4 a thermostat can fail stuck on;
+  fix 4 a thermal fuse, a pellet that melts and lets a spring open the circuit; the real thing: the US figures above, dated.
+  [Wikipedia, Space heater](https://en.wikipedia.org/wiki/Space_heater), [Extension cord](https://en.wikipedia.org/wiki/Extension_cord),
+  [Thermal cutoff](https://en.wikipedia.org/wiki/Thermal_cutoff)
+
+- Speed bump, "Is there a speed bump that only hurts speeders?" (Wikipedia Speed bump, 32,207 characters, Traffic calming,
+  Actibump): the 1906 Chatham, New Jersey report in the New York Times of raised crosswalks 5 in (13 cm): "Chatham is the first
+  place to put it in practice" (the page: "what might be considered speed bumps"; the text says June 7, the reference
+  1906-03-07); physicist Arthur Compton "invented what he called 'traffic control bumps'", "the basic design for the speed
+  hump, in 1953" (Washington University in St. Louis); "the first speed bump in Europe was built in 1970 in the city of Delft".
+  Sizes: a bump's "heights typically ranging between 8 and 10 centimetres", about 0.3 m long; humps "a traverse distance of
+  about 3.7 to 4.3 m (12 to 14 ft)" (the intro says 3.0 to 4.3); cushions are "several small speed humps installed across
+  the width of the road with spaces between them" (wide fire-engine axles straddle them); tables are "long enough for the
+  entire wheelbase of a passenger car to rest on top", 32-48 km/h on 7 m tables. Why: the height change "forces the motorist
+  to slow down in order to maintain an acceptable level of comfort"; a narrow bump lets cars pass "at high speed with only mild
+  disturbance"; "speed bumps generally slow cars to 10-15 km/h (5-10 mph), humps slow cars to 25-30 km/h (15-20 mph)"; FHWA,
+  five field studies of 51 humps: "measured crash reductions between 33 and 48 percent". Cost: "Response time is slowed by 3-5
+  seconds per hump for fire trucks and fire engines"; ambulances with patients up to 10 seconds (ITE). Actibump (Edeva AB,
+  Sweden): "creates a slight depression in the road surface only for those exceeding the speed limit"; in Linkoping, Uppsala,
+  Vasteras, Helsingborg, Malmo and on the Oresund Bridge; designed for 5-60 km/h; about 50,000 euros per two-lane road (the
+  Actibump page, Edeva-linked). The two pages disagree on the mechanism: the Speed bump page says a platform "lowered a few
+  centimeters when a speeding vehicle approaches" and radar, the Actibump page names neither. Avoid: "braking was poor by
+  modern standards" ([citation needed]) and the Chatham crew details (no citation); the London Ambulance "up to 500 avoidable
+  deaths" (its source later denied it); the speed-table 45% (8 sites) and wombat 63% (a newspaper). Ours: hook "This road is
+  flat, unless you speed."; break 1 a sign does not slow anyone; fix 1 make speeding uncomfortable (Chatham 1906); break 2 a
+  narrow bump is easy at speed; fix 2 a longer hump (Compton 1953); break 3 fire engines lose 3-5 seconds each; fix 3 cushions
+  they straddle; break 4 slow drivers get jolted too; fix 4 Actibump, a plate that dips only for speeders (say "reported").
+  [Wikipedia, Speed bump](https://en.wikipedia.org/wiki/Speed_bump), [Traffic calming](https://en.wikipedia.org/wiki/Traffic_calming),
+  [Actibump](https://en.wikipedia.org/wiki/Actibump)
+
+- Electricity meter, "How does the meter on your wall know what you used?" (Wikipedia Electricity meter, first 39,944 of 72,875
+  characters, and Oliver B. Shallenberger, whole): Edison "developed an electrochemical metering system, which used an
+  electrolytic cell to totalise current consumption" (no year; Shallenberger's page: a "per lamp" surcharge from 1882, then
+  "a meter that used electrolytic jars"); Shallenberger's story: "One day when he was experimenting on a new type of lamp a
+  spring fell off and landed inside the lamp", he saw it turn in the field and built an AC ampere-hour meter, patent US449003;
+  Ganz (Bláthy), 1889: "the first induction kilowatt-hour meter was already marketed by the factory at the end of the same
+  year". The disc: "a non-magnetic, but electrically conductive, metal disc" (the page does not say aluminium) pushed by two
+  coils like "a two-phase linear induction motor", "a force ... in proportion to the product of the instantaneous current and
+  instantaneous voltage"; "A permanent magnet acts as an eddy current brake, exerting an opposing force proportional to the
+  speed of rotation of the disc", so "the disc rotating at a speed proportional to the power"; "The disc drives a register
+  mechanism which counts revolutions, much like the odometer in a car"; Kh "The value 7.2 is commonly seen", and the page's
+  example of 7.2 and 14.4 s per revolution gives 1800 W (checked here: 7.2 Wh x 3600 / 14.4 s = 1800 W); a kilowatt-hour is
+  "3,600,000 joules". Smart meters: "The metering engine is given the voltage and current inputs and has a voltage reference",
+  above about 200 A "current transformers are used", data goes by "Zigbee, Wi-Fi, telephone lines or over the power lines
+  themselves", prices can differ "based on the time of day and the season"; "Two standards govern meter accuracy, ANSI C12.20
+  for North America and IEC 62053" ([S]: UK meters may under-read 3.5% or over-read 2.5%). The pages disagree: Shallenberger
+  "led to the invention in 1888" (his page) against "In 1894 Oliver Shallenberger ... applied the induction principle" (the
+  meter page); "watt-hour" against "ampere-hour"; the meter page says he fell ill and could not refine a large heavy design,
+  his page says he refined it (over 40 pounds, a 12-pound version after his death). Avoid ([citation needed]): billing by
+  lamps or motors in the 1880s, time-switch tampering, prepayment and coin-meter theft; "first successful" AC meter rests on
+  one caption. Ours: hook "A spring fell into a lamp and gave us the electricity meter." (the page's story); break 1 billing by
+  lamp count; fix 1 a jar that plates metal as current flows (Edison); break 2 that does not suit AC; fix 2 an induction disc;
+  break 3 how does a disc count watts; fix 3 coils push it, a magnet brakes it, so speed follows power; break 4 someone has to
+  walk to read it; fix 4 a smart meter that reports by radio, phone network or the power line.
+  [Wikipedia, Electricity meter](https://en.wikipedia.org/wiki/Electricity_meter),
+  [Oliver B. Shallenberger](https://en.wikipedia.org/wiki/Oliver_B._Shallenberger)
+
+- Odometer, "How does your car know how far it has gone?" (Wikipedia Odometer, 33,875 characters, and Roadometer (odometer),
+  whole): Vitruvius, 1st century BC: "For each revolution a pin on the axle engaged a 400-tooth cogwheel thus turning it one
+  complete revolution per mile"; wheels 4 Roman feet across turning 400 times a Roman mile (the helper's paraphrase); "The distance traveled would thus
+  be given simply by counting the number of pebbles" (pebbles dropped into a box; the page does not say how far one pebble
+  meant; "Whether this instrument was ever built at the time is disputed"). Hero's Dioptra, chapter 34; Chinese carts of the
+  Han dynasty, "possibly by ... Zhang Heng (78 AD - 139 AD)", a drum struck each li and a bell each ten li (3rd-century
+  texts); Pascal 1645, gears of 10 teeth ("Though not an odometer"); Franklin "built a prototype odometer in 1775 that he
+  attached to his carriage to help measure the mileage of postal routes"; Felber 1881, an electrical contact every 100 metres;
+  Veeder's cyclometer 1895 (bicycles, a flexible cable); Roadometer 1847: "Three hundred and sixty revolutions of the wagon
+  wheel equaled one mile" (technical facts only, as the helper was asked). Modern: "new cars sold today use digital odometers
+  that store the mileage in the vehicle's engine control unit" (its citation points to a Telegraph article on clocking:
+  check); the count is "the number of wheel rotations times the tire circumference" and "It is common for odometers to be off
+  by several percent"; fraud is "clocking" in the UK and "busting miles" in the US, and Irish research found "20% of vehicles
+  imported to Ireland from Great Britain" had altered mileage; a trip meter "is reset at any point in a journey" (mechanical
+  ones top out at 999.9). NOT on the pages: the cable and gear ratio of a car odometer, wheel-speed sensors, any legal
+  tolerance. The pages disagree: the Odometer page says the roadometer "used two gears", the Roadometer page describes three
+  (60-, 40- and 4-tooth) and adds Appleton Harmon, and says the machine shown as Clayton's was built in 1876 by Thomas G. Lowe;
+  the Odometer page also says "Odometers were first developed in the 1600s". Avoid: "mileometer or milometer" ([dubious]) and
+  the Antikythera and "Luoxia Hong" lines (speculation). Ours: hook "The Romans counted every mile with a bucket of pebbles.";
+  break 1 pacing a road is slow and wrong; fix 1 count wheel turns (a known wheel, a known turn count); break 2 counting by
+  hand; fix 2 gears that carry to the next digit (Pascal's 10-tooth gears); break 3 tyre size changes the answer; fix 3
+  accept "off by several percent" or correct for it; break 4 people wind it back; fix 4 a digital count kept in the engine
+  computer; the real thing: Franklin's postal-route carriage, 1775.
+  [Wikipedia, Odometer](https://en.wikipedia.org/wiki/Odometer),
+  [Roadometer (odometer)](https://en.wikipedia.org/wiki/Roadometer_(odometer))
+
+- Electric blanket, "How does a blanket heat you all night without starting a fire?" (Wikipedia Electric blanket, 17,200
+  characters, and Bed warmer, 5,694, both whole; neither page says who invented it or when): the warming pan: "The pan would
+  be filled with embers and placed under the covers of a bed" (mid-17th to early 20th century); "In the early 20th century,
+  electric blankets began to replace the bed warmer." Build: "an insulated wire or heating element inserted into a fabric that
+  heats when it is plugged in"; the sensing wire has a glass-fibre or polyester core, heating-alloy wire around it, a
+  heat-sensitive layer, a copper signal wire and a resin coat, and above a set temperature the heat-sensitive layer "changed
+  from an insulator to a good conductor" and the blanket is disconnected; heat is set "by pulsing current at different
+  intervals"; about 8-9 overheat thermostats in series plus a controller; "usually use between 15 and 115 watts"; some run
+  on "relatively low voltage (12 to 24 volts)" and car ones "tend to shut off automatically every 45 minutes or so".
+  Safety: "Older blankets (prior to about 2001) may not have a shut-off mechanism"; "a burn risk to those who cannot feel pain"
+  (diabetic neuropathy, small children, the elderly); "it was estimated that 5,000 fires per year were caused by faulty
+  electric blankets" (Haslam 2011, UK Fire Service Resources Group; the reference says "over 5000"; the country is not in the
+  sentence). Avoid: the carbon-fibre line ([citation needed]), the long-term-use cancer figure and the melatonin line (the page
+  itself says no mechanism is identified; it has a "multiple issues" banner). Ours: hook "You sleep on a heater that must
+  never overheat."; break 1 a heating wire gets hottest where it is folded; fix 1 a second wire beside it whose insulating
+  layer turns into a conductor when too hot, which cuts the power; break 2 full power all night is too much; fix 2 pulse the
+  current on and off; break 3 old blankets have no cut-off; fix 3 timers and overheat parts; the real thing: the warming pan
+  of embers.
+  [Wikipedia, Electric blanket](https://en.wikipedia.org/wiki/Electric_blanket), [Bed warmer](https://en.wikipedia.org/wiki/Bed_warmer)
+
+- Spirit level, "How does a bubble know what is level?" (thin; Wikipedia Spirit level and Melchisedech Thevenot, both whole):
+  "Melchisedech Thevenot, a French scientist, invented the instrument some time before February 2, 1661" ("established from
+  Thevenot's correspondence with scientist Christiaan Huygens"); "both Huygens and Hooke later laid claim to the invention"
+  (the Thevenot page only); his first one was filled "with alcohol and mounted on a stone ruler fitted with a viewing lens";
+  "It is occasionally argued that these 'bubble levels' did not come into widespread use until the beginning of the 18th
+  century", against Adrien Auzout recommending "levels of the Thevenot type" for a 1666 expedition to Madagascar. Why alcohol:
+  "Alcohols also have a much wider liquid temperature range, and will not break the vial as water could due to ice
+  expansion", with "low viscosity and surface tension, which allows the bubble to travel the tube quickly". Why the middle:
+  "They have a slight upward curve, so that the bubble naturally rests in the center, the highest point" (the page gives only
+  this geometric reason; the buoyancy is our addition). Sensitivity: "on a surveyor's level, the bubble will move 2 mm (0.079
+  in) when the vial is tilted about 0.005 degree"; check it by turning the level 180 degrees and reading again; "level tools
+  are available in most smartphones by using the device's accelerometer". Avoid: the 45-degree mark and the IP65 line
+  ([citation needed]) and the Thevenot biography lines. Ours: hook "A bubble in a tube has told builders what is flat since
+  1661."; break 1 a plumb line shows only up and down; fix 1 a bubble in a liquid; break 2 water freezes and clings; fix 2
+  alcohol; break 3 a straight tube lets the bubble sit anywhere; fix 3 a slight upward curve; the real thing: Huygens and
+  Hooke arguing over credit; tag: the phone's level app.
+  [Wikipedia, Spirit level](https://en.wikipedia.org/wiki/Spirit_level),
+  [Melchisedech Thevenot](https://en.wikipedia.org/wiki/Melchis%C3%A9dech_Th%C3%A9venot)
+
+Gaps for the next run: Spotify's own newsroom for the 2026 date and anything new in the 2026 edition (one writer says a
+"refreshed Wrapped landing page"); the fields logged per play and the play-count rule (in none of the four Spotify pages);
+a source for typical heater wattages and cord current (CPSC or Energy.gov; Wikipedia's cord table came back garbled);
+UNECE Regulation 39's own text for the speedometer tolerance and a source for why makers set it high; the year of Edison's
+meter, the patent year of US449003 and the 1888 against 1894 conflict; the current Unicode emoji count and version date from
+Unicode.org (the 3,972 is [S]); how a car's odometer takes its count today (cable gear ratio, wheel-speed sensor); Year in
+Search 2026, Pinterest Predicts 2027 and Year on TikTok 2026 (re-search from Dec 3). Still at zero in ideas.md, LINEUP.md and
+episodes.yml before this entry (grep 21:55 PT; only the zero-hit lists mention them): parking sensor and reversing camera,
+doorbell, smart lock, fuel gauge, water cooler, ice maker and the smart speaker (wake word). Grep two phrasings before
+picking one.
