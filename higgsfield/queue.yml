@@ -287,6 +287,17 @@
 #    content.time.com's 1927 Photomaton address (302) and time.com/archive/6697779/science-1927-photomaton/ (the helper's fetch was refused twice); the same Time item at
 #    time.com/archive/6656205/science-photomaton/ opened. Trend notes: nothing new (the 2026 Year in Search, Pinterest Predicts 2027 and Year on TikTok are still not
 #    live). No video job, no stills, no new pair (point 3).
+# 29) Dec 2 11:30 entry (run 204, cloud, no Chrome again): one new lead and three everyday builds went into ideas.md. The lead: TechNode (Dec 1 2026)
+#    reports ByteDance is "reportedly preparing to release Seedance 3.0 [...] in late December", on one creator's post (Junie Lau, Nov 30; "according to
+#    Chinese media reports"); ByteDance has announced nothing and the page names no platform, price or free window (WaveSpeed's Nov 4 page is rumour only).
+#    No action now; from about Dec 20 search "Seedance 3.0 Higgsfield" once a day and read Higgsfield's own blog pages only; rule 1 still decides every
+#    press and a run clicks no activate or upgrade button. Builds: the marshmallow, the hair straightener and the shower head (EPA WaterSense FAQ, a 2017
+#    snapshot, and PNNL; a weak build, no mechanism on the pages); frozen pipes (an item at about line 14018) and the hand warmer (a made build) are NOT
+#    new. Reader lesson: a reader given 9 pages and a 1,500-word report limit stopped on the 64,000-output-token ceiling and returned nothing: give a reader
+#    at most 5 pages and ask for about 900 words. Windshield washer fluid and the poinsettia stay open (pages found, not read: search again). The EPA
+#    WaterSense product page answers 302 and its target is refused (PROVENANCE_REQUIRED); the 2017 snapshot FAQ opens. Hook grading: check_hook.py takes a
+#    kit name; for a bare line import its grade() with importlib under python3 -I (the marshmallow's "full of air" wording graded 8.5 and failed, "half
+#    air" 6.0). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
