@@ -123,6 +123,19 @@
 #    with one to three hits (fire extinguisher, compass, windshield wiper, water tower, monorail, popcorn machine, hair dryer, scissors, can
 #    opener, speed camera): check each hit first. The smartwatch's sensor side was already in ideas.md (the green-light heart-rate item).
 #    No video job, no stills, no new pair (point 3).
+# 17) Dec 2 03:08 entry (run 196, first pass): nine more everyday builds went into ideas.md (the soft-serve ice cream machine with the maker's
+#    own heat-cycle numbers: 151 F within 90 min, held 35 min, cooled below 41 F within 90 or 120 min, about four hours; the parking meter; the
+#    garbage disposal (no blades); the intermittent wiper and the Kearns lawsuits; the speed camera; the fire extinguisher's letters; the rolling
+#    suitcase; why shoelaces untie; sunscreen and SPF; Wikipedia and news pages as the readers relayed them, with the [citation needed] lines to
+#    avoid). The can opener was ALREADY an item (about line 7981 of ideas.md): only small additions went in. Zero list now (word-boundary grep
+#    03:05 PT, ideas.md, LINEUP.md, episodes.yml, kit/series file names): tumble dryer, steam iron, hair straightener, curling iron, baby monitor,
+#    stroller, bicycle helmet, brake pad, car horn, Wi-Fi router, computer mouse, key duplicating machine, light switch, sump pump, bidet, inhaler,
+#    deodorant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk, glue stick, mousetrap, fly swatter, bug zapper, nail gun; with
+#    passing hits to check first: compass, water tower, monorail, popcorn machine, hair dryer, scissors. Nothing new for Higgsfield (seadanse.com's
+#    Aug 2026 page predates our window and names no later one), Spotify Wrapped (no 2026 page yet; Spotify's own 2025 address carries
+#    2025-12-03), free video or trends (on4t.com and tikaccss.com were read; viryze.com, Vexbolts and "2026 is the new 2016" are not worth a
+#    re-read). Pages that came back empty (do not retry): the patent EP3439484B1 on Google Patents (SERVER_ERROR), the foodsci.wisc.edu PDF (302 to
+#    fns.wisc.edu), Berkeley's mechanical-engineering news page (blocked). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

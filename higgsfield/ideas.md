@@ -18753,3 +18753,221 @@ Open after this pass: the synthesizer page's last 48% (filters and resonance, ar
   scissors 3, can opener 3, speed camera 3); the next zero list is those thirteen (check each hit first); the other 50 names in that grep (elevator,
   zipper, kettle, dam and so on) are covered.
 
+
+## 2026-12-02 03:08 PT (hourly runner, cloud run, 196th without Chrome; first pass: nine everyday builds from the zero list and its neighbours, the December trend pages, Wrapped and free-video checks)
+
+Eight page-reader reports on 39 addresses (36 read, 3 not: see "Open") and 21 searches; every address came from a WebSearch result of this session. Quotes are the
+  pages' words as the readers relayed them (the readers cap a quote at about 125 characters, so some are cut); "not on the page" means not in the part read; [S] marks
+  a part seen only as a summary (none is used as a fact); "ours" is our own arithmetic. Grep at about 02:50-03:05 PT (ideas.md, LINEUP.md, episodes.yml, kit/series file
+  names): no item existed for the parking meter, the garbage disposal, the soft-serve machine, the speed camera ("speed camera" appeared only inside "high-speed camera"),
+  the intermittent wiper (the rain-sensor wiper item, about line 8820, says it did not read it), the fire extinguisher's classes, the wheeled suitcase, shoelaces or SPF.
+  The can opener is ALREADY a full item (about line 7981, Smithsonian and Wikipedia, "about 50 years after the can"), so only its small additions are below. LINEUP.md's
+  "wiper" and "sunscreen" sit inside the cat's-eye and Al Bahar Towers ideas. Nothing here needs a video job or a still.
+
+Trends and free sources (searches at about 02:50 PT; only the first two items are new)
+- December TikTok pages. on4t.com (Dec 1 2026, no figures, read whole): 12 ideas and none on science or education: Kung Fu Fighting bottle stack, "Tries to Act
+  Nonchalant" throwback, Gossip Girl Thanksgiving, "A Random Day In..." year recap, "My Moon My Man" soft launch, Mariah Carey's "It's Time", Chipmunks Dance, "Paid Me No
+  Mind" overthinking, Zombie Outbreak survival stories (the page says to use TikTok's AI-generated content label on the AI visuals), "Go, Go, Go", a runway hip pop, a
+  "Housewife" outfit and work reveal; sounds named: a "My Moon My Man" cover, a kung-fu soundtrack, "It's Time", a sped-up song, "Go, Go, Go"; no lengths or posting
+  times. tikaccss.com (Nov 30 2026; it sells TikTok accounts, so a commercial page; read whole): TikTok's Nov 17 guide names "Whimsy Christmas"; stated growth:
+  #diychristmas "up over 80%", #cozychristmas "up over 170%", #pinkchristmas "up over 210%", #christmasdecorations "up over 460%", #beautyadventcalendar "almost 640%";
+  Virlo's tracker (Nov 30, 7-day counts): "A World With You" (Odette Shaw) 358 videos, "Late-night solitude piano Chopin" 317, "Flower In A Hurricane" [GTA VI score] 316,
+  "All I Want for Christmas Is You" entered the top 20 with 77, top original sound "Mitch's original sound" 372 uses; formats: "My moon my man" couple montage
+  "Peaking", 679 creators, "+18% vs last week", "Who's That? soft launch" Fresh, 281; posting windows: Dec 1-20 main, Dec 10-18 shipping reminders, Dec 19-24 last-minute
+  gifts. Build-It use (our reading): only the year-recap shape ("A Random Day In...") and the AI-label line matter; a quiet piano bed is among the rising sounds (and a
+  Chopin piece is old music, but a recording can be licensed: check before use; TikTok's sound pages are for business accounts only where marked "Approved for Business
+  Use", Nov 23 entry). Same page, relaying the Revid study already in this file (about line 9952; 176,367 videos): medians of 182K views for challenges, 155K for comedy
+  and 62K for tutorials (one second-hand page; the older item's split, faceless tutorials 156K against 52K on camera, explains the low tutorial median: the faceless
+  result stands).
+  [on4t](https://on4t.com/blog/tiktok-trends-in-december-2026-12-ideas-creators-are-trying-right-now), [tikaccss](https://tikaccss.com/blog/tiktok-viral-trends-december-2026)
+- Stale or empty for us (do not re-read): viryze.com's TikTok education page is dated Apr 6 2026, its numbers are unsourced and its author sells TikTok promotion; it lists
+  "Science explainers (climate, space, biology)" as a high-interest topic with no figure. Wikipedia's "Vexbolts" is a creator's biography (a one-time mass-unfollow meme of
+  Dec 31 2024) and "2026 is the new 2016" is a January 2026 nostalgia trend whose latest cited source is April 2026.
+- Higgsfield: an extended search "Higgsfield unlimited Seedance extended December 2026" returned the Higgsfield blog addresses, Demandsage's Black Friday page, atlascloud,
+  seeddance.io, aliteq and camclo3d (all already in this file), Higgsfield's own X post (search snippet only: "Annual Plus: 14 days, 720p, 30 sec"; its
+  address decodes, ours from the status number, to Nov 11 2026 15:16 UTC, so it is the offer's announcement; the terms match what we already have) and seadanse.com's "33 Days of Fine Print" (Aug 17 2026, updated Sep 16; new to the file, but it predates
+  our window): it says the 33-day window "is over", names no later window and says nothing of Nov 28 2026; its Aug 24 list of unlimited badges (Nano Banana Pro, Nano
+  Banana 2, Kling 3.0, "7-day unlimited") is out of date. No new free-video window found; no activate or upgrade button is to be pressed (QUICKSTART point 13).
+  [seadanse](https://seadanse.com/blog/seedance-2-5-unlimited-on-higgsfield-33-days-of-fine-print)
+- Spotify Wrapped 2026: a search "Spotify Wrapped 2026 is here now live" returned only 2025 pages plus the Official Charts date guess. Spotify's own 2025 newsroom address
+  carries 2025-12-03 ("2025-wrapped-user-experience"; the date is read from the address, the page was not opened), so last year's launch was Dec 3 2025 (check). No page
+  says the 2026 Wrapped is live and Spotify still gives no date. [Spotify newsroom, 2025](https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/)
+- Not new (these sites and models are already in this file): open-weight video (MiniMax H3, LTX-2.5, Wan 3.0 and 2.7), the free-video lists (Dreamina, Krea, Scrimba, PixVerse,
+  fast.io), Grok Imagine (free access ended: LatestLY), Meta Vibes (Sept 2025 launch pages; no result gave commercial-use terms) and YouTube's Sept 2026 creator tools.
+
+Everyday builds (Wikipedia pages as read by the helpers; "not on the page" means not in the part read)
+
+- The soft-serve ice cream machine ("why is the ice cream machine always broken?"; a script says "the ice cream machine", no brand). Ten pages: Cheapism on AOL (Apr 16
+  2025, whole), Taylor's C708 manual p.25 and C709 manual p.24 (manualslib), the SLIM7 manual p.41 (a countertop model, OCR jumbled), Coventry City Council's "soft ice
+  cream" guidance (Nov 2015), US application 16/091,301 (published May 23 2019, Taylor Commercial Foodservice, via uspto.report), FES magazine (a service company's
+  article), Profitable Venture (2020, edited 2024), Parts Town's guide (a parts seller) and NBC (2022). THE CYCLE, from one maker's manuals (numbers differ by model): C708,
+  the mix in the hopper and the freezing cylinder "must be raised to 151°F (66.1°C) within 90 minutes", the hold "will keep the temperature above 151°F (66.1°C) for a
+  minimum of 35 minutes", and cooling "must cool the mix below 41°F (5°C) within 90 minutes" (C709: "within 90 minutes for UVC3 units or 120 minutes for UVC4 units");
+  ours: 90 + 35 + 90 = 215 minutes (3 h 35), or 245 minutes (4 h 05) with the 120-minute cool-down; the SLIM7 page: "The Heat cycle will take a maximum of 4 hours to complete
+  with a full hopper" and "Once the Heat cycle has started, it cannot be interrupted". The patent application (hedged "in some embodiments", "about"): "150 degrees
+  Fahrenheit or higher" within "90 minutes or less", held "for at least 30 minutes", back to the 41°F operating temperature in "120 minutes or less", "once per day".
+  Coventry, for other machines ("self-pasteurising", the page spells "Carpagiani"): "65oC for 30 minutes, before cooling to 5oC", usually at the end of the day; soft serve
+  "at a temperature of about -6oC", "should not be served at a temperature of above -2.2oC", mix kept "at 7.2oC or below", and "Listeria monocytogenes ... is capable of
+  growing as low as -1 oC". WHY: C709, "To comply with health codes, heat treatment system freezers must complete a heat treatment cycle daily" (no code or bacteria limit
+  is named on the Taylor pages). WHY IT IS "DOWN": a phase misses its time limit and the cycle aborts; too little mix (below the level probe); the agitator not installed
+  ("or the machine will not have a successful Heat cycle"); the freezer not in Auto or Standby. C709: "Failure to follow these guidelines will cause the control to lock
+  the freezer out of the AUTO mode"; a "soft lock" is cleared by brush cleaning or by starting another heat cycle; a "hard lock" (brush-clean timer elapsed, or a thermistor
+  failure during a cycle) needs a take-apart and brush clean; SLIM7: "The product may not be safe to serve. The freezer will be locked out (soft lock) of the Auto mode."
+  How long a lockout lasts: not on any page. Cheapism, quoting Wired: "the four-hour pasteurization process fails and offers a generic, inscrutable error message", the
+  machine "won't work until the entire four hours of heating and freezing repeats", a menu code "takes 16 button presses" and is "curiously absent from the user manual", a
+  full take-apart every two weeks ("If just one part or plastic ring is left out, then the machine could malfunction"), and one franchisee says he reassembled it over a
+  hundred times and it worked first try at most 10 (second-hand). FES: machines with the cycle "are only disassembled and cleaned every two weeks", others "taken completely
+  apart, cleaned and sanitized each night", seals and gaskets "every six months"; Parts Town (a seller): worn scraper blades, a condenser to clean "at least once a month".
+  The cleaning interval differs by page (two weeks, nightly, a 24-hour counter on the SLIM7): different models, do not combine. THE FIGHT (allegations): NBC, 2022: Kytch's
+  device "adjusts settings hidden deep in the machines" (co-founders Jeremy O'Sullivan and Melissa Nelson, trial from 2019); a $900 million suit (133 pages, Delaware federal
+  court) says operators paid "thousands of dollars a month" in service fees and that the maker earns "$75 million in annual revenue" from the chain and supplies "over 13,000"
+  locations; an FTC probe since Sept 2021 (WSJ, as NBC reports); the chain: "Kytch's claims are meritless"; the maker did not answer NBC. A search for 2026 news on the case
+  returned only 2022 pages, so who won is unknown: leave the case out of a script or say "a repair company says". Avoid: "water is the leading cause of ice cream machine
+  failure" (Profitable Venture, no source); the "13,000" and "16 button presses" as fact (second-hand). Ours (untested): hook "If your ice cream machine cleans itself for
+  four hours, congrats, you just built a soft-serve machine." (17 words); line 2 "Warm milk grows germs, so every night it heats the mix, holds it, and chills it."; break
+  "One missing part and the cycle fails."; fix "The machine locks until a new cycle passes."; tag "I asked for a cone. It asked for four hours."
+  [AOL/Cheapism](https://www.aol.com/finance/why-mcdonald-ice-cream-machines-153000506.html), [Taylor C708](https://www.manualslib.com/manual/1600390/Taylor-C708.html?page=25),
+  [Taylor C709](https://www.manualslib.com/manual/2175358/Taylor-C709.html?page=24), [Taylor SLIM7](https://www.manualslib.com/manual/3108507/Taylor-Slim7.html?page=41),
+  [US 2019/0150471](https://uspto.report/patent/app/20190150471), [Coventry](https://www.coventry.gov.uk/downloads/file/18647/soft-ice-cream),
+  [NBC](https://www.nbcnews.com/news/us-news/creators-ice-cream-maintenance-device-sue-mcdonalds-allege-multimillio-rcna18743)
+
+- The parking meter (Wikipedia "Parking meter", whole but with garbled passages; "Carl Magee", whole). Origin: "Roger W. Babson filed an early patent on Aug 30, 1928";
+  "Holger George Thuesen and Gerald A. Hale began work in 1933 at the request of Carl C. Magee" (Magee page: he sponsored a contest at Oklahoma A&M; they built the working meter);
+  "The world's first installed parking meter was in Oklahoma City on July 16, 1935", at "five cents per hour" (Magee page); Magee applied Dec 21 1932 (Magee page) and the
+  patent was granted 24 May 1938 (Parking meter page): two events (applied, granted), not necessarily a conflict, but a long wait: check; UK meters began 1958. How it works: coins or a card, then a handle or key starts a timer and
+  a dial or display shows the time left; early meters had a coin acceptor, dial, pointer and flag; as relayed, "Rhodes meters let the driver wind the spring; Magee's needed a
+  serviceman" (check); digital meters with EEPROM chips from the mid-1980s; multi-space meters cover "typically 8-12" spaces. Breaks and fixes: poles cut off (Berkeley, late
+  1990s) -> heavier poles with digital meters from 2000 (later vandalised); NYC retired its last mechanical single-space meter on Dec 20 2006 (Coney Island); the first court
+  challenge ended when the ticket was dismissed after the driver said he went for change (the page names a reverend: leave the name out); NYC's first meter staff in 1960 were
+  all women and the first man was hired in 1967. Avoid: the History Channel sentence (garbled, uncited), "an unpublished[citation needed] 1936 Florida court decision", "As of
+  January 2011,[needs update] the suit remained active", the Chicago 2008 concession suit (stale), and the Magee page's 1925 shooting and his son's death (leave out). Ours
+  (untested): hook "If you sell one hour of curb for a nickel, congrats, you just built a parking meter." (17); line 2 "Oklahoma City, July 16, 1935."; break "Early meters
+  needed a serviceman to wind them."; fix "Let the driver wind the spring."; tag "I paid for one hour and stayed for two."
+  [Parking meter](https://en.wikipedia.org/wiki/Parking_meter), [Carl Magee](https://en.wikipedia.org/wiki/Carl_Magee)
+
+- The garbage disposal (Wikipedia "Garbage disposal unit", whole but the top banner was cut; "InSinkErator", about 1,000 characters only). Origin: "John W. Hammes, an
+  architect in Racine, Wisconsin, invented it in 1927"; patent applied for 1933, issued 1935; "Hammes' claim is disputed" because GE's "Disposall" came in 1935; the
+  InSinkErator page: refined for eight years, the company co-founded in 1938 with his sons, "That year, the company sold 52 units", the name "a play on the word
+  'incinerator'", owners Emerson Electric (1968-2022) then Whirlpool; the pages disagree on 1938 against 1940 (the 1940 line is tagged [citation needed]), so say "one of the
+  first". How it works: a motor (250-750 W, 1/3 to 1 hp) spins a turntable (induction motors 1,400-2,800 rpm); "Two swiveling and two fixed impellers fling waste against
+  the grind ring", with holes under 2 mm: no knife blades (the hook); water-powered types use an oscillating piston. Breaks and fixes: a jam is cleared by forcing the
+  turntable from above or turning the motor with a hex key from below; cities feared the sewers: NYC's ban was rescinded in 1997 (Local Law 71) and Raleigh's 2008 ban "a month
+  later" (as relayed). Numbers: 50% of US homes had one in 2009, 6% in the UK, 3% in Canada; Metcalf and Eddy: 0.04 lb (18 g) of BOD per person per day; East Bay food waste made
+  "three times the biogas" of sewage sludge. Avoid ([citation needed] or [needs update]): the 1940 market date, "The intention is to reduce water use.", the hard-objects and
+  "swivel impellers" sentence, the water-pressure line for water-powered units, "banned for businesses in England and Wales since 2025". Ours (untested): hook "If you grind
+  scraps with a spinning plate and no blades, congrats, you just built a garbage disposal." (18); break "It jams."; fix "A hex key turns it by hand."; tag "A spoon went in.
+  A sound came out."
+  [Garbage disposal unit](https://en.wikipedia.org/wiki/Garbage_disposal_unit), [InSinkErator](https://en.wikipedia.org/wiki/InSinkErator)
+
+- The intermittent wiper and the man who sued two car makers (Wikipedia "Windscreen wiper", "Robert Kearns", "Mary Anderson (inventor)", all whole; Anderson's story is
+  already in the older rain-sensor item, so only the new parts). Wiper history: George J. Capewell of Hartford filed Aug 6 1896; Anderson is "popularly credited with devising
+  the first operational windscreen wiper in 1903"; Robert Douglass and John Apjohn (1903); Charlotte Bridgwood (1917, first automatic electric arms); the Folberth brothers
+  (applied 1919, granted 1921). How: one end of a metal arm pivots and the other carries a long rubber blade; most cars have two synchronised arms and most wipers two 4-bar
+  linkages; early vacuum wipers "slowed or stopped under wide-open throttle" (the vacuum drive lasted until about 1960). The pause: a vacuum cylinder linked to a switch that
+  leaked off (early), an electronic timer today; Kearns's circuit charged a capacitor to a set voltage, which fired one wipe, then repeated (the page says he modeled it on
+  the eye, which blinks "every few seconds"); the Citroën SM (March 1970) sensed motor current so a dry screen got a longer delay; Nissan used a vibration sensor in 1983. Kearns: first patent filed Dec 1
+  1964 (the page's inspiration stories differ: a 1963 drive in light rain in a Ford Galaxie, or a cork story its own reference has him calling "baloney"); Ford "hoped to rush it" and "later abandoned plans" (the Windscreen page: Ford rejected it, then
+  offered a similar design on Mercury from 1969); Ford 1978 to 1990: he sought $395 million, turned down $30 million in 1990, the jury gave $5.2 million and Ford agreed to pay
+  $10.2 million; Chrysler from 1982, a verdict for Kearns in 1992 of $18.7 million with interest, upheld (32 F.3d 1541, 1994), the Supreme Court declined; by 1995 he had spent
+  over $10 million on legal fees and received about $30 million (ours: 10.2 + 18.7 = 28.9 million from the two); he acted as his own lawyer; Ford said the parts were
+  "off-the-shelf" and he said the combination was new; a 1993 New Yorker article and the 2008 film "Flash of Genius". Avoid: the cork story; the [citation needed] lines (Trico, the 2CV hand drive, "idle pivot", left-hand-drive American cars, the 1978 Noack rain-sensor line, aircraft bleed
+  air); the uncited 1968 caption; his family, health and 1976 breakdown details; Anderson's inheritance story (uncited). Ours (untested): hook "If your wipers can wait between
+  swipes, congrats, you just built a windshield wiper." (14); break "Engine vacuum drove them, so they slowed when you floored it."; fix "A motor and a timer."; closer "Two car
+  makers were ordered or agreed to pay about 29 million dollars for that pause." (ours; Ford agreed to pay, Chrysler was ordered and the verdict stood: check that it was paid); tag "My wipers wait. So do I, at every red light."
+  [Windscreen wiper](https://en.wikipedia.org/wiki/Windscreen_wiper), [Robert Kearns](https://en.wikipedia.org/wiki/Robert_Kearns),
+  [Mary Anderson](https://en.wikipedia.org/wiki/Mary_Anderson_(inventor))
+
+- The speed camera (Wikipedia "Gatso", whole; "Maus Gatsonides", whole, about 1,000 characters; "Traffic enforcement camera", 39,935 of 109,550 characters, the rest [S] not
+  used). Origin: Gatsometer BV (Dutch) started from a device invented by the rally driver Maurice Gatsonides to record speeds through curves (his page: to measure cornering
+  speed; the Traffic page says lap times and average speed: the pages differ); the company was founded in 1958 (Traffic page); first film systems in the late 1960s, radar
+  from 1971 (Traffic page); the UK's first successful use: Sgt Roger Reynolds, A316 at Twickenham Bridge, 1992 (he switched the camera to colour film); the first US systems,
+  Friendswood, Texas (1986) and La Marque, Texas (1987), were both dropped within months (Traffic page). How: radar measures the speed; above the trigger speed one or two photos are taken
+  with a powerful flash showing the rear, the plate and calibration lines; the UK and Queensland paint white "secondary check marks" on the road and take the photos 0.5 s apart
+  (faster roads) or 0.7 s (slower roads) (ours: so two photos let anyone check the speed by hand); loop sensors: not on the pages. Breaks and fixes: radar errors from
+  multiple reflections and from some lorries towing curtain-sided trailers; it cannot tell several vehicles in one shot apart, the check marks can; flash dazzle (the Truvelo
+  Combi uses a magenta gel); Baltimore's cameras gave erroneous readings "at a rate 5% in some locations" (Dec 2012). Avoid: the five [citation needed] lines on the Gatso page
+  (Nottingham 1988 first red-light cameras after a triple fatal crash; Hanger Lane "significant reduction in accident rates"; police paper handling and Hong Kong help; linear
+  markings in site marking; "synonymous with 'speed camera'"); the Gatsonides page's nickname joke and his money troubles; the named family on the Traffic page. Ours
+  (untested): hook "If you time your own corners with a camera, congrats, you just built a speed camera." (16); break "Radar can be fooled by a lorry."; fix "Paint white lines
+  and take two photos."; tag "The camera flashed. My excuse was already late."
+  [Gatso](https://en.wikipedia.org/wiki/Gatso), [Maus Gatsonides](https://en.wikipedia.org/wiki/Maus_Gatsonides),
+  [Traffic enforcement camera](https://en.wikipedia.org/wiki/Traffic_enforcement_camera)
+
+- The fire extinguisher and its letters (Wikipedia "Fire extinguisher", 39,944 of 81,912 characters, the rest [S] not used; "George William Manby", whole). Origin: Ambrose
+  Godfrey, England, 1723 (a gunpowder-fuse device); Manby's "Extincteur", 1813, shown in 1816 (the pages differ on whom: "Commissioners for the affairs of Barracks" or the
+  Board of Ordnance): a copper vessel of 3 gallons of pearl ash (potassium carbonate) solution held in compressed air; soda-acid, Carlier, France, 1866; the cartridge type,
+  Read and Campbell, England, 1881; CO2, Kidde, 1924 (for Bell Telephone switchboards); dry chemical, DuGas, 1928. How it works: stored-pressure or cartridge-operated; nitrogen
+  drives dry chemical, air drives water and foam; the classes (US): A ordinary solids, B flammable liquids and gases, C energised electrical, D combustible metals, K oils
+  and fats (the mnemonics as relayed: "Ash", "Barrel", "Current", "Dynamite", "Kitchen"; UK A to D and K, E dropped); the pin, the squeeze handle and the nozzle: not on the read
+  text. Breaks and fixes: water-based units "cannot be used safely on energized electrical fires or flammable liquid fires"; carbon tetrachloride was withdrawn in the 1950s
+  (heat can make phosgene); halon was restricted by the Montreal Protocol (1987); CO2 "was once thought" to cool and mainly pushes out oxygen. Avoid: the "[when?]" line on
+  halon's long-term effects; every summary-only line (inspection intervals, corroded units bursting) until checked; Manby's trial accident that killed a 17-year-old drummer
+  (1838) and his marriage details. Ours (untested): hook "If your fire tool has letters on it, congrats, you just built a fire extinguisher." (16); tag "I read the letters.
+  The fire read faster."
+  [Fire extinguisher](https://en.wikipedia.org/wiki/Fire_extinguisher), [George William Manby](https://en.wikipedia.org/wiki/George_William_Manby)
+
+- The rolling suitcase (Wikipedia "Suitcase", whole). Origin: Bernard D. Sadow (U.S. Luggage, Massachusetts) saw a worker rolling a machine on a wheeled platform at a Puerto
+  Rico airport in 1970; in Fall River he fixed casters to a suitcase with a strap to tow it; US 3,653,474 "Rolling luggage" issued 4 April 1972; Macy's began selling them in
+  October 1970 as "The Luggage That Glides"; earlier claims: Anita Willets-Burnham's 1928 two-wheel case with a telescoping wooden handle (the page's Ms. link looks wrong:
+  check), patents in 1887 (trunk) and 1945 (suitcase), so say "one of the first". The page does not link it to the moon landing (ours: Macy's October 1970 is 15 months after
+  Jul 20 1969; a "man on the moon" line needs another source). Fixes in order: Sadow's case rolled flat on four wheels and was "often wobbly and difficult to maneuver";
+  Robert Plath, a Northwest Airlines 747 pilot, built the upright Rollaboard (1987) in his garage from a hard-shell bag on a luggage trolley: two bottom wheels and a
+  telescoping handle, 100 sold to crew in Dec 1989; Don Ku patented an extendable handle in 1993; Samsonite's first "spinner-style" case (four wheels, any direction) came in
+  2004. The "But": department stores refused Sadow's idea over a "macho feeling" that rolling luggage was "wimpy", and his patent was broken about two years after it was
+  granted; smart suitcases with batteries were banned by airlines from late 2017 into 2018 (Bluesmart shut down). Avoid: the claim that wheeled luggage for weapons was made
+  in 1153 (a weak Telegraph cite). Ours (untested): hook "If you tow your bag on a strap with four wheels, congrats, you just built a rolling suitcase." (18); break "It was
+  wobbly and stores called it wimpy."; fix "Stand it up on two wheels with a handle."; tag "My bag has four wheels and no sense of direction."
+  [Suitcase](https://en.wikipedia.org/wiki/Suitcase)
+
+- Why shoelaces untie (NPR Apr 17 2017, PBS NewsHour Apr 11 2017, Scientific American Apr 12 2017 (from Nature) and Berkeley Engineering Nov 1 2017, read; Berkeley's
+  mechanical-engineering news page was blocked). Who: Oliver O'Reilly, Christine Gregg and Christopher Daily-Diamond, UC Berkeley; Proceedings of the Royal Society A, "The
+  roles of impact and inertia in the failure of a shoelace knot" (NPR), published April 11 2017 (SciAm); NPR: "well over 100 hours of testing, over about two years". How the
+  test ran: slow-motion video of a runner on a treadmill, legs swung while sitting (no impact) and stomping; stomping alone and swinging alone did not untie the laces; an
+  accelerometer on the free end of the laces (PBS) or on the tongue of the shoe (SciAm: the pages differ); "They're like 7 g" (PBS), "a whopping 7 gs-about as much as an
+  Apollo spacecraft on reentry" (SciAm); PBS gives a roller coaster as "6.3"; failure came "within one or two strides" (SciAm) or "typically over the course of two strides"
+  (PBS); 1 to 3 gram weights on the free ends made knots fail faster (PBS). The mechanism: "the impact of the shoe on the ground loosens the knot", then "the whipping of the
+  free ends of the laces ... makes the laces slip" (NPR), "a double whammy of stomping and whipping forces" (Berkeley Engineering). The fix: NPR, "Just go the other way around
+  your loop when you're tying the last part of the [bow]", and the bow lying across the shoe is the stronger; PBS, looping "the same direction that you tied the first knot
+  together, that's a weak knot"; SciAm names "a granny knot" against "a sturdier reef or square knot" and suggests tying one shoe each way and comparing. Hedges and
+  disagreements: PBS, "We didn't specifically study double knots, but we know from anecdotal evidence that they sometimes still fail", and says the knot type did not change
+  how fast it came undone (NPR says the weak bow is more prone); NPR, Gregg's advice is "easier said than done". So a script says "tie the second knot the other way round"
+  only after the paper is read. Ours (untested): hook "If your knot takes seven times gravity every step, congrats, you just built a shoelace knot." (16); tag "I tied it twice.
+  Gravity untied it once."
+  [NPR](https://www.npr.org/sections/health-shots/2017/04/17/523636317/untangling-the-mystery-of-why-shoelaces-come-untied),
+  [PBS NewsHour](https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail),
+  [Scientific American](https://www.scientificamerican.com/article/unravelling-why-shoelace-knots-fail/),
+  [Berkeley Engineering](https://engineering.berkeley.edu/news/2017/11/shoestring-theory/)
+
+- Sunscreen and SPF (Wikipedia "Sunscreen": 39,952 of 162,918 characters read word for word, about 25%; the rest came as a summary or not at all; health topic: attribute
+  everything, no medical advice). Origin: Sir Everard Home (1820) and Erik Johan Widmark (1889) on what burns skin; H.A. Milton Blake (Australia, 1932) "first sunscreen",
+  tannic acid at 10%; Merkel and Wiegand (IG Farben), novantisolic acid, patented in Germany 1933 and the US 1934; L'Oréal's first in 1936; the US military (1944), Benjamin
+  Green's Red Vet Pet; Coppertone and Bain de Soleil in the early 1950s; Franz Greiter's Gletscher Crème (1946; the page says he "allegedly" burned on Piz Buin and estimates
+  the cream's SPF at 2); Greiter introduced SPF in 1974. How it works: "SPF 15 means '1/15 of the burning radiation will reach the skin,'" assuming "2 mg/cm2"; ours: 1/15 =
+  6.7% reaches the skin, so 93% is blocked; SPF 30 blocks 96.7% and SPF 50 98% (the page's own percentages were not in the part read); mineral filters are zinc oxide and/or
+  titanium dioxide, chemical filters are organic molecules that absorb UV; UVA is 315-400 nm (or 320-400 nm: the page gives both); reapply "usually every two hours" and "higher SPF does not last longer";
+  conventional sunscreen "blocks very little UVA radiation relative to the nominal SPF". Newer: "in June 2026, the FDA approved" bemotrizinol, the first new ingredient in 20
+  years (the page's words: check with the FDA before use); PABA and trolamine salicylate banned in the US in 2021; Valisure found benzene in 27% of the aerosol sunscreens it
+  tested. Avoid or attribute: the vitamin-D, anti-aging, cancer and antioxidant lines (several are tagged [citation needed] or [medical citation needed]); the SPF formula
+  and "MPF" sentences ([citation needed]). Ours (untested): hook "If you grade your cream by the burn it stops, congrats, you just built sunscreen." (16); tag "I put on SPF
+  50 and still found the one spot."
+  [Sunscreen](https://en.wikipedia.org/wiki/Sunscreen)
+
+Small additions to older items
+- The can opener (older item about line 7981 has the 1810 to 1858 gap, Warner, Lyman, the feed wheel and the 1931 pliers): new from Wikipedia: Robert Yeates, Hackney Road,
+  1855, the first claw opener (ours: 45 years after Durand's 1810 patent; the older "48 years" and "almost 50" count to Warner's 1858 and both stand); the P-38 is 1.5 in (38
+  mm) and the P-51 2 in (51 mm) (military: say "a little army opener" or leave out); the "Bull's head opener" (1865) came with "Bully beef"; the crown cork (1892) led to the
+  church key; pop-tabs came in the mid-1960s. Avoid: the "gap of decades" speculation sentence, the Scientific American date that reads "April 1853" in the text and "April
+  1953" in its reference, and the page's eBay, Etsy and YouTube sources. [Can opener](https://en.wikipedia.org/wiki/Can_opener)
+
+Open after this pass
+- Soft-serve: how long a lockout lasts (no page); the Kytch case's 2026 status (the search returned only 2022 pages); the patent EP3439484B1 page returned SERVER_ERROR and
+  the Wisconsin food-science PDF redirected to fns.wisc.edu (do not retry either); the C602 manual (Scribd) was not read; the "13,000" and "16 button presses" are second-hand.
+- Parking meter: how the coin frees the spring (no page); the pages' garbled passages. Fire extinguisher: the pin and squeeze mechanics and the inspection rules (a maker, NFPA
+  or OSHA page); the Wikipedia "Captain Gatso" page (not read); "Traffic enforcement camera" 36% read. Sunscreen: 75% unread (UVB percentages, reapplication, broad-spectrum
+  rule) and the FDA page on bemotrizinol. Shoelaces: the paper itself and Berkeley's engineering page; the strong-knot wording differs by page. Rolling suitcase: a
+  moon-landing source, and the 1928 Willets-Burnham source.
+- Zero list now (word-boundary grep at about 03:05 PT of ideas.md, LINEUP.md, episodes.yml and the kit/series file names; zero everywhere): tumble dryer or clothes dryer,
+  steam iron, hair straightener, curling iron, baby monitor, stroller, bicycle helmet, brake pad, car horn, Wi-Fi router, computer mouse, key duplicating machine, light switch,
+  sump pump, bidet, inhaler, deodorant or antiperspirant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk, glue stick, mousetrap, fly swatter, bug zapper,
+  nail gun; one to seven passing hits to check first: compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors. Pick the ones a normal person uses
+  every week and has wondered about (the STYLE v4 topic rule).
