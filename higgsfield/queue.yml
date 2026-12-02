@@ -333,6 +333,26 @@
 #    22-degree cone is one band and one antenna), so ask each reader to confirm every "absent" claim too. Higgsfield's
 #    own pages: all already in ideas.md; nothing new for trends or free sources. Statuses unchanged (80 jobs, 44 done,
 #    34 skipped, 2 todo, none generating). No video job, no stills, no new pair (point 3).
+# 32) Dec 2 13:06 entry (run 206, cloud, no Chrome; the 206th run in a row without a browser): ToolSearch (the eight
+#    exact Claude in Chrome names, "enable__mcp__claude-in-chrome", "browser_repl" and keyword searches) found no
+#    browser tool, so no History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2
+#    todo, none generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged), nothing generating. No
+#    video job, no stills, no new pair (point 3). Seven everyday builds went into ideas.md (the 13:06 entry, items 1 to
+#    7), all at zero in LINEUP.md and ./episodes.yml (a grep for slug beside them: 139 lines): the railway level
+#    crossing (a train's wheels join two rails and the short circuit drops a relay; a broken wire looks like a train on
+#    purpose; the warning time is about 30 seconds on one page and 30 or 45 typical on another, with a 20-second US
+#    minimum, so name the page; no accident lines), heat tape on pipes (a carbon-loaded plastic core lets less current
+#    through as it warms; the pages differ on crossing it over itself), the sauna (air hands over heat slowly; the
+#    pages disagree on what steam does to the room; no health lines), the foghorn (a slotted piston and compressed air;
+#    three different reasons for the low pitch, so say one page's reason), the rear-window defroster (resistance lines
+#    on the glass, some of them the radio antenna; the pages disagree on whether the upper lines heat; the first hook
+#    draft failed grade 7.6, the one in the entry is 5.2), the pipeline pig (a plug pushed by the flow; smart pigs; two
+#    versions of the name; the weakest fit) and fog lights (low, wide, flat beam; yellow is "debated"; no lumen or
+#    first-year claims). Quote check by SendMessage to the seven finished readers (about 100 strings, no re-fetch): the
+#    words matched; what changed was a reader's un-quoted "30 to 45" (the page says "30 or 45"), a reader who
+#    overstated Motor1 on the upper lines and a wrong "only SLB text" claim, so ask for the exact sentence behind any
+#    figure without quotation marks and behind every "X says Y" in a "differ" list. Trends and free sources: nothing
+#    new (7 searches, 116 addresses; Year in Search 2026 not live; Seedance 3.0 only reseller pages).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
