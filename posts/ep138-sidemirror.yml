@@ -1,0 +1,40 @@
+episode: 138
+date: 2026-12-04
+video:
+  en: media/ep138-sidemirror-en.mp4
+  ar: media/ep138-sidemirror-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-04T19:00:00Z"    # 11:00 PT Fri Dec 4, after 137 (137's line 10 promises it)
+  title: "Why Does Your Side Mirror Shrink the Road? 🚗"
+  text: |
+    Your car's passenger mirror shrinks the road on purpose. 🚗
+    A flat mirror shows only a thin slice of road. A mirror curved like the back of a spoon shows much more, but everything looks smaller, and your brain reads small as far away. So a car that looks far back may be close. The driver's mirror is close to your eyes, so flat works there, and the far mirror would show only a strip, so it curves. Even a curved mirror cannot show everything, so glance over your shoulder before you change lanes. In the United States, the driver's mirror must be flat. In Europe, the warning is not even required.
+    Tag the friend who parks by the beeping 👇
+  next: "the little switch on a ceiling fan 🌀"
+  seo: "Why does a car's passenger-side mirror shrink the road? A flat mirror shows a thin slice of road. A mirror curved like the back of a spoon shows much more, but everything looks smaller, and your brain reads small as far away, so a car that looks far back may be close. The driver's mirror is close to your eyes, so a flat mirror works there. The far mirror would show only a strip, so it curves. Even a curved mirror cannot show everything, and a car can hide beside you, so glance over your shoulder before you change lanes. In the United States, the driver's mirror must be flat, and in Europe the warning that objects in the mirror are closer than they appear is not even required."
+  tags:
+    tiktok: "#car #driving #engineering #howitworks #learnontiktok"
+    instagram: "#car #driving #engineering #physics #howitworks"
+    youtube: "#car #driving #engineering"
+ar:
+  at:
+    default: "2026-12-04T14:00:00Z"    # Instagram 06:00 PT Fri Dec 4 = 17:00 Riyadh, after 137 (03:00 PT; on hold, see above)
+    tiktok: "2026-12-04T14:30:00Z"     # 06:30 PT: 3 h after 137's Arabic TikTok (03:30 PT; on hold, see above)
+  title: "ليش مراية الراكب تصغّر الشارع؟ 🚗"
+  text: |
+    مراية الراكب في سيارتك تصغّر الشارع عن قصد! 🚗
+    المسطحة تعرض شريحة ضيقة، والمقوسة مثل ظهر الملعقة تعرض أكثر بكثير، بس كل شي يبان أصغر. ومخك يحسب الصغير بعيد، فالسيارة اللي تبان بعيدة ممكن تكون قريبة. مراية السواق قريبة من عينك، فالمسطحة تكفي. والبعيدة تعرض شريط بس، عشان كذا نقوّسها. وحتى المقوسة ما تعرض كل شي، فالتفت فوق كتفك قبل ما تغير المسار. وفي أمريكا مراية السواق مسطحة بالقانون، وفي أوروبا التحذير مو مطلوب أصلا.
+    منشن صاحبك اللي يركن على صوت الصفير 👇
+  next: "المفتاح الصغير في مروحة السقف 🌀"
+  seo: "لماذا تصغّر مرآة الراكب في السيارة الشارع؟ المرآة المسطحة تعرض شريحة ضيقة من الطريق، والمرآة المقوسة مثل ظهر الملعقة تعرض أكثر بكثير، لكن كل شيء يبدو أصغر، ويحسب الدماغ الصغير بعيدًا، فقد تبدو السيارة بعيدة وهي قريبة. مرآة السائق قريبة من العين فتكفي المرآة المسطحة، أما المرآة البعيدة فتعرض شريطًا فقط، لذلك تُقوَّس. ومع ذلك لا تعرض المقوسة كل شيء، فقد تختبئ سيارة بجانبك، لذلك التفت فوق كتفك قبل تغيير المسار. وفي الولايات المتحدة يجب أن تكون مرآة السائق مسطحة، وفي أوروبا لا يُشترط وجود التحذير أصلًا."
+  tags:
+    tiktok: "#سيارات #قيادة #هندسة #كيف_يعمل #معلومات"
+    instagram: "#سيارات #قيادة #هندسة #فيزياء #معلومات"
+    youtube: "#سيارات #قيادة #هندسة"

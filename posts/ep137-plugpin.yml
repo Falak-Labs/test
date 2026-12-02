@@ -1,0 +1,40 @@
+episode: 137
+date: 2026-12-04
+video:
+  en: media/ep137-plugpin-en.mp4
+  ar: media/ep137-plugpin-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-04T16:30:00Z"    # 08:30 PT Fri Dec 4, after 136 (136's line 10 promises it)
+  title: "Why Is One Pin on a Plug Longer? 🔌"
+  text: |
+    The longest pin on a three-pin plug carries no electricity at all. 🔌
+    It only helps when something goes wrong. Power waits behind two holes with plastic shutters, and the long pin opens them, so only a plug gets in. It also links a toaster's metal case to the ground, so extra current flows away and a fuse melts. After World War Two, one big fuse guarded a whole house, too big for a lamp cord, so every plug got its own fuse. Since 1984, the power pins wear plastic sleeves, so only the tips are bare. This plug began in Britain in 1947, and it is used from Ireland to Saudi Arabia.
+    Tag the friend who stepped on one barefoot 👇
+  next: "a side mirror with a warning on it 🚗"
+  seo: "Why is one pin on a three-pin plug longer than the rest? The long pin carries no electricity. It opens the plastic shutters that guard the two power holes, so only a plug gets in. It also links a metal case, such as a toaster's, to the ground, so extra current flows away and a fuse melts. After World War Two, one big fuse guarded a whole house, which was too big for a lamp cord, so every plug got its own fuse, small for a lamp and bigger for a kettle. Since 1984, the power pins wear plastic sleeves, so only the tips are bare. The plug began in Britain in 1947 and is used from Ireland to Saudi Arabia."
+  tags:
+    tiktok: "#plug #electricity #engineering #howitworks #learnontiktok"
+    instagram: "#plug #electricity #engineering #physics #howitworks"
+    youtube: "#electricity #engineering #plug"
+ar:
+  at:
+    default: "2026-12-04T11:00:00Z"    # Instagram 03:00 PT Fri Dec 4 = 14:00 Riyadh, after 136 (00:00 PT; on hold, see above)
+    tiktok: "2026-12-04T11:30:00Z"     # 03:30 PT: 3 h after 136's Arabic TikTok (00:30 PT; on hold, see above)
+  title: "ليش وحدة من رجول الفيشة أطول؟ 🔌"
+  text: |
+    أطول رجل في هذي الفيشة ما تشيل كهرباء أبد! 🔌
+    تنفع بس لما يصير شي غلط. الكهرباء ورا فتحتين عليهم أغطية بلاستيك، والرجل الطويلة تفتحها، عشان كذا ما يدخل إلا فيشة. وتوصل جسم التوستر المعدني بالأرض، فالكهرباء الزايدة تهرب لها، وفيوز صغير يحترق. وبعد الحرب كان فيوز البيت أكبر من سلك لمبة، عشان كذا صار لكل فيشة فيوزها. ومن الثمانينات، رجلين الكهرباء مغطاة ببلاستيك ما عدا الطرف. وهذي الفيشة بدت في بريطانيا قبل ثمانين سنة، وتستخدمها بيوت من أيرلندا للسعودية.
+    منشن صاحبك اللي داس على فيشة وهو حافي 👇
+  next: "مراية جانبية عليها تحذير 🚗"
+  seo: "لماذا إحدى أرجل القابس الكهربائي الثلاثي أطول من الباقي؟ الرجل الطويلة لا تحمل الكهرباء. هي تفتح الأغطية البلاستيكية التي تحمي فتحتي الكهرباء، فلا يدخل إلا قابس. وتصل الجسم المعدني، مثل جسم محمصة الخبز، بالأرض، فيهرب التيار الزائد وينصهر الفيوز. وبعد الحرب العالمية الثانية كان فيوز البيت كله أكبر من سلك المصباح، فصار لكل قابس فيوزه الخاص، صغير للمصباح وأكبر للغلاية. ومنذ عام ١٩٨٤ صارت رجلا الكهرباء مغطاتين بالبلاستيك ما عدا الطرف. وبدأ هذا القابس في بريطانيا عام ١٩٤٧ ويُستخدم من أيرلندا إلى السعودية."
+  tags:
+    tiktok: "#الكهرباء #القابس #هندسة #كيف_يعمل #معلومات"
+    instagram: "#الكهرباء #هندسة #فيزياء #كيف_يعمل #معلومات"
+    youtube: "#الكهرباء #هندسة #القابس"

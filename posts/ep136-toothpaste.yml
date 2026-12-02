@@ -1,0 +1,40 @@
+episode: 136
+date: 2026-12-04
+video:
+  en: media/ep136-toothpaste-en.mp4
+  ar: media/ep136-toothpaste-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-04T14:00:00Z"    # 06:00 PT Fri Dec 4, after 135 (135's line 10 promises it)
+  title: "Why Don't Striped Toothpaste Colors Mix? 🪥"
+  text: |
+    Nothing inside a striped toothpaste tube keeps the colors apart. 🪥
+    Toothpaste is thick, a bit like ketchup, so it does not swirl, and squeezing only pushes the paste along. That is why the colors stay put. At the factory, the tube is filled with the colors side by side, like slices of pizza. Stripes started in the 1950s with a different trick: the color sat around a little pipe in the neck, white paste ran up the pipe, and the squeeze pushed color in through holes. A patent for a striped tube was filed in 1955. Cut one open today and you find one chamber.
+    Tag the friend who squeezes the tube from the middle 👇
+  next: "a plug with one extra long pin 🔌"
+  seo: "Why don't the colors in striped toothpaste mix? Nothing inside the tube keeps them apart. Toothpaste is thick, a bit like ketchup, so it does not swirl, and squeezing only pushes the paste along. Even ketchup and mayonnaise in one squeezed bag do not fully mix. At the factory, the tube is filled with the colors side by side, like slices of pizza. Stripes started in the 1950s with a different trick: the color sat around a little pipe in the neck, white paste ran up the pipe, and the squeeze pushed color in through holes. A patent for a striped tube was filed in 1955. Cut one open today and you find one chamber."
+  tags:
+    tiktok: "#toothpaste #howitworks #engineering #science #learnontiktok"
+    instagram: "#toothpaste #engineering #science #howitworks #dailyfacts"
+    youtube: "#toothpaste #engineering #science"
+ar:
+  at:
+    default: "2026-12-04T08:00:00Z"    # Instagram 00:00 PT Fri Dec 4 = 11:00 Riyadh, after 135 (15:00 PT Thu; on hold, see above)
+    tiktok: "2026-12-04T08:30:00Z"     # 00:30 PT: 6 h after 135's Arabic TikTok (18:30 PT Thu; on hold, see above)
+  title: "ليش ألوان معجون الأسنان ما تختلط؟ 🪥"
+  text: |
+    ما فيه شي داخل أنبوب معجون الخطوط يفصل بين الألوان! 🪥
+    المعجون سميك مثل الكاتشب، والسميك ما يتخلط. والعصر بس يدفعه لقدام، عشان كذا الألوان تبقى مكانها. في المصنع يعبّون الأنبوب بالألوان جنب بعض، مثل شرايح البيتزا. والخطوط بدت في الخمسينات بحيلة ثانية: اللون كان حول ماسورة صغيرة في الرقبة، والأبيض يمر فيها، والعصر يدفع اللون من فتحات. وسجلوا براءة أنبوب الخطوط قبل سبعين سنة. لو قطعته اليوم تلقى حجرة وحدة.
+    منشن صاحبك اللي يعصر المعجون من النص 👇
+  next: "فيشة فيها رجل طويلة 🔌"
+  seo: "لماذا لا تختلط ألوان معجون الأسنان المخطط؟ لا يوجد داخل الأنبوب شيء يفصل بين الألوان. المعجون سميك مثل الكاتشب فلا يدور ولا يختلط، والعصر يدفعه إلى الأمام فقط. وحتى الكاتشب والمايونيز في كيس واحد لا يختلطان جيدًا عند العصر. وفي المصنع يُملأ الأنبوب بالألوان جنبًا إلى جنب مثل شرائح البيتزا. وبدأت الخطوط في الخمسينيات بحيلة أخرى: كان اللون حول أنبوب صغير في العنق، يمر فيه المعجون الأبيض، ويدفع العصر اللون من فتحات. وسُجلت براءة اختراع أنبوب الخطوط عام ١٩٥٥. وإذا قطعته اليوم تجد حجرة واحدة."
+  tags:
+    tiktok: "#معجون_الأسنان #هندسة #كيف_يعمل #معلومات #علوم"
+    instagram: "#معجون_الأسنان #هندسة #علوم #كيف_يعمل #معلومات"
+    youtube: "#معجون_الأسنان #هندسة #علوم"
