@@ -19076,3 +19076,332 @@ Open after this pass
 - Zero list now (the 03:08 list minus the four done here; grep 03:05 PT, zero everywhere): steam iron, hair straightener, curling iron, baby monitor, stroller, brake pad, car horn, Wi-Fi
   router, key duplicating machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk, glue stick, mousetrap, fly swatter, bug zapper, nail
   gun; passing hits to check first: compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors.
+
+## 2026-12-02 04:17 PT (hourly runner, cloud run, 197th without Chrome; ten everyday "why" builds that were at zero everywhere, and the ring test as the jam build's fix)
+
+Eight page-reader reports on 44 addresses (35 read whole, 4 in part, 5 failed) and 30 searches for the ten builds below: seven in the first group, then, after a second round of reports,
+the late merge, the music shuffle and the surge protector, with the ring test as the jam build's fix. Same conventions as the 03:08 and 03:14 entries: quotes are the pages' words as the
+readers relayed them, "not on the page" means not in the part read, [S] is a summary that is not used as a fact, "ours" is our own arithmetic or wording. The seven builds were at zero in
+ideas.md, LINEUP.md, episodes.yml and the kit/series file names (word-boundary grep at 04:00 PT, two or three phrasings each) and fit the owner's topic rule of Nov 29 (a normal person uses
+it every week and has wondered about it; one lesson a viewer can retell) and claude/build-it-performance.md (an everyday thing with a surprise; football; the Gulf). The trend and free-tool
+searches of this run (short-form trends for December 2026, YouTube Shorts December 2026, free AI video, open video models, Higgsfield December 2026, YouTube's inauthentic-content rule,
+science-Short hooks, Reels trends December 2026, Adobe Firefly promotions, Spotify Wrapped 2026, Veo and Flow free credits, Kling, Hailuo and Grok free credits) returned addresses that are
+almost all already in this file (checked by grep, name by name), so nothing was written for them again; the few that are not are read in the second pass (the lead pages) or listed under
+"Unread leads" at the end. Nothing here needs a video job or a still.
+
+Everyday builds
+
+- Phantom traffic jams, "Why do traffic jams appear out of nowhere?" (Wikipedia "Traffic wave", whole, about 4,960 characters; the Sugiyama et al. paper in New Journal of Physics,
+  "Published 4 March 2008", whole text; ScienceDaily's 2008 press release, whole). Definition: "a small perturbance with no obvious causation" builds "a chain of equidistant moving
+  vehicles" in free-flow traffic; "Traffic waves travel backwards relative to the cars themselves"; also called "stop waves, ghost jams, traffic snakes or traffic shocks". The ring
+  (Sugiyama, Fukui, Kikuchi and others): "The experiment was carried out at the track at Nakanihon Automotive College." "The circumference is 230 m, and the number of vehicles is 22." "The
+  drivers were requested to cruise at about 30 km h−1." "small fluctuations appeared in the headway distances"; "several vehicles are forced to stop completely for a moment"; "The snapshot
+  3 min later shows that a jam has been formed", "A jam consists of five vehicles", it "propagates in the opposite direction to the movement of vehicles" with "a velocity of roughly 20 km
+  h−1" while cars outside it "move freely (∼40 km h−1)"; with 23 vehicles "a jam cluster was formed" too. The date of the run is not on the page (footnote 14: a preliminary run "was done
+  for a science TV program" in 2000). Cause: ScienceDaily (an Institute of Physics release): "tiny fluctuations in speed, always existing when drivers want to keep appropriate headway
+  space, have a cumulative effect"; the paper: "Even a tiny fluctuation grows larger" and "a bottleneck is only a trigger and not the essential origin of a traffic jam." Ours: 230 m for 22
+  cars is about 10.5 m a car with its own length, and a lap at 30 km/h takes about 28 s. Fix: none on these three pages (Wikipedia's "increasing headways and reducing brake use" is tagged
+  [unreliable source?]; ScienceDaily says only that "it might be possible" to stop jams by limiting the cars that enter a toll road); the fix is the ring-test bullet in the second pass
+  (one car holding a steady speed). Avoid: "jams move backward at 20 km/h" as a general law (one five-car run and one 1967 highway photo the paper cites); "braking causes jams"
+  (ScienceDaily says so, the paper says speed fluctuations); "first experimental proof" (the paper's own claim). Ours (untested): hook "If you send twenty-two cars around a circle at the
+  same speed, congrats, you just built a traffic jam." (13); the reveal is the ring; tag "The jam was my fault. Sorry to everyone behind me."; cover question "Why do traffic jams appear
+  out of nowhere?"
+  [Traffic wave](https://en.wikipedia.org/wiki/Traffic_wave),
+  [Sugiyama et al., New Journal of Physics 10, 033001](https://ir.library.osaka-u.ac.jp/repo/ouka/all/93262/NewJPhys_10_033001.pdf),
+  [ScienceDaily, Mar 2008](https://sciencedaily.com/releases/2008/03/080304075707.htm)
+
+- The electric car's warning sound, "Why do electric cars make a sound?" (Wikipedia "Electric vehicle warning sounds", 79,860 of 99,416 characters word for word, the rest a reference list;
+  the US Federal Register final rule of 14 Dec 2016, only the first 79,844 of 747,623 characters word for word: header, summary, dates, background; the readers' own tool summaries of these
+  two pages were partly wrong, so only the verbatim parts are used). Why: "vehicles operating in all-electric mode produce less noise than traditional combustion engine vehicles"
+  (Wikipedia); "Both blind and sighted pedestrians have greater difficulty detecting hybrid and electric vehicles at low speeds." (the rule). The sound need not copy an engine: the alert
+  need not be "recognizable as a vehicle with an internal combustion engine (ICE)" (the rule); Wikipedia: sounds range "from clearly artificial (such as beeps and chimes) to those that
+  mimic engine sounds." Required "at speeds up to 30 km/h (18.6 mph)" (the rule; Wikipedia says 18.6 mph in one place and 20 mph in another). The US law: "The Pedestrian Safety Enhancement
+  Act of 2010" was "signed into law by President Barack Obama on January 4, 2011". The rule is FMVSS No. 141, Federal Register "Wednesday, December 14, 2016": "This rule is effective
+  February 13, 2017." "Initial compliance ... September 1, 2018. Full compliance is required on September 1, 2019." Wikipedia instead says NHTSA "issued its final ruling in February 2018"
+  with "full compliance in September 2020" (it cites a 2018 headline about a later deadline; the Federal Register notice of 26 Feb 2018 came up in a search and was not read): a script says
+  "the 2016 rule said" or waits for that notice. The sound: "any four non-adjacent one-third octave bands between 315 Hz and 5000 Hz" (a two-band option "between 315 Hz and 3150 Hz"); the
+  proposed "one tone no higher than 400 Hz" was dropped ("The final rule does not adopt these proposed requirements."); pitch shifting "is not required in the final rule"; "The alert sound
+  must not require activation by the driver or the pedestrian."; under the 2010 Act NHTSA may not allow "an off switch or volume control switch that allows the driver to turn off or turn
+  down the alert sound". EU: Regulation (EU) No 540/2014 (approved April 2014), the sound "from July 1, 2019" for new types and "in all new quiet electric and hybrid vehicles registered
+  from July 2021", at "least 56 dBA" at "12 mph (20 km/h) or slower" and "a maximum of 75 dBA" (Wikipedia); Japan: guidelines in January 2010; China: September 2019. Crashes: hybrids "are
+  1.18 times more likely than an ICE vehicle to be involved in a collision with a pedestrian", which NHTSA "assumes that this difference ... is mostly attributable to the pedestrians'
+  inability to detect" (the rule); the 2009 NHTSA report "40-percent higher for HVs" and "twice as likely" in low-speed manoeuvres; the 2011 update "19-percent higher"; a dissent: TRL 2011
+  "little correlation between the rate of accidents with pedestrians and noise level" (Wikipedia). Benefit: "2,390 fewer injured pedestrians and pedalcyclists" (the rule) against "2,800"
+  (Wikipedia, the 2013 proposal): name the source with either. Pictures: the Nissan Leaf's "sine-wave sound system that sweeps from 2.5 kHz at the high end to a low of 600 Hz" (no brand on
+  screen); no page names the first car with such a sound (dated items: Toyota in Japan "In August 2010", Hyundai "September 2010 on its test fleet of BlueOn", the Chevrolet Volt "December
+  2010"). Avoid: "the fake engine sound is required" (the rule says it need not be an engine); "hybrids are twice as likely to hit pedestrians" (a 2009 slow-manoeuvre figure; the overall
+  figure is 1.18); "drivers can never switch it off" (the rule bars an off switch, Wikipedia records earlier cars with one); a compliance year without its page; the [citation needed] UK
+  Leaf button sentence. Ours (untested): hook "If you build a car that makes no sound, congrats, you just built a car nobody hears coming." (9); break "People on the street cannot hear it
+  at low speed"; fix "A speaker that hums until 30 km/h"; break "Which sound?"; fix "The rule names pitch bands, not a tune"; tag "It hums when I reverse. My cat thinks it is a very large
+  bee."
+  [Electric vehicle warning sounds](https://en.wikipedia.org/wiki/Electric_vehicle_warning_sounds),
+  [Federal Register, 14 Dec 2016](https://www.govinfo.gov/content/pkg/FR-2016-12-14/html/2016-28804.htm)
+
+- Why the last 20 percent of a phone charges slowly (Battery University BU-409, "Charging Lithium-ion", article body read in full: the first 39,907 of 52,379 characters, the rest
+  navigation; "Last Updated: 25-Oct-2021", its figures "Courtesy of Cadex"; SlashGear, 22 Mar 2026; Engadget, 9 Nov 2026; all whole). How: BU: "typically charge to 4.20V/cell. The
+  tolerance is +/–50mV/cell."; two stages, constant current and then a "saturation charge" (its Figure 1); "Full charge is reached when the current decreases to between 3 and 5 percent of
+  the Ah rating." (the page also says "3 percent" later); "A continuous trickle charge would cause plating of metallic lithium and compromise safety."; "To minimize stress, keep the
+  lithium-ion battery at the peak cut-off as short as possible."; Engadget: "Chargers push a constant current until the cell hits its voltage limit, then hold the voltage and let the
+  current fall away." and "So the car slows the charge down on purpose, long before anything bad happens." (its reason: lithium plating); SlashGear: the battery management system
+  "automatically reduce[s] the current" and "This prevents the battery from overheating." Times: BU: "the complete charge time is about 2–3 hours" (energy cells at 0.5C–1C); its Table 2 at
+  4.20 V: "180 min" with "~85%" at the cut-off and "100%" with full saturation (the table does not say whether the time includes saturation); "charge-and-run" charging "in one hour or
+  less" without saturation reaches "about 85 percent"; "A high current charge will, however, quickly fill the battery to about 70 percent." (no time). Company or unsourced claims only:
+  Engadget: "by the company's own figures, the car can add up to 200 miles in 15 minutes at a Supercharger"; BYD "says" 10 to 97 percent in nine minutes; SlashGear: phones reach 80% "in
+  under 30 minutes" and EVs "around 15 minutes" (no source). The 80 percent rule: BU states none (EVs and satellites "avoid full charge to achieve long service life"); Engadget: "So past
+  about 80 percent, the car asks the charger to cut the current." (no source); SlashGear: Tesla, Apple and Samsung "explicitly recommend capping the max charging level at 80%". Disputes:
+  plating is "permanent in nature" (SlashGear) against "partially irreversible" (Engadget); BU ties plating to overcharging above 4.30 V and to trickle charging, the news pages to current
+  forced into a crowded anode near the top; BU's text says saturation adds "about 10 percent" while its table shows 85% to 100%. Avoid: "every brand slows after 80%"; "plating is
+  permanent"; the BYD and Supercharger minutes as general facts; "3%" alone. Ours (untested): hook "If you charge a battery at full speed all the way to the top, congrats, you just built a
+  battery that wears out." (14); the picture is a fast fill, then a hold at 4.20 V while the current falls away; tag "My phone says 80% in thirty minutes. The last 20% takes my whole
+  lunch."; cover question "Why does the last 20% of charging take so long?"
+  [Battery University BU-409](https://batteryuniversity.com/index.php/learn/article/charging_lithium_ion_batteries),
+  [SlashGear](https://www.slashgear.com/2125532/why-battery-charge-slower-last-20-percent), [Engadget](https://engadget.com/2307731/why-ev-fast-charging-slows-after-80-percent)
+
+- The check digit in a card number, "How does a form know your card number is wrong?" (Wikipedia "Luhn algorithm", whole, 10,435 characters, its check-digit formula came out blank;
+  Wikipedia "Hans Peter Luhn", whole; Scientific American's explainer, whole, the example card's digits only in a graphic). What: "a simple check digit formula used to validate a variety
+  of identification numbers"; "when a human is entering a number, a computer can quickly check it for errors"; "It is not intended to be a cryptographically secure hash function; it was
+  designed to protect against accidental errors, not malicious attacks." It detects "all single-digit errors, as well as almost all transpositions of adjacent digits"; it misses the swap
+  of "09 to 90 (or vice versa)" and the twin errors "22 ↔ 55, 33 ↔ 66 or 44 ↔ 77". Wikipedia's worked example: payload "1789372997", table sum "56", full number "17893729974". Scientific
+  American: a Visa example sums to "75, which is not a multiple of 10", so "the card number should have ended in a 3 because 67 + 3 = 70"; "passing Luhn's algorithm does not guarantee a
+  credit card number is valid". Who and when: "IBM scientist Hans Peter Luhn"; "US patent 2950048A," "Computer for Verifying Numbers," "published 23 August 1960, issued 23 August 1960"
+  (Wikipedia; Scientific American: "who patented it in 1960"); Wikipedia's text also says "devised back in 1954" but no page gives a filing date: check a patent page before a script says
+  1954. Luhn: born 1 July 1896 in Barmen, Germany; died 19 August 1964 in Armonk, New York; trained in printing in Switzerland; "a communications officer in the German Army during World
+  War I"; invented "a thread-counting gauge (the Lunometer)"; "He joined IBM as a senior research engineer in 1941"; "Awarded over 80 patents"; "one of the earliest practical hash
+  functions in the 1950s"; "apparently coined the term business intelligence" in a 1958 paper. Uses (Wikipedia's list): credit card numbers, IMEI numbers, CUSIP numbers, the ICCID of SIM
+  cards, Italian VAT numbers, USPS tracking numbers ("a modified Luhn algorithm"); "Most credit card numbers and many government identification numbers use the algorithm." Card layout
+  (Scientific American only): "The first digit is the major industry identifier. Visa cards always begin with a 4, and Discover cards always start with a 6."; "The next five to seven
+  digits pinpoint the bank or institution that issued the card."; "The final digit, sometimes called the check digit, has nothing to do with financial institutions." Avoid: "all credit
+  cards use it" (Scientific American "All mainstream", Wikipedia "Most"); "it catches any typo"; "barcodes, bank accounts and ISBNs" (only Scientific American); Visa "always" a 4 (one
+  page); "16 digits" (only in an image caption); the Sandra Bullock paragraph (sourced to social media); any 1954 date. Ours (untested): hook "If you add one extra digit that checks all
+  the others, congrats, you just built a card number checker." (11); break "People mistype long numbers"; fix "A check digit"; break "A swap of zero and nine slips through" (the page's own
+  exception); tag "I swapped two digits and the form caught it. Unless they were zero and nine."
+  [Luhn algorithm](https://en.wikipedia.org/wiki/Luhn_algorithm), [Hans Peter Luhn](https://en.wikipedia.org/wiki/Hans_Peter_Luhn),
+  [Scientific American](https://www.scientificamerican.com/article/what-is-the-luhn-algorithm-the-math-behind-secure-credit-card-numbers/)
+
+- Why windows have two panes, "Why do windows have two panes of glass?" (Wikipedia "Insulated glazing", whole, about 37,628 characters; the US Department of Energy's "Window Types and
+  Technologies", whole). Wikipedia: "Insulating glass (IG) consists of two or more glass window panes separated by a space to reduce heat transfer"; "The space in between the panes
+  provides the bulk of the insulation effect."; "argon is often used as it gives far superior insulation"; "Argon has a thermal conductivity 67% that of air, krypton has about half the
+  conductivity of argon."; a gap that is too wide lets "convection currents begin to flow carrying heat between the panes"; "most sealed units achieve maximum insulating values using a
+  space of 16–19 mm (0.63–0.75 in)" (the Energy Department says the space is "usually about 1/2"": the pages differ, so say "about 12 to 19 mm"); spacers: "metal spacers conduct heat
+  (unless the metal is thermally improved)" and are "filled with or contain desiccant to remove moisture trapped in the gas space during manufacturing"; fogging: "condensation collects
+  between the layers of glass when the perimeter seal has failed" and "can generally only be eliminated by replacing the IGU"; "IG units typically last from 10 to 25 years, with windows
+  facing the equator often lasting less than 12 years." (uncited: attribute it). Numbers: "Single pane glass is a very poor insulator (R-value of around 1, RSI below 0.2)"; a clear
+  air-filled unit "typically has an RSI-value of 0.35 K·m2/W". Low-e (Energy Department): "A low-e coating is a microscopically thin, virtually invisible, metal or metallic oxide layer";
+  Wikipedia: the coatings "have the effect of reflecting infrared light, and blocking or attenuating portions of the ultraviolet and visible light spectra."; for hot climates the coating
+  "transmits as little of the sun's non-visible infrared radiation as possible", a spectrally selective low-e "filtering out 40% to 70% of the heat normally transmitted"; low-e windows
+  "typically cost about 10% to 15% more than regular windows, but they reduce energy loss by as much as 30% to 50%" (low-e against regular windows, "as much as"); "Insulated window glazing
+  primarily lowers the U-factor, but it also lowers the SHGC." (ours: in a Saudi summer the same gap that holds winter heat in slows the outdoor heat; no Gulf page was read). History:
+  patented "in the United States by Thomas Stetson in 1865"; "Possibly the earliest use of double glazing was in Siberia" (Henry Seebohm "in 1877", cited to a 1901 book); "began in
+  Scotland, Germany, and Switzerland in the 1870s" (cited to an infographic); "developed into a commercial product in the 1930s"; "a product was announced by the Libbey-Owens-Ford Glass
+  Company in 1944"; Thermopane "registered as a trademark in 1941" (the dates on the page do not line up: check a maker's page before a script gives one). Avoid: "argon is 67% better than
+  air" (its conductivity is 67% of air's); "double glazing cuts energy 30-50%" (that is low-e against regular windows); "Thermopane" as a common word ([citation needed]); "low-e blocks
+  Wi-Fi" ([citation needed]); "double glazing began in Siberia" (the page says "Possibly"); R-1 against R-3 (mixed units, uncited). Ours (untested): hook "If you trap a layer of gas
+  between two sheets of glass, congrats, you just built a double-glazed window." (12); break "One pane is a very poor insulator"; fix "A sealed gap"; break "Too wide a gap starts a loop of
+  moving air"; fix "A narrow gap, about 16 to 19 mm on one page"; break "Damp air fogs the gap"; fix "A spacer full of desiccant"; tag "Two panes, one gap, and Dad still opens the window
+  to check the weather."
+  [Insulated glazing](https://en.wikipedia.org/wiki/Insulated_glazing), [Energy Saver, Window Types and Technologies](https://www.energy.gov/energysaver/window-types-and-technologies)
+
+- Why cooking gas smells, "Why does cooking gas smell?" (Wikipedia "Odorizer", whole; Connecticut PURA, whole; Texas Public Radio, 2015, whole, an article of about 250 words; the National
+  Grid "odor fade" page answered client_error, so odor fade is not sourced: do not retry). "Natural gas has no odor." (Connecticut) and "Natural gas doesn't smell." (TPR); "Gas companies
+  add a harmless chemical called mercaptan to give it its distinctive 'rotten egg' smell." (Connecticut); "All natural gas and propane pipeline gas in Connecticut is odorized." (that state
+  only). Wikipedia: tert-butylthiol is "the main ingredient in many gas odorant blends"; tetrahydrothiophene "used as an odorant for natural gas"; isopropyl mercaptan "is used as an
+  odorant for natural gas"; methanethiol "is added to natural gas as an odorant"; ethanethiol "is used in liquefied petroleum gas (LPG)"; "Odorants used for natural gas vary from country
+  to country, depending on gas distribution regulations." TPR (a CPS Energy employee): "Just about two tablespoons is enough to odorize gas for 32 homes for a month." (one utility's
+  claim); "in accordance with regulations, CPS makes it stink." Sensitive: TPR: "In 1937, a natural gas leak caused a big explosion, destroying a school in New London, Texas."; Wikipedia
+  says the odorizer was "said to have been developed in response to" that explosion: a script says at most that one sentence, with no casualty number and no picture. Not on any page read:
+  a smell threshold, the year a law required odorizing, odor fade, that some people cannot smell it. What to do (Connecticut PURA, word for word, a US page: a Saudi cut needs a Saudi page,
+  none read): "Go to a phone that is not near the smell and call your local gas company right away."; "(If the smell is strong or you are unsure, leave the building and then call.)";
+  "Don't smoke or strike any matches."; "Don’t use any electrical equipment or lights that might create a spark in the area of the odor."; "If the odor is strong, leave the premises
+  immediately and tell others to leave. Then, call your local gas company from a neighbor's home."; "NEVER turn the gas back on once it has been shut off due to a safety concern."; "Call
+  your gas company or 911 for help." Avoid: "mercaptan is the rotten-egg chemical" (Wikipedia: methanethiol "reminiscent of rotten eggs or cabbage", ethanethiol "resembles odor of leeks,
+  onions, durian, or cooked cabbage"); "two tablespoons odorize 32 homes" as a general figure; "the Peerless odorizer was the first" (flat and uncited); any casualty figure; any step that
+  is not on an official page; no joke about the leak itself. Ours (untested): hook "If your gas has no smell, congrats, you just built a leak nobody can find." (6); fix "Add a smelly
+  chemical"; the second break is "Then the smell shows up: what do you do?" with the official steps as the fix; the tag jokes about the smell of the chemical, never about a leak.
+  [Odorizer](https://en.wikipedia.org/wiki/Odorizer), [Connecticut PURA](https://portal.ct.gov/pura/gas-pipeline-safety/what-to-do-if--you-smell-natural-gas),
+  [Texas Public Radio, Oct 2015](https://www.tpr.org/news/2015-10-08/whats-that-smell-how-natural-gas-is-odorized-for-safety)
+
+- The free kick that curves, "How does a football bend around a wall?" (Wikipedia "Roberto Carlos", the first 39,947 of 117,688 characters word for word, the rest [S]; "1997 Tournoi de
+  France", whole; "Magnus effect", whole; Physics World, whole; ScienceDaily, Sep 2010, whole; the APS 2009 abstract "The Roberto Carlos Spiral", 561 characters; a Scientific American blog
+  post, whole). The kick: "on 3 June 1997" (Wikipedia, Carlos); "In the 21st minute of the opening match between France and Brazil" (the tournament page; the tournament ran "3–11 June");
+  "on that early summer night in Lyon" (Physics World); the score and the stadium are not word for word on any page (the readers' summary of the Carlos page says 1–1: unverified).
+  Distance: the pages disagree: "a bending 40-yard free kick" (Carlos), "curling from a 33.13-metre distance" (tournament page), "around 35 m from the French goal" (Physics World), "from
+  35m" (ScienceDaily), "from about 30 meters out" (Scientific American): say "about 35 metres" only with "pages say 30 to 40". Speed and spin of this kick: not on any page (the Carlos page
+  says his bending shots and free kicks "have been measured at over 105 miles per hour (169 km/h)": his shots in general). What it did: Physics World: the ball was "heading so far to the
+  right that it initially cleared the wall of defenders by at least a metre", curved left and "entered the top right-hand corner of the goal"; Scientific American: "swinging well wide of a
+  wall of French defenders, hooking viciously to the left", off the "inside of the goalpost"; Wikipedia: "The ball curled so much that the ball boy ten yards to the right ducked"
+  (ScienceDaily: "ten metres"); the goalkeeper Fabien Barthez "who just stood in place" (Wikipedia). The physics: "The most readily observable case of the Magnus effect is when a spinning
+  sphere (or cylinder) curves away from the arc it would follow if it were not spinning."; spin "adds to the air velocity on one side of the object and decreases the velocity on the other
+  side", and "This pressure difference results in a force perpendicular to the direction of travel."; "Accurate quantitative predictions of the force are difficult."; Magnus "demonstrated
+  the effect ... in 1852" (all Wikipedia "Magnus effect"). The spiral: Dupeux, Le Goff, Quéré and Clanet, "The spinning ball spiral", New Journal of Physics, "published Sept. 2, 2010" (DOI
+  10.1088/1367-2630/12/9/093004): friction "slows it down enough for the spin to take on a greater role in directing the ball's trajectory" (ScienceDaily); "the ball's velocity decreases
+  more quickly than its spin rate, and at a certain point the spin becomes dominant" (Scientific American); the trajectory "is a spiral, the curvature of which increases exponentially"
+  (the APS abstract); the kick "seemed to bend significantly more at the end of its flight" (Physics World); "For a well-struck soccer ball, the researchers estimate, one might expect a
+  gentle arc followed by a sharp hook at about 50 meters" (Scientific American: a generic estimate, not this kick). The method: small plastic balls "and a slingshot" fired through water,
+  so the kick itself was not measured; Physics World: the researchers believe "the wonder strike was no fluke", lists other proposed causes ("a gust of wind, a materials effect in the
+  ball, unusually dry localized conditions") and says "the case has never been closed"; Quéré's institution is École Polytechnique (ScienceDaily) or ESPCI (the others). Avoid: "greatest
+  free kick of all time", "defied physics", "no fluke" as settled fact, the 105 mph figure as this kick's speed, "50 m" for this kick, any spin rate (none on the pages). Care: a real
+  player: a cartoon figure and no real face; "a Brazilian defender, June 1997" on screen, the name in captions only. Ours (untested): hook "If you spin a football as you kick it, congrats,
+  you just built a banana kick." (9); break "A straight kick hits the wall"; fix "Spin the ball"; break "The bend comes late"; the reveal is the 1997 kick; tag "I tried it in the yard. The
+  ball bent around my neighbour's tea."; football is the Arabic channel's draw (the offside robot used an Arab World Cup story).
+  [Roberto Carlos](https://en.wikipedia.org/wiki/Roberto_Carlos), [1997 Tournoi de France](https://en.wikipedia.org/wiki/1997_Tournoi_de_France),
+  [Magnus effect](https://en.wikipedia.org/wiki/Magnus_effect), [Physics World](https://physicsworld.com/a/brazilian-wondergoal-was-no-fl/),
+  [ScienceDaily, Sep 2010](https://www.sciencedaily.com/releases/2010/09/100902073509.htm), [APS DFD 2009](https://archive.aps.org/dfd/2009/hm/8),
+  [Scientific American](https://www.scientificamerican.com/blog/observations/physics-of-free-kicks-the-hidden-advantage-of-long-distance-soccer-shots/)
+
+Second pass: four more page-reader reports that came back after the first draft of this entry (20 addresses: 15 read whole, 1 in part, 4 failed) and five more searches (one, on the
+crosswalk push button, found the topic already covered at line 13317 and was dropped). Same conventions. The late merge, the music shuffle and the surge protector were checked at zero at
+about 04:14 PT in ideas.md, LINEUP.md, episodes.yml and the kit/series file names; the word zipper only hits the clothing build (ep81, kit zipper, retired in episodes.yml), so a file for
+the late merge needs another name.
+
+The fix for the jam build, and three more everyday builds
+
+- The one car that calms the ring, the fix for the phantom-jam build above, "Can one car stop a traffic jam?" (Stern, Cui, Delle Monache and 11 others, the last author Daniel B. Work: the
+  arXiv abstract page, whole, "Submitted: 2017-05-04"; the arXiv PDF, only the first 39,949 of 70,853 characters word for word, the rest a reader's summary [S] that is not used as fact;
+  the University of Arizona research page, whole; the title is from the page address, "Dissipation of stop-and-go waves via control of autonomous vehicles"; the journal is Transportation
+  Research Part C: Emerging Technologies, volume 89, pages 205-221, "Published - Apr 2018", Elsevier, DOI 10.1016/j.trc.2018.02.005). What the paper says: "our experiments on a circular
+  track with more than 20 vehicles show that traffic waves emerge consistently, and that they can be dampened by controlling the velocity of a single vehicle in the flow." The track: "a
+  single-lane circular track of radius 41.4 meters to the center of the lane (260 meter circumference) with 21 to 22 vehicles"; "A fleet of 22 passenger vehicles ... One of the 22 vehicles
+  is the University of Arizona self-driving capable Cognitive and Autonomous Test (CAT) Vehicle." The control: "The first control strategy is to follow a fixed average velocity ...
+  implemented in Experiment A via an automatic control algorithm (called FollowerStopper) and in Experiment B via a carefully trained human driver. The second ... is a
+  proportional-integral (PI) controller with saturation."; "only one vehicle is ever controlled to dampen the traffic wave."; the set speeds were "U = 6.50 m/s", then 7.00, 7.50 and 8.00
+  m/s in experiment A and "6.25 m/s (14 mph ...)" and "7.15 m/s" in experiment B. The headline: "Compared to when waves are present, the Lagrangian control results in up to 40% less fuel
+  consumption, and a throughput increase of up to 15%." Table 1, experiment A, "Waves start" against "Autonomy 7.50m/s" at 292 s: speed deviation "3.31" to "0.64" m/s; fuel "24.6" to
+  "14.1" l/100km; braking "8.58" to "0.12" events per vehicle per km; throughput "1827" to "2085" veh/hr. Ours: those two fuel figures differ by about 43% (the text says "up to 40%": quote
+  the text) and 2085 against 1827 is about 14% more cars an hour. The authors' forecast, not a result: "flow control will be possible via a few mobile actuators (less than 5%)." Caveats:
+  "A key advantage of the ring road experimental setup ... is that it removes other effects like boundary conditions, merging lanes, or intersections."; the ring "mimic[s] a low
+  penetration rate". Not in the part read: where and when the runs were. [S] only, not facts: the other experiments' percentages (fuel 22.1% to 28.1% lower; one run with throughput down
+  2.5%), "future multi-lane experiments are needed", and a speed of 8.00 m/s that "inevitably induces a wave again". The page affiliations differ (Work at Vanderbilt on the journal page,
+  Illinois on the PDF): name no university. Avoid: "self-driving cars end traffic jams" (one 260 m single-lane ring, 21 to 22 cars, one controlled car); "fuel use drops 43%" (the text says
+  "up to 40%"); "one car fixes any jam" (the "less than 5%" line is a forecast); "the paper proves it for highways" (the page itself lists the missing merges and intersections). Ours
+  (untested): hook "If one car holds a steady speed, congrats, you just built a jam breaker." (14); break "Everyone brakes a little and the wave grows"; fix "One driver who keeps a steady
+  pace"; the reveal is the ring with the cars in a circle, a cartoon car and no brand; stat line "Up to 40% less fuel, in the paper's words"; tag "I held a steady speed for the whole road.
+  Behind me there was a very long horn."
+  [Stern et al., arXiv 1705.01693 (abstract)](https://arxiv.org/abs/1705.01693v1), [the PDF](https://arxiv.org/pdf/1705.01693.pdf),
+  [University of Arizona research page](https://experts.arizona.edu/en/publications/dissipation-of-stop-and-go-waves-via-control-of-autonomous-vehicl/)
+
+- The late merge, "Should you merge early or at the last moment?" (a Minnesota DOT sheet, "Oct. 2008", whole, 8,384 characters, no study named; an Iowa State technical brief on improving
+  the effectiveness of the zipper merge, Dec 2024, by Savolainen, Gates and Brown, whole, 15,428 characters, the title from the page address; a Yahoo news page on a "passing lane closed
+  ahead" sign answered 302 and then PROVENANCE_REQUIRED, so it is unread: do not retry). The name: Minnesota calls it "Late Merge" and the media "Zipper"; Iowa: "a late merge strategy
+  (known as the zipper merge) was developed by the Pennsylvania Department of Transportation (PennDOT). Under late merge lane control, a series of signs encourages drivers to stay in the
+  closed lane up to the start of the taper." (the readers report no year on either page). The signs: "The late merge system detects when traffic is slow or congested and several electronic
+  changeable message signs placed along the route are activated to say 'Use Both Lanes' and 'Take Turns At Merge'." Why people leave the lane early: "Drivers are taught to obey the traffic
+  signs and merge over when they are requested to do so. Therefore, most motorists start to merge as soon as they see warning signs." (Minnesota); "Drivers typically prefer to merge early
+  into the open lane regardless of the lane control strategy." (Iowa). The rule of the road, Minnesota only and for Minnesota: "you can continue in either lane until you are told to
+  actually leave the lane." Results: Minnesota (no study named): "We reduce the overall length of the backup by up to 50% (40% is common)."; "we reduce the difference in speeds between the
+  two lanes."; "Our analysis has shown that the Zipper System has no effect on travel time through the work zone." Iowa: no queue or delay numbers, "mixed results related to its safety and
+  operational efficiency have been found"; its field tests ran "in 2023 and 2024 at four freeway work zone lane closures (one in Missouri and three in Michigan)", the message signs "did
+  show 1% to 2% increases" in use of the closed lane at the least busy site (about 940 vehicles an hour), with "results varied significantly across sites". Crashes: no number on either
+  page; Iowa says closures bring "significant variability in travel speeds" that "potentially elevates the risks for some of the most common types of work zone crashes, such as rear-end
+  and sideswipe crashes" ("potentially", not measured); Minnesota says "'Road Rage' is reduced significantly" with no data. Limits: "do not expect everyone to follow you." (Minnesota);
+  compliance "relies on both the cooperation and compliance of drivers" and older drivers showed "lower compliance rates" (Iowa); it "works better at sites with moderate to high traffic
+  volumes" (Iowa, credited to "the research literature", uncited). Where: "Dynamic lane merge is most often implemented on urban freeways and for two-to-one lane drops." (Iowa); speed
+  thresholds that switch the signs on "typically range from 20 to 40 mph" (Iowa); Minnesota's sheet names I-35 between Faribault and Owatonna "Starting in the 2009 construction season" (a
+  plan on a 2008 page, not a result). No Gulf page was read. Avoid: "the zipper merge cuts jams in half" (Minnesota says "up to 50% (40% is common)" with no study: a script says "Minnesota
+  says"); "it reduces crashes" (no crash numbers); "it speeds up your commute" (Minnesota: "no effect on travel time"); "drivers who merge early are rude" (the pages call early merging a
+  taught habit and a preference); "merging late is the law everywhere" (one state's sheet); any year for PennDOT's idea. Ours (untested): hook "If two lanes take turns, congrats, you just
+  built a late merge." (12); break "Everyone leaves the closing lane early and the backup grows"; fix "Use both lanes, then take turns at the merge"; break "Not everyone follows the sign";
+  fix "Signs that switch on only when traffic slows"; the reveal is the two signs on a highway; stat line "Minnesota says up to 50% shorter, 40% is common" (the source named on screen);
+  tag "I drove to the end of the lane. Everyone looked at me like I owed them money."; a Saudi cut needs a Saudi page (none read).
+  [Minnesota DOT, Late Merge sheet](https://www.dot.state.mn.us/trafficeng/workzone/doc/When-latemerge-zipper.pdf),
+  [Iowa State technical brief, Dec 2024](https://publications.iowa.gov/52208/2/TPF-5_438__improving_effectiveness_zipper_merge_tech_brief.pdf)
+
+- Why shuffle plays the same artist twice, "Why does shuffle play the same artist twice?" (Spotify Engineering, 28 Feb 2014, unsigned, whole, about 6,378 characters; Spotify Engineering,
+  13 Nov 2025, by Ludvig Borgne, Staff Engineer, and Chidem Sahiner, Senior Product Manager, whole, about 12,101 characters with the page chrome; Popular Science, 30 Nov 2021, whole, about
+  23,533 characters with sidebars; TechXplore, Feb 2015, whole, about 3,615 characters). Truly random: "we used Fisher-Yates shuffle to generate a perfectly random shuffling of a
+  playlist." (2014), defined as "the following two orders are equally likely to occur." Users asked "Why isn't your shuffling random?"; Spotify first replied "Hey! Our shuffling is
+  random!" and then blamed the "Gambler's fallacy" (a coin and a Thai-or-Indian lunch example): "we humans are sometimes bad at estimating probabilities." (2014). The 2025 post:
+  "statistical randomness doesn't always translate into perceived randomness."; "getting five heads in a row. It's a completely valid random outcome, but it doesn't feel random."
+  TechXplore, Mattias Petter Johansson ("Spotify software engineer"): "The problem is that to humans, truly random does not feel random."; Babar Zafar ("a lead developer"): "Our brain is
+  an excellent pattern-matching device."; the BBC's Dave Lee: "a sucker for coincidences", with the sample "AACBBCBACABBCCACCCCABBACBACABABB" and "It is random, but it sure will not feel
+  like it."; black came up "26 times in succession" at a 1913 Monte Carlo roulette table. The 2014 change: adapted from Martin Fiedler's blog post (called "complicated" and possibly "very
+  slow"; Spotify "modified it"), the idea borrowed from dithering: spread each artist's songs across the playlist; four songs "should appear roughly every 25%" of the playlist with gaps
+  that "vary randomly from about 20% to 30%" and "a random offset in the beginning"; the reason: "We learned that they don't like perfect randomness."; "rolled out to everyone using our
+  desktop client." The 2025 change, "Fewer Repeats" (the default for Premium): "Generate multiple random sequences." "Score each sequence for freshness." "Pick the freshest version of the
+  random sequences."; freshness penalises recently played tracks that appear early, checked "both within that playlist and across Spotify." Standard Shuffle stays: "a well-known method
+  called the Mersenne Twister", which "doesn't factor in recent plays", "which can lead to hearing the same songs." History (Popular Science, uncited in part): the first iPod Shuffle,
+  "January 11, 2005", "a screenless device smaller than a pack of gum"; Alex Ross, The New Yorker, 2004: "I have seen the future, and it is called shuffle."; Fiedler, "in 2007": "the
+  problem with conventional shuffle algorithms is that they are too random." The pages disagree: the 2014 post says the spread-out method was adopted then; the 2025 post says "For the last
+  5 years, Spotify's Shuffle was exactly that – random." and neither says what ran in between: a script says "in 2014 Spotify wrote about a spread-out shuffle" and does not say which one
+  runs today. Whether it was "less random on purpose": only Popular Science has "we're making it less random to make it feel more random", credited to Steve Jobs about Apple's Smart
+  Shuffle (link not read, no date); the 2025 post says "The task wasn't to make Shuffle less random, but to make it feel more fair and more fresh." Timing: Wrapped 2026 was predicted for
+  Wednesday Dec 2 (Official Charts, a prediction, see the 2026-11-25 entries above); this run did not check whether it is out. Avoid: "Spotify made shuffle less random on purpose" (only
+  Jobs's line says it, and the 2025 post denies it for Spotify); "you can never hear five songs by one artist in a row" (Popular Science's hyperbole, no source); "the gambler's fallacy
+  causes it" (the 2014 post's explanation, not established); "humans are bad at randomness" (the post says "sometimes"); "95% of users never change defaults" (a linked study, not read);
+  "Standard Shuffle used the Mersenne Twister in 2014" (the 2025 post says it of the current mode); "172 million subscribers" as a current number (a 2021 figure); "three and a half hours
+  to download a song" (unsourced). Care: a real company: no logo, name or card look on screen ("a music app"); the 2025 post is the company's own account of its work. Ours (untested): hook
+  "If songs are picked at random, congrats, you just built a shuffle people distrust." (14); break "Random picks can land on the same artist twice"; fix "Spread each artist out, about
+  every 25%"; break "Random can replay what you just heard"; fix "Make a few random orders and keep the freshest"; reveal the 2014 idea borrowed from dithering; stat line "Four songs,
+  about 25% apart, gaps of 20% to 30%" (the 2014 post's example); tag "My shuffle played the same band twice. I took it personally."
+  [How to shuffle songs, Spotify Engineering, 2014](https://engineering.atspotify.com/2014/02/how-to-shuffle-songs),
+  [Shuffle: making random feel more human, Nov 2025](https://engineering.atspotify.com/2025/11/shuffle-making-random-feel-more-human),
+  [Popular Science, 2021](https://www.popsci.com/technology/shuffle-play-history/), [TechXplore, Feb 2015](https://techxplore.com/news/2015-02-spotify-random-shuffle-mortals.html)
+
+- The surge protector, "Does a surge protector wear out?" (Schneider Electric's blog, 2021 by the address, "Guest Blogger", whole, about 16,457 characters; a NIST reprint of a 1998
+  article, a PDF whose OCR is garbled in places, so some quotes are approximate, whole, about 22,425 characters; Engadget, whole, about 16,161 characters, date not in the report; a New
+  Mexico State University safety sheet of 2015, no citations, whole, about 4,976 characters; Wikipedia "Surge arrester" answered 302 and then PROVENANCE_REQUIRED, so it is unread: do not
+  retry). How it works: "The MOV is the heart of surge suppressors." (NMSU); MOVs are "components that take the brunt of excess voltage and redirect it." (Engadget); "Surge Protectors are
+  designed to trap the voltage that exceeds those limits." (NMSU, limits "110-117 volts" for "120 voltage"); the energy goes "to ground or back to the source" (Schneider); no page gives a
+  tripping voltage. Where surges come from: "Very large surges could be induced when lightning strikes occur near to or directly onto a building." and "the majority of surges originate
+  inside buildings from sources such as capacitor and motor switching." (Schneider, no percentage). Wear: "MOVs wear out with use. As more surges are diverted, the MOVs life span shortens,
+  and failure becomes imminent." and "All MOVs will burn out after repeated power surges." (NMSU); "repeated exposure to these surges will degrade MOVs over time." (Schneider); "MOVs
+  degrade over time, with or without voltage surges" (Engadget); "There are no forewarning or visual indications given – just failure." (NMSU). When a failed part stays connected: "this
+  deposited energy will produce severe overheating" (NIST); "the heat generated could possibly damage or destroy the metal oxide varistors" (Schneider). The light: NIST 1998: "the
+  indications were in fact misleading" (two of 17 brands tested); "there might be one, two or even three pilot lights, with or without clear and reliable indication of their meaning."; "a
+  mere indicating light on an SPD installed in a manner that the user will not inspect seems a poor choice for an uninformed user."; the 1985 UL 1449 required "visual or audible
+  indication" and the 1996 second edition "no longer stipulates inclusion of a visible indication." Other pages: "If the light is off or flickering, your surge protection may no longer be
+  reliable." (Schneider); "On some, an unlit protection indicator means the surge-suppression components have failed." (Engadget); "the light may be 'on' or 'off' during proper operation."
+  (NMSU). Joules (NMSU only): "This rating, given in joules, tells you how much energy the surge protector can absorb before it fails."; "Look for a protector that is at least rated at 200
+  to 400 joules. For better protection, look for a rating of 600 joules or more."; Schneider uses kA instead ("from less than 20kA, up to several hundred kA") and says "Generally, the
+  higher the kA rating, the longer the life span." How long: Schneider: "The short answer is that it depends." and "Some may last a few years, while others may still be working after
+  decades of use."; Engadget: "Some manufacturers suggest considering replacement every three to five years," and "that's a suggestion and nothing more." Power strip or protector: "you
+  need to determine if you're actually using a surge protector or just a power strip, since the two look nearly identical." (Engadget); "Most surge protectors will continue to function as
+  a power strip, even though the surge trap mechanism may have been destroyed" and "There are a lot of power strips listed by UL that have no surge protection components at all." (NMSU).
+  Standards and safety lines (NMSU, one 2015 sheet): "meets the criteria for UL 1449, UL's minimum performance standard for surge suppressors"; "Generally, a clamping voltage more than 400
+  V is too high."; "USE ONLY SURGE PROTECTORS OR POWER STRIPS THAT HAVE AN INTERNAL CIRCUIT BREAKER."; Engadget: "avoid plugging things like space heaters into surge protector strips" and
+  "no standard surge protection device can handle a direct lightning strike." The pages disagree on lifespan (decades against a three-to-five-year suggestion), on whether wear needs
+  surges, on what a dark light means, and on silent failure (NMSU "no forewarning"; Engadget says some models "shut off outlets when the protection mechanism fails."). Avoid: "surge
+  protectors last three to five years" (a manufacturer suggestion, "nothing more"); "87 percent of power problems" (advertisement text on the NIST page); "thousands of fires a year"
+  (uncited, includes power strips and cords); "most surges come from inside buildings" as a number (none); "an unlit light means it failed" (it varies by model); the joule figures as a
+  standard (one sheet, no basis); anything about chaining strips (not on a page read); any direct-strike claim beyond Engadget's one line. Care: an electrical-safety topic, so a script
+  uses only the pages' own lines. Ours (untested): hook "If one small part takes every hit for you, congrats, you just built a surge protector." (16); break "Each hit wears that part out";
+  fix "A light that tells you when it is gone"; break "The light can lie"; fix "Replace an old one"; stat line "Two of 17 brands had misleading lights, NIST, 1998"; tag "My surge protector
+  is older than my TV. I choose to believe it is fine."
+  [Schneider Electric, how long should a surge protector last](https://blog.se.com/energy-management-energy-efficiency/electrical-safety/2021/12/20/how-long-should-a-surge-protector-last),
+  [NIST, "Lights don't tell"](https://www.nist.gov/document/lightsdonttellpdf),
+  [Engadget, replacing a surge protector](https://engadget.com/2277442/why-its-important-to-replace-surge-protector),
+  [NMSU, What to Know About Surge Protectors](https://safety.nmsu.edu/uploads/What-to-Know-About-Surge-Protectors.pdf)
+
+Leads on free tools and creator features (nothing here changes the plan: the video queue is closed and no still is needed)
+- Grok Imagine on a launch directory (Fazier, whole, about 18,222 characters, no date, "Copyright ©2026"; a sales page with a "Visit" button to imagine-grok.com that the page does not tie
+  to xAI): "Getting started is free. New users receive daily credits through a check-in system, with no credit card required."; "output up to 4K resolution and no watermarks" is said of
+  generated videos in general, not of the free tier. Not on the page: a daily or monthly limit, a clip length, an image count, commercial use. The second Grok page (creati.ai) answered
+  client_error: do not retry. Verdict: a lead only; no limits are known.
+- Kling's free plan (ImagineArt's blog, "Thu Nov 13 2025 • Updated Tue Mar 10 2026", Tooba Siddiqui, who "develops marketing content" at ImagineArt; a vendor page that sells its own
+  platform): "Kling AI provides 66 credits per day with a rollover policy upon free access and trial offerings from login."; "The free plan doesn't have any monthly credits."; "The
+  generated videos have watermarks and can't be used for commerical purposes." (sic); "The generated videos are of lower resolutions, like 360p or 540p."; "A 5-second video can consume 20
+  credits, depending on the AI video model."; "Free users don't get priority support and can queue a single task only." Ours: 66 credits is about three 5-second clips a day at that price.
+  Verdict: not usable for the channels (watermark, no commercial use); the paid prices on that page are "around" figures and are not used.
+- Instagram's Reels creator features (Marketing-Interactive, "published 17 April 2023", Chloe Tan, whole): a trends view with audio use counts, one editing screen, Reels Insights with
+  watch time, gifts in six more markets "in the coming weeks": all from 2023, so nothing new. The page notes "Meta paused its Reels bonus programme" in March 2023.
+- YouTube's rule on mass-produced content: the Engadget explainer failed (PROVENANCE_REQUIRED) and is unread; the policy text itself is already in this file (line 579, from YouTube Help
+  and TechCrunch).
+
+Unread leads (addresses from this run's trend and free-tool searches; none was opened): [Cult Media, short-form trends](https://blog.cultmedia.io/blog/short-form-video-trends),
+[MangoAgent, short-form trends 2026](https://www.mangoagent.ai/blog/short-form-video-trends-2026),
+[PostPlanify, statistics 2026](https://postplanify.com/blog/short-form-video-statistics-2026), [ShortVids, trends](https://shortvids.co/short-form-video-trends/),
+[Scovi, free AI video generators](https://scoviai.com/blog/free-ai-video-generator),
+[Picassoia, Google Flow free for students](https://blog.picassoia.com/google-flow-free-for-students-how-to-get-free-credits),
+[Atlas Cloud, Kling AI free](https://www.atlascloud.ai/id/blog/guides/kling-ai-free),
+[Hackernoon, YouTube's AI slop crackdown](https://hackernoon.com/youtubes-ai-slop-crackdown-cant-tell-a-directed-ai-film-from-a-bot-farm). Most are vendor blogs: read them only for a
+number that is not in this file.
+
+Open after this pass
+- The 26 Feb 2018 Federal Register notice for the electric-car sound compliance dates; a maker page for the charging figures and for the glazing dates; a patent page for Luhn's filing
+  date; a Saudi page for gas (LPG) safety steps; the score, stadium and speed of the 1997 free kick.
+- Ring test: where and when it ran (the rest of the PDF, 30,904 characters, came only as a summary). Late merge: a crash number from a state study (none on either page) and the year of
+  PennDOT's idea. Shuffle: what ran between 2014 and 2020, the date of Jobs's "less random" line, and whether Wrapped is out. Surge protector: a UL page for UL 1449 (the 2015 sheet is the
+  only standards source) and a basis for the joule figures.
+- Zero list now (the 03:14 list of 25 names, none built here, plus great circle and Mentos, zero everywhere at about 04:14 PT; 27 names): steam iron, hair straightener, curling iron, baby
+  monitor, stroller, brake pad, car horn, Wi-Fi router, key duplicating machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, denim, shower head, crayon, chalk,
+  glue stick, mousetrap, fly swatter, bug zapper, nail gun, great circle (flight paths on a flat map), Mentos; passing hits to check first: compass, water tower, monorail, popcorn machine
+  (a kit exists), hair dryer, scissors.

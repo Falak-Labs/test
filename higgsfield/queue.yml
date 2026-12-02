@@ -146,6 +146,17 @@
 #    so a script sticks to the foam and the test), the clothes dryer (Altorfer 1937; the US Fire Administration's 2012 report: about 2,900 fires a
 #    year; the page's weak sources are listed in the entry). Zero list now 25 names (point 17 minus tumble dryer, bicycle helmet, computer mouse,
 #    light switch). No video job, no stills, no new pair (point 3).
+# 19) Dec 2 04:17 entry (run 197): ten more everyday builds went into ideas.md, all at zero in the repo (grep about 04:00 and 04:14 PT; the
+#    word zipper only hits the clothing build, ep81, so the late merge needs another file name): the phantom traffic jam with the 2008 ring
+#    test (22 cars on a 230 m track) and the 2018 one-car fix (a 260 m ring; "up to 40% less fuel" in the paper's words, the table says
+#    about 43%), the electric car's warning sound (US rule of 14 Dec 2016; Wikipedia's compliance dates differ, so a script says "the 2016
+#    rule said"), the last 20 percent of a charge, the Luhn check digit, double glazing, the gas odorant (safety topic: the 1937 New London
+#    sentence at most, no casualty figure, official steps only from a page), the 1997 free kick, the late merge (Minnesota's "up to 50% (40%
+#    is common)" names no study: a script says "Minnesota says"), the music shuffle (Spotify's 2014 and 2025 posts; Wrapped was predicted
+#    for Dec 2; no logo or card look on screen) and the surge protector (NMSU wear-out and joule lines, NIST 1998 on indicator lights that
+#    lie, the pages disagree on lifespan). Lead pages only: Grok Imagine's free tier (a directory listing, no limits), Kling's free tier (a
+#    vendor blog: watermark, no commercial use), a 2023 Meta Reels page (old). Zero list now 27 names. No video job, no stills, no new pair
+#    (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
