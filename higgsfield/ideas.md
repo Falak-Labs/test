@@ -17498,3 +17498,147 @@ Zero list after this entry (unchanged from the 23:02 grep; confirm with grep bef
 electric razor, lawn mower, paper shredder, smartwatch; one hit only: loudspeaker, treadmill, windshield wiper. Still to source:
 a maker's page for the heart-rate "green light" and for the inkjet heater temperature; the first xerographic copy (1938); sales
 numbers for vinyl (RIAA or BPI); the pole height and LED count of the Times Square ball.
+
+## 2026-12-02 00:14 PT (hourly runner, cloud run, second pass: the gaps the 00:03 entry left open)
+
+Seven page-reader reports on 15 pages (10 read whole, 4 in part, 1 unreadable) for the gaps the 00:03 entry listed: four items,
+then a third round for what they left open. Quotes are the pages' words as the readers relayed them; the read coverage is given
+per page.
+
+- The heart-rate "green light", now from the maker (Apple Support, "Monitor your heart rate with Apple Watch", "Published Date:
+  September 14, 2026", whole, 7,628 characters). The principle, in its words: "Blood is red because it reflects red light and
+  absorbs green light." The sensor: "Apple Watch uses green LED lights paired with light-sensitive photodiodes to detect the
+  amount of blood flowing through your wrist." "When your heart beats, the blood flow in your wrist — and the green light
+  absorption — is greater." The LEDs flash "hundreds of times per second"; the range is "30–210 beats per minute"; "Infrared LED
+  lights are used during your sleep schedule or if you've manually turned on a sleep focus"; which LED is used depends on "your
+  watch model, your activity level, and whether you're sleeping". On the newest watches (Series 12 and Ultra 4) the green LEDs give
+  a reading "as often as every five seconds, even when you're in motion"; the electrical sensor in the Digital Crown gives "a
+  measurement every second instead of every 5 seconds". Its honest limits: "Even under ideal conditions, Apple Watch may not be
+  able to get a reliable heart rate reading every time for everybody."; for "a small percentage of users, various factors may make
+  it impossible to get any heart rate reading at all."; "occasional heart rate measurements that are abnormally high or low."
+  Not on the page: tattoos, skin tone, cold or motion as named causes (they sit in two linked articles, not read). Gap closed.
+  Ours: hook "Your watch reads your pulse with a green light." (9 words); line 2 is the page's own sentence about blood reflecting
+  red and absorbing green; tag joke "Hundreds of flashes a second, and it only ever tells you to stand up." (our wording).
+  [Apple Support](https://support.apple.com/en-us/120277)
+
+- The first photocopy (Wikipedia "Chester Carlson", part: 39,946 of 70,302 characters verbatim, the rest only a summary that was
+  not used; Wikipedia "Xerox 914", whole, 12,941 characters). "On October 22, 1938, they had their historic breakthrough." The
+  slide, in India ink on a glass microscope slide, read "10.-22.-38 ASTORIA." (Astoria, Queens); the helper was Otto Kornei, "an
+  out-of-work Austrian physicist". The method: a zinc plate with a sulfur coating, charged by rubbing with a cotton handkerchief,
+  exposed under incandescent light with the slide on it, dusted with lycopodium powder, the extra powder blown off, the image
+  moved to wax paper and heated: "the world's first xerographic copy". Then the "no": "more than twenty companies between 1939 and
+  1944" turned it down; "On October 6, 1942, the Patent Office issued Carlson's patent on electrophotography" (the laser-printer
+  entry above has the number, 2,297,691); the first commercial licence was signed in December 1946 (Battelle, Carlson and Haloid);
+  "xerography" was adopted by Haloid's board in 1948; "Haloid Xerox" in 1958; Xerox Corporation in 1961. The Xerox 914: shown to the
+  public on September 16, 1959 at the Sherry-Netherland Hotel in New York, on live television (the reader's paraphrase); "seven
+  copies per minute"; about 650 pounds (294 kg) and 42 x 46 x 45 inches (paraphrase); "the first successful commercial plain paper
+  copier" (ordinary paper; rivals needed special paper). Why he did it, in its words: "his job in the patent department gave him
+  new determination to find a better way to copy documents"; he copied law books longhand "because he could not afford to buy
+  them" and the pain of it "hardened his resolve". The page also says he "developed arthritis of the spine, like his father", but
+  does NOT give that as the reason: do not script it as one. Avoid (these three sentences carry [citation needed] on the Carlson
+  page): "He filed his first preliminary patent application on October 18, 1937"; the Navy "did not 'see' what Carlson saw"; the
+  New York Civil Liberties Union among the beneficiaries of his bequests. Not on the pages: a count of rejections on the 914 page;
+  any year for Haloid "taking it up" other than the December 1946 licence. Gap closed. Ours: hook "The first photocopy ever made
+  said one thing: October 22, 1938, Astoria." (12 words, the slide's own words); line 2 "More than twenty companies turned it
+  down." (7 words); our arithmetic: 7 copies a minute is one copy every 8.6 seconds (60 / 7), and 650 lb is 295 kg (the page
+  rounds to 294); tag joke "Twenty companies said no, and now every office has a queue for it." (our wording).
+  [Chester Carlson](https://en.wikipedia.org/wiki/Chester_Carlson), [Xerox 914](https://en.wikipedia.org/wiki/Xerox_914)
+
+- The inkjet heater, from a real patent (Google Patents, US4514741, part: 39,948 of 72,851 characters verbatim, the background and
+  description whole; the second patent URL, a USPTO PDF for 7118198, returned "[This PDF is empty or contains no machine-readable
+  text]", an image-only scan: do not retry it). "Thermal ink jet printer utilizing a printhead resistor having a central cold
+  spot", inventor John D. Meyer, "Hewlett-Packard Co", filed 1982-11-22, granted 1985-04-30. It is a later improvement to the
+  heater, NOT the first thermal inkjet patent: never call it "the" invention. In its words: "resistive heating causes a bubble to
+  form in the ink overlying resistor 5 and an ink droplet is forced from nozzle 9." The resistive region is "an 80 micrometer
+  square area of metallic glass" with "a total resistance of approximately 4 ohms"; a gold conductive disk has "a radius of 12
+  micrometers, a thickness of one micrometer"; the tests used "a 2 microsecond, 1 ampere, current pulse" (a water test of the FIG.
+  2 resistor) and "a 0.82 ampere pulse" (the FIG. 3 embodiment). The problem it fixes: "a majority of resistor failures result
+  from cavitation damage which occurs during bubble collapse"; the goal is "at least one billion droplet ejections"; with the cold
+  spot the bubble is ring-shaped (toroidal) and on collapse "it was observed to fragment into four or more smaller bubbles". Not
+  on the page: the heater temperature (the HP Journal item below has it), nozzle size, drop volume in picolitres, firing frequency, the
+  bubble's lifetime. Gap closed by the HP Journal item below. Ours: hook "A printer heater has to boil ink one billion times and survive." (12 words);
+  line 2 "Most heaters die when the bubble collapses." (our compression of the "majority ... cavitation damage" sentence); if a script
+  mentions power, 1 A through 4 ohms is 4 W (our arithmetic; the reader did not say the 4 ohms and the 1 A belong to the same
+  resistor: check the patent before saying it). [US4514741](https://patents.google.com/patent/US4514741)
+
+- The Times Square ball again, from CBS New York ("5 things to know about the New Year's Eve ball drop in Times Square", "Updated
+  on: December 31, 2025 / 10:05 AM EST", whole, 21,569 characters) and CTV News (a CNN piece, "Published: December 31, 2025 at
+  10:22a.m. EST", 40,868 characters returned but only navigation and the lead: the article body did not come through, so nothing
+  from it can be used). CBS: "The 12.5-foot ball", "weighs 12,350 pounds", "covered in nearly 5,300 Waterford crystals and LED
+  light pucks" (the official page says 5,280: the same ball), "it is the ninth ball to be used in Times Square and was introduced
+  in 2025" (Wikipedia says "seventh iteration": still do not script an ordinal). Newest touch: "for the first time ever, members
+  of the public helped unscrew crystals and replace them with new ones". History: the celebration "dates back to 1904" with "a
+  street festival and fireworks that were set off from the base of the building"; "Two years later, the city banned the
+  fireworks, but Ochs lowered an illuminated wooden ball from a flagpole atop the tower" (loose arithmetic: 1904 + 2 is 1906,
+  while the Alliance page and CTV's description date the ball to 1907: use 1907); "In 1942 and 1943, the ball drop was replaced
+  with a moment of silence followed by chimes" (the wartime dimout). Not on either page: the pole's height, the drop distance or
+  time, the LED count, who built the ball itself (Waterford is named only for the crystals), anything about the ball for Dec 31
+  2026 (both pages are from Dec 31 2025 and describe the ball that rang in 2026).
+  [CBS New York](https://www.cbsnews.com/newyork/news/new-years-eve-nyc-times-square-ball-drop-history)
+
+Third round, for what the first four items left open (the inkjet temperature, vinyl numbers, the ball's pole and LEDs):
+
+- The inkjet temperatures, from HP's own journal (Hewlett-Packard Journal, "May 1985 Volume 36 • Number 5", read on a third-party
+  mirror, docs.ampnuts.ru: 119,724 of 181,207 characters verbatim; the stretch from 119,724 to 179,816 came only as a summary and
+  was not used, which leaves out the Bhaskar and Aden thin-film article; read verbatim: Nielsen's ThinkJet printhead history, the
+  printer family, and Allen, Meyer and Knight on the thermodynamics, through its figure captions). In its words: "the superheat
+  limit is about 330°C at atmospheric pressure"; the heater "can reach 400°C within five microseconds" (tagged as the heater by the
+  reader; the sentence around it was not relayed); "for periods of three to six microseconds"; "vaporization time after nucleation
+  occurs is on the order of one microsecond"; "bubble lifetime (about 20 microseconds)"; "Twelve nozzles on 0.25-mm centers";
+  "repetition rates to 8 kHz" (an earlier prototype ran at "800 Hz"). Also there: "the superheat temperature is 170°C" for the
+  first activated sites (its context was not relayed: do not use it alone). The journal's "49 picoliters" and "77 picoliters" are
+  BUBBLE volumes, not drops: do not call them drops; a drop volume is not stated. Cornell News ("From room temperature to 570
+  degrees, faster than it takes to read the first word of this headline", October 4, 1996, Larry Bernard, whole): C. Thomas
+  Avedisian and Francis D. McLeod Jr. of Cornell, with HP funding, measured the heating rate and surface temperature of one heater
+  resistor during bubble formation; "almost 1 billion degrees per second" is its headline rate; "570" is printed "570ûF" (a
+  garbled degree sign: Fahrenheit, about 299 °C), the expected ink temperature, "a theoretical limit for water", over "about 5
+  microseconds"; the page gives no measured peak. HP museum ("HP ThinkJet, 1984", whole, 3,103 characters, no date line): "dubbed
+  ThinkJet for thermal inkjet, was introduced in 1984"; "The electricity superheated the medium, and droplets of fluid lying under
+  the film were expelled."; no inventor is named and none of "accident", "coffee" or "soldering iron" appears on it, so the
+  soldering-iron story still rests on the Wikipedia page from the 00:03 entry. Gap closed. Do not mix the two limits (HP's "about
+  330°C" and Cornell's 570 °F, which is 299 °C): attribute each one. Our arithmetic: 330 °C is 626 °F and 400 °C is 752 °F; a
+  billion firings (the patent's goal) at 8,000 a second (the journal's top rate) is 125,000 seconds, 34.7 hours of non-stop firing
+  (two documents from two years: say it as our sum). Ours: hook "A printer heater can reach 400 degrees within five millionths of a
+  second." (13 words; say "in 1985" if the script needs the era); tag joke "400 degrees in five millionths of a second, and it
+  still says low ink." (our wording).
+  [HP Journal, May 1985](https://docs.ampnuts.ru/eevblog.docs/HP_Agilent_Keysight/journals/1985-05.pdf),
+  [Cornell News](https://news.cornell.edu/stories/1996/10/room-temperature-570-degrees-faster-it-takes-read-first-word-headline),
+  [HP museum](https://hp.com/hpinfo/abouthp/histnfacts/museum/imagingprinting/0011/)
+
+- Vinyl against CDs, first half of 2026 (RIAA news item "RIAA Reports $6 Billion In Mid-Year Recorded Music Revenue, With Growth
+  Across Every Major Category", September 1, 2026, whole; the report PDF "RIAA MID-YEAR RECORDED MUSIC REVENUE REPORT '26", whole
+  but only 1,854 characters, no date line; Digital Music News, September 1, 2026, whole). All figures are US wholesale value
+  ("reflects wholesale value as opposed to estimated retail value", DMN): vinyl $543.8M against $461.9M a year earlier, "up 17.7%",
+  on 26.5M units, "+20.9%" (22.0M); CDs $171.1M against $107.9M, "+58.6%", on 17.5M units, "+45.7%" (12.0M); all physical
+  $731.5M, "+25.9%" ($581.2M); all US recorded music $5,974.9M, "+6.9%" ($5,587.4M), which RIAA rounds to "$6 Billion". Headline
+  wording usable with attribution: "Double-digit growth in vinyl, CDs and sync licensing" (RIAA), "Double-Digit Vinyl and CD Gains"
+  (DMN). No page compares vinyl with CDs and none says "first time since": do not script a "vinyl beats CDs" line from these pages.
+  Shares are not printed. Our arithmetic (checked): vinyl is 74.3% of physical (543.8 / 731.5) and 9.1% of all revenue (543.8 /
+  5,974.9); it earns 3.2 times what CDs earn (543.8 / 171.1) on 1.5 times the units (26.5 / 17.5), about $20.5 a record against
+  $9.8 a disc at wholesale. The RIAA page's "Vinyl More Than Triples" is about US Latin music, a different report: not this. Gap
+  closed (RIAA only; BPI, the UK, not read). Ours: closer "Vinyl brought the music industry about $544 million in six months."
+  (11 words). [RIAA](https://www.riaa.com/news/riaa-reports-6-billion-in-mid-year-recorded-music-revenue-with-growth-across-every-major-category/),
+  [RIAA report PDF](https://www.riaa.com/wp-content/uploads/2026/09/2026-Mid-Year-Music-Industry-Revenue-Report.pdf),
+  [Digital Music News](https://www.digitalmusicnews.com/2026/09/01/us-recorded-music-revenue-h1-2026/)
+
+- The Times Square ball, one more round (Fox News, "How the Times Square ball gets its dazzling appearance for the drop on New
+  Year's Eve", "Published December 29, 2022 11:59am EST | Updated December 31, 2024 6:35am EST", whole: it describes the ball that
+  dropped into 2025, NOT the Constellation Ball; ABC7 (GMA), "Get a 1st look at the new Times Square Ball that will drop on New
+  Year's Eve", "Monday, November 24, 2025", whole: the Constellation Ball). Fox, on the 2024 ball: "12 feet in diameter and weighs
+  nearly 12,000 pounds"; "A whopping 32,256 LEDs"; "2,688 Waterford Crystal triangles"; "672 LED modules" of "48 LEDs" each (672 x
+  48 = 32,256: it adds up); the ball "descends from a flagpole at One Times Square for 60 seconds" and "begins its 60-second
+  descent at 11:59 p.m."; the crystal is Waterford's, hands-on since 2000 (paraphrase); master artisan Tom Brennan is quoted; "The
+  ball is never taken down or covered up after New Year's Eve". ABC7, on the 2025 ball: "12.5 feet in diameter", "weighs 12,350
+  pounds", "5,280 handcrafted Waterford crystals and LED lights", "One Times Square, which designed the new ball", "new motion and
+  control systems as well" (no detail). Not stated on any of the four ball pages read tonight (CBS, CTV, Fox, ABC7): the flagpole's
+  height, the drop's distance, the Constellation Ball's LED count, how it is lowered, anything for Dec 31 2026. Our arithmetic
+  from Fox's numbers: 32,256 / 2,688 = 12 LEDs behind each triangle, and 2,688 / 672 = 4 triangles to a module (only if the modules
+  sit behind the triangles: the page does not say so). Those gaps stay open; the NYE2024 ball fact sheet PDF on the official site
+  would not load earlier (do not retry it).
+  [Fox News](https://www.foxnews.com/lifestyle/new-years-eve-times-square-making-ball-sparkle-big-drop.amp),
+  [ABC7](https://abc7.com/post/get-1st-look-new-times-square-ball-will-drop-years-eve/18204373/)
+
+Open after this round: the Times Square pole height and the Constellation Ball's LED count (four ball pages read, none states
+them); BPI (UK) vinyl numbers; a ball or numerals plan for Dec 31 2026 (nothing found: look at the Alliance page again from about
+Dec 15). Zero list unchanged (AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder, smartwatch; one hit
+only: loudspeaker, treadmill, windshield wiper); the Apple page above is the smartwatch's heart sensor, not a smartwatch build.

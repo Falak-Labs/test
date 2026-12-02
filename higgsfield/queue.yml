@@ -74,9 +74,11 @@
 #    Tower Bridge and the bascule, vinyl record, fitness-tracker heart-rate light, inkjet (Canon's soldering-iron accident),
 #    laser printer (xerography), derailleur (Tour de France gears from 1937), barometer, LED bulb (blue LED, 2014 Nobel)).
 #    Still at zero from the 23:02 list: AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder,
-#    smartwatch; one hit only: loudspeaker, treadmill, windshield wiper. Gaps to close before a script: the heart-rate "green
-#    light" is NOT on the Wikipedia pages (needs a maker's or a paper page); the inkjet heater temperature and microseconds;
-#    the first xerographic copy (1938); the laser fuser's "427 C" is an "up to" figure (check a maker); Wikipedia's
+#    smartwatch; one hit only: loudspeaker, treadmill, windshield wiper. Gaps closed in the 00:14 second pass (details in ideas.md): the heart-rate "green
+#    light" (Apple Support page), the inkjet temperatures (HP Journal May 1985: superheat limit about 330 C, heater 400 C within
+#    5 us; Cornell 1996: 570 F), the first xerographic copy (Oct 22 1938), vinyl numbers for the first half of 2026 (RIAA).
+#    Still open: the laser fuser's "427 C" is an "up to" figure (check a maker); the Times Square pole height and the new
+#    ball's LED count; Wikipedia's
 #    "Torricelli's experiment" answered url_not_found (do not retry). The three December ideas (string lights, road salt,
 #    Times Square ball) were ALREADY in ideas.md (about lines 1370, 2372, 2820): grep "shunt", "road salt", "Constellation"
 #    before reading them again; only small additions went in. Dreamina's Seedance 2.5 pages (free online, credits, Draft) give
