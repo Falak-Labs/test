@@ -210,6 +210,15 @@
 #    Year in Search 2026, Pinterest Predicts 2027, open video models, YouTube news and free video or stock lists found nothing
 #    new. Zero list now 17 names plus six winter and sewer names (end of the entry). No video job, no stills, no new pair (point
 #    3).
+# 23) Dec 2 06:17 second pass (run 199, the same cloud run): four gaps of the 06:06 entry were closed in ideas.md (entry 06:17):
+#    the NWS wind chill brochures ("On November 1, 2001"; the Toronto trials with 6 men and 6 women walking 3 mph; the old index
+#    "1945 research"), the icicle paper arXiv 1301.4734 (pure-water icicles stay smooth, about 20 mg of salt a litre starts the
+#    ripples, and they climb), the 2026 earliest sunset (Tuesday Dec 8 at 40 N in the Farmers' Almanac, updated Nov 7 2026; USNO
+#    "around December 8 each year"; the latest sunrise is "early January") and US patent 6,066,689 (Elmer's: a sodium stearate
+#    gel, water 45% to 80%). Addresses the page readers cannot open, so do not send them again: timeanddate (an error, or a
+#    stored March 2026 copy), scientificamerican.com (robots_disallowed) and the image-ppubs.uspto.gov PDFs (no text; for a
+#    patent use the uspto.report text page). They opened fine: the weather.gov PDFs, arxiv.org/pdf, aa.usno.navy.mil,
+#    farmersalmanac.com/?p= and agood.com. No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

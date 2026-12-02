@@ -20101,3 +20101,118 @@ Open after this pass
   from this pass (grep 05:55 and 05:57 PT, ideas.md, LINEUP.md, episodes.yml, kit/series names): snow chains, snowplow (one passing hit for "snow plow"), hot-water bottle, ice dams,
   brinicles, London's Great Stink and its sewers ("bazalgette" and "great stink" both zero); passing hits to check first: compass, popcorn machine (a kit exists), hair dryer, scissors,
   microwave oven. Winter-timed: wind chill and icicles are done here; the earliest sunset is the one with a clock on it (about Dec 8 at 40 N).
+
+## 2026-12-02 06:17 PT (hourly runner, cloud run, 199th without Chrome, second pass; four gaps of the 06:06 entry closed: the NWS wind chill brochures (the 1 November 2001 day, the Toronto trials, the old index), the icicle ripple paper (salt, and ripples that climb), the 2026 earliest-sunset date, and the Elmer's glue-stick patent; five addresses that cannot be read)
+
+Seven page-reader reports on 12 addresses (7 gave usable text, 5 did not), run after the 06:06 entry was pushed, up to 06:14 PT, to close gaps that the "Open after this pass" part of the
+06:06 entry above lists. Same conventions as that entry: quotes are the pages' words as the readers relayed them, "not on the page" means not in the part read, [S] is a model summary that
+is not used as a fact, "ours" is our own arithmetic or wording. Where this entry is newer than a line of the 06:06 entry it says which line. Nothing here needs a video job or a still.
+
+- Wind chill, gaps closed (two NWS brochures, both whole as text and both without chart colours: weather.gov/media/owlie/wind-chill-brochure.pdf, 5,212 characters, and
+  weather.gov/media/afg/WindChillTempIndexBro.pdf, 4,461 characters, the Alaska one). The day: both print "On November 1, 2001, the National Weather Service" "implemented a new Wind Chill
+  Temperature" index, so the day the 06:06 entry called unchecked is now checked (the brochures name the NWS only: the Canada and UK part still rests on Wikipedia). Who (owlie): "organized
+  a joint U.S.-Canadian government-sponsored action group", "the Joint Action Group for Temperature Indices (JAG/TI)", organized by the Office of the Federal Coordinator for Meteorological
+  Services and Supporting Research (OFCM) in fall 2000. Basis (owlie): "based on heat loss from exposed skin and was tested on human subjects"; "Is based on a human face model";
+  "Calculates wind speed at an average height of 5 feet" (a 33-foot anemometer's readings). The trials: early summer 2001 at the Defence and Civil Institute of Environmental Medicine in
+  Toronto, 6 male and 6 female volunteers in a chilled wind tunnel, walking 3 mph on a treadmill, "four trials of 90 minutes each", thermal transducers "stuck to their faces" (3 mph is
+  1.34 m/s by our arithmetic, so it agrees with Wikipedia's 1.4 m/s to rounding; the 06:06 words "the NWS pages print no walking speed" are out of date for this brochure). Changes it
+  lists: "Lowers the calm wind threshold from 4 mph to 3 mph", "Incorporates modern heat transfer theory", "Uses a consistent standard for skin tissue resistance", "Assumes no impact from
+  the sun (i.e., clear night sky)". The old index: "based on 1945 research of Antarctic explorers Siple and Passel" (owlie), "based on 1945 research that involved the freezing of water"
+  (Alaska); paraphrase: they cooled water in a container hung from a tall pole; "A container of water will freeze faster than flesh"; both: it "underestimated the time to freezing and
+  overestimated the chilling effect of the wind"; the new one is "designed to more accurately represent how cold air feels on human skin" (Alaska). Conflict: Wikipedia as read (the 06:06
+  entry) puts it before the Second World War and gives no year, the NWS says 1945 (1945 may be the publication year: ours, unchecked), so say "a 1945 experiment" only with the NWS named.
+  Example (owlie): "a temperature of 0°F and a wind speed of 15 mph will produce a wind chill temperature of -19°F. Under these conditions, exposed skin can freeze in 30 minutes." Chart:
+  owlie says it "includes three shaded areas of frostbite danger" for "30, 10 and 5 minutes"; the Alaska legend prints five lines, "Frostbite occurs in 30 minutes or less", then 15, 10, 5
+  and 2 minutes (its grid runs from Calm and 5 mph to 60 mph and from 30°F to -55°F; its 5 mph row shows 25 at 30°F): three bands against five, so use only the 30 minutes that both give.
+  More: "An Extreme Cold Warning is issued when wind chill temperatures are life threatening" (owlie); "Wind Chill does not impact inanimate objects like car radiators and exposed water
+  pipes." (owlie); "Frostbite is damage to body tissue caused by being frozen." (Alaska); hypothermia is "abnormally low body temperature (below 95 degrees Fahrenheit)" (owlie). No formula
+  is printed in either. Flags to avoid: the Alaska brochure's "Wear a hat, because 40% of your body heat can be lost from your head." (no second page here supports the figure: leave it
+  out); the Alaska warning table (its North Slope row is garbled in the text). Kept out: the volunteers (real people: say "twelve volunteers", no faces, no names) and the two explorers'
+  names on screen ("two Antarctic explorers" is enough). Ours (untested): break "The old formula came from water freezing in a can on a pole, and a can of water freezes faster than flesh";
+  fix "Test the new one on twelve volunteers walking at 3 mph in a cold wind tunnel, with sensors on their faces"; tag "0 F and a 15 mph wind feels like -19 F, and skin can freeze in 30
+  minutes: a car radiator feels nothing."
+  [NWS, wind chill brochure (owlie)](https://www.weather.gov/media/owlie/wind-chill-brochure.pdf),
+  [NWS Alaska, Wind Chill Temperature Index brochure](https://www.weather.gov/media/afg/WindChillTempIndexBro.pdf)
+
+- Icicles, the cause and the motion (arXiv 1301.4734, Antony Szu-Han Chen and Stephen W. Morris, Department of Physics, University of Toronto, read whole at arxiv.org/pdf/1301.4734; the
+  text returned prints no journal and no year, and the journal names in its reference list belong to other works; the id 1301 means a January 2013 posting, ours). Abstract: "Contrary to
+  theoretical expectations, icicles grown from pure water do not exhibit growing ripples." and "Instead, ripples emerge on icicles grown from water with dissolved ionic impurities."
+  Introduction: ripples "are presumed to be due to a morphological instability of ice growth in the presence of a thin flowing water film"; salt is "crucial to the formation of ripples".
+  Onset: "2.0 x 10^-3 wt %", "only 20 mg of salt per litre of water". Spacing: "remarkably universal, independent of the growing conditions"; measured 1.04 +/- 0.01 cm (the global mean)
+  and 0.985 +/- 0.004 cm for the salty icicles, and the paper states that salinity does not change the wavelength, so "about 1 cm" stands. Motion: ripples "have been observed to move
+  slowly upward during growth"; below about 0.05 wt % salt "the ripples climbed the icicle uniformly at speeds of millimetres per hour"; above that the motion is less uniform and some
+  ripples travel in opposite directions; salty icicles reach amplitudes of "a few millimetres" and some ripples later decay. Models: "Ogawa et al. [8] predict downward motion" while the
+  motion seen is upward, and the models [8-14] "have not considered the effect of impurities"; the paper calls its results "broadly inconsistent with existing theories". Rig: wall "-12.3
+  +/- 0.2 °C", water supply "2.0 g/min", nozzle "3.0 +/- 0.3 °C", humidity "85 +/- 5 %", the water film "100 µm or less"; "A typical icicle requires many hours to grow." What this changes
+  in the 06:06 bullet: the 2002 line "ripples should migrate down ... not yet observed in 2003" is answered (a lab saw them climb, in the paper's words); the salt idea is older than the
+  2023 Amsterdam news, so a script must not say "a new study" or "scientists just found"; and the 06:06 worry that "thicker ripples with more salt" sits oddly with "always around one
+  centimetre" has a likely reading (ours, not printed): the ripples get taller (amplitude) while the spacing stays the same. Still not on the page: any latent-heat explanation (the paper
+  calls the heat carried away by the film a presumption of the models, not something it tests) and any growth rate. Kept out: the fan and nozzle figures (a lab rig, not a build step) and
+  the dendrite-spacing estimate of 0.006 cm. Ours (untested): fix "Add a trace of salt: about 20 mg to a litre of water is enough to start the ripples, and they climb the icicle at
+  millimetres an hour"; tag "In the lab an icicle grown from pure water stayed smooth."
+  [arXiv 1301.4734, Chen and Morris, University of Toronto (icicle ripples)](https://arxiv.org/pdf/1301.4734)
+
+- Earliest sunset, the 2026 date (Farmers' Almanac, "Earliest Sunset 2026: Why Days Feel Longer Sooner", Farmers' Almanac Staff, "Updated: November 7, 2026", the page's own published time
+  is 2012-12-10, read in part, 39,951 of 51,341 characters, with the article inside the part read; and the U.S. Naval Observatory FAQ "Sunrise and Sunset Times Near the Solstices",
+  aa.usno.navy.mil/faq/rs_solstices, read whole, no date printed and no year-specific table). Dates: Farmers' says "Tuesday, December 8" for 2026 at 40 degrees north (Dec 8 is a Tuesday in
+  2026, ours), "on or near December 7" for much of the United States, Miami (25 N) "around December 7", but its intro says "as early as December 4 across the South", which its own table
+  does not support (use neither for the South); USNO says "At latitude 40° north, earliest sunset occurs around December 8 each year." and at the equator "around November 2". Solstice:
+  Farmers' "December 21", USNO "on or about December 21", neither with a clock time (the 20:50 UTC of the 06:06 entry stays from timeanddate and EarthSky). Latest sunrise: USNO "around
+  January 5" at 40 N (equator "around February 11"); Farmers' Quick Reference "around January 2" (its Miami row "around January 5"): they disagree, so say "early January". Reason: USNO "It
+  has to do with the fact that our clocks and the Sun do not keep the same kind of time." (paraphrase: from December to January the Sun runs slow against the clock, which pushes sunrise
+  and sunset later; the Sun's declination pushes the other way; the earliest sunset is where the clock effect takes over). Numbers (USNO): solar days from mid-November to early February
+  are "longer than 24 hours by anywhere from a few seconds to a half minute"; the gap between sun time and clock time is "as much as 16 minutes" (Farmers': "as much as 15 minutes"); on
+  December 15 the Sun is above the horizon "for only ½ minute less than on the previous day" (its October 15 example at 40 N: "2½ fewer minutes"); the orbit is "nearly circular", while
+  Farmers' blames "Earth's elliptical orbit" and says the planet "moves faster in January, when we are closest to the Sun, than in July": two explanations, so use USNO's clock wording. Not
+  needed: the summer pair (USNO "around June 14" and "around June 28", Farmers' "near June 14" and "near June 27"), and the per-week minute figures in the Farmers' table (the page cites
+  USNO for one that the USNO page does not print). Not readable: timeanddate's December address for ZIP 10004 (status client_error, permanent) and its New York page (a stored March 2026
+  copy: "March 2026 — Sun in New York", "Current Time: Mar 9, 2026 at 1:28:54 am", no December table). Still missing: a sunset clock time for one city in 2026. Ours (untested; the date is
+  six days from Dec 2): fix "Count the Sun's own days: in December one runs a few seconds longer than 24 hours, so by our clocks sunset slides later even while the days shrink"; tag "From
+  about December 8 at 40 N the sunsets get later, but the sunrises keep getting later until early January."
+  [Farmers' Almanac, Earliest Sunset 2026 (updated Nov 7 2026)](https://www.farmersalmanac.com/?p=108077),
+  [U.S. Naval Observatory, Sunrise and Sunset Times Near the Solstices](https://aa.usno.navy.mil/faq/rs_solstices)
+
+- Glue stick, the recipe and the problem (US patent 6,066,689, "Adhesive applicator crayon", read whole on the mirror uspto.report, which is not the official record and has typos in its
+  claims ("polypyrrolidone", "mildecide", "long-claim fatty acid"). Assignee: Elmer's Products, Inc. (Columbus, OH); inventors as printed "Columbus, Peter Spiros (Melville, NY), Anderson;
+  John (Hilliard, OH)"; Application No. 08/973,215, filed December 4, 1997 (the PCT was filed April 23, 1997, PCT/US97/06713, published October 29, 1998 as WO98/47953); granted May 23,
+  2000. The page has no legal-status field and a "Certificate of Correction" notice: do not say whether it is in force or expired. The problem (Background): crayons of rubber, resins and
+  waxes "required that surface layers must be rubbed off from such crayons under relatively high pressure"; later solid glues had "the long time it took to produce the adhesive composition
+  and the high viscosity" ("higher than 150,000 cps", hard to fill into containers) and were "still slow to exhibit adhesive properties when dispensed, i.e. slow to exhibit paper tear when
+  applied to bond paper" (ours: "paper tear" is when the paper rips before the bond gives; the part read does not define it). Not named as problems in the Background or Summary: drying
+  out, smell, solvents, smearing, residue, sticking to the cap ("crumbling" appears only as something the stick should not do under pressure). Recipe, by weight: water 45% to 80% (not less
+  than 50%, "preferably not less than about 60%"); low-molecular-weight polyvinylpyrrolidone (PVP) 12% to 26%; sodium stearate, a long-chain fatty acid or its salt, 3% to 10% (6% to 8%
+  preferred): "It enhances spreading properties when the crayon or glue stick is rubbed against a porous substrate", and the Summary says it gives "a solid gel property to the adhesive";
+  high-molecular-weight PVP (at least about 1,300,000, most preferably at least 2,800,000) 0.5% to 4%, an amount "sufficient to impart fast setting properties" that "should not be so great
+  as to induce crumbling"; glycerol, propylene glycol or polyglycols 3% to 8%, "solvents for the adhesive exhibiting polymeric components"; low-molecular-weight polyethylene glycol (400 or
+  less) as a plasticizer for "a degree of flexibility to the dry adhesive film"; the preservative DOWICIL 150 at "as little as 0.18 wt % to 0.20 wt %"; a colour indicator (phenolphthalein
+  or thymolphthalein, 0.01 to 0.5 wt % preferred) that shows "when an applied film of adhesive has dried", the blue fading "in about 9-15 seconds"; pH "generally in the range of about 8.5
+  to about 9.5"; sodium hydroxide only in one example's table ("Sodium Hydroxide Pellets 0.20"); set time "preferably in less than 20 seconds, preferably less than 15 seconds" (the
+  examples run 9 to 90 seconds); mixing "temperature can be elevated to 85-95.degree. C." for "within about 15 minutes". Mechanism: the page gives no single sentence for "solid in the
+  tube, sticky on paper"; the pieces are the soap-salt gel, spreading when rubbed on a porous surface, and a film that dries and sets (evaporation is implied by the indicator but not
+  named): the soap-gel-plus-drying link is our reading, not printed. Makers differ: 3M's table on Wikipedia (06:06 entry) has an acrylic polymer and a pH above 10, this Elmer's patent has
+  PVP and a pH of 8.5 to 9.5 (up to about 11 with an indicator); both use sodium stearate, so "a soap gel holds it" is the part both support (the 3M side is Wikipedia only). The company
+  blog agood.com ("Why doesn't glue stick to the tube?", "Jan 30, 2023", no author in the part read, which is the first 39,921 of 50,469 characters) gives a general account: glue is
+  "typically some sort of polymer" held with solvents in the container, "the solvent we use is very safe because we use water", with the cap off "the solvents begin to evaporate into the
+  air" and the polymers "wake up and start doing their job of keeping things stuck together" ("mechanical adhesion"); a stick that stuck to its tube "would be pretty useless"; glues "are
+  designed to work when they are being used, not before they are needed". It names no soap, no gel and no problem of the stick: use it only for "the cap keeps the water in". Flags to
+  avoid: the blog's tail (a model summary [S]: a recycled-plastic shell, superglue) and any number as "the" recipe (one patent's range). Kept out: brand names on screen, the inventors'
+  names (real people), DOWICIL and the indicator chemicals. Ours (untested): break "Earlier solid glues took a long time to grip: the patent says they were slow to reach paper tear"; fix
+  "Make the glue a soft gel with a soap salt, sodium stearate, 3% to 10% of the stick in the patent, so it holds its shape in the tube and spreads when you rub it on paper"; fix "More than
+  half of it is water, 45% to 80% in the patent, so it spreads and then dries"; tag "One patent's stick can carry a dye that fades from blue to clear in about 9 to 15 seconds, so you can
+  see when it has dried."
+  [USPTO mirror, US 6,066,689 Adhesive applicator crayon (granted May 23 2000)](https://uspto.report/patent/grant/6,066,689),
+  [agood company, Why doesn't glue stick to the tube? (Jan 30 2023)](https://www.agood.com/blogs/stories/why-doesn-t-glue-stick-to-the-tube)
+
+- Addresses that cannot be read (do not send them again; the readers' words): timeanddate.com/sun/@z-us-10004?month=12 ("client_error (permanent failure per the fetch tool)") and
+  timeanddate.com/sun/usa/new-york (HTTP 200 but a March 2026 copy); scientificamerican.com/article/what-makes-glue-stick/ ("robots_disallowed", the site's robots.txt blocks automated
+  fetching: a person has to open it); the image-ppubs.uspto.gov PDFs RE30747 and 5262462 ("This PDF is empty or contains no machine-readable text."). What did open: the weather.gov PDFs,
+  arxiv.org/pdf/1301.4734, aa.usno.navy.mil, farmersalmanac.com/?p=108077 (its model summary of the part not shown wrongly said the article text was missing, so the readers used the
+  word-for-word part), agood.com and the uspto.report patent text page: for a patent, search for the uspto.report address and not the image-ppubs PDF.
+
+Open after this pass (second pass of 06:06)
+
+- Earliest sunset: a sunset clock time for one city in 2026 (no readable table: timeanddate fails; the USNO data pages are the likely source and no address has appeared in a search yet).
+  Wind chill: the Canada and UK part of the November 2001 day (the brochures name the NWS only), the Siple and Passel dates (NWS "1945" against Wikipedia, before the Second World War), a
+  clean copy of the Atlanta table. Icicles: the journal and year of the Toronto paper (the text returned prints none), a latent-heat source. Glue stick: the patent's legal status, 3M's own
+  recipe source, Henkel's own Pritt history page (not read), and why the stick holds its shape (the patent says "a solid gel property" and gives no mechanism). The 06:06 gaps for the
+  stroller, the hanging railway, the water tower and the U-bend are unchanged. Zero list unchanged (this pass built nothing new): the 17 names and the six new ones of the 06:06 entry.
