@@ -194,6 +194,22 @@
 #    flight, Flight planning. Kept out on purpose: the September 2026 UN resolution on the map pages (politics), the 1997
 #    turbulence death, the Star Wars line, and every [S]-only claim. Zero list now 20 names (end of the 05:18 entry). No video
 #    job, no stills, no new pair (point 3).
+# 22) Dec 2 06:06 entry (run 199): eight everyday builds went into ideas.md, all at zero as builds in the repo (grep 05:55 and
+#    05:57 PT): the umbrella stroller (Maclaren: patent application 20 July 1965, on sale 1967, a 6 lb prototype; two Wikipedia
+#    pages disagree on 1976 output, 600,000 against 6,000: use neither), the Wuppertal hanging railway with the 1950 elephant
+#    fall (12 m; opened 1 March 1901; the fatal 1999 derailment is kept out), the water tower (1 kPa per 102 mm, so 30 m is
+#    about 300 kPa), the U-bend (a seal of 2 to 4 inches; ICC and JLC), the earliest sunset that is not on the solstice (about
+#    Dec 8 at 40 N, the solstice is Dec 21 at 20:50 UTC; timeanddate and EarthSky; a timed idea, six days away), wind chill (the
+#    NWS formula; 0 F with a 15 mph wind gives -19 F), icicles (ripples about 1 cm; the 2023 Amsterdam salt study against the
+#    2002 heat-and-flow paper) and the glue stick (idea 1967, launch 1969; two makers' recipes differ). Three Wikipedia pages
+#    came back thin (Icicle 9,222 characters with no latent heat or ripple explanation; Glue stick 4,913; Pritt 934): add a
+#    second source. The non-Wikipedia pages (timeanddate, EarthSky, weather.gov, Physics Today, Science News, the Irish Times,
+#    jlconline, iccsafe.org, henkel.co.uk, en.ara.cat) all opened when the address came verbatim from a WebSearch result. Git:
+#    the plain fetch timed out again at 2 min; the local main and origin/main refs started at 6d15f77 (a Nov 30 yallah commit),
+#    so the fast fetch printed "forced update": expected, not a rewrite; checkout -B main origin/main fixed it. Searches for
+#    Year in Search 2026, Pinterest Predicts 2027, open video models, YouTube news and free video or stock lists found nothing
+#    new. Zero list now 17 names plus six winter and sewer names (end of the entry). No video job, no stills, no new pair (point
+#    3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

@@ -19866,3 +19866,238 @@ Open after this pass
   Stick–slip and Flush toilet pages (zero in ideas.md and LINEUP.md at 05:14 PT): the violin bow (the same stick-slip), squeaking basketball shoes (Wikipedia lists them), the toilet trap or
   U-bend (zero for "u-bend", "p-trap" and "s-trap"; check "trap" first); already in this file, so not new: the airplane toilet (line 10240), contrails and ETOPS; passing hits to check first:
   compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors, microwave oven.
+
+## 2026-12-02 06:06 PT (hourly runner, cloud run, 199th without Chrome; eight everyday builds that were at zero as builds: the umbrella stroller, the hanging railway and the elephant, the water tower, the U-bend, the earliest sunset, wind chill, icicles and the glue stick; nothing new for free sources or trends)
+
+Method: Wikipedia pages through the web-fetch helper (addresses taken from WebSearch results of this session), then a second source for each build where the Wikipedia page was thin or the
+facts conflicted (museum, newspaper, National Weather Service, makers' and plumbing pages). Quotes are word for word as the helpers returned them (their cap was about 125 characters a quote; a few run
+longer); the rest is paraphrase or marked "ours". Grep at 05:55 and 05:57 PT (ideas.md, LINEUP.md, episodes.yml, kit/series file names): every topic below was at zero as a build; the only hits were the zero-list lines
+themselves, one passing monorail line (about line 7897) and the LINEUP 79 line about water towers (the Kuwait Towers).
+
+- The umbrella stroller, "Why is a baby buggy built like an umbrella?" (Wikipedia "Owen Finlay Maclaren", whole, about 10,455 characters; "Stroller", whole, about 15,602; Northamptonshire
+  Museums timeline page "The Maclaren baby buggy", no date, whole; The Marketing Society, Giles Lury, 12 July 2015, whole; The Irish Times, "Design Moment: Maclaren buggy, 1965", 13
+  January 2018, whole). Story: Marketing Society: his daughter visited the UK with her baby and he found "just how difficult and frustrating it was to manoeuvre a bulky pram."; Irish
+  Times: in 1965 he was "taken with how unwieldy his grandchild's pushchair was and how difficult it was for his daughter to fold it up." (paraphrase: nobody asked him, it was his own
+  observation). Dates: Wikipedia: first buggy designed 1964 in the stables of his farmhouse at Barby, Northamptonshire; patent application 20 July 1965 for a "6lb B01 prototype" with
+  aluminium tubes, UK Patent No. 1,154,362 (the Marketing Society agrees); US application 18 July 1966, No. 3,390,893 (the page gives its issue date two ways: use none); on sale 1967
+  (Marketing Society and Irish Times; Wikipedia: about a thousand made that year). The grant year differs by page ("patented in 1966" on the Northamptonshire page, "patented the design in
+  1965" in the Irish Times): a script says "applied for a patent in July 1965". Build: Northamptonshire: "6lbs (2.7kg)", folded length 123 cm, aluminium tubing, a polythene seat; Marketing
+  Society: "an innovative one-step umbrella-fold type construction" that folds "with one hand, while holding baby in the other", a frame built on triangles (paraphrase), double wheels as
+  on a landing gear, and aluminium rods from aeroplanes that "until then had not been used for household equipment"; Irish Times: two X-shaped hinges (paraphrase), folds "into a narrow,
+  flat shape", and "collapsing the buggy could be done with one hand and one foot." Wheels: Northamptonshire: "swivelling wheels which made it so manoeuvrable" were based on his Second
+  World War aircraft undercarriage designs (that page does not say Spitfire); Wikipedia: "He designed Spitfire undercarriage legs" and a 1937 crosswind undercarriage with steered main
+  wheels; Marketing Society: "he invented the undercarriage for the Supermarine Spitfire"; Irish Times: "a test pilot and a designer of aircraft parts, most notably the undercarriage of
+  the Spitfire." Conflicts (use neither side): output in 1976 is "600,000 buggies produced a year" on the Maclaren page and "six thousand annually by 1976" on the Stroller page; his birth
+  year is 26 May 1906 on Wikipedia and 1907 on the Marketing Society page; the frame is "tubing" on two pages and "rods" on one. No [citation needed] tags on either Wikipedia page; the
+  Maclaren page opens with a maintenance banner whose text was cut off. No page names a problem of the first model or a fix (the break lines below are ours). Kept out: the 2009 recall and
+  the child injuries on the Stroller page, its 1997 arrest story, its 2025 Singapore test figures, every family name (his daughter and granddaughter are private people), and any wartime
+  picture (a Spitfire only as "landing gear for a famous plane"). Ours (untested): hook "If you want to push a baby with one hand and fold the whole thing with the other, congrats, you
+  just built the umbrella stroller, and the engineer who made it had made landing gear for a Spitfire."; break "A pram is a bulky bed on wheels: hard to steer, hard to fold, hard to carry
+  onto a bus"; fix "Build it from thin aluminium tubes from aeroplane making: the first prototype weighed 6 lb"; break "A light frame that folds can fold when you do not want it to" (ours:
+  the lock is not on the pages); fix "Build it on triangles and fold it like an umbrella on two X-shaped hinges: one hand, one foot"; tag "The thing that carries your baby was designed by
+  the man who designed the legs of a Spitfire."
+  [Wikipedia, Owen Finlay Maclaren](https://en.wikipedia.org/wiki/Owen_Finlay_Maclaren),
+  [Wikipedia, Stroller](https://en.wikipedia.org/wiki/Stroller),
+  [Northamptonshire Museums, The Maclaren baby buggy](https://timeline.northamptonmuseums.com/timeline/the-maclaren-baby-buggy),
+  [The Marketing Society, Giles Lury, Jul 12 2015](https://marketingsociety.com/the-library/spitfire-umbrella-and-baby-buggy),
+  [The Irish Times, Jan 13 2018](https://www.irishtimes.com/life-and-style/homes-and-property/interiors/design-moment-maclaren-buggy-1965-1.3349727)
+
+- The railway that hangs, and the elephant that fell off it, "Why does this train hang under its track?" (Wikipedia "Wuppertal Schwebebahn", whole, 36,689 characters; "Tuffi", whole,
+  3,428, a stub). Mechanism: "The cars are suspended from a single rail built underneath a supporting steel frame."; electric motors on 600 or 750 V DC through a live rail below the
+  running rail (750 V since new cars on 18 December 2016). Numbers: opened in sections on 1 March 1901 (Kluse to Zoo/Stadion), 24 May 1901 (to Vohwinkel) and 27 June 1903 (to Oberbarmen);
+  13.3 km, 20 stations, about 30 minutes; about 12 m above the River Wupper between Oberbarmen and Sonnborner Strasse and about 8 m above the valley road after that; top speed 60 km/h
+  (average 25.6 km/h in the infobox, 27 km/h in the text); weekday riders "approximately 80,000" in the text and 82,000 in the infobox, 25 million a year (2008 report); 31 articulated cars
+  of 24 m; cost 16 million gold marks; inventor Eugen Langen, whose system Barmen and Elberfeld chose in 1894, construction from 1898. Why the river: not on the page (ours: a narrow valley
+  with a river in it has no room for a street-level line; unchecked). Problems and fixes as printed: after a rear-end collision on 15 January 1917 "a safety device was developed to make
+  derailments nearly impossible" (device not named); after a truck hit a pillar on 11 September 1968, concrete barriers around the pillar anchors; service stopped on 15 December 2009 for
+  safety concerns, older supports renewed, resumed 19 April 2010; in November 2018 a 350 m power-rail section fell, 18,000 support clamps were replaced and the line reopened on 1 August
+  2019 (the page does not say the bus-bar detachment of that month and the fall are one event). Tuffi: 21 July 1950, a circus director's publicity stunt: the elephant, "then four years
+  old" (Tuffi page), ran through the car, broke a window and fell 12 m (39 ft) into the Wupper with minor injuries; the director and the official who allowed the ride were fined; no
+  photograph is known and the widely seen postcard is a montage. The two pages disagree on who else was hurt (Wuppertal page: two journalists and a passenger, minor; Tuffi page: "some
+  passengers", no number): a script says only the elephant. Flags to avoid: the Tuffi page's "sold to Cirque Alexis Gruss in 1968, died 1989" line [citation needed]; the Wuppertal page's
+  2003 test-route find [citation needed], the 1826 "protests from the transport branch" [clarification needed], the 1950 source [full citation needed], the Italian "waterdive" meaning of
+  the name (no inline citation) and a garbled holding-type table. Kept out: the 12 April 1999 fatal derailment (five passengers killed, 47 injured), every other injury line, the 1900 trial
+  ride by the emperor, the war damage and every named person. Ours (untested): hook "If you want a train that never touches the ground, congrats, you just built a railway that hangs from
+  its own track over a river."; break "Every ordinary railway needs ground, and a narrow valley with a river in it has none to spare" (ours); fix "Hang the cars from one rail under a steel
+  frame, 12 m above the water"; break "A hanging train that leaves its rail has nowhere to land"; fix "After 1917 a safety device made derailments nearly impossible; after 1968, concrete
+  around the pillars"; tag "Its most famous passenger was a circus elephant, and the fall into the river cost the director a fine."
+  [Wikipedia, Wuppertal Schwebebahn](https://en.wikipedia.org/wiki/Wuppertal_Schwebebahn),
+  [Wikipedia, Tuffi](https://en.wikipedia.org/wiki/Tuffi)
+
+- The water tower, "How does a town get pressure without a pump running all day?" (Wikipedia "Water tower", whole, 46,170 characters). Principle: "for every 102 mm (4.016 in) of elevation,
+  it produces 1 kPa (0.145 psi) of pressure."; "Thirty meters (98.43 ft) of elevation produces roughly 300 kPa (43.511 psi)"; "A standard water tower typically has a height of
+  approximately 40 m (130 ft)." (ours: 40 m is about 390 kPa, about 57 psi, from 1 kPa per 102 mm). Daily cycle (paraphrase): the level falls at the peak hours and a pump refills the tower
+  at night; the storage covers the peaks so the pumps can be sized for average demand; refill is triggered by a "pressure switch, level switch or float valve"; "Very high volumes and flow
+  rates are needed when fighting fires."; rooftop tanks keep the bottom of the tank in reserve for fire. Problems and fixes: towers "cannot supply the water for a long time without power,
+  because a pump is typically required to refill the tower." (no fix on the page); freezing: the daily drain and refill "keeps the water from freezing in cold weather" (the cycle is the
+  fix); new wooden rooftop tanks leak until "the water saturates the wood, it swells, the gaps close." Numbers: New York rooftop tanks of "250,000 to 500,000 litres"; "There were
+  originally over 400 standpipe water towers in the United States."; Braman, Oklahoma, 220.6 ft (67.2 m), 350,000 US gallons; Edmond, Oklahoma (1986) "billed as" the largest in the country
+  at 218 ft and 500,000 US gallons; the Union Watersphere in New Jersey "characterized as the World's Tallest Water Sphere" (an attributed claim; the Erwin, North Carolina, paragraph
+  contradicts itself). Flags to avoid: [citation needed] on the 6 m by 4 m minimum tank, the UK N-shaped standpipes, plain-view rooftop tanks, the "20 psi (140 kPa) boil-water" rule, both
+  pathogen sentences, locomotive water cranes, terraced hill cisterns and telecom use; a [dubious] plus [citation needed] line on utilities not using this approach; the table's stray "This
+  list is" fragment, and its oldest row (Ginosa, Italy, 1915, "130 m" with no unit explained). Not on the page: a fire-flow figure, algae, corrosion, security, the earliest tower. Ties to
+  the Kuwait Towers (build 79), whose spheres are water tanks. Ours (untested): hook "If you want every tap in town to have pressure without a pump running all day, congrats, you just
+  built a water tower: thirty metres of height is worth about three hundred kPa."; break "Everyone showers at 7 a.m., and a pump big enough for that sits idle all night" (ours); fix "Store
+  the water high: the tank covers the peaks and a small pump refills it at night"; break "Lose the power and the pump stops: the tower lasts only a limited time"; fix (ours, unchecked)
+  "keep the pump on a backup supply"; tag "Your shower pressure is a tank on stilts, pulled down by gravity."
+  [Wikipedia, Water tower](https://en.wikipedia.org/wiki/Water_tower)
+
+- The U-bend, "Why does the toilet pipe have a bend?" (Wikipedia "Trap (plumbing)", whole, 9,160 characters; "Alexander Cumming", whole, 12,551; ICC Building Safety Journal, "An overview
+  of plumbing trap requirements under the International Plumbing Code", byline 26 May 2026, first published by ASPE, whole; Journal of Light Construction "Deep Traps", a Q&A by a plumbing
+  contractor dated 1 May 2009 but citing IRC editions up to 2018, so treat its date with care, whole). Mechanism: a trap is "a U-shaped portion of pipe designed to trap liquid or gas to
+  prevent unwanted flow"; "Because of its shape, the trap retains some water after the fixture's use."; "This water creates an air seal that prevents sewer gas from passing from the drain
+  pipes back into the building." Depth: ICC prints a seal "at least 2 inches (5 cm) and not more than 4 inches (10 cm) in depth, with allowance for deeper seals on certain accessible
+  fixtures" (no reason on that page); JLC prints "between 2 and 4 inches deep (2006 to 2018 IRC, P3201.2)" with both reasons: too shallow, the seal "is more likely to evaporate"; too deep,
+  "liquid may flow through it too fast, which can lead to siphoning of the trap seal and sludge buildup." Wikipedia gives no depth. Failures and fixes: the seal dries out in an unused
+  drain ("traps might dry out"), fixed by a trap primer that recharges it (Wikipedia; ICC lists primer devices to ASSE 1018, 1044 or 1072); "poor venting can suction or blow water out of
+  the traps", fixed by venting the drain pipe downstream of the trap (US codes limit how far a trap may sit from the nearest vent stack; Wikipedia prints no number); unvented S-traps "tend
+  to siphon dry" (paraphrase), so some US regions no longer accept them (ICC lists S-traps among prohibited traps, and prohibits crown-vented traps and "Double trapping of a fixture is not
+  permitted."); an air admittance valve or a "Chicago Loop" where no vent can be run; a vented standpipe for washing machines (ICC: "between 18 inches (46 cm) and 42 inches (107 cm) above
+  the trap weir"); ICC also prints at most 24 inches vertically and 30 inches horizontally from the fixture outlet to the trap. History (Wikipedia, as printed): "It was invented by
+  Alexander Cumming in 1775" and the trap "became known as the U-bend following the introduction of the U-shaped trap by Thomas Crapper in 1880."; Cumming was "the first to patent a design
+  of the flush toilet in 1775" with an S-trap "to retain water permanently within the waste pipe" and a linked handle that empties and refills the pan (paraphrase); the Trap page says
+  Britain required traps only after the Great Stink of summer 1858 (paraphrase: a smell and a disrupted Parliament, no deaths on the page). Surprising: traps keep fumes out of an oil
+  refinery's drains; in chemical engineering a trap can be a "lute"; "only about two-thirds of the world population have access to traps" (2017, tagged [update]). Flags to avoid:
+  [clarification needed] on the overflow-pipe test for an S-trap; Cumming's birth year (1731/2 in the infobox, 1733 in the lead); the "Sir John Harington" wording; the ICC page's
+  mental-health-centre line; the JLC trap-arm line. Ours (untested): hook "If you want to keep the smell of the sewer out of your bathroom with nothing but a bend in a pipe, congrats, you
+  just built the U-bend."; break "A pipe to the sewer is also a pipe for the sewer's gas"; fix "Bend it so it always keeps a plug of water, 2 to 4 inches deep: an air seal"; break "Too
+  shallow and it dries out, too deep and the water runs too fast and pulls the plug"; fix "Vent the drain so a rush of water cannot suck the seal out, and top up rarely used drains with a
+  trap primer"; tag "The best part of your toilet is the water it leaves behind."
+  [Wikipedia, Trap (plumbing)](https://en.wikipedia.org/wiki/Trap_(plumbing)),
+  [Wikipedia, Alexander Cumming](https://en.wikipedia.org/wiki/Alexander_Cumming),
+  [ICC Building Safety Journal, May 26 2026](https://www.iccsafe.org/building-safety-journal/bsj-technical/an-overview-of-plumbing-trap-requirements-under-the-international-plumbing-code/),
+  [JLC Online, Deep Traps](https://www.jlconline.com/how-to/plumbing/deep-traps_o/)
+
+- The earliest sunset is not on the shortest day, "Why do the evenings start getting lighter before the days start getting longer?" (timeanddate.com "Year's Earliest Sunset Not on the
+  Winter Solstice", no date, tables use 2024, whole, 5,066 characters; EarthSky "Your earliest sunset comes before the winter solstice", Bruce McClure, 7 December 2025, whole, 23,907;
+  EarthSky "2026 December solstice: All you need to know", published 13 June 2026, modified 27 November 2026, whole, 25,601; Wikipedia "Equation of time", only the first 39,945 of 66,560
+  characters word for word, the rest a summary [S] not used; "Solstice", the first 39,953 of 48,384, the rest [S]: neither Wikipedia page has a sentence on the earliest sunset). Dates as
+  printed: around 40 N (New York, Philadelphia, Denver, Reno, Beijing, Madrid, Naples) the earliest sunsets come "around December 8" (EarthSky; the solstice is 21 December, about 13 days
+  later); New York (timeanddate, 2024): earliest sunset 7 December at 4:28 pm EST, solstice 21 December, latest sunrise 3 and 4 January (7:20 am), so the sunset comes 14 days before and
+  the sunrise 13 to 14 days after; Sydney (2024): earliest sunset 11 and 12 June, solstice 21 June, latest sunrise 29 and 30 June (9 to 10 days before and 8 to 9 after); about 30 N: "late
+  November and early December"; near the equator "sometime in November" (timeanddate, paraphrase) or "late November, or earlier in December" (EarthSky). The pages disagree in words:
+  timeanddate "a few days before the solstice", EarthSky "a few to several weeks before the December solstice": use the tables. Sizes: Philadelphia, 7 against 21 December (EarthSky):
+  sunrise 7:09 to 7:19 am (10 minutes later), solar noon 11:52 to 11:59 (7 minutes later), sunset 4:35 to 4:38 pm (3 minutes later), daylight 9 h 27 min to 9 h 20 min (7 minutes shorter):
+  the day is already shortening while the sunset has started to move later; EarthSky 2026: early-December true solar noon is "nearly 10 minutes earlier by the clock" than at the solstice;
+  a noon-to-noon day in December is "half a minute longer than 24 hours" (EarthSky). Cause, in the pages' words: "a discrepancy between our modern-day timekeeping methods and how time is
+  measured using the Sun", with the day length varying "because of the elliptical shape of Earth's orbit and its axial tilt" (timeanddate, which names the equation of time); "it's because
+  of the discrepancy between the clock and the sun." (EarthSky). Wikipedia "Equation of time", word-for-word part: the tilt term has an amplitude of 9.87 min and a half-year period, the
+  orbit term 7.66 min and a one-year period; the sundial runs ahead of the clock "as much as 16 min 33 s (around 3 November)" and behind "as much as 14 min 6 s (around 11 February)" (its
+  own table says 16 min 25 s and 14 min 15 s: pick one and cite it); the zeros fall on 15 April, 13 June, 1 September and 25 December; "The equation of time vanishes only for a planet with
+  zero axial tilt and zero orbital eccentricity."; the mnemonic "NYSS" (new year, sundial slow); the analemma is "a curve... in the form of a figure eight". The 2026 solstice: "The 2026
+  December solstice happens at 20:50 UTC (2:50 p.m. CST) on December 21." (EarthSky; Wikipedia's table agrees: 21 December, 20:50 UT). Timing (ours): about December 8 at 40 N is six days
+  from today (Dec 2), so a post made by Dec 7 rides the earliest-sunset stories; the dates in the tables are for 2024 and 2025, not 2026. Kept out: Stonehenge and the festival captions on
+  the EarthSky pages, every "rebirth of the sun" line, the Solstice page's festival list, and the unsourced Mars 50-minute, Uranus and perihelion-shift lines of the Equation of time page
+  (no inline reference; the [citation needed] there is only on the Babylonians). Ours (untested): hook "If you tilt a planet and put it on an oval track, congrats, you just built a clock
+  that disagrees with the sun: your earliest sunset comes two weeks before your shortest day."; break "The Sun is not a perfect clock: a noon-to-noon day is not 24 hours, and in December
+  it is half a minute longer"; fix "Do not fix the planet: keep the clock, and call the gap the equation of time"; break "So by the solstice, solar noon is already 7 to 10 minutes later on
+  the clock than in early December"; fix "Sunsets turn first, sunrises turn weeks later, and the shortest day sits between them"; tag "The shortest day and the darkest evening are two
+  different days."
+  [timeanddate.com, Year's Earliest Sunset Not on the Winter Solstice](https://www.timeanddate.com/astronomy/earliest-sunset.html),
+  [EarthSky, Your earliest sunset comes before the winter solstice, Dec 7 2025](https://earthsky.org/tonight/earliest-sunset-today-but-not-shortest-day/),
+  [EarthSky, 2026 December solstice](https://earthsky.org/astronomy-essentials/everything-you-need-to-know-december-solstice/),
+  [Wikipedia, Equation of time](https://en.wikipedia.org/wiki/Equation_of_time),
+  [Wikipedia, Solstice](https://en.wikipedia.org/wiki/Solstice)
+
+- Wind chill, "Why does minus 20 feel like minus 30?" (Wikipedia "Wind chill", whole, about 15,986 characters; National Weather Service "Understanding Wind Chill", page created 12 July
+  2024, whole; NWS Atlanta "The New Improved Wind Chill Index", an announcement for the 2001/2002 winter written in the future tense, its metadata dated 15 July 2015, whole). Idea: "the
+  sensation of cold produced by the wind for a given ambient air temperature on exposed skin" (Wikipedia; paraphrase: wind strips away the warm layer of air at the skin). The NWS index
+  "Calculates wind speed at an average height of 5 feet, the typical height of an adult human face, based on readings from the national standard height of 33 feet"; "Is based on a human
+  face model."; "Lowers the calm wind threshold to 3 mph"; "Assumes no impact from the sun, i.e., clear night sky."; its FAQ says "NWS researchers applied the new index to 12 test
+  subjects." and "For legal and safety reasons, NWS did not ask for child volunteers." Formula (NWS, F and mph): "Wind chill (F) = 35.74 + 0.6215T - 35.75(V^0.16) + 0.4275T(V^0.16)",
+  "defined only for temperatures at or below 50F and wind speeds above 3 mph." Example (NWS): "If the temperature is 0F and the wind is blowing at 15 mph, the wind chill is -19F." (checked
+  by hand: 35.74 - 35.75 x 15^0.16 = -19.4) and "At this wind chill temperature, exposed skin can freeze in 30 minutes." Objects: "Yes, wind chill applies only to people and animals." and
+  "if the temperature outside is -5F and the wind chill temperature is -31F, then your car's radiator will not drop lower than -5F." (Wikipedia agrees: "wind chill does not refer to how
+  cold things get"); "The air temperature has to be BELOW freezing for frostbite to develop on exposed skin."; "Bright sunshine may increase the wind chill temperature by 10F to 18F." Who:
+  NWS Atlanta says that in the fall of 2000 "a special group" of the NWS, Canada's MSC and the International Society of Biometeorology evaluated the formula that replaced "the current
+  index used by the NWS and the Meteorological Services of Canada (MSC) which is based on the 1945 Siple and Passel Index", "will be implemented in Canada and the United States";
+  Wikipedia: adopted in November 2001 by Canada, the US and the UK, a model of a bare face walking into the wind at 1.4 m/s (5.0 km/h; 3.1 mph) in an open field (the NWS pages print no
+  walking speed). Old index (Wikipedia): first formulas and tables by Paul Siple and Charles Passel in the Antarctic before the Second World War (the page gives no dates, no cylinders and
+  no wind-tunnel trials: leave those out); until the 1970s Canada reported it in kilocalories per hour per square metre, a three- or four-digit number, "Each individual calibrated the
+  scale of numbers personally, through experience"; the 1960s equivalent-temperature form "exaggerated the severity of the weather" (paraphrase) and a 1964 fix by Eagan set "no wind" at
+  1.8 m/s; the 2001 Environment Canada formula uses wind at 10 m in km/h; example: at -20 C, 5 km/h gives -24 and 30 km/h gives -33; no humidity in the formula, designed down to -46 C.
+  Flags: the one [citation needed] on Wikipedia (that someone other than Siple or Passel changed it to an equivalent temperature); the NWS Atlanta table is misaligned ("Calm" and the 36 at
+  40 F do not match the formula): take no cell from it; its "Frostbite occurs in less than 30 minutes" is its only minute figure. A brochure in the search results (weather.gov, "On
+  November 1, 2001, the National Weather ...") was not opened, so the day is unchecked. Kept out: hypothermia and frostbite cases (none on the pages) and children. Ours (untested): hook
+  "If you want one number that tells you how cold the wind makes your face feel, congrats, you just built the wind chill index."; break "A thermometer reads the air, not your skin: wind
+  strips away the thin warm layer next to it"; fix "Model a bare face at 5 feet and print one number: 0 F with a 15 mph wind feels like -19 F"; break "The old index gave a three- or
+  four-digit number nobody could feel"; fix "Put it on the thermometer's own scale in 2001"; tag "A car's radiator does not feel wind chill. Your face does."
+  [Wikipedia, Wind chill](https://en.wikipedia.org/wiki/Wind_chill),
+  [NWS, Understanding Wind Chill](https://www.weather.gov/safety/cold-wind-chill-chart),
+  [NWS Atlanta, The New Improved Wind Chill Index](https://www.weather.gov/ffc/wci)
+
+- Icicles and their ripples, "Why are icicles rippled?" (Wikipedia "Icicle", a short copy of 9,222 characters; Physics Today, James R. Riordan, 1 January 2003; Science News, Peter Weiss,
+  10 December 2002; University of Amsterdam Institute of Physics news, 6 February 2023; all whole). Growth (Wikipedia): "Icicles elongate by the growth of ice as a tube into the pendant
+  drop."; "the interior of a growing icicle is liquid water" with a wall "about 0.1 mm (0.004 in)" thick and a width of "5 mm (0.2 in)"; the length can grow "more than 1 cm (0.39 in) per
+  minute" in ideal conditions. Ripples: all three news pages give about 1 cm: "Those ridges always measure about 1 cm from peak to peak" (Physics Today), "always averages around 1
+  centimeter" (Science News), "always around one centimetre" (UvA); Physics Today: "similar regardless of variations in air temperature, humidity, icicle thickness, or growth rate"
+  (paraphrase), found by Ogawa and Furukawa at Hokkaido University (Phys. Rev. E 66, 041202, 2002): "The preferred periodicity arises from a competition between two effects", heat
+  diffusing from the water sheath into the colder air (a Laplace instability) and the flow in the thin water layer, which "tends to even out the temperature distribution" (ripples should
+  migrate down at about half the growth speed, not yet observed in 2003). Science News: meltwater refreezes preferentially on bulges because "heat more readily escapes from them" and
+  churned water does not carry heat away well; the ripples "look as wrinkled as pushed-up shirtsleeves". UvA (Physical Review Applied 19, 2023, 024005, "The Growth and Form of Rippled
+  Icicles"): "the crucial factor in the formation of icicle ripples turned out to be the concentration of salt in the water that was used."; in a freezer rig fed 60 ml an hour at -15 C ("a
+  faucet dripping roughly once every three seconds") more salt made the ripples "more clearly visible"; with pure water "the formation process looked more like a dripping candle"; "In
+  nature, water always contains a small concentration of salt."; too little flow makes it "grow upward, like a stalagmite". The pages disagree on the cause (heat and flow in 2002 and 2003,
+  salt in 2023): a script says "a 2023 study found that salt is the key", not "scientists know". The UvA page also has thicker ripples with more salt, which sits oddly with "always around
+  one centimetre": leave it out. Wikipedia's ripple line is only that impurities in the water can cause ripples (paraphrase). Others on Wikipedia: brinicles (sinking brine from sea ice
+  makes underwater icicles that "can kill sea urchins and starfish"), ice stalactites in caves, ice dams (icicles on roofs "can also be associated with ice dams"). Not on the pages: the
+  latent-heat explanation, any temperature number but -15 C, any fix for an ice dam. Kept out: the 1776 death in Devon and its epitaph, the 2010 St Petersburg deaths and the "Russians"
+  paragraph, the children-as-weapons paragraph and its 2022 study. Ours (untested): hook "If you let a thin skin of salty water run down a spike in freezing air, congrats, you just built
+  an icicle, and it wrinkles about a centimetre apart, always."; break "A drip freezes into a hollow tube with water still inside, a wall 0.1 mm thin"; fix "Let the ice grow downward into
+  the hanging drop: more than a centimetre a minute in ideal air"; break "Heat escapes fastest from the bulges, so they grow faster and the wall wrinkles"; fix "The flowing water carries
+  heat back and evens them out: a one-centimetre rhythm"; tag "No matter how big the icicle, the ripples are about a centimetre apart."
+  [Wikipedia, Icicle](https://en.wikipedia.org/wiki/Icicle),
+  [Physics Today, Icicle ripples, Jan 1 2003](https://physicstoday.aip.org/news/icicle-ripples),
+  [Science News, Icicle waves go with the flow, Dec 10 2002](https://www.sciencenews.org/article/icicle-waves-go-flow),
+  [University of Amsterdam IoP, Why icicles are rippled, Feb 6 2023](https://iop.uva.nl/content/news/2023/02/why-icicles-are-rippled.html)
+
+- The glue stick, "Why is glue shaped like lipstick?" (Wikipedia "Glue stick", 4,913 characters, starts mid-banner; "Pritt", 934 characters; Henkel UK "Celebrating Pritt's golden
+  anniversary", 19 July 2019, whole; Ara, a Catalan newspaper's English edition, "The lipstick that inspired the first glue stick in the world", Marc Amat, 15 October 2026, marked
+  "Exclusive to subscribers" and "Unverified translation", whole). Story: Henkel UK: in 1967 an engineer, Dr Wolfgang Dierichs, "saw a woman apply lipstick in public" (that page does not
+  mention a plane) and asked "Why not develop an adhesive in the shape of a lipstick, making the application quick, clean and accurate?"; Henkel tested variations for two years and the
+  first glue stick launched in 1969; Ara (paraphrase): on a plane in 1967 he watched a woman twist up a lipstick and wondered "what if, instead of a lipstick, the tube contained glue?";
+  Wikipedia: "In 1969, the German company Henkel invented the glue stick after studying the 'twist-up ease' and convenience of lipstick applicators." and, on the Pritt page, a similar
+  stick developed in 1967 and "first marketed in 1969": so 1967 is the idea and the first stick, 1969 the launch; the plane is on one page only. Numbers: 38 countries by 1971 (Wikipedia,
+  Ara); 121 by 2001 (Wikipedia; Henkel UK says "more than 120"); patents in 19 countries in 1969 and "more than 1 billion" sold (Ara, Henkel's claim); "over 100 million pieces a year"
+  (Henkel UK); sizes 11, 22 and 43 g (Ara; Wikipedia lists 8, 11, 22, 25, 36 and 43 g). Space: in 2001 the sticks went to the International Space Station and earned the "Space-Proof
+  Quality" seal, "Reliable even without gravity" (Henkel UK). What is in it differs by maker: Henkel UK "The exact components of the glue sticks are a secret, but it is mostly made up of
+  water, sugar and starch." (Ara: "the stick contains 97% natural ingredients, including water", with potato starch); 3M's table on Wikipedia: water 40%, acrylic polymer 40%, sodium
+  stearate (a soap) 10%, polyethylene glycol 3%, sodium hydroxide 0.3% "to keep stick pH above 10": a script says "one maker's table" for either. Not on any page: why a stick is solid in
+  the tube and sticky on paper, the cap, the twist mechanism (need a patent or a chemistry source); use "holding the open tube to keep their fingers clean and rubbing the exposed stick
+  against a surface" (Wikipedia). Problems and fixes: older glues came in pots with brushes or as liquids that spilled (Ara, paraphrase); a solvent-free generation launched in 2000 (Ara,
+  Henkel UK) and PowerPritt, "the first solvent-free, multipurpose glue stick", in 2003 (Wikipedia); no page names a drying-out, crumbling or smell problem. Flags to avoid: [citation
+  needed] on "Pritt Stick" as a generic name in the UK and on other brands using PVP. Kept out: maker and brand names on screen, the Mr. Pritt mascot, the engineer's face, the hazard codes
+  in the old safety-data table, the 1972 TV ad. Ours (untested): hook "If you want glue you can twist up like a lipstick, congrats, you just built the glue stick; the idea came from
+  watching someone put on lipstick."; break "Glue came in pots with brushes, or as a liquid that spilled in the pencil case"; fix "Make it a solid in a twist tube: hold the tube, rub the
+  stick on the paper"; break "A harsh solvent smell" (ours: no page names it, so say "a safer recipe" and make no health claim); tag "It went to the space station in 2001: it still sticks
+  without gravity."
+  [Wikipedia, Glue stick](https://en.wikipedia.org/wiki/Glue_stick),
+  [Wikipedia, Pritt](https://en.wikipedia.org/wiki/Pritt),
+  [Henkel UK, Celebrating Pritt's golden anniversary, Jul 19 2019](https://www.henkel.co.uk/spotlight/2019-07-19-celebrating-pritts-golden-anniversary-960828),
+  [Ara, The lipstick that inspired the first glue stick, Oct 15 2026](https://en.ara.cat/business/the-lipstick-that-inspired-the-first-glue-stick-in-the-world_1_5879457.html)
+
+- Trends and free sources: searches at 05:50 to 06:00 PT found nothing new. Not live yet: Google's Year in Search 2026 (the one 2026-titled hit, windowsreport.com/?p=1482283, is an address
+  the helpers cannot read; every other result is the 2025 edition, for example Google's own blog.google/products-and-platforms/products/search/year-in-search-2025/) and Pinterest Predicts
+  2027 (the results are the 2026 edition). Already in this file (counts at 05:53 PT): MiniMax H3 (line 1768, out for us because of its licence), LTX 2.5, Wan 2.7, HunyuanVideo, "Made on
+  YouTube 2026" (70 hits), the free-AI-video lists of scrimba, hackceleration, pixverse, wavespeed, fast.io, krea, imagine.art and artlist, the free-stock lists of coverr, vecteezy,
+  wyzowl, guru99, colorlib, swarmify and Magnific (Freepik's new name), and Higgsfield's own blog pages "33 days unlimited Seedance 2.5", "higgsfield-unlimited-plan-change" and
+  "higgsfield-all-unlimited-explained". Not in this file and not read (generic lists, not worth a first read unless the owner asks): tech.co's "best free AI video generators",
+  SiliconFlow's open-source video model list, the International Journal of Communication's 2026 article "Short Video Format as Ubiquitous Artifact" (a theory piece, not about science) and
+  TechCrunch's 4 December 2025 item on Gemini as the top 2025 search. No Higgsfield offer, banner or activation page was seen (no browser): a run must still not click any activate or
+  upgrade button.
+
+Open after this pass
+
+- Stroller: why the folded size matters on a bus (no page), problems of the first model (none on the pages), a patent drawing (Google Patents pages come back SERVER_ERROR). Hanging
+  railway: why the river route (not on the page). Water tower: a source for fire-flow numbers and for what happens in a power failure (the page names the problem and no fix). U-bend: why 2
+  to 4 inches (ICC gives no reason; JLC gives the evaporate and siphon reasons in a 2009 Q&A); a source for the trap-to-vent distance (none printed). Earliest sunset: the same dates for
+  2026 itself (the timeanddate tables use 2024, EarthSky's "around December 8" is its 2025 article); the last 26,615 characters of the Equation of time page are a summary [S]. Wind chill:
+  the 1 November 2001 day (a brochure title only), the Siple and Passel experiment details (not on Wikipedia as read; a primary source is needed), a good copy of the NWS Atlanta table.
+  Icicles: Wikipedia's page is a shortened copy (no latent heat, no ice-dam fix); the UvA study and the 2002 paper disagree on the cause. Glue stick: the chemistry (why solid yet sticky),
+  a patent or Henkel's own history page; the plane is on the Ara page only (translation unverified).
+
+- Zero list now (the 05:18 list of 20 names minus the stroller, the glue stick and the toilet trap built here: 17 names): hair straightener, curling iron, baby monitor, key duplicating
+  machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, shower head, crayon, nail gun, indigo (the dye), the violin bow, squeaking basketball shoes; new at zero
+  from this pass (grep 05:55 and 05:57 PT, ideas.md, LINEUP.md, episodes.yml, kit/series names): snow chains, snowplow (one passing hit for "snow plow"), hot-water bottle, ice dams,
+  brinicles, London's Great Stink and its sewers ("bazalgette" and "great stink" both zero); passing hits to check first: compass, popcorn machine (a kit exists), hair dryer, scissors,
+  microwave oven. Winter-timed: wind chill and icicles are done here; the earliest sunset is the one with a clock on it (about Dec 8 at 40 N).
