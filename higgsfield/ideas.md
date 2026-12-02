@@ -17642,3 +17642,288 @@ Open after this round: the Times Square pole height and the Constellation Ball's
 them); BPI (UK) vinyl numbers; a ball or numerals plan for Dec 31 2026 (nothing found: look at the Alliance page again from about
 Dec 15). Zero list unchanged (AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder, smartwatch; one hit
 only: loudspeaker, treadmill, windshield wiper); the Apple page above is the smartwatch's heart sensor, not a smartwatch build.
+
+## 2026-12-02 01:08 PT (hourly runner, cloud run)
+
+Thirteen page-reader reports on 29 pages (19 read whole, 5 in part, 1 preview only, 4 unreadable) and 18 searches. Quotes are the
+pages' words as the readers relayed them; the read coverage is given per page. Part 1: eight everyday builds that were at zero in
+ideas.md, LINEUP.md and episodes.yml (word-boundary grep, 00:55 PT): Kevlar, super glue, Auto-Tune (with a second round on its
+oil-industry story), the hard-disk head, the instant camera, the cable tie, the wall plug and the optical fibre. Part 2: Higgsfield's
+"unlimited" terms from a third party, three explainer-format pages, stock and AI licence pages, the Spotify date. Nothing here
+needs a video job or a still.
+
+Part 1: eight everyday builds
+
+- Kevlar (Wikipedia "Kevlar", whole, 46,601 raw characters; "Stephanie Kwolek", whole, 40,228). "Developed by Stephanie Kwolek at DuPont
+  in 1965"; "first used commercially in the early 1970s as a replacement for steel in racing tires." The search began in 1964 ("in
+  anticipation of a gasoline shortage, Kwolek's group began searching for a lightweight yet strong fiber to replace the steel used in
+  tires"); "By 1971, modern Kevlar was introduced"; "Originally called Fiber B, the product was dubbed Kevlar in 1973", a name "of
+  obscure origin and likely created arbitrarily". The hook is on the page: "This sort of cloudy solution was usually thrown away."
+  Her own 1993 words: "The solution was unusually (low viscosity), turbid, stir-opalescent and buttermilk in appearance." and it "looked
+  like a dispersion but was totally filterable through a fine pore filter." The break: she "was denied the use of the spinneret for her
+  solution because it was thought the solution would clog the machine"; the fix: "Kwolek persuaded technician Charles Smullen, who ran
+  the spinneret, to test her solution", and "She was amazed to find that the new fiber would not break when nylon typically would." A
+  process fix: a "range of 0 and 40 °C" instead of melt-spinning at "over 200 °C"; "the fibers could be made even stronger by heat-treating
+  them." Numbers: "tensile strength of about 3,000 MPa (440,000 psi)", "relative density of 1.44", "five times stronger than steel" (Kevlar
+  page: "by this measure"; Kwolek page: "by weight"); slightly stronger at "−196 °C"; "160 °C (320 °F) for 500 hours" costs "about 10%" and
+  "260 °C (500 °F) for 70 hours" "about 50%"; "The ultraviolet component of sunlight degrades and decomposes Kevlar." In 1971 Lester Shubin
+  "suggested using Kevlar to replace nylon in bullet-proof vests"; "more than 200 applications"; in the week she died (June 18 2014, aged 90)
+  "the one millionth bullet-resistant vest made with Kevlar was sold." Avoid: the supervisor-and-director line and "canoes, drumheads, and
+  frying pans" (both [citation needed]); the goat test ([verification needed]); "spectacularly unsuccessful" (the Montreal roof, an
+  opinion); any meaning of the name. Not on the pages: that it stops every bullet, or any rating; "five times stronger" in cross-section; the
+  day of the cloudy-solution find; that she profited (she "did not profit from DuPont's products"); fireproof; a price. Ours: hook "Cloudy
+  liquid like this was usually thrown away." (8 words); line 2 "She talked a technician into testing it." (7); closer "Five times
+  stronger than steel, by weight."; tag joke "Five times stronger than steel, and I still can't open the chips." (our wording).
+  [Kevlar](https://en.wikipedia.org/wiki/Kevlar), [Stephanie Kwolek](https://en.wikipedia.org/wiki/Stephanie_Kwolek)
+
+- Super glue (Wikipedia "Cyanoacrylate", whole, 41,484 characters; "Harry Coover", whole, 11,888). It was found twice. 1942: "a team of
+  scientists headed by Harry Coover Jr. stumbled upon a formulation that stuck to everything with which it came in contact", and "The team
+  quickly rejected the substance for the wartime application." (What they were making: "clear plastic gun sights" on the Cyanoacrylate page,
+  "more secure cockpit covers for military planes" on the Coover page: the pages disagree, so name neither.) 1951, Eastman Kodak: "When a
+  chemist in the group informed Coover that he had permanently damaged an expensive refractometer by gluing it together, Coover recognized
+  that he had discovered a unique adhesive." (Cyanoacrylate: Coover and Fred Joyner "rediscovered cyanoacrylates".) Sold from 1958 as Eastman
+  910, later Super Glue; Loctite's "Super Bonder" in 1971; the FDA approved Dermabond in 1998. How: the monomer "rapidly polymerizes in the
+  presence of water" ("specifically hydroxide ions") and "forms long, strong chains"; thin layers bond well, thick ones much less [P]. Breaks
+  and fixes: moisture ruins an opened tube ("exposure to moisture in the air can cause a tube or bottle of glue to become unusable over time":
+  an airtight jar with silica gel or a hypodermic needle on the opening [P]; shelf life "about one year from manufacture if unopened, and one
+  month once opened"); "low shearing strength" (use it as a temporary adhesive or with a slower, stronger one [P]); heating gives "gaseous
+  products that are highly irritating" ("These risks can be minimized by using cyanoacrylate in well-ventilated areas."); skin: "may make
+  body parts adhere, and may cause skin to be torn off", but "Without force, however, the glue will spontaneously separate from the skin over
+  time (up to four days)", faster with acetone or vegetable oil. "A cyanoacrylate spray was used in the Vietnam War to reduce bleeding" (no
+  date; Coover's page: to "temporarily patch the internal organs"). Avoid: the debonder line ([citation needed]); the Permabond 910 line
+  ([update], 2019); the phthalic-anhydride fix ("reportedly"); Loctite's lead ("believed to have exceeded" Kodak's); the 1986 wound study
+  ("suggests"); Coover's "saved many lives" is his own word. Not on the pages: cure time, tensile or shear values; that it was invented for
+  wounds; a date for the Vietnam spray. Ours: hook "Super glue was found twice, and rejected the first time." (10 words); line 2 "In 1951 a
+  chemist glued an expensive refractometer together." (9); tag joke "It sticks to everything, except the thing you bought it to fix."
+  (our wording).
+  [Cyanoacrylate](https://en.wikipedia.org/wiki/Cyanoacrylate), [Harry Coover](https://en.wikipedia.org/wiki/Harry_Coover)
+
+- Auto-Tune (Wikipedia "Auto-Tune", the first 39,952 of 56,958 characters verbatim, the rest only a summary; ECE Illinois alumni news,
+  "Auto-tune inventor Andy Hildebrand returns to ECE ILLINOIS", Jamie Hutchinson, September 26 2016, whole; World Oil's "Innovative thinkers",
+  November 2010, a paywalled preview with only its metadata: "As a former geophysicist for ExxonMobil, co-founder of Landmark Graphics and
+  inventor of the audio pitch-correction technology Auto-Tune". The AAPG Explorer story was refused: a 302, then PROVENANCE_REQUIRED, do not
+  retry.) The oil-industry link, which the Wikipedia page does NOT mention, is on the ECE page: Hildebrand (MSEE '72, PhD '76) went "to
+  Exxon in Texas in 1976"; "At Exxon, Hildebrand applied related advanced math techniques to the processing of massive data sets collected in
+  seismic surveys." In 1982 "he and three others founded Landmark Graphics, which built and sold 3D graphic workstations to oil companies and
+  others who needed to interpret seismic data" (his own picture of the work: "standing outside in a thunderstorm, listening to the thunder,
+  and then computing the shape of the clouds"). Then: "By 1986, Hildebrand—a lifelong musician—was reverting his efforts back to a different
+  kind of listening. He studied music at Rice University and began composing with sampling synthesizers, which he found woefully deficient.
+  The seeds of Auto-Tune were planted." He left Landmark in 1989, "the next year founded Antares Audio Technologies", whose "most significant"
+  product was "Auto-Tune in 1996". Wikipedia: "a Ph.D. research engineer who specialized in stochastic estimation theory and digital signal
+  processing"; the idea came "following the suggestion of a colleague's wife, who had joked that she would benefit from a device to help her
+  sing in tune" (Wikipedia only: the ECE page has no such joke); "Over several months in early 1996, Hildebrand implemented the algorithm on
+  a custom Macintosh computer", and it was "released on September 19, 1997" (he presented it at the 1997 NAMM Show, "where it became instantly
+  popular"; the page's order of the two is not given here) (our reading: built in 1996, sold in 1997, so the ECE page's "1996" and Wikipedia's
+  1997 both stand). How: autocorrelation "proved superior" to
+  feature extraction (which had "problems processing elements such as diphthongs, leading to sound artifacts"); "Music engineers had
+  previously considered autocorrelation impractical because of the massive computational effort required"; "Hildebrand realized most arithmetic
+  was redundant" and the saving is "a million multiply adds into just four"; "The processor slightly shifts pitches to the nearest true,
+  correct semitone." Cher's "Believe" (1998): she "faced resistance from her label but insisted it remain"; the producers "initially claimed
+  the effect was achieved with a vocoder"; she "proposed" it, so never say she invented it. Backlash: 2004, Neil McCormick, "particularly
+  sinister invention"; 2009, Death Cab for Cutie in blue ribbons at the 51st Grammys; "In 2013, Time included AutoTune in its list of the 50
+  worst inventions."; 2014, the "Live Means Live" campaign. Not on any page read: that seismic and pitch detection are "the same maths" (do
+  not say it); a retune speed; why the Wikipedia citation reads "Harold A. Hildebrand". Unread, worth one more try: Business Insider India's
+  "How An Oil Engineer Discovered Auto-Tune..." and Boing Boing's January 8 2021 piece (both only in a search). Ours: hook "Auto-Tune's
+  inventor spent years processing seismic data for an oil company." (11 words); line 2 "Then a colleague's wife joked she would benefit from
+  a device to sing in tune." (15, Wikipedia's version); closer "In 2013, Time put it on its list of the 50 worst inventions."; tag joke
+  "Time called it one of the 50 worst inventions, and your shower still wants it." (our wording).
+  [Wikipedia](https://en.wikipedia.org/wiki/Auto-Tune), [ECE Illinois](https://ece.illinois.edu/news/alumni-news/field-report/4430),
+  [World Oil](https://www.worldoil.com/magazine/2010/november-2010/columns/innovative-thinkers)
+
+- The hard-disk head (Wikipedia "Flying height", whole, 5,391 characters; "Disk read-and-write head", whole, 12,672; "Head crash", whole,
+  6,394). The gap, in the pages' words: the IBM 305 RAMAC (1956) "used forced air to maintain a 0.002 inch (51 μm)" between head and disk;
+  the IBM 1301 (1961) was the first with "a hydrodynamic air bearing slider" and flew "0.00025 inches (6.35 μm) above the disk surface"; "In
+  2011, the flying height in modern drives was a few nanometers (about 5 nm)"; the head page says "clearance of as little as 3 nanometres"
+  (undated). Our arithmetic: 51 μm is 51,000 nm, so 5 nm is about 10,000 times closer than 1956 (51,000 / 5 = 10,200) and about 1,270 times
+  closer than 1961 (6,350 / 5). How: the head "transforms the platter's magnetic field into electric current (reads the disk)"; "an air bearing
+  etched onto the disk-facing surface of the slider" whose role is "to maintain a constant flying height as the head moves over the surface of
+  the disk"; the head "normally rides on a thin film of moving air"; "most modern drives spin at rates between 5,400 and 15,000 RPM"; "At 7,200
+  RPM, the edge of a 3.5inch platter is traveling at over 120 kilometres per hour (75 mph)" (our check: a 95 mm platter at 7,200 rpm is about
+  129 km/h; the 95 mm is ours, not on the page); the surface is "sputtered carbon" under "a Teflon-like material that acts like a lubricant";
+  "the head can collide with even an obstruction as thin as a fingerprint or a particle of smoke."; drives "are not designed to operate in a
+  vacuum" (the head floats on air). Breaks: a head crash is "a hard-disk failure that occurs when a read–write head ... makes contact with its
+  rotating platter", set off by "A tiny particle of dirt or other detritus, excessive shock or vibration (such as accidentally dropping a
+  running drive)", and "a countless number of fine particles from the damaged area can land on other areas"; "Head crashes have been a frequent
+  problem on laptop computers since they first incorporated hard drives". Fixes: thin-film heads, "First introduced in 1979 on the IBM 3370
+  disk drive" (they "allowed 3.5 inch drives to reach 4 GB storage capacities in 1995"); the AMR head (IBM, 1990) and "In 1997 GMR, giant
+  magnetoresistive heads started to replace AMR heads"; "modern hard drives use load ramps" (the heads "never touch at all"); "Active Hard Disk
+  Protection software and sensors began appearing in laptops in 2003" (IBM ThinkPad), common "around 2009"; sealed helium drives, "first
+  products launched in December 2015". Avoid: "the head-crash issue has been nearly eliminated in modern laptops" (a flat claim with no
+  citation: hedge it); Conner Peripherals' "thin liquid layer instead of air", "the only manufacturer to ever do this" (one 1993 magazine
+  reference); two of the pages carry maintenance banners ("This article needs additional citations" on the head page; the other is cut off in
+  the text). Not on the pages: the jumbo-jet comparison (do not credit it to
+  Wikipedia), stiction, a dated gap for today, any effect of helium on the gap, who invented the air bearing, "hovers". Ours: hook "A hard
+  drive head flies about five nanometres above the disk." (11 words; add "in 2011" if the script needs the year); line 2 "In 1956 the gap was
+  51 micrometres, held by forced air." (11); closer "At 7,200 RPM the platter's edge moves over 120 kilometres an hour."; tag joke "Five
+  nanometres from disaster at 120 km/h, and you carry it in a backpack." (our wording).
+  [Flying height](https://en.wikipedia.org/wiki/Flying_height),
+  [Disk read-and-write head](https://en.wikipedia.org/wiki/Disk_read-and-write_head), [Head crash](https://en.wikipedia.org/wiki/Head_crash)
+
+- The instant camera (Wikipedia "Instant camera", whole, 34,178 characters; "Land Camera", whole, 7,363; "Edwin H. Land", whole, 44,888). The
+  hook is on the Land page: "On a vacation to Santa Fe, New Mexico, with his three-year-old eldest daughter, Jennifer, he took a picture of
+  her"; after she asked why she could not see it, "within an hour he already had the idea for an instant film camera" (no year for the trip).
+  The Instant camera page quotes the question: "Why can't I see them now?" The Land Camera page: he "developed a process for self-developing
+  photography between 1943 and 1947"; the Land page: he showed it to the Optical Society of America on February 21 1947, and "it was in
+  commercial sale less than two years later": the Model 95 "produced sepia-colored prints in about 1 minute. It was first sold to the public on
+  November 26, 1948." Polaroid made sixty units and "All fifty-seven cameras and all of the film were sold on the first day of demonstrations."
+  How: "A negative sheet was exposed inside the camera, then lined up with a positive sheet and squeezed through a set of rollers which spread a
+  reagent between the two layers" (the reagent sits in pods; dyes move from negative to positive); "After a minute, the back of the camera was
+  opened and the negative peeled away to reveal the print."; colour film has "three layers of emulsion sensitive to blue, green, and red" over
+  yellow, magenta and cyan dyes; pack film developed in "15 seconds to 2 minutes". Breaks and fixes: sepia and slow, then "In 1963, Land introduced
+  Polacolor pack film, which made instant color photographs possible"; the messy peel-apart (the positive "had to be coated with a fixing agent, a
+  potentially messy procedure"), then "In 1972, integral film was introduced which did not require the user to time the development or peel apart
+  the negative from the positive" (the SX-70 was the first camera for it); Kodak's 1976 cameras: "Polaroid brought a patent-infringement lawsuit
+  against Kodak, and eventually Kodak was forced to stop manufacture of both the camera and film"; digital, and Chapter 11 "for the second time" in
+  February 2008; then "After taking over an old Polaroid factory in 2008, the Netherlands-based Impossible Project began producing instant film for
+  Polaroid cameras." Patent US 2,435,720; "He held 535 patents, compared with Thomas Edison's 1,097 American patents." Avoid: shaking: "In reality,
+  shaking has no positive effect and can even damage the photo." (the page calls it a "myth": use it as the tag joke, never as a tip);
+  [citation needed] on the artists' "image manipulation", the Polavision ASA 40 and Land's polarizer breakthrough; the Instant camera page says Land
+  "unveiled instant film in New York City" a year before 1948 but the Land page says February 1947, Optical Society of America: give no city. Not
+  on the pages: any price; the year of the Santa Fe trip; the SX-70's year; the date of the Kodak ruling; a Kodak fix. Our sum: February 21 1947 to
+  November 26 1948 is 1 year 9 months, "less than two years" as the page says. Ours: hook "'Why can't I see them now?' asked a three-year-old." (9
+  words); line 2 "Within an hour her father had the idea." (8); tag joke "Shaking the picture does nothing, and everyone still does it." (our wording; the
+  page names a 2003 song: do not quote it).
+  [Instant camera](https://en.wikipedia.org/wiki/Instant_camera), [Land Camera](https://en.wikipedia.org/wiki/Land_Camera),
+  [Edwin H. Land](https://en.wikipedia.org/wiki/Edwin_H._Land)
+
+- The cable tie (Wikipedia "Cable tie", whole, 11,779 characters). "Cable ties were invented by Thomas & Betts, an electrical company, in 1958
+  under the brand name Ty-Rap", "designed for airplane wire harnesses"; the inventor, Maurus C. Logan, got the idea "while touring a Boeing
+  aircraft manufacturing facility in 1956" [P]; the old way was knotted, wax-coated, braided nylon cord pulled tight by hand around a finger,
+  which sometimes cut operators' fingers [P]; "Logan was convinced there had to be an easier, more forgiving way", and he "experimented with
+  various tools and materials" for "the next couple of years". "On June 24, 1958, a patent for the Ty-Rap cable tie was submitted" (US
+  3,022,557, "Cable bundling and supporting strap", issued 27 February 1962: 3 years 8 months later, our sum). He ended as Vice President of
+  Research and Development and died 12 November 2007, aged 86. How [P]: a nylon tape with a linear ratchet rack and a pawl in a small open case;
+  once the tip is past the ratchet it "is prevented from being pulled back unless a large amount of force is applied", so the loop "may only be
+  pulled tighter". Breaks and fixes: the first design "used a metal tooth" (later nylon; no date; a self-published source); sunlight: "a minimum
+  of 2% carbon black" ([citation needed]); outdoors and hazardous sites: stainless steel, coated against "galvanic attack from dissimilar metals";
+  one-way: "Some ties include a tab that can be depressed to release the ratchet"; blue ties with a metal additive for the food industry, ETFE
+  (Tefzel) for radiation, red ECTFE (Halar) for plenum cabling; tensioning tools trim the tail "to avoid a sharp edge"; they are "generally designed
+  as single-use devices". Avoid: the 2% carbon black and the "twist 180 degrees" weaker-loop line (both [citation needed]); "In later years,[when?]"
+  for wood-fibre ties; the opening marketing line. Not on the page: tensile strength, temperature rating, sizes, price; the date of the
+  metal-to-nylon change; why it is called a "zip tie"; that Boeing used it; sales, or who makes it now. Ours: hook "The zip tie began with a Boeing
+  factory tour in 1956." (11 words); line 2 "Workers knotted wax-coated nylon cord around every wire bundle." (9); closer "Patent 3,022,557 was filed on June
+  24, 1958."; tag joke "Invented for aeroplanes, now it holds up your Christmas lights." (our wording).
+  [Cable tie](https://en.wikipedia.org/wiki/Cable_tie)
+
+- The wall plug and socket (Wikipedia "AC power plugs and sockets", the first 39,935 of 122,288 characters verbatim, the rest only a summary [S]).
+  "When commercial electric power was first introduced in the 1880s, it was used primarily for lighting"; other appliances "were connected to
+  light-bulb sockets". "As early as 1885 a two-pin plug and wall socket format was available on the British market." "By about 1910 the first
+  three-pin earthed (grounded) plugs appeared." "One of the first national standards for plugs and wall sockets was enacted in 1915 in the UK."
+  Why countries differ: the page gives no single story, only "The plugs and sockets used in a given area are regulated by local governments." and
+  "Different standard systems of plugs and sockets are used around the world, and many obsolete socket types are still found in older buildings."
+  No inventor of the first plug is named. How: live carries the current to the device, neutral brings it back, earth "is intended to protect
+  against insulation failure of the connected device"; "The plug is often designed so that the earth ground contact connects before the energized
+  circuit contacts."; "Sockets may have automatic shutters to stop foreign objects from being inserted into energized contacts."; "Some plugs,
+  particularly the British Type G, have a built-in fuse which breaks the circuit if too much current flows." Numbers: BS 1363 "is used in over 50
+  countries worldwide"; "some 40 countries use Type D (among them India)"; "about 15 countries use Type M"; Schuko pins 4.8 by 19 mm, Europlug 4 by
+  19 mm and 2.5 A; BS 546 "Introduced in 1934"; CEE 7 "first created by the IECEE standards body in 1951"; the Europlug "defined by Cenelec standard
+  EN 50075"; IEC 60906-1 published in 1986 (no date for BS 1363). Breaks: a mismatched dual socket gives "no earth contact... and live pins may be
+  exposed when a plug is partially inserted"; Chinese plugs: "pins may become live while there is still a large enough gap... to allow a finger to
+  touch the pin"; adaptors "may lead to fires due to overloading them" (and "do not change voltage or frequency"). Fixes: earthed plugs (about
+  1910); "Contact pins may be sheathed with insulation over part of their length."; "child-resistant shutters" in some European countries; the
+  standards above. Avoid: CEE 7/5 "most likely originated in Belgium" and Type E "likely developed in Belgium around 1930" (hedged); the Danish shock
+  warning (cited, not checked); from the summary only: the Italian "Magic Security" system and "over 200 countries". Not on the verbatim part: why
+  the earth pin is longer; why the countries differ; the number of types (the letters read run A to N; the summary says A to O); the UK fuse's
+  reason beyond the sentence above. Ours: hook "In the 1880s you plugged appliances into the light socket." (10 words); line 2 "By about 1910 the first
+  earthed three-pin plugs appeared." (9); closer "Some 40 countries use Type D, among them India."; tag joke "Every country invented its own plug, and your charger
+  is in the other bag." (our wording).
+  [AC power plugs and sockets](https://en.wikipedia.org/wiki/AC_power_plugs_and_sockets)
+
+- The optical fibre (Wikipedia "Charles K. Kao", 39,947 of 103,655 characters verbatim; "Optical fiber", 39,948 of 132,023; the readers' own
+  summaries of the rest contradicted the verbatim text (one said 20 dB/km was absent, one said the speed of light was absent), so only verbatim
+  quotes are used). The idea: "Kao with Hockham concluded that the fundamental limitation for glass light attenuation is below 20 dB/km"; "The
+  results were first presented by Kao to the IEE in January 1966 in London" and published in July (the Optical fiber page says 1965 and a
+  footnote on the Kao page says "around 1964": give no single year without saying which page). The problem, in the Kao page's words: "the high-loss
+  of existing fibre optics arose from impurities in the glass", with losses "as high as 1,000 dB/km and even more"; his answer "led to a worldwide
+  study and production of high-purity glass fibres"; his ideas were "widely disbelieved". "The crucial attenuation limit of 20 dB/km was first
+  achieved in 1970" by Corning (17 dB/km with titanium doping, later 4 dB/km with a germanium dioxide core "a few years later"); in 1969 Kao and
+  M. W. Jones "measured the intrinsic loss of bulk-fused silica at 4 dB/km"; Curtiss "produced the first glass-clad fibers" in 1956; the
+  erbium-doped fibre amplifier came "in 1986 and 1987" from two teams (Payne's and Desurvire's). How: "Light is kept in the core by the
+  phenomenon of total internal reflection"; "the refractive index of the core must be greater than that of the cladding"; a typical single-mode
+  fibre: core 8 μm, cladding 125 μm, buffer 250 μm, jacket 400 μm; multi-mode "core diameters as small as 50 micrometers and as large as hundreds
+  of micrometers"; single-mode for "most communication links longer than 1,050 meters"; light goes "around 200,000 kilometers per second" in
+  glass, so Sydney to New York (16,000 km) has "a minimum delay of 80 milliseconds" (our check: 16,000 / 200,000 = 0.08 s); repeaters every
+  "70–150 kilometers"; "10 or 40 Gbit/s is typical in deployed systems"; the table: 100 Pbit/s·km in 2009, 22.9 Pbit/s in October 2023.
+  Dispersion: a high numerical aperture "increases the amount of dispersion". Kao's 2009 Nobel Prize in Physics, "for groundbreaking achievements
+  concerning the transmission of light in fibers for optical communication"; the page also says "The four orders of magnitude reduction in the
+  attenuation of silica optical fibers over four decades". Avoid: [citation needed] on "This conclusion opened the intense race to find low-loss
+  materials" and on the "parabolic" profile; a [self-published source] manufacturing-speed claim; "father of fibre optics" is a nickname (and
+  Kapany "coined" the term). Not in the verbatim text: bending loss, laser wavelengths, 0.148 dB/km (summary only). Ours: hook "Glass that
+  carries the internet was once 'widely disbelieved'." (9 words); line 2 "Early fibre lost as much as 1,000 dB of light per kilometre." (our
+  compression); closer "Light needs at least 80 milliseconds from Sydney to New York."; tag joke "80 milliseconds across the planet, and the video
+  still buffers." (our wording).
+  [Charles K. Kao](https://en.wikipedia.org/wiki/Charles_K._Kao), [Optical fiber](https://en.wikipedia.org/wiki/Optical_fiber)
+
+Part 2: tools, terms and trends
+
+- Higgsfield's "unlimited" Seedance window, from a third party (explainx.ai, "Higgsfield Offers 33 Days of Unlimited Seedance 2.5 Video", Yash
+  Thakker, published August 9 2026, modified September 29 2026, whole, 23,346 characters). New to these notes: "'Unlimited' here means
+  unlimited generations, not unlimited quality"; the window is "22-33 days, starting the moment you activate it, not a fixed calendar date"; the
+  offer "went live on August 7, 2026"; "every clip is capped at 720p"; clip length by plan (monthly: Plus 10 s, Max up to 15 s, Ultra up to 25 s,
+  all 33 days, Pro not included; annual: Pro 22 days at 10 s, Plus and Max 33 days up to 20 s, Ultra 33 days up to 30 s); Starter excluded [P];
+  Higgsfield's pricing page says unlimited usage "may be subject to dynamic speed adjustments during high-traffic periods"; the Unlimited toggle
+  must be on or generations use credits [P]; Seedance 2.0 has its own unlimited clock at 1080p with fixed 15-second clips [P]; "no credit
+  deduction while your window is active"; the offer is "written with the web app in mind" (API, MCP and CLI use: "confirm in the dashboard");
+  terms are "subject to change without notice". Not on the page: aspect ratios, whether a window can restart or be extended, a per-clip credit
+  price afterwards. It gives no date for the owner's window (HIGGSFIELD.md says Nov 28, 14 days), so whether his account can still activate a
+  second window is open: only his own Plans page can say, and rule 1 (the button must read "Generate Unlimited") still decides every press. The
+  plainenglish article "Seedance 2.5 Exposed the "Unlimited" AI Bait-and-Switch" came back client_error: its claim is unread; do not retry.
+  [explainx.ai](https://explainx.ai/blog/higgsfield-unlimited-seedance-2-5-video-generation-august-2026)
+
+- Explainer-format pages (three more that hold no sourced benchmark: do not re-read). videoai.me, "Why Vox-Style Explainers Go Viral (2026)", Paul
+  Grisel, July 14 2026, whole, 12,120 characters: a vendor page for its own template. Its list: pattern-interrupt cutouts that make "the thumb
+  pause", an editorial frame, one idea per scene, cutout labels that carry the message with the sound off, and a payoff in the final board ("Design
+  the final board to deliver the moment the whole video was building toward"); "testing many openings stays cheap" (make hook variants). No length,
+  retention or view figure; its "first three seconds" claim has no source. dev.to, "How to Create Viral Shorts Using Map Animation AI", Mark Line,
+  whole, 16,991 characters, last updated 2026-12-01 in its metadata: a vendor page (mapanimation.io); an unsourced beat sheet, "Hook (0–2 sec)",
+  "Main Content (2–10 sec)", "Action / Movement (10–20 sec)", "Ending (Last 2–3 sec)", "Keep videos under 30 seconds" (it contradicts our 65-70 s), a
+  "Top 5 Countries" format with each item held "for 2 seconds each", and "Create: 10–30 videos in one session." WallStreetMojo, "Why Social Media
+  Explainer Videos Drive Higher Engagement Rates", published 2026-05-28: the reader got only a summary of the body (the verbatim part stopped at the
+  title); its 93%, 87% and 92% figures have no source; nothing usable. The two ideas that match our own structure: one idea per scene, and a payoff
+  in the last beat (our B5 "the real thing proving it" and the tag).
+  [videoai.me](https://videoai.me/blog/why-vox-style-explainers-go-viral-2026),
+  [dev.to](https://dev.to/mark_line_d711361a7f9bc26/how-to-create-viral-shorts-using-map-animation-ai-youtube-tiktok-reels-guide-4j6j),
+  [WallStreetMojo](https://www.wallstreetmojo.com/social-media-explainer-videos-engagement-rates/)
+
+- Stock and AI licence pages (Pexels, Coverr, CapCut; the Pixabay FAQ gave SERVER_ERROR once: try it once more later, its Terms page is the better
+  one). Pexels' 2024 policy notice (whole, 1,207 characters, no date printed): the legal entity becomes "Canva Germany GmbH" [P]; "We've now made
+  clear that we do not allow the upload of content created with Generative AI to Pexels." (a rule about uploads, not about using Pexels clips);
+  Pexels "may redistribute Content uploaded to Pexels", including by API; it does not state the licence. Coverr, "Is AI-generated video
+  copyright-free?" (printed Aug 25 2026, about 18,414 characters, whole): "no output from Veo 3.1, Kling, Sora, or any other AI video model is
+  automatically copyright-free"; "AI cannot hold copyright, and copyright only attaches to work with genuine human authorship"; it cites "The U.S.
+  Copyright Office's 2025 guidance" (no link) for prompts alone not making you the author; "You don't need to own the copyright to legally run an
+  AI-generated clip in a paid ad" if the platform grants commercial rights; "That changed in March 2026, when the U.S. Supreme Court declined to hear
+  Thaler v. Perlmutter" (no link, unchecked: verify at the court or the Copyright Office before repeating it); New York's Synthetic Performer
+  Disclosure Law "takes effect June 9, 2026" for advertisers (unchecked, aimed at ads); its own AI Studio is "free to start, with 1,000 AI credits
+  every month" (a vendor claim, and the page does not say the free tier grants commercial use; it says some platforms "restrict commercial rights to
+  paid tiers"). CapCut, "AI-generated images copyright 2026" (printed Aug 11 2026, about 22,957 characters, whole): "copyright still depends on
+  human authorship in the U.S."; a tool's terms can grant use rights without copyright; AI-generated parts "must be identified and excluded from the
+  claim when registering"; "Early 2026 did not create a single universal rule for AI-generated images" (no Thaler mention). Same line as QUICKSTART 7
+  and 10: the TikTok AI label stays on, and whether a clip may be posted for money rests on the tool's terms (Coverr's reading), not on owning the
+  copyright.
+  [Pexels notice](https://help.pexels.com/hc/en-us/articles/22114560160409-Terms-Policy-Update-2024),
+  [Coverr](https://coverr.co/blog/is-ai-generated-video-copyright-free-2026),
+  [CapCut](https://www.capcut.com/create/ai-generated-images-copyright-2026)
+
+- Spotify Wrapped 2026: still no date from Spotify. NewsNation (whole, 5,390 characters; its metadata says published 2025-12-01, so it is last
+  year's timing despite "2026" in its headline) says "Spotify hasn't shared an exact release date yet, but Wrapped typically arrives around this time
+  each year" and quotes Spotify's Molly Holder (senior director of product for personalization, via Forbes): "We start at the beginning of January
+  with all of your listening", collected "up until a few weeks before we launch the Wrapped product"; the page contradicts itself on whether counting
+  stopped on Oct 31. The National World page ("Where is my Spotify Wrapped? ... is it late") returned client_error: do not retry. Nothing new for the
+  Wrapped-week build in QUICKSTART 8.
+  [NewsNation](https://www.newsnationnow.com/entertainment-news/spotify-wrapped-music-counting-2026/amp/)
+
+- Searches with nothing new (result lists only, none opened; do not repeat): free AI video generators (Dreamina, Scrimba, PixVerse, Krea, pctechmag,
+  tech.co, genra, seedance.tv: every domain already in these notes); December TikTok trends (NewEngen, Kapwing, SocialPilot, Hootsuite: noted; Sprout
+  Social's TikTok trends page is the only domain not yet read); YouTube Shorts December 2026 (CEO-letter coverage and the already-noted Creator
+  updates page; no December feature in the titles); free stock footage (Coverr, Colorlib, Wyzowl, TechRadar, Vecteezy, Magnific: all noted); Gemini's
+  free Nano Banana Pro limits (late-2025 news; Google's own help page 16275805 is noted).
+
+Open after this round: the Auto-Tune oil story rests on one alumni-news page and a paywalled preview (Business Insider India and Boing Boing unread,
+AAPG refused); Thaler v. Perlmutter "March 2026" and the New York June 9 2026 disclosure law (Coverr only: check the primary pages); Pixabay's own
+terms (the FAQ failed once); whether the owner's Higgsfield account can activate a new Seedance window (explainx: it starts at activation); the
+Spotify Wrapped 2026 date. Zero list now (grep 01:00 PT, all three files, word-boundary, two phrasings tried): ejection seat, metal detector,
+seismograph, sewing machine, Rubik's Cube, Walkman, Blu-ray, VHS and Betamax, megaphone, synthesizer, rail switch (turnout), Tesla coil, Slinky,
+duct tape, trampoline, traffic cone, camera obscura, USB flash drive, reverse osmosis, EV charger or supercharger; and the older five (AirPods and true
+wireless earbuds, electric razor, lawn mower, paper shredder, smartwatch: their grep hits are only the zero lists themselves). Wi-Fi, padlock, canal
+lock, windmill, shock absorber, gearbox and spacesuit or space toilet have hits: grep before picking.

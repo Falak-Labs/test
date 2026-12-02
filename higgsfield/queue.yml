@@ -85,6 +85,19 @@
 #    no free-tier number and no commercial-use line. The sibling task "Higgsfield runner (this computer)"
 #    (trig_016hZ7y3HSktsrgbo86WDWGP, bound to the owner's computer, 8 * * * *) fired at 23:09 PT and succeeded; this cloud task
 #    (trig_01NPjox2BW13X1wFiNq8vZ6Q, 44 * * * *) still has no Chrome.
+# 13) Dec 2 01:08 entry: eight more everyday builds went into ideas.md (Kevlar, super glue, Auto-Tune, the hard-disk head, the
+#    instant camera, the cable tie, the wall plug, the optical fibre). Auto-Tune: the oil link is on a second page (ECE Illinois,
+#    Sep 26 2016: Exxon seismic data from 1976, Landmark Graphics 1982, Antares 1990) but Wikipedia has none of it and no page
+#    read says "same maths": quote only what each page says. Zero list now (grep 01:00 PT, all three files, two phrasings): ejection
+#    seat, metal detector, seismograph, sewing machine, Rubik's Cube, Walkman, Blu-ray, VHS and Betamax, megaphone, synthesizer,
+#    rail switch (turnout), Tesla coil, Slinky, duct tape, trampoline, traffic cone, camera obscura, USB flash drive, reverse
+#    osmosis, EV charger; plus the older five (earbuds, electric razor, lawn mower, paper shredder, smartwatch). Pages that came
+#    back empty: plainenglish's "bait-and-switch" article and National World's Wrapped page (client_error: do not retry), AAPG
+#    Explorer (302, then PROVENANCE_REQUIRED: do not retry), World Oil (paywalled preview), the Pixabay FAQ (SERVER_ERROR once:
+#    one more try later). explainx.ai (Aug 9 2026): Higgsfield's Seedance window "starts the moment you activate it" (22-33 days,
+#    720p cap, web app only); whether the owner's account can still activate one is unknown: a run must NOT click any activate or
+#    upgrade button (payment risk), only tell the owner if a banner offers it; rule 1 still decides every press. No video job,
+#    no stills, no new pair (point 3). The sibling task fired at 00:09 PT and ended in 9.5 s.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
