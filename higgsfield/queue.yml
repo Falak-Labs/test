@@ -219,6 +219,17 @@
 #    stored March 2026 copy), scientificamerican.com (robots_disallowed) and the image-ppubs.uspto.gov PDFs (no text; for a
 #    patent use the uspto.report text page). They opened fine: the weather.gov PDFs, arxiv.org/pdf, aa.usno.navy.mil,
 #    farmersalmanac.com/?p= and agood.com. No video job, no stills, no new pair (point 3).
+# 24) Dec 2 07:00 entry (run 200): one timed idea and three short notes went into ideas.md; no everyday "zero list" build was made (the list is unchanged since
+#    the 06:06 entry, point 22). The idea: IceCube and the 2026 Nobel Prize in Physics (announced Oct 6; the award ceremony is at the Stockholm Concert Hall on
+#    10 December; no hit for IceCube, neutrino or Halzen anywhere in the repo before). It breaks the Nov 29 TOPICS rule and the hook checklist ("no lab gadgets, no
+#    far-away space"), so it is a one-off for the owner to accept, not a queue job and not a LINEUP line; the entry has the sourced numbers (86 strings of 60
+#    modules, 1,450 to 2,450 m, a 5 MW hot-water drill, $279 million) and the hedges (the Nobel committee chair: "not a definite detection of a source"; the Upgrade
+#    has five or six new strings by two pages). Also in it: Dreamina's Unlimited Generation FAQ (Nov 20; the video benefit and the 1-, 3- and 7-day passes are for paid
+#    plans only: "Free accounts cannot buy passes"), Google's free Nano Banana limits (a reseller's blog of Nov 29) and OpusClip's April 2026 viral-clip study (viral
+#    median 41 s). Pages that did not open (do not retry): nobelprize.org/ceremonies/nobel-week-2026/ (client_error); the Nobel Chemistry 2026 announcement page opens
+#    but names no laureate. They opened fine when the address came verbatim from a WebSearch result: the nobelprize.org announcement and ceremony pages, icecube.wisc.edu,
+#    news.wisc.edu, arxiv.org/pdf, livescience.com, Wikipedia (search with allowed_domains first), dreamina.capcut.com, izzedo.chat, opus.pro. Year in Search 2026 and
+#    Pinterest Predicts 2027 are still not live (searched about 06:50 PT). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

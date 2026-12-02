@@ -20216,3 +20216,88 @@ Open after this pass (second pass of 06:06)
   clean copy of the Atlanta table. Icicles: the journal and year of the Toronto paper (the text returned prints none), a latent-heat source. Glue stick: the patent's legal status, 3M's own
   recipe source, Henkel's own Pritt history page (not read), and why the stick holds its shape (the patent says "a solid gel property" and gives no mechanism). The 06:06 gaps for the
   stroller, the hanging railway, the water tower and the U-bend are unchanged. Zero list unchanged (this pass built nothing new): the 17 names and the six new ones of the 06:06 entry.
+
+## 2026-12-02 07:00 PT (hourly runner, cloud run, 200th without Chrome; one timed idea for Nobel week, IceCube, and three short notes: Dreamina's paid passes, Google's free Nano Banana limits, a viral-TikTok study)
+Method: 21 web searches (two extended), then 14 page-reader reports on 16 addresses (15 gave text, one failed; two came back in part: Wikipedia's IceCube page as its first 39,933 of 64,088 characters word for
+word with the rest a summary [S] that was not used, and OpusClip's page as 39,935 of 62,328). Quotes are the pages' words as the readers copied them (125 characters or fewer each); a second set of six readers then re-checked every quoted string against the pages: all were found, and four fixes were made before saving (the OpusClip length figures come from its public scrape, "correlation, not causation" is about #fyp, the Dreamina prices are printed in USD, the Flow "no charge" line is Flow's help page as the reseller quotes it). Grepped first (06:50 PT;
+ideas.md, LINEUP.md, episodes.yml, queue.yml, kit/series names): "IceCube", "neutrino" and "Halzen" had no hit anywhere.
+
+Timed idea (new to the repo): IceCube and the 2026 Nobel Prize in Physics. The award ceremony is "at the Stockholm Concert Hall, Sweden, on 10 December" (nobelprize.org; a Thursday by our count; no time is printed,
+the Nobel Week page answered client_error and no lecture date was found).
+- FIT WARNING: the hook checklist (claude/build-it-hook-checklist.md) and the Nov 29 TOPICS rule in LINEUP.md say no lab gadgets and no far-away space, and IceCube is a research instrument at the South Pole. It is a
+  one-off for the owner to accept if he wants a Nobel-week build, not a queue priority; no job and no LINEUP line was added.
+- The prize (announced Oct 6 2026). The official page (read whole, 6,291 characters) has no "for ..." sentence and prints no share; it names one laureate, through the committee chair's interview. The chair:
+  "The prize this year recognises the discovery of these very high energy neutrinos.", "It's a kilometer cubic size detector.", a vision "to place it two kilometers under the surface of the polar ice cap", and a
+  caution, "As of yet, there is not a definite detection of a source." IceCube's own page (Oct 6, "Staff") prints the motivation "for decisive contributions to the IceCube Neutrino Observatory and the discovery of
+  high-energy neutrinos of astrophysical origin" and "450 scientists, from 58 institutions in 14 countries". UW-Madison (Oct 6, changed Oct 8): "the world's largest — and perhaps strangest — telescope" (the body
+  sentence; its subhead says only "the world's largest telescope"); a photo caption says it "surveys a billion tons of ice".
+- The build (Wikipedia, the word-for-word part): 86 strings of "60 modules each" (86 x 60 = 5,160 by our arithmetic; a single-author arXiv paper prints "5,160 DOMs" too) "between 1,450 and 2,450 meters"; a module is
+  "a photomultiplier tube (PMT) and a single-board data acquisition computer"; drilling only "from November to February, when permanent sunlight allows for 24-hour drilling"; strings per season 1, 8, 13, 18, 19, 20 and 7
+  (the page's table, 86 in all; first string 2005); completed "18 December 2010" in the lead and "17 December 2010" in the body (use "December 2010"); "The total cost of the project was $279 million." The drill
+  (Karg and Nahnhauer, DESY, arXiv 1410.5267, a melting-probe paper that recalls it): "A 5 MW power station was used to produce 880 l/min of hot (90°C) water at a pressure of 135 bar", "a 2500 m deep hole of 60 cm
+  diameter in less than 48 hours", "30 trained people were able to drill a maximum of 20 holes per season and to finish the deployment of 86 strings in seven years". Not on any page read: how a string is lowered
+  into its hole, and how long the water takes to refreeze.
+- How it sees. Wikipedia: the particles a neutrino makes "can, if they are energetic enough, emit Cherenkov radiation" (its analogy is a boat's bow shock). Live Science: "tiny flashes of light" in "transparent" ice.
+  Why a neutrino is worth the trouble (the chair): neutrinos "interact very rarely with matter, and they have no electrical charge", so a magnetic field does not bend them and they can be traced back to their sources.
+  Live Science (no date on the page): "about 100 trillion pass through every person on Earth every second" (the article's figure).
+- Milestones and how sure each page is. Nov 2013: "28 neutrinos that likely originated outside the Solar System", with a pair "in the peta-electron volt range" nicknamed "Bert" and "Ernie" (Wikipedia; the arXiv paper
+  2611.00239, one author, dates them Aug 2011 and Jan 3 2012: unchecked); the 2013 result won Physics World's Breakthrough of the Year (UW). TXS 0506+056: a neutrino in "September 2017" and "3-3.5 σ" (Wikipedia), while
+  UW says IceCube "detected a high-energy neutrino from a supermassive black hole" and the chair says "not a definite detection of a source": a script says "evidence", never "found the source". Milky Way map, June
+  2023, "4.5σ" (Wikipedia). The Upgrade finished in Feb 2026: Wikipedia "five more closely spaced and denser instrumented strings" and 600+ sensors, Live Science "from 86 to 92 strings" and "three 10-week field
+  sessions from 2023 to 2026" (five or six new strings: say "new strings"); IceCube's page expects "the first science data with the IceCube Upgrade later this year".
+- Kept out on purpose: every person's name and face (the laureate; "Bert" and "Ernie" are spoken nicknames only, show no puppets), the arXiv paper's "inverse beta decay" wording and its 1988 or 1990 date, every
+  [S]-only claim, and the Nobel Chemistry prize (below).
+- Ours (untested): hook "If you hang 5,160 light sensors in Antarctic ice, congrats, you just built IceCube." (14 words, the checklist's frame); break "A neutrino has no charge and hardly ever hits anything: about
+  100 trillion go through you every second"; fix "Catch a few with a lot of ice: a cubic kilometre"; fix "Melt the holes with hot water: a 5 megawatt plant, 90 degree water, a hole 2,500 metres deep in under two days";
+  break "Only the Antarctic summer works: the Sun never sets, so the drills run day and night, November to February"; reveal "When one does hit, the ice flashes blue and the sensors time it"; stat "86 strings, 5,160
+  sensors, a billion tons of ice"; tag "The first very-high-energy pair got nicknames: Bert and Ernie."
+  [Nobel Prize in Physics 2026, announcement (nobelprize.org, Oct 6)](https://www.nobelprize.org/prizes/physics/2026/prize-announcement/),
+  [Nobel Prize award ceremony 2026 (nobelprize.org)](https://www.nobelprize.org/ceremonies/nobel-prize-award-ceremony-2026/),
+  [IceCube news, Oct 6 2026](https://icecube.wisc.edu/news/awards/2026/10/francis-halzen-icecube-principal-investigator-wins-2026-physics-nobel-prize/),
+  [UW-Madison News, Oct 6 2026](https://news.wisc.edu/university-of-wisconsin-madison-professor-francis-halzen-named-2026-nobel-laureate-in-physics/),
+  [Wikipedia, IceCube Neutrino Observatory](https://en.wikipedia.org/wiki/IceCube_Neutrino_Observatory),
+  [Karg and Nahnhauer, arXiv 1410.5267](https://arxiv.org/pdf/1410.5267),
+  [Devi, arXiv 2611.00239 (one author, no date printed)](https://arxiv.org/pdf/2611.00239),
+  [Live Science, IceCube Upgrade](https://www.livescience.com/physics-mathematics/particle-physics/antarctica-ghost-particle-observatory-gets-major-upgrade-that-could-pave-the-way-to-physics-breakthroughs)
+
+Free pictures and video (short; new to these notes)
+- Dreamina, "Unlimited Generation FAQ: Image, Video and Store Passes" (dated Nov 20 2026 on the page, no "updated" line; read whole, 23,669 characters): the video benefit began Nov 18 for Seedance 2.5, 2.5 Flash, 2.5
+  Draft, 2.0 and 2.0 Fast or Mini, but only on Standard (quarterly or annual), Advanced and Ultra plans: "The Free plan, all Basic plans and monthly Standard subscriptions do not include this video benefit."
+  Examples of the windows: Standard quarterly or annual, Seedance 2.5 at 480p or 720p for 7 days; Ultra annual, 480p to 1080p for 30 days. A store of 1-, 3- and 7-day passes opened Nov 18 and "Free accounts cannot buy
+  passes". Prices in US dollars (the table headings say "(USD)"; each cell reads list / first-week launch / regular discounted): Seedance 2.5 at 720p and 30 s, one day 120, 60 and 84; Nano Banana Pro at 2K,
+  one day 5, 3 and 4. Pictures: credit-free image generation (Seedream 5.5 "at launch", GPT Image 2.5 Medium, Nano Banana Pro, Seedream 5.0 Flash) for paid plans only; the Free row is empty. No watermark line; the only
+  use line is "The promotional benefit is for personal use." So Dreamina is no free Seedance route for us, only a price anchor.
+  [Dreamina, Unlimited Generation FAQ (Nov 20 2026)](https://dreamina.capcut.com/resource/dreamina-unlimited-generation-faq)
+- Google's free Nano Banana limits, from a reseller's blog (izzedo.chat, "Updated November 29, 2026", read whole, 28,958 characters; it links no Google page, so these are its readings of Google's pages, not Google's
+  words): the Gemini app with no plan gives Nano Banana 2 at 1K downloads and no Nano Banana Pro; Google moved the app to a "compute-based" allowance on 17 May 2026 and no image count is published since (an older table
+  said up to 20 a day); the Gemini API has no free tier for any Nano Banana model; in Google Flow "Everyone gets 50 Flow credits a day, with or without a subscription" and, quoting Flow's help page, Nano Banana 2 Lite "is the default model
+  available at no charge" for images (the credit cost of an image is not on the page); "The invisible SynthID watermark stays on every image regardless", and the visible mark can be switched off in the Gemini app (in India, South
+  Korea and Vietnam only for Ultra subscribers). No commercial-use line for free outputs. Use: a second free-picture route if the Higgsfield list ever shrinks; read Google's own terms before monetised use.
+  [izzedo, Nano Banana price and limits (updated Nov 29 2026)](https://www.izzedo.chat/blog/nano-banana-price-and-limits)
+
+Trend data (one vendor study; nothing in it is specific to science or engineering)
+- OpusClip, "The Anatomy of a Viral TikTok in 2026" (dated April 17 2026 on the page; a vendor blog that sells the tool it recommends; first 39,935 of 62,328 characters word for word): January to March 2026, clips
+  OpusClip processed ("more than 13.5 million"; samples of 34,635, 14,213 and 10,598) plus "a supplemental scrape of 1,449 TikToks via Apify on March 25, 2026" across 10 creator niches; "Viral tier (top 10% by views)",
+  7-day views, paid clips excluded. Length comes from the public scrape, not from OpusClip's own clips: "Overall median: 50 seconds", viral tier "median: 41 seconds", "p90: 179 seconds". Also: "80.2% of viral-tier
+  clips burn them in" (captions; elsewhere the page says "viral clips use captions", so the sample is unclear); "77.8% of top-performing clips use third-person perspective"; "Expert Explainer" is the most frequent
+  storyline pattern (2,626 clips); the best hook type, "Project & Product Showcase", averaged "6,037 views per clip, roughly 2× the lowest-ranked hook type", with the advice "Lead with the product, outcome, or
+  transformation in the first 3 seconds"; viral posts carry "10.4 hashtags per post (mean)" against 4.8 at the bottom, and the page's #fyp finding (2.2× the median views with #fyp-style tags) is called "correlation,
+  not causation". Not on the page: music or sound, pacing, loop endings, any science or explainer split. One reader found the page contradicting itself on which length buckets are over-represented (not rechecked), so
+  treat the length-bucket talk as soft. For us (ours): our builds run 62 to 71 s, longer than that viral median, and our outcome-first hook ("congrats, you just built X") is the page's best hook type; nothing here
+  argues for a format change, and claude/build-it-performance.md has our own numbers.
+  [OpusClip, Anatomy of a Viral TikTok in 2026 (Apr 17 2026)](https://www.opus.pro/blog/anatomy-of-a-viral-tiktok-2026)
+
+Read and left out (nothing new for us)
+- Korea Times, Dec 2 ("AI opens new creative possibilities for filmmakers", Wency Chen): a Seoul short-film programme made with Seedance 2.5, Kling and Blender; no price, free tier, deadline or label rule on the page.
+- The Artificial Analysis text-to-video board (AA-Video-T2V v2.1, no date printed; the same board as in the Nov 28 15:00 entry): Wan 3.0 1175, Utopai X 1174, MiniMax H3 (768p) 1165, Hyperflow H3 1158, Seedance 2.5 1155,
+  Gemini Omni Flash 1.2 1152, FLUX 3 Max and MAGI-2 1151, HeyGen Video 1 1150, MiniMax H3 Max 1147; its box says "9 models added in the last 30 days", naming "Kling 4.0, MAGI-2, Dreamina Seedance 2.5 Flash (720p), and 6 more".
+- hackceleration's "7 new image generators" (updated 2026, no day): Recraft's free plan has "no commercial use" (known), FLUX 3 Image Klein sits under a "Builder licence" of 10,000 images a month; nothing free for us.
+- Nobel Chemistry 2026 (announced Oct 7): the official announcement page opens (783 characters) but names no laureate and no "for" sentence; an Al Jazeera headline in a search result says "mirror image breakthrough"
+  with two names, unread, so nothing was kept.
+- Year in Search 2026 and Pinterest Predicts 2027: still not live (searches at 06:50 PT return 2025 and 2026 pages only). Searches for TikTok, Instagram and YouTube news and for free stock footage returned pages already
+  here or older (Made on YouTube Sep 23, Instagram's 90-minute test Oct 26).
+
+Open after this pass
+- IceCube: how a string is lowered into its hole and how long the water takes to refreeze (no page read), the Nobel lecture date (nobelprize.org/ceremonies/nobel-week-2026/ answers client_error: do not retry), the
+  laureate's share (no page prints one), how many new strings the Upgrade has (five or six). Zero list unchanged (this run built no everyday item): the 17 names and the six winter
+  and sewer names at the end of the 06:06 entry.
