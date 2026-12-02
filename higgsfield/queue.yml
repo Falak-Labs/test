@@ -13,8 +13,10 @@
 #    notes; for Wikipedia run WebSearch with allowed_domains ["en.wikipedia.org"] first (ideas.md, Dec 1 15:10 entry).
 #    Pages that came back empty and are not worth a second try (Dec 1 20:05 entry): TikTok's Creator Academy and 2025 H2
 #    Community Guidelines pages (robots_disallowed / PROVENANCE_REQUIRED), PubMed abstract pages (a 185-character stub),
-#    the Kyoto repository PDF (landing page), windowsreport.com/?p= addresses (client_error). A WebSearch with four
-#    allowed_domains was refused by the proxy (HTTP 400): use at most three.
+#    the Kyoto repository PDF (landing page), windowsreport.com/?p= addresses (client_error), CyberLink's blog pages
+#    (client_error, Dec 1 21:06 entry). A Google blog address on ai.googleblog.com answers 302 to research.google/blog/ and
+#    the helper then fails on the target (PROVENANCE_REQUIRED): use the research.google/blog/ address exactly as a search
+#    returns it. A WebSearch with four allowed_domains was refused by the proxy (HTTP 400): use at most three.
 # 5) ideas.md is 15,000+ lines and already holds almost every well-known free source, tool and trend page: grep a name
 #    (case-insensitive) before researching it and write only what is new, a few lines each (the owner's rule). What was
 #    new on Dec 1 came from pages dated Nov 27 to Dec 1 (monthly trend roundups, Geekout's tracker, deal pages) and from
@@ -22,9 +24,14 @@
 #    incognito mode at 17:00; two-factor codes, the turbocharger, video buffering and the robot vacuum at 18:02; the washing
 #    machine is LINEUP 63, taken; the electric toothbrush, autocorrect, ZIP files, screen refresh rate and the recommendation
 #    algorithm at 19:07). All five everyday topics that were at zero (grep 17:53 PT) are now in ideas.md, and QWERTY, the
-#    pedometer with "10,000 steps", a bar of soap and the hourglass went in at 20:05. Still at zero in ideas.md,
-#    LINEUP.md and episodes.yml (grep 19:49 PT): Unicode, encryption, the spirit level, the smart speaker; grep again
-#    before picking one.
+#    pedometer with "10,000 steps", a bar of soap and the hourglass went in at 20:05; the car key fob (rolling code,
+#    KeeLoq), the ambulance siren (Doppler), phone portrait mode and the catalytic converter at 21:06. Four topics that
+#    looked new at 21:00 were already in ideas.md under other words (plane food as "bland on a plane", ears popping as the
+#    pressurized cabin, vanishing spray, the striped pitch): grep two or three phrasings before calling a topic new. Still
+#    at zero in ideas.md, LINEUP.md and episodes.yml (grep 21:01 PT; the first ones appear only in the zero-hit lists at
+#    ideas.md lines 14184 and 14365): parking sensor and reversing camera, smart meter, electric blanket, space heater,
+#    doorbell, smart lock, speed bump, fuel gauge and odometer, water cooler, ice maker, Unicode, the spirit level, the
+#    smart speaker; grep again before picking one.
 # 6) Research helpers return only about the first 40,000 characters of a long Wikipedia page word for word and the rest as
 #    a summary: quote the first part, mark anything else [S], say so in the entry (ideas.md, Dec 1 17:00 entry).
 # 7) TikTok's AI label (ideas.md, Dec 1 20:05 entry): "realistic" is defined only in the March 2023 copy of the Community
@@ -40,6 +47,10 @@
 #    and Year in Search 2026 are not live yet.
 #    OpenAI's image-model API retirements (gpt-image-1.5 and two more shut Dec 1; gpt-image-2 on Feb 10 2027) do not touch
 #    this repo; GPT Image 2.6 Sunburst/Flare is OpenAI's named replacement and our unlimited still model.
+# 9) Not tried yet (ideas.md, Dec 1 21:06 entry): Wikipedia's weekly Top 25 Report as a free list of what people look up
+#    (read "Category:Wikipedia Top 25 Reports in 2026" for the latest week's exact title, search that title, then read
+#    the week). Science-video studies: only the Aiger et al. paper (ideas.md line 17) has data; the digest pages
+#    (SciCommBites) disagree with it, so use PsyPost or the paper.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

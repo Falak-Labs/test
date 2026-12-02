@@ -16326,3 +16326,268 @@ Wikipedia's "Janssen effect", "Granular material", "Gotthilf Hagen" and "Saponif
 the soap and hourglass entries lean on; still at zero in ideas.md, LINEUP.md and episodes.yml (grep 19:49 PT): Unicode,
 encryption, the spirit level, the smart speaker; Pinterest Predicts 2027, Year in Search 2026, Year on TikTok 2026 and a
 Spotify date are still not live or not confirmed.
+
+## 2026-12-01 21:06 PT (hourly runner, cloud run)
+
+New only (7 web-fetch helper reports on this run's own search results: 20 pages tried, 17 read whole, one (Wikipedia's
+Catalytic converter) only in part (the first 39,942 of 71,020 characters came word for word and the rest as a summary,
+marked [S] and not used unless said), two not read: CyberLink's "7 Best Public Domain Video Websites" (client_error, not
+retried) and Google's Nov 2018 Pixel 3 depth post (a redirect the helpers cannot follow, see the gaps); 18 searches, all
+standard, none refused). No Chrome tools again (the 190th run: ToolSearch by the eight exact Claude in Chrome names, by
+"claude-in-chrome tabs_context_mcp navigate browser" and by "enable__mcp__claude-in-chrome browser_repl Claude_Browser
+remote-devices" found none); nothing generated; read-only Higgsfield call: balance 12.49 credits (plan plus, unchanged).
+Dropped because already here: the Aiger study (line 17), Higgsfield's unlimited pages and Unlimited MCP (lines 3360 and
+13094), InVideo's offers page (line 5505), Google Flow's free tier, watermark and 50-credit rules (line 3152), MiniMax
+H3 and LTX-2.5 (lines 1768 and 1749), and four of the eight everyday topics I grepped, which are here under other words:
+plane food (the 2026-11-30 05:00 entry, line 11146, "Why does food taste bland on a plane?"; a grep for "plane food" or
+"airline food" finds only that line), ears popping (the pressurized cabin, line 10017), vanishing spray (near line 8950)
+and the striped pitch (line 12184). Grep two or three phrasings before calling a topic new.
+
+Trends and platform changes (new only)
+
+- Science-video virality, re-read: nothing changes the decision of line 17 (physics, maths and engineering videos did
+  best with objective talk and little humour). New detail only. PsyPost (Karina Petrova, Mar 30 2026; whole, 22,677
+  characters) names the paper: Aiger, Elboj, Lozano-Blasco and Acero-Ferrero, "Science communication in social Media:
+  Analysis of success on TikTok, Instagram, and YouTube across scientific disciplines", Computers in Human Behavior, doi
+  10.1016/j.chb.2025.108866. Sample: 60 science-influencer accounts in five fields (arts and humanities, health
+  sciences, experimental sciences, social sciences, engineering), the top 20 videos of each account, so 1,200 videos
+  posted from early 2022 to late 2023; "viral" meant comments, reactions and views, and the speech was transcribed and
+  scored for polarity, subjectivity, irony and emotional agreement. TikTok had the most interaction, with "highly
+  objective language mixed with intense emotional extremes"; YouTube had fewer likes and comments but longer, more
+  subjective and ironic explanations; Instagram rewarded visually appealing, positive posts; physics, maths and
+  engineering did best with objective presentations without heavy humour. The limits PsyPost lists: top posts only
+  (survivorship), no proof of cause, and sentiment software that may miss sarcasm. It gives no figure for length, faces,
+  hooks, subtitles, sounds or posting time. SciCommBites (Anika Zaman, Apr 29 2026; whole, 17,146 characters) is a
+  digest of the same paper and contradicts PsyPost on TikTok's tone ("more neutral to slightly negative polarity was
+  prominent"), and its general advice that posts with "positive polarity" do better on every platform disagrees with its
+  own TikTok line: use PsyPost and the paper, not the digest. Ours: the sample is human science influencers of
+  2022-2023, not computer-voiced explainers, so it supports only what v4 already does (calm, factual narration for
+  engineering). The paper itself was not read.
+  [PsyPost](https://www.psypost.org/how-science-goes-viral-the-hidden-rules-of-tiktok-instagram-and-youtube/),
+  [SciCommBites](https://scicommbites.org/?p=3154)
+
+- ReelForge AI's science page (a vendor sales page, not a study; no date except "Last updated: November 23, 2026";
+  whole, 7,464 characters): an AI science-video maker at $17 a month for 30 videos of up to 60 s at 1080p ("about $0.57
+  a video", its own arithmetic) with a free tier of 3 videos a month, up to 45 s, 720p, with a watermark; its "formats"
+  are topic names ("Mind-Blowing Facts", "Science Experiments", "Space & Cosmos") and its claim that science "attracts
+  curious, educated audiences with high engagement" names no source. Use: nothing (the free tier's watermark and three
+  clips a month rule it out). [ReelForge AI](https://reelforgeai.io/niche/science)
+
+- A demand signal no earlier note names (grep "top 25 report": 0): Wikipedia's weekly Top 25 Report, the week's
+  most-read English Wikipedia articles. The search for the week of Nov 22-28 (restricted to en.wikipedia.org) returned
+  only the report's landing page, its Records, Report history, About and Number-one articles pages and
+  "Category:Wikipedia Top 25 Reports in 2026" (titles only; none read), not the week itself. Idea: a free, dated list of
+  what people looked up this week, to pick how-it-works topics that are in the news. Next run: have a helper read the
+  category page for the exact title of the latest week, search that title, then read the week and note any device,
+  machine or engineering article in it. [Top 25 Report](https://en.wikipedia.org/wiki/Wikipedia:Top_25_Report),
+  [Category, 2026](https://en.wikipedia.org/wiki/Category:Wikipedia_Top_25_Reports_in_2026)
+
+- Nothing new dated Dec 1-2 for the rest (titles only; no result page of these was read). Spotify Wrapped 2026: the
+  search returned the pages the 20:05 entry already holds (Official Charts, Techloy, LBC) and about a dozen others; no
+  title says Spotify announced a date. Google's Year in Search 2026: Windows Report's page again (it failed to load at
+  20:05) and the 2025 edition of Dec 4 2025. "Veo 4": no Google page came back, only Google's I/O 2025 posts, a PixVerse
+  post titled "Veo 4 release date: what Google confirmed" (Spanish and Turkish versions) and names on reseller pages
+  (veo4free.io, VEED's AI Playground), none read; Veo 4 stays unconfirmed and gives no free route. Two searches for new
+  free video or picture tools returned only listicles from earlier months (fast.io, getaiperks, Atlas Cloud, Krea,
+  DataCamp, WP Tavern).
+
+Free sources (new only)
+
+- Two site names new to these notes, from Swarmify's "12 Free B-Roll Websites: Downloads, Licenses and 4K Options" (a
+  vendor blog that also sells its own video hosting; "June 21, 2022 · Updated November 11, 2026"; whole, 35,244
+  characters; line 37 cites an older Aug 25 version). Ignite Motion (ignitemotion.com): free HD backgrounds in MP4 and
+  MOV, "Free personal and commercial use; review site terms" in the page's table, no limit named; useful only for
+  background loops. Motion Array: free assets after a free account, no card; the page says they can be used commercially
+  without credit but not redistributed, and editorial-only assets are excluded from commercial use. Small cautions from
+  the same page: Dareful is CC BY 4.0 (credit, licence link and a note of changes) and the page measured its "4k" sample
+  at 1920 x 1080; Vidsplay wants a visible credit link and substantial added value; Magnific's free clip needs the
+  "Designed by Magnific" credit (line 2424); NASA's media library and Wikimedia Commons are named with only "Check the
+  source's usage guidelines". The CyberLink "7 Best Public Domain Video Websites in 2026" page failed (client_error) and
+  was not retried. [Swarmify](https://swarmify.com/blog/best-free-b-roll-websites/)
+
+Everyday builds with sourced engineering (new: four topics that were at zero in ideas.md, LINEUP.md and episodes.yml at
+the 21:01 PT grep: the key fob, the siren, portrait mode and the catalytic converter, which was only in the zero-hit
+lists at lines 14184 and 14365). Facts are from the pages named, as a helper read them, in the pages' own short quotes;
+"Ours, untested" marks our own break and fix ideas, not facts; arithmetic marked "ours" was run. No script line needs a
+face.
+
+- The car key fob, "Why can't a thief copy your car key's signal?" (six Wikipedia pages, all whole: Rolling code 6,288
+  characters, KeeLoq 15,964, Remote keyless system 21,277, Relay attack 4,827, Smart key 20,503, Replay attack 19,040;
+  no earlier note has key fobs, rolling codes, KeeLoq or relay attacks). Start: "Remote keyless entry was patented in
+  1981 by Paul Lipschutz, who worked for Nieman"; the first handheld systems came "on the French made Renault Fuego in
+  1982". The weakness of a fixed code: "the code word that opens the gate today will also open the gate tomorrow", and a
+  thief "records the signal sent by the key fob using a specialized receiver called a code grabber". The fix: fob and
+  car run the same pseudo-random sequence; the fob "sends 'next' code in sequence" and the car "compares 'next' to its
+  calculated 'next' code"; if you pressed the button out of the car's range, it "compares within the next 256 codes in
+  case receiver missed some transmitted keypresses"; a resync step resets the pair ("the encrypted 32 bits are replaced
+  with a 32-bit seed value"); an old code is refused "for the foreseeable future". One real frame (Microchip's HCS301,
+  66 bits): 34 plain bits (a 28-bit serial number, 4 button, 2 status) and 32 encrypted (4 button, 2 OVR, 10 DISC, a
+  16-bit counter). KeeLoq, the chip in many car fobs: protocol by Frederick Bruwer of Nanoteq (Pty) Ltd, cipher by
+  Gideon Kuhn at the University of Pretoria, silicon by Willem Smit at Nanoteq (the page puts the work in the
+  mid-1980s); "KeeLoq was sold to Microchip Technology Inc in 1995 for $10 million"; named users include Chrysler, Fiat,
+  Ford, GM, Honda, Mercedes-Benz, Toyota, Volvo and Volkswagen Group; 64-bit key, 32-bit block, "528 rounds". How it was
+  broken: the COSIC group at K.U.Leuven with Israeli colleagues, 2007, "the unique bits of the key can be cracked with
+  only sniffed communication"; Ruhr University Bochum, March 2008, "a complete break" by reading the chip's power use,
+  needing "only two messages" from "up to 100 metres (330 ft)" (the KeeLoq page says the 2007 algebraic attacks of
+  Bogdanov and Courtois "do not pose any threat to the actual implementations", while the Rolling code page says KeeLoq
+  "has been completely broken": say "broken in the lab by researchers"). RollJam (Samy Kamkar, 2015, DEF CON 23): the
+  device "transmits a jamming signal to block the vehicle's reception of rolling code signals from the owner's fob,
+  while recording these signals"; the Replay attack page: "Modern systems are hardened against simple replay attacks but
+  are vulnerable to buffered replay attacks". The pages say its successor, Ultimate KeeLoq, uses AES-128 and a
+  timer-driven counter, which protects against brute force and RollJam. Relay attack: "radio repeaters to trick vehicles
+  into thinking that their keyless entry fobs were close by even when they were far away"; Francillon, Danev and Čapkun
+  (NDSS 2011) tested "ten vehicles from eight manufacturers" and the relay worked "completely independent of the
+  modulation, protocol, or presence of strong authentication and encryption"; "In testing of 698 vehicles published by
+  the German automobile club ADAC in 2024, 629 could be unlocked and started using relay equipment" (90.1 % by our
+  arithmetic), and the cars with ultra-wideband distance checks resisted ("the propagation delay introduced by a relay
+  causes the key to be measured as distant"). Hands-free keys: a 125 kHz field from antennas in and on the car wakes the
+  key, which answers by radio above 300 MHz; the field "is allowed to overshoot by a maximum of 10 cm"; Siemens
+  developed it in 1995 and Mercedes-Benz sold it as "Keyless-Go" in 1998 (the page's lead), but the page's body says
+  1997: say "the late 1990s". Radio: 315 MHz (North America) and 433.92 MHz (Europe, Japan, Asia), range "usually 5-20
+  meters". Thefts: "In 2014, 6,000 cars (about 17 per day) were stolen using keyless entry in London" (6,000 / 365 is
+  16.4 by our arithmetic: leave the per-day figure out) and ADAC 2016: "20 car models with Keyless Go could be entered
+  and driven away without the key". Ours, untested: the cover question "Why can't a thief copy your car key's signal?";
+  hook "The signal your key sends is different every single time you press it."; break 1 a fixed code, recorded and
+  replayed; fix 1 a code that changes at every press (both sides run the same sequence); break 2 presses out of range
+  leave the two sides out of step; fix 2 the car accepts the next 256 codes and resyncs; break 3 a jammer that blocks
+  one press and keeps it for later; fix 3 a timer-driven counter and AES; break 4 a relay that makes a far-away key look
+  near; fix 4 ultra-wideband timing, which sees the delay a relay adds; the real thing: the 2024 ADAC test (629 of 698);
+  tag: people keep the key in a foil pouch or the freezer (the page calls that advice speculation, so say "people say").
+  Care: say what each defence stops; give no build detail for any attack device; no car brand or badge on screen.
+  [Wikipedia, Rolling code](https://en.wikipedia.org/wiki/Rolling_code), [KeeLoq](https://en.wikipedia.org/wiki/KeeLoq),
+  [Remote keyless system](https://en.wikipedia.org/wiki/Remote_keyless_system), [Relay
+  attack](https://en.wikipedia.org/wiki/Relay_attack), [Smart key](https://en.wikipedia.org/wiki/Smart_key), [Replay
+  attack](https://en.wikipedia.org/wiki/Replay_attack)
+
+- The ambulance siren, "Why does an ambulance siren change its note as it passes you?" (Wikipedia "Doppler effect",
+  37,761 characters, whole, but its math symbols were stripped, so no formula was read; "C. H. D. Buys Ballot", 7,963,
+  whole; "Christian Doppler", 14,194, whole; no earlier note has a siren or Buys Ballot). In the page's words: "When the
+  source of the sound wave is moving towards the observer, each successive cycle of the wave is emitted from a position
+  closer to the observer than the previous cycle"; "A siren on a passing emergency vehicle will start out higher than
+  its stationary pitch, slide down as it passes, and continue lower than its stationary pitch as it recedes from the
+  observer"; and the astronomer John Dobson: "The reason the siren slides is because it doesn't hit you." History:
+  "Doppler first proposed this effect in 1842 in his treatise" "Über das farbige Licht der Doppelsterne und einiger
+  anderer Gestirne des Himmels" ("On the Coloured Light of the Double Stars and Certain Other Stars of the Heavens");
+  "In 1842, at the age of 38, Doppler gave a lecture to the Royal Bohemian Society of Sciences"; he tried the idea on
+  the colours of binary stars ("this hypothesis was later proven wrong") and "incorrectly believed that if a star were
+  to exceed 136,000 kilometers per second in radial velocity, then it would not be visible to the human eye"; a note
+  says "Some sources mention 1843 as year of publication". The first test with sound: "The hypothesis was tested for
+  sound waves by Buys Ballot in 1845", "by using a group of musicians playing a calibrated note on a train in the
+  Utrecht-Amsterdam line", and "He confirmed that the sound's pitch was higher than the emitted frequency when the sound
+  source approached him, and lower than the emitted frequency when the sound source receded from him". Not on any of the
+  three pages: trumpets, perfect pitch, which note was played, how far it moved: a script says "musicians on a train"
+  and no more. Priority: "Hippolyte Fizeau independently discovered the same phenomenon on electromagnetic waves in
+  1848" (French "effet Doppler-Fizeau"), and "John Scott Russell made an experimental study of the Doppler effect
+  (1848)". Uses the page lists: police radar ("a police radar operating at 24.15 GHz (K-band) detecting a vehicle
+  traveling at 30 m/s (108 km/h) will measure a Doppler shift of approximately 4.83 kHz": checked, 2 x 30 x 24.15 GHz /
+  c = 4.833 kHz), the WWII proximity fuze, medical ultrasound for blood flow, astronomy (blueshift and redshift, binary
+  stars, exoplanets), satellite navigation, bat echolocation and the Leslie speaker. Not on the pages (ours, from
+  textbook physics and run arithmetic, so check before use): with sound at 343 m/s, a siren on a vehicle at 90 km/h
+  sounds about 7.9 % too high as it comes and 6.8 % too low as it leaves, a fall of about 2.5 semitones (at 50 km/h:
+  +4.2 % and -3.9 %, about 1.4 semitones); the siren's own note never changes. Ours, untested: the cover question above;
+  hook "An ambulance siren never changes its note, yet you hear it fall."; break 1 a moving source squeezes the waves in
+  front of it and stretches them behind (pitch is how fast the crests arrive); fix 1 the pitch tells you whether it is
+  coming or going; break 2 Doppler's 1842 claim that star colours show speed (the page: later proven wrong); fix 2 Buys
+  Ballot's 1845 train test; break 3 light and radio waves, where Fizeau followed in 1848; fix 3 police radar (108 km/h
+  shifts a 24.15 GHz signal by 4.83 kHz); break 4 blood speed inside a body (ultrasound); the real thing: the 1845 train
+  between Utrecht and Amsterdam; tag: the driver in the ambulance hears no slide, because he moves with the siren (our
+  reasoning, not on the pages). [Wikipedia, Doppler effect](https://en.wikipedia.org/wiki/Doppler_effect), [C. H. D.
+  Buys Ballot](https://en.wikipedia.org/wiki/C._H._D._Buys_Ballot), [Christian
+  Doppler](https://en.wikipedia.org/wiki/Christian_Doppler)
+
+- Portrait mode, "How does your phone blur the background?" (three of Google's own posts, all whole: the Research blog's
+  "Portrait mode on the Pixel 2 and Pixel 2 XL smartphones", Oct 17 2017, Marc Levoy and Yael Pritch, 46,805 characters;
+  blog.google's "A focus on portrait mode: behind the scenes with Pixel 2's camera features", Oct 18 2017, Isaac
+  Reynolds, 30,116; the Research blog's "Improvements to Portrait Mode on the Google Pixel 4 and Pixel 4 XL", Dec 16
+  2019, Neal Wadhwa and Yinda Zhang, 33,814; the Nov 2018 Pixel 3 post was not read, see the gaps; no earlier note has
+  portrait mode or dual-pixel depth). One maker's account, so a script says "Google's Pixel phones", not "every phone".
+  The problem: "Unlike SLR cameras, mobile phone cameras have a small, fixed-size aperture, which produces pictures with
+  everything more or less in focus"; the worked example: "A 50mm lens with an f/2.0 aperture has an opening 50mm/2 =
+  25mm in diameter", and "objects that are even a few inches away from the in-focus plane will appear soft". Depth from
+  one lens: each pixel of the Pixel 2's rear sensor is split in two halves, "the right side of every pixel looks at the
+  world through the left side of the lens, and the left side of every pixel looks at the world through the right side of
+  the lens", so the two views are "less than 1mm apart (roughly the diameter of the lens)"; "This search for matching
+  features is called a stereo algorithm, and it works pretty much the same way our two eyes do". The Pixel 4 adds a
+  second camera: "The Pixel 4's wide and telephoto cameras are 13 mm apart" (more than thirteen times the under-1 mm gap), its baseline
+  runs perpendicular to the dual-pixel one so depth works for lines of any direction, and the page says depth from both
+  needs "at least 20 cm from the subject". Cutting out the person: a convolutional neural network trained on "almost a
+  million pictures of people (and their hats, sunglasses, and ice cream cones)" (Reynolds: "close to a million"), run on
+  the phone; the Pixel 2's front camera "uses only segmentation", with no depth. Drawing the blur: "each pixel is
+  replaced with a translucent disk of the same color but varying size", in proportion to "how far they are from the
+  in-focus plane"; the Pixel 4 blurs "the merged raw image produced by HDR+" before tone mapping, which makes the blur
+  disks higher in contrast. Where it fails (the 2017 research post): "frizzy hair" is hard; the network "will probably
+  omit the crocodile from the mask"; depth fails on "textureless features (like blank walls)", "repeating textures (like
+  plaid shirts)" and horizontal or vertical lines; its tips warn against "dark sunglasses, floppy hats, giant scarves".
+  Numbers: a 12 Mpix rear and an 8 Mpix front camera; "Portrait mode on the Pixel 2 runs in 4 seconds"; portrait zoom
+  1.5x rear and 1.2x front; nearest focus "about 10cm" on one page and "several inches" on the other. Ours, untested:
+  the cover question "How does your phone blur the background?"; hook "A phone lens is too small to blur a background,
+  so the phone fakes it, one pixel at a time."; break 1 a tiny lens keeps everything sharp; fix 1 find how far
+  everything is (two half-pixels see the world less than a millimetre apart, and what shifts more is nearer); break 2 a
+  blank wall or a plaid shirt gives nothing to match; fix 2 a neural network trained on almost a million pictures of
+  people cuts the person out; break 3 hair, hats and sunglasses; fix 3 a second camera 13 mm away and a blur drawn as
+  translucent disks in order of distance; break 4 anything the network never saw (the crocodile) is left out of the
+  mask; the real thing: a 50 mm f/2.0 lens, which does it with glass; tag: the portrait where the phone blurred a
+  friend's floppy hat along with the background (a failure the page names). [Google Research, Oct 17
+  2017](https://research.google/blog/portrait-mode-on-the-pixel-2-and-pixel-2-xl-smartphones/), [blog.google, Oct 18
+  2017](https://blog.google/products-and-platforms/devices/pixel/focus-portrait-mode-behind-scenes-pixel-2s-camera-features/),
+  [Google Research, Dec 16
+  2019](https://research.google/blog/improvements-to-portrait-mode-on-the-google-pixel-4-and-pixel-4-xl/)
+
+- The catalytic converter, "How does your car clean its own exhaust?" (Wikipedia "Catalytic converter": the first 39,942
+  of 71,020 characters word for word, the rest a summary marked [S] and used only where marked; "Eugene Houdry", 36,574,
+  whole; before this run the converter was only a name in two zero-hit lists). What it does: it "converts toxic gases
+  and pollutants in exhaust gas" into "less-toxic pollutants by catalyzing a redox reaction"; the two-way kind turns
+  carbon monoxide and unburned hydrocarbons into carbon dioxide and water with added oxygen; the three-way kind adds
+  nitrogen oxides, "Reduction of nitrogen oxides to nitrogen (N2)", and came first from Volvo on the
+  "California-specification 1977 240 cars". The honeycomb: "a ceramic monolith that has a honeycomb structure (commonly
+  square, not hexagonal)", because "The substrate is structured to produce a large surface area" (a washcoat roughens it
+  further); the ceramic, cordierite, was invented at Corning Glass by Rodney Bagley, Irwin Lachman and Ronald Lewis;
+  metal-foil honeycombs of Kanthal (FeCrAl) serve where heat is extreme. The metals: platinum, palladium and rhodium
+  ("palladium is used as an oxidation catalyst", rhodium reduces, platinum does both); no amount per converter is on the
+  verbatim part. History: "Catalytic converter prototypes were first designed in France at the end of the 19th century";
+  "A few decades later, a catalytic converter was patented by Eugene Houdry, a French mechanical engineer"; Houdry's
+  page: born in Domont, France, on 18 April 1892, moved to America in 1930, "the catalytic converter was one of
+  approximately 100 patents", his "U.S. Patent 2,742,437 in 1956" covers a converter that cuts carbon monoxide and
+  unburned hydrocarbons from car exhaust, and "nothing came of it until the 1970s" because lead poisoned the catalyst.
+  Engelhard made the first production converter in 1973 (Carl D. Keith, John J. Mooney, Antonio Eleazar and Phillip
+  Messina); in the US "most gasoline-powered vehicles starting with the 1975 model year are equipped"; three-way units
+  became standard in the US and Canada from 1981; they were "mandatory on all new gasoline cars sold in the European
+  Union and the United Kingdom since 1 January 1993". Why lead mattered: "Lead and its compounds are catalyst poisons
+  and foul catalytic converters by coating the catalyst's surface"; "Requiring the removal of lead allowed the use of
+  catalytic converters to meet the other emission standards". The feedback loop: the target is "stoichiometric" (the
+  verbatim part prints no number such as 14.7:1); "When oxygen is detected by the sensor, the air-fuel ratio is lean of
+  stoichiometric", and the engine computer adjusts the fuel. Heat: "Catalytic converters require a temperature of 400 °C
+  (750 °F) to operate effectively", and "Vehicles fitted with catalytic converters emit most of their total pollution
+  during the first five minutes of engine operation". Failures: unburned fuel brings "the risk of a meltdown of the
+  substrate" (a misfire can do it); a faulty one "can restrict the flow of exhaust"; sulfur, manganese, silicon from
+  coolant and zinc or phosphorus from old oil additives poison it. Theft: "catalytic converters are a target for
+  thieves" and "Hybrid vehicles (most frequently the Toyota Prius) are considered high-value targets"; [S] about 153,000
+  US thefts in 2022, more than tenfold since the late 2010s (check before use). Two tensions: the converter page says
+  Houdry "invented the catalytic cracking process that all modern refining is based on" while his own page says he
+  "helped innovate" it, so say "a French engineer who patented one"; and it puts his move "near the refineries in
+  Philadelphia" while his page says Paulsboro, New Jersey (leave the town out). Ours, untested: the cover question "How
+  does your car clean its own exhaust?"; hook "There is a ceramic honeycomb coated in precious metal inside your exhaust
+  pipe."; break 1 the exhaust carries poisonous carbon monoxide, unburned fuel and nitrogen oxides; fix 1 metals that
+  make them react into carbon dioxide, water and nitrogen; break 2 the gas rushes through too fast to touch much metal;
+  fix 2 a honeycomb with a rough coating, a huge surface in a small can; break 3 lead in the petrol coats the metal and
+  kills it (Houdry's 1956 patent waited for the 1970s); fix 3 unleaded petrol; break 4 too much or too little air stops
+  the reactions; fix 4 an oxygen sensor and the engine computer keep the mix near the right ratio; break 5 a cold
+  converter does nothing until about 400 °C; the real thing: Engelhard's first production unit in 1973 and the US rule
+  for the 1975 model year; tag: thieves go for it (say "a target for thieves"; no how-to). [Wikipedia, Catalytic
+  converter](https://en.wikipedia.org/wiki/Catalytic_converter), [Eugene
+  Houdry](https://en.wikipedia.org/wiki/Eugene_Houdry)
+
+Gaps for the next run: the Pixel 3 depth post (ai.googleblog.com/2018/11/learning-to-predict-depth-on-pixel-3.html
+answers 302 to a research.google/blog/ address, and the helper's fetch of that target failed with PROVENANCE_REQUIRED:
+search the post's title and pass the research.google address exactly as the search returns it); how other makers do
+portrait mode (a second lens, LiDAR; nothing read); Buys Ballot's 1845 test in detail (a physics-history page: what was
+played, who listened, how far the note moved); the ADAC 2024 and 2016 tests, the Francillon et al. paper and Kamkar's
+RollJam page (only Wikipedia's lines about them were read); the last 31,078 characters of Wikipedia's Catalytic
+converter (summary only: theft counts, metal amounts) and a source for the metal per converter; Wikipedia's Top 25
+Report (the category page, then the latest week); Pinterest Predicts 2027, Year on TikTok 2026 and a Spotify date are
+still not live or confirmed in this run's searches (the first two were not re-searched). Still at zero in ideas.md,
+LINEUP.md and episodes.yml (grep 21:01 PT; the items before Unicode appear only in the zero-hit lists at lines 14184 and
+14365): parking sensor and reversing camera, smart meter, electric blanket, space heater (and the extension cord),
+doorbell, smart lock, speed bump, fuel gauge and odometer, water cooler, ice maker, Unicode, the spirit level and the
+smart speaker (each only in a zero-list line), and encryption (one passing mention). Grep two phrasings of a topic
+before picking it.
