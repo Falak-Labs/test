@@ -1,0 +1,820 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 52.485,
+ "words": 149,
+ "words_per_sec": 2.84,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.621,
+   "text": "No touchscreen. No GPS. No tap to pay.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.23
+    },
+    {
+     "w": "touchscreen.",
+     "start": 0.31,
+     "end": 1.08
+    },
+    {
+     "w": "No",
+     "start": 1.28,
+     "end": 1.44
+    },
+    {
+     "w": "GPS.",
+     "start": 1.52,
+     "end": 2.51
+    },
+    {
+     "w": "No",
+     "start": 2.59,
+     "end": 2.75
+    },
+    {
+     "w": "tap",
+     "start": 2.83,
+     "end": 3.07
+    },
+    {
+     "w": "to",
+     "start": 3.15,
+     "end": 3.23
+    },
+    {
+     "w": "pay.",
+     "start": 3.39,
+     "end": 3.79
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.971,
+   "end": 7.329,
+   "text": "Just you, and four problems that can stop your phone.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.971,
+     "end": 4.248
+    },
+    {
+     "w": "you,",
+     "start": 4.328,
+     "end": 4.828
+    },
+    {
+     "w": "and",
+     "start": 4.908,
+     "end": 5.068
+    },
+    {
+     "w": "four",
+     "start": 5.228,
+     "end": 5.388
+    },
+    {
+     "w": "problems",
+     "start": 5.468,
+     "end": 6.028
+    },
+    {
+     "w": "that",
+     "start": 6.068,
+     "end": 6.108
+    },
+    {
+     "w": "can",
+     "start": 6.188,
+     "end": 6.348
+    },
+    {
+     "w": "stop",
+     "start": 6.428,
+     "end": 6.668
+    },
+    {
+     "w": "your",
+     "start": 6.748,
+     "end": 6.828
+    },
+    {
+     "w": "phone.",
+     "start": 6.908,
+     "end": 7.548
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.678,
+   "end": 11.289,
+   "text": "Beat all four, and congrats, you just survived your phone.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 7.679,
+     "end": 7.919
+    },
+    {
+     "w": "all",
+     "start": 7.999,
+     "end": 8.159
+    },
+    {
+     "w": "four,",
+     "start": 8.239,
+     "end": 8.638
+    },
+    {
+     "w": "and",
+     "start": 8.759,
+     "end": 8.878
+    },
+    {
+     "w": "congrats,",
+     "start": 9.038,
+     "end": 9.839
+    },
+    {
+     "w": "you",
+     "start": 9.919,
+     "end": 10.079
+    },
+    {
+     "w": "just",
+     "start": 10.159,
+     "end": 10.239
+    },
+    {
+     "w": "survived",
+     "start": 10.319,
+     "end": 10.638
+    },
+    {
+     "w": "your",
+     "start": 10.719,
+     "end": 10.798
+    },
+    {
+     "w": "phone.",
+     "start": 10.879,
+     "end": 11.438
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.639,
+   "end": 17.831,
+   "text": "Level one. Your hand. The screen has to feel your finger, but a tap does not even bend the glass.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.639,
+     "end": 11.928
+    },
+    {
+     "w": "one.",
+     "start": 12.088,
+     "end": 12.408
+    },
+    {
+     "w": "Your",
+     "start": 12.658,
+     "end": 12.818
+    },
+    {
+     "w": "hand.",
+     "start": 12.898,
+     "end": 13.378
+    },
+    {
+     "w": "The",
+     "start": 13.588,
+     "end": 13.668
+    },
+    {
+     "w": "screen",
+     "start": 13.828,
+     "end": 13.988
+    },
+    {
+     "w": "has",
+     "start": 14.068,
+     "end": 14.148
+    },
+    {
+     "w": "to",
+     "start": 14.228,
+     "end": 14.388
+    },
+    {
+     "w": "feel",
+     "start": 14.508,
+     "end": 14.628
+    },
+    {
+     "w": "your",
+     "start": 14.748,
+     "end": 14.868
+    },
+    {
+     "w": "finger,",
+     "start": 15.068,
+     "end": 15.508
+    },
+    {
+     "w": "but",
+     "start": 15.548,
+     "end": 15.588
+    },
+    {
+     "w": "a",
+     "start": 15.668,
+     "end": 15.748
+    },
+    {
+     "w": "tap",
+     "start": 15.948,
+     "end": 16.148
+    },
+    {
+     "w": "does",
+     "start": 16.228,
+     "end": 16.308
+    },
+    {
+     "w": "not",
+     "start": 16.388,
+     "end": 16.548
+    },
+    {
+     "w": "even",
+     "start": 16.668,
+     "end": 16.788
+    },
+    {
+     "w": "bend",
+     "start": 16.868,
+     "end": 17.028
+    },
+    {
+     "w": "the",
+     "start": 17.108,
+     "end": 17.188
+    },
+    {
+     "w": "glass.",
+     "start": 17.428,
+     "end": 17.988
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.181,
+   "end": 24.284,
+   "text": "Level two. Space. Your phone has to know where you are, but there is no tape measure to space.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.181,
+     "end": 18.483
+    },
+    {
+     "w": "two.",
+     "start": 18.563,
+     "end": 18.963
+    },
+    {
+     "w": "Space.",
+     "start": 19.273,
+     "end": 19.913
+    },
+    {
+     "w": "Your",
+     "start": 20.123,
+     "end": 20.283
+    },
+    {
+     "w": "phone",
+     "start": 20.403,
+     "end": 20.523
+    },
+    {
+     "w": "has",
+     "start": 20.643,
+     "end": 20.763
+    },
+    {
+     "w": "to",
+     "start": 20.803,
+     "end": 20.843
+    },
+    {
+     "w": "know",
+     "start": 20.923,
+     "end": 21.003
+    },
+    {
+     "w": "where",
+     "start": 21.083,
+     "end": 21.243
+    },
+    {
+     "w": "you",
+     "start": 21.323,
+     "end": 21.403
+    },
+    {
+     "w": "are,",
+     "start": 21.483,
+     "end": 22.023
+    },
+    {
+     "w": "but",
+     "start": 22.143,
+     "end": 22.263
+    },
+    {
+     "w": "there",
+     "start": 22.343,
+     "end": 22.423
+    },
+    {
+     "w": "is",
+     "start": 22.503,
+     "end": 22.583
+    },
+    {
+     "w": "no",
+     "start": 22.663,
+     "end": 22.823
+    },
+    {
+     "w": "tape",
+     "start": 22.903,
+     "end": 23.143
+    },
+    {
+     "w": "measure",
+     "start": 23.303,
+     "end": 23.463
+    },
+    {
+     "w": "to",
+     "start": 23.503,
+     "end": 23.543
+    },
+    {
+     "w": "space.",
+     "start": 23.623,
+     "end": 24.423
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.634,
+   "end": 30.772,
+   "text": "Level three. The shop. Your card has no battery and no plug, and a thief could record its signal.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 24.634,
+     "end": 24.916
+    },
+    {
+     "w": "three.",
+     "start": 24.996,
+     "end": 25.504
+    },
+    {
+     "w": "The",
+     "start": 25.616,
+     "end": 25.696
+    },
+    {
+     "w": "shop.",
+     "start": 25.776,
+     "end": 26.294
+    },
+    {
+     "w": "Your",
+     "start": 26.446,
+     "end": 26.526
+    },
+    {
+     "w": "card",
+     "start": 26.606,
+     "end": 26.846
+    },
+    {
+     "w": "has",
+     "start": 26.966,
+     "end": 27.086
+    },
+    {
+     "w": "no",
+     "start": 27.166,
+     "end": 27.326
+    },
+    {
+     "w": "battery",
+     "start": 27.406,
+     "end": 27.886
+    },
+    {
+     "w": "and",
+     "start": 27.966,
+     "end": 28.046
+    },
+    {
+     "w": "no",
+     "start": 28.126,
+     "end": 28.286
+    },
+    {
+     "w": "plug,",
+     "start": 28.366,
+     "end": 29.006
+    },
+    {
+     "w": "and",
+     "start": 29.046,
+     "end": 29.086
+    },
+    {
+     "w": "a",
+     "start": 29.126,
+     "end": 29.166
+    },
+    {
+     "w": "thief",
+     "start": 29.326,
+     "end": 29.566
+    },
+    {
+     "w": "could",
+     "start": 29.646,
+     "end": 29.726
+    },
+    {
+     "w": "record",
+     "start": 29.886,
+     "end": 30.046
+    },
+    {
+     "w": "its",
+     "start": 30.126,
+     "end": 30.206
+    },
+    {
+     "w": "signal.",
+     "start": 30.286,
+     "end": 30.926
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.122,
+   "end": 38.075,
+   "text": "Final level. The sea floor. A message has to cross a deep ocean, and down there, there are no power outlets.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 31.122,
+     "end": 31.502
+    },
+    {
+     "w": "level.",
+     "start": 31.582,
+     "end": 32.072
+    },
+    {
+     "w": "The",
+     "start": 32.232,
+     "end": 32.312
+    },
+    {
+     "w": "sea",
+     "start": 32.392,
+     "end": 32.552
+    },
+    {
+     "w": "floor.",
+     "start": 32.632,
+     "end": 33.102
+    },
+    {
+     "w": "A",
+     "start": 33.202,
+     "end": 33.282
+    },
+    {
+     "w": "message",
+     "start": 33.362,
+     "end": 33.682
+    },
+    {
+     "w": "has",
+     "start": 33.762,
+     "end": 33.842
+    },
+    {
+     "w": "to",
+     "start": 33.922,
+     "end": 34.002
+    },
+    {
+     "w": "cross",
+     "start": 34.162,
+     "end": 34.322
+    },
+    {
+     "w": "a",
+     "start": 34.402,
+     "end": 34.482
+    },
+    {
+     "w": "deep",
+     "start": 34.642,
+     "end": 34.802
+    },
+    {
+     "w": "ocean,",
+     "start": 34.962,
+     "end": 35.552
+    },
+    {
+     "w": "and",
+     "start": 35.632,
+     "end": 35.712
+    },
+    {
+     "w": "down",
+     "start": 35.832,
+     "end": 35.952
+    },
+    {
+     "w": "there,",
+     "start": 36.112,
+     "end": 36.512
+    },
+    {
+     "w": "there",
+     "start": 36.592,
+     "end": 36.672
+    },
+    {
+     "w": "are",
+     "start": 36.792,
+     "end": 36.912
+    },
+    {
+     "w": "no",
+     "start": 36.992,
+     "end": 37.072
+    },
+    {
+     "w": "power",
+     "start": 37.152,
+     "end": 37.392
+    },
+    {
+     "w": "outlets.",
+     "start": 37.472,
+     "end": 38.192
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.425,
+   "end": 52.485,
+   "text": "Four levels, and nobody's call froze mid-sentence. Not even across an ocean. You just beat the glass, the clock, the thief and the ocean. All it took was a grid of wires, four satellites, a secret code and a cable of light.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 38.425,
+     "end": 38.662
+    },
+    {
+     "w": "levels,",
+     "start": 38.742,
+     "end": 39.382
+    },
+    {
+     "w": "and",
+     "start": 39.462,
+     "end": 39.542
+    },
+    {
+     "w": "nobody's",
+     "start": 39.622,
+     "end": 40.102
+    },
+    {
+     "w": "call",
+     "start": 40.222,
+     "end": 40.342
+    },
+    {
+     "w": "froze",
+     "start": 40.422,
+     "end": 40.742
+    },
+    {
+     "w": "mid-sentence.",
+     "start": 40.822,
+     "end": 41.782
+    },
+    {
+     "w": "Not",
+     "start": 41.932,
+     "end": 42.092
+    },
+    {
+     "w": "even",
+     "start": 42.172,
+     "end": 42.252
+    },
+    {
+     "w": "across",
+     "start": 42.332,
+     "end": 42.652
+    },
+    {
+     "w": "an",
+     "start": 42.732,
+     "end": 42.812
+    },
+    {
+     "w": "ocean.",
+     "start": 42.892,
+     "end": 43.415
+    },
+    {
+     "w": "You",
+     "start": 43.502,
+     "end": 43.662
+    },
+    {
+     "w": "just",
+     "start": 43.742,
+     "end": 43.822
+    },
+    {
+     "w": "beat",
+     "start": 43.902,
+     "end": 43.982
+    },
+    {
+     "w": "the",
+     "start": 44.062,
+     "end": 44.142
+    },
+    {
+     "w": "glass,",
+     "start": 44.422,
+     "end": 44.862
+    },
+    {
+     "w": "the",
+     "start": 44.902,
+     "end": 44.942
+    },
+    {
+     "w": "clock,",
+     "start": 45.022,
+     "end": 45.582
+    },
+    {
+     "w": "the",
+     "start": 45.622,
+     "end": 45.662
+    },
+    {
+     "w": "thief",
+     "start": 45.822,
+     "end": 46.222
+    },
+    {
+     "w": "and",
+     "start": 46.302,
+     "end": 46.542
+    },
+    {
+     "w": "the",
+     "start": 46.582,
+     "end": 46.622
+    },
+    {
+     "w": "ocean.",
+     "start": 46.702,
+     "end": 47.352
+    },
+    {
+     "w": "All",
+     "start": 47.432,
+     "end": 47.512
+    },
+    {
+     "w": "it",
+     "start": 47.592,
+     "end": 47.672
+    },
+    {
+     "w": "took",
+     "start": 47.752,
+     "end": 47.912
+    },
+    {
+     "w": "was",
+     "start": 47.992,
+     "end": 48.072
+    },
+    {
+     "w": "a",
+     "start": 48.152,
+     "end": 48.232
+    },
+    {
+     "w": "grid",
+     "start": 48.312,
+     "end": 48.392
+    },
+    {
+     "w": "of",
+     "start": 48.432,
+     "end": 48.472
+    },
+    {
+     "w": "wires,",
+     "start": 48.552,
+     "end": 49.192
+    },
+    {
+     "w": "four",
+     "start": 49.272,
+     "end": 49.432
+    },
+    {
+     "w": "satellites,",
+     "start": 49.512,
+     "end": 50.312
+    },
+    {
+     "w": "a",
+     "start": 50.392,
+     "end": 50.472
+    },
+    {
+     "w": "secret",
+     "start": 50.632,
+     "end": 50.792
+    },
+    {
+     "w": "code",
+     "start": 50.992,
+     "end": 51.192
+    },
+    {
+     "w": "and",
+     "start": 51.352,
+     "end": 51.432
+    },
+    {
+     "w": "a",
+     "start": 51.512,
+     "end": 51.592
+    },
+    {
+     "w": "cable",
+     "start": 51.699,
+     "end": 51.912
+    },
+    {
+     "w": "of",
+     "start": 51.952,
+     "end": 51.992
+    },
+    {
+     "w": "light.",
+     "start": 52.072,
+     "end": 52.632
+    }
+   ]
+  }
+ ]
+}
