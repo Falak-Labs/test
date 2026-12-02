@@ -8,5 +8,5 @@ A | p05k | It was delicious!
 A | w5 | Salmon!
 L | v1 | I love grilled salmon with lemon!
 L | Lw | Salmon!
-A | Asl | Sam... un.
-L | Lsl | Sam... un.
+A | Asl | Sam... on.
+L | Lsl | Sam... on.

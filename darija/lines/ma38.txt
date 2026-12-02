@@ -9,4 +9,4 @@ T | p05t | كانت بنينة بزاف!
 T | tw | Salmon.
 T | w6 | Good job! Salmon!
 T | v2 | كنحب السلمون مشوي مع الحامض!
-T | Tsl | Sam... un.
+T | Tsl | Sam... on.

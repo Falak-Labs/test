@@ -9,4 +9,4 @@ T | p05t | كانت كتير لذيذة!
 T | tw | Salmon.
 T | w6 | Good job! Salmon!
 T | v2 | بحب السلمون المشوي مع ليمون!
-T | Tsl | Sam... un.
+T | Tsl | Sam... on.
