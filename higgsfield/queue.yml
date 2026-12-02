@@ -112,6 +112,11 @@
 #    end of that entry (USB drive's last 61%, camera obscura's last 55%, a cassette-mechanism page for the Walkman, why a cone is wide at the
 #    base). Searches for Higgsfield offers, Spotify Wrapped 2026 and Year in Search 2026 found nothing new (cined.com/?p=435652, getblockify,
 #    freeyourmusic and yeniasir were not read). No video job, no stills, no new pair (point 3).
+# 15) Dec 2 02:04 entry (run 195, second pass): eight more zero-list builds and two open-video-model pages went into ideas.md
+#    (trampoline, railway switch, lawn mower, electric razor, paper shredder, Blu-ray, Betamax against VHS, EV charger; LTX's May 2026
+#    page [vendor] and KDnuggets' Oct 2025 list, the latter outdated: do not re-read). Zero list now: synthesizer, AirPods and true
+#    wireless earbuds, smartwatch. The open-model note is an idea only: the owner's graphics memory and the licence files are unchecked,
+#    so nothing in the pipeline changes. No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

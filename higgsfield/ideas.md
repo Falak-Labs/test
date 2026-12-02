@@ -18395,3 +18395,211 @@ Open after this pass: the USB drive's unread 61% (safe-eject, the floppy, speeds
   (the 01:23 PT list minus these ten): Blu-ray, VHS and Betamax, synthesizer, rail switch (turnout), trampoline, EV charger or supercharger; and the
   older five (AirPods and true wireless earbuds, electric razor, lawn mower, paper shredder, smartwatch).
 
+## 2026-12-02 02:04 PT (hourly runner, cloud run, second pass: eight more zero-list everyday builds and two open-video-model pages)
+
+Ten page-reader reports on fourteen pages (twelve Wikipedia pages and two open-video-model pages; each item gives how much of its page was read).
+  Quotes are the pages' words as the readers relayed them; "not on the page" means not in the part read; [S] marks a part seen only as a summary;
+  [vendor] marks a maker's own claim. Word-boundary grep at about 02:02 PT (ideas.md outside the zero lists and before the 01:57 entry, LINEUP.md,
+  episodes.yml, kit/series, kit/episodes), under the topic's own name and under railway switch, turnout, lawnmower, shaver, Schick, shredder, 405 nm,
+  videocassette, supercharger and CHAdeMO: no hit for any of the eight, except "mower" in the striped-pitch item (which already holds Budding's 1830
+  cylinder-mower patent from Ingenia 89) and two "frog" lines in a toy-claw cartoon. Nothing here needs a video job or a still.
+
+- The trampoline (Wikipedia "Trampoline", about 44,879 characters, and "George Nissen", 7,584, both as returned with no summary marker). Origin:
+  Trampoline page: "The first modern trampoline was built by George Nissen and Larry Griswold in 1936"; Nissen page: "In 1934, Nissen and his coach,
+  Larry Griswold, built the prototype trampoline" (the pages disagree on the year, on Griswold ("a tumbler on the gymnastics team" against "his
+  coach") and on the company ("In 1942" against "In 1941"): write "in the 1930s"). The hook is on the Nissen page: "He had seen circus trapeze artists
+  use their safety nets as an elastic bed to rebound". The name: "Nissen explained that the name came from the Spanish trampolín, meaning a diving
+  board" (the Nissen page says "springboard"). Avoid the circus-performer legend: "the story of du Trampolin is almost certainly apocryphal." How it
+  works: "stretching between a steel frame often using many coiled springs"; the fabric "is not elastic itself; the elasticity is provided by the
+  springs that connect it to the frame, which store" energy (the relay cuts the sentence before "potential energy": check); "coiled steel springs to
+  provide the rebounding force"; timed pushes building height: not on the page. Breaks and fixes: "Bouncing off a trampoline can result in a fall of
+  3–4 metres (10–13 ft)"; "Pads over the spring and frame reduce the severity of impact injuries"; "Keeping the springs covered also reduces the risk
+  of a limb falling between the gaps in the springs"; "Kits are available for home trampolines that provide a retaining net," but "The American
+  Academy of Pediatrics states that there is no epidemiological evidence that these improve safety"; parks use "wall-to-wall trampolines to prevent
+  people falling off"; "spring-free trampolines also exist." Numbers: "has been part of the Olympic Games since 2000"; "a skilled athlete can bounce
+  to a height of up to 10 metres (33 ft)"; "The trampoline bed is rectangular 4.28 by 2.14 metres (14 ft 1 in × 7 ft 0 in)"; "with around 110 steel
+  springs (the actual number may vary by manufacturer)" (that sentence's subject was not relayed); Nissen "Born on February 3, 1914, in Blairstown,
+  Iowa"; "estimated there were 100,000 hospital emergency room visits for trampoline injuries" (place and year not relayed). The page's military uses
+  are left out. Ours (untested): hook "The trampoline began as a circus safety net." (8 words); line 2 "The bed isn't springy. The springs are.";
+  closer "Olympic since 2000. A skilled athlete reaches ten metres."; tag joke "One more bounce, I said. That was an hour ago."
+  [Trampoline](https://en.wikipedia.org/wiki/Trampoline), [George Nissen](https://en.wikipedia.org/wiki/George_Nissen)
+
+- The railway switch, or turnout (Wikipedia "Railroad switch", 57,454 characters, 39,946 read, about 70%; the text stops mid-sentence in the
+  rotary-switch section; the reader's summary of the rest conflicted with the read text (130 km/h against the page's 129) and added a derailment the
+  read text lacks, so none of it is used). Origin: "Simple single-bladed switches were used on early wooden railways to move wagons between tracks"
+  (no date or place); "The use of a sprung rail, giving a smooth transition, was patented by Charles Fox in 1838"; "A patent by W. B. Purvis dates
+  from 1897." An odd first-switch story: not on the page (the John Curr 1797 passage is tagged [page needed]). How it works: "a pair of linked
+  tapering rails, known as points" lie "between the diverging outer rails (the stock rails)"; "the wheels are guided along the route determined by
+  which of the two points is connected to the track facing the switch"; "the two points are mechanically locked together to ensure that this is always
+  the case"; "The crossing or frog is the component that enables passage of wheels on either route through the turnout"; "most are now operated by a
+  remotely controlled actuator called a switch machine or point machine." The guard-rail sentence is tagged [failed verification]: not used. Breaks
+  and fixes: "snow and ice can prevent the proper movement of switch or frog point rails" -> "Possible solutions include installing higher capacity
+  heaters"; a train coming the wrong way: "the flanges on the wheels will force the points to the proper position" and "Some switches are designed to
+  be forced to the proper position without damage"; "A facing point lock (FPL), or point lock, is a device which, as the name implies, locks a set of
+  points in position"; interlocking: "a signal could only be set to allow a train to proceed over points when it was safe to do so"; wear: "the switch
+  blades can be heat treated for improvement of their service life." Wheels climbing at the frog: not on the page. The page's crash examples (Potters
+  Bar, Eschede) are accidents: left out. Numbers: "No. 26.5 turnout that has speed limit of 60 mph (97 km/h)"; "No. 32.7 with speed limit of 80 mph
+  (129 km/h)"; "a speed of 200 km/h (124 mph) or more is allowed on the diverging branch"; the April 2007 French speed run passed switches at "560
+  km/h (348 mph) (straight)" (as relayed: check the sentence); a number 12 frog: "the rails are one unit apart at a distance of twelve units from the
+  center of the frog"; "the switch rails being about 25 mm (0.98 in) less high." Avoid: the interlaced-turnout claim [citation needed], the Curr
+  passages [page needed], the guard-rail sentence [failed verification]. Ours (untested): hook "Trains can't steer. A switch does it for them." (9
+  words); line 2 "Ice can stop it."; tag joke "I missed my exit. A train can't."
+  [Railroad switch](https://en.wikipedia.org/wiki/Railroad_switch)
+
+- The lawn mower (Wikipedia "Lawn mower", 54,265 characters, 39,951 read, about 74%; "Edwin Beard Budding", 6,937, whole). The striped-pitch item
+  (ideas.md, Nov 30 14:00 entry) already holds Budding's cylinder-mower patent of 1830 from Ingenia 89; this adds the origin and the mechanism.
+  Origin: "The lawn mower was invented in 1830 by Edwin Beard Budding of Stroud, Gloucestershire, England" (Lawn mower page); Budding page: "Budding
+  had the idea of the lawnmower after seeing a machine in a local cloth mill" that "trim[med] the irregular nap from the surface of woolen cloth" (the
+  Lawn mower page does not tell the cloth-mill story); both pages: "was granted a British patent on 31 August 1830"; "Two of the earliest Budding
+  machines sold went to Regent's Park Zoological Gardens in London and the Oxford colleges" (Lawn mower page wording). The pages conflict on his
+  partner John Ferrabee: "paid the costs of enlarging the small blades" (Lawn mower) against "paid the costs of development" (Budding); the Budding
+  page gives "6080/1830" but cites a US reissue for the date: say the date only. How it works: "A cylinder mower or reel mower carries a fixed,
+  horizontal cutting blade at the desired height of cut"; "Over this is a fast-spinning reel of blades which force the grass past the cutting bar";
+  "As the mower is pushed along, the wheels drive gears which rapidly spin the reel"; "The blades rotate, creating a scissor-like cutting motion
+  against the bed knife"; rotary: "A rotary mower rotates about a vertical axis with the blade spinning at high speed relying on impact to cut the
+  grass." Breaks and fixes: the first machine needed "an extra handle was needed in front of the machine" to "help pull it along" (Budding page, as
+  relayed); the chain-drive Silens Messor: "These machines were lighter and quieter than the gear-driven machines that preceded them"; "many come
+  equipped with a dead man's switch to immediately disable the blade rotation when the user is no longer holding the handle," and rotary blades "can
+  throw out debris with extreme velocity and energy"; "Some variants have only three blades in a reel spinning at great speed, and these models are
+  able to cut grass which has grown too long for ordinary push mowers"; "The first grass boxes were flat trays but took their present shape in the
+  1860s." The first machine's weight and noise: on neither page. Numbers: "The first machine produced was 19 inches in width" (Budding); "the ratio
+  was 16:1" (Budding; its subject was not relayed: check); "Typical cutting widths are 10 to 16 inches (250 to 410 mm)"; "Consists of numerous (3 to
+  7) helical blades" (reels); "He manufactured over 5000 machines until production ceased in 1863" (the subject was not relayed: check before use);
+  "Power generally ranges from four to seven horsepower" (which type was not relayed). Avoid: the "Without patent" claim [clarification needed]; the
+  1902 Ransomes claim [failed verification]. Ours (untested): hook "The lawn mower began as a cloth-trimming machine." (8 words); line 2 "He saw it in
+  a mill, then took the idea outside."; closer "Patented: 31 August 1830."; tag joke "I mowed in straight lines. The neighbours asked about the crop
+  circle."
+  [Lawn mower](https://en.wikipedia.org/wiki/Lawn_mower), [Edwin Beard Budding](https://en.wikipedia.org/wiki/Edwin_Beard_Budding)
+
+- The electric razor (Wikipedia "Electric shaver", 13,201 characters, and "Jacob Schick", 7,220, both as returned with no summary marker). Origin,
+  three "firsts" on the pages: "The first person to receive a patent for a razor powered by electricity was John Francis O'Rourke, a New York civil
+  engineer, with his US patent 616554 filed in 1898"; "The first working electric razor was invented in 1915 by German engineer Johann Bruecker";
+  Schick "patented the first electric razor in 1930" (Electric shaver) and "Successfully patented first electric razor in May 1930" (Schick page,
+  which does not mention O'Rourke): a script says "an early electric razor". Schick: "He created a prototype in 1921 and patented it in 1923" (a
+  non-electric razor); "This business provided the necessary capital to develop his electric razor concept when he sold it to the American Chain &
+  Cable Company in 1928." The hook story is hedged: "one version of the invention story claims he conceived of the idea of an electric razor" after
+  returning "suffering from dysentery": unverified. Born "September 16, 1877" in the infobox against a citation titled "Col. Jacob Schick
+  (1878-1937)": give no year. The 1935 citizenship line concerns a tax inquiry: left out. Why it was hard to sell, and the first sale: not on the
+  pages. How it works: "a razor with an electrically powered rotating or oscillating blade"; "The razor may be powered by a small DC motor" or "an
+  electro-mechanical oscillator driven by an AC-energized solenoid"; "Electric shavers fall into two main categories: foil shavers or rotary shavers";
+  "rotary shavers use rotating blades on the shaving head to shave"; "Foil shavers can shave closer to the skin and are preferred by professional
+  barbers" (the foil's oscillating cutters under a perforated sheet: not on the page); early models "pulling a cord to drive a flywheel." Breaks and
+  fixes: "the skin usually takes some time to adjust" -> "Moisturizers designed specifically for electric shaving are available"; "Early versions of
+  electric razors were meant to be used on dry skin only" -> "Many recent electric razors have been designed to allow for wet/dry use," "cleaned using
+  running water," and wet-use shavers "usually do not allow corded use" (shock). Numbers: "In 1960, [Remington] introduced the first rechargeable
+  battery-powered electric razor." Avoid: "The Remington Rand Corporation developed the electric razor further, first producing the electric razor
+  [citation needed] in 1937"; the banner "This article needs additional citations for." Ours (untested): hook "An electric razor was patented in
+  1898." (7 words; the page says "filed in 1898" and "first person to receive a patent": check the grant year); closer "The first one with a battery
+  came in 1960."
+  [Electric shaver](https://en.wikipedia.org/wiki/Electric_shaver), [Jacob Schick](https://en.wikipedia.org/wiki/Jacob_Schick)
+
+- The paper shredder (Wikipedia "Paper shredder", about 27,856 characters, whole, references included; the page opens with the banner "This article
+  has multiple issues"). Origin: "The paper shredder was invented by Abbot Augustus Low, whose patent was filed on February 2, 1909"; "His invention
+  was never manufactured because he died prematurely soon after filing the patent"; "Adolf Ehinger's paper shredder, based on a hand-crank pasta
+  maker, was the first to be manufactured, in 1935, in Germany" (the next sentence gives his reason, a political one: left out); "manufactured the
+  first cross-cut paper shredders in 1959" (the relay did not give the maker: check). How it works: "Strip-cut shredders use rotating knives to cut
+  narrow strips as long as the original sheet of paper"; "Cross-cut or confetti-cut shredders use two contra-rotating drums to cut rectangular,
+  parallelogram, or lozenge(diamond-shaped) shreds"; "While small shredders may be hand-cranked, most shredders are electric"; "documents should be
+  shredded so that the words of the document go through the shredder horizontally (i.e. perpendicular to the blades)." Motor, bin and paper-in sensor:
+  not on the page. Breaks and fixes: "rejecting paper when over capacity to avoid jams, and other safety features"; strips can be put back together:
+  reconstruction "can depend on... the size and shape of the shredded pieces" -> "Particle-cut or Micro-cut shredders create tiny square or circular
+  pieces." The page has no overheating, thermal cut-off or reverse-gear text. Security levels: "Level P-1 = ≤ 2,000 mm2 particles or ≤ 12 mm wide
+  strips of any length"; "Level P-3 = ≤ 320 mm2 particles or ≤ 2 mm wide strips of any length"; "Level P-7 = ≤ 5 mm2 particles with width ≤ 1 mm";
+  DARPA's Shredder Challenge of 2011 (the relay gave only "for up to $50,000"). The page's secret-police and embassy examples are left out. Avoid
+  (tagged [citation needed]): the noise-reduction claim, the shredding-kiosk description, the ISO/IEC 21964 and DIN 66399 data-protection sentence,
+  the newsprint-insulation claim; the "alleged" line. Ours (untested): hook "A pasta maker became the first paper shredder." (8 words; 1935); closer
+  "At the top security level, the pieces are under five square millimetres."; tag joke "I shredded the one paper I needed."
+  [Paper shredder](https://en.wikipedia.org/wiki/Paper_shredder)
+
+- Blu-ray (Wikipedia "Blu-ray", 204,112 characters, 39,954 read, about 20%; the rest only a summary and its last 64,158 characters unread: no line
+  below comes from the summary). Origin: "The BD format was developed by the Blu-ray Disc Association" (infobox developers "Sony; Panasonic; Philips;
+  Pioneer Corporation"); "Sony unveiled the first Blu-ray Disc prototypes in October 2000, and the first prototype player was released in Japan in
+  April 2003"; the first consumer device was "the Sony BDZ-S77, a US$3,800 BD-RE recorder that was made available only in Japan"; "released worldwide
+  on June 20, 2006". The hook: "Although the laser is called blue, its color is actually in the violet range" (the spelling "Blu-ray" is not explained
+  on the page). The format war: "beginning the high-definition optical disc format war, where Blu-ray Disc competed with the HD DVD format"; Warner
+  moved to Blu-ray only, announced on "January 4, 2008"; "on February 19, 2008, Toshiba announced it would end production of HD DVD devices." How it
+  works: "While a DVD uses a 650 nm red laser, Blu-ray Disc uses a 405 nm blue laser diode"; "The shorter wavelength can be focused to a smaller
+  area"; "reduction of the pit size from 400 nm for DVD to 150 nm for Blu-ray Disc"; "increasing the numerical aperture from 0.60 to 0.85, and making
+  the cover layer thinner to avoid unwanted optical effects"; the data "lies under a 0.1 mm protective layer"; "the track pitch from 740 nm to 320
+  nm"; "the spot size is 580 nm"; "Conventional (or 'pre-BDXL') Blu-ray discs contain 25 GB per layer"; infobox "Read mechanism: 405 nm diode laser,
+  36 Mbit/s." Breaks and fixes: "the Blu-ray Disc data layer is closer to the surface of the disc compared to the DVD standard," so early designs were
+  "more vulnerable to scratches" -> "TDK was the first company to develop a working scratch-protection coating for Blu-ray Discs, naming it Durabis";
+  designers "chose hard-coating of the pickup surface instead" of cartridges; copy protection: the final AACS standard "was delayed" (no clean fix on
+  the page). Avoid: "By December 2017, the specification for an 8K Blu-ray format was completed" [better source needed]; two banners "This article
+  needs to be updated.(April 2018)". Ours (untested): hook "Blu-ray's laser isn't blue. It's violet." (7 words); line 2 "405 nanometres, against a
+  DVD's 650."; closer "On 19 February 2008, the rival format gave up."
+  [Blu-ray](https://en.wikipedia.org/wiki/Blu-ray)
+
+- Betamax against VHS (Wikipedia "Betamax", 45,186 characters, whole; "VHS", 116,583 characters, 39,958 read, about a third: its summary is not used).
+  Origin: "Betamax was introduced in Japan on May 10, 1975, and launched in the United States later that year" (Betamax); VHS "introduced on September
+  9, 1976 by the Victor Company of Japan (JVC, a subsidiary of Matsushita)" (VHS). The odd part, from the VHS page: "Sony persuaded the MITI to adopt
+  Betamax as the standard, and allow it to license the technology to other companies" (a government ministry: one clause only) while "JVC believed
+  that an open standard, with the format shared among competitors without licensing the technology, was better for the consumer." How it works: "The
+  tape is pulled from the supply reel by a capstan and pinch roller"; "each head recording a track oriented at a diagonal with respect to the length
+  of the tape"; "The cassettes themselves use a 0.5-inch (12.7 mm) magnetic tape between two spools" (Betamax: "0.50-inch-wide (12.7 mm) videotape");
+  VHS "uses an 'M-loading' system, also known as M-lacing"; Betamax: "the shape of the lowercase Greek letter beta (β) resembles the course of the
+  tape through the transport"; "This records a control track at the bottom edge of the tape, and one or two linear audio tracks along the top edge."
+  Breaks and fixes: "early Beta tapes were limited to 60 minutes of recording time" -> "Sony introduced the β2 speed, which doubled recording time to
+  two hours but reduced resolution, negating its technical advantage"; later "Sony eventually created a Beta III speed of 0.524 ips, which allowed
+  NTSC Betamax to break the two-hour limit, but by then VHS had already won the format battle"; "The large economy of scale allowed VHS units to be
+  introduced to the European market at a far lower cost than the rarer Betamax units"; picture: "Its initial β1 speed provided 250 horizontal lines of
+  resolution, compared to VHS's 240 lines" -> "JVC countered 1985's SuperBeta with VHS HQ, or High Quality." Numbers: "The first VHS machines could
+  record for two hours"; "By 1980, JVC's VHS format controlled 60% of the North American market"; "In the United Kingdom, Betamax held a 25% market
+  share in 1981; however, by 1986, it was down to 7.5%"; "Recorders discontinued August 2002" (Betamax infobox); "Production of all VHS equipment
+  ceased by 2016" (VHS intro). Left out: the adult-film theory and every [citation needed] line. Ours (untested): hook "Betamax had the sharper
+  picture and still lost." (8 words; 250 lines against 240); line 2 "Its tapes held one hour. VHS held two."; tag joke "I taped the match. I taped the
+  wrong channel."
+  [Betamax](https://en.wikipedia.org/wiki/Betamax), [VHS](https://en.wikipedia.org/wiki/VHS)
+
+- The electric-car charger (Wikipedia "Charging station", 118,378 characters, 39,945 read, about 34%, up to the Better Place photo caption; the rest
+  is a summary: [S] below). Origin: not on the read part; "IWC 'was formed in 1991 by the Electric Power Research Institute'" (US standards); "Tesla
+  developed proprietary technology in these areas and began building its charging network in 2012"; "Japan had 1,381 public DC fast-charging stations"
+  as of December 2012, "the largest deployment of fast chargers in the world"; [S] a battery-swap idea "proposed as early as 1896" and Better Place's
+  first swap station in Israel, March 2011 (summary only, unverified). How it works: "Electric vehicle batteries can only be charged by direct current
+  electricity, while most mains electricity from the power grid is delivered as alternating current"; "AC power from the grid is supplied to this
+  onboard charger, which converts it into DC power to recharge the battery"; "The station then directly supplies DC power to the vehicle, bypassing
+  the onboard converter"; "Sensor wires provide a feedback signal such as specified by the SAE J1772 and IEC 62196 schemes" (the car-to-charger
+  handshake itself is not described); "Common connectors include Type 1 (Yazaki), Type 2 (Mennekes), CCS Combo 1 and 2, CHAdeMO, and Tesla." Breaks
+  and fixes: "DC charging stations are commonly equipped with multiple connectors to charge various vehicles that use competing standards" ->
+  "Multiple standards have been established for charging technology to enable interoperability across vendors"; "An important downside of charging at
+  fast speeds is that it also adds stress to the mains electricity grid"; "The effective charging power can be lower than the maximum charging power
+  due to limitations of the battery or battery management system." Cable heat and queues: not on the read part. Numbers: AC Level 1 "Connects directly
+  to a standard 120 V North American outlet"; AC Level 2 "Uses 240 V (single phase) or 208 V (three phase) power to supply between 6 and 80 A
+  (1.4–19.2 kW)"; DC Level 2 "Supplies a maximum of 400 kW at 50–1000 V"; the page's test table: "DC | 400 V | 125 A | 50 kW | 22 minutes" against
+  "Single-phase AC | 120 V | 12 A | 1.44 kW | 13 hours" (the reader tied the first row to a 100 km test and the second to "the same test": check the
+  table's caption before use); "As of May 2023, there are over 3.9 million public EV charging points worldwide" (dated: not today's number). Avoid:
+  the lines tagged [citation needed] or "needs update" (a Nissan Leaf 20 kWh line, "50–100+ kW"), company figures (Tesla kW and counts, BYD 1,000 kW),
+  and every summary-only line. Ours (untested): hook "A car battery can't drink from the wall socket." (9 words); line 2 "A box in the car turns AC
+  into DC."; closer "A fast charger skips that box."
+  [Charging station](https://en.wikipedia.org/wiki/Charging_station)
+
+- Open video models for free local footage once the Seedance window is closed (two pages; not a pipeline decision: the owner's computer, its graphics
+  memory and the licence files are unchecked). LTX Team, "best open source video generation models", dated "May 13, 2026", by the maker of LTX-2.5, so
+  every LTX line and its comparison of rivals is [vendor] (23,458 characters, whole). LTX-2.5 (Lightricks): "commercial use free under $10M in
+  revenue" [vendor]; "generates sound and picture together in a single pass" [vendor]; locally "at least 32GB of VRAM" (NVIDIA); "It also generates
+  multishot sequences." [vendor], while the rest give "one shot at a time" [vendor]; speed [vendor]: on "a pair of GB200s at 720p" a ten-second clip
+  in "under seven seconds"; vertical 9:16: not on the page; LTX-2.3 is a table row only ("Dual: Community/Commercial", sound "Yes (synchronized)",
+  4K); hosted use is paid, "from $0.09 at 720p to $0.37 at 4K" [vendor], and the page names no free tier. Rivals as the page words them (a rival
+  maker's page would word them differently: check the licence files): Wan 2.1 (Alibaba) "Apache 2.0 license with no commercial restriction", 14B
+  "40GB+" at full precision and "24GB consumer GPUs" quantized, 1.3B "as little as 8GB VRAM", 1280×720 and "up to 81 frames", no sound; HunyuanVideo
+  (Tencent, "released in late 2024") "Tencent HunyuanVideo Community License permits commercial use up to 100 million monthly active users", "60GB+"
+  at full precision (INT8 on 24GB), 1280×720, 129 frames ("approximately 5 seconds at 24 fps"); CogVideoX (Zhipu AI) the 2B "uses the Apache 2.0
+  license" and the 5B "Tsinghua University's model license, which permits commercial use with restrictions on prohibited applications", 5B on 24GB and
+  2B on 16GB, "approximately 2-3 minutes on a 4090 without optimizations" at 720p and 49 frames; Mochi 1 (Genmo) "Apache 2.0 license with no
+  commercial restriction", "80GB+" at full precision (24GB with linear_quadrant attention), 480p. KDnuggets, "Top 5 Open Source Video Generation
+  Models", "October 23, 2025", by Abid Ali Awan, about 14 months old, so its versions are outdated (Wan 2.2 A14B, LTX-Video 13B and 2B, CogVideoX-5B,
+  HunyuanVideo, Mochi 1; "720p/24 on a single 4090" for Wan 2.2; its only licence line is Mochi 1 "released under Apache 2.0"; no minimum memory for
+  any model, nothing on laptops, Macs, free notebooks or 9:16): do not re-read. Seen as search titles only, not read: Slashdot's Wan2.7-T2V and
+  CogVideoX-3 listings, the Hugging Face post "Wan 3.0 Ecosystem Signals" (by its title a guess about the next model), magichour's "LTX-2.3 vs Wan
+  2.2", aimagicx's comparison, dev.to's "2026 Complete Guide: Top Text-to-Video Models on HuggingFace", pinggy.io's list. Free-tool roundups new to
+  this file but not read (SEO lists, low value): dreamina.capcut.com's "11 Best Free AI Video Generators", heygen.com, wavespeed.ai (two),
+  gmicloud.ai, a dev.to Cliprise post, atlascloud.ai, a genra_ai post. YouTube Shorts: the results were Made on YouTube 2026 pages already noted, plus
+  a GSMArena item (no date in the result list, not read).
+  [LTX Team](https://ltx.io/blog/best-open-source-video-generation-models), [KDnuggets](https://www.kdnuggets.com/top-5-open-source-video-generation-models)
+
+Open after this pass: Blu-ray's unread 80% (sales, the name, the 8K line) and VHS's last two thirds; the charging station's unread 66% (history, swap
+  stations, country counts); the rail switch's last 30% (rotary switch, other types); the lawn mower's last 26%; the trampoline's conflicting dates
+  (1934 or 1936, 1941 or 1942); the subjects the relays lost for "5000 machines", "16:1" and the 1959 cross-cut shredder; the older questions in the
+  01:23 entry stand (Auto-Tune's wife, Thaler v. Perlmutter, Pixabay's terms, the Spotify Wrapped date). Zero list now (the 01:57 PT list minus the
+  eight above): synthesizer, AirPods and true wireless earbuds, smartwatch.
+
