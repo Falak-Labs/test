@@ -1,0 +1,232 @@
+{
+ "slug": "ep133-parachute",
+ "kit": "parachute",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A parachute has a hole in the top. It is there on purpose.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A parachute catches air. So why cut a hole in it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Trapped air spills out one edge, then the other, so the parachute swings. A hole lets it out the top, so it stays steady.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a hole lets air out. Won't the jumper fall faster?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Yes, if it is too big. So it stays small, half a metre across on cloth over ten metres wide.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the first rush of air hits hard. What softens it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "The hole lets some air out then, so the jolt is softer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But you still have to land. How hard is that?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "You come down six or seven metres a second, like jumping off a wall as high as a door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a fountain that dances to music.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A wide cloth catches air and a small hole keeps you steady.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Leonardo drew a pyramid parachute over 500 years ago. In 2000 a man floated down in a copy, then landed under a modern one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a parachute yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Nobody wants a bucket with a hole, but you want this one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.3,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/200",
+   "mix_lines_off": [
+    "L 9 2 diff  | You come down 6 or 7 meters a second, like jumping off a wall as high as a door."
+   ],
+   "size_mb": 14.8,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الباراشوت فيه فتحة فوق. وهي مقصودة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الباراشوت يمسك الهواء. ليش نسوي فيه فتحة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الهواء المحبوس يطلع من طرف وبعدين من الثاني، فيتمايل الباراشوت. والفتحة تطلّعه من فوق، فيثبت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الفتحة تطلّع الهواء. ما راح ينزل أسرع؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "إي، لو كبرت. عشان كذا تبقى صغيرة، نص متر في قماش عرضه عشرة أمتار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس أول ما ينفتح، الهواء يضرب القماش بقوة. وش يخفف الضربة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "الفتحة تطلّع شوي منه، عشان كذا الضربة أخف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس لازم تنزل على الأرض. كيف تكون النزلة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "تنزل ستة أو سبعة أمتار في الثانية، مثل القفز من سور بطول الباب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني نافورة ترقص مع الموسيقى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "قماش واسع يمسك الهواء، وفتحة صغيرة تخليك ثابت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "رسم ليوناردو باراشوت هرمي قبل خمس مية سنة. وسنة ألفين نزل رجل بنسخة منه، وبعدين كمل بباراشوت حديث.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت باراشوت بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ما أحد يشتري دلو مخرّم، بس هذا تشتريه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.83,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 15.2,
+   "cover": true
+  }
+ }
+}
