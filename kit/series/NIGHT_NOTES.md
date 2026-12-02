@@ -3891,3 +3891,57 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   (the text is in the session transcript JSONL, or the previous `project_read`), do the doc LAST after the owner message,
   and read + write back to back. The doc keeps the newest entry on top, right under the "## Daily production log" line,
   and its title line carries an "updated" stamp.
+
+## Dec 2 2026 (show run, 13:17 PT): Survival Mode 12 "You vs Your Phone" (sm12) for Thu Dec 3; the second show episode made only of STYLE v4 builds
+- TODAY Wed Dec 2 PT, TOMORROW Thu Dec 3 PT. Run 13:17-14:06 PT; hand-off done 14:03 PT (main f5f8dd3, `show` branch a7d389a).
+- Step 0. No `tools.yml cmd=status` dispatch (the Nov 29 rule). state/buffer-quota.json: English 2, Arabic 0 (seen 21:39Z Dec 1), both reset
+  about Dec 10 (06:33Z / 08:15Z); nothing in this run spent a request. `yt_desk.py check` at 14:03 PT: nothing overdue. list_triggers at
+  14:04 PT: the main chat's afternoon round is set for 00:45Z Dec 3 (16:45 PT today), its evening round for 05:30Z (21:30 PT). The ledger
+  shows the main chat uploaded sm11 at 16:53-17:00 PT on Dec 1 (ids in the project doc); posts/sm11.yml still holds all six targets.
+- Pick: touchscreen (125), GPS (126), tap to pay (129), undersea cable (128): four STYLE v4 builds, Miles in English and Mansour in Arabic, so
+  one calm voice runs through each cut. Idea: FOUR THINGS YOUR PHONE DOES FOR YOU IN ONE DAY, "No touchscreen. No GPS. No tap to pay."
+  (بدون شاشة لمس. بدون جي بي إس. بدون دفع بالتقريب.), the undersea cable is the surprise of level 4. Order = the day: tap, find, pay, call.
+  Worlds YOUR HAND / SPACE / THE SHOP / THE SEA FLOOR (يدك / الفضاء / المحل / قاع البحر); bosses THE GLASS / THE CLOCK / THE THIEF / THE
+  OCEAN (الزجاج / الساعة / السارق / المحيط); stamps A SAUSAGE / LOST / NO BATTERY / THE DEEP (سجق / ضايع / بدون بطارية / العمق); joke row
+  `TIMES YOUR CALL FROZE 0` (كم مرة علقت مكالمتك؟); line 8 "nobody's call froze mid-sentence. Not even across an ocean." (the sea cable's
+  own joke). Chips only from the builds' scripts (2 fingers, 1 chip, 2010 sausages; 30 satellites, 300 m, 4 satellites; 1/2 s, 1 new code,
+  1997 Hong Kong trains / "30 years" in Arabic; 99%, 16 h for 98 words in 1858, 1 wire carries power).
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 768 characters / 149 words, AR 604 characters / 106 words in Mansour's white Saudi dialect.
+  check_plain OK; check_en_voice and check_ar_voice passed. Closing lines reused (`survivalpromov4` / `survivalpromov5`): this episode cost
+  1,372 voice characters (EN 768 + AR 604, no retakes), one voice run (e04ecef). LESSON: a fresh session has no Whisper small; fetching it
+  takes a couple of minutes, and the checks fail with "small-encoder.int8.onnx doesn't exist" until the extraction has finished.
+- Icons: three new ones in kit/show/layout.py (`icon_phone`, `icon_pin`, `icon_card`), looked at on a test sheet at the cold-open size BEFORE
+  the long render (the sm11 lesson held: no blob this time).
+- Shots (flash + thumbnail), picked from contact sheets of both languages: touchscreen 2.2 / still 2.8 (the sausage lands on the screen and a
+  ripple opens; the default 6.9 s is a plain glass slab), gps 3.8 / 4.2 (the satellites and their clocks above the phone; they arrive 0.6 s
+  later in Arabic and both are there from 3.6 s; the default 5.7 s has a red X), tappay 7.4 / 7.8 (the card with the battery AND the plug
+  crossed out; the Arabic build crosses the plug about a second after the English one, both done by 7.3 s), seacable 5.7 / 6.0 (the deep
+  trench with the depth arrow, cable lights, city and ship; no envelope yet). The 25-frame flash windows were looked at in both languages.
+- LESSON, chip labels: the first labels were long ("OF IT RUNS UNDER THE SEA", "NEW SECRET CODE EACH TIME") and the clear panel shrank them to
+  tiny text. Shortened to about 20 characters ("GOES UNDER THE SEA", "NEW CODE EACH TIME"). The Arabic "سنة على قطارات هونغ كونغ" is still
+  the smallest label on screen, legible at full size.
+- Cuts (QA): English full 4:51.0 (-14.0 LUFS, true peak -1.1 dBFS: under the limit, but only just; 87.8 MB from the mux, 82.2 MB after the
+  copy re-encode at crf 22; chapters 0:00 0:12 1:17 2:22 3:21 4:28), short 1:27.3 (-14.0, -2.0, 26.3 MB at crf 21); Arabic full 4:59.3
+  (-14.0, -2.1, 78.9 MB at crf 22; chapters 0:00 0:15 1:22 2:26 3:29 4:35), short 1:33.4 (-14.0, -2.2, 26.7 MB). Looked at: the cards, the
+  flashes and the thumbnails before the long render, then frames pulled from the four FINAL files (every 5 s from the full cuts, every 3 s
+  from the shorts, plus full-size frames of the clear panels, the results cards and the end cards): words readable, Arabic right to left,
+  the right boss on each level, the subscribe pill on the last frame, the YouTube card on both shorts. (The clear panel pops its three chips
+  in one after another over about 1.5 s: a frame taken in the first second shows one or two. That is by design, not a missing chip.)
+  Render on 2 CPUs: both full cuts side by side 453 s and 462 s of frames, the two shorts 171 s and 183 s, 13:44-14:00 PT in all.
+- Hand-off: media/sm12-en.mp4 + media/sm12-ar.mp4, posts/sm12.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm12.yml (date 2026-12-03), on main with [skip ci] (no posting run, no Buffer
+  request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short 12:15 on Thu Dec 3
+  (it also printed "push negotiation failed; proceeding anyway" and pushed). sheet.json, both full cuts, both thumbnails and both shorts answer
+  200 with the right sizes. The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's easy dialect; the Arabic TikTok text
+  has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm12's TikTok + Instagram
+  shorts stay on hold in posts/sm12.yml (its header says so), like sm11's; a release now would only spend the last 2 requests. The owner's call:
+  upgrade Buffer's API, or post media/sm11-*.mp4 and media/sm12-*.mp4 by hand (captions in posts/), or wait for the reset. YouTube is not
+  affected. The next show run: do not dispatch status, and expect the same for sm13.
+- Stock after sm12 (stock.py): the Mansour group lists 26 builds, 25 without hagiasophia. Free at the next run: taipei, petronas, chairlift,
+  resurfacer, eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all posted), offside (121), popcorn
+  (123), blackbox (124), golfball (127) (posts today afternoon), halo, velcro, manhole (130-132, post Thu Dec 3 morning), parachute, dubaifountain,
+  wingbend (133-135, post Thu Dec 3 afternoon). NOT free yet: toothpaste, plugpin, sidemirror (136-138 post Fri Dec 4, the day sm13 posts).
+  Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift), the factory (sodacan,
+  floatglass, towercrane + one).
+- Project doc claude/build-it-4-minute-show.md updated (status row 12, row 11's YouTube links from the ledger, two build lessons).
