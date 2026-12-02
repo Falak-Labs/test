@@ -353,6 +353,30 @@
 #    overstated Motor1 on the upper lines and a wrong "only SLB text" claim, so ask for the exact sentence behind any
 #    figure without quotation marks and behind every "X says Y" in a "differ" list. Trends and free sources: nothing
 #    new (7 searches, 116 addresses; Year in Search 2026 not live; Seedance 3.0 only reseller pages).
+# 33) Dec 2 14:09 entry (run 207, cloud, no Chrome; the 207th run in a row without a browser): ToolSearch (the eight exact
+#    Claude in Chrome names, keyword searches, "enable__mcp__claude-in-chrome", "browser_repl" and
+#    "enable__mcp__remote-devices__Claude_Browser") found no browser tool, so no History, no fetch and no stills (point 2).
+#    Statuses unchanged (80 jobs, 44 done, 34 skipped, 2 todo, none generating, counted with PyYAML). Read-only MCP: balance
+#    12.49 (unchanged); show_generations showed no video job but images from another chat (a 16:9 GPT Image 2.6 set, 13:46 to
+#    13:51 PT, one still in progress at 13:51): a local chat has the owner's Higgsfield open in his Chrome while cloud runs have
+#    none. No video job, no stills, no new pair (point 3). Git: the stored prompt's "git pull --rebase" was this run's first
+#    call and timed out after 2 minutes (do not run it, point 1); the point 1 fetch then took seconds.
+#    Five everyday builds went into ideas.md (the 14:09 entry, items 1 to 5), all at zero in LINEUP.md and ./episodes.yml: the
+#    sump pump (pit, float, impeller, check valve, backup pump; no page has an air lock, a weep hole or the "without a
+#    valve" result), the nail gun (air drives a piston and blade, a return chamber, a nail strip; "designed" not "invented";
+#    the pages clash on the electric type; no injury lines), the curling stone (a thin ring on pebbled ice, curls toward the
+#    front edge's side, sweeping melts a film; SciAm says "not entirely clear why": the best hook of the five), the bobsled
+#    (ropes or rings turn the front runners, turning slows the sled; no page explains the banked curve) and the crayon
+#    (wax, pigment, a mold, cold water; the weakest fit, no page says why it marks or breaks). Quote check by SendMessage to
+#    the five readers (92 strings, no re-fetch): all matched; it corrected "no handle on SciAm" and "no solid-state switch".
+#    Hooks graded with check_hook.py's grade(): 4.9, 3.4, 4.2, 3.9, 5.4 (limit 7.0). Trends and free sources: Instagram
+#    "Features" (90-minute videos for select US creators from Oct 26; no way to ask), the WaveSpeed headline "Seedance Space"
+#    of Dec 2 (body unread: an address read from a page's sidebar is refused PROVENANCE_REQUIRED; search its exact title next
+#    time) and the open-model name SANA-WM (May 2026, unread). Year in Search 2026 is still not live at 14:00 PT. Reader
+#    lesson: UNSW's page held the curling reader 353 seconds on an unanswered permission prompt; drop a host after one
+#    such error. Zero list now: hot tub, mouthwash, lip balm, base layers, hot chocolate, curling iron, baby monitor, bidet,
+#    inhaler, shampoo, tweezers, squeaking basketball shoes, truck weighbridge, Hornby railway, gingerbread, ice fishing,
+#    dash cam, salt in pasta water, bicycle chain, ice scraper.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
