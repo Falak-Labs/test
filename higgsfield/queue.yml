@@ -29,9 +29,11 @@
 #    emoji, space heater, speed bump, electricity meter, odometer, electric blanket and spirit level at 22:02. Four topics that
 #    looked new at 21:00 were already in ideas.md under other words (plane food as "bland on a plane", ears popping as the
 #    pressurized cabin, vanishing spray, the striped pitch): grep two or three phrasings before calling a topic new. Still
-#    at zero in ideas.md, LINEUP.md and episodes.yml (grep 21:55 PT; they appear only in the zero-hit lists at ideas.md
-#    lines 14184 and 14365): parking sensor and reversing camera, doorbell, smart lock, fuel gauge, water cooler, ice maker,
-#    the smart speaker (wake word); grep again before picking one.
+#    at zero in ideas.md, LINEUP.md and episodes.yml (grep 23:02 PT, all three files): AirPods and true wireless earbuds,
+#    barometer, bike gears (derailleur), drawbridge, electric razor, fitness-tracker heart rate, garage door opener, inkjet
+#    printer, laser printer, lawn mower, paper shredder, rumble strip, smartwatch, vinyl record; one hit only: LED bulb,
+#    loudspeaker, treadmill, windshield wiper; grep again before picking one. The 21:55 zero list (parking sensor and reversing
+#    camera, fuel gauge, ice maker, video doorbell, smart lock, wake word, water cooler) went in at 23:02.
 # 6) Research helpers return only about the first 40,000 characters of a long Wikipedia page word for word and the rest as
 #    a summary: quote the first part, mark anything else [S], say so in the entry (ideas.md, Dec 1 17:00 entry).
 # 7) TikTok's AI label (ideas.md, Dec 1 20:05 entry): "realistic" is defined only in the March 2023 copy of the Community
@@ -43,8 +45,8 @@
 # 8) Year-end recaps (ideas.md, Dec 1 19:07 entry): YouTube Recap 2026 started Dec 1 (YouTube's own help page,
 #    support.google.com/youtube/answer/16723638: 189 regions, 17 languages including Arabic, Shorts count, creators cannot
 #    see a viewer's Recap; the "top-fan badge" and "13 cards" are only in two news pages, so promise no badge). Spotify
-#    Wrapped 2026 has no confirmed date (LBC and Official Charts guess Wed Dec 2; one writer says Spotify posted a teaser and a
-#    refreshed landing page on Nov 30, ideas.md 22:02 entry, unverified; no date from Spotify itself). Year on TikTok,
+#    Wrapped 2026 has no confirmed date (LBC and Official Charts guess Wed Dec 2; Spotify's own X post of Nov 30 says "2026 Wrapped
+#    drops soon" (Yahoo, Forbes; ideas.md 23:02 entry); the "refreshed landing page" is one writer's word; no date from Spotify itself). Year on TikTok,
 #    Year in Search 2026 and Pinterest Predicts 2027 were not live in searches of Dec 1 about 21:50 PT.
 #    OpenAI's image-model API retirements (gpt-image-1.5 and two more shut Dec 1; gpt-image-2 on Feb 10 2027) do not touch
 #    this repo; GPT Image 2.6 Sunburst/Flare is OpenAI's named replacement and our unlimited still model.
@@ -57,6 +59,13 @@
 #    (Jan 29 2025) say protection needs human expression "but not the mere provision of prompts" and say nothing on
 #    commercial use or copying; a timed candidate is a "year
 #    in music" build for Wrapped week, sourced from four Spotify pages (needs a swap with a LINEUP slot, not a new queue job).
+# 11) Dec 1 23:02 entry: seven everyday builds went into ideas.md (parking sensor and reversing camera, fuel gauge, ice maker,
+#    video doorbell, smart lock, wake word, water cooler; Wikipedia quotes with the [citation needed] lines to avoid); the copy
+#    of Regulation 39 prints the speedometer rule (never below the true speed; 0.1 x true speed + 4 km/h at the test speeds, the
+#    signs were lost in the PDF); Emoji 18.0 came out Sep 16 2026 with nine new emoji (3,972 with all variants, a German news
+#    page); Virlo's week of Nov 30, startups.co.uk's December list and NewEngen's Instagram page hold no science, explainer or
+#    animated trend (their formats run 5-20 s); 1min.ai's Dec 1 free-video page gives no credit number and no commercial-use
+#    line for the free plan, so keep it out of free-for-monetised lists.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

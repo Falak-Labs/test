@@ -16909,3 +16909,233 @@ Search 2026, Pinterest Predicts 2027 and Year on TikTok 2026 (re-search from Dec
 episodes.yml before this entry (grep 21:55 PT; only the zero-hit lists mention them): parking sensor and reversing camera,
 doorbell, smart lock, fuel gauge, water cooler, ice maker and the smart speaker (wake word). Grep two phrasings before
 picking one.
+
+## 2026-12-01 23:02 PT (hourly runner, cloud run)
+
+Run: 12 page-reader reports; 20 pages tried: 16 came back whole (the Keyword spotting and Smart speaker pages are not confirmed
+word for word complete), 3 in part (Forbes: first 39,854 of 48,022 characters verbatim, the rest a summary; unicode.org's staging
+page: first 39,939 of 210,011; Virlo: first 39,968 of 62,257), 1 not read (the Australian ADR 18/03 Word file came back as
+"[binary data]"); 18 searches, three extended. Facts below are from the pages named, as a helper read them; "Ours" lines are our
+own build notes, not the pages'. Looked for and already in this file (not re-read): Higgsfield's blog pages (7-day unlimited
+bonus, New Unlimited, Unlimited MCP, 11.11 deals, 33 days of Seedance 2.5, "all unlimited explained", best unlimited video
+generators), the free-picture lists (neuraplus "prices checked November 2026", Photo AI Studio, Krea, WaveSpeed, Tech Insider,
+Upsampler), NewEngen's TikTok page and mean.ceo's December edition, stackinfluence, Made on YouTube 2026 and the Shorts series
+(TechCrunch, Sep 23). The open-source video search returned only 2024-25 items (Mochi-1, Pyramid Flow, HunyuanVideo, Wan 2.1,
+LTX). Balance 12.49 credits (plus plan, unchanged); show_generations (all states, six newest) shows nothing generating: the six newest are palace
+pictures made Dec 1 about 21:50 UTC (13:50 PT), the same six the 22:03 ledger note saw.
+
+- Spotify Wrapped 2026 (still no date from Spotify; two pages): Spotify's own post on X, quoted by Yahoo's reprint of a Greenville
+  News article (page updated Dec 1): "You listened. Now own it. 2026 Wrapped drops soon," on Monday Nov 30. Forbes (page dated Nov
+  30, 09:59 EST, meta description, verbatim): Spotify will launch its 2026 Wrapped campaign "soon," the streaming service said
+  Monday, though it stopped short of revealing the release date. Yahoo: "Predictions this year have the 2026 Wrapped dropping on
+  Wednesday, Dec. 2." and "As of 7 a.m. on Tuesday, Dec. 1, Spotify's 2026 Wrapped was not available." Neither page gives a 2026
+  data cut-off or a new feature ("While not much is known about what will be included for the 2026 Wrapped..."). Forbes [S] (read
+  from the summarised tail): 250 million users opened their Wrapped in under three days last year, "its biggest launch ever".
+  So the Nov 30 teaser in the 22:02 entry is now sourced as that X post; the "refreshed landing page" is still one writer's word.
+  Not read: Spotify's own newsroom. If Wrapped goes live Dec 2-3 the "year in music" build (22:02 entry) has its hook week.
+  [Yahoo](https://www.yahoo.com/entertainment/music/articles/time-see-music-spotify-wrapped-133134386.html),
+  [Forbes](https://www.forbes.com/sites/conormurray/2026/11/30/spotify-says-2026-wrapped-drops-soon-what-we-know-about-this-years-year-end-packages/)
+
+- December trend pages not read before (three pages; none lists a science, "how it works", cartoon/3D or faceless trend, and none
+  mentions an AI label). Virlo, "TikTok trends this week (30 Nov to 6 Dec, 2026)" ("Updated December 1, 2026 - numbers refresh
+  every hour"; "ranked by how many creators posted each one in the last 7 days"; only 2 of 7 days counted; first 39,968 of 62,257
+  characters verbatim, the rest a summary): 12 trends, "7 Fresh, 1 Rising, 2 Peaking, 2 Fading"; top by creators: "My moon my
+  man" couple montage 682 (+61%, Rising; "by Feist (often a specific remix or cover)"), a "My moon my meow" cat version 318,
+  "Who's That?" soft launch 308, "In this town everybody goes out partying except me" 278 (-42%, Fading), "Teacher don't be angry
+  because I am so cute" 212, "While they're out partying btw" 175 (+22%), "Genie you have 4 wishes glow up" 151 (the card prints both
+  "151x last week" and "+15000%"), a 3-panel collage 148 ("Use an AI template to create a three-panel vertical collage"), Thanksgiving
+  "Beans Greens Potatoes Tomatoes" 126, "Wearing vs Styling" outfit 106 (both "+221%" and "3.2x" on the card; its top example 46.7M views),
+  "Boom Clap" confetti pop 107 (-60%), shoulder-carry mirror selfie 110 (-13%); other sounds: a Shirley Caesar "You Name It" sermon
+  remix and rhythmic breathing; no paywall (free sign-up prompts). NewEngen, "Instagram Trends: December 2026" ("Last updated:
+  December 1, 2026", "Updated every Monday"; whole page): ten trends, all short: "keep the whole Reel under 15 seconds" ("5
+  Stages of Being", sound "has passed 561 Reels"), 8-15 seconds ("Kung Fu Fighting Bottle Stack", 164K Reels), 12-20 seconds
+  ("I Feel Like I Haven't Done Much This Year", "Coming Up Roses" 154K Reels), 5-10 ("Dear Santa, I'm a Size", Wham! "Last Christmas
+  (Instrumental)"), 6-12 (wrapping-paper reveal); [S] audio trends "typically peak within 7 to 10 days", format trends last "three to
+  four weeks"; [S] "Business accounts are limited to commercially licensed audio" (stated as Instagram's rule, no date); [S] Meta's
+  "50% of time spent on Instagram" is Reels and "over 2 billion users monthly"; seven hook formulas (one: "Here's the moment
+  everything shifted.") and five camera moves (overhead, knee-to-face, walking POV, close-up-to-wide, off-axis talking shot).
+  startups.co.uk, "6 Social Media Trends You Shouldn't Miss This December 2026" ("Published on 1st December, 2026"; whole): six
+  trends, each with a named sound ("I feel like I haven't done much this year" on Harry Styles' "Coming Up Roses", one clip per month
+  [S]; "Dear Santa, I'm a size" on Mariah Carey; "Why would I deceive you?" from a Nathan Fielder teaser; "He wanna pay full price", a
+  Druski SNL sound tied to Black Friday; "But you're not Buddhist?", a White Lotus clip; "Deck the Halls x Blow the Whistle");
+  no counts, hashtags or lengths. Ours: every format on the three pages runs 5-20 seconds with on-screen text and a named sound, so
+  none fits a 65-second explainer and none is science; the one idea that carries over is the year-in-review (one clip per month),
+  which is the Wrapped / Recap hook above; sounds live 7-10 days, so a trend-jacking post would have to be made inside a week.
+  [Virlo](https://virlo.ai/trends), [NewEngen Instagram](https://newengen.com/insights/instagram-trends/),
+  [startups.co.uk](https://startups.co.uk/news/social-media-trends-december-2026/)
+
+- 1min.ai "free AI video generator" page (vendor page dated Dec 1 2026, read whole; no earlier hit here): "You also receive daily free
+  credits when you visit the web app" [S: no credit number is on the page]; "This is not an unlimited plan."; "with no watermark on
+  your videos."; "No. You can start with the Free plan without a credit card."; the page names "Veo, Kling and Seedance" but not
+  which are free; commercial use: "Check the terms for your plan before you use them commercially." and "Not every plan allows
+  business use" [S]; output ownership, resolution, clip length, price and expiry are not stated. Verdict: no number and no
+  commercial-use statement for the free plan, so it is not a "free for monetised channels" source; at most a daily-credit test bench.
+  [1min.ai](https://1min.ai/free-ai-video-generator)
+
+- Emoji 18.0 (closes the 22:02 gap on the emoji count; three pages, one partly read). emojiterra: "Emoji 18.0 was released on
+  September 16, 2026." (status "Released"); 19 new in all, "9 new concepts plus 10 skin tone variants of the two thumb signs":
+  Cracking Face, Pickle, Monarch Butterfly, Lighthouse, Meteor, Eraser, Net With Handle, Leftwards Thumb Sign, Rightwards Thumb
+  Sign; "The Unicode Emoji Subcommittee picked them to fill gaps in nature, objects and expression."; the apple core was proposed
+  for Emoji 17.0, moved to the 18.0 candidates in early 2025 and dropped in October 2025. iphone-ticker.de (published Sep 18,
+  changed Sep 28): "Insgesamt steigt die Zahl der von Unicode empfohlenen Emojis damit auf 3.972, wenn sämtliche Varianten
+  mitgezählt werden." [the number of Unicode-recommended emoji rises to 3,972 when all variants are counted]; it does not say
+  whether sequences are in. So the 3,972 now has a page, a German news site, not Unicode.org. unicode.org's staging page (heading
+  "2026 September 16", notice "preliminary draft page"): "Unicode 18.0 adds 13,007 characters, for a total of 172,808
+  characters." (that host is utcstage, not www). No page read gives proposals per year or an acceptance rate. Ours: hook "Nine new
+  emoji this autumn, a pickle and a meteor among them."; word the total as "about 3,970 with every variant".
+  [emojiterra](https://emojiterra.com/version/emoji-18-0/),
+  [iphone-ticker.de](https://www.iphone-ticker.de/neun-neue-emojis-unicode-18-0-offiziell-veroeffentlicht-286504/),
+  [Unicode 18.0 staging page](https://utcstage.unicode.org/versions/Unicode18.0.0/)
+
+- Speedometer, Regulation 39's own text (closes the 22:02 gap "the 110% + 4 figure is not printed as Regulation 39's own text";
+  the copy is a forum attachment, not on UNECE's site; PDF read whole, 24,648 characters). Cover: "Addendum 38 - Regulation No. 39 /
+  Revision 2", "01 series of amendments - Date of entry into force: 18 June 2016", E/ECE/324/Rev.1/Add.38/Rev.2, footer date 24
+  January 2018, and "This document is meant purely as documentation tool. The authentic and legal binding texts are:
+  ECE/TRANS/WP.29/2011/39 and ECE/TRANS/WP.29/2015/83." Paragraph 5.4: "The speed indicated shall not be less than the true speed of
+  the vehicle." and "At the test speeds specified in paragraph 5.3.5. above, there shall be the following relationship between the
+  speed displayed (V1) and the true speed (V2)." The formula came out of the PDF as "0 (V1 - V2) 0.1 V2 + 4 km/h" with the signs lost;
+  the helper reads it as 0 <= V1 - V2 <= 0.1 V2 + 4 km/h [S], which matches the "110% + 4" of the 22:02 entry. Test: speeds by Vmax
+  (40, 80 or 120 km/h, or 80% of Vmax, by class; 5.3.5); tyres "shall be one of the types normally fitted to the vehicle" (5.3.1);
+  "carried out with the vehicle at its unladen weight" (5.3.2); 23 +- 5 C (5.3.3, sign lost [S]); "the normal running pressure" =
+  cold pressure plus 0.2 bar (5.3.4 and 2.4); true speed measured to "0.5 per cent" (5.3.6); tyre wear is not mentioned. Annex 3
+  (conformity of production) is looser: 0.1 V2 + 6 km/h for M and N, + 8 for L3-L5, + 4 for L1-L2. Not read: ADR 18/03; still no
+  page for why makers set it high.
+  [UN R39 copy](https://attachments.priuschat.com/attachment-files/2020/10/195739_R039r2e.pdf)
+
+- Parking sensor and reversing camera, "How does a car 'see' the wall?" (Wikipedia Parking sensor, whole page, 7,854 characters, and
+  Backup camera, whole page, 21,946). Sensor: "The sensors emit acoustic pulses, with a control unit measuring the return interval
+  of each reflected signal"; the warning is "faster tones indicating closer proximity and a continuous tone indicating a minimal
+  pre-defined distance"; "Rear sensors may be activated when reverse gear is selected and deactivated as soon as any other gear is
+  selected."; limits: "the system may not detect flat objects or object insufficiently large to reflect sound" and "Objects with
+  flat surfaces angled from the vertical may deflect return sound waves away from the sensors". Camera: made "to aid in reversing,
+  by reducing the rear blind spot and preventing crashes with pedestrians, vehicles and other objects."; "often exceeding a
+  160-degree horizontal field of view" and "these lenses induce significant barrel distortion."; "electronic control units (ECUs)
+  apply real-time dewarping algorithms and Inverse Perspective Mapping (IPM)"; "A mirrored image makes the orientation of the
+  display consistent with the physical mirrors installed on the vehicle." History: (subject not in the quote) "introduced ultrasonic
+  Back Sonar on the 1982 Toyota Corona, offering it until 1988."; "The first backup camera was used in the 1956 Buick Centurion
+  concept car"; "The first production automobile to incorporate a backup camera was the 1987 Toyota Crown, which was only available
+  in Japan."; "In the United States, backup cameras have been required on all new cars since 2018." (sensor page); camera page: "The
+  statutory deadline for issuing the final regulations was February 2011." and "About half of model year 2012 automobiles were
+  equipped with backup cameras." Avoid: the electromagnetic-sensor paragraph ([citation needed]; its 1988 and 1992 patent years
+  also disagree), the "Sonic Pathfinder" origin line and most behaviour sentences (no footnote), the camera page's "regulated by
+  law in Canada and the United States since 2018" (no footnote) and its country table (empty Ref column; the Australia row says Nov
+  1 2025 and 2027). Neither page has frequencies, ranges, sensor counts or crash figures: needs another source before a number
+  goes on screen. Ours: hook "Your car shouts at the wall and times the echo."; break 1 you cannot see behind the bumper; fix 1
+  pulses and a timer: the echo's delay is the distance; break 2 flat, small or tilted things send no echo back; fix 2 a camera;
+  break 3 a very wide lens bends the picture; fix 3 software flattens it and mirrors it so left is left; the real thing: Toyota's
+  1982 Back Sonar and the 1987 Crown (Japan only); tag: the beeps join into one long tone.
+  [Wikipedia, Parking sensor](https://en.wikipedia.org/wiki/Parking_sensor),
+  [Backup camera](https://en.wikipedia.org/wiki/Backup_camera)
+
+- Fuel gauge, "How does a car know how much fuel is left?" (Wikipedia Fuel gauge, whole page, 14,002 characters): "The sending unit
+  usually uses a float connected to a potentiometer, typically printed ink design in a modern automobile."; "As the tank empties,
+  the float drops and slides a moving contact along the resistor, increasing its resistance."; "When the tank is empty and the
+  least current is flowing, the needle points to "E" indicating an empty tank;"; the gauge "is measuring and displaying the amount
+  of electric current flowing through the sending unit."; "In addition, when the resistance is at a certain point, it will also
+  turn on a "low fuel" light on some vehicles."; "If an electrical fault opens, the electrical circuit causes the indicator to
+  show the tank as being empty"; "Corrosion or wear of the potentiometer will provide erroneous readings of fuel level."; "They
+  are often built to provide a general indication to the driver and can be inaccurate,"; "The use of the icon and arrow was
+  invented in 1986 by Jim Moylan (1944-2025), a designer for Ford Motor Company."; "the 1989 Ford Escort and Mercury Tracer were
+  the first vehicles to see it implemented." Avoid: the large-tank sentence ending "...or an ultrasonic probe." and the aircraft
+  paragraph's last sentence (both [citation needed]; that paragraph also holds "around 30" probes on an A320 and "more than 99%
+  accurate"). The page has no damping, bimetallic or voltage-stabiliser text and nothing on why a needle wobbles; the only
+  tank-shape words are "irregular shape of the fuel tank". Ours: hook "The little arrow beside the pump icon was one Ford
+  designer's idea in 1986."; break 1 you cannot look into a tank; fix 1 a float on an arm slides a contact along a resistor;
+  break 2 the gauge reads current, not litres, and an open wire would read empty; fix 2 [ours] it is built to fail toward "empty",
+  never "full"; break 3 a worn or corroded track lies; fix 3 it is only a "general indication", plus a low-fuel light at a set
+  resistance; the real thing: the arrow in the 1989 Escort and Tracer; tag: the arrow points to the filler-door side [ours: the
+  quotes do not say what it points to].
+  [Wikipedia, Fuel gauge](https://en.wikipedia.org/wiki/Fuel_gauge)
+
+- Ice maker, "Who fills, freezes and empties your ice tray?" (Wikipedia Icemaker, whole page, about 38,500 characters): "opens a
+  solenoid valve for a few seconds, allowing the mold to fill with water"; "The timer then closes the valve and lets the ice
+  freeze for about 30 minutes."; "turns on a low-power electric heating element inside the mold for several seconds"; "runs a
+  rotating arm that scoops the ice cubes out of the mold and into a bin"; "which shuts off the icemaker until the ice level in the
+  bin goes down again."; "They produce crescent-shaped ice cubes from a metal mold."; built-in units: "tiny air bubbles get
+  trapped, causing the cloudy appearance of the ice."; "Later automatic icemakers in Samsung refrigerators use a flexible plastic
+  mold." (a thermistor appears only in that variant); "Automatic icemakers for the home were first offered by the Servel company
+  around 1953."; "In 1965, Frigidaire introduced icemakers that dispensed from the front of the freezer door." Avoid: the "around
+  0 C" fridge-compartment sentence and the 1949 part of the Hans/Kulinda line ([citation needed]), the compressor and cube-ice
+  sections ([further explanation needed]). The fridge maker runs on a timer on this page (no thermostat), and its shut-off lever is
+  a "wire arm", not a bail arm. Ours: hook "A tiny heater makes your ice."; break 1 water in a tray needs a hand; fix 1 a valve fills
+  the mold for a few seconds; break 2 frozen cubes stick to the mold; fix 2 a low-power heater loosens them; break 3 someone has to
+  lift them out, and a full bin must stop it; fix 3 a rotating arm scoops them into the bin and a wire arm shuts the maker off; the
+  real thing: Servel about 1953 and Frigidaire's door dispenser in 1965; tag: why the ice is cloudy (trapped air bubbles).
+  [Wikipedia, Icemaker](https://en.wikipedia.org/wiki/Icemaker)
+
+- Video doorbell, "How does a doorbell see who is there?" (Wikipedia Smart doorbell, whole page): "It activates when the visitor
+  presses the button of the doorbell"; "the doorbell's built-in high-definition infrared camera and microphone"; "They can be
+  either battery operated or wired."; "Some smart doorbells also allow the user to open the door remotely using a smart lock.";
+  "One of the earliest smart doorbells that entered to the market is the Ring Video Doorbell", "which was created by entrepreneur
+  Jamie Siminoff in 2013" (no inline reference: the footnotes sit after the Nest Hello sentence). Security, from 2016 sources:
+  "Researchers at Pen Test Partners in the UK have analyzed the Ring smart doorbell", "it is possible for an attacker to gain
+  access to the homeowner's wireless network by unscrewing the Ring", "a mix-up of two databases allowed some users of the Ring
+  smart doorbell to view live footage". The page has no chime, Wi-Fi, battery-life, range or doorbell-invention text, and motion
+  detection only as "built-in motion sensors". Ours: hook "A doorbell that rings your phone."; break 1 you do not know who rang;
+  fix 1 a camera and microphone in the button; break 2 no wire at the door; fix 2 a battery (or the old wire); break 3 a stranger
+  can unscrew it (2016 research); fix 3 needs a source (tamper alerts are not on the page); the real thing: Ring, 2013
+  (unreferenced); tag: open the door from the sofa (the page's smart-lock line).
+  [Wikipedia, Smart doorbell](https://en.wikipedia.org/wiki/Smart_doorbell)
+
+- Smart lock, "How does your phone become a key?" (Wikipedia Smart lock, whole page): "designed to perform locking and unlocking
+  operations on a door when it receives a prompt via an electronic keypad"; "Most smart locks are installed on mechanical locks"
+  (no reference); "Smart locks may use Bluetooth Low Energy and SSL to communicate, encrypting communications using 128/256-bit
+  AES." (2013 Gizmodo); "the key is not a physical key but a smartphone or a special key fob or keycard"; "Smart locks allow users
+  to grant access to a third party by means of a virtual key."; "This key can be sent to the recipient smartphone over standard
+  messaging protocols such as SMS"; "Certain smart locks include a built-in Wi-Fi connection that allows for monitoring
+  features"; "Many smart locks now also feature biometric features, such as fingerprint sensors." (no reference); "it can be
+  difficult for the end user to confirm or refute the security claims of various product offerings"; "The devices may also gather
+  personal information" (2020 Ars Technica on an FTC finding). Avoid: the industrial-lock paragraph ([citation needed]). The page
+  has no motor-driven deadbolt, auto-lock, Z-Wave, Zigbee, key-fallback, battery or range text and no inventor or year. Ours: hook
+  "Your phone is the key, and a key can be texted."; break 1 a metal key can be copied or lost; fix 1 a lock that opens for an
+  electronic prompt; break 2 guests need keys; fix 2 a virtual key sent to their phone; break 3 can you trust the claims? fix 3
+  encrypted radio, and the honest tag is the page's "difficult for the end user to confirm"; the real thing: no year on the page
+  (needs a source).
+  [Wikipedia, Smart lock](https://en.wikipedia.org/wiki/Smart_lock)
+
+- Wake word and smart speaker, "How does a speaker wait for its name?" (Wikipedia Keyword spotting and Smart speaker, both extracted
+  text, completeness not confirmed): "A special case of keyword spotting is wake word (also called hot word) detection"; "to
+  activate the dormant speaker, in other words "wake up" when their name is spoken."; "The first works in keyword spotting
+  appeared in the late 1980s."; "The built-in microphone in smart speakers is continuously listening for wake words followed by a
+  command."; "Smart speakers use multiple microphones along with noise-cancelling software to pick up your voice from across the
+  room"; "The first commercial smart speaker was the Amazon Echo, which was released in 2014" and "Google followed in 2016 with
+  Home, powered by Google Assistant." (neither referenced); methods named on the Keyword spotting page: "Convolutional neural
+  network on Mel-frequency cepstrum coefficients", "Transformer-based small-footprint keyword spotting"; privacy: "an analysis of
+  Amazon Echo Dots showed that 30-38% of "spurious audio recordings were human conversations"", "with over 40% of transmitted data
+  lacking proper encryption", "91 million Americans (35% of the population over 18) own a smart speaker." (NPR/Edison, summer 2022:
+  old). Avoid: the 2018 HomePod sentence, the voiceprint sentence and the music-audio paragraph ([citation needed]); the reference
+  numbers jump from [15] to [18]. Neither page explains the on-device model, false accepts, power draw, microphone counts or a
+  second check in the cloud: the mechanism needs a vendor source (Apple's "Hey Siri" paper, Amazon Science) before it is said as
+  fact. Ours: hook "It hears everything and understands one phrase."; break 1 streaming every sound to a server is slow and
+  creepy; fix 1 a small model on the device listens for one phrase [ours, needs a source]; break 2 noise across the room; fix 2
+  several microphones and noise cancelling (page); break 3 it wakes for a look-alike word; fix 3 a stricter second check [ours,
+  needs a source]; the real thing: the Echo, 2014; tag: the speaker that answers the TV [ours].
+  [Wikipedia, Keyword spotting](https://en.wikipedia.org/wiki/Keyword_spotting),
+  [Smart speaker](https://en.wikipedia.org/wiki/Smart_speaker)
+
+- Water cooler, "Why does the water cooler glug?" (Wikipedia Water dispenser, whole page): "To install the bottle, the bottle is
+  tipped upside down and set onto the dispenser"; "a probe punctures the cap of the bottle and allows the water to flow into the
+  machine's internal reservoir"; "Bottled water dispensers typically use 5-gallon (18.9 litre) bottles"; "These coolers use air
+  pumps to push the water into the cooling chamber and Peltier devices to chill the water."; "The water in the alternate hot tap
+  is generally heated with a heating element and stored in a hot tank"; "the hot tap is usually equipped with a push-in safety
+  valve to prevent burns"; "Regular sanitization using hot water and steam is required to limit bacterial growth."; "All bottled
+  water coolers need to be periodically cleaned to prevent mineral build-up inside the heating tank"; "The water dispenser was
+  first invented in 1906 by Luther Haws." (footnoted); "Originally, these bottles were manufactured at 3, 5 or 6 US gallon
+  capacity" (footnoted). Avoid: the sparkling-water line (cites a Forbes stock piece), the cooling-system list (duplicated
+  bullets), the sanitiser sentence (no footnote). Not on the page: a thermostat, any explanation of the glug, the cold tank's
+  temperature. Ours: hook "The glug is the bottle breathing in." [ours: air has to enter as water leaves; not on the page];
+  break 1 a heavy bottle on top is hard to pour from; fix 1 turn it upside down and let a probe pierce the cap; break 2
+  room-temperature water; fix 2 a cooling tank (Peltier or compressor); break 3 a hot tap burns; fix 3 a push-in safety valve;
+  the real thing: Haws, 1906; tag: the glug.
+  [Wikipedia, Water dispenser](https://en.wikipedia.org/wiki/Water_dispenser)
+
+Gaps for the next run: Spotify's own newsroom and the launch itself (date, cut-off, anything new in 2026); Year in Search 2026,
+Pinterest Predicts 2027 and Year on TikTok 2026 (re-search from Dec 3); a vendor source for the wake-word mechanism; frequencies,
+ranges and the rule's own text for parking sensors and cameras (NHTSA, FMVSS 111); a real fridge manual for the ice-maker control
+(timer or thermostat); damping and tank shape for the fuel gauge; a source for the doorbell's tamper alerts and for smart-lock
+history; why makers set speedometers high; the authentic UNECE text of R39 and ADR 18/03 from a page the helpers can read.
+All seven topics of the 21:55 zero list are now seeded above. Still at zero in ideas.md, LINEUP.md and episodes.yml (grep 23:02
+PT, all three files, nothing at all): AirPods and true wireless earbuds, barometer, bike gears (derailleur), drawbridge, electric
+razor, fitness-tracker heart rate (photoplethysmography), garage door opener, inkjet printer, laser printer, lawn mower, paper
+shredder, rumble strip, smartwatch, vinyl record; one hit only (probably a list line): LED bulb, loudspeaker, treadmill,
+windshield wiper. Grep two phrasings before picking one.
