@@ -181,6 +181,19 @@
 #    (ROBOTS_UNREACHABLE), MacObserver and Genspark (client_error), Wikipedia's John_O'Sullivan_(engineer) (url_not_found;
 #    ethw.org/John_O'Sullivan works). Zero list now 22 names (end of the 05:07 entry). No video job, no stills, no new pair
 #    (point 3).
+# 21) Dec 2 05:18 entry (run 198, second pass): four more everyday builds went into ideas.md, all at zero as builds in the repo
+#    (grep 05:02 and 05:14 PT): the Mercator map (Wikipedia: "Greenland appears the same size as Africa, when in reality
+#    Africa's area is 14 times as large"; lengths stretch by sec of the latitude, 2 at 60 degrees and 5.76 at 80; Equal Earth
+#    keeps sizes and lets shapes "suffer"), the flush that does not turn the other way ("negligibly small compared to the many
+#    other influences"; Shapiro's 1962 test used a 2 m basin settled 24 hours), the jet stream with the North Atlantic Tracks
+#    ("created twice daily", westbound by day and eastbound at night; "westbound flights tend to be longer in duration"), and
+#    why chalk squeaks (MIT page: stick-slip inside the chalk, about 2 kHz measured and 3 kHz predicted, set by the chalk's
+#    length and the speed of sound in it; Nottingham's 2026 study is about rubber blocks, not chalk, and no page gives a way to
+#    stop the squeak). Six of the eleven pages came back only in part (Wikipedia returns about 40,000 characters word for word
+#    and a summary [S] of the rest, which is not used): Mercator, Coriolis force, Flush toilet, Jet stream, Transatlantic
+#    flight, Flight planning. Kept out on purpose: the September 2026 UN resolution on the map pages (politics), the 1997
+#    turbulence death, the Star Wars line, and every [S]-only claim. Zero list now 20 names (end of the 05:18 entry). No video
+#    job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

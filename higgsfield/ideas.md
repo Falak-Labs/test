@@ -19716,3 +19716,153 @@ Open after this pass
   deodorant, shampoo, nail clipper, tweezers, shower head, crayon, chalk, glue stick, nail gun; new from this run's pages (zero in ideas.md, LINEUP.md, episodes.yml and the kit/series names
   at 05:02 PT): the Mercator projection (maps and size), the Coriolis effect (does the flush turn the other way?), the jet stream, why chalk squeaks (stick-slip), indigo (the dye); passing
   hits to check first: compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors, microwave oven (4 hits in ideas.md, 1 in LINEUP.md).
+
+## 2026-12-02 05:18 PT (hourly runner, cloud run, 198th without Chrome, second pass; four more everyday builds that were at zero: the Mercator map and Greenland, does the flush turn the other way (Coriolis), the jet stream and the Atlantic tracks, why chalk squeaks)
+
+Four page-reader reports on 11 addresses (5 read whole, 6 in part, none failed) for the four builds below. Same conventions as the 05:07 entry above: quotes are the pages' words as the
+readers relayed them (the readers kept quotes under 125 characters, so long sentences are cut), "not on the page" means not in the part read, [S] is a summary that is not used as a fact,
+"ours" is our own arithmetic or wording. Wikipedia returned only the first 40,000 characters or so of the long pages word for word and a model summary [S] of the rest; where a summary
+contradicted the word-for-word text the readers said so and used the word-for-word text. The four builds were at zero as builds in ideas.md, LINEUP.md, episodes.yml and the kit/series file
+names (word-boundary grep at 05:02 and again at 05:14 PT; the only hits were the zero lists, the flights build's rhumb-line quote and its one line "Dispatchers bend the arc to ride the jet
+stream", and a NOAA JetStream radar link) and each fits the owner's topic rule of Nov 29 (a normal person uses it every week and has wondered about it; one lesson a viewer can retell).
+Nothing here needs a video job or a still.
+
+Everyday builds (second pass)
+
+- Why Greenland looks as big as Africa, "Why is the map so wrong about size?" (Wikipedia "Mercator projection", only the first 39,942 of 61,131 characters word for word, the last 21,189 are
+  a summary [S] that contradicted the word-for-word intro and is not used; "Equal Earth projection", whole, 40,891 characters). Who, when, why: "first presented by Flemish geographer and
+  mapmaker Gerardus Mercator in 1569"; the 1569 map's title on the page includes "corrected for the use of sailors"; it shows "any course of constant bearing as a straight segment"; "it
+  became the standard map projection for navigation due to its property of representing rhumb lines as straight lines" (the page puts that in the 18th century, as relayed). The stretch: "the
+  corresponding parallel on the map must have been stretched by a factor of 1/cos φ = sec φ"; "at latitude 60° the scale factor is k = sec 60° = 2" and "at latitude 80° the scale factor is k
+  = sec 80° ≈ 5.76"; "the linear scale becomes infinitely large at the poles". Areas grow with the square, area factor hk = sec²φ: Greenland at its median latitude 73° about 11.7, Australia
+  at 25° about 1.2 (as relayed; ours: sec²60° = 4 and sec²80° about 33 from the same formula). Sizes: "Greenland appears the same size as Africa, when in reality Africa's area is 14 times as
+  large."; the Equal Earth page says Greenland is "only 7% of the total land area of Africa" (ours: 1/14 is 7.1%, so the two pages agree); Alaska is drawn about as big as Australia, which is
+  "4.5 times as large"; Brazil is nearly 5 times Alaska; Madagascar more than twice Great Britain; Antarctica "appears infinitely large." (the reader's wording except where quoted). Cut-off:
+  "The ordinate y of the Mercator projection becomes infinite at the poles and the map must be truncated at some latitude less than ninety degrees."; the 1569 map stops at 80°N and 66°S; web
+  map tiles stop at ±85.05113° (as relayed). Today: "Today, the Mercator can be found in marine charts, occasional world maps, and many web mapping services, but commercial atlases have
+  largely abandoned it"; "Practically every marine chart in print is based on the Mercator projection"; web maps use "a variant of the Mercator projection ... called Web Mercator or Google
+  Web Mercator" (listed: Bing Maps, Google Maps, Mapbox, MapQuest, OpenStreetMap, Yahoo Maps); "Atlases largely stopped using the Mercator projection for world maps or for areas distant from
+  the equator in the 1940s."; "still commonly used for areas near the equator" and "frequently found in maps of time zones."; "critics like George Kellaway and Irving Fisher consider the
+  projection unsuitable for general world maps." The other map: Equal Earth, made by "Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018", "retains the relative size of areas" and is
+  "inspired by the widely used Robinson projection"; its price in the authors' words is that "continental shapes suffer", with "a maximum shape distortion of 1.35" in the tropics; it maps
+  the pole "to a horizontal line rather than a point" (no cut-off latitude is relayed for it); the Winkel tripel has "more accurate shapes than Equal Earth with less accurate sizes". Not on
+  the page (as read): a classroom statement (only a Finnish school atlas cut at 76°N, aspect ratio 1.97); how Mercator built the map (the page says he never explained it, as relayed);
+  anything in the last 35 percent of the page; Equal Earth's creation story beyond the three names and the year. Avoid: the September 2026 UN General Assembly resolution that both pages
+  describe (164 for, 1 against, 6 abstaining: politics, the series keeps clear); "the Mercator effect" as a fact (the page: "a growing number of perception studies have failed to find such
+  an effect"), and any "maps make rich countries look big" or power story (politics, and the page calls the effect contested); the pages' own flags: "[according to whom?]" after "practically
+  unusable" above 70°, "[page needed]" on the scale-formula citation, "[update]" after "As of 2025", and on Equal Earth "[citation needed]" after "Africa is usually shown in the centre" and
+  "[non-primary source needed]" on the Patterson wall-map entry; the unread tail. Ours (untested): hook "If you want a map where every straight line is a steady compass course, congrats, you
+  just built a map that stretches the top."; alt hook "If you flatten a globe so every compass line stays straight, congrats, you just built a map that lies about size."; break "Keep the
+  compass lines straight and each parallel gets stretched by sec φ: twice as long at 60 degrees, 5.76 times at 80, and never ending at the pole"; break "Areas grow with the square of that:
+  Greenland about 11.7 times too big, Australia only about 1.2"; fix "Keep Mercator for steering and for the web's tiles, and use an equal-area map like Equal Earth to compare sizes: it
+  keeps sizes right and lets shapes suffer"; tag "On this map, Greenland has a very good agent."
+  [Mercator projection](https://en.wikipedia.org/wiki/Mercator_projection),
+  [Equal Earth projection](https://en.wikipedia.org/wiki/Equal_Earth_projection)
+
+- Does the flush turn the other way south of the equator? (Wikipedia "Coriolis force", only the first 39,947 of 92,972 characters word for word, the rest [S]: the summary's claims that its
+  excerpt lacks the lead and never names Coriolis were wrong, so only the word-for-word text is used; "Flush toilet", only the first 39,949 of 96,932 characters word for word, the rest [S]).
+  The answer in the page's words: "Contrary to popular misconception, bathtubs, toilets, and other water receptacles do not drain in opposite directions"; "the force is negligibly small
+  compared to the many other influences on the rotation"; those other influences "are likely to be orders of magnitude greater than the Coriolis force" (about initial conditions, as
+  relayed); "identical toilets flushed in both hemispheres drain in the same direction, and this direction is determined mostly by the shape of the toilet bowl"; what sets the turn: "such as
+  any residual rotation of the water" and "the geometry of the container"; when the Earth does win: "Only if the water is so still that the effective rotation rate of the Earth is faster"
+  (the sentence is cut in the relay); the test: "In 1962, Ascher Shapiro performed an experiment at MIT" with "a large basin of water, 2 meters (6 ft 7 in) across", "waiting for at least 24
+  hours for the water to settle", which "demonstrated the effect and consistent counterclockwise rotation" (the passage is cut off mid-sentence at "the acceleration du", so the rest of the
+  setup is not in the relay). Where the force does matter: "the Coriolis force is a pseudo-force that acts on objects in motion"; it "significantly influences large-scale circulation of
+  winds and ocean currents"; "This effect is responsible for the rotation and thus formation of cyclones."; "In the Northern Hemisphere the direction of movement around a low-pressure area
+  is anticlockwise"; "Long-range shells in the Northern Hemisphere can land to the right of where they were aimed"; for tornadoes the page calls it negligible for practical purposes (the
+  reader's paraphrase of a word-for-word line). The name: "the mathematical expression for the Coriolis force appeared in an 1835 paper by French scientist" Gaspard-Gustave de Coriolis
+  (named in the word-for-word text, as relayed), "in connection with the theory of water wheels". How a flush works (Flush toilet page): "by collecting it in a bowl and then using the force
+  of water to channel it"; a tank discharges "usually in the 3–6 L or 3/4–1+1/2 US gallons range"; "The rapid influx of water into the bowl causes the standing water in the bowl to rise";
+  "The siphon action quickly 'pulls' nearly all of the water and waste in the bowl"; rim jets "which fill, rinse, and induce swirling in the bowl when it is flushed"; "In 1906, William Sloan
+  first made available his 'flushometer' style toilet flush valve"; older: clay sewer pipes in Mesopotamia "around 4000 BCE" and Skara Brae in Orkney. Not on the page (as read): any
+  hemisphere or Coriolis line on the Flush toilet page; a number for how small the force is at bowl size; how many rim jets or at what angle; the Shapiro result past the cut; the history
+  names Harington, Cumming, Crapper, Bramah, Twyford and Humpherson (none is in the word-for-word part, so any of them is [S] only). Avoid: every [S]-only detail (a 20-minute drain time, a
+  1965 test at the University of Sydney with clockwise swirls in five tests, the attributions to Harington, Cumming, Bramah and Humpherson, "Sir Thomas Crapper did not invent the flush
+  toilet"); the "[citation needed]" lines (eight plain ones in the Coriolis article, among them the carousel passage, the Eötvös upward-motion passage and the high-altitude outward-spreading
+  air passage, plus two "[better source needed]" in the cyclone and pressure passages; nine in the Flush toilet article, among them the vacuum-toilet lines, the washdown and washout lines
+  and the "George Jennings in 1852" line); the equations; any claim that the Coriolis force steers a drain. Ours (untested): hook "If you flush a toilet in Australia, congrats, you just
+  built a swirl the Earth did not choose."; break "The myth says the water turns the other way down there; the page says no: the force is 'negligibly small compared to the many other
+  influences'"; break "What turns the water is the bowl: its shape, the rim jets and any leftover motion"; fix "Make the basin big and still for a day and the Earth's spin shows: Shapiro's
+  2-metre basin, settled for at least 24 hours, showed 'consistent counterclockwise rotation'"; line "Big and slow, like a cyclone, the spin wins; small and quick, like a bowl, it does not"
+  (ours, from the page's contrast); tag "The Earth turns your weather. Your toilet turns itself."
+  [Coriolis force](https://en.wikipedia.org/wiki/Coriolis_force),
+  [Flush toilet](https://en.wikipedia.org/wiki/Flush_toilet)
+
+- Why the flight east is faster, and why the Atlantic has lanes (Wikipedia "Jet stream", only the first 39,951 of 110,806 characters word for word, the other 70,855 are a summary [S] that
+  contradicted the word-for-word part and is not used; "Transatlantic flight", only the first 39,941 of 138,615, the rest [S]; "North Atlantic Tracks", whole, 21,249; "Flight planning", only
+  the first 39,946 of 49,207, the rest [S]). What it is: "westerly winds, flowing west to east around the globe"; polar jets "around 30,000 ft (5.7 mi; 9.1 km) above sea level"; "typically
+  travelling at around 110 mph (180 km/h) although often considerably faster"; "Speeds of 400 km/h (220 kn; 250 mph) have been measured"; "typically a few hundred kilometres or miles" wide
+  and "often less than five kilometres (16,000 feet)" thick. Why it exists: the polar and subtropical jets are "the product of two factors" (solar heating that drives the circulation cells,
+  and the Coriolis force from "the planet's rotation on its axis"), "in part a simple consequence of the fact that the Equator is warmer than the north and south poles" (ours: the same Earth
+  spin as the flush build, at a size where it does win). Time: "Aircraft flight time can be dramatically affected by either flying with the flow or against it."; Pan Am, 18 November 1952,
+  Tokyo to Honolulu at 7,600 m: "It cut the trip time by over one-third, from 18 to 11.5 hours." (ours: 6.5 hours, 36 percent); across North America "by about 30 minutes if an airplane can
+  fly with the jet stream"; flights "with the jet stream may be an hour shorter than those going against it" (Flight planning); "westbound flights tend to be longer in duration than their
+  eastbound counterparts" (North Atlantic Tracks, no minutes); late February 2024: winds "pushed commercial jets to excess of 800 mph (1,300 km/h; 700 kn) relative to the ground" (no airline
+  or route named); computer planning of eastbound North Atlantic flights saved "about 450 kg (1,000 lb) per flight" of fuel and about 5 minutes (Flight planning; the time figure as relayed).
+  The lanes: the "North Atlantic Organised Track System (NAT-OTS)" is "a structured set of transatlantic flight routes" that keep aircraft apart over the ocean where radar coverage is thin;
+  "the routes are created twice daily to take account of the shifting of the winds aloft", the most important factor being "the jetstream", with tracks aligned to cut headwinds and add
+  tailwinds (the reader's paraphrase); "In the daylight, all traffic on the tracks operates in a westbound flow. At night, the tracks flow eastbound towards Europe."; at 30W the eastbound
+  window is 0100 to 0800 UTC and the westbound 1130 to 1900 UTC; westbound tracks are lettered A, B, C, D and on up to M (I is omitted) and eastbound Z, Y, X and on down to N (O is omitted;
+  the reader counted 12 letters each way: its count, not the page's); dispatchers choose by "destination, aircraft weight, aircraft type, prevailing winds" and route charges; the page's 2019
+  Aireon example: "saving up to 400–650 kg (880–1,430 lb) of fuel per crossing" over 31,700 flights in a three-month period. Planning: airlines "wish to minimise costs by appropriate choice
+  of route, speed, and height"; "finding the best altitude(s) to use based on the predicted weather"; "commercial aircraft normally follow a least-time-track so as to use as little time and
+  fuel as possible"; "The wind may provide a head- or tailwind component"; forecast files (GRIB) are "issued every 6 hours and cover the subsequent 36 hours". Turbulence: clear-air
+  turbulence is "caused by vertical and horizontal wind shear caused by jet streams" and "strongest on the cold air side of the jet"; pilots must tell air traffic control about altitude or
+  speed changes caused by "thunderstorms or turbulence". Not on the pages (as read): an hour or minute figure for a typical Atlantic crossing in each direction (only Flight planning's
+  general "an hour shorter" and the 5-minute average of computer planning); a total number of tracks; the terms "wind-optimised" and "minimum time track" (the page says "least-time-track");
+  clear-air-turbulence detail on the Flight planning and Transatlantic flight pages; the last 70,855 characters of "Jet stream" and the last 98,674 of "Transatlantic flight". Avoid: the 1997
+  death on United Airlines Flight 826 that the Jet stream page links to turbulence (a casualty); the [S]-only record lines from the Transatlantic flight summary (a groundspeed of 825 mph
+  with a 200 mph tailwind, New York to London in 1 hour 55 minutes in 1974, a crewed crossing in 1 hour 54 minutes 56.4 seconds with the airline cut off: unverified); the 1938 Short Mayo
+  Composite crossing (the page does not link it to a jet stream); the [citation needed] lines (seven in North Atlantic Tracks: the filing-method, oceanic boundary points, waypoint naming,
+  random-route, RVSM, SLOP and "predominantly due to weather systems" lines; five in Flight planning: nautical miles, kilograms as the usual fuel unit, fuel rounding, RVSM and INS);
+  "eastbound flights generally operate during night-time hours" (summary [S] only; the tracks' day and night flows are on the Tracks page); an airline or route for the 2024 speeds. Ours
+  (untested): hook "If you heat the equator more than the poles on a spinning planet, congrats, you just built a jet stream."; alt hook "If you want a flight to London that is faster than
+  the one home, congrats, you just built a ride on a river of wind."; break "The wind at cruising height blows west to east, so one way gets pushed and the other gets fought: westbound
+  flights 'tend to be longer'"; break "The river moves every day, and a hundred planes cannot each pick their own line over an ocean with thin radar"; fix "Redraw the lanes twice a day
+  around the wind: tracks flow westbound by day and eastbound at night, and each flight picks one by weight, type and wind"; fix "Fly the least-time track, not the shortest line"; tag
+  "Tailwinds are free. Headwinds are billed in fuel." Pairs with the flights build above (its fix line "Dispatchers bend the arc to ride the jet stream" is this build's subject).
+  [Jet stream](https://en.wikipedia.org/wiki/Jet_stream),
+  [Transatlantic flight](https://en.wikipedia.org/wiki/Transatlantic_flight),
+  [North Atlantic Tracks](https://en.wikipedia.org/wiki/North_Atlantic_Tracks),
+  [Flight planning](https://en.wikipedia.org/wiki/Flight_planning)
+
+- Why chalk squeaks on a board (MIT physics page by Alexander Zlokapa, "Alexander Zlokapa | Physics@MIT" in its title, no date, whole, 6,001 characters; Wikipedia "Stick–slip phenomenon",
+  whole, 13,631, unsigned; University of Nottingham press release of Wednesday 25 February 2026, no author credited, whole, 14,731). The mechanism (MIT): a block on a spring on a moving
+  platform; static friction holds the block, the spring builds force, the block slips, then sticks again: "Once the block sticks back on the platform, the cycle repeats, causing the
+  stick-slip phenomenon."; where the sound is made: "The squeal occurs in the chalk itself, not the board." Wikipedia: stick-slip is "brief accelerations (slips) interrupted by stops
+  (sticks)"; the page names "the squeal of chalk on a chalkboard"; "with a higher force corresponding to a higher frequency of slip"; other things it names: surface asperities, changes in a
+  lubricant's state and phonons on very smooth surfaces (the reader's list); its other examples: bowed string instruments (musical tones), "earthquakes being generated during the periods of
+  rapid slip.", disk brakes, bearings, electric motors, road and rail wheels, joints, articular cartilage, basketball shoes, spiny lobsters, a glass harp and singing bowls. Pitch (MIT):
+  predicted "the resonant frequency of the chalk is approximately 3 kHz" ("about three to four octaves above middle C"); measured with a new Crayola chalk on a standard blackboard in the
+  Berkeley math department, from a spectrogram screenshot on Jamie Simon's phone, with the caption "a natural resonance frequency of 2 kHz" and harmonics an octave, an octave and a half and
+  two octaves higher; the resonance "only depends on two parameters: the length of the chalk and the speed of sound in the chalk."; a second, bond-length estimate that the author calls
+  "glib"; the only reference is Goldreich, Mahajan and Phinney (1999) (ours: the prediction is 1.5 times the measurement; whether the page explains the gap was not relayed). Newer research
+  (Nottingham, published in Nature, led by Harvard's John A. Paulson School of Engineering and Applied Sciences with CNRS (France) and Nottingham engineers): squeaking "emerges from a
+  previously unseen mechanism: supersonic opening pulses."; "the squeaking sound frequency is set by the repetition rate of these propagating pulses."; flat rubber blocks gave irregular
+  broadband noise while thin ridges made the pulses periodic, and the frequency "depends primarily on the block height"; under high normal load, discharges of static electricity
+  (triboelectric) trigger the slip pulses (the reader's paraphrase); filmed at "up to 100,000 frames per second" and, in a quote, "up to one million frames per second" (the page does not
+  reconcile the two); uses it names: squeaking trainers, "bike brakes in need of a tune-up", chalk on a blackboard and tunable frictional metamaterials. The reader's note: these findings
+  concern soft rubber on glass, not chalk on a board. Not on the pages: the chalk's angle, pressure, board smoothness, chalk type beyond "new Crayola chalk", wet chalk, or any way to stop
+  the squeak (MIT; it says only that the friction coefficient depends on velocity); a pitch on the Wikipedia and Nottingham pages; a loudness in decibels on any page; the Painlevé paradox
+  and any chalk-angle finding (Nottingham). Avoid: the Star Wars theme line on the Nottingham page (a copyrighted franchise); any tip to stop the squeak (none on the three pages; "hold the
+  chalk at an angle" is on none of them); the rubber-block finding told as a chalk finding; door hinges or "brakes squeal" as Wikipedia lines (the page lists disk brakes only, no hinges); a
+  loudness figure. Ours (untested): hook "If you drag a piece of chalk across a board, congrats, you just built a violin bow, and the chalk is the string."; break "Static friction grips the
+  chalk, your hand pushes the spring harder, the chalk lets go with a jolt, and grips again, a couple of thousand times a second" (ours, from the 2 kHz); fix "Nothing on the three pages
+  stops it, so end on what sets the pitch: the chalk's own length and the speed of sound in it" (ours: a shorter chalk should ring higher; check the 1999 paper before saying it); tag "It's
+  not the board that screams. It's the chalk, and it just told you how long it is."
+  [MIT, Alexander Zlokapa, why chalk squeaks](https://www.mit.edu/~azlokapa/questions/chalk.html),
+  [Wikipedia, Stick–slip phenomenon](https://en.wikipedia.org/wiki/Stick%E2%80%93slip_phenomenon),
+  [University of Nottingham, Feb 25 2026](https://www.nottingham.ac.uk/news/stop-the-squeak-new-research-could-end-squeaking-trainers-or-screeching-chalk)
+
+Open after this pass
+- Mercator: the last 35 percent of the Mercator page (a summary [S] only); why web maps chose Web Mercator and where the ±85.05113° cut comes from (the page has the figure; a reason was not
+  relayed); how Mercator drew the map (the page says he never explained it); any school-atlas or classroom statement. Coriolis and flush: the rest of the 1962 Shapiro passage (cut at "the
+  acceleration du") and a second source for the 1965 Sydney test (only a summary mentions it); the flush toilet's history (the names are in the summary only). Jet stream: the rest of the Jet
+  stream page (70,855 characters, [S]); a source for average Atlantic crossing times in each direction (none on the four pages); the number of tracks on a day; the 2024 record flights with
+  airline and route. Chalk: Goldreich, Mahajan and Phinney (1999), the 2026 Nature paper behind the Nottingham release and Wikipedia's references (none fetched); a source that says how to
+  stop the squeak (none on three pages).
+- Zero list now (the 05:07 list of 22 names minus the four built here and the chalk object: 17 names, plus three new from this pass's pages: 20): hair straightener, curling iron, baby
+  monitor, stroller, key duplicating machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, shower head, crayon, glue stick, nail gun, indigo (the dye); new from the
+  Stick–slip and Flush toilet pages (zero in ideas.md and LINEUP.md at 05:14 PT): the violin bow (the same stick-slip), squeaking basketball shoes (Wikipedia lists them), the toilet trap or
+  U-bend (zero for "u-bend", "p-trap" and "s-trap"; check "trap" first); already in this file, so not new: the airplane toilet (line 10240), contrails and ETOPS; passing hits to check first:
+  compass, water tower, monorail, popcorn machine (a kit exists), hair dryer, scissors, microwave oven.
