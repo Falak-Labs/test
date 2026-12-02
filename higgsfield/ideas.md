@@ -16064,3 +16064,265 @@ Guidelines page on AI content (the 18:02 entry's open item) is still unread; Wik
 seeds: Matrix factorization (recommender systems), Collaborative filtering, Zip bomb, Sonicare, Oral-B, Edit distance,
 T9, LTPO and Adaptive-Sync; Ideogram's own page for the Ideogram 4.0 licence (The Decoder's article is paywalled) and
 Krea 2's Hugging Face licence.
+
+## 2026-12-01 20:05 PT (hourly runner, cloud run)
+
+New only (12 web-fetch helper reports on this run's own search results: 20 pages tried, 15 read, three of those only in
+part: the first 39,955 of 54,832 characters of Wikipedia's QWERTY, the first 39,957 of 62,493 of Soap and the first
+about 39,920 of 49,307 of OpusClip's page came word for word and the rest as a summary the helpers did not use; five
+pages not read: TikTok's Creator Academy AI-label page (robots_disallowed), TikTok's 2025 H2 Community Guidelines page
+(robots_disallowed on one try, PROVENANCE_REQUIRED on another), Windows Report's "Year in Search 2026" page
+(client_error), the Kyoto University repository PDF of the Yasuoka paper (only the repository's landing page came back)
+and PubMed's abstract of the 2025 steps meta-analysis (a 185-character stub); 22 searches, one in extended mode, one
+refused by the proxy with HTTP 400 and not retried). [S] below means the helper's summary, not the page's words. No
+Chrome tools again (the 189th run: ToolSearch by the eight exact Claude in Chrome names, by "chrome tabs_context_mcp"
+and by "claude-in-chrome navigate javascript_tool browser" found none); nothing generated; read-only Higgsfield call:
+balance 12.49 credits (plan plus, unchanged). Dropped because already here: Instagram's 90-minute "Features" test (line
+2681, Oct 27), Made on YouTube 2026, TikTok's support page on AI-generated content (the 18:02 entry), YouTube's "altered
+or synthetic content" help page (line 10207), Higgsfield's "33 days" and 14-day Seedance pages and the Jul 2
+plan-changes page (lines 97 and 101: no offer extends free Seedance past Nov 28), and the sites of seven of the eight
+"best free AI video generator 2026" lists the extended search returned (Pixverse, VideoDubber, Atlas Cloud, Stork,
+Nemovideo, Pexo and Morphed are here; Fello AI's list is not, and was not read).
+
+Trends and platform changes (new only)
+
+- TikTok's AI-label wording, second half of the 18:02 entry's open question (does a cartoon with a computer voice need
+  the label, and what does "realistic" mean?). Still only partly answered: the live 2025 H2 Community Guidelines page,
+  the one place that may define "realistic" or name cartoons and AI voices, cannot be read by the helpers. What was
+  read. (1) The Community Guidelines "Integrity and Authenticity" page at its plain /en/ address (HTTP 200, about 13,040
+  characters, whole) is a copy stamped "Last updated, March 2023": "Synthetic or manipulated media that shows realistic
+  scenes must be clearly disclosed" (suggested disclosure: a sticker or caption such as "synthetic", "fake", "not real"
+  or "altered"); synthetic media is "content created or modified by AI technology", including "highly realistic
+  digitally-created (fake) content of real people"; and this is the only definition of "realistic" found so far:
+  "realistic scenes" means "showing fake people, places or events that look like they are real". Banned there: realistic
+  synthetic media "not prominently disclosed or labeled in the video"; the likeness (visual or audio) of a young person,
+  an adult private figure or an adult public figure used for political or commercial endorsement; and material edited or
+  combined "in a way that may mislead a person about real-world events". Allowed: public figures in "artistic or
+  educational contexts, such as 'a celebrity doing a popular TikTok dance'". Cartoons, animation and AI voice-overs are
+  not mentioned, no penalty is named for unlabelled synthetic media, and nothing is said about For You eligibility or
+  earning. (2) TikTok's Transparency Center page "Supporting responsible, transparent AI-generated content" (read whole;
+  the helper reported no date): "We require creators to label AIGC that shows realistic-appearing scenes or people"; it
+  prohibits AIGC "that could mislead viewers about the truth of real world events" (misleading edits, fake authoritative
+  sources or crisis events, public figures bullied, impersonated or shown endorsing); "we do not allow content that
+  contains the likeness of people under the age of 18, or the likeness of adult private figures used without their
+  permission"; TikTok labels "AIGC made with TikTok AI effects" itself and labels AIGC from certain other platforms "by
+  using Content Credentials" (C2PA), and says it is working to attach them to TikTok content so they stay when it is
+  downloaded or shared elsewhere; "Content that violates our Community Guidelines is never allowed on TikTok, regardless
+  of whether it was created or altered with AI." It does not define "realistic", does not mention cartoons, anime or AI
+  voices, and names no For You or strike penalty. (3) TikTok's newsroom post of Aug 15 2025: the Community Guidelines
+  changes "take effect on September 13, 2025", and "over 85% of the content removed for violating our Community
+  Guidelines is identified and taken down by automation". TechCrunch (Aug 15 2025) says the AIGC section "has not
+  changed dramatically" and that the AI-endorsement language was removed (the helper's paraphrase of TechCrunch, not the
+  guideline text). The Sep 19 2023 newsroom post adds nothing new ("realistic images, audio or video"; "completely
+  generated or significantly edited by AI"; a label, sticker or caption; automatic labels were in testing). Ours,
+  untested: by TikTok's own words, "fake people, places or events that look like they are real" (2023 copy) and
+  "realistic-appearing scenes or people" (2025), a flat drawing with arrows is not a realistic scene; the only part a
+  rule could reach is the lifelike computer voice (the support page's "realistic ... audio", 18:02 entry), and that page
+  says the label does not change reach, so switching the AI label on for every build stays the safe choice and costs
+  nothing any page names. Next: a news or marketer page that quotes the live 2025 H2 AIGC section (Hootsuite's "AI
+  disclosure policy for TikTok", WebProNews's September 2025 pieces, Storyboard18, Kolsquare and MediaPost's "TikTok
+  Takes Clearer Stance Against AI Misinformation" came up in this run's search and were not read; the helpers fetch only
+  URLs that appear in the same run's search results). [TikTok Community Guidelines, March 2023
+  copy](https://www.tiktok.com/community-guidelines/en/integrity-authenticity), [TikTok Transparency
+  Center](https://www.tiktok.com/transparency/en/supporting-responsible-transparent-ai-generated-content/), [TikTok
+  newsroom, Aug 15 2025](https://newsroom.tiktok.com/community-guidelines-update-newsroom), [TechCrunch, Aug 15
+  2025](https://techcrunch.com/2025/08/15/tiktoks-new-guidelines-add-subtle-changes-for-live-creators-ai-content-and-more/),
+  [TikTok newsroom, Sep 19 2023](https://newsroom.tiktok.com/en-us/new-labels-for-disclosing-ai-generated-content)
+
+- Spotify Wrapped 2026 still has no date from Spotify (this keeps the 19:07 entry's status and adds what two more pages
+  say). Official Charts (Carl Smith, Nov 30 2026): "Spotify has not yet announced an official release date"; Wednesday
+  Dec 2 is "our prediction rather than a date confirmed by Spotify", from past years; the 2026 features and the
+  listening cut-off are unconfirmed (2025's ran to mid-November); artists were invited to record videos of under 30
+  seconds with a deadline of "Friday November 6 2026", and "more than 70,000 artists" sent one for last year's Wrapped;
+  the 2025 eligibility rule was at least 30 songs streamed for more than 30 seconds each, from at least five artists
+  (2026 unconfirmed). Techloy's brief (Nov 10 2026) says Wrapped "is set to launch on December 2" as fact, but its
+  footer says it was "written with AI from the headlines and excerpts published by the outlets above", it names no
+  source, and it is a repeat of the same guess. Ours: unchanged, expect Wrapped and Recap cards in the feeds Dec 2-5;
+  our own recap stays on Dec 28-31. [Official
+  Charts](https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/),
+  [Techloy](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/)
+
+- OpusClip's "11 Editing Aesthetics Dominating Short-Form in 2026" (posted May 12 2026, "Updated" Oct 26 2026, by Jake
+  Geller; a marketing blog that names no source for any number). It is the one list in these notes that gives cut rates.
+  "Vox / video essay" (the closest to our v4 look) is an "information-dense edit with lower-thirds, maps, archival
+  footage and a calm voiceover" for "explaining a system, a history, a phenomenon", with "Charts and maps every 8-10
+  seconds" (v4's rule is a change every 2-4 seconds, so we are two to three times busier than this style); "brainrot
+  stack" cuts "every 0.6-0.8 seconds"; "greenscreen explain" swaps its visual "every 4-6 seconds"; "documentary realism"
+  is one grade, slow zooms and minimal text; hands-only ASMR (no face, no voice) and an audio-reactive looping style are
+  the others. Nothing on AI voices; science and education are not addressed. Use: a pacing comparison only.
+  [OpusClip](https://www.opus.pro/blog/editing-aesthetics-dominating-short-form-2026)
+
+- Nothing new dated Dec 1-2 for the rest of the list. Searches for Instagram, YouTube Shorts and TikTok creator news
+  returned pages already here or from 2025 and earlier in 2026 (TikTok World 2026's ad tools, Made on YouTube 2026, the
+  Instagram 90-minute test); "social media trends December 2026" returned only the 2026 yearly lists (Adobe Express,
+  Hootsuite, Metricool, Edgar); Pinterest Predicts 2027 is still not live (only the 2026 report came back); Google's
+  Year in Search 2026: the one page that might be it (Windows Report, "A Quick Look At Google's Year in Search 2026")
+  failed with client_error, so nothing is known about its date, and the other results are the 2025 edition (Dec 4 2025);
+  YouTube's Recap top-fan badge (the 19:07 gap): a search for YouTube's creator-side post returned only 2025 Recap
+  pages, so the badge is still only in two news pages; Higgsfield: the December search returned only the pages listed
+  above.
+
+Free sources (new only)
+
+- Nothing new. The extended search for free video and picture tools launched this week returned only "best free AI video
+  generator 2026" lists and Wikipedia's Kling AI and Google AI Studio pages, none dated Nov 30 to Dec 2 and all from
+  sites already here (Fello AI's list is the one unread). No new launch is dated this week (the 19:07 entry found the
+  same).
+
+Everyday builds with sourced engineering (new: four of the eight topics that were still at zero in ideas.md, LINEUP.md
+and episodes.yml at the 19:07 PT grep; re-grepped at 19:49 PT: all eight were still at zero, and Unicode, encryption,
+the spirit level and the smart speaker still are). Facts are from the pages named, as a helper read them; "Ours,
+untested" marks our own break and fix ideas, not facts. People are named only where a page does; no script line needs a
+face.
+
+- QWERTY (Wikipedia "QWERTY": the first 39,955 of 54,832 characters word for word, the rest a summary the helper judged
+  unreliable [U] and did not use; Smithsonian Magazine, "Fact or Fiction? The Legend of the QWERTY Keyboard", whole,
+  about 10,700 characters, no date or byline in the extracted text; the Yasuoka paper itself was not read, so its
+  telegraph story is secondhand through the Smithsonian). Who and when: "devised and created in the early 1870s by
+  Christopher Latham Sholes"; "In October 1867, Sholes filed a patent application for his early writing machine he
+  developed with the assistance of his friends Carlos Glidden and Samuel W. Soulé"; "In 1873, Sholes's backer, James
+  Densmore, successfully sold the manufacturing rights" to E. Remington and Sons (Wikipedia says Remington sold it from
+  1874 [S]); "The layout became popular with the success of the Remington No. 2 of 1878" (Smithsonian [S]: QWERTY first
+  appears in US Patent 207,559, issued 1878; more than 100,000 Remington QWERTY machines by 1890; Teletype took it up in
+  1910). How it got its order: "The first model constructed by Sholes used a piano-like keyboard with two rows of
+  characters arranged alphabetically" (Smithsonian [S]: 28 keys at first, 43 by 1873); the second half of the alphabet
+  was reversed in Nov 1868 and a four-row layout with vowels on top came in April 1870 [S]; Remington's mechanics
+  finalised it in 1873 [S] and moved R to the period key's spot: "Supposedly, this change was made to let salesmen
+  impress customers by pecking out the brand name" (TYPE WRITER [S]), and "this is not formally substantiated";
+  "Vestiges of the original alphabetical layout remained in the 'home row' sequence DFGHJKL"; the 1878 patent had no 0
+  or 1, "omitted to simplify the design and reduce the manufacturing and maintenance costs" (typists used I and O [S]).
+  The jam story: "One popular but possibly invented (or even incorrect) explanation... is that it was designed to reduce
+  the likelihood of internal clashing of typebars"; Wikipedia: "Contrary to popular belief, the QWERTY layout was not
+  designed to slow the typist down"; a letter-pair study by Amos Densmore "was believed to have influenced" it, though
+  others call that "unfounded"; Smithsonian [S]: "er" is "the fourth most common letter pairing in the English
+  language", which undercuts the jam story, and a prototype once read "QWE.TY" before a last-minute change. The rival
+  story: Koichi and Motoko Yasuoka (Kyoto University, 2011) say it grew out of how the first typewriters were used, with
+  telegraph operators, early buyers, finding an alphabetical board confusing for taking Morse down: "Sometimes Morse
+  receivers in United States cannot determine whether Z or SE is applicable" and "We don't believe that Sholes had such
+  a nonsense intention" (both as quoted by the Smithsonian from the paper); Wikipedia says the groupings "evolved from
+  American Morse telegraph operators' feedback" (no dates). Dvorak and the rest: Dvorak and Colemak; "many of the
+  studies claiming improved typing speeds were severely methodologically flawed or deliberately biased, such as the
+  studies administered by August Dvorak himself" (tagged [citation needed] on the page); Liebowitz and Margolis:
+  "rigorous studies are inconclusive as to whether they actually offer any real benefits"; Blickensderfer's 1893 "Ideal"
+  home row DHIATENSOR "could compose" 70% of English words (the page's figure); "only the vowel letter A is on the home
+  row"; QWERTY "remains in widespread use as a de facto standard on computers, as of 2026"; the BlackBerry Pearl (2006)
+  and Nokia E55 (2009) used half-QWERTY keys; keys slant diagonally because of old mechanical linkages [S]; the
+  exclamation mark was once typed as apostrophe, backspace, period [S]. Not on the verbatim part: finger-travel figures
+  and the touchscreen story. Ours, untested: the cover question "Why is your keyboard in that strange order?"; break 1
+  an alphabetical board (easy to learn, but the busiest letters sit side by side and telegraph-style mix-ups happen),
+  break 2 the jam story (say it as "the popular story, and historians doubt it"), break 3 letters that sound alike in
+  Morse (Z against SE), break 4 no 0 and 1 (type I and O); the real thing: the top row that spells TYPEWRITER (the
+  salesmen's story, unproven); tag: the home row has one vowel. Also in this run's search results, not read: The Star
+  (Malaysia) QuickCheck of Oct 6 2026, Quartz ("modeled after the telegraph"), Gizmodo, Language Log and Hackaday on the
+  same question. [Wikipedia, QWERTY](https://en.wikipedia.org/wiki/QWERTY), [Smithsonian
+  Magazine](https://www.smithsonianmag.com/arts-culture/fact-of-fiction-the-legend-of-the-qwerty-keyboard-49863249/)
+
+- Step counters and "10,000 steps" (Wikipedia "Pedometer", whole, about 35,000 characters; Skeptic (UK), Elissar Gerges,
+  Dec 10 2025, whole; PubMed's abstract of the 2025 Lancet Public Health meta-analysis did not load, so its numbers
+  below are only the Wikipedia page's and the Skeptic piece's). History: Leonardo da Vinci "envisioned a mechanical
+  pedometer as a device with military applications"; a pedometer of about 1590 is in the Germanic National Museum,
+  Nuremberg; Leibniz (1685) described "an instrument which, when carried, automatically records the number of steps
+  taken by a pedestrian"; Abraham-Louis Perrelet of Switzerland made one in 1780, from a 1770 self-winding watch
+  mechanism [S]; "A mechanical pedometer obtained from France was introduced in the US by Thomas Jefferson", and "It is
+  not known if he modified the design". Japan [S]: in 1963 Iwao Ohya, head of a Tokyo clinic, told Juri Kato, an
+  engineer at the clockmaker Yamasa Tokei Keiki, that the answer was for everyone to walk 10,000 steps a day, and after
+  two years Kato made the "manpokei", the "ten-thousand step-meter" (Skeptic: a fitness boom before the 1964 Tokyo
+  Olympics, Yamasa released it in 1965, "Manpo-kei" means "10,000-step meter", and the figure "was chosen arbitrarily to
+  reflect an active lifestyle"); a Japan 10,000-step Walking Association had chapters in all 47 prefectures; Yasuji Kato
+  filed a US patent on 26 Feb 1980 (US 4,322,609, issued 30 Mar 1982); in 2015 Japan's health ministry also recommended
+  10,000, "this recommendation is not based on solid evidence". How it counts: "Early forms used a mechanical switch to
+  detect steps together with a simple counter", and shaking one you "hear a lead ball sliding back and forth" or a
+  pendulum hit stops [S]; "Today advanced step counters rely on MEMS inertial sensors and sophisticated software to
+  detect steps", on 1, 2 or 3 axes, with "more accurate detection of steps and fewer false positives"; distance is
+  "number of steps x step length"; the page gives no thresholds, filters or sensitivity figures. Errors: "The best
+  pedometers are accurate to within +/- 5% error" (Vincent and Sidman 2003; Ryan et al. 2006) [S]; "most step counters
+  falsely count steps when a user is driving a car" (Karabulut et al. 2005, European Journal of Applied Physiology
+  95(4):335-343) [S]; bending to tie shoes and road bumps also count [S]; best on flat ground at walking pace, clipped
+  upright at the belt [S]. The number: "this target originated in a marketing campaign by a manufacturer of pedometers"
+  (the page cites BBC Future, Hammond, 29 Jul 2019) [S], although the Japan story above has a clinic head suggesting the
+  figure to the clock company, so say "a 1960s Japanese pedometer campaign", not "a watch company made it up"; "most
+  health benefit can be obtained by around 7,000 steps per day" (Ding et al., Lancet Public Health 2025,
+  10(8):E668-E681, a systematic review and dose-response meta-analysis) [S]; the Skeptic piece, secondhand and with no
+  author or journal named for it: "A 2025 meta-analysis of 57 studies, encompassing over 160,000 adults", 7,000 steps
+  tied to "a 47% reduction in the risk of all-cause mortality" and 4,000-5,000 steps to "notable benefits over a
+  sedentary baseline of 2,000 steps" (it contradicts itself on whether 10,000 is reasonable: check the 47% and the 57
+  studies in the paper before a script uses them); 30 minutes of moderate walking is 3,000-4,000 steps (Tudor-Locke
+  2002) and "1000 steps in 10 minutes" counts as moderate (Marshall 2009) [S]; Bravata et al. (JAMA, 21 Nov 2007):
+  pedometer use "associated with significant increases in physical activity", with lower BMI and blood pressure [S].
+  Phones and wearables [S]: the Nike+iPod Sport Kit; the iPhone 5s's M7 coprocessor; Fitbit's default "10,000 steps and
+  10 flights of stairs"; the step counter added in Android 4.4; Nintendo's Pokewalker (2009), and a 3DS that pays one
+  Play Coin per hundred steps. Ours, untested: the cover question "Where does 10,000 steps come from?"; break 1 counting
+  by hand (the lead-ball switch), break 2 arm swings and bumps that are not steps (a MEMS sensor and a filter), break 3
+  car rides counted as steps (the page's own error), break 4 a goal nobody tested (the 7,000-step review); the real
+  thing: the 1965 manpo-kei and the Tokyo Olympics; tag: the watch that counts washing the dishes. [Wikipedia,
+  Pedometer](https://en.wikipedia.org/wiki/Pedometer),
+  [Skeptic](https://www.skeptic.org.uk/2025/12/is-the-10000-steps-goal-a-fitness-fact-or-merely-a-marketing-myth/)
+
+- A bar of soap (Wikipedia "Soap": the first 39,957 of 62,493 characters word for word; the helper judged the summary of
+  the tail unreliable and did not use it). Oldest: "The earliest recorded evidence of the production of soap-like
+  materials dates back to around 2800 BC in ancient Babylon"; "A formula for making a soap-like substance was written on
+  a Sumerian clay tablet around 2500 BC" (oil and wood ash, used on woolen clothing [S]); "The Ebers papyrus (Egypt,
+  1550 BC) indicates the ancient Egyptians used a soap-like product as a medicine" (animal fats or vegetable oils with
+  trona [S]); a recipe of Nabonidus (556-539 BC) "for washing the stones for the servant girls"; "The ancient Romans did
+  not use soap till at least the first century AD". Making: "The production of toilet soaps usually entails the
+  saponification of triglycerides"; "An alkaline solution (often lye) induces saponification"; "The glycerin is
+  sometimes left in the soap product as a softening agent"; "Sodium soaps prepared from sodium hydroxide (soda lye) are
+  firm" (potassium soaps are softer or liquid [S]); superfatting leaves extra fat so no lye is left [S]; the fats are
+  tallow, coconut, palm and olive oil, and olive-oil soap, "sometimes called Castile soap or Marseille soap, is reputed
+  for its particular mildness". Cleaning: "soap solubilizes particles and grime, that can then be separated from the
+  article being cleaned"; micelles are "tiny spheres formed from soap molecules with polar hydrophilic
+  (water-attracting) groups on the outside" "encasing a lipophilic (fat-attracting) pocket" (the grease sits inside,
+  shielded from the water [S]); "when lathered with a little water, soap kills microorganisms by disorganizing their
+  membrane lipid bilayer and denaturing their proteins" (the page gives no contact time); "It also emulsifies oils,
+  enabling them to be carried away by running water"; "When used in hard water, soap does not lather well, but forms
+  soap scum" (metal soaps [S]). History: Marseille, "by 1525, production was concentrated in at least two factories";
+  "In 1790, Nicolas Leblanc discovered how to make alkali from common salt"; England's soap tax was introduced in the
+  Restoration era (1665-1714) and "repealed in 1853", and until then soap was mostly a luxury [S]; liquid soap was first
+  patented in 1865 [S]; "A detergent similar to soap was manufactured in ancient China from the seeds of Gleditsia
+  sinensis". The page has no pH, no fat percentages with units and no soap-versus-detergent section; skip its Pears
+  advertising (a real person) and its brand names. Ours, untested: the cover question "Why does soap clean what water
+  cannot?"; break 1 water alone leaves the grease (oil and water do not mix), break 2 grease and water joined by one
+  molecule with two ends (the micelle), break 3 hard water leaves scum, break 4 lye left in the bar (superfatting); the
+  real thing: a lathered hand; tag: the bar that slips out of your hand. [Wikipedia,
+  Soap](https://en.wikipedia.org/wiki/Soap)
+
+- The hourglass (Wikipedia "Hourglass", about 25,800 characters, and "Marine sandglass", about 29,800, both whole;
+  neither page names a law of physics, Janssen or Hagen). Build: "It comprises two glass bulbs connected vertically by a
+  narrow neck"; the time depends on "the quantity and coarseness of the particulate matter and the neck width"; early
+  bulbs were separate and joined by "a cord wrapped at their union that was then coated in wax" [S]; "It was not until
+  1760 that both bulbs were blown together" (the marine page gives no date), to "keep moisture out of the bulbs and
+  regulate the pressure"; the sand was "powdered marble, tin/lead oxides, [or] pulverized, burnt eggshell" (marine page:
+  "finely ground eggshell, lead or tin chips"). Why it keeps time: "The rate of flow of the sand is independent of the
+  depth in the upper reservoir"; unlike a water clock it was "not affected by the motion of a ship", and the water clock
+  was "prone to get condensation inside it during temperature changes"; the page cites Mills, Day and Parkes (1996,
+  "Mechanics of the sandglass") and Balmer (1978/79) without their findings. Not on the pages and from our own
+  knowledge, so check before use: the usual explanation is that a column of sand rests its weight on the walls of the
+  glass, so the rate depends on the neck, not on how much sand is above it. Dates: water clocks in Babylon and Egypt "as
+  early as the 16th century BCE"; "no records of the hourglass existing in Europe prior to the Late Middle Ages" and the
+  1338 Lorenzetti fresco is the first documented European example [S]; the marine page calls that fresco "the earliest
+  firm evidence", puts the earliest certain sea reference at about 1345, "a receipt of Thomas de Stetesham" for twelve
+  glasses [S], and lists a 1380 inventory of Charles V of France with "ung grant orloge de mer" [S]; sandglasses served
+  at sea for about five hundred years [S]. At sea [S]: a half-hour glass, and "Eight glasses (four hours) defined a
+  'watch'", a glass turned and a bell struck for each; a 30-second glass used "along with the chip log" from the 16th
+  century, the sailor on it calling "mark!" and the page's example "Five knots and four fathoms!" (speed times time gave
+  distance); Magellan's inventory held "18 hourglasses from Barcelona" (the two pages disagree on which Charles
+  authorised the voyage: leave the king out); a French galley manual of 1547-1550 required four sand glasses [S]; an
+  error of "just four minutes" equals one degree of longitude [S], and Harrison's 1761 chronometer was "accurate within
+  five seconds" on the England-Jamaica voyage. What limits it: "the uniformity in fineness of the sand, the inner
+  diameter of the connecting tube, and design aspects allowing wear", plus humidity, tilt and a ship's motion [S];
+  clumping is not mentioned. Ours, untested: the cover question "Why does an hourglass never slow down?"; break 1 a
+  water clock (condensation, a rolling ship), break 2 sand that clumps in damp air (the sealed one-piece glass of 1760),
+  break 3 a tilted glass on a moving deck, break 4 four minutes of error is a degree of longitude (a chronometer fixes
+  it); the real thing: the chip log and its 30-second glass; tag: the egg timer that is always two minutes slow.
+  [Wikipedia, Hourglass](https://en.wikipedia.org/wiki/Hourglass), [Marine
+  sandglass](https://en.wikipedia.org/wiki/Marine_hourglass)
+
+Gaps for the next run: the live 2025 H2 TikTok Community Guidelines section on AI-generated content (blocked for the
+helpers; look for a news or marketer page that quotes it, from a search of the same run); the Lancet Public Health
+abstract of the 2025 steps meta-analysis (PubMed returned a stub: EurekAlert's news release, ScienceDaily, Epocrates,
+CBS News, Newsweek and the JAMA Network page came up in this run's search and were not read) and the Yasuoka paper (the
+Kyoto PDF returned a landing page; Quartz, Hackaday, Language Log and a wi101.wisc.edu page came up and were not read);
+Wikipedia's "Janssen effect", "Granular material", "Gotthilf Hagen" and "Saponification" for the physics and chemistry
+the soap and hourglass entries lean on; still at zero in ideas.md, LINEUP.md and episodes.yml (grep 19:49 PT): Unicode,
+encryption, the spirit level, the smart speaker; Pinterest Predicts 2027, Year in Search 2026, Year on TikTok 2026 and a
+Spotify date are still not live or not confirmed.
