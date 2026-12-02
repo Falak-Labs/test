@@ -1,0 +1,40 @@
+episode: 134
+date: 2026-12-03
+video:
+  en: media/ep134-dubaifountain-en.mp4
+  ar: media/ep134-dubaifountain-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-04T00:00:00Z"    # 16:00 PT Thu Dec 3, after 133 (133's line 10 promises it)
+  title: "How Does the Dubai Fountain Dance? ⛲"
+  text: |
+    A fountain in Dubai can shoot water higher than a thirty-floor tower. ⛲
+    Strong pressure squeezes the water through a narrow nozzle, so it leaves fast and flies up. A computer switches each jet on and off to the beat, so the water dances to the music. Some jets sit on robots that turn them side to side, so the water sweeps and sways. Thousands of lights and color projectors light the water, so every jet glows. The lake is 275 meters long, and more than eighty thousand liters of water hang in the air at once.
+    Tag the friend who films every fountain show 👇
+  next: "an airplane wing that bends ✈️"
+  seo: "How does the Dubai Fountain work? The Dubai Fountain can shoot water higher than a thirty-floor tower. Strong pressure squeezes the water through narrow nozzles, so it leaves fast and flies up. Jets line the lake, and a computer switches each one on and off to the beat of the music. Some jets sit on robots that turn them side to side, so the water sweeps and sways. Thousands of lights and color projectors light the water at night, so every jet glows. The lake is 275 meters (about 900 feet) long, and more than 80,000 liters (over 21,000 gallons) of water hang in the air at once."
+  tags:
+    tiktok: "#dubaifountain #dubai #engineering #howitworks #learnontiktok"
+    instagram: "#dubaifountain #dubai #engineering #fountain #howitworks"
+    youtube: "#dubaifountain #dubai #engineering"
+ar:
+  at:
+    default: "2026-12-03T20:00:00Z"    # Instagram 12:00 PT Thu Dec 3 = 23:00 Riyadh, after 133 (09:00 PT; on hold, see above)
+    tiktok: "2026-12-03T23:30:00Z"     # 15:30 PT: 3 h after 133's Arabic TikTok (12:30 PT; on hold, see above)
+  title: "كيف ترقص نافورة دبي؟ ⛲"
+  text: |
+    نافورة في دبي ترمي الموية أعلى من برج ثلاثين دور! ⛲
+    ضغط قوي يدفع الموية في فوهة ضيقة، عشان كذا تطلع بسرعة وتطير لفوق. وكمبيوتر يشغّل كل فوهة ويطفيها مع الموسيقى، فالموية ترقص. وبعض الفوهات فوق روبوتات تحركها يمين ويسار، عشان كذا الموية تتمايل. وآلاف الأضواء الملونة تنوّر الموية، فيلمع كل شي. طول البحيرة ميتين وخمسة وسبعين متر، وفي الهوا أكثر من ثمانين ألف لتر موية.
+    منشن صاحبك اللي يصوّر كل عرض نافورة 👇
+  next: "جناح طيارة ينحني ✈️"
+  seo: "كيف ترقص نافورة دبي؟ تستطيع نافورة دبي رمي الماء أعلى من برج من ثلاثين طابقًا. يدفع ضغط قوي الماء عبر فوهات ضيقة فيخرج بسرعة ويرتفع إلى الأعلى. وتصطف الفوهات على طول البحيرة، ويشغّل حاسوب كل فوهة ويطفئها مع إيقاع الموسيقى. وبعض الفوهات مثبتة على روبوتات تحرّكها يمينًا ويسارًا فيتمايل الماء. وتضيء آلاف الأضواء الملونة الماء فيلمع كل شيء. وطول البحيرة ٢٧٥ مترًا، ويبقى في الهواء أكثر من ثمانين ألف لتر من الماء في اللحظة نفسها."
+  tags:
+    tiktok: "#نافورة_دبي #دبي #هندسة #كيف_يعمل #معلومات"
+    instagram: "#نافورة_دبي #دبي #هندسة #نوافير #معلومات"
+    youtube: "#نافورة_دبي #دبي #هندسة"

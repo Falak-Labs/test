@@ -1,0 +1,40 @@
+episode: 135
+date: 2026-12-03
+video:
+  en: media/ep135-wingbend-en.mp4
+  ar: media/ep135-wingbend-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-04T02:30:00Z"    # 18:30 PT Thu Dec 3, after 134 (134's line 10 promises it)
+  title: "Why Does an Airplane Wing Bend? ✈️"
+  text: |
+    Engineers bent an airplane wing up as high as a two-story house, and then it snapped. ✈️
+    A wing works like a spring. It soaks up a gust and springs back, so your seat feels less of the bump. A wing must hold one and a half times the worst load it will meet, for three seconds. Nobody can fly into a storm that bad, so engineers bend a real wing in a giant rig until it breaks, and a computer predicts the answer first. In 2006 a giant airliner's test wing broke within three percent of the target. That wing rose 7.4 meters and broke at almost one and a half times the worst load.
+    Tag the friend who grips the armrest on a bumpy flight 👇
+  next: "a tube that puts stripes in toothpaste 🪥"
+  seo: "Why does an airplane wing bend? A wing works like a spring: it soaks up a gust and springs back, so your seat feels less of the bump. A wing must hold one and a half times the worst load it will meet, for three seconds. Nobody can fly into a storm that bad, so engineers bend a real wing in a giant rig until it breaks, and a computer predicts the answer first. In 2006 a giant airliner's test wing broke within three percent of the target. That wing rose 7.4 meters (about 24 feet) and broke at almost one and a half times the worst load."
+  tags:
+    tiktok: "#airplane #aviation #engineering #howitworks #learnontiktok"
+    instagram: "#airplane #aviation #engineering #physics #howitworks"
+    youtube: "#airplane #aviation #engineering"
+ar:
+  at:
+    default: "2026-12-03T23:00:00Z"    # Instagram 15:00 PT Thu Dec 3 = 02:00 Riyadh Dec 4, after 134 (12:00 PT; on hold, see above)
+    tiktok: "2026-12-04T02:30:00Z"     # 18:30 PT: 3 h after 134's Arabic TikTok (15:30 PT; on hold, see above)
+  title: "ليش جناح الطيارة ينحني؟ ✈️"
+  text: |
+    المهندسين ثنّوا جناح طيارة لفوق بارتفاع بيت من دورين، وبعدين انكسر! ✈️
+    الجناح مثل الزنبرك، يمتص الهزة ويرجع، عشان كذا مقعدك يحس بهزة أقل. ولازم يتحمل مرة ونص من أكبر حمل ممكن، لمدة ثلاث ثواني. وما أحد يقدر يطير في عاصفة قوية كذا، فيثنون جناح حقيقي في جهاز ضخم لحد ما ينكسر، والكمبيوتر يتوقع النتيجة قبل. وفي ألفين وستة انكسر جناح الاختبار بفرق ثلاثة في المية عن الهدف. ارتفع الجناح سبعة أمتار وأربعين سنتي، وانكسر قريب من مرة ونص من أكبر حمل.
+    منشن صاحبك اللي يمسك الكرسي لما تهتز الطيارة 👇
+  next: "معجون أسنان بخطوط 🪥"
+  seo: "لماذا ينحني جناح الطائرة؟ يعمل الجناح مثل الزنبرك: يمتص الهزة ثم يعود إلى شكله، فيشعر الراكب بهزة أقل في مقعده. ويجب أن يتحمل الجناح مرة ونصف من أكبر حمل متوقع لمدة ثلاث ثوانٍ. ولأن أحدًا لا يستطيع الطيران في عاصفة بهذه القوة، يثني المهندسون جناحًا حقيقيًا في جهاز ضخم حتى ينكسر، ويتوقع الحاسوب النتيجة قبل ذلك. وفي عام ٢٠٠٦ انكسر جناح اختبار لطائرة ركاب عملاقة بفارق ثلاثة بالمئة عن الهدف. وارتفع ذلك الجناح ٧٫٤ أمتار وانكسر عند نحو مرة ونصف من أكبر حمل."
+  tags:
+    tiktok: "#جناح_الطائرة #طيران #هندسة #كيف_يعمل #معلومات"
+    instagram: "#جناح_الطائرة #طيران #هندسة #فيزياء #معلومات"
+    youtube: "#جناح_الطائرة #طيران #هندسة"

@@ -1,0 +1,40 @@
+episode: 133
+date: 2026-12-03
+video:
+  en: media/ep133-parachute-en.mp4
+  ar: media/ep133-parachute-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-03T21:30:00Z"    # 13:30 PT Thu Dec 3, after 132 (132's line 10 promises it)
+  title: "Why Does a Parachute Have a Hole in the Top? 🪂"
+  text: |
+    A parachute has a hole in the top, and it is there on purpose. 🪂
+    Trapped air spills out one edge, then the other, so the parachute swings. A hole lets the air out the top, so it stays steady. The hole stays small, about half a meter across on cloth over ten meters wide, so the jumper does not fall faster. It also lets some air out when the cloth first opens, so the jolt is softer. A jumper comes down six or seven meters a second, like jumping off a wall as high as a door. Leonardo drew a pyramid parachute over 500 years ago.
+    Tag the friend who would jump out of a plane 👇
+  next: "a fountain that dances to music ⛲"
+  seo: "Why does a parachute have a hole in the top? The hole is there on purpose. Trapped air spills out one edge, then the other, so the parachute swings. A hole lets the air out the top, so it stays steady. The hole stays small, about half a meter (20 inches) across on cloth over ten meters (33 feet) wide, so the jumper does not fall faster. It also lets some air out when the parachute first opens, so the jolt is softer. A jumper comes down six or seven meters a second (about 20 to 23 feet a second), like jumping off a wall as high as a door. Leonardo drew a pyramid parachute over 500 years ago. In 2000 a man floated down in a copy, then landed under a modern one."
+  tags:
+    tiktok: "#parachute #engineering #physics #howitworks #learnontiktok"
+    instagram: "#parachute #skydiving #engineering #physics #howitworks"
+    youtube: "#parachute #skydiving #engineering"
+ar:
+  at:
+    default: "2026-12-03T17:00:00Z"    # Instagram 09:00 PT Thu Dec 3 = 20:00 Riyadh, after 132 (06:00 PT; on hold, see above)
+    tiktok: "2026-12-03T20:30:00Z"     # 12:30 PT: 6 h after 132's Arabic TikTok (06:30 PT; on hold, see above)
+  title: "ليش الباراشوت فيه فتحة فوق؟ 🪂"
+  text: |
+    الباراشوت فيه فتحة فوق، وهي مقصودة! 🪂
+    الهواء المحبوس يطلع من طرف وبعدين من الثاني، فيتمايل الباراشوت. والفتحة تطلّعه من فوق، فيثبت. وتبقى الفتحة صغيرة، نص متر في قماش عرضه أكثر من عشرة أمتار، عشان ما ينزل القافز أسرع. وأول ما ينفتح القماش، تطلّع الفتحة شوي من الهواء، فالضربة أخف. وتنزل ستة أو سبعة أمتار في الثانية، مثل القفز من سور بطول الباب. ورسم ليوناردو باراشوت هرمي قبل أكثر من خمس مية سنة.
+    منشن صاحبك اللي يقفز من الطيارة 👇
+  next: "نافورة ترقص مع الموسيقى ⛲"
+  seo: "لماذا يوجد في أعلى الباراشوت فتحة؟ هي موجودة عن قصد. فالهواء المحبوس يخرج من طرف ثم من الطرف الآخر فيتمايل الباراشوت، والفتحة تُخرجه من الأعلى فيثبت. وتبقى الفتحة صغيرة، نحو نصف متر في قماش عرضه أكثر من عشرة أمتار، حتى لا ينزل القافز أسرع. وحين ينفتح الباراشوت تُخرج الفتحة شيئًا من الهواء فتصبح الضربة أخف. وينزل القافز بسرعة ستة أو سبعة أمتار في الثانية، كالقفز من جدار بارتفاع باب. ورسم ليوناردو باراشوتًا هرميًا قبل أكثر من خمسمئة سنة، وفي سنة ٢٠٠٠ نزل رجل بنسخة منه ثم هبط بباراشوت حديث."
+  tags:
+    tiktok: "#الباراشوت #هندسة #فيزياء #كيف_يعمل #معلومات"
+    instagram: "#الباراشوت #القفز_المظلي #هندسة #فيزياء #معلومات"
+    youtube: "#الباراشوت #هندسة #فيزياء"
