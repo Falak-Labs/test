@@ -605,7 +605,7 @@
    "line": 9,
    "start": 35.078,
    "end": 40.081,
-   "text": "Thousands of lights and colour projectors light the water, so every jet glows.",
+   "text": "Thousands of lights and color projectors light the water, so every jet glows.",
    "words": [
     {
      "w": "Thousands",
@@ -628,7 +628,7 @@
      "end": 36.188
     },
     {
-     "w": "colour",
+     "w": "color",
      "start": 36.348,
      "end": 36.508
     },
@@ -849,7 +849,7 @@
    "line": 12,
    "start": 51.945,
    "end": 58.767,
-   "text": "The lake is 275 metres long. More than eighty thousand litres of water hang in the air at once.",
+   "text": "The lake is 275 meters long. More than eighty thousand liters of water hang in the air at once.",
    "words": [
     {
      "w": "The",
@@ -872,7 +872,7 @@
      "end": 53.838
     },
     {
-     "w": "metres",
+     "w": "meters",
      "start": 53.919,
      "end": 54.239
     },
@@ -902,7 +902,7 @@
      "end": 56.179
     },
     {
-     "w": "litres",
+     "w": "liters",
      "start": 56.258,
      "end": 56.499
     },

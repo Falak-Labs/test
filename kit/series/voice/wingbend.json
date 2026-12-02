@@ -11,7 +11,7 @@
    "line": 1,
    "start": 0.0,
    "end": 4.122,
-   "text": "Engineers bent an airplane wing up as high as a two-storey house.",
+   "text": "Engineers bent an airplane wing up as high as a two-story house.",
    "words": [
     {
      "w": "Engineers",
@@ -64,7 +64,7 @@
      "end": 2.8
     },
     {
-     "w": "two-storey",
+     "w": "two-story",
      "start": 2.88,
      "end": 3.44
     },
@@ -909,7 +909,7 @@
    "line": 12,
    "start": 54.175,
    "end": 59.978,
-   "text": "That wing rose 7.4 metres. It broke at almost one and a half times the worst load.",
+   "text": "That wing rose 7.4 meters. It broke at almost one and a half times the worst load.",
    "words": [
     {
      "w": "That",
@@ -932,7 +932,7 @@
      "end": 55.935
     },
     {
-     "w": "metres.",
+     "w": "meters.",
      "start": 56.095,
      "end": 56.835
     },

@@ -135,3 +135,6 @@ episodes:
   - {slug: ep130-halo, kit: halo, look: 2}
   - {slug: ep131-velcro, kit: velcro, look: 2}
   - {slug: ep132-manhole, kit: manhole, look: 2}
+  - {slug: ep133-parachute, kit: parachute, look: 2}
+  - {slug: ep134-dubaifountain, kit: dubaifountain, look: 2}
+  - {slug: ep135-wingbend, kit: wingbend, look: 2}
