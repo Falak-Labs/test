@@ -230,6 +230,19 @@
 #    but names no laureate. They opened fine when the address came verbatim from a WebSearch result: the nobelprize.org announcement and ceremony pages, icecube.wisc.edu,
 #    news.wisc.edu, arxiv.org/pdf, livescience.com, Wikipedia (search with allowed_domains first), dreamina.capcut.com, izzedo.chat, opus.pro. Year in Search 2026 and
 #    Pinterest Predicts 2027 are still not live (searched about 06:50 PT). No video job, no stills, no new pair (point 3).
+# 25) Dec 2 08:00 entry (run 201, first pass): ten everyday builds went into ideas.md, all at zero as builds in the repo (grep 07:49 to 07:52 PT, ideas.md, LINEUP.md,
+#    episodes.yml, queue.yml and the file names): the 30 percent chance of rain (NOAA: "a measurable amount of liquid precipitation" at "any given point", 0.01 inch,
+#    12 hours, "NOT a percentage of coverage"; the "confidence times area" formula is on none of the three pages read, so do not script it as NWS's words), the safety
+#    razor and the Gillette giveaway myth (the model page: "Gillette did not in fact follow this model"; 51 razors and 168 blades in 1903), Gore-Tex (1969 stretch,
+#    800 percent, 70 percent air, 9 billion pores per square inch, 1/20,000 of a droplet), the puffer jacket and fill power, aluminium foil's two sides, the drip
+#    coffee maker (Wikipedia says "thermosiphon"; no page says "bubble pump"), the diaper polymer (300 times in distilled water, about 50 in 0.9% saline), the candy cane
+#    (Keller patent Oct 18 1960 on one page, 1957 on the other), toilet paper (why it falls apart wet is on no page read) and the jump start (the clamp order is on no
+#    page read: script no steps). Quote check: after the reports came in, a SendMessage of "check these quoted strings" to each finished page-reader agent (they stay
+#    addressable and still hold the page text) re-checked 125 strings with no re-fetch: no wording error, eight trailing-period fixes. Use that for the next entry:
+#    it is much cheaper than a second set of readers. The shell cannot reach Wikipedia or weather.gov at all (curl answers proxy 403), so only the readers can read a
+#    page. The AAA jump-start page came back as navigation text plus a summary only (do not retry it). Searches for Higgsfield offers, short-form trends, Year in
+#    Search 2026 and Pinterest Predicts 2027 found nothing new (both still not live); Google's Holiday 100 gift list and Black Friday trends pages are new leads (second
+#    pass). No video job, no stills, no new pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:

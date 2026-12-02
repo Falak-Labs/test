@@ -20301,3 +20301,176 @@ Open after this pass
 - IceCube: how a string is lowered into its hole and how long the water takes to refreeze (no page read), the Nobel lecture date (nobelprize.org/ceremonies/nobel-week-2026/ answers client_error: do not retry), the
   laureate's share (no page prints one), how many new strings the Upgrade has (five or six). Zero list unchanged (this run built no everyday item): the 17 names and the six winter
   and sewer names at the end of the 06:06 entry.
+
+## 2026-12-02 08:00 PT (hourly runner, cloud run, 201st without Chrome; ten everyday builds that were at zero as builds: chance of rain, the safety razor, Gore-Tex, the puffer jacket, aluminium foil, the drip coffee maker, the diaper polymer, the candy cane, toilet paper, the jump start)
+Method: 17 web searches (all standard mode), then 9 page-reader reports on 29 addresses (28 gave text; the AAA jump-start page gave only navigation text plus a summary that the reader did not use; Wikipedia's Toilet paper
+page came back as its first 39,949 of 57,479 characters word for word and the rest as a summary [S] that was not used, and the NOAA glossary as 39,933 of 54,001; every other page came back whole). Quotes are the pages' words as the readers copied them (125
+characters or fewer each); a second check of every quote against the pages was made by the same readers before saving (see the end of this entry for what it changed). Grepped first (07:49 to 07:52 PT; ideas.md,
+LINEUP.md, episodes.yml, queue.yml and the kit/episodes, kit/series and posts file names; the earlier hits were only passing lines): chance of rain / probability of precipitation (one barometer line), aluminium foil (0),
+toilet paper (0), candy cane (0), down jacket / puffer / goose down (0), Gore-Tex (0), jumper cables / jump start (0), drip coffee maker (two plug-amp lines only), diaper / superabsorbent / polyacrylate (0), Gillette /
+safety razor (one passing line in a bottling build). All ten fit the owner's Nov 29 TOPICS rule (a normal person uses it every week; the cover title is the question a viewer asks). Shape of every entry below: the pages'
+words, the lines to avoid, the gap, then one untested hook (English hook rule: 18 words or fewer; check with kit/tools/check_hook.py after the script exists).
+
+1. "What does a 30 percent chance of rain mean?" (probability of precipitation; weekly, everyone; the best fit of the ten)
+   Pages: Wikipedia, Probability of precipitation (10,009 characters, whole); NWS Atlanta FAQ "What is the Meaning of PoP" (16,317, whole); NOAA JetStream weather glossary, P (39,933 of 54,001 verbatim; the PoP entry is in the
+   verbatim part, and the reader's summary of the rest wrongly said the page has no PoP entry: ignore that summary).
+   - NOAA: "the likelihood of occurrence (expressed as a percent) of a measurable amount of liquid precipitation", "at any given point in the forecast area"; "Normally, the period of time is 12 hours, unless specified otherwise."
+     NWS Atlanta: "the probability that the forecast grid/point in question will receive at least 0.01" of rain." Wikipedia: measurable is "0.01 inches (0.25 mm)" and "Forecasts commonly use PoP defined over 12-hour periods (PoP12)."
+   - What it is not (NOAA): "It is NOT a percentage of coverage of precipitation for any time period." and PoP "is NOT an indicator of percentage of time precipitation will occur."
+   - Wikipedia: "Probability of precipitation may be widely misunderstood by the general public." (it cites Joslyn, Nadav-Greenberg and Nichols, 2009, and describes no finding); the UK Met Office moved from words to
+     percentages in November 2011 (Wikipedia). The NWS Atlanta page's own worked example is 40 percent, not 30.
+   - Pages disagree: Wikipedia's NWS line reads "in a single spot, averaged over the forecast area" (an area average) while the NWS Atlanta page says "forecast grid/point" and NOAA "any given point"; other countries use other thresholds (Environment Canada 0.2 mm, the Met Office 0.1 mm,
+     The Weather Channel counts less than 0.01 inch, all Wikipedia). NOT on any page: the "confidence times area" formula that many explainers print (do not script it as "NWS says"), the year PoP began, any worked 30 percent example.
+   - Ours (untested): hook "If you say there is a 30 percent chance of rain, congrats, you just built a forecast." (17 words); break "Most people hear 30 percent of the day, or 30 percent of the town"; fix "NOAA: the chance that any
+     one spot gets at least a hundredth of an inch in 12 hours"; tag "an umbrella on the one dry day".
+   [Wikipedia, Probability of precipitation](https://en.wikipedia.org/wiki/Probability_of_precipitation), [NWS Atlanta, What is the Meaning of PoP](https://www.weather.gov/ffc/pop),
+   [NOAA JetStream, weather glossary P](https://www.noaa.gov/jetstream/appendix/weather-glossary-p)
+
+2. The safety razor, and "did Gillette really give the razor away?" (weekly; the money angle)
+   Pages: Wikipedia, Safety razor (32,109 characters), King C. Gillette (28,695), Razor-and-blades model (21,323), all whole.
+   - Before: Perret "added a protective guard to a regular straight razor" (about 1762); "users of safety razors still needed to strop and hone the edges of their blades." The guard is "a protective device positioned between the
+     edge of the blade and the skin."
+   - Gillette: "Gillette's razor used a disposable blade with two sharpened edges."; "submitted a patent application in 1901 and was granted in 1904." (US 775,134; the two pages print the issue date as 1 November and as
+     November 15, 1904: say "1904"). "Production began in 1903, when he sold a total of 51 razors and 168 blades." Year two: "90,884 razors and 123,648 blades." "Gillette's razor retailed for a substantial $5."
+   - The myth, from the model page: "Gillette did not in fact follow this model, nor did it invent the razor-and-blades model" (the sentence goes on, "although it did pioneer...") and "it was his competitors who invented the razors-and-blades model." (neither page names the
+     competitor; the Gillette page contradicts itself in two places: use only its "erroneously credited" line). World War I: "delivering a total of 3.5 million razors and 32 million blades for them." (Safety razor page; the
+     Gillette page gives no numbers). Stainless: Wilkinson Sword sold it in 1962 and the page adds that Gillette "held a patent on stainless blades but had not acted on it"
+   - NOT on any page: the 1895 date for the idea, a blade price of 5 cents, any statement that Gillette gave razors away. Kept out: his social ideas and every brand ad.
+   - Ours (untested): hook "If you shave with a blade you can throw away, congrats, you just built the safety razor." (17 words); fix "a guard between blade and skin (1762)"; fix "a thin steel blade you throw away (patent 1904)"; reveal "51
+     razors and 168 blades in 1903, 90,884 razors and 123,648 blades the next year"; tag "the giveaway story is a myth: the razor cost five dollars".
+   [Wikipedia, Safety razor](https://en.wikipedia.org/wiki/Safety_razor), [Wikipedia, King C. Gillette](https://en.wikipedia.org/wiki/King_C._Gillette),
+   [Wikipedia, Razor-and-blades model](https://en.wikipedia.org/wiki/Razor-and-blades_model)
+
+3. Gore-Tex: "How can a jacket stop rain but let your sweat out?" (rain and winter; one clear lesson)
+   Pages: Wikipedia, Gore-Tex (35,828 characters), Robert W. Gore (28,231), Waterproof fabric (10,679; the address is /wiki/Waterproof_clothing), all whole.
+   - "It is composed of expanded PTFE (ePTFE)"; "In 1969, Robert (Bob) Gore stretched heated rods of polytetrafluoroethylene (PTFE)"; "Instead of slowly stretching the heated material, he applied a sudden, accelerating yank.";
+     "The solid PTFE unexpectedly stretched about 800%, forming a microporous structure that was about 70% air." (the same words on both Gore pages). No page gives the temperature or speed of the 1969 stretch.
+   - Pores: "This membrane had about 9 billion pores per square inch (around 1.4 billion pores per square centimeter)."; "Each pore is approximately 1/20,000 the size of a water droplet, making it impenetrable to liquid water";
+     "The holes are large enough to allow body heat and water vapour to escape, but small enough to deflect water drops." NOT on any page: "times larger than a water vapour molecule", surface tension, dirt or oil as a limit.
+   - Dates: "A patent application for expanded PTFE was filed on May 21, 1970"; "The manufacturing process was patented in 1972."; US 3,953,566 "valid from 1976-04-27 to 1993-04-27"; "The first report of using Gore-Tex to make
+     waterproof, breathable garments appeared in a market report, April 13, 1972." First sales: "The first commercial sales of Gore-Tex were made in 1976 when Early Winters, Ltd., began making and selling Gore-Tex tents." (Robert W. Gore page); the Gore-Tex page says Marmot "became one of the first adopters of Gore-Tex in their products, starting with a waterproof sleeping bag" in 1976 and does not call it the first sale: say "1976" only.
+   - Limits: "Without the DWR, the Gore-Tex layer would become soaked, thus preventing any breathability"; seams are taped; wet-out is when "the outer protective layer becomes saturated and prevents the movement of water
+     vapor." PFAS, in the page's words: "the core technology will continue to be based on PTFE, which is a PFAS compound." and "From 2024 onwards, the company is replacing ePTFE membrane with an expanded polyethylene" (the
+     page's banner says 2022). Lines to avoid: the Waterproof fabric page's millimetre tests (several [citation needed]); who co-invented it (the two Gore pages disagree on Wilbert L. Gore's part).
+   - Ours (untested): hook "If you make a jacket with nine billion tiny holes, congrats, you just built Gore-Tex." (15 words); break "A plastic jacket keeps rain out and your sweat in"; fix "stretch hot PTFE with one fast yank:
+     800 percent, 70 percent air"; fix "pores 1/20,000 of a raindrop, wide enough for vapour"; break "oil and wet-out clog it, so a water-repellent coat sits on top".
+   [Wikipedia, Gore-Tex](https://en.wikipedia.org/wiki/Gore-Tex), [Wikipedia, Robert W. Gore](https://en.wikipedia.org/wiki/Robert_W._Gore),
+   [Wikipedia, Waterproof fabric](https://en.wikipedia.org/wiki/Waterproof_clothing)
+
+4. The puffer jacket and "800 fill" (winter; weekly)
+   Pages: Wikipedia, Down jacket (9,946 characters), Fill power (6,945), Down feather (33,254), all whole.
+   - Why it warms: "Air pockets created by the bulk of the feathers allow for the retention of warm air."; "Down (or any insulation) provides warmth by trapping a layer of air that separates the cold side from the warm side."
+     and "This thickness is often called "loft."" Fill power is "expressed in cubic inches per ounce." and "one ounce of 700 fill-power down will fill 700 cubic inches."
+   - The test (Down feather): "an ounce of down is placed into a graduated cylinder, and a small weight is dropped in on top of it"; "the volume below the weight indicates the fill power." Fill power page: a 30 g sample (US norm,
+     cylinder 288 mm) or 20 g (the EN norm, 289 mm), with a "weighted piston": the pages differ on the sample, so a script says "about an ounce".
+   - How warm: "800–900 in3/oz (460–520 cm3/g) fill is used for very lightweight and/or very cold-weather gear."; "The higher the fill number, the warmer the product is, given that the total mass remains the same." with the caveat
+     "Calculations based on fill power and loft are only approximate."
+   - Wet: "when it is wet, the thermal properties of down are virtually eliminated." (Down feather) while the jacket page says the down "loses its warmth until it dries again"; treatments: a water repellent "can withstand a light
+     drizzle of water for about an hour" and "hydrophobic" down.
+   - History: George Finch is "credited with first wearing a version of the down jacket in 1922"; Eddie Bauer's "skyliner": "Bauer was first to create, sell and patent his design in 1939." (the jacket page; other sources say
+     1936: use "Eddie Bauer, 1939 patent"). Source: "Some 70 percent of the world's supply comes from China, typically from birds killed for their meat." Kept out: the live-plucking dispute (the page's own numbers run from "less
+     than 1%" to "as much as 50–80%").
+   - Lines to avoid: "Eiderdown has the highest fill power, at 1200." and the 1980s Italian neon puffer line ([citation needed] on both). NOT on any page: why a boxed (baffled) jacket is warmer than a sewn-through one (the page only
+     says "'Box construction' baffles are warmer than 'sewn through' baffles."), the "no quills" point.
+   - Ours (untested): hook "If you trap warm air in a jacket of goose fluff, congrats, you just built a puffer." (17 words); break "Down in water: its warmth is "virtually eliminated""; fix "fluff traps still air: loft"; reveal "800 fill:
+     an ounce puffs up to 800 cubic inches"; tag "he nearly died of cold on a fishing trip and made one" (Bauer; the page says "almost died of hypothermia").
+   [Wikipedia, Down jacket](https://en.wikipedia.org/wiki/Down_jacket), [Wikipedia, Fill power](https://en.wikipedia.org/wiki/Fill_power), [Wikipedia, Down feather](https://en.wikipedia.org/wiki/Down_feather)
+
+5. Aluminium foil: "Why is one side shiny?" (weekly; a famous kitchen question)
+   Pages: Wikipedia, Aluminium foil (15,655 characters, whole); Tom's Guide, "Is there a 'right' side of aluminum foil to cook with?" (17,769, whole; it quotes no Reynolds advice, Reynolds appears only in a product listing).
+   - "for the final pass when producing thicknesses below 0.025 mm (1 mil), two sheets are rolled at the same time." "After the rollers, the two sheets are separated, which produces foil with one shiny side and one matte side."
+     Wikipedia: "The two sides in contact with each other are matte, and the exterior sides become shiny." Tom's Guide: "the side that meets with the roller ends up with a shiny finish and the other side that presses against
+     another layer ends up being dull."
+   - Thickness: "Standard household foil is typically 0.016 mm (0.63 mils) thick" and "heavy-duty household foil is typically 0.024 mm (0.94 mils)"; "heavy duty" means only thickness on these pages.
+   - History: "Tin was first replaced by aluminium in 1910" (the sentence goes on, "when the first aluminium foil rolling plant"); the first rolling plant was Dr. Lauber, Neher & Cie. at Emmishofen, Switzerland, and "In December 1907, Neher's sons, along with Dr. Lauber, had invented the endless rolling
+     process" (the sentence goes on). No single inventor is named.
+   - Non-stick: Wikipedia, "Foil may have a non-stick coating on only one side" (it cites a Reynolds FAQ PDF that is not on the page); Tom's Guide, "a coating is often applied to the dull side of the foil" with "check your specific
+     product for details on which side that is though." NOT on either page: a Reynolds statement of which side to use, or any cooking test. Search results list AOL and Yahoo pages titled "Reynolds Settles the Debate" (unread).
+   - Ours (untested): hook "If you roll two sheets of metal at once, congrats, you just built aluminium foil." (15 words); the lesson "the side that touched the roller is shiny, the side that touched the other sheet is dull"; do not
+     script "it cooks the same either way" until a Reynolds page is read.
+   [Wikipedia, Aluminium foil](https://en.wikipedia.org/wiki/Aluminium_foil),
+   [Tom's Guide, which side of foil](https://www.tomsguide.com/home/is-there-a-right-side-of-aluminum-foil-to-cook-with-heres-the-answer)
+
+6. The drip coffee maker: "How does it lift hot water to the top with no pump?" (weekly; a hidden mechanism)
+   Pages: Wikipedia, Drip coffee (40,785 characters), Coffeemaker (7,449), Mr. Coffee (10,050), Melitta Bentz (13,305), all whole.
+   - "It normally works by admitting water from a cold-water reservoir into a flexible hose in the base of the reservoir"; "a heating element surrounding the metal tube heats the water"; "The heated water moves through the
+     machine using the thermosiphon principle."; "A one-way valve in the tubing prevents water from siphoning back into the reservoir."; the thermostat "turns off the heating element as needed to prevent overheating the water in
+     the metal tube" (the sentence goes on, "(overheating would produce only steam in the supply hose)") Mr. Coffee page: "Later units use a thermosyphon (which employs the same thermodynamic principle that drives geysers) to raise boiling water from a reservoir aside the pot up a lift tube" (the sentence goes on, ", then down through the grounds") The pages never
+     say "bubble pump" or show bubbles lifting the water (the usual engineering name): a script says "heat pushes the water up" and "the same trick as a geyser".
+   - History: Melitta Bentz, "In Jun 1908, Bentz was granted a patent for her paper filter by The Imperial Patent Office in Berlin."; "She ripped a piece of blotting paper from her son's notebook and placed it in a perforated
+     brass pot."; "In 1954, one of the first electric drip brewers, the Wigomat invented by Gottlob Widmann, was patented in Germany."; "In 1972, the Mr. Coffee brand drip coffeemaker was made available for home use." (Cleveland,
+     Ohio; Marotta and Glazer hired the Westinghouse engineers Edmund Abel and Edwin Schulze). Warming plate: "The carafe, usually made of glass, rests on a warming plate that keeps the brewed coffee warm."
+   - Pages disagree: the Mr. Coffee page puts the water "above the pot" and calls it "boiling water", the Drip coffee page puts the reservoir at the base and a thermostat that stops "overheating"; the spellings thermosiphon and
+     thermosyphon. NOT on any page: a brewing temperature in degrees. One [citation needed] (copper heat transfer: leave it out).
+   - Ours (untested): hook "If you lift hot water uphill with no pump, congrats, you just built a coffee maker." (16 words); break "a pump would add a part that breaks"; fix "heat the water in a tube until it rises"; fix "a one-way valve so it
+     cannot fall back"; reveal "in 1908 a mother used blotting paper from her son's notebook".
+   [Wikipedia, Drip coffee](https://en.wikipedia.org/wiki/Drip_coffee), [Wikipedia, Coffeemaker](https://en.wikipedia.org/wiki/Coffeemaker), [Wikipedia, Mr. Coffee](https://en.wikipedia.org/wiki/Mr._Coffee),
+   [Wikipedia, Melitta Bentz](https://en.wikipedia.org/wiki/Melitta_Bentz)
+
+7. The diaper's crystals: "How does a diaper hold so much?" (for parents; a funny tag exists)
+   Pages: Wikipedia, Superabsorbent polymer (24,174 characters), Sodium polyacrylate (41,148), Maximum Absorbency Garment (16,995), all whole.
+   - "can absorb and retain extremely large amounts of a liquid relative to its own mass"; "In deionized and distilled water, an SAP may absorb 300 times its weight" and, in 0.9% saline, "approximately 50 times its weight"
+     (that figure carries [citation needed]); "The presence of valence cations in the solution impedes" it. The Sodium polyacrylate page says "100 to 1000 times its mass in water" with no condition: the pages disagree, so a script
+     says "hundreds of times in pure water, far less in salty water".
+   - Why: "Superabsorbent polymers are crosslinked in order to avoid dissolution." and "It contains sodium, which gives it the ability to absorb large amounts of water."; the pages split on the cause ("hydrogen bonding" against "ionic
+     interactions"); osmosis is on neither.
+   - Start: "In the early 1960s, the United States Department of Agriculture (USDA)" made "a resin based on the grafting of acrylonitrile polymer onto the backbone of starch molecules" ("The polymer came to be known as 'Super
+     Slurper'."; no inventor is named). "The first commercial use was in 1978 for use in feminine napkins in Japan". NOT on any page: the year a diaper first held it, the layers of a diaper (fluff pulp plus polymer), the maker.
+   - Fun: the Maximum Absorbency Garment is "an adult-sized diaper with extra absorption material that NASA astronauts wear"; "NASA created the name Maximum Absorbency Garment to avoid using trade names." Water toys: "Hydrogel
+     beads made of sodium polyacrylate are used as expandable water toys" (the sentence goes on to a toy-gun use: leave that out) Avoid the page's blood and faeces wording.
+   - Ours (untested): hook "If you pack a pad with crystals that turn water into gel, congrats, you just built a diaper." (18 words); fix "salt-bearing chains that swell"; break "in salty liquid it holds far less"; tag "astronauts wear
+     one for the launch".
+   [Wikipedia, Superabsorbent polymer](https://en.wikipedia.org/wiki/Superabsorbent_polymer), [Wikipedia, Sodium polyacrylate](https://en.wikipedia.org/wiki/Sodium_polyacrylate),
+   [Wikipedia, Maximum Absorbency Garment](https://en.wikipedia.org/wiki/Maximum_Absorbency_Garment)
+
+8. The candy cane (a December idea: "How do the stripes get in, and why the hook?")
+   Pages: Wikipedia, Candy cane (16,921 characters), Keller Machine (2,761), Bobs Candies (2,376), all whole.
+   - Making: "Sugar, flavoring (often peppermint)"; by hand "the canes had to be bent manually as they came off the assembly line" and "breakage often ran over 20 percent"; Keller "automated the process of twisting soft candy into spiral
+     striping and cutting it into precise lengths" (Candy cane page); the Keller Machine page: "Each stick is bent individually, but the machine has a system of multiple grippers and rollers" and "the sticks are wrapped in
+     cellophane before they are bent." NOT on any page: how the sugar is cooked, coloured and pulled, how many canes are made a year, today's breakage.
+   - History, with each page's own label: the 1670 Cologne choirmaster story "is said to have its origins" and is "likely apocryphal"; "a German-Swedish immigrant named August Imgard of Wooster, Ohio" in 1847 (stated as fact,
+     no source); 1866 "Tom Luther's Stockings" is "the earliest documentation of a "candy cane""; 1919: Robert McCormack "began making candy canes for local children" in Albany, Georgia (Bobs: "founded as the Famous Candy Company in Albany, Georgia, by investor Robert E. McCormack in 1919."); the Bunte Brothers "filed one of the earliest patents for candy cane making machines" (early 1920s). The Keller patent: "Patent #2,956,520 for a "candy cane forming machine" was issued on October 18, 1960" (Keller Machine page; the Candy cane page says 1957); Bobs credits "a family member" with a twisting and cutting machine in 1952 and a bending machine a year later. Lines to avoid: the rodent-deterrent tree line
+     ([citation needed]), the Imgard date.
+   - Ours (untested): hook "If you twist red and white sugar into a rope, congrats, you just built a candy cane." (17 words); break "by hand, over a fifth of them broke when bent"; fix "a machine twists, cuts and bends each one"; tag "a wrapped
+     stick is bent after the wrapper goes on". Gap: the cooking and pulling steps (second pass).
+   [Wikipedia, Candy cane](https://en.wikipedia.org/wiki/Candy_cane), [Wikipedia, Keller Machine](https://en.wikipedia.org/wiki/Keller_Machine), [Wikipedia, Bobs Candies](https://en.wikipedia.org/wiki/Bobs_Candies)
+
+9. Toilet paper: "Why does it fall apart in water, and why is it perforated?" (weekly; thin on the "why", see the gap)
+   Pages: Wikipedia, Toilet paper (first 39,949 of 57,479 characters word for word, the rest [S] and not used), Paper towel (16,107, whole).
+   - "Joseph Gayetty is widely credited with being the inventor of modern commercially available toilet paper in the US."; "Gayetty's paper, first introduced in 1857"; Wheeler (a footnote): "On 13 February 1883, he was granted
+     patent #272369, which presented a roll of perforated wrapping or toilet paper supported in the center with a tube." and an earlier one dated "25 July 1871"; "Toilet paper dispensed from rolls was popularized when the Scott
+     Paper Company began marketing it in 1890."
+   - Water: "Most modern toilet paper in the developed world is designed to decompose in septic tanks" and it "has shorter fibres than facial tissue or writing paper"; paper towels, "Resin size is used to improve the wet
+     strength." (no chemical named); Scott's first kitchen paper towel rolls: "In 1931".
+   - NOT on any page read: a stated purpose of the perforation, a chemical name, any reason beyond the shorter fibres. So this one is half built.
+   - Ours (untested): hook "If you make paper that falls apart in water, congrats, you just built toilet paper." (15 words); hold the script until the wet-strength gap is closed.
+   [Wikipedia, Toilet paper](https://en.wikipedia.org/wiki/Toilet_paper), [Wikipedia, Paper towel](https://en.wikipedia.org/wiki/Paper_towel)
+
+10. The jump start (winter; SAFETY topic: no steps may be scripted from this entry)
+   Pages: Wikipedia, Jump start (vehicle) (15,512 characters) and Jumper cable (3,464), both whole; AAA's jump-start page came back as navigation text only, so none of it is used.
+   - "provides some of the power needed to crank the engine"; "The recommended sequence of connections is intended to reduce the chance of accidentally shorting the good battery" (the sentence ends "or igniting hydrogen gas";
+     it cites the Bosch Automotive Handbook, and the sequence itself is NOT on the page); "Overcharging of a lead-acid battery may produce flammable hydrogen gas by electrolysis of water inside the battery."; "A vehicle with a frozen battery should not be jump started,
+     as the battery may explode."; "a jump start will not repair the battery"; reversed cables "may melt their insulation or short-circuit the supplying battery" and "Reversed voltage applied to the vehicle electronics may
+     also damage them"; "Safe procedures for connecting and disconnecting cables are given in the vehicle manual". After: "its normal charging system will recharge, so the auxiliary source can be removed"; "If the vehicle
+     charging system is functional, leaving the engine running will restore the charge of the battery."
+   - NOT on any page read: the order of the four clamps, the starter's amps, a drive time, the order of removal, the origin of jumper cables. Until a manual or an official page's steps are read (second pass), a script gives no steps.
+   - Ours (untested): hook "If you start a dead car with another car, congrats, you just built a jump start." (16 words).
+   [Wikipedia, Jump start (vehicle)](https://en.wikipedia.org/wiki/Jump_start_(vehicle)), [Wikipedia, Jumper cable](https://en.wikipedia.org/wiki/Jumper_cable)
+
+Second check (before saving): the nine readers re-checked 125 quoted strings against the page text they had fetched (from their context, not a fresh fetch). No wording was wrong. Eight strings ended in a period the page does
+not have or stopped before the sentence's end (all fixed above, the cut sentences now say "the sentence goes on"), two used an ellipsis for omitted words (written out in full: the Bobs Candies and Keller Machine lines),
+and every yes/no point held (the Met Office's November 2011 change, the NWS Atlanta page's 40 percent example, the Environment Canada, Met Office and Weather Channel thresholds, the 288 mm and 289 mm cylinders, the Marmot
+and Early Winters 1976 lines, the Mr. Coffee page's "reservoir above the pot", "boiling water" and Cleveland names, the 1957 against 1960 Keller dates). Not checked: the numbers of characters each page came back with (the readers'
+own counts) and every claim marked "not on any page" (the readers' statements). Jump start, one more fix: the page says "Overcharging of a lead-acid battery may produce flammable hydrogen gas by electrolysis of water inside
+the battery."
+
+Free pictures and video, and trends (nothing new this pass)
+- Searches for Higgsfield's Seedance offers, short-form video trends, Google's Year in Search 2026 and Pinterest Predicts 2027 returned pages already in these notes (Higgsfield's "33 days", "14 days", "11 days" and "New Unlimited"
+  pages; Kapwing, Wyzowl, ppc.land and Opus pages) or older ones. Year in Search 2026 and Pinterest Predicts 2027 are still not live (Google's own blog search at about 07:50 PT returned the Holiday 100 gift list, a Black Friday
+  trends page and the 25th-anniversary video, no 2026 Year in Search). windowsreport.com/?p=1482283 ("A Quick Look At Google's Year in Search 2026") is a ?p= address that the readers cannot open: not retried.
+- Two Google blog pages not in these notes (grep "holiday-100", "Black Friday trends": 0): the Holiday 100 gift guide 2026 and "What this year's Black Friday trends say about how people shop"; unread (second pass).
+
+Still at zero in the repo (grep 07:50 PT, same files), not built here: heated car seats, photo booth, hot tub, sauna, mouthwash, lip balm, thermal and merino base layers, snow squeak, hot chocolate and marshmallow. Already builds
+in ideas.md (do not redo): the heat pump (about line 7690), airliner de-icing (5199), the bridge that sprays its own de-icer (7731), ice skates (8699), winter tyres (8664), pipes that burst (14018), road salt and black ice
+(2372, 17448). The older zero list is unchanged: hair straightener, curling iron, baby monitor, key duplicating machine, sump pump, bidet, inhaler, deodorant, shampoo, nail clipper, tweezers, shower head, crayon, nail gun,
+indigo, the violin bow, squeaking basketball shoes, snow chains, snowplow, hot-water bottle, ice dams, brinicles, the Great Stink.
