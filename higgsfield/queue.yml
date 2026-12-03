@@ -575,6 +575,17 @@
 #    myth note) and the 18:20 names). Fresh names at zero in LINEUP.md and episodes.yml (grep 23:03 PT, 0 to 3 hits in
 #    ideas.md): tape measure, safety match, pull-tab can, diving board, peephole, wheelbarrow, merry-go-round, swimming
 #    pool, water slide, paper clip, sundial.
+#    Second pass, ideas.md 23:19 entry (still no Chrome): the tape measure with the physics of its curved blade (the curve
+#    moves the metal away from the middle, so bending it means stretching and squeezing a lot more metal; "four to six feet"
+#    for the 1922 design against an unsourced "7 to 10 feet" for professional tapes; the pages differ on Bangs or Fellows),
+#    the safety match (potassium chlorate in the head, red phosphorus in the strip on the box: "the first chemical to react
+#    is not on the match, it is on the box!"; the pages differ on what lights first) and the pop-top can (the tab is a lever
+#    on a rivet that breaks a scored line; the pull-off tab became litter, so the stay-on tab; the pages differ on 1975 or
+#    1976). 58 strings and 21 follow-up questions checked by SendMessage, four wording faults fixed (the Fellows line, the
+#    can's filling-line speeds, 'standout' in single quotes, a "per Holden's design" paraphrase dropped). OVERLAP: LINEUP 114
+#    (the soda can: wall, fizz, dome) is made and has one tab line, so keep the pop-top hook and facts away from it. Names
+#    still at zero: diving board, peephole, wheelbarrow, merry-go-round, paper clip, sundial (swimming pool and water slide
+#    have episodes ep03-pool and ep05-waterslide: read what those covered first).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
