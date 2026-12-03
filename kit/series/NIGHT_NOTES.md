@@ -3945,3 +3945,145 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift), the factory (sodacan,
   floatglass, towercrane + one).
 - Project doc claude/build-it-4-minute-show.md updated (status row 12, row 11's YouTube links from the ledger, two build lessons).
+
+## Dec 2 2026 (evening run, 18:37 PT): 139 the ceiling fan switch, 140 dimmed cabin lights, 141 contrails (STYLE v4, Saudi-dialect Arabic; post Fri Dec 4 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 139-141 cannot go on
+  Buffer (the same wall as 131-138); nothing was dispatched (no status, no metrics, no post run) and the post files went up
+  with [skip ci].**
+- TODAY Wed Dec 2 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 3), TOMORROW Thu Dec 3 PT is full
+  (130-135), and Friday's first three slots hold 136-138 (the midday run), so 139-141 take Friday's last three: EN 13:30 /
+  16:00 / 18:30 PT (21:30Z Dec 4 / 00:00Z Dec 5 / 02:30Z Dec 5), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z /
+  23:00Z Dec 4), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z Dec 4 / 02:30Z Dec 5; 6 h after 138's 06:30 PT, then 3 h
+  apart). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push. YouTube verified: all three
+  hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0). `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]` as in 130-138: English Instagram + TikTok are NOT held, so post.py leaves them waiting like 131-138.
+  NEXT FREE SLOTS (the midday run of Dec 3, builds 142-144; 141's line 10 promises 142, a stethoscope): Fri Dec 4 PT is full
+  (136-141), so Sat Dec 5 PT's first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 5), AR Instagram 00:00 /
+  03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z; 6 h after 141's
+  18:30 PT Fri). The evening run of Dec 3 takes Saturday's last three (EN 13:30 / 16:00 / 18:30 PT = 21:30Z Dec 5 / 00:00Z
+  Dec 6 / 02:30Z Dec 6, AR Instagram 17:00Z / 20:00Z / 23:00Z Dec 5, AR TikTok 20:30Z / 23:30Z Dec 5 / 02:30Z Dec 6). Verify
+  every one with `TZ=America/Los_Angeles date -d` before writing it.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads). By
+  the state files (last written Dec 1 21:39Z) the English Instagram + TikTok of 124-129 were scheduled at slots that have
+  passed (Dec 2 14:00Z - Dec 3 02:30Z) and 130's waits for Dec 3 14:00Z; not re-read from Buffer. Entry in claude/build-it-performance.md (no new numbers).
+- Pages: retired 121-123 (English sent Dec 1 21:30Z / Dec 2 00:00Z / 02:30Z, Arabic due Dec 1 and not requeueable before Dec
+  10, Studio uploads in youtube/ledger.json; f44316bd with [skip ci], because a commit touching media/ starts a posting run):
+  media/ 1,250,158,008 bytes (1.25 GB, with sm12) -> 1,175,698,899 (1.18 GB) before 139-141 (the result with them is under
+  Pages below). The last Pages run that succeeded before the produce was 0dbef12f at 1.25 GB (03:06Z). Next: 124-129 (all
+  twelve Studio uploads are in the ledger; the English slots passed Dec 2 14:00Z - Dec 3 02:30Z; keep the one-day lag, so
+  124-126 first at the midday run of Dec 3).
+- OTHER CHATS PUSH TO MAIN ALL EVENING (darija voice, lesson 41 tts, higgsfield hourly runner: a push every 2-6 minutes from
+  03:24Z), and each push starts a Pages run that cancels the one before it (ten runs were cancelled between 03:24Z and 03:43Z; the
+  one on 2ea49527, 03:46-03:51Z, got through; the next twelve were cancelled until 04:13Z). Only the newest run has to succeed: wait for a Pages run on a commit that contains yours (any later commit does),
+  do not wait for one on your own sha.
+- LINEUP (8ea95eb2, pushed first): 139-141 taken; 149 the dash cam that never runs out of space, 150 shampoo and oil, 151 the
+  bicycle chain appended from the owner chat's Dec 2 18:20 notes in higgsfield/ideas.md; ten entries ahead (142-151: 142 the
+  stethoscope, 143 the baby-scan gel, 144 the carbon monoxide alarm, 145 the hearing-aid whistle, 146 the highlighter, 147
+  the bathroom scale, 148 sticky tape that flashes X-rays, 149-151 as above).
+- Scripts (e367e22c): EN 204 / 202 / 206 words at the start (contrail then cut to 191, see below), AR 137 / 137 / 139 (white
+  Saudi dialect); check_plain OK; check_hook passes. Facts: 139 the ceiling fan (US Department of Energy: a fan cools people
+  and not the room, moving air takes heat off the skin, the switch turns the motor the other way, counterclockwise blows air
+  down in summer and clockwise on low lifts it in winter, about 4 F higher thermostat with the fan on, turn it off when you
+  leave); 140 dimmed cabin (eyes need about 20 to 30 minutes to see best in the dark, Scientific American; in a rare night
+  evacuation the eyes already have a head start; exit signs and floor lights glow and show best in a dim cabin, AFAR and
+  pilot Patrick Smith; the lights go low only for take-off and landing; no "critical eleven minutes", nothing about a crash);
+  141 contrails (FAA and Met Office pages: burning jet fuel makes water vapor, the air at cruise height is far below
+  freezing, the vapor freezes onto soot, the line is a thin cloud of ice; in dry air the ice turns back into vapor and the
+  line fades in seconds, in humid air it stays for hours and spreads; trials in which pilots flew about 300 m higher or
+  lower formed far fewer lines (Air France's Sep 2026 report and arXiv 2603.06909, 1,000 ft converted); at ten kilometers
+  the air is that wet only five to ten percent of the time (Popular Science); the sources: higgsfield/ideas.md, the entry that starts
+  "Why planes leave white lines in the sky, the contrail"). WebSearch returns titles only here, so the figures come from the LINEUP notes' and ideas.md sources.
+- Voices (one voice run per kit at 02:55-02:56Z, first takes kept except contrail English; voice lengths, the video is 3.1 s
+  longer): fanswitch EN 67.96 s / AR 71.07, cabinlights EN 63.75 / AR 69.64, contrail EN 70.36 / AR 73.90. CONTRAIL ENGLISH
+  WAS REMADE: the first take was 74.8 s (the video would be 77.9 s, inside the 78.5 s gate but over the 70 s aim), so 206 words
+  became 191 (7f5a4a67) and the voice was made again at 03:06Z (0dbef12f): never speed a voice up. ElevenLabs characters
+  asked: EN 1,035 + 1,017 + 1,002 (+ 1,080 for the contrail first take), AR 752 + 780 + 772 (4,134 + 2,304). Whisper small on
+  the English voices: number formats and one small mishearing (fanswitch 3/204, line 14 "climbed a" heard "climb to";
+  cabinlights 7/204 and contrail 7/191: "20 to 30", "300 meters", "5 to 10%"); check_ar_voice: no weak lines in any of the
+  three.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean, save/restore balanced in both
+  languages, covers inside the grid crop; EN "CEILING FAN", "DIMMED CABIN", "CONTRAIL"; AR "مروحة السقف", "كابينة خافتة", "خط الطيارة"; the
+  covers read CEILING FAN / مروحة سقف, DIMMED AIRPLANE CABIN / كابينة طيارة خافتة, CONTRAIL / خط الطيارة الأبيض):
+  - fanswitch.py (room, skin, winter, bill, leave, switch, tag; 740 lines; a made-up living room, a faceless person, no
+    brand): room: the fan spins and the wall thermostat does not move (hook, break1, cta, the closer for the cover); skin: a
+    tilted blade throws a breeze on a person and the heat lifts off the skin; winter: warm air sits at the ceiling, a cold
+    draft, the switch slides, the blades turn the other way and the warm air rolls down the walls; bill: an empty room and a
+    power meter, then the thermostat goes up (75 to 79 F, 24 to 26 C in the Arabic) and the air conditioner works less;
+    leave: the person walks out and the fan spins on, then the wall switch flips; switch: summer panel (air down) against
+    winter panel (air up) and the "4 F higher" card; tag: a person on a wobbling stool reaching for the switch. Helpers:
+    `ceiling_fan()` (blades, motor, a lever), `thermostat()`, `wall_switch()`, `stream()`, `air_curve()`, `flow_dots()`,
+    `meter()`, `mini_room()`, `stool()`.
+  - cabinlights.py (cabin, eyes, flight; 512 lines; a side-view cabin cut-away with cartoon passengers, no airline mark, no
+    face, nothing about an accident): cabin: bright, then dimmed on purpose (hook, break1), you are just sitting (break2),
+    a rare night exit with the eyes already ahead (fix2), exit signs and floor lights that glow (break3, fix3), the dimmed
+    cabin for the cover, the neighbor's bright phone in the tag; eyes: a big eye steps from bright light into the dark and
+    sees nothing at first (fix1), two runners with the dim cabin's eye ahead (reveal), a 20 to 30 minute ring timer (stat);
+    flight: a plane on its arc, dim only at take-off and landing (break4, fix4). Helpers: `cabin_glow()` (the dimming),
+    `big_eye()`, `plane_side()`, `arc_point()`.
+  - contrail.py (sky, engine, ice, air; 772 lines; made-up planes, no airline marks, no faces): sky: two planes, one line
+    gone in seconds and one that stays; the invisible vapor; a wet band with a 300 m climb and a ruler; dry against humid
+    zones in the reveal; a golden-hour sky with a weather card as the tag; engine: a jet engine cut-away with fuel drops and
+    water droplets; ice: a thermometer at minus 40, soot and vapor dots turning into a crystal and a zoom out to a cloud
+    of crystals; air: dry and humid panels, then a 100-square grid (5 wet squares against 10). Helpers: `trail()` (soft
+    radial-gradient puffs, a shade pass then a white pass), `jet()`, `sky_bg()`, `wet_band()`, `crystal()`, `soot()`,
+    `thermometer()`, `vapor_ghost()`.
+  - Lessons: (1) bik/cover._shade darkens the top 520 px of a cover (ink 0.62 to 0) and the bottom from y 1060, so a WHITE
+    object in the top 450 px comes out grey on the cover: the contrail sun did, and was moved to (180, 470) (look at both
+    covers before the sweep: `make_cover.py` must say "inside the grid crop", and say nothing about grey). (2) A trail drawn
+    from soft puffs reads only when thick, opaque and big: the first pass was too faint on the bright sky; a wet band needs
+    alpha 0.62 with dashed white edges; a ruler on bright sky needs a dark outline; side-by-side panels on a bright sky wash
+    out unless they are dark. (3) A "?" must be drawn after the chip it sits on; drops thrown out of a macro scene fly above
+    the HUD unless the scene is clipped (`c.clipRect(R(0,150,W,1100))`). (4) When the Arabic order of two beats differs from
+    the English (the ice froze before the vapor), add an anchor (`T["macro0"]`) instead of a fallback fraction. (5)
+    tools/check_keys.py still crashes (AttributeError: 'Captions' object has no attribute 'find'): v2_check's "anchors: all
+    found" does the job. (6) A hung apt step cost a run: see Produce.
+- Produce (TWO runs, because one make job hung): run 47029751756 (dispatched 03:42:53Z on f44316bd for all three kits, langs
+  en,ar): the fanswitch and cabinlights make jobs finished in about 11 minutes (video done in 323 s per language), but the
+  contrail job sat on the first step after checkout, "ffmpeg and the libraries Skia needs" (an apt-get that takes 15-40 s
+  every other time), for 15 minutes; job logs are not readable while a job runs (404), and `make` has timeout-minutes 170,
+  so collect, which needs every make job, would have waited for hours. At 03:59:47Z a second run for the contrail alone
+  was dispatched (47031875143, `only=ep141-contrail`, langs en,ar; its apt step took the normal time) and at 04:03:58Z the
+  first run was cancelled (`gh api -X POST repos/falak-labs/test/actions/runs/<id>/cancel`): collect has `if: always()`,
+  so it still ran and saved the two finished builds (ad13b532 at 04:07Z; the run's conclusion is "cancelled", collect
+  "success"). The contrail run: video done in 449 s (EN) and 472 s (AR), make job 17 minutes, collect 6058b050 at 04:27Z.
+  LESSON: a make job still on its first steps after 5 minutes is hung: dispatch that slug alone at once (a second run in
+  parallel costs nothing) and cancel the stuck run when the other jobs are done. Results: fanswitch EN 71.07 s / AR
+  74.17, cabinlights EN 66.87 / AR 72.73, contrail EN 73.47 / AR 77.0; all -14.0 LUFS, peaks -1.7 to -2.1 dBFS, covers true;
+  12.5 / 12.4, 10.7 / 11.2, 13.2 / 13.1 MB. QA sheets and all six covers looked at in both languages (the right picture
+  under every beat, no overlaps; the contrail sun on the covers is a pale disc with a halo, acceptable). Whisper small on
+  the English mixes (report.json `mix_word_errors`): fanswitch 0/204, cabinlights 3/204 (line 4 "are" heard "were", line 10
+  "lines" heard "line's", "20 to 30"), contrail 3/191 ("300 meters", "5 to 10%"): number formats and small mishearings,
+  not defects of the voice. The contrail video shows a thermometer at -40 C (the LINEUP figure); the script says only "far
+  below freezing" because no page read by the runs gives -40 (higgsfield/ideas.md): the English and Arabic post texts of
+  141 leave -40 out too. It is the usual textbook figure; if the owner objects, it is the thermometer label in `ice`.
+- Pages: media/ is 1,248,768,897 bytes (1.25 GB) with 139-141 (1.18 GB after retiring 121-123; 1,222,498,788 with 139-140
+  alone): the size it had before tonight's retirement (sm12 arrived during the day). The Pages run on e4263f27 (04:13:58-
+  04:20:05Z) already carried 139-140, and the run on 6058b050 (the last collect commit; run 47035398984, build 04:27:32Z,
+  deploy done 04:32:17Z) succeeded, so the site carries all three. The posts commit 910414a2 started another. Other chats'
+  pushes cancelled every run between them (a run needs about 5 minutes without a newer push). Next retirement: 124-129 (all
+  twelve Studio uploads are in youtube/ledger.json; the English slots passed Dec 2 14:00Z - Dec 3 02:30Z; keep the one-day
+  lag: 124-126 at the midday run of Dec 3).
+- Posts (910414a2, pushed 04:33:58Z WITH [skip ci], after the Pages run on 6058b050 had succeeded; state/buffer-quota.json
+  read first: English 2, Arabic 0, seen Dec 1 21:39Z, resets Dec 10 06:32:59Z / 08:15:09Z): posts/ep139-fanswitch.yml,
+  ep140-cabinlights.yml, ep141-contrail.yml, each `date: 2026-12-04`, `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]`, `studio: 1`; EN at 21:30Z Dec 4 / 00:00Z / 02:30Z Dec 5, AR at.default 17:00Z / 20:00Z / 23:00Z Dec 4,
+  at.tiktok 20:30Z / 23:30Z Dec 4 / 02:30Z Dec 5; titles "What Is the Little Switch on a Ceiling Fan For? 🌀", "Why Do Planes
+  Dim the Cabin Lights Before Take-Off? ✈️", "Why Do Planes Leave White Lines in the Sky? ✈️"; `next:` fan -> cabin -> contrail ->
+  "a stethoscope 🩺" (142); capcheck4.py: all 18 captions OK; no other post file uses these slots (scanned posts/*.yml for Dec
+  4-6: no clash within 20 minutes in any lane, EN 136-141 and both Arabic lanes run in order). The English SEO texts carry no
+  "Facts as given by ..." line (136-138 have none either).
+  RESULT: no posting run started (the push carried [skip ci]: the Actions list shows only the Pages run on 910414a2) and no
+  state/ep139-141.json exists, so the English Instagram + TikTok of 139-141 are NOT on Buffer, like 131-138; Arabic
+  Instagram + TikTok and every YouTube target stay on hold (`studio: 1`: the main chat uploads 139-141 in Studio); English 2 /
+  Arabic 0 unchanged (nothing read, nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-141 (nor 142 on, nor the show's sm11 and sm12)
+  before Dec 10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in
+  media/ and posts/); he is told first in the message. (2) 131-141 do NOT have en.instagram / en.tiktok on hold, so post.py
+  would try them on any posting run: with 2 requests left a run only spends them on channel reads, and once a queue place
+  is free it would try 131, get "allowance used up" and count one of its 3 tries. If a posting run is expected before Dec
+  10, put en.instagram and en.tiktok of 131-141 on hold first. (3) THE MIDDAY RUN OF DEC 3 (142-144) finds English at 2 as
+  well: push its posts with [skip ci], dispatch nothing, say so first in the owner message. (4) When English requests are
+  back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past `at:` into now + 2
+  min, so several posts would go out together and the `next:` chain would be out of order).
