@@ -1,0 +1,134 @@
+{
+ "lesson": "40",
+ "dialect": "ma",
+ "file": "yallah-say-ma-ep40.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "40 beats, 10 voice lines, 186 characters"
+   ]
+  },
+  "slow T": {
+   "seconds": 0.2,
+   "says": [
+    "/home/runner/work/test/test/darija/voice/ma40/Tsl.mp3 → 0.55s 0.72s"
+   ]
+  },
+  "slow A": {
+   "seconds": 0.2,
+   "says": [
+    "/home/runner/work/test/test/darija/voice/kids40/Asl.mp3 → 0.51s 0.60s"
+   ]
+  },
+  "slow L": {
+   "seconds": 0.2,
+   "says": [
+    "/home/runner/work/test/test/darija/voice/kids40/Lsl.mp3 → 0.54s 0.63s"
+   ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "page /home/runner/work/test/test/out/ma40/page theme ma"
+   ]
+  },
+  "sound": {
+   "seconds": 3.6,
+   "says": [
+    "duration 1:23.27 (2498 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.646",
+    "quiz 29.7333 | hard word 42.6 | end card 73.0333 | word parts (s): {'T': [0.55, 0.72], 'A': [0.51, 0.6], 'L': [0.54, 0.63]}"
+   ]
+  },
+  "picture": {
+   "seconds": 110.0,
+   "pieces": 5,
+   "at_once": 4,
+   "frames_per_second": 22.7
+  },
+  "join": {
+   "seconds": 0.1,
+   "says": []
+  },
+  "mux": {
+   "seconds": 1.8,
+   "says": []
+  },
+  "takes": {
+   "seconds": 2.8,
+   "says": [
+    "ok   o2      at   80.10s len 1.19s  match 0.945  (take offset +0.03s)",
+    "ok   o3      at   81.54s len 0.62s  match 0.993  (take offset +0.01s)",
+    "below 0.9: none"
+   ]
+  },
+  "frames": {
+   "seconds": 2.3,
+   "says": []
+  }
+ },
+ "voice_lines": {
+  "own": {
+   "folder": "darija/voice/ma40",
+   "lines": 10,
+   "characters": 186
+  },
+  "kids": {
+   "folder": "darija/voice/kids40",
+   "lines": 10,
+   "characters": 158
+  },
+  "common": {
+   "folder": "darija/voice/macommon",
+   "lines": 7,
+   "characters": 168
+  },
+  "kidscommon": {
+   "folder": "darija/voice/kidscommon",
+   "lines": 2,
+   "characters": 22
+  }
+ },
+ "frames": 2498,
+ "duration": 83.2667,
+ "sha256": {
+  "page/script.js": "d47ac6c52e8d9f9a119283761b3479f9ca5ab64c33aeeb995b4eedca3aba6920",
+  "page/tl.js": "b2d3f1f2503e166f361f7c7cb8cf54d017721e7d939ffd12f116b693d5b3b5a1",
+  "final.wav": "a227f1d45d069a5e1b2ac04af23445410e44f4ad8d903b24c423f92a7fe7525e",
+  "yallah-say-ma-ep40.mp4": "d371fbbca15bf22e7748049b508637d4211718365fb562e940c5219d0c010976"
+ },
+ "video": {
+  "size": 17639477,
+  "frames": 2498,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 83.266,
+  "audio_rate": "48000"
+ },
+ "takes_below_0.9": "none",
+ "sheet_times": [
+  1.6,
+  9.0,
+  11.8,
+  14.2,
+  16.44,
+  18.6,
+  20.94,
+  23.23,
+  25.83,
+  28.17,
+  31.33,
+  44.2,
+  74.63,
+  82.77
+ ],
+ "made_with": {
+  "python": "3.13.18",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "playwright": "Version 1.63.0"
+ },
+ "seconds": 122.5
+}
