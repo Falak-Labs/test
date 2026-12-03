@@ -7,6 +7,6 @@ T | p03t | قديش هاي؟
 T | p04t | هالكرسي فاضي؟
 T | p05t | أنا بحبها هون!
 T | tw | Eyeland.
-T | w6 | Good job! Island!
+T | w6 | Good job! Eyeland!
 T | v2 | رحنا على الجزيرة الحلوة.
 T | Tsl | Eye... land.
