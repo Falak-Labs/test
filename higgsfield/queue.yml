@@ -787,6 +787,19 @@
 #    an empty bound-device id (no browser work); for pages outside the preapproved list ask the readers for the opening
 #    words and a paraphrase from the first message. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no
 #    video job, no pair (point 3).
+# 58) Dec 3 13:08 entry (run 230, cloud, no Chrome): ToolSearch for the eight exact Claude in Chrome names and the keyword
+#    "claude-in-chrome browser tabs navigate" found no browser tool. Git: the stored prompt's "git pull --rebase" was run once
+#    at the start and hit the 2-minute limit (exit 143): the checkout was a detached HEAD with a stale origin/main (Nov 30,
+#    shallow clone), so use point 1's route first: timeout 100 git fetch --negotiation-tip=HEAD origin main, then git checkout
+#    -B main origin/main (it fast-forwarded 5432e25 to 09c2b0c). NEW in ideas.md (entry 13:08; Project brief
+#    claude/build-it-garbage-truck-and-bridge-ice.md): the garbage truck, at zero before today (the chain from the open truck to
+#    the 1938 compactor and the 1969 Scottsdale side loader, the Forest Service's safety rules, PopSci's 12 to 14 tons; PopSci
+#    calls the truck's body "the hopper", Wikipedia the loading trough), and for the bridge item at about line 7731 the missing
+#    why (four weather pages), the 1999 FHWA heated-deck program and the New Hampshire and Montana results. Lesson: grep
+#    several phrasings before calling a topic new (that item says "freeze sooner"; my first grep said "freeze before"). The
+#    Alaska DOT&PF PDF address with spaces gives SERVER_ERROR through a reader: use the %20 form. Zero list now: stud finder,
+#    water softener, plasma ball, hot glue gun, dry-erase marker, label printer, press stud, remote car starter (grep two more
+#    phrasings first). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
