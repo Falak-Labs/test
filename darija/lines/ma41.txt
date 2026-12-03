@@ -9,4 +9,4 @@ T | p05t | مزيان، غادي نديه!
 T | tw | Vegetable.
 T | w6 | Good job! Vegetable!
 T | v2 | كناكل خضرة كل نهار.
-T | Tsl | Vej... tubl.
+T | Tsl | Vej... tuh-bul.

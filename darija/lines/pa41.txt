@@ -9,4 +9,4 @@ T | p05t | تمام، باخدها!
 T | tw | Vegetable.
 T | w6 | Good job! Vegetable!
 T | v2 | باكل خضار كل يوم.
-T | Tsl | Vej... tubl.
+T | Tsl | Vej... tuh-bul.
