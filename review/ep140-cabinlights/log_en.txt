@@ -1,0 +1,13 @@
+cabinlights: 66.85s, 2006 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/cabinlights/cover.png: ['DIMMED', 'AIRPLANE CABIN'] (frame 0 of the video)
+video done in 322s
+audio done
+final out/cabinlights/cabinlights_final.mp4
+QA  duration 66.87s  loudness -14.0 LUFS  true peak -1.7 dBFS  1080x1920 @ 30/1  frames 2006
+QA sheet out/cabinlights/qa_sheet.png

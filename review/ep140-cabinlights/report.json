@@ -1,0 +1,234 @@
+{
+ "slug": "ep140-cabinlights",
+ "kit": "cabinlights",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Before a night take-off the crew makes your cabin darker on purpose.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Bright light helps you see. So why dim it before the plane moves?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Your eyes are slow to adjust. Step from bright light into the dark, and you see nothing at first.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But you are just sitting. Why would your eyes need that?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Rarely, a plane must be emptied fast at night. With the lights low, your eyes already have a head start.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a dim cabin is hard to see in. How do you find the exit?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "Exit signs and floor lights are made to glow, so they show best in a dim cabin.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "Then why not keep it dim all flight?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "No one can leave a plane in the air. So the lights go low only for take-off and landing.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the white lines planes leave in the sky.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "So the dim light gives your eyes a head start.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Eyes need twenty to thirty minutes to see best in the dark. A dim cabin starts that clock early.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a dimmed airplane cabin yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And the only bright screen in the dark cabin is always your neighbor's phone.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 66.87,
+   "lufs": -14.0,
+   "peak": -1.7,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/204",
+   "mix_lines_off": [
+    "L 4 1 diff  | But you were just sitting. Why would your eyes need that?",
+    "L10 1 diff  | Follow along, because next we are building the white line's planes leave in the sky.",
+    "L12 1 diff  | Eyes need 20 to 30 minutes to see best in the dark. A dim cabin starts that clock early."
+   ],
+   "size_mb": 10.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "في الليل قبل الإقلاع يخفتون إضاءة الطيارة عن قصد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الضوء القوي يساعدك تشوف. طيب، ليش يخفتونه قبل الإقلاع؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "عيونك تتأخر في التعود. لو طلعت من ضوء قوي لظلام، ما تشوف شي في البداية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس انت جالس. ليش تحتاج عيونك تتعود؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "في حالة نادرة، لازم الركاب يطلعون بسرعة بالليل. والإضاءة الخافتة تعطي عيونك بداية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الكابينة الخافتة أصعب في الشوف. كيف تلقى المخرج؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "علامات الخروج وأضواء الأرض تنور، فتبان أوضح في المكان الخافت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "طيب، ليش ما تبقى خافتة طول الرحلة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "ما أحد يطلع من طيارة في الجو. عشان كذا تخفت الإضاءة عند الإقلاع والهبوط بس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني خطوط الطيارة البيضاء في السما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الإضاءة الخافتة تعطي عيونك بداية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "عيونك تحتاج عشرين لثلاثين دقيقة عشان تشوف في الظلام. والكابينة الخافتة تبدأ بدري.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كابينة طيارة خافتة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والشاشة المضيئة الوحيدة في الظلام دايمًا جوال جارك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.73,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.2,
+   "cover": true
+  }
+ }
+}
