@@ -1,0 +1,1133 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 63.751,
+ "words": 202,
+ "words_per_sec": 3.17,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.961,
+   "text": "Before a night take-off the crew makes your cabin darker on purpose.",
+   "words": [
+    {
+     "w": "Before",
+     "start": 0.0,
+     "end": 0.312
+    },
+    {
+     "w": "a",
+     "start": 0.392,
+     "end": 0.432
+    },
+    {
+     "w": "night",
+     "start": 0.472,
+     "end": 0.712
+    },
+    {
+     "w": "take-off",
+     "start": 0.792,
+     "end": 1.272
+    },
+    {
+     "w": "the",
+     "start": 1.502,
+     "end": 1.582
+    },
+    {
+     "w": "crew",
+     "start": 1.662,
+     "end": 1.822
+    },
+    {
+     "w": "makes",
+     "start": 1.902,
+     "end": 2.062
+    },
+    {
+     "w": "your",
+     "start": 2.142,
+     "end": 2.222
+    },
+    {
+     "w": "cabin",
+     "start": 2.329,
+     "end": 2.542
+    },
+    {
+     "w": "darker",
+     "start": 2.622,
+     "end": 3.102
+    },
+    {
+     "w": "on",
+     "start": 3.182,
+     "end": 3.262
+    },
+    {
+     "w": "purpose.",
+     "start": 3.342,
+     "end": 4.062
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.311,
+   "end": 8.408,
+   "text": "Bright light helps you see. So why dim it before the plane moves?",
+   "words": [
+    {
+     "w": "Bright",
+     "start": 4.311,
+     "end": 4.631
+    },
+    {
+     "w": "light",
+     "start": 4.711,
+     "end": 4.951
+    },
+    {
+     "w": "helps",
+     "start": 5.031,
+     "end": 5.231
+    },
+    {
+     "w": "you",
+     "start": 5.271,
+     "end": 5.431
+    },
+    {
+     "w": "see.",
+     "start": 5.511,
+     "end": 5.971
+    },
+    {
+     "w": "So",
+     "start": 6.181,
+     "end": 6.341
+    },
+    {
+     "w": "why",
+     "start": 6.501,
+     "end": 6.741
+    },
+    {
+     "w": "dim",
+     "start": 6.821,
+     "end": 6.981
+    },
+    {
+     "w": "it",
+     "start": 7.061,
+     "end": 7.141
+    },
+    {
+     "w": "before",
+     "start": 7.221,
+     "end": 7.461
+    },
+    {
+     "w": "the",
+     "start": 7.501,
+     "end": 7.541
+    },
+    {
+     "w": "plane",
+     "start": 7.621,
+     "end": 7.861
+    },
+    {
+     "w": "moves?",
+     "start": 7.941,
+     "end": 8.581
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.758,
+   "end": 14.604,
+   "text": "Your eyes are slow to adjust. Step from bright light into the dark, and you see nothing at first.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 8.758,
+     "end": 8.98
+    },
+    {
+     "w": "eyes",
+     "start": 9.14,
+     "end": 9.3
+    },
+    {
+     "w": "are",
+     "start": 9.34,
+     "end": 9.38
+    },
+    {
+     "w": "slow",
+     "start": 9.54,
+     "end": 9.78
+    },
+    {
+     "w": "to",
+     "start": 9.86,
+     "end": 9.94
+    },
+    {
+     "w": "adjust.",
+     "start": 10.22,
+     "end": 10.58
+    },
+    {
+     "w": "Step",
+     "start": 10.92,
+     "end": 11.16
+    },
+    {
+     "w": "from",
+     "start": 11.24,
+     "end": 11.32
+    },
+    {
+     "w": "bright",
+     "start": 11.4,
+     "end": 11.64
+    },
+    {
+     "w": "light",
+     "start": 11.72,
+     "end": 11.88
+    },
+    {
+     "w": "into",
+     "start": 11.96,
+     "end": 12.12
+    },
+    {
+     "w": "the",
+     "start": 12.2,
+     "end": 12.28
+    },
+    {
+     "w": "dark,",
+     "start": 12.36,
+     "end": 12.92
+    },
+    {
+     "w": "and",
+     "start": 13.04,
+     "end": 13.16
+    },
+    {
+     "w": "you",
+     "start": 13.24,
+     "end": 13.32
+    },
+    {
+     "w": "see",
+     "start": 13.4,
+     "end": 13.48
+    },
+    {
+     "w": "nothing",
+     "start": 13.56,
+     "end": 13.88
+    },
+    {
+     "w": "at",
+     "start": 13.96,
+     "end": 14.04
+    },
+    {
+     "w": "first.",
+     "start": 14.12,
+     "end": 14.76
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.954,
+   "end": 18.022,
+   "text": "But you are just sitting. Why would your eyes need that?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.954,
+     "end": 15.178
+    },
+    {
+     "w": "you",
+     "start": 15.338,
+     "end": 15.418
+    },
+    {
+     "w": "are",
+     "start": 15.498,
+     "end": 15.578
+    },
+    {
+     "w": "just",
+     "start": 15.698,
+     "end": 15.818
+    },
+    {
+     "w": "sitting.",
+     "start": 15.978,
+     "end": 16.658
+    },
+    {
+     "w": "Why",
+     "start": 16.738,
+     "end": 16.818
+    },
+    {
+     "w": "would",
+     "start": 16.898,
+     "end": 16.978
+    },
+    {
+     "w": "your",
+     "start": 17.058,
+     "end": 17.138
+    },
+    {
+     "w": "eyes",
+     "start": 17.218,
+     "end": 17.458
+    },
+    {
+     "w": "need",
+     "start": 17.538,
+     "end": 17.618
+    },
+    {
+     "w": "that?",
+     "start": 17.698,
+     "end": 18.178
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.372,
+   "end": 24.445,
+   "text": "Rarely, a plane must be emptied fast at night. With the lights low, your eyes already have a head start.",
+   "words": [
+    {
+     "w": "Rarely,",
+     "start": 18.372,
+     "end": 19.074
+    },
+    {
+     "w": "a",
+     "start": 19.154,
+     "end": 19.234
+    },
+    {
+     "w": "plane",
+     "start": 19.314,
+     "end": 19.554
+    },
+    {
+     "w": "must",
+     "start": 19.634,
+     "end": 19.714
+    },
+    {
+     "w": "be",
+     "start": 19.794,
+     "end": 19.874
+    },
+    {
+     "w": "emptied",
+     "start": 19.954,
+     "end": 20.194
+    },
+    {
+     "w": "fast",
+     "start": 20.354,
+     "end": 20.754
+    },
+    {
+     "w": "at",
+     "start": 20.794,
+     "end": 20.834
+    },
+    {
+     "w": "night.",
+     "start": 20.914,
+     "end": 21.332
+    },
+    {
+     "w": "With",
+     "start": 21.434,
+     "end": 21.594
+    },
+    {
+     "w": "the",
+     "start": 21.634,
+     "end": 21.674
+    },
+    {
+     "w": "lights",
+     "start": 21.834,
+     "end": 21.994
+    },
+    {
+     "w": "low,",
+     "start": 22.074,
+     "end": 22.554
+    },
+    {
+     "w": "your",
+     "start": 22.634,
+     "end": 22.714
+    },
+    {
+     "w": "eyes",
+     "start": 22.794,
+     "end": 23.034
+    },
+    {
+     "w": "already",
+     "start": 23.114,
+     "end": 23.514
+    },
+    {
+     "w": "have",
+     "start": 23.594,
+     "end": 23.674
+    },
+    {
+     "w": "a",
+     "start": 23.714,
+     "end": 23.754
+    },
+    {
+     "w": "head",
+     "start": 23.874,
+     "end": 23.994
+    },
+    {
+     "w": "start.",
+     "start": 24.154,
+     "end": 24.634
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.795,
+   "end": 28.343,
+   "text": "But a dim cabin is hard to see in. How do you find the exit?",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.795,
+     "end": 24.913
+    },
+    {
+     "w": "a",
+     "start": 24.953,
+     "end": 24.993
+    },
+    {
+     "w": "dim",
+     "start": 25.073,
+     "end": 25.313
+    },
+    {
+     "w": "cabin",
+     "start": 25.393,
+     "end": 25.793
+    },
+    {
+     "w": "is",
+     "start": 25.873,
+     "end": 25.953
+    },
+    {
+     "w": "hard",
+     "start": 26.073,
+     "end": 26.193
+    },
+    {
+     "w": "to",
+     "start": 26.273,
+     "end": 26.353
+    },
+    {
+     "w": "see",
+     "start": 26.433,
+     "end": 26.593
+    },
+    {
+     "w": "in.",
+     "start": 26.713,
+     "end": 27.033
+    },
+    {
+     "w": "How",
+     "start": 27.233,
+     "end": 27.313
+    },
+    {
+     "w": "do",
+     "start": 27.393,
+     "end": 27.433
+    },
+    {
+     "w": "you",
+     "start": 27.473,
+     "end": 27.553
+    },
+    {
+     "w": "find",
+     "start": 27.633,
+     "end": 27.713
+    },
+    {
+     "w": "the",
+     "start": 27.793,
+     "end": 27.873
+    },
+    {
+     "w": "exit?",
+     "start": 27.953,
+     "end": 28.513
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.693,
+   "end": 33.521,
+   "text": "Exit signs and floor lights are made to glow, so they show best in a dim cabin.",
+   "words": [
+    {
+     "w": "Exit",
+     "start": 28.693,
+     "end": 29.013
+    },
+    {
+     "w": "signs",
+     "start": 29.093,
+     "end": 29.413
+    },
+    {
+     "w": "and",
+     "start": 29.453,
+     "end": 29.493
+    },
+    {
+     "w": "floor",
+     "start": 29.653,
+     "end": 29.813
+    },
+    {
+     "w": "lights",
+     "start": 29.893,
+     "end": 30.213
+    },
+    {
+     "w": "are",
+     "start": 30.293,
+     "end": 30.373
+    },
+    {
+     "w": "made",
+     "start": 30.493,
+     "end": 30.613
+    },
+    {
+     "w": "to",
+     "start": 30.653,
+     "end": 30.693
+    },
+    {
+     "w": "glow,",
+     "start": 30.773,
+     "end": 31.413
+    },
+    {
+     "w": "so",
+     "start": 31.493,
+     "end": 31.653
+    },
+    {
+     "w": "they",
+     "start": 31.733,
+     "end": 31.813
+    },
+    {
+     "w": "show",
+     "start": 31.893,
+     "end": 32.053
+    },
+    {
+     "w": "best",
+     "start": 32.133,
+     "end": 32.453
+    },
+    {
+     "w": "in",
+     "start": 32.493,
+     "end": 32.533
+    },
+    {
+     "w": "a",
+     "start": 32.613,
+     "end": 32.693
+    },
+    {
+     "w": "dim",
+     "start": 32.773,
+     "end": 32.933
+    },
+    {
+     "w": "cabin.",
+     "start": 33.013,
+     "end": 33.733
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.871,
+   "end": 35.987,
+   "text": "Then why not keep it dim all flight?",
+   "words": [
+    {
+     "w": "Then",
+     "start": 33.871,
+     "end": 34.111
+    },
+    {
+     "w": "why",
+     "start": 34.271,
+     "end": 34.431
+    },
+    {
+     "w": "not",
+     "start": 34.511,
+     "end": 34.591
+    },
+    {
+     "w": "keep",
+     "start": 34.671,
+     "end": 34.831
+    },
+    {
+     "w": "it",
+     "start": 34.871,
+     "end": 34.911
+    },
+    {
+     "w": "dim",
+     "start": 34.991,
+     "end": 35.231
+    },
+    {
+     "w": "all",
+     "start": 35.311,
+     "end": 35.471
+    },
+    {
+     "w": "flight?",
+     "start": 35.551,
+     "end": 36.191
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 36.337,
+   "end": 41.201,
+   "text": "No one can leave a plane in the air. So the lights go low only for take-off and landing.",
+   "words": [
+    {
+     "w": "No",
+     "start": 36.337,
+     "end": 36.577
+    },
+    {
+     "w": "one",
+     "start": 36.657,
+     "end": 36.737
+    },
+    {
+     "w": "can",
+     "start": 36.817,
+     "end": 36.897
+    },
+    {
+     "w": "leave",
+     "start": 36.977,
+     "end": 37.057
+    },
+    {
+     "w": "a",
+     "start": 37.137,
+     "end": 37.217
+    },
+    {
+     "w": "plane",
+     "start": 37.297,
+     "end": 37.537
+    },
+    {
+     "w": "in",
+     "start": 37.577,
+     "end": 37.617
+    },
+    {
+     "w": "the",
+     "start": 37.697,
+     "end": 37.777
+    },
+    {
+     "w": "air.",
+     "start": 37.857,
+     "end": 38.407
+    },
+    {
+     "w": "So",
+     "start": 38.487,
+     "end": 38.567
+    },
+    {
+     "w": "the",
+     "start": 38.607,
+     "end": 38.647
+    },
+    {
+     "w": "lights",
+     "start": 38.767,
+     "end": 38.887
+    },
+    {
+     "w": "go",
+     "start": 38.967,
+     "end": 39.047
+    },
+    {
+     "w": "low",
+     "start": 39.207,
+     "end": 39.447
+    },
+    {
+     "w": "only",
+     "start": 39.527,
+     "end": 39.847
+    },
+    {
+     "w": "for",
+     "start": 39.927,
+     "end": 40.007
+    },
+    {
+     "w": "take-off",
+     "start": 40.087,
+     "end": 40.487
+    },
+    {
+     "w": "and",
+     "start": 40.567,
+     "end": 40.647
+    },
+    {
+     "w": "landing.",
+     "start": 40.727,
+     "end": 41.367
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 41.551,
+   "end": 46.174,
+   "text": "Follow along, because next we are building the white lines planes leave in the sky.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 41.551,
+     "end": 41.86
+    },
+    {
+     "w": "along,",
+     "start": 42.1,
+     "end": 42.5
+    },
+    {
+     "w": "because",
+     "start": 42.66,
+     "end": 42.82
+    },
+    {
+     "w": "next",
+     "start": 42.9,
+     "end": 43.22
+    },
+    {
+     "w": "we",
+     "start": 43.38,
+     "end": 43.46
+    },
+    {
+     "w": "are",
+     "start": 43.54,
+     "end": 43.62
+    },
+    {
+     "w": "building",
+     "start": 43.78,
+     "end": 43.94
+    },
+    {
+     "w": "the",
+     "start": 43.98,
+     "end": 44.02
+    },
+    {
+     "w": "white",
+     "start": 44.1,
+     "end": 44.34
+    },
+    {
+     "w": "lines",
+     "start": 44.42,
+     "end": 44.74
+    },
+    {
+     "w": "planes",
+     "start": 44.82,
+     "end": 45.14
+    },
+    {
+     "w": "leave",
+     "start": 45.22,
+     "end": 45.46
+    },
+    {
+     "w": "in",
+     "start": 45.5,
+     "end": 45.54
+    },
+    {
+     "w": "the",
+     "start": 45.58,
+     "end": 45.62
+    },
+    {
+     "w": "sky.",
+     "start": 45.7,
+     "end": 46.34
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.524,
+   "end": 49.298,
+   "text": "So the dim light gives your eyes a head start.",
+   "words": [
+    {
+     "w": "So",
+     "start": 46.524,
+     "end": 46.732
+    },
+    {
+     "w": "the",
+     "start": 46.972,
+     "end": 47.052
+    },
+    {
+     "w": "dim",
+     "start": 47.132,
+     "end": 47.372
+    },
+    {
+     "w": "light",
+     "start": 47.452,
+     "end": 47.692
+    },
+    {
+     "w": "gives",
+     "start": 47.772,
+     "end": 47.932
+    },
+    {
+     "w": "your",
+     "start": 48.012,
+     "end": 48.092
+    },
+    {
+     "w": "eyes",
+     "start": 48.172,
+     "end": 48.412
+    },
+    {
+     "w": "a",
+     "start": 48.452,
+     "end": 48.492
+    },
+    {
+     "w": "head",
+     "start": 48.572,
+     "end": 48.732
+    },
+    {
+     "w": "start.",
+     "start": 48.812,
+     "end": 49.452
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 49.648,
+   "end": 55.438,
+   "text": "Eyes need twenty to thirty minutes to see best in the dark. A dim cabin starts that clock early.",
+   "words": [
+    {
+     "w": "Eyes",
+     "start": 49.648,
+     "end": 49.939
+    },
+    {
+     "w": "need",
+     "start": 50.019,
+     "end": 50.259
+    },
+    {
+     "w": "twenty",
+     "start": 50.419,
+     "end": 50.579
+    },
+    {
+     "w": "to",
+     "start": 50.659,
+     "end": 50.819
+    },
+    {
+     "w": "thirty",
+     "start": 50.899,
+     "end": 51.059
+    },
+    {
+     "w": "minutes",
+     "start": 51.219,
+     "end": 51.539
+    },
+    {
+     "w": "to",
+     "start": 51.619,
+     "end": 51.659
+    },
+    {
+     "w": "see",
+     "start": 51.699,
+     "end": 51.859
+    },
+    {
+     "w": "best",
+     "start": 51.939,
+     "end": 52.259
+    },
+    {
+     "w": "in",
+     "start": 52.299,
+     "end": 52.339
+    },
+    {
+     "w": "the",
+     "start": 52.379,
+     "end": 52.419
+    },
+    {
+     "w": "dark.",
+     "start": 52.499,
+     "end": 52.948
+    },
+    {
+     "w": "A",
+     "start": 53.119,
+     "end": 53.199
+    },
+    {
+     "w": "dim",
+     "start": 53.319,
+     "end": 53.439
+    },
+    {
+     "w": "cabin",
+     "start": 53.519,
+     "end": 53.919
+    },
+    {
+     "w": "starts",
+     "start": 53.999,
+     "end": 54.319
+    },
+    {
+     "w": "that",
+     "start": 54.399,
+     "end": 54.479
+    },
+    {
+     "w": "clock",
+     "start": 54.559,
+     "end": 54.879
+    },
+    {
+     "w": "early.",
+     "start": 54.959,
+     "end": 55.679
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 55.788,
+   "end": 59.417,
+   "text": "And congrats, you just built a dimmed airplane cabin yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 55.788,
+     "end": 55.927
+    },
+    {
+     "w": "congrats,",
+     "start": 56.047,
+     "end": 56.887
+    },
+    {
+     "w": "you",
+     "start": 56.967,
+     "end": 57.047
+    },
+    {
+     "w": "just",
+     "start": 57.127,
+     "end": 57.207
+    },
+    {
+     "w": "built",
+     "start": 57.287,
+     "end": 57.447
+    },
+    {
+     "w": "a",
+     "start": 57.527,
+     "end": 57.607
+    },
+    {
+     "w": "dimmed",
+     "start": 57.687,
+     "end": 58.007
+    },
+    {
+     "w": "airplane",
+     "start": 58.127,
+     "end": 58.407
+    },
+    {
+     "w": "cabin",
+     "start": 58.487,
+     "end": 58.727
+    },
+    {
+     "w": "yourself.",
+     "start": 58.807,
+     "end": 59.607
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 59.767,
+   "end": 63.751,
+   "text": "And the only bright screen in the dark cabin is always your neighbor's phone.",
+   "words": [
+    {
+     "w": "And",
+     "start": 59.767,
+     "end": 59.881
+    },
+    {
+     "w": "the",
+     "start": 59.921,
+     "end": 59.961
+    },
+    {
+     "w": "only",
+     "start": 60.041,
+     "end": 60.281
+    },
+    {
+     "w": "bright",
+     "start": 60.361,
+     "end": 60.601
+    },
+    {
+     "w": "screen",
+     "start": 60.681,
+     "end": 60.921
+    },
+    {
+     "w": "in",
+     "start": 61.001,
+     "end": 61.041
+    },
+    {
+     "w": "the",
+     "start": 61.081,
+     "end": 61.161
+    },
+    {
+     "w": "dark",
+     "start": 61.241,
+     "end": 61.401
+    },
+    {
+     "w": "cabin",
+     "start": 61.481,
+     "end": 61.961
+    },
+    {
+     "w": "is",
+     "start": 62.041,
+     "end": 62.281
+    },
+    {
+     "w": "always",
+     "start": 62.361,
+     "end": 62.761
+    },
+    {
+     "w": "your",
+     "start": 62.841,
+     "end": 62.921
+    },
+    {
+     "w": "neighbor's",
+     "start": 63.041,
+     "end": 63.241
+    },
+    {
+     "w": "phone.",
+     "start": 63.321,
+     "end": 63.881
+    }
+   ]
+  }
+ ]
+}
