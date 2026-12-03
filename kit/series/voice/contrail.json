@@ -1,0 +1,1153 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 74.822,
+ "words": 206,
+ "words_per_sec": 2.75,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.3,
+   "text": "The white line behind a plane is a cloud the plane makes.",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.148
+    },
+    {
+     "w": "white",
+     "start": 0.228,
+     "end": 0.388
+    },
+    {
+     "w": "line",
+     "start": 0.468,
+     "end": 0.628
+    },
+    {
+     "w": "behind",
+     "start": 0.708,
+     "end": 0.948
+    },
+    {
+     "w": "a",
+     "start": 1.028,
+     "end": 1.068
+    },
+    {
+     "w": "plane",
+     "start": 1.108,
+     "end": 1.588
+    },
+    {
+     "w": "is",
+     "start": 1.668,
+     "end": 1.748
+    },
+    {
+     "w": "a",
+     "start": 1.828,
+     "end": 1.908
+    },
+    {
+     "w": "cloud",
+     "start": 1.988,
+     "end": 2.308
+    },
+    {
+     "w": "the",
+     "start": 2.388,
+     "end": 2.468
+    },
+    {
+     "w": "plane",
+     "start": 2.588,
+     "end": 2.708
+    },
+    {
+     "w": "makes.",
+     "start": 2.788,
+     "end": 3.348
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.65,
+   "end": 8.951,
+   "text": "Some lines fade in seconds, and others last for hours. So what decides it?",
+   "words": [
+    {
+     "w": "Some",
+     "start": 3.65,
+     "end": 3.89
+    },
+    {
+     "w": "lines",
+     "start": 3.97,
+     "end": 4.21
+    },
+    {
+     "w": "fade",
+     "start": 4.29,
+     "end": 4.53
+    },
+    {
+     "w": "in",
+     "start": 4.61,
+     "end": 4.69
+    },
+    {
+     "w": "seconds,",
+     "start": 4.85,
+     "end": 5.57
+    },
+    {
+     "w": "and",
+     "start": 5.69,
+     "end": 5.81
+    },
+    {
+     "w": "others",
+     "start": 5.97,
+     "end": 6.29
+    },
+    {
+     "w": "last",
+     "start": 6.37,
+     "end": 6.61
+    },
+    {
+     "w": "for",
+     "start": 6.69,
+     "end": 6.77
+    },
+    {
+     "w": "hours.",
+     "start": 6.85,
+     "end": 7.49
+    },
+    {
+     "w": "So",
+     "start": 7.68,
+     "end": 7.84
+    },
+    {
+     "w": "what",
+     "start": 8.08,
+     "end": 8.24
+    },
+    {
+     "w": "decides",
+     "start": 8.32,
+     "end": 8.72
+    },
+    {
+     "w": "it?",
+     "start": 8.8,
+     "end": 9.12
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.301,
+   "end": 15.142,
+   "text": "A jet burns fuel, and burning fuel makes water. It leaves as hot, invisible vapor.",
+   "words": [
+    {
+     "w": "A",
+     "start": 9.301,
+     "end": 9.446
+    },
+    {
+     "w": "jet",
+     "start": 9.526,
+     "end": 9.766
+    },
+    {
+     "w": "burns",
+     "start": 9.846,
+     "end": 10.166
+    },
+    {
+     "w": "fuel,",
+     "start": 10.246,
+     "end": 10.806
+    },
+    {
+     "w": "and",
+     "start": 10.886,
+     "end": 11.046
+    },
+    {
+     "w": "burning",
+     "start": 11.206,
+     "end": 11.446
+    },
+    {
+     "w": "fuel",
+     "start": 11.606,
+     "end": 11.846
+    },
+    {
+     "w": "makes",
+     "start": 11.926,
+     "end": 12.166
+    },
+    {
+     "w": "water.",
+     "start": 12.246,
+     "end": 12.816
+    },
+    {
+     "w": "It",
+     "start": 12.896,
+     "end": 12.976
+    },
+    {
+     "w": "leaves",
+     "start": 13.056,
+     "end": 13.296
+    },
+    {
+     "w": "as",
+     "start": 13.416,
+     "end": 13.536
+    },
+    {
+     "w": "hot,",
+     "start": 13.696,
+     "end": 14.016
+    },
+    {
+     "w": "invisible",
+     "start": 14.296,
+     "end": 14.576
+    },
+    {
+     "w": "vapor.",
+     "start": 14.656,
+     "end": 15.376
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.492,
+   "end": 19.206,
+   "text": "But vapor is invisible. So where does the white come from?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.492,
+     "end": 15.65
+    },
+    {
+     "w": "vapor",
+     "start": 15.81,
+     "end": 16.21
+    },
+    {
+     "w": "is",
+     "start": 16.29,
+     "end": 16.37
+    },
+    {
+     "w": "invisible.",
+     "start": 16.45,
+     "end": 17.3
+    },
+    {
+     "w": "So",
+     "start": 17.38,
+     "end": 17.62
+    },
+    {
+     "w": "where",
+     "start": 17.86,
+     "end": 18.02
+    },
+    {
+     "w": "does",
+     "start": 18.1,
+     "end": 18.18
+    },
+    {
+     "w": "the",
+     "start": 18.22,
+     "end": 18.26
+    },
+    {
+     "w": "white",
+     "start": 18.34,
+     "end": 18.58
+    },
+    {
+     "w": "come",
+     "start": 18.66,
+     "end": 18.74
+    },
+    {
+     "w": "from?",
+     "start": 18.82,
+     "end": 19.38
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.556,
+   "end": 28.003,
+   "text": "Up high, the air is far below freezing. Behind the engine, the vapor freezes onto specks of soot. The line is a thin cloud of ice.",
+   "words": [
+    {
+     "w": "Up",
+     "start": 19.556,
+     "end": 19.737
+    },
+    {
+     "w": "high,",
+     "start": 19.817,
+     "end": 20.377
+    },
+    {
+     "w": "the",
+     "start": 20.457,
+     "end": 20.537
+    },
+    {
+     "w": "air",
+     "start": 20.657,
+     "end": 20.777
+    },
+    {
+     "w": "is",
+     "start": 20.857,
+     "end": 20.937
+    },
+    {
+     "w": "far",
+     "start": 21.097,
+     "end": 21.337
+    },
+    {
+     "w": "below",
+     "start": 21.417,
+     "end": 21.577
+    },
+    {
+     "w": "freezing.",
+     "start": 21.657,
+     "end": 22.217
+    },
+    {
+     "w": "Behind",
+     "start": 22.427,
+     "end": 22.747
+    },
+    {
+     "w": "the",
+     "start": 22.787,
+     "end": 22.827
+    },
+    {
+     "w": "engine,",
+     "start": 22.907,
+     "end": 23.467
+    },
+    {
+     "w": "the",
+     "start": 23.507,
+     "end": 23.547
+    },
+    {
+     "w": "vapor",
+     "start": 23.627,
+     "end": 23.947
+    },
+    {
+     "w": "freezes",
+     "start": 24.027,
+     "end": 24.427
+    },
+    {
+     "w": "onto",
+     "start": 24.507,
+     "end": 24.747
+    },
+    {
+     "w": "specks",
+     "start": 24.827,
+     "end": 25.067
+    },
+    {
+     "w": "of",
+     "start": 25.107,
+     "end": 25.147
+    },
+    {
+     "w": "soot.",
+     "start": 25.307,
+     "end": 25.827
+    },
+    {
+     "w": "The",
+     "start": 25.867,
+     "end": 25.907
+    },
+    {
+     "w": "line",
+     "start": 25.987,
+     "end": 26.387
+    },
+    {
+     "w": "is",
+     "start": 26.427,
+     "end": 26.467
+    },
+    {
+     "w": "a",
+     "start": 26.547,
+     "end": 26.707
+    },
+    {
+     "w": "thin",
+     "start": 26.787,
+     "end": 26.947
+    },
+    {
+     "w": "cloud",
+     "start": 27.027,
+     "end": 27.267
+    },
+    {
+     "w": "of",
+     "start": 27.347,
+     "end": 27.427
+    },
+    {
+     "w": "ice.",
+     "start": 27.507,
+     "end": 28.147
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 28.353,
+   "end": 32.48,
+   "text": "But then every line would last. Why do some vanish in seconds?",
+   "words": [
+    {
+     "w": "But",
+     "start": 28.353,
+     "end": 28.489
+    },
+    {
+     "w": "then",
+     "start": 28.569,
+     "end": 28.809
+    },
+    {
+     "w": "every",
+     "start": 29.049,
+     "end": 29.289
+    },
+    {
+     "w": "line",
+     "start": 29.369,
+     "end": 29.609
+    },
+    {
+     "w": "would",
+     "start": 29.689,
+     "end": 29.769
+    },
+    {
+     "w": "last.",
+     "start": 29.849,
+     "end": 30.453
+    },
+    {
+     "w": "Why",
+     "start": 30.609,
+     "end": 30.689
+    },
+    {
+     "w": "do",
+     "start": 30.769,
+     "end": 30.929
+    },
+    {
+     "w": "some",
+     "start": 31.049,
+     "end": 31.169
+    },
+    {
+     "w": "vanish",
+     "start": 31.249,
+     "end": 31.649
+    },
+    {
+     "w": "in",
+     "start": 31.729,
+     "end": 31.809
+    },
+    {
+     "w": "seconds?",
+     "start": 31.889,
+     "end": 32.609
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.83,
+   "end": 39.568,
+   "text": "In dry air, ice turns back into vapor, so the line fades fast. In humid air, it stays for hours.",
+   "words": [
+    {
+     "w": "In",
+     "start": 32.83,
+     "end": 32.97
+    },
+    {
+     "w": "dry",
+     "start": 33.05,
+     "end": 33.29
+    },
+    {
+     "w": "air,",
+     "start": 33.37,
+     "end": 33.85
+    },
+    {
+     "w": "ice",
+     "start": 33.93,
+     "end": 34.17
+    },
+    {
+     "w": "turns",
+     "start": 34.29,
+     "end": 34.49
+    },
+    {
+     "w": "back",
+     "start": 34.61,
+     "end": 34.73
+    },
+    {
+     "w": "into",
+     "start": 34.85,
+     "end": 34.97
+    },
+    {
+     "w": "vapor,",
+     "start": 35.05,
+     "end": 35.61
+    },
+    {
+     "w": "so",
+     "start": 35.69,
+     "end": 35.77
+    },
+    {
+     "w": "the",
+     "start": 35.81,
+     "end": 35.85
+    },
+    {
+     "w": "line",
+     "start": 35.93,
+     "end": 36.17
+    },
+    {
+     "w": "fades",
+     "start": 36.25,
+     "end": 36.49
+    },
+    {
+     "w": "fast.",
+     "start": 36.57,
+     "end": 37.29
+    },
+    {
+     "w": "In",
+     "start": 37.37,
+     "end": 37.45
+    },
+    {
+     "w": "humid",
+     "start": 37.53,
+     "end": 37.77
+    },
+    {
+     "w": "air,",
+     "start": 37.85,
+     "end": 38.25
+    },
+    {
+     "w": "it",
+     "start": 38.33,
+     "end": 38.41
+    },
+    {
+     "w": "stays",
+     "start": 38.45,
+     "end": 38.65
+    },
+    {
+     "w": "for",
+     "start": 38.77,
+     "end": 38.89
+    },
+    {
+     "w": "hours.",
+     "start": 39.17,
+     "end": 39.69
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 39.918,
+   "end": 44.489,
+   "text": "But long lines spread into thin clouds. Can pilots dodge wet air?",
+   "words": [
+    {
+     "w": "But",
+     "start": 39.918,
+     "end": 40.058
+    },
+    {
+     "w": "long",
+     "start": 40.138,
+     "end": 40.378
+    },
+    {
+     "w": "lines",
+     "start": 40.458,
+     "end": 40.858
+    },
+    {
+     "w": "spread",
+     "start": 41.018,
+     "end": 41.178
+    },
+    {
+     "w": "into",
+     "start": 41.298,
+     "end": 41.418
+    },
+    {
+     "w": "thin",
+     "start": 41.578,
+     "end": 41.738
+    },
+    {
+     "w": "clouds.",
+     "start": 41.818,
+     "end": 42.458
+    },
+    {
+     "w": "Can",
+     "start": 42.658,
+     "end": 42.818
+    },
+    {
+     "w": "pilots",
+     "start": 42.898,
+     "end": 43.298
+    },
+    {
+     "w": "dodge",
+     "start": 43.458,
+     "end": 43.778
+    },
+    {
+     "w": "wet",
+     "start": 43.858,
+     "end": 44.018
+    },
+    {
+     "w": "air?",
+     "start": 44.098,
+     "end": 44.658
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 44.839,
+   "end": 52.246,
+   "text": "Forecasters now map it. In trials, pilots flew about three hundred meters higher or lower, and far fewer lines formed.",
+   "words": [
+    {
+     "w": "Forecasters",
+     "start": 44.839,
+     "end": 45.54
+    },
+    {
+     "w": "now",
+     "start": 45.62,
+     "end": 45.78
+    },
+    {
+     "w": "map",
+     "start": 45.86,
+     "end": 46.1
+    },
+    {
+     "w": "it.",
+     "start": 46.18,
+     "end": 46.46
+    },
+    {
+     "w": "In",
+     "start": 46.54,
+     "end": 46.62
+    },
+    {
+     "w": "trials,",
+     "start": 46.7,
+     "end": 47.34
+    },
+    {
+     "w": "pilots",
+     "start": 47.38,
+     "end": 47.74
+    },
+    {
+     "w": "flew",
+     "start": 47.82,
+     "end": 47.98
+    },
+    {
+     "w": "about",
+     "start": 48.14,
+     "end": 48.3
+    },
+    {
+     "w": "three",
+     "start": 48.38,
+     "end": 48.54
+    },
+    {
+     "w": "hundred",
+     "start": 48.62,
+     "end": 48.78
+    },
+    {
+     "w": "meters",
+     "start": 48.86,
+     "end": 49.18
+    },
+    {
+     "w": "higher",
+     "start": 49.26,
+     "end": 49.66
+    },
+    {
+     "w": "or",
+     "start": 49.7,
+     "end": 49.74
+    },
+    {
+     "w": "lower,",
+     "start": 49.9,
+     "end": 50.46
+    },
+    {
+     "w": "and",
+     "start": 50.58,
+     "end": 50.7
+    },
+    {
+     "w": "far",
+     "start": 50.82,
+     "end": 50.94
+    },
+    {
+     "w": "fewer",
+     "start": 51.1,
+     "end": 51.34
+    },
+    {
+     "w": "lines",
+     "start": 51.42,
+     "end": 51.74
+    },
+    {
+     "w": "formed.",
+     "start": 51.82,
+     "end": 52.38
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 52.596,
+   "end": 55.981,
+   "text": "Follow along, because next we are building a stethoscope.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 52.596,
+     "end": 52.868
+    },
+    {
+     "w": "along,",
+     "start": 52.948,
+     "end": 53.508
+    },
+    {
+     "w": "because",
+     "start": 53.668,
+     "end": 53.828
+    },
+    {
+     "w": "next",
+     "start": 53.908,
+     "end": 54.308
+    },
+    {
+     "w": "we",
+     "start": 54.468,
+     "end": 54.548
+    },
+    {
+     "w": "are",
+     "start": 54.628,
+     "end": 54.708
+    },
+    {
+     "w": "building",
+     "start": 54.868,
+     "end": 55.028
+    },
+    {
+     "w": "a",
+     "start": 55.108,
+     "end": 55.188
+    },
+    {
+     "w": "stethoscope.",
+     "start": 55.268,
+     "end": 56.228
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 56.331,
+   "end": 61.202,
+   "text": "Wet air decides it. Dry air erases the line, and humid air keeps it.",
+   "words": [
+    {
+     "w": "Wet",
+     "start": 56.331,
+     "end": 56.571
+    },
+    {
+     "w": "air",
+     "start": 56.651,
+     "end": 56.891
+    },
+    {
+     "w": "decides",
+     "start": 57.011,
+     "end": 57.371
+    },
+    {
+     "w": "it.",
+     "start": 57.491,
+     "end": 57.661
+    },
+    {
+     "w": "Dry",
+     "start": 57.851,
+     "end": 58.091
+    },
+    {
+     "w": "air",
+     "start": 58.171,
+     "end": 58.411
+    },
+    {
+     "w": "erases",
+     "start": 58.491,
+     "end": 58.971
+    },
+    {
+     "w": "the",
+     "start": 59.051,
+     "end": 59.091
+    },
+    {
+     "w": "line,",
+     "start": 59.131,
+     "end": 59.691
+    },
+    {
+     "w": "and",
+     "start": 59.771,
+     "end": 59.851
+    },
+    {
+     "w": "humid",
+     "start": 59.931,
+     "end": 60.251
+    },
+    {
+     "w": "air",
+     "start": 60.331,
+     "end": 60.491
+    },
+    {
+     "w": "keeps",
+     "start": 60.651,
+     "end": 60.891
+    },
+    {
+     "w": "it.",
+     "start": 60.971,
+     "end": 61.371
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 61.552,
+   "end": 66.661,
+   "text": "Ten kilometers up, air is wet enough to keep a line only five to ten percent of the time.",
+   "words": [
+    {
+     "w": "Ten",
+     "start": 61.552,
+     "end": 61.693
+    },
+    {
+     "w": "kilometers",
+     "start": 61.773,
+     "end": 62.253
+    },
+    {
+     "w": "up,",
+     "start": 62.413,
+     "end": 62.863
+    },
+    {
+     "w": "air",
+     "start": 62.983,
+     "end": 63.103
+    },
+    {
+     "w": "is",
+     "start": 63.183,
+     "end": 63.263
+    },
+    {
+     "w": "wet",
+     "start": 63.343,
+     "end": 63.423
+    },
+    {
+     "w": "enough",
+     "start": 63.503,
+     "end": 63.743
+    },
+    {
+     "w": "to",
+     "start": 63.783,
+     "end": 63.823
+    },
+    {
+     "w": "keep",
+     "start": 63.903,
+     "end": 64.063
+    },
+    {
+     "w": "a",
+     "start": 64.103,
+     "end": 64.143
+    },
+    {
+     "w": "line",
+     "start": 64.303,
+     "end": 64.463
+    },
+    {
+     "w": "only",
+     "start": 64.543,
+     "end": 64.863
+    },
+    {
+     "w": "five",
+     "start": 64.983,
+     "end": 65.103
+    },
+    {
+     "w": "to",
+     "start": 65.183,
+     "end": 65.423
+    },
+    {
+     "w": "ten",
+     "start": 65.503,
+     "end": 65.583
+    },
+    {
+     "w": "percent",
+     "start": 65.663,
+     "end": 65.983
+    },
+    {
+     "w": "of",
+     "start": 66.023,
+     "end": 66.063
+    },
+    {
+     "w": "the",
+     "start": 66.103,
+     "end": 66.143
+    },
+    {
+     "w": "time.",
+     "start": 66.223,
+     "end": 66.783
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 67.011,
+   "end": 70.027,
+   "text": "And congrats, you just built a contrail yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.011,
+     "end": 67.171
+    },
+    {
+     "w": "congrats,",
+     "start": 67.251,
+     "end": 68.131
+    },
+    {
+     "w": "you",
+     "start": 68.211,
+     "end": 68.371
+    },
+    {
+     "w": "just",
+     "start": 68.451,
+     "end": 68.531
+    },
+    {
+     "w": "built",
+     "start": 68.611,
+     "end": 68.771
+    },
+    {
+     "w": "a",
+     "start": 68.811,
+     "end": 68.851
+    },
+    {
+     "w": "contrail",
+     "start": 68.931,
+     "end": 69.331
+    },
+    {
+     "w": "yourself.",
+     "start": 69.451,
+     "end": 70.211
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 70.377,
+   "end": 74.822,
+   "text": "And a line that stays all afternoon may be a plane's only weather forecast.",
+   "words": [
+    {
+     "w": "And",
+     "start": 70.377,
+     "end": 70.495
+    },
+    {
+     "w": "a",
+     "start": 70.522,
+     "end": 70.548
+    },
+    {
+     "w": "line",
+     "start": 70.575,
+     "end": 70.815
+    },
+    {
+     "w": "that",
+     "start": 70.895,
+     "end": 70.975
+    },
+    {
+     "w": "stays",
+     "start": 71.055,
+     "end": 71.375
+    },
+    {
+     "w": "all",
+     "start": 71.455,
+     "end": 71.615
+    },
+    {
+     "w": "afternoon",
+     "start": 71.695,
+     "end": 72.335
+    },
+    {
+     "w": "may",
+     "start": 72.575,
+     "end": 72.735
+    },
+    {
+     "w": "be",
+     "start": 72.775,
+     "end": 72.815
+    },
+    {
+     "w": "a",
+     "start": 72.895,
+     "end": 72.975
+    },
+    {
+     "w": "plane's",
+     "start": 73.095,
+     "end": 73.455
+    },
+    {
+     "w": "only",
+     "start": 73.535,
+     "end": 73.775
+    },
+    {
+     "w": "weather",
+     "start": 73.895,
+     "end": 74.015
+    },
+    {
+     "w": "forecast.",
+     "start": 74.095,
+     "end": 74.975
+    }
+   ]
+  }
+ ]
+}
