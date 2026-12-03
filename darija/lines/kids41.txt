@@ -8,5 +8,5 @@ A | p05k | Okay, I'll take it!
 A | w5 | Vegetable!
 L | v1 | I eat a vegetable every day.
 L | Lw | Vegetable!
-A | Asl | Vej... tuhbul.
-L | Lsl | Vej... tuhbul.
+A | Asl | Vej... tubl.
+L | Lsl | Vej... tubl.
