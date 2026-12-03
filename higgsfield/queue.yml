@@ -473,6 +473,31 @@
 #    bicycle chain, all at zero in LINEUP.md and ./episodes.yml; hooks graded 6.1, 5.9, 6.1, 6.1 (the first dash-cam
 #    hook graded 7.7 and was reworded); the pages differ on whether foam helps cleaning (shampoo), on whether alcohol
 #    kills germs (mouthwash), on clip length and the lock (dash cam) and on who invented the roller chain.
+# 38) Dec 2 19:05 entry (run 212, cloud, no Chrome; the 212th run in a row without a browser): ToolSearch (the eight
+#    exact Claude in Chrome names, the built-in browser's browser_repl and a keyword search) found no browser tool, so
+#    no History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2 todo, none
+#    generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged; free_gens lists only "cameo",
+#    untouched); show_generations (12 items, every state): nothing generating; the newest are still the scary chat's
+#    Bhangarh Fort pictures, 13:46 to 13:58 PT. list_triggers at 19:03: the sibling "Higgsfield runner (this
+#    computer)" (trig_016hZ7y3HSktsrgbo86WDWGP) fired 18:08 PT and succeeded (2 min 18 s); this task
+#    (trig_01NPjox2BW13X1wFiNq8vZ6Q) still has no Chrome. No video job, no stills, no new pair (point 3). Git: the
+#    stored prompt's "git pull --rebase" timed out again (2 minutes, exit 143; no lock or half rebase was left, HEAD
+#    stayed detached at origin/main's tip); "timeout 100 git fetch --negotiation-tip=HEAD origin main" then took 0.5 s
+#    and "git checkout -B main origin/main" worked: make that the FIRST git call. Four everyday builds went into
+#    ideas.md (the 19:05 entry, items 1 to 4), all at zero in ideas.md, LINEUP.md, ./episodes.yml and the file names
+#    in kit/series: the music box (a steel comb plucked by pins on a cylinder or a disc; the pages differ on who made
+#    the first one, 1796 against "about 1770"; no page mentions a sound board), binoculars (prisms turn the picture
+#    upright and fold the light path; the pages differ on the telescope's age and on what Porro did in 1854), the
+#    combination lock (wheels with gates, a fence, a cam and a drive pin; ScienceInsights names a lock paper under the
+#    wrong journal, the "firsts" on the pages are different things and no page gives the tolerance) and ski wax (a
+#    water film melted by friction, not by pressure; the pages differ on the film's thickness and on whether modern
+#    bases need glide wax; the FIS fluoro-wax ban season, 2020/21, is Wikipedia only). Hooks graded with
+#    check_hook.py's grade(): 4.2, 6.7, 5.6, 3.6 (limit 7.0). Quote check by SendMessage to the four readers (124
+#    strings, 19 claims, no re-fetch): seven fixes made (listed in the entry). Trends and free sources: nothing new in
+#    19 searches (the entry lists them): Year in Search 2026 and Pinterest Predicts 2027 were still not live at about
+#    18:50 PT (the Pinterest webinar is Dec 10) and Year on TikTok 2026 has no page: re-search Dec 3 to 5; Seedance
+#    3.0 shows only resellers' pages. New names at zero for the next builds pass: the zero list at the end of the
+#    19:05 entry (periscope, turnstile, eyeglasses, spinning top, glitter and more).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
