@@ -4087,3 +4087,10 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   well: push its posts with [skip ci], dispatch nothing, say so first in the owner message. (4) When English requests are
   back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past `at:` into now + 2
   min, so several posts would go out together and the `next:` chain would be out of order).
+- THE HANDOFF DOC WAS EASIER TONIGHT (updates the note of the midday run of Dec 2 above): `project_read` of
+  claude/build-it-series-handoff.md returned a `local_file` path (read-only, in memory) and NO inline text, so nothing
+  big entered the conversation. Do: `project_read`, `cat <local_file> > handoff-new.md` in the working directory, insert the
+  entry under the "## Daily production log" line and change the "updated" stamp on line 1 (a few lines of python), then
+  `project_write` with `local_path` = that copy (it answered `replaced: true`), `project_read` again, `cmp` the local_file
+  against the copy, delete the copy. The read came right before the write in the same turn, so the "read it in THIS
+  conversation" guard was met. The evening run's doc entry went in at 04:40Z (Dec 3).
