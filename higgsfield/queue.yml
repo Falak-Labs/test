@@ -749,6 +749,17 @@
 #    filter that contains theverge.com (HTTP 400 three times; one domain plus a date fragment such as "2026/12/02" lists that site's
 #    articles of the day). Not searched this pass: Year in Search 2026, Pinterest Predicts 2027, Year on TikTok 2026 (re-search Dec
 #    4 and 5). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 55) Dec 3 09:06 entry (run 226, second pass, cloud, no Chrome): nothing new on the browser, the MCP or git since point 54
+#    (origin/main was b37145f after the 09:01 push). NEW in ideas.md (entry 09:05): Spotify's own newsroom page of Dec 5 2025
+#    ("Surprised by Your 2025 Wrapped? Here's a Look at How the Data Comes to Life") answers what point 54 left open: "a 'listen' is
+#    counted once a track has been played for more than 30 seconds" and the counting stops in mid November "to ensure we have enough
+#    time to check the data and get everything ready for launch day" (the 2026 pages give the Nov 15 date but no reason); the AP
+#    story of Dec 3 2025 quotes Spotify's marketing chief ("Rooted into Wrapped is human creativity,"). The project doc
+#    claude/build-it-wrapped-week-brief.md is updated; the hook "If you count songs after thirty seconds, ..." is now sourced. Dead
+#    ends not to retry: Gemini 4 Live (Dec 2: a voice model, nothing on creative tools or free limits), the Express Tribune
+#    paraphrase of an unnamed Spotify statement (quote Spotify's page instead), Distractify and the Medium post on the November
+#    cut-off (guesses), Techloy (paywalled where its explanation starts). Tip: search the key words of a paraphrase to find the
+#    primary source. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
