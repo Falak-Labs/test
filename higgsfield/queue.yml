@@ -710,6 +710,19 @@
 #    creators.instagram.com/blog/ai-generated-profile-label (SERVER_ERROR), MediaPost 417580 and TechSpot 113695 (client_error),
 #    SocialBee's Instagram tracker (SERVER_ERROR) and the body of TI's SLOA194; SocialBee's TikTok and YouTube trackers are already in
 #    the 02:05 entry. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 52) Dec 3 06:17 entry (run 223, second pass, cloud, no Chrome): the ideas.md entry 06:17 answers the open questions of item A
+#    in point 51 with Meta's own help page, Instagram's own help page and four more news pages. Settled: (a) Instagram's help
+#    page lists "A reel narrated with a realistic AI-generated voiceover" among content that requires a label, so our AI voices
+#    (Miles, Mansour) on every build are in the named example, not only the 20 builds with look: sd; a cartoon-style video is on
+#    the exempt list of both help pages; (b) the label is called "Made with AI" and is switched on while creating the post or
+#    reel ("Label as made with AI"); no page gives steps for a post already shared; (c) the rollout began Dec 2 ("applies
+#    immediately" per Tech Times UK); (d) Instagram says a proactive label does not hurt distribution (Adgully); (e) on no page:
+#    a definition of "realistic", how many misses make a repeat case, how long a limit lasts, which countries. Open code item
+#    for the owner or a production run (this runner changes no scripts): scripts/post.py sends no AI flag (grep found none); the
+#    plan on ideas.md line 185 (find Buffer's AI-Generated field with scripts/inspect_api.py in CI, set it in post.py) now
+#    applies to every build with an AI voice, not only look: sd. Dead ends not to retry: Meta's Transparency Center page (a
+#    769-character shell) and creators.instagram.com (SERVER_ERROR on its other post). Queue unchanged (80 jobs, 44 done, 34
+#    skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
