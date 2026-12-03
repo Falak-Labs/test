@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 13: You vs Common Sense. show/handoff.py turns this into the upload sheet.
+date: 2026-12-04                 # the Pacific day it goes public
+chapters:
+  en: ["No holes. No dents. No bends.", "Level 1: the parachute hole vs the swing", "Level 2: the dimple vs the swirl",
+       "Level 3: the halo vs the crash", "Final level: the bending wing vs the gust", "Results"]
+  ar: ["بدون فتحة ولا حفر ولا انحناء", "المرحلة الأولى: فتحة الباراشوت والتمايل", "المرحلة الثانية: حفر الكورة والدوامة",
+       "المرحلة الثالثة: حلقة الحماية والحادث", "المرحلة الأخيرة: الجناح المنحني والهزة", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs Common Sense 🪂 Why Parachutes Have Holes + 3 More"
+    desc: |
+      No holes. No dents. No bends. Four levels, four designs that look like mistakes, and you beat them with a small hole, a few hundred dents, a hoop of titanium and a wing that bends.
+
+      {chapters}
+
+      Every level is a real build. A parachute has a hole in the top, half a meter across on cloth over ten meters wide: trapped air spills out one edge, then the other, so the parachute swings, and the hole lets it out the top so you stay steady. A smooth golf ball would fly only about half as far, because dimples stir the thin layer of air touching the ball into tiny swirls that hold on longer, and most balls have 300 to 500 of them.
+      A Formula 1 halo is a hoop of titanium on three arms that must hold twelve tons, about a bus, and every driver must still climb out in under five seconds. And engineers bent a test wing up 7.4 meters, as high as a two-story house, until it snapped at almost one and a half times the worst load: in 2006 a giant airliner's test wing broke within three percent of the computer's target.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "A Parachute Has a Hole on Purpose 🪂 Survival Mode: You vs Common Sense"
+    desc: |
+      Level 1 of 4: The sky. A parachute has a hole in the top, on purpose. Air trapped under the cloth spills out one edge, then the other, and the parachute swings. A small hole lets it out the top, so you stay steady.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs Common Sense".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد المنطق 🪂 فتحة الباراشوت وحفر الكورة وأكثر"
+    desc: |
+      بدون فتحة. بدون حفر. بدون انحناء. أربع مراحل وأربعة تصاميم تبان غلط، وأنت تهزمها بفتحة صغيرة وحفر في الكورة وحلقة تيتانيوم وجناح ينحني.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. الباراشوت فيه فتحة فوق، نص متر في قماش عرضه أكثر من عشرة أمتار: الهواء المحبوس يطلع من طرف وبعدين من الثاني فيتمايل الباراشوت، والفتحة تطلّعه من فوق فيثبت. وكورة الجولف الناعمة تطير نص المسافة بس، لأن الحفر تلخبط طبقة الهوا اللي تلمس الكورة لدوامات صغيرة تمسكها أطول، وأغلب الكور فيها ثلاث مية لخمس مية حفرة.
+      وحلقة الفورمولا من التيتانيوم على ثلاث أذرع لازم تتحمل اثني عشر طن، يعني وزن باص، ولازم السائق يطلع في أقل من خمس ثواني. والمهندسين ثنّوا جناح اختبار لفوق سبعة أمتار وأربعين سنتي، بارتفاع بيت من دورين، لحد ما انكسر قريب من مرة ونص من أكبر حمل: وفي ألفين وستة انكسر جناح اختبار لطيارة ضخمة بفرق ثلاثة في المية عن هدف الكمبيوتر.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "الباراشوت فيه فتحة وهي مقصودة 🪂 طور البقاء: أنت ضد المنطق"
+    desc: |
+      المرحلة الأولى من أربع: السما. الباراشوت فيه فتحة فوق وهي مقصودة. الهواء المحبوس يطلع من طرف وبعدين من الثاني فيتمايل الباراشوت. والفتحة تطلّعه من فوق فيثبت.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد المنطق".
+      #Shorts #هندسة #طور_البقاء

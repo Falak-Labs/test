@@ -1,0 +1,43 @@
+episode: sm13                     # Survival Mode 13: You vs Common Sense (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-04
+video:
+  en: media/sm13-en.mp4
+  ar: media/sm13-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm13 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, and a posting run needs about 2 to open the account plus 1 per target: the
+# English TikTok + Instagram posts of sm11, sm12 and sm13 cannot be queued before Dec 10 either, unless the owner upgrades
+# Buffer or posts media/sm13-en.mp4 and media/sm13-ar.mp4 by hand. Read state/buffer-quota.json before a release.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-04T20:15:00Z"      # 12:15 PT Fri Dec 4; the full video goes public on YouTube at 10:00 PT
+  title: "A Parachute Has a Hole on Purpose 🪂 Survival Mode: You vs Common Sense"
+  text: |
+    No holes. No dents. No bends. 🪂
+    Level 1: The sky. A parachute has a hole in the top, on purpose. Air trapped under the cloth spills out one edge, then the other, and the parachute swings. A small hole lets it out the top, so you stay steady.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the swing, the swirl, the crash or the gust? 👇
+  tags:
+    tiktok: "#survival #engineering #parachute #howitworks #learnontiktok"
+    instagram: "#survival #engineering #parachute #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-04T18:30:00Z"      # 10:30 PT Fri Dec 4 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "الباراشوت فيه فتحة وهي مقصودة 🪂 طور البقاء: أنت ضد المنطق"
+  text:
+    default: |
+      بدون فتحة. بدون حفر. بدون انحناء. 🪂
+      المرحلة الأولى: السما. الباراشوت فيه فتحة فوق وهي مقصودة. الهواء المحبوس يطلع من طرف وبعدين من الثاني فيتمايل الباراشوت. والفتحة تطلّعه من فوق فيثبت.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يهزمك أول: التمايل، ولا الدوامة، ولا الحادث، ولا الهزة؟ 👇
+    tiktok: |
+      بدون فتحة. بدون حفر. بدون انحناء. 🪂
+      المرحلة الأولى: السما. الباراشوت فيه فتحة فوق وهي مقصودة. الهواء المحبوس يطلع من طرف وبعدين من الثاني فيتمايل الباراشوت. والفتحة تطلّعه من فوق فيثبت.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يهزمك أول: التمايل، ولا الدوامة، ولا الحادث، ولا الهزة؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #الباراشوت #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #الباراشوت #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"
