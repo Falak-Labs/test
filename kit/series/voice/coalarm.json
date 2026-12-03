@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.564,
+ "words": 203,
+ "words_per_sec": 2.88,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.715,
+   "text": "You cannot see or smell or taste carbon monoxide.",
+   "words": [
+    {
+     "w": "You",
+     "start": 0.0,
+     "end": 0.097
+    },
+    {
+     "w": "cannot",
+     "start": 0.257,
+     "end": 0.417
+    },
+    {
+     "w": "see",
+     "start": 0.577,
+     "end": 0.977
+    },
+    {
+     "w": "or",
+     "start": 1.057,
+     "end": 1.137
+    },
+    {
+     "w": "smell",
+     "start": 1.297,
+     "end": 1.857
+    },
+    {
+     "w": "or",
+     "start": 1.897,
+     "end": 1.937
+    },
+    {
+     "w": "taste",
+     "start": 2.097,
+     "end": 2.577
+    },
+    {
+     "w": "carbon",
+     "start": 2.657,
+     "end": 2.897
+    },
+    {
+     "w": "monoxide.",
+     "start": 2.977,
+     "end": 3.857
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.065,
+   "end": 8.444,
+   "text": "A fire or heater with too little air makes it. So how do you find it?",
+   "words": [
+    {
+     "w": "A",
+     "start": 4.065,
+     "end": 4.2
+    },
+    {
+     "w": "fire",
+     "start": 4.28,
+     "end": 4.6
+    },
+    {
+     "w": "or",
+     "start": 4.68,
+     "end": 4.76
+    },
+    {
+     "w": "heater",
+     "start": 4.84,
+     "end": 5.24
+    },
+    {
+     "w": "with",
+     "start": 5.36,
+     "end": 5.48
+    },
+    {
+     "w": "too",
+     "start": 5.56,
+     "end": 5.72
+    },
+    {
+     "w": "little",
+     "start": 5.8,
+     "end": 5.96
+    },
+    {
+     "w": "air",
+     "start": 6.12,
+     "end": 6.36
+    },
+    {
+     "w": "makes",
+     "start": 6.44,
+     "end": 6.68
+    },
+    {
+     "w": "it.",
+     "start": 6.76,
+     "end": 7.15
+    },
+    {
+     "w": "So",
+     "start": 7.27,
+     "end": 7.39
+    },
+    {
+     "w": "how",
+     "start": 7.63,
+     "end": 7.71
+    },
+    {
+     "w": "do",
+     "start": 7.79,
+     "end": 7.83
+    },
+    {
+     "w": "you",
+     "start": 7.87,
+     "end": 7.95
+    },
+    {
+     "w": "find",
+     "start": 8.07,
+     "end": 8.19
+    },
+    {
+     "w": "it?",
+     "start": 8.27,
+     "end": 8.67
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.794,
+   "end": 15.553,
+   "text": "An alarm senses it for you. Inside, a small chemical cell makes a tiny electric signal when the gas touches it.",
+   "words": [
+    {
+     "w": "An",
+     "start": 8.794,
+     "end": 8.908
+    },
+    {
+     "w": "alarm",
+     "start": 9.108,
+     "end": 9.308
+    },
+    {
+     "w": "senses",
+     "start": 9.388,
+     "end": 9.708
+    },
+    {
+     "w": "it",
+     "start": 9.788,
+     "end": 9.868
+    },
+    {
+     "w": "for",
+     "start": 9.948,
+     "end": 10.108
+    },
+    {
+     "w": "you.",
+     "start": 10.188,
+     "end": 10.428
+    },
+    {
+     "w": "Inside,",
+     "start": 10.698,
+     "end": 11.418
+    },
+    {
+     "w": "a",
+     "start": 11.498,
+     "end": 11.578
+    },
+    {
+     "w": "small",
+     "start": 11.738,
+     "end": 11.898
+    },
+    {
+     "w": "chemical",
+     "start": 11.978,
+     "end": 12.298
+    },
+    {
+     "w": "cell",
+     "start": 12.458,
+     "end": 12.698
+    },
+    {
+     "w": "makes",
+     "start": 12.818,
+     "end": 12.938
+    },
+    {
+     "w": "a",
+     "start": 13.018,
+     "end": 13.098
+    },
+    {
+     "w": "tiny",
+     "start": 13.298,
+     "end": 13.498
+    },
+    {
+     "w": "electric",
+     "start": 13.738,
+     "end": 13.978
+    },
+    {
+     "w": "signal",
+     "start": 14.058,
+     "end": 14.378
+    },
+    {
+     "w": "when",
+     "start": 14.458,
+     "end": 14.538
+    },
+    {
+     "w": "the",
+     "start": 14.618,
+     "end": 14.658
+    },
+    {
+     "w": "gas",
+     "start": 14.698,
+     "end": 14.938
+    },
+    {
+     "w": "touches",
+     "start": 15.018,
+     "end": 15.338
+    },
+    {
+     "w": "it.",
+     "start": 15.418,
+     "end": 15.738
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.903,
+   "end": 18.768,
+   "text": "But you already have a smoke alarm. Is that enough?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.903,
+     "end": 16.063
+    },
+    {
+     "w": "you",
+     "start": 16.303,
+     "end": 16.383
+    },
+    {
+     "w": "already",
+     "start": 16.543,
+     "end": 16.703
+    },
+    {
+     "w": "have",
+     "start": 16.783,
+     "end": 16.943
+    },
+    {
+     "w": "a",
+     "start": 16.983,
+     "end": 17.023
+    },
+    {
+     "w": "smoke",
+     "start": 17.103,
+     "end": 17.263
+    },
+    {
+     "w": "alarm.",
+     "start": 17.343,
+     "end": 17.943
+    },
+    {
+     "w": "Is",
+     "start": 18.023,
+     "end": 18.103
+    },
+    {
+     "w": "that",
+     "start": 18.183,
+     "end": 18.263
+    },
+    {
+     "w": "enough?",
+     "start": 18.343,
+     "end": 18.903
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.118,
+   "end": 25.247,
+   "text": "No. A smoke alarm waits for smoke, and this gas is not smoke, so it needs its own sensor.",
+   "words": [
+    {
+     "w": "No.",
+     "start": 19.118,
+     "end": 19.649
+    },
+    {
+     "w": "A",
+     "start": 19.769,
+     "end": 19.849
+    },
+    {
+     "w": "smoke",
+     "start": 19.929,
+     "end": 20.169
+    },
+    {
+     "w": "alarm",
+     "start": 20.329,
+     "end": 20.489
+    },
+    {
+     "w": "waits",
+     "start": 20.529,
+     "end": 20.729
+    },
+    {
+     "w": "for",
+     "start": 20.809,
+     "end": 20.889
+    },
+    {
+     "w": "smoke,",
+     "start": 20.969,
+     "end": 21.609
+    },
+    {
+     "w": "and",
+     "start": 21.689,
+     "end": 21.769
+    },
+    {
+     "w": "this",
+     "start": 21.849,
+     "end": 21.929
+    },
+    {
+     "w": "gas",
+     "start": 22.009,
+     "end": 22.329
+    },
+    {
+     "w": "is",
+     "start": 22.409,
+     "end": 22.569
+    },
+    {
+     "w": "not",
+     "start": 22.689,
+     "end": 22.809
+    },
+    {
+     "w": "smoke,",
+     "start": 22.889,
+     "end": 23.449
+    },
+    {
+     "w": "so",
+     "start": 23.529,
+     "end": 23.769
+    },
+    {
+     "w": "it",
+     "start": 23.849,
+     "end": 23.929
+    },
+    {
+     "w": "needs",
+     "start": 24.009,
+     "end": 24.169
+    },
+    {
+     "w": "its",
+     "start": 24.289,
+     "end": 24.409
+    },
+    {
+     "w": "own",
+     "start": 24.489,
+     "end": 24.649
+    },
+    {
+     "w": "sensor.",
+     "start": 24.729,
+     "end": 25.369
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.597,
+   "end": 30.279,
+   "text": "But how much is too much? The gas takes the place of oxygen in your blood.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.597,
+     "end": 25.755
+    },
+    {
+     "w": "how",
+     "start": 25.995,
+     "end": 26.155
+    },
+    {
+     "w": "much",
+     "start": 26.235,
+     "end": 26.395
+    },
+    {
+     "w": "is",
+     "start": 26.515,
+     "end": 26.635
+    },
+    {
+     "w": "too",
+     "start": 26.795,
+     "end": 26.955
+    },
+    {
+     "w": "much?",
+     "start": 27.035,
+     "end": 27.547
+    },
+    {
+     "w": "The",
+     "start": 27.635,
+     "end": 27.795
+    },
+    {
+     "w": "gas",
+     "start": 27.955,
+     "end": 28.115
+    },
+    {
+     "w": "takes",
+     "start": 28.235,
+     "end": 28.355
+    },
+    {
+     "w": "the",
+     "start": 28.435,
+     "end": 28.515
+    },
+    {
+     "w": "place",
+     "start": 28.635,
+     "end": 28.755
+    },
+    {
+     "w": "of",
+     "start": 28.795,
+     "end": 28.835
+    },
+    {
+     "w": "oxygen",
+     "start": 28.995,
+     "end": 29.555
+    },
+    {
+     "w": "in",
+     "start": 29.595,
+     "end": 29.635
+    },
+    {
+     "w": "your",
+     "start": 29.715,
+     "end": 29.795
+    },
+    {
+     "w": "blood.",
+     "start": 29.875,
+     "end": 30.435
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.629,
+   "end": 36.585,
+   "text": "So the alarm tracks amount and time. A little for hours sounds it, and a lot sounds it fast.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.629,
+     "end": 30.789
+    },
+    {
+     "w": "the",
+     "start": 30.829,
+     "end": 30.869
+    },
+    {
+     "w": "alarm",
+     "start": 31.029,
+     "end": 31.189
+    },
+    {
+     "w": "tracks",
+     "start": 31.269,
+     "end": 31.589
+    },
+    {
+     "w": "amount",
+     "start": 31.669,
+     "end": 32.149
+    },
+    {
+     "w": "and",
+     "start": 32.229,
+     "end": 32.309
+    },
+    {
+     "w": "time.",
+     "start": 32.389,
+     "end": 32.869
+    },
+    {
+     "w": "A",
+     "start": 33.079,
+     "end": 33.159
+    },
+    {
+     "w": "little",
+     "start": 33.239,
+     "end": 33.399
+    },
+    {
+     "w": "for",
+     "start": 33.479,
+     "end": 33.639
+    },
+    {
+     "w": "hours",
+     "start": 33.879,
+     "end": 34.119
+    },
+    {
+     "w": "sounds",
+     "start": 34.199,
+     "end": 34.439
+    },
+    {
+     "w": "it,",
+     "start": 34.519,
+     "end": 34.839
+    },
+    {
+     "w": "and",
+     "start": 34.879,
+     "end": 34.919
+    },
+    {
+     "w": "a",
+     "start": 34.999,
+     "end": 35.079
+    },
+    {
+     "w": "lot",
+     "start": 35.159,
+     "end": 35.479
+    },
+    {
+     "w": "sounds",
+     "start": 35.559,
+     "end": 35.799
+    },
+    {
+     "w": "it",
+     "start": 35.839,
+     "end": 35.879
+    },
+    {
+     "w": "fast.",
+     "start": 36.039,
+     "end": 36.759
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.935,
+   "end": 41.012,
+   "text": "But charcoal burns with very little smoke, so nothing else warns you.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.935,
+     "end": 37.074
+    },
+    {
+     "w": "charcoal",
+     "start": 37.154,
+     "end": 37.554
+    },
+    {
+     "w": "burns",
+     "start": 37.634,
+     "end": 37.914
+    },
+    {
+     "w": "with",
+     "start": 37.954,
+     "end": 38.114
+    },
+    {
+     "w": "very",
+     "start": 38.194,
+     "end": 38.434
+    },
+    {
+     "w": "little",
+     "start": 38.514,
+     "end": 38.674
+    },
+    {
+     "w": "smoke,",
+     "start": 38.754,
+     "end": 39.474
+    },
+    {
+     "w": "so",
+     "start": 39.554,
+     "end": 39.714
+    },
+    {
+     "w": "nothing",
+     "start": 39.874,
+     "end": 40.114
+    },
+    {
+     "w": "else",
+     "start": 40.194,
+     "end": 40.274
+    },
+    {
+     "w": "warns",
+     "start": 40.354,
+     "end": 40.674
+    },
+    {
+     "w": "you.",
+     "start": 40.754,
+     "end": 41.154
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.362,
+   "end": 47.056,
+   "text": "So never burn charcoal inside a home, garage, car or tent. Light it outside.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.362,
+     "end": 41.596
+    },
+    {
+     "w": "never",
+     "start": 41.756,
+     "end": 41.996
+    },
+    {
+     "w": "burn",
+     "start": 42.076,
+     "end": 42.316
+    },
+    {
+     "w": "charcoal",
+     "start": 42.436,
+     "end": 42.796
+    },
+    {
+     "w": "inside",
+     "start": 42.956,
+     "end": 43.116
+    },
+    {
+     "w": "a",
+     "start": 43.196,
+     "end": 43.236
+    },
+    {
+     "w": "home,",
+     "start": 43.276,
+     "end": 43.836
+    },
+    {
+     "w": "garage,",
+     "start": 43.916,
+     "end": 44.556
+    },
+    {
+     "w": "car",
+     "start": 44.636,
+     "end": 44.956
+    },
+    {
+     "w": "or",
+     "start": 45.116,
+     "end": 45.276
+    },
+    {
+     "w": "tent.",
+     "start": 45.436,
+     "end": 45.856
+    },
+    {
+     "w": "Light",
+     "start": 45.976,
+     "end": 46.096
+    },
+    {
+     "w": "it",
+     "start": 46.176,
+     "end": 46.256
+    },
+    {
+     "w": "outside.",
+     "start": 46.336,
+     "end": 47.136
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.406,
+   "end": 50.986,
+   "text": "Follow along, because next we are building a hearing aid.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.406,
+     "end": 47.701
+    },
+    {
+     "w": "along,",
+     "start": 47.941,
+     "end": 48.341
+    },
+    {
+     "w": "because",
+     "start": 48.501,
+     "end": 48.661
+    },
+    {
+     "w": "next",
+     "start": 48.741,
+     "end": 49.141
+    },
+    {
+     "w": "we",
+     "start": 49.301,
+     "end": 49.381
+    },
+    {
+     "w": "are",
+     "start": 49.501,
+     "end": 49.621
+    },
+    {
+     "w": "building",
+     "start": 49.821,
+     "end": 50.021
+    },
+    {
+     "w": "a",
+     "start": 50.101,
+     "end": 50.181
+    },
+    {
+     "w": "hearing",
+     "start": 50.261,
+     "end": 50.581
+    },
+    {
+     "w": "aid.",
+     "start": 50.661,
+     "end": 51.141
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.336,
+   "end": 56.293,
+   "text": "An alarm finds this gas with a sensor made just for it, because no nose can.",
+   "words": [
+    {
+     "w": "An",
+     "start": 51.336,
+     "end": 51.448
+    },
+    {
+     "w": "alarm",
+     "start": 51.648,
+     "end": 51.848
+    },
+    {
+     "w": "finds",
+     "start": 51.928,
+     "end": 52.208
+    },
+    {
+     "w": "this",
+     "start": 52.248,
+     "end": 52.408
+    },
+    {
+     "w": "gas",
+     "start": 52.488,
+     "end": 52.808
+    },
+    {
+     "w": "with",
+     "start": 52.888,
+     "end": 52.968
+    },
+    {
+     "w": "a",
+     "start": 53.048,
+     "end": 53.128
+    },
+    {
+     "w": "sensor",
+     "start": 53.328,
+     "end": 53.528
+    },
+    {
+     "w": "made",
+     "start": 53.608,
+     "end": 53.848
+    },
+    {
+     "w": "just",
+     "start": 53.928,
+     "end": 54.168
+    },
+    {
+     "w": "for",
+     "start": 54.248,
+     "end": 54.408
+    },
+    {
+     "w": "it,",
+     "start": 54.488,
+     "end": 54.808
+    },
+    {
+     "w": "because",
+     "start": 54.968,
+     "end": 55.128
+    },
+    {
+     "w": "no",
+     "start": 55.208,
+     "end": 55.368
+    },
+    {
+     "w": "nose",
+     "start": 55.448,
+     "end": 55.768
+    },
+    {
+     "w": "can.",
+     "start": 55.848,
+     "end": 56.488
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.643,
+   "end": 63.421,
+   "text": "Four beeps means carbon monoxide, so go outside and call for help. Replace the alarm every five to seven years.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 56.643,
+     "end": 56.879
+    },
+    {
+     "w": "beeps",
+     "start": 56.959,
+     "end": 57.279
+    },
+    {
+     "w": "means",
+     "start": 57.359,
+     "end": 57.599
+    },
+    {
+     "w": "carbon",
+     "start": 57.679,
+     "end": 57.919
+    },
+    {
+     "w": "monoxide,",
+     "start": 57.999,
+     "end": 58.879
+    },
+    {
+     "w": "so",
+     "start": 58.959,
+     "end": 59.039
+    },
+    {
+     "w": "go",
+     "start": 59.119,
+     "end": 59.199
+    },
+    {
+     "w": "outside",
+     "start": 59.279,
+     "end": 59.759
+    },
+    {
+     "w": "and",
+     "start": 59.839,
+     "end": 59.919
+    },
+    {
+     "w": "call",
+     "start": 59.999,
+     "end": 60.159
+    },
+    {
+     "w": "for",
+     "start": 60.239,
+     "end": 60.399
+    },
+    {
+     "w": "help.",
+     "start": 60.559,
+     "end": 60.753
+    },
+    {
+     "w": "Replace",
+     "start": 60.899,
+     "end": 61.219
+    },
+    {
+     "w": "the",
+     "start": 61.299,
+     "end": 61.339
+    },
+    {
+     "w": "alarm",
+     "start": 61.379,
+     "end": 61.779
+    },
+    {
+     "w": "every",
+     "start": 61.859,
+     "end": 62.099
+    },
+    {
+     "w": "five",
+     "start": 62.179,
+     "end": 62.339
+    },
+    {
+     "w": "to",
+     "start": 62.419,
+     "end": 62.579
+    },
+    {
+     "w": "seven",
+     "start": 62.739,
+     "end": 62.899
+    },
+    {
+     "w": "years.",
+     "start": 62.979,
+     "end": 63.539
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.771,
+   "end": 67.288,
+   "text": "And congrats, you just built a carbon monoxide alarm yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.771,
+     "end": 63.931
+    },
+    {
+     "w": "congrats,",
+     "start": 64.011,
+     "end": 64.811
+    },
+    {
+     "w": "you",
+     "start": 64.891,
+     "end": 64.971
+    },
+    {
+     "w": "just",
+     "start": 65.051,
+     "end": 65.211
+    },
+    {
+     "w": "built",
+     "start": 65.291,
+     "end": 65.371
+    },
+    {
+     "w": "a",
+     "start": 65.451,
+     "end": 65.531
+    },
+    {
+     "w": "carbon",
+     "start": 65.691,
+     "end": 65.851
+    },
+    {
+     "w": "monoxide",
+     "start": 65.931,
+     "end": 66.331
+    },
+    {
+     "w": "alarm",
+     "start": 66.411,
+     "end": 66.651
+    },
+    {
+     "w": "yourself.",
+     "start": 66.771,
+     "end": 67.451
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.638,
+   "end": 70.564,
+   "text": "And it is the one alarm you hope never to hear.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.638,
+     "end": 67.742
+    },
+    {
+     "w": "it",
+     "start": 67.782,
+     "end": 67.822
+    },
+    {
+     "w": "is",
+     "start": 67.902,
+     "end": 67.982
+    },
+    {
+     "w": "the",
+     "start": 68.062,
+     "end": 68.142
+    },
+    {
+     "w": "one",
+     "start": 68.302,
+     "end": 68.462
+    },
+    {
+     "w": "alarm",
+     "start": 68.662,
+     "end": 68.862
+    },
+    {
+     "w": "you",
+     "start": 68.942,
+     "end": 69.022
+    },
+    {
+     "w": "hope",
+     "start": 69.102,
+     "end": 69.342
+    },
+    {
+     "w": "never",
+     "start": 69.582,
+     "end": 69.822
+    },
+    {
+     "w": "to",
+     "start": 69.902,
+     "end": 69.982
+    },
+    {
+     "w": "hear.",
+     "start": 70.062,
+     "end": 70.702
+    }
+   ]
+  }
+ ]
+}
