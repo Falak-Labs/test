@@ -4222,3 +4222,60 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   `project_write` with `local_path` (answered `replaced: true`), `project_read` again, `cmp` identical, copy deleted. The entry
   has the headline, the Buffer note, DATES (with the evening run's free slots), the chain of line 10, Pages, the three builds,
   checks, voices, produce and posts.
+
+## Dec 3 2026 (show run, 13:17 PT): Survival Mode 13 "You vs Common Sense" (sm13) for Fri Dec 4; the third show episode made only of STYLE v4 builds
+- TODAY Thu Dec 3 PT, TOMORROW Fri Dec 4 PT. Run 13:17-14:20 PT; hand-off done 14:15 PT (main a6fc0eaa, `show` branch 2a0f807).
+- Step 0. I dispatched `tools.yml cmd=status` although the show's run has skipped it since Nov 29 (the stored prompt still lists it): no harm,
+  accounts under the reserve are skipped and no Buffer request was spent. state/buffer-quota.json is unchanged: English 2, Arabic 0 (seen
+  21:39Z Dec 1), both reset about Dec 10 (06:33Z / 08:15Z). `yt_desk.py check` at 14:15 PT: nothing overdue. list_triggers (recurring false)
+  at 14:20 PT: the main chat's afternoon round is set for 00:45Z Dec 4 (16:45 PT today), its evening round for 05:30Z (21:30 PT). The
+  ledger shows the main chat uploaded sm12 at 16:53-17:01 PT on Dec 2 (ids in the project doc); posts/sm11.yml and sm12.yml still hold all six targets.
+- Pick: parachute (133), golfball (127), halo (130), wingbend (135): four STYLE v4 builds, Miles in English and Mansour in Arabic, so one calm
+  voice runs through each cut. Idea: FOUR DESIGNS THAT LOOK LIKE MISTAKES AND ARE NOT, "No holes. No dents. No bends." (بدون فتحة. بدون حفر.
+  بدون انحناء.), the F1 halo is the surprise of level 3. Order = the sky, the course, the track, the storm. Worlds THE SKY / THE FAIRWAY / THE
+  TRACK / THE STORM (السما / الملعب / الحلبة / العاصفة); bosses THE SWING / THE SWIRL / THE CRASH / THE GUST (التمايل / الدوامة / الحادث /
+  الهزة); stamps ON PURPOSE / DENTS / A BUS / IT SNAPPED (مقصودة / حفر / باص / انكسر); joke row `MISTAKES FOUND 0` (كم غلطة لقينا؟); line 8
+  "not one mistake. Not even the hole in the parachute." Chips only from the builds' scripts (0.5 m hole, 10 m cloth, 6-7 m/s; 2x as far, 300-500
+  dimples, 1/2 the lift; 12 t, 7 kg, 5 s; 7.4 m, 1.5x, 3%). The manhole was rejected for this idea (visually plain).
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 741 characters / 151 words, AR 590 characters / 98 words in Mansour's white Saudi dialect.
+  check_plain OK. check_ar_voice: weak lines none (worst line 4 at 14%). check_en_voice: take 1 of line 7, "A wing has to bend in a gust",
+  was heard "in August" (Whisper small), so it was reworded "bend when a gust hits" and recorded again: clean. Cost 1,415 voice characters
+  (EN 734 + the retake of line 7, 91, + AR 590; closing lines reused), two voice runs (47209103912, 47211004989).
+- LESSON, a one-line retake: make_vo_eleven.py asks ElevenLabs only for the lines whose take files are missing. `git rm
+  kit/series/voice/<id>_lines/L07.json L07.mp3`, push the reworded lines file, run voice.yml with `langs=en force=true`: only line 7 was sent.
+  LESSON, waiting: a voice run took 8 minutes (the runner spent four of them on checkout and apt). The voices are per language, so the
+  Arabic cuts were built while the English line was recorded again.
+- Icons: four new ones in kit/show/layout.py (`icon_chute`, `icon_ball`, `icon_wing`, `icon_bulb`), looked at on a test sheet at the cold-open
+  size BEFORE the long render. The wing took three tries (a curved bar read as nothing; the last is an airliner from the front with its wings
+  flexed up and a dashed straight line) and is still the least clear icon at that size: its caption ("NO BENDS" / بدون انحناء) carries it. The
+  parachute's hole is an inner ellipse with a white rim, because a navy hole vanished against the dark disc.
+- Shots (flash + thumbnail), picked from contact sheets of both languages: parachute 2.2 / still 2.8 (the hole and its call-out are on screen
+  from 1.5 s in both), golfball 5.2 / 5.6 (the big ball on its tee at sunset from 4.5 s; the first seconds are two small arcs), halo 3.9 / 4.1
+  (the bus lands on the car at about 3.8 s in both), wingbend 3.6 / 3.9 (the wing bent up beside the house; the snap comes at about 5.0 s in
+  English and 5.5 s in Arabic). The 25-frame flash windows were looked at in both languages (shots_en / shots_ar sheets).
+- Cuts (QA): English full 4:47.1 (-14.0 LUFS, true peak -2.1 dBFS; 97.3 MB from the mux, 90.5 MB after the copy re-encode at crf 22; chapters
+  0:00 0:12 1:13 2:21 3:21 4:25), short 1:23.7 (-14.0, -2.1, 32.4 MB at crf 21); Arabic full 4:57.5 (-14.0, -2.1, 96.7 MB from the mux, 89.7 MB
+  at crf 22: both full cuts are the heaviest so far and close to the 95 MB line; chapters 0:00 0:13 1:17 2:26 3:28 4:35), short 1:28.8
+  (-14.0, -2.1, 33.2 MB). Looked at: the stills sheets of all four cuts before the long renders (cards, bosses, clear panels, results cards,
+  end cards, the "x" glyph, Arabic right to left), then contact sheets pulled from the FINAL files (every 5 s from both full cuts, every 3 s
+  from both shorts, the cold open of the Arabic short at 4 fps, plus full-size results and last frames): words readable, the right boss on
+  each level, the YouTube card on both shorts, the subscribe pill on the last frame of the full cuts. Render on 2 CPUs with the four cuts
+  overlapping (13:49-14:11 PT): frames of the full cuts 504 s (AR) and 599 s (EN), shorts 197 s (AR) and 308 s (EN). The "Broken pipe /
+  Error muxing a packet" lines at the end of some renders are harmless: the files had every frame (8,614 and 8,925 counted).
+- Hand-off: media/sm13-en.mp4 + media/sm13-ar.mp4, posts/sm13.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm13.yml (date 2026-12-04), on main with [skip ci] (no posting run, no Buffer
+  request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short 12:15 on Fri Dec 4
+  (again "push negotiation failed; proceeding anyway", then pushed). sheet.json, both full cuts, both thumbnails and both shorts answer 200
+  with the right sizes. The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's easy dialect; the Arabic TikTok text
+  has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm13's TikTok + Instagram
+  shorts stay on hold in posts/sm13.yml (its header says so), like sm11's and sm12's; a release now would only spend the last 2 requests. The
+  owner's call: upgrade Buffer's API, or post media/sm11-*.mp4, media/sm12-*.mp4 and media/sm13-*.mp4 by hand (captions in posts/), or wait
+  for the reset. YouTube is not affected. The next show run: do not dispatch status, and expect the same for sm14.
+- Stock after sm13 (stock.py): the Mansour group lists 28 builds, 27 without hagiasophia. Free at the next run: taipei, petronas, chairlift,
+  resurfacer, eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all posted), offside (121), popcorn
+  (123), blackbox (124), velcro (131), manhole (132), dubaifountain (134) (posted by Dec 3), toothpaste, plugpin, sidemirror (136-138, post Fri
+  Dec 4 06:00-11:00 PT, so posted by the next run). NOT free yet: fanswitch (139, Dec 4 13:30 PT), cabinlights, contrail (140-141, Dec 4 16:00 and
+  18:30 PT), stethoscope, babyscan, coalarm (142-144, post Sat Dec 5). Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc),
+  crossings (harbourbridge, akashi, chairlift), the factory (sodacan, floatglass, towercrane + one).
+- Project doc claude/build-it-4-minute-show.md updated (status row 13, row 12's YouTube links from the ledger, three build lessons).
