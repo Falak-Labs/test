@@ -697,6 +697,19 @@
 #    roundup (already at ideas.md line 10470; its "March 2026" for Sora's end is probably the announcement, the app closed
 #    Apr 26), a Notion guide (only a JavaScript shell) and a search for a new free Seedance window (none). Queue unchanged
 #    (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 51) Dec 3 06:06 entry (run 223, cloud, no Chrome): nothing new on the browser, the MCP or git since point 50 (origin/main was 8e4ce8a at about
+#    05:50 PT; the clone was on a detached HEAD at it and git checkout -B main origin/main fixed it, point 1; the fetch took 0.5 s). New in
+#    ideas.md (entry 06:06): item A matters most to the owner: Instagram announced on Dec 2 that it will stop recommending realistic
+#    AI-generated photos, video and audio that carry no AI label (cartoons, animation and digital art are exempt; followers still see the
+#    post; repeated skipping can restrict the whole account; no effective date on the three news pages read; Instagram's own post and
+#    Meta's Transparency Center update were not read). The 20 builds made with Seedance footage (episodes.yml look: sd) and the AI
+#    narration are the open questions; adding Instagram's AI label to those posts is the owner's call; no queue or script change. Also
+#    new: Instagram's AI-generated-profile rule of Aug 31 (an artificial person as the account's face; ours should not be affected),
+#    Metricool's 2027 data (TikTok views per post down 48% in Jan-Sep 2026; Instagram Reels up), the electric fence as a whole build
+#    (hook graded 5.2) and the phone buzz as a partial (hook graded 5.4; it needs a second source). Dead ends not to retry:
+#    creators.instagram.com/blog/ai-generated-profile-label (SERVER_ERROR), MediaPost 417580 and TechSpot 113695 (client_error),
+#    SocialBee's Instagram tracker (SERVER_ERROR) and the body of TI's SLOA194; SocialBee's TikTok and YouTube trackers are already in
+#    the 02:05 entry. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
