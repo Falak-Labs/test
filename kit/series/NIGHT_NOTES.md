@@ -4094,3 +4094,131 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   `project_write` with `local_path` = that copy (it answered `replaced: true`), `project_read` again, `cmp` the local_file
   against the copy, delete the copy. The read came right before the write in the same turn, so the "read it in THIS
   conversation" guard was met. The evening run's doc entry went in at 04:40Z (Dec 3).
+
+## Dec 3 2026 (midday run, 11:23 PT): 142 the stethoscope, 143 the baby scan gel, 144 the carbon monoxide alarm (STYLE v4, Saudi-dialect Arabic; post Sat Dec 5 PT morning)
+- THE PROMPT WAS STALE AGAIN; these notes and voices.yml won. Followed: STYLE v4 (plain talk, 14 lines, Miles + Mansour at normal
+  speed, look-3 finish, white Saudi-dialect Arabic), NO Buffer status / metrics dispatch (Buffer's API allowance is English 2 /
+  Arabic 0 until Dec 10, state/buffer-quota.json), `verified: true` for YouTube on both channels so all three posts carry the
+  YouTube hold plus `studio: 1`, post-file pushes with [skip ci], commit trailers "Claude Sonnet 5.5". No key was handled and
+  no agent was started.
+- DATES: TODAY = Thu Dec 3 PT (the run began 11:23 PT = 19:23Z), TOMORROW = Fri Dec 4 PT is already full (136-141), so the
+  three builds take Saturday Dec 5 PT's first slots (told to the owner): EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z),
+  AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z /
+  14:30Z). Every at: turned back into PT with `TZ=America/Los_Angeles date -d`.
+- LINEUP (e804a24, pushed first): 142 the stethoscope, 143 the baby-scan gel, 144 the carbon monoxide alarm marked taken;
+  152 the day-night rear-view mirror, 153 polarized sunglasses, 154 freezer burn appended; ten entries ahead (145-154), the next
+  one is 145 the hearing-aid whistle (the line 10 promise of 144).
+- Scripts (c5444f2): EN 203 / 203 / 203 words, AR 132 / 137 / 137 (white Saudi dialect); check_plain OK, check_hook passes.
+  Arabic first failed check_plain (the reason words were too few and three scripts ran 142-145 words): rewritten shorter with
+  "عشان كذا". Facts and limits are the LINEUP entries' notes: 142 (a doctor in 1816 who could not put his ear on a patient's
+  chest rolls paper into a tube; a wooden tube; two bendy tubes with soft tips in the 1850s; a cup for low sounds and a flat disc
+  for high ones; no "amplify" or "louder", no Hz, no brand, a made-up doctor and patient; the Arabic leaves the year out and says
+  "more than two hundred years"); 143 (a Glasgow doctor and an engineer built the first prototype from a steel flaw tester,
+  toy parts and a hospital bed table; air sends almost all the sound back, between muscle and air almost 99 percent; gel
+  pushes the air out, olive oil at first; the 1958 paper held the first pictures of unborn babies; "bounces off", never "absorbs";
+  the pair are never called the inventors of ultrasound; nothing intimate); 144 (carbon monoxide has no colour, smell or taste;
+  a fire or heater with too little air makes it; a small chemical cell gives a tiny electric signal when the gas touches it; a
+  smoke alarm waits for smoke and cannot sense it; the gas takes the place of oxygen in the blood; the alarm tracks amount and
+  time, a little for hours or a lot in minutes sounds it; charcoal burns with little smoke; never burn it in a home, garage, car
+  or tent; four beeps means go outside and call for help; replace the alarm every five to seven years; no story of harm, no ppm
+  figures, no placement height, no brand or UL number). Line 10 chain: 142 -> baby scan, 143 -> carbon monoxide alarm, 144 ->
+  hearing aid. Closers: "And congrats, you just built a stethoscope / baby scan / carbon monoxide alarm yourself.", AR "ومبروك،
+  كذا صنعت سماعة دكتور / جهاز السونار / جهاز إنذار أول أكسيد الكربون بنفسك."
+- Voices (voice.yml run for the three kits at 19:49Z, first takes kept; voice lengths, the video is 3.1 s longer): stethoscope EN
+  68.82 s / AR 69.62, babyscan EN 71.07 / AR 69.36, coalarm EN 70.56 / AR 69.28 (a727251, 745a1e7, 3b1255b). eleven_v4,
+  Miles stability 0.5, Mansour dialect saudi. check_en_voice and check_ar_voice: no weak lines. Nothing was sped up.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found in English and Saudi Arabic, sweeps clean (about 145
+  frames each, EN and AR), save/restore balanced in both languages, covers inside the grid crop; EN "STETHOSCOPE", "BABY SCAN",
+  "CO ALARM"; AR "سماعة الدكتور", "جهاز السونار", "جهاز إنذار الغاز"; the covers read STETHOSCOPE / سماعة دكتور, BABY SCAN /
+  جهاز السونار, CARBON MONOXIDE ALARM / جهاز إنذار أول أكسيد الكربون):
+  - stethoscope.py (roll, ward, chest, full, time, kid; about 830 lines; a made-up faceless doctor and patient, no brand, no
+    "amplify", no Hz): roll: the stethoscope fades into a paper roll (hook); ward: front-view doctor and a patient's chest with a
+    beating heart, rings that fade before the ear, paper tube, wooden tube, two bendy tubes with soft tips, noise arrows that
+    bounce off the walls (break1 to fix3); chest: heart and lungs as sources, a cup and a disc (break4, fix4); full: the whole
+    stethoscope with flow dots (cta, reveal, closer = the cover); time: paper roll, wood tube, Y tubes, a doctor with the loop
+    round the neck on a timeline (stat 1816 / 200+ / 1); kid: a kid listening to dad through a kitchen roll (tag). Helpers:
+    `tube()`, `paper_roll()`, `stetho()`, `chestpiece()`, `doctor()`, `patient()`, `kitchen_roll()`, `noise_arrow()`, `bounce()`.
+  - babyscan.py (steel, body, scope, lab, scan, numbers, phone; about 650 lines; no real faces, nothing intimate, no brand):
+    steel: the scan picture, then a steel block with a crack, the echo and the scope spike, the block turns into a body
+    (hook, fix1); body: sound goes into a body, a 40 px band of air bounces it back, gel fills it and pushes the air out,
+    olive oil first (break1, break2, fix2, reveal); scope: one echo is one spike, an empty dashed sector with "?", then the
+    picture is drawn left to right while the probe slides (break3, fix3); lab: a steel tester and a shrugging person, then
+    a doctor and an engineer with the tester on a wheeled hospital bed table (break4, fix4); scan: the machine with the
+    picture (cta, closer = the cover); numbers: 100 dots, 99 bounce and 1 gets in, then 1958 (stat 99% / 1958 / 1ST); phone:
+    the picture in the family group chat and a door (tag). Helpers: `probe()`, `scan_image(upto)`, `monitor()`, `gel_bottle()`,
+    `round_trip()` (sound out in blue, the echo back in orange), `scope_screen()`, `tester()`, `meccano()`.
+  - coalarm.py (room, alarm, smoke, blood, graph, tent, outside, numbers, calm; about 870 lines; a cartoon tent, a faceless
+    person, no brand, no UL mark, no placement height, no story of harm, no ppm figures): room: a gas heater with blue flames,
+    the gas drawn almost invisible, three senses crossed out one by one (hook), the flames turn yellow when the air gets thin
+    and the gas appears, "?" (break1); alarm: the cut-open alarm with a chemical cell, gas molecules drifting in through the
+    vents, a spark along the wire to a chip and a buzzer (fix1), then the alarm on the wall with a "CO" face for cta, reveal
+    (a crossed-out nose card) and the cover; smoke: a smoke alarm that rings for smoke from a pan and stays silent while the
+    gas drifts past, then a second alarm marked CO that rings (break2, fix2); blood: a red cell with four oxygen molecules,
+    the gas swaps them one by one (break3); graph: amount against time with the alarm line and a red zone, a low dot that
+    crosses it late and a high dot that crosses it at once (fix3); tent: a cartoon tent with a glowing grill, a thin wisp and a
+    silent smoke alarm (break4); outside: home, car and tent crossed out, a grill outdoors with a green check (fix4); numbers:
+    four beeps, a door with a person walking out and a phone, a calendar with 5-7 (stat 4 / 1ST / 5-7); calm: a sleeping
+    person under a blanket, the alarm with a slow green light (tag). Helpers: `alarm_unit(label="CO")`, `co_mol()`,
+    `o2_mol()`, `co_cloud()`, `heater()`, `grill()`, `blood_cell()`, `card()`, `no_sign()`, the icons, `poly_at()`.
+  - Lessons: (1) tools/save_check.py caught a real imbalance in babyscan: `c.save()` followed by `c.saveLayerAlpha()` needs TWO
+    restores when the alpha layer is on; keep a `layered = alpha < 1` flag and restore the layer first (alarm_unit and probe do).
+    (2) A "?" at (905, 700) sat under the alert badge at (950, 520): keep a "?" at least 250 px away from the badge or lower
+    than y 800. (3) A small panel placed in the world beside a chip is cut by the left edge once the camera zooms to 1.1: keep
+    world UI between x 130 and 950 and between the chip (y 290-370) and the block top. (4) A set whose first thing appears at an
+    anchor shows an empty frame for a second (the graph axes): draw the frame at the start of the beat, the anchored things
+    after it. (5) Label the product on its face ("CO" on the alarm): the cover of a plain white disc says nothing. (6) The
+    stills sheet at the beats alone misses transitions: also look at a second sheet of chosen moments (t = anchor + 0.3 s) and
+    one in Arabic. (7) tools/check_keys.py still crashes: v2_check's "anchors: all found" does the job.
+- Produce (ONE run for all three kits: `only=ep142-stethoscope,ep143-babyscan,ep144-coalarm`, langs en,ar, dispatched
+  20:46:21Z on 09c2b0c, run 47199498409; plan 3 min; the three make jobs ran side by side from 20:49:35Z: stethoscope 16.7 min,
+  coalarm 17.7, babyscan 26.0; collect adc6faa at 21:19:43Z, run done 21:19:59Z; 33.6 minutes from dispatch to collect):
+  stethoscope EN 71.93 s / AR 72.73, babyscan EN 74.17 / AR 72.47, coalarm EN 73.67 / AR 72.37; all -14.0 LUFS, peaks -1.8 to
+  -2.1 dBFS, covers true; 12.9 / 12.6, 12.4 / 11.7, 11.0 / 10.3 MB. QA sheets and all six covers looked at in both languages
+  (the right picture under every beat, no overlaps). Whisper small on the English mixes (report.json `mix_word_errors`):
+  stethoscope 6/203 ("some body sounds" heard "somebody sounds", "doctors' necks" heard "doctors next", number formats),
+  babyscan 6/204 ("gel" written "Gell" three times, "1950s", "99%", "1958"), coalarm 3/203 ("we are building" heard "we're
+  building", "4 beeps", "5 to 7 years"): none is a defect of the voice.
+  THE BABYSCAN JOB WAS SLOW, NOT HUNG: checkout 2 min 55 s, then `actions/cache@v4` 9 min 33 s (20:54:05-21:03:38Z), then
+  Models and Make the videos (21:03:59-21:15:29Z, 11.5 min). At 20:58Z I took the cache step for the apt hang of Dec 2 and
+  dispatched a one-slug duplicate (run 47201620069); it was cancelled at 21:06Z once the first run's job had moved on. It cost
+  nothing, but the rule is: a make job stuck on its FIRST apt step for 5+ minutes is a hang (dispatch that slug alone); a slow
+  checkout or cache step is the runner's network and clears by itself, so wait for it (10 minutes) before a duplicate.
+- Pages: retired 124-126 in the scenes commit (09c2b0c, [skip ci], because a commit touching media/ starts a posting run; their
+  English slots were Dec 2 14:00Z / 16:30Z / 19:00Z, Arabic due Dec 2 and not requeueable before Dec 10, Studio uploads in
+  youtube/ledger.json): media/ is 1,249,361,074 bytes (1.25 GB, 59 files) with 142-144. The collect commit adc6faa started two
+  Pages runs (47205466479 at 21:19:52Z and 47205475597 at 21:19:56Z): the first was cancelled by the second as usual, and the
+  second (build and report-build-status green, deploy running) was cancelled at 21:30:13Z by another chat's "state: status"
+  push (b4db63b). The run on b4db63b (47207297617, 21:30:13Z - 21:36:37Z, deploy done 21:36:37Z) succeeded and the commit
+  contains adc6faa, so the site carries 142-144. The posts commit 208f6eb started another (47208493848). Next retirement:
+  127-129 (English slots Dec 2 21:30Z - Dec 3 02:30Z; check each channel's Studio upload in youtube/ledger.json first), keeping
+  the one-day lag.
+- Posts (208f6eb, pushed 21:36Z WITH [skip ci], after the Pages run on b4db63b had succeeded; state/buffer-quota.json
+  read first: English 2, Arabic 0, seen Dec 1 21:39Z, resets Dec 10 06:32:59Z / 08:15:09Z): posts/ep142-stethoscope.yml,
+  ep143-babyscan.yml, ep144-coalarm.yml, each `date: 2026-12-05`, `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`,
+  `studio: 1`; EN at 14:00Z / 16:30Z / 19:00Z Dec 5, AR at.default 08:00Z / 11:00Z / 14:00Z, at.tiktok 08:30Z / 11:30Z /
+  14:30Z; titles "Why Was the First Stethoscope Just a Roll of Paper? 🩺", "Why Does a Baby Scan Need Gel? 👶", "How Does an
+  Alarm Find a Gas You Can't Smell? 🔔"; `next:` stethoscope -> "a baby scan 👶" -> "a carbon monoxide alarm 🔔" -> "a hearing
+  aid 🦻" (145); caption check (an inline script with scripts/post.py `caption_for` and `check_post`: capcheck4.py is NOT in the
+  repo): all 18 captions OK; no other post file uses these slots (scanned posts/*.yml for Dec 5-6: no clash within 20 minutes
+  in any lane, EN 136-144 and both Arabic lanes run in order).
+  RESULT: no posting run started (the push carried [skip ci]: the Actions list shows only the Pages run on 208f6eb) and no
+  state/ep142-144.json exists, so the English Instagram + TikTok of 142-144 are NOT on Buffer, like 131-141; Arabic
+  Instagram + TikTok and every YouTube target stay on hold (`studio: 1`: the main chat uploads 142-144 in Studio); English 2 /
+  Arabic 0 unchanged (nothing read, nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-144 (nor 145 on, nor the show episodes) before
+  Dec 10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/ and
+  posts/); he is told first in the message. (2) 131-144 do NOT have en.instagram / en.tiktok on hold, so post.py would try
+  them on any posting run: with 2 requests left a run only spends them on channel reads, and once a queue place is free it
+  would try 131, get "allowance used up" and count one of its 3 tries. If a posting run is expected before Dec 10, put
+  en.instagram and en.tiktok of 131-144 on hold first. (3) THE EVENING RUN OF DEC 3 (145-147, 145 = the hearing-aid whistle)
+  finds English at 2 as well: push its posts with [skip ci], dispatch nothing, say so first in the owner message. Its slots
+  are Sat Dec 5 PT's last three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 5 / 00:00Z / 02:30Z Dec 6), AR Instagram 09:00 /
+  12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z / 02:30Z Dec 6). (4) When
+  English requests are back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past
+  `at:` into now + 2 min, so several posts would go out together and the `next:` chain would be out of order).
+- Handoff doc (claude/build-it-series-handoff.md, 21:50Z): `project_read` returned a `local_file` and no inline text;
+  `cat <local_file> > handoff-new-1203.md` in the working directory, the entry inserted under the "## Daily production log"
+  line (a few lines of python), the "updated" stamp on line 1 changed to "Dec 3 2026 ~21:50 UTC (13:50 PT)",
+  `project_write` with `local_path` (answered `replaced: true`), `project_read` again, `cmp` identical, copy deleted. The entry
+  has the headline, the Buffer note, DATES (with the evening run's free slots), the chain of line 10, Pages, the three builds,
+  checks, voices, produce and posts.
