@@ -1,0 +1,40 @@
+episode: 141
+date: 2026-12-04
+video:
+  en: media/ep141-contrail-en.mp4
+  ar: media/ep141-contrail-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-05T02:30:00Z"    # 18:30 PT Fri Dec 4, after 140 (140's line 10 promises it)
+  title: "Why Do Planes Leave White Lines in the Sky? ✈️"
+  text: |
+    The white line behind a plane is a cloud the plane makes. ☁️
+    Burning jet fuel makes water, and it leaves the engine as hot, invisible vapor. Up high, the air is far below freezing, so the vapor freezes onto specks of soot and the line is a thin cloud of ice. In dry air the ice turns back into vapor and the line fades fast. In humid air it stays for hours and can spread into thin clouds. In trials, pilots flew about 300 meters higher or lower, and far fewer lines formed. At ten kilometers, air is that wet only 5 to 10 percent of the time.
+    Tag the friend who always points at planes 👇
+  next: "a stethoscope 🩺"
+  seo: "Why do planes leave white lines in the sky? A contrail is a cloud the plane makes. Burning jet fuel makes water vapor, which leaves the engine hot and invisible. At cruising height, around 10 km, the air is far below freezing, so the vapor freezes onto tiny soot particles and forms a thin cloud of ice crystals. In dry air the ice turns back into vapor and the line fades fast; in humid air it stays for hours and can spread into thin clouds. In trials, pilots flew about 300 m higher or lower and far fewer lines formed, and at 10 km the air is that humid only about 5 to 10 percent of the time."
+  tags:
+    tiktok: "#airplane #aviation #sky #science #learnontiktok"
+    instagram: "#airplane #aviation #sky #contrail #science"
+    youtube: "#airplane #aviation #science"
+ar:
+  at:
+    default: "2026-12-04T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Dec 5, after 140 (12:00 PT; on hold, see above)
+    tiktok: "2026-12-05T02:30:00Z"     # 18:30 PT: 3 h after 140's Arabic TikTok (15:30 PT) (on hold, see above)
+  title: "ليش الطيارة تخلي خط أبيض في السما؟ ✈️"
+  text: |
+    الخط الأبيض ورا الطيارة مو دخان، هو غيمة! ☁️
+    المحرك يحرق وقود فيطلع موية، وتطلع بخار حار ما تشوفه. فوق الهوا متجمد، عشان كذا يتجمد البخار على ذرات دخان ويصير غيمة جليد رقيقة. والهوا الناشف يرجع الجليد بخار فيختفي الخط بسرعة، والرطب يبقيه ساعات، وممكن الخط يتحول غيوم رقيقة. وفي تجارب غيروا الارتفاع ثلاث مية متر، فقلت الخطوط. وعلى ارتفاع عشرة كيلو، الهوا رطب كفاية من خمسة لعشرة بالمية من الوقت بس.
+    منشن صاحبك اللي دايم يشاور على الطيارات 👇
+  next: "سماعة الطبيب 🩺"
+  seo: "لماذا تترك الطائرات خطوطًا بيضاء في السماء؟ الخط الأبيض سحابة تصنعها الطائرة. حرق وقود الطائرة ينتج بخار ماء يخرج من المحرك حارًا وغير مرئي. وعلى ارتفاع الطيران، نحو عشرة كيلومترات، يكون الهواء أبرد بكثير من درجة التجمد، فيتجمد البخار على ذرات الدخان الدقيقة ويكوّن سحابة رقيقة من بلورات الجليد. وفي الهواء الجاف يعود الجليد بخارًا فيختفي الخط بسرعة، وفي الهواء الرطب يبقى ساعات وقد يتحول إلى سحب رقيقة. وفي تجارب حلّق الطيارون على ارتفاع أعلى أو أقل بنحو ثلاثمئة متر فتشكلت خطوط أقل بكثير، وعلى ارتفاع عشرة كيلومترات يكون الهواء بهذه الرطوبة من خمسة إلى عشرة بالمئة من الوقت فقط."
+  tags:
+    tiktok: "#طيران #طيارة #سماء #علوم #معلومات"
+    instagram: "#طيران #طيارة #سماء #علوم #معلومات"
+    youtube: "#طيران #طيارة #علوم"

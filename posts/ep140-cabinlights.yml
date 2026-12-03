@@ -1,0 +1,40 @@
+episode: 140
+date: 2026-12-04
+video:
+  en: media/ep140-cabinlights-en.mp4
+  ar: media/ep140-cabinlights-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-05T00:00:00Z"    # 16:00 PT Fri Dec 4, after 139 (139's line 10 promises it)
+  title: "Why Do Planes Dim the Cabin Lights Before Take-Off? ✈️"
+  text: |
+    Before a night take-off, the crew makes your cabin darker on purpose. ✈️
+    Your eyes are slow to adjust: step from bright light into the dark and you see nothing at first, and they need twenty to thirty minutes to see best in the dark. On the rare night a plane must be emptied fast, a dim cabin gives your eyes a head start. Exit signs and floor lights are made to glow, so they show best in a dim cabin. The lights go low only for take-off and landing, because no one can leave a plane in the air.
+    Tag the friend who is always on their phone in the dark 👇
+  next: "the white lines planes leave in the sky ☁️"
+  seo: "Why do planes dim the cabin lights before take-off and landing? Human eyes need roughly 20 to 30 minutes to reach their best night vision, and stepping from bright light into the dark leaves you almost blind at first. If a plane ever had to be evacuated fast at night, passengers whose eyes have already adapted can see the way out. Exit signs and floor-level path lights are made to glow and show best in a dim cabin. The cabin is dimmed only for take-off and landing, the moments when a fast exit could be needed, because nobody can leave a plane in the air."
+  tags:
+    tiktok: "#airplane #aviation #science #howitworks #learnontiktok"
+    instagram: "#airplane #aviation #flying #science #howitworks"
+    youtube: "#airplane #aviation #science"
+ar:
+  at:
+    default: "2026-12-04T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh, after 139 (09:00 PT; on hold, see above)
+    tiktok: "2026-12-04T23:30:00Z"     # 15:30 PT: 3 h after 139's Arabic TikTok (12:30 PT) (on hold, see above)
+  title: "ليش يخفتون إضاءة الطيارة قبل الإقلاع؟ ✈️"
+  text: |
+    في الليل، قبل الإقلاع، يخفتون إضاءة الطيارة عن قصد! ✈️
+    عيونك تتأخر في التعود: لو طلعت من ضوء قوي لظلام ما تشوف شي في البداية، وتحتاج من عشرين لثلاثين دقيقة عشان تشوف أحسن في الظلام. وفي حالة نادرة لو لازم الركاب يطلعون بسرعة بالليل، الإضاءة الخافتة تعطي عيونك بداية. وعلامات الخروج وأضواء الأرض تنور، فتبان أوضح في المكان الخافت. وما يخفتونها إلا عند الإقلاع والهبوط، لأن ما أحد يطلع من طيارة في الجو.
+    منشن صاحبك اللي ما يفارق جواله في الظلام 👇
+  next: "خطوط الطيارة البيضاء في السما ☁️"
+  seo: "لماذا تُخفَّض إضاءة مقصورة الطائرة قبل الإقلاع والهبوط؟ تحتاج العين البشرية إلى نحو عشرين إلى ثلاثين دقيقة لتصل إلى أفضل رؤية ليلية، والانتقال من ضوء ساطع إلى الظلام يجعلك لا ترى شيئًا في البداية. وإذا اضطر الركاب يومًا إلى مغادرة الطائرة بسرعة ليلًا، فإن العيون التي اعتادت الظلام ترى طريق الخروج. وعلامات الخروج وأضواء الأرض صُنعت لتتوهج، فتظهر أوضح في المقصورة الخافتة. وتُخفَّض الإضاءة عند الإقلاع والهبوط فقط، لأنهما اللحظتان اللتان قد يلزم فيهما خروج سريع، ولا يمكن لأحد مغادرة الطائرة في الجو."
+  tags:
+    tiktok: "#طيران #طيارة #علوم #كيف_يعمل #معلومات"
+    instagram: "#طيران #طيارة #سفر #علوم #معلومات"
+    youtube: "#طيران #طيارة #علوم"

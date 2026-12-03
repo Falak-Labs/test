@@ -1,0 +1,40 @@
+episode: 139
+date: 2026-12-04
+video:
+  en: media/ep139-fanswitch-en.mp4
+  ar: media/ep139-fanswitch-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-04T21:30:00Z"    # 13:30 PT Fri Dec 4, after 138 (138's line 10 promises it)
+  title: "What Is the Little Switch on a Ceiling Fan For? 🌀"
+  text: |
+    A ceiling fan does not make a room any cooler. 🌀
+    It only moves air. Its tilted blades push a breeze onto you, and moving air takes heat off your skin, so you feel cooler. Warm air floats, so in winter it sits up by the ceiling. That is what the little switch is for: it turns the motor the other way. Counterclockwise blows air down in summer. Clockwise, on low, lifts the air gently so the warm air comes back down without a draft. A fan cools you, not the room, so with it on you can raise the thermostat about four degrees Fahrenheit and feel the same. Turn it off when you leave.
+    Tag the friend who still climbs a chair for it 👇
+  next: "the dimmed lights of an airplane cabin ✈️"
+  seo: "What is the little switch on a ceiling fan for? The switch reverses the motor. Seen from below, counterclockwise blades push air down for a breeze in summer. Clockwise on low speed lifts the air gently in winter, so the warm air that collects near the ceiling mixes back down without a draft. A fan cools people, not rooms: moving air takes heat from your skin, so you feel cooler, and with a fan running you can raise the thermostat about 4 °F (2 °C) and feel the same, so the air conditioner works less. A fan in an empty room cools nobody, so turn it off when you leave."
+  tags:
+    tiktok: "#ceilingfan #home #energysaving #howitworks #learnontiktok"
+    instagram: "#ceilingfan #home #energysaving #homehacks #howitworks"
+    youtube: "#ceilingfan #home #energysaving"
+ar:
+  at:
+    default: "2026-12-04T17:00:00Z"    # Instagram 09:00 PT Fri Dec 4 = 20:00 Riyadh, after 138 (06:00 PT; on hold, see above)
+    tiktok: "2026-12-04T20:30:00Z"     # 12:30 PT: 6 h after 138's Arabic TikTok (06:30 PT) (on hold, see above)
+  title: "وش المفتاح الصغير في مروحة السقف؟ 🌀"
+  text: |
+    مروحة السقف ما تبرّد الغرفة أبد! 🌀
+    هي بس تحرك الهوا. ريشها المايلة تدفع نسيم عليك، والهوا المتحرك ياخذ حرارة جلدك فتحس بالبرد. والهوا الدافي يطلع لفوق، وفي الشتاء يتجمع عند السقف. وهنا يجي دور المفتاح الصغير: يلف الموتور بالعكس. عكس عقارب الساعة يدفع الهوا لتحت في الصيف، ومع عقارب الساعة على سرعة بطيئة يرفعه برفق وينزل الدفا بدون تيار بارد. والمروحة تبردك انت مو الغرفة، فمعها تقدر ترفع حرارة المكيف درجتين تقريبا وتبقى مرتاح. وطفها لما تطلع.
+    منشن صاحبك اللي لسا يطلع الكرسي عشان المفتاح 👇
+  next: "كابينة الطيارة بإضاءة خافتة ✈️"
+  seo: "ما فائدة المفتاح الصغير في مروحة السقف؟ المفتاح يعكس اتجاه دوران المحرك. وبالنظر من الأسفل، يدفع الدوران عكس عقارب الساعة الهواء إلى الأسفل فيعطي نسيمًا في الصيف، أما الدوران مع عقارب الساعة على سرعة منخفضة فيرفع الهواء برفق في الشتاء، فينزل الهواء الدافئ المتجمع قرب السقف دون تيار بارد. والمروحة تبرّد الناس لا الغرفة: الهواء المتحرك يأخذ الحرارة من الجلد فتشعر بالبرودة، ومع تشغيلها يمكن رفع ضبط المكيف نحو درجتين مئويتين (أربع درجات فهرنهايت) مع الشعور نفسه، فيعمل المكيف أقل. والمروحة في غرفة فارغة لا تبرّد أحدًا، فأطفئها عند الخروج."
+  tags:
+    tiktok: "#مروحة #بيت #توفير_الكهرباء #كيف_يعمل #معلومات"
+    instagram: "#مروحة #بيت #توفير_الكهرباء #نصائح_منزلية #معلومات"
+    youtube: "#مروحة #بيت #توفير_الكهرباء"
