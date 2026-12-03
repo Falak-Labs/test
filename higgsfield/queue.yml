@@ -422,6 +422,30 @@
 #    client_error (do not retry). New names at zero for the next builds pass: yo-yo, kaleidoscope, pinball, sparkler,
 #    surfboard, fishing reel, jigsaw puzzle, playing cards (the rest of the zero list is at the end of the 16:20
 #    entry).
+# 36) Dec 2 17:15 entry (run 210, cloud, no Chrome; the 210th run in a row without a browser): ToolSearch (the eight
+#    exact Claude in Chrome names, the built-in browser's browser_repl and keyword searches) found no browser tool, so no
+#    History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2 todo, none
+#    generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged); show_generations (12 items, every
+#    state): nothing generating; the newest are still the scary chat's Bhangarh Fort pictures, 13:46 to 13:58 PT. No
+#    video job, no stills, no new pair (point 3). Git: the stored prompt's "git pull --rebase" timed out again (2
+#    minutes, exit 143) and "timeout 90 git fetch origin main" then worked: make the point 1 fetch the FIRST git call.
+#    Five everyday builds went into ideas.md (the 17:15 entry, items 1 to 5), all at zero in LINEUP.md and
+#    ./episodes.yml: the sparkler (every page carries injury figures: the build must not use them; only Science Notes
+#    says why the wire is steel), the pinball machine (the weakest: HowStuffWorks came back empty and the pages differ on
+#    the date of the two-flipper layout: give none), the kaleidoscope (say "eight copies": the page's "reflected eight
+#    times" and "11 reflections" count differently), the yo-yo (the best-sourced chain: a tied string returns but cannot
+#    sleep, a looped string sleeps but may not return; say "popularised", not "invented") and the playing card (the pages
+#    differ on the dark middle layer: say "a dark layer"; no gambling lines). Hooks graded with check_hook.py's grade():
+#    5.0, 5.4, 6.7, 4.5, 4.2 (limit 7.0). Quote check by SendMessage to the five readers (87 items, no re-fetch): ten
+#    strings corrected, two "absent" claims wrong or too strong. Trends and free sources: eight items from Higgsfield's
+#    own pages and trackers, none free for us: the changelog has 28 dated entries from Nov 2 to Nov 30 (so the Dec 1
+#    "nothing dated after Oct 21" note in the project doc is wrong) and no "unlimited" in any entry from Oct 1 to Nov 30;
+#    Cinema Studio 4.0 is "billed separately from the unlimited model access" (credits only); Vibe Motion is paid; Pika
+#    Enact is a research preview. Year in Search 2026, Wrapped 2026 and Pinterest's 2027 report were still not live at
+#    about 16:55 PT: re-search Dec 3 to 4 (and the Pinterest webinar Dec 10). Reader lessons: HowStuffWorks' pinball page
+#    and Britannica's playing-card page fail (do not retry); readers cap quotes at 125 characters. New names at zero for
+#    the next builds pass: surfboard, fishing reel, jigsaw puzzle (the rest of the zero list is at the end of the 17:15
+#    entry).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
