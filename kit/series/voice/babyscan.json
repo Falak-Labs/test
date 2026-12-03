@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.074,
+ "words": 203,
+ "words_per_sec": 2.86,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.432,
+   "text": "A baby scan began as a way to find cracks in steel.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.034
+    },
+    {
+     "w": "baby",
+     "start": 0.114,
+     "end": 0.354
+    },
+    {
+     "w": "scan",
+     "start": 0.434,
+     "end": 0.754
+    },
+    {
+     "w": "began",
+     "start": 0.834,
+     "end": 1.234
+    },
+    {
+     "w": "as",
+     "start": 1.314,
+     "end": 1.474
+    },
+    {
+     "w": "a",
+     "start": 1.501,
+     "end": 1.527
+    },
+    {
+     "w": "way",
+     "start": 1.554,
+     "end": 1.714
+    },
+    {
+     "w": "to",
+     "start": 1.794,
+     "end": 1.874
+    },
+    {
+     "w": "find",
+     "start": 1.954,
+     "end": 2.114
+    },
+    {
+     "w": "cracks",
+     "start": 2.274,
+     "end": 2.674
+    },
+    {
+     "w": "in",
+     "start": 2.754,
+     "end": 2.834
+    },
+    {
+     "w": "steel.",
+     "start": 2.914,
+     "end": 3.634
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.782,
+   "end": 8.336,
+   "text": "A scan sends sound into your body. So why does it need cold gel?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.782,
+     "end": 3.893
+    },
+    {
+     "w": "scan",
+     "start": 3.973,
+     "end": 4.373
+    },
+    {
+     "w": "sends",
+     "start": 4.453,
+     "end": 4.773
+    },
+    {
+     "w": "sound",
+     "start": 4.853,
+     "end": 5.253
+    },
+    {
+     "w": "into",
+     "start": 5.373,
+     "end": 5.493
+    },
+    {
+     "w": "your",
+     "start": 5.573,
+     "end": 5.653
+    },
+    {
+     "w": "body.",
+     "start": 5.853,
+     "end": 6.443
+    },
+    {
+     "w": "So",
+     "start": 6.563,
+     "end": 6.683
+    },
+    {
+     "w": "why",
+     "start": 6.843,
+     "end": 7.003
+    },
+    {
+     "w": "does",
+     "start": 7.083,
+     "end": 7.163
+    },
+    {
+     "w": "it",
+     "start": 7.203,
+     "end": 7.243
+    },
+    {
+     "w": "need",
+     "start": 7.323,
+     "end": 7.483
+    },
+    {
+     "w": "cold",
+     "start": 7.563,
+     "end": 7.883
+    },
+    {
+     "w": "gel?",
+     "start": 8.043,
+     "end": 8.523
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.686,
+   "end": 14.56,
+   "text": "Sound echoes off cracks in steel. In the 1950s, doctors tried the same trick on people.",
+   "words": [
+    {
+     "w": "Sound",
+     "start": 8.686,
+     "end": 9.145
+    },
+    {
+     "w": "echoes",
+     "start": 9.225,
+     "end": 9.625
+    },
+    {
+     "w": "off",
+     "start": 9.705,
+     "end": 9.785
+    },
+    {
+     "w": "cracks",
+     "start": 9.865,
+     "end": 10.185
+    },
+    {
+     "w": "in",
+     "start": 10.265,
+     "end": 10.345
+    },
+    {
+     "w": "steel.",
+     "start": 10.425,
+     "end": 10.996
+    },
+    {
+     "w": "In",
+     "start": 11.135,
+     "end": 11.215
+    },
+    {
+     "w": "the",
+     "start": 11.255,
+     "end": 11.295
+    },
+    {
+     "w": "1950s,",
+     "start": 11.335,
+     "end": 12.415
+    },
+    {
+     "w": "doctors",
+     "start": 12.495,
+     "end": 12.815
+    },
+    {
+     "w": "tried",
+     "start": 12.895,
+     "end": 13.055
+    },
+    {
+     "w": "the",
+     "start": 13.135,
+     "end": 13.215
+    },
+    {
+     "w": "same",
+     "start": 13.295,
+     "end": 13.455
+    },
+    {
+     "w": "trick",
+     "start": 13.615,
+     "end": 13.855
+    },
+    {
+     "w": "on",
+     "start": 13.935,
+     "end": 14.015
+    },
+    {
+     "w": "people.",
+     "start": 14.095,
+     "end": 14.735
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.91,
+   "end": 19.715,
+   "text": "But a thin layer of air bounces almost all the sound back, so none gets in.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.91,
+     "end": 15.07
+    },
+    {
+     "w": "a",
+     "start": 15.11,
+     "end": 15.15
+    },
+    {
+     "w": "thin",
+     "start": 15.23,
+     "end": 15.47
+    },
+    {
+     "w": "layer",
+     "start": 15.59,
+     "end": 15.71
+    },
+    {
+     "w": "of",
+     "start": 15.79,
+     "end": 15.87
+    },
+    {
+     "w": "air",
+     "start": 15.95,
+     "end": 16.27
+    },
+    {
+     "w": "bounces",
+     "start": 16.35,
+     "end": 16.75
+    },
+    {
+     "w": "almost",
+     "start": 16.95,
+     "end": 17.15
+    },
+    {
+     "w": "all",
+     "start": 17.31,
+     "end": 17.39
+    },
+    {
+     "w": "the",
+     "start": 17.47,
+     "end": 17.55
+    },
+    {
+     "w": "sound",
+     "start": 17.63,
+     "end": 17.87
+    },
+    {
+     "w": "back,",
+     "start": 17.95,
+     "end": 18.51
+    },
+    {
+     "w": "so",
+     "start": 18.59,
+     "end": 18.75
+    },
+    {
+     "w": "none",
+     "start": 18.83,
+     "end": 19.07
+    },
+    {
+     "w": "gets",
+     "start": 19.15,
+     "end": 19.31
+    },
+    {
+     "w": "in.",
+     "start": 19.39,
+     "end": 19.87
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.065,
+   "end": 25.198,
+   "text": "Gel fills the gaps and pushes the air out. At first, doctors used olive oil.",
+   "words": [
+    {
+     "w": "Gel",
+     "start": 20.065,
+     "end": 20.385
+    },
+    {
+     "w": "fills",
+     "start": 20.545,
+     "end": 20.784
+    },
+    {
+     "w": "the",
+     "start": 20.825,
+     "end": 20.865
+    },
+    {
+     "w": "gaps",
+     "start": 20.945,
+     "end": 21.345
+    },
+    {
+     "w": "and",
+     "start": 21.464,
+     "end": 21.585
+    },
+    {
+     "w": "pushes",
+     "start": 21.665,
+     "end": 21.905
+    },
+    {
+     "w": "the",
+     "start": 21.985,
+     "end": 22.065
+    },
+    {
+     "w": "air",
+     "start": 22.144,
+     "end": 22.305
+    },
+    {
+     "w": "out.",
+     "start": 22.385,
+     "end": 22.714
+    },
+    {
+     "w": "At",
+     "start": 22.824,
+     "end": 22.985
+    },
+    {
+     "w": "first,",
+     "start": 23.065,
+     "end": 23.624
+    },
+    {
+     "w": "doctors",
+     "start": 23.705,
+     "end": 24.105
+    },
+    {
+     "w": "used",
+     "start": 24.185,
+     "end": 24.425
+    },
+    {
+     "w": "olive",
+     "start": 24.504,
+     "end": 24.745
+    },
+    {
+     "w": "oil.",
+     "start": 24.824,
+     "end": 25.385
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.548,
+   "end": 29.617,
+   "text": "But one echo is just a spike on a line. How do you get a picture?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.548,
+     "end": 25.666
+    },
+    {
+     "w": "one",
+     "start": 25.826,
+     "end": 25.986
+    },
+    {
+     "w": "echo",
+     "start": 26.066,
+     "end": 26.466
+    },
+    {
+     "w": "is",
+     "start": 26.546,
+     "end": 26.706
+    },
+    {
+     "w": "just",
+     "start": 26.786,
+     "end": 26.866
+    },
+    {
+     "w": "a",
+     "start": 26.946,
+     "end": 27.026
+    },
+    {
+     "w": "spike",
+     "start": 27.106,
+     "end": 27.426
+    },
+    {
+     "w": "on",
+     "start": 27.466,
+     "end": 27.506
+    },
+    {
+     "w": "a",
+     "start": 27.586,
+     "end": 27.666
+    },
+    {
+     "w": "line.",
+     "start": 27.746,
+     "end": 28.298
+    },
+    {
+     "w": "How",
+     "start": 28.496,
+     "end": 28.576
+    },
+    {
+     "w": "do",
+     "start": 28.616,
+     "end": 28.656
+    },
+    {
+     "w": "you",
+     "start": 28.696,
+     "end": 28.736
+    },
+    {
+     "w": "get",
+     "start": 28.816,
+     "end": 28.856
+    },
+    {
+     "w": "a",
+     "start": 28.896,
+     "end": 28.976
+    },
+    {
+     "w": "picture?",
+     "start": 29.056,
+     "end": 29.776
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.967,
+   "end": 34.367,
+   "text": "So the probe slides around, and the machine draws every echo as a picture.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.967,
+     "end": 30.127
+    },
+    {
+     "w": "the",
+     "start": 30.167,
+     "end": 30.207
+    },
+    {
+     "w": "probe",
+     "start": 30.287,
+     "end": 30.607
+    },
+    {
+     "w": "slides",
+     "start": 30.687,
+     "end": 31.007
+    },
+    {
+     "w": "around,",
+     "start": 31.247,
+     "end": 31.647
+    },
+    {
+     "w": "and",
+     "start": 31.687,
+     "end": 31.727
+    },
+    {
+     "w": "the",
+     "start": 31.807,
+     "end": 31.847
+    },
+    {
+     "w": "machine",
+     "start": 31.887,
+     "end": 32.207
+    },
+    {
+     "w": "draws",
+     "start": 32.287,
+     "end": 32.687
+    },
+    {
+     "w": "every",
+     "start": 32.767,
+     "end": 33.087
+    },
+    {
+     "w": "echo",
+     "start": 33.167,
+     "end": 33.487
+    },
+    {
+     "w": "as",
+     "start": 33.567,
+     "end": 33.647
+    },
+    {
+     "w": "a",
+     "start": 33.727,
+     "end": 33.807
+    },
+    {
+     "w": "picture.",
+     "start": 34.007,
+     "end": 34.527
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.717,
+   "end": 37.355,
+   "text": "But who would use a steel tester on a person?",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.717,
+     "end": 34.837
+    },
+    {
+     "w": "who",
+     "start": 34.997,
+     "end": 35.157
+    },
+    {
+     "w": "would",
+     "start": 35.237,
+     "end": 35.317
+    },
+    {
+     "w": "use",
+     "start": 35.397,
+     "end": 35.477
+    },
+    {
+     "w": "a",
+     "start": 35.557,
+     "end": 35.637
+    },
+    {
+     "w": "steel",
+     "start": 35.717,
+     "end": 36.037
+    },
+    {
+     "w": "tester",
+     "start": 36.117,
+     "end": 36.437
+    },
+    {
+     "w": "on",
+     "start": 36.517,
+     "end": 36.597
+    },
+    {
+     "w": "a",
+     "start": 36.65,
+     "end": 36.704
+    },
+    {
+     "w": "person?",
+     "start": 36.757,
+     "end": 37.477
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 37.705,
+   "end": 43.869,
+   "text": "A Glasgow doctor and an engineer built one from a steel tester, toy parts and a hospital bed table.",
+   "words": [
+    {
+     "w": "A",
+     "start": 37.705,
+     "end": 37.784
+    },
+    {
+     "w": "Glasgow",
+     "start": 37.824,
+     "end": 38.264
+    },
+    {
+     "w": "doctor",
+     "start": 38.344,
+     "end": 38.744
+    },
+    {
+     "w": "and",
+     "start": 38.824,
+     "end": 38.904
+    },
+    {
+     "w": "an",
+     "start": 38.984,
+     "end": 39.064
+    },
+    {
+     "w": "engineer",
+     "start": 39.264,
+     "end": 39.704
+    },
+    {
+     "w": "built",
+     "start": 39.784,
+     "end": 39.944
+    },
+    {
+     "w": "one",
+     "start": 40.024,
+     "end": 40.184
+    },
+    {
+     "w": "from",
+     "start": 40.264,
+     "end": 40.344
+    },
+    {
+     "w": "a",
+     "start": 40.424,
+     "end": 40.504
+    },
+    {
+     "w": "steel",
+     "start": 40.624,
+     "end": 40.744
+    },
+    {
+     "w": "tester,",
+     "start": 40.824,
+     "end": 41.464
+    },
+    {
+     "w": "toy",
+     "start": 41.584,
+     "end": 41.704
+    },
+    {
+     "w": "parts",
+     "start": 41.784,
+     "end": 42.184
+    },
+    {
+     "w": "and",
+     "start": 42.344,
+     "end": 42.504
+    },
+    {
+     "w": "a",
+     "start": 42.584,
+     "end": 42.664
+    },
+    {
+     "w": "hospital",
+     "start": 42.744,
+     "end": 43.144
+    },
+    {
+     "w": "bed",
+     "start": 43.224,
+     "end": 43.384
+    },
+    {
+     "w": "table.",
+     "start": 43.544,
+     "end": 44.024
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.219,
+   "end": 48.272,
+   "text": "Follow along, because next we are building a carbon monoxide alarm.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 44.219,
+     "end": 44.5
+    },
+    {
+     "w": "along,",
+     "start": 44.74,
+     "end": 45.14
+    },
+    {
+     "w": "because",
+     "start": 45.3,
+     "end": 45.46
+    },
+    {
+     "w": "next",
+     "start": 45.54,
+     "end": 45.94
+    },
+    {
+     "w": "we",
+     "start": 46.1,
+     "end": 46.18
+    },
+    {
+     "w": "are",
+     "start": 46.26,
+     "end": 46.34
+    },
+    {
+     "w": "building",
+     "start": 46.5,
+     "end": 46.66
+    },
+    {
+     "w": "a",
+     "start": 46.74,
+     "end": 46.82
+    },
+    {
+     "w": "carbon",
+     "start": 46.9,
+     "end": 47.14
+    },
+    {
+     "w": "monoxide",
+     "start": 47.22,
+     "end": 47.78
+    },
+    {
+     "w": "alarm.",
+     "start": 47.98,
+     "end": 48.42
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.622,
+   "end": 53.582,
+   "text": "Gel pushes the air out, because air bounces sound back before it gets in.",
+   "words": [
+    {
+     "w": "Gel",
+     "start": 48.622,
+     "end": 48.942
+    },
+    {
+     "w": "pushes",
+     "start": 49.102,
+     "end": 49.422
+    },
+    {
+     "w": "the",
+     "start": 49.502,
+     "end": 49.582
+    },
+    {
+     "w": "air",
+     "start": 49.662,
+     "end": 49.822
+    },
+    {
+     "w": "out,",
+     "start": 49.982,
+     "end": 50.462
+    },
+    {
+     "w": "because",
+     "start": 50.622,
+     "end": 50.782
+    },
+    {
+     "w": "air",
+     "start": 50.862,
+     "end": 51.102
+    },
+    {
+     "w": "bounces",
+     "start": 51.262,
+     "end": 51.662
+    },
+    {
+     "w": "sound",
+     "start": 51.822,
+     "end": 51.982
+    },
+    {
+     "w": "back",
+     "start": 52.062,
+     "end": 52.382
+    },
+    {
+     "w": "before",
+     "start": 52.462,
+     "end": 52.782
+    },
+    {
+     "w": "it",
+     "start": 52.822,
+     "end": 52.862
+    },
+    {
+     "w": "gets",
+     "start": 52.942,
+     "end": 53.102
+    },
+    {
+     "w": "in.",
+     "start": 53.182,
+     "end": 53.742
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 53.932,
+   "end": 63.441,
+   "text": "Between muscle and air, almost ninety-nine percent of sound bounces back. In 1958, their paper showed the first scan pictures of unborn babies.",
+   "words": [
+    {
+     "w": "Between",
+     "start": 53.932,
+     "end": 54.309
+    },
+    {
+     "w": "muscle",
+     "start": 54.389,
+     "end": 54.709
+    },
+    {
+     "w": "and",
+     "start": 54.789,
+     "end": 54.869
+    },
+    {
+     "w": "air,",
+     "start": 55.029,
+     "end": 55.509
+    },
+    {
+     "w": "almost",
+     "start": 55.589,
+     "end": 55.909
+    },
+    {
+     "w": "ninety-nine",
+     "start": 56.069,
+     "end": 56.549
+    },
+    {
+     "w": "percent",
+     "start": 56.629,
+     "end": 56.949
+    },
+    {
+     "w": "of",
+     "start": 57.029,
+     "end": 57.109
+    },
+    {
+     "w": "sound",
+     "start": 57.189,
+     "end": 57.509
+    },
+    {
+     "w": "bounces",
+     "start": 57.589,
+     "end": 57.909
+    },
+    {
+     "w": "back.",
+     "start": 57.989,
+     "end": 58.389
+    },
+    {
+     "w": "In",
+     "start": 58.619,
+     "end": 58.699
+    },
+    {
+     "w": "1958,",
+     "start": 58.739,
+     "end": 59.899
+    },
+    {
+     "w": "their",
+     "start": 59.979,
+     "end": 60.059
+    },
+    {
+     "w": "paper",
+     "start": 60.139,
+     "end": 60.379
+    },
+    {
+     "w": "showed",
+     "start": 60.459,
+     "end": 60.699
+    },
+    {
+     "w": "the",
+     "start": 60.819,
+     "end": 60.939
+    },
+    {
+     "w": "first",
+     "start": 61.099,
+     "end": 61.259
+    },
+    {
+     "w": "scan",
+     "start": 61.339,
+     "end": 61.659
+    },
+    {
+     "w": "pictures",
+     "start": 61.739,
+     "end": 62.139
+    },
+    {
+     "w": "of",
+     "start": 62.219,
+     "end": 62.299
+    },
+    {
+     "w": "unborn",
+     "start": 62.379,
+     "end": 62.779
+    },
+    {
+     "w": "babies.",
+     "start": 62.899,
+     "end": 63.579
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.791,
+   "end": 66.841,
+   "text": "And congrats, you just built a baby scan yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.791,
+     "end": 63.951
+    },
+    {
+     "w": "congrats,",
+     "start": 64.071,
+     "end": 64.911
+    },
+    {
+     "w": "you",
+     "start": 64.991,
+     "end": 65.071
+    },
+    {
+     "w": "just",
+     "start": 65.151,
+     "end": 65.311
+    },
+    {
+     "w": "built",
+     "start": 65.391,
+     "end": 65.471
+    },
+    {
+     "w": "a",
+     "start": 65.551,
+     "end": 65.631
+    },
+    {
+     "w": "baby",
+     "start": 65.751,
+     "end": 65.871
+    },
+    {
+     "w": "scan",
+     "start": 65.951,
+     "end": 66.191
+    },
+    {
+     "w": "yourself.",
+     "start": 66.311,
+     "end": 66.991
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.191,
+   "end": 71.074,
+   "text": "And the first picture reaches the family group chat before you reach the door.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.191,
+     "end": 67.317
+    },
+    {
+     "w": "the",
+     "start": 67.357,
+     "end": 67.397
+    },
+    {
+     "w": "first",
+     "start": 67.477,
+     "end": 67.637
+    },
+    {
+     "w": "picture",
+     "start": 67.717,
+     "end": 68.117
+    },
+    {
+     "w": "reaches",
+     "start": 68.197,
+     "end": 68.517
+    },
+    {
+     "w": "the",
+     "start": 68.557,
+     "end": 68.597
+    },
+    {
+     "w": "family",
+     "start": 68.677,
+     "end": 68.997
+    },
+    {
+     "w": "group",
+     "start": 69.077,
+     "end": 69.317
+    },
+    {
+     "w": "chat",
+     "start": 69.397,
+     "end": 69.637
+    },
+    {
+     "w": "before",
+     "start": 69.837,
+     "end": 70.037
+    },
+    {
+     "w": "you",
+     "start": 70.117,
+     "end": 70.197
+    },
+    {
+     "w": "reach",
+     "start": 70.277,
+     "end": 70.437
+    },
+    {
+     "w": "the",
+     "start": 70.517,
+     "end": 70.557
+    },
+    {
+     "w": "door.",
+     "start": 70.597,
+     "end": 71.237
+    }
+   ]
+  }
+ ]
+}
