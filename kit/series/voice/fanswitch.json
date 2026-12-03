@@ -1,0 +1,1143 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 67.957,
+ "words": 204,
+ "words_per_sec": 3.0,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.985,
+   "text": "A ceiling fan does not make a room any cooler.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.106
+    },
+    {
+     "w": "ceiling",
+     "start": 0.186,
+     "end": 0.506
+    },
+    {
+     "w": "fan",
+     "start": 0.586,
+     "end": 0.826
+    },
+    {
+     "w": "does",
+     "start": 0.906,
+     "end": 1.066
+    },
+    {
+     "w": "not",
+     "start": 1.146,
+     "end": 1.386
+    },
+    {
+     "w": "make",
+     "start": 1.466,
+     "end": 1.546
+    },
+    {
+     "w": "a",
+     "start": 1.626,
+     "end": 1.666
+    },
+    {
+     "w": "room",
+     "start": 1.706,
+     "end": 1.946
+    },
+    {
+     "w": "any",
+     "start": 2.106,
+     "end": 2.346
+    },
+    {
+     "w": "cooler.",
+     "start": 2.426,
+     "end": 3.146
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.335,
+   "end": 7.572,
+   "text": "It only moves air. So why does its motor have a little switch?",
+   "words": [
+    {
+     "w": "It",
+     "start": 3.335,
+     "end": 3.485
+    },
+    {
+     "w": "only",
+     "start": 3.565,
+     "end": 3.805
+    },
+    {
+     "w": "moves",
+     "start": 3.885,
+     "end": 4.205
+    },
+    {
+     "w": "air.",
+     "start": 4.285,
+     "end": 4.845
+    },
+    {
+     "w": "So",
+     "start": 5.055,
+     "end": 5.295
+    },
+    {
+     "w": "why",
+     "start": 5.535,
+     "end": 5.695
+    },
+    {
+     "w": "does",
+     "start": 5.775,
+     "end": 5.855
+    },
+    {
+     "w": "its",
+     "start": 5.935,
+     "end": 6.015
+    },
+    {
+     "w": "motor",
+     "start": 6.095,
+     "end": 6.415
+    },
+    {
+     "w": "have",
+     "start": 6.495,
+     "end": 6.575
+    },
+    {
+     "w": "a",
+     "start": 6.602,
+     "end": 6.628
+    },
+    {
+     "w": "little",
+     "start": 6.655,
+     "end": 6.815
+    },
+    {
+     "w": "switch?",
+     "start": 6.975,
+     "end": 7.695
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.922,
+   "end": 13.897,
+   "text": "The tilted blades push a breeze onto you. Moving air takes heat off your skin, so you feel cooler.",
+   "words": [
+    {
+     "w": "The",
+     "start": 7.922,
+     "end": 8.037
+    },
+    {
+     "w": "tilted",
+     "start": 8.117,
+     "end": 8.437
+    },
+    {
+     "w": "blades",
+     "start": 8.517,
+     "end": 8.916
+    },
+    {
+     "w": "push",
+     "start": 8.996,
+     "end": 9.156
+    },
+    {
+     "w": "a",
+     "start": 9.236,
+     "end": 9.276
+    },
+    {
+     "w": "breeze",
+     "start": 9.316,
+     "end": 9.716
+    },
+    {
+     "w": "onto",
+     "start": 9.796,
+     "end": 10.036
+    },
+    {
+     "w": "you.",
+     "start": 10.116,
+     "end": 10.276
+    },
+    {
+     "w": "Moving",
+     "start": 10.526,
+     "end": 10.846
+    },
+    {
+     "w": "air",
+     "start": 10.926,
+     "end": 11.166
+    },
+    {
+     "w": "takes",
+     "start": 11.246,
+     "end": 11.486
+    },
+    {
+     "w": "heat",
+     "start": 11.606,
+     "end": 11.726
+    },
+    {
+     "w": "off",
+     "start": 11.806,
+     "end": 11.886
+    },
+    {
+     "w": "your",
+     "start": 11.966,
+     "end": 12.046
+    },
+    {
+     "w": "skin,",
+     "start": 12.126,
+     "end": 12.686
+    },
+    {
+     "w": "so",
+     "start": 12.806,
+     "end": 12.926
+    },
+    {
+     "w": "you",
+     "start": 13.007,
+     "end": 13.167
+    },
+    {
+     "w": "feel",
+     "start": 13.246,
+     "end": 13.326
+    },
+    {
+     "w": "cooler.",
+     "start": 13.406,
+     "end": 14.046
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.247,
+   "end": 18.11,
+   "text": "But warm air floats. In winter it sits up by the ceiling.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.247,
+     "end": 14.407
+    },
+    {
+     "w": "warm",
+     "start": 14.567,
+     "end": 14.807
+    },
+    {
+     "w": "air",
+     "start": 14.887,
+     "end": 15.047
+    },
+    {
+     "w": "floats.",
+     "start": 15.207,
+     "end": 15.927
+    },
+    {
+     "w": "In",
+     "start": 16.047,
+     "end": 16.127
+    },
+    {
+     "w": "winter",
+     "start": 16.207,
+     "end": 16.607
+    },
+    {
+     "w": "it",
+     "start": 16.767,
+     "end": 16.927
+    },
+    {
+     "w": "sits",
+     "start": 16.98,
+     "end": 17.087
+    },
+    {
+     "w": "up",
+     "start": 17.167,
+     "end": 17.247
+    },
+    {
+     "w": "by",
+     "start": 17.327,
+     "end": 17.407
+    },
+    {
+     "w": "the",
+     "start": 17.487,
+     "end": 17.567
+    },
+    {
+     "w": "ceiling.",
+     "start": 17.647,
+     "end": 18.287
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.46,
+   "end": 25.347,
+   "text": "A breeze from above feels like a draft. So the blades turn the other way, slowly, and the warm air comes back down.",
+   "words": [
+    {
+     "w": "A",
+     "start": 18.46,
+     "end": 18.524
+    },
+    {
+     "w": "breeze",
+     "start": 18.604,
+     "end": 18.924
+    },
+    {
+     "w": "from",
+     "start": 19.004,
+     "end": 19.084
+    },
+    {
+     "w": "above",
+     "start": 19.324,
+     "end": 19.564
+    },
+    {
+     "w": "feels",
+     "start": 19.724,
+     "end": 19.964
+    },
+    {
+     "w": "like",
+     "start": 20.044,
+     "end": 20.124
+    },
+    {
+     "w": "a",
+     "start": 20.151,
+     "end": 20.177
+    },
+    {
+     "w": "draft.",
+     "start": 20.204,
+     "end": 20.76
+    },
+    {
+     "w": "So",
+     "start": 20.874,
+     "end": 20.954
+    },
+    {
+     "w": "the",
+     "start": 21.034,
+     "end": 21.114
+    },
+    {
+     "w": "blades",
+     "start": 21.154,
+     "end": 21.514
+    },
+    {
+     "w": "turn",
+     "start": 21.594,
+     "end": 21.754
+    },
+    {
+     "w": "the",
+     "start": 21.834,
+     "end": 21.914
+    },
+    {
+     "w": "other",
+     "start": 21.994,
+     "end": 22.154
+    },
+    {
+     "w": "way,",
+     "start": 22.234,
+     "end": 22.714
+    },
+    {
+     "w": "slowly,",
+     "start": 22.794,
+     "end": 23.514
+    },
+    {
+     "w": "and",
+     "start": 23.594,
+     "end": 23.674
+    },
+    {
+     "w": "the",
+     "start": 23.714,
+     "end": 23.754
+    },
+    {
+     "w": "warm",
+     "start": 23.834,
+     "end": 24.074
+    },
+    {
+     "w": "air",
+     "start": 24.154,
+     "end": 24.394
+    },
+    {
+     "w": "comes",
+     "start": 24.514,
+     "end": 24.634
+    },
+    {
+     "w": "back",
+     "start": 24.714,
+     "end": 24.874
+    },
+    {
+     "w": "down.",
+     "start": 24.954,
+     "end": 25.514
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.697,
+   "end": 30.299,
+   "text": "But a fan in an empty room cools nobody. So how does it save power?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.697,
+     "end": 25.792
+    },
+    {
+     "w": "a",
+     "start": 25.872,
+     "end": 25.952
+    },
+    {
+     "w": "fan",
+     "start": 26.032,
+     "end": 26.352
+    },
+    {
+     "w": "in",
+     "start": 26.392,
+     "end": 26.432
+    },
+    {
+     "w": "an",
+     "start": 26.512,
+     "end": 26.592
+    },
+    {
+     "w": "empty",
+     "start": 26.672,
+     "end": 26.992
+    },
+    {
+     "w": "room",
+     "start": 27.072,
+     "end": 27.392
+    },
+    {
+     "w": "cools",
+     "start": 27.472,
+     "end": 27.792
+    },
+    {
+     "w": "nobody.",
+     "start": 27.952,
+     "end": 28.557
+    },
+    {
+     "w": "So",
+     "start": 28.742,
+     "end": 28.902
+    },
+    {
+     "w": "how",
+     "start": 29.142,
+     "end": 29.222
+    },
+    {
+     "w": "does",
+     "start": 29.302,
+     "end": 29.382
+    },
+    {
+     "w": "it",
+     "start": 29.422,
+     "end": 29.462
+    },
+    {
+     "w": "save",
+     "start": 29.542,
+     "end": 29.702
+    },
+    {
+     "w": "power?",
+     "start": 29.782,
+     "end": 30.502
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.649,
+   "end": 36.03,
+   "text": "With a fan on, you can raise the thermostat and feel the same. So the air conditioner works less.",
+   "words": [
+    {
+     "w": "With",
+     "start": 30.649,
+     "end": 30.787
+    },
+    {
+     "w": "a",
+     "start": 30.827,
+     "end": 30.867
+    },
+    {
+     "w": "fan",
+     "start": 30.947,
+     "end": 31.187
+    },
+    {
+     "w": "on,",
+     "start": 31.307,
+     "end": 31.667
+    },
+    {
+     "w": "you",
+     "start": 31.707,
+     "end": 31.747
+    },
+    {
+     "w": "can",
+     "start": 31.827,
+     "end": 31.907
+    },
+    {
+     "w": "raise",
+     "start": 31.987,
+     "end": 32.227
+    },
+    {
+     "w": "the",
+     "start": 32.267,
+     "end": 32.307
+    },
+    {
+     "w": "thermostat",
+     "start": 32.387,
+     "end": 32.947
+    },
+    {
+     "w": "and",
+     "start": 32.987,
+     "end": 33.027
+    },
+    {
+     "w": "feel",
+     "start": 33.107,
+     "end": 33.267
+    },
+    {
+     "w": "the",
+     "start": 33.347,
+     "end": 33.427
+    },
+    {
+     "w": "same.",
+     "start": 33.587,
+     "end": 33.827
+    },
+    {
+     "w": "So",
+     "start": 34.127,
+     "end": 34.207
+    },
+    {
+     "w": "the",
+     "start": 34.287,
+     "end": 34.367
+    },
+    {
+     "w": "air",
+     "start": 34.447,
+     "end": 34.527
+    },
+    {
+     "w": "conditioner",
+     "start": 34.607,
+     "end": 35.087
+    },
+    {
+     "w": "works",
+     "start": 35.167,
+     "end": 35.407
+    },
+    {
+     "w": "less.",
+     "start": 35.487,
+     "end": 36.207
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.38,
+   "end": 41.273,
+   "text": "But a fan cools you, not the air. When you walk out, it spins for nobody.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.38,
+     "end": 36.492
+    },
+    {
+     "w": "a",
+     "start": 36.572,
+     "end": 36.652
+    },
+    {
+     "w": "fan",
+     "start": 36.732,
+     "end": 36.972
+    },
+    {
+     "w": "cools",
+     "start": 37.132,
+     "end": 37.452
+    },
+    {
+     "w": "you,",
+     "start": 37.532,
+     "end": 37.932
+    },
+    {
+     "w": "not",
+     "start": 38.052,
+     "end": 38.172
+    },
+    {
+     "w": "the",
+     "start": 38.212,
+     "end": 38.252
+    },
+    {
+     "w": "air.",
+     "start": 38.332,
+     "end": 38.83
+    },
+    {
+     "w": "When",
+     "start": 38.952,
+     "end": 39.032
+    },
+    {
+     "w": "you",
+     "start": 39.112,
+     "end": 39.192
+    },
+    {
+     "w": "walk",
+     "start": 39.312,
+     "end": 39.432
+    },
+    {
+     "w": "out,",
+     "start": 39.552,
+     "end": 39.912
+    },
+    {
+     "w": "it",
+     "start": 39.992,
+     "end": 40.072
+    },
+    {
+     "w": "spins",
+     "start": 40.152,
+     "end": 40.472
+    },
+    {
+     "w": "for",
+     "start": 40.552,
+     "end": 40.632
+    },
+    {
+     "w": "nobody.",
+     "start": 40.712,
+     "end": 41.432
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.623,
+   "end": 43.449,
+   "text": "So turn it off when you leave.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.623,
+     "end": 41.849
+    },
+    {
+     "w": "turn",
+     "start": 42.089,
+     "end": 42.249
+    },
+    {
+     "w": "it",
+     "start": 42.289,
+     "end": 42.329
+    },
+    {
+     "w": "off",
+     "start": 42.409,
+     "end": 42.569
+    },
+    {
+     "w": "when",
+     "start": 42.649,
+     "end": 42.729
+    },
+    {
+     "w": "you",
+     "start": 42.769,
+     "end": 42.809
+    },
+    {
+     "w": "leave.",
+     "start": 42.889,
+     "end": 43.529
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 43.799,
+   "end": 48.369,
+   "text": "Follow along, because next we are building the dimmed lights of an airplane cabin.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 43.799,
+     "end": 44.08
+    },
+    {
+     "w": "along,",
+     "start": 44.32,
+     "end": 44.72
+    },
+    {
+     "w": "because",
+     "start": 44.88,
+     "end": 45.04
+    },
+    {
+     "w": "next",
+     "start": 45.12,
+     "end": 45.44
+    },
+    {
+     "w": "we",
+     "start": 45.6,
+     "end": 45.68
+    },
+    {
+     "w": "are",
+     "start": 45.76,
+     "end": 45.84
+    },
+    {
+     "w": "building",
+     "start": 46.0,
+     "end": 46.16
+    },
+    {
+     "w": "the",
+     "start": 46.2,
+     "end": 46.24
+    },
+    {
+     "w": "dimmed",
+     "start": 46.4,
+     "end": 46.64
+    },
+    {
+     "w": "lights",
+     "start": 46.72,
+     "end": 47.04
+    },
+    {
+     "w": "of",
+     "start": 47.12,
+     "end": 47.2
+    },
+    {
+     "w": "an",
+     "start": 47.28,
+     "end": 47.36
+    },
+    {
+     "w": "airplane",
+     "start": 47.48,
+     "end": 47.76
+    },
+    {
+     "w": "cabin.",
+     "start": 47.84,
+     "end": 48.48
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.719,
+   "end": 56.539,
+   "text": "The switch turns the motor the other way. Counterclockwise blows air down in summer. Clockwise, on low, lifts it in winter.",
+   "words": [
+    {
+     "w": "The",
+     "start": 48.719,
+     "end": 48.779
+    },
+    {
+     "w": "switch",
+     "start": 48.939,
+     "end": 49.259
+    },
+    {
+     "w": "turns",
+     "start": 49.339,
+     "end": 49.619
+    },
+    {
+     "w": "the",
+     "start": 49.659,
+     "end": 49.699
+    },
+    {
+     "w": "motor",
+     "start": 49.739,
+     "end": 49.979
+    },
+    {
+     "w": "the",
+     "start": 50.059,
+     "end": 50.139
+    },
+    {
+     "w": "other",
+     "start": 50.219,
+     "end": 50.379
+    },
+    {
+     "w": "way.",
+     "start": 50.459,
+     "end": 50.839
+    },
+    {
+     "w": "Counterclockwise",
+     "start": 50.939,
+     "end": 51.819
+    },
+    {
+     "w": "blows",
+     "start": 51.899,
+     "end": 52.139
+    },
+    {
+     "w": "air",
+     "start": 52.219,
+     "end": 52.379
+    },
+    {
+     "w": "down",
+     "start": 52.539,
+     "end": 52.859
+    },
+    {
+     "w": "in",
+     "start": 52.939,
+     "end": 53.019
+    },
+    {
+     "w": "summer.",
+     "start": 53.099,
+     "end": 53.559
+    },
+    {
+     "w": "Clockwise,",
+     "start": 53.659,
+     "end": 54.459
+    },
+    {
+     "w": "on",
+     "start": 54.539,
+     "end": 54.619
+    },
+    {
+     "w": "low,",
+     "start": 54.699,
+     "end": 55.259
+    },
+    {
+     "w": "lifts",
+     "start": 55.339,
+     "end": 55.619
+    },
+    {
+     "w": "it",
+     "start": 55.659,
+     "end": 55.819
+    },
+    {
+     "w": "in",
+     "start": 55.899,
+     "end": 55.979
+    },
+    {
+     "w": "winter.",
+     "start": 56.059,
+     "end": 56.619
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.889,
+   "end": 60.374,
+   "text": "Four degrees Fahrenheit: how much higher the thermostat can go.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 56.889,
+     "end": 57.075
+    },
+    {
+     "w": "degrees",
+     "start": 57.275,
+     "end": 57.475
+    },
+    {
+     "w": "Fahrenheit:",
+     "start": 57.555,
+     "end": 58.265
+    },
+    {
+     "w": "how",
+     "start": 58.345,
+     "end": 58.425
+    },
+    {
+     "w": "much",
+     "start": 58.505,
+     "end": 58.665
+    },
+    {
+     "w": "higher",
+     "start": 58.745,
+     "end": 59.065
+    },
+    {
+     "w": "the",
+     "start": 59.145,
+     "end": 59.225
+    },
+    {
+     "w": "thermostat",
+     "start": 59.305,
+     "end": 59.785
+    },
+    {
+     "w": "can",
+     "start": 59.865,
+     "end": 59.945
+    },
+    {
+     "w": "go.",
+     "start": 60.025,
+     "end": 60.505
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 60.724,
+   "end": 63.681,
+   "text": "And congrats, you just built a ceiling fan yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 60.724,
+     "end": 60.871
+    },
+    {
+     "w": "congrats,",
+     "start": 60.951,
+     "end": 61.751
+    },
+    {
+     "w": "you",
+     "start": 61.831,
+     "end": 61.911
+    },
+    {
+     "w": "just",
+     "start": 61.991,
+     "end": 62.151
+    },
+    {
+     "w": "built",
+     "start": 62.231,
+     "end": 62.311
+    },
+    {
+     "w": "a",
+     "start": 62.391,
+     "end": 62.431
+    },
+    {
+     "w": "ceiling",
+     "start": 62.471,
+     "end": 62.791
+    },
+    {
+     "w": "fan",
+     "start": 62.911,
+     "end": 63.031
+    },
+    {
+     "w": "yourself.",
+     "start": 63.111,
+     "end": 63.831
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 64.031,
+   "end": 67.957,
+   "text": "The switch is on the motor, so most of us climbed a chair for it once.",
+   "words": [
+    {
+     "w": "The",
+     "start": 64.031,
+     "end": 64.161
+    },
+    {
+     "w": "switch",
+     "start": 64.321,
+     "end": 64.481
+    },
+    {
+     "w": "is",
+     "start": 64.521,
+     "end": 64.561
+    },
+    {
+     "w": "on",
+     "start": 64.641,
+     "end": 64.721
+    },
+    {
+     "w": "the",
+     "start": 64.761,
+     "end": 64.801
+    },
+    {
+     "w": "motor,",
+     "start": 64.881,
+     "end": 65.441
+    },
+    {
+     "w": "so",
+     "start": 65.521,
+     "end": 65.761
+    },
+    {
+     "w": "most",
+     "start": 65.921,
+     "end": 66.161
+    },
+    {
+     "w": "of",
+     "start": 66.201,
+     "end": 66.241
+    },
+    {
+     "w": "us",
+     "start": 66.321,
+     "end": 66.401
+    },
+    {
+     "w": "climbed",
+     "start": 66.481,
+     "end": 66.721
+    },
+    {
+     "w": "a",
+     "start": 66.761,
+     "end": 66.801
+    },
+    {
+     "w": "chair",
+     "start": 66.881,
+     "end": 67.121
+    },
+    {
+     "w": "for",
+     "start": 67.201,
+     "end": 67.281
+    },
+    {
+     "w": "it",
+     "start": 67.361,
+     "end": 67.441
+    },
+    {
+     "w": "once.",
+     "start": 67.521,
+     "end": 68.081
+    }
+   ]
+  }
+ ]
+}
