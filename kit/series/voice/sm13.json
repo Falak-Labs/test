@@ -3,9 +3,9 @@
  "model": "eleven_v4",
  "tempo": 1.0,
  "gap": 0.35,
- "duration": 52.493,
- "words": 150,
- "words_per_sec": 2.86,
+ "duration": 52.655,
+ "words": 151,
+ "words_per_sec": 2.87,
  "lines": [
   {
    "line": 1,
@@ -488,336 +488,341 @@
   {
    "line": 7,
    "start": 31.895,
-   "end": 38.166,
-   "text": "Final level. The storm. A wing has to bend in a gust, but bend too far and it snaps.",
+   "end": 38.328,
+   "text": "Final level. The storm. A wing has to bend when a gust hits, but bend too far and it snaps.",
    "words": [
     {
      "w": "Final",
      "start": 31.894,
-     "end": 32.263
+     "end": 32.257
     },
     {
      "w": "level.",
-     "start": 32.343,
-     "end": 32.814
+     "start": 32.337,
+     "end": 32.804
     },
     {
      "w": "The",
-     "start": 32.963,
-     "end": 33.043
+     "start": 32.967,
+     "end": 33.047
     },
     {
      "w": "storm.",
-     "start": 33.123,
-     "end": 33.724
+     "start": 33.127,
+     "end": 33.714
     },
     {
      "w": "A",
-     "start": 33.853,
-     "end": 33.933
+     "start": 33.847,
+     "end": 33.927
     },
     {
      "w": "wing",
-     "start": 34.013,
-     "end": 34.253
+     "start": 34.007,
+     "end": 34.247
     },
     {
      "w": "has",
-     "start": 34.373,
-     "end": 34.493
+     "start": 34.327,
+     "end": 34.407
     },
     {
      "w": "to",
-     "start": 34.533,
-     "end": 34.573
+     "start": 34.487,
+     "end": 34.647
     },
     {
      "w": "bend",
-     "start": 34.733,
-     "end": 34.973
+     "start": 34.687,
+     "end": 34.967
     },
     {
-     "w": "in",
-     "start": 35.013,
-     "end": 35.053
+     "w": "when",
+     "start": 35.047,
+     "end": 35.127
     },
     {
      "w": "a",
-     "start": 35.133,
-     "end": 35.213
+     "start": 35.167,
+     "end": 35.207
     },
     {
-     "w": "gust,",
-     "start": 35.253,
-     "end": 35.883
+     "w": "gust",
+     "start": 35.287,
+     "end": 35.527
+    },
+    {
+     "w": "hits,",
+     "start": 35.727,
+     "end": 36.157
     },
     {
      "w": "but",
-     "start": 35.963,
-     "end": 36.043
+     "start": 36.237,
+     "end": 36.317
     },
     {
      "w": "bend",
-     "start": 36.123,
-     "end": 36.283
+     "start": 36.397,
+     "end": 36.637
     },
     {
      "w": "too",
-     "start": 36.363,
-     "end": 36.443
+     "start": 36.717,
+     "end": 36.797
     },
     {
      "w": "far",
-     "start": 36.603,
-     "end": 36.923
+     "start": 36.957,
+     "end": 37.197
     },
     {
      "w": "and",
-     "start": 37.163,
-     "end": 37.243
+     "start": 37.357,
+     "end": 37.437
     },
     {
      "w": "it",
-     "start": 37.323,
-     "end": 37.403
+     "start": 37.517,
+     "end": 37.597
     },
     {
      "w": "snaps.",
-     "start": 37.483,
-     "end": 38.283
+     "start": 37.677,
+     "end": 38.477
     }
    ]
   },
   {
    "line": 8,
-   "start": 38.516,
-   "end": 52.493,
+   "start": 38.678,
+   "end": 52.655,
    "text": "Four levels, and not one mistake. Not even the hole in the parachute. You just beat the swing, the swirl, the crash and the gust. All it took was a small hole, a few hundred dents, a hoop of titanium and a wing that bends.",
    "words": [
     {
      "w": "Four",
-     "start": 38.516,
-     "end": 38.806
+     "start": 38.678,
+     "end": 38.969
     },
     {
      "w": "levels,",
-     "start": 38.886,
-     "end": 39.526
+     "start": 39.048,
+     "end": 39.688
     },
     {
      "w": "and",
-     "start": 39.606,
-     "end": 39.686
+     "start": 39.768,
+     "end": 39.848
     },
     {
      "w": "not",
-     "start": 39.766,
-     "end": 39.926
+     "start": 39.929,
+     "end": 40.088
     },
     {
      "w": "one",
-     "start": 40.166,
-     "end": 40.326
+     "start": 40.329,
+     "end": 40.488
     },
     {
      "w": "mistake.",
-     "start": 40.486,
-     "end": 40.966
+     "start": 40.649,
+     "end": 41.128
     },
     {
      "w": "Not",
-     "start": 41.196,
-     "end": 41.276
+     "start": 41.359,
+     "end": 41.438
     },
     {
      "w": "even",
-     "start": 41.356,
-     "end": 41.516
+     "start": 41.518,
+     "end": 41.679
     },
     {
      "w": "the",
-     "start": 41.556,
-     "end": 41.596
+     "start": 41.719,
+     "end": 41.758
     },
     {
      "w": "hole",
-     "start": 41.676,
-     "end": 41.836
+     "start": 41.838,
+     "end": 41.999
     },
     {
      "w": "in",
-     "start": 41.916,
-     "end": 41.996
+     "start": 42.079,
+     "end": 42.158
     },
     {
      "w": "the",
-     "start": 42.05,
-     "end": 42.103
+     "start": 42.212,
+     "end": 42.266
     },
     {
      "w": "parachute.",
-     "start": 42.156,
-     "end": 42.796
+     "start": 42.319,
+     "end": 42.959
     },
     {
      "w": "You",
-     "start": 42.976,
-     "end": 43.056
+     "start": 43.138,
+     "end": 43.219
     },
     {
      "w": "just",
-     "start": 43.136,
-     "end": 43.216
+     "start": 43.298,
+     "end": 43.378
     },
     {
      "w": "beat",
-     "start": 43.296,
-     "end": 43.456
+     "start": 43.459,
+     "end": 43.618
     },
     {
      "w": "the",
-     "start": 43.496,
-     "end": 43.536
+     "start": 43.658,
+     "end": 43.698
     },
     {
      "w": "swing,",
-     "start": 43.616,
-     "end": 44.256
+     "start": 43.778,
+     "end": 44.418
     },
     {
      "w": "the",
-     "start": 44.296,
-     "end": 44.336
+     "start": 44.459,
+     "end": 44.499
     },
     {
      "w": "swirl,",
-     "start": 44.416,
-     "end": 44.976
+     "start": 44.579,
+     "end": 45.138
     },
     {
      "w": "the",
-     "start": 45.056,
-     "end": 45.136
+     "start": 45.219,
+     "end": 45.298
     },
     {
      "w": "crash",
-     "start": 45.216,
-     "end": 45.616
+     "start": 45.378,
+     "end": 45.778
     },
     {
      "w": "and",
-     "start": 45.776,
-     "end": 46.016
+     "start": 45.938,
+     "end": 46.179
     },
     {
      "w": "the",
-     "start": 46.056,
-     "end": 46.096
+     "start": 46.219,
+     "end": 46.258
     },
     {
      "w": "gust.",
-     "start": 46.176,
-     "end": 46.716
+     "start": 46.338,
+     "end": 46.878
     },
     {
      "w": "All",
-     "start": 46.836,
-     "end": 46.996
+     "start": 46.998,
+     "end": 47.158
     },
     {
      "w": "it",
-     "start": 47.076,
-     "end": 47.156
+     "start": 47.238,
+     "end": 47.318
     },
     {
      "w": "took",
-     "start": 47.276,
-     "end": 47.396
+     "start": 47.438,
+     "end": 47.558
     },
     {
      "w": "was",
-     "start": 47.476,
-     "end": 47.556
+     "start": 47.638,
+     "end": 47.718
     },
     {
      "w": "a",
-     "start": 47.636,
-     "end": 47.716
+     "start": 47.798,
+     "end": 47.878
     },
     {
      "w": "small",
-     "start": 47.876,
-     "end": 48.036
+     "start": 48.039,
+     "end": 48.198
     },
     {
      "w": "hole,",
-     "start": 48.196,
-     "end": 48.596
+     "start": 48.358,
+     "end": 48.758
     },
     {
      "w": "a",
-     "start": 48.676,
-     "end": 48.756
+     "start": 48.838,
+     "end": 48.918
     },
     {
      "w": "few",
-     "start": 48.836,
-     "end": 48.916
+     "start": 48.998,
+     "end": 49.079
     },
     {
      "w": "hundred",
-     "start": 48.956,
-     "end": 49.236
+     "start": 49.118,
+     "end": 49.399
     },
     {
      "w": "dents,",
-     "start": 49.276,
-     "end": 49.876
+     "start": 49.438,
+     "end": 50.039
     },
     {
      "w": "a",
-     "start": 49.916,
-     "end": 49.956
+     "start": 50.079,
+     "end": 50.118
     },
     {
      "w": "hoop",
-     "start": 50.036,
-     "end": 50.196
+     "start": 50.198,
+     "end": 50.358
     },
     {
      "w": "of",
-     "start": 50.236,
-     "end": 50.276
+     "start": 50.399,
+     "end": 50.438
     },
     {
      "w": "titanium",
-     "start": 50.356,
-     "end": 51.076
+     "start": 50.518,
+     "end": 51.238
     },
     {
      "w": "and",
-     "start": 51.156,
-     "end": 51.236
+     "start": 51.318,
+     "end": 51.399
     },
     {
      "w": "a",
-     "start": 51.316,
-     "end": 51.396
+     "start": 51.478,
+     "end": 51.558
     },
     {
      "w": "wing",
-     "start": 51.476,
-     "end": 51.716
+     "start": 51.638,
+     "end": 51.878
     },
     {
      "w": "that",
-     "start": 51.796,
-     "end": 51.876
+     "start": 51.958,
+     "end": 52.039
     },
     {
      "w": "bends.",
-     "start": 51.956,
-     "end": 52.676
+     "start": 52.118,
+     "end": 52.838
     }
    ]
   }
