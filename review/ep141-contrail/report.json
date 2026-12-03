@@ -1,0 +1,233 @@
+{
+ "slug": "ep141-contrail",
+ "kit": "contrail",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The white line behind a plane is a cloud the plane makes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Some lines fade in seconds, and others last for hours. So what decides it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Burning jet fuel makes water. It leaves as hot, invisible vapor.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But vapor is invisible. So where does the white come from?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Up high, the air is far below freezing. The vapor freezes onto specks of soot. The line is a thin cloud of ice.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But then every line would last. Why do some vanish in seconds?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "In dry air, ice turns back into vapor, so the line fades fast. In humid air, it stays for hours.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But long lines spread into thin clouds. Can pilots dodge wet air?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "In trials, pilots flew about three hundred meters higher or lower, and far fewer lines formed.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a stethoscope.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Wet air decides it. Dry air erases the line, and humid air keeps it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "At ten kilometers, air is that wet only five to ten percent of the time.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a contrail yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And a line that stays all afternoon may be a plane's only weather forecast.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.47,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/191",
+   "mix_lines_off": [
+    "L 9 2 diff  | In trials, pilots flew about 300 meters higher or lower and far fewer lines formed.",
+    "L12 1 diff  | At 10 kilometers, air is that wet only 5 to 10% of the time."
+   ],
+   "size_mb": 13.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الخط الأبيض ورا الطيارة مو دخان. هو غيمة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بعض الخطوط تختفي بسرعة وبعضها يبقى ساعات. طيب، وش اللي يفرق؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "المحرك يحرق وقود، فيطلع موية. العادم بخار حار ما تشوفه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس البخار ما يبان. من وين يجي الأبيض؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فوق الهوا متجمد. عشان كذا يتجمد البخار على ذرات دخان ويصير غيمة جليد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو كذا، كل الخطوط تبقى. ليش بعضها يختفي؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "الهوا الناشف يرجع الجليد بخار، عشان كذا يختفي الخط. والرطب يبقيه ساعات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الخطوط الطويلة تتحول غيوم رقيقة. يقدر الطيار يتفاداها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "يتوقعون الهوا الرطب، وفي تجارب غيروا الارتفاع ثلاث مية متر، فقلت الخطوط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني سماعة الطبيب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الرطوبة هي اللي تقرر. الناشف يمسح الخط، والرطب يخليه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بعشرة كيلو متر فوق، الهوا رطب كفاية خمسة لعشرة بالمية من الوقت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت خط الطيارة الأبيض بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والخط اللي يبقى العصر كله ممكن يكون نشرة الطقس الوحيدة من الطيارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.0,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.1,
+   "cover": true
+  }
+ }
+}
