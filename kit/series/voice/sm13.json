@@ -1,0 +1,825 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 52.493,
+ "words": 150,
+ "words_per_sec": 2.86,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.976,
+   "text": "No holes. No dents. No bends.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.213
+    },
+    {
+     "w": "holes.",
+     "start": 0.293,
+     "end": 0.973
+    },
+    {
+     "w": "No",
+     "start": 1.093,
+     "end": 1.173
+    },
+    {
+     "w": "dents.",
+     "start": 1.333,
+     "end": 1.973
+    },
+    {
+     "w": "No",
+     "start": 2.133,
+     "end": 2.213
+    },
+    {
+     "w": "bends.",
+     "start": 2.373,
+     "end": 3.173
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.326,
+   "end": 6.746,
+   "text": "Just you, and four designs that make no sense.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.326,
+     "end": 3.623
+    },
+    {
+     "w": "you,",
+     "start": 3.703,
+     "end": 4.263
+    },
+    {
+     "w": "and",
+     "start": 4.343,
+     "end": 4.423
+    },
+    {
+     "w": "four",
+     "start": 4.583,
+     "end": 4.743
+    },
+    {
+     "w": "designs",
+     "start": 4.823,
+     "end": 5.303
+    },
+    {
+     "w": "that",
+     "start": 5.383,
+     "end": 5.463
+    },
+    {
+     "w": "make",
+     "start": 5.543,
+     "end": 5.783
+    },
+    {
+     "w": "no",
+     "start": 5.943,
+     "end": 6.103
+    },
+    {
+     "w": "sense.",
+     "start": 6.183,
+     "end": 6.903
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.096,
+   "end": 11.148,
+   "text": "Beat all four, and congrats, you just survived common sense.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 7.096,
+     "end": 7.336
+    },
+    {
+     "w": "all",
+     "start": 7.416,
+     "end": 7.576
+    },
+    {
+     "w": "four,",
+     "start": 7.656,
+     "end": 8.136
+    },
+    {
+     "w": "and",
+     "start": 8.216,
+     "end": 8.296
+    },
+    {
+     "w": "congrats,",
+     "start": 8.376,
+     "end": 9.176
+    },
+    {
+     "w": "you",
+     "start": 9.256,
+     "end": 9.416
+    },
+    {
+     "w": "just",
+     "start": 9.496,
+     "end": 9.576
+    },
+    {
+     "w": "survived",
+     "start": 9.656,
+     "end": 10.136
+    },
+    {
+     "w": "common",
+     "start": 10.216,
+     "end": 10.456
+    },
+    {
+     "w": "sense.",
+     "start": 10.616,
+     "end": 11.256
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.498,
+   "end": 18.269,
+   "text": "Level one. The sky. A parachute has to catch the air, so a hole in the top sounds like a mistake.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.498,
+     "end": 11.786
+    },
+    {
+     "w": "one.",
+     "start": 11.946,
+     "end": 12.436
+    },
+    {
+     "w": "The",
+     "start": 12.516,
+     "end": 12.596
+    },
+    {
+     "w": "sky.",
+     "start": 12.676,
+     "end": 13.268
+    },
+    {
+     "w": "A",
+     "start": 13.396,
+     "end": 13.476
+    },
+    {
+     "w": "parachute",
+     "start": 13.556,
+     "end": 14.036
+    },
+    {
+     "w": "has",
+     "start": 14.116,
+     "end": 14.276
+    },
+    {
+     "w": "to",
+     "start": 14.356,
+     "end": 14.436
+    },
+    {
+     "w": "catch",
+     "start": 14.596,
+     "end": 14.756
+    },
+    {
+     "w": "the",
+     "start": 14.876,
+     "end": 14.996
+    },
+    {
+     "w": "air,",
+     "start": 15.196,
+     "end": 15.556
+    },
+    {
+     "w": "so",
+     "start": 15.636,
+     "end": 16.036
+    },
+    {
+     "w": "a",
+     "start": 16.116,
+     "end": 16.196
+    },
+    {
+     "w": "hole",
+     "start": 16.316,
+     "end": 16.436
+    },
+    {
+     "w": "in",
+     "start": 16.476,
+     "end": 16.516
+    },
+    {
+     "w": "the",
+     "start": 16.596,
+     "end": 16.676
+    },
+    {
+     "w": "top",
+     "start": 16.756,
+     "end": 17.076
+    },
+    {
+     "w": "sounds",
+     "start": 17.156,
+     "end": 17.396
+    },
+    {
+     "w": "like",
+     "start": 17.436,
+     "end": 17.476
+    },
+    {
+     "w": "a",
+     "start": 17.556,
+     "end": 17.596
+    },
+    {
+     "w": "mistake.",
+     "start": 17.636,
+     "end": 18.436
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.619,
+   "end": 24.972,
+   "text": "Level two. The fairway. A smooth ball should fly the farthest, but it flies only about half as far.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.619,
+     "end": 18.906
+    },
+    {
+     "w": "two.",
+     "start": 18.986,
+     "end": 19.439
+    },
+    {
+     "w": "The",
+     "start": 19.576,
+     "end": 19.656
+    },
+    {
+     "w": "fairway.",
+     "start": 19.736,
+     "end": 20.329
+    },
+    {
+     "w": "A",
+     "start": 20.466,
+     "end": 20.546
+    },
+    {
+     "w": "smooth",
+     "start": 20.626,
+     "end": 20.946
+    },
+    {
+     "w": "ball",
+     "start": 21.026,
+     "end": 21.266
+    },
+    {
+     "w": "should",
+     "start": 21.386,
+     "end": 21.506
+    },
+    {
+     "w": "fly",
+     "start": 21.626,
+     "end": 21.746
+    },
+    {
+     "w": "the",
+     "start": 21.826,
+     "end": 21.906
+    },
+    {
+     "w": "farthest,",
+     "start": 21.986,
+     "end": 22.706
+    },
+    {
+     "w": "but",
+     "start": 22.786,
+     "end": 22.866
+    },
+    {
+     "w": "it",
+     "start": 22.906,
+     "end": 22.946
+    },
+    {
+     "w": "flies",
+     "start": 23.026,
+     "end": 23.346
+    },
+    {
+     "w": "only",
+     "start": 23.426,
+     "end": 23.666
+    },
+    {
+     "w": "about",
+     "start": 23.826,
+     "end": 23.986
+    },
+    {
+     "w": "half",
+     "start": 24.146,
+     "end": 24.386
+    },
+    {
+     "w": "as",
+     "start": 24.466,
+     "end": 24.546
+    },
+    {
+     "w": "far.",
+     "start": 24.626,
+     "end": 25.106
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.322,
+   "end": 31.544,
+   "text": "Level three. The track. A driver's head has no roof, and a hoop over it could trap him in a fire.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 25.322,
+     "end": 25.601
+    },
+    {
+     "w": "three.",
+     "start": 25.681,
+     "end": 26.192
+    },
+    {
+     "w": "The",
+     "start": 26.301,
+     "end": 26.381
+    },
+    {
+     "w": "track.",
+     "start": 26.461,
+     "end": 27.052
+    },
+    {
+     "w": "A",
+     "start": 27.191,
+     "end": 27.231
+    },
+    {
+     "w": "driver's",
+     "start": 27.271,
+     "end": 27.671
+    },
+    {
+     "w": "head",
+     "start": 27.751,
+     "end": 27.991
+    },
+    {
+     "w": "has",
+     "start": 28.071,
+     "end": 28.231
+    },
+    {
+     "w": "no",
+     "start": 28.391,
+     "end": 28.551
+    },
+    {
+     "w": "roof,",
+     "start": 28.631,
+     "end": 29.191
+    },
+    {
+     "w": "and",
+     "start": 29.231,
+     "end": 29.271
+    },
+    {
+     "w": "a",
+     "start": 29.351,
+     "end": 29.391
+    },
+    {
+     "w": "hoop",
+     "start": 29.431,
+     "end": 29.671
+    },
+    {
+     "w": "over",
+     "start": 29.791,
+     "end": 29.911
+    },
+    {
+     "w": "it",
+     "start": 29.991,
+     "end": 30.071
+    },
+    {
+     "w": "could",
+     "start": 30.191,
+     "end": 30.311
+    },
+    {
+     "w": "trap",
+     "start": 30.471,
+     "end": 30.631
+    },
+    {
+     "w": "him",
+     "start": 30.671,
+     "end": 30.711
+    },
+    {
+     "w": "in",
+     "start": 30.791,
+     "end": 30.831
+    },
+    {
+     "w": "a",
+     "start": 30.871,
+     "end": 30.951
+    },
+    {
+     "w": "fire.",
+     "start": 31.031,
+     "end": 31.671
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.895,
+   "end": 38.166,
+   "text": "Final level. The storm. A wing has to bend in a gust, but bend too far and it snaps.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 31.894,
+     "end": 32.263
+    },
+    {
+     "w": "level.",
+     "start": 32.343,
+     "end": 32.814
+    },
+    {
+     "w": "The",
+     "start": 32.963,
+     "end": 33.043
+    },
+    {
+     "w": "storm.",
+     "start": 33.123,
+     "end": 33.724
+    },
+    {
+     "w": "A",
+     "start": 33.853,
+     "end": 33.933
+    },
+    {
+     "w": "wing",
+     "start": 34.013,
+     "end": 34.253
+    },
+    {
+     "w": "has",
+     "start": 34.373,
+     "end": 34.493
+    },
+    {
+     "w": "to",
+     "start": 34.533,
+     "end": 34.573
+    },
+    {
+     "w": "bend",
+     "start": 34.733,
+     "end": 34.973
+    },
+    {
+     "w": "in",
+     "start": 35.013,
+     "end": 35.053
+    },
+    {
+     "w": "a",
+     "start": 35.133,
+     "end": 35.213
+    },
+    {
+     "w": "gust,",
+     "start": 35.253,
+     "end": 35.883
+    },
+    {
+     "w": "but",
+     "start": 35.963,
+     "end": 36.043
+    },
+    {
+     "w": "bend",
+     "start": 36.123,
+     "end": 36.283
+    },
+    {
+     "w": "too",
+     "start": 36.363,
+     "end": 36.443
+    },
+    {
+     "w": "far",
+     "start": 36.603,
+     "end": 36.923
+    },
+    {
+     "w": "and",
+     "start": 37.163,
+     "end": 37.243
+    },
+    {
+     "w": "it",
+     "start": 37.323,
+     "end": 37.403
+    },
+    {
+     "w": "snaps.",
+     "start": 37.483,
+     "end": 38.283
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.516,
+   "end": 52.493,
+   "text": "Four levels, and not one mistake. Not even the hole in the parachute. You just beat the swing, the swirl, the crash and the gust. All it took was a small hole, a few hundred dents, a hoop of titanium and a wing that bends.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 38.516,
+     "end": 38.806
+    },
+    {
+     "w": "levels,",
+     "start": 38.886,
+     "end": 39.526
+    },
+    {
+     "w": "and",
+     "start": 39.606,
+     "end": 39.686
+    },
+    {
+     "w": "not",
+     "start": 39.766,
+     "end": 39.926
+    },
+    {
+     "w": "one",
+     "start": 40.166,
+     "end": 40.326
+    },
+    {
+     "w": "mistake.",
+     "start": 40.486,
+     "end": 40.966
+    },
+    {
+     "w": "Not",
+     "start": 41.196,
+     "end": 41.276
+    },
+    {
+     "w": "even",
+     "start": 41.356,
+     "end": 41.516
+    },
+    {
+     "w": "the",
+     "start": 41.556,
+     "end": 41.596
+    },
+    {
+     "w": "hole",
+     "start": 41.676,
+     "end": 41.836
+    },
+    {
+     "w": "in",
+     "start": 41.916,
+     "end": 41.996
+    },
+    {
+     "w": "the",
+     "start": 42.05,
+     "end": 42.103
+    },
+    {
+     "w": "parachute.",
+     "start": 42.156,
+     "end": 42.796
+    },
+    {
+     "w": "You",
+     "start": 42.976,
+     "end": 43.056
+    },
+    {
+     "w": "just",
+     "start": 43.136,
+     "end": 43.216
+    },
+    {
+     "w": "beat",
+     "start": 43.296,
+     "end": 43.456
+    },
+    {
+     "w": "the",
+     "start": 43.496,
+     "end": 43.536
+    },
+    {
+     "w": "swing,",
+     "start": 43.616,
+     "end": 44.256
+    },
+    {
+     "w": "the",
+     "start": 44.296,
+     "end": 44.336
+    },
+    {
+     "w": "swirl,",
+     "start": 44.416,
+     "end": 44.976
+    },
+    {
+     "w": "the",
+     "start": 45.056,
+     "end": 45.136
+    },
+    {
+     "w": "crash",
+     "start": 45.216,
+     "end": 45.616
+    },
+    {
+     "w": "and",
+     "start": 45.776,
+     "end": 46.016
+    },
+    {
+     "w": "the",
+     "start": 46.056,
+     "end": 46.096
+    },
+    {
+     "w": "gust.",
+     "start": 46.176,
+     "end": 46.716
+    },
+    {
+     "w": "All",
+     "start": 46.836,
+     "end": 46.996
+    },
+    {
+     "w": "it",
+     "start": 47.076,
+     "end": 47.156
+    },
+    {
+     "w": "took",
+     "start": 47.276,
+     "end": 47.396
+    },
+    {
+     "w": "was",
+     "start": 47.476,
+     "end": 47.556
+    },
+    {
+     "w": "a",
+     "start": 47.636,
+     "end": 47.716
+    },
+    {
+     "w": "small",
+     "start": 47.876,
+     "end": 48.036
+    },
+    {
+     "w": "hole,",
+     "start": 48.196,
+     "end": 48.596
+    },
+    {
+     "w": "a",
+     "start": 48.676,
+     "end": 48.756
+    },
+    {
+     "w": "few",
+     "start": 48.836,
+     "end": 48.916
+    },
+    {
+     "w": "hundred",
+     "start": 48.956,
+     "end": 49.236
+    },
+    {
+     "w": "dents,",
+     "start": 49.276,
+     "end": 49.876
+    },
+    {
+     "w": "a",
+     "start": 49.916,
+     "end": 49.956
+    },
+    {
+     "w": "hoop",
+     "start": 50.036,
+     "end": 50.196
+    },
+    {
+     "w": "of",
+     "start": 50.236,
+     "end": 50.276
+    },
+    {
+     "w": "titanium",
+     "start": 50.356,
+     "end": 51.076
+    },
+    {
+     "w": "and",
+     "start": 51.156,
+     "end": 51.236
+    },
+    {
+     "w": "a",
+     "start": 51.316,
+     "end": 51.396
+    },
+    {
+     "w": "wing",
+     "start": 51.476,
+     "end": 51.716
+    },
+    {
+     "w": "that",
+     "start": 51.796,
+     "end": 51.876
+    },
+    {
+     "w": "bends.",
+     "start": 51.956,
+     "end": 52.676
+    }
+   ]
+  }
+ ]
+}
