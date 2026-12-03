@@ -649,6 +649,23 @@
 #    on TikTok was not searched): re-search from about 08:00 PT. Git: the clone started on a detached HEAD; timeout 90 git fetch
 #    --negotiation-tip=HEAD origin main took 0.7 s and git checkout -B main origin/main fixed it. Queue: 80 jobs, 44 done, 34 skipped, 2 todo
 #    (velcro-A/B), 0 generating; no video job, no pair (point 3).
+# 47) Dec 3 04:07 entry (run 221, cloud, no Chrome; the 221st run in a row without a browser): ToolSearch (the eight exact
+#    Claude in Chrome names; two keyword searches) found no browser tool. Read-only Higgsfield MCP: balance 12.49,
+#    show_generations nothing generating (the newest are the scary chat's Bhangarh Fort pictures, Dec 2 13:46-13:58 PT, GPT
+#    Image 2.6, quality "medium", 2k). New in ideas.md (entry 04:06): Higgsfield's pricing page (higgsfield.ai/pricing.md, "Last
+#    updated: 2026-12-03"): its fair-use clause is the Nov 26 one (the owner was pushed then, so no push now); NEW for a stills
+#    run: GPT Image 2.6 is "Free in low or medium quality; other qualities spend credits", so read Quality as well as the
+#    "UNLIMITED" button; the page allows up to 2 generations at a time on the Plus picture models; Plus lists no unlimited video
+#    (the Seedance windows are on Team and Scale only), no end date for any offer, nothing on commercial use or watermarks. One
+#    trend lead: Virlo's science and history agent page (Nov 29; a seller's page; "Animated Science Explainers" and "How It
+#    Works: Engineering & Biology" listed as steady themes). Five everyday builds that were at zero as builds went in with
+#    quotes re-checked word for word by their readers: the clear ice cube (a New Year's Eve peg, post Dec 28-31), the stopwatch
+#    through the chronograph, the peephole (thin: Wikipedia's page came back at 1,616 characters and the one-way patent PDF was
+#    empty), the metronome and the alarm clock; hooks graded 4.2, 4.9, 6.9, 6.7 and -0.2. The zero list is in item F of that
+#    entry. Git: the clone was on a detached HEAD with a stale local main (6d15f77); timeout 90 git fetch --negotiation-tip=HEAD
+#    origin main took 0.5 s and git checkout -B main origin/main fixed it (point 1). Year in Search 2026, Pinterest Predicts
+#    2027 and Spotify Wrapped 2026 were not live at about 03:51 PT: re-search from about 08:00 PT. Queue: 80 jobs, 44 done, 34
+#    skipped, 2 todo (velcro-A/B), 0 generating; no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
