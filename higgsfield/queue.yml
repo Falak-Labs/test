@@ -446,6 +446,30 @@
 #    and Britannica's playing-card page fail (do not retry); readers cap quotes at 125 characters. New names at zero for
 #    the next builds pass: surfboard, fishing reel, jigsaw puzzle (the rest of the zero list is at the end of the 17:15
 #    entry).
+# 37) Dec 2 18:05 entry (run 211, cloud, no Chrome; the 211th run in a row without a browser): ToolSearch (the eight
+#    exact Claude in Chrome names, the built-in browser's browser_repl and a keyword search) found no browser tool, so
+#    no History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2 todo, none
+#    generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged; free_gens lists only "cameo",
+#    untouched); show_generations (12 items, every state): nothing generating; the newest are still the scary chat's
+#    Bhangarh Fort pictures, 13:46 to 13:58 PT. No video job, no stills, no new pair (point 3). Git: the stored
+#    prompt's plain "git fetch origin" hung until the 2-minute limit (exit 143) and a second one with "timeout 60" was
+#    killed too; "git ls-remote origin refs/heads/main" answered at once (main was already my HEAD, 84a4200) and the
+#    point 1 fetch then took seconds: make the point 1 fetch the FIRST git call. Three everyday builds went into
+#    ideas.md (the 18:05 entry, items B1 to B3), all at zero in LINEUP.md and ./episodes.yml: the surfboard (foam
+#    core, stringer, fin and rocker; the pages differ on the old boards' weight), the fishing reel (Wikipedia
+#    disagrees with itself on four dates: give no drag number, say "a painting of 1195") and the jigsaw puzzle (two
+#    pages say a "1,000-piece" puzzle usually has 1,026 pieces; the pages disagree on Spilsbury's dates: say "about
+#    1760", Wikipedia only). Hooks graded with check_hook.py's grade(): 3.9, 4.2, 5.9 (limit 7.0; the jigsaw's short
+#    form is 5.0). Quote check by SendMessage to the five readers (117 strings, no re-fetch): all matched, five fixes
+#    made (listed in the entry). Trends and free sources: five items, nothing free for our video work (Gemini's
+#    personalised pictures are free for US users since Jun 29: Nano Banana 2 at 1K, no limit number; a Dec 2 line on a
+#    vendor page says Dreamina's Seedance, Seedream 5.0 and Nano Banana Pro are subscriber-only, which conflicts with
+#    its own older text; Linum v2, a 2B Apache 2.0 model for 2-5 s clips; LBB, Schedulala and Storrito carry no data).
+#    Wrapped 2026 and Year in Search 2026 were still not live at about 17:53 PT: re-search Dec 3 to 4 (and the
+#    Pinterest webinar Dec 10). Reader lessons: a reader will not follow a redirect to another host (scu.edu and
+#    app.daily.dev: do not retry); Dick's spinning-reel page is an empty JavaScript shell. New names at zero for the
+#    next builds pass: the zero list at the end of the 18:05 entry (hot tub, mouthwash, lip balm, base layers, baby
+#    monitor, bidet, inhaler, shampoo, tweezers and more).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
