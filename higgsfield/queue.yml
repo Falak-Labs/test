@@ -735,6 +735,20 @@
 #    Year on TikTok 2026 were still not live at 08:00 PT: re-search Dec 4 and 5. Before sending a reader grep the title words and a
 #    number, not only a slug (the Revid year-in-review page was read twice). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo,
 #    0 generating); no video job, no pair (point 3).
+# 54) Dec 3 09:01 entry (run 226, cloud, no Chrome): nothing new on the browser (ToolSearch: the eight exact Claude in Chrome names,
+#    "claude-in-chrome tabs_context_mcp", "chrome browser tabs navigate" and the built-in browser's browser_repl found none) or the
+#    MCP (balance 12.49, nothing generating); git: the stored prompt's git pull was not run (point 1), the fast fetch took 0.5 s
+#    (origin/main was 6205fdd). NEW in ideas.md (entry 08:59): Spotify Wrapped 2026 went live Wed Dec 2 (point 8's "no confirmed
+#    date" is settled): Spotify's own newsroom pages give the data window (Jan 1 to Nov 15 2026), the ranking rules and the Audio
+#    Twin match rule, so the "year in music" build (Dec 1 22:02 entry) is in its hook week; the facts, hook options and beats are on
+#    one page, project doc claude/build-it-wrapped-week-brief.md; it needs the owner's nod only if it displaces a LINEUP slot (this
+#    runner changes no LINEUP and no script). Also: Apple's Dec 3 App Store Awards (the iPhone App of the Year "shuns AI",
+#    TechCrunch), TechCrunch's Audio Twin website story (one X post with 1.2 million views) and a units note on Tubefilter's
+#    Metricool page. Dead ends not to retry: gamsgo.com/blog/seedance-2-5-free and taiwannews.com.tw/en/news/6410038 (client_error),
+#    OiiOii's Aug 7 release (no free tier), fluxnote's State of Short-Form Video (no sourced statistic), and a WebSearch domain
+#    filter that contains theverge.com (HTTP 400 three times; one domain plus a date fragment such as "2026/12/02" lists that site's
+#    articles of the day). Not searched this pass: Year in Search 2026, Pinterest Predicts 2027, Year on TikTok 2026 (re-search Dec
+#    4 and 5). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
