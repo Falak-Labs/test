@@ -625,6 +625,17 @@
 #    paper clip, sundial (passing hits to read first are at the end of the entry). The 28 pages: Indiana Public Media's rear-view mirror page
 #    (302 to ipm.org, the target refused: do not retry) was the only failure. Re-search trends and free sources from about 08:00 PT
 #    (Year in Search 2026, Year on TikTok and Pinterest Predicts 2027, whose webinar is Dec 10, were not live at about 00:55 PT).
+# 45) Dec 3 02:05 entry (run 219, cloud, no Chrome; the 219th run in a row without a browser): ToolSearch (the eight exact Claude in
+#    Chrome names; "chrome browser tabs navigate") found no browser tool. One new item went into ideas.md (02:05 entry): Meta One (Meta's
+#    newsroom and TechCrunch, both Sep 15 2026): "links in organic posts and reels" are listed under the Advanced plan (from $49.99 a
+#    month), "a bold follow button on your reels" and "follow invitations sent automatically" under the creator and business plans, Edits
+#    Plus "soon"; no page says a plan changes reach, and LocalIQ's "now subscription-only" is its own reading (keep links out of Reels
+#    captions). Everything else the searches returned was already here or business-only (SocialBee's TikTok and YouTube trackers of Dec 2,
+#    mean.ceo's Dec 3 edition, LocalIQ's other 12 updates, Freepik's July 2025 pages). Dated items not live at about 02:00 PT (Year in
+#    Search 2026, Year on TikTok 2026, Pinterest Predicts 2027, a 2026 Wrapped "is here" page): re-search from about 08:00 PT. The trap
+#    once more: the stored prompt's "git pull --rebase" (after a plain git checkout main put the stale main, 6d15f77, in the working
+#    tree) ran past 2 minutes; timeout 60 git fetch origin main then went through at once and git checkout -B main origin/main fixed it:
+#    read point 1 before any git call. Queue: 80 jobs, 44 done, 34 skipped, 2 todo (velcro-A/B), 0 generating; no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
