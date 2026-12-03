@@ -468,8 +468,11 @@
 #    Wrapped 2026 and Year in Search 2026 were still not live at about 17:53 PT: re-search Dec 3 to 4 (and the
 #    Pinterest webinar Dec 10). Reader lessons: a reader will not follow a redirect to another host (scu.edu and
 #    app.daily.dev: do not retry); Dick's spinning-reel page is an empty JavaScript shell. New names at zero for the
-#    next builds pass: the zero list at the end of the 18:05 entry (hot tub, mouthwash, lip balm, base layers, baby
-#    monitor, bidet, inhaler, shampoo, tweezers and more).
+#    next builds pass: the zero list at the end of the 18:20 entry (hot tub, lip balm, base layers, baby monitor,
+#    bidet, inhaler, tweezers and more). Second pass (18:20 entry, items 1 to 4): shampoo, mouthwash, the dash cam and the
+#    bicycle chain, all at zero in LINEUP.md and ./episodes.yml; hooks graded 6.1, 5.9, 6.1, 6.1 (the first dash-cam
+#    hook graded 7.7 and was reworded); the pages differ on whether foam helps cleaning (shampoo), on whether alcohol
+#    kills germs (mouthwash), on clip length and the lock (dash cam) and on who invented the roller chain.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
