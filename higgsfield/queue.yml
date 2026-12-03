@@ -760,6 +760,16 @@
 #    paraphrase of an unnamed Spotify statement (quote Spotify's page instead), Distractify and the Medium post on the November
 #    cut-off (guesses), Techloy (paywalled where its explanation starts). Tip: search the key words of a paraphrase to find the
 #    primary source. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 56) Dec 3 09:14 entry (run 226, third pass, cloud, no Chrome): nothing new on the browser, the MCP or git since point 55
+#    (origin/main was a745ed7 after the 09:08 push). NEW in ideas.md (entry 09:14): the recap week of 2026 with dates from the
+#    pages: Apple's own newsroom page (UPDATE Nov 30) debuted Replay '26 and Replay All Time, YouTube Recap and Strava's 13th Year
+#    in Sport (PR Newswire) followed on Dec 1 and Spotify Wrapped on Dec 2. Apple's page gives no definition of a play and no data
+#    window, so a voice line says "Spotify counts a listen after 30 seconds", never "music apps"; every recap picks its own cut-off,
+#    which gives a new sourced hook, "If your year ends on November 15, congrats, you just built Spotify Wrapped." (13 words, grade
+#    5.8; project doc claude/build-it-wrapped-week-brief.md updated). Not opened: the Feb 3 2026 Apple Replay pages (whether a
+#    running Replay dashboard started in February is unchecked), Strava's own press page (not in the results; the PR Newswire copy
+#    is the nearest). Still not searched: Year in Search 2026, Pinterest Predicts 2027, Year on TikTok 2026 (re-search Dec 4 and 5).
+#    Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
