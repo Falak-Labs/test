@@ -1,0 +1,14 @@
+The stethoscope began as a roll of paper.
+In 1816, a doctor could not put his ear on a patient's chest. How could he hear the heart?
+So he rolled paper into a tube, and the tube carried the heartbeat straight to his ear.
+But paper is floppy. What could hold the sound in?
+So he made a wooden tube. Its firm walls keep the sound in and the room's noise out.
+But one tube fits one ear, and noise still leaks in.
+So in the 1850s, doctors used two bendy tubes. Soft tips seal the ears, so the room stays out.
+But some body sounds are low and some are high. Can one tool hear both?
+So the end has two sides: a little cup for low sounds and a flat disc for high ones.
+Follow along, because next we are building a baby scan.
+A stethoscope hears a heart because a sealed tube carries the sound to your ears and keeps the room out.
+That was in 1816. Over two hundred years later, the same idea still hangs around doctors' necks.
+And congrats, you just built a stethoscope yourself.
+And a kid with a kitchen roll is already listening to dad.
