@@ -524,6 +524,21 @@
 #    a Seedance replacement); af.net's December tracker has three entries, none about pictures, video or sound; Year
 #    in Search 2026 and Spotify Wrapped 2026 are still not live (re-search Dec 3 to 5). New names at zero for the next
 #    builds pass: the zero list at the end of the 20:10 entry (periscope, turnstile, glitter and more).
+# 40) Dec 2 21:03 entry (run 214, cloud, no Chrome; the 214th run in a row without a browser): ToolSearch (the eight exact
+#    Claude in Chrome names, "enable__mcp__claude-in-chrome", "Claude_Browser browser_repl" and a keyword search) found no
+#    browser tool, so no History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2
+#    todo, none generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged), show_generations (12 items):
+#    nothing generating. No video job, no stills, no new pair (point 3). Git: the stored prompt's "git pull --rebase" and a
+#    plain "git fetch" timed out again; "git ls-remote origin HEAD" took 0.5 s and the point 1 fetch 0.7 s: make the point 1
+#    fetch the FIRST git call. One new item went into ideas.md (the 21:03 entry): Meta's Muse Image (Jul 7 2026; free in the
+#    Meta AI app and on meta.ai; "download and share anywhere" but no licence or commercial-use line on the four pages read;
+#    Meta's own terms pages, facebook.com/legal/ai-terms and /meta-AI-disclosures, are robots_disallowed to the readers: do
+#    not retry; Muse Video was only a July preview: re-search about Jan 2027). Read with nothing new (do not re-read):
+#    Hooked's educational TikTok page, Film & Flow, MarketingProfs' Nov 20 issue (its Nov 25 issue: client_error), CapCut's
+#    newsroom posts of Jul 31 and Oct 27 (paid subscribers; no free or commercial terms) and the Daily Star's copy of
+#    TikTok's AI-transparency release (no year; the same items are at ideas.md lines 654 and 15412). No everyday builds this
+#    pass: the zero list at the end of the 20:10 entry stands. Year in Search 2026, Pinterest Predicts 2027 (webinar Dec 10)
+#    and Year on TikTok were still not live at about 21:00 PT: re-search Dec 3 from about 08:00 PT.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
