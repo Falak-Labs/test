@@ -1,14 +1,14 @@
 The white line behind a plane is a cloud the plane makes.
 Some lines fade in seconds, and others last for hours. So what decides it?
-A jet burns fuel, and burning fuel makes water. It leaves as hot, invisible vapor.
+Burning jet fuel makes water. It leaves as hot, invisible vapor.
 But vapor is invisible. So where does the white come from?
-Up high, the air is far below freezing. Behind the engine, the vapor freezes onto specks of soot. The line is a thin cloud of ice.
+Up high, the air is far below freezing. The vapor freezes onto specks of soot. The line is a thin cloud of ice.
 But then every line would last. Why do some vanish in seconds?
 In dry air, ice turns back into vapor, so the line fades fast. In humid air, it stays for hours.
 But long lines spread into thin clouds. Can pilots dodge wet air?
-Forecasters now map it. In trials, pilots flew about three hundred meters higher or lower, and far fewer lines formed.
+In trials, pilots flew about three hundred meters higher or lower, and far fewer lines formed.
 Follow along, because next we are building a stethoscope.
 Wet air decides it. Dry air erases the line, and humid air keeps it.
-Ten kilometers up, air is wet enough to keep a line only five to ten percent of the time.
+At ten kilometers, air is that wet only five to ten percent of the time.
 And congrats, you just built a contrail yourself.
 And a line that stays all afternoon may be a plane's only weather forecast.
