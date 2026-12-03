@@ -539,6 +539,23 @@
 #    TikTok's AI-transparency release (no year; the same items are at ideas.md lines 654 and 15412). No everyday builds this
 #    pass: the zero list at the end of the 20:10 entry stands. Year in Search 2026, Pinterest Predicts 2027 (webinar Dec 10)
 #    and Year on TikTok were still not live at about 21:00 PT: re-search Dec 3 from about 08:00 PT.
+# 41) Dec 2 22:01 entry (run 215, cloud, no Chrome; the 215th run in a row without a browser): ToolSearch (the eight exact
+#    Claude in Chrome names, "claude-in-chrome", "select:enable__mcp__claude-in-chrome" and keyword searches) found no
+#    browser tool, so no History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34 skipped, 2
+#    todo (velcro-A/B), none generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged), show_generations:
+#    nothing generating. No video job, no stills, no new pair (point 3). Git: the clone started on a detached HEAD equal to
+#    origin/main (7f12182) while the local branch main was a Nov 30 snapshot: "git ls-remote origin refs/heads/main" (0.6 s)
+#    then "git checkout -B main HEAD" fixed it; the point 1 fetch took 0.7 s. New area in ideas.md (the 22:01 entry): free
+#    voices, i.e. open text-to-speech models (Kokoro-82M, Chatterbox, Pocket TTS and Qwen3-TTS for English; SILMA, Habibi
+#    and Magpie Saudi for Arabic). Result: no openly licensed Saudi-dialect model with a CPU figure turned up (SILMA is
+#    Apache 2.0 and MIT but Fusha/MSA only, Habibi has Saudi data but its licence is not on the part read, Magpie Saudi is
+#    CC BY-NC); keep ElevenLabs for Arabic; Kokoro-82M (Apache 2.0, CPU) is the free English model to audition next to
+#    Miles if credits ever run short. Nothing was run on our CPU: a background install of Kokoro was refused by the
+#    session's approval check, so do not retry it without the owner's say. Read with nothing new (do not re-read): the
+#    search results for YouTube Shorts, TikTok science formats, Instagram Reels, open video models, free image generators,
+#    free stock, Higgsfield's unlimited pages and TikTok sounds (all known domains; the entry has the grep counts). Year in
+#    Search 2026, Spotify Wrapped 2026, Pinterest Predicts 2027 and Year on TikTok were not re-checked: re-search Dec 3
+#    from about 08:00 PT.
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
