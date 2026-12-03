@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 15,
+ "requested_characters": 12,
  "recorded_this_run": [
   "Tsl"
  ],
@@ -106,10 +106,10 @@
    "id": "Tsl",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Vej... tuh-bul.",
-   "characters": 15,
+   "text": "Vej... tubl.",
+   "characters": 12,
    "model": "eleven_v4",
-   "seconds": 2.08
+   "seconds": 1.92
   }
  ]
 }
