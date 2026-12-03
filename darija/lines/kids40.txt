@@ -1,0 +1,12 @@
+# Yallah Say, episode 40: the pupils' English lines that both dialects share (hard word: Island).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Where is the airport?
+L | p02k | One ticket, please.
+A | p03k | How much is it?
+L | p04k | Is this seat free?
+A | p05k | I love it here!
+A | w5 | Island!
+L | v1 | We went to the beautiful island.
+L | Lw | Island!
+A | Asl | Eye... land.
+L | Lsl | Eye... land.

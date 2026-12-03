@@ -1,0 +1,12 @@
+# Yallah Say, episode 42: the pupils' English lines that both dialects share (hard word: Business).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I have a meeting.
+L | p02k | Can you help me?
+A | p03k | What time do we start?
+L | p04k | See you tomorrow!
+A | p05k | Good job today!
+A | w5 | Business!
+L | v1 | She has a small business.
+L | Lw | Business!
+A | Asl | Biz... ness.
+L | Lsl | Biz... ness.

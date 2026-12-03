@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Vegetable",
+  "parts": [
+   "Veg",
+   "etable"
+  ],
+  "say": [
+   "VEJ",
+   "tuhbul"
+  ],
+  "tts": [
+   "Vej",
+   "tuhbul"
+  ],
+  "slow": "Vej... tuhbul.",
+  "mean": "خضار",
+  "ar": {
+   "ma": "فيجتبل",
+   "pa": "فيجتبل"
+  }
+ },
+ "en": [
+  [
+   "How much is a kilo?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Give me a bit more.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Is it fresh?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "That's too expensive!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Vegetable",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Vegetable katetketb b 4 m9ati3 walakin kaytnt9 b 3 bess! Fin ghab wa7ed? Bqa 7ta l-akhir!",
+    "Vegetable كتتكتب ب 4 مقاطع ولكن كتنطق ب 3 غير! فين غاب واحد؟ بقا حتى للآخر!",
+    "Vegetable is written with 4 syllables but said with only 3! Which one is missing? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خضرة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bchhal l-kilo?",
+    "بشحال الكيلو؟"
+   ],
+   [
+    "3tini chwiya zyada.",
+    "عطيني شوية زيادة."
+   ],
+   [
+    "Wach tari?",
+    "واش طري؟"
+   ],
+   [
+    "Ghali bzzaf!",
+    "غالي بزاف!"
+   ],
+   [
+    "Mzyan, ghadi ndih!",
+    "مزيان، غادي نديه!"
+   ]
+  ],
+  "ph5": [
+   "Okay, I'll take it!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat a vegetable every day.",
+   "hot": [
+    3
+   ],
+   "dz": "Kanakol vegetable kol nhar.",
+   "ar": "كناكل خضرة كل نهار."
+  },
+  "ah": [
+   "فيج",
+   "تبل"
+  ],
+  "mean": "خضرة",
+  "hookq": "شمن مقطع ضاع؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Vegetable btinkatib b 4 maqati3 bas btinlafez b 3! Ayya wa7de ghaybe? Dallak la-akher!",
+    "Vegetable بتنكتب ب 4 مقاطع بس بتنلفظ ب 3! أي وحدة غايبة؟ ضلك للآخر!",
+    "Vegetable is written with 4 syllables but said with only 3! Which one is missing? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خضار",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Qaddesh el-kilo?",
+    "قديش الكيلو؟"
+   ],
+   [
+    "A3tini shwayy zyade.",
+    "أعطيني شوي زيادة."
+   ],
+   [
+    "Hay tazeh?",
+    "هاي طازة؟"
+   ],
+   [
+    "Ghali kteer!",
+    "غالي كتير!"
+   ],
+   [
+    "Tamam, bakhdha!",
+    "تمام، باخدها!"
+   ]
+  ],
+  "ph5": [
+   "Okay, I'll take it!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat a vegetable every day.",
+   "hot": [
+    3
+   ],
+   "dz": "Bakol vegetable kil yom.",
+   "ar": "باكل خضار كل يوم."
+  },
+  "ah": [
+   "فيج",
+   "تبل"
+  ],
+  "mean": "خضار",
+  "hookq": "أي مقطع غايب؟",
+  "stay": "ضلك للآخر!"
+ }
+}

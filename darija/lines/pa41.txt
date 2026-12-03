@@ -1,0 +1,12 @@
+# Yallah Say, episode 41 (pa): five phrases, quiz, hard word (Vegetable) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Vegetable بتنكتب ب 4 مقاطع بس بتنلفظ ب 3! أي وحدة غايبة؟ ضلك للآخر!
+T | p01t | قديش الكيلو؟
+T | p02t | أعطيني شوي زيادة.
+T | p03t | هاي طازة؟
+T | p04t | غالي كتير!
+T | p05t | تمام، باخدها!
+T | tw | Vegetable.
+T | w6 | Good job! Vegetable!
+T | v2 | باكل خضار كل يوم.
+T | Tsl | Vej... tuhbul.

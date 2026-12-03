@@ -1,0 +1,12 @@
+# Yallah Say, episode 41: the pupils' English lines that both dialects share (hard word: Vegetable).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | How much is a kilo?
+L | p02k | Give me a bit more.
+A | p03k | Is it fresh?
+L | p04k | That's too expensive!
+A | p05k | Okay, I'll take it!
+A | w5 | Vegetable!
+L | v1 | I eat a vegetable every day.
+L | Lw | Vegetable!
+A | Asl | Vej... tuhbul.
+L | Lsl | Vej... tuhbul.

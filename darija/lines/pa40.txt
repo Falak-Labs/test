@@ -1,0 +1,12 @@
+# Yallah Say, episode 40 (pa): five phrases, quiz, hard word (Island) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Island فيها S، بس ما بتنسمع! ليش؟ ضلك للآخر!
+T | p01t | وين المطار؟
+T | p02t | تذكرة وحدة، من فضلك.
+T | p03t | قديش هاي؟
+T | p04t | هالكرسي فاضي؟
+T | p05t | أنا بحبها هون!
+T | tw | Island.
+T | w6 | Good job! Island!
+T | v2 | رحنا على الجزيرة الحلوة.
+T | Tsl | Eye... land.

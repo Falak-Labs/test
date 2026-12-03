@@ -1,0 +1,170 @@
+{
+ "title": "Travel",
+ "slow_take": true,
+ "word": {
+  "full": "Island",
+  "parts": [
+   "Is",
+   "land"
+  ],
+  "say": [
+   "EYE",
+   "land"
+  ],
+  "tts": [
+   "Eye",
+   "land"
+  ],
+  "slow": "Eye... land.",
+  "mean": "جزيرة",
+  "ar": {
+   "ma": "أيلاند",
+   "pa": "أيلاند"
+  }
+ },
+ "en": [
+  [
+   "Where is the airport?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "One ticket, please.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "How much is it?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Is this seat free?",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Island",
+  "mark": [
+   1,
+   2
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Island fiha S, walakin ma kaytsm3ch! 3lach? Bqa 7ta l-akhir!",
+    "Island فيها S، ولكن ما كيتسمعش! علاش؟ بقا حتى للآخر!",
+    "Island has an S, but it is never heard! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جزيرة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Fin kayn l-matar?",
+    "فين كاين المطار؟"
+   ],
+   [
+    "Bitaqa wa7da, 3afak.",
+    "بطاقة وحدة، عافاك."
+   ],
+   [
+    "Bchhal hada?",
+    "بشحال هادا؟"
+   ],
+   [
+    "Had l-blasa khawya?",
+    "هاد البلاصة خاوية؟"
+   ],
+   [
+    "3jebni hna bzzaf!",
+    "عجبني هنا بزاف!"
+   ]
+  ],
+  "ph5": [
+   "I love it here!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We went to the beautiful island.",
+   "hot": [
+    5
+   ],
+   "dz": "Mchina l-island zwina.",
+   "ar": "مشينا للجزيرة زوينة."
+  },
+  "ah": [
+   "آي",
+   "لاند"
+  ],
+  "mean": "جزيرة",
+  "hookq": "علاش فيها S؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Island fiha S, bas ma btinsama3! Leish? Dallak la-akher!",
+    "Island فيها S، بس ما بتنسمع! ليش؟ ضلك للآخر!",
+    "Island has an S, but it is never heard! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جزيرة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wein el-matar?",
+    "وين المطار؟"
+   ],
+   [
+    "Tazkara wa7de, min fadlak.",
+    "تذكرة وحدة، من فضلك."
+   ],
+   [
+    "Qaddesh hay?",
+    "قديش هاي؟"
+   ],
+   [
+    "Hal-kursi fadi?",
+    "هالكرسي فاضي؟"
+   ],
+   [
+    "Ana ba7ebbha hon!",
+    "أنا بحبها هون!"
+   ]
+  ],
+  "ph5": [
+   "I love it here!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We went to the beautiful island.",
+   "hot": [
+    5
+   ],
+   "dz": "Rihna 3ala el-island el-helwe.",
+   "ar": "رحنا على الجزيرة الحلوة."
+  },
+  "ah": [
+   "آي",
+   "لاند"
+  ],
+  "mean": "جزيرة",
+  "hookq": "ليش فيها S؟",
+  "stay": "ضلك للآخر!"
+ }
+}
