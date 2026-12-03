@@ -620,6 +620,98 @@ def icon_card(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_chute(c, x, y, s, col, a=1.0):
+    """A parachute seen from the side with a round vent at the crown: a hole on purpose (sm13, "No holes")."""
+    c.save()
+    c.translate(x, y - 0.03 * s)
+    dome = skia.Path()
+    dome.moveTo(-0.50 * s, 0.00 * s)
+    dome.cubicTo(-0.50 * s, -0.44 * s, -0.26 * s, -0.56 * s, 0, -0.56 * s)
+    dome.cubicTo(0.26 * s, -0.56 * s, 0.50 * s, -0.44 * s, 0.50 * s, 0.00 * s)
+    dome.quadTo(0.25 * s, 0.06 * s, 0, 0.00 * s)                                                             # a scalloped hem: two dips
+    dome.quadTo(-0.25 * s, 0.06 * s, -0.50 * s, 0.00 * s)
+    dome.close()
+    c.drawPath(dome, P(col, a))
+    for sx in (-1, 1):                                                                                        # two seams
+        seam = skia.Path()
+        seam.moveTo(sx * 0.07 * s, -0.54 * s)
+        seam.quadTo(sx * 0.30 * s, -0.40 * s, sx * 0.26 * s, 0.02 * s)
+        c.drawPath(seam, P(NAVY, 0.45 * a, stroke=0.030 * s))
+    c.drawOval(R(-0.135 * s, -0.525 * s, 0.27 * s, 0.10 * s), P(NAVY, 0.95 * a))                              # the hole at the top
+    c.drawOval(R(-0.135 * s, -0.525 * s, 0.27 * s, 0.10 * s), P("#FFFFFF", 0.55 * a, stroke=0.018 * s))       # with a thin rim
+    for lx in (-0.50, -0.25, 0.25, 0.50):                                                                    # the lines down to the jumper
+        c.drawLine(lx * s, 0.01 * s, 0.0, 0.33 * s, P(col, 0.9 * a, stroke=0.026 * s))
+    c.drawCircle(0, 0.31 * s, 0.065 * s, P(col, a))                                                          # the jumper's head
+    c.drawRRect(rr(-0.055 * s, 0.37 * s, 0.11 * s, 0.17 * s, 0.05 * s), P(col, a))                           # and body
+    c.restore()
+
+
+def icon_ball(c, x, y, s, col, a=1.0):
+    """A golf ball covered in dimples on its tee: the dents that make it fly (sm13, "No dents")."""
+    c.save()
+    c.translate(x, y - 0.02 * s)
+    c.drawPath(_path([(-0.085, 0.30), (0.085, 0.30), (0.035, 0.52), (-0.035, 0.52)], s), P(col, a))          # the tee
+    c.drawRRect(rr(-0.17 * s, 0.285 * s, 0.34 * s, 0.05 * s, 0.025 * s), P(col, a))                          # its cup
+    cy_, r = -0.10, 0.40
+    c.drawCircle(0, cy_ * s, r * s, P(col, a))                                                               # the ball
+    for row, dy in enumerate((-0.27, -0.135, 0.0, 0.135, 0.27)):                                             # a staggered grid of dimples
+        n = 4 if row % 2 == 0 else 3
+        for k in range(n):
+            dx = (k - (n - 1) / 2) * 0.17
+            if (dx * dx + dy * dy) ** 0.5 < r - 0.07:
+                c.drawCircle(dx * s, (cy_ + dy) * s, 0.040 * s, P(NAVY, 0.50 * a))
+    c.restore()
+
+
+def icon_wing(c, x, y, s, col, a=1.0):
+    """An airliner seen from the front with both wings flexed up at the tips, the straight line they left shown dashed: a wing
+    that bends (sm13, "No bends")."""
+    c.save()
+    c.translate(x, y + 0.04 * s)
+    dash = P("#FFFFFF", 0.5 * a, stroke=0.03 * s, cap="butt")
+    dash.setPathEffect(skia.DashPathEffect.Make([0.06 * s, 0.06 * s], 0))
+    for sx in (-1, 1):
+        c.drawLine(sx * 0.10 * s, 0.14 * s, sx * 0.54 * s, 0.14 * s, dash)                                  # where the wing started
+        wing = skia.Path()
+        wing.moveTo(sx * 0.07 * s, 0.14 * s)
+        wing.cubicTo(sx * 0.26 * s, 0.20 * s, sx * 0.44 * s, 0.06 * s, sx * 0.54 * s, -0.36 * s)
+        c.drawPath(wing, P(col, a, stroke=0.10 * s))                                                         # the flexed wing
+        c.drawOval(R((sx * 0.25 - 0.045) * s, 0.20 * s, 0.09 * s, 0.14 * s), P(col, a))                      # an engine under it
+    c.drawOval(R(-0.08 * s, -0.06 * s, 0.16 * s, 0.44 * s), P(col, a))                                       # the fuselage, nose on
+    c.drawPath(_path([(0, -0.30), (0.06, -0.04), (-0.06, -0.04)], s), P(col, a))                              # the tail fin above it
+    c.drawOval(R(-0.045 * s, 0.03 * s, 0.09 * s, 0.075 * s), P(NAVY, 0.5 * a))                               # the cockpit windows
+    c.restore()
+
+
+def icon_bulb(c, x, y, s, col, a=1.0):
+    """A light bulb with rays: an idea, here the "common sense" of "You vs Common Sense" (sm13, the ribbon)."""
+    c.save()
+    c.translate(x, y - 0.03 * s)
+    bulb = skia.Path()
+    bulb.moveTo(-0.13 * s, 0.20 * s)
+    bulb.cubicTo(-0.13 * s, 0.10 * s, -0.33 * s, 0.03 * s, -0.33 * s, -0.17 * s)
+    bulb.cubicTo(-0.33 * s, -0.38 * s, -0.17 * s, -0.48 * s, 0, -0.48 * s)
+    bulb.cubicTo(0.17 * s, -0.48 * s, 0.33 * s, -0.38 * s, 0.33 * s, -0.17 * s)
+    bulb.cubicTo(0.33 * s, 0.03 * s, 0.13 * s, 0.10 * s, 0.13 * s, 0.20 * s)
+    bulb.close()
+    c.drawPath(bulb, P(col, a))
+    c.drawRRect(rr(-0.14 * s, 0.25 * s, 0.28 * s, 0.07 * s, 0.035 * s), P(col, a))                           # the screw base
+    c.drawRRect(rr(-0.095 * s, 0.35 * s, 0.19 * s, 0.07 * s, 0.035 * s), P(col, a))
+    fil = skia.Path()
+    fil.moveTo(-0.07 * s, 0.20 * s)
+    fil.lineTo(-0.07 * s, -0.06 * s)
+    fil.lineTo(-0.025 * s, -0.14 * s)
+    fil.lineTo(0.025 * s, -0.06 * s)
+    fil.lineTo(0.07 * s, -0.14 * s)
+    fil.lineTo(0.07 * s, 0.20 * s)
+    c.drawPath(fil, P(NAVY, 0.55 * a, stroke=0.032 * s))                                                     # the filament
+    for ang in (-62, -31, 0, 31, 62):                                                                         # rays over the top
+        rad = math.radians(ang - 90)
+        c.drawLine(math.cos(rad) * 0.42 * s, -0.17 * s + math.sin(rad) * 0.42 * s, math.cos(rad) * 0.54 * s,
+                   -0.17 * s + math.sin(rad) * 0.54 * s, P(col, 0.9 * a, stroke=0.04 * s))
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -824,7 +916,8 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "hourglass": icon_hourglass, "umbrella": icon_umbrella, "shortcut": icon_shortcut, "lighthouse": icon_lighthouse,
         "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower, "pot": icon_pot,
         "shield": icon_shield, "storm": icon_storm, "airbag": icon_airbag, "plane": icon_plane,
-        "headphones": icon_headphones, "phone": icon_phone, "pin": icon_pin, "card": icon_card}
+        "headphones": icon_headphones, "phone": icon_phone, "pin": icon_pin, "card": icon_card, "chute": icon_chute,
+        "ball": icon_ball, "wing": icon_wing, "bulb": icon_bulb}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 
