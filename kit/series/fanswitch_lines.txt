@@ -1,0 +1,14 @@
+A ceiling fan does not make a room any cooler.
+It only moves air. So why does its motor have a little switch?
+The tilted blades push a breeze onto you. Moving air takes heat off your skin, so you feel cooler.
+But warm air floats. In winter it sits up by the ceiling.
+A breeze from above feels like a draft. So the blades turn the other way, slowly, and the warm air comes back down.
+But a fan in an empty room cools nobody. So how does it save power?
+With a fan on, you can raise the thermostat and feel the same. So the air conditioner works less.
+But a fan cools you, not the air. When you walk out, it spins for nobody.
+So turn it off when you leave.
+Follow along, because next we are building the dimmed lights of an airplane cabin.
+The switch turns the motor the other way. Counterclockwise blows air down in summer. Clockwise, on low, lifts it in winter.
+Four degrees Fahrenheit: how much higher the thermostat can go.
+And congrats, you just built a ceiling fan yourself.
+The switch is on the motor, so most of us climbed a chair for it once.
