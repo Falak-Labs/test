@@ -814,6 +814,17 @@
 #    Seedance 2.5 (paying members only). Lesson: aircraft de-icing was already an item ("Airliner de-icing", about line 5199): grep
 #    "airliner" and "plane" too. A check round sent by message to each reader's agent id costs 10 to 25 seconds. Zero list unchanged
 #    (point 58). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 60) Dec 3 15:02 entry (run 232, cloud, no Chrome): ToolSearch for the eight exact Claude in Chrome names, the keyword query
+#    "claude-in-chrome tabs_context_mcp navigate browser" and browser_repl found no browser tool. Git: point 1's route only
+#    (timeout 100 git fetch --negotiation-tip=HEAD origin main took 0.6 s, then git checkout -B main origin/main; no git pull).
+#    NEW in ideas.md (entry 15:02; Project brief claude/build-it-remote-starter-stud-finder-plasma-ball.md): three builds at zero
+#    before today: the remote car starter (winter; THE SHOP's page is sponsored content, so first report), the stud finder and the
+#    plasma ball (its Wikipedia page contradicts itself on pressure), each with a chain, graded hooks and cautions; and one
+#    negative: Wikipedia's 2026 most-read list (Wikimedia, Dec 1, interim to Nov 9; DataHub's CC0 copy) holds no science or
+#    how-it-works title: do not re-read it before Jan 2027. Zero list now: water softener, hot glue gun, dry-erase marker, label
+#    printer, press stud, fog machine (also smoke machine, haze machine), liquid nitrogen (grep two more phrasings first). Year in
+#    Search 2026 still not live (14:50 PT): re-search Dec 4 and 5. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0
+#    generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
