@@ -1,0 +1,40 @@
+episode: 143
+date: 2026-12-05
+video:
+  en: media/ep143-babyscan-en.mp4
+  ar: media/ep143-babyscan-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-05T16:30:00Z"    # 08:30 PT Sat Dec 5, after 142 (142's line 10 promises it)
+  title: "Why Does a Baby Scan Need Gel? 👶"
+  text: |
+    A baby scan began as a way to find cracks in steel. 🔍
+    Sound echoes off a crack in steel, and in the 1950s doctors tried the same trick on people. But a thin layer of air bounces almost all the sound back, so none gets in. Gel fills the gaps and pushes the air out, and at first doctors used olive oil. One echo is just a spike on a line, so the probe slides around and the machine draws every echo as a picture. A Glasgow doctor and an engineer built an early one from a steel tester, toy parts and a hospital bed table. Between muscle and air, almost 99 percent of sound bounces back, and in 1958 their paper showed the first scan pictures of unborn babies.
+    Tag the one who sends the picture to the family chat first 👇
+  next: "a carbon monoxide alarm 🔔"
+  seo: "Why does a baby scan need gel? An ultrasound scan sends sound into the body and listens for echoes, an idea that began with finding cracks in steel. In the 1950s doctors tried the same trick on people. A thin layer of air between the probe and the skin bounces almost all the sound back, so none gets in. Gel fills the gaps and pushes the air out, and at first doctors used olive oil. The probe slides around and the machine draws every echo as a picture. A Glasgow doctor and an engineer built an early scanner from a steel tester, toy parts and a hospital bed table. Between muscle and air, almost 99 percent of sound bounces back, and in 1958 their paper showed the first scan pictures of unborn babies."
+  tags:
+    tiktok: "#babyscan #ultrasound #pregnancy #science #learnontiktok"
+    instagram: "#ultrasound #babyscan #medicine #history #science"
+    youtube: "#ultrasound #medicine #science"
+ar:
+  at:
+    default: "2026-12-05T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Sat Dec 5, 3 h after 142's (on hold, see above)
+    tiktok: "2026-12-05T11:30:00Z"     # 03:30 PT: 30 min after the Instagram post (on hold, see above)
+  title: "ليش السونار يحتاج جل؟ 👶"
+  text: |
+    السونار بدأ كجهاز يكشف الشقوق داخل الحديد! 🔍
+    الصوت يرجع صدى من الشق، فجرب الأطباء الفكرة على الناس في الخمسينات. بس طبقة هوا رقيقة ترجّع أغلب الصوت، عشان كذا ما يدخل شي. فالجل يملأ الفراغات ويطلع الهوا، وفي البداية استخدموا زيت الزيتون. والصدى الواحد نقطة على خط، فيتحرك الجهاز على الجلد والكمبيوتر يرسم كل صدى في صورة. دكتور من غلاسكو ومهندس بنوا جهازهم من جهاز الحديد وقطع لعبة وطاولة مستشفى. وبين العضل والهوا يرجع تقريبا تسعة وتسعين بالمية من الصوت، ونشروا أول صور الجنين قبل ثمان وستين سنة.
+    منشن اللي يرسل الصورة لقروب العائلة أول واحد 👇
+  next: "جهاز إنذار أول أكسيد الكربون 🔔"
+  seo: "لماذا يحتاج جهاز السونار إلى جل؟ بدأت الفكرة في كشف الشقوق داخل الحديد، فالصوت يرتد صدى من الشق. وفي خمسينيات القرن العشرين جرّب الأطباء الفكرة نفسها على الناس. غير أن طبقة رقيقة من الهواء بين الجهاز والجلد تعكس معظم الصوت فلا يدخل شيء. فيملأ الجل الفراغات ويدفع الهواء إلى الخارج، وفي البداية استخدم الأطباء زيت الزيتون. يتحرك الجهاز على الجلد ويرسم الحاسوب كل صدى في صورة. وقد بنى طبيب من غلاسكو ومهندس جهازًا أوليًا من جهاز لفحص الحديد وقطع لعبة وطاولة مستشفى. وبين العضل والهواء يرتد نحو تسعة وتسعين بالمئة من الصوت، ونشرا في عام 1958 أول صور للجنين."
+  tags:
+    tiktok: "#سونار #حمل #طب #علوم #معلومات"
+    instagram: "#سونار #حمل #طب #علوم #معلومات"
+    youtube: "#سونار #طب #علوم"

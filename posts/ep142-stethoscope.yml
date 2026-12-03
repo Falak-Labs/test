@@ -1,0 +1,41 @@
+episode: 142
+date: 2026-12-05
+video:
+  en: media/ep142-stethoscope-en.mp4
+  ar: media/ep142-stethoscope-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+# Fri Dec 4 is full (136-141), so 142-144 take the first slots of Sat Dec 5 (Pacific time).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-05T14:00:00Z"    # 06:00 PT Sat Dec 5, after 141 (141's line 10 promises it)
+  title: "Why Was the First Stethoscope Just a Roll of Paper? 🩺"
+  text: |
+    The first stethoscope was a roll of paper. 📜
+    In 1816, a doctor could not put his ear on a patient's chest, so he rolled paper into a tube and the tube carried the heartbeat straight to his ear. A wooden tube held the sound in better, because its firm walls keep the room's noise out. In the 1850s, doctors moved to two bendy tubes with soft tips that seal the ears. The end has two sides: a little cup for low body sounds and a flat disc for high ones. Over two hundred years later, the same idea still hangs around doctors' necks.
+    Tag the doctor in your life 👇
+  next: "a baby scan 👶"
+  seo: "Where did the stethoscope come from? In 1816 a doctor could not put his ear on a patient's chest, so he rolled paper into a tube that carried the heartbeat straight to his ear. A wooden tube held the sound in better, because its firm walls keep the sound in and the room's noise out. In the 1850s doctors switched to two bendy tubes, one for each ear, with soft tips that seal the ears. The end of the stethoscope has two sides, a small cup for low sounds and a flat disc for high sounds. Over two hundred years later, the same sealed-tube idea still hangs around doctors' necks."
+  tags:
+    tiktok: "#stethoscope #doctor #medicine #science #learnontiktok"
+    instagram: "#stethoscope #doctor #medicine #history #science"
+    youtube: "#stethoscope #medicine #science"
+ar:
+  at:
+    default: "2026-12-05T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Sat Dec 5, after 141's Arabic TikTok (18:30 PT; on hold, see above)
+    tiktok: "2026-12-05T08:30:00Z"     # 00:30 PT: 30 min after the Instagram post (on hold, see above)
+  title: "ليش أول سماعة دكتور كانت ورق ملفوف؟ 🩺"
+  text: |
+    أول سماعة دكتور كانت ورق ملفوف! 📜
+    قبل أكثر من مئتين سنة دكتور ما قدر يحط أذنه على صدر المريض، فلف الورق مثل الأنبوب ووصل صوت القلب لأذنه. بعدين جربوا أنبوب خشب لأن جدرانه القاسية تحبس الصوت وتمنع ضجة الغرفة. واستخدموا أنبوبين مرنين، واحد لكل أذن، وأطرافهم الطرية تسد الأذن. وفي آخر السماعة وجهين: كاس صغير للأصوات الواطية وقرص مسطح للعالية. ولسا نفس الفكرة معلقة في رقاب الأطباء.
+    منشن الدكتور اللي تعرفه 👇
+  next: "جهاز السونار 👶"
+  seo: "كيف ظهرت السماعة الطبية؟ في سنة 1816 لم يستطع طبيب أن يضع أذنه على صدر مريض، فلفّ ورقًا على شكل أنبوب ينقل صوت القلب إلى أذنه مباشرة. ثم جاء الأنبوب الخشبي، فجدرانه الصلبة تحبس الصوت وتمنع ضجيج الغرفة. وفي خمسينيات القرن التاسع عشر استخدم الأطباء أنبوبين مرنين، واحدًا لكل أذن، بأطراف ناعمة تسد الأذن. وللسماعة وجهان: كأس صغيرة للأصوات المنخفضة وقرص مسطح للأصوات العالية. وبعد أكثر من مئتي سنة ما زالت الفكرة نفسها معلقة على أعناق الأطباء."
+  tags:
+    tiktok: "#سماعة #طب #دكتور #علوم #معلومات"
+    instagram: "#سماعة #طب #دكتور #علوم #معلومات"
+    youtube: "#سماعة_طبية #طب #علوم"

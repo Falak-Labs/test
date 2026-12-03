@@ -1,0 +1,40 @@
+episode: 144
+date: 2026-12-05
+video:
+  en: media/ep144-coalarm-en.mp4
+  ar: media/ep144-coalarm-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-05T19:00:00Z"    # 11:00 PT Sat Dec 5, after 143 (143's line 10 promises it)
+  title: "How Does an Alarm Find a Gas You Can't Smell? 🔔"
+  text: |
+    You cannot see or smell or taste carbon monoxide. 👃
+    A fire or heater with too little air makes it. Inside the alarm, a small chemical cell makes a tiny electric signal when the gas touches it. A smoke alarm waits for smoke, and this gas is not smoke, so it needs its own sensor. The gas takes the place of oxygen in your blood, so the alarm tracks amount and time: a little for hours sounds it, and a lot sounds it fast. Charcoal burns with very little smoke, so never burn it inside a home, garage, car or tent. Light it outside. Four beeps means carbon monoxide, so go outside and call for help. Replace the alarm every five to seven years.
+    Tag someone who should test their alarm today 👇
+  next: "a hearing aid 🦻"
+  seo: "How does a carbon monoxide alarm work? Carbon monoxide has no color, smell or taste, and a fire or heater with too little air makes it. Inside the alarm, a small chemical cell makes a tiny electric signal when the gas touches it. A smoke alarm waits for smoke and this gas is not smoke, so it needs its own sensor. The gas takes the place of oxygen in your blood, so the alarm tracks both amount and time: a little for hours or a lot for a short time sounds it. Charcoal burns with very little smoke, so never burn it inside a home, garage, car or tent; light it outside. Four beeps means carbon monoxide, so go outside and call for help. Replace the alarm every five to seven years."
+  tags:
+    tiktok: "#safety #carbonmonoxide #homesafety #science #learnontiktok"
+    instagram: "#homesafety #carbonmonoxide #safety #science #engineering"
+    youtube: "#homesafety #safety #science"
+ar:
+  at:
+    default: "2026-12-05T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Sat Dec 5, 3 h after 143's (on hold, see above)
+    tiktok: "2026-12-05T14:30:00Z"     # 06:30 PT: 30 min after the Instagram post (on hold, see above)
+  title: "كيف يكشف الجهاز غاز ما تشمه ولا تشوفه؟ 🔔"
+  text: |
+    أول أكسيد الكربون ما له لون ولا ريحة ولا طعم! 👃
+    النار أو الدفاية بدون هوا كفاية تطلعه. وداخل الجهاز خلية صغيرة تحوّل الغاز لإشارة كهرباء. وجهاز الدخان ما يحس فيه لأن الغاز مو دخان. الغاز يحل مكان الأكسجين في دمك، فالجهاز يحسب الكمية والوقت: قليل لساعات يشغل الإنذار، وكثير في دقايق. والفحم دخانه قليل، فلا تشعله داخل البيت ولا الخيمة ولا السيارة. اشعله برا. أربع بيبات معناها الغاز، فاطلع برا واطلب المساعدة. وبدل الجهاز كل خمس لسبع سنين.
+    منشن اللي لازم يفحص جهازه اليوم 👇
+  next: "جهاز السمع 🦻"
+  seo: "كيف يعمل جهاز إنذار أول أكسيد الكربون؟ هذا الغاز بلا لون ولا رائحة ولا طعم، وتنتجه النار أو المدفأة عند قلة الهواء. داخل الجهاز خلية كيميائية صغيرة تولّد إشارة كهربائية ضعيفة عندما يلمسها الغاز. وجهاز إنذار الدخان ينتظر الدخان والغاز ليس دخانًا، لذلك يحتاج إلى حساس خاص به. يحلّ الغاز مكان الأكسجين في الدم، فيتتبع الجهاز الكمية والوقت معًا: كمية قليلة لساعات أو كثيرة لدقائق تشغّل الإنذار. ويحترق الفحم بدخان قليل، فلا تشعله داخل البيت أو المرآب أو السيارة أو الخيمة، بل في الخارج. أربع صفارات تعني وجود الغاز، فاخرج واطلب المساعدة. واستبدل الجهاز كل خمس إلى سبع سنوات."
+  tags:
+    tiktok: "#سلامة #أمان #البيت #علوم #معلومات"
+    instagram: "#سلامة #أمان #البيت #علوم #معلومات"
+    youtube: "#سلامة #أمان #علوم"
