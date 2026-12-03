@@ -1,6 +1,6 @@
 window.SCRIPT={"theme":"pa","ep":"40","L":{"lang":"Palestinian","TAB":"PALESTINIAN","think":"شو يعني بالإنجليزي؟","quizAr":"تعالوا نعيد!","quizSub":"Ta3alu n3id!  ·  Quick quiz","hardAr":"كلمة اليوم الصعبة","turnAr":"دورك! احكيها بصوت عالي","endQ":"عجبك الدرس؟","endWord":"كلمة اليوم الصعبة","cta":"اكتبها بالتعليقات!","ctaEn":"Write the hard word in the comments!","follow":"تابعنا","sub":"عشان تتعلم كل يوم","handle":"@YallahSayPa","meanAr":"المعنى: جزيرة","endEq":"أيلاند = جزيرة"},
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Omar","look":"boy2"},{"name":"Yara","look":"girl2"},{"name":"Kareem","look":"boy3"},{"name":"Tala","look":"girl3"}],
-"word":{"full":"Island","parts":["Is","land"],"say":["EYE","land"],"tts":["Eye","land"],"slow":"Eye... land.","ah":["آي","لاند"],"sent":{"en":"We went to the beautiful island.","hot":[5],"dz":"Rihna 3ala el-island el-helwe.","ar":"رحنا على الجزيرة الحلوة."}},
+"word":{"full":"Island","parts":["Is","land"],"say":["EYE","land"],"tts":["Eye","land"],"slow":"Eye... land.","teacher_says":"Eyeland","ah":["آي","لاند"],"sent":{"en":"We went to the beautiful island.","hot":[5],"dz":"Rihna 3ala el-island el-helwe.","ar":"رحنا على الجزيرة الحلوة."}},
 "hookcard":{"word":"Island","mark":[1,2],"q":"ليش فيها S؟","stay":"ضلك للآخر!"},
 "phrases":[
 {"dz":"Wein el-matar?","ar":"وين المطار؟","en":"Where is the airport?","who":"A","icon":"speech"},

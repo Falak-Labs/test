@@ -1,6 +1,6 @@
 window.SCRIPT={"theme":"ma","ep":"40","L":{"lang":"Darija","TAB":"DARIJA","think":"شنو هي بالإنجليزية؟","quizAr":"نعاودو!","quizSub":"N3awdou!  ·  Quick quiz","hardAr":"الكلمة الصعيبة","turnAr":"دورك! قولها بصوت عالي","endQ":"عجبك الدرس؟","endWord":"الكلمة الصعيبة ديال اليوم","cta":"كتبها فالتعليقات!","ctaEn":"Write the hard word in the comments!","follow":"تابعنا","sub":"باش تتعلم كل نهار","handle":"@YallahSayMa","meanAr":"المعنى: جزيرة","endEq":"أيلاند = جزيرة"},
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Yassine","look":"boy2"},{"name":"Imane","look":"girl2"},{"name":"Mehdi","look":"boy3"},{"name":"Kenza","look":"girl3"}],
-"word":{"full":"Island","parts":["Is","land"],"say":["EYE","land"],"tts":["Eye","land"],"slow":"Eye... land.","ah":["آي","لاند"],"sent":{"en":"We went to the beautiful island.","hot":[5],"dz":"Mchina l-island zwina.","ar":"مشينا للجزيرة زوينة."}},
+"word":{"full":"Island","parts":["Is","land"],"say":["EYE","land"],"tts":["Eye","land"],"slow":"Eye... land.","teacher_says":"Eyeland","ah":["آي","لاند"],"sent":{"en":"We went to the beautiful island.","hot":[5],"dz":"Mchina l-island zwina.","ar":"مشينا للجزيرة زوينة."}},
 "hookcard":{"word":"Island","mark":[1,2],"q":"علاش فيها S؟","stay":"بقا حتى للآخر!"},
 "phrases":[
 {"dz":"Fin kayn l-matar?","ar":"فين كاين المطار؟","en":"Where is the airport?","who":"A","icon":"speech"},
