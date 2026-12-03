@@ -770,6 +770,23 @@
 #    running Replay dashboard started in February is unchecked), Strava's own press page (not in the results; the PR Newswire copy
 #    is the nearest). Still not searched: Year in Search 2026, Pinterest Predicts 2027, Year on TikTok 2026 (re-search Dec 4 and 5).
 #    Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 57) Dec 3 12:12 entry (run 229, cloud, no Chrome): nothing new on the browser (ToolSearch: the eight exact Claude in
+#    Chrome names, "claude-in-chrome browser tabs navigate" and the built-in browser's browser_repl found none) or on git
+#    (the fast fetch took under a second; origin/main was 3b1255b). MCP: balance 12.49 (unchanged). NEW in ideas.md (entry
+#    12:10): AM radio, at zero in ideas.md, LINEUP.md and episodes.yml before today, with two Thu Dec 24 pegs: Fessenden's
+#    Christmas Eve 1906 broadcast, 120 years (it rests on his own later account, so scripts say "Fessenden said" and "may
+#    have been the first"; the Dec 21 1906 test, 18 km to Plymouth, is the documented one) and SAQ, the Alexanderson
+#    alternator at Grimeton in Sweden, which sends a Christmas message that morning (2025: 08:00 UTC = midnight PT; no 2026
+#    notice yet); the Wright Flyer as four breaks and fixes for Thu Dec 17 (closes the Nov 26 "not checked yet"; the pages
+#    give three wind speeds: say "about 25 mph"); the Marconi 125th (Sat Dec 12) is still unannounced (the same club held
+#    Dec 12 events in 2021 and 2025: search MUN Gazette and NTV again on Dec 9-11); a Dec 10 1921 lead (1BCG heard in
+#    Scotland). A Dec 17 build is made on Dec 16 and a Dec 24 build on Dec 23 (the midday run makes the next day's first
+#    three). Dead ends not to retry: Smithsonian NASM pages (ROBOTS_UNREACHABLE), w1wh.blogspot.com (302 to
+#    sonofbernie.com), en.wikipedia.org/?title=Amplitude_modulation (url_not_found). Tips: list_triggers returns every
+#    task's stored prompt (about 30 KB): skip it; the sibling "this computer" task fires at :09 and ends in about 14 s with
+#    an empty bound-device id (no browser work); for pages outside the preapproved list ask the readers for the opening
+#    words and a paraphrase from the first message. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no
+#    video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
