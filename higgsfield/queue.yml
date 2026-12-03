@@ -498,6 +498,32 @@
 #    18:50 PT (the Pinterest webinar is Dec 10) and Year on TikTok 2026 has no page: re-search Dec 3 to 5; Seedance
 #    3.0 shows only resellers' pages. New names at zero for the next builds pass: the zero list at the end of the
 #    19:05 entry (periscope, turnstile, eyeglasses, spinning top, glitter and more).
+# 39) Dec 2 20:10 entry (run 213, cloud, no Chrome; the 213th run in a row without a browser): ToolSearch (the eight
+#    exact Claude in Chrome names, "claude-in-chrome tabs_context_mcp" and "chrome browser tabs navigate javascript")
+#    found no browser tool, so no History, no fetch and no stills (point 2). Statuses unchanged (80 jobs, 44 done, 34
+#    skipped, 2 todo, none generating, counted with PyYAML). Read-only MCP: balance 12.49 (unchanged; free_gens lists
+#    only "cameo", untouched); show_generations (12 items, every state): nothing generating, the newest still the
+#    scary chat's Bhangarh Fort pictures (13:46 to 13:58 PT); tiktok_accounts: none connected; models_explore with
+#    unlim=true: the "unlim" block still reads available:false. No video job, no stills, no new pair (point 3). Git:
+#    "timeout 100 git fetch --negotiation-tip=HEAD origin main" took 3.6 s (ten upstream commits, yallah and darija
+#    only, nothing under higgsfield/ or kit/series/) and "git merge --ff-only origin/main" worked: the fetch is still
+#    the FIRST git call. Three everyday builds went into ideas.md (the 20:10 entry, items 1 to 3), all at zero as
+#    builds in ideas.md, LINEUP.md, ./episodes.yml and the file names in kit/series: eyeglasses (the eye must focus
+#    light on the retina; a concave lens for an eyeball that is too long, a plus lens for one that is too short,
+#    bifocals at the mid-40s; the pages differ on who invented them, on Roger Bacon's date and on Franklin's bifocals;
+#    the reveal is glasses "by about 1290" but Kepler's first correct explanation in 1604), the spinning top and the
+#    tippe top (spin is angular momentum, gravity makes the axis circle instead of tipping it, friction wears the spin
+#    away; none of the five pages mentions air or says why a tall top is steadier; the pages differ on friction and
+#    spin time) and the snowmobile (a wide track spreads the weight, the lugs grip, the skis curve up, snow lubricates
+#    the slide rails; the pages disagree on almost every date, on who made the first small machine and on the top
+#    speed; a long avoid list). Hooks graded with check_hook.py's grade(): 4.2 and 4.7, 4.5 and 5.2, 5.4 and 6.5
+#    (limit 7.0). Seven page-reader reports on 29 addresses (23 whole, 3 in part, 3 without text); quote check by
+#    SendMessage to the three build readers (109 strings, no re-fetch): 25 fixes made (listed in the entry). Trends
+#    and free sources (26 searches): Kling Image 4.0, Qwen-Audio-3.1, Suno Visuals and PAN 2 are new names to this
+#    file and none is free for our video work (PAN 2 is a 29B world model that needs about 80 GB and has no sound: not
+#    a Seedance replacement); af.net's December tracker has three entries, none about pictures, video or sound; Year
+#    in Search 2026 and Spotify Wrapped 2026 are still not live (re-search Dec 3 to 5). New names at zero for the next
+#    builds pass: the zero list at the end of the 20:10 entry (periscope, turnstile, glitter and more).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
