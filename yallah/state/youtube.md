@@ -97,3 +97,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - ma: 37 8m4y_42YiWw (5:00), 38 qFcBK5qTJbc (10:30), 39 DooWQoRXwGY (13:30), long IsfXSP952O4 (9:00)
 - pa: 37 xuOXMNZSTac (3:30), 38 csrQTJQT8XI (8:00), 39 PDOmdK2Q8_c (11:00), long HSpUa6r5fqM (7:00). Pacific times.
 - Dec 1 videos (ma and pa) confirmed public. Day 13 long titles use the "🇲🇦/🇵🇸 الدرس 37-39 | ..." form.
+
+## Day 14 (Dec 4) — scheduled, lessons 40–42 (Island / Vegetable / Business)
+- ma: 40 Bub2IIj7ha0 (5:00), 41 sDWJNaHbkdk (10:30), 42 eeXdH3d6zgw (13:30), long e4FyccolMs4 (9:00)
+- pa: 40 B0zeofu48jI (3:30), 41 tKNgQoaTpjA (8:00), 42 k-DbtZPybXs (11:00), long q8CFZ-YKzA0 (7:00)
+- Dec 2 videos verified Public on both channels (Shorts + longs).
+- Note: pa40 teacher whole word fixed via word.teacher_says "Eyeland".
