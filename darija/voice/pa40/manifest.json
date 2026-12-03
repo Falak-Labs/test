@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 171,
+ "requested_characters": 8,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
-  "tw",
-  "w6",
-  "v2",
-  "Tsl"
+  "tw"
  ],
  "notes": [],
  "lines": [
@@ -88,10 +79,10 @@
    "id": "tw",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Island.",
-   "characters": 7,
+   "text": "Eyeland.",
+   "characters": 8,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 0.88
   },
   {
    "id": "w6",
