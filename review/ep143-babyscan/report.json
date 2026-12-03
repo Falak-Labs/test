@@ -1,0 +1,235 @@
+{
+ "slug": "ep143-babyscan",
+ "kit": "babyscan",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A baby scan began as a way to find cracks in steel.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A scan sends sound into your body. So why does it need cold gel?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Sound echoes off cracks in steel. In the 1950s, doctors tried the same trick on people.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a thin layer of air bounces almost all the sound back, so none gets in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Gel fills the gaps and pushes the air out. At first, doctors used olive oil.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But one echo is just a spike on a line. How do you get a picture?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the probe slides around, and the machine draws every echo as a picture.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But who would use a steel tester on a person?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "A Glasgow doctor and an engineer built one from a steel tester, toy parts and a hospital bed table.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a carbon monoxide alarm.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Gel pushes the air out, because air bounces sound back before it gets in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Between muscle and air, almost ninety-nine percent of sound bounces back. In 1958, their paper showed the first scan pictures of unborn babies.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a baby scan yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And the first picture reaches the family group chat before you reach the door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.17,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "6/204",
+   "mix_lines_off": [
+    "L 3 1 diff  | Sound echoes off cracks and steel. In the 1950s, doctors tried the same trick on people.",
+    "L 5 1 diff  | Gell fills the gaps and pushes the air out. At first, doctors used olive oil.",
+    "L11 1 diff  | Gell pushes the air out, because air bounces sound back before it gets in.",
+    "L12 3 diff  | Between muscle and air, almost 99% of sound bounces back. In 1958, their paper showed the first scan pictures of unborn babies."
+   ],
+   "size_mb": 12.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "السونار بدأ كجهاز يكشف الشقوق داخل الحديد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "السونار يرسل صوت داخل جسمك. ليش يحتاج جل بارد؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الصوت يرجع صدى من الشق، فجرب الأطباء الفكرة على الناس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس طبقة هوا رقيقة ترجّع أغلب الصوت، عشان كذا ما يدخل شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالجل يملأ الفراغات. وفي البداية استخدموا زيت الزيتون.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الصدى الواحد نقطة على خط. كيف يصير صورة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فيتحرك الجهاز على الجلد، والكمبيوتر يرسم كل صدى في صورة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس جهاز الحديد مو للناس. مين يجربه على إنسان؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "دكتور من غلاسكو ومهندس بنوا جهازهم من جهاز الحديد، وقطع لعبة، وطاولة مستشفى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني جهاز إنذار أول أكسيد الكربون.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الجل يطلع الهوا، لأن الهوا يرجّع الصوت قبل ما يدخل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الهوا يرجّع تسعة وتسعين بالمية من الصوت. ونشروا أول صور الجنين قبل ثمان وستين سنة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت جهاز السونار بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والصورة الأولى تروح قروب العائلة قبل ما توصل الباب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.47,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.7,
+   "cover": true
+  }
+ }
+}
