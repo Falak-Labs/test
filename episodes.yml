@@ -123,9 +123,9 @@ episodes:
   - {slug: ep118-causeway, kit: causeway, look: 2, retired: true}
   - {slug: ep119-airwindow, kit: airwindow, look: 2, retired: true}
   - {slug: ep120-airbag, kit: airbag, look: 2, retired: true}
-  - {slug: ep121-offside, kit: offside, look: 2}
-  - {slug: ep122-headphones, kit: headphones, look: 2}
-  - {slug: ep123-popcorn, kit: popcorn, look: 2}
+  - {slug: ep121-offside, kit: offside, look: 2, retired: true}
+  - {slug: ep122-headphones, kit: headphones, look: 2, retired: true}
+  - {slug: ep123-popcorn, kit: popcorn, look: 2, retired: true}
   - {slug: ep124-blackbox, kit: blackbox, look: 2}
   - {slug: ep125-touchscreen, kit: touchscreen, look: 2}
   - {slug: ep126-gps, kit: gps, look: 2}
@@ -141,3 +141,6 @@ episodes:
   - {slug: ep136-toothpaste, kit: toothpaste, look: 2}
   - {slug: ep137-plugpin, kit: plugpin, look: 2}
   - {slug: ep138-sidemirror, kit: sidemirror, look: 2}
+  - {slug: ep139-fanswitch, kit: fanswitch, look: 2}
+  - {slug: ep140-cabinlights, kit: cabinlights, look: 2}
+  - {slug: ep141-contrail, kit: contrail, look: 2}
