@@ -15,18 +15,10 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 186,
+ "requested_characters": 26,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
   "tw",
-  "w6",
-  "v2",
-  "Tsl"
+  "w6"
  ],
  "notes": [],
  "lines": [
@@ -88,8 +80,8 @@
    "id": "tw",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Island.",
-   "characters": 7,
+   "text": "Eyeland.",
+   "characters": 8,
    "model": "eleven_v4",
    "seconds": 0.96
   },
@@ -97,8 +89,8 @@
    "id": "w6",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Good job! Island!",
-   "characters": 17,
+   "text": "Good job! Eyeland!",
+   "characters": 18,
    "model": "eleven_v4",
    "seconds": 2.08
   },

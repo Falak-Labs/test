@@ -15,9 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 8,
+ "requested_characters": 18,
  "recorded_this_run": [
-  "tw"
+  "w6"
  ],
  "notes": [],
  "lines": [
@@ -88,8 +88,8 @@
    "id": "w6",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Good job! Island!",
-   "characters": 17,
+   "text": "Good job! Eyeland!",
+   "characters": 18,
    "model": "eleven_v4",
    "seconds": 2.08
   },
