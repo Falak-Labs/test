@@ -723,6 +723,18 @@
 #    applies to every build with an AI voice, not only look: sd. Dead ends not to retry: Meta's Transparency Center page (a
 #    769-character shell) and creators.instagram.com (SERVER_ERROR on its other post). Queue unchanged (80 jobs, 44 done, 34
 #    skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 53) Dec 3 08:05 entry (run 225, cloud, no Chrome): nothing new on the browser or the MCP since point 52; git: the stored prompt's
+#    git pull --rebase ran past the 2-minute limit again (do NOT run it: point 1), the fast fetch took 0.5 s (origin/main was b5ee09c).
+#    New in ideas.md (entry 08:05): two more Revid studies read whole (the AI share of TikTok: 7.8% unweighted of a random 2026 sample;
+#    AI videos against real footage: 292,784 TikToks) and its 80s AI wave (a search spike of four days). Vendor data, one index; the two
+#    studies disagree on AI against real-footage median views, but both put the animation/cartoon label first or second on every
+#    measure and the AI-generated label last on like rate: our v4 cartoon builds sit in the stronger group (agrees with STYLE v4 and
+#    with Instagram's Dec 2 exemption for cartoons; it changes nothing in the pipeline). Also: Kombitz's Nov 21 and 28 model roundups
+#    (open weights for a GPU machine; nothing for this pipeline) and Uppbeat's stock-video launch post (nothing new on licence). Dead
+#    ends not to retry: tiktok.com pages (the trends page answered robots_disallowed). Year in Search 2026, Pinterest Predicts 2027 and
+#    Year on TikTok 2026 were still not live at 08:00 PT: re-search Dec 4 and 5. Before sending a reader grep the title words and a
+#    number, not only a slug (the Revid year-in-review page was read twice). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo,
+#    0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
