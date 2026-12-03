@@ -2,71 +2,16 @@
  "lesson": "40",
  "dialect": "pa",
  "file": "yallah-say-pa-ep40.mp4",
- "ok": true,
- "problems": [],
+ "ok": false,
+ "problems": [
+  "1 lines changed after they were recorded: pa40/tw"
+ ],
  "steps": {
   "script": {
    "seconds": 0.0,
    "says": [
     "40 beats, 10 voice lines, 171 characters"
    ]
-  },
-  "slow T": {
-   "seconds": 0.3,
-   "says": [
-    "/home/runner/work/test/test/darija/voice/pa40/Tsl.mp3 → 0.53s 0.58s"
-   ]
-  },
-  "slow A": {
-   "seconds": 0.3,
-   "says": [
-    "/home/runner/work/test/test/darija/voice/kids40/Asl.mp3 → 0.51s 0.60s"
-   ]
-  },
-  "slow L": {
-   "seconds": 0.3,
-   "says": [
-    "/home/runner/work/test/test/darija/voice/kids40/Lsl.mp3 → 0.54s 0.63s"
-   ]
-  },
-  "page": {
-   "seconds": 0.1,
-   "says": [
-    "page /home/runner/work/test/test/out/pa40/page theme pa"
-   ]
-  },
-  "sound": {
-   "seconds": 4.8,
-   "says": [
-    "duration 1:21.13 (2434 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.657",
-    "quiz 28.2 | hard word 41.1667 | end card 70.7 | word parts (s): {'T': [0.53, 0.58], 'A': [0.51, 0.6], 'L': [0.54, 0.63]}"
-   ]
-  },
-  "picture": {
-   "seconds": 133.9,
-   "pieces": 5,
-   "at_once": 4,
-   "frames_per_second": 18.2
-  },
-  "join": {
-   "seconds": 0.2,
-   "says": []
-  },
-  "mux": {
-   "seconds": 2.4,
-   "says": []
-  },
-  "takes": {
-   "seconds": 3.7,
-   "says": [
-    "ok   o2      at   77.96s len 1.19s  match 0.945  (take offset +0.03s)",
-    "ok   o3      at   79.40s len 0.62s  match 0.993  (take offset +0.01s)",
-    "below 0.9: none"
-   ]
-  },
-  "frames": {
-   "seconds": 2.9,
-   "says": []
   }
  },
  "voice_lines": {
@@ -91,44 +36,5 @@
    "characters": 22
   }
  },
- "frames": 2434,
- "duration": 81.1333,
- "sha256": {
-  "page/script.js": "358fd1cf1b1366cb628ba98bc91c940445df27e0d523f16347c5aa23d0861bf1",
-  "page/tl.js": "d8cd9487dc6f7c904001800c3a65d135984252da4be24e1da16cbce6c76037d4",
-  "final.wav": "b75439979968efbf19d3788233552639f2f13785be1e1a4b53fddb06edebd458",
-  "yallah-say-pa-ep40.mp4": "e1354a7a3666bb320b9686f7fb133b8138319f140d759d0a14d37b40efeffd9d"
- },
- "video": {
-  "size": 16441196,
-  "frames": 2434,
-  "width": 1080,
-  "height": 1920,
-  "rate": "30/1",
-  "audio_seconds": 81.133,
-  "audio_rate": "48000"
- },
- "takes_below_0.9": "none",
- "sheet_times": [
-  1.6,
-  8.03,
-  10.93,
-  13.4,
-  15.58,
-  17.7,
-  19.84,
-  22.0,
-  24.4,
-  26.6,
-  29.8,
-  42.77,
-  72.3,
-  80.63
- ],
- "made_with": {
-  "python": "3.13.18",
-  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
-  "playwright": "Version 1.63.0"
- },
- "seconds": 150.3
+ "seconds": 0.1
 }
