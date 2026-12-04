@@ -1,0 +1,40 @@
+episode: 150
+date: 2026-12-06
+video:
+  en: media/ep150-shampoo-en.mp4
+  ar: media/ep150-shampoo-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-06T19:00:00Z"    # 11:00 PT Sun Dec 6, after 149 (149's line 10 promises it)
+  title: "How Does Shampoo Get the Oil Out of Your Hair? 🧴"
+  text: |
+    Rinse oily hair with plain water for an hour and the oil stays. 🧴
+    Oil and water do not mix, so shampoo is made of molecules with two ends: one end loves water, and the other end loves oil. The oil-loving ends grab the oil, and the molecules form tiny balls, oil inside and water-loving ends outside. The outside of each ball loves water, so the rinse carries the balls away, oil and all. The foam is not the cleaning. It only helps spread the shampoo. Hair is a little acidic, about 5 on a scale where plain water is 7, and shampoo is made that way too.
+    Tag the friend who lathers and forgets to rinse 👇
+  next: "a bicycle chain 🚲"
+  seo: "How does shampoo get the oil out of your hair? Oil and water do not mix, so shampoo is made of molecules with two ends. One end loves water and the other end loves oil. The oil-loving ends grab the oil, and the molecules form tiny balls called micelles, with the oil inside and the water-loving ends outside. Because the outside of each ball loves water, the rinse carries the balls away with the oil. Foam is not the cleaning: it only helps spread the shampoo. Hair is a little acidic, about 5 on a scale where plain water is 7, and shampoo is made that way too."
+  tags:
+    tiktok: "#shampoo #haircare #howitworks #science #learnontiktok"
+    instagram: "#shampoo #haircare #howitworks #science #chemistry"
+    youtube: "#shampoo #haircare #howitworks"
+ar:
+  at:
+    default: "2026-12-06T14:00:00Z"    # Instagram 06:00 PT Sun Dec 6 = 17:00 Riyadh, 3 h after 149's (on hold, see above)
+    tiktok: "2026-12-06T14:30:00Z"     # 06:30 PT: 3 h after 149's Arabic TikTok (03:30 PT) (on hold, see above)
+  title: "كيف يطلع الشامبو الدهن من شعرك؟ 🧴"
+  text: |
+    اشطف شعرك الدهني بموية عادية ساعة كاملة ويبقى الدهن فيه! 🧴
+    الدهن والموية ما يختلطون، فالشامبو فيه جزيئات صغيرة لها طرفين: طرف يحب الموية وطرف يحب الدهن. الطرف اللي يحب الدهن يمسكه، وتصير كرات صغيرة، الدهن جواها وطرف الموية برا. والطرف اللي برا يحب الموية، فالشطف يشيل الكرات مع الدهن. أما الرغوة فمو هي التنظيف، هي بس تساعد توزع الشامبو. وشعرك فيه حموضة خفيفة، حوالي خمسة على مقياس الموية العادية فيه سبعة، والشامبو مثله.
+    منشن اللي يسوي رغوة وينسى الشطف 👇
+  next: "جنزير الدراجة 🚲"
+  seo: "كيف يُخرج الشامبو الدهن من الشعر؟ الزيت والماء لا يمتزجان، لذلك يتكوّن الشامبو من جزيئات صغيرة لها طرفان: طرف يحب الماء وطرف يحب الزيت. يمسك الطرف المحب للزيت بالدهن فتتكوّن كرات صغيرة، الدهن في داخلها والأطراف المحبة للماء في الخارج. ولأن الجزء الخارجي من كل كرة يحب الماء، يحمل الشطف هذه الكرات بعيدًا مع الدهن. أما الرغوة فليست هي التنظيف، بل تساعد على توزيع الشامبو فقط. والشعر حمضي قليلًا، نحو ٥ على مقياس يكون فيه الماء العادي ٧، والشامبو مصنوع بالحموضة نفسها."
+  tags:
+    tiktok: "#شامبو #العناية_بالشعر #علوم #معلومات #كيمياء"
+    instagram: "#شامبو #العناية_بالشعر #علوم #معلومات #كيمياء"
+    youtube: "#شامبو #العناية_بالشعر #علوم"

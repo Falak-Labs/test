@@ -1,0 +1,40 @@
+episode: 149
+date: 2026-12-06
+video:
+  en: media/ep149-dashcam-en.mp4
+  ar: media/ep149-dashcam-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-06T16:30:00Z"    # 08:30 PT Sun Dec 6, after 148 (148's line 10 promises it)
+  title: "How Does a Dash Cam Never Run Out of Space? 🚗"
+  text: |
+    A dash cam records your whole drive and never runs out of space. 🚗
+    A small card holds only about four hours, so the camera records in short clips, and when the card is full, it records over the oldest one. To keep it from erasing a crash, a motion sensor inside feels the car stop hard and locks that clip, so nothing can record over it. When you park and the power goes off, a small battery, or a capacitor that stores a little energy, saves the last clip. Parking mode waits, and records only when the sensor feels a bump or the camera sees movement. In 2013, most videos of a meteor over a Russian city came from dash cams.
+    Tag the friend who parks on the fourth try 👇
+  next: "shampoo 🧴"
+  seo: "How does a dash cam never run out of space? A small memory card holds only about four hours of video, so a dash cam records in short clips and, when the card is full, records over the oldest clip. This is called loop recording. To keep it from erasing a crash, a motion sensor inside, called a G-sensor, feels the car stop hard and locks that clip, so nothing can record over it. When the car is parked and the power goes off, a small battery or a capacitor, which stores a little energy, saves the last clip. Parking mode waits and records only when the sensor feels a bump or the camera sees movement. In 2013 most of the videos of the Chelyabinsk meteor over a Russian city came from dash cams."
+  tags:
+    tiktok: "#dashcam #car #howitworks #tech #learnontiktok"
+    instagram: "#dashcam #cars #howitworks #tech #engineering"
+    youtube: "#dashcam #howitworks #cars"
+ar:
+  at:
+    default: "2026-12-06T11:00:00Z"    # Instagram 03:00 PT Sun Dec 6 = 14:00 Riyadh, 3 h after 148's (on hold, see above)
+    tiktok: "2026-12-06T11:30:00Z"     # 03:30 PT: 3 h after 148's Arabic TikTok (00:30 PT) (on hold, see above)
+  title: "كيف تسجل كاميرا السيارة وما تخلص مساحتها؟ 🚗"
+  text: |
+    كاميرا السيارة تسجل كل رحلتك وما تخلص مساحتها! 🚗
+    الكرت الصغير يشيل حوالي أربع ساعات، فالكاميرا تسجل مقاطع قصيرة، ولما يمتلي الكرت تسجل فوق أقدم مقطع. وعشان ما تمسح حادث، فيها حساس حركة: إذا وقفت السيارة بقوة يقفل المقطع وما أحد يسجل فوقه. ولما توقف السيارة وتنقطع الكهرباء، بطارية صغيرة أو مكثف يخزن شوي طاقة يحفظ آخر مقطع. ووضع الوقوف ينتظر، وما يسجل إلا لما يحس بضربة أو يشوف حركة. وفي ألفين وثلاثة عشر، أغلب فيديوهات نيزك فوق روسيا كانت من هذي الكاميرات.
+    منشن اللي يركن بالمحاولة الرابعة 👇
+  next: "الشامبو 🧴"
+  seo: "كيف لا تنتهي مساحة كاميرا السيارة؟ تحمل بطاقة الذاكرة الصغيرة نحو أربع ساعات فقط من التسجيل، لذلك تسجل الكاميرا مقاطع قصيرة، وعندما تمتلئ البطاقة تسجل فوق أقدم مقطع. ولكي لا تمسح حادثًا، يشعر حساس حركة داخلها بتوقف السيارة بقوة فيقفل ذلك المقطع، فلا يسجل أحد فوقه. وعندما تتوقف السيارة وينقطع التيار، تحفظ بطارية صغيرة أو مكثف يخزّن قليلًا من الطاقة آخر مقطع. أما وضع الوقوف فينتظر، ولا يسجل إلا عندما يحس بضربة أو يرى حركة. وفي عام ٢٠١٣ جاءت أغلب مقاطع نيزك مدينة تشيليابينسك الروسية من كاميرات السيارات."
+  tags:
+    tiktok: "#كاميرا_السيارة #سيارات #هندسة #معلومات #تقنية"
+    instagram: "#كاميرا_السيارة #سيارات #هندسة #معلومات #تقنية"
+    youtube: "#كاميرا_السيارة #سيارات #هندسة"

@@ -1,0 +1,40 @@
+episode: 148
+date: 2026-12-06
+video:
+  en: media/ep148-tapexray-en.mp4
+  ar: media/ep148-tapexray-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-06T14:00:00Z"    # 06:00 PT Sun Dec 6, after 147 (147's line 10 promises it; Saturday's six slots are full)
+  title: "Why Does Sticky Tape Make X-Rays When You Peel It? 🩻"
+  text: |
+    Peel a roll of sticky tape in a vacuum and it flashes X-rays. 🩻
+    Tape is just plastic and glue, so how? When you peel it, electrons, tiny bits of electricity, jump from the roll to the sticky side and give off X-rays. The tape sticks, then slips, again and again, and each slip sends a burst of electrons across, so the light comes in flashes. Each flash lasts about a billionth of a second, and scientists have used them to take an X-ray picture of a finger. It only works in a vacuum, a chamber with the air pumped out. At your desk, it makes no X-rays. It only hides the end of the roll.
+    Tag the friend who can never find the end of the tape 👇
+  next: "a dash cam 🚗"
+  seo: "Does sticky tape make X-rays? Yes, when you peel it in a vacuum. Sticky tape is just plastic and glue, but when you peel it, electrons jump from the roll to the sticky side and give off X-rays. The tape sticks, then slips, again and again, and each slip sends a burst of electrons across, so the X-rays come in flashes. Each flash lasts about a billionth of a second. In 2008 researchers used the flashes to take an X-ray picture of a finger. It only works with the air pumped out of a chamber, because in normal air there are no X-rays. The first clear tape came in 1930, from Richard Drew."
+  tags:
+    tiktok: "#stickytape #xrays #physics #science #learnontiktok"
+    instagram: "#stickytape #xrays #physics #science #engineering"
+    youtube: "#stickytape #xrays #physics"
+ar:
+  at:
+    default: "2026-12-06T08:00:00Z"    # Instagram 00:00 PT Sun Dec 6 = 11:00 Riyadh, after 147's (15:00 PT Sat; on hold, see above)
+    tiktok: "2026-12-06T08:30:00Z"     # 00:30 PT: 9.5 h after 147's Arabic TikTok (18:30 PT Sat) (on hold, see above)
+  title: "كيف يطلع الشريط اللاصق أشعة إكس؟ 🩻"
+  text: |
+    الشريط اللاصق يطلع أشعة إكس لما تقشره في مكان ما فيه هوا! 🩻
+    الشريط مجرد بلاستيك وصمغ، فكيف يطلع أشعة؟ لما تقشره، الإلكترونات، وهي حبيبات كهرباء صغيرة، تقفز من الرول للجهة اللاصقة وتطلع أشعة إكس. والشريط يلتصق وينزلق مرة بعد مرة، وكل انزلاق يرسل دفعة إلكترونات، عشان كذا الضوء يطلع ومضات. وكل ومضة جزء من مليار من الثانية، وكانت قوية تكفي عشان العلماء يصوّرون بها إصبع. وما يصير هذا إلا في غرفة طلعوا منها الهوا. وعلى مكتبك ما يطلع أشعة، بس يخبي طرف الرول.
+    منشن اللي ما يلقى طرف الشريط أبدًا 👇
+  next: "كاميرا السيارة 🚗"
+  seo: "هل يُنتج الشريط اللاصق أشعة إكس؟ نعم، عندما يُقشَّر في الفراغ. الشريط اللاصق مجرد بلاستيك وصمغ، لكن عند تقشيره تقفز الإلكترونات من الرول إلى الجهة اللاصقة وتُطلق أشعة إكس. يلتصق الشريط ثم ينزلق مرة بعد مرة، وكل انزلاق يرسل دفعة من الإلكترونات، فتظهر الأشعة على شكل ومضات. تستمر كل ومضة نحو جزء من مليار من الثانية. وفي عام ٢٠٠٨ استخدم باحثون هذه الومضات لالتقاط صورة أشعة لإصبع. ولا يحدث ذلك إلا داخل غرفة فُرّغ منها الهواء، لأن الهواء العادي لا تظهر فيه أشعة إكس. وقد ظهر أول شريط شفاف عام ١٩٣٠ على يد ريتشارد درو."
+  tags:
+    tiktok: "#أشعة_إكس #فيزياء #علوم #معلومات #تقنية"
+    instagram: "#أشعة_إكس #فيزياء #علوم #معلومات #تقنية"
+    youtube: "#أشعة_إكس #فيزياء #علوم"
