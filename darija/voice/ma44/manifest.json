@@ -15,11 +15,10 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 36,
+ "requested_characters": 20,
  "recorded_this_run": [
-  "tw",
-  "w6",
-  "Tsl"
+  "p03t",
+  "p05t"
  ],
  "notes": [],
  "lines": [
@@ -54,10 +53,10 @@
    "id": "p03t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "واش حلو؟",
-   "characters": 8,
+   "text": "واش سخون؟",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.28
   },
   {
    "id": "p04t",
@@ -72,10 +71,10 @@
    "id": "p05t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "بنينة بزاف!",
+   "text": "عجبني بزاف!",
    "characters": 11,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.6
   },
   {
    "id": "tw",

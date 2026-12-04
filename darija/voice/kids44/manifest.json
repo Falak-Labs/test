@@ -15,10 +15,10 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 24,
+ "requested_characters": 20,
  "recorded_this_run": [
-  "Asl",
-  "Lsl"
+  "p03k",
+  "p05k"
  ],
  "notes": [],
  "lines": [
@@ -44,10 +44,10 @@
    "id": "p03k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Is it sweet?",
-   "characters": 12,
+   "text": "Is it hot?",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.36
+   "seconds": 1.04
   },
   {
    "id": "p04k",
@@ -62,10 +62,10 @@
    "id": "p05k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Delicious!",
+   "text": "I love it!",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.44
+   "seconds": 1.52
   },
   {
    "id": "w5",

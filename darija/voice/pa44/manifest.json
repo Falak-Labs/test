@@ -15,11 +15,10 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 36,
+ "requested_characters": 19,
  "recorded_this_run": [
-  "tw",
-  "w6",
-  "Tsl"
+  "p03t",
+  "p05t"
  ],
  "notes": [],
  "lines": [
@@ -54,10 +53,10 @@
    "id": "p03t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "هاد حلو؟",
-   "characters": 8,
+   "text": "هاد ساخن؟",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.36
   },
   {
    "id": "p04t",
@@ -72,10 +71,10 @@
    "id": "p05t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "طعمة كتير!",
+   "text": "بحبو كتير!",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.6
+   "seconds": 1.36
   },
   {
    "id": "tw",
