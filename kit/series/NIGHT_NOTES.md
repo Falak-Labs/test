@@ -4417,3 +4417,141 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   ci], dispatch nothing, say so first in the owner message; its slots are Sunday Dec 6 PT's first three (see DATES above). (4)
   When English requests are back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past
   `at:` into now + 2 min, so several posts would go out together and the `next:` chain would be out of order).
+
+## Dec 4 2026 (midday run, 11:23 PT): 148 sticky tape that flashes X-rays, 149 the dash cam, 150 shampoo and oil (STYLE v4, Saudi-dialect Arabic; post Sun Dec 6 PT morning)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 148-150 cannot go on
+  Buffer (the same wall as 131-147); nothing was dispatched to Buffer (no status, no metrics, no post run) and the post files
+  went up with [skip ci].**
+- TODAY Fri Dec 4 PT (`TZ=America/Los_Angeles date`; the run began 11:24 PT = 19:24Z), TOMORROW Sat Dec 5 PT is full (142-147: the
+  midday run of Dec 3 took the first three slots, the evening run the last three), so 148-150 take Sunday Dec 6 PT's first three:
+  EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 6), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec
+  6), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z Dec 6; 9.5 h after 147's 18:30 PT Sat, then 3 h apart). Every at:
+  turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across posts/*.yml (no clash
+  within 20 minutes). YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the evening run of Dec 4, builds 151-153; 150's line 10 promises 151, the bicycle chain): Sunday Dec 6 PT's last
+  three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 6 / 00:00Z / 02:30Z Dec 7), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z
+  / 23:00Z Dec 6), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z Dec 6 / 02:30Z Dec 7; 6 h after 150's 06:30 PT, then 3 h
+  apart). After that Monday Dec 7 PT is empty again (the midday run of Dec 5 would take its first three). Verify every one with
+  `TZ=America/Los_Angeles date -d` before writing it.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads). By the
+  state files (last written Dec 1 21:39Z) only 130's English Instagram + TikTok was ever on Buffer of 130-147; not re-read from
+  Buffer. Entry in claude/build-it-performance.md (no new numbers).
+- LINEUP (a2b9248a, pushed first): 148-150 taken; 158 the car differential, 159 aerogel, 160 the water-pushing spray can appended
+  from higgsfield/ideas.md; ten entries ahead (151-160: 151 the bicycle chain, 152 the day-night mirror, 153 polarized sunglasses,
+  154 freezer burn, 155 the plasma ball, 156 the soap bubble, 157 the stud finder, 158-160 as above).
+- Scripts (905a3bb9): EN 202 / 203 / 202 words, AR 137 / 138 / 138 (white Saudi dialect; 138 is the top of the 122-138 range);
+  check_plain OK; check_hook passes. Facts (from the researched entries in higgsfield/ideas.md): 148 sticky tape (Nature 455, 2008:
+  peeling tape in a vacuum gives nanosecond X-ray flashes that follow the stick-slip of the peel, strong enough to X-ray a finger;
+  electrons jump from the roll to the sticky side; in normal air no X-rays; "about a billionth of a second"; the first clear tape
+  1930, Richard Drew; the English line 14 says at your desk it makes no X-rays and only hides the end of the roll); 149 the dash
+  cam (loop recording: short clips, the card full, it records over the oldest; a motion sensor (G-sensor) feels a hard stop and
+  locks that clip; a small battery or a capacitor saves the last clip when the power goes off; parking mode waits for a bump or
+  movement; "about four hours" on a small card; in 2013 most videos of the meteor over a Russian city (Chelyabinsk) came from dash
+  cams); 150 shampoo (oil and water do not mix; a molecule with two ends, one loves water and one loves oil; the oil-loving ends
+  grab the oil and the molecules form tiny balls, micelles, oil inside and water-loving ends outside; the rinse carries the balls
+  away; foam is not the cleaning, it only helps spread the shampoo; hair is a little acidic, about 5 where plain water is 7, and
+  shampoo is made that way too; no claim about any brand, ingredient or hair type).
+- Voices (one voice run per kit at 19:43Z Dec 4, first takes kept; voice lengths, the video is 3.1 s longer): tapexray EN 70.30 s /
+  AR 71.92, dashcam EN 68.92 / AR 70.06, shampoo EN 70.80 / AR 70.45; ElevenLabs characters asked: EN 1,051 + 1,039 + 1,052, AR
+  764 + 776 + 784 (3,142 + 2,324); nothing was sped up. Whisper small on the English voices: tapexray 0/210, dashcam 3/203 ("a" for
+  "the", "dash cam" as "dashcam"), shampoo 4/204 ("here is", "five", "seven" written as "here's", "5", "7"): number formats and
+  small mishearings only; check_ar_voice: no weak lines in any of the three.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean (145-151 frames each, the slowest frame
+  0.58-0.66 s), save/restore balanced in both languages (tapexray 294 / 301 frames, dashcam 289 / 293, shampoo 296 / 295),
+  check_arabic_font 0 in all three (the new tool of the Dec 3 evening run: no Arabic through the Latin text path; the stat cards'
+  big values are digits or short Latin: EN "1 NS", "FIRST", "1930" / "2013", "1", "MOST" / "5", "7", "5"; AR "1 NS", "1", "1930" /
+  "2013", "1", "CAM" / "5", "7", "5"), covers inside the grid crop;
+  EN "STICKY TAPE", "DASH CAM", "SHAMPOO"; AR "شريط لاصق", "كاميرا السيارة", "شامبو"; durations EN 73.40 / 72.02 / 73.90 s, AR 75.02
+  / 73.16 / 73.55 s before the mix):
+  - tapexray.py (chamber, peel, eye, finger, desk, time; 786 lines; a made-up roll, no brand, no faces, no dose, nothing about a risk
+    at home): chamber: the roll in a glass jar flashes as the air is pumped out (hook; fix4: the same jar with the air gone, the
+    flashes appear; cta; the closer for the cover); peel: clear plastic and sticky glue (break1), electrons jump across the gap from
+    the roll to the sticky side (fix1), a steady pull should glow steadily (break2), stick, slip, stick, slip and a burst of
+    electrons each time (fix2), the reveal; eye: a flash is gone before a blink (break3); finger: the X-ray picture of a finger
+    (fix3); desk: peeling in normal air makes nothing (break4), the end of the roll hides (tag); time: one flash is a billionth of
+    a second, the first clear tape, 1930 (stat).
+  - dashcam.py (dash, card, lock, power, park, meteor; 797 lines; a made-up cartoon cam and car, no brand, no faces, no real crash
+    shown): dash: the view through the windshield, the cam records (hook, cta, the closer); card: a small card and its bar fill
+    (break1), six clips in a row where the newest writes over the oldest (fix1), the same row with one clip locked and skipped
+    (reveal); lock: a crash clip about to be written over (break2), the car stops hard and the sensor locks the clip (fix2); power:
+    the car's power goes off (break3), a battery or a capacitor saves the last clip (fix3); park: hours of an empty street (break4),
+    the cam waits and wakes on a bump or a person walking by (fix4, tag); meteor: 2013, one meteor, most videos from dash cams
+    (stat).
+  - shampoo.py (hair, mix, mol, grab, rinse, foam, ph, bottle; about 950 lines; a made-up bottle, no brand, no faces, a hair
+    strand drawn as a thick curved line): hair: a strand with oil blobs, rinse drops, a clock, the oil stays (hook); mix: oil in a
+    glass of water breaks into drops and joins again (break1); mol: a molecule with a water-loving head and an oil-loving tail, drops
+    run to the head and blobs to the tail (fix1; the reveal); grab: twelve loose molecules (break2), they gather around an oil ball
+    with the tails in and the heads out and lift it (fix2); rinse: three balls sit in the hair (break3), the heads glow and the
+    rinse carries the balls away (fix3); foam: a mound of bubbles (break4), the "!" and a foam-is-not-cleaning row, then the foam
+    spreads the shampoo (fix4); ph: a 0-14 bar with the hair and plain water above and the bottle below (stat 5 / 7 / 5, ACID /
+    BASE); bottle: a bobbing bottle with a short foam stream and the tag cards RINSE / LATHER (cta, closer, tag).
+  - Lessons: (1) `v2_check.py ... nostills=0` STILL SKIPS THE STILLS: every option value is a truthy string, so leave `nostills`
+    out when the stills are wanted. (2) A "?" mark must stay away from the alert badge at (950, 520) (radius about 56): shampoo's
+    mix, rinse and foam "?" first sat under it and moved to (925, 800), (860, 720) and (800, 700). (3) A beat whose picture starts
+    on the spoken word can be EMPTY for a second after the cut: pop the picture in at `s("fixN") + 0.05`, and time what arrives (the
+    drops, the blobs) to the spoken word (`T["water"]`, `T["oil"]`), not to the cut. (4) A foam stream or a tag card that reaches
+    the chip row or the follow pill is a defect even if the sweeps are clean: shorten it and keep cards inside x 90-990. (5)
+    `clamp` as a local name shadowed the helper in tapexray's chamber set; do not reuse helper names for local variables. (6) The
+    Arabic stat-card lesson of the Dec 3 evening run held: digits or short Latin only in the big value, and check_arabic_font was
+    run before the push. (7) Writing a 950-line scene in chunks (the first with Write, the rest with `cat >> file <<'PYEOF'`, an
+    `ast.parse` after each) worked again; the data constants (strand points, seeded RNG blobs, foam bubbles) belong at the top so
+    every set can read them. (8) A FRAME CUT FROM THE
+    FINISHED VIDEO IN THE LAST 0.12 s BEFORE A BEAT'S CUT LANDS IN THE WHIP PAN: the picture has slid down about 300 px, the
+    caption sits over it and the background shows vertical streaks. Shampoo's stat frame at 64.9 s looked like a layout defect
+    (the caption "WAY TOO" over the pH bar) and was only the whip; cut the stat frames at s3 + 0.25 s (before the cut at
+    s("closer") - 0.12), not at the end of the beat. (9) A two-line English cover title (STICKY / TAPE) lifts "CONGRATS, YOU JUST
+    BUILT" by about 150 px against the one-line Arabic title, so it can meet the picture's lower edge: check the English covers of
+    long names in a crop of y 1040-1700 and leave room under the closer picture (about 60 px) when the title is two words of
+    six letters or more.
+- Produce: ONE run, no re-render: run 47419918365 (`only=ep148-tapexray,ep149-dashcam,ep150-shampoo`, langs en,ar,
+  dispatched 20:34:14Z on a24c81bf): plan 20:34-20:38Z (the checkout alone took 4 minutes), then the three make jobs side by side
+  from 20:38:21Z (checkout 3 min, the apt and Python-package steps about 2 min, the cache and models steps, "Make the videos"
+  from 20:43:40Z for tapexray and dashcam and 20:44:56Z for shampoo): video done in 390 s EN / 395 s AR (tapexray), 301 / 305
+  (dashcam), 306 / 301 (shampoo); the make jobs ended 20:54:36Z (dashcam), 20:55:56Z (shampoo), 20:57:44Z (tapexray); collect
+  d9c76bd7 at 21:00:58Z; 26.7 minutes from dispatch to collect, no hang. Results (all inside the gates: English 61-78.5 s, Arabic
+  60.5-80 s): tapexray EN 73.40 s / AR 75.03, dashcam EN 72.00 / AR 73.17, shampoo EN 73.90 / AR 73.57; all -14.0 LUFS, peaks
+  -1.8 / -1.8, -2.0 / -1.9 and -2.2 / -2.2 dBFS, `issues: []`, covers true; 12.4 / 12.6, 10.6 / 10.3, 12.1 / 11.7 MB. Whisper
+  small on the English mixes (report.json `mix_word_errors`): tapexray 1/210 (line 4 "pull" heard as "pole"), dashcam 1/203
+  (line 11, "a sensor" said as "the sensor"), shampoo 3/204 ("here is" / "5" / "7" as "here's", "five", "seven"): small
+  mishearings and number formats. QA sheets and all six covers looked at in both languages (the right picture under every beat,
+  no overlaps); the Arabic stat cards checked in frames cut from the finished videos across the stat beat (1 NS / 1 / 1930, CAM
+  / 1 / 2013, 5 / 7 / 5, each with its Arabic label: no empty boxes). One cosmetic point, accepted: on the ENGLISH cover of 148
+  the title wraps to two lines ("STICKY" / "TAPE"), so "CONGRATS, YOU JUST BUILT" sits a few pixels (under 20) over the lower edge
+  of the jar's gauge box; it reads fine and stays inside the grid crop (the Arabic cover has one line and no overlap).
+- Pages: retired 130 (media/ep130-halo-{en,ar}.mp4; both Studio uploads are in youtube/ledger.json and its English slot
+  passed Dec 3 14:00Z) in the scenes commit a24c81bf with [skip ci] (a commit touching media/ starts a posting run): media/ is
+  1,351,733,527 bytes (1.35 GB, 65 files) with 148-150 (1,304,668,638 bytes with 145-147). THE PAGES RUNS OF THE PRODUCE COMMIT
+  d9c76bd7 (21:01:08Z) WERE CANCELLED by the Higgsfield runner's run 254, which pushed three times in six minutes (820dc938 at
+  21:03:23Z, ae7e413f at 21:08:16Z, 6dca5f1b at 21:09:07Z; the runs on 820dc938 and ae7e413f were cancelled at 21:08:45Z and
+  21:09:19Z); the run on 6dca5f1b (47425752834, 21:09:14Z-21:24:42Z, no other push meanwhile) succeeded and contains d9c76bd7, so
+  the site carries all three. THE PAGES RUN TOOK 15.5 MINUTES (the build 8 min, most of it the checkout; the deploy 7) against 7
+  minutes for the run on a24c81bf at 20:34Z: with media/ at 1.35 GB a clean window is long and the deploy step runs close to a
+  10-minute limit; if a deploy ever fails on a timeout, re-run its failed jobs and keep media/ from growing (retire a build only by
+  the rule below). Next retirement: none. Builds 131-150 must STAY in media/ until their English Instagram + TikTok are posted (by
+  hand or after Dec 10), because post.py waits for the file; media/ keeps growing (about 70 MB for each run's three builds).
+- Posts (b753ec5e, pushed 21:24:5xZ WITH [skip ci], after the Pages run on 6dca5f1b (it contains the produce commit
+  d9c76bd7) had succeeded at 21:24:42Z; state/buffer-quota.json read first: English 2, Arabic 0, seen Dec 1 21:39Z, resets Dec
+  10 06:32:59Z / 08:15:09Z): posts/ep148-tapexray.yml, ep149-dashcam.yml, ep150-shampoo.yml, each `date: 2026-12-06`,
+  `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`, `studio: 1`; EN at 14:00Z / 16:30Z / 19:00Z Dec 6, AR at.default
+  08:00Z / 11:00Z / 14:00Z Dec 6, at.tiktok 08:30Z / 11:30Z / 14:30Z Dec 6 (each turned back into PT with
+  `TZ=America/Los_Angeles date -d` and scanned against posts/*.yml in every lane: no clash within 20 minutes); titles "Why Does
+  Sticky Tape Make X-Rays When You Peel It? 🩻", "How Does a Dash Cam Never Run Out of Space? 🚗", "How Does Shampoo Get the Oil Out
+  of Your Hair? 🧴"; `next:` a dash cam 🚗 -> shampoo 🧴 -> a bicycle chain 🚲 (151). Captions: all 18 (3 platforms x 2 languages x
+  3 builds) went through post.py's own `caption_for` and `check_post` (4-5 hashtags, 554-1,460 characters, no problem); import
+  scripts/post.py with `python3 -I` (sys.path to scripts/) and call them yourself, because `post.py --preview` skips held targets.
+  The English SEO texts carry no "Facts as given by ..." line (136-147 have none either).
+  RESULT: no posting run started (the push carried [skip ci]: the Actions list shows only the Pages run on b753ec5e, and a Tools
+  run on 6dca5f1b that another chat started at 21:22:30Z) and no state/ep148-150.json exists, so the English Instagram + TikTok of
+  148-150 are NOT on Buffer, like 131-147; Arabic Instagram + TikTok and every YouTube target stay on hold (`studio: 1`: the
+  main chat uploads 148-150 in Studio); English 2 / Arabic 0 unchanged (nothing read, nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-150 (nor 151 on, nor the show's sm11-sm13) before Dec
+  10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/ and
+  posts/); he is told first in the message. (2) 131-150 do NOT have en.instagram / en.tiktok on hold, so post.py would try them on
+  any posting run: with 2 requests left a run only spends them on channel reads, and once a queue place is free it would try 131,
+  get "allowance used up" and count one of its 3 tries. If a posting run is expected before Dec 10, put en.instagram and
+  en.tiktok of 131-150 on hold first. (3) THE EVENING RUN OF DEC 4 (151-153) finds English at 2 as well: push its posts with
+  [skip ci], dispatch nothing, say so first in the owner message; its slots are Sunday Dec 6 PT's last three (see DATES above). (4)
+  When English requests are back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past
+  `at:` into now + 2 min, so several posts would go out together and the `next:` chain would be out of order).
