@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-04T15:15:21+00:00
+# Yallah Say Buffer channels, checked 2026-12-04T22:44:09+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -112,10 +112,10 @@
 - naddaha-p2-en en.tiktok: sent, sent 2026-11-26T21:05:17.488Z, https://www.tiktok.com/@thedarktoldme/video/7712588756594756878
 - naddaha-p3-en en.instagram: sent, sent 2026-11-27T00:05:01.253Z, https://www.instagram.com/reel/DgOWXmPhtwa/
 - naddaha-p3-en en.tiktok: sent, sent 2026-11-27T00:06:11.373Z, https://www.tiktok.com/@thedarktoldme/video/7712635350690057485
-- qasimi-p1-en en.instagram: scheduled, due 2026-12-04T17:02:41.000Z
-- qasimi-p1-en en.tiktok: scheduled, due 2026-12-04T17:02:48.000Z
-- qasimi-p2-en en.instagram: scheduled, due 2026-12-04T21:01:40.000Z
-- qasimi-p2-en en.tiktok: scheduled, due 2026-12-04T21:00:35.000Z
+- qasimi-p1-en en.instagram: sent, sent 2026-12-04T17:16:44.213Z, https://www.instagram.com/reel/DgiN3EJuNVr/
+- qasimi-p1-en en.tiktok: sent, sent 2026-12-04T17:11:54.244Z, https://tiktok.com/@thedarktoldme/video/7715497527839182093
+- qasimi-p2-en en.instagram: sent, sent 2026-12-04T21:06:37.449Z, https://www.instagram.com/reel/DgioTZNy43z/
+- qasimi-p2-en en.tiktok: sent, sent 2026-12-04T21:05:08.240Z, https://tiktok.com/@thedarktoldme/video/7715557637294771469
 - qasimi-p3-en en.instagram: scheduled, due 2026-12-05T00:02:39.000Z
 - qasimi-p3-en en.tiktok: scheduled, due 2026-12-05T00:02:53.000Z
 - queenmary-p1-en en.instagram: sent, sent 2026-12-01T17:16:06.966Z, https://www.instagram.com/reel/Dgafe5jB8Cw/
@@ -133,6 +133,10 @@
 - sp01-en-tt en.tiktok: sent, sent 2026-11-23T10:19:29.609Z, https://www.tiktok.com/@thedarktoldme/video/7711309086272376078
 - sp01-en-yt en.youtube: sent, sent 2026-12-01T21:03:52.853Z, https://www.youtube.com/shorts/BuEYsQxKgRQ
 - sp01-en en.instagram: sent, sent 2026-11-23T03:23:40.782Z, https://www.instagram.com/reel/DgEZyyZKnt3/
+- winchester-p1-en en.instagram: scheduled, due 2026-12-06T17:02:57.000Z
+- winchester-p1-en en.tiktok: scheduled, due 2026-12-06T17:00:21.000Z
+- winchester-p2-en en.instagram: scheduled, due 2026-12-06T21:02:15.000Z
+- winchester-p2-en en.tiktok: scheduled, due 2026-12-06T21:02:47.000Z
 - ar: Buffer sees instagram (thedarktoldmear), youtube (The Dark Told Me AR), tiktok (thedarktoldmear)
 - ar.youtube: will post to The Dark Told Me AR
 - ar.instagram: will post to thedarktoldmear
@@ -248,10 +252,10 @@
 - naddaha-p3-ar ar.tiktok: sent, sent 2026-11-26T20:07:06.114Z, https://www.tiktok.com/@thedarktoldmear/video/7712573751002402062
 - qasimi-p1-ar ar.instagram: sent, sent 2026-12-04T15:12:21.703Z, https://www.instagram.com/reel/Dgh_vnysxNq/
 - qasimi-p1-ar ar.tiktok: sent, sent 2026-12-04T15:10:18.030Z, https://tiktok.com/@thedarktoldmear/video/7715466086795267341
-- qasimi-p2-ar ar.instagram: scheduled, due 2026-12-04T17:30:46.000Z
-- qasimi-p2-ar ar.tiktok: scheduled, due 2026-12-04T17:32:18.000Z
-- qasimi-p3-ar ar.instagram: scheduled, due 2026-12-04T20:01:13.000Z
-- qasimi-p3-ar ar.tiktok: scheduled, due 2026-12-04T20:02:29.000Z
+- qasimi-p2-ar ar.instagram: sent, sent 2026-12-04T17:36:23.855Z, https://www.instagram.com/reel/DgiQO6nBVW_/
+- qasimi-p2-ar ar.tiktok: sent, sent 2026-12-04T17:34:28.556Z, https://tiktok.com/@thedarktoldmear/video/7715503365345643789
+- qasimi-p3-ar ar.instagram: sent, sent 2026-12-04T20:07:38.033Z, https://www.instagram.com/reel/Dgihj5EBGW_/
+- qasimi-p3-ar ar.tiktok: sent, sent 2026-12-04T20:05:54.457Z, https://tiktok.com/@thedarktoldmear/video/7715542392367009038
 - queenmary-p1-ar ar.instagram: sent, sent 2026-12-01T15:11:39.229Z, https://www.instagram.com/reel/DgaRR0MPg-p/
 - queenmary-p1-ar ar.tiktok: sent, sent 2026-12-01T15:09:53.924Z, https://www.tiktok.com/@thedarktoldmear/video/7714352864788778253
 - queenmary-p2-ar ar.instagram: sent, sent 2026-12-01T17:36:38.286Z, https://www.instagram.com/reel/Dgah2yhh_77/
@@ -269,3 +273,7 @@
 - sp01-ar ar.tiktok: sent, sent 2026-11-22T23:08:14.371Z, https://www.tiktok.com/@thedarktoldmear/video/7711136092736490765
 - winchester-p1-ar ar.instagram: scheduled, due 2026-12-06T15:00:53.000Z
 - winchester-p1-ar ar.tiktok: scheduled, due 2026-12-06T15:01:48.000Z
+- winchester-p2-ar ar.instagram: scheduled, due 2026-12-06T17:30:59.000Z
+- winchester-p2-ar ar.tiktok: scheduled, due 2026-12-06T17:30:20.000Z
+- winchester-p3-ar ar.instagram: scheduled, due 2026-12-06T20:01:14.000Z
+- winchester-p3-ar ar.tiktok: scheduled, due 2026-12-06T20:00:25.000Z
