@@ -1,0 +1,7 @@
+shampoo_ar_sa: 73.55s, 2207 frames
+cover out/shampoo_ar_sa/cover.png: ['شامبو'] (frame 0 of the video)
+video done in 301s
+audio done
+final out/shampoo_ar_sa/shampoo_ar_sa_final.mp4
+QA  duration 73.57s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2207
+QA sheet out/shampoo_ar_sa/qa_sheet.png
