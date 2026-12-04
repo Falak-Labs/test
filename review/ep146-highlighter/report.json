@@ -1,0 +1,232 @@
+{
+ "slug": "ep146-highlighter",
+ "kit": "highlighter",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A highlighter has no battery but its yellow ink still seems to glow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Plain yellow ink would cover your words. So where does the glow come from?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a highlighter uses see-through ink, and your words still show through the yellow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But see-through ink looks pale. What makes it look so bright?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "A dye in the ink soaks up light you cannot see and gives it back as yellow. So the stripe sends out yellow light of its own.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But it does not glow in a dark room. The glow stops the moment the light stops.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So under a black light, which sends out light you cannot see, the ink glows hard.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But why is yellow the most common color?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Yellow is the best color for photocopies, because it leaves no shadow on the copy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a bathroom scale.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A highlighter glows because its ink soaks up light you cannot see, and gives back yellow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The first highlighter came out in 1963, and yellow is still the most common color.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a highlighter yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And if you highlight the whole page, nothing stands out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.17,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/196",
+   "mix_lines_off": [
+    "L11 1 diff  | The highlighter glows because its ink soaks up light you cannot see and gives back yellow."
+   ],
+   "size_mb": 10.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "القلم الفسفوري ما فيه بطارية ومع كذا حبره يلمع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الحبر الأصفر العادي يغطي كلامك. طيب، من وين يجي اللمعان؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فحبره شفاف، وكلامك يبان من تحت الأصفر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الحبر الشفاف باهت. كيف يصير لامع كذا؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيه صبغة داخل الحبر تمتص ضوء ما تشوفه وترجعه لك أصفر. فالخط يطلع ضوء أصفر من نفسه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس ما يلمع في غرفة مظلمة. اللمعان يوقف أول ما يوقف الضوء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فتحت الضوء الأسود، اللي ما تشوفه عينك، يلمع الحبر بقوة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ليش أغلب الأقلام صفراء؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "لأن الأصفر أحسن لون لتصوير الورق، وما يطلع له ظل في النسخة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني ميزان الوزن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "القلم الفسفوري يلمع لأن حبره يمتص ضوء ما تشوفه ويرجعه أصفر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أول قلم فسفوري نزل قبل ثلاث وستين سنة، ولسا الأصفر أكثر لون.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت قلم فسفوري بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وإذا لوّنت الصفحة كلها، ما يبرز شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 68.67,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 9.9,
+   "cover": true
+  }
+ }
+}

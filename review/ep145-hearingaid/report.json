@@ -1,0 +1,233 @@
+{
+ "slug": "ep145-hearingaid",
+ "kit": "hearingaid",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A hearing aid whistles for the same reason a wedding microphone squeals.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Its sound leaks from your ear into its microphone. How do you stop that?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the aid must keep its sound in the ear. A snug fit and a small vent of the right size let less sound out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But ears change and wax builds up. Turning the volume down stops the leak, but then you hear less.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a chip listens for the whistle and takes it out. This began around 1990.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But some people need a loud aid, and a louder aid whistles sooner.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So with the chip, the aid can be louder before the whistle starts.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a loose fit or wax can still bring the whistle back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So check the simple things: wax, a loose fit, a worn tube.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a highlighter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A hearing aid stops its whistle by keeping the sound in, and taking the whistle out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The first electric aid, in 1898, needed a six-volt battery in a rubber case. It was very bulky.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a hearing aid yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And now you know why the wedding DJ keeps the microphone away from the speaker.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.13,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/203",
+   "mix_lines_off": [
+    "L 2 1 diff  | It's sound leaks from your ear into its microphone. How do you stop that?",
+    "L12 1 diff  | The first electric aid in 1898 needed a 6 volt battery in a rubber case. It was very bulky."
+   ],
+   "size_mb": 13.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "جهاز السمع يصفّر لنفس السبب اللي يخلّي مايك العرس يصفّر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "صوته يطلع من أذنك ويرجع لمايكه. طيب، كيف توقفه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فلازم يحبس صوته داخل الأذن. بتركيب مضبوط وفتحة بالحجم الصح، يطلع صوت أقل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الأذن تتغير والشمع يتجمع. وتنزيل الصوت يوقف الصفير، بس تسمع أقل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فشريحة صغيرة تسمع الصفير وتشيله، من حوالي ست وثلاثين سنة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس اللي يحتاج صوت عالي، يصفّر جهازه أسرع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالشريحة تخلّي الجهاز يرفع الصوت أكثر قبل ما يصفّر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الصفير لسا ممكن يرجع، لأن الجهاز يرتخي أو الشمع يسده.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فافحص الأشياء البسيطة: الشمع، والتركيب، والأنبوب لو تلف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني القلم الفسفوري.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الجهاز يوقف صفيره لما يحبس الصوت داخل الأذن، ويشيل الصفير لما يبدأ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "قبل مية وثمان وعشرين سنة، كان أول جهاز سمع كهربائي كبير وثقيل. بطاريته ست فولت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت جهاز السمع بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا يبعدون مايك العرس عن السماعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.83,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.1,
+   "cover": true
+  }
+ }
+}
