@@ -1,0 +1,170 @@
+{
+ "title": "People",
+ "slow_take": true,
+ "word": {
+  "full": "Foreign",
+  "parts": [
+   "For",
+   "eign"
+  ],
+  "say": [
+   "FOR",
+   "in"
+  ],
+  "tts": [
+   "For",
+   "in"
+  ],
+  "slow": "For... in.",
+  "mean": "أجنبي",
+  "ar": {
+   "ma": "فورين",
+   "pa": "فورين"
+  }
+ },
+ "en": [
+  [
+   "I'm new here.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Do you speak English?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Can you speak slowly?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Nice to meet you!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Foreign",
+  "mark": [
+   5,
+   6
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Foreign fiha G, walakin ma kaytsm3ch! Chkoun sraqha? Bqa 7ta l-akhir!",
+    "Foreign فيها G، ولكن ما كيتسمعش! شكون سرقها؟ بقا حتى للآخر!",
+    "Foreign has a G, but it is never heard! Who stole it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "أجنبي",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Jdid hna.",
+    "جديد هنا."
+   ],
+   [
+    "Wach kat7der inglizia?",
+    "واش كتهدر إنجليزية؟"
+   ],
+   [
+    "T9dar t7der bchwiya?",
+    "تقدر تهدر بشوية؟"
+   ],
+   [
+    "Tcharafna!",
+    "تشرفنا!"
+   ],
+   [
+    "Nchoufk 9rib!",
+    "نشوفك قريب!"
+   ]
+  ],
+  "ph5": [
+   "See you soon!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "She speaks a foreign language.",
+   "hot": [
+    3
+   ],
+   "dz": "Kat7der foreign language.",
+   "ar": "كتهدر فورين لانغويج."
+  },
+  "ah": [
+   "فور",
+   "ين"
+  ],
+  "mean": "أجنبي",
+  "hookq": "فين G؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Foreign fiha G, bas ma btinsama3! Meen sarqha? Dallak la-akher!",
+    "Foreign فيها G، بس ما بتنسمع! مين سرقها؟ ضلك للآخر!",
+    "Foreign has a G, but it is never heard! Who stole it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "أجنبي",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ana jdeed hon.",
+    "أنا جديد هون."
+   ],
+   [
+    "Btihki inglizi?",
+    "بتحكي إنجليزي؟"
+   ],
+   [
+    "Btiqdar tihki bel-mahel?",
+    "بتقدر تحكي بالمهل؟"
+   ],
+   [
+    "Tasharrafna!",
+    "تشرفنا!"
+   ],
+   [
+    "Bashufak qareeb!",
+    "بشوفك قريب!"
+   ]
+  ],
+  "ph5": [
+   "See you soon!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "She speaks a foreign language.",
+   "hot": [
+    3
+   ],
+   "dz": "Bt7ki foreign language.",
+   "ar": "بتحكي فورين لانغويج."
+  },
+  "ah": [
+   "فور",
+   "ين"
+  ],
+  "mean": "أجنبي",
+  "hookq": "وين G؟",
+  "stay": "ضلك للآخر!"
+ }
+}

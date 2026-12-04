@@ -1,0 +1,12 @@
+# Yallah Say, episode 44 (ma): five phrases, quiz, hard word (Biscuit) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Biscuit فيها 7 حروف ولكن كتنطق ب 6 غير! أي واحد سكت؟ بقا حتى للآخر!
+T | p01t | واش عندك أتاي؟
+T | p02t | كاس أتاي، عافاك.
+T | p03t | واش حلو؟
+T | p04t | بغيت واحد آخر!
+T | p05t | بنينة بزاف!
+T | tw | Biscuit.
+T | w6 | Good job! Biscuit!
+T | v2 | كناكل بسكيت مع أتاي.
+T | Tsl | Bis... kit.

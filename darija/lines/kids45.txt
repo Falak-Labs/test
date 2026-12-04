@@ -1,0 +1,12 @@
+# Yallah Say, episode 45: the pupils' English lines that both dialects share (hard word: Foreign).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I'm new here.
+L | p02k | Do you speak English?
+A | p03k | Can you speak slowly?
+L | p04k | Nice to meet you!
+A | p05k | See you soon!
+A | w5 | Foreign!
+L | v1 | She speaks a foreign language.
+L | Lw | Foreign!
+A | Asl | For... in.
+L | Lsl | For... in.

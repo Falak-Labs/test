@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Biscuit",
+  "parts": [
+   "Bis",
+   "cuit"
+  ],
+  "say": [
+   "BIS",
+   "kit"
+  ],
+  "tts": [
+   "Bis",
+   "kit"
+  ],
+  "slow": "Bis... kit.",
+  "mean": "بسكويت",
+  "ar": {
+   "ma": "بسكيت",
+   "pa": "بسكيت"
+  }
+ },
+ "en": [
+  [
+   "Do you have any tea?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "A cup of tea, please.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Is it sweet?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "I'll have one more!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Biscuit",
+  "mark": [
+   4,
+   5
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Biscuit fiha 7 7rouf walakin kaytnt9 b 6 ghir! Ai wa7d skat? Bqa 7ta l-akhir!",
+    "Biscuit فيها 7 حروف ولكن كتنطق ب 6 غير! أي واحد سكت؟ بقا حتى للآخر!",
+    "Biscuit has 7 letters but is said with only 6! Which one went quiet? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بسكويت",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wach 3ndk atay?",
+    "واش عندك أتاي؟"
+   ],
+   [
+    "Kas atay, 3afak.",
+    "كاس أتاي، عافاك."
+   ],
+   [
+    "Wach 7lou?",
+    "واش حلو؟"
+   ],
+   [
+    "Bghit wa7d akhor!",
+    "بغيت واحد آخر!"
+   ],
+   [
+    "Bnina bzzaf!",
+    "بنينة بزاف!"
+   ]
+  ],
+  "ph5": [
+   "Delicious!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat a biscuit with my tea.",
+   "hot": [
+    3
+   ],
+   "dz": "Kanakol biscuit m3a atay.",
+   "ar": "كناكل بسكيت مع أتاي."
+  },
+  "ah": [
+   "بيس",
+   "كت"
+  ],
+  "mean": "بسكويت",
+  "hookq": "أي حرف سكت؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Biscuit fiha 7 7oruf bas btinlafez b 6 bas! Ayya 7arf sakat? Dallak la-akher!",
+    "Biscuit فيها 7 حروف بس بتنلفظ ب 6 بس! أي حرف سكت؟ ضلك للآخر!",
+    "Biscuit has 7 letters but is said with only 6! Which one went quiet? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بسكويت",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Fi 3indak shay?",
+    "في عندك شاي؟"
+   ],
+   [
+    "Kaset shay, min fadlak.",
+    "كاسة شاي، من فضلك."
+   ],
+   [
+    "Hada helu?",
+    "هاد حلو؟"
+   ],
+   [
+    "Bidi wa7de tanye!",
+    "بدي وحدة تانية!"
+   ],
+   [
+    "Ta3me kteer!",
+    "طعمة كتير!"
+   ]
+  ],
+  "ph5": [
+   "Delicious!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat a biscuit with my tea.",
+   "hot": [
+    3
+   ],
+   "dz": "Bakol biscuit ma3 shay.",
+   "ar": "باكل بسكيت مع شاي."
+  },
+  "ah": [
+   "بيس",
+   "كت"
+  ],
+  "mean": "بسكويت",
+  "hookq": "أي حرف سكت؟",
+  "stay": "ضلك للآخر!"
+ }
+}

@@ -1,0 +1,12 @@
+# Yallah Say, episode 43: the pupils' English lines that both dialects share (hard word: Castle).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Is it open today?
+L | p02k | Two tickets, please.
+A | p03k | Can I take a photo?
+L | p04k | What a beautiful view!
+A | p05k | That was fun!
+A | w5 | Castle!
+L | v1 | We visited the old castle.
+L | Lw | Castle!
+A | Asl | Kas... ul.
+L | Lsl | Kas... ul.

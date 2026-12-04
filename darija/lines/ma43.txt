@@ -1,0 +1,12 @@
+# Yallah Say, episode 43 (ma): five phrases, quiz, hard word (Castle) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Castle فيها T، ولكن ما كتنطقش! فين غابت؟ بقا حتى للآخر!
+T | p01t | واش محلولة اليوم؟
+T | p02t | جوج بطاقات، عافاك.
+T | p03t | نقدر ناخد تصويرة؟
+T | p04t | المنظر زوين بزاف!
+T | p05t | تمتعنا بزاف!
+T | tw | Castle.
+T | w6 | Good job! Castle!
+T | v2 | زرنا القلعة القديمة.
+T | Tsl | Kas... ul.

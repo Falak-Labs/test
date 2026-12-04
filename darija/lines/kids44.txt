@@ -1,0 +1,12 @@
+# Yallah Say, episode 44: the pupils' English lines that both dialects share (hard word: Biscuit).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Do you have any tea?
+L | p02k | A cup of tea, please.
+A | p03k | Is it sweet?
+L | p04k | I'll have one more!
+A | p05k | Delicious!
+A | w5 | Biscuit!
+L | v1 | I eat a biscuit with my tea.
+L | Lw | Biscuit!
+A | Asl | Bis... kit.
+L | Lsl | Bis... kit.

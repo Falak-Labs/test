@@ -1,0 +1,170 @@
+{
+ "title": "Travel",
+ "slow_take": true,
+ "word": {
+  "full": "Castle",
+  "parts": [
+   "Cas",
+   "tle"
+  ],
+  "say": [
+   "KAS",
+   "ul"
+  ],
+  "tts": [
+   "Kas",
+   "ul"
+  ],
+  "slow": "Kas... ul.",
+  "mean": "قلعة",
+  "ar": {
+   "ma": "كاسل",
+   "pa": "كاسل"
+  }
+ },
+ "en": [
+  [
+   "Is it open today?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Two tickets, please.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Can I take a photo?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "What a beautiful view!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Castle",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Castle fiha T, walakin ma kaytnt9ch! Fin ghabet? Bqa 7ta l-akhir!",
+    "Castle فيها T، ولكن ما كتنطقش! فين غابت؟ بقا حتى للآخر!",
+    "Castle has a T, but it is never said! Where did it go? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "قلعة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wach m7lola lyoum?",
+    "واش محلولة اليوم؟"
+   ],
+   [
+    "Jouj bitaqat, 3afak.",
+    "جوج بطاقات، عافاك."
+   ],
+   [
+    "Nqder nakhod tswira?",
+    "نقدر ناخد تصويرة؟"
+   ],
+   [
+    "L-manzar zwin bzzaf!",
+    "المنظر زوين بزاف!"
+   ],
+   [
+    "Tmte3na bzzaf!",
+    "تمتعنا بزاف!"
+   ]
+  ],
+  "ph5": [
+   "That was fun!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We visited the old castle.",
+   "hot": [
+    4
+   ],
+   "dz": "Zerna l-castle l-9dim.",
+   "ar": "زرنا القلعة القديمة."
+  },
+  "ah": [
+   "كاس",
+   "ل"
+  ],
+  "mean": "قلعة",
+  "hookq": "فين T؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Castle fiha T, bas ma btinlafez! Wein ghabit? Dallak la-akher!",
+    "Castle فيها T، بس ما بتنلفظ! وين غابت؟ ضلك للآخر!",
+    "Castle has a T, but it is never said! Where did it go? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "قلعة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Hay maftu7a el-yom?",
+    "هاي مفتوحة اليوم؟"
+   ],
+   [
+    "Tazkartein, min fadlak.",
+    "تذكرتين، من فضلك."
+   ],
+   [
+    "Ba2dar akhod soura?",
+    "بقدر آخد صورة؟"
+   ],
+   [
+    "Shu hal-manzar el-helu!",
+    "شو هالمنظر الحلو!"
+   ],
+   [
+    "Kan mumte3!",
+    "كان ممتع!"
+   ]
+  ],
+  "ph5": [
+   "That was fun!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We visited the old castle.",
+   "hot": [
+    4
+   ],
+   "dz": "Zurna el-castle el-qadim.",
+   "ar": "زرنا القلعة القديمة."
+  },
+  "ah": [
+   "كاس",
+   "ل"
+  ],
+  "mean": "قلعة",
+  "hookq": "وين T؟",
+  "stay": "ضلك للآخر!"
+ }
+}

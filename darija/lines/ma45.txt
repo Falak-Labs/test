@@ -1,0 +1,12 @@
+# Yallah Say, episode 45 (ma): five phrases, quiz, hard word (Foreign) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Foreign فيها G، ولكن ما كيتسمعش! شكون سرقها؟ بقا حتى للآخر!
+T | p01t | جديد هنا.
+T | p02t | واش كتهدر إنجليزية؟
+T | p03t | تقدر تهدر بشوية؟
+T | p04t | تشرفنا!
+T | p05t | نشوفك قريب!
+T | tw | Foreign.
+T | w6 | Good job! Foreign!
+T | v2 | كتهدر فورين لانغويج.
+T | Tsl | For... in.

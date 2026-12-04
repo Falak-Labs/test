@@ -1,0 +1,12 @@
+# Yallah Say, episode 43 (pa): five phrases, quiz, hard word (Castle) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Castle فيها T، بس ما بتنلفظ! وين غابت؟ ضلك للآخر!
+T | p01t | هاي مفتوحة اليوم؟
+T | p02t | تذكرتين، من فضلك.
+T | p03t | بقدر آخد صورة؟
+T | p04t | شو هالمنظر الحلو!
+T | p05t | كان ممتع!
+T | tw | Castle.
+T | w6 | Good job! Castle!
+T | v2 | زرنا القلعة القديمة.
+T | Tsl | Kas... ul.
