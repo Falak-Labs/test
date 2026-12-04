@@ -15,17 +15,10 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 187,
+ "requested_characters": 36,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
   "tw",
   "w6",
-  "v2",
   "Tsl"
  ],
  "notes": [],
@@ -88,17 +81,17 @@
    "id": "tw",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Biscuit.",
-   "characters": 8,
+   "text": "Biskit.",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 0.88
+   "seconds": 1.04
   },
   {
    "id": "w6",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Good job! Biscuit!",
-   "characters": 18,
+   "text": "Good job! Biskit!",
+   "characters": 17,
    "model": "eleven_v4",
    "seconds": 2.08
   },
@@ -115,8 +108,8 @@
    "id": "Tsl",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Bis... kit.",
-   "characters": 11,
+   "text": "Biss... kit.",
+   "characters": 12,
    "model": "eleven_v4",
    "seconds": 1.84
   }
