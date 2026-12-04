@@ -842,6 +842,25 @@
 #    Day), instant cold pack, soap bubble. Readers: Google Patents and USPTO addresses give no text (do not retry); Waterloo's
 #    node/621 is only an archive index. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no
 #    pair (point 3).
+# 62) Dec 3 17:11 entry (run 234, cloud, no Chrome): ToolSearch for the eight exact Claude in Chrome names, the keyword query and
+#    browser_repl found no browser tool. Git: a plain "git fetch origin" run before this header was read hit the 2-minute limit
+#    (exit 143) once more: read point 1 first (timeout 100 git fetch --negotiation-tip=HEAD origin main took 0.7 s, then git
+#    checkout -B main origin/main; no git pull). NEW in ideas.md (entry 17:11; Project brief
+#    claude/build-it-braille-cold-pack-soap-bubble.md): three everyday builds at zero as builds before today, each with a chain of
+#    breaks and fixes, hooks graded with check_hook.py and cautions: braille (Mon Jan 4 2027 is World Braille Day and Louis Braille's
+#    218th birthday; 12 dots to 6; 64 patterns with the blank counted; the pages differ on what Barbier's code was for and on 1821
+#    or 1822; the United Nations page gave client_error), the soap bubble (the black film before the pop; the pages disagree on
+#    whether soap lowers or raises the surface tension, and UNSW prints 74 N.m and 74 mN.m for one number) and the instant cold
+#    pack (ammonium nitrate is also a bulk fertiliser and explosives ingredient: show a sealed pack only; no inventor or year for
+#    instant packs on any of seven pages; pages 5 and 6 are one text). Lesson: a general WebSearch returns Wikipedia pages as
+#    www.Wikipedia.org addresses that answer 302, and the reader is then refused the target (PROVENANCE_REQUIRED, a 7-minute wait):
+#    for every Wikipedia page run WebSearch with allowed_domains ["en.wikipedia.org"] first, as point 4 says. Check round: 94
+#    strings, all found as written, 14 yes-or-no answers. Trends and free sources: nothing new (nine generic addresses were not
+#    read: tokportal, socialync, creatify, topaihubs, revid's gallery, Nature Index, a MinuteEarth podcast page, Science News'
+#    video page, Quanta's playlist). Year in Search 2026 still not live (about 16:50 PT; last year's came Dec 4): re-search Dec 4
+#    and 5. Zero list now: label printer, press stud, fog machine (also smoke machine, haze machine), liquid nitrogen; new zero
+#    names: ornament, tinsel, whipped cream, pop rocks, snow cone, wind chime ("hand warmer" has 13 hits: read before calling a
+#    heat pack new). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
