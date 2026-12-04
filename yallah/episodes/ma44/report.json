@@ -2,19 +2,17 @@
  "lesson": "44",
  "dialect": "ma",
  "file": "yallah-say-ma-ep44.mp4",
- "ok": false,
- "problems": [
-  "a voice take is not intact in the finished file: ['p03k', 'p05k', 'rc0_2', 'rc0_4']"
- ],
+ "ok": true,
+ "problems": [],
  "steps": {
   "script": {
    "seconds": 0.0,
    "says": [
-    "40 beats, 10 voice lines, 186 characters"
+    "40 beats, 10 voice lines, 187 characters"
    ]
   },
   "slow T": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
     "/home/runner/work/test/test/darija/voice/ma44/Tsl.mp3 → 0.68s 0.57s"
    ]
@@ -38,17 +36,17 @@
    ]
   },
   "sound": {
-   "seconds": 4.4,
+   "seconds": 3.6,
    "says": [
-    "duration 1:25.17 (2555 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.652",
-    "quiz 31.4333 | hard word 44.6 | end card 74.9 | word parts (s): {'T': [0.68, 0.57], 'A': [0.63, 0.44], 'L': [0.71, 0.55]}"
+    "duration 1:24.83 (2545 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.648",
+    "quiz 31.3 | hard word 44.2667 | end card 74.6 | word parts (s): {'T': [0.68, 0.57], 'A': [0.63, 0.44], 'L': [0.71, 0.55]}"
    ]
   },
   "picture": {
-   "seconds": 138.7,
+   "seconds": 114.1,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 18.4
+   "frames_per_second": 22.3
   },
   "join": {
    "seconds": 0.1,
@@ -59,15 +57,15 @@
    "says": []
   },
   "takes": {
-   "seconds": 3.5,
+   "seconds": 2.9,
    "says": [
-    "ok   o2      at   81.98s len 1.19s  match 0.945  (take offset +0.03s)",
-    "ok   o3      at   83.42s len 0.62s  match 0.993  (take offset +0.01s)",
-    "below 0.9: ['p03k', 'p05k', 'rc0_2', 'rc0_4']"
+    "ok   o2      at   81.66s len 1.19s  match 0.944  (take offset +0.03s)",
+    "ok   o3      at   83.10s len 0.62s  match 0.993  (take offset +0.01s)",
+    "below 0.9: none"
    ]
   },
   "frames": {
-   "seconds": 2.7,
+   "seconds": 2.3,
    "says": []
   }
  },
@@ -75,12 +73,12 @@
   "own": {
    "folder": "darija/voice/ma44",
    "lines": 10,
-   "characters": 186
+   "characters": 187
   },
   "kids": {
    "folder": "darija/voice/kids44",
    "lines": 10,
-   "characters": 150
+   "characters": 148
   },
   "common": {
    "folder": "darija/voice/macommon",
@@ -93,44 +91,44 @@
    "characters": 22
   }
  },
- "frames": 2555,
- "duration": 85.1667,
+ "frames": 2545,
+ "duration": 84.8333,
  "sha256": {
-  "page/script.js": "c2b42f98245c76c09af1de42cad76a9547803c4e06b4472816e587876b5e09a7",
-  "page/tl.js": "0b987ab0c11d7a52595168c0d9ffd934ee0aec3effb2d1a7c33e4d1bfea5be30",
-  "final.wav": "6454c4a61b881be9b8a6fe635dda8c91e335b7574e89afe5af8ff88eb78f94b4",
-  "yallah-say-ma-ep44.mp4": "1b94956fa966c03fd83f34432b5c9e66f4b0d2d154ca2309aae21c081b592635"
+  "page/script.js": "e1f51dfd1e41bf2b1153925ae797b2123f206a8c22b52645039527386c7ca165",
+  "page/tl.js": "f5f448733cae2283d0fee7199bfeed8be779b5fabe929b39768d4608d405ddb1",
+  "final.wav": "b828f829fd6a67be9de316d1f7b7b5f4e1377c6131ac9679f56a92614129e4ac",
+  "yallah-say-ma-ep44.mp4": "64419872e3b57bc8bc245e7c4a71edb8e043d9e6f57009a0d832e62a1dc48d1a"
  },
  "video": {
-  "size": 17763849,
-  "frames": 2555,
+  "size": 17776498,
+  "frames": 2545,
   "width": 1080,
   "height": 1920,
   "rate": "30/1",
-  "audio_seconds": 85.166,
+  "audio_seconds": 84.833,
   "audio_rate": "48000"
  },
- "takes_below_0.9": "['p03k', 'p05k', 'rc0_2', 'rc0_4']",
+ "takes_below_0.9": "none",
  "sheet_times": [
   1.6,
   10.87,
   13.59,
   15.97,
-  18.36,
-  20.4,
-  22.72,
+  18.5,
+  20.63,
+  22.71,
   24.93,
-  27.79,
-  30.17,
-  33.03,
-  46.2,
-  76.5,
-  84.67
+  27.65,
+  29.93,
+  32.9,
+  45.87,
+  76.2,
+  84.33
  ],
  "made_with": {
   "python": "3.13.18",
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 153.5
+ "seconds": 126.9
 }
