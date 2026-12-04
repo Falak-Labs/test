@@ -825,6 +825,23 @@
 #    printer, press stud, fog machine (also smoke machine, haze machine), liquid nitrogen (grep two more phrasings first). Year in
 #    Search 2026 still not live (14:50 PT): re-search Dec 4 and 5. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0
 #    generating); no video job, no pair (point 3).
+# 61) Dec 3 16:09 entry (run 233, cloud, no Chrome): ToolSearch for the eight exact Claude in Chrome names, the keyword query
+#    and browser_repl found no browser tool. Git: point 1's route only (timeout 100 git fetch --negotiation-tip=HEAD origin main
+#    took 0.5 s, then git checkout -B main origin/main; no git pull). NEW in ideas.md (entry 16:09; Project brief
+#    claude/build-it-hot-glue-dry-erase-water-softener.md): three everyday builds at zero as builds before today, each with a
+#    chain of four breaks and fixes, hooks graded with check_hook.py and cautions: the hot glue gun (a December crafts build; the
+#    cold stick is the piston and a ball-and-spring valve sits in the nozzle, but that is one maker's page, so first report; no
+#    single inventor: the pages give 1949, 1965 and 1971; never use the names "Robert Brooklyns" or "Paul Cope"), the dry-erase
+#    marker (the permanent-marker trick works, but the pages give three reasons: a non-polar solvent per the maker, a non-polar
+#    ink per a teacher's hexane test, the polymer per a museum: say "it works", never show or name hexane) and the water softener
+#    (beads swap calcium and magnesium for sodium, salt water recharges them; zeolites about 1905, resins in the mid-1930s; it
+#    swaps ions and is not a filter). Check round: 120 strings, 119 found as written, one without its closing period, one
+#    130-character quote split in two; all 121 quoted strings then matched letter for letter. Trends and free sources: nothing
+#    new (Year in Search 2026 still not live at 15:50 PT: re-search Dec 4 and 5). Zero list now: label printer, press stud, fog
+#    machine (also smoke machine, haze machine), liquid nitrogen; new zero names to grep first: braille (Jan 4 is World Braille
+#    Day), instant cold pack, soap bubble. Readers: Google Patents and USPTO addresses give no text (do not retry); Waterloo's
+#    node/621 is only an archive index. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no
+#    pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
