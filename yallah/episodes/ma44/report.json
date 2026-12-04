@@ -36,24 +36,24 @@
    ]
   },
   "sound": {
-   "seconds": 3.6,
+   "seconds": 3.7,
    "says": [
     "duration 1:24.83 (2545 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.648",
     "quiz 31.3 | hard word 44.2667 | end card 74.6 | word parts (s): {'T': [0.68, 0.57], 'A': [0.63, 0.44], 'L': [0.71, 0.55]}"
    ]
   },
   "picture": {
-   "seconds": 114.1,
+   "seconds": 113.3,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 22.3
+   "frames_per_second": 22.5
   },
   "join": {
    "seconds": 0.1,
    "says": []
   },
   "mux": {
-   "seconds": 1.9,
+   "seconds": 1.8,
    "says": []
   },
   "takes": {
@@ -97,10 +97,10 @@
   "page/script.js": "e1f51dfd1e41bf2b1153925ae797b2123f206a8c22b52645039527386c7ca165",
   "page/tl.js": "f5f448733cae2283d0fee7199bfeed8be779b5fabe929b39768d4608d405ddb1",
   "final.wav": "b828f829fd6a67be9de316d1f7b7b5f4e1377c6131ac9679f56a92614129e4ac",
-  "yallah-say-ma-ep44.mp4": "64419872e3b57bc8bc245e7c4a71edb8e043d9e6f57009a0d832e62a1dc48d1a"
+  "yallah-say-ma-ep44.mp4": "2d8fe05bdd31db24c3aa0c87c3e4254f1e597363b60d5dc4987c534f8ff0af94"
  },
  "video": {
-  "size": 17776498,
+  "size": 17776504,
   "frames": 2545,
   "width": 1080,
   "height": 1920,
@@ -130,5 +130,5 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 126.9
+ "seconds": 126.2
 }
