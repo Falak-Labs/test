@@ -1,0 +1,22 @@
+{
+ "targets": {
+  "ar.instagram": {
+   "id": "6b12d90897aa6e49f07bef7c",
+   "channel": "6b028f958541f09ecb5fe973",
+   "service": "instagram",
+   "status": "scheduled",
+   "dueAt": "2026-12-06T15:00:53.000Z",
+   "planned": "2026-12-06T07:00:00-08:00",
+   "created": "2026-12-04T15:15:18+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b12d909132f5bce213ebc55",
+   "channel": "6b028c3b8541f09ecb5fd4ae",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-06T15:01:48.000Z",
+   "planned": "2026-12-06T07:00:00-08:00",
+   "created": "2026-12-04T15:15:18+00:00"
+  }
+ }
+}

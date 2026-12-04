@@ -1,6 +1,6 @@
-# Last Yallah Say posting run 2026-12-04T04:42:56+00:00
+# Last Yallah Say posting run 2026-12-04T15:15:18+00:00
 
-- en: Buffer channels: tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
-- bhangarh-p3-en en.instagram: handed to Buffer, goes out Sat 05 Dec 16:01 (id 6b1244d2bc85def9b1ab5dd9)
-- bhangarh-p3-en en.tiktok: handed to Buffer, goes out Sat 05 Dec 16:02 (id 6b1244d35d26d3b54c0540dd)
-- en: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=899, "24h"; r=584; t=51952, "30d"; r=2459; t=1563567; ratelimit-policy="15m"; q=1
+- ar: Buffer channels: instagram (thedarktoldmear), youtube (The Dark Told Me AR), tiktok (thedarktoldmear)
+- winchester-p1-ar ar.instagram: handed to Buffer, goes out Sun 06 Dec 07:00 (id 6b12d90897aa6e49f07bef7c)
+- winchester-p1-ar ar.tiktok: handed to Buffer, goes out Sun 06 Dec 07:01 (id 6b12d909132f5bce213ebc55)
+- ar: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=898, "24h"; r=578; t=14006, "30d"; r=2476; t=1525625; ratelimit-policy="15m"; q=1
