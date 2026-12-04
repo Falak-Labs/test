@@ -1,0 +1,40 @@
+episode: 145
+date: 2026-12-05
+video:
+  en: media/ep145-hearingaid-en.mp4
+  ar: media/ep145-hearingaid-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-05T21:30:00Z"    # 13:30 PT Sat Dec 5, after 144 (144's line 10 promises it)
+  title: "Why Does a Hearing Aid Whistle? 🦻"
+  text: |
+    A hearing aid whistles for the same reason a wedding microphone squeals. 🎤
+    Its sound leaks out of your ear and into its own microphone. A snug fit and a small vent of the right size let less sound out. Ears change and wax builds up, and turning the volume down stops the whistle but then you hear less. So a chip listens for the whistle and takes it out, an idea that began around 1990, and then the aid can be louder before the whistle starts. A loose fit, wax or a worn tube can still bring it back. The first electric aid, in 1898, needed a six-volt battery in a rubber case and was very bulky.
+    Tag the one who always stands next to the speaker 👇
+  next: "a highlighter 🖍️"
+  seo: "Why does a hearing aid whistle? A hearing aid whistles for the same reason a wedding microphone squeals: its sound leaks from the ear into its own microphone. A snug fit and a small vent of the right size let less sound out. Ears change and wax builds up, and turning the volume down stops the whistle but then you hear less. Since around 1990 a chip listens for the whistle and takes it out, so the aid can be louder before the whistle starts. A loose fit, wax or a worn tube can still bring the whistle back. The first electric hearing aid, in 1898, needed a six-volt battery in a rubber case and was very bulky."
+  tags:
+    tiktok: "#hearingaid #hearing #howitworks #science #learnontiktok"
+    instagram: "#hearingaid #hearinghealth #howitworks #science #engineering"
+    youtube: "#hearingaid #hearing #science"
+ar:
+  at:
+    default: "2026-12-05T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Sat Dec 5, after 144's (06:00 PT; on hold, see above)
+    tiktok: "2026-12-05T20:30:00Z"     # 12:30 PT: 6 h after 144's Arabic TikTok (06:30 PT) (on hold, see above)
+  title: "ليش جهاز السمع يصفّر؟ 🦻"
+  text: |
+    جهاز السمع يصفّر لنفس السبب اللي يخلّي مايك العرس يصفّر! 🎤
+    صوته يطلع من أذنك ويرجع لمايكه. بتركيب مضبوط وفتحة صغيرة بالحجم الصح، يطلع صوت أقل. بس الأذن تتغير والشمع يتجمع، وتنزيل الصوت يوقف الصفير بس تسمع أقل. فشريحة صغيرة تسمع الصفير وتشيله، من حوالي ست وثلاثين سنة، وتخلّي الجهاز يرفع الصوت أكثر قبل ما يصفّر. وممكن يرجع الصفير لو الجهاز ارتخى أو الشمع سده. وقبل مية وثمان وعشرين سنة، كان أول جهاز سمع كهربائي كبير وثقيل، وبطاريته ست فولت.
+    منشن اللي يوقف جنب السماعة دايم 👇
+  next: "القلم الفسفوري 🖍️"
+  seo: "لماذا يصفّر جهاز السمع؟ يصفّر جهاز السمع للسبب نفسه الذي يجعل ميكروفون الأعراس يصفّر: صوته يتسرب من الأذن إلى ميكروفونه. يحبس التركيب المحكم وفتحة صغيرة بالحجم المناسب الصوت داخل الأذن فيخرج صوت أقل. وتتغير الأذن ويتجمع الشمع، وخفض الصوت يوقف الصفير لكنه يقلل ما تسمعه. ومنذ نحو عام 1990 تستمع شريحة صغيرة إلى الصفير وتزيله، فيرفع الجهاز الصوت أكثر قبل أن يبدأ الصفير. وقد يعود الصفير إذا ارتخى الجهاز أو سدّه الشمع أو تلف الأنبوب. وكان أول جهاز سمع كهربائي في عام 1898 يحتاج إلى بطارية بست فولت في علبة مطاطية، وكان كبيرًا جدًا."
+  tags:
+    tiktok: "#جهاز_السمع #سمع #صحة #علوم #معلومات"
+    instagram: "#جهاز_السمع #سمع #صحة #علوم #معلومات"
+    youtube: "#جهاز_السمع #سمع #علوم"

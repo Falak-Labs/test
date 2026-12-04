@@ -1,0 +1,40 @@
+episode: 146
+date: 2026-12-05
+video:
+  en: media/ep146-highlighter-en.mp4
+  ar: media/ep146-highlighter-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-06T00:00:00Z"    # 16:00 PT Sat Dec 5, after 145 (145's line 10 promises it)
+  title: "How Does a Highlighter Glow With No Battery? 🖍️"
+  text: |
+    A highlighter has no battery, yet its yellow ink seems to glow. 🖍️
+    Plain yellow ink would cover your words, so a highlighter uses see-through ink and your words still show through the yellow. A dye in the ink soaks up light you cannot see and gives it back as yellow, so the stripe sends out yellow light of its own. In a dark room it does not glow, because the glow stops the moment the light stops. Under a black light, which sends out light you cannot see, the ink glows hard. Yellow is the best color for photocopies because it leaves no shadow on the copy, and it is still the most common color. The first highlighter came out in 1963.
+    Tag the friend who highlights the whole page 👇
+  next: "a bathroom scale ⚖️"
+  seo: "How does a highlighter glow without a battery? Plain yellow ink would cover your words, so a highlighter uses see-through ink and your words still show through the yellow. A dye in the ink soaks up light you cannot see and gives it back as yellow, so the stripe sends out yellow light of its own. It does not glow in a dark room, because the glow stops the moment the light stops, but under a black light, which sends out light you cannot see, the ink glows hard. Yellow is the best color for photocopies because it leaves no shadow on the copy, and it is still the most common color. The first highlighter came out in 1963."
+  tags:
+    tiktok: "#highlighter #stationery #studytok #science #learnontiktok"
+    instagram: "#highlighter #stationery #studygram #science #engineering"
+    youtube: "#highlighter #stationery #science"
+ar:
+  at:
+    default: "2026-12-05T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Sat Dec 5, after 145 (09:00 PT; on hold, see above)
+    tiktok: "2026-12-05T23:30:00Z"     # 15:30 PT: 3 h after 145's Arabic TikTok (12:30 PT) (on hold, see above)
+  title: "ليش القلم الفسفوري يلمع؟ 🖍️"
+  text: |
+    القلم الفسفوري ما فيه بطارية ومع كذا حبره يلمع! 🖍️
+    الحبر الأصفر العادي يغطي كلامك، فحبره شفاف وكلامك يبان من تحت الأصفر. وفيه صبغة داخل الحبر تمتص ضوء ما تشوفه وترجعه لك أصفر، فالخط يطلع ضوء أصفر من نفسه. وما يلمع في غرفة مظلمة، لأن اللمعان يوقف أول ما يوقف الضوء. بس تحت الضوء الأسود، اللي ما تشوفه عينك، يلمع الحبر بقوة. وأغلب الأقلام صفراء لأن الأصفر أحسن لون لتصوير الورق، وما يطلع له ظل في النسخة. وأول قلم فسفوري نزل قبل ثلاث وستين سنة.
+    منشن اللي يلوّن الصفحة كلها 👇
+  next: "ميزان الوزن ⚖️"
+  seo: "كيف يلمع القلم الفسفوري بلا بطارية؟ الحبر الأصفر العادي يغطي الكلام، لذلك يستخدم القلم حبرًا شفافًا فيظهر الكلام من تحت اللون الأصفر. وفي الحبر صبغة تمتص ضوءًا لا تراه العين وتعيده أصفر، فيصدر الخط ضوءًا أصفر من نفسه. ولا يتوهج الحبر في غرفة مظلمة، لأن التوهج يتوقف لحظة يتوقف الضوء، لكنه يتوهج بقوة تحت الضوء الأسود الذي لا تراه العين. واللون الأصفر هو الأنسب لتصوير الأوراق لأنه لا يترك ظلًا على النسخة، وهو لا يزال أكثر الألوان شيوعًا. وظهر أول قلم فسفوري عام 1963."
+  tags:
+    tiktok: "#قرطاسية #دراسة #علوم #معلومات #تعليم"
+    instagram: "#قرطاسية #دراسة #علوم #معلومات #تعليم"
+    youtube: "#قرطاسية #دراسة #علوم"

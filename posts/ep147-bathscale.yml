@@ -1,0 +1,40 @@
+episode: 147
+date: 2026-12-05
+video:
+  en: media/ep147-bathscale-en.mp4
+  ar: media/ep147-bathscale-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-06T02:30:00Z"    # 18:30 PT Sat Dec 5, after 146 (146's line 10 promises it)
+  title: "How Does a Bathroom Scale Know Your Weight? ⚖️"
+  text: |
+    Four small metal bars bend every time you step on a bathroom scale. ⚖️
+    But bending is not a number. Each bar wears a thin metal strip, and when it stretches, electricity flows through it differently. Four strips form a diamond called a bridge, and your weight throws it off balance and makes a small voltage. A chip reads the voltage and shows it as a number on the screen. Old scales had no chip and no power: four levers cut your weight to a twelfth, so a small spring could carry it, and the spring turned a dial. And no, holding your breath does not make the number smaller.
+    Tag the one who holds their breath on the scale 👇
+  next: "sticky tape 📦"
+  seo: "How does a bathroom scale work? Four small metal bars bend every time you step on a bathroom scale, but bending is not a number. Each bar wears a thin metal strip, and when it stretches, electricity flows through it differently. Four strips form a diamond called a bridge, and your weight throws it off balance and makes a small voltage. A chip reads the voltage and shows it as a number on the screen. Old scales had no chip and no power: four levers cut your weight to a twelfth, so a small spring could carry it, and the spring turned a dial. Holding your breath does not make the number smaller."
+  tags:
+    tiktok: "#bathroomscale #scale #howitworks #science #learnontiktok"
+    instagram: "#bathroomscale #scale #howitworks #science #engineering"
+    youtube: "#bathroomscale #howitworks #science"
+ar:
+  at:
+    default: "2026-12-05T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Dec 6, after 146's (12:00 PT; on hold, see above)
+    tiktok: "2026-12-06T02:30:00Z"     # 18:30 PT: 3 h after 146's Arabic TikTok (15:30 PT) (on hold, see above)
+  title: "كيف يعرف ميزان الوزن وزنك؟ ⚖️"
+  text: |
+    أربع قطع معدن صغيرة تنحني كل ما تقف على ميزان الوزن! ⚖️
+    بس الانحناء مو رقم. على كل قطعة شريط معدن رفيع، ولما يتمدد تتغير طريقة مرور الكهرباء فيه. وأربع شرايط توصل مع بعض في دائرة اسمها الجسر، ووزنك يخلّ توازنها فتطلع إشارة كهرباء صغيرة. والشريحة تقرأ الإشارة وتعرضها رقم على الشاشة. والموازين القديمة ما فيها شريحة ولا كهرباء: فيها أربع روافع وزنبرك، والروافع تقلل وزنك لواحد من اثني عشر، فيكفي زنبرك صغير. ولا، حبس نفسك ما يصغّر الرقم.
+    منشن اللي يحبس نفسه على الميزان 👇
+  next: "الشريط اللاصق 📦"
+  seo: "كيف يعمل ميزان الوزن؟ تنحني أربع قطع معدنية صغيرة في كل مرة تقف فيها على الميزان، لكن الانحناء ليس رقمًا. على كل قطعة شريط معدني رفيع، وعندما يتمدد يتغير مرور الكهرباء فيه. وتتصل أربعة أشرطة في دائرة تسمى الجسر، فيخلّ وزنك بتوازنها وتظهر إشارة كهربائية صغيرة. وتقرأ الشريحة الإشارة وتعرضها رقمًا على الشاشة. أما الموازين القديمة فلا شريحة فيها ولا كهرباء، بل أربع روافع ونابض: تقلل الروافع وزنك إلى جزء من اثني عشر فيكفي نابض صغير. وحبس النفس لا يصغّر الرقم."
+  tags:
+    tiktok: "#ميزان #هندسة #علوم #معلومات #تقنية"
+    instagram: "#ميزان #هندسة #علوم #معلومات #تقنية"
+    youtube: "#ميزان #هندسة #علوم"
