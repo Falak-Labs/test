@@ -103,3 +103,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: 40 B0zeofu48jI (3:30), 41 tKNgQoaTpjA (8:00), 42 k-DbtZPybXs (11:00), long q8CFZ-YKzA0 (7:00)
 - Dec 2 videos verified Public on both channels (Shorts + longs).
 - Note: pa40 teacher whole word fixed via word.teacher_says "Eyeland".
+
+## Day 15 (Dec 5) — scheduled, lessons 43–45 (Castle / Biscuit / Guitar)
+- ma: 43 mSeGkdAfOw0 (5:00), 44 okOtnygxuQc (10:30), 45 pgsOuoC7O0M (13:30), long weoOvLT-EA0 (9:00)
+- pa: 43 RRkroMo5bys (3:30), 44 P0zkXLpS82g (8:00), 45 JHM4nx_GL3s (11:00), long RfVq1_dYc9g (7:00)
+- Dec 3 videos verified Public on both channels (Shorts + longs).
+- Notes: ep44 phrases changed (Is it hot? / I love it!) after the produce check failed on kids takes; produce jobs sometimes hang in "Tools and fonts" (cancel and re-dispatch that dialect only). Studio window may be wide (1512x811): date (430,560), time (584,560), heading click (384,218).
