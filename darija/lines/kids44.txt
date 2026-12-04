@@ -2,9 +2,9 @@
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
 A | p01k | Do you have any tea?
 L | p02k | A cup of tea, please.
-A | p03k | Is it sweet?
+A | p03k | Is it hot?
 L | p04k | I'll have one more!
-A | p05k | Delicious!
+A | p05k | I love it!
 A | w5 | Biscuit!
 L | v1 | I eat a biscuit with my tea.
 L | Lw | Biscuit!
