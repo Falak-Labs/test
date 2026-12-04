@@ -4279,3 +4279,141 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   18:30 PT), stethoscope, babyscan, coalarm (142-144, post Sat Dec 5). Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc),
   crossings (harbourbridge, akashi, chairlift), the factory (sodacan, floatglass, towercrane + one).
 - Project doc claude/build-it-4-minute-show.md updated (status row 13, row 12's YouTube links from the ledger, three build lessons).
+
+## Dec 3 2026 (evening run, 18:37 PT): 145 the hearing-aid whistle, 146 how a highlighter glows, 147 the bathroom scale (STYLE v4, Saudi-dialect Arabic; post Sat Dec 5 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 145-147 cannot go on
+  Buffer (the same wall as 131-144); nothing was dispatched to Buffer (no status, no metrics, no post run) and the post files
+  went up with [skip ci].**
+- TODAY Thu Dec 3 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 4), TOMORROW Fri Dec 4 PT is full
+  (136-141), and Saturday Dec 5 PT's first three slots hold 142-144 (the midday run), so 145-147 take Saturday's last three: EN
+  13:30 / 16:00 / 18:30 PT (21:30Z Dec 5 / 00:00Z Dec 6 / 02:30Z Dec 6), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z /
+  23:00Z Dec 5), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z Dec 5 / 02:30Z Dec 6; 6 h after 144's 06:30 PT, then 3 h
+  apart). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across
+  posts/*.yml (no clash within 20 minutes; the show's sm13 is on Dec 4 only). YouTube verified: all three hold it with
+  `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the midday run of Dec 4, builds 148-150; 147's line 10 promises 148, sticky tape): Sat Dec 5 PT is full
+  (142-147), so Sunday Dec 6 PT's first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 6), AR Instagram 00:00 /
+  03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 6), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z Dec 6; 6 h
+  after 147's 18:30 PT Sat). The evening run of Dec 4 takes Sunday's last three (EN 21:30Z Dec 6 / 00:00Z / 02:30Z Dec 7, AR
+  Instagram 17:00Z / 20:00Z / 23:00Z Dec 6, AR TikTok 20:30Z / 23:30Z Dec 6 / 02:30Z Dec 7). Verify every one with
+  `TZ=America/Los_Angeles date -d` before writing it.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads). By the
+  state files (last written Dec 1 21:39Z) only 130's English Instagram + TikTok (scheduled Dec 3 14:00Z) was ever on Buffer of
+  130-141; not re-read from Buffer. Entry in claude/build-it-performance.md (no new numbers).
+- LINEUP (2601b742, pushed first): 145-147 taken; 155 the plasma ball, 156 the soap bubble, 157 the stud finder appended from
+  higgsfield/ideas.md; ten entries ahead (148-157: 148 sticky tape that flashes X-rays, 149 the dash cam, 150 shampoo and oil, 151
+  the bicycle chain, 152 the day-night mirror, 153 polarized sunglasses, 154 freezer burn, 155-157 as above).
+- Scripts (c078ec67): EN 202 / 194 / 201 words, AR 137 / 133 / 137 (white Saudi dialect); check_plain OK; check_hook passes.
+  Facts (from the researched entries in higgsfield/ideas.md and the LINEUP notes): 145 the
+  hearing aid (a wedding microphone squeals when its sound loops from the speaker back into it, the same loop as the aid's sound
+  leaking from the ear into its own microphone; a snug fit and a small vent of the right size let less sound out; ears change and
+  wax builds up, and turning the volume down stops the whistle but you hear less; a chip that listens for the whistle and takes
+  it out began around 1990, and then the aid can be louder before it whistles; wax, a loose fit or a worn tube can bring it back;
+  the first electric aid, 1898, a six-volt battery in a rubber case, very bulky; the Arabic says "from about thirty-six years"
+  and "a hundred and twenty-eight years ago"); 146 the highlighter (see-through ink, a dye soaks up light you cannot see and gives
+  it back as yellow, no light no glow, a black light makes it glow hard, yellow leaves no shadow on a photocopy, first highlighter
+  1963, yellow still the most common color; the Arabic "sixty-three years ago"); 147 the bathroom scale (four small metal bars
+  bend, a thin metal strip on each changes how electricity flows when it stretches, four strips form a diamond called a bridge,
+  your weight throws it off balance and makes a small voltage, a chip reads the voltage and shows a number; old scales: four
+  levers cut your weight to a twelfth so a small spring could carry it and turn a dial; no claim about accuracy or body weight).
+- Voices (one voice run per kit at 02:57-02:58Z Dec 4, first takes kept; voice lengths, the video is 3.1 s longer): hearingaid EN
+  69.02 s / AR 71.74, highlighter EN 66.08 / AR 65.58, bathscale EN 67.84 / AR 72.52; ElevenLabs characters asked: EN 1,051 +
+  1,045 + 1,056, AR 782 + 704 + 780 (3,152 + 2,266); nothing was sped up. Whisper small on the English voices: number formats and
+  small mishearings only; check_ar_voice: no weak lines in any of the three.
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found, sweeps clean (139-152 frames each, the slowest frame
+  0.40-0.44 s), save/restore balanced in both languages (hearingaid 289 / 300 frames, highlighter 277 / 275, bathscale 284 / 303),
+  covers inside the grid crop; EN "HEARING AID",
+  "HIGHLIGHTER", "BATHROOM SCALE"; AR "جهاز السمع", "القلم الفسفوري", "ميزان وزن"):
+  - hearingaid.py (show, wedding, ear, chip, check, old; 954 lines; a made-up aid, a faceless ear cross-section, no brand):
+    show: the whistling aid (hook, cta, reveal "keep the sound in, take the whistle out", the closer for the cover); wedding: a
+    wedding mic squeals at its speaker (hook) and the DJ walks the mic away (tag); ear: sound leaks out of the ear into the mic
+    (break1), a snug fit and a small vent (fix1), ears change and wax builds and the volume wheel goes down (break2), a loose fit
+    and wax bring the whistle back (break4); chip: the whistle and its mirror wave cancel (fix2), a loud aid reaches the whistle
+    line (break3) and the chip moves the line (fix3); check: wax, a loose fit, a worn tube (fix4); old: the 1898 aid and its
+    battery (stat cards 1898 / 6 V / BULKY).
+  - highlighter.py (desk, macro, dark, pens, copier, show; 810 lines; a made-up pen, no brand, no faces): desk: a stripe glows with
+    no battery (hook), plain ink hides the words (break1), see-through ink (fix1), pale against bright (break2), the whole page
+    highlighted so nothing stands out (tag); macro: dye molecules soak up unseen light and give back yellow (fix2); dark: the lamp
+    goes off and the glow stops (break3), a black light and the ink glows hard (fix3); pens: why yellow (break4), yellow wears the
+    crown (stat: 1963 / YELLOW / STILL); copier: a yellow stripe vanishes on the copy while a dark one leaves a gray bar (fix4);
+    show: unseen light in, yellow out (reveal), the pen for the cover (closer).
+  - bathscale.py (side, gauge, bridge, chip, old, show; 1,212 lines; no faces, no brand, bare feet drawn as outline plus fill):
+    side: four bars bend as feet step on the slab (hook), a bent bar is not a number (break1); gauge: the strain strip relaxed and
+    stretched (fix1), a tiny change on a ruler (break2); bridge: four strips make a diamond and your weight unbalances it (fix2),
+    a voltage is not your weight (break3); chip: the chip reads the voltage and a number appears (fix3); old: a dial scale with no
+    chip and no power (break4), four levers cut the weight to a twelfth and a spring turns the dial (fix4); show: the scale from
+    above with its bars, strips and chip (cta, reveal, stat 4 / 4 / 1), feet and the number for the cover, then the breath
+    (tag). Helpers: `layer()` / `unlayer()` (a save plus an optional transparency layer, closed together: no imbalance),
+    `strip_edge()`, `bare_foot()`, `lcd()`, `coil()`, `dial()`, `meter()`.
+  - Lessons: (1) a scene module is not registered under its own name, so a `hasattr(sys.modules[__name__], "bump")` guard raised
+    KeyError: 'episode' in highlighter's macro set: do not look modules up by `__name__`, write the helper or leave it out.
+    (2) A 1,200-line scene in ONE Write call overran the output limit and nothing was kept: write the file in 4-5 chunks (the
+    first with Write, the rest with `cat >> file <<'PYEOF'`) and run `ast.parse` after each. (3) First renders showed the usual
+    layout traps: a "?.?" panel under the alert badge, small mini-pictures that must be about twice the size to read on a phone,
+    an arrow label hidden behind the chip row (put it beside the arrow), bare feet that read as blobs (an outline pass, then the
+    fill, in a darker skin tone), a "≠" glyph the font may not have (draw it with two lines), a white slab that blows out under
+    the look-3 finish (darken the steel palette; the cover's top 520 px shading greys white objects: the slab starts at y 530 and
+    came out fine). (4) When Arabic reorders two beats (fix1, fix2 of bathscale; fix4 has no "dial" word) take the times from
+    separate anchors (`fs`/`fe`, `vs`/`ve`) instead of fallback fractions. (5) `v2_check.py ... sweep=0.5 nostills=1` and
+    `save_check.py` for both languages run in the background while the next scene is written (about 6 minutes per kit).
+    (6) ARABIC IN A STAT CARD'S BIG VALUE DRAWS EMPTY BOXES. v2.stat_card sets the big value in Poppins-Black (no Arabic
+    glyphs) and only the small label goes through text_ar, so hearingaid's ("ثقيل", ...) and highlighter's ("أصفر", ...) and
+    ("لسا", ...) showed boxes in the Arabic videos. v2_check stills, the sweeps, save_check and the QA sheet (one frame per
+    beat, and the cards come in one by one) all passed: it was found in a frame cut from the finished video. The big value
+    is digits or a short Latin value in every earlier build ("1ST", "5-7", "99%"); fixed with ("XL", "كبير وثقيل") and ("1ST",
+    "أكثر لون") + ("2026", "لين اليوم"), and the two Arabic videos were rendered again (see Produce). NEW TOOL:
+    `python3 -I tools/check_arabic_font.py KIT [lang=ar_sa] [step=0.5]` draws every frame of the episode and lists every
+    string with Arabic letters that went through the Latin `text()` path (exit 1 if any; about 50 s). Run it with the other
+    Arabic checks BEFORE the push. Its first version patched the wrong thing (the original function was kept in a bare module
+    variable that the patch loop replaced too, so it saw nothing): keep the original in a list.
+- Produce (TWO runs; the second remade the Arabic videos of 145 and 146 only): run 47262258978 (`only=ep145-hearingaid,ep146-highlighter,
+  ep147-bathscale`, langs en,ar, dispatched 03:51:24Z on 1b05b272); the three make jobs ran side by side from 03:54:27Z (checkout 3
+  min, the apt step 03:57-03:59, the cache and models steps, "Make the videos" from 04:00Z): bathscale 17.6 min, highlighter 19.2,
+  hearingaid 19.8; video done in 334-403 s per language; collect df578361 at 04:17Z; 26 minutes from dispatch to collect, no hang
+  (the apt step took 2 minutes, a hang is 5+). The QA sheets looked right, but one defect shows only between the sampled frames
+  (the Arabic stat cards, Lessons 6), so run 47266807530 (`only=ep145-hearingaid,ep146-highlighter`, `langs=ar`, `force=true`,
+  dispatched 04:28:20Z on e3072c65; the voices were reused, no credits) made the two Arabic videos again: make jobs 04:31:45-
+  04:44:20Z (11.6 and 12.6 min), collect e6e5b6f2 at 04:47Z. THE ARABIC-ONLY RUN REPLACED ONLY the two Arabic mp4s, qa_ar.png and
+  log_ar.txt: report.json is NOT rewritten (its numbers stay those of the first render; the new QA lines say the same: 74.83 s and
+  68.67 s, -14.0 LUFS, -2.1 / -2.2 dBFS). Results: hearingaid EN 72.13 s / AR 74.83, highlighter EN 69.17 / AR 68.67, bathscale EN
+  70.93 / AR 75.63 (all inside the gates: English 61-78.5 s, Arabic 60.5-80 s); all -14.0 LUFS, peaks -2.0 to -2.2 dBFS, covers
+  true; 13.0 / 13.1, 10.5 / 9.9, 11.6 / 11.6 MB. QA sheets and all six covers looked at in both languages (the right picture
+  under every beat, no overlaps); the fixed Arabic cards checked in frames cut from the new videos (`ffmpeg -ss T -i
+  media/X-ar.mp4 -frames:v 1`: 1898 / XL / 6 V and 1963 / 1ST / 2026 with their labels). Whisper small on the English mixes
+  (report.json `mix_word_errors`): hearingaid 2/203 ("It's" for "Its", "6 volt"), highlighter 1/196 (line 11 "A" heard as
+  "The"), bathscale 2/201 ("we're" for "we are"): number formats and small mishearings.
+- Pages: retired 127-129 in the scenes commit 1b05b272 with [skip ci] (all six of their Studio uploads are in youtube/ledger.json and
+  their English Instagram + TikTok were in Buffer's queue at Dec 2 21:30Z - Dec 3 02:30Z; a commit touching media/ starts a posting
+  run): media/ is 1,304,668,638 bytes (1.30 GB, 61 files) with 145-147 (1,384,713,509 before the retirement). The Pages run on the
+  produce commit e6e5b6f2 (run 47269179554, 04:47:50Z-04:52:58Z; no other chat pushed during those five minutes, after a string
+  of runs cancelled by darija, yallah, scary-posts and higgsfield pushes from 03:46Z on) succeeded, so the site carries all three
+  with the re-rendered Arabic videos. Next retirement: 130 (its Studio uploads are in the ledger and its English slot passed Dec 3
+  14:00Z; it is the only build of 130-147 whose English Instagram + TikTok ever went to Buffer). Builds 131-147 must STAY in media/
+  until their English Instagram + TikTok are posted (by hand or after Dec 10), because post.py waits for the file; media/ keeps
+  growing meanwhile (Pages has taken 1.25-1.30 GB so far).
+- Posts (d4900696, pushed 04:55:08Z WITH [skip ci], after the Pages run on e6e5b6f2 had succeeded; state/buffer-quota.json read
+  first: English 2, Arabic 0, seen Dec 1 21:39Z, resets Dec 10 06:32:59Z / 08:15:09Z): posts/ep145-hearingaid.yml,
+  ep146-highlighter.yml, ep147-bathscale.yml, each `date: 2026-12-05`, `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`,
+  `studio: 1`; EN at 21:30Z Dec 5 / 00:00Z / 02:30Z Dec 6, AR at.default 17:00Z / 20:00Z / 23:00Z Dec 5, at.tiktok 20:30Z / 23:30Z
+  Dec 5 / 02:30Z Dec 6 (each turned back into PT with `TZ=America/Los_Angeles date -d` and scanned against posts/*.yml in every
+  lane: no clash within 20 minutes; the show's sm13 is on Dec 4 only); titles "Why Does a Hearing Aid Whistle? 🦻", "How Does a
+  Highlighter Glow With No Battery? 🖍️", "How Does a Bathroom Scale Know Your Weight? ⚖️"; `next:` hearing aid -> "a highlighter 🖍️"
+  -> "a bathroom scale ⚖️" -> "sticky tape 📦" (148). Captions: all 18 (3 platforms x 2 languages x 3 builds) went through post.py's
+  own `caption_for` and `check_post` (4-5 hashtags, 559-1,420 characters, no problem); `post.py --preview` skips held targets, so
+  import scripts/post.py with `python3 -I` (sys.path to scripts/) and call them yourself. The English SEO texts carry no "Facts as
+  given by ..." line (136-144 have none either).
+  RESULT: no posting run started (the push carried [skip ci]: the Actions list shows only the Pages run on d4900696) and no
+  state/ep145-147.json exists, so the English Instagram + TikTok of 145-147 are NOT on Buffer, like 131-144; Arabic Instagram +
+  TikTok and every YouTube target stay on hold (`studio: 1`: the main chat uploads 145-147 in Studio); English 2 / Arabic 0
+  unchanged (nothing read, nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-147 (nor 148 on, nor the show's sm11-sm13) before
+  Dec 10 06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/ and
+  posts/); he is told first in the message. (2) 131-147 do NOT have en.instagram / en.tiktok on hold, so post.py would try them on
+  any posting run: with 2 requests left a run only spends them on channel reads, and once a queue place is free it would try 131,
+  get "allowance used up" and count one of its 3 tries. If a posting run is expected before Dec 10, put en.instagram and
+  en.tiktok of 131-147 on hold first. (3) THE MIDDAY RUN OF DEC 4 (148-150) finds English at 2 as well: push its posts with [skip
+  ci], dispatch nothing, say so first in the owner message; its slots are Sunday Dec 6 PT's first three (see DATES above). (4)
+  When English requests are back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past
+  `at:` into now + 2 min, so several posts would go out together and the `next:` chain would be out of order).
