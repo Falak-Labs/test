@@ -1,4 +1,5 @@
 # RUNNER QUICKSTART (Dec 1 2026, run 172; read this before any git or browser call):
+# READING TIP (run 238, Dec 3): this header is about 117 KB (points 1-67). To run, read points 1-5 only (sed -n '1,37p' higgsfield/queue.yml) and the newest point (grep -n '^# [0-9]*)' higgsfield/queue.yml | tail -n 1, then sed -n from that line up to the line before '# Seedance job queue'). Points 6 onward are dated notes of the research passes; their findings are also in ideas.md.
 # 1) Git: .git is about 3.5 GB, so a plain git fetch / git pull runs past the 2-minute tool limit (exit 143). The first
 #    git call is: timeout 90 git fetch --negotiation-tip=HEAD origin main   then: git checkout -B main origin/main
 #    (the stored task prompt says "git pull --rebase": do not run it, it cost the Dec 1 19:00 run two minutes; before a
@@ -935,6 +936,14 @@
 #    machine, bottle opener (the party popper is left out on purpose, the glow stick is already an item). Year in Search 2026,
 #    Spotify Wrapped 2026 and Year on TikTok 2026 were not live at about 20:00 PT: re-search Dec 4 and 5. Queue unchanged
 #    (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
+# 67) Dec 3 20:59 entry (run 238, cloud, no Chrome; ToolSearch (the eight exact Claude in Chrome names, browser_repl and the two enable__ names, two keyword queries) found no browser tool, see point 64): nothing new on the browser, the MCP or git.
+#    NEW in ideas.md (entry 20:59): four daily AI digest pages (ai.info/daily/YYYY-MM-DD, samonai.substack.com, opper.ai/model-releases, the diclogic
+#    GitHub digest) and Higgsfield's changelog and Product Hunt launch list were read: no free video window, free-credit offer, stock library or
+#    Shorts, TikTok or Reels rule; the newest dated Higgsfield item is the Product Hunt launch of Higgsfield Miracle on Nov 9 (changelog copy: Oct 22).
+#    higgsfield.ai/whats-new answers client_error (do not retry). Year in Search 2026, Year on TikTok 2026 and Pinterest Predicts 2027 were not live at
+#    about 21:00 PT: re-search Dec 4 and 5. No build brief this pass: 16 builds of the Dec 3 briefs (fog machine to garbage truck, list in entry F) have
+#    no line in LINEUP.md or episodes.yml and LINEUP is ten ahead (148-157), so a run may skip the brief while that test holds (grep the names; the
+#    zero list is unchanged from point 66). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
