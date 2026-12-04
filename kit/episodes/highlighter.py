@@ -324,7 +324,7 @@ class Highlighter(EpisodeV2):
                          "clean": "A CLEAN COPY", "unseen": "LIGHT YOU CANNOT SEE", "backyel": "BACK AS YELLOW",
                          "crown": "MOST COMMON", "whole": "HIGHLIGHT THE WHOLE PAGE", "nothing": "NOTHING STANDS OUT"}},
             "ar_sa": {"follow": ("تابعنا", "الجاي: ميزان الوزن"),
-                      "stat": [("1963", "أول قلم فسفوري"), ("أصفر", "أكثر لون"), ("لسا", "لين اليوم")],
+                      "stat": [("1963", "أول قلم فسفوري"), ("1ST", "أكثر لون"), ("2026", "لين اليوم")],
                       "L": {"name": "القلم الفسفوري", "nobat": "بدون بطارية", "stillglow": "ومع كذا يلمع",
                             "plain": "الحبر الأصفر العادي يغطي الكلام", "whereglow": "من وين يجي اللمعان؟",
                             "seethru": "حبر شفاف", "wshow": "كلامك يبان من تحت", "pale": "باهت", "bright": "لامع",

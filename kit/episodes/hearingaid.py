@@ -443,7 +443,7 @@ class HearingAid(EpisodeV2):
                          "bulky": "VERY BULKY", "today": "TODAY", "dj": "THE WEDDING DJ", "awayl": "MIC AWAY FROM THE SPEAKER",
                          "mic": "MICROPHONE"}},
             "ar_sa": {"follow": ("تابعنا", "الجاي: القلم الفسفوري"),
-                      "stat": [("1898", "أول جهاز كهربائي"), ("ثقيل", "كبير وثقيل"), ("6 V", "بطارية")],
+                      "stat": [("1898", "أول جهاز كهربائي"), ("XL", "كبير وثقيل"), ("6 V", "بطارية")],
                       "L": {"name": "جهاز السمع", "haw": "جهاز سمع يصفّر", "wedmic": "مايك عرس يصفّر",
                             "leakout": "الصوت يطلع من الأذن", "intomic": "ويرجع لمايكه", "howstop": "كيف توقفه؟",
                             "keepin": "احبس الصوت داخل الأذن", "snug": "تركيب مضبوط", "vent": "فتحة صغيرة",
