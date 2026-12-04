@@ -1,0 +1,43 @@
+episode: sm14                     # Survival Mode 14: You vs Danger (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-05
+video:
+  en: media/sm14-en.mp4
+  ar: media/sm14-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm14 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, and a posting run needs about 2 to open the account plus 1 per target: the
+# English TikTok + Instagram posts of sm11, sm12, sm13 and sm14 cannot be queued before Dec 10 either, unless the owner upgrades
+# Buffer or posts media/sm14-en.mp4 and media/sm14-ar.mp4 by hand. Read state/buffer-quota.json before a release.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-05T20:15:00Z"      # 12:15 PT Sat Dec 5; the full video goes public on YouTube at 10:00 PT
+  title: "The Longest Plug Pin Carries No Electricity 🔌 Survival Mode: You vs Danger"
+  text: |
+    No shock. No fall. No crash. 🔌
+    Level 1: The kitchen. The longest pin on a plug carries no electricity at all. If a wire touches a toaster's metal case, the long pin links the case to the ground, so the extra current flows away and a fuse melts.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the shock, the fall, the crash or the dark? 👇
+  tags:
+    tiktok: "#survival #engineering #plug #howitworks #learnontiktok"
+    instagram: "#survival #engineering #plug #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-05T18:30:00Z"      # 10:30 PT Sat Dec 5 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "أطول رجل في الفيشة ما تشيل كهرباء 🔌 طور البقاء: أنت ضد الخطر"
+  text:
+    default: |
+      بدون صعقة. بدون سقوط. بدون حادث. 🔌
+      المرحلة الأولى: المطبخ. أطول رجل في الفيشة ما تشيل كهرباء أبد. ولو سلك لمس جسم التوستر المعدني، الرجل الطويلة توصّله بالأرض، فالكهرباء الزايدة تهرب وفيوز صغير يحترق.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يهزمك أول: الصعقة، ولا السقوط، ولا الحادث، ولا الظلام؟ 👇
+    tiktok: |
+      بدون صعقة. بدون سقوط. بدون حادث. 🔌
+      المرحلة الأولى: المطبخ. أطول رجل في الفيشة ما تشيل كهرباء أبد. ولو سلك لمس جسم التوستر المعدني، الرجل الطويلة توصّله بالأرض، فالكهرباء الزايدة تهرب وفيوز صغير يحترق.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يهزمك أول: الصعقة، ولا السقوط، ولا الحادث، ولا الظلام؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #الفيشة #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #الفيشة #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

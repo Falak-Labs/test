@@ -1,0 +1,74 @@
+# Survival Mode 14: You vs Danger. Four things built to keep you safe: the long pin of a three-pin plug (the shock), a round
+# manhole cover (the fall), a curved side mirror (the crash) and the dimmed lights of an airplane cabin (the dark). The order
+# runs from the kitchen to the street, the highway and the sky.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (137, 132, 138, 140): Miles in English and Mansour in Arabic read the show's own lines AND
+# the four builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white
+# Saudi dialect with easy words (the Nov 30 rule); English has no tags and no slang.
+# "No shock. No fall. No crash." names three of the four; the dimmed cabin is the surprise of the final level.
+# Worlds: the kitchen, the street, the highway, the cabin. Bosses: the shock, the fall, the crash, the dark.
+# Joke row: TIMES YOU GOT HURT 0; line 8 says nobody got hurt, not even your bare foot on a plug (the plug build's own joke).
+levels:
+  - kit: plugpin
+    music: desert
+    color: "#FFD08A"
+    shot: 16.0                        # the toaster glowing pink with sparks and a red "!" (on screen 15.5-18.6 s in English, 14.5-17.4 s in Arabic)
+    still: 16.6
+    en: {world: "THE KITCHEN", boss: "THE SHOCK", sub: "A PIN  ·  WITH NO POWER", unlocked: "THE LONG PIN",
+         stamp: "A SHOCK", chips: [["3", "PINS ON THE PLUG"], ["1947", "THE PLUG BEGAN"], ["1984", "PIN SLEEVES BEGAN"]]}
+    ar: {world: "المطبخ", boss: "الصعقة", sub: "رجل بدون كهرباء", unlocked: "الرجل الطويلة",
+         stamp: "صعقة", chips: [["3", "رجول في الفيشة"], ["1947", "بداية الفيشة"], ["1984", "أغطية الرجول"]]}
+  - kit: manhole
+    music: oasis
+    color: "#6FE0C0"
+    en: {shot: 26.1, still: 26.4,     # a truck over the shaft (it drives in from the left, is above the shaft 26.0-27.0 s and leaves to the right by 28 s)
+         world: "THE STREET", boss: "THE FALL", sub: "ROUND  ·  NEVER FALLS IN", unlocked: "THE ROUND LID",
+         stamp: "A TRUCK", chips: [["60 cm", "WIDE, MOST COVERS"], ["100 kg", "SOME WEIGH MORE"], ["0", "TIMES IT FALLS IN"]]}
+    ar: {shot: 28.8, still: 29.0,     # the same truck moment, about 2.7 s later in Arabic (above the shaft 28.8-29.8 s; gone by 30.2 s)
+         world: "الشارع", boss: "السقوط", sub: "غطاء مدوّر", unlocked: "الغطاء المدوّر",
+         stamp: "شاحنة", chips: [["60 cm", "عرض أغلب الأغطية"], ["100 kg", "وزن بعضها أكثر"], ["0", "مرة يسقط فيها"]]}
+  - kit: sidemirror
+    music: arctic
+    color: "#FF8F6B"
+    en: {shot: 41.1, still: 41.5,     # seen from above: the blue car, its view cones and the orange car hiding beside it (red "!" at 41.0-41.75 s)
+         world: "THE HIGHWAY", boss: "THE CRASH", sub: "A MIRROR  ·  THAT SHRINKS", unlocked: "THE CURVED MIRROR",
+         stamp: "BLIND SPOT", chips: [["USA", "DRIVER'S MIRROR FLAT"], ["EU", "NO WARNING NEEDED"], ["1", "SHOULDER GLANCE"]]}
+    ar: {shot: 42.8, still: 43.0,     # the same picture, about 1.7 s later in Arabic (red "!" at 42.75-43.5 s)
+         world: "الطريق السريع", boss: "الحادث", sub: "مراية تصغّر", unlocked: "المراية المقوسة",
+         stamp: "نقطة عمياء", chips: [["USA", "مراية السواق مسطحة"], ["EU", "التحذير مو مطلوب"], ["1", "التفاتة فوق الكتف"]]}
+  - kit: cabinlights
+    music: ondol
+    color: "#7CC4FF"
+    en: {shot: 14.3, still: 14.5,     # the big eye in the dark with the window, chair and lamp coming up (English cuts to the cabin at about 15.5 s)
+         world: "THE CABIN", boss: "THE DARK", sub: "DIMMED  ·  FOR TAKE-OFF", unlocked: "THE DIM CABIN",
+         stamp: "LIGHTS OUT", chips: [["20-30", "MINUTES EYES NEED"], ["2", "TAKE-OFF + LANDING"], ["EXIT", "SIGNS GLOW WHEN DIM"]]}
+    ar: {shot: 14.8, still: 15.0,     # the same eye picture (Arabic holds it to about 16.5 s)
+         world: "الكابينة", boss: "الظلام", sub: "إضاءة خافتة", unlocked: "الإضاءة الخافتة",
+         stamp: "ظلام", chips: [["20-30", "دقيقة تحتاجها عيونك"], ["2", "الإقلاع والهبوط"], ["EXIT", "علامة الخروج تنوّر"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS DANGER"
+  ribbon: "YOU VS DANGER"
+  ribbon_icon: shield
+  ribbon_crossed: false
+  no_icons: [bolt, down, airbag]
+  result_label: "TIMES YOU GOT HURT"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: survived, stat: hurt}
+  emph: [SHOCK, FALL, CRASH, FOUR, THINGS, SAFE, CONGRATS, SURVIVED, DANGER, KITCHEN, WIRE, TOASTER, METAL, STREET, SQUARE,
+         LID, HOLE, HIGHWAY, MIRROR, CURVED, CAR, HIDE, CABIN, DARK, NOTHING, HURT, PLUG, BARE, FOOT, PIN, ROUND, DIM,
+         BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد الخطر"
+  ribbon: "أنت ضد الخطر"
+  ribbon_icon: shield
+  ribbon_crossed: false
+  no_icons: [bolt, down, airbag]
+  result_label: "كم مرة تأذيت؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "نجوت", stat: "تأذى"}
+  emph: ["صعقة", "سقوط", "حادث", "أربعة", "تحميك", "ومبروك", "نجوت", "الخطر", "المطبخ", "التوستر", "يكهربك", "الشارع",
+         "المربع", "يسقط", "الطريق", "السريع", "المقوسة", "بعيدة", "تختبي", "الكابينة", "ظلام", "تأذى", "الحافية", "الفيشة",
+         "الصعقة", "والسقوط", "والحادث", "والظلام", "طويلة", "مدوّر", "خافتة", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
