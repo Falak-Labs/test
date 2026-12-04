@@ -129,9 +129,9 @@ episodes:
   - {slug: ep124-blackbox, kit: blackbox, look: 2, retired: true}
   - {slug: ep125-touchscreen, kit: touchscreen, look: 2, retired: true}
   - {slug: ep126-gps, kit: gps, look: 2, retired: true}
-  - {slug: ep127-golfball, kit: golfball, look: 2}
-  - {slug: ep128-seacable, kit: seacable, look: 2}
-  - {slug: ep129-tappay, kit: tappay, look: 2}
+  - {slug: ep127-golfball, kit: golfball, look: 2, retired: true}
+  - {slug: ep128-seacable, kit: seacable, look: 2, retired: true}
+  - {slug: ep129-tappay, kit: tappay, look: 2, retired: true}
   - {slug: ep130-halo, kit: halo, look: 2}
   - {slug: ep131-velcro, kit: velcro, look: 2}
   - {slug: ep132-manhole, kit: manhole, look: 2}
@@ -147,3 +147,6 @@ episodes:
   - {slug: ep142-stethoscope, kit: stethoscope, look: 2}
   - {slug: ep143-babyscan, kit: babyscan, look: 2}
   - {slug: ep144-coalarm, kit: coalarm, look: 2}
+  - {slug: ep145-hearingaid, kit: hearingaid, look: 2}
+  - {slug: ep146-highlighter, kit: highlighter, look: 2}
+  - {slug: ep147-bathscale, kit: bathscale, look: 2}
