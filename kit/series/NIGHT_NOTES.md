@@ -4555,3 +4555,64 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   [skip ci], dispatch nothing, say so first in the owner message; its slots are Sunday Dec 6 PT's last three (see DATES above). (4)
   When English requests are back: move the `at:` of the waiting posts to free future slots BEFORE the run (post.py turns a past
   `at:` into now + 2 min, so several posts would go out together and the `next:` chain would be out of order).
+
+## Dec 4 2026 (show run, 13:17 PT): Survival Mode 14 "You vs Danger" (sm14) for Sat Dec 5; the fourth show episode made only of STYLE v4 builds
+- TODAY Fri Dec 4 PT, TOMORROW Sat Dec 5 PT. Run 13:17-14:10 PT; hand-off done about 14:00 PT (main 812d6d57 for the shorts, posts and
+  texts; `show` branch replaced by handoff.py).
+- Step 0. A Tools status run (47427991302, 13:22 PT, state commit 46233d5b) refreshed state/*.json; state/buffer-quota.json is unchanged
+  (read again at 14:03 PT): English 2, Arabic 0 (seen Dec 1 21:39Z), resets about Dec 10 (06:33Z / 08:15Z); no Buffer request was spent.
+  `yt_desk.py check`: nothing overdue. The ledger shows the main chat uploaded sm13 at 16:53-17:00 PT on Dec 3 (ids in the project doc).
+  list_triggers (recurring false) at 14:05 PT: the main chat's afternoon round is set for 00:45Z Dec 5 (16:45 PT today), its evening
+  round for 05:30Z (21:30 PT). The Arabic TikTok posts of sm03 and sm04 still read "error" (TikTok's "potential spam", Nov 23-24): not
+  requeued, Arabic has 0 requests. posts/sm11.yml to sm13.yml still hold all six targets.
+- Pick: plugpin (137), manhole (132), sidemirror (138), cabinlights (140): four STYLE v4 builds, Miles in English and Mansour in Arabic,
+  one calm voice through each cut. Idea: FOUR SMALL THINGS THAT KEEP YOU SAFE FROM DANGER, "No shock. No fall. No crash." (بدون صعقة. بدون
+  سقوط. بدون حادث.). Order = the kitchen, the street, the highway, the cabin. Worlds THE KITCHEN / THE STREET / THE HIGHWAY / THE CABIN
+  (المطبخ / الشارع / الطريق السريع / الكابينة); bosses THE SHOCK / THE FALL / THE CRASH / THE DARK (الصعقة / السقوط / الحادث / الظلام);
+  stamps A SHOCK / A TRUCK / BLIND SPOT / LIGHTS OUT (صعقة / شاحنة / نقطة عمياء / ظلام); joke row `TIMES YOU GOT HURT 0` (كم مرة تأذيت؟);
+  line 8 "nobody got hurt. Not even your bare foot on a plug." Chips only from the builds' scripts (3 pins, 1947, 1984; 60 cm, 100 kg, 0;
+  USA, EU, 1; 20-30, 2, EXIT). The ribbon has a shield (`ribbon_icon: shield`, `ribbon_crossed: false`); the cold open reuses the bolt,
+  down-arrow and airbag icons, so no new icon and no change to layout.py or build_show.py. The builds were chosen because their media is
+  still in media/ (no history deepening). cabinlights (140) posts today 16:00 PT, so it is out before the show's Dec 5 slots.
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 677 characters / 135 words, AR 572 characters / 94 words. check_plain OK. Whisper small
+  (sherpa-onnx, model fetched with curl from the k2-fsa release as the README says, about a minute): EN only the digits "one/two/three"
+  heard as "1/2/3" (3 of 135 words); AR weak lines none (worst line 4 at 11%). No retakes. Cost 1,249 voice characters (EN 677 + AR 572;
+  closing lines reused), one voice run (47429362565, 21:31Z, 5 minutes).
+- Shots (flash + thumbnail), picked from contact sheets of both languages, each language with its own time where the builds differ:
+  plugpin 16.0 / still 16.6 (the toaster glowing pink with sparks and the red "!": 15.5-18.6 s in English, 14.5-17.4 s in Arabic);
+  manhole EN 26.1 / 26.4, AR 28.8 / 29.0 (the truck over the shaft: it is above it 26.0-27.0 s in English and 28.8-29.8 s in Arabic;
+  the default shots, 27.4 and 29.7, caught a truck that had left the frame); sidemirror EN 41.1 / 41.5, AR 42.8 / 43.0 (the blue car,
+  its view cones and the orange car beside it); cabinlights EN 14.3 / 14.5, AR 14.8 / 15.0 (the big eye in the dark; the English build
+  cuts to the cabin at about 15.5 s, which the default window hit). The 25-frame windows were looked at on a 24-tile strip, both languages.
+- Cuts (QA): English full 4:46.1 (-14.0 LUFS, true peak -2.1 dBFS; 86.9 MB from the mux, 81.3 MB after the copy re-encode at crf 22;
+  chapters 0:00 0:12 1:18 2:19 3:26 4:25), short 1:28.1 (-14.0, -2.0; 28.8 MB at crf 21); Arabic full 5:04.0 (-14.0, -2.1; 86.6 MB from
+  the mux, 81.3 MB at crf 22; chapters 0:00 0:13 1:20 2:26 3:37 4:41; a few seconds over 5:00, as sm11's 5:09), short 1:31.6 (-14.0, -1.9;
+  28.4 MB). Looked at: the stills sheets before the long renders, then contact sheets pulled from the FINAL files (every 5 s from both
+  full cuts, every 3 s from both shorts, both cold opens at 4 fps, the level 3 and level 4 clear panels at 1 fps, the results card and last
+  frame of both full cuts, both thumbnails): words readable, the right boss on each level, Arabic right to left, the YouTube card on both
+  shorts, the subscribe pill on the last frame of the full cuts. Only blemish: a fading caption ghosts behind the score of the English
+  level 4 clear panel for a frame or two. Render on 2 CPUs, the four cuts overlapping (13:43-13:57 PT): frames of the full cuts 608 s (EN)
+  and 629 s (AR), shorts 284 s (EN) and 302 s (AR). "Broken pipe / Error muxing a packet" at the end of the full renders is harmless
+  (8,582 and 9,120 frames counted).
+- LESSON, the full cut is VERTICAL (1080x1920) like the short: tile the contact sheets from it at 270x480 (6x2), not 16:9; the first
+  sheet I made at 480x270 came out squashed and had to be redone.
+- Hand-off: media/sm14-en.mp4 + media/sm14-ar.mp4, posts/sm14.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm14.yml (date 2026-12-05), on main with [skip ci] (no posting run, no
+  Buffer request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short 12:15
+  on Sat Dec 5 (again "push negotiation failed; proceeding anyway", then pushed, with GitHub's size warning for the two full cuts).
+  sheet.json, both full cuts, both thumbnails and both shorts answer 200 with the exact sizes (81,301,579 / 81,317,295 / 152,783 /
+  134,480 / 28,807,757 / 28,402,266 bytes). The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's easy dialect;
+  the Arabic TikTok text has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm14's TikTok +
+  Instagram shorts stay on hold in posts/sm14.yml (its header says so), like sm11's to sm13's; a release now would only spend the last 2
+  requests. The owner's call: upgrade Buffer's API, or post media/sm11-*.mp4 to media/sm14-*.mp4 by hand (captions in posts/), or wait
+  for the reset. YouTube is not affected. The next show run expects the same for sm15.
+- Stock after sm14 (stock.py): the Mansour group lists 30 builds, 29 without hagiasophia. Free at the next run (Dec 5, 13:17 PT): taipei,
+  petronas, chairlift, resurfacer, eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all
+  posted), offside (121), popcorn (123), blackbox (124), velcro (131), dubaifountain (134) (posted by Dec 3), toothpaste (136),
+  fanswitch (139), contrail (141) (post Dec 4 06:00, 13:30, 18:30 PT) and stethoscope, babyscan, coalarm (142-144, post Sat Dec 5
+  06:00-11:00 PT): 23. NOT free yet: hearingaid, highlighter, bathscale (145-147, Dec 5 13:30, 16:00, 18:30 PT) and tapexray, dashcam,
+  shampoo (148-150, Sun Dec 6 06:00-11:00 PT). Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings
+  (harbourbridge, akashi, chairlift), the factory (sodacan, floatglass, towercrane + one).
+- Project doc claude/build-it-4-minute-show.md updated (status row 14, row 13's YouTube links from the ledger, the episode 14 format
+  bullet, its shots and voice cost, stock counts).
