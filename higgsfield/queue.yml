@@ -920,6 +920,21 @@
 #    did not exist that sits in the verbatim part, so never use the tail; a reader cannot see link text or tell straight
 #    from curly quotes (it works on converted markdown). Zero list now: label printer, press stud, fog machine, liquid
 #    nitrogen, whipped cream, snow cone, spray can. Queue unchanged; no video job, no pair (point 3).
+# 66) Dec 3 20:04 entry (run 237, cloud, no Chrome; ToolSearch found no browser tool, see point 64): NEW in ideas.md (entry 20:04;
+#    Project brief claude/build-it-fog-disco-spray-can.md): three more everyday builds at zero as builds before today, each with
+#    a chain of breaks and fixes, hooks graded with check_hook.py's grade() (12 of 13 passed; one 19-word spray-can hook failed)
+#    and cautions: the fog machine (a Wed Dec 30 New Year's Eve build; pump, hot metal block, flashing, cool air, a thermostat;
+#    the 1934 'nitrogen smoke' is one page, no first-machine line, no dry ice or nitrogen try), the disco ball (Tue Dec 29;
+#    hundreds of mirrors, one spotlight, a slow motor; 'a 1917 patent' at most, no name, the pages disagree; the eclipse-viewing
+#    line is out) and the spray can (evergreen; a liquid gas that keeps pushing, a tube, a spring valve, a rattle ball; no
+#    Norwegian patent year, a US patent in 1931; no war, inhalant or Watergate line). Check round: 54 strings, 36 found as
+#    written, 17 partial, 1 hyphen mismatch. Reader lessons: ask the reader for the 60 characters before any number sentence
+#    (the '1,000 cubic meters in 30 seconds' line was security smoke, not stage fog); Wikipedia text can hold non-breaking
+#    hyphens, so copy a string from the first report. Zero list now: label printer, press stud, liquid nitrogen, whipped cream,
+#    snow cone; new zero names: cuckoo clock, laser pointer, strobe light, karaoke machine, party blower, soda siphon, bubble
+#    machine, bottle opener (the party popper is left out on purpose, the glow stick is already an item). Year in Search 2026,
+#    Spotify Wrapped 2026 and Year on TikTok 2026 were not live at about 20:00 PT: re-search Dec 4 and 5. Queue unchanged
+#    (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
