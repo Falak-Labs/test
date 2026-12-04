@@ -1,0 +1,14 @@
+A dash cam records your whole drive and never runs out of space.
+But a small card holds only about four hours. So how does it keep going?
+So it records in short clips. When the card is full, it records over the oldest one.
+But it erases old clips without asking. What keeps it from erasing a crash?
+So a motion sensor inside feels the car stop hard. It locks that clip, so nothing can record over it.
+But power goes off when you park. How does it save its last clip?
+So it keeps a small battery, or a capacitor that stores a little energy, just for this.
+But a parked car sees an empty street for hours. Why record all of that?
+So parking mode waits. It records only when the sensor feels a bump or the camera sees movement.
+Follow along, because next we are building shampoo.
+It never fills up, because it records over old clips, and a sensor locks the one that matters.
+In 2013, most videos of a meteor over a Russian city came from dash cams.
+And congrats, you just built a dash cam yourself.
+And yes, it saw you park on the fourth try.
