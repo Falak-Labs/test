@@ -904,6 +904,22 @@
 #    machine and haze machine), liquid nitrogen, tinsel, whipped cream, snow cone; new zero names: slush machine (Slurpee),
 #    spray can, waffle iron. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair
 #    (point 3).
+# 65) Dec 3 19:23 entry, second pass of run 236 (cloud, no Chrome; ToolSearch found no browser tool, see point 64): NEW in
+#    ideas.md (entry 19:23; Project brief claude/build-it-slush-waffle-tinsel.md): three more everyday builds at zero as
+#    builds before today, each with a chain of breaks and fixes, hooks graded with check_hook.py's grade() (all 15 passed)
+#    and cautions: the slush machine (sugar is the antifreeze and the stirring never stops; the sugar windows differ, 12-22
+#    percent on one page and under 10 or over 15 spoiled on another, so no figure; the patent year is 1960 on one page and
+#    1962 on another; the first machines used a car's air conditioner on two pages; brand names out), the waffle iron (the
+#    steam has to get out; 350 degrees F is one patent's example; a patent in 1869 is safe, 'the first' is not; the pages
+#    give three different reasons for the grid, so a script does not say why; host presses and communion wafers are the
+#    religion rule) and tinsel (a Christmas-week build, Tue Dec 22 / Wed Dec 23, English cut only; silver first and plastic
+#    last on all five pages, the metals in between differ, so leave them out; the FDA did not formally ban lead tinsel on
+#    one page and 'could no longer be sold' on another, so no word 'banned'; no Nativity line, no lead-poisoning symptoms,
+#    no pets). Check round: 50 strings, all found as written. Reader lessons: a long Wikipedia page (Waffle, 72,619
+#    characters) comes back word for word only for the first 39,955; the model summary of the tail wrongly said a sentence
+#    did not exist that sits in the verbatim part, so never use the tail; a reader cannot see link text or tell straight
+#    from curly quotes (it works on converted markdown). Zero list now: label printer, press stud, fog machine, liquid
+#    nitrogen, whipped cream, snow cone, spray can. Queue unchanged; no video job, no pair (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
