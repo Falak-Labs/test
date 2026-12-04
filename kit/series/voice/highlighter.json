@@ -1,0 +1,1093 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 66.083,
+ "words": 194,
+ "words_per_sec": 2.94,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.202,
+   "text": "A highlighter has no battery but its yellow ink still seems to glow.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.08
+    },
+    {
+     "w": "highlighter",
+     "start": 0.16,
+     "end": 0.64
+    },
+    {
+     "w": "has",
+     "start": 0.72,
+     "end": 0.88
+    },
+    {
+     "w": "no",
+     "start": 1.04,
+     "end": 1.12
+    },
+    {
+     "w": "battery",
+     "start": 1.2,
+     "end": 1.68
+    },
+    {
+     "w": "but",
+     "start": 1.92,
+     "end": 2.0
+    },
+    {
+     "w": "its",
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "w": "yellow",
+     "start": 2.24,
+     "end": 2.48
+    },
+    {
+     "w": "ink",
+     "start": 2.56,
+     "end": 2.8
+    },
+    {
+     "w": "still",
+     "start": 2.96,
+     "end": 3.2
+    },
+    {
+     "w": "seems",
+     "start": 3.28,
+     "end": 3.52
+    },
+    {
+     "w": "to",
+     "start": 3.56,
+     "end": 3.6
+    },
+    {
+     "w": "glow.",
+     "start": 3.68,
+     "end": 4.32
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.552,
+   "end": 9.136,
+   "text": "Plain yellow ink would cover your words. So where does the glow come from?",
+   "words": [
+    {
+     "w": "Plain",
+     "start": 4.552,
+     "end": 4.952
+    },
+    {
+     "w": "yellow",
+     "start": 5.032,
+     "end": 5.272
+    },
+    {
+     "w": "ink",
+     "start": 5.432,
+     "end": 5.672
+    },
+    {
+     "w": "would",
+     "start": 5.792,
+     "end": 5.912
+    },
+    {
+     "w": "cover",
+     "start": 6.032,
+     "end": 6.152
+    },
+    {
+     "w": "your",
+     "start": 6.232,
+     "end": 6.392
+    },
+    {
+     "w": "words.",
+     "start": 6.632,
+     "end": 7.012
+    },
+    {
+     "w": "So",
+     "start": 7.212,
+     "end": 7.452
+    },
+    {
+     "w": "where",
+     "start": 7.692,
+     "end": 7.852
+    },
+    {
+     "w": "does",
+     "start": 7.932,
+     "end": 8.012
+    },
+    {
+     "w": "the",
+     "start": 8.052,
+     "end": 8.092
+    },
+    {
+     "w": "glow",
+     "start": 8.172,
+     "end": 8.492
+    },
+    {
+     "w": "come",
+     "start": 8.612,
+     "end": 8.732
+    },
+    {
+     "w": "from?",
+     "start": 8.852,
+     "end": 9.292
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.486,
+   "end": 14.083,
+   "text": "So a highlighter uses see-through ink, and your words still show through the yellow.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.486,
+     "end": 9.716
+    },
+    {
+     "w": "a",
+     "start": 9.876,
+     "end": 9.956
+    },
+    {
+     "w": "highlighter",
+     "start": 10.036,
+     "end": 10.516
+    },
+    {
+     "w": "uses",
+     "start": 10.596,
+     "end": 10.916
+    },
+    {
+     "w": "see-through",
+     "start": 10.996,
+     "end": 11.476
+    },
+    {
+     "w": "ink,",
+     "start": 11.556,
+     "end": 12.036
+    },
+    {
+     "w": "and",
+     "start": 12.116,
+     "end": 12.196
+    },
+    {
+     "w": "your",
+     "start": 12.276,
+     "end": 12.356
+    },
+    {
+     "w": "words",
+     "start": 12.516,
+     "end": 12.676
+    },
+    {
+     "w": "still",
+     "start": 12.756,
+     "end": 12.996
+    },
+    {
+     "w": "show",
+     "start": 13.076,
+     "end": 13.236
+    },
+    {
+     "w": "through",
+     "start": 13.316,
+     "end": 13.476
+    },
+    {
+     "w": "the",
+     "start": 13.516,
+     "end": 13.556
+    },
+    {
+     "w": "yellow.",
+     "start": 13.636,
+     "end": 14.196
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.433,
+   "end": 17.995,
+   "text": "But see-through ink looks pale. What makes it look so bright?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.433,
+     "end": 14.576
+    },
+    {
+     "w": "see-through",
+     "start": 14.736,
+     "end": 15.136
+    },
+    {
+     "w": "ink",
+     "start": 15.216,
+     "end": 15.456
+    },
+    {
+     "w": "looks",
+     "start": 15.576,
+     "end": 15.696
+    },
+    {
+     "w": "pale.",
+     "start": 15.856,
+     "end": 16.456
+    },
+    {
+     "w": "What",
+     "start": 16.606,
+     "end": 16.766
+    },
+    {
+     "w": "makes",
+     "start": 16.846,
+     "end": 17.006
+    },
+    {
+     "w": "it",
+     "start": 17.046,
+     "end": 17.086
+    },
+    {
+     "w": "look",
+     "start": 17.166,
+     "end": 17.246
+    },
+    {
+     "w": "so",
+     "start": 17.366,
+     "end": 17.486
+    },
+    {
+     "w": "bright?",
+     "start": 17.686,
+     "end": 18.126
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.345,
+   "end": 25.515,
+   "text": "A dye in the ink soaks up light you cannot see and gives it back as yellow. So the stripe sends out yellow light of its own.",
+   "words": [
+    {
+     "w": "A",
+     "start": 18.345,
+     "end": 18.494
+    },
+    {
+     "w": "dye",
+     "start": 18.534,
+     "end": 18.814
+    },
+    {
+     "w": "in",
+     "start": 18.854,
+     "end": 18.894
+    },
+    {
+     "w": "the",
+     "start": 18.974,
+     "end": 19.054
+    },
+    {
+     "w": "ink",
+     "start": 19.134,
+     "end": 19.454
+    },
+    {
+     "w": "soaks",
+     "start": 19.614,
+     "end": 19.854
+    },
+    {
+     "w": "up",
+     "start": 19.934,
+     "end": 20.014
+    },
+    {
+     "w": "light",
+     "start": 20.094,
+     "end": 20.254
+    },
+    {
+     "w": "you",
+     "start": 20.334,
+     "end": 20.414
+    },
+    {
+     "w": "cannot",
+     "start": 20.494,
+     "end": 20.814
+    },
+    {
+     "w": "see",
+     "start": 20.974,
+     "end": 21.374
+    },
+    {
+     "w": "and",
+     "start": 21.454,
+     "end": 21.534
+    },
+    {
+     "w": "gives",
+     "start": 21.587,
+     "end": 21.694
+    },
+    {
+     "w": "it",
+     "start": 21.774,
+     "end": 21.934
+    },
+    {
+     "w": "back",
+     "start": 22.094,
+     "end": 22.254
+    },
+    {
+     "w": "as",
+     "start": 22.334,
+     "end": 22.414
+    },
+    {
+     "w": "yellow.",
+     "start": 22.494,
+     "end": 23.084
+    },
+    {
+     "w": "So",
+     "start": 23.124,
+     "end": 23.164
+    },
+    {
+     "w": "the",
+     "start": 23.244,
+     "end": 23.324
+    },
+    {
+     "w": "stripe",
+     "start": 23.404,
+     "end": 23.724
+    },
+    {
+     "w": "sends",
+     "start": 23.764,
+     "end": 23.964
+    },
+    {
+     "w": "out",
+     "start": 24.044,
+     "end": 24.204
+    },
+    {
+     "w": "yellow",
+     "start": 24.284,
+     "end": 24.524
+    },
+    {
+     "w": "light",
+     "start": 24.604,
+     "end": 24.764
+    },
+    {
+     "w": "of",
+     "start": 24.844,
+     "end": 24.924
+    },
+    {
+     "w": "its",
+     "start": 25.004,
+     "end": 25.084
+    },
+    {
+     "w": "own.",
+     "start": 25.164,
+     "end": 25.644
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.865,
+   "end": 30.592,
+   "text": "But it does not glow in a dark room. The glow stops the moment the light stops.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.865,
+     "end": 26.025
+    },
+    {
+     "w": "it",
+     "start": 26.105,
+     "end": 26.185
+    },
+    {
+     "w": "does",
+     "start": 26.305,
+     "end": 26.425
+    },
+    {
+     "w": "not",
+     "start": 26.545,
+     "end": 26.665
+    },
+    {
+     "w": "glow",
+     "start": 26.745,
+     "end": 27.065
+    },
+    {
+     "w": "in",
+     "start": 27.105,
+     "end": 27.145
+    },
+    {
+     "w": "a",
+     "start": 27.225,
+     "end": 27.265
+    },
+    {
+     "w": "dark",
+     "start": 27.305,
+     "end": 27.545
+    },
+    {
+     "w": "room.",
+     "start": 27.625,
+     "end": 28.175
+    },
+    {
+     "w": "The",
+     "start": 28.215,
+     "end": 28.255
+    },
+    {
+     "w": "glow",
+     "start": 28.335,
+     "end": 28.495
+    },
+    {
+     "w": "stops",
+     "start": 28.655,
+     "end": 29.055
+    },
+    {
+     "w": "the",
+     "start": 29.135,
+     "end": 29.295
+    },
+    {
+     "w": "moment",
+     "start": 29.375,
+     "end": 29.615
+    },
+    {
+     "w": "the",
+     "start": 29.655,
+     "end": 29.695
+    },
+    {
+     "w": "light",
+     "start": 29.775,
+     "end": 29.935
+    },
+    {
+     "w": "stops.",
+     "start": 30.015,
+     "end": 30.735
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.942,
+   "end": 36.277,
+   "text": "So under a black light, which sends out light you cannot see, the ink glows hard.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.942,
+     "end": 31.182
+    },
+    {
+     "w": "under",
+     "start": 31.422,
+     "end": 31.662
+    },
+    {
+     "w": "a",
+     "start": 31.702,
+     "end": 31.742
+    },
+    {
+     "w": "black",
+     "start": 31.822,
+     "end": 32.142
+    },
+    {
+     "w": "light,",
+     "start": 32.302,
+     "end": 32.622
+    },
+    {
+     "w": "which",
+     "start": 32.702,
+     "end": 32.782
+    },
+    {
+     "w": "sends",
+     "start": 32.862,
+     "end": 33.102
+    },
+    {
+     "w": "out",
+     "start": 33.182,
+     "end": 33.262
+    },
+    {
+     "w": "light",
+     "start": 33.382,
+     "end": 33.502
+    },
+    {
+     "w": "you",
+     "start": 33.582,
+     "end": 33.662
+    },
+    {
+     "w": "cannot",
+     "start": 33.742,
+     "end": 34.062
+    },
+    {
+     "w": "see,",
+     "start": 34.222,
+     "end": 34.762
+    },
+    {
+     "w": "the",
+     "start": 34.842,
+     "end": 34.922
+    },
+    {
+     "w": "ink",
+     "start": 35.002,
+     "end": 35.242
+    },
+    {
+     "w": "glows",
+     "start": 35.322,
+     "end": 35.642
+    },
+    {
+     "w": "hard.",
+     "start": 35.802,
+     "end": 36.442
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.627,
+   "end": 39.131,
+   "text": "But why is yellow the most common color?",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.627,
+     "end": 36.774
+    },
+    {
+     "w": "why",
+     "start": 37.014,
+     "end": 37.174
+    },
+    {
+     "w": "is",
+     "start": 37.254,
+     "end": 37.414
+    },
+    {
+     "w": "yellow",
+     "start": 37.574,
+     "end": 37.894
+    },
+    {
+     "w": "the",
+     "start": 37.934,
+     "end": 37.974
+    },
+    {
+     "w": "most",
+     "start": 38.054,
+     "end": 38.294
+    },
+    {
+     "w": "common",
+     "start": 38.374,
+     "end": 38.614
+    },
+    {
+     "w": "color?",
+     "start": 38.694,
+     "end": 39.254
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.481,
+   "end": 44.133,
+   "text": "Yellow is the best color for photocopies, because it leaves no shadow on the copy.",
+   "words": [
+    {
+     "w": "Yellow",
+     "start": 39.481,
+     "end": 39.881
+    },
+    {
+     "w": "is",
+     "start": 39.961,
+     "end": 40.121
+    },
+    {
+     "w": "the",
+     "start": 40.201,
+     "end": 40.281
+    },
+    {
+     "w": "best",
+     "start": 40.361,
+     "end": 40.601
+    },
+    {
+     "w": "color",
+     "start": 40.681,
+     "end": 40.921
+    },
+    {
+     "w": "for",
+     "start": 40.961,
+     "end": 41.001
+    },
+    {
+     "w": "photocopies,",
+     "start": 41.081,
+     "end": 42.041
+    },
+    {
+     "w": "because",
+     "start": 42.161,
+     "end": 42.281
+    },
+    {
+     "w": "it",
+     "start": 42.321,
+     "end": 42.361
+    },
+    {
+     "w": "leaves",
+     "start": 42.441,
+     "end": 42.681
+    },
+    {
+     "w": "no",
+     "start": 42.761,
+     "end": 42.921
+    },
+    {
+     "w": "shadow",
+     "start": 43.081,
+     "end": 43.401
+    },
+    {
+     "w": "on",
+     "start": 43.481,
+     "end": 43.561
+    },
+    {
+     "w": "the",
+     "start": 43.601,
+     "end": 43.641
+    },
+    {
+     "w": "copy.",
+     "start": 43.721,
+     "end": 44.361
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.483,
+   "end": 48.094,
+   "text": "Follow along, because next we are building a bathroom scale.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 44.483,
+     "end": 44.764
+    },
+    {
+     "w": "along,",
+     "start": 44.844,
+     "end": 45.404
+    },
+    {
+     "w": "because",
+     "start": 45.564,
+     "end": 45.724
+    },
+    {
+     "w": "next",
+     "start": 45.924,
+     "end": 46.124
+    },
+    {
+     "w": "we",
+     "start": 46.284,
+     "end": 46.364
+    },
+    {
+     "w": "are",
+     "start": 46.444,
+     "end": 46.524
+    },
+    {
+     "w": "building",
+     "start": 46.724,
+     "end": 46.924
+    },
+    {
+     "w": "a",
+     "start": 46.964,
+     "end": 47.004
+    },
+    {
+     "w": "bathroom",
+     "start": 47.164,
+     "end": 47.564
+    },
+    {
+     "w": "scale.",
+     "start": 47.644,
+     "end": 48.204
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.444,
+   "end": 53.804,
+   "text": "A highlighter glows because its ink soaks up light you cannot see, and gives back yellow.",
+   "words": [
+    {
+     "w": "A",
+     "start": 48.444,
+     "end": 48.604
+    },
+    {
+     "w": "highlighter",
+     "start": 48.804,
+     "end": 49.084
+    },
+    {
+     "w": "glows",
+     "start": 49.164,
+     "end": 49.644
+    },
+    {
+     "w": "because",
+     "start": 49.724,
+     "end": 49.964
+    },
+    {
+     "w": "its",
+     "start": 50.084,
+     "end": 50.204
+    },
+    {
+     "w": "ink",
+     "start": 50.284,
+     "end": 50.524
+    },
+    {
+     "w": "soaks",
+     "start": 50.604,
+     "end": 50.844
+    },
+    {
+     "w": "up",
+     "start": 50.924,
+     "end": 51.004
+    },
+    {
+     "w": "light",
+     "start": 51.084,
+     "end": 51.324
+    },
+    {
+     "w": "you",
+     "start": 51.404,
+     "end": 51.484
+    },
+    {
+     "w": "cannot",
+     "start": 51.564,
+     "end": 51.884
+    },
+    {
+     "w": "see,",
+     "start": 52.044,
+     "end": 52.444
+    },
+    {
+     "w": "and",
+     "start": 52.524,
+     "end": 52.604
+    },
+    {
+     "w": "gives",
+     "start": 52.684,
+     "end": 52.924
+    },
+    {
+     "w": "back",
+     "start": 53.004,
+     "end": 53.164
+    },
+    {
+     "w": "yellow.",
+     "start": 53.244,
+     "end": 53.884
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.154,
+   "end": 59.43,
+   "text": "The first highlighter came out in 1963, and yellow is still the most common color.",
+   "words": [
+    {
+     "w": "The",
+     "start": 54.154,
+     "end": 54.283
+    },
+    {
+     "w": "first",
+     "start": 54.363,
+     "end": 54.603
+    },
+    {
+     "w": "highlighter",
+     "start": 54.803,
+     "end": 55.083
+    },
+    {
+     "w": "came",
+     "start": 55.163,
+     "end": 55.323
+    },
+    {
+     "w": "out",
+     "start": 55.403,
+     "end": 55.483
+    },
+    {
+     "w": "in",
+     "start": 55.563,
+     "end": 55.643
+    },
+    {
+     "w": "1963,",
+     "start": 55.723,
+     "end": 57.163
+    },
+    {
+     "w": "and",
+     "start": 57.243,
+     "end": 57.323
+    },
+    {
+     "w": "yellow",
+     "start": 57.403,
+     "end": 57.723
+    },
+    {
+     "w": "is",
+     "start": 57.803,
+     "end": 57.963
+    },
+    {
+     "w": "still",
+     "start": 58.123,
+     "end": 58.283
+    },
+    {
+     "w": "the",
+     "start": 58.323,
+     "end": 58.363
+    },
+    {
+     "w": "most",
+     "start": 58.443,
+     "end": 58.603
+    },
+    {
+     "w": "common",
+     "start": 58.683,
+     "end": 58.923
+    },
+    {
+     "w": "color.",
+     "start": 59.003,
+     "end": 59.563
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 59.78,
+   "end": 62.667,
+   "text": "And congrats, you just built a highlighter yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 59.78,
+     "end": 59.94
+    },
+    {
+     "w": "congrats,",
+     "start": 60.02,
+     "end": 60.82
+    },
+    {
+     "w": "you",
+     "start": 60.9,
+     "end": 60.98
+    },
+    {
+     "w": "just",
+     "start": 61.06,
+     "end": 61.22
+    },
+    {
+     "w": "built",
+     "start": 61.3,
+     "end": 61.38
+    },
+    {
+     "w": "a",
+     "start": 61.46,
+     "end": 61.54
+    },
+    {
+     "w": "highlighter",
+     "start": 61.7,
+     "end": 61.94
+    },
+    {
+     "w": "yourself.",
+     "start": 62.02,
+     "end": 62.82
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 63.017,
+   "end": 66.083,
+   "text": "And if you highlight the whole page, nothing stands out.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.017,
+     "end": 63.133
+    },
+    {
+     "w": "if",
+     "start": 63.173,
+     "end": 63.213
+    },
+    {
+     "w": "you",
+     "start": 63.293,
+     "end": 63.373
+    },
+    {
+     "w": "highlight",
+     "start": 63.533,
+     "end": 63.693
+    },
+    {
+     "w": "the",
+     "start": 63.773,
+     "end": 63.853
+    },
+    {
+     "w": "whole",
+     "start": 63.933,
+     "end": 64.093
+    },
+    {
+     "w": "page,",
+     "start": 64.173,
+     "end": 64.973
+    },
+    {
+     "w": "nothing",
+     "start": 65.053,
+     "end": 65.373
+    },
+    {
+     "w": "stands",
+     "start": 65.533,
+     "end": 65.693
+    },
+    {
+     "w": "out.",
+     "start": 65.773,
+     "end": 66.253
+    }
+   ]
+  }
+ ]
+}
