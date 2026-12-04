@@ -1,0 +1,52 @@
+{
+ "sm14-en-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm14-en-full.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "full",
+  "title": "Survival Mode: You vs Danger 🔌 Why Plugs Have a Long Pin + 3 More",
+  "desc": "No shock. No fall. No crash. Four levels, four things built to keep you safe, and you beat them with a long pin, a round lid, a curved mirror and a dim light.\n\n0:00 No shock. No fall. No crash.\n0:12 Level 1: the long pin vs the shock\n1:18 Level 2: the round lid vs the fall\n2:19 Level 3: the curved mirror vs the crash\n3:26 Final level: the dim cabin vs the dark\n4:25 Results\n\nEvery level is a real build. The longest pin on a plug carries no electricity at all: it opens the two shutters, and if a wire touches a toaster's metal case, it links the case to the ground, so the extra current flows away and a fuse melts. A round manhole cover can never fall into its own hole, because a circle is the same width every way, and most covers are about sixty centimeters wide.\nA curved side mirror shows much more road than a flat one, but it makes a car look farther back than it is, so glance over your shoulder before you change lanes. And before a night take-off the crew dims the cabin on purpose, because eyes need twenty to thirty minutes to see best in the dark.\n\nNew episode every day. Subscribe, or the boss wins.\n#engineering #survival #howitworks",
+  "date": "Dec 5, 2026",
+  "time": "10:00 AM",
+  "utc": "2026-12-05T18:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm14-en-thumb.jpg"
+ },
+ "sm14-en-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm14-en.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "short",
+  "title": "The Longest Plug Pin Carries No Electricity 🔌 Survival Mode: You vs Danger",
+  "desc": "Level 1 of 4: The kitchen. The longest pin on a plug carries no electricity at all. If a wire touches a toaster's metal case, the long pin links the case to the ground, so the extra current flows away and a fuse melts.\nThe full episode with all four levels is on this channel: \"Survival Mode: You vs Danger\".\n#Shorts #engineering #survival",
+  "date": "Dec 5, 2026",
+  "time": "12:15 PM",
+  "utc": "2026-12-05T20:15Z"
+ },
+ "sm14-ar-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm14-ar-full.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "full",
+  "title": "طور البقاء: أنت ضد الخطر 🔌 رجل الفيشة الطويلة ومراية السيارة وأكثر",
+  "desc": "بدون صعقة. بدون سقوط. بدون حادث. أربع مراحل وأربعة أشياء تحميك من الخطر، وأنت تهزمها برجل طويلة وغطاء مدوّر ومراية مقوسة وإضاءة خافتة.\n\n0:00 بدون صعقة ولا سقوط ولا حادث\n0:13 المرحلة الأولى: الرجل الطويلة والصعقة\n1:20 المرحلة الثانية: الغطاء المدوّر والسقوط\n2:26 المرحلة الثالثة: المراية المقوسة والحادث\n3:37 المرحلة الأخيرة: الإضاءة الخافتة والظلام\n4:41 النتيجة\n\nكل مرحلة بناء حقيقي. أطول رجل في الفيشة ما تشيل كهرباء أبد: هي تفتح الأغطية، ولو سلك لمس جسم التوستر المعدني توصّله بالأرض، فالكهرباء الزايدة تهرب وفيوز صغير يحترق. وغطاء المنهول المدوّر عمره ما يسقط في فتحته، لأن الدائرة عرضها واحد في كل جهة، وأغلب الأغطية عرضها ستين سنتيمتر.\nوالمراية المقوسة تعرض شارع أكثر بس أصغر، فتبان الأشياء أبعد من حقيقتها، عشان كذا التفت فوق كتفك قبل ما تغير المسار. وقبل الإقلاع في الليل يخفتون إضاءة الطيارة عن قصد، لأن عيونك تحتاج عشرين لثلاثين دقيقة عشان تشوف في الظلام.\n\nحلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.\n#هندسة #طور_البقاء #كيف_تنبني",
+  "date": "Dec 5, 2026",
+  "time": "9:00 AM",
+  "utc": "2026-12-05T17:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm14-ar-thumb.jpg"
+ },
+ "sm14-ar-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm14-ar.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "short",
+  "title": "أطول رجل في الفيشة ما تشيل كهرباء 🔌 طور البقاء: أنت ضد الخطر",
+  "desc": "المرحلة الأولى من أربع: المطبخ. أطول رجل في الفيشة ما تشيل كهرباء أبد. ولو سلك لمس جسم التوستر المعدني، الرجل الطويلة توصّله بالأرض، فالكهرباء الزايدة تهرب وفيوز صغير يحترق.\nالحلقة الكاملة بالمراحل الأربع على القناة: \"طور البقاء: أنت ضد الخطر\".\n#Shorts #هندسة #طور_البقاء",
+  "date": "Dec 5, 2026",
+  "time": "10:30 AM",
+  "utc": "2026-12-05T18:30Z"
+ }
+}
