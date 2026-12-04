@@ -880,6 +880,30 @@
 #    tiktok_music_trending (TikTok's trending licensed tracks, read-only) cannot run until the owner connects TikTok. Zero
 #    list unchanged (point 62). Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no
 #    pair (point 3).
+# 64) Dec 3 19:12 entry (run 236, cloud, no Chrome): ToolSearch (a select call for the eight exact Claude in Chrome names,
+#    which returned only TaskCreate, TaskUpdate and WebSearch, and the keyword query "claude-in-chrome tabs_context_mcp")
+#    found no browser tool. Git: the stored prompt's "git pull --rebase" hit the 2-minute limit (exit 143) once more and a
+#    plain "git fetch origin main" hit 60 s (both run before this header was read): read point 1 first (timeout 100 git
+#    fetch --negotiation-tip=HEAD origin main took 1.1 s and showed a forced update of origin/main, then git checkout -B
+#    main origin/main moved to 2601b74; no git pull). NEW in ideas.md (entry 19:12; Project brief
+#    claude/build-it-ornament-wind-chime-popping-candy.md): three everyday builds at zero as builds before today, each with
+#    a chain of breaks and fixes, hooks graded with check_hook.py's grade() and cautions: the glass Christmas ornament (a
+#    Thu Dec 24 / Fri Dec 25 build, English cut only; the pages disagree on the first year, so say "the story goes" and name
+#    Lauscha, Germany, no year; the mercury-and-lead coating is on one page only), the wind chime (hang each tube 22.4
+#    percent of its length in from each end: three pages agree; the pitch follows 1 over length squared on two pages, so by
+#    our arithmetic twice as long is two octaves lower; the world's largest, in Casey, Illinois, has five tubes, the longest
+#    about 42 feet, 16,932 lb, and no page says it is tuned) and popping candy (about 600 psi on three pages and 730 on
+#    Wikipedia; a failed soda tablet; a stomach myth: keep the child-actor rumour out). Check round: 74 strings, 73 found as
+#    written and one spelling corrected ("tintinnabula"). Reader lessons: Wikipedia's address with an apostrophe in the
+#    title gave url_not_found while the same page written with %27 (as the search returned it) opened; typeset.io PDFs
+#    answer 302 to scispace.com and then PROVENANCE_REQUIRED (do not retry). Trends and free sources: nothing new beyond
+#    Google's own Dec 3 recap page for the three free Omni 1.2 Flash videos a month in Vids (first report) and Higgsfield's
+#    Dec 2 comparison page ("unlimited models work on higgsfield.ai only, not through MCP, CLI, Canvas or Supercomputer");
+#    Year in Search 2026 and Year on TikTok 2026 were not live at about 19:06 PT: re-search Dec 4 and 5. Zero list now:
+#    label printer (the thermal-paper item at about line 15173 covers its physics), press stud, fog machine (also smoke
+#    machine and haze machine), liquid nitrogen, tinsel, whipped cream, snow cone; new zero names: slush machine (Slurpee),
+#    spray can, waffle iron. Queue unchanged (80 jobs, 44 done, 34 skipped, 2 todo, 0 generating); no video job, no pair
+#    (point 3).
 # Seedance job queue for the Build-It series (kit/series/SEEDANCE_STYLE.md). The hourly "Higgsfield runner" task
 # takes the first job with status: todo, generates it on higgsfield.ai (unlimited mode only), and when it is done
 # fetches it into the ai-media release as `file` and sets status: done + url. Other chats share the account:
