@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-03T22:33:28+00:00
+# Yallah Say Buffer channels, checked 2026-12-04T04:42:59+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -26,6 +26,8 @@
 - bhangarh-p1-en en.tiktok: scheduled, due 2026-12-05T17:00:31.000Z
 - bhangarh-p2-en en.instagram: scheduled, due 2026-12-05T21:01:46.000Z
 - bhangarh-p2-en en.tiktok: scheduled, due 2026-12-05T21:00:39.000Z
+- bhangarh-p3-en en.instagram: scheduled, due 2026-12-06T00:01:38.000Z
+- bhangarh-p3-en en.tiktok: scheduled, due 2026-12-06T00:02:38.000Z
 - borley-p1-en en.instagram: sent, sent 2026-12-02T17:16:52.347Z, https://www.instagram.com/reel/DgdEWRgsMZl/
 - borley-p1-en en.tiktok: sent, sent 2026-12-02T17:14:10.382Z, https://www.tiktok.com/@thedarktoldme/video/7714755605239483661
 - borley-p2-en en.instagram: sent, sent 2026-12-02T21:06:42.207Z, https://www.instagram.com/reel/Dgdeu-kBLoe/
@@ -90,8 +92,8 @@
 - hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://tiktok.com/@thedarktoldme/video/7715126233750719758
 - hoia-p2-en en.instagram: sent, sent 2026-12-03T21:06:51.527Z, https://www.instagram.com/reel/DggDhwLh0XG/
 - hoia-p2-en en.tiktok: sent, sent 2026-12-03T21:06:21.350Z, https://tiktok.com/@thedarktoldme/video/7715186752469896461
-- hoia-p3-en en.instagram: scheduled, due 2026-12-04T00:00:36.000Z
-- hoia-p3-en en.tiktok: scheduled, due 2026-12-04T00:01:32.000Z
+- hoia-p3-en en.instagram: sent, sent 2026-12-04T00:07:05.489Z, https://www.instagram.com/reel/DggYMQ6hvmW/
+- hoia-p3-en en.tiktok: sent, sent 2026-12-04T00:07:03.604Z, https://tiktok.com/@thedarktoldme/video/7715233144697359630
 - jazirah-p1-en en.instagram: sent, sent 2026-11-27T17:14:44.520Z, https://www.instagram.com/reel/DgQMK31viIq/
 - jazirah-p1-en en.tiktok: sent, sent 2026-11-27T17:09:53.211Z, https://www.tiktok.com/@thedarktoldme/video/7712899329920404750
 - jazirah-p2-en en.instagram: sent, sent 2026-11-27T21:05:03.130Z, https://www.instagram.com/reel/DgQmkxuoUHv/
