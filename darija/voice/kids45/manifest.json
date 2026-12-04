@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 151,
+ "requested_characters": 129,
  "recorded_this_run": [
   "p01k",
   "p02k",
@@ -34,44 +34,44 @@
    "id": "p01k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "I'm new here.",
-   "characters": 13,
+   "text": "What do you like?",
+   "characters": 17,
    "model": "eleven_v4",
-   "seconds": 1.12
+   "seconds": 1.28
   },
   {
    "id": "p02k",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Do you speak English?",
-   "characters": 21,
+   "text": "I like music.",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.44
   },
   {
    "id": "p03k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Can you speak slowly?",
-   "characters": 21,
+   "text": "Can you play?",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 2.0
+   "seconds": 1.12
   },
   {
    "id": "p04k",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Nice to meet you!",
-   "characters": 17,
+   "text": "That sounds great!",
+   "characters": 18,
    "model": "eleven_v4",
-   "seconds": 1.36
+   "seconds": 1.6
   },
   {
    "id": "p05k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "See you soon!",
-   "characters": 13,
+   "text": "Play it again!",
+   "characters": 14,
    "model": "eleven_v4",
    "seconds": 1.12
   },
@@ -79,26 +79,26 @@
    "id": "w5",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Foreign!",
-   "characters": 8,
+   "text": "Guitar!",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 0.96
   },
   {
    "id": "v1",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "She speaks a foreign language.",
-   "characters": 30,
+   "text": "He plays the guitar.",
+   "characters": 20,
    "model": "eleven_v4",
-   "seconds": 2.08
+   "seconds": 1.6
   },
   {
    "id": "Lw",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Foreign!",
-   "characters": 8,
+   "text": "Guitar!",
+   "characters": 7,
    "model": "eleven_v4",
    "seconds": 1.04
   },
@@ -106,19 +106,19 @@
    "id": "Asl",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "For... in.",
+   "text": "Gi... tar.",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 2.0
+   "seconds": 1.84
   },
   {
    "id": "Lsl",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "For... in.",
+   "text": "Gi... tar.",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.92
+   "seconds": 1.84
   }
  ]
 }

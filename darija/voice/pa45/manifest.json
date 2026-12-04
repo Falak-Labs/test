@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 170,
+ "requested_characters": 147,
  "recorded_this_run": [
   "h1",
   "p01t",
@@ -34,44 +34,44 @@
    "id": "h1",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Foreign فيها G، بس ما بتنسمع! مين سرقها؟ ضلك للآخر!",
-   "characters": 51,
+   "text": "Guitar فيها U، بس ما بتنلفظ! وين راحت؟ ضلك للآخر!",
+   "characters": 49,
    "model": "eleven_v4",
-   "seconds": 5.52
+   "seconds": 5.28
   },
   {
    "id": "p01t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "أنا جديد هون.",
-   "characters": 13,
+   "text": "شو بتعجبك؟",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.68
+   "seconds": 1.28
   },
   {
    "id": "p02t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بتحكي إنجليزي؟",
-   "characters": 14,
+   "text": "بحب الموسيقى.",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 1.52
+   "seconds": 1.44
   },
   {
    "id": "p03t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بتقدر تحكي بالمهل؟",
-   "characters": 18,
+   "text": "بتقدر تعزف؟",
+   "characters": 11,
    "model": "eleven_v4",
-   "seconds": 1.84
+   "seconds": 1.36
   },
   {
    "id": "p04t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "تشرفنا!",
-   "characters": 7,
+   "text": "هاد حلو!",
+   "characters": 8,
    "model": "eleven_v4",
    "seconds": 1.04
   },
@@ -79,26 +79,26 @@
    "id": "p05t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بشوفك قريب!",
-   "characters": 11,
+   "text": "عيد عزفها!",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.28
+   "seconds": 1.36
   },
   {
    "id": "tw",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Foreign.",
-   "characters": 8,
+   "text": "Guitar.",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 0.88
+   "seconds": 0.96
   },
   {
    "id": "w6",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Good job! Foreign!",
-   "characters": 18,
+   "text": "Good job! Guitar!",
+   "characters": 17,
    "model": "eleven_v4",
    "seconds": 2.08
   },
@@ -106,19 +106,19 @@
    "id": "v2",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بتحكي فورين لانغويج.",
-   "characters": 20,
+   "text": "بيعزف غيتار.",
+   "characters": 12,
    "model": "eleven_v4",
-   "seconds": 1.84
+   "seconds": 1.28
   },
   {
    "id": "Tsl",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "For... in.",
+   "text": "Gi... tar.",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.68
   }
  ]
 }
