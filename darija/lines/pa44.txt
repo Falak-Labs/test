@@ -6,7 +6,7 @@ T | p02t | كاسة شاي، من فضلك.
 T | p03t | هاد حلو؟
 T | p04t | بدي وحدة تانية!
 T | p05t | طعمة كتير!
-T | tw | Biscuit.
-T | w6 | Good job! Biscuit!
+T | tw | Biskit.
+T | w6 | Good job! Biskit!
 T | v2 | باكل بسكيت مع شاي.
-T | Tsl | Bis... kit.
+T | Tsl | Biss... kit.

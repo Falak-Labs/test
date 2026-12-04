@@ -8,5 +8,5 @@ A | p05k | That was fun!
 A | w5 | Castle!
 L | v1 | We visited the old castle.
 L | Lw | Castle!
-A | Asl | Kas... ul.
-L | Lsl | Kas... ul.
+A | Asl | Kas... el.
+L | Lsl | Kas... el.

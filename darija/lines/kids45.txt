@@ -1,12 +1,12 @@
-# Yallah Say, episode 45: the pupils' English lines that both dialects share (hard word: Foreign).
+# Yallah Say, episode 45: the pupils' English lines that both dialects share (hard word: Guitar).
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | I'm new here.
-L | p02k | Do you speak English?
-A | p03k | Can you speak slowly?
-L | p04k | Nice to meet you!
-A | p05k | See you soon!
-A | w5 | Foreign!
-L | v1 | She speaks a foreign language.
-L | Lw | Foreign!
-A | Asl | For... in.
-L | Lsl | For... in.
+A | p01k | What do you like?
+L | p02k | I like music.
+A | p03k | Can you play?
+L | p04k | That sounds great!
+A | p05k | Play it again!
+A | w5 | Guitar!
+L | v1 | He plays the guitar.
+L | Lw | Guitar!
+A | Asl | Gi... tar.
+L | Lsl | Gi... tar.

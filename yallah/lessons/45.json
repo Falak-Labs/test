@@ -1,170 +1,170 @@
 {
- "title": "People",
+ "title": "Music",
  "slow_take": true,
  "word": {
-  "full": "Foreign",
+  "full": "Guitar",
   "parts": [
-   "For",
-   "eign"
+   "Gui",
+   "tar"
   ],
   "say": [
-   "FOR",
-   "in"
+   "gi",
+   "TAR"
   ],
   "tts": [
-   "For",
-   "in"
+   "Gi",
+   "tar"
   ],
-  "slow": "For... in.",
-  "mean": "أجنبي",
+  "slow": "Gi... tar.",
+  "mean": "جيتار",
   "ar": {
-   "ma": "فورين",
-   "pa": "فورين"
+   "ma": "غيتار",
+   "pa": "غيتار"
   }
  },
  "en": [
   [
-   "I'm new here.",
+   "What do you like?",
    "A",
    "speech",
    {}
   ],
   [
-   "Do you speak English?",
+   "I like music.",
    "L",
    "star",
    {}
   ],
   [
-   "Can you speak slowly?",
+   "Can you play?",
    "A",
    "heart",
    {}
   ],
   [
-   "Nice to meet you!",
+   "That sounds great!",
    "L",
    "thumbs_up",
    {}
   ]
  ],
  "hookword": {
-  "word": "Foreign",
+  "word": "Guitar",
   "mark": [
-   5,
-   6
+   1,
+   2
   ]
  },
  "ma": {
   "hook": [
    [
-    "Foreign fiha G, walakin ma kaytsm3ch! Chkoun sraqha? Bqa 7ta l-akhir!",
-    "Foreign فيها G، ولكن ما كيتسمعش! شكون سرقها؟ بقا حتى للآخر!",
-    "Foreign has a G, but it is never heard! Who stole it? Stay to the end!"
+    "Guitar fiha U, walakin ma kaytnt9ch! Fin mchat? Bqa 7ta l-akhir!",
+    "Guitar فيها U، ولكن ما كتنطقش! فين مشات؟ بقا حتى للآخر!",
+    "Guitar has a U, but it is never said! Where did it go? Stay to the end!"
    ]
   ],
   "board": [
-   "أجنبي",
+   "جيتار",
    "= ? ?"
   ],
   "ph": [
    [
-    "Jdid hna.",
-    "جديد هنا."
+    "Ach kat3jbek?",
+    "اش كتعجبك؟"
    ],
    [
-    "Wach kat7der inglizia?",
-    "واش كتهدر إنجليزية؟"
+    "Kan3ejbni l-musika.",
+    "كنعجبني الموسيقى."
    ],
    [
-    "T9dar t7der bchwiya?",
-    "تقدر تهدر بشوية؟"
+    "Wach kat3ref t3zef?",
+    "واش كتعرف تعزف؟"
    ],
    [
-    "Tcharafna!",
-    "تشرفنا!"
+    "Hadchi zwin!",
+    "هادشي زوين!"
    ],
    [
-    "Nchoufk 9rib!",
-    "نشوفك قريب!"
+    "3awd 3zefha!",
+    "عاود اعزفها!"
    ]
   ],
   "ph5": [
-   "See you soon!",
+   "Play it again!",
    "A",
    "smile",
    {}
   ],
   "sent": {
-   "en": "She speaks a foreign language.",
+   "en": "He plays the guitar.",
    "hot": [
     3
    ],
-   "dz": "Kat7der foreign language.",
-   "ar": "كتهدر فورين لانغويج."
+   "dz": "Kay3zef guitar.",
+   "ar": "كيعزف غيتار."
   },
   "ah": [
-   "فور",
-   "ين"
+   "جي",
+   "تار"
   ],
-  "mean": "أجنبي",
-  "hookq": "فين G؟",
+  "mean": "جيتار",
+  "hookq": "فين U؟",
   "stay": "بقا حتى للآخر!"
  },
  "pa": {
   "hook": [
    [
-    "Foreign fiha G, bas ma btinsama3! Meen sarqha? Dallak la-akher!",
-    "Foreign فيها G، بس ما بتنسمع! مين سرقها؟ ضلك للآخر!",
-    "Foreign has a G, but it is never heard! Who stole it? Stay to the end!"
+    "Guitar fiha U, bas ma btinlafez! Wein rahet? Dallak la-akher!",
+    "Guitar فيها U، بس ما بتنلفظ! وين راحت؟ ضلك للآخر!",
+    "Guitar has a U, but it is never said! Where did it go? Stay to the end!"
    ]
   ],
   "board": [
-   "أجنبي",
+   "جيتار",
    "= ? ?"
   ],
   "ph": [
    [
-    "Ana jdeed hon.",
-    "أنا جديد هون."
+    "Shu bte3jbak?",
+    "شو بتعجبك؟"
    ],
    [
-    "Btihki inglizi?",
-    "بتحكي إنجليزي؟"
+    "Ba7eb el-musiqa.",
+    "بحب الموسيقى."
    ],
    [
-    "Btiqdar tihki bel-mahel?",
-    "بتقدر تحكي بالمهل؟"
+    "Btiqdar tazef?",
+    "بتقدر تعزف؟"
    ],
    [
-    "Tasharrafna!",
-    "تشرفنا!"
+    "Hada helu!",
+    "هاد حلو!"
    ],
    [
-    "Bashufak qareeb!",
-    "بشوفك قريب!"
+    "3eed 3azfha!",
+    "عيد عزفها!"
    ]
   ],
   "ph5": [
-   "See you soon!",
+   "Play it again!",
    "A",
    "smile",
    {}
   ],
   "sent": {
-   "en": "She speaks a foreign language.",
+   "en": "He plays the guitar.",
    "hot": [
     3
    ],
-   "dz": "Bt7ki foreign language.",
-   "ar": "بتحكي فورين لانغويج."
+   "dz": "Byu3zif guitar.",
+   "ar": "بيعزف غيتار."
   },
   "ah": [
-   "فور",
-   "ين"
+   "جي",
+   "تار"
   ],
-  "mean": "أجنبي",
-  "hookq": "وين G؟",
+  "mean": "جيتار",
+  "hookq": "وين U؟",
   "stay": "ضلك للآخر!"
  }
 }

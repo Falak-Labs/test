@@ -8,5 +8,5 @@ A | p05k | Delicious!
 A | w5 | Biscuit!
 L | v1 | I eat a biscuit with my tea.
 L | Lw | Biscuit!
-A | Asl | Bis... kit.
-L | Lsl | Bis... kit.
+A | Asl | Biss... kit.
+L | Lsl | Biss... kit.

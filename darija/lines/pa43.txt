@@ -9,4 +9,4 @@ T | p05t | كان ممتع!
 T | tw | Castle.
 T | w6 | Good job! Castle!
 T | v2 | زرنا القلعة القديمة.
-T | Tsl | Kas... ul.
+T | Tsl | Kas... el.

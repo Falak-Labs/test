@@ -1,12 +1,12 @@
-# Yallah Say, episode 45 (pa): five phrases, quiz, hard word (Foreign) in a sentence.
+# Yallah Say, episode 45 (pa): five phrases, quiz, hard word (Guitar) in a sentence.
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | Foreign فيها G، بس ما بتنسمع! مين سرقها؟ ضلك للآخر!
-T | p01t | أنا جديد هون.
-T | p02t | بتحكي إنجليزي؟
-T | p03t | بتقدر تحكي بالمهل؟
-T | p04t | تشرفنا!
-T | p05t | بشوفك قريب!
-T | tw | Foreign.
-T | w6 | Good job! Foreign!
-T | v2 | بتحكي فورين لانغويج.
-T | Tsl | For... in.
+T | h1 | Guitar فيها U، بس ما بتنلفظ! وين راحت؟ ضلك للآخر!
+T | p01t | شو بتعجبك؟
+T | p02t | بحب الموسيقى.
+T | p03t | بتقدر تعزف؟
+T | p04t | هاد حلو!
+T | p05t | عيد عزفها!
+T | tw | Guitar.
+T | w6 | Good job! Guitar!
+T | v2 | بيعزف غيتار.
+T | Tsl | Gi... tar.
