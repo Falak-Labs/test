@@ -1,6 +1,12 @@
 highlighter_ar_sa: 68.68s, 2060 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
 cover out/highlighter_ar_sa/cover.png: ['قلم', 'فسفوري'] (frame 0 of the video)
-video done in 377s
+video done in 373s
 audio done
 final out/highlighter_ar_sa/highlighter_ar_sa_final.mp4
 QA  duration 68.67s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2060
