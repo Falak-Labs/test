@@ -1,0 +1,1133 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.802,
+ "words": 202,
+ "words_per_sec": 2.85,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.016,
+   "text": "Rinse oily hair with plain water for an hour and the oil stays.",
+   "words": [
+    {
+     "w": "Rinse",
+     "start": 0.0,
+     "end": 0.315
+    },
+    {
+     "w": "oily",
+     "start": 0.395,
+     "end": 0.715
+    },
+    {
+     "w": "hair",
+     "start": 0.795,
+     "end": 1.035
+    },
+    {
+     "w": "with",
+     "start": 1.115,
+     "end": 1.195
+    },
+    {
+     "w": "plain",
+     "start": 1.275,
+     "end": 1.595
+    },
+    {
+     "w": "water",
+     "start": 1.675,
+     "end": 1.915
+    },
+    {
+     "w": "for",
+     "start": 1.995,
+     "end": 2.075
+    },
+    {
+     "w": "an",
+     "start": 2.155,
+     "end": 2.315
+    },
+    {
+     "w": "hour",
+     "start": 2.515,
+     "end": 2.715
+    },
+    {
+     "w": "and",
+     "start": 2.875,
+     "end": 2.955
+    },
+    {
+     "w": "the",
+     "start": 2.995,
+     "end": 3.035
+    },
+    {
+     "w": "oil",
+     "start": 3.115,
+     "end": 3.355
+    },
+    {
+     "w": "stays.",
+     "start": 3.435,
+     "end": 4.155
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.366,
+   "end": 8.92,
+   "text": "Oil and water do not mix. So how does shampoo get the oil out?",
+   "words": [
+    {
+     "w": "Oil",
+     "start": 4.366,
+     "end": 4.686
+    },
+    {
+     "w": "and",
+     "start": 4.766,
+     "end": 4.846
+    },
+    {
+     "w": "water",
+     "start": 5.006,
+     "end": 5.326
+    },
+    {
+     "w": "do",
+     "start": 5.406,
+     "end": 5.566
+    },
+    {
+     "w": "not",
+     "start": 5.646,
+     "end": 5.886
+    },
+    {
+     "w": "mix.",
+     "start": 5.966,
+     "end": 6.526
+    },
+    {
+     "w": "So",
+     "start": 6.676,
+     "end": 6.916
+    },
+    {
+     "w": "how",
+     "start": 7.156,
+     "end": 7.236
+    },
+    {
+     "w": "does",
+     "start": 7.316,
+     "end": 7.396
+    },
+    {
+     "w": "shampoo",
+     "start": 7.476,
+     "end": 7.956
+    },
+    {
+     "w": "get",
+     "start": 8.036,
+     "end": 8.116
+    },
+    {
+     "w": "the",
+     "start": 8.196,
+     "end": 8.276
+    },
+    {
+     "w": "oil",
+     "start": 8.356,
+     "end": 8.596
+    },
+    {
+     "w": "out?",
+     "start": 8.676,
+     "end": 9.076
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.27,
+   "end": 15.745,
+   "text": "So shampoo is made of molecules with two ends. One end loves water, and the other end loves oil.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.27,
+     "end": 9.43
+    },
+    {
+     "w": "shampoo",
+     "start": 9.67,
+     "end": 10.15
+    },
+    {
+     "w": "is",
+     "start": 10.23,
+     "end": 10.39
+    },
+    {
+     "w": "made",
+     "start": 10.47,
+     "end": 10.55
+    },
+    {
+     "w": "of",
+     "start": 10.63,
+     "end": 10.71
+    },
+    {
+     "w": "molecules",
+     "start": 10.75,
+     "end": 11.27
+    },
+    {
+     "w": "with",
+     "start": 11.35,
+     "end": 11.59
+    },
+    {
+     "w": "two",
+     "start": 11.71,
+     "end": 11.83
+    },
+    {
+     "w": "ends.",
+     "start": 11.91,
+     "end": 12.63
+    },
+    {
+     "w": "One",
+     "start": 12.71,
+     "end": 12.79
+    },
+    {
+     "w": "end",
+     "start": 12.87,
+     "end": 13.11
+    },
+    {
+     "w": "loves",
+     "start": 13.27,
+     "end": 13.51
+    },
+    {
+     "w": "water,",
+     "start": 13.59,
+     "end": 14.15
+    },
+    {
+     "w": "and",
+     "start": 14.19,
+     "end": 14.23
+    },
+    {
+     "w": "the",
+     "start": 14.31,
+     "end": 14.39
+    },
+    {
+     "w": "other",
+     "start": 14.47,
+     "end": 14.63
+    },
+    {
+     "w": "end",
+     "start": 14.71,
+     "end": 14.95
+    },
+    {
+     "w": "loves",
+     "start": 15.03,
+     "end": 15.27
+    },
+    {
+     "w": "oil.",
+     "start": 15.35,
+     "end": 15.91
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.095,
+   "end": 19.975,
+   "text": "But two ends are not enough. How do they pull the oil off your hair?",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.095,
+     "end": 16.331
+    },
+    {
+     "w": "two",
+     "start": 16.411,
+     "end": 16.571
+    },
+    {
+     "w": "ends",
+     "start": 16.651,
+     "end": 16.891
+    },
+    {
+     "w": "are",
+     "start": 16.971,
+     "end": 17.051
+    },
+    {
+     "w": "not",
+     "start": 17.131,
+     "end": 17.211
+    },
+    {
+     "w": "enough.",
+     "start": 17.291,
+     "end": 17.875
+    },
+    {
+     "w": "How",
+     "start": 18.071,
+     "end": 18.151
+    },
+    {
+     "w": "do",
+     "start": 18.231,
+     "end": 18.311
+    },
+    {
+     "w": "they",
+     "start": 18.391,
+     "end": 18.471
+    },
+    {
+     "w": "pull",
+     "start": 18.551,
+     "end": 18.711
+    },
+    {
+     "w": "the",
+     "start": 18.791,
+     "end": 18.871
+    },
+    {
+     "w": "oil",
+     "start": 18.951,
+     "end": 19.191
+    },
+    {
+     "w": "off",
+     "start": 19.271,
+     "end": 19.351
+    },
+    {
+     "w": "your",
+     "start": 19.431,
+     "end": 19.511
+    },
+    {
+     "w": "hair?",
+     "start": 19.591,
+     "end": 20.151
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.325,
+   "end": 27.653,
+   "text": "So the oil-loving ends grab the oil. The molecules form tiny balls, oil inside, water-loving ends outside.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.325,
+     "end": 20.445
+    },
+    {
+     "w": "the",
+     "start": 20.485,
+     "end": 20.552
+    },
+    {
+     "w": "oil-loving",
+     "start": 20.565,
+     "end": 21.239
+    },
+    {
+     "w": "ends",
+     "start": 21.285,
+     "end": 21.685
+    },
+    {
+     "w": "grab",
+     "start": 21.765,
+     "end": 22.085
+    },
+    {
+     "w": "the",
+     "start": 22.125,
+     "end": 22.165
+    },
+    {
+     "w": "oil.",
+     "start": 22.325,
+     "end": 22.745
+    },
+    {
+     "w": "The",
+     "start": 22.895,
+     "end": 22.935
+    },
+    {
+     "w": "molecules",
+     "start": 22.975,
+     "end": 23.455
+    },
+    {
+     "w": "form",
+     "start": 23.535,
+     "end": 23.775
+    },
+    {
+     "w": "tiny",
+     "start": 23.855,
+     "end": 24.095
+    },
+    {
+     "w": "balls,",
+     "start": 24.255,
+     "end": 24.895
+    },
+    {
+     "w": "oil",
+     "start": 24.975,
+     "end": 25.135
+    },
+    {
+     "w": "inside,",
+     "start": 25.215,
+     "end": 25.935
+    },
+    {
+     "w": "water-loving",
+     "start": 26.015,
+     "end": 26.575
+    },
+    {
+     "w": "ends",
+     "start": 26.655,
+     "end": 26.895
+    },
+    {
+     "w": "outside.",
+     "start": 27.055,
+     "end": 27.775
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 28.003,
+   "end": 31.218,
+   "text": "But the balls are still in your hair. How do they leave?",
+   "words": [
+    {
+     "w": "But",
+     "start": 28.003,
+     "end": 28.099
+    },
+    {
+     "w": "the",
+     "start": 28.139,
+     "end": 28.179
+    },
+    {
+     "w": "balls",
+     "start": 28.339,
+     "end": 28.659
+    },
+    {
+     "w": "are",
+     "start": 28.739,
+     "end": 28.819
+    },
+    {
+     "w": "still",
+     "start": 28.939,
+     "end": 29.059
+    },
+    {
+     "w": "in",
+     "start": 29.099,
+     "end": 29.139
+    },
+    {
+     "w": "your",
+     "start": 29.219,
+     "end": 29.379
+    },
+    {
+     "w": "hair.",
+     "start": 29.579,
+     "end": 30.139
+    },
+    {
+     "w": "How",
+     "start": 30.219,
+     "end": 30.299
+    },
+    {
+     "w": "do",
+     "start": 30.379,
+     "end": 30.459
+    },
+    {
+     "w": "they",
+     "start": 30.539,
+     "end": 30.619
+    },
+    {
+     "w": "leave?",
+     "start": 30.699,
+     "end": 31.259
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.568,
+   "end": 37.223,
+   "text": "So the outside of each ball loves water. The rinse carries the balls away, oil and all.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.568,
+     "end": 31.728
+    },
+    {
+     "w": "the",
+     "start": 31.808,
+     "end": 31.888
+    },
+    {
+     "w": "outside",
+     "start": 31.968,
+     "end": 32.368
+    },
+    {
+     "w": "of",
+     "start": 32.408,
+     "end": 32.448
+    },
+    {
+     "w": "each",
+     "start": 32.608,
+     "end": 32.768
+    },
+    {
+     "w": "ball",
+     "start": 32.848,
+     "end": 33.168
+    },
+    {
+     "w": "loves",
+     "start": 33.408,
+     "end": 33.728
+    },
+    {
+     "w": "water.",
+     "start": 33.808,
+     "end": 34.338
+    },
+    {
+     "w": "The",
+     "start": 34.478,
+     "end": 34.558
+    },
+    {
+     "w": "rinse",
+     "start": 34.638,
+     "end": 34.878
+    },
+    {
+     "w": "carries",
+     "start": 34.958,
+     "end": 35.278
+    },
+    {
+     "w": "the",
+     "start": 35.318,
+     "end": 35.358
+    },
+    {
+     "w": "balls",
+     "start": 35.478,
+     "end": 35.598
+    },
+    {
+     "w": "away,",
+     "start": 35.678,
+     "end": 36.228
+    },
+    {
+     "w": "oil",
+     "start": 36.308,
+     "end": 36.628
+    },
+    {
+     "w": "and",
+     "start": 36.708,
+     "end": 36.788
+    },
+    {
+     "w": "all.",
+     "start": 36.868,
+     "end": 37.428
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 37.573,
+   "end": 41.219,
+   "text": "But shampoo makes lots of foam. Is the foam what cleans?",
+   "words": [
+    {
+     "w": "But",
+     "start": 37.573,
+     "end": 37.707
+    },
+    {
+     "w": "shampoo",
+     "start": 37.787,
+     "end": 38.187
+    },
+    {
+     "w": "makes",
+     "start": 38.307,
+     "end": 38.427
+    },
+    {
+     "w": "lots",
+     "start": 38.507,
+     "end": 38.747
+    },
+    {
+     "w": "of",
+     "start": 38.787,
+     "end": 38.827
+    },
+    {
+     "w": "foam.",
+     "start": 38.987,
+     "end": 39.573
+    },
+    {
+     "w": "Is",
+     "start": 39.687,
+     "end": 39.847
+    },
+    {
+     "w": "the",
+     "start": 39.887,
+     "end": 39.927
+    },
+    {
+     "w": "foam",
+     "start": 40.087,
+     "end": 40.407
+    },
+    {
+     "w": "what",
+     "start": 40.487,
+     "end": 40.567
+    },
+    {
+     "w": "cleans?",
+     "start": 40.647,
+     "end": 41.367
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.569,
+   "end": 46.914,
+   "text": "So here is the surprise. Foam is not the cleaning. It only helps spread the shampoo.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.569,
+     "end": 41.777
+    },
+    {
+     "w": "here",
+     "start": 42.017,
+     "end": 42.177
+    },
+    {
+     "w": "is",
+     "start": 42.257,
+     "end": 42.337
+    },
+    {
+     "w": "the",
+     "start": 42.377,
+     "end": 42.417
+    },
+    {
+     "w": "surprise.",
+     "start": 42.497,
+     "end": 43.289
+    },
+    {
+     "w": "Foam",
+     "start": 43.337,
+     "end": 43.737
+    },
+    {
+     "w": "is",
+     "start": 43.817,
+     "end": 43.897
+    },
+    {
+     "w": "not",
+     "start": 44.057,
+     "end": 44.297
+    },
+    {
+     "w": "the",
+     "start": 44.337,
+     "end": 44.377
+    },
+    {
+     "w": "cleaning.",
+     "start": 44.457,
+     "end": 44.989
+    },
+    {
+     "w": "It",
+     "start": 45.137,
+     "end": 45.217
+    },
+    {
+     "w": "only",
+     "start": 45.297,
+     "end": 45.457
+    },
+    {
+     "w": "helps",
+     "start": 45.537,
+     "end": 45.817
+    },
+    {
+     "w": "spread",
+     "start": 45.857,
+     "end": 46.177
+    },
+    {
+     "w": "the",
+     "start": 46.217,
+     "end": 46.257
+    },
+    {
+     "w": "shampoo.",
+     "start": 46.337,
+     "end": 47.057
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.264,
+   "end": 50.862,
+   "text": "Follow along, because next we are building a bicycle chain.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.264,
+     "end": 47.541
+    },
+    {
+     "w": "along,",
+     "start": 47.781,
+     "end": 48.181
+    },
+    {
+     "w": "because",
+     "start": 48.341,
+     "end": 48.501
+    },
+    {
+     "w": "next",
+     "start": 48.581,
+     "end": 48.981
+    },
+    {
+     "w": "we",
+     "start": 49.141,
+     "end": 49.221
+    },
+    {
+     "w": "are",
+     "start": 49.301,
+     "end": 49.381
+    },
+    {
+     "w": "building",
+     "start": 49.541,
+     "end": 49.701
+    },
+    {
+     "w": "a",
+     "start": 49.781,
+     "end": 49.861
+    },
+    {
+     "w": "bicycle",
+     "start": 49.941,
+     "end": 50.341
+    },
+    {
+     "w": "chain.",
+     "start": 50.421,
+     "end": 50.981
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.212,
+   "end": 56.981,
+   "text": "Shampoo gets the oil out because one end of its molecule grabs oil and the other end grabs water.",
+   "words": [
+    {
+     "w": "Shampoo",
+     "start": 51.212,
+     "end": 51.687
+    },
+    {
+     "w": "gets",
+     "start": 51.807,
+     "end": 51.927
+    },
+    {
+     "w": "the",
+     "start": 52.007,
+     "end": 52.087
+    },
+    {
+     "w": "oil",
+     "start": 52.167,
+     "end": 52.407
+    },
+    {
+     "w": "out",
+     "start": 52.527,
+     "end": 52.647
+    },
+    {
+     "w": "because",
+     "start": 52.727,
+     "end": 53.047
+    },
+    {
+     "w": "one",
+     "start": 53.127,
+     "end": 53.287
+    },
+    {
+     "w": "end",
+     "start": 53.367,
+     "end": 53.447
+    },
+    {
+     "w": "of",
+     "start": 53.527,
+     "end": 53.607
+    },
+    {
+     "w": "its",
+     "start": 53.687,
+     "end": 53.767
+    },
+    {
+     "w": "molecule",
+     "start": 53.927,
+     "end": 54.247
+    },
+    {
+     "w": "grabs",
+     "start": 54.327,
+     "end": 54.647
+    },
+    {
+     "w": "oil",
+     "start": 54.727,
+     "end": 55.127
+    },
+    {
+     "w": "and",
+     "start": 55.207,
+     "end": 55.287
+    },
+    {
+     "w": "the",
+     "start": 55.407,
+     "end": 55.527
+    },
+    {
+     "w": "other",
+     "start": 55.647,
+     "end": 55.767
+    },
+    {
+     "w": "end",
+     "start": 55.847,
+     "end": 56.087
+    },
+    {
+     "w": "grabs",
+     "start": 56.167,
+     "end": 56.407
+    },
+    {
+     "w": "water.",
+     "start": 56.487,
+     "end": 57.127
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.331,
+   "end": 63.626,
+   "text": "Hair is a little acidic, about five on a scale where plain water is seven. Shampoo is made that way too.",
+   "words": [
+    {
+     "w": "Hair",
+     "start": 57.331,
+     "end": 57.651
+    },
+    {
+     "w": "is",
+     "start": 57.731,
+     "end": 57.811
+    },
+    {
+     "w": "a",
+     "start": 57.891,
+     "end": 57.971
+    },
+    {
+     "w": "little",
+     "start": 58.051,
+     "end": 58.211
+    },
+    {
+     "w": "acidic,",
+     "start": 58.291,
+     "end": 59.091
+    },
+    {
+     "w": "about",
+     "start": 59.251,
+     "end": 59.411
+    },
+    {
+     "w": "five",
+     "start": 59.571,
+     "end": 59.891
+    },
+    {
+     "w": "on",
+     "start": 59.971,
+     "end": 60.051
+    },
+    {
+     "w": "a",
+     "start": 60.078,
+     "end": 60.104
+    },
+    {
+     "w": "scale",
+     "start": 60.131,
+     "end": 60.451
+    },
+    {
+     "w": "where",
+     "start": 60.571,
+     "end": 60.691
+    },
+    {
+     "w": "plain",
+     "start": 60.811,
+     "end": 60.931
+    },
+    {
+     "w": "water",
+     "start": 61.011,
+     "end": 61.251
+    },
+    {
+     "w": "is",
+     "start": 61.331,
+     "end": 61.411
+    },
+    {
+     "w": "seven.",
+     "start": 61.491,
+     "end": 62.051
+    },
+    {
+     "w": "Shampoo",
+     "start": 62.191,
+     "end": 62.591
+    },
+    {
+     "w": "is",
+     "start": 62.631,
+     "end": 62.671
+    },
+    {
+     "w": "made",
+     "start": 62.751,
+     "end": 62.911
+    },
+    {
+     "w": "that",
+     "start": 62.991,
+     "end": 63.071
+    },
+    {
+     "w": "way",
+     "start": 63.151,
+     "end": 63.231
+    },
+    {
+     "w": "too.",
+     "start": 63.311,
+     "end": 63.791
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.976,
+   "end": 67.016,
+   "text": "And congrats, you just built shampoo yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.976,
+     "end": 64.136
+    },
+    {
+     "w": "congrats,",
+     "start": 64.256,
+     "end": 65.096
+    },
+    {
+     "w": "you",
+     "start": 65.176,
+     "end": 65.256
+    },
+    {
+     "w": "just",
+     "start": 65.336,
+     "end": 65.416
+    },
+    {
+     "w": "built",
+     "start": 65.496,
+     "end": 65.736
+    },
+    {
+     "w": "shampoo",
+     "start": 65.816,
+     "end": 66.216
+    },
+    {
+     "w": "yourself.",
+     "start": 66.336,
+     "end": 67.096
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.366,
+   "end": 70.802,
+   "text": "And that is why the bottle says rinse, not just lather.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.366,
+     "end": 67.526
+    },
+    {
+     "w": "that",
+     "start": 67.606,
+     "end": 67.766
+    },
+    {
+     "w": "is",
+     "start": 67.846,
+     "end": 67.926
+    },
+    {
+     "w": "why",
+     "start": 68.006,
+     "end": 68.086
+    },
+    {
+     "w": "the",
+     "start": 68.126,
+     "end": 68.166
+    },
+    {
+     "w": "bottle",
+     "start": 68.246,
+     "end": 68.486
+    },
+    {
+     "w": "says",
+     "start": 68.566,
+     "end": 68.806
+    },
+    {
+     "w": "rinse,",
+     "start": 68.966,
+     "end": 69.686
+    },
+    {
+     "w": "not",
+     "start": 69.766,
+     "end": 69.926
+    },
+    {
+     "w": "just",
+     "start": 70.006,
+     "end": 70.166
+    },
+    {
+     "w": "lather.",
+     "start": 70.246,
+     "end": 70.966
+    }
+   ]
+  }
+ ]
+}
