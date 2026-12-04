@@ -1,0 +1,750 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 47.318,
+ "words": 135,
+ "words_per_sec": 2.85,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.829,
+   "text": "No shock. No fall. No crash.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.231
+    },
+    {
+     "w": "shock.",
+     "start": 0.311,
+     "end": 0.791
+    },
+    {
+     "w": "No",
+     "start": 1.001,
+     "end": 1.081
+    },
+    {
+     "w": "fall.",
+     "start": 1.241,
+     "end": 1.8
+    },
+    {
+     "w": "No",
+     "start": 1.991,
+     "end": 2.151
+    },
+    {
+     "w": "crash.",
+     "start": 2.231,
+     "end": 2.951
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.179,
+   "end": 6.436,
+   "text": "Just you, and four things built to keep you safe.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.179,
+     "end": 3.478
+    },
+    {
+     "w": "you,",
+     "start": 3.558,
+     "end": 4.038
+    },
+    {
+     "w": "and",
+     "start": 4.118,
+     "end": 4.198
+    },
+    {
+     "w": "four",
+     "start": 4.358,
+     "end": 4.518
+    },
+    {
+     "w": "things",
+     "start": 4.678,
+     "end": 4.918
+    },
+    {
+     "w": "built",
+     "start": 4.998,
+     "end": 5.238
+    },
+    {
+     "w": "to",
+     "start": 5.398,
+     "end": 5.478
+    },
+    {
+     "w": "keep",
+     "start": 5.558,
+     "end": 5.718
+    },
+    {
+     "w": "you",
+     "start": 5.798,
+     "end": 5.958
+    },
+    {
+     "w": "safe.",
+     "start": 6.158,
+     "end": 6.598
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.786,
+   "end": 10.513,
+   "text": "Beat all four, and congrats, you just survived danger.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 6.786,
+     "end": 7.026
+    },
+    {
+     "w": "all",
+     "start": 7.106,
+     "end": 7.186
+    },
+    {
+     "w": "four,",
+     "start": 7.266,
+     "end": 7.746
+    },
+    {
+     "w": "and",
+     "start": 7.826,
+     "end": 7.906
+    },
+    {
+     "w": "congrats,",
+     "start": 7.986,
+     "end": 8.866
+    },
+    {
+     "w": "you",
+     "start": 8.946,
+     "end": 9.106
+    },
+    {
+     "w": "just",
+     "start": 9.186,
+     "end": 9.266
+    },
+    {
+     "w": "survived",
+     "start": 9.346,
+     "end": 9.826
+    },
+    {
+     "w": "danger.",
+     "start": 9.906,
+     "end": 10.626
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 10.863,
+   "end": 16.048,
+   "text": "Level one. The kitchen. A wire touches a toaster's metal case, and it could shock you.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 10.863,
+     "end": 11.139
+    },
+    {
+     "w": "one.",
+     "start": 11.219,
+     "end": 11.703
+    },
+    {
+     "w": "The",
+     "start": 11.799,
+     "end": 11.879
+    },
+    {
+     "w": "kitchen.",
+     "start": 11.959,
+     "end": 12.503
+    },
+    {
+     "w": "A",
+     "start": 12.589,
+     "end": 12.749
+    },
+    {
+     "w": "wire",
+     "start": 12.909,
+     "end": 13.069
+    },
+    {
+     "w": "touches",
+     "start": 13.149,
+     "end": 13.389
+    },
+    {
+     "w": "a",
+     "start": 13.469,
+     "end": 13.549
+    },
+    {
+     "w": "toaster's",
+     "start": 13.629,
+     "end": 14.029
+    },
+    {
+     "w": "metal",
+     "start": 14.149,
+     "end": 14.269
+    },
+    {
+     "w": "case,",
+     "start": 14.349,
+     "end": 14.989
+    },
+    {
+     "w": "and",
+     "start": 15.029,
+     "end": 15.069
+    },
+    {
+     "w": "it",
+     "start": 15.149,
+     "end": 15.189
+    },
+    {
+     "w": "could",
+     "start": 15.229,
+     "end": 15.389
+    },
+    {
+     "w": "shock",
+     "start": 15.469,
+     "end": 15.709
+    },
+    {
+     "w": "you.",
+     "start": 15.789,
+     "end": 16.189
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.398,
+   "end": 20.681,
+   "text": "Level two. The street. A square lid can fall into its own hole.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 16.398,
+     "end": 16.635
+    },
+    {
+     "w": "two.",
+     "start": 16.795,
+     "end": 17.115
+    },
+    {
+     "w": "The",
+     "start": 17.345,
+     "end": 17.425
+    },
+    {
+     "w": "street.",
+     "start": 17.505,
+     "end": 18.008
+    },
+    {
+     "w": "A",
+     "start": 18.075,
+     "end": 18.235
+    },
+    {
+     "w": "square",
+     "start": 18.395,
+     "end": 18.555
+    },
+    {
+     "w": "lid",
+     "start": 18.635,
+     "end": 18.955
+    },
+    {
+     "w": "can",
+     "start": 19.035,
+     "end": 19.195
+    },
+    {
+     "w": "fall",
+     "start": 19.275,
+     "end": 19.435
+    },
+    {
+     "w": "into",
+     "start": 19.515,
+     "end": 19.675
+    },
+    {
+     "w": "its",
+     "start": 19.795,
+     "end": 19.915
+    },
+    {
+     "w": "own",
+     "start": 19.995,
+     "end": 20.155
+    },
+    {
+     "w": "hole.",
+     "start": 20.235,
+     "end": 20.875
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 21.031,
+   "end": 28.015,
+   "text": "Level three. The highway. A curved mirror makes a close car look far back, and a car can hide beside you.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 21.031,
+     "end": 21.338
+    },
+    {
+     "w": "three.",
+     "start": 21.418,
+     "end": 21.941
+    },
+    {
+     "w": "The",
+     "start": 22.088,
+     "end": 22.168
+    },
+    {
+     "w": "highway.",
+     "start": 22.248,
+     "end": 22.821
+    },
+    {
+     "w": "A",
+     "start": 22.898,
+     "end": 23.058
+    },
+    {
+     "w": "curved",
+     "start": 23.138,
+     "end": 23.378
+    },
+    {
+     "w": "mirror",
+     "start": 23.458,
+     "end": 23.778
+    },
+    {
+     "w": "makes",
+     "start": 23.858,
+     "end": 24.018
+    },
+    {
+     "w": "a",
+     "start": 24.098,
+     "end": 24.178
+    },
+    {
+     "w": "close",
+     "start": 24.258,
+     "end": 24.498
+    },
+    {
+     "w": "car",
+     "start": 24.578,
+     "end": 24.818
+    },
+    {
+     "w": "look",
+     "start": 24.898,
+     "end": 25.058
+    },
+    {
+     "w": "far",
+     "start": 25.218,
+     "end": 25.378
+    },
+    {
+     "w": "back,",
+     "start": 25.458,
+     "end": 26.088
+    },
+    {
+     "w": "and",
+     "start": 26.208,
+     "end": 26.328
+    },
+    {
+     "w": "a",
+     "start": 26.408,
+     "end": 26.488
+    },
+    {
+     "w": "car",
+     "start": 26.568,
+     "end": 26.728
+    },
+    {
+     "w": "can",
+     "start": 26.808,
+     "end": 26.968
+    },
+    {
+     "w": "hide",
+     "start": 27.048,
+     "end": 27.208
+    },
+    {
+     "w": "beside",
+     "start": 27.288,
+     "end": 27.688
+    },
+    {
+     "w": "you.",
+     "start": 27.768,
+     "end": 28.168
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.365,
+   "end": 34.124,
+   "text": "Final level. The cabin. Step from bright light into the dark, and you see nothing at first.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 28.365,
+     "end": 28.688
+    },
+    {
+     "w": "level.",
+     "start": 28.768,
+     "end": 29.235
+    },
+    {
+     "w": "The",
+     "start": 29.408,
+     "end": 29.488
+    },
+    {
+     "w": "cabin.",
+     "start": 29.568,
+     "end": 30.105
+    },
+    {
+     "w": "Step",
+     "start": 30.258,
+     "end": 30.498
+    },
+    {
+     "w": "from",
+     "start": 30.578,
+     "end": 30.738
+    },
+    {
+     "w": "bright",
+     "start": 30.818,
+     "end": 31.058
+    },
+    {
+     "w": "light",
+     "start": 31.138,
+     "end": 31.378
+    },
+    {
+     "w": "into",
+     "start": 31.458,
+     "end": 31.698
+    },
+    {
+     "w": "the",
+     "start": 31.738,
+     "end": 31.778
+    },
+    {
+     "w": "dark,",
+     "start": 31.858,
+     "end": 32.498
+    },
+    {
+     "w": "and",
+     "start": 32.578,
+     "end": 32.658
+    },
+    {
+     "w": "you",
+     "start": 32.738,
+     "end": 32.818
+    },
+    {
+     "w": "see",
+     "start": 32.938,
+     "end": 33.058
+    },
+    {
+     "w": "nothing",
+     "start": 33.218,
+     "end": 33.378
+    },
+    {
+     "w": "at",
+     "start": 33.458,
+     "end": 33.538
+    },
+    {
+     "w": "first.",
+     "start": 33.618,
+     "end": 34.258
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.474,
+   "end": 47.318,
+   "text": "Four levels, and nobody got hurt. Not even your bare foot on a plug. You just beat the shock, the fall, the crash and the dark. All it took was a long pin, a round lid, a curved mirror and a dim light.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 34.474,
+     "end": 34.714
+    },
+    {
+     "w": "levels,",
+     "start": 34.794,
+     "end": 35.434
+    },
+    {
+     "w": "and",
+     "start": 35.514,
+     "end": 35.594
+    },
+    {
+     "w": "nobody",
+     "start": 35.754,
+     "end": 36.074
+    },
+    {
+     "w": "got",
+     "start": 36.154,
+     "end": 36.314
+    },
+    {
+     "w": "hurt.",
+     "start": 36.394,
+     "end": 36.914
+    },
+    {
+     "w": "Not",
+     "start": 36.994,
+     "end": 37.074
+    },
+    {
+     "w": "even",
+     "start": 37.154,
+     "end": 37.234
+    },
+    {
+     "w": "your",
+     "start": 37.314,
+     "end": 37.474
+    },
+    {
+     "w": "bare",
+     "start": 37.554,
+     "end": 37.634
+    },
+    {
+     "w": "foot",
+     "start": 37.794,
+     "end": 37.954
+    },
+    {
+     "w": "on",
+     "start": 37.994,
+     "end": 38.034
+    },
+    {
+     "w": "a",
+     "start": 38.114,
+     "end": 38.194
+    },
+    {
+     "w": "plug.",
+     "start": 38.274,
+     "end": 38.854
+    },
+    {
+     "w": "You",
+     "start": 38.934,
+     "end": 39.014
+    },
+    {
+     "w": "just",
+     "start": 39.094,
+     "end": 39.254
+    },
+    {
+     "w": "beat",
+     "start": 39.334,
+     "end": 39.414
+    },
+    {
+     "w": "the",
+     "start": 39.454,
+     "end": 39.494
+    },
+    {
+     "w": "shock,",
+     "start": 39.574,
+     "end": 40.214
+    },
+    {
+     "w": "the",
+     "start": 40.294,
+     "end": 40.374
+    },
+    {
+     "w": "fall,",
+     "start": 40.574,
+     "end": 40.934
+    },
+    {
+     "w": "the",
+     "start": 41.014,
+     "end": 41.094
+    },
+    {
+     "w": "crash",
+     "start": 41.174,
+     "end": 41.574
+    },
+    {
+     "w": "and",
+     "start": 41.734,
+     "end": 41.974
+    },
+    {
+     "w": "the",
+     "start": 42.014,
+     "end": 42.054
+    },
+    {
+     "w": "dark.",
+     "start": 42.134,
+     "end": 42.724
+    },
+    {
+     "w": "All",
+     "start": 42.804,
+     "end": 42.884
+    },
+    {
+     "w": "it",
+     "start": 42.964,
+     "end": 43.044
+    },
+    {
+     "w": "took",
+     "start": 43.164,
+     "end": 43.284
+    },
+    {
+     "w": "was",
+     "start": 43.364,
+     "end": 43.444
+    },
+    {
+     "w": "a",
+     "start": 43.524,
+     "end": 43.604
+    },
+    {
+     "w": "long",
+     "start": 43.724,
+     "end": 43.844
+    },
+    {
+     "w": "pin,",
+     "start": 43.924,
+     "end": 44.484
+    },
+    {
+     "w": "a",
+     "start": 44.564,
+     "end": 44.644
+    },
+    {
+     "w": "round",
+     "start": 44.764,
+     "end": 44.884
+    },
+    {
+     "w": "lid,",
+     "start": 44.964,
+     "end": 45.444
+    },
+    {
+     "w": "a",
+     "start": 45.524,
+     "end": 45.604
+    },
+    {
+     "w": "curved",
+     "start": 45.684,
+     "end": 45.924
+    },
+    {
+     "w": "mirror",
+     "start": 46.004,
+     "end": 46.404
+    },
+    {
+     "w": "and",
+     "start": 46.444,
+     "end": 46.484
+    },
+    {
+     "w": "a",
+     "start": 46.564,
+     "end": 46.644
+    },
+    {
+     "w": "dim",
+     "start": 46.764,
+     "end": 46.884
+    },
+    {
+     "w": "light.",
+     "start": 46.964,
+     "end": 47.524
+    }
+   ]
+  }
+ ]
+}
