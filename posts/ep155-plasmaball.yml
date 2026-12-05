@@ -1,0 +1,40 @@
+episode: 155
+date: 2026-12-07
+video:
+  en: media/ep155-plasmaball-en.mp4
+  ar: media/ep155-plasmaball-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-07T16:30:00Z"    # 08:30 PT Mon Dec 7, after 154 (154's line 10 promises it)
+  title: "Why Does a Plasma Ball Chase Your Finger? ⚡"
+  text: |
+    Touch a glass ball and threads of light run to your finger. ⚡
+    A metal tip in the middle sends thousands of volts into a mix of gases, and the gas glows. Glass blocks electricity, but your hand gives it an easier way out: your body is mostly salt water, so charge can flow through it, and the light chases your finger. The power swings back and forth about thirty-five thousand times every second. The ball is also a tiny radio transmitter, so keep phones and laptops away from it.
+    Tag the friend who has to touch every plasma ball 👇
+  next: "a soap bubble 🫧"
+  seo: "Why does the light in a plasma ball chase your finger? A metal tip in the middle sends thousands of volts into a mix of gases, and the gas glows. One gas alone glows as a dull red blob, so makers mix gases: a little argon makes the thin threads and a tiny bit of xenon adds flowers at their tips. Glass blocks electricity, so the charge should stay inside, but your finger gives it an easier way out: your body is mostly salt water, so charge can flow through it, and the threads lean toward your hand. The power swings back and forth about thirty-five thousand times every second. The ball is also a tiny radio transmitter that can disturb cordless phones, Wi-Fi and laptop touchpads, so keep them away from it. Congrats, you just built a plasma ball."
+  tags:
+    tiktok: "#plasmaball #science #physics #howitworks #learnontiktok"
+    instagram: "#plasmaball #physics #howitworks #science #electricity"
+    youtube: "#plasmaball #physics #howitworks"
+ar:
+  at:
+    default: "2026-12-07T11:00:00Z"    # Instagram 03:00 PT Mon Dec 7 = 14:00 Riyadh, 3 h after 154's (on hold, see above)
+    tiktok: "2026-12-07T11:30:00Z"     # 03:30 PT: 3 h after 154's Arabic TikTok (00:30 PT) (on hold, see above)
+  title: "ليش ضوء كرة البلازما يلحق إصبعك؟ ⚡"
+  text: |
+    حط إصبعك على كرة زجاج وخيوط الضوء تركض له! ⚡
+    طرف معدني بالنص يرسل آلاف الفولتات لغاز، والغاز ينوّر. والزجاج عازل، بس يدك هي الطريق الأسهل للكهرباء: جسمك أغلبه موية مالحة، عشان كذا الشحنة تمشي فيه والضوء يلحق إصبعك. والكهرباء جواها تروح وترجع حوالي خمسة وثلاثين ألف مرة بالثانية. والكرة بعد جهاز بث راديو صغير، فبعّد جوالك ولابتوبك عنها.
+    منشن اللي لازم يلمس كل كرة بلازما 👇
+  next: "فقاعة الصابون 🫧"
+  seo: "لماذا يلحق الضوء في كرة البلازما إصبعك؟ يرسل طرف معدني في الوسط آلاف الفولتات إلى خليط من الغازات فيتوهج الغاز. الغاز الواحد يعطي توهجًا أحمر باهتًا، لذلك يخلط المصنّعون الغازات: قليل من الأرغون يصنع الخيوط الرفيعة، وقليل جدًا من الزينون يضيف أزهارًا في أطرافها. الزجاج عازل، فالمفروض أن تبقى الكهرباء في الداخل، لكن إصبعك يعطيها طريقًا أسهل للخروج: جسمك في أغلبه ماء مالح، فتتدفق الشحنة فيه وتميل الخيوط نحو يدك. والكهرباء داخل الكرة تروح وترجع نحو خمسة وثلاثين ألف مرة في الثانية. والكرة أيضًا جهاز بث راديو صغير قد يشوّش على الهواتف اللاسلكية والواي فاي ولوحات اللمس في اللابتوب، فأبعد أجهزتك عنها."
+  tags:
+    tiktok: "#كرة_البلازما #فيزياء #علوم #معلومات #كهرباء"
+    instagram: "#كرة_البلازما #فيزياء #علوم #معلومات #كهرباء"
+    youtube: "#كرة_البلازما #فيزياء #علوم"

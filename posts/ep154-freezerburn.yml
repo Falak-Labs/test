@@ -1,0 +1,41 @@
+episode: 154
+date: 2026-12-07
+video:
+  en: media/ep154-freezerburn-en.mp4
+  ar: media/ep154-freezerburn-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+# Sunday Dec 6 PT is full (148-153), so the midday run of Dec 5 takes the first three slots of Monday Dec 7 PT.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-07T14:00:00Z"    # 06:00 PT Mon Dec 7, after 153 (153's line 10 promises it; Sunday's six slots are full)
+  title: "Why Does Frozen Food Grow Dry Grey Patches? 🥩"
+  text: |
+    A frozen steak can lose its ice without ever melting. 🥩
+    Ice can skip the puddle and turn straight into vapor, which is called sublimation. A loose wrap lets air reach the food, so the vapor escapes and turns to frost inside the bag. Wrap food tight and push the air out, keep the freezer at 0°F (-18°C) or colder, and eat frozen food within two to four months. Food safety pages say it is still safe, just dry.
+    Tag the friend with a mystery bag at the back of the freezer 👇
+  next: "a plasma ball ⚡"
+  seo: "Why does frozen food grow dry grey patches? Freezer burn is not a burn. Ice slips out of the food as vapor with no melting in between, which is called sublimation, so the food dries into grey, leathery spots, and the vapor lands again as frost inside the pack. Air in a loose wrap and a freezer whose temperature keeps swinging make it worse. Wrap food tight and push the air out, keep the freezer at 0°F (-18°C) or colder, and eat frozen food within two to four months. Food safety pages say freezer-burned food is still safe, just dry. Congrats, you just built freezer burn."
+  tags:
+    tiktok: "#freezerburn #food #kitchen #howitworks #learnontiktok"
+    instagram: "#freezerburn #foodscience #kitchenhacks #howitworks #science"
+    youtube: "#freezerburn #food #howitworks"
+ar:
+  at:
+    default: "2026-12-07T08:00:00Z"    # Instagram 00:00 PT Mon Dec 7 = 11:00 Riyadh, after 153's (15:00 PT Sun; on hold, see above)
+    tiktok: "2026-12-07T08:30:00Z"     # 00:30 PT: 9 h after 153's Arabic TikTok (15:30 PT Sun) (on hold, see above)
+  title: "ليش الأكل المجمد يطلع عليه بقع ناشفة رمادية؟ 🥩"
+  text: |
+    ثلج اللحمة المجمدة يختفي شوي شوي بدون ما يذوب! 🥩
+    الثلج يتحول لبخار على طول بدون ما يصير موية. ولو التغليف مو مقفول كويس، الهوا يلمس الأكل ويهرب البخار أكثر. غلّف الأكل كويس وطلّع الهوا، وخلّ الفريزر على ثمانية عشر تحت الصفر أو أبرد، وكل المجمد خلال شهرين إلى أربعة شهور. والخبراء يقولون إنه لسا صالح، بس ناشف.
+    منشن اللي عنده كيس منسي ورا الفريزر 👇
+  next: "كرة البلازما ⚡"
+  seo: "لماذا تظهر على الأكل المجمد بقع جافة رمادية؟ حرق الفريزر ليس حرقًا في الحقيقة: يخرج الثلج من الأكل على شكل بخار دون أن يذوب أولًا، فيجف الأكل وتظهر عليه بقع رمادية قاسية، ثم يعود البخار فيتجمد صقيعًا داخل الكيس. ويزيد الأمر سوءًا الهواء داخل الغلاف المفكوك وتقلّب حرارة الفريزر. لذلك غلّف الأكل بإحكام وأخرج الهواء منه، واجعل الفريزر على ثمانية عشر درجة مئوية تحت الصفر أو أبرد، وتناول الأطعمة المجمدة خلال شهرين إلى أربعة أشهر. وتقول صفحات سلامة الغذاء إن الأكل ما زال صالحًا، لكنه جاف فقط."
+  tags:
+    tiktok: "#حرق_الفريزر #أكل #مطبخ #معلومات #علوم"
+    instagram: "#حرق_الفريزر #أكل #مطبخ #معلومات #علوم"
+    youtube: "#حرق_الفريزر #أكل #علوم"

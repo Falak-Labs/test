@@ -1,0 +1,40 @@
+episode: 156
+date: 2026-12-07
+video:
+  en: media/ep156-soapbubble-en.mp4
+  ar: media/ep156-soapbubble-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-07T19:00:00Z"    # 11:00 PT Mon Dec 7, after 155 (155's line 10 promises it)
+  title: "Why Is a Soap Bubble Round and Rainbow-Colored? 🫧"
+  text: |
+    A soap bubble's skin is so thin that it swirls with colors. 🫧
+    The skin is a thin sheet of water between two layers of soap, and plain water cannot hold a bubble. Where the skin stretches, soap spreads back out, so it does not tear at once. The skin pulls inward, trying to be small, and a ball has the least skin for the air inside, so every bubble is round. The colors are light bouncing off the front and back of the skin, and the two bounces blend. Just before it pops, the top turns black.
+    Tag the friend who pops every bubble 👇
+  next: "a stud finder 🧱"
+  seo: "Why is a soap bubble round and rainbow-colored? The skin is a thin sheet of water between two layers of soap, and plain water cannot hold a bubble. A skin that thin should tear the moment it stretches, but where it stretches the soap spreads back out, so it does not tear at once. The skin pulls inward, trying to be small, and a ball has the least skin for the air inside, so every bubble is round. A bubble lasts only seconds because water slides down its skin and dries, so the top gets thinner; sugar or glycerin, a sticky liquid, slows the draining so bubbles last longer. The colors are light bouncing off the front and back of the skin, and the two bounces blend. Just before the pop, the top turns black. Congrats, you just built a soap bubble."
+  tags:
+    tiktok: "#soapbubble #science #physics #howitworks #learnontiktok"
+    instagram: "#soapbubble #bubbles #physics #howitworks #science"
+    youtube: "#soapbubble #bubbles #howitworks"
+ar:
+  at:
+    default: "2026-12-07T14:00:00Z"    # Instagram 06:00 PT Mon Dec 7 = 17:00 Riyadh, 3 h after 155's (on hold, see above)
+    tiktok: "2026-12-07T14:30:00Z"     # 06:30 PT: 3 h after 155's Arabic TikTok (03:30 PT) (on hold, see above)
+  title: "ليش فقاعة الصابون مدوّرة وملوّنة؟ 🫧"
+  text: |
+    غشاء فقاعة الصابون رفيع جدًا وتلمع فيه كل الألوان! 🫧
+    الغشاء موية رفيعة بين طبقتين صابون، والموية وحدها ما تمسك فقاعة. والصابون يرجع ينتشر في المكان اللي يتمدد، عشان كذا ما ينقطع بسرعة. والغشاء يشد نفسه لجوا عشان يصير صغير، والكرة أقل غشاء حول الهوا، عشان كذا كل فقاعة مدوّرة. والألوان من الضوء اللي يرتد من وجه الغشاء وظهره، والاثنين يختلطون. وقبل ما تنفجر، يسود أعلاها.
+    منشن اللي يفقع كل فقاعة يشوفها 👇
+  next: "كاشف الخشب 🧱"
+  seo: "لماذا فقاعة الصابون مدوّرة وتلمع فيها الألوان؟ الغشاء طبقة رفيعة من الماء بين طبقتين من الصابون، والماء وحده لا يمسك فقاعة. وغشاء بهذه الرقة يفترض أن ينقطع لحظة يتمدد، لكن الصابون ينتشر من جديد في المكان الذي يتمدد فيه، فلا ينقطع بسرعة. ويشد الغشاء نفسه إلى الداخل ليصغر، والكرة أقل غشاء حول الهواء، لذلك كل فقاعة مدوّرة. وتعيش الفقاعة ثواني فقط لأن الماء ينزل على غشائها ويجف فيرق من الأعلى، ويبطّئ السكر أو الجلسرين، وهو سائل لزج، هذا النزول فتعيش أطول. والألوان من الضوء الذي يرتد من وجه الغشاء وظهره ويختلط الارتدادان. وقبل أن تنفجر يسودّ أعلاها."
+  tags:
+    tiktok: "#فقاعة_الصابون #فيزياء #علوم #معلومات #فقاعات"
+    instagram: "#فقاعة_الصابون #فيزياء #علوم #معلومات #فقاعات"
+    youtube: "#فقاعة_الصابون #فيزياء #علوم"
