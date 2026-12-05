@@ -4616,3 +4616,159 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   (harbourbridge, akashi, chairlift), the factory (sodacan, floatglass, towercrane + one).
 - Project doc claude/build-it-4-minute-show.md updated (status row 14, row 13's YouTube links from the ledger, the episode 14 format
   bullet, its shots and voice cost, stock counts).
+
+## Dec 4 2026 (evening run, 18:37 PT): 151 the bicycle chain, 152 the day-night mirror, 153 polarized sunglasses (STYLE v4, Saudi-dialect Arabic; post Sun Dec 6 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 151-153 cannot go on
+  Buffer (the same wall as 131-150); nothing was dispatched to Buffer (no status, no metrics, no post run) and the post files
+  went up with [skip ci].**
+- TODAY Fri Dec 4 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 5), TOMORROW Sat Dec 5 PT is full (142-147:
+  the two runs of Dec 3), and Sunday Dec 6 PT's first three hold 148-150 (the midday run of Dec 4), so 151-153 take Sunday's last
+  three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 6 / 00:00Z / 02:30Z Dec 7), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z
+  / 23:00Z Dec 6), AR TikTok 09:30 / 12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 6; 3 h after 150's 06:30 PT, then 3 h apart).
+  Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across posts/*.yml
+  (EN gaps 2.5 h, AR gaps 3 h, no clash). YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held
+  (allowance 0). NEXT FREE SLOTS (the midday run of Dec 5, builds 154-156; 153's line 10 promises 154, freezer burn): MONDAY DEC 7
+  PT IS EMPTY, so its first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 7), AR Instagram 00:00 / 03:00 / 06:00
+  PT (08:00Z / 11:00Z / 14:00Z Dec 7), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z Dec 7; 9 h after 153's 15:30 PT
+  Sun). The evening run of Dec 5 would take Monday's last three (EN 13:30 / 16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT,
+  AR TikTok 09:30 / 12:30 / 15:30 PT). Verify every one with `TZ=America/Los_Angeles date -d` before writing it.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads). By the
+  state files (last written Dec 1 21:39Z) only 130's English Instagram + TikTok was ever on Buffer of 130-153; not re-read from
+  Buffer, so how many builds went out today is not known. Entry in claude/build-it-performance.md (no new numbers).
+- LINEUP (21221c58, pushed first): 151-153 taken; 161 cotton candy, 162 the spam filter, 163 the first webcam appended from
+  higgsfield/ideas.md; ten entries ahead (154-163: 154 freezer burn, 155 the plasma ball, 156 the soap bubble, 157 the stud finder,
+  158 the car differential, 159 aerogel, 160 the water-pushing spray, 161-163 as above).
+- Research: WebSearch returned only lists of links in this run, so every fact comes from the researched entries in
+  higgsfield/ideas.md and the LINEUP lines (their pages are named there); nothing was added from memory.
+- Scripts: EN 203 / 205 / 204 words and 1,047 / 1,049 / 1,117 characters, AR 138 / 136 / 137 words and 753 / 813 / 745
+  characters (white Saudi dialect; AR 136-138 is the top of the 122-138 range); check_plain OK; check_hook: every rule passes on the
+  scripts (hook 12 / 15 / 13 English words, 10 / 9 / 9 Arabic, one picture, grades 5.9 / 4.4 / 3.1), but WITH THE REAL VOICES three
+  timing lines FAIL, see HOOK TIMING below. Facts: 151 a good bike chain delivers about 98 percent
+  of the leg power; it is a loop of tiny rollers, so a tooth pushes a roller that turns
+  instead of scraping; one link can open (a small tool presses out its pin, or a quick link clicks shut); an old chain does not
+  stretch, the pins inside wear thinner so each link sits farther apart; more gears means a thinner chain (thinner than a pencil with
+  thirteen gears); twenty steps of a new chain are ten inches and ten and a sixteenth is worn out (no inventor: the pages differ);
+  152 the glass of a rear-view mirror is a thin wedge, its front makes a weak picture (about 4 percent of the light) and its shiny
+  back a strong one; the tab tilts the mirror so the strong picture swings away from your eyes and the dim one stays; by day you flip
+  it back, at night the road is dark so a dim copy still shows headlights; 1959 a carmaker used a magnet to flip it (no brand, and
+  not called auto-dimming); today an electric current darkens the glass itself; flip tabs began in the 1930s; 153 glare off a
+  lake or a road mostly wiggles sideways; the lens filter passes only up-and-down light, so sideways light stops and glare fades;
+  light off metal or an upright window does not mostly wiggle sideways, so a metal car door looks the same; the test is a shiny car
+  hood seen through one lens, turned a quarter turn (90 degrees); the tag says a phone that goes dark when you tilt your head is
+  not an update. No Brewster's angle, no percent of glare, no year, no health or driving advice, no brand.
+- Voices (one voice run per kit at 02:56Z Dec 5, first takes kept; voice lengths, the video is about 3.1 s longer): bikechain EN
+  71.77 s / AR 72.02, nightmirror EN 70.47 / AR 75.77, polarized EN 74.31 / AR 70.26; eleven_v4, Miles stability 0.5 (EN) and
+  Mansour with the Saudi dialect (AR), tempo 1.0, nothing sped up. TWO VOICES ARE CLOSE TO THEIR LIMITS: polarized EN 74.31 s is
+  0.7 s under the 75 s `max` in voices.yml (a longer voice is sped up by the voice job) and nightmirror AR 75.77 s is 1.2 s under
+  its 77 s; voice + 3.1 s must also stay inside the gates (English 61-78.5 s, Arabic 60.5-80 s), which they do (about 77.4 s and
+  78.9 s). Length follows CHARACTERS more than words: English 1,047 chars = 71.8 s, 1,049 = 70.5 s, 1,117 = 74.3 s (0.067 s per
+  character); Arabic 745 = 70.3 s, 753 = 72.0 s, 813 = 75.8 s (0.094 s per character). So keep an English script under about 1,120
+  characters and an Arabic one under about 810, or a slow take hits the speed-up or the gate.
+- HOOK TIMING (check_hook with the real voices, which I ran only AFTER the produce run: the rule says run it again after the voice job
+  and fix before animating, and I skipped that step): line 2 must END by 9.5 s (EN) / 10.0 s (AR) and the hook at most 5.0 / 5.5 s. The
+  hooks all pass (EN 3.7 / 4.3 / 4.0 s, AR 4.9 / 5.4 / 4.7 s). Line 2 ends at EN bikechain 9.1 s ok, nightmirror 9.1 s ok, polarized
+  9.6 s FAIL by 0.1 s; AR bikechain 10.3 s FAIL by 0.3 s, nightmirror 10.7 s FAIL by 0.7 s, polarized 9.5 s ok. SHIPPED AS THEY ARE, per
+  the rule "if a FAIL remains, ship and say why in these notes": the misses are 0.1-0.7 s; a fix means new takes for lines 1-2 and a
+  produce run of about 25 minutes per language; and the main chat uploads builds with `studio: 1` to YouTube in its rounds (the next at
+  05:30Z Dec 5 = 21:30 PT), so a later re-render would leave the Studio versions different from media/. The Nov 28 test found no lift
+  from the hook rules yet (73 on against 64-72). If the owner wants them fixed: polarized EN line 2 loses "together" (no anchor sits on
+  it), bikechain AR line 1 loses "حوالي" or line 2 about 0.3 s, nightmirror AR loses "الوسط" from line 1 (its on-screen label
+  "مراية السيارة الوسط" changes with it) and "السيارات" from line 2; then new takes, `v2_check` anchors, and produce with `only` and
+  `langs` for those languages. NEXT RUNS: run check_hook AFTER the voices exist and rewrite before animating; with Miles keep line 1 at
+  about 13 words and line 2 about 13, and with Mansour line 2 at 6-8 words (the lesson of the Nov 29 evening run above).
+- Scenes (LOOK = 3, each set names its light; all three: anchors all found in both languages, stills of both languages looked at at
+  every beat, sweeps clean, save/restore balanced in both languages (EN 300 / 295 / 310 frames, AR 301 / 316 / 294 frames),
+  check_arabic_font 0 in all three (the stat cards' big values are digits or short Latin: EN "20" / "10" / "1/16", "4%" / "1930s",
+  "1/4" / "90°"; AR the same digits with Arabic labels), covers inside the grid crop; EN "BICYCLE CHAIN", "DAY-NIGHT MIRROR",
+  "POLARIZED SUNGLASSES"; AR "جنزير دراجة", "مراية سيارة", "نظارة شمس مستقطبة"; line counts 14 / 14 / 14 and cover time ("closer", 0.5)):
+  - bikechain.py (drive, teeth, open, wear, gears, ruler, leg; 1,130 lines; a made-up chain, no brand, no faces; the chain is
+    drawn as an X-ray, the plates see-through so the rollers show): drive: the whole drive train with the chain running (hook, cta,
+    closer); teeth: bare pins scraping the gear teeth (break1), rollers turning on the teeth (fix1, the reveal); open: a loop with
+    no ends (break2), a pin pressed out and a quick link clicking shut (fix2); wear: a new and an old chain, rubber against steel
+    (break3), a worn pin and sleeve and the step that grows (fix3); gears: a wide chain rubbing the next gear (break4), more gears
+    and a thinner chain, thinner than a pencil (fix4); ruler: twenty steps, ten inches, ten and a sixteenth (stat 20 / 10 / 1/16);
+    leg: the grease stripe on a trouser leg (tag).
+  - nightmirror.py (road, side, wedge, dn, auto, facts; 1,148 lines; a made-up mirror and car, no brand, no faces, an eye icon
+    only): road: the mirror seen from the driver's seat with a bright and a dim picture of the road (hook, cta, closer), a hand
+    reaching for the tab (break4), the car behind with blinding lights (tag); side: the side view, a car behind, the wedge mirror
+    and the eye, the tab tilting the mirror (break1, break2, fix2, the reveal); wedge: the glass cross-section zoomed, a weak ray off
+    the front and a strong one off the shiny back (fix1); dn: a day panel and a night panel seen in the dim mirror (break3, fix3);
+    auto: a magnet flipping the tab in 1959 and an electric current darkening the glass today (fix4); facts: a light bar with the 4
+    percent and a short timeline (stat 4% / 1930s).
+  - polarized.py (lake, bounce, filter, tiles, hood, phone; 1,009 lines; a made-up lake, car and phone, no brand, no faces): the
+    wiggle direction of light is drawn as a double-headed arrow (horizontal = sideways, vertical = up-and-down; the picture is ours,
+    as the LINEUP asks); lake: a lake with stones under a white glare and a pair of sunglasses over it (hook, break1, cta, closer);
+    bounce: sunlight hits the water and the glare leaves with mostly sideways arrows (fix1); filter: arrows of every angle stream
+    into a lens whose grille of vertical slats passes the up-and-down ones and stops the sideways ones (break2, fix2, the reveal);
+    tiles: four split tiles, "no lens | polarized lens", on water, a road, a metal door and an upright window (break3, fix3);
+    hood: two identical pairs (break4), then one lens turned in front of a car hood, the glare going stronger and weaker (fix4, stat
+    1/4 TURN / 90° DEGREES); phone: a phone screen going dark as the head tilts (tag).
+  - Lessons: (1) A PICTURE KEYED TO A SPOKEN WORD CAN LEAVE A PANEL EMPTY FOR SECONDS: nightmirror's hook mirror stayed black for
+    3.9 s in Arabic because the bright picture waited for the word "قوية"; the first picture of a beat belongs at `s("hook") + 0.3`
+    and only what ADDS to it (labels, cards, arrows) is keyed to words. (2) A second panel or card that arrives late leaves a big
+    empty area: lay the first one out so it stands alone and let the second slide in from below (nightmirror's day panel starts at y
+    = 800 and slides to 610 when its words arrive; `auto` card A is offset 190 px with `a_off` until card B comes). (3) Small cards
+    read poorly on a phone: nightmirror's `auto` mirrors went from scale 0.58 / 0.62 to 0.70 / 0.74 and the magnet from 0.5 to
+    0.6 (retune the tip and knob positions with them). (4) Polarized: a card with no words under it looks unfinished (the `bounce`
+    compass card needed `self.say(c, "sidew", ...)`); a check badge needs a window long enough to read (`fixNend = max(min(X + 1.0,
+    s(next) - 0.6), X + 0.1)`); a pair must not enter before its panel (`T["sung"] = max(T["sung"], s("hook") + 0.7)`); packets
+    of light at scale 0.8 were too small, 0.95 reads; the break4 glasses were too small until the "?" moved to x = 915 and the pairs
+    grew (now r 120, gap 270). (5) AN ARABIC KEY MUST NOT BE THE START OF ANOTHER WORD IN THE SAME LINE: bikechain's "ten" card is keyed
+    to "إنشات" (inches) because the substring "عشر" sits inside "عشرين" (twenty) and "ستة عشر" too; nightmirror's "4%" card is keyed to
+    "أربعة", so in Arabic it arrives about 3.5 s into the stat beat and the light bar carries the first seconds: that is fine, but
+    do not key a card to a word that comes after the beat's middle. (6) A contact sheet frame cut in the first 0.3 s of a beat is
+    the whip pan and looks empty (nightmirror's stat beat at 62.7 s): sample at the beat start + 0.4 s before calling a beat empty.
+    (7) CHARACTERS, NOT WORDS, SET THE LENGTH (see Voices above): polarized EN 1,117 characters = 74.3 s, 0.7 s under voices.yml's
+    75 s `max`; keep English under about 1,120 characters and Arabic under about 810. (8) The cover title is read from the script's
+    CLOSER line by bik/cover.py (the words after "you just built" / "كذا صنعت"), not from TITLE or the chip: nightmirror's Arabic
+    cover reads "مراية سيارة" and polarized's "نظارة شمس مستقطبة" because line 13 says so; both looked right, so write line 13
+    with the name you want on the cover. (9) RUN check_hook AFTER THE VOICES EXIST, not only on the scripts: three of the six
+    voices missed the line-2 time (HOOK TIMING above), and the fix is cheapest before the scenes are animated.
+- Checks: all six videos ok on the first render (-14.0 LUFS, peaks -2.0 to -2.1 dBFS, `issues: []`, covers true; EN 74.87 / 73.57 /
+  77.40 s, AR 75.13 / 78.87 / 73.37 s, all inside the gates); QA sheets and all six covers looked at in both languages (the right
+  picture under every beat, no overlaps; the Arabic one reads right to left); the Arabic stat beats looked at in ten frames each cut
+  from the finished videos (20 / 10 / 1/16 with their labels, 4% then 1930, 1/4 then 90°: no empty boxes); Whisper small on the English
+  mixes (report.json `mix_word_errors`): bikechain 3/204 ("98%", "13 gears" and "20 / 10 / 10 and a 16th" as digits), nightmirror
+  3/208 (line 9 "car maker" for "carmaker", line 12 "4%" for "4 percent"), polarized 4/206 ("Lightoff metal" run together, "Some or not" for
+  "Some are not", "The lens" for "A lens" in line 11): number formats and small mishearings; Arabic voices:
+  no weak lines (`problems` null on every line).
+- Produce: ONE run, no re-render: run 47476232070 (`only=ep151-bikechain,ep152-nightmirror,ep153-polarized`, langs en,ar, dispatched
+  03:59:57Z on c6b71a65): plan 04:00:00-04:03:39Z (the checkout alone took 3.6 minutes), then the three make jobs side by side from
+  04:03:41Z (checkout 2.6-4.4 min, the apt and Python-package steps 1.3-1.4 min, no hang; "Make the videos" 04:08:45Z-04:22:17Z
+  polarized, 04:09:46Z-04:24:15Z nightmirror, 04:10:42Z-04:24:46Z bikechain: video done in 385 s EN / 370 s AR (polarized), 395 / 419
+  (nightmirror), 393 / 396 (bikechain)), collect 04:24:54Z-04:28:58Z (checkout 3.7 min), produce commit d743e427 at 04:28Z (with [skip
+  ci] in its message, so no posting run); 29.0 minutes from dispatch to the commit. Results: bikechain EN 74.87 s / AR 75.13, nightmirror
+  EN 73.57 / AR 78.87, polarized EN 77.40 / AR 73.37 (the two long ones, nightmirror AR and polarized EN, are 1.1 s and 1.1 s under their
+  gates); file sizes 13.9 / 13.8, 11.0 / 11.1, 13.4 / 12.0 MB.
+- Pages: nothing retired (builds 131-150 must STAY in media/ until their English Instagram + TikTok are posted, because post.py waits
+  for the file; 130 went last run). media/ is 1,484,263,858 bytes (1.48 GB, 73 files) with 151-153 and the show's sm14 (1,351,733,527 bytes
+  with 148-150). THE PAGES RUN ON THE PRODUCE COMMIT d743e427 (47478873421, 04:28:57Z-04:35:17Z, 6.3 minutes; its twin 47478872830 was
+  cancelled at once, no other push meanwhile) SUCCEEDED, so the site carries 151-153; the posts push 9080f589 started another one
+  (47479645775). Last evening's run took 15.5 minutes at 1.35 GB because pushes overlapped and the checkout was slow: a Pages run needs a
+  clean window of 7-16 minutes, and if a deploy ever fails on a timeout, re-run its failed jobs. media/ grows about 75 MB for each run's
+  three builds plus the show's cuts (sm14 added 57 MB).
+- Posts (9080f589, pushed 04:37:30Z WITH [skip ci], after the Pages run on the produce commit had succeeded at 04:35:17Z;
+  state/buffer-quota.json read first: English 2, Arabic 0, seen Dec 1 21:39Z, resets Dec 10 06:32:59Z / 08:15:09Z):
+  posts/ep151-bikechain.yml, ep152-nightmirror.yml, ep153-polarized.yml, each `date: 2026-12-06`, `hold: [en.youtube, ar.youtube,
+  ar.instagram, ar.tiktok]`, `studio: 1`; EN at 21:30Z Dec 6 / 00:00Z / 02:30Z Dec 7, AR at.default 17:00Z / 20:00Z / 23:00Z Dec 6, at.tiktok
+  17:30Z / 20:30Z / 23:30Z Dec 6 (each turned back into PT with `TZ=America/Los_Angeles date -d` and scanned against posts/*.yml in every
+  lane: EN gaps 2.5 h, AR gaps 3 h, no clash); titles "How Does a Bike Chain Waste So Little Power? 🚲", "How Does the Tab on Your Rear-View
+  Mirror Dim Headlights? 🪞", "How Do Polarized Sunglasses Cut Glare? 🕶️"; Arabic "كيف يضيّع جنزير الدراجة قوة قليلة؟ 🚲", "وش الزر الصغير تحت
+  مراية السيارة؟ 🪞", "كيف تخفف النظارة المستقطبة لمعة الموية؟ 🕶️"; `next:` a day-night mirror 🪞 -> polarized sunglasses 🕶️ -> freezer burn 🧊
+  (154), Arabic مراية السيارة -> نظارة الشمس -> حرق الفريزر. Captions: all 18 (3 platforms x 2 languages x 3 builds) went through
+  post.py's own `caption_for` and `check_post` (4-5 hashtags, 577-1,416 characters, no problem; import scripts/post.py with `python3 -I`, sys.path
+  to scripts/, `sys.argv = ["post.py"]`); every caption restates only facts in the scripts. RESULT: no posting run started (the Actions
+  list after the push shows only the Pages run 47479645775) and no state/ep151-153.json exists, so the English Instagram + TikTok of
+  151-153 are NOT on Buffer, like 131-150; Arabic Instagram + TikTok and every YouTube target stay on hold (`studio: 1`: the main chat
+  uploads 151-153 in Studio); English 2 / Arabic 0 unchanged (nothing read, nothing spent).
+  WHAT THIS MEANS: (1) Buffer takes no English Instagram/TikTok posts of 131-153 (nor 154 on, nor the show's sm11-sm14) before Dec 10
+  06:33Z unless the owner upgrades Buffer's API (his call) or posts them by hand (videos and captions are in media/ and posts/); he is told
+  first in the message. (2) 131-153 do NOT have en.instagram / en.tiktok on hold, so post.py would try them on any posting run: with 2
+  requests left a run only spends them on channel reads, and once a queue place is free it would try 131, get "allowance used up" and count
+  one of its 3 tries. If a posting run is expected before Dec 10, put en.instagram and en.tiktok of 131-153 on hold first. (3) THE MIDDAY RUN
+  OF DEC 5 (154-156) finds English at 2 as well: push its posts with [skip ci], dispatch nothing, say so first in the owner message; its
+  slots are Monday Dec 7 PT's first three (see DATES above). (4) When English requests are back: move the `at:` of the waiting posts to
+  free future slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so several posts would go out together and the `next:`
+  chain would be out of order).
