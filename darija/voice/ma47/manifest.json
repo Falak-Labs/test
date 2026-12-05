@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 182,
+ "requested_characters": 156,
  "recorded_this_run": [
   "h1",
   "p01t",
@@ -34,62 +34,62 @@
    "id": "h1",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Cupboard كتتكتب Cup و Board، ولكن كتنطق Kub-erd! فين مشات P؟ بقا حتى للآخر!",
-   "characters": 75,
+   "text": "واش كتنطق Often ب T؟ غلط! بقا حتى للآخر!",
+   "characters": 40,
    "model": "eleven_v4",
-   "seconds": 8.32
+   "seconds": 4.56
   },
   {
    "id": "p01t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "فين هي الكاس؟",
+   "text": "واش كتجي هنا؟",
    "characters": 13,
    "model": "eleven_v4",
-   "seconds": 1.36
+   "seconds": 1.28
   },
   {
    "id": "p02t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "حل الباب، عافاك.",
-   "characters": 16,
-   "model": "eleven_v4",
-   "seconds": 1.84
-  },
-  {
-   "id": "p03t",
-   "speaker": "T",
-   "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "واش نقي؟",
+   "text": "كل جمعة.",
    "characters": 8,
    "model": "eleven_v4",
    "seconds": 1.12
   },
   {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "واش بعيد؟",
+   "characters": 9,
+   "model": "eleven_v4",
+   "seconds": 1.28
+  },
+  {
    "id": "p04t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "حطها هنا!",
-   "characters": 9,
+   "text": "يالله نمشيو مع بعض!",
+   "characters": 19,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.92
   },
   {
    "id": "p05t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "شكرا!",
-   "characters": 5,
+   "text": "هادشي زوين!",
+   "characters": 11,
    "model": "eleven_v4",
-   "seconds": 0.88
+   "seconds": 1.44
   },
   {
    "id": "tw",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Cupboard.",
-   "characters": 9,
+   "text": "Often.",
+   "characters": 6,
    "model": "eleven_v4",
    "seconds": 0.88
   },
@@ -97,26 +97,26 @@
    "id": "w6",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Good job! Cupboard!",
-   "characters": 19,
+   "text": "Good job! Often!",
+   "characters": 16,
    "model": "eleven_v4",
-   "seconds": 2.24
+   "seconds": 2.08
   },
   {
    "id": "v2",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "الكيسان ف الكبرد.",
-   "characters": 17,
+   "text": "Often كنشربو أتاي مع بعض.",
+   "characters": 25,
    "model": "eleven_v4",
-   "seconds": 1.6
+   "seconds": 2.64
   },
   {
    "id": "Tsl",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Kub... erd.",
-   "characters": 11,
+   "text": "Of... en.",
+   "characters": 9,
    "model": "eleven_v4",
    "seconds": 1.68
   }

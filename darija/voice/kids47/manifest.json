@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 142,
+ "requested_characters": 129,
  "recorded_this_run": [
   "p01k",
   "p02k",
@@ -34,7 +34,7 @@
    "id": "p01k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Where is the cup?",
+   "text": "Do you come here?",
    "characters": 17,
    "model": "eleven_v4",
    "seconds": 1.36
@@ -43,17 +43,17 @@
    "id": "p02k",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Open the door, please.",
-   "characters": 22,
+   "text": "Every Friday.",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 2.0
+   "seconds": 1.36
   },
   {
    "id": "p03k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Is it clean?",
-   "characters": 12,
+   "text": "Is it far?",
+   "characters": 10,
    "model": "eleven_v4",
    "seconds": 1.04
   },
@@ -61,64 +61,64 @@
    "id": "p04k",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Put it here!",
-   "characters": 12,
+   "text": "Let's go together!",
+   "characters": 18,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.44
   },
   {
    "id": "p05k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Thank you!",
-   "characters": 10,
+   "text": "That's great!",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.36
   },
   {
    "id": "w5",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Cupboard!",
-   "characters": 9,
+   "text": "Often!",
+   "characters": 6,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 0.88
   },
   {
    "id": "v1",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "The cups are in the cupboard.",
-   "characters": 29,
+   "text": "We often drink tea together.",
+   "characters": 28,
    "model": "eleven_v4",
-   "seconds": 1.92
+   "seconds": 2.0
   },
   {
    "id": "Lw",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Cupboard!",
-   "characters": 9,
+   "text": "Often!",
+   "characters": 6,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 1.04
   },
   {
    "id": "Asl",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Kub... erd.",
-   "characters": 11,
+   "text": "Of... en.",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 2.0
+   "seconds": 1.76
   },
   {
    "id": "Lsl",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Kub... erd.",
-   "characters": 11,
+   "text": "Of... en.",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 2.32
+   "seconds": 2.0
   }
  ]
 }

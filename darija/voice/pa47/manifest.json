@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 180,
+ "requested_characters": 138,
  "recorded_this_run": [
   "h1",
   "p01t",
@@ -34,71 +34,71 @@
    "id": "h1",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Cupboard بتنكتب Cup و Board، بس بتنلفظ Kub-erd! وين راحت P؟ ضلك للآخر!",
-   "characters": 70,
+   "text": "بتلفظ Often ب T؟ غلط! ضلك للآخر!",
+   "characters": 32,
    "model": "eleven_v4",
-   "seconds": 8.08
+   "seconds": 4.4
   },
   {
    "id": "p01t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "وين الكاسة؟",
-   "characters": 11,
+   "text": "بتيجي هون؟",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.12
+   "seconds": 1.28
   },
   {
    "id": "p02t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "افتح الباب، من فضلك.",
-   "characters": 20,
+   "text": "كل جمعة.",
+   "characters": 8,
    "model": "eleven_v4",
-   "seconds": 2.08
+   "seconds": 0.96
   },
   {
    "id": "p03t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "هاي نظيفة؟",
+   "text": "هاي بعيدة؟",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.44
+   "seconds": 1.36
   },
   {
    "id": "p04t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "حطها هون!",
-   "characters": 9,
+   "text": "يلا نروح مع بعض!",
+   "characters": 16,
    "model": "eleven_v4",
-   "seconds": 1.12
+   "seconds": 1.68
   },
   {
    "id": "p05t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "شكرا!",
-   "characters": 5,
+   "text": "هاد حلو!",
+   "characters": 8,
    "model": "eleven_v4",
-   "seconds": 0.88
+   "seconds": 1.04
   },
   {
    "id": "tw",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Cupboard.",
-   "characters": 9,
+   "text": "Often.",
+   "characters": 6,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 0.88
   },
   {
    "id": "w6",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Good job! Cupboard!",
-   "characters": 19,
+   "text": "Good job! Often!",
+   "characters": 16,
    "model": "eleven_v4",
    "seconds": 2.08
   },
@@ -106,17 +106,17 @@
    "id": "v2",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "الكاسات بالكبرد.",
-   "characters": 16,
+   "text": "Often منشرب شاي مع بعض.",
+   "characters": 23,
    "model": "eleven_v4",
-   "seconds": 1.68
+   "seconds": 2.56
   },
   {
    "id": "Tsl",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Kub... erd.",
-   "characters": 11,
+   "text": "Of... en.",
+   "characters": 9,
    "model": "eleven_v4",
    "seconds": 1.76
   }

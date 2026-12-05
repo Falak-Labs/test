@@ -1,1 +1,1 @@
-{"id": "tw", "speaker": "T", "text": "Cupboard.", "voice": "OfGMGmhShO8iL9jCkXy8", "model": "eleven_v4", "settings": {}, "chars": ["C", "u", "p", "b", "o", "a", "r", "d", "."], "starts": [0.0, 0.08, 0.16, 0.24, 0.304, 0.368, 0.432, 0.496, 0.56], "ends": [0.08, 0.16, 0.24, 0.304, 0.368, 0.432, 0.496, 0.56, 0.88]}
+{"id": "tw", "speaker": "T", "text": "Often.", "voice": "OfGMGmhShO8iL9jCkXy8", "model": "eleven_v4", "settings": {}, "chars": ["O", "f", "t", "e", "n", "."], "starts": [0.0, 0.336, 0.392, 0.448, 0.504, 0.56], "ends": [0.336, 0.392, 0.448, 0.504, 0.56, 0.88]}
