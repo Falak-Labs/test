@@ -109,3 +109,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: 43 RRkroMo5bys (3:30), 44 P0zkXLpS82g (8:00), 45 JHM4nx_GL3s (11:00), long RfVq1_dYc9g (7:00)
 - Dec 3 videos verified Public on both channels (Shorts + longs).
 - Notes: ep44 phrases changed (Is it hot? / I love it!) after the produce check failed on kids takes; produce jobs sometimes hang in "Tools and fonts" (cancel and re-dispatch that dialect only). Studio window may be wide (1512x811): date (430,560), time (584,560), heading click (384,218).
+
+## Day 16 (Dec 6) — scheduled, lessons 46–48 (Muscle / Often / Neighbour)
+- ma: 46 cZ-hn7HixN4 (5:00), 47 TPnBIos6TwE (10:30), 48 WfkcZyVawvY (13:30), long oUlVDnC09sw (9:00)
+- pa: 46 3CnTcDyXZB0 (3:30), 47 oEaNCPLENhI (8:00), 48 nLtQcw5e4iI (11:00), long eEM8SlZBg4o (7:00)
+- Dec 4 videos verified Public on both channels (Shorts + longs).
+- Notes: Cupboard replaced by Often (kids' voice said "Covered"); ma/pa produce jobs finished in ~9 min this time; use /tmp/gen16.py as the lesson generator template.
