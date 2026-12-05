@@ -712,6 +712,39 @@ def icon_bulb(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_eye(c, x, y, s, col, a=1.0):
+    """An open eye with lashes: the sight that "You vs the Invisible" (sm15) crosses out."""
+    c.save()
+    c.translate(x, y + 0.03 * s)
+    eye = skia.Path()
+    eye.moveTo(-0.54 * s, 0)
+    eye.cubicTo(-0.28 * s, -0.44 * s, 0.28 * s, -0.44 * s, 0.54 * s, 0)
+    eye.cubicTo(0.28 * s, 0.44 * s, -0.28 * s, 0.44 * s, -0.54 * s, 0)
+    eye.close()
+    c.drawPath(eye, P(col, a))                                                                                # the almond
+    c.drawCircle(0, 0, 0.245 * s, P(NAVY, 0.88 * a))                                                          # the iris
+    c.drawCircle(0, 0, 0.115 * s, P("#05070F", 0.9 * a))                                                      # the pupil
+    c.drawCircle(-0.075 * s, -0.08 * s, 0.05 * s, P(col, a))                                                  # a glint
+    for ang in (-52, -26, 0, 26, 52):                                                                         # lashes over the top
+        rad = math.radians(ang - 90)
+        c.drawLine(math.cos(rad) * 0.36 * s, -0.12 * s + math.sin(rad) * 0.36 * s, math.cos(rad) * 0.50 * s,
+                   -0.12 * s + math.sin(rad) * 0.50 * s, P(col, 0.95 * a, stroke=0.05 * s))
+    c.restore()
+
+
+def icon_scent(c, x, y, s, col, a=1.0):
+    """Three wavy lines rising: a smell (sm15, "No smell")."""
+    c.save()
+    c.translate(x, y)
+    for dx in (-0.30, 0.0, 0.30):
+        w = skia.Path()
+        w.moveTo(dx * s, 0.48 * s)
+        w.cubicTo((dx + 0.17) * s, 0.32 * s, (dx - 0.17) * s, 0.16 * s, dx * s, 0.0)
+        w.cubicTo((dx + 0.17) * s, -0.16 * s, (dx - 0.17) * s, -0.32 * s, dx * s, -0.48 * s)
+        c.drawPath(w, P(col, a, stroke=0.09 * s))
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -917,7 +950,7 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower, "pot": icon_pot,
         "shield": icon_shield, "storm": icon_storm, "airbag": icon_airbag, "plane": icon_plane,
         "headphones": icon_headphones, "phone": icon_phone, "pin": icon_pin, "card": icon_card, "chute": icon_chute,
-        "ball": icon_ball, "wing": icon_wing, "bulb": icon_bulb}
+        "ball": icon_ball, "wing": icon_wing, "bulb": icon_bulb, "eye": icon_eye, "scent": icon_scent}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 

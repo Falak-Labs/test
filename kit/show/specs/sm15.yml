@@ -1,0 +1,68 @@
+# Survival Mode 15: You vs the Invisible. Four things that catch what your senses cannot: a cold gel that pushes the air out of the
+# way of a baby scan's sound (the air), a paper tube that grew into the stethoscope (the noise), a sensor made for one gas (the carbon
+# monoxide alarm) and the height a plane flies at (the contrail's invisible vapor). The order runs from the scan room to the clinic,
+# the home and the sky.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (143, 142, 144, 141): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang.
+# "No sight. No sound. No smell." names the three senses of the first three levels; the contrail's invisible vapor is the surprise of
+# the final level.
+# Worlds: the scan room, the clinic, the home, the sky. Bosses: the air, the noise, the gas, the vapor.
+# Joke row: THINGS YOU MISSED 0; line 8 says you missed nothing, not even a gas with no smell (the alarm build's own point).
+levels:
+  - kit: babyscan
+    music: desert
+    color: "#7CC4FF"
+    en: {world: "THE SCAN ROOM", boss: "THE AIR", sub: "A GEL  ·  PUSHES IT OUT", unlocked: "THE COLD GEL",
+         stamp: "A SCAN", chips: [["99%", "BOUNCES BACK OFF AIR"], ["1950s", "TRIED ON PEOPLE"], ["1958", "FIRST BABY SCANS"]]}
+    ar: {world: "غرفة الفحص", boss: "الهوا", sub: "جل بارد", unlocked: "الجل البارد",
+         stamp: "سونار", chips: [["99%", "الهوا يرجّع الصوت"], ["1950s", "جربوه على الناس"], ["1958", "أول صور للجنين"]]}
+  - kit: stethoscope
+    music: oasis
+    color: "#FFD08A"
+    en: {world: "THE CLINIC", boss: "THE NOISE", sub: "A TUBE  ·  KEEPS SOUND IN", unlocked: "THE STETHOSCOPE",
+         stamp: "A HEARTBEAT", chips: [["1816", "THE PAPER TUBE"], ["1850s", "TWO BENDY TUBES"], ["2", "SIDES: CUP + DISC"]]}
+    ar: {world: "العيادة", boss: "الضجة", sub: "أنبوب", unlocked: "سماعة الدكتور",
+         stamp: "نبض", chips: [["1816", "أنبوب الورق"], ["1850s", "أنبوبين مرنين"], ["2", "وجهين: كاس وقرص"]]}
+  - kit: coalarm
+    music: arctic
+    color: "#FF8F6B"
+    en: {world: "THE HOME", boss: "THE GAS", sub: "A SENSOR  ·  FOR ONE GAS", unlocked: "THE GAS ALARM",
+         stamp: "NO SMELL", chips: [["4", "BEEPS MEAN THE GAS"], ["5-7", "YEARS, THEN REPLACE"], ["3", "SENSES CAN'T FIND IT"]]}
+    ar: {world: "البيت", boss: "الغاز", sub: "حساس لغاز واحد", unlocked: "جهاز الإنذار",
+         stamp: "بدون ريحة", chips: [["4", "بيبات تعني الغاز"], ["5-7", "سنين وبدّل الجهاز"], ["3", "حواس ما تحس فيه"]]}
+  - kit: contrail
+    music: ondol
+    color: "#6FE0C0"
+    en: {world: "THE SKY", boss: "THE VAPOR", sub: "WET AIR  ·  DECIDES IT", unlocked: "THE RIGHT HEIGHT",
+         stamp: "A WHITE LINE", chips: [["300 m", "HIGHER OR LOWER"], ["5-10%", "TIME THE AIR IS WET"], ["1", "WET AIR DECIDES IT"]]}
+    ar: {world: "السماء", boss: "البخار", sub: "الرطوبة تقرر", unlocked: "الارتفاع الصح",
+         stamp: "خط أبيض", chips: [["300 m", "تغيير الارتفاع"], ["5-10%", "من الوقت الهوا رطب"], ["1", "الرطوبة هي اللي تقرر"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE INVISIBLE"
+  ribbon: "YOU VS THE INVISIBLE"
+  ribbon_icon: eye
+  ribbon_crossed: true
+  no_icons: [eye, headphones, scent]
+  result_label: "THINGS YOU MISSED"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: invisible, stat: missed}
+  emph: [SIGHT, SOUND, SMELL, FOUR, HIDE, SENSES, CONGRATS, SAW, INVISIBLE, SCAN, AIR, BOUNCES, CLINIC, HEART, HOME, HEATER,
+         GAS, SKY, VAPOR, WHITE, LINE, MISSED, NOTHING, NOISE, GEL, TUBE, SENSOR, HEIGHT, BOSSES, YOUTUBE, SUBSCRIBE, FINAL,
+         TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد الخفي"
+  ribbon: "أنت ضد الخفي"
+  ribbon_icon: eye
+  ribbon_crossed: true
+  no_icons: [eye, headphones, scent]
+  result_label: "كم شي فاتك؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "شفت", stat: "فاتك"}
+  emph: ["تشوف", "تسمع", "تشم", "أربعة", "تختبي", "حواسك", "ومبروك", "شفت", "يبان", "الفحص", "هوا", "ترجّع", "العيادة", "القلب",
+         "البيت", "دفاية", "غاز", "ريحة", "السماء", "بخار", "أبيض", "فاتك", "الهوا", "والضجة", "والغاز", "والبخار", "جل", "أنبوب",
+         "وحساس", "الارتفاع", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
