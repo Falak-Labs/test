@@ -1,0 +1,12 @@
+# Yallah Say, episode 48 (ma): five phrases, quiz, hard word (Neighbour) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Neighbour فيها GH ساكتين! شكون سكتهم؟ بقا حتى للآخر!
+T | p01t | سلام، لاباس؟
+T | p02t | واش محتاج شي حاجة؟
+T | p03t | نقدر نسلف شوية ديال سكر؟
+T | p04t | شكرا بزاف!
+T | p05t | نهار زوين!
+T | tw | Neighbour.
+T | w6 | Good job! Neighbour!
+T | v2 | الجار ديالي طيب بزاف.
+T | Tsl | Nay... ber.

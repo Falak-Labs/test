@@ -1,0 +1,12 @@
+# Yallah Say, episode 46: the pupils' English lines that both dialects share (hard word: Muscle).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I go to the gym.
+L | p02k | Is it hard?
+A | p03k | Can you help me?
+L | p04k | Great work!
+A | p05k | I feel strong!
+A | w5 | Muscle!
+L | v1 | He has a big muscle.
+L | Lw | Muscle!
+A | Asl | Mus... el.
+L | Lsl | Mus... el.

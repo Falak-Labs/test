@@ -1,0 +1,170 @@
+{
+ "title": "Home",
+ "slow_take": true,
+ "word": {
+  "full": "Cupboard",
+  "parts": [
+   "Cup",
+   "board"
+  ],
+  "say": [
+   "KUB",
+   "erd"
+  ],
+  "tts": [
+   "Kub",
+   "erd"
+  ],
+  "slow": "Kub... erd.",
+  "mean": "خزانة",
+  "ar": {
+   "ma": "كبرد",
+   "pa": "كبرد"
+  }
+ },
+ "en": [
+  [
+   "Where is the cup?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Open the door, please.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Is it clean?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Put it here!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Cupboard",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Cupboard katetketb Cup w Board, walakin kaytnt9 Kub-erd! Fin mchat P? Bqa 7ta l-akhir!",
+    "Cupboard كتتكتب Cup و Board، ولكن كتنطق Kub-erd! فين مشات P؟ بقا حتى للآخر!",
+    "Cupboard is written Cup and Board, but said Kub-erd! Where did the P go? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خزانة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Fin hiya l-kas?",
+    "فين هي الكاس؟"
+   ],
+   [
+    "7el l-bab, 3afak.",
+    "حل الباب، عافاك."
+   ],
+   [
+    "Wach nqi?",
+    "واش نقي؟"
+   ],
+   [
+    "7ettha hna!",
+    "حطها هنا!"
+   ],
+   [
+    "Chokran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The cups are in the cupboard.",
+   "hot": [
+    5
+   ],
+   "dz": "L-kisan f l-cupboard.",
+   "ar": "الكيسان ف الكبرد."
+  },
+  "ah": [
+   "كب",
+   "رد"
+  ],
+  "mean": "خزانة",
+  "hookq": "فين P؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Cupboard btinkatib Cup w Board, bas btinlafez Kub-erd! Wein rahet P? Dallak la-akher!",
+    "Cupboard بتنكتب Cup و Board، بس بتنلفظ Kub-erd! وين راحت P؟ ضلك للآخر!",
+    "Cupboard is written Cup and Board, but said Kub-erd! Where did the P go? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خزانة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wein el-kase?",
+    "وين الكاسة؟"
+   ],
+   [
+    "Ifta7 el-bab, min fadlak.",
+    "افتح الباب، من فضلك."
+   ],
+   [
+    "Hay nathife?",
+    "هاي نظيفة؟"
+   ],
+   [
+    "Hutta hon!",
+    "حطها هون!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The cups are in the cupboard.",
+   "hot": [
+    5
+   ],
+   "dz": "El-kasat bel-cupboard.",
+   "ar": "الكاسات بالكبرد."
+  },
+  "ah": [
+   "كب",
+   "رد"
+  ],
+  "mean": "خزانة",
+  "hookq": "وين P؟",
+  "stay": "ضلك للآخر!"
+ }
+}

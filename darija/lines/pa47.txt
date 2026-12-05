@@ -1,0 +1,12 @@
+# Yallah Say, episode 47 (pa): five phrases, quiz, hard word (Cupboard) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Cupboard بتنكتب Cup و Board، بس بتنلفظ Kub-erd! وين راحت P؟ ضلك للآخر!
+T | p01t | وين الكاسة؟
+T | p02t | افتح الباب، من فضلك.
+T | p03t | هاي نظيفة؟
+T | p04t | حطها هون!
+T | p05t | شكرا!
+T | tw | Cupboard.
+T | w6 | Good job! Cupboard!
+T | v2 | الكاسات بالكبرد.
+T | Tsl | Kub... erd.

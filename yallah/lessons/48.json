@@ -1,0 +1,170 @@
+{
+ "title": "People",
+ "slow_take": true,
+ "word": {
+  "full": "Neighbour",
+  "parts": [
+   "Neigh",
+   "bour"
+  ],
+  "say": [
+   "NAY",
+   "ber"
+  ],
+  "tts": [
+   "Nay",
+   "ber"
+  ],
+  "slow": "Nay... ber.",
+  "mean": "جار",
+  "ar": {
+   "ma": "نيبر",
+   "pa": "نيبر"
+  }
+ },
+ "en": [
+  [
+   "Hello, how are you?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Do you need anything?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Can I borrow some sugar?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Thank you so much!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Neighbour",
+  "mark": [
+   3,
+   5
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Neighbour fiha GH sakten! Chkoun sekkethom? Bqa 7ta l-akhir!",
+    "Neighbour فيها GH ساكتين! شكون سكتهم؟ بقا حتى للآخر!",
+    "Neighbour has a GH that stays silent! Who silenced them? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جار",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Salam, labas?",
+    "سلام، لاباس؟"
+   ],
+   [
+    "Wach m7taj chi 7aja?",
+    "واش محتاج شي حاجة؟"
+   ],
+   [
+    "Nqder nsellef chwiya dyal skkar?",
+    "نقدر نسلف شوية ديال سكر؟"
+   ],
+   [
+    "Chokran bzzaf!",
+    "شكرا بزاف!"
+   ],
+   [
+    "Nhar zwin!",
+    "نهار زوين!"
+   ]
+  ],
+  "ph5": [
+   "Have a nice day!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My neighbour is very kind.",
+   "hot": [
+    1
+   ],
+   "dz": "Neighbour dyali tayeb bzzaf.",
+   "ar": "الجار ديالي طيب بزاف."
+  },
+  "ah": [
+   "ني",
+   "بر"
+  ],
+  "mean": "جار",
+  "hookq": "علاش ساكتين؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Neighbour fiha GH sakten! Meen sakkathom? Dallak la-akher!",
+    "Neighbour فيها GH ساكتين! مين سكتهم؟ ضلك للآخر!",
+    "Neighbour has a GH that stays silent! Who silenced them? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "جار",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Marhaba, keefak?",
+    "مرحبا، كيفك؟"
+   ],
+   [
+    "Biddak shi?",
+    "بدك شي؟"
+   ],
+   [
+    "Fiyye astalef shwayet sukkar?",
+    "فيي استلف شوية سكر؟"
+   ],
+   [
+    "Shukran kteer!",
+    "شكرا كتير!"
+   ],
+   [
+    "Yawmak sa3eed!",
+    "يومك سعيد!"
+   ]
+  ],
+  "ph5": [
+   "Have a nice day!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My neighbour is very kind.",
+   "hot": [
+    1
+   ],
+   "dz": "Neighbour taba3i tayyeb kteer.",
+   "ar": "جاري تبعي طيب كتير."
+  },
+  "ah": [
+   "ني",
+   "بر"
+  ],
+  "mean": "جار",
+  "hookq": "ليش ساكتين؟",
+  "stay": "ضلك للآخر!"
+ }
+}

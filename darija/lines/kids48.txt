@@ -1,0 +1,12 @@
+# Yallah Say, episode 48: the pupils' English lines that both dialects share (hard word: Neighbour).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Hello, how are you?
+L | p02k | Do you need anything?
+A | p03k | Can I borrow some sugar?
+L | p04k | Thank you so much!
+A | p05k | Have a nice day!
+A | w5 | Neighbour!
+L | v1 | My neighbour is very kind.
+L | Lw | Neighbour!
+A | Asl | Nay... ber.
+L | Lsl | Nay... ber.
