@@ -4772,3 +4772,100 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   slots are Monday Dec 7 PT's first three (see DATES above). (4) When English requests are back: move the `at:` of the waiting posts to
   free future slots BEFORE the run (post.py turns a past `at:` into now + 2 min, so several posts would go out together and the `next:`
   chain would be out of order).
+
+## Dec 5 2026 (midday run, 11:23 PT): 154 freezer burn, 155 the plasma ball, 156 the soap bubble (STYLE v4, Saudi-dialect Arabic; post Mon Dec 7 PT morning)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 154-156 cannot go on
+  Buffer (the same wall as 131-153); nothing was dispatched to Buffer (no status, no metrics, no post run) and the post files
+  went up with [skip ci].**
+- TODAY Sat Dec 5 PT (`TZ=America/Los_Angeles date`; the run began 11:25 PT = 19:25Z), TOMORROW Sun Dec 6 PT is full (148-153: the
+  midday run of Dec 4 took the first three slots, the evening run the last three), so 154-156 take MONDAY Dec 7 PT's first three:
+  EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 7), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec
+  7), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z Dec 7; 9 h after 153's 15:30 PT Sun, then 3 h apart). Every at:
+  turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across posts/*.yml (90 lane
+  items from Dec 5 12:00Z on, no clash within 20 minutes). The owner message says why the builds are not on Sunday: it was full.
+  YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the evening run of Dec 5, builds 157-159; 156's line 10 promises 157, the stud finder): Monday Dec 7 PT's last
+  three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 7 / 00:00Z / 02:30Z Dec 8), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z
+  / 23:00Z Dec 7), AR TikTok 09:30 / 12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 7; 3 h after 156's 06:30 PT, then 3 h apart).
+  After that Tuesday Dec 8 PT is empty again (the midday run of Dec 6 would take its first three). Verify every one with
+  `TZ=America/Los_Angeles date -d` before writing it (done for these nine on Dec 5).
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads).
+- LINEUP: 154-156 taken (pushed first); five entries appended from the researched sections of higgsfield/ideas.md (Dec 5, runs 275
+  and 276, strings re-checked by fresh checker runs): 164 camera autofocus (section CH), 165 the Faraday cage / the microwave door
+  (CC), 166 the green wave (CB), 167 sonar (CD), 168 the stiletto heel (CA). Twelve entries ahead (157-168), so the evening run
+  (157-159) still finds nine ahead of it and needs no top-up. Left on the open list (not numbered): railway air brake (CF),
+  welded rail (CG), Ethernet (CI), the standard rail gauge (CK), jackhammer (CL), image stabilization (CM), pile driver (CN).
+- Scripts (the `kit/series/<kit>_lines.txt` and `_ar_sa.txt`): EN 200 / 201 / 205 words, AR 138 / 137 / 140 (a plain whitespace
+  split, the same count as the Dec 4 notes; 156's Arabic is two words over the old 138 top and still ends 3.1 s under the 80 s
+  gate); check_plain OK; check_hook passes. Facts, all from the LINEUP lines and their care notes: 154 freezer burn (ice leaves the
+  food as vapor with no melting in between, sublimation; dry grey leathery patches; a loose wrap lets air in and the vapor frosts
+  inside the bag; a freezer that warms and cools each time the door opens speeds it up; 0 F / -18 C or colder, eat within two to
+  four months, write the date on the bag; food safety pages: still safe, just dry; no bacteria claim, no thawing rule, no brand);
+  155 the plasma ball (a metal tip sends thousands of volts into mixed gases; one gas alone is a dull red blob, a little argon makes
+  the threads, a tiny bit of xenon the flowers; glass blocks electricity, your hand is the easy way out because the body is mostly
+  salt water; a tiny radio transmitter that can disturb cordless phones, Wi-Fi and laptop touchpads; about 35,000 swings a second;
+  nothing about the gas pressure (Wikipedia contradicts itself) and nothing about pacemakers); 156 the soap bubble (a thin sheet
+  of water between two layers of soap; plain water cannot hold a bubble; soap spreads back where the skin stretches; the skin pulls
+  inward and a ball has the least skin for the air inside; water slides down and dries so the top thins; sugar or glycerin slows
+  it; the colors are light bouncing off the front and back of the skin, two bounces that blend; the top turns black just before the
+  pop; no direction for soap and surface tension (the pages disagree), no number, no brand).
+- Voices (one voice run per kit at 19:43Z / 19:44Z Dec 5, first takes kept; voice lengths, the video is about 3.1 s longer):
+  freezerburn EN 71.33 s / AR 68.91, plasmaball EN 70.07 / AR 71.53, soapbubble EN 71.55 / AR 73.81; ElevenLabs characters asked:
+  EN 1,077 + 1,074 + 1,070 (3,221), AR 763 + 781 + 783 (2,327); nothing was sped up. ElevenLabs Pro after the run: 343,423 of
+  613,234 characters used (56.0%), resets Dec 22 19:15:47Z, no overage.
+- Hook check with the real voices (tools/check_hook.py, run before the animation and again after the produce run): all hook rules
+  pass for all three kits in both languages. English hook 3.4 / 3.6 / 4.1 s (10 / 12 / 12 words, grade 4.8 / 1.9 / 1.9), first problem
+  told by 7.8 / 7.6 / 8.3 s; Arabic hook 4.3 / 4.0 / 5.2 s (9 words each), first problem by 8.9 / 7.6 / 9.0 s (limit 10.0). The
+  open loops read together: line 2 asks "why does frozen food do that", "why would light chase a finger", "where do the colors come
+  from" and line 11 answers each. No re-render was needed.
+- Scenes (LOOK = 3, every set names its light; for the first time all three share kit/episodes/b3mix.py, a `Mix` class with the
+  beat phase, the per-beat camera, the background and foot, `say`, the "?" mark, `chipf`, `seq` (chips in time order, at least 0.8 s
+  apart), `lab` (labels kept inside the frame), `cards` and `ui_common`; write new scenes as `class Scene(Mix, EpisodeV2)` and set
+  STAT_XS, STAT_KEYS, STAT_W; freezerburn.py still keeps the same methods inline). Anchors all found in both languages, sweeps clean
+  (EN 149 / 147 / 150 frames, AR 49 / 50 / 52 frames, slowest frame 0.36-0.73 s), save/restore balanced (freezerburn 298 / 289
+  frames, plasmaball 293 / 299, soapbubble 299 / 308), check_arabic_font 0 in all three, covers inside the grid crop; EN covers
+  "FREEZER BURN", "PLASMA BALL", "SOAP BUBBLE"; AR "حرق الفريزر", "كرة بلازما", "فقاعة صابون":
+  - freezerburn.py (1,023 lines; sets steak, sub, bag, temp, cal, stat, pizza; a made-up steak and bag, no brand, no faces): steak
+    with ice flakes and grey patches (hook, break1, cta, reveal, closer); sub = an ice cube that skips the puddle and rises as vapor
+    (fix1, a dashed "NO PUDDLE" puddle crossed out); bag = a loose bag with air, then a vacuum sealer or a straw pulling the air out
+    (break2, fix2); temp = the freezer door opens and the temperature curve spikes, then a flat 0 F = -18 C line (break3, fix3);
+    cal = twelve months, then JAN-APR ticked for "within two to four months" (break4, fix4); stat = a thermometer and a month keypad
+    with cards "0°F FREEZER" and "2-4 MONTHS" (AR "-18°" "الفريزر", "2-4" "شهور"); pizza = a frosted pizza at the back (tag).
+  - plasmaball.py (869 lines; sets ball, tip, gas, glass, radio, stat, hand): the ball with the finger (hook, break1, cta, reveal,
+    closer); tip = the bare electrode (fix1); gas = a dull red blob, then argon threads and xenon flowers (break2, fix2); glass =
+    red crosses on the glass wall, then the body as the easy way out (break3, fix3); radio = rings out to a phone, a router and a
+    laptop, then the devices moved away (break4, fix4, labels at 34 px so nothing meets the foot); stat = a sine wave, one card
+    "35,000 SWINGS PER SECOND" (AR "35,000" "مرة بالثانية"); hand = a hand reaches for the ball, a heart (tag).
+  - soapbubble.py (847 lines; sets bub, skin, stretch, round, drain, stat, pop): bub = a rainbow bubble with a sweep-gradient ring
+    and small bubbles (hook, break1, cta, closer); skin = the bubble with a gold zoom ring that crossfades into the layers (water
+    between two soap strips), a plain-water ghost bubble that pops with a cross, and in the reveal the light rays off the front and
+    back that blend (fix1, reveal); stretch = a bubble inflating, a dashed red crack, then the soap strip healing (break2, fix2);
+    round = a square wand with a round bubble, then a wobbly bubble that pulls into a ball (break3, fix3); drain = drops sliding
+    down, a stopwatch, the top thinning, then sugar and glycerin cards (break4, fix4); stat = the three layers and a small bubble
+    whose top turns black, one card "3 LAYERS IN THE SKIN" (AR "3" "طبقات في الغشاء"); pop = a finger reaches and the bubble
+    bursts (tag). Fixed before the render: the first two seconds of fix1 were empty (the layers waited for the word "water"), the
+    stat black cap was too small to see, and the English and Arabic cuts of the bubble were dull until the sweep ring went in.
+    The Arabic contact sheet showed one frame with neither the bubble nor the layers (the two fades did not overlap): they now do.
+- Produce: freezerburn run 47563517030 (dispatched 20:07Z, 26.7 min), plasmaball 47565915907 (20:31Z, 29.3 min), soapbubble
+  47566948743 (20:42Z, 27.2 min); each run is plan (checkout, 2-6 min) + make (about 18-20 min) + collect (3-6 min), and produce.yml has no
+  concurrency group, so a kit was dispatched the moment its checks passed and the runs overlapped. Results:
+  | build | EN s | AR s | LUFS | peaks EN / AR | Whisper small on the EN mix | issues |
+  | 154 | 74.43 | 72.00 | -14.0 | -2.0 / -2.1 | 7/200 (gray for grey, "0FH", "rap" for wrap) | none |
+  | 155 | 73.17 | 74.63 | -14.0 | -1.8 / -2.1 | 7/203 ("maker's mixed", "touch pads", 35,000) | none |
+  | 156 | 74.67 | 76.90 | -14.0 | -2.0 / -2.1 | 1/205 ("bubble's" heard as "bubble") | none |
+  QA sheets and all six covers looked at; the stat beats of 154, 155 and 156 cut from the finished videos in both languages (every
+  card shows, no empty box; in 155's Arabic the card comes with the words "خمسة وثلاثين"; in 156 the top of the small bubble goes
+  black in both languages).
+- Posts: posts/ep154-freezerburn.yml, ep155-plasmaball.yml, ep156-soapbubble.yml (date 2026-12-07, `hold: [en.youtube, ar.youtube,
+  ar.instagram, ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, the hashtags plain, the "next:"
+  lines 155 "a soap bubble", 156 "a stud finder", 154 "a plasma ball"). Line 10 of 154 promises 155, of 155 promises 156, of 156
+  promises 157 (the stud finder, the first of the evening run).
+- Lessons of this run: (1) nothing may be drawn below about y 1245 (the foot rect from y 1250 is opaque), and a label of 34 px at
+  dy + 130 under a device is the safe place; cards sit at y 1135. (2) Do not call a variable `R` in a scene file: it is the rect
+  helper. (3) Entries in episodes.yml are indented two spaces under `episodes:`; check with `yaml.safe_load` before the push (a flat
+  line broke the file once). (4) Write a long scene in pieces (one Write for the first part, then heredoc appends): one call with a
+  whole 900-line file hit the output limit. (5) When two pictures swap, overlap their fades, or one frame shows neither; a
+  contact sheet of both languages finds it. (6) Check the finished videos around the stat beat, not only the QA sheet: the QA
+  frames land where a card may not have started yet.
