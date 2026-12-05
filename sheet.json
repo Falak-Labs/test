@@ -1,0 +1,52 @@
+{
+ "sm15-en-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm15-en-full.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "full",
+  "title": "Survival Mode: You vs the Invisible 👁️ Baby Scans, CO Alarms + 2 More",
+  "desc": "No sight. No sound. No smell. Four levels, four things that hide from your senses, and you beat them with a cold gel, a paper tube, a gas sensor and the right height.\n\n0:00 No sight. No sound. No smell.\n0:12 Level 1: the cold gel vs the air\n1:18 Level 2: the paper tube vs the noise\n2:24 Level 3: the gas sensor vs the gas\n3:31 Final level: the right height vs the vapor\n4:40 Results\n\nEvery level is a real build. A baby scan began as a way to find cracks in steel: a scan sends sound into your body, but a thin layer of air bounces almost all of it back, so a cold gel pushes the air out. The stethoscope began in 1816 as a roll of paper, because a doctor could not put his ear on a patient's chest.\nYou cannot see, smell or taste carbon monoxide, so an alarm with a sensor made just for that gas finds it for you: four beeps mean carbon monoxide, so go outside and call for help. And the white line behind a plane is a cloud the plane makes: hot, invisible vapor freezes onto specks of soot, and wet air decides whether the line fades in seconds or lasts for hours.\n\nNew episode every day. Subscribe, or the boss wins.\n#engineering #survival #howitworks",
+  "date": "Dec 6, 2026",
+  "time": "10:00 AM",
+  "utc": "2026-12-06T18:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm15-en-thumb.jpg"
+ },
+ "sm15-en-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm15-en.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "short",
+  "title": "A Baby Scan Began as a Steel Crack Tester 👶 Survival Mode: You vs the Invisible",
+  "desc": "Level 1 of 4: The scan room. A baby scan began as a way to find cracks in steel. A scan sends sound into your body, but a thin layer of air bounces almost all of it back, so a cold gel pushes the air out.\nThe full episode with all four levels is on this channel: \"Survival Mode: You vs the Invisible\".\n#Shorts #engineering #survival",
+  "date": "Dec 6, 2026",
+  "time": "12:15 PM",
+  "utc": "2026-12-06T20:15Z"
+ },
+ "sm15-ar-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm15-ar-full.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "full",
+  "title": "طور البقاء: أنت ضد الخفي 👁️ جل السونار وسماعة الدكتور وأكثر",
+  "desc": "ما تشوف. ما تسمع. ما تشم. أربع مراحل وأربعة أشياء تختبي من حواسك، وأنت تهزمها بجل بارد وأنبوب ورق وحساس غاز وارتفاع صح.\n\n0:00 ما تشوف وما تسمع وما تشم\n0:13 المرحلة الأولى: الجل البارد والهوا\n1:19 المرحلة الثانية: الأنبوب والضجة\n2:26 المرحلة الثالثة: الحساس والغاز\n3:33 المرحلة الأخيرة: الارتفاع الصح والبخار\n4:45 النتيجة\n\nكل مرحلة بناء حقيقي. السونار بدأ كجهاز يكشف الشقوق داخل الحديد: يرسل صوت داخل جسمك، بس طبقة هوا رقيقة ترجّع أغلبه، فالجل البارد يطلع الهوا. وسماعة الدكتور بدأت قبل أكثر من مئتين سنة كورق ملفوف، لأن الدكتور ما قدر يحط أذنه على صدر المريض.\nوأول أكسيد الكربون ما له لون ولا ريحة ولا طعم، فجهاز الإنذار يكشفه بحساس مصنوع له بس: أربع بيبات معناها الغاز، فاطلع برا. والخط الأبيض ورا الطيارة غيمة هي اللي تصنعها: عادم الطيارة بخار حار ما تشوفه، يتجمد على ذرات دخان ويصير غيمة جليد، والرطوبة هي اللي تقرر، فالخط يختفي بسرعة أو يبقى ساعات.\n\nحلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.\n#هندسة #طور_البقاء #كيف_تنبني",
+  "date": "Dec 6, 2026",
+  "time": "9:00 AM",
+  "utc": "2026-12-06T17:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm15-ar-thumb.jpg"
+ },
+ "sm15-ar-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm15-ar.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "short",
+  "title": "السونار بدأ كجهاز يكشف الشقوق داخل الحديد 👶 طور البقاء: أنت ضد الخفي",
+  "desc": "المرحلة الأولى من أربع: غرفة الفحص. السونار بدأ كجهاز يكشف الشقوق داخل الحديد. يرسل صوت داخل جسمك، بس طبقة هوا رقيقة ترجّع أغلبه، فالجل البارد يطلع الهوا.\nالحلقة الكاملة بالمراحل الأربع على القناة: \"طور البقاء: أنت ضد الخفي\".\n#Shorts #هندسة #طور_البقاء",
+  "date": "Dec 6, 2026",
+  "time": "10:30 AM",
+  "utc": "2026-12-06T18:30Z"
+ }
+}
