@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-05T08:16:44+00:00
+# Yallah Say Buffer channels, checked 2026-12-05T18:21:11+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -22,8 +22,8 @@
 - baron-p2-en en.tiktok: sent, sent 2026-11-24T21:04:52.818Z, https://www.tiktok.com/@thedarktoldme/video/7711846623759977741
 - baron-p3-en en.instagram: sent, sent 2026-11-25T00:06:59.685Z, https://www.instagram.com/reel/DgJM_1JKUDX/
 - baron-p3-en en.tiktok: sent, sent 2026-11-25T00:06:30.857Z, https://www.tiktok.com/@thedarktoldme/video/7711893229284740382
-- bhangarh-p1-en en.instagram: scheduled, due 2026-12-05T17:01:18.000Z
-- bhangarh-p1-en en.tiktok: scheduled, due 2026-12-05T17:00:31.000Z
+- bhangarh-p1-en en.instagram: sent, sent 2026-12-05T17:13:07.115Z, https://www.instagram.com/reel/DgkyX1HinzY/
+- bhangarh-p1-en en.tiktok: sent, sent 2026-12-05T17:07:48.763Z, https://tiktok.com/@thedarktoldme/video/7715867541687586062
 - bhangarh-p2-en en.instagram: scheduled, due 2026-12-05T21:01:46.000Z
 - bhangarh-p2-en en.tiktok: scheduled, due 2026-12-05T21:00:39.000Z
 - bhangarh-p3-en en.instagram: scheduled, due 2026-12-06T00:01:38.000Z
@@ -161,10 +161,10 @@
 - baron-p2-ar ar.tiktok: sent, sent 2026-11-24T17:35:17.078Z, https://www.tiktok.com/@thedarktoldmear/video/7711792400053669133
 - baron-p3-ar ar.instagram: sent, sent 2026-11-24T20:06:27.870Z, https://www.instagram.com/reel/DgIxclcFeCc/
 - baron-p3-ar ar.tiktok: sent, sent 2026-11-24T20:08:17.695Z, https://www.tiktok.com/@thedarktoldmear/video/7711831312063089933
-- bhangarh-p1-ar ar.instagram: scheduled, due 2026-12-05T15:00:50.000Z
-- bhangarh-p1-ar ar.tiktok: scheduled, due 2026-12-05T15:00:44.000Z
-- bhangarh-p2-ar ar.instagram: scheduled, due 2026-12-05T17:31:45.000Z
-- bhangarh-p2-ar ar.tiktok: scheduled, due 2026-12-05T17:30:57.000Z
+- bhangarh-p1-ar ar.instagram: sent, sent 2026-12-05T15:08:52.008Z, https://www.instagram.com/reel/DgkkLByhrQ0/
+- bhangarh-p1-ar ar.tiktok: sent, sent 2026-12-05T15:07:12.830Z, https://tiktok.com/@thedarktoldmear/video/7715836351408540942
+- bhangarh-p2-ar ar.instagram: sent, sent 2026-12-05T17:35:33.737Z, https://www.instagram.com/reel/Dgk09OeSJs0/
+- bhangarh-p2-ar ar.tiktok: sent, sent 2026-12-05T17:33:34.348Z, https://tiktok.com/@thedarktoldmear/video/7715874122588245261
 - bhangarh-p3-ar ar.instagram: scheduled, due 2026-12-05T20:02:02.000Z
 - bhangarh-p3-ar ar.tiktok: scheduled, due 2026-12-05T20:00:03.000Z
 - borley-p1-ar ar.instagram: sent, sent 2026-12-02T15:10:37.843Z, https://www.instagram.com/reel/Dgc19unBsGZ/
