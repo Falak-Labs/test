@@ -1,55 +1,55 @@
 {
- "title": "Home",
+ "title": "Time",
  "slow_take": true,
  "word": {
-  "full": "Cupboard",
+  "full": "Often",
   "parts": [
-   "Cup",
-   "board"
+   "Of",
+   "ten"
   ],
   "say": [
-   "KUB",
-   "erd"
+   "OF",
+   "en"
   ],
   "tts": [
-   "Kub",
-   "erd"
+   "Of",
+   "en"
   ],
-  "slow": "Kub... erd.",
-  "mean": "خزانة",
+  "slow": "Of... en.",
+  "mean": "غالبا",
   "ar": {
-   "ma": "كبرد",
-   "pa": "كبرد"
+   "ma": "أوفن",
+   "pa": "أوفن"
   }
  },
  "en": [
   [
-   "Where is the cup?",
+   "Do you come here?",
    "A",
    "speech",
    {}
   ],
   [
-   "Open the door, please.",
+   "Every Friday.",
    "L",
    "star",
    {}
   ],
   [
-   "Is it clean?",
+   "Is it far?",
    "A",
    "heart",
    {}
   ],
   [
-   "Put it here!",
+   "Let's go together!",
    "L",
    "thumbs_up",
    {}
   ]
  ],
  "hookword": {
-  "word": "Cupboard",
+  "word": "Often",
   "mark": [
    2,
    3
@@ -58,113 +58,113 @@
  "ma": {
   "hook": [
    [
-    "Cupboard katetketb Cup w Board, walakin kaytnt9 Kub-erd! Fin mchat P? Bqa 7ta l-akhir!",
-    "Cupboard كتتكتب Cup و Board، ولكن كتنطق Kub-erd! فين مشات P؟ بقا حتى للآخر!",
-    "Cupboard is written Cup and Board, but said Kub-erd! Where did the P go? Stay to the end!"
+    "Wach katnt9 Often b T? Ghalat! Bqa 7ta l-akhir!",
+    "واش كتنطق Often ب T؟ غلط! بقا حتى للآخر!",
+    "Do you say Often with a T? Wrong! Stay to the end!"
    ]
   ],
   "board": [
-   "خزانة",
+   "غالبا",
    "= ? ?"
   ],
   "ph": [
    [
-    "Fin hiya l-kas?",
-    "فين هي الكاس؟"
+    "Wach kat-ji hna?",
+    "واش كتجي هنا؟"
    ],
    [
-    "7el l-bab, 3afak.",
-    "حل الباب، عافاك."
+    "Koul jem3a.",
+    "كل جمعة."
    ],
    [
-    "Wach nqi?",
-    "واش نقي؟"
+    "Wach b3id?",
+    "واش بعيد؟"
    ],
    [
-    "7ettha hna!",
-    "حطها هنا!"
+    "Yallah nmchiw m3a ba3d!",
+    "يالله نمشيو مع بعض!"
    ],
    [
-    "Chokran!",
-    "شكرا!"
+    "Hadchi zwin!",
+    "هادشي زوين!"
    ]
   ],
   "ph5": [
-   "Thank you!",
+   "That's great!",
    "A",
    "smile",
    {}
   ],
   "sent": {
-   "en": "The cups are in the cupboard.",
+   "en": "We often drink tea together.",
    "hot": [
-    5
+    1
    ],
-   "dz": "L-kisan f l-cupboard.",
-   "ar": "الكيسان ف الكبرد."
+   "dz": "Often kanchrbo atay m3a ba3d.",
+   "ar": "Often كنشربو أتاي مع بعض."
   },
   "ah": [
-   "كب",
-   "رد"
+   "أوف",
+   "ن"
   ],
-  "mean": "خزانة",
-  "hookq": "فين P؟",
+  "mean": "غالبا",
+  "hookq": "واش فيها T؟",
   "stay": "بقا حتى للآخر!"
  },
  "pa": {
   "hook": [
    [
-    "Cupboard btinkatib Cup w Board, bas btinlafez Kub-erd! Wein rahet P? Dallak la-akher!",
-    "Cupboard بتنكتب Cup و Board، بس بتنلفظ Kub-erd! وين راحت P؟ ضلك للآخر!",
-    "Cupboard is written Cup and Board, but said Kub-erd! Where did the P go? Stay to the end!"
+    "Btilfiz Often b T? Ghalat! Dallak la-akher!",
+    "بتلفظ Often ب T؟ غلط! ضلك للآخر!",
+    "Do you say Often with a T? Wrong! Stay to the end!"
    ]
   ],
   "board": [
-   "خزانة",
+   "غالبا",
    "= ? ?"
   ],
   "ph": [
    [
-    "Wein el-kase?",
-    "وين الكاسة؟"
+    "Btiji hon?",
+    "بتيجي هون؟"
    ],
    [
-    "Ifta7 el-bab, min fadlak.",
-    "افتح الباب، من فضلك."
+    "Kell jum3a.",
+    "كل جمعة."
    ],
    [
-    "Hay nathife?",
-    "هاي نظيفة؟"
+    "Hay ba3eede?",
+    "هاي بعيدة؟"
    ],
    [
-    "Hutta hon!",
-    "حطها هون!"
+    "Yalla nruh ma3 ba3d!",
+    "يلا نروح مع بعض!"
    ],
    [
-    "Shukran!",
-    "شكرا!"
+    "Hada helu!",
+    "هاد حلو!"
    ]
   ],
   "ph5": [
-   "Thank you!",
+   "That's great!",
    "A",
    "smile",
    {}
   ],
   "sent": {
-   "en": "The cups are in the cupboard.",
+   "en": "We often drink tea together.",
    "hot": [
-    5
+    1
    ],
-   "dz": "El-kasat bel-cupboard.",
-   "ar": "الكاسات بالكبرد."
+   "dz": "Often mnishrab shay ma3 ba3d.",
+   "ar": "Often منشرب شاي مع بعض."
   },
   "ah": [
-   "كب",
-   "رد"
+   "أوف",
+   "ن"
   ],
-  "mean": "خزانة",
-  "hookq": "وين P؟",
+  "mean": "غالبا",
+  "hookq": "فيها T؟",
   "stay": "ضلك للآخر!"
  }
 }

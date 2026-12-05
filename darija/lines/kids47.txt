@@ -1,12 +1,12 @@
-# Yallah Say, episode 47: the pupils' English lines that both dialects share (hard word: Cupboard).
+# Yallah Say, episode 47: the pupils' English lines that both dialects share (hard word: Often).
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | Where is the cup?
-L | p02k | Open the door, please.
-A | p03k | Is it clean?
-L | p04k | Put it here!
-A | p05k | Thank you!
-A | w5 | Cupboard!
-L | v1 | The cups are in the cupboard.
-L | Lw | Cupboard!
-A | Asl | Kub... erd.
-L | Lsl | Kub... erd.
+A | p01k | Do you come here?
+L | p02k | Every Friday.
+A | p03k | Is it far?
+L | p04k | Let's go together!
+A | p05k | That's great!
+A | w5 | Often!
+L | v1 | We often drink tea together.
+L | Lw | Often!
+A | Asl | Of... en.
+L | Lsl | Of... en.

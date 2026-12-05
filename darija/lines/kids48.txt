@@ -8,5 +8,5 @@ A | p05k | Have a nice day!
 A | w5 | Neighbour!
 L | v1 | My neighbour is very kind.
 L | Lw | Neighbour!
-A | Asl | Nay... ber.
-L | Lsl | Nay... ber.
+A | Asl | Nay... bor.
+L | Lsl | Nay... bor.

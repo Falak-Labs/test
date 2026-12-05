@@ -9,4 +9,4 @@ T | p05t | نهار زوين!
 T | tw | Neighbour.
 T | w6 | Good job! Neighbour!
 T | v2 | الجار ديالي طيب بزاف.
-T | Tsl | Nay... ber.
+T | Tsl | Nay... bor.

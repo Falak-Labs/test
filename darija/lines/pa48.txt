@@ -9,4 +9,4 @@ T | p05t | يومك سعيد!
 T | tw | Neighbour.
 T | w6 | Good job! Neighbour!
 T | v2 | جاري تبعي طيب كتير.
-T | Tsl | Nay... ber.
+T | Tsl | Nay... bor.

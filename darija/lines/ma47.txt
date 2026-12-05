@@ -1,12 +1,12 @@
-# Yallah Say, episode 47 (ma): five phrases, quiz, hard word (Cupboard) in a sentence.
+# Yallah Say, episode 47 (ma): five phrases, quiz, hard word (Often) in a sentence.
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | Cupboard كتتكتب Cup و Board، ولكن كتنطق Kub-erd! فين مشات P؟ بقا حتى للآخر!
-T | p01t | فين هي الكاس؟
-T | p02t | حل الباب، عافاك.
-T | p03t | واش نقي؟
-T | p04t | حطها هنا!
-T | p05t | شكرا!
-T | tw | Cupboard.
-T | w6 | Good job! Cupboard!
-T | v2 | الكيسان ف الكبرد.
-T | Tsl | Kub... erd.
+T | h1 | واش كتنطق Often ب T؟ غلط! بقا حتى للآخر!
+T | p01t | واش كتجي هنا؟
+T | p02t | كل جمعة.
+T | p03t | واش بعيد؟
+T | p04t | يالله نمشيو مع بعض!
+T | p05t | هادشي زوين!
+T | tw | Often.
+T | w6 | Good job! Often!
+T | v2 | Often كنشربو أتاي مع بعض.
+T | Tsl | Of... en.
