@@ -1,0 +1,43 @@
+episode: sm15                     # Survival Mode 15: You vs the Invisible (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-06
+video:
+  en: media/sm15-en.mp4
+  ar: media/sm15-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm15 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, and a posting run needs about 2 to open the account plus 1 per target: the
+# English TikTok + Instagram posts of sm11 to sm15 cannot be queued before Dec 10 either, unless the owner upgrades
+# Buffer or posts media/sm15-en.mp4 and media/sm15-ar.mp4 by hand. Read state/buffer-quota.json before a release.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-06T20:15:00Z"      # 12:15 PT Sun Dec 6; the full video goes public on YouTube at 10:00 PT
+  title: "A Baby Scan Began as a Steel Crack Tester 👶 Survival Mode: You vs the Invisible"
+  text: |
+    No sight. No sound. No smell. 👁️
+    Level 1: The scan room. A baby scan began as a way to find cracks in steel. A scan sends sound into your body, but a thin layer of air bounces almost all of it back, so a cold gel pushes the air out of the way.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would fool you first: the air, the noise, the gas or the vapor? 👇
+  tags:
+    tiktok: "#survival #engineering #babyscan #howitworks #learnontiktok"
+    instagram: "#survival #engineering #babyscan #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-06T18:30:00Z"      # 10:30 PT Sun Dec 6 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "السونار بدأ كجهاز يكشف الشقوق داخل الحديد 👶 طور البقاء: أنت ضد الخفي"
+  text:
+    default: |
+      ما تشوف. ما تسمع. ما تشم. 👁️
+      المرحلة الأولى: غرفة الفحص. السونار بدأ كجهاز يكشف الشقوق داخل الحديد. يرسل صوت داخل جسمك، بس طبقة هوا رقيقة ترجّع أغلبه، فالجل البارد يطلع الهوا.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يخدعك أول: الهوا، ولا الضجة، ولا الغاز، ولا البخار؟ 👇
+    tiktok: |
+      ما تشوف. ما تسمع. ما تشم. 👁️
+      المرحلة الأولى: غرفة الفحص. السونار بدأ كجهاز يكشف الشقوق داخل الحديد. يرسل صوت داخل جسمك، بس طبقة هوا رقيقة ترجّع أغلبه، فالجل البارد يطلع الهوا.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يخدعك أول: الهوا، ولا الضجة، ولا الغاز، ولا البخار؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #السونار #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #السونار #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

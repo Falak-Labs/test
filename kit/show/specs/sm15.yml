@@ -13,6 +13,8 @@ levels:
   - kit: babyscan
     music: desert
     color: "#7CC4FF"
+    shot: 1.3                         # the baby on the ultrasound screen (on screen 0.5-2.5 s in both languages)
+    still: 1.8
     en: {world: "THE SCAN ROOM", boss: "THE AIR", sub: "A GEL  ·  PUSHES IT OUT", unlocked: "THE COLD GEL",
          stamp: "A SCAN", chips: [["99%", "BOUNCES BACK OFF AIR"], ["1950s", "TRIED ON PEOPLE"], ["1958", "FIRST BABY SCANS"]]}
     ar: {world: "غرفة الفحص", boss: "الهوا", sub: "جل بارد", unlocked: "الجل البارد",
@@ -20,6 +22,8 @@ levels:
   - kit: stethoscope
     music: oasis
     color: "#FFD08A"
+    shot: 1.3                         # the stethoscope on its stand (on screen 0.5-2.5 s in both languages)
+    still: 1.8
     en: {world: "THE CLINIC", boss: "THE NOISE", sub: "A TUBE  ·  KEEPS SOUND IN", unlocked: "THE STETHOSCOPE",
          stamp: "A HEARTBEAT", chips: [["1816", "THE PAPER TUBE"], ["1850s", "TWO BENDY TUBES"], ["2", "SIDES: CUP + DISC"]]}
     ar: {world: "العيادة", boss: "الضجة", sub: "أنبوب", unlocked: "سماعة الدكتور",
@@ -27,13 +31,17 @@ levels:
   - kit: coalarm
     music: arctic
     color: "#FF8F6B"
-    en: {world: "THE HOME", boss: "THE GAS", sub: "A SENSOR  ·  FOR ONE GAS", unlocked: "THE GAS ALARM",
+    en: {shot: 7.4, still: 7.9,       # the heater, the red gas drifting and the yellow "?" (on screen 7.2-8.9 s in English)
+         world: "THE HOME", boss: "THE GAS", sub: "A SENSOR  ·  FOR ONE GAS", unlocked: "THE GAS ALARM",
          stamp: "NO SMELL", chips: [["4", "BEEPS MEAN THE GAS"], ["5-7", "YEARS, THEN REPLACE"], ["3", "SENSES CAN'T FIND IT"]]}
-    ar: {world: "البيت", boss: "الغاز", sub: "حساس لغاز واحد", unlocked: "جهاز الإنذار",
+    ar: {shot: 7.7, still: 8.2,       # the same picture, about 0.6 s later in Arabic (the "?" arrives at about 7.8 s, the scene ends at about 8.7 s)
+         world: "البيت", boss: "الغاز", sub: "حساس لغاز واحد", unlocked: "جهاز الإنذار",
          stamp: "بدون ريحة", chips: [["4", "بيبات تعني الغاز"], ["5-7", "سنين وبدّل الجهاز"], ["3", "حواس ما تحس فيه"]]}
   - kit: contrail
     music: ondol
     color: "#6FE0C0"
+    shot: 2.9                         # the plane with its long white line (big from about 2.9 s; the English build cuts away at about 4.1 s, the Arabic at about 4.3 s)
+    still: 3.4
     en: {world: "THE SKY", boss: "THE VAPOR", sub: "WET AIR  ·  DECIDES IT", unlocked: "THE RIGHT HEIGHT",
          stamp: "A WHITE LINE", chips: [["300 m", "HIGHER OR LOWER"], ["5-10%", "TIME THE AIR IS WET"], ["1", "WET AIR DECIDES IT"]]}
     ar: {world: "السماء", boss: "البخار", sub: "الرطوبة تقرر", unlocked: "الارتفاع الصح",
