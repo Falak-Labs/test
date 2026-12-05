@@ -1,0 +1,234 @@
+{
+ "slug": "ep151-bikechain",
+ "kit": "bikechain",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A good bike chain delivers about 98 percent of your leg power.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But metal scraping metal wastes power. So how does a chain waste so little?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a chain is built from tiny rollers. A tooth pushes a roller, and it turns instead of scraping.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a chain is a loop with no ends. How does it get onto a bike?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So one link can open. A small tool presses out its pin, or a quick link clicks shut.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But an old chain grows longer, and metal does not stretch like rubber. Why?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it is wear, not stretch. The pins inside rub thinner, so each link sits farther apart.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But back gears sit close together. A wide chain would rub the next one. What then?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So more gears means a thinner chain. With thirteen gears, it is thinner than a pencil.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a day-night mirror.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A chain wastes so little because every tooth meets a turning roller, not scraping metal.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "One rule: twenty steps of a new chain are ten inches. At ten and a sixteenth, it is worn out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a bicycle chain yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And it still finds your trouser leg.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.87,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/204",
+   "mix_lines_off": [
+    "L 1 1 diff  | A good bike chain delivers about 98% of your leg power.",
+    "L 9 1 diff  | So more gears means a thinner chain. With 13 gears, it is thinner than a pencil.",
+    "L12 1 diff  | One rule. 20 steps of a new chain are 10 inches. At 10 and a 16th, it is worn out."
+   ],
+   "size_mb": 13.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "جنزير الدراجة يوصّل حوالي ثمانية وتسعين بالمية من قوة رجولك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس حك المعدن بالمعدن يضيّع القوة. كيف يضيّع الجنزير القليل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالجنزير مركّب من بكرات. السن يدفع البكرة، فتلف ولا تحك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الجنزير دايرة مقفلة. كيف يركب على الدراجة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فتنفتح منه حلقة. أداة صغيرة تطلع مسمارها، أو وصلة تنقفل بكبسة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الجنزير القديم يطول، والمعدن ما يتمدد. ليش يطول؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "عشان كذا، هو يبلى ما يتمدد. المسامير تصير أرفع، فتبعد الحلقات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس التروس ورا قريبة. الجنزير العريض يحك فيها. وش الحل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فكل ما زادت التروس، صار أرفع. بثلاثة عشر ترس، أرفع من قلم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني مراية السيارة الوسط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الجنزير يضيّع القليل لأن كل سن يلاقي بكرة تلف، مو معدن يحك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "عشرين خطوة من جنزير جديد تساوي عشر إنشات. إذا زادت جزء من ستة عشر، خلص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت جنزير دراجة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ومع كذا، لسا يلقى طرف بنطلونك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.13,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.8,
+   "cover": true
+  }
+ }
+}

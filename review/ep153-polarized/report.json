@@ -1,0 +1,234 @@
+{
+ "slug": "ep153-polarized",
+ "kit": "polarized",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The right sunglasses can cut a lake's glare and show the stones below.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But dark lenses dim everything together. So how can a lens block only the glare?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So makers studied the glare. Light bouncing off a lake or a road mostly wiggles sideways.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But sunlight wiggles every way at once. How can a lens stop only the sideways wiggle?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the lens has a filter that passes only up-and-down light. Sideways light stops, so glare fades.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But some shine stays. Light off metal or an upright window does not mostly wiggle sideways.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So these lenses work best on flat water and roads. A shiny metal car door looks the same.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But how do you know a pair is really polarized? Some are not.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So test it. Look at a shiny car hood through one lens, and turn the glasses slowly.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building freezer burn.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A lens blocks only glare because glare wiggles mostly sideways, and the filter stops sideways light.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "A quarter turn, 90 degrees, is the test. The glare should clearly get stronger or weaker.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built polarized sunglasses yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And when your phone goes dark, it is not an update. Tilt your head.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.4,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/206",
+   "mix_lines_off": [
+    "L 6 2 diff  | But some shine stays. Lightoff metal or an upright window does not mostly wiggle sideways.",
+    "L 8 1 diff  | But how do you know a pair is really polarized? Some or not.",
+    "L11 1 diff  | The lens blocks only glare because glare wiggles mostly sideways, and the filter stops sideways light."
+   ],
+   "size_mb": 13.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "نظارة الشمس الصح تخفف لمعة الموية وتبين الحجارة تحتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس العدسة الغامقة تغمّق كل شي. كيف توقف اللمعة بس؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فدرسوا اللمعة. الضوء اللي يرتد من الموية أو الشارع يهتز غالبًا للجنب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الشمس تهتز في كل اتجاه. كيف توقف الجنب بس؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالعدسة فيها فلتر يمرر بس الضوء اللي يهتز لفوق ولتحت. عشان كذا تخف اللمعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لمعة تبقى. الضوء من المعدن أو الشباك الواقف ما يهتز للجنب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فهي تنفع مع الموية والشارع. وباب السيارة المعدن يبقى يلمع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس كيف تعرف إن نظارتك مستقطبة؟ بعضها مو كذا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فجربها. طالع سطح لامع من عدسة وحدة، ولف النظارة ببطء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني حرق الفريزر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "العدسة توقف اللمعة لأنها تهتز للجنب، والفلتر يوقف الجنب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "ربع لفة، تسعين درجة، وتصير اللمعة أقوى أو أضعف. هذا الاختبار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت نظارة شمس مستقطبة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وإذا طفى جوالك، مو تحديث. ميّل راسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.37,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.0,
+   "cover": true
+  }
+ }
+}
