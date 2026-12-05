@@ -1,0 +1,1148 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.554,
+ "words": 205,
+ "words_per_sec": 2.86,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.117,
+   "text": "A soap bubble's skin is so thin that it swirls with colors.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.08
+    },
+    {
+     "w": "soap",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "w": "bubble's",
+     "start": 0.52,
+     "end": 0.8
+    },
+    {
+     "w": "skin",
+     "start": 1.0,
+     "end": 1.2
+    },
+    {
+     "w": "is",
+     "start": 1.28,
+     "end": 1.52
+    },
+    {
+     "w": "so",
+     "start": 1.64,
+     "end": 1.76
+    },
+    {
+     "w": "thin",
+     "start": 1.92,
+     "end": 2.24
+    },
+    {
+     "w": "that",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "w": "it",
+     "start": 2.56,
+     "end": 2.64
+    },
+    {
+     "w": "swirls",
+     "start": 2.8,
+     "end": 3.28
+    },
+    {
+     "w": "with",
+     "start": 3.36,
+     "end": 3.44
+    },
+    {
+     "w": "colors.",
+     "start": 3.52,
+     "end": 4.24
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.466,
+   "end": 8.334,
+   "text": "But soap and water are clear. So where do the colors come from?",
+   "words": [
+    {
+     "w": "But",
+     "start": 4.467,
+     "end": 4.623
+    },
+    {
+     "w": "soap",
+     "start": 4.783,
+     "end": 5.023
+    },
+    {
+     "w": "and",
+     "start": 5.063,
+     "end": 5.103
+    },
+    {
+     "w": "water",
+     "start": 5.183,
+     "end": 5.503
+    },
+    {
+     "w": "are",
+     "start": 5.583,
+     "end": 5.663
+    },
+    {
+     "w": "clear.",
+     "start": 5.743,
+     "end": 6.346
+    },
+    {
+     "w": "So",
+     "start": 6.563,
+     "end": 6.723
+    },
+    {
+     "w": "where",
+     "start": 6.963,
+     "end": 7.123
+    },
+    {
+     "w": "do",
+     "start": 7.163,
+     "end": 7.203
+    },
+    {
+     "w": "the",
+     "start": 7.283,
+     "end": 7.363
+    },
+    {
+     "w": "colors",
+     "start": 7.523,
+     "end": 7.683
+    },
+    {
+     "w": "come",
+     "start": 7.763,
+     "end": 7.923
+    },
+    {
+     "w": "from?",
+     "start": 8.003,
+     "end": 8.483
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.684,
+   "end": 15.27,
+   "text": "So first, the skin: a thin sheet of water between two layers of soap. Plain water cannot hold a bubble.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.684,
+     "end": 8.899
+    },
+    {
+     "w": "first,",
+     "start": 9.059,
+     "end": 9.619
+    },
+    {
+     "w": "the",
+     "start": 9.659,
+     "end": 9.699
+    },
+    {
+     "w": "skin:",
+     "start": 9.779,
+     "end": 10.429
+    },
+    {
+     "w": "a",
+     "start": 10.509,
+     "end": 10.589
+    },
+    {
+     "w": "thin",
+     "start": 10.709,
+     "end": 10.829
+    },
+    {
+     "w": "sheet",
+     "start": 10.909,
+     "end": 11.069
+    },
+    {
+     "w": "of",
+     "start": 11.109,
+     "end": 11.149
+    },
+    {
+     "w": "water",
+     "start": 11.229,
+     "end": 11.549
+    },
+    {
+     "w": "between",
+     "start": 11.629,
+     "end": 11.949
+    },
+    {
+     "w": "two",
+     "start": 12.029,
+     "end": 12.189
+    },
+    {
+     "w": "layers",
+     "start": 12.269,
+     "end": 12.589
+    },
+    {
+     "w": "of",
+     "start": 12.629,
+     "end": 12.669
+    },
+    {
+     "w": "soap.",
+     "start": 12.829,
+     "end": 13.349
+    },
+    {
+     "w": "Plain",
+     "start": 13.509,
+     "end": 13.669
+    },
+    {
+     "w": "water",
+     "start": 13.869,
+     "end": 14.069
+    },
+    {
+     "w": "cannot",
+     "start": 14.309,
+     "end": 14.549
+    },
+    {
+     "w": "hold",
+     "start": 14.629,
+     "end": 14.709
+    },
+    {
+     "w": "a",
+     "start": 14.789,
+     "end": 14.869
+    },
+    {
+     "w": "bubble.",
+     "start": 15.029,
+     "end": 15.429
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.62,
+   "end": 20.281,
+   "text": "But a skin that thin should tear the moment it stretches. Why does it hold?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.62,
+     "end": 15.734
+    },
+    {
+     "w": "a",
+     "start": 15.774,
+     "end": 15.814
+    },
+    {
+     "w": "skin",
+     "start": 15.894,
+     "end": 16.214
+    },
+    {
+     "w": "that",
+     "start": 16.294,
+     "end": 16.534
+    },
+    {
+     "w": "thin",
+     "start": 16.694,
+     "end": 17.014
+    },
+    {
+     "w": "should",
+     "start": 17.094,
+     "end": 17.334
+    },
+    {
+     "w": "tear",
+     "start": 17.414,
+     "end": 17.654
+    },
+    {
+     "w": "the",
+     "start": 17.734,
+     "end": 17.894
+    },
+    {
+     "w": "moment",
+     "start": 18.054,
+     "end": 18.214
+    },
+    {
+     "w": "it",
+     "start": 18.294,
+     "end": 18.374
+    },
+    {
+     "w": "stretches.",
+     "start": 18.414,
+     "end": 19.284
+    },
+    {
+     "w": "Why",
+     "start": 19.364,
+     "end": 19.444
+    },
+    {
+     "w": "does",
+     "start": 19.524,
+     "end": 19.604
+    },
+    {
+     "w": "it",
+     "start": 19.684,
+     "end": 19.764
+    },
+    {
+     "w": "hold?",
+     "start": 19.844,
+     "end": 20.484
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.631,
+   "end": 26.563,
+   "text": "So the soap moves. Where the skin stretches, soap spreads back out, so it does not tear at once.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.631,
+     "end": 20.751
+    },
+    {
+     "w": "the",
+     "start": 20.791,
+     "end": 20.924
+    },
+    {
+     "w": "soap",
+     "start": 20.951,
+     "end": 21.211
+    },
+    {
+     "w": "moves.",
+     "start": 21.271,
+     "end": 22.081
+    },
+    {
+     "w": "Where",
+     "start": 22.181,
+     "end": 22.341
+    },
+    {
+     "w": "the",
+     "start": 22.381,
+     "end": 22.421
+    },
+    {
+     "w": "skin",
+     "start": 22.501,
+     "end": 22.741
+    },
+    {
+     "w": "stretches,",
+     "start": 22.821,
+     "end": 23.541
+    },
+    {
+     "w": "soap",
+     "start": 23.621,
+     "end": 23.861
+    },
+    {
+     "w": "spreads",
+     "start": 23.941,
+     "end": 24.261
+    },
+    {
+     "w": "back",
+     "start": 24.341,
+     "end": 24.501
+    },
+    {
+     "w": "out,",
+     "start": 24.581,
+     "end": 24.981
+    },
+    {
+     "w": "so",
+     "start": 25.061,
+     "end": 25.141
+    },
+    {
+     "w": "it",
+     "start": 25.181,
+     "end": 25.221
+    },
+    {
+     "w": "does",
+     "start": 25.301,
+     "end": 25.381
+    },
+    {
+     "w": "not",
+     "start": 25.461,
+     "end": 25.621
+    },
+    {
+     "w": "tear",
+     "start": 25.701,
+     "end": 25.861
+    },
+    {
+     "w": "at",
+     "start": 25.941,
+     "end": 26.021
+    },
+    {
+     "w": "once.",
+     "start": 26.101,
+     "end": 26.661
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.913,
+   "end": 30.144,
+   "text": "But why is every bubble round? Nobody shapes it.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.913,
+     "end": 27.053
+    },
+    {
+     "w": "why",
+     "start": 27.213,
+     "end": 27.453
+    },
+    {
+     "w": "is",
+     "start": 27.533,
+     "end": 27.613
+    },
+    {
+     "w": "every",
+     "start": 27.733,
+     "end": 27.853
+    },
+    {
+     "w": "bubble",
+     "start": 27.933,
+     "end": 28.173
+    },
+    {
+     "w": "round?",
+     "start": 28.333,
+     "end": 29.023
+    },
+    {
+     "w": "Nobody",
+     "start": 29.103,
+     "end": 29.423
+    },
+    {
+     "w": "shapes",
+     "start": 29.503,
+     "end": 29.823
+    },
+    {
+     "w": "it.",
+     "start": 29.903,
+     "end": 30.303
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.494,
+   "end": 36.385,
+   "text": "So the skin pulls inward, trying to be small. A ball has the least skin for the air inside.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.494,
+     "end": 30.654
+    },
+    {
+     "w": "the",
+     "start": 30.694,
+     "end": 30.734
+    },
+    {
+     "w": "skin",
+     "start": 30.814,
+     "end": 31.054
+    },
+    {
+     "w": "pulls",
+     "start": 31.214,
+     "end": 31.534
+    },
+    {
+     "w": "inward,",
+     "start": 31.614,
+     "end": 32.254
+    },
+    {
+     "w": "trying",
+     "start": 32.414,
+     "end": 32.574
+    },
+    {
+     "w": "to",
+     "start": 32.614,
+     "end": 32.654
+    },
+    {
+     "w": "be",
+     "start": 32.734,
+     "end": 32.814
+    },
+    {
+     "w": "small.",
+     "start": 32.894,
+     "end": 33.444
+    },
+    {
+     "w": "A",
+     "start": 33.574,
+     "end": 33.654
+    },
+    {
+     "w": "ball",
+     "start": 33.734,
+     "end": 34.054
+    },
+    {
+     "w": "has",
+     "start": 34.134,
+     "end": 34.294
+    },
+    {
+     "w": "the",
+     "start": 34.374,
+     "end": 34.454
+    },
+    {
+     "w": "least",
+     "start": 34.534,
+     "end": 34.854
+    },
+    {
+     "w": "skin",
+     "start": 34.934,
+     "end": 35.254
+    },
+    {
+     "w": "for",
+     "start": 35.334,
+     "end": 35.414
+    },
+    {
+     "w": "the",
+     "start": 35.454,
+     "end": 35.494
+    },
+    {
+     "w": "air",
+     "start": 35.574,
+     "end": 35.734
+    },
+    {
+     "w": "inside.",
+     "start": 36.014,
+     "end": 36.534
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.735,
+   "end": 42.848,
+   "text": "But a bubble lasts only seconds. Water slides down its skin and dries, so the top gets thinner.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.735,
+     "end": 36.867
+    },
+    {
+     "w": "a",
+     "start": 36.92,
+     "end": 36.974
+    },
+    {
+     "w": "bubble",
+     "start": 37.027,
+     "end": 37.347
+    },
+    {
+     "w": "lasts",
+     "start": 37.427,
+     "end": 37.827
+    },
+    {
+     "w": "only",
+     "start": 37.907,
+     "end": 38.147
+    },
+    {
+     "w": "seconds.",
+     "start": 38.227,
+     "end": 38.945
+    },
+    {
+     "w": "Water",
+     "start": 39.057,
+     "end": 39.377
+    },
+    {
+     "w": "slides",
+     "start": 39.457,
+     "end": 39.777
+    },
+    {
+     "w": "down",
+     "start": 39.857,
+     "end": 39.937
+    },
+    {
+     "w": "its",
+     "start": 40.017,
+     "end": 40.177
+    },
+    {
+     "w": "skin",
+     "start": 40.377,
+     "end": 40.577
+    },
+    {
+     "w": "and",
+     "start": 40.657,
+     "end": 40.737
+    },
+    {
+     "w": "dries,",
+     "start": 40.777,
+     "end": 41.457
+    },
+    {
+     "w": "so",
+     "start": 41.537,
+     "end": 41.617
+    },
+    {
+     "w": "the",
+     "start": 41.697,
+     "end": 41.777
+    },
+    {
+     "w": "top",
+     "start": 41.937,
+     "end": 42.097
+    },
+    {
+     "w": "gets",
+     "start": 42.217,
+     "end": 42.337
+    },
+    {
+     "w": "thinner.",
+     "start": 42.417,
+     "end": 42.977
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 43.198,
+   "end": 49.377,
+   "text": "So makers add sugar or glycerin, a sticky liquid. It slows the draining, so bubbles last longer.",
+   "words": [
+    {
+     "w": "So",
+     "start": 43.198,
+     "end": 43.354
+    },
+    {
+     "w": "makers",
+     "start": 43.434,
+     "end": 43.834
+    },
+    {
+     "w": "add",
+     "start": 43.954,
+     "end": 44.074
+    },
+    {
+     "w": "sugar",
+     "start": 44.154,
+     "end": 44.554
+    },
+    {
+     "w": "or",
+     "start": 44.634,
+     "end": 44.714
+    },
+    {
+     "w": "glycerin,",
+     "start": 44.874,
+     "end": 45.594
+    },
+    {
+     "w": "a",
+     "start": 45.634,
+     "end": 45.674
+    },
+    {
+     "w": "sticky",
+     "start": 45.754,
+     "end": 46.074
+    },
+    {
+     "w": "liquid.",
+     "start": 46.274,
+     "end": 46.744
+    },
+    {
+     "w": "It",
+     "start": 46.824,
+     "end": 46.904
+    },
+    {
+     "w": "slows",
+     "start": 46.984,
+     "end": 47.224
+    },
+    {
+     "w": "the",
+     "start": 47.304,
+     "end": 47.384
+    },
+    {
+     "w": "draining,",
+     "start": 47.464,
+     "end": 47.944
+    },
+    {
+     "w": "so",
+     "start": 48.024,
+     "end": 48.184
+    },
+    {
+     "w": "bubbles",
+     "start": 48.264,
+     "end": 48.584
+    },
+    {
+     "w": "last",
+     "start": 48.664,
+     "end": 48.904
+    },
+    {
+     "w": "longer.",
+     "start": 49.024,
+     "end": 49.544
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 49.727,
+   "end": 53.166,
+   "text": "Follow along, because next we are building a stud finder.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 49.727,
+     "end": 49.972
+    },
+    {
+     "w": "along,",
+     "start": 50.212,
+     "end": 50.612
+    },
+    {
+     "w": "because",
+     "start": 50.772,
+     "end": 50.932
+    },
+    {
+     "w": "next",
+     "start": 51.012,
+     "end": 51.412
+    },
+    {
+     "w": "we",
+     "start": 51.572,
+     "end": 51.652
+    },
+    {
+     "w": "are",
+     "start": 51.732,
+     "end": 51.812
+    },
+    {
+     "w": "building",
+     "start": 51.972,
+     "end": 52.132
+    },
+    {
+     "w": "a",
+     "start": 52.212,
+     "end": 52.292
+    },
+    {
+     "w": "stud",
+     "start": 52.372,
+     "end": 52.612
+    },
+    {
+     "w": "finder.",
+     "start": 52.692,
+     "end": 53.332
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 53.516,
+   "end": 58.3,
+   "text": "The colors are light bouncing off the front and back of the skin, and the two bounces blend.",
+   "words": [
+    {
+     "w": "The",
+     "start": 53.516,
+     "end": 53.641
+    },
+    {
+     "w": "colors",
+     "start": 53.801,
+     "end": 53.961
+    },
+    {
+     "w": "are",
+     "start": 54.041,
+     "end": 54.121
+    },
+    {
+     "w": "light",
+     "start": 54.201,
+     "end": 54.521
+    },
+    {
+     "w": "bouncing",
+     "start": 54.601,
+     "end": 54.921
+    },
+    {
+     "w": "off",
+     "start": 55.001,
+     "end": 55.081
+    },
+    {
+     "w": "the",
+     "start": 55.161,
+     "end": 55.241
+    },
+    {
+     "w": "front",
+     "start": 55.321,
+     "end": 55.561
+    },
+    {
+     "w": "and",
+     "start": 55.641,
+     "end": 55.721
+    },
+    {
+     "w": "back",
+     "start": 55.801,
+     "end": 55.961
+    },
+    {
+     "w": "of",
+     "start": 56.041,
+     "end": 56.081
+    },
+    {
+     "w": "the",
+     "start": 56.121,
+     "end": 56.201
+    },
+    {
+     "w": "skin,",
+     "start": 56.281,
+     "end": 56.841
+    },
+    {
+     "w": "and",
+     "start": 56.881,
+     "end": 56.921
+    },
+    {
+     "w": "the",
+     "start": 57.001,
+     "end": 57.081
+    },
+    {
+     "w": "two",
+     "start": 57.161,
+     "end": 57.241
+    },
+    {
+     "w": "bounces",
+     "start": 57.321,
+     "end": 57.721
+    },
+    {
+     "w": "blend.",
+     "start": 57.801,
+     "end": 58.521
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 58.65,
+   "end": 65.265,
+   "text": "The skin has three layers: soap, water and soap. Just before it pops, the top turns black.",
+   "words": [
+    {
+     "w": "The",
+     "start": 58.65,
+     "end": 58.71
+    },
+    {
+     "w": "skin",
+     "start": 58.79,
+     "end": 59.11
+    },
+    {
+     "w": "has",
+     "start": 59.19,
+     "end": 59.35
+    },
+    {
+     "w": "three",
+     "start": 59.43,
+     "end": 59.67
+    },
+    {
+     "w": "layers:",
+     "start": 59.75,
+     "end": 60.55
+    },
+    {
+     "w": "soap,",
+     "start": 60.75,
+     "end": 61.23
+    },
+    {
+     "w": "water",
+     "start": 61.43,
+     "end": 61.63
+    },
+    {
+     "w": "and",
+     "start": 61.87,
+     "end": 62.03
+    },
+    {
+     "w": "soap.",
+     "start": 62.11,
+     "end": 62.47
+    },
+    {
+     "w": "Just",
+     "start": 62.63,
+     "end": 62.79
+    },
+    {
+     "w": "before",
+     "start": 62.87,
+     "end": 63.11
+    },
+    {
+     "w": "it",
+     "start": 63.19,
+     "end": 63.27
+    },
+    {
+     "w": "pops,",
+     "start": 63.31,
+     "end": 63.91
+    },
+    {
+     "w": "the",
+     "start": 63.99,
+     "end": 64.07
+    },
+    {
+     "w": "top",
+     "start": 64.19,
+     "end": 64.31
+    },
+    {
+     "w": "turns",
+     "start": 64.39,
+     "end": 64.67
+    },
+    {
+     "w": "black.",
+     "start": 64.71,
+     "end": 65.43
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.615,
+   "end": 68.867,
+   "text": "And congrats, you just built a soap bubble yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.615,
+     "end": 65.82
+    },
+    {
+     "w": "congrats,",
+     "start": 65.9,
+     "end": 66.78
+    },
+    {
+     "w": "you",
+     "start": 66.86,
+     "end": 67.02
+    },
+    {
+     "w": "just",
+     "start": 67.1,
+     "end": 67.18
+    },
+    {
+     "w": "built",
+     "start": 67.26,
+     "end": 67.42
+    },
+    {
+     "w": "a",
+     "start": 67.5,
+     "end": 67.58
+    },
+    {
+     "w": "soap",
+     "start": 67.66,
+     "end": 67.82
+    },
+    {
+     "w": "bubble",
+     "start": 67.9,
+     "end": 68.14
+    },
+    {
+     "w": "yourself.",
+     "start": 68.26,
+     "end": 68.94
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.217,
+   "end": 71.554,
+   "text": "And it pops the moment you reach for it.",
+   "words": [
+    {
+     "w": "And",
+     "start": 69.217,
+     "end": 69.323
+    },
+    {
+     "w": "it",
+     "start": 69.443,
+     "end": 69.563
+    },
+    {
+     "w": "pops",
+     "start": 69.603,
+     "end": 70.043
+    },
+    {
+     "w": "the",
+     "start": 70.123,
+     "end": 70.363
+    },
+    {
+     "w": "moment",
+     "start": 70.523,
+     "end": 70.683
+    },
+    {
+     "w": "you",
+     "start": 70.763,
+     "end": 70.843
+    },
+    {
+     "w": "reach",
+     "start": 70.963,
+     "end": 71.083
+    },
+    {
+     "w": "for",
+     "start": 71.203,
+     "end": 71.323
+    },
+    {
+     "w": "it.",
+     "start": 71.403,
+     "end": 71.723
+    }
+   ]
+  }
+ ]
+}
