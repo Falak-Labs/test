@@ -156,4 +156,4 @@ episodes:
   - {slug: ep151-bikechain, kit: bikechain, look: 2}
   - {slug: ep152-nightmirror, kit: nightmirror, look: 2}
   - {slug: ep153-polarized, kit: polarized, look: 2}
-- {slug: ep154-freezerburn, kit: freezerburn, look: 2}
+  - {slug: ep154-freezerburn, kit: freezerburn, look: 2}
