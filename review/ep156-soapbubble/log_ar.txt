@@ -1,0 +1,7 @@
+soapbubble_ar_sa: 76.91s, 2307 frames
+cover out/soapbubble_ar_sa/cover.png: ['فقاعة صابون'] (frame 0 of the video)
+video done in 351s
+audio done
+final out/soapbubble_ar_sa/soapbubble_ar_sa_final.mp4
+QA  duration 76.90s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2307
+QA sheet out/soapbubble_ar_sa/qa_sheet.png
