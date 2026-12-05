@@ -1,0 +1,1148 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.472,
+ "words": 205,
+ "words_per_sec": 2.91,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.272,
+   "text": "A rear-view mirror makes a bright picture and a dim picture of the road.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.107
+    },
+    {
+     "w": "rear-view",
+     "start": 0.227,
+     "end": 0.507
+    },
+    {
+     "w": "mirror",
+     "start": 0.667,
+     "end": 0.987
+    },
+    {
+     "w": "makes",
+     "start": 1.067,
+     "end": 1.227
+    },
+    {
+     "w": "a",
+     "start": 1.307,
+     "end": 1.347
+    },
+    {
+     "w": "bright",
+     "start": 1.387,
+     "end": 1.627
+    },
+    {
+     "w": "picture",
+     "start": 1.707,
+     "end": 2.187
+    },
+    {
+     "w": "and",
+     "start": 2.267,
+     "end": 2.507
+    },
+    {
+     "w": "a",
+     "start": 2.587,
+     "end": 2.667
+    },
+    {
+     "w": "dim",
+     "start": 2.827,
+     "end": 3.067
+    },
+    {
+     "w": "picture",
+     "start": 3.307,
+     "end": 3.547
+    },
+    {
+     "w": "of",
+     "start": 3.587,
+     "end": 3.627
+    },
+    {
+     "w": "the",
+     "start": 3.707,
+     "end": 3.747
+    },
+    {
+     "w": "road.",
+     "start": 3.787,
+     "end": 4.427
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.622,
+   "end": 9.117,
+   "text": "But at night, headlights hurt your eyes. So what is the little tab for?",
+   "words": [
+    {
+     "w": "But",
+     "start": 4.622,
+     "end": 4.711
+    },
+    {
+     "w": "at",
+     "start": 4.791,
+     "end": 4.871
+    },
+    {
+     "w": "night,",
+     "start": 4.951,
+     "end": 5.511
+    },
+    {
+     "w": "headlights",
+     "start": 5.631,
+     "end": 5.991
+    },
+    {
+     "w": "hurt",
+     "start": 6.044,
+     "end": 6.151
+    },
+    {
+     "w": "your",
+     "start": 6.231,
+     "end": 6.311
+    },
+    {
+     "w": "eyes.",
+     "start": 6.391,
+     "end": 7.071
+    },
+    {
+     "w": "So",
+     "start": 7.271,
+     "end": 7.511
+    },
+    {
+     "w": "what",
+     "start": 7.751,
+     "end": 7.831
+    },
+    {
+     "w": "is",
+     "start": 7.911,
+     "end": 7.991
+    },
+    {
+     "w": "the",
+     "start": 8.071,
+     "end": 8.111
+    },
+    {
+     "w": "little",
+     "start": 8.151,
+     "end": 8.311
+    },
+    {
+     "w": "tab",
+     "start": 8.391,
+     "end": 8.711
+    },
+    {
+     "w": "for?",
+     "start": 8.791,
+     "end": 9.351
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.467,
+   "end": 15.398,
+   "text": "So the glass is a thin wedge. Its front makes a weak picture, and its shiny back a strong one.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.467,
+     "end": 9.627
+    },
+    {
+     "w": "the",
+     "start": 9.667,
+     "end": 9.707
+    },
+    {
+     "w": "glass",
+     "start": 9.787,
+     "end": 10.187
+    },
+    {
+     "w": "is",
+     "start": 10.267,
+     "end": 10.347
+    },
+    {
+     "w": "a",
+     "start": 10.427,
+     "end": 10.507
+    },
+    {
+     "w": "thin",
+     "start": 10.587,
+     "end": 10.827
+    },
+    {
+     "w": "wedge.",
+     "start": 10.907,
+     "end": 11.567
+    },
+    {
+     "w": "Its",
+     "start": 11.707,
+     "end": 11.867
+    },
+    {
+     "w": "front",
+     "start": 11.947,
+     "end": 12.187
+    },
+    {
+     "w": "makes",
+     "start": 12.267,
+     "end": 12.427
+    },
+    {
+     "w": "a",
+     "start": 12.467,
+     "end": 12.507
+    },
+    {
+     "w": "weak",
+     "start": 12.587,
+     "end": 12.747
+    },
+    {
+     "w": "picture,",
+     "start": 12.827,
+     "end": 13.467
+    },
+    {
+     "w": "and",
+     "start": 13.507,
+     "end": 13.547
+    },
+    {
+     "w": "its",
+     "start": 13.627,
+     "end": 13.787
+    },
+    {
+     "w": "shiny",
+     "start": 13.867,
+     "end": 14.187
+    },
+    {
+     "w": "back",
+     "start": 14.347,
+     "end": 14.507
+    },
+    {
+     "w": "a",
+     "start": 14.587,
+     "end": 14.667
+    },
+    {
+     "w": "strong",
+     "start": 14.747,
+     "end": 15.067
+    },
+    {
+     "w": "one.",
+     "start": 15.147,
+     "end": 15.547
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.748,
+   "end": 19.293,
+   "text": "But the strong picture still hurts. How do you lose it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.748,
+     "end": 15.867
+    },
+    {
+     "w": "the",
+     "start": 15.907,
+     "end": 15.947
+    },
+    {
+     "w": "strong",
+     "start": 16.027,
+     "end": 16.427
+    },
+    {
+     "w": "picture",
+     "start": 16.507,
+     "end": 16.907
+    },
+    {
+     "w": "still",
+     "start": 16.987,
+     "end": 17.307
+    },
+    {
+     "w": "hurts.",
+     "start": 17.387,
+     "end": 17.947
+    },
+    {
+     "w": "How",
+     "start": 18.327,
+     "end": 18.487
+    },
+    {
+     "w": "do",
+     "start": 18.527,
+     "end": 18.567
+    },
+    {
+     "w": "you",
+     "start": 18.647,
+     "end": 18.727
+    },
+    {
+     "w": "lose",
+     "start": 18.807,
+     "end": 19.047
+    },
+    {
+     "w": "it?",
+     "start": 19.167,
+     "end": 19.527
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.643,
+   "end": 25.61,
+   "text": "So the tab tilts the mirror. The strong picture swings away from your eyes, and the dim one stays.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.643,
+     "end": 19.856
+    },
+    {
+     "w": "the",
+     "start": 20.016,
+     "end": 20.096
+    },
+    {
+     "w": "tab",
+     "start": 20.176,
+     "end": 20.576
+    },
+    {
+     "w": "tilts",
+     "start": 20.656,
+     "end": 20.976
+    },
+    {
+     "w": "the",
+     "start": 21.056,
+     "end": 21.096
+    },
+    {
+     "w": "mirror.",
+     "start": 21.136,
+     "end": 21.683
+    },
+    {
+     "w": "The",
+     "start": 21.816,
+     "end": 21.896
+    },
+    {
+     "w": "strong",
+     "start": 22.056,
+     "end": 22.216
+    },
+    {
+     "w": "picture",
+     "start": 22.296,
+     "end": 22.616
+    },
+    {
+     "w": "swings",
+     "start": 22.696,
+     "end": 23.016
+    },
+    {
+     "w": "away",
+     "start": 23.176,
+     "end": 23.336
+    },
+    {
+     "w": "from",
+     "start": 23.416,
+     "end": 23.576
+    },
+    {
+     "w": "your",
+     "start": 23.656,
+     "end": 23.736
+    },
+    {
+     "w": "eyes,",
+     "start": 23.936,
+     "end": 24.216
+    },
+    {
+     "w": "and",
+     "start": 24.256,
+     "end": 24.296
+    },
+    {
+     "w": "the",
+     "start": 24.376,
+     "end": 24.416
+    },
+    {
+     "w": "dim",
+     "start": 24.456,
+     "end": 24.696
+    },
+    {
+     "w": "one",
+     "start": 24.816,
+     "end": 24.936
+    },
+    {
+     "w": "stays.",
+     "start": 25.016,
+     "end": 25.736
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.96,
+   "end": 30.345,
+   "text": "But a dim mirror is no use by day. So why is it fine at night?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.96,
+     "end": 26.098
+    },
+    {
+     "w": "a",
+     "start": 26.138,
+     "end": 26.178
+    },
+    {
+     "w": "dim",
+     "start": 26.338,
+     "end": 26.578
+    },
+    {
+     "w": "mirror",
+     "start": 26.658,
+     "end": 26.978
+    },
+    {
+     "w": "is",
+     "start": 27.058,
+     "end": 27.218
+    },
+    {
+     "w": "no",
+     "start": 27.298,
+     "end": 27.458
+    },
+    {
+     "w": "use",
+     "start": 27.538,
+     "end": 27.778
+    },
+    {
+     "w": "by",
+     "start": 27.858,
+     "end": 27.938
+    },
+    {
+     "w": "day.",
+     "start": 28.018,
+     "end": 28.53
+    },
+    {
+     "w": "So",
+     "start": 28.718,
+     "end": 28.958
+    },
+    {
+     "w": "why",
+     "start": 29.118,
+     "end": 29.278
+    },
+    {
+     "w": "is",
+     "start": 29.358,
+     "end": 29.438
+    },
+    {
+     "w": "it",
+     "start": 29.478,
+     "end": 29.518
+    },
+    {
+     "w": "fine",
+     "start": 29.598,
+     "end": 29.758
+    },
+    {
+     "w": "at",
+     "start": 29.838,
+     "end": 29.918
+    },
+    {
+     "w": "night?",
+     "start": 30.078,
+     "end": 30.558
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.695,
+   "end": 36.476,
+   "text": "So you flip it back by day. At night the road is dark, so a dim copy still shows headlights.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.695,
+     "end": 30.855
+    },
+    {
+     "w": "you",
+     "start": 30.935,
+     "end": 31.015
+    },
+    {
+     "w": "flip",
+     "start": 31.135,
+     "end": 31.255
+    },
+    {
+     "w": "it",
+     "start": 31.335,
+     "end": 31.415
+    },
+    {
+     "w": "back",
+     "start": 31.535,
+     "end": 31.655
+    },
+    {
+     "w": "by",
+     "start": 31.735,
+     "end": 31.815
+    },
+    {
+     "w": "day.",
+     "start": 31.895,
+     "end": 32.345
+    },
+    {
+     "w": "At",
+     "start": 32.465,
+     "end": 32.625
+    },
+    {
+     "w": "night",
+     "start": 32.705,
+     "end": 32.945
+    },
+    {
+     "w": "the",
+     "start": 33.025,
+     "end": 33.065
+    },
+    {
+     "w": "road",
+     "start": 33.105,
+     "end": 33.265
+    },
+    {
+     "w": "is",
+     "start": 33.345,
+     "end": 33.425
+    },
+    {
+     "w": "dark,",
+     "start": 33.505,
+     "end": 34.065
+    },
+    {
+     "w": "so",
+     "start": 34.145,
+     "end": 34.385
+    },
+    {
+     "w": "a",
+     "start": 34.465,
+     "end": 34.545
+    },
+    {
+     "w": "dim",
+     "start": 34.665,
+     "end": 34.785
+    },
+    {
+     "w": "copy",
+     "start": 34.985,
+     "end": 35.185
+    },
+    {
+     "w": "still",
+     "start": 35.265,
+     "end": 35.505
+    },
+    {
+     "w": "shows",
+     "start": 35.585,
+     "end": 35.825
+    },
+    {
+     "w": "headlights.",
+     "start": 35.905,
+     "end": 36.625
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.826,
+   "end": 40.36,
+   "text": "But you must reach up and flip it. Can the mirror flip itself?",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.826,
+     "end": 36.985
+    },
+    {
+     "w": "you",
+     "start": 37.065,
+     "end": 37.145
+    },
+    {
+     "w": "must",
+     "start": 37.225,
+     "end": 37.465
+    },
+    {
+     "w": "reach",
+     "start": 37.545,
+     "end": 37.705
+    },
+    {
+     "w": "up",
+     "start": 37.785,
+     "end": 37.945
+    },
+    {
+     "w": "and",
+     "start": 38.025,
+     "end": 38.105
+    },
+    {
+     "w": "flip",
+     "start": 38.185,
+     "end": 38.425
+    },
+    {
+     "w": "it.",
+     "start": 38.505,
+     "end": 38.716
+    },
+    {
+     "w": "Can",
+     "start": 38.845,
+     "end": 38.925
+    },
+    {
+     "w": "the",
+     "start": 39.005,
+     "end": 39.045
+    },
+    {
+     "w": "mirror",
+     "start": 39.085,
+     "end": 39.405
+    },
+    {
+     "w": "flip",
+     "start": 39.485,
+     "end": 39.645
+    },
+    {
+     "w": "itself?",
+     "start": 39.725,
+     "end": 40.525
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 40.71,
+   "end": 47.876,
+   "text": "So in 1959 a carmaker used a magnet to flip it. Today, an electric current darkens the glass itself.",
+   "words": [
+    {
+     "w": "So",
+     "start": 40.71,
+     "end": 40.95
+    },
+    {
+     "w": "in",
+     "start": 41.11,
+     "end": 41.19
+    },
+    {
+     "w": "1959",
+     "start": 41.27,
+     "end": 42.31
+    },
+    {
+     "w": "a",
+     "start": 42.55,
+     "end": 42.63
+    },
+    {
+     "w": "carmaker",
+     "start": 42.71,
+     "end": 43.19
+    },
+    {
+     "w": "used",
+     "start": 43.27,
+     "end": 43.43
+    },
+    {
+     "w": "a",
+     "start": 43.47,
+     "end": 43.51
+    },
+    {
+     "w": "magnet",
+     "start": 43.59,
+     "end": 43.99
+    },
+    {
+     "w": "to",
+     "start": 44.07,
+     "end": 44.15
+    },
+    {
+     "w": "flip",
+     "start": 44.23,
+     "end": 44.47
+    },
+    {
+     "w": "it.",
+     "start": 44.55,
+     "end": 44.71
+    },
+    {
+     "w": "Today,",
+     "start": 44.91,
+     "end": 45.47
+    },
+    {
+     "w": "an",
+     "start": 45.51,
+     "end": 45.55
+    },
+    {
+     "w": "electric",
+     "start": 45.63,
+     "end": 45.95
+    },
+    {
+     "w": "current",
+     "start": 46.03,
+     "end": 46.35
+    },
+    {
+     "w": "darkens",
+     "start": 46.43,
+     "end": 46.83
+    },
+    {
+     "w": "the",
+     "start": 46.87,
+     "end": 46.91
+    },
+    {
+     "w": "glass",
+     "start": 46.99,
+     "end": 47.23
+    },
+    {
+     "w": "itself.",
+     "start": 47.35,
+     "end": 48.11
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 48.226,
+   "end": 52.413,
+   "text": "Follow along, because next we are building polarized sunglasses.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 48.226,
+     "end": 48.531
+    },
+    {
+     "w": "along,",
+     "start": 48.771,
+     "end": 49.171
+    },
+    {
+     "w": "because",
+     "start": 49.331,
+     "end": 49.491
+    },
+    {
+     "w": "next",
+     "start": 49.691,
+     "end": 49.891
+    },
+    {
+     "w": "we",
+     "start": 50.051,
+     "end": 50.131
+    },
+    {
+     "w": "are",
+     "start": 50.211,
+     "end": 50.291
+    },
+    {
+     "w": "building",
+     "start": 50.491,
+     "end": 50.691
+    },
+    {
+     "w": "polarized",
+     "start": 50.731,
+     "end": 51.411
+    },
+    {
+     "w": "sunglasses.",
+     "start": 51.491,
+     "end": 52.531
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 52.763,
+   "end": 57.252,
+   "text": "The tab tilts the mirror, so your eyes get the dim picture, not the bright one.",
+   "words": [
+    {
+     "w": "The",
+     "start": 52.763,
+     "end": 52.908
+    },
+    {
+     "w": "tab",
+     "start": 53.068,
+     "end": 53.228
+    },
+    {
+     "w": "tilts",
+     "start": 53.308,
+     "end": 53.628
+    },
+    {
+     "w": "the",
+     "start": 53.708,
+     "end": 53.748
+    },
+    {
+     "w": "mirror,",
+     "start": 53.788,
+     "end": 54.348
+    },
+    {
+     "w": "so",
+     "start": 54.428,
+     "end": 54.508
+    },
+    {
+     "w": "your",
+     "start": 54.588,
+     "end": 54.668
+    },
+    {
+     "w": "eyes",
+     "start": 54.788,
+     "end": 54.908
+    },
+    {
+     "w": "get",
+     "start": 54.988,
+     "end": 55.148
+    },
+    {
+     "w": "the",
+     "start": 55.188,
+     "end": 55.228
+    },
+    {
+     "w": "dim",
+     "start": 55.388,
+     "end": 55.548
+    },
+    {
+     "w": "picture,",
+     "start": 55.628,
+     "end": 56.268
+    },
+    {
+     "w": "not",
+     "start": 56.348,
+     "end": 56.508
+    },
+    {
+     "w": "the",
+     "start": 56.548,
+     "end": 56.588
+    },
+    {
+     "w": "bright",
+     "start": 56.708,
+     "end": 56.828
+    },
+    {
+     "w": "one.",
+     "start": 56.908,
+     "end": 57.388
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.602,
+   "end": 63.464,
+   "text": "The glass front reflects only about 4 percent of light. Flip-tab mirrors began in the 1930s.",
+   "words": [
+    {
+     "w": "The",
+     "start": 57.602,
+     "end": 57.667
+    },
+    {
+     "w": "glass",
+     "start": 57.747,
+     "end": 58.067
+    },
+    {
+     "w": "front",
+     "start": 58.227,
+     "end": 58.387
+    },
+    {
+     "w": "reflects",
+     "start": 58.587,
+     "end": 58.867
+    },
+    {
+     "w": "only",
+     "start": 58.987,
+     "end": 59.107
+    },
+    {
+     "w": "about",
+     "start": 59.187,
+     "end": 59.507
+    },
+    {
+     "w": "4",
+     "start": 59.587,
+     "end": 59.747
+    },
+    {
+     "w": "percent",
+     "start": 59.827,
+     "end": 60.147
+    },
+    {
+     "w": "of",
+     "start": 60.187,
+     "end": 60.227
+    },
+    {
+     "w": "light.",
+     "start": 60.307,
+     "end": 60.727
+    },
+    {
+     "w": "Flip-tab",
+     "start": 60.807,
+     "end": 61.287
+    },
+    {
+     "w": "mirrors",
+     "start": 61.367,
+     "end": 61.767
+    },
+    {
+     "w": "began",
+     "start": 61.9,
+     "end": 62.167
+    },
+    {
+     "w": "in",
+     "start": 62.207,
+     "end": 62.247
+    },
+    {
+     "w": "the",
+     "start": 62.327,
+     "end": 62.407
+    },
+    {
+     "w": "1930s.",
+     "start": 62.447,
+     "end": 63.607
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.814,
+   "end": 67.099,
+   "text": "And congrats, you just built a day-night mirror yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.814,
+     "end": 63.966
+    },
+    {
+     "w": "congrats,",
+     "start": 64.046,
+     "end": 64.846
+    },
+    {
+     "w": "you",
+     "start": 64.926,
+     "end": 65.006
+    },
+    {
+     "w": "just",
+     "start": 65.086,
+     "end": 65.246
+    },
+    {
+     "w": "built",
+     "start": 65.366,
+     "end": 65.486
+    },
+    {
+     "w": "a",
+     "start": 65.566,
+     "end": 65.646
+    },
+    {
+     "w": "day-night",
+     "start": 65.726,
+     "end": 66.046
+    },
+    {
+     "w": "mirror",
+     "start": 66.126,
+     "end": 66.366
+    },
+    {
+     "w": "yourself.",
+     "start": 66.446,
+     "end": 67.166
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.449,
+   "end": 70.472,
+   "text": "And the car behind always has the brightest lights.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.449,
+     "end": 67.56
+    },
+    {
+     "w": "the",
+     "start": 67.6,
+     "end": 67.64
+    },
+    {
+     "w": "car",
+     "start": 67.72,
+     "end": 67.88
+    },
+    {
+     "w": "behind",
+     "start": 68.0,
+     "end": 68.44
+    },
+    {
+     "w": "always",
+     "start": 68.52,
+     "end": 69.0
+    },
+    {
+     "w": "has",
+     "start": 69.08,
+     "end": 69.24
+    },
+    {
+     "w": "the",
+     "start": 69.28,
+     "end": 69.32
+    },
+    {
+     "w": "brightest",
+     "start": 69.4,
+     "end": 69.88
+    },
+    {
+     "w": "lights.",
+     "start": 69.96,
+     "end": 70.6
+    }
+   ]
+  }
+ ]
+}
