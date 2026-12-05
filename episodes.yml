@@ -153,3 +153,6 @@ episodes:
   - {slug: ep148-tapexray, kit: tapexray, look: 2}
   - {slug: ep149-dashcam, kit: dashcam, look: 2}
   - {slug: ep150-shampoo, kit: shampoo, look: 2}
+  - {slug: ep151-bikechain, kit: bikechain, look: 2}
+  - {slug: ep152-nightmirror, kit: nightmirror, look: 2}
+  - {slug: ep153-polarized, kit: polarized, look: 2}
