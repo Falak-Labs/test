@@ -1,0 +1,40 @@
+episode: 151
+date: 2026-12-06
+video:
+  en: media/ep151-bikechain-en.mp4
+  ar: media/ep151-bikechain-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-06T21:30:00Z"    # 13:30 PT Sun Dec 6, after 150 (150's line 10 promises it)
+  title: "How Does a Bike Chain Waste So Little Power? 🚲"
+  text: |
+    A good bike chain delivers about 98 percent of your leg power. 🚲
+    Metal scraping metal should waste power, so how does a chain waste so little? It is built from tiny rollers: a tooth pushes a roller and it turns instead of scraping. One link can open, so a small tool presses out its pin, or a quick link clicks shut. An old chain does not stretch, it wears: the pins inside rub thinner, so each link sits farther apart. More gears means a thinner chain, thinner than a pencil with thirteen gears. One rule: twenty steps of a new chain are ten inches, and at ten and a sixteenth it is worn out. And it still finds your trouser leg.
+    Tag the friend with a grease mark on their trouser leg 👇
+  next: "a day-night mirror 🪞"
+  seo: "How efficient is a bicycle chain? A good bike chain delivers about 98 percent of your leg power. Metal scraping metal wastes power, but a chain is built from tiny rollers, so a tooth pushes a roller and it turns instead of scraping. One link can open: a small tool presses out its pin, or a quick link clicks shut. An old chain does not stretch like rubber, it wears: the pins inside rub thinner, so each link sits farther apart. More gears means a thinner chain, and with thirteen gears it is thinner than a pencil. A simple wear check: twenty steps of a new chain are ten inches, and at ten and a sixteenth it is worn out."
+  tags:
+    tiktok: "#bikechain #cycling #bicycle #howitworks #learnontiktok"
+    instagram: "#bikechain #cycling #bicycle #howitworks #engineering"
+    youtube: "#bikechain #cycling #bicycle"
+ar:
+  at:
+    default: "2026-12-06T17:00:00Z"    # Instagram 09:00 PT Sun Dec 6 = 20:00 Riyadh, 3 h after 150's (on hold, see above)
+    tiktok: "2026-12-06T17:30:00Z"     # 09:30 PT: 3 h after 150's Arabic TikTok (06:30 PT) (on hold, see above)
+  title: "كيف يضيّع جنزير الدراجة قوة قليلة؟ 🚲"
+  text: |
+    جنزير الدراجة يوصّل حوالي ثمانية وتسعين بالمية من قوة رجولك! 🚲
+    حك المعدن بالمعدن يضيّع القوة، فكيف يضيّع الجنزير القليل؟ الجنزير مركّب من بكرات صغيرة: السن يدفع البكرة فتلف ولا تحك. وتنفتح منه حلقة بأداة صغيرة تطلع مسمارها، أو بوصلة تنقفل بكبسة. والجنزير القديم ما يتمدد، هو يبلى: المسامير تصير أرفع فتبعد الحلقات. وكل ما زادت التروس صار الجنزير أرفع، وبثلاثة عشر ترس هو أرفع من قلم. وعشرين خطوة من جنزير جديد تساوي عشر إنشات، وإذا زادت جزء من ستة عشر، خلص. ومع كذا، لسا يلقى طرف بنطلونك.
+    منشن اللي بنطلونه دايم فيه شحم الجنزير 👇
+  next: "مراية السيارة 🪞"
+  seo: "ما كفاءة جنزير الدراجة؟ يوصّل الجنزير الجيد نحو ٩٨ بالمئة من قوة الساقين. الاحتكاك بين معدنين يهدر الطاقة، لكن الجنزير مصنوع من بكرات صغيرة، فيدفع السن البكرة فتدور بدل أن تحتك. ويمكن فتح إحدى الحلقات: أداة صغيرة تدفع مسمارها للخارج، أو وصلة سريعة تُغلق بضغطة. والجنزير القديم لا يتمدد كالمطاط بل يبلى: تصبح المسامير أرفع فتتباعد الحلقات. وكلما زاد عدد التروس صار الجنزير أرفع، وبثلاثة عشر تروسًا يصبح أرفع من قلم الرصاص. وقاعدة بسيطة للفحص: عشرون خطوة من جنزير جديد تساوي عشر بوصات، وعند عشر بوصات وجزء من ستة عشر يكون الجنزير قد استُهلك."
+  tags:
+    tiktok: "#جنزير_الدراجة #دراجات #هندسة #معلومات #تقنية"
+    instagram: "#جنزير_الدراجة #دراجات #هندسة #معلومات #تقنية"
+    youtube: "#جنزير_الدراجة #دراجات #هندسة"
