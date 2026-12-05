@@ -4874,3 +4874,66 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   whole 900-line file hit the output limit. (5) When two pictures swap, overlap their fades, or one frame shows neither; a
   contact sheet of both languages finds it. (6) Check the finished videos around the stat beat, not only the QA sheet: the QA
   frames land where a card may not have started yet.
+
+## Dec 5 2026 (show run, 13:17 PT): Survival Mode 15 "You vs the Invisible" (sm15) for Sun Dec 6; the fifth show episode made only of STYLE v4 builds
+- TODAY Sat Dec 5 PT, TOMORROW Sun Dec 6 PT. Run 13:17-14:15 PT; hand-off done about 14:05 PT (main e840a99d for the shorts, posts and
+  texts; `show` branch replaced by handoff.py).
+- Step 0. A Tools status run (state commit e146c374, 13:28 PT) refreshed state/*.json; state/buffer-quota.json is unchanged: English 2,
+  Arabic 0 (seen Dec 1 21:39Z), resets about Dec 10 (06:33Z / 08:15Z); no Buffer request was spent. `yt_desk.py check` (read again at
+  14:05 PT): nothing overdue. The ledger shows the main chat uploaded sm14 at 16:52-16:59 PT on Dec 4 (ids in the project doc). The only
+  failed show targets are still the Arabic TikTok posts of sm03 and sm04 ("potential spam", Nov 23-24): not requeued, Arabic has 0
+  requests. posts/sm11.yml to sm14.yml still hold all six targets. list_triggers (recurring false) at 14:07 PT: the main chat's
+  afternoon round is set for 00:45Z Dec 6 (16:45 PT today), its evening round for 05:30Z (21:30 PT).
+- Pick: babyscan (143), stethoscope (142), coalarm (144), contrail (141): four STYLE v4 builds, Miles in English and Mansour in Arabic,
+  one calm voice through each cut. Idea: FOUR THINGS THAT CATCH WHAT YOUR SENSES CANNOT, "No sight. No sound. No smell." (ما تشوف. ما
+  تسمع. ما تشم.). Order = the scan room, the clinic, the home, the sky. Worlds THE SCAN ROOM / THE CLINIC / THE HOME / THE SKY (غرفة
+  الفحص / العيادة / البيت / السماء); bosses THE AIR / THE NOISE / THE GAS / THE VAPOR (الهوا / الضجة / الغاز / البخار); stamps A SCAN /
+  A HEARTBEAT / NO SMELL / A WHITE LINE (سونار / نبض / بدون ريحة / خط أبيض); joke row `THINGS YOU MISSED 0` (كم شي فاتك؟); line 8 "you
+  missed nothing. Not even a gas with no smell." The three "No ..." lines name the senses of levels 1 to 3; the contrail's invisible
+  vapor is the surprise of the final level. Chips only from the builds' scripts (99%, 1950s, 1958; 1816, 1850s, 2 sides; 4, 5-7, 3;
+  300 m, 5-10%, 1). The ribbon carries a crossed-out eye (`ribbon_icon: eye`, `ribbon_crossed: true`). TWO NEW ICONS in
+  kit/show/layout.py, `icon_eye` and `icon_scent` (three wavy lines), registered in ICON; the headphones icon existed. Both were looked at
+  at cold-open size on a test sheet before the long render. The builds were chosen because their media is still in media/.
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 738 characters / 149 words, AR 594 characters / 109 words. check_plain OK. Whisper small
+  (sherpa-onnx): EN only the digits "one/two/three" heard as "1/2/3" (3 of 149 words); AR weak lines none. No retakes. Cost 1,332 voice
+  characters (EN 738 + AR 594; closing lines reused), one voice run (commit c230b6c8, 21:39Z). The first `fetch prep thumb` run, made
+  before the voices existed, stopped at the plan with FileNotFoundError for series/voice/sm15.json, as the README says; the
+  thumbnails were made again once the voices were in.
+- Shots (flash + thumbnail), from contact sheets of both languages, each language with its own time where the builds differ: babyscan
+  1.3 / still 1.8 (the baby on the scan screen, on screen 0.5-2.5 s in both); stethoscope 1.3 / 1.8 (the stethoscope on its stand);
+  coalarm EN 7.4 / 7.9, AR 7.7 / 8.2 (the heater, the red gas and the yellow "?"; the Arabic build is about 0.6 s later, and the
+  default window showed the Arabic "?" only at its end); contrail 2.9 / 3.4 (the plane with its long white line; the first thumbnail
+  frame, shot + 0.4 s, fell on the English cut-away at about 4.1 s and showed a faded plane, so the shot moved earlier). The 25-frame
+  windows were looked at on a strip, both languages.
+- Cuts (QA): English full 5:01.0 (-14.0 LUFS, true peak -2.0 dBFS; 91.2 MB from the mux, 85.2 MB after the copy re-encode at crf 22;
+  chapters 0:00 0:12 1:18 2:24 3:31 4:40), short 1:28.3 (-14.0, -2.1; 28.3 MB at crf 21); Arabic full 5:06.4 (-14.0, -2.0; 87.9 MB from
+  the mux, 81.7 MB at crf 22; chapters 0:00 0:13 1:19 2:26 3:33 4:45), short 1:30.6 (-14.0, -2.2; 27.3 MB). Looked at: the stills sheets
+  before the long renders, then contact sheets pulled from the FINAL files (every 5 s from both full cuts tiled 270x480, every 3 s from
+  both shorts, both cold opens at 4 fps, the level 4 clear panels at 1 fps, the last frame of both full cuts, both thumbnails): words
+  readable, nothing cut off, the right boss on each level, Arabic right to left, the YouTube card on both shorts, the subscribe pill on
+  the last frame of the full cuts. No blemish found. Render on 2 CPUs, the four cuts overlapping (13:47-14:01 PT): frames of the full
+  cuts 611 s (EN) and 619 s (AR), shorts 313 s (EN) and 329 s (AR). "Broken pipe / Error muxing a packet" at the end of the full
+  renders is harmless.
+- Fact check before the hand-off: every number and fact in the chips, the YouTube texts and the posts texts was found in the four
+  builds' own scripts (series/<kit>_lines.txt and _lines_ar_sa.txt).
+- Hand-off: media/sm15-en.mp4 + media/sm15-ar.mp4, posts/sm15.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm15.yml (date 2026-12-06), on main with [skip ci] (no posting run, no
+  Buffer request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short 12:15
+  on Sun Dec 6 (again "push negotiation failed; proceeding anyway", then pushed, with GitHub's size warning for the two full cuts).
+  sheet.json, sm15.json, both full cuts, both thumbnails and both shorts answer 200 with the exact sizes (85,224,157 / 81,684,437 /
+  157,204 / 145,892 / 28,340,711 / 27,308,274 bytes). The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's easy
+  dialect; the Arabic TikTok text has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm15's TikTok +
+  Instagram shorts stay on hold in posts/sm15.yml (its header says so), like sm11's to sm14's; a release now would only spend the last 2
+  requests. The owner's call: upgrade Buffer's API, or post media/sm11-*.mp4 to media/sm15-*.mp4 by hand (captions in posts/), or wait
+  for the reset. YouTube is not affected. The next show run expects the same for sm16.
+- Stock after sm15 (stock.py): the Mansour group lists 32 builds, 31 without hagiasophia. Free at the next run (Sun Dec 6, 13:17 PT):
+  taipei, petronas, chairlift, resurfacer, eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass
+  (all posted), offside (121), popcorn (123), blackbox (124), velcro (131), dubaifountain (134), toothpaste (136), fanswitch (139)
+  (posted) and hearingaid, highlighter, bathscale (145-147, post Sat Dec 5 13:30, 16:00, 18:30 PT) and tapexray, dashcam, shampoo
+  (148-150, post Sun Dec 6 06:00, 08:30, 11:00 PT): 25. NOT free yet: bikechain, nightmirror, polarized (151-153, Sun Dec 6 13:30,
+  16:00, 18:30 PT; 151 posts 13 minutes after the next run starts) and freezerburn, plasmaball, soapbubble (154-156, Mon Dec 7
+  06:00-11:00 PT). Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift),
+  the factory (sodacan, floatglass, towercrane + one).
+- Project doc claude/build-it-4-minute-show.md updated (status row 15, row 14's YouTube links from the ledger, the episode 15 format
+  bullet, its shots and voice cost, stock counts).
