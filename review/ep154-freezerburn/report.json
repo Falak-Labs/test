@@ -1,0 +1,234 @@
+{
+ "slug": "ep154-freezerburn",
+ "kit": "freezerburn",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A frozen steak can lose its ice without ever melting.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But dry, grey patches appear. Why does frozen food do that?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So ice can skip the puddle and turn straight into vapor. That is called sublimation.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a loose wrap makes it worse. Air reaches the food, so the vapor escapes and turns to frost inside the bag.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So wrap food tight and push the air out. A vacuum sealer works, and so does a straw.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But every time the door opens, the freezer warms and cools. That speeds it up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So keep it at zero Fahrenheit, minus eighteen Celsius, or colder, so the ice stays frozen solid.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But no wrap stops it forever. What about food forgotten for a year?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So eat frozen food within two to four months, and write the date on the bag.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a plasma ball.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Frozen food dries out because its ice turns straight into vapor. Food safety pages say it is still safe, just dry.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Remember two numbers: zero degrees Fahrenheit, and two to four months.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built freezer burn yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And that pizza at the back? It has been drying since last winter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.43,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "7/200",
+   "mix_lines_off": [
+    "L 2 1 diff  | But dry gray patches appear. Why does frozen food do that?",
+    "L 7 5 diff  | So keep it at 0FH - 18C or colder, so the ice stays frozen solid.",
+    "L 8 1 diff  | But no rap stops it forever. What about food forgotten for a year?"
+   ],
+   "size_mb": 13.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "ثلج اللحمة المجمدة يختفي شوي شوي بدون ما يذوب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس تطلع بقع ناشفة رمادية. ليش يصير كذا للأكل المجمد؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالثلج يتحول لبخار على طول، بدون ما يصير موية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لو التغليف مو مقفول كويس، الهوا يلمس الأكل، ويهرب البخار أكثر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فغلّف الأكل كويس وطلّع الهوا. حتى القشة تنفع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كل ما انفتح الباب، الفريزر يسخن ويبرد. وهذا يسرّع الحرق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فخلّ الفريزر على ثمانية عشر تحت الصفر أو أبرد، عشان يبقى الأكل صلب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ولا تغليف يوقفه للأبد. وش لو نسيته سنة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فكل المجمد خلال شهرين إلى أربعة شهور، واكتب التاريخ على الكيس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كرة البلازما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الأكل المجمد ينشف لأن ثلجه يتحول لبخار. والخبراء يقولون إنه لسا صالح، بس ناشف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "رقمين تتذكرهم: ثمانية عشر تحت الصفر، وشهرين إلى أربعة شهور.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت حرق الفريزر بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والبيتزا اللي ورا الفريزر؟ تنشف من الشتا اللي فات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.0,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.3,
+   "cover": true
+  }
+ }
+}
