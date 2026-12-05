@@ -4858,6 +4858,11 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   QA sheets and all six covers looked at; the stat beats of 154, 155 and 156 cut from the finished videos in both languages (every
   card shows, no empty box; in 155's Arabic the card comes with the words "خمسة وثلاثين"; in 156 the top of the small bubble goes
   black in both languages).
+- Pages: nothing retired (builds 131-153 stay in media/ until their English Instagram + TikTok are posted). media/ is 1,562,255,193 bytes
+  (1.56 GB, 79 files) with 154-156. THE PAGES RUN ON THE PRODUCE COMMIT 0bdf89d6 (47569530108, 21:09:19Z-21:16:15Z, 7.0 minutes)
+  SUCCEEDED before the posts push (c3aa669a, then the notes abe9ae4d, 21:16:32Z, both [skip ci]); that push started one more Pages run
+  (47570233940). All 18 captions pass post.py's check_post (4-5 hashtags, 438-1,388 characters). No posting run started and no
+  state/ep154-156.json exists: the English Instagram + TikTok of 154-156 are NOT on Buffer, like 131-153.
 - Posts: posts/ep154-freezerburn.yml, ep155-plasmaball.yml, ep156-soapbubble.yml (date 2026-12-07, `hold: [en.youtube, ar.youtube,
   ar.instagram, ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, the hashtags plain, the "next:"
   lines 155 "a soap bubble", 156 "a stud finder", 154 "a plasma ball"). Line 10 of 154 promises 155, of 155 promises 156, of 156
