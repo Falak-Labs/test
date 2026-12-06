@@ -4937,3 +4937,129 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   the factory (sodacan, floatglass, towercrane + one).
 - Project doc claude/build-it-4-minute-show.md updated (status row 15, row 14's YouTube links from the ledger, the episode 15 format
   bullet, its shots and voice cost, stock counts).
+
+## Dec 5 2026 (evening run, 18:37 PT): 157 the stud finder, 158 the car differential, 159 aerogel (STYLE v4, Saudi-dialect Arabic; post Mon Dec 7 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 157-159 cannot go on
+  Buffer (the same wall as 131-156); nothing was dispatched to Buffer (no status, no metrics, no post run) and the post files
+  went up with [skip ci]. How many builds went out today is not known (no Buffer reads).**
+- TODAY Sat Dec 5 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 6), TOMORROW Sun Dec 6 PT is full (148-153: the
+  midday run of Dec 4 took the first three slots, the evening run of Dec 4 the last three) and Monday Dec 7 PT's first three hold
+  154-156 (the midday run of Dec 5), so 157-159 take MONDAY Dec 7 PT's last three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 7 /
+  00:00Z / 02:30Z Dec 8), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 7), AR TikTok 09:30 / 12:30 / 15:30 PT
+  (17:30Z / 20:30Z / 23:30Z Dec 7; 3 h after 156's 06:30 PT, then 3 h apart). Every at: turned back into PT with
+  `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across posts/*.yml (no clash within 20 minutes). The
+  owner message says why the builds are not on Sunday: it was full. YouTube verified: all three hold it with `studio: 1`; Arabic
+  Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the midday run of Dec 6, builds 160-162; 159's line 10 promises 160, the rust-fighting spray): TUESDAY Dec 8 PT's
+  first three (TODAY will be Sun Dec 6, and Monday Dec 7 is full with 154-159): EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z
+  Dec 8), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 8), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z
+  / 14:30Z Dec 8; 9 h after 159's 15:30 PT Mon). Verify every one with `TZ=America/Los_Angeles date -d` before writing it (done for
+  these nine on Dec 5).
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads).
+  claude/build-it-performance.md has the Dec 6 entry (no reads, nothing new to compare).
+- LINEUP: 157-159 taken (pushed first). Nine entries ahead (160-168: the rust-fighting spray, cotton candy, the spam filter, the first
+  webcam, camera autofocus, the Faraday cage, the green wave, sonar, the stiletto heel), so this run needed no top-up; the midday run of
+  Dec 6 takes 160-162 and will find six ahead, so IT must append at least three (the open list in the Dec 5 midday entry: railway air
+  brake, welded rail, Ethernet, the standard rail gauge, jackhammer, image stabilization, pile driver).
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`): EN 213 / 201 / 203 words (1,086 / 1,089 / 1,111 characters), AR 138 / 138 /
+  144 words (802 / 788 / 771); check_plain OK; check_hook passes (below). Facts, all from the LINEUP lines and their care notes:
+  157 the stud finder (the wall boards are nailed to wooden studs; the first boxes used a magnet that finds only the nails, and a nail
+  can sit anywhere along a stud, so it cannot show where the wood ends; the next ones make a tiny electric field and wood changes it
+  more than air does, so the box feels the edges and never sees the wood; walls differ, so the edge can be off by an inch or more:
+  start on a spot with no wood, press the button, slide along, mark where it beeps; some boxes use radar, which finds pipes and live
+  wires too; studs usually 16 or 24 inches apart; tag: the shelf still hangs crooked); 158 the car differential (one engine turns
+  both wheels, small gears between them let the outer wheel, which rolls farther, spin faster; the push goes to the easiest wheel,
+  so on ice one wheel takes it all; a limited slip links the wheels with clutch plates; a wheel in the air spins freely, so
+  off-road cars lock the differential and split the push 50/50; locked wheels cannot differ, so on a road a tire would drag, which is
+  why new cars brake the spinning wheel with sensors; in a quarter turn the outer wheel rolls over two meters farther, as tall as a
+  door; tag: a simple differential is a group project, the laziest wheel gets all the effort); 159 aerogel (a real solid that is
+  almost all empty space; drying crushes a gel, like jelly; in 1931 Samuel Kistler turned the liquid to gas with no surface, so
+  nothing pulled the gel flat; it is as fragile as glass, so it goes where nothing pushes it, like insulation, because heat struggles
+  to cross so much air; comet dust can fly six times as fast as a rifle bullet and a hard plate would wreck it, so a comet-dust probe
+  held out frozen smoke that slowed each grain gently; scientists look for the carrot-shaped track a grain leaves and one probe brought
+  home over ten thousand grains; up to 99.8 percent air and a thousand times lighter than glass; tag: a scientist carrying almost
+  nothing very carefully).
+- Voices (one voice run per kit at 02:55Z Dec 6, first takes kept except one; the voice job's own counts; the video is about 3.1 s
+  longer than the voice): studfinder EN 70.73 s / AR 72.89 s, differential EN 71.40 / AR 74.41, aerogel EN 75.00 / AR 75.57 first take.
+  ElevenLabs characters requested: EN 1,073 + 1,076 + 1,098 (3,247), AR 789 + 775 + 774 (2,338) plus 34 for the retake of aerogel's
+  Arabic line 1 (run 47601222811, 03:02Z: 2,372 in all). Two things to know: (1) aerogel's English was 75.85 s at normal speed, over
+  the `max: 75` of voices.yml, so the voice job sped it up by 1.1 percent (tempo 1.0114, 75.00 s, video about 78.1 s against the 78.5 s
+  gate): write English scripts under about 1,100 characters / 205 words, or the next build breaks the gate; (2) aerogel's Arabic hook
+  was 5.6 s on the first take (the rule is 5.5 s), so line 1 became "الدخان المتجمد جسم صلب أغلبه فراغ." (3.7 s) and only that line was
+  re-voiced (voice run 47601222811; the rest are saved takes). No ElevenLabs usage figure was read this run (the previous reading
+  was 343,423 of 613,234 characters on Dec 5 at 19:44Z; the plan resets Dec 22).
+- Voice checks (Whisper small, sherpa-onnx): English studfinder 6/214 word differences (wallboards, "a" for "the", sixteen / twenty
+  four as digits), differential 3/203 ("brake" heard as "break", fifty fifty as digits), aerogel 11/207 (mostly the word "aerogel"
+  heard as "Aero Gel" and "Aerojail", plus "ten thousand" and "99.8" as digits); a word Whisper does not know is not a voice fault. Arabic: studfinder and differential no weak lines; aerogel one weak line, line 12 ("99.8%" heard as "39%": the digits,
+  not the voice), the rest under 15 %. tools/check_ar_voice.py flagged only that line for that reason (39 %): the narrator read "99.8" fine.
+- Hook check with the real voices (tools/check_hook.py, after the voices): all hook rules pass for all three kits in both languages.
+  English hook 11 / 11 / 12 words spoken in 3.2 / 3.6 / 4.1 s (grade 2.6 / 3.7 / 4.8), first problem told by 7.0 / 8.4 / 8.9 s;
+  Arabic hook 7 / 10 / 6 words in 3.4 / 4.5 / 3.7 s, first problem by 6.8 / 8.6 / 7.6 s (limit 10.0). The open loops read together:
+  line 2 asks "how does a box know", "how can one spin faster", "how do you keep the space" and line 11 answers each.
+- Scenes (LOOK = 3, every set names its light; all three are `class X(Mix, EpisodeV2)` from kit/episodes/b3mix.py, with STAT_XS,
+  STAT_KEYS, STAT_W set). Anchors all found in both languages, sweeps clean (EN 148 / 150 / 157 frames, AR 152 / 156 / 154, slowest
+  frame 0.47-0.64 s), save/restore balanced (studfinder 296 / 304 frames, differential 299 / 311, aerogel 313 / 308), covers inside
+  the grid crop; EN covers "STUD FINDER", "CAR DIFFERENTIAL", "AEROGEL"; AR "كاشف الخشب", "دفرنس سيارة", "إيروجل":
+  - studfinder.py (801 lines; sets wall, magnet, scan, calib, radar, stat, shelf; a made-up yellow box, wall, hand, shelf and level, no
+    brand, no faces): wall = the box finds the wood inside the wall (hook), the wall looks blank (break1), the field is stronger over
+    wood (reveal), cta, closer; magnet = nails light up under a magnet (fix1); scan = a magnet shows only the nail and the stud's
+    ends are "?" (break2), then the field reading rises over the wood and shows both edges (fix2); calib = the box's edge is an inch
+    off (break3), then start on a blank spot, press, slide, mark where it beeps (fix3); radar = an old cracked wall hides more than
+    wood (break4), then radar waves show a pipe and a live wire (fix4); stat = one card "16 / 24" over INCHES BETWEEN STUDS (AR "16 / 24" over "إنش بين الأعمدة"; the `cards` override
+    steps the card aside while the two chips take the top of the picture); shelf = the shelf still hangs crooked (tag).
+  - differential.py (813 lines; sets car, gears, ice, air, lock, stat, lazy; a made-up car and gears, no brand, no faces): car = a car
+    turns and the outer wheel spins faster (hook), one engine and one solid axle with a "?" (break1), the gears between the wheels
+    spin, one gaining speed and one losing it (reveal), cta, closer; gears = the differential cut open (fix1); ice = the push goes to
+    the wheel on ice (break2), then clutch plates link the wheels (fix2); air = a wheel lifted into the air spins and the car is
+    stuck (break3), then the locking differential, 50/50 (fix3); lock = a locked axle makes the inner tyre drag in a turn (break4),
+    then sensors and a brake on the spinning wheel (fix4); stat = a quarter turn, the outer wheel rolls two meters farther, as tall
+    as a door (card "+2", AR "+2" over "متر أبعد في ربع لفة", and a door label); lazy = the laziest wheel gets all the effort (tag).
+  - aerogel.py (949 lines; sets block, chamber, heat, comet, track, stat, carry; a made-up block, probe and hands, no brand, no faces):
+    block = a hazy block and a lens on its mostly empty net (hook), a wet gel dries and is crushed (break1), the liquid leaves as gas
+    and the net stays, then a crossfade to the block (reveal), cta, the block over a flame with a flower on top (closer); chamber =
+    the liquid becomes gas with no surface (fix1); heat = a finger cracks the block (break2), then a flame below and a flower above
+    (fix2); comet = a grain six times as fast as a bullet wrecks a hard plate (break3), then grains slow down in the probe's
+    frozen-smoke tiles (fix3); track = a grain hides in the haze (break4), then the carrot-shaped tracks (fix4); stat = 500 dots,
+    one of them solid, and a seesaw of glass against aerogel (cards "99.8% AIR" and "1,000× LIGHTER THAN GLASS", AR "99.8%" "هوا"
+    and "1,000×" "أخف من الزجاج"); carry = hands carry a tray with almost nothing (tag).
+- Produce: studfinder run 47604441866 (dispatched 03:40Z Dec 6, 32.4 min), differential 47604446900 (03:40Z, 28.9 min), aerogel
+  47605005707 (03:47Z, 28.4 min), langs en,ar, no re-render; each run is plan (checkout, about 5 min) + make (about 21 min, the two videos
+  of a kit rendered in 344-416 s each) + collect (3-6 min), and produce.yml has no concurrency group, so each kit was dispatched the moment
+  its checks passed and the runs overlapped (the commits are 61f29095 at 04:12:36Z, 0b8fbe54 at 04:09:10Z and 1bafc315 at 04:15:38Z).
+  Results (all `ok`, `issues: []`, `cover: true`, 1080x1920 at 30 fps):
+  | build | EN s | AR s | LUFS | peaks EN / AR | Whisper small on the EN mix | issues |
+  | 157 | 73.83 | 76.00 | -14.0 | -2.1 / -2.1 | 6/214 (wallboards, 16 / 24 as digits) | none |
+  | 158 | 74.50 | 77.50 | -14.0 | -2.0 / -2.2 | 4/203 (50/50, "brake" heard as "break") | none |
+  | 159 | 78.10 | 76.77 | -14.0 | -1.9 / -2.0 | 10/207 ("aerogel jelly" heard as "aergelly", 99.8% and 10,000 as digits) | none |
+  Aerogel's English is 0.4 s under the 78.5 s gate (see the voice note: the voice job already sped it up by 1.1 percent). QA sheets
+  and all six covers looked at; the stat beats of 157, 158 and 159 cut from the finished videos in both languages (every card shows,
+  no empty box, no box in place of an Arabic letter; 157's card steps aside for the two chips, 158 shows "+2" and the door label, 159
+  shows both cards and the Arabic dots label "500 نقطة: 499 هوا و1 صلبة" reads right to left).
+- Pages: nothing retired (builds 131-153 stay in media/ until their English Instagram + TikTok are posted; with Buffer at 2 / 0 that is
+  after Dec 10). media/ is 1,693,202,158 bytes (1.69 GB, 87 files) with 157-159. THE PAGES RUN 47607732221 ON COMMIT 0fffaf75 SUCCEEDED
+  (04:20:31Z-04:30:15Z, 9.7 minutes) before the posts push; 0fffaf75 contains all three produce commits (61f29095, 0b8fbe54, 1bafc315),
+  so the site carries 157-159. The runs on the produce commits themselves (47607324394 on 1bafc315, 47607068676 and 47607065427 on
+  61f29095) were CANCELLED by other jobs' pushes (the yallah produce runs, the Higgsfield runner, a queue commit): normal, a Pages run
+  needs a clean 7-16 minute window and a later run deploys the same tree; do not push anything of your own while you wait for one. The
+  posts push (9340bdce, 04:31:16Z, [skip ci]) started one more Pages run (47608621525).
+- Posts: posts/ep157-studfinder.yml, ep158-differential.yml, ep159-aerogel.yml (date 2026-12-07, `hold: [en.youtube, ar.youtube,
+  ar.instagram, ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, the hashtags plain; the "next:"
+  lines 157 "a car differential 🚗", 158 "frozen smoke 🌫️", 159 "a rust-fighting spray 🧴"). Line 10 of 157 promises 158, of 158 promises
+  159, of 159 promises 160 (the rust-fighting spray, the first entry of the midday run of Dec 6). All 18 captions pass post.py's
+  caption_for + check_post. No posting run started and no state/ep157-159.json exists: the English Instagram + TikTok of 157-159 are
+  NOT on Buffer, like 131-156.
+- Lessons of this run: (1) A chip at y 330 behind a stat card peeks out above it. In the stat beat the chips must end before the
+  card pops (`T["s1"] - 0.25`), or be replaced by `lab()` labels inside the picture panel, or the card must step aside (a `cards`
+  override as in studfinder.py). (2) `v2.stat_card` draws `big` in Poppins-Black, so Arabic letters in `big` come out as boxes: keep
+  every Arabic big digits-only ("+2", "99.8%") and put the unit in the small text. (3) `tools/v2_check.py` takes explicit times as
+  its first non-key=value argument (`... KIT lang=ar_sa 65.5 keep=1 out=DIR`), which looks at one frame without a sweep. (4) The
+  English anchor key matches words that START with the key and the Arabic one is a SUBSTRING of the word, and KEYS["ar_sa"] uses the
+  ENGLISH key name; a key that is not in the script ("YEAR" when the voice says "1931") gives "anchor not found": use the word
+  the narrator really says. (5) Import every helper a scene uses (`from plasmaball import finger, flower, xmark`): a missing one is
+  a NameError only in the set that draws it. (6) Keep AR hook lines short: Mansour read a 9-word first line in 5.6 s (limit 5.5 s); 6-7 words took 3.4-3.7 s. (7) Check the
+  English script length against `max: 75` in voices.yml BEFORE the voice run (about 1,100 characters), or the voice is sped up and
+  the video lands near the 78.5 s gate. (8) Never `git stash -u` while a check is running in the background: it removed the scene
+  files from under a running sweep once. (9) Dispatch each kit's produce run as soon as its checks pass: the runs overlap and the
+  whole job ends about 30 minutes after the last dispatch.
