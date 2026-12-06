@@ -1,0 +1,233 @@
+{
+ "slug": "ep161-cottoncandy",
+ "kit": "cottoncandy",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A dentist helped invent cotton candy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But sugar is hard little crystals, like sand. So how do you turn it into soft threads?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the machine melts it in a spinning head. Heaters melt the sugar, and the spin flings it out through tiny holes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But if melted sugar cools slowly, it has time to set into hard crystals.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the threads fly into the open air and cool in a flash. The sugar has no time to form crystals.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the first machines rattled and shook themselves apart.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So in 1949 a spring base was added, and the machine lasted longer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But sugar pulls water out of the air, so on a humid day cotton candy turns to goo.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So factories seal it in plastic bags that keep the water out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a spam filter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A spinning head melts the sugar and flings it out of tiny holes. The threads cool before they can turn into crystals.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The head spins about 3,400 times a minute. At the 1904 world's fair, the two inventors sold 68,655 boxes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built cotton candy yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And the dentist who helped invent it would still tell you to brush.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.6,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/206",
+   "mix_lines_off": [
+    "L 3 2 diff  | So the machine melts it in a spinning head. Heater's melt the sugar and the spin flames it out through tiny holes.",
+    "L11 1 diff  | A spinning head melts the sugar and flames it out of tiny holes. The threads cool before they can turn into crystals."
+   ],
+   "size_mb": 12.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "طبيب أسنان ساعد في اختراع غزل البنات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس السكر حبات صلبة صغيرة مثل الرمل. كيف تحوّله خيوط ناعمة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالجهاز يذوّبه في راس يلف. السخانات تذوّبه، واللف يطلعه من ثقوب صغيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لو برد السكر المذاب ببطء، يلقى وقت يتجمد حبات صلبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالخيوط تطير في الهوا وتبرد بسرعة، عشان ما يلحق السكر يصير حبات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس أول الأجهزة كانت تهتز وتتفكك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فسنة ألف وتسعمية وتسعة وأربعين حطوا لها قاعدة بزنبرك، عشان تعيش أطول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس السكر يسحب الموية من الهوا، فيصير لزق في الجو الرطب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالمصانع تغلّفه في أكياس بلاستيك تمنع الموية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني فلتر الرسائل المزعجة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "راس فيه ثقوب صغيرة يذوّب السكر ويرميه خيوط، وتبرد قبل ما تصير حبات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الراس يلف حوالي ثلاثة آلاف وأربعمية مرة في الدقيقة. وفي معرض عالمي انباع قرابة سبعين ألف علبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت غزل البنات بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وطبيب الأسنان بيقول لك: نظّف أسنانك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.07,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.1,
+   "cover": true
+  }
+ }
+}
