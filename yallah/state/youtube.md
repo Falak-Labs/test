@@ -115,3 +115,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: 46 3CnTcDyXZB0 (3:30), 47 oEaNCPLENhI (8:00), 48 nLtQcw5e4iI (11:00), long eEM8SlZBg4o (7:00)
 - Dec 4 videos verified Public on both channels (Shorts + longs).
 - Notes: Cupboard replaced by Often (kids' voice said "Covered"); ma/pa produce jobs finished in ~9 min this time; use /tmp/gen16.py as the lesson generator template.
+
+## Day 17 (Dec 7) — scheduled, lessons 49–51 (Sandwich / Autumn / Machine)
+- ma: 49 Lb0z9NirdXM (5:00), 50 s5cb8827rk0 (10:30), 51 Cuml9SJ0kg0 (13:30), long _wSkZ0HFzSI (9:00)
+- pa: 49 e8YAD76OErs (3:30), 50 cyw1L72-p7c (8:00), 51 P_hBYkZ1Wkg (11:00), long aTGbdyJSNaA (7:00)
+- Dec 5 videos verified Public on both channels (Shorts + longs).
+- Notes: Studio calendar picker works better than typing the date: click date field, then click the day cell (Dec 7 at (408,349) in upload dialog for Shorts). Long videos show "Set as Premiere" so the layout shifts; upload them, then fix date/time on the /video/<id>/edit page (visibility box). Window height varies (813 or 757): screenshot before clicking. Disk /tmp is tight (~1 GB free); delete /tmp/dl* after use. Produce run can get cancelled on a triple dispatch: re-dispatch the missing lesson. Generator template: /tmp/gen17.py.
