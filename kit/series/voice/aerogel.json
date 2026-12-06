@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0114,
+ "gap": 0.35,
+ "duration": 75.001,
+ "words": 203,
+ "words_per_sec": 2.71,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.061,
+   "text": "Frozen smoke is a real solid that is almost all empty space.",
+   "words": [
+    {
+     "w": "Frozen",
+     "start": 0.0,
+     "end": 0.332
+    },
+    {
+     "w": "smoke",
+     "start": 0.411,
+     "end": 0.807
+    },
+    {
+     "w": "is",
+     "start": 0.886,
+     "end": 0.965
+    },
+    {
+     "w": "a",
+     "start": 1.044,
+     "end": 1.123
+    },
+    {
+     "w": "real",
+     "start": 1.242,
+     "end": 1.361
+    },
+    {
+     "w": "solid",
+     "start": 1.44,
+     "end": 1.835
+    },
+    {
+     "w": "that",
+     "start": 1.914,
+     "end": 1.993
+    },
+    {
+     "w": "is",
+     "start": 2.112,
+     "end": 2.231
+    },
+    {
+     "w": "almost",
+     "start": 2.468,
+     "end": 2.705
+    },
+    {
+     "w": "all",
+     "start": 2.784,
+     "end": 3.022
+    },
+    {
+     "w": "empty",
+     "start": 3.101,
+     "end": 3.338
+    },
+    {
+     "w": "space.",
+     "start": 3.417,
+     "end": 4.208
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.407,
+   "end": 8.912,
+   "text": "But drying crushes a gel, like jelly. So how do you keep the space?",
+   "words": [
+    {
+     "w": "But",
+     "start": 4.407,
+     "end": 4.56
+    },
+    {
+     "w": "drying",
+     "start": 4.718,
+     "end": 5.114
+    },
+    {
+     "w": "crushes",
+     "start": 5.193,
+     "end": 5.588
+    },
+    {
+     "w": "a",
+     "start": 5.628,
+     "end": 5.668
+    },
+    {
+     "w": "gel,",
+     "start": 5.747,
+     "end": 6.221
+    },
+    {
+     "w": "like",
+     "start": 6.3,
+     "end": 6.459
+    },
+    {
+     "w": "jelly.",
+     "start": 6.538,
+     "end": 7.21
+    },
+    {
+     "w": "So",
+     "start": 7.329,
+     "end": 7.447
+    },
+    {
+     "w": "how",
+     "start": 7.685,
+     "end": 7.764
+    },
+    {
+     "w": "do",
+     "start": 7.803,
+     "end": 7.843
+    },
+    {
+     "w": "you",
+     "start": 7.922,
+     "end": 8.001
+    },
+    {
+     "w": "keep",
+     "start": 8.08,
+     "end": 8.159
+    },
+    {
+     "w": "the",
+     "start": 8.199,
+     "end": 8.238
+    },
+    {
+     "w": "space?",
+     "start": 8.317,
+     "end": 9.029
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.258,
+   "end": 16.224,
+   "text": "So in 1931, Samuel Kistler turned the liquid to gas with no surface. Nothing pulled the gel flat.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.258,
+     "end": 9.495
+    },
+    {
+     "w": "in",
+     "start": 9.732,
+     "end": 9.811
+    },
+    {
+     "w": "1931,",
+     "start": 9.89,
+     "end": 11.077
+    },
+    {
+     "w": "Samuel",
+     "start": 11.196,
+     "end": 11.393
+    },
+    {
+     "w": "Kistler",
+     "start": 11.552,
+     "end": 11.947
+    },
+    {
+     "w": "turned",
+     "start": 12.026,
+     "end": 12.263
+    },
+    {
+     "w": "the",
+     "start": 12.303,
+     "end": 12.343
+    },
+    {
+     "w": "liquid",
+     "start": 12.422,
+     "end": 12.659
+    },
+    {
+     "w": "to",
+     "start": 12.738,
+     "end": 12.817
+    },
+    {
+     "w": "gas",
+     "start": 12.896,
+     "end": 13.213
+    },
+    {
+     "w": "with",
+     "start": 13.292,
+     "end": 13.45
+    },
+    {
+     "w": "no",
+     "start": 13.608,
+     "end": 13.766
+    },
+    {
+     "w": "surface.",
+     "start": 13.845,
+     "end": 14.508
+    },
+    {
+     "w": "Nothing",
+     "start": 14.725,
+     "end": 15.121
+    },
+    {
+     "w": "pulled",
+     "start": 15.2,
+     "end": 15.358
+    },
+    {
+     "w": "the",
+     "start": 15.437,
+     "end": 15.477
+    },
+    {
+     "w": "gel",
+     "start": 15.516,
+     "end": 15.675
+    },
+    {
+     "w": "flat.",
+     "start": 15.754,
+     "end": 16.387
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.57,
+   "end": 20.911,
+   "text": "But it is as fragile as glass. Where do you use something that breaks?",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.57,
+     "end": 16.718
+    },
+    {
+     "w": "it",
+     "start": 16.797,
+     "end": 16.955
+    },
+    {
+     "w": "is",
+     "start": 17.034,
+     "end": 17.113
+    },
+    {
+     "w": "as",
+     "start": 17.192,
+     "end": 17.271
+    },
+    {
+     "w": "fragile",
+     "start": 17.43,
+     "end": 17.825
+    },
+    {
+     "w": "as",
+     "start": 17.904,
+     "end": 17.983
+    },
+    {
+     "w": "glass.",
+     "start": 18.062,
+     "end": 18.825
+    },
+    {
+     "w": "Where",
+     "start": 18.952,
+     "end": 19.111
+    },
+    {
+     "w": "do",
+     "start": 19.19,
+     "end": 19.269
+    },
+    {
+     "w": "you",
+     "start": 19.348,
+     "end": 19.427
+    },
+    {
+     "w": "use",
+     "start": 19.506,
+     "end": 19.664
+    },
+    {
+     "w": "something",
+     "start": 19.862,
+     "end": 20.06
+    },
+    {
+     "w": "that",
+     "start": 20.139,
+     "end": 20.218
+    },
+    {
+     "w": "breaks?",
+     "start": 20.297,
+     "end": 21.088
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 21.257,
+   "end": 26.971,
+   "text": "So it goes where nothing pushes it, like insulation. Heat struggles to cross so much air.",
+   "words": [
+    {
+     "w": "So",
+     "start": 21.257,
+     "end": 21.494
+    },
+    {
+     "w": "it",
+     "start": 21.732,
+     "end": 21.89
+    },
+    {
+     "w": "goes",
+     "start": 21.969,
+     "end": 22.206
+    },
+    {
+     "w": "where",
+     "start": 22.325,
+     "end": 22.444
+    },
+    {
+     "w": "nothing",
+     "start": 22.523,
+     "end": 22.839
+    },
+    {
+     "w": "pushes",
+     "start": 22.918,
+     "end": 23.235
+    },
+    {
+     "w": "it,",
+     "start": 23.314,
+     "end": 23.6
+    },
+    {
+     "w": "like",
+     "start": 23.68,
+     "end": 23.759
+    },
+    {
+     "w": "insulation.",
+     "start": 23.838,
+     "end": 24.599
+    },
+    {
+     "w": "Heat",
+     "start": 24.708,
+     "end": 24.945
+    },
+    {
+     "w": "struggles",
+     "start": 25.024,
+     "end": 25.499
+    },
+    {
+     "w": "to",
+     "start": 25.578,
+     "end": 25.657
+    },
+    {
+     "w": "cross",
+     "start": 25.736,
+     "end": 26.053
+    },
+    {
+     "w": "so",
+     "start": 26.171,
+     "end": 26.29
+    },
+    {
+     "w": "much",
+     "start": 26.369,
+     "end": 26.527
+    },
+    {
+     "w": "air.",
+     "start": 26.606,
+     "end": 27.16
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.317,
+   "end": 32.82,
+   "text": "But comet dust can fly six times as fast as a rifle bullet. A hard plate would wreck it.",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.317,
+     "end": 27.527
+    },
+    {
+     "w": "comet",
+     "start": 27.606,
+     "end": 27.843
+    },
+    {
+     "w": "dust",
+     "start": 27.922,
+     "end": 28.239
+    },
+    {
+     "w": "can",
+     "start": 28.318,
+     "end": 28.397
+    },
+    {
+     "w": "fly",
+     "start": 28.476,
+     "end": 28.713
+    },
+    {
+     "w": "six",
+     "start": 28.871,
+     "end": 29.109
+    },
+    {
+     "w": "times",
+     "start": 29.188,
+     "end": 29.504
+    },
+    {
+     "w": "as",
+     "start": 29.583,
+     "end": 29.662
+    },
+    {
+     "w": "fast",
+     "start": 29.742,
+     "end": 29.979
+    },
+    {
+     "w": "as",
+     "start": 30.058,
+     "end": 30.137
+    },
+    {
+     "w": "a",
+     "start": 30.177,
+     "end": 30.216
+    },
+    {
+     "w": "rifle",
+     "start": 30.295,
+     "end": 30.612
+    },
+    {
+     "w": "bullet.",
+     "start": 30.691,
+     "end": 31.153
+    },
+    {
+     "w": "A",
+     "start": 31.294,
+     "end": 31.373
+    },
+    {
+     "w": "hard",
+     "start": 31.452,
+     "end": 31.61
+    },
+    {
+     "w": "plate",
+     "start": 31.689,
+     "end": 32.006
+    },
+    {
+     "w": "would",
+     "start": 32.085,
+     "end": 32.164
+    },
+    {
+     "w": "wreck",
+     "start": 32.322,
+     "end": 32.559
+    },
+    {
+     "w": "it.",
+     "start": 32.639,
+     "end": 32.955
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 33.166,
+   "end": 39.321,
+   "text": "So a comet-dust probe held out frozen smoke. It slowed each grain gently, without harm.",
+   "words": [
+    {
+     "w": "So",
+     "start": 33.166,
+     "end": 33.399
+    },
+    {
+     "w": "a",
+     "start": 33.636,
+     "end": 33.715
+    },
+    {
+     "w": "comet-dust",
+     "start": 33.794,
+     "end": 34.348
+    },
+    {
+     "w": "probe",
+     "start": 34.506,
+     "end": 34.823
+    },
+    {
+     "w": "held",
+     "start": 34.981,
+     "end": 35.139
+    },
+    {
+     "w": "out",
+     "start": 35.218,
+     "end": 35.376
+    },
+    {
+     "w": "frozen",
+     "start": 35.456,
+     "end": 35.851
+    },
+    {
+     "w": "smoke.",
+     "start": 35.93,
+     "end": 36.405
+    },
+    {
+     "w": "It",
+     "start": 36.593,
+     "end": 36.751
+    },
+    {
+     "w": "slowed",
+     "start": 36.83,
+     "end": 37.146
+    },
+    {
+     "w": "each",
+     "start": 37.225,
+     "end": 37.384
+    },
+    {
+     "w": "grain",
+     "start": 37.463,
+     "end": 37.7
+    },
+    {
+     "w": "gently,",
+     "start": 37.779,
+     "end": 38.451
+    },
+    {
+     "w": "without",
+     "start": 38.531,
+     "end": 38.847
+    },
+    {
+     "w": "harm.",
+     "start": 38.886,
+     "end": 39.48
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 39.667,
+   "end": 43.844,
+   "text": "But a tiny grain hides inside the hazy block. How do you find it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 39.667,
+     "end": 39.784
+    },
+    {
+     "w": "a",
+     "start": 39.863,
+     "end": 39.942
+    },
+    {
+     "w": "tiny",
+     "start": 40.14,
+     "end": 40.338
+    },
+    {
+     "w": "grain",
+     "start": 40.417,
+     "end": 40.892
+    },
+    {
+     "w": "hides",
+     "start": 40.971,
+     "end": 41.366
+    },
+    {
+     "w": "inside",
+     "start": 41.604,
+     "end": 41.841
+    },
+    {
+     "w": "the",
+     "start": 41.88,
+     "end": 41.92
+    },
+    {
+     "w": "hazy",
+     "start": 41.999,
+     "end": 42.315
+    },
+    {
+     "w": "block.",
+     "start": 42.395,
+     "end": 42.92
+    },
+    {
+     "w": "How",
+     "start": 43.057,
+     "end": 43.136
+    },
+    {
+     "w": "do",
+     "start": 43.176,
+     "end": 43.215
+    },
+    {
+     "w": "you",
+     "start": 43.294,
+     "end": 43.373
+    },
+    {
+     "w": "find",
+     "start": 43.492,
+     "end": 43.611
+    },
+    {
+     "w": "it?",
+     "start": 43.69,
+     "end": 44.006
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 44.19,
+   "end": 50.559,
+   "text": "So they look for the carrot-shaped track a grain leaves. One probe brought home over ten thousand grains.",
+   "words": [
+    {
+     "w": "So",
+     "start": 44.19,
+     "end": 44.425
+    },
+    {
+     "w": "they",
+     "start": 44.663,
+     "end": 44.821
+    },
+    {
+     "w": "look",
+     "start": 44.9,
+     "end": 44.979
+    },
+    {
+     "w": "for",
+     "start": 45.019,
+     "end": 45.058
+    },
+    {
+     "w": "the",
+     "start": 45.137,
+     "end": 45.216
+    },
+    {
+     "w": "carrot-shaped",
+     "start": 45.296,
+     "end": 45.928
+    },
+    {
+     "w": "track",
+     "start": 46.007,
+     "end": 46.324
+    },
+    {
+     "w": "a",
+     "start": 46.403,
+     "end": 46.442
+    },
+    {
+     "w": "grain",
+     "start": 46.482,
+     "end": 46.719
+    },
+    {
+     "w": "leaves.",
+     "start": 46.798,
+     "end": 47.431
+    },
+    {
+     "w": "One",
+     "start": 47.51,
+     "end": 47.669
+    },
+    {
+     "w": "probe",
+     "start": 47.748,
+     "end": 48.064
+    },
+    {
+     "w": "brought",
+     "start": 48.104,
+     "end": 48.301
+    },
+    {
+     "w": "home",
+     "start": 48.38,
+     "end": 48.539
+    },
+    {
+     "w": "over",
+     "start": 48.618,
+     "end": 48.934
+    },
+    {
+     "w": "ten",
+     "start": 49.092,
+     "end": 49.251
+    },
+    {
+     "w": "thousand",
+     "start": 49.488,
+     "end": 49.883
+    },
+    {
+     "w": "grains.",
+     "start": 49.962,
+     "end": 50.674
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 50.905,
+   "end": 54.697,
+   "text": "Follow along, because next we are building a rust-fighting spray.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 50.905,
+     "end": 51.204
+    },
+    {
+     "w": "along,",
+     "start": 51.442,
+     "end": 51.837
+    },
+    {
+     "w": "because",
+     "start": 51.995,
+     "end": 52.153
+    },
+    {
+     "w": "next",
+     "start": 52.351,
+     "end": 52.549
+    },
+    {
+     "w": "we",
+     "start": 52.707,
+     "end": 52.786
+    },
+    {
+     "w": "are",
+     "start": 52.865,
+     "end": 52.944
+    },
+    {
+     "w": "building",
+     "start": 53.103,
+     "end": 53.261
+    },
+    {
+     "w": "a",
+     "start": 53.34,
+     "end": 53.419
+    },
+    {
+     "w": "rust-fighting",
+     "start": 53.498,
+     "end": 54.131
+    },
+    {
+     "w": "spray.",
+     "start": 54.21,
+     "end": 54.843
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 55.043,
+   "end": 61.443,
+   "text": "You keep it by letting the liquid leave as gas, so nothing pulls it flat. That is aerogel, air jelly.",
+   "words": [
+    {
+     "w": "You",
+     "start": 55.043,
+     "end": 55.198
+    },
+    {
+     "w": "keep",
+     "start": 55.277,
+     "end": 55.435
+    },
+    {
+     "w": "it",
+     "start": 55.514,
+     "end": 55.593
+    },
+    {
+     "w": "by",
+     "start": 55.672,
+     "end": 55.752
+    },
+    {
+     "w": "letting",
+     "start": 55.831,
+     "end": 56.068
+    },
+    {
+     "w": "the",
+     "start": 56.107,
+     "end": 56.147
+    },
+    {
+     "w": "liquid",
+     "start": 56.226,
+     "end": 56.543
+    },
+    {
+     "w": "leave",
+     "start": 56.622,
+     "end": 56.859
+    },
+    {
+     "w": "as",
+     "start": 56.978,
+     "end": 57.096
+    },
+    {
+     "w": "gas,",
+     "start": 57.334,
+     "end": 57.729
+    },
+    {
+     "w": "so",
+     "start": 57.848,
+     "end": 57.966
+    },
+    {
+     "w": "nothing",
+     "start": 58.125,
+     "end": 58.283
+    },
+    {
+     "w": "pulls",
+     "start": 58.362,
+     "end": 58.52
+    },
+    {
+     "w": "it",
+     "start": 58.599,
+     "end": 58.678
+    },
+    {
+     "w": "flat.",
+     "start": 58.876,
+     "end": 59.331
+    },
+    {
+     "w": "That",
+     "start": 59.489,
+     "end": 59.647
+    },
+    {
+     "w": "is",
+     "start": 59.766,
+     "end": 59.885
+    },
+    {
+     "w": "aerogel,",
+     "start": 59.924,
+     "end": 60.764
+    },
+    {
+     "w": "air",
+     "start": 60.844,
+     "end": 60.923
+    },
+    {
+     "w": "jelly.",
+     "start": 61.002,
+     "end": 61.635
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 61.789,
+   "end": 66.678,
+   "text": "It is up to ninety-nine point eight percent air, and a thousand times lighter than glass.",
+   "words": [
+    {
+     "w": "It",
+     "start": 61.789,
+     "end": 61.9
+    },
+    {
+     "w": "is",
+     "start": 61.939,
+     "end": 61.979
+    },
+    {
+     "w": "up",
+     "start": 62.058,
+     "end": 62.216
+    },
+    {
+     "w": "to",
+     "start": 62.295,
+     "end": 62.374
+    },
+    {
+     "w": "ninety-nine",
+     "start": 62.453,
+     "end": 62.928
+    },
+    {
+     "w": "point",
+     "start": 63.086,
+     "end": 63.323
+    },
+    {
+     "w": "eight",
+     "start": 63.402,
+     "end": 63.482
+    },
+    {
+     "w": "percent",
+     "start": 63.561,
+     "end": 63.877
+    },
+    {
+     "w": "air,",
+     "start": 64.035,
+     "end": 64.431
+    },
+    {
+     "w": "and",
+     "start": 64.47,
+     "end": 64.51
+    },
+    {
+     "w": "a",
+     "start": 64.589,
+     "end": 64.747
+    },
+    {
+     "w": "thousand",
+     "start": 64.826,
+     "end": 65.222
+    },
+    {
+     "w": "times",
+     "start": 65.38,
+     "end": 65.538
+    },
+    {
+     "w": "lighter",
+     "start": 65.617,
+     "end": 65.855
+    },
+    {
+     "w": "than",
+     "start": 65.934,
+     "end": 66.013
+    },
+    {
+     "w": "glass.",
+     "start": 66.092,
+     "end": 66.804
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 67.024,
+   "end": 70.073,
+   "text": "And congrats, you just built aerogel yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.024,
+     "end": 67.218
+    },
+    {
+     "w": "congrats,",
+     "start": 67.297,
+     "end": 68.167
+    },
+    {
+     "w": "you",
+     "start": 68.246,
+     "end": 68.405
+    },
+    {
+     "w": "just",
+     "start": 68.523,
+     "end": 68.642
+    },
+    {
+     "w": "built",
+     "start": 68.761,
+     "end": 68.879
+    },
+    {
+     "w": "aerogel",
+     "start": 68.919,
+     "end": 69.354
+    },
+    {
+     "w": "yourself.",
+     "start": 69.472,
+     "end": 70.224
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 70.419,
+   "end": 75.0,
+   "text": "And somewhere, a scientist is carrying almost nothing very carefully.",
+   "words": [
+    {
+     "w": "And",
+     "start": 70.419,
+     "end": 70.608
+    },
+    {
+     "w": "somewhere,",
+     "start": 70.688,
+     "end": 71.399
+    },
+    {
+     "w": "a",
+     "start": 71.479,
+     "end": 71.558
+    },
+    {
+     "w": "scientist",
+     "start": 71.716,
+     "end": 72.032
+    },
+    {
+     "w": "is",
+     "start": 72.111,
+     "end": 72.19
+    },
+    {
+     "w": "carrying",
+     "start": 72.27,
+     "end": 72.744
+    },
+    {
+     "w": "almost",
+     "start": 72.981,
+     "end": 73.219
+    },
+    {
+     "w": "nothing",
+     "start": 73.298,
+     "end": 73.772
+    },
+    {
+     "w": "very",
+     "start": 74.01,
+     "end": 74.326
+    },
+    {
+     "w": "carefully.",
+     "start": 74.405,
+     "end": 75.196
+    }
+   ]
+  }
+ ]
+}
