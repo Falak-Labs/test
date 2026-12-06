@@ -1,0 +1,1143 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.494,
+ "words": 204,
+ "words_per_sec": 2.78,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.331,
+   "text": "A dentist helped invent cotton candy.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.019
+    },
+    {
+     "w": "dentist",
+     "start": 0.179,
+     "end": 0.659
+    },
+    {
+     "w": "helped",
+     "start": 0.739,
+     "end": 0.979
+    },
+    {
+     "w": "invent",
+     "start": 1.059,
+     "end": 1.379
+    },
+    {
+     "w": "cotton",
+     "start": 1.459,
+     "end": 1.699
+    },
+    {
+     "w": "candy.",
+     "start": 1.779,
+     "end": 2.499
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 2.681,
+   "end": 8.422,
+   "text": "But sugar is hard little crystals, like sand. So how do you turn it into soft threads?",
+   "words": [
+    {
+     "w": "But",
+     "start": 2.681,
+     "end": 2.819
+    },
+    {
+     "w": "sugar",
+     "start": 2.899,
+     "end": 3.219
+    },
+    {
+     "w": "is",
+     "start": 3.299,
+     "end": 3.379
+    },
+    {
+     "w": "hard",
+     "start": 3.539,
+     "end": 3.779
+    },
+    {
+     "w": "little",
+     "start": 3.859,
+     "end": 4.019
+    },
+    {
+     "w": "crystals,",
+     "start": 4.099,
+     "end": 4.819
+    },
+    {
+     "w": "like",
+     "start": 4.899,
+     "end": 5.059
+    },
+    {
+     "w": "sand.",
+     "start": 5.139,
+     "end": 5.899
+    },
+    {
+     "w": "So",
+     "start": 5.979,
+     "end": 6.059
+    },
+    {
+     "w": "how",
+     "start": 6.379,
+     "end": 6.459
+    },
+    {
+     "w": "do",
+     "start": 6.499,
+     "end": 6.539
+    },
+    {
+     "w": "you",
+     "start": 6.619,
+     "end": 6.699
+    },
+    {
+     "w": "turn",
+     "start": 6.779,
+     "end": 6.859
+    },
+    {
+     "w": "it",
+     "start": 6.939,
+     "end": 7.019
+    },
+    {
+     "w": "into",
+     "start": 7.139,
+     "end": 7.259
+    },
+    {
+     "w": "soft",
+     "start": 7.419,
+     "end": 7.659
+    },
+    {
+     "w": "threads?",
+     "start": 7.739,
+     "end": 8.539
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.772,
+   "end": 15.217,
+   "text": "So the machine melts it in a spinning head. Heaters melt the sugar, and the spin flings it out through tiny holes.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.772,
+     "end": 8.932
+    },
+    {
+     "w": "the",
+     "start": 8.972,
+     "end": 9.012
+    },
+    {
+     "w": "machine",
+     "start": 9.092,
+     "end": 9.492
+    },
+    {
+     "w": "melts",
+     "start": 9.572,
+     "end": 9.812
+    },
+    {
+     "w": "it",
+     "start": 9.892,
+     "end": 9.972
+    },
+    {
+     "w": "in",
+     "start": 10.052,
+     "end": 10.132
+    },
+    {
+     "w": "a",
+     "start": 10.172,
+     "end": 10.212
+    },
+    {
+     "w": "spinning",
+     "start": 10.292,
+     "end": 10.612
+    },
+    {
+     "w": "head.",
+     "start": 10.692,
+     "end": 11.162
+    },
+    {
+     "w": "Heaters",
+     "start": 11.272,
+     "end": 11.592
+    },
+    {
+     "w": "melt",
+     "start": 11.672,
+     "end": 11.832
+    },
+    {
+     "w": "the",
+     "start": 11.872,
+     "end": 11.912
+    },
+    {
+     "w": "sugar,",
+     "start": 11.992,
+     "end": 12.552
+    },
+    {
+     "w": "and",
+     "start": 12.592,
+     "end": 12.632
+    },
+    {
+     "w": "the",
+     "start": 12.712,
+     "end": 12.792
+    },
+    {
+     "w": "spin",
+     "start": 12.872,
+     "end": 13.272
+    },
+    {
+     "w": "flings",
+     "start": 13.432,
+     "end": 13.672
+    },
+    {
+     "w": "it",
+     "start": 13.752,
+     "end": 13.832
+    },
+    {
+     "w": "out",
+     "start": 13.952,
+     "end": 14.072
+    },
+    {
+     "w": "through",
+     "start": 14.192,
+     "end": 14.312
+    },
+    {
+     "w": "tiny",
+     "start": 14.472,
+     "end": 14.632
+    },
+    {
+     "w": "holes.",
+     "start": 14.712,
+     "end": 15.352
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.567,
+   "end": 20.207,
+   "text": "But if melted sugar cools slowly, it has time to set into hard crystals.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.567,
+     "end": 15.727
+    },
+    {
+     "w": "if",
+     "start": 15.807,
+     "end": 15.887
+    },
+    {
+     "w": "melted",
+     "start": 15.967,
+     "end": 16.287
+    },
+    {
+     "w": "sugar",
+     "start": 16.367,
+     "end": 16.607
+    },
+    {
+     "w": "cools",
+     "start": 16.687,
+     "end": 17.007
+    },
+    {
+     "w": "slowly,",
+     "start": 17.167,
+     "end": 17.807
+    },
+    {
+     "w": "it",
+     "start": 17.887,
+     "end": 17.967
+    },
+    {
+     "w": "has",
+     "start": 18.047,
+     "end": 18.127
+    },
+    {
+     "w": "time",
+     "start": 18.207,
+     "end": 18.447
+    },
+    {
+     "w": "to",
+     "start": 18.527,
+     "end": 18.607
+    },
+    {
+     "w": "set",
+     "start": 18.727,
+     "end": 18.847
+    },
+    {
+     "w": "into",
+     "start": 18.967,
+     "end": 19.087
+    },
+    {
+     "w": "hard",
+     "start": 19.167,
+     "end": 19.407
+    },
+    {
+     "w": "crystals.",
+     "start": 19.487,
+     "end": 20.287
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.557,
+   "end": 26.554,
+   "text": "So the threads fly into the open air and cool in a flash. The sugar has no time to form crystals.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.557,
+     "end": 20.717
+    },
+    {
+     "w": "the",
+     "start": 20.757,
+     "end": 20.797
+    },
+    {
+     "w": "threads",
+     "start": 20.877,
+     "end": 21.197
+    },
+    {
+     "w": "fly",
+     "start": 21.357,
+     "end": 21.597
+    },
+    {
+     "w": "into",
+     "start": 21.717,
+     "end": 21.837
+    },
+    {
+     "w": "the",
+     "start": 21.877,
+     "end": 21.917
+    },
+    {
+     "w": "open",
+     "start": 21.997,
+     "end": 22.237
+    },
+    {
+     "w": "air",
+     "start": 22.317,
+     "end": 22.557
+    },
+    {
+     "w": "and",
+     "start": 22.637,
+     "end": 22.797
+    },
+    {
+     "w": "cool",
+     "start": 22.877,
+     "end": 23.197
+    },
+    {
+     "w": "in",
+     "start": 23.277,
+     "end": 23.357
+    },
+    {
+     "w": "a",
+     "start": 23.397,
+     "end": 23.437
+    },
+    {
+     "w": "flash.",
+     "start": 23.517,
+     "end": 24.177
+    },
+    {
+     "w": "The",
+     "start": 24.297,
+     "end": 24.377
+    },
+    {
+     "w": "sugar",
+     "start": 24.457,
+     "end": 24.697
+    },
+    {
+     "w": "has",
+     "start": 24.817,
+     "end": 24.937
+    },
+    {
+     "w": "no",
+     "start": 25.017,
+     "end": 25.177
+    },
+    {
+     "w": "time",
+     "start": 25.257,
+     "end": 25.497
+    },
+    {
+     "w": "to",
+     "start": 25.577,
+     "end": 25.657
+    },
+    {
+     "w": "form",
+     "start": 25.777,
+     "end": 25.897
+    },
+    {
+     "w": "crystals.",
+     "start": 25.937,
+     "end": 26.697
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.904,
+   "end": 30.08,
+   "text": "But the first machines rattled and shook themselves apart.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.904,
+     "end": 27.045
+    },
+    {
+     "w": "the",
+     "start": 27.085,
+     "end": 27.125
+    },
+    {
+     "w": "first",
+     "start": 27.205,
+     "end": 27.445
+    },
+    {
+     "w": "machines",
+     "start": 27.565,
+     "end": 27.925
+    },
+    {
+     "w": "rattled",
+     "start": 28.085,
+     "end": 28.485
+    },
+    {
+     "w": "and",
+     "start": 28.565,
+     "end": 28.725
+    },
+    {
+     "w": "shook",
+     "start": 28.805,
+     "end": 29.045
+    },
+    {
+     "w": "themselves",
+     "start": 29.085,
+     "end": 29.445
+    },
+    {
+     "w": "apart.",
+     "start": 29.565,
+     "end": 30.245
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.43,
+   "end": 35.284,
+   "text": "So in 1949 a spring base was added, and the machine lasted longer.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.43,
+     "end": 30.655
+    },
+    {
+     "w": "in",
+     "start": 30.895,
+     "end": 30.975
+    },
+    {
+     "w": "1949",
+     "start": 31.055,
+     "end": 32.095
+    },
+    {
+     "w": "a",
+     "start": 32.335,
+     "end": 32.415
+    },
+    {
+     "w": "spring",
+     "start": 32.495,
+     "end": 32.735
+    },
+    {
+     "w": "base",
+     "start": 32.815,
+     "end": 33.055
+    },
+    {
+     "w": "was",
+     "start": 33.135,
+     "end": 33.215
+    },
+    {
+     "w": "added,",
+     "start": 33.295,
+     "end": 33.775
+    },
+    {
+     "w": "and",
+     "start": 33.815,
+     "end": 33.855
+    },
+    {
+     "w": "the",
+     "start": 33.935,
+     "end": 34.068
+    },
+    {
+     "w": "machine",
+     "start": 34.202,
+     "end": 34.335
+    },
+    {
+     "w": "lasted",
+     "start": 34.455,
+     "end": 34.735
+    },
+    {
+     "w": "longer.",
+     "start": 34.815,
+     "end": 35.455
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.634,
+   "end": 41.211,
+   "text": "But sugar pulls water out of the air, so on a humid day cotton candy turns to goo.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.634,
+     "end": 35.771
+    },
+    {
+     "w": "sugar",
+     "start": 35.851,
+     "end": 36.171
+    },
+    {
+     "w": "pulls",
+     "start": 36.331,
+     "end": 36.571
+    },
+    {
+     "w": "water",
+     "start": 36.651,
+     "end": 36.971
+    },
+    {
+     "w": "out",
+     "start": 37.051,
+     "end": 37.131
+    },
+    {
+     "w": "of",
+     "start": 37.171,
+     "end": 37.211
+    },
+    {
+     "w": "the",
+     "start": 37.291,
+     "end": 37.371
+    },
+    {
+     "w": "air,",
+     "start": 37.451,
+     "end": 38.011
+    },
+    {
+     "w": "so",
+     "start": 38.091,
+     "end": 38.331
+    },
+    {
+     "w": "on",
+     "start": 38.411,
+     "end": 38.491
+    },
+    {
+     "w": "a",
+     "start": 38.531,
+     "end": 38.571
+    },
+    {
+     "w": "humid",
+     "start": 38.651,
+     "end": 38.971
+    },
+    {
+     "w": "day",
+     "start": 39.091,
+     "end": 39.211
+    },
+    {
+     "w": "cotton",
+     "start": 39.451,
+     "end": 39.691
+    },
+    {
+     "w": "candy",
+     "start": 39.771,
+     "end": 40.091
+    },
+    {
+     "w": "turns",
+     "start": 40.171,
+     "end": 40.451
+    },
+    {
+     "w": "to",
+     "start": 40.491,
+     "end": 40.571
+    },
+    {
+     "w": "goo.",
+     "start": 40.651,
+     "end": 41.291
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.561,
+   "end": 45.164,
+   "text": "So factories seal it in plastic bags that keep the water out.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.561,
+     "end": 41.685
+    },
+    {
+     "w": "factories",
+     "start": 41.765,
+     "end": 42.325
+    },
+    {
+     "w": "seal",
+     "start": 42.405,
+     "end": 42.565
+    },
+    {
+     "w": "it",
+     "start": 42.645,
+     "end": 42.725
+    },
+    {
+     "w": "in",
+     "start": 42.805,
+     "end": 42.885
+    },
+    {
+     "w": "plastic",
+     "start": 42.965,
+     "end": 43.365
+    },
+    {
+     "w": "bags",
+     "start": 43.445,
+     "end": 43.845
+    },
+    {
+     "w": "that",
+     "start": 43.925,
+     "end": 44.005
+    },
+    {
+     "w": "keep",
+     "start": 44.085,
+     "end": 44.245
+    },
+    {
+     "w": "the",
+     "start": 44.285,
+     "end": 44.325
+    },
+    {
+     "w": "water",
+     "start": 44.405,
+     "end": 44.645
+    },
+    {
+     "w": "out.",
+     "start": 44.725,
+     "end": 45.285
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.514,
+   "end": 49.147,
+   "text": "Follow along, because next we are building a spam filter.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.514,
+     "end": 45.819
+    },
+    {
+     "w": "along,",
+     "start": 46.059,
+     "end": 46.459
+    },
+    {
+     "w": "because",
+     "start": 46.618,
+     "end": 46.779
+    },
+    {
+     "w": "next",
+     "start": 46.859,
+     "end": 47.258
+    },
+    {
+     "w": "we",
+     "start": 47.419,
+     "end": 47.499
+    },
+    {
+     "w": "are",
+     "start": 47.579,
+     "end": 47.659
+    },
+    {
+     "w": "building",
+     "start": 47.819,
+     "end": 47.978
+    },
+    {
+     "w": "a",
+     "start": 48.059,
+     "end": 48.139
+    },
+    {
+     "w": "spam",
+     "start": 48.219,
+     "end": 48.539
+    },
+    {
+     "w": "filter.",
+     "start": 48.618,
+     "end": 49.258
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 49.497,
+   "end": 56.046,
+   "text": "A spinning head melts the sugar and flings it out of tiny holes. The threads cool before they can turn into crystals.",
+   "words": [
+    {
+     "w": "A",
+     "start": 49.497,
+     "end": 49.572
+    },
+    {
+     "w": "spinning",
+     "start": 49.652,
+     "end": 49.972
+    },
+    {
+     "w": "head",
+     "start": 50.052,
+     "end": 50.292
+    },
+    {
+     "w": "melts",
+     "start": 50.452,
+     "end": 50.692
+    },
+    {
+     "w": "the",
+     "start": 50.772,
+     "end": 50.852
+    },
+    {
+     "w": "sugar",
+     "start": 50.932,
+     "end": 51.252
+    },
+    {
+     "w": "and",
+     "start": 51.332,
+     "end": 51.412
+    },
+    {
+     "w": "flings",
+     "start": 51.572,
+     "end": 51.892
+    },
+    {
+     "w": "it",
+     "start": 51.932,
+     "end": 51.972
+    },
+    {
+     "w": "out",
+     "start": 52.052,
+     "end": 52.132
+    },
+    {
+     "w": "of",
+     "start": 52.212,
+     "end": 52.292
+    },
+    {
+     "w": "tiny",
+     "start": 52.372,
+     "end": 52.692
+    },
+    {
+     "w": "holes.",
+     "start": 52.772,
+     "end": 53.317
+    },
+    {
+     "w": "The",
+     "start": 53.442,
+     "end": 53.522
+    },
+    {
+     "w": "threads",
+     "start": 53.602,
+     "end": 53.922
+    },
+    {
+     "w": "cool",
+     "start": 54.002,
+     "end": 54.322
+    },
+    {
+     "w": "before",
+     "start": 54.482,
+     "end": 54.642
+    },
+    {
+     "w": "they",
+     "start": 54.682,
+     "end": 54.722
+    },
+    {
+     "w": "can",
+     "start": 54.802,
+     "end": 54.882
+    },
+    {
+     "w": "turn",
+     "start": 54.962,
+     "end": 55.122
+    },
+    {
+     "w": "into",
+     "start": 55.242,
+     "end": 55.362
+    },
+    {
+     "w": "crystals.",
+     "start": 55.402,
+     "end": 56.162
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.396,
+   "end": 66.246,
+   "text": "The head spins about 3,400 times a minute. At the 1904 world's fair, the two inventors sold 68,655 boxes.",
+   "words": [
+    {
+     "w": "The",
+     "start": 56.396,
+     "end": 56.538
+    },
+    {
+     "w": "head",
+     "start": 56.658,
+     "end": 56.778
+    },
+    {
+     "w": "spins",
+     "start": 56.858,
+     "end": 57.098
+    },
+    {
+     "w": "about",
+     "start": 57.258,
+     "end": 57.418
+    },
+    {
+     "w": "3,400",
+     "start": 57.498,
+     "end": 57.658
+    },
+    {
+     "w": "times",
+     "start": 57.818,
+     "end": 59.258
+    },
+    {
+     "w": "a",
+     "start": 59.338,
+     "end": 59.418
+    },
+    {
+     "w": "minute.",
+     "start": 59.578,
+     "end": 59.978
+    },
+    {
+     "w": "At",
+     "start": 60.058,
+     "end": 60.138
+    },
+    {
+     "w": "the",
+     "start": 60.178,
+     "end": 60.218
+    },
+    {
+     "w": "1904",
+     "start": 60.298,
+     "end": 60.578
+    },
+    {
+     "w": "world's",
+     "start": 60.618,
+     "end": 61.418
+    },
+    {
+     "w": "fair,",
+     "start": 61.498,
+     "end": 61.978
+    },
+    {
+     "w": "the",
+     "start": 62.058,
+     "end": 62.138
+    },
+    {
+     "w": "two",
+     "start": 62.218,
+     "end": 62.298
+    },
+    {
+     "w": "inventors",
+     "start": 62.378,
+     "end": 62.858
+    },
+    {
+     "w": "sold",
+     "start": 63.018,
+     "end": 63.178
+    },
+    {
+     "w": "68,655",
+     "start": 63.258,
+     "end": 65.498
+    },
+    {
+     "w": "boxes.",
+     "start": 65.578,
+     "end": 66.378
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 66.596,
+   "end": 69.7,
+   "text": "And congrats, you just built cotton candy yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.596,
+     "end": 66.733
+    },
+    {
+     "w": "congrats,",
+     "start": 66.853,
+     "end": 67.693
+    },
+    {
+     "w": "you",
+     "start": 67.773,
+     "end": 67.853
+    },
+    {
+     "w": "just",
+     "start": 67.933,
+     "end": 68.093
+    },
+    {
+     "w": "built",
+     "start": 68.213,
+     "end": 68.333
+    },
+    {
+     "w": "cotton",
+     "start": 68.373,
+     "end": 68.653
+    },
+    {
+     "w": "candy",
+     "start": 68.733,
+     "end": 68.973
+    },
+    {
+     "w": "yourself.",
+     "start": 69.093,
+     "end": 69.853
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 70.05,
+   "end": 73.494,
+   "text": "And the dentist who helped invent it would still tell you to brush.",
+   "words": [
+    {
+     "w": "And",
+     "start": 70.05,
+     "end": 70.166
+    },
+    {
+     "w": "the",
+     "start": 70.206,
+     "end": 70.246
+    },
+    {
+     "w": "dentist",
+     "start": 70.326,
+     "end": 70.726
+    },
+    {
+     "w": "who",
+     "start": 70.806,
+     "end": 70.886
+    },
+    {
+     "w": "helped",
+     "start": 70.966,
+     "end": 71.126
+    },
+    {
+     "w": "invent",
+     "start": 71.206,
+     "end": 71.526
+    },
+    {
+     "w": "it",
+     "start": 71.606,
+     "end": 71.846
+    },
+    {
+     "w": "would",
+     "start": 71.966,
+     "end": 72.086
+    },
+    {
+     "w": "still",
+     "start": 72.166,
+     "end": 72.406
+    },
+    {
+     "w": "tell",
+     "start": 72.486,
+     "end": 72.646
+    },
+    {
+     "w": "you",
+     "start": 72.726,
+     "end": 72.806
+    },
+    {
+     "w": "to",
+     "start": 72.846,
+     "end": 72.886
+    },
+    {
+     "w": "brush.",
+     "start": 72.966,
+     "end": 73.606
+    }
+   ]
+  }
+ ]
+}
