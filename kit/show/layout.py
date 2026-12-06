@@ -745,6 +745,55 @@ def icon_scent(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_tube(c, x, y, s, col, a=1.0):
+    """A striped toothpaste tube, tilted, cap up: the sink (sm16, "No toothpaste")."""
+    c.save()
+    c.translate(x, y)
+    c.rotate(-32)
+    body = skia.Path()
+    body.moveTo(-0.24 * s, 0.50 * s)
+    body.lineTo(-0.24 * s, -0.10 * s)
+    body.cubicTo(-0.24 * s, -0.19 * s, -0.09 * s, -0.21 * s, -0.09 * s, -0.29 * s)
+    body.lineTo(0.09 * s, -0.29 * s)
+    body.cubicTo(0.09 * s, -0.21 * s, 0.24 * s, -0.19 * s, 0.24 * s, -0.10 * s)
+    body.lineTo(0.24 * s, 0.50 * s)
+    body.close()
+    c.drawPath(body, P(col, a))                                                                               # the tube
+    c.drawRRect(rr(-0.115 * s, -0.54 * s, 0.23 * s, 0.26 * s, 0.045 * s), P(col, a))                          # the cap
+    c.drawRRect(rr(-0.115 * s, -0.42 * s, 0.23 * s, 0.035 * s, 0.0), P(NAVY, 0.50 * a))                       # its ring
+    for dx in (-0.12, 0.0, 0.12):                                                                             # the stripes
+        c.drawLine(dx * s, -0.06 * s, dx * s, 0.34 * s, P(NAVY, 0.68 * a, stroke=0.05 * s, cap="butt"))
+    c.drawRRect(rr(-0.24 * s, 0.38 * s, 0.48 * s, 0.045 * s, 0.0), P(NAVY, 0.50 * a))                         # the crimp
+    c.drawRRect(rr(-0.24 * s, 0.455 * s, 0.48 * s, 0.045 * s, 0.0), P(NAVY, 0.50 * a))
+    c.restore()
+
+
+def icon_bubbles(c, x, y, s, col, a=1.0):
+    """Three soap bubbles with a glint each: shampoo and the shower (sm16, "No shampoo")."""
+    c.save()
+    c.translate(x, y)
+    for bx, by, r in ((-0.12, 0.10, 0.31), (0.29, -0.24, 0.20), (0.33, 0.33, 0.115)):
+        c.drawCircle(bx * s, by * s, r * s, P(col, 0.20 * a))                                                 # the film
+        c.drawCircle(bx * s, by * s, r * s, P(col, a, stroke=0.05 * s))                                       # the rim
+        c.drawCircle((bx - 0.40 * r) * s, (by - 0.40 * r) * s, 0.15 * r * s, P(col, a))                       # the glint
+    c.restore()
+
+
+def icon_scale(c, x, y, s, col, a=1.0):
+    """A bathroom scale seen from above, with its dial and two foot pads: the scale (sm16, "No scale")."""
+    c.save()
+    c.translate(x, y)
+    c.drawRRect(rr(-0.46 * s, -0.42 * s, 0.92 * s, 0.84 * s, 0.15 * s), P(col, a))                            # the plate
+    c.drawRRect(rr(-0.24 * s, -0.31 * s, 0.48 * s, 0.25 * s, 0.07 * s), P(NAVY, 0.78 * a))                    # the dial window
+    arc = skia.Path()
+    arc.addArc(skia.Rect.MakeXYWH(-0.15 * s, -0.255 * s, 0.30 * s, 0.30 * s), 190, 160)
+    c.drawPath(arc, P(col, 0.95 * a, stroke=0.028 * s))                                                       # the dial's arc
+    c.drawLine(0, -0.11 * s, 0.075 * s, -0.215 * s, P(col, a, stroke=0.032 * s))                              # the needle
+    for sx in (-1, 1):                                                                                        # two foot pads
+        c.drawRRect(rr((sx * 0.17 - 0.125) * s, 0.02 * s, 0.25 * s, 0.31 * s, 0.10 * s), P(NAVY, 0.50 * a))
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -950,7 +999,8 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "hand": icon_hand, "broom": icon_broom, "column": icon_column, "tower": icon_tower, "pot": icon_pot,
         "shield": icon_shield, "storm": icon_storm, "airbag": icon_airbag, "plane": icon_plane,
         "headphones": icon_headphones, "phone": icon_phone, "pin": icon_pin, "card": icon_card, "chute": icon_chute,
-        "ball": icon_ball, "wing": icon_wing, "bulb": icon_bulb, "eye": icon_eye, "scent": icon_scent}
+        "ball": icon_ball, "wing": icon_wing, "bulb": icon_bulb, "eye": icon_eye, "scent": icon_scent, "tube": icon_tube,
+        "bubbles": icon_bubbles, "scale": icon_scale}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 

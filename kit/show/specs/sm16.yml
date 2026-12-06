@@ -12,8 +12,8 @@ levels:
   - kit: toothpaste
     music: desert
     color: "#7CC4FF"
-    shot: 2.0
-    still: 2.5
+    shot: 3.2                         # the striped tube with the lens on the line where red meets white (lens on screen 2.5-8.5 s in English, 1.5-9.0 s in Arabic)
+    still: 3.7
     en: {world: "THE SINK", boss: "THE MIX", sub: "THICK PASTE  ·  WON'T SWIRL", unlocked: "THICK PASTE",
          stamp: "STRIPES", chips: [["0", "WALLS BETWEEN COLORS"], ["1", "CHAMBER IN THE TUBE"], ["1955", "STRIPED TUBE PATENT"]]}
     ar: {world: "المغسلة", boss: "الخلط", sub: "معجون سميك", unlocked: "المعجون السميك",
@@ -21,30 +21,30 @@ levels:
   - kit: shampoo
     music: oasis
     color: "#FFD08A"
-    shot: 2.0
-    still: 2.5
-    en: {world: "THE SHOWER", boss: "THE OIL", sub: "TWO ENDS  ·  LIFT IT OFF", unlocked: "TWO-ENDED MOLECULE",
-         stamp: "OILY HAIR", chips: [["1 hr", "OF WATER, OIL STAYS"], ["2", "ENDS ON EACH MOLECULE"], ["5", "HAIR ON THE ACID SCALE"]]}
-    ar: {world: "الدش", boss: "الدهن", sub: "جزيء بطرفين", unlocked: "الجزيء بطرفين",
-         stamp: "شعر دهني", chips: [["1 hr", "موية والدهن يبقى"], ["2", "طرفين لكل جزيء"], ["5", "حموضة الشعر"]]}
+    en: {shot: 5.1, still: 5.5,       # the glass with golden oil floating on blue water (on screen 5.0-6.0 s in English; the oil starts to drop in at 6.0 s)
+         world: "THE SHOWER", boss: "THE OIL", sub: "TWO ENDS  ·  LIFT IT OFF", unlocked: "TWO-ENDED MOLECULE",
+         stamp: "OIL ON WATER", chips: [["1 hr", "OF WATER, OIL STAYS"], ["2", "ENDS ON EACH MOLECULE"], ["5", "HAIR ON THE ACID SCALE"]]}
+    ar: {shot: 5.6, still: 6.0,       # the same glass, about 0.5 s later in Arabic (oil layer on screen 5.5-6.4 s)
+         world: "الدش", boss: "الدهن", sub: "جزيء بطرفين", unlocked: "الجزيء بطرفين",
+         stamp: "دهن وموية", chips: [["1 hr", "موية والدهن يبقى"], ["2", "طرفين لكل جزيء"], ["5", "حموضة الشعر"]]}
   - kit: bathscale
     music: arctic
     color: "#FF8F6B"
-    shot: 2.0
-    still: 2.5
+    shot: 3.6                         # the sneaker on the slab with the bars glowing red as they bend (same timing in both languages; the foot lands at about 3.3 s)
+    still: 4.0
     en: {world: "THE SCALE", boss: "THE BEND", sub: "A STRIP  ·  FEELS THE BEND", unlocked: "THE METAL STRIP",
-         stamp: "A NUMBER", chips: [["4", "METAL BARS BEND"], ["1", "CHIP READS THE SIGNAL"], ["1/12", "WEIGHT ON OLD SPRINGS"]]}
+         stamp: "BARS BEND", chips: [["4", "METAL BARS BEND"], ["1", "CHIP READS THE SIGNAL"], ["1/12", "WEIGHT ON OLD SPRINGS"]]}
     ar: {world: "الميزان", boss: "الانحناء", sub: "شريط معدن", unlocked: "الشريط المعدني",
-         stamp: "رقم", chips: [["4", "قطع معدن تنحني"], ["1", "شريحة تقرأ الإشارة"], ["1/12", "من وزنك على الزنبرك"]]}
+         stamp: "قطع تنحني", chips: [["4", "قطع معدن تنحني"], ["1", "شريحة تقرأ الإشارة"], ["1/12", "من وزنك على الزنبرك"]]}
   - kit: velcro
     music: ondol
     color: "#6FE0C0"
-    shot: 2.0
-    still: 2.5
+    shot: 2.7                         # the dog with burrs on its back and the big lens on a burr (same timing in both languages; lens big from 2.5 to 3.5 s)
+    still: 3.2
     en: {world: "THE DOOR", boss: "THE GRIP", sub: "HOOKS  ·  AND SOFT LOOPS", unlocked: "HOOKS AND LOOPS",
-         stamp: "A STRAP", chips: [["1955", "THE PATENT YEAR"], ["2", "STRIPS: HOOKS + LOOPS"], ["1", "ROW LETS GO AT A TIME"]]}
+         stamp: "A DOG", chips: [["1955", "THE PATENT YEAR"], ["2", "STRIPS: HOOKS + LOOPS"], ["1", "ROW LETS GO AT A TIME"]]}
     ar: {world: "الباب", boss: "المسكة", sub: "خطاطيف وحلقات", unlocked: "الخطاطيف والحلقات",
-         stamp: "شريط", chips: [["1955", "سنة براءة الاختراع"], ["2", "شريطين: خطاطيف وحلقات"], ["1", "صف يفتح كل مرة"]]}
+         stamp: "كلب", chips: [["1955", "سنة براءة الاختراع"], ["2", "شريطين: خطاطيف وحلقات"], ["1", "صف يفتح كل مرة"]]}
 en:
   chip: "SURVIVAL MODE  ·  YOU VS YOUR MORNING"
   ribbon: "YOU VS YOUR MORNING"
