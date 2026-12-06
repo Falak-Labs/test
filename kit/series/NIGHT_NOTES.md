@@ -5063,3 +5063,127 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   the video lands near the 78.5 s gate. (8) Never `git stash -u` while a check is running in the background: it removed the scene
   files from under a running sweep once. (9) Dispatch each kit's produce run as soon as its checks pass: the runs overlap and the
   whole job ends about 30 minutes after the last dispatch.
+
+## Dec 6 2026 (midday run, 11:23 PT): 160 the rust-fighting spray, 161 cotton candy, 162 the spam filter (STYLE v4, Saudi-dialect Arabic; post Tue Dec 8 PT morning)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 160-162 cannot go on Buffer
+  (the same wall as 131-159); nothing was dispatched to Buffer (no status, no metrics, no requeue, no post run) and the post files
+  went up with [skip ci]. How many builds went out today is not known (no Buffer reads).**
+- TODAY Sun Dec 6 PT (`TZ=America/Los_Angeles date`), TOMORROW Mon Dec 7 PT is full (154-159: the midday run of Dec 5 took 154-156,
+  the evening run 157-159), so 160-162 take TUESDAY Dec 8 PT's first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 8),
+  AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 8), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z
+  Dec 8; 9 h after 159's 15:30 PT Mon). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every
+  lane scanned across posts/*.yml (177 files, no clash within 20 minutes). The owner message says why the builds are not on Monday:
+  it was full. YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the evening run of Dec 6, builds 163-165; 162's line 10 promises 163, the first webcam): TUESDAY Dec 8 PT's last
+  three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 8 / 00:00Z / 02:30Z Dec 9), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z /
+  23:00Z Dec 8), AR TikTok 09:30 / 12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 8). Verified with `TZ=America/Los_Angeles date -d`
+  on Dec 6 (the evening run should verify them again).
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue (run again at 12:16 PT, same answer); nothing
+  requeued (no Buffer reads); claude/build-it-performance.md not changed (no reads, nothing new to compare).
+- LINEUP: 160-162 taken (pushed first, f6020de5). Nine entries ahead after this run (163-171: the first webcam, camera autofocus, the
+  Faraday cage, the green wave, sonar, the stiletto heel, the range hood, the UPS, the tuning fork): this run appended 169-171 from the
+  Higgsfield runner's entries FG, FI and FJ (each says: re-check with a search before you write). The evening run takes 163-165 and
+  will find six ahead, so IT must append at least three.
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`): EN 204 / 204 / 208 words (1,040 / 1,070 / 1,085 characters), AR 139 / 139 / 140
+  words (778 / 767 / 762); check_plain OK for all three. Facts, all from the LINEUP lines and their care notes:
+  160 the rust-fighting spray (a company set out to make a rust fighter for planes and rockets; rust needs water, so a liquid that
+  chases water away stops it; the mix was hard to get right and the fortieth try worked, and the name says it: water displacement,
+  fortieth try; a tin of liquid is awkward at home, so it went into a spray can and reached store shelves in 1958; the recipe is a
+  trade secret, yet a 2009 lab test of a can found light oils and mineral oil, the oil in baby oil; a thin oil spreads over the metal
+  and pushes the water aside; no brand, no maker, no inventor named (the pages disagree), no "Convair" / "Atlas" / "fish oil", no uses
+  list; tag: next time your plan fails, this spray needed forty tries); 161 cotton candy (a dentist helped invent it; sugar is hard
+  little crystals, like sand; a spinning head melts the sugar with heaters and flings it out through tiny holes; slowly cooled melted
+  sugar sets into crystals, so the threads fly into the open air and cool in a flash; the first machines shook themselves apart, a
+  spring base came in 1949; sugar pulls water out of humid air and the candy turns to goo, so factories seal it in plastic bags; the
+  head spins about 3,400 times a minute and at the 1904 world's fair the two inventors sold 68,655 boxes; the invention gets no year
+  because the pages differ; tag: the dentist would still tell you to brush); 162 the spam filter (the first filters were rules and
+  spammers beat each by changing one word; two piles of mail, good and junk, and a count of each word in each pile; one word alone
+  is blunt, blocking "click" would block good mail; it weighs many words at once and treats losing a good mail as worse than letting
+  junk through; spammers pad junk with random good words, so it looks only at the fifteen most telling ones; spammers change tricks,
+  like swapping letters for numbers, so it keeps learning and marking a mail as junk grows the junk pile; Paul Graham tried one on his
+  own mail and in one month only four of about 1,750 junk mails got through (the video says "years ago", the YouTube text says 2002);
+  no Google / Gmail, no crude example word, a made-up inbox; tag: your uncle's good morning pictures still get through).
+- Voices (ElevenLabs Miles / Mansour, voices.yml; one voice run per kit at 19:38Z, then two single-line Arabic re-voices; the voice
+  job's own tempo stayed 1.0 for all six): rustspray EN 71.13 s / AR 71.82, cottoncandy EN 73.49 / AR 70.97, spamfilter EN 71.87 /
+  AR 74.21 (final takes; the video is about 3 s longer than the voice). Two retakes, both Arabic, each by editing the line and running
+  voice.yml with force=true (only the changed line is voiced again): (1) spamfilter line 2 was told by 10.3 s, over the 10.0 s hook
+  rule, so "ويفلت" was dropped (now 9.6 s; run 47693514356, 67 characters); (2) cottoncandy line 8 said "sticky" before "pulls
+  water" while the English says the water first, so the anchors could not follow both languages; the Arabic line was reordered
+  (run 47694239844, 55 characters). Script characters sent: EN 3,195 (1,040 + 1,070 + 1,085), AR 2,307 (778 + 767 + 762) plus the
+  122 of the two retakes. No ElevenLabs usage figure was read this run (calls to ElevenLabs stay in Actions; the last reading on
+  record is 343,423 of 613,234 characters on Dec 5 at 19:44Z; the plan resets Dec 22).
+- Voice checks (Whisper small, sherpa-onnx; this container had neither skia nor sherpa-onnx, so `pip install --break-system-packages
+  skia-python uharfbuzz sherpa-onnx soundfile` and the Whisper small model from the k2-fsa release were done first): English
+  rustspray 4/205 word differences (fortieth / forty heard as 40th / 40), cottoncandy 0/206, spamfilter 2/209 ("mail" heard as
+  "male", fifteen as 15). Arabic: rustspray one weak line, line 12 (34 %: the narrator says "أربعين" and "ألف وتسعمية وثمانية وخمسين",
+  Whisper wrote 40 and 1958), cottoncandy none (worst 30 %, line 7, the year 1949 as digits), spamfilter none (worst 17 %, line 12, 1750
+  as digits). Digits against spelled numbers are not a voice fault.
+- Hook check with the real voices (tools/check_hook.py): all hook rules pass for all three kits in both languages. English hook 12 /
+  6 / 11 words spoken in 3.4 / 2.3 / 3.3 s (grade 3.8 / 6.4 / 3.7), first problem told by 9.1 / 8.4 / 9.5 s (limit 9.5); Arabic hook 8 /
+  7 / 8 words in 3.8 / 3.3 / 3.3 s, first problem by 9.1 / 8.5 / 9.6 s (limit 10.0). The open loops read together: line 2 asks "how
+  can a spray push water off metal", "how do you turn it into soft threads", "how can a filter learn what junk is" and line 11 answers
+  each.
+- Scenes (LOOK = 3, every set names its light; all three are `class X(Mix, EpisodeV2)` from kit/episodes/b3mix.py with STAT_XS, STAT_KEYS
+  and STAT_W set). Anchors all found in both languages, sweeps clean (EN 149 / 154 / 150 frames, AR 150 / 149 / 155, slowest frame
+  0.53-0.65 s), save/restore balanced (rustspray 297 / 300 frames, cottoncandy 307 / 297, spamfilter 300 / 310), covers inside the grid
+  crop; EN covers "RUST-FIGHTING SPRAY", "COTTON CANDY", "SPAM FILTER"; AR "بخاخ يحارب الصدأ", "غزل البنات", "فلتر الرسائل المزعجة":
+  - rustspray.py (855 lines; sets can, plate, tries, tin, safe, stat, tag; a made-up can, no brand, no faces): can = a can and a rocket
+    (hook), steel with water beads and rust (break1), cta, closer; plate = planes and rockets, a bead on steel and an oil film that
+    pushes it off (fix1), then the oil film sweeps three beads aside (reveal); tries = vials that failed (break2), a grid of forty tries
+    where the last one works (fix2); tin = a messy tin and a brush (break3), the can and then a shelf, English with a "1958" sign and
+    Arabic with the chip "أي أحد يستخدمه بسهولة" (fix3); safe = a locked safe (break4), a lab card with the two oils and a baby-oil
+    bottle (fix4); stat = forty tally marks and a shelf (cards "40" over TRIES TO GET THE MIX RIGHT and "1958" over ON STORE SHELVES);
+    tag = a failed plan and the number forty.
+  - cottoncandy.py (786 lines; sets cone, machine, crystals, shake, humid, stat, tag; a made-up machine, cone, tooth and bag, no brand,
+    no faces): cone = the candy and a tooth (hook), a sugar pile like sand (break1), cta, closer; machine = sugar, heaters, a spinning
+    head and flung threads in a cut-away dish (fix1), then the hot threads cool before crystals form (reveal); crystals = syrup that
+    cools slowly while crystals grow (break2), threads that fly through the air and cool in a flash (fix2); shake = a machine rattles
+    apart (break3), then stands on a spring base with a "1949" sign (fix3); humid = the candy sags in damp air (break4), a sealed bag
+    (fix4); stat = a spinner and boxes (cards "3,400" over SPINS A MINUTE and "68,655" over BOXES SOLD IN 1904; Arabic "3,400" over
+    "لفة في الدقيقة" and "70,000" over "علبة تقريبًا انباعت", since the Arabic voice says about seventy thousand); tag = a tooth and a brush.
+  - spamfilter.py (783 lines; sets inbox, piles, weigh, words, tricks, stat, tag; a made-up inbox, no brand, no faces): inbox = an
+    inbox with one junk mail flagged (hook), a "block FREE" rule stops FREE but FR33 slips past (break1), cta (a webcam stands on the
+    inbox), closer; piles = a good pile, a junk pile and a table of word counts (fix1), then a new mail whose words are weighed on a
+    balance (reveal); weigh = a good mail blocked because of the word "click" (break2), then a balance with junk-word chips against
+    one good mail (fix2); words = junk padded with 15 filler words (break3), the fifteen telling words light up (fix3); tricks =
+    letters swapped for numbers (break4), a mail is marked as junk by a finger and the junk pile grows (fix4); stat = a funnel and four
+    specks that get through (cards "4" over JUNK MAILS GOT THROUGH and "~1,750" over JUNK MAILS IN ONE MONTH); tag = a good-morning
+    picture slides through the filter into the inbox. Every example word, mail subject and table row is drawn in the viewer's
+    language (`tdraw` / `twidth` in spamfilter.py pick Poppins or Tajawal), only the letter-swap pairs (FREE to FR33) stay Latin.
+- Produce (produce.yml, one run per slug, langs en,ar; no concurrency group, so the three overlapped on the runner pool): 160 run 47696757255
+  (dispatched 20:17:58Z, done 20:48:17Z, collect commit d3442df7), 162 run 47697161888 (20:21:46Z, 20:49:51Z, 8d3a8799), 161 run 47697355931
+  (20:23:35Z, 20:58:40Z, 87d1450f): 28-35 minutes each, all three success. report.json of all six videos: ok true, issues [], 1080x1920 at 30
+  fps, LUFS -14.0, peaks -1.9 to -2.2 dB, cover true, 10.6-12.0 MB. Durations EN / AR: 160 74.23 / 74.93 s, 161 76.60 / 74.07 s, 162 74.97 /
+  77.30 s (gate 78.5 s; the 162 Arabic one has 1.2 s to spare). The mix check (Whisper on the final mix) found English word differences
+  160 5/205 (40th and 40 for fortieth and forty), 161 3/206 ("heaters" heard as "heater's", "flings" as "flames"), 162 5/209 ("mail" heard
+  as "male" and "man", fifteen as 15): mishears and digits; the voice-only check had passed. I looked at all six QA sheets and all six
+  covers, then cut frames at 58-68 s from every video: every stat card shows its number and its label in both languages (160 EN "40" then
+  "1958 ON STORE SHELVES", AR "40" and "1958"; 161 EN "3,400" then "68,655", AR "3,400" then "70,000"; 162 "4" then "~1,750" in both),
+  no empty box, no English left in an Arabic video, and at the swap into the closer the cards leave within about 0.4 s while a bottle or
+  confetti crosses them for 2-3 frames (the kit's normal swap). One cover note: cotton candy's English cover has the cone tip touching the
+  caption line (left as is; if it is redone, lift the cone about 30 px in make_cover).
+- Pages: the three produce commits (d3442df7 20:48Z, 8d3a8799 20:49Z, 87d1450f 20:58Z) each started a "pages build and deployment" run, but
+  other projects kept pushing (the Yallah posts bot at 20:58Z, the Higgsfield runner at 21:03:23Z and 21:04:34Z) and each push cancelled the
+  run in progress (cancelled runs are normal). Run 47701585092 on 08260b3a, a later commit with all three produce commits inside it, started
+  21:04:38Z and finished success at 21:12:54Z (8 min 16 s with no push in between). Only then were the posts pushed.
+- Posts: b4655c4c at 21:15Z (13:15 PT), [skip ci], pushed after `git pull --rebase` said up to date: posts/ep160-rustspray.yml,
+  ep161-cottoncandy.yml, ep162-spamfilter.yml. date 2026-12-08, `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`, `studio: 1`;
+  every at: re-read with `TZ=America/Los_Angeles date -d` (EN Tue 06:00 / 08:30 / 11:00 PST, AR Instagram 00:00 / 03:00 / 06:00 PST, AR
+  TikTok 00:30 / 03:30 / 06:30 PST); post.py caption_for + check_post: 18 of 18 captions pass (hashtag count, length, title); lane scan
+  across all 177 posts/*.yml: no two posts within 20 minutes in the English, Arabic Instagram or Arabic TikTok lane. No Buffer run was
+  started, so no state/ep160-162.json exists.
+- Lessons of this run: (1) A scene's helper that draws text must handle both scripts: the first Arabic render of spamfilter still
+  showed English mail subjects, word chips and table rows, because `word_chip` and `mail_card` called `text()` with Poppins. Route
+  every string through one helper that picks the Arabic font and right-aligns Arabic (`tdraw`, `twidth`, spamfilter.py). (2) Size
+  anything symmetric with a beam or a row (a balance, a table) against the screen edge, not the middle: a balance of size 1.2 put its
+  right pan and its Arabic label 30 px from the edge; 1.05 fits. (3) When the Arabic words of a beat come in another order than the
+  English ones (cottoncandy line 8), reorder the Arabic LINE and re-voice that one line (voice.yml force=true re-voices only changed
+  lines) instead of clamping the anchors with `max()`. (4) `finger()` always sends its arm to the right, so keep that side of the
+  frame free (the junk pile sits on the right, the button on the left, the finger at the button's right end). (5) Start `checks.sh`
+  for a kit the moment its scene stops changing: on two CPUs a sweep is about 70 s but `save_check` is about 4-5 minutes per
+  language, so two kits in parallel take about 20 minutes for the full set. (6) Commit and dispatch the first kit's produce run as
+  soon as its checks pass: the runs overlap (three renders of about 30 minutes each, dispatched 20:17Z, 20:21Z and 20:23Z). (7) Other projects' pushes cancel the Pages run in progress: from
+  the last produce commit (20:58Z) to a successful run (21:12:54Z) took 14 minutes with two cancellations; `git pull` while waiting, never push,
+  and read `git fetch` plus the run list before every wait.
