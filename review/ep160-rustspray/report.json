@@ -1,0 +1,236 @@
+{
+ "slug": "ep160-rustspray",
+ "kit": "rustspray",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The spray in your garage was first made to protect a rocket.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But water on steel means rust. So how can a spray push water off metal?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a company set out to make a rust fighter for planes and rockets. Rust needs water, so a liquid that chases water away stops it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a mix that pushes water off steel is hard to get right.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the team kept testing until the fortieth try worked.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a tin of liquid is awkward to use at home.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So they put it in a spray can, and in 1958 it reached store shelves.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the recipe is a trade secret, so nobody outside the company knows what is inside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So in 2009 a lab tested a can. It found light oils and mineral oil, the oil in baby oil.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building cotton candy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A thin oil spreads over the metal and pushes the water aside. The name says it: water displacement, fortieth try.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It took forty tries to get the mix right, and it reached store shelves in 1958.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a rust-fighting spray yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And next time your plan fails, remember this spray needed forty tries.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.23,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/205",
+   "mix_lines_off": [
+    "L 5 1 diff  | So the team kept testing until the 40th try worked.",
+    "L 9 1 diff  | So in 2009, a lab tested a can. It found light oils and mineral oil, the oil and baby oil.",
+    "L11 1 diff  | A thin oil spreads over the metal and pushes the water aside. The name says it. Water displacement. 40th try.",
+    "L12 1 diff  | It took 40 tries to get the mix right, and it reached store shelves in 1958.",
+    "L14 1 diff  | And next time your plan fails, remember this spray needed 40 tries."
+   ],
+   "size_mb": 10.8,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "بخاخ الكراج انصنع أول شي عشان يحمي صاروخ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الموية على الحديد معناها صدأ. كيف بخاخ يطرد الموية عن المعدن؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فقررت شركة تسوي سائل يحارب الصدأ في الطيارات والصواريخ. وبدون موية ما يجي صدأ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس خلطة تطرد الموية عن الحديد صعب تضبطها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فظلوا يجربون لحد ما نجحت المحاولة الأربعين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس السائل في علبة صفيح صعب استخدامه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فحطوه في بخاخ، عشان أي أحد يستخدمه بسهولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الوصفة سر تجاري، وما أحد برا الشركة يعرف وش فيها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فسنة ألفين وتسعة فحص مختبر علبة، ولقى زيوت خفيفة وزيت معدني، نفس زيت الأطفال.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني غزل البنات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "زيت رفيع ينتشر على المعدن ويزيح الموية. واسمه يقول الشغلة: إزاحة الموية، المحاولة الأربعين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أربعين محاولة عشان تضبط الخلطة، وسنة ألف وتسعمية وثمانية وخمسين وصلت الرفوف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت بخاخ يحارب الصدأ بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ولو فشلت خطتك، تذكّر إن هذا البخاخ احتاج أربعين محاولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.93,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.6,
+   "cover": true
+  }
+ }
+}
