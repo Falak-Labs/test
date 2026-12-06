@@ -163,3 +163,5 @@ episodes:
   - {slug: ep158-differential, kit: differential, look: 2}
   - {slug: ep159-aerogel, kit: aerogel, look: 2}
   - {slug: ep160-rustspray, kit: rustspray, look: 2}
+  - {slug: ep161-cottoncandy, kit: cottoncandy, look: 2}
+  - {slug: ep162-spamfilter, kit: spamfilter, look: 2}
