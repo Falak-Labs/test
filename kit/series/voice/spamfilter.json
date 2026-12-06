@@ -1,0 +1,1163 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.866,
+ "words": 208,
+ "words_per_sec": 2.89,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.317,
+   "text": "Your email can spot junk mail it has never seen before.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.235
+    },
+    {
+     "w": "email",
+     "start": 0.315,
+     "end": 0.635
+    },
+    {
+     "w": "can",
+     "start": 0.715,
+     "end": 0.795
+    },
+    {
+     "w": "spot",
+     "start": 0.875,
+     "end": 1.115
+    },
+    {
+     "w": "junk",
+     "start": 1.275,
+     "end": 1.515
+    },
+    {
+     "w": "mail",
+     "start": 1.635,
+     "end": 1.755
+    },
+    {
+     "w": "it",
+     "start": 1.835,
+     "end": 1.915
+    },
+    {
+     "w": "has",
+     "start": 2.035,
+     "end": 2.155
+    },
+    {
+     "w": "never",
+     "start": 2.235,
+     "end": 2.475
+    },
+    {
+     "w": "seen",
+     "start": 2.555,
+     "end": 2.715
+    },
+    {
+     "w": "before.",
+     "start": 2.795,
+     "end": 3.515
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.667,
+   "end": 9.498,
+   "text": "But spammers beat any rule by changing one word. So how can a filter learn what junk is?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.667,
+     "end": 3.808
+    },
+    {
+     "w": "spammers",
+     "start": 3.888,
+     "end": 4.368
+    },
+    {
+     "w": "beat",
+     "start": 4.528,
+     "end": 4.688
+    },
+    {
+     "w": "any",
+     "start": 4.808,
+     "end": 4.928
+    },
+    {
+     "w": "rule",
+     "start": 5.008,
+     "end": 5.248
+    },
+    {
+     "w": "by",
+     "start": 5.328,
+     "end": 5.488
+    },
+    {
+     "w": "changing",
+     "start": 5.728,
+     "end": 5.968
+    },
+    {
+     "w": "one",
+     "start": 6.048,
+     "end": 6.208
+    },
+    {
+     "w": "word.",
+     "start": 6.288,
+     "end": 6.908
+    },
+    {
+     "w": "So",
+     "start": 7.068,
+     "end": 7.228
+    },
+    {
+     "w": "how",
+     "start": 7.308,
+     "end": 7.468
+    },
+    {
+     "w": "can",
+     "start": 7.548,
+     "end": 7.628
+    },
+    {
+     "w": "a",
+     "start": 7.668,
+     "end": 7.708
+    },
+    {
+     "w": "filter",
+     "start": 7.788,
+     "end": 8.108
+    },
+    {
+     "w": "learn",
+     "start": 8.188,
+     "end": 8.508
+    },
+    {
+     "w": "what",
+     "start": 8.628,
+     "end": 8.748
+    },
+    {
+     "w": "junk",
+     "start": 8.828,
+     "end": 9.068
+    },
+    {
+     "w": "is?",
+     "start": 9.148,
+     "end": 9.628
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.848,
+   "end": 16.181,
+   "text": "So you give it two piles of mail, good and junk. It counts how often each word shows up in each pile.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.848,
+     "end": 10.008
+    },
+    {
+     "w": "you",
+     "start": 10.048,
+     "end": 10.088
+    },
+    {
+     "w": "give",
+     "start": 10.168,
+     "end": 10.248
+    },
+    {
+     "w": "it",
+     "start": 10.328,
+     "end": 10.408
+    },
+    {
+     "w": "two",
+     "start": 10.488,
+     "end": 10.648
+    },
+    {
+     "w": "piles",
+     "start": 10.728,
+     "end": 11.048
+    },
+    {
+     "w": "of",
+     "start": 11.088,
+     "end": 11.128
+    },
+    {
+     "w": "mail,",
+     "start": 11.208,
+     "end": 11.768
+    },
+    {
+     "w": "good",
+     "start": 11.848,
+     "end": 12.168
+    },
+    {
+     "w": "and",
+     "start": 12.328,
+     "end": 12.488
+    },
+    {
+     "w": "junk.",
+     "start": 12.568,
+     "end": 13.038
+    },
+    {
+     "w": "It",
+     "start": 13.178,
+     "end": 13.258
+    },
+    {
+     "w": "counts",
+     "start": 13.418,
+     "end": 13.578
+    },
+    {
+     "w": "how",
+     "start": 13.698,
+     "end": 13.818
+    },
+    {
+     "w": "often",
+     "start": 14.018,
+     "end": 14.218
+    },
+    {
+     "w": "each",
+     "start": 14.298,
+     "end": 14.458
+    },
+    {
+     "w": "word",
+     "start": 14.538,
+     "end": 14.778
+    },
+    {
+     "w": "shows",
+     "start": 14.858,
+     "end": 15.098
+    },
+    {
+     "w": "up",
+     "start": 15.178,
+     "end": 15.258
+    },
+    {
+     "w": "in",
+     "start": 15.338,
+     "end": 15.418
+    },
+    {
+     "w": "each",
+     "start": 15.498,
+     "end": 15.658
+    },
+    {
+     "w": "pile.",
+     "start": 15.738,
+     "end": 16.298
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.531,
+   "end": 22.165,
+   "text": "But one word alone is blunt. A filter that blocks the word click would also block good mail.",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.531,
+     "end": 16.759
+    },
+    {
+     "w": "one",
+     "start": 16.839,
+     "end": 16.999
+    },
+    {
+     "w": "word",
+     "start": 17.079,
+     "end": 17.239
+    },
+    {
+     "w": "alone",
+     "start": 17.479,
+     "end": 17.719
+    },
+    {
+     "w": "is",
+     "start": 17.799,
+     "end": 17.959
+    },
+    {
+     "w": "blunt.",
+     "start": 18.039,
+     "end": 18.551
+    },
+    {
+     "w": "A",
+     "start": 18.699,
+     "end": 18.779
+    },
+    {
+     "w": "filter",
+     "start": 18.939,
+     "end": 19.099
+    },
+    {
+     "w": "that",
+     "start": 19.179,
+     "end": 19.259
+    },
+    {
+     "w": "blocks",
+     "start": 19.339,
+     "end": 19.659
+    },
+    {
+     "w": "the",
+     "start": 19.699,
+     "end": 19.739
+    },
+    {
+     "w": "word",
+     "start": 19.859,
+     "end": 19.979
+    },
+    {
+     "w": "click",
+     "start": 20.059,
+     "end": 20.539
+    },
+    {
+     "w": "would",
+     "start": 20.619,
+     "end": 20.859
+    },
+    {
+     "w": "also",
+     "start": 20.939,
+     "end": 21.179
+    },
+    {
+     "w": "block",
+     "start": 21.259,
+     "end": 21.499
+    },
+    {
+     "w": "good",
+     "start": 21.579,
+     "end": 21.739
+    },
+    {
+     "w": "mail.",
+     "start": 21.819,
+     "end": 22.299
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 22.515,
+   "end": 28.034,
+   "text": "So it weighs many words at once, and treats losing a good mail as worse than letting junk through.",
+   "words": [
+    {
+     "w": "So",
+     "start": 22.515,
+     "end": 22.675
+    },
+    {
+     "w": "it",
+     "start": 22.715,
+     "end": 22.755
+    },
+    {
+     "w": "weighs",
+     "start": 22.835,
+     "end": 23.155
+    },
+    {
+     "w": "many",
+     "start": 23.235,
+     "end": 23.475
+    },
+    {
+     "w": "words",
+     "start": 23.555,
+     "end": 23.795
+    },
+    {
+     "w": "at",
+     "start": 23.875,
+     "end": 23.955
+    },
+    {
+     "w": "once,",
+     "start": 24.035,
+     "end": 24.595
+    },
+    {
+     "w": "and",
+     "start": 24.675,
+     "end": 24.755
+    },
+    {
+     "w": "treats",
+     "start": 24.835,
+     "end": 25.035
+    },
+    {
+     "w": "losing",
+     "start": 25.075,
+     "end": 25.395
+    },
+    {
+     "w": "a",
+     "start": 25.435,
+     "end": 25.475
+    },
+    {
+     "w": "good",
+     "start": 25.635,
+     "end": 25.795
+    },
+    {
+     "w": "mail",
+     "start": 25.875,
+     "end": 26.195
+    },
+    {
+     "w": "as",
+     "start": 26.315,
+     "end": 26.435
+    },
+    {
+     "w": "worse",
+     "start": 26.515,
+     "end": 26.835
+    },
+    {
+     "w": "than",
+     "start": 26.915,
+     "end": 26.995
+    },
+    {
+     "w": "letting",
+     "start": 27.075,
+     "end": 27.235
+    },
+    {
+     "w": "junk",
+     "start": 27.395,
+     "end": 27.555
+    },
+    {
+     "w": "through.",
+     "start": 27.635,
+     "end": 28.195
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 28.384,
+   "end": 31.549,
+   "text": "But spammers pad their junk with random good words.",
+   "words": [
+    {
+     "w": "But",
+     "start": 28.384,
+     "end": 28.496
+    },
+    {
+     "w": "spammers",
+     "start": 28.576,
+     "end": 29.056
+    },
+    {
+     "w": "pad",
+     "start": 29.136,
+     "end": 29.456
+    },
+    {
+     "w": "their",
+     "start": 29.536,
+     "end": 29.616
+    },
+    {
+     "w": "junk",
+     "start": 29.696,
+     "end": 29.936
+    },
+    {
+     "w": "with",
+     "start": 30.016,
+     "end": 30.176
+    },
+    {
+     "w": "random",
+     "start": 30.256,
+     "end": 30.656
+    },
+    {
+     "w": "good",
+     "start": 30.736,
+     "end": 30.896
+    },
+    {
+     "w": "words.",
+     "start": 30.976,
+     "end": 31.696
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.899,
+   "end": 36.525,
+   "text": "So it ignores the filler and looks only at the fifteen most telling words.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.899,
+     "end": 32.059
+    },
+    {
+     "w": "it",
+     "start": 32.219,
+     "end": 32.299
+    },
+    {
+     "w": "ignores",
+     "start": 32.419,
+     "end": 32.779
+    },
+    {
+     "w": "the",
+     "start": 32.819,
+     "end": 32.859
+    },
+    {
+     "w": "filler",
+     "start": 32.939,
+     "end": 33.419
+    },
+    {
+     "w": "and",
+     "start": 33.499,
+     "end": 33.579
+    },
+    {
+     "w": "looks",
+     "start": 33.739,
+     "end": 33.899
+    },
+    {
+     "w": "only",
+     "start": 33.979,
+     "end": 34.219
+    },
+    {
+     "w": "at",
+     "start": 34.299,
+     "end": 34.379
+    },
+    {
+     "w": "the",
+     "start": 34.459,
+     "end": 34.539
+    },
+    {
+     "w": "fifteen",
+     "start": 34.619,
+     "end": 35.099
+    },
+    {
+     "w": "most",
+     "start": 35.179,
+     "end": 35.499
+    },
+    {
+     "w": "telling",
+     "start": 35.539,
+     "end": 35.899
+    },
+    {
+     "w": "words.",
+     "start": 36.139,
+     "end": 36.619
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.875,
+   "end": 40.962,
+   "text": "But spammers keep changing tricks, like swapping letters for numbers.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.875,
+     "end": 37.014
+    },
+    {
+     "w": "spammers",
+     "start": 37.094,
+     "end": 37.494
+    },
+    {
+     "w": "keep",
+     "start": 37.574,
+     "end": 37.734
+    },
+    {
+     "w": "changing",
+     "start": 37.814,
+     "end": 38.214
+    },
+    {
+     "w": "tricks,",
+     "start": 38.294,
+     "end": 38.934
+    },
+    {
+     "w": "like",
+     "start": 39.054,
+     "end": 39.174
+    },
+    {
+     "w": "swapping",
+     "start": 39.254,
+     "end": 39.654
+    },
+    {
+     "w": "letters",
+     "start": 39.734,
+     "end": 40.134
+    },
+    {
+     "w": "for",
+     "start": 40.214,
+     "end": 40.294
+    },
+    {
+     "w": "numbers.",
+     "start": 40.374,
+     "end": 41.094
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.312,
+   "end": 46.122,
+   "text": "So it keeps learning. When you mark a mail as junk, its junk pile grows.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.312,
+     "end": 41.552
+    },
+    {
+     "w": "it",
+     "start": 41.712,
+     "end": 41.872
+    },
+    {
+     "w": "keeps",
+     "start": 41.952,
+     "end": 42.192
+    },
+    {
+     "w": "learning.",
+     "start": 42.352,
+     "end": 42.882
+    },
+    {
+     "w": "When",
+     "start": 43.012,
+     "end": 43.092
+    },
+    {
+     "w": "you",
+     "start": 43.172,
+     "end": 43.252
+    },
+    {
+     "w": "mark",
+     "start": 43.332,
+     "end": 43.412
+    },
+    {
+     "w": "a",
+     "start": 43.492,
+     "end": 43.532
+    },
+    {
+     "w": "mail",
+     "start": 43.572,
+     "end": 43.812
+    },
+    {
+     "w": "as",
+     "start": 43.852,
+     "end": 43.892
+    },
+    {
+     "w": "junk,",
+     "start": 44.052,
+     "end": 44.612
+    },
+    {
+     "w": "its",
+     "start": 44.732,
+     "end": 44.852
+    },
+    {
+     "w": "junk",
+     "start": 44.932,
+     "end": 45.092
+    },
+    {
+     "w": "pile",
+     "start": 45.172,
+     "end": 45.412
+    },
+    {
+     "w": "grows.",
+     "start": 45.492,
+     "end": 46.292
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.472,
+   "end": 50.145,
+   "text": "Follow along, because next we are building the first webcam.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.472,
+     "end": 46.744
+    },
+    {
+     "w": "along,",
+     "start": 46.984,
+     "end": 47.384
+    },
+    {
+     "w": "because",
+     "start": 47.544,
+     "end": 47.704
+    },
+    {
+     "w": "next",
+     "start": 47.784,
+     "end": 48.184
+    },
+    {
+     "w": "we",
+     "start": 48.344,
+     "end": 48.424
+    },
+    {
+     "w": "are",
+     "start": 48.504,
+     "end": 48.584
+    },
+    {
+     "w": "building",
+     "start": 48.744,
+     "end": 48.904
+    },
+    {
+     "w": "the",
+     "start": 48.984,
+     "end": 49.144
+    },
+    {
+     "w": "first",
+     "start": 49.224,
+     "end": 49.464
+    },
+    {
+     "w": "webcam.",
+     "start": 49.544,
+     "end": 50.264
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.495,
+   "end": 56.466,
+   "text": "It counts which words show up in junk and in good mail, then weighs the most telling ones in a new mail.",
+   "words": [
+    {
+     "w": "It",
+     "start": 50.495,
+     "end": 50.655
+    },
+    {
+     "w": "counts",
+     "start": 50.815,
+     "end": 50.975
+    },
+    {
+     "w": "which",
+     "start": 51.055,
+     "end": 51.215
+    },
+    {
+     "w": "words",
+     "start": 51.295,
+     "end": 51.615
+    },
+    {
+     "w": "show",
+     "start": 51.695,
+     "end": 51.775
+    },
+    {
+     "w": "up",
+     "start": 51.855,
+     "end": 51.935
+    },
+    {
+     "w": "in",
+     "start": 52.015,
+     "end": 52.095
+    },
+    {
+     "w": "junk",
+     "start": 52.175,
+     "end": 52.575
+    },
+    {
+     "w": "and",
+     "start": 52.655,
+     "end": 52.895
+    },
+    {
+     "w": "in",
+     "start": 52.975,
+     "end": 53.055
+    },
+    {
+     "w": "good",
+     "start": 53.135,
+     "end": 53.295
+    },
+    {
+     "w": "mail,",
+     "start": 53.375,
+     "end": 53.935
+    },
+    {
+     "w": "then",
+     "start": 54.055,
+     "end": 54.175
+    },
+    {
+     "w": "weighs",
+     "start": 54.255,
+     "end": 54.495
+    },
+    {
+     "w": "the",
+     "start": 54.535,
+     "end": 54.575
+    },
+    {
+     "w": "most",
+     "start": 54.655,
+     "end": 54.895
+    },
+    {
+     "w": "telling",
+     "start": 54.935,
+     "end": 55.215
+    },
+    {
+     "w": "ones",
+     "start": 55.295,
+     "end": 55.615
+    },
+    {
+     "w": "in",
+     "start": 55.655,
+     "end": 55.695
+    },
+    {
+     "w": "a",
+     "start": 55.775,
+     "end": 55.855
+    },
+    {
+     "w": "new",
+     "start": 55.935,
+     "end": 56.015
+    },
+    {
+     "w": "mail.",
+     "start": 56.095,
+     "end": 56.575
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.816,
+   "end": 65.31,
+   "text": "Years ago, Paul Graham tried one on his own mail. In one month, only four of about 1,750 junk mails got through.",
+   "words": [
+    {
+     "w": "Years",
+     "start": 56.816,
+     "end": 57.056
+    },
+    {
+     "w": "ago,",
+     "start": 57.216,
+     "end": 57.616
+    },
+    {
+     "w": "Paul",
+     "start": 57.696,
+     "end": 57.856
+    },
+    {
+     "w": "Graham",
+     "start": 57.936,
+     "end": 58.256
+    },
+    {
+     "w": "tried",
+     "start": 58.336,
+     "end": 58.576
+    },
+    {
+     "w": "one",
+     "start": 58.656,
+     "end": 58.736
+    },
+    {
+     "w": "on",
+     "start": 58.816,
+     "end": 58.896
+    },
+    {
+     "w": "his",
+     "start": 58.976,
+     "end": 59.056
+    },
+    {
+     "w": "own",
+     "start": 59.136,
+     "end": 59.296
+    },
+    {
+     "w": "mail.",
+     "start": 59.456,
+     "end": 59.866
+    },
+    {
+     "w": "In",
+     "start": 59.986,
+     "end": 60.106
+    },
+    {
+     "w": "one",
+     "start": 60.186,
+     "end": 60.266
+    },
+    {
+     "w": "month,",
+     "start": 60.346,
+     "end": 60.826
+    },
+    {
+     "w": "only",
+     "start": 60.906,
+     "end": 61.226
+    },
+    {
+     "w": "four",
+     "start": 61.306,
+     "end": 61.626
+    },
+    {
+     "w": "of",
+     "start": 61.706,
+     "end": 61.786
+    },
+    {
+     "w": "about",
+     "start": 61.946,
+     "end": 62.106
+    },
+    {
+     "w": "1,750",
+     "start": 62.186,
+     "end": 63.866
+    },
+    {
+     "w": "junk",
+     "start": 64.026,
+     "end": 64.186
+    },
+    {
+     "w": "mails",
+     "start": 64.266,
+     "end": 64.586
+    },
+    {
+     "w": "got",
+     "start": 64.666,
+     "end": 64.826
+    },
+    {
+     "w": "through.",
+     "start": 64.906,
+     "end": 65.466
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.66,
+   "end": 68.802,
+   "text": "And congrats, you just built a spam filter yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.66,
+     "end": 65.82
+    },
+    {
+     "w": "congrats,",
+     "start": 65.9,
+     "end": 66.7
+    },
+    {
+     "w": "you",
+     "start": 66.78,
+     "end": 66.94
+    },
+    {
+     "w": "just",
+     "start": 67.02,
+     "end": 67.1
+    },
+    {
+     "w": "built",
+     "start": 67.18,
+     "end": 67.34
+    },
+    {
+     "w": "a",
+     "start": 67.38,
+     "end": 67.42
+    },
+    {
+     "w": "spam",
+     "start": 67.58,
+     "end": 67.74
+    },
+    {
+     "w": "filter",
+     "start": 67.82,
+     "end": 68.06
+    },
+    {
+     "w": "yourself.",
+     "start": 68.14,
+     "end": 68.94
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.152,
+   "end": 71.866,
+   "text": "And your uncle's good morning pictures still get through.",
+   "words": [
+    {
+     "w": "And",
+     "start": 69.152,
+     "end": 69.284
+    },
+    {
+     "w": "your",
+     "start": 69.364,
+     "end": 69.444
+    },
+    {
+     "w": "uncle's",
+     "start": 69.524,
+     "end": 69.764
+    },
+    {
+     "w": "good",
+     "start": 69.844,
+     "end": 70.004
+    },
+    {
+     "w": "morning",
+     "start": 70.084,
+     "end": 70.324
+    },
+    {
+     "w": "pictures",
+     "start": 70.404,
+     "end": 70.804
+    },
+    {
+     "w": "still",
+     "start": 70.964,
+     "end": 71.124
+    },
+    {
+     "w": "get",
+     "start": 71.204,
+     "end": 71.364
+    },
+    {
+     "w": "through.",
+     "start": 71.564,
+     "end": 72.004
+    }
+   ]
+  }
+ ]
+}
