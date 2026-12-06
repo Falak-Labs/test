@@ -1,0 +1,40 @@
+episode: 158
+date: 2026-12-07
+video:
+  en: media/ep158-differential-en.mp4
+  ar: media/ep158-differential-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-08T00:00:00Z"    # 16:00 PT Mon Dec 7, after 157 (13:30 PT; 157's line 10 promises this one)
+  title: "Why Does One Car Wheel Spin Faster in a Turn? 🚗"
+  text: |
+    One of your car's wheels spins faster every time you turn. 🚗
+    One engine turns both wheels, so small gears sit between them: the outer wheel rolls farther, and the gears let it spin faster. But the push goes to the easiest wheel, so on ice one wheel spins and takes it all. A limited slip links the wheels with clutch plates, off-road cars can lock them to split the push fifty-fifty, and new cars use sensors that brake the spinning wheel. In a quarter turn, the outer wheel rolls over two meters farther, as tall as a door.
+    Tag the laziest one in your group project 👇
+  next: "frozen smoke 🌫️"
+  seo: "Why does one car wheel spin faster in a turn? One engine turns both wheels, so how can one spin faster? Small gears sit between them, a part called the differential. The outer wheel rolls farther in a turn, so the gears let it spin faster. But the push goes to the easiest wheel, so on ice one wheel spins and takes it all. A limited slip fixes that: clutch plates link the wheels, so the grippy one still gets pushed. A wheel lifted into the air spins freely and the car stays stuck, so off-road cars use a locking differential that splits the push fifty-fifty. Locked wheels cannot differ, so on a road a tire would drag in every turn, which is why new cars use sensors that brake the spinning wheel and move the push to the grippy one. In a quarter turn, the outer wheel rolls over two meters farther, as tall as a door. A simple differential is a group project: the laziest wheel gets all the effort. Congrats, you just built a car differential."
+  tags:
+    tiktok: "#differential #cars #mechanics #howitworks #learnontiktok"
+    instagram: "#differential #cars #mechanics #howitworks #engineering"
+    youtube: "#differential #cars #howitworks"
+ar:
+  at:
+    default: "2026-12-07T20:00:00Z"    # Instagram 12:00 PT Mon Dec 7 = 23:00 Riyadh, 3 h after 157's (on hold, see above)
+    tiktok: "2026-12-07T20:30:00Z"     # 12:30 PT: 3 h after 157's Arabic TikTok (09:30 PT) (on hold, see above)
+  title: "ليش عجلة السيارة تلف أسرع وقت الدوران؟ 🚗"
+  text: |
+    عجلة من سيارتك تلف أسرع من الثانية كل ما تلف! 🚗
+    المحرك واحد يدوّر العجلتين، فيحطون بينهم تروس صغيرة: العجلة اللي برا تمشي أكثر، والتروس تسرّعها. بس الدفع يروح للعجلة الأسهل، وعلى الجليد عجلة تاخذ كل الدفع. فيضيفون قفل جزئي بصفايح تربط العجلتين، وسيارات الطرق الوعرة تستخدم قفل كامل يقسم الدفع نص ونص، والجديدة تستخدم حساسات تفرمل العجلة الفاضية. وفي ربع لفة، العجلة اللي برا تقطع أكثر من مترين زيادة، طول باب.
+    منشن الكسلان في شغل المجموعة 👇
+  next: "الدخان المتجمد 🌫️"
+  seo: "لماذا تدور عجلة السيارة أسرع من الأخرى عند الانعطاف؟ محرك واحد يدير العجلتين، فكيف تدور إحداهما أسرع؟ توضع بينهما تروس صغيرة، وهذا هو الدفرنس. والعجلة الخارجية تقطع مسافة أكبر في المنعطف، فتسرّعها التروس. لكن الدفع يذهب إلى العجلة الأسهل، ففي الجليد تدور عجلة واحدة وتأخذ كل الدفع. فيضيف المصنّعون قفلًا جزئيًا تربط فيه صفائح العجلتين، فتأخذ العجلة الممسكة بالأرض دفعًا أيضًا. والعجلة المرفوعة في الهواء تدور بلا حمل وتبقى السيارة عالقة، لذلك تستخدم سيارات الطرق الوعرة قفلًا كاملًا يقسم الدفع نصفين. لكن العجلات المقفولة لا تختلف، فعلى الشارع يحتك إطار في كل منعطف، ولذلك تستخدم السيارات الجديدة حساسات تفرمل العجلة التي تدور في الفراغ فينتقل الدفع إلى العجلة الممسكة. وفي ربع دورة تقطع العجلة الخارجية أكثر من مترين زيادة، بطول باب. مبروك، صنعت دفرنس السيارة."
+  tags:
+    tiktok: "#الدفرنس #سيارات #ميكانيكا #علوم #معلومات"
+    instagram: "#الدفرنس #سيارات #ميكانيكا #علوم #معلومات"
+    youtube: "#الدفرنس #سيارات #علوم"

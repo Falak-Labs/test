@@ -1,0 +1,40 @@
+episode: 157
+date: 2026-12-07
+video:
+  en: media/ep157-studfinder-en.mp4
+  ar: media/ep157-studfinder-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-07T21:30:00Z"    # 13:30 PT Mon Dec 7, after 156 (11:00 PT; 156's line 10 promises this one)
+  title: "How Does a Stud Finder Find Wood Inside a Wall? 🧱"
+  text: |
+    A small box can find the wood hiding inside your wall. 🧱
+    Wall boards are nailed to wooden studs. The first boxes used a magnet, but a magnet only finds the nails, so it cannot show where the wood ends. The next ones make a tiny electric field, and wood changes it more than air does, so the box feels the edges of the stud. Start on a spot with no wood, press the button, slide along, and mark where it beeps. Studs usually sit sixteen or twenty-four inches apart.
+    Tag the friend whose shelf hangs crooked 👇
+  next: "a car differential 🚗"
+  seo: "How does a stud finder find wood inside a wall? A small box can find the wood hiding behind the wall. Wall boards are nailed to wooden studs. The first boxes used a magnet, which finds only the nails, and a nail can sit anywhere along a stud, so a magnet cannot show where the wood ends. The next boxes make a tiny electric field. Wood changes that field more than air does, so the box feels the edges of the stud; it never sees the wood. Walls differ, so a box can guess wrong and its edge can be off by an inch or more. The fix is to start on a spot with no wood, press the button, slide along, and mark where it beeps. Old walls are hard to read, and wood is not all that hides inside, so some boxes use radar, which finds pipes and live wires too, so you can avoid them. Studs usually sit sixteen or twenty-four inches apart, so find one and you know where to look next. Congrats, you just built a stud finder."
+  tags:
+    tiktok: "#studfinder #diy #homeimprovement #howitworks #learnontiktok"
+    instagram: "#studfinder #diy #homeimprovement #howitworks #science"
+    youtube: "#studfinder #diy #howitworks"
+ar:
+  at:
+    default: "2026-12-07T17:00:00Z"    # Instagram 09:00 PT Mon Dec 7 = 20:00 Riyadh, 3 h after 156's (on hold, see above)
+    tiktok: "2026-12-07T17:30:00Z"     # 09:30 PT: 3 h after 156's Arabic TikTok (06:30 PT) (on hold, see above)
+  title: "كيف يلقى كاشف الخشب الأعمدة جوا الجدار؟ 🧱"
+  text: |
+    جهاز صغير يلقى الخشب المخبّى جوا الجدار! 🧱
+    الألواح مسمّرة بأعمدة خشب. أول الأجهزة استخدمت مغناطيس، بس المغناطيس يلقى المسامير فقط، فما يبين وين ينتهي الخشب. والأجهزة اللي بعدها تسوي مجال كهربائي صغير، والخشب يغيّره أكثر من الهوا، فتحس بحواف العمود. ابدأ من مكان بدون خشب، واكبس الزر، وحرّك الجهاز، وعلّم مكان الصفير. والأعمدة غالبًا تبعد ستة عشر أو أربعة وعشرين إنش.
+    منشن اللي رفّه مايل 👇
+  next: "دفرنس السيارة 🚗"
+  seo: "كيف يجد كاشف الخشب الخشب داخل الجدار؟ جهاز صغير يجد الخشب المخبّأ داخل الجدار. الألواح مسمّرة بأعمدة من الخشب، وأول الأجهزة استخدمت مغناطيسًا يجد المسامير فقط، والمسمار قد يكون في أي مكان من العمود، فلا يبيّن المغناطيس أين ينتهي الخشب. والأجهزة التالية تصنع مجالًا كهربائيًا صغيرًا، والخشب يغيّره أكثر من الهواء، فيحس الجهاز بحواف العمود ولا يرى الخشب أبدًا. ويختلف كل جدار، فقد يخطئ الجهاز بإنش أو أكثر، لذلك ابدأ من مكان لا خشب فيه، واضغط الزر، وحرّك الجهاز، وعلّم مكان الصفير. والجدران القديمة صعبة القراءة، والخشب ليس الوحيد داخلها، لذلك تستخدم بعض الأجهزة الرادار فتجد الأنابيب والأسلاك الكهربائية أيضًا لتتجنبها. وتبعد الأعمدة غالبًا ستة عشر أو أربعة وعشرين إنشًا، فإذا وجدت واحدًا عرفت أين تبحث بعده. مبروك، صنعت كاشف الخشب."
+  tags:
+    tiktok: "#كاشف_الخشب #صيانة_المنزل #ديكور #علوم #معلومات"
+    instagram: "#كاشف_الخشب #صيانة_المنزل #ديكور #علوم #معلومات"
+    youtube: "#كاشف_الخشب #صيانة_المنزل #علوم"

@@ -1,0 +1,40 @@
+episode: 159
+date: 2026-12-07
+video:
+  en: media/ep159-aerogel-en.mp4
+  ar: media/ep159-aerogel-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-08T02:30:00Z"    # 18:30 PT Mon Dec 7, after 158 (16:00 PT; 158's line 10 promises this one)
+  title: "What Is Aerogel, the Frozen Smoke That Is 99.8% Air? 🌫️"
+  text: |
+    Frozen smoke is a real solid that is almost all empty space. 🌫️
+    Drying crushes a gel, like jelly, so in 1931 Samuel Kistler turned the liquid to gas with no surface, and nothing pulled the gel flat. It is as fragile as glass, so it goes where nothing pushes it, like insulation, because heat struggles to cross so much air. Comet dust can fly six times as fast as a rifle bullet, so a comet-dust probe held out frozen smoke and slowed each grain gently. Scientists find a grain by the carrot-shaped track it leaves, and one probe brought home over ten thousand grains. Aerogel is up to 99.8 percent air and a thousand times lighter than glass.
+    Tag the one who carries everything very carefully 👇
+  next: "a rust-fighting spray 🧴"
+  seo: "What is aerogel, the frozen smoke that is 99.8 percent air? Frozen smoke is a real solid that is almost all empty space. But drying crushes a gel, like jelly, so how do you keep the space? In 1931 Samuel Kistler turned the liquid to gas with no surface, so nothing pulled the gel flat. Aerogel is as fragile as glass, so it goes where nothing pushes it, like insulation, because heat struggles to cross so much air. Comet dust can fly six times as fast as a rifle bullet, and a hard plate would wreck it, so a comet-dust probe held out frozen smoke that slowed each grain gently, without harm. A tiny grain hides inside the hazy block, so scientists look for the carrot-shaped track a grain leaves; one probe brought home over ten thousand grains. You keep the space by letting the liquid leave as gas, so nothing pulls the net flat. Aerogel is up to 99.8 percent air and a thousand times lighter than glass. Congrats, you just built aerogel."
+  tags:
+    tiktok: "#aerogel #science #materials #howitworks #learnontiktok"
+    instagram: "#aerogel #science #materials #howitworks #nasa"
+    youtube: "#aerogel #science #howitworks"
+ar:
+  at:
+    default: "2026-12-07T23:00:00Z"    # Instagram 15:00 PT Mon Dec 7 = 02:00 Riyadh Tue, 3 h after 158's (on hold, see above)
+    tiktok: "2026-12-07T23:30:00Z"     # 15:30 PT: 3 h after 158's Arabic TikTok (12:30 PT) (on hold, see above)
+  title: "إيش هو الإيروجل، الدخان المتجمد؟ 🌫️"
+  text: |
+    الدخان المتجمد جسم صلب أغلبه فراغ! 🌫️
+    الجل ينكمش لما ينشف، فقبل تسعين سنة حوّل كيستلر السائل لغاز بدون سطح، عشان ما يشد شي الجل. بس هو هش مثل الزجاج، فنحطه مكان ما يضغط عليه شي، مثل العزل، لأن الهوا يصعّب على الحرارة تعدّيه. وغبار المذنب أسرع من الرصاصة ست مرات، فمسبار فتح لوح دخان متجمد يبطّئ كل حبة وما يضرها، ويدوّرون على أثرها اللي يشبه الجزرة. هو تسعة وتسعين فاصلة ثمانية بالمية هوا، وأخف من الزجاج بألف مرة.
+    منشن اللي يشيل كل شي بحذر شديد 👇
+  next: "بخاخ يحارب الصدأ 🧴"
+  seo: "ما هو الإيروجل، أو الدخان المتجمد؟ الدخان المتجمد جسم صلب أغلبه فراغ. لكن الجل ينكمش حين يجف، فكيف يحافظ على الفراغ؟ في عام 1931 حوّل كيستلر السائل إلى غاز دون سطح، فلم يشدّ شيء الجل. والإيروجل هش مثل الزجاج، لذلك يوضع حيث لا يضغط عليه شيء، مثل العزل، لأن الهواء يصعّب على الحرارة العبور. وغبار المذنب أسرع من الرصاصة بست مرات، ولوح صلب يكسّره، لذلك فتح مسبار غبار المذنب لوحًا من الدخان المتجمد يبطّئ كل حبة بلطف ودون ضرر. والحبة الصغيرة تختفي داخل المكعب الضبابي، لذلك يبحث العلماء عن أثرها الذي يشبه الجزرة، وقد أعاد مسبار واحد أكثر من عشرة آلاف حبة. والإيروجل تسعة وتسعون فاصلة ثمانية بالمئة هواء، وأخف من الزجاج بألف مرة. مبروك، صنعت الإيروجل."
+  tags:
+    tiktok: "#إيروجل #الدخان_المتجمد #علوم #معلومات #ناسا"
+    instagram: "#إيروجل #الدخان_المتجمد #علوم #معلومات #ناسا"
+    youtube: "#إيروجل #الدخان_المتجمد #علوم"
