@@ -1,0 +1,235 @@
+{
+ "slug": "ep159-aerogel",
+ "kit": "aerogel",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Frozen smoke is a real solid that is almost all empty space.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But drying crushes a gel, like jelly. So how do you keep the space?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So in 1931, Samuel Kistler turned the liquid to gas with no surface. Nothing pulled the gel flat.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But it is as fragile as glass. Where do you use something that breaks?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So it goes where nothing pushes it, like insulation. Heat struggles to cross so much air.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But comet dust can fly six times as fast as a rifle bullet. A hard plate would wreck it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a comet-dust probe held out frozen smoke. It slowed each grain gently, without harm.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a tiny grain hides inside the hazy block. How do you find it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So they look for the carrot-shaped track a grain leaves. One probe brought home over ten thousand grains.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a rust-fighting spray.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "You keep it by letting the liquid leave as gas, so nothing pulls it flat. That is aerogel, air jelly.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It is up to ninety-nine point eight percent air, and a thousand times lighter than glass.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built aerogel yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And somewhere, a scientist is carrying almost nothing very carefully.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.1,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "10/207",
+   "mix_lines_off": [
+    "L 7 1 diff  | Show a comet dust probe held out frozen smoke. It slowed each grain gently without harm.",
+    "L 9 2 diff  | So, they look for the carrot-shaped track of grain leaves. One probe brought home over 10,000 grains.",
+    "L11 2 diff  | You keep it by letting the liquid leave as gas, so nothing pulls it flat. That is aerogel, aergelly.",
+    "L12 5 diff  | It is up to 99.8% air and a thousand times lighter than glass."
+   ],
+   "size_mb": 12.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الدخان المتجمد جسم صلب أغلبه فراغ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الجل ينكمش لما ينشف. كيف تحافظ على الفراغ؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فقبل تسعين سنة، حوّل كيستلر السائل لغاز بدون سطح، عشان ما يشد شي الجل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس هو هش مثل الزجاج. وين تستخدم شي ينكسر؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فنحطه مكان ما يضغط عليه شي، مثل العزل، لأن الهوا يصعّب على الحرارة تعدّيه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس غبار المذنب أسرع من الرصاصة ست مرات، ولوح صلب يكسّره.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فمسبار غبار المذنب فتح لوح دخان متجمد، يبطّئ كل حبة وما يضرها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الحبة الصغيرة تختفي داخل المكعب الضبابي. كيف تلقاها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فيدوّرون على أثرها اللي يشبه الجزرة. مسبار رجّع أكثر من عشرة آلاف حبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني بخاخ يحارب الصدأ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "تحافظ عليه لما يطلع السائل غاز، فما يشد شي الشبكة. هذا الإيروجل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "هو تسعة وتسعين فاصلة ثمانية بالمية هوا، وأخف من الزجاج بألف مرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت إيروجل بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وفي مكان ما، عالم يشيل شي شبه فاضي بحذر شديد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.77,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.6,
+   "cover": true
+  }
+ }
+}
