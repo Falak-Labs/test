@@ -1,0 +1,134 @@
+{
+ "lesson": "49",
+ "dialect": "pa",
+ "file": "yallah-say-pa-ep49.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "40 beats, 10 voice lines, 163 characters"
+   ]
+  },
+  "slow T": {
+   "seconds": 0.2,
+   "says": [
+    "/home/runner/work/test/test/darija/voice/pa49/Tsl.mp3 → 0.61s 0.67s"
+   ]
+  },
+  "slow A": {
+   "seconds": 0.2,
+   "says": [
+    "/home/runner/work/test/test/darija/voice/kids49/Asl.mp3 → 0.66s 0.65s"
+   ]
+  },
+  "slow L": {
+   "seconds": 0.2,
+   "says": [
+    "/home/runner/work/test/test/darija/voice/kids49/Lsl.mp3 → 0.69s 0.66s"
+   ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "page /home/runner/work/test/test/out/pa49/page theme pa"
+   ]
+  },
+  "sound": {
+   "seconds": 3.4,
+   "says": [
+    "duration 1:21.70 (2451 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.662",
+    "quiz 28.5667 | hard word 41.5 | end card 71.2667 | word parts (s): {'T': [0.61, 0.67], 'A': [0.66, 0.65], 'L': [0.69, 0.66]}"
+   ]
+  },
+  "picture": {
+   "seconds": 123.3,
+   "pieces": 5,
+   "at_once": 4,
+   "frames_per_second": 19.9
+  },
+  "join": {
+   "seconds": 0.1,
+   "says": []
+  },
+  "mux": {
+   "seconds": 1.9,
+   "says": []
+  },
+  "takes": {
+   "seconds": 3.4,
+   "says": [
+    "ok   o2      at   78.51s len 1.19s  match 0.944  (take offset +0.03s)",
+    "ok   o3      at   79.95s len 0.62s  match 0.993  (take offset +0.01s)",
+    "below 0.9: none"
+   ]
+  },
+  "frames": {
+   "seconds": 2.5,
+   "says": []
+  }
+ },
+ "voice_lines": {
+  "own": {
+   "folder": "darija/voice/pa49",
+   "lines": 10,
+   "characters": 163
+  },
+  "kids": {
+   "folder": "darija/voice/kids49",
+   "lines": 10,
+   "characters": 137
+  },
+  "common": {
+   "folder": "darija/voice/pacommon",
+   "lines": 7,
+   "characters": 159
+  },
+  "kidscommon": {
+   "folder": "darija/voice/kidscommon",
+   "lines": 2,
+   "characters": 22
+  }
+ },
+ "frames": 2451,
+ "duration": 81.7,
+ "sha256": {
+  "page/script.js": "25f13530f205238bf2e98c3b7332b661a64d56b634cb7bda6bb126802cd75e67",
+  "page/tl.js": "d1fd4f05de549dfd6e0fa4b20024820a98d1bcd58302896e4cfe621213e9be1e",
+  "final.wav": "93a6facde7e174ba06313297f51fdbf3dbd7759a494e730119323de60b1435bd",
+  "yallah-say-pa-ep49.mp4": "82f38ffb7c35f6e62054e529f2bf56efc4c876ed3b10373b69fc79d42f259ca7"
+ },
+ "video": {
+  "size": 16517074,
+  "frames": 2451,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 81.7,
+  "audio_rate": "48000"
+ },
+ "takes_below_0.9": "none",
+ "sheet_times": [
+  1.6,
+  8.57,
+  10.62,
+  12.7,
+  15.11,
+  17.47,
+  20.15,
+  22.37,
+  24.7,
+  26.97,
+  30.17,
+  43.1,
+  72.87,
+  81.2
+ ],
+ "made_with": {
+  "python": "3.13.18",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "playwright": "Version 1.63.0"
+ },
+ "seconds": 136.9
+}
