@@ -1,0 +1,76 @@
+# Survival Mode 16: You vs Your Morning. Four small things that start your day: a striped toothpaste tube (the mix), shampoo (the oil),
+# a bathroom scale (the bend) and the hook-and-loop strap of a shoe (the grip). The order runs from the sink to the shower, the scale
+# and the door.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (136, 150, 147, 131): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang.
+# "No toothpaste. No shampoo. No scale." names the objects of the first three levels; the Velcro strap on the shoe is the surprise of
+# the final level.
+# Worlds: the sink, the shower, the scale, the door. Bosses: the mix, the oil, the bend, the grip.
+# Joke row: TIMES YOU SAID "FIVE MORE MINUTES" 0; line 8 says you never asked for five more minutes, not even on a Monday.
+levels:
+  - kit: toothpaste
+    music: desert
+    color: "#7CC4FF"
+    shot: 2.0
+    still: 2.5
+    en: {world: "THE SINK", boss: "THE MIX", sub: "THICK PASTE  ·  WON'T SWIRL", unlocked: "THICK PASTE",
+         stamp: "STRIPES", chips: [["0", "WALLS BETWEEN COLORS"], ["1", "CHAMBER IN THE TUBE"], ["1955", "STRIPED TUBE PATENT"]]}
+    ar: {world: "المغسلة", boss: "الخلط", sub: "معجون سميك", unlocked: "المعجون السميك",
+         stamp: "خطوط", chips: [["0", "جدار بين الألوان"], ["1", "حجرة وحدة في الأنبوب"], ["1955", "براءة أنبوب الخطوط"]]}
+  - kit: shampoo
+    music: oasis
+    color: "#FFD08A"
+    shot: 2.0
+    still: 2.5
+    en: {world: "THE SHOWER", boss: "THE OIL", sub: "TWO ENDS  ·  LIFT IT OFF", unlocked: "TWO-ENDED MOLECULE",
+         stamp: "OILY HAIR", chips: [["1 hr", "OF WATER, OIL STAYS"], ["2", "ENDS ON EACH MOLECULE"], ["5", "HAIR ON THE ACID SCALE"]]}
+    ar: {world: "الدش", boss: "الدهن", sub: "جزيء بطرفين", unlocked: "الجزيء بطرفين",
+         stamp: "شعر دهني", chips: [["1 hr", "موية والدهن يبقى"], ["2", "طرفين لكل جزيء"], ["5", "حموضة الشعر"]]}
+  - kit: bathscale
+    music: arctic
+    color: "#FF8F6B"
+    shot: 2.0
+    still: 2.5
+    en: {world: "THE SCALE", boss: "THE BEND", sub: "A STRIP  ·  FEELS THE BEND", unlocked: "THE METAL STRIP",
+         stamp: "A NUMBER", chips: [["4", "METAL BARS BEND"], ["1", "CHIP READS THE SIGNAL"], ["1/12", "WEIGHT ON OLD SPRINGS"]]}
+    ar: {world: "الميزان", boss: "الانحناء", sub: "شريط معدن", unlocked: "الشريط المعدني",
+         stamp: "رقم", chips: [["4", "قطع معدن تنحني"], ["1", "شريحة تقرأ الإشارة"], ["1/12", "من وزنك على الزنبرك"]]}
+  - kit: velcro
+    music: ondol
+    color: "#6FE0C0"
+    shot: 2.0
+    still: 2.5
+    en: {world: "THE DOOR", boss: "THE GRIP", sub: "HOOKS  ·  AND SOFT LOOPS", unlocked: "HOOKS AND LOOPS",
+         stamp: "A STRAP", chips: [["1955", "THE PATENT YEAR"], ["2", "STRIPS: HOOKS + LOOPS"], ["1", "ROW LETS GO AT A TIME"]]}
+    ar: {world: "الباب", boss: "المسكة", sub: "خطاطيف وحلقات", unlocked: "الخطاطيف والحلقات",
+         stamp: "شريط", chips: [["1955", "سنة براءة الاختراع"], ["2", "شريطين: خطاطيف وحلقات"], ["1", "صف يفتح كل مرة"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS YOUR MORNING"
+  ribbon: "YOU VS YOUR MORNING"
+  ribbon_icon: sun
+  ribbon_crossed: false
+  no_icons: [tube, bubbles, scale]
+  result_label: "TIMES YOU SAID \"FIVE MORE MINUTES\""
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: morning, stat: five}
+  emph: [TOOTHPASTE, SHAMPOO, SCALE, FOUR, SMALL, DAY, CONGRATS, SURVIVED, MORNING, SINK, STRIPED, COLORS, MIX, SHOWER,
+         WATER, OIL, HAIR, BARS, BEND, NUMBER, DOOR, STRAP, SHOE, GRIP, TUG, FIVE, MINUTES, MONDAY, PASTE, MOLECULE, STRIP,
+         HOOK, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد الصباح"
+  ribbon: "أنت ضد الصباح"
+  ribbon_icon: sun
+  ribbon_crossed: false
+  no_icons: [tube, bubbles, scale]
+  result_label: "كم مرة قلت: خمس دقايق بس؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "الصباح", stat: "خمس"}
+  emph: ["معجون", "شامبو", "ميزان", "أربعة", "صباحك", "ومبروك", "نجوت", "الصباح", "المغسلة", "أنبوب", "الخطوط", "الألوان",
+         "تختلط", "الدش", "الموية", "الدهن", "شعرك", "تنحني", "رقم", "الباب", "شريط", "الحذاء", "يمسك", "بسحبة", "خمس",
+         "دقايق", "دوام", "الخلط", "والدهن", "والانحناء", "والمسكة", "سميك", "بطرفين", "معدن", "خطاف", "زعماء", "يوتيوب",
+         "اشترك", "الزعيم"]
