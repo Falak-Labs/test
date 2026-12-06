@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-06T08:00:25+00:00
+# Yallah Say Buffer channels, checked 2026-12-06T18:07:49+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -29,17 +29,17 @@
 - baron-p3-en en.instagram: sent, sent 2026-11-25T00:06:59.685Z, https://www.instagram.com/reel/DgJM_1JKUDX/
 - baron-p3-en en.tiktok: sent, sent 2026-11-25T00:06:30.857Z, https://www.tiktok.com/@thedarktoldme/video/7711893229284740382
 - bhangarh-p1-en en.instagram: sent, sent 2026-12-05T17:13:07.115Z, https://www.instagram.com/reel/DgkyX1HinzY/
-- bhangarh-p1-en en.tiktok: sent, sent 2026-12-05T17:07:48.763Z, https://tiktok.com/@thedarktoldme/video/7715867541687586062
+- bhangarh-p1-en en.tiktok: sent, sent 2026-12-05T17:07:48.763Z, https://www.tiktok.com/@thedarktoldme/video/7715867541687586062
 - bhangarh-p2-en en.instagram: sent, sent 2026-12-05T21:06:12.428Z, https://www.instagram.com/reel/DglNA34BC4M/
-- bhangarh-p2-en en.tiktok: sent, sent 2026-12-05T21:04:55.127Z, https://tiktok.com/@thedarktoldme/video/7715928631603744030
+- bhangarh-p2-en en.tiktok: sent, sent 2026-12-05T21:04:55.127Z, https://www.tiktok.com/@thedarktoldme/video/7715928631603744030
 - bhangarh-p3-en en.instagram: sent, sent 2026-12-06T00:05:12.614Z, https://www.instagram.com/reel/Dglhjn7sWyu/
-- bhangarh-p3-en en.tiktok: sent, sent 2026-12-06T00:04:39.987Z, https://tiktok.com/@thedarktoldme/video/7715974983196921118
+- bhangarh-p3-en en.tiktok: sent, sent 2026-12-06T00:04:39.987Z, https://www.tiktok.com/@thedarktoldme/video/7715974983196921118
 - borley-p1-en en.instagram: sent, sent 2026-12-02T17:16:52.347Z, https://www.instagram.com/reel/DgdEWRgsMZl/
 - borley-p1-en en.tiktok: sent, sent 2026-12-02T17:14:10.382Z, https://www.tiktok.com/@thedarktoldme/video/7714755605239483661
 - borley-p2-en en.instagram: sent, sent 2026-12-02T21:06:42.207Z, https://www.instagram.com/reel/Dgdeu-kBLoe/
 - borley-p2-en en.tiktok: sent, sent 2026-12-02T21:07:30.795Z, https://www.tiktok.com/@thedarktoldme/video/7714815792759508238
 - borley-p3-en en.instagram: sent, sent 2026-12-03T00:09:32.761Z, https://www.instagram.com/reel/DgdzdZhSW4y/
-- borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://tiktok.com/@thedarktoldme/video/7714862070830730509
+- borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://www.tiktok.com/@thedarktoldme/video/7714862070830730509
 - ep01-en-yt en.youtube: sent, sent 2026-11-24T00:11:03.841Z, https://www.youtube.com/shorts/wM39ojvsH_c
 - ep01-en en.instagram: sent, sent 2026-11-23T01:04:41.839Z, https://www.instagram.com/reel/DgEKAIUpN1I/
 - ep01-en en.tiktok: sent, sent 2026-11-23T01:04:25.012Z, https://www.tiktok.com/@thedarktoldme/video/7711166052100492558
@@ -95,11 +95,11 @@
 - ep21-en en.tiktok: sent, sent 2026-11-22T23:52:16.027Z, https://www.tiktok.com/@thedarktoldme/video/7711147446415461645
 - ep21-en en.youtube: sent, sent 2026-11-22T23:51:47.111Z, https://www.youtube.com/shorts/Fqd0r7H_0O4
 - hoia-p1-en en.instagram: sent, sent 2026-12-03T17:15:52.664Z, https://www.instagram.com/reel/Dgfo9RLBj1m/
-- hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://tiktok.com/@thedarktoldme/video/7715126233750719758
+- hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://www.tiktok.com/@thedarktoldme/video/7715126233750719758
 - hoia-p2-en en.instagram: sent, sent 2026-12-03T21:06:51.527Z, https://www.instagram.com/reel/DggDhwLh0XG/
-- hoia-p2-en en.tiktok: sent, sent 2026-12-03T21:06:21.350Z, https://tiktok.com/@thedarktoldme/video/7715186752469896461
+- hoia-p2-en en.tiktok: sent, sent 2026-12-03T21:06:21.350Z, https://www.tiktok.com/@thedarktoldme/video/7715186752469896461
 - hoia-p3-en en.instagram: sent, sent 2026-12-04T00:07:05.489Z, https://www.instagram.com/reel/DggYMQ6hvmW/
-- hoia-p3-en en.tiktok: sent, sent 2026-12-04T00:07:03.604Z, https://tiktok.com/@thedarktoldme/video/7715233144697359630
+- hoia-p3-en en.tiktok: sent, sent 2026-12-04T00:07:03.604Z, https://www.tiktok.com/@thedarktoldme/video/7715233144697359630
 - jazirah-p1-en en.instagram: sent, sent 2026-11-27T17:14:44.520Z, https://www.instagram.com/reel/DgQMK31viIq/
 - jazirah-p1-en en.tiktok: sent, sent 2026-11-27T17:09:53.211Z, https://www.tiktok.com/@thedarktoldme/video/7712899329920404750
 - jazirah-p2-en en.instagram: sent, sent 2026-11-27T21:05:03.130Z, https://www.instagram.com/reel/DgQmkxuoUHv/
@@ -119,11 +119,11 @@
 - naddaha-p3-en en.instagram: sent, sent 2026-11-27T00:05:01.253Z, https://www.instagram.com/reel/DgOWXmPhtwa/
 - naddaha-p3-en en.tiktok: sent, sent 2026-11-27T00:06:11.373Z, https://www.tiktok.com/@thedarktoldme/video/7712635350690057485
 - qasimi-p1-en en.instagram: sent, sent 2026-12-04T17:16:44.213Z, https://www.instagram.com/reel/DgiN3EJuNVr/
-- qasimi-p1-en en.tiktok: sent, sent 2026-12-04T17:11:54.244Z, https://tiktok.com/@thedarktoldme/video/7715497527839182093
+- qasimi-p1-en en.tiktok: sent, sent 2026-12-04T17:11:54.244Z, https://www.tiktok.com/@thedarktoldme/video/7715497527839182093
 - qasimi-p2-en en.instagram: sent, sent 2026-12-04T21:06:37.449Z, https://www.instagram.com/reel/DgioTZNy43z/
-- qasimi-p2-en en.tiktok: sent, sent 2026-12-04T21:05:08.240Z, https://tiktok.com/@thedarktoldme/video/7715557637294771469
+- qasimi-p2-en en.tiktok: sent, sent 2026-12-04T21:05:08.240Z, https://www.tiktok.com/@thedarktoldme/video/7715557637294771469
 - qasimi-p3-en en.instagram: sent, sent 2026-12-05T00:06:41.008Z, https://www.instagram.com/reel/Dgi83mFxjj-/
-- qasimi-p3-en en.tiktok: sent, sent 2026-12-05T00:06:26.969Z, https://tiktok.com/@thedarktoldme/video/7715604373241351438
+- qasimi-p3-en en.tiktok: sent, sent 2026-12-05T00:06:26.969Z, https://www.tiktok.com/@thedarktoldme/video/7715604373241351438
 - queenmary-p1-en en.instagram: sent, sent 2026-12-01T17:16:06.966Z, https://www.instagram.com/reel/Dgafe5jB8Cw/
 - queenmary-p1-en en.tiktok: sent, sent 2026-12-01T17:12:13.273Z, https://www.tiktok.com/@thedarktoldme/video/7714384342071414030
 - queenmary-p2-en en.instagram: sent, sent 2026-12-01T21:06:05.472Z, https://www.instagram.com/reel/Dga51QAOw_I/
@@ -139,8 +139,8 @@
 - sp01-en-tt en.tiktok: sent, sent 2026-11-23T10:19:29.609Z, https://www.tiktok.com/@thedarktoldme/video/7711309086272376078
 - sp01-en-yt en.youtube: sent, sent 2026-12-01T21:03:52.853Z, https://www.youtube.com/shorts/BuEYsQxKgRQ
 - sp01-en en.instagram: sent, sent 2026-11-23T03:23:40.782Z, https://www.instagram.com/reel/DgEZyyZKnt3/
-- winchester-p1-en en.instagram: scheduled, due 2026-12-06T17:02:57.000Z
-- winchester-p1-en en.tiktok: scheduled, due 2026-12-06T17:00:21.000Z
+- winchester-p1-en en.instagram: sent, sent 2026-12-06T17:12:59.412Z, https://www.instagram.com/reel/DgnXIXTtbx-/
+- winchester-p1-en en.tiktok: sent, sent 2026-12-06T17:08:51.362Z, https://tiktok.com/@thedarktoldme/video/7716238794340584718
 - winchester-p2-en en.instagram: scheduled, due 2026-12-06T21:02:15.000Z
 - winchester-p2-en en.tiktok: scheduled, due 2026-12-06T21:02:47.000Z
 - winchester-p3-en en.instagram: scheduled, due 2026-12-07T00:00:20.000Z
@@ -174,11 +174,11 @@
 - baron-p3-ar ar.instagram: sent, sent 2026-11-24T20:06:27.870Z, https://www.instagram.com/reel/DgIxclcFeCc/
 - baron-p3-ar ar.tiktok: sent, sent 2026-11-24T20:08:17.695Z, https://www.tiktok.com/@thedarktoldmear/video/7711831312063089933
 - bhangarh-p1-ar ar.instagram: sent, sent 2026-12-05T15:08:52.008Z, https://www.instagram.com/reel/DgkkLByhrQ0/
-- bhangarh-p1-ar ar.tiktok: sent, sent 2026-12-05T15:07:12.830Z, https://tiktok.com/@thedarktoldmear/video/7715836351408540942
+- bhangarh-p1-ar ar.tiktok: sent, sent 2026-12-05T15:07:12.830Z, https://www.tiktok.com/@thedarktoldmear/video/7715836351408540942
 - bhangarh-p2-ar ar.instagram: sent, sent 2026-12-05T17:35:33.737Z, https://www.instagram.com/reel/Dgk09OeSJs0/
-- bhangarh-p2-ar ar.tiktok: sent, sent 2026-12-05T17:33:34.348Z, https://tiktok.com/@thedarktoldmear/video/7715874122588245261
+- bhangarh-p2-ar ar.tiktok: sent, sent 2026-12-05T17:33:34.348Z, https://www.tiktok.com/@thedarktoldmear/video/7715874122588245261
 - bhangarh-p3-ar ar.instagram: sent, sent 2026-12-05T20:06:32.074Z, https://www.instagram.com/reel/DglGOMog999/
-- bhangarh-p3-ar ar.tiktok: sent, sent 2026-12-05T20:05:28.166Z, https://tiktok.com/@thedarktoldmear/video/7715913041539288333
+- bhangarh-p3-ar ar.tiktok: sent, sent 2026-12-05T20:05:28.166Z, https://www.tiktok.com/@thedarktoldmear/video/7715913041539288333
 - borley-p1-ar ar.instagram: sent, sent 2026-12-02T15:10:37.843Z, https://www.instagram.com/reel/Dgc19unBsGZ/
 - borley-p1-ar ar.tiktok: sent, sent 2026-12-02T15:09:11.189Z, https://www.tiktok.com/@thedarktoldmear/video/7714723771084492045
 - borley-p2-ar ar.instagram: sent, sent 2026-12-02T17:37:17.789Z, https://www.instagram.com/reel/DgdGv07RSIg/
@@ -241,11 +241,11 @@
 - ep21-ar ar.instagram: sent, sent 2026-11-22T07:31:58.731Z, https://www.instagram.com/reel/DgCRjZyIJg1/
 - ep21-ar ar.tiktok: sent, sent 2026-11-22T07:35:16.083Z, https://www.tiktok.com/@thedarktoldmear/video/7710895582579019022
 - hoia-p1-ar ar.instagram: sent, sent 2026-12-03T15:28:08.616Z, https://www.instagram.com/reel/DgfcdoMoysT/
-- hoia-p1-ar ar.tiktok: sent, sent 2026-12-03T15:12:34.096Z, https://tiktok.com/@thedarktoldmear/video/7715095627478191373
+- hoia-p1-ar ar.tiktok: sent, sent 2026-12-03T15:12:34.096Z, https://www.tiktok.com/@thedarktoldmear/video/7715095627478191373
 - hoia-p2-ar ar.instagram: sent, sent 2026-12-03T17:36:15.291Z, https://www.instagram.com/reel/DgfrexDi3Sy/
-- hoia-p2-ar ar.tiktok: sent, sent 2026-12-03T17:34:17.882Z, https://tiktok.com/@thedarktoldmear/video/7715132262068604173
+- hoia-p2-ar ar.tiktok: sent, sent 2026-12-03T17:34:17.882Z, https://www.tiktok.com/@thedarktoldmear/video/7715132262068604173
 - hoia-p3-ar ar.instagram: sent, sent 2026-12-03T20:08:07.655Z, https://www.instagram.com/reel/Dgf80-ztxtL/
-- hoia-p3-ar ar.tiktok: sent, sent 2026-12-03T20:07:04.808Z, https://tiktok.com/@thedarktoldmear/video/7715171570280451342
+- hoia-p3-ar ar.tiktok: sent, sent 2026-12-03T20:07:04.808Z, https://www.tiktok.com/@thedarktoldmear/video/7715171570280451342
 - jazirah-p1-ar ar.instagram: sent, sent 2026-11-27T15:11:44.688Z, https://www.instagram.com/reel/DgP-DyOsABW/
 - jazirah-p1-ar ar.tiktok: sent, sent 2026-11-27T15:09:17.429Z, https://www.tiktok.com/@thedarktoldmear/video/7712868208541306125
 - jazirah-p2-ar ar.instagram: sent, sent 2026-11-27T17:35:46.059Z, https://www.instagram.com/reel/DgQOlZcBV9Q/
@@ -265,11 +265,11 @@
 - naddaha-p3-ar ar.instagram: sent, sent 2026-11-26T20:09:52.316Z, https://www.instagram.com/reel/DgN7Qp0hjwp/
 - naddaha-p3-ar ar.tiktok: sent, sent 2026-11-26T20:07:06.114Z, https://www.tiktok.com/@thedarktoldmear/video/7712573751002402062
 - qasimi-p1-ar ar.instagram: sent, sent 2026-12-04T15:12:21.703Z, https://www.instagram.com/reel/Dgh_vnysxNq/
-- qasimi-p1-ar ar.tiktok: sent, sent 2026-12-04T15:10:18.030Z, https://tiktok.com/@thedarktoldmear/video/7715466086795267341
+- qasimi-p1-ar ar.tiktok: sent, sent 2026-12-04T15:10:18.030Z, https://www.tiktok.com/@thedarktoldmear/video/7715466086795267341
 - qasimi-p2-ar ar.instagram: sent, sent 2026-12-04T17:36:23.855Z, https://www.instagram.com/reel/DgiQO6nBVW_/
-- qasimi-p2-ar ar.tiktok: sent, sent 2026-12-04T17:34:28.556Z, https://tiktok.com/@thedarktoldmear/video/7715503365345643789
+- qasimi-p2-ar ar.tiktok: sent, sent 2026-12-04T17:34:28.556Z, https://www.tiktok.com/@thedarktoldmear/video/7715503365345643789
 - qasimi-p3-ar ar.instagram: sent, sent 2026-12-04T20:07:38.033Z, https://www.instagram.com/reel/Dgihj5EBGW_/
-- qasimi-p3-ar ar.tiktok: sent, sent 2026-12-04T20:05:54.457Z, https://tiktok.com/@thedarktoldmear/video/7715542392367009038
+- qasimi-p3-ar ar.tiktok: sent, sent 2026-12-04T20:05:54.457Z, https://www.tiktok.com/@thedarktoldmear/video/7715542392367009038
 - queenmary-p1-ar ar.instagram: sent, sent 2026-12-01T15:11:39.229Z, https://www.instagram.com/reel/DgaRR0MPg-p/
 - queenmary-p1-ar ar.tiktok: sent, sent 2026-12-01T15:09:53.924Z, https://www.tiktok.com/@thedarktoldmear/video/7714352864788778253
 - queenmary-p2-ar ar.instagram: sent, sent 2026-12-01T17:36:38.286Z, https://www.instagram.com/reel/Dgah2yhh_77/
@@ -285,9 +285,9 @@
 - sp01-ar-yt ar.youtube: sent, sent 2026-12-01T20:15:49.048Z, https://www.youtube.com/watch
 - sp01-ar ar.instagram: sent, sent 2026-11-22T23:07:58.643Z, https://www.instagram.com/reel/DgD8qnonC4r/
 - sp01-ar ar.tiktok: sent, sent 2026-11-22T23:08:14.371Z, https://www.tiktok.com/@thedarktoldmear/video/7711136092736490765
-- winchester-p1-ar ar.instagram: scheduled, due 2026-12-06T15:00:53.000Z
-- winchester-p1-ar ar.tiktok: scheduled, due 2026-12-06T15:01:48.000Z
-- winchester-p2-ar ar.instagram: scheduled, due 2026-12-06T17:30:59.000Z
-- winchester-p2-ar ar.tiktok: scheduled, due 2026-12-06T17:30:20.000Z
+- winchester-p1-ar ar.instagram: sent, sent 2026-12-06T15:08:30.133Z, https://www.instagram.com/reel/DgnI5sOC7Ls/
+- winchester-p1-ar ar.tiktok: sent, sent 2026-12-06T15:06:57.574Z, https://www.tiktok.com/@thedarktoldmear/video/7716207355377110286
+- winchester-p2-ar ar.instagram: sent, sent 2026-12-06T17:34:14.488Z, https://www.instagram.com/reel/DgnZgu3hPwU/
+- winchester-p2-ar ar.tiktok: sent, sent 2026-12-06T17:36:07.879Z, https://tiktok.com/@thedarktoldmear/video/7716245146353814797
 - winchester-p3-ar ar.instagram: scheduled, due 2026-12-06T20:01:14.000Z
 - winchester-p3-ar ar.tiktok: scheduled, due 2026-12-06T20:00:25.000Z
