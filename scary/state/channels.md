@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-06T18:07:49+00:00
+# Yallah Say Buffer channels, checked 2026-12-06T22:29:51+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -22,6 +22,10 @@
 - bahla-p2-en en.tiktok: sent, sent 2026-11-29T21:03:29.115Z, https://www.tiktok.com/@thedarktoldme/video/7713701727484087565
 - bahla-p3-en en.instagram: sent, sent 2026-11-30T00:04:52.222Z, https://www.instagram.com/reel/DgWEvYio7ub/
 - bahla-p3-en en.tiktok: sent, sent 2026-11-30T00:05:15.453Z, https://www.tiktok.com/@thedarktoldme/video/7713748330307783949
+- banffsprings-p1-en en.instagram: scheduled, due 2026-12-08T17:01:13.000Z
+- banffsprings-p1-en en.tiktok: scheduled, due 2026-12-08T17:01:43.000Z
+- banffsprings-p2-en en.instagram: scheduled, due 2026-12-08T21:02:43.000Z
+- banffsprings-p2-en en.tiktok: scheduled, due 2026-12-08T21:00:08.000Z
 - baron-p1-en en.instagram: sent, sent 2026-11-24T17:14:11.546Z, https://www.instagram.com/reel/DgIducTN2_v/
 - baron-p1-en en.tiktok: sent, sent 2026-11-24T17:11:31.291Z, https://www.tiktok.com/@thedarktoldme/video/7711786370397736205
 - baron-p2-en en.instagram: sent, sent 2026-11-24T21:05:16.371Z, https://www.instagram.com/reel/DgI4KS7BxL5/
@@ -141,8 +145,8 @@
 - sp01-en en.instagram: sent, sent 2026-11-23T03:23:40.782Z, https://www.instagram.com/reel/DgEZyyZKnt3/
 - winchester-p1-en en.instagram: sent, sent 2026-12-06T17:12:59.412Z, https://www.instagram.com/reel/DgnXIXTtbx-/
 - winchester-p1-en en.tiktok: sent, sent 2026-12-06T17:08:51.362Z, https://tiktok.com/@thedarktoldme/video/7716238794340584718
-- winchester-p2-en en.instagram: scheduled, due 2026-12-06T21:02:15.000Z
-- winchester-p2-en en.tiktok: scheduled, due 2026-12-06T21:02:47.000Z
+- winchester-p2-en en.instagram: sent, sent 2026-12-06T21:05:02.613Z, https://www.instagram.com/reel/DgnxunWPHVm/
+- winchester-p2-en en.tiktok: sent, sent 2026-12-06T21:05:49.934Z, https://tiktok.com/@thedarktoldme/video/7716299735316860174
 - winchester-p3-en en.instagram: scheduled, due 2026-12-07T00:00:20.000Z
 - winchester-p3-en en.tiktok: scheduled, due 2026-12-07T00:00:11.000Z
 - ar: Buffer sees instagram (thedarktoldmear), youtube (The Dark Told Me AR), tiktok (thedarktoldmear)
@@ -167,6 +171,12 @@
 - bahla-p2-ar ar.tiktok: sent, sent 2026-11-29T17:33:43.687Z, https://www.tiktok.com/@thedarktoldmear/video/7713647710095576333
 - bahla-p3-ar ar.instagram: sent, sent 2026-11-29T20:04:41.354Z, https://www.instagram.com/reel/DgVpPY0oFU8/
 - bahla-p3-ar ar.tiktok: sent, sent 2026-11-29T20:04:18.892Z, https://www.tiktok.com/@thedarktoldmear/video/7713686527032806670
+- banffsprings-p1-ar ar.instagram: scheduled, due 2026-12-08T15:00:26.000Z
+- banffsprings-p1-ar ar.tiktok: scheduled, due 2026-12-08T15:02:10.000Z
+- banffsprings-p2-ar ar.instagram: scheduled, due 2026-12-08T17:31:50.000Z
+- banffsprings-p2-ar ar.tiktok: scheduled, due 2026-12-08T17:31:08.000Z
+- banffsprings-p3-ar ar.instagram: scheduled, due 2026-12-08T20:00:19.000Z
+- banffsprings-p3-ar ar.tiktok: scheduled, due 2026-12-08T20:00:29.000Z
 - baron-p1-ar ar.instagram: sent, sent 2026-11-24T15:09:59.182Z, https://www.instagram.com/reel/DgIPgnRmeBa/
 - baron-p1-ar ar.tiktok: sent, sent 2026-11-24T15:08:06.609Z, https://www.tiktok.com/@thedarktoldmear/video/7711754542290980109
 - baron-p2-ar ar.instagram: sent, sent 2026-11-24T17:35:46.634Z, https://www.instagram.com/reel/DgIgPQFgNst/
@@ -289,5 +299,5 @@
 - winchester-p1-ar ar.tiktok: sent, sent 2026-12-06T15:06:57.574Z, https://www.tiktok.com/@thedarktoldmear/video/7716207355377110286
 - winchester-p2-ar ar.instagram: sent, sent 2026-12-06T17:34:14.488Z, https://www.instagram.com/reel/DgnZgu3hPwU/
 - winchester-p2-ar ar.tiktok: sent, sent 2026-12-06T17:36:07.879Z, https://tiktok.com/@thedarktoldmear/video/7716245146353814797
-- winchester-p3-ar ar.instagram: scheduled, due 2026-12-06T20:01:14.000Z
-- winchester-p3-ar ar.tiktok: scheduled, due 2026-12-06T20:00:25.000Z
+- winchester-p3-ar ar.instagram: sent, sent 2026-12-06T20:06:30.937Z, https://www.instagram.com/reel/DgnrAgdJVdV/
+- winchester-p3-ar ar.tiktok: sent, sent 2026-12-06T20:05:31.446Z, https://tiktok.com/@thedarktoldmear/video/7716284426820357389
