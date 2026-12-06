@@ -1,0 +1,7 @@
+studfinder_ar_sa: 75.99s, 2280 frames
+cover out/studfinder_ar_sa/cover.png: ['كاشف', 'الخشب'] (frame 0 of the video)
+video done in 416s
+audio done
+final out/studfinder_ar_sa/studfinder_ar_sa_final.mp4
+QA  duration 76.00s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2280
+QA sheet out/studfinder_ar_sa/qa_sheet.png
