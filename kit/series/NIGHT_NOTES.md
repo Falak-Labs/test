@@ -5187,3 +5187,73 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   soon as its checks pass: the runs overlap (three renders of about 30 minutes each, dispatched 20:17Z, 20:21Z and 20:23Z). (7) Other projects' pushes cancel the Pages run in progress: from
   the last produce commit (20:58Z) to a successful run (21:12:54Z) took 14 minutes with two cancellations; `git pull` while waiting, never push,
   and read `git fetch` plus the run list before every wait.
+
+## Dec 6 2026 (show run, 13:17 PT): Survival Mode 16 "You vs Your Morning" (sm16) for Mon Dec 7; the sixth show episode made only of STYLE v4 builds
+- TODAY Sun Dec 6 PT, TOMORROW Mon Dec 7 PT. Run 13:17-14:10 PT; hand-off done about 13:58 PT (main 8d6ade88 for the shorts, posts and
+  texts; `show` branch replaced by handoff.py, beeb3e88).
+- Step 0. A Tools status run (state commit 217a039d, 13:25 PT) refreshed state/*.json; state/buffer-quota.json is unchanged: English 2,
+  Arabic 0 (seen Dec 1 21:39Z), resets about Dec 10 (06:33Z / 08:15Z); no Buffer request was spent. `yt_desk.py check` (read again at
+  about 13:55 PT): nothing overdue. The ledger shows the main chat uploaded sm15 at 16:52 PT (Arabic) and 17:00 PT (English) on Dec 5
+  (ids in the project doc). The only failed show targets are still the Arabic TikTok posts of sm03 and sm04 ("potential spam", Nov
+  23-24): not requeued, Arabic has 0 requests. posts/sm11.yml to sm15.yml still hold all six targets. list_triggers (recurring false)
+  at about 14:00 PT: the main chat's afternoon round is set for 00:45Z Dec 7 (16:45 PT today), its evening round for 05:30Z (21:30 PT).
+- Pick: toothpaste (136), shampoo (150), bathscale (147), velcro (131): four STYLE v4 builds, Miles in English and Mansour in Arabic, one
+  calm voice through each cut. Idea: FOUR SMALL THINGS THAT START YOUR DAY, "No toothpaste. No shampoo. No scale." (بدون معجون. بدون
+  شامبو. بدون ميزان.). Order = the morning routine: the sink, the shower, the scale, the door. Worlds THE SINK / THE SHOWER / THE SCALE
+  / THE DOOR (المغسلة / الدش / الميزان / الباب); bosses THE MIX / THE OIL / THE BEND / THE GRIP (الخلط / الدهن / الانحناء / المسكة);
+  stamps STRIPES / OIL ON WATER / BARS BEND / A DOG (خطوط / دهن وموية / قطع تنحني / كلب); joke row `TIMES YOU SAID "FIVE MORE MINUTES"
+  0` (كم مرة قلت: خمس دقايق بس؟); line 8 "you never asked for five more minutes. Not even on a Monday." (the joke only; the episode goes
+  out on a Monday). The three "No ..." lines name the first three levels; Velcro's seed that stuck to a dog is the
+  surprise of the final level. Chips only from the builds' scripts (0, 1, 1955; 1 hr, 2, 5; 4, 1, 1/12; 1955, 2, 1). The ribbon
+  carries a sun (`ribbon_icon: sun`, not crossed out). THREE NEW ICONS in kit/show/layout.py, `icon_tube`, `icon_bubbles` and
+  `icon_scale`, registered in ICON; each was looked at at cold-open size on a test sheet before the long render, and all three read
+  clearly in the finished cold opens (4 fps strips). The builds were chosen because their media is still in media/.
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 760 characters / 150 words, AR 629 characters / 110 words. check_plain OK. Whisper
+  small (sherpa-onnx, model fetched this run from the k2-fsa release into /home/claude/tts/asr): EN only the digits (6 of 150 words:
+  one, two, three, four, five, two heard as 1, 2, 3, 4, 5, 2); AR weak lines none (0-7% a line). No retakes. Cost 1,389 voice
+  characters (EN 760 + AR 629; closing lines reused), one voice run (commit acceb9f9, 21:35Z). ElevenLabs balance read before the job:
+  354,962 of 613,234 used (57.9%), about 356,351 (58.1%) after; the period resets Dec 22. The first `fetch prep thumb` run, made before
+  the voices existed, stopped at the plan with FileNotFoundError for series/voice/sm16.json, as the README says; the prep and the
+  thumbnails it had written were good.
+- Shots (flash + thumbnail), from contact sheets of both languages, each language with its own time where the builds differ:
+  toothpaste 3.2 / still 3.7 (the striped tube and the split disc); shampoo EN 5.1 / 5.5, AR 5.6 / 6.0 (the glass with oil on the water;
+  the Arabic build is about 0.5 s later); bathscale 3.6 / 4.0 (the scale on its bars; the sneaker lands behind the title in the
+  thumbnail, kept); velcro 2.7 / 3.2 (the dog with the seed).
+- Cuts (QA): English full 4:52.2 (-14.0 LUFS, true peak -1.9 dBFS; 87.5 MB from the mux, 81.3 MB after the copy re-encode at crf 22;
+  chapters 0:00 0:12 1:17 2:26 3:31 4:30), short 1:27.7 (-14.0, -2.0; 26.5 MB at crf 21); Arabic full 5:04.9 (-14.0, -2.1; 85.6 MB from
+  the mux, 79.4 MB at crf 22; chapters 0:00 0:13 1:19 2:27 3:37 4:42), short 1:31.1 (-14.0, -2.3; 26.2 MB). Looked at: the four stills
+  sheets before the long renders (plus the four Arabic boss cards at 4x: "الانحناء" clears its sub line), then contact sheets pulled
+  from the FINAL files (every 5 s from both full cuts tiled 270x480, every 3 s from both shorts, both cold opens at 4 fps, the level 4
+  clear panels at 1 fps, the last frame of both full cuts, both thumbnails): words readable, nothing cut off, the right boss on each
+  level, Arabic right to left, the YouTube card on both shorts, the subscribe pill on the last frame of the full cuts. Two things that
+  look odd on a sheet and are not defects: the bathscale build's own scene clears for half a second between "How can a chip read it?"
+  and the bridge (about 175 s in English, the same spot in Arabic), and a sampled frame that lands on a stamp's pop-in or a cross-fade
+  shows it half drawn. No blemish found. Render on 2 CPUs, the four cuts overlapping (13:42-13:56 PT): frames of the full cuts 632 s
+  (EN) and 645 s (AR), shorts 293 s (EN) and 312 s (AR). "Broken pipe / Error muxing a packet" at the end of the full renders is
+  harmless.
+- Fact check before the hand-off: every number and fact in the chips, the YouTube texts and the posts texts was found in the four
+  builds' own scripts (series/<kit>_lines.txt and _lines_ar_sa.txt). One nuance: the Arabic toothpaste build says the striped-tube
+  patent was "seventy years ago" where the English says 1955; the card shows 1955 in both languages (the same fact).
+- Hand-off: media/sm16-en.mp4 + media/sm16-ar.mp4, posts/sm16.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm16.yml (date 2026-12-07), on main with [skip ci] (no posting run, no
+  Buffer request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short 12:15
+  on Mon Dec 7 (again "push negotiation failed; proceeding anyway", then pushed, with GitHub's size warning for the two full cuts).
+  sheet.json, sm16.json, both full cuts, both thumbnails and both shorts answer 200 with the exact sizes (5,416 / 5,416 / 81,270,670 /
+  79,381,828 / 154,926 / 143,194 / 26,499,203 / 26,171,113 bytes). The Arabic Instagram/TikTok text and the YouTube texts are in the
+  narrator's easy dialect; the Arabic TikTok text has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm16's TikTok +
+  Instagram shorts stay on hold in posts/sm16.yml (its header says so), like sm11's to sm15's; a release now would only spend the last 2
+  requests. The owner's call: upgrade Buffer's API, or post media/sm11-*.mp4 to media/sm16-*.mp4 by hand (captions in posts/), or wait
+  for the reset. YouTube is not affected. The next show run expects the same for sm17.
+- Stock after sm16 (stock.py): the Mansour group lists 34 builds, 33 without hagiasophia. Free at the next run (Mon Dec 7, 13:17 PT):
+  taipei, petronas, chairlift, resurfacer, eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass
+  (all posted), offside (121), popcorn (123), blackbox (124), dubaifountain (134), fanswitch (139) (posted) and hearingaid, highlighter
+  (145, 146: posted Sat Dec 5), tapexray, dashcam (148, 149: post Sun Dec 6 06:00, 08:30 PT), bikechain, nightmirror, polarized (151-153:
+  post Sun Dec 6 13:30, 16:00, 18:30 PT) and freezerburn, plasmaball, soapbubble (154-156: post Mon Dec 7 06:00, 08:30, 11:00 PT): 27.
+  NOT free yet: studfinder, differential, aerogel (157-159, Mon Dec 7 13:30, 16:00, 18:30 PT; 157 posts 13 minutes after the next run
+  starts) and rustspray, cottoncandy, spamfilter (160-162, Tue Dec 8 06:00, 08:30, 11:00 PT). Ideas still stand: the wind (taipei,
+  petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift), the factory (sodacan, floatglass, towercrane + one);
+  the newer free builds (bikechain, nightmirror, polarized, dashcam, tapexray, hearingaid, highlighter, freezerburn, plasmaball,
+  soapbubble) can make another idea once their scripts are read.
+- Project doc claude/build-it-4-minute-show.md updated (status row 16, row 15's YouTube links from the ledger, the episode 16 format
+  bullet, its shots, icons and voice cost, stock counts).
