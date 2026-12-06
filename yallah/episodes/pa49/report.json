@@ -12,19 +12,19 @@
    ]
   },
   "slow T": {
-   "seconds": 0.2,
+   "seconds": 0.3,
    "says": [
     "/home/runner/work/test/test/darija/voice/pa49/Tsl.mp3 → 0.61s 0.67s"
    ]
   },
   "slow A": {
-   "seconds": 0.2,
+   "seconds": 0.3,
    "says": [
     "/home/runner/work/test/test/darija/voice/kids49/Asl.mp3 → 0.66s 0.65s"
    ]
   },
   "slow L": {
-   "seconds": 0.2,
+   "seconds": 0.3,
    "says": [
     "/home/runner/work/test/test/darija/voice/kids49/Lsl.mp3 → 0.69s 0.66s"
    ]
@@ -36,28 +36,28 @@
    ]
   },
   "sound": {
-   "seconds": 3.4,
+   "seconds": 4.6,
    "says": [
     "duration 1:21.70 (2451 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.662",
     "quiz 28.5667 | hard word 41.5 | end card 71.2667 | word parts (s): {'T': [0.61, 0.67], 'A': [0.66, 0.65], 'L': [0.69, 0.66]}"
    ]
   },
   "picture": {
-   "seconds": 123.3,
+   "seconds": 151.5,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 19.9
+   "frames_per_second": 16.2
   },
   "join": {
-   "seconds": 0.1,
+   "seconds": 0.2,
    "says": []
   },
   "mux": {
-   "seconds": 1.9,
+   "seconds": 2.5,
    "says": []
   },
   "takes": {
-   "seconds": 3.4,
+   "seconds": 3.8,
    "says": [
     "ok   o2      at   78.51s len 1.19s  match 0.944  (take offset +0.03s)",
     "ok   o3      at   79.95s len 0.62s  match 0.993  (take offset +0.01s)",
@@ -65,7 +65,7 @@
    ]
   },
   "frames": {
-   "seconds": 2.5,
+   "seconds": 3.2,
    "says": []
   }
  },
@@ -96,11 +96,11 @@
  "sha256": {
   "page/script.js": "25f13530f205238bf2e98c3b7332b661a64d56b634cb7bda6bb126802cd75e67",
   "page/tl.js": "d1fd4f05de549dfd6e0fa4b20024820a98d1bcd58302896e4cfe621213e9be1e",
-  "final.wav": "93a6facde7e174ba06313297f51fdbf3dbd7759a494e730119323de60b1435bd",
-  "yallah-say-pa-ep49.mp4": "82f38ffb7c35f6e62054e529f2bf56efc4c876ed3b10373b69fc79d42f259ca7"
+  "final.wav": "c6266a926353d0537382b8d2d711a075b2f25b5e9a60da174151064150a6dc58",
+  "yallah-say-pa-ep49.mp4": "de128b21348a12a71c1e60f70b97b9c06488963c4677ff4f58ef71e408d80e7b"
  },
  "video": {
-  "size": 16517074,
+  "size": 16513508,
   "frames": 2451,
   "width": 1080,
   "height": 1920,
@@ -130,5 +130,5 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 136.9
+ "seconds": 168.2
 }
