@@ -1,0 +1,40 @@
+episode: 162
+date: 2026-12-08
+video:
+  en: media/ep162-spamfilter-en.mp4
+  ar: media/ep162-spamfilter-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-08T19:00:00Z"    # 11:00 PT Tue Dec 8, after 161 (08:30 PT; 161's line 10 promises this one)
+  title: "How Does Your Email Know What Is Spam? 📧"
+  text: |
+    Your email can spot junk mail it has never seen before. 📧
+    Spammers beat any rule by changing one word, so you give the filter two piles of mail, good and junk, and it counts how often each word shows up in each pile. One word alone is blunt, so it weighs many words at once, and losing a good mail counts as worse than letting junk through. Spammers pad junk with random good words, so it looks only at the fifteen most telling ones, and when you mark a mail as junk, its junk pile grows. Years ago, Paul Graham tried one on his own mail: in one month, only four of about 1,750 junk mails got through.
+    Tag the friend whose inbox is a mess 👇
+  next: "the first webcam 📷"
+  seo: "How does your email know what is spam? Your email can spot junk mail it has never seen before. Spammers beat any rule by changing one word, so how can a filter learn what junk is? You give it two piles of mail, good and junk, and it counts how often each word shows up in each pile. One word alone is blunt: a filter that blocks the word click would also block good mail. So it weighs many words at once, and treats losing a good mail as worse than letting junk through. Spammers pad their junk with random good words, so it ignores the filler and looks only at the fifteen most telling words. They keep changing tricks, like swapping letters for numbers, so the filter keeps learning: when you mark a mail as junk, its junk pile grows. In 2002, Paul Graham tried one on his own mail, and in one month only four of about 1,750 junk mails got through. Congrats, you just built a spam filter."
+  tags:
+    tiktok: "#spamfilter #email #tech #howitworks #learnontiktok"
+    instagram: "#spamfilter #email #tech #howitworks #science"
+    youtube: "#spamfilter #email #howitworks"
+ar:
+  at:
+    default: "2026-12-08T14:00:00Z"    # Instagram 06:00 PT Tue Dec 8 = 17:00 Riyadh, 3 h after 161's (on hold, see above)
+    tiktok: "2026-12-08T14:30:00Z"     # 06:30 PT: 3 h after 161's Arabic TikTok (03:30 PT) (on hold, see above)
+  title: "كيف يعرف إيميلك الرسالة المزعجة؟ 📧"
+  text: |
+    إيميلك يعرف رسالة مزعجة ما شافها من قبل! 📧
+    المزعج يغيّر كلمة وتفشل أي قاعدة، فنعطي الفلتر كومتين من الرسائل، سليمة ومزعجة، ويعدّ كم مرة تطلع كل كلمة في كل كومة. والكلمة الوحدة ما تكفي، فيوزن كلمات كثيرة مع بعض، وخسارة رسالة سليمة أسوأ من مرور مزعجة. والمزعجين يحشون رسائلهم بكلمات عادية، فيشوف بس أقوى خمس عشرة كلمة تدل، وكل رسالة تعلّمها مزعجة تكبّر كومة المزعج. وقبل سنين جرّب بول غراهام فلتر على بريده، وفي شهر مرّت أربع رسائل بس من حوالي 1,750 رسالة مزعجة.
+    منشن اللي إيميله مليان 👇
+  next: "أول كاميرا ويب 📷"
+  seo: "كيف يعرف بريدك الإلكتروني الرسالة المزعجة؟ يستطيع بريدك أن يكتشف رسالة مزعجة لم يرها من قبل. والمرسلون المزعجون يهزمون أي قاعدة بتغيير كلمة واحدة، فكيف يتعلم الفلتر ما هو المزعج؟ نعطيه كومتين من الرسائل، سليمة ومزعجة، فيعدّ كم مرة تظهر كل كلمة في كل كومة. والكلمة الواحدة لا تكفي، فمنع كلمة «اضغط» سيمنع رسائل سليمة أيضًا، لذلك يزن كلمات كثيرة معًا، ويعدّ خسارة رسالة سليمة أسوأ من مرور رسالة مزعجة. وحين يحشو المزعجون رسائلهم بكلمات عادية عشوائية، يتجاهل الفلتر الحشو وينظر فقط إلى أقوى خمس عشرة كلمة دلالة. ويغيّرون حيلهم، مثل تبديل الحروف بأرقام، لذلك يواصل الفلتر التعلم: كل رسالة تعلّمها مزعجة تكبّر كومة المزعج. وفي سنة 2002 جرّب بول غراهام فلترًا على بريده، وفي شهر واحد مرّت أربع رسائل فقط من نحو ألف وسبعمئة وخمسين رسالة مزعجة. مبروك، لقد صنعت فلتر الرسائل المزعجة."
+  tags:
+    tiktok: "#فلتر_الرسائل #بريد_إلكتروني #تقنية #علوم #معلومات"
+    instagram: "#فلتر_الرسائل #بريد_إلكتروني #تقنية #علوم #معلومات"
+    youtube: "#فلتر_الرسائل #بريد_إلكتروني #علوم"

@@ -1,0 +1,40 @@
+episode: 161
+date: 2026-12-08
+video:
+  en: media/ep161-cottoncandy-en.mp4
+  ar: media/ep161-cottoncandy-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-08T16:30:00Z"    # 08:30 PT Tue Dec 8, after 160 (06:00 PT; 160's line 10 promises this one)
+  title: "How Is Cotton Candy Made From Sugar? 🍭"
+  text: |
+    A dentist helped invent cotton candy. 🍭
+    Sugar is hard little crystals, like sand, so how do you turn it into soft threads? A spinning head melts the sugar with heaters and flings it out through tiny holes, and the threads fly into the open air and cool in a flash, so the sugar has no time to form crystals. The head spins about 3,400 times a minute. The first machines shook themselves apart, so a spring base was added in 1949, and factories seal the candy in plastic bags because sugar pulls water out of the air.
+    Tag the friend with the sweet tooth 👇
+  next: "a spam filter 📧"
+  seo: "How is cotton candy made from sugar? Sugar is hard little crystals, like sand, so how do you turn it into soft threads? A machine melts it in a spinning head: heaters melt the sugar, and the spin flings it out through tiny holes. If melted sugar cools slowly, it has time to set into hard crystals, so the threads fly into the open air and cool in a flash, and the sugar has no time to form crystals. The head spins about 3,400 times a minute. The first machines rattled and shook themselves apart, so in 1949 a spring base was added, and the machine lasted longer. Sugar pulls water out of the air, so on a humid day cotton candy turns to goo, and factories seal it in plastic bags that keep the water out. At the 1904 world's fair, the two inventors, one of them a dentist, sold 68,655 boxes. Congrats, you just built cotton candy."
+  tags:
+    tiktok: "#cottoncandy #sugar #science #howitworks #learnontiktok"
+    instagram: "#cottoncandy #sugar #candy #howitworks #science"
+    youtube: "#cottoncandy #sugar #howitworks"
+ar:
+  at:
+    default: "2026-12-08T11:00:00Z"    # Instagram 03:00 PT Tue Dec 8 = 14:00 Riyadh, 3 h after 160's (on hold, see above)
+    tiktok: "2026-12-08T11:30:00Z"     # 03:30 PT: 3 h after 160's Arabic TikTok (00:30 PT) (on hold, see above)
+  title: "كيف يُصنع غزل البنات من السكر؟ 🍭"
+  text: |
+    طبيب أسنان ساعد في اختراع غزل البنات! 🍭
+    السكر حبات صلبة صغيرة مثل الرمل، فكيف تحوّله خيوط ناعمة؟ الجهاز يذوّبه في راس يلف، والسخانات تذوّبه واللف يطلعه من ثقوب صغيرة، والخيوط تطير في الهوا وتبرد بسرعة، عشان ما يلحق السكر يصير حبات. وأول الأجهزة كانت تهتز وتتفكك، فحطوا لها قاعدة بزنبرك سنة 1949. والسكر يسحب الموية من الهوا، عشان كذا المصانع تغلّفه في أكياس بلاستيك.
+    منشن اللي يحب الحلويات 👇
+  next: "فلتر الرسائل المزعجة 📧"
+  seo: "كيف يُصنع غزل البنات من السكر؟ السكر حبات صلبة صغيرة مثل الرمل، فكيف نحوّله إلى خيوط ناعمة؟ يذوّب الجهاز السكر داخل رأس يدور، فتذيبه السخانات ويقذفه الدوران عبر ثقوب صغيرة. ولو برد السكر المذاب ببطء لوجد وقتًا ليتجمد حبات صلبة، لذلك تطير الخيوط في الهواء الطلق وتبرد بسرعة فلا يلحق السكر أن يتحول إلى حبات. ويدور الرأس نحو ثلاثة آلاف وأربعمئة دورة في الدقيقة. وكانت أولى الأجهزة تهتز وتتفكك، فأُضيفت إليها قاعدة بزنبرك سنة 1949 فعاشت أطول. والسكر يسحب الماء من الهواء، فيصير غزل البنات لزجًا في الجو الرطب، ولذلك تغلّفه المصانع في أكياس بلاستيك تمنع الماء. وفي المعرض العالمي سنة 1904 باع المخترعان، وأحدهما طبيب أسنان، قرابة سبعين ألف علبة. مبروك، لقد صنعت غزل البنات."
+  tags:
+    tiktok: "#غزل_البنات #سكر #حلويات #علوم #معلومات"
+    instagram: "#غزل_البنات #سكر #حلويات #علوم #معلومات"
+    youtube: "#غزل_البنات #سكر #علوم"

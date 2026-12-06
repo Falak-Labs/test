@@ -1,0 +1,40 @@
+episode: 160
+date: 2026-12-08
+video:
+  en: media/ep160-rustspray-en.mp4
+  ar: media/ep160-rustspray-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-08T14:00:00Z"    # 06:00 PT Tue Dec 8, first slot of Tuesday (Monday is full with 154-159)
+  title: "Why Does a Spray Push Water Off Metal? 💦"
+  text: |
+    The spray in your garage was first made to protect a rocket. 🚀
+    Rust needs water, so a company set out to make a liquid that chases water away. A thin oil spreads over the metal and pushes the water aside, but a mix that does that is hard to get right: the name says it, water displacement, fortieth try. They put it in a spray can, and in 1958 it reached store shelves. The recipe is a trade secret, but a lab tested a can in 2009 and found light oils and mineral oil, the oil in baby oil.
+    Tag the friend who never gives up 👇
+  next: "cotton candy 🍭"
+  seo: "Why does a spray push water off metal? Water on steel means rust, so how can a spray push water off metal? A company set out to make a rust fighter for planes and rockets. Rust needs water, so a liquid that chases water away stops it. A mix that pushes water off steel is hard to get right, so the team kept testing until the fortieth try worked, and the name of the spray says it: water displacement, fortieth try. A thin oil spreads over the metal and pushes the water aside. A tin of liquid is awkward to use at home, so they put it in a spray can, and in 1958 it reached store shelves. The recipe is a trade secret, so nobody outside the company knows what is inside, but in 2009 a lab tested a can and found light oils and mineral oil, the oil in baby oil. Congrats, you just built a rust-fighting spray."
+  tags:
+    tiktok: "#rust #garage #diy #howitworks #learnontiktok"
+    instagram: "#rust #garage #diy #howitworks #science"
+    youtube: "#rust #garage #howitworks"
+ar:
+  at:
+    default: "2026-12-08T08:00:00Z"    # Instagram 00:00 PT Tue Dec 8 = 11:00 Riyadh, first slot of Tuesday (on hold, see above)
+    tiktok: "2026-12-08T08:30:00Z"     # 00:30 PT (on hold, see above)
+  title: "ليش بخاخ يطرد الموية عن المعدن؟ 💦"
+  text: |
+    بخاخ الكراج انصنع أول شي عشان يحمي صاروخ! 🚀
+    الصدأ يحتاج موية، فقررت شركة تسوي سائل يطرد الموية. زيت رفيع ينتشر على المعدن ويزيح الموية، بس خلطة زي كذا صعب تضبطها، واسمه نفسه يقول: إزاحة الموية، المحاولة الأربعين. وحطوه في بخاخ، وسنة 1958 وصل الرفوف. والوصفة سر تجاري، بس فحص مختبر علبة سنة 2009 ولقى زيوت خفيفة وزيت معدني، نفس زيت الأطفال.
+    منشن اللي ما يستسلم 👇
+  next: "غزل البنات 🍭"
+  seo: "لماذا يطرد بخاخ الماء عن المعدن؟ الماء على الحديد يعني صدأ، فكيف يدفع بخاخ الماء بعيدًا عن المعدن؟ أرادت شركة صنع سائل يحارب الصدأ في الطائرات والصواريخ، والصدأ يحتاج إلى الماء، فالسائل الذي يطرد الماء يوقفه. وخلطة تدفع الماء عن الحديد صعبة الضبط، فواصل الفريق التجارب حتى نجحت المحاولة الأربعون، واسم البخاخ نفسه يقول ذلك: إزاحة الماء، المحاولة الأربعون. زيت رفيع ينتشر على المعدن ويزيح الماء جانبًا. ولأن سائلًا في علبة صفيح صعب الاستخدام في البيت، وضعوه في بخاخ، ووصل إلى الرفوف سنة 1958. والوصفة سر تجاري، فلا يعرف أحد خارج الشركة ما فيها، لكن مختبرًا فحص علبة سنة 2009 ووجد زيوتًا خفيفة وزيتًا معدنيًا، وهو الزيت الذي في زيت الأطفال. مبروك، لقد صنعت بخاخًا يحارب الصدأ."
+  tags:
+    tiktok: "#الصدأ #كراج #علوم #معلومات #ورشة"
+    instagram: "#الصدأ #كراج #علوم #معلومات #ورشة"
+    youtube: "#الصدأ #كراج #علوم"
