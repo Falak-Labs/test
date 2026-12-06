@@ -1,0 +1,1143 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.126,
+ "words": 204,
+ "words_per_sec": 2.87,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.378,
+   "text": "The spray in your garage was first made to protect a rocket.",
+   "words": [
+    {
+     "w": "The",
+     "start": 0.0,
+     "end": 0.061
+    },
+    {
+     "w": "spray",
+     "start": 0.141,
+     "end": 0.461
+    },
+    {
+     "w": "in",
+     "start": 0.541,
+     "end": 0.621
+    },
+    {
+     "w": "your",
+     "start": 0.661,
+     "end": 0.701
+    },
+    {
+     "w": "garage",
+     "start": 0.781,
+     "end": 1.341
+    },
+    {
+     "w": "was",
+     "start": 1.461,
+     "end": 1.581
+    },
+    {
+     "w": "first",
+     "start": 1.661,
+     "end": 1.901
+    },
+    {
+     "w": "made",
+     "start": 1.981,
+     "end": 2.221
+    },
+    {
+     "w": "to",
+     "start": 2.261,
+     "end": 2.301
+    },
+    {
+     "w": "protect",
+     "start": 2.381,
+     "end": 2.701
+    },
+    {
+     "w": "a",
+     "start": 2.741,
+     "end": 2.781
+    },
+    {
+     "w": "rocket.",
+     "start": 2.861,
+     "end": 3.581
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.728,
+   "end": 9.067,
+   "text": "But water on steel means rust. So how can a spray push water off metal?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.728,
+     "end": 3.878
+    },
+    {
+     "w": "water",
+     "start": 4.038,
+     "end": 4.278
+    },
+    {
+     "w": "on",
+     "start": 4.358,
+     "end": 4.518
+    },
+    {
+     "w": "steel",
+     "start": 4.678,
+     "end": 5.078
+    },
+    {
+     "w": "means",
+     "start": 5.158,
+     "end": 5.398
+    },
+    {
+     "w": "rust.",
+     "start": 5.478,
+     "end": 6.248
+    },
+    {
+     "w": "So",
+     "start": 6.368,
+     "end": 6.488
+    },
+    {
+     "w": "how",
+     "start": 6.648,
+     "end": 6.808
+    },
+    {
+     "w": "can",
+     "start": 6.888,
+     "end": 6.968
+    },
+    {
+     "w": "a",
+     "start": 7.048,
+     "end": 7.128
+    },
+    {
+     "w": "spray",
+     "start": 7.248,
+     "end": 7.528
+    },
+    {
+     "w": "push",
+     "start": 7.688,
+     "end": 7.928
+    },
+    {
+     "w": "water",
+     "start": 8.008,
+     "end": 8.328
+    },
+    {
+     "w": "off",
+     "start": 8.408,
+     "end": 8.568
+    },
+    {
+     "w": "metal?",
+     "start": 8.648,
+     "end": 9.208
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.417,
+   "end": 17.336,
+   "text": "So a company set out to make a rust fighter for planes and rockets. Rust needs water, so a liquid that chases water away stops it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.417,
+     "end": 9.653
+    },
+    {
+     "w": "a",
+     "start": 9.893,
+     "end": 9.973
+    },
+    {
+     "w": "company",
+     "start": 10.173,
+     "end": 10.373
+    },
+    {
+     "w": "set",
+     "start": 10.453,
+     "end": 10.533
+    },
+    {
+     "w": "out",
+     "start": 10.613,
+     "end": 10.693
+    },
+    {
+     "w": "to",
+     "start": 10.733,
+     "end": 10.773
+    },
+    {
+     "w": "make",
+     "start": 10.853,
+     "end": 10.933
+    },
+    {
+     "w": "a",
+     "start": 11.013,
+     "end": 11.053
+    },
+    {
+     "w": "rust",
+     "start": 11.093,
+     "end": 11.333
+    },
+    {
+     "w": "fighter",
+     "start": 11.413,
+     "end": 11.733
+    },
+    {
+     "w": "for",
+     "start": 11.813,
+     "end": 11.893
+    },
+    {
+     "w": "planes",
+     "start": 11.973,
+     "end": 12.293
+    },
+    {
+     "w": "and",
+     "start": 12.373,
+     "end": 12.453
+    },
+    {
+     "w": "rockets.",
+     "start": 12.573,
+     "end": 13.293
+    },
+    {
+     "w": "Rust",
+     "start": 13.333,
+     "end": 13.613
+    },
+    {
+     "w": "needs",
+     "start": 13.733,
+     "end": 13.853
+    },
+    {
+     "w": "water,",
+     "start": 13.933,
+     "end": 14.543
+    },
+    {
+     "w": "so",
+     "start": 14.623,
+     "end": 14.863
+    },
+    {
+     "w": "a",
+     "start": 14.943,
+     "end": 15.023
+    },
+    {
+     "w": "liquid",
+     "start": 15.103,
+     "end": 15.343
+    },
+    {
+     "w": "that",
+     "start": 15.423,
+     "end": 15.503
+    },
+    {
+     "w": "chases",
+     "start": 15.583,
+     "end": 15.903
+    },
+    {
+     "w": "water",
+     "start": 15.983,
+     "end": 16.223
+    },
+    {
+     "w": "away",
+     "start": 16.423,
+     "end": 16.623
+    },
+    {
+     "w": "stops",
+     "start": 16.783,
+     "end": 17.103
+    },
+    {
+     "w": "it.",
+     "start": 17.183,
+     "end": 17.503
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 17.686,
+   "end": 21.168,
+   "text": "But a mix that pushes water off steel is hard to get right.",
+   "words": [
+    {
+     "w": "But",
+     "start": 17.686,
+     "end": 17.813
+    },
+    {
+     "w": "a",
+     "start": 17.852,
+     "end": 17.892
+    },
+    {
+     "w": "mix",
+     "start": 17.973,
+     "end": 18.212
+    },
+    {
+     "w": "that",
+     "start": 18.293,
+     "end": 18.372
+    },
+    {
+     "w": "pushes",
+     "start": 18.453,
+     "end": 18.773
+    },
+    {
+     "w": "water",
+     "start": 18.852,
+     "end": 19.092
+    },
+    {
+     "w": "off",
+     "start": 19.172,
+     "end": 19.412
+    },
+    {
+     "w": "steel",
+     "start": 19.493,
+     "end": 19.892
+    },
+    {
+     "w": "is",
+     "start": 19.973,
+     "end": 20.133
+    },
+    {
+     "w": "hard",
+     "start": 20.212,
+     "end": 20.453
+    },
+    {
+     "w": "to",
+     "start": 20.493,
+     "end": 20.532
+    },
+    {
+     "w": "get",
+     "start": 20.613,
+     "end": 20.692
+    },
+    {
+     "w": "right.",
+     "start": 20.773,
+     "end": 21.332
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 21.518,
+   "end": 25.078,
+   "text": "So the team kept testing until the fortieth try worked.",
+   "words": [
+    {
+     "w": "So",
+     "start": 21.518,
+     "end": 21.678
+    },
+    {
+     "w": "the",
+     "start": 21.718,
+     "end": 21.758
+    },
+    {
+     "w": "team",
+     "start": 21.838,
+     "end": 22.078
+    },
+    {
+     "w": "kept",
+     "start": 22.158,
+     "end": 22.398
+    },
+    {
+     "w": "testing",
+     "start": 22.478,
+     "end": 23.038
+    },
+    {
+     "w": "until",
+     "start": 23.198,
+     "end": 23.438
+    },
+    {
+     "w": "the",
+     "start": 23.518,
+     "end": 23.598
+    },
+    {
+     "w": "fortieth",
+     "start": 23.678,
+     "end": 24.078
+    },
+    {
+     "w": "try",
+     "start": 24.158,
+     "end": 24.478
+    },
+    {
+     "w": "worked.",
+     "start": 24.558,
+     "end": 25.198
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.428,
+   "end": 28.232,
+   "text": "But a tin of liquid is awkward to use at home.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.428,
+     "end": 25.588
+    },
+    {
+     "w": "a",
+     "start": 25.628,
+     "end": 25.668
+    },
+    {
+     "w": "tin",
+     "start": 25.748,
+     "end": 25.908
+    },
+    {
+     "w": "of",
+     "start": 25.948,
+     "end": 25.988
+    },
+    {
+     "w": "liquid",
+     "start": 26.148,
+     "end": 26.548
+    },
+    {
+     "w": "is",
+     "start": 26.668,
+     "end": 26.788
+    },
+    {
+     "w": "awkward",
+     "start": 26.868,
+     "end": 27.268
+    },
+    {
+     "w": "to",
+     "start": 27.308,
+     "end": 27.348
+    },
+    {
+     "w": "use",
+     "start": 27.428,
+     "end": 27.588
+    },
+    {
+     "w": "at",
+     "start": 27.668,
+     "end": 27.748
+    },
+    {
+     "w": "home.",
+     "start": 27.828,
+     "end": 28.388
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.582,
+   "end": 33.435,
+   "text": "So they put it in a spray can, and in 1958 it reached store shelves.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.582,
+     "end": 28.822
+    },
+    {
+     "w": "they",
+     "start": 28.982,
+     "end": 29.142
+    },
+    {
+     "w": "put",
+     "start": 29.222,
+     "end": 29.302
+    },
+    {
+     "w": "it",
+     "start": 29.342,
+     "end": 29.382
+    },
+    {
+     "w": "in",
+     "start": 29.422,
+     "end": 29.462
+    },
+    {
+     "w": "a",
+     "start": 29.542,
+     "end": 29.622
+    },
+    {
+     "w": "spray",
+     "start": 29.702,
+     "end": 29.862
+    },
+    {
+     "w": "can,",
+     "start": 29.942,
+     "end": 30.422
+    },
+    {
+     "w": "and",
+     "start": 30.542,
+     "end": 30.662
+    },
+    {
+     "w": "in",
+     "start": 30.742,
+     "end": 30.902
+    },
+    {
+     "w": "1958",
+     "start": 30.982,
+     "end": 31.862
+    },
+    {
+     "w": "it",
+     "start": 32.102,
+     "end": 32.182
+    },
+    {
+     "w": "reached",
+     "start": 32.262,
+     "end": 32.502
+    },
+    {
+     "w": "store",
+     "start": 32.582,
+     "end": 32.822
+    },
+    {
+     "w": "shelves.",
+     "start": 32.902,
+     "end": 33.542
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.785,
+   "end": 38.876,
+   "text": "But the recipe is a trade secret, so nobody outside the company knows what is inside.",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.785,
+     "end": 33.926
+    },
+    {
+     "w": "the",
+     "start": 33.966,
+     "end": 34.006
+    },
+    {
+     "w": "recipe",
+     "start": 34.086,
+     "end": 34.566
+    },
+    {
+     "w": "is",
+     "start": 34.646,
+     "end": 34.726
+    },
+    {
+     "w": "a",
+     "start": 34.806,
+     "end": 34.886
+    },
+    {
+     "w": "trade",
+     "start": 35.046,
+     "end": 35.206
+    },
+    {
+     "w": "secret,",
+     "start": 35.366,
+     "end": 35.976
+    },
+    {
+     "w": "so",
+     "start": 36.096,
+     "end": 36.216
+    },
+    {
+     "w": "nobody",
+     "start": 36.296,
+     "end": 36.616
+    },
+    {
+     "w": "outside",
+     "start": 36.816,
+     "end": 37.016
+    },
+    {
+     "w": "the",
+     "start": 37.056,
+     "end": 37.096
+    },
+    {
+     "w": "company",
+     "start": 37.176,
+     "end": 37.576
+    },
+    {
+     "w": "knows",
+     "start": 37.656,
+     "end": 37.896
+    },
+    {
+     "w": "what",
+     "start": 37.976,
+     "end": 38.056
+    },
+    {
+     "w": "is",
+     "start": 38.136,
+     "end": 38.216
+    },
+    {
+     "w": "inside.",
+     "start": 38.496,
+     "end": 39.016
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.226,
+   "end": 45.902,
+   "text": "So in 2009 a lab tested a can. It found light oils and mineral oil, the oil in baby oil.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.226,
+     "end": 39.466
+    },
+    {
+     "w": "in",
+     "start": 39.626,
+     "end": 39.706
+    },
+    {
+     "w": "2009",
+     "start": 39.786,
+     "end": 40.586
+    },
+    {
+     "w": "a",
+     "start": 40.826,
+     "end": 40.906
+    },
+    {
+     "w": "lab",
+     "start": 40.986,
+     "end": 41.226
+    },
+    {
+     "w": "tested",
+     "start": 41.306,
+     "end": 41.626
+    },
+    {
+     "w": "a",
+     "start": 41.666,
+     "end": 41.706
+    },
+    {
+     "w": "can.",
+     "start": 41.786,
+     "end": 42.356
+    },
+    {
+     "w": "It",
+     "start": 42.436,
+     "end": 42.516
+    },
+    {
+     "w": "found",
+     "start": 42.636,
+     "end": 42.756
+    },
+    {
+     "w": "light",
+     "start": 42.836,
+     "end": 42.996
+    },
+    {
+     "w": "oils",
+     "start": 43.156,
+     "end": 43.476
+    },
+    {
+     "w": "and",
+     "start": 43.556,
+     "end": 43.636
+    },
+    {
+     "w": "mineral",
+     "start": 43.716,
+     "end": 44.036
+    },
+    {
+     "w": "oil,",
+     "start": 44.116,
+     "end": 44.616
+    },
+    {
+     "w": "the",
+     "start": 44.696,
+     "end": 44.776
+    },
+    {
+     "w": "oil",
+     "start": 44.856,
+     "end": 45.016
+    },
+    {
+     "w": "in",
+     "start": 45.096,
+     "end": 45.176
+    },
+    {
+     "w": "baby",
+     "start": 45.256,
+     "end": 45.496
+    },
+    {
+     "w": "oil.",
+     "start": 45.576,
+     "end": 46.056
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.252,
+   "end": 49.789,
+   "text": "Follow along, because next we are building cotton candy.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.252,
+     "end": 46.564
+    },
+    {
+     "w": "along,",
+     "start": 46.804,
+     "end": 47.204
+    },
+    {
+     "w": "because",
+     "start": 47.364,
+     "end": 47.524
+    },
+    {
+     "w": "next",
+     "start": 47.604,
+     "end": 48.004
+    },
+    {
+     "w": "we",
+     "start": 48.164,
+     "end": 48.244
+    },
+    {
+     "w": "are",
+     "start": 48.324,
+     "end": 48.404
+    },
+    {
+     "w": "building",
+     "start": 48.564,
+     "end": 48.724
+    },
+    {
+     "w": "cotton",
+     "start": 48.804,
+     "end": 49.124
+    },
+    {
+     "w": "candy.",
+     "start": 49.204,
+     "end": 49.924
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.139,
+   "end": 57.06,
+   "text": "A thin oil spreads over the metal and pushes the water aside. The name says it: water displacement, fortieth try.",
+   "words": [
+    {
+     "w": "A",
+     "start": 50.139,
+     "end": 50.29
+    },
+    {
+     "w": "thin",
+     "start": 50.37,
+     "end": 50.53
+    },
+    {
+     "w": "oil",
+     "start": 50.69,
+     "end": 50.93
+    },
+    {
+     "w": "spreads",
+     "start": 51.01,
+     "end": 51.41
+    },
+    {
+     "w": "over",
+     "start": 51.49,
+     "end": 51.57
+    },
+    {
+     "w": "the",
+     "start": 51.65,
+     "end": 51.73
+    },
+    {
+     "w": "metal",
+     "start": 51.93,
+     "end": 52.13
+    },
+    {
+     "w": "and",
+     "start": 52.25,
+     "end": 52.37
+    },
+    {
+     "w": "pushes",
+     "start": 52.49,
+     "end": 52.77
+    },
+    {
+     "w": "the",
+     "start": 52.81,
+     "end": 52.85
+    },
+    {
+     "w": "water",
+     "start": 52.93,
+     "end": 53.17
+    },
+    {
+     "w": "aside.",
+     "start": 53.41,
+     "end": 53.84
+    },
+    {
+     "w": "The",
+     "start": 53.92,
+     "end": 54.0
+    },
+    {
+     "w": "name",
+     "start": 54.08,
+     "end": 54.16
+    },
+    {
+     "w": "says",
+     "start": 54.24,
+     "end": 54.48
+    },
+    {
+     "w": "it:",
+     "start": 54.56,
+     "end": 54.88
+    },
+    {
+     "w": "water",
+     "start": 55.0,
+     "end": 55.12
+    },
+    {
+     "w": "displacement,",
+     "start": 55.2,
+     "end": 56.03
+    },
+    {
+     "w": "fortieth",
+     "start": 56.11,
+     "end": 56.51
+    },
+    {
+     "w": "try.",
+     "start": 56.59,
+     "end": 57.23
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.41,
+   "end": 62.609,
+   "text": "It took forty tries to get the mix right, and it reached store shelves in 1958.",
+   "words": [
+    {
+     "w": "It",
+     "start": 57.41,
+     "end": 57.54
+    },
+    {
+     "w": "took",
+     "start": 57.66,
+     "end": 57.78
+    },
+    {
+     "w": "forty",
+     "start": 57.94,
+     "end": 58.26
+    },
+    {
+     "w": "tries",
+     "start": 58.34,
+     "end": 58.74
+    },
+    {
+     "w": "to",
+     "start": 58.82,
+     "end": 58.86
+    },
+    {
+     "w": "get",
+     "start": 58.9,
+     "end": 58.98
+    },
+    {
+     "w": "the",
+     "start": 59.06,
+     "end": 59.1
+    },
+    {
+     "w": "mix",
+     "start": 59.14,
+     "end": 59.38
+    },
+    {
+     "w": "right,",
+     "start": 59.46,
+     "end": 59.94
+    },
+    {
+     "w": "and",
+     "start": 59.98,
+     "end": 60.02
+    },
+    {
+     "w": "it",
+     "start": 60.1,
+     "end": 60.18
+    },
+    {
+     "w": "reached",
+     "start": 60.22,
+     "end": 60.5
+    },
+    {
+     "w": "store",
+     "start": 60.62,
+     "end": 60.74
+    },
+    {
+     "w": "shelves",
+     "start": 60.82,
+     "end": 61.14
+    },
+    {
+     "w": "in",
+     "start": 61.22,
+     "end": 61.38
+    },
+    {
+     "w": "1958.",
+     "start": 61.46,
+     "end": 62.82
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.959,
+   "end": 66.315,
+   "text": "And congrats, you just built a rust-fighting spray yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.959,
+     "end": 63.119
+    },
+    {
+     "w": "congrats,",
+     "start": 63.199,
+     "end": 63.999
+    },
+    {
+     "w": "you",
+     "start": 64.079,
+     "end": 64.159
+    },
+    {
+     "w": "just",
+     "start": 64.239,
+     "end": 64.399
+    },
+    {
+     "w": "built",
+     "start": 64.519,
+     "end": 64.639
+    },
+    {
+     "w": "a",
+     "start": 64.679,
+     "end": 64.719
+    },
+    {
+     "w": "rust-fighting",
+     "start": 64.799,
+     "end": 65.279
+    },
+    {
+     "w": "spray",
+     "start": 65.359,
+     "end": 65.599
+    },
+    {
+     "w": "yourself.",
+     "start": 65.679,
+     "end": 66.479
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.665,
+   "end": 71.126,
+   "text": "And next time your plan fails, remember this spray needed forty tries.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.665,
+     "end": 66.78
+    },
+    {
+     "w": "next",
+     "start": 66.86,
+     "end": 67.02
+    },
+    {
+     "w": "time",
+     "start": 67.1,
+     "end": 67.18
+    },
+    {
+     "w": "your",
+     "start": 67.26,
+     "end": 67.34
+    },
+    {
+     "w": "plan",
+     "start": 67.46,
+     "end": 67.58
+    },
+    {
+     "w": "fails,",
+     "start": 67.66,
+     "end": 68.3
+    },
+    {
+     "w": "remember",
+     "start": 68.54,
+     "end": 68.78
+    },
+    {
+     "w": "this",
+     "start": 69.09,
+     "end": 69.33
+    },
+    {
+     "w": "spray",
+     "start": 69.41,
+     "end": 69.65
+    },
+    {
+     "w": "needed",
+     "start": 69.73,
+     "end": 70.05
+    },
+    {
+     "w": "forty",
+     "start": 70.13,
+     "end": 70.41
+    },
+    {
+     "w": "tries.",
+     "start": 70.45,
+     "end": 71.25
+    }
+   ]
+  }
+ ]
+}
