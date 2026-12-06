@@ -1,0 +1,234 @@
+{
+ "slug": "ep158-differential",
+ "kit": "differential",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "One of your car's wheels spins faster every time you turn.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But one engine turns both wheels. So how can one spin faster?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So small gears sit between them. The outer wheel rolls farther, so they let it spin faster.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the push goes to the easiest wheel. On ice, one wheel spins and takes it all.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So makers add a limited slip. Clutch plates link the wheels, so the grippy one still gets pushed.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a wheel lifted into the air spins freely, and the car stays stuck.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So off-road cars use a locking differential. It splits the push fifty-fifty.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But locked wheels cannot differ, so on a road a tire would drag in every turn.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So new cars use sensors. They brake the spinning wheel, so the push moves to the grippy one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building frozen smoke.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The wheels differ because the gears between them spin. One gains speed, the other loses it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In a quarter turn, the outer wheel rolls over two meters farther, as tall as a door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a car differential yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And a simple differential is a group project. The laziest wheel gets all the effort.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.5,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/203",
+   "mix_lines_off": [
+    "L 7 2 diff  | So off-road cars use a locking differential. It splits the push 50/50.",
+    "L 9 1 diff  | So, new cars use sensors. They break the spinning wheel so the push moves to the grippy one.",
+    "L11 1 diff  | The wheels differ because the gears between them spin. One gain speed, the other loses it."
+   ],
+   "size_mb": 12.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "عجلة من سيارتك تلف أسرع من الثانية كل ما تلف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس المحرك يدوّر العجلتين مع بعض. كيف وحدة تلف أسرع؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فيحطون بينهم تروس صغيرة. العجلة اللي برا تمشي أكثر، فالتروس تسرّعها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الدفع يروح للعجلة الأسهل. على الجليد، عجلة تاخذ كل الدفع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيضيفون قفل جزئي. صفايح تربط العجلتين، فاللي تمسك تاخذ دفع بعد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس عجلة مرفوعة في الهوا تلف فاضي، والسيارة تعلق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فسيارات الطرق الوعرة تستخدم قفل كامل. يقسم الدفع نص ونص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس العجلات المقفولة ما تختلف. على الشارع، إطار يحتك كل لفة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالجديدة تستخدم حساسات. تفرمل العجلة الفاضية، والدفع يروح للي تمسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الدخان المتجمد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "تختلف لأن بينها تروس تلف. وحدة تكسب سرعة، والثانية تخسرها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "في ربع لفة، العجلة اللي برا تقطع أكثر من مترين زيادة، طول باب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت دفرنس سيارة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والدفرنس البسيط مثل شغل المجموعة: الكسلانة تاخذ كل الجهد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.5,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.8,
+   "cover": true
+  }
+ }
+}

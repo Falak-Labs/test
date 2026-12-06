@@ -1,0 +1,7 @@
+differential_ar_sa: 77.52s, 2325 frames
+cover out/differential_ar_sa/cover.png: ['دفرنس', 'سيارة'] (frame 0 of the video)
+video done in 356s
+audio done
+final out/differential_ar_sa/differential_ar_sa_final.mp4
+QA  duration 77.50s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2325
+QA sheet out/differential_ar_sa/qa_sheet.png
