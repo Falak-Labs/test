@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Sandwich",
+  "parts": [
+   "Sand",
+   "wich"
+  ],
+  "say": [
+   "SAN",
+   "wich"
+  ],
+  "tts": [
+   "San",
+   "wich"
+  ],
+  "slow": "San... wich.",
+  "mean": "ساندويتش",
+  "ar": {
+   "ma": "ساندويتش",
+   "pa": "ساندويتش"
+  }
+ },
+ "en": [
+  [
+   "I'm hungry.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "What do you have?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "One, please.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Is it fresh?",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Sandwich",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Sandwich fiha D, walakin kaysket! Wach t9der takol D? Bqa 7ta l-akhir!",
+    "Sandwich فيها D، ولكن كيسكت! واش تقدر تاكل D؟ بقا حتى للآخر!",
+    "Sandwich has a D, but it stays quiet! Can you eat a D? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "ساندويتش",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Jew3an.",
+    "جوعان."
+   ],
+   [
+    "Ach 3ndk?",
+    "اش عندك؟"
+   ],
+   [
+    "Wa7d, 3afak.",
+    "واحد، عافاك."
+   ],
+   [
+    "Wach tari?",
+    "واش طري؟"
+   ],
+   [
+    "Bnina bzzaf!",
+    "بنينة بزاف!"
+   ]
+  ],
+  "ph5": [
+   "It tastes great!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat a sandwich for lunch.",
+   "hot": [
+    3
+   ],
+   "dz": "Kanakol sandwich f lghda.",
+   "ar": "كناكل ساندويتش ف الغدا."
+  },
+  "ah": [
+   "سان",
+   "ويتش"
+  ],
+  "mean": "ساندويتش",
+  "hookq": "فين D؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Sandwich fiha D, bas bt-sket! Btiqdar takol D? Dallak la-akher!",
+    "Sandwich فيها D، بس بتسكت! بتقدر تاكل D؟ ضلك للآخر!",
+    "Sandwich has a D, but it stays quiet! Can you eat a D? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "ساندويتش",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ana ju3an.",
+    "أنا جوعان."
+   ],
+   [
+    "Shu 3indak?",
+    "شو عندك؟"
+   ],
+   [
+    "Wa7de, min fadlak.",
+    "وحدة، من فضلك."
+   ],
+   [
+    "Hay tazeh?",
+    "هاي طازة؟"
+   ],
+   [
+    "Ta3me kteer!",
+    "طعمة كتير!"
+   ]
+  ],
+  "ph5": [
+   "It tastes great!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat a sandwich for lunch.",
+   "hot": [
+    3
+   ],
+   "dz": "Bakol sandwich 3al-ghada.",
+   "ar": "باكل ساندويتش عالغدا."
+  },
+  "ah": [
+   "سان",
+   "ويتش"
+  ],
+  "mean": "ساندويتش",
+  "hookq": "وين D؟",
+  "stay": "ضلك للآخر!"
+ }
+}

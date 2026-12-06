@@ -1,0 +1,12 @@
+# Yallah Say, episode 51 (pa): five phrases, quiz, hard word (Machine) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Machine فيها CH، بس بتنلفظ SH! ليش؟ ضلك للآخر!
+T | p01t | هاي شغالة؟
+T | p02t | شغلها، من فضلك.
+T | p03t | هاي عالية كتير!
+T | p04t | بتقدر تصلحها؟
+T | p05t | تمام كتير!
+T | tw | Machine.
+T | w6 | Good job! Machine!
+T | v2 | عندنا ماشين جديدة.
+T | Tsl | Ma... sheen.

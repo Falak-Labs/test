@@ -1,0 +1,12 @@
+# Yallah Say, episode 50: the pupils' English lines that both dialects share (hard word: Autumn).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | It is getting cold.
+L | p02k | I love the leaves.
+A | p03k | Let's go for a walk.
+L | p04k | Look at the colours!
+A | p05k | What a beautiful day!
+A | w5 | Autumn!
+L | v1 | Autumn is my favourite season.
+L | Lw | Autumn!
+A | Asl | Aw... tum.
+L | Lsl | Aw... tum.

@@ -1,0 +1,12 @@
+# Yallah Say, episode 49: the pupils' English lines that both dialects share (hard word: Sandwich).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I'm hungry.
+L | p02k | What do you have?
+A | p03k | One, please.
+L | p04k | Is it fresh?
+A | p05k | It tastes great!
+A | w5 | Sandwich!
+L | v1 | I eat a sandwich for lunch.
+L | Lw | Sandwich!
+A | Asl | San... wich.
+L | Lsl | San... wich.

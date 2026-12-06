@@ -1,0 +1,12 @@
+# Yallah Say, episode 49 (pa): five phrases, quiz, hard word (Sandwich) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Sandwich فيها D، بس بتسكت! بتقدر تاكل D؟ ضلك للآخر!
+T | p01t | أنا جوعان.
+T | p02t | شو عندك؟
+T | p03t | وحدة، من فضلك.
+T | p04t | هاي طازة؟
+T | p05t | طعمة كتير!
+T | tw | Sandwich.
+T | w6 | Good job! Sandwich!
+T | v2 | باكل ساندويتش عالغدا.
+T | Tsl | San... wich.
