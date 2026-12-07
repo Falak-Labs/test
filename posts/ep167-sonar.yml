@@ -1,0 +1,40 @@
+episode: 167
+date: 2026-12-09
+video:
+  en: media/ep167-sonar-en.mp4
+  ar: media/ep167-sonar-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-09T16:30:00Z"    # 08:30 PT Wed Dec 9, after 166 (06:00 PT; 166's line 10 promises this one)
+  title: "How Did Ships Learn to Hear Icebergs? 🚢"
+  text: |
+    A ship can hear an iceberg it cannot see. 🚢
+    Fog hides ice until it is close, so an inventor built a steel tube that sends sound through the water and hears it come back. In 1914 a ship sent a sound at a tall iceberg, and a little more than a second later the echo came back. The sound goes there and back, so the ship halves the wait and multiplies by the speed of sound to get the distance. Tests heard ice from half a mile to about two miles away, and the same ping aimed down measures the sea floor.
+    Tag the friend who talks to echoes 👇
+  next: "a stiletto heel 👠"
+  seo: "How did ships learn to hear icebergs? A ship can hear an iceberg it cannot see. Fog hides ice until it is close, so how can a ship find it first? An inventor built a steel tube that sends sound through the water and hears it come back. But would ice send an echo back at all? Nobody knew until a ship tried. In 1914 a ship sent a sound at a tall iceberg, and a little more than a second later the echo came back. An echo is only a sound, and a ship needs a number. The sound goes there and back, so the ship halves the wait and multiplies by the speed of sound to get the distance. Tests heard ice from half a mile to about two miles away. The same ping aimed down measures the sea floor, and ships still use the idea today. Congrats, you just built sonar."
+  tags:
+    tiktok: "#sonar #iceberg #ships #howitworks #learnontiktok"
+    instagram: "#sonar #iceberg #ships #howitworks #science"
+    youtube: "#sonar #iceberg #howitworks"
+ar:
+  at:
+    default: "2026-12-09T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Wed Dec 9, 3 h after 166's (00:00 PT Wed Dec 9) (on hold, see above)
+    tiktok: "2026-12-09T11:30:00Z"     # 03:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف تعلّمت السفن تسمع جبال الجليد؟ 🚢"
+  text: |
+    السفينة تقدر تسمع جبل جليد وهي ما تشوفه! 🚢
+    الضباب يخبّي الجليد لحد ما يصير قريب، فمخترع صنع أسطوانة حديد ترسل صوت في الماء وتسمعه لما يرجع. سنة ألف وتسعمية وأربعة عشر أرسلت سفينة صوت على جبل جليد، وبعد ثانية وشوي رجع الصدى. الصوت راح ورجع، فالسفينة تقسم الوقت على اثنين وتضربه في سرعة الصوت وتعرف كم يبعد الجليد. ونفس الصوت لو وجّهوه لتحت، يقيس قاع البحر.
+    منشن اللي يرد على الصدى 👇
+  next: "الكعب الرفيع 👠"
+  seo: "كيف تعلّمت السفن أن تسمع جبال الجليد؟ تستطيع السفينة أن تسمع جبل جليد وهي لا تراه. يخفي الضباب الجليد حتى يصير قريبًا، فكيف تجده السفينة قبل ذلك؟ صنع مخترع أسطوانة من الحديد ترسل صوتًا في الماء وتسمعه عندما يعود. لكن هل يعيد الجليد صدى أصلًا؟ لم يعرف أحد حتى جرّبت ذلك سفينة. في سنة ألف وتسعمئة وأربع عشرة أرسلت سفينة صوتًا نحو جبل جليد، وبعد أكثر من ثانية بقليل عاد الصدى. والصدى مجرد صوت، والسفينة تحتاج إلى رقم. الصوت يذهب ويعود، فتقسم السفينة الزمن على اثنين وتضربه في سرعة الصوت لتعرف المسافة. وسمعت التجارب الجليد من نصف ميل إلى نحو ميلين. والصوت نفسه إذا وُجّه إلى الأسفل يقيس قاع البحر، ولا تزال السفن تستخدم هذه الفكرة اليوم. مبروك، لقد صنعت سونارًا."
+  tags:
+    tiktok: "#سونار #جبل_جليد #سفن #علوم #معلومات"
+    instagram: "#سونار #جبل_جليد #سفن #علوم #معلومات"
+    youtube: "#سونار #جبل_جليد #علوم"

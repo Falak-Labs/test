@@ -1,0 +1,40 @@
+episode: 168
+date: 2026-12-09
+video:
+  en: media/ep168-stiletto-en.mp4
+  ar: media/ep168-stiletto-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-09T19:00:00Z"    # 11:00 PT Wed Dec 9, after 167 (08:30 PT; 167's line 10 promises this one)
+  title: "Why Does a Stiletto Dent the Floor? 👠"
+  text: |
+    A stiletto heel can press harder than an elephant's foot. 👠
+    Pressure is weight divided by area, and a heel puts your weight on a patch smaller than a coin. A thin wooden heel would snap, so makers hid a steel strip inside it. A 50 kg woman on one heel gives about 40 times the pressure of the air around us, and more than 15 times an elephant's foot, so floors dent. Double the heel's width and the pressure drops to a quarter, but in the 1950s people wanted it thin, so the style spread around the world.
+    Tag the friend whose heels left marks on your floor 👇
+  next: "a range hood 🍳"
+  seo: "Why does a stiletto dent the floor? A stiletto heel can press harder than an elephant's foot. An elephant weighs far more than you, so how can a tiny heel press harder? Pressure is weight divided by area, and a heel puts your weight on a patch smaller than a coin. A thin wooden heel would snap, because wood needs a wide heel to stay strong, so makers hid a steel strip inside it. A thin tip means huge pressure: a 50 kilo woman on one heel gives about 40 times the pressure of air, so floors dent. Double the heel's width and the pressure drops to a quarter, but a wide heel is not a stiletto, and in the 1950s people wanted it thin. So designers kept the thin steel heel, and the style spread around the world. A heel is over 15 times an elephant's foot, and about 40 times the air. Congrats, you just built a stiletto heel."
+  tags:
+    tiktok: "#stiletto #highheels #physics #howitworks #learnontiktok"
+    instagram: "#stiletto #highheels #physics #howitworks #science"
+    youtube: "#stiletto #highheels #physics #howitworks"
+ar:
+  at:
+    default: "2026-12-09T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Wed Dec 9, 3 h after 167's (03:00 PT Wed Dec 9) (on hold, see above)
+    tiktok: "2026-12-09T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش الكعب الرفيع يخرّب الأرضية؟ 👠"
+  text: |
+    الكعب الرفيع يضغط على الأرض أكثر من رجل الفيل! 👠
+    الضغط هو الوزن مقسوم على المساحة، والكعب يحط وزنك على مساحة أصغر من عملة. والكعب الرفيع من الخشب ينكسر، فالصانعين خبّوا شريط حديد داخله. امرأة بخمسين كيلو على كعب تضغط أربعين ضعف ضغط الهواء، وأكثر من خمسة عشر ضعف رجل الفيل، فتخرّب الأرضية. ولو ضاعفنا عرض الكعب ينزل الضغط للربع، بس الناس في الخمسينات كانوا يبون الرفيع.
+    منشن اللي كعبها خرّب أرضيتك 👇
+  next: "شفّاط المطبخ 🍳"
+  seo: "لماذا يخرّب الكعب الرفيع الأرضية؟ يضغط الكعب الرفيع على الأرض أكثر من رجل الفيل. والفيل أثقل منك بكثير، فكيف يضغط كعب صغير أكثر؟ الضغط هو الوزن مقسومًا على المساحة، والكعب يضع وزنك على مساحة أصغر من عملة. لكن الكعب الرفيع من الخشب ينكسر لأن الخشب يحتاج إلى عرض ليقوى، فخبّأ الصانعون شريطًا من الحديد داخله ليصير رفيعًا وقويًا. غير أن الطرف الصغير ضغطه ضخم: امرأة بخمسين كيلوغرامًا على كعب تضغط نحو أربعين ضعف ضغط الهواء، فتتضرر الأرضية. وإذا ضاعفنا عرض الكعب نزل الضغط إلى الربع، لكن الناس في الخمسينات كانوا يريدون الكعب الرفيع لا العريض، فأبقاه المصممون رفيعًا بالحديد وانتشر في العالم. وهذا أكثر من خمسة عشر ضعف رجل الفيل. مبروك، لقد صنعت كعبًا رفيعًا."
+  tags:
+    tiktok: "#الكعب_العالي #كعب_رفيع #فيزياء #علوم #معلومات"
+    instagram: "#الكعب_العالي #كعب_رفيع #فيزياء #علوم #معلومات"
+    youtube: "#الكعب_العالي #كعب_رفيع #فيزياء"

@@ -1,0 +1,40 @@
+episode: 166
+date: 2026-12-09
+video:
+  en: media/ep166-greenwave-en.mp4
+  ar: media/ep166-greenwave-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-09T14:00:00Z"    # 06:00 PT Wed Dec 9, after 165 (18:30 PT Tue Dec 8; 165's line 10 promises this one)
+  title: "Why Do Traffic Lights Turn Green One After Another? 🚦"
+  text: |
+    Drive at the right speed and every light turns green. 🚦
+    One light on its own makes you stop, so engineers tie all the lights to one clock. Each green starts later by the distance divided by the speed: 400 meters at 50 km/h is about 29 seconds. Cars travel in a group and a short green lets only a few through, so engineers draw time against distance and look for the widest green band, and a good one fills about half the cycle. Bikes are slower than cars, so one street in Copenhagen times its lights for bikes at 20 km/h.
+    Tag the friend who stops at every single light 👇
+  next: "sonar 🚢"
+  seo: "Why do traffic lights turn green one after another? Drive at the right speed and every light turns green. A light on its own stops you, so how do these turn green in a row? Engineers put all the lights on one clock so they stay in step. A car needs time to reach the next light, so each green starts later: the delay is the distance divided by the speed. At 50 kilometers an hour, 400 meters takes about 29 seconds. Cars travel in a group, and a short green lets only a few through, so engineers draw time against distance and find the widest green band. A good one fills about half the cycle. Bikes are slower than cars, so one street in Copenhagen times its lights for bikes at 20 kilometers an hour. Congrats, you just built a green wave."
+  tags:
+    tiktok: "#trafficlights #greenwave #engineering #howitworks #learnontiktok"
+    instagram: "#trafficlights #greenwave #engineering #howitworks #science"
+    youtube: "#trafficlights #greenwave #howitworks"
+ar:
+  at:
+    default: "2026-12-09T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Wed Dec 9, 9 h after 165's (15:00 PT Tue Dec 8) (on hold, see above)
+    tiktok: "2026-12-09T08:30:00Z"     # 00:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش الإشارات تصير خضراء وحدة ورا وحدة؟ 🚦"
+  text: |
+    سوق بالسرعة الصح وكل إشارة تصير خضراء! 🚦
+    المهندسين يربطون كل الإشارات بساعة وحدة، وكل أخضر يتأخر بقدر المسافة على السرعة: أربعمية متر بخمسين كيلو تاخذ تسع وعشرين ثانية. والسيارات تمشي مجموعة، فيرسمون الوقت مقابل المسافة ويدورون على أعرض شريط أخضر. والدراجات أبطأ من السيارات، فشارع في كوبنهاغن يضبط إشاراته للدراجات على عشرين كيلو.
+    منشن اللي يوقف عند كل إشارة 👇
+  next: "السونار 🚢"
+  seo: "لماذا تتحول إشارات المرور إلى الأخضر واحدة تلو الأخرى؟ إذا سرت بالسرعة المناسبة تصبح كل إشارة خضراء. الإشارة وحدها توقفك، فكيف تتحول الإشارات إلى الأخضر تباعًا؟ يربط المهندسون كل الإشارات بساعة واحدة. والسيارة تحتاج وقتًا لتصل إلى الإشارة التالية، فيتأخر كل أخضر بقدر المسافة مقسومة على السرعة، وعلى سرعة خمسين كيلومترًا في الساعة تستغرق أربعمئة متر نحو تسع وعشرين ثانية. وتسير السيارات في مجموعات، والأخضر القصير يمرّر عددًا قليلًا منها، فيرسم المهندسون الزمن مقابل المسافة ويبحثون عن أعرض شريط أخضر، وهو في الخطة الجيدة نحو نصف الدورة. والدراجات أبطأ من السيارات، فيضبط شارع في كوبنهاغن إشاراته للدراجات على عشرين كيلومترًا في الساعة. مبروك، لقد صنعت موجة خضراء."
+  tags:
+    tiktok: "#إشارات_المرور #موجة_خضراء #هندسة #علوم #معلومات"
+    instagram: "#إشارات_المرور #موجة_خضراء #هندسة #علوم #معلومات"
+    youtube: "#إشارات_المرور #موجة_خضراء #علوم"

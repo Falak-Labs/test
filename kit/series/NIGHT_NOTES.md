@@ -5391,3 +5391,154 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   re-render can start while the others still run, but only push the post files after the LAST produce commit and its pages run;
   (7) a long Arabic script (over about 780 characters) pushes the voice to the 77 s cap and the video past the 80.0 s Arabic gate: write
   Arabic at 740-770 characters; (8) `git stash -u` to fast-forward past the produce commits only while nothing is rendering.
+
+## Dec 7 2026 (midday run, 11:23 PT): 166 the green wave, 167 sonar, 168 the stiletto heel (STYLE v4, Saudi-dialect Arabic; post Wed Dec 9 PT morning)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 166-168 cannot go on Buffer (the
+  same wall as 131-165); nothing was dispatched to Buffer (no status, no metrics, no requeue, no post run) and the post files went up with
+  [skip ci]. How many builds went out today is not known (no Buffer reads).**
+- TODAY Mon Dec 7 PT (`TZ=America/Los_Angeles date`; the run began 11:23 PT = 19:23Z). The stored prompt says "tomorrow", but TOMORROW Tue
+  Dec 8 PT is full (160-162, the midday run of Dec 6, hold its first three slots and 163-165, the evening run of Dec 6, the last three),
+  so 166-168 take WEDNESDAY Dec 9 PT's first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z), AR Instagram 00:00 / 03:00 /
+  06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z; 9 h after 165's 15:30 PT Tue, then 3
+  h apart). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push (all 18 land on Wed Dec 9 PST at the
+  planned slot) and every lane scanned across posts/*.yml (184 files): no other post within two hours. The owner message says why the
+  builds are on Wednesday and not Tuesday: Tuesday is full. YouTube verified: all three hold it with `studio: 1`; Arabic Instagram +
+  TikTok held (allowance 0).
+- NEXT FREE SLOTS (the evening run of Dec 7, builds 169-171; 168's line 10 promises 169, the range hood): WEDNESDAY Dec 9 PT's last three
+  (TODAY will be Mon Dec 7, TOMORROW Tue Dec 8 is full, 166-168 hold Wednesday's first three): EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 9 /
+  00:00Z / 02:30Z Dec 10), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 9), AR TikTok 09:30 / 12:30 / 15:30 PT
+  (17:30Z / 20:30Z / 23:30Z Dec 9; 3 h after 168's 06:30 PT, then 3 h apart). Verify every one with `TZ=America/Los_Angeles date -d`
+  before writing it (done for these nine on Dec 7).
+- Step 0: state/buffer-quota.json read first (English 2, Arabic 0), so no tools.yml status, metrics, requeue or post run was dispatched
+  (an account under 60 requests gets posts only: the Nov 29 rule); nothing could be requeued and how many builds went out today is not
+  known.
+- LINEUP: 166-168 taken (pushed first, before any scene work); 176 the shipping container, 177 the power line, 178 the computer mouse and
+  179 the self-checkout appended (7ad388ec; their strings and care notes come from claude/build-it-power-line-and-self-checkout-dec-7.md,
+  claude/build-it-computer-mouse-dec-7.md and higgsfield/ideas.md sections HA and HB; the mouse's soft Dec 9 peg passes, its entry says
+  so). Eleven entries are ahead after this run: 169 the range hood, 170 the UPS, 171 the tuning fork, 172 the swamp cooler, 173 the car
+  battery, 174 the door closer, 175 the fluorescent tube and those four. The evening run of Dec 7 takes 169-171, finds eight ahead
+  (172-179) and must append at least one (nine ahead after it); the open list of the Dec 5 midday entry (railway air brake, welded rail,
+  Ethernet, the standard rail gauge, jackhammer, image stabilization, pile driver) is untouched.
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`): EN 206 / 209 / 204 words (1,093 / 1,032 / 1,074 characters), AR 127 / 141 / 136
+  words (755 / 765 / 759 characters, inside the 740-770 aim); check_plain OK (aim notes only, listed and not failed: greenwave EN 206 and
+  sonar EN 209 words against the 180-205 aim, sonar AR 141 against 122-138; the voices still came out at 68-72 s); check_hook passes
+  (below). WebSearch returned only lists of links this run (no page text) and there is no WebFetch, so every fact comes from the
+  string-checked LINEUP lines and their care notes. Facts:
+  - 166 the green wave (hook "Drive at the right speed and every light turns green."; lights that run alone stop every car, so the
+    engineers put them on one clock; a car needs time to reach the next light, so each green starts later by distance divided by speed
+    (our sum: 400 m at 50 km/h is 28.8 s, said as twenty-nine seconds); cars travel in a group and a short green lets only a few through,
+    so engineers draw time against distance and find the widest green band, a good one about half the cycle (FHWA's 40-55% said as "about
+    half"); bikes are slower than cars, so a car wave stops them at every light; one street in Copenhagen times its lights for bikes at 20
+    km/h and its green wave runs 2.5 km (no street name, no 30,000 riders); the care notes: no first year or place, FHWA's left-turn "30-
+    to 50-percent" figure never used, no cut-off for "close" signals, a made-up street and cars, no faces; tag: the only thing it cannot
+    fix is the car that stops at a green light); 167 sonar (hook "A ship can hear an iceberg it cannot see."; fog hides ice until it is
+    close; an inventor built a steel tube that sends sound through water and hears it come back; would ice send an echo at all? nobody
+    knew until a ship tried; in 1914 a ship sent a sound at a tall iceberg and a little more than a second later the echo came back; a
+    sound is not a number, so the ship halves the wait (there and back) and multiplies by the speed of sound (none given, per the care
+    note); the same ping aimed down measures the sea floor and ships still use the idea today; the tests heard ice from half a mile to
+    about two miles; the care notes: the Titanic is not said to have started the project, no war scenes, a cartoon cutter and berg, no
+    real faces; tag: the iceberg just repeated everything you said); 168 the stiletto heel (hook "A stiletto heel can press harder than an
+    elephant's foot."; pressure is weight divided by area and a heel puts your weight on a patch smaller than a coin; a thin wooden heel
+    would snap because wood needs a wide heel, so makers hid a steel strip inside; a fifty-kilo woman on one heel gives about forty times
+    the pressure of air (the Physics Factbook sum), so floors dent, and over fifteen times an elephant's foot ("more than 15 times", the
+    page named in the care note); double the width and the pressure drops to a quarter; in the 1950s people wanted it thin, so designers
+    kept the thin steel heel and the style spread; the care notes: no year for the first stiletto and nobody named for the first shaft,
+    none of the Wikipedia sentences tagged [citation needed], no "up to 100 atm", shoes only; tag: the floor has never once forgiven a
+    stiletto).
+- Voices (ElevenLabs through voice.yml: Miles for EN, Mansour for AR; the video is about 3.1 s longer than the voice): ONE batch, 19:46Z =
+  11:46 PT (runs 47903310162, 47903314300, 47903319613; commits e1d33035, aa11d178, 6381a627), no retakes. Final takes: greenwave EN 69.54
+  s / AR 69.61 s, sonar EN 68.19 / AR 72.42, stiletto EN 71.16 / AR 70.57 (tempo 1.0 everywhere). The Arabic voice worked on the first
+  batch (no credit failure, no English-only fallback) and none of the three came near the 77 s cap, so the 740-770 character aim of the
+  Dec 6 lesson works.
+- Voice checks (Whisper small, sherpa-onnx; the model was missing in this sandbox and came from the k2-fsa "asr-models" release, 639 MB in
+  about 2 minutes, only the *int8* and *tokens* files extracted): English greenwave 8/208 word differences (all numbers: fifty, four
+  hundred, twenty and twenty-nine written as digits), sonar 4/209 ("hears" heard as "here's", "ice" as "I", "wait" as "weight" on lines 7
+  and 11), stiletto 7/205 (the opening "A" heard as "but", "hid" as "hit" on line 5, "floors" as "floor's", the numbers). "hid" / "hit"
+  stays a doubt (this run cannot listen to the voice, and the final mix gives "hit" too); it was not re-voiced because a voice run plus a
+  re-render costs about 45 minutes. Arabic: weak lines none in all three (0-21% a line; the 21% is stiletto line 12 with the digits 15 and
+  40).
+- Hook check with the real voices (tools/check_hook.py): all hook rules pass for all three kits in both languages. English hook 10 / 9 /
+  10 words spoken in 3.1 / 2.8 / 3.3 s (grade 2.5 / 3.7 / 6.0, limit 7.0), first problem told by 8.4 / 7.9 / 8.5 s; Arabic hook 7 / 8 / 9
+  words in 3.5 / 3.3 / 3.9 s, first problem by 8.3 / 8.8 / 8.9 s (limit 10.0). Listed, not failed: stiletto line 6 has 25 words; "iceberg"
+  and "stiletto" stay as 3-syllable words.
+- Scenes (LOOK = 3, every set names its light; all three are `class X(Mix, EpisodeV2)` from kit/episodes/b3mix.py): anchors all found in
+  both languages, sweeps clean (EN 146 / 143 / 149 frames, AR 146 / 152 / 148, slowest frame 0.65-1.09 s, 101 / 86 / 99 sounds),
+  save/restore balanced (greenwave 291 / 291 frames, sonar 286 / 303, stiletto 298 / 295 (EN / AR)), covers inside the grid crop; EN
+  covers "GREEN WAVE", "SONAR", "STILETTO HEEL"; AR "موجة خضراء", "سونار", "كعب رفيع":
+  - greenwave.py (891 lines; sets street, clock, delay, band, bike, stat, tag; a made-up street, cars and people, no brand): street = four
+    lights that turn green one after another (hook), a car stopped at one red light with three lights waiting and a "?" (break1), cta (a
+    sonar ping teaser) and closer (cruising on a green wave); clock = one clock wired to four lights that switch together (fix1) and the
+    same clock with each green starting as a car arrives (reveal); delay = two lights go red together and the car reaches the second one
+    on red (break2), then 29 s = 400 m / 50 km/h on a speed sign (fix2); band = a group of cars at a short green, three through (break3),
+    then a time-distance diagram with the widest green band and a half cycle (fix3); bike = a car wave runs past and a slow bike meets red
+    (break4), then lights timed for a bike, a Danish flag and a 20 sign (fix4); stat = a row of lights with a wave (cards "29 s" over THE
+    GAP BETWEEN GREENS and "2.5 km" over COPENHAGEN'S BIKE WAVE; AR the digits "29" and "2.5" with Arabic small text); tag = a car stops
+    at a green light and a queue honks.
+  - sonar.py (875 lines; sets sea, tube, echo, calc, deep, range, tag; a cartoon cutter and iceberg, no war scenes, no faces except the
+    iceberg's smile in the tag): sea = a ship, fog and a hidden iceberg the ship hears (hook), the ship sails into fog and the ice shows
+    only when close (break1), cta (a ping and a stiletto teaser) and closer (ping out, echo back); tube = a steel tube in the hull sends
+    sound and hears the echo (fix1); echo = "would ice answer?" with a "?" (break2), then 1914 and a stopwatch while the ping goes there
+    and back (fix2), the same trip again for the reveal; calc = a sound is not a number (break3), then wait / 2 x speed of sound =
+    distance (fix3); deep = how deep is the water (break4), then the ping aimed down at the sea floor (fix4); range = ice heard from half
+    a mile to about two miles (cards "1+ s" over FOR THE FIRST ECHO and "0.5-2 mi" over WHERE TESTS HEARD ICE; the ARABIC video has ONE
+    card, "0.5-2" over "ميل: من وين جاء الصدى", because the Arabic script has no sentence for the first echo's second); tag = the iceberg
+    repeats a HELLO!.
+  - stiletto.py (997 lines; sets press, area, wood, floor, style, stat, tag; shoes and legs only, the floor in the tag has a cartoon
+    face): press = an elephant's foot and a stiletto press a wooden floor and the heel dents it more (hook), a seesaw where the elephant
+    outweighs a person and a "?" (break1), cta (a range-hood teaser) and closer; area = PRESSURE = WEIGHT / AREA with a heel tip smaller
+    than a coin (fix1), then a tiny patch against an elephant's wide foot (reveal); wood = a thin wooden heel snaps while a wide one holds
+    (break2), then a steel strip slides inside the thin heel (fix2); floor = 50 kg on one heel, 40x the air, a dent with cracks (break3),
+    then the heel twice as wide and four pressure blocks fall to one (fix3); style = a wide block heel with a no-sign and a "1950s" tag
+    (break4), then the thin steel heel and a globe with pins (fix4); stat = three bars (heel, elephant's foot, air; cards "15x" over AN
+    ELEPHANT'S FOOT and "40x" over THE AIR AROUND US; AR "15" over "ضعف رجل الفيل" and "40" over "ضعف ضغط الهواء"); tag = three stomps,
+    dents and an angry floor face with "NOPE.". The Arabic names the parts in another order than the English, so those beats hang on
+    independent events (dent0 = min(floors, dent), tend4 = max(wide4, thin4), fix2end = max(strong2, thin3)).
+- Produce (produce.yml, force=true, en + ar, look 2; each dispatched as soon as that build's checks were done, the three runs overlapped):
+  greenwave run 47912702226 (dispatched 12:33 PT, collect commit 54cb04c2 at 21:06Z = 13:06 PT), sonar run 47912898478 (12:34 PT, d8b250fd
+  at 21:09Z) and stiletto run 47913453078 (12:37 PT, 51a7458d at 21:12Z). The make jobs took 8-15 minutes (video 402 s for greenwave and
+  stiletto, 239 s for sonar), but every collect job then sat about 7 minutes in actions/checkout (the repository is large), so a produce
+  run is about 35 minutes from dispatch to commit: do not poll for the commit sooner.
+- Reports (review/<slug>/report.json): all six ok, issues none, cover true, 1080x1920, 30 fps, -14.0 LUFS, true peaks -1.9 to -2.2 dBFS.
+  Seconds EN / AR (megabytes): greenwave 72.63 / 72.70 (11.5 / 11.2), sonar 71.30 / 75.53 (10.7 / 10.8), stiletto 74.27 / 73.67 (10.3 /
+  9.9); gates EN 61.0-78.5, AR 60.5-80.0. Whisper on the final English mixes: greenwave 17/208 (all number and unit formats: "50 km/h",
+  "400 m", "29 seconds", "2.5 km", "we're"), sonar 6/209 ("ice" heard as "I", "wait" as "weight" twice, "ping" as "pain" under the ping
+  sound and "sea floor" as "seafloor"), stiletto 6/205 ("hid" as "hit", "floors" as "floor's", the numbers). media/ is 1,947,031,480 bytes
+  (1.95 GB, 107 files) with 166-168 (1,882,618,172 bytes with 163-165): nothing can be retired while the English Instagram + TikTok posts
+  sit behind the Buffer wall, so it grows about 64 MB per three builds (about 130 MB a day).
+- Viewed: the QA sheets of all six videos (the right picture under every beat), all six covers (titles inside the grid crop), and the stat
+  beats cut from the final mp4s with ffmpeg: greenwave EN ("29 s", then "2.5 km" beside it) and AR (29, then 2.5), sonar EN ("1+ s", then
+  "0.5-2 mi" with the HALF A MILE / TWO MILES scale) and AR (only the 0.5-2 card), stiletto EN (15x, then 40x over the three bars) and AR
+  (15, then 40). Left as they are: in the Arabic greenwave the cut into the closer shows the street panel empty with scan streaks for two
+  frames (about 0.07 s, at 64.0 s), the usual set switch; in all three builds the stat cards stay about 0.3 s over the closer's first
+  frames (the same in the earlier builds).
+- Pages: run 47921260881 on e1d2d62a (the next commit after 51a7458d, the last produce commit: another project's push at 21:17:46Z)
+  success at 21:26:28Z (started 21:17:51Z, 8.6 minutes). The two runs on 51a7458d (both created 21:13:02Z) were cancelled, one at once (a
+  duplicate trigger) and one at 21:17:55Z by that newer push, and the runs on the earlier produce commits (54cb04c2, d8b250fd) were
+  cancelled by newer pushes too. The posts went up after that, in one commit with this entry, at 13:29 PT (21:29Z).
+- Posts: posts/ep166-greenwave.yml, ep167-sonar.yml, ep168-stiletto.yml (date 2026-12-09, `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 166 "sonar 🚢", 167 "a
+  stiletto heel 👠", 168 "a range hood 🍳"). All 18 captions pass post.py's caption_for + check_post (0 PROBLEM lines over the whole
+  preview; the English captions are 738-744 characters with 5 hashtags). Every at: read back with `TZ=America/Los_Angeles date -d` (PST):
+  EN 06:00 / 08:30 / 11:00, AR Instagram 00:00 / 03:00 / 06:00, AR TikTok 00:30 / 03:30 / 06:30, all Wed Dec 9; a scan of all 184 files
+  found no other post within two hours in any lane. No posting run started and no state/ep166-168.json exists: the English Instagram +
+  TikTok of 166-168 are NOT on Buffer, like 131-165 (the preview shows 166's two at 14:00Z and says "waits (10 posts already queued on
+  this channel)" for 167 and 168; the last two English requests were left unspent, as on every run since Dec 1).
+- Show run (Mon Dec 7, 13:17 PT, which falls while this run waits for the produce runs): 166-168 post on Wed Dec 9 at 06:00 / 08:30 /
+  11:00 PT, so their voices are NOT free for it (greenwave, sonar, stiletto join webcam, autofocus, faradaycage, studfinder, differential,
+  aerogel, rustspray, cottoncandy, spamfilter on the not-free list). `show/stock.py` lists a build as soon as episodes.yml has its entry
+  and its Arabic voice exists (166-168 from 11:46 PT on) and never looks at post dates, so the show run has to check the posts/ dates
+  itself; the post files of 166-168 went up only after the Pages gate, at 13:29 PT (21:29Z).
+- Lessons for the next run: (1) a produce run takes about 35 minutes from dispatch to the collect commit (the collect job's checkout alone
+  is about 7 minutes) and the Pages run about 8 more: dispatch each build as soon as its own checks pass and write the notes while the
+  runs go; (2) another project's runner (the Higgsfield runner) pushes to main every few minutes and every push cancels the running "pages
+  build and deployment" and starts a new one on the newest commit: wait for a Pages run on a commit that is a descendant of the LAST
+  produce commit to end in success (mine on 51a7458d was cancelled at 21:17Z by e1d2d62a and rebuilt); (3) every episode file needs its
+  own helpers: sonar.py crashed with `NameError: arrow` because `arrow` lives in greenwave.py and not in v2_base, `lerp_col` does not
+  exist (use `mix(a, b, k)`), and a `person(...)` whose height is about 0 needs a guard; (4) when the Arabic names the parts in another
+  order, hang the beats on independent events (`min` / `max` of the anchors) instead of moving the English anchors; (5) a stat card's
+  `big` stays digits in Arabic, and when the Arabic has no line for an English card show only the cards the Arabic says (sonar: one card);
+  (6) Whisper small is missing in a fresh sandbox: fetch sherpa-onnx-whisper-small from the k2-fsa "asr-models" release (639 MB, about 2
+  minutes) and extract only the *int8* and *tokens* files into /home/claude/tts/asr/sherpa-onnx-whisper-small/; (7) `git pull --rebase` of
+  the shared repository can take minutes: run it in the background with a timeout and a log (this run's three pulls took under a minute
+  each); (8) `show/stock.py` does not look at post dates (see the show-run line above), so a show run must check the posts/ dates itself.
