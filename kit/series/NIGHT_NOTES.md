@@ -5515,7 +5515,7 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Pages: run 47921260881 on e1d2d62a (the next commit after 51a7458d, the last produce commit: another project's push at 21:17:46Z)
   success at 21:26:28Z (started 21:17:51Z, 8.6 minutes). The two runs on 51a7458d (both created 21:13:02Z) were cancelled, one at once (a
   duplicate trigger) and one at 21:17:55Z by that newer push, and the runs on the earlier produce commits (54cb04c2, d8b250fd) were
-  cancelled by newer pushes too. The posts went up after that, in one commit with this entry, at 13:29 PT (21:29Z).
+  cancelled by newer pushes too. The posts went up after that, in one commit with this entry, at 13:31 PT (21:31Z, commit 311c9367).
 - Posts: posts/ep166-greenwave.yml, ep167-sonar.yml, ep168-stiletto.yml (date 2026-12-09, `hold: [en.youtube, ar.youtube, ar.instagram,
   ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 166 "sonar 🚢", 167 "a
   stiletto heel 👠", 168 "a range hood 🍳"). All 18 captions pass post.py's caption_for + check_post (0 PROBLEM lines over the whole
@@ -5528,7 +5528,7 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   11:00 PT, so their voices are NOT free for it (greenwave, sonar, stiletto join webcam, autofocus, faradaycage, studfinder, differential,
   aerogel, rustspray, cottoncandy, spamfilter on the not-free list). `show/stock.py` lists a build as soon as episodes.yml has its entry
   and its Arabic voice exists (166-168 from 11:46 PT on) and never looks at post dates, so the show run has to check the posts/ dates
-  itself; the post files of 166-168 went up only after the Pages gate, at 13:29 PT (21:29Z).
+  itself; the post files of 166-168 went up only after the Pages gate, at 13:31 PT (21:31Z, commit 311c9367).
 - Lessons for the next run: (1) a produce run takes about 35 minutes from dispatch to the collect commit (the collect job's checkout alone
   is about 7 minutes) and the Pages run about 8 more: dispatch each build as soon as its own checks pass and write the notes while the
   runs go; (2) another project's runner (the Higgsfield runner) pushes to main every few minutes and every push cancels the running "pages
