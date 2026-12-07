@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-07T14:01:42+00:00
+# Yallah Say Buffer channels, checked 2026-12-07T22:32:03+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -10,10 +10,10 @@
 - abqar-p2-en en.tiktok: sent, sent 2026-11-30T21:05:12.930Z, https://www.tiktok.com/@thedarktoldme/video/7714073112320412942
 - abqar-p3-en en.instagram: sent, sent 2026-12-01T00:05:52.335Z, https://www.instagram.com/reel/DgYppkkTQ7t/
 - abqar-p3-en en.tiktok: sent, sent 2026-12-01T00:06:22.481Z, https://www.tiktok.com/@thedarktoldme/video/7714119774975905038
-- aishaqandisha-p1-en en.instagram: scheduled, due 2026-12-07T17:01:45.000Z
-- aishaqandisha-p1-en en.tiktok: scheduled, due 2026-12-07T17:01:46.000Z
-- aishaqandisha-p2-en en.instagram: scheduled, due 2026-12-07T21:02:52.000Z
-- aishaqandisha-p2-en en.tiktok: scheduled, due 2026-12-07T21:00:22.000Z
+- aishaqandisha-p1-en en.instagram: sent, sent 2026-12-07T17:18:08.247Z, https://www.instagram.com/reel/Dgp8amGhGuf/
+- aishaqandisha-p1-en en.tiktok: sent, sent 2026-12-07T17:16:40.487Z, https://tiktok.com/@thedarktoldme/video/7716611501301271821
+- aishaqandisha-p2-en en.instagram: sent, sent 2026-12-07T21:06:36.750Z, https://www.instagram.com/reel/DgqWtClBUK7/
+- aishaqandisha-p2-en en.tiktok: sent, sent 2026-12-07T21:05:50.302Z, https://tiktok.com/@thedarktoldme/video/7716671017174813966
 - aishaqandisha-p3-en en.instagram: scheduled, due 2026-12-08T00:02:25.000Z
 - aishaqandisha-p3-en en.tiktok: scheduled, due 2026-12-08T00:00:05.000Z
 - bahla-p1-en en.instagram: sent, sent 2026-11-29T17:10:04.355Z, https://www.instagram.com/reel/DgVVQ_BpkCI/
@@ -100,6 +100,10 @@
 - ep21-en en.instagram: sent, sent 2026-11-22T23:53:13.558Z, https://www.instagram.com/reel/DgEBnrIKpzC/
 - ep21-en en.tiktok: sent, sent 2026-11-22T23:52:16.027Z, https://www.tiktok.com/@thedarktoldme/video/7711147446415461645
 - ep21-en en.youtube: sent, sent 2026-11-22T23:51:47.111Z, https://www.youtube.com/shorts/Fqd0r7H_0O4
+- failaka-p1-en en.instagram: scheduled, due 2026-12-09T17:02:16.000Z
+- failaka-p1-en en.tiktok: scheduled, due 2026-12-09T17:00:54.000Z
+- failaka-p2-en en.instagram: scheduled, due 2026-12-09T21:00:36.000Z
+- failaka-p2-en en.tiktok: scheduled, due 2026-12-09T21:01:18.000Z
 - hoia-p1-en en.instagram: sent, sent 2026-12-03T17:15:52.664Z, https://www.instagram.com/reel/Dgfo9RLBj1m/
 - hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://www.tiktok.com/@thedarktoldme/video/7715126233750719758
 - hoia-p2-en en.instagram: sent, sent 2026-12-03T21:06:51.527Z, https://www.instagram.com/reel/DggDhwLh0XG/
@@ -161,12 +165,12 @@
 - abqar-p2-ar ar.tiktok: sent, sent 2026-11-30T17:34:57.292Z, https://www.tiktok.com/@thedarktoldmear/video/7714018919974964494
 - abqar-p3-ar ar.instagram: sent, sent 2026-11-30T20:07:40.899Z, https://www.instagram.com/reel/DgYOYNKBGn2/
 - abqar-p3-ar ar.tiktok: sent, sent 2026-11-30T20:06:18.298Z, https://www.tiktok.com/@thedarktoldmear/video/7714058169349098765
-- aishaqandisha-p1-ar ar.instagram: scheduled, due 2026-12-07T15:02:54.000Z
-- aishaqandisha-p1-ar ar.tiktok: scheduled, due 2026-12-07T15:02:32.000Z
-- aishaqandisha-p2-ar ar.instagram: scheduled, due 2026-12-07T17:32:51.000Z
-- aishaqandisha-p2-ar ar.tiktok: scheduled, due 2026-12-07T17:31:56.000Z
-- aishaqandisha-p3-ar ar.instagram: scheduled, due 2026-12-07T20:01:38.000Z
-- aishaqandisha-p3-ar ar.tiktok: scheduled, due 2026-12-07T20:00:02.000Z
+- aishaqandisha-p1-ar ar.instagram: sent, sent 2026-12-07T15:47:17.646Z, https://www.instagram.com/reel/Dgpx9QahX-Z/
+- aishaqandisha-p1-ar ar.tiktok: sent, sent 2026-12-07T15:08:58.571Z, https://tiktok.com/@thedarktoldmear/video/7716578957222530317
+- aishaqandisha-p2-ar ar.instagram: sent, sent 2026-12-07T17:36:01.959Z, https://www.instagram.com/reel/Dgp-mWWxCF1/
+- aishaqandisha-p2-ar ar.tiktok: sent, sent 2026-12-07T17:34:03.511Z, https://tiktok.com/@thedarktoldmear/video/7716616399447215373
+- aishaqandisha-p3-ar ar.instagram: sent, sent 2026-12-07T20:08:11.032Z, https://www.instagram.com/reel/DgqQAhsxp3f/
+- aishaqandisha-p3-ar ar.tiktok: sent, sent 2026-12-07T20:06:34.369Z, https://tiktok.com/@thedarktoldmear/video/7716655735794322701
 - bahla-p1-ar ar.instagram: sent, sent 2026-11-29T15:06:52.539Z, https://www.instagram.com/reel/DgVHIhdOfLt/
 - bahla-p1-ar ar.tiktok: sent, sent 2026-11-29T15:06:01.509Z, https://www.tiktok.com/@thedarktoldmear/video/7713609569829784845
 - bahla-p2-ar ar.instagram: sent, sent 2026-11-29T17:34:12.711Z, https://www.instagram.com/reel/DgVYByPzli1/
@@ -252,6 +256,12 @@
 - ep21-ar-yt ar.youtube: sent, sent 2026-11-25T18:18:08.417Z, https://www.youtube.com/shorts/HH9QYhZQ9Oo
 - ep21-ar ar.instagram: sent, sent 2026-11-22T07:31:58.731Z, https://www.instagram.com/reel/DgCRjZyIJg1/
 - ep21-ar ar.tiktok: sent, sent 2026-11-22T07:35:16.083Z, https://www.tiktok.com/@thedarktoldmear/video/7710895582579019022
+- failaka-p1-ar ar.instagram: scheduled, due 2026-12-09T15:01:11.000Z
+- failaka-p1-ar ar.tiktok: scheduled, due 2026-12-09T15:00:05.000Z
+- failaka-p2-ar ar.instagram: scheduled, due 2026-12-09T17:32:12.000Z
+- failaka-p2-ar ar.tiktok: scheduled, due 2026-12-09T17:30:45.000Z
+- failaka-p3-ar ar.instagram: scheduled, due 2026-12-09T20:00:16.000Z
+- failaka-p3-ar ar.tiktok: scheduled, due 2026-12-09T20:01:25.000Z
 - hoia-p1-ar ar.instagram: sent, sent 2026-12-03T15:28:08.616Z, https://www.instagram.com/reel/DgfcdoMoysT/
 - hoia-p1-ar ar.tiktok: sent, sent 2026-12-03T15:12:34.096Z, https://www.tiktok.com/@thedarktoldmear/video/7715095627478191373
 - hoia-p2-ar ar.instagram: sent, sent 2026-12-03T17:36:15.291Z, https://www.instagram.com/reel/DgfrexDi3Sy/
