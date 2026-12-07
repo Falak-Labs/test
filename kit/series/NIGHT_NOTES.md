@@ -5363,7 +5363,8 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   Seconds EN / AR (megabytes): webcam 72.47 / 74.73 (11.0 / 10.9), autofocus 76.43 / 77.00 (11.7 / 10.9), faradaycage 76.23 / 78.07 (12.9 /
   12.7); gates EN 61.0-78.5, AR 60.5-80.0. Whisper on the final English mixes: webcam 3/202 (gray for grey, "fell" for "fills" under a
   sound effect, a pound sign for "pounds"), autofocus 0/213, faradaycage 1/212 (blind heard as "blondened"; the dry voice heard it as
-  "blinding": the same Whisper habit with a short word before a full stop). media/ is now 1.8 GB in 101 files (six new files, about 70 MB).
+  "blinding": the same Whisper habit with a short word before a full stop). media/ is 1,882,618,172 bytes (1.88 GB, 101 files) with 163-165 (1,693,202,158 bytes with 157-159); nothing can be retired while the
+  English Instagram + TikTok posts are stuck behind the Buffer wall, so it grows about 140 MB a day; the Pages run on df6cc2af took 8.1 min.
 - Viewed: the QA sheets of all six videos (the right picture under every beat), all six covers (titles inside the grid crop), and the
   stat beats cut from the final mp4s: webcam EN and AR (cards 1,000,000+ then 3,350 over the wall of 24 screens, a SOLD sign), autofocus
   EN (1977 then ANY SPOT with the grid of brackets) and AR (only the 1977 card, no grid, no boxes), faradaycage EN and AR (120x then
