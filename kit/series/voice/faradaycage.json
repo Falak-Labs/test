@@ -1,0 +1,1188 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.999,
+ "words": 213,
+ "words_per_sec": 2.88,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.918,
+   "text": "Your microwave door is full of holes and still keeps the waves in.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "microwave",
+     "start": 0.24,
+     "end": 0.64
+    },
+    {
+     "w": "door",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "w": "is",
+     "start": 1.04,
+     "end": 1.2
+    },
+    {
+     "w": "full",
+     "start": 1.36,
+     "end": 1.52
+    },
+    {
+     "w": "of",
+     "start": 1.56,
+     "end": 1.6
+    },
+    {
+     "w": "holes",
+     "start": 1.76,
+     "end": 2.24
+    },
+    {
+     "w": "and",
+     "start": 2.36,
+     "end": 2.48
+    },
+    {
+     "w": "still",
+     "start": 2.56,
+     "end": 2.8
+    },
+    {
+     "w": "keeps",
+     "start": 2.88,
+     "end": 3.12
+    },
+    {
+     "w": "the",
+     "start": 3.16,
+     "end": 3.2
+    },
+    {
+     "w": "waves",
+     "start": 3.28,
+     "end": 3.6
+    },
+    {
+     "w": "in.",
+     "start": 3.72,
+     "end": 4.08
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.268,
+   "end": 9.786,
+   "text": "Those waves heat your food, so they must stay in. So how can holes hold them?",
+   "words": [
+    {
+     "w": "Those",
+     "start": 4.268,
+     "end": 4.588
+    },
+    {
+     "w": "waves",
+     "start": 4.668,
+     "end": 5.068
+    },
+    {
+     "w": "heat",
+     "start": 5.148,
+     "end": 5.308
+    },
+    {
+     "w": "your",
+     "start": 5.388,
+     "end": 5.548
+    },
+    {
+     "w": "food,",
+     "start": 5.628,
+     "end": 6.108
+    },
+    {
+     "w": "so",
+     "start": 6.188,
+     "end": 6.348
+    },
+    {
+     "w": "they",
+     "start": 6.428,
+     "end": 6.588
+    },
+    {
+     "w": "must",
+     "start": 6.668,
+     "end": 6.908
+    },
+    {
+     "w": "stay",
+     "start": 6.988,
+     "end": 7.228
+    },
+    {
+     "w": "in.",
+     "start": 7.308,
+     "end": 7.788
+    },
+    {
+     "w": "So",
+     "start": 7.868,
+     "end": 8.028
+    },
+    {
+     "w": "how",
+     "start": 8.268,
+     "end": 8.428
+    },
+    {
+     "w": "can",
+     "start": 8.508,
+     "end": 8.668
+    },
+    {
+     "w": "holes",
+     "start": 8.748,
+     "end": 9.148
+    },
+    {
+     "w": "hold",
+     "start": 9.228,
+     "end": 9.468
+    },
+    {
+     "w": "them?",
+     "start": 9.588,
+     "end": 9.948
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 10.136,
+   "end": 17.811,
+   "text": "So the oven is a closed metal box. Waves push on its charges, and the charges push back. That is a Faraday cage.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.136,
+     "end": 10.296
+    },
+    {
+     "w": "the",
+     "start": 10.376,
+     "end": 10.456
+    },
+    {
+     "w": "oven",
+     "start": 10.536,
+     "end": 10.856
+    },
+    {
+     "w": "is",
+     "start": 10.936,
+     "end": 11.016
+    },
+    {
+     "w": "a",
+     "start": 11.096,
+     "end": 11.176
+    },
+    {
+     "w": "closed",
+     "start": 11.256,
+     "end": 11.656
+    },
+    {
+     "w": "metal",
+     "start": 11.736,
+     "end": 11.976
+    },
+    {
+     "w": "box.",
+     "start": 12.056,
+     "end": 12.656
+    },
+    {
+     "w": "Waves",
+     "start": 12.826,
+     "end": 13.146
+    },
+    {
+     "w": "push",
+     "start": 13.226,
+     "end": 13.386
+    },
+    {
+     "w": "on",
+     "start": 13.466,
+     "end": 13.546
+    },
+    {
+     "w": "its",
+     "start": 13.626,
+     "end": 13.706
+    },
+    {
+     "w": "charges,",
+     "start": 13.786,
+     "end": 14.346
+    },
+    {
+     "w": "and",
+     "start": 14.426,
+     "end": 14.506
+    },
+    {
+     "w": "the",
+     "start": 14.546,
+     "end": 14.586
+    },
+    {
+     "w": "charges",
+     "start": 14.666,
+     "end": 15.146
+    },
+    {
+     "w": "push",
+     "start": 15.226,
+     "end": 15.386
+    },
+    {
+     "w": "back.",
+     "start": 15.466,
+     "end": 15.866
+    },
+    {
+     "w": "That",
+     "start": 16.216,
+     "end": 16.536
+    },
+    {
+     "w": "is",
+     "start": 16.616,
+     "end": 16.696
+    },
+    {
+     "w": "a",
+     "start": 16.736,
+     "end": 16.776
+    },
+    {
+     "w": "Faraday",
+     "start": 16.856,
+     "end": 17.256
+    },
+    {
+     "w": "cage.",
+     "start": 17.336,
+     "end": 17.976
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 18.161,
+   "end": 21.667,
+   "text": "But a solid door is blind. You could not see your food.",
+   "words": [
+    {
+     "w": "But",
+     "start": 18.161,
+     "end": 18.307
+    },
+    {
+     "w": "a",
+     "start": 18.347,
+     "end": 18.387
+    },
+    {
+     "w": "solid",
+     "start": 18.547,
+     "end": 18.867
+    },
+    {
+     "w": "door",
+     "start": 18.947,
+     "end": 19.187
+    },
+    {
+     "w": "is",
+     "start": 19.267,
+     "end": 19.347
+    },
+    {
+     "w": "blind.",
+     "start": 19.427,
+     "end": 20.111
+    },
+    {
+     "w": "You",
+     "start": 20.227,
+     "end": 20.307
+    },
+    {
+     "w": "could",
+     "start": 20.387,
+     "end": 20.467
+    },
+    {
+     "w": "not",
+     "start": 20.547,
+     "end": 20.707
+    },
+    {
+     "w": "see",
+     "start": 20.787,
+     "end": 20.867
+    },
+    {
+     "w": "your",
+     "start": 20.947,
+     "end": 21.107
+    },
+    {
+     "w": "food.",
+     "start": 21.187,
+     "end": 21.747
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 22.017,
+   "end": 27.737,
+   "text": "So the door gets tiny holes. Waves are too long to fit through them, but light is small enough.",
+   "words": [
+    {
+     "w": "So",
+     "start": 22.017,
+     "end": 22.177
+    },
+    {
+     "w": "the",
+     "start": 22.217,
+     "end": 22.257
+    },
+    {
+     "w": "door",
+     "start": 22.337,
+     "end": 22.577
+    },
+    {
+     "w": "gets",
+     "start": 22.657,
+     "end": 22.897
+    },
+    {
+     "w": "tiny",
+     "start": 22.977,
+     "end": 23.297
+    },
+    {
+     "w": "holes.",
+     "start": 23.377,
+     "end": 24.007
+    },
+    {
+     "w": "Waves",
+     "start": 24.177,
+     "end": 24.417
+    },
+    {
+     "w": "are",
+     "start": 24.497,
+     "end": 24.577
+    },
+    {
+     "w": "too",
+     "start": 24.657,
+     "end": 24.737
+    },
+    {
+     "w": "long",
+     "start": 24.897,
+     "end": 25.137
+    },
+    {
+     "w": "to",
+     "start": 25.217,
+     "end": 25.297
+    },
+    {
+     "w": "fit",
+     "start": 25.377,
+     "end": 25.457
+    },
+    {
+     "w": "through",
+     "start": 25.537,
+     "end": 25.697
+    },
+    {
+     "w": "them,",
+     "start": 25.777,
+     "end": 26.177
+    },
+    {
+     "w": "but",
+     "start": 26.257,
+     "end": 26.417
+    },
+    {
+     "w": "light",
+     "start": 26.497,
+     "end": 26.817
+    },
+    {
+     "w": "is",
+     "start": 26.897,
+     "end": 26.977
+    },
+    {
+     "w": "small",
+     "start": 27.057,
+     "end": 27.297
+    },
+    {
+     "w": "enough.",
+     "start": 27.377,
+     "end": 27.937
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 28.087,
+   "end": 33.394,
+   "text": "Now picture a car in a storm. Lightning wants the ground, and you are in the way.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 28.087,
+     "end": 28.327
+    },
+    {
+     "w": "picture",
+     "start": 28.407,
+     "end": 28.727
+    },
+    {
+     "w": "a",
+     "start": 28.807,
+     "end": 28.887
+    },
+    {
+     "w": "car",
+     "start": 28.967,
+     "end": 29.287
+    },
+    {
+     "w": "in",
+     "start": 29.367,
+     "end": 29.447
+    },
+    {
+     "w": "a",
+     "start": 29.5,
+     "end": 29.554
+    },
+    {
+     "w": "storm.",
+     "start": 29.607,
+     "end": 30.197
+    },
+    {
+     "w": "Lightning",
+     "start": 30.367,
+     "end": 30.847
+    },
+    {
+     "w": "wants",
+     "start": 30.927,
+     "end": 31.167
+    },
+    {
+     "w": "the",
+     "start": 31.247,
+     "end": 31.327
+    },
+    {
+     "w": "ground,",
+     "start": 31.567,
+     "end": 31.967
+    },
+    {
+     "w": "and",
+     "start": 32.087,
+     "end": 32.207
+    },
+    {
+     "w": "you",
+     "start": 32.287,
+     "end": 32.527
+    },
+    {
+     "w": "are",
+     "start": 32.607,
+     "end": 32.687
+    },
+    {
+     "w": "in",
+     "start": 32.767,
+     "end": 32.847
+    },
+    {
+     "w": "the",
+     "start": 32.887,
+     "end": 32.927
+    },
+    {
+     "w": "way.",
+     "start": 33.007,
+     "end": 33.567
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 33.744,
+   "end": 38.803,
+   "text": "But the car's metal body is a cage. The lightning runs around you and through the tires.",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.744,
+     "end": 33.855
+    },
+    {
+     "w": "the",
+     "start": 33.895,
+     "end": 33.935
+    },
+    {
+     "w": "car's",
+     "start": 34.015,
+     "end": 34.335
+    },
+    {
+     "w": "metal",
+     "start": 34.455,
+     "end": 34.575
+    },
+    {
+     "w": "body",
+     "start": 34.655,
+     "end": 34.975
+    },
+    {
+     "w": "is",
+     "start": 35.055,
+     "end": 35.135
+    },
+    {
+     "w": "a",
+     "start": 35.215,
+     "end": 35.295
+    },
+    {
+     "w": "cage.",
+     "start": 35.335,
+     "end": 36.024
+    },
+    {
+     "w": "The",
+     "start": 36.145,
+     "end": 36.225
+    },
+    {
+     "w": "lightning",
+     "start": 36.305,
+     "end": 36.545
+    },
+    {
+     "w": "runs",
+     "start": 36.625,
+     "end": 36.785
+    },
+    {
+     "w": "around",
+     "start": 36.865,
+     "end": 37.185
+    },
+    {
+     "w": "you",
+     "start": 37.265,
+     "end": 37.505
+    },
+    {
+     "w": "and",
+     "start": 37.625,
+     "end": 37.745
+    },
+    {
+     "w": "through",
+     "start": 37.865,
+     "end": 37.985
+    },
+    {
+     "w": "the",
+     "start": 38.065,
+     "end": 38.145
+    },
+    {
+     "w": "tires.",
+     "start": 38.185,
+     "end": 38.865
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 39.153,
+   "end": 44.209,
+   "text": "But a cage works both ways. In a metal elevator, your phone loses its signal.",
+   "words": [
+    {
+     "w": "But",
+     "start": 39.153,
+     "end": 39.311
+    },
+    {
+     "w": "a",
+     "start": 39.471,
+     "end": 39.551
+    },
+    {
+     "w": "cage",
+     "start": 39.631,
+     "end": 39.951
+    },
+    {
+     "w": "works",
+     "start": 40.111,
+     "end": 40.271
+    },
+    {
+     "w": "both",
+     "start": 40.351,
+     "end": 40.591
+    },
+    {
+     "w": "ways.",
+     "start": 40.831,
+     "end": 41.233
+    },
+    {
+     "w": "In",
+     "start": 41.341,
+     "end": 41.421
+    },
+    {
+     "w": "a",
+     "start": 41.461,
+     "end": 41.501
+    },
+    {
+     "w": "metal",
+     "start": 41.581,
+     "end": 41.741
+    },
+    {
+     "w": "elevator,",
+     "start": 41.821,
+     "end": 42.541
+    },
+    {
+     "w": "your",
+     "start": 42.661,
+     "end": 42.781
+    },
+    {
+     "w": "phone",
+     "start": 42.941,
+     "end": 43.101
+    },
+    {
+     "w": "loses",
+     "start": 43.181,
+     "end": 43.501
+    },
+    {
+     "w": "its",
+     "start": 43.581,
+     "end": 43.661
+    },
+    {
+     "w": "signal.",
+     "start": 43.741,
+     "end": 44.301
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 44.559,
+   "end": 49.599,
+   "text": "Sometimes that is the goal. A hospital builds its MRI scan room as a cage.",
+   "words": [
+    {
+     "w": "Sometimes",
+     "start": 44.559,
+     "end": 45.199
+    },
+    {
+     "w": "that",
+     "start": 45.359,
+     "end": 45.519
+    },
+    {
+     "w": "is",
+     "start": 45.599,
+     "end": 45.679
+    },
+    {
+     "w": "the",
+     "start": 45.759,
+     "end": 45.799
+    },
+    {
+     "w": "goal.",
+     "start": 45.839,
+     "end": 46.239
+    },
+    {
+     "w": "A",
+     "start": 46.449,
+     "end": 46.529
+    },
+    {
+     "w": "hospital",
+     "start": 46.769,
+     "end": 47.009
+    },
+    {
+     "w": "builds",
+     "start": 47.089,
+     "end": 47.329
+    },
+    {
+     "w": "its",
+     "start": 47.409,
+     "end": 47.489
+    },
+    {
+     "w": "MRI",
+     "start": 47.569,
+     "end": 47.889
+    },
+    {
+     "w": "scan",
+     "start": 48.049,
+     "end": 48.289
+    },
+    {
+     "w": "room",
+     "start": 48.369,
+     "end": 48.609
+    },
+    {
+     "w": "as",
+     "start": 48.689,
+     "end": 48.769
+    },
+    {
+     "w": "a",
+     "start": 48.849,
+     "end": 48.929
+    },
+    {
+     "w": "cage.",
+     "start": 49.009,
+     "end": 49.649
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 49.949,
+   "end": 53.604,
+   "text": "Follow along, because next we are building the green wave.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 49.949,
+     "end": 50.261
+    },
+    {
+     "w": "along,",
+     "start": 50.501,
+     "end": 50.901
+    },
+    {
+     "w": "because",
+     "start": 51.061,
+     "end": 51.221
+    },
+    {
+     "w": "next",
+     "start": 51.301,
+     "end": 51.701
+    },
+    {
+     "w": "we",
+     "start": 51.861,
+     "end": 51.941
+    },
+    {
+     "w": "are",
+     "start": 52.021,
+     "end": 52.101
+    },
+    {
+     "w": "building",
+     "start": 52.261,
+     "end": 52.421
+    },
+    {
+     "w": "the",
+     "start": 52.501,
+     "end": 52.581
+    },
+    {
+     "w": "green",
+     "start": 52.661,
+     "end": 52.981
+    },
+    {
+     "w": "wave.",
+     "start": 53.061,
+     "end": 53.781
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 53.954,
+   "end": 60.359,
+   "text": "The holes are tiny next to the waves, so the waves cannot pass. Light is smaller still, so it can.",
+   "words": [
+    {
+     "w": "The",
+     "start": 53.954,
+     "end": 54.089
+    },
+    {
+     "w": "holes",
+     "start": 54.249,
+     "end": 54.409
+    },
+    {
+     "w": "are",
+     "start": 54.529,
+     "end": 54.649
+    },
+    {
+     "w": "tiny",
+     "start": 54.889,
+     "end": 55.129
+    },
+    {
+     "w": "next",
+     "start": 55.249,
+     "end": 55.369
+    },
+    {
+     "w": "to",
+     "start": 55.409,
+     "end": 55.449
+    },
+    {
+     "w": "the",
+     "start": 55.529,
+     "end": 55.569
+    },
+    {
+     "w": "waves,",
+     "start": 55.609,
+     "end": 56.249
+    },
+    {
+     "w": "so",
+     "start": 56.329,
+     "end": 56.409
+    },
+    {
+     "w": "the",
+     "start": 56.449,
+     "end": 56.489
+    },
+    {
+     "w": "waves",
+     "start": 56.649,
+     "end": 56.809
+    },
+    {
+     "w": "cannot",
+     "start": 56.889,
+     "end": 57.129
+    },
+    {
+     "w": "pass.",
+     "start": 57.209,
+     "end": 57.774
+    },
+    {
+     "w": "Light",
+     "start": 57.949,
+     "end": 58.269
+    },
+    {
+     "w": "is",
+     "start": 58.349,
+     "end": 58.429
+    },
+    {
+     "w": "smaller",
+     "start": 58.549,
+     "end": 58.829
+    },
+    {
+     "w": "still,",
+     "start": 58.909,
+     "end": 59.469
+    },
+    {
+     "w": "so",
+     "start": 59.589,
+     "end": 59.709
+    },
+    {
+     "w": "it",
+     "start": 59.789,
+     "end": 59.949
+    },
+    {
+     "w": "can.",
+     "start": 60.109,
+     "end": 60.509
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 60.709,
+   "end": 67.38,
+   "text": "The waves are about 120 times longer than the holes. Light is about 2,000 times smaller.",
+   "words": [
+    {
+     "w": "The",
+     "start": 60.709,
+     "end": 60.84
+    },
+    {
+     "w": "waves",
+     "start": 60.92,
+     "end": 61.24
+    },
+    {
+     "w": "are",
+     "start": 61.28,
+     "end": 61.32
+    },
+    {
+     "w": "about",
+     "start": 61.4,
+     "end": 61.64
+    },
+    {
+     "w": "120",
+     "start": 61.8,
+     "end": 61.88
+    },
+    {
+     "w": "times",
+     "start": 61.96,
+     "end": 63.0
+    },
+    {
+     "w": "longer",
+     "start": 63.08,
+     "end": 63.48
+    },
+    {
+     "w": "than",
+     "start": 63.56,
+     "end": 63.64
+    },
+    {
+     "w": "the",
+     "start": 63.72,
+     "end": 63.76
+    },
+    {
+     "w": "holes.",
+     "start": 63.8,
+     "end": 64.449
+    },
+    {
+     "w": "Light",
+     "start": 64.65,
+     "end": 65.05
+    },
+    {
+     "w": "is",
+     "start": 65.13,
+     "end": 65.21
+    },
+    {
+     "w": "about",
+     "start": 65.37,
+     "end": 65.53
+    },
+    {
+     "w": "2,000",
+     "start": 65.61,
+     "end": 66.33
+    },
+    {
+     "w": "times",
+     "start": 66.41,
+     "end": 66.73
+    },
+    {
+     "w": "smaller.",
+     "start": 66.89,
+     "end": 67.53
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 67.73,
+   "end": 70.78,
+   "text": "And congrats, you just built a Faraday cage yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.73,
+     "end": 67.89
+    },
+    {
+     "w": "congrats,",
+     "start": 67.97,
+     "end": 68.77
+    },
+    {
+     "w": "you",
+     "start": 68.85,
+     "end": 68.93
+    },
+    {
+     "w": "just",
+     "start": 69.01,
+     "end": 69.17
+    },
+    {
+     "w": "built",
+     "start": 69.25,
+     "end": 69.33
+    },
+    {
+     "w": "a",
+     "start": 69.41,
+     "end": 69.49
+    },
+    {
+     "w": "Faraday",
+     "start": 69.57,
+     "end": 69.89
+    },
+    {
+     "w": "cage",
+     "start": 69.93,
+     "end": 70.13
+    },
+    {
+     "w": "yourself.",
+     "start": 70.25,
+     "end": 70.93
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 71.13,
+   "end": 73.999,
+   "text": "And holding your phone up to the ceiling will not help.",
+   "words": [
+    {
+     "w": "And",
+     "start": 71.13,
+     "end": 71.279
+    },
+    {
+     "w": "holding",
+     "start": 71.359,
+     "end": 71.599
+    },
+    {
+     "w": "your",
+     "start": 71.679,
+     "end": 71.759
+    },
+    {
+     "w": "phone",
+     "start": 71.839,
+     "end": 71.999
+    },
+    {
+     "w": "up",
+     "start": 72.079,
+     "end": 72.159
+    },
+    {
+     "w": "to",
+     "start": 72.199,
+     "end": 72.239
+    },
+    {
+     "w": "the",
+     "start": 72.279,
+     "end": 72.319
+    },
+    {
+     "w": "ceiling",
+     "start": 72.479,
+     "end": 72.879
+    },
+    {
+     "w": "will",
+     "start": 72.959,
+     "end": 73.199
+    },
+    {
+     "w": "not",
+     "start": 73.319,
+     "end": 73.439
+    },
+    {
+     "w": "help.",
+     "start": 73.519,
+     "end": 74.079
+    }
+   ]
+  }
+ ]
+}
