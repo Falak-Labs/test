@@ -1,5 +1,5 @@
-Your microwave door is full of holes and still keeps the waves in.
-Those waves heat your food, so they must stay in. So how can holes hold them?
+Your microwave door is full of holes, yet the waves stay in.
+Those waves heat your food, so they must stay in. How can holes hold them?
 So the oven is a closed metal box. Waves push on its charges, and the charges push back. That is a Faraday cage.
 But a solid door is blind. You could not see your food.
 So the door gets tiny holes. Waves are too long to fit through them, but light is small enough.

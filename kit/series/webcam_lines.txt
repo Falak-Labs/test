@@ -1,5 +1,5 @@
-One of the first webcams in the world watched a coffee pot.
-At a Cambridge lab, people walked to the coffee room, and the pot was often empty. So how do you check it from your desk?
+One of the first webcams watched a coffee pot.
+At a lab, people walked to the coffee room, and the pot was often empty. So how do you check from your desk?
 So they pointed a camera at the pot. A computer turned the picture into numbers, and a program showed it on anyone's screen.
 But the picture was tiny, 128 by 128 grey dots, and it changed about three times a minute.
 That was fine. The coffee was grey too, and a pot fills slowly.
