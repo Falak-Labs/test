@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-06T22:29:51+00:00
+# Yallah Say Buffer channels, checked 2026-12-07T00:33:31+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -26,6 +26,8 @@
 - banffsprings-p1-en en.tiktok: scheduled, due 2026-12-08T17:01:43.000Z
 - banffsprings-p2-en en.instagram: scheduled, due 2026-12-08T21:02:43.000Z
 - banffsprings-p2-en en.tiktok: scheduled, due 2026-12-08T21:00:08.000Z
+- banffsprings-p3-en en.instagram: scheduled, due 2026-12-09T00:00:10.000Z
+- banffsprings-p3-en en.tiktok: scheduled, due 2026-12-09T00:02:02.000Z
 - baron-p1-en en.instagram: sent, sent 2026-11-24T17:14:11.546Z, https://www.instagram.com/reel/DgIducTN2_v/
 - baron-p1-en en.tiktok: sent, sent 2026-11-24T17:11:31.291Z, https://www.tiktok.com/@thedarktoldme/video/7711786370397736205
 - baron-p2-en en.instagram: sent, sent 2026-11-24T21:05:16.371Z, https://www.instagram.com/reel/DgI4KS7BxL5/
@@ -147,8 +149,8 @@
 - winchester-p1-en en.tiktok: sent, sent 2026-12-06T17:08:51.362Z, https://tiktok.com/@thedarktoldme/video/7716238794340584718
 - winchester-p2-en en.instagram: sent, sent 2026-12-06T21:05:02.613Z, https://www.instagram.com/reel/DgnxunWPHVm/
 - winchester-p2-en en.tiktok: sent, sent 2026-12-06T21:05:49.934Z, https://tiktok.com/@thedarktoldme/video/7716299735316860174
-- winchester-p3-en en.instagram: scheduled, due 2026-12-07T00:00:20.000Z
-- winchester-p3-en en.tiktok: scheduled, due 2026-12-07T00:00:11.000Z
+- winchester-p3-en en.instagram: sent, sent 2026-12-07T00:06:00.878Z, https://www.instagram.com/reel/DgoGaWrsA9q/
+- winchester-p3-en en.tiktok: sent, sent 2026-12-07T00:04:58.654Z, https://tiktok.com/@thedarktoldme/video/7716346014424239374
 - ar: Buffer sees instagram (thedarktoldmear), youtube (The Dark Told Me AR), tiktok (thedarktoldmear)
 - ar.youtube: will post to The Dark Told Me AR
 - ar.instagram: will post to thedarktoldmear
