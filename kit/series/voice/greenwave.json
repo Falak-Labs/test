@@ -1,0 +1,1153 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 69.543,
+ "words": 206,
+ "words_per_sec": 2.96,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.101,
+   "text": "Drive at the right speed and every light turns green.",
+   "words": [
+    {
+     "w": "Drive",
+     "start": 0.0,
+     "end": 0.307
+    },
+    {
+     "w": "at",
+     "start": 0.347,
+     "end": 0.387
+    },
+    {
+     "w": "the",
+     "start": 0.467,
+     "end": 0.547
+    },
+    {
+     "w": "right",
+     "start": 0.627,
+     "end": 0.787
+    },
+    {
+     "w": "speed",
+     "start": 0.867,
+     "end": 1.267
+    },
+    {
+     "w": "and",
+     "start": 1.427,
+     "end": 1.667
+    },
+    {
+     "w": "every",
+     "start": 1.747,
+     "end": 1.987
+    },
+    {
+     "w": "light",
+     "start": 2.067,
+     "end": 2.307
+    },
+    {
+     "w": "turns",
+     "start": 2.427,
+     "end": 2.627
+    },
+    {
+     "w": "green.",
+     "start": 2.827,
+     "end": 3.267
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.451,
+   "end": 8.44,
+   "text": "A light on its own stops you. So how do these turn green one after another?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.451,
+     "end": 3.52
+    },
+    {
+     "w": "light",
+     "start": 3.6,
+     "end": 3.84
+    },
+    {
+     "w": "on",
+     "start": 3.88,
+     "end": 3.92
+    },
+    {
+     "w": "its",
+     "start": 4.0,
+     "end": 4.16
+    },
+    {
+     "w": "own",
+     "start": 4.24,
+     "end": 4.48
+    },
+    {
+     "w": "stops",
+     "start": 4.64,
+     "end": 5.04
+    },
+    {
+     "w": "you.",
+     "start": 5.16,
+     "end": 5.461
+    },
+    {
+     "w": "So",
+     "start": 5.64,
+     "end": 5.8
+    },
+    {
+     "w": "how",
+     "start": 6.04,
+     "end": 6.12
+    },
+    {
+     "w": "do",
+     "start": 6.2,
+     "end": 6.28
+    },
+    {
+     "w": "these",
+     "start": 6.36,
+     "end": 6.44
+    },
+    {
+     "w": "turn",
+     "start": 6.52,
+     "end": 6.76
+    },
+    {
+     "w": "green",
+     "start": 6.84,
+     "end": 7.24
+    },
+    {
+     "w": "one",
+     "start": 7.4,
+     "end": 7.48
+    },
+    {
+     "w": "after",
+     "start": 7.56,
+     "end": 7.8
+    },
+    {
+     "w": "another?",
+     "start": 8.04,
+     "end": 8.52
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.79,
+   "end": 12.861,
+   "text": "So engineers put all the lights on one clock, so they stay in step.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.79,
+     "end": 9.011
+    },
+    {
+     "w": "engineers",
+     "start": 9.171,
+     "end": 9.651
+    },
+    {
+     "w": "put",
+     "start": 9.731,
+     "end": 9.971
+    },
+    {
+     "w": "all",
+     "start": 10.051,
+     "end": 10.131
+    },
+    {
+     "w": "the",
+     "start": 10.211,
+     "end": 10.291
+    },
+    {
+     "w": "lights",
+     "start": 10.451,
+     "end": 10.611
+    },
+    {
+     "w": "on",
+     "start": 10.691,
+     "end": 10.851
+    },
+    {
+     "w": "one",
+     "start": 10.931,
+     "end": 11.091
+    },
+    {
+     "w": "clock,",
+     "start": 11.171,
+     "end": 11.731
+    },
+    {
+     "w": "so",
+     "start": 11.811,
+     "end": 11.891
+    },
+    {
+     "w": "they",
+     "start": 11.971,
+     "end": 12.051
+    },
+    {
+     "w": "stay",
+     "start": 12.131,
+     "end": 12.211
+    },
+    {
+     "w": "in",
+     "start": 12.291,
+     "end": 12.371
+    },
+    {
+     "w": "step.",
+     "start": 12.451,
+     "end": 13.011
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.211,
+   "end": 17.116,
+   "text": "But a car needs time to reach the next light, so it can arrive on red.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.211,
+     "end": 13.338
+    },
+    {
+     "w": "a",
+     "start": 13.378,
+     "end": 13.418
+    },
+    {
+     "w": "car",
+     "start": 13.498,
+     "end": 13.658
+    },
+    {
+     "w": "needs",
+     "start": 13.738,
+     "end": 13.978
+    },
+    {
+     "w": "time",
+     "start": 14.058,
+     "end": 14.378
+    },
+    {
+     "w": "to",
+     "start": 14.458,
+     "end": 14.538
+    },
+    {
+     "w": "reach",
+     "start": 14.618,
+     "end": 14.778
+    },
+    {
+     "w": "the",
+     "start": 14.858,
+     "end": 14.898
+    },
+    {
+     "w": "next",
+     "start": 14.938,
+     "end": 15.178
+    },
+    {
+     "w": "light,",
+     "start": 15.258,
+     "end": 15.658
+    },
+    {
+     "w": "so",
+     "start": 15.738,
+     "end": 15.818
+    },
+    {
+     "w": "it",
+     "start": 15.858,
+     "end": 15.898
+    },
+    {
+     "w": "can",
+     "start": 15.978,
+     "end": 16.058
+    },
+    {
+     "w": "arrive",
+     "start": 16.178,
+     "end": 16.458
+    },
+    {
+     "w": "on",
+     "start": 16.538,
+     "end": 16.618
+    },
+    {
+     "w": "red.",
+     "start": 16.698,
+     "end": 17.258
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.466,
+   "end": 26.361,
+   "text": "So each green starts later. The delay is distance divided by speed. At fifty kilometers an hour, four hundred meters takes twenty-nine seconds.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.466,
+     "end": 17.706
+    },
+    {
+     "w": "each",
+     "start": 17.786,
+     "end": 17.946
+    },
+    {
+     "w": "green",
+     "start": 18.026,
+     "end": 18.346
+    },
+    {
+     "w": "starts",
+     "start": 18.546,
+     "end": 18.746
+    },
+    {
+     "w": "later.",
+     "start": 18.946,
+     "end": 19.356
+    },
+    {
+     "w": "The",
+     "start": 19.436,
+     "end": 19.516
+    },
+    {
+     "w": "delay",
+     "start": 19.756,
+     "end": 19.996
+    },
+    {
+     "w": "is",
+     "start": 20.076,
+     "end": 20.316
+    },
+    {
+     "w": "distance",
+     "start": 20.556,
+     "end": 20.796
+    },
+    {
+     "w": "divided",
+     "start": 20.876,
+     "end": 21.276
+    },
+    {
+     "w": "by",
+     "start": 21.316,
+     "end": 21.356
+    },
+    {
+     "w": "speed.",
+     "start": 21.516,
+     "end": 22.156
+    },
+    {
+     "w": "At",
+     "start": 22.236,
+     "end": 22.316
+    },
+    {
+     "w": "fifty",
+     "start": 22.396,
+     "end": 22.636
+    },
+    {
+     "w": "kilometers",
+     "start": 22.716,
+     "end": 23.196
+    },
+    {
+     "w": "an",
+     "start": 23.236,
+     "end": 23.276
+    },
+    {
+     "w": "hour,",
+     "start": 23.356,
+     "end": 23.916
+    },
+    {
+     "w": "four",
+     "start": 23.996,
+     "end": 24.076
+    },
+    {
+     "w": "hundred",
+     "start": 24.156,
+     "end": 24.316
+    },
+    {
+     "w": "meters",
+     "start": 24.396,
+     "end": 24.796
+    },
+    {
+     "w": "takes",
+     "start": 24.876,
+     "end": 25.116
+    },
+    {
+     "w": "twenty-nine",
+     "start": 25.196,
+     "end": 25.676
+    },
+    {
+     "w": "seconds.",
+     "start": 25.756,
+     "end": 26.476
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.711,
+   "end": 30.896,
+   "text": "But cars travel in a group, and a short green lets only a few through.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.711,
+     "end": 26.854
+    },
+    {
+     "w": "cars",
+     "start": 26.934,
+     "end": 27.254
+    },
+    {
+     "w": "travel",
+     "start": 27.334,
+     "end": 27.654
+    },
+    {
+     "w": "in",
+     "start": 27.694,
+     "end": 27.734
+    },
+    {
+     "w": "a",
+     "start": 27.814,
+     "end": 27.894
+    },
+    {
+     "w": "group,",
+     "start": 28.094,
+     "end": 28.534
+    },
+    {
+     "w": "and",
+     "start": 28.574,
+     "end": 28.614
+    },
+    {
+     "w": "a",
+     "start": 28.694,
+     "end": 28.774
+    },
+    {
+     "w": "short",
+     "start": 28.894,
+     "end": 29.014
+    },
+    {
+     "w": "green",
+     "start": 29.094,
+     "end": 29.334
+    },
+    {
+     "w": "lets",
+     "start": 29.414,
+     "end": 29.654
+    },
+    {
+     "w": "only",
+     "start": 29.734,
+     "end": 29.894
+    },
+    {
+     "w": "a",
+     "start": 29.974,
+     "end": 30.134
+    },
+    {
+     "w": "few",
+     "start": 30.254,
+     "end": 30.374
+    },
+    {
+     "w": "through.",
+     "start": 30.454,
+     "end": 31.014
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.246,
+   "end": 37.809,
+   "text": "So engineers draw time against distance and find the widest green band. A good one fills about half the cycle.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.246,
+     "end": 31.465
+    },
+    {
+     "w": "engineers",
+     "start": 31.705,
+     "end": 32.105
+    },
+    {
+     "w": "draw",
+     "start": 32.185,
+     "end": 32.345
+    },
+    {
+     "w": "time",
+     "start": 32.425,
+     "end": 32.745
+    },
+    {
+     "w": "against",
+     "start": 32.905,
+     "end": 33.065
+    },
+    {
+     "w": "distance",
+     "start": 33.145,
+     "end": 33.625
+    },
+    {
+     "w": "and",
+     "start": 33.705,
+     "end": 33.865
+    },
+    {
+     "w": "find",
+     "start": 33.945,
+     "end": 34.105
+    },
+    {
+     "w": "the",
+     "start": 34.185,
+     "end": 34.265
+    },
+    {
+     "w": "widest",
+     "start": 34.345,
+     "end": 34.745
+    },
+    {
+     "w": "green",
+     "start": 34.825,
+     "end": 35.065
+    },
+    {
+     "w": "band.",
+     "start": 35.145,
+     "end": 35.676
+    },
+    {
+     "w": "A",
+     "start": 35.835,
+     "end": 35.875
+    },
+    {
+     "w": "good",
+     "start": 35.915,
+     "end": 35.995
+    },
+    {
+     "w": "one",
+     "start": 36.075,
+     "end": 36.235
+    },
+    {
+     "w": "fills",
+     "start": 36.315,
+     "end": 36.555
+    },
+    {
+     "w": "about",
+     "start": 36.675,
+     "end": 36.795
+    },
+    {
+     "w": "half",
+     "start": 36.955,
+     "end": 37.115
+    },
+    {
+     "w": "the",
+     "start": 37.195,
+     "end": 37.275
+    },
+    {
+     "w": "cycle.",
+     "start": 37.355,
+     "end": 37.995
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.159,
+   "end": 42.709,
+   "text": "But bikes are slower than cars, so a car wave stops them at every light.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.159,
+     "end": 38.299
+    },
+    {
+     "w": "bikes",
+     "start": 38.379,
+     "end": 38.619
+    },
+    {
+     "w": "are",
+     "start": 38.699,
+     "end": 38.779
+    },
+    {
+     "w": "slower",
+     "start": 38.859,
+     "end": 39.179
+    },
+    {
+     "w": "than",
+     "start": 39.259,
+     "end": 39.339
+    },
+    {
+     "w": "cars,",
+     "start": 39.419,
+     "end": 40.059
+    },
+    {
+     "w": "so",
+     "start": 40.139,
+     "end": 40.379
+    },
+    {
+     "w": "a",
+     "start": 40.459,
+     "end": 40.539
+    },
+    {
+     "w": "car",
+     "start": 40.619,
+     "end": 40.779
+    },
+    {
+     "w": "wave",
+     "start": 40.859,
+     "end": 41.099
+    },
+    {
+     "w": "stops",
+     "start": 41.179,
+     "end": 41.499
+    },
+    {
+     "w": "them",
+     "start": 41.579,
+     "end": 41.659
+    },
+    {
+     "w": "at",
+     "start": 41.779,
+     "end": 41.899
+    },
+    {
+     "w": "every",
+     "start": 41.979,
+     "end": 42.219
+    },
+    {
+     "w": "light.",
+     "start": 42.299,
+     "end": 42.859
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 43.059,
+   "end": 48.088,
+   "text": "So one street in Copenhagen times its lights for bikes, at twenty kilometers an hour.",
+   "words": [
+    {
+     "w": "So",
+     "start": 43.059,
+     "end": 43.284
+    },
+    {
+     "w": "one",
+     "start": 43.524,
+     "end": 43.684
+    },
+    {
+     "w": "street",
+     "start": 43.764,
+     "end": 44.004
+    },
+    {
+     "w": "in",
+     "start": 44.044,
+     "end": 44.084
+    },
+    {
+     "w": "Copenhagen",
+     "start": 44.164,
+     "end": 44.804
+    },
+    {
+     "w": "times",
+     "start": 44.884,
+     "end": 45.204
+    },
+    {
+     "w": "its",
+     "start": 45.284,
+     "end": 45.364
+    },
+    {
+     "w": "lights",
+     "start": 45.444,
+     "end": 45.684
+    },
+    {
+     "w": "for",
+     "start": 45.764,
+     "end": 45.844
+    },
+    {
+     "w": "bikes,",
+     "start": 45.924,
+     "end": 46.564
+    },
+    {
+     "w": "at",
+     "start": 46.644,
+     "end": 46.724
+    },
+    {
+     "w": "twenty",
+     "start": 46.804,
+     "end": 46.964
+    },
+    {
+     "w": "kilometers",
+     "start": 47.044,
+     "end": 47.524
+    },
+    {
+     "w": "an",
+     "start": 47.604,
+     "end": 47.684
+    },
+    {
+     "w": "hour.",
+     "start": 47.844,
+     "end": 48.244
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 48.438,
+   "end": 51.666,
+   "text": "Follow along, because next we are building sonar.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 48.438,
+     "end": 48.719
+    },
+    {
+     "w": "along,",
+     "start": 48.959,
+     "end": 49.359
+    },
+    {
+     "w": "because",
+     "start": 49.519,
+     "end": 49.679
+    },
+    {
+     "w": "next",
+     "start": 49.759,
+     "end": 50.159
+    },
+    {
+     "w": "we",
+     "start": 50.319,
+     "end": 50.399
+    },
+    {
+     "w": "are",
+     "start": 50.479,
+     "end": 50.559
+    },
+    {
+     "w": "building",
+     "start": 50.719,
+     "end": 50.879
+    },
+    {
+     "w": "sonar.",
+     "start": 51.039,
+     "end": 51.759
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 52.016,
+   "end": 56.389,
+   "text": "The lights share one clock, and each green starts just as the cars arrive.",
+   "words": [
+    {
+     "w": "The",
+     "start": 52.016,
+     "end": 52.153
+    },
+    {
+     "w": "lights",
+     "start": 52.313,
+     "end": 52.473
+    },
+    {
+     "w": "share",
+     "start": 52.633,
+     "end": 52.793
+    },
+    {
+     "w": "one",
+     "start": 52.873,
+     "end": 53.033
+    },
+    {
+     "w": "clock,",
+     "start": 53.113,
+     "end": 53.753
+    },
+    {
+     "w": "and",
+     "start": 53.873,
+     "end": 53.993
+    },
+    {
+     "w": "each",
+     "start": 54.113,
+     "end": 54.233
+    },
+    {
+     "w": "green",
+     "start": 54.313,
+     "end": 54.553
+    },
+    {
+     "w": "starts",
+     "start": 54.633,
+     "end": 55.033
+    },
+    {
+     "w": "just",
+     "start": 55.113,
+     "end": 55.353
+    },
+    {
+     "w": "as",
+     "start": 55.433,
+     "end": 55.513
+    },
+    {
+     "w": "the",
+     "start": 55.553,
+     "end": 55.593
+    },
+    {
+     "w": "cars",
+     "start": 55.673,
+     "end": 55.913
+    },
+    {
+     "w": "arrive.",
+     "start": 56.033,
+     "end": 56.633
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.739,
+   "end": 62.106,
+   "text": "That gap is twenty-nine seconds. The bike street's green wave runs two and a half kilometers.",
+   "words": [
+    {
+     "w": "That",
+     "start": 56.739,
+     "end": 56.979
+    },
+    {
+     "w": "gap",
+     "start": 57.059,
+     "end": 57.299
+    },
+    {
+     "w": "is",
+     "start": 57.379,
+     "end": 57.539
+    },
+    {
+     "w": "twenty-nine",
+     "start": 57.619,
+     "end": 58.099
+    },
+    {
+     "w": "seconds.",
+     "start": 58.259,
+     "end": 58.969
+    },
+    {
+     "w": "The",
+     "start": 59.009,
+     "end": 59.049
+    },
+    {
+     "w": "bike",
+     "start": 59.129,
+     "end": 59.289
+    },
+    {
+     "w": "street's",
+     "start": 59.409,
+     "end": 59.609
+    },
+    {
+     "w": "green",
+     "start": 59.689,
+     "end": 59.929
+    },
+    {
+     "w": "wave",
+     "start": 60.009,
+     "end": 60.329
+    },
+    {
+     "w": "runs",
+     "start": 60.489,
+     "end": 60.649
+    },
+    {
+     "w": "two",
+     "start": 60.729,
+     "end": 60.809
+    },
+    {
+     "w": "and",
+     "start": 60.889,
+     "end": 60.969
+    },
+    {
+     "w": "a",
+     "start": 61.009,
+     "end": 61.049
+    },
+    {
+     "w": "half",
+     "start": 61.129,
+     "end": 61.209
+    },
+    {
+     "w": "kilometers.",
+     "start": 61.369,
+     "end": 62.249
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.456,
+   "end": 65.383,
+   "text": "And congrats, you just built a green wave yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.456,
+     "end": 62.601
+    },
+    {
+     "w": "congrats,",
+     "start": 62.681,
+     "end": 63.481
+    },
+    {
+     "w": "you",
+     "start": 63.561,
+     "end": 63.721
+    },
+    {
+     "w": "just",
+     "start": 63.801,
+     "end": 63.881
+    },
+    {
+     "w": "built",
+     "start": 64.001,
+     "end": 64.121
+    },
+    {
+     "w": "a",
+     "start": 64.161,
+     "end": 64.201
+    },
+    {
+     "w": "green",
+     "start": 64.321,
+     "end": 64.441
+    },
+    {
+     "w": "wave",
+     "start": 64.521,
+     "end": 64.681
+    },
+    {
+     "w": "yourself.",
+     "start": 64.801,
+     "end": 65.561
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.733,
+   "end": 69.543,
+   "text": "The only thing it cannot fix is the car that stops at a green light.",
+   "words": [
+    {
+     "w": "The",
+     "start": 65.733,
+     "end": 65.864
+    },
+    {
+     "w": "only",
+     "start": 65.944,
+     "end": 66.104
+    },
+    {
+     "w": "thing",
+     "start": 66.184,
+     "end": 66.344
+    },
+    {
+     "w": "it",
+     "start": 66.424,
+     "end": 66.504
+    },
+    {
+     "w": "cannot",
+     "start": 66.584,
+     "end": 66.904
+    },
+    {
+     "w": "fix",
+     "start": 67.064,
+     "end": 67.384
+    },
+    {
+     "w": "is",
+     "start": 67.544,
+     "end": 67.624
+    },
+    {
+     "w": "the",
+     "start": 67.704,
+     "end": 67.784
+    },
+    {
+     "w": "car",
+     "start": 67.864,
+     "end": 68.024
+    },
+    {
+     "w": "that",
+     "start": 68.104,
+     "end": 68.184
+    },
+    {
+     "w": "stops",
+     "start": 68.264,
+     "end": 68.584
+    },
+    {
+     "w": "at",
+     "start": 68.664,
+     "end": 68.744
+    },
+    {
+     "w": "a",
+     "start": 68.784,
+     "end": 68.824
+    },
+    {
+     "w": "green",
+     "start": 68.944,
+     "end": 69.064
+    },
+    {
+     "w": "light.",
+     "start": 69.144,
+     "end": 69.704
+    }
+   ]
+  }
+ ]
+}
