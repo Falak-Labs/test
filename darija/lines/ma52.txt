@@ -1,0 +1,12 @@
+# Yallah Say, episode 52 (ma): five phrases, quiz, hard word (Library) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Library كنقولها Liberry! واش غلط؟ بقا حتى للآخر!
+T | p01t | فين المكتبة؟
+T | p02t | بغيت كتاب.
+T | p03t | واش هي محلولة؟
+T | p04t | سكت، عافاك.
+T | p05t | كنحب القراية!
+T | tw | Library.
+T | w6 | Good job! Library!
+T | v2 | كنمشي للمكتبة نهار جمعة.
+T | Tsl | Li... brary.
