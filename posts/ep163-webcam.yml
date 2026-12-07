@@ -1,0 +1,40 @@
+episode: 163
+date: 2026-12-08
+video:
+  en: media/ep163-webcam-en.mp4
+  ar: media/ep163-webcam-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-08T21:30:00Z"    # 13:30 PT Tue Dec 8, after 162 (11:00 PT; 162's line 10 promises this one)
+  title: "How Did the First Webcam Work? 📷"
+  text: |
+    One of the first webcams watched a coffee pot. ☕
+    People at a lab kept walking to the coffee room to find an empty pot, so they pointed a camera at it. A computer turned the picture into numbers and a program showed it on anyone's screen. The picture was only 128 by 128 grey dots and changed about three times a minute, which was enough for a coffee pot. Two years later it went on the Web, and after almost ten years the camera was switched off. The machine sold on eBay for 3,350 pounds, and people had loaded its picture more than a million times.
+    Tag the friend who checks the coffee pot first 👇
+  next: "camera autofocus 📸"
+  seo: "How did the first webcam work? One of the first webcams watched a coffee pot. At a lab, people walked to the coffee room, and the pot was often empty, so how do you check from your desk? They pointed a camera at the pot. A computer turned the picture into numbers, and a program showed it on anyone's screen. The picture was tiny, 128 by 128 grey dots, and it changed about three times a minute. That was fine, because the coffee was grey too and a pot fills slowly. But the picture stayed on the lab's network, so it could have been forgotten. Two years later, two colleagues put it on the Web, and anyone could watch the pot. After almost ten years the camera was switched off, so the coffee machine was sold on eBay, and a German news website bought it. People had loaded its picture more than a million times, and in the end the machine sold for 3,350 pounds. Congrats, you just built a webcam."
+  tags:
+    tiktok: "#webcam #coffee #tech #howitworks #learnontiktok"
+    instagram: "#webcam #coffee #tech #howitworks #science"
+    youtube: "#webcam #coffee #howitworks"
+ar:
+  at:
+    default: "2026-12-08T17:00:00Z"    # Instagram 09:00 PT Tue Dec 8 = 20:00 Riyadh, 3 h after 162's (on hold, see above)
+    tiktok: "2026-12-08T17:30:00Z"     # 09:30 PT: 3 h after 162's Arabic TikTok (06:30 PT) (on hold, see above)
+  title: "كيف اشتغلت أول كاميرا ويب؟ 📷"
+  text: |
+    من أوائل كاميرات الويب كانت تراقب ماكينة قهوة! ☕
+    الناس في معمل كانوا يمشون لغرفة القهوة ومرات يلقون الإبريق فاضي، فوجّهوا كاميرا عليه. كمبيوتر حوّل الصورة لأرقام وبرنامج عرضها على أي شاشة. كانت الصورة صغيرة ورمادية وما تتغيّر إلا ثلاث مرات في الدقيقة، وهذا كان كفاية لإبريق يمتلي ببطء. بعد سنتين انحطّت على الويب، وبعد حوالي عشر سنين طفوا الكاميرا. وانباعت الماكينة في مزاد بـ 3,350 جنيه إسترليني، واشتراها موقع أخبار ألماني.
+    منشن اللي يتأكد من القهوة قبل لا يقوم 👇
+  next: "التركيز التلقائي للكاميرا 📸"
+  seo: "كيف عملت أول كاميرا ويب؟ كانت واحدة من أوائل كاميرات الويب تراقب ماكينة قهوة. في أحد المعامل كان الناس يمشون إلى غرفة القهوة فيجدون الإبريق فارغًا في كثير من الأحيان، فكيف تعرف من مكتبك؟ وجّهوا كاميرا إلى الإبريق، فحوّل حاسوب الصورة إلى أرقام وعرضها برنامج على أي شاشة. كانت الصورة صغيرة ورمادية، 128 في 128 نقطة، ولا تتغير إلا نحو ثلاث مرات في الدقيقة، وكان ذلك كافيًا لأن القهوة رمادية أيضًا والإبريق يمتلئ ببطء. لكن الصورة بقيت داخل شبكة المعمل فكان يمكن أن تُنسى. وبعد سنتين وضعها زميلان على الويب، فصار بإمكان أي شخص مشاهدة الإبريق. وبعد نحو عشر سنوات أُطفئت الكاميرا، فبيعت ماكينة القهوة في مزاد على موقع إيباي واشتراها موقع أخبار ألماني. وكان الناس قد حمّلوا صورتها أكثر من مليون مرة، وبيعت الماكينة في النهاية بثلاثة آلاف وثلاثمئة وخمسين جنيهًا إسترلينيًا. مبروك، لقد صنعت كاميرا ويب."
+  tags:
+    tiktok: "#كاميرا_ويب #قهوة #تقنية #علوم #معلومات"
+    instagram: "#كاميرا_ويب #قهوة #تقنية #علوم #معلومات"
+    youtube: "#كاميرا_ويب #قهوة #علوم"

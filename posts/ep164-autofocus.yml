@@ -1,0 +1,40 @@
+episode: 164
+date: 2026-12-08
+video:
+  en: media/ep164-autofocus-en.mp4
+  ar: media/ep164-autofocus-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-09T00:00:00Z"    # 16:00 PT Tue Dec 8, after 163 (13:30 PT; 163's line 10 promises this one)
+  title: "How Does a Camera Autofocus? 🐱"
+  text: |
+    Your camera has no idea how far away your cat is. 🐱
+    It sees only a flat picture, so how does it know where to focus? Early cameras sent out a sound and timed the echo, like a bat, but glass bounces sound back, so through a window they focused on the glass. Then cameras learned to read the picture: a sharp edge has dark next to light, so the lens moves until that gap is biggest. A blur does not say which way to go, so cameras compared two views from opposite sides of the lens, and the gap says which way and how far. Now some cameras split each dot of the sensor in two, so the halves compare views by themselves. The first mass-produced autofocus camera came out in 1977.
+    Tag the friend whose photos focus on the wall 👇
+  next: "a Faraday cage ⚡"
+  seo: "How does a camera autofocus? Your camera has no idea how far away your cat is. It sees only a flat picture, so how does it know where to focus? Early cameras sent out a sound and timed the echo, like a bat. But glass bounces sound back, so through a window the camera focused on the glass. So cameras learned to read the picture itself. A sharp edge has dark next to light, so the lens moves until that gap is biggest. But a blur does not say which way to go, so the lens hunts back and forth. So cameras compared two views from opposite sides of the lens: if they match, the picture is sharp, and if not, the gap says which way to move and how far. But that needed a box of mirrors, and one tiny error missed the cat. So some cameras split each dot of the sensor in two, and the halves compare views by themselves. The first mass-produced autofocus camera came out in 1977, and today some can focus anywhere in the picture. Congrats, you just built autofocus."
+  tags:
+    tiktok: "#autofocus #camera #photography #howitworks #learnontiktok"
+    instagram: "#autofocus #camera #photography #howitworks #science"
+    youtube: "#autofocus #camera #howitworks"
+ar:
+  at:
+    default: "2026-12-08T20:00:00Z"    # Instagram 12:00 PT Tue Dec 8 = 23:00 Riyadh, 3 h after 163's (on hold, see above)
+    tiktok: "2026-12-08T20:30:00Z"     # 12:30 PT: 3 h after 163's Arabic TikTok (09:30 PT) (on hold, see above)
+  title: "كيف تركّز الكاميرا تلقائيًا؟ 📸"
+  text: |
+    كاميرتك ما تعرف كم تبعد عنها قطتك! 🐱
+    الكاميرا تشوف صورة مسطحة بدون مسافة، فكيف تعرف وين تركّز؟ الكاميرات القديمة كانت ترسل صوت وتحسب وقت رجوعه مثل الخفاش، بس الزجاج يرجّع الصوت، فمن ورا الشباك تركّز على الزجاج. بعدها صارت تقرأ الصورة: الحافة الواضحة غامق جنب فاتح، فتحرّك العدسة لين يكبر الفرق. وبعدها صارت تقارن منظرين من جهتين، والفرق يقول لأي جهة تتحرك. وبعض الكاميرات الحين تقسم كل نقطة في الحساس لنصين يقارنون بنفسهم. وأول كاميرا بتركيز تلقائي انباعت بكميات كبيرة سنة 1977.
+    منشن اللي صوره دايم تركّز على الجدار 👇
+  next: "قفص فاراداي ⚡"
+  seo: "كيف تركّز الكاميرا تلقائيًا؟ كاميرتك لا تعرف كم تبعد عنها قطتك، فهي ترى صورة مسطحة بلا مسافة، فكيف تعرف أين تركّز؟ كانت الكاميرات القديمة ترسل صوتًا وتحسب وقت رجوعه، مثل الخفاش. لكن الزجاج يرجّع الصوت، فكانت تركّز على الزجاج إذا صوّرت من خلف نافذة. فصارت الكاميرات تقرأ الصورة نفسها: الحافة الواضحة فيها غامق بجانب فاتح، فتحرّك العدسة حتى يكبر الفرق. لكن الصورة الضبابية لا تقول إلى أي جهة تتحرك، فتروح العدسة وترجع. فصارت الكاميرات تقارن منظرين من جهتين متقابلتين للعدسة: إن تطابقا فالصورة واضحة، وإن لم يتطابقا فالفرق يقول إلى أي جهة تتحرك وكم. لكن هذا يحتاج صندوق مرايا، وخطأ صغير يضيّع القطة. فبعض الكاميرات قسمت كل نقطة في الحساس إلى نصفين يقارنان بنفسيهما. وأول كاميرا بتركيز تلقائي بيعت بكميات كبيرة كانت سنة 1977، واليوم تستطيع بعض الكاميرات التركيز في أي مكان من الصورة. مبروك، لقد صنعت التركيز التلقائي."
+  tags:
+    tiktok: "#التركيز_التلقائي #كاميرا #تصوير #علوم #معلومات"
+    instagram: "#التركيز_التلقائي #كاميرا #تصوير #علوم #معلومات"
+    youtube: "#التركيز_التلقائي #كاميرا #علوم"

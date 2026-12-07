@@ -1,0 +1,40 @@
+episode: 165
+date: 2026-12-08
+video:
+  en: media/ep165-faradaycage-en.mp4
+  ar: media/ep165-faradaycage-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-09T02:30:00Z"    # 18:30 PT Tue Dec 8, after 164 (16:00 PT; 164's line 10 promises this one)
+  title: "How Does a Faraday Cage Work? ⚡"
+  text: |
+    Your microwave door is full of holes, but the waves stay in. ⚡
+    Those waves heat your food, so how can holes hold them? The oven is a closed metal box: waves push on its charges, and the charges push back, and that is a Faraday cage. A solid door would be blind, so the door gets tiny holes. The waves are about 120 times longer than the holes, so they cannot pass, but light is about 2,000 times smaller, so you can see your food. A car is a cage too, so lightning runs around you and through the tires. But a cage works both ways: in a metal elevator your phone loses its signal, and a hospital builds its MRI scan room as a cage.
+    Tag the friend who loses signal in every elevator 👇
+  next: "the green wave 🚦"
+  seo: "How does a Faraday cage work? Your microwave door is full of holes, but the waves stay in. Those waves heat your food, so they must stay in, so how can holes hold them? The oven is a closed metal box. Waves push on its charges, and the charges push back. That is a Faraday cage. But a solid metal door is blind, so you could not see your food. So the door gets tiny holes. The waves are about 120 times longer than the holes, so they cannot fit through, but light is about 2,000 times smaller, so it can. A car in a storm works the same way: its metal body is a cage, so the lightning runs around you and through the tires. But a cage works both ways: in a metal elevator your phone loses its signal. Sometimes that is the goal, and a hospital builds its MRI scan room as a cage. Congrats, you just built a Faraday cage."
+  tags:
+    tiktok: "#faradaycage #microwave #physics #howitworks #learnontiktok"
+    instagram: "#faradaycage #microwave #physics #howitworks #science"
+    youtube: "#faradaycage #microwave #howitworks"
+ar:
+  at:
+    default: "2026-12-08T23:00:00Z"    # Instagram 15:00 PT Tue Dec 8 = 02:00 Riyadh Dec 9, 3 h after 164's (on hold, see above)
+    tiktok: "2026-12-08T23:30:00Z"     # 15:30 PT: 3 h after 164's Arabic TikTok (12:30 PT) (on hold, see above)
+  title: "كيف يعمل قفص فاراداي؟ ⚡"
+  text: |
+    باب الميكروويف كله ثقوب ويحبس الموجات! ⚡
+    الموجات تسخّن أكلك، فكيف الثقوب تحبسها؟ الفرن صندوق معدن مقفول، والموجات تدفع شحناته والشحنات ترجّعها، وهذا قفص فاراداي. والباب المعدن الكامل أعمى، فنحط فيه ثقوب صغيرة. الموجات أطول من الثقوب بمية وعشرين مرة فما تمر، والضوء أصغر بألفين مرة فيمر. وجسم السيارة المعدني قفص، فالبرق يمشي حواليك وينزل من الكفرات. بس القفص يشتغل بالاتجاهين: في مصعد معدني جوالك يفقد الشبكة، وغرفة الرنين المغناطيسي في المستشفى قفص.
+    منشن اللي جواله يفصل في المصعد 👇
+  next: "إشارات المرور الخضراء 🚦"
+  seo: "كيف يعمل قفص فاراداي؟ باب الميكروويف كله ثقوب ومع ذلك يحبس الموجات. هذه الموجات تسخّن أكلك فلا بد أن تبقى في الداخل، فكيف تحبسها الثقوب؟ الفرن صندوق معدني مغلق، والموجات تدفع شحناته والشحنات ترجّعها، وهذا هو قفص فاراداي. لكن الباب المعدني الكامل أعمى فلا ترى أكلك، فنضع فيه ثقوبًا صغيرة. الموجات أطول من الثقوب بنحو 120 مرة فلا تمر، والضوء أصغر منها بنحو 2,000 مرة فيمر. وكذلك السيارة وقت العاصفة: جسمها المعدني قفص، فيمشي البرق حولك وينزل من الإطارات. لكن القفص يعمل في الاتجاهين، ففي مصعد معدني يفقد جوالك الشبكة. وأحيانًا يكون هذا هو المطلوب، فغرفة الرنين المغناطيسي في المستشفى قفص. مبروك، لقد صنعت قفص فاراداي."
+  tags:
+    tiktok: "#قفص_فاراداي #ميكروويف #فيزياء #علوم #معلومات"
+    instagram: "#قفص_فاراداي #ميكروويف #فيزياء #علوم #معلومات"
+    youtube: "#قفص_فاراداي #ميكروويف #علوم"
