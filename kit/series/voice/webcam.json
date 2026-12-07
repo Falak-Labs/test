@@ -3,1149 +3,1124 @@
  "model": "eleven_v4",
  "tempo": 1.0,
  "gap": 0.35,
- "duration": 70.589,
- "words": 206,
- "words_per_sec": 2.92,
+ "duration": 69.358,
+ "words": 201,
+ "words_per_sec": 2.9,
  "lines": [
   {
    "line": 1,
    "start": 0.0,
-   "end": 3.336,
-   "text": "One of the first webcams in the world watched a coffee pot.",
+   "end": 2.646,
+   "text": "One of the first webcams watched a coffee pot.",
    "words": [
     {
      "w": "One",
      "start": 0.0,
-     "end": 0.149
+     "end": 0.152
     },
     {
      "w": "of",
-     "start": 0.189,
-     "end": 0.229
+     "start": 0.192,
+     "end": 0.232
     },
     {
      "w": "the",
-     "start": 0.309,
-     "end": 0.389
+     "start": 0.312,
+     "end": 0.392
     },
     {
      "w": "first",
-     "start": 0.469,
-     "end": 0.709
+     "start": 0.472,
+     "end": 0.712
     },
     {
      "w": "webcams",
-     "start": 0.789,
-     "end": 1.269
-    },
-    {
-     "w": "in",
-     "start": 1.349,
-     "end": 1.389
-    },
-    {
-     "w": "the",
-     "start": 1.429,
-     "end": 1.509
-    },
-    {
-     "w": "world",
-     "start": 1.589,
-     "end": 1.989
+     "start": 0.792,
+     "end": 1.432
     },
     {
      "w": "watched",
-     "start": 2.149,
-     "end": 2.469
+     "start": 1.512,
+     "end": 1.832
     },
     {
      "w": "a",
-     "start": 2.549,
-     "end": 2.589
+     "start": 1.872,
+     "end": 1.912
     },
     {
      "w": "coffee",
-     "start": 2.629,
-     "end": 2.949
+     "start": 1.992,
+     "end": 2.232
     },
     {
      "w": "pot.",
-     "start": 3.029,
-     "end": 3.589
+     "start": 2.312,
+     "end": 2.872
     }
    ]
   },
   {
    "line": 2,
-   "start": 3.686,
-   "end": 10.584,
-   "text": "At a Cambridge lab, people walked to the coffee room, and the pot was often empty. So how do you check it from your desk?",
+   "start": 2.996,
+   "end": 9.353,
+   "text": "At a lab, people walked to the coffee room, and the pot was often empty. So how do you check from your desk?",
    "words": [
     {
      "w": "At",
-     "start": 3.686,
-     "end": 3.8
+     "start": 2.996,
+     "end": 3.093
     },
     {
      "w": "a",
-     "start": 3.84,
-     "end": 3.88
-    },
-    {
-     "w": "Cambridge",
-     "start": 4.0,
-     "end": 4.28
+     "start": 3.133,
+     "end": 3.173
     },
     {
      "w": "lab,",
-     "start": 4.36,
-     "end": 4.92
+     "start": 3.253,
+     "end": 3.813
     },
     {
      "w": "people",
-     "start": 5.08,
-     "end": 5.24
+     "start": 3.973,
+     "end": 4.133
     },
     {
      "w": "walked",
-     "start": 5.36,
-     "end": 5.52
+     "start": 4.253,
+     "end": 4.413
     },
     {
      "w": "to",
-     "start": 5.56,
-     "end": 5.64
+     "start": 4.453,
+     "end": 4.533
     },
     {
      "w": "the",
-     "start": 5.68,
-     "end": 5.72
+     "start": 4.573,
+     "end": 4.613
     },
     {
      "w": "coffee",
-     "start": 5.8,
-     "end": 6.12
+     "start": 4.693,
+     "end": 5.013
     },
     {
      "w": "room,",
-     "start": 6.2,
-     "end": 6.6
+     "start": 5.093,
+     "end": 5.493
     },
     {
      "w": "and",
-     "start": 6.72,
-     "end": 6.84
+     "start": 5.613,
+     "end": 5.733
     },
     {
      "w": "the",
-     "start": 6.88,
-     "end": 6.92
+     "start": 5.773,
+     "end": 5.813
     },
     {
      "w": "pot",
-     "start": 7.0,
-     "end": 7.24
+     "start": 5.893,
+     "end": 6.133
     },
     {
      "w": "was",
-     "start": 7.36,
-     "end": 7.48
+     "start": 6.253,
+     "end": 6.373
     },
     {
      "w": "often",
-     "start": 7.56,
-     "end": 7.8
+     "start": 6.453,
+     "end": 6.693
     },
     {
      "w": "empty.",
-     "start": 7.88,
-     "end": 8.436
+     "start": 6.773,
+     "end": 7.296
     },
     {
      "w": "So",
-     "start": 8.62,
-     "end": 8.86
+     "start": 7.483,
+     "end": 7.723
     },
     {
      "w": "how",
-     "start": 9.1,
-     "end": 9.18
+     "start": 7.963,
+     "end": 8.043
     },
     {
      "w": "do",
-     "start": 9.22,
-     "end": 9.26
+     "start": 8.083,
+     "end": 8.123
     },
     {
      "w": "you",
-     "start": 9.34,
-     "end": 9.42
+     "start": 8.203,
+     "end": 8.283
     },
     {
      "w": "check",
-     "start": 9.5,
-     "end": 9.66
-    },
-    {
-     "w": "it",
-     "start": 9.74,
-     "end": 9.82
+     "start": 8.363,
+     "end": 8.523
     },
     {
      "w": "from",
-     "start": 9.9,
-     "end": 9.98
+     "start": 8.603,
+     "end": 8.683
     },
     {
      "w": "your",
-     "start": 10.06,
-     "end": 10.14
+     "start": 8.763,
+     "end": 8.843
     },
     {
      "w": "desk?",
-     "start": 10.34,
-     "end": 10.78
+     "start": 9.043,
+     "end": 9.483
     }
    ]
   },
   {
    "line": 3,
-   "start": 10.934,
-   "end": 17.784,
+   "start": 9.703,
+   "end": 16.553,
    "text": "So they pointed a camera at the pot. A computer turned the picture into numbers, and a program showed it on anyone's screen.",
    "words": [
     {
      "w": "So",
-     "start": 10.934,
-     "end": 11.067
+     "start": 9.703,
+     "end": 9.836
     },
     {
      "w": "they",
-     "start": 11.227,
-     "end": 11.387
+     "start": 9.996,
+     "end": 10.156
     },
     {
      "w": "pointed",
-     "start": 11.467,
-     "end": 11.707
+     "start": 10.236,
+     "end": 10.476
     },
     {
      "w": "a",
-     "start": 11.787,
-     "end": 11.867
+     "start": 10.556,
+     "end": 10.636
     },
     {
      "w": "camera",
-     "start": 12.067,
-     "end": 12.267
+     "start": 10.836,
+     "end": 11.036
     },
     {
      "w": "at",
-     "start": 12.347,
-     "end": 12.427
+     "start": 11.116,
+     "end": 11.196
     },
     {
      "w": "the",
-     "start": 12.467,
-     "end": 12.507
+     "start": 11.236,
+     "end": 11.276
     },
     {
      "w": "pot.",
-     "start": 12.587,
-     "end": 13.127
+     "start": 11.356,
+     "end": 11.896
     },
     {
      "w": "A",
-     "start": 13.167,
-     "end": 13.207
+     "start": 11.936,
+     "end": 11.976
     },
     {
      "w": "computer",
-     "start": 13.447,
-     "end": 13.687
+     "start": 12.216,
+     "end": 12.456
     },
     {
      "w": "turned",
-     "start": 13.807,
-     "end": 13.927
+     "start": 12.576,
+     "end": 12.696
     },
     {
      "w": "the",
-     "start": 13.967,
-     "end": 14.007
+     "start": 12.736,
+     "end": 12.776
     },
     {
      "w": "picture",
-     "start": 14.087,
-     "end": 14.407
+     "start": 12.856,
+     "end": 13.176
     },
     {
      "w": "into",
-     "start": 14.527,
-     "end": 14.647
+     "start": 13.296,
+     "end": 13.416
     },
     {
      "w": "numbers,",
-     "start": 14.727,
-     "end": 15.367
+     "start": 13.496,
+     "end": 14.136
     },
     {
      "w": "and",
-     "start": 15.407,
-     "end": 15.447
+     "start": 14.176,
+     "end": 14.216
     },
     {
      "w": "a",
-     "start": 15.527,
-     "end": 15.607
+     "start": 14.296,
+     "end": 14.376
     },
     {
      "w": "program",
-     "start": 15.847,
-     "end": 16.087
+     "start": 14.616,
+     "end": 14.856
     },
     {
      "w": "showed",
-     "start": 16.167,
-     "end": 16.407
+     "start": 14.936,
+     "end": 15.176
     },
     {
      "w": "it",
-     "start": 16.487,
-     "end": 16.567
+     "start": 15.256,
+     "end": 15.336
     },
     {
      "w": "on",
-     "start": 16.687,
-     "end": 16.807
+     "start": 15.456,
+     "end": 15.576
     },
     {
      "w": "anyone's",
-     "start": 16.927,
-     "end": 17.287
+     "start": 15.696,
+     "end": 16.056
     },
     {
      "w": "screen.",
-     "start": 17.487,
-     "end": 17.927
+     "start": 16.256,
+     "end": 16.696
     }
    ]
   },
   {
    "line": 4,
-   "start": 18.134,
-   "end": 25.091,
+   "start": 16.903,
+   "end": 23.86,
    "text": "But the picture was tiny, 128 by 128 grey dots, and it changed about three times a minute.",
    "words": [
     {
      "w": "But",
-     "start": 18.134,
-     "end": 18.238
+     "start": 16.903,
+     "end": 17.007
     },
     {
      "w": "the",
-     "start": 18.278,
-     "end": 18.318
+     "start": 17.047,
+     "end": 17.087
     },
     {
      "w": "picture",
-     "start": 18.398,
-     "end": 18.638
+     "start": 17.167,
+     "end": 17.407
     },
     {
      "w": "was",
-     "start": 18.758,
-     "end": 18.878
+     "start": 17.527,
+     "end": 17.647
     },
     {
      "w": "tiny,",
-     "start": 19.118,
-     "end": 19.648
+     "start": 17.887,
+     "end": 18.417
     },
     {
      "w": "128",
-     "start": 19.728,
-     "end": 19.808
+     "start": 18.497,
+     "end": 18.577
     },
     {
      "w": "by",
-     "start": 19.888,
-     "end": 21.008
+     "start": 18.657,
+     "end": 19.777
     },
     {
      "w": "128",
-     "start": 21.048,
-     "end": 21.888
+     "start": 19.817,
+     "end": 20.657
     },
     {
      "w": "grey",
-     "start": 22.048,
-     "end": 22.288
+     "start": 20.817,
+     "end": 21.057
     },
     {
      "w": "dots,",
-     "start": 22.368,
-     "end": 23.088
+     "start": 21.137,
+     "end": 21.857
     },
     {
      "w": "and",
-     "start": 23.128,
-     "end": 23.168
+     "start": 21.897,
+     "end": 21.937
     },
     {
      "w": "it",
-     "start": 23.248,
-     "end": 23.328
+     "start": 22.017,
+     "end": 22.097
     },
     {
      "w": "changed",
-     "start": 23.528,
-     "end": 23.728
+     "start": 22.297,
+     "end": 22.497
     },
     {
      "w": "about",
-     "start": 23.888,
-     "end": 24.048
+     "start": 22.657,
+     "end": 22.817
     },
     {
      "w": "three",
-     "start": 24.128,
-     "end": 24.288
+     "start": 22.897,
+     "end": 23.057
     },
     {
      "w": "times",
-     "start": 24.368,
-     "end": 24.608
+     "start": 23.137,
+     "end": 23.377
     },
     {
      "w": "a",
-     "start": 24.648,
-     "end": 24.688
+     "start": 23.417,
+     "end": 23.457
     },
     {
      "w": "minute.",
-     "start": 24.768,
-     "end": 25.248
+     "start": 23.537,
+     "end": 24.017
     }
    ]
   },
   {
    "line": 5,
-   "start": 25.441,
-   "end": 29.692,
+   "start": 24.21,
+   "end": 28.461,
    "text": "That was fine. The coffee was grey too, and a pot fills slowly.",
    "words": [
     {
      "w": "That",
-     "start": 25.441,
-     "end": 25.595
+     "start": 24.21,
+     "end": 24.364
     },
     {
      "w": "was",
-     "start": 25.675,
-     "end": 25.755
+     "start": 24.444,
+     "end": 24.524
     },
     {
      "w": "fine.",
-     "start": 25.835,
-     "end": 26.351
+     "start": 24.604,
+     "end": 25.12
     },
     {
      "w": "The",
-     "start": 26.505,
-     "end": 26.585
+     "start": 25.274,
+     "end": 25.354
     },
     {
      "w": "coffee",
-     "start": 26.665,
-     "end": 26.905
+     "start": 25.434,
+     "end": 25.674
     },
     {
      "w": "was",
-     "start": 26.985,
-     "end": 27.145
+     "start": 25.754,
+     "end": 25.914
     },
     {
      "w": "grey",
-     "start": 27.265,
-     "end": 27.385
+     "start": 26.034,
+     "end": 26.154
     },
     {
      "w": "too,",
-     "start": 27.465,
-     "end": 28.025
+     "start": 26.234,
+     "end": 26.794
     },
     {
      "w": "and",
-     "start": 28.105,
-     "end": 28.185
+     "start": 26.874,
+     "end": 26.954
     },
     {
      "w": "a",
-     "start": 28.265,
-     "end": 28.345
+     "start": 27.034,
+     "end": 27.114
     },
     {
      "w": "pot",
-     "start": 28.505,
-     "end": 28.665
+     "start": 27.274,
+     "end": 27.434
     },
     {
      "w": "fills",
-     "start": 28.745,
-     "end": 29.065
+     "start": 27.514,
+     "end": 27.834
     },
     {
      "w": "slowly.",
-     "start": 29.225,
-     "end": 29.865
+     "start": 27.994,
+     "end": 28.634
     }
    ]
   },
   {
    "line": 6,
-   "start": 30.042,
-   "end": 34.245,
+   "start": 28.811,
+   "end": 33.014,
    "text": "But the picture stayed on the lab's network, so it could have been forgotten.",
    "words": [
     {
      "w": "But",
-     "start": 30.042,
-     "end": 30.172
+     "start": 28.811,
+     "end": 28.941
     },
     {
      "w": "the",
-     "start": 30.212,
-     "end": 30.252
+     "start": 28.981,
+     "end": 29.021
     },
     {
      "w": "picture",
-     "start": 30.332,
-     "end": 30.652
+     "start": 29.101,
+     "end": 29.421
     },
     {
      "w": "stayed",
-     "start": 30.732,
-     "end": 31.052
+     "start": 29.501,
+     "end": 29.821
     },
     {
      "w": "on",
-     "start": 31.092,
-     "end": 31.132
+     "start": 29.861,
+     "end": 29.901
     },
     {
      "w": "the",
-     "start": 31.212,
-     "end": 31.252
+     "start": 29.981,
+     "end": 30.021
     },
     {
      "w": "lab's",
-     "start": 31.292,
-     "end": 31.612
+     "start": 30.061,
+     "end": 30.381
     },
     {
      "w": "network,",
-     "start": 31.852,
-     "end": 32.412
+     "start": 30.621,
+     "end": 31.181
     },
     {
      "w": "so",
-     "start": 32.492,
-     "end": 32.732
+     "start": 31.261,
+     "end": 31.501
     },
     {
      "w": "it",
-     "start": 32.972,
-     "end": 33.132
+     "start": 31.741,
+     "end": 31.901
     },
     {
      "w": "could",
-     "start": 33.212,
-     "end": 33.292
+     "start": 31.981,
+     "end": 32.061
     },
     {
      "w": "have",
-     "start": 33.332,
-     "end": 33.372
+     "start": 32.101,
+     "end": 32.141
     },
     {
      "w": "been",
-     "start": 33.452,
-     "end": 33.532
+     "start": 32.221,
+     "end": 32.301
     },
     {
      "w": "forgotten.",
-     "start": 33.612,
-     "end": 34.412
+     "start": 32.381,
+     "end": 33.181
     }
    ]
   },
   {
    "line": 7,
-   "start": 34.595,
-   "end": 39.026,
+   "start": 33.364,
+   "end": 37.795,
    "text": "Two years later, two colleagues put it on the Web, and anyone could watch the pot.",
    "words": [
     {
      "w": "Two",
-     "start": 34.595,
-     "end": 34.755
+     "start": 33.364,
+     "end": 33.524
     },
     {
      "w": "years",
-     "start": 34.835,
-     "end": 34.995
+     "start": 33.604,
+     "end": 33.764
     },
     {
      "w": "later,",
-     "start": 35.075,
-     "end": 35.635
+     "start": 33.844,
+     "end": 34.404
     },
     {
      "w": "two",
-     "start": 35.715,
-     "end": 35.795
+     "start": 34.484,
+     "end": 34.564
     },
     {
      "w": "colleagues",
-     "start": 35.875,
-     "end": 36.275
+     "start": 34.644,
+     "end": 35.044
     },
     {
      "w": "put",
-     "start": 36.355,
-     "end": 36.435
+     "start": 35.124,
+     "end": 35.204
     },
     {
      "w": "it",
-     "start": 36.515,
-     "end": 36.595
+     "start": 35.284,
+     "end": 35.364
     },
     {
      "w": "on",
-     "start": 36.635,
-     "end": 36.675
+     "start": 35.404,
+     "end": 35.444
     },
     {
      "w": "the",
-     "start": 36.755,
-     "end": 36.795
+     "start": 35.524,
+     "end": 35.564
     },
     {
      "w": "Web,",
-     "start": 36.835,
-     "end": 37.315
+     "start": 35.604,
+     "end": 36.084
     },
     {
      "w": "and",
-     "start": 37.435,
-     "end": 37.555
+     "start": 36.204,
+     "end": 36.324
     },
     {
      "w": "anyone",
-     "start": 37.635,
-     "end": 38.035
+     "start": 36.404,
+     "end": 36.804
     },
     {
      "w": "could",
-     "start": 38.115,
-     "end": 38.275
+     "start": 36.884,
+     "end": 37.044
     },
     {
      "w": "watch",
-     "start": 38.395,
-     "end": 38.515
+     "start": 37.164,
+     "end": 37.284
     },
     {
      "w": "the",
-     "start": 38.555,
-     "end": 38.595
+     "start": 37.324,
+     "end": 37.364
     },
     {
      "w": "pot.",
-     "start": 38.675,
-     "end": 39.235
+     "start": 37.444,
+     "end": 38.004
     }
    ]
   },
   {
    "line": 8,
-   "start": 39.376,
-   "end": 42.795,
+   "start": 38.145,
+   "end": 41.564,
    "text": "But after almost ten years, the camera was switched off.",
    "words": [
     {
      "w": "But",
-     "start": 39.376,
-     "end": 39.491
+     "start": 38.145,
+     "end": 38.26
     },
     {
      "w": "after",
-     "start": 39.651,
-     "end": 39.811
+     "start": 38.42,
+     "end": 38.58
     },
     {
      "w": "almost",
-     "start": 40.011,
-     "end": 40.211
+     "start": 38.78,
+     "end": 38.98
     },
     {
      "w": "ten",
-     "start": 40.371,
-     "end": 40.531
+     "start": 39.14,
+     "end": 39.3
     },
     {
      "w": "years,",
-     "start": 40.611,
-     "end": 41.331
+     "start": 39.38,
+     "end": 40.1
     },
     {
      "w": "the",
-     "start": 41.411,
-     "end": 41.491
+     "start": 40.18,
+     "end": 40.26
     },
     {
      "w": "camera",
-     "start": 41.651,
-     "end": 41.811
+     "start": 40.42,
+     "end": 40.58
     },
     {
      "w": "was",
-     "start": 41.891,
-     "end": 42.051
+     "start": 40.66,
+     "end": 40.82
     },
     {
      "w": "switched",
-     "start": 42.171,
-     "end": 42.371
+     "start": 40.94,
+     "end": 41.14
     },
     {
      "w": "off.",
-     "start": 42.451,
-     "end": 43.011
+     "start": 41.22,
+     "end": 41.78
     }
    ]
   },
   {
    "line": 9,
-   "start": 43.145,
-   "end": 47.677,
+   "start": 41.914,
+   "end": 46.446,
    "text": "So the coffee machine was sold on eBay, and a German news website bought it.",
    "words": [
     {
      "w": "So",
-     "start": 43.145,
-     "end": 43.385
+     "start": 41.914,
+     "end": 42.154
     },
     {
      "w": "the",
-     "start": 43.545,
-     "end": 43.625
+     "start": 42.314,
+     "end": 42.394
     },
     {
      "w": "coffee",
-     "start": 43.705,
-     "end": 43.945
+     "start": 42.474,
+     "end": 42.714
     },
     {
      "w": "machine",
-     "start": 44.025,
-     "end": 44.345
+     "start": 42.794,
+     "end": 43.114
     },
     {
      "w": "was",
-     "start": 44.425,
-     "end": 44.505
+     "start": 43.194,
+     "end": 43.274
     },
     {
      "w": "sold",
-     "start": 44.585,
-     "end": 44.745
+     "start": 43.354,
+     "end": 43.514
     },
     {
      "w": "on",
-     "start": 44.825,
-     "end": 44.985
+     "start": 43.594,
+     "end": 43.754
     },
     {
      "w": "eBay,",
-     "start": 45.065,
-     "end": 45.625
+     "start": 43.834,
+     "end": 44.394
     },
     {
      "w": "and",
-     "start": 45.745,
-     "end": 45.865
+     "start": 44.514,
+     "end": 44.634
     },
     {
      "w": "a",
-     "start": 45.945,
-     "end": 46.025
+     "start": 44.714,
+     "end": 44.794
     },
     {
      "w": "German",
-     "start": 46.105,
-     "end": 46.425
+     "start": 44.874,
+     "end": 45.194
     },
     {
      "w": "news",
-     "start": 46.505,
-     "end": 46.665
+     "start": 45.274,
+     "end": 45.434
     },
     {
      "w": "website",
-     "start": 46.745,
-     "end": 47.145
+     "start": 45.514,
+     "end": 45.914
     },
     {
      "w": "bought",
-     "start": 47.225,
-     "end": 47.465
+     "start": 45.994,
+     "end": 46.234
     },
     {
      "w": "it.",
-     "start": 47.545,
-     "end": 47.865
+     "start": 46.314,
+     "end": 46.634
     }
    ]
   },
   {
    "line": 10,
-   "start": 48.027,
-   "end": 51.851,
+   "start": 46.796,
+   "end": 50.62,
    "text": "Follow along, because next we are building camera autofocus.",
    "words": [
     {
      "w": "Follow",
-     "start": 48.027,
-     "end": 48.331
+     "start": 46.796,
+     "end": 47.1
     },
     {
      "w": "along,",
-     "start": 48.571,
-     "end": 48.971
+     "start": 47.34,
+     "end": 47.74
     },
     {
      "w": "because",
-     "start": 49.131,
-     "end": 49.291
+     "start": 47.9,
+     "end": 48.06
     },
     {
      "w": "next",
-     "start": 49.371,
-     "end": 49.691
+     "start": 48.14,
+     "end": 48.46
     },
     {
      "w": "we",
-     "start": 49.851,
-     "end": 49.931
+     "start": 48.62,
+     "end": 48.7
     },
     {
      "w": "are",
-     "start": 50.011,
-     "end": 50.091
+     "start": 48.78,
+     "end": 48.86
     },
     {
      "w": "building",
-     "start": 50.251,
-     "end": 50.411
+     "start": 49.02,
+     "end": 49.18
     },
     {
      "w": "camera",
-     "start": 50.491,
-     "end": 50.811
+     "start": 49.26,
+     "end": 49.58
     },
     {
      "w": "autofocus.",
-     "start": 50.971,
-     "end": 51.931
+     "start": 49.74,
+     "end": 50.7
     }
    ]
   },
   {
    "line": 11,
-   "start": 52.201,
-   "end": 56.367,
+   "start": 50.97,
+   "end": 55.136,
    "text": "A camera watches the pot, and a program shows the picture on your screen.",
    "words": [
     {
      "w": "A",
-     "start": 52.201,
-     "end": 52.334
+     "start": 50.97,
+     "end": 51.103
     },
     {
      "w": "camera",
-     "start": 52.534,
-     "end": 52.734
+     "start": 51.303,
+     "end": 51.503
     },
     {
      "w": "watches",
-     "start": 52.814,
-     "end": 53.214
+     "start": 51.583,
+     "end": 51.983
     },
     {
      "w": "the",
-     "start": 53.254,
-     "end": 53.294
+     "start": 52.023,
+     "end": 52.063
     },
     {
      "w": "pot,",
-     "start": 53.374,
-     "end": 53.934
+     "start": 52.143,
+     "end": 52.703
     },
     {
      "w": "and",
-     "start": 53.974,
-     "end": 54.014
+     "start": 52.743,
+     "end": 52.783
     },
     {
      "w": "a",
-     "start": 54.054,
-     "end": 54.094
+     "start": 52.823,
+     "end": 52.863
     },
     {
      "w": "program",
-     "start": 54.174,
-     "end": 54.654
+     "start": 52.943,
+     "end": 53.423
     },
     {
      "w": "shows",
-     "start": 54.734,
-     "end": 54.974
+     "start": 53.503,
+     "end": 53.743
     },
     {
      "w": "the",
-     "start": 55.054,
-     "end": 55.094
+     "start": 53.823,
+     "end": 53.863
     },
     {
      "w": "picture",
-     "start": 55.134,
-     "end": 55.454
+     "start": 53.903,
+     "end": 54.223
     },
     {
      "w": "on",
-     "start": 55.534,
-     "end": 55.614
+     "start": 54.303,
+     "end": 54.383
     },
     {
      "w": "your",
-     "start": 55.694,
-     "end": 55.774
+     "start": 54.463,
+     "end": 54.543
     },
     {
      "w": "screen.",
-     "start": 55.854,
-     "end": 56.494
+     "start": 54.623,
+     "end": 55.263
     }
    ]
   },
   {
    "line": 12,
-   "start": 56.717,
-   "end": 63.778,
+   "start": 55.486,
+   "end": 62.547,
    "text": "People loaded its picture more than a million times. In the end, the machine sold for 3,350 pounds.",
    "words": [
     {
      "w": "People",
-     "start": 56.717,
-     "end": 57.002
+     "start": 55.486,
+     "end": 55.771
     },
     {
      "w": "loaded",
-     "start": 57.082,
-     "end": 57.322
+     "start": 55.851,
+     "end": 56.091
     },
     {
      "w": "its",
-     "start": 57.402,
-     "end": 57.482
+     "start": 56.171,
+     "end": 56.251
     },
     {
      "w": "picture",
-     "start": 57.562,
-     "end": 57.882
+     "start": 56.331,
+     "end": 56.651
     },
     {
      "w": "more",
-     "start": 57.962,
-     "end": 58.122
+     "start": 56.731,
+     "end": 56.891
     },
     {
      "w": "than",
-     "start": 58.202,
-     "end": 58.282
+     "start": 56.971,
+     "end": 57.051
     },
     {
      "w": "a",
-     "start": 58.402,
-     "end": 58.522
+     "start": 57.171,
+     "end": 57.291
     },
     {
      "w": "million",
-     "start": 58.602,
-     "end": 59.002
+     "start": 57.371,
+     "end": 57.771
     },
     {
      "w": "times.",
-     "start": 59.282,
-     "end": 59.822
+     "start": 58.051,
+     "end": 58.591
     },
     {
      "w": "In",
-     "start": 59.862,
-     "end": 59.902
+     "start": 58.631,
+     "end": 58.671
     },
     {
      "w": "the",
-     "start": 59.982,
-     "end": 60.062
+     "start": 58.751,
+     "end": 58.831
     },
     {
      "w": "end,",
-     "start": 60.142,
-     "end": 60.542
+     "start": 58.911,
+     "end": 59.311
     },
     {
      "w": "the",
-     "start": 60.582,
-     "end": 60.622
+     "start": 59.351,
+     "end": 59.391
     },
     {
      "w": "machine",
-     "start": 60.822,
-     "end": 61.022
+     "start": 59.591,
+     "end": 59.791
     },
     {
      "w": "sold",
-     "start": 61.142,
-     "end": 61.262
+     "start": 59.911,
+     "end": 60.031
     },
     {
      "w": "for",
-     "start": 61.382,
-     "end": 61.502
+     "start": 60.151,
+     "end": 60.271
     },
     {
      "w": "3,350",
-     "start": 61.582,
-     "end": 63.102
+     "start": 60.351,
+     "end": 61.871
     },
     {
      "w": "pounds.",
-     "start": 63.182,
-     "end": 63.902
+     "start": 61.951,
+     "end": 62.671
     }
    ]
   },
   {
    "line": 13,
-   "start": 64.128,
-   "end": 66.996,
+   "start": 62.897,
+   "end": 65.765,
    "text": "And congrats, you just built a webcam yourself.",
    "words": [
     {
      "w": "And",
-     "start": 64.128,
-     "end": 64.323
+     "start": 62.897,
+     "end": 63.092
     },
     {
      "w": "congrats,",
-     "start": 64.403,
-     "end": 65.283
+     "start": 63.172,
+     "end": 64.052
     },
     {
      "w": "you",
-     "start": 65.363,
-     "end": 65.443
+     "start": 64.132,
+     "end": 64.212
     },
     {
      "w": "just",
-     "start": 65.523,
-     "end": 65.683
+     "start": 64.292,
+     "end": 64.452
     },
     {
      "w": "built",
-     "start": 65.763,
-     "end": 65.843
+     "start": 64.532,
+     "end": 64.612
     },
     {
      "w": "a",
-     "start": 65.923,
-     "end": 66.003
+     "start": 64.692,
+     "end": 64.772
     },
     {
      "w": "webcam",
-     "start": 66.123,
-     "end": 66.403
+     "start": 64.892,
+     "end": 65.172
     },
     {
      "w": "yourself.",
-     "start": 66.523,
-     "end": 67.203
+     "start": 65.292,
+     "end": 65.972
     }
    ]
   },
   {
    "line": 14,
-   "start": 67.346,
-   "end": 70.589,
+   "start": 66.115,
+   "end": 69.358,
    "text": "And not one person watching ever got a cup of coffee.",
    "words": [
     {
      "w": "And",
-     "start": 67.346,
-     "end": 67.49
+     "start": 66.115,
+     "end": 66.259
     },
     {
      "w": "not",
-     "start": 67.61,
-     "end": 67.73
+     "start": 66.379,
+     "end": 66.499
     },
     {
      "w": "one",
-     "start": 67.89,
-     "end": 68.05
+     "start": 66.659,
+     "end": 66.819
     },
     {
      "w": "person",
-     "start": 68.13,
-     "end": 68.45
+     "start": 66.899,
+     "end": 67.219
     },
     {
      "w": "watching",
-     "start": 68.53,
-     "end": 69.09
+     "start": 67.299,
+     "end": 67.859
     },
     {
      "w": "ever",
-     "start": 69.25,
-     "end": 69.41
+     "start": 68.019,
+     "end": 68.179
     },
     {
      "w": "got",
-     "start": 69.49,
-     "end": 69.65
+     "start": 68.259,
+     "end": 68.419
     },
     {
      "w": "a",
-     "start": 69.69,
-     "end": 69.73
+     "start": 68.459,
+     "end": 68.499
     },
     {
      "w": "cup",
-     "start": 69.81,
-     "end": 69.89
+     "start": 68.579,
+     "end": 68.659
     },
     {
      "w": "of",
-     "start": 69.93,
-     "end": 69.97
+     "start": 68.699,
+     "end": 68.739
     },
     {
      "w": "coffee.",
-     "start": 70.05,
-     "end": 70.69
+     "start": 68.819,
+     "end": 69.459
     }
    ]
   }
