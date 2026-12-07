@@ -121,3 +121,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: 49 e8YAD76OErs (3:30), 50 cyw1L72-p7c (8:00), 51 P_hBYkZ1Wkg (11:00), long aTGbdyJSNaA (7:00)
 - Dec 5 videos verified Public on both channels (Shorts + longs).
 - Notes: Studio calendar picker works better than typing the date: click date field, then click the day cell (Dec 7 at (408,349) in upload dialog for Shorts). Long videos show "Set as Premiere" so the layout shifts; upload them, then fix date/time on the /video/<id>/edit page (visibility box). Window height varies (813 or 757): screenshot before clicking. Disk /tmp is tight (~1 GB free); delete /tmp/dl* after use. Produce run can get cancelled on a triple dispatch: re-dispatch the missing lesson. Generator template: /tmp/gen17.py.
+
+## Day 18 (Dec 8) — scheduled, lessons 52–54 (Library / Scissors / Listen)
+- ma: 52 8TbnlOD7IgU (5:00), 53 LyZomyzI_78 (10:30), 54 VrRwNhnqWPc (13:30), long svZSaLmj-gE (9:00)
+- pa: 52 folG1BubNmM (3:30), 53 PTaUOHMw7qA (8:00), 54 ouA8Z3ma2jI (11:00), long PUo8MH2I9sQ (7:00)
+- Dec 6 videos verified Public on both channels (Shorts + longs).
+- Notes: calendar cell click works for Shorts in the upload dialog: click date field (430,562), then the day cell (Dec 8 at (446,350) when Studio's today is Dec 6; screenshot first). Longs: upload, then fix date/time on /video/<id>/edit (date (1020,546), calendar day cell, time (1175,546), Done (1470,705), Save (1272,99)). Disk was full once: deleted old /tmp/mb clone; keep /tmp/v2t and /tmp/sherpa-onnx-whisper-files-0. Produce run for 53 got cancelled again (re-dispatch alone). Generator template: /tmp/gen18.py.
