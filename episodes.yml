@@ -168,3 +168,4 @@ episodes:
   - {slug: ep163-webcam, kit: webcam, look: 2}
   - {slug: ep164-autofocus, kit: autofocus, look: 2}
   - {slug: ep165-faradaycage, kit: faradaycage, look: 2}
+  - {slug: ep166-greenwave, kit: greenwave, look: 2}
