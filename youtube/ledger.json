@@ -250,7 +250,15 @@
   {"key": "ep156-soapbubble-en", "id": "zxoBb3O-Meg", "channel": "Congrats Engineer", "at": "2026-12-07T01:33Z"},
   {"key": "ep157-studfinder-en", "id": "LbFaRbS8qng", "channel": "Congrats Engineer", "at": "2026-12-07T01:33Z"},
   {"key": "ep158-differential-en", "id": "tWH8dcbJxOs", "channel": "Congrats Engineer", "at": "2026-12-07T01:33Z"},
-  {"key": "ep159-aerogel-en", "id": "ud59n_XO0j0", "channel": "Congrats Engineer", "at": "2026-12-07T01:33Z"}
+  {"key": "ep159-aerogel-en", "id": "ud59n_XO0j0", "channel": "Congrats Engineer", "at": "2026-12-07T01:33Z"},
+  {"key": "sm16-ar-full", "id": "7zwwt_-PRNQ", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "sm16-ar-short", "id": "SI8TS8r922U", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "ep154-freezerburn-ar", "id": "Vr6senIrpWw", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "ep155-plasmaball-ar", "id": "9WzuF66crJ8", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "ep156-soapbubble-ar", "id": "yzIm1sv-waE", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "ep157-studfinder-ar", "id": "Q5GCFRMph64", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "ep158-differential-ar", "id": "OtumfzCKRaA", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"},
+  {"key": "ep159-aerogel-ar", "id": "RXxvme3Tmak", "channel": "Kef Tenbeni", "at": "2026-12-07T02:15Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
