@@ -1,0 +1,14 @@
+Your camera has no idea how far away your cat is.
+It sees only a flat picture. So how does it know where to focus?
+Early cameras sent out a sound and timed the echo, like a bat.
+But glass bounces sound back, so through a window it focused on the glass.
+So cameras read the picture. Sharp edges have dark next to light, so the lens moves until that gap is biggest.
+But a blur does not say which way to go, so the lens hunts back and forth.
+So cameras compared two views from opposite sides of the lens. If they match, it is sharp. If not, the gap says which way, and how far.
+But that needed a box of mirrors, and one tiny error missed the cat.
+So some cameras split each dot of the sensor in two, and the halves compare views by themselves.
+Follow along, because next we are building a Faraday cage.
+It compares two views from opposite sides of the lens, and the gap says which way to move.
+The first mass-produced autofocus camera came out in 1977. Today some can focus anywhere in the picture.
+And congrats, you just built autofocus yourself.
+And somehow it still focuses on the wall behind your cat.

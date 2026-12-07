@@ -1,0 +1,14 @@
+One of the first webcams in the world watched a coffee pot.
+At a Cambridge lab, people walked to the coffee room, and the pot was often empty. So how do you check it from your desk?
+So they pointed a camera at the pot. A computer turned the picture into numbers, and a program showed it on anyone's screen.
+But the picture was tiny, 128 by 128 grey dots, and it changed about three times a minute.
+That was fine. The coffee was grey too, and a pot fills slowly.
+But the picture stayed on the lab's network, so it could have been forgotten.
+Two years later, two colleagues put it on the Web, and anyone could watch the pot.
+But after almost ten years, the camera was switched off.
+So the coffee machine was sold on eBay, and a German news website bought it.
+Follow along, because next we are building camera autofocus.
+A camera watches the pot, and a program shows the picture on your screen.
+People loaded its picture more than a million times. In the end, the machine sold for 3,350 pounds.
+And congrats, you just built a webcam yourself.
+And not one person watching ever got a cup of coffee.
