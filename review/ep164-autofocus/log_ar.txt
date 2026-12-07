@@ -1,7 +1,7 @@
 autofocus_ar_sa: 77.00s, 2310 frames
 cover out/autofocus_ar_sa/cover.png: ['التركيز', 'التلقائي'] (frame 0 of the video)
-video done in 349s
+video done in 400s
 audio done
 final out/autofocus_ar_sa/autofocus_ar_sa_final.mp4
-QA  duration 77.00s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2310
+QA  duration 77.00s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2310
 QA sheet out/autofocus_ar_sa/qa_sheet.png
