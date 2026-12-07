@@ -1,0 +1,1183 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.323,
+ "words": 212,
+ "words_per_sec": 2.89,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.359,
+   "text": "Your camera has no idea how far away your cat is.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.225
+    },
+    {
+     "w": "camera",
+     "start": 0.426,
+     "end": 0.626
+    },
+    {
+     "w": "has",
+     "start": 0.706,
+     "end": 0.946
+    },
+    {
+     "w": "no",
+     "start": 1.026,
+     "end": 1.186
+    },
+    {
+     "w": "idea",
+     "start": 1.266,
+     "end": 1.746
+    },
+    {
+     "w": "how",
+     "start": 1.826,
+     "end": 2.066
+    },
+    {
+     "w": "far",
+     "start": 2.146,
+     "end": 2.226
+    },
+    {
+     "w": "away",
+     "start": 2.346,
+     "end": 2.466
+    },
+    {
+     "w": "your",
+     "start": 2.546,
+     "end": 2.626
+    },
+    {
+     "w": "cat",
+     "start": 2.706,
+     "end": 2.866
+    },
+    {
+     "w": "is.",
+     "start": 2.946,
+     "end": 3.506
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.709,
+   "end": 7.96,
+   "text": "It sees only a flat picture. So how does it know where to focus?",
+   "words": [
+    {
+     "w": "It",
+     "start": 3.709,
+     "end": 3.838
+    },
+    {
+     "w": "sees",
+     "start": 3.918,
+     "end": 4.158
+    },
+    {
+     "w": "only",
+     "start": 4.238,
+     "end": 4.478
+    },
+    {
+     "w": "a",
+     "start": 4.518,
+     "end": 4.558
+    },
+    {
+     "w": "flat",
+     "start": 4.718,
+     "end": 4.958
+    },
+    {
+     "w": "picture.",
+     "start": 5.038,
+     "end": 5.629
+    },
+    {
+     "w": "So",
+     "start": 5.838,
+     "end": 6.078
+    },
+    {
+     "w": "how",
+     "start": 6.398,
+     "end": 6.478
+    },
+    {
+     "w": "does",
+     "start": 6.558,
+     "end": 6.638
+    },
+    {
+     "w": "it",
+     "start": 6.718,
+     "end": 6.798
+    },
+    {
+     "w": "know",
+     "start": 6.878,
+     "end": 6.958
+    },
+    {
+     "w": "where",
+     "start": 7.038,
+     "end": 7.118
+    },
+    {
+     "w": "to",
+     "start": 7.198,
+     "end": 7.278
+    },
+    {
+     "w": "focus?",
+     "start": 7.358,
+     "end": 8.078
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.31,
+   "end": 12.38,
+   "text": "Early cameras sent out a sound and timed the echo, like a bat.",
+   "words": [
+    {
+     "w": "Early",
+     "start": 8.31,
+     "end": 8.612
+    },
+    {
+     "w": "cameras",
+     "start": 8.732,
+     "end": 9.172
+    },
+    {
+     "w": "sent",
+     "start": 9.292,
+     "end": 9.412
+    },
+    {
+     "w": "out",
+     "start": 9.452,
+     "end": 9.492
+    },
+    {
+     "w": "a",
+     "start": 9.572,
+     "end": 9.732
+    },
+    {
+     "w": "sound",
+     "start": 9.972,
+     "end": 10.212
+    },
+    {
+     "w": "and",
+     "start": 10.332,
+     "end": 10.452
+    },
+    {
+     "w": "timed",
+     "start": 10.572,
+     "end": 10.852
+    },
+    {
+     "w": "the",
+     "start": 10.892,
+     "end": 10.932
+    },
+    {
+     "w": "echo,",
+     "start": 11.012,
+     "end": 11.652
+    },
+    {
+     "w": "like",
+     "start": 11.732,
+     "end": 11.812
+    },
+    {
+     "w": "a",
+     "start": 11.892,
+     "end": 11.972
+    },
+    {
+     "w": "bat.",
+     "start": 12.132,
+     "end": 12.532
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.729,
+   "end": 17.616,
+   "text": "But glass bounces sound back, so through a window it focused on the glass.",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.73,
+     "end": 12.854
+    },
+    {
+     "w": "glass",
+     "start": 12.934,
+     "end": 13.334
+    },
+    {
+     "w": "bounces",
+     "start": 13.494,
+     "end": 13.894
+    },
+    {
+     "w": "sound",
+     "start": 13.974,
+     "end": 14.214
+    },
+    {
+     "w": "back,",
+     "start": 14.294,
+     "end": 14.934
+    },
+    {
+     "w": "so",
+     "start": 15.014,
+     "end": 15.254
+    },
+    {
+     "w": "through",
+     "start": 15.334,
+     "end": 15.494
+    },
+    {
+     "w": "a",
+     "start": 15.574,
+     "end": 15.614
+    },
+    {
+     "w": "window",
+     "start": 15.654,
+     "end": 16.134
+    },
+    {
+     "w": "it",
+     "start": 16.214,
+     "end": 16.374
+    },
+    {
+     "w": "focused",
+     "start": 16.454,
+     "end": 16.774
+    },
+    {
+     "w": "on",
+     "start": 16.854,
+     "end": 16.934
+    },
+    {
+     "w": "the",
+     "start": 16.961,
+     "end": 16.987
+    },
+    {
+     "w": "glass.",
+     "start": 17.014,
+     "end": 17.734
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.966,
+   "end": 24.894,
+   "text": "So cameras read the picture. Sharp edges have dark next to light, so the lens moves until that gap is biggest.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.966,
+     "end": 18.179
+    },
+    {
+     "w": "cameras",
+     "start": 18.259,
+     "end": 18.659
+    },
+    {
+     "w": "read",
+     "start": 18.819,
+     "end": 18.979
+    },
+    {
+     "w": "the",
+     "start": 19.019,
+     "end": 19.059
+    },
+    {
+     "w": "picture.",
+     "start": 19.139,
+     "end": 19.619
+    },
+    {
+     "w": "Sharp",
+     "start": 19.879,
+     "end": 20.119
+    },
+    {
+     "w": "edges",
+     "start": 20.199,
+     "end": 20.519
+    },
+    {
+     "w": "have",
+     "start": 20.599,
+     "end": 20.759
+    },
+    {
+     "w": "dark",
+     "start": 20.839,
+     "end": 21.159
+    },
+    {
+     "w": "next",
+     "start": 21.239,
+     "end": 21.479
+    },
+    {
+     "w": "to",
+     "start": 21.559,
+     "end": 21.639
+    },
+    {
+     "w": "light,",
+     "start": 21.719,
+     "end": 22.199
+    },
+    {
+     "w": "so",
+     "start": 22.279,
+     "end": 22.359
+    },
+    {
+     "w": "the",
+     "start": 22.439,
+     "end": 22.479
+    },
+    {
+     "w": "lens",
+     "start": 22.519,
+     "end": 22.839
+    },
+    {
+     "w": "moves",
+     "start": 22.919,
+     "end": 23.239
+    },
+    {
+     "w": "until",
+     "start": 23.399,
+     "end": 23.559
+    },
+    {
+     "w": "that",
+     "start": 23.639,
+     "end": 23.799
+    },
+    {
+     "w": "gap",
+     "start": 23.879,
+     "end": 24.119
+    },
+    {
+     "w": "is",
+     "start": 24.199,
+     "end": 24.279
+    },
+    {
+     "w": "biggest.",
+     "start": 24.359,
+     "end": 25.079
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.244,
+   "end": 29.657,
+   "text": "But a blur does not say which way to go, so the lens hunts back and forth.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.244,
+     "end": 25.357
+    },
+    {
+     "w": "a",
+     "start": 25.397,
+     "end": 25.437
+    },
+    {
+     "w": "blur",
+     "start": 25.517,
+     "end": 25.837
+    },
+    {
+     "w": "does",
+     "start": 25.957,
+     "end": 26.077
+    },
+    {
+     "w": "not",
+     "start": 26.197,
+     "end": 26.317
+    },
+    {
+     "w": "say",
+     "start": 26.397,
+     "end": 26.557
+    },
+    {
+     "w": "which",
+     "start": 26.677,
+     "end": 26.797
+    },
+    {
+     "w": "way",
+     "start": 26.877,
+     "end": 26.957
+    },
+    {
+     "w": "to",
+     "start": 27.037,
+     "end": 27.117
+    },
+    {
+     "w": "go,",
+     "start": 27.277,
+     "end": 27.737
+    },
+    {
+     "w": "so",
+     "start": 27.817,
+     "end": 27.897
+    },
+    {
+     "w": "the",
+     "start": 27.937,
+     "end": 27.977
+    },
+    {
+     "w": "lens",
+     "start": 28.057,
+     "end": 28.377
+    },
+    {
+     "w": "hunts",
+     "start": 28.457,
+     "end": 28.777
+    },
+    {
+     "w": "back",
+     "start": 28.857,
+     "end": 29.017
+    },
+    {
+     "w": "and",
+     "start": 29.097,
+     "end": 29.177
+    },
+    {
+     "w": "forth.",
+     "start": 29.257,
+     "end": 29.817
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.007,
+   "end": 38.51,
+   "text": "So cameras compared two views from opposite sides of the lens. If they match, it is sharp. If not, the gap says which way, and how far.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.007,
+     "end": 30.14
+    },
+    {
+     "w": "cameras",
+     "start": 30.22,
+     "end": 30.62
+    },
+    {
+     "w": "compared",
+     "start": 30.7,
+     "end": 31.1
+    },
+    {
+     "w": "two",
+     "start": 31.18,
+     "end": 31.34
+    },
+    {
+     "w": "views",
+     "start": 31.42,
+     "end": 31.74
+    },
+    {
+     "w": "from",
+     "start": 31.82,
+     "end": 31.98
+    },
+    {
+     "w": "opposite",
+     "start": 32.06,
+     "end": 32.46
+    },
+    {
+     "w": "sides",
+     "start": 32.54,
+     "end": 32.78
+    },
+    {
+     "w": "of",
+     "start": 32.86,
+     "end": 32.9
+    },
+    {
+     "w": "the",
+     "start": 32.94,
+     "end": 33.02
+    },
+    {
+     "w": "lens.",
+     "start": 33.1,
+     "end": 33.657
+    },
+    {
+     "w": "If",
+     "start": 33.79,
+     "end": 33.87
+    },
+    {
+     "w": "they",
+     "start": 33.95,
+     "end": 34.03
+    },
+    {
+     "w": "match,",
+     "start": 34.11,
+     "end": 34.67
+    },
+    {
+     "w": "it",
+     "start": 34.71,
+     "end": 34.75
+    },
+    {
+     "w": "is",
+     "start": 34.83,
+     "end": 34.91
+    },
+    {
+     "w": "sharp.",
+     "start": 35.11,
+     "end": 35.347
+    },
+    {
+     "w": "If",
+     "start": 35.47,
+     "end": 35.63
+    },
+    {
+     "w": "not,",
+     "start": 35.71,
+     "end": 36.19
+    },
+    {
+     "w": "the",
+     "start": 36.23,
+     "end": 36.27
+    },
+    {
+     "w": "gap",
+     "start": 36.35,
+     "end": 36.59
+    },
+    {
+     "w": "says",
+     "start": 36.71,
+     "end": 36.83
+    },
+    {
+     "w": "which",
+     "start": 36.91,
+     "end": 37.15
+    },
+    {
+     "w": "way,",
+     "start": 37.23,
+     "end": 37.63
+    },
+    {
+     "w": "and",
+     "start": 37.67,
+     "end": 37.71
+    },
+    {
+     "w": "how",
+     "start": 37.79,
+     "end": 37.95
+    },
+    {
+     "w": "far.",
+     "start": 38.03,
+     "end": 38.59
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.86,
+   "end": 43.317,
+   "text": "But that needed a box of mirrors, and one tiny error missed the cat.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.86,
+     "end": 39.081
+    },
+    {
+     "w": "that",
+     "start": 39.161,
+     "end": 39.321
+    },
+    {
+     "w": "needed",
+     "start": 39.401,
+     "end": 39.641
+    },
+    {
+     "w": "a",
+     "start": 39.681,
+     "end": 39.721
+    },
+    {
+     "w": "box",
+     "start": 39.841,
+     "end": 39.961
+    },
+    {
+     "w": "of",
+     "start": 40.041,
+     "end": 40.121
+    },
+    {
+     "w": "mirrors,",
+     "start": 40.201,
+     "end": 40.921
+    },
+    {
+     "w": "and",
+     "start": 41.041,
+     "end": 41.161
+    },
+    {
+     "w": "one",
+     "start": 41.241,
+     "end": 41.481
+    },
+    {
+     "w": "tiny",
+     "start": 41.561,
+     "end": 41.961
+    },
+    {
+     "w": "error",
+     "start": 42.041,
+     "end": 42.441
+    },
+    {
+     "w": "missed",
+     "start": 42.521,
+     "end": 42.761
+    },
+    {
+     "w": "the",
+     "start": 42.801,
+     "end": 42.841
+    },
+    {
+     "w": "cat.",
+     "start": 42.921,
+     "end": 43.481
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 43.667,
+   "end": 49.418,
+   "text": "So some cameras split each dot of the sensor in two, and the halves compare views by themselves.",
+   "words": [
+    {
+     "w": "So",
+     "start": 43.667,
+     "end": 43.887
+    },
+    {
+     "w": "some",
+     "start": 44.127,
+     "end": 44.287
+    },
+    {
+     "w": "cameras",
+     "start": 44.367,
+     "end": 44.767
+    },
+    {
+     "w": "split",
+     "start": 44.927,
+     "end": 45.087
+    },
+    {
+     "w": "each",
+     "start": 45.167,
+     "end": 45.407
+    },
+    {
+     "w": "dot",
+     "start": 45.487,
+     "end": 45.647
+    },
+    {
+     "w": "of",
+     "start": 45.687,
+     "end": 45.727
+    },
+    {
+     "w": "the",
+     "start": 45.767,
+     "end": 45.807
+    },
+    {
+     "w": "sensor",
+     "start": 45.887,
+     "end": 46.207
+    },
+    {
+     "w": "in",
+     "start": 46.327,
+     "end": 46.447
+    },
+    {
+     "w": "two,",
+     "start": 46.607,
+     "end": 47.007
+    },
+    {
+     "w": "and",
+     "start": 47.087,
+     "end": 47.167
+    },
+    {
+     "w": "the",
+     "start": 47.207,
+     "end": 47.247
+    },
+    {
+     "w": "halves",
+     "start": 47.327,
+     "end": 47.727
+    },
+    {
+     "w": "compare",
+     "start": 47.927,
+     "end": 48.127
+    },
+    {
+     "w": "views",
+     "start": 48.207,
+     "end": 48.447
+    },
+    {
+     "w": "by",
+     "start": 48.527,
+     "end": 48.607
+    },
+    {
+     "w": "themselves.",
+     "start": 48.647,
+     "end": 49.567
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 49.768,
+   "end": 53.377,
+   "text": "Follow along, because next we are building a Faraday cage.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 49.768,
+     "end": 50.025
+    },
+    {
+     "w": "along,",
+     "start": 50.265,
+     "end": 50.665
+    },
+    {
+     "w": "because",
+     "start": 50.825,
+     "end": 50.985
+    },
+    {
+     "w": "next",
+     "start": 51.185,
+     "end": 51.385
+    },
+    {
+     "w": "we",
+     "start": 51.545,
+     "end": 51.625
+    },
+    {
+     "w": "are",
+     "start": 51.705,
+     "end": 51.785
+    },
+    {
+     "w": "building",
+     "start": 51.985,
+     "end": 52.185
+    },
+    {
+     "w": "a",
+     "start": 52.265,
+     "end": 52.345
+    },
+    {
+     "w": "Faraday",
+     "start": 52.465,
+     "end": 52.825
+    },
+    {
+     "w": "cage.",
+     "start": 52.865,
+     "end": 53.545
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 53.727,
+   "end": 58.686,
+   "text": "It compares two views from opposite sides of the lens, and the gap says which way to move.",
+   "words": [
+    {
+     "w": "It",
+     "start": 53.727,
+     "end": 53.876
+    },
+    {
+     "w": "compares",
+     "start": 53.996,
+     "end": 54.356
+    },
+    {
+     "w": "two",
+     "start": 54.436,
+     "end": 54.516
+    },
+    {
+     "w": "views",
+     "start": 54.596,
+     "end": 54.916
+    },
+    {
+     "w": "from",
+     "start": 54.996,
+     "end": 55.236
+    },
+    {
+     "w": "opposite",
+     "start": 55.316,
+     "end": 55.636
+    },
+    {
+     "w": "sides",
+     "start": 55.716,
+     "end": 55.956
+    },
+    {
+     "w": "of",
+     "start": 56.036,
+     "end": 56.116
+    },
+    {
+     "w": "the",
+     "start": 56.156,
+     "end": 56.196
+    },
+    {
+     "w": "lens,",
+     "start": 56.276,
+     "end": 56.916
+    },
+    {
+     "w": "and",
+     "start": 56.956,
+     "end": 56.996
+    },
+    {
+     "w": "the",
+     "start": 57.076,
+     "end": 57.116
+    },
+    {
+     "w": "gap",
+     "start": 57.156,
+     "end": 57.476
+    },
+    {
+     "w": "says",
+     "start": 57.556,
+     "end": 57.796
+    },
+    {
+     "w": "which",
+     "start": 57.876,
+     "end": 57.956
+    },
+    {
+     "w": "way",
+     "start": 58.036,
+     "end": 58.116
+    },
+    {
+     "w": "to",
+     "start": 58.196,
+     "end": 58.236
+    },
+    {
+     "w": "move.",
+     "start": 58.276,
+     "end": 58.916
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 59.036,
+   "end": 66.035,
+   "text": "The first mass-produced autofocus camera came out in 1977. Today some can focus anywhere in the picture.",
+   "words": [
+    {
+     "w": "The",
+     "start": 59.036,
+     "end": 59.174
+    },
+    {
+     "w": "first",
+     "start": 59.254,
+     "end": 59.494
+    },
+    {
+     "w": "mass-produced",
+     "start": 59.654,
+     "end": 60.294
+    },
+    {
+     "w": "autofocus",
+     "start": 60.374,
+     "end": 60.934
+    },
+    {
+     "w": "camera",
+     "start": 61.134,
+     "end": 61.334
+    },
+    {
+     "w": "came",
+     "start": 61.414,
+     "end": 61.574
+    },
+    {
+     "w": "out",
+     "start": 61.654,
+     "end": 61.734
+    },
+    {
+     "w": "in",
+     "start": 61.814,
+     "end": 61.894
+    },
+    {
+     "w": "1977.",
+     "start": 61.974,
+     "end": 63.404
+    },
+    {
+     "w": "Today",
+     "start": 63.484,
+     "end": 63.804
+    },
+    {
+     "w": "some",
+     "start": 64.044,
+     "end": 64.204
+    },
+    {
+     "w": "can",
+     "start": 64.284,
+     "end": 64.364
+    },
+    {
+     "w": "focus",
+     "start": 64.444,
+     "end": 64.764
+    },
+    {
+     "w": "anywhere",
+     "start": 64.924,
+     "end": 65.324
+    },
+    {
+     "w": "in",
+     "start": 65.364,
+     "end": 65.404
+    },
+    {
+     "w": "the",
+     "start": 65.444,
+     "end": 65.484
+    },
+    {
+     "w": "picture.",
+     "start": 65.564,
+     "end": 66.204
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 66.385,
+   "end": 69.437,
+   "text": "And congrats, you just built autofocus yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.385,
+     "end": 66.543
+    },
+    {
+     "w": "congrats,",
+     "start": 66.623,
+     "end": 67.423
+    },
+    {
+     "w": "you",
+     "start": 67.503,
+     "end": 67.583
+    },
+    {
+     "w": "just",
+     "start": 67.663,
+     "end": 67.823
+    },
+    {
+     "w": "built",
+     "start": 67.943,
+     "end": 68.063
+    },
+    {
+     "w": "autofocus",
+     "start": 68.143,
+     "end": 68.783
+    },
+    {
+     "w": "yourself.",
+     "start": 68.903,
+     "end": 69.583
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.787,
+   "end": 73.323,
+   "text": "And somehow it still focuses on the wall behind your cat.",
+   "words": [
+    {
+     "w": "And",
+     "start": 69.787,
+     "end": 69.947
+    },
+    {
+     "w": "somehow",
+     "start": 70.027,
+     "end": 70.507
+    },
+    {
+     "w": "it",
+     "start": 70.667,
+     "end": 70.827
+    },
+    {
+     "w": "still",
+     "start": 70.987,
+     "end": 71.147
+    },
+    {
+     "w": "focuses",
+     "start": 71.227,
+     "end": 71.707
+    },
+    {
+     "w": "on",
+     "start": 71.787,
+     "end": 71.867
+    },
+    {
+     "w": "the",
+     "start": 71.907,
+     "end": 71.947
+    },
+    {
+     "w": "wall",
+     "start": 72.027,
+     "end": 72.267
+    },
+    {
+     "w": "behind",
+     "start": 72.347,
+     "end": 72.587
+    },
+    {
+     "w": "your",
+     "start": 72.667,
+     "end": 72.747
+    },
+    {
+     "w": "cat.",
+     "start": 72.827,
+     "end": 73.467
+    }
+   ]
+  }
+ ]
+}
