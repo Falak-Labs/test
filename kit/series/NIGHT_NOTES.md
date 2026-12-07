@@ -5257,3 +5257,136 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   soapbubble) can make another idea once their scripts are read.
 - Project doc claude/build-it-4-minute-show.md updated (status row 16, row 15's YouTube links from the ledger, the episode 16 format
   bullet, its shots, icons and voice cost, stock counts).
+
+## Dec 6 2026 (evening run, 18:37 PT): 163 the first webcam, 164 camera autofocus, 165 the Faraday cage (STYLE v4, Saudi-dialect Arabic; post Tue Dec 8 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 163-165 cannot go on
+  Buffer (the same wall as 131-162); nothing was dispatched to Buffer (no status, no metrics, no post run) and the post files
+  went up with [skip ci]. How many builds went out today is not known (no Buffer reads).**
+- TODAY Sun Dec 6 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 7). The stored prompt says "tomorrow", but
+  TOMORROW Mon Dec 7 PT is full (154-159: the midday run of Dec 5 took the first three slots, the evening run of Dec 5 the last
+  three) and Tuesday Dec 8 PT's first three hold 160-162 (the midday run of Dec 6), so 163-165 take TUESDAY Dec 8 PT's last three:
+  EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 8 / 00:00Z / 02:30Z Dec 9), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z /
+  23:00Z Dec 8), AR TikTok 09:30 / 12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 8; 3 h after 162's 06:30 PT, then 3 h apart). Every
+  at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across posts/*.yml (no clash
+  within 2 hours except sm16's own slots on Mon Dec 7). The owner message says why the builds are on Tuesday and not Monday: Monday is
+  full. YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held (allowance 0).
+  NEXT FREE SLOTS (the midday run of Dec 7, builds 166-168; 165's line 10 promises 166, the green wave): WEDNESDAY Dec 9 PT's first
+  three (TODAY will be Mon Dec 7, TOMORROW Tue Dec 8 is full with 160-165): EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z
+  Dec 9), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 9), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z /
+  14:30Z Dec 9; 9 h after 165's 15:30 PT Tue). Verify every one with `TZ=America/Los_Angeles date -d` before writing it (done for
+  these nine on Dec 6).
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads).
+  claude/build-it-performance.md has the Dec 7 entry (no reads, nothing new to compare).
+- LINEUP: 163-165 taken (pushed first). 172 the swamp cooler, 173 the car battery, 174 the door closer and 175 the fluorescent tube
+  appended; ten entries ahead (166-175: the green wave, sonar, the stiletto heel, the range hood, the UPS, the tuning fork and those four).
+  The midday run of Dec 7 takes 166-168 and finds seven ahead, so IT must append at least two (nine ahead after it); the open list is
+  in the Dec 5 midday entry (railway air brake, welded rail, Ethernet, the standard rail gauge, jackhammer, image stabilization, pile
+  driver).
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`): EN 201 / 212 / 211 words (1,054 / 1,089 / 1,067 characters), AR 136 / 140 /
+  133 words (808 / 786 / 766 characters); check_plain OK; check_hook passes (below). Facts, all from the LINEUP lines and their care notes:
+  163 the first webcam (hook "One of the first webcams watched a coffee pot." — the care note says give the year with its page or say
+  "one of the first", because Wikipedia says 1991 and the lab's own timeline says it became the first webcam when it reached the Web in
+  1993; no date for the CommWeek piece, no camera model, no faces; people in a lab kept walking to the coffee room and finding the pot
+  empty, so they pointed a camera at it; a computer turned the picture into numbers and a program showed it on anyone's screen; the picture
+  was 128 by 128 grey dots and changed about three times a minute, which was fine because the coffee was grey too and a pot fills slowly;
+  it stayed on the lab's network, so it could have been forgotten; two years later two colleagues put it on the Web; after almost ten
+  years the camera was switched off and the machine was sold on eBay, a German news website bought it; people had loaded its picture more
+  than a million times; the price was 3,350 pounds; tag: nobody watching ever got a cup of coffee); 164 camera autofocus (a camera sees a
+  flat picture and cannot see distance; early cameras sent out a sound and timed the echo, like a bat, and glass bounces sound back, so
+  through a window they focused on the glass; contrast focusing moves the lens until the gap between dark and light is biggest, but a
+  blur gives no direction, so the lens hunts back and forth; phase focusing compares two views from opposite sides of the lens, and the gap
+  says which way and how far; that needed a box of mirrors and one tiny error missed the cat; some cameras split each dot of the sensor in
+  two so the sensor does it itself (Canon's Dual Pixel, 2013, not named); the first mass-produced autofocus camera came out in 1977 (the
+  Konica C35 AF, not named; the care note says never name a "first autofocus SLR"); today some can focus anywhere in the picture; tag:
+  it still focuses on the wall behind your cat); 165 the Faraday cage (the oven is a closed metal box, waves push on its charges and the
+  charges push back; a solid door would be blind, so the door gets tiny holes, about 1 mm against a wave of about 120 mm, so the waves
+  are about 120 times longer than the holes while light is about 2,000 times smaller; a car's metal body carries lightning around you and
+  through the tires to the ground; a cage works both ways: a phone loses its signal in a metal elevator, and a hospital builds its MRI room
+  as a cage; the care note: say it reduces the field, never "blocks everything", and leave out Franklin's cork; tag: holding your phone up
+  to the ceiling will not help).
+- Voices (ElevenLabs through voice.yml: miles for EN, Mansour for AR; the video is about 3.1 s longer than the voice): first batch 02:53Z
+  Dec 7 (runs 47738577918, 47738579976, 47738583017), second batch 03:06Z (47740071036, 47740073522, 47740076290: shorter hooks and shorter
+  Arabic scripts, force=true), one more run 03:14Z (47740965318: faradaycage English line 1 only). Final takes: webcam EN 69.36 s / AR 71.64
+  s, autofocus EN 73.32 / AR 73.91, faradaycage EN 73.13 / AR 74.97 (video = voice + 3.1 s). Three things to know: (1) the Arabic
+  autofocus and faradaycage took the `max: 77` of voices.yml on the first batch (tempo 1.0078 and 1.0447) and a voice at 77 s makes a video
+  of 80.1 s, over the 80.0 s Arabic gate of scripts/produce.py: keep an Arabic script under about 780 characters (this run 808 / 786 / 766
+  characters gave 71.6 / 73.9 / 75.0 s; the long-word scripts run about 0.098 s a character, the short-word ones 0.089), and the voices.yml
+  `max` for Arabic should really be 76 or less; (2) the first-problem rule (`first problem told by` 9.5 s English / 10.0 s Arabic) failed
+  for webcam (10.6 s English, 11.4 s Arabic) and faradaycage (9.8 s English): the fix is a SHORTER line 2, not a shorter line 1; (3) a comma
+  in the English hook breaks the one-picture rule: faradaycage's "Your microwave door is full of holes, yet the waves stay in." became "...
+  holes but the waves stay in." and only that line was re-voiced. ElevenLabs usage was not read this run.
+- Voice checks (Whisper small, sherpa-onnx): English webcam 2/202 word differences ("grey" heard as "gray", "ten" as "10"), autofocus 0/213,
+  faradaycage 1/212 ("blind" heard as "blinding": the narrator's energy envelope on that word has one syllable and Whisper's language model
+  prefers "blinding" after "is", so it is a Whisper fault, not a voice fault). Arabic: no weak line in any of the three (numbers 1977, 120
+  and 2000 read as digits by Whisper; the narrator said them in words).
+- Hook check with the real voices (tools/check_hook.py): all hook rules pass for all three kits in both languages. English hook 9 / 11 /
+  12 words spoken in 2.6 / 3.4 / 3.6 s (grade 2.3 / 4.8 / 2.9), first problem told by 9.4 / 8.0 / 8.9 s; Arabic hook 8 / 7 / 6 words in
+  3.7 / 3.1 / 3.7 s, first problem by 9.5 / 8.0 / 8.8 s (limit 10.0).
+- Scenes (LOOK = 3, every set names its light; all three are `class X(Mix, EpisodeV2)` from kit/episodes/b3mix.py): anchors all found in
+  both languages, sweeps clean (EN 145 / 153 / 153 frames, AR 150 / 155 / 157, slowest frame 0.56-0.71 s), save/restore balanced (webcam
+  290 / 299 frames, autofocus 306 / 309, faradaycage 305 / 313), covers inside the grid crop; EN covers "WEBCAM", "AUTOFOCUS", "FARADAY
+  CAGE"; AR "كاميرا ويب", "التركيز التلقائي", "قفص فاراداي":
+  - webcam.py (861 lines; sets room, wire, tiny, web, sold, stat, tag; a made-up drip machine with a glass pot, a tripod camera and
+    screens, no brand, no faces): room = the pot and the camera watching it (hook), a desk, a walk to the coffee room and an empty pot with
+    a "?" (break1), cta and closer; wire = the camera sees, numbers, a program window, three screens (fix1, reveal); tiny = a 128 x 128
+    pixel picture that refreshes three times a minute (break2), then the real pot against its grey picture (fix2); web = a dashed lab
+    network with a wall and a globe (break3), then two people push the picture out and the globe lights up (fix3); sold = ten year tiles
+    and the camera going dark with an OFF stamp (break4), then a gavel and a SOLD sign and a news window (fix4); stat = a wall of 24 screens
+    and the price (cards "1,000,000+" over TIMES ITS PICTURE LOADED and "3,350" over POUNDS: WHAT THE MACHINE SOLD FOR; AR the same
+    digits with Arabic small text); tag = three screens, three people watching, cups with an X.
+  - autofocus.py (870 lines; sets view, echo, edge, split, dots, stat, tag; a made-up camera and a cat, no brand, no faces): view = the
+    camera and the cat (hook), the camera sees a flat picture (break1), cta, closer; echo = sound rings, the echo back, a stopwatch and a bat
+    (fix1), then a glass pane that bounces the rings and the focus frame lands on the glass (break2); edge = a dark-light edge that
+    sharpens while the lens moves and a sharpness bar (fix2), then a blur that hunts back and forth with "WHICH WAY?" (break3); split = two
+    rays through the lens and two views that match (fix3, reveal), then a mirror box that misses the cat (break4); dots = a sensor grid
+    with one dot zoomed into two halves (fix4); stat = a photo with one focus bracket, then a grid of brackets (cards "1977" over FIRST
+    MASS-PRODUCED AUTOFOCUS CAMERA and "ANY SPOT" over TODAY SOME FOCUS ANYWHERE IN THE PICTURE; Arabic: only the first card, below); tag = a brick
+    wall in focus and a blurred cat, the bracket on the wall. Arabic stat = ONE card ("1977" over the Arabic small text): the Arabic
+    script has no line for the "anywhere in the picture" sentence, a `stat_card` draws `big` in a Latin face (Arabic letters in it
+    come out as boxes), so in Arabic there is no grid, no ticks, no second pop and no second shake (`many = not self.rtl`).
+  - faradaycage.py (879 lines; sets oven, cage, mesh, car, elevator, stat, tag; a made-up microwave, car, elevator and MRI room, no
+    brand, no faces): oven = a microwave with a holed door (hook), the waves inside (break1), the solid door (break2: blind, an eye with a
+    "?"), cta and closer; cage = the oven as a closed metal box, charges on the wall (fix1), the MRI room as a grid with a ring (fix4);
+    mesh = a long wave bouncing off the screen while the fine ray passes (fix2, reveal); car = lightning on a car in a storm (break3), then
+    a cage mesh around the car and the current running around the body to the tires (fix3); elevator = a tower, signal arcs and a phone
+    with no bars (break4); stat = a long wave against a hole and a speck of light (cards "120x" over WAVES ARE LONGER THAN THE HOLES and
+    "2,000x" over LIGHT IS SMALLER THAN THE HOLES; AR digits plus Arabic small text); tag = a phone raised to the ceiling with no bars.
+- Produce (produce.yml, force, en + ar): run 47745258240 (webcam, autofocus, faradaycage; started 03:51Z, the make jobs finished about 04:14Z,
+  collect commit 35e647db at 04:17Z) and run 47746722099 (autofocus only, force=true, on cab14e62; started 04:05Z, collect commit df6cc2af at
+  04:35Z). The second run exists because the first run's autofocus still had the first Arabic stat beat (two cards, the second with Arabic
+  letters in a Latin face); save_state.sh puts each run's files onto a fresh main, so the later run's autofocus files replaced the earlier
+  ones (checked: media/ep164-autofocus-ar.mp4 changed from 11,045,569 to 10,911,052 bytes and its stat beat shows one card). Both runs ran
+  at the same time without trouble.
+- Reports (review/<slug>/report.json): all six ok, issues none, cover true, 1080x1920, 30 fps, -14.0 LUFS, true peaks -1.8 to -2.2 dBFS.
+  Seconds EN / AR (megabytes): webcam 72.47 / 74.73 (11.0 / 10.9), autofocus 76.43 / 77.00 (11.7 / 10.9), faradaycage 76.23 / 78.07 (12.9 /
+  12.7); gates EN 61.0-78.5, AR 60.5-80.0. Whisper on the final English mixes: webcam 3/202 (gray for grey, "fell" for "fills" under a
+  sound effect, a pound sign for "pounds"), autofocus 0/213, faradaycage 1/212 (blind heard as "blondened"; the dry voice heard it as
+  "blinding": the same Whisper habit with a short word before a full stop). media/ is now 1.8 GB in 101 files (six new files, about 70 MB).
+- Viewed: the QA sheets of all six videos (the right picture under every beat), all six covers (titles inside the grid crop), and the
+  stat beats cut from the final mp4s: webcam EN and AR (cards 1,000,000+ then 3,350 over the wall of 24 screens, a SOLD sign), autofocus
+  EN (1977 then ANY SPOT with the grid of brackets) and AR (only the 1977 card, no grid, no boxes), faradaycage EN and AR (120x then
+  2,000x). Left as they are: in faradaycage (both languages) the stat picture falls through the caption for about 0.2 s as the closer
+  arrives; in all three builds the stat cards stay about 0.3 s over the closer's first frames (the same in the earlier builds).
+- Pages: run 47750361212 on df6cc2af (later than both produce commits) success at 04:43:47Z; run 47748226446 on 35e647db success at 04:17Z
+  earlier; the other pages runs of that hour were cancelled by newer pushes (other projects pushed at 04:10Z and 04:34Z). The posts went up
+  after that: 99e52a17 at 04:44Z.
+- Posts: posts/ep163-webcam.yml, ep164-autofocus.yml, ep165-faradaycage.yml (date 2026-12-08, `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 163 "camera autofocus 📸",
+  164 "a Faraday cage ⚡", 165 "the green wave 🚦"). All 18 captions pass post.py's caption_for + check_post (570-1,787 characters, 4-5
+  hashtags). Every at: read back with `TZ=America/Los_Angeles date -d` (PST): EN 13:30 / 16:00 / 18:30, AR Instagram 09:00 / 12:00 / 15:00,
+  AR TikTok 09:30 / 12:30 / 15:30, Tue Dec 8; a scan of all 181 files found no other post within two hours in any lane. No posting run
+  started and no state/ep163-165.json exists: the English Instagram + TikTok of 163-165 are NOT on Buffer, like 131-162.
+- Show run (Mon Dec 7, 13:17 PT): 163-165 post on Tue Dec 8 at 13:30 / 16:00 / 18:30 PT, so their voices are NOT free for it (webcam,
+  autofocus, faradaycage join studfinder, differential, aerogel, rustspray, cottoncandy, spamfilter on the not-free list).
+- Lessons for the next run: (1) a stat card's `big` is drawn in a Latin face, so Arabic letters in it come out as boxes: keep the Arabic
+  `big` to digits, and when the Arabic script has no line for a card the English has (autofocus' "anywhere in the picture"), show only
+  the cards the Arabic says (`many = not self.rtl` gates the grid, ticks, second pop and second shake); (2) `bik.sfx` has no `boom`: use
+  `sfx.thud`, and run `v2_check ... sweep=0.5 nostills=1` because a plain nostills run does not call sfx_events; (3) an Arabic anchor is a
+  `norm_ar` substring and the ل + ال merger hides the word ("للأرض" needs the key "ارض"); (4) key a prop to the FIRST word that names it
+  (the glass pane came in 2.7 s late when keyed to "window"); (5) labels below y 1215 sit under the foot band, and a label on a bright
+  picture needs a dark pill; (6) two produce runs can overlap (each saves its files onto a fresh main, the later commit wins), so a one-kit
+  re-render can start while the others still run, but only push the post files after the LAST produce commit and its pages run;
+  (7) a long Arabic script (over about 780 characters) pushes the voice to the 77 s cap and the video past the 80.0 s Arabic gate: write
+  Arabic at 740-770 characters; (8) `git stash -u` to fast-forward past the produce commits only while nothing is rendering.
