@@ -1,0 +1,234 @@
+{
+ "slug": "ep168-stiletto",
+ "kit": "stiletto",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A stiletto heel can press harder than an elephant's foot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "An elephant weighs far more than you. So how can a tiny heel press harder?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Pressure is weight divided by area. A heel puts your weight on a patch smaller than a coin.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a thin wooden heel would snap, because wood needs a wide heel to stay strong.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So makers hid a steel strip inside it. Steel is strong, so the heel can be thin.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a thin tip means huge pressure. A fifty-kilo woman on one heel gives about forty times the pressure of air, so floors dent.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So make the heel wider. Double its width and the pressure drops to a quarter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a wide heel is not a stiletto, and in the 1950s people wanted it thin.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So designers kept the thin steel heel, and the style spread around the world.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a range hood.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A heel puts your weight on a tiny patch, but an elephant's weight spreads over a wide foot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "That is over fifteen times an elephant's foot, and about forty times the air.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a stiletto heel yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "The floor has never once forgiven a stiletto.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.27,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "6/205",
+   "mix_lines_off": [
+    "L 5 1 diff  | So, makers hit a steel strip inside it. Steel is strong, so the heel can be thin.",
+    "L 6 3 diff  | But a thin tip means huge pressure. A 50 kilo woman on one heel gives about 40 times the pressure of air. So, floor's dent.",
+    "L12 2 diff  | That is over 15 times an elephant's foot, and about 40 times the air."
+   ],
+   "size_mb": 10.3,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الكعب الرفيع يضغط على الأرض أكثر من رجل الفيل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الفيل أثقل منك بكثير. كيف كعب صغير يضغط أكثر؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الضغط هو الوزن مقسوم على المساحة. والكعب يحط وزنك على مساحة أصغر من عملة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس كعب رفيع من الخشب ينكسر، لأن الخشب يحتاج عرض عشان يقوى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالصانعين خبّوا شريط حديد داخل الكعب، عشان يصير رفيع وقوي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الطرف الصغير ضغطه ضخم. امرأة بخمسين كيلو على كعب تضغط أربعين ضعف ضغط الهواء، فتخرّب الأرضية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فنوسّع الكعب. لو ضاعفنا عرضه، ينزل الضغط للربع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الناس في الخمسينات كانوا يبون الرفيع، مو العريض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالمصممين خلّوه رفيع بالحديد، وانتشر في العالم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني شفّاط المطبخ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الكعب يركّز وزنك على نقطة، والفيل يوزّعه على رجل عريضة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "يعني أكثر من خمسة عشر ضعف رجل الفيل، وحوالي أربعين ضعف الهواء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كعب رفيع بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والأرضية عمرها ما سامحت كعب رفيع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.67,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 9.9,
+   "cover": true
+  }
+ }
+}
