@@ -33,18 +33,18 @@ levels:
     shot: 3.2                         # the chain on its sprocket with the big 98% (on screen 2.5-4.5 s in both languages)
     still: 3.7
     en: {world: "THE BIKE LANE", boss: "THE SCRAPE", sub: "TINY ROLLERS  ·  NO SCRAPING", unlocked: "TINY ROLLERS",
-         stamp: "98%", chips: [["98%", "OF YOUR LEG POWER"], ["13", "GEARS: THINNER CHAIN"], ["20", "STEPS = 10 INCHES"]]}
+         stamp: "LEG POWER", chips: [["98%", "OF YOUR LEG POWER"], ["13", "GEARS: THINNER CHAIN"], ["20", "STEPS = 10 INCHES"]]}
     ar: {world: "مسار الدراجة", boss: "الحك", sub: "بكرات صغيرة", unlocked: "بكرات صغيرة",
-         stamp: "98%", chips: [["98%", "من قوة رجولك"], ["13", "ترس والجنزير أرفع"], ["20", "خطوة = 10 إنشات"]]}
+         stamp: "قوة رجولك", chips: [["98%", "من قوة رجولك"], ["13", "ترس والجنزير أرفع"], ["20", "خطوة = 10 إنشات"]]}
   - kit: dashcam
     music: ondol
     color: "#6FE0C0"
     en: {shot: 5.3, still: 5.8,       # the SD card with its big 4 HOURS (the "4" lands at 5.0 s in English)
          world: "THE PARKING LOT", boss: "THE FULL CARD", sub: "SHORT CLIPS  ·  RECORD OVER", unlocked: "SHORT CLIPS",
-         stamp: "4 HOURS", chips: [["4", "HOURS ON THE CARD"], ["1", "CRASH CLIP LOCKED"], ["2013", "METEOR OVER RUSSIA"]]}
+         stamp: "SMALL CARD", chips: [["4", "HOURS ON THE CARD"], ["1", "CRASH CLIP LOCKED"], ["2013", "METEOR OVER RUSSIA"]]}
     ar: {shot: 7.3, still: 7.8,       # the same card, about 2 s later in Arabic (the "4" lands at 7.0 s)
          world: "موقف السيارات", boss: "الكرت المليان", sub: "مقاطع قصيرة", unlocked: "مقاطع قصيرة",
-         stamp: "4 ساعات", chips: [["4", "ساعات على الكرت"], ["1", "مقطع يتقفل بالحادث"], ["2013", "نيزك فوق روسيا"]]}
+         stamp: "كرت صغير", chips: [["4", "ساعات على الكرت"], ["1", "مقطع يتقفل بالحادث"], ["2013", "نيزك فوق روسيا"]]}
 en:
   chip: "SURVIVAL MODE  ·  YOU VS THE ROAD"
   ribbon: "YOU VS THE ROAD"

@@ -794,6 +794,54 @@ def icon_scale(c, x, y, s, col, a=1.0):
     c.restore()
 
 
+def icon_mirror(c, x, y, s, col, a=1.0):
+    """A car's rear-view mirror hanging from the windshield, a road running into its glass: the night road (sm17, "No mirror")."""
+    c.save()
+    c.translate(x, y + 0.04 * s)
+    ws = skia.Path()
+    ws.moveTo(-0.50 * s, -0.40 * s)
+    ws.quadTo(0, -0.52 * s, 0.50 * s, -0.40 * s)
+    c.drawPath(ws, P(col, 0.55 * a, stroke=0.045 * s, cap="round"))                                           # the windshield's edge
+    c.drawLine(0.02 * s, -0.455 * s, 0.02 * s, -0.22 * s, P(col, a, stroke=0.075 * s, cap="butt"))            # the stem
+    c.drawRRect(rr(-0.52 * s, -0.24 * s, 1.04 * s, 0.50 * s, 0.14 * s), P(col, a))                            # the housing
+    c.drawRRect(rr(-0.455 * s, -0.175 * s, 0.91 * s, 0.37 * s, 0.09 * s), P(NAVY, 0.88 * a))                  # the glass
+    hz = -0.045                                                                                               # the horizon
+    for sx in (-1, 1):                                                                                        # the road's two edges
+        c.drawLine(sx * 0.33 * s, 0.17 * s, sx * 0.035 * s, hz * s, P(col, 0.85 * a, stroke=0.045 * s, cap="round"))
+    for y0, y1 in ((0.00, 0.035), (0.075, 0.12)):                                                             # the dashes
+        c.drawLine(0, y0 * s, 0, y1 * s, P(col, 0.70 * a, stroke=0.026 * s, cap="butt"))
+    for sx in (-1, 1):                                                                                        # a pair of headlights far away
+        c.drawCircle(sx * 0.075 * s, (hz - 0.012) * s, 0.062 * s, P(col, 0.28 * a))
+        c.drawCircle(sx * 0.075 * s, (hz - 0.012) * s, 0.031 * s, P(col, a))
+    c.restore()
+
+
+def icon_chain(c, x, y, s, col, a=1.0):
+    """Three links of a chain on the diagonal, each with a dark rim so the overlaps read as links: a bike chain (sm17, "No chain")."""
+    c.save()
+    c.translate(x, y)
+    c.rotate(-45)
+    for k in (-1, 1, 0):                                                                                      # the middle link last
+        c.save()
+        c.translate(k * 0.36 * s, 0)
+        link = rr(-0.31 * s, -0.15 * s, 0.62 * s, 0.30 * s, 0.15 * s)
+        c.drawRRect(link, P(NAVY, 0.95 * a, stroke=0.135 * s))                                                # the dark rim
+        c.drawRRect(link, P(col, a, stroke=0.085 * s))                                                        # the link
+        c.restore()
+    c.restore()
+
+
+def icon_road(c, x, y, s, col, a=1.0):
+    """A road running to the horizon with its dashed centre line: the title ribbon of sm17 ("You vs the Road")."""
+    c.save()
+    c.translate(x, y)
+    c.drawPath(_path([(-0.07, -0.46), (0.07, -0.46), (0.52, 0.50), (-0.52, 0.50)], s), P(col, a))               # the road
+    for y0, y1 in ((-0.38, -0.30), (-0.18, -0.04), (0.10, 0.34)):                                             # the dashes grow towards us
+        w0, w1 = 0.012 + (y0 + 0.46) * 0.055, 0.012 + (y1 + 0.46) * 0.055
+        c.drawPath(_path([(-w0, y0), (w0, y0), (w1, y1), (-w1, y1)], s), P(NAVY, 0.85 * a))
+    c.restore()
+
+
 def no_sign(c, x, y, r, p, col=WARN):
     """Red ring with a slash, stamped on with a little overshoot."""
     if p <= 0:
@@ -1000,7 +1048,7 @@ ICON = {"bolt": icon_bolt, "flame": icon_flame, "signal": icon_signal, "person":
         "shield": icon_shield, "storm": icon_storm, "airbag": icon_airbag, "plane": icon_plane,
         "headphones": icon_headphones, "phone": icon_phone, "pin": icon_pin, "card": icon_card, "chute": icon_chute,
         "ball": icon_ball, "wing": icon_wing, "bulb": icon_bulb, "eye": icon_eye, "scent": icon_scent, "tube": icon_tube,
-        "bubbles": icon_bubbles, "scale": icon_scale}
+        "bubbles": icon_bubbles, "scale": icon_scale, "mirror": icon_mirror, "chain": icon_chain, "road": icon_road}
 WARM_ICONS = ("flame", "sun", "coin")       # drawn orange in the cold open, the rest yellow
 
 

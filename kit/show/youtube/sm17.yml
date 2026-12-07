@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 17: You vs the Road. show/handoff.py turns this into the upload sheet.
+date: 2026-12-08                 # the Pacific day it goes public
+chapters:
+  en: ["No gears. No mirror. No chain.", "Level 1: small gears vs the spin", "Level 2: a glass wedge vs the glare",
+       "Level 3: tiny rollers vs the scrape", "Final level: short clips vs the full card", "Results"]
+  ar: ["بدون تروس وبدون مراية وبدون جنزير", "المرحلة الأولى: التروس الصغيرة والدوران", "المرحلة الثانية: الزجاج الأرفع من جهة والوهج",
+       "المرحلة الثالثة: البكرات والحك", "المرحلة الأخيرة: المقاطع القصيرة والكرت المليان", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Road 🚗 Car Gears, Night Mirror, Bike Chain + 1"
+    desc: |
+      No gears. No mirror. No chain. Four levels, four small things on the road, and you beat them with small gears, a wedge of glass, tiny rollers and a card that records over itself.
+
+      {chapters}
+
+      Every level is a real build. When a car turns, its outer wheel rolls farther than the inner one, over two meters farther in a quarter turn, as tall as a door. So small gears sit between the wheels and let the outer one spin faster. A rear-view mirror is a thin wedge of glass: its front makes a weak picture and its shiny back a strong one, and the little tab tilts the strong picture away from your eyes.
+      A good bike chain delivers about 98 percent of your leg power, because every tooth meets a turning roller, not scraping metal. And a dash cam keeps going because it records in short clips and, when the card is full, records over the oldest one, while a motion sensor locks the clip of a crash.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Why One Wheel Spins Faster When You Turn 🚗 Survival Mode: You vs the Road"
+    desc: |
+      Level 1 of 4: The corner. One of your car's wheels spins faster every time you turn, but one engine turns both wheels, so how? Small gears sit between them, and the outer wheel rolls farther, so they let it spin faster.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Road".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد الطريق 🚗 التروس والمراية والجنزير وأكثر"
+    desc: |
+      بدون تروس. بدون مراية. بدون جنزير. أربع مراحل وأربعة أشياء صغيرة في الطريق، وأنت تهزمها بتروس صغيرة وزجاج أرفع من جهة وبكرات وكرت يسجل فوق القديم.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. لما تلف السيارة، العجلة اللي برا تقطع أكثر من اللي جوا، وفي ربع لفة تقطع أكثر من مترين زيادة، طول باب. فيحطون بين العجلتين تروس صغيرة تخلي العجلة اللي برا تلف أسرع. ومراية السيارة الوسط تعرض الطريق بصورة قوية وصورة ضعيفة، والزر الصغير يميّل المراية، فتروح القوية بعيد عن عينك وتبقى الضعيفة.
+      وجنزير الدراجة الجيد يوصّل حوالي ثمانية وتسعين بالمية من قوة رجولك، لأن كل سن يلاقي بكرة تلف، مو معدن يحك. وكاميرا السيارة تكمل لأنها تسجل مقاطع قصيرة، ولما يمتلي الكرت تسجل فوق أقدم مقطع، وحساس الحركة يقفل مقطع الحادث.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "ليش عجلة من سيارتك تلف أسرع من الثانية 🚗 طور البقاء: أنت ضد الطريق"
+    desc: |
+      المرحلة الأولى من أربع: المنعطف. عجلة من سيارتك تلف أسرع من الثانية كل ما تلف، والمحرك واحد، طيب كيف؟ بين العجلتين تروس صغيرة، والعجلة اللي برا تمشي أكثر، فالتروس تسرّعها.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد الطريق".
+      #Shorts #هندسة #طور_البقاء

@@ -85,7 +85,8 @@ the big number is drawn with the Latin font). Every number must come from the bu
 Per language: `chip`, `ribbon`, `ribbon_icon` (see `layout.ICON`; draw a new icon there when the idea needs one, as
 `rock`, `flat` and `down` were for sm03, `umbrella` for sm05, `shortcut` and `lighthouse` for sm06, `hand` and `broom` for sm07,
 `column` and `tower` (a small skyline) for sm08, `pot` (a pot on a burner: a kitchen), `shield` (a guard) and `storm`
-(a cloud with a bolt: a bad day) for sm09), `no_icons` (three), `result_label` / `result_value` (the joke row on the
+(a cloud with a bolt: a bad day) for sm09, `tube`, `bubbles` and `scale` for sm16, `mirror` (a rear-view mirror hanging from the
+windshield with a road in its glass), `chain` (three links) and `road` (a road to the horizon, the title ribbon) for sm17), `no_icons` (three), `result_label` / `result_value` (the joke row on the
 results card), `emph` (caption words to light up, written exactly as in the line: "والريح", not "الريح") and `cues`.
 `shot` / `still` (seconds into the build; optional, per level or inside `en:` / `ar:` when the two hooks differ): the
 cold open, the thumbnail and the short's boss flashes show each world from `shot`, the level card's backdrop is
