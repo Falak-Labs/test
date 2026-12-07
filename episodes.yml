@@ -165,3 +165,6 @@ episodes:
   - {slug: ep160-rustspray, kit: rustspray, look: 2}
   - {slug: ep161-cottoncandy, kit: cottoncandy, look: 2}
   - {slug: ep162-spamfilter, kit: spamfilter, look: 2}
+  - {slug: ep163-webcam, kit: webcam, look: 2}
+  - {slug: ep164-autofocus, kit: autofocus, look: 2}
+  - {slug: ep165-faradaycage, kit: faradaycage, look: 2}
