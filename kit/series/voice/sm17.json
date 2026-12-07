@@ -1,0 +1,890 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 57.031,
+ "words": 163,
+ "words_per_sec": 2.86,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.896,
+   "text": "No gears. No mirror. No chain.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "gears.",
+     "start": 0.32,
+     "end": 1.05
+    },
+    {
+     "w": "No",
+     "start": 1.13,
+     "end": 1.21
+    },
+    {
+     "w": "mirror.",
+     "start": 1.37,
+     "end": 2.07
+    },
+    {
+     "w": "No",
+     "start": 2.15,
+     "end": 2.23
+    },
+    {
+     "w": "chain.",
+     "start": 2.39,
+     "end": 3.03
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.246,
+   "end": 6.238,
+   "text": "Just you, and four small things on the road.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.246,
+     "end": 3.52
+    },
+    {
+     "w": "you,",
+     "start": 3.6,
+     "end": 4.16
+    },
+    {
+     "w": "and",
+     "start": 4.24,
+     "end": 4.32
+    },
+    {
+     "w": "four",
+     "start": 4.48,
+     "end": 4.72
+    },
+    {
+     "w": "small",
+     "start": 4.88,
+     "end": 5.12
+    },
+    {
+     "w": "things",
+     "start": 5.2,
+     "end": 5.52
+    },
+    {
+     "w": "on",
+     "start": 5.56,
+     "end": 5.6
+    },
+    {
+     "w": "the",
+     "start": 5.68,
+     "end": 5.72
+    },
+    {
+     "w": "road.",
+     "start": 5.76,
+     "end": 6.4
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.588,
+   "end": 10.269,
+   "text": "Beat all four, and congrats, you just survived the road.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 6.588,
+     "end": 6.828
+    },
+    {
+     "w": "all",
+     "start": 6.908,
+     "end": 7.068
+    },
+    {
+     "w": "four,",
+     "start": 7.148,
+     "end": 7.628
+    },
+    {
+     "w": "and",
+     "start": 7.708,
+     "end": 7.788
+    },
+    {
+     "w": "congrats,",
+     "start": 7.868,
+     "end": 8.748
+    },
+    {
+     "w": "you",
+     "start": 8.828,
+     "end": 8.988
+    },
+    {
+     "w": "just",
+     "start": 9.068,
+     "end": 9.148
+    },
+    {
+     "w": "survived",
+     "start": 9.268,
+     "end": 9.628
+    },
+    {
+     "w": "the",
+     "start": 9.668,
+     "end": 9.708
+    },
+    {
+     "w": "road.",
+     "start": 9.788,
+     "end": 10.428
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 10.619,
+   "end": 18.653,
+   "text": "Level one. The corner. One of your car's wheels spins faster every time you turn, so how can one engine drive both wheels?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 10.619,
+     "end": 10.907
+    },
+    {
+     "w": "one.",
+     "start": 11.067,
+     "end": 11.387
+    },
+    {
+     "w": "The",
+     "start": 11.637,
+     "end": 11.717
+    },
+    {
+     "w": "corner.",
+     "start": 11.797,
+     "end": 12.277
+    },
+    {
+     "w": "One",
+     "start": 12.497,
+     "end": 12.577
+    },
+    {
+     "w": "of",
+     "start": 12.617,
+     "end": 12.657
+    },
+    {
+     "w": "your",
+     "start": 12.737,
+     "end": 12.817
+    },
+    {
+     "w": "car's",
+     "start": 12.897,
+     "end": 13.217
+    },
+    {
+     "w": "wheels",
+     "start": 13.257,
+     "end": 13.617
+    },
+    {
+     "w": "spins",
+     "start": 13.697,
+     "end": 13.937
+    },
+    {
+     "w": "faster",
+     "start": 14.097,
+     "end": 14.497
+    },
+    {
+     "w": "every",
+     "start": 14.657,
+     "end": 14.897
+    },
+    {
+     "w": "time",
+     "start": 14.977,
+     "end": 15.137
+    },
+    {
+     "w": "you",
+     "start": 15.217,
+     "end": 15.297
+    },
+    {
+     "w": "turn,",
+     "start": 15.457,
+     "end": 15.897
+    },
+    {
+     "w": "so",
+     "start": 15.977,
+     "end": 16.137
+    },
+    {
+     "w": "how",
+     "start": 16.377,
+     "end": 16.537
+    },
+    {
+     "w": "can",
+     "start": 16.657,
+     "end": 16.777
+    },
+    {
+     "w": "one",
+     "start": 16.857,
+     "end": 17.017
+    },
+    {
+     "w": "engine",
+     "start": 17.097,
+     "end": 17.417
+    },
+    {
+     "w": "drive",
+     "start": 17.497,
+     "end": 17.737
+    },
+    {
+     "w": "both",
+     "start": 17.817,
+     "end": 18.057
+    },
+    {
+     "w": "wheels?",
+     "start": 18.137,
+     "end": 18.777
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.003,
+   "end": 27.189,
+   "text": "Level two. The night road. A rear-view mirror makes a bright picture and a dim picture of the road, so what is the little tab for?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 19.003,
+     "end": 19.281
+    },
+    {
+     "w": "two.",
+     "start": 19.441,
+     "end": 19.761
+    },
+    {
+     "w": "The",
+     "start": 19.981,
+     "end": 20.061
+    },
+    {
+     "w": "night",
+     "start": 20.141,
+     "end": 20.381
+    },
+    {
+     "w": "road.",
+     "start": 20.461,
+     "end": 20.781
+    },
+    {
+     "w": "A",
+     "start": 20.991,
+     "end": 21.071
+    },
+    {
+     "w": "rear-view",
+     "start": 21.151,
+     "end": 21.551
+    },
+    {
+     "w": "mirror",
+     "start": 21.631,
+     "end": 21.951
+    },
+    {
+     "w": "makes",
+     "start": 22.031,
+     "end": 22.191
+    },
+    {
+     "w": "a",
+     "start": 22.271,
+     "end": 22.351
+    },
+    {
+     "w": "bright",
+     "start": 22.431,
+     "end": 22.671
+    },
+    {
+     "w": "picture",
+     "start": 22.751,
+     "end": 23.151
+    },
+    {
+     "w": "and",
+     "start": 23.311,
+     "end": 23.551
+    },
+    {
+     "w": "a",
+     "start": 23.591,
+     "end": 23.631
+    },
+    {
+     "w": "dim",
+     "start": 23.791,
+     "end": 24.031
+    },
+    {
+     "w": "picture",
+     "start": 24.191,
+     "end": 24.351
+    },
+    {
+     "w": "of",
+     "start": 24.391,
+     "end": 24.431
+    },
+    {
+     "w": "the",
+     "start": 24.511,
+     "end": 24.551
+    },
+    {
+     "w": "road,",
+     "start": 24.591,
+     "end": 25.231
+    },
+    {
+     "w": "so",
+     "start": 25.311,
+     "end": 25.551
+    },
+    {
+     "w": "what",
+     "start": 25.791,
+     "end": 25.871
+    },
+    {
+     "w": "is",
+     "start": 25.951,
+     "end": 26.031
+    },
+    {
+     "w": "the",
+     "start": 26.071,
+     "end": 26.111
+    },
+    {
+     "w": "little",
+     "start": 26.191,
+     "end": 26.351
+    },
+    {
+     "w": "tab",
+     "start": 26.431,
+     "end": 26.751
+    },
+    {
+     "w": "for?",
+     "start": 26.831,
+     "end": 27.311
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.539,
+   "end": 34.494,
+   "text": "Level three. The bike lane. Metal scraping metal wastes power, so how does a bike chain waste so little?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 27.539,
+     "end": 27.762
+    },
+    {
+     "w": "three.",
+     "start": 27.922,
+     "end": 28.389
+    },
+    {
+     "w": "The",
+     "start": 28.592,
+     "end": 28.632
+    },
+    {
+     "w": "bike",
+     "start": 28.672,
+     "end": 28.912
+    },
+    {
+     "w": "lane.",
+     "start": 29.072,
+     "end": 29.379
+    },
+    {
+     "w": "Metal",
+     "start": 29.582,
+     "end": 29.822
+    },
+    {
+     "w": "scraping",
+     "start": 29.902,
+     "end": 30.302
+    },
+    {
+     "w": "metal",
+     "start": 30.382,
+     "end": 30.702
+    },
+    {
+     "w": "wastes",
+     "start": 30.782,
+     "end": 31.182
+    },
+    {
+     "w": "power,",
+     "start": 31.262,
+     "end": 31.932
+    },
+    {
+     "w": "so",
+     "start": 32.012,
+     "end": 32.252
+    },
+    {
+     "w": "how",
+     "start": 32.492,
+     "end": 32.572
+    },
+    {
+     "w": "does",
+     "start": 32.652,
+     "end": 32.732
+    },
+    {
+     "w": "a",
+     "start": 32.812,
+     "end": 32.892
+    },
+    {
+     "w": "bike",
+     "start": 32.972,
+     "end": 33.132
+    },
+    {
+     "w": "chain",
+     "start": 33.212,
+     "end": 33.452
+    },
+    {
+     "w": "waste",
+     "start": 33.532,
+     "end": 33.772
+    },
+    {
+     "w": "so",
+     "start": 33.852,
+     "end": 34.012
+    },
+    {
+     "w": "little?",
+     "start": 34.092,
+     "end": 34.652
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 34.844,
+   "end": 42.326,
+   "text": "Final level. The parking lot. A dash cam records your whole drive, yet its small card holds only about four hours.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 34.844,
+     "end": 35.191
+    },
+    {
+     "w": "level.",
+     "start": 35.391,
+     "end": 35.744
+    },
+    {
+     "w": "The",
+     "start": 35.841,
+     "end": 35.921
+    },
+    {
+     "w": "parking",
+     "start": 36.001,
+     "end": 36.321
+    },
+    {
+     "w": "lot.",
+     "start": 36.401,
+     "end": 36.734
+    },
+    {
+     "w": "A",
+     "start": 36.851,
+     "end": 36.931
+    },
+    {
+     "w": "dash",
+     "start": 37.011,
+     "end": 37.251
+    },
+    {
+     "w": "cam",
+     "start": 37.331,
+     "end": 37.491
+    },
+    {
+     "w": "records",
+     "start": 37.571,
+     "end": 37.971
+    },
+    {
+     "w": "your",
+     "start": 38.051,
+     "end": 38.131
+    },
+    {
+     "w": "whole",
+     "start": 38.211,
+     "end": 38.371
+    },
+    {
+     "w": "drive,",
+     "start": 38.451,
+     "end": 39.171
+    },
+    {
+     "w": "yet",
+     "start": 39.251,
+     "end": 39.491
+    },
+    {
+     "w": "its",
+     "start": 39.571,
+     "end": 39.731
+    },
+    {
+     "w": "small",
+     "start": 39.891,
+     "end": 40.051
+    },
+    {
+     "w": "card",
+     "start": 40.131,
+     "end": 40.451
+    },
+    {
+     "w": "holds",
+     "start": 40.531,
+     "end": 40.771
+    },
+    {
+     "w": "only",
+     "start": 40.851,
+     "end": 41.011
+    },
+    {
+     "w": "about",
+     "start": 41.091,
+     "end": 41.331
+    },
+    {
+     "w": "four",
+     "start": 41.491,
+     "end": 41.651
+    },
+    {
+     "w": "hours.",
+     "start": 41.731,
+     "end": 42.451
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 42.676,
+   "end": 57.031,
+   "text": "Four levels, and you never took a wrong turn. The dash cam has it all on video. You just beat the spin, the glare, the scrape and the full card. All it took was small gears, a wedge of glass, tiny rollers and a card that records over itself.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 42.676,
+     "end": 42.916
+    },
+    {
+     "w": "levels,",
+     "start": 42.996,
+     "end": 43.636
+    },
+    {
+     "w": "and",
+     "start": 43.716,
+     "end": 43.796
+    },
+    {
+     "w": "you",
+     "start": 43.836,
+     "end": 43.876
+    },
+    {
+     "w": "never",
+     "start": 44.036,
+     "end": 44.276
+    },
+    {
+     "w": "took",
+     "start": 44.356,
+     "end": 44.516
+    },
+    {
+     "w": "a",
+     "start": 44.556,
+     "end": 44.596
+    },
+    {
+     "w": "wrong",
+     "start": 44.716,
+     "end": 44.836
+    },
+    {
+     "w": "turn.",
+     "start": 44.916,
+     "end": 45.446
+    },
+    {
+     "w": "The",
+     "start": 45.526,
+     "end": 45.606
+    },
+    {
+     "w": "dash",
+     "start": 45.726,
+     "end": 45.846
+    },
+    {
+     "w": "cam",
+     "start": 45.926,
+     "end": 46.086
+    },
+    {
+     "w": "has",
+     "start": 46.166,
+     "end": 46.326
+    },
+    {
+     "w": "it",
+     "start": 46.406,
+     "end": 46.486
+    },
+    {
+     "w": "all",
+     "start": 46.606,
+     "end": 46.726
+    },
+    {
+     "w": "on",
+     "start": 46.806,
+     "end": 46.886
+    },
+    {
+     "w": "video.",
+     "start": 46.966,
+     "end": 47.616
+    },
+    {
+     "w": "You",
+     "start": 47.656,
+     "end": 47.696
+    },
+    {
+     "w": "just",
+     "start": 47.776,
+     "end": 47.936
+    },
+    {
+     "w": "beat",
+     "start": 48.016,
+     "end": 48.096
+    },
+    {
+     "w": "the",
+     "start": 48.136,
+     "end": 48.176
+    },
+    {
+     "w": "spin,",
+     "start": 48.256,
+     "end": 48.896
+    },
+    {
+     "w": "the",
+     "start": 48.936,
+     "end": 48.976
+    },
+    {
+     "w": "glare,",
+     "start": 49.056,
+     "end": 49.616
+    },
+    {
+     "w": "the",
+     "start": 49.656,
+     "end": 49.696
+    },
+    {
+     "w": "scrape",
+     "start": 49.776,
+     "end": 50.176
+    },
+    {
+     "w": "and",
+     "start": 50.416,
+     "end": 50.576
+    },
+    {
+     "w": "the",
+     "start": 50.616,
+     "end": 50.656
+    },
+    {
+     "w": "full",
+     "start": 50.736,
+     "end": 50.896
+    },
+    {
+     "w": "card.",
+     "start": 50.976,
+     "end": 51.506
+    },
+    {
+     "w": "All",
+     "start": 51.586,
+     "end": 51.666
+    },
+    {
+     "w": "it",
+     "start": 51.706,
+     "end": 51.746
+    },
+    {
+     "w": "took",
+     "start": 51.826,
+     "end": 51.986
+    },
+    {
+     "w": "was",
+     "start": 52.066,
+     "end": 52.146
+    },
+    {
+     "w": "small",
+     "start": 52.306,
+     "end": 52.466
+    },
+    {
+     "w": "gears,",
+     "start": 52.546,
+     "end": 53.106
+    },
+    {
+     "w": "a",
+     "start": 53.146,
+     "end": 53.186
+    },
+    {
+     "w": "wedge",
+     "start": 53.266,
+     "end": 53.426
+    },
+    {
+     "w": "of",
+     "start": 53.466,
+     "end": 53.506
+    },
+    {
+     "w": "glass,",
+     "start": 53.586,
+     "end": 54.226
+    },
+    {
+     "w": "tiny",
+     "start": 54.386,
+     "end": 54.546
+    },
+    {
+     "w": "rollers",
+     "start": 54.626,
+     "end": 55.026
+    },
+    {
+     "w": "and",
+     "start": 55.186,
+     "end": 55.266
+    },
+    {
+     "w": "a",
+     "start": 55.306,
+     "end": 55.346
+    },
+    {
+     "w": "card",
+     "start": 55.426,
+     "end": 55.666
+    },
+    {
+     "w": "that",
+     "start": 55.746,
+     "end": 55.826
+    },
+    {
+     "w": "records",
+     "start": 56.066,
+     "end": 56.306
+    },
+    {
+     "w": "over",
+     "start": 56.426,
+     "end": 56.546
+    },
+    {
+     "w": "itself.",
+     "start": 56.626,
+     "end": 57.346
+    }
+   ]
+  }
+ ]
+}
