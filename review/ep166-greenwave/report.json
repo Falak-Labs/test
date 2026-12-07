@@ -1,0 +1,234 @@
+{
+ "slug": "ep166-greenwave",
+ "kit": "greenwave",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Drive at the right speed and every light turns green.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A light on its own stops you. So how do these turn green one after another?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So engineers put all the lights on one clock, so they stay in step.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a car needs time to reach the next light, so it can arrive on red.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So each green starts later. The delay is distance divided by speed. At fifty kilometers an hour, four hundred meters takes twenty-nine seconds.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But cars travel in a group, and a short green lets only a few through.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So engineers draw time against distance and find the widest green band. A good one fills about half the cycle.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But bikes are slower than cars, so a car wave stops them at every light.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So one street in Copenhagen times its lights for bikes, at twenty kilometers an hour.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building sonar.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The lights share one clock, and each green starts just as the cars arrive.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "That gap is twenty-nine seconds. The bike street's green wave runs two and a half kilometers.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a green wave yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "The only thing it cannot fix is the car that stops at a green light.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.63,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "17/208",
+   "mix_lines_off": [
+    "L 5 9 diff  | So each green starts later. The delay is distance divided by speed. At 50 km/h, 400 m takes 29 seconds.",
+    "L10 2 diff  | Follow along, because next we're building Sonar.",
+    "L12 6 diff  | That gap is 29 seconds. The bike street's green wave runs 2.5 km."
+   ],
+   "size_mb": 11.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "سوق بالسرعة الصح وكل إشارة تصير خضراء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الإشارة لحالها توقفك. كيف تخضرّ هذي وحدة ورا وحدة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالمهندسين يربطون الإشارات بساعة وحدة، عشان تمشي مع بعض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس السيارة تحتاج وقت عشان توصل، فممكن توصل والإشارة حمراء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فكل أخضر يتأخر بقدر المسافة على السرعة. بخمسين كيلو، أربعمية متر تاخذ تسع وعشرين ثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس السيارات تمشي مجموعة، والأخضر القصير يمرّر كم سيارة بس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فيرسمون الوقت مقابل المسافة ويدورون على أعرض شريط أخضر، تقريبًا نص الدورة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الدراجات أبطأ من السيارات، فتوقف عند كل إشارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فشارع في كوبنهاغن يضبط إشاراته للدراجات على عشرين كيلو.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني السونار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الإشارات على ساعة وحدة، وكل أخضر يبدأ لما توصل السيارات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الفرق تسع وعشرين ثانية. وموجة الدراجات كيلومترين ونص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت موجة خضراء بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وما تقدر تصلح اللي يوقف عند الأخضر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.7,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.2,
+   "cover": true
+  }
+ }
+}
