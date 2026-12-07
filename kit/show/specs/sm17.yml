@@ -1,0 +1,75 @@
+# Survival Mode 17: You vs the Road. Four small things on the road: the gears between a car's two wheels (the spin), the day-night
+# rear-view mirror (the glare), a bicycle chain (the scrape) and a dash cam (the full card). The order runs from the corner to the
+# night road, the bike lane and the parking lot.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (158, 152, 151, 149): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang.
+# "No gears. No mirror. No chain." names the objects of the first three levels; the dash cam that records over itself is the
+# surprise of the final level, and line 8 ends on it ("the dash cam has it all on video").
+# Worlds: the corner, the night road, the bike lane, the parking lot. Bosses: the spin, the glare, the scrape, the full card.
+# Joke row: TIMES YOU TOOK A WRONG TURN 0; line 8 says you never took a wrong turn and the dash cam has it all on video.
+levels:
+  - kit: differential
+    music: desert
+    color: "#FFC857"
+    shot: 2.4                         # the blue car turning, seen from above (on screen 0.5-4.0 s in both languages)
+    still: 2.9
+    en: {world: "THE CORNER", boss: "THE SPIN", sub: "ONE ENGINE  ·  TWO SPEEDS", unlocked: "SMALL GEARS",
+         stamp: "A TURN", chips: [["2 m", "FARTHER IN 1/4 TURN"], ["50/50", "LOCKED: PUSH SPLIT"], ["1", "WHEEL TAKES IT ALL"]]}
+    ar: {world: "المنعطف", boss: "الدوران", sub: "محرك واحد · سرعتين", unlocked: "التروس الصغيرة",
+         stamp: "لفّة", chips: [["2 m", "أكثر في ربع لفة"], ["50/50", "نص ونص مع القفل"], ["1", "عجلة تاخذ الدفع كله"]]}
+  - kit: nightmirror
+    music: oasis
+    color: "#7CC4FF"
+    en: {shot: 3.4, still: 3.9,       # the mirror with the bright and the dim pair of headlights (tags BRIGHT / DIM on screen 3.0-4.5 s)
+         world: "THE NIGHT ROAD", boss: "THE GLARE", sub: "GLASS WEDGE  ·  DIM PICTURE", unlocked: "A GLASS WEDGE",
+         stamp: "TWO PICTURES", chips: [["2", "PICTURES IN A MIRROR"], ["4%", "LIGHT OFF THE FRONT"], ["1959", "A MAGNET FLIPS IT"]]}
+    ar: {shot: 4.3, still: 4.8,       # the same mirror, about 0.8 s later in Arabic (tags strong / weak on screen 4.0-5.5 s)
+         world: "طريق الليل", boss: "الوهج", sub: "زجاج مائل", unlocked: "زجاج أرفع من جهة",
+         stamp: "صورتين", chips: [["2", "صورتين في مراية"], ["4%", "ضوء من الواجهة"], ["1959", "مغناطيس يقلبها"]]}
+  - kit: bikechain
+    music: arctic
+    color: "#FF8F6B"
+    shot: 3.2                         # the chain on its sprocket with the big 98% (on screen 2.5-4.5 s in both languages)
+    still: 3.7
+    en: {world: "THE BIKE LANE", boss: "THE SCRAPE", sub: "TINY ROLLERS  ·  NO SCRAPING", unlocked: "TINY ROLLERS",
+         stamp: "98%", chips: [["98%", "OF YOUR LEG POWER"], ["13", "GEARS: THINNER CHAIN"], ["20", "STEPS = 10 INCHES"]]}
+    ar: {world: "مسار الدراجة", boss: "الحك", sub: "بكرات صغيرة", unlocked: "بكرات صغيرة",
+         stamp: "98%", chips: [["98%", "من قوة رجولك"], ["13", "ترس والجنزير أرفع"], ["20", "خطوة = 10 إنشات"]]}
+  - kit: dashcam
+    music: ondol
+    color: "#6FE0C0"
+    en: {shot: 5.3, still: 5.8,       # the SD card with its big 4 HOURS (the "4" lands at 5.0 s in English)
+         world: "THE PARKING LOT", boss: "THE FULL CARD", sub: "SHORT CLIPS  ·  RECORD OVER", unlocked: "SHORT CLIPS",
+         stamp: "4 HOURS", chips: [["4", "HOURS ON THE CARD"], ["1", "CRASH CLIP LOCKED"], ["2013", "METEOR OVER RUSSIA"]]}
+    ar: {shot: 7.3, still: 7.8,       # the same card, about 2 s later in Arabic (the "4" lands at 7.0 s)
+         world: "موقف السيارات", boss: "الكرت المليان", sub: "مقاطع قصيرة", unlocked: "مقاطع قصيرة",
+         stamp: "4 ساعات", chips: [["4", "ساعات على الكرت"], ["1", "مقطع يتقفل بالحادث"], ["2013", "نيزك فوق روسيا"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE ROAD"
+  ribbon: "YOU VS THE ROAD"
+  ribbon_icon: road
+  ribbon_crossed: false
+  no_icons: [gear, mirror, chain]
+  result_label: "TIMES YOU TOOK A WRONG TURN"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: road, stat: wrong}
+  emph: [GEARS, MIRROR, CHAIN, FOUR, SMALL, ROAD, CONGRATS, SURVIVED, CORNER, WHEELS, FASTER, TURN, ENGINE, NIGHT, BRIGHT,
+         DIM, TAB, BIKE, LANE, SCRAPING, METAL, POWER, PARKING, DASH, CAM, CARD, HOURS, DRIVE, WRONG, VIDEO, SPIN, GLARE,
+         SCRAPE, FULL, WEDGE, GLASS, ROLLERS, RECORDS, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد الطريق"
+  ribbon: "أنت ضد الطريق"
+  ribbon_icon: road
+  ribbon_crossed: false
+  no_icons: [gear, mirror, chain]
+  result_label: "كم لفّة غلط أخذت؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "الطريق", stat: "غلط"}
+  emph: ["تروس", "مراية", "جنزير", "أربعة", "الطريق", "ومبروك", "نجوت", "المنعطف", "عجلة", "أسرع", "المحرك", "طريق", "الليل",
+         "قوية", "ضعيفة", "الزر", "مسار", "الدراجة", "حك", "المعدن", "القوة", "الجنزير", "موقف", "السيارات", "كاميرا", "الكرت",
+         "ساعات", "لفّة", "غلط", "الدوران", "والوهج", "والحك", "المليان", "زجاج", "بكرات", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
