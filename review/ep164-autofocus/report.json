@@ -1,0 +1,230 @@
+{
+ "slug": "ep164-autofocus",
+ "kit": "autofocus",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your camera has no idea how far away your cat is.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "It sees only a flat picture. So how does it know where to focus?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Early cameras sent out a sound and timed the echo, like a bat.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But glass bounces sound back, so through a window it focused on the glass.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So cameras read the picture. Sharp edges have dark next to light, so the lens moves until that gap is biggest.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a blur does not say which way to go, so the lens hunts back and forth.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So cameras compared two views from opposite sides of the lens. If they match, it is sharp. If not, the gap says which way, and how far.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But that needed a box of mirrors, and one tiny error missed the cat.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So some cameras split each dot of the sensor in two, and the halves compare views by themselves.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a Faraday cage.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "It compares two views from opposite sides of the lens, and the gap says which way to move.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The first mass-produced autofocus camera came out in 1977. Today some can focus anywhere in the picture.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built autofocus yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And somehow it still focuses on the wall behind your cat.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.43,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "0/213",
+   "mix_lines_off": [],
+   "size_mb": 11.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "كاميرتك ما تعرف كم تبعد عنها قطتك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "هي تشوف صورة مسطحة بدون مسافة. طيب، كيف تعرف وين تركّز؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالكاميرات القديمة ترسل صوت وتحسب وقت رجوعه، مثل الخفاش.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الزجاج يرجّع الصوت، عشان كذا من ورا الشباك تركّز على الزجاج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فصارت تقرأ الصورة. الحافة الواضحة غامق جنب فاتح، فتحرّك العدسة لين يكبر الفرق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الصورة الضبابية ما تقول لأي جهة، عشان كذا العدسة تروح وترجع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فصارت تقارن منظرين من جهتين. لو تطابقوا، الصورة واضحة، ولو لا، الفرق يقول لأي جهة تتحرك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس هذا يحتاج صندوق مرايا، وخطأ صغير يضيّع القطة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فبعض الكاميرات قسمت كل نقطة في الحساس لنصين يقارنون بنفسهم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني قفص فاراداي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "تقارن منظرين من جهتين، والفرق يقول لأي جهة تتحرك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أول كاميرا بتركيز تلقائي انباعت بكميات كبيرة سنة ألف وتسعمية وسبعة وسبعين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت التركيز التلقائي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ولسا يركّز على الجدار اللي ورا قطتك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.0,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.0,
+   "cover": true
+  }
+ }
+}

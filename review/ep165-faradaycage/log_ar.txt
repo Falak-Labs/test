@@ -1,0 +1,7 @@
+faradaycage_ar_sa: 78.07s, 2342 frames
+cover out/faradaycage_ar_sa/cover.png: ['قفص', 'فاراداي'] (frame 0 of the video)
+video done in 350s
+audio done
+final out/faradaycage_ar_sa/faradaycage_ar_sa_final.mp4
+QA  duration 78.07s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2342
+QA sheet out/faradaycage_ar_sa/qa_sheet.png

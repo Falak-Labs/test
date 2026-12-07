@@ -1,0 +1,232 @@
+{
+ "slug": "ep165-faradaycage",
+ "kit": "faradaycage",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your microwave door is full of holes but the waves stay in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Those waves heat your food, so they must stay in. How can holes hold them?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the oven is a closed metal box. Waves push on its charges, and the charges push back. That is a Faraday cage.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a solid door is blind. You could not see your food.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the door gets tiny holes. Waves are too long to fit through them, but light is small enough.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Now picture a car in a storm. Lightning wants the ground, and you are in the way.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "But the car's metal body is a cage. The lightning runs around you and through the tires.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a cage works both ways. In a metal elevator, your phone loses its signal.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Sometimes that is the goal. A hospital builds its MRI scan room as a cage.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the green wave.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The holes are tiny next to the waves, so the waves cannot pass. Light is smaller still, so it can.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The waves are about 120 times longer than the holes. Light is about 2,000 times smaller.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a Faraday cage yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And holding your phone up to the ceiling will not help.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.23,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/212",
+   "mix_lines_off": [
+    "L 4 1 diff  | But a solid door is blondened. You could not see your food."
+   ],
+   "size_mb": 12.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "باب الميكروويف كله ثقوب ويحبس الموجات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الموجات تسخّن أكلك، فلازم تبقى جوّا. كيف الثقوب تحبسها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالفرن صندوق معدن مقفول. الموجات تدفع شحناته، والشحنات ترجّعها. هذا قفص فاراداي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس باب معدن كامل أعمى، عشان كذا ما تشوف أكلك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فنحط ثقوب صغيرة في الباب. الموجات أطول منها فما تمر، والضوء أصغر فيمر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "تخيّل سيارة وقت عاصفة. البرق ينزل للأرض، وإنت في طريقه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "لكن جسم السيارة المعدني قفص، فالبرق يمشي حواليك وينزل من الكفرات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس القفص يشتغل بالاتجاهين. في مصعد معدني، جوالك يفقد الشبكة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "ومرات هذا المطلوب. غرفة الرنين المغناطيسي في المستشفى قفص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني إشارات المرور اللي تخضرّ ورا بعض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الثقوب أصغر من الموجات فما تمر، والضوء أصغر فيمر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الموجات أطول من الثقوب بمية وعشرين مرة، والضوء أصغر بألفين مرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت قفص فاراداي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ورفع جوالك للسقف ما راح يفيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.07,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.7,
+   "cover": true
+  }
+ }
+}
