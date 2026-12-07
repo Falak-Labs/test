@@ -1,0 +1,7 @@
+sonar_ar_sa: 75.52s, 2266 frames
+cover out/sonar_ar_sa/cover.png: ['سونار'] (frame 0 of the video)
+video done in 251s
+audio done
+final out/sonar_ar_sa/sonar_ar_sa_final.mp4
+QA  duration 75.53s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2266
+QA sheet out/sonar_ar_sa/qa_sheet.png
