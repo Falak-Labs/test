@@ -5542,3 +5542,85 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   minutes) and extract only the *int8* and *tokens* files into /home/claude/tts/asr/sherpa-onnx-whisper-small/; (7) `git pull --rebase` of
   the shared repository can take minutes: run it in the background with a timeout and a log (this run's three pulls took under a minute
   each); (8) `show/stock.py` does not look at post dates (see the show-run line above), so a show run must check the posts/ dates itself.
+
+## Dec 7 2026 (show run, 13:17 PT): Survival Mode 17 "You vs the Road" (sm17) for Tue Dec 8; the seventh show episode made only of STYLE v4 builds
+- TODAY Mon Dec 7 PT, TOMORROW Tue Dec 8 PT. Run 13:17-14:30 PT; hand-off done at 14:15 PT (main fd5f129e for the shorts, posts and
+  texts; `show` branch replaced by handoff.py).
+- Step 0. A Tools status run (state commit dc2f6c8d, 13:29 PT = 21:29Z) refreshed state/*.json; state/buffer-quota.json is unchanged:
+  English 2, Arabic 0 (seen Dec 1 21:39Z), resets about Dec 10 (06:33Z / 08:15Z); no Buffer request was spent. `yt_desk.py check` (read
+  again at 14:15 PT): nothing overdue. The ledger shows the main chat uploaded sm16 on Dec 6 at 17:33 PT (English) and 18:15 PT
+  (Arabic) (ids in the project doc). The only failed show targets are still the Arabic TikTok posts of sm03 and sm04 ("potential
+  spam"): not requeued, Arabic has 0 requests. posts/sm11.yml to sm16.yml still hold all six targets. list_triggers (enabled): the main
+  chat's afternoon round is set for 00:45Z Dec 8 (16:45 PT today) and its evening round for 05:30Z (21:30 PT).
+- Pick: differential (158), nightmirror (152), bikechain (151), dashcam (149): four STYLE v4 builds, Miles in English and Mansour in
+  Arabic, one calm voice through each cut. Idea: FOUR SMALL THINGS ON THE ROAD, "No gears. No mirror. No chain." (بدون تروس. بدون
+  مراية. بدون جنزير.). Order = the corner, the night road, the bike lane, the parking lot. Worlds THE CORNER / THE NIGHT ROAD / THE
+  BIKE LANE / THE PARKING LOT (المنعطف / طريق الليل / مسار الدراجة / موقف السيارات); bosses THE SPIN / THE GLARE / THE SCRAPE / THE
+  FULL CARD (الدوران / الوهج / الحك / الكرت المليان); cold-open stamps A TURN / TWO PICTURES / LEG POWER / SMALL CARD (لفّة / صورتين /
+  قوة رجولك / كرت صغير); joke row `TIMES YOU TOOK A WRONG TURN 0` (كم لفّة غلط أخذت؟); line 8 "Four levels, and you never took a wrong
+  turn. The dash cam has it all on video. ..." The three "No ..." lines name the first three levels; the dash cam that records over
+  itself is the surprise of the final level. Chips only from the builds' scripts (2 m, 50/50, 1; 2, 4%, 1959; 98%, 13, 20; 4, 1,
+  2013). The ribbon carries a road (`ribbon_icon: road`, not crossed out). THREE NEW ICONS in kit/show/layout.py, `icon_mirror`,
+  `icon_chain` and `icon_road`, registered in ICON; looked at at cold-open size on a test sheet first (the first mirror, with an
+  antenna stem and two eye-like headlights, read as a robot head and was redrawn: a mirror under a windshield arc with a road in it
+  and far headlights, then more contrast). In the finished cold opens (4 fps strips) the gear, the mirror and the chain read clearly;
+  the mirror is the least obvious at 200 px and "NO MIRROR" under it carries it. Rule for "free": differential posts Mon Dec 7 16:00
+  PT, the day BEFORE the show goes public (the show's first piece is Tue Dec 8 09:00 PT), the same way sm14 used cabinlights (140,
+  posting the evening before); nightmirror, bikechain and dashcam posted on Dec 6.
+- Spec lessons (also in kit/show/README.md): an Arabic stamp must be words only (a digit inside it, "4 ساعات", is drawn on the wrong
+  side of the word), so the stamps are كرت صغير / قوة رجولك and the English L3/L4 stamps were changed to LEG POWER / SMALL CARD so they
+  do not repeat the numbers on screen; the Arabic boss is "الكرت المليان" (dialect) because "الممتلي" ends in a deep-tail letter and
+  would meet the sub line; the four Arabic boss cards were zoomed 4x and clear their sub lines. Arabic line 8 was cut from 15 to 14
+  words (check_plain max 14).
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 841 characters / 163 words, AR 696 characters / 118 words. check_plain OK. Whisper
+  small (sherpa-onnx, model fetched this run from the k2-fsa release into /home/claude/tts/asr; the download was cut once at 145 MB
+  and finished with `curl -C -`): EN only digit differences; AR weak lines none (the dialect spellings Whisper writes differently,
+  "موقث" and "الجديم", score 2%). No retakes. Cost 1,537 voice characters (EN 841 + AR 696; closing lines reused), one voice run
+  (commit bf1df15b, 21:47Z). ElevenLabs balance read before the job: 59.9% of 613,234 used; read again at 14:17 PT: 374,200 (61.0%);
+  the account is shared, so the difference is more than this episode's; the period resets Dec 22. The first `fetch prep thumb` run,
+  made before the voices existed, stopped at the plan with FileNotFoundError for series/voice/sm17.json, as the README says.
+- Shots (flash + thumbnail), each language with its own time where the builds differ: differential 2.4 / still 2.9 (the blue car
+  turning, from above); nightmirror EN 3.4 / 3.9, AR 4.3 / 4.8 (the mirror with the bright and dim headlights; the Arabic build is
+  about 0.8 s later); bikechain 3.2 / 3.7 (the chain on its sprocket with the big 98%); dashcam EN 5.3 / 5.8, AR 7.3 / 7.8 (the SD
+  card with its big 4 HOURS; the Arabic build is about 2 s later).
+- Cuts (QA): English full 5:11.8 (-14.0 LUFS, true peak -2.0 dBFS; 87.7 MB from the mux, 80.5 MB after the copy re-encode at crf 22;
+  chapters 0:00 0:11 1:22 2:31 3:40 4:49), short 1:32.7 (-14.0, -2.1; 28.6 MB from the mux, 28.2 MB at crf 21); Arabic full 5:24.3
+  (-14.0, -2.1; 87.0 MB from the mux, 79.7 MB at crf 22; chapters 0:00 0:13 1:27 2:39 3:49 4:59), short 1:38.4 (-14.0, -1.9; 28.9 MB,
+  28.6 MB). The cuts are longer than the earlier ones (the Arabic full is the longest so far) because each level runs 69-73 s;
+  accepted. Looked at: the four stills sheets before the long renders, then frames pulled from the FINAL files: contact sheets every
+  4 s from both full cuts (three pages each, 250 px tiles), every 3 s from both shorts, both cold opens at 4 fps, the three boss flashes
+  of both shorts at 5 fps, the four level-clear panels of each language at full size (the frame 2 s into the beat, so all three chips
+  are in), the last frame of both full cuts and both thumbnails: words readable, nothing cut off, the right boss on each level, Arabic
+  right to left (including "خطوة = 10 إنشات", read from the right), the YouTube card on both shorts, the subscribe pill on the last
+  frame. Things that look odd on a sheet and are not defects: a sampled frame that lands on a stamp's slide-in, a cross-fade or a clear
+  panel whose chips are still popping in; frame 0 of every cut is the cover (title card) followed by two dark frames. No blemish
+  found. Render on 2 CPUs, the four cuts overlapping (13:55-14:12 PT): frames of the full cuts 743 s (EN) and 761 s (AR), shorts 340 s
+  (EN) and 361 s (AR). "Broken pipe / Error muxing a packet" at the end of the full renders is harmless.
+- Fact check before the hand-off: every number and fact in the chips, the YouTube texts and the posts texts was found in the four
+  builds' own scripts (series/<kit>_lines.txt and _lines_ar_sa.txt). "4% LIGHT OFF THE FRONT" is the nightmirror script's "the glass front
+  reflects only about 4 percent of light"; "1959" its magnet; "13 GEARS: THINNER CHAIN" and "20 STEPS = 10 INCHES" the bikechain
+  script's thirteen gears and twenty steps; "2013 METEOR OVER RUSSIA" the dashcam script's last fact.
+- Hand-off: media/sm17-en.mp4 + media/sm17-ar.mp4, posts/sm17.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm17.yml (date 2026-12-08), on main with [skip ci] (no posting run,
+  no Buffer request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short
+  12:15 on Tue Dec 8 (again "push negotiation failed; proceeding anyway", then pushed, with GitHub's size warning for the two full
+  cuts). sheet.json answers 200, and so do both full cuts, both thumbnails and both shorts, with the exact sizes (79,694,990 /
+  80,487,842 / 142,993 / 146,563 / 28,617,416 / 28,227,560 bytes: Arabic full, English full, Arabic thumbnail, English thumbnail, Arabic
+  short, English short). The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's easy dialect; the Arabic TikTok
+  text has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm17's TikTok +
+  Instagram shorts stay on hold in posts/sm17.yml (its header says so), like sm11's to sm16's; a release now would only spend the last
+  2 requests. The owner's call: upgrade Buffer's API, or post media/sm11-*.mp4 to media/sm17-*.mp4 by hand (captions in posts/), or
+  wait for the reset. YouTube is not affected. The next show run expects the same for sm18.
+- Stock after sm17 (stock.py): the Mansour group lists 36 builds, 35 without hagiasophia. Free at the next run (Tue Dec 8, 13:17 PT),
+  by the rule above (a build may join if it posts before the show goes public): taipei, petronas, chairlift, resurfacer, eastgate,
+  bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all posted), offside (121), popcorn (123), blackbox
+  (124), dubaifountain (134), fanswitch (139), hearingaid, highlighter (145, 146), tapexray (148), polarized (153), freezerburn,
+  plasmaball, soapbubble (154-156), studfinder (157, posts today 13:30 PT), aerogel (159, today 18:30 PT), rustspray, cottoncandy,
+  spamfilter (160-162, Tue Dec 8 06:00, 08:30, 11:00 PT) and webcam, autofocus, faradaycage (163-165, Tue Dec 8 13:30, 16:00, 18:30
+  PT): 32. NOT free: greenwave, sonar, stiletto (166-168 post Wed Dec 9, the day sm18 posts). Ideas still stand: the wind (taipei,
+  petronas, eastgate, bahrainwtc), crossings (harbourbridge, akashi, chairlift), the factory (sodacan, floatglass, towercrane + one);
+  the newer free builds (polarized, tapexray, hearingaid, highlighter, freezerburn, plasmaball, soapbubble, studfinder, aerogel) can
+  make another idea once their scripts are read.
+- Project doc claude/build-it-4-minute-show.md updated (status row 17, row 16's YouTube links from the ledger, the episode 17 format
+  bullet, its shots, icons and voice cost, stock counts).

@@ -103,6 +103,9 @@ where the machine is small on a dark wall, or the level card turns pale. A pale 
 Arabic level card: a boss name that ends in a letter with a deep tail (ج ح ع ي) runs into the sub line under it, so
 keep that sub shorter than the name (sm06: "الموج" over "كله بحر"); look at the four cards before the long render.
 Dots under the name do the same (sm07: the ي of "الغسيل" and the ب of "الغبار" met a long sub and a shadda in it).
+An Arabic stamp must be WORDS ONLY: a digit inside it is drawn on the wrong side of the word (sm17's first try "4 ساعات";
+now "كرت صغير"). Numbers stand alone in the chips. A boss name in the dialect ("الكرت المليان") beats the formal one
+("الممتلي") that ends in a deep tail; the four Arabic boss cards were zoomed 4x before the long render.
 A deep tail in the MIDDLE of a two-word name counts too (sm09: the ح of "المفتاح الخطأ" came down into "باب واحد · وآلاف
 المفاتيح"; the sub is now "آلاف المفاتيح", which ends before the tail).
 The builds draw their pictures in the upper two thirds of the frame, so a subject that sits mid-frame hides behind the
