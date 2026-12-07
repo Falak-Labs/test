@@ -249,7 +249,7 @@ class Autofocus(Mix, EpisodeV2):
                          "tag1": "IT STILL FOCUSES", "tag2": "ON THE WALL BEHIND YOUR CAT", "one": "ONE POINT", "many": "ANYWHERE",
                          "lensk": "LENS", "flatl": "FLAT"}},
             "ar_sa": {"follow": ("تابعنا", "الجاي: قفص فاراداي"),
-                      "stat": [("1977", "أول كاميرا بتركيز تلقائي بكميات كبيرة"), ("أي مكان", "اليوم بعضها يركّز في أي مكان بالصورة")],
+                      "stat": [("1977", "أول كاميرا بتركيز تلقائي بكميات كبيرة")],          # the Arabic line 12 says only the year: one card
                       "L": {"name": "التركيز التلقائي", "spot": "كاميرتك ما تعرف", "never": "كم تبعد عنها قطتك",
                             "flatc": "ما تشوف إلا صورة مسطحة", "howc": "كيف تعرف وين تركّز؟",
                             "soundc": "الكاميرات القديمة ترسل صوت", "echoc": "وتحسب وقت رجوعه", "batc": "مثل الخفاش",
@@ -315,7 +315,7 @@ class Autofocus(Mix, EpisodeV2):
         self.spans = [(T["how"], T["fix1end"]), (T["window"], T["fix2end"]), (T["hunts"], T["fix3end"]), (T["missed"], T["fix4end"])]
         self.shakes = [(T["how"] - 0.1, 0.3, 5), (T["bat"], 0.3, 4), (T["glass2"] - 0.1, 0.3, 5), (T["gap2"], 0.3, 4),
                        (T["hunts"] - 0.1, 0.3, 5), (T["far3"], 0.3, 4), (T["missed"] - 0.1, 0.3, 5), (T["compare"], 0.3, 4),
-                       (T["way5"], 0.3, 4), (T["s1"], 0.25, 4), (T["s2"], 0.25, 4), (T["wall"], 0.3, 5), (s("closer") + 0.2, 0.35, 6)]
+                       (T["way5"], 0.3, 4), (T["s1"], 0.25, 4)] + ([] if self.rtl else [(T["s2"], 0.25, 4)]) + [(T["wall"], 0.3, 5), (s("closer") + 0.2, 0.35, 6)]
 
     # ------------------------------------------------------------------ set: view (hook, break1, cta, closer)
     def draw_view(self, c, t):
@@ -793,10 +793,11 @@ class Autofocus(Mix, EpisodeV2):
         photo(c, 540, 900, 800, 540, min(1.0, k * 1.5), cat_s=0.9, t=t)
         k1 = e_back(prog(t, s("stat") + 0.3, s("stat") + 0.8))
         bracket(c, 590, 760, 170, 150, GOLD, a=clamp(k1 * 1.5), k=k1)           # 1977: one focus point
-        ao = clamp(k1) * (1 - prog(t, T["anywhere"] - 0.3, T["anywhere"]))
-        c.drawRRect(rr(590 - 125, 690 - 30, 250, 52, 26), P("#0B1220", 0.82 * ao))
-        self.say(c, "one", 590, 690, 32, GOLD, a=ao)
-        ka = prog(t, T["anywhere"] - 0.2, T["anywhere"] + 1.4)                  # today: points everywhere
+        many = not self.rtl                                                      # the Arabic line says only the year: no "anywhere" part
+        ao = clamp(k1) * (1 - (prog(t, T["anywhere"] - 0.3, T["anywhere"]) if many else 0.0))
+        c.drawRRect(rr(812 - 110, 775 - 30, 220, 52, 26), P("#0B1220", 0.82 * ao))        # a label to the right of the bracket
+        self.say(c, "one", 812, 775, 32, GOLD, a=ao)
+        ka = prog(t, T["anywhere"] - 0.2, T["anywhere"] + 1.4) if many else 0.0   # today: points everywhere
         if ka > 0.01:
             for j in range(6):
                 for i in range(9):
@@ -858,8 +859,9 @@ class Autofocus(Mix, EpisodeV2):
         ev += [(s("reveal") - 0.12, sfx.whoosh(0.45, True, 95), -6), (T["compares"], sfx.pop(96), -6), (T["two5"], sfx.pop(97), -6),
                (T["opposite5"], sfx.pop(98), -6), (T["gap5"], sfx.pop(99), -6), (T["way5"], sfx.whoosh(0.6, False, 100), -10),
                (T["way5"] + 1.0, sfx.ding(), -8)]
-        ev += [(s("stat") - 0.12, sfx.whoosh(0.45, False, 103), -6), (T["s1"], sfx.pop(198), -3), (T["s2"], sfx.pop(199), -3)]
-        ev += [(T["anywhere"] + 0.08 * i, sfx.tick(), -16) for i in range(12)]
+        ev += [(s("stat") - 0.12, sfx.whoosh(0.45, False, 103), -6), (T["s1"], sfx.pop(198), -3)]
+        if not self.rtl:
+            ev += [(T["s2"], sfx.pop(199), -3)] + [(T["anywhere"] + 0.08 * i, sfx.tick(), -16) for i in range(12)]
         ev += [(T["cong2"], sfx.pop(101), -2), (T["cong2"], sfx.sparkle(1.4, 18, 102), -4), (e("closer") - 0.4, sfx.chime(), -6)]
         ev += [(s("tag") - 0.2, sfx.whoosh(0.45, False, 104), -6), (T["still"], sfx.pop(105), -6), (T["wall"], sfx.click(106), -4),
                (T["wall"] + 0.05, sfx.sparkle(0.9, 12, 107), -9), (T["cat7"], sfx.womp(), -10), (T["cat7"] + 0.3, sfx.ding(), -8)]
