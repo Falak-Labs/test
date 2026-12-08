@@ -1,0 +1,43 @@
+episode: sm18                     # Survival Mode 18: You vs the Noise (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-09
+video:
+  en: media/sm18-en.mp4
+  ar: media/sm18-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm18 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, and a posting run needs about 2 to open the account plus 1 per target: the
+# English TikTok + Instagram posts of sm11 to sm18 cannot be queued before Dec 10 either, unless the owner upgrades
+# Buffer or posts media/sm18-en.mp4 and media/sm18-ar.mp4 by hand. Read state/buffer-quota.json before a release.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-09T20:15:00Z"      # 12:15 PT Wed Dec 9; the full video goes public on YouTube at 10:00 PT
+  title: "Why Your Microwave Door Has Holes 🔇 Survival Mode: You vs the Noise"
+  text: |
+    No waves. No glare. No whistle. 🔇
+    Level 1: The kitchen. A microwave door is full of holes, so how do its waves stay in? The oven is a closed metal box, and the tiny holes are too small for the waves to pass, but light is small enough to get through.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the waves, the glare, the whistle or the junk? 👇
+  tags:
+    tiktok: "#survival #engineering #science #howitworks #learnontiktok"
+    instagram: "#survival #engineering #science #howitworks #technology"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-09T18:30:00Z"      # 10:30 PT Wed Dec 9 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "ليش باب الميكروويف كله ثقوب 🔇 طور البقاء: أنت ضد الإزعاج"
+  text:
+    default: |
+      بدون موجات. بدون لمعة. بدون صفير. 🔇
+      المرحلة الأولى: المطبخ. باب الميكروويف كله ثقوب ويحبس الموجات، طيب كيف؟ الفرن صندوق معدن مقفول، والثقوب أصغر من الموجات فما تمر، والضوء أصغر فيمر.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يغلبك أول: الموجات، ولا اللمعة، ولا الصفير، ولا المزعج؟ 👇
+    tiktok: |
+      بدون موجات. بدون لمعة. بدون صفير. 🔇
+      المرحلة الأولى: المطبخ. باب الميكروويف كله ثقوب ويحبس الموجات، طيب كيف؟ الفرن صندوق معدن مقفول، والثقوب أصغر من الموجات فما تمر، والضوء أصغر فيمر.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يغلبك أول: الموجات، ولا اللمعة، ولا الصفير، ولا المزعج؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #علوم #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #علوم #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"
