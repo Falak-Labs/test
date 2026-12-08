@@ -1,0 +1,1168 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 66.044,
+ "words": 209,
+ "words_per_sec": 3.16,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.051,
+   "text": "Some range hoods blow the air right back into your kitchen.",
+   "words": [
+    {
+     "w": "Some",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "range",
+     "start": 0.32,
+     "end": 0.56
+    },
+    {
+     "w": "hoods",
+     "start": 0.68,
+     "end": 0.88
+    },
+    {
+     "w": "blow",
+     "start": 0.96,
+     "end": 1.12
+    },
+    {
+     "w": "the",
+     "start": 1.2,
+     "end": 1.28
+    },
+    {
+     "w": "air",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "w": "right",
+     "start": 1.68,
+     "end": 1.92
+    },
+    {
+     "w": "back",
+     "start": 2.04,
+     "end": 2.16
+    },
+    {
+     "w": "into",
+     "start": 2.24,
+     "end": 2.32
+    },
+    {
+     "w": "your",
+     "start": 2.4,
+     "end": 2.48
+    },
+    {
+     "w": "kitchen.",
+     "start": 2.56,
+     "end": 3.2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.401,
+   "end": 7.681,
+   "text": "Cooking fills the air with smoke and steam. So where does it go?",
+   "words": [
+    {
+     "w": "Cooking",
+     "start": 3.401,
+     "end": 3.791
+    },
+    {
+     "w": "fills",
+     "start": 3.871,
+     "end": 4.111
+    },
+    {
+     "w": "the",
+     "start": 4.151,
+     "end": 4.191
+    },
+    {
+     "w": "air",
+     "start": 4.271,
+     "end": 4.431
+    },
+    {
+     "w": "with",
+     "start": 4.511,
+     "end": 4.591
+    },
+    {
+     "w": "smoke",
+     "start": 4.751,
+     "end": 5.151
+    },
+    {
+     "w": "and",
+     "start": 5.231,
+     "end": 5.311
+    },
+    {
+     "w": "steam.",
+     "start": 5.391,
+     "end": 5.951
+    },
+    {
+     "w": "So",
+     "start": 6.241,
+     "end": 6.481
+    },
+    {
+     "w": "where",
+     "start": 6.721,
+     "end": 6.801
+    },
+    {
+     "w": "does",
+     "start": 6.881,
+     "end": 6.961
+    },
+    {
+     "w": "it",
+     "start": 7.041,
+     "end": 7.121
+    },
+    {
+     "w": "go?",
+     "start": 7.281,
+     "end": 7.761
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.031,
+   "end": 12.892,
+   "text": "So a hood sits over the stove, and a fan pulls the rising air up into it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.031,
+     "end": 8.257
+    },
+    {
+     "w": "a",
+     "start": 8.417,
+     "end": 8.497
+    },
+    {
+     "w": "hood",
+     "start": 8.577,
+     "end": 8.817
+    },
+    {
+     "w": "sits",
+     "start": 8.897,
+     "end": 9.137
+    },
+    {
+     "w": "over",
+     "start": 9.217,
+     "end": 9.457
+    },
+    {
+     "w": "the",
+     "start": 9.497,
+     "end": 9.537
+    },
+    {
+     "w": "stove,",
+     "start": 9.617,
+     "end": 10.177
+    },
+    {
+     "w": "and",
+     "start": 10.257,
+     "end": 10.337
+    },
+    {
+     "w": "a",
+     "start": 10.39,
+     "end": 10.444
+    },
+    {
+     "w": "fan",
+     "start": 10.497,
+     "end": 10.817
+    },
+    {
+     "w": "pulls",
+     "start": 10.977,
+     "end": 11.217
+    },
+    {
+     "w": "the",
+     "start": 11.257,
+     "end": 11.297
+    },
+    {
+     "w": "rising",
+     "start": 11.377,
+     "end": 11.697
+    },
+    {
+     "w": "air",
+     "start": 11.857,
+     "end": 12.097
+    },
+    {
+     "w": "up",
+     "start": 12.217,
+     "end": 12.337
+    },
+    {
+     "w": "into",
+     "start": 12.417,
+     "end": 12.657
+    },
+    {
+     "w": "it.",
+     "start": 12.737,
+     "end": 13.057
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.242,
+   "end": 17.665,
+   "text": "But grease rides along with the air, and it would clog the fan and the pipes.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.242,
+     "end": 13.391
+    },
+    {
+     "w": "grease",
+     "start": 13.471,
+     "end": 13.791
+    },
+    {
+     "w": "rides",
+     "start": 13.871,
+     "end": 14.111
+    },
+    {
+     "w": "along",
+     "start": 14.271,
+     "end": 14.431
+    },
+    {
+     "w": "with",
+     "start": 14.511,
+     "end": 14.591
+    },
+    {
+     "w": "the",
+     "start": 14.631,
+     "end": 14.671
+    },
+    {
+     "w": "air,",
+     "start": 14.751,
+     "end": 15.311
+    },
+    {
+     "w": "and",
+     "start": 15.431,
+     "end": 15.551
+    },
+    {
+     "w": "it",
+     "start": 15.591,
+     "end": 15.631
+    },
+    {
+     "w": "would",
+     "start": 15.711,
+     "end": 15.791
+    },
+    {
+     "w": "clog",
+     "start": 15.871,
+     "end": 16.111
+    },
+    {
+     "w": "the",
+     "start": 16.191,
+     "end": 16.271
+    },
+    {
+     "w": "fan",
+     "start": 16.351,
+     "end": 16.671
+    },
+    {
+     "w": "and",
+     "start": 16.751,
+     "end": 16.911
+    },
+    {
+     "w": "the",
+     "start": 16.951,
+     "end": 16.991
+    },
+    {
+     "w": "pipes.",
+     "start": 17.071,
+     "end": 17.791
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.015,
+   "end": 22.951,
+   "text": "So a metal mesh filter sits in the way and catches the grease. You wash it often.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.015,
+     "end": 18.245
+    },
+    {
+     "w": "a",
+     "start": 18.405,
+     "end": 18.485
+    },
+    {
+     "w": "metal",
+     "start": 18.565,
+     "end": 18.725
+    },
+    {
+     "w": "mesh",
+     "start": 18.885,
+     "end": 19.045
+    },
+    {
+     "w": "filter",
+     "start": 19.125,
+     "end": 19.525
+    },
+    {
+     "w": "sits",
+     "start": 19.605,
+     "end": 19.845
+    },
+    {
+     "w": "in",
+     "start": 19.885,
+     "end": 19.925
+    },
+    {
+     "w": "the",
+     "start": 20.005,
+     "end": 20.045
+    },
+    {
+     "w": "way",
+     "start": 20.085,
+     "end": 20.405
+    },
+    {
+     "w": "and",
+     "start": 20.485,
+     "end": 20.645
+    },
+    {
+     "w": "catches",
+     "start": 20.765,
+     "end": 21.045
+    },
+    {
+     "w": "the",
+     "start": 21.085,
+     "end": 21.125
+    },
+    {
+     "w": "grease.",
+     "start": 21.205,
+     "end": 21.685
+    },
+    {
+     "w": "You",
+     "start": 21.955,
+     "end": 22.035
+    },
+    {
+     "w": "wash",
+     "start": 22.155,
+     "end": 22.275
+    },
+    {
+     "w": "it",
+     "start": 22.355,
+     "end": 22.395
+    },
+    {
+     "w": "often.",
+     "start": 22.435,
+     "end": 23.155
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.301,
+   "end": 25.862,
+   "text": "But the air that gets through is still dirty.",
+   "words": [
+    {
+     "w": "But",
+     "start": 23.301,
+     "end": 23.426
+    },
+    {
+     "w": "the",
+     "start": 23.466,
+     "end": 23.506
+    },
+    {
+     "w": "air",
+     "start": 23.586,
+     "end": 23.746
+    },
+    {
+     "w": "that",
+     "start": 23.826,
+     "end": 23.906
+    },
+    {
+     "w": "gets",
+     "start": 23.986,
+     "end": 24.146
+    },
+    {
+     "w": "through",
+     "start": 24.226,
+     "end": 24.706
+    },
+    {
+     "w": "is",
+     "start": 24.786,
+     "end": 24.946
+    },
+    {
+     "w": "still",
+     "start": 25.106,
+     "end": 25.266
+    },
+    {
+     "w": "dirty.",
+     "start": 25.346,
+     "end": 26.066
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.212,
+   "end": 31.143,
+   "text": "So a duct, which is a pipe, carries it up through the ceiling and out of the house.",
+   "words": [
+    {
+     "w": "So",
+     "start": 26.212,
+     "end": 26.452
+    },
+    {
+     "w": "a",
+     "start": 26.612,
+     "end": 26.692
+    },
+    {
+     "w": "duct,",
+     "start": 26.772,
+     "end": 27.412
+    },
+    {
+     "w": "which",
+     "start": 27.492,
+     "end": 27.572
+    },
+    {
+     "w": "is",
+     "start": 27.612,
+     "end": 27.652
+    },
+    {
+     "w": "a",
+     "start": 27.732,
+     "end": 27.772
+    },
+    {
+     "w": "pipe,",
+     "start": 27.812,
+     "end": 28.362
+    },
+    {
+     "w": "carries",
+     "start": 28.442,
+     "end": 28.682
+    },
+    {
+     "w": "it",
+     "start": 28.762,
+     "end": 28.842
+    },
+    {
+     "w": "up",
+     "start": 28.922,
+     "end": 29.082
+    },
+    {
+     "w": "through",
+     "start": 29.162,
+     "end": 29.322
+    },
+    {
+     "w": "the",
+     "start": 29.362,
+     "end": 29.402
+    },
+    {
+     "w": "ceiling",
+     "start": 29.482,
+     "end": 29.882
+    },
+    {
+     "w": "and",
+     "start": 29.962,
+     "end": 30.202
+    },
+    {
+     "w": "out",
+     "start": 30.282,
+     "end": 30.362
+    },
+    {
+     "w": "of",
+     "start": 30.442,
+     "end": 30.482
+    },
+    {
+     "w": "the",
+     "start": 30.522,
+     "end": 30.562
+    },
+    {
+     "w": "house.",
+     "start": 30.602,
+     "end": 31.322
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.493,
+   "end": 34.042,
+   "text": "But some kitchens have no way to run a duct.",
+   "words": [
+    {
+     "w": "But",
+     "start": 31.493,
+     "end": 31.633
+    },
+    {
+     "w": "some",
+     "start": 31.713,
+     "end": 31.873
+    },
+    {
+     "w": "kitchens",
+     "start": 31.953,
+     "end": 32.353
+    },
+    {
+     "w": "have",
+     "start": 32.433,
+     "end": 32.593
+    },
+    {
+     "w": "no",
+     "start": 32.673,
+     "end": 32.833
+    },
+    {
+     "w": "way",
+     "start": 32.913,
+     "end": 33.153
+    },
+    {
+     "w": "to",
+     "start": 33.233,
+     "end": 33.313
+    },
+    {
+     "w": "run",
+     "start": 33.393,
+     "end": 33.473
+    },
+    {
+     "w": "a",
+     "start": 33.513,
+     "end": 33.553
+    },
+    {
+     "w": "duct.",
+     "start": 33.753,
+     "end": 34.193
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 34.392,
+   "end": 41.805,
+   "text": "So a ductless hood pushes the air through a charcoal filter and sends it back. Charcoal cannot be washed, so you replace it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 34.392,
+     "end": 34.628
+    },
+    {
+     "w": "a",
+     "start": 34.868,
+     "end": 34.948
+    },
+    {
+     "w": "ductless",
+     "start": 35.028,
+     "end": 35.428
+    },
+    {
+     "w": "hood",
+     "start": 35.508,
+     "end": 35.748
+    },
+    {
+     "w": "pushes",
+     "start": 35.828,
+     "end": 36.228
+    },
+    {
+     "w": "the",
+     "start": 36.308,
+     "end": 36.388
+    },
+    {
+     "w": "air",
+     "start": 36.508,
+     "end": 36.628
+    },
+    {
+     "w": "through",
+     "start": 36.708,
+     "end": 36.788
+    },
+    {
+     "w": "a",
+     "start": 36.868,
+     "end": 36.948
+    },
+    {
+     "w": "charcoal",
+     "start": 37.028,
+     "end": 37.348
+    },
+    {
+     "w": "filter",
+     "start": 37.428,
+     "end": 37.908
+    },
+    {
+     "w": "and",
+     "start": 37.988,
+     "end": 38.068
+    },
+    {
+     "w": "sends",
+     "start": 38.148,
+     "end": 38.308
+    },
+    {
+     "w": "it",
+     "start": 38.388,
+     "end": 38.468
+    },
+    {
+     "w": "back.",
+     "start": 38.628,
+     "end": 39.048
+    },
+    {
+     "w": "Charcoal",
+     "start": 39.168,
+     "end": 39.528
+    },
+    {
+     "w": "cannot",
+     "start": 39.728,
+     "end": 39.928
+    },
+    {
+     "w": "be",
+     "start": 40.008,
+     "end": 40.088
+    },
+    {
+     "w": "washed,",
+     "start": 40.168,
+     "end": 40.728
+    },
+    {
+     "w": "so",
+     "start": 40.808,
+     "end": 41.048
+    },
+    {
+     "w": "you",
+     "start": 41.128,
+     "end": 41.168
+    },
+    {
+     "w": "replace",
+     "start": 41.208,
+     "end": 41.528
+    },
+    {
+     "w": "it.",
+     "start": 41.608,
+     "end": 42.008
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 42.155,
+   "end": 45.746,
+   "text": "Follow along, because next we are building a UPS.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 42.155,
+     "end": 42.418
+    },
+    {
+     "w": "along,",
+     "start": 42.658,
+     "end": 43.058
+    },
+    {
+     "w": "because",
+     "start": 43.218,
+     "end": 43.378
+    },
+    {
+     "w": "next",
+     "start": 43.458,
+     "end": 43.778
+    },
+    {
+     "w": "we",
+     "start": 43.938,
+     "end": 44.018
+    },
+    {
+     "w": "are",
+     "start": 44.098,
+     "end": 44.178
+    },
+    {
+     "w": "building",
+     "start": 44.378,
+     "end": 44.578
+    },
+    {
+     "w": "a",
+     "start": 44.658,
+     "end": 44.738
+    },
+    {
+     "w": "UPS.",
+     "start": 44.898,
+     "end": 45.858
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.096,
+   "end": 51.437,
+   "text": "The smoke goes out through the duct. But a ductless hood only cleans the air and sends it back.",
+   "words": [
+    {
+     "w": "The",
+     "start": 46.096,
+     "end": 46.213
+    },
+    {
+     "w": "smoke",
+     "start": 46.293,
+     "end": 46.533
+    },
+    {
+     "w": "goes",
+     "start": 46.613,
+     "end": 46.773
+    },
+    {
+     "w": "out",
+     "start": 46.933,
+     "end": 47.093
+    },
+    {
+     "w": "through",
+     "start": 47.173,
+     "end": 47.333
+    },
+    {
+     "w": "the",
+     "start": 47.373,
+     "end": 47.413
+    },
+    {
+     "w": "duct.",
+     "start": 47.493,
+     "end": 48.006
+    },
+    {
+     "w": "But",
+     "start": 48.133,
+     "end": 48.213
+    },
+    {
+     "w": "a",
+     "start": 48.253,
+     "end": 48.293
+    },
+    {
+     "w": "ductless",
+     "start": 48.373,
+     "end": 48.773
+    },
+    {
+     "w": "hood",
+     "start": 48.853,
+     "end": 49.173
+    },
+    {
+     "w": "only",
+     "start": 49.253,
+     "end": 49.493
+    },
+    {
+     "w": "cleans",
+     "start": 49.573,
+     "end": 49.893
+    },
+    {
+     "w": "the",
+     "start": 49.973,
+     "end": 50.053
+    },
+    {
+     "w": "air",
+     "start": 50.133,
+     "end": 50.373
+    },
+    {
+     "w": "and",
+     "start": 50.453,
+     "end": 50.533
+    },
+    {
+     "w": "sends",
+     "start": 50.613,
+     "end": 50.773
+    },
+    {
+     "w": "it",
+     "start": 50.853,
+     "end": 50.933
+    },
+    {
+     "w": "back.",
+     "start": 51.013,
+     "end": 51.573
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 51.787,
+   "end": 57.667,
+   "text": "Charcoal needs replacing about every six months at most. And the heat and steam stay in your kitchen.",
+   "words": [
+    {
+     "w": "Charcoal",
+     "start": 51.787,
+     "end": 52.187
+    },
+    {
+     "w": "needs",
+     "start": 52.307,
+     "end": 52.427
+    },
+    {
+     "w": "replacing",
+     "start": 52.507,
+     "end": 52.907
+    },
+    {
+     "w": "about",
+     "start": 52.987,
+     "end": 53.307
+    },
+    {
+     "w": "every",
+     "start": 53.467,
+     "end": 53.627
+    },
+    {
+     "w": "six",
+     "start": 53.707,
+     "end": 53.947
+    },
+    {
+     "w": "months",
+     "start": 54.027,
+     "end": 54.267
+    },
+    {
+     "w": "at",
+     "start": 54.347,
+     "end": 54.427
+    },
+    {
+     "w": "most.",
+     "start": 54.627,
+     "end": 55.107
+    },
+    {
+     "w": "And",
+     "start": 55.147,
+     "end": 55.187
+    },
+    {
+     "w": "the",
+     "start": 55.267,
+     "end": 55.347
+    },
+    {
+     "w": "heat",
+     "start": 55.427,
+     "end": 55.667
+    },
+    {
+     "w": "and",
+     "start": 55.707,
+     "end": 55.747
+    },
+    {
+     "w": "steam",
+     "start": 55.907,
+     "end": 56.307
+    },
+    {
+     "w": "stay",
+     "start": 56.467,
+     "end": 56.787
+    },
+    {
+     "w": "in",
+     "start": 56.827,
+     "end": 56.867
+    },
+    {
+     "w": "your",
+     "start": 56.947,
+     "end": 57.027
+    },
+    {
+     "w": "kitchen.",
+     "start": 57.107,
+     "end": 57.747
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 58.017,
+   "end": 60.83,
+   "text": "And congrats, you just built a range hood yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 58.017,
+     "end": 58.175
+    },
+    {
+     "w": "congrats,",
+     "start": 58.255,
+     "end": 59.055
+    },
+    {
+     "w": "you",
+     "start": 59.135,
+     "end": 59.215
+    },
+    {
+     "w": "just",
+     "start": 59.295,
+     "end": 59.455
+    },
+    {
+     "w": "built",
+     "start": 59.535,
+     "end": 59.615
+    },
+    {
+     "w": "a",
+     "start": 59.695,
+     "end": 59.775
+    },
+    {
+     "w": "range",
+     "start": 59.895,
+     "end": 60.015
+    },
+    {
+     "w": "hood",
+     "start": 60.095,
+     "end": 60.175
+    },
+    {
+     "w": "yourself.",
+     "start": 60.295,
+     "end": 60.975
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 61.18,
+   "end": 66.044,
+   "text": "A ductless hood does not get rid of your smoke. It just gives it a bath and sends it back.",
+   "words": [
+    {
+     "w": "A",
+     "start": 61.18,
+     "end": 61.246
+    },
+    {
+     "w": "ductless",
+     "start": 61.326,
+     "end": 61.726
+    },
+    {
+     "w": "hood",
+     "start": 61.806,
+     "end": 62.046
+    },
+    {
+     "w": "does",
+     "start": 62.166,
+     "end": 62.286
+    },
+    {
+     "w": "not",
+     "start": 62.366,
+     "end": 62.606
+    },
+    {
+     "w": "get",
+     "start": 62.686,
+     "end": 62.766
+    },
+    {
+     "w": "rid",
+     "start": 62.846,
+     "end": 62.926
+    },
+    {
+     "w": "of",
+     "start": 62.966,
+     "end": 63.006
+    },
+    {
+     "w": "your",
+     "start": 63.086,
+     "end": 63.166
+    },
+    {
+     "w": "smoke.",
+     "start": 63.246,
+     "end": 63.876
+    },
+    {
+     "w": "It",
+     "start": 63.916,
+     "end": 63.956
+    },
+    {
+     "w": "just",
+     "start": 64.036,
+     "end": 64.196
+    },
+    {
+     "w": "gives",
+     "start": 64.236,
+     "end": 64.356
+    },
+    {
+     "w": "it",
+     "start": 64.436,
+     "end": 64.476
+    },
+    {
+     "w": "a",
+     "start": 64.516,
+     "end": 64.596
+    },
+    {
+     "w": "bath",
+     "start": 64.636,
+     "end": 64.996
+    },
+    {
+     "w": "and",
+     "start": 65.076,
+     "end": 65.156
+    },
+    {
+     "w": "sends",
+     "start": 65.236,
+     "end": 65.396
+    },
+    {
+     "w": "it",
+     "start": 65.476,
+     "end": 65.556
+    },
+    {
+     "w": "back.",
+     "start": 65.716,
+     "end": 66.196
+    }
+   ]
+  }
+ ]
+}
