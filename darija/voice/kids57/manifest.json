@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 125,
+ "requested_characters": 6,
  "recorded_this_run": [
-  "p01k",
-  "p02k",
-  "p03k",
-  "p04k",
-  "p05k",
-  "w5",
-  "v1",
-  "Lw",
-  "Asl",
-  "Lsl"
+  "p05k"
  ],
  "notes": [],
  "lines": [
@@ -70,10 +61,10 @@
    "id": "p05k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Delicious!",
-   "characters": 10,
+   "text": "Yummy!",
+   "characters": 6,
    "model": "eleven_v4",
-   "seconds": 1.52
+   "seconds": 1.12
   },
   {
    "id": "w5",

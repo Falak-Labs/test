@@ -1,1 +1,1 @@
-{"id": "p05k", "speaker": "A", "text": "Delicious!", "voice": "tJHJUEHzOkMoPmJJ5jo2", "model": "eleven_v4", "settings": {}, "chars": ["D", "e", "l", "i", "c", "i", "o", "u", "s", "!"], "starts": [0.0, 0.267, 0.333, 0.4, 0.52, 0.64, 0.76, 0.88, 1.0, 1.12], "ends": [0.267, 0.333, 0.4, 0.52, 0.64, 0.76, 0.88, 1.0, 1.12, 1.52]}
+{"id": "p05k", "speaker": "A", "text": "Yummy!", "voice": "tJHJUEHzOkMoPmJJ5jo2", "model": "eleven_v4", "settings": {}, "chars": ["Y", "u", "m", "m", "y", "!"], "starts": [0.0, 0.24, 0.36, 0.48, 0.6, 0.72], "ends": [0.24, 0.36, 0.48, 0.6, 0.72, 1.12]}
