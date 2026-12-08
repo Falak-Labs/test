@@ -1,0 +1,40 @@
+episode: 174
+date: 2026-12-10
+video:
+  en: media/ep174-doorcloser-en.mp4
+  ar: media/ep174-doorcloser-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-10T19:00:00Z"    # 11:00 PT Thu Dec 10, after 173 (08:30 PT; 173's line 10 promises this one)
+  title: "Why Does a Door With a Closer Never Slam? 🚪"
+  text: |
+    A door can shut itself and never slam. 🚪
+    A spring stores your push when you open the door and pulls it shut, and a piston pushes oil through small holes to slow it like a brake. The last few degrees get their own valve and speed, so the latch still clicks, and a backcheck slows the door if someone throws it open, so it stops softly before the wall. Some fire doors are held open by a magnet that lets go when the alarm sounds, so the door shuts and helps stop smoke and fire spreading.
+    Tag the friend who never shuts a door behind them 👇
+  next: "a fluorescent tube 💡"
+  seo: "Why does a door with a closer never slam? People leave doors open, so a door closer makes the door shut itself. First comes a spring. Opening the door stores your push in it, and the spring pulls the door shut. But a spring alone would pull the door shut fast, and it would slam, so a piston pushes oil through small holes. Oil squeezes through slowly, so it works like a brake. But a slow door can stop just short of closing, and the latch never clicks, so the last few degrees get their own valve and speed, and the door finishes the job. But someone can throw the door open, and it swings into the wall, so a backcheck slows the opening swing near the end, and the door stops softly. A door shuts without a slam because a spring pulls it while oil slows it. Some fire doors are held open by a magnet. When the alarm sounds, the magnet lets go and the door shuts to help stop smoke and fire spreading. A door closer always closes calmly, usually right after you remember your keys are inside. Congrats, you just built a door closer."
+  tags:
+    tiktok: "#doorcloser #door #howitworks #learnontiktok"
+    instagram: "#doorcloser #door #howitworks #science"
+    youtube: "#doorcloser #door #howitworks"
+ar:
+  at:
+    default: "2026-12-10T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Thu Dec 10, 3 h after 173's (03:00 PT Thu Dec 10) (on hold, see above)
+    tiktok: "2026-12-10T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش الباب اللي فيه ذراع ما يخبط أبدًا؟ 🚪"
+  text: |
+    الباب يقفل نفسه وما يخبط أبدًا! 🚪
+    نابض يخزّن دفعتك لما تفتح الباب ويسحبه ويقفله، ومكبس يدفع الزيت من فتحات صغيرة فيشتغل مثل الفرامل. وآخر درجات قليلة لها صمام خاص وسرعة خاصة عشان القفل يمسك، والجهاز يبطّئ فتح الباب قرب نهايته فيوقف بهدوء قبل الجدار. وبعض أبواب الحريق يمسكها مغناطيس، ولما يرنّ الإنذار يترك الباب فيقفل ويقلّل انتشار النار والدخان.
+    منشن اللي ما يقفل الباب وراه أبدًا 👇
+  next: "لمبة الفلورسنت 💡"
+  seo: "لماذا لا يخبط الباب الذي فيه ذراع إغلاق؟ يترك الناس الأبواب مفتوحة، فيجعل ذراع الباب الباب يقفل نفسه. أولًا يأتي نابض، فعندما تفتح الباب يخزّن دفعتك ثم يسحب الباب ويقفله. لكن النابض وحده يسحب الباب بسرعة فيخبط، فيدفع مكبس الزيت من فتحات صغيرة. ويمرّ الزيت ببطء فيعمل مثل الفرامل. لكن الباب البطيء قد يتوقف قبل أن يقفل لأن القفل يحتاج إلى دفعة، فتُعطى آخر درجات قليلة صمامًا خاصًا وسرعة خاصة. وقد يفتح أحدهم الباب بقوة فيضرب الجدار، فيبطّئ الجهاز فتح الباب قرب نهايته ويتوقف الباب بهدوء. يقفل الباب بدون خبطة لأن نابضًا يسحبه وزيتًا يبطّئه. وبعض أبواب الحريق يمسكها مغناطيس، وعندما يرنّ الإنذار يترك المغناطيس الباب فيقفل ويقلّل انتشار النار والدخان. مبروك، لقد صنعت ذراع باب هيدروليكيًا."
+  tags:
+    tiktok: "#ذراع_الباب #باب #علوم #معلومات"
+    instagram: "#ذراع_الباب #باب #علوم #معلومات"
+    youtube: "#ذراع_الباب #باب #علوم"

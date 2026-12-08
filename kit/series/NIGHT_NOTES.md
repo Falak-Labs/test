@@ -5744,3 +5744,96 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   extra `c.restore()` that a sweep never shows: `_end` closes the panel clip AND the view, so a draw method must not restore after it;
   (8) run `tools/check_all.sh <kit>` in the background and read the sheets meanwhile; (9) the report's own `mix_word_errors` already covers the
   English mix, so Whisper small is a second look at what the base model got wrong ("grease" as "Greece", "ductless" as "duckless").
+
+## Dec 8 2026 (midday run, 11:23 PT): 172 the swamp cooler, 173 the car battery, 174 the door closer (STYLE v4, Saudi-dialect Arabic; post Thu Dec 10 PT morning)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 172-174 cannot go on Buffer
+  (the same wall as 131-171); nothing was dispatched to Buffer (no status, no metrics, no requeue, no post run) and the post files
+  went up with [skip ci]. How many builds went out today is not known (no Buffer reads).** A tools.yml `status` run that was dispatched
+  by mistake at the start was cancelled before it reached its Buffer step (no request was made).
+- TODAY Tue Dec 8 PT (`TZ=America/Los_Angeles date`; the run began 11:23 PT), TOMORROW Wed Dec 9 PT is full (166-171: 166-168 at 06:00 /
+  08:30 / 11:00 PT and 169-171 at 13:30 / 16:00 / 18:30 PT), so 172-174 take THURSDAY Dec 10 PT's first three, as the Dec 7 notes said:
+  EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 10), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR
+  TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z; 9 h after 171's 15:30 PT Wed, then 3 h apart, 4 h before the show's 10:30 PT).
+  Every at: was turned back into PT with `TZ=America/Los_Angeles date -d` before the push (all land on Thu Dec 10 at their slot).
+  NEXT FREE SLOTS: the evening run of Dec 8 (175-177) takes THURSDAY Dec 10 PT's last three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 10 /
+  00:00Z Dec 11 / 02:30Z Dec 11), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 10), AR TikTok 09:30 / 12:30 / 15:30 PT
+  (17:30Z / 20:30Z / 23:30Z Dec 10). YouTube is verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held as before.
+  Buffer's Arabic allowance returns at Dec 10 08:15Z (00:15 PT), AFTER the 00:00 PT Arabic slot of 172, and the English one at Dec 10 06:32Z
+  (Dec 9 22:32 PT): the first run after that (the midday run of Dec 9) must read state/buffer-quota.json, then give 166-174 fresh slots.
+- Step 0: no status or metrics dispatched (English 2, Arabic 0: Nov 29 rule); `python3 scripts/yt_desk.py check`: nothing overdue; nothing
+  requeued (no Buffer reads).
+- LINEUP: 172-174 taken (pushed first, as the stored prompt says); nine entries ahead (175-183). The evening run takes 175-177 and finds six,
+  so it must append at least three (the open list is in the Dec 5 midday entry).
+- Scripts (`kit/series/<kit>_lines.txt` / `_ar_sa.txt`): EN 212 / 213 / 210 words (1,050 / 1,116 / 1,096 characters), AR 141 / 134 / 135 words
+  (788 / 792 / 773 characters; the Arabic of 173 and 174 was cut once to fit the 77 s voice cap: commit 9bd5f264). Facts come from the LINEUP
+  lines and their care notes plus higgsfield/ideas.md, sections FA (swamp cooler), FU (car battery), FY (door closer): swamp cooler (water that
+  dries into air takes heat with it; a puddle touches little air, so a fan pulls hot air through a wet pad; the pad dries, so a pump and a
+  tray; the wet air fills the room, so a window cracked open; far less electricity than an air conditioner (NO figure: see lesson 2);
+  "swamp" may come from the algae smell of early units; tag: works best where nothing is swampy); car battery (two kinds of lead plate in
+  acid; a cell gives about two volts, six cells in a row 12.6; a start turns both plates into lead sulfate, the alternator runs the reaction
+  backwards; left flat the sulfate builds up and cracks the plates; a start takes under three percent of the charge; a motoring club: about
+  a third weaker at freezing, more than half weaker at minus eighteen; tag: it can start an engine, not a cold morning); door closer (a
+  spring stores your push; oil through small holes brakes it; the last few degrees get their own valve and speed so the latch clicks; a
+  backcheck slows a door thrown open; a fire door held open by a magnet lets go when the alarm sounds; tag: it closes calmly, usually right
+  after you remember your keys are inside).
+- Voices (ElevenLabs Miles / Mansour, voices.yml; commits dff9a379 scripts, then d94f8528 / f2aac063 / 643befaf at 19:40-19:42Z and the
+  re-voiced Arabic of carbattery and doorcloser at 19:49Z): swampcooler EN 69.61 s / AR 71.68, carbattery EN 72.62 / AR 73.80, doorcloser
+  EN 70.39 / AR 75.61 (the video is about 3.1 s longer than the voice). Arabic `tools/check_ar_voice.py` on the FINAL voices: swampcooler and
+  doorcloser "weak lines: none"; carbattery line 5 came back at 31 % ("ورا بعض" heard as "وربعظ"), so it was rewritten to "فيركّبون ست
+  خلايا في صف واحد" (anchor "ورا" -> "صف", label "ست خلايا في صف"), commit 55df9efd, and the Arabic voice was made again with voice.yml
+  `kit=carbattery langs=ar force=true` (only that line: 63 characters of ElevenLabs; run 48160334436, 74.02 s of voice, the line now 23 %,
+  weak lines: none); sweep and save check of the Arabic scene clean again, then the Arabic video of 173 was made again (produce `only=
+  ep173-carbattery langs=ar force=true`). English checked line by line with Whisper small on the final mixes (see Produce).
+- Scenes (LOOK = 3, `class X(Room5, Mix, EpisodeV2)` / `Mix, EpisodeV2`; a new shared helper file kit/episodes/b5util.py; every anchor found in
+  both languages, `sweep=0.5` clean in both languages, `save_check.py` balanced, covers "inside the grid crop"): swampcooler.py (a cutaway
+  cooler, wet pad, pump and tray, a window, two bars and a thermometer for the stat beat, a cactus and a crossed-out swamp for the tag),
+  carbattery.py (six cells of lead and lead-dioxide plates in acid, an alternator, a charge bar; a car on a snowy morning for the tag),
+  doorcloser.py (a plan view of the door swinging on its hinge next to a hydraulic cutaway: spring, rack and pinion, piston with small holes,
+  a magnifier on the latch for the last degrees, backcheck wedges; a fire door with a magnet, a wire, a bell, flames and smoke for the stat
+  beat; a cartoon walker with a thought bubble holding a key for the tag). Covers EN "SWAMP COOLER", "CAR BATTERY", "DOOR CLOSER" (two
+  lines); AR "مكيّف صحراوي", "بطارية سيارة", "ذراع باب هيدروليكي".
+- Produce (one run per slug; each is about 35 minutes from dispatch to its commit): swampcooler (run 48159026868, commit 8a1e23b1 at 21:23Z; the first render, run 48153774568, was cancelled to change the stat card, and a second,
+  48155707988, after 14 minutes stuck in the apt step) EN 72.70 s / AR 74.77, 12.7 / 12.6 MB; carbattery (first run 48153792499, commit
+  2aa99cc8 at 20:53Z; the Arabic made again after the line-5 rewrite: run 48161456226, commit 88f21a6e at 21:25Z) EN 75.73 / AR 77.10, 11.3 / 11.2
+  MB; doorcloser (run 48154529017, commit 616a681e at 20:52Z) EN 73.50 / AR 78.70, 13.0 / 13.2 MB; gates EN 61.0-78.5, AR 60.5-80.0. All six
+  `ok: true`, `issues: []`, `cover: true`, LUFS -14.0, peak -2.0 to -2.2. Report Whisper base (`mix_word_errors`) 5/212, 8/213, 4/210 (numbers
+  heard as digits, "swamp" as "Swap", "brake" as "break", "backcheck" as "back check", "we are" as "we're"); Whisper small on the final English
+  mixes (tools/verify_mix_small.py): swampcooler 2/212 ("we're"), carbattery 4/213 ("12.6", "3%", "18", "in" heard as "and"), doorcloser 3/210
+  ("brake" as "break", "backcheck" as "back check": not voice faults). Arabic stat cards of 169 and 170 re-made in run 48155112978 (commit
+  8749fbd2 at 20:49Z; only the two Arabic mp4s changed).
+- Viewed: the QA sheets of all six videos (the right picture under every beat), all six covers (titles inside the grid crop; "DOOR CLOSER" and
+  "SWAMP COOLER", "CAR BATTERY" on two lines), the second stat card cut from the final mp4s with ffmpeg: swampcooler EN ("FAR LESS" beside
+  "HUMID") and AR ("أقل بكثير" beside "رطب"), and the re-made Arabic of 169 ("حرارة" beside "6") and 170 ("حفظ" beside "15"); 174's Arabic
+  contact sheet shows "مغناطيس" correctly.
+- Pages: the "pages build and deployment" run 48167271770 on 7e6dda41 (a descendant of the last produce commit 88f21a6e and of 8a1e23b1) ended in
+  success at 21:49:22Z (13:49 PT; it began 21:37:17Z). Before it the runs on 884ebe91 and 21f291d5 were cancelled by
+  pushes of the show run (Survival Mode 18: spec, voices) and the status commits, so the gate opened 24 minutes after the last produce commit:
+  do not push anything of your own while a Pages run is in progress. media/ is about 2.1 GB (121 files) and .git 4.7 GB.
+- Posts: posts/ep172-swampcooler.yml, ep173-carbattery.yml, ep174-doorcloser.yml (date 2026-12-10, `hold: [en.youtube, ar.youtube,
+  ar.instagram, ar.tiktok]`, `studio: 1`, "next:" lines 172 "a car battery 🔋" / "بطارية السيارة 🔋", 173 "a door closer 🚪" / "ذراع الباب
+  الهيدروليكي 🚪", 174 "a fluorescent tube 💡" / "لمبة الفلورسنت 💡"; 171's lines promise "a swamp cooler ❄️") went up with [skip ci]: EN at 14:00Z / 16:30Z / 19:00Z, AR 08:00Z / 11:00Z / 14:00Z (+ TikTok 08:30Z / 11:30Z / 14:30Z), all Thu Dec 10, each converted back with
+  `TZ=America/Los_Angeles date -d`. `python3 scripts/post.py --preview` prints 0 PROBLEM lines (172's English Instagram + TikTok show their text; 173
+  and 174 say "waits (10 posts already queued on this channel)", which is fine behind the wall). No posting run, no state/ep172-174.json.
+- NEW BUG FOUND AND FIXED (lesson 1): `v2.stat_card` drew the BIG word of a card in Poppins-Black, which has no Arabic letters, so an Arabic big
+  word came out as empty boxes. Builds 169 ("حرارة") and 170 ("حفظ") had it in their Arabic videos (the Dec 7 evening entry says the stat beats
+  were viewed and looked right: the boxes were not noticed in the small QA sheets, which show only the first card). Fixed in kit/bik/v2.py
+  (an Arabic big word is drawn with Tajawal-Black through `text_ar`, shrunk to the card width), commit 3c694476; the Arabic videos of 169
+  and 170 were made again with produce.yml `only=ep169-rangehood,ep170-ups langs=ar force=true` (their voices exist: no ElevenLabs
+  credits; run 48155112978, commit 8749fbd2) and the second card was cut from the final mp4s and looked at: "حرارة" and "حفظ" now show.
+  No other scene has an Arabic big word except 172 ("رطب", now also "أقل بكثير") and 174 ("مغناطيس", "الإنذار"); a scan of all 149 scene
+  files found only 169, 170, 172 and 174.
+- Lessons for the next run: (1) ALWAYS cut the second stat card from the final Arabic mp4 and look at it (ffmpeg -ss <s2 + 1.5>), the QA
+  sheet shows only the first card; (2) read the LINEUP care note against every number on a card: the swamp cooler's card said "60-80%" while
+  the care note says "far less, the figure has no test behind it"; it was changed to "FAR LESS" / "أقل بكثير" and 172 was made again (the
+  first render was cancelled); (3) `python3 scripts/post.py --preview` WRITES empty state/epNN.json files and state/last-run.md in the
+  working copy: run `git checkout -- state/last-run.md && git clean -fq state/` before `git pull --rebase` (it refuses with "unstaged
+  changes"), and never commit them; (4) `grep -r` over kit/ hangs for minutes (media and out/ are huge): grep named files, or use
+  `timeout`; (5) a make job can sit for 14 minutes in the "ffmpeg and the libraries Skia needs" step (apt): cancel the run
+  (`gh api -X POST repos/Falak-Labs/test/actions/runs/<id>/cancel`) and dispatch the slug again; (6) in a scheduled run the Agent tool
+  (web-fetch) is refused ("Do not start agents"), and WebSearch returns only links: take facts from the ideas.md sections of the LINEUP
+  entry (their strings are checker-verified); (7) a stat beat's TEXT["ar_sa"]["stat"] big word may be Arabic now, keep it to one or two
+  words so it fits the card (about 386 px wide); (8) .git is 4.7 GB locally (GitHub asks for under 5 GB): every produce adds about 70 MB, and the two
+  Arabic re-makes added about 25 MB more; moving the videos to Releases can not wait much longer; (9) run check_ar_voice on the FINAL
+  Arabic voice after a trim: the trim re-voiced lines and one came back weak (31 %); a rewrite costs one voice run (about 4 minutes) and
+  one Arabic-only produce, and it fits inside the 35 minutes another build is rendering.

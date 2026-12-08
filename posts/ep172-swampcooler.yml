@@ -1,0 +1,40 @@
+episode: 172
+date: 2026-12-10
+video:
+  en: media/ep172-swampcooler-en.mp4
+  ar: media/ep172-swampcooler-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-10T14:00:00Z"    # 06:00 PT Thu Dec 10, after 171 (18:30 PT Wed Dec 9; 171's line 10 promises this one)
+  title: "Why Does a Wet Pad Make Air Colder? ❄️"
+  text: |
+    Hot air blown through a wet pad comes out colder. ❄️
+    Water cools the air because it takes heat with it when it dries, like wet skin in a breeze. A fan pulls hot air through a wet pad that spreads the water over a huge surface, and a small pump lifts water from a tray to keep the pad wet. The cooled air carries that water with it, so you crack a window open and the wet air has a way out. It uses far less electricity than an air conditioner, but on a humid day the air is already full of water and the cooling nearly stops.
+    Tag the friend who is always too hot 👇
+  next: "a car battery 🔋"
+  seo: "How can plain water cool a room? Air conditioners use a lot of power, but hot air blown through a wet pad comes out colder, because water that dries into the air takes heat with it, like wet skin in a breeze. A small puddle touches only a little air, so the air barely changes. So a fan pulls hot air through a wet pad, which spreads the water over a huge surface. But the pad dries out and the cooling stops, so a small pump lifts water from a tray and keeps the pad wet. The cooled air carries that water with it, and if the room fills up, no more water can dry, so you crack a window open and the wet air has a way out. A swamp cooler uses far less electricity than an air conditioner. But on a humid day the air is already full of water, so the cooling nearly stops. The name may come from the smell of algae in early units. A swamp cooler works best where nothing is swampy. Congrats, you just built a swamp cooler."
+  tags:
+    tiktok: "#swampcooler #cooling #summer #howitworks #learnontiktok"
+    instagram: "#swampcooler #cooling #summer #howitworks #science"
+    youtube: "#swampcooler #cooling #howitworks"
+ar:
+  at:
+    default: "2026-12-10T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Thu Dec 10, 9 h after 171's (15:00 PT Wed Dec 9) (on hold, see above)
+    tiktok: "2026-12-10T08:30:00Z"     # 00:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف تبرّد الموية غرفة كاملة؟ ❄️"
+  text: |
+    الهوا الحار يمرّ على قطعة مبلولة ويطلع أبرد! ❄️
+    الموية تبرّد الهوا لأنها تاخذ حرارته معها لما تنشف، مثل الجلد المبلول مع الهوا. مروحة تسحب الهوا الحار من قطعة كبيرة مبلولة، ومضخة صغيرة ترفع الموية من حوض وتخلّي القطعة مبلولة. والهوا البارد يطلع ومعه موية، فتفتح شباك شوي ويلقى الهوا الرطب طريق يطلع. يصرف كهرباء أقل بكثير من المكيّف العادي، بس في يوم رطب الهوا ممتلي موية، فما يبرّد.
+    منشن اللي كل صيف يشتكي من الحر 👇
+  next: "بطارية السيارة 🔋"
+  seo: "كيف تبرّد الموية غرفة؟ يصرف المكيّف العادي كهرباء كثيرة، لكن الهواء الحار حين يمرّ على قطعة مبلولة يخرج أبرد، لأن الماء عندما يجف في الهواء يأخذ حرارته معه، مثل الجلد المبلول في الهواء. وبركة ماء صغيرة تلمس قليلًا من الهواء فلا يتغير، فتسحب مروحة الهواء الحار من قطعة كبيرة مبلولة لأن سطحها واسع. لكن القطعة تجف ويتوقف التبريد، فترفع مضخة صغيرة الماء من حوض وتُبقي القطعة مبلولة. ويخرج الهواء البارد ومعه ماء، وإذا امتلأت الغرفة لا يجف ماء آخر، فيُفتح شباك قليلًا ليجد الهواء الرطب طريقًا للخروج. يصرف المكيّف الصحراوي كهرباء أقل بكثير من المكيّف العادي، لكن في يوم رطب يكون الهواء ممتلئًا بالماء فلا يبرّد. وبالإنجليزية اسمه مكيّف المستنقع. مبروك، لقد صنعت مكيّفًا صحراويًا."
+  tags:
+    tiktok: "#مكيف_صحراوي #تبريد #صيف #علوم #معلومات"
+    instagram: "#مكيف_صحراوي #تبريد #صيف #علوم #معلومات"
+    youtube: "#مكيف_صحراوي #تبريد #علوم"

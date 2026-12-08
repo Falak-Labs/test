@@ -1,0 +1,40 @@
+episode: 173
+date: 2026-12-10
+video:
+  en: media/ep173-carbattery-en.mp4
+  ar: media/ep173-carbattery-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-10T16:30:00Z"    # 08:30 PT Thu Dec 10, after 172 (06:00 PT; 172's line 10 promises this one)
+  title: "How Does a Box of Lead Start Your Car? 🔋"
+  text: |
+    Your car starts because of a box of lead and acid. 🔋
+    Two kinds of lead plate sit in acid and together they make electricity. One pair of plates, a cell, gives only about two volts, so six cells sit in a row and add up to twelve point six. Every start uses the plates up, so the engine's alternator pushes electricity back in and runs the chemistry backwards, and a start takes under three percent of the charge. But the cold weakens it: a motoring club says about a third weaker at freezing and more than half weaker at minus eighteen Celsius.
+    Tag the friend whose car won't start on the coldest morning 👇
+  next: "a door closer 🚪"
+  seo: "How does a box of lead start your car? A starter needs a big push of electricity, so the box holds two kinds of lead plate in acid, and together they make electricity. One pair of plates, a cell, gives only about two volts, but a car needs twelve, so six cells sit in a row and their volts add up to twelve point six. Every start uses the plates up, and both kinds slowly turn into lead sulfate, so the engine's generator, the alternator, pushes electricity back in and runs the chemistry backwards. If a battery sits flat for too long, the sulfate builds up and cracks the plates, but a start takes under three percent of the charge, and the alternator puts it back. The cold weakens a battery. A motoring club says it is about a third weaker at freezing, and more than half weaker at minus eighteen Celsius. A car battery can start an engine, but it cannot start a cold morning. Congrats, you just built a car battery."
+  tags:
+    tiktok: "#carbattery #car #engine #howitworks #learnontiktok"
+    instagram: "#carbattery #car #engine #howitworks #science"
+    youtube: "#carbattery #car #howitworks"
+ar:
+  at:
+    default: "2026-12-10T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Thu Dec 10, 3 h after 172's (00:00 PT Thu Dec 10) (on hold, see above)
+    tiktok: "2026-12-10T11:30:00Z"     # 03:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف يشغّل صندوق رصاص سيارتك؟ 🔋"
+  text: |
+    سيارتك تشتغل بسبب صندوق فيه رصاص وحمض! 🔋
+    نوعين من ألواح الرصاص داخل حمض يسوّون كهرباء. الخلية الوحدة تعطي فولتين تقريبًا، فيركّبون ست خلايا في صف واحد وتصير اثنا عشر فولت وستة من عشرة. وكل تشغيل يستهلك الألواح، فالدينمو يرجّع الكهرباء لأن التفاعل يمشي بالعكس، والتشغيل ياخذ أقل من ثلاثة بالمية من الشحنة. بس البرد يضعفه: عند التجمّد يضعف بالثلث، وعند ثمانية عشر تحت الصفر بأكثر من النص.
+    منشن اللي سيارته ما تشتغل في أبرد صباح 👇
+  next: "ذراع الباب الهيدروليكي 🚪"
+  seo: "كيف يشغّل صندوق من الرصاص سيارتك؟ يحتاج المحرك إلى دفعة كهرباء قوية، فيحوي الصندوق نوعين من ألواح الرصاص داخل حمض، ويصنعان معًا الكهرباء. لكن الخلية الواحدة تعطي نحو فولتين، والسيارة تحتاج إلى اثني عشر، فتُركَّب ست خلايا على التوالي فيصير الجهد اثني عشر فولتًا وستة أعشار. وكل تشغيل يستهلك الألواح فتتحول ببطء إلى كبريتات الرصاص، فإذا اشتغل المحرك أعاد الدينمو الكهرباء لأن التفاعل يسير في الاتجاه المعاكس. ولو بقيت البطارية فارغة وقتًا طويلًا تراكمت الكبريتات وكسرت الألواح، لكن التشغيل يأخذ أقل من ثلاثة بالمئة من الشحنة والدينمو يعوّضها. والبرد يضعف البطارية، فتضعف بنحو الثلث عند التجمد، وبأكثر من النصف عند ثمانية عشر تحت الصفر. البطارية تشغّل المحرك لكنها لا تشغّل صباحًا باردًا. مبروك، لقد صنعت بطارية سيارة."
+  tags:
+    tiktok: "#بطارية_السيارة #سيارة #محرك #علوم #معلومات"
+    instagram: "#بطارية_السيارة #سيارة #محرك #علوم #معلومات"
+    youtube: "#بطارية_السيارة #سيارة #علوم"
