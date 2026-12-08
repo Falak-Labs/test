@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-08T04:37:25+00:00
+# Yallah Say Buffer channels, checked 2026-12-08T18:55:20+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -22,8 +22,8 @@
 - bahla-p2-en en.tiktok: sent, sent 2026-11-29T21:03:29.115Z, https://www.tiktok.com/@thedarktoldme/video/7713701727484087565
 - bahla-p3-en en.instagram: sent, sent 2026-11-30T00:04:52.222Z, https://www.instagram.com/reel/DgWEvYio7ub/
 - bahla-p3-en en.tiktok: sent, sent 2026-11-30T00:05:15.453Z, https://www.tiktok.com/@thedarktoldme/video/7713748330307783949
-- banffsprings-p1-en en.instagram: scheduled, due 2026-12-08T17:01:13.000Z
-- banffsprings-p1-en en.tiktok: scheduled, due 2026-12-08T17:01:43.000Z
+- banffsprings-p1-en en.instagram: sent, sent 2026-12-08T17:18:20.876Z, https://www.instagram.com/reel/DgshT91shKd/
+- banffsprings-p1-en en.tiktok: sent, sent 2026-12-08T17:12:58.875Z, https://tiktok.com/@thedarktoldme/video/7716982054990253325
 - banffsprings-p2-en en.instagram: scheduled, due 2026-12-08T21:02:43.000Z
 - banffsprings-p2-en en.tiktok: scheduled, due 2026-12-08T21:00:08.000Z
 - banffsprings-p3-en en.instagram: scheduled, due 2026-12-09T00:00:10.000Z
@@ -179,10 +179,10 @@
 - bahla-p2-ar ar.tiktok: sent, sent 2026-11-29T17:33:43.687Z, https://www.tiktok.com/@thedarktoldmear/video/7713647710095576333
 - bahla-p3-ar ar.instagram: sent, sent 2026-11-29T20:04:41.354Z, https://www.instagram.com/reel/DgVpPY0oFU8/
 - bahla-p3-ar ar.tiktok: sent, sent 2026-11-29T20:04:18.892Z, https://www.tiktok.com/@thedarktoldmear/video/7713686527032806670
-- banffsprings-p1-ar ar.instagram: scheduled, due 2026-12-08T15:00:26.000Z
-- banffsprings-p1-ar ar.tiktok: scheduled, due 2026-12-08T15:02:10.000Z
-- banffsprings-p2-ar ar.instagram: scheduled, due 2026-12-08T17:31:50.000Z
-- banffsprings-p2-ar ar.tiktok: scheduled, due 2026-12-08T17:31:08.000Z
+- banffsprings-p1-ar ar.instagram: sent, sent 2026-12-08T15:11:59.295Z, https://www.instagram.com/reel/DgsS2j9SgyK/
+- banffsprings-p1-ar ar.tiktok: sent, sent 2026-12-08T15:09:57.039Z, https://tiktok.com/@thedarktoldmear/video/7716950333913615629
+- banffsprings-p2-ar ar.instagram: sent, sent 2026-12-08T17:35:34.798Z, https://www.instagram.com/reel/DgsjWQ5Me7H/
+- banffsprings-p2-ar ar.tiktok: sent, sent 2026-12-08T17:35:11.005Z, https://tiktok.com/@thedarktoldmear/video/7716987786523413773
 - banffsprings-p3-ar ar.instagram: scheduled, due 2026-12-08T20:00:19.000Z
 - banffsprings-p3-ar ar.tiktok: scheduled, due 2026-12-08T20:00:29.000Z
 - baron-p1-ar ar.instagram: sent, sent 2026-11-24T15:09:59.182Z, https://www.instagram.com/reel/DgIPgnRmeBa/
