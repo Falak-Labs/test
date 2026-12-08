@@ -1,0 +1,7 @@
+tuningfork_ar_sa: 75.71s, 2271 frames
+cover out/tuningfork_ar_sa/cover.png: ['شوكة رنانة'] (frame 0 of the video)
+video done in 329s
+audio done
+final out/tuningfork_ar_sa/tuningfork_ar_sa_final.mp4
+QA  duration 75.70s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2271
+QA sheet out/tuningfork_ar_sa/qa_sheet.png
