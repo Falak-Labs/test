@@ -5,7 +5,7 @@ window.SCRIPT={"theme":"pa","ep":"55","L":{"lang":"Palestinian","TAB":"PALESTINI
 "phrases":[
 {"dz":"Wuqqef bel-garaj.","ar":"وقّف بالكراج.","en":"Park in the garage.","who":"A","icon":"speech"},
 {"dz":"Il-bab maftu7?","ar":"الباب مفتوح؟","en":"Is the door open?","who":"L","icon":"star"},
-{"dz":"Hay sghire kteer.","ar":"هاي صغيرة كتير.","en":"It is too small.","who":"A","icon":"heart"},
+{"dz":"Hay kbire kteer.","ar":"هاي كبيرة كتير.","en":"It is very big.","who":"A","icon":"heart"},
 {"dz":"Wein es-sayyara?","ar":"وين السيارة؟","en":"Where is the car?","who":"L","icon":"thumbs_up"},
 {"dz":"Shukran!","ar":"شكرا!","en":"Thank you!","who":"A","icon":"smile"}
 ],
@@ -15,8 +15,8 @@ window.SCRIPT={"theme":"pa","ep":"55","L":{"lang":"Palestinian","TAB":"PALESTINI
 {"id":"p01k","sp":"A","shot":"K","p":0,"en":"Park in the garage.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p02t","sp":"T","shot":"T","p":1,"dz":"Il-bab maftu7?","ar":"الباب مفتوح؟","pre":0.4},
 {"id":"p02k","sp":"L","shot":"K","p":1,"en":"Is the door open?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
-{"id":"p03t","sp":"T","shot":"T","p":2,"dz":"Hay sghire kteer.","ar":"هاي صغيرة كتير.","pre":0.4},
-{"id":"p03k","sp":"A","shot":"K","p":2,"en":"It is too small.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
+{"id":"p03t","sp":"T","shot":"T","p":2,"dz":"Hay kbire kteer.","ar":"هاي كبيرة كتير.","pre":0.4},
+{"id":"p03k","sp":"A","shot":"K","p":2,"en":"It is very big.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p04t","sp":"T","shot":"T","p":3,"dz":"Wein es-sayyara?","ar":"وين السيارة؟","pre":0.4},
 {"id":"p04k","sp":"L","shot":"K","p":3,"en":"Where is the car?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p05t","sp":"T","shot":"T","p":4,"dz":"Shukran!","ar":"شكرا!","pre":0.4},
@@ -25,7 +25,7 @@ window.SCRIPT={"theme":"pa","ep":"55","L":{"lang":"Palestinian","TAB":"PALESTINI
 {"id":"rc0","clip":"r0","sp":"T","shot":"R","round":0,"dz":"Ta3alu n3id!","ar":"تعالوا نعيد!","gl":"Quick quiz!","pre":0.05},
 {"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"Park in the garage.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_1","clip":"p02k","sp":"L","shot":"R","round":0,"row":1,"p":1,"en":"Is the door open?","fx":"ding2","pre":0.8,"post":0.12},
-{"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"It is too small.","fx":"ding2","pre":0.8,"post":0.12},
+{"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"It is very big.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_3","clip":"p04k","sp":"L","shot":"R","round":0,"row":3,"p":3,"en":"Where is the car?","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_4","clip":"p05k","sp":"A","shot":"R","round":0,"row":4,"p":4,"en":"Thank you!","fx":"ding2","pre":0.8,"post":0.45},
 {"id":"hb","shot":"H","sil":0.7,"fx":"drum","pre":0.2},
