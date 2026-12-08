@@ -1,0 +1,14 @@
+Some range hoods blow the air right back into your kitchen.
+Cooking fills the air with smoke and steam. So where does it go?
+So a hood sits over the stove, and a fan pulls the rising air up into it.
+But grease rides along with the air, and it would clog the fan and the pipes.
+So a metal mesh filter sits in the way and catches the grease. You wash it often.
+But the air that gets through is still dirty.
+So a duct, which is a pipe, carries it up through the ceiling and out of the house.
+But some kitchens have no way to run a duct.
+So a ductless hood pushes the air through a charcoal filter and sends it back. Charcoal cannot be washed, so you replace it.
+Follow along, because next we are building a UPS.
+The smoke goes out through the duct. But a ductless hood only cleans the air and sends it back.
+Charcoal needs replacing about every six months at most. And the heat and steam stay in your kitchen.
+And congrats, you just built a range hood yourself.
+A ductless hood does not get rid of your smoke. It just gives it a bath and sends it back.
