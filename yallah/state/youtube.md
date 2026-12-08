@@ -127,3 +127,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: 52 folG1BubNmM (3:30), 53 PTaUOHMw7qA (8:00), 54 ouA8Z3ma2jI (11:00), long PUo8MH2I9sQ (7:00)
 - Dec 6 videos verified Public on both channels (Shorts + longs).
 - Notes: calendar cell click works for Shorts in the upload dialog: click date field (430,562), then the day cell (Dec 8 at (446,350) when Studio's today is Dec 6; screenshot first). Longs: upload, then fix date/time on /video/<id>/edit (date (1020,546), calendar day cell, time (1175,546), Done (1470,705), Save (1272,99)). Disk was full once: deleted old /tmp/mb clone; keep /tmp/v2t and /tmp/sherpa-onnx-whisper-files-0. Produce run for 53 got cancelled again (re-dispatch alone). Generator template: /tmp/gen18.py.
+
+## Day 19 (Dec 9) — scheduled, lessons 55–57 (Garage / Giraffe / Pizza)
+- ma: 55 w-7ECSrfFwU (5:00), 56 HQKIoZqdWYs (10:30), 57 ccvjwVAg0YA (13:30), long AgVFhpw36M4 (9:00)
+- pa: 55/56/57 uploaded 3:30 / 8:00 / 11:00 (ids not recorded), long vAP_ezqAcp8 (7:00)
+- Dec 7 videos verified Public on both channels.
+- Notes: kids phrase tweaks (55 "It is very big.", 57 "Yummy!") after take-not-intact failures. Window now 1568x765 frame: Shorts dialog date (515,458), time (645,458), heading click (800,180), Dec 9 cell (558,286) when Studio's today is Dec 7/8 (screenshot first). Edit page (longs / fixes): date field (912,575) or (912,608), Dec 9 cell (956,402) or (956,435), time (1040,575/608), Done (1279,705), Save (1038,81). A calendar click can miss: always verify "will be set to" text; ma-56 and ma-57 needed fixing on the edit page. Studio may briefly say "no permission": wait and retry. pa channel id is UCXJLd8EVa_XOLnQwnfxtoxw. Generator template: /tmp/gen19.py.
