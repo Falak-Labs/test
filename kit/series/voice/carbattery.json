@@ -1,0 +1,1188 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 72.62,
+ "words": 213,
+ "words_per_sec": 2.93,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.184,
+   "text": "Your car starts because of a box of lead and acid.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.222
+    },
+    {
+     "w": "car",
+     "start": 0.342,
+     "end": 0.462
+    },
+    {
+     "w": "starts",
+     "start": 0.542,
+     "end": 0.942
+    },
+    {
+     "w": "because",
+     "start": 1.102,
+     "end": 1.262
+    },
+    {
+     "w": "of",
+     "start": 1.302,
+     "end": 1.342
+    },
+    {
+     "w": "a",
+     "start": 1.422,
+     "end": 1.462
+    },
+    {
+     "w": "box",
+     "start": 1.502,
+     "end": 1.742
+    },
+    {
+     "w": "of",
+     "start": 1.822,
+     "end": 1.902
+    },
+    {
+     "w": "lead",
+     "start": 1.982,
+     "end": 2.302
+    },
+    {
+     "w": "and",
+     "start": 2.382,
+     "end": 2.542
+    },
+    {
+     "w": "acid.",
+     "start": 2.622,
+     "end": 3.342
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.534,
+   "end": 8.445,
+   "text": "A starter needs a big push of electricity. So how can a box of lead hold it?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.534,
+     "end": 3.607
+    },
+    {
+     "w": "starter",
+     "start": 3.687,
+     "end": 4.087
+    },
+    {
+     "w": "needs",
+     "start": 4.207,
+     "end": 4.327
+    },
+    {
+     "w": "a",
+     "start": 4.447,
+     "end": 4.567
+    },
+    {
+     "w": "big",
+     "start": 4.687,
+     "end": 4.807
+    },
+    {
+     "w": "push",
+     "start": 4.887,
+     "end": 5.047
+    },
+    {
+     "w": "of",
+     "start": 5.127,
+     "end": 5.207
+    },
+    {
+     "w": "electricity.",
+     "start": 5.447,
+     "end": 6.177
+    },
+    {
+     "w": "So",
+     "start": 6.257,
+     "end": 6.417
+    },
+    {
+     "w": "how",
+     "start": 6.657,
+     "end": 6.817
+    },
+    {
+     "w": "can",
+     "start": 6.897,
+     "end": 6.977
+    },
+    {
+     "w": "a",
+     "start": 7.017,
+     "end": 7.057
+    },
+    {
+     "w": "box",
+     "start": 7.137,
+     "end": 7.377
+    },
+    {
+     "w": "of",
+     "start": 7.457,
+     "end": 7.537
+    },
+    {
+     "w": "lead",
+     "start": 7.617,
+     "end": 7.857
+    },
+    {
+     "w": "hold",
+     "start": 7.937,
+     "end": 8.177
+    },
+    {
+     "w": "it?",
+     "start": 8.257,
+     "end": 8.657
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.795,
+   "end": 13.801,
+   "text": "So the box holds two kinds of lead plate in acid, and together they make electricity.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.795,
+     "end": 8.946
+    },
+    {
+     "w": "the",
+     "start": 8.986,
+     "end": 9.026
+    },
+    {
+     "w": "box",
+     "start": 9.106,
+     "end": 9.346
+    },
+    {
+     "w": "holds",
+     "start": 9.426,
+     "end": 9.746
+    },
+    {
+     "w": "two",
+     "start": 9.826,
+     "end": 9.986
+    },
+    {
+     "w": "kinds",
+     "start": 10.066,
+     "end": 10.306
+    },
+    {
+     "w": "of",
+     "start": 10.386,
+     "end": 10.466
+    },
+    {
+     "w": "lead",
+     "start": 10.546,
+     "end": 10.706
+    },
+    {
+     "w": "plate",
+     "start": 10.786,
+     "end": 11.026
+    },
+    {
+     "w": "in",
+     "start": 11.106,
+     "end": 11.186
+    },
+    {
+     "w": "acid,",
+     "start": 11.266,
+     "end": 11.906
+    },
+    {
+     "w": "and",
+     "start": 11.986,
+     "end": 12.066
+    },
+    {
+     "w": "together",
+     "start": 12.146,
+     "end": 12.546
+    },
+    {
+     "w": "they",
+     "start": 12.706,
+     "end": 12.786
+    },
+    {
+     "w": "make",
+     "start": 12.866,
+     "end": 13.026
+    },
+    {
+     "w": "electricity.",
+     "start": 13.266,
+     "end": 13.986
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.151,
+   "end": 19.787,
+   "text": "But one pair of plates, a cell, gives only about two volts. A car needs twelve.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.151,
+     "end": 14.301
+    },
+    {
+     "w": "one",
+     "start": 14.461,
+     "end": 14.621
+    },
+    {
+     "w": "pair",
+     "start": 14.701,
+     "end": 14.861
+    },
+    {
+     "w": "of",
+     "start": 14.901,
+     "end": 14.941
+    },
+    {
+     "w": "plates,",
+     "start": 15.021,
+     "end": 15.661
+    },
+    {
+     "w": "a",
+     "start": 15.741,
+     "end": 15.821
+    },
+    {
+     "w": "cell,",
+     "start": 15.901,
+     "end": 16.541
+    },
+    {
+     "w": "gives",
+     "start": 16.581,
+     "end": 16.781
+    },
+    {
+     "w": "only",
+     "start": 16.901,
+     "end": 17.021
+    },
+    {
+     "w": "about",
+     "start": 17.141,
+     "end": 17.261
+    },
+    {
+     "w": "two",
+     "start": 17.421,
+     "end": 17.581
+    },
+    {
+     "w": "volts.",
+     "start": 17.661,
+     "end": 18.351
+    },
+    {
+     "w": "A",
+     "start": 18.431,
+     "end": 18.511
+    },
+    {
+     "w": "car",
+     "start": 18.591,
+     "end": 18.911
+    },
+    {
+     "w": "needs",
+     "start": 18.991,
+     "end": 19.231
+    },
+    {
+     "w": "twelve.",
+     "start": 19.311,
+     "end": 20.031
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.137,
+   "end": 24.575,
+   "text": "So six cells sit in a row, and their volts add up to twelve point six.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.137,
+     "end": 20.373
+    },
+    {
+     "w": "six",
+     "start": 20.613,
+     "end": 20.853
+    },
+    {
+     "w": "cells",
+     "start": 20.933,
+     "end": 21.253
+    },
+    {
+     "w": "sit",
+     "start": 21.333,
+     "end": 21.413
+    },
+    {
+     "w": "in",
+     "start": 21.493,
+     "end": 21.573
+    },
+    {
+     "w": "a",
+     "start": 21.613,
+     "end": 21.653
+    },
+    {
+     "w": "row,",
+     "start": 21.733,
+     "end": 22.213
+    },
+    {
+     "w": "and",
+     "start": 22.253,
+     "end": 22.293
+    },
+    {
+     "w": "their",
+     "start": 22.373,
+     "end": 22.533
+    },
+    {
+     "w": "volts",
+     "start": 22.613,
+     "end": 22.853
+    },
+    {
+     "w": "add",
+     "start": 22.933,
+     "end": 23.013
+    },
+    {
+     "w": "up",
+     "start": 23.093,
+     "end": 23.253
+    },
+    {
+     "w": "to",
+     "start": 23.333,
+     "end": 23.413
+    },
+    {
+     "w": "twelve",
+     "start": 23.493,
+     "end": 23.653
+    },
+    {
+     "w": "point",
+     "start": 23.813,
+     "end": 24.053
+    },
+    {
+     "w": "six.",
+     "start": 24.133,
+     "end": 24.693
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.925,
+   "end": 29.913,
+   "text": "But every start uses the plates up, and both kinds slowly turn into lead sulfate.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.925,
+     "end": 25.152
+    },
+    {
+     "w": "every",
+     "start": 25.232,
+     "end": 25.472
+    },
+    {
+     "w": "start",
+     "start": 25.552,
+     "end": 25.872
+    },
+    {
+     "w": "uses",
+     "start": 25.952,
+     "end": 26.192
+    },
+    {
+     "w": "the",
+     "start": 26.232,
+     "end": 26.272
+    },
+    {
+     "w": "plates",
+     "start": 26.352,
+     "end": 26.592
+    },
+    {
+     "w": "up,",
+     "start": 26.672,
+     "end": 27.042
+    },
+    {
+     "w": "and",
+     "start": 27.122,
+     "end": 27.282
+    },
+    {
+     "w": "both",
+     "start": 27.402,
+     "end": 27.522
+    },
+    {
+     "w": "kinds",
+     "start": 27.602,
+     "end": 28.002
+    },
+    {
+     "w": "slowly",
+     "start": 28.082,
+     "end": 28.562
+    },
+    {
+     "w": "turn",
+     "start": 28.682,
+     "end": 28.802
+    },
+    {
+     "w": "into",
+     "start": 28.882,
+     "end": 29.042
+    },
+    {
+     "w": "lead",
+     "start": 29.122,
+     "end": 29.282
+    },
+    {
+     "w": "sulfate.",
+     "start": 29.362,
+     "end": 30.082
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.263,
+   "end": 36.201,
+   "text": "So the engine's generator, the alternator, pushes electricity back in and runs the chemistry backwards.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.263,
+     "end": 30.423
+    },
+    {
+     "w": "the",
+     "start": 30.463,
+     "end": 30.503
+    },
+    {
+     "w": "engine's",
+     "start": 30.583,
+     "end": 30.983
+    },
+    {
+     "w": "generator,",
+     "start": 31.263,
+     "end": 31.703
+    },
+    {
+     "w": "the",
+     "start": 31.743,
+     "end": 31.783
+    },
+    {
+     "w": "alternator,",
+     "start": 31.863,
+     "end": 32.653
+    },
+    {
+     "w": "pushes",
+     "start": 32.773,
+     "end": 32.973
+    },
+    {
+     "w": "electricity",
+     "start": 33.053,
+     "end": 33.773
+    },
+    {
+     "w": "back",
+     "start": 33.933,
+     "end": 34.093
+    },
+    {
+     "w": "in",
+     "start": 34.173,
+     "end": 34.413
+    },
+    {
+     "w": "and",
+     "start": 34.493,
+     "end": 34.653
+    },
+    {
+     "w": "runs",
+     "start": 34.773,
+     "end": 34.893
+    },
+    {
+     "w": "the",
+     "start": 34.933,
+     "end": 34.973
+    },
+    {
+     "w": "chemistry",
+     "start": 35.053,
+     "end": 35.533
+    },
+    {
+     "w": "backwards.",
+     "start": 35.653,
+     "end": 36.333
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.551,
+   "end": 41.599,
+   "text": "But if a battery sits flat for too long, the sulfate builds up and cracks the plates.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.551,
+     "end": 36.693
+    },
+    {
+     "w": "if",
+     "start": 36.773,
+     "end": 36.853
+    },
+    {
+     "w": "a",
+     "start": 36.893,
+     "end": 36.933
+    },
+    {
+     "w": "battery",
+     "start": 37.133,
+     "end": 37.333
+    },
+    {
+     "w": "sits",
+     "start": 37.413,
+     "end": 37.653
+    },
+    {
+     "w": "flat",
+     "start": 37.733,
+     "end": 37.973
+    },
+    {
+     "w": "for",
+     "start": 38.053,
+     "end": 38.133
+    },
+    {
+     "w": "too",
+     "start": 38.213,
+     "end": 38.373
+    },
+    {
+     "w": "long,",
+     "start": 38.453,
+     "end": 39.013
+    },
+    {
+     "w": "the",
+     "start": 39.093,
+     "end": 39.173
+    },
+    {
+     "w": "sulfate",
+     "start": 39.253,
+     "end": 39.653
+    },
+    {
+     "w": "builds",
+     "start": 39.733,
+     "end": 40.013
+    },
+    {
+     "w": "up",
+     "start": 40.053,
+     "end": 40.293
+    },
+    {
+     "w": "and",
+     "start": 40.373,
+     "end": 40.453
+    },
+    {
+     "w": "cracks",
+     "start": 40.533,
+     "end": 40.853
+    },
+    {
+     "w": "the",
+     "start": 40.893,
+     "end": 40.933
+    },
+    {
+     "w": "plates.",
+     "start": 41.013,
+     "end": 41.733
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.949,
+   "end": 46.763,
+   "text": "So a start takes under three percent of the charge, and the alternator puts it back.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.949,
+     "end": 42.177
+    },
+    {
+     "w": "a",
+     "start": 42.337,
+     "end": 42.417
+    },
+    {
+     "w": "start",
+     "start": 42.497,
+     "end": 42.817
+    },
+    {
+     "w": "takes",
+     "start": 42.977,
+     "end": 43.137
+    },
+    {
+     "w": "under",
+     "start": 43.217,
+     "end": 43.457
+    },
+    {
+     "w": "three",
+     "start": 43.537,
+     "end": 43.697
+    },
+    {
+     "w": "percent",
+     "start": 43.777,
+     "end": 44.097
+    },
+    {
+     "w": "of",
+     "start": 44.137,
+     "end": 44.177
+    },
+    {
+     "w": "the",
+     "start": 44.217,
+     "end": 44.257
+    },
+    {
+     "w": "charge,",
+     "start": 44.337,
+     "end": 44.977
+    },
+    {
+     "w": "and",
+     "start": 45.097,
+     "end": 45.217
+    },
+    {
+     "w": "the",
+     "start": 45.257,
+     "end": 45.297
+    },
+    {
+     "w": "alternator",
+     "start": 45.377,
+     "end": 45.937
+    },
+    {
+     "w": "puts",
+     "start": 46.057,
+     "end": 46.177
+    },
+    {
+     "w": "it",
+     "start": 46.217,
+     "end": 46.257
+    },
+    {
+     "w": "back.",
+     "start": 46.337,
+     "end": 46.897
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.113,
+   "end": 50.598,
+   "text": "Follow along, because next we are building a door closer.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.113,
+     "end": 47.39
+    },
+    {
+     "w": "along,",
+     "start": 47.63,
+     "end": 48.03
+    },
+    {
+     "w": "because",
+     "start": 48.19,
+     "end": 48.35
+    },
+    {
+     "w": "next",
+     "start": 48.43,
+     "end": 48.83
+    },
+    {
+     "w": "we",
+     "start": 48.99,
+     "end": 49.07
+    },
+    {
+     "w": "are",
+     "start": 49.15,
+     "end": 49.23
+    },
+    {
+     "w": "building",
+     "start": 49.39,
+     "end": 49.55
+    },
+    {
+     "w": "a",
+     "start": 49.63,
+     "end": 49.71
+    },
+    {
+     "w": "door",
+     "start": 49.79,
+     "end": 50.03
+    },
+    {
+     "w": "closer.",
+     "start": 50.11,
+     "end": 50.75
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.948,
+   "end": 56.338,
+   "text": "A box of lead starts your car because lead plates in acid turn chemistry into electricity.",
+   "words": [
+    {
+     "w": "A",
+     "start": 50.948,
+     "end": 51.055
+    },
+    {
+     "w": "box",
+     "start": 51.175,
+     "end": 51.295
+    },
+    {
+     "w": "of",
+     "start": 51.375,
+     "end": 51.455
+    },
+    {
+     "w": "lead",
+     "start": 51.535,
+     "end": 51.775
+    },
+    {
+     "w": "starts",
+     "start": 51.855,
+     "end": 52.175
+    },
+    {
+     "w": "your",
+     "start": 52.255,
+     "end": 52.335
+    },
+    {
+     "w": "car",
+     "start": 52.535,
+     "end": 52.735
+    },
+    {
+     "w": "because",
+     "start": 52.815,
+     "end": 53.055
+    },
+    {
+     "w": "lead",
+     "start": 53.135,
+     "end": 53.375
+    },
+    {
+     "w": "plates",
+     "start": 53.535,
+     "end": 53.695
+    },
+    {
+     "w": "in",
+     "start": 53.775,
+     "end": 53.855
+    },
+    {
+     "w": "acid",
+     "start": 54.095,
+     "end": 54.335
+    },
+    {
+     "w": "turn",
+     "start": 54.415,
+     "end": 54.655
+    },
+    {
+     "w": "chemistry",
+     "start": 54.975,
+     "end": 55.295
+    },
+    {
+     "w": "into",
+     "start": 55.375,
+     "end": 55.535
+    },
+    {
+     "w": "electricity.",
+     "start": 55.775,
+     "end": 56.495
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.688,
+   "end": 64.657,
+   "text": "The cold weakens it. A motoring club says it is about a third weaker at freezing, and more than half weaker at minus eighteen Celsius.",
+   "words": [
+    {
+     "w": "The",
+     "start": 56.688,
+     "end": 56.848
+    },
+    {
+     "w": "cold",
+     "start": 56.928,
+     "end": 57.248
+    },
+    {
+     "w": "weakens",
+     "start": 57.328,
+     "end": 57.728
+    },
+    {
+     "w": "it.",
+     "start": 57.808,
+     "end": 58.018
+    },
+    {
+     "w": "A",
+     "start": 58.158,
+     "end": 58.238
+    },
+    {
+     "w": "motoring",
+     "start": 58.318,
+     "end": 58.558
+    },
+    {
+     "w": "club",
+     "start": 58.638,
+     "end": 58.878
+    },
+    {
+     "w": "says",
+     "start": 58.958,
+     "end": 59.198
+    },
+    {
+     "w": "it",
+     "start": 59.278,
+     "end": 59.358
+    },
+    {
+     "w": "is",
+     "start": 59.438,
+     "end": 59.518
+    },
+    {
+     "w": "about",
+     "start": 59.638,
+     "end": 59.758
+    },
+    {
+     "w": "a",
+     "start": 59.878,
+     "end": 59.998
+    },
+    {
+     "w": "third",
+     "start": 60.118,
+     "end": 60.238
+    },
+    {
+     "w": "weaker",
+     "start": 60.318,
+     "end": 60.638
+    },
+    {
+     "w": "at",
+     "start": 60.718,
+     "end": 60.798
+    },
+    {
+     "w": "freezing,",
+     "start": 60.878,
+     "end": 61.518
+    },
+    {
+     "w": "and",
+     "start": 61.598,
+     "end": 61.678
+    },
+    {
+     "w": "more",
+     "start": 61.758,
+     "end": 61.838
+    },
+    {
+     "w": "than",
+     "start": 61.958,
+     "end": 62.078
+    },
+    {
+     "w": "half",
+     "start": 62.238,
+     "end": 62.398
+    },
+    {
+     "w": "weaker",
+     "start": 62.438,
+     "end": 62.798
+    },
+    {
+     "w": "at",
+     "start": 62.878,
+     "end": 62.958
+    },
+    {
+     "w": "minus",
+     "start": 63.038,
+     "end": 63.358
+    },
+    {
+     "w": "eighteen",
+     "start": 63.438,
+     "end": 63.838
+    },
+    {
+     "w": "Celsius.",
+     "start": 63.998,
+     "end": 64.798
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.007,
+   "end": 68.117,
+   "text": "And congrats, you just built a car battery yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.007,
+     "end": 65.15
+    },
+    {
+     "w": "congrats,",
+     "start": 65.23,
+     "end": 66.03
+    },
+    {
+     "w": "you",
+     "start": 66.11,
+     "end": 66.19
+    },
+    {
+     "w": "just",
+     "start": 66.27,
+     "end": 66.43
+    },
+    {
+     "w": "built",
+     "start": 66.51,
+     "end": 66.59
+    },
+    {
+     "w": "a",
+     "start": 66.67,
+     "end": 66.75
+    },
+    {
+     "w": "car",
+     "start": 66.87,
+     "end": 66.99
+    },
+    {
+     "w": "battery",
+     "start": 67.07,
+     "end": 67.39
+    },
+    {
+     "w": "yourself.",
+     "start": 67.51,
+     "end": 68.27
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.467,
+   "end": 72.62,
+   "text": "A car battery can start an engine, but it cannot start a cold morning.",
+   "words": [
+    {
+     "w": "A",
+     "start": 68.467,
+     "end": 68.627
+    },
+    {
+     "w": "car",
+     "start": 68.707,
+     "end": 68.787
+    },
+    {
+     "w": "battery",
+     "start": 68.867,
+     "end": 69.267
+    },
+    {
+     "w": "can",
+     "start": 69.347,
+     "end": 69.507
+    },
+    {
+     "w": "start",
+     "start": 69.627,
+     "end": 69.747
+    },
+    {
+     "w": "an",
+     "start": 69.827,
+     "end": 69.907
+    },
+    {
+     "w": "engine,",
+     "start": 70.147,
+     "end": 70.627
+    },
+    {
+     "w": "but",
+     "start": 70.667,
+     "end": 70.707
+    },
+    {
+     "w": "it",
+     "start": 70.787,
+     "end": 70.947
+    },
+    {
+     "w": "cannot",
+     "start": 71.187,
+     "end": 71.427
+    },
+    {
+     "w": "start",
+     "start": 71.507,
+     "end": 71.667
+    },
+    {
+     "w": "a",
+     "start": 71.707,
+     "end": 71.747
+    },
+    {
+     "w": "cold",
+     "start": 71.827,
+     "end": 72.067
+    },
+    {
+     "w": "morning.",
+     "start": 72.147,
+     "end": 72.787
+    }
+   ]
+  }
+ ]
+}
