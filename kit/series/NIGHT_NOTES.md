@@ -5725,7 +5725,7 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   in progress, it cancels the run (a successful run takes 8.3-9.4 minutes, sometimes 12-14).
 - Posts: posts/ep169-rangehood.yml, ep170-ups.yml, ep171-tuningfork.yml (date 2026-12-09, `hold: [en.youtube, ar.youtube, ar.instagram,
   ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 169 "a UPS 🔋" / "يو بي إس 🔋",
-  170 "a tuning fork 🎵" / "شوكة رنانة 🎵", 171 "a swamp cooler ❄️" / "مكيّف صحراوي ❄️") went up with [skip ci] at 20:33 PT (one commit
+  170 "a tuning fork 🎵" / "شوكة رنانة 🎵", 171 "a swamp cooler ❄️" / "مكيّف صحراوي ❄️") went up with [skip ci] at 20:30 PT (04:30Z, commit 52cfbea6, one commit
   with this entry and the two new tools): EN 13:30 / 16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT, AR
   TikTok 09:30 / 12:30 / 15:30 PT, all Wed Dec 9, each converted back with `TZ=America/Los_Angeles date -d`. All 18 captions pass post.py's
   check_post and the whole `python3 scripts/post.py --preview` prints 0 PROBLEM lines. No posting run, no state/ep169-171.json.
