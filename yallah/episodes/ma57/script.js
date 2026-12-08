@@ -7,7 +7,7 @@ window.SCRIPT={"theme":"ma","ep":"57","L":{"lang":"Darija","TAB":"DARIJA","think
 {"dz":"Achmen noua3?","ar":"اشمن نوع؟","en":"Which kind?","who":"L","icon":"star"},
 {"dz":"B fromage, 3afak.","ar":"ب فروماج، عافاك.","en":"With cheese, please.","who":"A","icon":"heart"},
 {"dz":"Hiya skhouna!","ar":"هي سخونة!","en":"It is hot!","who":"L","icon":"thumbs_up"},
-{"dz":"Bnina!","ar":"بنينة!","en":"Delicious!","who":"A","icon":"smile"}
+{"dz":"Bnina!","ar":"بنينة!","en":"Yummy!","who":"A","icon":"smile"}
 ],
 "beats":[
 {"id":"h1","sp":"T","shot":"T","p":-1,"dz":"Pizza kay9olha lkoul! Walakin chkoun kay9olha s7i7? Bqa 7ta l-akhir!","ar":"Pizza كيقولها الكل! ولكن شكون كيقولها صحيح؟ بقا حتى للآخر!","gl":"Everyone says Pizza! But who says it right? Stay to the end!","board":["بيتزا","= ? ?"],"pre":0.25},
@@ -20,14 +20,14 @@ window.SCRIPT={"theme":"ma","ep":"57","L":{"lang":"Darija","TAB":"DARIJA","think
 {"id":"p04t","sp":"T","shot":"T","p":3,"dz":"Hiya skhouna!","ar":"هي سخونة!","pre":0.4},
 {"id":"p04k","sp":"L","shot":"K","p":3,"en":"It is hot!","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p05t","sp":"T","shot":"T","p":4,"dz":"Bnina!","ar":"بنينة!","pre":0.4},
-{"id":"p05k","sp":"A","shot":"K","p":4,"en":"Delicious!","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
+{"id":"p05k","sp":"A","shot":"K","p":4,"en":"Yummy!","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"rb0","shot":"R","round":0,"sil":0.7,"fx":"jingle","pre":0.25},
 {"id":"rc0","clip":"r0","sp":"T","shot":"R","round":0,"dz":"N3awdou!","ar":"نعاودو!","gl":"Quick quiz!","pre":0.05},
 {"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"I want a pizza.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_1","clip":"p02k","sp":"L","shot":"R","round":0,"row":1,"p":1,"en":"Which kind?","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"With cheese, please.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_3","clip":"p04k","sp":"L","shot":"R","round":0,"row":3,"p":3,"en":"It is hot!","fx":"ding2","pre":0.8,"post":0.12},
-{"id":"rc0_4","clip":"p05k","sp":"A","shot":"R","round":0,"row":4,"p":4,"en":"Delicious!","fx":"ding2","pre":0.8,"post":0.45},
+{"id":"rc0_4","clip":"p05k","sp":"A","shot":"R","round":0,"row":4,"p":4,"en":"Yummy!","fx":"ding2","pre":0.8,"post":0.45},
 {"id":"hb","shot":"H","sil":0.7,"fx":"drum","pre":0.2},
 {"id":"w0","sp":"T","shot":"H","pre":0.1,"dz":"Wdaba, lkelma s3iba dyal lyoum!","ar":"ودابا، الكلمة الصعيبة ديال اليوم!","gl":"And now, today's hard word!"},
 {"id":"tw","sp":"T","shot":"H","en":"Pizza.","pre":0.4},
