@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-07T22:32:03+00:00
+# Yallah Say Buffer channels, checked 2026-12-08T04:37:25+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -14,8 +14,8 @@
 - aishaqandisha-p1-en en.tiktok: sent, sent 2026-12-07T17:16:40.487Z, https://tiktok.com/@thedarktoldme/video/7716611501301271821
 - aishaqandisha-p2-en en.instagram: sent, sent 2026-12-07T21:06:36.750Z, https://www.instagram.com/reel/DgqWtClBUK7/
 - aishaqandisha-p2-en en.tiktok: sent, sent 2026-12-07T21:05:50.302Z, https://tiktok.com/@thedarktoldme/video/7716671017174813966
-- aishaqandisha-p3-en en.instagram: scheduled, due 2026-12-08T00:02:25.000Z
-- aishaqandisha-p3-en en.tiktok: scheduled, due 2026-12-08T00:00:05.000Z
+- aishaqandisha-p3-en en.instagram: sent, sent 2026-12-08T00:06:58.658Z, https://www.instagram.com/reel/DgqrQ-nypgX/
+- aishaqandisha-p3-en en.tiktok: sent, sent 2026-12-08T00:05:53.525Z, https://tiktok.com/@thedarktoldme/video/7716717450833841421
 - bahla-p1-en en.instagram: sent, sent 2026-11-29T17:10:04.355Z, https://www.instagram.com/reel/DgVVQ_BpkCI/
 - bahla-p1-en en.tiktok: sent, sent 2026-11-29T17:08:11.194Z, https://www.tiktok.com/@thedarktoldme/video/7713641051931675917
 - bahla-p2-en en.instagram: sent, sent 2026-11-29T21:04:28.129Z, https://www.instagram.com/reel/DgVwGEKt459/
@@ -104,6 +104,8 @@
 - failaka-p1-en en.tiktok: scheduled, due 2026-12-09T17:00:54.000Z
 - failaka-p2-en en.instagram: scheduled, due 2026-12-09T21:00:36.000Z
 - failaka-p2-en en.tiktok: scheduled, due 2026-12-09T21:01:18.000Z
+- failaka-p3-en en.instagram: scheduled, due 2026-12-10T00:00:58.000Z
+- failaka-p3-en en.tiktok: scheduled, due 2026-12-10T00:01:59.000Z
 - hoia-p1-en en.instagram: sent, sent 2026-12-03T17:15:52.664Z, https://www.instagram.com/reel/Dgfo9RLBj1m/
 - hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://www.tiktok.com/@thedarktoldme/video/7715126233750719758
 - hoia-p2-en en.instagram: sent, sent 2026-12-03T21:06:51.527Z, https://www.instagram.com/reel/DggDhwLh0XG/
