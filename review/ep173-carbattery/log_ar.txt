@@ -1,0 +1,7 @@
+carbattery_ar_sa: 76.89s, 2307 frames
+cover out/carbattery_ar_sa/cover.png: ['بطارية', 'سيارة'] (frame 0 of the video)
+video done in 272s
+audio done
+final out/carbattery_ar_sa/carbattery_ar_sa_final.mp4
+QA  duration 76.90s  loudness -13.9 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2307
+QA sheet out/carbattery_ar_sa/qa_sheet.png

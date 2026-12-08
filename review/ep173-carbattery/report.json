@@ -1,0 +1,236 @@
+{
+ "slug": "ep173-carbattery",
+ "kit": "carbattery",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your car starts because of a box of lead and acid.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A starter needs a big push of electricity. So how can a box of lead hold it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the box holds two kinds of lead plate in acid, and together they make electricity.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But one pair of plates, a cell, gives only about two volts. A car needs twelve.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So six cells sit in a row, and their volts add up to twelve point six.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But every start uses the plates up, and both kinds slowly turn into lead sulfate.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the engine's generator, the alternator, pushes electricity back in and runs the chemistry backwards.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But if a battery sits flat for too long, the sulfate builds up and cracks the plates.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a start takes under three percent of the charge, and the alternator puts it back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a door closer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A box of lead starts your car because lead plates in acid turn chemistry into electricity.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The cold weakens it. A motoring club says it is about a third weaker at freezing, and more than half weaker at minus eighteen Celsius.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a car battery yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A car battery can start an engine, but it cannot start a cold morning.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.73,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "8/213",
+   "mix_lines_off": [
+    "L 4 1 diff  | But one pair of plates, a cell, gives only about 2 volts. A car needs 12.",
+    "L 5 3 diff  | So, six cells sit in a row and their volts add up to 12.6.",
+    "L 9 1 diff  | So a start takes under 3% of the charge, and the alternator puts it back.",
+    "L11 1 diff  | A box of lead starts your car because lead plates and acid turn chemistry into electricity.",
+    "L12 2 diff  | The cold weakens it. A motoring club says it is about a third weaker at freezing and more than half weaker at -18 Celsius."
+   ],
+   "size_mb": 11.3,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "سيارتك تشتغل بسبب صندوق فيه رصاص وحمض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "المحرك يحتاج دفعة كهرباء قوية. طيب، كيف صندوق رصاص يحفظها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالصندوق فيه نوعين من ألواح الرصاص داخل حمض، وهم يسوّون كهرباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الخلية الوحدة تعطي فولتين، والسيارة تحتاج اثنا عشر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيركّبون ست خلايا ورا بعض، فتصير اثنا عشر فولت وستة من عشرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كل تشغيل يستهلك الألواح، وتتحول ببطء لكبريتات الرصاص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فلما يشتغل المحرك، الدينمو يرجّع الكهرباء، لأن التفاعل يمشي بالعكس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس لو ظل فاضي وقت طويل، الكبريتات تتراكم وتكسر الألواح.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالتشغيل ياخذ أقل من ثلاثة بالمية من الشحنة، والدينمو يعوّضها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني ذراع الباب الهيدروليكي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "صندوق الرصاص يشغّل سيارتك لأن ألواحه تحوّل الكيمياء لكهرباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "والبرد يضعفه. عند التجمّد يضعف بالثلث، وعند ثمانية عشر تحت الصفر بأكثر من النص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت بطارية سيارة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "البطارية تشغّل المحرك، بس ما تقدر تشغّل صباح بارد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.9,
+   "lufs": -13.9,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.1,
+   "cover": true
+  }
+ }
+}
