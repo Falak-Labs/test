@@ -1,0 +1,12 @@
+# Yallah Say, episode 57 (ma): five phrases, quiz, hard word (Pizza) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Pizza كيقولها الكل! ولكن شكون كيقولها صحيح؟ بقا حتى للآخر!
+T | p01t | بغيت بيتزا.
+T | p02t | اشمن نوع؟
+T | p03t | ب فروماج، عافاك.
+T | p04t | هي سخونة!
+T | p05t | بنينة!
+T | tw | Pizza.
+T | w6 | Good job! Pizza!
+T | v2 | كناكلو بيتزا نهار جمعة.
+T | Tsl | Peet... suh.

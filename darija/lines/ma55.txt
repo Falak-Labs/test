@@ -1,0 +1,12 @@
+# Yallah Say, episode 55 (ma): five phrases, quiz, hard word (Garage) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Garage: كنقولها Garaj؟ غلط! بقا حتى للآخر!
+T | p01t | حبس ف الكراج.
+T | p02t | واش الباب محلول؟
+T | p03t | هي صغيرة بزاف.
+T | p04t | فين هي الطوموبيل؟
+T | p05t | شكرا!
+T | tw | Garage.
+T | w6 | Good job! Garage!
+T | v2 | طوموبيلي ف الكراج.
+T | Tsl | Ga... razh.

@@ -1,0 +1,12 @@
+# Yallah Say, episode 57: the pupils' English lines that both dialects share (hard word: Pizza).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I want a pizza.
+L | p02k | Which kind?
+A | p03k | With cheese, please.
+L | p04k | It is hot!
+A | p05k | Delicious!
+A | w5 | Pizza!
+L | v1 | We eat pizza on Friday.
+L | Lw | Pizza!
+A | Asl | Peet... suh.
+L | Lsl | Peet... suh.

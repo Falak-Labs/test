@@ -1,0 +1,170 @@
+{
+ "title": "Places",
+ "slow_take": true,
+ "word": {
+  "full": "Garage",
+  "parts": [
+   "Ga",
+   "rage"
+  ],
+  "say": [
+   "guh",
+   "RAZH"
+  ],
+  "tts": [
+   "Ga",
+   "razh"
+  ],
+  "slow": "Ga... razh.",
+  "mean": "كراج",
+  "ar": {
+   "ma": "غراج",
+   "pa": "غراج"
+  }
+ },
+ "en": [
+  [
+   "Park in the garage.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Is the door open?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "It is too small.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Where is the car?",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Garage",
+  "mark": [
+   4,
+   6
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Garage: kanqolha Garaj? Ghalat! Bqa 7ta l-akhir!",
+    "Garage: كنقولها Garaj؟ غلط! بقا حتى للآخر!",
+    "Garage: do we say Garaj? Wrong! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "كراج",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Hbs f l-garaj.",
+    "حبس ف الكراج."
+   ],
+   [
+    "Wach l-bab m7loul?",
+    "واش الباب محلول؟"
+   ],
+   [
+    "Hiya sghira bzzaf.",
+    "هي صغيرة بزاف."
+   ],
+   [
+    "Fin hiya t-tomobil?",
+    "فين هي الطوموبيل؟"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My car is in the garage.",
+   "hot": [
+    5
+   ],
+   "dz": "Tomobili f l-garaj.",
+   "ar": "طوموبيلي ف الكراج."
+  },
+  "ah": [
+   "جا",
+   "راج"
+  ],
+  "mean": "كراج",
+  "hookq": "شنو الغلط؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Garage: bnqulha Garaj? Ghalat! Dallak la-akher!",
+    "Garage: بنقولها Garaj؟ غلط! ضلك للآخر!",
+    "Garage: do we say Garaj? Wrong! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "كراج",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wuqqef bel-garaj.",
+    "وقّف بالكراج."
+   ],
+   [
+    "Il-bab maftu7?",
+    "الباب مفتوح؟"
+   ],
+   [
+    "Hay sghire kteer.",
+    "هاي صغيرة كتير."
+   ],
+   [
+    "Wein es-sayyara?",
+    "وين السيارة؟"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My car is in the garage.",
+   "hot": [
+    5
+   ],
+   "dz": "Sayyarti bel-garaj.",
+   "ar": "سيارتي بالكراج."
+  },
+  "ah": [
+   "جا",
+   "راج"
+  ],
+  "mean": "كراج",
+  "hookq": "شو الغلط؟",
+  "stay": "ضلك للآخر!"
+ }
+}

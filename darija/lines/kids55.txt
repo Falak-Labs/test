@@ -1,0 +1,12 @@
+# Yallah Say, episode 55: the pupils' English lines that both dialects share (hard word: Garage).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Park in the garage.
+L | p02k | Is the door open?
+A | p03k | It is too small.
+L | p04k | Where is the car?
+A | p05k | Thank you!
+A | w5 | Garage!
+L | v1 | My car is in the garage.
+L | Lw | Garage!
+A | Asl | Ga... razh.
+L | Lsl | Ga... razh.

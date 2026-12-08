@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Pizza",
+  "parts": [
+   "Piz",
+   "za"
+  ],
+  "say": [
+   "PEET",
+   "suh"
+  ],
+  "tts": [
+   "Peet",
+   "suh"
+  ],
+  "slow": "Peet... suh.",
+  "mean": "بيتزا",
+  "ar": {
+   "ma": "بيتسا",
+   "pa": "بيتسا"
+  }
+ },
+ "en": [
+  [
+   "I want a pizza.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Which kind?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "With cheese, please.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "It is hot!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Pizza",
+  "mark": [
+   2,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Pizza kay9olha lkoul! Walakin chkoun kay9olha s7i7? Bqa 7ta l-akhir!",
+    "Pizza كيقولها الكل! ولكن شكون كيقولها صحيح؟ بقا حتى للآخر!",
+    "Everyone says Pizza! But who says it right? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بيتزا",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bghit pizza.",
+    "بغيت بيتزا."
+   ],
+   [
+    "Achmen noua3?",
+    "اشمن نوع؟"
+   ],
+   [
+    "B fromage, 3afak.",
+    "ب فروماج، عافاك."
+   ],
+   [
+    "Hiya skhouna!",
+    "هي سخونة!"
+   ],
+   [
+    "Bnina!",
+    "بنينة!"
+   ]
+  ],
+  "ph5": [
+   "Delicious!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We eat pizza on Friday.",
+   "hot": [
+    2
+   ],
+   "dz": "Kanakliw pizza nhar jm3a.",
+   "ar": "كناكلو بيتزا نهار جمعة."
+  },
+  "ah": [
+   "بيت",
+   "سا"
+  ],
+  "mean": "بيتزا",
+  "hookq": "شنو الغلط؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Pizza byi'ulha el-kull! Bas meen byi'ulha sa7? Dallak la-akher!",
+    "Pizza بيقولها الكل! بس مين بيقولها صح؟ ضلك للآخر!",
+    "Everyone says Pizza! But who says it right? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بيتزا",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Biddi pizza.",
+    "بدي بيتزا."
+   ],
+   [
+    "Ayy noo3?",
+    "أي نوع؟"
+   ],
+   [
+    "Ma3 jibne, law samaht.",
+    "مع جبنة، لو سمحت."
+   ],
+   [
+    "Hay sakhne!",
+    "هاي سخنة!"
+   ],
+   [
+    "Ta3me!",
+    "طعمة!"
+   ]
+  ],
+  "ph5": [
+   "Delicious!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We eat pizza on Friday.",
+   "hot": [
+    2
+   ],
+   "dz": "Bnakol pizza yom el-jum3a.",
+   "ar": "بناكل بيتزا يوم الجمعة."
+  },
+  "ah": [
+   "بيت",
+   "سا"
+  ],
+  "mean": "بيتزا",
+  "hookq": "شو الغلط؟",
+  "stay": "ضلك للآخر!"
+ }
+}
