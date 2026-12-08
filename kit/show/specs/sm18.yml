@@ -13,31 +13,40 @@ levels:
   - kit: faradaycage
     music: desert
     color: "#FFC857"
+    shot: 4.6                         # the microwave with its grid of holes and the waves inside (on screen 0.8-9 s in both languages)
+    still: 5.1
     en: {world: "THE KITCHEN", boss: "THE WAVES", sub: "METAL BOX  ·  WAVES STAY IN", unlocked: "A FARADAY CAGE",
-         stamp: "TINY HOLES", chips: [["120x", "WAVES VS HOLES"], ["2,000x", "LIGHT IS SMALLER"], ["1", "METAL BOX = A CAGE"]]}
+         stamp: "TINY HOLES", chips: [["120x", "WAVES VS HOLES"], ["2,000x", "LIGHT IS SMALLER"], ["1", "CLOSED METAL BOX"]]}
     ar: {world: "المطبخ", boss: "الموجات", sub: "صندوق معدن", unlocked: "قفص فاراداي",
-         stamp: "ثقوب صغيرة", chips: [["120x", "الموجات أطول"], ["2,000x", "الضوء أصغر"], ["1", "صندوق معدن = قفص"]]}
+         stamp: "ثقوب صغيرة", chips: [["120x", "الموجات أطول"], ["2,000x", "الضوء أصغر"], ["1", "صندوق معدن مقفول"]]}
   - kit: polarized
     music: oasis
     color: "#7CC4FF"
+    shot: 3.0                         # the lens with the stones showing through (on screen 2.2-4.5 s in both languages)
+    still: 3.5
+    flash_dim: 0.25                   # a pale lake window under the white stamp (sm07, sm08)
     en: {world: "THE LAKE", boss: "THE GLARE", sub: "UP AND DOWN  ·  NO SIDEWAYS", unlocked: "A LIGHT FILTER",
-         stamp: "SIDEWAYS LIGHT", chips: [["90", "DEGREES: THE TEST TURN"], ["1", "WAY LIGHT GETS THROUGH"], ["2", "BEST: WATER, ROADS"]]}
+         stamp: "SIDEWAYS LIGHT", chips: [["90°", "THE TEST TURN"], ["1", "WAY LIGHT PASSES"], ["2", "WATER AND ROADS"]]}
     ar: {world: "البحيرة", boss: "اللمعة", sub: "لفوق ولتحت بس", unlocked: "فلتر للضوء",
-         stamp: "ضوء للجنب", chips: [["90", "درجة: لفّة الاختبار"], ["1", "اتجاه يمرّ"], ["2", "الأفضل: موية وشارع"]]}
+         stamp: "ضوء للجنب", chips: [["90°", "لفّة الاختبار"], ["1", "اتجاه يمرّ"], ["2", "موية وشارع"]]}
   - kit: hearingaid
     music: arctic
     color: "#FF8F6B"
-    en: {world: "THE EAR", boss: "THE WHISTLE", sub: "KEEP SOUND IN  ·  NO WHISTLE", unlocked: "A SMALL CHIP",
-         stamp: "WEDDING MIC", chips: [["1990", "AROUND: THE CHIP"], ["1898", "FIRST ELECTRIC AID"], ["6 V", "ITS BATTERY"]]}
-    ar: {world: "الأذن", boss: "الصفير", sub: "شريحة صغيرة", unlocked: "شريحة صغيرة",
-         stamp: "مايك العرس", chips: [["36", "سنة عمر الشريحة"], ["128", "سنة أول جهاز"], ["6 V", "بطاريته"]]}
+    en: {shot: 3.1, still: 3.6,       # the wedding stage: the mic with sparks and the speaker (EN 3.0-4.2 s)
+         world: "THE EAR", boss: "THE WHISTLE", sub: "KEEP SOUND IN  ·  NO WHISTLE", unlocked: "A SMALL CHIP",
+         stamp: "WEDDING MIC", chips: [["1898", "FIRST ELECTRIC AID"], ["6 V", "ITS BATTERY"], ["1", "CHIP TAKES IT OUT"]]}
+    ar: {shot: 3.9, still: 4.4,       # the same stage, about 0.8 s later in Arabic (AR 3.5-5.0 s)
+         world: "الأذن", boss: "الصفير", sub: "شريحة صغيرة", unlocked: "شريحة صغيرة",
+         stamp: "مايك العرس", chips: [["128", "سنة: أول جهاز"], ["6 V", "بطاريته"], ["1", "شريحة تشيل الصفير"]]}
   - kit: spamfilter
     music: ondol
     color: "#6FE0C0"
+    shot: 2.5                         # the inbox with the red NEW! junk row (on screen 2.2-3.8 s in both languages)
+    still: 3.0
     en: {world: "THE INBOX", boss: "THE JUNK", sub: "TWO PILES  ·  WORDS COUNTED", unlocked: "A WORD COUNT",
-         stamp: "FREE PRIZE", chips: [["15", "MOST TELLING WORDS"], ["4", "JUNK IN ABOUT 1,750"], ["2", "PILES: GOOD AND JUNK"]]}
+         stamp: "JUNK MAIL", chips: [["15", "TELLING WORDS"], ["4", "OF ~1,750 GOT IN"], ["2", "PILES: GOOD, JUNK"]]}
     ar: {world: "الإيميل", boss: "المزعجة", sub: "عدّ الكلمات", unlocked: "عدّ الكلمات",
-         stamp: "جائزة مجانية", chips: [["15", "أقوى كلمات تدل"], ["4", "مرّت من حوالي 1,750"], ["2", "كومتين: سليمة ومزعجة"]]}
+         stamp: "رسالة مزعجة", chips: [["15", "أقوى كلمات تدل"], ["4", "مرّت من حوالي 1,750"], ["2", "كومتين: سليمة ومزعجة"]]}
 en:
   chip: "SURVIVAL MODE  ·  YOU VS THE NOISE"
   ribbon: "YOU VS THE NOISE"
@@ -49,7 +58,7 @@ en:
   promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
   cues: {sub: noise, stat: noise}
   emph: [WAVES, GLARE, WHISTLE, FOUR, KINDS, NOISE, CONGRATS, SURVIVED, KITCHEN, MICROWAVE, HOLES, LAKE, DARK, LENS, EAR, HEARING,
-         AID, MICROPHONE, INBOX, SPAMMERS, JUNK, FILTER, CAGE, CHIP, WORD, WORDS, COUNT, UNCLE'S, MORNING, PICTURES, LEVELS,
+         AID, AIDS, MICROPHONE, INBOX, SPAMMERS, JUNK, FILTER, CAGE, CHIP, WORD, WORDS, COUNT, UNCLE'S, MORNING, PICTURES, LEVELS,
          BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, WAITING, NEXT]
 ar:
   chip: "طور البقاء  ·  أنت ضد الإزعاج"
