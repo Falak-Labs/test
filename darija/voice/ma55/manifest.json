@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 160,
+ "requested_characters": 14,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
-  "tw",
-  "w6",
-  "v2",
-  "Tsl"
+  "p03t"
  ],
  "notes": [],
  "lines": [
@@ -61,10 +52,10 @@
    "id": "p03t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "هي صغيرة بزاف.",
+   "text": "هي كبيرة بزاف.",
    "characters": 14,
    "model": "eleven_v4",
-   "seconds": 1.92
+   "seconds": 2.0
   },
   {
    "id": "p04t",

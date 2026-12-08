@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 145,
+ "requested_characters": 15,
  "recorded_this_run": [
-  "h1",
-  "p01t",
-  "p02t",
-  "p03t",
-  "p04t",
-  "p05t",
-  "tw",
-  "w6",
-  "v2",
-  "Tsl"
+  "p03t"
  ],
  "notes": [],
  "lines": [
@@ -61,10 +52,10 @@
    "id": "p03t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "هاي صغيرة كتير.",
+   "text": "هاي كبيرة كتير.",
    "characters": 15,
    "model": "eleven_v4",
-   "seconds": 1.6
+   "seconds": 1.68
   },
   {
    "id": "p04t",

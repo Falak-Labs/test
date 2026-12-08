@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 139,
+ "requested_characters": 15,
  "recorded_this_run": [
-  "p01k",
-  "p02k",
-  "p03k",
-  "p04k",
-  "p05k",
-  "w5",
-  "v1",
-  "Lw",
-  "Asl",
-  "Lsl"
+  "p03k"
  ],
  "notes": [],
  "lines": [
@@ -52,10 +43,10 @@
    "id": "p03k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "It is too small.",
-   "characters": 16,
+   "text": "It is very big.",
+   "characters": 15,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.92
   },
   {
    "id": "p04k",
