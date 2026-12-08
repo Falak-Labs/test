@@ -2,7 +2,7 @@
 the air takes heat with it (like wet skin in a breeze); a small puddle touches too little air, so a fan pulls the hot air through a
 wet pad that spreads the water over a huge surface; the pad dries out, so a small pump lifts water from a tray to keep it wet; the
 cooled air carries the water with it and a room that fills up stops the drying, so a window cracked open gives the wet air a way out;
-it uses 60-80 percent less electricity than a central air conditioner but does little on a humid day; the name may come from the
+it uses far less electricity than an air conditioner (no figure: the lineup says none has a test behind it) but does little on a humid day; the name may come from the
 smell of algae in early units (the researched entry in kit/series/LINEUP.md).  Made-up room and parts, no brands.
 
 Sets: stage (hook: the cutaway cooler with hot air in and cold air out; break1: an air conditioner eating power, a glass of water and a
@@ -173,7 +173,7 @@ class SwampCooler(Room5, Mix, EpisodeV2):
         ("closer", "CONGRATS"): "مبروك",
         ("tag", "WORKS"): "يشتغل", ("tag", "NOTHING"): "اي"}}
     TEXT = {"en": {"follow": ("FOLLOW", "next: a car battery"),
-                   "stat": [("60-80%", "LESS ELECTRICITY THAN CENTRAL AC"), ("HUMID", "DAY: THE COOLING NEARLY STOPS")],
+                   "stat": [("FAR LESS", "ELECTRICITY THAN AN AIR CONDITIONER"), ("HUMID", "DAY: THE COOLING NEARLY STOPS")],
                    "L": {"name": "SWAMP COOLER", "hookc": "HOT AIR IN, COLDER AIR OUT", "padc": "THROUGH A WET PAD",
                          "acc": "AIR CONDITIONERS USE A LOT OF POWER", "whyc": "HOW CAN WATER COOL A ROOM?",
                          "evc1": "DRYING WATER TAKES HEAT WITH IT", "evc2": "LIKE WET SKIN IN A BREEZE",
@@ -189,7 +189,7 @@ class SwampCooler(Room5, Mix, EpisodeV2):
                          "u_tray": "TRAY", "u_heat": "HEAT", "u_skin": "WET SKIN", "u_hum": "HUMIDITY", "u_win": "WINDOW", "u_bar1": "AIR CON",
                          "u_bar2": "SWAMP COOLER", "u_humid": "HUMID DAY", "u_swamp": "SWAMP", "u_dry": "DRY"}},
             "ar_sa": {"follow": ("تابعنا", "الجاي: بطارية سيارة"),
-                      "stat": [("60-80", "بالمية أقل كهرباء من المكيّف المركزي"), ("رطب", "يوم رطب والتبريد يضعف")],
+                      "stat": [("أقل بكثير", "كهرباء من المكيّف العادي"), ("رطب", "يوم رطب والتبريد يضعف")],
                       "L": {"name": "مكيّف صحراوي", "hookc": "هوا حار يدخل وبارد يطلع", "padc": "من قطعة مبلولة",
                             "acc": "المكيّف العادي يصرف كهرباء كثير", "whyc": "كيف الموية تبرّد غرفة؟",
                             "evc1": "الموية لما تنشف تاخذ الحرارة", "evc2": "مثل الجلد المبلول مع الهوا",
