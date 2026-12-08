@@ -1,0 +1,233 @@
+{
+ "slug": "ep169-rangehood",
+ "kit": "rangehood",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Some range hoods blow the air right back into your kitchen.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Cooking fills the air with smoke and steam. So where does it go?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a hood sits over the stove, and a fan pulls the rising air up into it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But grease rides along with the air, and it would clog the fan and the pipes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a metal mesh filter sits in the way and catches the grease. You wash it often.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the air that gets through is still dirty.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a duct, which is a pipe, carries it up through the ceiling and out of the house.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But some kitchens have no way to run a duct.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a ductless hood pushes the air through a charcoal filter and sends it back. Charcoal cannot be washed, so you replace it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a UPS.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The smoke goes out through the duct. But a ductless hood only cleans the air and sends it back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Charcoal needs replacing about every six months at most. And the heat and steam stay in your kitchen.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a range hood yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A ductless hood does not get rid of your smoke. It just gives it a bath and sends it back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.13,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/209",
+   "mix_lines_off": [
+    "L 4 1 diff  | But Greece rides along with the air, and it would clog the fan and the pipes.",
+    "L14 1 diff  | A duckless hood does not get rid of your smoke. It just gives it a bath and sends it back."
+   ],
+   "size_mb": 10.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "بعض شفّاطات المطبخ ترجّع الهوا لنفس المطبخ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الطبخ يملّي الجو دخان وبخار. طيب، وين المفروض يروح؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فنحط غطاء فوق الموقد، ومروحة تسحب الهوا الطالع لفوق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الدهن يمشي مع الهوا، وعشان كذا يوسّخ المروحة والمواسير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فنحط فلتر معدني شبك يمسك الدهن، وتغسله كل شوي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الهوا اللي يعدّي لسّا مليان دخان وبخار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فنمدّ ماسورة، عشان تطلّع الدخان من السقف لبرّا البيت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس بعض المطابخ ما تقدر تركّب ماسورة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فنمرّر الهوا على فلتر فحم ونرجّعه للغرفة. والفحم ما ينغسل، عشان كذا نغيّره.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني اليو بي إس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الدخان يطلع من الماسورة. بس اللي بلا ماسورة يرجّع الهوا نظيف للغرفة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الفحم يحتاج تغيير كل ستة شهور على الأكثر. والحرارة والبخار يبقون في المطبخ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت شفّاط مطبخ بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الشفّاط اللي بلا ماسورة ما يتخلّص من دخانك، بس يغسله ويرجّعه لك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.47,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.5,
+   "cover": true
+  }
+ }
+}
