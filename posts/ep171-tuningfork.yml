@@ -1,0 +1,40 @@
+episode: 171
+date: 2026-12-09
+video:
+  en: media/ep171-tuningfork-en.mp4
+  ar: media/ep171-tuningfork-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-10T02:30:00Z"    # 18:30 PT Wed Dec 9, after 170 (16:00 PT; 170's line 10 promises this one)
+  title: "Why Is a Tuning Fork Shaped Like a U? 🎵"
+  text: |
+    A tuning fork is almost silent until its stem touches a table. 🎵
+    It rings one steady note, because steel rings the same note every time. Its two prongs swing apart and together, so where they join it hardly moves and you can hold it. The higher notes of a struck bar fade much faster in a fork, leaving one pure note. In open air the prongs push the air in opposite ways and cancel out, so you press the stem on a table, and the big flat table pushes much more air.
+    Tag the friend who never stays in tune 👇
+  next: "a swamp cooler ❄️"
+  seo: "Why is a tuning fork shaped like a U? A tuning fork rings one steady note, and musicians need a note that never changes, because steel rings the same note every time. But you must hold it, and a hand can stop a bar shaking, so a fork has two prongs that swing apart and together. Where they join, it hardly moves, so you can hold it. A struck bar also rings with higher notes that muddy the sound, but in a fork those higher notes fade much faster, leaving one pure note. In open air it is almost silent, because its prongs push the air in opposite ways and cancel out, so you press the stem on a table, and the big flat table pushes much more air. The first higher note is about six times higher, and it fades fast. The fork was invented in 1711. A tuning fork cannot play a song, it only tells the truth about one note. Congrats, you just built a tuning fork."
+  tags:
+    tiktok: "#tuningfork #music #sound #howitworks #learnontiktok"
+    instagram: "#tuningfork #music #sound #howitworks #science"
+    youtube: "#tuningfork #music #sound #howitworks"
+ar:
+  at:
+    default: "2026-12-09T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Thu Dec 10, 3 h after 170's (12:00 PT Wed Dec 9) (on hold, see above)
+    tiktok: "2026-12-09T23:30:00Z"     # 15:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش الشوكة الرنانة شكلها حرف يو؟ 🎵"
+  text: |
+    صوت الشوكة الرنانة ضعيف جدًا لحد ما تلمس طاولة! 🎵
+    ترنّ نغمة وحدة ثابتة، لأن الحديد يرنّ نفس النغمة كل مرة. وللشوكة ذراعين يتحركون عكس بعض، وعند القاعدة تقريبًا ما تتحرك فتمسكها. والنغمات العالية تختفي فيها أسرع وتبقى نغمة صافية. وفي الهوا الذراعين يدفعون الهوا عكس بعض فتلغي الدفعات بعضها، عشان كذا تحط ساقها على طاولة والطاولة الكبيرة تدفع هوا أكثر.
+    منشن اللي ما يثبت على نغمة 👇
+  next: "مكيّف صحراوي ❄️"
+  seo: "لماذا للشوكة الرنانة شكل حرف يو؟ ترنّ الشوكة الرنانة نغمة واحدة ثابتة، والموسيقي يحتاج إلى نغمة لا تتغير، والحديد يرنّ النغمة نفسها كل مرة. لكن لا بد من إمساكها، واليد قد توقف الاهتزاز، فللشوكة ذراعان يتحركان عكس بعضهما. وعند القاعدة لا تكاد تتحرك، فيمكن إمساكها. والقضيب المضروب يرنّ بنغمات أعلى معها فتخلّط الصوت، لكنها في الشوكة تختفي أسرع وتبقى نغمة واحدة صافية. وفي الهواء يكون صوتها ضعيفًا لأن الذراعين يدفعان الهواء في اتجاهين متعاكسين فتلغي الدفعات بعضها، لذلك تُوضع ساقها على طاولة، والطاولة الكبيرة تدفع هواء أكثر. وأول نغمة أعلى من النغمة الأساسية أعلى منها بنحو ست مرات، وتختفي بسرعة. وقد اختُرعت الشوكة الرنانة عام 1711. والشوكة لا تعزف أغنية، بل تقول لك الحقيقة عن نغمة واحدة. مبروك، لقد صنعت شوكة رنانة."
+  tags:
+    tiktok: "#الشوكة_الرنانة #موسيقى #صوت #علوم #معلومات"
+    instagram: "#الشوكة_الرنانة #موسيقى #صوت #علوم #معلومات"
+    youtube: "#الشوكة_الرنانة #موسيقى #صوت"

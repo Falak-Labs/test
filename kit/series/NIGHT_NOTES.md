@@ -5624,3 +5624,123 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   make another idea once their scripts are read.
 - Project doc claude/build-it-4-minute-show.md updated (status row 17, row 16's YouTube links from the ledger, the episode 17 format
   bullet, its shots, icons and voice cost, stock counts).
+
+
+## Dec 7 2026 (evening run, 18:37 PT): 169 the range hood, 170 the UPS, 171 the tuning fork (STYLE v4, Saudi-dialect Arabic; post Wed Dec 9 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 169-171 cannot go on Buffer
+  (the same wall as 131-168); nothing was dispatched to Buffer (no status, no metrics, no requeue, no post run) and the post files
+  went up with [skip ci]. How many builds went out today is not known (no Buffer reads).**
+- TODAY Mon Dec 7 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 8, so never take the date from the UTC clock),
+  TOMORROW Tue Dec 8 PT is full (160-165), and 166-168 (the midday run) hold Wednesday's first three slots, so 169-171 take WEDNESDAY
+  Dec 9 PT's last three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 9 / 00:00Z / 02:30Z Dec 10), AR Instagram 09:00 / 12:00 / 15:00 PT
+  (17:00Z / 20:00Z / 23:00Z Dec 9), AR TikTok 09:30 / 12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 9; 3 h after 168's 06:30 PT). Every
+  at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push; every lane scanned across posts/*.yml (188 files): the
+  nearest other post of the same language is 150 minutes away (169 after 168). The owner message says why the builds are on Wednesday
+  and not Tuesday: Tuesday is full (160-165). YouTube verified: all three hold it with `studio: 1`; Arabic Instagram + TikTok held.
+  NEXT FREE SLOTS: the midday run of Dec 8 (builds 172-174; 171's line 10 promises 172, a swamp cooler) takes THURSDAY Dec 10 PT's
+  first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 10), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z /
+  14:00Z Dec 10), AR TikTok 00:30 / 03:30 / 06:30 PT; the evening run of Dec 8 (175-177) takes Thursday's last three: EN 13:30 / 16:00 /
+  18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT, AR TikTok 09:30 / 12:30 / 15:30 PT. Verify them with `TZ=America/Los_Angeles date -d`.
+  Note for the show run: 169-171 carry post dates of Dec 9; `show/stock.py` does not look at post dates, so a show run must not use them
+  before their English posts and Studio uploads exist (lesson 8 of the Dec 7 midday entry).
+  After Dec 10 06:33Z the English allowance returns: the first run after that should read state/buffer-quota.json before assuming the wall.
+- Step 0: no status or metrics dispatched (an account under 60 requests gets posts only: Nov 29 rule; English 2, Arabic 0);
+  state/buffer-quota.json read before anything else; yt_desk check: nothing overdue; nothing requeued (no Buffer reads);
+  claude/build-it-performance.md got a dated Dec 8 entry (no reads, nothing new to compare).
+- LINEUP: 169-171 taken (pushed first, acb25e3b); this run appended 180 the lunar lander (a dated peg: Apollo 17 landed Dec 11, 1972; read
+  its entry before taking it), 181 the chess clock, 182 the steady camera (image stabilization) and 183 the standard railway gauge. Twelve
+  entries ahead after this run (172 the swamp cooler, 173 the car battery, 174 the door closer, 175 the fluorescent tube, 176 the shipping
+  container, 177 the power line, 178 the computer mouse, 179 the self-checkout, 180-183); the midday run of Dec 8 takes 172-174 and finds
+  nine ahead, the evening run takes 175-177 and finds six, so it must append at least three.
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`, committed 679387bb at 18:53 PT): EN 209 / 198 / 210 words (1,036 / 1,009 / 1,061
+  characters), AR 132 / 132 / 132 words (739 / 752 / 756); check_plain OK for all three. Facts, all from the LINEUP lines and their care
+  notes (claude/build-it-range-hood-dec-6.md, build-it-uninterruptible-power-supply-dec-6.md, build-it-tuning-fork-dec-6.md):
+  169 the range hood (a hood over the stove and a fan pull up the smoke and steam; grease would clog the fan and pipes, so a metal mesh
+  filter catches it and is washed; the air that gets through is still dirty, so a duct carries it through the ceiling and outside; some
+  kitchens cannot run a duct, so a ductless hood passes the air through a charcoal filter and sends it back; charcoal cannot be washed and
+  is replaced about every six months at most; the heat and steam stay in the kitchen; tag: a ductless hood does not get rid of your smoke,
+  it gives it a bath and sends it back); 170 the UPS (a battery in a box between the wall and the computer; a battery pushes electricity one
+  way and the wall pushes it back and forth, so an inverter turns battery power into wall power and a charger fills the battery; a slow switch
+  to the battery lets the computer go dark first, so a switch watches the wall and moves the computer over the moment the power dies; even a
+  fast switch leaves a tiny gap, so the best kind runs the computer from the battery all the time and the wall only keeps it full; a battery
+  lasts minutes, up to about fifteen, enough to save and shut down; no brand, no price, no "double conversion" jargon; tag: a UPS cannot
+  beat a blackout, it gives you time to hit save); 171 the tuning fork (almost silent until its stem touches a table; one steady note because
+  steel rings the same note every time; two prongs swing apart and together and where they join it hardly moves, so you can hold it; a struck
+  bar also rings higher notes that muddy the sound and in a fork they fade much faster; in open air the prongs push the air in opposite ways
+  and cancel, so the stem goes on a table, a big flat thing that pushes much more air; the first higher note is about six times higher and
+  fades fast; invented in 1711; tag: a tuning fork cannot play a song, it only tells the truth about one note).
+- Voices (ElevenLabs Miles / Mansour, voices.yml; one voice run per kit, no retakes, no credit failure; ups 02:59:28Z, tuningfork 02:59:45Z,
+  rangehood 03:04:13Z): rangehood EN 66.04 s / AR 67.38, ups EN 66.29 / AR 67.73, tuningfork EN 71.93 / AR 72.61 (the video is about 3.1 s
+  longer than the voice; tuningfork's English is the longest at 75.03 s but inside the 78.5 s gate, so it was not re-voiced). Script characters
+  sent: EN 3,106 (1,036 + 1,009 + 1,061), AR 2,247 (739 + 752 + 756). No ElevenLabs usage figure was read this run (calls to ElevenLabs stay
+  in Actions; the last reading on record is 343,423 of 613,234 characters on Dec 5 at 19:44Z; the plan resets Dec 22).
+- Voice checks: Arabic tools/check_ar_voice.py "weak lines: none" for all three. Hook check with the real voices (tools/check_hook.py): all
+  hook rules pass for all three kits in both languages. English hook 11 / 10 / 12 words spoken in 3.1 / 3.1 / 4.1 s, first problem told by
+  7.7 / 7.7 / 8.5 s (limit 9.5); Arabic hook 7 / 8 / 9 words in 3.8 / 3.1 / 4.4 s, first problem by 8.7 / 7.9 / 8.9 s (limit 10.0). The open
+  loops: line 2 asks "where does the smoke go", "how does a computer not notice the power dying", "why is it shaped like a U" and line 11
+  answers each.
+- Scenes (LOOK = 3; all three are `class X(Mix, EpisodeV2)` from kit/episodes/b3mix.py with STAT_XS, STAT_KEYS and STAT_W set; a new shared
+  helper file kit/episodes/b4util.py holds what the three scenes use (along, path_of, stream, beads, ramp_int, wave, curve, tile_wall, drop,
+  duck, bubble_bath, face, cloud_blob, arrow, arrow_path, fork_icon, rings, hand, note_sym)). Anchors all found in both languages, sweeps clean
+  (every frame drawn, slowest 0.52-0.58 s), save/restore balanced, covers inside the grid crop; EN covers "RANGE HOOD", "UPS", "TUNING FORK"
+  (two lines); AR "شفّاط مطبخ", "يو بي إس", "شوكة رنانة":
+  - rangehood.py (689 lines; sets kitchen, hood, mesh, duct, charcoal, stat, bath; a made-up kitchen, pot, stove and house, no brand, no faces
+    except the cartoon cloud in the bath): kitchen = hook, break1, cta, closer; hood = fix1 and break2; mesh = fix2 and break3; duct = fix3 and
+    break4; charcoal = fix4 and reveal (the charcoal pad is drawn inside a translucent canopy); stat = the six-month pad and the heat staying
+    in (cards "6" over MONTHS AT MOST FOR CHARCOAL and "HEAT" over STAYS IN YOUR KITCHEN; Arabic "6" over "شهور: أقصى عمر للفحم" and "حرارة"
+    over "تبقى في مطبخك"); bath = the smoke gets a bubble bath (tag).
+  - ups.py (761 lines; sets desk, circuit, stat, tag; a made-up monitor, wall plate and UPS box, no brand): desk = hook, break1, cta, reveal and
+    closer (a computer going dark, a clock, the box with its battery lit); circuit = fix1 to fix4 and their breaks on one dashed loop (the wall,
+    the box with battery, charger and inverter, a switch and the monitor; a one-way and a two-way wave; a slow switch with an eye watching the
+    wall; a fast switch with a tiny gap; the battery in the middle all the time); stat = a battery and a save button (cards "15" over MINUTES, AT
+    MOST and "SAVE" over YOUR WORK, THEN SHUT DOWN; Arabic "15" over "دقيقة على الأكثر" and "حفظ" over "شغلك وبعدين تطفّي"); tag = a monitor with a
+    save button.
+  - tuningfork.py (616 lines; sets stage, steel, hold, waves, air, stat, tag; a made-up fork, table, bar and hand, no brand, no faces): stage =
+    hook, break1, cta and closer (a fork on a table, rings of sound); steel = fix1 (a bar and a steady note line); hold = break2, fix2 and
+    reveal (a hand on a bar, then a fork whose two prongs swing apart and together); waves = break3 and fix3 (a struck bar's wave with six
+    higher notes that fade fast in a fork); air = break4 and fix4 (two prong waves that cancel in open air, then the stem on a table and a loud
+    wave); stat = a note wave and a six-times-higher wave (cards "6x" over FIRST HIGHER NOTE, ABOUT and "1711" over THE FORK WAS INVENTED; the
+    ARABIC video has one card, "6" over "مرات: أول نغمة أعلى", because its script has no sentence for the year, and the card sits in the middle
+    because it is alone); tag = a staff of notes that settles into one gold note.
+- Produce (produce.yml, force=true, en + ar, look 2; each dispatched as soon as that build's checks were done, the three runs overlapped):
+  rangehood run 47977550890 (dispatched 19:16 PT, collect commit 6e7eb382 at 03:51Z = 19:51 PT), ups run 47978491787 (19:24 PT, ad06977d at
+  03:55Z) and tuningfork run 47979401521 (19:31 PT, collect commit a626124f at 04:07Z = 20:07 PT). Each run: plan job 5.5 minutes (the checkout of the large repository), make
+  job 20-24 minutes with the three overlapping (the "Make the videos" step itself 12 minutes; video 327 s for rangehood), collect job about 8
+  minutes (its checkout again): about 35 minutes from dispatch to the commit, as in the midday run.
+- Reports (review/<slug>/report.json): all six ok, issues none, cover true, 1080x1920, 30 fps, -14.0 LUFS, true peaks -2.0 to -2.2 dBFS.
+  Seconds EN / AR (megabytes): rangehood 69.13 / 70.47 (10.7 / 10.5), ups 69.40 / 70.83 (12.6 / 12.2), tuningfork 75.03 / 75.70
+  (12.5 / 12.3); gates EN 61.0-78.5, AR 60.5-80.0. The report now carries its own Whisper (base) check of the English mix (`mix_word_errors`,
+  `mix_lines_off`): rangehood 2/209, ups 1/198, tuningfork 5/210 ("we're" for "we are", the letter U heard as "you", "seventeen eleven" as 1711). Whisper small on the final English mixes (new tool
+  kit/tools/verify_mix_small.py, about 30 s a build): rangehood 3/209 ("grease" heard as "Greece" in line 4, "ductless" as "duckless" in lines 9
+  and 14), ups 0/198, tuningfork 2/210 ("seventeen eleven" heard as 1711; not a voice fault). media/ is 2,074,657,175 (2.07 GB, 115 files) bytes with 169-171 (1,947,031,480 bytes with 166-168): nothing can be
+  retired while the English Instagram + TikTok posts sit behind the Buffer wall, so it grows about 70 MB per three builds; .git is 4.7 GB.
+- Viewed: the QA sheets of all six videos (the right picture under every beat), all six covers (titles inside the grid crop; tuning fork's
+  English title is on two lines), and the stat beats cut from the final mp4s with ffmpeg: rangehood EN ("6", then "HEAT" beside it over wavy
+  heat lines) and AR (6, then the heat card on the left), ups EN ("15", then "SAVE" over a save disk) and AR (15, then حفظ), tuningfork EN ("6x", then "1711" beside it over an old paper with a fork drawn on it) and AR (one "6" card, centred).
+- Pages: the "pages build and deployment" run 47985764995 on cad1383c (a descendant of the last produce commit a626124f) ended in success at
+  04:29:28Z (20:29 PT; it began at 04:20:15Z). Before it, the runs on a626124f, 936d2d22, d9acbe2e, e6138868, 06b1cc15, 0145c3fa and 44873e0f were each cancelled by the next push of
+  the other runners (the Higgsfield runner, yallah, darija and scary push to main every few minutes), so the gate needed a quiet window of
+  about nine minutes and opened 22 minutes after the last produce commit (04:07:48Z): do not push anything of your own while a Pages run is
+  in progress, it cancels the run (a successful run takes 8.3-9.4 minutes, sometimes 12-14).
+- Posts: posts/ep169-rangehood.yml, ep170-ups.yml, ep171-tuningfork.yml (date 2026-12-09, `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 169 "a UPS 🔋" / "يو بي إس 🔋",
+  170 "a tuning fork 🎵" / "شوكة رنانة 🎵", 171 "a swamp cooler ❄️" / "مكيّف صحراوي ❄️") went up with [skip ci] at 20:33 PT (one commit
+  with this entry and the two new tools): EN 13:30 / 16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT, AR
+  TikTok 09:30 / 12:30 / 15:30 PT, all Wed Dec 9, each converted back with `TZ=America/Los_Angeles date -d`. All 18 captions pass post.py's
+  check_post and the whole `python3 scripts/post.py --preview` prints 0 PROBLEM lines. No posting run, no state/ep169-171.json.
+- New tools (kit/tools): `verify_mix_small.py <kit> <english mp4>` (Whisper small on the final English mix, line by line, about 30 s; the
+  produce report only runs Whisper base) and `check_all.sh <kit>` (sweeps, save checks and covers in both languages, one after another through
+  the CPU slots, writing out/checks/<kit>_*.txt; run it in the background while you read the contact sheets).
+- Lessons for the next run: (1) a produce run is about 35 minutes from dispatch to its commit (plan 5.5 minutes, make 20 with three runs
+  overlapping, collect 8 with the same big checkout) and the Pages gate adds up to 10 more, so dispatch each build as soon as its checks pass
+  and write the notes while the runs go; (2) commit the WHOLE shared helper file before the first scene that imports from it: kit/episodes/
+  b4util.py got curve, rings, hand, note_sym and fork_icon after the rangehood commit, and the UPS commit had to carry them; (3) look 3 blooms
+  bright fills: a pure white or pale lamp, pot or steel part turns into a white blob, so use steel greys around #CBD5E1 and a low-alpha glow;
+  (4) the Arabic anchors match a NORMALISED SUBSTRING of the line, so a short key such as "يو" also hits "الكمبيوتر": use a longer word of the
+  same line ("اسمه"); (5) when the Arabic script has no sentence for a second stat card, give TEXT["ar_sa"]["stat"] one pair, centre that card
+  and its picture (STAT_XS second pair (540, ...), picture at x=540) and guard the second picture with `"s2" in T`; (6) Arabic labels inside
+  pictures use Western digits ("ذراع 1"), as the cards and the build number do; (7) `save_check.py` finds a lost `self._end(c)` or an
+  extra `c.restore()` that a sweep never shows: `_end` closes the panel clip AND the view, so a draw method must not restore after it;
+  (8) run `tools/check_all.sh <kit>` in the background and read the sheets meanwhile; (9) the report's own `mix_word_errors` already covers the
+  English mix, so Whisper small is a second look at what the base model got wrong ("grease" as "Greece", "ductless" as "duckless").

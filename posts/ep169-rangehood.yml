@@ -1,0 +1,40 @@
+episode: 169
+date: 2026-12-09
+video:
+  en: media/ep169-rangehood-en.mp4
+  ar: media/ep169-rangehood-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-09T21:30:00Z"    # 13:30 PT Wed Dec 9, after 168 (11:00 PT; 168's line 10 promises this one)
+  title: "Why Do Some Range Hoods Blow the Air Back? 🍳"
+  text: |
+    Some range hoods blow the air right back into your kitchen. 🍳
+    A fan pulls the smoke up into the hood, and a metal mesh catches the grease. A duct then carries the air out through the ceiling. But some kitchens cannot fit a duct, so a ductless hood pushes the air through a charcoal filter and sends it back. Charcoal cannot be washed, so you replace it about every six months at most, and the heat and steam stay in your kitchen.
+    Tag the friend whose kitchen smells like last night's dinner 👇
+  next: "a UPS 🔋"
+  seo: "Why do some range hoods blow the air back into the kitchen? Cooking fills the air with smoke and steam, so a hood sits over the stove and a fan pulls the rising air up into it. But grease rides along with the air and would clog the fan and the pipes, so a metal mesh filter catches the grease, and you wash it often. The air that gets through is still dirty, so a duct, which is a pipe, carries it up through the ceiling and out of the house. Some kitchens have no way to run a duct, so a ductless hood pushes the air through a charcoal filter and sends it back. Charcoal cannot be washed, so you replace it about every six months at most, and the heat and steam stay in your kitchen. A ductless hood does not get rid of your smoke, it just gives it a bath and sends it back. Congrats, you just built a range hood."
+  tags:
+    tiktok: "#rangehood #kitchen #cooking #howitworks #learnontiktok"
+    instagram: "#rangehood #kitchen #cooking #howitworks #science"
+    youtube: "#rangehood #kitchen #cooking #howitworks"
+ar:
+  at:
+    default: "2026-12-09T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Wed Dec 9, 3 h after 168's (06:00 PT Wed Dec 9) (on hold, see above)
+    tiktok: "2026-12-09T17:30:00Z"     # 09:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش بعض الشفّاطات ترجّع الهوا للمطبخ؟ 🍳"
+  text: |
+    بعض شفّاطات المطبخ ترجّع الهوا لنفس المطبخ! 🍳
+    المروحة تسحب الدخان لفوق، والفلتر المعدني يمسك الدهن، والماسورة تطلّع الهوا من السقف لبرّا البيت. بس بعض المطابخ ما تقدر تركّب ماسورة، فالشفّاط اللي بلا ماسورة يمرّر الهوا على فلتر فحم ويرجّعه. والفحم ما ينغسل، فتغيّره كل ستة شهور على الأكثر، والحرارة والبخار يبقون في مطبخك.
+    منشن اللي مطبخه كله ريحة أكل البارح 👇
+  next: "يو بي إس 🔋"
+  seo: "لماذا ترجع بعض شفاطات المطبخ الهواء إلى المطبخ؟ يملأ الطبخ الجو بالدخان والبخار، فيوضع غطاء فوق الموقد وتسحب مروحة الهواء الصاعد إليه. لكن الدهن يسير مع الهواء ويسدّ المروحة والمواسير، فيوضع فلتر معدني شبكي يمسك الدهن ويُغسل كل فترة. ويبقى الهواء الذي يعبر ملوّثًا، فتمتد ماسورة تُخرجه من السقف إلى خارج البيت. لكن بعض المطابخ لا تستطيع تركيب ماسورة، فيمرّر الشفاط الذي بلا ماسورة الهواء على فلتر فحم ويعيده إلى الغرفة. والفحم لا يُغسل، فيُستبدل كل ستة أشهر على الأكثر، وتبقى الحرارة والبخار في المطبخ. فالشفاط الذي بلا ماسورة لا يتخلص من الدخان، بل ينظفه ويعيده إليك. مبروك، لقد صنعت شفاط مطبخ."
+  tags:
+    tiktok: "#شفاط_المطبخ #مطبخ #طبخ #علوم #معلومات"
+    instagram: "#شفاط_المطبخ #مطبخ #طبخ #علوم #معلومات"
+    youtube: "#شفاط_المطبخ #مطبخ #طبخ"

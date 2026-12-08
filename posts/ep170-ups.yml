@@ -1,0 +1,40 @@
+episode: 170
+date: 2026-12-09
+video:
+  en: media/ep170-ups-en.mp4
+  ar: media/ep170-ups-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-10T00:00:00Z"    # 16:00 PT Wed Dec 9, after 169 (13:30 PT; 169's line 10 promises this one)
+  title: "How Does a Computer Survive a Blackout? 🔋"
+  text: |
+    One computer does not even blink when the power dies. 🔋
+    A UPS puts a battery in a box between the wall and the computer. An inverter turns battery power into wall power, a charger keeps the battery full, and a switch moves the computer to the battery the moment the wall goes dead. The best kind runs the computer from the battery all the time, so there is no gap at all. But a battery lasts only minutes, up to about fifteen, which is enough to save your work and shut down.
+    Tag the friend who lost an hour of work to a blackout 👇
+  next: "a tuning fork 🎵"
+  seo: "How does a computer survive a blackout? A computer needs power every second, so a UPS puts a battery in a box between the wall and the computer. But a battery pushes electricity one way, and the wall pushes it back and forth, so an inverter turns battery power into wall power, and a charger fills the battery. If the switch to the battery is slow, the computer goes dark first, so a switch watches the wall and moves the computer to the battery the moment the power dies. Even a fast switch leaves a tiny gap, so the best kind runs the computer from the battery all the time, and the wall only keeps it full. The battery takes over so fast that the computer never feels the gap. But a battery only lasts minutes, up to about fifteen, which is enough to save your work and shut down. A UPS cannot beat a blackout, it just gives you time to hit save. Congrats, you just built a UPS."
+  tags:
+    tiktok: "#ups #battery #computer #howitworks #learnontiktok"
+    instagram: "#ups #battery #computer #howitworks #science"
+    youtube: "#ups #battery #computer #howitworks"
+ar:
+  at:
+    default: "2026-12-09T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Wed Dec 9, 3 h after 169's (09:00 PT Wed Dec 9) (on hold, see above)
+    tiktok: "2026-12-09T20:30:00Z"     # 12:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف يظل الكمبيوتر شغّال لما تنقطع الكهرباء؟ 🔋"
+  text: |
+    فيه كمبيوتر ما يحس بشي لما تنقطع الكهرباء! 🔋
+    اليو بي إس بطارية في صندوق بين الجدار والكمبيوتر. العاكس يحوّل كهرباء البطارية لكهرباء مثل الجدار، والشاحن يعبّيها، ومفتاح ينقل الكمبيوتر للبطارية أول ما تنقطع الكهرباء. وأحسن نوع يشغّل الكمبيوتر من البطارية دايمًا، عشان ما تصير فجوة. بس البطارية تكفي دقايق، لحد خمس عشرة، تكفيك تحفظ شغلك وتطفّي.
+    منشن اللي ضاع شغله لما انقطعت الكهرباء 👇
+  next: "شوكة رنانة 🎵"
+  seo: "كيف يبقى الكمبيوتر شغالًا عند انقطاع الكهرباء؟ يحتاج الكمبيوتر إلى الكهرباء في كل ثانية، فيوضع جهاز اليو بي إس، وهو بطارية في صندوق بين الجدار والكمبيوتر. لكن البطارية تدفع الكهرباء في اتجاه واحد، والجدار يدفعها ذهابًا وإيابًا، فيحوّل العاكس كهرباء البطارية إلى كهرباء مثل كهرباء الجدار، ويعبّئها الشاحن. ولو كان التبديل إلى البطارية بطيئًا لانطفأ الكمبيوتر قبل ذلك، فيراقب مفتاح الجدار وينقل الكمبيوتر إلى البطارية لحظة انقطاع الكهرباء. وحتى المفتاح السريع يترك فجوة صغيرة، لذلك فأفضل نوع يشغّل الكمبيوتر من البطارية دائمًا. لكن البطارية تكفي دقائق، حتى خمس عشرة دقيقة، وهذا يكفي لحفظ عملك وإطفائه. فاليو بي إس لا يغلب انقطاع الكهرباء، بل يمنحك وقتًا لتضغط حفظ. مبروك، لقد صنعت جهاز يو بي إس."
+  tags:
+    tiktok: "#يو_بي_إس #كمبيوتر #بطارية #علوم #معلومات"
+    instagram: "#يو_بي_إس #كمبيوتر #بطارية #علوم #معلومات"
+    youtube: "#يو_بي_إس #كمبيوتر #بطارية"
