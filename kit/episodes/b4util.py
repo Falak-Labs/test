@@ -212,3 +212,71 @@ def fork_icon(c, x, y, s=1.0, a=1.0, ang=0.0, swing=0.0, glow=0.0):
     if glow > 0.01:
         add_glow(c, 0, -300, 190, "#7DD3FC", 0.4 * glow * a)
     c.restore()
+
+
+def curve(c, x0, x1, y, fn, col="#7DD3FC", a=1.0, w=6, step=6):
+    """A line y + fn(x) from x0 to x1 (fn gives the offset in pixels at x)."""
+    if a <= 0.01 or x1 <= x0:
+        return
+    pth = skia.Path()
+    x = x0
+    first = True
+    while x <= x1 + 0.01:
+        yy = y + fn(x)
+        if first:
+            pth.moveTo(x, yy)
+            first = False
+        else:
+            pth.lineTo(x, yy)
+        x += step
+    c.drawPath(pth, P(col, 0.28 * a, stroke=w + 8, blur=6))
+    c.drawPath(pth, P(col, a, stroke=w))
+
+
+def rings(c, x, y, t, t0, r0=30, r1=360, col="#7DD3FC", a=0.8, period=1.2, n=4, w=5, on=1.0, sx=1.0, sy=1.0):
+    """Sound rings spreading from (x, y) from t0 on, one every period / n seconds (sx, sy squash them into ovals)."""
+    if on <= 0.01 or t < t0:
+        return
+    for i in range(n):
+        age = (t - t0) - i * period / n
+        if age < 0:
+            continue
+        u = (age % period) / period
+        r = lerp(r0, r1, e_out(u))
+        c.save()
+        c.translate(x, y)
+        c.scale(sx, sy)
+        c.drawCircle(0, 0, r, P(col, a * on * (1 - u), stroke=w))
+        c.restore()
+
+
+def hand(c, x, y, s=1.0, a=1.0):
+    """A fist from the side gripping something that goes through it (draw the thing first); (x, y) = its middle; 100 x 90 at s = 1."""
+    if a <= 0.01 or s <= 0.01:
+        return
+    c.save()
+    c.translate(x, y)
+    c.scale(s, s)
+    c.drawRRect(rr(-50, -42, 100, 84, 26), P("#E8B48A", a))
+    for dy in (-14, 6, 26):
+        c.drawLine(-44, dy, 44, dy, P("#C98E5F", 0.9 * a, stroke=4))
+    c.drawRRect(rr(-52, -58, 64, 28, 14), P("#F0C29C", a))
+    c.drawRRect(rr(-50, -42, 100, 84, 26), P("#9A6B45", 0.5 * a, stroke=3))
+    c.restore()
+
+
+def note_sym(c, x, y, s=1.0, a=1.0, col="#FFFFFF", stem=True):
+    """A music note (a filled head, a stem and a flag); (x, y) = the middle of the head."""
+    if a <= 0.01 or s <= 0.01:
+        return
+    c.save()
+    c.translate(x, y)
+    c.rotate(-18)
+    c.drawOval(R(-17 * s, -12 * s, 34 * s, 24 * s), P(col, a))
+    c.restore()
+    if stem:
+        c.drawLine(x + 14 * s, y - 4 * s, x + 14 * s, y - 70 * s, P(col, a, stroke=5 * s))
+        pth = skia.Path()
+        pth.moveTo(x + 14 * s, y - 70 * s)
+        pth.cubicTo(x + 40 * s, y - 62 * s, x + 44 * s, y - 40 * s, x + 30 * s, y - 28 * s)
+        c.drawPath(pth, P(col, a, stroke=5 * s))
