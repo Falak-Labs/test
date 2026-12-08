@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-08T18:55:20+00:00
+# Yallah Say Buffer channels, checked 2026-12-08T22:27:56+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -24,8 +24,8 @@
 - bahla-p3-en en.tiktok: sent, sent 2026-11-30T00:05:15.453Z, https://www.tiktok.com/@thedarktoldme/video/7713748330307783949
 - banffsprings-p1-en en.instagram: sent, sent 2026-12-08T17:18:20.876Z, https://www.instagram.com/reel/DgshT91shKd/
 - banffsprings-p1-en en.tiktok: sent, sent 2026-12-08T17:12:58.875Z, https://tiktok.com/@thedarktoldme/video/7716982054990253325
-- banffsprings-p2-en en.instagram: scheduled, due 2026-12-08T21:02:43.000Z
-- banffsprings-p2-en en.tiktok: scheduled, due 2026-12-08T21:00:08.000Z
+- banffsprings-p2-en en.instagram: sent, sent 2026-12-08T21:06:48.484Z, https://www.instagram.com/reel/Dgs7c1shas0/
+- banffsprings-p2-en en.tiktok: sent, sent 2026-12-08T21:05:27.339Z, https://tiktok.com/@thedarktoldme/video/7717042037014433038
 - banffsprings-p3-en en.instagram: scheduled, due 2026-12-09T00:00:10.000Z
 - banffsprings-p3-en en.tiktok: scheduled, due 2026-12-09T00:02:02.000Z
 - baron-p1-en en.instagram: sent, sent 2026-11-24T17:14:11.546Z, https://www.instagram.com/reel/DgIducTN2_v/
@@ -106,6 +106,10 @@
 - failaka-p2-en en.tiktok: scheduled, due 2026-12-09T21:01:18.000Z
 - failaka-p3-en en.instagram: scheduled, due 2026-12-10T00:00:58.000Z
 - failaka-p3-en en.tiktok: scheduled, due 2026-12-10T00:01:59.000Z
+- habsqara-p1-en en.instagram: scheduled, due 2026-12-10T17:00:39.000Z
+- habsqara-p1-en en.tiktok: scheduled, due 2026-12-10T17:01:34.000Z
+- habsqara-p2-en en.instagram: scheduled, due 2026-12-10T21:01:11.000Z
+- habsqara-p2-en en.tiktok: scheduled, due 2026-12-10T21:01:15.000Z
 - hoia-p1-en en.instagram: sent, sent 2026-12-03T17:15:52.664Z, https://www.instagram.com/reel/Dgfo9RLBj1m/
 - hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://www.tiktok.com/@thedarktoldme/video/7715126233750719758
 - hoia-p2-en en.instagram: sent, sent 2026-12-03T21:06:51.527Z, https://www.instagram.com/reel/DggDhwLh0XG/
@@ -183,8 +187,8 @@
 - banffsprings-p1-ar ar.tiktok: sent, sent 2026-12-08T15:09:57.039Z, https://tiktok.com/@thedarktoldmear/video/7716950333913615629
 - banffsprings-p2-ar ar.instagram: sent, sent 2026-12-08T17:35:34.798Z, https://www.instagram.com/reel/DgsjWQ5Me7H/
 - banffsprings-p2-ar ar.tiktok: sent, sent 2026-12-08T17:35:11.005Z, https://tiktok.com/@thedarktoldmear/video/7716987786523413773
-- banffsprings-p3-ar ar.instagram: scheduled, due 2026-12-08T20:00:19.000Z
-- banffsprings-p3-ar ar.tiktok: scheduled, due 2026-12-08T20:00:29.000Z
+- banffsprings-p3-ar ar.instagram: sent, sent 2026-12-08T20:07:36.228Z, https://www.instagram.com/reel/Dgs0taKON8m/
+- banffsprings-p3-ar ar.tiktok: sent, sent 2026-12-08T20:06:36.114Z, https://tiktok.com/@thedarktoldmear/video/7717026835917262094
 - baron-p1-ar ar.instagram: sent, sent 2026-11-24T15:09:59.182Z, https://www.instagram.com/reel/DgIPgnRmeBa/
 - baron-p1-ar ar.tiktok: sent, sent 2026-11-24T15:08:06.609Z, https://www.tiktok.com/@thedarktoldmear/video/7711754542290980109
 - baron-p2-ar ar.instagram: sent, sent 2026-11-24T17:35:46.634Z, https://www.instagram.com/reel/DgIgPQFgNst/
@@ -264,6 +268,12 @@
 - failaka-p2-ar ar.tiktok: scheduled, due 2026-12-09T17:30:45.000Z
 - failaka-p3-ar ar.instagram: scheduled, due 2026-12-09T20:00:16.000Z
 - failaka-p3-ar ar.tiktok: scheduled, due 2026-12-09T20:01:25.000Z
+- habsqara-p1-ar ar.instagram: scheduled, due 2026-12-10T15:01:17.000Z
+- habsqara-p1-ar ar.tiktok: scheduled, due 2026-12-10T15:02:58.000Z
+- habsqara-p2-ar ar.instagram: scheduled, due 2026-12-10T17:31:33.000Z
+- habsqara-p2-ar ar.tiktok: scheduled, due 2026-12-10T17:30:09.000Z
+- habsqara-p3-ar ar.instagram: scheduled, due 2026-12-10T20:00:11.000Z
+- habsqara-p3-ar ar.tiktok: scheduled, due 2026-12-10T20:01:16.000Z
 - hoia-p1-ar ar.instagram: sent, sent 2026-12-03T15:28:08.616Z, https://www.instagram.com/reel/DgfcdoMoysT/
 - hoia-p1-ar ar.tiktok: sent, sent 2026-12-03T15:12:34.096Z, https://www.tiktok.com/@thedarktoldmear/video/7715095627478191373
 - hoia-p2-ar ar.instagram: sent, sent 2026-12-03T17:36:15.291Z, https://www.instagram.com/reel/DgfrexDi3Sy/
