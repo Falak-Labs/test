@@ -1,7 +1,13 @@
-carbattery_ar_sa: 76.89s, 2307 frames
+carbattery_ar_sa: 77.12s, 2313 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
 cover out/carbattery_ar_sa/cover.png: ['بطارية', 'سيارة'] (frame 0 of the video)
-video done in 272s
+video done in 363s
 audio done
 final out/carbattery_ar_sa/carbattery_ar_sa_final.mp4
-QA  duration 76.90s  loudness -13.9 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2307
+QA  duration 77.10s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2313
 QA sheet out/carbattery_ar_sa/qa_sheet.png
