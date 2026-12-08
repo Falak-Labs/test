@@ -1,0 +1,1173 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.395,
+ "words": 210,
+ "words_per_sec": 2.98,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.624,
+   "text": "A door can shut itself and never slam.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.071
+    },
+    {
+     "w": "door",
+     "start": 0.151,
+     "end": 0.391
+    },
+    {
+     "w": "can",
+     "start": 0.511,
+     "end": 0.631
+    },
+    {
+     "w": "shut",
+     "start": 0.711,
+     "end": 0.871
+    },
+    {
+     "w": "itself",
+     "start": 0.951,
+     "end": 1.431
+    },
+    {
+     "w": "and",
+     "start": 1.551,
+     "end": 1.671
+    },
+    {
+     "w": "never",
+     "start": 1.751,
+     "end": 1.991
+    },
+    {
+     "w": "slam.",
+     "start": 2.071,
+     "end": 2.791
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 2.974,
+   "end": 7.622,
+   "text": "People leave doors open. So how does a door shut itself without a slam?",
+   "words": [
+    {
+     "w": "People",
+     "start": 2.974,
+     "end": 3.274
+    },
+    {
+     "w": "leave",
+     "start": 3.394,
+     "end": 3.514
+    },
+    {
+     "w": "doors",
+     "start": 3.594,
+     "end": 3.914
+    },
+    {
+     "w": "open.",
+     "start": 3.994,
+     "end": 4.624
+    },
+    {
+     "w": "So",
+     "start": 4.744,
+     "end": 4.864
+    },
+    {
+     "w": "how",
+     "start": 5.184,
+     "end": 5.264
+    },
+    {
+     "w": "does",
+     "start": 5.344,
+     "end": 5.424
+    },
+    {
+     "w": "a",
+     "start": 5.504,
+     "end": 5.584
+    },
+    {
+     "w": "door",
+     "start": 5.744,
+     "end": 5.904
+    },
+    {
+     "w": "shut",
+     "start": 5.944,
+     "end": 6.064
+    },
+    {
+     "w": "itself",
+     "start": 6.144,
+     "end": 6.624
+    },
+    {
+     "w": "without",
+     "start": 6.784,
+     "end": 6.944
+    },
+    {
+     "w": "a",
+     "start": 6.984,
+     "end": 7.024
+    },
+    {
+     "w": "slam?",
+     "start": 7.104,
+     "end": 7.744
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.972,
+   "end": 13.478,
+   "text": "First comes a spring. Opening the door stores your push in it, and the spring pulls the door shut.",
+   "words": [
+    {
+     "w": "First",
+     "start": 7.972,
+     "end": 8.278
+    },
+    {
+     "w": "comes",
+     "start": 8.438,
+     "end": 8.598
+    },
+    {
+     "w": "a",
+     "start": 8.678,
+     "end": 8.718
+    },
+    {
+     "w": "spring.",
+     "start": 8.758,
+     "end": 9.362
+    },
+    {
+     "w": "Opening",
+     "start": 9.478,
+     "end": 9.798
+    },
+    {
+     "w": "the",
+     "start": 9.878,
+     "end": 9.918
+    },
+    {
+     "w": "door",
+     "start": 9.958,
+     "end": 10.278
+    },
+    {
+     "w": "stores",
+     "start": 10.358,
+     "end": 10.678
+    },
+    {
+     "w": "your",
+     "start": 10.758,
+     "end": 10.838
+    },
+    {
+     "w": "push",
+     "start": 10.918,
+     "end": 11.078
+    },
+    {
+     "w": "in",
+     "start": 11.158,
+     "end": 11.238
+    },
+    {
+     "w": "it,",
+     "start": 11.318,
+     "end": 11.558
+    },
+    {
+     "w": "and",
+     "start": 11.598,
+     "end": 11.638
+    },
+    {
+     "w": "the",
+     "start": 11.718,
+     "end": 11.758
+    },
+    {
+     "w": "spring",
+     "start": 11.798,
+     "end": 12.198
+    },
+    {
+     "w": "pulls",
+     "start": 12.358,
+     "end": 12.598
+    },
+    {
+     "w": "the",
+     "start": 12.638,
+     "end": 12.678
+    },
+    {
+     "w": "door",
+     "start": 12.798,
+     "end": 12.918
+    },
+    {
+     "w": "shut.",
+     "start": 12.998,
+     "end": 13.558
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.828,
+   "end": 17.71,
+   "text": "But a spring alone would pull the door shut fast, and it would slam.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.828,
+     "end": 13.937
+    },
+    {
+     "w": "a",
+     "start": 14.017,
+     "end": 14.097
+    },
+    {
+     "w": "spring",
+     "start": 14.257,
+     "end": 14.417
+    },
+    {
+     "w": "alone",
+     "start": 14.657,
+     "end": 14.897
+    },
+    {
+     "w": "would",
+     "start": 15.017,
+     "end": 15.137
+    },
+    {
+     "w": "pull",
+     "start": 15.217,
+     "end": 15.297
+    },
+    {
+     "w": "the",
+     "start": 15.377,
+     "end": 15.457
+    },
+    {
+     "w": "door",
+     "start": 15.537,
+     "end": 15.617
+    },
+    {
+     "w": "shut",
+     "start": 15.697,
+     "end": 16.017
+    },
+    {
+     "w": "fast,",
+     "start": 16.097,
+     "end": 16.737
+    },
+    {
+     "w": "and",
+     "start": 16.777,
+     "end": 16.817
+    },
+    {
+     "w": "it",
+     "start": 16.857,
+     "end": 16.897
+    },
+    {
+     "w": "would",
+     "start": 17.017,
+     "end": 17.137
+    },
+    {
+     "w": "slam.",
+     "start": 17.217,
+     "end": 17.857
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.06,
+   "end": 24.622,
+   "text": "So a piston pushes oil through small holes. Oil squeezes through slowly, so it works like a brake.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.06,
+     "end": 18.281
+    },
+    {
+     "w": "a",
+     "start": 18.521,
+     "end": 18.601
+    },
+    {
+     "w": "piston",
+     "start": 18.681,
+     "end": 19.081
+    },
+    {
+     "w": "pushes",
+     "start": 19.201,
+     "end": 19.481
+    },
+    {
+     "w": "oil",
+     "start": 19.561,
+     "end": 19.801
+    },
+    {
+     "w": "through",
+     "start": 19.881,
+     "end": 20.121
+    },
+    {
+     "w": "small",
+     "start": 20.281,
+     "end": 20.441
+    },
+    {
+     "w": "holes.",
+     "start": 20.521,
+     "end": 21.271
+    },
+    {
+     "w": "Oil",
+     "start": 21.351,
+     "end": 21.511
+    },
+    {
+     "w": "squeezes",
+     "start": 21.671,
+     "end": 22.071
+    },
+    {
+     "w": "through",
+     "start": 22.151,
+     "end": 22.391
+    },
+    {
+     "w": "slowly,",
+     "start": 22.471,
+     "end": 23.111
+    },
+    {
+     "w": "so",
+     "start": 23.271,
+     "end": 23.431
+    },
+    {
+     "w": "it",
+     "start": 23.511,
+     "end": 23.591
+    },
+    {
+     "w": "works",
+     "start": 23.671,
+     "end": 23.831
+    },
+    {
+     "w": "like",
+     "start": 23.911,
+     "end": 23.991
+    },
+    {
+     "w": "a",
+     "start": 24.071,
+     "end": 24.151
+    },
+    {
+     "w": "brake.",
+     "start": 24.231,
+     "end": 24.791
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.972,
+   "end": 29.538,
+   "text": "But a slow door can stop just short of closing, and the latch never clicks.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.972,
+     "end": 25.104
+    },
+    {
+     "w": "a",
+     "start": 25.144,
+     "end": 25.184
+    },
+    {
+     "w": "slow",
+     "start": 25.264,
+     "end": 25.504
+    },
+    {
+     "w": "door",
+     "start": 25.584,
+     "end": 25.824
+    },
+    {
+     "w": "can",
+     "start": 25.904,
+     "end": 26.064
+    },
+    {
+     "w": "stop",
+     "start": 26.224,
+     "end": 26.384
+    },
+    {
+     "w": "just",
+     "start": 26.464,
+     "end": 26.704
+    },
+    {
+     "w": "short",
+     "start": 26.824,
+     "end": 26.944
+    },
+    {
+     "w": "of",
+     "start": 27.024,
+     "end": 27.104
+    },
+    {
+     "w": "closing,",
+     "start": 27.184,
+     "end": 27.904
+    },
+    {
+     "w": "and",
+     "start": 27.944,
+     "end": 27.984
+    },
+    {
+     "w": "the",
+     "start": 28.064,
+     "end": 28.104
+    },
+    {
+     "w": "latch",
+     "start": 28.144,
+     "end": 28.464
+    },
+    {
+     "w": "never",
+     "start": 28.624,
+     "end": 28.864
+    },
+    {
+     "w": "clicks.",
+     "start": 28.944,
+     "end": 29.664
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.888,
+   "end": 34.654,
+   "text": "So the last few degrees get their own valve and speed, and the door finishes the job.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.888,
+     "end": 30.048
+    },
+    {
+     "w": "the",
+     "start": 30.128,
+     "end": 30.208
+    },
+    {
+     "w": "last",
+     "start": 30.328,
+     "end": 30.448
+    },
+    {
+     "w": "few",
+     "start": 30.528,
+     "end": 30.608
+    },
+    {
+     "w": "degrees",
+     "start": 30.688,
+     "end": 31.088
+    },
+    {
+     "w": "get",
+     "start": 31.168,
+     "end": 31.248
+    },
+    {
+     "w": "their",
+     "start": 31.368,
+     "end": 31.488
+    },
+    {
+     "w": "own",
+     "start": 31.568,
+     "end": 31.728
+    },
+    {
+     "w": "valve",
+     "start": 31.808,
+     "end": 32.048
+    },
+    {
+     "w": "and",
+     "start": 32.128,
+     "end": 32.208
+    },
+    {
+     "w": "speed,",
+     "start": 32.288,
+     "end": 32.928
+    },
+    {
+     "w": "and",
+     "start": 32.968,
+     "end": 33.008
+    },
+    {
+     "w": "the",
+     "start": 33.088,
+     "end": 33.128
+    },
+    {
+     "w": "door",
+     "start": 33.168,
+     "end": 33.488
+    },
+    {
+     "w": "finishes",
+     "start": 33.648,
+     "end": 34.048
+    },
+    {
+     "w": "the",
+     "start": 34.128,
+     "end": 34.208
+    },
+    {
+     "w": "job.",
+     "start": 34.288,
+     "end": 34.768
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.004,
+   "end": 38.476,
+   "text": "But someone can throw the door open, and it swings into the wall.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.004,
+     "end": 35.116
+    },
+    {
+     "w": "someone",
+     "start": 35.196,
+     "end": 35.436
+    },
+    {
+     "w": "can",
+     "start": 35.516,
+     "end": 35.676
+    },
+    {
+     "w": "throw",
+     "start": 35.756,
+     "end": 35.996
+    },
+    {
+     "w": "the",
+     "start": 36.036,
+     "end": 36.076
+    },
+    {
+     "w": "door",
+     "start": 36.156,
+     "end": 36.316
+    },
+    {
+     "w": "open,",
+     "start": 36.396,
+     "end": 36.876
+    },
+    {
+     "w": "and",
+     "start": 36.916,
+     "end": 36.956
+    },
+    {
+     "w": "it",
+     "start": 37.036,
+     "end": 37.116
+    },
+    {
+     "w": "swings",
+     "start": 37.276,
+     "end": 37.596
+    },
+    {
+     "w": "into",
+     "start": 37.676,
+     "end": 37.836
+    },
+    {
+     "w": "the",
+     "start": 37.876,
+     "end": 37.916
+    },
+    {
+     "w": "wall.",
+     "start": 37.996,
+     "end": 38.636
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.826,
+   "end": 43.848,
+   "text": "So a backcheck slows the opening swing near the end, and the door stops softly.",
+   "words": [
+    {
+     "w": "So",
+     "start": 38.826,
+     "end": 39.052
+    },
+    {
+     "w": "a",
+     "start": 39.292,
+     "end": 39.372
+    },
+    {
+     "w": "backcheck",
+     "start": 39.452,
+     "end": 39.932
+    },
+    {
+     "w": "slows",
+     "start": 40.012,
+     "end": 40.412
+    },
+    {
+     "w": "the",
+     "start": 40.452,
+     "end": 40.492
+    },
+    {
+     "w": "opening",
+     "start": 40.572,
+     "end": 40.892
+    },
+    {
+     "w": "swing",
+     "start": 40.972,
+     "end": 41.212
+    },
+    {
+     "w": "near",
+     "start": 41.292,
+     "end": 41.452
+    },
+    {
+     "w": "the",
+     "start": 41.492,
+     "end": 41.532
+    },
+    {
+     "w": "end,",
+     "start": 41.692,
+     "end": 42.172
+    },
+    {
+     "w": "and",
+     "start": 42.212,
+     "end": 42.252
+    },
+    {
+     "w": "the",
+     "start": 42.332,
+     "end": 42.412
+    },
+    {
+     "w": "door",
+     "start": 42.532,
+     "end": 42.652
+    },
+    {
+     "w": "stops",
+     "start": 42.812,
+     "end": 43.212
+    },
+    {
+     "w": "softly.",
+     "start": 43.292,
+     "end": 44.012
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.198,
+   "end": 47.959,
+   "text": "Follow along, because next we are building a fluorescent tube.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 44.198,
+     "end": 44.518
+    },
+    {
+     "w": "along,",
+     "start": 44.758,
+     "end": 45.158
+    },
+    {
+     "w": "because",
+     "start": 45.318,
+     "end": 45.478
+    },
+    {
+     "w": "next",
+     "start": 45.558,
+     "end": 45.958
+    },
+    {
+     "w": "we",
+     "start": 46.038,
+     "end": 46.118
+    },
+    {
+     "w": "are",
+     "start": 46.198,
+     "end": 46.278
+    },
+    {
+     "w": "building",
+     "start": 46.478,
+     "end": 46.678
+    },
+    {
+     "w": "a",
+     "start": 46.718,
+     "end": 46.758
+    },
+    {
+     "w": "fluorescent",
+     "start": 46.838,
+     "end": 47.398
+    },
+    {
+     "w": "tube.",
+     "start": 47.478,
+     "end": 48.118
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.309,
+   "end": 52.766,
+   "text": "A door shuts without a slam because a spring pulls it while oil slows it.",
+   "words": [
+    {
+     "w": "A",
+     "start": 48.309,
+     "end": 48.379
+    },
+    {
+     "w": "door",
+     "start": 48.459,
+     "end": 48.699
+    },
+    {
+     "w": "shuts",
+     "start": 48.779,
+     "end": 49.019
+    },
+    {
+     "w": "without",
+     "start": 49.099,
+     "end": 49.339
+    },
+    {
+     "w": "a",
+     "start": 49.379,
+     "end": 49.419
+    },
+    {
+     "w": "slam",
+     "start": 49.499,
+     "end": 49.979
+    },
+    {
+     "w": "because",
+     "start": 50.059,
+     "end": 50.299
+    },
+    {
+     "w": "a",
+     "start": 50.339,
+     "end": 50.379
+    },
+    {
+     "w": "spring",
+     "start": 50.459,
+     "end": 50.779
+    },
+    {
+     "w": "pulls",
+     "start": 50.859,
+     "end": 51.099
+    },
+    {
+     "w": "it",
+     "start": 51.179,
+     "end": 51.339
+    },
+    {
+     "w": "while",
+     "start": 51.499,
+     "end": 51.659
+    },
+    {
+     "w": "oil",
+     "start": 51.739,
+     "end": 51.979
+    },
+    {
+     "w": "slows",
+     "start": 52.139,
+     "end": 52.459
+    },
+    {
+     "w": "it.",
+     "start": 52.539,
+     "end": 52.939
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 53.116,
+   "end": 61.372,
+   "text": "Some fire doors are held open by a magnet. When the alarm sounds, the magnet lets go and the door shuts to help stop smoke and fire spreading.",
+   "words": [
+    {
+     "w": "Some",
+     "start": 53.116,
+     "end": 53.356
+    },
+    {
+     "w": "fire",
+     "start": 53.436,
+     "end": 53.676
+    },
+    {
+     "w": "doors",
+     "start": 53.756,
+     "end": 54.076
+    },
+    {
+     "w": "are",
+     "start": 54.156,
+     "end": 54.236
+    },
+    {
+     "w": "held",
+     "start": 54.316,
+     "end": 54.476
+    },
+    {
+     "w": "open",
+     "start": 54.556,
+     "end": 54.876
+    },
+    {
+     "w": "by",
+     "start": 54.956,
+     "end": 55.036
+    },
+    {
+     "w": "a",
+     "start": 55.076,
+     "end": 55.116
+    },
+    {
+     "w": "magnet.",
+     "start": 55.196,
+     "end": 55.716
+    },
+    {
+     "w": "When",
+     "start": 55.836,
+     "end": 55.916
+    },
+    {
+     "w": "the",
+     "start": 55.956,
+     "end": 55.996
+    },
+    {
+     "w": "alarm",
+     "start": 56.156,
+     "end": 56.316
+    },
+    {
+     "w": "sounds,",
+     "start": 56.396,
+     "end": 57.036
+    },
+    {
+     "w": "the",
+     "start": 57.076,
+     "end": 57.116
+    },
+    {
+     "w": "magnet",
+     "start": 57.196,
+     "end": 57.516
+    },
+    {
+     "w": "lets",
+     "start": 57.636,
+     "end": 57.756
+    },
+    {
+     "w": "go",
+     "start": 57.836,
+     "end": 58.076
+    },
+    {
+     "w": "and",
+     "start": 58.236,
+     "end": 58.316
+    },
+    {
+     "w": "the",
+     "start": 58.356,
+     "end": 58.396
+    },
+    {
+     "w": "door",
+     "start": 58.476,
+     "end": 58.636
+    },
+    {
+     "w": "shuts",
+     "start": 58.796,
+     "end": 59.116
+    },
+    {
+     "w": "to",
+     "start": 59.196,
+     "end": 59.276
+    },
+    {
+     "w": "help",
+     "start": 59.396,
+     "end": 59.516
+    },
+    {
+     "w": "stop",
+     "start": 59.676,
+     "end": 59.836
+    },
+    {
+     "w": "smoke",
+     "start": 59.916,
+     "end": 60.236
+    },
+    {
+     "w": "and",
+     "start": 60.316,
+     "end": 60.396
+    },
+    {
+     "w": "fire",
+     "start": 60.476,
+     "end": 60.796
+    },
+    {
+     "w": "spreading.",
+     "start": 60.876,
+     "end": 61.596
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 61.722,
+   "end": 64.688,
+   "text": "And congrats, you just built a door closer yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 61.722,
+     "end": 61.882
+    },
+    {
+     "w": "congrats,",
+     "start": 61.962,
+     "end": 62.762
+    },
+    {
+     "w": "you",
+     "start": 62.842,
+     "end": 62.922
+    },
+    {
+     "w": "just",
+     "start": 63.002,
+     "end": 63.082
+    },
+    {
+     "w": "built",
+     "start": 63.162,
+     "end": 63.322
+    },
+    {
+     "w": "a",
+     "start": 63.402,
+     "end": 63.442
+    },
+    {
+     "w": "door",
+     "start": 63.482,
+     "end": 63.642
+    },
+    {
+     "w": "closer",
+     "start": 63.722,
+     "end": 63.962
+    },
+    {
+     "w": "yourself.",
+     "start": 64.042,
+     "end": 64.842
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.038,
+   "end": 70.395,
+   "text": "A door closer always closes calmly, usually right after you remember your keys are inside.",
+   "words": [
+    {
+     "w": "A",
+     "start": 65.038,
+     "end": 65.185
+    },
+    {
+     "w": "door",
+     "start": 65.265,
+     "end": 65.345
+    },
+    {
+     "w": "closer",
+     "start": 65.425,
+     "end": 65.905
+    },
+    {
+     "w": "always",
+     "start": 65.985,
+     "end": 66.385
+    },
+    {
+     "w": "closes",
+     "start": 66.425,
+     "end": 66.865
+    },
+    {
+     "w": "calmly,",
+     "start": 66.985,
+     "end": 67.665
+    },
+    {
+     "w": "usually",
+     "start": 67.745,
+     "end": 68.145
+    },
+    {
+     "w": "right",
+     "start": 68.225,
+     "end": 68.385
+    },
+    {
+     "w": "after",
+     "start": 68.505,
+     "end": 68.625
+    },
+    {
+     "w": "you",
+     "start": 68.705,
+     "end": 68.785
+    },
+    {
+     "w": "remember",
+     "start": 68.865,
+     "end": 69.185
+    },
+    {
+     "w": "your",
+     "start": 69.305,
+     "end": 69.425
+    },
+    {
+     "w": "keys",
+     "start": 69.545,
+     "end": 69.665
+    },
+    {
+     "w": "are",
+     "start": 69.705,
+     "end": 69.745
+    },
+    {
+     "w": "inside.",
+     "start": 69.825,
+     "end": 70.545
+    }
+   ]
+  }
+ ]
+}
