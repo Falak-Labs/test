@@ -96,6 +96,9 @@ cold open, the thumbnail and the short's boss flashes show each world from `shot
 that picture cannot be read in half a second (sm06's storm barrier: two thin arms on a river, seen from above), take
 the build's clearest picture instead, even its problem (the storm pushing the sea over the dike). The middle of each
 thumbnail column sits behind the title, so a picture whose subject is high or low in the frame shows best.
+The cached pictures are drawn from the spec's `shot` / `still` when `prep` runs, so after you change one, run `fetch prep thumb`
+again before you judge them (sm18 looked at a stale cache and took it for a time-axis problem: `draw_world(t)` is the same picture
+as the build's own video at t).
 A world that is mostly white (sm07's washing machine close up) swallows the white stamp and the captions of its flash:
 give that level `flash_dim: 0.28` (it darkens the flashes only, not the thumbnail) and take its `still` from a moment
 where the machine is small on a dark wall, or the level card turns pale. A pale subject on a dark sky needs it too

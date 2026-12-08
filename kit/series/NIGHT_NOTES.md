@@ -5837,3 +5837,83 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   Arabic re-makes added about 25 MB more; moving the videos to Releases can not wait much longer; (9) run check_ar_voice on the FINAL
   Arabic voice after a trim: the trim re-voiced lines and one came back weak (31 %); a rewrite costs one voice run (about 4 minutes) and
   one Arabic-only produce, and it fits inside the 35 minutes another build is rendering.
+
+## Dec 8 2026 (show run, 13:17 PT): Survival Mode 18 "You vs the Noise" (sm18) for Wed Dec 9; the eighth show episode made only of STYLE v4 builds
+- TODAY Tue Dec 8 PT, TOMORROW Wed Dec 9 PT. Run 13:17-14:20 PT; hand-off done at 14:09 PT (main 8703d956 for the shorts, posts and
+  texts; `show` branch replaced by handoff.py).
+- Step 0. A Tools status run (48164417429, 13:22 PT; state commit 884ebe91) refreshed state/*.json: nothing new for the show. The
+  only failed show targets are still the Arabic TikTok posts of sm03 and sm04 ("potential spam"): not requeued, Arabic has 0 Buffer
+  requests. posts/sm11.yml to sm17.yml still hold all six targets (no state files for them). state/buffer-quota.json unchanged:
+  English 2, Arabic 0 (seen Dec 1 21:39Z), resets about Dec 10 (06:33Z / 08:15Z); no Buffer request was spent. `yt_desk.py check`
+  (read again at 14:09 PT): nothing overdue. The ledger shows the main chat uploaded sm17 on Dec 7 at 17:22 PT (Arabic) and 17:43 /
+  17:48 PT (English full / short) (ids in the project doc). list_triggers (enabled): the main chat's afternoon round is set for
+  00:45Z Dec 9 (16:45 PT today) and its evening round for 05:30Z (21:30 PT).
+- Pick: faradaycage (165), polarized (153), hearingaid (145), spamfilter (162): four STYLE v4 builds, Miles in English and Mansour
+  in Arabic, one calm voice through each cut. Idea: FOUR KINDS OF NOISE AND THE FOUR FILTERS THAT KEEP THEM OUT, "No waves. No glare.
+  No whistle." (بدون موجات. بدون لمعة. بدون صفير.). Order = the kitchen, the lake, the ear, the inbox. Worlds THE KITCHEN / THE LAKE /
+  THE EAR / THE INBOX (المطبخ / البحيرة / الأذن / الإيميل); bosses THE WAVES / THE GLARE / THE WHISTLE / THE JUNK (الموجات / اللمعة /
+  الصفير / المزعجة); cold-open stamps TINY HOLES / SIDEWAYS LIGHT / WEDDING MIC / JUNK MAIL (ثقوب صغيرة / ضوء للجنب / مايك العرس /
+  رسالة مزعجة); joke row `NOISE LEFT 0` (كم إزعاج بقي؟); line 8 "Four levels, and no noise left. Well, almost. Your uncle's good
+  morning pictures still get through." (the spam build's own last joke, said again). The three "No ..." lines name the first three
+  levels; the spam filter that keeps learning is the surprise of the final level. The ribbon carries a shield and the cold open's
+  crossed-out icons are the existing signal, sun and headphones: NO NEW ICON was drawn (all three read clearly in the finished cold
+  opens at 4 fps). Chips only from the builds' own scripts (120x, 2,000x, 1; 90°, 1, 2; 1898, 6 V, 1; 15, 4, 2; the Arabic L3 chip
+  "128 سنة: أول جهاز" is the Arabic script's own "قبل مية وثمان وعشرين سنة"). Rule for "free": 165 posts today Tue Dec 8 18:30 PT, 162
+  today 11:00 PT, 153 and 145 posted Dec 6 and Dec 5; all before the show goes public (Wed Dec 9 09:00 PT).
+- Spec lessons (also in kit/show/README.md and the project doc): (1) THE CACHED FLASH PICTURES ARE DRAWN FROM THE SPEC'S shot / still
+  WHEN `prep` RUNS. I set the shots after the first `fetch prep thumb`, then judged the old cache against the new numbers, saw
+  "mismatches" of 2.5 to 4 s and chased a time-axis theory for a quarter of an hour. There is none: `ep.draw_world(c, t)` is the same
+  picture as the build's own video at t (checked side by side on polarized, 1 s steps), and the builds' durations equal their
+  episodes' (76.23, 77.4, 72.13, 74.97 s in English). After any change of a shot run `fetch prep thumb` again. (2) Chip labels were
+  measured against the label font before the render (EN labels over about 18 characters shrank to about 21 px, "DEGREES: THE TEST
+  TURN" became "THE TEST TURN"); every chip now sits at 25 px or more. (3) The four Arabic boss cards were zoomed 4x: "المزعجة"
+  (a ج) clears "عدّ الكلمات" by a hair; kept. (4) Arabic stamps are words only.
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 756 characters / 147 words, AR 593 characters / 100 words. check_plain OK. Whisper
+  small (sherpa-onnx, model already in /home/claude/tts/asr): EN word differences 3/147, all "one/two/three" heard as digits; AR weak
+  lines none (2% to 9%, the usual dialect spellings). No retakes. Cost 1,349 voice characters (EN 756 + AR 593; closing lines reused),
+  one voice run (commit 7e6dda41, 21:37Z). ElevenLabs balance read before the job: 380,575 of 613,234 used (62.06%); the period
+  resets Dec 22.
+- Shots (flash + thumbnail), each language with its own time where the builds differ: faradaycage 4.6 / still 5.1 (the microwave with
+  its grid and the waves inside); polarized 3.0 / 3.5 with `flash_dim: 0.25` (the lens with the stones showing through); hearingaid EN
+  3.1 / 3.6, AR 3.9 / 4.4 (the wedding stage: the sparking microphone and the speaker; the Arabic build is about 0.8 s later);
+  spamfilter 2.5 / 3.0 (the inbox with its red NEW row).
+- Cuts (QA): English full 5:09.2 (-14.0 LUFS, true peak -2.1 dBFS; 92.0 MB from the mux, 84.9 MB after the copy re-encode at crf 22;
+  chapters 0:00 0:11 1:21 2:32 3:39 4:47), short 1:31.4 (-14.0, -2.1; 27.2 MB at crf 21); Arabic full 5:11.4 (-14.0, -2.1; 87.8 MB from
+  the mux, 81.4 MB at crf 22; chapters 0:00 0:13 1:24 2:31 3:39 4:48), short 1:35.9 (-14.0, -2.3; 27.4 MB). Looked at: the four stills
+  sheets before the long render, then frames pulled from the FINAL files: contact sheets every 4 s from both full cuts (two pages each),
+  every 3 s from both shorts, both cold opens at 4 fps, the three boss flashes of both shorts at 5 fps, the four level-clear panels of
+  each language (the frame 2 s into the beat, chips and labels cropped in), the last frame of all four cuts and both thumbnails: words
+  readable, nothing cut off, the right boss on each level, Arabic right to left (the thumbnail's four stamps read from the right: ثقوب
+  صغيرة first, under the microwave), the YouTube card on both shorts, the subscribe pill on the last frames. Things that look odd on a
+  sheet and are not defects: a sampled frame that lands on a stamp's slide-in or a cross-fade, and a clear panel whose chips are
+  still popping in. No blemish found. Render on 2 CPUs, the four cuts overlapping (13:50-14:05 PT): frames of the full cuts 462 s (EN)
+  and 469 s (AR), shorts 305 s (EN) and 316 s (AR). "Broken pipe / Error muxing a packet" at the end of the video step is harmless.
+- Fact check before the hand-off: every number and fact in the chips, the YouTube texts and the posts texts was found in the four
+  builds' own scripts: "about 120 times longer ... about 2,000 times smaller" (faradaycage lines 12), "90 degrees" (polarized 12),
+  "around 1990", "1898", "six-volt" (hearingaid; the Arabic script says "من حوالي ست وثلاثين سنة" and "قبل مية وثمان وعشرين سنة"),
+  "fifteen most telling words" and "only four of about 1,750 junk mails got through" (spamfilter 7 and 12).
+- Hand-off: media/sm18-en.mp4 + media/sm18-ar.mp4, posts/sm18.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at
+  18:30Z = 10:30 PT, both converted back to PT), kit/show/youtube/sm18.yml (date 2026-12-09), on main with [skip ci] (no posting run, no
+  Buffer request). handoff.py printed the four videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short
+  12:15 on Wed Dec 9 (again "push negotiation failed; proceeding anyway", then pushed, with GitHub's size warning for the two full
+  cuts). sheet.json answers 200 (5,731 bytes), and so do both full cuts, both thumbnails and both shorts, with the exact sizes
+  (84,902,782 / 81,399,192 / 152,667 / 147,794 / 27,244,484 / 27,367,782 bytes: English full, Arabic full, English thumbnail, Arabic
+  thumbnail, English short, Arabic short). The Arabic Instagram/TikTok text and the YouTube texts are in the narrator's easy dialect;
+  the Arabic TikTok text has no "يوتيوب".
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10. sm18's TikTok +
+  Instagram shorts stay on hold in posts/sm18.yml (its header says so), like sm11's to sm17's; a release now would only spend the last
+  2 requests. The owner's call: upgrade Buffer's API, or post media/sm11-*.mp4 to media/sm18-*.mp4 by hand (captions in posts/), or wait
+  for the reset. YouTube is not affected. The next show run (sm19, posts Thu Dec 10) should read state/buffer-quota.json first: after
+  Dec 10 06:33Z the English allowance returns.
+- Stock after sm18 (stock.py): the Mansour group lists 38 builds, 37 without hagiasophia. Free at the next run (Wed Dec 9, 13:17 PT),
+  by the rule above (a build may join if it posts before the show goes public): taipei, petronas, chairlift, resurfacer, eastgate,
+  bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all posted), offside (121), popcorn (123), blackbox
+  (124), dubaifountain (134), fanswitch (139), highlighter (146), tapexray (148), freezerburn, plasmaball, soapbubble (154-156),
+  studfinder (157), aerogel (159), rustspray, cottoncandy (160, 161), webcam, autofocus (163, 164) and greenwave, sonar, stiletto
+  (166-168), rangehood, ups, tuningfork (169-171) which post Wed Dec 9: 34. NOT free: swampcooler, carbattery, doorcloser (172-174 post
+  Thu Dec 10, the day sm19 posts). Ideas still stand: the wind (taipei, petronas, eastgate, bahrainwtc), crossings (harbourbridge,
+  akashi, chairlift), the factory (sodacan, floatglass, towercrane + one); the newer free builds (highlighter, tapexray, freezerburn,
+  plasmaball, soapbubble, studfinder, aerogel, rustspray, cottoncandy, webcam, autofocus) can make another idea once their scripts are
+  read.
+- Project doc claude/build-it-4-minute-show.md updated (status row 18, row 17's YouTube links from the ledger, the episode 18 format
+  bullet, its shots, icons and voice cost, the stale-cache lesson, stock counts).
