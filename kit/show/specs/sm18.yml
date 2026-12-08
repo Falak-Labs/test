@@ -1,0 +1,68 @@
+# Survival Mode 18: You vs the Noise. Four kinds of noise and the four filters that keep them out: the tiny holes in a microwave
+# door (the waves), the filter in polarized sunglasses (the glare), the chip in a hearing aid (the whistle) and a spam filter that
+# counts words (the junk). The order runs through a day: the kitchen, the lake, the ear, the inbox.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (165, 153, 145, 162): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang.
+# "No waves. No glare. No whistle." names the bosses of the first three levels (icons: signal, sun, headphones); the spam filter that
+# keeps learning is the surprise of the final level, and line 8 ends on it ("a count of words"; the uncle's good morning pictures
+# are the spam build's own joke: they still get through).
+# Worlds: the kitchen, the lake, the ear, the inbox. Bosses: the waves, the glare, the whistle, the junk.
+# Joke row: NOISE LEFT 0; line 8 says almost: your uncle's good morning pictures still get through.
+levels:
+  - kit: faradaycage
+    music: desert
+    color: "#FFC857"
+    en: {world: "THE KITCHEN", boss: "THE WAVES", sub: "METAL BOX  ·  WAVES STAY IN", unlocked: "A FARADAY CAGE",
+         stamp: "TINY HOLES", chips: [["120x", "WAVES VS HOLES"], ["2,000x", "LIGHT IS SMALLER"], ["1", "METAL BOX = A CAGE"]]}
+    ar: {world: "المطبخ", boss: "الموجات", sub: "صندوق معدن", unlocked: "قفص فاراداي",
+         stamp: "ثقوب صغيرة", chips: [["120x", "الموجات أطول"], ["2,000x", "الضوء أصغر"], ["1", "صندوق معدن = قفص"]]}
+  - kit: polarized
+    music: oasis
+    color: "#7CC4FF"
+    en: {world: "THE LAKE", boss: "THE GLARE", sub: "UP AND DOWN  ·  NO SIDEWAYS", unlocked: "A LIGHT FILTER",
+         stamp: "SIDEWAYS LIGHT", chips: [["90", "DEGREES: THE TEST TURN"], ["1", "WAY LIGHT GETS THROUGH"], ["2", "BEST: WATER, ROADS"]]}
+    ar: {world: "البحيرة", boss: "اللمعة", sub: "لفوق ولتحت بس", unlocked: "فلتر للضوء",
+         stamp: "ضوء للجنب", chips: [["90", "درجة: لفّة الاختبار"], ["1", "اتجاه يمرّ"], ["2", "الأفضل: موية وشارع"]]}
+  - kit: hearingaid
+    music: arctic
+    color: "#FF8F6B"
+    en: {world: "THE EAR", boss: "THE WHISTLE", sub: "KEEP SOUND IN  ·  NO WHISTLE", unlocked: "A SMALL CHIP",
+         stamp: "WEDDING MIC", chips: [["1990", "AROUND: THE CHIP"], ["1898", "FIRST ELECTRIC AID"], ["6 V", "ITS BATTERY"]]}
+    ar: {world: "الأذن", boss: "الصفير", sub: "شريحة صغيرة", unlocked: "شريحة صغيرة",
+         stamp: "مايك العرس", chips: [["36", "سنة عمر الشريحة"], ["128", "سنة أول جهاز"], ["6 V", "بطاريته"]]}
+  - kit: spamfilter
+    music: ondol
+    color: "#6FE0C0"
+    en: {world: "THE INBOX", boss: "THE JUNK", sub: "TWO PILES  ·  WORDS COUNTED", unlocked: "A WORD COUNT",
+         stamp: "FREE PRIZE", chips: [["15", "MOST TELLING WORDS"], ["4", "JUNK IN ABOUT 1,750"], ["2", "PILES: GOOD AND JUNK"]]}
+    ar: {world: "الإيميل", boss: "المزعجة", sub: "عدّ الكلمات", unlocked: "عدّ الكلمات",
+         stamp: "جائزة مجانية", chips: [["15", "أقوى كلمات تدل"], ["4", "مرّت من حوالي 1,750"], ["2", "كومتين: سليمة ومزعجة"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE NOISE"
+  ribbon: "YOU VS THE NOISE"
+  ribbon_icon: shield
+  ribbon_crossed: false
+  no_icons: [signal, sun, headphones]
+  result_label: "NOISE LEFT"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: noise, stat: noise}
+  emph: [WAVES, GLARE, WHISTLE, FOUR, KINDS, NOISE, CONGRATS, SURVIVED, KITCHEN, MICROWAVE, HOLES, LAKE, DARK, LENS, EAR, HEARING,
+         AID, MICROPHONE, INBOX, SPAMMERS, JUNK, FILTER, CAGE, CHIP, WORD, WORDS, COUNT, UNCLE'S, MORNING, PICTURES, LEVELS,
+         BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد الإزعاج"
+  ribbon: "أنت ضد الإزعاج"
+  ribbon_icon: shield
+  ribbon_crossed: false
+  no_icons: [signal, sun, headphones]
+  result_label: "كم إزعاج بقي؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "الإزعاج", stat: "إزعاج"}
+  emph: ["موجات", "لمعة", "صفير", "أربعة", "أنواع", "الإزعاج", "ومبروك", "نجوت", "المطبخ", "الميكروويف", "ثقوب", "البحيرة",
+         "الغامقة", "العدسة", "الأذن", "السمع", "لمايكه", "الإيميل", "المزعج", "الفلتر", "قفص", "شريحة", "كلمات", "عمك",
+         "صور", "الصباح", "إزعاج", "مراحل", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
