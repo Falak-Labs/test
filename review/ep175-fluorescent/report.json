@@ -1,0 +1,232 @@
+{
+ "slug": "ep175-fluorescent",
+ "kit": "fluorescent",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A fluorescent tube works by making light that you cannot see.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A little mercury gas makes it. So why does the tube look white?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the glass is coated inside with a white powder. It soaks up the invisible light and glows white.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the more current this gas carries, the more it lets through, so the current would run away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a ballast, a small box, holds the current down, like a tap turned almost closed.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the glow needs a push to start, like striking a match.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a starter warms both ends first, then sends a quick pulse that strikes the glow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the tube has a cost. It holds a little mercury, a metal that harms nature.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So countries that joined a United Nations treaty on mercury agreed end dates for making these lamps.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a shipping container.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The white comes from the powder, which works like a translator for light.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "These tubes first went on sale in nineteen thirty-eight. The last end date for long ones is twenty twenty-seven.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a fluorescent tube yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A fluorescent tube flickers a little first, as if it is thinking.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.5,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "6/203",
+   "mix_lines_off": [
+    "L12 6 diff  | These tubes first went on sale in 1938. The last end date for long ones is 2027."
+   ],
+   "size_mb": 11.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "لمبة الفلورسنت تشتغل بضوء ما تقدر تشوفه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "غاز فيه شوية زئبق يسوّيه. طيب، ليش ضوءها أبيض؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالزجاج مغطّى من جوّا بمسحوق أبيض. المسحوق ياخذ الضوء الخفي ويحوّله لضوء أبيض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الغاز فيه مشكلة: كل ما مرّ تيار أكثر، صار يمرّر أكثر وأكثر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيركّبون علبة اسمها بالاست، تمسك التيار مثل حنفية شبه مقفلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس التوهّج يحتاج شرارة عشان يبدأ، مثل عود الكبريت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالستارتر يسخّن طرفي الأنبوب أول، وبعدين يرسل نبضة تبدأ التوهّج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس داخل الأنبوب شوية زئبق، ومعدن الزئبق يضرّ الطبيعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فدول انضمّت لاتفاقية للأمم المتحدة عن الزئبق، واتفقت على تواريخ لإيقاف صنع هذي اللمبات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني حاوية الشحن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الأبيض يجي من المسحوق، لأنه يترجم الضوء الخفي لضوء نشوفه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بدأ بيعها سنة ألف وتسعمية وثمانية وثلاثين. وموعد إيقاف الطويلة منها ألفين وسبعة وعشرين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت لمبة فلورسنت بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "اللمبة دايمًا ترمش شوي أول، كأنها تفكّر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.97,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.1,
+   "cover": true
+  }
+ }
+}

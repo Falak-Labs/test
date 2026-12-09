@@ -1,0 +1,232 @@
+{
+ "slug": "ep177-powerline",
+ "kit": "powerline",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A bird can sit on a wire with thousands of volts and be fine.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "That much push could hurt a person. So why is the bird fine?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Current only flows across a voltage difference, like water down a slope. Both feet share one wire, so nothing pushes current through the bird.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a big bird can touch two wires. Then its body joins two voltages, and current can flow through it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So utilities space the wires far apart, sized for an eagle.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a bird touching a wire and a part of the pole joined to the ground joins two voltages.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So where there is no room, crews cover the wire and its holder, so a bird cannot touch them.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But birds perch anywhere, even in risky spots.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So perch guards nudge birds to safer spots, as a second choice.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a computer mouse.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A bird is fine because only a difference in voltage makes current flow. But a power line is never something for a person to touch.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The gap is at least sixty inches across and forty inches up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a power line yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "The bird has no idea how brave it looks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.2,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/205",
+   "mix_lines_off": [
+    "L12 2 diff  | The gap is at least 60 inches across and 40 inches up."
+   ],
+   "size_mb": 12.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "طير يقعد على سلك فيه آلاف الفولت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "هذا يضرّ الإنسان. طيب، ليش الطير ما يتأذى؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "التيار ما يمشي إلا بفرق في الفولت، مثل موية تنزل من منحدر. ورجلين الطير على سلك، فما فيه فرق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الطير الكبير ممكن يلمس سلكين، فيربط جسمه بين فولتين ويمرّ فيه التيار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فتبعّد الشركات الأسلاك عن بعض بمسافة تكفي نسر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو لمس الطير سلك وجزء موصول بالأرض، يربط بين فولتين كمان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فإذا ما فيه مجال، يغطّون السلك والعازل عشان ما يلمسهم الطير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الطيور تقعد في أي مكان، حتى الأماكن الخطرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فبعض الأعمدة فيها واقيات تدفعها لمكان أسلم، بس هي خيار ثاني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني ماوس الكمبيوتر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الطير بخير لأن التيار يحتاج فرق في الفولت. وخط الكهرباء ما يلمسه إنسان أبدًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بين الأسلاك ستين إنش بالعرض وأربعين للأعلى على الأقل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا بنيت خط كهرباء بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الطير ما يدري كم يبان شجاع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.03,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.3,
+   "cover": true
+  }
+ }
+}

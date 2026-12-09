@@ -1,0 +1,236 @@
+{
+ "slug": "ep176-container",
+ "kit": "container",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Most ship cargo was still loaded by hand in the nineteen fifties.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "That was slow and costly. So why are all shipping containers the same size?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the cargo goes into one big box that a crane lifts whole, with no crew of twenty packing each sack.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But boxes of every size will not stack, or fit the next ship, truck or train.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So an international standard fixed the sizes: eight feet wide and eight and a half feet high.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a tall stack on a rocking ship could slide apart.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So each corner has a hole, and a twistlock turns a quarter turn inside it, locking the boxes together.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But ships were built for loose cargo, not for stacks of boxes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a tanker was refitted, and in nineteen fifty-six it carried fifty-eight boxes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a power line.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Every box is the same size so any crane, truck, train or ship can handle it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "One page says hand loading cost five dollars and eighty-six cents a ton, and boxes cut it to sixteen cents.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a shipping container yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A shipping container is a boring box, and that is why it works.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.5,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "22/206",
+   "mix_lines_off": [
+    "L 1 2 diff  | Most ship cargo was still loaded by hand in the 1950s.",
+    "L 5 5 diff  | So an international standard fixed the sizes, 8 feet wide and 8.5 feet high.",
+    "L 7 2 diff  | So each corner has a hole and a twist lock turns a quarter turn inside it, locking the boxes together.",
+    "L 9 5 diff  | So a tanker was refitted, and in 1956 it carried 58 boxes.",
+    "L12 8 diff  | One page says, \"Handloading cost $5.86 a ton, and boxes cut it to 16 cents.\""
+   ],
+   "size_mb": 12.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "في الخمسينات كانوا يحمّلون أغلب بضائع السفن بالإيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "وهذا بطيء وغالي. طيب، ليش كل الحاويات بنفس الحجم؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فيحطّون الحمولة في صندوق كبير، عشان ترفعه الرافعة كامل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الصناديق المختلفة ما تنرصّ، وما تناسب الشاحنة ولا القطار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فجا معيار دولي: عرضه ثمانية أقدام، وارتفاعه ثمانية أقدام ونص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كومة عالية على سفينة تهتز ممكن تنزلق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فكل ركن فيه فتحة، وقفل يدور ربع لفة داخلها فيثبّت الصناديق ببعض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس السفن مبنية للأكياس والبراميل، مو لصناديق ضخمة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فعدّلوا ناقلة نفط، وسنة ألف وتسعمية وستة وخمسين حملت ثمانية وخمسين صندوق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني خط كهرباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "كل الصناديق بنفس الحجم، عشان أي رافعة وشاحنة وقطار وسفينة تتعامل مع أي صندوق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "تقول صفحة: بالإيد كان الطن يكلّف خمسة دولارات وست وثمانين سنت. وبالصناديق ستة عشر سنت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت حاوية شحن بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "حاوية الشحن صندوق ممل، وهذا بالضبط سبب نجاحه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.27,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.1,
+   "cover": true
+  }
+ }
+}
