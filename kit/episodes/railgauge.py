@@ -220,7 +220,7 @@ class RailGauge(Room5, Mix, EpisodeV2):
 
     def _front_reveal(self, c, t, k, a):
         T = self.T
-        gy, sc = 1150.0, 0.7
+        gy, sc = 1040.0, 0.7                                   # the three railways sit in the middle of the panel, not on its floor
         xs = (240.0, 545.0, 850.0)
         for i, x in enumerate(xs):
             kp = clamp(e_back(prog(t, T["picked11"] - 0.1 + 0.28 * i, T["picked11"] + 0.4 + 0.28 * i)))
@@ -230,13 +230,13 @@ class RailGauge(Room5, Mix, EpisodeV2):
         km = clamp(self.kk(t, "match11", 0.45))
         if km > 0.02:
             for x0, x1 in ((360.0, 430.0), (665.0, 735.0)):
-                arrow(c, x0, 1060, x0 + (x1 - x0) * km, 1060, GOLD, 0.95 * a * km, w=9, head=24)
-            self.say(c, "u_same", 540.0, 960, 36, GOLD, a=clamp(km * 1.5) * a)
+                arrow(c, x0, gy - 90.0, x0 + (x1 - x0) * km, gy - 90.0, GOLD, 0.95 * a * km, w=9, head=24)
+            self.say(c, "u_same", 540.0, gy - 190.0, 36, GOLD, a=clamp(km * 1.5) * a)
         kw = clamp(e_back(prog(t, T["copied11"] - 0.2, T["copied11"] + 0.5)))
         if kw > 0.02:
             wagon_front(c, 240.0, gy - 82.0 * sc - 150.0 * (1.0 - kw), sc, a * clamp(kw * 1.5))
             if kw > 0.6:
-                self.say(c, "u_old", 240.0, 800, 32, "#E2E8F0", a=clamp(kw * 1.5) * a)
+                self.say(c, "u_old", 240.0, 700, 32, "#E2E8F0", a=clamp(kw * 1.5) * a)
 
     def _front_closer(self, c, t, k, a):
         s = self.tl.s
@@ -285,7 +285,7 @@ class RailGauge(Room5, Mix, EpisodeV2):
         gy = 1150.0
         kr = clamp(e_back(prog(t, self.tl.s("fix1") - 0.1, self.tl.s("fix1") + 0.4)))
         rail_pair(c, 540.0, gy, GAUGE, a * clamp(kr * 1.5), s=kr)
-        kw = clamp(e_back(prog(t, T["wagons3"] - 0.2, T["wagons3"] + 0.55)))
+        kw = clamp(e_back(prog(t, T["early3"] - 0.1, T["early3"] + 0.6)))          # the wagon comes in with the word "early"
         rolling = clamp(prog(t, T["roll3"] - 0.1, T["roll3"] + 0.3))
         bob = 2.5 * math.sin(t * 28.0) * rolling
         if kw > 0.02:
@@ -448,8 +448,6 @@ class RailGauge(Room5, Mix, EpisodeV2):
                 x_out = rx + sx * (WIDE / 2 + 80) * sc
                 x_in = rx + sx * (gauge / 2 + 60) * sc
                 arrow(c, x_out, yh - 90, x_in, yh - 90, ORG, 0.95 * a, w=8, head=22)
-        elif kw <= 0.02 and clamp(self.kk(t, "narrow7", 0.45)) > 0.3:
-            self.say(c, "u_seven", rx + 60.0, 760, 42, "#E2E8F0", a=a)
 
     def ui_meet(self, c, t, tw):
         T, s = self.T, self.tl.s
@@ -585,7 +583,7 @@ class RailGauge(Room5, Mix, EpisodeV2):
         ka = clamp(self.kk(t, "agreed14", 0.45))
         kt = clamp(self.kk(t, "toy14", 0.45))
         kf = clamp(self.kk(t, "fit14", 0.45))
-        rail_pair(c, 540.0, 870.0, GAUGE, a * clamp(ka * 1.5), s=0.9 * ka)
+        rail_pair(c, 540.0, 870.0, GAUGE, a, s=0.9 * clamp(k))            # the rails come in with the beat
         if ka > 0.02:
             self.say(c, "u_real", 540.0, 690, 38, GOLD, a=clamp(ka * 1.5) * a)
             check_mark(c, 840.0, 760.0, clamp(ka), 1.0, size=34, lw=13)
@@ -612,7 +610,7 @@ class RailGauge(Room5, Mix, EpisodeV2):
               (T["four1"], sfx.pop(504), -6), (T["inches1"], sfx.pop(505), -6), (T["inches1"] + 0.1, sfx.ding(), -10)]
         ev += [(s("break1") - 0.12, sfx.whoosh(0.45, True, 506), -6), (T["odd2"], sfx.pop(507), -6), (T["world2"], sfx.pop(508), -6),
                (T["pick2"], sfx.pop(509), -6), (T["pick2"] + 0.1, sfx.womp(), -10)]
-        ev += [(s("fix1") - 0.12, sfx.whoosh(0.45, False, 510), -6), (T["early3"], sfx.click(511), -6), (T["wagons3"], sfx.thunk(512), -6),
+        ev += [(s("fix1") - 0.12, sfx.whoosh(0.45, False, 510), -6), (T["early3"] - 0.1, sfx.click(511), -6), (T["early3"] + 0.1, sfx.thunk(512), -6),
                (T["roll3"], sfx.whirr(0.7, 150.0, 240.0, 513), -18), (T["f1end"], sfx.ding(), -8), (T["f1end"] + 0.2, sfx.chime(), -6)]
         ev += [(s("break2") - 0.12, sfx.whoosh(0.45, True, 514), -6), (T["wheels4"], sfx.pop(515), -6), (T["tight4"], sfx.pop(516), -6),
                (T["jam4"], sfx.clank(300.0, 0.4, 517), -8), (T["jam4"] + 0.05, sfx.sizzle(0.6, 518), -14), (T["jam4"] + 0.25, sfx.alarm(2, 820.0), -12)]

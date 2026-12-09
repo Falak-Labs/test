@@ -282,7 +282,7 @@ class SteadyCamera(Room5, Mix, EpisodeV2):
             gyro(c, 830, 880, 0.32, a, t=t, spin=1.0)
             wave(c, 430, 740, 880, 20.0, 50.0, ph=t * 14.0, col=GOLD, a=0.9 * a, w=7, env=None)
             if ke > 0.02:
-                self.say(c, "u_sig", 655, 835, 28, GOLD, a=clamp(ke * 1.5) * a)
+                self.say(c, "u_sig", 640, 772, 26, GOLD, a=clamp(ke * 1.5) * a)
             if km > 0.02:
                 dy = 40.0 * math.sin(t * 9.0) * (1.0 if kf_ > 0.3 else 0.5) * clamp(km)
                 lens_piece(c, 520, 880 + dy, 190 * clamp(km), 52, a * clamp(km * 1.5), tint=CYAN)
@@ -317,7 +317,7 @@ class SteadyCamera(Room5, Mix, EpisodeV2):
         kk = lambda key, d=0.4: e_back(prog(t, T[key] - 0.1, T[key] + d))
         by = 880.0
         sh = self.wob(t, 11.0, 9.0, 15.0)
-        kl = clamp(kk("lens5", 0.45)) if ph == "fix2" else 1.0
+        kl = clamp(k) if ph == "fix2" else 1.0                  # the barrel and the lens piece come in with the beat, not with the word
         km = clamp(kk("magnets5", 0.45)) if ph == "fix2" else 1.0
         slide = e_io(prog(t, T["loud5"] - 0.3, T["loud5"] + 0.4)) if ph == "fix2" else e_io(prog(t, T["cannot6"] - 0.35, T["cannot6"] + 0.35))
         bx = lerp(540.0, 345.0, slide)
@@ -474,9 +474,9 @@ class SteadyCamera(Room5, Mix, EpisodeV2):
         k = e_back(prog(t, s("fix4") - 0.1, s("fix4") + 0.4))
         a = clamp(k * 1.5)
         kk = lambda key, d=0.4: e_back(prog(t, T[key] - 0.1, T[key] + d))
-        cx, cy = 540.0, 880.0
-        OW, OH = 840.0, 500.0
-        CW, CH = 600.0, 358.0
+        cx, cy = 540.0, 800.0
+        OW, OH = 706.0, 420.0
+        CW, CH = 505.0, 301.0
         kc = e_io(prog(t, T["crops9"] - 0.1, T["crops9"] + 0.7))
         ksl = prog(t, T["slides9"] - 0.1, T["slides9"] + 0.8)
         ox = 40.0 * ksl * math.sin(t * 8.0)
@@ -497,10 +497,10 @@ class SteadyCamera(Room5, Mix, EpisodeV2):
             crop_frame(c, wx, wy, w_, h_, a * clamp(kc * 1.5), col=GOLD, lw=9.0)
         kn = clamp(kk("narrow9", 0.45))
         if kn > 0.02:
-            for yy, w2, col, key in ((cy + OH / 2 + 46, OW, "#E2E8F0", "u_wide"), (cy + OH / 2 + 104, CW, GOLD, "u_narrow")):
+            for yy, w2, col, key in ((cy + OH / 2 + 36, OW, "#E2E8F0", "u_wide"), (cy + OH / 2 + 90, CW, GOLD, "u_narrow")):
                 arrow(c, cx, yy, cx - w2 / 2, yy, col, 0.9 * a * clamp(kn), w=6, head=16)
                 arrow(c, cx, yy, cx + w2 / 2, yy, col, 0.9 * a * clamp(kn), w=6, head=16)
-            self.say(c, "u_narrow", cx, cy + OH / 2 + 160, 30, GOLD, a=clamp(kn * 1.5) * a)
+            self.say(c, "u_narrow", cx, cy + OH / 2 + 142, 32, GOLD, a=clamp(kn * 1.5) * a)
         self._end(c)
 
     def ui_crop(self, c, t, tw):
@@ -620,7 +620,7 @@ class SteadyCamera(Room5, Mix, EpisodeV2):
                (T["f1end"] + 0.2, sfx.chime(), -6)]
         ev += [(s("break2") - 0.12, sfx.whoosh(0.45, True, 413), -6), (T["enough4"], sfx.pop(414), -6), (T["move4"], sfx.pop(415), -6),
                (T["fast4"], sfx.pop(416), -6), (T["fast4"] + 0.1, sfx.womp(), -10), (T["fast4"] + 0.25, sfx.alarm(2, 820.0), -12)]
-        ev += [(s("fix2") - 0.12, sfx.whoosh(0.45, False, 417), -6), (T["lens5"], sfx.pop(418), -6), (T["magnets5"], sfx.thunk(419), -8),
+        ev += [(s("fix2") - 0.12, sfx.whoosh(0.45, False, 417), -6), (s("fix2") + 0.05, sfx.pop(418), -6), (T["magnets5"], sfx.thunk(419), -8),
                (T["loud5"], sfx.pop(420), -6), (T["loud5"] + 0.1, sfx.hum(0.8, 110.0), -16), (T["f2end"], sfx.ding(), -8),
                (T["f2end"] + 0.2, sfx.chime(), -6)]
         ev += [(s("break3") - 0.12, sfx.whoosh(0.45, True, 421), -6), (T["tilts6"], sfx.pop(422), -6), (T["cannot6"], sfx.pop(423), -6),
