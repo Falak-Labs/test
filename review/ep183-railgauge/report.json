@@ -117,7 +117,7 @@
     "L 9 1 diff  | It is a myth. Chariots were for racing and parades, not daily travel, and the width came from mine laggons. //",
     "L12 7 diff  | About 60% of the world's railway lines use this width, 1,435 millimeters."
    ],
-   "size_mb": 11.1,
+   "size_mb": 11.2,
    "cover": true
   },
   "ar": {
@@ -224,11 +224,11 @@
    ],
    "duration": 77.6,
    "lufs": -14.0,
-   "peak": -2.2,
+   "peak": -2.1,
    "frame": "1080x1920",
    "fps": "30/1",
    "issues": [],
-   "size_mb": 10.9,
+   "size_mb": 11.0,
    "cover": true
   }
  }

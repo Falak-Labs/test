@@ -6,7 +6,7 @@ Unable to revert mtime: /usr/share/fonts/truetype/lato
 Unable to revert mtime: /usr/share/fonts/truetype/liberation
 Unable to revert mtime: /usr/share/fonts/truetype/noto
 cover out/steadycamera/cover.png: ['STEADY', 'CAMERA'] (frame 0 of the video)
-video done in 319s
+video done in 264s
 audio done
 final out/steadycamera/steadycamera_final.mp4
 QA  duration 73.57s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2207
