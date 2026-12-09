@@ -5,7 +5,7 @@ window.SCRIPT={"theme":"ma","ep":"58","L":{"lang":"Darija","TAB":"DARIJA","think
 "phrases":[
 {"dz":"Kay3jbni chocolat.","ar":"كيعجبني شوكولا.","en":"I like chocolate.","who":"A","icon":"speech"},
 {"dz":"Wach bghiti chi wa7da?","ar":"واش بغيتي شي وحدة؟","en":"Do you want some?","who":"L","icon":"star"},
-{"dz":"Hiya 7lwa.","ar":"هي حلوة.","en":"It is sweet.","who":"A","icon":"heart"},
+{"dz":"Hiya mzyana bzzaf.","ar":"هي مزيانة بزاف.","en":"It is very good.","who":"A","icon":"heart"},
 {"dz":"3tini wa7da, 3afak.","ar":"عطيني وحدة، عافاك.","en":"Give me one, please.","who":"L","icon":"thumbs_up"},
 {"dz":"Choukran!","ar":"شكرا!","en":"Thank you!","who":"A","icon":"smile"}
 ],
@@ -15,8 +15,8 @@ window.SCRIPT={"theme":"ma","ep":"58","L":{"lang":"Darija","TAB":"DARIJA","think
 {"id":"p01k","sp":"A","shot":"K","p":0,"en":"I like chocolate.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p02t","sp":"T","shot":"T","p":1,"dz":"Wach bghiti chi wa7da?","ar":"واش بغيتي شي وحدة؟","pre":0.4},
 {"id":"p02k","sp":"L","shot":"K","p":1,"en":"Do you want some?","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
-{"id":"p03t","sp":"T","shot":"T","p":2,"dz":"Hiya 7lwa.","ar":"هي حلوة.","pre":0.4},
-{"id":"p03k","sp":"A","shot":"K","p":2,"en":"It is sweet.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
+{"id":"p03t","sp":"T","shot":"T","p":2,"dz":"Hiya mzyana bzzaf.","ar":"هي مزيانة بزاف.","pre":0.4},
+{"id":"p03k","sp":"A","shot":"K","p":2,"en":"It is very good.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p04t","sp":"T","shot":"T","p":3,"dz":"3tini wa7da, 3afak.","ar":"عطيني وحدة، عافاك.","pre":0.4},
 {"id":"p04k","sp":"L","shot":"K","p":3,"en":"Give me one, please.","fx":"ding","pre":1.12,"lead":1.0,"post":0.7},
 {"id":"p05t","sp":"T","shot":"T","p":4,"dz":"Choukran!","ar":"شكرا!","pre":0.4},
@@ -25,7 +25,7 @@ window.SCRIPT={"theme":"ma","ep":"58","L":{"lang":"Darija","TAB":"DARIJA","think
 {"id":"rc0","clip":"r0","sp":"T","shot":"R","round":0,"dz":"N3awdou!","ar":"نعاودو!","gl":"Quick quiz!","pre":0.05},
 {"id":"rc0_0","clip":"p01k","sp":"A","shot":"R","round":0,"row":0,"p":0,"en":"I like chocolate.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_1","clip":"p02k","sp":"L","shot":"R","round":0,"row":1,"p":1,"en":"Do you want some?","fx":"ding2","pre":0.8,"post":0.12},
-{"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"It is sweet.","fx":"ding2","pre":0.8,"post":0.12},
+{"id":"rc0_2","clip":"p03k","sp":"A","shot":"R","round":0,"row":2,"p":2,"en":"It is very good.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_3","clip":"p04k","sp":"L","shot":"R","round":0,"row":3,"p":3,"en":"Give me one, please.","fx":"ding2","pre":0.8,"post":0.12},
 {"id":"rc0_4","clip":"p05k","sp":"A","shot":"R","round":0,"row":4,"p":4,"en":"Thank you!","fx":"ding2","pre":0.8,"post":0.45},
 {"id":"hb","shot":"H","sil":0.7,"fx":"drum","pre":0.2},
