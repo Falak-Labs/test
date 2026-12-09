@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 72.403,
+ "words": 203,
+ "words_per_sec": 2.8,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.762,
+   "text": "Most ship cargo was still loaded by hand in the nineteen fifties.",
+   "words": [
+    {
+     "w": "Most",
+     "start": 0.0,
+     "end": 0.32
+    },
+    {
+     "w": "ship",
+     "start": 0.4,
+     "end": 0.56
+    },
+    {
+     "w": "cargo",
+     "start": 0.64,
+     "end": 1.04
+    },
+    {
+     "w": "was",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "w": "still",
+     "start": 1.4,
+     "end": 1.52
+    },
+    {
+     "w": "loaded",
+     "start": 1.6,
+     "end": 1.84
+    },
+    {
+     "w": "by",
+     "start": 1.92,
+     "end": 2.08
+    },
+    {
+     "w": "hand",
+     "start": 2.16,
+     "end": 2.48
+    },
+    {
+     "w": "in",
+     "start": 2.52,
+     "end": 2.56
+    },
+    {
+     "w": "the",
+     "start": 2.64,
+     "end": 2.68
+    },
+    {
+     "w": "nineteen",
+     "start": 2.72,
+     "end": 3.04
+    },
+    {
+     "w": "fifties.",
+     "start": 3.12,
+     "end": 3.92
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.112,
+   "end": 9.15,
+   "text": "That was slow and costly. So why are all shipping containers the same size?",
+   "words": [
+    {
+     "w": "That",
+     "start": 4.112,
+     "end": 4.35
+    },
+    {
+     "w": "was",
+     "start": 4.47,
+     "end": 4.59
+    },
+    {
+     "w": "slow",
+     "start": 4.87,
+     "end": 5.15
+    },
+    {
+     "w": "and",
+     "start": 5.27,
+     "end": 5.39
+    },
+    {
+     "w": "costly.",
+     "start": 5.59,
+     "end": 6.26
+    },
+    {
+     "w": "So",
+     "start": 6.34,
+     "end": 6.66
+    },
+    {
+     "w": "why",
+     "start": 6.74,
+     "end": 6.9
+    },
+    {
+     "w": "are",
+     "start": 6.98,
+     "end": 7.06
+    },
+    {
+     "w": "all",
+     "start": 7.14,
+     "end": 7.22
+    },
+    {
+     "w": "shipping",
+     "start": 7.3,
+     "end": 7.54
+    },
+    {
+     "w": "containers",
+     "start": 7.62,
+     "end": 8.1
+    },
+    {
+     "w": "the",
+     "start": 8.18,
+     "end": 8.26
+    },
+    {
+     "w": "same",
+     "start": 8.38,
+     "end": 8.5
+    },
+    {
+     "w": "size?",
+     "start": 8.58,
+     "end": 9.3
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.5,
+   "end": 15.7,
+   "text": "So the cargo goes into one big box that a crane lifts whole, with no crew of twenty packing each sack.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.5,
+     "end": 9.633
+    },
+    {
+     "w": "the",
+     "start": 9.673,
+     "end": 9.713
+    },
+    {
+     "w": "cargo",
+     "start": 9.793,
+     "end": 10.113
+    },
+    {
+     "w": "goes",
+     "start": 10.193,
+     "end": 10.353
+    },
+    {
+     "w": "into",
+     "start": 10.433,
+     "end": 10.673
+    },
+    {
+     "w": "one",
+     "start": 10.753,
+     "end": 10.913
+    },
+    {
+     "w": "big",
+     "start": 11.073,
+     "end": 11.233
+    },
+    {
+     "w": "box",
+     "start": 11.313,
+     "end": 11.713
+    },
+    {
+     "w": "that",
+     "start": 11.793,
+     "end": 11.873
+    },
+    {
+     "w": "a",
+     "start": 11.913,
+     "end": 11.953
+    },
+    {
+     "w": "crane",
+     "start": 12.033,
+     "end": 12.273
+    },
+    {
+     "w": "lifts",
+     "start": 12.353,
+     "end": 12.673
+    },
+    {
+     "w": "whole,",
+     "start": 12.753,
+     "end": 13.313
+    },
+    {
+     "w": "with",
+     "start": 13.393,
+     "end": 13.473
+    },
+    {
+     "w": "no",
+     "start": 13.553,
+     "end": 13.713
+    },
+    {
+     "w": "crew",
+     "start": 13.793,
+     "end": 13.953
+    },
+    {
+     "w": "of",
+     "start": 14.033,
+     "end": 14.113
+    },
+    {
+     "w": "twenty",
+     "start": 14.193,
+     "end": 14.513
+    },
+    {
+     "w": "packing",
+     "start": 14.593,
+     "end": 14.913
+    },
+    {
+     "w": "each",
+     "start": 14.993,
+     "end": 15.153
+    },
+    {
+     "w": "sack.",
+     "start": 15.233,
+     "end": 15.873
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.05,
+   "end": 21.561,
+   "text": "But boxes of every size will not stack, or fit the next ship, truck or train.",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.05,
+     "end": 16.18
+    },
+    {
+     "w": "boxes",
+     "start": 16.26,
+     "end": 16.66
+    },
+    {
+     "w": "of",
+     "start": 16.74,
+     "end": 16.82
+    },
+    {
+     "w": "every",
+     "start": 16.98,
+     "end": 17.22
+    },
+    {
+     "w": "size",
+     "start": 17.3,
+     "end": 17.7
+    },
+    {
+     "w": "will",
+     "start": 17.78,
+     "end": 17.86
+    },
+    {
+     "w": "not",
+     "start": 17.94,
+     "end": 18.18
+    },
+    {
+     "w": "stack,",
+     "start": 18.26,
+     "end": 18.9
+    },
+    {
+     "w": "or",
+     "start": 19.02,
+     "end": 19.14
+    },
+    {
+     "w": "fit",
+     "start": 19.3,
+     "end": 19.46
+    },
+    {
+     "w": "the",
+     "start": 19.5,
+     "end": 19.54
+    },
+    {
+     "w": "next",
+     "start": 19.62,
+     "end": 19.86
+    },
+    {
+     "w": "ship,",
+     "start": 19.94,
+     "end": 20.41
+    },
+    {
+     "w": "truck",
+     "start": 20.57,
+     "end": 20.73
+    },
+    {
+     "w": "or",
+     "start": 20.89,
+     "end": 20.97
+    },
+    {
+     "w": "train.",
+     "start": 21.05,
+     "end": 21.69
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 21.911,
+   "end": 27.397,
+   "text": "So an international standard fixed the sizes: eight feet wide and eight and a half feet high.",
+   "words": [
+    {
+     "w": "So",
+     "start": 21.911,
+     "end": 22.151
+    },
+    {
+     "w": "an",
+     "start": 22.311,
+     "end": 22.391
+    },
+    {
+     "w": "international",
+     "start": 22.471,
+     "end": 23.031
+    },
+    {
+     "w": "standard",
+     "start": 23.111,
+     "end": 23.591
+    },
+    {
+     "w": "fixed",
+     "start": 23.671,
+     "end": 23.911
+    },
+    {
+     "w": "the",
+     "start": 23.951,
+     "end": 23.991
+    },
+    {
+     "w": "sizes:",
+     "start": 24.071,
+     "end": 24.911
+    },
+    {
+     "w": "eight",
+     "start": 24.991,
+     "end": 25.071
+    },
+    {
+     "w": "feet",
+     "start": 25.151,
+     "end": 25.311
+    },
+    {
+     "w": "wide",
+     "start": 25.391,
+     "end": 25.711
+    },
+    {
+     "w": "and",
+     "start": 25.871,
+     "end": 26.031
+    },
+    {
+     "w": "eight",
+     "start": 26.191,
+     "end": 26.271
+    },
+    {
+     "w": "and",
+     "start": 26.351,
+     "end": 26.404
+    },
+    {
+     "w": "a",
+     "start": 26.458,
+     "end": 26.511
+    },
+    {
+     "w": "half",
+     "start": 26.591,
+     "end": 26.671
+    },
+    {
+     "w": "feet",
+     "start": 26.751,
+     "end": 26.911
+    },
+    {
+     "w": "high.",
+     "start": 26.991,
+     "end": 27.551
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.747,
+   "end": 30.888,
+   "text": "But a tall stack on a rocking ship could slide apart.",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.747,
+     "end": 27.901
+    },
+    {
+     "w": "a",
+     "start": 27.941,
+     "end": 27.981
+    },
+    {
+     "w": "tall",
+     "start": 28.061,
+     "end": 28.301
+    },
+    {
+     "w": "stack",
+     "start": 28.381,
+     "end": 28.781
+    },
+    {
+     "w": "on",
+     "start": 28.821,
+     "end": 28.861
+    },
+    {
+     "w": "a",
+     "start": 28.941,
+     "end": 28.981
+    },
+    {
+     "w": "rocking",
+     "start": 29.021,
+     "end": 29.421
+    },
+    {
+     "w": "ship",
+     "start": 29.501,
+     "end": 29.741
+    },
+    {
+     "w": "could",
+     "start": 29.821,
+     "end": 29.981
+    },
+    {
+     "w": "slide",
+     "start": 30.061,
+     "end": 30.301
+    },
+    {
+     "w": "apart.",
+     "start": 30.381,
+     "end": 31.021
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.238,
+   "end": 37.264,
+   "text": "So each corner has a hole, and a twistlock turns a quarter turn inside it, locking the boxes together.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.238,
+     "end": 31.478
+    },
+    {
+     "w": "each",
+     "start": 31.638,
+     "end": 31.798
+    },
+    {
+     "w": "corner",
+     "start": 31.878,
+     "end": 32.118
+    },
+    {
+     "w": "has",
+     "start": 32.198,
+     "end": 32.358
+    },
+    {
+     "w": "a",
+     "start": 32.398,
+     "end": 32.438
+    },
+    {
+     "w": "hole,",
+     "start": 32.518,
+     "end": 33.078
+    },
+    {
+     "w": "and",
+     "start": 33.118,
+     "end": 33.158
+    },
+    {
+     "w": "a",
+     "start": 33.238,
+     "end": 33.278
+    },
+    {
+     "w": "twistlock",
+     "start": 33.318,
+     "end": 33.878
+    },
+    {
+     "w": "turns",
+     "start": 33.998,
+     "end": 34.158
+    },
+    {
+     "w": "a",
+     "start": 34.198,
+     "end": 34.278
+    },
+    {
+     "w": "quarter",
+     "start": 34.438,
+     "end": 34.598
+    },
+    {
+     "w": "turn",
+     "start": 34.678,
+     "end": 34.918
+    },
+    {
+     "w": "inside",
+     "start": 34.998,
+     "end": 35.398
+    },
+    {
+     "w": "it,",
+     "start": 35.478,
+     "end": 35.798
+    },
+    {
+     "w": "locking",
+     "start": 35.878,
+     "end": 36.198
+    },
+    {
+     "w": "the",
+     "start": 36.238,
+     "end": 36.278
+    },
+    {
+     "w": "boxes",
+     "start": 36.478,
+     "end": 36.678
+    },
+    {
+     "w": "together.",
+     "start": 36.758,
+     "end": 37.398
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 37.614,
+   "end": 41.481,
+   "text": "But ships were built for loose cargo, not for stacks of boxes.",
+   "words": [
+    {
+     "w": "But",
+     "start": 37.614,
+     "end": 37.772
+    },
+    {
+     "w": "ships",
+     "start": 37.852,
+     "end": 38.092
+    },
+    {
+     "w": "were",
+     "start": 38.172,
+     "end": 38.332
+    },
+    {
+     "w": "built",
+     "start": 38.452,
+     "end": 38.572
+    },
+    {
+     "w": "for",
+     "start": 38.612,
+     "end": 38.652
+    },
+    {
+     "w": "loose",
+     "start": 38.812,
+     "end": 39.052
+    },
+    {
+     "w": "cargo,",
+     "start": 39.132,
+     "end": 39.772
+    },
+    {
+     "w": "not",
+     "start": 39.852,
+     "end": 40.012
+    },
+    {
+     "w": "for",
+     "start": 40.052,
+     "end": 40.092
+    },
+    {
+     "w": "stacks",
+     "start": 40.252,
+     "end": 40.572
+    },
+    {
+     "w": "of",
+     "start": 40.652,
+     "end": 40.732
+    },
+    {
+     "w": "boxes.",
+     "start": 41.052,
+     "end": 41.612
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.831,
+   "end": 47.286,
+   "text": "So a tanker was refitted, and in nineteen fifty-six it carried fifty-eight boxes.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.831,
+     "end": 42.069
+    },
+    {
+     "w": "a",
+     "start": 42.229,
+     "end": 42.269
+    },
+    {
+     "w": "tanker",
+     "start": 42.309,
+     "end": 42.629
+    },
+    {
+     "w": "was",
+     "start": 42.749,
+     "end": 42.869
+    },
+    {
+     "w": "refitted,",
+     "start": 43.029,
+     "end": 43.669
+    },
+    {
+     "w": "and",
+     "start": 43.749,
+     "end": 43.989
+    },
+    {
+     "w": "in",
+     "start": 44.069,
+     "end": 44.149
+    },
+    {
+     "w": "nineteen",
+     "start": 44.189,
+     "end": 44.469
+    },
+    {
+     "w": "fifty-six",
+     "start": 44.549,
+     "end": 45.269
+    },
+    {
+     "w": "it",
+     "start": 45.349,
+     "end": 45.429
+    },
+    {
+     "w": "carried",
+     "start": 45.509,
+     "end": 45.909
+    },
+    {
+     "w": "fifty-eight",
+     "start": 45.989,
+     "end": 46.549
+    },
+    {
+     "w": "boxes.",
+     "start": 46.629,
+     "end": 47.429
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.636,
+   "end": 51.019,
+   "text": "Follow along, because next we are building a power line.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.636,
+     "end": 47.901
+    },
+    {
+     "w": "along,",
+     "start": 48.141,
+     "end": 48.541
+    },
+    {
+     "w": "because",
+     "start": 48.701,
+     "end": 48.861
+    },
+    {
+     "w": "next",
+     "start": 48.941,
+     "end": 49.341
+    },
+    {
+     "w": "we",
+     "start": 49.421,
+     "end": 49.501
+    },
+    {
+     "w": "are",
+     "start": 49.581,
+     "end": 49.741
+    },
+    {
+     "w": "building",
+     "start": 49.901,
+     "end": 50.061
+    },
+    {
+     "w": "a",
+     "start": 50.141,
+     "end": 50.221
+    },
+    {
+     "w": "power",
+     "start": 50.301,
+     "end": 50.541
+    },
+    {
+     "w": "line.",
+     "start": 50.621,
+     "end": 51.181
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.369,
+   "end": 56.85,
+   "text": "Every box is the same size so any crane, truck, train or ship can handle it.",
+   "words": [
+    {
+     "w": "Every",
+     "start": 51.369,
+     "end": 51.609
+    },
+    {
+     "w": "box",
+     "start": 51.689,
+     "end": 51.929
+    },
+    {
+     "w": "is",
+     "start": 52.009,
+     "end": 52.089
+    },
+    {
+     "w": "the",
+     "start": 52.169,
+     "end": 52.249
+    },
+    {
+     "w": "same",
+     "start": 52.329,
+     "end": 52.489
+    },
+    {
+     "w": "size",
+     "start": 52.649,
+     "end": 53.049
+    },
+    {
+     "w": "so",
+     "start": 53.209,
+     "end": 53.449
+    },
+    {
+     "w": "any",
+     "start": 53.529,
+     "end": 53.769
+    },
+    {
+     "w": "crane,",
+     "start": 53.849,
+     "end": 54.409
+    },
+    {
+     "w": "truck,",
+     "start": 54.609,
+     "end": 55.049
+    },
+    {
+     "w": "train",
+     "start": 55.249,
+     "end": 55.449
+    },
+    {
+     "w": "or",
+     "start": 55.529,
+     "end": 55.689
+    },
+    {
+     "w": "ship",
+     "start": 55.769,
+     "end": 56.089
+    },
+    {
+     "w": "can",
+     "start": 56.169,
+     "end": 56.329
+    },
+    {
+     "w": "handle",
+     "start": 56.489,
+     "end": 56.649
+    },
+    {
+     "w": "it.",
+     "start": 56.729,
+     "end": 57.049
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.2,
+   "end": 64.163,
+   "text": "One page says hand loading cost five dollars and eighty-six cents a ton, and boxes cut it to sixteen cents.",
+   "words": [
+    {
+     "w": "One",
+     "start": 57.2,
+     "end": 57.44
+    },
+    {
+     "w": "page",
+     "start": 57.6,
+     "end": 57.76
+    },
+    {
+     "w": "says",
+     "start": 57.92,
+     "end": 58.08
+    },
+    {
+     "w": "hand",
+     "start": 58.4,
+     "end": 58.56
+    },
+    {
+     "w": "loading",
+     "start": 58.64,
+     "end": 58.88
+    },
+    {
+     "w": "cost",
+     "start": 58.96,
+     "end": 59.28
+    },
+    {
+     "w": "five",
+     "start": 59.44,
+     "end": 59.6
+    },
+    {
+     "w": "dollars",
+     "start": 59.68,
+     "end": 60.0
+    },
+    {
+     "w": "and",
+     "start": 60.08,
+     "end": 60.24
+    },
+    {
+     "w": "eighty-six",
+     "start": 60.32,
+     "end": 60.72
+    },
+    {
+     "w": "cents",
+     "start": 60.84,
+     "end": 60.96
+    },
+    {
+     "w": "a",
+     "start": 61.04,
+     "end": 61.12
+    },
+    {
+     "w": "ton,",
+     "start": 61.28,
+     "end": 61.79
+    },
+    {
+     "w": "and",
+     "start": 61.87,
+     "end": 61.95
+    },
+    {
+     "w": "boxes",
+     "start": 62.19,
+     "end": 62.43
+    },
+    {
+     "w": "cut",
+     "start": 62.51,
+     "end": 62.67
+    },
+    {
+     "w": "it",
+     "start": 62.71,
+     "end": 62.75
+    },
+    {
+     "w": "to",
+     "start": 62.87,
+     "end": 62.99
+    },
+    {
+     "w": "sixteen",
+     "start": 63.15,
+     "end": 63.55
+    },
+    {
+     "w": "cents.",
+     "start": 63.63,
+     "end": 64.27
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.513,
+   "end": 67.711,
+   "text": "And congrats, you just built a shipping container yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.513,
+     "end": 64.662
+    },
+    {
+     "w": "congrats,",
+     "start": 64.742,
+     "end": 65.542
+    },
+    {
+     "w": "you",
+     "start": 65.622,
+     "end": 65.702
+    },
+    {
+     "w": "just",
+     "start": 65.782,
+     "end": 65.942
+    },
+    {
+     "w": "built",
+     "start": 66.022,
+     "end": 66.102
+    },
+    {
+     "w": "a",
+     "start": 66.182,
+     "end": 66.262
+    },
+    {
+     "w": "shipping",
+     "start": 66.342,
+     "end": 66.582
+    },
+    {
+     "w": "container",
+     "start": 66.662,
+     "end": 66.982
+    },
+    {
+     "w": "yourself.",
+     "start": 67.062,
+     "end": 67.862
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.061,
+   "end": 72.403,
+   "text": "A shipping container is a boring box, and that is why it works.",
+   "words": [
+    {
+     "w": "A",
+     "start": 68.061,
+     "end": 68.097
+    },
+    {
+     "w": "shipping",
+     "start": 68.177,
+     "end": 68.417
+    },
+    {
+     "w": "container",
+     "start": 68.497,
+     "end": 68.977
+    },
+    {
+     "w": "is",
+     "start": 69.057,
+     "end": 69.137
+    },
+    {
+     "w": "a",
+     "start": 69.217,
+     "end": 69.297
+    },
+    {
+     "w": "boring",
+     "start": 69.377,
+     "end": 69.697
+    },
+    {
+     "w": "box,",
+     "start": 69.857,
+     "end": 70.657
+    },
+    {
+     "w": "and",
+     "start": 70.777,
+     "end": 70.897
+    },
+    {
+     "w": "that",
+     "start": 71.057,
+     "end": 71.217
+    },
+    {
+     "w": "is",
+     "start": 71.297,
+     "end": 71.377
+    },
+    {
+     "w": "why",
+     "start": 71.457,
+     "end": 71.617
+    },
+    {
+     "w": "it",
+     "start": 71.657,
+     "end": 71.697
+    },
+    {
+     "w": "works.",
+     "start": 71.857,
+     "end": 72.577
+    }
+   ]
+  }
+ ]
+}
