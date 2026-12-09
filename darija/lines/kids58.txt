@@ -2,7 +2,7 @@
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
 A | p01k | I like chocolate.
 L | p02k | Do you want some?
-A | p03k | It is sweet.
+A | p03k | It is very good.
 L | p04k | Give me one, please.
 A | p05k | Thank you!
 A | w5 | Chocolate!
