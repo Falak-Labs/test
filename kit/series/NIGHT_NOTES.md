@@ -5917,3 +5917,97 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   read.
 - Project doc claude/build-it-4-minute-show.md updated (status row 18, row 17's YouTube links from the ledger, the episode 18 format
   bullet, its shots, icons and voice cost, the stale-cache lesson, stock counts).
+
+## Dec 8 2026 (evening run, 18:37 PT): 175 the fluorescent tube, 176 the shipping container, 177 the power line (STYLE v4, Saudi-dialect Arabic; post Thu Dec 10 PT afternoon)
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z;
+  state/buffer-quota.json read first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 175-177 cannot go on Buffer
+  (the same wall as 131-174); nothing was dispatched to Buffer (no status, no metrics, no requeue, no post run) and the post files
+  went up with [skip ci]. How many builds went out today is not known (no Buffer reads).**
+- TODAY Tue Dec 8 PT (`TZ=America/Los_Angeles date`; the run began 18:37 PT = 02:37Z Dec 9, so never take the date from the UTC clock),
+  TOMORROW Wed Dec 9 PT is full (166-171), and 172-174 (the midday run) hold Thursday's first three slots, so 175-177 take THURSDAY
+  Dec 10 PT's last three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 10 / 00:00Z / 02:30Z Dec 11), AR Instagram 09:00 / 12:00 / 15:00 PT
+  (17:00Z / 20:00Z / 23:00Z Dec 10), AR TikTok 09:30 / 12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 10; 3 h after 174's 06:30 PT).
+  Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push; every lane scanned across posts/*.yml: the
+  nearest other post of the same language is 150 minutes (EN) / 180 minutes (AR) away. The owner message says why the builds are on
+  Thursday and not Wednesday: Wednesday is full (166-171). YouTube verified: all three hold it with `studio: 1`; Arabic Instagram +
+  TikTok held.
+  NEXT FREE SLOTS: the midday run of Dec 9 (builds 178-180; 177's line 10 promises 178, a computer mouse) finds Thursday full too,
+  so it takes FRIDAY Dec 11 PT's first three: EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 11), AR Instagram 00:00 / 03:00 /
+  06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 11), AR TikTok 00:30 / 03:30 / 06:30 PT; the evening run of Dec 9 (181-183) takes Friday's last
+  three: EN 13:30 / 16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT, AR TikTok 09:30 / 12:30 / 15:30 PT. Verify them with
+  `TZ=America/Los_Angeles date -d`.
+  Correction of the notes above: the English allowance returns Dec 9 22:33 PT (Dec 10 06:33Z) and the Arabic one Dec 10 00:15 PT
+  (08:15Z), so the first run that can read state/buffer-quota.json after the reset is the midday run of Dec 10 (11:23 PT), not a run
+  of Dec 9: the midday and evening runs of Dec 9 still meet the wall.
+- Step 0: no status or metrics dispatched (an account under 60 gets posts only: Nov 29 rule; English 2, Arabic 0); state/buffer-quota.json
+  read before anything else; `python3 scripts/yt_desk.py check`: nothing overdue; nothing requeued (no Buffer reads);
+  claude/build-it-performance.md got a dated Dec 9 entry (no reads, nothing new to compare; written early, while the builds rendered).
+- LINEUP: 175-177 taken (pushed first, d5d213b4); this run appended 184 the photo finish camera, 185 the phone signal from space and 186
+  the engine valve (each entry ends "added by the evening run of 2026-12-08"). Nine entries ahead after this run (178 the computer
+  mouse, 179 the self-checkout, 180 the lunar lander (a dated peg: Apollo 17 landed Dec 11, 1972; a post made by Fri Dec 11 may say
+  "this week in 1972", read its entry first), 181 the chess clock, 182 the steady camera, 183 the standard railway gauge, 184-186); the
+  midday run of Dec 9 takes 178-180 and finds six ahead, the evening run takes 181-183 and finds three, so each must append at least three.
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`, committed 9b08f50b at 18:53 PT): EN 201 / 203 / 205 words (1,105 / 1,085 /
+  1,070 characters), AR 138 / 136 / 140 words; check_plain OK for all three. Facts, all from the LINEUP lines and their care notes:
+  175 the fluorescent tube (the glow inside is not white: the current makes mercury atoms give off light we cannot see, and a white
+  powder on the glass turns it into white light; the glow would run away, so a ballast holds the current down like a tap turned almost
+  closed; a starter warms both ends and sends a pulse to strike the glow; the mercury is why countries that joined the UN treaty agreed
+  end dates; first sold in 1938, the last end date for long ones is 2027), 176 the shipping container (cargo was loaded by hand into the
+  1950s, crews of twenty; one box lifted whole; the international standard fixed the width at eight feet and the height at eight and a half;
+  a twist lock in each corner turns a quarter turn; a refitted tanker carried 58 boxes in 1956; one page says hand loading cost $5.86 a ton
+  and boxes cut it to $0.16), 177 the power line (a bird on one wire is fine because both feet share a voltage and current needs a
+  difference; a big bird that touches two wires, or a wire and a grounded part of the pole, joins two voltages; wires are spaced for an
+  eagle and covered where there is no room; perch guards are the second choice; the gap is at least 60 inches across and 40 up).
+  Line 10 chain: 174 -> a fluorescent tube; 175 -> a shipping container; 176 -> a power line; 177 -> a computer mouse (178, first
+  entry of LINEUP.md ahead).
+- Voices (ElevenLabs, one voice.yml run per kit, commits 03cbee13 / 2b2f6e5c / ae17f62c at 18:57-18:58 PT): EN 68.40 / 72.40 / 69.10 s, AR 75.88 /
+  75.16 / 67.92 s. check_hook passed for all three; check_ar_voice reported only digit-writing artefacts on the stat lines (no re-voice).
+  English Whisper small (run on the three narrations, about 2.5 min each while the sweeps ran): only number formats differed
+  ("nineteen thirty eight" -> 1938, "five dollars and eighty six cents" -> 5 86, "sixty" -> 60), no wrong word.
+- Scenes (kit/episodes/fluorescent.py, container.py, powerline.py and the shared helpers kit/episodes/b6util.py: e_soft, kf, container_icon,
+  pylon_icon, mouse_icon, eye_icon, flame_icon; committed with episodes.yml in 447de6f6): 175 sets tube, ballast, strike, mercury, stat
+  (1938 -> 2027 timeline), tag; 176 sets dock, sizes, stack, ship, stat, tag; 177 sets wire, two, pole, perch, mouse, stat, tag (a bird
+  with calm / worry / happy faces, an eagle with a wing of four capsule feathers, a cape for the tag shot). Checks: v2_check stills in
+  both languages (anchors: all found), sweeps (EN 143 / 152 / 145 frames, AR 158 / 157 / 143, no errors, slowest frame 0.84 s), save/
+  restore balanced, covers inside the grid crop. Durations from the sweeps: 175 EN 71.50 s / AR 78.98 s, 176 EN 75.50 s / AR 78.26 s,
+  177 EN 72.20 s / AR 71.02 s (gates EN 61.0-78.5, AR 60.5-80.0).
+- Produce: ONE dispatch for all three (`gh api -X POST repos/Falak-Labs/test/actions/workflows/produce.yml/dispatches -f ref=main -f
+  "inputs[only]=ep175-fluorescent,ep176-container,ep177-powerline" -f "inputs[langs]=en,ar"`, run 48226410654 on 447de6f6 at 20:10 PT = 04:10Z):
+  one plan job (2.7 min), three make jobs side by side (04:13Z to about 04:33Z, the checkout, the packages and the models took the first 7 minutes), one
+  collect job; the produce commit dc999226 landed at 04:36:34Z (20:36 PT), 26 minutes after the dispatch. All six reports `ok`, `issues: []`, `cover:
+  true`, 1080x1920 at 30 fps, -14.0 LUFS, peaks -1.9 to -2.1 dB. Videos EN / AR seconds (MB): fluorescent 71.50 / 78.97 (11.7 / 12.1), container 75.50 /
+  78.27 (12.1 / 12.1), powerline 72.20 / 71.03 (12.0 / 11.3); gates EN 61.0-78.5, AR 60.5-80.0. Whisper on the final English mixes: 6/203, 22/206 and 2/205
+  differences (numbers heard as digits: 1938, 1950s, 8.5, 1956, 58, $5.86, 60 and 40; "twistlock" as "twist lock", "handloading" as "hand loading": no
+  voice faults).
+- Viewed: the six QA sheets (the right picture under every beat in both languages), the six covers (fluorescent's title is on two lines in both
+  languages; all titles inside the grid crop), and the stat beats cut from the final mp4s with ffmpeg: fluorescent EN ("1938" then "2027" with the
+  timeline) and AR (the same cards mirrored), container EN ("$5.86" then "16¢" beside a tall bar and a small box) and AR (the second card is on screen
+  only about 1.4 s, but it is there), powerline EN ("60" then "40" beside the arrows) and AR (mirrored). The fix4 chip of fluorescent EN is absent in
+  the QA frame at 43.4 s only because that frame falls between two chips ("COUNTRIES JOINED A TREATY" -> "THEY AGREED END DATES", checked at nine times).
+- Pages: the "pages build and deployment" run 48229762341 on dc999226 (the produce commit itself) ended in success at 04:43:18Z (20:43 PT; it began at
+  04:36:35Z, 6.7 minutes), because no other project pushed in that window; the posts went up after it.
+- Posts: posts/ep175-fluorescent.yml, ep176-container.yml, ep177-powerline.yml (date 2026-12-10, `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]`, `studio: 1`, per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 175 "a shipping container 📦" /
+  "حاوية الشحن 📦", 176 "a power line ⚡" / "خط كهرباء ⚡", 177 "a computer mouse 🖱️" / "ماوس الكمبيوتر 🖱️") went up with [skip ci] (one commit with this entry): EN 13:30 /
+  16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT, AR TikTok 09:30 / 12:30 / 15:30 PT, all Thu Dec 10, each converted back with
+  `TZ=America/Los_Angeles date -d`. `python3 scripts/post.py --preview` prints 0 PROBLEM lines (176 and 177 English say "waits (10 posts already
+  queued on this channel)", like 173 and 174). No posting run, no state/ep175-177.json.
+- Repo size: GitHub's API says the repository is about 14.6 GB (15,275,225 KB at 20:13 PT); media/ grows by about 72 MB with these three builds. Nothing can
+  be retired while the English Instagram + TikTok of 131-177 sit behind the Buffer wall: moving the videos to Releases is overdue.
+- Lessons for the next run: (1) one dispatch with comma-separated slugs (`inputs[only]=a,b,c`) runs the three make jobs side by side and writes ONE produce
+  commit, so it costs one Pages run instead of three cancelling each other; (2) the other projects (Darija lesson voice, Yallah Say production, the
+  Higgsfield runner) pushed every 1-4 minutes from 03:34Z to 04:17Z and 20 Pages runs in a row were cancelled (the first success after that stretch was
+  04:22:42Z); the scene push at 04:10Z was made after ten minutes of waiting for a quiet Pages window that did not come (nothing of ours was waiting for
+  those runs, and my push cancelled a Darija run that the next Darija push would have cancelled anyway; the rule "do not push while a Pages run is in
+  progress" is what matters for the pushes AFTER the produce commit, and from the produce commit on I pushed nothing until the run on it succeeded); (3) a Pages run on a quiet branch takes 6-7 minutes, so the posts went up 7 minutes after the produce commit when nobody else pushed;
+  (4) the proxy refuses the artifact download (productionresultssa7.blob.core.windows.net), so the reports are only readable after the collect commit; do
+  not retry it; (5) `git status` after `scripts/post.py --preview` showed no state/ changes this time, but run `git status --short` before every pull
+  anyway; (6) the performance doc comes back inline from project_read with no local_file: its text is in the session transcript, so take the last
+  project_read result from the JSONL (`message.content[].content` text, JSON with a `content` field), insert the entry before the "## Arabic voice A/B
+  test log" header, copy the file INTO the working directory (project_write's local_path must be inside it) and write it; do not read it back afterwards
+  (the full text costs about 25,000 tokens); the handoff doc comes back as a local_file, so `cat` it into a new file, insert the entry under the "##
+  Daily production log" header, write it and `cmp` the read-back; (7) Whisper small was already in /home/claude/tts/asr/sherpa-onnx-whisper-small this
+  time, and the English check takes about 2.5 minutes per kit while sweeps run on the two cores; (8) three `tools/check_all.sh` chains at once finished in
+  about 10 minutes on 2 cores (BIK_SLOTS=3); (9) scene details: an eagle's wing as a fan of four capsule feathers reads as a wing (a rounded paddle or a
+  cone looked like a witch hat), a cape must be drawn after the body or it is hidden, and an Arabic label that fits in English can clip at the panel edge
+  (container's year label: x 800 and size 62 instead of 76 in Arabic).

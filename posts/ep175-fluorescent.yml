@@ -1,0 +1,40 @@
+episode: 175
+date: 2026-12-10
+video:
+  en: media/ep175-fluorescent-en.mp4
+  ar: media/ep175-fluorescent-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-10T21:30:00Z"    # 13:30 PT Thu Dec 10, after 174 (11:00 PT; 174's line 10 promises this one)
+  title: "Why Does a Glass Tube of Gas Make White Light? 💡"
+  text: |
+    A fluorescent tube makes light you cannot see, then turns it white. 💡
+    A little mercury gas gives off invisible light, and a white powder on the inside of the glass soaks it up and glows white. The more current the gas carries, the more it lets through, so a ballast holds the current down like a tap turned almost closed, and a starter warms both ends and sends a quick pulse that strikes the glow. The tube holds a little mercury, so countries that joined a United Nations treaty on mercury agreed end dates for making these lamps.
+    Tag the friend who still has a flickering tube in the garage 👇
+  next: "a shipping container 📦"
+  seo: "Why does a glass tube of gas make white light? A fluorescent tube works by making light that you cannot see. A little mercury gas makes it, so why does the tube look white? The glass is coated inside with a white powder. It soaks up the invisible light and glows white. But the more current this gas carries, the more it lets through, so the current would run away. A ballast, a small box, holds the current down, like a tap turned almost closed. But the glow needs a push to start, like striking a match. A starter warms both ends first, then sends a quick pulse that strikes the glow. But the tube has a cost. It holds a little mercury, a metal that harms nature. So countries that joined a United Nations treaty on mercury agreed end dates for making these lamps. These tubes first went on sale in 1938, and the last end date for long ones is 2027. The white comes from the powder, which works like a translator for light. A fluorescent tube flickers a little first, as if it is thinking. Congrats, you just built a fluorescent tube."
+  tags:
+    tiktok: "#fluorescenttube #light #howitworks #learnontiktok"
+    instagram: "#fluorescenttube #light #howitworks #science"
+    youtube: "#fluorescenttube #light #howitworks"
+ar:
+  at:
+    default: "2026-12-10T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Thu Dec 10, 3 h after 174's (06:00 PT) (on hold, see above)
+    tiktok: "2026-12-10T17:30:00Z"     # 09:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش أنبوب زجاج فيه غاز يعطي ضوء أبيض؟ 💡"
+  text: |
+    لمبة الفلورسنت تشتغل بضوء ما تقدر تشوفه! 💡
+    غاز فيه شوية زئبق يطلّع ضوء خفي، ومسحوق أبيض على الزجاج من جوّا ياخذه ويحوّله لضوء أبيض. وكل ما مرّ تيار أكثر في الغاز صار يمرّر أكثر، فعلبة اسمها بالاست تمسك التيار مثل حنفية شبه مقفلة، وستارتر يسخّن الطرفين ويرسل نبضة تبدأ التوهّج. وداخل الأنبوب شوية زئبق، فدول انضمّت لاتفاقية للأمم المتحدة عن الزئبق واتفقت على تواريخ لإيقاف صنع هذي اللمبات.
+    منشن اللي عنده لمبة ترمش في الكراج 👇
+  next: "حاوية الشحن 📦"
+  seo: "لماذا ينتج أنبوب زجاجي فيه غاز ضوءًا أبيض؟ تعمل لمبة الفلورسنت بضوء لا نستطيع رؤيته. غاز فيه قليل من الزئبق ينتج هذا الضوء، فلماذا يبدو الأنبوب أبيض؟ لأن الزجاج مغطى من الداخل بمسحوق أبيض يمتص الضوء الخفي ويتوهج باللون الأبيض. لكن كلما مرّ تيار أكثر في الغاز مرّر المزيد، فيزداد التيار بلا توقف، لذلك يُركَّب بالاست، وهو علبة صغيرة تُبقي التيار منخفضًا مثل حنفية شبه مغلقة. لكن التوهج يحتاج إلى دفعة ليبدأ، مثل إشعال عود الثقاب، فيسخّن الستارتر الطرفين أولًا ثم يرسل نبضة سريعة تبدأ التوهج. لكن للأنبوب كلفة، فهو يحتوي على قليل من الزئبق، وهو معدن يضر بالطبيعة. لذلك اتفقت دول انضمت إلى اتفاقية للأمم المتحدة بشأن الزئبق على مواعيد لإيقاف صنع هذه اللمبات. بدأ بيعها عام 1938، وآخر موعد إيقاف للطويلة منها عام 2027. ويأتي اللون الأبيض من المسحوق الذي يعمل مثل مترجم للضوء. مبروك، لقد صنعت لمبة فلورسنت."
+  tags:
+    tiktok: "#لمبة_فلورسنت #إضاءة #علوم #معلومات"
+    instagram: "#لمبة_فلورسنت #إضاءة #علوم #معلومات"
+    youtube: "#لمبة_فلورسنت #إضاءة #علوم"

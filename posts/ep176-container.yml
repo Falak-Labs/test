@@ -1,0 +1,40 @@
+episode: 176
+date: 2026-12-10
+video:
+  en: media/ep176-container-en.mp4
+  ar: media/ep176-container-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-11T00:00:00Z"    # 16:00 PT Thu Dec 10, after 175 (13:30 PT; 175's line 10 promises this one)
+  title: "Why Are All Shipping Containers the Same Size? 📦"
+  text: |
+    Shipping containers are all the same size on purpose. 📦
+    Cargo used to be loaded by hand, which was slow and costly, so it went into one big box that a crane lifts whole. Boxes of every size would not stack or fit the next ship, truck or train, so an international standard fixed the sizes: eight feet wide and eight and a half feet high. Each corner has a hole, and a twistlock turns a quarter turn inside it, locking the boxes together. One page says hand loading cost $5.86 a ton, and boxes cut it to 16 cents.
+    Tag the friend who packs one big box for every trip 👇
+  next: "a power line ⚡"
+  seo: "Why are all shipping containers the same size? Most ship cargo was still loaded by hand in the 1950s. That was slow and costly. So the cargo goes into one big box that a crane lifts whole, with no crew of twenty packing each sack. But boxes of every size will not stack, or fit the next ship, truck or train. So an international standard fixed the sizes: eight feet wide and eight and a half feet high. But a tall stack on a rocking ship could slide apart. So each corner has a hole, and a twistlock turns a quarter turn inside it, locking the boxes together. But ships were built for loose cargo, not for stacks of boxes. So a tanker was refitted, and in 1956 it carried 58 boxes. Every box is the same size so any crane, truck, train or ship can handle it. One page says hand loading cost $5.86 a ton, and boxes cut it to 16 cents. A shipping container is a boring box, and that is why it works. Congrats, you just built a shipping container."
+  tags:
+    tiktok: "#shippingcontainer #shipping #howitworks #learnontiktok"
+    instagram: "#shippingcontainer #shipping #howitworks #science"
+    youtube: "#shippingcontainer #shipping #howitworks"
+ar:
+  at:
+    default: "2026-12-10T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Thu Dec 10, 3 h after 175's (09:00 PT) (on hold, see above)
+    tiktok: "2026-12-10T20:30:00Z"     # 12:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش كل حاويات الشحن بنفس الحجم؟ 📦"
+  text: |
+    حاويات الشحن كلها بنفس الحجم، وهذا مقصود! 📦
+    أغلب بضائع السفن كانت تتحمّل بالإيد، وهذا بطيء وغالي، فصارت في صندوق كبير ترفعه الرافعة كامل. والصناديق المختلفة ما تنرصّ وما تناسب الشاحنة ولا القطار، فجا معيار دولي: عرضه ثمانية أقدام وارتفاعه ثمانية أقدام ونص. وكل ركن فيه فتحة وقفل يدور ربع لفة داخلها فيثبّت الصناديق ببعض. وتقول صفحة إن الطن بالإيد كان يكلّف 5.86 دولار وبالصناديق 16 سنت.
+    منشن اللي شنطته مرتبة مثل حاوية 👇
+  next: "خط كهرباء ⚡"
+  seo: "لماذا كل حاويات الشحن بنفس الحجم؟ كانت أغلب بضائع السفن تُحمَّل باليد في الخمسينات، وكان ذلك بطيئًا وغاليًا. لذلك توضع الحمولة في صندوق كبير ترفعه الرافعة كاملًا. لكن الصناديق المختلفة الأحجام لا يمكن رصّها ولا تناسب الشاحنة أو القطار. فجاء معيار دولي حدّد الأحجام: العرض ثمانية أقدام والارتفاع ثمانية أقدام ونصف. لكن كومة عالية على سفينة تهتز قد تنزلق. لذلك في كل ركن فتحة، وقفل يدور ربع لفة داخلها فيثبّت الصناديق ببعضها. لكن السفن كانت مبنية للأكياس والبراميل، لا لصناديق ضخمة. فعُدّلت ناقلة نفط، وفي عام 1956 حملت 58 صندوقًا. وكل الصناديق بنفس الحجم لتتعامل معها أي رافعة وشاحنة وقطار وسفينة. وتقول صفحة إن تحميل الطن باليد كان يكلّف 5.86 دولارًا، وإن الصناديق خفضت التكلفة إلى 16 سنتًا. حاوية الشحن صندوق ممل، وهذا بالضبط سبب نجاحها. مبروك، لقد صنعت حاوية شحن."
+  tags:
+    tiktok: "#حاوية_الشحن #شحن #علوم #معلومات"
+    instagram: "#حاوية_الشحن #شحن #علوم #معلومات"
+    youtube: "#حاوية_الشحن #شحن #علوم"

@@ -1,0 +1,40 @@
+episode: 177
+date: 2026-12-10
+video:
+  en: media/ep177-powerline-en.mp4
+  ar: media/ep177-powerline-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-11T02:30:00Z"    # 18:30 PT Thu Dec 10, after 176 (16:00 PT; 176's line 10 promises this one)
+  title: "Why Don't Birds Get Shocked on a Power Line? 🐦"
+  text: |
+    A bird can sit on a wire with thousands of volts and be fine. 🐦
+    Current only flows across a voltage difference, like water down a slope, and both of the bird's feet share one wire, so nothing pushes current through it. A big bird that touches two wires, or a wire and a part of the pole joined to the ground, does join two voltages. So utilities space the wires far apart, sized for an eagle, cover the wire and its holder where there is no room, and some poles have perch guards that nudge birds to safer spots, as a second choice. A power line is never something for a person to touch.
+    Tag the friend who stays calm on any wire 👇
+  next: "a computer mouse 🖱️"
+  seo: "Why don't birds get shocked on a power line? A bird can sit on a wire with thousands of volts and be fine. That much push could hurt a person, so why is the bird fine? Current only flows across a voltage difference, like water down a slope. Both feet share one wire, so nothing pushes current through the bird. But a big bird can touch two wires. Then its body joins two voltages, and current can flow through it. So utilities space the wires far apart, sized for an eagle. But a bird touching a wire and a part of the pole joined to the ground joins two voltages. So where there is no room, crews cover the wire and its holder, so a bird cannot touch them. But birds perch anywhere, even in risky spots. So perch guards nudge birds to safer spots, as a second choice. A bird is fine because only a difference in voltage makes current flow. But a power line is never something for a person to touch. The gap is at least sixty inches across and forty inches up. The bird has no idea how brave it looks. Congrats, you just built a power line."
+  tags:
+    tiktok: "#powerline #birds #howitworks #learnontiktok"
+    instagram: "#powerline #birds #howitworks #science"
+    youtube: "#powerline #birds #howitworks"
+ar:
+  at:
+    default: "2026-12-10T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Fri Dec 11, 3 h after 176's (12:00 PT) (on hold, see above)
+    tiktok: "2026-12-10T23:30:00Z"     # 15:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش الطير ما يتأذى على خط الكهرباء؟ 🐦"
+  text: |
+    طير يقعد على سلك فيه آلاف الفولت وما يتأذى! 🐦
+    التيار ما يمشي إلا بفرق في الفولت، ورجلين الطير على سلك واحد فما فيه فرق. بس الطير الكبير لو لمس سلكين، أو سلك وجزء موصول بالأرض، يربط بين فولتين ويمرّ فيه التيار. فتبعّد الشركات الأسلاك بمسافة تكفي نسر، وتغطّي السلك والعازل إذا ما فيه مجال، وبعض الأعمدة فيها واقيات تدفع الطير لمكان أسلم، وهي خيار ثاني. وخط الكهرباء ما يلمسه إنسان أبدًا.
+    منشن اللي يقعد هادي على أي سلك 👇
+  next: "ماوس الكمبيوتر 🖱️"
+  seo: "لماذا لا يتأذى الطير على خط الكهرباء؟ يستطيع الطير أن يقف على سلك فيه آلاف الفولتات دون أن يتأذى. هذا القدر من الدفع قد يضر الإنسان، فلماذا لا يتأذى الطير؟ لأن التيار لا يمر إلا بفرق في الفولت، مثل ماء ينزل من منحدر. وقدما الطير على سلك واحد، فلا يوجد فرق. لكن الطير الكبير قد يلمس سلكين، فيربط جسمه بين فولتين ويمر فيه التيار. لذلك تباعد الشركات الأسلاك عن بعضها بمسافة تكفي نسرًا. لكن لو لمس الطير سلكًا وجزءًا من العمود موصولًا بالأرض، فإنه يربط بين فولتين أيضًا. فإذا لم يوجد مجال كافٍ، يغطي العاملون السلك والعازل حتى لا يلمسهما الطير. لكن الطيور تقف في أي مكان، حتى الأماكن الخطرة. لذلك تدفع بعض الواقيات الطير إلى مكان أسلم، وهي خيار ثانٍ. الطير بخير لأن التيار يحتاج إلى فرق في الفولت، لكن خط الكهرباء لا يلمسه إنسان أبدًا. بين الأسلاك ستون إنشًا بالعرض وأربعون للأعلى على الأقل. الطير لا يدري كم يبدو شجاعًا. مبروك، لقد صنعت خط كهرباء."
+  tags:
+    tiktok: "#خط_الكهرباء #طيور #علوم #معلومات"
+    instagram: "#خط_الكهرباء #طيور #علوم #معلومات"
+    youtube: "#خط_الكهرباء #طيور #علوم"
