@@ -183,3 +183,6 @@ episodes:
   - {slug: ep178-mouse, kit: mouse, look: 2}
   - {slug: ep179-selfcheckout, kit: selfcheckout, look: 2}
   - {slug: ep180-moonlander, kit: moonlander, look: 2}
+  - {slug: ep181-chessclock, kit: chessclock, look: 2}
+  - {slug: ep182-steadycamera, kit: steadycamera, look: 2}
+  - {slug: ep183-railgauge, kit: railgauge, look: 2}
