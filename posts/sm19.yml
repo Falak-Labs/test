@@ -1,0 +1,42 @@
+episode: sm19                     # Survival Mode 19: You vs the Dark (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-10
+video:
+  en: media/sm19-en.mp4
+  ar: media/sm19-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm19 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's allowances reset about Dec 10 (English 06:33 UTC, Arabic 08:15 UTC; they were 2 and 0 on Dec 1): read
+# state/buffer-quota.json before a release. The TikTok and Instagram posts of sm11 to sm19 were never queued, so a release
+# after the reset still has to fit them in the 10-post queues, or the owner posts media/sm19-en.mp4 and media/sm19-ar.mp4 by hand.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-10T20:15:00Z"      # 12:15 PT Thu Dec 10; the full video goes public on YouTube at 10:00 PT
+  title: "Why a Plasma Ball Chases Your Finger ⚡ Survival Mode: You vs the Dark"
+  text: |
+    No lamp. No fire. No sun. 🔦
+    Level 1: The glass ball. Touch a plasma ball and threads of light run to your finger, but why? A metal tip sends thousands of volts into the gas, a little argon makes the threads, and your hand is the easy way out for the electricity.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the blob, the peel, the pale ink or the night? 👇
+  tags:
+    tiktok: "#survival #engineering #plasmaball #howitworks #learnontiktok"
+    instagram: "#survival #engineering #plasmaball #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-10T18:30:00Z"      # 10:30 PT Thu Dec 10 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "ليش كرة البلازما تلحق إصبعك ⚡ طور البقاء: أنت ضد الظلام"
+  text:
+    default: |
+      بدون لمبة. بدون نار. بدون شمس. 🔦
+      المرحلة الأولى: كرة الزجاج. حط إصبعك على كرة بلازما وخيوط الضوء تركض له، طيب ليش؟ طرف معدني يرسل آلاف الفولتات للغاز، وشوي أرغون يسوي الخيوط، ويدك الطريق الأسهل للكهرباء.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يغلبك أول: البقعة، ولا التقشير، ولا الحبر الباهت، ولا الليل؟ 👇
+    tiktok: |
+      بدون لمبة. بدون نار. بدون شمس. 🔦
+      المرحلة الأولى: كرة الزجاج. حط إصبعك على كرة بلازما وخيوط الضوء تركض له، طيب ليش؟ طرف معدني يرسل آلاف الفولتات للغاز، وشوي أرغون يسوي الخيوط، ويدك الطريق الأسهل للكهرباء.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يغلبك أول: البقعة، ولا التقشير، ولا الحبر الباهت، ولا الليل؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #علوم #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #علوم #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"
