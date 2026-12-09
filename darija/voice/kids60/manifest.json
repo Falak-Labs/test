@@ -37,7 +37,7 @@
    "text": "How much is it?",
    "characters": 15,
    "model": "eleven_v4",
-   "seconds": 1.36
+   "seconds": 1.44
   },
   {
    "id": "p02k",
@@ -46,7 +46,7 @@
    "text": "It is ten dollars.",
    "characters": 18,
    "model": "eleven_v4",
-   "seconds": 1.68
+   "seconds": 1.76
   },
   {
    "id": "p03k",
@@ -64,7 +64,7 @@
    "text": "Thank you very much.",
    "characters": 20,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.84
   },
   {
    "id": "p05k",
@@ -82,7 +82,7 @@
    "text": "Receipt!",
    "characters": 8,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 0.96
   },
   {
    "id": "v1",
@@ -91,7 +91,7 @@
    "text": "Keep the receipt, please.",
    "characters": 25,
    "model": "eleven_v4",
-   "seconds": 1.68
+   "seconds": 1.6
   },
   {
    "id": "Lw",
@@ -118,7 +118,7 @@
    "text": "Ri... seet.",
    "characters": 11,
    "model": "eleven_v4",
-   "seconds": 2.08
+   "seconds": 1.84
   }
  ]
 }
