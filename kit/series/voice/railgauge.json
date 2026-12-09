@@ -1,0 +1,1178 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.934,
+ "words": 211,
+ "words_per_sec": 2.93,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.597,
+   "text": "Most train tracks sit four feet eight and a half inches apart.",
+   "words": [
+    {
+     "w": "Most",
+     "start": 0.0,
+     "end": 0.286
+    },
+    {
+     "w": "train",
+     "start": 0.406,
+     "end": 0.526
+    },
+    {
+     "w": "tracks",
+     "start": 0.606,
+     "end": 0.926
+    },
+    {
+     "w": "sit",
+     "start": 1.006,
+     "end": 1.246
+    },
+    {
+     "w": "four",
+     "start": 1.326,
+     "end": 1.486
+    },
+    {
+     "w": "feet",
+     "start": 1.566,
+     "end": 1.966
+    },
+    {
+     "w": "eight",
+     "start": 2.046,
+     "end": 2.126
+    },
+    {
+     "w": "and",
+     "start": 2.206,
+     "end": 2.286
+    },
+    {
+     "w": "a",
+     "start": 2.326,
+     "end": 2.366
+    },
+    {
+     "w": "half",
+     "start": 2.486,
+     "end": 2.606
+    },
+    {
+     "w": "inches",
+     "start": 2.686,
+     "end": 3.006
+    },
+    {
+     "w": "apart.",
+     "start": 3.086,
+     "end": 3.726
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.947,
+   "end": 7.4,
+   "text": "That is an odd number. So why did the world pick it?",
+   "words": [
+    {
+     "w": "That",
+     "start": 3.947,
+     "end": 4.187
+    },
+    {
+     "w": "is",
+     "start": 4.267,
+     "end": 4.347
+    },
+    {
+     "w": "an",
+     "start": 4.467,
+     "end": 4.587
+    },
+    {
+     "w": "odd",
+     "start": 4.667,
+     "end": 4.827
+    },
+    {
+     "w": "number.",
+     "start": 4.987,
+     "end": 5.557
+    },
+    {
+     "w": "So",
+     "start": 5.737,
+     "end": 5.977
+    },
+    {
+     "w": "why",
+     "start": 6.217,
+     "end": 6.377
+    },
+    {
+     "w": "did",
+     "start": 6.457,
+     "end": 6.537
+    },
+    {
+     "w": "the",
+     "start": 6.577,
+     "end": 6.617
+    },
+    {
+     "w": "world",
+     "start": 6.697,
+     "end": 6.937
+    },
+    {
+     "w": "pick",
+     "start": 7.017,
+     "end": 7.097
+    },
+    {
+     "w": "it?",
+     "start": 7.177,
+     "end": 7.577
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.75,
+   "end": 12.809,
+   "text": "So one early railway matched the horse wagons already in use, so they could roll on it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 7.75,
+     "end": 7.978
+    },
+    {
+     "w": "one",
+     "start": 8.218,
+     "end": 8.458
+    },
+    {
+     "w": "early",
+     "start": 8.618,
+     "end": 8.778
+    },
+    {
+     "w": "railway",
+     "start": 8.858,
+     "end": 9.338
+    },
+    {
+     "w": "matched",
+     "start": 9.418,
+     "end": 9.738
+    },
+    {
+     "w": "the",
+     "start": 9.778,
+     "end": 9.818
+    },
+    {
+     "w": "horse",
+     "start": 9.978,
+     "end": 10.138
+    },
+    {
+     "w": "wagons",
+     "start": 10.218,
+     "end": 10.618
+    },
+    {
+     "w": "already",
+     "start": 10.818,
+     "end": 11.018
+    },
+    {
+     "w": "in",
+     "start": 11.098,
+     "end": 11.178
+    },
+    {
+     "w": "use,",
+     "start": 11.258,
+     "end": 11.738
+    },
+    {
+     "w": "so",
+     "start": 11.818,
+     "end": 11.898
+    },
+    {
+     "w": "they",
+     "start": 11.938,
+     "end": 11.978
+    },
+    {
+     "w": "could",
+     "start": 12.058,
+     "end": 12.138
+    },
+    {
+     "w": "roll",
+     "start": 12.218,
+     "end": 12.378
+    },
+    {
+     "w": "on",
+     "start": 12.458,
+     "end": 12.538
+    },
+    {
+     "w": "it.",
+     "start": 12.618,
+     "end": 13.018
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.159,
+   "end": 15.891,
+   "text": "But wheels that fit the track tightly can jam.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.159,
+     "end": 13.306
+    },
+    {
+     "w": "wheels",
+     "start": 13.386,
+     "end": 13.706
+    },
+    {
+     "w": "that",
+     "start": 13.786,
+     "end": 13.866
+    },
+    {
+     "w": "fit",
+     "start": 13.946,
+     "end": 14.106
+    },
+    {
+     "w": "the",
+     "start": 14.146,
+     "end": 14.186
+    },
+    {
+     "w": "track",
+     "start": 14.266,
+     "end": 14.506
+    },
+    {
+     "w": "tightly",
+     "start": 14.586,
+     "end": 15.066
+    },
+    {
+     "w": "can",
+     "start": 15.146,
+     "end": 15.306
+    },
+    {
+     "w": "jam.",
+     "start": 15.386,
+     "end": 16.026
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 16.241,
+   "end": 21.259,
+   "text": "So half an inch of room was added for the wheels. That is where the odd half comes from.",
+   "words": [
+    {
+     "w": "So",
+     "start": 16.241,
+     "end": 16.478
+    },
+    {
+     "w": "half",
+     "start": 16.718,
+     "end": 16.958
+    },
+    {
+     "w": "an",
+     "start": 16.998,
+     "end": 17.038
+    },
+    {
+     "w": "inch",
+     "start": 17.118,
+     "end": 17.198
+    },
+    {
+     "w": "of",
+     "start": 17.278,
+     "end": 17.358
+    },
+    {
+     "w": "room",
+     "start": 17.438,
+     "end": 17.678
+    },
+    {
+     "w": "was",
+     "start": 17.758,
+     "end": 17.838
+    },
+    {
+     "w": "added",
+     "start": 17.918,
+     "end": 18.158
+    },
+    {
+     "w": "for",
+     "start": 18.238,
+     "end": 18.318
+    },
+    {
+     "w": "the",
+     "start": 18.358,
+     "end": 18.398
+    },
+    {
+     "w": "wheels.",
+     "start": 18.478,
+     "end": 18.958
+    },
+    {
+     "w": "That",
+     "start": 19.268,
+     "end": 19.508
+    },
+    {
+     "w": "is",
+     "start": 19.588,
+     "end": 19.668
+    },
+    {
+     "w": "where",
+     "start": 19.748,
+     "end": 19.828
+    },
+    {
+     "w": "the",
+     "start": 19.908,
+     "end": 19.988
+    },
+    {
+     "w": "odd",
+     "start": 20.068,
+     "end": 20.228
+    },
+    {
+     "w": "half",
+     "start": 20.308,
+     "end": 20.548
+    },
+    {
+     "w": "comes",
+     "start": 20.628,
+     "end": 20.868
+    },
+    {
+     "w": "from.",
+     "start": 20.948,
+     "end": 21.428
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 21.609,
+   "end": 28.019,
+   "text": "But another builder chose seven feet, for a steadier ride. Where the two met, goods were unloaded and loaded again.",
+   "words": [
+    {
+     "w": "But",
+     "start": 21.609,
+     "end": 21.769
+    },
+    {
+     "w": "another",
+     "start": 21.929,
+     "end": 22.089
+    },
+    {
+     "w": "builder",
+     "start": 22.169,
+     "end": 22.489
+    },
+    {
+     "w": "chose",
+     "start": 22.569,
+     "end": 22.809
+    },
+    {
+     "w": "seven",
+     "start": 22.889,
+     "end": 23.129
+    },
+    {
+     "w": "feet,",
+     "start": 23.289,
+     "end": 23.679
+    },
+    {
+     "w": "for",
+     "start": 23.719,
+     "end": 23.759
+    },
+    {
+     "w": "a",
+     "start": 23.839,
+     "end": 23.879
+    },
+    {
+     "w": "steadier",
+     "start": 23.919,
+     "end": 24.319
+    },
+    {
+     "w": "ride.",
+     "start": 24.399,
+     "end": 24.799
+    },
+    {
+     "w": "Where",
+     "start": 25.009,
+     "end": 25.089
+    },
+    {
+     "w": "the",
+     "start": 25.169,
+     "end": 25.249
+    },
+    {
+     "w": "two",
+     "start": 25.329,
+     "end": 25.409
+    },
+    {
+     "w": "met,",
+     "start": 25.489,
+     "end": 25.959
+    },
+    {
+     "w": "goods",
+     "start": 26.039,
+     "end": 26.279
+    },
+    {
+     "w": "were",
+     "start": 26.359,
+     "end": 26.439
+    },
+    {
+     "w": "unloaded",
+     "start": 26.519,
+     "end": 26.999
+    },
+    {
+     "w": "and",
+     "start": 27.079,
+     "end": 27.159
+    },
+    {
+     "w": "loaded",
+     "start": 27.239,
+     "end": 27.479
+    },
+    {
+     "w": "again.",
+     "start": 27.559,
+     "end": 28.199
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.369,
+   "end": 34.451,
+   "text": "So a law said new passenger lines must use the narrow width, and the wide railway was changed to match.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.369,
+     "end": 28.609
+    },
+    {
+     "w": "a",
+     "start": 28.849,
+     "end": 28.929
+    },
+    {
+     "w": "law",
+     "start": 29.009,
+     "end": 29.249
+    },
+    {
+     "w": "said",
+     "start": 29.369,
+     "end": 29.489
+    },
+    {
+     "w": "new",
+     "start": 29.569,
+     "end": 29.729
+    },
+    {
+     "w": "passenger",
+     "start": 29.809,
+     "end": 30.209
+    },
+    {
+     "w": "lines",
+     "start": 30.289,
+     "end": 30.609
+    },
+    {
+     "w": "must",
+     "start": 30.769,
+     "end": 31.009
+    },
+    {
+     "w": "use",
+     "start": 31.089,
+     "end": 31.249
+    },
+    {
+     "w": "the",
+     "start": 31.329,
+     "end": 31.409
+    },
+    {
+     "w": "narrow",
+     "start": 31.489,
+     "end": 31.729
+    },
+    {
+     "w": "width,",
+     "start": 31.809,
+     "end": 32.229
+    },
+    {
+     "w": "and",
+     "start": 32.309,
+     "end": 32.389
+    },
+    {
+     "w": "the",
+     "start": 32.469,
+     "end": 32.549
+    },
+    {
+     "w": "wide",
+     "start": 32.629,
+     "end": 32.869
+    },
+    {
+     "w": "railway",
+     "start": 32.989,
+     "end": 33.269
+    },
+    {
+     "w": "was",
+     "start": 33.389,
+     "end": 33.509
+    },
+    {
+     "w": "changed",
+     "start": 33.669,
+     "end": 33.829
+    },
+    {
+     "w": "to",
+     "start": 33.869,
+     "end": 33.909
+    },
+    {
+     "w": "match.",
+     "start": 33.989,
+     "end": 34.549
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.801,
+   "end": 38.957,
+   "text": "But people love another story: that Roman chariots set the width.",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.801,
+     "end": 34.949
+    },
+    {
+     "w": "people",
+     "start": 35.029,
+     "end": 35.349
+    },
+    {
+     "w": "love",
+     "start": 35.509,
+     "end": 35.749
+    },
+    {
+     "w": "another",
+     "start": 35.829,
+     "end": 36.229
+    },
+    {
+     "w": "story:",
+     "start": 36.309,
+     "end": 36.969
+    },
+    {
+     "w": "that",
+     "start": 37.049,
+     "end": 37.129
+    },
+    {
+     "w": "Roman",
+     "start": 37.209,
+     "end": 37.529
+    },
+    {
+     "w": "chariots",
+     "start": 37.609,
+     "end": 38.169
+    },
+    {
+     "w": "set",
+     "start": 38.289,
+     "end": 38.409
+    },
+    {
+     "w": "the",
+     "start": 38.449,
+     "end": 38.489
+    },
+    {
+     "w": "width.",
+     "start": 38.569,
+     "end": 39.129
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.307,
+   "end": 45.79,
+   "text": "It is a myth. Chariots were for racing and parades, not daily travel, and the width came from mine wagons.",
+   "words": [
+    {
+     "w": "It",
+     "start": 39.307,
+     "end": 39.411
+    },
+    {
+     "w": "is",
+     "start": 39.491,
+     "end": 39.571
+    },
+    {
+     "w": "a",
+     "start": 39.611,
+     "end": 39.651
+    },
+    {
+     "w": "myth.",
+     "start": 39.731,
+     "end": 40.097
+    },
+    {
+     "w": "Chariots",
+     "start": 40.241,
+     "end": 40.641
+    },
+    {
+     "w": "were",
+     "start": 40.721,
+     "end": 40.801
+    },
+    {
+     "w": "for",
+     "start": 40.881,
+     "end": 40.961
+    },
+    {
+     "w": "racing",
+     "start": 41.041,
+     "end": 41.441
+    },
+    {
+     "w": "and",
+     "start": 41.521,
+     "end": 41.601
+    },
+    {
+     "w": "parades,",
+     "start": 41.681,
+     "end": 42.481
+    },
+    {
+     "w": "not",
+     "start": 42.601,
+     "end": 42.721
+    },
+    {
+     "w": "daily",
+     "start": 42.801,
+     "end": 43.041
+    },
+    {
+     "w": "travel,",
+     "start": 43.121,
+     "end": 43.761
+    },
+    {
+     "w": "and",
+     "start": 43.801,
+     "end": 43.841
+    },
+    {
+     "w": "the",
+     "start": 43.921,
+     "end": 44.001
+    },
+    {
+     "w": "width",
+     "start": 44.081,
+     "end": 44.401
+    },
+    {
+     "w": "came",
+     "start": 44.481,
+     "end": 44.641
+    },
+    {
+     "w": "from",
+     "start": 44.721,
+     "end": 44.881
+    },
+    {
+     "w": "mine",
+     "start": 45.001,
+     "end": 45.121
+    },
+    {
+     "w": "wagons.",
+     "start": 45.201,
+     "end": 45.921
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.14,
+   "end": 50.044,
+   "text": "Follow along, because next we are building a photo finish camera.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.14,
+     "end": 46.412
+    },
+    {
+     "w": "along,",
+     "start": 46.652,
+     "end": 47.052
+    },
+    {
+     "w": "because",
+     "start": 47.212,
+     "end": 47.372
+    },
+    {
+     "w": "next",
+     "start": 47.572,
+     "end": 47.772
+    },
+    {
+     "w": "we",
+     "start": 47.932,
+     "end": 48.012
+    },
+    {
+     "w": "are",
+     "start": 48.092,
+     "end": 48.172
+    },
+    {
+     "w": "building",
+     "start": 48.332,
+     "end": 48.492
+    },
+    {
+     "w": "a",
+     "start": 48.572,
+     "end": 48.692
+    },
+    {
+     "w": "photo",
+     "start": 48.812,
+     "end": 49.052
+    },
+    {
+     "w": "finish",
+     "start": 49.212,
+     "end": 49.452
+    },
+    {
+     "w": "camera.",
+     "start": 49.532,
+     "end": 50.172
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.394,
+   "end": 56.26,
+   "text": "The world picked it because each railway had to match the ones before it. An early one copied old wagons.",
+   "words": [
+    {
+     "w": "The",
+     "start": 50.394,
+     "end": 50.534
+    },
+    {
+     "w": "world",
+     "start": 50.694,
+     "end": 50.854
+    },
+    {
+     "w": "picked",
+     "start": 50.974,
+     "end": 51.094
+    },
+    {
+     "w": "it",
+     "start": 51.174,
+     "end": 51.334
+    },
+    {
+     "w": "because",
+     "start": 51.534,
+     "end": 51.734
+    },
+    {
+     "w": "each",
+     "start": 51.854,
+     "end": 51.974
+    },
+    {
+     "w": "railway",
+     "start": 52.094,
+     "end": 52.454
+    },
+    {
+     "w": "had",
+     "start": 52.534,
+     "end": 52.614
+    },
+    {
+     "w": "to",
+     "start": 52.694,
+     "end": 52.774
+    },
+    {
+     "w": "match",
+     "start": 52.894,
+     "end": 53.014
+    },
+    {
+     "w": "the",
+     "start": 53.094,
+     "end": 53.174
+    },
+    {
+     "w": "ones",
+     "start": 53.294,
+     "end": 53.414
+    },
+    {
+     "w": "before",
+     "start": 53.574,
+     "end": 53.734
+    },
+    {
+     "w": "it.",
+     "start": 53.814,
+     "end": 54.144
+    },
+    {
+     "w": "An",
+     "start": 54.224,
+     "end": 54.304
+    },
+    {
+     "w": "early",
+     "start": 54.464,
+     "end": 54.624
+    },
+    {
+     "w": "one",
+     "start": 54.704,
+     "end": 54.944
+    },
+    {
+     "w": "copied",
+     "start": 55.064,
+     "end": 55.344
+    },
+    {
+     "w": "old",
+     "start": 55.424,
+     "end": 55.584
+    },
+    {
+     "w": "wagons.",
+     "start": 55.624,
+     "end": 56.384
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.61,
+   "end": 62.832,
+   "text": "About sixty percent of the world's railway lines use this width: one thousand four hundred thirty-five millimeters.",
+   "words": [
+    {
+     "w": "About",
+     "start": 56.61,
+     "end": 56.921
+    },
+    {
+     "w": "sixty",
+     "start": 57.001,
+     "end": 57.321
+    },
+    {
+     "w": "percent",
+     "start": 57.401,
+     "end": 57.641
+    },
+    {
+     "w": "of",
+     "start": 57.721,
+     "end": 57.801
+    },
+    {
+     "w": "the",
+     "start": 57.841,
+     "end": 57.881
+    },
+    {
+     "w": "world's",
+     "start": 57.961,
+     "end": 58.281
+    },
+    {
+     "w": "railway",
+     "start": 58.401,
+     "end": 58.681
+    },
+    {
+     "w": "lines",
+     "start": 58.761,
+     "end": 59.081
+    },
+    {
+     "w": "use",
+     "start": 59.161,
+     "end": 59.321
+    },
+    {
+     "w": "this",
+     "start": 59.401,
+     "end": 59.561
+    },
+    {
+     "w": "width:",
+     "start": 59.641,
+     "end": 60.171
+    },
+    {
+     "w": "one",
+     "start": 60.251,
+     "end": 60.331
+    },
+    {
+     "w": "thousand",
+     "start": 60.411,
+     "end": 60.731
+    },
+    {
+     "w": "four",
+     "start": 60.891,
+     "end": 61.051
+    },
+    {
+     "w": "hundred",
+     "start": 61.131,
+     "end": 61.371
+    },
+    {
+     "w": "thirty-five",
+     "start": 61.531,
+     "end": 61.931
+    },
+    {
+     "w": "millimeters.",
+     "start": 62.091,
+     "end": 62.971
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.182,
+   "end": 66.216,
+   "text": "And congrats, you just built a railway yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.182,
+     "end": 63.33
+    },
+    {
+     "w": "congrats,",
+     "start": 63.45,
+     "end": 64.29
+    },
+    {
+     "w": "you",
+     "start": 64.37,
+     "end": 64.53
+    },
+    {
+     "w": "just",
+     "start": 64.65,
+     "end": 64.77
+    },
+    {
+     "w": "built",
+     "start": 64.85,
+     "end": 64.93
+    },
+    {
+     "w": "a",
+     "start": 65.01,
+     "end": 65.09
+    },
+    {
+     "w": "railway",
+     "start": 65.21,
+     "end": 65.49
+    },
+    {
+     "w": "yourself.",
+     "start": 65.61,
+     "end": 66.37
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.566,
+   "end": 71.934,
+   "text": "Real trains agreed on one width, but toy tracks from different boxes still never fit.",
+   "words": [
+    {
+     "w": "Real",
+     "start": 66.566,
+     "end": 66.778
+    },
+    {
+     "w": "trains",
+     "start": 66.858,
+     "end": 67.178
+    },
+    {
+     "w": "agreed",
+     "start": 67.258,
+     "end": 67.578
+    },
+    {
+     "w": "on",
+     "start": 67.658,
+     "end": 67.818
+    },
+    {
+     "w": "one",
+     "start": 67.898,
+     "end": 68.058
+    },
+    {
+     "w": "width,",
+     "start": 68.138,
+     "end": 68.698
+    },
+    {
+     "w": "but",
+     "start": 68.818,
+     "end": 68.938
+    },
+    {
+     "w": "toy",
+     "start": 69.018,
+     "end": 69.178
+    },
+    {
+     "w": "tracks",
+     "start": 69.258,
+     "end": 69.578
+    },
+    {
+     "w": "from",
+     "start": 69.658,
+     "end": 69.738
+    },
+    {
+     "w": "different",
+     "start": 69.818,
+     "end": 70.058
+    },
+    {
+     "w": "boxes",
+     "start": 70.138,
+     "end": 70.698
+    },
+    {
+     "w": "still",
+     "start": 70.858,
+     "end": 71.018
+    },
+    {
+     "w": "never",
+     "start": 71.178,
+     "end": 71.418
+    },
+    {
+     "w": "fit.",
+     "start": 71.578,
+     "end": 72.058
+    }
+   ]
+  }
+ ]
+}
