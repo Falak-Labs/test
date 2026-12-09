@@ -6107,3 +6107,65 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   footpads read as wheels, so use gold touch ticks; a label on the grey ground cannot be read, so put it above the arrow; an Arabic label that fits in English can need a
   smaller size at the panel edge; (6) the chip of a beat pops in over about 0.4 s, so a QA frame taken at the beat start can show it tiny: check a second time before calling it
   missing; (7) the proxy still refuses the artifact download, so the reports are readable only after the collect commit, about 28 minutes after the dispatch.
+
+## Dec 9 2026 (show run, 13:23 PT): Survival Mode 19 "You vs the Dark" (sm19) for Thu Dec 10; the ninth show episode made only of STYLE v4 builds
+- TODAY Wed Dec 9 PT, TOMORROW Thu Dec 10 PT. The run started 6 minutes late (13:23 PT); hand-off done at about 14:20 PT (main ae3ff602 for the
+  shorts, posts and texts; `show` branch replaced by handoff.py).
+- Step 0. A Tools status run (completed 21:30Z, state commit cb5fa326) refreshed state/*.json: nothing new for the show. No state files exist for
+  sm11 to sm18 (their TikTok and Instagram targets were never queued: on hold, as known); the older rows (sm06, sm07) show "scheduled (not re-read)"
+  from Dec 1 and 2, no failed show target, so nothing was requeued. `yt_desk.py check`: "nothing overdue". The ledger shows the main chat
+  uploaded sm18 on Dec 8: English full 17:13 PT, English short 17:21 PT, Arabic full 17:52 PT, Arabic short 18:02 PT (ids in the project doc).
+  list_triggers (enabled, read at 14:19 PT): the main chat's afternoon round is set for 00:45Z Dec 10 (16:45 PT today), its evening round for
+  05:30Z (21:30 PT), and this show task for 21:17Z Dec 10 (13:17 PT tomorrow).
+- Pick: plasmaball (155), tapexray (148), highlighter (146), dubaifountain (134): four STYLE v4 builds with their media in media/, Miles in English
+  and Mansour in Arabic, one calm voice through each cut. Idea: FOUR KINDS OF DARK AND WHAT LIGHTS THEM, "No lamp. No fire. No sun." (بدون لمبة. بدون نار.
+  بدون شمس.). Order = the glass ball, the vacuum, the page, the lake. Worlds THE GLASS BALL / THE VACUUM / THE PAGE / THE LAKE (كرة الزجاج / الفراغ /
+  الصفحة / البحيرة); bosses THE BLOB / THE PEEL / THE PALE INK / THE NIGHT (البقعة الحمرا / التقشير / الحبر الباهت / الليل); cold-open stamps THREADS OF
+  LIGHT / X-RAY TAPE / BLACK LIGHT / DANCING WATER (خيوط ضوء / شريط أشعة / ضوء أسود / موية ترقص); joke row `TOES STUBBED 0` (كم مرة خبطت رجلك؟); line 8
+  "Four levels, and nobody stubbed a toe. Not even the dancing fountain." The ribbon carries the bulb and the crossed-out icons are the existing bulb,
+  flame and sun: NO NEW ICON was drawn. Chips only from the builds' own scripts (35,000, 2 gases, 1 hand; 1930, 1 finger, 1 vacuum chamber; 1963, 1 dye,
+  0 shadow; 275 m, 80,000+, 30+). Rule for "free": 155 posted Dec 7, 148 Dec 6, 146 Dec 5, 134 Dec 3, all before the show goes public (Thu Dec 10
+  09:00 PT). Builds 172 on post on Dec 10 or later and were left out; the retired builds 121, 123 and 124 have no media in the shallow clone and were
+  not used.
+- Spec lessons: (1) check_plain failed once: Arabic line 7 had a 17-word sentence (max 14); both languages' line 7 now has two sentences. (2) The tape
+  level needs its own shot per language: the spark sits at 3.0 s in English and 3.5 s in Arabic (the default 3.0 s showed the Arabic spark only at the end
+  of the window); `prep thumb` was run again after the change and the contact sheet showed the spark in both windows. (3) The highlighter's page is pale,
+  so `flash_dim: 0.25`. (4) The four Arabic boss cards were zoomed 3x to 4x: all four clear their sub lines.
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 757 characters / 149 words, AR 642 characters / 109 words. Whisper small (model unpacked in
+  /home/claude/tts/asr): EN word differences 4/152, all "one/two/three/thirty" heard as digits; AR weak lines none (1% to 11%, the usual dialect
+  spellings). No retakes. Cost 1,399 voice characters, one voice run (48412428762, commit 2b14f2c4, 21:49Z). ElevenLabs: 406,715 of 613,234 used (66.3%)
+  at 13:44 PT before the job, 413,018 (67.35%) at 14:17 PT after it; the period resets Dec 22 at 11:15 PT. The account used about 32,000 characters in
+  the 24 hours to Dec 9 14:17 PT (the show needs about 1,400 a day; the rest is other chats): at that pace the 200,216 left run out about Dec 15.
+- Cuts (QA): English full 4:59.8 (-14.0 LUFS, true peak -2.1 dBFS; 92.4 MB from the mux, 84.8 MB after the copy re-encode at crf 22; chapters 0:00 0:11 1:21
+  2:29 3:33 4:39), short 1:31.5 (-14.0, -2.1; 30.7 MB, 30.5 MB at crf 21); Arabic full 5:09.1 (-14.0, -2.2; 91.3 MB, 83.2 MB at crf 22; chapters 0:00
+  0:13 1:24 2:32 3:36 4:46), short 1:35.4 (-14.0, -2.4; 29.5 MB, 29.1 MB). Looked at: the four stills sheets before the long render (plus the chip rows
+  and the Arabic boss cards zoomed), then frames pulled from the FINAL files: contact sheets every 4 s from both full cuts (two pages each), every 3 s
+  from both shorts, both cold opens at 4 fps, the outros of both shorts at 5 fps, the four level-clear panels of each language (1.9 s into the beat), the
+  last frame of all four cuts and both thumbnails: words readable, nothing cut off (the "DANCING WATER" stamp spans the width only while it slams in and
+  settles with margins), the right boss on each level, Arabic right to left, the YouTube card on both shorts, the subscribe pill on the last frames. A
+  sampled frame on a cross-fade (the highlighter caption just before its clear panel) is not a defect. No blemish found. Render on 2 CPUs, the four cuts
+  overlapping (13:52-14:13 PT): frames of the full cuts 447 s (EN) and 498 s (AR), shorts 212 s (EN) and 188 s (AR). "Broken pipe / Error muxing a
+  packet" at the end of the video step is harmless.
+- Fact check before the hand-off: every number and fact in the chips, the YouTube texts and the posts texts was found in the four builds' own scripts:
+  "about thirty-five thousand times every second", "a little argon makes the threads ... xenon adds flowers", "mostly salt water", "the easy way out"
+  (plasmaball 5, 7, 12), "a billionth of a second", "1930", "an X-ray picture of a finger", "a vacuum, a chamber with the air pumped out" (tapexray 7, 9, 12),
+  "a dye ... yellow", "black light", "1963" (highlighter 5, 7, 12), "thirty-floor tower", "275 meters", "more than eighty thousand liters", "thousands
+  of lights" (dubaifountain 1, 9, 12); the Arabic lines say the same ("خمسة وثلاثين ألف مرة", "جزء من مليار", "ثلاثين دور", "ميتين وخمسة وسبعين", "ثمانين ألف لتر").
+- Hand-off: media/sm19-en.mp4 + media/sm19-ar.mp4, posts/sm19.yml with ALL six targets on hold (English at 20:15Z = 12:15 PT, Arabic at 18:30Z = 10:30 PT, both
+  converted back to PT), kit/show/youtube/sm19.yml (date 2026-12-10), on main with [skip ci] (no posting run, no Buffer request). handoff.py printed the four
+  videos: Arabic full 09:00 PT, English full 10:00, Arabic short 10:30, English short 12:15 on Thu Dec 10 ("push negotiation failed; proceeding anyway", then
+  pushed, with GitHub's size warning for the two full cuts). sheet.json answers 200 (6,262 bytes), and so do both full cuts, both thumbnails (the sheet names
+  them sm19-en-thumb.jpg / sm19-ar-thumb.jpg) and both shorts on main, with the exact sizes (84,802,952 / 83,233,033 / 155,191 / 156,391 / 30,471,200 /
+  29,148,787 bytes: English full, Arabic full, English thumbnail, Arabic thumbnail, English short, Arabic short).
+- **BUFFER, for the main chat and the owner.** Unchanged since sm11: English 2 requests, Arabic 0 until about Dec 10 (06:33Z / 08:15Z). sm19's TikTok and
+  Instagram shorts stay on hold in posts/sm19.yml (its header says so), like sm11's to sm18's. The owner's call: upgrade Buffer's API, or post
+  media/sm11-*.mp4 to media/sm19-*.mp4 by hand (captions in posts/), or wait for the reset. YouTube is not affected. The next show run (sm20, posts Fri Dec 11)
+  should read state/buffer-quota.json first.
+- Stock after sm19 (stock.py): the Mansour group lists 43 builds, 42 without hagiasophia. Free at the next run (Thu Dec 10, 13:17 PT), by the rule above (a
+  build may join if it posts before the show goes public, Fri Dec 11 09:00 PT): taipei, petronas, chairlift, resurfacer, eastgate, bahrainwtc,
+  harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass (all posted), offside (121), popcorn (123), blackbox (124), fanswitch (139),
+  freezerburn (154), soapbubble (156), studfinder (157), aerogel (159), rustspray, cottoncandy (160, 161), webcam, autofocus (163, 164), greenwave, sonar,
+  stiletto, rangehood, ups, tuningfork (166 to 171) and swampcooler, carbattery, doorcloser, fluorescent, container, powerline (172 to 177, which post on
+  Thu Dec 10). Builds 178 to 180 post on Fri Dec 11 and 181 to 183 have no post date yet: they wait. Themes the leftovers allow: a home set (fanswitch,
+  rangehood, freezerburn, rustspray), a "weird everyday objects" set (stiletto, cottoncandy, soapbubble, aerogel), a noise/signal set (sonar, tuningfork, webcam,
+  autofocus), a power set (ups, carbattery, powerline).
