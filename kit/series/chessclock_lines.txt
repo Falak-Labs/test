@@ -1,0 +1,14 @@
+A chess clock has two faces and only one ever runs.
+Without a limit, a game could last forever. So how do you share time fairly?
+So people timed games with sandglasses, small glasses where sand runs down.
+But a sandglass keeps running. It cannot stop for one player and start for the other.
+So each player got a clock, and tournaments started to use mechanical ones.
+But if both clocks run, a player loses time while the other player thinks.
+So in eighteen eighty-three, a tournament used the first double-sided clock. Press your button, and yours stops while theirs starts.
+But when time runs low, players rush, and one slip can lose the game.
+So modern clocks can add a few seconds after every move.
+Follow along, because next we are building a steady camera.
+Each player gets their own clock, and only one runs at a time, so you only spend time on your turn.
+In this year's world title match, each player gets two hours for the first forty moves. Then they get thirty more minutes, plus thirty seconds a move.
+And congrats, you just built a chess clock yourself.
+A chess clock never plays a move, yet it wins every argument about time.
