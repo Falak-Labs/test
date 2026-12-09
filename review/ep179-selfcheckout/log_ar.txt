@@ -1,0 +1,7 @@
+selfcheckout_ar_sa: 72.90s, 2187 frames
+cover out/selfcheckout_ar_sa/cover.png: ['كاشير ذاتي'] (frame 0 of the video)
+video done in 256s
+audio done
+final out/selfcheckout_ar_sa/selfcheckout_ar_sa_final.mp4
+QA  duration 72.90s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2187
+QA sheet out/selfcheckout_ar_sa/qa_sheet.png

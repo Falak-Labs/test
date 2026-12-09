@@ -1,0 +1,235 @@
+{
+ "slug": "ep180-moonlander",
+ "kit": "moonlander",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A falling box on the Moon has nothing to slow it down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "There is almost no air, so no parachute. So how does a rocket land on the Moon?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the rocket points at the ground and fires all the way down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But one fixed push fails: too weak and it crashes, too strong and it climbs away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the engine has a throttle, like a gas pedal, to push less or more.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a computer helps fly it, and computers get swamped. A programmer remembers an alarm on Apollo eleven.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it restarted only the important jobs, like steering the engine.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the engine has to shut off the moment the feet touch the ground.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So long probes under the feet light a lamp, and the legs crumple a little to soften the landing.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a chess clock.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A rocket lands on the Moon by pushing against its own fall, gently.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The crew could hover for up to two minutes to look at the spot. The last Apollo landing was in December nineteen seventy-two.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a lunar lander yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A moon lander parks with a very long stick and a light.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.27,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "7/203",
+   "mix_lines_off": [
+    "L 4 1 diff  | But one fixed push fails. Two weak and it crashes. Too strong and it climbs away.",
+    "L10 1 diff  | Follow along, because next we are building a chest clock.",
+    "L12 3 diff  | The crew could hover for up to two minutes to look at the spot. The last Apollo landing was in December 1972.",
+    "L14 2 diff  | A moonlander parks with a very long stick and a light."
+   ],
+   "size_mb": 10.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الصندوق اللي يسقط على القمر ما فيه شي يبطّئه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الهوا هناك قليل، فما ينفع باراشوت. كيف ينزل صاروخ على القمر؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فيوجّهون المحرك للأرض، ويشغّلونه طول النزول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس دفعة ثابتة ما تنفع: لو ضعيفة يتحطم، ولو قوية يطلع بعيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالمحرك له دواسة مثل دواسة البنزين، تزيد الدفع أو تقلّله.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كمبيوتر يساعد، وممكن ينشغل. مبرمج يتذكر إنذار في أبولو أحد عشر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فأعاد الكمبيوتر تشغيل المهم بس، مثل توجيه المحرك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس المحرك لازم يوقف لحظة تلمس الأقدام الأرض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فمجسّات طويلة تحت الأقدام تشعل ضوء، والأرجل تنضغط عشان تخفف الصدمة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني ساعة الشطرنج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الصاروخ ينزل على القمر لما يدفع ضد سقوطه بهدوء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وقودهم يكفي يحوّمون دقيقتين، عشان يختارون المكان. وآخر هبوط لأبولو كان في ديسمبر ألف وتسعمية واثنين وسبعين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مركبة هبوط على القمر بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "مركبة القمر تركن بعصا طويلة وضوء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.93,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.8,
+   "cover": true
+  }
+ }
+}

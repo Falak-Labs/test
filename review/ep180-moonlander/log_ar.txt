@@ -1,0 +1,7 @@
+moonlander_ar_sa: 75.94s, 2278 frames
+cover out/moonlander_ar_sa/cover.png: ['مركبة هبوط', 'على القمر'] (frame 0 of the video)
+video done in 411s
+audio done
+final out/moonlander_ar_sa/moonlander_ar_sa_final.mp4
+QA  duration 75.93s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2278
+QA sheet out/moonlander_ar_sa/qa_sheet.png

@@ -1,0 +1,233 @@
+{
+ "slug": "ep178-mouse",
+ "kit": "mouse",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your computer cannot see your hand at all.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how does a mouse know where your hand went?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a mouse turns how your hand slides into two numbers: left and right, and forward and back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a computer needs steps it can count, and which way each one went.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a rubber ball pushes two rollers, one for each number. Each roller spins a slotted wheel that breaks a beam of light, and the order of two beams shows the way.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the rollers pick up dirt and lint, and the pointer stutters.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the ball goes, and a tiny camera takes its place. A chip works out how far each picture slid.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But early ones needed a printed pad, and their small light fails on polished stone, and on glossy or clear surfaces.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So some mice use a laser instead, which does better on glossy surfaces.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a self-checkout.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A mouse never feels your hand. It only measures how the desk slid under it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "An optical mouse takes one thousand pictures or more every second.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a computer mouse yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A mouse stares at your desk all day, and never once looks up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.93,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/206",
+   "mix_lines_off": [
+    "L10 2 diff  | Follow along, because next we're building a self-checkout.",
+    "L12 1 diff  | An optical mouse takes 1,000 pictures or more every second."
+   ],
+   "size_mb": 11.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الكمبيوتر ما يقدر يشوف إيدك أبدًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف يعرف الماوس وين راحت إيدك؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالماوس يحوّل حركة إيدك لرقمين: يمين ويسار، وقدّام ورا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الكمبيوتر يعدّ الخطوات، عشان يعرف الاتجاه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيحطّون كرة تدفع عجلتين، وحدة لكل رقم. وكل عجلة عليها قرص بفتحات تقطع شعاع ضوء، وترتيب شعاعين يبيّن الاتجاه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس العجلات تمسك الغبار والوسخ، وعشان كذا يتقطّع المؤشر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فشالوا الكرة، وحطّوا كاميرا صغيرة تحسب كم انزلقت كل صورة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس أول ماوسات الكاميرا تحتاج لوح مطبوع. وضوءها ما يشتغل كويّس على الحجر المصقول والأسطح اللامعة والشفافة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فبعضها يستخدم ليزر، وهو أحسن على الأسطح اللامعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الكاشير الذاتي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الماوس ما يحس بإيدك. هو بس يقيس كيف انزلق المكتب تحته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الماوس البصري يصوّر ألف صورة أو أكثر كل ثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت ماوس كمبيوتر بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الماوس يطالع مكتبك طول اليوم، وما رفع راسه أبدًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.2,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.5,
+   "cover": true
+  }
+ }
+}
