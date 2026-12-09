@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Chocolate",
+  "parts": [
+   "Choc",
+   "late"
+  ],
+  "say": [
+   "CHOK",
+   "lit"
+  ],
+  "tts": [
+   "Chok",
+   "lit"
+  ],
+  "slow": "Chok... lit.",
+  "mean": "شوكولاتة",
+  "ar": {
+   "ma": "تشوكلت",
+   "pa": "تشوكلت"
+  }
+ },
+ "en": [
+  [
+   "I like chocolate.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Do you want some?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "It is sweet.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Give me one, please.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Chocolate",
+  "mark": [
+   0,
+   2
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Chocolate fiha 9 7rouf walakin joz2ayn ghir! Bqa 7ta l-akhir!",
+    "Chocolate فيها 9 حروف ولكن جزءين غير! بقا حتى للآخر!",
+    "Chocolate has 9 letters but only 2 parts! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "شوكولا",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Kay3jbni chocolat.",
+    "كيعجبني شوكولا."
+   ],
+   [
+    "Wach bghiti chi wa7da?",
+    "واش بغيتي شي وحدة؟"
+   ],
+   [
+    "Hiya 7lwa.",
+    "هي حلوة."
+   ],
+   [
+    "3tini wa7da, 3afak.",
+    "عطيني وحدة، عافاك."
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat chocolate every day.",
+   "hot": [
+    2
+   ],
+   "dz": "Kanakol chocolat koul nhar.",
+   "ar": "كناكل شوكولا كل نهار."
+  },
+  "ah": [
+   "تشوك",
+   "لت"
+  ],
+  "mean": "شوكولاتة",
+  "hookq": "شحال د الأجزاء؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Chocolate fiha 9 7oruf w joz2een bas! Dallak la-akher!",
+    "Chocolate فيها 9 حروف و جزئين بس! ضلك للآخر!",
+    "Chocolate has 9 letters but only 2 parts! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "شوكولاتة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bi7ib shokolata.",
+    "بحب شوكولاتة."
+   ],
+   [
+    "Biddak shi minha?",
+    "بدك شي منها؟"
+   ],
+   [
+    "Hay 7ilwe.",
+    "هاي حلوة."
+   ],
+   [
+    "3tini wa7de, law samaht.",
+    "عطيني واحدة، لو سمحت."
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I eat chocolate every day.",
+   "hot": [
+    2
+   ],
+   "dz": "Bakol shokolata kol yom.",
+   "ar": "باكل شوكولاتة كل يوم."
+  },
+  "ah": [
+   "تشوك",
+   "لت"
+  ],
+  "mean": "شوكولاتة",
+  "hookq": "كم جزء؟",
+  "stay": "ضلك للآخر!"
+ }
+}

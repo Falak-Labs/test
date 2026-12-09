@@ -1,0 +1,170 @@
+{
+ "title": "Shopping",
+ "slow_take": true,
+ "word": {
+  "full": "Receipt",
+  "parts": [
+   "Re",
+   "ceipt"
+  ],
+  "say": [
+   "ri",
+   "SEET"
+  ],
+  "tts": [
+   "Ri",
+   "seet"
+  ],
+  "slow": "Ri... seet.",
+  "mean": "وصل",
+  "ar": {
+   "ma": "ريسيت",
+   "pa": "ريسيت"
+  }
+ },
+ "en": [
+  [
+   "How much is it?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "It is ten dollars.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Here you go.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Thank you very much.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Receipt",
+  "mark": [
+   5,
+   6
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Wach t3raf kifach kanqolo l-wasl bl-inglizia? Bqa 7ta l-akhir!",
+    "واش تعرف كيفاش كنقولو الوصل بالإنجليزية؟ بقا حتى للآخر!",
+    "Do you know how to say the bill slip in English? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "وصل",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ch7al taman?",
+    "شحال تمن؟"
+   ],
+   [
+    "Taman 3echra dolar.",
+    "تمن عشرة دولار."
+   ],
+   [
+    "Hak, 3afak.",
+    "هاك، عافاك."
+   ],
+   [
+    "Choukran bzzaf.",
+    "شكرا بزاف."
+   ],
+   [
+    "Bslama!",
+    "بسلامة!"
+   ]
+  ],
+  "ph5": [
+   "Goodbye!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "Keep the receipt, please.",
+   "hot": [
+    2
+   ],
+   "dz": "7tafedh 3la l-wasl, 3afak.",
+   "ar": "احتافظ على الوصل، عافاك."
+  },
+  "ah": [
+   "ري",
+   "سيت"
+  ],
+  "mean": "وصل",
+  "hookq": "كيفاش كنقولوه؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bti3rif kif bnqul el-wasel bil-ingleezi? Dallak la-akher!",
+    "بتعرف كيف بنقول الوصل بالإنجليزي؟ ضلك للآخر!",
+    "Do you know how to say the bill slip in English? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "وصل",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Addesh e-se3er?",
+    "أديش السعر؟"
+   ],
+   [
+    "E-se3er 3ashra dolar.",
+    "السعر عشرة دولار."
+   ],
+   [
+    "Tfaddal.",
+    "تفضل."
+   ],
+   [
+    "Shukran jazeelan.",
+    "شكرا جزيلا."
+   ],
+   [
+    "Ma3 es-salame!",
+    "مع السلامة!"
+   ]
+  ],
+  "ph5": [
+   "Goodbye!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "Keep the receipt, please.",
+   "hot": [
+    2
+   ],
+   "dz": "Ihtafez bel-wasel, law samaht.",
+   "ar": "احتفظ بالوصل، لو سمحت."
+  },
+  "ah": [
+   "ري",
+   "سيت"
+  ],
+  "mean": "وصل",
+  "hookq": "كيف بنقولو؟",
+  "stay": "ضلك للآخر!"
+ }
+}

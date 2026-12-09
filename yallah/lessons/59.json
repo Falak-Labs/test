@@ -1,0 +1,170 @@
+{
+ "title": "Days",
+ "slow_take": true,
+ "word": {
+  "full": "Wednesday",
+  "parts": [
+   "Wednes",
+   "day"
+  ],
+  "say": [
+   "WENZ",
+   "day"
+  ],
+  "tts": [
+   "Wenz",
+   "day"
+  ],
+  "slow": "Wenz... day.",
+  "mean": "الأربعاء",
+  "ar": {
+   "ma": "وينزداي",
+   "pa": "وينزداي"
+  }
+ },
+ "en": [
+  [
+   "What day is today?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Today is a nice day.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "See you tomorrow.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Have a good day.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Wednesday",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Wednesday fiha D skita! Fin hiya? Bqa 7ta l-akhir!",
+    "Wednesday فيها D ساكتة! فين هي؟ بقا حتى للآخر!",
+    "Wednesday has a silent D! Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الأربعاء",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ach men nhar lyoum?",
+    "اش من نهار اليوم؟"
+   ],
+   [
+    "Lyoum nhar zwin.",
+    "اليوم نهار زوين."
+   ],
+   [
+    "N-chofok ghedda.",
+    "نشوفك غدا."
+   ],
+   [
+    "Nhar sa3id!",
+    "نهار سعيد!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We have school on Wednesday.",
+   "hot": [
+    4
+   ],
+   "dz": "Kayn l-9raya nhar l-arba3a.",
+   "ar": "كاين القراية نهار الأربعاء."
+  },
+  "ah": [
+   "وينز",
+   "داي"
+  ],
+  "mean": "الأربعاء",
+  "hookq": "فين هي؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Wednesday fiha D sakta! Wein hiyye? Dallak la-akher!",
+    "Wednesday فيها D ساكتة! وين هي؟ ضلك للآخر!",
+    "Wednesday has a silent D! Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الأربعاء",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ayy yom el-yom?",
+    "أي يوم اليوم؟"
+   ],
+   [
+    "El-yom yom helu.",
+    "اليوم يوم حلو."
+   ],
+   [
+    "Bashufak bukra.",
+    "بشوفك بكرة."
+   ],
+   [
+    "Yom sa3eed!",
+    "يوم سعيد!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We have school on Wednesday.",
+   "hot": [
+    4
+   ],
+   "dz": "Fi madrase yom el-arba3a.",
+   "ar": "في مدرسة يوم الأربعاء."
+  },
+  "ah": [
+   "وينز",
+   "داي"
+  ],
+  "mean": "الأربعاء",
+  "hookq": "وين هي؟",
+  "stay": "ضلك للآخر!"
+ }
+}
