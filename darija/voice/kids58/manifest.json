@@ -15,18 +15,9 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 146,
+ "requested_characters": 16,
  "recorded_this_run": [
-  "p01k",
-  "p02k",
-  "p03k",
-  "p04k",
-  "p05k",
-  "w5",
-  "v1",
-  "Lw",
-  "Asl",
-  "Lsl"
+  "p03k"
  ],
  "notes": [],
  "lines": [
@@ -52,10 +43,10 @@
    "id": "p03k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "It is sweet.",
-   "characters": 12,
+   "text": "It is very good.",
+   "characters": 16,
    "model": "eleven_v4",
-   "seconds": 1.44
+   "seconds": 1.68
   },
   {
    "id": "p04k",
