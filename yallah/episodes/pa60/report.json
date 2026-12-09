@@ -14,21 +14,21 @@
    ]
   },
   "slow T": {
-   "seconds": 0.2,
+   "seconds": 0.3,
    "says": [
     "/home/runner/work/test/test/darija/voice/pa60/Tsl.mp3 → 0.73s 0.82s"
    ]
   },
   "slow A": {
-   "seconds": 0.2,
+   "seconds": 0.3,
    "says": [
-    "/home/runner/work/test/test/darija/voice/kids60/Asl.mp3 → 0.65s 0.80s"
+    "/home/runner/work/test/test/darija/voice/kids60/Asl.mp3 → 0.67s 0.77s"
    ]
   },
   "slow L": {
-   "seconds": 0.2,
+   "seconds": 0.3,
    "says": [
-    "/home/runner/work/test/test/darija/voice/kids60/Lsl.mp3 → 0.64s 0.87s"
+    "/home/runner/work/test/test/darija/voice/kids60/Lsl.mp3 → 0.61s 0.80s"
    ]
   },
   "page": {
@@ -38,36 +38,36 @@
    ]
   },
   "sound": {
-   "seconds": 3.5,
+   "seconds": 3.9,
    "says": [
-    "duration 1:18.50 (2355 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.662",
-    "quiz 25.9667 | hard word 38.1 | end card 68.1 | word parts (s): {'T': [0.73, 0.82], 'A': [0.65, 0.8], 'L': [0.64, 0.87]}"
+    "duration 1:18.60 (2358 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.662",
+    "quiz 26.1 | hard word 38.4 | end card 68.2 | word parts (s): {'T': [0.73, 0.82], 'A': [0.67, 0.77], 'L': [0.61, 0.8]}"
    ]
   },
   "picture": {
-   "seconds": 98.0,
+   "seconds": 147.3,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 24.0
+   "frames_per_second": 16.0
   },
   "join": {
-   "seconds": 0.1,
+   "seconds": 0.2,
    "says": []
   },
   "mux": {
-   "seconds": 1.7,
+   "seconds": 2.4,
    "says": []
   },
   "takes": {
-   "seconds": 2.9,
+   "seconds": 4.0,
    "says": [
-    "ok   o2      at   75.34s len 1.19s  match 0.945  (take offset +0.03s)",
-    "ok   o3      at   76.78s len 0.62s  match 0.993  (take offset +0.01s)",
+    "ok   o2      at   75.44s len 1.19s  match 0.945  (take offset +0.03s)",
+    "ok   o3      at   76.88s len 0.62s  match 0.993  (take offset +0.01s)",
     "below 0.9: ['w5']"
    ]
   },
   "frames": {
-   "seconds": 2.3,
+   "seconds": 3.5,
    "says": []
   }
  },
@@ -93,44 +93,44 @@
    "characters": 22
   }
  },
- "frames": 2355,
- "duration": 78.5,
+ "frames": 2358,
+ "duration": 78.6,
  "sha256": {
   "page/script.js": "d6a207269f494394add9575b0c8f6bc6de95c7f55ae9571cb195459f76380e78",
-  "page/tl.js": "ca99467aabdf8d77166a06f0ba3b071e9bf2247d5bb9ccad48e7c3d580f59231",
-  "final.wav": "73391ab0b9c3402a0ebdeb72574c09f7ed33011117e5f8b8ee8c509152210ce3",
-  "yallah-say-pa-ep60.mp4": "82cd88b7523fc8f809f6a35b1bdaf3cc8ee1a7a522ad434d0f3d682ae85b3cfa"
+  "page/tl.js": "3751db567fa9cbc4cdbe4b9b8b7f2c38c645923735ec7329fbb5e2a1e7b229be",
+  "final.wav": "2fdaa6aa4a895cc57a7c337543260f4a20a8bf628ef787b08b03294a990da233",
+  "yallah-say-pa-ep60.mp4": "6372180647e916809500515f3acde7fc102706a09056016f56e9688bef98b752"
  },
  "video": {
-  "size": 16188936,
-  "frames": 2355,
+  "size": 16215298,
+  "frames": 2358,
   "width": 1080,
   "height": 1920,
   "rate": "30/1",
-  "audio_seconds": 78.5,
+  "audio_seconds": 78.6,
   "audio_rate": "48000"
  },
  "takes_below_0.9": "['w5']",
  "sheet_times": [
   1.6,
   7.2,
-  9.7,
-  12.1,
-  14.45,
-  16.37,
-  18.32,
-  20.53,
-  23.08,
-  25.02,
-  27.57,
-  39.7,
-  69.7,
-  78.0
+  9.73,
+  12.13,
+  14.58,
+  16.51,
+  18.47,
+  20.7,
+  23.28,
+  25.18,
+  27.7,
+  40.0,
+  69.8,
+  78.1
  ],
  "made_with": {
   "python": "3.13.18",
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 110.5
+ "seconds": 164.1
 }
