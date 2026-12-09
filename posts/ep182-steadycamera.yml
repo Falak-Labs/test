@@ -1,0 +1,40 @@
+episode: 182
+date: 2026-12-11
+video:
+  en: media/ep182-steadycamera-en.mp4
+  ar: media/ep182-steadycamera-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-12T00:00:00Z"    # 16:00 PT Fri Dec 11, after 181 (13:30 PT; 181's line 10 promises this one)
+  title: "How Does a Phone Camera Hold Still When Your Hand Shakes? 📸"
+  text: |
+    A shake too small to feel can ruin a photo. 📸
+    Your hand moves and the picture smears, so the camera has to hold still for you. It feels the shake with a tiny gyro chip that senses turning, but feeling it is not enough: something must move to cancel it, fast. One piece of the lens floats on magnets and slides against the shake, the way a loudspeaker moves its cone, but it fixes only tilts, not a twist around the lens. So a second kind moves the chip that catches the light, in up to five ways, even a twist. Video needs a steady picture and magnets can only move so far, so video also crops the picture and slides the crop against the shake, for a narrower view. A tenth of a degree is too small to feel, but on a long lens it slides the picture about a millimeter.
+    Tag the friend with the shakiest hands 👇
+  next: "a railway 🚆"
+  seo: "How does a phone camera hold still when your hand shakes? A shake too small to feel can ruin a photo. Your hand moves, and the picture smears. So how does a phone camera hold still? So the camera feels the shake, with a tiny gyro chip that senses turning. But feeling it is not enough. Something must move to cancel it, fast. So one piece of the lens floats on magnets. They slide it against the shake, the way a loudspeaker moves its cone. But that piece fixes only tilts. It cannot fix a twist around the lens. So a second kind moves the chip that catches the light, in up to five ways, even a twist. But video needs a steady picture, and magnets can only move so far. So video also crops the picture and slides the crop against the shake, for a narrower view. A steady camera cannot stop your hand. It feels the shake and moves something against it. A tenth of a degree is too small to feel. On a long lens, it slides the picture about a millimeter. A steady camera is a waiter who crosses a bumpy floor and never spills a drop. Congrats, you just built a steady camera."
+  tags:
+    tiktok: "#phonecamera #camera #howitworks #learnontiktok"
+    instagram: "#phonecamera #camera #howitworks #science"
+    youtube: "#phonecamera #camera #howitworks"
+ar:
+  at:
+    default: "2026-12-11T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Fri Dec 11, 3 h after 181's (09:00 PT Fri Dec 11) (on hold, see above)
+    tiktok: "2026-12-11T23:30:00Z"     # 15:30 PT: 3 h after 181's Arabic TikTok (on hold, see above)
+  title: "كيف تثبّت كاميرا الجوال والإيد تهتز؟ 📸"
+  text: |
+    اهتزاز صغير ما تحس فيه يقدر يخرّب الصورة! 📸
+    إيدك تهتز والصورة تتشوّش، فالكاميرا تحس بالاهتزاز بشريحة صغيرة اسمها جايرو تحس بالدوران. بس الإحساس ما يكفي، لأن لازم شي يتحرك ويلغي الاهتزاز بسرعة. فقطعة من العدسة تطفو على مغناطيس وتتحرك عكس الاهتزاز، مثل غشاء السماعة، بس هذي القطعة تصلح الميلان وما تصلح اللفّة. فنوع ثاني يحرك الشريحة اللي تلتقط الضوء بخمس اتجاهات، حتى اللفّة. والفيديو يحتاج صورة ثابتة والمغناطيس يتحرك لمسافة قصيرة، فيقصّ الصورة ويحرك القصّة عكس الاهتزاز، وثمنها زاوية أضيق. عُشر درجة ما تحس فيه، بس في عدسة طويلة يحرك الصورة حوالي مليمتر.
+    منشن اللي إيده ترجف أكثر شي 👇
+  next: "سكة قطار 🚆"
+  seo: "كيف تثبّت كاميرا الجوال والإيد تهتز؟ اهتزاز صغير لا تشعر به قد يخرّب الصورة. تهتز اليد فتتشوّش الصورة. فكيف تثبّت كاميرا الجوال؟ فالكاميرا تحس بالاهتزاز بشريحة صغيرة اسمها جايرو تحس بالدوران. لكن الإحساس لا يكفي، فلا بد أن يتحرك شيء ويلغي الاهتزاز بسرعة. فقطعة من العدسة تطفو على مغناطيس لتتحرك عكس الاهتزاز، مثل غشاء السماعة. لكن هذه القطعة تصلح الميلان ولا تصلح اللفّة حول العدسة. فنوع ثانٍ يحرك الشريحة التي تلتقط الضوء بخمس اتجاهات، حتى اللفّة. لكن الفيديو يحتاج صورة ثابتة، والمغناطيس يتحرك لمسافة قصيرة. فالفيديو يقصّ الصورة ويحرك القصّة عكس الاهتزاز، وثمنها زاوية أضيق. الكاميرا الثابتة لا توقف يدك، تحس بالاهتزاز وتحرك عدسة عكسه. عُشر درجة لا تُحَس، لكن في عدسة طويلة يحرك الصورة حوالي مليمتر. الكاميرا الثابتة مثل نادل يمشي على أرض مطبات ولا ينسكب منه شيء. مبروك، لقد صنعت كاميرا ثابتة."
+  tags:
+    tiktok: "#كاميرا_الجوال #تصوير #علوم #معلومات"
+    instagram: "#كاميرا_الجوال #تصوير #علوم #معلومات"
+    youtube: "#كاميرا_الجوال #تصوير #علوم"

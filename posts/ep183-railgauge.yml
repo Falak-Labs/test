@@ -1,0 +1,40 @@
+episode: 183
+date: 2026-12-11
+video:
+  en: media/ep183-railgauge-en.mp4
+  ar: media/ep183-railgauge-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-12T02:30:00Z"    # 18:30 PT Fri Dec 11, after 182 (16:00 PT; 182's line 10 promises this one)
+  title: "Why Are Train Tracks All the Same Distance Apart? 🚆"
+  text: |
+    Most train tracks sit four feet eight and a half inches apart. 🚆
+    That is an odd number, so why did the world pick it? One early railway matched the horse wagons already in use, so they could roll on it. But wheels that fit the track tightly can jam, so half an inch of room was added, and that is where the odd half comes from. Another builder chose seven feet for a steadier ride, but where the two met, goods were unloaded and loaded again. So a law said new passenger lines must use the narrow width, and the wide railway was changed to match. People love another story, that Roman chariots set the width, but it is a myth: chariots were for racing and parades, and the width came from mine wagons. About sixty percent of the world's railway lines use 1,435 millimeters.
+    Tag the friend whose toy tracks never fit 👇
+  next: "a photo finish camera 🏁"
+  seo: "Why are train tracks all the same distance apart? Most train tracks sit four feet eight and a half inches apart. That is an odd number. So why did the world pick it? So one early railway matched the horse wagons already in use, so they could roll on it. But wheels that fit the track tightly can jam. So half an inch of room was added for the wheels. That is where the odd half comes from. But another builder chose seven feet, for a steadier ride. Where the two met, goods were unloaded and loaded again. So a law said new passenger lines must use the narrow width, and the wide railway was changed to match. But people love another story: that Roman chariots set the width. It is a myth. Chariots were for racing and parades, not daily travel, and the width came from mine wagons. The world picked it because each railway had to match the ones before it. An early one copied old wagons. About sixty percent of the world's railway lines use this width: one thousand four hundred thirty-five millimeters. Real trains agreed on one width, but toy tracks from different boxes still never fit. Congrats, you just built a railway."
+  tags:
+    tiktok: "#railway #trains #howitworks #learnontiktok"
+    instagram: "#railway #trains #howitworks #science"
+    youtube: "#railway #trains #howitworks"
+ar:
+  at:
+    default: "2026-12-11T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Sat Dec 12, 3 h after 182's (12:00 PT Fri Dec 11) (on hold, see above)
+    tiktok: "2026-12-12T02:30:00Z"     # 18:30 PT Fri Dec 11: 3 h after 182's Arabic TikTok (on hold, see above)
+  title: "ليش كل سكك القطار بنفس العرض؟ 🚆"
+  text: |
+    أغلب سكك القطار تبعد عن بعض أربع أقدام وثمان بوصات ونص. 🚆
+    رقم غريب، ليش اختاره العالم؟ سكة قديمة نسخت عرض عربات الخيل عشان تمشي عليها، بس العجلات اللي تركب بالضبط تعلق، فزادوا نص بوصة مجال للعجلات، ومن هنا جا النص في الرقم. وبنّاء ثاني اختار سبع أقدام، وعند التقاء السكتين يفرغون الحمولة ويحملونها. فصدر قانون: سكك الركاب الجديدة بالعرض الأضيق، والعريضة تغيرت لتناسبه. والناس تحب قصة عربات الرومان، بس هذي خرافة، لأن عربات الرومان للسباق مو للسفر، والعرض جا من المناجم. وحوالي ستين بالمية من سكك العالم تستخدمه، وهو ألف وأربعمية وخمسة وثلاثين ملّي.
+    منشن اللي سكك ألعابه ما تركب أبد 👇
+  next: "كاميرا خط النهاية 🏁"
+  seo: "لماذا كل سكك القطار بنفس العرض؟ أغلب سكك القطار تبعد عن بعض أربع أقدام وثماني بوصات ونصف. رقم غريب، فلماذا اختاره العالم؟ فسكة قديمة نسخت عرض عربات الخيل لتسير عليها. لكن العجلات التي تركب بالضبط تعلق. فزادوا نصف بوصة مجالًا للعجلات، ومن هنا جاء النصف في الرقم. لكن بنّاء آخر اختار سبع أقدام. وعند التقاء السكتين يفرغون الحمولة ويحملونها من جديد. فصدر قانون: سكك الركاب الجديدة بالعرض الأضيق، وتغيرت العريضة لتناسبه. لكن الناس تحب قصة أخرى: عربات الرومان حددت العرض. هذه خرافة، لأن عربات الرومان كانت للسباق لا للسفر، والعرض جاء من المناجم. اختاره العالم لأن كل سكة يجب أن تناسب التي قبلها، والأولى نسخت عربات قديمة. حوالي ستين بالمئة من سكك العالم تستخدمه، وهو ألف وأربعمئة وخمسة وثلاثون مليمترًا. القطارات الحقيقية اتفقت على عرض، لكن سكك الألعاب من علب مختلفة لا تركب. مبروك، لقد بنيت سكة قطار."
+  tags:
+    tiktok: "#سكة_القطار #قطارات #علوم #معلومات"
+    instagram: "#سكة_القطار #قطارات #علوم #معلومات"
+    youtube: "#سكة_القطار #قطارات #علوم"

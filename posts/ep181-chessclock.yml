@@ -1,0 +1,40 @@
+episode: 181
+date: 2026-12-11
+video:
+  en: media/ep181-chessclock-en.mp4
+  ar: media/ep181-chessclock-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-11T21:30:00Z"    # 13:30 PT Fri Dec 11, after 180 (11:00 PT; 180's line 10 promises this one)
+  title: "Why Does a Chess Clock Have Two Faces? ♟️"
+  text: |
+    A chess clock has two faces, and only one ever runs. ♟️
+    Without a limit, a game could last forever, so people timed games with sandglasses. But a sandglass keeps running: it cannot stop for one player and start for the other. So each player got a clock, but if both clocks run, a player loses time while the other player thinks. In 1883, a tournament used the first double-sided clock: press your button, and yours stops while theirs starts. When time runs low, players rush and one slip can lose the game, so modern clocks add a few seconds after every move. In this year's world title match, each player gets two hours for the first forty moves, then thirty more minutes plus thirty seconds a move.
+    Tag the friend who never loses an argument about time 👇
+  next: "a steady camera 📸"
+  seo: "Why does a chess clock have two faces? A chess clock has two faces and only one ever runs. Without a limit, a game could last forever. So how do you share time fairly? So people timed games with sandglasses, small glasses where sand runs down. But a sandglass keeps running. It cannot stop for one player and start for the other. So each player got a clock, and tournaments started to use mechanical ones. But if both clocks run, a player loses time while the other player thinks. So in 1883, a tournament used the first double-sided clock. Press your button, and yours stops while theirs starts. But when time runs low, players rush, and one slip can lose the game. So modern clocks can add a few seconds after every move. Each player gets their own clock, and only one runs at a time, so you only spend time on your turn. In this year's world title match, each player gets two hours for the first forty moves. Then they get thirty more minutes, plus thirty seconds a move. A chess clock never plays a move, yet it wins every argument about time. Congrats, you just built a chess clock."
+  tags:
+    tiktok: "#chessclock #chess #howitworks #learnontiktok"
+    instagram: "#chessclock #chess #howitworks #science"
+    youtube: "#chessclock #chess #howitworks"
+ar:
+  at:
+    default: "2026-12-11T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Fri Dec 11, 3 h after 180's (06:00 PT Fri Dec 11) (on hold, see above)
+    tiktok: "2026-12-11T20:30:00Z"     # 12:30 PT: 2 h after the show's Arabic TikTok (10:30 PT), 6 h after 180's (on hold, see above)
+  title: "ليش ساعة الشطرنج لها وجهين؟ ♟️"
+  text: |
+    ساعة الشطرنج لها وجهين، وما يشتغل إلا واحد! ♟️
+    بدون حد، اللعبة تطول للأبد، فبدأ الناس يقيسون الوقت بساعة رملية. بس الرمل ما يتوقف، فما تقدر توقفه لواحد وتشغله للثاني. فصار لكل لاعب ساعة ميكانيكية، بس لو الساعتين شغالتين، يخسر اللاعب وقته عشان الثاني يفكر. وفي سنة 1883 ظهرت أول ساعة بوجهين: تضغط زرّك، فتوقف ساعتك وتشتغل ساعته. ولما يقل الوقت يستعجل اللاعب وغلطة وحدة تخسره، فالساعات الحديثة تزيد كم ثانية بعد كل نقلة. وفي بطولة العالم هذا العام: مية وعشرين دقيقة لأول أربعين نقلة، وبعدها ثلاثين دقيقة وثلاثين ثانية لكل نقلة.
+    منشن اللي ما يخسر أي نقاش عن الوقت 👇
+  next: "كاميرا ثابتة 📸"
+  seo: "لماذا لساعة الشطرنج وجهان؟ ساعة الشطرنج لها وجهان ولا يعمل منهما إلا واحد. بدون حد زمني قد تطول اللعبة للأبد. فكيف نقسم الوقت بالعدل؟ فبدأ الناس يقيسون الوقت بساعة رملية. لكن الرمل لا يتوقف، فلا يمكن إيقافه لأحد اللاعبين وتشغيله للآخر. فصار لكل لاعب ساعة ميكانيكية. لكن لو عملت الساعتان معًا، يخسر اللاعب وقته بينما يفكر الآخر. ففي سنة 1883 ظهرت أول ساعة بوجهين: تضغط زرّك، فتتوقف ساعتك وتعمل ساعته. لكن عندما يقل الوقت يستعجل اللاعب، وغلطة واحدة قد تخسره. فالساعات الحديثة تزيد بضع ثوانٍ بعد كل نقلة. تعطي ساعة الشطرنج كل لاعب ساعة، وواحدة فقط تعمل، فلا تصرف وقتك إلا في دورك. في بطولة العالم هذا العام: مئة وعشرون دقيقة لأول أربعين نقلة، وبعدها ثلاثون دقيقة وثلاثون ثانية لكل نقلة. ساعة الشطرنج لا تلعب نقلة، ومع ذلك تكسب كل نقاش عن الوقت. مبروك، لقد صنعت ساعة شطرنج."
+  tags:
+    tiktok: "#ساعة_الشطرنج #شطرنج #علوم #معلومات"
+    instagram: "#ساعة_الشطرنج #شطرنج #علوم #معلومات"
+    youtube: "#ساعة_الشطرنج #شطرنج #علوم"

@@ -6169,3 +6169,81 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   Thu Dec 10). Builds 178 to 180 post on Fri Dec 11 and 181 to 183 have no post date yet: they wait. Themes the leftovers allow: a home set (fanswitch,
   rangehood, freezerburn, rustspray), a "weird everyday objects" set (stiletto, cottoncandy, soapbubble, aerogel), a noise/signal set (sonar, tuningfork, webcam,
   autofocus), a power set (ups, carbattery, powerline).
+
+## Dec 9 2026 (midday run, 11:23 PT): 181 the chess clock, 182 the steady camera, 183 the standard railway gauge (STYLE v4, Saudi-dialect Arabic; post Fri Dec 11 PT afternoon)
+
+- DATES: TODAY = Wed Dec 9 PT (the run began 11:23 PT = 19:23Z). Wednesday Dec 9 PT (166-171) and Thursday Dec 10 PT (172-177) are full and Friday Dec 11 PT's first
+  three hold 178-180 (the evening run's second firing of Dec 8), so 181-183 take Friday's LAST three: EN 13:30 / 16:00 / 18:30 PT (21:30Z Dec 11 / 00:00Z / 02:30Z Dec 12),
+  AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 11), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z Dec 11 / 02:30Z Dec 12: 6 h after 180's 06:30 PT,
+  2 h after the show's Arabic TikTok at 10:30 PT, then 3 h apart). The runs since Dec 4 put the evening builds' Arabic TikTok at 09:30 / 12:30 / 15:30 PT (30 min after Instagram),
+  which sits only 1 h before the show's 10:30 PT TikTok; the stored prompt says at least 2 h from it, so this run went back to 12:30 / 15:30 / 18:30 (every lane is on hold today
+  anyway, so nothing is lost if the next run keeps either). Every at: turned back into PT with `TZ=America/Los_Angeles date -d` before the push, and every lane scanned across
+  posts/*.yml with a script (nearest other post of the same language and channel: EN 150 min, AR 180 min; the nearest earlier ones are 180's Fri 11:00 PT EN and 06:00 / 06:30 PT AR).
+  **NEXT FREE SLOTS (the evening run of Dec 9, builds 184-186; 183's line 10 promises 184, the photo finish camera): SATURDAY Dec 12 PT is empty (scanned), so its first three:
+  EN 06:00 / 08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 12), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 12), AR TikTok 00:30 / 03:30 / 06:30 PT
+  (08:30Z / 11:30Z / 14:30Z Dec 12; 6 h after 183's 18:30 PT Fri); the run after takes Saturday's last three (EN 13:30 / 16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT,
+  AR TikTok 12:30 / 15:30 / 18:30 PT). Scan posts/*.yml first (a show episode may sit there) and verify every time with `TZ=America/Los_Angeles date -d`.**
+- Step 0: state/buffer-quota.json read first (English left 2, resets Dec 10 06:32:59Z; Arabic left 0, resets Dec 10 08:15:09Z; seen Dec 1), so no tools.yml status, metrics, requeue or
+  post run was dispatched (Nov 29 rule); today's posts are therefore unknown and the owner is told first. `python3 scripts/yt_desk.py check`: "YouTube desk: nothing overdue."
+  The first run that can read Buffer after the reset is the midday run of Dec 10 (11:23 PT). The English Instagram + TikTok of 181-183 cannot go on Buffer yet (preview says
+  "waits (10 posts already queued on this channel)"); every YouTube target is held (desk.yml verified: true, `studio: 1`) and the Arabic Instagram + TikTok are held (allowance 0).
+- LINEUP (kit/series/LINEUP.md, commit c3b20fcb): 181-183 marked taken and 190-192 appended (190 the center pivot, 191 the concrete mixer truck, 192 the popcorn bag), so nine
+  entries stand ahead (184-192); the evening run takes 184-186 and finds six ahead, so it must append at least three. Line 10 chain: 180 -> a chess clock; 181 -> a steady
+  camera; 182 -> a railway; 183 -> a photo finish camera (184, first entry ahead).
+- Scripts (committed 30bbe6bd at 11:45 PT; check_plain and check_hook pass): EN 207 / 208 / 211 words, AR 140 / 138 / 139 words. Web-checked facts: 181 the first double-sided
+  clock at a tournament in 1883 (no maker's name), sandglasses before it, "this year's world title match": two hours for the first forty moves, then thirty more minutes plus thirty
+  seconds a move (FIDE's page; no player names, no date in the video); 182 a gyro chip senses turning, one lens piece floats on magnets and slides against the shake like a loudspeaker
+  cone, it fixes tilts only, a second kind moves the sensor in up to five ways (even a twist), video also crops and slides the crop (narrower view), a tenth of a degree on a long
+  lens slides the picture about a millimeter, tag: a waiter on a bumpy floor; 183 four feet eight and a half inches (1,435 mm), one early railway matched the horse wagons, half an
+  inch of wheel room, a seven-foot rival line where goods were unloaded and loaded again, a law for the narrow width on new passenger lines, the Roman-chariot story called a myth
+  (width came from mine wagons), about sixty percent of the world's lines, tag: toy tracks from different boxes never fit.
+- Voices (ElevenLabs Miles + Mansour, one voice.yml run per kit, 11:50-11:52 PT; the Arabic chess clock was re-made once at 12:00 PT after "chessclock: Arabic line 2 shorter so the
+  first problem is told by 10 s"): narration EN 73.54 / 70.48 / 71.93 s, AR 74.48 / 74.50 / 74.51 s. English Whisper small on the three bare narrations: only number formats and
+  "we are" -> "we're", no wrong word; check_ar_voice on the Arabic: only digit-writing artefacts on the stat lines (railgauge line 12 is a false alarm on the numbers).
+- Scenes (kit/episodes/chessclock.py, steadycamera.py, railgauge.py on v2_base + Room5 + Mix, shared helpers in the new kit/episodes/b8util.py: lcd, chess_clock, analog, sandglass,
+  balance, board_flat, finger, phone_back, gyro, sensor_icon, lens_piece, speaker, crop_frame, rail_pair, wheelset, wagon_front, mine_cart, chariot, law_page, crate, globe, ring_pct,
+  toy_piece, track_run, bar_magnet, landscape): 181 sets front, board, glass, both, rush, teaser, stat, tag; 182 sets front, sense, lens, sensor, crop, teaser, stat, tag; 183 sets
+  front, odd, wheel, meet, chariot, teaser, stat, tag. Anchors all found in both languages, sweeps clean, save/restore balanced, covers inside the grid crop.
+- Produce 1: ONE dispatch for all three (run 48400967768 on acbc5cf7, 20:43:41Z, `inputs[only]=ep181-chessclock,ep182-steadycamera,ep183-railgauge`), produce commit 63209d8c at
+  21:15:09Z (31.5 min). All six reports ok, issues [], cover true; 181 EN 76.63 s / AR 77.57 s (final, 11.9 / 11.4 MB). Whisper on the 181 English mix: "chest clock" for "chess
+  clock" (homophone through the music; the bare narration was heard right). Looking at the QA sheets and stills of 182 and 183 found real defects (next bullet), so those two were
+  made again; 181 stays.
+- Defects found by LOOKING at the produced sheets (the local sweep cannot see them): (1) 183 fix3: two width labels ("7 ft" and "4 ft 8.5 in") overlapped for about a second
+  (removed the redundant "7 ft" branch in `_meet_fix`); (2) 182 crop beat: the "NARROWER VIEW" label and its gold arrow sat below y 1200, where the panel clip and the caption band
+  hide everything, so the picture was moved up and shrunk (cx, cy 540, 800; 706 x 420 and 505 x 301; arrows at cy + OH / 2 + 36 / + 90, label at + 142); (3) 182 "SHAKE SIGNAL"
+  label clipped by the chip, then covered by the lens piece (final spot 640, 772, size 26); (4) beats that began with an empty panel: 182 fix2 (the barrel and the lens piece now
+  come in with the beat, not with the word, sfx moved to the beat start), 183 fix1 (the wagon comes in with the word "early", about 2.5 s earlier) and the tag (rails come in with
+  the beat), and 183's reveal hugging the panel floor (gy 1040, sc 0.7, arrows and labels moved up). 181's fix2 still has about 1.25 s with a nearly empty panel before the pawns
+  and clocks appear ("each", "clock"): a mild gap, left as produced to keep the repo equal to the video.
+- NEW TOOL kit/tools/panel_check.py (`python3 -I tools/panel_check.py <kit> [lang=ar_sa] [step=0.25]`): walks the scene and reports (a) labels that overlap each other (both alpha above
+  0.3, more than 8% of the smaller box), (b) labels touching the caption band y 1240-1420 or outside x 30-1050 (one-frame hits ignored: whip cuts), (c) save/restore balance, and as
+  a warning (d) an empty panel (y 640-1160, x 90-990, spread of luminance under 20 for 0.7 s or more after 0.6 s). Exit 1 for (a)-(c). Run it on every new scene BEFORE producing:
+  it caught the defects (1)-(3) locally. Lessons: v2_check sweeps only prove "no errors"; a label below y 1200 is invisible (panel clip + foot band, `_end`); every `draw_<set>` must
+  call `self._end(c)`; RTL mirrors the stat pictures (first card on the right); GAUGE is about 400 px at s = 1; look at QA frames at several times in a beat, not only mid-beat.
+- Produce 2 (the two re-made builds): ONE dispatch (run 48413417963 on 36f25101, 21:49:19Z = 13:49 PT, `inputs[only]=ep182-steadycamera,ep183-railgauge`, `langs=en,ar`, `force=true`;
+  the voices are reused, so no ElevenLabs credits): two make jobs side by side (done by 22:16Z), produce commit e7f86616 at 22:20:03Z (30.7 min after the dispatch). All four
+  reports ok, issues [], cover true, 1080x1920 at 30 fps, -14.0 LUFS, peaks -2.0 to -2.2 dB: 182 EN 73.57 s / AR 77.60 s (11.9 / 12.2 MB), 183 EN 75.03 s / AR 77.60 s (11.2 / 11.0 MB);
+  the covers did not change. Whisper on the English mixes (`mix_word_errors`): 182 2/208 ("we're building" for "we are building"), 183 13/212 (number formats "4 feet 8.5 inches", "7 feet",
+  "60%", "1,435", and "mine laggons" for "mine wagons" through the music; the bare narration heard "mine wagons" right). Viewed: the four QA sheets, the six covers, and stills cut from
+  the FINAL mp4s at the fixed beats in both languages: 182 "SHAKE SIGNAL" (17.3-18.2 s), the start of the lens beat (19.6 s EN, 22.6 s AR), the crop beat with "NARROWER VIEW" /
+  "زاوية أضيق" and both arrows inside the panel (46.5 s EN, 50.0 s AR); 183 fix1 (wagon on the rails at 9.4 s), fix3 with a single width label (32.4-34.0 s EN, 33.6-35.2 s AR), the reveal
+  (55.5 s) and the tag ("NEVER FIT" on the toy tracks, 72.9-74.9 s; the red label touches the gravel dots under the rail but reads). Mild gaps left: 183's reveal has an empty top of
+  the panel for about 1.2 s before "SAME WIDTH" arrives with its word.
+- Pages (rule: post files only after a "pages build and deployment" run on the produce commit or a later one ended in success): the runs on the produce commit e7f86616 were cancelled by
+  other projects' pushes (22:20-22:21Z); the run on b79ac7fd (the show run's notes, 22:21Z) built fine but its deploy sat in "syncing_files" until Pages' 10-minute limit (failure at
+  22:38Z), the re-run of the failed job (attempt 2) did the same (failure at 22:49Z) and attempt 3 was cancelled by a push at 22:54Z; the runs on b6b04583 (22:53Z) and 27ffeeae (22:58Z)
+  were cancelled by the next push too; the run 48426357440 on e9695946 (the hourly runner's run 376, 23:01Z, a descendant of the produce commit) built 23:01-23:08Z, deployed in about
+  2 minutes and ended in SUCCESS at 23:10:22Z, so the final videos of 181-183 are on the site from then (not fetched: github.io is not reachable from here); until then it still served the first versions of 182 and 183 (deployed
+  21:57Z). Pushes by the other projects that afternoon: 22:03Z (hourly runner), 22:11Z (yallah posts), 22:14Z, 22:20Z (the produce commit), 22:21Z, 22:53Z, 22:58Z (scary posts), 23:01Z
+  (hourly runner); a clean window of 9-10 minutes decides everything, `rerun-failed-jobs` only helps when no push lands during it, and a deploy can time out in "syncing_files" (the tracked tree is
+  5.7 GB: kit 2.4 GB, media 2.35 GB, review 570 MB). Poll `gh api "repos/Falak-Labs/test/actions/runs?per_page=6"` instead of waiting blind.
+- Posts: posts/ep181-chessclock.yml, ep182-steadycamera.yml, ep183-railgauge.yml (date 2026-12-11, `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`, `studio: 1`, per-language at:,
+  Arabic in the white dialect; "next:" lines 181 "a steady camera 📸" / "كاميرا ثابتة 📸", 182 "a railway" / "سكة قطار", 183 "photo finish camera" / "كاميرا خط النهاية"): went up with [skip ci] after that success (one commit with this entry): EN 13:30 / 16:00 / 18:30 PT, AR Instagram 09:00 / 12:00 / 15:00 PT, AR TikTok 12:30 / 15:30 / 18:30 PT, all Fri
+  Dec 11, each converted back with `TZ=America/Los_Angeles date -d`, and every lane re-scanned across posts/*.yml with a script (nearest other post of the same language and channel: 150
+  minutes EN, 180 minutes AR). `python3 scripts/post.py --preview` prints 0 PROBLEM lines (all three English Instagram + TikTok say "waits (10 posts already queued on this channel)", every
+  YouTube and Arabic line "on hold"). No posting run, no state/ep181-183.json. The show of Fri Dec 11 (sm20) cannot use 181-183 (they post after its 09:00 PT go-public); the show of Sat Dec 12 can.
+- Repo size: GitHub's API says about 14.9 GB (15,582,879 KB at 13:52 PT); media/ is 2.3 GB (141 files). Nothing can be retired while the English Instagram + TikTok of 131-183 sit behind
+  the Buffer wall; each produce adds about 11-12 MB per language video, and a re-made pair adds another 45 MB to history. Moving the videos to Releases is overdue.
+- Lessons for the next run: (1) write the scene, then run panel_check.py BEFORE the first produce: a re-produce costs 30 minutes and about 45 MB of history; (2) a produce can run
+  while the next scene is built (one slug per run is allowed), but one dispatch with comma-separated slugs is simpler; (3) Pages runs get cancelled by every push of the other projects;
+  push the post files only when a Pages run on the produce commit or later has ended in success.
