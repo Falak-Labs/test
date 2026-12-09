@@ -1,0 +1,14 @@
+Your computer cannot see your hand at all.
+So how does a mouse know where your hand went?
+So a mouse turns how your hand slides into two numbers: left and right, and forward and back.
+But a computer needs steps it can count, and which way each one went.
+So a rubber ball pushes two rollers, one for each number. Each roller spins a slotted wheel that breaks a beam of light, and the order of two beams shows the way.
+But the rollers pick up dirt and lint, and the pointer stutters.
+So the ball goes, and a tiny camera takes its place. A chip works out how far each picture slid.
+But early ones needed a printed pad, and their small light fails on polished stone, and on glossy or clear surfaces.
+So some mice use a laser instead, which does better on glossy surfaces.
+Follow along, because next we are building a self-checkout.
+A mouse never feels your hand. It only measures how the desk slid under it.
+An optical mouse takes one thousand pictures or more every second.
+And congrats, you just built a computer mouse yourself.
+A mouse stares at your desk all day, and never once looks up.
