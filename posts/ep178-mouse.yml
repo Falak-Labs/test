@@ -1,0 +1,40 @@
+episode: 178
+date: 2026-12-11
+video:
+  en: media/ep178-mouse-en.mp4
+  ar: media/ep178-mouse-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-11T14:00:00Z"    # 06:00 PT Fri Dec 11, after 177 (18:30 PT Thu Dec 10; 177's line 10 promises this one)
+  title: "How Does a Mouse Know Where Your Hand Went? 🖱️"
+  text: |
+    Your computer cannot see your hand at all. 🖱️
+    A mouse turns how your hand slides into two numbers: left and right, and forward and back. The old kind used a rubber ball that pushed two rollers, and each roller spun a slotted wheel that broke a beam of light, so the order of two beams showed the way. The rollers picked up dirt and lint and the pointer stuttered, so a tiny camera took the ball's place, with a chip that works out how far each picture slid. Early ones needed a printed pad, and their small light fails on polished stone and on glossy or clear surfaces, so some mice use a laser, which does better on glossy surfaces. A mouse never feels your hand. It only measures how the desk slid under it.
+    Tag the friend who never looks up from the screen 👇
+  next: "a self-checkout 🛒"
+  seo: "How does a mouse know where your hand went? Your computer cannot see your hand at all. So how does a mouse know where your hand went? So a mouse turns how your hand slides into two numbers: left and right, and forward and back. But a computer needs steps it can count, and which way each one went. So a rubber ball pushes two rollers, one for each number. Each roller spins a slotted wheel that breaks a beam of light, and the order of two beams shows the way. But the rollers pick up dirt and lint, and the pointer stutters. So the ball goes, and a tiny camera takes its place. A chip works out how far each picture slid. But early ones needed a printed pad, and their small light fails on polished stone, and on glossy or clear surfaces. So some mice use a laser instead, which does better on glossy surfaces. A mouse never feels your hand. It only measures how the desk slid under it. An optical mouse takes 1,000 pictures or more every second. A mouse stares at your desk all day, and never once looks up. Congrats, you just built a computer mouse."
+  tags:
+    tiktok: "#computermouse #tech #howitworks #learnontiktok"
+    instagram: "#computermouse #tech #howitworks #science"
+    youtube: "#computermouse #tech #howitworks"
+ar:
+  at:
+    default: "2026-12-11T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Fri Dec 11, 9 h after 177's (15:00 PT Thu Dec 10) (on hold, see above)
+    tiktok: "2026-12-11T08:30:00Z"     # 00:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف يعرف الماوس وين راحت إيدك؟ 🖱️"
+  text: |
+    الكمبيوتر ما يقدر يشوف إيدك أبدًا! 🖱️
+    الماوس يحوّل حركة إيدك لرقمين: يمين ويسار، وقدّام ورا. الماوس القديم فيه كرة تدفع عجلتين، وعلى كل عجلة قرص بفتحات يقطع شعاع ضوء، وترتيب شعاعين يبيّن الاتجاه. العجلات تمسك الغبار والوسخ ويتقطّع المؤشر، فشالوا الكرة وحطّوا كاميرا صغيرة تحسب كم انزلقت كل صورة. وأول ماوسات الكاميرا تحتاج لوح مطبوع، وضوءها ما يشتغل كويّس على الحجر المصقول والأسطح اللامعة والشفافة، فبعضها يستخدم ليزر وهو أحسن على الأسطح اللامعة. الماوس ما يحس بإيدك، هو بس يقيس كيف انزلق المكتب تحته.
+    منشن اللي ما يرفع راسه عن الشاشة 👇
+  next: "الكاشير الذاتي 🛒"
+  seo: "كيف يعرف الماوس أين ذهبت يدك؟ لا يستطيع الكمبيوتر أن يرى يدك أبدًا. فكيف يعرف الماوس أين ذهبت يدك؟ الماوس يحوّل حركة يدك إلى رقمين: يمين ويسار، وأمام وخلف. لكن الكمبيوتر يعدّ الخطوات ليعرف الاتجاه. فتدفع كرة عجلتين، واحدة لكل رقم، وعلى كل عجلة قرص بفتحات يقطع شعاع ضوء، وترتيب شعاعين يبيّن الاتجاه. لكن العجلات تمسك الغبار والوسخ، ولهذا يتقطع المؤشر. فأزالوا الكرة ووضعوا كاميرا صغيرة تحسب كم انزلقت كل صورة. لكن أوائل ماوسات الكاميرا تحتاج إلى لوح مطبوع، ولا يعمل ضوؤها جيدًا على الحجر المصقول ولا على الأسطح اللامعة والشفافة. فبعضها يستخدم الليزر، وهو أفضل على الأسطح اللامعة. الماوس لا يشعر بيدك، بل يقيس فقط كيف انزلق المكتب تحته. الماوس البصري يلتقط 1000 صورة أو أكثر كل ثانية. الماوس يحدّق في مكتبك طوال اليوم، ولا يرفع رأسه أبدًا. مبروك، لقد صنعت ماوس كمبيوتر."
+  tags:
+    tiktok: "#ماوس #كمبيوتر #تقنية #معلومات"
+    instagram: "#ماوس #كمبيوتر #تقنية #معلومات"
+    youtube: "#ماوس #كمبيوتر #تقنية"

@@ -1,0 +1,42 @@
+episode: 180
+date: 2026-12-11
+video:
+  en: media/ep180-moonlander-en.mp4
+  ar: media/ep180-moonlander-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+# The captions say "this week in 1972" because the last Apollo landing was on Dec 11, 1972; the slot is Fri Dec 11 PT.
+# If the post goes up after Sun Dec 13, change that to "in December 1972" (the video itself says month and year only).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-11T19:00:00Z"    # 11:00 PT Fri Dec 11, after 179 (08:30 PT; 179's line 10 promises this one)
+  title: "How Does a Rocket Land on the Moon? 🌕"
+  text: |
+    A falling box on the Moon has nothing to slow it down. 🌕
+    There is almost no air, so no parachute. So the rocket points at the ground and fires all the way down. One fixed push fails: too weak and it crashes, too strong and it climbs away, so the engine has a throttle, like a gas pedal. The computer that helps fly it can get swamped, and a programmer remembers an alarm on Apollo 11, so it restarted only the important jobs, like steering the engine. The engine has to shut off the moment the feet touch the ground, so long probes under the feet light a lamp, and the legs crumple a little to soften the landing. The crew could hover for up to two minutes to look at the spot. The last Apollo landing was this week in 1972.
+    Tag the friend who is great at parking 👇
+  next: "a chess clock ♟️"
+  seo: "How does a rocket land on the Moon? A falling box on the Moon has nothing to slow it down. There is almost no air, so no parachute. So how does a rocket land on the Moon? So the rocket points at the ground and fires all the way down. But one fixed push fails: too weak and it crashes, too strong and it climbs away. So the engine has a throttle, like a gas pedal, to push less or more. But a computer helps fly it, and computers get swamped. A programmer remembers an alarm on Apollo 11. So it restarted only the important jobs, like steering the engine. But the engine has to shut off the moment the feet touch the ground. So long probes under the feet light a lamp, and the legs crumple a little to soften the landing. A rocket lands on the Moon by pushing against its own fall, gently. The crew could hover for up to two minutes to look at the spot. The last Apollo landing was in December 1972. A moon lander parks with a very long stick and a light. Congrats, you just built a lunar lander."
+  tags:
+    tiktok: "#lunarlander #moon #howitworks #learnontiktok"
+    instagram: "#lunarlander #moon #howitworks #science"
+    youtube: "#lunarlander #moon #howitworks"
+ar:
+  at:
+    default: "2026-12-11T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Fri Dec 11, 3 h after 179's (03:00 PT Fri Dec 11) (on hold, see above)
+    tiktok: "2026-12-11T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف ينزل صاروخ على القمر؟ 🌕"
+  text: |
+    الصندوق اللي يسقط على القمر ما فيه شي يبطّئه! 🌕
+    الهوا هناك قليل، فما ينفع باراشوت، فيوجّهون المحرك للأرض ويشغّلونه طول النزول. بس دفعة ثابتة ما تنفع: لو ضعيفة يتحطم، ولو قوية يطلع بعيد، فالمحرك له دواسة مثل دواسة البنزين، تزيد الدفع أو تقلّله. وكمبيوتر يساعد ممكن ينشغل، ومبرمج يتذكر إنذار في أبولو 11، فأعاد الكمبيوتر تشغيل المهم بس، مثل توجيه المحرك. والمحرك لازم يوقف لحظة تلمس الأقدام الأرض، فمجسّات طويلة تحت الأقدام تشعل ضوء، والأرجل تنضغط عشان تخفف الصدمة. وقودهم يكفي يحوّمون دقيقتين عشان يختارون المكان. وآخر هبوط لأبولو كان هذا الأسبوع في 1972.
+    منشن اللي يركن مرة زين 👇
+  next: "ساعة الشطرنج ♟️"
+  seo: "كيف ينزل صاروخ على القمر؟ الصندوق الذي يسقط على القمر لا يوجد ما يبطّئه. الهواء هناك قليل، فلا ينفع المظلة. فكيف ينزل صاروخ على القمر؟ فيوجّهون المحرك نحو الأرض ويشغّلونه طوال النزول. لكن دفعة ثابتة لا تنفع: إن كانت ضعيفة يتحطم، وإن كانت قوية ابتعد صعودًا. فللمحرك دواسة مثل دواسة البنزين، تزيد الدفع أو تقلّله. لكن كمبيوترًا يساعد قد ينشغل. مبرمج يتذكر إنذارًا في أبولو 11. فأعاد الكمبيوتر تشغيل المهم فقط، مثل توجيه المحرك. لكن المحرك يجب أن يتوقف لحظة تلمس الأقدام الأرض. فمجسّات طويلة تحت الأقدام تشعل ضوءًا، وتنضغط الأرجل قليلًا لتخفف الصدمة. ينزل الصاروخ على القمر حين يدفع ضد سقوطه بهدوء. وقودهم يكفي ليحوّموا دقيقتين، ليختاروا المكان. وكان آخر هبوط لأبولو في ديسمبر 1972. تركن مركبة القمر بعصا طويلة وضوء. مبروك، لقد صنعت مركبة هبوط على القمر."
+  tags:
+    tiktok: "#مركبة_الهبوط #القمر #علوم #معلومات"
+    instagram: "#مركبة_الهبوط #القمر #علوم #معلومات"
+    youtube: "#مركبة_الهبوط #القمر #علوم"

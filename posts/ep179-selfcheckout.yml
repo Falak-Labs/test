@@ -1,0 +1,40 @@
+episode: 179
+date: 2026-12-11
+video:
+  en: media/ep179-selfcheckout-en.mp4
+  ar: media/ep179-selfcheckout-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-11T16:30:00Z"    # 08:30 PT Fri Dec 11, after 178 (06:00 PT; 178's line 10 promises this one)
+  title: "Why Does the Self-Checkout Say Something Is Wrong in the Bagging Area? 🛒"
+  text: |
+    A self-checkout machine cannot see what you put in the bag. 🛒
+    So it weighs the bagging area. Each item you scan has a weight the machine expects, and you may go on only if the two match. Loose fruit has no barcode, so you pick the kind on the screen and the scale weighs it. No scale is exact, and a patent says weight measurement errors do occur, so a match only has to be close, and the machine stops when the weights differ by more than a set amount. One article says light things, like bread or a thin fruit bag, can confuse the scale, so the machine tells you to wait and a person comes to check. These machines reached shoppers in July 1986, and by 2013 there were 191,000 of them.
+    Tag the friend who scans everything at the self-checkout 👇
+  next: "a lunar lander 🚀"
+  seo: "Why does the self-checkout say something is wrong in the bagging area? A self-checkout machine cannot see what you put in the bag. Yet it says something is wrong in the bagging area. So how does it know? So it weighs the bagging area. Each item you scan has a weight the machine expects, and you may go on only if the two match. But loose fruit has no barcode, so the machine cannot know what it is. So you pick the kind on the screen, and the scale weighs it. But no scale is exact. A patent says weight measurement errors do occur. So a match only has to be close. The machine stops when the weights differ by more than a set amount. But one article says light things, like bread or a thin fruit bag, can confuse the scale. So the machine tells you to wait, and a person comes to check. The machine does not see your bag. It only checks that the weight is what it expected. These machines reached shoppers in July 1986, and by 2013 there were 191,000 of them. The scale has never once doubted itself. Congrats, you just built a self-checkout."
+  tags:
+    tiktok: "#selfcheckout #shopping #howitworks #learnontiktok"
+    instagram: "#selfcheckout #shopping #howitworks #science"
+    youtube: "#selfcheckout #shopping #howitworks"
+ar:
+  at:
+    default: "2026-12-11T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Fri Dec 11, 3 h after 178's (00:00 PT Fri Dec 11) (on hold, see above)
+    tiktok: "2026-12-11T11:30:00Z"     # 03:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "ليش الكاشير الذاتي يقول فيه شي غلط في الأكياس؟ 🛒"
+  text: |
+    مكينة الكاشير الذاتي ما تقدر تشوف وش حطّيت في الكيس! 🛒
+    فهي تزن الأكياس. وكل غرض تمسحه له وزن متوقع، وما تكمّل إلا لو الوزن نفسه. والفواكه ما عليها باركود، فتختار نوعها من الشاشة والميزان يوزنها. وما فيه ميزان دقيق، وبراءة اختراع تقول إن أخطاء الوزن تصير، فيكفي إن الوزنين يتقاربون، وتوقف المكينة لو الفرق أكبر من حد معيّن. ومقالة تقول إن الأشياء الخفيفة، مثل الخبز، تلخبط الميزان، فتقول لك انتظر ويجي موظف يشوف. بدأت المكينات في يوليو 1986، وفي 2013 صارت 191,000 مكينة.
+    منشن اللي يمسح كل شي في الكاشير الذاتي 👇
+  next: "مركبة هبوط على القمر 🚀"
+  seo: "لماذا يقول الكاشير الذاتي إن هناك خطأ في منطقة الأكياس؟ لا تستطيع ماكينة الكاشير الذاتي أن ترى ما وضعته في الكيس. ومع ذلك تقول إن هناك خطأ في الأكياس. فكيف تعرف؟ فهي تزن الأكياس. ولكل غرض تمسحه وزن متوقع، ولا تكمل إلا إذا تطابق الوزنان. لكن الفواكه ليس عليها باركود، فلا تعرف الماكينة ما هي. فتختار نوعها من الشاشة، ليزنها الميزان. لكن لا يوجد ميزان دقيق، وتقول براءة اختراع إن أخطاء الوزن تحدث. فيكفي أن يتقارب الوزنان، وتتوقف الماكينة إذا كان الفرق أكبر من حد معيّن. لكن مقالة تقول إن الأشياء الخفيفة، مثل الخبز، تربك الميزان. فتقول لك انتظر، ليأتي موظف ويتحقق. الماكينة لا ترى كيسك. هي فقط تتأكد أن الوزن كما توقعت. بدأت هذه الماكينات في يوليو 1986، وبحلول 2013 صارت 191,000 ماكينة. الميزان لم يشك في نفسه ولو مرة. مبروك، لقد صنعت كاشيرًا ذاتيًا."
+  tags:
+    tiktok: "#الكاشير_الذاتي #تسوق #علوم #معلومات"
+    instagram: "#الكاشير_الذاتي #تسوق #علوم #معلومات"
+    youtube: "#الكاشير_الذاتي #تسوق #علوم"

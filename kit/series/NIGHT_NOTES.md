@@ -6011,3 +6011,99 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   about 10 minutes on 2 cores (BIK_SLOTS=3); (9) scene details: an eagle's wing as a fan of four capsule feathers reads as a wing (a rounded paddle or a
   cone looked like a witch hat), a cape must be drawn after the body or it is hidden, and an Arabic label that fits in English can clip at the panel edge
   (container's year label: x 800 and size 62 instead of 76 in Arabic).
+
+## Dec 8 2026 (evening run, second firing, ~20:48 PT): 178 the computer mouse, 179 the self-checkout, 180 the lunar lander (STYLE v4, Saudi-dialect Arabic; post Fri Dec 11 PT morning)
+- Why a second entry for the same evening: the stored prompt fired again at about 20:48 PT (04:48Z Dec 9), two hours after the 18:37 PT firing that made
+  175-177 (entry above). It read the lineup from the repository, found 178-180 untaken at its head and took them; nothing of the first firing was touched.
+  Commit trailers: the stored prompt names Opus 5.5 and an older session link, which look stale for this session, so every commit of this firing ends with
+  the two lines the harness gave for it ("Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>" and the "Claude-Session:" link of this session).
+- **BUFFER WALL, said first in the owner message: English has 2 requests and Arabic 0 until Dec 10 (06:32:59Z / 08:15:09Z; state/buffer-quota.json read
+  first, unchanged since Dec 1 21:39Z). The English Instagram + TikTok of 178-180 cannot go on Buffer (the same wall as 131-177); nothing was dispatched to
+  Buffer (no status, no metrics, no requeue, no post run) and the post files went up with [skip ci]. How many builds went out today is not known (no
+  Buffer reads). The wall holds through Dec 9; the first run that can read the allowance after the reset is the midday run of Dec 10 (11:23 PT).**
+- TODAY Tue Dec 8 PT (`TZ=America/Los_Angeles date`; the run began 20:48 PT = 04:48Z Dec 9, so never take the date from the UTC clock). Wednesday Dec 9 PT
+  is full (166-171) and Thursday Dec 10 PT is full (172-174 first three, 175-177 last three), so 178-180 take FRIDAY Dec 11 PT's first three: EN 06:00 /
+  08:30 / 11:00 PT (14:00Z / 16:30Z / 19:00Z Dec 11), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z Dec 11; the Riyadh clock is 11:00 /
+  14:00 / 17:00), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z Dec 11). Every at: turned back into PT with `TZ=America/Los_Angeles date -d`
+  before the push; every lane scanned across posts/*.yml: no other post of the same language within 150 minutes (EN) / 180 minutes (AR) of any of them.
+  NEXT FREE SLOTS: the next run (the midday run of Dec 9, builds 181-183; 180's line 10 promises 181, a chess clock) takes FRIDAY Dec 11 PT's last three: EN
+  13:30 / 16:00 / 18:30 PT (21:30Z Dec 11 / 00:00Z / 02:30Z Dec 12), AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z Dec 11), AR TikTok 09:30 /
+  12:30 / 15:30 PT (17:30Z / 20:30Z / 23:30Z Dec 11); the run after that (the evening run of Dec 9, 184-186) takes SATURDAY Dec 12 PT's first three (EN 06:00 /
+  08:30 / 11:00 PT, AR Instagram 00:00 / 03:00 / 06:00 PT, AR TikTok 00:30 / 03:30 / 06:30 PT) unless a show episode sits there: scan posts/*.yml first and
+  verify every time with `TZ=America/Los_Angeles date -d`.
+- Step 0: no status or metrics dispatched (an account under 60 gets posts only: Nov 29 rule; English 2, Arabic 0); state/buffer-quota.json read before
+  anything else; `python3 scripts/yt_desk.py check`: nothing overdue; nothing requeued (no Buffer reads); claude/build-it-performance.md already had its Dec 9
+  entry from the first firing (no reads, nothing new to compare), so this firing added nothing there.
+- LINEUP: 178-180 taken (pushed first, ea492dcf); this run appended 187 the shop security gate, 188 adaptive cruise control and 189 the dolly zoom (each entry
+  ends "added by the evening run of 2026-12-08"). Nine entries ahead after this run: 181 the chess clock, 182 the steady camera, 183 the standard railway gauge,
+  184 the photo finish camera, 185 the phone signal from space, 186 the engine valve, 187-189. The next run takes 181-183 and finds six ahead, so it must
+  append at least three.
+- Scripts (`kit/series/<kit>_lines.txt` and `_ar_sa.txt`): EN 205 / 205 / 202 words (1,088 / 1,095 / 1,050 characters), AR 134 / 147 / 134 words; check_plain OK for all
+  three. Facts, all from the LINEUP lines and their care notes: 178 the computer mouse (the computer cannot see the hand; the mouse turns the slide into two
+  numbers, left-right and forward-back; the old ball pushes two rollers, each roller turns a slotted wheel that breaks a beam of light and the order of two
+  beams gives the way; the rollers pick up dirt and lint and the pointer stutters; a tiny camera and a chip that works out how far each picture slid replace the
+  ball; early ones needed a printed pad and their small light fails on polished stone and on glossy or clear surfaces, so some mice use a laser, "better on glossy
+  surfaces"; a thousand pictures or more a second; no "first mouse", no person, company or place, no cleaning advice, no "works on glass", no DPI or polling
+  rate), 179 the self-checkout (the machine weighs the bagging area and each scanned item has an expected weight; loose fruit has no barcode so you pick the kind and
+  the scale weighs it; "a patent says weight measurement errors do occur", so a match only has to be close and the machine stops when the weights differ by more than
+  a set amount (no number); "one article says light things, like bread or a thin fruit bag, can confuse the scale"; then a person comes to check; first machines
+  reached shoppers in July 1986 and there were 191,000 by 2013; no brand, store, maker or person, no theft numbers, no flagged-shopper angle, never a shopper who
+  did something wrong), 180 the lunar lander (almost no air, so no parachute; the engine fires all the way down; one fixed push fails, too weak crashes and too strong
+  climbs away, so a throttle like a gas pedal; the computer gets swamped and "a programmer remembers an alarm on Apollo eleven" (never "NASA says"), so it restarted
+  only the important jobs like steering the engine; the engine must shut off the moment the feet touch, so long probes under the feet light a lamp and the legs crumple a
+  little; the crew could hover up to two minutes; "the last Apollo landing was in December nineteen seventy-two" (never "seventh landing" or "last people on the
+  Moon"; no time zone, no probe count, no flag, no "space race"; cartoon landers, no faces). Line 10 chain: 177 -> a computer mouse; 178 -> a self-checkout; 179 -> a
+  lunar lander; 180 -> a chess clock (181, first entry of LINEUP.md ahead).
+- Voices (ElevenLabs, one voice.yml run per kit, commits 424f7c20 / 9a489cf0 / 658d9e29 at 21:10-21:11 PT): narration EN 71.84 / 68.70 / 67.18 s, AR 71.09 / 69.80 /
+  72.84 s. check_hook passed for all three; check_ar_voice reported only digit-writing artefacts on the stat lines (no re-voice). English Whisper small on the three
+  narrations (about 2.5 min each while the sweeps ran): 4/206, 10/209 and 4/203 differences, all number formats ("one thousand" -> 1,000, "nineteen eighty-six" ->
+  1986, "twenty thirteen" -> 2013, "one hundred ninety-one thousand" -> 191,000, "eleven" -> 11, "nineteen seventy-two" -> 1972) or "we are" -> "we're": no wrong word.
+- Scenes (kit/episodes/mouse.py, selfcheckout.py, moonlander.py and the shared helpers kit/episodes/b7util.py: hand_top, cursor_arrow, monitor_icon, ball_icon,
+  roller_icon, slot_wheel, lens_cam, surface_dots, glossy_slab, eyes_look, desk_top, mouse_body, scope_traces, bag_paper, apple_icon, bread_icon, bag_thin, kiosk_icon,
+  barcode_icon, pack_item, scale_pan, staff_icon, newspaper_icon, chess_clock_icon, moon_ground, lander_icon; committed with episodes.yml and LINEUP.md in 343ff3c6 after the
+  rebase): 178 sets desk, ball, dirt, shine, selfcheckout (teaser), stat, tag; 179 sets front, fruit, gauge, bread, teaser, stat, tag; 180 sets moon, thrust, brain, touch,
+  teaser (a chess clock with two pawns), stat (a hover timer ring and a calendar "DEC / 1972"), tag (the lander lifted on its probes beside a parking sign). Checks:
+  v2_check stills in both languages (anchors: all found), sweeps (EN 150 / 144 / 141 frames, AR 149 / 146 / 152, no errors, slowest frame 0.68 s), save/restore balanced
+  (EN 300 / 288 / 282, AR 297 / 292 / 304), covers inside the grid crop. Durations from the checks: 178 EN 74.94 s / AR 74.19 s, 179 EN 71.80 s / AR 72.90 s, 180 EN 70.28 s /
+  AR 75.94 s (gates EN 61.0-78.5, AR 60.5-80.0).
+- Produce: ONE dispatch for all three (`gh api -X POST repos/Falak-Labs/test/actions/workflows/produce.yml/dispatches -f ref=main -f
+  "inputs[only]=ep178-mouse,ep179-selfcheckout,ep180-moonlander" -f "inputs[langs]=en,ar"`, run 48240731232 on 343ff3c6 at 22:03 PT = 06:03:45Z): one plan
+  job, three make jobs side by side (the mouse job was done by 06:21Z, the self-checkout by 06:25Z, the lunar lander by 06:28Z), one collect job; the produce
+  commit 271a5da2 landed at 06:31:22Z (22:31 PT), 27.6 minutes after the dispatch. All six reports `ok`, `issues: []`, `cover: true`, 1080x1920 at 30 fps,
+  -14.0 LUFS, peaks -2.0 to -2.2 dB. Videos EN / AR seconds (MB): mouse 74.93 / 74.20 (11.2 / 10.5), self-checkout 71.80 / 72.90 (10.4 / 10.1), lunar lander
+  70.27 / 75.93 (10.7 / 10.8); gates EN 61.0-78.5, AR 60.5-80.0. Whisper small on the final English mixes (the report's `mix_word_errors`): 3/206, 12/209 and
+  7/203 differences: mouse "we're" for "we are" and "1,000" for "one thousand"; self-checkout "July 1986", "2013", "191,000" as digits and "self check out" for
+  "self-checkout"; lunar lander "Two weak" for "too weak", "chest clock" for "chess clock" and "moonlander" for "moon lander" (homophones and a compound spelling
+  heard through the music; the Whisper run on the bare narrations heard "Too weak", "chess clock" and "moon lander" correctly, so the voice files are fine).
+- Viewed: the six QA sheets (the right picture under every beat in both languages; the Arabic self-checkout chip at 23.2 s is a chip mid-pop, checked at four times:
+  it reads "والميزان يوزنها" from 23.7 s), the six covers (the titles of the mouse and the lander are on two lines, "SELF-CHECKOUT" on one; all inside the grid crop), and
+  the stat beats cut from the final mp4s with ffmpeg at four times each: mouse EN ("1,000+ PICTURES" then "1 SECOND" beside the mouse) and AR (mirrored, "1,000+ صورة" /
+  "1 ثانية"), self-checkout EN ("1986 REACHED SHOPPERS" with the July calendar, then "191,000 MACHINES BY 2013" beside the little kiosks) and AR (mirrored), lunar lander
+  EN ("2 MIN MAX HOVER TIME" with the timer ring, then "DEC 1972 LAST APOLLO LANDING" with the calendar) and AR ("دقيقتين" / "1972 آخر هبوط لأبولو"). Every second card is
+  on screen long enough to read.
+- Pages: the "pages build and deployment" run 48244426066 on 271a5da2 (the produce commit itself) ran 06:31:33Z to 06:40:18Z (8.7 minutes) and ended in success because
+  no other project pushed in that window; the posts went up after it (the previous Pages run, on the hourly runner's 02e3cf1d at 06:08Z, had also succeeded).
+- Posts: posts/ep178-mouse.yml, ep179-selfcheckout.yml, ep180-moonlander.yml (date 2026-12-11, `hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]`, `studio: 1`,
+  per-language at:, the Arabic text in the white dialect, plain hashtags; "next:" lines 178 "a self-checkout 🛒" / "الكاشير الذاتي 🛒", 179 "a lunar lander 🚀" / "مركبة هبوط على
+  القمر 🚀", 180 "a chess clock ♟️" / "ساعة الشطرنج ♟️"; 180's header comment says to change "this week in 1972" to "in December 1972" if it is posted after Sun Dec 13) went up
+  with [skip ci] (one commit with this entry): EN 06:00 / 08:30 / 11:00 PT, AR Instagram 00:00 / 03:00 / 06:00 PT, AR TikTok 00:30 / 03:30 / 06:30 PT, all Fri Dec 11,
+  each converted back with `TZ=America/Los_Angeles date -d`, and every lane re-scanned across posts/*.yml with a script (nearest other post of the same language and
+  channel: 150 minutes EN, 180 minutes AR; the nearest earlier ones are Thursday's 18:30 PT EN and 15:00 / 15:30 PT AR). `python3 scripts/post.py --preview` prints 0
+  PROBLEM lines (all three English Instagram + TikTok say "waits (10 posts already queued on this channel)", every YouTube and Arabic line "on hold"). No posting run, no
+  state/ep178-180.json.
+- Repo size: GitHub's API says the repository is about 14.8 GB (15,482,519 KB at 22:41 PT, 207 MB more than the 15,275,225 KB measured at 20:13 PT); media/ grows by
+  about 64 MB with these three. Nothing can be retired while the English Instagram + TikTok of 131-180 sit behind the Buffer wall: moving the videos to Releases is overdue.
+- Stray files: two logs, /sweep_sc_en.log and /sweep_sc_ar.log, sit at the filesystem root of the cloud container (the second background chain of the self-checkout
+  sweeps ran with `$SP` unset because the variable was assigned inside another background subshell, so the redirect went to /). They are harmless and not in the repository;
+  the Claude Code safety check refused `rm -f` on them, and I did not work around it. They disappear with the container.
+- Lessons for the next run: (1) one dispatch with comma-separated slugs (`inputs[only]=a,b,c`) is still the way: three make jobs in parallel, ONE produce commit, ONE Pages
+  run on it (27.6 minutes from dispatch to the commit this time, 8.7 minutes for Pages); (2) the report.json already carries Whisper on the final mix (`mix_word_errors`,
+  `mix_lines_off`), so there is no need to run a second Whisper on the downloaded mp4s: read the "off" lines, and if a word is off, compare it with the narration-only run
+  (enwhisper) before calling it a voice fault; (3) assign `SP=...` at the top of EVERY Bash call (or use the absolute path) and never inside a `( ... &)` group, otherwise a
+  redirect to `$SP/...` lands in `/`; (4) `kit/episodes/b7util.py` holds the helpers of 178-180 (including `chess_clock_icon(c,x,y,s,a,press,t)`, already drawn for 180's teaser, so
+  181 the chess clock can reuse it, and `lander_icon`, `moon_ground`, `scale_pan`, `kiosk_icon`); (5) scene details that cost a fix: a parachute drawn above the lander is cut
+  by the panel top unless the lander is lowered and the canopy shortened (lander at ly 962, canopy scaled 0.58); a side view of a gas pedal reads as a pipe, so draw the front of
+  a ribbed pad on a plate; dark labels over an empty dark slot clip, so keep rows at least 62% filled and put the label left-aligned on the coloured bar; rings under the
+  footpads read as wheels, so use gold touch ticks; a label on the grey ground cannot be read, so put it above the arrow; an Arabic label that fits in English can need a
+  smaller size at the panel edge; (6) the chip of a beat pops in over about 0.4 s, so a QA frame taken at the beat start can show it tiny: check a second time before calling it
+  missing; (7) the proxy still refuses the artifact download, so the reports are readable only after the collect commit, about 28 minutes after the dispatch.
