@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 168,
+ "requested_characters": 135,
  "recorded_this_run": [
   "h1",
   "p01t",
@@ -34,71 +34,71 @@
    "id": "h1",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "واش تعرف كيفاش كنقولو الوصل بالإنجليزية؟ بقا حتى للآخر!",
-   "characters": 55,
+   "text": "Honest كتبدا ب H ولكن ما كتنطقش H! بقا حتى للآخر!",
+   "characters": 49,
    "model": "eleven_v4",
-   "seconds": 4.56
+   "seconds": 5.6
   },
   {
    "id": "p01t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "شحال تمن؟",
-   "characters": 9,
+   "text": "هو صادق.",
+   "characters": 8,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.12
   },
   {
    "id": "p02t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "تمن عشرة دولار.",
-   "characters": 15,
+   "text": "كنثق فيه.",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.6
+   "seconds": 1.12
   },
   {
    "id": "p03t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "هاك، عافاك.",
-   "characters": 11,
+   "text": "قول الحق.",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.6
+   "seconds": 1.04
   },
   {
    "id": "p04t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "شكرا بزاف.",
-   "characters": 10,
+   "text": "برافو!",
+   "characters": 6,
    "model": "eleven_v4",
-   "seconds": 1.52
+   "seconds": 0.96
   },
   {
    "id": "p05t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "بسلامة!",
-   "characters": 7,
+   "text": "شكرا!",
+   "characters": 5,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 0.88
   },
   {
    "id": "tw",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Receipt.",
-   "characters": 8,
+   "text": "Honest.",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 0.88
   },
   {
    "id": "w6",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Good job! Receipt!",
-   "characters": 18,
+   "text": "Good job! Honest!",
+   "characters": 17,
    "model": "eleven_v4",
    "seconds": 2.24
   },
@@ -106,19 +106,19 @@
    "id": "v2",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "احتافظ على الوصل، عافاك.",
-   "characters": 24,
+   "text": "بابا راجل صادق.",
+   "characters": 15,
    "model": "eleven_v4",
-   "seconds": 2.48
+   "seconds": 1.84
   },
   {
    "id": "Tsl",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Ri... seet.",
-   "characters": 11,
+   "text": "On... ist.",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.84
+   "seconds": 1.76
   }
  ]
 }

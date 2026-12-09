@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 136,
+ "requested_characters": 120,
  "recorded_this_run": [
   "p01k",
   "p02k",
@@ -34,8 +34,8 @@
    "id": "p01k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "How much is it?",
-   "characters": 15,
+   "text": "He is honest.",
+   "characters": 13,
    "model": "eleven_v4",
    "seconds": 1.44
   },
@@ -43,35 +43,35 @@
    "id": "p02k",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "It is ten dollars.",
-   "characters": 18,
+   "text": "I trust him.",
+   "characters": 12,
    "model": "eleven_v4",
-   "seconds": 1.76
+   "seconds": 1.28
   },
   {
    "id": "p03k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Here you go.",
-   "characters": 12,
+   "text": "Tell the truth.",
+   "characters": 15,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 1.36
   },
   {
    "id": "p04k",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Thank you very much.",
-   "characters": 20,
+   "text": "Good job!",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.84
+   "seconds": 1.36
   },
   {
    "id": "p05k",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Goodbye!",
-   "characters": 8,
+   "text": "Thank you!",
+   "characters": 10,
    "model": "eleven_v4",
    "seconds": 0.96
   },
@@ -79,35 +79,35 @@
    "id": "w5",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Receipt!",
-   "characters": 8,
+   "text": "Honest!",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 1.04
   },
   {
    "id": "v1",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Keep the receipt, please.",
-   "characters": 25,
+   "text": "My father is an honest man.",
+   "characters": 27,
    "model": "eleven_v4",
-   "seconds": 1.6
+   "seconds": 2.4
   },
   {
    "id": "Lw",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Receipt!",
-   "characters": 8,
+   "text": "Honest!",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 1.04
   },
   {
    "id": "Asl",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Ri... seet.",
-   "characters": 11,
+   "text": "On... ist.",
+   "characters": 10,
    "model": "eleven_v4",
    "seconds": 1.92
   },
@@ -115,8 +115,8 @@
    "id": "Lsl",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Ri... seet.",
-   "characters": 11,
+   "text": "On... ist.",
+   "characters": 10,
    "model": "eleven_v4",
    "seconds": 1.84
   }

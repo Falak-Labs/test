@@ -15,7 +15,7 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 158,
+ "requested_characters": 130,
  "recorded_this_run": [
   "h1",
   "p01t",
@@ -34,71 +34,71 @@
    "id": "h1",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بتعرف كيف بنقول الوصل بالإنجليزي؟ ضلك للآخر!",
-   "characters": 44,
+   "text": "Honest بتبدا ب H بس ما بتنلفظ H! ضلك للآخر!",
+   "characters": 43,
    "model": "eleven_v4",
-   "seconds": 4.08
+   "seconds": 5.2
   },
   {
    "id": "p01t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "أديش السعر؟",
-   "characters": 11,
+   "text": "هو صادق.",
+   "characters": 8,
    "model": "eleven_v4",
-   "seconds": 1.28
+   "seconds": 1.12
   },
   {
    "id": "p02t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "السعر عشرة دولار.",
-   "characters": 17,
+   "text": "بوثق فيه.",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.84
+   "seconds": 1.12
   },
   {
    "id": "p03t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "تفضل.",
-   "characters": 5,
+   "text": "احكي الحق.",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 0.88
+   "seconds": 1.12
   },
   {
    "id": "p04t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "شكرا جزيلا.",
-   "characters": 11,
+   "text": "برافو!",
+   "characters": 6,
    "model": "eleven_v4",
-   "seconds": 1.44
+   "seconds": 0.88
   },
   {
    "id": "p05t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "مع السلامة!",
-   "characters": 11,
+   "text": "شكرا!",
+   "characters": 5,
    "model": "eleven_v4",
-   "seconds": 1.12
+   "seconds": 0.88
   },
   {
    "id": "tw",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Receipt.",
-   "characters": 8,
+   "text": "Honest.",
+   "characters": 7,
    "model": "eleven_v4",
-   "seconds": 1.04
+   "seconds": 0.88
   },
   {
    "id": "w6",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Good job! Receipt!",
-   "characters": 18,
+   "text": "Good job! Honest!",
+   "characters": 17,
    "model": "eleven_v4",
    "seconds": 2.0
   },
@@ -106,19 +106,19 @@
    "id": "v2",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "احتفظ بالوصل، لو سمحت.",
-   "characters": 22,
+   "text": "أبوي رجال صادق.",
+   "characters": 15,
    "model": "eleven_v4",
-   "seconds": 2.24
+   "seconds": 1.92
   },
   {
    "id": "Tsl",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Ri... seet.",
-   "characters": 11,
+   "text": "On... ist.",
+   "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.84
+   "seconds": 1.76
   }
  ]
 }

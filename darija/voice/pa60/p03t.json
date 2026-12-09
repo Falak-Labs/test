@@ -1,1 +1,1 @@
-{"id": "p03t", "speaker": "T", "text": "تفضل.", "voice": "jAAHNNqlbAX9iWjJPEtE", "model": "eleven_v4", "settings": {}, "chars": ["ت", "ف", "ض", "ل", "."], "starts": [0.0, 0.16, 0.32, 0.48, 0.64], "ends": [0.16, 0.32, 0.48, 0.64, 0.88]}
+{"id": "p03t", "speaker": "T", "text": "احكي الحق.", "voice": "jAAHNNqlbAX9iWjJPEtE", "model": "eleven_v4", "settings": {}, "chars": ["ا", "ح", "ك", "ي", " ", "ا", "ل", "ح", "ق", "."], "starts": [0.0, 0.18, 0.24, 0.28, 0.32, 0.4, 0.44, 0.48, 0.64, 0.8], "ends": [0.18, 0.24, 0.28, 0.32, 0.4, 0.44, 0.48, 0.64, 0.8, 1.12]}

@@ -1,1 +1,1 @@
-{"id": "p05t", "speaker": "T", "text": "بسلامة!", "voice": "OfGMGmhShO8iL9jCkXy8", "model": "eleven_v4", "settings": {}, "chars": ["ب", "س", "ل", "ا", "م", "ة", "!"], "starts": [0.0, 0.16, 0.26, 0.36, 0.46, 0.56, 0.64], "ends": [0.16, 0.26, 0.36, 0.46, 0.56, 0.64, 0.96]}
+{"id": "p05t", "speaker": "T", "text": "شكرا!", "voice": "OfGMGmhShO8iL9jCkXy8", "model": "eleven_v4", "settings": {}, "chars": ["ش", "ك", "ر", "ا", "!"], "starts": [0.0, 0.24, 0.32, 0.48, 0.64], "ends": [0.24, 0.32, 0.48, 0.64, 0.88]}
