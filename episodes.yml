@@ -180,3 +180,6 @@ episodes:
   - {slug: ep175-fluorescent, kit: fluorescent, look: 2}
   - {slug: ep176-container, kit: container, look: 2}
   - {slug: ep177-powerline, kit: powerline, look: 2}
+  - {slug: ep178-mouse, kit: mouse, look: 2}
+  - {slug: ep179-selfcheckout, kit: selfcheckout, look: 2}
+  - {slug: ep180-moonlander, kit: moonlander, look: 2}
