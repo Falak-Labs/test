@@ -1,170 +1,170 @@
 {
- "title": "Shopping",
+ "title": "Character",
  "slow_take": true,
  "word": {
-  "full": "Receipt",
+  "full": "Honest",
   "parts": [
-   "Re",
-   "ceipt"
+   "Hon",
+   "est"
   ],
   "say": [
-   "ri",
-   "SEET"
+   "ON",
+   "ist"
   ],
   "tts": [
-   "Ri",
-   "seet"
+   "On",
+   "ist"
   ],
-  "slow": "Ri... seet.",
-  "mean": "وصل",
+  "slow": "On... ist.",
+  "mean": "صادق",
   "ar": {
-   "ma": "ريسيت",
-   "pa": "ريسيت"
+   "ma": "أونست",
+   "pa": "أونست"
   }
  },
  "en": [
   [
-   "How much is it?",
+   "He is honest.",
    "A",
    "speech",
    {}
   ],
   [
-   "It is ten dollars.",
+   "I trust him.",
    "L",
    "star",
    {}
   ],
   [
-   "Here you go.",
+   "Tell the truth.",
    "A",
    "heart",
    {}
   ],
   [
-   "Thank you very much.",
+   "Good job!",
    "L",
    "thumbs_up",
    {}
   ]
  ],
  "hookword": {
-  "word": "Receipt",
+  "word": "Honest",
   "mark": [
-   5,
-   6
+   0,
+   1
   ]
  },
  "ma": {
   "hook": [
    [
-    "Wach t3raf kifach kanqolo l-wasl bl-inglizia? Bqa 7ta l-akhir!",
-    "واش تعرف كيفاش كنقولو الوصل بالإنجليزية؟ بقا حتى للآخر!",
-    "Do you know how to say the bill slip in English? Stay to the end!"
+    "Honest katbda b H walakin ma katnteq-ch H! Bqa 7ta l-akhir!",
+    "Honest كتبدا ب H ولكن ما كتنطقش H! بقا حتى للآخر!",
+    "Honest starts with H but we do not say the H! Stay to the end!"
    ]
   ],
   "board": [
-   "وصل",
+   "صادق",
    "= ? ?"
   ],
   "ph": [
    [
-    "Ch7al taman?",
-    "شحال تمن؟"
+    "Huwa sadiq.",
+    "هو صادق."
    ],
    [
-    "Taman 3echra dolar.",
-    "تمن عشرة دولار."
+    "Kanth9 fih.",
+    "كنثق فيه."
    ],
    [
-    "Hak, 3afak.",
-    "هاك، عافاك."
+    "9ol l-7a9.",
+    "قول الحق."
    ],
    [
-    "Choukran bzzaf.",
-    "شكرا بزاف."
+    "Bravo!",
+    "برافو!"
    ],
    [
-    "Bslama!",
-    "بسلامة!"
+    "Choukran!",
+    "شكرا!"
    ]
   ],
   "ph5": [
-   "Goodbye!",
+   "Thank you!",
    "A",
    "smile",
    {}
   ],
   "sent": {
-   "en": "Keep the receipt, please.",
+   "en": "My father is an honest man.",
    "hot": [
-    2
+    4
    ],
-   "dz": "7tafedh 3la l-wasl, 3afak.",
-   "ar": "احتافظ على الوصل، عافاك."
+   "dz": "Bba rajl sadiq.",
+   "ar": "بابا راجل صادق."
   },
   "ah": [
-   "ري",
-   "سيت"
+   "أو",
+   "نست"
   ],
-  "mean": "وصل",
-  "hookq": "كيفاش كنقولوه؟",
+  "mean": "صادق",
+  "hookq": "علاش؟",
   "stay": "بقا حتى للآخر!"
  },
  "pa": {
   "hook": [
    [
-    "Bti3rif kif bnqul el-wasel bil-ingleezi? Dallak la-akher!",
-    "بتعرف كيف بنقول الوصل بالإنجليزي؟ ضلك للآخر!",
-    "Do you know how to say the bill slip in English? Stay to the end!"
+    "Honest btibda b H bas ma btinlifiz H! Dallak la-akher!",
+    "Honest بتبدا ب H بس ما بتنلفظ H! ضلك للآخر!",
+    "Honest starts with H but we do not say the H! Stay to the end!"
    ]
   ],
   "board": [
-   "وصل",
+   "صادق",
    "= ? ?"
   ],
   "ph": [
    [
-    "Addesh e-se3er?",
-    "أديش السعر؟"
+    "Huwwe sadeq.",
+    "هو صادق."
    ],
    [
-    "E-se3er 3ashra dolar.",
-    "السعر عشرة دولار."
+    "Bwathiq fi.",
+    "بوثق فيه."
    ],
    [
-    "Tfaddal.",
-    "تفضل."
+    "E7ki el-7aqq.",
+    "احكي الحق."
    ],
    [
-    "Shukran jazeelan.",
-    "شكرا جزيلا."
+    "Brafo!",
+    "برافو!"
    ],
    [
-    "Ma3 es-salame!",
-    "مع السلامة!"
+    "Shukran!",
+    "شكرا!"
    ]
   ],
   "ph5": [
-   "Goodbye!",
+   "Thank you!",
    "A",
    "smile",
    {}
   ],
   "sent": {
-   "en": "Keep the receipt, please.",
+   "en": "My father is an honest man.",
    "hot": [
-    2
+    4
    ],
-   "dz": "Ihtafez bel-wasel, law samaht.",
-   "ar": "احتفظ بالوصل، لو سمحت."
+   "dz": "Abui rajol sadeq.",
+   "ar": "أبوي رجال صادق."
   },
   "ah": [
-   "ري",
-   "سيت"
+   "أو",
+   "نست"
   ],
-  "mean": "وصل",
-  "hookq": "كيف بنقولو؟",
+  "mean": "صادق",
+  "hookq": "ليش؟",
   "stay": "ضلك للآخر!"
  }
 }

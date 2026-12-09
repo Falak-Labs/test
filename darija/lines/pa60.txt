@@ -1,12 +1,12 @@
-# Yallah Say, episode 60 (pa): five phrases, quiz, hard word (Receipt) in a sentence.
+# Yallah Say, episode 60 (pa): five phrases, quiz, hard word (Honest) in a sentence.
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | بتعرف كيف بنقول الوصل بالإنجليزي؟ ضلك للآخر!
-T | p01t | أديش السعر؟
-T | p02t | السعر عشرة دولار.
-T | p03t | تفضل.
-T | p04t | شكرا جزيلا.
-T | p05t | مع السلامة!
-T | tw | Receipt.
-T | w6 | Good job! Receipt!
-T | v2 | احتفظ بالوصل، لو سمحت.
-T | Tsl | Ri... seet.
+T | h1 | Honest بتبدا ب H بس ما بتنلفظ H! ضلك للآخر!
+T | p01t | هو صادق.
+T | p02t | بوثق فيه.
+T | p03t | احكي الحق.
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Honest.
+T | w6 | Good job! Honest!
+T | v2 | أبوي رجال صادق.
+T | Tsl | On... ist.
