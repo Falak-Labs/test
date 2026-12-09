@@ -1,0 +1,232 @@
+{
+ "slug": "ep182-steadycamera",
+ "kit": "steadycamera",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A shake too small to feel can ruin a photo.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Your hand moves, and the picture smears. So how does a phone camera hold still?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the camera feels the shake, with a tiny gyro chip that senses turning.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But feeling it is not enough. Something must move to cancel it, fast.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So one piece of the lens floats on magnets. They slide it against the shake, the way a loudspeaker moves its cone.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But that piece fixes only tilts. It cannot fix a twist around the lens.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a second kind moves the chip that catches the light, in up to five ways, even a twist.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But video needs a steady picture, and magnets can only move so far.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So video also crops the picture and slides the crop against the shake, for a narrower view.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a railway.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A steady camera cannot stop your hand. It feels the shake and moves something against it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "A tenth of a degree is too small to feel. On a long lens, it slides the picture about a millimeter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a steady camera yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A steady camera is a waiter who crosses a bumpy floor and never spills a drop.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.57,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/208",
+   "mix_lines_off": [
+    "L10 2 diff  | Follow along, because next we're building a railway."
+   ],
+   "size_mb": 11.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "اهتزاز صغير ما تحس فيه يقدر يخرّب الصورة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "إيدك تهتز، والصورة تتشوّش. طيب، كيف تثبّت كاميرا الجوال؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالكاميرا تحس بالاهتزاز، بشريحة صغيرة اسمها جايرو تحس بالدوران.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الإحساس ما يكفي، لأن لازم شي يتحرك ويلغي الاهتزاز بسرعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فقطعة من العدسة تطفو على مغناطيس، عشان تتحرك عكس الاهتزاز، مثل غشاء السماعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس هذي القطعة تصلح الميلان، وما تصلح اللفّة حول العدسة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فنوع ثاني يحرك الشريحة اللي تلتقط الضوء، بخمس اتجاهات، حتى اللفّة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الفيديو يحتاج صورة ثابتة، والمغناطيس يتحرك لمسافة قصيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالفيديو يقصّ الصورة، ويحرك القصّة عكس الاهتزاز، وثمنها زاوية أضيق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني سكة قطار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الكاميرا الثابتة ما توقف يدك. تحس بالاهتزاز، وتحرك عدسة عكسه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "عُشر درجة ما تحس فيه، بس في عدسة طويلة يحرك الصورة حوالي مليمتر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كاميرا ثابتة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الكاميرا الثابتة مثل نادل يمشي على أرض مطبات، وما ينسكب منه شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.6,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.1,
+   "cover": true
+  }
+ }
+}

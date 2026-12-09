@@ -1,0 +1,7 @@
+chessclock_ar_sa: 77.58s, 2327 frames
+cover out/chessclock_ar_sa/cover.png: ['ساعة', 'شطرنج'] (frame 0 of the video)
+video done in 368s
+audio done
+final out/chessclock_ar_sa/chessclock_ar_sa_final.mp4
+QA  duration 77.57s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2327
+QA sheet out/chessclock_ar_sa/qa_sheet.png
