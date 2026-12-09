@@ -1,0 +1,12 @@
+# Yallah Say, episode 58 (pa): five phrases, quiz, hard word (Chocolate) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Chocolate فيها 9 حروف و جزئين بس! ضلك للآخر!
+T | p01t | بحب شوكولاتة.
+T | p02t | بدك شي منها؟
+T | p03t | هاي حلوة.
+T | p04t | عطيني واحدة، لو سمحت.
+T | p05t | شكرا!
+T | tw | Chocolate.
+T | w6 | Good job! Chocolate!
+T | v2 | باكل شوكولاتة كل يوم.
+T | Tsl | Chok... lit.

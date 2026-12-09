@@ -1,0 +1,12 @@
+# Yallah Say, episode 59: the pupils' English lines that both dialects share (hard word: Wednesday).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | What day is today?
+L | p02k | Today is a nice day.
+A | p03k | See you tomorrow.
+L | p04k | Have a good day.
+A | p05k | Thank you!
+A | w5 | Wednesday!
+L | v1 | We have school on Wednesday.
+L | Lw | Wednesday!
+A | Asl | Wenz... day.
+L | Lsl | Wenz... day.

@@ -1,0 +1,12 @@
+# Yallah Say, episode 58: the pupils' English lines that both dialects share (hard word: Chocolate).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I like chocolate.
+L | p02k | Do you want some?
+A | p03k | It is sweet.
+L | p04k | Give me one, please.
+A | p05k | Thank you!
+A | w5 | Chocolate!
+L | v1 | I eat chocolate every day.
+L | Lw | Chocolate!
+A | Asl | Chok... lit.
+L | Lsl | Chok... lit.
