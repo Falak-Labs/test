@@ -1,0 +1,78 @@
+# Survival Mode 19: You vs the Dark. Four ways light shows up with no lamp: a plasma ball whose gas glows in thin threads (the blob), a
+# roll of sticky tape that flashes X-rays when it is peeled in a vacuum (the peel), a highlighter whose ink glows with no battery (the
+# pale ink) and the Dubai Fountain, a lake at night lit by thousands of lights (the night).
+# ALL FOUR BUILDS ARE STYLE v4 ONES (155, 148, 146, 134): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang.
+# "No lamp. No fire. No sun." is the premise (the crossed-out icons are the existing bulb, flame and sun, so no new icon was drawn); the
+# four bosses are the problems each build solves: THE BLOB (one gas alone glows as a dull red blob, the build's own words), THE PEEL
+# (tape is just plastic and glue), THE PALE INK (see-through ink looks pale) and THE NIGHT (a lake at night is dark).
+# Worlds: the glass ball, the vacuum, the page, the lake. Joke row: TOES STUBBED 0; line 8 borrows the fountain build's own joke
+# ("it has never stepped on a toe") for the dark: nobody stubbed a toe, not even the dancing fountain.
+levels:
+  - kit: plasmaball
+    music: desert
+    color: "#C9A0FF"
+    shot: 3.6                         # the finger on the ball and the threads running to it (to be checked in both languages)
+    still: 4.1
+    en: {world: "THE GLASS BALL", boss: "THE BLOB", sub: "MIXED GASES  ·  THIN THREADS", unlocked: "A PLASMA BALL",
+         stamp: "THREADS OF LIGHT", chips: [["35,000", "SWINGS A SECOND"], ["2", "GASES: ARGON, XENON"], ["1", "HAND: EASY WAY OUT"]]}
+    ar: {world: "كرة الزجاج", boss: "البقعة الحمرا", sub: "غازات مخلوطة", unlocked: "كرة بلازما",
+         stamp: "خيوط ضوء", chips: [["35,000", "مرة بالثانية"], ["2", "غازين: أرغون وزينون"], ["1", "يدك الطريق الأسهل"]]}
+  - kit: tapexray
+    music: oasis
+    color: "#FF8F6B"
+    en: {shot: 3.0, still: 3.5,       # the roll in its vacuum dome with the X-ray spark (EN spark 3.2-3.7 s)
+         world: "THE VACUUM", boss: "THE PEEL", sub: "A VACUUM  ·  X-RAY FLASHES", unlocked: "A ROLL OF TAPE",
+         stamp: "X-RAY TAPE", chips: [["1930", "FIRST CLEAR TAPE"], ["1", "FINGER X-RAYED"], ["1", "VACUUM CHAMBER"]]}
+    ar: {shot: 3.5, still: 4.0,       # the same spark, about 0.6 s later in Arabic (AR spark from 3.8 s)
+         world: "الفراغ", boss: "التقشير", sub: "قشّر بدون هوا", unlocked: "شريط لاصق",
+         stamp: "شريط أشعة", chips: [["1930", "أول شريط شفاف"], ["1", "إصبع تصوّر"], ["1", "غرفة بلا هوا"]]}
+  - kit: highlighter
+    music: arctic
+    color: "#FFE14D"
+    shot: 3.4                         # the page with the yellow stripes (to be checked in both languages)
+    still: 3.9
+    flash_dim: 0.25                   # a white page under the white stamp (sm07, sm08)
+    en: {world: "THE PAGE", boss: "THE PALE INK", sub: "A DYE  ·  YELLOW LIGHT", unlocked: "A HIGHLIGHTER",
+         stamp: "BLACK LIGHT", chips: [["1963", "FIRST HIGHLIGHTER"], ["1", "DYE IN THE INK"], ["0", "SHADOW ON THE COPY"]]}
+    ar: {world: "الصفحة", boss: "الحبر الباهت", sub: "صبغة تلمع", unlocked: "قلم فسفوري",
+         stamp: "ضوء أسود", chips: [["1963", "أول قلم فسفوري"], ["1", "صبغة بالحبر"], ["0", "ظل على النسخة"]]}
+  - kit: dubaifountain
+    music: ondol
+    color: "#7CC4FF"
+    shot: 3.4                         # the tall jet beside the 30-floor tower and its check mark (to be checked in both languages)
+    still: 3.9
+    en: {world: "THE LAKE", boss: "THE NIGHT", sub: "THOUSANDS OF LIGHTS", unlocked: "THE DUBAI FOUNTAIN",
+         stamp: "DANCING WATER", chips: [["275 m", "LAKE LENGTH"], ["80,000+", "LITERS IN THE AIR"], ["30+", "FLOORS HIGH"]]}
+    ar: {world: "البحيرة", boss: "الليل", sub: "آلاف الأضواء", unlocked: "نافورة دبي",
+         stamp: "موية ترقص", chips: [["275 m", "طول البحيرة"], ["80,000+", "لتر بالهوا"], ["30+", "دور ارتفاعها"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE DARK"
+  ribbon: "YOU VS THE DARK"
+  ribbon_icon: bulb
+  ribbon_crossed: false
+  no_icons: [bulb, flame, sun]
+  result_label: "TOES STUBBED"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: dark, stat: stubbed}
+  emph: [BLOB, PEEL, PALE, INK, NIGHT, DARK, FOUR, KINDS, CONGRATS, SURVIVED, LAMP, FIRE, SUN, GLASS, BALL, GAS, THREADS, LIGHT,
+         VACUUM, TAPE, PLASTIC, GLUE, X-RAYS, PAGE, HIGHLIGHTER, GLOW, BATTERY, LAKE, FOUNTAIN, TOWER, TOE, STUBBED, METAL, TIP,
+         DYE, LIGHTS, LEVELS, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد الظلام"
+  ribbon: "أنت ضد الظلام"
+  ribbon_icon: bulb
+  ribbon_crossed: false
+  no_icons: [bulb, flame, sun]
+  result_label: "كم مرة خبطت رجلك؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "الظلام", stat: "خبط"}
+  emph: ["لمبة", "نار", "شمس", "أربعة", "أنواع", "الظلام", "ومبروك", "نجوت", "كرة", "الزجاج", "غاز", "بقعة", "خيوط", "ضوء",
+         "الفراغ", "الشريط", "بلاستيك", "وصمغ", "أشعة", "إكس", "الصفحة", "الحبر", "الفسفوري", "يلمع", "بطارية", "البحيرة",
+         "نافورة", "دبي", "برج", "مظلمة", "خبط", "رجله", "النافورة", "ترقص", "البقعة", "والتقشير", "الباهت", "والليل", "معدني",
+         "وفراغ", "وصبغة", "الأضواء", "مراحل", "زعماء", "يوتيوب", "اشترك", "الزعيم"]
