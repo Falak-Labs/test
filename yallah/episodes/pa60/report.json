@@ -2,33 +2,31 @@
  "lesson": "60",
  "dialect": "pa",
  "file": "yallah-say-pa-ep60.mp4",
- "ok": false,
- "problems": [
-  "a voice take is not intact in the finished file: ['w5']"
- ],
+ "ok": true,
+ "problems": [],
  "steps": {
   "script": {
    "seconds": 0.0,
    "says": [
-    "40 beats, 10 voice lines, 158 characters"
+    "40 beats, 10 voice lines, 130 characters"
    ]
   },
   "slow T": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
-    "/home/runner/work/test/test/darija/voice/pa60/Tsl.mp3 → 0.73s 0.82s"
+    "/home/runner/work/test/test/darija/voice/pa60/Tsl.mp3 → 0.48s 0.55s"
    ]
   },
   "slow A": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
-    "/home/runner/work/test/test/darija/voice/kids60/Asl.mp3 → 0.67s 0.77s"
+    "/home/runner/work/test/test/darija/voice/kids60/Asl.mp3 → 0.53s 0.50s"
    ]
   },
   "slow L": {
-   "seconds": 0.3,
+   "seconds": 0.2,
    "says": [
-    "/home/runner/work/test/test/darija/voice/kids60/Lsl.mp3 → 0.61s 0.80s"
+    "/home/runner/work/test/test/darija/voice/kids60/Lsl.mp3 → 0.47s 0.55s"
    ]
   },
   "page": {
@@ -38,36 +36,36 @@
    ]
   },
   "sound": {
-   "seconds": 3.9,
+   "seconds": 3.3,
    "says": [
-    "duration 1:18.60 (2358 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.662",
-    "quiz 26.1 | hard word 38.4 | end card 68.2 | word parts (s): {'T': [0.73, 0.82], 'A': [0.67, 0.77], 'L': [0.61, 0.8]}"
+    "duration 1:16.67 (2300 frames) | 13 shots, 40 beats | -14.0 LUFS, peak 0.663",
+    "quiz 25.4667 | hard word 37.1667 | end card 66.2333 | word parts (s): {'T': [0.48, 0.55], 'A': [0.53, 0.5], 'L': [0.47, 0.55]}"
    ]
   },
   "picture": {
-   "seconds": 147.3,
+   "seconds": 110.5,
    "pieces": 5,
    "at_once": 4,
-   "frames_per_second": 16.0
+   "frames_per_second": 20.8
   },
   "join": {
-   "seconds": 0.2,
+   "seconds": 0.1,
    "says": []
   },
   "mux": {
-   "seconds": 2.4,
+   "seconds": 1.9,
    "says": []
   },
   "takes": {
-   "seconds": 4.0,
+   "seconds": 3.2,
    "says": [
-    "ok   o2      at   75.44s len 1.19s  match 0.945  (take offset +0.03s)",
-    "ok   o3      at   76.88s len 0.62s  match 0.993  (take offset +0.01s)",
-    "below 0.9: ['w5']"
+    "ok   o2      at   73.49s len 1.19s  match 0.945  (take offset +0.03s)",
+    "ok   o3      at   74.93s len 0.62s  match 0.993  (take offset +0.01s)",
+    "below 0.9: none"
    ]
   },
   "frames": {
-   "seconds": 3.5,
+   "seconds": 2.5,
    "says": []
   }
  },
@@ -75,12 +73,12 @@
   "own": {
    "folder": "darija/voice/pa60",
    "lines": 10,
-   "characters": 158
+   "characters": 130
   },
   "kids": {
    "folder": "darija/voice/kids60",
    "lines": 10,
-   "characters": 136
+   "characters": 120
   },
   "common": {
    "folder": "darija/voice/pacommon",
@@ -93,44 +91,44 @@
    "characters": 22
   }
  },
- "frames": 2358,
- "duration": 78.6,
+ "frames": 2300,
+ "duration": 76.6667,
  "sha256": {
-  "page/script.js": "d6a207269f494394add9575b0c8f6bc6de95c7f55ae9571cb195459f76380e78",
-  "page/tl.js": "3751db567fa9cbc4cdbe4b9b8b7f2c38c645923735ec7329fbb5e2a1e7b229be",
-  "final.wav": "2fdaa6aa4a895cc57a7c337543260f4a20a8bf628ef787b08b03294a990da233",
-  "yallah-say-pa-ep60.mp4": "6372180647e916809500515f3acde7fc102706a09056016f56e9688bef98b752"
+  "page/script.js": "121ab2def8aa4ba6ee5cf34085253a4a1ee5a3c1ac080050dd72f054f13ddc99",
+  "page/tl.js": "79f4d9eb28b3812ace76de7219689bc7a609a97d78b47b0515f967519ea0fe02",
+  "final.wav": "4ec2c64001185bc25de813fa4bcd8a288c6a17ccbc8fec805ea705bc3c378ff5",
+  "yallah-say-pa-ep60.mp4": "4c5049e573efcbcf89b310333b0a386edd87477015540aaa59139ab0911f2d13"
  },
  "video": {
-  "size": 16215298,
-  "frames": 2358,
+  "size": 15324821,
+  "frames": 2300,
   "width": 1080,
   "height": 1920,
   "rate": "30/1",
-  "audio_seconds": 78.6,
+  "audio_seconds": 76.666,
   "audio_rate": "48000"
  },
- "takes_below_0.9": "['w5']",
+ "takes_below_0.9": "none",
  "sheet_times": [
   1.6,
-  7.2,
-  9.73,
-  12.13,
-  14.58,
-  16.51,
-  18.47,
-  20.7,
-  23.28,
-  25.18,
-  27.7,
-  40.0,
-  69.8,
-  78.1
+  8.3,
+  10.55,
+  12.67,
+  14.67,
+  16.77,
+  18.73,
+  20.77,
+  22.69,
+  24.52,
+  27.07,
+  38.77,
+  67.83,
+  76.17
  ],
  "made_with": {
   "python": "3.13.18",
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 164.1
+ "seconds": 123.7
 }
