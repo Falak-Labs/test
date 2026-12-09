@@ -1,0 +1,820 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 54.807,
+ "words": 149,
+ "words_per_sec": 2.72,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.62,
+   "text": "No lamp. No fire. No sun.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "lamp.",
+     "start": 0.32,
+     "end": 0.82
+    },
+    {
+     "w": "No",
+     "start": 0.99,
+     "end": 1.07
+    },
+    {
+     "w": "fire.",
+     "start": 1.23,
+     "end": 1.77
+    },
+    {
+     "w": "No",
+     "start": 1.95,
+     "end": 2.03
+    },
+    {
+     "w": "sun.",
+     "start": 2.19,
+     "end": 2.75
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 2.97,
+   "end": 5.593,
+   "text": "Just you, and four kinds of dark.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 2.97,
+     "end": 3.264
+    },
+    {
+     "w": "you,",
+     "start": 3.344,
+     "end": 3.824
+    },
+    {
+     "w": "and",
+     "start": 3.984,
+     "end": 4.224
+    },
+    {
+     "w": "four",
+     "start": 4.384,
+     "end": 4.544
+    },
+    {
+     "w": "kinds",
+     "start": 4.704,
+     "end": 4.944
+    },
+    {
+     "w": "of",
+     "start": 4.984,
+     "end": 5.024
+    },
+    {
+     "w": "dark.",
+     "start": 5.104,
+     "end": 5.744
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 5.943,
+   "end": 9.863,
+   "text": "Beat all four, and congrats, you just survived the dark.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 5.943,
+     "end": 6.183
+    },
+    {
+     "w": "all",
+     "start": 6.263,
+     "end": 6.343
+    },
+    {
+     "w": "four,",
+     "start": 6.503,
+     "end": 6.983
+    },
+    {
+     "w": "and",
+     "start": 7.103,
+     "end": 7.223
+    },
+    {
+     "w": "congrats,",
+     "start": 7.303,
+     "end": 8.183
+    },
+    {
+     "w": "you",
+     "start": 8.263,
+     "end": 8.423
+    },
+    {
+     "w": "just",
+     "start": 8.503,
+     "end": 8.583
+    },
+    {
+     "w": "survived",
+     "start": 8.663,
+     "end": 9.143
+    },
+    {
+     "w": "the",
+     "start": 9.183,
+     "end": 9.223
+    },
+    {
+     "w": "dark.",
+     "start": 9.303,
+     "end": 9.943
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 10.213,
+   "end": 17.854,
+   "text": "Level one. The glass ball. A single gas glows as a dull red blob, so how do you get thin threads of light?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 10.213,
+     "end": 10.46
+    },
+    {
+     "w": "one.",
+     "start": 10.62,
+     "end": 10.94
+    },
+    {
+     "w": "The",
+     "start": 11.13,
+     "end": 11.21
+    },
+    {
+     "w": "glass",
+     "start": 11.29,
+     "end": 11.61
+    },
+    {
+     "w": "ball.",
+     "start": 11.69,
+     "end": 12.143
+    },
+    {
+     "w": "A",
+     "start": 12.26,
+     "end": 12.34
+    },
+    {
+     "w": "single",
+     "start": 12.42,
+     "end": 12.66
+    },
+    {
+     "w": "gas",
+     "start": 12.74,
+     "end": 13.06
+    },
+    {
+     "w": "glows",
+     "start": 13.14,
+     "end": 13.54
+    },
+    {
+     "w": "as",
+     "start": 13.62,
+     "end": 13.7
+    },
+    {
+     "w": "a",
+     "start": 13.78,
+     "end": 13.86
+    },
+    {
+     "w": "dull",
+     "start": 13.94,
+     "end": 14.18
+    },
+    {
+     "w": "red",
+     "start": 14.26,
+     "end": 14.42
+    },
+    {
+     "w": "blob,",
+     "start": 14.58,
+     "end": 15.38
+    },
+    {
+     "w": "so",
+     "start": 15.5,
+     "end": 15.62
+    },
+    {
+     "w": "how",
+     "start": 15.86,
+     "end": 15.94
+    },
+    {
+     "w": "do",
+     "start": 16.02,
+     "end": 16.1
+    },
+    {
+     "w": "you",
+     "start": 16.14,
+     "end": 16.18
+    },
+    {
+     "w": "get",
+     "start": 16.26,
+     "end": 16.5
+    },
+    {
+     "w": "thin",
+     "start": 16.58,
+     "end": 16.82
+    },
+    {
+     "w": "threads",
+     "start": 16.9,
+     "end": 17.22
+    },
+    {
+     "w": "of",
+     "start": 17.3,
+     "end": 17.38
+    },
+    {
+     "w": "light?",
+     "start": 17.46,
+     "end": 18.02
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.204,
+   "end": 25.224,
+   "text": "Level two. The vacuum. A roll of tape is just plastic and glue, so how can peeling it flash X-rays?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.204,
+     "end": 18.462
+    },
+    {
+     "w": "two.",
+     "start": 18.622,
+     "end": 18.942
+    },
+    {
+     "w": "The",
+     "start": 19.252,
+     "end": 19.292
+    },
+    {
+     "w": "vacuum.",
+     "start": 19.332,
+     "end": 20.024
+    },
+    {
+     "w": "A",
+     "start": 20.162,
+     "end": 20.202
+    },
+    {
+     "w": "roll",
+     "start": 20.242,
+     "end": 20.402
+    },
+    {
+     "w": "of",
+     "start": 20.482,
+     "end": 20.562
+    },
+    {
+     "w": "tape",
+     "start": 20.642,
+     "end": 20.882
+    },
+    {
+     "w": "is",
+     "start": 20.962,
+     "end": 21.042
+    },
+    {
+     "w": "just",
+     "start": 21.122,
+     "end": 21.282
+    },
+    {
+     "w": "plastic",
+     "start": 21.442,
+     "end": 21.842
+    },
+    {
+     "w": "and",
+     "start": 21.922,
+     "end": 22.002
+    },
+    {
+     "w": "glue,",
+     "start": 22.082,
+     "end": 22.642
+    },
+    {
+     "w": "so",
+     "start": 22.762,
+     "end": 22.882
+    },
+    {
+     "w": "how",
+     "start": 23.122,
+     "end": 23.202
+    },
+    {
+     "w": "can",
+     "start": 23.282,
+     "end": 23.442
+    },
+    {
+     "w": "peeling",
+     "start": 23.522,
+     "end": 23.922
+    },
+    {
+     "w": "it",
+     "start": 24.002,
+     "end": 24.082
+    },
+    {
+     "w": "flash",
+     "start": 24.162,
+     "end": 24.482
+    },
+    {
+     "w": "X-rays?",
+     "start": 24.562,
+     "end": 25.362
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.574,
+   "end": 32.27,
+   "text": "Level three. The page. See-through ink looks pale, so how can a highlighter glow with no battery?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 25.574,
+     "end": 25.843
+    },
+    {
+     "w": "three.",
+     "start": 25.923,
+     "end": 26.464
+    },
+    {
+     "w": "The",
+     "start": 26.603,
+     "end": 26.683
+    },
+    {
+     "w": "page.",
+     "start": 26.763,
+     "end": 27.404
+    },
+    {
+     "w": "See-through",
+     "start": 27.633,
+     "end": 28.033
+    },
+    {
+     "w": "ink",
+     "start": 28.113,
+     "end": 28.353
+    },
+    {
+     "w": "looks",
+     "start": 28.473,
+     "end": 28.593
+    },
+    {
+     "w": "pale,",
+     "start": 28.673,
+     "end": 29.313
+    },
+    {
+     "w": "so",
+     "start": 29.393,
+     "end": 29.633
+    },
+    {
+     "w": "how",
+     "start": 29.873,
+     "end": 30.033
+    },
+    {
+     "w": "can",
+     "start": 30.113,
+     "end": 30.193
+    },
+    {
+     "w": "a",
+     "start": 30.233,
+     "end": 30.273
+    },
+    {
+     "w": "highlighter",
+     "start": 30.353,
+     "end": 30.833
+    },
+    {
+     "w": "glow",
+     "start": 30.913,
+     "end": 31.313
+    },
+    {
+     "w": "with",
+     "start": 31.393,
+     "end": 31.473
+    },
+    {
+     "w": "no",
+     "start": 31.553,
+     "end": 31.633
+    },
+    {
+     "w": "battery?",
+     "start": 31.713,
+     "end": 32.433
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.62,
+   "end": 41.865,
+   "text": "Final level. The lake. Dubai's fountain throws water higher than a thirty-floor tower. But a lake at night is dark, so how do people see it?",
+   "words": [
+    {
+     "w": "Final",
+     "start": 32.62,
+     "end": 33.017
+    },
+    {
+     "w": "level.",
+     "start": 33.097,
+     "end": 33.55
+    },
+    {
+     "w": "The",
+     "start": 33.717,
+     "end": 33.797
+    },
+    {
+     "w": "lake.",
+     "start": 33.877,
+     "end": 34.38
+    },
+    {
+     "w": "Dubai's",
+     "start": 34.537,
+     "end": 34.937
+    },
+    {
+     "w": "fountain",
+     "start": 35.017,
+     "end": 35.417
+    },
+    {
+     "w": "throws",
+     "start": 35.497,
+     "end": 35.737
+    },
+    {
+     "w": "water",
+     "start": 35.817,
+     "end": 36.137
+    },
+    {
+     "w": "higher",
+     "start": 36.217,
+     "end": 36.537
+    },
+    {
+     "w": "than",
+     "start": 36.617,
+     "end": 36.697
+    },
+    {
+     "w": "a",
+     "start": 36.817,
+     "end": 36.937
+    },
+    {
+     "w": "thirty-floor",
+     "start": 36.977,
+     "end": 37.577
+    },
+    {
+     "w": "tower.",
+     "start": 37.657,
+     "end": 38.357
+    },
+    {
+     "w": "But",
+     "start": 38.477,
+     "end": 38.597
+    },
+    {
+     "w": "a",
+     "start": 38.677,
+     "end": 38.757
+    },
+    {
+     "w": "lake",
+     "start": 38.837,
+     "end": 38.997
+    },
+    {
+     "w": "at",
+     "start": 39.077,
+     "end": 39.157
+    },
+    {
+     "w": "night",
+     "start": 39.237,
+     "end": 39.477
+    },
+    {
+     "w": "is",
+     "start": 39.597,
+     "end": 39.717
+    },
+    {
+     "w": "dark,",
+     "start": 39.917,
+     "end": 40.427
+    },
+    {
+     "w": "so",
+     "start": 40.627,
+     "end": 40.827
+    },
+    {
+     "w": "how",
+     "start": 40.867,
+     "end": 40.907
+    },
+    {
+     "w": "do",
+     "start": 40.987,
+     "end": 41.067
+    },
+    {
+     "w": "people",
+     "start": 41.147,
+     "end": 41.467
+    },
+    {
+     "w": "see",
+     "start": 41.547,
+     "end": 41.627
+    },
+    {
+     "w": "it?",
+     "start": 41.707,
+     "end": 42.027
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 42.215,
+   "end": 54.807,
+   "text": "Four levels, and nobody stubbed a toe. Not even the dancing fountain. You just beat the blob, the peel, the pale ink and the night. All it took was a metal tip, a vacuum, a dye and thousands of lights.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 42.215,
+     "end": 42.426
+    },
+    {
+     "w": "levels,",
+     "start": 42.506,
+     "end": 43.146
+    },
+    {
+     "w": "and",
+     "start": 43.226,
+     "end": 43.306
+    },
+    {
+     "w": "nobody",
+     "start": 43.466,
+     "end": 43.786
+    },
+    {
+     "w": "stubbed",
+     "start": 43.866,
+     "end": 44.106
+    },
+    {
+     "w": "a",
+     "start": 44.146,
+     "end": 44.186
+    },
+    {
+     "w": "toe.",
+     "start": 44.266,
+     "end": 44.645
+    },
+    {
+     "w": "Not",
+     "start": 44.816,
+     "end": 44.976
+    },
+    {
+     "w": "even",
+     "start": 45.056,
+     "end": 45.136
+    },
+    {
+     "w": "the",
+     "start": 45.176,
+     "end": 45.216
+    },
+    {
+     "w": "dancing",
+     "start": 45.296,
+     "end": 45.616
+    },
+    {
+     "w": "fountain.",
+     "start": 45.696,
+     "end": 46.176
+    },
+    {
+     "w": "You",
+     "start": 46.396,
+     "end": 46.476
+    },
+    {
+     "w": "just",
+     "start": 46.556,
+     "end": 46.636
+    },
+    {
+     "w": "beat",
+     "start": 46.716,
+     "end": 46.876
+    },
+    {
+     "w": "the",
+     "start": 46.916,
+     "end": 46.956
+    },
+    {
+     "w": "blob,",
+     "start": 47.036,
+     "end": 47.676
+    },
+    {
+     "w": "the",
+     "start": 47.716,
+     "end": 47.756
+    },
+    {
+     "w": "peel,",
+     "start": 47.836,
+     "end": 48.476
+    },
+    {
+     "w": "the",
+     "start": 48.516,
+     "end": 48.556
+    },
+    {
+     "w": "pale",
+     "start": 48.636,
+     "end": 48.876
+    },
+    {
+     "w": "ink",
+     "start": 48.956,
+     "end": 49.196
+    },
+    {
+     "w": "and",
+     "start": 49.436,
+     "end": 49.596
+    },
+    {
+     "w": "the",
+     "start": 49.636,
+     "end": 49.676
+    },
+    {
+     "w": "night.",
+     "start": 49.756,
+     "end": 50.195
+    },
+    {
+     "w": "All",
+     "start": 50.386,
+     "end": 50.466
+    },
+    {
+     "w": "it",
+     "start": 50.546,
+     "end": 50.626
+    },
+    {
+     "w": "took",
+     "start": 50.706,
+     "end": 50.866
+    },
+    {
+     "w": "was",
+     "start": 50.946,
+     "end": 51.026
+    },
+    {
+     "w": "a",
+     "start": 51.066,
+     "end": 51.106
+    },
+    {
+     "w": "metal",
+     "start": 51.186,
+     "end": 51.346
+    },
+    {
+     "w": "tip,",
+     "start": 51.426,
+     "end": 51.896
+    },
+    {
+     "w": "a",
+     "start": 51.936,
+     "end": 51.976
+    },
+    {
+     "w": "vacuum,",
+     "start": 52.056,
+     "end": 52.696
+    },
+    {
+     "w": "a",
+     "start": 52.736,
+     "end": 52.776
+    },
+    {
+     "w": "dye",
+     "start": 52.856,
+     "end": 53.256
+    },
+    {
+     "w": "and",
+     "start": 53.416,
+     "end": 53.576
+    },
+    {
+     "w": "thousands",
+     "start": 53.736,
+     "end": 54.136
+    },
+    {
+     "w": "of",
+     "start": 54.176,
+     "end": 54.216
+    },
+    {
+     "w": "lights.",
+     "start": 54.296,
+     "end": 54.936
+    }
+   ]
+  }
+ ]
+}
