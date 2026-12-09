@@ -177,3 +177,6 @@ episodes:
   - {slug: ep172-swampcooler, kit: swampcooler, look: 2}
   - {slug: ep173-carbattery, kit: carbattery, look: 2}
   - {slug: ep174-doorcloser, kit: doorcloser, look: 2}
+  - {slug: ep175-fluorescent, kit: fluorescent, look: 2}
+  - {slug: ep176-container, kit: container, look: 2}
+  - {slug: ep177-powerline, kit: powerline, look: 2}
