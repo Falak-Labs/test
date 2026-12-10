@@ -1,4 +1,4 @@
-# Post status 2026-12-10T15:49:23+00:00
+# Post status 2026-12-10T18:10:59+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -183,25 +183,27 @@
 | ep131-velcro | en.instagram | not created |  |  |
 | ep131-velcro | en.tiktok | sent |  | 2026-12-10T10:00:56.259Z https://tiktok.com/@congratsengineer/video/7717612987078561037 |
 | ep132-manhole | ar.instagram | not created |  |  |
-| ep132-manhole | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-10T12:30:00.000Z |
+| ep132-manhole | ar.tiktok | not created |  |  |
 | ep132-manhole | en.instagram | not created |  |  |
 | ep132-manhole | en.tiktok | sent |  | 2026-12-10T12:03:28.621Z https://tiktok.com/@congratsengineer/video/7717644434275388702 |
 | ep133-parachute | ar.instagram | not created |  |  |
-| ep133-parachute | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-10T15:30:00.000Z |
+| ep133-parachute | ar.tiktok | not created |  |  |
 | ep133-parachute | en.instagram | not created |  |  |
 | ep133-parachute | en.tiktok | sent |  | 2026-12-10T06:35:42.045Z https://tiktok.com/@congratsengineer/video/7717560005796351245 |
+| ep134-dubaifountain | ar.instagram | not created |  |  |
 | ep134-dubaifountain | ar.tiktok | scheduled |  | 2026-12-10T18:30:00.000Z |
+| ep134-dubaifountain | en.instagram | not created |  |  |
 | ep134-dubaifountain | en.tiktok | sent |  | 2026-12-10T06:35:41.799Z https://tiktok.com/@congratsengineer/video/7717560114269474078 |
 | ep135-wingbend | ar.tiktok | scheduled |  | 2026-12-10T21:30:00.000Z |
 | ep135-wingbend | en.tiktok | sent |  | 2026-12-10T06:36:56.795Z https://tiktok.com/@congratsengineer/video/7717560041808743694 |
 | ep136-toothpaste | ar.tiktok | scheduled |  | 2026-12-11T00:30:00.000Z |
 | ep136-toothpaste | en.tiktok | sent |  | 2026-12-10T14:02:40.474Z https://tiktok.com/@congratsengineer/video/7717675226284248334 |
 | ep137-plugpin | ar.tiktok | scheduled |  | 2026-12-11T03:30:00.000Z |
-| ep137-plugpin | en.tiktok | scheduled |  | 2026-12-10T16:00:00.000Z |
+| ep137-plugpin | en.tiktok | sent |  | 2026-12-10T16:03:55.799Z https://tiktok.com/@congratsengineer/video/7717706489363827998 |
 | ep138-sidemirror | ar.tiktok | scheduled |  | 2026-12-11T06:30:00.000Z |
 | ep138-sidemirror | en.tiktok | sent |  | 2026-12-10T06:35:56.572Z https://tiktok.com/@congratsengineer/video/7717560045382257934 |
 | ep139-fanswitch | ar.tiktok | scheduled |  | 2026-12-11T09:30:00.000Z |
-| ep139-fanswitch | en.tiktok | scheduled |  | 2026-12-10T18:00:00.000Z |
+| ep139-fanswitch | en.tiktok | sent |  | 2026-12-10T18:03:29.468Z https://tiktok.com/@congratsengineer/video/7717737329485434126 |
 | ep14-aircon | ar.instagram | sent |  | 2026-11-10T17:12:22.703Z https://www.instagram.com/reel/DfkaaotRbha/ |
 | ep14-aircon | ar.tiktok | sent |  | 2026-11-11T03:31:06.416Z https://www.tiktok.com/@kef.tenbeni/video/7706751049536736526?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep14-aircon | ar.youtube | sent |  | 2026-11-11T17:20:09.935Z https://www.youtube.com/shorts/zktlzsXnk9Q |
@@ -228,6 +230,8 @@
 | ep15-station | en.instagram | sent |  | 2026-11-10T17:23:05.175Z https://www.instagram.com/reel/Dfkba08PI3w/ |
 | ep15-station | en.tiktok | sent |  | 2026-11-10T17:20:48.361Z https://www.tiktok.com/@congratsengineer/video/7706593643599105294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | en.youtube | sent |  | 2026-11-11T17:31:23.622Z https://www.youtube.com/shorts/luE_0LBf-D8 |
+| ep150-shampoo | en.tiktok | scheduled |  | 2026-12-11T12:00:00.000Z |
+| ep151-bikechain | en.tiktok | scheduled |  | 2026-12-11T14:00:00.000Z |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
 | ep16-bridge | ar.tiktok | sent |  | 2026-11-12T03:46:45.494Z https://www.tiktok.com/@kef.tenbeni/video/7707125917608430861?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | ar.youtube | sent |  | 2026-11-11T17:40:12.897Z https://www.youtube.com/shorts/Py2IZU8-_9w |
