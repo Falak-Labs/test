@@ -4,37 +4,44 @@
    "id": "6b100666ea64aeeb7a2889c5",
    "channel": "6b0255998541f09ecb5cf287",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-03T11:31:11.000Z",
    "planned": "2026-12-03T13:30:00+02:00",
-   "created": "2026-12-02T11:51:55+00:00"
+   "created": "2026-12-02T11:51:55+00:00",
+   "sentAt": "2026-12-03T11:34:16.533Z",
+   "link": "https://www.instagram.com/reel/DgfB8-mBTlT/"
   },
   "pa.tiktok": {
    "id": "6b100667ea64aeeb7a288a05",
    "channel": "6b0256a78541f09ecb5cf94e",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-03T11:31:39.000Z",
    "planned": "2026-12-03T13:30:00+02:00",
-   "created": "2026-12-02T11:51:55+00:00"
+   "created": "2026-12-02T11:51:55+00:00",
+   "sentAt": "2026-12-03T11:32:35.467Z",
+   "link": "https://www.tiktok.com/@yallahsaypa/video/7715039022061604109"
   },
   "ma.instagram": {
    "id": "6b1179670486f6e453f9e712",
    "channel": "6b02347bece6dfde5f4e33e8",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-03T14:20:22.000Z",
    "planned": "2026-12-03T13:00:00+00:00",
-   "created": "2026-12-03T14:15:01+00:00"
+   "created": "2026-12-03T14:15:01+00:00",
+   "sentAt": "2026-12-03T14:23:27.652Z",
+   "link": "https://www.instagram.com/reel/DgfVLCPqn4G/"
   },
   "ma.tiktok": {
    "id": "6b117968856820aba05e8fc7",
    "channel": "6b0259038541f09ecb5d0742",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "error",
    "dueAt": "2026-12-03T14:21:56.000Z",
    "planned": "2026-12-03T13:00:00+00:00",
-   "created": "2026-12-03T14:15:01+00:00"
+   "created": "2026-12-03T14:15:01+00:00",
+   "error": "{'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok updat"
   }
  }
 }
