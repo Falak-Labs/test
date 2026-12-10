@@ -65,7 +65,10 @@ one JSON:
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
   page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
   so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
-  When TikTok does not answer, the last good reading is shown and marked as old;
+  The page lists about ten videos, so only the time since the fifth oldest of them is judged, and not the first
+  15 minutes of it: when several videos go out in the same minute, the one that leaves the list first is not always
+  the oldest (on Dec 10 2026 that showed a live video as missing). When TikTok does not answer, the last good
+  reading is shown and marked as old;
 - Instagram, all 6 accounts: followers, the day's publishing quota and the newest posts with their views, from
   Meta's API (read only, with `IG_ACCOUNTS`). The account's own list is the same proof as TikTok's page: a reel that
   was due in the last 72 hours and is not on the account within 2 hours of its time is reported as missing,

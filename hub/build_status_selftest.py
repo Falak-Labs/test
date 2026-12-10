@@ -18,7 +18,7 @@ by its poster's own rules, and the other platforms are counted as before.
   - a refused post that its project gave a new time (Build-It's requeue leaves previous_error behind) stays a
     failure of the time it was due, and waits again at its new time
   - a post that was due and is not on the account (TikTok's public page, Instagram's media list) is reported as
-    missing, and only for the time the platform's list really covers
+    missing, and only for the time the platform's list really covers: not in the first 15 minutes of the list
 """
 import datetime as dt
 import json
@@ -294,6 +294,11 @@ def main():
         a = due(("just-before", 300), ("just-after", 300))
         bs.judge(a, "on_x", [t(minutes=314), t(minutes=181)], t(hours=72))
         check("14 minutes before and 119 minutes after both count", gone(a) == [], a["on_x"])
+        a = due(("ten-minutes-into-the-list", 350), ("twenty-minutes-into-the-list", 340))
+        bs.judge(a, "on_x", [], t(minutes=360))
+        check("a post due in the first 15 minutes of the list is not judged (its upload may be just before the list)",
+              a["on_x"]["due"] == 1 and gone(a) == ["twenty-minutes-into-the-list"]
+              and minutes_from_now(a["on_x"]["judged_since"]) == -345, a["on_x"])
         a = due(("before-the-list", 1800), ("judged", 300))
         bs.judge(a, "on_x", [], t(hours=20))
         check("a post that was due before the list begins is not judged",
@@ -336,6 +341,18 @@ def main():
         seen = tiktok({"videos": vids})
         check("TikTok: judged only since the fifth oldest listed video (pinned ones may be old)",
               seen.get("due") == 2 and [m["slug"] for m in seen.get("missing") or []] == ["gone"], seen)
+        # what TikTok's page listed for Build-It English on Dec 10 2026 at 18:04:15 UTC, as seconds before that time:
+        # ten videos and the account's own id. Six posts had gone out within one minute at 06:34; the newest upload
+        # pushed one of those six off the list, and not the oldest of them
+        listed = [106, 7286, 14565, 21734, 29056, 41352, 41383, 41384, 41388, 41392, 35400000]
+        sent = {"ep134": 41314, "ep133": 41313, "ep138": 41299, "ep140": 41299.5, "ep141": 41298, "ep135": 41239,
+                "ep131": 28999, "ep132": 21647, "ep136": 14495, "ep137": 7455}
+        a = {"handle": "demo", "last_post": None, "posted_24h": 0, "waiting": 0, "next_post": None,
+             "due_recent": {slug: bs.iso(t(seconds=sec)) for slug, sec in sent.items()}}
+        bs.apply_tiktok(a, {"seen_at": bs.iso(NOW), "followers": 288,
+                            "videos": [{"id": str(i), "at": bs.iso(t(seconds=sec))} for i, sec in enumerate(listed)]})
+        check("six posts in one minute at the edge of TikTok's list raise no false alarm (the real case of Dec 10)",
+              a["on_tiktok"]["due"] == 4 and a["on_tiktok"]["missing"] == [], a["on_tiktok"])
         check("TikTok: an old reading or a short list judges nothing",
               "missing" not in tiktok({"videos": vids, "stale": True}) and "missing" not in tiktok({"videos": vids[:4]}))
     finally:

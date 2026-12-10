@@ -606,19 +606,24 @@ def apply_tiktok(a, r):
 
 
 def judge(a, field, times, start):
-    """Which posts that were due since `start` are really on the account? `times` are the upload times the platform
-    itself lists. A due post counts as there when an upload of its own appeared from 15 minutes before its time to
-    2 hours after it (Buffer adds minutes); one upload stands for one post only."""
+    """Which posts that were due are really on the account? `times` are the upload times the platform itself lists,
+    complete from `start` on. A due post counts as there when an upload of its own appeared from 15 minutes before
+    its time to 2 hours after it (Buffer adds minutes); one upload stands for one post only.
+    A post is judged only when its whole window lies inside the list, so from 15 minutes after `start`: the upload
+    of a post due right after the list begins may be just before it. (Dec 10 2026: six English Build-It TikToks went
+    out in one minute; when a newer video pushed the first of them off TikTok's short list, its post, stamped two
+    minutes later than its upload, was reported as missing although it was live.)"""
+    edge = start + dt.timedelta(minutes=15)
     due = sorted((t, slug) for slug, t in ((s, parse_time(x)) for s, x in (a.get("due_recent") or {}).items())
-                 if t and t > start)
-    free, missing = [v for v in sorted(times) if v > start - dt.timedelta(minutes=15)], []
+                 if t and t > edge)
+    free, missing = [v for v in sorted(times) if v >= start], []
     for t, slug in due:
         hit = next((v for v in free if -900 <= (v - t).total_seconds() <= 7200), None)
         if hit is None:
             missing.append({"slug": slug, "at": iso(t)})
         else:
             free.remove(hit)
-    a[field]["judged_since"] = iso(start)
+    a[field]["judged_since"] = iso(edge)
     a[field]["due"] = len(due)
     a[field]["missing"] = missing
 
