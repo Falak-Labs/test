@@ -6247,3 +6247,62 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Lessons for the next run: (1) write the scene, then run panel_check.py BEFORE the first produce: a re-produce costs 30 minutes and about 45 MB of history; (2) a produce can run
   while the next scene is built (one slug per run is allowed), but one dispatch with comma-separated slugs is simpler; (3) Pages runs get cancelled by every push of the other projects;
   push the post files only when a Pages run on the produce commit or later has ended in success.
+
+## Dec 9 2026 (evening run, 18:37 PT): 184 the photo finish camera, 185 the phone signal from space, 186 the engine valve (STYLE v4, Saudi-dialect Arabic; post Sat Dec 12 PT morning)
+
+- DATES: TODAY = Wed Dec 9 PT (the run began 18:38 PT = 02:38Z Dec 10). Thursday Dec 10 PT (172-177) and Friday Dec 11 PT (178-183) are full, and a scan of every posts/*.yml (468 at: times)
+  finds nothing on Saturday Dec 12 PT (the latest earlier post is 183's English and Arabic TikTok at 18:30 PT Fri Dec 11), so 184-186 take SATURDAY's first three slots: EN 06:00 / 08:30 / 11:00 PT
+  (14:00Z / 16:30Z / 19:00Z Dec 12), AR Instagram 00:00 / 03:00 / 06:00 PT (08:00Z / 11:00Z / 14:00Z), AR TikTok 00:30 / 03:30 / 06:30 PT (08:30Z / 11:30Z / 14:30Z; 6 h after 183's 18:30 PT TikTok).
+  Every at: turned back into PT with `TZ=America/Los_Angeles date -d`; EN gaps 150 min, AR gaps 180 min from the nearest post of the same language and channel; the owner is told at the top
+  why the builds are for Dec 12 and not "tomorrow".
+  **NEXT FREE SLOTS (the midday run of Dec 10, builds 187-189; 186's line 10 promises 187, the shop security gate): Saturday Dec 12 PT's LAST three: EN 13:30 / 16:00 / 18:30 PT (21:30Z / 00:00Z / 02:30Z),
+  AR Instagram 09:00 / 12:00 / 15:00 PT (17:00Z / 20:00Z / 23:00Z), AR TikTok 12:30 / 15:30 / 18:30 PT (20:30Z / 23:30Z / 02:30Z Dec 13; 2 h after the show's 10:30 PT TikTok, the same as 181-183 used;
+  the runs of Dec 4-8 used 09:30 / 12:30 / 15:30). Scan posts/*.yml first (a show episode, sm21, may sit there) and verify every time with `TZ=America/Los_Angeles date -d`.**
+- Step 0: state/buffer-quota.json read first (English left 2, resets Dec 10 06:32:59Z = 22:33 PT tonight; Arabic left 0, resets Dec 10 08:15:09Z = 00:15 PT; seen Dec 1): no metrics run, requeue or post run; one
+  tools.yml status at 02:46Z only re-stamped state/status.md (no Buffer request). Today's posts are therefore unknown and the owner is told first. `python3 scripts/yt_desk.py check`: "YouTube desk: nothing
+  overdue." The English Instagram + TikTok of 184-186 cannot go on Buffer yet (preview says "waits (10 posts already queued on this channel)"); every YouTube target is held (`studio: 1`) and the Arabic Instagram +
+  TikTok are held (allowance 0). The first run that can read Buffer after the reset is the midday run of Dec 10 (11:23 PT).
+- LINEUP (kit/series/LINEUP.md): 184-186 marked taken at 18:43 PT (90c898ab) and 193-195 appended with the scene commit (b2a481f3): 193 the battery percentage ("How does your phone know how much battery it has
+  left?", Saudi Year in Search "How To" list), 194 the shelf price tag ("How does a shelf price tag change by itself?", a 678K-view Short in a one-day US science chart), 195 the mirage ("Why does a hot road
+  look wet?"); nine entries stand ahead (187-195), so the midday run takes 187-189 and finds six ahead: it must append at least three. Line 10 chain: 183 -> a photo finish camera; 184 -> a phone tower in space;
+  185 -> an engine valve; 186 -> a shop security gate (187, first entry ahead; an anti-theft shop gate, not a rolling shutter).
+- Scripts (6c109f6f at 18:53 PT; check_plain and check_hook pass): EN 213 / 205 / 202 words, AR 148 / 138 / 129 words. Facts as in the LINEUP entries (claude/build-it-photo-finish-and-shop-gate-dec-8.md,
+  claude/build-it-phone-satellite-dec-8.md, claude/build-it-engine-valve-dec-8.md): 184 slices as thin as one dot laid side by side so sideways means time, a clock the starting device starts, a camera at a big
+  final in 2024 with up to 40,000 slices a second and first and second 5 thousandths of a second apart, the first torso over the line wins, tag: the dog beats the kid to the last cookie by a nose; 185 a weak
+  little phone radio, a giant antenna unfolded in orbit ("one company says nearly 2,400 square feet", our Arabic line says about 220 square meters), a satellite flying more than seven kilometers a second
+  (ambulance-siren squeeze and stretch undone by the network), the late answer fixed too, the serving satellite changes every five to ten minutes, tag: you will still hold your phone up to the sky; 186
+  two plugs (valves) on seats, a cam bump opens each, a coiled spring shuts it, a belt, chain or gears turn the cam shaft at half the crank's speed, tag: the held breath before a family photo. The English
+  photofinish script got a clearer "using slices" and "The dog won, by a nose" (c41ca0c9).
+- Voices (ElevenLabs Miles + Mansour, one voice.yml run per kit, 02:59-03:20Z): narration EN 74.61 / 69.88 / 70.25 s, AR 75.60 / 71.29 / 72.88 s. check_hook passes in both languages (hook 3.1-4.5 s, first
+  problem told by 7.6-9.4 s). Two re-records needed `force=true` (voice.yml skips an existing voice): photofinish EN lines 3 and 14, enginevalve AR. The Arabic enginevalve script failed check_hook twice (first
+  problem at 10.4 s, then still over) and was rewritten shorter each time (147 -> 139 -> 129 words; f05cdf95, 6fb534a0): write the Arabic problem line short from the start. Whisper small: photofinish EN 8 of 214 words
+  differ (number formats, "time stamp", "won" for "one"), the Arabic checks list no weak line, the other English narrations pass.
+- Scenes (kit/episodes/photofinish.py, spacesignal.py, enginevalve.py on v2_base + Room5 + Mix, shared helpers in the new kit/episodes/b9util.py: runner_side, finish_cam, photo_scene, kid_dog_cookie, phone_mast,
+  phone_front, sat_icon, doppler_waves, ambulance_icon, ground_patch, tennis_court, beam, coil_v, valve_icon, cam_rho, cam_icon, cam_low, cyl_cut, planet, sine_line, person_phone, face_puff, pulley, belt):
+  184 sets front, race, strip, fast, clock, teaser, stat, tag; 185 sets front, weak, shift, delay, pass, teaser, stat, tag; 186 sets front, chamber, cam, spring, half, teaser, stat, tag. Anchors all found in
+  both languages (video lengths EN 77.71 / 72.98 / 73.35 s, AR 78.70 / 74.39 / 75.98 s from the local checks; the gates are EN 61.0-78.5 and AR 60.5-80.0, so photofinish is the tight one).
+- Defects found by the LOCAL checks before the first produce (all fixed; this is the point of running them first): (1) 12 of the break/fix `draw_<set>` functions (spacesignal weak, shift, delay, pass, tag; enginevalve
+  cam, spring, half; photofinish race, strip, fast, clock) never called `self._end(c)`: the sweeps and the stills passed, but save_check printed UNBALANCED, the foot band was not painted, and the HUD and
+  badges were drawn inside the leftover camera and clip. Every `draw_<set>` must end with `self._end(c)`. (2) panel_check, photofinish stat: "SLICES / SEC" sat on "FIRST" and "SECOND", and "0.005 SEC" was below
+  y 1200 (clipped); the stat picture was re-laid (photo 625-795, LCD 872, label 944, plates 974-1052, bracket label 1150). (3) Beats that opened on an empty panel until a late word: spacesignal and photofinish stat
+  (2.5-3.2 s: a satellite / the finish camera now fills it until the number comes), photofinish reveal (1.2 s) and break2 (0.65 s), enginevalve reveal (0.75-1.0 s): the first picture now comes with the beat
+  (`min(T[key], s(beat) + 0.2)`). After the fixes all six panel_check runs (three kits, both languages) print "no overlapping labels, none under the caption band, none outside the panel" and no empty-panel
+  warning; sweeps clean (146-158 frames each, slowest 0.5 s), save/restore balanced, covers inside the grid crop.
+- Produce: dispatched 04:16:42Z (20:16 PT) on b2a481f3 with `only=ep184-photofinish,ep185-spacesignal,ep186-enginevalve langs=en,ar` (run 48470738838, three make jobs in parallel), finished in success
+  at 04:46:08Z (about 29 min); the produce commit 6bb4eb3e "produce: 2026-12-10T04:45Z [skip ci]" added media/ep18[456]-*-{en,ar}.mp4 and review/ep18[456]-*/ (report.json, qa_en.png, qa_ar.png, cover_en.jpg, cover_ar.jpg,
+  log_*.txt). All six reports: `ok: true`, `issues: []`, `cover: true`, 1080x1920, 30 fps, -14.0 LUFS. 184 EN 77.7 s (11.8 MB, peak -1.4 dB, mix_word_errors 9/214) / AR 78.7 s (11.4 MB, peak -2.1);
+  185 EN 73.0 s (11.1 MB, peak -1.9, 5/206) / AR 74.4 s (10.9 MB, peak -2.2); 186 EN 73.33 s (11.4 MB, peak -1.8, 4/203) / AR 75.97 s (11.7 MB, peak -2.1). The mix diffs are only number formats ("40,000", "2,400"),
+  "camshaft", "watch is only" for "watches only" and "and space" for "in space" in 185's last line (the bare narrations were heard right). All six QA sheets and the six covers were looked at: HUD chips, labels,
+  stat cards, the right-to-left mirror and the covers are in place, nothing overlaps, so no second produce was needed (the one white speck at the foot of 185's closer frame is a confetti piece).
+- Pages (rule: post files only after a "pages build and deployment" run on the produce commit or a later one ended in success): run 48474436998 on the produce commit 6bb4eb3e started 04:46:05Z (the first Pages run for that commit, 48474436965, was cancelled by the next push at once); its build job spent about 8 min in "Upload artifact" (the media
+  folder is big now) and the run ended in success at 04:56:01Z (build, deploy and report-build-status all success), so the post files were pushed after it, not before.
+- Posts: posts/ep184-photofinish.yml, ep185-spacesignal.yml, ep186-enginevalve.yml pushed at 04:56Z as a129597f (`[skip ci]`, only those three files) after the Pages success; date 2026-12-12, `hold: [en.youtube, ar.youtube, ar.instagram,
+  ar.tiktok]`, `studio: 1`; `python3 scripts/post.py --preview` prints 0 PROBLEM, the English Instagram + TikTok line "waits (10 posts already queued on this channel)" (no Buffer request; they go out on the first run that can read Buffer
+  after the reset), every other line "on hold". at: EN 184 14:00Z / 185 16:30Z / 186 19:00Z (06:00 / 08:30 / 11:00 PT Sat Dec 12); AR Instagram 08:00Z / 11:00Z / 14:00Z (00:00 / 03:00 / 06:00 PT), AR TikTok 08:30Z / 11:30Z / 14:30Z
+  (00:30 / 03:30 / 06:30 PT). "next:" lines: 184 a phone tower in space, 185 an engine valve, 186 a shop security gate (EN and AR). No posting run, no state file touched, nothing under media/sm* or posts/sm* touched.
+- Lessons for the next run: (1) run `tools/save_check.py` and `tools/panel_check.py` on each new scene as soon as its first draft renders (they catch what the sweep and the stills cannot), and fix "empty" warnings: a beat's first
+  picture must not wait for a word more than about 0.5 s into the beat; (2) `git fetch origin` (all refs) pulled multi-GB packs and hung; two killed fetches left 4.7 GB of `tmp_pack_*` garbage in .git/objects/pack (deleted,
+  nothing referenced them); `git fetch origin main` and `git pull --rebase origin main` take seconds, so always name the branch and keep the background + timeout pattern; (3) the two-core box ran three `check_all.sh`
+  chains, the stills and the panel checks for about 35 minutes: start one kit's checks at a time, stills and panel_check first; (4) a project doc read with `project_read` (the 78 KB performance log) can be
+  recovered whole from the session transcript (`toolUseResult.content` of that record in /root/.claude/projects/.../<session>.jsonl), edited on disk and uploaded with `project_write` `local_path` (the file must sit inside the
+  working directory; kit/out/ is git-ignored), instead of re-typing the whole text.
