@@ -1,0 +1,234 @@
+{
+ "slug": "ep185-spacesignal",
+ "kit": "spacesignal",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Some normal phones can text a satellite in the sky.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A phone is a weak little radio. So how does a satellite hear it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the satellite, hundreds of kilometers up, unfolds a giant antenna, a big ear in the sky.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the satellite flies more than seven kilometers every second. Like an ambulance siren, its signal gets squeezed and stretched.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the network predicts the change and undoes it before the phone hears it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the answer also comes back late, because the trip is so long.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the network fixes the timing too, and the phone thinks it talks to a tower.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the satellite is overhead for only a few minutes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the call moves to the next satellite, and the signal stays aimed at one patch of ground.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building an engine valve.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A satellite hears a normal phone with a giant antenna, and the network fixes the shift and the timing.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "One company says its antenna spans nearly twenty-four hundred square feet. The satellite serving you changes every five to ten minutes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a phone tower in space yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And yes, you will still hold your phone up to the sky.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.0,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/206",
+   "mix_lines_off": [
+    "L 4 1 diff  | But the satellite flies more than 7 kilometers every second. Like an ambulance siren, its signal gets squeezed and stretched.",
+    "L12 3 diff  | One company says its antenna spans nearly 2,400 square feet. The satellite serving you changes every 5 to 10 minutes.",
+    "L13 1 diff  | And congrats, you just built a phone tower and space yourself."
+   ],
+   "size_mb": 11.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "بعض الجوالات العادية تقدر ترسل رسالة لقمر صناعي في السما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الجوال راديو صغير وضعيف. طيب، كيف يسمعه القمر؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالقمر اللي فوق بمئات الكيلومترات يفتح هوائي ضخم، مثل أذن كبيرة في السما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس القمر يطير أكثر من سبعة كيلومترات في الثانية. وإشارته تنضغط وتتمدد، مثل صفّارة الإسعاف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالشبكة تحسب التغيير قبل، عشان تلغيه قبل لا يسمعه الجوال.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الرد كمان يوصل متأخر، لأن المسافة طويلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالشبكة تضبط التوقيت كمان، والجوال يحس إنه يكلّم برج عادي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس القمر يمرّ فوقك دقايق قليلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالمكالمة تنتقل للقمر الجاي، والإشارة تبقى موجّهة لنفس البقعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني صمام المحرّك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "القمر يسمع الجوال العادي بهوائي ضخم، والشبكة تصلّح باقي الشغل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "شركة تقول إن هوائيها حوالي مئتين وعشرين متر مربع. والقمر اللي يخدمك يتغيّر كل خمس لعشر دقايق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت برج جوال في الفضاء بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وأكيد راح تظل ترفع جوالك للسما.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.4,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.9,
+   "cover": true
+  }
+ }
+}

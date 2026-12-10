@@ -1,0 +1,234 @@
+{
+ "slug": "ep184-photofinish",
+ "kit": "photofinish",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A photo finish picture is not taken at one moment.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Runners cross the line at different moments. So how does a camera pick the winner?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the camera watches only the finish line, using slices as thin as one dot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But one slice is not a picture. It shows only the line at one moment.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the camera lays the slices side by side. Now sideways means time, and anything standing still becomes a streak.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But runners move fast. A few slices a second would miss them.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the camera takes thousands of slices every second.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a picture of time needs a clock.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the starting device starts the clock by itself, and every slice gets a time stamp.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a phone tower in space.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A photo finish camera picks the winner by filming only the line, again and again. The first torso over it wins, not the head, arms or legs.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "A camera at a big final in twenty twenty-four took up to forty thousand slices a second. First and second were five thousandths of a second apart.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a photo finish camera yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It can even tell who got to the last cookie first. The dog won, by a nose.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.7,
+   "lufs": -14.0,
+   "peak": -1.4,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "9/214",
+   "mix_lines_off": [
+    "L 3 2 diff  | So the camera watch is only the finish line, using slices as thin as one dot.",
+    "L 9 2 diff  | So the starting device starts the clock by itself, and every slice gets a timestamp.",
+    "L12 5 diff  | A camera at a big final in 2024 took up to 40,000 slices a second. First and second were five-thousandths of a second apart."
+   ],
+   "size_mb": 11.8,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "كاميرا خط النهاية ما تصوّر لحظة وحدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "العدّائين يقطعون الخط في لحظات مختلفة. طيب، كيف تعرف الكاميرا مين الفايز؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالكاميرا تراقب خط النهاية بس، بشرايح رفيعة بعرض نقطة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الشريحة الوحدة مو صورة، لأنها تبيّن الخط في لحظة وحدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالكاميرا ترصّ الشرايح جنب بعض. وكذا الجنب يعني الوقت، واللي واقف يصير خط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس العدّائين سريعين، وكم شريحة في الثانية ما تكفي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالكاميرا تصوّر آلاف الشرايح في الثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس صورة الوقت تحتاج ساعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فجهاز البداية يشغّل الساعة لحاله، وكل شريحة تاخذ ختم وقتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني برج جوال في الفضاء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "كاميرا خط النهاية تعرف الفايز لأنها تصوّر الخط بس. وأول جذع يمرّ الخط يفوز، مو الراس ولا الإيدين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "في نهائي كبير سنة ألفين وأربعة وعشرين، صوّرت كاميرا أربعين ألف شريحة في الثانية. وفرق الأول عن الثاني خمسة من ألف من الثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كاميرا خط النهاية بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وتعرف كمان مين وصل لآخر بسكوتة أول. الكلب، أكيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.7,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.4,
+   "cover": true
+  }
+ }
+}
