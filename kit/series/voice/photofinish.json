@@ -1,0 +1,1183 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 74.218,
+ "words": 212,
+ "words_per_sec": 2.86,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.216,
+   "text": "A photo finish picture is not taken at one moment.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.08
+    },
+    {
+     "w": "photo",
+     "start": 0.16,
+     "end": 0.4
+    },
+    {
+     "w": "finish",
+     "start": 0.48,
+     "end": 0.72
+    },
+    {
+     "w": "picture",
+     "start": 0.8,
+     "end": 1.2
+    },
+    {
+     "w": "is",
+     "start": 1.28,
+     "end": 1.44
+    },
+    {
+     "w": "not",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "w": "taken",
+     "start": 1.84,
+     "end": 2.16
+    },
+    {
+     "w": "at",
+     "start": 2.24,
+     "end": 2.4
+    },
+    {
+     "w": "one",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "w": "moment.",
+     "start": 2.72,
+     "end": 3.36
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.566,
+   "end": 8.188,
+   "text": "Runners cross the line at different moments. So how does a camera pick the winner?",
+   "words": [
+    {
+     "w": "Runners",
+     "start": 3.566,
+     "end": 3.93
+    },
+    {
+     "w": "cross",
+     "start": 4.01,
+     "end": 4.25
+    },
+    {
+     "w": "the",
+     "start": 4.29,
+     "end": 4.33
+    },
+    {
+     "w": "line",
+     "start": 4.41,
+     "end": 4.65
+    },
+    {
+     "w": "at",
+     "start": 4.73,
+     "end": 4.81
+    },
+    {
+     "w": "different",
+     "start": 4.89,
+     "end": 5.13
+    },
+    {
+     "w": "moments.",
+     "start": 5.29,
+     "end": 6.09
+    },
+    {
+     "w": "So",
+     "start": 6.21,
+     "end": 6.33
+    },
+    {
+     "w": "how",
+     "start": 6.65,
+     "end": 6.73
+    },
+    {
+     "w": "does",
+     "start": 6.81,
+     "end": 6.89
+    },
+    {
+     "w": "a",
+     "start": 6.97,
+     "end": 7.05
+    },
+    {
+     "w": "camera",
+     "start": 7.21,
+     "end": 7.37
+    },
+    {
+     "w": "pick",
+     "start": 7.45,
+     "end": 7.61
+    },
+    {
+     "w": "the",
+     "start": 7.65,
+     "end": 7.69
+    },
+    {
+     "w": "winner?",
+     "start": 7.77,
+     "end": 8.33
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.538,
+   "end": 13.389,
+   "text": "So the camera watches only the finish line, in slices as thin as one dot.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.538,
+     "end": 8.698
+    },
+    {
+     "w": "the",
+     "start": 8.738,
+     "end": 8.778
+    },
+    {
+     "w": "camera",
+     "start": 8.858,
+     "end": 9.178
+    },
+    {
+     "w": "watches",
+     "start": 9.218,
+     "end": 9.658
+    },
+    {
+     "w": "only",
+     "start": 9.738,
+     "end": 9.978
+    },
+    {
+     "w": "the",
+     "start": 10.018,
+     "end": 10.058
+    },
+    {
+     "w": "finish",
+     "start": 10.218,
+     "end": 10.458
+    },
+    {
+     "w": "line,",
+     "start": 10.538,
+     "end": 11.018
+    },
+    {
+     "w": "in",
+     "start": 11.098,
+     "end": 11.178
+    },
+    {
+     "w": "slices",
+     "start": 11.258,
+     "end": 11.738
+    },
+    {
+     "w": "as",
+     "start": 11.858,
+     "end": 11.978
+    },
+    {
+     "w": "thin",
+     "start": 12.058,
+     "end": 12.298
+    },
+    {
+     "w": "as",
+     "start": 12.378,
+     "end": 12.538
+    },
+    {
+     "w": "one",
+     "start": 12.698,
+     "end": 12.858
+    },
+    {
+     "w": "dot.",
+     "start": 12.938,
+     "end": 13.578
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.739,
+   "end": 18.337,
+   "text": "But one slice is not a picture. It shows only the line at one moment.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.739,
+     "end": 13.979
+    },
+    {
+     "w": "one",
+     "start": 14.139,
+     "end": 14.299
+    },
+    {
+     "w": "slice",
+     "start": 14.379,
+     "end": 14.779
+    },
+    {
+     "w": "is",
+     "start": 14.859,
+     "end": 14.939
+    },
+    {
+     "w": "not",
+     "start": 15.019,
+     "end": 15.179
+    },
+    {
+     "w": "a",
+     "start": 15.232,
+     "end": 15.286
+    },
+    {
+     "w": "picture.",
+     "start": 15.339,
+     "end": 15.819
+    },
+    {
+     "w": "It",
+     "start": 16.099,
+     "end": 16.179
+    },
+    {
+     "w": "shows",
+     "start": 16.339,
+     "end": 16.499
+    },
+    {
+     "w": "only",
+     "start": 16.579,
+     "end": 16.819
+    },
+    {
+     "w": "the",
+     "start": 16.859,
+     "end": 16.899
+    },
+    {
+     "w": "line",
+     "start": 16.979,
+     "end": 17.299
+    },
+    {
+     "w": "at",
+     "start": 17.379,
+     "end": 17.459
+    },
+    {
+     "w": "one",
+     "start": 17.619,
+     "end": 17.779
+    },
+    {
+     "w": "moment.",
+     "start": 17.859,
+     "end": 18.499
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.687,
+   "end": 26.228,
+   "text": "So the camera lays the slices side by side. Now sideways means time, and anything standing still becomes a streak.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.687,
+     "end": 18.847
+    },
+    {
+     "w": "the",
+     "start": 18.887,
+     "end": 18.927
+    },
+    {
+     "w": "camera",
+     "start": 19.007,
+     "end": 19.327
+    },
+    {
+     "w": "lays",
+     "start": 19.447,
+     "end": 19.567
+    },
+    {
+     "w": "the",
+     "start": 19.647,
+     "end": 19.687
+    },
+    {
+     "w": "slices",
+     "start": 19.727,
+     "end": 20.287
+    },
+    {
+     "w": "side",
+     "start": 20.407,
+     "end": 20.527
+    },
+    {
+     "w": "by",
+     "start": 20.607,
+     "end": 20.767
+    },
+    {
+     "w": "side.",
+     "start": 20.847,
+     "end": 21.247
+    },
+    {
+     "w": "Now",
+     "start": 21.507,
+     "end": 21.667
+    },
+    {
+     "w": "sideways",
+     "start": 21.827,
+     "end": 22.387
+    },
+    {
+     "w": "means",
+     "start": 22.467,
+     "end": 22.707
+    },
+    {
+     "w": "time,",
+     "start": 22.787,
+     "end": 23.507
+    },
+    {
+     "w": "and",
+     "start": 23.627,
+     "end": 23.747
+    },
+    {
+     "w": "anything",
+     "start": 23.827,
+     "end": 24.227
+    },
+    {
+     "w": "standing",
+     "start": 24.427,
+     "end": 24.627
+    },
+    {
+     "w": "still",
+     "start": 24.707,
+     "end": 25.107
+    },
+    {
+     "w": "becomes",
+     "start": 25.187,
+     "end": 25.507
+    },
+    {
+     "w": "a",
+     "start": 25.547,
+     "end": 25.587
+    },
+    {
+     "w": "streak.",
+     "start": 25.747,
+     "end": 26.387
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.578,
+   "end": 30.363,
+   "text": "But runners move fast. A few slices a second would miss them.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.578,
+     "end": 26.694
+    },
+    {
+     "w": "runners",
+     "start": 26.774,
+     "end": 27.094
+    },
+    {
+     "w": "move",
+     "start": 27.174,
+     "end": 27.414
+    },
+    {
+     "w": "fast.",
+     "start": 27.494,
+     "end": 28.294
+    },
+    {
+     "w": "A",
+     "start": 28.374,
+     "end": 28.454
+    },
+    {
+     "w": "few",
+     "start": 28.534,
+     "end": 28.614
+    },
+    {
+     "w": "slices",
+     "start": 28.694,
+     "end": 29.014
+    },
+    {
+     "w": "a",
+     "start": 29.094,
+     "end": 29.174
+    },
+    {
+     "w": "second",
+     "start": 29.254,
+     "end": 29.574
+    },
+    {
+     "w": "would",
+     "start": 29.654,
+     "end": 29.734
+    },
+    {
+     "w": "miss",
+     "start": 29.814,
+     "end": 29.974
+    },
+    {
+     "w": "them.",
+     "start": 30.054,
+     "end": 30.534
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.713,
+   "end": 34.095,
+   "text": "So the camera takes thousands of slices every second.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.713,
+     "end": 30.864
+    },
+    {
+     "w": "the",
+     "start": 30.904,
+     "end": 30.944
+    },
+    {
+     "w": "camera",
+     "start": 31.024,
+     "end": 31.264
+    },
+    {
+     "w": "takes",
+     "start": 31.344,
+     "end": 31.584
+    },
+    {
+     "w": "thousands",
+     "start": 31.744,
+     "end": 32.224
+    },
+    {
+     "w": "of",
+     "start": 32.304,
+     "end": 32.384
+    },
+    {
+     "w": "slices",
+     "start": 32.464,
+     "end": 32.944
+    },
+    {
+     "w": "every",
+     "start": 33.104,
+     "end": 33.424
+    },
+    {
+     "w": "second.",
+     "start": 33.584,
+     "end": 34.304
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.445,
+   "end": 36.726,
+   "text": "But a picture of time needs a clock.",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.445,
+     "end": 34.567
+    },
+    {
+     "w": "a",
+     "start": 34.607,
+     "end": 34.647
+    },
+    {
+     "w": "picture",
+     "start": 34.727,
+     "end": 35.047
+    },
+    {
+     "w": "of",
+     "start": 35.087,
+     "end": 35.127
+    },
+    {
+     "w": "time",
+     "start": 35.287,
+     "end": 35.767
+    },
+    {
+     "w": "needs",
+     "start": 35.847,
+     "end": 36.007
+    },
+    {
+     "w": "a",
+     "start": 36.087,
+     "end": 36.127
+    },
+    {
+     "w": "clock.",
+     "start": 36.167,
+     "end": 36.887
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 37.076,
+   "end": 41.936,
+   "text": "So the starting device starts the clock by itself, and every slice gets a time stamp.",
+   "words": [
+    {
+     "w": "So",
+     "start": 37.076,
+     "end": 37.299
+    },
+    {
+     "w": "the",
+     "start": 37.459,
+     "end": 37.539
+    },
+    {
+     "w": "starting",
+     "start": 37.699,
+     "end": 37.859
+    },
+    {
+     "w": "device",
+     "start": 37.939,
+     "end": 38.259
+    },
+    {
+     "w": "starts",
+     "start": 38.419,
+     "end": 38.579
+    },
+    {
+     "w": "the",
+     "start": 38.659,
+     "end": 38.699
+    },
+    {
+     "w": "clock",
+     "start": 38.739,
+     "end": 38.979
+    },
+    {
+     "w": "by",
+     "start": 39.059,
+     "end": 39.139
+    },
+    {
+     "w": "itself,",
+     "start": 39.259,
+     "end": 39.939
+    },
+    {
+     "w": "and",
+     "start": 40.059,
+     "end": 40.179
+    },
+    {
+     "w": "every",
+     "start": 40.339,
+     "end": 40.499
+    },
+    {
+     "w": "slice",
+     "start": 40.659,
+     "end": 40.979
+    },
+    {
+     "w": "gets",
+     "start": 41.059,
+     "end": 41.219
+    },
+    {
+     "w": "a",
+     "start": 41.259,
+     "end": 41.299
+    },
+    {
+     "w": "time",
+     "start": 41.419,
+     "end": 41.539
+    },
+    {
+     "w": "stamp.",
+     "start": 41.619,
+     "end": 42.179
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 42.286,
+   "end": 46.757,
+   "text": "Follow along, because next we are building a phone tower in space.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 42.286,
+     "end": 42.531
+    },
+    {
+     "w": "along,",
+     "start": 42.611,
+     "end": 43.171
+    },
+    {
+     "w": "because",
+     "start": 43.331,
+     "end": 43.491
+    },
+    {
+     "w": "next",
+     "start": 43.571,
+     "end": 43.971
+    },
+    {
+     "w": "we",
+     "start": 44.131,
+     "end": 44.211
+    },
+    {
+     "w": "are",
+     "start": 44.291,
+     "end": 44.371
+    },
+    {
+     "w": "building",
+     "start": 44.531,
+     "end": 44.691
+    },
+    {
+     "w": "a",
+     "start": 44.771,
+     "end": 44.891
+    },
+    {
+     "w": "phone",
+     "start": 45.011,
+     "end": 45.171
+    },
+    {
+     "w": "tower",
+     "start": 45.251,
+     "end": 45.651
+    },
+    {
+     "w": "in",
+     "start": 45.731,
+     "end": 45.891
+    },
+    {
+     "w": "space.",
+     "start": 46.051,
+     "end": 46.851
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 47.107,
+   "end": 56.179,
+   "text": "A photo finish camera picks the winner by filming only the line, again and again. The first torso over it wins, not the head, arms or legs.",
+   "words": [
+    {
+     "w": "A",
+     "start": 47.107,
+     "end": 47.209
+    },
+    {
+     "w": "photo",
+     "start": 47.289,
+     "end": 47.529
+    },
+    {
+     "w": "finish",
+     "start": 47.609,
+     "end": 47.849
+    },
+    {
+     "w": "camera",
+     "start": 47.929,
+     "end": 48.249
+    },
+    {
+     "w": "picks",
+     "start": 48.329,
+     "end": 48.569
+    },
+    {
+     "w": "the",
+     "start": 48.649,
+     "end": 48.689
+    },
+    {
+     "w": "winner",
+     "start": 48.729,
+     "end": 49.049
+    },
+    {
+     "w": "by",
+     "start": 49.089,
+     "end": 49.129
+    },
+    {
+     "w": "filming",
+     "start": 49.209,
+     "end": 49.689
+    },
+    {
+     "w": "only",
+     "start": 49.769,
+     "end": 50.009
+    },
+    {
+     "w": "the",
+     "start": 50.049,
+     "end": 50.089
+    },
+    {
+     "w": "line,",
+     "start": 50.169,
+     "end": 50.729
+    },
+    {
+     "w": "again",
+     "start": 51.009,
+     "end": 51.289
+    },
+    {
+     "w": "and",
+     "start": 51.369,
+     "end": 51.449
+    },
+    {
+     "w": "again.",
+     "start": 51.689,
+     "end": 52.169
+    },
+    {
+     "w": "The",
+     "start": 52.249,
+     "end": 52.329
+    },
+    {
+     "w": "first",
+     "start": 52.449,
+     "end": 52.569
+    },
+    {
+     "w": "torso",
+     "start": 52.649,
+     "end": 53.049
+    },
+    {
+     "w": "over",
+     "start": 53.169,
+     "end": 53.289
+    },
+    {
+     "w": "it",
+     "start": 53.369,
+     "end": 53.449
+    },
+    {
+     "w": "wins,",
+     "start": 53.649,
+     "end": 54.089
+    },
+    {
+     "w": "not",
+     "start": 54.169,
+     "end": 54.329
+    },
+    {
+     "w": "the",
+     "start": 54.409,
+     "end": 54.489
+    },
+    {
+     "w": "head,",
+     "start": 54.609,
+     "end": 54.969
+    },
+    {
+     "w": "arms",
+     "start": 55.169,
+     "end": 55.369
+    },
+    {
+     "w": "or",
+     "start": 55.449,
+     "end": 55.529
+    },
+    {
+     "w": "legs.",
+     "start": 55.609,
+     "end": 56.329
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.529,
+   "end": 65.366,
+   "text": "A camera at a big final in twenty twenty-four took up to forty thousand slices a second. First and second were five thousandths of a second apart.",
+   "words": [
+    {
+     "w": "A",
+     "start": 56.529,
+     "end": 56.631
+    },
+    {
+     "w": "camera",
+     "start": 56.711,
+     "end": 57.031
+    },
+    {
+     "w": "at",
+     "start": 57.111,
+     "end": 57.191
+    },
+    {
+     "w": "a",
+     "start": 57.271,
+     "end": 57.351
+    },
+    {
+     "w": "big",
+     "start": 57.471,
+     "end": 57.591
+    },
+    {
+     "w": "final",
+     "start": 57.671,
+     "end": 57.991
+    },
+    {
+     "w": "in",
+     "start": 58.071,
+     "end": 58.151
+    },
+    {
+     "w": "twenty",
+     "start": 58.271,
+     "end": 58.391
+    },
+    {
+     "w": "twenty-four",
+     "start": 58.471,
+     "end": 59.111
+    },
+    {
+     "w": "took",
+     "start": 59.191,
+     "end": 59.271
+    },
+    {
+     "w": "up",
+     "start": 59.351,
+     "end": 59.431
+    },
+    {
+     "w": "to",
+     "start": 59.551,
+     "end": 59.671
+    },
+    {
+     "w": "forty",
+     "start": 59.751,
+     "end": 60.111
+    },
+    {
+     "w": "thousand",
+     "start": 60.231,
+     "end": 60.631
+    },
+    {
+     "w": "slices",
+     "start": 60.711,
+     "end": 61.111
+    },
+    {
+     "w": "a",
+     "start": 61.191,
+     "end": 61.351
+    },
+    {
+     "w": "second.",
+     "start": 61.431,
+     "end": 62.101
+    },
+    {
+     "w": "First",
+     "start": 62.181,
+     "end": 62.421
+    },
+    {
+     "w": "and",
+     "start": 62.461,
+     "end": 62.501
+    },
+    {
+     "w": "second",
+     "start": 62.661,
+     "end": 62.981
+    },
+    {
+     "w": "were",
+     "start": 63.061,
+     "end": 63.301
+    },
+    {
+     "w": "five",
+     "start": 63.381,
+     "end": 63.541
+    },
+    {
+     "w": "thousandths",
+     "start": 63.781,
+     "end": 64.341
+    },
+    {
+     "w": "of",
+     "start": 64.421,
+     "end": 64.461
+    },
+    {
+     "w": "a",
+     "start": 64.501,
+     "end": 64.541
+    },
+    {
+     "w": "second",
+     "start": 64.581,
+     "end": 64.901
+    },
+    {
+     "w": "apart.",
+     "start": 64.981,
+     "end": 65.541
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.716,
+   "end": 69.284,
+   "text": "And congrats, you just built a photo finish camera yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.716,
+     "end": 65.876
+    },
+    {
+     "w": "congrats,",
+     "start": 65.956,
+     "end": 66.836
+    },
+    {
+     "w": "you",
+     "start": 66.916,
+     "end": 66.996
+    },
+    {
+     "w": "just",
+     "start": 67.076,
+     "end": 67.236
+    },
+    {
+     "w": "built",
+     "start": 67.356,
+     "end": 67.476
+    },
+    {
+     "w": "a",
+     "start": 67.556,
+     "end": 67.636
+    },
+    {
+     "w": "photo",
+     "start": 67.756,
+     "end": 67.876
+    },
+    {
+     "w": "finish",
+     "start": 67.956,
+     "end": 68.196
+    },
+    {
+     "w": "camera",
+     "start": 68.276,
+     "end": 68.596
+    },
+    {
+     "w": "yourself.",
+     "start": 68.716,
+     "end": 69.396
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.634,
+   "end": 74.218,
+   "text": "It can even tell who got to the last cookie first. The dog, by a nose.",
+   "words": [
+    {
+     "w": "It",
+     "start": 69.634,
+     "end": 69.737
+    },
+    {
+     "w": "can",
+     "start": 69.817,
+     "end": 69.897
+    },
+    {
+     "w": "even",
+     "start": 70.017,
+     "end": 70.137
+    },
+    {
+     "w": "tell",
+     "start": 70.217,
+     "end": 70.377
+    },
+    {
+     "w": "who",
+     "start": 70.457,
+     "end": 70.617
+    },
+    {
+     "w": "got",
+     "start": 70.737,
+     "end": 70.857
+    },
+    {
+     "w": "to",
+     "start": 70.897,
+     "end": 70.937
+    },
+    {
+     "w": "the",
+     "start": 70.977,
+     "end": 71.017
+    },
+    {
+     "w": "last",
+     "start": 71.097,
+     "end": 71.337
+    },
+    {
+     "w": "cookie",
+     "start": 71.417,
+     "end": 71.657
+    },
+    {
+     "w": "first.",
+     "start": 71.737,
+     "end": 72.217
+    },
+    {
+     "w": "The",
+     "start": 72.487,
+     "end": 72.567
+    },
+    {
+     "w": "dog,",
+     "start": 72.647,
+     "end": 73.207
+    },
+    {
+     "w": "by",
+     "start": 73.287,
+     "end": 73.447
+    },
+    {
+     "w": "a",
+     "start": 73.527,
+     "end": 73.567
+    },
+    {
+     "w": "nose.",
+     "start": 73.607,
+     "end": 74.327
+    }
+   ]
+  }
+ ]
+}
