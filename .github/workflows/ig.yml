@@ -33,4 +33,5 @@ jobs:
           if [ "${{ github.event.inputs.cmd }}" = "check" ]; then python scripts/ig.py check; else python scripts/ig.py; fi
       - name: Save state
         if: always()
-        run: bash scripts/save_state.sh "state: instagram $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+        run: |
+          bash scripts/save_state.sh "state: instagram $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
