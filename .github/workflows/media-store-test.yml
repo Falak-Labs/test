@@ -1,0 +1,32 @@
+name: Media store test
+# Posts nothing and touches no project's files. Proves the hub's media store on GitHub itself
+# (hub/storage/media_store.py): two made-up files are stored in a test release, fetched through their public links
+# without sign-in, compared byte for byte, replaced, cleaned up by the store's own rules, and the test release and
+# its tag are removed again at the end. Runs when the store tool changes on a hub/ branch, or by hand.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["hub/**"]
+    paths:
+      - "hub/storage/media_store.py"
+      - "hub/storage/media_store_selftest.py"
+      - ".github/workflows/media-store-test.yml"
+permissions:
+  contents: write
+concurrency:
+  group: media-store-test
+  cancel-in-progress: false
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4      # only the store tool (the full repo is ~6 GB)
+        with:
+          sparse-checkout: |
+            hub/storage
+          sparse-checkout-cone-mode: false
+      - name: Store, fetch, compare, clean up
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 hub/storage/media_store_selftest.py

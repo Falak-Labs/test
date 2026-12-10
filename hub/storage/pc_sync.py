@@ -31,7 +31,7 @@ import urllib.error
 import urllib.request
 
 REPO_URL = os.environ.get("VIDEOS_HUB_REPO") or "https://github.com/Falak-Labs/test.git"   # public: no sign-in
-AGENT = "videos-hub-sync/2"
+AGENT = "videos-hub-sync/3"
 LINK_LIMIT = 20 << 30          # one downloaded file is never larger than this (a sign that a link is wrong)
 
 VIDEO = {".mp4", ".mov", ".webm", ".mkv", ".m4v", ".avi"}
@@ -87,6 +87,13 @@ RELEASE_RULES = [
     ("ai-media", r"^(?P<f>.+)$", "build-it/_project/ai-media/{f}"),
     ("*", r"^(?P<f>.+)$", "_releases/{tag}/{f}"),
 ]
+# The hub's media store (hub/storage/media_store.py): releases named hub-media-<project>-<year>-<month>. A file there
+# is named after the branch and path it had in git, joined with two underscores, so it goes to the very place the
+# same file would have gone from git: "main__media__ep131-velcro-en.mp4" is media/ep131-velcro-en.mp4 of main.
+STORE_TAG = re.compile(r"^hub-media-[a-z0-9][a-z0-9-]*-\d{4}-\d{2}$")
+STORE_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+TEST_TAG = re.compile(r"^hub-media-selftest-")   # the store's own self-test: made-up files, removed within minutes
+STORE_WAITING = ".hub-part"                      # a new version that waits to take the old one's place (media_store.py)
 
 README = """Videos Hub: the home copy of everything
 
@@ -360,38 +367,57 @@ def cdn_plan(repo, cat, log):
     return wanted
 
 
+def api_pages(url):
+    """Every entry of a GitHub list, read page by page without sign-in."""
+    out = []
+    for page in range(1, 11):
+        req = urllib.request.Request(f"{url}?per_page=100&page={page}",
+                                     headers={"User-Agent": AGENT, "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            batch = json.loads(r.read().decode("utf-8"))
+        if not isinstance(batch, list):
+            raise ValueError("unexpected answer")
+        out += batch
+        if len(batch) < 100:
+            break
+    return out
+
+
 def release_plan(log):
     """Every file attached to a GitHub release of the repo (public, read without sign-in)."""
     m = re.search(r"github\.com[/:]([^/]+)/([^/]+?)(?:\.git)?/?$", REPO_URL)
     if not m:
         return {}
     api = os.environ.get("VIDEOS_HUB_API") or f"https://api.github.com/repos/{m.group(1)}/{m.group(2)}"
-    releases = []
     try:
-        for page in range(1, 11):
-            req = urllib.request.Request(f"{api}/releases?per_page=100&page={page}",
-                                         headers={"User-Agent": AGENT, "Accept": "application/vnd.github+json"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                batch = json.loads(r.read().decode("utf-8"))
-            if not isinstance(batch, list):
-                raise ValueError("unexpected answer")
-            releases += batch
-            if len(batch) < 100:
-                break
+        releases = api_pages(f"{api}/releases")
+        for rel in releases:
+            tag = str(rel.get("tag_name") or "")
+            if not tag or rel.get("draft") or TEST_TAG.match(tag):
+                continue
+            # the list of files inside a release's own record may be cut short when it is long: read it in full
+            if len(rel.get("assets") or []) >= 30 and rel.get("id"):
+                rel["assets"] = api_pages(f"{api}/releases/{rel['id']}/assets")
     except (urllib.error.URLError, OSError, ValueError) as e:
         log(f"WARNING: the list of GitHub releases could not be read ({str(e)[:120]}); no release files planned this run")
         return None
     wanted = {}
     for rel in releases:
         tag = str(rel.get("tag_name") or "")
-        if not tag or rel.get("draft"):
+        if not tag or rel.get("draft") or TEST_TAG.match(tag):
             continue
         for a in rel.get("assets") or []:
             name, url = str(a.get("name") or ""), str(a.get("browser_download_url") or "")
             if not name or not url.startswith("https://") or a.get("state") not in (None, "uploaded"):
                 continue
-            to = None
-            for tag_pat, pattern, place in RELEASE_RULES:
+            if name.endswith(STORE_WAITING):
+                continue
+            to, store = None, False
+            parts = name.split("__")
+            if STORE_TAG.match(tag) and len(parts) >= 2 and all(STORE_PART.match(x) for x in parts):
+                to = route(parts[0], "/".join(parts[1:]))     # the place the same file had when it came from git
+                store = bool(to)
+            for tag_pat, pattern, place in RELEASE_RULES if not to else []:
                 hit = fnmatch.fnmatch(tag, tag_pat) and re.match(pattern, name)
                 if hit:
                     to = safe_place(place.format(tag=tag.replace("/", "_"), **hit.groupdict()))
@@ -402,9 +428,11 @@ def release_plan(log):
                 stem, ext = os.path.splitext(to)
                 to = f"{stem}.asset-{a.get('id')}{ext}"
             digest = str(a.get("digest") or "")
-            wanted[to] = {"to": to, "id": f"release:{tag}:{a.get('id')}", "url": url,
+            # the link names this version of the file: right after a file is replaced, GitHub can still serve the
+            # old bytes for the bare link
+            wanted[to] = {"to": to, "id": f"release:{tag}:{a.get('id')}", "url": f"{url}?v={a.get('id')}",
                           "bytes": a.get("size"), "sha256": digest[7:] if digest.startswith("sha256:") else None,
-                          "branch": "release", "release": tag, "name": name}
+                          "branch": "release", "release": tag, "name": name, "store": store}
     return wanted
 
 
@@ -582,6 +610,17 @@ def save_from_link(home, e, man, log, counts, deep, tries=4):
         if not deep or sha256_of_file(dest) == rec.get("sha256"):
             counts["kept"] += 1
             return
+    if e.get("sha256") and e.get("bytes") and os.path.isfile(dest) and os.path.getsize(dest) == e["bytes"] \
+            and sha256_of_file(dest) == e["sha256"]:
+        # the same bytes are here already (saved earlier from git, or by an older run): note where GitHub keeps
+        # them now, download nothing
+        new = {"bytes": e["bytes"], "sha256": e["sha256"], "from": e["id"], "saved": (rec or {}).get("saved") or local_now(),
+               "link": link, "release": e.get("release"), "name": e.get("name"), "listed_sha256": True, "adopted": local_now()}
+        if rec and rec.get("git"):
+            new["git"] = rec["git"]
+        man.put(to, new)
+        counts["kept"] += 1
+        return
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     tmp = dest + ".part"
     try:
@@ -633,8 +672,24 @@ def copy_everything(home, repo, log, deep=False, only=None):
         counts["releases_read"] = rel is not None
         rel = rel or {}
         for to in [t for t in rel if t in wanted or t in cdn]:       # never two sources for one place
+            if rel[to].get("store") and to not in cdn:
+                del wanted[to]                            # the media store is the newer home of a file than git
+                counts["store_over_git"] = counts.get("store_over_git", 0) + 1
+                continue
             log(f"WARNING: release file {rel[to]['name']} would land on {to}, which is taken; skipped")
             del rel[to]
+        # A place the media store filled stays as the store delivered it: git may still hold an older version of
+        # that file (builds stopped committing videos), and it must not come back once the store copy is removed.
+        for to in [t for t, e in wanted.items() if t not in rel]:
+            rec = man.files.get(to) or {}
+            dest = os.path.join(home, *to.split("/"))
+            if STORE_TAG.match(str(rec.get("release") or "")) and rec.get("git") != wanted[to]["id"] \
+                    and os.path.isfile(dest) and os.path.getsize(dest) == rec.get("bytes"):
+                del wanted[to]
+                counts["store_kept"] = counts.get("store_kept", 0) + 1
+        if counts.get("store_kept"):
+            log(f"{counts['store_kept']} files stay as the media store delivered them (git holds other bytes for them)",
+                show=False)
         if only:
             wanted = {k: v for k, v in wanted.items() if k.startswith(only)}
             cdn = {k: v for k, v in cdn.items() if k.startswith(only)}

@@ -1,8 +1,23 @@
 name: Media link test
-# Posts nothing. Checks how a finished video can reach Instagram once videos no longer live in git:
-# a direct upload from the runner (no public link), or a temporary public link written in hub/storage/test-url.txt.
-# The test creates an Instagram container and never publishes it (hub/storage/ig_upload_test.py).
+# Posts nothing. Checks that Instagram can fetch a finished video from a temporary public link, now that videos are
+# to leave git: the link in hub/storage/test-url.txt is a GitHub release file, written the way the media store
+# hands links out. The test creates an Instagram container and never publishes it (hub/storage/ig_upload_test.py);
+# Instagram drops the container after 24 hours.
+# Results of Dec 10 2026: the release link was accepted in every run, on both Build-It accounts. The other way, a
+# direct upload of the file's bytes from the runner with no link at all, worked once (07:12 UTC) and has answered
+# HTTP 400 "ProcessingFailedError" since (six runs, two videos, both accounts), with a request that matches Meta's
+# documentation. Nothing in the hub relies on it, so the owner took it out of the automatic check on Dec 10 2026.
+# It can still be tried by hand: Run workflow with "direct" switched on.
 on:
+  workflow_dispatch:
+    inputs:
+      handle:
+        description: "Instagram account to test on (congratsengineer or kef.tenbeni)"
+        default: "congratsengineer"
+      direct:
+        description: "Also try a direct upload of the file's bytes from the runner (no public link)"
+        type: boolean
+        default: false
   push:
     branches: ["hub/**"]
     paths:
@@ -12,14 +27,14 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: media-link-test
+  group: media-link-test-${{ github.event_name }}
   cancel-in-progress: true
 jobs:
   test:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      HANDLE: congratsengineer
+      HANDLE: ${{ inputs.handle || 'congratsengineer' }}
       VIDEO: media/ep131-velcro-en.mp4
     steps:
       - uses: actions/checkout@v4      # only the few files the test reads (the full repo is ~6 GB)
@@ -35,14 +50,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet requests
-      - name: Direct upload from the runner (no public link, never published)
+      - name: Instagram fetches the public link of hub/storage/test-url.txt (never published)
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          IG_BUSINESS_ID: "4319185338171002"
+        run: |
+          url="$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')"
+          case "$url" in https://*) ;; *) echo "hub/storage/test-url.txt holds no https link"; exit 1;; esac
+          python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO" --url "$url"
+      - name: Direct upload from the runner, only when asked for by hand (never published)
+        if: (success() || failure()) && github.event_name == 'workflow_dispatch' && inputs.direct
         env:
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
           IG_BUSINESS_ID: "4319185338171002"
         run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO"
-      - name: Temporary public link, if one is written in hub/storage/test-url.txt (never published)
-        if: always() && hashFiles('hub/storage/test-url.txt') != ''
-        env:
-          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
-          IG_BUSINESS_ID: "4319185338171002"
-        run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO" --url "$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')"
