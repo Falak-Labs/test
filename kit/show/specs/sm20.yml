@@ -15,7 +15,7 @@ levels:
   - kit: stiletto
     music: desert
     color: "#FF7A7A"
-    shot: 1.0                         # the red heel standing on the wooden floor (to be checked in both languages)
+    shot: 5.0                         # the elephant on the see-saw (EN 4.4-6.7 s, AR 4.9-7.0 s: one shot fits both); the card backdrop is the heel on its floor
     still: 1.0
     en: {world: "THE FLOOR", boss: "THE ELEPHANT", sub: "A TINY HEEL  ·  A HARD PRESS", unlocked: "THE STILETTO HEEL",
          stamp: "TINY HEEL", chips: [["15x", "AN ELEPHANT'S FOOT"], ["40x", "THE AIR AROUND US"], ["1950s", "THIN WAS IN"]]}
@@ -24,7 +24,7 @@ levels:
   - kit: cottoncandy
     music: oasis
     color: "#FF9AD5"
-    shot: 0.8                         # the big pink cone beside the tooth (to be checked in both languages)
+    shot: 1.4                         # the big pink cone beside the tooth (the tooth is full size from 1 s in EN and from 2 s in AR)
     still: 1.0
     en: {world: "THE FAIR", boss: "THE CRYSTALS", sub: "HARD SUGAR  ·  SOFT THREADS", unlocked: "COTTON CANDY",
          stamp: "SPUN SUGAR", chips: [["3,400", "SPINS A MINUTE"], ["68,655", "BOXES SOLD IN 1904"], ["1949", "THE SPRING BASE"]]}
@@ -33,7 +33,7 @@ levels:
   - kit: soapbubble
     music: arctic
     color: "#6FE3FF"
-    shot: 0.8                         # the big bubble with its swirling colors (to be checked in both languages)
+    shot: 1.5                         # the big bubble with its swirling colors (the same in both languages)
     still: 1.0
     en: {world: "THE BUBBLE", boss: "THE THIN SKIN", sub: "CLEAR SOAP  ·  ALL THE COLORS", unlocked: "A SOAP BUBBLE",
          stamp: "SWIRLING COLORS", chips: [["3", "LAYERS IN THE SKIN"], ["2", "BOUNCES OF LIGHT"], ["1", "STICKY LIQUID ADDED"]]}
@@ -42,7 +42,7 @@ levels:
   - kit: aerogel
     music: ondol
     color: "#A9B8FF"
-    shot: 3.0                         # the block with the magnifier on its net of empty space (to be checked in both languages)
+    shot: 2.5                         # the block with the magnifier on its net of empty space (EN 2.0-4.6 s, AR 2.0-3.9 s)
     still: 1.0
     en: {world: "THE LAB", boss: "THE CRUSH", sub: "A GEL  ·  ALMOST ALL SPACE", unlocked: "AEROGEL",
          stamp: "FROZEN SMOKE", chips: [["99.8%", "AIR"], ["1,000x", "LIGHTER THAN GLASS"], ["10,000+", "GRAINS BROUGHT HOME"]]}
