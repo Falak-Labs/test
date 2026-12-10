@@ -1,4 +1,5 @@
 name: Instagram direct
+# Posts Build-It reels to @congratsengineer and @kef.tenbeni (scripts/ig.py).
 on:
   schedule:
     - cron: "11,41 * * * *"     # every 30 min; ig.py posts at most one reel per account per ig.gap_minutes
