@@ -138,6 +138,70 @@ def preview():
     print(f"{n} post(s) waiting; posting is {'ON' if CFG.get('enabled') else 'OFF'}")
 
 
+GRAPH = "https://graph.facebook.com/v23.0"
+
+
+def ig_post(lang, ep, d, text, at, st, tgt):
+    """Instagram reel straight through Meta's API (owner's rule from 9 Dec 2026). The system-user token only exists as the
+    Actions secret IG_SYSTEM_TOKEN: it is sent in a header and never printed, logged or saved. Publishes at the planned
+    time (the API has no schedule), so nothing happens before `at`. A container that is not FINISHED yet is kept in the
+    post's state and finished by the next run."""
+    import time
+    import requests
+    tok = os.environ.get("IG_SYSTEM_TOKEN", "").strip()
+    uid = CFG["accounts"][lang].get("ig_user_id")
+    if not tok or not uid:
+        return log(f"{ep['slug']} {tgt}: no IG_SYSTEM_TOKEN / ig_user_id here: waits")
+    if NOW < at:
+        return None
+    hdr = {"Authorization": "Bearer " + tok}
+    done = st["targets"].get(tgt, {})
+    clean = lambda m: str(m).replace(tok, "***")[:300]
+
+    def call(method, path, **kw):
+        r = requests.request(method, GRAPH + path, headers=hdr, timeout=60, **kw)
+        try:
+            j = r.json()
+        except ValueError:
+            j = {}
+        if r.status_code >= 400 or "error" in j:
+            raise RuntimeError(clean((j.get("error") or {}).get("message") or f"HTTP {r.status_code}"))
+        return j
+    try:
+        cid = done.get("container")
+        if not cid:
+            body = {"media_type": "REELS", "video_url": video_url(d["video"]), "caption": text,
+                    "thumb_offset": str(int(ep.get("cover_ms", 0))), "share_to_feed": "true"}
+            cid = call("POST", f"/{uid}/media", data=body)["id"]
+            st["targets"][tgt] = {"container": cid, "service": "instagram", "via": "meta-api", "planned": at.isoformat(),
+                                  "created": NOW.isoformat(timespec="seconds"), "tries": done.get("tries", 0)}
+            log(f"{ep['slug']} {tgt}: Instagram container made")
+        status = ""
+        for i in range(6):
+            status = call("GET", f"/{cid}", params={"fields": "status_code,status"}).get("status_code", "")
+            if status in ("FINISHED", "ERROR", "EXPIRED"):
+                break
+            if i < 5:
+                time.sleep(60)
+        if status != "FINISHED":
+            if status in ("ERROR", "EXPIRED"):
+                raise RuntimeError("container " + status)
+            return log(f"{ep['slug']} {tgt}: Instagram still processing ({status}); the next run finishes it")
+        mid = call("POST", f"/{uid}/media_publish", data={"creation_id": cid})["id"]
+        try:
+            link = call("GET", f"/{mid}", params={"fields": "permalink"}).get("permalink", "")
+        except RuntimeError:
+            link = ""
+        st["targets"][tgt] = {"id": mid, "service": "instagram", "via": "meta-api", "link": link, "planned": at.isoformat(),
+                              "created": NOW.isoformat(timespec="seconds"), "status": "published"}
+        log(f"{ep['slug']} {tgt}: PUBLISHED on Instagram {link or mid}")
+    except (RuntimeError, requests.RequestException) as e:
+        st["targets"][tgt] = {"error": clean(e), "tries": done.get("tries", 0) + 1, "at": NOW.isoformat(timespec="seconds"),
+                              "service": "instagram", "via": "meta-api"}
+        log(f"{ep['slug']} {tgt}: Instagram FAILED: {clean(e)}")
+    return True
+
+
 def send():
     if not CFG.get("enabled"):
         return log("posting is switched off in yallah/config.json: nothing sent")
@@ -149,6 +213,14 @@ def send():
     accounts, touched = {}, {}
     for ep, lang, platform, tgt, at, st in items():
         slug, d, ac = ep["slug"], ep[lang], CFG["accounts"][lang]
+        if platform == "instagram" and CFG.get("instagram_api"):
+            text = caption(d, platform)
+            bad = problems(platform, d.get("title", ""), text)
+            if bad:
+                log(f"{slug} {tgt}: not posted, fix yallah/queue/{slug}.json: " + "; ".join(bad))
+            elif ig_post(lang, ep, d, text, at, st, tgt):
+                touched[slug] = st
+            continue
         if lang not in accounts:
             key = os.environ.get(ac["secret"], "").strip()
             if not key:

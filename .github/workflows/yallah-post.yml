@@ -52,6 +52,7 @@ jobs:
         env:
           BUFFER_KEY_MA: ${{ secrets.BUFFER_KEY_MA || secrets.MAROC }}
           BUFFER_KEY_PA: ${{ secrets.BUFFER_KEY_PA || secrets.PAL }}
+          IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}
         run: |
           pip install --quiet requests pyyaml
           python yallah/post_due.py

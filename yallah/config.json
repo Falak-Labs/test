@@ -50,8 +50,8 @@
      "studio"
     ],
     "instagram": [
-     "buffer",
-     "browser"
+     "meta-api",
+     "buffer"
     ],
     "tiktok": [
      "buffer",
@@ -61,7 +61,8 @@
    "youtube_handle": "YallahSayMa",
    "buffer_limits": {
     "youtube": 0
-   }
+   },
+   "ig_user_id": "17841429946052297"
   },
   "pa": {
    "secret": "BUFFER_KEY_PA",
@@ -97,8 +98,8 @@
      "studio"
     ],
     "instagram": [
-     "buffer",
-     "browser"
+     "meta-api",
+     "buffer"
     ],
     "tiktok": [
      "buffer",
@@ -108,7 +109,8 @@
    "buffer_limits": {
     "youtube": 0
    },
-   "youtube_handle": "YallahSay-Pa"
+   "youtube_handle": "YallahSay-Pa",
+   "ig_user_id": "17841468522473274"
   }
  },
  "youtube": {
@@ -116,5 +118,6 @@
   "madeForKids": false
  },
  "raw_base": "https://raw.githubusercontent.com/Falak-Labs/test/yallah-media",
- "lead_note": "Posts are handed to Buffer up to a day ahead with their exact time (Buffer holds them), because GitHub's 10-minute timer only fires a few times a day on this repo (Nov 23 2026)."
+ "lead_note": "Posts are handed to Buffer up to a day ahead with their exact time (Buffer holds them), because GitHub's 10-minute timer only fires a few times a day on this repo (Nov 23 2026).",
+ "instagram_api": true
 }
