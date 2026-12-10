@@ -6312,3 +6312,58 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Every unposted Build-It TikTok (131-186) got a fixed `tiktok:` time under its language's `at:`: EN every 2 h from 10:00Z Dec 10 (131, 132, 136, 137, 139, 142, then 143-186; last 186 at 12:00Z Dec 14), AR every 3 h from 09:30Z Dec 10 (131-186; last 186 at 06:30Z Dec 17; 3 h because of the spam flags). `ar.tiktok` was taken off every hold. The four EN TikToks that failed at TikTok on Dec 10 06:35Z (136, 137, 139, 142) had their state records reset so they are re-created.
 - post.yml now also runs every 4 h (cron) so Buffer's 10-post queue refills as slots go out.
 - RULE for new builds (187+): give each new file's TikTok time AFTER the last scheduled one of its language (EN 2 h after the latest en tiktok at:, AR 3 h after the latest ar tiktok at:), never a past time (a past time posts at once and caused the 06:35Z burst of 10).
+
+## Dec 10 2026 (show run, 13:19 PT): Survival Mode 20 "You vs Almost Nothing" (sm20) for Fri Dec 11; the tenth show episode made only of STYLE v4 builds
+- TODAY Thu Dec 10 PT, TOMORROW Fri Dec 11 PT. Started 13:19 PT; hand-off done at about 14:12 PT (main e37ceafa for the shorts, posts and texts; `show` branch replaced by handoff.py).
+- Step 0. Tools status run 48650996696 (success 21:29Z) refreshed state/*.json: sm02 and sm06 to sm10 targets sent; sm11 to sm19 state files hold no targets (on hold, never queued); sm03 and sm04 `ar.tiktok` are
+  still "error" (TikTok "potential spam", Nov 24 and 25; known, NOT requeued: TikTok refused them twice and they would only land in the spaced Arabic TikTok queue). `yt_desk.py check`: "nothing overdue"; the ledger
+  lists all four sm19 videos (Arabic full + short 01:26Z Dec 10 = 17:26 PT Dec 9, English full + short 02:07Z = 18:07 PT). BUT posts/sm19.yml (today's episode) and sm11 to sm18 still have all six targets on hold:
+  their TikTok and Instagram shorts were never released (first for the upload, then for Buffer's wall). Said so at the top of the owner's message; not repaired.
+- Setup: pip packages installed (skia-python, soundfile, uharfbuzz, sherpa-onnx, pyloudnorm); Whisper small unpacked again in /home/claude/tts/asr (curl from the GitHub release worked); ffmpeg present; 2 CPUs.
+- Pick: stiletto (168), cottoncandy (161), soapbubble (156), aerogel (159): four STYLE v4 builds with their media in media/, Miles in English and Mansour in Arabic, one calm voice through each cut. Idea: FOUR THINGS THAT ARE
+  ALMOST NOTHING, "No weight. No bubbles. No smoke." (بدون وزن. بدون فقاعات. بدون دخان.). Order = the floor, the fair, the bubble, the lab. Worlds THE FLOOR / THE FAIR / THE BUBBLE / THE LAB (الأرضية / المعرض / الفقاعة /
+  المختبر); bosses THE ELEPHANT / THE CRYSTALS / THE THIN SKIN / THE CRUSH (الفيل / الحبات الصلبة / الشفاف / الانكماش); cold-open stamps TINY HEEL / SPUN SUGAR / SWIRLING COLORS / FROZEN SMOKE (كعب صغير / خيوط سكر /
+  كل الألوان / دخان متجمد); joke row `ELEPHANTS HARMED 0` (كم فيل تأذّى؟); line 8 "Four levels, and no elephant was harmed. Not even by a stiletto." The ribbon carries the bubbles icon and the crossed-out icons are the existing
+  scale, bubbles and scent lines (they read as smoke): NO NEW ICON was drawn. Chips only from the builds' own scripts (15x an elephant's foot, 40x the air, 1950s; 3,400 a minute, 68,655 boxes, 1949; 3 layers, 2 bounces,
+  1 sticky liquid; 99.8% air, 1,000x lighter than glass, 10,000+ grains). Rule for "free": 156, 159 and 161 posted Dec 7 to 9 and 168 on Dec 9, all before the show goes public (Fri Dec 11 09:00 PT); builds 178 to 186 post
+  Dec 11 or later and were left out; 121, 123 and 124 have no media (see the stock below).
+- Spec lessons: (1) the first cold-open shots were weak (a lone heel for the stiletto at 1.0 s, mid-drawing frames elsewhere): set from contact sheets of BOTH languages, one time fits both for every level: the elephant on
+  the see-saw at 5.0 s (on screen 4.4 to 6.7 s in English, 4.9 to 7.0 s in Arabic; the level card's backdrop `still` stays 1.0), cotton candy 1.4, bubble 1.5, aerogel block with its magnifier 2.5; `prep thumb` was run
+  again after the change (cache deleted first) and the windows and both thumbnails were looked at. (2) `stills()` samples only the FIRST and THIRD "No" icon of the cold open (frames 0, T0+14, third "no" + 0.4 s), so the
+  bubbles icon never shows on the sheet: look at a 2 fps strip of the finished short's first 9 s (done, both languages: scale, bubbles, smoke, then the figure, then the four flashes). (3) The four Arabic boss cards were
+  looked at full size from the finished Arabic full cut (frames at the card + 75 frames: 500, 2554, 4513, 6592): all four clear their sub lines.
+- Lines (STYLE v4 + the Nov 30 Arabic rule): EN 755 characters / 146 words, AR 596 characters / 102 words; check_plain OK first time. Voice run 48652981067 (commit 0bcf0008, 21:40Z, about 6 minutes), no `model` input,
+  langs en,ar. Whisper small: EN word differences 3/146 (only "one/two/three" heard as digits); AR weak lines none (0% to 5%; line 8 heard "ونفيل" for "ولا فيل", 2%, accepted). No retakes. Cost 1,351 voice
+  characters. ElevenLabs: 416,384 of 613,234 used (67.9%) at about 13:30 PT before the job, 419,609 (68.4%) at about 14:10 PT after it (the period resets Dec 22 at 11:15 PT; about 6,600 characters in the 24 hours to
+  Dec 10 14:10 PT, the show's 1,351 among them, so the pace is far slower than the week before; 193,625 left).
+- Cuts (QA), built from 13:43 to 14:00 PT with the four overlapping on 2 CPUs (frames of the full cuts 582 s EN and 609 s AR, shorts 254 s and 263 s): English full 5:15.2 (-14.0 LUFS, true peak -2.0 dBFS; 86.2 MB from the
+  mux, 79.9 MB after the copy re-encode at crf 22; chapters 0:00 0:12 1:22 2:29 3:38 4:54), short 1:33.0 (-14.0, -2.1; 24.8 MB, 24.9 MB at crf 21); Arabic full 5:12.0 (-14.0, -1.9; 81.4 MB, 75.0 MB at crf 22; chapters
+  0:00 0:14 1:22 2:27 3:37 4:50), short 1:34.0 (-14.0, -2.3; 24.0 MB, 24.1 MB). Re-measured on the four final files with ffmpeg ebur128: -14.0 LUFS each; each file decodes end to end without an error (ffmpeg -f null);
+  durations of video and audio match. Looked at: the four stills sheets, then frames pulled from the FINAL files: contact sheets every 8 s from both full cuts, every 3 s from both shorts (level 1 and the outro), both
+  cold opens at 2 fps, strips every 0.5 s around the dark "scene reset" moments in both languages (a normal scene change of the builds, not a defect), the four Arabic boss cards at full size, the thumbnails of both
+  languages (after the shots were set). Words readable, nothing cut off, Arabic right to left, the right boss on each level, the YouTube card and the subscribe pill on both shorts, "ELEPHANTS HARMED 0" on the results
+  card. No blemish found. "Broken pipe / Error muxing a packet" at the end of the Arabic full video step is harmless (same as sm19).
+- Fact check before the hand-off: every number and fact in the chips, the YouTube texts and the posts texts was found in the four builds' own scripts (stiletto 3 to 6, 8, 11; cottoncandy 3, 4, 7, 11; soapbubble 2, 3, 11,
+  12; aerogel 3, 8, 9, 11; the Arabic lines say the same, e.g. "ثلاثة آلاف وأربعمية مرة في الدقيقة", "قرابة سبعين ألف علبة", "تسعة وتسعين فاصلة ثمانية بالمية هوا").
+- Hand-off: media/sm20-en.mp4 + media/sm20-ar.mp4, posts/sm20.yml with ALL six targets on hold (English at 20:15Z = Fri 12:15 PT, Arabic at 18:30Z = Fri 10:30 PT, both converted back to PT with `date`-style checks),
+  kit/show/youtube/sm20.yml (date 2026-12-11), on main with [skip ci] (no posting run, no Buffer request); `scripts/post.py` caption checks on all six targets: no PROBLEM. handoff.py printed the four videos: Arabic full 09:00 PT,
+  English full 10:00, Arabic short 10:30, English short 12:15 on Fri Dec 11 ("fatal: expected 'acknowledgments', received 'packfile'" / "push negotiation failed; proceeding anyway", then pushed, with GitHub's size warning
+  for the two full cuts). sheet.json, sm20.json, both full cuts, both thumbnails and both shorts on main answer 200 with the exact sizes (79,864,322 / 74,974,690 / 152,040 / 150,433 / 24,935,075 / 24,082,362 bytes:
+  English full, Arabic full, English thumbnail, Arabic thumbnail, English short, Arabic short).
+- **FINDING, for the main chat and the owner: the show's Instagram shorts have NO posting route since Instagram went direct (Dec 9).** `scripts/ig.py` reads only `posts/ep*.yml` (pending(), line 93) and `state/ep*.json`
+  (line 81); `scripts/post.py` skips Instagram while `ig.direct` is true (line 323, config.yml line 36). So releasing a posts/sm*.yml sends its TikTok post to Buffer and its Instagram post nowhere. sm11 to sm20 are all on hold,
+  so nothing is lost yet. Fix before releasing: teach `ig.py` about `sm*.yml` (a fixed `at:` per language, `date`, `hold`, media path), or post the Instagram shorts by hand from media/sm<N>-en.mp4 and -ar.mp4. posts/sm20.yml's
+  header comment says so. Not changed by this run (outside the show's job).
+- Buffer: state/buffer-quota.json (20:26Z Dec 10 = 12:26 PT): English 2,930 requests left, Arabic 2,944, next reset about Jan 9. So the TikTok shorts of sm11 to sm20 can go to Buffer once the main chat releases them; Buffer keeps
+  at most ten posts queued per channel and the Dec 10 08:45Z catch-up (builds 131 to 186, spaced 2 h EN / 3 h AR) fills those slots first.
+- Stock after sm20 (stock.py): the Mansour group lists 42 builds, 41 without hagiasophia. **stock.py does not check media**; the builder's `fetch` needs media/<slug>-<lang>.mp4 or a deleted copy in git history. With media in
+  media/ (free at the next run, Fri Dec 11 13:17 PT): fanswitch (139), freezerburn (154), studfinder (157), rustspray (160), webcam (163), autofocus (164), greenwave (166), sonar (167), rangehood (169), ups (170),
+  tuningfork (171), swampcooler (172), carbattery (173), doorcloser (174), fluorescent (175), container (176), powerline (177): 17 builds, all posted by Dec 10. The twelve older ones (taipei, petronas, chairlift, resurfacer,
+  eastgate, bahrainwtc, harbourbridge, formularossa, sodacan, towercrane, akashi, floatglass: builds 68, 72, 107 to 110, 112 to 117) have no video in media/ any more (git history not tried); offside (121), popcorn (123) and
+  blackbox (124) have none in media/ or in this clone's history (the old "36 free" counts included them). Builds 178 to 186 are not posted yet (178 to 180 post Fri Dec 11). Themes the leftovers allow: a home set
+  (fanswitch, rangehood, freezerburn, rustspray), a noise/signal set (sonar, tuningfork, webcam, autofocus), a power set (ups, carbattery, powerline), a building set (studfinder, greenwave, swampcooler, doorcloser,
+  fluorescent, container).
+- Lessons for the next run: (1) `git pull --rebase` with no arguments hung twice on this huge repo (it fetches every ref): name the branch, `timeout 150 git pull --rebase origin main` takes about 1 s. The working copy
+  started on a detached HEAD: `git checkout -B main <sha>` and `git update-ref refs/remotes/origin/main <sha>` fixed that. (2) Dispatch tools.yml and voice.yml with `gh api -X POST .../dispatches -f ref=main -f
+  "inputs[k]=v"` and poll with `gh api .../runs/<id> --jq .status`; jq with a `;` fails, keep expressions simple. (3) Start the four builds together: the shorts finish in about 5 minutes while the full cuts take 10; the
+  full cuts' stills sheets exist before their video step, so they can be read while the render runs.
