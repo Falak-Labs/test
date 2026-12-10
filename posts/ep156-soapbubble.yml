@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-07T19:00:00Z"    # 11:00 PT Mon Dec 7, after 155 (155's line 10 promises it)
+  at:
+    default: "2026-12-07T19:00:00Z"    # 11:00 PT Mon Dec 7, after 155 (155's line 10 promises it)
+    tiktok: "2026-12-12T00:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Is a Soap Bubble Round and Rainbow-Colored? 🫧"
   text: |
     A soap bubble's skin is so thin that it swirls with colors. 🫧
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-07T14:00:00Z"    # Instagram 06:00 PT Mon Dec 7 = 17:00 Riyadh, 3 h after 155's (on hold, see above)
-    tiktok: "2026-12-07T14:30:00Z"     # 06:30 PT: 3 h after 155's Arabic TikTok (03:30 PT) (on hold, see above)
+    tiktok: "2026-12-13T12:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش فقاعة الصابون مدوّرة وملوّنة؟ 🫧"
   text: |
     غشاء فقاعة الصابون رفيع جدًا وتلمع فيه كل الألوان! 🫧

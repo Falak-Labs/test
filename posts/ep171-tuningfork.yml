@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-10T02:30:00Z"    # 18:30 PT Wed Dec 9, after 170 (16:00 PT; 170's line 10 promises this one)
+  at:
+    default: "2026-12-10T02:30:00Z"    # 18:30 PT Wed Dec 9, after 170 (16:00 PT; 170's line 10 promises this one)
+    tiktok: "2026-12-13T06:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Is a Tuning Fork Shaped Like a U? 🎵"
   text: |
     A tuning fork is almost silent until its stem touches a table. 🎵
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-09T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Thu Dec 10, 3 h after 170's (12:00 PT Wed Dec 9) (on hold, see above)
-    tiktok: "2026-12-09T23:30:00Z"     # 15:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-15T09:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش الشوكة الرنانة شكلها حرف يو؟ 🎵"
   text: |
     صوت الشوكة الرنانة ضعيف جدًا لحد ما تلمس طاولة! 🎵

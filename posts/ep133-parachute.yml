@@ -8,7 +8,7 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
   at: "2026-12-03T21:30:00Z"    # 13:30 PT Thu Dec 3, after 132 (132's line 10 promises it)
@@ -26,7 +26,7 @@ en:
 ar:
   at:
     default: "2026-12-03T17:00:00Z"    # Instagram 09:00 PT Thu Dec 3 = 20:00 Riyadh, after 132 (06:00 PT; on hold, see above)
-    tiktok: "2026-12-03T20:30:00Z"     # 12:30 PT: 6 h after 132's Arabic TikTok (06:30 PT; on hold, see above)
+    tiktok: "2026-12-10T15:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش الباراشوت فيه فتحة فوق؟ 🪂"
   text: |
     الباراشوت فيه فتحة فوق، وهي مقصودة! 🪂

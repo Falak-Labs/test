@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-07T00:00:00Z"    # 16:00 PT Sun Dec 6, after 151 (151's line 10 promises it)
+  at:
+    default: "2026-12-07T00:00:00Z"    # 16:00 PT Sun Dec 6, after 151 (151's line 10 promises it)
+    tiktok: "2026-12-11T16:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does the Tab on Your Rear-View Mirror Dim Headlights? 🪞"
   text: |
     A rear-view mirror makes a bright picture and a dim picture of the road. 🪞
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-06T20:00:00Z"    # Instagram 12:00 PT Sun Dec 6 = 23:00 Riyadh, 3 h after 151's (on hold, see above)
-    tiktok: "2026-12-06T20:30:00Z"     # 12:30 PT: 3 h after 151's Arabic TikTok (09:30 PT) (on hold, see above)
+    tiktok: "2026-12-13T00:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "وش الزر الصغير تحت مراية السيارة؟ 🪞"
   text: |
     مراية السيارة الوسط تعرض الطريق بصورة قوية وصورة ضعيفة! 🪞

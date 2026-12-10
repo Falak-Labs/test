@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-10T16:30:00Z"    # 08:30 PT Thu Dec 10, after 172 (06:00 PT; 172's line 10 promises this one)
+  at:
+    default: "2026-12-10T16:30:00Z"    # 08:30 PT Thu Dec 10, after 172 (06:00 PT; 172's line 10 promises this one)
+    tiktok: "2026-12-13T10:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Box of Lead Start Your Car? 🔋"
   text: |
     Your car starts because of a box of lead and acid. 🔋
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-10T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Thu Dec 10, 3 h after 172's (00:00 PT Thu Dec 10) (on hold, see above)
-    tiktok: "2026-12-10T11:30:00Z"     # 03:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-15T15:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يشغّل صندوق رصاص سيارتك؟ 🔋"
   text: |
     سيارتك تشتغل بسبب صندوق فيه رصاص وحمض! 🔋

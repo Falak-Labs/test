@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-06T19:00:00Z"    # 11:00 PT Sun Dec 6, after 149 (149's line 10 promises it)
+  at:
+    default: "2026-12-06T19:00:00Z"    # 11:00 PT Sun Dec 6, after 149 (149's line 10 promises it)
+    tiktok: "2026-12-11T12:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does Shampoo Get the Oil Out of Your Hair? 🧴"
   text: |
     Rinse oily hair with plain water for an hour and the oil stays. 🧴
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-06T14:00:00Z"    # Instagram 06:00 PT Sun Dec 6 = 17:00 Riyadh, 3 h after 149's (on hold, see above)
-    tiktok: "2026-12-06T14:30:00Z"     # 06:30 PT: 3 h after 149's Arabic TikTok (03:30 PT) (on hold, see above)
+    tiktok: "2026-12-12T18:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يطلع الشامبو الدهن من شعرك؟ 🧴"
   text: |
     اشطف شعرك الدهني بموية عادية ساعة كاملة ويبقى الدهن فيه! 🧴

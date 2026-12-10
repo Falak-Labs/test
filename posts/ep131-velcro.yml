@@ -6,10 +6,12 @@ video:
 # Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
 # Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-03T16:30:00Z"    # 08:30 PT Thu Dec 3, after 130 (130's line 10 promises it)
+  at:
+    default: "2026-12-03T16:30:00Z"    # 08:30 PT Thu Dec 3, after 130 (130's line 10 promises it)
+    tiktok: "2026-12-10T10:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does Velcro Hold So Tight Yet Open So Easily? 🐕"
   text: |
     Velcro was copied from a seed that stuck to a dog. 🐕
@@ -24,7 +26,7 @@ en:
 ar:
   at:
     default: "2026-12-03T11:00:00Z"    # Instagram 03:00 PT Thu Dec 3 = 14:00 Riyadh, after 130 (00:00 PT; on hold, see above)
-    tiktok: "2026-12-03T11:30:00Z"     # 03:30 PT: 3 h after 130's Arabic TikTok (00:30 PT; on hold, see above)
+    tiktok: "2026-12-10T09:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يمسك الفيلكرو قوي وينفتح بسهولة؟ 🐕"
   text: |
     نسخوا فكرة الفيلكرو من بذرة علقت بكلب! 🐕

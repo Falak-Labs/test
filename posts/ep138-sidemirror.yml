@@ -8,7 +8,7 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
   at: "2026-12-04T19:00:00Z"    # 11:00 PT Fri Dec 4, after 137 (137's line 10 promises it)
@@ -26,7 +26,7 @@ en:
 ar:
   at:
     default: "2026-12-04T14:00:00Z"    # Instagram 06:00 PT Fri Dec 4 = 17:00 Riyadh, after 137 (03:00 PT; on hold, see above)
-    tiktok: "2026-12-04T14:30:00Z"     # 06:30 PT: 3 h after 137's Arabic TikTok (03:30 PT; on hold, see above)
+    tiktok: "2026-12-11T06:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش مراية الراكب تصغّر الشارع؟ 🚗"
   text: |
     مراية الراكب في سيارتك تصغّر الشارع عن قصد! 🚗

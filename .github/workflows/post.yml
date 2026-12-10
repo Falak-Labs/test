@@ -4,6 +4,8 @@ on:
     branches: [main]
     paths: ["posts/**", "media/**", "config.yml", "scripts/post.py"]
   workflow_dispatch:
+  schedule:
+    - cron: "23 */4 * * *"   # Dec 10: refill Buffer's 10-post TikTok queue as the catch-up slots go out
 permissions:
   contents: write
 concurrency:

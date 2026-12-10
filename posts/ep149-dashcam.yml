@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-06T16:30:00Z"    # 08:30 PT Sun Dec 6, after 148 (148's line 10 promises it)
+  at:
+    default: "2026-12-06T16:30:00Z"    # 08:30 PT Sun Dec 6, after 148 (148's line 10 promises it)
+    tiktok: "2026-12-11T10:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Dash Cam Never Run Out of Space? 🚗"
   text: |
     A dash cam records your whole drive and never runs out of space. 🚗
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-06T11:00:00Z"    # Instagram 03:00 PT Sun Dec 6 = 14:00 Riyadh, 3 h after 148's (on hold, see above)
-    tiktok: "2026-12-06T11:30:00Z"     # 03:30 PT: 3 h after 148's Arabic TikTok (00:30 PT) (on hold, see above)
+    tiktok: "2026-12-12T15:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف تسجل كاميرا السيارة وما تخلص مساحتها؟ 🚗"
   text: |
     كاميرا السيارة تسجل كل رحلتك وما تخلص مساحتها! 🚗

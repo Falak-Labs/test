@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-06T14:00:00Z"    # 06:00 PT Sun Dec 6, after 147 (147's line 10 promises it; Saturday's six slots are full)
+  at:
+    default: "2026-12-06T14:00:00Z"    # 06:00 PT Sun Dec 6, after 147 (147's line 10 promises it; Saturday's six slots are full)
+    tiktok: "2026-12-11T08:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does Sticky Tape Make X-Rays When You Peel It? 🩻"
   text: |
     Peel a roll of sticky tape in a vacuum and it flashes X-rays. 🩻
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-06T08:00:00Z"    # Instagram 00:00 PT Sun Dec 6 = 11:00 Riyadh, after 147's (15:00 PT Sat; on hold, see above)
-    tiktok: "2026-12-06T08:30:00Z"     # 00:30 PT: 9.5 h after 147's Arabic TikTok (18:30 PT Sat) (on hold, see above)
+    tiktok: "2026-12-12T12:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يطلع الشريط اللاصق أشعة إكس؟ 🩻"
   text: |
     الشريط اللاصق يطلع أشعة إكس لما تقشره في مكان ما فيه هوا! 🩻

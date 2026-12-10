@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-08T19:00:00Z"    # 11:00 PT Tue Dec 8, after 161 (08:30 PT; 161's line 10 promises this one)
+  at:
+    default: "2026-12-08T19:00:00Z"    # 11:00 PT Tue Dec 8, after 161 (08:30 PT; 161's line 10 promises this one)
+    tiktok: "2026-12-12T12:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does Your Email Know What Is Spam? 📧"
   text: |
     Your email can spot junk mail it has never seen before. 📧
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-08T14:00:00Z"    # Instagram 06:00 PT Tue Dec 8 = 17:00 Riyadh, 3 h after 161's (on hold, see above)
-    tiktok: "2026-12-08T14:30:00Z"     # 06:30 PT: 3 h after 161's Arabic TikTok (03:30 PT) (on hold, see above)
+    tiktok: "2026-12-14T06:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يعرف إيميلك الرسالة المزعجة؟ 📧"
   text: |
     إيميلك يعرف رسالة مزعجة ما شافها من قبل! 📧

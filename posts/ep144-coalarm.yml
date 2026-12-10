@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-05T19:00:00Z"    # 11:00 PT Sat Dec 5, after 143 (143's line 10 promises it)
+  at:
+    default: "2026-12-05T19:00:00Z"    # 11:00 PT Sat Dec 5, after 143 (143's line 10 promises it)
+    tiktok: "2026-12-11T00:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does an Alarm Find a Gas You Can't Smell? 🔔"
   text: |
     You cannot see or smell or taste carbon monoxide. 👃
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-05T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Sat Dec 5, 3 h after 143's (on hold, see above)
-    tiktok: "2026-12-05T14:30:00Z"     # 06:30 PT: 30 min after the Instagram post (on hold, see above)
+    tiktok: "2026-12-12T00:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يكشف الجهاز غاز ما تشمه ولا تشوفه؟ 🔔"
   text: |
     أول أكسيد الكربون ما له لون ولا ريحة ولا طعم! 👃

@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-10T14:00:00Z"    # 06:00 PT Thu Dec 10, after 171 (18:30 PT Wed Dec 9; 171's line 10 promises this one)
+  at:
+    default: "2026-12-10T14:00:00Z"    # 06:00 PT Thu Dec 10, after 171 (18:30 PT Wed Dec 9; 171's line 10 promises this one)
+    tiktok: "2026-12-13T08:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does a Wet Pad Make Air Colder? ❄️"
   text: |
     Hot air blown through a wet pad comes out colder. ❄️
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-10T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Thu Dec 10, 9 h after 171's (15:00 PT Wed Dec 9) (on hold, see above)
-    tiktok: "2026-12-10T08:30:00Z"     # 00:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-15T12:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف تبرّد الموية غرفة كاملة؟ ❄️"
   text: |
     الهوا الحار يمرّ على قطعة مبلولة ويطلع أبرد! ❄️

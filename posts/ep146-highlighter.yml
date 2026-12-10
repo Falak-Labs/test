@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-06T00:00:00Z"    # 16:00 PT Sat Dec 5, after 145 (145's line 10 promises it)
+  at:
+    default: "2026-12-06T00:00:00Z"    # 16:00 PT Sat Dec 5, after 145 (145's line 10 promises it)
+    tiktok: "2026-12-11T04:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Highlighter Glow With No Battery? 🖍️"
   text: |
     A highlighter has no battery, yet its yellow ink seems to glow. 🖍️
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-05T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Sat Dec 5, after 145 (09:00 PT; on hold, see above)
-    tiktok: "2026-12-05T23:30:00Z"     # 15:30 PT: 3 h after 145's Arabic TikTok (12:30 PT) (on hold, see above)
+    tiktok: "2026-12-12T06:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش القلم الفسفوري يلمع؟ 🖍️"
   text: |
     القلم الفسفوري ما فيه بطارية ومع كذا حبره يلمع! 🖍️

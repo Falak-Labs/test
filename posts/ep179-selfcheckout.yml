@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-11T16:30:00Z"    # 08:30 PT Fri Dec 11, after 178 (06:00 PT; 178's line 10 promises this one)
+  at:
+    default: "2026-12-11T16:30:00Z"    # 08:30 PT Fri Dec 11, after 178 (06:00 PT; 178's line 10 promises this one)
+    tiktok: "2026-12-13T22:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does the Self-Checkout Say Something Is Wrong in the Bagging Area? 🛒"
   text: |
     A self-checkout machine cannot see what you put in the bag. 🛒
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-11T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Fri Dec 11, 3 h after 178's (00:00 PT Fri Dec 11) (on hold, see above)
-    tiktok: "2026-12-11T11:30:00Z"     # 03:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-16T09:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش الكاشير الذاتي يقول فيه شي غلط في الأكياس؟ 🛒"
   text: |
     مكينة الكاشير الذاتي ما تقدر تشوف وش حطّيت في الكيس! 🛒

@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-04T14:00:00Z"    # 06:00 PT Fri Dec 4, after 135 (135's line 10 promises it)
+  at:
+    default: "2026-12-04T14:00:00Z"    # 06:00 PT Fri Dec 4, after 135 (135's line 10 promises it)
+    tiktok: "2026-12-10T14:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Don't Striped Toothpaste Colors Mix? 🪥"
   text: |
     Nothing inside a striped toothpaste tube keeps the colors apart. 🪥
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-04T08:00:00Z"    # Instagram 00:00 PT Fri Dec 4 = 11:00 Riyadh, after 135 (15:00 PT Thu; on hold, see above)
-    tiktok: "2026-12-04T08:30:00Z"     # 00:30 PT: 6 h after 135's Arabic TikTok (18:30 PT Thu; on hold, see above)
+    tiktok: "2026-12-11T00:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش ألوان معجون الأسنان ما تختلط؟ 🪥"
   text: |
     ما فيه شي داخل أنبوب معجون الخطوط يفصل بين الألوان! 🪥

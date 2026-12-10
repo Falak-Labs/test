@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-08T02:30:00Z"    # 18:30 PT Mon Dec 7, after 158 (16:00 PT; 158's line 10 promises this one)
+  at:
+    default: "2026-12-08T02:30:00Z"    # 18:30 PT Mon Dec 7, after 158 (16:00 PT; 158's line 10 promises this one)
+    tiktok: "2026-12-12T06:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "What Is Aerogel, the Frozen Smoke That Is 99.8% Air? 🌫️"
   text: |
     Frozen smoke is a real solid that is almost all empty space. 🌫️
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-07T23:00:00Z"    # Instagram 15:00 PT Mon Dec 7 = 02:00 Riyadh Tue, 3 h after 158's (on hold, see above)
-    tiktok: "2026-12-07T23:30:00Z"     # 15:30 PT: 3 h after 158's Arabic TikTok (12:30 PT) (on hold, see above)
+    tiktok: "2026-12-13T21:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "إيش هو الإيروجل، الدخان المتجمد؟ 🌫️"
   text: |
     الدخان المتجمد جسم صلب أغلبه فراغ! 🌫️

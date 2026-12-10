@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-09T00:00:00Z"    # 16:00 PT Tue Dec 8, after 163 (13:30 PT; 163's line 10 promises this one)
+  at:
+    default: "2026-12-09T00:00:00Z"    # 16:00 PT Tue Dec 8, after 163 (13:30 PT; 163's line 10 promises this one)
+    tiktok: "2026-12-12T16:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Camera Autofocus? 🐱"
   text: |
     Your camera has no idea how far away your cat is. 🐱
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-08T20:00:00Z"    # Instagram 12:00 PT Tue Dec 8 = 23:00 Riyadh, 3 h after 163's (on hold, see above)
-    tiktok: "2026-12-08T20:30:00Z"     # 12:30 PT: 3 h after 163's Arabic TikTok (09:30 PT) (on hold, see above)
+    tiktok: "2026-12-14T12:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف تركّز الكاميرا تلقائيًا؟ 📸"
   text: |
     كاميرتك ما تعرف كم تبعد عنها قطتك! 🐱

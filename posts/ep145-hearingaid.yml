@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-05T21:30:00Z"    # 13:30 PT Sat Dec 5, after 144 (144's line 10 promises it)
+  at:
+    default: "2026-12-05T21:30:00Z"    # 13:30 PT Sat Dec 5, after 144 (144's line 10 promises it)
+    tiktok: "2026-12-11T02:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does a Hearing Aid Whistle? 🦻"
   text: |
     A hearing aid whistles for the same reason a wedding microphone squeals. 🎤
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-05T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Sat Dec 5, after 144's (06:00 PT; on hold, see above)
-    tiktok: "2026-12-05T20:30:00Z"     # 12:30 PT: 6 h after 144's Arabic TikTok (06:30 PT) (on hold, see above)
+    tiktok: "2026-12-12T03:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش جهاز السمع يصفّر؟ 🦻"
   text: |
     جهاز السمع يصفّر لنفس السبب اللي يخلّي مايك العرس يصفّر! 🎤

@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-10T00:00:00Z"    # 16:00 PT Wed Dec 9, after 169 (13:30 PT; 169's line 10 promises this one)
+  at:
+    default: "2026-12-10T00:00:00Z"    # 16:00 PT Wed Dec 9, after 169 (13:30 PT; 169's line 10 promises this one)
+    tiktok: "2026-12-13T04:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Computer Survive a Blackout? 🔋"
   text: |
     One computer does not even blink when the power dies. 🔋
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-09T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Wed Dec 9, 3 h after 169's (09:00 PT Wed Dec 9) (on hold, see above)
-    tiktok: "2026-12-09T20:30:00Z"     # 12:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-15T06:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يظل الكمبيوتر شغّال لما تنقطع الكهرباء؟ 🔋"
   text: |
     فيه كمبيوتر ما يحس بشي لما تنقطع الكهرباء! 🔋

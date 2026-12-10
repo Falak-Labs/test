@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-12T14:00:00Z"    # 06:00 PT Sat Dec 12, after 183 (18:30 PT Fri Dec 11; 183's line 10 promises this one)
+  at:
+    default: "2026-12-12T14:00:00Z"    # 06:00 PT Sat Dec 12, after 183 (18:30 PT Fri Dec 11; 183's line 10 promises this one)
+    tiktok: "2026-12-14T08:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Camera Pick the Winner of a Close Race? 🏁"
   text: |
     A photo finish picture is not taken at one moment. 🏁
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-12T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Sat Dec 12, 9 h after 183's (15:00 PT Fri Dec 11) (on hold, see above)
-    tiktok: "2026-12-12T08:30:00Z"     # 00:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-17T00:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف تعرف الكاميرا مين فاز في سباق قريب؟ 🏁"
   text: |
     كاميرا خط النهاية ما تصوّر لحظة وحدة. 🏁

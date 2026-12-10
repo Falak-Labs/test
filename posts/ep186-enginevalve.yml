@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-12T19:00:00Z"    # 11:00 PT Sat Dec 12, after 185 (08:30 PT; 185's line 10 promises this one)
+  at:
+    default: "2026-12-12T19:00:00Z"    # 11:00 PT Sat Dec 12, after 185 (08:30 PT; 185's line 10 promises this one)
+    tiktok: "2026-12-14T12:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does an Engine Breathe? ⚙️"
   text: |
     An engine breathes through two little plugs that open on cue. ⚙️
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-12T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Sat Dec 12, 3 h after 185's (03:00 PT Sat Dec 12) (on hold, see above)
-    tiktok: "2026-12-12T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-17T06:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف يتنفّس المحرّك؟ ⚙️"
   text: |
     المحرّك يتنفّس من سدادتين تفتح وتسكر. ⚙️

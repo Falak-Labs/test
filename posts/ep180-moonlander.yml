@@ -10,10 +10,12 @@ video:
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
 # The captions say "this week in 1972" because the last Apollo landing was on Dec 11, 1972; the slot is Fri Dec 11 PT.
 # If the post goes up after Sun Dec 13, change that to "in December 1972" (the video itself says month and year only).
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-11T19:00:00Z"    # 11:00 PT Fri Dec 11, after 179 (08:30 PT; 179's line 10 promises this one)
+  at:
+    default: "2026-12-11T19:00:00Z"    # 11:00 PT Fri Dec 11, after 179 (08:30 PT; 179's line 10 promises this one)
+    tiktok: "2026-12-14T00:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Rocket Land on the Moon? 🌕"
   text: |
     A falling box on the Moon has nothing to slow it down. 🌕
@@ -28,7 +30,7 @@ en:
 ar:
   at:
     default: "2026-12-11T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Fri Dec 11, 3 h after 179's (03:00 PT Fri Dec 11) (on hold, see above)
-    tiktok: "2026-12-11T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-16T12:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف ينزل صاروخ على القمر؟ 🌕"
   text: |
     الصندوق اللي يسقط على القمر ما فيه شي يبطّئه! 🌕

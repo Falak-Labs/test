@@ -6306,3 +6306,9 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   chains, the stills and the panel checks for about 35 minutes: start one kit's checks at a time, stills and panel_check first; (4) a project doc read with `project_read` (the 78 KB performance log) can be
   recovered whole from the session transcript (`toolUseResult.content` of that record in /root/.claude/projects/.../<session>.jsonl), edited on disk and uploaded with `project_write` `local_path` (the file must sit inside the
   working directory; kit/out/ is git-ignored), instead of re-typing the whole text.
+
+## Dec 10 08:45Z: TikTok catch-up after Buffer's reset (Instagram is direct now)
+- Instagram no longer goes through Buffer (config `ig.direct`, scripts/ig.py, workflow ig.yml: one reel per account every 2 h, oldest first). Buffer only posts TikTok.
+- Every unposted Build-It TikTok (131-186) got a fixed `tiktok:` time under its language's `at:`: EN every 2 h from 10:00Z Dec 10 (131, 132, 136, 137, 139, 142, then 143-186; last 186 at 12:00Z Dec 14), AR every 3 h from 09:30Z Dec 10 (131-186; last 186 at 06:30Z Dec 17; 3 h because of the spam flags). `ar.tiktok` was taken off every hold. The four EN TikToks that failed at TikTok on Dec 10 06:35Z (136, 137, 139, 142) had their state records reset so they are re-created.
+- post.yml now also runs every 4 h (cron) so Buffer's 10-post queue refills as slots go out.
+- RULE for new builds (187+): give each new file's TikTok time AFTER the last scheduled one of its language (EN 2 h after the latest en tiktok at:, AR 3 h after the latest ar tiktok at:), never a past time (a past time posts at once and caused the 06:35Z burst of 10).

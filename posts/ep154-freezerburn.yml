@@ -9,10 +9,12 @@ video:
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
 # Sunday Dec 6 PT is full (148-153), so the midday run of Dec 5 takes the first three slots of Monday Dec 7 PT.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-07T14:00:00Z"    # 06:00 PT Mon Dec 7, after 153 (153's line 10 promises it; Sunday's six slots are full)
+  at:
+    default: "2026-12-07T14:00:00Z"    # 06:00 PT Mon Dec 7, after 153 (153's line 10 promises it; Sunday's six slots are full)
+    tiktok: "2026-12-11T20:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does Frozen Food Grow Dry Grey Patches? 🥩"
   text: |
     A frozen steak can lose its ice without ever melting. 🥩
@@ -27,7 +29,7 @@ en:
 ar:
   at:
     default: "2026-12-07T08:00:00Z"    # Instagram 00:00 PT Mon Dec 7 = 11:00 Riyadh, after 153's (15:00 PT Sun; on hold, see above)
-    tiktok: "2026-12-07T08:30:00Z"     # 00:30 PT: 9 h after 153's Arabic TikTok (15:30 PT Sun) (on hold, see above)
+    tiktok: "2026-12-13T06:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش الأكل المجمد يطلع عليه بقع ناشفة رمادية؟ 🥩"
   text: |
     ثلج اللحمة المجمدة يختفي شوي شوي بدون ما يذوب! 🥩

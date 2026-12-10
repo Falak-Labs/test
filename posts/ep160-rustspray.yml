@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-08T14:00:00Z"    # 06:00 PT Tue Dec 8, first slot of Tuesday (Monday is full with 154-159)
+  at:
+    default: "2026-12-08T14:00:00Z"    # 06:00 PT Tue Dec 8, first slot of Tuesday (Monday is full with 154-159)
+    tiktok: "2026-12-12T08:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does a Spray Push Water Off Metal? 💦"
   text: |
     The spray in your garage was first made to protect a rocket. 🚀
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-08T08:00:00Z"    # Instagram 00:00 PT Tue Dec 8 = 11:00 Riyadh, first slot of Tuesday (on hold, see above)
-    tiktok: "2026-12-08T08:30:00Z"     # 00:30 PT (on hold, see above)
+    tiktok: "2026-12-14T00:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش بخاخ يطرد الموية عن المعدن؟ 💦"
   text: |
     بخاخ الكراج انصنع أول شي عشان يحمي صاروخ! 🚀

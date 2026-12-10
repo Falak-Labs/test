@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-09T19:00:00Z"    # 11:00 PT Wed Dec 9, after 167 (08:30 PT; 167's line 10 promises this one)
+  at:
+    default: "2026-12-09T19:00:00Z"    # 11:00 PT Wed Dec 9, after 167 (08:30 PT; 167's line 10 promises this one)
+    tiktok: "2026-12-13T00:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does a Stiletto Dent the Floor? 👠"
   text: |
     A stiletto heel can press harder than an elephant's foot. 👠
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-09T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Wed Dec 9, 3 h after 167's (03:00 PT Wed Dec 9) (on hold, see above)
-    tiktok: "2026-12-09T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-15T00:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش الكعب الرفيع يخرّب الأرضية؟ 👠"
   text: |
     الكعب الرفيع يضغط على الأرض أكثر من رجل الفيل! 👠

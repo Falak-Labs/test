@@ -9,10 +9,12 @@ video:
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
 # Fri Dec 4 is full (136-141), so 142-144 take the first slots of Sat Dec 5 (Pacific time).
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-05T14:00:00Z"    # 06:00 PT Sat Dec 5, after 141 (141's line 10 promises it)
+  at:
+    default: "2026-12-05T14:00:00Z"    # 06:00 PT Sat Dec 5, after 141 (141's line 10 promises it)
+    tiktok: "2026-12-10T20:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Was the First Stethoscope Just a Roll of Paper? 🩺"
   text: |
     The first stethoscope was a roll of paper. 📜
@@ -27,7 +29,7 @@ en:
 ar:
   at:
     default: "2026-12-05T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Sat Dec 5, after 141's Arabic TikTok (18:30 PT; on hold, see above)
-    tiktok: "2026-12-05T08:30:00Z"     # 00:30 PT: 30 min after the Instagram post (on hold, see above)
+    tiktok: "2026-12-11T18:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش أول سماعة دكتور كانت ورق ملفوف؟ 🩺"
   text: |
     أول سماعة دكتور كانت ورق ملفوف! 📜

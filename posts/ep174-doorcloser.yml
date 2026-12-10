@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-10T19:00:00Z"    # 11:00 PT Thu Dec 10, after 173 (08:30 PT; 173's line 10 promises this one)
+  at:
+    default: "2026-12-10T19:00:00Z"    # 11:00 PT Thu Dec 10, after 173 (08:30 PT; 173's line 10 promises this one)
+    tiktok: "2026-12-13T12:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does a Door With a Closer Never Slam? 🚪"
   text: |
     A door can shut itself and never slam. 🚪
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-10T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Thu Dec 10, 3 h after 173's (03:00 PT Thu Dec 10) (on hold, see above)
-    tiktok: "2026-12-10T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+    tiktok: "2026-12-15T18:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش الباب اللي فيه ذراع ما يخبط أبدًا؟ 🚪"
   text: |
     الباب يقفل نفسه وما يخبط أبدًا! 🚪

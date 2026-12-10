@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-05T16:30:00Z"    # 08:30 PT Sat Dec 5, after 142 (142's line 10 promises it)
+  at:
+    default: "2026-12-05T16:30:00Z"    # 08:30 PT Sat Dec 5, after 142 (142's line 10 promises it)
+    tiktok: "2026-12-10T22:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "Why Does a Baby Scan Need Gel? 👶"
   text: |
     A baby scan began as a way to find cracks in steel. 🔍
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-05T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Sat Dec 5, 3 h after 142's (on hold, see above)
-    tiktok: "2026-12-05T11:30:00Z"     # 03:30 PT: 30 min after the Instagram post (on hold, see above)
+    tiktok: "2026-12-11T21:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "ليش السونار يحتاج جل؟ 👶"
   text: |
     السونار بدأ كجهاز يكشف الشقوق داخل الحديد! 🔍

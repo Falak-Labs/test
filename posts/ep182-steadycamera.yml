@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-12T00:00:00Z"    # 16:00 PT Fri Dec 11, after 181 (13:30 PT; 181's line 10 promises this one)
+  at:
+    default: "2026-12-12T00:00:00Z"    # 16:00 PT Fri Dec 11, after 181 (13:30 PT; 181's line 10 promises this one)
+    tiktok: "2026-12-14T04:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Does a Phone Camera Hold Still When Your Hand Shakes? 📸"
   text: |
     A shake too small to feel can ruin a photo. 📸
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-11T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Fri Dec 11, 3 h after 181's (09:00 PT Fri Dec 11) (on hold, see above)
-    tiktok: "2026-12-11T23:30:00Z"     # 15:30 PT: 3 h after 181's Arabic TikTok (on hold, see above)
+    tiktok: "2026-12-16T18:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف تثبّت كاميرا الجوال والإيد تهتز؟ 📸"
   text: |
     اهتزاز صغير ما تحس فيه يقدر يخرّب الصورة! 📸

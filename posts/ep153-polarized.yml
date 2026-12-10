@@ -8,10 +8,12 @@ video:
 # Release them (take them off hold, times ahead) once the Arabic account has requests again.
 # English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
 # with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
-  at: "2026-12-07T02:30:00Z"    # 18:30 PT Sun Dec 6, after 152 (152's line 10 promises it)
+  at:
+    default: "2026-12-07T02:30:00Z"    # 18:30 PT Sun Dec 6, after 152 (152's line 10 promises it)
+    tiktok: "2026-12-11T18:00:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "How Do Polarized Sunglasses Cut Glare? 🕶️"
   text: |
     The right sunglasses can cut a lake's glare and show the stones below. 🕶️
@@ -26,7 +28,7 @@ en:
 ar:
   at:
     default: "2026-12-06T23:00:00Z"    # Instagram 15:00 PT Sun Dec 6 = 02:00 Riyadh Dec 7, 3 h after 152's (on hold, see above)
-    tiktok: "2026-12-06T23:30:00Z"     # 15:30 PT: 3 h after 152's Arabic TikTok (12:30 PT) (on hold, see above)
+    tiktok: "2026-12-13T03:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
   title: "كيف تخفف النظارة المستقطبة لمعة الموية؟ 🕶️"
   text: |
     نظارة الشمس الصح تخفف لمعة الموية وتبين الحجارة تحتها! 🕶️
