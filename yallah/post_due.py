@@ -383,10 +383,10 @@ def channels():
                     err = post.get("errorMessage") or post.get("error") or ""
                     log(f"{name}: {post.get('status')}"
                         + (f", sent {post.get('sentAt')}" if post.get("sentAt") else f", due {post.get('dueAt')}")
-                        + (f", {link}" if link else "") + (f", ERROR {str(err)[:240]}" if err else ""))
+                        + (f", {link}" if link else "") + (f", ERROR {str(err)[:800]}" if err else ""))
                     slug, tgt = name.split(" ")
                     st = load_state(slug)                    # keep the outcome with the post: where it went out, or why it did not
-                    st["targets"][tgt].update({k: v for k, v in (("status", post.get("status")), ("sentAt", post.get("sentAt")), ("link", link), ("error", str(err)[:300])) if v})
+                    st["targets"][tgt].update({k: v for k, v in (("status", post.get("status")), ("sentAt", post.get("sentAt")), ("link", link), ("error", str(err)[:800])) if v})
                     save_state(slug, st)
                     if post.get("status") == "error" or err:
                         OTHER.append((slug, tgt, "Buffer could not publish it: " + str(err)[:160]))
