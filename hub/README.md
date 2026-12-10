@@ -54,16 +54,32 @@ one JSON:
 
 - per project: series, daily output, scheduled tasks, last runs (`runs.jsonl`), workflow health;
 - per account (18 today): last post with link, next post, posts and failures in 24 h, the last error;
+- a platform that is posted oldest first from a backlog (Build-It's Instagram: `scripts/ig.py`, one reel per account
+  every `ig.gap_minutes`) is counted by its poster's own rules, read from the project's `config.yml` through the
+  `backlog:` entry of its `project.yml`: holds do not apply, a time in the past means due now, and the next post is
+  one gap after the last one. Before Dec 10 the hub counted only posts with a time still ahead and showed 14 and 0
+  waiting while 53 and 53 were in the backlog. `hub/build_status_selftest.py` checks these rules on a made-up project
+  (workflow "Hub numbers test");
 - YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
   (no sign-in; watch hours still need the one-time OAuth per channel);
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
   page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
   so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
-  When TikTok does not answer, the last good reading is shown and marked as old;
+  The page lists about ten videos, so only the time since the fifth oldest of them is judged, and not the first
+  15 minutes of it: when several videos go out in the same minute, the one that leaves the list first is not always
+  the oldest (on Dec 10 2026 that showed a live video as missing). When TikTok does not answer, the last good
+  reading is shown and marked as old;
+- Instagram, all 6 accounts: followers, the day's publishing quota and the newest posts with their views, from
+  Meta's API (read only, with `IG_ACCOUNTS`). The account's own list is the same proof as TikTok's page: a reel that
+  was due in the last 72 hours and is not on the account within 2 hours of its time is reported as missing,
+  whether Buffer or the hub's own poster was to send it. Only the time the list really covers is judged;
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
-- warnings: a failed post with its reasons, a post missing on TikTok, an account silent for 36 h, nothing queued, a
-  failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over its line.
+- warnings: a failed post with its reasons (a refused post that its project has already given a new time still
+  counts for the time it was due, and the warning says that it was moved), a post missing on TikTok or Instagram, an
+  account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
+  not run; an error once a whole turn was missed), a failed workflow (a run that is still going replaces an older
+  failure), a stopped clock, a budget over its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.

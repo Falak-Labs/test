@@ -1,0 +1,33 @@
+name: Hub numbers test
+# Checks the dashboard's counting rules (hub/build_status.py) on a made-up project in a temporary folder
+# (hub/build_status_selftest.py). It reads no real project, needs no secret and no network, and posts nothing.
+# Runs when the numbers builder or its test changes on a hub/ branch, or by hand.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["hub/**"]
+    paths:
+      - "hub/build_status.py"
+      - "hub/build_status_selftest.py"
+      - ".github/workflows/hub-numbers-test.yml"
+permissions:
+  contents: read
+concurrency:
+  group: hub-numbers-test-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4      # only the hub's own files (the full repo is ~6 GB)
+        with:
+          sparse-checkout: |
+            hub
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pyyaml
+      - name: Counting rules on a made-up project
+        run: python3 hub/build_status_selftest.py

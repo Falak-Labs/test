@@ -1,0 +1,366 @@
+#!/usr/bin/env python3
+"""Checks the dashboard's counting rules (hub/build_status.py) on a made-up project in a temporary folder.
+
+It reads no real project, needs no network and no secret, and posts nothing. Run by the workflow "Hub numbers test".
+
+What it proves: a platform that is posted oldest first from a backlog (Build-It's Instagram, scripts/ig.py) is counted
+by its poster's own rules, and the other platforms are counted as before.
+  - a hold does not apply, a time in the past means "due now", an episode below first_episode is left out
+  - a post that is out, or Buffer's (it has an id there, even a failed one), is left out; a failed try of the
+    poster itself is still in the backlog
+  - a video that is not in the repository is left out; one that is in the commit but not on disk counts
+    (the hub job's checkout is sparse)
+  - the next post is one gap after the last one; a late backlog raises a warning, a missed turn an error
+  - with the poster switched off (ig.direct false) the platform is counted like any other
+  - a saved Buffer error (a cut-off dict in text form) shows as its message, not as a data dump, and it is dated
+    by the time the post was to go out
+  - a post that is on the account already (the platform's own list of uploads) is not shown as the next post
+  - a refused post that its project gave a new time (Build-It's requeue leaves previous_error behind) stays a
+    failure of the time it was due, and waits again at its new time
+  - a post that was due and is not on the account (TikTok's public page, Instagram's media list) is reported as
+    missing, and only for the time the platform's list really covers: not in the first 15 minutes of the list
+"""
+import datetime as dt
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+import yaml
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import build_status as bs  # noqa: E402
+
+NOW = bs.NOW
+checks = []
+# how yallah/post_due.py and scripts/post.py save a Buffer error: a Python dict as text, cut off in the middle
+REFUSED = ("{'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your "
+           "content and try again.', 'rawError': 'Failed to create media container for tiktok: Tiktok updat")
+
+
+def check(name, ok, note=""):
+    checks.append((name, bool(ok)))
+    print(f"{'ok  ' if ok else 'FAIL'} {name}{': ' + str(note) if note != '' else ''}", flush=True)
+
+
+def ago(**kw):
+    return (NOW - dt.timedelta(**kw)).isoformat(timespec="seconds")
+
+
+def ahead(**kw):
+    return (NOW + dt.timedelta(**kw)).isoformat(timespec="seconds")
+
+
+def day(days_back):
+    return (NOW - dt.timedelta(days=days_back)).date().isoformat()
+
+
+def write(root, path, data):
+    full = os.path.join(root, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as fh:
+        if path.endswith(".json"):
+            json.dump(data, fh)
+        elif isinstance(data, str):
+            fh.write(data)
+        else:
+            yaml.safe_dump(data, fh, allow_unicode=True, sort_keys=False)
+
+
+def post(root, slug, number, state=None, **fields):
+    """One post file, its two videos, and (if given) its state file."""
+    ep = {"episode": number, "video": {"en": f"media/{slug}-en.mp4", "ar": f"media/{slug}-ar.mp4"}}
+    ep.update(fields)
+    write(root, f"posts/{slug}.yml", ep)
+    for lang in ("en", "ar"):
+        if lang in ep:
+            write(root, f"media/{slug}-{lang}.mp4", "video")
+    if state:
+        write(root, f"state/{slug}.json", {"targets": state})
+
+
+def git(root, *args):
+    subprocess.run(["git", "-c", "user.name=selftest", "-c", "user.email=selftest@example.invalid",
+                    "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null", *args],
+                   cwd=root, check=True, capture_output=True)
+
+
+def fixture(root, last_sent_minutes_ago=30, direct=True):
+    """A made-up project: one sent reel, and one post for every rule named at the top of this file."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    write(root, "config.yml", {"ig": {"direct": direct, "gap_minutes": 120, "first_episode": 3}})
+    write(root, "projects/demo/project.yml", {
+        "name": "demo", "title": "Demo", "langs": {"en": {}, "ar": {}},
+        "accounts": [{"lang": "en", "platform": "instagram", "handle": "demo.en"},
+                     {"lang": "ar", "platform": "instagram", "handle": "demo.ar"},
+                     {"lang": "en", "platform": "tiktok", "handle": "demo.en"},
+                     {"lang": "ar", "platform": "tiktok", "handle": "demo.ar"}],
+        "sources": {"queue": {"format": "posts-yml", "glob": "posts/*.yml"},
+                    "state": [{"format": "targets-json", "glob": "state/ep*.json"}],
+                    "backlog": {"platform": "instagram", "glob": "posts/ep*.yml", "settings": "config.yml",
+                                "key": "ig", "via": "ig-direct"}}})
+    post(root, "ep01-old", 1, date=day(9), en={})                                  # below first_episode
+    post(root, "ep03-sent", 3, date=day(1), en={}, state={"en.instagram": {
+        "via": "ig-direct", "status": "sent", "sentAt": ago(minutes=last_sent_minutes_ago), "link": "https://x/1"}})
+    post(root, "ep04-held", 4, date=day(1), hold=["instagram"], en={}, ar={})      # the hold does not apply
+    post(root, "ep05-later", 5, date=day(0), en={"at": ahead(hours=5)})            # its time is still ahead
+    post(root, "ep06-buffer", 6, date=day(2), en={}, state={"en.instagram": {      # still with Buffer
+        "id": "b1", "status": "scheduled", "dueAt": ago(days=1)}})
+    post(root, "ep06b-buffer-error", 6, date=day(4), en={}, state={"en.instagram": {   # Buffer's, though it failed
+        "id": "b2", "status": "error", "error": "refused", "dueAt": ago(days=4)}})
+    post(root, "ep07-failed", 7, date=day(3), en={}, state={"en.instagram": {      # a failed try: still to post
+        "via": "ig-direct", "lastError": "container ERROR", "triedAt": ago(hours=3)}})
+    post(root, "ep08-novideo", 8, date=day(1), en={})                              # its video is not in the repo
+    post(root, "ep09-sparse", 9, date=day(0),                                      # in the commit, not on disk
+         en={"at": {"default": ahead(hours=9), "instagram": ahead(hours=2)}})
+    post(root, "ep10-episode-time", 10, date=day(0), at=ago(hours=1), en={})       # the episode's own at:
+    post(root, "ep12-refused", 12, date=day(0), en={"at": ago(hours=3)}, state={   # Buffer's error, cut off as saved
+        "en.instagram": {"via": "ig-direct", "status": "sent", "sentAt": ago(hours=5), "link": "https://x/12"},
+        "en.tiktok": {"id": "b3", "status": "error", "dueAt": ago(hours=3), "created": ago(hours=30),
+                      "error": REFUSED}})
+    post(root, "ep02-refused-lately", 2, date=day(0), en={"at": ago(hours=1)}, state={   # refused an hour ago
+        "en.instagram": {"via": "ig-direct", "status": "sent", "sentAt": ago(hours=6), "link": "https://x/2"},
+        "en.tiktok": {"id": "b4", "status": "error", "dueAt": ago(hours=1), "created": ago(hours=20),
+                      "error": REFUSED}})
+    was_due = (NOW - dt.timedelta(hours=4)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    post(root, "ep11-requeued", 11, date=day(2),                                   # refused, then given a new time
+         ar={"at": {"default": ago(days=2), "tiktok": ahead(hours=7)}}, state={
+        "ar.instagram": {"id": "b5", "status": "sent", "sentAt": ago(days=2), "link": "https://x/11"},
+        "ar.tiktok": {"previous_id": "b6", "reset": "requeue between the slots",
+                      "previous_error": f"TikTok flagged this post as potential spam (Buffer, due {was_due})"}})
+    os.remove(os.path.join(root, "media", "ep08-novideo-en.mp4"))
+    git(root, "init", "-q")
+    git(root, "add", "-A")
+    git(root, "commit", "-q", "-m", "fixture")
+    os.remove(os.path.join(root, "media", "ep09-sparse-en.mp4"))
+    bs.ROOT = root
+    bs._REPO_FILES.clear()
+
+
+def build():
+    p = bs.build_project({"name": "demo", "title": "Demo", "enabled": True}, online=False)
+    return p, {f"{a['lang']}.{a['platform']}": a for a in p["accounts"]}
+
+
+def minutes_from_now(iso_time):
+    return round((bs.parse_time(iso_time) - NOW).total_seconds() / 60)
+
+
+def backlog_warnings(p):
+    return [w for w in bs.warnings([p], {}, {}) if "backlog" in w["text"]]
+
+
+def main():
+    tmp = tempfile.mkdtemp(prefix="hub-selftest-")
+    root = os.path.join(tmp, "repo")
+    try:
+        # 1. the poster is on time: last reel 30 minutes ago, one every 120 minutes
+        fixture(root)
+        p, acc = build()
+        en, ar, tt = acc["en.instagram"], acc["ar.instagram"], acc["en.tiktok"]
+        bl = en.get("backlog") or {}
+        check("backlog: 3 due now (held, failed, episode time), 2 later", (bl.get("due_now"), bl.get("later")) == (3, 2),
+              bl)
+        check("backlog: waiting is the whole backlog", en["waiting"] == 5, en["waiting"])
+        check("backlog: the oldest goes first", (en["next_post"] or {}).get("slug") == "ep07-failed", en["next_post"])
+        check("backlog: next post is one gap after the last one", minutes_from_now(en["next_post"]["at"]) == 90,
+              en["next_post"])
+        check("backlog: next post names its poster", en["next_post"].get("via") == "ig-direct")
+        check("backlog: a failed try also counts as failed", en["failed_24h"] == 1, en["failed_24h"])
+        check("backlog: second language, never posted this way, goes at the next run",
+              (ar.get("backlog") or {}).get("due_now") == 1 and ar["waiting"] == 1
+              and minutes_from_now(ar["next_post"]["at"]) == 0, ar.get("backlog"))
+        check("other platforms keep the plain rule (time ahead or under 2 h old, holds apply)",
+              tt["waiting"] == 3 and "backlog" not in tt and tt["next_post"]["slug"] == "ep10-episode-time",
+              (tt["waiting"], tt["next_post"]))
+        check("on time: no backlog warning", backlog_warnings(p) == [], backlog_warnings(p))
+        texts = [w["text"] for w in bs.warnings([p], {}, {})]
+        check("no 'nothing queued' for the backlog accounts", not any("instagram: nothing queued" in t for t in texts),
+              texts)
+
+        le = tt.get("last_error") or {}
+        check("a saved Buffer error shows as its message, with the platform's words beside it",
+              le.get("error", "").startswith("TikTok flagged this post") and "{" not in le.get("error", "")
+              and le.get("detail", "").startswith("Failed to create media container"), le)
+        check("a post handed to Buffer a day ahead fails at its time, not at the handover; the last error is the "
+              "latest one, whatever the file order",
+              tt["failed_24h"] == 2 and le.get("slug") == "ep02-refused-lately"
+              and minutes_from_now(le.get("at")) == -60, (tt["failed_24h"], le))
+        check("a post refused after the handover is a failure, not the next post",
+              tt["waiting"] == 3 and tt["next_post"]["slug"] == "ep10-episode-time", (tt["waiting"], tt["next_post"]))
+        check("the warning names the reason in one sentence",
+              "Demo en tiktok: 2 failed post(s) in 24 h: 2 x TikTok flagged this post as potential spam and blocked it "
+              "from publishing." in texts, texts)
+        check("an error that is plain text stays as it is",
+              bs.error_parts("container ERROR: not ready") == ("container ERROR: not ready", "")
+              and bs.error_parts(None) == ("", ""))
+        check("posts due in the last 72 hours are kept for the proof on the platform, for Instagram too (sent or "
+              "handed over, at least 2 hours ago)",
+              set(en.get("due_recent") or {}) == {"ep12-refused", "ep02-refused-lately", "ep06-buffer"}
+              and set(tt.get("due_recent") or {}) == set(), (en.get("due_recent"), tt.get("due_recent")))
+        rq = acc["ar.tiktok"]
+        le = rq.get("last_error") or {}
+        check("a refused post that got a new time stays a failure of the time it was due",
+              rq["failed_24h"] == 1 and rq.get("requeued_24h") == 1 and le.get("requeued") is True
+              and le.get("error") == "TikTok flagged this post as potential spam"
+              and minutes_from_now(le.get("at")) == -240, (rq["failed_24h"], le))
+        check("and it waits again at its new time", rq["waiting"] == 1 and rq["next_post"]["slug"] == "ep11-requeued"
+              and minutes_from_now(rq["next_post"]["at"]) == 420, (rq["waiting"], rq["next_post"]))
+        check("its warning says that it already has a new time",
+              "Demo ar tiktok: 1 failed post(s) in 24 h: 1 x TikTok flagged this post as potential spam "
+              "(1 already moved to a new time)" in texts, texts)
+        check("a requeue note without a time is no failure (nothing to date it by)",
+              bs.earlier_refusal({"previous_error": "refused"}) == ("refused", None)
+              and bs.earlier_refusal({"status": "error", "error": "x"}) is None)
+
+        # 2. git cannot say which videos exist: unknown counts as there (never an empty queue by mistake)
+        bs._REPO_FILES["media"] = None
+        _, acc = build()
+        check("no git answer: the video without a file counts too", acc["en.instagram"]["backlog"]["due_now"] == 4,
+              acc["en.instagram"]["backlog"])
+
+        # 3. the poster is 30 minutes late: normal, no warning
+        fixture(root, last_sent_minutes_ago=150)
+        p, _ = build()
+        check("30 minutes late: no warning", backlog_warnings(p) == [], backlog_warnings(p))
+
+        # 4. 50 minutes late: a warning
+        fixture(root, last_sent_minutes_ago=170)
+        p, _ = build()
+        w = backlog_warnings(p)
+        check("50 minutes late: one warning for the account that posts", len(w) == 1 and w[0]["level"] == "warn"
+              and "is 50 min late" in w[0]["text"] and "Demo en instagram: 3 posts wait" in w[0]["text"], w)
+
+        # 5. a whole turn missed: an error
+        fixture(root, last_sent_minutes_ago=250)
+        p, _ = build()
+        w = backlog_warnings(p)
+        check("a missed turn: an error", len(w) == 1 and w[0]["level"] == "error" and "2 h 10 min late" in w[0]["text"],
+              w)
+
+        # 6. the poster is switched off: the platform is counted like any other
+        fixture(root, direct=False)
+        _, acc = build()
+        en = acc["en.instagram"]
+        check("poster off: plain rule again", "backlog" not in en and en["waiting"] == 3
+              and en["next_post"]["slug"] == "ep10-episode-time", (en["waiting"], en["next_post"]))
+
+        # 7. the platform's own list of uploads takes a finished post off the waiting list
+        def account(*posts):
+            acc = {"waiting": 0, "next_post": None}
+            for slug, minutes in posts:
+                bs.enqueue(acc, NOW + dt.timedelta(minutes=minutes), slug, "buffer")
+            return acc
+        acc = account(("due-50-min-ago", -50), ("in-2-hours", 120))
+        bs.settle(acc, [NOW - dt.timedelta(minutes=48)])
+        check("a due post that is on the account is out: the next post is the one after it",
+              acc["waiting"] == 1 and acc["next_post"]["slug"] == "in-2-hours", acc)
+        acc = account(("due-50-min-ago", -50), ("in-2-hours", 120))
+        bs.settle(acc, [NOW - dt.timedelta(hours=5)])
+        check("a due post that is not on the account stays the next post (and shows as late)",
+              acc["waiting"] == 2 and acc["next_post"]["slug"] == "due-50-min-ago", acc)
+        acc = account(("due-50-min-ago", -50))
+        bs.settle(acc, [NOW - dt.timedelta(minutes=55)])
+        check("the last waiting post went out: nothing is queued", acc["waiting"] == 0 and acc["next_post"] is None,
+              acc)
+        acc = account(("first", -100), ("second", -20), ("third", 200))
+        bs.settle(acc, [NOW - dt.timedelta(minutes=97)])
+        check("one upload settles one post only", acc["waiting"] == 2 and acc["next_post"]["slug"] == "second", acc)
+
+        # 8. the platform's own list proves that a due post went out (TikTok's page, Instagram's media list)
+        def t(**kw):
+            return NOW - dt.timedelta(**kw)
+
+        def due(*posts):
+            return {"due_recent": {slug: bs.iso(t(minutes=m)) for slug, m in posts}, "on_x": {}}
+
+        def gone(a, field="on_x"):
+            return [m["slug"] for m in a[field]["missing"]]
+        a = due(("there", 300), ("gone", 540))
+        bs.judge(a, "on_x", [t(minutes=295), t(hours=30)], t(hours=72))
+        check("a due post with an upload of its own is there, one without is missing",
+              a["on_x"]["due"] == 2 and gone(a) == ["gone"], a["on_x"])
+        a = due(("first", 300), ("second", 295))
+        bs.judge(a, "on_x", [t(minutes=290)], t(hours=72))
+        check("one upload stands for one due post only", gone(a) == ["second"], a["on_x"])
+        a = due(("early", 300), ("late", 300))
+        bs.judge(a, "on_x", [t(minutes=316), t(minutes=179)], t(hours=72))
+        check("an upload counts from 15 minutes before the time to 2 hours after it", sorted(gone(a)) == ["early", "late"],
+              a["on_x"])
+        a = due(("just-before", 300), ("just-after", 300))
+        bs.judge(a, "on_x", [t(minutes=314), t(minutes=181)], t(hours=72))
+        check("14 minutes before and 119 minutes after both count", gone(a) == [], a["on_x"])
+        a = due(("ten-minutes-into-the-list", 350), ("twenty-minutes-into-the-list", 340))
+        bs.judge(a, "on_x", [], t(minutes=360))
+        check("a post due in the first 15 minutes of the list is not judged (its upload may be just before the list)",
+              a["on_x"]["due"] == 1 and gone(a) == ["twenty-minutes-into-the-list"]
+              and minutes_from_now(a["on_x"]["judged_since"]) == -345, a["on_x"])
+        a = due(("before-the-list", 1800), ("judged", 300))
+        bs.judge(a, "on_x", [], t(hours=20))
+        check("a post that was due before the list begins is not judged",
+              a["on_x"]["due"] == 1 and gone(a) == ["judged"], a["on_x"])
+        a = due(("three-days-back", 3600), ("recent", 300))
+        bs.apply_instagram_media(a, [t(minutes=298), t(hours=10)], listed_all=True)
+        check("Instagram, the whole account is listed: every post due in the last 72 hours is judged",
+              a["on_instagram"]["due"] == 2 and gone(a, "on_instagram") == ["three-days-back"], a["on_instagram"])
+        a = due(("before-the-oldest-listed", 3600), ("recent", 300))
+        bs.apply_instagram_media(a, [t(minutes=298), t(hours=10)], listed_all=False)
+        check("Instagram, only the newest posts are listed: nothing before the oldest of them is judged",
+              a["on_instagram"]["due"] == 1 and gone(a, "on_instagram") == [], a["on_instagram"])
+        row = {"lang": "ma", "platform": "instagram", "failed_24h": 0, "last_post": {"at": bs.iso(t(hours=1))},
+               "next_post": {"at": bs.iso(NOW)},
+               "on_instagram": {"due": 3, "missing": [{"slug": "ep1", "at": "2026-12-10T13:00:00Z"}]}}
+        texts = [w["text"] for w in bs.warnings([{"name": "demo", "title": "Demo", "enabled": True, "accounts": [row]}],
+                                                {}, {})]
+        check("a post missing on Instagram is an error that names its time",
+              texts == ["Demo ma instagram: 1 of the 3 posts due lately did not appear on Instagram within 2 hours of "
+                        "their time (due Dec 10 13:00 UTC)"], texts)
+        quiet = {"lang": "en", "platform": "tiktok", "failed_24h": 0, "last_post": {"at": bs.iso(t(hours=40))},
+                 "next_post": {"at": bs.iso(NOW)}, "last_unconfirmed": {"at": bs.iso(t(hours=3))}}
+
+        def silent(row):
+            return [w["text"] for w in bs.warnings([{"name": "demo", "title": "Demo", "enabled": True,
+                                                     "accounts": [row]}], {}, {})]
+        check("a handed-over post counts as the last post only while the platform itself was not read",
+              silent(quiet) == [] and silent({**quiet, "on_tiktok": {"seen_at": bs.iso(NOW), "missing": []}})
+              == ["Demo en tiktok: nothing posted for 1 d 16 h"]
+              and silent({**quiet, "on_tiktok": {"seen_at": bs.iso(NOW), "stale": True}}) == [],
+              (silent(quiet), silent({**quiet, "on_tiktok": {"seen_at": bs.iso(NOW), "missing": []}})))
+        vids = [{"id": str(i), "at": bs.iso(t(hours=h))} for i, h in enumerate((1, 5, 9, 20, 30, 50, 60))]
+
+        def tiktok(reading):
+            a = {"handle": "demo", "last_post": None, "posted_24h": 0, "waiting": 0, "next_post": None,
+                 "due_recent": {"there": bs.iso(t(minutes=303)), "gone": bs.iso(t(hours=8)),
+                                "before": bs.iso(t(hours=14))}}
+            bs.apply_tiktok(a, {"seen_at": bs.iso(NOW), "followers": 10, **reading})
+            return a["on_tiktok"]
+        seen = tiktok({"videos": vids})
+        check("TikTok: judged only since the fifth oldest listed video (pinned ones may be old)",
+              seen.get("due") == 2 and [m["slug"] for m in seen.get("missing") or []] == ["gone"], seen)
+        # what TikTok's page listed for Build-It English on Dec 10 2026 at 18:04:15 UTC, as seconds before that time:
+        # ten videos and the account's own id. Six posts had gone out within one minute at 06:34; the newest upload
+        # pushed one of those six off the list, and not the oldest of them
+        listed = [106, 7286, 14565, 21734, 29056, 41352, 41383, 41384, 41388, 41392, 35400000]
+        sent = {"ep134": 41314, "ep133": 41313, "ep138": 41299, "ep140": 41299.5, "ep141": 41298, "ep135": 41239,
+                "ep131": 28999, "ep132": 21647, "ep136": 14495, "ep137": 7455}
+        a = {"handle": "demo", "last_post": None, "posted_24h": 0, "waiting": 0, "next_post": None,
+             "due_recent": {slug: bs.iso(t(seconds=sec)) for slug, sec in sent.items()}}
+        bs.apply_tiktok(a, {"seen_at": bs.iso(NOW), "followers": 288,
+                            "videos": [{"id": str(i), "at": bs.iso(t(seconds=sec))} for i, sec in enumerate(listed)]})
+        check("six posts in one minute at the edge of TikTok's list raise no false alarm (the real case of Dec 10)",
+              a["on_tiktok"]["due"] == 4 and a["on_tiktok"]["missing"] == [], a["on_tiktok"])
+        check("TikTok: an old reading or a short list judges nothing",
+              "missing" not in tiktok({"videos": vids, "stale": True}) and "missing" not in tiktok({"videos": vids[:4]}))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    bad = [n for n, ok in checks if not ok]
+    print(f"\n{len(checks) - len(bad)} of {len(checks)} checks passed")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

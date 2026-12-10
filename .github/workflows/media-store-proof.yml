@@ -1,0 +1,87 @@
+name: Media store proof
+# Posts nothing and changes no project's files. Stores ONE file that is already public in this repository in the
+# hub's media store (hub/storage/media_store.py), the way a build will do it later, then reads it back through its
+# public link without sign-in and compares the bytes. The stored copy stays: Ahmad's computer saves it within the
+# hour (hub/storage/pc_sync.py), and only "media_store.py cleanup" removes it later, never this job.
+# Runs by hand (any project, branch and path), and once when this file changes on a hub/ branch (the default file).
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project name as in projects.yml"
+        default: build-it
+      branch:
+        description: "Branch that holds the file"
+        default: main
+      path:
+        description: "Path of the file on that branch"
+        default: media/ep133-parachute-en.mp4
+  push:
+    branches: ["hub/**"]
+    paths:
+      - ".github/workflows/media-store-proof.yml"
+permissions:
+  contents: write
+concurrency:
+  group: media-store-proof
+  cancel-in-progress: false
+env:
+  PROJECT: ${{ inputs.project || 'build-it' }}
+  BRANCH: ${{ inputs.branch || 'main' }}
+  FILE: ${{ inputs.path || 'media/ep133-parachute-en.mp4' }}
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check the three names
+        run: |
+          set -euo pipefail
+          [[ "$PROJECT" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "::error::that is not a project name"; exit 1; }
+          [[ "$BRANCH" =~ ^[A-Za-z0-9][A-Za-z0-9._/-]*$ && "$BRANCH" != *..* ]] || { echo "::error::that branch name is not accepted"; exit 1; }
+          [[ "$FILE" =~ ^[A-Za-z0-9][A-Za-z0-9._/-]*$ && "$FILE" != *..* && "$FILE" != */ ]] || { echo "::error::that path is not accepted"; exit 1; }
+          echo "project $PROJECT, branch $BRANCH, file $FILE"
+      - uses: actions/checkout@v4      # the store tool only (the full repo is ~6 GB)
+        with:
+          path: tool
+          sparse-checkout: |
+            hub/storage
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4      # the one file, from the branch that holds it
+        with:
+          ref: ${{ env.BRANCH }}
+          path: src
+          sparse-checkout: |
+            /${{ env.FILE }}
+          sparse-checkout-cone-mode: false
+      - name: Store the file
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test -f "src/$FILE" || { echo "::error::$FILE is not on branch $BRANCH"; exit 1; }
+          python3 tool/hub/storage/media_store.py put --project "$PROJECT" --branch "$BRANCH" --root src "$FILE" | tee put.json
+      - name: Read it back through the public link, without sign-in
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          link=$(python3 tool/hub/storage/media_store.py url --project "$PROJECT" --branch "$BRANCH" "$FILE")
+          echo "public link: $link"
+          # no token on purpose: this is how Instagram, Buffer and the computer at home read the file
+          env -u GH_TOKEN curl -sSL --fail --retry 3 --retry-delay 5 -o got.bin "$link"
+          want=$(sha256sum "src/$FILE" | cut -d' ' -f1)
+          got=$(sha256sum got.bin | cut -d' ' -f1)
+          echo "from git:     $(stat -c %s "src/$FILE") bytes, sha256 $want"
+          echo "by the link:  $(stat -c %s got.bin) bytes, sha256 $got"
+          [ "$want" = "$got" ] || { echo "::error::the public link gives other bytes than the file"; exit 1; }
+          {
+            echo "### Media store proof"
+            echo "- Stored \`$FILE\` of branch \`$BRANCH\` for project \`$PROJECT\`. Nothing was posted."
+            echo "- Public link: $link"
+            echo "- Read back without sign-in: $(stat -c %s got.bin) bytes, sha256 \`$got\`, the same as the file in git."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: What the store holds for this project now
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tool/hub/storage/media_store.py list --project "$PROJECT"

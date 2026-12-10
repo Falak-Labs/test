@@ -16,6 +16,7 @@ import glob
 import json
 import os
 import re
+import subprocess
 import sys
 import time
 import xml.etree.ElementTree as ET
@@ -69,6 +70,46 @@ def iso(t):
     return t.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z") if t else None
 
 
+_ERR_FIELD = r"""['"]%s['"]\s*:\s*(?:'((?:[^'\\]|\\.)*)|"((?:[^"\\]|\\.)*))"""
+
+
+def error_parts(text):
+    """(message, detail) of a poster's saved error. Buffer's errors are saved as a Python dict in text form, often cut
+    off in the middle: {'message': '...', 'rawError': '...'. Anything else comes back whole as the message."""
+    s = str(text or "").strip()
+    found = {}
+    for key in ("message", "rawError"):
+        m = re.search(_ERR_FIELD % key, s, re.S)
+        if m:
+            v = m.group(1) if m.group(1) is not None else m.group(2)
+            found[key] = re.sub(r"\\(.)", r"\1", v).strip()
+    if not found.get("message"):
+        return s, ""
+    return found["message"], found.get("rawError", "")
+
+
+def first_sentence(text, limit=90):
+    """The first sentence of an error message: the part that is the same for every post with that error."""
+    m = re.match(r"(.+?[.!?])(\s|$)", text, re.S)
+    return (m.group(1) if m else text)[:limit]
+
+
+_TIME_IN_TEXT = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?")
+
+
+def earlier_refusal(t):
+    """(reason, when) of a try that a requeue left behind in a state target, or None. Build-It's requeue replaces a
+    refused Buffer post by {previous_id, previous_error: "<reason> (Buffer, due <time>)", reset}: the post is
+    waiting again, but the refusal happened and stays a failure of the time it was due."""
+    text = t.get("previous_error")
+    if not text:
+        return None
+    text = str(text).strip()
+    m = _TIME_IN_TEXT.search(text)
+    when = parse_time(t.get("previous_dueAt") or t.get("previous_due")) or (parse_time(m.group(0)) if m else None)
+    return re.sub(r"\s*\([^()]*\)\s*$", "", text) or text, when
+
+
 def http_get(url, headers=None, timeout=20):
     try:
         import requests
@@ -91,14 +132,27 @@ def events_from_state(src):
                 if "." not in key or not isinstance(t, dict):
                     continue
                 lang, platform = key.split(".", 1)
+                before = earlier_refusal(t)
+                if before:                         # first the refused try, then the target as it stands now
+                    yield slug, lang, platform, {
+                        "status": "error", "at": before[1], "link": None, "error": before[0],
+                        "via": t.get("via") or "buffer", "tried": before[1], "requeued": True,
+                        "raw": "error", "id": None, "sent": None}
                 status = t.get("status") or ("error" if t.get("error") or t.get("lastError") else
                                              "publishing" if t.get("container") else "")
                 when = t.get("sentAt") or t.get("planned") or t.get("dueAt") or t.get("at") or t.get("triedAt") \
                     or t.get("created")
+                # when a failure happened: the poster's own try, else the time Buffer was to publish (a post handed
+                # over a day ahead fails at its time, not when it was handed over), else the handover
+                due = parse_time(t.get("dueAt") or t.get("planned"))
+                tried = parse_time(t.get("triedAt") or t.get("at")) or (due if due and due <= NOW else None) \
+                    or parse_time(t.get("created"))
                 yield slug, lang, platform, {
                     "status": status, "at": parse_time(when), "link": t.get("link"),
                     "error": t.get("error") or t.get("lastError"), "via": t.get("via") or "buffer",
-                    "tried": parse_time(t.get("triedAt") or t.get("at") or t.get("created"))}
+                    "tried": tried,
+                    # the file's own words, for posters that decide by them (count_backlog)
+                    "raw": t.get("status"), "id": t.get("id"), "sent": parse_time(t.get("sentAt"))}
         elif fmt == "lang-json":                 # scary/ig_state: {lang: {container, media_id, link, published, error}}
             for lang, t in j.items():
                 if not isinstance(t, dict):
@@ -107,6 +161,18 @@ def events_from_state(src):
                 yield slug, lang, src.get("platform", "instagram"), {
                     "status": status, "at": parse_time(t.get("published")), "link": t.get("link"),
                     "error": t.get("error"), "via": "meta-api", "tried": None}
+
+
+def fixed_time(ep, platform, lang):
+    """A post file's own time for one platform, by the poster's rule (scripts/post.py fixed_time): the language
+    block's at: wins over the episode's, and each is one time or {default: ..., <platform>: ...}. None if neither."""
+    block = ep.get(lang)
+    for at in (block.get("at") if isinstance(block, dict) else None, ep.get("at")):
+        if isinstance(at, dict):
+            at = at.get(platform) or at.get("default")
+        if at:
+            return parse_time(at)
+    return None
 
 
 def queue_items(src, langs):
@@ -124,10 +190,8 @@ def queue_items(src, langs):
                 d = ep.get(lang)
                 if not isinstance(d, dict):
                     continue
-                at = d.get("at")
                 for platform in PLATFORMS:
-                    t = at.get(platform) or at.get("default") if isinstance(at, dict) else at
-                    t = parse_time(t) or parse_time(ep.get("date"))
+                    t = fixed_time(ep, platform, lang) or parse_time(ep.get("date"))
                     yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold
         elif fmt in ("json-queue", "hub-queue"):
             j = load_yaml(path) if path.endswith((".yml", ".yaml")) else load_json(path)
@@ -140,6 +204,127 @@ def queue_items(src, langs):
                 for platform in d.get("platforms") or ("instagram", "tiktok"):
                     t = at.get(platform) if isinstance(at, dict) else at
                     yield slug, lang, platform, parse_time(t), platform in (d.get("hold") or [])
+
+
+_REPO_FILES = {}
+
+
+def repo_files(top):
+    """Every file under one top folder of this commit, or None when git cannot say. The hub job's checkout is sparse:
+    a video is in the commit without being on disk, so "does the file exist" is asked of the commit."""
+    if top not in _REPO_FILES:
+        try:
+            r = subprocess.run(["git", "-C", ROOT, "ls-tree", "-r", "--name-only", "-z", "HEAD", "--", top],
+                               capture_output=True, text=True, timeout=60)
+            _REPO_FILES[top] = set(filter(None, r.stdout.split("\0"))) if r.returncode == 0 else None
+        except (OSError, subprocess.SubprocessError):
+            _REPO_FILES[top] = None
+    return _REPO_FILES[top]
+
+
+def in_repo(path):
+    """True if the file is on disk or in this commit. Unknown (git cannot say) counts as there."""
+    if not path:
+        return False
+    path = str(path).lstrip("/")
+    if os.path.exists(os.path.join(ROOT, path)):
+        return True
+    files = repo_files(path.split("/", 1)[0])
+    return files is None or path in files
+
+
+def enqueue(acc, t, slug, via):
+    """One more post waiting on this account."""
+    acc["waiting"] += 1
+    acc.setdefault("queue_times", []).append((t, slug, via))
+    if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
+        acc["next_post"] = {"slug": slug, "at": iso(t), "via": via}
+
+
+def settle(acc, proofs):
+    """Take the posts that are out already off the waiting list. The state files learn that a post went live only
+    at the poster's next status read, so for up to 2 hours a post that is on the account would still show as the
+    next one, already late. The platform's own list of what is on the account (proofs: the upload times) settles
+    it: a due post with an upload from 15 minutes before its time to 2 hours after it is out."""
+    queue, free, out = sorted(acc.get("queue_times") or []), sorted(proofs), 0
+    while queue and queue[0][0] <= NOW:
+        t = queue[0][0]
+        hit = next((v for v in free if -900 <= (v - t).total_seconds() <= 7200), None)
+        if hit is None:
+            break                              # due and not there: it stays the next post and shows as late
+        free.remove(hit)
+        queue.pop(0)
+        out += 1
+    if out:
+        acc["waiting"] -= out
+        acc["queue_times"] = queue
+        acc["next_post"] = {"slug": queue[0][1], "at": iso(queue[0][0]), "via": queue[0][2]} if queue else None
+
+
+def backlog_settings(b):
+    """The poster's own settings for a backlog platform (a block of the project's config file), or None when that
+    poster is switched off or cannot be read; then the platform is counted like any other."""
+    path = os.path.join(ROOT, b.get("settings") or "")
+    if not b.get("settings") or not os.path.exists(path):
+        return None
+    try:
+        cfg = load_yaml(path)
+    except yaml.YAMLError:
+        return None
+    cfg = cfg.get(b["key"]) if b.get("key") else cfg
+    if not isinstance(cfg, dict) or cfg.get("direct") is False:
+        return None
+    return cfg
+
+
+def count_backlog(b, cfg, langs, accounts, evs):
+    """A platform whose poster takes the oldest post that is not out yet, one per account per gap, whatever time the
+    post file names (Build-It's Instagram, scripts/ig.py). Counted by that poster's own rules (ig.py pending and
+    last_direct): holds do not apply, a time in the past means due now, and the next post goes out one gap after
+    the last one. So the count is the real backlog, not only the posts with a time still ahead."""
+    platform = b.get("platform") or "instagram"
+    first = int(cfg.get("first_episode") or 0)
+    gap = dt.timedelta(minutes=int(cfg.get("gap_minutes") or 120))
+    via = b.get("via")
+    for lang in langs:
+        acc = accounts.get(f"{lang}.{platform}")
+        if acc is None:
+            continue
+        last = max((e["sent"] for (_, l, pf), e in evs.items()
+                    if l == lang and pf == platform and e.get("sent") and (not via or e.get("via") == via)),
+                   default=None)
+        due_now, later = [], []
+        for path in sorted(glob.glob(os.path.join(ROOT, b["glob"]))):
+            slug = os.path.splitext(os.path.basename(path))[0]
+            try:
+                ep = load_yaml(path)
+            except yaml.YAMLError:
+                continue
+            try:
+                number = int(ep.get("episode") or 0)
+            except (TypeError, ValueError):
+                number = 0
+            if lang not in ep or number < first:
+                continue
+            e = evs.get((slug, lang, platform)) or {}
+            if e.get("raw") in ("sent", "scheduled", "publishing") or e.get("id"):
+                continue                       # out already, or still with Buffer (the poster never posts it twice)
+            if not in_repo((ep.get("video") or {}).get(lang) if isinstance(ep.get("video"), dict) else None):
+                continue
+            due = fixed_time(ep, platform, lang) or parse_time(ep.get("date")) or NOW
+            (due_now if due <= NOW else later).append((due, slug))
+        if not due_now and not later:
+            continue
+        due, slug = min(due_now) if due_now else min(later)
+        if last:
+            at = max(last + gap, due)          # the account's next turn; in the past = the poster is late
+        else:
+            at = NOW if due_now else due       # never posted this way yet: the first one goes at the next run
+        acc["waiting"] += len(due_now) + len(later)
+        acc["backlog"] = {"due_now": len(due_now), "later": len(later), "gap_minutes": int(gap.total_seconds() // 60),
+                          "last": iso(last), "next": iso(at)}
+        if not acc["next_post"] or at < parse_time(acc["next_post"]["at"]):
+            acc["next_post"] = {"slug": slug, "at": iso(at), "via": via or "queue"}
 
 
 # ---------------------------------------------------------------- YouTube public data (no sign-in, no key)
@@ -194,6 +379,9 @@ def parse_count(text):
 
 # ---------------------------------------------------------------- Instagram numbers from Meta (needs IG_ACCOUNTS)
 
+IG_MEDIA_LIMIT = 12                                # how many of an account's newest posts are read
+
+
 def instagram_stats(handles):
     """Per handle: followers, number of posts, today's publishing quota and the latest posts with their links.
     Only when the secret IG_ACCOUNTS is in the environment (GitHub Actions) and scripts/ig_secret.py exists.
@@ -231,7 +419,8 @@ def instagram_stats(handles):
         media = None
         for fields in (base + ",insights.metric(views,reach)", base):      # views need insights; fall back without
             try:
-                media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields, limit=12).get("data", [])
+                media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields,
+                                        limit=IG_MEDIA_LIMIT).get("data", [])
                 break
             except RuntimeError as e:
                 row["media_note"] = str(e)[:160]
@@ -352,6 +541,8 @@ def workflow_runs(names):
 
 TIKTOK_ID = re.compile(r'"id":"(\d{18,20})"')
 CLOCK_WORKFLOW = "hub-clock.yml"                   # the hub's own clock; GitHub's timer is not dependable here
+BACKLOG_LATE_MIN = 45                              # a backlog post this late means its poster has not run (a normal
+                                                   # turn is about 15 minutes late: two repo downloads and the upload)
 
 
 def tiktok_public(handles, cache=None):
@@ -403,6 +594,7 @@ def apply_tiktok(a, r):
         a["posted_24h"] = max(a.get("posted_24h") or 0, in_24h)      # an old reading still proves these posts
         return
     a["posted_24h"] = in_24h
+    settle(a, [parse_time(v["at"]) for v in vids])
     # Which posts that were due are really there? The page lists 8 to 11 ids: the newest videos, up to 3 pinned
     # ones and sometimes the account's own id. So the four oldest entries are left out and only the time since the
     # fifth oldest is judged: every video newer than that one is on the list for sure. A due post counts as there
@@ -410,19 +602,40 @@ def apply_tiktok(a, r):
     times = sorted(parse_time(v["at"]) for v in vids)
     if len(times) < 5:
         return
-    start = max(NOW - dt.timedelta(hours=72), times[4])
+    judge(a, "on_tiktok", times, max(NOW - dt.timedelta(hours=72), times[4]))
+
+
+def judge(a, field, times, start):
+    """Which posts that were due are really on the account? `times` are the upload times the platform itself lists,
+    complete from `start` on. A due post counts as there when an upload of its own appeared from 15 minutes before
+    its time to 2 hours after it (Buffer adds minutes); one upload stands for one post only.
+    A post is judged only when its whole window lies inside the list, so from 15 minutes after `start`: the upload
+    of a post due right after the list begins may be just before it. (Dec 10 2026: six English Build-It TikToks went
+    out in one minute; when a newer video pushed the first of them off TikTok's short list, its post, stamped two
+    minutes later than its upload, was reported as missing although it was live.)"""
+    edge = start + dt.timedelta(minutes=15)
     due = sorted((t, slug) for slug, t in ((s, parse_time(x)) for s, x in (a.get("due_recent") or {}).items())
-                 if t and t > start)
-    free, missing = [v for v in times if v > start - dt.timedelta(minutes=15)], []
+                 if t and t > edge)
+    free, missing = [v for v in sorted(times) if v >= start], []
     for t, slug in due:
         hit = next((v for v in free if -900 <= (v - t).total_seconds() <= 7200), None)
         if hit is None:
             missing.append({"slug": slug, "at": iso(t)})
         else:
             free.remove(hit)
-    a["on_tiktok"]["judged_since"] = iso(start)
-    a["on_tiktok"]["due"] = len(due)
-    a["on_tiktok"]["missing"] = missing
+    a[field]["judged_since"] = iso(edge)
+    a[field]["due"] = len(due)
+    a[field]["missing"] = missing
+
+
+def apply_instagram_media(a, times, listed_all):
+    """The same proof for Instagram, from the account's own media list (read with IG_ACCOUNTS): a reel that was due
+    and is not on the account did not go out, whatever the state file says. The list is exact and newest first, so
+    everything since its oldest entry is on it; a list shorter than what was asked for is the whole account."""
+    times = sorted(times)
+    a["on_instagram"] = {"seen_at": iso(NOW), "newest": [iso(t) for t in times[::-1][:8]]}
+    start = NOW - dt.timedelta(hours=72)
+    judge(a, "on_instagram", times, start if listed_all else max(start, times[0]))
 
 
 # ---------------------------------------------------------------- budgets
@@ -558,6 +771,7 @@ def build_project(entry, online=True):
     states = src.get("state") or []
     states = states if isinstance(states, list) else [states]
     seen = {}                                     # (slug, lang, platform) -> status, to avoid queue double counting
+    evs = {}                                      # (slug, lang, platform) -> what the state file says
     for s in states:
         for slug, lang, platform, ev in events_from_state(s):
             acc = accounts.get(f"{lang}.{platform}")
@@ -567,8 +781,9 @@ def build_project(entry, online=True):
             if prev in SENT:
                 continue
             seen[(slug, lang, platform)] = ev["status"]
+            evs[(slug, lang, platform)] = ev
             t = ev["at"]
-            if platform == "tiktok" and t and ev["status"] in SENT | WAITING \
+            if platform in ("tiktok", "instagram") and t and ev["status"] in SENT | WAITING \
                     and dt.timedelta(hours=2) <= NOW - t <= dt.timedelta(hours=72):
                 acc.setdefault("due_recent", {})[slug] = iso(t)
             if ev["status"] in SENT and t:
@@ -582,15 +797,21 @@ def build_project(entry, online=True):
                 if not lu or t > parse_time(lu["at"]):
                     acc["last_unconfirmed"] = {"slug": slug, "at": iso(t), "via": ev["via"]}
             elif ev["status"] in WAITING and t:
-                acc["waiting"] += 1
-                if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
-                    acc["next_post"] = {"slug": slug, "at": iso(t), "via": ev["via"]}
+                enqueue(acc, t, slug, ev["via"])
             elif ev["status"] == "error":
                 tt = ev["tried"] or t
                 if tt and NOW - tt <= dt.timedelta(hours=24):
                     acc["failed_24h"] += 1
-                    acc["last_error"] = {"slug": slug, "at": iso(tt), "error": (ev["error"] or "")[:200]}
-                    why = (ev["error"] or "no reason recorded")[:90]
+                    if ev.get("requeued"):         # refused, and already given a new time by its project
+                        acc["requeued_24h"] = acc.get("requeued_24h", 0) + 1
+                    msg, detail = error_parts(ev["error"])
+                    if not acc["last_error"] or tt >= parse_time(acc["last_error"]["at"]):
+                        acc["last_error"] = {"slug": slug, "at": iso(tt), "error": msg[:200]}
+                        if detail:                 # the platform's own words, where the poster kept them
+                            acc["last_error"]["detail"] = detail[:300]
+                        if ev.get("requeued"):
+                            acc["last_error"]["requeued"] = True
+                    why = first_sentence(msg) or "no reason recorded"
                     acc.setdefault("fail_reasons", {})
                     acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
     ledger = src.get("youtube_ledger")
@@ -607,17 +828,26 @@ def build_project(entry, online=True):
                                     "via": "studio"}
             if NOW - t <= dt.timedelta(hours=24):
                 acc["posted_24h"] += 1
+    backlogs = src.get("backlog") or []
+    backlogs = [(b, backlog_settings(b)) for b in (backlogs if isinstance(backlogs, list) else [backlogs])]
+    backlogs = [(b, cfg) for b, cfg in backlogs if cfg is not None]
+    oldest_first = {b.get("platform") or "instagram" for b, _ in backlogs}
     q = src.get("queue")
     if q:
         for slug, lang, platform, t, held in queue_items(q, langs):
+            if platform in oldest_first:
+                continue                          # counted below, by its own poster's rules
             acc = accounts.get(f"{lang}.{platform}")
             if acc is None or held or not t or t < NOW - dt.timedelta(hours=2):
                 continue
             if seen.get((slug, lang, platform)) in SENT | WAITING:
                 continue
-            acc["waiting"] += 1
-            if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
-                acc["next_post"] = {"slug": slug, "at": iso(t), "via": "queue"}
+            ev = evs.get((slug, lang, platform)) or {}
+            if ev.get("status") == "error" and ev.get("id"):
+                continue                          # refused after the handover: it is a failure, not the next post
+            enqueue(acc, t, slug, "queue")
+    for b, cfg in backlogs:
+        count_backlog(b, cfg, langs, accounts, evs)
     # YouTube: public feed of each channel (covers Studio uploads that no state file records)
     if online:
         for acc in accounts.values():
@@ -660,27 +890,41 @@ def warnings(projects, wf, budget):
             if a["failed_24h"]:
                 reasons = sorted((a.get("fail_reasons") or {}).items(), key=lambda kv: -kv[1])
                 why = "; ".join(f"{n} x {r}" for r, n in reasons[:3]) or "no reason recorded"
+                again = f" ({a['requeued_24h']} already moved to a new time)" if a.get("requeued_24h") else ""
                 out.append({"level": "error", "project": p["name"],
-                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300]})
+                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300] + again})
             last = parse_time((a["last_post"] or {}).get("at"))
             lu = parse_time((a.get("last_unconfirmed") or {}).get("at"))
-            live = a.get("on_tiktok") and not a["on_tiktok"].get("stale")
-            if live:
-                # TikTok itself was read: a post that was due and is not on the account did not go out
-                gone = a["on_tiktok"].get("missing") or []
+            live = False
+            for field, site in (("on_tiktok", "TikTok"), ("on_instagram", "Instagram")):
+                seen = a.get(field) or {}
+                if not seen or seen.get("stale"):
+                    continue
+                # the platform itself was read: a post that was due and is not on the account did not go out
+                live = True
+                gone = seen.get("missing") or []
                 if gone:
                     when = ", ".join(f"{parse_time(g['at']):%b %-d %H:%M}" for g in gone[:4])
                     out.append({"level": "error", "project": p["name"],
-                                "text": f"{label}: {len(gone)} of the {a['on_tiktok'].get('due')} posts due lately did not "
-                                        f"appear on TikTok within 2 hours of their time (due {when}"
+                                "text": f"{label}: {len(gone)} of the {seen.get('due')} posts due lately did not "
+                                        f"appear on {site} within 2 hours of their time (due {when}"
                                         f"{' and more' if len(gone) > 4 else ''} UTC)"})
-            elif lu and (not last or lu > last):
+            if not live and lu and (not last or lu > last):
                 last = lu
             if not last or NOW - last > dt.timedelta(hours=36):
                 out.append({"level": "warn", "project": p["name"],
                             "text": f"{label}: nothing posted for {'ever' if not last else str((NOW - last).days) + ' d ' + str((NOW - last).seconds // 3600) + ' h'}"})
             if a["platform"] != "youtube" and not a["next_post"]:
                 out.append({"level": "warn", "project": p["name"], "text": f"{label}: nothing queued"})
+            bl = a.get("backlog") or {}
+            nxt = parse_time(bl.get("next"))
+            if bl.get("due_now") and nxt and NOW - nxt > dt.timedelta(minutes=BACKLOG_LATE_MIN):
+                late = int((NOW - nxt).total_seconds() // 60)
+                missed = late >= bl["gap_minutes"]             # a whole turn went by without a post
+                by = f"{late // 60} h {late % 60} min" if late >= 60 else f"{late} min"
+                out.append({"level": "error" if missed else "warn", "project": p["name"],
+                            "text": f"{label}: {bl['due_now']} posts wait in the backlog and the next one is {by} "
+                                    f"late (one is due every {bl['gap_minutes']} min): its poster has not run"})
     for name, r in wf.items():
         going = parse_time((r.get("running") or {}).get("since"))
         if name == CLOCK_WORKFLOW:
@@ -737,6 +981,9 @@ def main():
                 a["last_post"] = {"slug": media[0].get("kind") or "post", "at": iso(parse_time(media[0]["at"])),
                                   "link": media[0].get("link"), "via": "instagram"}
                 a["posted_24h"] = sum(1 for m in media if NOW - parse_time(m["at"]) <= dt.timedelta(hours=24))
+                settle(a, [parse_time(m["at"]) for m in media])
+                apply_instagram_media(a, [parse_time(m["at"]) for m in media],
+                                      len(row.get("media") or []) < IG_MEDIA_LIMIT)
                 a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
                                 "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments")}
                                for m in media[:8]]
@@ -758,6 +1005,7 @@ def main():
     for p in projects:
         for a in p["accounts"]:
             a.pop("due_recent", None)              # working data, not for the published file
+            a.pop("queue_times", None)
     live = elevenlabs_live() if online else {}
     fresh = {h: {k: v for k, v in r.items() if k not in ("stale", "error")}
              for h, r in tt.items() if r.get("seen_at") and not r.get("stale")}
