@@ -21,6 +21,11 @@ by its poster's own rules, and the other platforms are counted as before.
     missing, and only for the time the platform's list really covers: not in the first 15 minutes of the list
   - what a new video gets is the median views of the newest ones that had time to be seen; three new videos in a
     row that stayed at a tenth of the ones before them raise a warning (they went out and nobody was shown them)
+  - the day in numbers: the videos of the last 24 hours with their views, the share of the 4 most viewed, how many
+    of the ones that are 3 hours old stayed under 10 views, and the 5 most viewed of the last 14 days. No video is
+    counted twice, a switched-off project is left out, and a video without a view count is not counted
+  - Instagram is asked for each post's caption (its title on the page) together with its views; when it refuses the
+    caption, the views are still read, and when it refuses both, the posts are still listed
 """
 import datetime as dt
 import json
@@ -29,6 +34,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import types
 
 import yaml
 
@@ -433,6 +439,122 @@ def main():
               "recent" not in a and "reach" not in a, a)
         a = tiktok_account({"videos": [{k: v[k] for k in ("id", "at")} for v in listed]})
         check("TikTok: without plays on the page the account is read as before", "recent" not in a and "on_tiktok" in a, a)
+
+        # 10. the day in numbers: posted is not seen
+        def ig(hours, views):
+            return {"at": bs.iso(t(hours=hours)), "link": f"https://example.com/ig/{hours}", "views": views,
+                    "reach": 0, "likes": 1, "comments": 0}
+        old_hit = vid(24 * 13, 5000, "a hit of two weeks ago")
+        demo = {"name": "demo", "title": "Demo", "enabled": True, "accounts": [
+            # a channel: its Shorts and long videos apart, and its plain feed, which lists the same videos again
+            {"lang": "en", "platform": "youtube",
+             "shorts": {"recent": [vid(2, 3, "new short"), vid(5, 0), {**vid(20, 900, "a day's best"), "at": ago(hours=20)},
+                                   vid(30, 70), old_hit,
+                                   vid(24 * 15, 99999, "older than 14 days")],
+                        "top": [vid(24 * 40, 123456, "the best ever, long ago")]},
+             "long": {"recent": [vid(6, 7, "long one"), vid(48, 64)], "top": []},
+             "recent": [vid(2, 3, "new short"), vid(6, 7, "long one")]},
+            {"lang": "en", "platform": "tiktok",
+             "recent": [vid(1, 1), vid(2.9, 2), vid(4, 9), vid(4.5, 10), vid(23.9, 400),
+                        vid(23.9, 400, "pinned: listed twice"),
+                        vid(24.1, 800), vid(-1, 77777, "tomorrow"),
+                        {"at": bs.iso(t(hours=3)), "views": None, "link": "https://example.com/none", "title": "no count"},
+                        {"at": None, "views": 50, "link": "https://example.com/undated", "title": "no time"}]},
+            {"lang": "ar", "platform": "instagram", "recent": [ig(3.1, 1200), ig(10, 150), ig(26, 1800), ig(100, 2000)]},
+            # a channel whose two lists could not be read: its plain feed stands in
+            {"lang": "ar", "platform": "youtube", "recent": [vid(7, 40, "from the plain feed"), vid(50, 20)]}]}
+        off = {"name": "off", "title": "Off", "enabled": False, "accounts": [
+            {"lang": "en", "platform": "tiktok", "recent": [vid(2, 1000000, "switched off")]}]}
+        day = bs.views_summary([demo, off])
+        # last 24 hours: Shorts 3, 0, 900; long 7; TikTok 1, 2, 9, 10, 400; Instagram 1200, 150; plain feed 40
+        check("the day: every video of the last 24 hours once, with its views so far",
+              (day["videos_24h"], day["views_24h"]) == (12, 2722), (day["videos_24h"], day["views_24h"]))
+        check("the day: the views that the 4 most viewed took", day["top4_views_24h"] == 1200 + 900 + 400 + 150,
+              day["top4_views_24h"])
+        # at least 3 hours old: 0, 900, 7, 9, 10, 400, 1200 (3.1 hours), 150, 40, and not the one of 2.9 hours;
+        # under 10 views: 0, 7, 9
+        check("the day: of the videos that are 3 hours old, the ones that stayed under 10 views",
+              (day["settled_24h"], day["unseen_24h"]) == (9, 3), (day["settled_24h"], day["unseen_24h"]))
+        check("the 5 most viewed of the last 14 days, the best first, each with its project, platform and kind",
+              [(v["views"], v["platform"], v["lang"], v["kind"]) for v in day["top"]]
+              == [(5000, "youtube", "en", "shorts"), (2000, "instagram", "ar", None), (1800, "instagram", "ar", None),
+                  (1200, "instagram", "ar", None), (900, "youtube", "en", "shorts")]
+              and day["top"][0] == {"project": "Demo", "platform": "youtube", "lang": "en", "kind": "shorts",
+                                    "at": old_hit["at"], "views": 5000, "link": old_hit["link"],
+                                    "title": "a hit of two weeks ago"}
+              and day["top"][1]["title"] == "" and day["top"][4]["at"] == bs.iso(t(hours=20)), day["top"])
+        check("no view counts anywhere: no day in numbers",
+              bs.views_summary([off]) is None and bs.views_summary([]) is None
+              and bs.views_summary([{"name": "x", "accounts": [{"lang": "en", "platform": "tiktok"},
+                                                                {"lang": "en", "platform": "instagram",
+                                                                 "recent": [{"at": bs.iso(NOW), "views": None}]}]}]) is None)
+        quiet_day = bs.views_summary([{"name": "x", "accounts": [{"lang": "en", "platform": "tiktok",
+                                                                 "recent": [vid(30, 12), vid(31, 12)]}]}])
+        check("nothing new in 24 hours: zeros, and equal views list the older video first",
+              (quiet_day["videos_24h"], quiet_day["views_24h"], quiet_day["top4_views_24h"], quiet_day["settled_24h"],
+               quiet_day["unseen_24h"]) == (0, 0, 0, 0, 0) and [v["link"] for v in quiet_day["top"]]
+              == ["https://example.com/31", "https://example.com/30"] and quiet_day["top"][0]["project"] == "x", quiet_day)
+
+        # 11. Instagram: the caption is asked for with the views, and a refusal of either costs only that part.
+        # A stand-in for scripts/ig_secret.py answers; no request leaves this machine and no secret is read
+        asked = []
+
+        def fake_graph(refuse):
+            def graph(creds, method, path, token=None, **params):
+                fields = params.get("fields", "")
+                asked.append(fields)
+                if path.endswith("/media"):
+                    if any(word in fields for word in refuse):
+                        raise RuntimeError("100/None (#100) a field that this token may not read")
+                    post = {"id": "1", "permalink": "https://example.com/reel/1", "timestamp": bs.iso(t(hours=5)),
+                            "media_product_type": "REELS", "like_count": 3, "comments_count": 0}
+                    if "caption" in fields:
+                        post["caption"] = "Lesson 7:\n  how to say   you are hungry " + "#darija " * 20
+                    if "insights" in fields:
+                        post["insights"] = {"data": [{"name": "views", "values": [{"value": 1200}]},
+                                                     {"name": "reach", "values": [{"value": 0}]}]}
+                    return {"data": [post]}
+                if path.endswith("/content_publishing_limit"):
+                    return {"data": [{"quota_usage": 1, "config": {"quota_total": 100}}]}
+                return {"followers_count": 5, "media_count": 1}
+            return graph
+
+        class Creds:
+            any_token = staticmethod(lambda: True)
+            token_for = staticmethod(lambda handle=None: "not-a-token")
+
+        def instagram(*refuse):
+            fake = types.ModuleType("ig_secret")
+            fake.load, fake.graph = Creds, fake_graph(refuse)
+            fake.resolve_ids = lambda creds, handles, save=False: {h.lower(): "17" for h in handles}
+            before, had = sys.modules.get("ig_secret"), os.environ.get("IG_ACCOUNTS")
+            sys.modules["ig_secret"], os.environ["IG_ACCOUNTS"] = fake, "selftest"
+            del asked[:]
+            try:
+                return bs.instagram_stats(["Demo"])["demo"]
+            finally:
+                sys.modules.pop("ig_secret", None)
+                if before is not None:
+                    sys.modules["ig_secret"] = before
+                if had is None:
+                    os.environ.pop("IG_ACCOUNTS", None)
+                else:
+                    os.environ["IG_ACCOUNTS"] = had
+        row = instagram()
+        check("Instagram: a post's title is its caption on one line, cut to 80 characters, beside its views",
+              row["media"][0]["title"] == ("Lesson 7: how to say you are hungry " + "#darija " * 20)[:80]
+              and row["media"][0]["views"] == 1200 and row["followers"] == 5
+              and len([f for f in asked if "permalink" in f]) == 1, (row, asked))
+        row = instagram("caption")
+        check("Instagram: no caption allowed: the views are still read, the title is empty",
+              row["media"][0]["title"] == "" and row["media"][0]["views"] == 1200
+              and [("caption" in f, "insights" in f) for f in asked if "permalink" in f] == [(True, True), (False, True)],
+              (row, asked))
+        row = instagram("caption", "insights")
+        check("Instagram: neither allowed: the posts are still listed, for the proof that a due post went out",
+              row["media"][0]["title"] == "" and row["media"][0]["views"] is None
+              and row["media"][0]["link"] == "https://example.com/reel/1" and len([f for f in asked if "permalink" in f]) == 3,
+              (row, asked))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]

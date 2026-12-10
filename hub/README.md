@@ -77,7 +77,12 @@ one JSON:
   each channel (the newest 15 Shorts and 15 long videos, and the most viewed of each), the plays of every video on
   TikTok's public page, and the views of the newest 12 Instagram posts. Per account and kind of video the file
   says what a new video gets (`reach`: the median of the newest 10 that had time to be seen, 3 hours on TikTok and
-  a day elsewhere, none older than 14 days), the best one, and the channel's best ever where the platform lists it;
+  a day elsewhere, none older than 14 days), the best one, and the channel's best ever where the platform lists it.
+  For the whole hub it says the day in numbers (`views`): the videos of the last 24 hours that the platforms list,
+  their views so far, how many of those views the 4 most viewed took, how many of the videos that are 3 hours old
+  stayed under 10 views, and the 5 most viewed videos of the last 14 days with their titles (on Instagram the
+  start of the caption). A platform lists 8 to 15 videos per account, so an account that posts more than that in
+  a day is counted short;
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons (a refused post that its project has already given a new time still

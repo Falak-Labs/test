@@ -41,6 +41,8 @@ YT_LISTS = {"shorts": ("UUSH", "UUPS"), "long": ("UULF", "UULP")}
 # first viewers within the hour, YouTube and Instagram take a day), and how far back "new" reaches.
 SETTLED_HOURS = {"tiktok": 3, "instagram": 24, "youtube": 24}
 REACH_DAYS = 14
+# The day's count of videos that went out and were hardly shown: this old, with fewer views than this.
+UNSEEN_AFTER_HOURS, UNSEEN_VIEWS = 3, 10
 
 
 # ---------------------------------------------------------------- helpers
@@ -430,7 +432,8 @@ def instagram_stats(handles):
             row.setdefault("error", str(e)[:160])
         base = "id,permalink,timestamp,media_product_type,like_count,comments_count"
         media = None
-        for fields in (base + ",insights.metric(views,reach)", base):      # views need insights; fall back without
+        # views need insights and the title is the caption: fall back without the caption, then without both
+        for fields in (base + ",caption,insights.metric(views,reach)", base + ",insights.metric(views,reach)", base):
             try:
                 media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields,
                                         limit=IG_MEDIA_LIMIT).get("data", [])
@@ -444,7 +447,8 @@ def instagram_stats(handles):
                        for d in ((m.get("insights") or {}).get("data") or [])}
                 row["media"].append({"link": m.get("permalink"), "at": m.get("timestamp"), "kind": m.get("media_product_type"),
                                      "likes": m.get("like_count"), "comments": m.get("comments_count"),
-                                     "views": ins.get("views"), "reach": ins.get("reach")})
+                                     "views": ins.get("views"), "reach": ins.get("reach"),
+                                     "title": " ".join(str(m.get("caption") or "").split())[:80]})
         out[h.lower()] = row
     return out
 
@@ -497,6 +501,48 @@ def reach_row(kind, videos, settled_hours, top=None):
 def add_reach(a, row):
     if row:
         a.setdefault("reach", []).append(row)
+
+
+def views_summary(projects):
+    """Posted is not seen. From the platforms' own lists of each account's newest videos:
+      videos_24h, views_24h   the videos of the last 24 hours that have a view count, and their views so far
+      top4_views_24h          how many of those views the 4 most viewed took
+      settled_24h, unseen_24h how many of them are at least UNSEEN_AFTER_HOURS old, and how many of those have
+                              fewer than UNSEEN_VIEWS views (they went out and were shown to almost nobody)
+      top                     the 5 most viewed videos of the last REACH_DAYS, so the page can say what worked
+    A platform lists 8 to 15 videos per account, so an account that posts more than that in a day is counted short.
+    A switched-off project is left out. None when no platform gave a view count."""
+    vids, listed = [], set()
+    for p in projects:
+        if not p.get("enabled", True):
+            continue
+        for a in p["accounts"]:
+            if a["platform"] == "youtube" and any(a.get(k) for k in YT_LISTS):
+                lists = [(k, a[k].get("recent")) for k in YT_LISTS if a.get(k)]     # Shorts and long videos apart
+            else:
+                lists = [(None, a.get("recent"))]       # TikTok, Instagram, or only the channel's plain feed
+            for kind, lst in lists:
+                for v in lst or []:
+                    t = parse_time(v.get("at"))
+                    key = (a["platform"], v.get("link") or id(v))
+                    if not t or t > NOW or not isinstance(v.get("views"), int) or key in listed:
+                        continue
+                    listed.add(key)
+                    vids.append((t, v, p, a, kind))
+    if not vids:
+        return None
+    day = sorted(((v["views"], NOW - t) for t, v, *_ in vids if NOW - t <= dt.timedelta(hours=24)),
+                 key=lambda x: -x[0])
+    settled = [views for views, age in day if age >= dt.timedelta(hours=UNSEEN_AFTER_HOURS)]
+    recent = sorted((x for x in vids if NOW - x[0] <= dt.timedelta(days=REACH_DAYS)),
+                    key=lambda x: (-x[1]["views"], x[0]))[:5]
+    return {"videos_24h": len(day), "views_24h": sum(views for views, _ in day),
+            "top4_views_24h": sum(views for views, _ in day[:4]),
+            "settled_24h": len(settled), "unseen_24h": sum(1 for views in settled if views < UNSEEN_VIEWS),
+            "top": [{"project": p.get("title") or p.get("name"), "platform": a["platform"], "lang": a.get("lang"),
+                     "kind": kind, "at": iso(t), "views": v["views"], "link": v.get("link"),
+                     "title": " ".join(str(v.get("title") or "").split())[:80]}
+                    for t, v, p, a, kind in recent]}
 
 
 # ---------------------------------------------------------------- history (one snapshot a day, for growth)
@@ -1102,9 +1148,11 @@ def main():
                 settle(a, [parse_time(m["at"]) for m in media])
                 apply_instagram_media(a, [parse_time(m["at"]) for m in media],
                                       len(row.get("media") or []) < IG_MEDIA_LIMIT)
+                # every listed post, not only a few: the day's numbers (views_summary) are counted from this list
                 a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
-                                "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments")}
-                               for m in media[:8]]
+                                "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments"),
+                                "title": m.get("title") or ""}
+                               for m in media]
                 views = [m["views"] for m in media if m.get("views") is not None]
                 if views:
                     a["recent_views"], a["recent_videos"] = sum(views), len(views)
@@ -1147,6 +1195,9 @@ def main():
         "youtube_partner_bar": {"until_2027_02_01": "1,000 subscribers + 4,000 watch hours in 12 months",
                                 "from_2027_02_01": "8,000 watch hours in 365 days, or 20M Shorts views in 90 days"},
     }
+    seen = views_summary(projects)
+    if seen:
+        data["views"] = seen
     data["warnings"] = warnings(projects, wf, budget)
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
@@ -1162,6 +1213,12 @@ def main():
                     print(f"       {r['kind']:<7} a new one gets {r['typical'] if r['typical'] is not None else '-'}"
                           f" views (last {r['videos']}: {r['views']}), best {(r['best'] or {}).get('views')}"
                           f"{', DROP ' + str(r['drop']) if r.get('drop') else ''}")
+        if seen:
+            print(f"views: {seen['videos_24h']} videos in 24 h got {seen['views_24h']} views, {seen['top4_views_24h']} "
+                  f"of them on the 4 most viewed; {seen['unseen_24h']} of {seen['settled_24h']} that are "
+                  f"{UNSEEN_AFTER_HOURS} h old have under {UNSEEN_VIEWS}")
+            for v in seen["top"]:
+                print(f"  {v['views']:>7} {v['project']} {v['lang']} {v['platform']} {v['kind'] or ''} {v['at']} {v['link']}")
         print(f"warnings: {len(data['warnings'])}")
         for w in data["warnings"][:30]:
             print(f"  [{w['level']}] {w['text']}")
