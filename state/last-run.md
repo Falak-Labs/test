@@ -1,4 +1,4 @@
-# Last posting run 2026-12-10T20:26:06+00:00
+# Last posting run 2026-12-10T23:16:10+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -207,10 +207,9 @@
 - ep131-velcro ar.youtube: on hold in posts/ep131-velcro.yml
 - ep132-manhole en.youtube: on hold in posts/ep132-manhole.yml
 - ep132-manhole ar.youtube: on hold in posts/ep132-manhole.yml
-- ep132-manhole ar.tiktok: scheduled (Fri 11 Dec 02:00 UTC) id 6b1b0ae187a8e6ef897079df
 - ep133-parachute en.youtube: on hold in posts/ep133-parachute.yml
 - ep133-parachute ar.youtube: on hold in posts/ep133-parachute.yml
-- ep133-parachute ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep133-parachute ar.tiktok: scheduled (Fri 11 Dec 08:00 UTC) id 6b1b32bc530e41ba4fe0d213
 - sm12 en.youtube: on hold in posts/sm12.yml
 - sm12 en.tiktok: on hold in posts/sm12.yml
 - sm12 ar.youtube: on hold in posts/sm12.yml
@@ -272,11 +271,10 @@
 - sm15 ar.youtube: on hold in posts/sm15.yml
 - sm15 ar.tiktok: on hold in posts/sm15.yml
 - ep152-nightmirror en.youtube: on hold in posts/ep152-nightmirror.yml
-- ep152-nightmirror en.tiktok: scheduled (Fri 11 Dec 16:00 UTC) id 6b1b0ae3299f10b829ec75df
 - ep152-nightmirror ar.youtube: on hold in posts/ep152-nightmirror.yml
 - ep152-nightmirror ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep153-polarized en.youtube: on hold in posts/ep153-polarized.yml
-- ep153-polarized en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep153-polarized en.tiktok: scheduled (Fri 11 Dec 18:00 UTC) id 6b1b32be530e41ba4fe0d216
 - ep153-polarized ar.youtube: on hold in posts/ep153-polarized.yml
 - ep153-polarized ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep154-freezerburn en.youtube: on hold in posts/ep154-freezerburn.yml
@@ -407,6 +405,10 @@
 - ep181-chessclock en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep181-chessclock ar.youtube: on hold in posts/ep181-chessclock.yml
 - ep181-chessclock ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- sm20 en.youtube: on hold in posts/sm20.yml
+- sm20 en.tiktok: on hold in posts/sm20.yml
+- sm20 ar.youtube: on hold in posts/sm20.yml
+- sm20 ar.tiktok: on hold in posts/sm20.yml
 - ep182-steadycamera en.youtube: on hold in posts/ep182-steadycamera.yml
 - ep182-steadycamera en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep182-steadycamera ar.youtube: on hold in posts/ep182-steadycamera.yml
@@ -427,5 +429,5 @@
 - ep186-enginevalve en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep186-enginevalve ar.youtube: on hold in posts/ep186-enginevalve.yml
 - ep186-enginevalve ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=528; t=35579, "30d"; r=2937; t=2542010; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=549; t=35581, "30d"; r=2950; t=2549511; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=511; t=25376, "30d"; r=2920; t=2531807; ratelimit-policy="15m"; q=1
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=534; t=25378, "30d"; r=2935; t=2539308; ratelimit-policy="15m"; q=1
