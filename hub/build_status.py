@@ -1,0 +1,644 @@
+#!/usr/bin/env python3
+"""Build status/dashboard.json: every project, every account, in one file. No model, no secrets needed.
+
+Reads projects.yml and each projects/<name>/project.yml, then each project's existing queue and state files (through
+small adapters, so nothing has to move), YouTube's public channel feeds (latest uploads and their views), the last run
+of every workflow the projects use, the ElevenLabs budget and usage log, and each project's state/runs.jsonl.
+
+    python hub/build_status.py            write status/dashboard.json
+    python hub/build_status.py --print    also print a short summary
+
+Runs in GitHub Actions every 30 minutes (.github/workflows/hub-status.yml). The dashboard page reads the JSON from
+GitHub Pages / raw.githubusercontent.com, so "live" means up to about 30 minutes old.
+"""
+import datetime as dt
+import glob
+import json
+import os
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+import yaml
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, "status", "dashboard.json")
+NOW = dt.datetime.now(dt.timezone.utc)
+REPO = os.environ.get("GITHUB_REPOSITORY", "Falak-Labs/test")
+PLATFORMS = ("youtube", "instagram", "tiktok")
+SENT = {"sent", "published"}
+WAITING = {"scheduled", "publishing", "pending", "queued"}
+
+
+# ---------------------------------------------------------------- helpers
+
+def load_yaml(path):
+    with open(path, encoding="utf-8") as fh:
+        return yaml.safe_load(fh) or {}
+
+
+def load_json(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def parse_time(v):
+    """ISO time (with Z, offset or none = UTC) -> aware datetime, or None."""
+    if not v:
+        return None
+    if isinstance(v, dt.datetime):
+        return v if v.tzinfo else v.replace(tzinfo=dt.timezone.utc)
+    if isinstance(v, dt.date):
+        return dt.datetime.combine(v, dt.time(0), dt.timezone.utc)
+    s = str(v).strip().replace("Z", "+00:00")
+    s = re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", s)            # Meta writes +0000
+    if re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d\+00:00", s):
+        s = s.replace("+00:00", ":00+00:00")
+    try:
+        t = dt.datetime.fromisoformat(s)
+    except ValueError:
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)
+
+
+def iso(t):
+    return t.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z") if t else None
+
+
+def http_get(url, headers=None, timeout=20):
+    try:
+        import requests
+        r = requests.get(url, headers=headers or {}, timeout=timeout)
+        return r.status_code, r.text
+    except Exception as e:                       # network is best effort: the dashboard still builds without it
+        return 0, str(e)[:200]
+
+
+# ---------------------------------------------------------------- per-post events from state and queue files
+
+def events_from_state(src):
+    """Yield (slug, lang, platform, event) from state files. event = {status, at, link, error}."""
+    fmt = src.get("format")
+    for path in sorted(glob.glob(os.path.join(ROOT, src["glob"]))):
+        slug = os.path.splitext(os.path.basename(path))[0]
+        j = load_json(path)
+        if fmt == "targets-json":
+            for key, t in (j.get("targets") or {}).items():
+                if "." not in key or not isinstance(t, dict):
+                    continue
+                lang, platform = key.split(".", 1)
+                status = t.get("status") or ("error" if t.get("error") or t.get("lastError") else
+                                             "publishing" if t.get("container") else "")
+                when = t.get("sentAt") or t.get("planned") or t.get("dueAt") or t.get("at") or t.get("triedAt") \
+                    or t.get("created")
+                yield slug, lang, platform, {
+                    "status": status, "at": parse_time(when), "link": t.get("link"),
+                    "error": t.get("error") or t.get("lastError"), "via": t.get("via") or "buffer",
+                    "tried": parse_time(t.get("triedAt") or t.get("at") or t.get("created"))}
+        elif fmt == "lang-json":                 # scary/ig_state: {lang: {container, media_id, link, published, error}}
+            for lang, t in j.items():
+                if not isinstance(t, dict):
+                    continue
+                status = "sent" if t.get("published") else "error" if t.get("error") else "publishing"
+                yield slug, lang, src.get("platform", "instagram"), {
+                    "status": status, "at": parse_time(t.get("published")), "link": t.get("link"),
+                    "error": t.get("error"), "via": "meta-api", "tried": None}
+
+
+def queue_items(src, langs):
+    """Yield (slug, lang, platform, at, held) for every queued post."""
+    fmt = src.get("format")
+    for path in sorted(glob.glob(os.path.join(ROOT, src["glob"]))):
+        slug = os.path.splitext(os.path.basename(path))[0]
+        if fmt == "posts-yml":
+            try:
+                ep = load_yaml(path)
+            except yaml.YAMLError:
+                continue
+            hold = set(ep.get("hold") or [])
+            for lang in langs:
+                d = ep.get(lang)
+                if not isinstance(d, dict):
+                    continue
+                at = d.get("at")
+                for platform in PLATFORMS:
+                    t = at.get(platform) or at.get("default") if isinstance(at, dict) else at
+                    t = parse_time(t) or parse_time(ep.get("date"))
+                    yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold
+        elif fmt in ("json-queue", "hub-queue"):
+            j = load_yaml(path) if path.endswith((".yml", ".yaml")) else load_json(path)
+            slug = j.get("slug") or j.get("id") or slug
+            for lang in langs:
+                d = j.get(lang)
+                if not isinstance(d, dict):
+                    continue
+                at = d.get("at")
+                for platform in d.get("platforms") or ("instagram", "tiktok"):
+                    t = at.get(platform) if isinstance(at, dict) else at
+                    yield slug, lang, platform, parse_time(t), platform in (d.get("hold") or [])
+
+
+# ---------------------------------------------------------------- YouTube public data (no sign-in, no key)
+
+def youtube_feed(channel_id):
+    """Latest uploads from YouTube's public feed: [{title, link, published, views}]. Empty if unreachable."""
+    code, text = http_get(f"https://www.youtube.com/feeds/videos.xml?channel_id={channel_id}")
+    if code != 200:
+        return None
+    ns = {"a": "http://www.w3.org/2005/Atom", "m": "http://search.yahoo.com/mrss/",
+          "yt": "http://www.youtube.com/xml/schemas/2015"}
+    try:
+        root = ET.fromstring(text)
+    except ET.ParseError:
+        return None
+    out = []
+    for e in root.findall("a:entry", ns):
+        stats = e.find("m:group/m:community/m:statistics", ns)
+        link = e.find("a:link", ns)
+        out.append({"title": (e.findtext("a:title", "", ns) or "").strip(),
+                    "link": link.get("href") if link is not None else None,
+                    "published": e.findtext("a:published", None, ns),
+                    "views": int(stats.get("views")) if stats is not None and stats.get("views") else None})
+    return out
+
+
+def youtube_subscribers(channel_id):
+    """Subscriber count text from the public channel page (best effort; YouTube may change the page)."""
+    code, text = http_get(f"https://www.youtube.com/channel/{channel_id}",
+                          headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9"})
+    if code != 200:
+        return None
+    m = re.search(r'"subscriberCountText":\{.{0,300}?"simpleText":"([^"]+)"', text, re.S) or \
+        re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', text) or \
+        re.search(r'"([0-9.,]+[KMB]? subscribers?)"', text)
+    return parse_count(m.group(1)) if m else None
+
+
+def parse_count(text):
+    """'69 subscribers' -> 69, '1,234 subscribers' -> 1234, '1.2K subscribers' -> 1200. None if it is not a count."""
+    m = re.match(r"\s*([\d.,]+)\s*([KMB]?)", str(text).replace("\u00a0", " "))
+    if not m:
+        return None
+    num, unit = m.group(1), m.group(2)
+    try:
+        if unit:
+            return int(round(float(num.replace(",", "")) * {"K": 1e3, "M": 1e6, "B": 1e9}[unit]))
+        return int(re.sub(r"[.,]", "", num))
+    except ValueError:
+        return None
+
+
+# ---------------------------------------------------------------- Instagram numbers from Meta (needs IG_ACCOUNTS)
+
+def instagram_stats(handles):
+    """Per handle: followers, number of posts, today's publishing quota and the latest posts with their links.
+    Only when the secret IG_ACCOUNTS is in the environment (GitHub Actions) and scripts/ig_secret.py exists.
+    The token is never printed; error texts come back masked."""
+    if not os.environ.get("IG_ACCOUNTS"):
+        return {}
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    try:
+        import ig_secret
+    except ImportError:
+        return {}
+    creds = ig_secret.load()
+    if not creds.any_token():
+        return {}
+    ids = ig_secret.resolve_ids(creds, handles, save=False)
+    out = {}
+    for h in handles:
+        i = ids.get(h.lower())
+        if not i:
+            out[h.lower()] = {"error": "account id not found"}
+            continue
+        tok, row = creds.token_for(h), {}
+        try:
+            a = ig_secret.graph(creds, "GET", i, token=tok, fields="followers_count,media_count")
+            row["followers"], row["media_count"] = a.get("followers_count"), a.get("media_count")
+        except RuntimeError as e:
+            row["error"] = str(e)[:160]
+        try:
+            q = ig_secret.graph(creds, "GET", f"{i}/content_publishing_limit", token=tok, fields="quota_usage,config")
+            q = (q.get("data") or [{}])[0]
+            row["quota_used"], row["quota_total"] = q.get("quota_usage"), (q.get("config") or {}).get("quota_total")
+        except RuntimeError as e:
+            row.setdefault("error", str(e)[:160])
+        base = "id,permalink,timestamp,media_product_type,like_count,comments_count"
+        media = None
+        for fields in (base + ",insights.metric(views,reach)", base):      # views need insights; fall back without
+            try:
+                media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields, limit=12).get("data", [])
+                break
+            except RuntimeError as e:
+                row["media_note"] = str(e)[:160]
+        if media is not None:
+            row["media"] = []
+            for m in media:
+                ins = {d.get("name"): (d.get("values") or [{}])[0].get("value")
+                       for d in ((m.get("insights") or {}).get("data") or [])}
+                row["media"].append({"link": m.get("permalink"), "at": m.get("timestamp"), "kind": m.get("media_product_type"),
+                                     "likes": m.get("like_count"), "comments": m.get("comments_count"),
+                                     "views": ins.get("views"), "reach": ins.get("reach")})
+        out[h.lower()] = row
+    return out
+
+
+# ---------------------------------------------------------------- history (one snapshot a day, for growth)
+
+def update_history(projects, credits=None):
+    """status/history.json: {date: {account key: {subs|followers, views}}} in the hub's time zone, 120 days kept.
+    The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day.
+    The key "_elevenlabs" keeps the day's first and latest reading of the month's used credits."""
+    path = os.path.join(ROOT, "status", "history.json")
+    hist = load_json(path) if os.path.exists(path) else {}
+    try:
+        from zoneinfo import ZoneInfo
+        today = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:
+        today = NOW.date().isoformat()
+    snap = hist.get(today, {})
+    for p in projects:
+        for a in p["accounts"]:
+            key = f"{p['name']}.{a['lang']}.{a['platform']}"
+            v = {k: a[k] for k in ("subscribers", "followers", "recent_views", "media_count") if a.get(k) is not None}
+            if v:
+                snap[key] = v
+    if credits and isinstance(credits.get("used"), int):
+        e = dict(snap.get("_elevenlabs") or {})
+        e.setdefault("first", credits["used"])
+        if credits["used"] < e["first"]:           # the month's counter started again during this day
+            e["first"] = 0
+        e["used"] = credits["used"]
+        snap["_elevenlabs"] = e
+    if snap:
+        hist[today] = snap
+    for day in sorted(hist)[:-120]:
+        del hist[day]
+    days = sorted(d for d in hist if d < today)
+    for p in projects:
+        for a in p["accounts"]:
+            key = f"{p['name']}.{a['lang']}.{a['platform']}"
+            metric = "subscribers" if a["platform"] == "youtube" else "followers"
+            now_v = a.get(metric)
+            if now_v is None:
+                continue
+            for label, back in (("change_1d", 1), ("change_7d", 7)):
+                target = (dt.date.fromisoformat(today) - dt.timedelta(days=back)).isoformat()
+                older = [d for d in days if d <= target]
+                if older and hist[older[-1]].get(key, {}).get(metric) is not None:
+                    a[label] = now_v - hist[older[-1]][key][metric]
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(hist, fh, ensure_ascii=False, indent=0, sort_keys=True)
+    return len(hist)
+
+
+# ---------------------------------------------------------------- workflows (GitHub Actions)
+
+def workflow_runs(names):
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    hdr = {"Accept": "application/vnd.github+json"}
+    if token:
+        hdr["Authorization"] = f"Bearer {token}"
+    out = {}
+    for wf in names:
+        code, text = http_get(f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/runs?per_page=5"
+                              "&exclude_pull_requests=true", headers=hdr)
+        if code != 200:
+            out[wf] = {"error": f"HTTP {code}"}
+            continue
+        runs = [r for r in json.loads(text).get("workflow_runs", []) if r.get("status") == "completed"]
+        if not runs:
+            out[wf] = {"last": None}
+            continue
+        r = runs[0]
+        out[wf] = {"last": r.get("updated_at"), "conclusion": r.get("conclusion"), "url": r.get("html_url"),
+                   "event": r.get("event"), "failures_of_last5": sum(x.get("conclusion") == "failure" for x in runs)}
+    return out
+
+
+# ---------------------------------------------------------------- budgets
+
+def elevenlabs_live():
+    """The month's credits straight from ElevenLabs (the call costs nothing). The key comes from ELEVENLABS_API_KEY,
+    is sent only to api.elevenlabs.io and is never printed or written; an error keeps only its kind."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not key:
+        return {"error": "ELEVENLABS_API_KEY is not set for this run"}
+    try:
+        import requests
+        r = requests.get("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": key}, timeout=20)
+    except Exception as e:
+        return {"error": type(e).__name__}
+    if r.status_code != 200:
+        return {"error": f"ElevenLabs answered HTTP {r.status_code}"}
+    try:
+        sub = r.json()
+    except ValueError:
+        return {"error": "the answer was not JSON"}
+    used, limit, reset = sub.get("character_count"), sub.get("character_limit"), sub.get("next_character_count_reset_unix")
+    if not isinstance(used, int) or not isinstance(limit, int):
+        return {"error": "the answer had no credit numbers"}
+    return {"used": used, "limit": limit, "left": limit - used, "plan": sub.get("tier"),
+            "resets_at": iso(dt.datetime.fromtimestamp(reset, dt.timezone.utc)) if isinstance(reset, int) else None}
+
+
+def credit_pace(hist, today):
+    """Credits used per day, measured from the daily readings in history (up to the last 7 full days)."""
+    days = sorted(d for d, v in hist.items() if isinstance(v, dict) and isinstance((v.get("_elevenlabs") or {}).get("first"), int)
+                  and d <= today)
+    steps = []
+    for a, b in zip(days, days[1:]):
+        gap = (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
+        diff = hist[b]["_elevenlabs"]["first"] - hist[a]["_elevenlabs"]["first"]
+        if gap >= 1 and diff >= 0:                 # a negative step is the monthly reset: skip it
+            steps.append(diff / gap)
+    steps = steps[-7:]
+    return (round(sum(steps) / len(steps)) if steps else None), len(steps)
+
+
+def elevenlabs(live=None):
+    b = load_yaml(os.path.join(ROOT, "budgets", "elevenlabs.yml"))
+    live = live or {}
+    used_today, last = {}, None
+    log = os.path.join(ROOT, "budgets", "elevenlabs-usage.jsonl")
+    if os.path.exists(log):
+        for line in open(log, encoding="utf-8"):
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            t = parse_time(r.get("at"))
+            if t and t.date() == NOW.date():
+                used_today[r.get("project", "?")] = used_today.get(r.get("project", "?"), 0) + int(r.get("chars", 0))
+            if r.get("left") is not None:
+                last = r
+    lines = {k: v for k, v in (b.get("projects") or {}).items() if isinstance(v, (int, float))}
+    out = {"plan": b.get("plan"), "monthly": b.get("monthly_characters"), "reset_day": b.get("reset_day"),
+           "allowance_per_day": b.get("projects", {}), "budget_per_day": sum(lines.values()),
+           "used_today": used_today,
+           "left": last.get("left") if last else None, "left_at": last.get("at") if last else None,
+           "warn_below_month": b.get("warn_below_month"), "until_reset": b.get("until_reset") or {}}
+    if live.get("left") is not None:
+        out.update({"left": live["left"], "left_at": iso(NOW), "used": live["used"], "monthly": live["limit"],
+                    "resets_at": live.get("resets_at")})
+    elif live.get("error"):
+        out["live_error"] = live["error"]
+    policy = out["until_reset"]
+    hist = load_json(os.path.join(ROOT, "status", "history.json"))
+    try:
+        from zoneinfo import ZoneInfo
+        today = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:
+        today = NOW.date().isoformat()
+    measured, n = credit_pace(hist, today)
+    first_today = ((hist.get(today) or {}).get("_elevenlabs") or {}).get("first")
+    if isinstance(first_today, int) and isinstance(out.get("used"), int):
+        out["used_today_total"] = max(0, out["used"] - first_today)      # since the first reading of the day
+    out["pace_per_day"] = measured if measured is not None else policy.get("recent_pace_per_day")
+    out["pace_days_measured"] = n
+    reset = parse_time(out.get("resets_at"))
+    if out.get("left") is not None and reset and reset > NOW:
+        days_left = (reset - NOW).total_seconds() / 86400
+        out["days_to_reset"] = round(days_left, 1)
+        out["fits_per_day"] = int(out["left"] / days_left)                # a pace that needs no top-up
+        price = policy.get("topup_usd_per_10k")
+        for name, pace in (("at_budget", out["budget_per_day"]), ("at_pace", out["pace_per_day"])):
+            if not pace:
+                continue
+            empty = NOW + dt.timedelta(days=out["left"] / pace)
+            short = max(0, int(pace * days_left - out["left"]))
+            row = {"per_day": pace, "runs_out": iso(empty) if empty < reset else None, "short": short}
+            if price is not None:
+                row["topup_usd"] = round(short / 10000 * price, 2)
+            out[name] = row
+    return out
+
+
+def buffer_quota():
+    q = load_json(os.path.join(ROOT, "state", "buffer-quota.json"))
+    return q or None
+
+
+# ---------------------------------------------------------------- one project
+
+def runs_log(name, limit=20):
+    path = os.path.join(ROOT, "projects", name, "state", "runs.jsonl")
+    if not os.path.exists(path):
+        return []
+    rows = []
+    for line in open(path, encoding="utf-8"):
+        try:
+            rows.append(json.loads(line))
+        except ValueError:
+            pass
+    return rows[-limit:]
+
+
+def build_project(entry, online=True):
+    name = entry["name"]
+    pfile = os.path.join(ROOT, "projects", name, "project.yml")
+    p = load_yaml(pfile) if os.path.exists(pfile) else {}
+    langs = list((p.get("langs") or {}).keys())
+    accounts = {}
+    for a in p.get("accounts") or []:
+        key = f"{a['lang']}.{a['platform']}"
+        accounts[key] = {"lang": a["lang"], "platform": a["platform"], "handle": a.get("handle"),
+                         "id": a.get("id"), "last_post": None, "next_post": None, "posted_24h": 0,
+                         "failed_24h": 0, "last_error": None, "waiting": 0}
+    src = p.get("sources") or {}
+    states = src.get("state") or []
+    states = states if isinstance(states, list) else [states]
+    seen = {}                                     # (slug, lang, platform) -> status, to avoid queue double counting
+    for s in states:
+        for slug, lang, platform, ev in events_from_state(s):
+            acc = accounts.get(f"{lang}.{platform}")
+            if acc is None:
+                continue
+            prev = seen.get((slug, lang, platform))
+            if prev in SENT:
+                continue
+            seen[(slug, lang, platform)] = ev["status"]
+            t = ev["at"]
+            if ev["status"] in SENT and t:
+                if not acc["last_post"] or t > parse_time(acc["last_post"]["at"]):
+                    acc["last_post"] = {"slug": slug, "at": iso(t), "link": ev["link"], "via": ev["via"]}
+                if NOW - t <= dt.timedelta(hours=24):
+                    acc["posted_24h"] += 1
+            elif ev["status"] in WAITING and t and t <= NOW - dt.timedelta(hours=2):
+                # handed to Buffer for a time that has passed, but no run has written back "sent" yet
+                lu = acc.get("last_unconfirmed")
+                if not lu or t > parse_time(lu["at"]):
+                    acc["last_unconfirmed"] = {"slug": slug, "at": iso(t), "via": ev["via"]}
+            elif ev["status"] in WAITING and t:
+                acc["waiting"] += 1
+                if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
+                    acc["next_post"] = {"slug": slug, "at": iso(t), "via": ev["via"]}
+            elif ev["status"] == "error":
+                tt = ev["tried"] or t
+                if tt and NOW - tt <= dt.timedelta(hours=24):
+                    acc["failed_24h"] += 1
+                    acc["last_error"] = {"slug": slug, "at": iso(tt), "error": (ev["error"] or "")[:200]}
+    ledger = src.get("youtube_ledger")
+    if ledger:                                    # Build-It's own record of Studio uploads
+        by_name = {(v or {}).get("account_name", "").lower(): k for k, v in (p.get("langs") or {}).items()}
+        for u in load_json(os.path.join(ROOT, ledger)).get("uploads", []):
+            lang = by_name.get(str(u.get("channel", "")).lower())
+            acc = accounts.get(f"{lang}.youtube")
+            t = parse_time(u.get("at"))
+            if not acc or not t:
+                continue
+            if not acc["last_post"] or t > parse_time(acc["last_post"]["at"]):
+                acc["last_post"] = {"slug": u.get("key"), "at": iso(t), "link": f"https://youtu.be/{u.get('id')}",
+                                    "via": "studio"}
+            if NOW - t <= dt.timedelta(hours=24):
+                acc["posted_24h"] += 1
+    q = src.get("queue")
+    if q:
+        for slug, lang, platform, t, held in queue_items(q, langs):
+            acc = accounts.get(f"{lang}.{platform}")
+            if acc is None or held or not t or t < NOW - dt.timedelta(hours=2):
+                continue
+            if seen.get((slug, lang, platform)) in SENT | WAITING:
+                continue
+            acc["waiting"] += 1
+            if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
+                acc["next_post"] = {"slug": slug, "at": iso(t), "via": "queue"}
+    # YouTube: public feed of each channel (covers Studio uploads that no state file records)
+    if online:
+        for acc in accounts.values():
+            if acc["platform"] != "youtube" or not acc.get("id"):
+                continue
+            feed = youtube_feed(acc["id"])
+            if feed is None:
+                acc["youtube_feed"] = "unreachable"
+                continue
+            if feed:
+                top = feed[0]
+                acc["last_post"] = {"slug": top["title"], "at": iso(parse_time(top["published"])), "link": top["link"],
+                                    "via": "youtube"}
+                acc["recent"] = [{"at": iso(parse_time(v["published"])), "link": v["link"], "title": v["title"],
+                                  "views": v["views"]} for v in feed[:8]]
+                acc["posted_24h"] = sum(1 for v in feed if (t := parse_time(v["published"])) and NOW - t <= dt.timedelta(hours=24))
+                acc["recent_views"] = sum(v["views"] or 0 for v in feed)
+                acc["recent_videos"] = len(feed)
+                best = max(feed, key=lambda v: v["views"] or 0)
+                acc["best_recent"] = {"title": best["title"], "link": best["link"], "views": best["views"]}
+            acc["subscribers"] = youtube_subscribers(acc["id"])
+    return {
+        "name": name, "title": p.get("title") or entry.get("title"), "enabled": entry.get("enabled", True),
+        "series": p.get("series"), "daily_output": p.get("daily_output"), "youtube_slot": p.get("youtube_slot"),
+        "routines": p.get("routines") or [], "workflows": p.get("workflows") or [],
+        "elevenlabs_per_day": (p.get("budget") or {}).get("elevenlabs_per_day"),
+        "accounts": list(accounts.values()), "runs": runs_log(name),
+    }
+
+
+# ---------------------------------------------------------------- warnings
+
+def warnings(projects, wf, budget):
+    out = []
+    for p in projects:
+        if not p["enabled"]:
+            continue
+        for a in p["accounts"]:
+            label = f"{p['title']} {a['lang']} {a['platform']}"
+            if a["failed_24h"]:
+                out.append({"level": "error", "project": p["name"],
+                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {(a['last_error'] or {}).get('error', '')[:120]}"})
+            last = parse_time((a["last_post"] or {}).get("at"))
+            lu = parse_time((a.get("last_unconfirmed") or {}).get("at"))
+            if lu and (not last or lu > last):
+                last = lu
+            if not last or NOW - last > dt.timedelta(hours=36):
+                out.append({"level": "warn", "project": p["name"],
+                            "text": f"{label}: nothing posted for {'ever' if not last else str((NOW - last).days) + ' d ' + str((NOW - last).seconds // 3600) + ' h'}"})
+            if a["platform"] != "youtube" and not a["next_post"]:
+                out.append({"level": "warn", "project": p["name"], "text": f"{label}: nothing queued"})
+    for name, r in wf.items():
+        if r.get("conclusion") == "failure":
+            out.append({"level": "error", "project": "hub", "text": f"workflow {name}: last run failed ({r.get('last')})",
+                        "link": r.get("url")})
+    left = budget.get("left")
+    if left is not None and budget.get("warn_below_month") and left < budget["warn_below_month"]:
+        out.append({"level": "error", "project": "hub", "text": f"ElevenLabs: only {left} characters left this month"})
+    if budget.get("live_error"):
+        out.append({"level": "warn", "project": "hub", "text": f"ElevenLabs credits could not be read: {budget['live_error']}"})
+    fc = budget.get("at_pace") or budget.get("at_budget") or {}
+    empty = parse_time(fc.get("runs_out"))
+    if empty:                                       # the credits end before the month starts again
+        days = (empty - NOW).total_seconds() / 86400
+        near = days <= float((budget.get("until_reset") or {}).get("warn_days_before_empty") or 2)
+        cost = f", about ${fc['topup_usd']:.2f}" if fc.get("topup_usd") is not None else ""
+        out.append({"level": "error" if near else "warn", "project": "hub",
+                    "text": f"ElevenLabs: at {fc['per_day']:,} a day the credits run out in {days:.1f} days, before the reset. "
+                            f"To reach the reset add about {fc['short']:,} credits{cost}"})
+    for proj, used in budget.get("used_today", {}).items():
+        allow = (budget.get("allowance_per_day") or {}).get(proj)
+        if allow and used > allow:
+            out.append({"level": "warn", "project": proj, "text": f"ElevenLabs: {used} used today, over its {allow} line"})
+    return out
+
+
+def main():
+    online = os.environ.get("HUB_OFFLINE") != "1"
+    reg = load_yaml(os.path.join(ROOT, "projects.yml"))
+    projects = [build_project(e, online) for e in reg.get("projects", [])]
+    ig_handles = [a["handle"] for p in projects if p["enabled"] for a in p["accounts"] if a["platform"] == "instagram"]
+    ig = instagram_stats(ig_handles) if online else {}
+    for p in projects:
+        for a in p["accounts"]:
+            row = ig.get(str(a.get("handle", "")).lower()) if a["platform"] == "instagram" else None
+            if not row:
+                continue
+            for k in ("followers", "media_count", "quota_used", "quota_total"):
+                if row.get(k) is not None:
+                    a[k] = row[k]
+            if row.get("error"):
+                a["api_error"] = row["error"]
+            media = [m for m in row.get("media") or [] if parse_time(m.get("at"))]
+            if media:                              # what is really on the account, whichever route posted it
+                media.sort(key=lambda m: parse_time(m["at"]), reverse=True)
+                a["last_post"] = {"slug": media[0].get("kind") or "post", "at": iso(parse_time(media[0]["at"])),
+                                  "link": media[0].get("link"), "via": "instagram"}
+                a["posted_24h"] = sum(1 for m in media if NOW - parse_time(m["at"]) <= dt.timedelta(hours=24))
+                a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
+                                "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments")}
+                               for m in media[:8]]
+                views = [m["views"] for m in media if m.get("views") is not None]
+                if views:
+                    a["recent_views"], a["recent_videos"] = sum(views), len(views)
+    live = elevenlabs_live() if online else {}
+    history_days = update_history(projects, live) if online else 0
+    wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]})
+    wf = workflow_runs(wf_names) if online else {}
+    budget = elevenlabs(live)
+    data = {
+        "generated": iso(NOW), "timezone": (reg.get("hub") or {}).get("timezone", "America/Los_Angeles"),
+        "history_days": history_days,
+        "projects": projects, "workflows": wf, "elevenlabs": budget, "buffer_quota": buffer_quota(),
+        "youtube_timetable": load_yaml(os.path.join(ROOT, "hub", "youtube-timetable.yml")).get("slots", []),
+        "youtube_partner_bar": {"until_2027_02_01": "1,000 subscribers + 4,000 watch hours in 12 months",
+                                "from_2027_02_01": "8,000 watch hours in 365 days, or 20M Shorts views in 90 days"},
+    }
+    data["warnings"] = warnings(projects, wf, budget)
+    os.makedirs(os.path.dirname(OUT), exist_ok=True)
+    with open(OUT, "w", encoding="utf-8") as fh:
+        json.dump(data, fh, ensure_ascii=False, indent=1, default=str)
+    if "--print" in sys.argv:
+        for p in projects:
+            print(f"== {p['title']} ({'on' if p['enabled'] else 'off'})")
+            for a in p["accounts"]:
+                lp, np = a["last_post"] or {}, a["next_post"] or {}
+                print(f"  {a['lang']:>2} {a['platform']:<9} last {lp.get('at') or '-':<22} next {np.get('at') or '-':<22}"
+                      f" 24h ok {a['posted_24h']} failed {a['failed_24h']}")
+        print(f"warnings: {len(data['warnings'])}")
+        for w in data["warnings"][:30]:
+            print(f"  [{w['level']}] {w['text']}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,25 @@
+name: dark-told-me
+title: The Dark Told Me
+series: one true-ish horror story a day, told in 3 parts, EN + AR
+langs:
+  en: {label: English, zone: America/New_York}
+  ar: {label: Arabic, zone: Africa/Cairo}
+accounts:
+  - {lang: en, platform: youtube,   handle: TheDarkToldMe,   id: UCXm0SVD8jw0hv7dhL2KsjXA}
+  - {lang: ar, platform: youtube,   handle: TheDarkToldMeAR, id: UCzwjwEz-9pso6UiPg9-6QSA}
+  - {lang: en, platform: instagram, handle: thedarktoldme, ig_user_id: "17841427457587336"}
+  - {lang: ar, platform: instagram, handle: thedarktoldmear, ig_user_id: "17841411855247747"}
+  - {lang: en, platform: tiktok,    handle: thedarktoldme}
+  - {lang: ar, platform: tiktok,    handle: thedarktoldmear}
+sources:
+  queue:   {format: json-queue,   glob: "scary/queue/*.json"}
+  state:   [{format: targets-json, glob: "scary/state/*.json"}, {format: lang-json, glob: "scary/ig_state/*.json", platform: instagram}]
+workflows: [scary-post.yml, scary-ig.yml, scary-clock.yml]
+routines:
+  - {name: Daily round (needs alex-EVO-X3), kind: reminder, match: "^Scary (daily )?round", at: "13:40"}
+daily_output: 1 story = 2 long videos + 6 Shorts
+youtube_slot: "13:45-15:15 PT (EN, then AR)"
+budget:
+  elevenlabs_per_day: 5500
+pictures: Higgsfield free Unlimited until 2027-01-13 (never spend credits)
+playbook: projects/dark-told-me/PLAYBOOK.md

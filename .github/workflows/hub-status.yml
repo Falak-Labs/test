@@ -1,0 +1,89 @@
+name: Hub status
+# Builds dashboard.json for the Video Hub dashboard (hub/build_status.py): every project, every account, last and next
+# post, failures, YouTube public numbers, Instagram followers and views, workflow health, budgets. No model.
+# Two secrets, both only for read-only calls and never printed: IG_ACCOUNTS (followers, views, today's quota) and
+# ELEVENLABS_API_KEY (the month's credits used and left; the call costs no credits).
+# The result goes to the branch hub-status as a single commit (force-pushed), so main gets no extra commits and
+# GitHub Pages is not rebuilt every 30 minutes. Read it at:
+#   https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json
+# history.json on the same branch keeps one snapshot a day (120 days) so the dashboard can show growth.
+on:
+  schedule:
+    - cron: "4,34 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main, "hub/**"]
+    paths:
+      - "projects.yml"
+      - "projects/**"
+      - "hub/**"
+      - "budgets/**"
+      - ".github/workflows/hub-status.yml"
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: hub-status
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4      # only the small files the hub reads (the repo is ~6 GB with media)
+        with:
+          sparse-checkout: |
+            projects.yml
+            projects
+            hub
+            budgets
+            scripts/ig_secret.py
+            yallah/config.json
+            state
+            posts
+            youtube/ledger.json
+            yallah/queue
+            yallah/state
+            scary/queue
+            scary/state
+            scary/ig_state
+            islamic-post/queue
+            islamic-post/state
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests pyyaml
+      - name: Yesterday's numbers (history kept on the hub-status branch)
+        run: |
+          # Read through git, not the raw CDN (which caches). If the repo cannot be reached the job stops here,
+          # so a network blip can never publish an empty history over the real one.
+          mkdir -p status
+          rc=0; git ls-remote --exit-code --heads origin hub-status >/dev/null || rc=$?
+          if [ "$rc" = 0 ]; then
+            git fetch -q --depth=1 origin hub-status
+            git show FETCH_HEAD:history.json > status/history.json 2>/dev/null || echo '{}' > status/history.json
+          elif [ "$rc" = 2 ]; then
+            echo '{}' > status/history.json
+          else
+            echo "cannot reach the repository (git ls-remote exit $rc)"; exit 1
+          fi
+          python -c "import json; print(len(json.load(open('status/history.json'))), 'days of history')"
+      - name: Build dashboard.json
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: python hub/build_status.py --print
+      - name: Publish to branch hub-status
+        run: |
+          out="$(mktemp -d)"
+          cp status/dashboard.json status/history.json "$out/"
+          cd "$out"
+          git init -q -b hub-status
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add dashboard.json history.json
+          git commit -q -m "hub status $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" hub-status
+          echo "published"

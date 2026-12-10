@@ -1,0 +1,21 @@
+# Copy this folder to projects/<name>/, fill in every field, then add the project to /projects.yml.
+name: my-project
+title: My Project
+series: one line on what the videos are
+enabled: false            # true once Ahmad approved the trial video
+langs:
+  en: {label: English, zone: America/Los_Angeles}
+accounts:                 # one line per account; the dashboard shows each one
+  - {lang: en, platform: youtube,   handle: MyChannel, id: UC...}
+  - {lang: en, platform: instagram, handle: mychannel}
+  - {lang: en, platform: tiktok,    handle: mychannel}
+sources:                  # new projects use the hub layout directly
+  queue:   {format: hub-queue,    glob: "projects/my-project/queue/*.yml"}
+  state:   [{format: targets-json, glob: "projects/my-project/state/posts/*.json"}]
+workflows: []
+routines: []              # {name, kind: routine, id: trig_..., at: "HH:MM"}: fixed daily schedule, Sonnet 5.5 medium, one runbook each
+daily_output: ""
+youtube_slot: ""          # a free slot from hub/youtube-timetable.yml
+budget:
+  elevenlabs_per_day: 0   # must be set in budgets/elevenlabs.yml before any voicing
+playbook: projects/my-project/PLAYBOOK.md

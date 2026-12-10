@@ -1,0 +1,143 @@
+# Video Hub
+
+One hub that runs every video project (Build-It, The Dark Told Me, Yallah Say, and the next ones) around the clock,
+with one dashboard and one place to talk. This is the build of `hub/PLAN.md` (Ahmad's brief of Dec 10 2026), with
+the changes listed under "What changed from the plan".
+
+```
+                 Ahmad
+                   |
+               HUB CHAT  ----- reads ----->  DASHBOARD PAGE  <---- hub-status branch (dashboard.json, every 30 min)
+          /        |        \
+   Build-It   Dark Told Me   Yallah Say  (+ Islamic, off)      lead agents: one Claude channel each
+       |           |            |
+    workers     workers      workers                           fixed daily scheduled tasks, one runbook each
+       \           |            /
+        SHARED BACKBONE (this repo)
+        projects.yml ............ registry
+        projects/<name>/ ........ project.yml, PLAYBOOK.md, runbooks/, state/runs.jsonl
+        scripts/ig_secret.py .... the one reader of the Instagram secret (IG_ACCOUNTS)
+        budgets/ ................ elevenlabs.yml, flow.yml, usage log
+        hub/youtube-timetable.yml one YouTube uploader, one timetable
+        hub/build_status.py ..... builds dashboard.json (no model, no secrets)
+```
+
+## Files
+
+| Path | What | Who writes it |
+|---|---|---|
+| `projects.yml` | Registry: every project, on or off | Hub (new project, with Ahmad's yes) |
+| `projects/<name>/project.yml` | Accounts, where its queue/state live, workflows, scheduled tasks, budget, YouTube slot | Lead agent |
+| `projects/<name>/PLAYBOOK.md` | How the project makes videos; style tests; change log | Lead agent |
+| `projects/<name>/HANDOFF.md` | The Dec 10 handoff, kept as history | once |
+| `projects/<name>/runbooks/*.md` | One per worker | Lead agent |
+| `projects/<name>/state/runs.jsonl` | One line per worker run (`hub/log_run.py`) | Workers |
+| `projects/_template/` | Copy to add a project | Hub |
+| `budgets/elevenlabs.yml` | Per-project daily voice allowance | Hub (Ahmad decides the split) |
+| `budgets/elevenlabs-usage.jsonl` | Usage before/after every voice job | Voice steps |
+| `budgets/flow.yml` | Google AI Pro Flow credits per project | Hub |
+| `hub/youtube-timetable.yml` | Studio slots and per-channel caps | Hub |
+| `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
+| `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
+| `hub/storage/inventory.py` | Measures every branch (files and sizes by kind) through the GitHub API | Hub, on demand |
+| `hub/storage/history_report.py` | Read-only: what the history weighs with and without media (for the shrink plan) | runs on his computer, on demand |
+
+## Dashboard data
+
+`hub-status.yml` runs every 30 minutes (and on any change to the hub files), reads only the small files it needs
+(sparse checkout: the repo is ~6 GB of media and a full checkout takes ~5 minutes), and writes one JSON:
+
+- per project: series, daily output, scheduled tasks, last runs (`runs.jsonl`), workflow health;
+- per account (18 today): last post with link, next post, posts and failures in 24 h, the last error;
+- YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
+  (no sign-in; watch hours still need the one-time OAuth per channel);
+- ElevenLabs allowance vs use; Buffer quota; the YouTube timetable;
+- warnings: a failed post, an account silent for 36 h, nothing queued, a failed workflow, a budget over its line.
+
+It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
+rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
+
+## Where things live: the computer is home, GitHub is where the work runs
+
+Asked by Ahmad on Dec 9 2026 (PT). The repo had grown to about 15 GB because every video, voice take and review
+picture was committed. The target:
+
+| Place | Holds |
+|---|---|
+| Ahmad's computer `alex-EVO-X3` (Ubuntu), folder `/home/alex/Desktop/Videos` | Everything, for good: one folder per project and channel, the code copy, a full backup of the repo with its history |
+| GitHub `Falak-Labs/test` | Code, workflows, settings, small state files, the secrets. Actions still make voices, renders and posts |
+| A temporary public copy on GitHub | A finished video only until it is posted **and** saved on the computer |
+
+`hub/storage/pc_sync.py` does the computer side (`first-copy`, then `sync` every hour from cron, `verify`, `status`):
+
+```
+Videos/
+  build-it/       congrats-engineer-en/  kef-tenbeni-ar/  _project/   (voices, review pictures, show sheets)
+  dark-told-me/   the-dark-told-me-en/   the-dark-told-me-ar/  _project/
+  yallah-say/     yallah-say-ma/         yallah-say-pa/   _project/   (voices, art, tests)
+  islamic/        _project/
+  _code/test/     the repo as on GitHub      _backup/   full copy with all history, frozen
+  _versions/      older versions of changed files     _conflicts/   _manifest/   _logs/
+```
+
+It never deletes or overwrites, checks every file against git's own id, needs no password or token and stores none.
+The cron job runs a pinned copy of the tool (`_code/pc_sync.py`), so a push to this public repo cannot change what
+runs on his computer.
+
+Order of the move, each step only after the one before is confirmed:
+1. inventory (done); 2. first copy on the computer, checked (done Dec 9 2026 PT: 9,628 files, 16.5 GB, every file
+read back, the count of every folder equal to GitHub's); 3. new flow per project, side by side with the old one;
+4. ignore rules for big files, only once a project's builds no longer commit media; 5. shrinking the old history,
+only with Ahmad's yes (it rewrites every branch). Small assets that renders need (fonts, brand art) stay in git.
+
+The hourly job is in the crontab of user `alex` (minute 17, log in `_logs/cron.log`). The pinned tool is the
+`pc_sync.py` of commit `e964e097`; a newer one reaches the computer only when the hub sends it there on purpose.
+
+What the history weighs (measured on the backup, Dec 9 2026 PT, `_manifest/history-report.txt`): 15.2 GB in 3,062
+commits on 14 branches; 9.2 GB is media that branches hold today, 5.9 GB is media that exists only in old history,
+and code, text and state together are 36 MB.
+
+## What changed from the plan (and why)
+
+1. **Adapters, not a big move.** Each `project.yml` points at the project's existing queue and state files, so the
+   hub and dashboard work today and nothing that posts has to move. A project moves to the shared layout only when its
+   lead agent migrates it, side by side.
+2. **The numbers are built without a model.** A script in GitHub Actions builds `dashboard.json` every 30 minutes.
+   The dashboard page cannot fetch other sites, so one small scheduled task ("Video Hub dashboard: copy the numbers
+   every 2 hours") copies that file into the page. Each run is a short thread of its own that resolves itself when
+   the copy worked and stays open with one line when it failed. If the task ever stops, the page shows the age of
+   its data and the raw file stays at the link above.
+3. **YouTube numbers without sign-in.** The public channel feed lists every upload (Studio, Buffer or anything else)
+   with its views, so the dashboard sees all 6 channels without OAuth or ledgers.
+4. **One Instagram secret reader** (`scripts/ig_secret.py`) used by all three posters today and by the shared
+   publisher later. It understands every shape the secret could take and prints only its shape.
+5. **Watchdog instead of self-re-arming chains.** A silent account or a failed workflow shows on the dashboard within
+   30 minutes, whatever caused it. Fixed daily scheduled tasks replace the reminder chains in Phase 3.
+
+## Build order (status)
+
+| Phase | What | Status |
+|---|---|---|
+| urgent | Instagram posters read `IG_ACCOUNTS` | done: PR 1 merged, first direct reels live Dec 9 2026 (PT) |
+| 0 | Registry, project files, playbooks, dashboard data | done; dashboard page and HANDOFFs to come |
+| storage | The computer becomes home for all media | first copy in progress |
+| 1 | One publisher for Instagram + TikTok, one queue format, Instagram Stories | next |
+| 2 | Budgets in every voice step; Instagram insights, TikTok views; first style tests | after 1 |
+| 3 | One lead-agent channel per project; fixed daily scheduled tasks; one YouTube uploader | needs Ahmad's yes per task |
+| 4 | Measure a week before/after; decide on the Higgsfield runners | |
+| 5 | Add a project from `_template` (Islamic first) | |
+
+## Rules for every agent
+
+- Never print, log, commit or ask for a secret. Secrets live only in GitHub Actions.
+- Never click "Verify", Cloudflare or YouTube human checks; never type a password or a code. Stop and tell Ahmad.
+- Never spend Higgsfield credits. Never call an ElevenLabs generation twice for one take.
+- Deleting live posts, spending money, secrets and sign-ins are Ahmad's.
+- Change, pause or delete an existing scheduled task only after its replacement worked 2-3 days side by side, and with
+  Ahmad's yes.
+- Fetch and rebase before pushing; other chats push to this repo all the time.
+- A commit on main that touches `posts/`, `media/`, `config.yml` or `scripts/post.py` starts the Buffer workflow, which
+  hands every past-due post to Buffer at once. Keep such changes out of unrelated commits, or end the message with
+  `[skip ci]`.
+- Report in short lines: what went live (links), what failed and why, what was done.
+- Models: Fable 5.2 (max) builds the hub; every running agent is Sonnet 5.5 (medium); scripts do the rest.

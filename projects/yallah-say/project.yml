@@ -1,0 +1,24 @@
+name: yallah-say
+title: Yallah Say
+series: English lessons for Arabic speakers, in Moroccan Darija (ma) and Palestinian Arabic (pa)
+langs:
+  ma: {label: Darija (Morocco), zone: Africa/Casablanca}
+  pa: {label: Palestinian, zone: Asia/Hebron}
+accounts:
+  - {lang: ma, platform: youtube,   handle: YallahSayMa,  id: UC_c7QhlukkSAR-qHKeSvkPA}
+  - {lang: pa, platform: youtube,   handle: YallahSay-Pa, id: UCXJLd8EVa_XOLnQwnfxtoxw}
+  - {lang: ma, platform: instagram, handle: yallahsayma,  ig_user_id: "17841429946052297"}
+  - {lang: pa, platform: instagram, handle: yallahsaypa,  ig_user_id: "17841468522473274"}
+  - {lang: ma, platform: tiktok,    handle: yallah.say}
+  - {lang: pa, platform: tiktok,    handle: yallahsaypa}
+sources:
+  queue:   {format: json-queue,   glob: "yallah/queue/*.json"}
+  state:   [{format: targets-json, glob: "yallah/state/ep*.json"}]
+workflows: [yallah-post.yml, yallah-produce.yml, yallah-v2.yml, yallah-art.yml]
+routines:
+  - {name: Daily run (needs alex-EVO-X3), kind: reminder, match: "^Yallah Say Day", at: "19:20"}
+daily_output: 3 lessons x 2 dialects = 6 Shorts + 2 long videos
+youtube_slot: "19:30-20:30 PT (Ma, then Pa)"
+budget:
+  elevenlabs_per_day: 6000
+playbook: projects/yallah-say/PLAYBOOK.md

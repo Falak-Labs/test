@@ -1,0 +1,34 @@
+name: build-it
+title: Build-It
+series: "\"Congrats, you just built X\" (65-70 s explainers) + the daily 4-minute show"
+langs:
+  en: {label: English, account_name: Congrats Engineer}
+  ar: {label: Arabic, account_name: Kef Tenbeni}
+accounts:
+  - {lang: en, platform: youtube,   handle: congratsengineer, id: UCDkfxHa7q5Ea0OoiSSi8DHA}
+  - {lang: ar, platform: youtube,   handle: kef.tenbeni,      id: UC8qDuZpMDQXRrowaNp29vow}
+  - {lang: en, platform: instagram, handle: congratsengineer, ig_user_id: "17841464342944745"}
+  - {lang: ar, platform: instagram, handle: kef.tenbeni, ig_user_id: "17841451954807603"}
+  - {lang: en, platform: tiktok,    handle: congratsengineer}
+  - {lang: ar, platform: tiktok,    handle: kef.tenbeni}
+# Where the hub reads this project's data today. Old paths keep working: nothing moves until the project is migrated.
+sources:
+  queue:   {format: posts-yml,    glob: "posts/*.yml"}
+  state:   [{format: targets-json, glob: "state/ep*.json"}, {format: targets-json, glob: "state/sm*.json"}]
+  youtube_ledger: youtube/ledger.json
+workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml]
+routines:      # Claude scheduled tasks (times America/Los_Angeles). Do not change or pause one without Ahmad's yes.
+  # kind routine = fixed daily schedule with a stable id; kind reminder = re-arms itself after each run, so its id
+  # changes every day and the hub finds it by name (match). A reminder with no next run set is a broken chain.
+  - {name: Midday production (builds 1-3), kind: routine, id: trig_01ALubp472TNeQtwzvYgGG9A, at: "11:23"}
+  - {name: 4-minute show, kind: routine, id: trig_018AnffWmT1851DDCqrhrSCz, at: "13:17"}
+  - {name: YouTube desk afternoon round, kind: reminder, match: "^Build-It YouTube desk: afternoon", at: "16:45"}
+  - {name: Evening production (builds 4-6 + numbers), kind: routine, id: trig_018LnswgiUywWnrkauA1Ujhd, at: "18:37"}
+  - {name: YouTube desk evening round, kind: reminder, match: "^Build-It YouTube desk: evening", at: "21:30"}
+  - {name: Higgsfield runner (this computer), kind: routine, id: trig_016hZ7y3HSktsrgbo86WDWGP, at: "hourly :08"}
+  - {name: Higgsfield runner (Build-It footage), kind: routine, id: trig_01NPjox2BW13X1wFiNq8vZ6Q, at: "hourly :44"}
+daily_output: 6 builds x 2 languages = 12 Shorts, plus the show (2 long, 2 Shorts)
+youtube_slot: "16:45-17:45 PT, then 21:30-22:00 PT checks"   # hub/youtube-timetable.yml
+budget:
+  elevenlabs_per_day: 6600      # budgets/elevenlabs.yml; 6 builds a day needs ~13,200 (Ahmad's choice pending)
+playbook: projects/build-it/PLAYBOOK.md

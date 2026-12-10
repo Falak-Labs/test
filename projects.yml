@@ -1,0 +1,24 @@
+# Video Hub registry: one line per project. The hub, the dashboard builder (hub/build_status.py) and every lead agent
+# start here. To add a project: copy projects/_template/ to projects/<name>/, fill in its project.yml, add a line below.
+# Nothing in this file is secret: secrets are named only, and live in GitHub Actions.
+hub:
+  owner: Ahmad
+  timezone: America/Los_Angeles
+  repo: Falak-Labs/test
+  models:
+    build: claude-fable-5-2 (max effort)       # designing and building the hub
+    agents: claude-sonnet-5-5 (medium effort)  # every agent that runs: hub, lead agents, workers
+    scripts: none                              # posting, stats, dashboard JSON, voices, renders
+projects:
+  - name: build-it
+    title: Build-It (Congrats Engineer / Kef Tenbeni)
+    enabled: true
+  - name: dark-told-me
+    title: The Dark Told Me
+    enabled: true
+  - name: yallah-say
+    title: Yallah Say
+    enabled: true
+  - name: islamic
+    title: Islamic sermons (first new-project test)
+    enabled: false      # prepared Nov 29, switched off until the accounts and the Buffer key exist (islamic-post/README.md)
