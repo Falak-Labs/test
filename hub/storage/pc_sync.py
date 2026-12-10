@@ -92,6 +92,7 @@ RELEASE_RULES = [
 # same file would have gone from git: "main__media__ep131-velcro-en.mp4" is media/ep131-velcro-en.mp4 of main.
 STORE_TAG = re.compile(r"^hub-media-[a-z0-9][a-z0-9-]*-\d{4}-\d{2}$")
 STORE_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
+TEST_TAG = re.compile(r"^hub-media-selftest-")   # the store's own self-test: made-up files, removed within minutes
 
 README = """Videos Hub: the home copy of everything
 
@@ -389,7 +390,7 @@ def release_plan(log):
     wanted = {}
     for rel in releases:
         tag = str(rel.get("tag_name") or "")
-        if not tag or rel.get("draft"):
+        if not tag or rel.get("draft") or TEST_TAG.match(tag):
             continue
         for a in rel.get("assets") or []:
             name, url = str(a.get("name") or ""), str(a.get("browser_download_url") or "")
