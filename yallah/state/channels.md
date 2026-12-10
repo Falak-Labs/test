@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-11-29T16:00:12+00:00
+# Yallah Say Buffer channels, checked 2026-12-10T16:39:05+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -61,11 +61,77 @@
 - ep24 ma.instagram: sent, sent 2026-11-28T21:32:44.575Z, https://www.instagram.com/reel/DgTOhnBBsDP/
 - ep24 ma.tiktok: sent, sent 2026-11-28T21:32:57.390Z, https://www.tiktok.com/@yallah.say/video/7713338057398734093
 - ep25 ma.instagram: sent, sent 2026-11-29T13:07:50.007Z, https://www.instagram.com/reel/DgU5SaHItL-/
-- ep25 ma.tiktok: sent, sent 2026-11-29T13:05:00.599Z, https://tiktok.com/@yallah.say/video/7713578258515725581
-- ep26 ma.instagram: scheduled, due 2026-11-29T18:30:56.000Z
-- ep26 ma.tiktok: scheduled, due 2026-11-29T18:32:44.000Z
-- ep27 ma.instagram: scheduled, due 2026-11-29T21:32:17.000Z
-- ep27 ma.tiktok: scheduled, due 2026-11-29T21:30:17.000Z
+- ep25 ma.tiktok: sent, sent 2026-11-29T13:05:00.599Z, https://www.tiktok.com/@yallah.say/video/7713578258515725581
+- ep26 ma.instagram: sent, sent 2026-11-29T18:33:36.846Z, https://www.instagram.com/reel/DgVeyXTh8aI/
+- ep26 ma.tiktok: sent, sent 2026-11-29T18:34:26.722Z, https://www.tiktok.com/@yallah.say/video/7713663065622908173
+- ep27 ma.instagram: sent, sent 2026-11-29T21:33:24.675Z, https://www.instagram.com/reel/DgVzaB7u7GK/
+- ep27 ma.tiktok: sent, sent 2026-11-29T21:32:23.947Z, https://www.tiktok.com/@yallah.say/video/7713708978194140429
+- ep28 ma.instagram: sent, sent 2026-11-30T13:07:58.987Z, https://www.instagram.com/reel/DgXeWn1zh6H/
+- ep28 ma.tiktok: sent, sent 2026-11-30T13:07:27.852Z, https://www.tiktok.com/@yallah.say/video/7713950067241045262
+- ep29 ma.instagram: sent, sent 2026-11-30T18:34:44.194Z, https://www.instagram.com/reel/DgYDuuvhmuw/
+- ep29 ma.tiktok: sent, sent 2026-11-30T18:33:26.885Z, https://www.tiktok.com/@yallah.say/video/7714034240291130638
+- ep30 ma.instagram: sent, sent 2026-11-30T21:32:18.971Z, https://www.instagram.com/reel/DgYYCUZhdUk/
+- ep30 ma.tiktok: sent, sent 2026-11-30T21:32:43.087Z, https://www.tiktok.com/@yallah.say/video/7714080180792315150
+- ep31 ma.instagram: sent, sent 2026-12-01T13:09:42.307Z, https://www.instagram.com/reel/DgaDUPTxbSD/
+- ep31 ma.tiktok: sent, sent 2026-12-01T13:07:46.363Z, https://www.tiktok.com/@yallah.say/video/7714321325585681678
+- ep32 ma.instagram: sent, sent 2026-12-01T18:36:58.898Z, https://www.instagram.com/reel/DgaondTB4sd/
+- ep32 ma.tiktok: sent, sent 2026-12-01T18:32:52.657Z, https://www.tiktok.com/@yallah.say/video/7714405187477114125
+- ep33 ma.instagram: sent, sent 2026-12-01T21:33:14.453Z, https://www.instagram.com/reel/Dga89z7u0aN/
+- ep33 ma.tiktok: error, due 2026-12-01T21:31:37.000Z, ERROR {'message': 'An unknown error has occurred. Please retry the post again, and get in touch if this persists.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: internal (status: FAILED)', 'support
+- ep34 ma.instagram: sent, sent 2026-12-02T13:10:02.317Z, https://www.instagram.com/reel/DgcoJfYMGbX/
+- ep34 ma.tiktok: sent, sent 2026-12-02T13:07:55.248Z, https://www.tiktok.com/@yallah.say/video/7714692213967490318
+- ep35 ma.instagram: sent, sent 2026-12-02T18:35:24.972Z, https://www.instagram.com/reel/DgdNa-wJviK/
+- ep35 ma.tiktok: error, due 2026-12-02T18:30:39.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep36 ma.instagram: sent, sent 2026-12-02T21:34:02.204Z, https://www.instagram.com/reel/Dgdh20nBTVU/
+- ep36 ma.tiktok: sent, sent 2026-12-02T21:33:43.598Z, https://www.tiktok.com/@yallah.say/video/7714822599653543181
+- ep37 ma.instagram: sent, sent 2026-12-03T14:23:27.652Z, https://www.instagram.com/reel/DgfVLCPqn4G/
+- ep37 ma.tiktok: error, due 2026-12-03T14:21:56.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep38 ma.instagram: sent, sent 2026-12-03T18:33:49.853Z, https://www.instagram.com/reel/DgfyBfkxtev/
+- ep38 ma.tiktok: error, due 2026-12-03T18:32:42.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep39 ma.instagram: sent, sent 2026-12-03T21:33:01.716Z, https://www.instagram.com/reel/DggGjJxhVd7/
+- ep39 ma.tiktok: sent, sent 2026-12-03T21:33:42.878Z, https://www.tiktok.com/@yallah.say/video/7715193716486540558
+- ep40 ma.instagram: sent, sent 2026-12-04T13:08:43.492Z, https://www.instagram.com/reel/Dghxl_ohI_a/
+- ep40 ma.tiktok: error, due 2026-12-04T13:01:55.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep41 ma.instagram: sent, sent 2026-12-04T18:35:10.288Z, https://www.instagram.com/reel/DgiW-aNByu8/
+- ep41 ma.tiktok: error, due 2026-12-04T18:31:36.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep42 ma.instagram: sent, sent 2026-12-04T21:35:44.118Z, https://www.instagram.com/reel/DgiraT0hhx4/
+- ep42 ma.tiktok: sent, sent 2026-12-04T21:33:11.738Z, https://www.tiktok.com/@yallah.say/video/7715564917805337870
+- ep43 ma.instagram: sent, sent 2026-12-05T13:07:49.090Z, https://www.instagram.com/reel/DgkWToshib7/
+- ep43 ma.tiktok: error, due 2026-12-05T13:01:12.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep44 ma.instagram: sent, sent 2026-12-05T18:33:23.285Z, https://www.instagram.com/reel/Dgk7j4vOA8J/
+- ep44 ma.tiktok: sent, sent 2026-12-05T18:33:18.559Z, https://www.tiktok.com/@yallah.say/video/7715889356099095838
+- ep45 ma.instagram: sent, sent 2026-12-05T21:32:50.234Z, https://www.instagram.com/reel/DglQGGiNkpA/
+- ep45 ma.tiktok: sent, sent 2026-12-05T21:32:43.924Z, https://www.tiktok.com/@yallah.say/video/7715935543657303310
+- ep46 ma.instagram: sent, sent 2026-12-06T13:06:27.817Z, https://www.instagram.com/reel/Dgm69OVBdM1/
+- ep46 ma.tiktok: error, due 2026-12-06T13:00:22.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep47 ma.instagram: sent, sent 2026-12-06T18:33:43.021Z, https://www.instagram.com/reel/DgngZK2yF6D/
+- ep47 ma.tiktok: sent, sent 2026-12-06T18:34:26.694Z, https://www.tiktok.com/@yallah.say/video/7716260702842834189
+- ep48 ma.instagram: sent, sent 2026-12-06T21:31:38.646Z, https://www.instagram.com/reel/Dgn0xuCMTTz/
+- ep48 ma.tiktok: sent, sent 2026-12-06T21:32:26.753Z, https://www.tiktok.com/@yallah.say/video/7716306853285596430
+- ep49 ma.instagram: sent, sent 2026-12-07T13:08:27.298Z, https://www.instagram.com/reel/Dgpf6xaTL4a/
+- ep49 ma.tiktok: error, due 2026-12-07T13:00:49.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep50 ma.instagram: sent, sent 2026-12-07T18:34:29.864Z, https://www.instagram.com/reel/DgqFR76qhDC/
+- ep50 ma.tiktok: error, due 2026-12-07T18:30:59.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep51 ma.instagram: sent, sent 2026-12-07T21:33:12.007Z, https://www.instagram.com/reel/DgqZuQGuXYj/
+- ep51 ma.tiktok: sent, sent 2026-12-07T21:34:49.537Z, https://www.tiktok.com/@yallah.say/video/7716677754107874574
+- ep52 ma.instagram: sent, sent 2026-12-08T13:08:47.582Z, https://www.instagram.com/reel/DgsEzG0vPVo/
+- ep52 ma.tiktok: error, due 2026-12-08T13:01:29.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep53 ma.instagram: sent, sent 2026-12-08T18:34:13.044Z, https://www.instagram.com/reel/Dgsp_xiogjL/
+- ep53 ma.tiktok: error, due 2026-12-08T18:32:25.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep54 ma.instagram: sent, sent 2026-12-08T21:35:28.886Z, https://www.instagram.com/reel/Dgs-it7yJLC/
+- ep54 ma.tiktok: sent, sent 2026-12-08T21:32:57.273Z, https://www.tiktok.com/@yallah.say/video/7717048884693863693
+- ep55 ma.instagram: sent, sent 2026-12-09T13:10:28.138Z, https://www.instagram.com/reel/Dgupx7KTJNj/
+- ep55 ma.tiktok: error, due 2026-12-09T13:02:41.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep56 ma.instagram: sent, sent 2026-12-09T18:35:52.406Z, https://www.instagram.com/reel/DgvPC6xBY7n/
+- ep56 ma.tiktok: error, due 2026-12-09T18:30:38.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep57 ma.instagram: sent, sent 2026-12-09T21:32:30.191Z, https://www.instagram.com/reel/DgvjPqUzpiy/
+- ep57 ma.tiktok: sent, sent 2026-12-09T21:31:56.596Z, https://www.tiktok.com/@yallah.say/video/7717420020074171662
+- ep58 ma.instagram: sent, sent 2026-12-10T13:08:16.325Z, https://www.instagram.com/reel/DgxOVyVib0n/
+- ep58 ma.tiktok: error, due 2026-12-10T13:00:35.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError'
+- ep59 ma.instagram: scheduled, due 2026-12-10T18:31:41.000Z
+- ep59 ma.tiktok: scheduled, due 2026-12-10T18:31:56.000Z
+- ep60 ma.instagram: scheduled, due 2026-12-10T21:32:07.000Z
+- ep60 ma.tiktok: scheduled, due 2026-12-10T21:31:13.000Z
 - pa: Buffer sees youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
 - pa.youtube: will post to Yalla Say 🇵🇸
 - pa.instagram: will post to yallahsaypa
@@ -127,10 +193,74 @@
 - ep24 pa.instagram: sent, sent 2026-11-28T19:06:00.943Z, https://www.instagram.com/reel/DgS9vTKh-FA/
 - ep24 pa.tiktok: sent, sent 2026-11-28T19:04:41.086Z, https://www.tiktok.com/@yallahsaypa/video/7713299945180253454
 - ep25 pa.instagram: sent, sent 2026-11-29T11:32:14.519Z, https://www.instagram.com/reel/DgUuoUKi4Qf/
-- ep25 pa.tiktok: sent, sent 2026-11-29T11:31:55.241Z, https://tiktok.com/@yallahsaypa/video/7713554188239670542
-- ep26 pa.instagram: scheduled, due 2026-11-29T16:00:45.000Z
-- ep26 pa.tiktok: scheduled, due 2026-11-29T16:02:37.000Z
-- ep27 pa.instagram: scheduled, due 2026-11-29T19:01:30.000Z
-- ep27 pa.tiktok: scheduled, due 2026-11-29T19:02:55.000Z
-- ep28 pa.instagram: scheduled, due 2026-11-30T11:32:07.000Z
-- ep28 pa.tiktok: scheduled, due 2026-11-30T11:30:54.000Z
+- ep25 pa.tiktok: sent, sent 2026-11-29T11:31:55.241Z, https://www.tiktok.com/@yallahsaypa/video/7713554188239670542
+- ep26 pa.instagram: sent, sent 2026-11-29T16:07:46.876Z, https://www.instagram.com/reel/DgVOG-muwhc/
+- ep26 pa.tiktok: sent, sent 2026-11-29T16:06:03.582Z, https://www.tiktok.com/@yallahsaypa/video/7713624986027658510
+- ep27 pa.instagram: sent, sent 2026-11-29T19:06:13.521Z, https://www.instagram.com/reel/DgVij2gz7MG/
+- ep27 pa.tiktok: sent, sent 2026-11-29T19:07:11.949Z, https://www.tiktok.com/@yallahsaypa/video/7713671567573634318
+- ep28 pa.instagram: sent, sent 2026-11-30T11:33:28.592Z, https://www.instagram.com/reel/DgXThbuyPoO/
+- ep28 pa.tiktok: sent, sent 2026-11-30T11:32:20.790Z, https://www.tiktok.com/@yallahsaypa/video/7713925721936121102
+- ep29 pa.instagram: sent, sent 2026-11-30T16:09:33.209Z, https://www.instagram.com/reel/DgXzIs1BH5P/
+- ep29 pa.tiktok: sent, sent 2026-11-30T16:09:04.369Z, https://www.tiktok.com/@yallahsaypa/video/7713996915645451533
+- ep30 pa.instagram: sent, sent 2026-11-30T19:08:31.298Z, https://www.instagram.com/reel/DgYHnxlzMAJ/
+- ep30 pa.tiktok: sent, sent 2026-11-30T19:07:50.676Z, https://www.tiktok.com/@yallahsaypa/video/7714043000388701454
+- ep31 pa.instagram: sent, sent 2026-12-01T11:36:04.361Z, https://www.instagram.com/reel/DgZ4erMCrZu/
+- ep31 pa.tiktok: sent, sent 2026-12-01T11:32:26.853Z, https://www.tiktok.com/@yallahsaypa/video/7714296850940972301
+- ep32 pa.instagram: sent, sent 2026-12-01T16:10:09.415Z, https://www.instagram.com/reel/DgaX_1SK0Rd/
+- ep32 pa.tiktok: sent, sent 2026-12-01T16:08:25.017Z, https://www.tiktok.com/@yallahsaypa/video/7714367853482233119
+- ep33 pa.instagram: sent, sent 2026-12-01T19:10:28.582Z, https://www.instagram.com/reel/DgashnsKfJ7/
+- ep33 pa.tiktok: sent, sent 2026-12-01T19:07:11.588Z, https://www.tiktok.com/@yallahsaypa/video/7714414009818057997
+- ep34 pa.instagram: sent, sent 2026-12-02T11:33:37.156Z, https://www.instagram.com/reel/DgcdJzUuXtj/
+- ep34 pa.tiktok: sent, sent 2026-12-02T11:32:59.953Z, https://www.tiktok.com/@yallahsaypa/video/7714668034836794637
+- ep35 pa.instagram: sent, sent 2026-12-02T16:11:24.531Z, https://www.instagram.com/reel/Dgc86bXxQVa/
+- ep35 pa.tiktok: sent, sent 2026-12-02T16:13:18.604Z, https://www.tiktok.com/@yallahsaypa/video/7714739876255550733
+- ep36 pa.instagram: sent, sent 2026-12-02T19:08:26.201Z, https://www.instagram.com/reel/DgdRL9qB7yx/
+- ep36 pa.tiktok: sent, sent 2026-12-02T19:08:11.566Z, https://www.tiktok.com/@yallahsaypa/video/7714785177129471246
+- ep37 pa.instagram: sent, sent 2026-12-03T11:34:16.533Z, https://www.instagram.com/reel/DgfB8-mBTlT/
+- ep37 pa.tiktok: sent, sent 2026-12-03T11:32:35.467Z, https://www.tiktok.com/@yallahsaypa/video/7715039022061604109
+- ep38 pa.instagram: sent, sent 2026-12-03T16:10:35.919Z, https://www.instagram.com/reel/DgfhlfoiMvN/
+- ep38 pa.tiktok: sent, sent 2026-12-03T16:15:04.311Z, https://www.tiktok.com/@yallahsaypa/video/7715111159086566670
+- ep39 pa.instagram: sent, sent 2026-12-03T19:10:09.040Z, https://www.instagram.com/reel/Dgf2L5_BEIW/
+- ep39 pa.tiktok: sent, sent 2026-12-03T19:07:45.688Z, https://www.tiktok.com/@yallahsaypa/video/7715156294461607181
+- ep40 pa.instagram: sent, sent 2026-12-04T11:34:08.307Z, https://www.instagram.com/reel/DghmxHJqCDa/
+- ep40 pa.tiktok: sent, sent 2026-12-04T11:34:26.812Z, https://www.tiktok.com/@yallahsaypa/video/7715410205885992222
+- ep41 pa.instagram: sent, sent 2026-12-04T16:10:27.746Z, https://www.instagram.com/reel/DgiGZyFKN3X/
+- ep41 pa.tiktok: sent, sent 2026-12-04T16:09:29.552Z, https://www.tiktok.com/@yallahsaypa/video/7715481214102080782
+- ep42 pa.instagram: sent, sent 2026-12-04T19:08:36.104Z, https://www.instagram.com/reel/Dgiaz3Fh8A3/
+- ep42 pa.tiktok: sent, sent 2026-12-04T19:07:08.128Z, https://www.tiktok.com/@yallahsaypa/video/7715527252049399054
+- ep43 pa.instagram: sent, sent 2026-12-05T11:32:39.979Z, https://www.instagram.com/reel/DgkLYgnysm4/
+- ep43 pa.tiktok: sent, sent 2026-12-05T11:32:43.088Z, https://www.tiktok.com/@yallahsaypa/video/7715780957772500238
+- ep44 pa.instagram: sent, sent 2026-12-05T16:09:19.042Z, https://www.instagram.com/reel/DgkrDOoB96W/
+- ep44 pa.tiktok: sent, sent 2026-12-05T16:06:39.888Z, https://www.tiktok.com/@yallahsaypa/video/7715851751475186957
+- ep45 pa.instagram: sent, sent 2026-12-05T19:07:28.610Z, https://www.instagram.com/reel/Dgk_eFXTxx5/
+- ep45 pa.tiktok: sent, sent 2026-12-05T19:05:48.735Z, https://www.tiktok.com/@yallahsaypa/video/7715897903146978573
+- ep46 pa.instagram: sent, sent 2026-12-06T11:32:21.533Z, https://www.instagram.com/reel/DgmwJHfsKGI/
+- ep46 pa.tiktok: sent, sent 2026-12-06T11:33:26.418Z, https://www.tiktok.com/@yallahsaypa/video/7716151977226308877
+- ep47 pa.instagram: sent, sent 2026-12-06T16:08:22.225Z, https://www.instagram.com/reel/DgnPssQB9Z8/
+- ep47 pa.tiktok: sent, sent 2026-12-06T16:06:31.696Z, https://www.tiktok.com/@yallahsaypa/video/7716222795495083277
+- ep48 pa.instagram: sent, sent 2026-12-06T19:07:28.712Z, https://www.instagram.com/reel/DgnkQuUByAw/
+- ep48 pa.tiktok: sent, sent 2026-12-06T19:06:53.656Z, https://www.tiktok.com/@yallahsaypa/video/7716269048253762829
+- ep49 pa.instagram: sent, sent 2026-12-07T11:33:36.952Z, https://www.instagram.com/reel/DgpVH4wTx7H/
+- ep49 pa.tiktok: sent, sent 2026-12-07T11:32:49.909Z, https://www.tiktok.com/@yallahsaypa/video/7716523231628283149
+- ep50 pa.instagram: sent, sent 2026-12-07T16:11:42.502Z, https://www.instagram.com/reel/Dgp05ckhJGy/
+- ep50 pa.tiktok: sent, sent 2026-12-07T16:08:52.326Z, https://www.tiktok.com/@yallahsaypa/video/7716594459177241870
+- ep51 pa.instagram: sent, sent 2026-12-07T19:09:41.532Z, https://www.instagram.com/reel/DgqJRDRzG00/
+- ep51 pa.tiktok: sent, sent 2026-12-07T19:08:14.223Z, https://www.tiktok.com/@yallahsaypa/video/7716640656403336462
+- ep52 pa.instagram: sent, sent 2026-12-08T11:34:19.294Z, https://www.instagram.com/reel/Dgr5-9-x3qp/
+- ep52 pa.tiktok: sent, sent 2026-12-08T11:33:43.707Z, https://www.tiktok.com/@yallahsaypa/video/7716894491545799950
+- ep53 pa.instagram: sent, sent 2026-12-08T16:10:53.259Z, https://www.instagram.com/reel/DgsZm_eJfaU/
+- ep53 pa.tiktok: sent, sent 2026-12-08T16:09:19.363Z, https://www.tiktok.com/@yallahsaypa/video/7716965495437659406
+- ep54 pa.instagram: sent, sent 2026-12-08T19:11:31.651Z, https://www.instagram.com/reel/DgsuS7YOOhw/
+- ep54 pa.tiktok: sent, sent 2026-12-08T19:08:05.251Z, https://www.tiktok.com/@yallahsaypa/video/7717011691216588046
+- ep55 pa.instagram: sent, sent 2026-12-09T11:33:17.736Z, https://www.instagram.com/reel/DguerYxuk69/
+- ep55 pa.tiktok: sent, sent 2026-12-09T11:32:23.548Z, https://www.tiktok.com/@yallahsaypa/video/7717265482360900895
+- ep56 pa.instagram: sent, sent 2026-12-09T16:12:48.024Z, https://www.instagram.com/reel/Dgu-mjQOgW1/
+- ep56 pa.tiktok: sent, sent 2026-12-09T16:09:21.537Z, https://www.tiktok.com/@yallahsaypa/video/7717336833444613390
+- ep57 pa.instagram: sent, sent 2026-12-09T19:09:40.619Z, https://www.instagram.com/reel/DgvS4TmBTqX/
+- ep57 pa.tiktok: sent, sent 2026-12-09T19:07:47.721Z, https://www.tiktok.com/@yallahsaypa/video/7717382863674461453
+- ep58 pa.instagram: sent, sent 2026-12-10T11:34:00.953Z, https://www.instagram.com/reel/DgxDjvDBdKJ/
+- ep58 pa.tiktok: sent, sent 2026-12-10T11:32:57.743Z, https://tiktok.com/@yallahsaypa/video/7717636720224685326
+- ep59 pa.instagram: sent, sent 2026-12-10T16:12:51.817Z, https://www.instagram.com/reel/DgxjeQAzZr8/
+- ep59 pa.tiktok: sent, sent 2026-12-10T16:10:43.253Z, https://tiktok.com/@yallahsaypa/video/7717708266905570574
+- ep60 pa.instagram: scheduled, due 2026-12-10T19:00:58.000Z
+- ep60 pa.tiktok: scheduled, due 2026-12-10T19:02:19.000Z

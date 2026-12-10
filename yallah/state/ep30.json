@@ -4,37 +4,45 @@
    "id": "6b0c87853e3c740122e21d2f",
    "channel": "6b0255998541f09ecb5cf287",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-11-30T19:00:14.000Z",
    "planned": "2026-11-30T21:00:00+02:00",
-   "created": "2026-11-29T20:13:51+00:00"
+   "created": "2026-11-29T20:13:51+00:00",
+   "sentAt": "2026-11-30T19:08:31.298Z",
+   "link": "https://www.instagram.com/reel/DgYHnxlzMAJ/"
   },
   "pa.tiktok": {
    "id": "6b0c8785fdca5b4894fd0a00",
    "channel": "6b0256a78541f09ecb5cf94e",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-11-30T19:02:10.000Z",
    "planned": "2026-11-30T21:00:00+02:00",
-   "created": "2026-11-29T20:13:51+00:00"
+   "created": "2026-11-29T20:13:51+00:00",
+   "sentAt": "2026-11-30T19:07:50.676Z",
+   "link": "https://www.tiktok.com/@yallahsaypa/video/7714043000388701454"
   },
   "ma.instagram": {
    "id": "6b0cd83b3e3c740122080222",
    "channel": "6b02347bece6dfde5f4e33e8",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-11-30T21:30:39.000Z",
    "planned": "2026-11-30T21:30:00+00:00",
-   "created": "2026-11-30T01:58:18+00:00"
+   "created": "2026-11-30T01:58:18+00:00",
+   "sentAt": "2026-11-30T21:32:18.971Z",
+   "link": "https://www.instagram.com/reel/DgYYCUZhdUk/"
   },
   "ma.tiktok": {
    "id": "6b0cd83cfdca5b489422f538",
    "channel": "6b0259038541f09ecb5d0742",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-11-30T21:30:52.000Z",
    "planned": "2026-11-30T21:30:00+00:00",
-   "created": "2026-11-30T01:58:18+00:00"
+   "created": "2026-11-30T01:58:18+00:00",
+   "sentAt": "2026-11-30T21:32:43.087Z",
+   "link": "https://www.tiktok.com/@yallah.say/video/7714080180792315150"
   }
  }
 }
