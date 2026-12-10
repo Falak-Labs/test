@@ -36,30 +36,10 @@ def api(method, path, **kw):
     return j
 
 
-def secret_ids():
-    """Handle -> Instagram user id held in the Actions secret IG_ACCOUNTS, if it holds any (scripts/ig_secret.py)."""
-    return dict(CREDS.ids)
-
-
 def account_ids():
-    ids = secret_ids()
-    if all(h in ids for h in HANDLES.values()):
-        return ids
-    for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
-        try:
-            url = f"{PORTFOLIO}/{edge}"
-            params = {"fields": "id,username", "limit": 100}
-            while url:
-                j = api("GET", url, params=params)
-                for a in j.get("data", []):
-                    ids[(a.get("username") or "").lower()] = a["id"]
-                nxt = j.get("paging", {}).get("next")
-                url, params = (None, None)
-                if nxt:
-                    break  # 100 per page is plenty for six accounts
-        except RuntimeError as e:
-            log(f"could not list {edge}: {e}")
-    return ids
+    """Handle -> Instagram user id, by every route the token allows (scripts/ig_secret.py): ids already known,
+    the token's Pages, the portfolio lists, then discovery by username. The secret is never printed."""
+    return ig_secret.resolve_ids(CREDS, HANDLES.values(), business_id=PORTFOLIO, log=log)
 
 
 def caption(d):
@@ -151,7 +131,7 @@ def main():
         try:
             uid = ids.get(HANDLES[lang])
             if not uid:
-                raise RuntimeError(f"no Instagram account @{HANDLES[lang]} in the portfolio listing")
+                raise RuntimeError(f"no Instagram user id found for @{HANDLES[lang]} (pages, portfolio and discovery all tried)")
             if not s.get("container"):
                 body = {"media_type": "REELS", "video_url": video_url(d["video"]), "caption": caption(d), "share_to_feed": "true"}
                 if d.get("cover_url"):

@@ -148,7 +148,169 @@ def describe(c=None):
     return s
 
 
+# ---------------------------------------------------------------- Graph API and account ids (shared by every poster)
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(ROOT, "state", "ig-accounts.json")      # handle -> Instagram user id (ids are not secret)
+GRAPH_VERSION = "v24.0"
+
+
+def graph(creds, method, path, token=None, version=GRAPH_VERSION, **params):
+    """One Graph API call. The token goes in a header; any token in an error text is masked."""
+    import time
+
+    import requests
+    url = path if path.startswith("http") else f"https://graph.facebook.com/{version}/{path.lstrip('/')}"
+    tok = token or creds.token_for()
+    r = None
+    for attempt in range(3):
+        try:
+            r = requests.request(method, url, params=params if method == "GET" else None,
+                                 data=params if method != "GET" else None, timeout=60,
+                                 headers={"Authorization": f"Bearer {tok}"})
+        except requests.RequestException as e:
+            if attempt == 2:
+                raise RuntimeError(creds.mask(f"network: {e}"))
+            time.sleep(5 * (attempt + 1))
+            continue
+        if r.status_code < 500:
+            break
+        time.sleep(5 * (attempt + 1))
+    try:
+        j = r.json()
+    except ValueError:
+        j = {"error": {"message": r.text[:300]}}
+    if isinstance(j, dict) and "error" in j:
+        e = j["error"]
+        raise RuntimeError(creds.mask(f"{e.get('code')}/{e.get('error_subcode')} {e.get('message')}"))
+    return j
+
+
+def known_ids(creds=None):
+    """Ids we already hold without asking Meta: the secret, the committed cache, and yallah/config.json."""
+    ids = {}
+    try:
+        with open(os.path.join(ROOT, "yallah", "config.json"), encoding="utf-8") as fh:
+            for acc in (json.load(fh).get("accounts") or {}).values():
+                handle = ((acc.get("channels") or {}).get("instagram") or [None])[0]
+                if handle and acc.get("ig_user_id"):
+                    ids[_norm(handle)] = str(acc["ig_user_id"])
+    except (OSError, ValueError):
+        pass
+    try:
+        with open(CACHE, encoding="utf-8") as fh:
+            ids.update({_norm(k): str(v) for k, v in json.load(fh).items() if v})
+    except (OSError, ValueError):
+        pass
+    if creds:
+        ids.update(creds.ids)
+    return ids
+
+
+def resolve_ids(creds, handles, business_id=None, refresh=False, log=None, save=True):
+    """handle -> Instagram user id for every handle asked for, trying every route the token allows:
+    1. ids we already hold (secret, state/ig-accounts.json, yallah/config.json);
+    2. the Facebook Pages the token can see (me/accounts -> instagram_business_account);
+    3. the business portfolio's lists (needs business_management, which the system-user token may lack);
+    4. business discovery by username from any account we already know (needs only instagram_basic).
+    New ids are written to state/ig-accounts.json. Returns whatever was found; a missing handle is simply absent."""
+    _log = log or (lambda m: None)
+    log = lambda m: _log(creds.mask(m))          # belt and braces: nothing logged here can carry a token
+    want = {_norm(h) for h in handles}
+    ids = known_ids(creds)
+    before = dict(ids)
+    if refresh or not want <= set(ids):
+        try:
+            j = graph(creds, "GET", "me/accounts", fields="name,instagram_business_account{id,username}", limit=100)
+            for page in j.get("data", []):
+                a = page.get("instagram_business_account") or {}
+                if a.get("username") and a.get("id"):
+                    ids[_norm(a["username"])] = str(a["id"])
+        except RuntimeError as e:
+            log(f"pages list: {e}")
+    if business_id and not want <= set(ids):
+        for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
+            try:
+                j = graph(creds, "GET", f"{business_id}/{edge}", fields="id,username", limit=100)
+                for a in j.get("data", []):
+                    if a.get("username") and a.get("id"):
+                        ids[_norm(a["username"])] = str(a["id"])
+            except RuntimeError as e:
+                log(f"{edge}: {e}")
+    seed = next(iter(ids.values()), None)
+    for h in sorted(want - set(ids)):
+        if not seed:
+            break
+        try:
+            j = graph(creds, "GET", seed, fields=f"business_discovery.username({h}){{id,username}}")
+            a = j.get("business_discovery") or {}
+            if a.get("id"):
+                ids[_norm(a.get("username") or h)] = str(a["id"])
+        except RuntimeError as e:
+            log(f"discovery @{h}: {e}")
+    if save and ids != before:
+        try:
+            os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+            with open(CACHE, "w", encoding="utf-8") as fh:
+                json.dump(ids, fh, indent=1, sort_keys=True)
+        except OSError:
+            pass
+    return ids
+
+
+def check(handles, business_id=None, out=print):
+    """Report on the token and each account. Prints names, ids, permissions and quotas; never the token.
+    Returns the number of accounts that cannot be posted to."""
+    c = load()
+    _out = out
+    out = lambda m: _out(c.mask(m))              # belt and braces: nothing printed here can carry a token
+    out("IG_ACCOUNTS shape: " + json.dumps(describe(c)))
+    if not c.any_token():
+        out("no token found")
+        return len(handles) or 1
+    try:
+        me = graph(c, "GET", "me", fields="id,name")
+        out(f"token belongs to: {me.get('name')} ({me.get('id')})")
+    except RuntimeError as e:
+        out(f"token check failed: {e}")
+        return len(handles) or 1
+    try:
+        perms = graph(c, "GET", "me/permissions").get("data", [])
+        out("permissions granted: " + ", ".join(sorted(p["permission"] for p in perms if p.get("status") == "granted")))
+        declined = sorted(p["permission"] for p in perms if p.get("status") != "granted")
+        if declined:
+            out("permissions not granted: " + ", ".join(declined))
+    except RuntimeError as e:
+        out(f"permissions: {e}")
+    ids = resolve_ids(c, handles, business_id=business_id, refresh=True, log=out)
+    bad = 0
+    for h in sorted({_norm(x) for x in handles}):
+        i = ids.get(h)
+        if not i:
+            out(f"@{h}: NOT FOUND by any route")
+            bad += 1
+            continue
+        line = f"@{h} id {i}"
+        try:
+            a = graph(c, "GET", i, token=c.token_for(h), fields="username,followers_count,media_count")
+            line += f" | followers {a.get('followers_count')} | posts {a.get('media_count')}"
+        except RuntimeError as e:
+            line += f" | profile: {e}"
+        try:
+            q = graph(c, "GET", f"{i}/content_publishing_limit", token=c.token_for(h), fields="quota_usage,config")
+            q = (q.get("data") or [{}])[0]
+            line += f" | posted in 24 h: {q.get('quota_usage')} of {(q.get('config') or {}).get('quota_total')} | CAN POST"
+        except RuntimeError as e:
+            line += f" | CANNOT POST: {e}"
+            bad += 1
+        out(line)
+    return bad
+
+
 if __name__ == "__main__":
-    # Shape only. Never the value.
+    #   python scripts/ig_secret.py                      shape of the secret only (never the value)
+    #   python scripts/ig_secret.py check <handle> ...   token owner, permissions, and each account's id and quota
+    if len(sys.argv) > 2 and sys.argv[1] == "check":
+        sys.exit(1 if check(sys.argv[2:], business_id=os.environ.get("IG_BUSINESS_ID")) else 0)
     print(json.dumps(describe(), indent=1))
     sys.exit(0 if load().any_token() else 1)

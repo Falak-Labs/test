@@ -60,24 +60,9 @@ def api(method, path, _token=None, **params):
 
 
 def accounts(refresh=False):
-    """username -> ig user id, cached in state/ig-accounts.json."""
-    cache = json.load(open(ACC_FILE)) if os.path.exists(ACC_FILE) else {}
-    cache.update(CREDS.ids)                # ids held in IG_ACCOUNTS win
+    """username -> ig user id, by every route the token allows (scripts/ig_secret.py); cached in state/ig-accounts.json."""
     want = set((IG.get("accounts") or {}).values())
-    if want <= set(cache) and not refresh:
-        return cache
-    biz = IG["business_id"]
-    for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
-        try:
-            j = api("GET", f"{biz}/{edge}", fields="id,username", limit=100)
-        except RuntimeError as e:
-            log(f"{edge}: {e}")
-            continue
-        for a in j.get("data", []):
-            cache[a["username"]] = a["id"]
-    os.makedirs(os.path.dirname(ACC_FILE), exist_ok=True)
-    json.dump(cache, open(ACC_FILE, "w"), indent=1, sort_keys=True)
-    return cache
+    return ig_secret.resolve_ids(CREDS, want, business_id=IG.get("business_id"), refresh=refresh, log=log)
 
 
 def due_of(ep, lang):
