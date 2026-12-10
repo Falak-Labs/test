@@ -1,0 +1,805 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 54.984,
+ "words": 146,
+ "words_per_sec": 2.66,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.776,
+   "text": "No weight. No bubbles. No smoke.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "weight.",
+     "start": 0.32,
+     "end": 0.9
+    },
+    {
+     "w": "No",
+     "start": 0.98,
+     "end": 1.06
+    },
+    {
+     "w": "bubbles.",
+     "start": 1.14,
+     "end": 1.97
+    },
+    {
+     "w": "No",
+     "start": 2.05,
+     "end": 2.13
+    },
+    {
+     "w": "smoke.",
+     "start": 2.29,
+     "end": 2.93
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.127,
+   "end": 6.534,
+   "text": "Just you, and four things that are almost nothing.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.126,
+     "end": 3.413
+    },
+    {
+     "w": "you,",
+     "start": 3.493,
+     "end": 3.973
+    },
+    {
+     "w": "and",
+     "start": 4.053,
+     "end": 4.213
+    },
+    {
+     "w": "four",
+     "start": 4.373,
+     "end": 4.533
+    },
+    {
+     "w": "things",
+     "start": 4.693,
+     "end": 5.013
+    },
+    {
+     "w": "that",
+     "start": 5.093,
+     "end": 5.173
+    },
+    {
+     "w": "are",
+     "start": 5.213,
+     "end": 5.253
+    },
+    {
+     "w": "almost",
+     "start": 5.493,
+     "end": 5.893
+    },
+    {
+     "w": "nothing.",
+     "start": 6.053,
+     "end": 6.773
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.884,
+   "end": 11.219,
+   "text": "Beat all four, and congrats, you just survived almost nothing.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 6.884,
+     "end": 7.124
+    },
+    {
+     "w": "all",
+     "start": 7.204,
+     "end": 7.284
+    },
+    {
+     "w": "four,",
+     "start": 7.364,
+     "end": 7.844
+    },
+    {
+     "w": "and",
+     "start": 7.924,
+     "end": 8.084
+    },
+    {
+     "w": "congrats,",
+     "start": 8.164,
+     "end": 9.044
+    },
+    {
+     "w": "you",
+     "start": 9.124,
+     "end": 9.204
+    },
+    {
+     "w": "just",
+     "start": 9.284,
+     "end": 9.364
+    },
+    {
+     "w": "survived",
+     "start": 9.444,
+     "end": 10.004
+    },
+    {
+     "w": "almost",
+     "start": 10.244,
+     "end": 10.484
+    },
+    {
+     "w": "nothing.",
+     "start": 10.644,
+     "end": 11.364
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.569,
+   "end": 18.46,
+   "text": "Level one. The floor. An elephant is far heavier than you, so how can a tiny heel press harder?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.569,
+     "end": 11.86
+    },
+    {
+     "w": "one.",
+     "start": 12.02,
+     "end": 12.34
+    },
+    {
+     "w": "The",
+     "start": 12.62,
+     "end": 12.7
+    },
+    {
+     "w": "floor.",
+     "start": 12.78,
+     "end": 13.279
+    },
+    {
+     "w": "An",
+     "start": 13.42,
+     "end": 13.5
+    },
+    {
+     "w": "elephant",
+     "start": 13.58,
+     "end": 13.98
+    },
+    {
+     "w": "is",
+     "start": 14.06,
+     "end": 14.22
+    },
+    {
+     "w": "far",
+     "start": 14.38,
+     "end": 14.62
+    },
+    {
+     "w": "heavier",
+     "start": 14.7,
+     "end": 15.02
+    },
+    {
+     "w": "than",
+     "start": 15.1,
+     "end": 15.18
+    },
+    {
+     "w": "you,",
+     "start": 15.26,
+     "end": 15.66
+    },
+    {
+     "w": "so",
+     "start": 15.74,
+     "end": 15.98
+    },
+    {
+     "w": "how",
+     "start": 16.22,
+     "end": 16.38
+    },
+    {
+     "w": "can",
+     "start": 16.46,
+     "end": 16.54
+    },
+    {
+     "w": "a",
+     "start": 16.62,
+     "end": 16.7
+    },
+    {
+     "w": "tiny",
+     "start": 16.9,
+     "end": 17.1
+    },
+    {
+     "w": "heel",
+     "start": 17.18,
+     "end": 17.5
+    },
+    {
+     "w": "press",
+     "start": 17.58,
+     "end": 17.82
+    },
+    {
+     "w": "harder?",
+     "start": 17.94,
+     "end": 18.54
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.81,
+   "end": 25.142,
+   "text": "Level two. The fair. Sugar is hard like sand, so how do you turn it into soft threads?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.81,
+     "end": 19.095
+    },
+    {
+     "w": "two.",
+     "start": 19.175,
+     "end": 19.66
+    },
+    {
+     "w": "The",
+     "start": 19.815,
+     "end": 19.895
+    },
+    {
+     "w": "fair.",
+     "start": 19.975,
+     "end": 20.51
+    },
+    {
+     "w": "Sugar",
+     "start": 20.685,
+     "end": 21.005
+    },
+    {
+     "w": "is",
+     "start": 21.085,
+     "end": 21.165
+    },
+    {
+     "w": "hard",
+     "start": 21.325,
+     "end": 21.565
+    },
+    {
+     "w": "like",
+     "start": 21.685,
+     "end": 21.805
+    },
+    {
+     "w": "sand,",
+     "start": 21.885,
+     "end": 22.565
+    },
+    {
+     "w": "so",
+     "start": 22.645,
+     "end": 22.885
+    },
+    {
+     "w": "how",
+     "start": 23.125,
+     "end": 23.205
+    },
+    {
+     "w": "do",
+     "start": 23.285,
+     "end": 23.325
+    },
+    {
+     "w": "you",
+     "start": 23.365,
+     "end": 23.445
+    },
+    {
+     "w": "turn",
+     "start": 23.525,
+     "end": 23.605
+    },
+    {
+     "w": "it",
+     "start": 23.685,
+     "end": 23.765
+    },
+    {
+     "w": "into",
+     "start": 23.885,
+     "end": 24.005
+    },
+    {
+     "w": "soft",
+     "start": 24.165,
+     "end": 24.405
+    },
+    {
+     "w": "threads?",
+     "start": 24.485,
+     "end": 25.285
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.492,
+   "end": 32.282,
+   "text": "Level three. The bubble. Soap and water are clear, so how can a thin skin swirl with colors?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 25.492,
+     "end": 25.757
+    },
+    {
+     "w": "three.",
+     "start": 25.917,
+     "end": 26.382
+    },
+    {
+     "w": "The",
+     "start": 26.527,
+     "end": 26.607
+    },
+    {
+     "w": "bubble.",
+     "start": 26.687,
+     "end": 27.212
+    },
+    {
+     "w": "Soap",
+     "start": 27.407,
+     "end": 27.647
+    },
+    {
+     "w": "and",
+     "start": 27.687,
+     "end": 27.727
+    },
+    {
+     "w": "water",
+     "start": 27.807,
+     "end": 28.127
+    },
+    {
+     "w": "are",
+     "start": 28.247,
+     "end": 28.367
+    },
+    {
+     "w": "clear,",
+     "start": 28.607,
+     "end": 29.087
+    },
+    {
+     "w": "so",
+     "start": 29.167,
+     "end": 29.407
+    },
+    {
+     "w": "how",
+     "start": 29.647,
+     "end": 29.807
+    },
+    {
+     "w": "can",
+     "start": 29.887,
+     "end": 29.967
+    },
+    {
+     "w": "a",
+     "start": 30.047,
+     "end": 30.127
+    },
+    {
+     "w": "thin",
+     "start": 30.207,
+     "end": 30.367
+    },
+    {
+     "w": "skin",
+     "start": 30.527,
+     "end": 30.927
+    },
+    {
+     "w": "swirl",
+     "start": 31.087,
+     "end": 31.407
+    },
+    {
+     "w": "with",
+     "start": 31.487,
+     "end": 31.567
+    },
+    {
+     "w": "colors?",
+     "start": 31.647,
+     "end": 32.447
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.633,
+   "end": 41.554,
+   "text": "Final level. The lab. Frozen smoke is almost all empty space. But drying crushes a gel like jelly, so how do you keep the space?",
+   "words": [
+    {
+     "w": "Final",
+     "start": 32.632,
+     "end": 32.898
+    },
+    {
+     "w": "level.",
+     "start": 32.938,
+     "end": 33.338
+    },
+    {
+     "w": "The",
+     "start": 33.678,
+     "end": 33.758
+    },
+    {
+     "w": "lab.",
+     "start": 33.838,
+     "end": 34.342
+    },
+    {
+     "w": "Frozen",
+     "start": 34.418,
+     "end": 34.738
+    },
+    {
+     "w": "smoke",
+     "start": 34.898,
+     "end": 35.218
+    },
+    {
+     "w": "is",
+     "start": 35.298,
+     "end": 35.378
+    },
+    {
+     "w": "almost",
+     "start": 35.458,
+     "end": 35.858
+    },
+    {
+     "w": "all",
+     "start": 35.938,
+     "end": 36.178
+    },
+    {
+     "w": "empty",
+     "start": 36.258,
+     "end": 36.498
+    },
+    {
+     "w": "space.",
+     "start": 36.578,
+     "end": 37.288
+    },
+    {
+     "w": "But",
+     "start": 37.368,
+     "end": 37.448
+    },
+    {
+     "w": "drying",
+     "start": 37.528,
+     "end": 37.928
+    },
+    {
+     "w": "crushes",
+     "start": 38.008,
+     "end": 38.328
+    },
+    {
+     "w": "a",
+     "start": 38.408,
+     "end": 38.488
+    },
+    {
+     "w": "gel",
+     "start": 38.568,
+     "end": 38.808
+    },
+    {
+     "w": "like",
+     "start": 38.888,
+     "end": 39.048
+    },
+    {
+     "w": "jelly,",
+     "start": 39.128,
+     "end": 39.768
+    },
+    {
+     "w": "so",
+     "start": 39.968,
+     "end": 40.168
+    },
+    {
+     "w": "how",
+     "start": 40.248,
+     "end": 40.328
+    },
+    {
+     "w": "do",
+     "start": 40.408,
+     "end": 40.448
+    },
+    {
+     "w": "you",
+     "start": 40.488,
+     "end": 40.568
+    },
+    {
+     "w": "keep",
+     "start": 40.648,
+     "end": 40.808
+    },
+    {
+     "w": "the",
+     "start": 40.848,
+     "end": 40.888
+    },
+    {
+     "w": "space?",
+     "start": 40.968,
+     "end": 41.688
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 41.904,
+   "end": 54.984,
+   "text": "Four levels, and no elephant was harmed. Not even by a stiletto. You just beat the elephant, the crystals, the thin skin and the crush. All it took was a steel strip, a spinning head, soap that moves and a gas.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 41.904,
+     "end": 42.144
+    },
+    {
+     "w": "levels,",
+     "start": 42.224,
+     "end": 42.864
+    },
+    {
+     "w": "and",
+     "start": 42.944,
+     "end": 43.024
+    },
+    {
+     "w": "no",
+     "start": 43.184,
+     "end": 43.344
+    },
+    {
+     "w": "elephant",
+     "start": 43.424,
+     "end": 43.744
+    },
+    {
+     "w": "was",
+     "start": 43.824,
+     "end": 43.904
+    },
+    {
+     "w": "harmed.",
+     "start": 43.984,
+     "end": 44.564
+    },
+    {
+     "w": "Not",
+     "start": 44.644,
+     "end": 44.804
+    },
+    {
+     "w": "even",
+     "start": 44.884,
+     "end": 45.044
+    },
+    {
+     "w": "by",
+     "start": 45.124,
+     "end": 45.204
+    },
+    {
+     "w": "a",
+     "start": 45.244,
+     "end": 45.284
+    },
+    {
+     "w": "stiletto.",
+     "start": 45.364,
+     "end": 46.114
+    },
+    {
+     "w": "You",
+     "start": 46.194,
+     "end": 46.274
+    },
+    {
+     "w": "just",
+     "start": 46.354,
+     "end": 46.434
+    },
+    {
+     "w": "beat",
+     "start": 46.514,
+     "end": 46.674
+    },
+    {
+     "w": "the",
+     "start": 46.714,
+     "end": 46.754
+    },
+    {
+     "w": "elephant,",
+     "start": 46.834,
+     "end": 47.474
+    },
+    {
+     "w": "the",
+     "start": 47.527,
+     "end": 47.581
+    },
+    {
+     "w": "crystals,",
+     "start": 47.634,
+     "end": 48.274
+    },
+    {
+     "w": "the",
+     "start": 48.354,
+     "end": 48.434
+    },
+    {
+     "w": "thin",
+     "start": 48.514,
+     "end": 48.674
+    },
+    {
+     "w": "skin",
+     "start": 48.754,
+     "end": 49.074
+    },
+    {
+     "w": "and",
+     "start": 49.314,
+     "end": 49.474
+    },
+    {
+     "w": "the",
+     "start": 49.514,
+     "end": 49.554
+    },
+    {
+     "w": "crush.",
+     "start": 49.634,
+     "end": 50.284
+    },
+    {
+     "w": "All",
+     "start": 50.364,
+     "end": 50.444
+    },
+    {
+     "w": "it",
+     "start": 50.524,
+     "end": 50.604
+    },
+    {
+     "w": "took",
+     "start": 50.724,
+     "end": 50.844
+    },
+    {
+     "w": "was",
+     "start": 50.924,
+     "end": 51.004
+    },
+    {
+     "w": "a",
+     "start": 51.084,
+     "end": 51.164
+    },
+    {
+     "w": "steel",
+     "start": 51.284,
+     "end": 51.404
+    },
+    {
+     "w": "strip,",
+     "start": 51.484,
+     "end": 52.044
+    },
+    {
+     "w": "a",
+     "start": 52.084,
+     "end": 52.124
+    },
+    {
+     "w": "spinning",
+     "start": 52.204,
+     "end": 52.524
+    },
+    {
+     "w": "head,",
+     "start": 52.684,
+     "end": 53.164
+    },
+    {
+     "w": "soap",
+     "start": 53.284,
+     "end": 53.404
+    },
+    {
+     "w": "that",
+     "start": 53.484,
+     "end": 53.564
+    },
+    {
+     "w": "moves",
+     "start": 53.644,
+     "end": 54.124
+    },
+    {
+     "w": "and",
+     "start": 54.204,
+     "end": 54.284
+    },
+    {
+     "w": "a",
+     "start": 54.324,
+     "end": 54.364
+    },
+    {
+     "w": "gas.",
+     "start": 54.444,
+     "end": 55.084
+    }
+   ]
+  }
+ ]
+}
