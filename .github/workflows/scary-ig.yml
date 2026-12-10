@@ -24,6 +24,7 @@ jobs:
     timeout-minutes: 240
     env:
       IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}
+      IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
     steps:
       - uses: actions/checkout@v4
         with:

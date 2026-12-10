@@ -33,8 +33,32 @@ def api(method, path, **kw):
     return j
 
 
+def secret_ids():
+    """Handle -> Instagram user id from the Actions secret IG_ACCOUNTS (JSON object, or lines like `handle: 1784...`).
+    The secret is never printed; only the handles that were found are named."""
+    import re
+    raw = os.environ.get("IG_ACCOUNTS", "").strip()
+    out = {}
+    if not raw:
+        return out
+    try:
+        j = json.loads(raw)
+        items = j.items() if isinstance(j, dict) else [(a.get("username") or a.get("handle") or a.get("name"), a.get("id") or a.get("ig_user_id")) for a in j if isinstance(a, dict)]
+        for k, v in items:
+            if isinstance(v, dict):
+                v = v.get("id") or v.get("ig_user_id")
+            if k and v:
+                out[str(k).lower().lstrip("@")] = str(v)
+    except ValueError:
+        for h, i in re.findall(r"@?([A-Za-z0-9._]+)\s*[:=,\s]\s*(\d{10,})", raw):
+            out[h.lower()] = i
+    return out
+
+
 def account_ids():
-    ids = {}
+    ids = secret_ids()
+    if all(h in ids for h in HANDLES.values()):
+        return ids
     for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
         try:
             url = f"{PORTFOLIO}/{edge}"
