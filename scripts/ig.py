@@ -39,11 +39,11 @@ def log(msg):
 
 
 def api(method, path, **params):
-    params["access_token"] = TOKEN
     url = path if path.startswith("http") else f"{GRAPH}/{path.lstrip('/')}"
     for attempt in range(3):
         r = requests.request(method, url, params=params if method == "GET" else None,
-                             data=params if method != "GET" else None, timeout=60)
+                             data=params if method != "GET" else None, timeout=60,
+                             headers={"Authorization": f"Bearer {TOKEN}"})
         if r.status_code < 500:
             break
         time.sleep(5 * (attempt + 1))
