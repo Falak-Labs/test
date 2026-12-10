@@ -73,13 +73,19 @@ one JSON:
   Meta's API (read only, with `IG_ACCOUNTS`). The account's own list is the same proof as TikTok's page: a reel that
   was due in the last 72 hours and is not on the account within 2 hours of its time is reported as missing,
   whether Buffer or the hub's own poster was to send it. Only the time the list really covers is judged;
+- views, all 18 accounts, without a sign-in and without spending Buffer requests: YouTube's ready-made lists of
+  each channel (the newest 15 Shorts and 15 long videos, and the most viewed of each), the plays of every video on
+  TikTok's public page, and the views of the newest 12 Instagram posts. Per account and kind of video the file
+  says what a new video gets (`reach`: the median of the newest 10 that had time to be seen, 3 hours on TikTok and
+  a day elsewhere, none older than 14 days), the best one, and the channel's best ever where the platform lists it;
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons (a refused post that its project has already given a new time still
   counts for the time it was due, and the warning says that it was moved), a post missing on TikTok or Instagram, an
   account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
-  not run; an error once a whole turn was missed), a failed workflow (a run that is still going replaces an older
-  failure), a stopped clock, a budget over its line.
+  not run; an error once a whole turn was missed), videos that went out and were shown to almost nobody (the 3
+  newest that had time to be seen all stayed at a tenth of the ones before them), a failed workflow (a run that is
+  still going replaces an older failure), a stopped clock, a budget over its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
@@ -233,6 +239,12 @@ only after he has confirmed the copy, after 2 to 3 good days on the new flow, an
    with one table (see "The hub clock"). It replaces the per-project clock workflows and waiting chains over time.
 7. **TikTok is checked on TikTok.** "Handed to Buffer" is not "posted". The dashboard reads each account's public
    page and names every due post that did not appear.
+8. **"Posted" is not "seen".** A video can go out on time and be shown to nobody. On Dec 10 2026 five English
+   Build-It TikToks in a row had 0 to 2 plays hours after they went out, and on four YouTube channels (The Dark
+   Told Me in both languages, both Yallah Say channels) most Shorts of the last days had under ten views, while
+   the Shorts of late November had about a thousand each on four of the six channels. So the hub reads the views
+   of every account's newest videos on the platforms themselves and warns when new ones stop being seen. The
+   weekly "What's working" study starts from these numbers.
 
 ## Build order (status)
 

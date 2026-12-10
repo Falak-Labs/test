@@ -19,6 +19,8 @@ by its poster's own rules, and the other platforms are counted as before.
     failure of the time it was due, and waits again at its new time
   - a post that was due and is not on the account (TikTok's public page, Instagram's media list) is reported as
     missing, and only for the time the platform's list really covers: not in the first 15 minutes of the list
+  - what a new video gets is the median views of the newest ones that had time to be seen; three new videos in a
+    row that stayed at a tenth of the ones before them raise a warning (they went out and nobody was shown them)
 """
 import datetime as dt
 import json
@@ -355,6 +357,82 @@ def main():
               a["on_tiktok"]["due"] == 4 and a["on_tiktok"]["missing"] == [], a["on_tiktok"])
         check("TikTok: an old reading or a short list judges nothing",
               "missing" not in tiktok({"videos": vids, "stale": True}) and "missing" not in tiktok({"videos": vids[:4]}))
+
+        # 9. views: what a new video gets, and videos that went out and were shown to almost nobody
+        def vid(hours, views, title="a video"):
+            return {"at": bs.iso(t(hours=hours)), "views": views, "link": f"https://example.com/{hours}", "title": title}
+        # TikTok's page for Build-It English on Dec 10 2026 at 18:26 UTC: five videos, one every two hours, with 0 to 2
+        # plays, and before them five of the six that went out in one minute, with about 106 each
+        real = [vid(0.4, 1), vid(2.4, 0), vid(4.4, 0), vid(6.4, 2), vid(8.5, 0),
+                vid(11.86, 119), vid(11.86, 110), vid(11.87, 103), vid(11.85, 102), vid(11.88, 106)]
+        row = bs.reach_row("videos", real, 3)
+        check("videos that went out and got no views are noticed (Build-It's English TikToks of Dec 10)",
+              row.get("drop") == {"views": [0, 2], "hours": [4, 8], "before": 106, "videos_before": 5}, row.get("drop"))
+        check("what a new video gets is the median of the newest ones that had time to be seen",
+              row["videos"] == 8 and row["typical"] == 102 and row["views"][:3] == [0, 2, 0], row)
+        fine = [vid(0.4, 0), vid(1, 0), vid(2, 1), vid(4, 60), vid(6, 0), vid(8, 2), vid(11, 119), vid(12, 110),
+                vid(13, 103), vid(14, 102), vid(15, 106)]
+        check("a video that is too new is not counted, and one of three with views is no drop",
+              "drop" not in bs.reach_row("videos", fine, 3) and bs.reach_row("videos", fine, 3)["views"][0] == 60)
+        small = [vid(4, 0), vid(6, 1), vid(8, 0), vid(11, 20), vid(12, 25), vid(13, 12), vid(14, 29)]
+        check("no drop is called on an account whose videos never got 30 views", "drop" not in bs.reach_row("videos", small, 3))
+        check("no drop is called with fewer than 4 videos to compare with",
+              "drop" not in bs.reach_row("videos", real[2:5] + real[5:8], 3))
+        pinned = [vid(30, 70), vid(54, 140), vid(78, 100), vid(24 * 18, 52500, "an old hit"), vid(24 * 19, 73400)]
+        row = bs.reach_row("videos", pinned, 3)
+        check("a pinned old hit is not what a new video gets, but it is the best one",
+              row["typical"] == 100 and row["videos"] == 3 and row["best"]["views"] == 73400, row)
+        # Yallah Say Morocco's Shorts on YouTube, Dec 10 2026: none of the three of Dec 9 was seen
+        shorts = [vid(5, 70), vid(26, 0), vid(30, 0), vid(35, 0), vid(50, 0), vid(53, 0), vid(59, 132), vid(74, 79),
+                  vid(77, 279), vid(83, 518)]
+        top = [vid(24 * 18, 1424, "best ever"), vid(24 * 17, 1308), vid(24 * 16, 1305), vid(24 * 15, 1243)]
+        row = bs.reach_row("shorts", shorts, 24, top)
+        check("YouTube: a day's Shorts that nobody saw, against the ones before and the channel's best",
+              (row.get("drop") or {}).get("views") == [0, 0] and (row.get("drop") or {}).get("before") == 79
+              and row["typical"] == 0 and row.get("top_typical") == 1306 and row["best"]["title"] == "best ever", row)
+        check("an account without view counts has no reach row", bs.reach_row("reels", [{"at": bs.iso(NOW)}], 24) is None)
+        two = bs.reach_row("videos", [vid(5, 10), vid(9, 20), vid(1, 500)], 3)
+        check("two videos are too few to say what a new one gets", two["typical"] is None and two["videos"] == 2, two)
+        acc_row = {"lang": "en", "platform": "tiktok", "failed_24h": 0, "last_post": {"at": bs.iso(t(hours=1))},
+                   "next_post": {"at": bs.iso(NOW)}, "reach": [bs.reach_row("videos", real, 3)]}
+        check("the warning says how many views, how old, and what the ones before got",
+              silent(acc_row) == ["Demo en tiktok: the last 3 videos got 0 to 2 views in their first 4 to 8 hours; "
+                                  "the 5 before them got about 106"], silent(acc_row))
+        acc_row["reach"] = [row]
+        acc_row["platform"] = "youtube"
+        check("three Shorts without a single view read as no views",
+              silent(acc_row) == ["Demo en youtube: the last 3 Shorts got no views in their first 26 to 35 hours; "
+                                  "the 5 before them got about 79"], silent(acc_row))
+        page = ('<html><script id="__FRONTITY_CONNECT_STATE__" type="application/json">' + json.dumps({"source": {"data": {
+            "/embed/@demo": {"userInfo": {"id": "7000000000000000001", "followerCount": 288, "heartCount": 1472},
+                             "videoList": [{"id": "7717737329485434126", "desc": "A ceiling fan\n does not cool", "playCount": 1},
+                                           {"id": "7717560045382257934", "desc": "", "playCount": 119},
+                                           {"id": "7717560045382257935", "playCount": None}]}}}}) + "</script></html>")
+        plays, likes = bs.tiktok_plays(page)
+        check("TikTok: the plays of each listed video and the account's likes are read from the page's data block",
+              plays == {"7717737329485434126": {"views": 1, "title": "A ceiling fan does not cool"},
+                        "7717560045382257934": {"views": 119, "title": ""}} and likes == 1472, (plays, likes))
+        check("TikTok: a page without that block, or with a broken one, gives no plays and no error",
+              bs.tiktok_plays("<html>no data</html>") == ({}, None)
+              and bs.tiktok_plays('<script id="__FRONTITY_CONNECT_STATE__">{"source": 5</script>') == ({}, None)
+              and bs.tiktok_plays(None) == ({}, None))
+        listed = [{"id": str(7717000000000000000 + i), "at": bs.iso(t(hours=h)), "views": v, "title": "x"}
+                  for i, (h, v) in enumerate(((0.4, 1), (2.4, 0), (4.4, 0), (6.4, 2), (8.5, 0), (11.8, 119), (11.8, 110),
+                                              (11.8, 103), (11.8, 102), (11.8, 106)))]
+
+        def tiktok_account(reading):
+            a = {"handle": "demo", "last_post": None, "posted_24h": 0, "waiting": 0, "next_post": None}
+            bs.apply_tiktok(a, {"seen_at": bs.iso(NOW), "followers": 288, "likes": 1472, **reading})
+            return a
+        a = tiktok_account({"videos": listed})
+        check("TikTok: a fresh reading puts the videos, their views and the drop on the account",
+              len(a["recent"]) == 10 and a["recent"][0]["link"] == "https://www.tiktok.com/@demo/video/7717000000000000000"
+              and a.get("likes") == 1472 and (a["reach"][0].get("drop") or {}).get("before") == 106, a.get("reach"))
+        a = tiktok_account({"videos": listed, "stale": True})
+        check("TikTok: an old reading gives no views (old counts would look like a drop)",
+              "recent" not in a and "reach" not in a, a)
+        a = tiktok_account({"videos": [{k: v[k] for k in ("id", "at")} for v in listed]})
+        check("TikTok: without plays on the page the account is read as before", "recent" not in a and "on_tiktok" in a, a)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]
