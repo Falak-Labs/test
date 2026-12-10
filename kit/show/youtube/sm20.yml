@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 20: You vs Almost Nothing. show/handoff.py turns this into the upload sheet.
+date: 2026-12-11                 # the Pacific day it goes public
+chapters:
+  en: ["No weight. No bubbles. No smoke.", "Level 1: a stiletto heel vs an elephant", "Level 2: cotton candy from hard sugar",
+       "Level 3: a soap bubble's colors", "Final level: aerogel, frozen smoke", "Results"]
+  ar: ["بدون وزن وبدون فقاعات وبدون دخان", "المرحلة الأولى: الكعب الرفيع والفيل", "المرحلة الثانية: غزل البنات من سكر صلب",
+       "المرحلة الثالثة: ألوان فقاعة الصابون", "المرحلة الأخيرة: الإيروجل، الدخان المتجمد", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs Almost Nothing 🐘 Stiletto, Frozen Smoke, Candy + 1"
+    desc: |
+      No weight. No bubbles. No smoke. Four levels, four things that are almost nothing, and you beat them with a steel strip, a spinning head, soap that moves and a gas.
+
+      {chapters}
+
+      Every level is a real build. A stiletto heel puts your weight on a patch smaller than a coin, so it presses over fifteen times harder than an elephant's foot, and a steel strip hidden inside lets the heel stay thin. Cotton candy is hot sugar flung out of tiny holes by a head that spins about 3,400 times a minute, and the threads cool before they can turn into hard crystals. At the 1904 world's fair, the two inventors sold 68,655 boxes.
+      A soap bubble's skin has three layers, soap, water and soap, and its colors are light bouncing off the front and back of the skin. Aerogel is frozen smoke: in 1931 Samuel Kistler turned the liquid to gas so nothing pulled the gel flat, and it is up to 99.8 percent air and a thousand times lighter than glass.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Why a Stiletto Presses Harder Than an Elephant 🐘 Survival Mode: You vs Almost Nothing"
+    desc: |
+      Level 1 of 4: The floor. An elephant is far heavier than you, so how can a tiny heel press harder? Pressure is weight divided by area, and a stiletto heel puts your weight on a patch smaller than a coin.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs Almost Nothing".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد شبه ولا شي 🐘 كعب رفيع وغزل البنات وفقاعة وأكثر"
+    desc: |
+      بدون وزن. بدون فقاعات. بدون دخان. أربع مراحل وأربعة أشياء شبه ولا شي، وأنت تهزمها بشريط حديد وراس يلف وصابون ينتشر وغاز.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. الكعب الرفيع يحط وزنك على مساحة أصغر من عملة، فيضغط أكثر من خمسة عشر ضعف رجل الفيل، وشريط حديد داخله يخليه رفيع وقوي. وغزل البنات يطلع من راس يلف حوالي ثلاثة آلاف وأربعمية مرة في الدقيقة، والخيوط تبرد في الهوا قبل ما تصير حبات صلبة. وفي معرض عالمي انباع قرابة سبعين ألف علبة.
+      وغشاء فقاعة الصابون ثلاث طبقات: صابون وموية وصابون، والألوان من الضوء اللي يرتد من وجه الغشاء وظهره. والإيروجل دخان متجمد، هو تسعة وتسعين فاصلة ثمانية بالمية هوا، وأخف من الزجاج بألف مرة.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "ليش الكعب الرفيع يضغط أكثر من رجل الفيل 🐘 طور البقاء: أنت ضد شبه ولا شي"
+    desc: |
+      المرحلة الأولى من أربع: الأرضية. الفيل أثقل منك بكثير، طيب كيف كعب صغير يضغط أكثر؟ الضغط هو الوزن مقسوم على المساحة، والكعب يحط وزنك على مساحة أصغر من عملة.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد شبه ولا شي".
+      #Shorts #هندسة #طور_البقاء
