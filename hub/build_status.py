@@ -379,6 +379,9 @@ def parse_count(text):
 
 # ---------------------------------------------------------------- Instagram numbers from Meta (needs IG_ACCOUNTS)
 
+IG_MEDIA_LIMIT = 12                                # how many of an account's newest posts are read
+
+
 def instagram_stats(handles):
     """Per handle: followers, number of posts, today's publishing quota and the latest posts with their links.
     Only when the secret IG_ACCOUNTS is in the environment (GitHub Actions) and scripts/ig_secret.py exists.
@@ -416,7 +419,8 @@ def instagram_stats(handles):
         media = None
         for fields in (base + ",insights.metric(views,reach)", base):      # views need insights; fall back without
             try:
-                media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields, limit=12).get("data", [])
+                media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields,
+                                        limit=IG_MEDIA_LIMIT).get("data", [])
                 break
             except RuntimeError as e:
                 row["media_note"] = str(e)[:160]
@@ -598,19 +602,35 @@ def apply_tiktok(a, r):
     times = sorted(parse_time(v["at"]) for v in vids)
     if len(times) < 5:
         return
-    start = max(NOW - dt.timedelta(hours=72), times[4])
+    judge(a, "on_tiktok", times, max(NOW - dt.timedelta(hours=72), times[4]))
+
+
+def judge(a, field, times, start):
+    """Which posts that were due since `start` are really on the account? `times` are the upload times the platform
+    itself lists. A due post counts as there when an upload of its own appeared from 15 minutes before its time to
+    2 hours after it (Buffer adds minutes); one upload stands for one post only."""
     due = sorted((t, slug) for slug, t in ((s, parse_time(x)) for s, x in (a.get("due_recent") or {}).items())
                  if t and t > start)
-    free, missing = [v for v in times if v > start - dt.timedelta(minutes=15)], []
+    free, missing = [v for v in sorted(times) if v > start - dt.timedelta(minutes=15)], []
     for t, slug in due:
         hit = next((v for v in free if -900 <= (v - t).total_seconds() <= 7200), None)
         if hit is None:
             missing.append({"slug": slug, "at": iso(t)})
         else:
             free.remove(hit)
-    a["on_tiktok"]["judged_since"] = iso(start)
-    a["on_tiktok"]["due"] = len(due)
-    a["on_tiktok"]["missing"] = missing
+    a[field]["judged_since"] = iso(start)
+    a[field]["due"] = len(due)
+    a[field]["missing"] = missing
+
+
+def apply_instagram_media(a, times, listed_all):
+    """The same proof for Instagram, from the account's own media list (read with IG_ACCOUNTS): a reel that was due
+    and is not on the account did not go out, whatever the state file says. The list is exact and newest first, so
+    everything since its oldest entry is on it; a list shorter than what was asked for is the whole account."""
+    times = sorted(times)
+    a["on_instagram"] = {"seen_at": iso(NOW), "newest": [iso(t) for t in times[::-1][:8]]}
+    start = NOW - dt.timedelta(hours=72)
+    judge(a, "on_instagram", times, start if listed_all else max(start, times[0]))
 
 
 # ---------------------------------------------------------------- budgets
@@ -758,7 +778,7 @@ def build_project(entry, online=True):
             seen[(slug, lang, platform)] = ev["status"]
             evs[(slug, lang, platform)] = ev
             t = ev["at"]
-            if platform == "tiktok" and t and ev["status"] in SENT | WAITING \
+            if platform in ("tiktok", "instagram") and t and ev["status"] in SENT | WAITING \
                     and dt.timedelta(hours=2) <= NOW - t <= dt.timedelta(hours=72):
                 acc.setdefault("due_recent", {})[slug] = iso(t)
             if ev["status"] in SENT and t:
@@ -870,17 +890,21 @@ def warnings(projects, wf, budget):
                             "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300] + again})
             last = parse_time((a["last_post"] or {}).get("at"))
             lu = parse_time((a.get("last_unconfirmed") or {}).get("at"))
-            live = a.get("on_tiktok") and not a["on_tiktok"].get("stale")
-            if live:
-                # TikTok itself was read: a post that was due and is not on the account did not go out
-                gone = a["on_tiktok"].get("missing") or []
+            live = False
+            for field, site in (("on_tiktok", "TikTok"), ("on_instagram", "Instagram")):
+                seen = a.get(field) or {}
+                if not seen or seen.get("stale"):
+                    continue
+                # the platform itself was read: a post that was due and is not on the account did not go out
+                live = True
+                gone = seen.get("missing") or []
                 if gone:
                     when = ", ".join(f"{parse_time(g['at']):%b %-d %H:%M}" for g in gone[:4])
                     out.append({"level": "error", "project": p["name"],
-                                "text": f"{label}: {len(gone)} of the {a['on_tiktok'].get('due')} posts due lately did not "
-                                        f"appear on TikTok within 2 hours of their time (due {when}"
+                                "text": f"{label}: {len(gone)} of the {seen.get('due')} posts due lately did not "
+                                        f"appear on {site} within 2 hours of their time (due {when}"
                                         f"{' and more' if len(gone) > 4 else ''} UTC)"})
-            elif lu and (not last or lu > last):
+            if not live and lu and (not last or lu > last):
                 last = lu
             if not last or NOW - last > dt.timedelta(hours=36):
                 out.append({"level": "warn", "project": p["name"],
@@ -953,6 +977,8 @@ def main():
                                   "link": media[0].get("link"), "via": "instagram"}
                 a["posted_24h"] = sum(1 for m in media if NOW - parse_time(m["at"]) <= dt.timedelta(hours=24))
                 settle(a, [parse_time(m["at"]) for m in media])
+                apply_instagram_media(a, [parse_time(m["at"]) for m in media],
+                                      len(row.get("media") or []) < IG_MEDIA_LIMIT)
                 a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
                                 "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments")}
                                for m in media[:8]]

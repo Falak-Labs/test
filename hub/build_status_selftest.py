@@ -17,6 +17,8 @@ by its poster's own rules, and the other platforms are counted as before.
   - a post that is on the account already (the platform's own list of uploads) is not shown as the next post
   - a refused post that its project gave a new time (Build-It's requeue leaves previous_error behind) stays a
     failure of the time it was due, and waits again at its new time
+  - a post that was due and is not on the account (TikTok's public page, Instagram's media list) is reported as
+    missing, and only for the time the platform's list really covers
 """
 import datetime as dt
 import json
@@ -196,6 +198,10 @@ def main():
         check("an error that is plain text stays as it is",
               bs.error_parts("container ERROR: not ready") == ("container ERROR: not ready", "")
               and bs.error_parts(None) == ("", ""))
+        check("posts due in the last 72 hours are kept for the proof on the platform, for Instagram too (sent or "
+              "handed over, at least 2 hours ago)",
+              set(en.get("due_recent") or {}) == {"ep12-refused", "ep02-refused-lately", "ep06-buffer"}
+              and set(tt.get("due_recent") or {}) == set(), (en.get("due_recent"), tt.get("due_recent")))
         rq = acc["ar.tiktok"]
         le = rq.get("last_error") or {}
         check("a refused post that got a new time stays a failure of the time it was due",
@@ -264,6 +270,74 @@ def main():
         acc = account(("first", -100), ("second", -20), ("third", 200))
         bs.settle(acc, [NOW - dt.timedelta(minutes=97)])
         check("one upload settles one post only", acc["waiting"] == 2 and acc["next_post"]["slug"] == "second", acc)
+
+        # 8. the platform's own list proves that a due post went out (TikTok's page, Instagram's media list)
+        def t(**kw):
+            return NOW - dt.timedelta(**kw)
+
+        def due(*posts):
+            return {"due_recent": {slug: bs.iso(t(minutes=m)) for slug, m in posts}, "on_x": {}}
+
+        def gone(a, field="on_x"):
+            return [m["slug"] for m in a[field]["missing"]]
+        a = due(("there", 300), ("gone", 540))
+        bs.judge(a, "on_x", [t(minutes=295), t(hours=30)], t(hours=72))
+        check("a due post with an upload of its own is there, one without is missing",
+              a["on_x"]["due"] == 2 and gone(a) == ["gone"], a["on_x"])
+        a = due(("first", 300), ("second", 295))
+        bs.judge(a, "on_x", [t(minutes=290)], t(hours=72))
+        check("one upload stands for one due post only", gone(a) == ["second"], a["on_x"])
+        a = due(("early", 300), ("late", 300))
+        bs.judge(a, "on_x", [t(minutes=316), t(minutes=179)], t(hours=72))
+        check("an upload counts from 15 minutes before the time to 2 hours after it", sorted(gone(a)) == ["early", "late"],
+              a["on_x"])
+        a = due(("just-before", 300), ("just-after", 300))
+        bs.judge(a, "on_x", [t(minutes=314), t(minutes=181)], t(hours=72))
+        check("14 minutes before and 119 minutes after both count", gone(a) == [], a["on_x"])
+        a = due(("before-the-list", 1800), ("judged", 300))
+        bs.judge(a, "on_x", [], t(hours=20))
+        check("a post that was due before the list begins is not judged",
+              a["on_x"]["due"] == 1 and gone(a) == ["judged"], a["on_x"])
+        a = due(("three-days-back", 3600), ("recent", 300))
+        bs.apply_instagram_media(a, [t(minutes=298), t(hours=10)], listed_all=True)
+        check("Instagram, the whole account is listed: every post due in the last 72 hours is judged",
+              a["on_instagram"]["due"] == 2 and gone(a, "on_instagram") == ["three-days-back"], a["on_instagram"])
+        a = due(("before-the-oldest-listed", 3600), ("recent", 300))
+        bs.apply_instagram_media(a, [t(minutes=298), t(hours=10)], listed_all=False)
+        check("Instagram, only the newest posts are listed: nothing before the oldest of them is judged",
+              a["on_instagram"]["due"] == 1 and gone(a, "on_instagram") == [], a["on_instagram"])
+        row = {"lang": "ma", "platform": "instagram", "failed_24h": 0, "last_post": {"at": bs.iso(t(hours=1))},
+               "next_post": {"at": bs.iso(NOW)},
+               "on_instagram": {"due": 3, "missing": [{"slug": "ep1", "at": "2026-12-10T13:00:00Z"}]}}
+        texts = [w["text"] for w in bs.warnings([{"name": "demo", "title": "Demo", "enabled": True, "accounts": [row]}],
+                                                {}, {})]
+        check("a post missing on Instagram is an error that names its time",
+              texts == ["Demo ma instagram: 1 of the 3 posts due lately did not appear on Instagram within 2 hours of "
+                        "their time (due Dec 10 13:00 UTC)"], texts)
+        quiet = {"lang": "en", "platform": "tiktok", "failed_24h": 0, "last_post": {"at": bs.iso(t(hours=40))},
+                 "next_post": {"at": bs.iso(NOW)}, "last_unconfirmed": {"at": bs.iso(t(hours=3))}}
+
+        def silent(row):
+            return [w["text"] for w in bs.warnings([{"name": "demo", "title": "Demo", "enabled": True,
+                                                     "accounts": [row]}], {}, {})]
+        check("a handed-over post counts as the last post only while the platform itself was not read",
+              silent(quiet) == [] and silent({**quiet, "on_tiktok": {"seen_at": bs.iso(NOW), "missing": []}})
+              == ["Demo en tiktok: nothing posted for 1 d 16 h"]
+              and silent({**quiet, "on_tiktok": {"seen_at": bs.iso(NOW), "stale": True}}) == [],
+              (silent(quiet), silent({**quiet, "on_tiktok": {"seen_at": bs.iso(NOW), "missing": []}})))
+        vids = [{"id": str(i), "at": bs.iso(t(hours=h))} for i, h in enumerate((1, 5, 9, 20, 30, 50, 60))]
+
+        def tiktok(reading):
+            a = {"handle": "demo", "last_post": None, "posted_24h": 0, "waiting": 0, "next_post": None,
+                 "due_recent": {"there": bs.iso(t(minutes=303)), "gone": bs.iso(t(hours=8)),
+                                "before": bs.iso(t(hours=14))}}
+            bs.apply_tiktok(a, {"seen_at": bs.iso(NOW), "followers": 10, **reading})
+            return a["on_tiktok"]
+        seen = tiktok({"videos": vids})
+        check("TikTok: judged only since the fifth oldest listed video (pinned ones may be old)",
+              seen.get("due") == 2 and [m["slug"] for m in seen.get("missing") or []] == ["gone"], seen)
+        check("TikTok: an old reading or a short list judges nothing",
+              "missing" not in tiktok({"videos": vids, "stale": True}) and "missing" not in tiktok({"videos": vids[:4]}))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]

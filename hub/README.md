@@ -66,13 +66,17 @@ one JSON:
   page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
   so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
   When TikTok does not answer, the last good reading is shown and marked as old;
+- Instagram, all 6 accounts: followers, the day's publishing quota and the newest posts with their views, from
+  Meta's API (read only, with `IG_ACCOUNTS`). The account's own list is the same proof as TikTok's page: a reel that
+  was due in the last 72 hours and is not on the account within 2 hours of its time is reported as missing,
+  whether Buffer or the hub's own poster was to send it. Only the time the list really covers is judged;
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons (a refused post that its project has already given a new time still
-  counts for the time it was due, and the warning says that it was moved), a post missing on TikTok, an account
-  silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has not run;
-  an error once a whole turn was missed), a failed workflow (a run that is still going replaces an older failure),
-  a stopped clock, a budget over its line.
+  counts for the time it was due, and the warning says that it was moved), a post missing on TikTok or Instagram, an
+  account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
+  not run; an error once a whole turn was missed), a failed workflow (a run that is still going replaces an older
+  failure), a stopped clock, a budget over its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
