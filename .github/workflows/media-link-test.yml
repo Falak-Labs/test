@@ -14,6 +14,9 @@ on:
         description: "Also try a direct upload of the file's bytes from the runner (no public link)"
         type: boolean
         default: false
+      handle:
+        description: "Instagram account to test on (congratsengineer or kef.tenbeni)"
+        default: "congratsengineer"
   push:
     branches: ["hub/**"]
     paths:
@@ -30,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      HANDLE: congratsengineer
+      HANDLE: ${{ inputs.handle || 'congratsengineer' }}
       VIDEO: media/ep168-stiletto-en.mp4
     steps:
       - uses: actions/checkout@v4      # only the few files the test reads (the full repo is ~6 GB)
@@ -46,7 +49,14 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install --quiet requests
+      - name: Direct upload from the runner, only when asked for by hand (never published)
+        if: github.event_name == 'workflow_dispatch' && inputs.direct
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          IG_BUSINESS_ID: "4319185338171002"
+        run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO"
       - name: Instagram fetches the public link of hub/storage/test-url.txt (never published)
+        if: success() || failure()
         env:
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
           IG_BUSINESS_ID: "4319185338171002"
@@ -54,9 +64,3 @@ jobs:
           url="$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')"
           case "$url" in https://*) ;; *) echo "hub/storage/test-url.txt holds no https link"; exit 1;; esac
           python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO" --url "$url"
-      - name: Direct upload from the runner, only when asked for by hand (never published)
-        if: always() && github.event_name == 'workflow_dispatch' && inputs.direct
-        env:
-          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
-          IG_BUSINESS_ID: "4319185338171002"
-        run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO"
