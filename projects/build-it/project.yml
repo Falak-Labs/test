@@ -14,6 +14,10 @@ accounts:
 # Where the hub reads this project's data today. Old paths keep working: nothing moves until the project is migrated.
 sources:
   queue:   {format: posts-yml,    glob: "posts/*.yml"}
+  # Instagram does not go out at each post's own time: scripts/ig.py takes the oldest reel that is not out yet, one
+  # per account every ig.gap_minutes, and ignores holds. The hub counts that backlog by the same rules and reads the
+  # numbers from config.yml (block ig), so the two cannot drift. With ig.direct false this entry does nothing.
+  backlog: {platform: instagram, glob: "posts/ep*.yml", settings: config.yml, key: ig, via: ig-direct}
   state:   [{format: targets-json, glob: "state/ep*.json"}, {format: targets-json, glob: "state/sm*.json"}]
   youtube_ledger: youtube/ledger.json
 workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml]

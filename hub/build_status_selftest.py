@@ -1,0 +1,199 @@
+#!/usr/bin/env python3
+"""Checks the dashboard's counting rules (hub/build_status.py) on a made-up project in a temporary folder.
+
+It reads no real project, needs no network and no secret, and posts nothing. Run by the workflow "Hub numbers test".
+
+What it proves: a platform that is posted oldest first from a backlog (Build-It's Instagram, scripts/ig.py) is counted
+by its poster's own rules, and the other platforms are counted as before.
+  - a hold does not apply, a time in the past means "due now", an episode below first_episode is left out
+  - a post that is out, or Buffer's (it has an id there, even a failed one), is left out; a failed try of the
+    poster itself is still in the backlog
+  - a video that is not in the repository is left out; one that is in the commit but not on disk counts
+    (the hub job's checkout is sparse)
+  - the next post is one gap after the last one; a late backlog raises a warning, a missed turn an error
+  - with the poster switched off (ig.direct false) the platform is counted like any other
+"""
+import datetime as dt
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+
+import yaml
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import build_status as bs  # noqa: E402
+
+NOW = bs.NOW
+checks = []
+
+
+def check(name, ok, note=""):
+    checks.append((name, bool(ok)))
+    print(f"{'ok  ' if ok else 'FAIL'} {name}{': ' + str(note) if note != '' else ''}", flush=True)
+
+
+def ago(**kw):
+    return (NOW - dt.timedelta(**kw)).isoformat(timespec="seconds")
+
+
+def ahead(**kw):
+    return (NOW + dt.timedelta(**kw)).isoformat(timespec="seconds")
+
+
+def day(days_back):
+    return (NOW - dt.timedelta(days=days_back)).date().isoformat()
+
+
+def write(root, path, data):
+    full = os.path.join(root, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as fh:
+        if path.endswith(".json"):
+            json.dump(data, fh)
+        elif isinstance(data, str):
+            fh.write(data)
+        else:
+            yaml.safe_dump(data, fh, allow_unicode=True, sort_keys=False)
+
+
+def post(root, slug, number, state=None, **fields):
+    """One post file, its two videos, and (if given) its state file."""
+    ep = {"episode": number, "video": {"en": f"media/{slug}-en.mp4", "ar": f"media/{slug}-ar.mp4"}}
+    ep.update(fields)
+    write(root, f"posts/{slug}.yml", ep)
+    for lang in ("en", "ar"):
+        if lang in ep:
+            write(root, f"media/{slug}-{lang}.mp4", "video")
+    if state:
+        write(root, f"state/{slug}.json", {"targets": state})
+
+
+def git(root, *args):
+    subprocess.run(["git", "-c", "user.name=selftest", "-c", "user.email=selftest@example.invalid",
+                    "-c", "commit.gpgsign=false", "-c", "core.hooksPath=/dev/null", *args],
+                   cwd=root, check=True, capture_output=True)
+
+
+def fixture(root, last_sent_minutes_ago=30, direct=True):
+    """A made-up project: one sent reel, and one post for every rule named at the top of this file."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    write(root, "config.yml", {"ig": {"direct": direct, "gap_minutes": 120, "first_episode": 3}})
+    write(root, "projects/demo/project.yml", {
+        "name": "demo", "title": "Demo", "langs": {"en": {}, "ar": {}},
+        "accounts": [{"lang": "en", "platform": "instagram", "handle": "demo.en"},
+                     {"lang": "ar", "platform": "instagram", "handle": "demo.ar"},
+                     {"lang": "en", "platform": "tiktok", "handle": "demo.en"}],
+        "sources": {"queue": {"format": "posts-yml", "glob": "posts/*.yml"},
+                    "state": [{"format": "targets-json", "glob": "state/ep*.json"}],
+                    "backlog": {"platform": "instagram", "glob": "posts/ep*.yml", "settings": "config.yml",
+                                "key": "ig", "via": "ig-direct"}}})
+    post(root, "ep01-old", 1, date=day(9), en={})                                  # below first_episode
+    post(root, "ep03-sent", 3, date=day(1), en={}, state={"en.instagram": {
+        "via": "ig-direct", "status": "sent", "sentAt": ago(minutes=last_sent_minutes_ago), "link": "https://x/1"}})
+    post(root, "ep04-held", 4, date=day(1), hold=["instagram"], en={}, ar={})      # the hold does not apply
+    post(root, "ep05-later", 5, date=day(0), en={"at": ahead(hours=5)})            # its time is still ahead
+    post(root, "ep06-buffer", 6, date=day(2), en={}, state={"en.instagram": {      # still with Buffer
+        "id": "b1", "status": "scheduled", "dueAt": ago(days=1)}})
+    post(root, "ep06b-buffer-error", 6, date=day(4), en={}, state={"en.instagram": {   # Buffer's, though it failed
+        "id": "b2", "status": "error", "error": "refused", "dueAt": ago(days=4)}})
+    post(root, "ep07-failed", 7, date=day(3), en={}, state={"en.instagram": {      # a failed try: still to post
+        "via": "ig-direct", "lastError": "container ERROR", "triedAt": ago(hours=3)}})
+    post(root, "ep08-novideo", 8, date=day(1), en={})                              # its video is not in the repo
+    post(root, "ep09-sparse", 9, date=day(0),                                      # in the commit, not on disk
+         en={"at": {"default": ahead(hours=9), "instagram": ahead(hours=2)}})
+    post(root, "ep10-episode-time", 10, date=day(0), at=ago(hours=1), en={})       # the episode's own at:
+    os.remove(os.path.join(root, "media", "ep08-novideo-en.mp4"))
+    git(root, "init", "-q")
+    git(root, "add", "-A")
+    git(root, "commit", "-q", "-m", "fixture")
+    os.remove(os.path.join(root, "media", "ep09-sparse-en.mp4"))
+    bs.ROOT = root
+    bs._REPO_FILES.clear()
+
+
+def build():
+    p = bs.build_project({"name": "demo", "title": "Demo", "enabled": True}, online=False)
+    return p, {f"{a['lang']}.{a['platform']}": a for a in p["accounts"]}
+
+
+def minutes_from_now(iso_time):
+    return round((bs.parse_time(iso_time) - NOW).total_seconds() / 60)
+
+
+def backlog_warnings(p):
+    return [w for w in bs.warnings([p], {}, {}) if "backlog" in w["text"]]
+
+
+def main():
+    tmp = tempfile.mkdtemp(prefix="hub-selftest-")
+    root = os.path.join(tmp, "repo")
+    try:
+        # 1. the poster is on time: last reel 30 minutes ago, one every 120 minutes
+        fixture(root)
+        p, acc = build()
+        en, ar, tt = acc["en.instagram"], acc["ar.instagram"], acc["en.tiktok"]
+        bl = en.get("backlog") or {}
+        check("backlog: 3 due now (held, failed, episode time), 2 later", (bl.get("due_now"), bl.get("later")) == (3, 2),
+              bl)
+        check("backlog: waiting is the whole backlog", en["waiting"] == 5, en["waiting"])
+        check("backlog: the oldest goes first", (en["next_post"] or {}).get("slug") == "ep07-failed", en["next_post"])
+        check("backlog: next post is one gap after the last one", minutes_from_now(en["next_post"]["at"]) == 90,
+              en["next_post"])
+        check("backlog: next post names its poster", en["next_post"].get("via") == "ig-direct")
+        check("backlog: a failed try also counts as failed", en["failed_24h"] == 1, en["failed_24h"])
+        check("backlog: second language, never posted this way, goes at the next run",
+              (ar.get("backlog") or {}).get("due_now") == 1 and ar["waiting"] == 1
+              and minutes_from_now(ar["next_post"]["at"]) == 0, ar.get("backlog"))
+        check("other platforms keep the plain rule (time ahead or under 2 h old, holds apply)",
+              tt["waiting"] == 3 and "backlog" not in tt and tt["next_post"]["slug"] == "ep10-episode-time",
+              (tt["waiting"], tt["next_post"]))
+        check("on time: no backlog warning", backlog_warnings(p) == [], backlog_warnings(p))
+        texts = [w["text"] for w in bs.warnings([p], {}, {})]
+        check("no 'nothing queued' for the backlog accounts", not any("instagram: nothing queued" in t for t in texts),
+              texts)
+
+        # 2. git cannot say which videos exist: unknown counts as there (never an empty queue by mistake)
+        bs._REPO_FILES["media"] = None
+        _, acc = build()
+        check("no git answer: the video without a file counts too", acc["en.instagram"]["backlog"]["due_now"] == 4,
+              acc["en.instagram"]["backlog"])
+
+        # 3. the poster is 30 minutes late: normal, no warning
+        fixture(root, last_sent_minutes_ago=150)
+        p, _ = build()
+        check("30 minutes late: no warning", backlog_warnings(p) == [], backlog_warnings(p))
+
+        # 4. 50 minutes late: a warning
+        fixture(root, last_sent_minutes_ago=170)
+        p, _ = build()
+        w = backlog_warnings(p)
+        check("50 minutes late: one warning for the account that posts", len(w) == 1 and w[0]["level"] == "warn"
+              and "is 50 min late" in w[0]["text"] and "Demo en instagram: 3 posts wait" in w[0]["text"], w)
+
+        # 5. a whole turn missed: an error
+        fixture(root, last_sent_minutes_ago=250)
+        p, _ = build()
+        w = backlog_warnings(p)
+        check("a missed turn: an error", len(w) == 1 and w[0]["level"] == "error" and "2 h 10 min late" in w[0]["text"],
+              w)
+
+        # 6. the poster is switched off: the platform is counted like any other
+        fixture(root, direct=False)
+        _, acc = build()
+        en = acc["en.instagram"]
+        check("poster off: plain rule again", "backlog" not in en and en["waiting"] == 3
+              and en["next_post"]["slug"] == "ep10-episode-time", (en["waiting"], en["next_post"]))
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+    bad = [n for n, ok in checks if not ok]
+    print(f"\n{len(checks) - len(bad)} of {len(checks)} checks passed")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

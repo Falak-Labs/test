@@ -54,6 +54,12 @@ one JSON:
 
 - per project: series, daily output, scheduled tasks, last runs (`runs.jsonl`), workflow health;
 - per account (18 today): last post with link, next post, posts and failures in 24 h, the last error;
+- a platform that is posted oldest first from a backlog (Build-It's Instagram: `scripts/ig.py`, one reel per account
+  every `ig.gap_minutes`) is counted by its poster's own rules, read from the project's `config.yml` through the
+  `backlog:` entry of its `project.yml`: holds do not apply, a time in the past means due now, and the next post is
+  one gap after the last one. Before Dec 10 the hub counted only posts with a time still ahead and showed 14 and 0
+  waiting while 53 and 53 were in the backlog. `hub/build_status_selftest.py` checks these rules on a made-up project
+  (workflow "Hub numbers test");
 - YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
   (no sign-in; watch hours still need the one-time OAuth per channel);
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
@@ -63,7 +69,9 @@ one JSON:
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons, a post missing on TikTok, an account silent for 36 h, nothing queued, a
-  failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over its line.
+  backlog whose next post is more than 45 minutes late (its poster has not run; an error once a whole turn was
+  missed), a failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over
+  its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
