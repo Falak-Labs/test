@@ -1,4 +1,4 @@
-# Post status 2026-12-10T18:10:59+00:00
+# Post status 2026-12-10T19:34:02+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -191,7 +191,7 @@
 | ep133-parachute | en.instagram | not created |  |  |
 | ep133-parachute | en.tiktok | sent |  | 2026-12-10T06:35:42.045Z https://tiktok.com/@congratsengineer/video/7717560005796351245 |
 | ep134-dubaifountain | ar.instagram | not created |  |  |
-| ep134-dubaifountain | ar.tiktok | scheduled |  | 2026-12-10T18:30:00.000Z |
+| ep134-dubaifountain | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-10T18:30:00.000Z |
 | ep134-dubaifountain | en.instagram | not created |  |  |
 | ep134-dubaifountain | en.tiktok | sent |  | 2026-12-10T06:35:41.799Z https://tiktok.com/@congratsengineer/video/7717560114269474078 |
 | ep135-wingbend | ar.tiktok | scheduled |  | 2026-12-10T21:30:00.000Z |
