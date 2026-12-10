@@ -1,4 +1,4 @@
-# Last posting run 2026-12-10T15:49:01+00:00
+# Last posting run 2026-12-10T16:55:57+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -207,8 +207,10 @@
 - ep131-velcro ar.youtube: on hold in posts/ep131-velcro.yml
 - ep132-manhole en.youtube: on hold in posts/ep132-manhole.yml
 - ep132-manhole ar.youtube: on hold in posts/ep132-manhole.yml
+- ep132-manhole ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep133-parachute en.youtube: on hold in posts/ep133-parachute.yml
 - ep133-parachute ar.youtube: on hold in posts/ep133-parachute.yml
+- ep133-parachute ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - sm12 en.youtube: on hold in posts/sm12.yml
 - sm12 en.tiktok: on hold in posts/sm12.yml
 - sm12 ar.youtube: on hold in posts/sm12.yml
@@ -233,13 +235,10 @@
 - ep140-cabinlights ar.youtube: on hold in posts/ep140-cabinlights.yml
 - ep141-contrail en.youtube: on hold in posts/ep141-contrail.yml
 - ep141-contrail ar.youtube: on hold in posts/ep141-contrail.yml
-- ep141-contrail ar.tiktok: scheduled (Fri 11 Dec 15:30 UTC) id 6b1ac9f0b32f808e3e8fceb5
 - ep142-stethoscope en.youtube: on hold in posts/ep142-stethoscope.yml
 - ep142-stethoscope ar.youtube: on hold in posts/ep142-stethoscope.yml
-- ep142-stethoscope ar.tiktok: scheduled (Fri 11 Dec 18:30 UTC) id 6b1ac9f2b32f808e3e8fcf76
 - ep143-babyscan en.youtube: on hold in posts/ep143-babyscan.yml
 - ep143-babyscan ar.youtube: on hold in posts/ep143-babyscan.yml
-- ep143-babyscan ar.tiktok: scheduled (Fri 11 Dec 21:30 UTC) id 6b1ac9f3c242fbdc92421ea1
 - ep144-coalarm en.youtube: on hold in posts/ep144-coalarm.yml
 - ep144-coalarm ar.youtube: on hold in posts/ep144-coalarm.yml
 - ep144-coalarm ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -254,19 +253,16 @@
 - ep146-highlighter ar.youtube: on hold in posts/ep146-highlighter.yml
 - ep146-highlighter ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep147-bathscale en.youtube: on hold in posts/ep147-bathscale.yml
-- ep147-bathscale en.tiktok: scheduled (Fri 11 Dec 06:00 UTC) id 6b1ac9f5c242fbdc92421ee0
 - ep147-bathscale ar.youtube: on hold in posts/ep147-bathscale.yml
 - ep147-bathscale ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep148-tapexray en.youtube: on hold in posts/ep148-tapexray.yml
-- ep148-tapexray en.tiktok: scheduled (Fri 11 Dec 08:00 UTC) id 6b1ac9f609500076f03423f3
 - ep148-tapexray ar.youtube: on hold in posts/ep148-tapexray.yml
 - ep148-tapexray ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep149-dashcam en.youtube: on hold in posts/ep149-dashcam.yml
-- ep149-dashcam en.tiktok: scheduled (Fri 11 Dec 10:00 UTC) id 6b1ac9f709500076f0342539
 - ep149-dashcam ar.youtube: on hold in posts/ep149-dashcam.yml
 - ep149-dashcam ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep150-shampoo en.youtube: on hold in posts/ep150-shampoo.yml
-- ep150-shampoo en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep150-shampoo en.tiktok: scheduled (Fri 11 Dec 12:00 UTC) id 6b1ad99f4e3b1c51d76b7cf9
 - ep150-shampoo ar.youtube: on hold in posts/ep150-shampoo.yml
 - ep150-shampoo ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep151-bikechain en.youtube: on hold in posts/ep151-bikechain.yml
@@ -433,5 +429,5 @@
 - ep186-enginevalve en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep186-enginevalve ar.youtube: on hold in posts/ep186-enginevalve.yml
 - ep186-enginevalve ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=145; t=891, "24h"; r=557; t=52199, "30d"; r=2966; t=2558629; ratelimit-policy="15m"; q=1
-- ar: 5 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=145; t=896, "24h"; r=582; t=52203, "30d"; r=2983; t=2566133; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=548; t=48191, "30d"; r=2957; t=2554621; ratelimit-policy="15m"; q=1
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=140; t=576, "24h"; r=566; t=48192, "30d"; r=2967; t=2562122; ratelimit-policy="15m"; q=1

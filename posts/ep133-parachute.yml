@@ -26,7 +26,7 @@ en:
 ar:
   at:
     default: "2026-12-03T17:00:00Z"    # Instagram 09:00 PT Thu Dec 3 = 20:00 Riyadh, after 132 (06:00 PT; on hold, see above)
-    tiktok: "2026-12-10T15:30:00Z"    # TikTok catch-up after Buffer reset (Dec 10)
+    tiktok: "2026-12-11T08:00:00Z"    # requeued after TikTok spam flag (Dec 10), between the 3-hour Arabic slots
   title: "ليش الباراشوت فيه فتحة فوق؟ 🪂"
   text: |
     الباراشوت فيه فتحة فوق، وهي مقصودة! 🪂
