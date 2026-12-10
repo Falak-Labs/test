@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 15
     env:
       HANDLE: congratsengineer
-      VIDEO: media/ep131-velcro-en.mp4
+      VIDEO: media/ep168-stiletto-en.mp4
     steps:
       - uses: actions/checkout@v4      # only the few files the test reads (the full repo is ~6 GB)
         with:
@@ -29,7 +29,7 @@ jobs:
             hub/storage
             state/ig-accounts.json
             yallah/config.json
-            media/ep131-velcro-en.mp4
+            media/ep168-stiletto-en.mp4
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
