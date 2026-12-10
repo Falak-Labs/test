@@ -1,0 +1,1668 @@
+{
+ "generated": "2026-12-10T16:04:19Z",
+ "timezone": "America/Los_Angeles",
+ "history_days": 2,
+ "clock": {
+  "on": true,
+  "since": "2026-12-10T15:20:43Z",
+  "last_end": null
+ },
+ "projects": [
+  {
+   "name": "build-it",
+   "title": "Build-It",
+   "enabled": true,
+   "series": "\"Congrats, you just built X\" (65-70 s explainers) + the daily 4-minute show",
+   "daily_output": "3 builds x 2 languages = 6 Shorts until Dec 22 (then 6 builds), plus the show (2 long, 2 Shorts)",
+   "youtube_slot": "16:45-17:45 PT, then 21:30-22:00 PT checks",
+   "routines": [
+    {
+     "name": "Midday production (builds 1-3)",
+     "kind": "routine",
+     "id": "trig_01ALubp472TNeQtwzvYgGG9A",
+     "at": "11:23"
+    },
+    {
+     "name": "4-minute show",
+     "kind": "routine",
+     "id": "trig_018AnffWmT1851DDCqrhrSCz",
+     "at": "13:17"
+    },
+    {
+     "name": "YouTube desk afternoon round",
+     "kind": "reminder",
+     "match": "^Build-It YouTube desk: afternoon",
+     "at": "16:45"
+    },
+    {
+     "name": "Evening production (builds 4-6 + numbers)",
+     "kind": "routine",
+     "id": "trig_018LnswgiUywWnrkauA1Ujhd",
+     "at": "18:37"
+    },
+    {
+     "name": "YouTube desk evening round",
+     "kind": "reminder",
+     "match": "^Build-It YouTube desk: evening",
+     "at": "21:30"
+    },
+    {
+     "name": "Higgsfield runner (this computer)",
+     "kind": "routine",
+     "id": "trig_016hZ7y3HSktsrgbo86WDWGP",
+     "at": "hourly :08"
+    },
+    {
+     "name": "Higgsfield runner (Build-It footage)",
+     "kind": "routine",
+     "id": "trig_01NPjox2BW13X1wFiNq8vZ6Q",
+     "at": "hourly :44"
+    }
+   ],
+   "workflows": [
+    "produce.yml",
+    "post.yml",
+    "ig.yml",
+    "voice.yml",
+    "status.yml"
+   ],
+   "elevenlabs_per_day": 6600,
+   "accounts": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "handle": "congratsengineer",
+     "id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+     "last_post": {
+      "slug": "Why Does a Wet Pad Make Air Colder? ❄️",
+      "at": "2026-12-10T14:00:15Z",
+      "link": "https://www.youtube.com/shorts/pnK49vr13YA",
+      "via": "youtube"
+     },
+     "next_post": null,
+     "posted_24h": 9,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "recent": [
+      {
+       "at": "2026-12-10T14:00:15Z",
+       "link": "https://www.youtube.com/shorts/pnK49vr13YA",
+       "title": "Why Does a Wet Pad Make Air Colder? ❄️",
+       "views": 0
+      },
+      {
+       "at": "2026-12-10T08:00:07Z",
+       "link": "https://www.youtube.com/shorts/e0q15qRoQkA",
+       "title": "Why a Plasma Ball Chases Your Finger ⚡ Survival Mode: You vs the Dark",
+       "views": 8
+      },
+      {
+       "at": "2026-12-10T02:30:10Z",
+       "link": "https://www.youtube.com/shorts/gO_DKuHpOcU",
+       "title": "Why Is a Tuning Fork Shaped Like a U? 🎵",
+       "views": 12
+      },
+      {
+       "at": "2026-12-10T00:00:31Z",
+       "link": "https://www.youtube.com/shorts/ORanFHLTV_0",
+       "title": "How Does a Computer Survive a Blackout? 🔋",
+       "views": 7
+      },
+      {
+       "at": "2026-12-09T21:30:24Z",
+       "link": "https://www.youtube.com/shorts/3fMCIBoUOzk",
+       "title": "Why Do Some Range Hoods Blow the Air Back? 🍳",
+       "views": 21
+      },
+      {
+       "at": "2026-12-09T20:15:27Z",
+       "link": "https://www.youtube.com/shorts/oCgQKP9qz70",
+       "title": "Why Your Microwave Door Has Holes 🔇 Survival Mode: You vs the Noise",
+       "views": 41
+      },
+      {
+       "at": "2026-12-09T19:00:30Z",
+       "link": "https://www.youtube.com/shorts/b4Aszgowv_I",
+       "title": "Why Does a Stiletto Dent the Floor? 👠",
+       "views": 1
+      },
+      {
+       "at": "2026-12-09T18:00:10Z",
+       "link": "https://www.youtube.com/watch?v=GaQGwG2wfGA",
+       "title": "Survival Mode: You vs the Noise 🔇 Microwave Door, Sunglasses, Spam + 1",
+       "views": 0
+      }
+     ],
+     "recent_views": 168,
+     "recent_videos": 15,
+     "best_recent": {
+      "title": "Why Your Microwave Door Has Holes 🔇 Survival Mode: You vs the Noise",
+      "link": "https://www.youtube.com/shorts/oCgQKP9qz70",
+      "views": 41
+     },
+     "subscribers": 69,
+     "change_1d": 0
+    },
+    {
+     "lang": "ar",
+     "platform": "youtube",
+     "handle": "kef.tenbeni",
+     "id": "UC8qDuZpMDQXRrowaNp29vow",
+     "last_post": {
+      "slug": "ليش الباب اللي فيه ذراع ما يخبط أبدًا؟ 🚪",
+      "at": "2026-12-10T14:01:20Z",
+      "link": "https://www.youtube.com/shorts/OiadgG_-yfM",
+      "via": "youtube"
+     },
+     "next_post": null,
+     "posted_24h": 8,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "recent": [
+      {
+       "at": "2026-12-10T14:01:20Z",
+       "link": "https://www.youtube.com/shorts/OiadgG_-yfM",
+       "title": "ليش الباب اللي فيه ذراع ما يخبط أبدًا؟ 🚪",
+       "views": 488
+      },
+      {
+       "at": "2026-12-10T11:00:27Z",
+       "link": "https://www.youtube.com/shorts/onkQiHBVsxQ",
+       "title": "كيف يشغّل صندوق رصاص سيارتك؟ 🔋",
+       "views": 2
+      },
+      {
+       "at": "2026-12-10T08:00:14Z",
+       "link": "https://www.youtube.com/shorts/wx9VVGxm6ao",
+       "title": "كيف تبرّد الموية غرفة كاملة؟ ❄️",
+       "views": 103
+      },
+      {
+       "at": "2026-12-09T23:00:14Z",
+       "link": "https://www.youtube.com/shorts/gM_UptlnT-c",
+       "title": "ليش الشوكة الرنانة شكلها حرف يو؟ 🎵",
+       "views": 180
+      },
+      {
+       "at": "2026-12-09T20:00:23Z",
+       "link": "https://www.youtube.com/shorts/Uvj18zrkkH4",
+       "title": "كيف يظل الكمبيوتر شغّال لما تنقطع الكهرباء؟ 🔋",
+       "views": 62
+      },
+      {
+       "at": "2026-12-09T18:30:35Z",
+       "link": "https://www.youtube.com/shorts/nLL3MNkDV-g",
+       "title": "ليش باب الميكروويف كله ثقوب 🔇 طور البقاء: أنت ضد الإزعاج",
+       "views": 13
+      },
+      {
+       "at": "2026-12-09T17:00:32Z",
+       "link": "https://www.youtube.com/shorts/mek_mXtyp4o",
+       "title": "ليش بعض الشفّاطات ترجّع الهوا للمطبخ؟ 🍳",
+       "views": 964
+      },
+      {
+       "at": "2026-12-09T17:00:27Z",
+       "link": "https://www.youtube.com/watch?v=USZJPTv8XQI",
+       "title": "طور البقاء: أنت ضد الإزعاج 🔇 الميكروويف والنظارة والصفير وأكثر",
+       "views": 4
+      }
+     ],
+     "recent_views": 5351,
+     "recent_videos": 15,
+     "best_recent": {
+      "title": "ليش الكعب الرفيع يخرّب الأرضية؟ 👠",
+      "link": "https://www.youtube.com/shorts/I37xvigyKh4",
+      "views": 1043
+     },
+     "subscribers": 82,
+     "change_1d": 1
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "handle": "congratsengineer",
+     "id": null,
+     "last_post": {
+      "slug": "REELS",
+      "at": "2026-12-10T15:43:15Z",
+      "link": "https://www.instagram.com/reel/DgxgFydxuCj/",
+      "via": "instagram"
+     },
+     "next_post": {
+      "slug": "ep173-carbattery",
+      "at": "2026-12-10T16:30:00Z",
+      "via": "queue"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 14,
+     "followers": 214,
+     "media_count": 142,
+     "quota_used": 3,
+     "quota_total": 100,
+     "recent": [
+      {
+       "at": "2026-12-10T15:43:15Z",
+       "link": "https://www.instagram.com/reel/DgxgFydxuCj/",
+       "views": 2,
+       "reach": 0,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-10T08:44:47Z",
+       "link": "https://www.instagram.com/reel/DgwwL-cTyT8/",
+       "views": 1067,
+       "reach": 866,
+       "likes": 29,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-10T06:38:45Z",
+       "link": "https://www.instagram.com/reel/DgwhxeeNDLX/",
+       "views": 431,
+       "reach": 371,
+       "likes": 8,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-03T14:07:02Z",
+       "link": "https://www.instagram.com/reel/DgfTOJTyQpx/",
+       "views": 222,
+       "reach": 192,
+       "likes": 5,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-03T02:31:32Z",
+       "link": "https://www.instagram.com/reel/DgeD3tfhDrY/",
+       "views": 163,
+       "reach": 137,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-03T00:02:59Z",
+       "link": "https://www.instagram.com/reel/Dgdy3uxtZCO/",
+       "views": 266,
+       "reach": 234,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-02T21:31:41Z",
+       "link": "https://www.instagram.com/reel/DgdhnmVTg8f/",
+       "views": 175,
+       "reach": 150,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-02T19:04:08Z",
+       "link": "https://www.instagram.com/reel/DgdQttNhJUm/",
+       "views": 165,
+       "reach": 152,
+       "likes": 1,
+       "comments": 0
+      }
+     ],
+     "recent_views": 3208,
+     "recent_videos": 12,
+     "change_1d": 0
+    },
+    {
+     "lang": "ar",
+     "platform": "instagram",
+     "handle": "kef.tenbeni",
+     "id": null,
+     "last_post": {
+      "slug": "REELS",
+      "at": "2026-12-10T15:44:11Z",
+      "link": "https://www.instagram.com/reel/DgxgMgXtsHb/",
+      "via": "instagram"
+     },
+     "next_post": null,
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "followers": 81,
+     "media_count": 123,
+     "quota_used": 3,
+     "quota_total": 100,
+     "recent": [
+      {
+       "at": "2026-12-10T15:44:11Z",
+       "link": "https://www.instagram.com/reel/DgxgMgXtsHb/",
+       "views": 1,
+       "reach": 1,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-10T08:46:01Z",
+       "link": "https://www.instagram.com/reel/DgwwVhvsxmE/",
+       "views": 133,
+       "reach": 120,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-10T06:40:26Z",
+       "link": "https://www.instagram.com/reel/Dgwh-GcxmJM/",
+       "views": 4,
+       "reach": 3,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-11-30T23:03:45Z",
+       "link": "https://www.instagram.com/reel/DgYigzkT2DX/",
+       "views": 141,
+       "reach": 135,
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "at": "2026-11-30T20:04:04Z",
+       "link": "https://www.instagram.com/reel/DgYN9tDh6NF/",
+       "views": 157,
+       "reach": 139,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-11-30T17:07:11Z",
+       "link": "https://www.instagram.com/reel/DgX5nNJP7AM/",
+       "views": 1532,
+       "reach": 1388,
+       "likes": 35,
+       "comments": 0
+      },
+      {
+       "at": "2026-11-30T14:05:49Z",
+       "link": "https://www.instagram.com/reel/DgXlAVvzeQv/",
+       "views": 190,
+       "reach": 161,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-11-30T11:05:26Z",
+       "link": "https://www.instagram.com/reel/DgXQNCrt0Fk/",
+       "views": 1623,
+       "reach": 1432,
+       "likes": 21,
+       "comments": 2
+      }
+     ],
+     "recent_views": 7572,
+     "recent_videos": 12,
+     "change_1d": 1
+    },
+    {
+     "lang": "en",
+     "platform": "tiktok",
+     "handle": "congratsengineer",
+     "id": null,
+     "last_post": {
+      "slug": "video",
+      "at": "2026-12-10T16:02:49Z",
+      "via": "tiktok",
+      "link": "https://www.tiktok.com/@congratsengineer/video/7717706489363827998"
+     },
+     "next_post": {
+      "slug": "ep137-plugpin",
+      "at": "2026-12-10T16:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 10,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 47,
+     "followers": 288,
+     "on_tiktok": {
+      "seen_at": "2026-12-10T16:04:19Z",
+      "newest": [
+       "2026-12-10T16:02:49Z",
+       "2026-12-10T14:01:30Z",
+       "2026-12-10T12:02:01Z",
+       "2026-12-10T09:59:59Z",
+       "2026-12-10T06:35:03Z",
+       "2026-12-10T06:34:48Z",
+       "2026-12-10T06:34:32Z",
+       "2026-12-10T06:34:31Z"
+      ],
+      "judged_since": "2026-12-10T06:34:32Z",
+      "due": 9,
+      "missing": []
+     }
+    },
+    {
+     "lang": "ar",
+     "platform": "tiktok",
+     "handle": "kef.tenbeni",
+     "id": null,
+     "last_post": {
+      "slug": "video",
+      "at": "2026-12-10T09:30:14Z",
+      "via": "tiktok",
+      "link": "https://www.tiktok.com/@kef.tenbeni/video/7717605323393076493"
+     },
+     "next_post": {
+      "slug": "ep133-parachute",
+      "at": "2026-12-10T15:30:00Z",
+      "via": "queue"
+     },
+     "posted_24h": 1,
+     "failed_24h": 2,
+     "last_error": {
+      "slug": "ep133-parachute",
+      "at": "2026-12-10T08:37:58Z",
+      "error": ""
+     },
+     "waiting": 54,
+     "fail_reasons": {
+      "no reason recorded": 2
+     },
+     "followers": 328,
+     "on_tiktok": {
+      "seen_at": "2026-12-10T16:04:19Z",
+      "newest": [
+       "2026-12-10T09:30:14Z",
+       "2026-12-01T02:30:09Z",
+       "2026-11-30T14:30:59Z",
+       "2026-11-30T11:30:34Z",
+       "2026-11-30T08:30:11Z",
+       "2026-11-30T02:30:15Z",
+       "2026-11-29T20:30:11Z",
+       "2026-11-29T11:29:05Z"
+      ],
+      "judged_since": "2026-12-07T16:04:19Z",
+      "due": 1,
+      "missing": []
+     }
+    }
+   ],
+   "runs": []
+  },
+  {
+   "name": "dark-told-me",
+   "title": "The Dark Told Me",
+   "enabled": true,
+   "series": "one true-ish horror story a day, told in 3 parts, EN + AR",
+   "daily_output": "1 story = 2 long videos + 6 Shorts",
+   "youtube_slot": "13:45-15:15 PT (EN, then AR)",
+   "routines": [
+    {
+     "name": "Daily round (needs alex-EVO-X3)",
+     "kind": "reminder",
+     "match": "^Scary (daily )?round",
+     "at": "13:40"
+    }
+   ],
+   "workflows": [
+    "scary-post.yml",
+    "scary-ig.yml",
+    "scary-clock.yml"
+   ],
+   "elevenlabs_per_day": 5500,
+   "accounts": [
+    {
+     "lang": "en",
+     "platform": "youtube",
+     "handle": "TheDarkToldMe",
+     "id": "UCXm0SVD8jw0hv7dhL2KsjXA",
+     "last_post": {
+      "slug": "Prison or storehouse? 👀 Habs Kara Part 3 #Shorts",
+      "at": "2026-12-09T22:01:29Z",
+      "link": "https://www.youtube.com/shorts/sGRT7sQAnn8",
+      "via": "youtube"
+     },
+     "next_post": null,
+     "posted_24h": 4,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "recent": [
+      {
+       "at": "2026-12-09T22:01:29Z",
+       "link": "https://www.youtube.com/shorts/sGRT7sQAnn8",
+       "title": "Prison or storehouse? 👀 Habs Kara Part 3 #Shorts",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T21:59:34Z",
+       "link": "https://www.youtube.com/shorts/DnK2KLjjqyw",
+       "title": "Scratched names and sealed passages 😨 Habs Kara Part 2 #Shorts",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T21:58:14Z",
+       "link": "https://www.youtube.com/shorts/C7DK227vWbE",
+       "title": "Under this city, a staircase goes down into the dark 🕯️ Habs Kara Part 1 #Shorts",
+       "views": 79
+      },
+      {
+       "at": "2026-12-09T21:54:41Z",
+       "link": "https://www.youtube.com/watch?v=dUYNTqUo3gI",
+       "title": "Down Into the Dark | Habs Kara, Meknes, Morocco (Full Story)",
+       "views": 2
+      },
+      {
+       "at": "2026-12-08T21:53:35Z",
+       "link": "https://www.youtube.com/shorts/tA7NIt8kmjY",
+       "title": "What is buried under the sand? 🕯️ Part 3 #Shorts",
+       "views": 1
+      },
+      {
+       "at": "2026-12-08T21:52:02Z",
+       "link": "https://www.youtube.com/shorts/7X-ZrIkHGAE",
+       "title": "Campers feel watched at Failaka 👀 Part 2 #Shorts",
+       "views": 0
+      },
+      {
+       "at": "2026-12-08T21:49:35Z",
+       "link": "https://www.youtube.com/shorts/G7FmOWEx0mM",
+       "title": "The island where the houses stay open 😨 Part 1 #Shorts",
+       "views": 1
+      },
+      {
+       "at": "2026-12-08T21:45:54Z",
+       "link": "https://www.youtube.com/watch?v=vnStc-xn5uo",
+       "title": "The Island Where the Doors Stay Open | Failaka Island, Kuwait (Full Story)",
+       "views": 0
+      }
+     ],
+     "recent_views": 90,
+     "recent_videos": 15,
+     "best_recent": {
+      "title": "Under this city, a staircase goes down into the dark 🕯️ Habs Kara Part 1 #Shorts",
+      "link": "https://www.youtube.com/shorts/C7DK227vWbE",
+      "views": 79
+     },
+     "subscribers": 20,
+     "change_1d": 0
+    },
+    {
+     "lang": "ar",
+     "platform": "youtube",
+     "handle": "TheDarkToldMeAR",
+     "id": "UCzwjwEz-9pso6UiPg9-6QSA",
+     "last_post": {
+      "slug": "سجن أو مخزن؟ 👀 حبس قارا الجزء الثالث #Shorts",
+      "at": "2026-12-09T22:35:03Z",
+      "link": "https://www.youtube.com/shorts/eXcTrafqy7Q",
+      "via": "youtube"
+     },
+     "next_post": null,
+     "posted_24h": 4,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "recent": [
+      {
+       "at": "2026-12-09T22:35:03Z",
+       "link": "https://www.youtube.com/shorts/eXcTrafqy7Q",
+       "title": "سجن أو مخزن؟ 👀 حبس قارا الجزء الثالث #Shorts",
+       "views": 1
+      },
+      {
+       "at": "2026-12-09T22:33:09Z",
+       "link": "https://www.youtube.com/shorts/pnK1nFIFjIY",
+       "title": "أسماء محفورة وممرات مسدودة 😨 حبس قارا الجزء الثاني #Shorts",
+       "views": 5
+      },
+      {
+       "at": "2026-12-09T22:19:01Z",
+       "link": "https://www.youtube.com/shorts/45cOeHCcEcU",
+       "title": "تحت المدينة درج ينزل إلى الظلام 🕯️ حبس قارا الجزء الأول #Shorts",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T22:16:05Z",
+       "link": "https://www.youtube.com/watch?v=33oZDnqVGgM",
+       "title": "درج ينزل إلى الظلام | حبس قارا في مكناس (القصة كاملة)",
+       "views": 5
+      },
+      {
+       "at": "2026-12-08T22:15:36Z",
+       "link": "https://www.youtube.com/shorts/cpP11fppw8g",
+       "title": "وش المدفون تحت الرمل؟ 🕯️ فيلكا الجزء الثالث #Shorts",
+       "views": 1
+      },
+      {
+       "at": "2026-12-08T22:07:21Z",
+       "link": "https://www.youtube.com/shorts/xe-L1Q6uaI8",
+       "title": "المخيّمون يحسون إن أحد يراقبهم 👀 فيلكا الجزء الثاني #Shorts",
+       "views": 0
+      },
+      {
+       "at": "2026-12-08T22:02:37Z",
+       "link": "https://www.youtube.com/shorts/dycshCX51uw",
+       "title": "الجزيرة اللي بيوتها تبقى مفتوحة 😨 جزيرة فيلكا الجزء الأول #Shorts",
+       "views": 9
+      },
+      {
+       "at": "2026-12-08T21:57:18Z",
+       "link": "https://www.youtube.com/watch?v=FxR-l-ZkOSs",
+       "title": "الجزيرة اللي أبوابها مفتوحة | جزيرة فيلكا في الكويت (القصة كاملة)",
+       "views": 2
+      }
+     ],
+     "recent_views": 213,
+     "recent_videos": 15,
+     "best_recent": {
+      "title": "لا ترد على المرأة عند النهر 😨 عيشة قنديشة الجزء الأول #Shorts",
+      "link": "https://www.youtube.com/shorts/QfClcRQhkgo",
+      "views": 78
+     },
+     "subscribers": 8,
+     "change_1d": 0
+    },
+    {
+     "lang": "en",
+     "platform": "instagram",
+     "handle": "thedarktoldme",
+     "id": null,
+     "last_post": {
+      "slug": "REELS",
+      "at": "2026-12-10T00:07:26Z",
+      "link": "https://www.instagram.com/reel/Dgv0_2Qv5KW/",
+      "via": "instagram"
+     },
+     "next_post": {
+      "slug": "habsqara-p1-en",
+      "at": "2026-12-10T17:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 3,
+     "followers": 33,
+     "media_count": 67,
+     "quota_used": 3,
+     "quota_total": 100,
+     "recent": [
+      {
+       "at": "2026-12-10T00:07:26Z",
+       "link": "https://www.instagram.com/reel/Dgv0_2Qv5KW/",
+       "views": 14,
+       "reach": 12,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T21:06:10Z",
+       "link": "https://www.instagram.com/reel/DgvgPGSg1wm/",
+       "views": 20,
+       "reach": 17,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T17:20:41Z",
+       "link": "https://www.instagram.com/reel/DgvGS1oOamj/",
+       "views": 18,
+       "reach": 15,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T00:09:25Z",
+       "link": "https://www.instagram.com/reel/DgtQPzqBzzW/",
+       "views": 8,
+       "reach": 7,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T21:06:42Z",
+       "link": "https://www.instagram.com/reel/Dgs7c1shas0/",
+       "views": 3,
+       "reach": 3,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T17:18:15Z",
+       "link": "https://www.instagram.com/reel/DgshT91shKd/",
+       "views": 2,
+       "reach": 1,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T00:06:52Z",
+       "link": "https://www.instagram.com/reel/DgqrQ-nypgX/",
+       "views": 4,
+       "reach": 4,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-07T21:06:30Z",
+       "link": "https://www.instagram.com/reel/DgqWtClBUK7/",
+       "views": 1,
+       "reach": 1,
+       "likes": 0,
+       "comments": 0
+      }
+     ],
+     "recent_views": 133,
+     "recent_videos": 12,
+     "change_1d": 0
+    },
+    {
+     "lang": "ar",
+     "platform": "instagram",
+     "handle": "thedarktoldmear",
+     "id": null,
+     "last_post": {
+      "slug": "REELS",
+      "at": "2026-12-10T15:14:04Z",
+      "link": "https://www.instagram.com/reel/DgxcvFqBPSz/",
+      "via": "instagram"
+     },
+     "next_post": {
+      "slug": "habsqara-p1-ar",
+      "at": "2026-12-10T15:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 6,
+     "followers": 77,
+     "media_count": 68,
+     "quota_used": 3,
+     "quota_total": 100,
+     "recent": [
+      {
+       "at": "2026-12-10T15:14:04Z",
+       "link": "https://www.instagram.com/reel/DgxcvFqBPSz/",
+       "views": 9,
+       "reach": 2,
+       "likes": 0,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T20:07:23Z",
+       "link": "https://www.instagram.com/reel/DgvZaF7JfF6/",
+       "views": 370,
+       "reach": 338,
+       "likes": 10,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T17:36:12Z",
+       "link": "https://www.instagram.com/reel/DgvILmaThpi/",
+       "views": 270,
+       "reach": 243,
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T15:11:58Z",
+       "link": "https://www.instagram.com/reel/Dgu3s_-sxrU/",
+       "views": 132,
+       "reach": 110,
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T20:07:31Z",
+       "link": "https://www.instagram.com/reel/Dgs0taKON8m/",
+       "views": 128,
+       "reach": 111,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T17:35:29Z",
+       "link": "https://www.instagram.com/reel/DgsjWQ5Me7H/",
+       "views": 173,
+       "reach": 142,
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T15:11:53Z",
+       "link": "https://www.instagram.com/reel/DgsS2j9SgyK/",
+       "views": 168,
+       "reach": 136,
+       "likes": 5,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-07T20:08:03Z",
+       "link": "https://www.instagram.com/reel/DgqQAhsxp3f/",
+       "views": 411,
+       "reach": 348,
+       "likes": 10,
+       "comments": 0
+      }
+     ],
+     "recent_views": 2363,
+     "recent_videos": 12,
+     "change_1d": 2
+    },
+    {
+     "lang": "en",
+     "platform": "tiktok",
+     "handle": "thedarktoldme",
+     "id": null,
+     "last_post": {
+      "slug": "video",
+      "at": "2026-12-10T00:05:22Z",
+      "via": "tiktok",
+      "link": "https://www.tiktok.com/@thedarktoldme/video/7717459754708192543"
+     },
+     "next_post": {
+      "slug": "habsqara-p1-en",
+      "at": "2026-12-10T17:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 6,
+     "followers": 17,
+     "on_tiktok": {
+      "seen_at": "2026-12-10T16:04:19Z",
+      "newest": [
+       "2026-12-10T00:05:22Z",
+       "2026-12-09T21:04:22Z",
+       "2026-12-09T17:12:41Z",
+       "2026-12-09T00:04:17Z",
+       "2026-12-08T21:04:24Z",
+       "2026-12-08T17:11:38Z",
+       "2026-12-08T00:04:50Z",
+       "2026-12-07T21:04:39Z"
+      ],
+      "judged_since": "2026-12-08T00:04:50Z",
+      "due": 7,
+      "missing": []
+     }
+    },
+    {
+     "lang": "ar",
+     "platform": "tiktok",
+     "handle": "thedarktoldmear",
+     "id": null,
+     "last_post": {
+      "slug": "video",
+      "at": "2026-12-10T15:11:45Z",
+      "via": "tiktok",
+      "link": "https://www.tiktok.com/@thedarktoldmear/video/7717693331584650509"
+     },
+     "next_post": {
+      "slug": "habsqara-p1-ar",
+      "at": "2026-12-10T15:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 6,
+     "followers": 19,
+     "on_tiktok": {
+      "seen_at": "2026-12-10T16:04:19Z",
+      "newest": [
+       "2026-12-10T15:11:45Z",
+       "2026-12-09T20:05:30Z",
+       "2026-12-09T17:33:49Z",
+       "2026-12-09T15:08:38Z",
+       "2026-12-08T20:05:25Z",
+       "2026-12-08T17:33:53Z",
+       "2026-12-08T15:08:33Z",
+       "2026-12-07T20:05:21Z"
+      ],
+      "judged_since": "2026-12-08T15:08:33Z",
+      "due": 6,
+      "missing": []
+     }
+    }
+   ],
+   "runs": []
+  },
+  {
+   "name": "yallah-say",
+   "title": "Yallah Say",
+   "enabled": true,
+   "series": "English lessons for Arabic speakers, in Moroccan Darija (ma) and Palestinian Arabic (pa)",
+   "daily_output": "3 lessons x 2 dialects = 6 Shorts + 2 long videos",
+   "youtube_slot": "19:30-20:30 PT (Ma, then Pa)",
+   "routines": [
+    {
+     "name": "Daily run (needs alex-EVO-X3)",
+     "kind": "reminder",
+     "match": "^Yallah Say Day",
+     "at": "19:20"
+    }
+   ],
+   "workflows": [
+    "yallah-post.yml",
+    "yallah-produce.yml",
+    "yallah-v2.yml",
+    "yallah-art.yml"
+   ],
+   "elevenlabs_per_day": 6000,
+   "accounts": [
+    {
+     "lang": "ma",
+     "platform": "youtube",
+     "handle": "YallahSayMa",
+     "id": "UC_c7QhlukkSAR-qHKeSvkPA",
+     "last_post": {
+      "slug": "«شوكولاتة» بالإنجليزية فيها 9 حروف وجزءين بس! 🇲🇦 الدرس 58 | Food",
+      "at": "2026-12-10T13:00:05Z",
+      "link": "https://www.youtube.com/shorts/XQDmQOyxS08",
+      "via": "youtube"
+     },
+     "next_post": null,
+     "posted_24h": 4,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "recent": [
+      {
+       "at": "2026-12-10T13:00:05Z",
+       "link": "https://www.youtube.com/shorts/XQDmQOyxS08",
+       "title": "«شوكولاتة» بالإنجليزية فيها 9 حروف وجزءين بس! 🇲🇦 الدرس 58 | Food",
+       "views": 90
+      },
+      {
+       "at": "2026-12-09T21:30:35Z",
+       "link": "https://www.youtube.com/shorts/ccvjwVAg0YA",
+       "title": "«بيتزا» بالإنجليزية فيها ZZ كتنطق TS! 🇲🇦 الدرس 57 | Food",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T18:30:21Z",
+       "link": "https://www.youtube.com/shorts/HQKIoZqdWYs",
+       "title": "«زرافة» بالإنجليزية فيها G كتنطق J! 🇲🇦 الدرس 56 | Animals",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T17:00:21Z",
+       "link": "https://www.youtube.com/watch?v=AgVFhpw36M4",
+       "title": "🇲🇦 الدرس 55-57 | Garage و Giraffe و Pizza بالإنجليزية",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T13:00:29Z",
+       "link": "https://www.youtube.com/shorts/w-7ECSrfFwU",
+       "title": "«كراج» بالإنجليزية ما كتتنطقش Garaj! 🇲🇦 الدرس 55 | Places",
+       "views": 0
+      },
+      {
+       "at": "2026-12-08T21:30:08Z",
+       "link": "https://www.youtube.com/shorts/VrRwNhnqWPc",
+       "title": "«سمع» بالإنجليزية فيها T ساكتة! 🇲🇦 الدرس 54 | Sounds",
+       "views": 0
+      },
+      {
+       "at": "2026-12-08T18:30:21Z",
+       "link": "https://www.youtube.com/shorts/LyZomyzI_78",
+       "title": "«مقص» بالإنجليزية فيها 8 حروف و5 أصوات! 🇲🇦 الدرس 53 | Tools",
+       "views": 0
+      },
+      {
+       "at": "2026-12-08T17:00:00Z",
+       "link": "https://www.youtube.com/watch?v=svZSaLmj-gE",
+       "title": "🇲🇦 الدرس 52-54 | Library و Scissors و Listen بالإنجليزية",
+       "views": 3
+      }
+     ],
+     "recent_views": 1109,
+     "recent_videos": 15,
+     "best_recent": {
+      "title": "«ساندويتش» بالإنجليزية فيها D ساكتة! 🇲🇦 الدرس 49 | Food",
+      "link": "https://www.youtube.com/shorts/Lb0z9NirdXM",
+      "views": 518
+     },
+     "subscribers": 52,
+     "change_1d": 0
+    },
+    {
+     "lang": "pa",
+     "platform": "youtube",
+     "handle": "YallahSay-Pa",
+     "id": "UCXJLd8EVa_XOLnQwnfxtoxw",
+     "last_post": {
+      "slug": "«الأربعاء» بالإنجليزية فيها D ساكتة! 🇵🇸 الدرس 59 | Days",
+      "at": "2026-12-10T16:00:25Z",
+      "link": "https://www.youtube.com/shorts/vVaMN1E9gk4",
+      "via": "youtube"
+     },
+     "next_post": null,
+     "posted_24h": 4,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 0,
+     "recent": [
+      {
+       "at": "2026-12-10T16:00:25Z",
+       "link": "https://www.youtube.com/shorts/vVaMN1E9gk4",
+       "title": "«الأربعاء» بالإنجليزية فيها D ساكتة! 🇵🇸 الدرس 59 | Days",
+       "views": 0
+      },
+      {
+       "at": "2026-12-10T15:00:37Z",
+       "link": "https://www.youtube.com/watch?v=w-ua9EuBMPQ",
+       "title": "🇵🇸 الدرس 58-60 | Chocolate و Wednesday و Honest بالإنجليزية",
+       "views": 0
+      },
+      {
+       "at": "2026-12-10T11:30:04Z",
+       "link": "https://www.youtube.com/shorts/z0AgF1Cjewc",
+       "title": "«شوكولاتة» بالإنجليزية فيها 9 حروف وجزئين بس! 🇵🇸 الدرس 58 | Food",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T19:00:24Z",
+       "link": "https://www.youtube.com/shorts/EFJn-BpOWqo",
+       "title": "«بيتزا» بالإنجليزية فيها ZZ كتنطق TS! 🇵🇸 الدرس 57 | Food",
+       "views": 60
+      },
+      {
+       "at": "2026-12-09T16:00:13Z",
+       "link": "https://www.youtube.com/shorts/R4oK3n9qXwg",
+       "title": "«زرافة» بالإنجليزية فيها G كتنطق J! 🇵🇸 الدرس 56 | Animals",
+       "views": 0
+      },
+      {
+       "at": "2026-12-09T15:00:11Z",
+       "link": "https://www.youtube.com/watch?v=vAP_ezqAcp8",
+       "title": "🇵🇸 الدرس 55-57 | Garage و Giraffe و Pizza بالإنجليزية",
+       "views": 12
+      },
+      {
+       "at": "2026-12-09T11:30:17Z",
+       "link": "https://www.youtube.com/shorts/ZmZnOdQpZG0",
+       "title": "«كراج» بالإنجليزية ما كتتنطقش Garaj! 🇵🇸 الدرس 55 | Places",
+       "views": 0
+      },
+      {
+       "at": "2026-12-08T19:00:05Z",
+       "link": "https://www.youtube.com/shorts/ouA8Z3ma2jI",
+       "title": "«سمع» بالإنجليزية فيها T ساكتة! 🇵🇸 الدرس 54 | Sounds",
+       "views": 6
+      }
+     ],
+     "recent_views": 290,
+     "recent_videos": 15,
+     "best_recent": {
+      "title": "«ساندويتش» بالإنجليزية فيها D ساكتة! 🇵🇸 الدرس 49 | Food",
+      "link": "https://www.youtube.com/shorts/e8YAD76OErs",
+      "views": 187
+     },
+     "subscribers": 49,
+     "change_1d": 0
+    },
+    {
+     "lang": "ma",
+     "platform": "instagram",
+     "handle": "yallahsayma",
+     "id": null,
+     "last_post": {
+      "slug": "REELS",
+      "at": "2026-12-10T13:08:10Z",
+      "link": "https://www.instagram.com/reel/DgxOVyVib0n/",
+      "via": "instagram"
+     },
+     "next_post": {
+      "slug": "ep59",
+      "at": "2026-12-10T18:30:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 2,
+     "last_unconfirmed": {
+      "slug": "ep58",
+      "at": "2026-12-10T13:00:00Z",
+      "via": "buffer"
+     },
+     "followers": 3034,
+     "media_count": 58,
+     "quota_used": 3,
+     "quota_total": 100,
+     "recent": [
+      {
+       "at": "2026-12-10T13:08:10Z",
+       "link": "https://www.instagram.com/reel/DgxOVyVib0n/",
+       "views": 726,
+       "reach": 0,
+       "likes": 11,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T21:32:23Z",
+       "link": "https://www.instagram.com/reel/DgvjPqUzpiy/",
+       "views": 257,
+       "reach": 0,
+       "likes": 1,
+       "comments": 1
+      },
+      {
+       "at": "2026-12-09T18:35:47Z",
+       "link": "https://www.instagram.com/reel/DgvPC6xBY7n/",
+       "views": 1355,
+       "reach": 0,
+       "likes": 27,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T13:10:20Z",
+       "link": "https://www.instagram.com/reel/Dgupx7KTJNj/",
+       "views": 1298,
+       "reach": 0,
+       "likes": 25,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T21:35:21Z",
+       "link": "https://www.instagram.com/reel/Dgs-it7yJLC/",
+       "views": 1311,
+       "reach": 0,
+       "likes": 18,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T18:34:05Z",
+       "link": "https://www.instagram.com/reel/Dgsp_xiogjL/",
+       "views": 200,
+       "reach": 0,
+       "likes": 2,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T13:08:42Z",
+       "link": "https://www.instagram.com/reel/DgsEzG0vPVo/",
+       "views": 227,
+       "reach": 0,
+       "likes": 5,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-07T21:33:05Z",
+       "link": "https://www.instagram.com/reel/DgqZuQGuXYj/",
+       "views": 229,
+       "reach": 0,
+       "likes": 2,
+       "comments": 0
+      }
+     ],
+     "recent_views": 9900,
+     "recent_videos": 12,
+     "change_1d": -2
+    },
+    {
+     "lang": "pa",
+     "platform": "instagram",
+     "handle": "yallahsaypa",
+     "id": null,
+     "last_post": {
+      "slug": "REELS",
+      "at": "2026-12-10T11:33:55Z",
+      "link": "https://www.instagram.com/reel/DgxDjvDBdKJ/",
+      "via": "instagram"
+     },
+     "next_post": {
+      "slug": "ep59",
+      "at": "2026-12-10T16:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 2,
+     "last_unconfirmed": {
+      "slug": "ep58",
+      "at": "2026-12-10T11:30:00Z",
+      "via": "buffer"
+     },
+     "followers": 80,
+     "media_count": 58,
+     "quota_used": 3,
+     "quota_total": 100,
+     "recent": [
+      {
+       "at": "2026-12-10T11:33:55Z",
+       "link": "https://www.instagram.com/reel/DgxDjvDBdKJ/",
+       "views": 784,
+       "reach": 624,
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T19:09:33Z",
+       "link": "https://www.instagram.com/reel/DgvS4TmBTqX/",
+       "views": 158,
+       "reach": 123,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T16:12:40Z",
+       "link": "https://www.instagram.com/reel/Dgu-mjQOgW1/",
+       "views": 156,
+       "reach": 139,
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-09T11:33:11Z",
+       "link": "https://www.instagram.com/reel/DguerYxuk69/",
+       "views": 138,
+       "reach": 132,
+       "likes": 1,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T19:11:20Z",
+       "link": "https://www.instagram.com/reel/DgsuS7YOOhw/",
+       "views": 146,
+       "reach": 116,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T16:10:46Z",
+       "link": "https://www.instagram.com/reel/DgsZm_eJfaU/",
+       "views": 146,
+       "reach": 130,
+       "likes": 4,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-08T11:34:13Z",
+       "link": "https://www.instagram.com/reel/Dgr5-9-x3qp/",
+       "views": 148,
+       "reach": 130,
+       "likes": 3,
+       "comments": 0
+      },
+      {
+       "at": "2026-12-07T19:09:35Z",
+       "link": "https://www.instagram.com/reel/DgqJRDRzG00/",
+       "views": 144,
+       "reach": 129,
+       "likes": 3,
+       "comments": 0
+      }
+     ],
+     "recent_views": 3506,
+     "recent_videos": 12,
+     "change_1d": 1
+    },
+    {
+     "lang": "ma",
+     "platform": "tiktok",
+     "handle": "yallah.say",
+     "id": null,
+     "last_post": {
+      "slug": "video",
+      "at": "2026-12-09T21:31:10Z",
+      "via": "tiktok",
+      "link": "https://www.tiktok.com/@yallah.say/video/7717420020074171662"
+     },
+     "next_post": {
+      "slug": "ep59",
+      "at": "2026-12-10T18:30:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 1,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 2,
+     "last_unconfirmed": {
+      "slug": "ep58",
+      "at": "2026-12-10T13:00:00Z",
+      "via": "buffer"
+     },
+     "followers": 2110,
+     "on_tiktok": {
+      "seen_at": "2026-12-10T16:04:19Z",
+      "newest": [
+       "2026-12-09T21:31:10Z",
+       "2026-12-08T21:30:58Z",
+       "2026-12-07T21:30:48Z",
+       "2026-12-06T21:31:31Z",
+       "2026-12-06T18:32:26Z",
+       "2026-12-05T21:30:39Z",
+       "2026-12-05T18:31:25Z",
+       "2026-12-04T21:32:25Z"
+      ],
+      "judged_since": "2026-12-07T16:04:19Z",
+      "due": 9,
+      "missing": [
+       {
+        "slug": "ep50",
+        "at": "2026-12-07T18:30:00Z"
+       },
+       {
+        "slug": "ep52",
+        "at": "2026-12-08T13:00:00Z"
+       },
+       {
+        "slug": "ep53",
+        "at": "2026-12-08T18:30:00Z"
+       },
+       {
+        "slug": "ep55",
+        "at": "2026-12-09T13:00:00Z"
+       },
+       {
+        "slug": "ep56",
+        "at": "2026-12-09T18:30:00Z"
+       },
+       {
+        "slug": "ep58",
+        "at": "2026-12-10T13:00:00Z"
+       }
+      ]
+     }
+    },
+    {
+     "lang": "pa",
+     "platform": "tiktok",
+     "handle": "yallahsaypa",
+     "id": null,
+     "last_post": {
+      "slug": "video",
+      "at": "2026-12-10T11:32:05Z",
+      "via": "tiktok",
+      "link": "https://www.tiktok.com/@yallahsaypa/video/7717636720224685326"
+     },
+     "next_post": {
+      "slug": "ep59",
+      "at": "2026-12-10T16:00:00Z",
+      "via": "buffer"
+     },
+     "posted_24h": 3,
+     "failed_24h": 0,
+     "last_error": null,
+     "waiting": 2,
+     "last_unconfirmed": {
+      "slug": "ep58",
+      "at": "2026-12-10T11:30:00Z",
+      "via": "buffer"
+     },
+     "followers": 21,
+     "on_tiktok": {
+      "seen_at": "2026-12-10T16:04:19Z",
+      "newest": [
+       "2026-12-10T11:32:05Z",
+       "2026-12-09T19:06:59Z",
+       "2026-12-09T16:08:22Z",
+       "2026-12-09T11:31:29Z",
+       "2026-12-08T19:06:39Z",
+       "2026-12-08T16:07:23Z",
+       "2026-12-08T11:31:51Z",
+       "2026-12-07T19:06:50Z"
+      ],
+      "judged_since": "2026-12-08T11:31:51Z",
+      "due": 6,
+      "missing": []
+     }
+    }
+   ],
+   "runs": []
+  },
+  {
+   "name": "islamic",
+   "title": "Islamic sermons",
+   "enabled": false,
+   "series": "Arabic sermons, Saudi narrator; 5 Shorts + 2 long videos a day once switched on",
+   "daily_output": null,
+   "youtube_slot": null,
+   "routines": [],
+   "workflows": [
+    "islamic-post.yml",
+    "islamic-render.yml",
+    "islamic-voice.yml"
+   ],
+   "elevenlabs_per_day": 0,
+   "accounts": [],
+   "runs": []
+  }
+ ],
+ "workflows": {
+  "hub-clock.yml": {
+   "last": null,
+   "running": {
+    "since": "2026-12-10T15:20:43Z",
+    "url": "https://github.com/Falak-Labs/test/actions/runs/48579103216"
+   }
+  },
+  "ig.yml": {
+   "last": "2026-12-10T10:59:40Z",
+   "conclusion": "failure",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48507977701",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 1,
+   "running": {
+    "since": "2026-12-10T15:37:26Z",
+    "url": "https://github.com/Falak-Labs/test/actions/runs/48582659608"
+   }
+  },
+  "post.yml": {
+   "last": "2026-12-10T15:49:43Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48582664626",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  },
+  "produce.yml": {
+   "last": "2026-12-10T04:46:08Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48470738838",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  },
+  "scary-clock.yml": {
+   "last": "2026-11-23T17:44:11Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/45230822229",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  },
+  "scary-ig.yml": {
+   "last": "2026-12-10T14:58:32Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48541682151",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0,
+   "running": {
+    "since": "2026-12-10T14:58:29Z",
+    "url": "https://github.com/Falak-Labs/test/actions/runs/48574370430"
+   }
+  },
+  "scary-post.yml": {
+   "last": "2026-12-10T14:46:49Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48570836452",
+   "event": "schedule",
+   "failures_of_last5": 0
+  },
+  "status.yml": {
+   "last": "2026-12-10T06:49:35Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48489855993",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  },
+  "voice.yml": {
+   "last": "2026-12-10T03:19:51Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48462857241",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  },
+  "yallah-art.yml": {
+   "last": "2026-11-29T18:47:40Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/46293202199",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  },
+  "yallah-post.yml": {
+   "last": "2026-12-10T10:24:59Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48523973891",
+   "event": "schedule",
+   "failures_of_last5": 0
+  },
+  "yallah-produce.yml": {
+   "last": "2026-12-09T04:22:44Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/48227355774",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 2
+  },
+  "yallah-v2.yml": {
+   "last": "2026-11-29T18:10:39Z",
+   "conclusion": "success",
+   "url": "https://github.com/Falak-Labs/test/actions/runs/46293335752",
+   "event": "workflow_dispatch",
+   "failures_of_last5": 0
+  }
+ },
+ "elevenlabs": {
+  "plan": "Pro",
+  "monthly": 613234,
+  "reset_day": 22,
+  "allowance_per_day": {
+   "dark-told-me": 5500,
+   "yallah-say": 6000,
+   "build-it": 6600,
+   "islamic": 0,
+   "reserve": 2300
+  },
+  "budget_per_day": 20400,
+  "used_today": {},
+  "left": 196850,
+  "left_at": "2026-12-10T16:04:19Z",
+  "warn_below_month": 15000,
+  "until_reset": {
+   "decision": "top-up-when-needed",
+   "decided": "2026-12-10T07:18:06Z",
+   "left_at_decision": 196850,
+   "topup_usd_per_10k": 1.65,
+   "warn_days_before_empty": 2,
+   "recent_pace_per_day": 22400,
+   "build_it": {
+    "decision": "three-builds-a-day",
+    "decided": "2026-12-10T07:49:51Z",
+    "from": "2026-12-10",
+    "until": "2026-12-22T19:15:47Z",
+    "owner": "Build-It lead chat"
+   }
+  },
+  "used": 416384,
+  "resets_at": "2026-12-22T19:15:47Z",
+  "used_today_total": 0,
+  "pace_per_day": 22400,
+  "pace_days_measured": 0,
+  "days_to_reset": 12.1,
+  "fits_per_day": 16224,
+  "at_budget": {
+   "per_day": 20400,
+   "runs_out": "2026-12-20T07:39:37Z",
+   "short": 50662,
+   "topup_usd": 8.36
+  },
+  "at_pace": {
+   "per_day": 22400,
+   "runs_out": "2026-12-19T10:58:58Z",
+   "short": 74928,
+   "topup_usd": 12.36
+  }
+ },
+ "buffer_quota": {
+  "en": {
+   "left": 2960,
+   "seen": "2026-12-10T15:49:18+00:00",
+   "resets": "2027-01-09T06:33:01+00:00"
+  },
+  "ar": {
+   "left": 2977,
+   "seen": "2026-12-10T15:49:23+00:00",
+   "resets": "2027-01-09T08:38:00+00:00"
+  }
+ },
+ "youtube_timetable": [
+  {
+   "from": "13:45",
+   "to": "15:15",
+   "project": "dark-told-me",
+   "channels": [
+    "TheDarkToldMe",
+    "TheDarkToldMeAR"
+   ]
+  },
+  {
+   "from": "16:45",
+   "to": "17:45",
+   "project": "build-it",
+   "channels": [
+    "congratsengineer",
+    "kef.tenbeni"
+   ]
+  },
+  {
+   "from": "19:30",
+   "to": "20:30",
+   "project": "yallah-say",
+   "channels": [
+    "YallahSayMa",
+    "YallahSay-Pa"
+   ]
+  },
+  {
+   "from": "21:30",
+   "to": "22:00",
+   "project": "build-it",
+   "channels": [
+    "congratsengineer",
+    "kef.tenbeni"
+   ],
+   "what": "checks and fixes"
+  }
+ ],
+ "youtube_partner_bar": {
+  "until_2027_02_01": "1,000 subscribers + 4,000 watch hours in 12 months",
+  "from_2027_02_01": "8,000 watch hours in 365 days, or 20M Shorts views in 90 days"
+ },
+ "warnings": [
+  {
+   "level": "warn",
+   "project": "build-it",
+   "text": "Build-It ar instagram: nothing queued"
+  },
+  {
+   "level": "error",
+   "project": "build-it",
+   "text": "Build-It ar tiktok: 2 failed post(s) in 24 h: 2 x no reason recorded"
+  },
+  {
+   "level": "error",
+   "project": "yallah-say",
+   "text": "Yallah Say ma tiktok: 6 of the 9 posts due lately did not appear on TikTok within 2 hours of their time (due Dec 7 18:30, Dec 8 13:00, Dec 8 18:30, Dec 9 13:00 and more UTC)"
+  },
+  {
+   "level": "warn",
+   "project": "hub",
+   "text": "ElevenLabs: at 22,400 a day the credits run out in 8.8 days, before the reset. To reach the reset add about 74,928 credits, about $12.36"
+  }
+ ]
+}
