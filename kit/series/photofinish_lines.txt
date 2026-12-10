@@ -1,6 +1,6 @@
 A photo finish picture is not taken at one moment.
 Runners cross the line at different moments. So how does a camera pick the winner?
-So the camera watches only the finish line, in slices as thin as one dot.
+So the camera watches only the finish line, using slices as thin as one dot.
 But one slice is not a picture. It shows only the line at one moment.
 So the camera lays the slices side by side. Now sideways means time, and anything standing still becomes a streak.
 But runners move fast. A few slices a second would miss them.
@@ -11,4 +11,4 @@ Follow along, because next we are building a phone tower in space.
 A photo finish camera picks the winner by filming only the line, again and again. The first torso over it wins, not the head, arms or legs.
 A camera at a big final in twenty twenty-four took up to forty thousand slices a second. First and second were five thousandths of a second apart.
 And congrats, you just built a photo finish camera yourself.
-It can even tell who got to the last cookie first. The dog, by a nose.
+It can even tell who got to the last cookie first. The dog won, by a nose.
