@@ -19,7 +19,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4      # the triggering ref: main for the schedule, any branch for a manual check
+      - uses: actions/checkout@v4
+        with:
+          # Always the newest main for scheduled runs (a queued run must see the state the run before it saved, or it
+          # would post the same reel twice). A manual run uses the branch it was started from.
+          ref: ${{ github.event_name == 'workflow_dispatch' && github.ref_name || 'main' }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
