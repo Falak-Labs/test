@@ -68,10 +68,11 @@ one JSON:
   When TikTok does not answer, the last good reading is shown and marked as old;
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
-- warnings: a failed post with its reasons, a post missing on TikTok, an account silent for 36 h, nothing queued, a
-  backlog whose next post is more than 45 minutes late (its poster has not run; an error once a whole turn was
-  missed), a failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over
-  its line.
+- warnings: a failed post with its reasons (a refused post that its project has already given a new time still
+  counts for the time it was due, and the warning says that it was moved), a post missing on TikTok, an account
+  silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has not run;
+  an error once a whole turn was missed), a failed workflow (a run that is still going replaces an older failure),
+  a stopped clock, a budget over its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.

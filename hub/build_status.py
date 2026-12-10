@@ -94,6 +94,22 @@ def first_sentence(text, limit=90):
     return (m.group(1) if m else text)[:limit]
 
 
+_TIME_IN_TEXT = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}(?::\d{2}(?:\.\d+)?)?(?:Z|[+-]\d{2}:?\d{2})?")
+
+
+def earlier_refusal(t):
+    """(reason, when) of a try that a requeue left behind in a state target, or None. Build-It's requeue replaces a
+    refused Buffer post by {previous_id, previous_error: "<reason> (Buffer, due <time>)", reset}: the post is
+    waiting again, but the refusal happened and stays a failure of the time it was due."""
+    text = t.get("previous_error")
+    if not text:
+        return None
+    text = str(text).strip()
+    m = _TIME_IN_TEXT.search(text)
+    when = parse_time(t.get("previous_dueAt") or t.get("previous_due")) or (parse_time(m.group(0)) if m else None)
+    return re.sub(r"\s*\([^()]*\)\s*$", "", text) or text, when
+
+
 def http_get(url, headers=None, timeout=20):
     try:
         import requests
@@ -116,6 +132,12 @@ def events_from_state(src):
                 if "." not in key or not isinstance(t, dict):
                     continue
                 lang, platform = key.split(".", 1)
+                before = earlier_refusal(t)
+                if before:                         # first the refused try, then the target as it stands now
+                    yield slug, lang, platform, {
+                        "status": "error", "at": before[1], "link": None, "error": before[0],
+                        "via": t.get("via") or "buffer", "tried": before[1], "requeued": True,
+                        "raw": "error", "id": None, "sent": None}
                 status = t.get("status") or ("error" if t.get("error") or t.get("lastError") else
                                              "publishing" if t.get("container") else "")
                 when = t.get("sentAt") or t.get("planned") or t.get("dueAt") or t.get("at") or t.get("triedAt") \
@@ -755,11 +777,15 @@ def build_project(entry, online=True):
                 tt = ev["tried"] or t
                 if tt and NOW - tt <= dt.timedelta(hours=24):
                     acc["failed_24h"] += 1
+                    if ev.get("requeued"):         # refused, and already given a new time by its project
+                        acc["requeued_24h"] = acc.get("requeued_24h", 0) + 1
                     msg, detail = error_parts(ev["error"])
                     if not acc["last_error"] or tt >= parse_time(acc["last_error"]["at"]):
                         acc["last_error"] = {"slug": slug, "at": iso(tt), "error": msg[:200]}
                         if detail:                 # the platform's own words, where the poster kept them
                             acc["last_error"]["detail"] = detail[:300]
+                        if ev.get("requeued"):
+                            acc["last_error"]["requeued"] = True
                     why = first_sentence(msg) or "no reason recorded"
                     acc.setdefault("fail_reasons", {})
                     acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
@@ -839,8 +865,9 @@ def warnings(projects, wf, budget):
             if a["failed_24h"]:
                 reasons = sorted((a.get("fail_reasons") or {}).items(), key=lambda kv: -kv[1])
                 why = "; ".join(f"{n} x {r}" for r, n in reasons[:3]) or "no reason recorded"
+                again = f" ({a['requeued_24h']} already moved to a new time)" if a.get("requeued_24h") else ""
                 out.append({"level": "error", "project": p["name"],
-                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300]})
+                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300] + again})
             last = parse_time((a["last_post"] or {}).get("at"))
             lu = parse_time((a.get("last_unconfirmed") or {}).get("at"))
             live = a.get("on_tiktok") and not a["on_tiktok"].get("stale")

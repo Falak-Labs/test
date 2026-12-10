@@ -15,6 +15,8 @@ by its poster's own rules, and the other platforms are counted as before.
   - a saved Buffer error (a cut-off dict in text form) shows as its message, not as a data dump, and it is dated
     by the time the post was to go out
   - a post that is on the account already (the platform's own list of uploads) is not shown as the next post
+  - a refused post that its project gave a new time (Build-It's requeue leaves previous_error behind) stays a
+    failure of the time it was due, and waits again at its new time
 """
 import datetime as dt
 import json
@@ -93,7 +95,8 @@ def fixture(root, last_sent_minutes_ago=30, direct=True):
         "name": "demo", "title": "Demo", "langs": {"en": {}, "ar": {}},
         "accounts": [{"lang": "en", "platform": "instagram", "handle": "demo.en"},
                      {"lang": "ar", "platform": "instagram", "handle": "demo.ar"},
-                     {"lang": "en", "platform": "tiktok", "handle": "demo.en"}],
+                     {"lang": "en", "platform": "tiktok", "handle": "demo.en"},
+                     {"lang": "ar", "platform": "tiktok", "handle": "demo.ar"}],
         "sources": {"queue": {"format": "posts-yml", "glob": "posts/*.yml"},
                     "state": [{"format": "targets-json", "glob": "state/ep*.json"}],
                     "backlog": {"platform": "instagram", "glob": "posts/ep*.yml", "settings": "config.yml",
@@ -121,6 +124,12 @@ def fixture(root, last_sent_minutes_ago=30, direct=True):
         "en.instagram": {"via": "ig-direct", "status": "sent", "sentAt": ago(hours=6), "link": "https://x/2"},
         "en.tiktok": {"id": "b4", "status": "error", "dueAt": ago(hours=1), "created": ago(hours=20),
                       "error": REFUSED}})
+    was_due = (NOW - dt.timedelta(hours=4)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    post(root, "ep11-requeued", 11, date=day(2),                                   # refused, then given a new time
+         ar={"at": {"default": ago(days=2), "tiktok": ahead(hours=7)}}, state={
+        "ar.instagram": {"id": "b5", "status": "sent", "sentAt": ago(days=2), "link": "https://x/11"},
+        "ar.tiktok": {"previous_id": "b6", "reset": "requeue between the slots",
+                      "previous_error": f"TikTok flagged this post as potential spam (Buffer, due {was_due})"}})
     os.remove(os.path.join(root, "media", "ep08-novideo-en.mp4"))
     git(root, "init", "-q")
     git(root, "add", "-A")
@@ -187,6 +196,20 @@ def main():
         check("an error that is plain text stays as it is",
               bs.error_parts("container ERROR: not ready") == ("container ERROR: not ready", "")
               and bs.error_parts(None) == ("", ""))
+        rq = acc["ar.tiktok"]
+        le = rq.get("last_error") or {}
+        check("a refused post that got a new time stays a failure of the time it was due",
+              rq["failed_24h"] == 1 and rq.get("requeued_24h") == 1 and le.get("requeued") is True
+              and le.get("error") == "TikTok flagged this post as potential spam"
+              and minutes_from_now(le.get("at")) == -240, (rq["failed_24h"], le))
+        check("and it waits again at its new time", rq["waiting"] == 1 and rq["next_post"]["slug"] == "ep11-requeued"
+              and minutes_from_now(rq["next_post"]["at"]) == 420, (rq["waiting"], rq["next_post"]))
+        check("its warning says that it already has a new time",
+              "Demo ar tiktok: 1 failed post(s) in 24 h: 1 x TikTok flagged this post as potential spam "
+              "(1 already moved to a new time)" in texts, texts)
+        check("a requeue note without a time is no failure (nothing to date it by)",
+              bs.earlier_refusal({"previous_error": "refused"}) == ("refused", None)
+              and bs.earlier_refusal({"status": "error", "error": "x"}) is None)
 
         # 2. git cannot say which videos exist: unknown counts as there (never an empty queue by mistake)
         bs._REPO_FILES["media"] = None
