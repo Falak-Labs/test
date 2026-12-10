@@ -1,0 +1,1133 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.25,
+ "words": 202,
+ "words_per_sec": 2.88,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.538,
+   "text": "An engine breathes through two little plugs that open on cue.",
+   "words": [
+    {
+     "w": "An",
+     "start": 0.0,
+     "end": 0.129
+    },
+    {
+     "w": "engine",
+     "start": 0.209,
+     "end": 0.529
+    },
+    {
+     "w": "breathes",
+     "start": 0.609,
+     "end": 1.009
+    },
+    {
+     "w": "through",
+     "start": 1.089,
+     "end": 1.329
+    },
+    {
+     "w": "two",
+     "start": 1.449,
+     "end": 1.569
+    },
+    {
+     "w": "little",
+     "start": 1.649,
+     "end": 1.809
+    },
+    {
+     "w": "plugs",
+     "start": 1.889,
+     "end": 2.369
+    },
+    {
+     "w": "that",
+     "start": 2.449,
+     "end": 2.529
+    },
+    {
+     "w": "open",
+     "start": 2.609,
+     "end": 2.849
+    },
+    {
+     "w": "on",
+     "start": 2.929,
+     "end": 3.009
+    },
+    {
+     "w": "cue.",
+     "start": 3.089,
+     "end": 3.649
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.888,
+   "end": 8.852,
+   "text": "It must open, shut, then open again. So how does an engine breathe?",
+   "words": [
+    {
+     "w": "It",
+     "start": 3.888,
+     "end": 4.03
+    },
+    {
+     "w": "must",
+     "start": 4.15,
+     "end": 4.27
+    },
+    {
+     "w": "open,",
+     "start": 4.43,
+     "end": 4.99
+    },
+    {
+     "w": "shut,",
+     "start": 5.07,
+     "end": 5.63
+    },
+    {
+     "w": "then",
+     "start": 5.75,
+     "end": 5.87
+    },
+    {
+     "w": "open",
+     "start": 6.03,
+     "end": 6.19
+    },
+    {
+     "w": "again.",
+     "start": 6.27,
+     "end": 6.748
+    },
+    {
+     "w": "So",
+     "start": 6.93,
+     "end": 7.17
+    },
+    {
+     "w": "how",
+     "start": 7.49,
+     "end": 7.57
+    },
+    {
+     "w": "does",
+     "start": 7.65,
+     "end": 7.73
+    },
+    {
+     "w": "an",
+     "start": 7.81,
+     "end": 7.89
+    },
+    {
+     "w": "engine",
+     "start": 7.97,
+     "end": 8.29
+    },
+    {
+     "w": "breathe?",
+     "start": 8.37,
+     "end": 9.09
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.202,
+   "end": 15.389,
+   "text": "So the burning chamber gets two plugs in its roof, called valves. Each one fits its seat, so it seals tight.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.202,
+     "end": 9.342
+    },
+    {
+     "w": "the",
+     "start": 9.382,
+     "end": 9.422
+    },
+    {
+     "w": "burning",
+     "start": 9.502,
+     "end": 9.742
+    },
+    {
+     "w": "chamber",
+     "start": 9.822,
+     "end": 10.142
+    },
+    {
+     "w": "gets",
+     "start": 10.222,
+     "end": 10.462
+    },
+    {
+     "w": "two",
+     "start": 10.542,
+     "end": 10.702
+    },
+    {
+     "w": "plugs",
+     "start": 10.782,
+     "end": 11.102
+    },
+    {
+     "w": "in",
+     "start": 11.142,
+     "end": 11.182
+    },
+    {
+     "w": "its",
+     "start": 11.262,
+     "end": 11.342
+    },
+    {
+     "w": "roof,",
+     "start": 11.422,
+     "end": 11.882
+    },
+    {
+     "w": "called",
+     "start": 12.002,
+     "end": 12.122
+    },
+    {
+     "w": "valves.",
+     "start": 12.202,
+     "end": 12.852
+    },
+    {
+     "w": "Each",
+     "start": 13.032,
+     "end": 13.192
+    },
+    {
+     "w": "one",
+     "start": 13.272,
+     "end": 13.352
+    },
+    {
+     "w": "fits",
+     "start": 13.432,
+     "end": 13.672
+    },
+    {
+     "w": "its",
+     "start": 13.752,
+     "end": 13.832
+    },
+    {
+     "w": "seat,",
+     "start": 13.912,
+     "end": 14.312
+    },
+    {
+     "w": "so",
+     "start": 14.392,
+     "end": 14.472
+    },
+    {
+     "w": "it",
+     "start": 14.512,
+     "end": 14.552
+    },
+    {
+     "w": "seals",
+     "start": 14.632,
+     "end": 14.872
+    },
+    {
+     "w": "tight.",
+     "start": 14.952,
+     "end": 15.592
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.739,
+   "end": 18.632,
+   "text": "But who lifts a plug at exactly the right moment?",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.739,
+     "end": 15.861
+    },
+    {
+     "w": "who",
+     "start": 15.941,
+     "end": 16.101
+    },
+    {
+     "w": "lifts",
+     "start": 16.181,
+     "end": 16.421
+    },
+    {
+     "w": "a",
+     "start": 16.461,
+     "end": 16.501
+    },
+    {
+     "w": "plug",
+     "start": 16.581,
+     "end": 16.901
+    },
+    {
+     "w": "at",
+     "start": 16.981,
+     "end": 17.061
+    },
+    {
+     "w": "exactly",
+     "start": 17.141,
+     "end": 17.701
+    },
+    {
+     "w": "the",
+     "start": 17.781,
+     "end": 17.861
+    },
+    {
+     "w": "right",
+     "start": 17.981,
+     "end": 18.101
+    },
+    {
+     "w": "moment?",
+     "start": 18.301,
+     "end": 18.821
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.982,
+   "end": 25.943,
+   "text": "So a spinning shaft has egg-shaped bumps, called cams. As a bump rolls around, it presses a plug open.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.982,
+     "end": 19.222
+    },
+    {
+     "w": "a",
+     "start": 19.382,
+     "end": 19.462
+    },
+    {
+     "w": "spinning",
+     "start": 19.542,
+     "end": 19.862
+    },
+    {
+     "w": "shaft",
+     "start": 19.942,
+     "end": 20.262
+    },
+    {
+     "w": "has",
+     "start": 20.342,
+     "end": 20.582
+    },
+    {
+     "w": "egg-shaped",
+     "start": 20.662,
+     "end": 21.142
+    },
+    {
+     "w": "bumps,",
+     "start": 21.302,
+     "end": 21.862
+    },
+    {
+     "w": "called",
+     "start": 21.982,
+     "end": 22.102
+    },
+    {
+     "w": "cams.",
+     "start": 22.182,
+     "end": 22.932
+    },
+    {
+     "w": "As",
+     "start": 23.012,
+     "end": 23.092
+    },
+    {
+     "w": "a",
+     "start": 23.132,
+     "end": 23.172
+    },
+    {
+     "w": "bump",
+     "start": 23.252,
+     "end": 23.412
+    },
+    {
+     "w": "rolls",
+     "start": 23.492,
+     "end": 23.732
+    },
+    {
+     "w": "around,",
+     "start": 23.972,
+     "end": 24.372
+    },
+    {
+     "w": "it",
+     "start": 24.452,
+     "end": 24.532
+    },
+    {
+     "w": "presses",
+     "start": 24.612,
+     "end": 24.932
+    },
+    {
+     "w": "a",
+     "start": 25.012,
+     "end": 25.092
+    },
+    {
+     "w": "plug",
+     "start": 25.252,
+     "end": 25.412
+    },
+    {
+     "w": "open.",
+     "start": 25.492,
+     "end": 26.132
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.293,
+   "end": 29.805,
+   "text": "But a bump can only push. Who closes the plug again?",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.293,
+     "end": 26.453
+    },
+    {
+     "w": "a",
+     "start": 26.493,
+     "end": 26.533
+    },
+    {
+     "w": "bump",
+     "start": 26.693,
+     "end": 26.933
+    },
+    {
+     "w": "can",
+     "start": 27.013,
+     "end": 27.173
+    },
+    {
+     "w": "only",
+     "start": 27.253,
+     "end": 27.493
+    },
+    {
+     "w": "push.",
+     "start": 27.653,
+     "end": 28.133
+    },
+    {
+     "w": "Who",
+     "start": 28.383,
+     "end": 28.543
+    },
+    {
+     "w": "closes",
+     "start": 28.583,
+     "end": 28.943
+    },
+    {
+     "w": "the",
+     "start": 29.023,
+     "end": 29.063
+    },
+    {
+     "w": "plug",
+     "start": 29.103,
+     "end": 29.343
+    },
+    {
+     "w": "again?",
+     "start": 29.503,
+     "end": 29.983
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.155,
+   "end": 34.728,
+   "text": "So a coiled spring pushes the plug shut, the moment the bump rolls away.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.155,
+     "end": 30.395
+    },
+    {
+     "w": "a",
+     "start": 30.555,
+     "end": 30.635
+    },
+    {
+     "w": "coiled",
+     "start": 30.715,
+     "end": 31.035
+    },
+    {
+     "w": "spring",
+     "start": 31.115,
+     "end": 31.515
+    },
+    {
+     "w": "pushes",
+     "start": 31.595,
+     "end": 31.915
+    },
+    {
+     "w": "the",
+     "start": 31.995,
+     "end": 32.075
+    },
+    {
+     "w": "plug",
+     "start": 32.195,
+     "end": 32.315
+    },
+    {
+     "w": "shut,",
+     "start": 32.475,
+     "end": 33.035
+    },
+    {
+     "w": "the",
+     "start": 33.155,
+     "end": 33.275
+    },
+    {
+     "w": "moment",
+     "start": 33.435,
+     "end": 33.595
+    },
+    {
+     "w": "the",
+     "start": 33.675,
+     "end": 33.755
+    },
+    {
+     "w": "bump",
+     "start": 33.795,
+     "end": 33.995
+    },
+    {
+     "w": "rolls",
+     "start": 34.075,
+     "end": 34.235
+    },
+    {
+     "w": "away.",
+     "start": 34.315,
+     "end": 34.875
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.078,
+   "end": 39.532,
+   "text": "But the engine takes one breath for every two turns of its main shaft, the crank.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.078,
+     "end": 35.19
+    },
+    {
+     "w": "the",
+     "start": 35.23,
+     "end": 35.27
+    },
+    {
+     "w": "engine",
+     "start": 35.35,
+     "end": 35.59
+    },
+    {
+     "w": "takes",
+     "start": 35.67,
+     "end": 35.99
+    },
+    {
+     "w": "one",
+     "start": 36.07,
+     "end": 36.23
+    },
+    {
+     "w": "breath",
+     "start": 36.31,
+     "end": 36.63
+    },
+    {
+     "w": "for",
+     "start": 36.71,
+     "end": 36.79
+    },
+    {
+     "w": "every",
+     "start": 36.87,
+     "end": 37.11
+    },
+    {
+     "w": "two",
+     "start": 37.19,
+     "end": 37.35
+    },
+    {
+     "w": "turns",
+     "start": 37.43,
+     "end": 37.75
+    },
+    {
+     "w": "of",
+     "start": 37.83,
+     "end": 37.91
+    },
+    {
+     "w": "its",
+     "start": 37.99,
+     "end": 38.07
+    },
+    {
+     "w": "main",
+     "start": 38.19,
+     "end": 38.31
+    },
+    {
+     "w": "shaft,",
+     "start": 38.39,
+     "end": 38.88
+    },
+    {
+     "w": "the",
+     "start": 38.96,
+     "end": 39.04
+    },
+    {
+     "w": "crank.",
+     "start": 39.12,
+     "end": 39.68
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.882,
+   "end": 46.005,
+   "text": "So a belt, a chain or gears turn the cam shaft at half that speed, and keep it in step.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.882,
+     "end": 40.122
+    },
+    {
+     "w": "a",
+     "start": 40.362,
+     "end": 40.442
+    },
+    {
+     "w": "belt,",
+     "start": 40.522,
+     "end": 41.082
+    },
+    {
+     "w": "a",
+     "start": 41.162,
+     "end": 41.242
+    },
+    {
+     "w": "chain",
+     "start": 41.442,
+     "end": 41.642
+    },
+    {
+     "w": "or",
+     "start": 41.722,
+     "end": 41.802
+    },
+    {
+     "w": "gears",
+     "start": 41.962,
+     "end": 42.442
+    },
+    {
+     "w": "turn",
+     "start": 42.602,
+     "end": 42.842
+    },
+    {
+     "w": "the",
+     "start": 42.882,
+     "end": 42.922
+    },
+    {
+     "w": "cam",
+     "start": 43.002,
+     "end": 43.162
+    },
+    {
+     "w": "shaft",
+     "start": 43.242,
+     "end": 43.562
+    },
+    {
+     "w": "at",
+     "start": 43.682,
+     "end": 43.802
+    },
+    {
+     "w": "half",
+     "start": 43.882,
+     "end": 44.122
+    },
+    {
+     "w": "that",
+     "start": 44.202,
+     "end": 44.282
+    },
+    {
+     "w": "speed,",
+     "start": 44.362,
+     "end": 44.842
+    },
+    {
+     "w": "and",
+     "start": 44.962,
+     "end": 45.082
+    },
+    {
+     "w": "keep",
+     "start": 45.162,
+     "end": 45.322
+    },
+    {
+     "w": "it",
+     "start": 45.362,
+     "end": 45.402
+    },
+    {
+     "w": "in",
+     "start": 45.442,
+     "end": 45.482
+    },
+    {
+     "w": "step.",
+     "start": 45.562,
+     "end": 46.122
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.355,
+   "end": 50.269,
+   "text": "Follow along, because next we are building a shop security gate.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.355,
+     "end": 46.627
+    },
+    {
+     "w": "along,",
+     "start": 46.867,
+     "end": 47.267
+    },
+    {
+     "w": "because",
+     "start": 47.427,
+     "end": 47.587
+    },
+    {
+     "w": "next",
+     "start": 47.667,
+     "end": 48.067
+    },
+    {
+     "w": "we",
+     "start": 48.227,
+     "end": 48.307
+    },
+    {
+     "w": "are",
+     "start": 48.387,
+     "end": 48.467
+    },
+    {
+     "w": "building",
+     "start": 48.627,
+     "end": 48.787
+    },
+    {
+     "w": "a",
+     "start": 48.867,
+     "end": 48.947
+    },
+    {
+     "w": "shop",
+     "start": 49.027,
+     "end": 49.267
+    },
+    {
+     "w": "security",
+     "start": 49.347,
+     "end": 49.827
+    },
+    {
+     "w": "gate.",
+     "start": 49.907,
+     "end": 50.387
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.619,
+   "end": 56.763,
+   "text": "An engine breathes through valves that a spinning cam opens and a spring shuts, in step with the crank.",
+   "words": [
+    {
+     "w": "An",
+     "start": 50.619,
+     "end": 50.723
+    },
+    {
+     "w": "engine",
+     "start": 50.803,
+     "end": 51.123
+    },
+    {
+     "w": "breathes",
+     "start": 51.203,
+     "end": 51.603
+    },
+    {
+     "w": "through",
+     "start": 51.723,
+     "end": 51.843
+    },
+    {
+     "w": "valves",
+     "start": 51.923,
+     "end": 52.323
+    },
+    {
+     "w": "that",
+     "start": 52.403,
+     "end": 52.483
+    },
+    {
+     "w": "a",
+     "start": 52.563,
+     "end": 52.643
+    },
+    {
+     "w": "spinning",
+     "start": 52.723,
+     "end": 52.963
+    },
+    {
+     "w": "cam",
+     "start": 53.043,
+     "end": 53.283
+    },
+    {
+     "w": "opens",
+     "start": 53.443,
+     "end": 53.923
+    },
+    {
+     "w": "and",
+     "start": 54.003,
+     "end": 54.083
+    },
+    {
+     "w": "a",
+     "start": 54.123,
+     "end": 54.163
+    },
+    {
+     "w": "spring",
+     "start": 54.243,
+     "end": 54.563
+    },
+    {
+     "w": "shuts,",
+     "start": 54.723,
+     "end": 55.363
+    },
+    {
+     "w": "in",
+     "start": 55.443,
+     "end": 55.523
+    },
+    {
+     "w": "step",
+     "start": 55.603,
+     "end": 55.923
+    },
+    {
+     "w": "with",
+     "start": 56.003,
+     "end": 56.163
+    },
+    {
+     "w": "the",
+     "start": 56.203,
+     "end": 56.243
+    },
+    {
+     "w": "crank.",
+     "start": 56.323,
+     "end": 56.963
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.113,
+   "end": 62.834,
+   "text": "In one full breath, the crank turns twice. The cam shaft turns once, at half the speed.",
+   "words": [
+    {
+     "w": "In",
+     "start": 57.113,
+     "end": 57.33
+    },
+    {
+     "w": "one",
+     "start": 57.45,
+     "end": 57.57
+    },
+    {
+     "w": "full",
+     "start": 57.73,
+     "end": 57.89
+    },
+    {
+     "w": "breath,",
+     "start": 57.97,
+     "end": 58.53
+    },
+    {
+     "w": "the",
+     "start": 58.61,
+     "end": 58.69
+    },
+    {
+     "w": "crank",
+     "start": 58.73,
+     "end": 58.93
+    },
+    {
+     "w": "turns",
+     "start": 59.01,
+     "end": 59.41
+    },
+    {
+     "w": "twice.",
+     "start": 59.49,
+     "end": 60.13
+    },
+    {
+     "w": "The",
+     "start": 60.21,
+     "end": 60.29
+    },
+    {
+     "w": "cam",
+     "start": 60.41,
+     "end": 60.53
+    },
+    {
+     "w": "shaft",
+     "start": 60.61,
+     "end": 60.85
+    },
+    {
+     "w": "turns",
+     "start": 60.93,
+     "end": 61.25
+    },
+    {
+     "w": "once,",
+     "start": 61.33,
+     "end": 61.81
+    },
+    {
+     "w": "at",
+     "start": 61.89,
+     "end": 61.97
+    },
+    {
+     "w": "half",
+     "start": 62.05,
+     "end": 62.21
+    },
+    {
+     "w": "the",
+     "start": 62.29,
+     "end": 62.33
+    },
+    {
+     "w": "speed.",
+     "start": 62.37,
+     "end": 63.01
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.184,
+   "end": 66.37,
+   "text": "And congrats, you just built an engine valve yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.184,
+     "end": 63.337
+    },
+    {
+     "w": "congrats,",
+     "start": 63.417,
+     "end": 64.297
+    },
+    {
+     "w": "you",
+     "start": 64.377,
+     "end": 64.457
+    },
+    {
+     "w": "just",
+     "start": 64.537,
+     "end": 64.697
+    },
+    {
+     "w": "built",
+     "start": 64.817,
+     "end": 64.937
+    },
+    {
+     "w": "an",
+     "start": 65.017,
+     "end": 65.097
+    },
+    {
+     "w": "engine",
+     "start": 65.257,
+     "end": 65.417
+    },
+    {
+     "w": "valve",
+     "start": 65.497,
+     "end": 65.737
+    },
+    {
+     "w": "yourself.",
+     "start": 65.817,
+     "end": 66.537
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.72,
+   "end": 70.25,
+   "text": "An engine valve is the held breath before a family photo.",
+   "words": [
+    {
+     "w": "An",
+     "start": 66.72,
+     "end": 66.852
+    },
+    {
+     "w": "engine",
+     "start": 66.932,
+     "end": 67.252
+    },
+    {
+     "w": "valve",
+     "start": 67.332,
+     "end": 67.732
+    },
+    {
+     "w": "is",
+     "start": 67.812,
+     "end": 67.892
+    },
+    {
+     "w": "the",
+     "start": 67.972,
+     "end": 68.052
+    },
+    {
+     "w": "held",
+     "start": 68.132,
+     "end": 68.372
+    },
+    {
+     "w": "breath",
+     "start": 68.452,
+     "end": 68.852
+    },
+    {
+     "w": "before",
+     "start": 68.932,
+     "end": 69.172
+    },
+    {
+     "w": "a",
+     "start": 69.212,
+     "end": 69.252
+    },
+    {
+     "w": "family",
+     "start": 69.332,
+     "end": 69.652
+    },
+    {
+     "w": "photo.",
+     "start": 69.732,
+     "end": 70.372
+    }
+   ]
+  }
+ ]
+}
