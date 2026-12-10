@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Post Build-It reels straight to Instagram through Meta's API (no Buffer).
+
+The token is the GitHub Actions secret IG_SYSTEM_TOKEN (a never-expiring system-user token of the Meta app
+"Falak Poster", portfolio Ultra Baaz). It is read from the environment only and never printed.
+
+Each run posts at most ONE reel per account, and only if that account's last direct post is at least
+ig.gap_minutes old (config.yml). Targets go oldest first; a target is due once its time (the post file's at:,
+or the episode date) has passed. Instagram holds in posts/*.yml are ignored: they were only there because
+Buffer's allowance ran out.  State goes to state/<slug>.json under en.instagram / ar.instagram with via: ig-direct.
+
+    python scripts/ig.py            post what is due (one per account)
+    python scripts/ig.py check      list the accounts, their IDs and today's publishing quota; post nothing
+"""
+import datetime as dt
+import glob
+import json
+import os
+import sys
+import time
+
+import requests
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import post as P  # noqa: E402  (caption_for, media_url, load_yaml, load_state, save_state, fixed_time)
+
+ROOT = P.ROOT
+CFG = P.load_yaml(os.path.join(ROOT, "config.yml"))
+IG = CFG.get("ig") or {}
+VER = IG.get("version", "v24.0")
+GRAPH = f"https://graph.facebook.com/{VER}"
+TOKEN = os.environ.get("IG_SYSTEM_TOKEN", "").strip()
+ACC_FILE = os.path.join(ROOT, "state", "ig-accounts.json")
+NOW = dt.datetime.now(dt.timezone.utc)
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+def api(method, path, **params):
+    params["access_token"] = TOKEN
+    url = path if path.startswith("http") else f"{GRAPH}/{path.lstrip('/')}"
+    for attempt in range(3):
+        r = requests.request(method, url, params=params if method == "GET" else None,
+                             data=params if method != "GET" else None, timeout=60)
+        if r.status_code < 500:
+            break
+        time.sleep(5 * (attempt + 1))
+    try:
+        j = r.json()
+    except ValueError:
+        j = {"error": {"message": r.text[:300]}}
+    if "error" in j:
+        e = j["error"]
+        raise RuntimeError(f"{e.get('code')}/{e.get('error_subcode')} {e.get('message')}")
+    return j
+
+
+def accounts():
+    """username -> ig user id, cached in state/ig-accounts.json."""
+    cache = json.load(open(ACC_FILE)) if os.path.exists(ACC_FILE) else {}
+    want = set((IG.get("accounts") or {}).values())
+    if want <= set(cache):
+        return cache
+    biz = IG["business_id"]
+    for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
+        try:
+            j = api("GET", f"{biz}/{edge}", fields="id,username", limit=100)
+        except RuntimeError as e:
+            log(f"{edge}: {e}")
+            continue
+        for a in j.get("data", []):
+            cache[a["username"]] = a["id"]
+    os.makedirs(os.path.dirname(ACC_FILE), exist_ok=True)
+    json.dump(cache, open(ACC_FILE, "w"), indent=1, sort_keys=True)
+    return cache
+
+
+def due_of(ep, lang):
+    t = P.fixed_time(ep, "instagram", lang)
+    if t:
+        return t
+    d = ep.get("date")
+    if d:
+        return dt.datetime.combine(dt.date.fromisoformat(str(d)), dt.time(0), dt.timezone.utc)
+    return NOW
+
+
+def last_direct(lang):
+    """Latest sentAt of a direct post in this language (from state), or None."""
+    best = None
+    for p in glob.glob(os.path.join(ROOT, "state", "ep*.json")):
+        t = json.load(open(p, encoding="utf-8")).get("targets", {}).get(f"{lang}.instagram") or {}
+        if t.get("via") == "ig-direct" and t.get("sentAt"):
+            s = P.parse_utc(t["sentAt"])
+            best = s if best is None or s > best else best
+    return best
+
+
+def pending(lang):
+    """(due, slug, ep) of targets not yet on Instagram, oldest first."""
+    out = []
+    first = int(IG.get("first_episode", 0))
+    for p in glob.glob(os.path.join(ROOT, "posts", "ep*.yml")):
+        ep = P.load_yaml(p)
+        slug = os.path.basename(p)[:-4]
+        if lang not in ep or int(ep.get("episode") or 0) < first:
+            continue
+        t = P.load_state(slug)["targets"].get(f"{lang}.instagram") or {}
+        if t.get("status") in ("sent", "scheduled", "publishing") or t.get("id"):
+            continue                       # done directly, or still with Buffer (do not double-post)
+        video = (ep.get("video") or {}).get(lang)
+        if not video or not os.path.exists(os.path.join(ROOT, video)):
+            continue
+        due = due_of(ep, lang)
+        if due <= NOW:
+            out.append((due, slug, ep))
+    return sorted(out, key=lambda x: (x[0], x[1]))
+
+
+def publish(ig_id, video_url, caption, cover_ms):
+    c = api("POST", f"{ig_id}/media", media_type="REELS", video_url=video_url, caption=caption,
+            share_to_feed="true", thumb_offset=str(int(cover_ms or 0)))
+    cid = c["id"]
+    for _ in range(40):                    # up to ~10 min
+        time.sleep(15)
+        s = api("GET", cid, fields="status_code,status")
+        code = s.get("status_code")
+        if code == "FINISHED":
+            break
+        if code in ("ERROR", "EXPIRED"):
+            raise RuntimeError(f"container {code}: {s.get('status')}")
+    else:
+        raise RuntimeError("container not ready after 10 min")
+    m = api("POST", f"{ig_id}/media_publish", creation_id=cid)
+    mid = m["id"]
+    link = api("GET", mid, fields="permalink").get("permalink")
+    return mid, link
+
+
+def main():
+    if not TOKEN:
+        sys.exit("IG_SYSTEM_TOKEN is not set")
+    accs = accounts()
+    names = IG.get("accounts") or {}
+    if len(sys.argv) > 1 and sys.argv[1] == "check":
+        for u, i in sorted(accs.items()):
+            try:
+                q = api("GET", f"{i}/content_publishing_limit", fields="quota_usage,config")
+                q = (q.get("data") or [{}])[0]
+            except RuntimeError as e:
+                q = {"error": str(e)}
+            log(f"@{u} {i} quota {q}")
+        for lang in names:
+            log(f"{lang}: {len(pending(lang))} reels due")
+        return
+    gap = dt.timedelta(minutes=int(IG.get("gap_minutes", 120)))
+    fails = 0
+    for lang, user in names.items():
+        ig_id = accs.get(user)
+        if not ig_id:
+            log(f"{lang}: @{user} not found among the token's accounts")
+            fails += 1
+            continue
+        last = last_direct(lang)
+        if last and NOW - last < gap:
+            log(f"{lang}: last direct post {last:%H:%MZ}, next after {(last + gap):%H:%MZ}")
+            continue
+        todo = pending(lang)
+        log(f"{lang}: {len(todo)} reels due")
+        if not todo:
+            continue
+        due, slug, ep = todo[0]
+        tgt = f"{lang}.instagram"
+        caption = P.caption_for(CFG, ep, lang, "instagram")
+        url = P.media_url(CFG, ep["video"][lang])
+        st = P.load_state(slug)
+        try:
+            mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0))
+        except RuntimeError as e:
+            log(f"{slug} {tgt}: FAILED {e}")
+            st["targets"].setdefault(tgt, {}).update({"via": "ig-direct", "lastError": str(e)[:300],
+                                                       "triedAt": NOW.isoformat(timespec="seconds")})
+            P.save_state(slug, st)
+            fails += 1
+            continue
+        st["targets"][tgt] = {"via": "ig-direct", "service": "instagram", "status": "sent", "media_id": mid,
+                              "link": link, "sentAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                              "dueAt": due.isoformat(timespec="seconds")}
+        P.save_state(slug, st)
+        log(f"{slug} {tgt}: sent {link}")
+    sys.exit(1 if fails else 0)
+
+
+if __name__ == "__main__":
+    main()

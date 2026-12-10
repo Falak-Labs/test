@@ -320,6 +320,8 @@ def main():
                 done = st["targets"].get(tgt, {})
                 if done.get("id"):
                     continue
+                if platform == "instagram" and (cfg.get("ig") or {}).get("direct"):
+                    continue                                # Instagram goes straight to Meta (scripts/ig.py), not Buffer
                 if tgt in (ep.get("hold") or []):           # hold: [en.tiktok, ar.tiktok] keeps those targets back
                     log(f"{slug} {tgt}: on hold in posts/{fn}")
                     continue
