@@ -1,0 +1,19 @@
+# ElevenLabs allowance per project (plan section 8). Every voice step reads this file before voicing and appends one
+# line to budgets/elevenlabs-usage.jsonl after it ({"at", "project", "job", "chars", "left"}). Never print the key.
+plan: Pro
+monthly_characters: 613234
+reset_day: 22                 # resets on the 22nd (Dec 22 2026 19:15 UTC)
+warn_below_month: 15000       # under this many left in the month: tell Ahmad before recording anything
+projects:                     # characters a day; a project over its line stops voicing for the day and reports
+  dark-told-me: 5500          # one story a day, unchanged
+  yallah-say:   6000          # fixed lines recorded once and reused; only new words/sentences voiced
+  build-it:     6600          # 3 builds a day in both languages (~2,200 each); the show reuses the day's takes
+  islamic:      0             # needs an allowance before it starts
+  reserve:      2300          # re-records, voice tests for the style upgrade, trials of new projects
+# Total ~20,400 a day = ~613,000 a month. Keeping Build-It at 6 builds a day needs ~870,000 a month:
+# that is the Scale plan ($299/month, 1.8M) and is Ahmad's call (spending money).
+rules:
+  - read usage before and after every voice job (ElevenLabs account_get_usage, or darija/tools/credits.py in Actions)
+  - never call a generation twice for one take; reuse saved takes
+  - write scripts to length before voicing (count characters against the voice's speed)
+  - only hub projects use the key; other chats that voice should move into the hub or stop voicing

@@ -1,0 +1,28 @@
+# Yallah Say playbook
+
+How this project makes and posts its videos. The lead agent owns this file: every change Ahmad agrees to is written
+here, and workers follow it from their next run. Bigger changes (series format, channel voice, videos per day) wait
+for Ahmad's yes.
+
+> Status: **waiting for `HANDOFF.md`** (the Dec 10 handoff). Until it is saved next to this file, the recipe lives in:
+> - `yallah/README.md`
+> - `darija/README.md`
+> - `yallah/state/youtube.md`
+
+## Settings
+Accounts, schedule, budget and routines: `projects/yallah-say/project.yml`. Voice budget: `budgets/elevenlabs.yml`.
+YouTube slot: `hub/youtube-timetable.yml`.
+
+## Recipe
+_(filled from HANDOFF.md: script, voice, visuals, edit, captions, QA)_
+
+## What's working
+_(weekly trend study writes here: best and worst videos, what to try next)_
+
+## Style tests
+| Started | Change | Videos | Result after 7 days | Kept? |
+|---|---|---|---|---|
+
+## Change log
+| Date | Change | Agreed by |
+|---|---|---|

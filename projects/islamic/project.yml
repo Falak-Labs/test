@@ -1,0 +1,15 @@
+name: islamic
+title: Islamic sermons
+series: Arabic sermons, Saudi narrator; 5 Shorts + 2 long videos a day once switched on
+enabled: false
+langs:
+  sa: {label: Arabic (Saudi), zone: Asia/Riyadh}
+accounts: []        # not made yet; filled in when Ahmad creates them (islamic-post/README.md)
+sources:
+  queue:   {format: json-queue,   glob: "islamic-post/queue/*.json"}
+  state:   [{format: targets-json, glob: "islamic-post/state/*.json"}]
+workflows: [islamic-post.yml, islamic-render.yml, islamic-voice.yml]
+routines: []
+budget:
+  elevenlabs_per_day: 0         # needs its own allowance before it starts (budgets/elevenlabs.yml)
+playbook: projects/islamic/PLAYBOOK.md
