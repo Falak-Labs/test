@@ -1,9 +1,22 @@
 {
  "targets": {
   "en.tiktok": {
-   "previous_error": null,
-   "previous_id": "6b1a479e263843d08b45d6e0",
-   "reset": "2026-12-10 TikTok catch-up"
+   "id": "6b1a64f11c984e8abe148de9",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-10T14:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-10T08:37:58+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b1a64f1f8bdb4a1b1c32200",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-11T00:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-10T08:37:58+00:00"
   }
  }
 }
