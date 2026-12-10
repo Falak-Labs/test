@@ -8,7 +8,7 @@
    "dueAt": "2026-11-22T18:27:36.000Z",
    "planned": "2026-11-22T10:25:00-08:00",
    "created": "2026-11-22T09:43:28+00:00",
-   "error": "{'message': 'It looks like there was an issue with the media attached to this post. Please check to ensure the media meets all specifications.', 'rawError': 'Failed to create media container for instagram: Unable to get media container status from Instagram: ERROR: ERROR', 'supportUrl': 'https://sup"
+   "error": "{'message': 'It looks like there was an issue with the media attached to this post. Please check to ensure the media meets all specifications.', 'rawError': 'Failed to create media container for instagram: Unable to get media container status from Instagram: ERROR: ERROR', 'supportUrl': 'https://support.buffer.com/articles/using-instagram-with-buffer-YSjg2dXFV8'}"
   },
   "ar.tiktok": {
    "id": "6b02b949d864a01105b12d39",
