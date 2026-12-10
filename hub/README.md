@@ -38,6 +38,8 @@ the changes listed under "What changed from the plan".
 | `budgets/flow.yml` | Google AI Pro Flow credits per project | Hub |
 | `hub/youtube-timetable.yml` | Studio slots and per-channel caps | Hub |
 | `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
+| `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
+| `hub/storage/inventory.py` | Measures every branch (files and sizes by kind) through the GitHub API | Hub, on demand |
 
 ## Dashboard data
 
@@ -54,13 +56,46 @@ the changes listed under "What changed from the plan".
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
 
+## Where things live: the computer is home, GitHub is where the work runs
+
+Asked by Ahmad on Dec 9 2026 (PT). The repo had grown to about 15 GB because every video, voice take and review
+picture was committed. The target:
+
+| Place | Holds |
+|---|---|
+| Ahmad's computer `alex-EVO-X3` (Ubuntu), folder `/home/alex/Desktop/Videos` | Everything, for good: one folder per project and channel, the code copy, a full backup of the repo with its history |
+| GitHub `Falak-Labs/test` | Code, workflows, settings, small state files, the secrets. Actions still make voices, renders and posts |
+| A temporary public copy on GitHub | A finished video only until it is posted **and** saved on the computer |
+
+`hub/storage/pc_sync.py` does the computer side (`first-copy`, then `sync` every hour from cron, `verify`, `status`):
+
+```
+Videos/
+  build-it/       congrats-engineer-en/  kef-tenbeni-ar/  _project/   (voices, review pictures, show sheets)
+  dark-told-me/   the-dark-told-me-en/   the-dark-told-me-ar/  _project/
+  yallah-say/     yallah-say-ma/         yallah-say-pa/   _project/   (voices, art, tests)
+  islamic/        _project/
+  _code/test/     the repo as on GitHub      _backup/   full copy with all history, frozen
+  _versions/      older versions of changed files     _conflicts/   _manifest/   _logs/
+```
+
+It never deletes or overwrites, checks every file against git's own id, needs no password or token and stores none.
+The cron job runs a pinned copy of the tool (`_code/pc_sync.py`), so a push to this public repo cannot change what
+runs on his computer.
+
+Order of the move, each step only after the one before is confirmed:
+1. inventory (done); 2. first copy on the computer, checked; 3. new flow per project, side by side with the old one;
+4. ignore rules for big files, only once a project's builds no longer commit media; 5. shrinking the old history,
+only with Ahmad's yes (it rewrites every branch). Small assets that renders need (fonts, brand art) stay in git.
+
 ## What changed from the plan (and why)
 
 1. **Adapters, not a big move.** Each `project.yml` points at the project's existing queue and state files, so the
    hub and dashboard work today and nothing that posts has to move. A project moves to the shared layout only when its
    lead agent migrates it, side by side.
-2. **No copy routine for the dashboard.** The page reads the JSON straight from the `hub-status` branch. One less
-   model run every 30 minutes, nothing to break, and the data is fresher.
+2. **The numbers are built without a model.** A script in GitHub Actions builds `dashboard.json` every 30 minutes.
+   The dashboard page cannot fetch other sites, so one small hourly scheduled task copies that file into the page.
+   If the task ever stops, the page shows the age of its data and the raw file stays at the link above.
 3. **YouTube numbers without sign-in.** The public channel feed lists every upload (Studio, Buffer or anything else)
    with its views, so the dashboard sees all 6 channels without OAuth or ledgers.
 4. **One Instagram secret reader** (`scripts/ig_secret.py`) used by all three posters today and by the shared
@@ -72,8 +107,9 @@ rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard
 
 | Phase | What | Status |
 |---|---|---|
-| urgent | Instagram posters read `IG_ACCOUNTS` | done (branch `fix/ig-accounts-secret`) |
-| 0 | Registry, project files, playbooks, dashboard data, dashboard page | done; HANDOFFs to save |
+| urgent | Instagram posters read `IG_ACCOUNTS` | done: PR 1 merged, first direct reels live Dec 9 2026 (PT) |
+| 0 | Registry, project files, playbooks, dashboard data | done; dashboard page and HANDOFFs to come |
+| storage | The computer becomes home for all media | first copy in progress |
 | 1 | One publisher for Instagram + TikTok, one queue format, Instagram Stories | next |
 | 2 | Budgets in every voice step; Instagram insights, TikTok views; first style tests | after 1 |
 | 3 | One lead-agent channel per project; fixed daily scheduled tasks; one YouTube uploader | needs Ahmad's yes per task |
@@ -89,5 +125,8 @@ rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard
 - Change, pause or delete an existing scheduled task only after its replacement worked 2-3 days side by side, and with
   Ahmad's yes.
 - Fetch and rebase before pushing; other chats push to this repo all the time.
+- A commit on main that touches `posts/`, `media/`, `config.yml` or `scripts/post.py` starts the Buffer workflow, which
+  hands every past-due post to Buffer at once. Keep such changes out of unrelated commits, or end the message with
+  `[skip ci]`.
 - Report in short lines: what went live (links), what failed and why, what was done.
 - Models: Fable 5.2 (max) builds the hub; every running agent is Sonnet 5.5 (medium); scripts do the rest.
