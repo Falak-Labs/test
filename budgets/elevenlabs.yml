@@ -10,8 +10,17 @@ projects:                     # characters a day; a project over its line stops 
   build-it:     6600          # 3 builds a day in both languages (~2,200 each); the show reuses the day's takes
   islamic:      0             # needs an allowance before it starts
   reserve:      2300          # re-records, voice tests for the style upgrade, trials of new projects
-# Total ~20,400 a day = ~613,000 a month. Keeping Build-It at 6 builds a day needs ~870,000 a month:
-# that is the Scale plan ($299/month, 1.8M) and is Ahmad's call (spending money).
+# Total ~20,400 a day = ~613,000 a month. Keeping Build-It at 6 builds a day needs ~870,000 a month.
+# Extra credits can be bought in the account ("Add credits"): $1.65 per 10,000 on Dec 9 2026, so the ~257,000 a month
+# that 6 builds a day need on top come to about $42 a month, far under the Scale plan ($299/month, 1.8M).
+# Buying is always Ahmad's: nothing is bought without his yes.
+until_reset:                  # Ahmad's choice on Dec 9 2026, 11:18 PM PT (card in the hub thread)
+  decision: top-up-when-needed    # keep the daily lines above; when the month's credits run out, he adds credits
+  decided: "2026-12-10T07:18:06Z"
+  left_at_decision: 196850        # of 613,234, with 12.5 days to the reset
+  topup_usd_per_10k: 1.65         # the price his account showed on Dec 9
+  warn_days_before_empty: 2       # the dashboard warns, and the hub tells Ahmad the exact amount to add
+  recent_pace_per_day: 29000      # Dec 8-9, from the plan; used until the hub has measured its own days
 rules:
   - read usage before and after every voice job (ElevenLabs account_get_usage, or darija/tools/credits.py in Actions)
   - never call a generation twice for one take; reuse saved takes

@@ -1,7 +1,8 @@
 name: Hub status
 # Builds dashboard.json for the Video Hub dashboard (hub/build_status.py): every project, every account, last and next
 # post, failures, YouTube public numbers, Instagram followers and views, workflow health, budgets. No model.
-# The only secret is IG_ACCOUNTS (read-only calls for followers, views and today's quota; never printed).
+# Two secrets, both only for read-only calls and never printed: IG_ACCOUNTS (followers, views, today's quota) and
+# ELEVENLABS_API_KEY (the month's credits used and left; the call costs no credits).
 # The result goes to the branch hub-status as a single commit (force-pushed), so main gets no extra commits and
 # GitHub Pages is not rebuilt every 30 minutes. Read it at:
 #   https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json
@@ -72,6 +73,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
         run: python hub/build_status.py --print
       - name: Publish to branch hub-status
         run: |

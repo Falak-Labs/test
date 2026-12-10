@@ -248,9 +248,10 @@ def instagram_stats(handles):
 
 # ---------------------------------------------------------------- history (one snapshot a day, for growth)
 
-def update_history(projects):
+def update_history(projects, credits=None):
     """status/history.json: {date: {account key: {subs|followers, views}}} in the hub's time zone, 120 days kept.
-    The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day."""
+    The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day.
+    The key "_elevenlabs" keeps the day's first and latest reading of the month's used credits."""
     path = os.path.join(ROOT, "status", "history.json")
     hist = load_json(path) if os.path.exists(path) else {}
     try:
@@ -265,6 +266,13 @@ def update_history(projects):
             v = {k: a[k] for k in ("subscribers", "followers", "recent_views", "media_count") if a.get(k) is not None}
             if v:
                 snap[key] = v
+    if credits and isinstance(credits.get("used"), int):
+        e = dict(snap.get("_elevenlabs") or {})
+        e.setdefault("first", credits["used"])
+        if credits["used"] < e["first"]:           # the month's counter started again during this day
+            e["first"] = 0
+        e["used"] = credits["used"]
+        snap["_elevenlabs"] = e
     if snap:
         hist[today] = snap
     for day in sorted(hist)[:-120]:
@@ -314,8 +322,47 @@ def workflow_runs(names):
 
 # ---------------------------------------------------------------- budgets
 
-def elevenlabs():
+def elevenlabs_live():
+    """The month's credits straight from ElevenLabs (the call costs nothing). The key comes from ELEVENLABS_API_KEY,
+    is sent only to api.elevenlabs.io and is never printed or written; an error keeps only its kind."""
+    key = os.environ.get("ELEVENLABS_API_KEY", "").strip()
+    if not key:
+        return {"error": "ELEVENLABS_API_KEY is not set for this run"}
+    try:
+        import requests
+        r = requests.get("https://api.elevenlabs.io/v1/user/subscription", headers={"xi-api-key": key}, timeout=20)
+    except Exception as e:
+        return {"error": type(e).__name__}
+    if r.status_code != 200:
+        return {"error": f"ElevenLabs answered HTTP {r.status_code}"}
+    try:
+        sub = r.json()
+    except ValueError:
+        return {"error": "the answer was not JSON"}
+    used, limit, reset = sub.get("character_count"), sub.get("character_limit"), sub.get("next_character_count_reset_unix")
+    if not isinstance(used, int) or not isinstance(limit, int):
+        return {"error": "the answer had no credit numbers"}
+    return {"used": used, "limit": limit, "left": limit - used, "plan": sub.get("tier"),
+            "resets_at": iso(dt.datetime.fromtimestamp(reset, dt.timezone.utc)) if isinstance(reset, int) else None}
+
+
+def credit_pace(hist, today):
+    """Credits used per day, measured from the daily readings in history (up to the last 7 full days)."""
+    days = sorted(d for d, v in hist.items() if isinstance(v, dict) and isinstance((v.get("_elevenlabs") or {}).get("first"), int)
+                  and d <= today)
+    steps = []
+    for a, b in zip(days, days[1:]):
+        gap = (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
+        diff = hist[b]["_elevenlabs"]["first"] - hist[a]["_elevenlabs"]["first"]
+        if gap >= 1 and diff >= 0:                 # a negative step is the monthly reset: skip it
+            steps.append(diff / gap)
+    steps = steps[-7:]
+    return (round(sum(steps) / len(steps)) if steps else None), len(steps)
+
+
+def elevenlabs(live=None):
     b = load_yaml(os.path.join(ROOT, "budgets", "elevenlabs.yml"))
+    live = live or {}
     used_today, last = {}, None
     log = os.path.join(ROOT, "budgets", "elevenlabs-usage.jsonl")
     if os.path.exists(log):
@@ -329,10 +376,46 @@ def elevenlabs():
                 used_today[r.get("project", "?")] = used_today.get(r.get("project", "?"), 0) + int(r.get("chars", 0))
             if r.get("left") is not None:
                 last = r
-    return {"plan": b.get("plan"), "monthly": b.get("monthly_characters"), "reset_day": b.get("reset_day"),
-            "allowance_per_day": b.get("projects", {}), "used_today": used_today,
-            "left": last.get("left") if last else None, "left_at": last.get("at") if last else None,
-            "warn_below_month": b.get("warn_below_month")}
+    lines = {k: v for k, v in (b.get("projects") or {}).items() if isinstance(v, (int, float))}
+    out = {"plan": b.get("plan"), "monthly": b.get("monthly_characters"), "reset_day": b.get("reset_day"),
+           "allowance_per_day": b.get("projects", {}), "budget_per_day": sum(lines.values()),
+           "used_today": used_today,
+           "left": last.get("left") if last else None, "left_at": last.get("at") if last else None,
+           "warn_below_month": b.get("warn_below_month"), "until_reset": b.get("until_reset") or {}}
+    if live.get("left") is not None:
+        out.update({"left": live["left"], "left_at": iso(NOW), "used": live["used"], "monthly": live["limit"],
+                    "resets_at": live.get("resets_at")})
+    elif live.get("error"):
+        out["live_error"] = live["error"]
+    policy = out["until_reset"]
+    hist = load_json(os.path.join(ROOT, "status", "history.json"))
+    try:
+        from zoneinfo import ZoneInfo
+        today = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:
+        today = NOW.date().isoformat()
+    measured, n = credit_pace(hist, today)
+    first_today = ((hist.get(today) or {}).get("_elevenlabs") or {}).get("first")
+    if isinstance(first_today, int) and isinstance(out.get("used"), int):
+        out["used_today_total"] = max(0, out["used"] - first_today)      # since the first reading of the day
+    out["pace_per_day"] = measured if measured is not None else policy.get("recent_pace_per_day")
+    out["pace_days_measured"] = n
+    reset = parse_time(out.get("resets_at"))
+    if out.get("left") is not None and reset and reset > NOW:
+        days_left = (reset - NOW).total_seconds() / 86400
+        out["days_to_reset"] = round(days_left, 1)
+        out["fits_per_day"] = int(out["left"] / days_left)                # a pace that needs no top-up
+        price = policy.get("topup_usd_per_10k")
+        for name, pace in (("at_budget", out["budget_per_day"]), ("at_pace", out["pace_per_day"])):
+            if not pace:
+                continue
+            empty = NOW + dt.timedelta(days=out["left"] / pace)
+            short = max(0, int(pace * days_left - out["left"]))
+            row = {"per_day": pace, "runs_out": iso(empty) if empty < reset else None, "short": short}
+            if price is not None:
+                row["topup_usd"] = round(short / 10000 * price, 2)
+            out[name] = row
+    return out
 
 
 def buffer_quota():
@@ -482,6 +565,17 @@ def warnings(projects, wf, budget):
     left = budget.get("left")
     if left is not None and budget.get("warn_below_month") and left < budget["warn_below_month"]:
         out.append({"level": "error", "project": "hub", "text": f"ElevenLabs: only {left} characters left this month"})
+    if budget.get("live_error"):
+        out.append({"level": "warn", "project": "hub", "text": f"ElevenLabs credits could not be read: {budget['live_error']}"})
+    fc = budget.get("at_pace") or budget.get("at_budget") or {}
+    empty = parse_time(fc.get("runs_out"))
+    if empty:                                       # the credits end before the month starts again
+        days = (empty - NOW).total_seconds() / 86400
+        near = days <= float((budget.get("until_reset") or {}).get("warn_days_before_empty") or 2)
+        cost = f", about ${fc['topup_usd']:.2f}" if fc.get("topup_usd") is not None else ""
+        out.append({"level": "error" if near else "warn", "project": "hub",
+                    "text": f"ElevenLabs: at {fc['per_day']:,} a day the credits run out in {days:.1f} days, before the reset. "
+                            f"To reach the reset add about {fc['short']:,} credits{cost}"})
     for proj, used in budget.get("used_today", {}).items():
         allow = (budget.get("allowance_per_day") or {}).get(proj)
         if allow and used > allow:
@@ -517,10 +611,11 @@ def main():
                 views = [m["views"] for m in media if m.get("views") is not None]
                 if views:
                     a["recent_views"], a["recent_videos"] = sum(views), len(views)
-    history_days = update_history(projects) if online else 0
+    live = elevenlabs_live() if online else {}
+    history_days = update_history(projects, live) if online else 0
     wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]})
     wf = workflow_runs(wf_names) if online else {}
-    budget = elevenlabs()
+    budget = elevenlabs(live)
     data = {
         "generated": iso(NOW), "timezone": (reg.get("hub") or {}).get("timezone", "America/Los_Angeles"),
         "history_days": history_days,
