@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Post Build-It reels straight to Instagram through Meta's API (no Buffer).
 
-The token is the GitHub Actions secret IG_SYSTEM_TOKEN (a never-expiring system-user token of the Meta app
-"Falak Poster", portfolio Ultra Baaz). It is read from the environment only and never printed.
+The token comes from the GitHub Actions secret IG_ACCOUNTS (a never-expiring system-user token of the Meta app
+"Falak Poster", portfolio Ultra Baaz), read by scripts/ig_secret.py. It is never printed.
 
 Each run posts at most ONE reel per account, and only if that account's last direct post is at least
 ig.gap_minutes old (config.yml). Targets go oldest first; a target is due once its time (the post file's at:,
@@ -23,13 +23,15 @@ import requests
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import post as P  # noqa: E402  (caption_for, media_url, load_yaml, load_state, save_state, fixed_time)
+import ig_secret  # noqa: E402
 
 ROOT = P.ROOT
 CFG = P.load_yaml(os.path.join(ROOT, "config.yml"))
 IG = CFG.get("ig") or {}
 VER = IG.get("version", "v24.0")
 GRAPH = f"https://graph.facebook.com/{VER}"
-TOKEN = os.environ.get("IG_SYSTEM_TOKEN", "").strip()
+CREDS = ig_secret.load()
+TOKEN = CREDS.token_for()
 ACC_FILE = os.path.join(ROOT, "state", "ig-accounts.json")
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -38,12 +40,12 @@ def log(msg):
     print(msg, flush=True)
 
 
-def api(method, path, **params):
+def api(method, path, _token=None, **params):
     url = path if path.startswith("http") else f"{GRAPH}/{path.lstrip('/')}"
     for attempt in range(3):
         r = requests.request(method, url, params=params if method == "GET" else None,
                              data=params if method != "GET" else None, timeout=60,
-                             headers={"Authorization": f"Bearer {TOKEN}"})
+                             headers={"Authorization": f"Bearer {_token or TOKEN}"})
         if r.status_code < 500:
             break
         time.sleep(5 * (attempt + 1))
@@ -53,28 +55,14 @@ def api(method, path, **params):
         j = {"error": {"message": r.text[:300]}}
     if "error" in j:
         e = j["error"]
-        raise RuntimeError(f"{e.get('code')}/{e.get('error_subcode')} {e.get('message')}")
+        raise RuntimeError(CREDS.mask(f"{e.get('code')}/{e.get('error_subcode')} {e.get('message')}"))
     return j
 
 
-def accounts():
-    """username -> ig user id, cached in state/ig-accounts.json."""
-    cache = json.load(open(ACC_FILE)) if os.path.exists(ACC_FILE) else {}
+def accounts(refresh=False):
+    """username -> ig user id, by every route the token allows (scripts/ig_secret.py); cached in state/ig-accounts.json."""
     want = set((IG.get("accounts") or {}).values())
-    if want <= set(cache):
-        return cache
-    biz = IG["business_id"]
-    for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
-        try:
-            j = api("GET", f"{biz}/{edge}", fields="id,username", limit=100)
-        except RuntimeError as e:
-            log(f"{edge}: {e}")
-            continue
-        for a in j.get("data", []):
-            cache[a["username"]] = a["id"]
-    os.makedirs(os.path.dirname(ACC_FILE), exist_ok=True)
-    json.dump(cache, open(ACC_FILE, "w"), indent=1, sort_keys=True)
-    return cache
+    return ig_secret.resolve_ids(CREDS, want, business_id=IG.get("business_id"), refresh=refresh, log=log)
 
 
 def due_of(ep, lang):
@@ -119,13 +107,13 @@ def pending(lang):
     return sorted(out, key=lambda x: (x[0], x[1]))
 
 
-def publish(ig_id, video_url, caption, cover_ms):
-    c = api("POST", f"{ig_id}/media", media_type="REELS", video_url=video_url, caption=caption,
+def publish(ig_id, video_url, caption, cover_ms, tok=None):
+    c = api("POST", f"{ig_id}/media", _token=tok, media_type="REELS", video_url=video_url, caption=caption,
             share_to_feed="true", thumb_offset=str(int(cover_ms or 0)))
     cid = c["id"]
     for _ in range(40):                    # up to ~10 min
         time.sleep(15)
-        s = api("GET", cid, fields="status_code,status")
+        s = api("GET", cid, _token=tok, fields="status_code,status")
         code = s.get("status_code")
         if code == "FINISHED":
             break
@@ -133,21 +121,28 @@ def publish(ig_id, video_url, caption, cover_ms):
             raise RuntimeError(f"container {code}: {s.get('status')}")
     else:
         raise RuntimeError("container not ready after 10 min")
-    m = api("POST", f"{ig_id}/media_publish", creation_id=cid)
+    m = api("POST", f"{ig_id}/media_publish", _token=tok, creation_id=cid)
     mid = m["id"]
-    link = api("GET", mid, fields="permalink").get("permalink")
+    link = api("GET", mid, _token=tok, fields="permalink").get("permalink")
     return mid, link
 
 
 def main():
     if not TOKEN:
-        sys.exit("IG_SYSTEM_TOKEN is not set")
-    accs = accounts()
+        sys.exit("IG_ACCOUNTS holds no token (shape: %s)" % json.dumps(ig_secret.describe(CREDS)))
+    check = len(sys.argv) > 1 and sys.argv[1] == "check"
+    accs = accounts(refresh=check)
     names = IG.get("accounts") or {}
-    if len(sys.argv) > 1 and sys.argv[1] == "check":
+    if check:
+        log("IG_ACCOUNTS shape: " + json.dumps(ig_secret.describe(CREDS)))
+        try:
+            me = api("GET", "me", fields="id,name")
+            log(f"token belongs to: {me.get('name')} ({me.get('id')})")
+        except RuntimeError as e:
+            log(f"token check: {e}")
         for u, i in sorted(accs.items()):
             try:
-                q = api("GET", f"{i}/content_publishing_limit", fields="quota_usage,config")
+                q = api("GET", f"{i}/content_publishing_limit", _token=CREDS.token_for(u), fields="quota_usage,config")
                 q = (q.get("data") or [{}])[0]
             except RuntimeError as e:
                 q = {"error": str(e)}
@@ -177,7 +172,7 @@ def main():
         url = P.media_url(CFG, ep["video"][lang])
         st = P.load_state(slug)
         try:
-            mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0))
+            mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0), CREDS.token_for(user))
         except RuntimeError as e:
             log(f"{slug} {tgt}: FAILED {e}")
             st["targets"].setdefault(tgt, {}).update({"via": "ig-direct", "lastError": str(e)[:300],

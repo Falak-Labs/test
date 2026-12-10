@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
 """Posts the scary-stories Reels straight to Instagram through Meta's Graph API (no Buffer).
 Reads scary/queue/*.json entries that carry "ig_direct": true, publishes each at its "at" time, and records the result
-in scary/ig_state/<slug>.json (media id and link only). The token is the Actions secret IG_SYSTEM_TOKEN: it is read from
-the environment and never printed or written anywhere. TikTok stays on Buffer (yallah/post_due.py)."""
+in scary/ig_state/<slug>.json (media id and link only). The token comes from the Actions secret IG_ACCOUNTS (read by scripts/ig_secret.py)
+and is never printed or written anywhere. TikTok stays on Buffer (yallah/post_due.py)."""
 import datetime as dt, glob, json, os, sys, time
 import requests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
-TOKEN = os.environ.get("IG_SYSTEM_TOKEN", "")
+sys.path.insert(0, os.path.join(os.path.dirname(HERE), "scripts"))
+import ig_secret  # noqa: E402
+CREDS = ig_secret.load()
+TOKEN = CREDS.token_for()
 G = "https://graph.facebook.com/v22.0"
 PORTFOLIO = "4319185338171002"
 HANDLES = {"en": "thedarktoldme", "ar": "thedarktoldmear"}
@@ -29,51 +32,14 @@ def api(method, path, **kw):
         j = {"error": {"message": r.text[:200]}}
     if r.status_code >= 400 or "error" in j:
         e = j.get("error", {})
-        raise RuntimeError(f"{path.split('?')[0]} -> HTTP {r.status_code}: {e.get('message', '')[:300]} (code {e.get('code')}, sub {e.get('error_subcode')})")
+        raise RuntimeError(CREDS.mask(f"{path.split('?')[0]} -> HTTP {r.status_code}: {e.get('message', '')[:300]} (code {e.get('code')}, sub {e.get('error_subcode')})"))
     return j
 
 
-def secret_ids():
-    """Handle -> Instagram user id from the Actions secret IG_ACCOUNTS (JSON object, or lines like `handle: 1784...`).
-    The secret is never printed; only the handles that were found are named."""
-    import re
-    raw = os.environ.get("IG_ACCOUNTS", "").strip()
-    out = {}
-    if not raw:
-        return out
-    try:
-        j = json.loads(raw)
-        items = j.items() if isinstance(j, dict) else [(a.get("username") or a.get("handle") or a.get("name"), a.get("id") or a.get("ig_user_id")) for a in j if isinstance(a, dict)]
-        for k, v in items:
-            if isinstance(v, dict):
-                v = v.get("id") or v.get("ig_user_id")
-            if k and v:
-                out[str(k).lower().lstrip("@")] = str(v)
-    except ValueError:
-        for h, i in re.findall(r"@?([A-Za-z0-9._]+)\s*[:=,\s]\s*(\d{10,})", raw):
-            out[h.lower()] = i
-    return out
-
-
 def account_ids():
-    ids = secret_ids()
-    if all(h in ids for h in HANDLES.values()):
-        return ids
-    for edge in ("owned_instagram_accounts", "client_instagram_accounts"):
-        try:
-            url = f"{PORTFOLIO}/{edge}"
-            params = {"fields": "id,username", "limit": 100}
-            while url:
-                j = api("GET", url, params=params)
-                for a in j.get("data", []):
-                    ids[(a.get("username") or "").lower()] = a["id"]
-                nxt = j.get("paging", {}).get("next")
-                url, params = (None, None)
-                if nxt:
-                    break  # 100 per page is plenty for six accounts
-        except RuntimeError as e:
-            log(f"could not list {edge}: {e}")
-    return ids
+    """Handle -> Instagram user id, by every route the token allows (scripts/ig_secret.py): ids already known,
+    the token's Pages, the portfolio lists, then discovery by username. The secret is never printed."""
+    return ig_secret.resolve_ids(CREDS, HANDLES.values(), business_id=PORTFOLIO, log=log)
 
 
 def caption(d):
@@ -146,8 +112,9 @@ def next_wait():
 
 
 def main():
+    global TOKEN
     if not TOKEN:
-        sys.exit("IG_SYSTEM_TOKEN is not set")
+        sys.exit("IG_ACCOUNTS holds no token (shape: %s)" % json.dumps(ig_secret.describe(CREDS)))
     now = dt.datetime.now(dt.timezone.utc)
     todo = sorted(due_items(now), key=lambda x: x[0])
     if not todo:
@@ -160,10 +127,11 @@ def main():
     for at, ep, lang, d, st in todo:
         slug = ep["slug"]
         s = st.setdefault(lang, {})
+        TOKEN = CREDS.token_for(HANDLES[lang])     # the account's own token, if IG_ACCOUNTS holds one per account
         try:
             uid = ids.get(HANDLES[lang])
             if not uid:
-                raise RuntimeError(f"no Instagram account @{HANDLES[lang]} in the portfolio listing")
+                raise RuntimeError(f"no Instagram user id found for @{HANDLES[lang]} (pages, portfolio and discovery all tried)")
             if not s.get("container"):
                 body = {"media_type": "REELS", "video_url": video_url(d["video"]), "caption": caption(d), "share_to_feed": "true"}
                 if d.get("cover_url"):
