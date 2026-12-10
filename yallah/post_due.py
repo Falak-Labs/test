@@ -143,20 +143,24 @@ GRAPH = "https://graph.facebook.com/v23.0"
 
 def ig_post(lang, ep, d, text, at, st, tgt):
     """Instagram reel straight through Meta's API (owner's rule from 9 Dec 2026). The system-user token only exists as the
-    Actions secret IG_SYSTEM_TOKEN: it is sent in a header and never printed, logged or saved. Publishes at the planned
+    Actions secret IG_ACCOUNTS (read by scripts/ig_secret.py): it is sent in a header and never printed, logged or saved. Publishes at the planned
     time (the API has no schedule), so nothing happens before `at`. A container that is not FINISHED yet is kept in the
     post's state and finished by the next run."""
     import time
     import requests
-    tok = os.environ.get("IG_SYSTEM_TOKEN", "").strip()
-    uid = CFG["accounts"][lang].get("ig_user_id")
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    import ig_secret
+    creds = ig_secret.load()
+    handle = (CFG["accounts"][lang].get("channels", {}).get("instagram") or [""])[0]
+    tok = creds.token_for(handle)
+    uid = CFG["accounts"][lang].get("ig_user_id") or creds.ids.get(handle)
     if not tok or not uid:
-        return log(f"{ep['slug']} {tgt}: no IG_SYSTEM_TOKEN / ig_user_id here: waits")
+        return log(f"{ep['slug']} {tgt}: no Instagram token in IG_ACCOUNTS / no ig_user_id for @{handle}: waits")
     if NOW < at:
         return None
     hdr = {"Authorization": "Bearer " + tok}
     done = st["targets"].get(tgt, {})
-    clean = lambda m: str(m).replace(tok, "***")[:300]
+    clean = lambda m: creds.mask(m)[:300]
 
     def call(method, path, **kw):
         r = requests.request(method, GRAPH + path, headers=hdr, timeout=60, **kw)

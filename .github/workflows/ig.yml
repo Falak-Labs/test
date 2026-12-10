@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       cmd:
-        description: "post (default) or check"
+        description: "post (default), check (accounts + quota, posts nothing) or inspect (shape of IG_ACCOUNTS only)"
         required: false
         default: post
 concurrency:
@@ -19,19 +19,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - uses: actions/checkout@v4      # the triggering ref: main for the schedule, any branch for a manual check
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install --quiet requests pyyaml
-      - name: Instagram
+      - name: Shape of IG_ACCOUNTS (length, JSON keys, counts; never the value)
+        continue-on-error: true
         env:
-          IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+        run: python scripts/ig_secret.py
+      - name: Instagram
+        if: github.event.inputs.cmd != 'inspect'
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
         run: |
           if [ "${{ github.event.inputs.cmd }}" = "check" ]; then python scripts/ig.py check; else python scripts/ig.py; fi
       - name: Save state
-        if: always()
+        if: always() && github.event.inputs.cmd != 'inspect'
         run: |
           bash scripts/save_state.sh "state: instagram $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"

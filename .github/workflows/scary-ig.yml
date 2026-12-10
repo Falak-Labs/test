@@ -1,7 +1,7 @@
 name: Scary Instagram
 # Posts The Dark Told Me Reels straight to Instagram through Meta's Graph API (rule of Dec 9 2026; TikTok stays on Buffer).
 # Queue entries with "ig_direct": true in scary/queue/ are posted at their "at" time by scary/ig_post.py.
-# Token: Actions secret IG_SYSTEM_TOKEN (a never-expiring system-user token). It is only read here, never printed.
+# Token: Actions secret IG_ACCOUNTS (read by scripts/ig_secret.py). It is only read here, never printed.
 on:
   workflow_dispatch:
   push:
@@ -9,6 +9,7 @@ on:
     paths:
       - "scary/queue/**"
       - "scary/ig_post.py"
+      - "scripts/ig_secret.py"
       - ".github/workflows/scary-ig.yml"
   schedule:
     - cron: "7 * * * *"
@@ -23,7 +24,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
-      IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}
       IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
     steps:
       - uses: actions/checkout@v4

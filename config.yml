@@ -33,7 +33,7 @@ raw_base: https://raw.githubusercontent.com/Falak-Labs/test/main
 test_only: false        # true = only the targets listed under "now:" are posted
 
 ig:                     # Dec 9 2026 (owner): Instagram is posted straight through Meta's API (scripts/ig.py,
-  direct: true          # workflow ig.yml), not Buffer. Buffer keeps TikTok only. Token: secret IG_SYSTEM_TOKEN.
+  direct: true          # workflow ig.yml), not Buffer. Buffer keeps TikTok only. Token: secret IG_ACCOUNTS.
   business_id: "4319185338171002"     # Ultra Baaz portfolio (app Falak Poster, system user falak-poster)
   version: v24.0
   accounts: {en: congratsengineer, ar: kef.tenbeni}
