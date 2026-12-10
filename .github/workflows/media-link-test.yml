@@ -1,0 +1,48 @@
+name: Media link test
+# Posts nothing. Checks how a finished video can reach Instagram once videos no longer live in git:
+# a direct upload from the runner (no public link), or a temporary public link written in hub/storage/test-url.txt.
+# The test creates an Instagram container and never publishes it (hub/storage/ig_upload_test.py).
+on:
+  push:
+    branches: ["hub/**"]
+    paths:
+      - "hub/storage/ig_upload_test.py"
+      - "hub/storage/test-url.txt"
+      - ".github/workflows/media-link-test.yml"
+permissions:
+  contents: read
+concurrency:
+  group: media-link-test
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      HANDLE: congratsengineer
+      VIDEO: media/ep131-velcro-en.mp4
+    steps:
+      - uses: actions/checkout@v4      # only the few files the test reads (the full repo is ~6 GB)
+        with:
+          sparse-checkout: |
+            scripts
+            hub/storage
+            state/ig-accounts.json
+            yallah/config.json
+            media/ep131-velcro-en.mp4
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Direct upload from the runner (no public link, never published)
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          IG_BUSINESS_ID: "4319185338171002"
+        run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO"
+      - name: Temporary public link, if one is written in hub/storage/test-url.txt (never published)
+        if: always() && hashFiles('hub/storage/test-url.txt') != ''
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          IG_BUSINESS_ID: "4319185338171002"
+        run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO" --url "$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')"
