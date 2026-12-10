@@ -1,0 +1,40 @@
+episode: 184
+date: 2026-12-12
+video:
+  en: media/ep184-photofinish-en.mp4
+  ar: media/ep184-photofinish-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-12T14:00:00Z"    # 06:00 PT Sat Dec 12, after 183 (18:30 PT Fri Dec 11; 183's line 10 promises this one)
+  title: "How Does a Camera Pick the Winner of a Close Race? 🏁"
+  text: |
+    A photo finish picture is not taken at one moment. 🏁
+    Runners cross the line at different moments, so how does a camera pick the winner? It watches only the finish line, in slices as thin as one dot. One slice shows the line at a single moment, so the camera lays the slices side by side, and now sideways means time, and anything standing still becomes a streak. Runners are fast, so it takes thousands of slices every second, and the starting device starts the clock by itself so every slice gets a time stamp. The first torso over the line wins, not the head, arms or legs. A camera at a big final in 2024 took up to forty thousand slices a second, and first and second were five thousandths of a second apart.
+    Tag the friend who always grabs the last cookie 👇
+  next: "a phone tower in space 📡"
+  seo: "How does a camera pick the winner of a close race? A photo finish picture is not taken at one moment. Runners cross the line at different moments. So how does a camera pick the winner? So the camera watches only the finish line, using slices as thin as one dot. But one slice is not a picture. It shows only the line at one moment. So the camera lays the slices side by side. Now sideways means time, and anything standing still becomes a streak. But runners move fast, and a few slices a second would miss them. So the camera takes thousands of slices every second. But a picture of time needs a clock. So the starting device starts the clock by itself, and every slice gets a time stamp. The first torso over the line wins, not the head, arms or legs. A camera at a big final in twenty twenty-four took up to forty thousand slices a second. First and second were five thousandths of a second apart. It can even tell who got to the last cookie first: the dog won, by a nose. Congrats, you just built a photo finish camera."
+  tags:
+    tiktok: "#photofinish #sports #howitworks #learnontiktok"
+    instagram: "#photofinish #sports #howitworks #science"
+    youtube: "#photofinish #sports #howitworks"
+ar:
+  at:
+    default: "2026-12-12T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Sat Dec 12, 9 h after 183's (15:00 PT Fri Dec 11) (on hold, see above)
+    tiktok: "2026-12-12T08:30:00Z"     # 00:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف تعرف الكاميرا مين فاز في سباق قريب؟ 🏁"
+  text: |
+    كاميرا خط النهاية ما تصوّر لحظة وحدة. 🏁
+    العدّائين يقطعون الخط في لحظات مختلفة، فكيف تعرف الكاميرا مين الفايز؟ تراقب خط النهاية بس، بشرايح رفيعة بعرض نقطة. بس الشريحة الوحدة تبيّن الخط في لحظة وحدة، فترصّ الشرايح جنب بعض، وكذا الجنب يعني الوقت، واللي واقف يصير خط. والعدّائين سريعين، فتصوّر آلاف الشرايح في الثانية، وجهاز البداية يشغّل الساعة لحاله، وكل شريحة تاخذ ختم وقتها. وأول جذع يمرّ الخط يفوز، مو الراس ولا الإيدين. في نهائي كبير سنة ألفين وأربعة وعشرين، صوّرت كاميرا أربعين ألف شريحة في الثانية، وفرق الأول عن الثاني خمسة من ألف من الثانية.
+    منشن اللي يوصل لآخر بسكوتة قبل الكل 👇
+  next: "برج جوال في الفضاء 📡"
+  seo: "كيف تعرف الكاميرا الفائز في سباق قريب؟ كاميرا خط النهاية لا تصوّر لحظة واحدة. العدّاؤون يقطعون الخط في لحظات مختلفة. فكيف تعرف الكاميرا من الفائز؟ فالكاميرا تراقب خط النهاية فقط، بشرائح رفيعة بعرض نقطة. لكن الشريحة الواحدة ليست صورة، لأنها تُظهر الخط في لحظة واحدة. فتصفّ الكاميرا الشرائح جنبًا إلى جنب. وهكذا يصبح الجانب يعني الوقت، وما هو ساكن يصير خطًا. لكن العدّائين سريعون، وبضع شرائح في الثانية لا تكفي. فتصوّر الكاميرا آلاف الشرائح في الثانية. لكن صورة الوقت تحتاج إلى ساعة. فجهاز البداية يشغّل الساعة تلقائيًا، وكل شريحة تأخذ ختم وقتها. وأول جذع يعبر الخط يفوز، لا الرأس ولا الذراعان. في نهائي كبير عام ألفين وأربعة وعشرين، صوّرت كاميرا حتى أربعين ألف شريحة في الثانية. وكان الفرق بين الأول والثاني خمسة أجزاء من ألف من الثانية. وتستطيع الكاميرا أن تعرف حتى من وصل إلى آخر قطعة بسكويت أولًا: فاز الكلب بفارق أنف. مبروك، لقد بنيت كاميرا خط النهاية."
+  tags:
+    tiktok: "#كاميرا_خط_النهاية #رياضة #علوم #معلومات"
+    instagram: "#كاميرا_خط_النهاية #رياضة #علوم #معلومات"
+    youtube: "#كاميرا_خط_النهاية #رياضة #علوم"

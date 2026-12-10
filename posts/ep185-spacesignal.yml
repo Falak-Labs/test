@@ -1,0 +1,40 @@
+episode: 185
+date: 2026-12-12
+video:
+  en: media/ep185-spacesignal-en.mp4
+  ar: media/ep185-spacesignal-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-12T16:30:00Z"    # 08:30 PT Sat Dec 12, after 184 (06:00 PT; 184's line 10 promises this one)
+  title: "How Can a Normal Phone Get a Signal From a Satellite? 📡"
+  text: |
+    Some normal phones can text a satellite in the sky. 📡
+    A phone is a weak little radio, so how does a satellite hear it? The satellite, hundreds of kilometers up, unfolds a giant antenna, a big ear in the sky. But it flies more than seven kilometers every second, so, like an ambulance siren, its signal gets squeezed and stretched, and the network predicts the change and undoes it before the phone hears it. The answer also comes back late because the trip is so long, so the network fixes the timing too, and the phone thinks it talks to a tower. The satellite is overhead for only a few minutes, so the call moves to the next one, and the signal stays aimed at one patch of ground. One company says its antenna spans nearly 2,400 square feet, and the satellite serving you changes every five to ten minutes.
+    Tag the friend who holds their phone up to the sky 👇
+  next: "an engine valve ⚙️"
+  seo: "How can a normal phone get a signal from a satellite? Some normal phones can text a satellite in the sky. A phone is a weak little radio. So how does a satellite hear it? So the satellite, hundreds of kilometers up, unfolds a giant antenna, a big ear in the sky. But the satellite flies more than seven kilometers every second. Like an ambulance siren, its signal gets squeezed and stretched. So the network predicts the change and undoes it before the phone hears it. But the answer also comes back late, because the trip is so long. So the network fixes the timing too, and the phone thinks it talks to a tower. But the satellite is overhead for only a few minutes. So the call moves to the next satellite, and the signal stays aimed at one patch of ground. One company says its antenna spans nearly twenty-four hundred square feet. The satellite serving you changes every five to ten minutes. And yes, you will still hold your phone up to the sky. Congrats, you just built a phone tower in space."
+  tags:
+    tiktok: "#satellite #phone #howitworks #learnontiktok"
+    instagram: "#satellite #phone #howitworks #science"
+    youtube: "#satellite #phone #howitworks"
+ar:
+  at:
+    default: "2026-12-12T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Sat Dec 12, 3 h after 184's (00:00 PT Sat Dec 12) (on hold, see above)
+    tiktok: "2026-12-12T11:30:00Z"     # 03:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف يحصّل جوال عادي إشارة من قمر صناعي؟ 📡"
+  text: |
+    بعض الجوالات العادية تقدر ترسل رسالة لقمر صناعي في السما. 📡
+    الجوال راديو صغير وضعيف، فكيف يسمعه القمر؟ القمر اللي فوق بمئات الكيلومترات يفتح هوائي ضخم، مثل أذن كبيرة في السما. بس يطير أكثر من سبعة كيلومترات في الثانية، فإشارته تنضغط وتتمدد مثل صفّارة الإسعاف، والشبكة تحسب التغيير قبل وتلغيه قبل لا يسمعه الجوال. والرد يوصل متأخر لأن المسافة طويلة، فالشبكة تضبط التوقيت، والجوال يحس إنه يكلّم برج عادي. والقمر يمرّ فوقك دقايق قليلة، فالمكالمة تنتقل للقمر الجاي، والإشارة تبقى موجّهة لنفس البقعة. شركة تقول إن هوائيها حوالي مئتين وعشرين متر مربع، والقمر اللي يخدمك يتغيّر كل خمس لعشر دقايق.
+    منشن اللي يرفع جواله للسما 👇
+  next: "صمام المحرّك ⚙️"
+  seo: "كيف يحصّل جوال عادي على إشارة من قمر صناعي؟ بعض الجوالات العادية تستطيع إرسال رسالة إلى قمر صناعي في السماء. لكن الجوال راديو صغير وضعيف. فكيف يسمعه القمر؟ فالقمر، على بعد مئات الكيلومترات، يفتح هوائيًا ضخمًا، مثل أذن كبيرة في السماء. لكن القمر يطير بأكثر من سبعة كيلومترات في الثانية. وكصفارة الإسعاف، تنضغط إشارته وتتمدد. فتحسب الشبكة التغيير مسبقًا وتلغيه قبل أن يسمعه الجوال. لكن الرد يصل متأخرًا أيضًا، لأن المسافة طويلة. فتضبط الشبكة التوقيت كذلك، ويظن الجوال أنه يكلّم برجًا عاديًا. لكن القمر يمرّ فوقك دقائق قليلة فقط. فتنتقل المكالمة إلى القمر التالي، وتبقى الإشارة موجّهة إلى البقعة نفسها. تقول شركة إن هوائيها يمتد على نحو مئتين وعشرين مترًا مربعًا. والقمر الذي يخدمك يتغيّر كل خمس إلى عشر دقائق. وستظل ترفع جوالك إلى السماء بالتأكيد. مبروك، لقد بنيت برج جوال في الفضاء."
+  tags:
+    tiktok: "#قمر_صناعي #جوال #علوم #معلومات"
+    instagram: "#قمر_صناعي #جوال #علوم #معلومات"
+    youtube: "#قمر_صناعي #جوال #علوم"

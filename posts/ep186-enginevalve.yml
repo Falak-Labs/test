@@ -1,0 +1,40 @@
+episode: 186
+date: 2026-12-12
+video:
+  en: media/ep186-enginevalve-en.mp4
+  ar: media/ep186-enginevalve-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+# English Instagram + TikTok: Buffer's English allowance was 2 on Dec 1 (resets about Dec 10), so this file was pushed
+# with [skip ci] and no posting run. When English requests are back, move the at: below to a free future slot first.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-12T19:00:00Z"    # 11:00 PT Sat Dec 12, after 185 (08:30 PT; 185's line 10 promises this one)
+  title: "How Does an Engine Breathe? ⚙️"
+  text: |
+    An engine breathes through two little plugs that open on cue. ⚙️
+    It must open, shut, then open again, so how does an engine breathe? The burning chamber gets two plugs in its roof, called valves, and each one fits its seat so it seals tight. A spinning shaft has egg-shaped bumps, called cams, and as a bump rolls around, it presses a plug open. But a bump can only push, so a coiled spring pushes the plug shut the moment the bump rolls away. The engine takes one breath for every two turns of its main shaft, the crank, so a belt, a chain or gears turn the cam shaft at half that speed and keep it in step. In one full breath, the crank turns twice and the cam shaft turns once.
+    Tag the friend who holds their breath for photos 👇
+  next: "a shop security gate 🚪"
+  seo: "How does an engine breathe? An engine breathes through two little plugs that open on cue. It must open, shut, then open again. So how does an engine breathe? So the burning chamber gets two plugs in its roof, called valves. Each one fits its seat, so it seals tight. But who lifts a plug at exactly the right moment? So a spinning shaft has egg-shaped bumps, called cams. As a bump rolls around, it presses a plug open. But a bump can only push. Who closes the plug again? So a coiled spring pushes the plug shut, the moment the bump rolls away. But the engine takes one breath for every two turns of its main shaft, the crank. So a belt, a chain or gears turn the cam shaft at half that speed, and keep it in step. In one full breath, the crank turns twice. The cam shaft turns once, at half the speed. An engine valve is the held breath before a family photo. Congrats, you just built an engine valve."
+  tags:
+    tiktok: "#enginevalve #engine #howitworks #learnontiktok"
+    instagram: "#enginevalve #engine #howitworks #science"
+    youtube: "#enginevalve #engine #howitworks"
+ar:
+  at:
+    default: "2026-12-12T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Sat Dec 12, 3 h after 185's (03:00 PT Sat Dec 12) (on hold, see above)
+    tiktok: "2026-12-12T14:30:00Z"     # 06:30 PT: 30 min after the Instagram slot (on hold, see above)
+  title: "كيف يتنفّس المحرّك؟ ⚙️"
+  text: |
+    المحرّك يتنفّس من سدادتين تفتح وتسكر. ⚙️
+    لازم تفتح وتسكر وتفتح، فكيف يتنفّس المحرّك؟ نحط في سقف غرفة الاحتراق سدادتين اسمهم صمامات، وكل وحدة تنطبق على مكانها عشان تسكر. وعمود يلف فيه بروزات مثل البيضة اسمها كامات، والبروز يضغط السدادة ويفتحها. بس البروز يدفع بس، فزنبرك ملفوف يرجّع السدادة مكانها أول ما يمرّ البروز. والمحرّك يتنفّس مرة كل لفتين من عموده الرئيسي، فسير أو سلسلة تلف عمود الكامات بنص السرعة عشان يضبط التوقيت. في نَفَس كامل، العمود الرئيسي يلف لفتين، وعمود الكامات يلف لفة وحدة بس.
+    منشن اللي يحبس نفسه قبل الصورة 👇
+  next: "بوابة الإنذار في المحلات 🚪"
+  seo: "كيف يتنفّس المحرّك؟ المحرّك يتنفّس من سدادتين تفتحان وتغلقان. ولا بد أن تفتح وتغلق ثم تفتح. فكيف يتنفّس المحرّك؟ فنضع في سقف غرفة الاحتراق سدادتين اسمهما صمامات. وكل واحدة تنطبق على مكانها لتغلق بإحكام. لكن من يرفع السدادة في اللحظة الصحيحة؟ فعمود يدور فيه بروزات بيضاوية اسمها الكامات. والبروز يضغط السدادة ويفتحها. لكن البروز يدفع فقط. فمن يغلقها مرة ثانية؟ فزنبرك ملفوف يعيد السدادة إلى مكانها حين يمرّ البروز. لكن المحرّك يتنفّس مرة واحدة كل دورتين من عموده الرئيسي. فسير أو سلسلة تدير عمود الكامات بنصف السرعة، لتضبط التوقيت. في نفس كامل، يدور العمود الرئيسي دورتين، ويدور عمود الكامات دورة واحدة فقط. وصمام المحرّك مثل حبس النفس قبل صورة العائلة. مبروك، لقد بنيت صمام محرّك."
+  tags:
+    tiktok: "#صمام_المحرك #محرك #علوم #معلومات"
+    instagram: "#صمام_المحرك #محرك #علوم #معلومات"
+    youtube: "#صمام_المحرك #محرك #علوم"
