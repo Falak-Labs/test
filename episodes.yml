@@ -186,3 +186,6 @@ episodes:
   - {slug: ep181-chessclock, kit: chessclock, look: 2}
   - {slug: ep182-steadycamera, kit: steadycamera, look: 2}
   - {slug: ep183-railgauge, kit: railgauge, look: 2}
+  - {slug: ep184-photofinish, kit: photofinish, look: 2}
+  - {slug: ep185-spacesignal, kit: spacesignal, look: 2}
+  - {slug: ep186-enginevalve, kit: enginevalve, look: 2}
