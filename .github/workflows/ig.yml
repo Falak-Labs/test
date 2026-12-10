@@ -51,6 +51,9 @@ jobs:
     if: always() && github.event.inputs.cmd != 'check' && github.event.inputs.cmd != 'inspect'
     runs-on: ubuntu-latest
     timeout-minutes: 150
+    permissions:
+      contents: read        # checkout of main, to count the reels that wait
+      actions: write        # needed to start this workflow again: without it the start answered HTTP 403 (Dec 10 2026)
     concurrency:
       group: ig-again
       cancel-in-progress: true
