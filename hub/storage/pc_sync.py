@@ -411,7 +411,9 @@ def release_plan(log):
                 stem, ext = os.path.splitext(to)
                 to = f"{stem}.asset-{a.get('id')}{ext}"
             digest = str(a.get("digest") or "")
-            wanted[to] = {"to": to, "id": f"release:{tag}:{a.get('id')}", "url": url,
+            # the link names this version of the file: right after a file is replaced, GitHub can still serve the
+            # old bytes for the bare link
+            wanted[to] = {"to": to, "id": f"release:{tag}:{a.get('id')}", "url": f"{url}?v={a.get('id')}",
                           "bytes": a.get("size"), "sha256": digest[7:] if digest.startswith("sha256:") else None,
                           "branch": "release", "release": tag, "name": name, "store": store}
     return wanted
