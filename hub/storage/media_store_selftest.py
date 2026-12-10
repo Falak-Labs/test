@@ -12,6 +12,7 @@ import os
 import subprocess
 import sys
 import tempfile
+import time
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -84,8 +85,20 @@ def main():
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, "--replace", b)
         check("--replace puts the new version in place", code == 0 and '"replaced"' in out)
         code, out, _ = tool("url", "--project", PROJECT, b)
-        got, size, _host = fetch(out.strip())
-        check("the link now gives the new version", code == 0 and got == sha[b])
+        link = out.strip()
+        got, size, _host = fetch(link)
+        check("the link now gives the new version", code == 0 and got == sha[b], link.split("/")[-1])
+        # how the bare link (no version mark) behaves right after a replace: GitHub's edge may serve the old bytes
+        bare = link.split("?")[0]
+        start = time.time()
+        while True:
+            fresh = fetch(bare)[0] == sha[b]
+            waited = int(time.time() - start)
+            if fresh or waited > 420:
+                break
+            time.sleep(20)
+        print(f"note: the bare link gave the new bytes after {waited} s" if fresh else
+              f"note: the bare link still gave OLD bytes after {waited} s", flush=True)
         code, out, _ = tool("list", "--project", PROJECT, "--json")
         listed = json.loads(out)
         check("list shows both files with GitHub's sha256", code == 0 and

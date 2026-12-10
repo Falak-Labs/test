@@ -152,6 +152,12 @@ def assets_of(rel):
     return out
 
 
+def link_of(asset):
+    """The public link of a stored file, marked with the id of this version. Right after a file is replaced,
+    GitHub can still serve the old bytes for the bare link; a link with another mark is fetched fresh."""
+    return f"{asset['browser_download_url']}?v={asset['id']}"
+
+
 def digest(asset):
     d = str(asset.get("digest") or "")
     return d[7:] if d.startswith("sha256:") else None
@@ -219,7 +225,7 @@ def cmd_put(args):
             sha = sha256_of(local)
             old_rel, old = find(args.project, name)
             if old and digest(old) == sha and old.get("size") == size:
-                out.append({"path": repo_path, "name": name, "url": old["browser_download_url"], "bytes": size,
+                out.append({"path": repo_path, "name": name, "url": link_of(old), "bytes": size,
                             "sha256": sha, "release": old_rel["tag_name"], "result": "already there"})
                 continue
             if old and not args.replace:
@@ -234,7 +240,7 @@ def cmd_put(args):
             if a.get("size") != size or (digest(a) and digest(a) != sha):
                 call("DELETE", repo_api(f"releases/assets/{a['id']}"))
                 raise Fail(f"GitHub stored {name} wrongly (size or sha256 differs); the broken copy was removed")
-            out.append({"path": repo_path, "name": name, "url": a["browser_download_url"], "bytes": size,
+            out.append({"path": repo_path, "name": name, "url": link_of(a), "bytes": size,
                         "sha256": sha, "release": rel["tag_name"], "result": "replaced" if old else "stored"})
         except Fail as e:
             bad += 1
@@ -247,7 +253,7 @@ def cmd_url(args):
     name = asset_name(args.branch, args.path)
     _rel, a = find(args.project, name)
     if a:
-        print(a["browser_download_url"])
+        print(link_of(a))
         return 0
     if args.fallback:
         print(args.fallback)
@@ -262,7 +268,7 @@ def stored(project):
         for a in assets_of(rel):
             where = split_name(str(a.get("name") or ""))
             rows.append({"release": tag, "name": a.get("name"), "id": a.get("id"), "bytes": a.get("size"),
-                         "sha256": digest(a), "created": a.get("created_at"), "url": a.get("browser_download_url"),
+                         "sha256": digest(a), "created": a.get("created_at"), "url": link_of(a),
                          "branch": where[0] if where else None, "path": where[1] if where else None})
     return rows
 
