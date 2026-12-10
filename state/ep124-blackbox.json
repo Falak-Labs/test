@@ -4,19 +4,23 @@
    "id": "6b0e4a1610c83b182a8d6ace",
    "channel": "6af2b48e62b70b94b0ddc2f3",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-02T14:00:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-01T04:16:16+00:00"
+   "created": "2026-12-01T04:16:16+00:00",
+   "link": "https://www.instagram.com/reel/Dgcuf2QBzBx/",
+   "sentAt": "2026-12-02T14:05:47.417Z"
   },
   "en.tiktok": {
    "id": "6b0e4a1748bc0a8b6edbe0b1",
    "channel": "6af2d49862b70b94b0df5758",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-02T14:00:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-01T04:16:16+00:00"
+   "created": "2026-12-01T04:16:16+00:00",
+   "link": "https://www.tiktok.com/@congratsengineer/video/7714707081219017997?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-12-02T14:04:59.422Z"
   }
  }
 }
