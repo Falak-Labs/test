@@ -139,17 +139,44 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
 - A file keeps its repo path as its name (`main__media__ep131-velcro-en.mp4`), so the computer files it exactly
   where the same file went when it came from git, and no poster has to learn a new naming.
 - `put` checks what GitHub stored (size and sha256) and never replaces other bytes without `--replace`.
+- A new version first waits next to the old one (`<name>.hub-part`) and takes its place only once it is stored and
+  checked, so a failed upload never leaves the store without the file. A half-finished upload of a cancelled run
+  is cleared away by the next `put`, and an upload whose answer got lost is recognised by its bytes.
+- Every link carries `?v=<id of this version>`: right after a file is replaced the bare link can still give the old
+  bytes for a while (seen on GitHub, Dec 10 2026).
 - In a workflow: `permissions: contents: write` and `env: GH_TOKEN: ${{ github.token }}`. No other secret.
-- The life of one video: built by Actions, `put`, posted from its public link (Instagram can also take a direct
-  upload from the runner), saved on the computer within the hour, then removed here by `cleanup`.
+- The life of one video: built by Actions, `put`, posted from its public link, saved on the computer within the
+  hour, then removed here by `cleanup`.
+- Who can read such a link (it answers 302, then the bytes come as `application/octet-stream` from a signed
+  address; a HEAD request on that address answers 401, a GET works): Instagram fetched a release link in every
+  test run of Dec 10 2026 ("Media link test", nothing published). Buffer: asked of the Buffer chat on Dec 10, answer
+  open. A direct upload from the runner to Instagram, with no link at all, worked once and failed three times that
+  day, so nothing relies on it.
+- Who cannot: a web page. A release link carries no `access-control-allow-origin` header (a raw link has `*`), and
+  the YouTube Studio route downloads the video inside the Studio page (`youtube/desk_fast.js`). That route keeps
+  its throwaway `uploads` branch until the YouTube uploader reads from the computer's own copy.
 - `cleanup` removes a file only when three things hold: the computer's receipt lists the same sha256
   (`_manifest/saved-from-releases.json`), the project's own list says its posting is finished, and it is at least
   3 days old. Without `--apply` it only says what it would remove.
 - The computer holds no GitHub token, so its receipt is carried to the repo by a short daily hub check-in.
 - A project switches side by side: first `put` next to the old commit, then post from the store link with the old
   link as `--fallback`, then stop committing the file (ignore rule), and only then let `cleanup` run.
-- "Media store test" (`media-store-test.yml`) proves all of this on GitHub with made-up files and removes its own
-  test release again.
+- "Media store test" (`media-store-test.yml`) proves all of this on GitHub with made-up files, cuts one upload off
+  in the middle on purpose, and removes its own test release again.
+
+Where each project builds its public link today, which is where a store link goes in:
+
+| Project | Finished video lands | Link built by | Read by |
+|---|---|---|---|
+| Build-It | `media/*.mp4` on main (`produce.yml`, job collect, then a Pages build) | `scripts/post.py` `media_url()`: Pages, else raw; it needs the file in the checkout for its size | Buffer (`post.py`, `requeue.py`, `move_up.py`), Instagram (`ig.py`), the YouTube sheet (`yt_meta.py`, raw link) |
+| Yallah Say | branch `yallah-media` (`yallah/save_videos.sh`) | `yallah/post_due.py` `video_url()`: `raw_base` of `yallah/config.json`, or the full link a queue entry carries | Buffer and Instagram (`post_due.py`), the long videos (`yallah/kit/tools/mklong.py` reads the Shorts by raw link) |
+| The Dark Told Me | Higgsfield CDN, never in git | `yallah/post_due.py` and `scary/ig_post.py` with `raw_base` of `scary/config.json` | Buffer, Instagram. Nothing to switch: the computer copies from the CDN |
+| Islamic | branch `isl-out`, one commit, kept 4 days (`islamic-render.yml`) | `raw_base` of `islamic-post/config.json` | the YouTube Studio route. Already temporary |
+
+Two things to mind at a switch. A queue entry of Yallah Say may already carry a full link, so a store link needs no
+new code there, but "give scheduled posts a remade video" adds `?v=<tag>` to the link and a store link has its own
+`?v=`. And a file that a later job still reads (a Short that a long video is cut from, a voice take that is reused)
+is "finished" only after that job: the project's own list decides, not the posting date.
 
 Order of the move, each step only after the one before is confirmed:
 1. inventory (done); 2. first copy on the computer, checked (done Dec 9 2026 PT: 9,628 files, 16.5 GB, every file

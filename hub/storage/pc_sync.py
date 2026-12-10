@@ -93,6 +93,7 @@ RELEASE_RULES = [
 STORE_TAG = re.compile(r"^hub-media-[a-z0-9][a-z0-9-]*-\d{4}-\d{2}$")
 STORE_PART = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")
 TEST_TAG = re.compile(r"^hub-media-selftest-")   # the store's own self-test: made-up files, removed within minutes
+STORE_WAITING = ".hub-part"                      # a new version that waits to take the old one's place (media_store.py)
 
 README = """Videos Hub: the home copy of everything
 
@@ -366,24 +367,37 @@ def cdn_plan(repo, cat, log):
     return wanted
 
 
+def api_pages(url):
+    """Every entry of a GitHub list, read page by page without sign-in."""
+    out = []
+    for page in range(1, 11):
+        req = urllib.request.Request(f"{url}?per_page=100&page={page}",
+                                     headers={"User-Agent": AGENT, "Accept": "application/vnd.github+json"})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            batch = json.loads(r.read().decode("utf-8"))
+        if not isinstance(batch, list):
+            raise ValueError("unexpected answer")
+        out += batch
+        if len(batch) < 100:
+            break
+    return out
+
+
 def release_plan(log):
     """Every file attached to a GitHub release of the repo (public, read without sign-in)."""
     m = re.search(r"github\.com[/:]([^/]+)/([^/]+?)(?:\.git)?/?$", REPO_URL)
     if not m:
         return {}
     api = os.environ.get("VIDEOS_HUB_API") or f"https://api.github.com/repos/{m.group(1)}/{m.group(2)}"
-    releases = []
     try:
-        for page in range(1, 11):
-            req = urllib.request.Request(f"{api}/releases?per_page=100&page={page}",
-                                         headers={"User-Agent": AGENT, "Accept": "application/vnd.github+json"})
-            with urllib.request.urlopen(req, timeout=60) as r:
-                batch = json.loads(r.read().decode("utf-8"))
-            if not isinstance(batch, list):
-                raise ValueError("unexpected answer")
-            releases += batch
-            if len(batch) < 100:
-                break
+        releases = api_pages(f"{api}/releases")
+        for rel in releases:
+            tag = str(rel.get("tag_name") or "")
+            if not tag or rel.get("draft") or TEST_TAG.match(tag):
+                continue
+            # the list of files inside a release's own record may be cut short when it is long: read it in full
+            if len(rel.get("assets") or []) >= 30 and rel.get("id"):
+                rel["assets"] = api_pages(f"{api}/releases/{rel['id']}/assets")
     except (urllib.error.URLError, OSError, ValueError) as e:
         log(f"WARNING: the list of GitHub releases could not be read ({str(e)[:120]}); no release files planned this run")
         return None
@@ -395,6 +409,8 @@ def release_plan(log):
         for a in rel.get("assets") or []:
             name, url = str(a.get("name") or ""), str(a.get("browser_download_url") or "")
             if not name or not url.startswith("https://") or a.get("state") not in (None, "uploaded"):
+                continue
+            if name.endswith(STORE_WAITING):
                 continue
             to, store = None, False
             parts = name.split("__")

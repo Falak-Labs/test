@@ -18,6 +18,9 @@ release "hub-media-<project>-<year>-<month>". --branch names another branch (for
 Rules this tool keeps:
   * put never replaces a file with different bytes unless --replace is given, and it checks what GitHub stored
     (size and sha256) against the local file before it reports success.
+  * A new version first waits next to the old one ("<name>.hub-part") and takes its place only once it is stored and
+    checked, so a failed upload never leaves the store without the file. A half-finished upload of an earlier run
+    is cleared away, and an upload whose answer got lost is recognised by its bytes.
   * cleanup deletes nothing without --apply, and with it only a file that the computer's receipt lists with the
     same sha256 AND that the project's own list says is posted AND that is older than --min-age-days.
   * The token comes from the environment (GH_TOKEN or GITHUB_TOKEN) and is never printed. In GitHub Actions use the
@@ -44,8 +47,10 @@ TAG = "hub-media-{project}-{month}"                     # one release a project 
 TAG_RX = re.compile(r"^hub-media-(?P<project>[a-z0-9][a-z0-9-]*)-(?P<month>\d{4}-\d{2})$")
 NAME_OK = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*$")   # GitHub rewrites any other character in a file name
 SEP = "__"
+PART = ".hub-part"                                      # a new version waits under <name>.hub-part until it is checked
 TARGET = "hub-status"                                   # the release's tag points at this small branch, never at main
 MAX_BYTES = 2 * 1024 ** 3 - 1                           # GitHub's limit for one release file
+PAUSE = float(os.environ.get("MEDIA_STORE_RETRY_SECONDS") or 4)   # wait before a retry, longer each time
 
 
 class Fail(Exception):
@@ -89,7 +94,7 @@ def call(method, url, body=None, headers=None, auth=True, tries=4, timeout=120, 
                 return last
         except (urllib.error.URLError, OSError) as e:
             last = (0, {"message": str(e)[:200]})
-        time.sleep(4 * (n + 1))
+        time.sleep(PAUSE * (n + 1))
     return last
 
 
@@ -101,7 +106,7 @@ def asset_name(branch, path):
     """The release file name of a repo path. Reversible: branch and every folder are joined with two underscores."""
     parts = [branch] + path.replace("\\", "/").strip("/").split("/")
     for p in parts:
-        if not NAME_OK.match(p) or SEP in p or p in (".", ".."):
+        if not NAME_OK.match(p) or SEP in p or p in (".", "..") or p.endswith(PART):
             raise Fail(f"'{p}' cannot be stored: names may hold only letters, digits, dot, dash and single underscores")
     return SEP.join(parts)
 
@@ -109,7 +114,7 @@ def asset_name(branch, path):
 def split_name(name):
     """(branch, path) of a release file name made by asset_name, or None for any other file."""
     parts = name.split(SEP)
-    if len(parts) < 2 or not all(NAME_OK.match(p) and p not in (".", "..") for p in parts):
+    if len(parts) < 2 or name.endswith(PART) or not all(NAME_OK.match(p) and p not in (".", "..") for p in parts):
         return None
     return parts[0], "/".join(parts[1:])
 
@@ -184,64 +189,137 @@ def release_for(project, month):
     body = (f"Temporary copies of the {project} files of {month} (Video Hub media store, hub/storage/media_store.py). "
             "The lasting copy of every file is on Ahmad's computer. A file is removed here once it is posted and "
             "saved there.")
-    code, rel = call("POST", repo_api("releases"), {
+    code, made = call("POST", repo_api("releases"), {
         "tag_name": tag, "name": f"Video Hub media: {project} {month} (temporary copies)", "body": body,
         "prerelease": True, "target_commitish": TARGET, "make_latest": "false"})
-    if code == 422:                                     # another job made it a moment ago
-        code, rel = call("GET", repo_api(f"releases/tags/{tag}"))
-        if code == 200:
-            return rel
-    if code not in (200, 201):
-        raise Fail(f"release {tag} could not be created (HTTP {code}: {(rel or {}).get('message', '')[:160]})")
-    return rel
+    if code in (200, 201) and made:
+        return made
+    again, rel = call("GET", repo_api(f"releases/tags/{tag}"))     # 422: another job made it a moment ago
+    if again == 200:
+        return rel
+    raise Fail(f"release {tag} could not be created (HTTP {code}: {str((made or {}).get('message', ''))[:160]})")
 
 
-def upload(rel, name, path, size):
+def is_whole(asset):
+    return asset.get("state") in (None, "uploaded")
+
+
+def same_bytes(asset, size, sha):
+    return is_whole(asset) and asset.get("size") == size and digest(asset) == sha
+
+
+def remove(asset, what):
+    code, _ = call("DELETE", repo_api(f"releases/assets/{asset['id']}"))
+    if code not in (204, 404):
+        raise Fail(f"{what} could not be removed (HTTP {code})")
+
+
+def upload(rel, name, path, size, sha):
+    """Store one file under this name in the release and return it, checked against the local bytes.
+    Before every try it looks at what the name holds: the wanted bytes (an earlier try whose answer got lost) are
+    taken as they are, a half-finished upload is cleared away, and a waiting copy with other bytes is replaced.
+    Whole files with other bytes under a real name are never touched here."""
     base = str(rel.get("upload_url") or "").split("{")[0]
     if not base.startswith("https://") and not os.environ.get("MEDIA_STORE_API"):
         raise Fail("the release has no upload address")
     url = f"{base}?name={urllib.parse.quote(name)}"
-    with open(path, "rb") as f:
-        code, a = call("POST", url, body=f, raw=True, timeout=1800, tries=3,
-                       headers={"Content-Type": "application/octet-stream", "Content-Length": str(size)})
-    if code != 201 or not a:
-        raise Fail(f"upload of {name} failed (HTTP {code}: {(a or {}).get('message', '')[:160]})")
+    why, tried = "", False
+    for n in range(4):
+        for a in [a for a in assets_of(rel) if a.get("name") == name]:
+            if same_bytes(a, size, sha):
+                return a
+            if is_whole(a) and not tried and not name.endswith(PART):
+                raise Fail(f"{name} is already stored with other bytes in {rel.get('tag_name')}")
+            remove(a, f"a broken copy of {name}")
+        if n == 3:
+            break
+        with open(path, "rb") as f:
+            code, a = call("POST", url, body=f, raw=True, timeout=1800, tries=1,
+                           headers={"Content-Type": "application/octet-stream", "Content-Length": str(size)})
+        tried = True
+        if code == 201 and a and a.get("size") == size and digest(a) in (None, sha) and is_whole(a):
+            return a
+        why = ("GitHub stored other bytes than were sent" if code == 201
+               else f"HTTP {code}: {str((a or {}).get('message', ''))[:160]}")
+        time.sleep(PAUSE * 1.5 * (n + 1))
+    raise Fail(f"upload of {name} failed after 3 tries ({why}); nothing broken was left behind")
+
+
+def rename(asset, name):
+    code, a = call("PATCH", repo_api(f"releases/assets/{asset['id']}"), {"name": name})
+    if code != 200 or not a or a.get("name") != name:
+        raise Fail(f"{asset.get('name')} is stored and checked but could not take the name {name} "
+                   f"(HTTP {code}); run put again and it takes its place without a new upload")
     return a
 
 
+def index_of(project):
+    """name -> [(release, file)] for every file of the project's releases, whole or half-finished."""
+    idx = {}
+    for _tag, rel in releases(project):
+        for a in assets_of(rel):
+            idx.setdefault(str(a.get("name") or ""), []).append((rel, a))
+    return idx
+
+
+def put_one(args, idx, box, local, repo_path):
+    name = asset_name(args.branch, repo_path)
+    part = name + PART
+    if not os.path.isfile(local):
+        raise Fail(f"{local} is not a file")
+    size = os.path.getsize(local)
+    if size == 0 or size > MAX_BYTES:
+        raise Fail(f"{local} is {size} bytes; a release file must be between 1 byte and 2 GiB")
+    sha = sha256_of(local)
+    row = {"path": repo_path, "name": name, "bytes": size, "sha256": sha}
+    for _r, a in [x for x in idx.get(name, []) if not is_whole(x[1])]:
+        remove(a, f"a half-finished upload of {name}")              # an earlier run was cut off in the middle
+    good = [x for x in idx.get(name, []) if is_whole(x[1])]
+    waiting = idx.get(part, [])
+    ready = next((x for x in waiting if same_bytes(x[1], size, sha)), None)
+
+    def clear_waiting(keep=None):
+        for _r, a in waiting:
+            if keep is None or a["id"] != keep["id"]:
+                remove(a, f"a waiting copy of {name}")
+        idx.pop(part, None)
+
+    same = next((x for x in good if same_bytes(x[1], size, sha)), None)
+    if same:
+        clear_waiting()
+        idx[name] = good
+        return dict(row, url=link_of(same[1]), release=same[0]["tag_name"], result="already there")
+    if good and not args.replace:
+        idx[name] = good
+        raise Fail(f"{name} is already stored with other bytes in {good[0][0]['tag_name']}; "
+                   "use --replace to put the new version in its place")
+    if not box.get("rel"):
+        box["rel"] = release_for(args.project, box["month"])
+    rel = box["rel"]
+    if not good and not ready:
+        clear_waiting()
+        new, home = upload(rel, name, local, size, sha), rel
+    else:
+        # the old version stays where it is until the new one is stored and checked
+        new, home = (ready[1], ready[0]) if ready else (upload(rel, part, local, size, sha), rel)
+        for _r, a in good:
+            remove(a, f"the old {name}")
+        idx[name] = []
+        new = rename(new, name)
+        clear_waiting(keep=new)
+    idx[name] = [(home, new)]
+    return dict(row, url=link_of(new), release=home["tag_name"], result="replaced" if good else "stored")
+
+
 def cmd_put(args):
-    month = args.month or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
-    rel, out, bad = None, [], 0
+    if args.as_path and len(args.files) != 1:
+        raise Fail("--as names one file: give exactly one file with it")
+    box = {"month": args.month or dt.datetime.now(dt.timezone.utc).strftime("%Y-%m"), "rel": None}
+    idx, out, bad = index_of(args.project), [], 0
     for path in args.files:
         local = path if not args.root else os.path.join(args.root, path)
         try:
-            repo_path = (args.as_path if args.as_path and len(args.files) == 1 else path).replace("\\", "/")
-            name = asset_name(args.branch, repo_path)
-            if not os.path.isfile(local):
-                raise Fail(f"{local} is not a file")
-            size = os.path.getsize(local)
-            if size == 0 or size > MAX_BYTES:
-                raise Fail(f"{local} is {size} bytes; a release file must be between 1 byte and 2 GiB")
-            sha = sha256_of(local)
-            old_rel, old = find(args.project, name)
-            if old and digest(old) == sha and old.get("size") == size:
-                out.append({"path": repo_path, "name": name, "url": link_of(old), "bytes": size,
-                            "sha256": sha, "release": old_rel["tag_name"], "result": "already there"})
-                continue
-            if old and not args.replace:
-                raise Fail(f"{name} is already stored with other bytes in {old_rel['tag_name']}; "
-                           "use --replace to put the new version in its place")
-            if old:
-                code, _ = call("DELETE", repo_api(f"releases/assets/{old['id']}"))
-                if code != 204:
-                    raise Fail(f"the old {name} could not be removed (HTTP {code})")
-            rel = rel or release_for(args.project, month)
-            a = upload(rel, name, local, size)
-            if a.get("size") != size or (digest(a) and digest(a) != sha):
-                call("DELETE", repo_api(f"releases/assets/{a['id']}"))
-                raise Fail(f"GitHub stored {name} wrongly (size or sha256 differs); the broken copy was removed")
-            out.append({"path": repo_path, "name": name, "url": link_of(a), "bytes": size,
-                        "sha256": sha, "release": rel["tag_name"], "result": "replaced" if old else "stored"})
+            out.append(put_one(args, idx, box, local, (args.as_path or path).replace("\\", "/")))
         except Fail as e:
             bad += 1
             out.append({"path": path, "result": "FAILED", "why": str(e)})
