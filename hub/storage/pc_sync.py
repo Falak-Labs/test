@@ -11,7 +11,7 @@ GitHub (Falak-Labs/test) is where the work runs. This computer is where everythi
 Rules this tool keeps:
   * It never deletes or overwrites a file. When a file changes on GitHub, the older copy moves to _versions/.
     A file it did not put there itself is left alone and the new one goes to _conflicts/.
-  * It needs no password, token or key (the repo and the video links are public) and it stores none.
+  * It needs no password, token or key (the repo, its releases and the video links are public) and it stores none.
   * It writes only inside FOLDER and never writes to GitHub.
 
 Needs: Python 3.8 or newer and git. Nothing else.
@@ -31,7 +31,8 @@ import urllib.error
 import urllib.request
 
 REPO_URL = os.environ.get("VIDEOS_HUB_REPO") or "https://github.com/Falak-Labs/test.git"   # public: no sign-in
-AGENT = "videos-hub-sync/1"
+AGENT = "videos-hub-sync/2"
+LINK_LIMIT = 20 << 30          # one downloaded file is never larger than this (a sign that a link is wrong)
 
 VIDEO = {".mp4", ".mov", ".webm", ".mkv", ".m4v", ".avi"}
 AUDIO = {".wav", ".mp3", ".m4a", ".ogg", ".flac", ".aac", ".opus"}
@@ -76,16 +77,26 @@ RULES = [
 # The Dark Told Me: the queue files name each video on the Higgsfield CDN, per language.
 CDN_CHANNELS = {"en": "dark-told-me/the-dark-told-me-en", "ar": "dark-told-me/the-dark-told-me-ar"}
 CDN_CONFIG = "scary/config.json"
-CDN_QUEUE = "scary/queue/"
+# (folder of JSON files on main, folder inside the channel, keys that name a file): the short videos come from the
+# posting queue, the long videos and their thumbnails from one file per story.
+CDN_SOURCES = [("scary/queue/", "videos", ("video",)), ("scary/long/", "long", ("video", "thumb"))]
+
+# GitHub releases hold files that are not in git: AI footage today, finished videos once the builds stop committing
+# them. (pattern of the release tag, pattern of the file name, place). First match wins.
+RELEASE_RULES = [
+    ("ai-media", r"^(?P<f>.+)$", "build-it/_project/ai-media/{f}"),
+    ("*", r"^(?P<f>.+)$", "_releases/{tag}/{f}"),
+]
 
 README = """Videos Hub: the home copy of everything
 
 GitHub (Falak-Labs/test) is only where the work runs. This folder keeps everything.
 
-build-it/        congrats-engineer-en, kef-tenbeni-ar: finished videos. _project: voices, review pictures.
-dark-told-me/    the-dark-told-me-en, the-dark-told-me-ar: finished videos. _project: work files.
+build-it/        congrats-engineer-en, kef-tenbeni-ar: finished videos. _project: voices, review pictures, AI footage.
+dark-told-me/    the-dark-told-me-en, the-dark-told-me-ar: videos/ (short) and long/ (full stories). _project: work files.
 yallah-say/      yallah-say-ma, yallah-say-pa: finished videos. _project: voices, art, tests.
 islamic/         _project: takes, music, finished tests.
+_releases/       files from GitHub releases that have no project folder yet.
 _code/test/      the code, settings and state files, exactly as on GitHub (updated every hour).
 _backup/         a full copy of the GitHub repo with every branch and all history, as it was on the first copy.
 _versions/       older versions of files that changed later. Nothing is ever deleted.
@@ -296,7 +307,7 @@ def git_plan(repo):
 
 
 def cdn_plan(repo, cat, log):
-    """The Dark Told Me videos on the Higgsfield CDN, named by the queue files on main."""
+    """The Dark Told Me files on the Higgsfield CDN, named by JSON files on main (CDN_SOURCES)."""
     heads = branches(repo)
     if "main" not in heads:
         return {}
@@ -308,37 +319,92 @@ def cdn_plan(repo, cat, log):
     except (ValueError, KeyError) as e:
         log(f"WARNING: {CDN_CONFIG} could not be read ({e}); no CDN videos planned")
         return {}
-    names = {}                                            # (language, link) -> every queue name that uses it
+    names = {}                                # (language, folder, key, link) -> every name that uses it
     for path, sha in sorted(tree.items()):
-        if not (path.startswith(CDN_QUEUE) and path.endswith(".json")):
+        source = next((x for x in CDN_SOURCES if path.startswith(x[0]) and path.endswith(".json")), None)
+        if not source:
             continue
         try:
             item = json.loads(cat.read(sha))
         except ValueError:
             log(f"WARNING: {path} is not valid JSON, skipped")
             continue
+        if not isinstance(item, dict):
+            continue
         slug = str(item.get("slug") or os.path.basename(path)[:-5])
         for lang, part in item.items():
-            if not (isinstance(part, dict) and part.get("video")):
+            if not isinstance(part, dict):
                 continue
-            video = str(part["video"])
-            url = video if video.startswith("http") else base + "/" + video.lstrip("/")
-            if not url.startswith("https://"):
-                log(f"WARNING: {path} names a link that is not https, skipped")
-                continue
-            names.setdefault((lang, url), []).append(slug)
+            for key in source[2]:
+                if not (part.get(key) and isinstance(part[key], str)):
+                    continue
+                link = part[key]
+                url = link if link.startswith("http") else base + "/" + link.lstrip("/")
+                if not url.startswith("https://"):
+                    log(f"WARNING: {path} names a link that is not https, skipped")
+                    continue
+                names.setdefault((lang, source[1], key, url), []).append(slug)
     wanted = {}
-    for (lang, url), slugs in sorted(names.items()):
+    for (lang, sub, key, url), slugs in sorted(names.items()):
         # one video is often queued several times (ep01-ar, ep01-ar-yt, ep01-ar-tt): save it once, shortest name
         slugs = sorted(set(slugs), key=lambda x: (len(x), x))
         ext = os.path.splitext(url.split("?")[0])[1].lower() or ".mp4"
         folder = CDN_CHANNELS.get(lang, f"dark-told-me/_project/lang-{lang}")
-        to = safe_place(f"{folder}/videos/{slugs[0]}{ext}")
+        stem = slugs[0] if key == "video" else f"{slugs[0]}-{key}"
+        to = safe_place(f"{folder}/{sub}/{stem}{ext}")
         if not to:
             continue
-        if to in wanted:                                  # two different videos under one name: keep both
-            to = safe_place(f"{folder}/videos/{slugs[0]}-{hashlib.sha1(url.encode()).hexdigest()[:8]}{ext}")
+        if to in wanted:                                  # two different files under one name: keep both
+            to = safe_place(f"{folder}/{sub}/{stem}-{hashlib.sha1(url.encode()).hexdigest()[:8]}{ext}")
         wanted[to] = {"to": to, "id": url, "from": url, "branch": "cdn", "also": slugs[1:]}
+    return wanted
+
+
+def release_plan(log):
+    """Every file attached to a GitHub release of the repo (public, read without sign-in)."""
+    m = re.search(r"github\.com[/:]([^/]+)/([^/]+?)(?:\.git)?/?$", REPO_URL)
+    if not m:
+        return {}
+    api = os.environ.get("VIDEOS_HUB_API") or f"https://api.github.com/repos/{m.group(1)}/{m.group(2)}"
+    releases = []
+    try:
+        for page in range(1, 11):
+            req = urllib.request.Request(f"{api}/releases?per_page=100&page={page}",
+                                         headers={"User-Agent": AGENT, "Accept": "application/vnd.github+json"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                batch = json.loads(r.read().decode("utf-8"))
+            if not isinstance(batch, list):
+                raise ValueError("unexpected answer")
+            releases += batch
+            if len(batch) < 100:
+                break
+    except (urllib.error.URLError, OSError, ValueError) as e:
+        log(f"WARNING: the list of GitHub releases could not be read ({str(e)[:120]}); no release files planned this run")
+        return None
+    wanted = {}
+    for rel in releases:
+        tag = str(rel.get("tag_name") or "")
+        if not tag or rel.get("draft"):
+            continue
+        for a in rel.get("assets") or []:
+            name, url = str(a.get("name") or ""), str(a.get("browser_download_url") or "")
+            if not name or not url.startswith("https://") or a.get("state") not in (None, "uploaded"):
+                continue
+            to = None
+            for tag_pat, pattern, place in RELEASE_RULES:
+                hit = fnmatch.fnmatch(tag, tag_pat) and re.match(pattern, name)
+                if hit:
+                    to = safe_place(place.format(tag=tag.replace("/", "_"), **hit.groupdict()))
+                    break
+            if not to:
+                continue
+            if to in wanted:                              # two releases with the same file name in one place
+                stem, ext = os.path.splitext(to)
+                to = f"{stem}.asset-{a.get('id')}{ext}"
+            digest = str(a.get("digest") or "")
+            wanted[to] = {"to": to, "id": f"release:{tag}:{a.get('id')}", "url": url,
+                          "bytes": a.get("size"), "sha256": digest[7:] if digest.startswith("sha256:") else None,
+                          "branch": "release", "release": tag, "name": name}
     return wanted
 
 
@@ -473,12 +539,18 @@ def download(url, tmp, tries=4):
                 kind = (r.headers.get("Content-Type") or "").lower()
                 if kind.startswith("text/") or "html" in kind or "xml" in kind:
                     raise Fail(f"the link answers with a page ({kind}), not a file")
+                if want is not None and int(want) > LINK_LIMIT:
+                    raise Fail(f"the file is {human(int(want))}, over the {human(LINK_LIMIT)} limit for one download")
                 h, n = hashlib.sha256(), 0
                 with open(tmp, "wb") as f:
                     for chunk in iter(lambda: r.read(1 << 20), b""):
                         f.write(chunk)
                         h.update(chunk)
                         n += len(chunk)
+                        if n > LINK_LIMIT:
+                            raise Fail(f"more than {human(LINK_LIMIT)} arrived for one file; stopped")
+                        if n % (256 << 20) == 0 and shutil.disk_usage(os.path.dirname(tmp)).free < (2 << 30):
+                            raise Fail("less than 2 GB free on the disk; stopped")
                     f.flush()
                     os.fsync(f.fileno())
                 if want is not None and int(want) != n:
@@ -487,6 +559,10 @@ def download(url, tmp, tries=4):
                     raise OSError("empty file")
                 return n, h.hexdigest(), {"etag": r.headers.get("ETag"), "modified": r.headers.get("Last-Modified"),
                                           "type": kind}
+        except Fail:
+            if os.path.exists(tmp):
+                os.remove(tmp)                             # our own unfinished temp file
+            raise
         except urllib.error.HTTPError as e:
             last = f"HTTP {e.code}"
             if e.code in (401, 403, 404, 410):
@@ -500,6 +576,7 @@ def download(url, tmp, tries=4):
 
 def save_from_link(home, e, man, log, counts, deep, tries=4):
     to, dest = e["to"], os.path.join(home, *e["to"].split("/"))
+    link = e.get("url") or e["id"]                         # where to fetch it; "id" says which version it is
     rec = man.files.get(to)
     if rec and rec.get("from") == e["id"] and os.path.isfile(dest) and os.path.getsize(dest) == rec.get("bytes"):
         if not deep or sha256_of_file(dest) == rec.get("sha256"):
@@ -508,10 +585,16 @@ def save_from_link(home, e, man, log, counts, deep, tries=4):
     os.makedirs(os.path.dirname(dest), exist_ok=True)
     tmp = dest + ".part"
     try:
-        size, sha, head = download(e["id"], tmp, tries=tries)
+        size, sha, head = download(link, tmp, tries=tries)
+        if e.get("bytes") is not None and size != e["bytes"]:
+            os.remove(tmp)
+            raise Fail(f"{size} bytes arrived, GitHub lists {e['bytes']}")
+        if e.get("sha256") and sha != e["sha256"]:
+            os.remove(tmp)
+            raise Fail("the fingerprint differs from the one GitHub lists")
     except Fail as err:
-        counts["failed"].append(f"{to}: {err} ({e['id']})")
-        log(f"FAILED {to}: {err} ({e['id']})")
+        counts["failed"].append(f"{to}: {err} ({link})")
+        log(f"FAILED {to}: {err} ({link})")
         return
     if os.path.isfile(dest) and os.path.getsize(dest) == size and sha256_of_file(dest) == sha:
         os.remove(tmp)                                    # the same bytes are already here; drop our temp copy
@@ -526,12 +609,15 @@ def save_from_link(home, e, man, log, counts, deep, tries=4):
         os.replace(tmp, target)
         counts["saved"] += 1
         counts["saved_bytes"] += size
-        log(f"saved {to} ({human(size)}) from {e['id']}", show=False)
+        log(f"saved {to} ({human(size)}) from {link}", show=False)
     if target == dest:
         rec = {"bytes": size, "sha256": sha, "from": e["id"], "saved": local_now(),
                **{k: v for k, v in head.items() if v}}
         if e.get("also"):
             rec["also_queued_as"] = e["also"]
+        if e.get("release"):
+            rec.update({"link": link, "release": e["release"], "name": e["name"],
+                        "listed_sha256": bool(e.get("sha256"))})
         man.put(to, rec)
 
 
@@ -542,17 +628,26 @@ def copy_everything(home, repo, log, deep=False, only=None):
     cat = Cat(repo)
     try:
         wanted, numbers = git_plan(repo)
-        links = cdn_plan(repo, cat, log)
+        cdn = cdn_plan(repo, cat, log)
+        rel = release_plan(log)
+        counts["releases_read"] = rel is not None
+        rel = rel or {}
+        for to in [t for t in rel if t in wanted or t in cdn]:       # never two sources for one place
+            log(f"WARNING: release file {rel[to]['name']} would land on {to}, which is taken; skipped")
+            del rel[to]
         if only:
             wanted = {k: v for k, v in wanted.items() if k.startswith(only)}
-            links = {k: v for k, v in links.items() if k.startswith(only)}
-        need = sum(e["bytes"] for to, e in wanted.items()
+            cdn = {k: v for k, v in cdn.items() if k.startswith(only)}
+            rel = {k: v for k, v in rel.items() if k.startswith(only)}
+        links = {**cdn, **rel}
+        need = sum(e["bytes"] or 0 for to, e in list(wanted.items()) + list(rel.items())
                    if not os.path.isfile(os.path.join(home, *to.split("/"))))
         free = shutil.disk_usage(home).free
         if need + (2 << 30) > free:
             raise Fail(f"not enough free space: {human(need)} to copy, {human(free)} free")
         log(f"plan: {len(wanted)} files from GitHub ({human(sum(e['bytes'] for e in wanted.values()))}), "
-            f"{len(links)} videos from the Higgsfield CDN; {human(need)} still to copy")
+            f"{len(cdn)} files from the Higgsfield CDN, {len(rel)} files from GitHub releases; "
+            f"{human(need)} still to copy (CDN sizes are not known ahead)")
         done, last = 0, time.time()
         for to in sorted(wanted):
             try:
@@ -566,21 +661,23 @@ def copy_everything(home, repo, log, deep=False, only=None):
             if time.time() - last > 30:
                 last = time.time()
                 log(f"  {done} of {len(wanted)} GitHub files done, {human(counts['saved_bytes'])} written")
-        streak = 0                                        # failed downloads in a row
-        for i, to in enumerate(sorted(links), 1):
-            before = len(counts["failed"])
-            save_from_link(home, links[to], man, log, counts, deep, tries=1 if streak else 4)
-            streak = streak + 1 if len(counts["failed"]) > before else 0
-            if streak >= 5:
-                left = len(links) - i
-                counts["failed"].append(f"stopped after 5 failed downloads in a row: {left} more CDN videos were not "
-                                        "tried and stay on the list for the next run")
-                log(f"STOPPED the CDN downloads after 5 failures in a row; {left} videos not tried")
-                counts["not_tried"] = sorted(links)[i:]
-                break
-            if time.time() - last > 30:
-                last = time.time()
-                log(f"  {i} of {len(links)} CDN videos done")
+        counts["not_tried"] = []
+        for what, group in (("CDN", cdn), ("release", rel)):
+            streak = 0                                    # failed downloads in a row, counted per source
+            for i, to in enumerate(sorted(group), 1):
+                before = len(counts["failed"])
+                save_from_link(home, group[to], man, log, counts, deep, tries=1 if streak else 4)
+                streak = streak + 1 if len(counts["failed"]) > before else 0
+                if streak >= 5:
+                    left = len(group) - i
+                    counts["failed"].append(f"stopped after 5 failed downloads in a row: {left} more {what} files "
+                                            "were not tried and stay on the list for the next run")
+                    log(f"STOPPED the {what} downloads after 5 failures in a row; {left} files not tried")
+                    counts["not_tried"] += sorted(group)[i:]
+                    break
+                if time.time() - last > 30:
+                    last = time.time()
+                    log(f"  {i} of {len(group)} {what} files done")
     finally:
         cat.close()
         man.save()
@@ -592,7 +689,13 @@ def copy_everything(home, repo, log, deep=False, only=None):
                 and not any(f.startswith(to + ":") for f in counts["failed"])]
     counts["missing"] = missing
     counts["planned_git"] = len(wanted)
-    counts["planned_cdn"] = len(links)
+    counts["planned_cdn"] = len(cdn)
+    counts["planned_release"] = len(rel)
+    # what this computer holds of each release, for the job that later removes the temporary copies on GitHub
+    held = [{"release": r["release"], "name": r["name"], "id": r["from"], "bytes": r["bytes"], "sha256": r["sha256"],
+             "saved": r["saved"], "place": to} for to, r in sorted(man.files.items()) if r.get("release")]
+    with open(os.path.join(home, "_manifest", "saved-from-releases.json"), "w", encoding="utf-8") as f:
+        json.dump({"written": local_now(), "files": held}, f, ensure_ascii=False, indent=0)
     counts["branches"] = numbers
     with open(os.path.join(home, "_manifest", "branches.json"), "w", encoding="utf-8") as f:
         json.dump({"written": local_now(), "branches": numbers}, f, indent=1, sort_keys=True)
@@ -696,7 +799,10 @@ def report(home, counts, man, log, checked=None):
         lines.append(f"  {branch:18} {n['files']:6} files {human(n['bytes']):>10}: {n['copy_files']} copied out "
                      f"({human(n['copy_bytes'])})" + (f", {rest} code and text files stay in the code copy" if rest else ""))
     got = sum(1 for r in man.files.values() if str(r.get("from", "")).startswith("http"))
-    lines.append(f"From the Higgsfield CDN: {got} videos saved, {counts['planned_cdn']} named in the queue")
+    lines.append(f"From the Higgsfield CDN: {got} files saved, {counts['planned_cdn']} named in the repo now")
+    got = sum(1 for r in man.files.values() if r.get("release"))
+    lines.append(f"From GitHub releases: {got} files saved, {counts.get('planned_release', 0)} listed now"
+                 + ("" if counts.get("releases_read", True) else " (the list could not be read this run)"))
     if checked:
         n, size, problems = checked
         lines.append(f"Read again from disk: {n} files, {human(size)}, {len(problems)} problems")

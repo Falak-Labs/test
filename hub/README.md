@@ -8,6 +8,7 @@ the changes listed under "What changed from the plan".
                  Ahmad
                    |
                HUB CHAT  ----- reads ----->  DASHBOARD PAGE  <---- hub-status branch (dashboard.json, every 30 min)
+                                                                        ^ started by the HUB CLOCK (hub/clock.json)
           /        |        \
    Build-It   Dark Told Me   Yallah Say  (+ Islamic, off)      lead agents: one Claude channel each
        |           |            |
@@ -19,7 +20,8 @@ the changes listed under "What changed from the plan".
         scripts/ig_secret.py .... the one reader of the Instagram secret (IG_ACCOUNTS)
         budgets/ ................ elevenlabs.yml, flow.yml, usage log
         hub/youtube-timetable.yml one YouTube uploader, one timetable
-        hub/build_status.py ..... builds dashboard.json (no model, no secrets)
+        hub/build_status.py ..... builds dashboard.json (no model; two read-only secrets, never printed)
+        hub/clock.py ............ the hub's own clock: starts timed workflows (GitHub's timer is not dependable here)
 ```
 
 ## Files
@@ -38,24 +40,53 @@ the changes listed under "What changed from the plan".
 | `budgets/flow.yml` | Google AI Pro Flow credits per project | Hub |
 | `hub/youtube-timetable.yml` | Studio slots and per-channel caps | Hub |
 | `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
+| `hub/clock.py`, `hub/clock.json` | The hub's clock and its table: which workflow starts every how many minutes | Hub (a lead agent asks the hub to add its job) |
 | `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
 | `hub/storage/inventory.py` | Measures every branch (files and sizes by kind) through the GitHub API | Hub, on demand |
 | `hub/storage/history_report.py` | Read-only: what the history weighs with and without media (for the shrink plan) | runs on his computer, on demand |
 
 ## Dashboard data
 
-`hub-status.yml` runs every 30 minutes (and on any change to the hub files), reads only the small files it needs
-(sparse checkout: the repo is ~6 GB of media and a full checkout takes ~5 minutes), and writes one JSON:
+`hub-status.yml` runs every 30 minutes, started by the hub clock (and on any change to the hub files), reads only the
+small files it needs (sparse checkout: the repo is ~6 GB of media and a full checkout takes ~5 minutes), and writes
+one JSON:
 
 - per project: series, daily output, scheduled tasks, last runs (`runs.jsonl`), workflow health;
 - per account (18 today): last post with link, next post, posts and failures in 24 h, the last error;
 - YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
   (no sign-in; watch hours still need the one-time OAuth per channel);
-- ElevenLabs allowance vs use; Buffer quota; the YouTube timetable;
-- warnings: a failed post, an account silent for 36 h, nothing queued, a failed workflow, a budget over its line.
+- TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
+  page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
+  so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
+  When TikTok does not answer, the last good reading is shown and marked as old;
+- ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
+  YouTube timetable; whether the hub clock is on;
+- warnings: a failed post with its reasons, a post missing on TikTok, an account silent for 36 h, nothing queued, a
+  failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
+
+## The hub clock
+
+GitHub's own timer (`schedule`) is not dependable in this repo: on Dec 8-9 2026 the jobs that ask for a run every
+10 minutes got 3 to 4 runs a day. So the hub keeps its own time. One run of the workflow "Hub clock" is always on. Once
+a minute it looks at `hub/clock.json` and starts the workflows that are due with `workflow_dispatch`; after about 5.5
+hours it hands over to a fresh run of itself (GitHub ends a job after 6 hours) and tells it the time of its last look,
+so nothing is skipped or started twice.
+
+```json
+{"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4}
+```
+
+- A job on the clock must have `workflow_dispatch` and must be safe to start twice.
+- The table is read from main every 5 minutes; a mistake in one line stops that job, never the clock.
+- Stop: `"enabled": false` in the table (the run ends within 5 minutes), or cancel the run. Start: run "Hub clock" once.
+- If the clock ever stops, GitHub's timer starts it again within hours, and the dashboard shows an error until then.
+- It uses only the run's own token to start workflows. It reads no secret and makes no post.
+
+The publisher of Phase 1 goes on this clock. A project's lead agent can move its own timed jobs onto it by asking the
+hub for a line in the table.
 
 ## Where things live: the computer is home, GitHub is where the work runs
 
@@ -68,7 +99,10 @@ picture was committed. The target:
 | GitHub `Falak-Labs/test` | Code, workflows, settings, small state files, the secrets. Actions still make voices, renders and posts |
 | A temporary public copy on GitHub | A finished video only until it is posted **and** saved on the computer |
 
-`hub/storage/pc_sync.py` does the computer side (`first-copy`, then `sync` every hour from cron, `verify`, `status`):
+`hub/storage/pc_sync.py` does the computer side (`first-copy`, then `sync` every hour from cron, `verify`, `status`).
+It saves three kinds of things: every media file of every branch (from git), The Dark Told Me videos that live on the
+Higgsfield CDN (short ones named in `scary/queue/*.json`, long ones with their thumbnails in `scary/long/*.json`), and
+the files of GitHub releases (read from the public list, each checked against the size and sha256 GitHub gives):
 
 ```
 Videos/
@@ -76,6 +110,8 @@ Videos/
   dark-told-me/   the-dark-told-me-en/   the-dark-told-me-ar/  _project/
   yallah-say/     yallah-say-ma/         yallah-say-pa/   _project/   (voices, art, tests)
   islamic/        _project/
+  _releases/<tag>/  files of GitHub releases that belong to no project (the release "ai-media" goes to
+                    build-it/_project/ai-media/)
   _code/test/     the repo as on GitHub      _backup/   full copy with all history, frozen
   _versions/      older versions of changed files     _conflicts/   _manifest/   _logs/
 ```
@@ -90,12 +126,16 @@ read back, the count of every folder equal to GitHub's); 3. new flow per project
 4. ignore rules for big files, only once a project's builds no longer commit media; 5. shrinking the old history,
 only with Ahmad's yes (it rewrites every branch). Small assets that renders need (fonts, brand art) stay in git.
 
-The hourly job is in the crontab of user `alex` (minute 17, log in `_logs/cron.log`). The pinned tool is the
-`pc_sync.py` of commit `e964e097`; a newer one reaches the computer only when the hub sends it there on purpose.
+The hourly job is in the crontab of user `alex` (minute 17, log in `_logs/cron.log`). The pinned tool was the
+`pc_sync.py` of commit `e964e097`; a newer one reaches the computer only when the hub sends it there on purpose
+(the hub names the commit and the file's sha256, and the computer checks both before it swaps the file).
+`_manifest/saved-from-releases.json` lists what the computer holds of each release: it is the "saved" half of the
+receipt the new flow needs before a temporary GitHub copy may be deleted.
 
 What the history weighs (measured on the backup, Dec 9 2026 PT, `_manifest/history-report.txt`): 15.2 GB in 3,062
 commits on 14 branches; 9.2 GB is media that branches hold today, 5.9 GB is media that exists only in old history,
-and code, text and state together are 36 MB.
+and code, text and state together are 36 MB. Ahmad approved the shrink "in place when ready" on Dec 10 2026: it runs
+only after he has confirmed the copy, after 2 to 3 good days on the new flow, and after one more yes right before it.
 
 ## What changed from the plan (and why)
 
@@ -113,6 +153,10 @@ and code, text and state together are 36 MB.
    publisher later. It understands every shape the secret could take and prints only its shape.
 5. **Watchdog instead of self-re-arming chains.** A silent account or a failed workflow shows on the dashboard within
    30 minutes, whatever caused it. Fixed daily scheduled tasks replace the reminder chains in Phase 3.
+6. **One clock for the hub.** GitHub's timer cannot carry a 24/7 schedule in this repo, so the hub has its own clock
+   with one table (see "The hub clock"). It replaces the per-project clock workflows and waiting chains over time.
+7. **TikTok is checked on TikTok.** "Handed to Buffer" is not "posted". The dashboard reads each account's public
+   page and names every due post that did not appear.
 
 ## Build order (status)
 
@@ -120,7 +164,7 @@ and code, text and state together are 36 MB.
 |---|---|---|
 | urgent | Instagram posters read `IG_ACCOUNTS` | done: PR 1 merged, first direct reels live Dec 9 2026 (PT) |
 | 0 | Registry, project files, playbooks, dashboard data | done; dashboard page and HANDOFFs to come |
-| storage | The computer becomes home for all media | first copy in progress |
+| storage | The computer becomes home for all media | first copy done and checked (Dec 9 2026 PT), hourly job on; release files and long videos added Dec 10; new flow per project next |
 | 1 | One publisher for Instagram + TikTok, one queue format, Instagram Stories | next |
 | 2 | Budgets in every voice step; Instagram insights, TikTok views; first style tests | after 1 |
 | 3 | One lead-agent channel per project; fixed daily scheduled tasks; one YouTube uploader | needs Ahmad's yes per task |

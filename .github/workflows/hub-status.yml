@@ -7,9 +7,12 @@ name: Hub status
 # GitHub Pages is not rebuilt every 30 minutes. Read it at:
 #   https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json
 # history.json on the same branch keeps one snapshot a day (120 days) so the dashboard can show growth.
+# Started every 30 minutes by the hub's own clock (hub/clock.json, workflow "Hub clock"). The schedule below is only a
+# safety net: GitHub's timer fires a few times a day in this repo, whatever the cron line says.
+# TikTok is read from its public embed pages without any sign-in or key (hub/build_status.py, tiktok_public).
 on:
   schedule:
-    - cron: "4,34 * * * *"
+    - cron: "49 * * * *"
   workflow_dispatch:
   push:
     branches: [main, "hub/**"]
