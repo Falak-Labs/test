@@ -22,7 +22,7 @@ def log(m):
 
 
 def api(method, path, **kw):
-    r = requests.request(method, f"{G}/{path}", params={**kw.pop("params", {}), "access_token": TOKEN}, timeout=60, **kw)
+    r = requests.request(method, f"{G}/{path}", params=kw.pop("params", {}), headers={"Authorization": "Bearer " + TOKEN}, timeout=60, **kw)
     try:
         j = r.json()
     except Exception:
@@ -98,6 +98,29 @@ def wait_finished(cid):
     raise RuntimeError("container not FINISHED after 5 minutes")
 
 
+def next_wait():
+    """Writes how long the workflow may sleep before it must start again (empty when nothing is left to post)."""
+    now, soonest = dt.datetime.now(dt.timezone.utc), None
+    for f in glob.glob(os.path.join(HERE, "queue", "*.json")):
+        ep = json.load(open(f, encoding="utf-8"))
+        for lang in ("en", "ar"):
+            d = ep.get(lang)
+            if d and d.get("ig_direct") and d.get("at") and d.get("video"):
+                st = load(ep["slug"]).get(lang, {})
+                if st.get("media_id") or st.get("tries", 0) >= 3:
+                    continue
+                at = dt.datetime.fromisoformat(d["at"])
+                soonest = at if soonest is None or at < soonest else soonest
+    out = os.environ.get("GITHUB_OUTPUT")
+    if out:
+        with open(out, "a") as fh:
+            if soonest is None:
+                fh.write("again=false\n")
+            else:
+                m = int((soonest - now).total_seconds() / 60) - 55
+                fh.write(f"again=true\nminutes={max(5, min(170, m))}\n")
+
+
 def main():
     if not TOKEN:
         sys.exit("IG_SYSTEM_TOKEN is not set")
@@ -105,6 +128,7 @@ def main():
     todo = sorted(due_items(now), key=lambda x: x[0])
     if not todo:
         log("nothing due for Instagram in the next %d minutes" % WINDOW_MIN)
+        next_wait()
         return
     ids = account_ids()
     log("accounts found: " + ", ".join(sorted(ids)))
@@ -145,6 +169,7 @@ def main():
             save(slug, st)
             failed += 1
             log(f"{slug} {lang}: FAILED {e}")
+    next_wait()
     if failed:
         sys.exit(1)
 

@@ -14,13 +14,14 @@ on:
     - cron: "7 * * * *"
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: scary-ig
   cancel-in-progress: false
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 240
     env:
       IG_SYSTEM_TOKEN: ${{ secrets.IG_SYSTEM_TOKEN }}
     steps:
@@ -33,7 +34,15 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet requests
       - name: Post what is due to Instagram
+        id: ig
         run: python3 scary/ig_post.py
       - name: Save state
         if: always()
         run: bash scripts/save_state.sh "scary instagram $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" scary/ig_state
+      - name: Wait, then start this workflow again while posts are still waiting
+        if: always() && steps.ig.outputs.again == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep "$(( ${{ steps.ig.outputs.minutes }} * 60 ))"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/scary-ig.yml/dispatches" -f ref=main
