@@ -42,6 +42,7 @@ the changes listed under "What changed from the plan".
 | `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
 | `hub/clock.py`, `hub/clock.json` | The hub's clock and its table: which workflow starts every how many minutes | Hub (a lead agent asks the hub to add its job) |
 | `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
+| `hub/storage/media_store.py` | The temporary public copy: big files as release files instead of commits | every build and posting job |
 | `hub/storage/inventory.py` | Measures every branch (files and sizes by kind) through the GitHub API | Hub, on demand |
 | `hub/storage/history_report.py` | Read-only: what the history weighs with and without media (for the shrink plan) | runs on his computer, on demand |
 
@@ -119,6 +120,36 @@ Videos/
 It never deletes or overwrites, checks every file against git's own id, needs no password or token and stores none.
 The cron job runs a pinned copy of the tool (`_code/pc_sync.py`), so a push to this public repo cannot change what
 runs on his computer.
+
+### The media store: the temporary public copy
+
+`hub/storage/media_store.py` keeps finished videos (and any other big file a job must hand on) as files of a GitHub
+release instead of committing them. A release file is outside git, has a public link at once, and can be removed
+for good. One release a project a month: `hub-media-<project>-<year>-<month>`, its tag on the small `hub-status`
+branch so that it never pins main's history.
+
+```
+python3 hub/storage/media_store.py put  --project build-it media/ep131-velcro-en.mp4     # store, print the link
+python3 hub/storage/media_store.py url  --project build-it media/ep131-velcro-en.mp4     # the link, for a poster
+python3 hub/storage/media_store.py url  --project build-it --fallback "$OLD_LINK" media/ep131-velcro-en.mp4
+python3 hub/storage/media_store.py list --project build-it
+python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json --done done.txt [--apply]
+```
+
+- A file keeps its repo path as its name (`main__media__ep131-velcro-en.mp4`), so the computer files it exactly
+  where the same file went when it came from git, and no poster has to learn a new naming.
+- `put` checks what GitHub stored (size and sha256) and never replaces other bytes without `--replace`.
+- In a workflow: `permissions: contents: write` and `env: GH_TOKEN: ${{ github.token }}`. No other secret.
+- The life of one video: built by Actions, `put`, posted from its public link (Instagram can also take a direct
+  upload from the runner), saved on the computer within the hour, then removed here by `cleanup`.
+- `cleanup` removes a file only when three things hold: the computer's receipt lists the same sha256
+  (`_manifest/saved-from-releases.json`), the project's own list says its posting is finished, and it is at least
+  3 days old. Without `--apply` it only says what it would remove.
+- The computer holds no GitHub token, so its receipt is carried to the repo by a short daily hub check-in.
+- A project switches side by side: first `put` next to the old commit, then post from the store link with the old
+  link as `--fallback`, then stop committing the file (ignore rule), and only then let `cleanup` run.
+- "Media store test" (`media-store-test.yml`) proves all of this on GitHub with made-up files and removes its own
+  test release again.
 
 Order of the move, each step only after the one before is confirmed:
 1. inventory (done); 2. first copy on the computer, checked (done Dec 9 2026 PT: 9,628 files, 16.5 GB, every file
