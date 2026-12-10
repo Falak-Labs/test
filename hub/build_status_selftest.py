@@ -14,6 +14,7 @@ by its poster's own rules, and the other platforms are counted as before.
   - with the poster switched off (ig.direct false) the platform is counted like any other
   - a saved Buffer error (a cut-off dict in text form) shows as its message, not as a data dump, and it is dated
     by the time the post was to go out
+  - a post that is on the account already (the platform's own list of uploads) is not shown as the next post
 """
 import datetime as dt
 import json
@@ -218,6 +219,28 @@ def main():
         en = acc["en.instagram"]
         check("poster off: plain rule again", "backlog" not in en and en["waiting"] == 3
               and en["next_post"]["slug"] == "ep10-episode-time", (en["waiting"], en["next_post"]))
+
+        # 7. the platform's own list of uploads takes a finished post off the waiting list
+        def account(*posts):
+            acc = {"waiting": 0, "next_post": None}
+            for slug, minutes in posts:
+                bs.enqueue(acc, NOW + dt.timedelta(minutes=minutes), slug, "buffer")
+            return acc
+        acc = account(("due-50-min-ago", -50), ("in-2-hours", 120))
+        bs.settle(acc, [NOW - dt.timedelta(minutes=48)])
+        check("a due post that is on the account is out: the next post is the one after it",
+              acc["waiting"] == 1 and acc["next_post"]["slug"] == "in-2-hours", acc)
+        acc = account(("due-50-min-ago", -50), ("in-2-hours", 120))
+        bs.settle(acc, [NOW - dt.timedelta(hours=5)])
+        check("a due post that is not on the account stays the next post (and shows as late)",
+              acc["waiting"] == 2 and acc["next_post"]["slug"] == "due-50-min-ago", acc)
+        acc = account(("due-50-min-ago", -50))
+        bs.settle(acc, [NOW - dt.timedelta(minutes=55)])
+        check("the last waiting post went out: nothing is queued", acc["waiting"] == 0 and acc["next_post"] is None,
+              acc)
+        acc = account(("first", -100), ("second", -20), ("third", 200))
+        bs.settle(acc, [NOW - dt.timedelta(minutes=97)])
+        check("one upload settles one post only", acc["waiting"] == 2 and acc["next_post"]["slug"] == "second", acc)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]

@@ -211,6 +211,34 @@ def in_repo(path):
     return files is None or path in files
 
 
+def enqueue(acc, t, slug, via):
+    """One more post waiting on this account."""
+    acc["waiting"] += 1
+    acc.setdefault("queue_times", []).append((t, slug, via))
+    if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
+        acc["next_post"] = {"slug": slug, "at": iso(t), "via": via}
+
+
+def settle(acc, proofs):
+    """Take the posts that are out already off the waiting list. The state files learn that a post went live only
+    at the poster's next status read, so for up to 2 hours a post that is on the account would still show as the
+    next one, already late. The platform's own list of what is on the account (proofs: the upload times) settles
+    it: a due post with an upload from 15 minutes before its time to 2 hours after it is out."""
+    queue, free, out = sorted(acc.get("queue_times") or []), sorted(proofs), 0
+    while queue and queue[0][0] <= NOW:
+        t = queue[0][0]
+        hit = next((v for v in free if -900 <= (v - t).total_seconds() <= 7200), None)
+        if hit is None:
+            break                              # due and not there: it stays the next post and shows as late
+        free.remove(hit)
+        queue.pop(0)
+        out += 1
+    if out:
+        acc["waiting"] -= out
+        acc["queue_times"] = queue
+        acc["next_post"] = {"slug": queue[0][1], "at": iso(queue[0][0]), "via": queue[0][2]} if queue else None
+
+
 def backlog_settings(b):
     """The poster's own settings for a backlog platform (a block of the project's config file), or None when that
     poster is switched off or cannot be read; then the platform is counted like any other."""
@@ -540,6 +568,7 @@ def apply_tiktok(a, r):
         a["posted_24h"] = max(a.get("posted_24h") or 0, in_24h)      # an old reading still proves these posts
         return
     a["posted_24h"] = in_24h
+    settle(a, [parse_time(v["at"]) for v in vids])
     # Which posts that were due are really there? The page lists 8 to 11 ids: the newest videos, up to 3 pinned
     # ones and sometimes the account's own id. So the four oldest entries are left out and only the time since the
     # fifth oldest is judged: every video newer than that one is on the list for sure. A due post counts as there
@@ -721,9 +750,7 @@ def build_project(entry, online=True):
                 if not lu or t > parse_time(lu["at"]):
                     acc["last_unconfirmed"] = {"slug": slug, "at": iso(t), "via": ev["via"]}
             elif ev["status"] in WAITING and t:
-                acc["waiting"] += 1
-                if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
-                    acc["next_post"] = {"slug": slug, "at": iso(t), "via": ev["via"]}
+                enqueue(acc, t, slug, ev["via"])
             elif ev["status"] == "error":
                 tt = ev["tried"] or t
                 if tt and NOW - tt <= dt.timedelta(hours=24):
@@ -767,9 +794,7 @@ def build_project(entry, online=True):
             ev = evs.get((slug, lang, platform)) or {}
             if ev.get("status") == "error" and ev.get("id"):
                 continue                          # refused after the handover: it is a failure, not the next post
-            acc["waiting"] += 1
-            if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
-                acc["next_post"] = {"slug": slug, "at": iso(t), "via": "queue"}
+            enqueue(acc, t, slug, "queue")
     for b, cfg in backlogs:
         count_backlog(b, cfg, langs, accounts, evs)
     # YouTube: public feed of each channel (covers Studio uploads that no state file records)
@@ -900,6 +925,7 @@ def main():
                 a["last_post"] = {"slug": media[0].get("kind") or "post", "at": iso(parse_time(media[0]["at"])),
                                   "link": media[0].get("link"), "via": "instagram"}
                 a["posted_24h"] = sum(1 for m in media if NOW - parse_time(m["at"]) <= dt.timedelta(hours=24))
+                settle(a, [parse_time(m["at"]) for m in media])
                 a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
                                 "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments")}
                                for m in media[:8]]
@@ -921,6 +947,7 @@ def main():
     for p in projects:
         for a in p["accounts"]:
             a.pop("due_recent", None)              # working data, not for the published file
+            a.pop("queue_times", None)
     live = elevenlabs_live() if online else {}
     fresh = {h: {k: v for k, v in r.items() if k not in ("stale", "error")}
              for h, r in tt.items() if r.get("seen_at") and not r.get("stale")}
