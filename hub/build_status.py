@@ -17,6 +17,7 @@ import json
 import os
 import re
 import sys
+import time
 import xml.etree.ElementTree as ET
 
 import yaml
@@ -248,30 +249,52 @@ def instagram_stats(handles):
 
 # ---------------------------------------------------------------- history (one snapshot a day, for growth)
 
-def update_history(projects, credits=None):
-    """status/history.json: {date: {account key: {subs|followers, views}}} in the hub's time zone, 120 days kept.
-    The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day.
-    The key "_elevenlabs" keeps the day's first and latest reading of the month's used credits."""
-    path = os.path.join(ROOT, "status", "history.json")
-    hist = load_json(path) if os.path.exists(path) else {}
+def hub_today():
     try:
         from zoneinfo import ZoneInfo
-        today = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+        return NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
     except Exception:
-        today = NOW.date().isoformat()
+        return NOW.date().isoformat()
+
+
+def load_history():
+    path = os.path.join(ROOT, "status", "history.json")
+    return load_json(path) if os.path.exists(path) else {}
+
+
+def update_history(projects, credits=None, tiktok=None):
+    """status/history.json: {date: {account key: {subs|followers, views}}} in the hub's time zone, 120 days kept.
+    The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day.
+    The key "_elevenlabs" keeps the day's first reading of the month's used credits with its time, and the latest.
+    The key "_tiktok" keeps the latest good reading of each TikTok account (TikTok does not always answer)."""
+    path = os.path.join(ROOT, "status", "history.json")
+    hist = load_history()
+    today = hub_today()
     snap = hist.get(today, {})
+    kept = {}                                      # one copy of the TikTok readings, carried into today's snapshot
+    for day in sorted(hist):
+        if isinstance(hist[day], dict) and isinstance(hist[day].get("_tiktok"), dict):
+            kept.update(hist[day].pop("_tiktok"))
+    kept.update(tiktok or {})
+    if kept:
+        snap["_tiktok"] = kept
     for p in projects:
         for a in p["accounts"]:
             key = f"{p['name']}.{a['lang']}.{a['platform']}"
             v = {k: a[k] for k in ("subscribers", "followers", "recent_views", "media_count") if a.get(k) is not None}
             if v:
                 snap[key] = v
+    for day, v in hist.items():                    # a first reading without its time cannot give a daily pace
+        e = v.get("_elevenlabs") if isinstance(v, dict) else None
+        if day != today and isinstance(e, dict) and "first" in e and not e.get("first_at"):
+            e["first_time_unknown"] = e.pop("first")
     if credits and isinstance(credits.get("used"), int):
         e = dict(snap.get("_elevenlabs") or {})
-        e.setdefault("first", credits["used"])
+        if not e.get("first_at"):                  # the day's first timed reading
+            e["first"], e["first_at"] = credits["used"], iso(NOW)
         if credits["used"] < e["first"]:           # the month's counter started again during this day
-            e["first"] = 0
-        e["used"] = credits["used"]
+            e["first"], e["first_at"], e["reset_today"] = 0, iso(NOW), True
+        e["used"], e["used_at"] = credits["used"], iso(NOW)
         snap["_elevenlabs"] = e
     if snap:
         hist[today] = snap
@@ -310,14 +333,96 @@ def workflow_runs(names):
         if code != 200:
             out[wf] = {"error": f"HTTP {code}"}
             continue
-        runs = [r for r in json.loads(text).get("workflow_runs", []) if r.get("status") == "completed"]
-        if not runs:
-            out[wf] = {"last": None}
-            continue
-        r = runs[0]
-        out[wf] = {"last": r.get("updated_at"), "conclusion": r.get("conclusion"), "url": r.get("html_url"),
+        every = json.loads(text).get("workflow_runs", [])
+        runs = [r for r in every if r.get("status") == "completed"]
+        row = {"last": None}
+        if runs:
+            r = runs[0]
+            row = {"last": r.get("updated_at"), "conclusion": r.get("conclusion"), "url": r.get("html_url"),
                    "event": r.get("event"), "failures_of_last5": sum(x.get("conclusion") == "failure" for x in runs)}
+        if every and every[0].get("status") != "completed":
+            # the newest run is still going (some jobs wait for hours between posts): it replaces an older failure
+            row["running"] = {"since": every[0].get("run_started_at") or every[0].get("created_at"),
+                              "url": every[0].get("html_url")}
+        out[wf] = row
     return out
+
+
+# ---------------------------------------------------------------- TikTok (what is really on each account)
+
+TIKTOK_ID = re.compile(r'"id":"(\d{18,20})"')
+CLOCK_WORKFLOW = "hub-clock.yml"                   # the hub's own clock; GitHub's timer is not dependable here
+
+
+def tiktok_public(handles, cache=None):
+    """Per handle: followers and the newest videos, read from TikTok's public embed page (no sign-in, no key).
+    A video's id holds its upload time. When TikTok does not answer, the last good reading from history is used
+    and keeps its own "seen_at" time, so an old reading is never shown as a fresh one."""
+    out = {}
+    ua = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36",
+          "Accept-Language": "en-US,en;q=0.9"}
+    for h in handles:
+        key = h.lower()
+        code, text = http_get(f"https://www.tiktok.com/embed/@{h}", headers=ua)
+        ids = sorted(set(TIKTOK_ID.findall(text)), reverse=True) if code == 200 else []
+        m = re.search(r'"followerCount":(\d+)', text) if code == 200 else None
+        if ids or m:
+            vids = [{"id": i, "at": iso(dt.datetime.fromtimestamp(int(i) >> 32, dt.timezone.utc))} for i in ids]
+            vids.sort(key=lambda v: v["at"], reverse=True)
+            out[key] = {"seen_at": iso(NOW), "followers": int(m.group(1)) if m else None, "videos": vids[:12]}
+        elif cache and cache.get(key):
+            out[key] = {**cache[key], "stale": True, "error": f"HTTP {code}" if code != 200 else "no videos listed"}
+        else:
+            out[key] = {"error": f"HTTP {code}" if code != 200 else "no videos listed"}
+        time.sleep(1)
+    return out
+
+
+def apply_tiktok(a, r):
+    """Put TikTok's own numbers on the account row. They win over the state files, which only know what was
+    handed to Buffer."""
+    if not r or not r.get("seen_at"):
+        if r and r.get("error"):
+            a["tiktok_error"] = r["error"]
+        return
+    seen = parse_time(r["seen_at"])
+    if r.get("followers") is not None:
+        a["followers"] = r["followers"]
+    vids = r.get("videos") or []
+    a["on_tiktok"] = {"seen_at": r["seen_at"], "newest": [v["at"] for v in vids[:8]]}
+    if r.get("stale"):
+        a["on_tiktok"]["stale"], a["tiktok_error"] = True, r.get("error")
+    if not vids:
+        return
+    top, old = vids[0], parse_time((a.get("last_post") or {}).get("at"))
+    if not old or parse_time(top["at"]) >= old - dt.timedelta(minutes=15):
+        a["last_post"] = {"slug": "video", "at": top["at"], "via": "tiktok",
+                          "link": f"https://www.tiktok.com/@{a.get('handle')}/video/{top['id']}"}
+    in_24h = sum(1 for v in vids if NOW - parse_time(v["at"]) <= dt.timedelta(hours=24))
+    if r.get("stale") or not seen or NOW - seen > dt.timedelta(hours=3):
+        a["posted_24h"] = max(a.get("posted_24h") or 0, in_24h)      # an old reading still proves these posts
+        return
+    a["posted_24h"] = in_24h
+    # Which posts that were due are really there? The page lists 8 to 11 ids: the newest videos, up to 3 pinned
+    # ones and sometimes the account's own id. So the four oldest entries are left out and only the time since the
+    # fifth oldest is judged: every video newer than that one is on the list for sure. A due post counts as there
+    # when a video of its own appeared from 15 minutes before its time to 2 hours after it (Buffer adds minutes).
+    times = sorted(parse_time(v["at"]) for v in vids)
+    if len(times) < 5:
+        return
+    start = max(NOW - dt.timedelta(hours=72), times[4])
+    due = sorted((t, slug) for slug, t in ((s, parse_time(x)) for s, x in (a.get("due_recent") or {}).items())
+                 if t and t > start)
+    free, missing = [v for v in times if v > start - dt.timedelta(minutes=15)], []
+    for t, slug in due:
+        hit = next((v for v in free if -900 <= (v - t).total_seconds() <= 7200), None)
+        if hit is None:
+            missing.append({"slug": slug, "at": iso(t)})
+        else:
+            free.remove(hit)
+    a["on_tiktok"]["judged_since"] = iso(start)
+    a["on_tiktok"]["due"] = len(due)
+    a["on_tiktok"]["missing"] = missing
 
 
 # ---------------------------------------------------------------- budgets
@@ -347,15 +452,19 @@ def elevenlabs_live():
 
 
 def credit_pace(hist, today):
-    """Credits used per day, measured from the daily readings in history (up to the last 7 full days)."""
-    days = sorted(d for d, v in hist.items() if isinstance(v, dict) and isinstance((v.get("_elevenlabs") or {}).get("first"), int)
-                  and d <= today)
+    """Credits used per day, measured between the first timed readings of consecutive days (up to the last 7).
+    A step counts only when the two readings are 18 to 54 hours apart, so a half day never passes for a day."""
+    rows = []
+    for d, v in sorted(hist.items()):
+        e = (v.get("_elevenlabs") or {}) if isinstance(v, dict) else {}
+        t = parse_time(e.get("first_at"))
+        if d <= today and isinstance(e.get("first"), int) and t:
+            rows.append((t, e["first"], bool(e.get("reset_today"))))
     steps = []
-    for a, b in zip(days, days[1:]):
-        gap = (dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days
-        diff = hist[b]["_elevenlabs"]["first"] - hist[a]["_elevenlabs"]["first"]
-        if gap >= 1 and diff >= 0:                 # a negative step is the monthly reset: skip it
-            steps.append(diff / gap)
+    for (ta, fa, _ra), (tb, fb, rb) in zip(rows, rows[1:]):
+        hours = (tb - ta).total_seconds() / 3600
+        if 18 <= hours <= 54 and fb >= fa and not rb:      # a lower reading is the monthly reset: skip it
+            steps.append((fb - fa) / hours * 24)
     steps = steps[-7:]
     return (round(sum(steps) / len(steps)) if steps else None), len(steps)
 
@@ -388,12 +497,8 @@ def elevenlabs(live=None):
     elif live.get("error"):
         out["live_error"] = live["error"]
     policy = out["until_reset"]
-    hist = load_json(os.path.join(ROOT, "status", "history.json"))
-    try:
-        from zoneinfo import ZoneInfo
-        today = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
-    except Exception:
-        today = NOW.date().isoformat()
+    hist = load_history()
+    today = hub_today()
     measured, n = credit_pace(hist, today)
     first_today = ((hist.get(today) or {}).get("_elevenlabs") or {}).get("first")
     if isinstance(first_today, int) and isinstance(out.get("used"), int):
@@ -463,6 +568,9 @@ def build_project(entry, online=True):
                 continue
             seen[(slug, lang, platform)] = ev["status"]
             t = ev["at"]
+            if platform == "tiktok" and t and ev["status"] in SENT | WAITING \
+                    and dt.timedelta(hours=2) <= NOW - t <= dt.timedelta(hours=72):
+                acc.setdefault("due_recent", {})[slug] = iso(t)
             if ev["status"] in SENT and t:
                 if not acc["last_post"] or t > parse_time(acc["last_post"]["at"]):
                     acc["last_post"] = {"slug": slug, "at": iso(t), "link": ev["link"], "via": ev["via"]}
@@ -482,6 +590,9 @@ def build_project(entry, online=True):
                 if tt and NOW - tt <= dt.timedelta(hours=24):
                     acc["failed_24h"] += 1
                     acc["last_error"] = {"slug": slug, "at": iso(tt), "error": (ev["error"] or "")[:200]}
+                    why = (ev["error"] or "no reason recorded")[:90]
+                    acc.setdefault("fail_reasons", {})
+                    acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
     ledger = src.get("youtube_ledger")
     if ledger:                                    # Build-It's own record of Studio uploads
         by_name = {(v or {}).get("account_name", "").lower(): k for k, v in (p.get("langs") or {}).items()}
@@ -547,11 +658,23 @@ def warnings(projects, wf, budget):
         for a in p["accounts"]:
             label = f"{p['title']} {a['lang']} {a['platform']}"
             if a["failed_24h"]:
+                reasons = sorted((a.get("fail_reasons") or {}).items(), key=lambda kv: -kv[1])
+                why = "; ".join(f"{n} x {r}" for r, n in reasons[:3]) or "no reason recorded"
                 out.append({"level": "error", "project": p["name"],
-                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {(a['last_error'] or {}).get('error', '')[:120]}"})
+                            "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300]})
             last = parse_time((a["last_post"] or {}).get("at"))
             lu = parse_time((a.get("last_unconfirmed") or {}).get("at"))
-            if lu and (not last or lu > last):
+            live = a.get("on_tiktok") and not a["on_tiktok"].get("stale")
+            if live:
+                # TikTok itself was read: a post that was due and is not on the account did not go out
+                gone = a["on_tiktok"].get("missing") or []
+                if gone:
+                    when = ", ".join(f"{parse_time(g['at']):%b %-d %H:%M}" for g in gone[:4])
+                    out.append({"level": "error", "project": p["name"],
+                                "text": f"{label}: {len(gone)} of the {a['on_tiktok'].get('due')} posts due lately did not "
+                                        f"appear on TikTok within 2 hours of their time (due {when}"
+                                        f"{' and more' if len(gone) > 4 else ''} UTC)"})
+            elif lu and (not last or lu > last):
                 last = lu
             if not last or NOW - last > dt.timedelta(hours=36):
                 out.append({"level": "warn", "project": p["name"],
@@ -559,9 +682,18 @@ def warnings(projects, wf, budget):
             if a["platform"] != "youtube" and not a["next_post"]:
                 out.append({"level": "warn", "project": p["name"], "text": f"{label}: nothing queued"})
     for name, r in wf.items():
-        if r.get("conclusion") == "failure":
+        going = parse_time((r.get("running") or {}).get("since"))
+        if name == CLOCK_WORKFLOW:
+            if not r.get("error") and not r.get("running"):
+                out.append({"level": "error", "project": "hub", "link": r.get("url"),
+                            "text": "the hub clock is not running: timed jobs start only when GitHub's own timer fires "
+                                    f"(last clock run ended {r.get('last') or 'never'})"})
+        elif r.get("conclusion") == "failure" and not r.get("running"):
             out.append({"level": "error", "project": "hub", "text": f"workflow {name}: last run failed ({r.get('last')})",
                         "link": r.get("url")})
+        elif going and NOW - going > dt.timedelta(hours=7):   # GitHub ends a job after 6 hours
+            out.append({"level": "warn", "project": "hub", "link": r["running"].get("url"),
+                        "text": f"workflow {name}: a run has been going for {int((NOW - going).total_seconds() // 3600)} h"})
     left = budget.get("left")
     if left is not None and budget.get("warn_below_month") and left < budget["warn_below_month"]:
         out.append({"level": "error", "project": "hub", "text": f"ElevenLabs: only {left} characters left this month"})
@@ -611,14 +743,37 @@ def main():
                 views = [m["views"] for m in media if m.get("views") is not None]
                 if views:
                     a["recent_views"], a["recent_videos"] = sum(views), len(views)
+    tt_handles = [a["handle"] for p in projects if p["enabled"] for a in p["accounts"]
+                  if a["platform"] == "tiktok" and a.get("handle")]
+    tt = {}
+    if online and tt_handles and os.environ.get("HUB_TIKTOK", "1") != "0":
+        cache, hist0 = {}, load_history()
+        for day in sorted(hist0):
+            cache.update((hist0[day].get("_tiktok") or {}) if isinstance(hist0[day], dict) else {})
+        tt = tiktok_public(tt_handles, cache)
+        for p in projects:
+            for a in p["accounts"]:
+                if a["platform"] == "tiktok" and a.get("handle"):
+                    apply_tiktok(a, tt.get(a["handle"].lower()))
+    for p in projects:
+        for a in p["accounts"]:
+            a.pop("due_recent", None)              # working data, not for the published file
     live = elevenlabs_live() if online else {}
-    history_days = update_history(projects, live) if online else 0
-    wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]})
+    fresh = {h: {k: v for k, v in r.items() if k not in ("stale", "error")}
+             for h, r in tt.items() if r.get("seen_at") and not r.get("stale")}
+    history_days = update_history(projects, live, fresh) if online else 0
+    wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]} | {CLOCK_WORKFLOW})
     wf = workflow_runs(wf_names) if online else {}
+    clock = wf.get(CLOCK_WORKFLOW) or {}
+    if clock.get("error"):
+        wf.pop(CLOCK_WORKFLOW, None)               # not readable (or not on main yet): no row in the jobs table
     budget = elevenlabs(live)
     data = {
         "generated": iso(NOW), "timezone": (reg.get("hub") or {}).get("timezone", "America/Los_Angeles"),
         "history_days": history_days,
+        # the hub's own clock (hub/clock.py). "on": None means it could not be read or does not exist yet
+        "clock": {"on": None if clock.get("error") or not clock else bool(clock.get("running")),
+                  "since": (clock.get("running") or {}).get("since"), "last_end": clock.get("last")},
         "projects": projects, "workflows": wf, "elevenlabs": budget, "buffer_quota": buffer_quota(),
         "youtube_timetable": load_yaml(os.path.join(ROOT, "hub", "youtube-timetable.yml")).get("slots", []),
         "youtube_partner_bar": {"until_2027_02_01": "1,000 subscribers + 4,000 watch hours in 12 months",

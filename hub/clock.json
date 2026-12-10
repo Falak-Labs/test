@@ -1,0 +1,7 @@
+{
+  "_about": "The hub clock's table (hub/clock.py, workflow Hub clock). Each job: a workflow file in .github/workflows that has workflow_dispatch, started every every_minutes (5 to 1440), at_minute past the hour for a 30 or 60 minute rhythm. A job must be safe to start twice. Changes on main are picked up within 5 minutes. enabled false stops the clock.",
+  "enabled": true,
+  "jobs": [
+    {"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4}
+  ]
+}
