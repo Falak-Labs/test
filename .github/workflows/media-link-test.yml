@@ -1,19 +1,16 @@
 name: Media link test
-# Posts nothing. Checks that Instagram can fetch a finished video from a temporary public link, now that videos are
-# to leave git: the link in hub/storage/test-url.txt is a GitHub release file, written the way the media store
-# hands links out. The test creates an Instagram container and never publishes it (hub/storage/ig_upload_test.py);
-# Instagram drops the container after 24 hours.
-# Results of Dec 10 2026: the release link was accepted in every run. The other way, a direct upload of the file's
-# bytes from the runner with no link at all, worked once and then answered HTTP 400 (ProcessingFailedError) three
-# times with two different videos. Nothing in the hub relies on it. It can still be tried by hand: Run workflow
-# with "direct" switched on.
+# Posts nothing. Checks how a finished video can reach Instagram once videos no longer live in git
+# (hub/storage/ig_upload_test.py). Each way creates an Instagram container and never publishes it; Instagram drops
+# the container after 24 hours.
+#   1. a direct upload of the file's bytes from the runner, with no public link at all;
+#   2. Instagram fetches a temporary public link: the one in hub/storage/test-url.txt, a GitHub release file written
+#      the way the media store hands links out.
+# Results of Dec 10 2026: way 2 was accepted in every run, on both Build-It accounts. Way 1 worked once (07:12 UTC)
+# and has answered HTTP 400 "ProcessingFailedError" since (five runs, two videos, both accounts), with a request
+# that matches Meta's documentation. The media store uses way 2 only; nothing in the hub relies on way 1.
 on:
   workflow_dispatch:
     inputs:
-      direct:
-        description: "Also try a direct upload of the file's bytes from the runner (no public link)"
-        type: boolean
-        default: false
       handle:
         description: "Instagram account to test on (congratsengineer or kef.tenbeni)"
         default: "congratsengineer"
@@ -26,7 +23,7 @@ on:
 permissions:
   contents: read
 concurrency:
-  group: media-link-test
+  group: media-link-test-${{ github.event_name }}
   cancel-in-progress: true
 jobs:
   test:
@@ -34,7 +31,7 @@ jobs:
     timeout-minutes: 15
     env:
       HANDLE: ${{ inputs.handle || 'congratsengineer' }}
-      VIDEO: media/ep168-stiletto-en.mp4
+      VIDEO: media/ep131-velcro-en.mp4
     steps:
       - uses: actions/checkout@v4      # only the few files the test reads (the full repo is ~6 GB)
         with:
@@ -43,14 +40,13 @@ jobs:
             hub/storage
             state/ig-accounts.json
             yallah/config.json
-            media/ep168-stiletto-en.mp4
+            media/ep131-velcro-en.mp4
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install --quiet requests
-      - name: Direct upload from the runner, only when asked for by hand (never published)
-        if: github.event_name == 'workflow_dispatch' && inputs.direct
+      - name: Direct upload from the runner (no public link, never published)
         env:
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
           IG_BUSINESS_ID: "4319185338171002"

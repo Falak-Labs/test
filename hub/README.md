@@ -149,9 +149,11 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
   hour, then removed here by `cleanup`.
 - Who can read such a link (it answers 302, then the bytes come as `application/octet-stream` from a signed
   address; a HEAD request on that address answers 401, a GET works): Instagram fetched a release link in every
-  test run of Dec 10 2026 ("Media link test", nothing published). Buffer: asked of the Buffer chat on Dec 10, answer
-  open. A direct upload from the runner to Instagram, with no link at all, worked once and failed three times that
-  day, so nothing relies on it.
+  test run of Dec 10 2026, on both Build-It accounts ("Media link test", nothing published). Buffer: asked of the
+  Buffer chat on Dec 10, answer open. A direct upload from the runner to Instagram, with no link at all, worked
+  once that day and has answered HTTP 400 since (five runs, two videos, both accounts, request as Meta documents
+  it), so nothing relies on it. That step of the test is red until Instagram takes such uploads again or the owner
+  drops it.
 - Who cannot: a web page. A release link carries no `access-control-allow-origin` header (a raw link has `*`), and
   the YouTube Studio route downloads the video inside the Studio page (`youtube/desk_fast.js`). That route keeps
   its throwaway `uploads` branch until the YouTube uploader reads from the computer's own copy.
