@@ -70,6 +70,30 @@ def iso(t):
     return t.astimezone(dt.timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z") if t else None
 
 
+_ERR_FIELD = r"""['"]%s['"]\s*:\s*(?:'((?:[^'\\]|\\.)*)|"((?:[^"\\]|\\.)*))"""
+
+
+def error_parts(text):
+    """(message, detail) of a poster's saved error. Buffer's errors are saved as a Python dict in text form, often cut
+    off in the middle: {'message': '...', 'rawError': '...'. Anything else comes back whole as the message."""
+    s = str(text or "").strip()
+    found = {}
+    for key in ("message", "rawError"):
+        m = re.search(_ERR_FIELD % key, s, re.S)
+        if m:
+            v = m.group(1) if m.group(1) is not None else m.group(2)
+            found[key] = re.sub(r"\\(.)", r"\1", v).strip()
+    if not found.get("message"):
+        return s, ""
+    return found["message"], found.get("rawError", "")
+
+
+def first_sentence(text, limit=90):
+    """The first sentence of an error message: the part that is the same for every post with that error."""
+    m = re.match(r"(.+?[.!?])(\s|$)", text, re.S)
+    return (m.group(1) if m else text)[:limit]
+
+
 def http_get(url, headers=None, timeout=20):
     try:
         import requests
@@ -96,10 +120,15 @@ def events_from_state(src):
                                              "publishing" if t.get("container") else "")
                 when = t.get("sentAt") or t.get("planned") or t.get("dueAt") or t.get("at") or t.get("triedAt") \
                     or t.get("created")
+                # when a failure happened: the poster's own try, else the time Buffer was to publish (a post handed
+                # over a day ahead fails at its time, not when it was handed over), else the handover
+                due = parse_time(t.get("dueAt") or t.get("planned"))
+                tried = parse_time(t.get("triedAt") or t.get("at")) or (due if due and due <= NOW else None) \
+                    or parse_time(t.get("created"))
                 yield slug, lang, platform, {
                     "status": status, "at": parse_time(when), "link": t.get("link"),
                     "error": t.get("error") or t.get("lastError"), "via": t.get("via") or "buffer",
-                    "tried": parse_time(t.get("triedAt") or t.get("at") or t.get("created")),
+                    "tried": tried,
                     # the file's own words, for posters that decide by them (count_backlog)
                     "raw": t.get("status"), "id": t.get("id"), "sent": parse_time(t.get("sentAt"))}
         elif fmt == "lang-json":                 # scary/ig_state: {lang: {container, media_id, link, published, error}}
@@ -699,8 +728,12 @@ def build_project(entry, online=True):
                 tt = ev["tried"] or t
                 if tt and NOW - tt <= dt.timedelta(hours=24):
                     acc["failed_24h"] += 1
-                    acc["last_error"] = {"slug": slug, "at": iso(tt), "error": (ev["error"] or "")[:200]}
-                    why = (ev["error"] or "no reason recorded")[:90]
+                    msg, detail = error_parts(ev["error"])
+                    if not acc["last_error"] or tt >= parse_time(acc["last_error"]["at"]):
+                        acc["last_error"] = {"slug": slug, "at": iso(tt), "error": msg[:200]}
+                        if detail:                 # the platform's own words, where the poster kept them
+                            acc["last_error"]["detail"] = detail[:300]
+                    why = first_sentence(msg) or "no reason recorded"
                     acc.setdefault("fail_reasons", {})
                     acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
     ledger = src.get("youtube_ledger")
@@ -731,6 +764,9 @@ def build_project(entry, online=True):
                 continue
             if seen.get((slug, lang, platform)) in SENT | WAITING:
                 continue
+            ev = evs.get((slug, lang, platform)) or {}
+            if ev.get("status") == "error" and ev.get("id"):
+                continue                          # refused after the handover: it is a failure, not the next post
             acc["waiting"] += 1
             if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
                 acc["next_post"] = {"slug": slug, "at": iso(t), "via": "queue"}

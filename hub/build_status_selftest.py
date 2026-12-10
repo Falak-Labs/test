@@ -12,6 +12,8 @@ by its poster's own rules, and the other platforms are counted as before.
     (the hub job's checkout is sparse)
   - the next post is one gap after the last one; a late backlog raises a warning, a missed turn an error
   - with the poster switched off (ig.direct false) the platform is counted like any other
+  - a saved Buffer error (a cut-off dict in text form) shows as its message, not as a data dump, and it is dated
+    by the time the post was to go out
 """
 import datetime as dt
 import json
@@ -29,6 +31,9 @@ import build_status as bs  # noqa: E402
 
 NOW = bs.NOW
 checks = []
+# how yallah/post_due.py and scripts/post.py save a Buffer error: a Python dict as text, cut off in the middle
+REFUSED = ("{'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your "
+           "content and try again.', 'rawError': 'Failed to create media container for tiktok: Tiktok updat")
 
 
 def check(name, ok, note=""):
@@ -107,6 +112,14 @@ def fixture(root, last_sent_minutes_ago=30, direct=True):
     post(root, "ep09-sparse", 9, date=day(0),                                      # in the commit, not on disk
          en={"at": {"default": ahead(hours=9), "instagram": ahead(hours=2)}})
     post(root, "ep10-episode-time", 10, date=day(0), at=ago(hours=1), en={})       # the episode's own at:
+    post(root, "ep12-refused", 12, date=day(0), en={"at": ago(hours=3)}, state={   # Buffer's error, cut off as saved
+        "en.instagram": {"via": "ig-direct", "status": "sent", "sentAt": ago(hours=5), "link": "https://x/12"},
+        "en.tiktok": {"id": "b3", "status": "error", "dueAt": ago(hours=3), "created": ago(hours=30),
+                      "error": REFUSED}})
+    post(root, "ep02-refused-lately", 2, date=day(0), en={"at": ago(hours=1)}, state={   # refused an hour ago
+        "en.instagram": {"via": "ig-direct", "status": "sent", "sentAt": ago(hours=6), "link": "https://x/2"},
+        "en.tiktok": {"id": "b4", "status": "error", "dueAt": ago(hours=1), "created": ago(hours=20),
+                      "error": REFUSED}})
     os.remove(os.path.join(root, "media", "ep08-novideo-en.mp4"))
     git(root, "init", "-q")
     git(root, "add", "-A")
@@ -156,6 +169,23 @@ def main():
         texts = [w["text"] for w in bs.warnings([p], {}, {})]
         check("no 'nothing queued' for the backlog accounts", not any("instagram: nothing queued" in t for t in texts),
               texts)
+
+        le = tt.get("last_error") or {}
+        check("a saved Buffer error shows as its message, with the platform's words beside it",
+              le.get("error", "").startswith("TikTok flagged this post") and "{" not in le.get("error", "")
+              and le.get("detail", "").startswith("Failed to create media container"), le)
+        check("a post handed to Buffer a day ahead fails at its time, not at the handover; the last error is the "
+              "latest one, whatever the file order",
+              tt["failed_24h"] == 2 and le.get("slug") == "ep02-refused-lately"
+              and minutes_from_now(le.get("at")) == -60, (tt["failed_24h"], le))
+        check("a post refused after the handover is a failure, not the next post",
+              tt["waiting"] == 3 and tt["next_post"]["slug"] == "ep10-episode-time", (tt["waiting"], tt["next_post"]))
+        check("the warning names the reason in one sentence",
+              "Demo en tiktok: 2 failed post(s) in 24 h: 2 x TikTok flagged this post as potential spam and blocked it "
+              "from publishing." in texts, texts)
+        check("an error that is plain text stays as it is",
+              bs.error_parts("container ERROR: not ready") == ("container ERROR: not ready", "")
+              and bs.error_parts(None) == ("", ""))
 
         # 2. git cannot say which videos exist: unknown counts as there (never an empty queue by mistake)
         bs._REPO_FILES["media"] = None
