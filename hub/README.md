@@ -151,9 +151,9 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
   address; a HEAD request on that address answers 401, a GET works): Instagram fetched a release link in every
   test run of Dec 10 2026, on both Build-It accounts ("Media link test", nothing published). Buffer: asked of the
   Buffer chat on Dec 10, answer open. A direct upload from the runner to Instagram, with no link at all, worked
-  once that day and has answered HTTP 400 since (five runs, two videos, both accounts, request as Meta documents
-  it), so nothing relies on it. That step of the test is red until Instagram takes such uploads again or the owner
-  drops it.
+  once that day and has answered HTTP 400 since (six runs, two videos, both accounts, request as Meta documents
+  it), so nothing relies on it. The owner took that step out of the automatic check on Dec 10 2026; it runs only
+  when "Media link test" is started by hand with "direct" switched on.
 - Who cannot: a web page. A release link carries no `access-control-allow-origin` header (a raw link has `*`), and
   the YouTube Studio route downloads the video inside the Studio page (`youtube/desk_fast.js`). That route keeps
   its throwaway `uploads` branch until the YouTube uploader reads from the computer's own copy.
