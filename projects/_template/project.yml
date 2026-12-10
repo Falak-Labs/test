@@ -13,7 +13,7 @@ sources:                  # new projects use the hub layout directly
   queue:   {format: hub-queue,    glob: "projects/my-project/queue/*.yml"}
   state:   [{format: targets-json, glob: "projects/my-project/state/posts/*.json"}]
 workflows: []
-routines: []              # fixed daily cron, model claude-sonnet-5-5 at medium effort, one runbook each
+routines: []              # {name, kind: routine, id: trig_..., at: "HH:MM"}: fixed daily schedule, Sonnet 5.5 medium, one runbook each
 daily_output: ""
 youtube_slot: ""          # a free slot from hub/youtube-timetable.yml
 budget:

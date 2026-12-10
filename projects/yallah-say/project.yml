@@ -16,7 +16,7 @@ sources:
   state:   [{format: targets-json, glob: "yallah/state/ep*.json"}]
 workflows: [yallah-post.yml, yallah-produce.yml, yallah-v2.yml, yallah-art.yml]
 routines:
-  - {id: trig_01FfB2mvimGbjgT5EGCvwAWM, name: daily run, at: "19:20 PT", kind: self-re-arming reminder}
+  - {name: Daily run (needs alex-EVO-X3), kind: reminder, match: "^Yallah Say Day", at: "19:20"}
 daily_output: 3 lessons x 2 dialects = 6 Shorts + 2 long videos
 youtube_slot: "19:30-20:30 PT (Ma, then Pa)"
 budget:

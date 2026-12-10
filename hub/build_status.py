@@ -54,6 +54,7 @@ def parse_time(v):
     if isinstance(v, dt.date):
         return dt.datetime.combine(v, dt.time(0), dt.timezone.utc)
     s = str(v).strip().replace("Z", "+00:00")
+    s = re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", s)            # Meta writes +0000
     if re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d\+00:00", s):
         s = s.replace("+00:00", ":00+00:00")
     try:
@@ -170,9 +171,121 @@ def youtube_subscribers(channel_id):
                           headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9"})
     if code != 200:
         return None
-    m = re.search(r'"subscriberCountText":\{[^}]*?"simpleText":"([^"]+)"', text) or \
-        re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', text)
-    return m.group(1) if m else None
+    m = re.search(r'"subscriberCountText":\{.{0,300}?"simpleText":"([^"]+)"', text, re.S) or \
+        re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', text) or \
+        re.search(r'"([0-9.,]+[KMB]? subscribers?)"', text)
+    return parse_count(m.group(1)) if m else None
+
+
+def parse_count(text):
+    """'69 subscribers' -> 69, '1,234 subscribers' -> 1234, '1.2K subscribers' -> 1200. None if it is not a count."""
+    m = re.match(r"\s*([\d.,]+)\s*([KMB]?)", str(text).replace("\u00a0", " "))
+    if not m:
+        return None
+    num, unit = m.group(1), m.group(2)
+    try:
+        if unit:
+            return int(round(float(num.replace(",", "")) * {"K": 1e3, "M": 1e6, "B": 1e9}[unit]))
+        return int(re.sub(r"[.,]", "", num))
+    except ValueError:
+        return None
+
+
+# ---------------------------------------------------------------- Instagram numbers from Meta (needs IG_ACCOUNTS)
+
+def instagram_stats(handles):
+    """Per handle: followers, number of posts, today's publishing quota and the latest posts with their links.
+    Only when the secret IG_ACCOUNTS is in the environment (GitHub Actions) and scripts/ig_secret.py exists.
+    The token is never printed; error texts come back masked."""
+    if not os.environ.get("IG_ACCOUNTS"):
+        return {}
+    sys.path.insert(0, os.path.join(ROOT, "scripts"))
+    try:
+        import ig_secret
+    except ImportError:
+        return {}
+    creds = ig_secret.load()
+    if not creds.any_token():
+        return {}
+    ids = ig_secret.resolve_ids(creds, handles, save=False)
+    out = {}
+    for h in handles:
+        i = ids.get(h.lower())
+        if not i:
+            out[h.lower()] = {"error": "account id not found"}
+            continue
+        tok, row = creds.token_for(h), {}
+        try:
+            a = ig_secret.graph(creds, "GET", i, token=tok, fields="followers_count,media_count")
+            row["followers"], row["media_count"] = a.get("followers_count"), a.get("media_count")
+        except RuntimeError as e:
+            row["error"] = str(e)[:160]
+        try:
+            q = ig_secret.graph(creds, "GET", f"{i}/content_publishing_limit", token=tok, fields="quota_usage,config")
+            q = (q.get("data") or [{}])[0]
+            row["quota_used"], row["quota_total"] = q.get("quota_usage"), (q.get("config") or {}).get("quota_total")
+        except RuntimeError as e:
+            row.setdefault("error", str(e)[:160])
+        base = "id,permalink,timestamp,media_product_type,like_count,comments_count"
+        media = None
+        for fields in (base + ",insights.metric(views,reach)", base):      # views need insights; fall back without
+            try:
+                media = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, fields=fields, limit=12).get("data", [])
+                break
+            except RuntimeError as e:
+                row["media_note"] = str(e)[:160]
+        if media is not None:
+            row["media"] = []
+            for m in media:
+                ins = {d.get("name"): (d.get("values") or [{}])[0].get("value")
+                       for d in ((m.get("insights") or {}).get("data") or [])}
+                row["media"].append({"link": m.get("permalink"), "at": m.get("timestamp"), "kind": m.get("media_product_type"),
+                                     "likes": m.get("like_count"), "comments": m.get("comments_count"),
+                                     "views": ins.get("views"), "reach": ins.get("reach")})
+        out[h.lower()] = row
+    return out
+
+
+# ---------------------------------------------------------------- history (one snapshot a day, for growth)
+
+def update_history(projects):
+    """status/history.json: {date: {account key: {subs|followers, views}}} in the hub's time zone, 120 days kept.
+    The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day."""
+    path = os.path.join(ROOT, "status", "history.json")
+    hist = load_json(path) if os.path.exists(path) else {}
+    try:
+        from zoneinfo import ZoneInfo
+        today = NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+    except Exception:
+        today = NOW.date().isoformat()
+    snap = hist.get(today, {})
+    for p in projects:
+        for a in p["accounts"]:
+            key = f"{p['name']}.{a['lang']}.{a['platform']}"
+            v = {k: a[k] for k in ("subscribers", "followers", "recent_views", "media_count") if a.get(k) is not None}
+            if v:
+                snap[key] = v
+    if snap:
+        hist[today] = snap
+    for day in sorted(hist)[:-120]:
+        del hist[day]
+    days = sorted(d for d in hist if d < today)
+    for p in projects:
+        for a in p["accounts"]:
+            key = f"{p['name']}.{a['lang']}.{a['platform']}"
+            metric = "subscribers" if a["platform"] == "youtube" else "followers"
+            now_v = a.get(metric)
+            if now_v is None:
+                continue
+            for label, back in (("change_1d", 1), ("change_7d", 7)):
+                target = (dt.date.fromisoformat(today) - dt.timedelta(days=back)).isoformat()
+                older = [d for d in days if d <= target]
+                if older and hist[older[-1]].get(key, {}).get(metric) is not None:
+                    a[label] = now_v - hist[older[-1]][key][metric]
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fh:
+        json.dump(hist, fh, ensure_ascii=False, indent=0, sort_keys=True)
+    return len(hist)
 
 
 # ---------------------------------------------------------------- workflows (GitHub Actions)
@@ -322,7 +435,10 @@ def build_project(entry, online=True):
                 continue
             if feed:
                 top = feed[0]
-                acc["last_post"] = {"slug": top["title"], "at": top["published"], "link": top["link"], "via": "youtube"}
+                acc["last_post"] = {"slug": top["title"], "at": iso(parse_time(top["published"])), "link": top["link"],
+                                    "via": "youtube"}
+                acc["recent"] = [{"at": iso(parse_time(v["published"])), "link": v["link"], "title": v["title"],
+                                  "views": v["views"]} for v in feed[:8]]
                 acc["posted_24h"] = sum(1 for v in feed if (t := parse_time(v["published"])) and NOW - t <= dt.timedelta(hours=24))
                 acc["recent_views"] = sum(v["views"] or 0 for v in feed)
                 acc["recent_videos"] = len(feed)
@@ -377,11 +493,37 @@ def main():
     online = os.environ.get("HUB_OFFLINE") != "1"
     reg = load_yaml(os.path.join(ROOT, "projects.yml"))
     projects = [build_project(e, online) for e in reg.get("projects", [])]
+    ig_handles = [a["handle"] for p in projects if p["enabled"] for a in p["accounts"] if a["platform"] == "instagram"]
+    ig = instagram_stats(ig_handles) if online else {}
+    for p in projects:
+        for a in p["accounts"]:
+            row = ig.get(str(a.get("handle", "")).lower()) if a["platform"] == "instagram" else None
+            if not row:
+                continue
+            for k in ("followers", "media_count", "quota_used", "quota_total"):
+                if row.get(k) is not None:
+                    a[k] = row[k]
+            if row.get("error"):
+                a["api_error"] = row["error"]
+            media = [m for m in row.get("media") or [] if parse_time(m.get("at"))]
+            if media:                              # what is really on the account, whichever route posted it
+                media.sort(key=lambda m: parse_time(m["at"]), reverse=True)
+                a["last_post"] = {"slug": media[0].get("kind") or "post", "at": iso(parse_time(media[0]["at"])),
+                                  "link": media[0].get("link"), "via": "instagram"}
+                a["posted_24h"] = sum(1 for m in media if NOW - parse_time(m["at"]) <= dt.timedelta(hours=24))
+                a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
+                                "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments")}
+                               for m in media[:8]]
+                views = [m["views"] for m in media if m.get("views") is not None]
+                if views:
+                    a["recent_views"], a["recent_videos"] = sum(views), len(views)
+    history_days = update_history(projects) if online else 0
     wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]})
     wf = workflow_runs(wf_names) if online else {}
     budget = elevenlabs()
     data = {
         "generated": iso(NOW), "timezone": (reg.get("hub") or {}).get("timezone", "America/Los_Angeles"),
+        "history_days": history_days,
         "projects": projects, "workflows": wf, "elevenlabs": budget, "buffer_quota": buffer_quota(),
         "youtube_timetable": load_yaml(os.path.join(ROOT, "hub", "youtube-timetable.yml")).get("slots", []),
         "youtube_partner_bar": {"until_2027_02_01": "1,000 subscribers + 4,000 watch hours in 12 months",
