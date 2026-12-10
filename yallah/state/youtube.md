@@ -133,3 +133,10 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - pa: 55/56/57 uploaded 3:30 / 8:00 / 11:00 (ids not recorded), long vAP_ezqAcp8 (7:00)
 - Dec 7 videos verified Public on both channels.
 - Notes: kids phrase tweaks (55 "It is very big.", 57 "Yummy!") after take-not-intact failures. Window now 1568x765 frame: Shorts dialog date (515,458), time (645,458), heading click (800,180), Dec 9 cell (558,286) when Studio's today is Dec 7/8 (screenshot first). Edit page (longs / fixes): date field (912,575) or (912,608), Dec 9 cell (956,402) or (956,435), time (1040,575/608), Done (1279,705), Save (1038,81). A calendar click can miss: always verify "will be set to" text; ma-56 and ma-57 needed fixing on the edit page. Studio may briefly say "no permission": wait and retry. pa channel id is UCXJLd8EVa_XOLnQwnfxtoxw. Generator template: /tmp/gen19.py.
+
+## Day 20 (Dec 10) — scheduled, lessons 58–60 (Chocolate / Wednesday / Honest)
+- ma: Shorts 58/59/60 at 5:00 / 10:30 / 13:30 PT, long RM7l2rVv10U (9:00); pa: Shorts 3:30 / 8:00 / 11:00, long w-ua9EuBMPQ (7:00). All verified Scheduled for Dec 10.
+- Dec 8 videos verified Public. Lesson 60 was Receipt: its kids take of the word failed twice (even forced), so it became Honest. Lesson 58 kids phrase 3 changed to "It is very good."
+- Studio's "today" was Dec 9, so the upload dialog's default date is already Dec 10: only the time needs typing (new window frame 1516x784: time field (624,442), heading click (470,172)); longs: fix time on the edit page (time field (1040,575), Done (1279,705), Save (1038,81)).
+- The run was held up ~24 h by a full disk (needed to delete old local folders /home/claude/test, tts, work with the owner's OK); the old worktree /home/claude/yw was re-cloned fresh (sparse: yallah, darija, .github).
+- Instagram now posts through Meta's API (owner's rule Dec 9): yallah/post_due.py ig_post(), secret IG_SYSTEM_TOKEN only in the Actions workflow, ig_user_id in yallah/config.json (ma 17841429946052297, pa 17841468522473274). Posts already handed to Buffer for Dec 9/10 (ep55–60) stay there; the API route starts with ep61. TikTok stays on Buffer.
