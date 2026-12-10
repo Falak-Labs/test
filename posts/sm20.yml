@@ -1,0 +1,43 @@
+episode: sm20                     # Survival Mode 20: You vs Almost Nothing (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-11
+video:
+  en: media/sm20-en.mp4
+  ar: media/sm20-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm20 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's allowances reset on Dec 10: state/buffer-quota.json read English 2,930 and Arabic 2,944 requests left at 20:26Z.
+# Instagram now goes straight to Meta, not through Buffer: scripts/ig.py reads only posts/ep*.yml and scripts/post.py skips
+# Instagram, so a released show post reaches TikTok only unless the owner or the main chat posts media/sm20-en.mp4 and
+# media/sm20-ar.mp4 to Instagram by hand or teaches ig.py about sm*.yml.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-11T20:15:00Z"      # 12:15 PT Fri Dec 11; the full video goes public on YouTube at 10:00 PT
+  title: "Why a Stiletto Presses Harder Than an Elephant 🐘 Survival Mode: You vs Almost Nothing"
+  text: |
+    No weight. No bubbles. No smoke. 🐘
+    Level 1: The floor. An elephant is far heavier than you, but a stiletto heel can press harder than its foot. Pressure is weight divided by area, and a heel puts your weight on a patch smaller than a coin.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the elephant, the crystals, the thin skin or the crush? 👇
+  tags:
+    tiktok: "#survival #engineering #stiletto #howitworks #learnontiktok"
+    instagram: "#survival #engineering #stiletto #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-11T18:30:00Z"      # 10:30 PT Fri Dec 11 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "ليش الكعب الرفيع يضغط أكثر من رجل الفيل 🐘 طور البقاء: أنت ضد شبه ولا شي"
+  text:
+    default: |
+      بدون وزن. بدون فقاعات. بدون دخان. 🐘
+      المرحلة الأولى: الأرضية. الفيل أثقل منك بكثير، بس الكعب الرفيع يضغط أكثر من رجله. الضغط هو الوزن مقسوم على المساحة، والكعب يحط وزنك على مساحة أصغر من عملة.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يغلبك أول: الفيل، ولا الحبات الصلبة، ولا الشفاف، ولا الانكماش؟ 👇
+    tiktok: |
+      بدون وزن. بدون فقاعات. بدون دخان. 🐘
+      المرحلة الأولى: الأرضية. الفيل أثقل منك بكثير، بس الكعب الرفيع يضغط أكثر من رجله. الضغط هو الوزن مقسوم على المساحة، والكعب يحط وزنك على مساحة أصغر من عملة.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يغلبك أول: الفيل، ولا الحبات الصلبة، ولا الشفاف، ولا الانكماش؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #علوم #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #علوم #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"
