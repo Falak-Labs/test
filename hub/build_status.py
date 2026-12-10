@@ -765,6 +765,8 @@ def main():
     wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]} | {CLOCK_WORKFLOW})
     wf = workflow_runs(wf_names) if online else {}
     clock = wf.get(CLOCK_WORKFLOW) or {}
+    if clock.get("error"):
+        wf.pop(CLOCK_WORKFLOW, None)               # not readable (or not on main yet): no row in the jobs table
     budget = elevenlabs(live)
     data = {
         "generated": iso(NOW), "timezone": (reg.get("hub") or {}).get("timezone", "America/Los_Angeles"),
