@@ -40,6 +40,7 @@ the changes listed under "What changed from the plan".
 | `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
 | `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
 | `hub/storage/inventory.py` | Measures every branch (files and sizes by kind) through the GitHub API | Hub, on demand |
+| `hub/storage/history_report.py` | Read-only: what the history weighs with and without media (for the shrink plan) | runs on his computer, on demand |
 
 ## Dashboard data
 
@@ -84,9 +85,17 @@ The cron job runs a pinned copy of the tool (`_code/pc_sync.py`), so a push to t
 runs on his computer.
 
 Order of the move, each step only after the one before is confirmed:
-1. inventory (done); 2. first copy on the computer, checked; 3. new flow per project, side by side with the old one;
+1. inventory (done); 2. first copy on the computer, checked (done Dec 9 2026 PT: 9,628 files, 16.5 GB, every file
+read back, the count of every folder equal to GitHub's); 3. new flow per project, side by side with the old one;
 4. ignore rules for big files, only once a project's builds no longer commit media; 5. shrinking the old history,
 only with Ahmad's yes (it rewrites every branch). Small assets that renders need (fonts, brand art) stay in git.
+
+The hourly job is in the crontab of user `alex` (minute 17, log in `_logs/cron.log`). The pinned tool is the
+`pc_sync.py` of commit `e964e097`; a newer one reaches the computer only when the hub sends it there on purpose.
+
+What the history weighs (measured on the backup, Dec 9 2026 PT, `_manifest/history-report.txt`): 15.2 GB in 3,062
+commits on 14 branches; 9.2 GB is media that branches hold today, 5.9 GB is media that exists only in old history,
+and code, text and state together are 36 MB.
 
 ## What changed from the plan (and why)
 
@@ -94,8 +103,10 @@ only with Ahmad's yes (it rewrites every branch). Small assets that renders need
    hub and dashboard work today and nothing that posts has to move. A project moves to the shared layout only when its
    lead agent migrates it, side by side.
 2. **The numbers are built without a model.** A script in GitHub Actions builds `dashboard.json` every 30 minutes.
-   The dashboard page cannot fetch other sites, so one small hourly scheduled task copies that file into the page.
-   If the task ever stops, the page shows the age of its data and the raw file stays at the link above.
+   The dashboard page cannot fetch other sites, so one small scheduled task ("Video Hub dashboard: copy the numbers
+   every 2 hours") copies that file into the page. Each run is a short thread of its own that resolves itself when
+   the copy worked and stays open with one line when it failed. If the task ever stops, the page shows the age of
+   its data and the raw file stays at the link above.
 3. **YouTube numbers without sign-in.** The public channel feed lists every upload (Studio, Buffer or anything else)
    with its views, so the dashboard sees all 6 channels without OAuth or ledgers.
 4. **One Instagram secret reader** (`scripts/ig_secret.py`) used by all three posters today and by the shared
