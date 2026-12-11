@@ -1,4 +1,4 @@
-# Post status 2026-12-11T17:54:38+00:00
+# Post status 2026-12-11T19:41:29+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -229,7 +229,7 @@
 | ep141-contrail | en.instagram | not created |  |  |
 | ep141-contrail | en.tiktok | sent |  | 2026-12-10T06:35:56.417Z https://tiktok.com/@congratsengineer/video/7717560022133181710 |
 | ep142-stethoscope | ar.instagram | not created |  |  |
-| ep142-stethoscope | ar.tiktok | scheduled |  | 2026-12-11T18:30:00.000Z |
+| ep142-stethoscope | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-11T18:30:00.000Z |
 | ep142-stethoscope | en.instagram | not created |  |  |
 | ep142-stethoscope | en.tiktok | sent |  | 2026-12-10T20:02:51.271Z https://tiktok.com/@congratsengineer/video/7717768080037874974 |
 | ep143-babyscan | ar.instagram | not created |  |  |
@@ -261,7 +261,7 @@
 | ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://tiktok.com/@congratsengineer/video/7718046638668827918 |
 | ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://tiktok.com/@congratsengineer/video/7718077656062856462 |
-| ep153-polarized | en.tiktok | scheduled |  | 2026-12-11T18:00:00.000Z |
+| ep153-polarized | en.tiktok | sent |  | 2026-12-11T18:04:21.769Z https://tiktok.com/@congratsengineer/video/7718108563809324301 |
 | ep154-freezerburn | en.tiktok | scheduled |  | 2026-12-11T20:00:00.000Z |
 | ep155-plasmaball | en.tiktok | scheduled |  | 2026-12-11T22:00:00.000Z |
 | ep156-soapbubble | en.tiktok | scheduled |  | 2026-12-12T00:00:00.000Z |
