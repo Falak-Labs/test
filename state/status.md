@@ -1,4 +1,4 @@
-# Post status 2026-12-11T20:13:55+00:00
+# Post status 2026-12-11T21:27:50+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -298,6 +298,8 @@
 | ep19-dam | en.instagram | sent |  | 2026-11-10T18:02:13.785Z https://www.instagram.com/reel/DfkgDDgSaSQ/ |
 | ep19-dam | en.tiktok | sent |  | 2026-11-12T02:20:42.922Z https://www.tiktok.com/@congratsengineer/video/7707103740859337998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
+| ep190-pivot | en.youtube | scheduled |  | 2026-12-13T18:00:00.000Z |
+| ep192-popbag | en.youtube | scheduled |  | 2026-12-14T00:00:00.000Z |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
 | ep20-racecar | ar.tiktok | sent |  | 2026-11-12T02:17:38.813Z https://www.tiktok.com/@kef.tenbeni/video/7707103272519126285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | ar.youtube | sent |  | 2026-11-11T18:20:07.049Z https://www.youtube.com/shorts/cnyaBcVMP18 |
