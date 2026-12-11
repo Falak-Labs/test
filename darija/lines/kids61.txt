@@ -1,0 +1,12 @@
+# Yallah Say, episode 61: the pupils' English lines that both dialects share (hard word: Sugar).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I like sugar.
+L | p02k | Do you want some?
+A | p03k | It is very good.
+L | p04k | Give me a little, please.
+A | p05k | Thank you!
+A | w5 | Sugar!
+L | v1 | I put sugar in my tea.
+L | Lw | Sugar!
+A | Asl | Shu... gar.
+L | Lsl | Shu... gar.

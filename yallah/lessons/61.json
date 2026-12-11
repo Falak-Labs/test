@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Sugar",
+  "parts": [
+   "Su",
+   "gar"
+  ],
+  "say": [
+   "SHU",
+   "gar"
+  ],
+  "tts": [
+   "Shu",
+   "gar"
+  ],
+  "slow": "Shu... gar.",
+  "mean": "سكر",
+  "ar": {
+   "ma": "شوغر",
+   "pa": "شوغر"
+  }
+ },
+ "en": [
+  [
+   "I like sugar.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Do you want some?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "It is very good.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Give me a little, please.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Sugar",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Sugar fiha S walakin katt9ra SH! Bqa 7ta l-akhir!",
+    "Sugar فيها S ولكن كتتقرا SH! بقا حتى للآخر!",
+    "Sugar has an S but we say SH! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سكر",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Kan7eb sokkar.",
+    "كنحب سكر."
+   ],
+   [
+    "Wach bghiti chwiya?",
+    "واش بغيتي شوية؟"
+   ],
+   [
+    "Hada 7lou bzzaf.",
+    "هادا حلو بزاف."
+   ],
+   [
+    "Zid chwiya, 3afak.",
+    "زيد شوية، عافاك."
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I put sugar in my tea.",
+   "hot": [
+    2
+   ],
+   "dz": "Kanhot sokkar f atay.",
+   "ar": "كنحط سكر ف أتاي."
+  },
+  "ah": [
+   "شو",
+   "غر"
+  ],
+  "mean": "سكر",
+  "hookq": "كيفاش كتتقرا S؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Sugar fiha S bas btinqara SH! Dallak la-akher!",
+    "Sugar فيها S بس بتنقرا SH! ضلك للآخر!",
+    "Sugar has an S but we say SH! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سكر",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bhibb el-sukkar.",
+    "بحب السكر."
+   ],
+   [
+    "Bidak shwayy?",
+    "بدك شوي؟"
+   ],
+   [
+    "Hada helu ktir.",
+    "هاد حلو كتير."
+   ],
+   [
+    "Ateeni shwayy, min fadlak.",
+    "اعطيني شوي، من فضلك."
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I put sugar in my tea.",
+   "hot": [
+    2
+   ],
+   "dz": "Bhot sukkar bel-shay.",
+   "ar": "بحط سكر بالشاي."
+  },
+  "ah": [
+   "شو",
+   "غر"
+  ],
+  "mean": "سكر",
+  "hookq": "كيف بتنقرا S؟",
+  "stay": "ضلك للآخر!"
+ }
+}

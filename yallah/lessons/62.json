@@ -1,0 +1,170 @@
+{
+ "title": "Sounds",
+ "slow_take": true,
+ "word": {
+  "full": "Whistle",
+  "parts": [
+   "Whis",
+   "tle"
+  ],
+  "say": [
+   "WIS",
+   "ul"
+  ],
+  "tts": [
+   "Wis",
+   "ul"
+  ],
+  "slow": "Wis... ul.",
+  "mean": "صفارة",
+  "ar": {
+   "ma": "ويسل",
+   "pa": "ويسل"
+  }
+ },
+ "en": [
+  [
+   "I like music.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Can you sing?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Try it.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Whistle",
+  "mark": [
+   4,
+   5
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Whistle fiha T skita! Fin hiya? Bqa 7ta l-akhir!",
+    "Whistle فيها T ساكتة! فين هي؟ بقا حتى للآخر!",
+    "Whistle has a silent T! Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "صفارة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Kan7eb l-musiqa.",
+    "كنحب الموسيقى."
+   ],
+   [
+    "Wach kat9dar tghenni?",
+    "واش كتقدر تغني؟"
+   ],
+   [
+    "Jerreb 3afak.",
+    "جرب عافاك."
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The teacher has a whistle.",
+   "hot": [
+    4
+   ],
+   "dz": "L-ustad 3ndo sfara.",
+   "ar": "الأستاذ عندو صفارة."
+  },
+  "ah": [
+   "ويس",
+   "ول"
+  ],
+  "mean": "صفارة",
+  "hookq": "فين هي؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Whistle fiha T sakta! Wein hiyye? Dallak la-akher!",
+    "Whistle فيها T ساكتة! وين هي؟ ضلك للآخر!",
+    "Whistle has a silent T! Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "صفارة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bhibb el-musiqa.",
+    "بحب الموسيقى."
+   ],
+   [
+    "Btiqdar tghanni?",
+    "بتقدر تغني؟"
+   ],
+   [
+    "Jarreb, min fadlak.",
+    "جرب، من فضلك."
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The teacher has a whistle.",
+   "hot": [
+    4
+   ],
+   "dz": "El-ustaz 3ando safaara.",
+   "ar": "الأستاذ عنده صفارة."
+  },
+  "ah": [
+   "ويس",
+   "ول"
+  ],
+  "mean": "صفارة",
+  "hookq": "وين هي؟",
+  "stay": "ضلك للآخر!"
+ }
+}

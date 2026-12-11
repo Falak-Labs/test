@@ -1,0 +1,12 @@
+# Yallah Say, episode 63: the pupils' English lines that both dialects share (hard word: Knife).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Be careful.
+L | p02k | It is very sharp.
+A | p03k | Please help me.
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Knife!
+L | v1 | I cut bread with a knife.
+L | Lw | Knife!
+A | Asl | Ny... f.
+L | Lsl | Ny... f.

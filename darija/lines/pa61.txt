@@ -1,0 +1,12 @@
+# Yallah Say, episode 61 (pa): five phrases, quiz, hard word (Sugar) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Sugar فيها S بس بتنقرا SH! ضلك للآخر!
+T | p01t | بحب السكر.
+T | p02t | بدك شوي؟
+T | p03t | هاد حلو كتير.
+T | p04t | اعطيني شوي، من فضلك.
+T | p05t | شكرا!
+T | tw | Sugar.
+T | w6 | Good job! Sugar!
+T | v2 | بحط سكر بالشاي.
+T | Tsl | Shu... gar.
