@@ -1,4 +1,4 @@
-# Post status 2026-12-10T23:16:25+00:00
+# Post status 2026-12-11T01:29:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -199,10 +199,12 @@
 | ep135-wingbend | en.instagram | not created |  |  |
 | ep135-wingbend | en.tiktok | sent |  | 2026-12-10T06:36:56.795Z https://tiktok.com/@congratsengineer/video/7717560041808743694 |
 | ep136-toothpaste | ar.instagram | not created |  |  |
-| ep136-toothpaste | ar.tiktok | scheduled |  | 2026-12-11T00:30:00.000Z |
+| ep136-toothpaste | ar.tiktok | sent |  | 2026-12-11T00:31:35.367Z https://tiktok.com/@kef.tenbeni/video/7717837325039914253 |
 | ep136-toothpaste | en.instagram | not created |  |  |
 | ep136-toothpaste | en.tiktok | sent |  | 2026-12-10T14:02:40.474Z https://tiktok.com/@congratsengineer/video/7717675226284248334 |
+| ep137-plugpin | ar.instagram | not created |  |  |
 | ep137-plugpin | ar.tiktok | scheduled |  | 2026-12-11T03:30:00.000Z |
+| ep137-plugpin | en.instagram | not created |  |  |
 | ep137-plugpin | en.tiktok | sent |  | 2026-12-10T16:03:55.799Z https://tiktok.com/@congratsengineer/video/7717706489363827998 |
 | ep138-sidemirror | ar.tiktok | scheduled |  | 2026-12-11T06:30:00.000Z |
 | ep138-sidemirror | en.tiktok | sent |  | 2026-12-10T06:35:56.572Z https://tiktok.com/@congratsengineer/video/7717560045382257934 |
@@ -222,7 +224,8 @@
 | ep142-stethoscope | en.tiktok | sent |  | 2026-12-10T20:02:51.271Z https://tiktok.com/@congratsengineer/video/7717768080037874974 |
 | ep143-babyscan | ar.tiktok | scheduled |  | 2026-12-11T21:30:00.000Z |
 | ep143-babyscan | en.tiktok | sent |  | 2026-12-10T22:02:43.154Z https://tiktok.com/@congratsengineer/video/7717798891193683213 |
-| ep144-coalarm | en.tiktok | scheduled |  | 2026-12-11T00:00:00.000Z |
+| ep144-coalarm | ar.tiktok | scheduled |  | 2026-12-12T00:30:00.000Z |
+| ep144-coalarm | en.tiktok | sent |  | 2026-12-11T00:02:53.818Z https://tiktok.com/@congratsengineer/video/7717829758746168589 |
 | ep145-hearingaid | en.tiktok | scheduled |  | 2026-12-11T02:00:00.000Z |
 | ep146-highlighter | en.tiktok | scheduled |  | 2026-12-11T04:00:00.000Z |
 | ep147-bathscale | en.tiktok | scheduled |  | 2026-12-11T06:00:00.000Z |
@@ -238,6 +241,7 @@
 | ep151-bikechain | en.tiktok | scheduled |  | 2026-12-11T14:00:00.000Z |
 | ep152-nightmirror | en.tiktok | scheduled |  | 2026-12-11T16:00:00.000Z |
 | ep153-polarized | en.tiktok | scheduled |  | 2026-12-11T18:00:00.000Z |
+| ep154-freezerburn | en.tiktok | scheduled |  | 2026-12-11T20:00:00.000Z |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
 | ep16-bridge | ar.tiktok | sent |  | 2026-11-12T03:46:45.494Z https://www.tiktok.com/@kef.tenbeni/video/7707125917608430861?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | ar.youtube | sent |  | 2026-11-11T17:40:12.897Z https://www.youtube.com/shorts/Py2IZU8-_9w |
