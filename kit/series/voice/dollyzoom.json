@@ -1,0 +1,1253 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 74.364,
+ "words": 226,
+ "words_per_sec": 3.04,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.516,
+   "text": "In this hallway the man never grows while the walls behind him run away.",
+   "words": [
+    {
+     "w": "In",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "this",
+     "start": 0.24,
+     "end": 0.32
+    },
+    {
+     "w": "hallway",
+     "start": 0.4,
+     "end": 0.88
+    },
+    {
+     "w": "the",
+     "start": 1.12,
+     "end": 1.16
+    },
+    {
+     "w": "man",
+     "start": 1.2,
+     "end": 1.44
+    },
+    {
+     "w": "never",
+     "start": 1.52,
+     "end": 1.76
+    },
+    {
+     "w": "grows",
+     "start": 1.84,
+     "end": 2.4
+    },
+    {
+     "w": "while",
+     "start": 2.64,
+     "end": 2.72
+    },
+    {
+     "w": "the",
+     "start": 2.8,
+     "end": 2.88
+    },
+    {
+     "w": "walls",
+     "start": 3.04,
+     "end": 3.2
+    },
+    {
+     "w": "behind",
+     "start": 3.32,
+     "end": 3.6
+    },
+    {
+     "w": "him",
+     "start": 3.68,
+     "end": 3.84
+    },
+    {
+     "w": "run",
+     "start": 3.92,
+     "end": 4.0
+    },
+    {
+     "w": "away.",
+     "start": 4.08,
+     "end": 4.72
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.866,
+   "end": 10.129,
+   "text": "A movie wants the room to feel like it is falling. So how does a camera make you dizzy?",
+   "words": [
+    {
+     "w": "A",
+     "start": 4.866,
+     "end": 4.967
+    },
+    {
+     "w": "movie",
+     "start": 5.047,
+     "end": 5.367
+    },
+    {
+     "w": "wants",
+     "start": 5.447,
+     "end": 5.607
+    },
+    {
+     "w": "the",
+     "start": 5.647,
+     "end": 5.687
+    },
+    {
+     "w": "room",
+     "start": 5.767,
+     "end": 6.007
+    },
+    {
+     "w": "to",
+     "start": 6.127,
+     "end": 6.247
+    },
+    {
+     "w": "feel",
+     "start": 6.327,
+     "end": 6.567
+    },
+    {
+     "w": "like",
+     "start": 6.647,
+     "end": 6.727
+    },
+    {
+     "w": "it",
+     "start": 6.767,
+     "end": 6.807
+    },
+    {
+     "w": "is",
+     "start": 6.887,
+     "end": 6.967
+    },
+    {
+     "w": "falling.",
+     "start": 7.127,
+     "end": 7.907
+    },
+    {
+     "w": "So",
+     "start": 8.107,
+     "end": 8.307
+    },
+    {
+     "w": "how",
+     "start": 8.467,
+     "end": 8.547
+    },
+    {
+     "w": "does",
+     "start": 8.627,
+     "end": 8.707
+    },
+    {
+     "w": "a",
+     "start": 8.787,
+     "end": 8.867
+    },
+    {
+     "w": "camera",
+     "start": 8.947,
+     "end": 9.267
+    },
+    {
+     "w": "make",
+     "start": 9.347,
+     "end": 9.507
+    },
+    {
+     "w": "you",
+     "start": 9.587,
+     "end": 9.667
+    },
+    {
+     "w": "dizzy?",
+     "start": 9.8,
+     "end": 10.307
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 10.479,
+   "end": 14.24,
+   "text": "So the camera rolls toward him on a little cart, called a dolly.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.479,
+     "end": 10.639
+    },
+    {
+     "w": "the",
+     "start": 10.719,
+     "end": 10.799
+    },
+    {
+     "w": "camera",
+     "start": 10.959,
+     "end": 11.119
+    },
+    {
+     "w": "rolls",
+     "start": 11.199,
+     "end": 11.519
+    },
+    {
+     "w": "toward",
+     "start": 11.559,
+     "end": 11.839
+    },
+    {
+     "w": "him",
+     "start": 11.959,
+     "end": 12.079
+    },
+    {
+     "w": "on",
+     "start": 12.159,
+     "end": 12.239
+    },
+    {
+     "w": "a",
+     "start": 12.279,
+     "end": 12.319
+    },
+    {
+     "w": "little",
+     "start": 12.399,
+     "end": 12.559
+    },
+    {
+     "w": "cart,",
+     "start": 12.639,
+     "end": 13.199
+    },
+    {
+     "w": "called",
+     "start": 13.359,
+     "end": 13.519
+    },
+    {
+     "w": "a",
+     "start": 13.599,
+     "end": 13.679
+    },
+    {
+     "w": "dolly.",
+     "start": 13.759,
+     "end": 14.399
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.59,
+   "end": 18.327,
+   "text": "But moving closer makes the man bigger, and the trick is lost.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.59,
+     "end": 14.734
+    },
+    {
+     "w": "moving",
+     "start": 14.814,
+     "end": 15.054
+    },
+    {
+     "w": "closer",
+     "start": 15.134,
+     "end": 15.614
+    },
+    {
+     "w": "makes",
+     "start": 15.694,
+     "end": 15.934
+    },
+    {
+     "w": "the",
+     "start": 15.974,
+     "end": 16.014
+    },
+    {
+     "w": "man",
+     "start": 16.094,
+     "end": 16.254
+    },
+    {
+     "w": "bigger,",
+     "start": 16.414,
+     "end": 16.974
+    },
+    {
+     "w": "and",
+     "start": 17.014,
+     "end": 17.054
+    },
+    {
+     "w": "the",
+     "start": 17.134,
+     "end": 17.214
+    },
+    {
+     "w": "trick",
+     "start": 17.294,
+     "end": 17.534
+    },
+    {
+     "w": "is",
+     "start": 17.614,
+     "end": 17.694
+    },
+    {
+     "w": "lost.",
+     "start": 17.774,
+     "end": 18.494
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.677,
+   "end": 25.199,
+   "text": "So at the same time, the lens zooms out. The zoom cancels the move, so the man stays the same size.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.677,
+     "end": 18.857
+    },
+    {
+     "w": "at",
+     "start": 18.917,
+     "end": 19.037
+    },
+    {
+     "w": "the",
+     "start": 19.077,
+     "end": 19.21
+    },
+    {
+     "w": "same",
+     "start": 19.237,
+     "end": 19.437
+    },
+    {
+     "w": "time,",
+     "start": 19.477,
+     "end": 20.037
+    },
+    {
+     "w": "the",
+     "start": 20.117,
+     "end": 20.197
+    },
+    {
+     "w": "lens",
+     "start": 20.277,
+     "end": 20.597
+    },
+    {
+     "w": "zooms",
+     "start": 20.757,
+     "end": 21.077
+    },
+    {
+     "w": "out.",
+     "start": 21.157,
+     "end": 21.627
+    },
+    {
+     "w": "The",
+     "start": 21.797,
+     "end": 21.877
+    },
+    {
+     "w": "zoom",
+     "start": 21.957,
+     "end": 22.197
+    },
+    {
+     "w": "cancels",
+     "start": 22.277,
+     "end": 22.757
+    },
+    {
+     "w": "the",
+     "start": 22.797,
+     "end": 22.837
+    },
+    {
+     "w": "move,",
+     "start": 22.917,
+     "end": 23.397
+    },
+    {
+     "w": "so",
+     "start": 23.477,
+     "end": 23.557
+    },
+    {
+     "w": "the",
+     "start": 23.597,
+     "end": 23.637
+    },
+    {
+     "w": "man",
+     "start": 23.717,
+     "end": 23.877
+    },
+    {
+     "w": "stays",
+     "start": 23.957,
+     "end": 24.197
+    },
+    {
+     "w": "the",
+     "start": 24.277,
+     "end": 24.357
+    },
+    {
+     "w": "same",
+     "start": 24.437,
+     "end": 24.597
+    },
+    {
+     "w": "size.",
+     "start": 24.677,
+     "end": 25.317
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.549,
+   "end": 27.803,
+   "text": "But then why does the room move at all?",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.549,
+     "end": 25.709
+    },
+    {
+     "w": "then",
+     "start": 25.789,
+     "end": 26.029
+    },
+    {
+     "w": "why",
+     "start": 26.269,
+     "end": 26.429
+    },
+    {
+     "w": "does",
+     "start": 26.509,
+     "end": 26.589
+    },
+    {
+     "w": "the",
+     "start": 26.669,
+     "end": 26.749
+    },
+    {
+     "w": "room",
+     "start": 26.829,
+     "end": 26.989
+    },
+    {
+     "w": "move",
+     "start": 27.069,
+     "end": 27.229
+    },
+    {
+     "w": "at",
+     "start": 27.269,
+     "end": 27.309
+    },
+    {
+     "w": "all?",
+     "start": 27.389,
+     "end": 27.949
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.153,
+   "end": 38.25,
+   "text": "So here is the secret. Moving closer grows near things a lot and far things only a little. The zoom shrinks it all evenly, so the far walls shrink away.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.153,
+     "end": 28.393
+    },
+    {
+     "w": "here",
+     "start": 28.633,
+     "end": 28.873
+    },
+    {
+     "w": "is",
+     "start": 28.953,
+     "end": 29.033
+    },
+    {
+     "w": "the",
+     "start": 29.113,
+     "end": 29.193
+    },
+    {
+     "w": "secret.",
+     "start": 29.273,
+     "end": 29.763
+    },
+    {
+     "w": "Moving",
+     "start": 29.933,
+     "end": 30.173
+    },
+    {
+     "w": "closer",
+     "start": 30.253,
+     "end": 30.733
+    },
+    {
+     "w": "grows",
+     "start": 30.813,
+     "end": 31.133
+    },
+    {
+     "w": "near",
+     "start": 31.213,
+     "end": 31.373
+    },
+    {
+     "w": "things",
+     "start": 31.453,
+     "end": 31.693
+    },
+    {
+     "w": "a",
+     "start": 31.773,
+     "end": 31.853
+    },
+    {
+     "w": "lot",
+     "start": 31.933,
+     "end": 32.333
+    },
+    {
+     "w": "and",
+     "start": 32.493,
+     "end": 32.653
+    },
+    {
+     "w": "far",
+     "start": 32.733,
+     "end": 32.973
+    },
+    {
+     "w": "things",
+     "start": 33.053,
+     "end": 33.373
+    },
+    {
+     "w": "only",
+     "start": 33.533,
+     "end": 33.693
+    },
+    {
+     "w": "a",
+     "start": 33.773,
+     "end": 33.813
+    },
+    {
+     "w": "little.",
+     "start": 33.853,
+     "end": 34.323
+    },
+    {
+     "w": "The",
+     "start": 34.473,
+     "end": 34.553
+    },
+    {
+     "w": "zoom",
+     "start": 34.633,
+     "end": 34.953
+    },
+    {
+     "w": "shrinks",
+     "start": 35.033,
+     "end": 35.273
+    },
+    {
+     "w": "it",
+     "start": 35.353,
+     "end": 35.433
+    },
+    {
+     "w": "all",
+     "start": 35.513,
+     "end": 35.753
+    },
+    {
+     "w": "evenly,",
+     "start": 35.833,
+     "end": 36.553
+    },
+    {
+     "w": "so",
+     "start": 36.633,
+     "end": 36.713
+    },
+    {
+     "w": "the",
+     "start": 36.753,
+     "end": 36.793
+    },
+    {
+     "w": "far",
+     "start": 36.873,
+     "end": 37.113
+    },
+    {
+     "w": "walls",
+     "start": 37.193,
+     "end": 37.513
+    },
+    {
+     "w": "shrink",
+     "start": 37.553,
+     "end": 37.753
+    },
+    {
+     "w": "away.",
+     "start": 37.833,
+     "end": 38.393
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.6,
+   "end": 41.729,
+   "text": "But what if a scene needs the world to close in instead?",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.6,
+     "end": 38.743
+    },
+    {
+     "w": "what",
+     "start": 38.823,
+     "end": 38.903
+    },
+    {
+     "w": "if",
+     "start": 38.983,
+     "end": 39.063
+    },
+    {
+     "w": "a",
+     "start": 39.103,
+     "end": 39.143
+    },
+    {
+     "w": "scene",
+     "start": 39.223,
+     "end": 39.463
+    },
+    {
+     "w": "needs",
+     "start": 39.543,
+     "end": 39.783
+    },
+    {
+     "w": "the",
+     "start": 39.823,
+     "end": 39.863
+    },
+    {
+     "w": "world",
+     "start": 39.943,
+     "end": 40.183
+    },
+    {
+     "w": "to",
+     "start": 40.263,
+     "end": 40.343
+    },
+    {
+     "w": "close",
+     "start": 40.423,
+     "end": 40.823
+    },
+    {
+     "w": "in",
+     "start": 40.903,
+     "end": 41.063
+    },
+    {
+     "w": "instead?",
+     "start": 41.343,
+     "end": 41.863
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.079,
+   "end": 48.416,
+   "text": "So roll the cart back and zoom in. Now the background swells up behind him, closer than it really is.",
+   "words": [
+    {
+     "w": "So",
+     "start": 42.079,
+     "end": 42.235
+    },
+    {
+     "w": "roll",
+     "start": 42.395,
+     "end": 42.555
+    },
+    {
+     "w": "the",
+     "start": 42.595,
+     "end": 42.635
+    },
+    {
+     "w": "cart",
+     "start": 42.715,
+     "end": 42.875
+    },
+    {
+     "w": "back",
+     "start": 42.955,
+     "end": 43.355
+    },
+    {
+     "w": "and",
+     "start": 43.475,
+     "end": 43.595
+    },
+    {
+     "w": "zoom",
+     "start": 43.755,
+     "end": 43.915
+    },
+    {
+     "w": "in.",
+     "start": 43.995,
+     "end": 44.379
+    },
+    {
+     "w": "Now",
+     "start": 44.525,
+     "end": 44.765
+    },
+    {
+     "w": "the",
+     "start": 44.845,
+     "end": 45.005
+    },
+    {
+     "w": "background",
+     "start": 45.245,
+     "end": 45.485
+    },
+    {
+     "w": "swells",
+     "start": 45.565,
+     "end": 45.965
+    },
+    {
+     "w": "up",
+     "start": 46.045,
+     "end": 46.125
+    },
+    {
+     "w": "behind",
+     "start": 46.205,
+     "end": 46.525
+    },
+    {
+     "w": "him,",
+     "start": 46.645,
+     "end": 47.005
+    },
+    {
+     "w": "closer",
+     "start": 47.085,
+     "end": 47.405
+    },
+    {
+     "w": "than",
+     "start": 47.485,
+     "end": 47.565
+    },
+    {
+     "w": "it",
+     "start": 47.605,
+     "end": 47.645
+    },
+    {
+     "w": "really",
+     "start": 47.725,
+     "end": 47.965
+    },
+    {
+     "w": "is.",
+     "start": 48.045,
+     "end": 48.525
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 48.766,
+   "end": 53.2,
+   "text": "Follow along, because next we are building the green circles in the Saudi desert.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 48.766,
+     "end": 49.013
+    },
+    {
+     "w": "along,",
+     "start": 49.253,
+     "end": 49.653
+    },
+    {
+     "w": "because",
+     "start": 49.813,
+     "end": 49.973
+    },
+    {
+     "w": "next",
+     "start": 50.173,
+     "end": 50.373
+    },
+    {
+     "w": "we",
+     "start": 50.533,
+     "end": 50.613
+    },
+    {
+     "w": "are",
+     "start": 50.693,
+     "end": 50.773
+    },
+    {
+     "w": "building",
+     "start": 50.933,
+     "end": 51.093
+    },
+    {
+     "w": "the",
+     "start": 51.133,
+     "end": 51.173
+    },
+    {
+     "w": "green",
+     "start": 51.253,
+     "end": 51.493
+    },
+    {
+     "w": "circles",
+     "start": 51.573,
+     "end": 52.053
+    },
+    {
+     "w": "in",
+     "start": 52.093,
+     "end": 52.133
+    },
+    {
+     "w": "the",
+     "start": 52.213,
+     "end": 52.293
+    },
+    {
+     "w": "Saudi",
+     "start": 52.373,
+     "end": 52.613
+    },
+    {
+     "w": "desert.",
+     "start": 52.693,
+     "end": 53.333
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 53.55,
+   "end": 60.339,
+   "text": "A dolly zoom moves the camera one way and zooms the other way, so the person stays and the world stretches.",
+   "words": [
+    {
+     "w": "A",
+     "start": 53.55,
+     "end": 53.696
+    },
+    {
+     "w": "dolly",
+     "start": 53.736,
+     "end": 54.016
+    },
+    {
+     "w": "zoom",
+     "start": 54.096,
+     "end": 54.416
+    },
+    {
+     "w": "moves",
+     "start": 54.576,
+     "end": 54.816
+    },
+    {
+     "w": "the",
+     "start": 54.856,
+     "end": 54.896
+    },
+    {
+     "w": "camera",
+     "start": 54.976,
+     "end": 55.296
+    },
+    {
+     "w": "one",
+     "start": 55.456,
+     "end": 55.616
+    },
+    {
+     "w": "way",
+     "start": 55.696,
+     "end": 56.016
+    },
+    {
+     "w": "and",
+     "start": 56.096,
+     "end": 56.256
+    },
+    {
+     "w": "zooms",
+     "start": 56.336,
+     "end": 56.656
+    },
+    {
+     "w": "the",
+     "start": 56.736,
+     "end": 56.816
+    },
+    {
+     "w": "other",
+     "start": 56.936,
+     "end": 57.056
+    },
+    {
+     "w": "way,",
+     "start": 57.176,
+     "end": 57.526
+    },
+    {
+     "w": "so",
+     "start": 57.606,
+     "end": 57.686
+    },
+    {
+     "w": "the",
+     "start": 57.766,
+     "end": 57.846
+    },
+    {
+     "w": "person",
+     "start": 58.006,
+     "end": 58.166
+    },
+    {
+     "w": "stays",
+     "start": 58.246,
+     "end": 58.806
+    },
+    {
+     "w": "and",
+     "start": 58.886,
+     "end": 58.966
+    },
+    {
+     "w": "the",
+     "start": 59.006,
+     "end": 59.046
+    },
+    {
+     "w": "world",
+     "start": 59.126,
+     "end": 59.526
+    },
+    {
+     "w": "stretches.",
+     "start": 59.606,
+     "end": 60.486
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 60.689,
+   "end": 67.328,
+   "text": "It needs three things together: the direction, the speed and the lens. Filmmakers use it to make you feel dizzy.",
+   "words": [
+    {
+     "w": "It",
+     "start": 60.689,
+     "end": 60.806
+    },
+    {
+     "w": "needs",
+     "start": 60.966,
+     "end": 61.126
+    },
+    {
+     "w": "three",
+     "start": 61.206,
+     "end": 61.366
+    },
+    {
+     "w": "things",
+     "start": 61.446,
+     "end": 61.686
+    },
+    {
+     "w": "together:",
+     "start": 61.766,
+     "end": 62.356
+    },
+    {
+     "w": "the",
+     "start": 62.396,
+     "end": 62.436
+    },
+    {
+     "w": "direction,",
+     "start": 62.716,
+     "end": 63.236
+    },
+    {
+     "w": "the",
+     "start": 63.276,
+     "end": 63.316
+    },
+    {
+     "w": "speed",
+     "start": 63.396,
+     "end": 63.876
+    },
+    {
+     "w": "and",
+     "start": 64.116,
+     "end": 64.276
+    },
+    {
+     "w": "the",
+     "start": 64.316,
+     "end": 64.356
+    },
+    {
+     "w": "lens.",
+     "start": 64.436,
+     "end": 65.069
+    },
+    {
+     "w": "Filmmakers",
+     "start": 65.156,
+     "end": 65.716
+    },
+    {
+     "w": "use",
+     "start": 65.796,
+     "end": 65.876
+    },
+    {
+     "w": "it",
+     "start": 65.956,
+     "end": 66.036
+    },
+    {
+     "w": "to",
+     "start": 66.076,
+     "end": 66.116
+    },
+    {
+     "w": "make",
+     "start": 66.196,
+     "end": 66.356
+    },
+    {
+     "w": "you",
+     "start": 66.436,
+     "end": 66.516
+    },
+    {
+     "w": "feel",
+     "start": 66.596,
+     "end": 66.676
+    },
+    {
+     "w": "dizzy.",
+     "start": 66.836,
+     "end": 67.476
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 67.678,
+   "end": 70.675,
+   "text": "And congrats, you just built a dolly zoom yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.678,
+     "end": 67.808
+    },
+    {
+     "w": "congrats,",
+     "start": 67.888,
+     "end": 68.768
+    },
+    {
+     "w": "you",
+     "start": 68.848,
+     "end": 68.928
+    },
+    {
+     "w": "just",
+     "start": 69.008,
+     "end": 69.088
+    },
+    {
+     "w": "built",
+     "start": 69.168,
+     "end": 69.328
+    },
+    {
+     "w": "a",
+     "start": 69.408,
+     "end": 69.448
+    },
+    {
+     "w": "dolly",
+     "start": 69.488,
+     "end": 69.728
+    },
+    {
+     "w": "zoom",
+     "start": 69.808,
+     "end": 69.968
+    },
+    {
+     "w": "yourself.",
+     "start": 70.048,
+     "end": 70.848
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 71.025,
+   "end": 74.364,
+   "text": "Now you know why the hallway to the fridge stretches at midnight.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 71.025,
+     "end": 71.265
+    },
+    {
+     "w": "you",
+     "start": 71.345,
+     "end": 71.425
+    },
+    {
+     "w": "know",
+     "start": 71.505,
+     "end": 71.585
+    },
+    {
+     "w": "why",
+     "start": 71.665,
+     "end": 71.825
+    },
+    {
+     "w": "the",
+     "start": 71.865,
+     "end": 71.905
+    },
+    {
+     "w": "hallway",
+     "start": 71.985,
+     "end": 72.385
+    },
+    {
+     "w": "to",
+     "start": 72.425,
+     "end": 72.465
+    },
+    {
+     "w": "the",
+     "start": 72.545,
+     "end": 72.625
+    },
+    {
+     "w": "fridge",
+     "start": 72.705,
+     "end": 73.105
+    },
+    {
+     "w": "stretches",
+     "start": 73.185,
+     "end": 73.585
+    },
+    {
+     "w": "at",
+     "start": 73.665,
+     "end": 73.745
+    },
+    {
+     "w": "midnight.",
+     "start": 73.825,
+     "end": 74.545
+    }
+   ]
+  }
+ ]
+}
