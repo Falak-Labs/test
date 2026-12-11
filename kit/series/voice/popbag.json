@@ -1,0 +1,1173 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 69.665,
+ "words": 210,
+ "words_per_sec": 3.01,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.09,
+   "text": "A flat paper bag goes into the microwave and puffs up like a balloon.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.111
+    },
+    {
+     "w": "flat",
+     "start": 0.231,
+     "end": 0.351
+    },
+    {
+     "w": "paper",
+     "start": 0.431,
+     "end": 0.671
+    },
+    {
+     "w": "bag",
+     "start": 0.751,
+     "end": 1.071
+    },
+    {
+     "w": "goes",
+     "start": 1.151,
+     "end": 1.311
+    },
+    {
+     "w": "into",
+     "start": 1.431,
+     "end": 1.551
+    },
+    {
+     "w": "the",
+     "start": 1.591,
+     "end": 1.631
+    },
+    {
+     "w": "microwave",
+     "start": 1.711,
+     "end": 2.351
+    },
+    {
+     "w": "and",
+     "start": 2.471,
+     "end": 2.591
+    },
+    {
+     "w": "puffs",
+     "start": 2.671,
+     "end": 2.991
+    },
+    {
+     "w": "up",
+     "start": 3.071,
+     "end": 3.231
+    },
+    {
+     "w": "like",
+     "start": 3.311,
+     "end": 3.391
+    },
+    {
+     "w": "a",
+     "start": 3.431,
+     "end": 3.471
+    },
+    {
+     "w": "balloon.",
+     "start": 3.551,
+     "end": 4.271
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.44,
+   "end": 8.83,
+   "text": "So how does a paper bag pop corn with no pan and no stove?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.44,
+     "end": 4.661
+    },
+    {
+     "w": "how",
+     "start": 4.901,
+     "end": 4.981
+    },
+    {
+     "w": "does",
+     "start": 5.061,
+     "end": 5.141
+    },
+    {
+     "w": "a",
+     "start": 5.221,
+     "end": 5.301
+    },
+    {
+     "w": "paper",
+     "start": 5.381,
+     "end": 5.621
+    },
+    {
+     "w": "bag",
+     "start": 5.781,
+     "end": 6.101
+    },
+    {
+     "w": "pop",
+     "start": 6.181,
+     "end": 6.421
+    },
+    {
+     "w": "corn",
+     "start": 6.501,
+     "end": 6.821
+    },
+    {
+     "w": "with",
+     "start": 6.901,
+     "end": 6.981
+    },
+    {
+     "w": "no",
+     "start": 7.141,
+     "end": 7.301
+    },
+    {
+     "w": "pan",
+     "start": 7.381,
+     "end": 7.781
+    },
+    {
+     "w": "and",
+     "start": 7.861,
+     "end": 8.021
+    },
+    {
+     "w": "no",
+     "start": 8.101,
+     "end": 8.181
+    },
+    {
+     "w": "stove?",
+     "start": 8.341,
+     "end": 8.981
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.18,
+   "end": 14.658,
+   "text": "So each kernel is a tiny pressure pot: a hard shell sealing a little water inside.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.18,
+     "end": 9.378
+    },
+    {
+     "w": "each",
+     "start": 9.458,
+     "end": 9.618
+    },
+    {
+     "w": "kernel",
+     "start": 9.698,
+     "end": 10.098
+    },
+    {
+     "w": "is",
+     "start": 10.178,
+     "end": 10.258
+    },
+    {
+     "w": "a",
+     "start": 10.338,
+     "end": 10.418
+    },
+    {
+     "w": "tiny",
+     "start": 10.498,
+     "end": 10.818
+    },
+    {
+     "w": "pressure",
+     "start": 10.898,
+     "end": 11.218
+    },
+    {
+     "w": "pot:",
+     "start": 11.298,
+     "end": 11.778
+    },
+    {
+     "w": "a",
+     "start": 11.858,
+     "end": 11.938
+    },
+    {
+     "w": "hard",
+     "start": 12.058,
+     "end": 12.178
+    },
+    {
+     "w": "shell",
+     "start": 12.258,
+     "end": 12.578
+    },
+    {
+     "w": "sealing",
+     "start": 12.738,
+     "end": 13.058
+    },
+    {
+     "w": "a",
+     "start": 13.138,
+     "end": 13.218
+    },
+    {
+     "w": "little",
+     "start": 13.298,
+     "end": 13.458
+    },
+    {
+     "w": "water",
+     "start": 13.538,
+     "end": 13.858
+    },
+    {
+     "w": "inside.",
+     "start": 13.938,
+     "end": 14.738
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.008,
+   "end": 19.966,
+   "text": "But microwaves heat food unevenly, so a kernel in a cold spot never pops.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.008,
+     "end": 15.147
+    },
+    {
+     "w": "microwaves",
+     "start": 15.227,
+     "end": 15.787
+    },
+    {
+     "w": "heat",
+     "start": 15.907,
+     "end": 16.027
+    },
+    {
+     "w": "food",
+     "start": 16.107,
+     "end": 16.347
+    },
+    {
+     "w": "unevenly,",
+     "start": 16.507,
+     "end": 17.387
+    },
+    {
+     "w": "so",
+     "start": 17.467,
+     "end": 17.547
+    },
+    {
+     "w": "a",
+     "start": 17.587,
+     "end": 17.627
+    },
+    {
+     "w": "kernel",
+     "start": 17.707,
+     "end": 18.027
+    },
+    {
+     "w": "in",
+     "start": 18.067,
+     "end": 18.107
+    },
+    {
+     "w": "a",
+     "start": 18.187,
+     "end": 18.267
+    },
+    {
+     "w": "cold",
+     "start": 18.387,
+     "end": 18.507
+    },
+    {
+     "w": "spot",
+     "start": 18.587,
+     "end": 18.987
+    },
+    {
+     "w": "never",
+     "start": 19.067,
+     "end": 19.307
+    },
+    {
+     "w": "pops.",
+     "start": 19.387,
+     "end": 20.107
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.316,
+   "end": 26.936,
+   "text": "So the paper hides a thin metal film, called a susceptor. It soaks up microwaves and gets hot like a pan.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.316,
+     "end": 20.476
+    },
+    {
+     "w": "the",
+     "start": 20.636,
+     "end": 20.716
+    },
+    {
+     "w": "paper",
+     "start": 20.796,
+     "end": 21.116
+    },
+    {
+     "w": "hides",
+     "start": 21.156,
+     "end": 21.436
+    },
+    {
+     "w": "a",
+     "start": 21.556,
+     "end": 21.676
+    },
+    {
+     "w": "thin",
+     "start": 21.796,
+     "end": 21.916
+    },
+    {
+     "w": "metal",
+     "start": 21.996,
+     "end": 22.236
+    },
+    {
+     "w": "film,",
+     "start": 22.396,
+     "end": 22.876
+    },
+    {
+     "w": "called",
+     "start": 22.996,
+     "end": 23.116
+    },
+    {
+     "w": "a",
+     "start": 23.196,
+     "end": 23.276
+    },
+    {
+     "w": "susceptor.",
+     "start": 23.396,
+     "end": 24.046
+    },
+    {
+     "w": "It",
+     "start": 24.186,
+     "end": 24.266
+    },
+    {
+     "w": "soaks",
+     "start": 24.346,
+     "end": 24.586
+    },
+    {
+     "w": "up",
+     "start": 24.666,
+     "end": 24.746
+    },
+    {
+     "w": "microwaves",
+     "start": 24.826,
+     "end": 25.466
+    },
+    {
+     "w": "and",
+     "start": 25.546,
+     "end": 25.626
+    },
+    {
+     "w": "gets",
+     "start": 25.746,
+     "end": 25.866
+    },
+    {
+     "w": "hot",
+     "start": 25.946,
+     "end": 26.106
+    },
+    {
+     "w": "like",
+     "start": 26.186,
+     "end": 26.346
+    },
+    {
+     "w": "a",
+     "start": 26.386,
+     "end": 26.426
+    },
+    {
+     "w": "pan.",
+     "start": 26.506,
+     "end": 27.146
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.286,
+   "end": 29.997,
+   "text": "But a hot patch only helps the kernels touching it.",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.286,
+     "end": 27.41
+    },
+    {
+     "w": "a",
+     "start": 27.45,
+     "end": 27.49
+    },
+    {
+     "w": "hot",
+     "start": 27.57,
+     "end": 27.73
+    },
+    {
+     "w": "patch",
+     "start": 27.81,
+     "end": 28.13
+    },
+    {
+     "w": "only",
+     "start": 28.21,
+     "end": 28.45
+    },
+    {
+     "w": "helps",
+     "start": 28.53,
+     "end": 28.77
+    },
+    {
+     "w": "the",
+     "start": 28.81,
+     "end": 28.85
+    },
+    {
+     "w": "kernels",
+     "start": 28.93,
+     "end": 29.25
+    },
+    {
+     "w": "touching",
+     "start": 29.33,
+     "end": 29.65
+    },
+    {
+     "w": "it.",
+     "start": 29.73,
+     "end": 30.13
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.347,
+   "end": 35.286,
+   "text": "So the bag goes in folded, with the kernels and oil packed flat on that hot patch.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.347,
+     "end": 30.507
+    },
+    {
+     "w": "the",
+     "start": 30.547,
+     "end": 30.587
+    },
+    {
+     "w": "bag",
+     "start": 30.667,
+     "end": 30.907
+    },
+    {
+     "w": "goes",
+     "start": 30.987,
+     "end": 31.147
+    },
+    {
+     "w": "in",
+     "start": 31.267,
+     "end": 31.387
+    },
+    {
+     "w": "folded,",
+     "start": 31.467,
+     "end": 32.107
+    },
+    {
+     "w": "with",
+     "start": 32.187,
+     "end": 32.267
+    },
+    {
+     "w": "the",
+     "start": 32.307,
+     "end": 32.347
+    },
+    {
+     "w": "kernels",
+     "start": 32.427,
+     "end": 32.827
+    },
+    {
+     "w": "and",
+     "start": 32.867,
+     "end": 32.907
+    },
+    {
+     "w": "oil",
+     "start": 33.067,
+     "end": 33.307
+    },
+    {
+     "w": "packed",
+     "start": 33.387,
+     "end": 33.707
+    },
+    {
+     "w": "flat",
+     "start": 33.787,
+     "end": 34.187
+    },
+    {
+     "w": "on",
+     "start": 34.227,
+     "end": 34.267
+    },
+    {
+     "w": "that",
+     "start": 34.347,
+     "end": 34.507
+    },
+    {
+     "w": "hot",
+     "start": 34.587,
+     "end": 34.747
+    },
+    {
+     "w": "patch.",
+     "start": 34.827,
+     "end": 35.387
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.636,
+   "end": 39.066,
+   "text": "But what happens when the steam inside a shell has nowhere to go?",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.636,
+     "end": 35.779
+    },
+    {
+     "w": "what",
+     "start": 35.859,
+     "end": 36.019
+    },
+    {
+     "w": "happens",
+     "start": 36.099,
+     "end": 36.419
+    },
+    {
+     "w": "when",
+     "start": 36.499,
+     "end": 36.579
+    },
+    {
+     "w": "the",
+     "start": 36.619,
+     "end": 36.659
+    },
+    {
+     "w": "steam",
+     "start": 36.739,
+     "end": 37.059
+    },
+    {
+     "w": "inside",
+     "start": 37.219,
+     "end": 37.379
+    },
+    {
+     "w": "a",
+     "start": 37.459,
+     "end": 37.539
+    },
+    {
+     "w": "shell",
+     "start": 37.739,
+     "end": 37.939
+    },
+    {
+     "w": "has",
+     "start": 38.059,
+     "end": 38.179
+    },
+    {
+     "w": "nowhere",
+     "start": 38.259,
+     "end": 38.499
+    },
+    {
+     "w": "to",
+     "start": 38.539,
+     "end": 38.579
+    },
+    {
+     "w": "go?",
+     "start": 38.659,
+     "end": 39.219
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.416,
+   "end": 44.964,
+   "text": "So the shell bursts, the soft inside puffs out, and the steam blows the whole bag up.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.416,
+     "end": 39.564
+    },
+    {
+     "w": "the",
+     "start": 39.604,
+     "end": 39.644
+    },
+    {
+     "w": "shell",
+     "start": 39.724,
+     "end": 39.964
+    },
+    {
+     "w": "bursts,",
+     "start": 40.124,
+     "end": 40.924
+    },
+    {
+     "w": "the",
+     "start": 40.964,
+     "end": 41.004
+    },
+    {
+     "w": "soft",
+     "start": 41.084,
+     "end": 41.404
+    },
+    {
+     "w": "inside",
+     "start": 41.604,
+     "end": 41.804
+    },
+    {
+     "w": "puffs",
+     "start": 41.964,
+     "end": 42.204
+    },
+    {
+     "w": "out,",
+     "start": 42.284,
+     "end": 42.684
+    },
+    {
+     "w": "and",
+     "start": 42.724,
+     "end": 42.764
+    },
+    {
+     "w": "the",
+     "start": 42.844,
+     "end": 42.924
+    },
+    {
+     "w": "steam",
+     "start": 43.004,
+     "end": 43.324
+    },
+    {
+     "w": "blows",
+     "start": 43.484,
+     "end": 43.804
+    },
+    {
+     "w": "the",
+     "start": 43.884,
+     "end": 43.964
+    },
+    {
+     "w": "whole",
+     "start": 44.124,
+     "end": 44.284
+    },
+    {
+     "w": "bag",
+     "start": 44.364,
+     "end": 44.604
+    },
+    {
+     "w": "up.",
+     "start": 44.684,
+     "end": 45.084
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.314,
+   "end": 49.493,
+   "text": "Follow along, because next we are building the battery percentage on your phone.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.314,
+     "end": 45.577
+    },
+    {
+     "w": "along,",
+     "start": 45.817,
+     "end": 46.217
+    },
+    {
+     "w": "because",
+     "start": 46.377,
+     "end": 46.537
+    },
+    {
+     "w": "next",
+     "start": 46.617,
+     "end": 46.937
+    },
+    {
+     "w": "we",
+     "start": 47.097,
+     "end": 47.177
+    },
+    {
+     "w": "are",
+     "start": 47.257,
+     "end": 47.337
+    },
+    {
+     "w": "building",
+     "start": 47.497,
+     "end": 47.657
+    },
+    {
+     "w": "the",
+     "start": 47.737,
+     "end": 47.817
+    },
+    {
+     "w": "battery",
+     "start": 48.017,
+     "end": 48.217
+    },
+    {
+     "w": "percentage",
+     "start": 48.457,
+     "end": 48.697
+    },
+    {
+     "w": "on",
+     "start": 48.777,
+     "end": 48.857
+    },
+    {
+     "w": "your",
+     "start": 48.937,
+     "end": 49.017
+    },
+    {
+     "w": "phone.",
+     "start": 49.097,
+     "end": 49.657
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 49.843,
+   "end": 55.825,
+   "text": "A popcorn bag is a tiny pan built into the paper: the film heats the oil, and the kernels do the rest.",
+   "words": [
+    {
+     "w": "A",
+     "start": 49.843,
+     "end": 49.914
+    },
+    {
+     "w": "popcorn",
+     "start": 49.994,
+     "end": 50.394
+    },
+    {
+     "w": "bag",
+     "start": 50.474,
+     "end": 50.714
+    },
+    {
+     "w": "is",
+     "start": 50.794,
+     "end": 50.874
+    },
+    {
+     "w": "a",
+     "start": 50.954,
+     "end": 51.034
+    },
+    {
+     "w": "tiny",
+     "start": 51.194,
+     "end": 51.354
+    },
+    {
+     "w": "pan",
+     "start": 51.434,
+     "end": 51.754
+    },
+    {
+     "w": "built",
+     "start": 51.834,
+     "end": 52.074
+    },
+    {
+     "w": "into",
+     "start": 52.154,
+     "end": 52.394
+    },
+    {
+     "w": "the",
+     "start": 52.434,
+     "end": 52.474
+    },
+    {
+     "w": "paper:",
+     "start": 52.554,
+     "end": 53.104
+    },
+    {
+     "w": "the",
+     "start": 53.184,
+     "end": 53.264
+    },
+    {
+     "w": "film",
+     "start": 53.384,
+     "end": 53.504
+    },
+    {
+     "w": "heats",
+     "start": 53.584,
+     "end": 53.824
+    },
+    {
+     "w": "the",
+     "start": 53.904,
+     "end": 53.984
+    },
+    {
+     "w": "oil,",
+     "start": 54.064,
+     "end": 54.464
+    },
+    {
+     "w": "and",
+     "start": 54.504,
+     "end": 54.544
+    },
+    {
+     "w": "the",
+     "start": 54.624,
+     "end": 54.664
+    },
+    {
+     "w": "kernels",
+     "start": 54.704,
+     "end": 55.104
+    },
+    {
+     "w": "do",
+     "start": 55.184,
+     "end": 55.264
+    },
+    {
+     "w": "the",
+     "start": 55.304,
+     "end": 55.344
+    },
+    {
+     "w": "rest.",
+     "start": 55.544,
+     "end": 55.984
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.175,
+   "end": 61.495,
+   "text": "But leave it too long, and popped corn burns past about one hundred fifty degrees Celsius.",
+   "words": [
+    {
+     "w": "But",
+     "start": 56.175,
+     "end": 56.29
+    },
+    {
+     "w": "leave",
+     "start": 56.37,
+     "end": 56.45
+    },
+    {
+     "w": "it",
+     "start": 56.53,
+     "end": 56.61
+    },
+    {
+     "w": "too",
+     "start": 56.69,
+     "end": 56.85
+    },
+    {
+     "w": "long,",
+     "start": 56.93,
+     "end": 57.41
+    },
+    {
+     "w": "and",
+     "start": 57.45,
+     "end": 57.49
+    },
+    {
+     "w": "popped",
+     "start": 57.65,
+     "end": 57.89
+    },
+    {
+     "w": "corn",
+     "start": 57.97,
+     "end": 58.21
+    },
+    {
+     "w": "burns",
+     "start": 58.37,
+     "end": 58.77
+    },
+    {
+     "w": "past",
+     "start": 58.85,
+     "end": 59.09
+    },
+    {
+     "w": "about",
+     "start": 59.17,
+     "end": 59.41
+    },
+    {
+     "w": "one",
+     "start": 59.49,
+     "end": 59.57
+    },
+    {
+     "w": "hundred",
+     "start": 59.65,
+     "end": 59.89
+    },
+    {
+     "w": "fifty",
+     "start": 60.05,
+     "end": 60.29
+    },
+    {
+     "w": "degrees",
+     "start": 60.37,
+     "end": 60.69
+    },
+    {
+     "w": "Celsius.",
+     "start": 60.77,
+     "end": 61.65
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 61.845,
+   "end": 64.987,
+   "text": "And congrats, you just built a popcorn bag yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 61.845,
+     "end": 62.005
+    },
+    {
+     "w": "congrats,",
+     "start": 62.085,
+     "end": 62.965
+    },
+    {
+     "w": "you",
+     "start": 63.045,
+     "end": 63.125
+    },
+    {
+     "w": "just",
+     "start": 63.205,
+     "end": 63.365
+    },
+    {
+     "w": "built",
+     "start": 63.445,
+     "end": 63.525
+    },
+    {
+     "w": "a",
+     "start": 63.605,
+     "end": 63.685
+    },
+    {
+     "w": "popcorn",
+     "start": 63.805,
+     "end": 64.085
+    },
+    {
+     "w": "bag",
+     "start": 64.165,
+     "end": 64.325
+    },
+    {
+     "w": "yourself.",
+     "start": 64.445,
+     "end": 65.125
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.337,
+   "end": 69.665,
+   "text": "Now you know why everyone stands at the microwave counting the gaps between pops.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 65.337,
+     "end": 65.577
+    },
+    {
+     "w": "you",
+     "start": 65.657,
+     "end": 65.737
+    },
+    {
+     "w": "know",
+     "start": 65.817,
+     "end": 65.897
+    },
+    {
+     "w": "why",
+     "start": 66.017,
+     "end": 66.137
+    },
+    {
+     "w": "everyone",
+     "start": 66.217,
+     "end": 66.617
+    },
+    {
+     "w": "stands",
+     "start": 66.697,
+     "end": 67.017
+    },
+    {
+     "w": "at",
+     "start": 67.057,
+     "end": 67.097
+    },
+    {
+     "w": "the",
+     "start": 67.137,
+     "end": 67.177
+    },
+    {
+     "w": "microwave",
+     "start": 67.257,
+     "end": 67.817
+    },
+    {
+     "w": "counting",
+     "start": 67.897,
+     "end": 68.217
+    },
+    {
+     "w": "the",
+     "start": 68.257,
+     "end": 68.297
+    },
+    {
+     "w": "gaps",
+     "start": 68.377,
+     "end": 68.697
+    },
+    {
+     "w": "between",
+     "start": 68.777,
+     "end": 69.017
+    },
+    {
+     "w": "pops.",
+     "start": 69.097,
+     "end": 69.817
+    }
+   ]
+  }
+ ]
+}
