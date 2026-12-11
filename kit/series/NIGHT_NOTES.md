@@ -6367,3 +6367,31 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
   started on a detached HEAD: `git checkout -B main <sha>` and `git update-ref refs/remotes/origin/main <sha>` fixed that. (2) Dispatch tools.yml and voice.yml with `gh api -X POST .../dispatches -f ref=main -f
   "inputs[k]=v"` and poll with `gh api .../runs/<id> --jq .status`; jq with a `;` fails, keep expressions simple. (3) Start the four builds together: the shorts finish in about 5 minutes while the full cuts take 10; the
   full cuts' stills sheets exist before their video step, so they can be read while the render runs.
+
+## Dec 10 2026 (evening run, 18:38 PT): pause run, no builds and no voices (the evening builds are paused until Dec 22)
+- DATES: TODAY = Thu Dec 10 PT (`TZ=America/Los_Angeles date "+%F %a %H:%M"` gave 2026-12-10 Thu 18:38 = 02:38Z Dec 11); TOMORROW = Fri Dec 11 PT. The dated PAUSE block of the prompt (Dec 10-21) applies: no new builds and
+  no voices (the owner's "Yes, 3 builds a day" of Dec 9 23:49 PT, budgets/elevenlabs.yml until_reset.build_it). Done: step 0 in full, the reading of step 1, step 8 without its new-builds part. Not done on purpose: nothing taken
+  from LINEUP.md, no script, no voice.yml or produce.yml dispatch, nothing in episodes.yml, no post files, nothing under media/sm* or posts/sm*, no retiring of old builds. The owner's message says the evening builds are
+  paused until Dec 22 in one line and carries no videos or covers; from the run of Dec 22 the block can come out of the prompt.
+- Step 0: tools.yml status (run 48699813200, 02:39-02:47Z; it waited about five minutes pending in the concurrency group "posting" behind the Post status / ig runs, so dispatch ONE tools.yml run at a time and check it was
+  not cancelled by a newer pending one), tools.yml requeue (run 48701304643, 02:50-02:55Z) and tools.yml metrics (run 48701979828, 02:56-03:01Z); the clone was pulled after each.
+  - Requeue: `ar tiktok ep132-manhole=2026-12-11T05:00:00Z ep134-dubaifountain=2026-12-11T11:00:00Z` (several slug=time pairs for one language and platform go in one dispatch). 132 was queued (scheduled for 05:00Z = 21:00 PT Thu);
+    134 was refused: "Scheduled posts limit reached. You have 10 scheduled posts out of 10 allowed" (Buffer keeps ten per channel and the Arabic TikTok queue held the nine catch-up posts plus 132). The retry (run 48706913025, dispatched 03:35Z; it waited five minutes behind an Instagram direct run) queued 134 for 11:00Z at 03:46Z (status scheduled): 137's 03:30Z post had gone out and post.yml's 04:23Z cron had not yet refilled the queue.
+  - The Arabic TikTok grid is 3 h (09:30Z, 12:30Z, ... from the Dec 10 08:45Z catch-up), so the prompt's "at least 2 h from any other Arabic TikTok" cannot hold inside it: the middle of a gap is 1.5 h from each neighbour. The requeues
+    used the middle of a gap, at least 3 h after the refusal (the same as the main chat's moves of Dec 10: 133 to 08:00Z). Times checked back in PT with `TZ=America/Los_Angeles date -d`.
+  - Left alone: sm03 and sm04 Arabic TikTok (errors of Nov 24-25, the show run's decision: never requeued), and 41 old errors from November with no media (31 Arabic TikTok, 5 Arabic YouTube, 5 English YouTube; the YouTube ones
+    went up through Studio). yt_desk check: nothing overdue.
+  - Posting of Thu Dec 10 PT (state files): Instagram direct EN 6, AR 6 (132-137); English TikTok 9 (131, 132, 136, 137, 139, 142-145) after the six posted together at 22:35 PT Wed (133-135, 138, 140, 141); Arabic TikTok 3 out
+    (131, 135, 136) and 4 refused as "potential spam" (132 twice, 133, 134); YouTube (Studio, main chat): 172-177 live in both languages (12 of 12). Builds 172-177 are not on Instagram or TikTok yet because the catch-up of
+    131-186 goes first (Instagram 49 per language at one per 2 h, so about Dec 13-14 PT; English TikTok 41 waiting, last Dec 14 12:00Z; Arabic TikTok 52 waiting, last Dec 17 06:30Z).
+- Metrics (03:01Z; the first Buffer numbers since Nov 28-29, entry "Dec 11 2026" in claude/build-it-performance.md): total 290,544 views, +44,722 (EN Instagram 111,478, EN TikTok 35,490, EN YouTube 24,133, AR Instagram 71,154,
+  AR TikTok 34,773, AR YouTube 13,516). Buffer's numbers leave out the Instagram reels posted directly and every Studio upload: the hub dashboard (`gh api "repos/Falak-Labs/test/contents/dashboard.json?ref=hub-status" -H "Accept:
+  application/vnd.github.raw"`) has those (followers EN YouTube 69, AR YouTube 83, EN Instagram 215, AR Instagram 81, EN TikTok 288, AR TikTok 329; typical reel 175 / 191). Findings: English YouTube Shorts about 26 views each
+  (mid-Nov's best five 1,250-1,566); English TikTok one post per 2 h gets 0-14 views against 105-119 for six posted together; Arabic TikTok flags 4 of 7; English Instagram's round manhole cover (132) 1,232 views in 18 h.
+  The old numbers (Nov 28-29 snapshot) are in kit/out/metrics_old.json only for this run (kit/out is git-ignored).
+- **The midday run of Dec 10 looks stalled**: it marked 187-189 taken in LINEUP.md at 11:31 PT (commit e3cfdda4) and nothing else was pushed (no scripts, voice.yml or produce.yml runs, no posts/ep187-189 files; the
+  trigger shows last_run PENDING since 19:23Z). The owner is told. The midday run of Dec 11 should check git log and voice.yml runs before it takes 190-192.
+- Lessons: (1) project_write refuses a doc whose text is not in your context: the first write of claude/build-it-performance.md came back with the doc's current text (about 80 KB inline) and the SAME call repeated with the same
+  local_path went through. (2) project_read returns a 78 KB doc inline, not as a file; to edit a big doc without reading it, take the text from the session transcript JSONL or from a read-only local_file copy and write the whole
+  new text with `local_path` (inside the working directory; kit/out/ is git-ignored). (3) Do the PT check on every time you write into a requeue. (4) Buffer's per-channel limit of 10 scheduled posts also refuses requeues: after a
+  post goes out its slot is free until post.yml's next cron (`23 */4 * * *`) refills it.
