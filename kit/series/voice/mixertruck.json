@@ -1,0 +1,1183 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.094,
+ "words": 212,
+ "words_per_sec": 3.11,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.406,
+   "text": "A concrete truck drives across town with its big drum spinning the whole way.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.08
+    },
+    {
+     "w": "concrete",
+     "start": 0.16,
+     "end": 0.56
+    },
+    {
+     "w": "truck",
+     "start": 0.64,
+     "end": 0.88
+    },
+    {
+     "w": "drives",
+     "start": 0.96,
+     "end": 1.2
+    },
+    {
+     "w": "across",
+     "start": 1.28,
+     "end": 1.6
+    },
+    {
+     "w": "town",
+     "start": 1.68,
+     "end": 2.0
+    },
+    {
+     "w": "with",
+     "start": 2.08,
+     "end": 2.16
+    },
+    {
+     "w": "its",
+     "start": 2.28,
+     "end": 2.4
+    },
+    {
+     "w": "big",
+     "start": 2.48,
+     "end": 2.64
+    },
+    {
+     "w": "drum",
+     "start": 2.72,
+     "end": 3.04
+    },
+    {
+     "w": "spinning",
+     "start": 3.12,
+     "end": 3.52
+    },
+    {
+     "w": "the",
+     "start": 3.6,
+     "end": 3.68
+    },
+    {
+     "w": "whole",
+     "start": 3.76,
+     "end": 4.0
+    },
+    {
+     "w": "way.",
+     "start": 4.08,
+     "end": 4.56
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.756,
+   "end": 7.784,
+   "text": "So why can't it just stop the drum and save the fuel?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.756,
+     "end": 4.991
+    },
+    {
+     "w": "why",
+     "start": 5.231,
+     "end": 5.391
+    },
+    {
+     "w": "can't",
+     "start": 5.471,
+     "end": 5.591
+    },
+    {
+     "w": "it",
+     "start": 5.631,
+     "end": 5.711
+    },
+    {
+     "w": "just",
+     "start": 5.791,
+     "end": 5.951
+    },
+    {
+     "w": "stop",
+     "start": 6.111,
+     "end": 6.271
+    },
+    {
+     "w": "the",
+     "start": 6.311,
+     "end": 6.351
+    },
+    {
+     "w": "drum",
+     "start": 6.431,
+     "end": 6.751
+    },
+    {
+     "w": "and",
+     "start": 6.831,
+     "end": 6.911
+    },
+    {
+     "w": "save",
+     "start": 6.991,
+     "end": 7.151
+    },
+    {
+     "w": "the",
+     "start": 7.231,
+     "end": 7.311
+    },
+    {
+     "w": "fuel?",
+     "start": 7.471,
+     "end": 7.951
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.134,
+   "end": 13.18,
+   "text": "Because the moment water meets cement, a clock starts, and the mix begins to set hard.",
+   "words": [
+    {
+     "w": "Because",
+     "start": 8.134,
+     "end": 8.436
+    },
+    {
+     "w": "the",
+     "start": 8.476,
+     "end": 8.516
+    },
+    {
+     "w": "moment",
+     "start": 8.596,
+     "end": 8.916
+    },
+    {
+     "w": "water",
+     "start": 8.996,
+     "end": 9.236
+    },
+    {
+     "w": "meets",
+     "start": 9.316,
+     "end": 9.476
+    },
+    {
+     "w": "cement,",
+     "start": 9.556,
+     "end": 10.276
+    },
+    {
+     "w": "a",
+     "start": 10.356,
+     "end": 10.436
+    },
+    {
+     "w": "clock",
+     "start": 10.596,
+     "end": 10.756
+    },
+    {
+     "w": "starts,",
+     "start": 10.996,
+     "end": 11.396
+    },
+    {
+     "w": "and",
+     "start": 11.436,
+     "end": 11.475
+    },
+    {
+     "w": "the",
+     "start": 11.556,
+     "end": 11.596
+    },
+    {
+     "w": "mix",
+     "start": 11.635,
+     "end": 11.876
+    },
+    {
+     "w": "begins",
+     "start": 11.956,
+     "end": 12.276
+    },
+    {
+     "w": "to",
+     "start": 12.356,
+     "end": 12.436
+    },
+    {
+     "w": "set",
+     "start": 12.556,
+     "end": 12.676
+    },
+    {
+     "w": "hard.",
+     "start": 12.756,
+     "end": 13.396
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.53,
+   "end": 17.76,
+   "text": "But a full drum that sits still would turn into one giant stone.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.53,
+     "end": 13.69
+    },
+    {
+     "w": "a",
+     "start": 13.743,
+     "end": 13.797
+    },
+    {
+     "w": "full",
+     "start": 13.85,
+     "end": 14.01
+    },
+    {
+     "w": "drum",
+     "start": 14.09,
+     "end": 14.41
+    },
+    {
+     "w": "that",
+     "start": 14.49,
+     "end": 14.57
+    },
+    {
+     "w": "sits",
+     "start": 14.65,
+     "end": 14.89
+    },
+    {
+     "w": "still",
+     "start": 14.97,
+     "end": 15.37
+    },
+    {
+     "w": "would",
+     "start": 15.53,
+     "end": 15.69
+    },
+    {
+     "w": "turn",
+     "start": 15.81,
+     "end": 15.93
+    },
+    {
+     "w": "into",
+     "start": 16.09,
+     "end": 16.25
+    },
+    {
+     "w": "one",
+     "start": 16.33,
+     "end": 16.57
+    },
+    {
+     "w": "giant",
+     "start": 16.73,
+     "end": 17.13
+    },
+    {
+     "w": "stone.",
+     "start": 17.21,
+     "end": 17.93
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.11,
+   "end": 22.902,
+   "text": "So the drum keeps turning on the road, stirring the mix so it stays soft and runny.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.11,
+     "end": 18.27
+    },
+    {
+     "w": "the",
+     "start": 18.31,
+     "end": 18.35
+    },
+    {
+     "w": "drum",
+     "start": 18.43,
+     "end": 18.67
+    },
+    {
+     "w": "keeps",
+     "start": 18.75,
+     "end": 18.99
+    },
+    {
+     "w": "turning",
+     "start": 19.07,
+     "end": 19.39
+    },
+    {
+     "w": "on",
+     "start": 19.47,
+     "end": 19.55
+    },
+    {
+     "w": "the",
+     "start": 19.59,
+     "end": 19.63
+    },
+    {
+     "w": "road,",
+     "start": 19.71,
+     "end": 20.27
+    },
+    {
+     "w": "stirring",
+     "start": 20.35,
+     "end": 20.67
+    },
+    {
+     "w": "the",
+     "start": 20.71,
+     "end": 20.75
+    },
+    {
+     "w": "mix",
+     "start": 20.83,
+     "end": 21.15
+    },
+    {
+     "w": "so",
+     "start": 21.23,
+     "end": 21.31
+    },
+    {
+     "w": "it",
+     "start": 21.39,
+     "end": 21.47
+    },
+    {
+     "w": "stays",
+     "start": 21.55,
+     "end": 21.87
+    },
+    {
+     "w": "soft",
+     "start": 22.07,
+     "end": 22.27
+    },
+    {
+     "w": "and",
+     "start": 22.35,
+     "end": 22.43
+    },
+    {
+     "w": "runny.",
+     "start": 22.51,
+     "end": 23.07
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.252,
+   "end": 26.786,
+   "text": "But how do you get a heavy wet load out of a drum with no door?",
+   "words": [
+    {
+     "w": "But",
+     "start": 23.252,
+     "end": 23.388
+    },
+    {
+     "w": "how",
+     "start": 23.468,
+     "end": 23.548
+    },
+    {
+     "w": "do",
+     "start": 23.628,
+     "end": 23.668
+    },
+    {
+     "w": "you",
+     "start": 23.708,
+     "end": 23.788
+    },
+    {
+     "w": "get",
+     "start": 23.828,
+     "end": 23.868
+    },
+    {
+     "w": "a",
+     "start": 23.948,
+     "end": 24.108
+    },
+    {
+     "w": "heavy",
+     "start": 24.268,
+     "end": 24.428
+    },
+    {
+     "w": "wet",
+     "start": 24.588,
+     "end": 24.748
+    },
+    {
+     "w": "load",
+     "start": 24.828,
+     "end": 25.068
+    },
+    {
+     "w": "out",
+     "start": 25.148,
+     "end": 25.228
+    },
+    {
+     "w": "of",
+     "start": 25.268,
+     "end": 25.308
+    },
+    {
+     "w": "a",
+     "start": 25.388,
+     "end": 25.468
+    },
+    {
+     "w": "drum",
+     "start": 25.548,
+     "end": 25.788
+    },
+    {
+     "w": "with",
+     "start": 25.868,
+     "end": 25.948
+    },
+    {
+     "w": "no",
+     "start": 26.028,
+     "end": 26.188
+    },
+    {
+     "w": "door?",
+     "start": 26.268,
+     "end": 26.908
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 27.136,
+   "end": 33.803,
+   "text": "So inside there is a spiral blade, like a giant screw. Turn one way, and it pushes the load deeper in.",
+   "words": [
+    {
+     "w": "So",
+     "start": 27.136,
+     "end": 27.376
+    },
+    {
+     "w": "inside",
+     "start": 27.536,
+     "end": 28.096
+    },
+    {
+     "w": "there",
+     "start": 28.256,
+     "end": 28.336
+    },
+    {
+     "w": "is",
+     "start": 28.376,
+     "end": 28.416
+    },
+    {
+     "w": "a",
+     "start": 28.496,
+     "end": 28.576
+    },
+    {
+     "w": "spiral",
+     "start": 28.656,
+     "end": 29.056
+    },
+    {
+     "w": "blade,",
+     "start": 29.136,
+     "end": 29.616
+    },
+    {
+     "w": "like",
+     "start": 29.696,
+     "end": 29.776
+    },
+    {
+     "w": "a",
+     "start": 29.816,
+     "end": 29.856
+    },
+    {
+     "w": "giant",
+     "start": 29.936,
+     "end": 30.256
+    },
+    {
+     "w": "screw.",
+     "start": 30.336,
+     "end": 30.816
+    },
+    {
+     "w": "Turn",
+     "start": 31.076,
+     "end": 31.316
+    },
+    {
+     "w": "one",
+     "start": 31.396,
+     "end": 31.556
+    },
+    {
+     "w": "way,",
+     "start": 31.676,
+     "end": 31.956
+    },
+    {
+     "w": "and",
+     "start": 31.996,
+     "end": 32.036
+    },
+    {
+     "w": "it",
+     "start": 32.116,
+     "end": 32.196
+    },
+    {
+     "w": "pushes",
+     "start": 32.276,
+     "end": 32.596
+    },
+    {
+     "w": "the",
+     "start": 32.636,
+     "end": 32.676
+    },
+    {
+     "w": "load",
+     "start": 32.756,
+     "end": 32.996
+    },
+    {
+     "w": "deeper",
+     "start": 33.076,
+     "end": 33.396
+    },
+    {
+     "w": "in.",
+     "start": 33.476,
+     "end": 33.956
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.153,
+   "end": 36.778,
+   "text": "But what happens when the truck reaches the building site?",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.153,
+     "end": 34.306
+    },
+    {
+     "w": "what",
+     "start": 34.466,
+     "end": 34.626
+    },
+    {
+     "w": "happens",
+     "start": 34.706,
+     "end": 35.026
+    },
+    {
+     "w": "when",
+     "start": 35.106,
+     "end": 35.186
+    },
+    {
+     "w": "the",
+     "start": 35.226,
+     "end": 35.266
+    },
+    {
+     "w": "truck",
+     "start": 35.346,
+     "end": 35.586
+    },
+    {
+     "w": "reaches",
+     "start": 35.666,
+     "end": 35.906
+    },
+    {
+     "w": "the",
+     "start": 35.986,
+     "end": 36.066
+    },
+    {
+     "w": "building",
+     "start": 36.226,
+     "end": 36.386
+    },
+    {
+     "w": "site?",
+     "start": 36.466,
+     "end": 36.946
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 37.128,
+   "end": 42.665,
+   "text": "So the driver turns the drum the other way, and the same spiral pushes the concrete out down the chute.",
+   "words": [
+    {
+     "w": "So",
+     "start": 37.128,
+     "end": 37.288
+    },
+    {
+     "w": "the",
+     "start": 37.328,
+     "end": 37.368
+    },
+    {
+     "w": "driver",
+     "start": 37.568,
+     "end": 37.768
+    },
+    {
+     "w": "turns",
+     "start": 37.928,
+     "end": 38.128
+    },
+    {
+     "w": "the",
+     "start": 38.168,
+     "end": 38.208
+    },
+    {
+     "w": "drum",
+     "start": 38.248,
+     "end": 38.488
+    },
+    {
+     "w": "the",
+     "start": 38.608,
+     "end": 38.728
+    },
+    {
+     "w": "other",
+     "start": 38.808,
+     "end": 38.968
+    },
+    {
+     "w": "way,",
+     "start": 39.048,
+     "end": 39.448
+    },
+    {
+     "w": "and",
+     "start": 39.528,
+     "end": 39.608
+    },
+    {
+     "w": "the",
+     "start": 39.688,
+     "end": 39.768
+    },
+    {
+     "w": "same",
+     "start": 39.888,
+     "end": 40.008
+    },
+    {
+     "w": "spiral",
+     "start": 40.088,
+     "end": 40.488
+    },
+    {
+     "w": "pushes",
+     "start": 40.568,
+     "end": 40.888
+    },
+    {
+     "w": "the",
+     "start": 40.928,
+     "end": 40.968
+    },
+    {
+     "w": "concrete",
+     "start": 41.048,
+     "end": 41.448
+    },
+    {
+     "w": "out",
+     "start": 41.528,
+     "end": 41.848
+    },
+    {
+     "w": "down",
+     "start": 41.968,
+     "end": 42.088
+    },
+    {
+     "w": "the",
+     "start": 42.128,
+     "end": 42.168
+    },
+    {
+     "w": "chute.",
+     "start": 42.248,
+     "end": 42.808
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 43.015,
+   "end": 47.762,
+   "text": "Follow along, because next we are building a popcorn bag that cooks itself.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 43.015,
+     "end": 43.274
+    },
+    {
+     "w": "along,",
+     "start": 43.514,
+     "end": 43.914
+    },
+    {
+     "w": "because",
+     "start": 44.074,
+     "end": 44.234
+    },
+    {
+     "w": "next",
+     "start": 44.314,
+     "end": 44.714
+    },
+    {
+     "w": "we",
+     "start": 44.794,
+     "end": 44.874
+    },
+    {
+     "w": "are",
+     "start": 44.954,
+     "end": 45.034
+    },
+    {
+     "w": "building",
+     "start": 45.194,
+     "end": 45.354
+    },
+    {
+     "w": "a",
+     "start": 45.394,
+     "end": 45.434
+    },
+    {
+     "w": "popcorn",
+     "start": 45.594,
+     "end": 46.074
+    },
+    {
+     "w": "bag",
+     "start": 46.154,
+     "end": 46.394
+    },
+    {
+     "w": "that",
+     "start": 46.514,
+     "end": 46.634
+    },
+    {
+     "w": "cooks",
+     "start": 46.714,
+     "end": 46.954
+    },
+    {
+     "w": "itself.",
+     "start": 47.074,
+     "end": 47.914
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.112,
+   "end": 53.495,
+   "text": "The most common truck carries about ten cubic yards, almost eight cubic meters of concrete.",
+   "words": [
+    {
+     "w": "The",
+     "start": 48.112,
+     "end": 48.165
+    },
+    {
+     "w": "most",
+     "start": 48.245,
+     "end": 48.485
+    },
+    {
+     "w": "common",
+     "start": 48.645,
+     "end": 48.805
+    },
+    {
+     "w": "truck",
+     "start": 48.885,
+     "end": 49.125
+    },
+    {
+     "w": "carries",
+     "start": 49.205,
+     "end": 49.525
+    },
+    {
+     "w": "about",
+     "start": 49.685,
+     "end": 49.845
+    },
+    {
+     "w": "ten",
+     "start": 49.965,
+     "end": 50.085
+    },
+    {
+     "w": "cubic",
+     "start": 50.165,
+     "end": 50.485
+    },
+    {
+     "w": "yards,",
+     "start": 50.565,
+     "end": 51.205
+    },
+    {
+     "w": "almost",
+     "start": 51.405,
+     "end": 51.605
+    },
+    {
+     "w": "eight",
+     "start": 51.685,
+     "end": 51.845
+    },
+    {
+     "w": "cubic",
+     "start": 51.925,
+     "end": 52.165
+    },
+    {
+     "w": "meters",
+     "start": 52.245,
+     "end": 52.645
+    },
+    {
+     "w": "of",
+     "start": 52.805,
+     "end": 52.885
+    },
+    {
+     "w": "concrete.",
+     "start": 52.965,
+     "end": 53.685
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 53.845,
+   "end": 59.795,
+   "text": "The buyer and the maker agree on a time limit, because even a turning drum cannot stop the clock forever.",
+   "words": [
+    {
+     "w": "The",
+     "start": 53.845,
+     "end": 53.995
+    },
+    {
+     "w": "buyer",
+     "start": 54.195,
+     "end": 54.395
+    },
+    {
+     "w": "and",
+     "start": 54.435,
+     "end": 54.475
+    },
+    {
+     "w": "the",
+     "start": 54.555,
+     "end": 54.595
+    },
+    {
+     "w": "maker",
+     "start": 54.635,
+     "end": 55.035
+    },
+    {
+     "w": "agree",
+     "start": 55.235,
+     "end": 55.435
+    },
+    {
+     "w": "on",
+     "start": 55.475,
+     "end": 55.515
+    },
+    {
+     "w": "a",
+     "start": 55.595,
+     "end": 55.675
+    },
+    {
+     "w": "time",
+     "start": 55.795,
+     "end": 55.915
+    },
+    {
+     "w": "limit,",
+     "start": 55.995,
+     "end": 56.475
+    },
+    {
+     "w": "because",
+     "start": 56.675,
+     "end": 56.875
+    },
+    {
+     "w": "even",
+     "start": 57.035,
+     "end": 57.195
+    },
+    {
+     "w": "a",
+     "start": 57.235,
+     "end": 57.275
+    },
+    {
+     "w": "turning",
+     "start": 57.355,
+     "end": 57.675
+    },
+    {
+     "w": "drum",
+     "start": 57.755,
+     "end": 57.995
+    },
+    {
+     "w": "cannot",
+     "start": 58.075,
+     "end": 58.475
+    },
+    {
+     "w": "stop",
+     "start": 58.555,
+     "end": 58.795
+    },
+    {
+     "w": "the",
+     "start": 58.835,
+     "end": 58.875
+    },
+    {
+     "w": "clock",
+     "start": 58.955,
+     "end": 59.195
+    },
+    {
+     "w": "forever.",
+     "start": 59.315,
+     "end": 59.915
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 60.145,
+   "end": 63.745,
+   "text": "And congrats, you just built a concrete mixer truck yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 60.145,
+     "end": 60.292
+    },
+    {
+     "w": "congrats,",
+     "start": 60.372,
+     "end": 61.172
+    },
+    {
+     "w": "you",
+     "start": 61.252,
+     "end": 61.412
+    },
+    {
+     "w": "just",
+     "start": 61.492,
+     "end": 61.572
+    },
+    {
+     "w": "built",
+     "start": 61.652,
+     "end": 61.812
+    },
+    {
+     "w": "a",
+     "start": 61.892,
+     "end": 61.972
+    },
+    {
+     "w": "concrete",
+     "start": 62.092,
+     "end": 62.452
+    },
+    {
+     "w": "mixer",
+     "start": 62.572,
+     "end": 62.772
+    },
+    {
+     "w": "truck",
+     "start": 62.852,
+     "end": 63.012
+    },
+    {
+     "w": "yourself.",
+     "start": 63.092,
+     "end": 63.892
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 64.095,
+   "end": 68.094,
+   "text": "Now you know why that truck looks like a washing machine nobody told to stop.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 64.095,
+     "end": 64.335
+    },
+    {
+     "w": "you",
+     "start": 64.415,
+     "end": 64.495
+    },
+    {
+     "w": "know",
+     "start": 64.575,
+     "end": 64.655
+    },
+    {
+     "w": "why",
+     "start": 64.735,
+     "end": 64.815
+    },
+    {
+     "w": "that",
+     "start": 64.895,
+     "end": 65.055
+    },
+    {
+     "w": "truck",
+     "start": 65.175,
+     "end": 65.295
+    },
+    {
+     "w": "looks",
+     "start": 65.375,
+     "end": 65.535
+    },
+    {
+     "w": "like",
+     "start": 65.615,
+     "end": 65.695
+    },
+    {
+     "w": "a",
+     "start": 65.775,
+     "end": 65.855
+    },
+    {
+     "w": "washing",
+     "start": 66.015,
+     "end": 66.175
+    },
+    {
+     "w": "machine",
+     "start": 66.255,
+     "end": 66.655
+    },
+    {
+     "w": "nobody",
+     "start": 66.735,
+     "end": 67.135
+    },
+    {
+     "w": "told",
+     "start": 67.175,
+     "end": 67.375
+    },
+    {
+     "w": "to",
+     "start": 67.455,
+     "end": 67.535
+    },
+    {
+     "w": "stop.",
+     "start": 67.615,
+     "end": 68.255
+    }
+   ]
+  }
+ ]
+}
