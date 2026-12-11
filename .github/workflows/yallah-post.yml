@@ -74,5 +74,6 @@ jobs:
           pip install --quiet requests pyyaml
           python yallah/post_due.py --refresh $REFRESH
       - name: Save state
-        if: (steps.due.outputs.due == 'true' && inputs.preview != 'true') || inputs.channels == 'true' || inputs.refresh != ''
+        # always(): a send step that fails or is cut off must still commit what it did, or the next run does it again
+        if: always() && ((steps.due.outputs.due == 'true' && inputs.preview != 'true') || inputs.channels == 'true' || inputs.refresh != '')
         run: bash scripts/save_state.sh "yallah posts $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" yallah/state state/buffer-schema.json
