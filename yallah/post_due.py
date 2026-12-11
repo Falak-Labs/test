@@ -110,9 +110,9 @@ def items(all_of_them=False):
                 done = st["targets"].get(tgt, {})
                 if done.get("id") or done.get("tries", 0) >= 3:
                     continue
-                if done.get("error") and done.get("at"):       # a failed try waits 20 min, 40 min before the next one
+                if done.get("error") and done.get("at"):       # a failed try waits 15 min, then 35, before the next one
                     last = dt.datetime.fromisoformat(done["at"])
-                    if NOW < last + dt.timedelta(minutes=20 * done.get("tries", 1)):
+                    if NOW < last + dt.timedelta(minutes=20 * done.get("tries", 1) - 5):     # 15, 35 min: off the clock's 10-min slots
                         continue
                 if all_of_them or NOW >= at - lead:
                     yield ep, lang, platform, tgt, at, st
@@ -225,7 +225,8 @@ def send():
     for ep, lang, platform, tgt, at, st in items():
         slug, d, ac = ep["slug"], ep[lang], CFG["accounts"][lang]
         # Instagram: Meta's API first; after two failed tries there the next method in config.json routes (Buffer) posts it
-        if platform == "instagram" and CFG.get("instagram_api") and st["targets"].get(tgt, {}).get("tries", 0) < 2:
+        ig_first = ([*ac.get("routes", {}).get("instagram", ["meta-api"])] or ["meta-api"])[0] if (ac := CFG["accounts"][lang]) else "meta-api"
+        if platform == "instagram" and CFG.get("instagram_api") and ig_first == "meta-api" and st["targets"].get(tgt, {}).get("tries", 0) < 2:
             text = caption(d, platform)
             bad = problems(platform, d.get("title", ""), text)
             if bad:
