@@ -1,0 +1,1203 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.893,
+ "words": 216,
+ "words_per_sec": 3.05,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.351,
+   "text": "This car brakes by itself while nobody touches the pedal.",
+   "words": [
+    {
+     "w": "This",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "car",
+     "start": 0.32,
+     "end": 0.48
+    },
+    {
+     "w": "brakes",
+     "start": 0.56,
+     "end": 0.88
+    },
+    {
+     "w": "by",
+     "start": 0.96,
+     "end": 1.04
+    },
+    {
+     "w": "itself",
+     "start": 1.16,
+     "end": 1.68
+    },
+    {
+     "w": "while",
+     "start": 1.76,
+     "end": 2.0
+    },
+    {
+     "w": "nobody",
+     "start": 2.08,
+     "end": 2.48
+    },
+    {
+     "w": "touches",
+     "start": 2.64,
+     "end": 2.8
+    },
+    {
+     "w": "the",
+     "start": 2.88,
+     "end": 2.96
+    },
+    {
+     "w": "pedal.",
+     "start": 3.04,
+     "end": 3.52
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.701,
+   "end": 9.869,
+   "text": "The driver set a speed, but the car ahead is slower. So how does a car keep its distance by itself?",
+   "words": [
+    {
+     "w": "The",
+     "start": 3.701,
+     "end": 3.811
+    },
+    {
+     "w": "driver",
+     "start": 3.971,
+     "end": 4.131
+    },
+    {
+     "w": "set",
+     "start": 4.211,
+     "end": 4.371
+    },
+    {
+     "w": "a",
+     "start": 4.451,
+     "end": 4.531
+    },
+    {
+     "w": "speed,",
+     "start": 4.771,
+     "end": 5.251
+    },
+    {
+     "w": "but",
+     "start": 5.331,
+     "end": 5.411
+    },
+    {
+     "w": "the",
+     "start": 5.491,
+     "end": 5.571
+    },
+    {
+     "w": "car",
+     "start": 5.651,
+     "end": 5.811
+    },
+    {
+     "w": "ahead",
+     "start": 5.971,
+     "end": 6.131
+    },
+    {
+     "w": "is",
+     "start": 6.211,
+     "end": 6.291
+    },
+    {
+     "w": "slower.",
+     "start": 6.371,
+     "end": 6.891
+    },
+    {
+     "w": "So",
+     "start": 7.081,
+     "end": 7.321
+    },
+    {
+     "w": "how",
+     "start": 7.561,
+     "end": 7.641
+    },
+    {
+     "w": "does",
+     "start": 7.721,
+     "end": 7.801
+    },
+    {
+     "w": "a",
+     "start": 7.841,
+     "end": 7.881
+    },
+    {
+     "w": "car",
+     "start": 7.961,
+     "end": 8.201
+    },
+    {
+     "w": "keep",
+     "start": 8.281,
+     "end": 8.361
+    },
+    {
+     "w": "its",
+     "start": 8.441,
+     "end": 8.601
+    },
+    {
+     "w": "distance",
+     "start": 8.681,
+     "end": 9.081
+    },
+    {
+     "w": "by",
+     "start": 9.161,
+     "end": 9.241
+    },
+    {
+     "w": "itself?",
+     "start": 9.321,
+     "end": 10.041
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 10.219,
+   "end": 14.446,
+   "text": "So the driver picks a speed and a gap: close, medium or far.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.219,
+     "end": 10.379
+    },
+    {
+     "w": "the",
+     "start": 10.419,
+     "end": 10.459
+    },
+    {
+     "w": "driver",
+     "start": 10.619,
+     "end": 10.779
+    },
+    {
+     "w": "picks",
+     "start": 10.859,
+     "end": 11.019
+    },
+    {
+     "w": "a",
+     "start": 11.099,
+     "end": 11.179
+    },
+    {
+     "w": "speed",
+     "start": 11.419,
+     "end": 11.659
+    },
+    {
+     "w": "and",
+     "start": 11.739,
+     "end": 11.819
+    },
+    {
+     "w": "a",
+     "start": 11.872,
+     "end": 11.926
+    },
+    {
+     "w": "gap:",
+     "start": 11.979,
+     "end": 12.459
+    },
+    {
+     "w": "close,",
+     "start": 12.699,
+     "end": 13.179
+    },
+    {
+     "w": "medium",
+     "start": 13.259,
+     "end": 13.659
+    },
+    {
+     "w": "or",
+     "start": 13.819,
+     "end": 13.899
+    },
+    {
+     "w": "far.",
+     "start": 13.979,
+     "end": 14.619
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.796,
+   "end": 17.131,
+   "text": "But the car cannot see the car ahead.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.796,
+     "end": 14.947
+    },
+    {
+     "w": "the",
+     "start": 14.987,
+     "end": 15.027
+    },
+    {
+     "w": "car",
+     "start": 15.107,
+     "end": 15.427
+    },
+    {
+     "w": "cannot",
+     "start": 15.587,
+     "end": 15.907
+    },
+    {
+     "w": "see",
+     "start": 15.987,
+     "end": 16.147
+    },
+    {
+     "w": "the",
+     "start": 16.187,
+     "end": 16.227
+    },
+    {
+     "w": "car",
+     "start": 16.307,
+     "end": 16.467
+    },
+    {
+     "w": "ahead.",
+     "start": 16.547,
+     "end": 17.267
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.481,
+   "end": 23.961,
+   "text": "So a radar in the front sends a radio wave and times the echo. That gives the gap and how fast it closes.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.481,
+     "end": 17.717
+    },
+    {
+     "w": "a",
+     "start": 17.957,
+     "end": 17.997
+    },
+    {
+     "w": "radar",
+     "start": 18.037,
+     "end": 18.357
+    },
+    {
+     "w": "in",
+     "start": 18.397,
+     "end": 18.437
+    },
+    {
+     "w": "the",
+     "start": 18.517,
+     "end": 18.597
+    },
+    {
+     "w": "front",
+     "start": 18.677,
+     "end": 18.997
+    },
+    {
+     "w": "sends",
+     "start": 19.077,
+     "end": 19.237
+    },
+    {
+     "w": "a",
+     "start": 19.317,
+     "end": 19.397
+    },
+    {
+     "w": "radio",
+     "start": 19.557,
+     "end": 19.717
+    },
+    {
+     "w": "wave",
+     "start": 19.797,
+     "end": 20.117
+    },
+    {
+     "w": "and",
+     "start": 20.197,
+     "end": 20.277
+    },
+    {
+     "w": "times",
+     "start": 20.477,
+     "end": 20.677
+    },
+    {
+     "w": "the",
+     "start": 20.717,
+     "end": 20.757
+    },
+    {
+     "w": "echo.",
+     "start": 20.837,
+     "end": 21.437
+    },
+    {
+     "w": "That",
+     "start": 21.557,
+     "end": 21.677
+    },
+    {
+     "w": "gives",
+     "start": 21.73,
+     "end": 21.837
+    },
+    {
+     "w": "the",
+     "start": 21.917,
+     "end": 21.997
+    },
+    {
+     "w": "gap",
+     "start": 22.077,
+     "end": 22.477
+    },
+    {
+     "w": "and",
+     "start": 22.557,
+     "end": 22.637
+    },
+    {
+     "w": "how",
+     "start": 22.757,
+     "end": 22.877
+    },
+    {
+     "w": "fast",
+     "start": 22.997,
+     "end": 23.117
+    },
+    {
+     "w": "it",
+     "start": 23.197,
+     "end": 23.277
+    },
+    {
+     "w": "closes.",
+     "start": 23.357,
+     "end": 24.077
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.311,
+   "end": 27.882,
+   "text": "But now the gap is shrinking. The car ahead slowed down.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.311,
+     "end": 24.47
+    },
+    {
+     "w": "now",
+     "start": 24.55,
+     "end": 24.79
+    },
+    {
+     "w": "the",
+     "start": 24.87,
+     "end": 24.95
+    },
+    {
+     "w": "gap",
+     "start": 25.03,
+     "end": 25.27
+    },
+    {
+     "w": "is",
+     "start": 25.35,
+     "end": 25.43
+    },
+    {
+     "w": "shrinking.",
+     "start": 25.51,
+     "end": 26.161
+    },
+    {
+     "w": "The",
+     "start": 26.28,
+     "end": 26.36
+    },
+    {
+     "w": "car",
+     "start": 26.44,
+     "end": 26.6
+    },
+    {
+     "w": "ahead",
+     "start": 26.8,
+     "end": 27.0
+    },
+    {
+     "w": "slowed",
+     "start": 27.08,
+     "end": 27.4
+    },
+    {
+     "w": "down.",
+     "start": 27.6,
+     "end": 28.04
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.232,
+   "end": 32.899,
+   "text": "So the car eases off the engine, and brakes if it needs to, until the gap is back.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.232,
+     "end": 28.392
+    },
+    {
+     "w": "the",
+     "start": 28.432,
+     "end": 28.472
+    },
+    {
+     "w": "car",
+     "start": 28.552,
+     "end": 28.792
+    },
+    {
+     "w": "eases",
+     "start": 28.872,
+     "end": 29.192
+    },
+    {
+     "w": "off",
+     "start": 29.272,
+     "end": 29.432
+    },
+    {
+     "w": "the",
+     "start": 29.472,
+     "end": 29.512
+    },
+    {
+     "w": "engine,",
+     "start": 29.592,
+     "end": 30.152
+    },
+    {
+     "w": "and",
+     "start": 30.232,
+     "end": 30.312
+    },
+    {
+     "w": "brakes",
+     "start": 30.392,
+     "end": 30.632
+    },
+    {
+     "w": "if",
+     "start": 30.712,
+     "end": 30.792
+    },
+    {
+     "w": "it",
+     "start": 30.832,
+     "end": 30.872
+    },
+    {
+     "w": "needs",
+     "start": 30.952,
+     "end": 31.192
+    },
+    {
+     "w": "to,",
+     "start": 31.312,
+     "end": 31.592
+    },
+    {
+     "w": "until",
+     "start": 31.672,
+     "end": 31.912
+    },
+    {
+     "w": "the",
+     "start": 31.952,
+     "end": 31.992
+    },
+    {
+     "w": "gap",
+     "start": 32.072,
+     "end": 32.232
+    },
+    {
+     "w": "is",
+     "start": 32.312,
+     "end": 32.392
+    },
+    {
+     "w": "back.",
+     "start": 32.472,
+     "end": 33.032
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.249,
+   "end": 36.87,
+   "text": "But then the road clears, and the car is still crawling.",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.249,
+     "end": 33.359
+    },
+    {
+     "w": "then",
+     "start": 33.439,
+     "end": 33.599
+    },
+    {
+     "w": "the",
+     "start": 33.639,
+     "end": 33.679
+    },
+    {
+     "w": "road",
+     "start": 33.759,
+     "end": 33.999
+    },
+    {
+     "w": "clears,",
+     "start": 34.079,
+     "end": 34.949
+    },
+    {
+     "w": "and",
+     "start": 35.029,
+     "end": 35.109
+    },
+    {
+     "w": "the",
+     "start": 35.149,
+     "end": 35.189
+    },
+    {
+     "w": "car",
+     "start": 35.269,
+     "end": 35.509
+    },
+    {
+     "w": "is",
+     "start": 35.589,
+     "end": 35.749
+    },
+    {
+     "w": "still",
+     "start": 35.829,
+     "end": 36.149
+    },
+    {
+     "w": "crawling.",
+     "start": 36.229,
+     "end": 37.109
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 37.22,
+   "end": 42.274,
+   "text": "So it speeds back up to the speed the driver picked. Some even stop and go in traffic.",
+   "words": [
+    {
+     "w": "So",
+     "start": 37.22,
+     "end": 37.364
+    },
+    {
+     "w": "it",
+     "start": 37.444,
+     "end": 37.524
+    },
+    {
+     "w": "speeds",
+     "start": 37.684,
+     "end": 37.924
+    },
+    {
+     "w": "back",
+     "start": 38.044,
+     "end": 38.164
+    },
+    {
+     "w": "up",
+     "start": 38.244,
+     "end": 38.404
+    },
+    {
+     "w": "to",
+     "start": 38.444,
+     "end": 38.484
+    },
+    {
+     "w": "the",
+     "start": 38.524,
+     "end": 38.564
+    },
+    {
+     "w": "speed",
+     "start": 38.644,
+     "end": 38.884
+    },
+    {
+     "w": "the",
+     "start": 38.924,
+     "end": 38.964
+    },
+    {
+     "w": "driver",
+     "start": 39.044,
+     "end": 39.284
+    },
+    {
+     "w": "picked.",
+     "start": 39.364,
+     "end": 39.9
+    },
+    {
+     "w": "Some",
+     "start": 40.074,
+     "end": 40.394
+    },
+    {
+     "w": "even",
+     "start": 40.474,
+     "end": 40.714
+    },
+    {
+     "w": "stop",
+     "start": 40.794,
+     "end": 41.034
+    },
+    {
+     "w": "and",
+     "start": 41.114,
+     "end": 41.194
+    },
+    {
+     "w": "go",
+     "start": 41.274,
+     "end": 41.514
+    },
+    {
+     "w": "in",
+     "start": 41.594,
+     "end": 41.674
+    },
+    {
+     "w": "traffic.",
+     "start": 41.914,
+     "end": 42.314
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 42.624,
+   "end": 47.64,
+   "text": "Follow along, because next we are building a movie trick that makes a scene feel dizzy.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 42.624,
+     "end": 42.921
+    },
+    {
+     "w": "along,",
+     "start": 43.161,
+     "end": 43.561
+    },
+    {
+     "w": "because",
+     "start": 43.721,
+     "end": 43.881
+    },
+    {
+     "w": "next",
+     "start": 43.961,
+     "end": 44.361
+    },
+    {
+     "w": "we",
+     "start": 44.441,
+     "end": 44.521
+    },
+    {
+     "w": "are",
+     "start": 44.601,
+     "end": 44.681
+    },
+    {
+     "w": "building",
+     "start": 44.841,
+     "end": 45.001
+    },
+    {
+     "w": "a",
+     "start": 45.041,
+     "end": 45.081
+    },
+    {
+     "w": "movie",
+     "start": 45.241,
+     "end": 45.481
+    },
+    {
+     "w": "trick",
+     "start": 45.561,
+     "end": 45.801
+    },
+    {
+     "w": "that",
+     "start": 45.881,
+     "end": 45.961
+    },
+    {
+     "w": "makes",
+     "start": 46.041,
+     "end": 46.201
+    },
+    {
+     "w": "a",
+     "start": 46.281,
+     "end": 46.361
+    },
+    {
+     "w": "scene",
+     "start": 46.521,
+     "end": 46.681
+    },
+    {
+     "w": "feel",
+     "start": 46.761,
+     "end": 47.001
+    },
+    {
+     "w": "dizzy.",
+     "start": 47.161,
+     "end": 47.801
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 47.99,
+   "end": 54.453,
+   "text": "Adaptive cruise control times a radio echo off the car ahead, then eases off or speeds up to keep the gap.",
+   "words": [
+    {
+     "w": "Adaptive",
+     "start": 47.99,
+     "end": 48.5
+    },
+    {
+     "w": "cruise",
+     "start": 48.58,
+     "end": 48.82
+    },
+    {
+     "w": "control",
+     "start": 49.02,
+     "end": 49.22
+    },
+    {
+     "w": "times",
+     "start": 49.3,
+     "end": 49.54
+    },
+    {
+     "w": "a",
+     "start": 49.58,
+     "end": 49.62
+    },
+    {
+     "w": "radio",
+     "start": 49.7,
+     "end": 50.02
+    },
+    {
+     "w": "echo",
+     "start": 50.1,
+     "end": 50.42
+    },
+    {
+     "w": "off",
+     "start": 50.5,
+     "end": 50.58
+    },
+    {
+     "w": "the",
+     "start": 50.62,
+     "end": 50.66
+    },
+    {
+     "w": "car",
+     "start": 50.74,
+     "end": 50.9
+    },
+    {
+     "w": "ahead,",
+     "start": 51.1,
+     "end": 51.62
+    },
+    {
+     "w": "then",
+     "start": 51.74,
+     "end": 51.86
+    },
+    {
+     "w": "eases",
+     "start": 51.9,
+     "end": 52.18
+    },
+    {
+     "w": "off",
+     "start": 52.26,
+     "end": 52.58
+    },
+    {
+     "w": "or",
+     "start": 52.66,
+     "end": 52.82
+    },
+    {
+     "w": "speeds",
+     "start": 52.9,
+     "end": 53.26
+    },
+    {
+     "w": "up",
+     "start": 53.3,
+     "end": 53.54
+    },
+    {
+     "w": "to",
+     "start": 53.62,
+     "end": 53.7
+    },
+    {
+     "w": "keep",
+     "start": 53.78,
+     "end": 53.86
+    },
+    {
+     "w": "the",
+     "start": 53.94,
+     "end": 53.98
+    },
+    {
+     "w": "gap.",
+     "start": 54.02,
+     "end": 54.58
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.803,
+   "end": 63.476,
+   "text": "Many of these radar waves wiggle seventy-seven billion times a second. It came to cars in the nineteen nineties, and the driver still watches the road.",
+   "words": [
+    {
+     "w": "Many",
+     "start": 54.803,
+     "end": 55.115
+    },
+    {
+     "w": "of",
+     "start": 55.155,
+     "end": 55.195
+    },
+    {
+     "w": "these",
+     "start": 55.275,
+     "end": 55.435
+    },
+    {
+     "w": "radar",
+     "start": 55.555,
+     "end": 55.755
+    },
+    {
+     "w": "waves",
+     "start": 55.835,
+     "end": 56.155
+    },
+    {
+     "w": "wiggle",
+     "start": 56.235,
+     "end": 56.635
+    },
+    {
+     "w": "seventy-seven",
+     "start": 56.715,
+     "end": 57.355
+    },
+    {
+     "w": "billion",
+     "start": 57.675,
+     "end": 58.075
+    },
+    {
+     "w": "times",
+     "start": 58.155,
+     "end": 58.475
+    },
+    {
+     "w": "a",
+     "start": 58.555,
+     "end": 58.635
+    },
+    {
+     "w": "second.",
+     "start": 58.715,
+     "end": 59.415
+    },
+    {
+     "w": "It",
+     "start": 59.495,
+     "end": 59.575
+    },
+    {
+     "w": "came",
+     "start": 59.655,
+     "end": 59.735
+    },
+    {
+     "w": "to",
+     "start": 59.815,
+     "end": 59.895
+    },
+    {
+     "w": "cars",
+     "start": 59.975,
+     "end": 60.215
+    },
+    {
+     "w": "in",
+     "start": 60.255,
+     "end": 60.295
+    },
+    {
+     "w": "the",
+     "start": 60.335,
+     "end": 60.375
+    },
+    {
+     "w": "nineteen",
+     "start": 60.455,
+     "end": 60.775
+    },
+    {
+     "w": "nineties,",
+     "start": 60.855,
+     "end": 61.575
+    },
+    {
+     "w": "and",
+     "start": 61.615,
+     "end": 61.655
+    },
+    {
+     "w": "the",
+     "start": 61.735,
+     "end": 61.775
+    },
+    {
+     "w": "driver",
+     "start": 61.815,
+     "end": 62.215
+    },
+    {
+     "w": "still",
+     "start": 62.375,
+     "end": 62.535
+    },
+    {
+     "w": "watches",
+     "start": 62.575,
+     "end": 62.935
+    },
+    {
+     "w": "the",
+     "start": 62.975,
+     "end": 63.015
+    },
+    {
+     "w": "road.",
+     "start": 63.095,
+     "end": 63.655
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.826,
+   "end": 67.346,
+   "text": "And congrats, you just built adaptive cruise control yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.826,
+     "end": 63.986
+    },
+    {
+     "w": "congrats,",
+     "start": 64.066,
+     "end": 64.866
+    },
+    {
+     "w": "you",
+     "start": 64.946,
+     "end": 65.026
+    },
+    {
+     "w": "just",
+     "start": 65.106,
+     "end": 65.266
+    },
+    {
+     "w": "built",
+     "start": 65.386,
+     "end": 65.506
+    },
+    {
+     "w": "adaptive",
+     "start": 65.746,
+     "end": 65.986
+    },
+    {
+     "w": "cruise",
+     "start": 66.066,
+     "end": 66.226
+    },
+    {
+     "w": "control",
+     "start": 66.306,
+     "end": 66.626
+    },
+    {
+     "w": "yourself.",
+     "start": 66.746,
+     "end": 67.426
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.696,
+   "end": 70.893,
+   "text": "It is the one driver on the road who never tailgates.",
+   "words": [
+    {
+     "w": "It",
+     "start": 67.696,
+     "end": 67.795
+    },
+    {
+     "w": "is",
+     "start": 67.875,
+     "end": 67.955
+    },
+    {
+     "w": "the",
+     "start": 67.995,
+     "end": 68.035
+    },
+    {
+     "w": "one",
+     "start": 68.195,
+     "end": 68.355
+    },
+    {
+     "w": "driver",
+     "start": 68.435,
+     "end": 68.755
+    },
+    {
+     "w": "on",
+     "start": 68.795,
+     "end": 68.835
+    },
+    {
+     "w": "the",
+     "start": 68.915,
+     "end": 68.995
+    },
+    {
+     "w": "road",
+     "start": 69.075,
+     "end": 69.395
+    },
+    {
+     "w": "who",
+     "start": 69.475,
+     "end": 69.555
+    },
+    {
+     "w": "never",
+     "start": 69.795,
+     "end": 70.035
+    },
+    {
+     "w": "tailgates.",
+     "start": 70.115,
+     "end": 70.995
+    }
+   ]
+  }
+ ]
+}
