@@ -105,13 +105,22 @@ so nothing is skipped or started twice.
 
 ```json
 {"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4}
+{"name": "yallah posts", "workflow": "yallah-post.yml", "every_minutes": 10, "at_minute": 0, "inputs": {"preview": "false"}}
 ```
 
-- A job on the clock must have `workflow_dispatch` and must be safe to start twice.
+- A job on the clock must have `workflow_dispatch` and must be safe to start twice. `inputs` in a line go to the
+  workflow as they are.
 - The table is read from main every 5 minutes; a mistake in one line stops that job, never the clock.
 - Stop: `"enabled": false` in the table (the run ends within 5 minutes), or cancel the run. Start: run "Hub clock" once.
 - If the clock ever stops, GitHub's timer starts it again within hours, and the dashboard shows an error until then.
-- It uses only the run's own token to start workflows. It reads no secret and makes no post.
+- The clock uses only the run's own token to start workflows and reads no secret. It posts nothing itself, but a
+  workflow it starts may.
+- Yallah Say's poster is on the clock since Dec 11 2026, at the poster's own rhythm (`*/10` in `yallah-post.yml`).
+  GitHub's timer ran it 3 to 4 times a day, and a reel that goes out through Meta's API is published at the moment of
+  a run, so it was hours late. `preview` is `false` in the line because a hand start of that workflow only previews.
+  The poster checks out only `yallah`, `scripts` and `state`, so a run takes seconds. With a run every 10 minutes, a
+  queue entry that is due but can never be handed over (a channel that is not connected) would open Buffer on every
+  run, about 290 requests a day of the 3,000 a month: its lead keeps such entries out of the queue.
 
 The publisher of Phase 1 goes on this clock. A project's lead agent can move its own timed jobs onto it by asking the
 hub for a line in the table.

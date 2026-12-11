@@ -1,7 +1,8 @@
 {
-  "_about": "The hub clock's table (hub/clock.py, workflow Hub clock). Each job: a workflow file in .github/workflows that has workflow_dispatch, started every every_minutes (5 to 1440), at_minute past the hour for a 30 or 60 minute rhythm. A job must be safe to start twice. Changes on main are picked up within 5 minutes. enabled false stops the clock.",
+  "_about": "The hub clock's table (hub/clock.py, workflow Hub clock). Each job: a workflow file in .github/workflows that has workflow_dispatch, started every every_minutes (5 to 1440). at_minute shifts the rhythm: minutes past the hour for 30 or 60, minutes past each ten for 10. inputs (text values) go to the workflow as they are. A job must be safe to start twice. \"enabled\": false on a job stops that job; on the table it stops the clock. Changes on main are picked up within 5 minutes.",
   "enabled": true,
   "jobs": [
-    {"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4}
+    {"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4},
+    {"name": "yallah posts", "workflow": "yallah-post.yml", "every_minutes": 10, "at_minute": 0, "inputs": {"preview": "false"}}
   ]
 }
