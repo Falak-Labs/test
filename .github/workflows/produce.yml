@@ -101,6 +101,18 @@ jobs:
       - run: |
           pip install --quiet pyyaml
           python scripts/produce.py collect
+      - name: Note the new videos (for the media store)
+        continue-on-error: true
+        run: |
+          list="$RUNNER_TEMP/new-videos.txt"
+          : > "$list"
+          git status --porcelain --untracked-files=all -- media | awk '{print $NF}' > "$RUNNER_TEMP/changed-media.txt" || true
+          while read -r f; do
+            case "$f" in
+              media/*.mp4) if [ -f "$f" ]; then echo "$f" >> "$list"; fi ;;
+            esac
+          done < "$RUNNER_TEMP/changed-media.txt"
+          echo "$(wc -l < "$list") new or changed videos"
       - name: Save to the repo
         run: |
           bash scripts/save_state.sh "produce: $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" media review kit/series/voice
@@ -109,3 +121,19 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+      # Step 1 of the move to the hub's media store (hub/README.md, "The media store"). The videos stay in git
+      # exactly as before, and a copy goes to a GitHub release, where the owner's computer saves it within the hour.
+      # Nothing reads that copy yet, so a failure here or in the note above changes nothing for a build or a post.
+      # It runs last on purpose: everything the old flow does is finished before it starts.
+      - name: Copy the new videos to the media store (side by side with the commit)
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          list="$RUNNER_TEMP/new-videos.txt"
+          if [ -s "$list" ]; then
+            xargs -a "$list" python3 hub/storage/media_store.py put --replace --project build-it
+          else
+            echo "no new video in this run"
+          fi
