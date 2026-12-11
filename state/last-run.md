@@ -1,4 +1,4 @@
-# Last posting run 2026-12-11T20:13:43+00:00
+# Last posting run 2026-12-11T21:18:50+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -299,7 +299,6 @@
 - ep162-spamfilter ar.youtube: on hold in posts/ep162-spamfilter.yml
 - ep162-spamfilter ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep163-webcam en.youtube: on hold in posts/ep163-webcam.yml
-- ep163-webcam en.tiktok: scheduled (Sat 12 Dec 14:00 UTC) id 6b1c597a2db604a5089dcd1c
 - ep163-webcam ar.youtube: on hold in posts/ep163-webcam.yml
 - ep163-webcam ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - sm17 en.youtube: on hold in posts/sm17.yml
@@ -422,5 +421,19 @@
 - ep189-dollyzoom en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep189-dollyzoom ar.youtube: on hold in posts/ep189-dollyzoom.yml
 - ep189-dollyzoom ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=530; t=43427, "30d"; r=2775; t=2456354; ratelimit-policy="15m"; q=1
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=537; t=43429, "30d"; r=2796; t=2463856; ratelimit-policy="15m"; q=1
+- ep190-pivot en.youtube: scheduled (Sun 13 Dec 18:00 UTC) id 6b1c68bc493a6639d49791dd
+- ep190-pivot en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep190-pivot ar.youtube: on hold in posts/ep190-pivot.yml
+- ep190-pivot ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep191-mixertruck en.youtube: on hold in posts/ep191-mixertruck.yml
+- ep191-mixertruck en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep191-mixertruck ar.youtube: on hold in posts/ep191-mixertruck.yml
+- ep191-mixertruck ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep192-popbag en.youtube: scheduled (Mon 14 Dec 00:00 UTC) id 6b1c68bdf0acc85bade4be52
+- ep192-popbag en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep192-popbag ar.youtube: on hold in posts/ep192-popbag.yml
+- ep192-popbag ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep190-pivot-q ar.youtube: on hold in posts/ep190-pivot-q.yml
+- ep190-pivot-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=898, "24h"; r=519; t=39520, "30d"; r=2764; t=2452447; ratelimit-policy="15m"; q=1
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=529; t=39523, "30d"; r=2788; t=2459949; ratelimit-policy="15m"; q=1
