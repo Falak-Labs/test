@@ -6420,3 +6420,25 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Test 7 (Instagram Trial Reels): the Meta API DOES allow it: IG User Media (POST /{ig-user-id}/media) takes optional `trial_params` with `graduation_strategy` MANUAL or SS_PERFORMANCE, only with media_type REELS, only on the standard (not resumable) upload (developers.facebook.com, Instagram Platform reference, IG User Media). Not built: for the hub to decide (scripts/ig.py publish() would add trial_params to the container call).
 - Videos and covers copied to the hub's project files build-it/2026-12-13/.
 - 142 retry (run 48879941525, dispatched 21:33Z after the 21:30Z Arabic TikTok left the queue): `ar tiktok ep142-stethoscope=2026-12-12T05:00:00Z` queued, status scheduled (21:00 PT Fri).
+
+## Dec 11 2026 (hub show run, 13:17 PT): Survival Mode 21 "You vs the Current" (sm21) for Sat Dec 12; the eleventh show episode made only of STYLE v4 builds
+- First run of the show task from the hub project ("we make Videos"); the project doc claude/build-it-4-minute-show.md is not reachable there, so this entry is the status row.
+  TODAY Fri Dec 11 PT, TOMORROW Sat Dec 12 PT. Hand-off done about 14:05 PT.
+- Step 0. Tools status run (21:27Z) refreshed state: no show target queued, nothing failed, nothing requeued. `yt_desk.py check`: nothing overdue; the ledger has all four sm20 uploads (Dec 10, 17:07 to
+  18:09 PT). BUT posts/sm20.yml still holds all six targets: sm20's TikTok and Instagram shorts (due Fri Dec 11 10:30 / 12:15 PT) were never released, like sm11 to sm19. Not repaired here.
+- TRAP: this run first wrote its files as sm20 because stock.py ran on a stale checkout; sm20 (You vs Almost Nothing) already existed, committed inside e287ddc7. Pull first, then `ls kit/show/specs`.
+- Pick: powerline (177), ups (170), fluorescent (175), carbattery (173), all posted by Dec 10, media in media/. Idea: FOUR FIGHTS WITH ELECTRICITY, "No power. No spark. No help." (بدون كهرباء.
+  بدون شرارة. بدون مساعدة.), icons bolt/flame/person (no new icon). Worlds THE WIRE / THE DESK / THE CEILING / THE CAR (السلك / المكتب / السقف / السيارة); bosses THE SHOCK / THE BLACKOUT /
+  THE HIDDEN LIGHT / THE COLD START (الصدمة / الانقطاع / الضوء الخفي / البرد, short subs under each so no deep tail meets a sub); joke row SHOCKS TAKEN 0 (كم مرة انكهربت؟). Ribbon "أنت ضد التيار"
+  is also the idiom "against the current". Shots: powerline 3.2/3.7, ups 3.0/4.5, fluorescent 3.0/6.0, carbattery 2.0/2.8 (same in both languages; from 2 fps strips of 1-7 s).
+- Chips only from the builds' scripts: 60 in / 40 in / 2 wires (powerline 5, 12, 4); 15 minutes / 1 switch / 0 gap (ups 7, 9, 12); 1938 / 2027 / 1 ballast (fluorescent 5, 12); 6 cells / 12.6 V / <3%
+  (carbattery 5, 9). YouTube and posts texts use the same facts.
+- Voices: one voice.yml run (48879366763), no retakes. Whisper small: EN 3/145 word differences (one/two/three as digits); AR weak lines none.
+- Cuts: EN full 4:59.7, AR full 5:10.8 (chapters EN 0:00 0:11 1:20 2:24 3:30 4:39, AR 0:00 0:13 1:20 2:26 3:38 4:48), EN short 1:30.7, AR short 1:31.7; all -14.0 LUFS.
+  **NEW TRAP: the English full cut's QA said true peak +0.3 dBFS although mix.wav peaks at -2.2**: AAC overshoot on the "No power" slam at 0.397 s. Fixed by re-encoding only the audio of the final file
+  (`-c:v copy`, mix.wav through `alimiter=limit=0.7:attack=1:release=50:level=0`, aac 192k, -aac_pns 0 -aac_tns 0): -14.0 LUFS, -2.4 dBFS. Check the QA line of every cut, not only the audio step's line.
+  Looked at: four stills sheets, contact sheets every 6 s (full) and 3 s (short) of the final files, both thumbnails; all four decode end to end.
+- Hand-off: media/sm21-en.mp4 + media/sm21-ar.mp4, posts/sm21.yml (ALL six targets on hold; EN at 20:15Z = 12:15 PT, AR at 18:30Z = 10:30 PT Sat Dec 12), kit/show/youtube/sm21.yml (date 2026-12-12).
+  handoff.py: AR full 09:00, EN full 10:00, AR short 10:30, EN short 12:15 PT Sat Dec 12; `show` branch holds sheet.json 200 and the fixed EN full (56,133,830 bytes). YouTube: the hub's desk rounds (17:05, 21:50 PT).
+- Next: runs of Dec 12 to 17 make NO episode (test 8, weekly week); the Dec 18 run makes one posting Sat Dec 19. Leftovers with media: fanswitch, freezerburn, studfinder, rustspray, webcam, autofocus,
+  greenwave, sonar, rangehood, tuningfork, swampcooler, doorcloser, container, plus 178 to 185 once posted.
