@@ -221,7 +221,8 @@ def send():
     accounts, touched = {}, {}
     for ep, lang, platform, tgt, at, st in items():
         slug, d, ac = ep["slug"], ep[lang], CFG["accounts"][lang]
-        if platform == "instagram" and CFG.get("instagram_api"):
+        # Instagram: Meta's API first; after two failed tries there the next method in config.json routes (Buffer) posts it
+        if platform == "instagram" and CFG.get("instagram_api") and st["targets"].get(tgt, {}).get("tries", 0) < 2:
             text = caption(d, platform)
             bad = problems(platform, d.get("title", ""), text)
             if bad:
