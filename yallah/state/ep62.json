@@ -28,11 +28,13 @@
    "status": "published"
   },
   "ma.instagram": {
-   "error": "Fatal | code=-1 | error_subcode=2207085 | error_user_title=Generic Internal Error | error_user_msg=An internal server error occurred. Please try again later. | fbtrace_id=AmGSvberNqSQGYlODbFoyBi",
-   "tries": 1,
-   "at": "2026-12-11T18:30:15+00:00",
+   "id": "6b1c45eaa005c256b60908cf",
+   "channel": "6b02347bece6dfde5f4e33e8",
    "service": "instagram",
-   "via": "meta-api"
+   "status": "scheduled",
+   "dueAt": "2026-12-11T18:57:12.000Z",
+   "planned": "2026-12-11T18:30:00+00:00",
+   "created": "2026-12-11T18:50:17+00:00"
   }
  }
 }
