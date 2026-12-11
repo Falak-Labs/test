@@ -173,7 +173,10 @@ def ig_post(lang, ep, d, text, at, st, tgt):
         except ValueError:
             j = {}
         if r.status_code >= 400 or "error" in j:
-            raise RuntimeError(clean((j.get("error") or {}).get("message") or f"HTTP {r.status_code}"))
+            e = j.get("error") or {}
+            parts = [e.get("message") or f"HTTP {r.status_code}"] + [f"{k}={e[k]}" for k in
+                     ("code", "error_subcode", "error_user_title", "error_user_msg", "fbtrace_id") if e.get(k)]
+            raise RuntimeError(clean(" | ".join(str(x) for x in parts)))
         return j
     try:
         cid = done.get("container")
