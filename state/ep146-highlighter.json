@@ -4,7 +4,7 @@
    "id": "6b1a64fc1c984e8abe148f49",
    "channel": "6af2d49862b70b94b0df5758",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "error",
    "dueAt": "2026-12-11T04:00:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-10T08:37:58+00:00"

@@ -1,4 +1,4 @@
-# Post status 2026-12-11T02:47:44+00:00
+# Post status 2026-12-11T04:11:44+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -183,7 +183,7 @@
 | ep131-velcro | en.instagram | not created |  |  |
 | ep131-velcro | en.tiktok | sent |  | 2026-12-10T10:00:56.259Z https://tiktok.com/@congratsengineer/video/7717612987078561037 |
 | ep132-manhole | ar.instagram | not created |  |  |
-| ep132-manhole | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-11T02:00:00.000Z |
+| ep132-manhole | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-11T05:00:00.000Z |
 | ep132-manhole | en.instagram | not created |  |  |
 | ep132-manhole | en.tiktok | sent |  | 2026-12-10T12:03:28.621Z https://tiktok.com/@congratsengineer/video/7717644434275388702 |
 | ep133-parachute | ar.instagram | not created |  |  |
@@ -191,7 +191,7 @@
 | ep133-parachute | en.instagram | not created |  |  |
 | ep133-parachute | en.tiktok | sent |  | 2026-12-10T06:35:42.045Z https://tiktok.com/@congratsengineer/video/7717560005796351245 |
 | ep134-dubaifountain | ar.instagram | not created |  |  |
-| ep134-dubaifountain | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-10T18:30:00.000Z |
+| ep134-dubaifountain | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-11T11:00:00.000Z |
 | ep134-dubaifountain | en.instagram | not created |  |  |
 | ep134-dubaifountain | en.tiktok | sent |  | 2026-12-10T06:35:41.799Z https://tiktok.com/@congratsengineer/video/7717560114269474078 |
 | ep135-wingbend | ar.instagram | not created |  |  |
@@ -203,10 +203,12 @@
 | ep136-toothpaste | en.instagram | not created |  |  |
 | ep136-toothpaste | en.tiktok | sent |  | 2026-12-10T14:02:40.474Z https://tiktok.com/@congratsengineer/video/7717675226284248334 |
 | ep137-plugpin | ar.instagram | not created |  |  |
-| ep137-plugpin | ar.tiktok | scheduled |  | 2026-12-11T03:30:00.000Z |
+| ep137-plugpin | ar.tiktok | sent |  | 2026-12-11T03:32:10.803Z https://tiktok.com/@kef.tenbeni/video/7717883671444753695 |
 | ep137-plugpin | en.instagram | not created |  |  |
 | ep137-plugpin | en.tiktok | sent |  | 2026-12-10T16:03:55.799Z https://tiktok.com/@congratsengineer/video/7717706489363827998 |
+| ep138-sidemirror | ar.instagram | not created |  |  |
 | ep138-sidemirror | ar.tiktok | scheduled |  | 2026-12-11T06:30:00.000Z |
+| ep138-sidemirror | en.instagram | not created |  |  |
 | ep138-sidemirror | en.tiktok | sent |  | 2026-12-10T06:35:56.572Z https://tiktok.com/@congratsengineer/video/7717560045382257934 |
 | ep139-fanswitch | ar.tiktok | scheduled |  | 2026-12-11T09:30:00.000Z |
 | ep139-fanswitch | en.tiktok | sent |  | 2026-12-10T18:03:29.468Z https://tiktok.com/@congratsengineer/video/7717737329485434126 |
@@ -227,7 +229,7 @@
 | ep144-coalarm | ar.tiktok | scheduled |  | 2026-12-12T00:30:00.000Z |
 | ep144-coalarm | en.tiktok | sent |  | 2026-12-11T00:02:53.818Z https://tiktok.com/@congratsengineer/video/7717829758746168589 |
 | ep145-hearingaid | en.tiktok | sent |  | 2026-12-11T02:02:57.396Z https://tiktok.com/@congratsengineer/video/7717860638982196494 |
-| ep146-highlighter | en.tiktok | scheduled |  | 2026-12-11T04:00:00.000Z |
+| ep146-highlighter | en.tiktok | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-11T04:00:00.000Z |
 | ep147-bathscale | en.tiktok | scheduled |  | 2026-12-11T06:00:00.000Z |
 | ep148-tapexray | en.tiktok | scheduled |  | 2026-12-11T08:00:00.000Z |
 | ep149-dashcam | en.tiktok | scheduled |  | 2026-12-11T10:00:00.000Z |
