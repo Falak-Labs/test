@@ -1,4 +1,4 @@
-# Last posting run 2026-12-11T13:20:43+00:00
+# Last posting run 2026-12-11T15:40:46+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -253,13 +253,11 @@
 - ep148-tapexray ar.youtube: on hold in posts/ep148-tapexray.yml
 - ep149-dashcam en.youtube: on hold in posts/ep149-dashcam.yml
 - ep149-dashcam ar.youtube: on hold in posts/ep149-dashcam.yml
-- ep149-dashcam ar.tiktok: scheduled (Sat 12 Dec 15:30 UTC) id 6b1bf8aefa274dba805723b0
 - ep150-shampoo en.youtube: on hold in posts/ep150-shampoo.yml
 - ep150-shampoo ar.youtube: on hold in posts/ep150-shampoo.yml
-- ep150-shampoo ar.tiktok: scheduled (Sat 12 Dec 18:30 UTC) id 6b1bf8afdd9ca66b83577861
 - ep151-bikechain en.youtube: on hold in posts/ep151-bikechain.yml
 - ep151-bikechain ar.youtube: on hold in posts/ep151-bikechain.yml
-- ep151-bikechain ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep151-bikechain ar.tiktok: scheduled (Sat 12 Dec 21:30 UTC) id 6b1c19815bf857259f151b90
 - sm15 en.youtube: on hold in posts/sm15.yml
 - sm15 en.tiktok: on hold in posts/sm15.yml
 - sm15 ar.youtube: on hold in posts/sm15.yml
@@ -293,11 +291,10 @@
 - ep159-aerogel ar.youtube: on hold in posts/ep159-aerogel.yml
 - ep159-aerogel ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep160-rustspray en.youtube: on hold in posts/ep160-rustspray.yml
-- ep160-rustspray en.tiktok: scheduled (Sat 12 Dec 08:00 UTC) id 6b1bf8b0fa274dba805723bf
 - ep160-rustspray ar.youtube: on hold in posts/ep160-rustspray.yml
 - ep160-rustspray ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep161-cottoncandy en.youtube: on hold in posts/ep161-cottoncandy.yml
-- ep161-cottoncandy en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep161-cottoncandy en.tiktok: scheduled (Sat 12 Dec 10:00 UTC) id 6b1c19824ecfa2391e2164a3
 - ep161-cottoncandy ar.youtube: on hold in posts/ep161-cottoncandy.yml
 - ep161-cottoncandy ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep162-spamfilter en.youtube: on hold in posts/ep162-spamfilter.yml
@@ -428,5 +425,5 @@
 - ep189-dollyzoom en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep189-dollyzoom ar.youtube: on hold in posts/ep189-dollyzoom.yml
 - ep189-dollyzoom ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=896, "24h"; r=576; t=68205, "30d"; r=2821; t=2481132; ratelimit-policy="15m"; q=1
-- ar: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=897, "24h"; r=577; t=68206, "30d"; r=2836; t=2488633; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=566; t=59803, "30d"; r=2811; t=2472730; ratelimit-policy="15m"; q=1
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=568; t=59804, "30d"; r=2827; t=2480231; ratelimit-policy="15m"; q=1
