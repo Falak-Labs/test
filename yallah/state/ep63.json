@@ -17,6 +17,15 @@
    "dueAt": "2026-12-11T19:01:37.000Z",
    "planned": "2026-12-11T21:00:00+02:00",
    "created": "2026-12-11T17:06:10+00:00"
+  },
+  "ma.instagram": {
+   "id": "6b1c4390f0acc85badd94722",
+   "channel": "6b02347bece6dfde5f4e33e8",
+   "service": "instagram",
+   "status": "scheduled",
+   "dueAt": "2026-12-11T21:30:36.000Z",
+   "planned": "2026-12-11T21:30:00+00:00",
+   "created": "2026-12-11T18:40:15+00:00"
   }
  }
 }
