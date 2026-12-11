@@ -3,9 +3,9 @@
  "model": "eleven_v4",
  "tempo": 1.0,
  "gap": 0.35,
- "duration": 70.893,
- "words": 216,
- "words_per_sec": 3.05,
+ "duration": 69.338,
+ "words": 210,
+ "words_per_sec": 3.03,
  "lines": [
   {
    "line": 1,
@@ -68,1134 +68,1104 @@
   {
    "line": 2,
    "start": 3.701,
-   "end": 9.869,
-   "text": "The driver set a speed, but the car ahead is slower. So how does a car keep its distance by itself?",
+   "end": 8.314,
+   "text": "The car ahead is slower. So how does a car keep its distance by itself?",
    "words": [
     {
      "w": "The",
      "start": 3.701,
-     "end": 3.811
-    },
-    {
-     "w": "driver",
-     "start": 3.971,
-     "end": 4.131
-    },
-    {
-     "w": "set",
-     "start": 4.211,
-     "end": 4.371
-    },
-    {
-     "w": "a",
-     "start": 4.451,
-     "end": 4.531
-    },
-    {
-     "w": "speed,",
-     "start": 4.771,
-     "end": 5.251
-    },
-    {
-     "w": "but",
-     "start": 5.331,
-     "end": 5.411
-    },
-    {
-     "w": "the",
-     "start": 5.491,
-     "end": 5.571
+     "end": 3.861
     },
     {
      "w": "car",
-     "start": 5.651,
-     "end": 5.811
+     "start": 3.981,
+     "end": 4.101
     },
     {
      "w": "ahead",
-     "start": 5.971,
-     "end": 6.131
+     "start": 4.261,
+     "end": 4.421
     },
     {
      "w": "is",
-     "start": 6.211,
-     "end": 6.291
+     "start": 4.501,
+     "end": 4.581
     },
     {
      "w": "slower.",
-     "start": 6.371,
-     "end": 6.891
+     "start": 4.661,
+     "end": 5.451
     },
     {
      "w": "So",
-     "start": 7.081,
-     "end": 7.321
+     "start": 5.531,
+     "end": 5.771
     },
     {
      "w": "how",
-     "start": 7.561,
-     "end": 7.641
+     "start": 6.011,
+     "end": 6.091
     },
     {
      "w": "does",
-     "start": 7.721,
-     "end": 7.801
+     "start": 6.171,
+     "end": 6.251
     },
     {
      "w": "a",
-     "start": 7.841,
-     "end": 7.881
+     "start": 6.331,
+     "end": 6.411
     },
     {
      "w": "car",
-     "start": 7.961,
-     "end": 8.201
+     "start": 6.531,
+     "end": 6.651
     },
     {
      "w": "keep",
-     "start": 8.281,
-     "end": 8.361
+     "start": 6.731,
+     "end": 6.891
     },
     {
      "w": "its",
-     "start": 8.441,
-     "end": 8.601
+     "start": 7.011,
+     "end": 7.131
     },
     {
      "w": "distance",
-     "start": 8.681,
-     "end": 9.081
+     "start": 7.371,
+     "end": 7.611
     },
     {
      "w": "by",
-     "start": 9.161,
-     "end": 9.241
+     "start": 7.691,
+     "end": 7.771
     },
     {
      "w": "itself?",
-     "start": 9.321,
-     "end": 10.041
+     "start": 7.851,
+     "end": 8.571
     }
    ]
   },
   {
    "line": 3,
-   "start": 10.219,
-   "end": 14.446,
+   "start": 8.664,
+   "end": 12.89,
    "text": "So the driver picks a speed and a gap: close, medium or far.",
    "words": [
     {
      "w": "So",
-     "start": 10.219,
-     "end": 10.379
+     "start": 8.664,
+     "end": 8.824
     },
     {
      "w": "the",
-     "start": 10.419,
-     "end": 10.459
+     "start": 8.864,
+     "end": 8.904
     },
     {
      "w": "driver",
-     "start": 10.619,
-     "end": 10.779
+     "start": 9.064,
+     "end": 9.224
     },
     {
      "w": "picks",
-     "start": 10.859,
-     "end": 11.019
+     "start": 9.304,
+     "end": 9.464
     },
     {
      "w": "a",
-     "start": 11.099,
-     "end": 11.179
+     "start": 9.544,
+     "end": 9.624
     },
     {
      "w": "speed",
-     "start": 11.419,
-     "end": 11.659
+     "start": 9.864,
+     "end": 10.104
     },
     {
      "w": "and",
-     "start": 11.739,
-     "end": 11.819
+     "start": 10.184,
+     "end": 10.264
     },
     {
      "w": "a",
-     "start": 11.872,
-     "end": 11.926
+     "start": 10.317,
+     "end": 10.371
     },
     {
      "w": "gap:",
-     "start": 11.979,
-     "end": 12.459
+     "start": 10.424,
+     "end": 10.904
     },
     {
      "w": "close,",
-     "start": 12.699,
-     "end": 13.179
+     "start": 11.144,
+     "end": 11.624
     },
     {
      "w": "medium",
-     "start": 13.259,
-     "end": 13.659
+     "start": 11.704,
+     "end": 12.104
     },
     {
      "w": "or",
-     "start": 13.819,
-     "end": 13.899
+     "start": 12.264,
+     "end": 12.344
     },
     {
      "w": "far.",
-     "start": 13.979,
-     "end": 14.619
+     "start": 12.424,
+     "end": 13.064
     }
    ]
   },
   {
    "line": 4,
-   "start": 14.796,
-   "end": 17.131,
+   "start": 13.24,
+   "end": 15.576,
    "text": "But the car cannot see the car ahead.",
    "words": [
     {
      "w": "But",
-     "start": 14.796,
-     "end": 14.947
+     "start": 13.24,
+     "end": 13.391
     },
     {
      "w": "the",
-     "start": 14.987,
-     "end": 15.027
+     "start": 13.431,
+     "end": 13.471
     },
     {
      "w": "car",
-     "start": 15.107,
-     "end": 15.427
+     "start": 13.551,
+     "end": 13.871
     },
     {
      "w": "cannot",
-     "start": 15.587,
-     "end": 15.907
+     "start": 14.031,
+     "end": 14.351
     },
     {
      "w": "see",
-     "start": 15.987,
-     "end": 16.147
+     "start": 14.431,
+     "end": 14.591
     },
     {
      "w": "the",
-     "start": 16.187,
-     "end": 16.227
+     "start": 14.631,
+     "end": 14.671
     },
     {
      "w": "car",
-     "start": 16.307,
-     "end": 16.467
+     "start": 14.751,
+     "end": 14.911
     },
     {
      "w": "ahead.",
-     "start": 16.547,
-     "end": 17.267
+     "start": 14.991,
+     "end": 15.711
     }
    ]
   },
   {
    "line": 5,
-   "start": 17.481,
-   "end": 23.961,
+   "start": 15.926,
+   "end": 22.406,
    "text": "So a radar in the front sends a radio wave and times the echo. That gives the gap and how fast it closes.",
    "words": [
     {
      "w": "So",
-     "start": 17.481,
-     "end": 17.717
+     "start": 15.926,
+     "end": 16.161
     },
     {
      "w": "a",
-     "start": 17.957,
-     "end": 17.997
+     "start": 16.401,
+     "end": 16.441
     },
     {
      "w": "radar",
-     "start": 18.037,
-     "end": 18.357
+     "start": 16.481,
+     "end": 16.801
     },
     {
      "w": "in",
-     "start": 18.397,
-     "end": 18.437
+     "start": 16.841,
+     "end": 16.881
     },
     {
      "w": "the",
-     "start": 18.517,
-     "end": 18.597
+     "start": 16.961,
+     "end": 17.041
     },
     {
      "w": "front",
-     "start": 18.677,
-     "end": 18.997
+     "start": 17.121,
+     "end": 17.441
     },
     {
      "w": "sends",
-     "start": 19.077,
-     "end": 19.237
+     "start": 17.521,
+     "end": 17.681
     },
     {
      "w": "a",
-     "start": 19.317,
-     "end": 19.397
+     "start": 17.761,
+     "end": 17.841
     },
     {
      "w": "radio",
-     "start": 19.557,
-     "end": 19.717
+     "start": 18.001,
+     "end": 18.161
     },
     {
      "w": "wave",
-     "start": 19.797,
-     "end": 20.117
+     "start": 18.241,
+     "end": 18.561
     },
     {
      "w": "and",
-     "start": 20.197,
-     "end": 20.277
+     "start": 18.641,
+     "end": 18.721
     },
     {
      "w": "times",
-     "start": 20.477,
-     "end": 20.677
+     "start": 18.921,
+     "end": 19.121
     },
     {
      "w": "the",
-     "start": 20.717,
-     "end": 20.757
+     "start": 19.161,
+     "end": 19.201
     },
     {
      "w": "echo.",
-     "start": 20.837,
-     "end": 21.437
+     "start": 19.281,
+     "end": 19.881
     },
     {
      "w": "That",
-     "start": 21.557,
-     "end": 21.677
+     "start": 20.001,
+     "end": 20.121
     },
     {
      "w": "gives",
-     "start": 21.73,
-     "end": 21.837
+     "start": 20.174,
+     "end": 20.281
     },
     {
      "w": "the",
-     "start": 21.917,
-     "end": 21.997
+     "start": 20.361,
+     "end": 20.441
     },
     {
      "w": "gap",
-     "start": 22.077,
-     "end": 22.477
+     "start": 20.521,
+     "end": 20.921
     },
     {
      "w": "and",
-     "start": 22.557,
-     "end": 22.637
+     "start": 21.001,
+     "end": 21.081
     },
     {
      "w": "how",
-     "start": 22.757,
-     "end": 22.877
+     "start": 21.201,
+     "end": 21.321
     },
     {
      "w": "fast",
-     "start": 22.997,
-     "end": 23.117
+     "start": 21.441,
+     "end": 21.561
     },
     {
      "w": "it",
-     "start": 23.197,
-     "end": 23.277
+     "start": 21.641,
+     "end": 21.721
     },
     {
      "w": "closes.",
-     "start": 23.357,
-     "end": 24.077
+     "start": 21.801,
+     "end": 22.521
     }
    ]
   },
   {
    "line": 6,
-   "start": 24.311,
-   "end": 27.882,
+   "start": 22.756,
+   "end": 26.327,
    "text": "But now the gap is shrinking. The car ahead slowed down.",
    "words": [
     {
      "w": "But",
-     "start": 24.311,
-     "end": 24.47
+     "start": 22.756,
+     "end": 22.915
     },
     {
      "w": "now",
-     "start": 24.55,
-     "end": 24.79
+     "start": 22.995,
+     "end": 23.235
     },
     {
      "w": "the",
-     "start": 24.87,
-     "end": 24.95
+     "start": 23.315,
+     "end": 23.395
     },
     {
      "w": "gap",
-     "start": 25.03,
-     "end": 25.27
+     "start": 23.475,
+     "end": 23.715
     },
     {
      "w": "is",
-     "start": 25.35,
-     "end": 25.43
+     "start": 23.795,
+     "end": 23.875
     },
     {
      "w": "shrinking.",
-     "start": 25.51,
-     "end": 26.161
+     "start": 23.955,
+     "end": 24.606
     },
     {
      "w": "The",
-     "start": 26.28,
-     "end": 26.36
+     "start": 24.725,
+     "end": 24.805
     },
     {
      "w": "car",
-     "start": 26.44,
-     "end": 26.6
+     "start": 24.885,
+     "end": 25.045
     },
     {
      "w": "ahead",
-     "start": 26.8,
-     "end": 27.0
+     "start": 25.245,
+     "end": 25.445
     },
     {
      "w": "slowed",
-     "start": 27.08,
-     "end": 27.4
+     "start": 25.525,
+     "end": 25.845
     },
     {
      "w": "down.",
-     "start": 27.6,
-     "end": 28.04
+     "start": 26.045,
+     "end": 26.485
     }
    ]
   },
   {
    "line": 7,
-   "start": 28.232,
-   "end": 32.899,
+   "start": 26.677,
+   "end": 31.344,
    "text": "So the car eases off the engine, and brakes if it needs to, until the gap is back.",
    "words": [
     {
      "w": "So",
-     "start": 28.232,
-     "end": 28.392
+     "start": 26.677,
+     "end": 26.837
     },
     {
      "w": "the",
-     "start": 28.432,
-     "end": 28.472
+     "start": 26.877,
+     "end": 26.917
     },
     {
      "w": "car",
-     "start": 28.552,
-     "end": 28.792
+     "start": 26.997,
+     "end": 27.237
     },
     {
      "w": "eases",
-     "start": 28.872,
-     "end": 29.192
+     "start": 27.317,
+     "end": 27.637
     },
     {
      "w": "off",
-     "start": 29.272,
-     "end": 29.432
+     "start": 27.717,
+     "end": 27.877
     },
     {
      "w": "the",
-     "start": 29.472,
-     "end": 29.512
+     "start": 27.917,
+     "end": 27.957
     },
     {
      "w": "engine,",
-     "start": 29.592,
-     "end": 30.152
+     "start": 28.037,
+     "end": 28.597
     },
     {
      "w": "and",
-     "start": 30.232,
-     "end": 30.312
+     "start": 28.677,
+     "end": 28.757
     },
     {
      "w": "brakes",
-     "start": 30.392,
-     "end": 30.632
+     "start": 28.837,
+     "end": 29.077
     },
     {
      "w": "if",
-     "start": 30.712,
-     "end": 30.792
+     "start": 29.157,
+     "end": 29.237
     },
     {
      "w": "it",
-     "start": 30.832,
-     "end": 30.872
+     "start": 29.277,
+     "end": 29.317
     },
     {
      "w": "needs",
-     "start": 30.952,
-     "end": 31.192
+     "start": 29.397,
+     "end": 29.637
     },
     {
      "w": "to,",
-     "start": 31.312,
-     "end": 31.592
+     "start": 29.757,
+     "end": 30.037
     },
     {
      "w": "until",
-     "start": 31.672,
-     "end": 31.912
+     "start": 30.117,
+     "end": 30.357
     },
     {
      "w": "the",
-     "start": 31.952,
-     "end": 31.992
+     "start": 30.397,
+     "end": 30.437
     },
     {
      "w": "gap",
-     "start": 32.072,
-     "end": 32.232
+     "start": 30.517,
+     "end": 30.677
     },
     {
      "w": "is",
-     "start": 32.312,
-     "end": 32.392
+     "start": 30.757,
+     "end": 30.837
     },
     {
      "w": "back.",
-     "start": 32.472,
-     "end": 33.032
+     "start": 30.917,
+     "end": 31.477
     }
    ]
   },
   {
    "line": 8,
-   "start": 33.249,
-   "end": 36.87,
+   "start": 31.694,
+   "end": 35.315,
    "text": "But then the road clears, and the car is still crawling.",
    "words": [
     {
      "w": "But",
-     "start": 33.249,
-     "end": 33.359
+     "start": 31.694,
+     "end": 31.804
     },
     {
      "w": "then",
-     "start": 33.439,
-     "end": 33.599
+     "start": 31.884,
+     "end": 32.044
     },
     {
      "w": "the",
-     "start": 33.639,
-     "end": 33.679
+     "start": 32.084,
+     "end": 32.124
     },
     {
      "w": "road",
-     "start": 33.759,
-     "end": 33.999
+     "start": 32.204,
+     "end": 32.444
     },
     {
      "w": "clears,",
-     "start": 34.079,
-     "end": 34.949
+     "start": 32.524,
+     "end": 33.394
     },
     {
      "w": "and",
-     "start": 35.029,
-     "end": 35.109
+     "start": 33.474,
+     "end": 33.554
     },
     {
      "w": "the",
-     "start": 35.149,
-     "end": 35.189
+     "start": 33.594,
+     "end": 33.634
     },
     {
      "w": "car",
-     "start": 35.269,
-     "end": 35.509
+     "start": 33.714,
+     "end": 33.954
     },
     {
      "w": "is",
-     "start": 35.589,
-     "end": 35.749
+     "start": 34.034,
+     "end": 34.194
     },
     {
      "w": "still",
-     "start": 35.829,
-     "end": 36.149
+     "start": 34.274,
+     "end": 34.594
     },
     {
      "w": "crawling.",
-     "start": 36.229,
-     "end": 37.109
+     "start": 34.674,
+     "end": 35.554
     }
    ]
   },
   {
    "line": 9,
-   "start": 37.22,
-   "end": 42.274,
+   "start": 35.665,
+   "end": 40.719,
    "text": "So it speeds back up to the speed the driver picked. Some even stop and go in traffic.",
    "words": [
     {
      "w": "So",
-     "start": 37.22,
-     "end": 37.364
+     "start": 35.665,
+     "end": 35.809
     },
     {
      "w": "it",
-     "start": 37.444,
-     "end": 37.524
+     "start": 35.889,
+     "end": 35.969
     },
     {
      "w": "speeds",
-     "start": 37.684,
-     "end": 37.924
+     "start": 36.129,
+     "end": 36.369
     },
     {
      "w": "back",
-     "start": 38.044,
-     "end": 38.164
+     "start": 36.489,
+     "end": 36.609
     },
     {
      "w": "up",
-     "start": 38.244,
-     "end": 38.404
+     "start": 36.689,
+     "end": 36.849
     },
     {
      "w": "to",
-     "start": 38.444,
-     "end": 38.484
+     "start": 36.889,
+     "end": 36.929
     },
     {
      "w": "the",
-     "start": 38.524,
-     "end": 38.564
+     "start": 36.969,
+     "end": 37.009
     },
     {
      "w": "speed",
-     "start": 38.644,
-     "end": 38.884
+     "start": 37.089,
+     "end": 37.329
     },
     {
      "w": "the",
-     "start": 38.924,
-     "end": 38.964
+     "start": 37.369,
+     "end": 37.409
     },
     {
      "w": "driver",
-     "start": 39.044,
-     "end": 39.284
+     "start": 37.489,
+     "end": 37.729
     },
     {
      "w": "picked.",
-     "start": 39.364,
-     "end": 39.9
+     "start": 37.809,
+     "end": 38.345
     },
     {
      "w": "Some",
-     "start": 40.074,
-     "end": 40.394
+     "start": 38.519,
+     "end": 38.839
     },
     {
      "w": "even",
-     "start": 40.474,
-     "end": 40.714
+     "start": 38.919,
+     "end": 39.159
     },
     {
      "w": "stop",
-     "start": 40.794,
-     "end": 41.034
+     "start": 39.239,
+     "end": 39.479
     },
     {
      "w": "and",
-     "start": 41.114,
-     "end": 41.194
+     "start": 39.559,
+     "end": 39.639
     },
     {
      "w": "go",
-     "start": 41.274,
-     "end": 41.514
+     "start": 39.719,
+     "end": 39.959
     },
     {
      "w": "in",
-     "start": 41.594,
-     "end": 41.674
+     "start": 40.039,
+     "end": 40.119
     },
     {
      "w": "traffic.",
-     "start": 41.914,
-     "end": 42.314
+     "start": 40.359,
+     "end": 40.759
     }
    ]
   },
   {
    "line": 10,
-   "start": 42.624,
-   "end": 47.64,
+   "start": 41.069,
+   "end": 46.085,
    "text": "Follow along, because next we are building a movie trick that makes a scene feel dizzy.",
    "words": [
     {
      "w": "Follow",
-     "start": 42.624,
-     "end": 42.921
+     "start": 41.069,
+     "end": 41.366
     },
     {
      "w": "along,",
-     "start": 43.161,
-     "end": 43.561
+     "start": 41.606,
+     "end": 42.006
     },
     {
      "w": "because",
-     "start": 43.721,
-     "end": 43.881
+     "start": 42.166,
+     "end": 42.326
     },
     {
      "w": "next",
-     "start": 43.961,
-     "end": 44.361
+     "start": 42.406,
+     "end": 42.806
     },
     {
      "w": "we",
-     "start": 44.441,
-     "end": 44.521
+     "start": 42.886,
+     "end": 42.966
     },
     {
      "w": "are",
-     "start": 44.601,
-     "end": 44.681
+     "start": 43.046,
+     "end": 43.126
     },
     {
      "w": "building",
-     "start": 44.841,
-     "end": 45.001
+     "start": 43.286,
+     "end": 43.446
     },
     {
      "w": "a",
-     "start": 45.041,
-     "end": 45.081
+     "start": 43.486,
+     "end": 43.526
     },
     {
      "w": "movie",
-     "start": 45.241,
-     "end": 45.481
+     "start": 43.686,
+     "end": 43.926
     },
     {
      "w": "trick",
-     "start": 45.561,
-     "end": 45.801
+     "start": 44.006,
+     "end": 44.246
     },
     {
      "w": "that",
-     "start": 45.881,
-     "end": 45.961
+     "start": 44.326,
+     "end": 44.406
     },
     {
      "w": "makes",
-     "start": 46.041,
-     "end": 46.201
+     "start": 44.486,
+     "end": 44.646
     },
     {
      "w": "a",
-     "start": 46.281,
-     "end": 46.361
+     "start": 44.726,
+     "end": 44.806
     },
     {
      "w": "scene",
-     "start": 46.521,
-     "end": 46.681
+     "start": 44.966,
+     "end": 45.126
     },
     {
      "w": "feel",
-     "start": 46.761,
-     "end": 47.001
+     "start": 45.206,
+     "end": 45.446
     },
     {
      "w": "dizzy.",
-     "start": 47.161,
-     "end": 47.801
+     "start": 45.606,
+     "end": 46.246
     }
    ]
   },
   {
    "line": 11,
-   "start": 47.99,
-   "end": 54.453,
+   "start": 46.435,
+   "end": 52.898,
    "text": "Adaptive cruise control times a radio echo off the car ahead, then eases off or speeds up to keep the gap.",
    "words": [
     {
      "w": "Adaptive",
-     "start": 47.99,
-     "end": 48.5
+     "start": 46.435,
+     "end": 46.944
     },
     {
      "w": "cruise",
-     "start": 48.58,
-     "end": 48.82
+     "start": 47.024,
+     "end": 47.264
     },
     {
      "w": "control",
-     "start": 49.02,
-     "end": 49.22
+     "start": 47.464,
+     "end": 47.664
     },
     {
      "w": "times",
-     "start": 49.3,
-     "end": 49.54
+     "start": 47.744,
+     "end": 47.984
     },
     {
      "w": "a",
-     "start": 49.58,
-     "end": 49.62
+     "start": 48.024,
+     "end": 48.064
     },
     {
      "w": "radio",
-     "start": 49.7,
-     "end": 50.02
+     "start": 48.144,
+     "end": 48.464
     },
     {
      "w": "echo",
-     "start": 50.1,
-     "end": 50.42
+     "start": 48.544,
+     "end": 48.864
     },
     {
      "w": "off",
-     "start": 50.5,
-     "end": 50.58
+     "start": 48.944,
+     "end": 49.024
     },
     {
      "w": "the",
-     "start": 50.62,
-     "end": 50.66
+     "start": 49.064,
+     "end": 49.104
     },
     {
      "w": "car",
-     "start": 50.74,
-     "end": 50.9
+     "start": 49.184,
+     "end": 49.344
     },
     {
      "w": "ahead,",
-     "start": 51.1,
-     "end": 51.62
+     "start": 49.544,
+     "end": 50.064
     },
     {
      "w": "then",
-     "start": 51.74,
-     "end": 51.86
+     "start": 50.184,
+     "end": 50.304
     },
     {
      "w": "eases",
-     "start": 51.9,
-     "end": 52.18
+     "start": 50.344,
+     "end": 50.624
     },
     {
      "w": "off",
-     "start": 52.26,
-     "end": 52.58
+     "start": 50.704,
+     "end": 51.024
     },
     {
      "w": "or",
-     "start": 52.66,
-     "end": 52.82
+     "start": 51.104,
+     "end": 51.264
     },
     {
      "w": "speeds",
-     "start": 52.9,
-     "end": 53.26
+     "start": 51.344,
+     "end": 51.704
     },
     {
      "w": "up",
-     "start": 53.3,
-     "end": 53.54
+     "start": 51.744,
+     "end": 51.984
     },
     {
      "w": "to",
-     "start": 53.62,
-     "end": 53.7
+     "start": 52.064,
+     "end": 52.144
     },
     {
      "w": "keep",
-     "start": 53.78,
-     "end": 53.86
+     "start": 52.224,
+     "end": 52.304
     },
     {
      "w": "the",
-     "start": 53.94,
-     "end": 53.98
+     "start": 52.384,
+     "end": 52.424
     },
     {
      "w": "gap.",
-     "start": 54.02,
-     "end": 54.58
+     "start": 52.464,
+     "end": 53.024
     }
    ]
   },
   {
    "line": 12,
-   "start": 54.803,
-   "end": 63.476,
+   "start": 53.248,
+   "end": 61.92,
    "text": "Many of these radar waves wiggle seventy-seven billion times a second. It came to cars in the nineteen nineties, and the driver still watches the road.",
    "words": [
     {
      "w": "Many",
-     "start": 54.803,
-     "end": 55.115
+     "start": 53.248,
+     "end": 53.56
     },
     {
      "w": "of",
-     "start": 55.155,
-     "end": 55.195
+     "start": 53.6,
+     "end": 53.64
     },
     {
      "w": "these",
-     "start": 55.275,
-     "end": 55.435
+     "start": 53.72,
+     "end": 53.88
     },
     {
      "w": "radar",
-     "start": 55.555,
-     "end": 55.755
+     "start": 54.0,
+     "end": 54.2
     },
     {
      "w": "waves",
-     "start": 55.835,
-     "end": 56.155
+     "start": 54.28,
+     "end": 54.6
     },
     {
      "w": "wiggle",
-     "start": 56.235,
-     "end": 56.635
+     "start": 54.68,
+     "end": 55.08
     },
     {
      "w": "seventy-seven",
-     "start": 56.715,
-     "end": 57.355
+     "start": 55.16,
+     "end": 55.8
     },
     {
      "w": "billion",
-     "start": 57.675,
-     "end": 58.075
+     "start": 56.12,
+     "end": 56.52
     },
     {
      "w": "times",
-     "start": 58.155,
-     "end": 58.475
+     "start": 56.6,
+     "end": 56.92
     },
     {
      "w": "a",
-     "start": 58.555,
-     "end": 58.635
+     "start": 57.0,
+     "end": 57.08
     },
     {
      "w": "second.",
-     "start": 58.715,
-     "end": 59.415
+     "start": 57.16,
+     "end": 57.86
     },
     {
      "w": "It",
-     "start": 59.495,
-     "end": 59.575
+     "start": 57.94,
+     "end": 58.02
     },
     {
      "w": "came",
-     "start": 59.655,
-     "end": 59.735
+     "start": 58.1,
+     "end": 58.18
     },
     {
      "w": "to",
-     "start": 59.815,
-     "end": 59.895
+     "start": 58.26,
+     "end": 58.34
     },
     {
      "w": "cars",
-     "start": 59.975,
-     "end": 60.215
+     "start": 58.42,
+     "end": 58.66
     },
     {
      "w": "in",
-     "start": 60.255,
-     "end": 60.295
+     "start": 58.7,
+     "end": 58.74
     },
     {
      "w": "the",
-     "start": 60.335,
-     "end": 60.375
+     "start": 58.78,
+     "end": 58.82
     },
     {
      "w": "nineteen",
-     "start": 60.455,
-     "end": 60.775
+     "start": 58.9,
+     "end": 59.22
     },
     {
      "w": "nineties,",
-     "start": 60.855,
-     "end": 61.575
+     "start": 59.3,
+     "end": 60.02
     },
     {
      "w": "and",
-     "start": 61.615,
-     "end": 61.655
+     "start": 60.06,
+     "end": 60.1
     },
     {
      "w": "the",
-     "start": 61.735,
-     "end": 61.775
+     "start": 60.18,
+     "end": 60.22
     },
     {
      "w": "driver",
-     "start": 61.815,
-     "end": 62.215
+     "start": 60.26,
+     "end": 60.66
     },
     {
      "w": "still",
-     "start": 62.375,
-     "end": 62.535
+     "start": 60.82,
+     "end": 60.98
     },
     {
      "w": "watches",
-     "start": 62.575,
-     "end": 62.935
+     "start": 61.02,
+     "end": 61.38
     },
     {
      "w": "the",
-     "start": 62.975,
-     "end": 63.015
+     "start": 61.42,
+     "end": 61.46
     },
     {
      "w": "road.",
-     "start": 63.095,
-     "end": 63.655
+     "start": 61.54,
+     "end": 62.1
     }
    ]
   },
   {
    "line": 13,
-   "start": 63.826,
-   "end": 67.346,
+   "start": 62.27,
+   "end": 65.79,
    "text": "And congrats, you just built adaptive cruise control yourself.",
    "words": [
     {
      "w": "And",
-     "start": 63.826,
-     "end": 63.986
+     "start": 62.27,
+     "end": 62.43
     },
     {
      "w": "congrats,",
-     "start": 64.066,
-     "end": 64.866
+     "start": 62.51,
+     "end": 63.31
     },
     {
      "w": "you",
-     "start": 64.946,
-     "end": 65.026
+     "start": 63.39,
+     "end": 63.47
     },
     {
      "w": "just",
-     "start": 65.106,
-     "end": 65.266
+     "start": 63.55,
+     "end": 63.71
     },
     {
      "w": "built",
-     "start": 65.386,
-     "end": 65.506
+     "start": 63.83,
+     "end": 63.95
     },
     {
      "w": "adaptive",
-     "start": 65.746,
-     "end": 65.986
+     "start": 64.19,
+     "end": 64.43
     },
     {
      "w": "cruise",
-     "start": 66.066,
-     "end": 66.226
+     "start": 64.51,
+     "end": 64.67
     },
     {
      "w": "control",
-     "start": 66.306,
-     "end": 66.626
+     "start": 64.75,
+     "end": 65.07
     },
     {
      "w": "yourself.",
-     "start": 66.746,
-     "end": 67.426
+     "start": 65.19,
+     "end": 65.87
     }
    ]
   },
   {
    "line": 14,
-   "start": 67.696,
-   "end": 70.893,
+   "start": 66.14,
+   "end": 69.338,
    "text": "It is the one driver on the road who never tailgates.",
    "words": [
     {
      "w": "It",
-     "start": 67.696,
-     "end": 67.795
+     "start": 66.14,
+     "end": 66.24
     },
     {
      "w": "is",
-     "start": 67.875,
-     "end": 67.955
+     "start": 66.32,
+     "end": 66.4
     },
     {
      "w": "the",
-     "start": 67.995,
-     "end": 68.035
+     "start": 66.44,
+     "end": 66.48
     },
     {
      "w": "one",
-     "start": 68.195,
-     "end": 68.355
+     "start": 66.64,
+     "end": 66.8
     },
     {
      "w": "driver",
-     "start": 68.435,
-     "end": 68.755
+     "start": 66.88,
+     "end": 67.2
     },
     {
      "w": "on",
-     "start": 68.795,
-     "end": 68.835
+     "start": 67.24,
+     "end": 67.28
     },
     {
      "w": "the",
-     "start": 68.915,
-     "end": 68.995
+     "start": 67.36,
+     "end": 67.44
     },
     {
      "w": "road",
-     "start": 69.075,
-     "end": 69.395
+     "start": 67.52,
+     "end": 67.84
     },
     {
      "w": "who",
-     "start": 69.475,
-     "end": 69.555
+     "start": 67.92,
+     "end": 68.0
     },
     {
      "w": "never",
-     "start": 69.795,
-     "end": 70.035
+     "start": 68.24,
+     "end": 68.48
     },
     {
      "w": "tailgates.",
-     "start": 70.115,
-     "end": 70.995
+     "start": 68.56,
+     "end": 69.44
     }
    ]
   }
