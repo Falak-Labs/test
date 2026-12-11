@@ -1,4 +1,4 @@
-# Post status 2026-12-11T08:17:53+00:00
+# Post status 2026-12-11T10:36:10+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -211,7 +211,7 @@
 | ep138-sidemirror | en.instagram | not created |  |  |
 | ep138-sidemirror | en.tiktok | sent |  | 2026-12-10T06:35:56.572Z https://tiktok.com/@congratsengineer/video/7717560045382257934 |
 | ep139-fanswitch | ar.instagram | not created |  |  |
-| ep139-fanswitch | ar.tiktok | scheduled |  | 2026-12-11T09:30:00.000Z |
+| ep139-fanswitch | ar.tiktok | sent |  | 2026-12-11T09:32:15.877Z https://tiktok.com/@kef.tenbeni/video/7717976440511155469 |
 | ep139-fanswitch | en.instagram | not created |  |  |
 | ep139-fanswitch | en.tiktok | sent |  | 2026-12-10T18:03:29.468Z https://tiktok.com/@congratsengineer/video/7717737329485434126 |
 | ep14-aircon | ar.instagram | sent |  | 2026-11-10T17:12:22.703Z https://www.instagram.com/reel/DfkaaotRbha/ |
@@ -224,7 +224,9 @@
 | ep140-cabinlights | ar.tiktok | scheduled |  | 2026-12-11T12:30:00.000Z |
 | ep140-cabinlights | en.instagram | not created |  |  |
 | ep140-cabinlights | en.tiktok | sent |  | 2026-12-10T06:35:56.556Z https://tiktok.com/@congratsengineer/video/7717560177251126542 |
+| ep141-contrail | ar.instagram | not created |  |  |
 | ep141-contrail | ar.tiktok | scheduled |  | 2026-12-11T15:30:00.000Z |
+| ep141-contrail | en.instagram | not created |  |  |
 | ep141-contrail | en.tiktok | sent |  | 2026-12-10T06:35:56.417Z https://tiktok.com/@congratsengineer/video/7717560022133181710 |
 | ep142-stethoscope | ar.tiktok | scheduled |  | 2026-12-11T18:30:00.000Z |
 | ep142-stethoscope | en.tiktok | sent |  | 2026-12-10T20:02:51.271Z https://tiktok.com/@congratsengineer/video/7717768080037874974 |
@@ -238,8 +240,9 @@
 | ep146-highlighter | en.tiktok | sent |  | 2026-12-11T07:02:25.158Z https://tiktok.com/@congratsengineer/video/7717938047488150797 |
 | ep147-bathscale | ar.tiktok | scheduled |  | 2026-12-12T09:30:00.000Z |
 | ep147-bathscale | en.tiktok | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-11T06:00:00.000Z |
+| ep148-tapexray | ar.tiktok | scheduled |  | 2026-12-12T12:30:00.000Z |
 | ep148-tapexray | en.tiktok | sent |  | 2026-12-11T08:02:15.930Z https://tiktok.com/@congratsengineer/video/7717953493255965966 |
-| ep149-dashcam | en.tiktok | scheduled |  | 2026-12-11T10:00:00.000Z |
+| ep149-dashcam | en.tiktok | sent |  | 2026-12-11T10:02:12.886Z https://tiktok.com/@congratsengineer/video/7717984185566203149 |
 | ep15-station | ar.instagram | sent |  | 2026-11-10T17:23:04.842Z https://www.instagram.com/reel/Dfkbb_4hmaw/ |
 | ep15-station | ar.tiktok | sent |  | 2026-11-11T03:32:43.333Z https://www.tiktok.com/@kef.tenbeni/video/7706751258211798286?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | ar.youtube | sent |  | 2026-11-11T17:31:23.823Z https://www.youtube.com/shorts/e10-queBMtQ |
@@ -255,6 +258,7 @@
 | ep156-soapbubble | en.tiktok | scheduled |  | 2026-12-12T00:00:00.000Z |
 | ep157-studfinder | en.tiktok | scheduled |  | 2026-12-12T02:00:00.000Z |
 | ep158-differential | en.tiktok | scheduled |  | 2026-12-12T04:00:00.000Z |
+| ep159-aerogel | en.tiktok | scheduled |  | 2026-12-12T06:00:00.000Z |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
 | ep16-bridge | ar.tiktok | sent |  | 2026-11-12T03:46:45.494Z https://www.tiktok.com/@kef.tenbeni/video/7707125917608430861?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | ar.youtube | sent |  | 2026-11-11T17:40:12.897Z https://www.youtube.com/shorts/Py2IZU8-_9w |
