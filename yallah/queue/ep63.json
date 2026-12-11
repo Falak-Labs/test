@@ -12,11 +12,11 @@
   },
   "at": "2026-12-11T21:30:00+00:00",
   "platforms": [
+   "instagram",
    "tiktok"
   ],
   "studio": [
-   "youtube",
-   "instagram"
+   "youtube"
   ]
  },
  "pa": {
@@ -30,11 +30,11 @@
   },
   "at": "2026-12-11T21:00:00+02:00",
   "platforms": [
+   "instagram",
    "tiktok"
   ],
   "studio": [
-   "youtube",
-   "instagram"
+   "youtube"
   ]
  }
 }

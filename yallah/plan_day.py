@@ -104,7 +104,7 @@ for lang, ac in CFG["accounts"].items():
                 # keep Buffer's daily allowance for the first and the last Short, as far apart as the day allows
                 keep = sorted({0, len(todo) - 1})[:limits[p]] if limits[p] >= 2 else [len(todo) - 1][:limits[p]]
                 r = "buffer" if k in keep else next((x for x in order if x != "buffer"), "studio")
-            (buf if r == "buffer" else stu).append(p)
+            (buf if r in ("buffer", "meta-api") else stu).append(p)       # meta-api: post_due.py publishes it at its time
         stamp(slug, ep, lang, slots[k], buf, stu)
     if long_slug:
         ep = changed.get(long_slug) or load(long_slug)
