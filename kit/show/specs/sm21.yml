@@ -1,0 +1,67 @@
+# Survival Mode 21: You vs the Current. Four fights with electricity: a bird on a power line with thousands of volts (the shock), a
+# computer that must not notice when the power dies (the blackout), a fluorescent tube whose light starts out invisible (the hidden
+# light) and a car battery, a box of lead and acid that must give a starter a big push (the cold start).
+# ALL FOUR BUILDS ARE STYLE v4 ONES (177, 170, 175, 173): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang. "أنت ضد التيار" is also the Arabic idiom "against the current".
+# "No power. No spark. No help." is the premise (the crossed-out icons are the existing bolt, flame and person, so no new icon was
+# drawn). Worlds: the wire, the desk, the ceiling, the car. Joke row: SHOCKS TAKEN 0; line 8 borrows the power line build's own joke
+# (the bird has no idea how brave it looks) and the car battery's (it cannot start a cold morning).
+levels:
+  - kit: powerline
+    music: desert
+    color: "#FFD23F"
+    en: {world: "THE WIRE", boss: "THE SHOCK", sub: "THOUSANDS OF VOLTS", unlocked: "A POWER LINE",
+         stamp: "SAFE BIRD", chips: [["60 in", "GAP ACROSS"], ["40 in", "GAP UP"], ["2", "WIRES: THE DANGER"]]}
+    ar: {world: "السلك", boss: "الصدمة", sub: "آلاف الفولت", unlocked: "خط كهرباء",
+         stamp: "طير بأمان", chips: [["60", "إنش بالعرض"], ["40", "إنش للأعلى"], ["2", "سلكين: الخطر"]]}
+  - kit: ups
+    music: oasis
+    color: "#7CE0A0"
+    en: {world: "THE DESK", boss: "THE BLACKOUT", sub: "A BATTERY  ·  A FAST SWITCH", unlocked: "A UPS",
+         stamp: "NO BLINK", chips: [["15", "MINUTES OF BATTERY"], ["1", "SWITCH WATCHES THE WALL"], ["0", "GAP: ALWAYS ON BATTERY"]]}
+    ar: {world: "المكتب", boss: "الانقطاع", sub: "بطارية", unlocked: "يو بي إس",
+         stamp: "ولا رمشة", chips: [["15", "دقيقة بطارية"], ["1", "مفتاح يراقب الجدار"], ["0", "فجوة: بطارية دايمًا"]]}
+  - kit: fluorescent
+    music: arctic
+    color: "#B8A6FF"
+    en: {world: "THE CEILING", boss: "THE HIDDEN LIGHT", sub: "MERCURY GAS  ·  WHITE POWDER", unlocked: "A FLUORESCENT TUBE",
+         stamp: "WHITE POWDER", chips: [["1938", "FIRST ON SALE"], ["2027", "LAST END DATE"], ["1", "BALLAST HOLDS THE CURRENT"]]}
+    ar: {world: "السقف", boss: "الضوء الخفي", sub: "زئبق", unlocked: "لمبة فلورسنت",
+         stamp: "مسحوق أبيض", chips: [["1938", "بداية البيع"], ["2027", "آخر موعد"], ["1", "بالاست يمسك التيار"]]}
+  - kit: carbattery
+    music: ondol
+    color: "#FF8F6B"
+    en: {world: "THE CAR", boss: "THE COLD START", sub: "LEAD  ·  ACID  ·  SIX CELLS", unlocked: "A CAR BATTERY",
+         stamp: "LEAD AND ACID", chips: [["6", "CELLS IN A ROW"], ["12.6", "VOLTS"], ["<3%", "CHARGE PER START"]]}
+    ar: {world: "السيارة", boss: "البرد", sub: "رصاص", unlocked: "بطارية سيارة",
+         stamp: "رصاص وحمض", chips: [["6", "خلايا بصف"], ["12.6", "فولت"], ["<3%", "من الشحنة للتشغيل"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE CURRENT"
+  ribbon: "YOU VS THE CURRENT"
+  ribbon_icon: bolt
+  ribbon_crossed: false
+  no_icons: [bolt, flame, person]
+  result_label: "SHOCKS TAKEN"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: current, stat: shock}
+  emph: [POWER, SPARK, HELP, FOUR, FIGHTS, ELECTRICITY, CONGRATS, SURVIVED, CURRENT, WIRE, BIRD, VOLTS, FINE, DESK, COMPUTER,
+         NOTICE, DIES, CEILING, FLUORESCENT, TUBE, LIGHT, WHITE, CAR, STARTER, PUSH, LEAD, ACID, SHOCK, BRAVE, BLACKOUT, HIDDEN,
+         COLD, START, GAP, BATTERY, POWDER, SIX, CELLS, LEVELS, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد التيار"
+  ribbon: "أنت ضد التيار"
+  ribbon_icon: bolt
+  ribbon_crossed: false
+  no_icons: [bolt, flame, person]
+  result_label: "كم مرة انكهربت؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "التيار", stat: "انكهربت"}
+  emph: ["كهرباء", "شرارة", "مساعدة", "أربع", "معارك", "الكهرباء", "ومبروك", "نجوت", "التيار", "السلك", "طير", "الفولت",
+         "المكتب", "الكمبيوتر", "يحس", "السقف", "الفلورسنت", "أبيض", "السيارة", "المحرك", "دفعة", "رصاص", "وحمض", "انكهربت",
+         "الشجاع", "الصدمة", "والانقطاع", "الخفي", "والبرد", "مسافة", "وبطارية", "ومسحوق", "خلايا", "مراحل", "زعماء", "يوتيوب",
+         "اشترك", "الزعيم"]
