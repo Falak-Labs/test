@@ -90,7 +90,9 @@ def build_entries():
             continue
         ep = post.load_yaml(os.path.join(ROOT, "posts", fn))
         rank = ep.get("studio")
-        langs = [lang for lang in CHANNEL if f"{lang}.youtube" in (ep.get("hold") or [])]
+        # studio_skip: [en] keeps a held language off the desk too (Dec 13-16 English two-a-day Buffer test: the day's
+        # third build goes to no English YouTube at all, its en.youtube stays on hold and the desk uploads only Arabic)
+        langs = [lang for lang in CHANNEL if f"{lang}.youtube" in (ep.get("hold") or []) and lang not in (ep.get("studio_skip") or [])]
         if rank not in (1, 2) or not langs:
             continue
         try:
