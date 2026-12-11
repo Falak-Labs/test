@@ -1,0 +1,42 @@
+episode: sm21                     # Survival Mode 21: You vs the Current (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-12
+video:
+  en: media/sm21-en.mp4
+  ar: media/sm21-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the hub's desk rounds, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the desk releases them with
+# scripts/yt_desk.py release sm21 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Instagram goes straight to Meta, not through Buffer: scripts/ig.py reads only posts/ep*.yml and scripts/post.py skips
+# Instagram, so a released show post reaches TikTok only unless media/sm21-en.mp4 and media/sm21-ar.mp4 are posted to
+# Instagram another way or ig.py learns about sm*.yml; see NIGHT_NOTES, Dec 10 show run.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-12T20:15:00Z"      # 12:15 PT Sat Dec 12; the full video goes public on YouTube at 10:00 PT
+  title: "Why a Bird on a Power Line Is Fine ⚡ Survival Mode: You vs the Current"
+  text: |
+    No power. No spark. No help. ⚡
+    Level 1: The wire. A bird can sit on a wire with thousands of volts and be fine. Current only flows across a voltage difference, and both feet share one wire.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the shock, the blackout, the hidden light or the cold start? 👇
+  tags:
+    tiktok: "#survival #engineering #electricity #howitworks #learnontiktok"
+    instagram: "#survival #engineering #electricity #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-12T18:30:00Z"      # 10:30 PT Sat Dec 12 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "ليش الطير على سلك الكهرباء ما يتأذى ⚡ طور البقاء: أنت ضد التيار"
+  text:
+    default: |
+      بدون كهرباء. بدون شرارة. بدون مساعدة. ⚡
+      المرحلة الأولى: السلك. طير يقعد على سلك فيه آلاف الفولت وما يتأذى. التيار ما يمشي إلا بفرق في الفولت، ورجلين الطير على سلك واحد.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يغلبك أول: الصدمة، ولا الانقطاع، ولا الضوء الخفي، ولا البرد؟ 👇
+    tiktok: |
+      بدون كهرباء. بدون شرارة. بدون مساعدة. ⚡
+      المرحلة الأولى: السلك. طير يقعد على سلك فيه آلاف الفولت وما يتأذى. التيار ما يمشي إلا بفرق في الفولت، ورجلين الطير على سلك واحد.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يغلبك أول: الصدمة، ولا الانقطاع، ولا الضوء الخفي، ولا البرد؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #كهرباء #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #كهرباء #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

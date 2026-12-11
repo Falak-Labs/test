@@ -11,6 +11,8 @@ levels:
   - kit: powerline
     music: desert
     color: "#FFD23F"
+    shot: 3.2                         # the bird between two bolts under THOUSANDS OF VOLTS (EN and AR 3.0-4.0 s)
+    still: 3.7
     en: {world: "THE WIRE", boss: "THE SHOCK", sub: "THOUSANDS OF VOLTS", unlocked: "A POWER LINE",
          stamp: "SAFE BIRD", chips: [["60 in", "GAP ACROSS"], ["40 in", "GAP UP"], ["2", "WIRES: THE DANGER"]]}
     ar: {world: "السلك", boss: "الصدمة", sub: "آلاف الفولت", unlocked: "خط كهرباء",
@@ -18,6 +20,8 @@ levels:
   - kit: ups
     music: oasis
     color: "#7CE0A0"
+    shot: 3.0                         # the screen with its check mark as the power dies (3.0-3.5 s)
+    still: 4.5
     en: {world: "THE DESK", boss: "THE BLACKOUT", sub: "A BATTERY  ·  A FAST SWITCH", unlocked: "A UPS",
          stamp: "NO BLINK", chips: [["15", "MINUTES OF BATTERY"], ["1", "SWITCH WATCHES THE WALL"], ["0", "GAP: ALWAYS ON BATTERY"]]}
     ar: {world: "المكتب", boss: "الانقطاع", sub: "بطارية", unlocked: "يو بي إس",
@@ -25,6 +29,8 @@ levels:
   - kit: fluorescent
     music: arctic
     color: "#B8A6FF"
+    shot: 3.0                         # the eye over the tube, then the crossed-out eye: light you cannot see (3.0-4.0 s)
+    still: 6.0
     en: {world: "THE CEILING", boss: "THE HIDDEN LIGHT", sub: "MERCURY GAS  ·  WHITE POWDER", unlocked: "A FLUORESCENT TUBE",
          stamp: "WHITE POWDER", chips: [["1938", "FIRST ON SALE"], ["2027", "LAST END DATE"], ["1", "BALLAST HOLDS THE CURRENT"]]}
     ar: {world: "السقف", boss: "الضوء الخفي", sub: "زئبق", unlocked: "لمبة فلورسنت",
@@ -32,6 +38,8 @@ levels:
   - kit: carbattery
     music: ondol
     color: "#FF8F6B"
+    shot: 2.0                         # the red car on its glowing battery with the bolts (1.5-3.5 s)
+    still: 2.8
     en: {world: "THE CAR", boss: "THE COLD START", sub: "LEAD  ·  ACID  ·  SIX CELLS", unlocked: "A CAR BATTERY",
          stamp: "LEAD AND ACID", chips: [["6", "CELLS IN A ROW"], ["12.6", "VOLTS"], ["<3%", "CHARGE PER START"]]}
     ar: {world: "السيارة", boss: "البرد", sub: "رصاص", unlocked: "بطارية سيارة",

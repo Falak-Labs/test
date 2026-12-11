@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 21: You vs the Current. show/handoff.py turns this into the upload sheet.
+date: 2026-12-12                 # the Pacific day it goes public
+chapters:
+  en: ["No power. No spark. No help.", "Level 1: a bird on a power line", "Level 2: a UPS beats the blackout",
+       "Level 3: a fluorescent tube's white light", "Final level: a car battery's big push", "Results"]
+  ar: ["بدون كهرباء وبدون شرارة وبدون مساعدة", "المرحلة الأولى: طير على خط الكهرباء", "المرحلة الثانية: يو بي إس ضد الانقطاع",
+       "المرحلة الثالثة: ضوء لمبة الفلورسنت", "المرحلة الأخيرة: دفعة بطارية السيارة", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Current ⚡ Power Line, UPS, Tube + Battery"
+    desc: |
+      No power. No spark. No help. Four fights with electricity, and you beat them with a gap, a battery, a white powder and six cells.
+
+      {chapters}
+
+      Every level is a real build. A bird on a wire with thousands of volts is fine because current only flows across a voltage difference, and utilities space the wires at least sixty inches apart for an eagle. A UPS runs the computer from a battery, so it never feels the gap when the power dies; the battery lasts minutes, up to about fifteen.
+      A fluorescent tube makes invisible light from a little mercury gas, and a white powder inside the glass turns it into white light. A car battery is six lead-acid cells in a row that add up to twelve point six volts, and a start takes under three percent of the charge.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Why a Bird on a Power Line Is Fine ⚡ Survival Mode: You vs the Current"
+    desc: |
+      Level 1 of 4: The wire. A bird sits on a wire with thousands of volts, so why is it fine? Current only flows across a voltage difference, and both of its feet share one wire.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Current".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد التيار ⚡ خط كهرباء ويو بي إس ولمبة وبطارية"
+    desc: |
+      بدون كهرباء. بدون شرارة. بدون مساعدة. أربع معارك مع الكهرباء، وأنت تهزمها بمسافة وبطارية ومسحوق أبيض وست خلايا.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. الطير على سلك فيه آلاف الفولت ما يتأذى، لأن التيار يحتاج فرق في الفولت، والأسلاك بينها ستين إنش بالعرض على الأقل عشان النسر. واليو بي إس يشغّل الكمبيوتر من البطارية، فما يحس بفجوة لما تنقطع الكهرباء، والبطارية تكفي دقايق، لحد خمس عشرة.
+      ولمبة الفلورسنت تسوّي ضوء خفي من شوية زئبق، ومسحوق أبيض داخل الزجاج يحوّله لضوء أبيض. وبطارية السيارة ست خلايا رصاص وحمض في صف، تصير اثنا عشر فولت وستة من عشرة، والتشغيل ياخذ أقل من ثلاثة بالمية من الشحنة.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "ليش الطير على سلك الكهرباء ما يتأذى ⚡ طور البقاء: أنت ضد التيار"
+    desc: |
+      المرحلة الأولى من أربع: السلك. طير يقعد على سلك فيه آلاف الفولت، طيب ليش ما يتأذى؟ التيار ما يمشي إلا بفرق في الفولت، ورجلين الطير على سلك واحد.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد التيار".
+      #Shorts #هندسة #طور_البقاء
