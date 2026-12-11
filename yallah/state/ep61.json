@@ -20,8 +20,8 @@
   },
   "ma.instagram": {
    "error": "Fatal",
-   "tries": 1,
-   "at": "2026-12-11T17:12:40+00:00",
+   "tries": 2,
+   "at": "2026-12-11T17:37:12+00:00",
    "service": "instagram",
    "via": "meta-api"
   },
