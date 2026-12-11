@@ -1,0 +1,14 @@
+{
+ "targets": {
+  "ma.tiktok": {
+   "error": "Invalid post: Video could not be read from its URL.",
+   "tries": 1,
+   "at": "2026-12-11T03:45:59+00:00"
+  },
+  "pa.tiktok": {
+   "error": "Invalid post: Video could not be read from its URL.",
+   "tries": 1,
+   "at": "2026-12-11T03:45:59+00:00"
+  }
+ }
+}
