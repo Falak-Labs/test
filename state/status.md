@@ -1,4 +1,4 @@
-# Post status 2026-12-11T04:11:44+00:00
+# Post status 2026-12-11T05:59:55+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -183,7 +183,7 @@
 | ep131-velcro | en.instagram | not created |  |  |
 | ep131-velcro | en.tiktok | sent |  | 2026-12-10T10:00:56.259Z https://tiktok.com/@congratsengineer/video/7717612987078561037 |
 | ep132-manhole | ar.instagram | not created |  |  |
-| ep132-manhole | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-11T05:00:00.000Z |
+| ep132-manhole | ar.tiktok | sent |  | 2026-12-11T05:02:01.980Z https://tiktok.com/@kef.tenbeni/video/7717906786971340045 |
 | ep132-manhole | en.instagram | not created |  |  |
 | ep132-manhole | en.tiktok | sent |  | 2026-12-10T12:03:28.621Z https://tiktok.com/@congratsengineer/video/7717644434275388702 |
 | ep133-parachute | ar.instagram | not created |  |  |
@@ -210,7 +210,9 @@
 | ep138-sidemirror | ar.tiktok | scheduled |  | 2026-12-11T06:30:00.000Z |
 | ep138-sidemirror | en.instagram | not created |  |  |
 | ep138-sidemirror | en.tiktok | sent |  | 2026-12-10T06:35:56.572Z https://tiktok.com/@congratsengineer/video/7717560045382257934 |
+| ep139-fanswitch | ar.instagram | not created |  |  |
 | ep139-fanswitch | ar.tiktok | scheduled |  | 2026-12-11T09:30:00.000Z |
+| ep139-fanswitch | en.instagram | not created |  |  |
 | ep139-fanswitch | en.tiktok | sent |  | 2026-12-10T18:03:29.468Z https://tiktok.com/@congratsengineer/video/7717737329485434126 |
 | ep14-aircon | ar.instagram | sent |  | 2026-11-10T17:12:22.703Z https://www.instagram.com/reel/DfkaaotRbha/ |
 | ep14-aircon | ar.tiktok | sent |  | 2026-11-11T03:31:06.416Z https://www.tiktok.com/@kef.tenbeni/video/7706751049536736526?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -228,8 +230,9 @@
 | ep143-babyscan | en.tiktok | sent |  | 2026-12-10T22:02:43.154Z https://tiktok.com/@congratsengineer/video/7717798891193683213 |
 | ep144-coalarm | ar.tiktok | scheduled |  | 2026-12-12T00:30:00.000Z |
 | ep144-coalarm | en.tiktok | sent |  | 2026-12-11T00:02:53.818Z https://tiktok.com/@congratsengineer/video/7717829758746168589 |
+| ep145-hearingaid | ar.tiktok | scheduled |  | 2026-12-12T03:30:00.000Z |
 | ep145-hearingaid | en.tiktok | sent |  | 2026-12-11T02:02:57.396Z https://tiktok.com/@congratsengineer/video/7717860638982196494 |
-| ep146-highlighter | en.tiktok | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-11T04:00:00.000Z |
+| ep146-highlighter | en.tiktok | scheduled | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-11T07:00:00.000Z |
 | ep147-bathscale | en.tiktok | scheduled |  | 2026-12-11T06:00:00.000Z |
 | ep148-tapexray | en.tiktok | scheduled |  | 2026-12-11T08:00:00.000Z |
 | ep149-dashcam | en.tiktok | scheduled |  | 2026-12-11T10:00:00.000Z |
@@ -244,6 +247,7 @@
 | ep152-nightmirror | en.tiktok | scheduled |  | 2026-12-11T16:00:00.000Z |
 | ep153-polarized | en.tiktok | scheduled |  | 2026-12-11T18:00:00.000Z |
 | ep154-freezerburn | en.tiktok | scheduled |  | 2026-12-11T20:00:00.000Z |
+| ep155-plasmaball | en.tiktok | scheduled |  | 2026-12-11T22:00:00.000Z |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
 | ep16-bridge | ar.tiktok | sent |  | 2026-11-12T03:46:45.494Z https://www.tiktok.com/@kef.tenbeni/video/7707125917608430861?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | ar.youtube | sent |  | 2026-11-11T17:40:12.897Z https://www.youtube.com/shorts/Py2IZU8-_9w |
