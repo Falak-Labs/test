@@ -17,7 +17,8 @@ YouTube slot: `hub/youtube-timetable.yml`.
 _(filled from HANDOFF.md: script, voice, visuals, edit, captions, QA)_
 
 ## What's working
-_(weekly trend study writes here: best and worst videos, what to try next)_
+- 2026-12-10, trend study 1: `projects/dark-told-me/whats-working/2026-12-10.md`. Findings and proposed tests only:
+  nothing in it changes the recipe until Ahmad says yes and the test is entered under "Style tests".
 
 ## Style tests
 | Started | Change | Videos | Result after 7 days | Kept? |
