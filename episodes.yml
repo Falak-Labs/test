@@ -189,3 +189,6 @@ episodes:
   - {slug: ep184-photofinish, kit: photofinish, look: 2}
   - {slug: ep185-spacesignal, kit: spacesignal, look: 2}
   - {slug: ep186-enginevalve, kit: enginevalve, look: 2}
+  - {slug: ep187-shopgate, kit: shopgate, look: 2}
+  - {slug: ep188-smartcruise, kit: smartcruise, look: 2}
+  - {slug: ep189-dollyzoom, kit: dollyzoom, look: 2}
