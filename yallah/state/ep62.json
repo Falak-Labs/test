@@ -26,6 +26,13 @@
    "planned": "2026-12-11T18:00:00+02:00",
    "created": "2026-12-11T17:12:40+00:00",
    "status": "published"
+  },
+  "ma.instagram": {
+   "error": "Fatal | code=-1 | error_subcode=2207085 | error_user_title=Generic Internal Error | error_user_msg=An internal server error occurred. Please try again later. | fbtrace_id=AmGSvberNqSQGYlODbFoyBi",
+   "tries": 1,
+   "at": "2026-12-11T18:30:15+00:00",
+   "service": "instagram",
+   "via": "meta-api"
   }
  }
 }
