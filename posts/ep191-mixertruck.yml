@@ -1,0 +1,40 @@
+episode: 191
+date: 2026-12-13
+video:
+  en: media/ep191-mixertruck-en.mp4
+  ar: media/ep191-mixertruck-ar.mp4
+# Posts Sun Dec 13 PT, a day of the English two-a-day YouTube test (HUB NOTE D): the day's third build stays off English
+# YouTube entirely: en.youtube on hold AND studio_skip: [en], so the desk uploads only its Arabic (yt_desk.py).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+studio_skip: [en]
+en:
+  at:
+    default: "2026-12-13T16:30:00Z"    # 08:30 PT Sun Dec 13, after 190 (06:00 PT; 190's line 10 promises this one)
+    tiktok: "2026-12-14T22:00:00Z"    # 2 h after 190's English TikTok
+  title: "Why Does a Concrete Truck Keep Its Drum Turning? 🚛"
+  text: |
+    A concrete truck drives across town with its big drum spinning the whole way. 🚛
+    So why can't it just stop the drum and save the fuel? Because the moment water meets cement, a clock starts, and the mix begins to set hard. But a full drum that sits still would turn into one giant stone. So the drum keeps turning on the road, stirring the mix so it stays soft and runny. But how do you get a heavy wet load out of a drum with no door? So inside there is a spiral blade, like a giant screw. Turn one way, and it pushes the load deeper in. But what happens when the truck reaches the building site? So the driver turns the drum the other way, and the same spiral pushes the concrete out down the chute. The most common truck carries about ten cubic yards, almost eight cubic meters of concrete. The buyer and the maker agree on a time limit, because even a turning drum cannot stop the clock forever.
+    Tag the friend whose washing machine never stops 👇
+  next: "a popcorn bag that cooks itself 🍿"
+  seo: "Why Does a Concrete Truck Keep Its Drum Turning? A concrete truck drives across town with its big drum spinning the whole way. So why can't it just stop the drum and save the fuel? Because the moment water meets cement, a clock starts, and the mix begins to set hard. But a full drum that sits still would turn into one giant stone. So the drum keeps turning on the road, stirring the mix so it stays soft and runny. But how do you get a heavy wet load out of a drum with no door? So inside there is a spiral blade, like a giant screw. Turn one way, and it pushes the load deeper in. But what happens when the truck reaches the building site? So the driver turns the drum the other way, and the same spiral pushes the concrete out down the chute. Follow along, because next we are building a popcorn bag that cooks itself. The most common truck carries about ten cubic yards, almost eight cubic meters of concrete. The buyer and the maker agree on a time limit, because even a turning drum cannot stop the clock forever. Now you know why that truck looks like a washing machine nobody told to stop. And congrats, you just built a concrete mixer truck yourself."
+  tags:
+    tiktok: "#concretetruck #construction #howitworks #learnontiktok"
+    instagram: "#concretetruck #construction #howitworks #engineering"
+    youtube: "#concretetruck #construction #howitworks"
+ar:
+  at:
+    default: "2026-12-13T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Sun Dec 13, 3 h after 190's
+    tiktok: "2026-12-17T21:30:00Z"    # 3 h after 190's Arabic TikTok
+  title: "ليش شاحنة الخرسانة برميلها دايم يدور؟ 🚛"
+  text: |
+    شاحنة الخرسانة برميلها الكبير يدور طول الطريق. 🚛
+    طيب، ليش ما توقف البرميل وتوفر الديزل؟ لأن أول ما الموية تلمس الإسمنت، يبدا العد، والخلطة تبدا تقسى. بس لو البرميل وقف وهو مليان، بيصير صخرة وحدة كبيرة. فالبرميل يدور طول الطريق، عشان الخلطة تبقى لينة وسايلة. بس كيف تطلع حمل ثقيل ومبلول من برميل ما له باب؟ فجوا البرميل ريشة حلزونية زي البرغي الكبير. لما يدور لجهة، يدف الخلطة لجوا. بس وش يصير لما توصل الشاحنة للعمارة؟ فالسواق يدوّر البرميل للجهة الثانية، ونفس الحلزون يدف الخرسانة لبرا. أشهر شاحنة تشيل تقريبا ثمانية متر مكعب من الخرسانة. وفيه وقت يتفق عليه المشتري والمصنع، لأن البرميل ما يوقف العد على طول.
+    منشن اللي غسالته ما توقف 👇
+  next: "كيس الفشار اللي يطبخ نفسه 🍿"
+  seo: "ليش شاحنة الخرسانة برميلها دايم يدور؟ شاحنة الخرسانة برميلها الكبير يدور طول الطريق. طيب، ليش ما توقف البرميل وتوفر الديزل؟ لأن أول ما الموية تلمس الإسمنت، يبدا العد، والخلطة تبدا تقسى. بس لو البرميل وقف وهو مليان، بيصير صخرة وحدة كبيرة. فالبرميل يدور طول الطريق، عشان الخلطة تبقى لينة وسايلة. بس كيف تطلع حمل ثقيل ومبلول من برميل ما له باب؟ فجوا البرميل ريشة حلزونية زي البرغي الكبير. لما يدور لجهة، يدف الخلطة لجوا. بس وش يصير لما توصل الشاحنة للعمارة؟ فالسواق يدوّر البرميل للجهة الثانية، ونفس الحلزون يدف الخرسانة لبرا. تابعنا، لأن المرة الجاية بنبني كيس الفشار اللي يطبخ نفسه. أشهر شاحنة تشيل تقريبا ثمانية متر مكعب من الخرسانة. وفيه وقت يتفق عليه المشتري والمصنع، لأن البرميل ما يوقف العد على طول. وعشان كذا الشاحنة شكلها غسالة محد قال لها توقف. ومبروك، كذا صنعت شاحنة خلط الخرسانة بنفسك."
+  tags:
+    tiktok: "#شاحنة_خرسانة #بناء #علوم #معلومات"
+    instagram: "#شاحنة_خرسانة #بناء #علوم #معلومات"
+    youtube: "#شاحنة_خرسانة #بناء #علوم"
