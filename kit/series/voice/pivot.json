@@ -1,0 +1,1208 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.888,
+ "words": 217,
+ "words_per_sec": 3.02,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.377,
+   "text": "From space the Saudi desert is covered in perfect green circles.",
+   "words": [
+    {
+     "w": "From",
+     "start": 0.0,
+     "end": 0.175
+    },
+    {
+     "w": "space",
+     "start": 0.255,
+     "end": 0.735
+    },
+    {
+     "w": "the",
+     "start": 0.975,
+     "end": 1.055
+    },
+    {
+     "w": "Saudi",
+     "start": 1.135,
+     "end": 1.375
+    },
+    {
+     "w": "desert",
+     "start": 1.455,
+     "end": 1.855
+    },
+    {
+     "w": "is",
+     "start": 1.935,
+     "end": 2.015
+    },
+    {
+     "w": "covered",
+     "start": 2.095,
+     "end": 2.415
+    },
+    {
+     "w": "in",
+     "start": 2.495,
+     "end": 2.655
+    },
+    {
+     "w": "perfect",
+     "start": 2.735,
+     "end": 3.215
+    },
+    {
+     "w": "green",
+     "start": 3.295,
+     "end": 3.615
+    },
+    {
+     "w": "circles.",
+     "start": 3.695,
+     "end": 4.495
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.727,
+   "end": 8.906,
+   "text": "So how do you grow a field in sand where it almost never rains?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.727,
+     "end": 4.957
+    },
+    {
+     "w": "how",
+     "start": 5.197,
+     "end": 5.357
+    },
+    {
+     "w": "do",
+     "start": 5.397,
+     "end": 5.437
+    },
+    {
+     "w": "you",
+     "start": 5.517,
+     "end": 5.597
+    },
+    {
+     "w": "grow",
+     "start": 5.677,
+     "end": 5.757
+    },
+    {
+     "w": "a",
+     "start": 5.837,
+     "end": 5.917
+    },
+    {
+     "w": "field",
+     "start": 5.997,
+     "end": 6.317
+    },
+    {
+     "w": "in",
+     "start": 6.437,
+     "end": 6.557
+    },
+    {
+     "w": "sand",
+     "start": 6.637,
+     "end": 7.117
+    },
+    {
+     "w": "where",
+     "start": 7.197,
+     "end": 7.277
+    },
+    {
+     "w": "it",
+     "start": 7.357,
+     "end": 7.437
+    },
+    {
+     "w": "almost",
+     "start": 7.637,
+     "end": 7.837
+    },
+    {
+     "w": "never",
+     "start": 7.997,
+     "end": 8.237
+    },
+    {
+     "w": "rains?",
+     "start": 8.317,
+     "end": 9.037
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.256,
+   "end": 14.602,
+   "text": "So you pump water up from deep under the desert, water trapped there since the last Ice Age.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.256,
+     "end": 9.416
+    },
+    {
+     "w": "you",
+     "start": 9.496,
+     "end": 9.576
+    },
+    {
+     "w": "pump",
+     "start": 9.616,
+     "end": 9.816
+    },
+    {
+     "w": "water",
+     "start": 9.896,
+     "end": 10.136
+    },
+    {
+     "w": "up",
+     "start": 10.216,
+     "end": 10.376
+    },
+    {
+     "w": "from",
+     "start": 10.456,
+     "end": 10.536
+    },
+    {
+     "w": "deep",
+     "start": 10.776,
+     "end": 11.016
+    },
+    {
+     "w": "under",
+     "start": 11.136,
+     "end": 11.256
+    },
+    {
+     "w": "the",
+     "start": 11.296,
+     "end": 11.336
+    },
+    {
+     "w": "desert,",
+     "start": 11.416,
+     "end": 12.076
+    },
+    {
+     "w": "water",
+     "start": 12.156,
+     "end": 12.396
+    },
+    {
+     "w": "trapped",
+     "start": 12.476,
+     "end": 12.796
+    },
+    {
+     "w": "there",
+     "start": 12.876,
+     "end": 13.036
+    },
+    {
+     "w": "since",
+     "start": 13.116,
+     "end": 13.276
+    },
+    {
+     "w": "the",
+     "start": 13.356,
+     "end": 13.436
+    },
+    {
+     "w": "last",
+     "start": 13.516,
+     "end": 13.756
+    },
+    {
+     "w": "Ice",
+     "start": 13.916,
+     "end": 14.076
+    },
+    {
+     "w": "Age.",
+     "start": 14.156,
+     "end": 14.716
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.952,
+   "end": 19.232,
+   "text": "But carrying that water across a whole field by hand would take forever.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.952,
+     "end": 15.092
+    },
+    {
+     "w": "carrying",
+     "start": 15.172,
+     "end": 15.572
+    },
+    {
+     "w": "that",
+     "start": 15.652,
+     "end": 15.732
+    },
+    {
+     "w": "water",
+     "start": 15.812,
+     "end": 16.052
+    },
+    {
+     "w": "across",
+     "start": 16.132,
+     "end": 16.452
+    },
+    {
+     "w": "a",
+     "start": 16.532,
+     "end": 16.612
+    },
+    {
+     "w": "whole",
+     "start": 16.692,
+     "end": 16.852
+    },
+    {
+     "w": "field",
+     "start": 17.012,
+     "end": 17.252
+    },
+    {
+     "w": "by",
+     "start": 17.372,
+     "end": 17.492
+    },
+    {
+     "w": "hand",
+     "start": 17.732,
+     "end": 17.972
+    },
+    {
+     "w": "would",
+     "start": 18.092,
+     "end": 18.212
+    },
+    {
+     "w": "take",
+     "start": 18.292,
+     "end": 18.372
+    },
+    {
+     "w": "forever.",
+     "start": 18.452,
+     "end": 19.332
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.582,
+   "end": 24.3,
+   "text": "So lay one long pipe on wheeled towers, with sprinklers all along it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.582,
+     "end": 19.82
+    },
+    {
+     "w": "lay",
+     "start": 20.06,
+     "end": 20.22
+    },
+    {
+     "w": "one",
+     "start": 20.38,
+     "end": 20.54
+    },
+    {
+     "w": "long",
+     "start": 20.7,
+     "end": 20.94
+    },
+    {
+     "w": "pipe",
+     "start": 21.02,
+     "end": 21.34
+    },
+    {
+     "w": "on",
+     "start": 21.42,
+     "end": 21.5
+    },
+    {
+     "w": "wheeled",
+     "start": 21.58,
+     "end": 21.82
+    },
+    {
+     "w": "towers,",
+     "start": 21.9,
+     "end": 22.54
+    },
+    {
+     "w": "with",
+     "start": 22.62,
+     "end": 22.7
+    },
+    {
+     "w": "sprinklers",
+     "start": 22.78,
+     "end": 23.34
+    },
+    {
+     "w": "all",
+     "start": 23.42,
+     "end": 23.58
+    },
+    {
+     "w": "along",
+     "start": 23.66,
+     "end": 23.9
+    },
+    {
+     "w": "it.",
+     "start": 23.98,
+     "end": 24.38
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.65,
+   "end": 28.218,
+   "text": "But a pipe that drives in a straight line soon runs off the field.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.65,
+     "end": 24.778
+    },
+    {
+     "w": "a",
+     "start": 24.818,
+     "end": 24.858
+    },
+    {
+     "w": "pipe",
+     "start": 24.938,
+     "end": 25.178
+    },
+    {
+     "w": "that",
+     "start": 25.258,
+     "end": 25.338
+    },
+    {
+     "w": "drives",
+     "start": 25.418,
+     "end": 25.658
+    },
+    {
+     "w": "in",
+     "start": 25.738,
+     "end": 25.778
+    },
+    {
+     "w": "a",
+     "start": 25.818,
+     "end": 25.898
+    },
+    {
+     "w": "straight",
+     "start": 25.978,
+     "end": 26.298
+    },
+    {
+     "w": "line",
+     "start": 26.378,
+     "end": 26.778
+    },
+    {
+     "w": "soon",
+     "start": 26.858,
+     "end": 27.098
+    },
+    {
+     "w": "runs",
+     "start": 27.178,
+     "end": 27.418
+    },
+    {
+     "w": "off",
+     "start": 27.498,
+     "end": 27.578
+    },
+    {
+     "w": "the",
+     "start": 27.658,
+     "end": 27.738
+    },
+    {
+     "w": "field.",
+     "start": 27.938,
+     "end": 28.378
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.568,
+   "end": 35.781,
+   "text": "So pin one end to the well and let the pipe swing around it, like a clock hand. That is why every field is a circle.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.568,
+     "end": 28.781
+    },
+    {
+     "w": "pin",
+     "start": 28.861,
+     "end": 29.101
+    },
+    {
+     "w": "one",
+     "start": 29.181,
+     "end": 29.341
+    },
+    {
+     "w": "end",
+     "start": 29.421,
+     "end": 29.581
+    },
+    {
+     "w": "to",
+     "start": 29.621,
+     "end": 29.661
+    },
+    {
+     "w": "the",
+     "start": 29.741,
+     "end": 29.821
+    },
+    {
+     "w": "well",
+     "start": 29.901,
+     "end": 30.221
+    },
+    {
+     "w": "and",
+     "start": 30.301,
+     "end": 30.461
+    },
+    {
+     "w": "let",
+     "start": 30.541,
+     "end": 30.621
+    },
+    {
+     "w": "the",
+     "start": 30.701,
+     "end": 30.781
+    },
+    {
+     "w": "pipe",
+     "start": 30.901,
+     "end": 31.021
+    },
+    {
+     "w": "swing",
+     "start": 31.101,
+     "end": 31.341
+    },
+    {
+     "w": "around",
+     "start": 31.421,
+     "end": 31.741
+    },
+    {
+     "w": "it,",
+     "start": 31.821,
+     "end": 32.061
+    },
+    {
+     "w": "like",
+     "start": 32.141,
+     "end": 32.221
+    },
+    {
+     "w": "a",
+     "start": 32.261,
+     "end": 32.301
+    },
+    {
+     "w": "clock",
+     "start": 32.381,
+     "end": 32.621
+    },
+    {
+     "w": "hand.",
+     "start": 32.781,
+     "end": 33.078
+    },
+    {
+     "w": "That",
+     "start": 33.221,
+     "end": 33.461
+    },
+    {
+     "w": "is",
+     "start": 33.541,
+     "end": 33.621
+    },
+    {
+     "w": "why",
+     "start": 33.701,
+     "end": 33.941
+    },
+    {
+     "w": "every",
+     "start": 34.021,
+     "end": 34.341
+    },
+    {
+     "w": "field",
+     "start": 34.501,
+     "end": 34.821
+    },
+    {
+     "w": "is",
+     "start": 34.901,
+     "end": 34.981
+    },
+    {
+     "w": "a",
+     "start": 35.061,
+     "end": 35.101
+    },
+    {
+     "w": "circle.",
+     "start": 35.141,
+     "end": 35.861
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.131,
+   "end": 41.545,
+   "text": "But the outer tower travels much farther than the inner ones, so the pipe could bend and snap.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.131,
+     "end": 36.27
+    },
+    {
+     "w": "the",
+     "start": 36.31,
+     "end": 36.35
+    },
+    {
+     "w": "outer",
+     "start": 36.43,
+     "end": 36.67
+    },
+    {
+     "w": "tower",
+     "start": 36.75,
+     "end": 37.07
+    },
+    {
+     "w": "travels",
+     "start": 37.15,
+     "end": 37.47
+    },
+    {
+     "w": "much",
+     "start": 37.71,
+     "end": 37.95
+    },
+    {
+     "w": "farther",
+     "start": 38.03,
+     "end": 38.35
+    },
+    {
+     "w": "than",
+     "start": 38.43,
+     "end": 38.51
+    },
+    {
+     "w": "the",
+     "start": 38.59,
+     "end": 38.63
+    },
+    {
+     "w": "inner",
+     "start": 38.67,
+     "end": 38.91
+    },
+    {
+     "w": "ones,",
+     "start": 38.99,
+     "end": 39.47
+    },
+    {
+     "w": "so",
+     "start": 39.55,
+     "end": 39.71
+    },
+    {
+     "w": "the",
+     "start": 39.79,
+     "end": 39.87
+    },
+    {
+     "w": "pipe",
+     "start": 39.95,
+     "end": 40.11
+    },
+    {
+     "w": "could",
+     "start": 40.19,
+     "end": 40.35
+    },
+    {
+     "w": "bend",
+     "start": 40.43,
+     "end": 40.75
+    },
+    {
+     "w": "and",
+     "start": 40.83,
+     "end": 40.91
+    },
+    {
+     "w": "snap.",
+     "start": 40.99,
+     "end": 41.71
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.895,
+   "end": 47.604,
+   "text": "So the outside wheels set the pace, and each inner tower moves only when its joint starts to bend.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.895,
+     "end": 42.055
+    },
+    {
+     "w": "the",
+     "start": 42.095,
+     "end": 42.135
+    },
+    {
+     "w": "outside",
+     "start": 42.215,
+     "end": 42.615
+    },
+    {
+     "w": "wheels",
+     "start": 42.695,
+     "end": 43.015
+    },
+    {
+     "w": "set",
+     "start": 43.095,
+     "end": 43.175
+    },
+    {
+     "w": "the",
+     "start": 43.255,
+     "end": 43.335
+    },
+    {
+     "w": "pace,",
+     "start": 43.415,
+     "end": 44.055
+    },
+    {
+     "w": "and",
+     "start": 44.175,
+     "end": 44.295
+    },
+    {
+     "w": "each",
+     "start": 44.415,
+     "end": 44.535
+    },
+    {
+     "w": "inner",
+     "start": 44.615,
+     "end": 44.855
+    },
+    {
+     "w": "tower",
+     "start": 45.015,
+     "end": 45.175
+    },
+    {
+     "w": "moves",
+     "start": 45.335,
+     "end": 45.655
+    },
+    {
+     "w": "only",
+     "start": 45.735,
+     "end": 45.975
+    },
+    {
+     "w": "when",
+     "start": 46.055,
+     "end": 46.135
+    },
+    {
+     "w": "its",
+     "start": 46.255,
+     "end": 46.375
+    },
+    {
+     "w": "joint",
+     "start": 46.455,
+     "end": 46.695
+    },
+    {
+     "w": "starts",
+     "start": 46.855,
+     "end": 47.015
+    },
+    {
+     "w": "to",
+     "start": 47.095,
+     "end": 47.175
+    },
+    {
+     "w": "bend.",
+     "start": 47.282,
+     "end": 47.815
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.954,
+   "end": 52.928,
+   "text": "Follow along, because next we are building a concrete truck that never stops turning.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.954,
+     "end": 48.218
+    },
+    {
+     "w": "along,",
+     "start": 48.458,
+     "end": 48.858
+    },
+    {
+     "w": "because",
+     "start": 49.018,
+     "end": 49.178
+    },
+    {
+     "w": "next",
+     "start": 49.378,
+     "end": 49.578
+    },
+    {
+     "w": "we",
+     "start": 49.738,
+     "end": 49.818
+    },
+    {
+     "w": "are",
+     "start": 49.898,
+     "end": 49.978
+    },
+    {
+     "w": "building",
+     "start": 50.138,
+     "end": 50.298
+    },
+    {
+     "w": "a",
+     "start": 50.378,
+     "end": 50.458
+    },
+    {
+     "w": "concrete",
+     "start": 50.538,
+     "end": 51.018
+    },
+    {
+     "w": "truck",
+     "start": 51.178,
+     "end": 51.338
+    },
+    {
+     "w": "that",
+     "start": 51.418,
+     "end": 51.578
+    },
+    {
+     "w": "never",
+     "start": 51.738,
+     "end": 51.978
+    },
+    {
+     "w": "stops",
+     "start": 52.058,
+     "end": 52.378
+    },
+    {
+     "w": "turning.",
+     "start": 52.458,
+     "end": 53.098
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 53.278,
+   "end": 58.835,
+   "text": "A center pivot waters a circle about a kilometer wide, and one turn can take most of a day.",
+   "words": [
+    {
+     "w": "A",
+     "start": 53.278,
+     "end": 53.38
+    },
+    {
+     "w": "center",
+     "start": 53.54,
+     "end": 53.7
+    },
+    {
+     "w": "pivot",
+     "start": 53.78,
+     "end": 54.1
+    },
+    {
+     "w": "waters",
+     "start": 54.18,
+     "end": 54.5
+    },
+    {
+     "w": "a",
+     "start": 54.58,
+     "end": 54.66
+    },
+    {
+     "w": "circle",
+     "start": 54.86,
+     "end": 55.06
+    },
+    {
+     "w": "about",
+     "start": 55.18,
+     "end": 55.3
+    },
+    {
+     "w": "a",
+     "start": 55.34,
+     "end": 55.38
+    },
+    {
+     "w": "kilometer",
+     "start": 55.46,
+     "end": 55.94
+    },
+    {
+     "w": "wide,",
+     "start": 56.02,
+     "end": 56.66
+    },
+    {
+     "w": "and",
+     "start": 56.78,
+     "end": 56.9
+    },
+    {
+     "w": "one",
+     "start": 56.98,
+     "end": 57.06
+    },
+    {
+     "w": "turn",
+     "start": 57.14,
+     "end": 57.54
+    },
+    {
+     "w": "can",
+     "start": 57.62,
+     "end": 57.7
+    },
+    {
+     "w": "take",
+     "start": 57.82,
+     "end": 57.94
+    },
+    {
+     "w": "most",
+     "start": 58.06,
+     "end": 58.18
+    },
+    {
+     "w": "of",
+     "start": 58.26,
+     "end": 58.3
+    },
+    {
+     "w": "a",
+     "start": 58.34,
+     "end": 58.42
+    },
+    {
+     "w": "day.",
+     "start": 58.5,
+     "end": 59.06
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 59.185,
+   "end": 64.188,
+   "text": "The catch: that old water does not refill, so it will not last forever.",
+   "words": [
+    {
+     "w": "The",
+     "start": 59.185,
+     "end": 59.303
+    },
+    {
+     "w": "catch:",
+     "start": 59.543,
+     "end": 59.975
+    },
+    {
+     "w": "that",
+     "start": 60.163,
+     "end": 60.323
+    },
+    {
+     "w": "old",
+     "start": 60.403,
+     "end": 60.563
+    },
+    {
+     "w": "water",
+     "start": 60.643,
+     "end": 60.963
+    },
+    {
+     "w": "does",
+     "start": 61.043,
+     "end": 61.203
+    },
+    {
+     "w": "not",
+     "start": 61.283,
+     "end": 61.523
+    },
+    {
+     "w": "refill,",
+     "start": 61.683,
+     "end": 62.323
+    },
+    {
+     "w": "so",
+     "start": 62.403,
+     "end": 62.643
+    },
+    {
+     "w": "it",
+     "start": 62.723,
+     "end": 62.803
+    },
+    {
+     "w": "will",
+     "start": 62.883,
+     "end": 63.043
+    },
+    {
+     "w": "not",
+     "start": 63.163,
+     "end": 63.283
+    },
+    {
+     "w": "last",
+     "start": 63.363,
+     "end": 63.603
+    },
+    {
+     "w": "forever.",
+     "start": 63.723,
+     "end": 64.323
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.538,
+   "end": 67.618,
+   "text": "And congrats, you just built a center pivot yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.538,
+     "end": 64.684
+    },
+    {
+     "w": "congrats,",
+     "start": 64.804,
+     "end": 65.644
+    },
+    {
+     "w": "you",
+     "start": 65.724,
+     "end": 65.804
+    },
+    {
+     "w": "just",
+     "start": 65.884,
+     "end": 66.044
+    },
+    {
+     "w": "built",
+     "start": 66.124,
+     "end": 66.204
+    },
+    {
+     "w": "a",
+     "start": 66.284,
+     "end": 66.364
+    },
+    {
+     "w": "center",
+     "start": 66.444,
+     "end": 66.684
+    },
+    {
+     "w": "pivot",
+     "start": 66.804,
+     "end": 66.924
+    },
+    {
+     "w": "yourself.",
+     "start": 67.004,
+     "end": 67.804
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.968,
+   "end": 71.888,
+   "text": "Now you know why the desert looks like someone dropped green coins on the sand.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 67.968,
+     "end": 68.208
+    },
+    {
+     "w": "you",
+     "start": 68.288,
+     "end": 68.368
+    },
+    {
+     "w": "know",
+     "start": 68.448,
+     "end": 68.528
+    },
+    {
+     "w": "why",
+     "start": 68.608,
+     "end": 68.688
+    },
+    {
+     "w": "the",
+     "start": 68.768,
+     "end": 68.848
+    },
+    {
+     "w": "desert",
+     "start": 68.928,
+     "end": 69.248
+    },
+    {
+     "w": "looks",
+     "start": 69.368,
+     "end": 69.488
+    },
+    {
+     "w": "like",
+     "start": 69.568,
+     "end": 69.648
+    },
+    {
+     "w": "someone",
+     "start": 69.728,
+     "end": 69.968
+    },
+    {
+     "w": "dropped",
+     "start": 70.048,
+     "end": 70.288
+    },
+    {
+     "w": "green",
+     "start": 70.368,
+     "end": 70.608
+    },
+    {
+     "w": "coins",
+     "start": 70.688,
+     "end": 71.088
+    },
+    {
+     "w": "on",
+     "start": 71.128,
+     "end": 71.168
+    },
+    {
+     "w": "the",
+     "start": 71.248,
+     "end": 71.328
+    },
+    {
+     "w": "sand.",
+     "start": 71.408,
+     "end": 71.968
+    }
+   ]
+  }
+ ]
+}
