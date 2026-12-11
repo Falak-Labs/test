@@ -1,0 +1,233 @@
+{
+ "slug": "ep190-pivot",
+ "kit": "pivot",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "From space the Saudi desert is covered in perfect green circles.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how do you grow a field in sand where it almost never rains?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So you pump water up from deep under the desert, water trapped there since the last Ice Age.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But carrying that water across a whole field by hand would take forever.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So lay one long pipe on wheeled towers, with sprinklers all along it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a pipe that drives in a straight line soon runs off the field.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So pin one end to the well and let the pipe swing around it, like a clock hand. That is why every field is a circle.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the outer tower travels much farther than the inner ones, so the pipe could bend and snap.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the outside wheels set the pace, and each inner tower moves only when its joint starts to bend.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a concrete truck that never stops turning.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A center pivot waters a circle about a kilometer wide, and one turn can take most of a day.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The catch: that old water does not refill, so it will not last forever.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a center pivot yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why the desert looks like someone dropped green coins on the sand.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.0,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/217",
+   "mix_lines_off": [
+    "L 7 1 diff  | So pin one end to the well and let the pipes swing around it, like a clock hand. That is why every field is a circle.",
+    "L10 2 diff  | Follow along, because next we're building a concrete truck that never stops turning."
+   ],
+   "size_mb": 11.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "من الفضاء صحرا السعودية مليانة دواير خضرا مرتبة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف تزرع في رمل ما ينزل عليه مطر تقريبا؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فنطلع الموية من تحت الصحرا، موية محبوسة هناك من أيام العصر الجليدي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس توزيع هالموية على المزرعة باليد ياخذ وقت طويل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فنمد ماسورة طويلة على أبراج لها عجلات، وفيها رشاشات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو الماسورة تمشي على خط مستقيم، بتطلع من المزرعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فنثبت طرفها عند البير، وتدور حوله زي عقرب الساعة. وعشان كذا كل مزرعة دايرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس البرج اللي برا يمشي أبعد بكثير، والماسورة ممكن تنثني وتنكسر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالعجلات اللي برا تحدد السرعة. وكل برج جوا يتحرك بس لما مفصله ينثني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني شاحنة الخرسانة اللي ما توقف تدور.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الرشاش المحوري يسقي دايرة عرضها تقريبا كيلو، واللفة ممكن تاخذ أغلب اليوم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بس الموية القديمة ما تتعوض، عشان كذا ما بتدوم على طول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت رشاش محوري بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا الصحرا من فوق كأن أحد نثر عليها فلوس خضرا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.03,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.0,
+   "cover": true
+  }
+ }
+}

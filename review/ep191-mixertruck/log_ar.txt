@@ -1,0 +1,7 @@
+mixertruck_ar_sa: 70.47s, 2114 frames
+cover out/mixertruck_ar_sa/cover.png: ['شاحنة خلط', 'الخرسانة'] (frame 0 of the video)
+video done in 251s
+audio done
+final out/mixertruck_ar_sa/mixertruck_ar_sa_final.mp4
+QA  duration 70.47s  loudness -13.9 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2114
+QA sheet out/mixertruck_ar_sa/qa_sheet.png

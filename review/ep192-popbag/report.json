@@ -1,0 +1,234 @@
+{
+ "slug": "ep192-popbag",
+ "kit": "popbag",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A flat paper bag goes into the microwave and puffs up like a balloon.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how does a paper bag pop corn with no pan and no stove?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So each kernel is a tiny pressure pot: a hard shell sealing a little water inside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But microwaves heat food unevenly, so a kernel in a cold spot never pops.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the paper hides a thin metal film, called a susceptor. It soaks up microwaves and gets hot like a pan.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a hot patch only helps the kernels touching it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the bag goes in folded, with the kernels and oil packed flat on that hot patch.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But what happens when the steam inside a shell has nowhere to go?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the shell bursts, the soft inside puffs out, and the steam blows the whole bag up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the battery percentage on your phone.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A popcorn bag is a tiny pan built into the paper: the film heats the oil, and the kernels do the rest.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "But leave it too long, and popped corn burns past about one hundred fifty degrees Celsius.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a popcorn bag yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why everyone stands at the microwave counting the gaps between pops.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.77,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "8/210",
+   "mix_lines_off": [
+    "L 5 1 diff  | So the paper hides a thin metal film called a \"suscepter\". It soaks up microwaves and gets hot like a pan.",
+    "L 9 1 diff  | So the shelled bursts, the soft inside puffs out and the steam blows the whole bag up.",
+    "L12 6 diff  | But leave it too long and popcorn burns passed about 150 degrees Celsius."
+   ],
+   "size_mb": 10.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "كيس ورق مسطح يدخل المايكرويف وينتفخ زي البالونة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف كيس ورق يفقع الفشار بدون مقلاة ولا نار؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فكل حبة ذرة زي قدر ضغط صغير، قشرة قوية وجواها شوية موية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس المايكرويف ما يسخن بالتساوي، عشان كذا الحبة اللي في مكان بارد ما تفقع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالورق مخبي طبقة معدن رقيقة، تشرب موجات المايكرويف وتحمى زي المقلاة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الطبقة الحارة تفيد بس الحبوب اللي لامستها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالكيس يدخل مطوي، عشان الحبوب والزيت ينرصون على هالطبقة الحارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس وش يصير لما البخار جوا القشرة ما يلقى طريق يطلع؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالقشرة تنفجر، والداخل الطري ينتفخ، والبخار ينفخ الكيس كله.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني نسبة البطارية في جوالك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "كيس الفشار مقلاة صغيرة داخل الورق. الطبقة تسخن الزيت، والحبوب تكمل الباقي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بس لو طولت، الفشار يحترق إذا عدى تقريبا مية وخمسين درجة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كيس فشار بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا الكل يوقف عند المايكرويف يعد الوقت بين الفقعات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.93,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.7,
+   "cover": true
+  }
+ }
+}
