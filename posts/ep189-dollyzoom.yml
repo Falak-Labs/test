@@ -1,0 +1,40 @@
+episode: 189
+date: 2026-12-12
+video:
+  en: media/ep189-dollyzoom-en.mp4
+  ar: media/ep189-dollyzoom-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the desk rounds (studio: 1).
+# Posts Sat Dec 12 PT, the first day with three free slots (evening slots: the evening builds are paused until Dec 22).
+# Not a Dec 13-16 build, so it is not part of the English two-a-day Buffer test. Instagram is direct (ig.yml ignores holds).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-13T02:30:00Z"    # 18:30 PT Sat Dec 12, after 188 (16:00 PT; 188's line 10 promises this one)
+    tiktok: "2026-12-14T18:00:00Z"    # 2 h after the last English TikTok in the queue (Dec 10 rule)
+  title: "How Does a Movie Make a Scene Feel Dizzy? 🎬"
+  text: |
+    In this hallway the man never grows while the walls behind him run away. 🎬
+    So how does a camera make a whole room feel dizzy? So the camera rolls toward him on a little cart, called a dolly. But moving closer makes the man bigger, and the trick is lost. So at the same time, the lens zooms out. The zoom cancels the move, so the man stays the same size. But then why does the room move at all? So here is the secret. Moving closer grows near things a lot and far things only a little. The zoom shrinks it all evenly, so the far walls shrink away. But what if a scene needs the world to close in instead? So roll the cart back and zoom in. Now the background swells up behind him, closer than it really is. A dolly zoom moves the camera one way and zooms the other way, so the person stays and the world stretches. It needs three things together: the direction, the speed and the lens. Filmmakers use it to make you feel dizzy.
+    Tag the friend whose hallway to the fridge is too long 👇
+  next: "the green circles in the Saudi desert 🟢"
+  seo: "How does a movie make a scene feel dizzy? In this hallway the man never grows while the walls behind him run away. So how does a camera make a whole room feel dizzy? So the camera rolls toward him on a little cart, called a dolly. But moving closer makes the man bigger, and the trick is lost. So at the same time, the lens zooms out. The zoom cancels the move, so the man stays the same size. But then why does the room move at all? So here is the secret. Moving closer grows near things a lot and far things only a little. The zoom shrinks it all evenly, so the far walls shrink away. But what if a scene needs the world to close in instead? So roll the cart back and zoom in. Now the background swells up behind him, closer than it really is. Follow along, because next we are building the green circles in the Saudi desert. A dolly zoom moves the camera one way and zooms the other way, so the person stays and the world stretches. It needs three things together: the direction, the speed and the lens. Filmmakers use it to make you feel dizzy. Now you know why the hallway to the fridge stretches at midnight. Congrats, you just built a dolly zoom yourself."
+  tags:
+    tiktok: "#dollyzoom #filmmaking #howitworks #learnontiktok"
+    instagram: "#dollyzoom #filmmaking #howitworks #movies"
+    youtube: "#dollyzoom #filmmaking #howitworks"
+ar:
+  at:
+    default: "2026-12-12T23:00:00Z"    # Instagram 15:00 PT = 02:00 Riyadh Sun Dec 13, 3 h after 188's
+    tiktok: "2026-12-17T15:30:00Z"    # 3 h after the last Arabic TikTok in the queue (Dec 10 rule)
+  title: "كيف الأفلام تخلي المشهد يدوّخ؟ 🎬"
+  text: |
+    في هالممر الرجال ما يكبر والجدران وراه تهرب. 🎬
+    الفيلم يبي الغرفة كأنها تطيح. طيب، كيف الكاميرا تخلي المشهد يدوّخ؟ فالكاميرا تقرب من الرجال على عربية صغيرة اسمها دولي. بس لما تقرب، الرجال يكبر، عشان كذا تروح الحركة. فبنفس الوقت العدسة تبعّد الزوم، والرجال يبقى بنفس الحجم. بس طيب، ليش الغرفة تتحرك أصلا؟ فالسر إن القرب يكبّر القريب مرة، والبعيد شوي. والزوم يصغّر الكل، عشان كذا الجدران تصغر وتهرب. بس لو المشهد يبي الدنيا تقرب عليه؟ فنرجّع العربية ونقرّب الزوم، وكذا الخلفية تكبر وراه. الدولي زوم يحرّك الكاميرا لجهة، والزوم للجهة الثانية. الشخص ثابت، والدنيا حوله تمتد. يحتاج الاتجاه والسرعة والعدسة مع بعض. والمخرجين يستخدمونه عشان تحس بالدوخة.
+    منشن اللي ممره للثلاجة يطول بالليل 👇
+  next: "الدواير الخضرا في صحرا السعودية 🟢"
+  seo: "كيف الأفلام تخلي المشهد يدوّخ؟ في هالممر الرجال ما يكبر والجدران وراه تهرب. الفيلم يبي الغرفة كأنها تطيح. طيب، كيف الكاميرا تخلي المشهد يدوّخ؟ فالكاميرا تقرب من الرجال على عربية صغيرة اسمها دولي. بس لما تقرب، الرجال يكبر، عشان كذا تروح الحركة. فبنفس الوقت العدسة تبعّد الزوم، والرجال يبقى بنفس الحجم. بس طيب، ليش الغرفة تتحرك أصلا؟ فالسر إن القرب يكبّر القريب مرة، والبعيد شوي. والزوم يصغّر الكل، عشان كذا الجدران تصغر وتهرب. بس لو المشهد يبي الدنيا تقرب عليه؟ فنرجّع العربية ونقرّب الزوم، وكذا الخلفية تكبر وراه. تابعنا، لأن المرة الجاية بنبني الدواير الخضرا في صحرا السعودية. الدولي زوم يحرّك الكاميرا لجهة، والزوم للجهة الثانية. الشخص ثابت، والدنيا حوله تمتد. يحتاج الاتجاه والسرعة والعدسة مع بعض. والمخرجين يستخدمونه عشان تحس بالدوخة. وعشان كذا الممر للثلاجة بالليل يطول. ومبروك، كذا صنعت دولي زوم بنفسك."
+  tags:
+    tiktok: "#دولي_زوم #تصوير #أفلام #معلومات"
+    instagram: "#دولي_زوم #تصوير #أفلام #معلومات"
+    youtube: "#دولي_زوم #تصوير #أفلام"
