@@ -1,0 +1,14 @@
+A shop gate beeps because a tiny tag in your bag just rang like a bell.
+Nobody can watch every item. So how does a gate know what you did not pay for?
+So we hide a thin tag inside the label. It has a coil, a tiny plate and no battery.
+But a tag with no battery cannot shout. So how does the gate hear it?
+So the gate sends a radio wave. The tag rings back at one note, like a humming glass.
+But a paid item would ring too, and beep at the door.
+So at the till, a pad hits the label with a strong wave, and a tiny part burns out. The tag goes quiet.
+But clothes need a tag that will not peel off.
+So a hard plastic tag clips on, and only a tool at the till lets it go.
+Follow along, because next we are building a car that keeps its distance by itself.
+A shop gate listens for a tag that rings at one note, and the till silences it when you pay.
+One common kind rings about eight million times a second. The first tags came in nineteen sixty-four.
+And congrats, you just built a shop security gate yourself.
+It even beeps when you walk in, because another shop forgot to switch off your tag.
