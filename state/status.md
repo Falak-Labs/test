@@ -1,4 +1,4 @@
-# Post status 2026-12-11T15:41:07+00:00
+# Post status 2026-12-11T17:54:38+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -236,7 +236,9 @@
 | ep143-babyscan | ar.tiktok | scheduled |  | 2026-12-11T21:30:00.000Z |
 | ep143-babyscan | en.instagram | not created |  |  |
 | ep143-babyscan | en.tiktok | sent |  | 2026-12-10T22:02:43.154Z https://tiktok.com/@congratsengineer/video/7717798891193683213 |
+| ep144-coalarm | ar.instagram | not created |  |  |
 | ep144-coalarm | ar.tiktok | scheduled |  | 2026-12-12T00:30:00.000Z |
+| ep144-coalarm | en.instagram | not created |  |  |
 | ep144-coalarm | en.tiktok | sent |  | 2026-12-11T00:02:53.818Z https://tiktok.com/@congratsengineer/video/7717829758746168589 |
 | ep145-hearingaid | ar.tiktok | scheduled |  | 2026-12-12T03:30:00.000Z |
 | ep145-hearingaid | en.tiktok | sent |  | 2026-12-11T02:02:57.396Z https://tiktok.com/@congratsengineer/video/7717860638982196494 |
@@ -258,7 +260,7 @@
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://tiktok.com/@congratsengineer/video/7718015468786765069 |
 | ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://tiktok.com/@congratsengineer/video/7718046638668827918 |
-| ep152-nightmirror | en.tiktok | scheduled |  | 2026-12-11T16:00:00.000Z |
+| ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://tiktok.com/@congratsengineer/video/7718077656062856462 |
 | ep153-polarized | en.tiktok | scheduled |  | 2026-12-11T18:00:00.000Z |
 | ep154-freezerburn | en.tiktok | scheduled |  | 2026-12-11T20:00:00.000Z |
 | ep155-plasmaball | en.tiktok | scheduled |  | 2026-12-11T22:00:00.000Z |
@@ -274,6 +276,7 @@
 | ep16-bridge | en.youtube | sent |  | 2026-11-11T17:40:11.085Z https://www.youtube.com/shorts/3A8ovnXV9gE |
 | ep160-rustspray | en.tiktok | scheduled |  | 2026-12-12T08:00:00.000Z |
 | ep161-cottoncandy | en.tiktok | scheduled |  | 2026-12-12T10:00:00.000Z |
+| ep162-spamfilter | en.tiktok | scheduled |  | 2026-12-12T12:00:00.000Z |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
 | ep17-vending | ar.tiktok | sent |  | 2026-11-12T04:32:07.009Z https://www.tiktok.com/@kef.tenbeni/video/7707137547444555022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | ar.youtube | sent |  | 2026-11-11T17:50:08.973Z https://www.youtube.com/shorts/IPfPIvHICaU |
