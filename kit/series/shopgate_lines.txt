@@ -1,5 +1,5 @@
 A shop gate beeps because a tiny tag in your bag just rang like a bell.
-Nobody can watch every item. So how does a gate know what you did not pay for?
+Nobody can watch every item, so how does a gate know?
 So we hide a thin tag inside the label. It has a coil, a tiny plate and no battery.
 But a tag with no battery cannot shout. So how does the gate hear it?
 So the gate sends a radio wave. The tag rings back at one note, like a humming glass.
