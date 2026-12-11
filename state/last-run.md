@@ -1,4 +1,4 @@
-# Last posting run 2026-12-11T10:35:51+00:00
+# Last posting run 2026-12-11T13:20:43+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -251,13 +251,12 @@
 - ep147-bathscale ar.youtube: on hold in posts/ep147-bathscale.yml
 - ep148-tapexray en.youtube: on hold in posts/ep148-tapexray.yml
 - ep148-tapexray ar.youtube: on hold in posts/ep148-tapexray.yml
-- ep148-tapexray ar.tiktok: scheduled (Sat 12 Dec 12:30 UTC) id 6b1bd20971b62b5b5760f3f9
 - ep149-dashcam en.youtube: on hold in posts/ep149-dashcam.yml
 - ep149-dashcam ar.youtube: on hold in posts/ep149-dashcam.yml
-- ep149-dashcam ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep149-dashcam ar.tiktok: scheduled (Sat 12 Dec 15:30 UTC) id 6b1bf8aefa274dba805723b0
 - ep150-shampoo en.youtube: on hold in posts/ep150-shampoo.yml
 - ep150-shampoo ar.youtube: on hold in posts/ep150-shampoo.yml
-- ep150-shampoo ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep150-shampoo ar.tiktok: scheduled (Sat 12 Dec 18:30 UTC) id 6b1bf8afdd9ca66b83577861
 - ep151-bikechain en.youtube: on hold in posts/ep151-bikechain.yml
 - ep151-bikechain ar.youtube: on hold in posts/ep151-bikechain.yml
 - ep151-bikechain ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -291,11 +290,10 @@
 - ep158-differential ar.youtube: on hold in posts/ep158-differential.yml
 - ep158-differential ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep159-aerogel en.youtube: on hold in posts/ep159-aerogel.yml
-- ep159-aerogel en.tiktok: scheduled (Sat 12 Dec 06:00 UTC) id 6b1bd20b9ec8fcea655fb2e1
 - ep159-aerogel ar.youtube: on hold in posts/ep159-aerogel.yml
 - ep159-aerogel ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep160-rustspray en.youtube: on hold in posts/ep160-rustspray.yml
-- ep160-rustspray en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep160-rustspray en.tiktok: scheduled (Sat 12 Dec 08:00 UTC) id 6b1bf8b0fa274dba805723bf
 - ep160-rustspray ar.youtube: on hold in posts/ep160-rustspray.yml
 - ep160-rustspray ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep161-cottoncandy en.youtube: on hold in posts/ep161-cottoncandy.yml
@@ -430,5 +428,5 @@
 - ep189-dollyzoom en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep189-dollyzoom ar.youtube: on hold in posts/ep189-dollyzoom.yml
 - ep189-dollyzoom ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=586; t=78098, "30d"; r=2831; t=2491026; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=587; t=78100, "30d"; r=2846; t=2498527; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=896, "24h"; r=576; t=68205, "30d"; r=2821; t=2481132; ratelimit-policy="15m"; q=1
+- ar: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=897, "24h"; r=577; t=68206, "30d"; r=2836; t=2488633; ratelimit-policy="15m"; q=1
