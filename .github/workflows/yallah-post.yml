@@ -1,6 +1,8 @@
 name: Yallah Say posts
 # Hands each queued Yallah Say video to Buffer up to a day before its time, with that exact time; Buffer publishes it (the schedule lives in yallah/queue/, the lead in yallah/config.json).
 # Buffer keys: Actions secrets BUFFER_KEY_MA and BUFFER_KEY_PA (the owner's own names MAROC and PAL are read too). Nothing is sent while "enabled" is false in yallah/config.json.
+# Started every 10 minutes by the hub's clock (hub/clock.json, with preview=false): GitHub's own timer runs the schedule
+# below only a few times a day in this repo. The checkout takes only the folders the poster reads, so a run takes seconds.
 on:
   workflow_dispatch:
     inputs:
@@ -29,6 +31,11 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+          # only what the poster reads and saves (about 20 MB instead of all of main)
+          sparse-checkout: |
+            yallah
+            scripts
+            state
       - name: Is anything due?
         id: due
         run: python3 yallah/post_due.py --check
@@ -67,5 +74,6 @@ jobs:
           pip install --quiet requests pyyaml
           python yallah/post_due.py --refresh $REFRESH
       - name: Save state
-        if: (steps.due.outputs.due == 'true' && inputs.preview != 'true') || inputs.channels == 'true' || inputs.refresh != ''
+        # always(): a send step that fails or is cut off must still commit what it did, or the next run does it again
+        if: always() && ((steps.due.outputs.due == 'true' && inputs.preview != 'true') || inputs.channels == 'true' || inputs.refresh != '')
         run: bash scripts/save_state.sh "yallah posts $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" yallah/state state/buffer-schema.json
