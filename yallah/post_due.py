@@ -110,6 +110,10 @@ def items(all_of_them=False):
                 done = st["targets"].get(tgt, {})
                 if done.get("id") or done.get("tries", 0) >= 3:
                     continue
+                if done.get("error") and done.get("at"):       # a failed try waits 20 min, 40 min before the next one
+                    last = dt.datetime.fromisoformat(done["at"])
+                    if NOW < last + dt.timedelta(minutes=20 * done.get("tries", 1)):
+                        continue
                 if all_of_them or NOW >= at - lead:
                     yield ep, lang, platform, tgt, at, st
 
@@ -224,6 +228,7 @@ def send():
                 log(f"{slug} {tgt}: not posted, fix yallah/queue/{slug}.json: " + "; ".join(bad))
             elif ig_post(lang, ep, d, text, at, st, tgt):
                 touched[slug] = st
+                save_state(slug, st)        # at once: a run cut off later must not publish this reel again
             continue
         if lang not in accounts:
             key = os.environ.get(ac["secret"], "").strip()
@@ -268,6 +273,7 @@ def send():
             st["targets"][tgt] = {"error": str(e)[:600], "tries": done.get("tries", 0) + 1, "at": NOW.isoformat(timespec="seconds")}
             log(f"{slug} {tgt}: FAILED: {str(e)[:300]}")
         touched[slug] = st
+        save_state(slug, st)
     for slug, st in touched.items():
         save_state(slug, st)
     for lang, acc in accounts.items():
