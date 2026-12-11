@@ -1,0 +1,52 @@
+{
+ "sm21-en-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm21-en-full.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "full",
+  "title": "Survival Mode: You vs the Current ⚡ Power Line, UPS, Tube + Battery",
+  "desc": "No power. No spark. No help. Four fights with electricity, and you beat them with a gap, a battery, a white powder and six cells.\n\n0:00 No power. No spark. No help.\n0:11 Level 1: a bird on a power line\n1:20 Level 2: a UPS beats the blackout\n2:24 Level 3: a fluorescent tube's white light\n3:30 Final level: a car battery's big push\n4:39 Results\n\nEvery level is a real build. A bird on a wire with thousands of volts is fine because current only flows across a voltage difference, and utilities space the wires at least sixty inches apart for an eagle. A UPS runs the computer from a battery, so it never feels the gap when the power dies; the battery lasts minutes, up to about fifteen.\nA fluorescent tube makes invisible light from a little mercury gas, and a white powder inside the glass turns it into white light. A car battery is six lead-acid cells in a row that add up to twelve point six volts, and a start takes under three percent of the charge.\n\nNew episode every day. Subscribe, or the boss wins.\n#engineering #survival #howitworks",
+  "date": "Dec 12, 2026",
+  "time": "10:00 AM",
+  "utc": "2026-12-12T18:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm21-en-thumb.jpg"
+ },
+ "sm21-en-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm21-en.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "short",
+  "title": "Why a Bird on a Power Line Is Fine ⚡ Survival Mode: You vs the Current",
+  "desc": "Level 1 of 4: The wire. A bird sits on a wire with thousands of volts, so why is it fine? Current only flows across a voltage difference, and both of its feet share one wire.\nThe full episode with all four levels is on this channel: \"Survival Mode: You vs the Current\".\n#Shorts #engineering #survival",
+  "date": "Dec 12, 2026",
+  "time": "12:15 PM",
+  "utc": "2026-12-12T20:15Z"
+ },
+ "sm21-ar-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm21-ar-full.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "full",
+  "title": "طور البقاء: أنت ضد التيار ⚡ خط كهرباء ويو بي إس ولمبة وبطارية",
+  "desc": "بدون كهرباء. بدون شرارة. بدون مساعدة. أربع معارك مع الكهرباء، وأنت تهزمها بمسافة وبطارية ومسحوق أبيض وست خلايا.\n\n0:00 بدون كهرباء وبدون شرارة وبدون مساعدة\n0:13 المرحلة الأولى: طير على خط الكهرباء\n1:20 المرحلة الثانية: يو بي إس ضد الانقطاع\n2:26 المرحلة الثالثة: ضوء لمبة الفلورسنت\n3:38 المرحلة الأخيرة: دفعة بطارية السيارة\n4:48 النتيجة\n\nكل مرحلة بناء حقيقي. الطير على سلك فيه آلاف الفولت ما يتأذى، لأن التيار يحتاج فرق في الفولت، والأسلاك بينها ستين إنش بالعرض على الأقل عشان النسر. واليو بي إس يشغّل الكمبيوتر من البطارية، فما يحس بفجوة لما تنقطع الكهرباء، والبطارية تكفي دقايق، لحد خمس عشرة.\nولمبة الفلورسنت تسوّي ضوء خفي من شوية زئبق، ومسحوق أبيض داخل الزجاج يحوّله لضوء أبيض. وبطارية السيارة ست خلايا رصاص وحمض في صف، تصير اثنا عشر فولت وستة من عشرة، والتشغيل ياخذ أقل من ثلاثة بالمية من الشحنة.\n\nحلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.\n#هندسة #طور_البقاء #كيف_تنبني",
+  "date": "Dec 12, 2026",
+  "time": "9:00 AM",
+  "utc": "2026-12-12T17:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm21-ar-thumb.jpg"
+ },
+ "sm21-ar-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm21-ar.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "short",
+  "title": "ليش الطير على سلك الكهرباء ما يتأذى ⚡ طور البقاء: أنت ضد التيار",
+  "desc": "المرحلة الأولى من أربع: السلك. طير يقعد على سلك فيه آلاف الفولت، طيب ليش ما يتأذى؟ التيار ما يمشي إلا بفرق في الفولت، ورجلين الطير على سلك واحد.\nالحلقة الكاملة بالمراحل الأربع على القناة: \"طور البقاء: أنت ضد التيار\".\n#Shorts #هندسة #طور_البقاء",
+  "date": "Dec 12, 2026",
+  "time": "10:30 AM",
+  "utc": "2026-12-12T18:30Z"
+ }
+}
