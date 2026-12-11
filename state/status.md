@@ -1,4 +1,4 @@
-# Post status 2026-12-11T01:29:57+00:00
+# Post status 2026-12-11T02:42:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -183,7 +183,7 @@
 | ep131-velcro | en.instagram | not created |  |  |
 | ep131-velcro | en.tiktok | sent |  | 2026-12-10T10:00:56.259Z https://tiktok.com/@congratsengineer/video/7717612987078561037 |
 | ep132-manhole | ar.instagram | not created |  |  |
-| ep132-manhole | ar.tiktok | scheduled |  | 2026-12-11T02:00:00.000Z |
+| ep132-manhole | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-11T02:00:00.000Z |
 | ep132-manhole | en.instagram | not created |  |  |
 | ep132-manhole | en.tiktok | sent |  | 2026-12-10T12:03:28.621Z https://tiktok.com/@congratsengineer/video/7717644434275388702 |
 | ep133-parachute | ar.instagram | not created |  |  |
@@ -226,7 +226,7 @@
 | ep143-babyscan | en.tiktok | sent |  | 2026-12-10T22:02:43.154Z https://tiktok.com/@congratsengineer/video/7717798891193683213 |
 | ep144-coalarm | ar.tiktok | scheduled |  | 2026-12-12T00:30:00.000Z |
 | ep144-coalarm | en.tiktok | sent |  | 2026-12-11T00:02:53.818Z https://tiktok.com/@congratsengineer/video/7717829758746168589 |
-| ep145-hearingaid | en.tiktok | scheduled |  | 2026-12-11T02:00:00.000Z |
+| ep145-hearingaid | en.tiktok | sent |  | 2026-12-11T02:02:57.396Z https://tiktok.com/@congratsengineer/video/7717860638982196494 |
 | ep146-highlighter | en.tiktok | scheduled |  | 2026-12-11T04:00:00.000Z |
 | ep147-bathscale | en.tiktok | scheduled |  | 2026-12-11T06:00:00.000Z |
 | ep148-tapexray | en.tiktok | scheduled |  | 2026-12-11T08:00:00.000Z |
