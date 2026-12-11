@@ -1,5 +1,5 @@
 This car brakes by itself while nobody touches the pedal.
-The driver set a speed, but the car ahead is slower. So how does a car keep its distance by itself?
+The car ahead is slower. So how does a car keep its distance by itself?
 So the driver picks a speed and a gap: close, medium or far.
 But the car cannot see the car ahead.
 So a radar in the front sends a radio wave and times the echo. That gives the gap and how fast it closes.
