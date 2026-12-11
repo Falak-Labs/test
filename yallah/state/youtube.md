@@ -140,3 +140,11 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Studio's "today" was Dec 9, so the upload dialog's default date is already Dec 10: only the time needs typing (new window frame 1516x784: time field (624,442), heading click (470,172)); longs: fix time on the edit page (time field (1040,575), Done (1279,705), Save (1038,81)).
 - The run was held up ~24 h by a full disk (needed to delete old local folders /home/claude/test, tts, work with the owner's OK); the old worktree /home/claude/yw was re-cloned fresh (sparse: yallah, darija, .github).
 - Instagram now posts through Meta's API (owner's rule Dec 9): yallah/post_due.py ig_post(), secret IG_SYSTEM_TOKEN only in the Actions workflow, ig_user_id in yallah/config.json (ma 17841429946052297, pa 17841468522473274). Posts already handed to Buffer for Dec 9/10 (ep55–60) stay there; the API route starts with ep61. TikTok stays on Buffer.
+
+## Day 21 (Dec 11) — scheduled, lessons 61–63 (Sugar / Whistle / Knife)
+- ma: 61 DjniPQk0kgs (5:00), 62 u6pXpgkGjWM (10:30), 63 laHvK1BDxSk (13:30), long -8zZVXwVhdE (9:00)
+- pa: 61 Tq2blRxcsHU (3:30), 62 WUXIWeQTY-s (8:00), 63 EU1ltR7HFOI (11:00), long ngRcCFEWIL8 (7:00)
+- Dec 9 and Dec 10 videos verified Public on both channels. All 8 Dec 11 videos verified Scheduled.
+- Notes: Studio's today was Dec 10, so the dialog's default date was already Dec 11 (only the time typed, frame 1516x784: time field (624,442), heading (470,172)); the long also defaults to Dec 11 and 9:00/7:00 could be typed in the upload dialog, no edit-page fix needed. Details JS must fetch the sheet itself (window state may be lost).
+- hear.py's English model (deleted /home/claude/tts) now uses the turbo model in /home/claude/models. Running 6 check_final2 jobs at once got killed for memory: run them one at a time.
+- Queue ep61–63: ma TikTok caption no longer has "@" (hub finding: ma TikToks flagged potential spam); post_due.py keeps 800 chars of Buffer error text. Instagram of ep61–63 should go via Meta API (first live test Dec 11 13:00 UTC).
