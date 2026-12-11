@@ -1,4 +1,4 @@
-# Post status 2026-12-11T05:59:55+00:00
+# Post status 2026-12-11T06:06:33+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -233,7 +233,7 @@
 | ep145-hearingaid | ar.tiktok | scheduled |  | 2026-12-12T03:30:00.000Z |
 | ep145-hearingaid | en.tiktok | sent |  | 2026-12-11T02:02:57.396Z https://tiktok.com/@congratsengineer/video/7717860638982196494 |
 | ep146-highlighter | en.tiktok | scheduled | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-11T07:00:00.000Z |
-| ep147-bathscale | en.tiktok | scheduled |  | 2026-12-11T06:00:00.000Z |
+| ep147-bathscale | en.tiktok | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-11T06:00:00.000Z |
 | ep148-tapexray | en.tiktok | scheduled |  | 2026-12-11T08:00:00.000Z |
 | ep149-dashcam | en.tiktok | scheduled |  | 2026-12-11T10:00:00.000Z |
 | ep15-station | ar.instagram | sent |  | 2026-11-10T17:23:04.842Z https://www.instagram.com/reel/Dfkbb_4hmaw/ |
@@ -248,6 +248,7 @@
 | ep153-polarized | en.tiktok | scheduled |  | 2026-12-11T18:00:00.000Z |
 | ep154-freezerburn | en.tiktok | scheduled |  | 2026-12-11T20:00:00.000Z |
 | ep155-plasmaball | en.tiktok | scheduled |  | 2026-12-11T22:00:00.000Z |
+| ep156-soapbubble | en.tiktok | scheduled |  | 2026-12-12T00:00:00.000Z |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
 | ep16-bridge | ar.tiktok | sent |  | 2026-11-12T03:46:45.494Z https://www.tiktok.com/@kef.tenbeni/video/7707125917608430861?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | ar.youtube | sent |  | 2026-11-11T17:40:12.897Z https://www.youtube.com/shorts/Py2IZU8-_9w |
