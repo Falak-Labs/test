@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-10T22:35:55+00:00
+# Yallah Say Buffer channels, checked 2026-12-11T07:48:38+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -18,6 +18,7 @@
 - aishaqandisha-p3-en en.tiktok: sent, sent 2026-12-08T00:05:53.525Z, https://www.tiktok.com/@thedarktoldme/video/7716717450833841421
 - almadam-p1-en en.tiktok: scheduled, due 2026-12-12T17:02:01.000Z
 - almadam-p2-en en.tiktok: scheduled, due 2026-12-12T21:01:47.000Z
+- almadam-p3-en en.tiktok: scheduled, due 2026-12-13T00:01:25.000Z
 - bahla-p1-en en.instagram: sent, sent 2026-11-29T17:10:04.355Z, https://www.instagram.com/reel/DgVVQ_BpkCI/
 - bahla-p1-en en.tiktok: sent, sent 2026-11-29T17:08:11.194Z, https://www.tiktok.com/@thedarktoldme/video/7713641051931675917
 - bahla-p2-en en.instagram: sent, sent 2026-11-29T21:04:28.129Z, https://www.instagram.com/reel/DgVwGEKt459/
@@ -115,8 +116,8 @@
 - habsqara-p1-en en.tiktok: sent, sent 2026-12-10T17:13:24.072Z, https://tiktok.com/@thedarktoldme/video/7717724446223666445
 - habsqara-p2-en en.instagram: sent, sent 2026-12-10T21:06:40.009Z, https://www.instagram.com/reel/DgyFDlQxgd9/
 - habsqara-p2-en en.tiktok: sent, sent 2026-12-10T21:05:30.063Z, https://tiktok.com/@thedarktoldme/video/7717784264498072846
-- habsqara-p3-en en.instagram: scheduled, due 2026-12-11T00:00:42.000Z
-- habsqara-p3-en en.tiktok: scheduled, due 2026-12-11T00:00:59.000Z
+- habsqara-p3-en en.instagram: sent, sent 2026-12-11T00:07:05.266Z, https://www.instagram.com/reel/DgyZiiDREZL/
+- habsqara-p3-en en.tiktok: sent, sent 2026-12-11T00:05:06.626Z, https://tiktok.com/@thedarktoldme/video/7717830526853254430
 - hoia-p1-en en.instagram: sent, sent 2026-12-03T17:15:52.664Z, https://www.instagram.com/reel/Dgfo9RLBj1m/
 - hoia-p1-en en.tiktok: sent, sent 2026-12-03T17:11:01.572Z, https://www.tiktok.com/@thedarktoldme/video/7715126233750719758
 - hoia-p2-en en.instagram: sent, sent 2026-12-03T21:06:51.527Z, https://www.instagram.com/reel/DggDhwLh0XG/
