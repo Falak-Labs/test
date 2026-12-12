@@ -1,4 +1,4 @@
-# Last posting run 2026-12-12T13:31:08+00:00
+# Last posting run 2026-12-12T15:50:37+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -279,10 +279,9 @@
 - sm16 ar.tiktok: on hold in posts/sm16.yml
 - ep158-differential en.youtube: on hold in posts/ep158-differential.yml
 - ep158-differential ar.youtube: on hold in posts/ep158-differential.yml
-- ep158-differential ar.tiktok: scheduled (Sun 13 Dec 18:30 UTC) id 6b1d4c9f669944ad5fd71119
 - ep159-aerogel en.youtube: on hold in posts/ep159-aerogel.yml
 - ep159-aerogel ar.youtube: on hold in posts/ep159-aerogel.yml
-- ep159-aerogel ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep159-aerogel ar.tiktok: scheduled (Sun 13 Dec 21:30 UTC) id 6b1d6d50e4127730e16d4059
 - ep160-rustspray en.youtube: on hold in posts/ep160-rustspray.yml
 - ep160-rustspray ar.youtube: on hold in posts/ep160-rustspray.yml
 - ep160-rustspray ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -328,11 +327,10 @@
 - ep171-tuningfork ar.youtube: on hold in posts/ep171-tuningfork.yml
 - ep171-tuningfork ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep172-swampcooler en.youtube: on hold in posts/ep172-swampcooler.yml
-- ep172-swampcooler en.tiktok: scheduled (Sun 13 Dec 08:00 UTC) id 6b1d4ca1e4127730e16345f6
 - ep172-swampcooler ar.youtube: on hold in posts/ep172-swampcooler.yml
 - ep172-swampcooler ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep173-carbattery en.youtube: on hold in posts/ep173-carbattery.yml
-- ep173-carbattery en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep173-carbattery en.tiktok: scheduled (Sun 13 Dec 10:00 UTC) id 6b1d6d516424bceeb2260b4b
 - ep173-carbattery ar.youtube: on hold in posts/ep173-carbattery.yml
 - ep173-carbattery ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep174-doorcloser en.youtube: on hold in posts/ep174-doorcloser.yml
@@ -423,5 +421,5 @@
 - ep192-popbag ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep190-pivot-q ar.youtube: on hold in posts/ep190-pivot-q.yml
 - ep190-pivot-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=576; t=69984, "30d"; r=2667; t=2394108; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=580; t=69985, "30d"; r=2695; t=2401609; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=566; t=61615, "30d"; r=2657; t=2385739; ratelimit-policy="15m"; q=1
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=571; t=61617, "30d"; r=2686; t=2393240; ratelimit-policy="15m"; q=1
