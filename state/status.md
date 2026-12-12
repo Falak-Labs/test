@@ -1,4 +1,4 @@
-# Post status 2026-12-12T19:58:59+00:00
+# Post status 2026-12-12T21:24:22+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -308,7 +308,7 @@
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
 | ep165-faradaycage | en.tiktok | sent |  | 2026-12-12T18:04:15.379Z https://tiktok.com/@congratsengineer/video/7718479268820307213 |
-| ep166-greenwave | en.tiktok | scheduled |  | 2026-12-12T20:00:00.000Z |
+| ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
 | ep167-sonar | en.tiktok | scheduled |  | 2026-12-12T22:00:00.000Z |
 | ep168-stiletto | en.tiktok | scheduled |  | 2026-12-13T00:00:00.000Z |
 | ep169-rangehood | en.tiktok | scheduled |  | 2026-12-13T02:00:00.000Z |
@@ -324,6 +324,7 @@
 | ep173-carbattery | en.tiktok | scheduled |  | 2026-12-13T10:00:00.000Z |
 | ep174-doorcloser | en.tiktok | scheduled |  | 2026-12-13T12:00:00.000Z |
 | ep175-fluorescent | en.tiktok | scheduled |  | 2026-12-13T14:00:00.000Z |
+| ep176-container | en.tiktok | scheduled |  | 2026-12-13T16:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |
@@ -338,6 +339,8 @@
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
 | ep190-pivot | en.youtube | scheduled |  | 2026-12-13T18:00:00.000Z |
 | ep192-popbag | en.youtube | scheduled |  | 2026-12-14T00:00:00.000Z |
+| ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
+| ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
 | ep20-racecar | ar.tiktok | sent |  | 2026-11-12T02:17:38.813Z https://www.tiktok.com/@kef.tenbeni/video/7707103272519126285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | ar.youtube | sent |  | 2026-11-11T18:20:07.049Z https://www.youtube.com/shorts/cnyaBcVMP18 |
