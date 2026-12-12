@@ -1,4 +1,4 @@
-# Post status 2026-12-12T21:24:22+00:00
+# Post status 2026-12-12T22:14:40+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -267,11 +267,11 @@
 | ep15-station | en.tiktok | sent |  | 2026-11-10T17:20:48.361Z https://www.tiktok.com/@congratsengineer/video/7706593643599105294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | en.youtube | sent |  | 2026-11-11T17:31:23.622Z https://www.youtube.com/shorts/luE_0LBf-D8 |
 | ep150-shampoo | ar.instagram | not created |  |  |
-| ep150-shampoo | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-12T18:30:00.000Z |
+| ep150-shampoo | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T09:30:00.000Z |
 | ep150-shampoo | en.instagram | not created |  |  |
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://www.tiktok.com/@congratsengineer/video/7718015468786765069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep151-bikechain | ar.instagram | not created |  |  |
-| ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
+| ep151-bikechain | ar.tiktok | sent |  | 2026-12-12T21:32:12.106Z https://tiktok.com/@kef.tenbeni/video/7718533023859248415 |
 | ep151-bikechain | en.instagram | not created |  |  |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://www.tiktok.com/@congratsengineer/video/7718046638668827918?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep152-nightmirror | ar.instagram | not created |  |  |
@@ -286,7 +286,9 @@
 | ep154-freezerburn | ar.tiktok | scheduled |  | 2026-12-13T06:30:00.000Z |
 | ep154-freezerburn | en.instagram | not created |  |  |
 | ep154-freezerburn | en.tiktok | sent |  | 2026-12-11T20:03:15.086Z https://www.tiktok.com/@congratsengineer/video/7718139196052966670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep155-plasmaball | ar.instagram | not created |  |  |
 | ep155-plasmaball | ar.tiktok | scheduled |  | 2026-12-13T09:30:00.000Z |
+| ep155-plasmaball | en.instagram | not created |  |  |
 | ep155-plasmaball | en.tiktok | sent |  | 2026-12-11T22:02:16.339Z https://www.tiktok.com/@congratsengineer/video/7718169918234971406?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep156-soapbubble | ar.tiktok | scheduled |  | 2026-12-13T12:30:00.000Z |
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://www.tiktok.com/@congratsengineer/video/7718200935348014350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -309,7 +311,7 @@
 | ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
 | ep165-faradaycage | en.tiktok | sent |  | 2026-12-12T18:04:15.379Z https://tiktok.com/@congratsengineer/video/7718479268820307213 |
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
-| ep167-sonar | en.tiktok | scheduled |  | 2026-12-12T22:00:00.000Z |
+| ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
 | ep168-stiletto | en.tiktok | scheduled |  | 2026-12-13T00:00:00.000Z |
 | ep169-rangehood | en.tiktok | scheduled |  | 2026-12-13T02:00:00.000Z |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
@@ -325,6 +327,7 @@
 | ep174-doorcloser | en.tiktok | scheduled |  | 2026-12-13T12:00:00.000Z |
 | ep175-fluorescent | en.tiktok | scheduled |  | 2026-12-13T14:00:00.000Z |
 | ep176-container | en.tiktok | scheduled |  | 2026-12-13T16:00:00.000Z |
+| ep177-powerline | en.tiktok | scheduled |  | 2026-12-13T18:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |
