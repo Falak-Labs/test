@@ -1,0 +1,12 @@
+# Yallah Say, episode 64 (ma): five phrases, quiz, hard word (Lamb) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Lamb: الB ما كتتسمعش! علاش؟ بقا حتى للآخر!
+T | p01t | هو صغير.
+T | p02t | كيعجبني.
+T | p03t | شوف فيه!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Lamb.
+T | w6 | Good job! Lamb!
+T | v2 | كناكلو الحولي ف العيد.
+T | Tsl | La... m.

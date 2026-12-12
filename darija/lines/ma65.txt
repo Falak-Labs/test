@@ -1,0 +1,13 @@
+# Yallah Say, episode 65 (ma): five phrases, quiz, hard word (Friend) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Friend: واش كتقولها 'فرايند'؟ لا! بقا حتى للآخر!
+T | p01t | هو صاحبي.
+T | p02t | هي ظريفة.
+T | p03t | يالله نلعبو!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Friend.
+T | w6 | Good job! Friend!
+L | v1 | My friend lives in Fes.
+T | v2 | صاحبي ساكن ف فاس.
+T | Tsl | Fre... nd.

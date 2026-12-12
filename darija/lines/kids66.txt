@@ -1,0 +1,12 @@
+# Yallah Say, episode 66: the pupils' English lines that both dialects share (hard word: Bread).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | It is hot.
+L | p02k | I am hungry.
+A | p03k | Give me some.
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Bread!
+L | v1 | My mother makes bread every day.
+L | Lw | Bread!
+A | Asl | Bre... d.
+L | Lsl | Bre... d.

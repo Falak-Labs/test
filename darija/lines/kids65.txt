@@ -1,0 +1,11 @@
+# Yallah Say, episode 65: the pupils' English lines that both dialects share (hard word: Friend).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | He is my friend.
+L | p02k | She is kind.
+A | p03k | Let us play!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Friend!
+L | Lw | Friend!
+A | Asl | Fre... nd.
+L | Lsl | Fre... nd.
