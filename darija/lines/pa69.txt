@@ -1,0 +1,9 @@
+# Yallah Say, episode 69 (pa): five phrases, quiz, hard word (Can I have a coffee, please?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | بدك قهوة بلندن؟ كيف بتقولها؟
+T | p01t | قول معي شوي شوي:
+T | p02t | هسا بسرعة!
+T | p03t | كمان مرة!
+T | p04t | مع شبابك، قول بس:
+T | p05t | الجرسون رح يرد:
+T | o1 | عجبتك؟ جربها بالقهوة الجاي، وتابعنا عشان تتعلم جملة جديدة كل يوم!

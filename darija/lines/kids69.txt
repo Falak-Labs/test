@@ -1,0 +1,7 @@
+# Yallah Say, episode 69: the pupils' English lines that both dialects share (hard word: Can I have a coffee, please?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Can I... have... a coffee... please?
+L | p02k | Can I have a coffee, please?
+A | p03k | Can I have a coffee, please?
+L | p04k | Coffee, please!
+A | p05k | Sure! Here you go.
