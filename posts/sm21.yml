@@ -9,7 +9,7 @@ video:
 # (Instagram goes straight to Meta, not through Buffer: scripts/ig.py reads only posts/ep*.yml and scripts/post.py skips
 # Instagram, so a released show post reaches TikTok only unless media/sm21-en.mp4 and media/sm21-ar.mp4 are posted to
 # Instagram another way or ig.py learns about sm*.yml; see NIGHT_NOTES, Dec 10 show run.)
-hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube]    # the TikTok and Instagram posts were released after the YouTube uploads
 en:
   at: "2026-12-12T20:15:00Z"      # 12:15 PT Sat Dec 12; the full video goes public on YouTube at 10:00 PT
   title: "Why a Bird on a Power Line Is Fine ⚡ Survival Mode: You vs the Current"
