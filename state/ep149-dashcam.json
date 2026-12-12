@@ -15,10 +15,11 @@
    "id": "6b1bf8aefa274dba805723b0",
    "channel": "6af2ce9262b70b94b0dedc45",
    "service": "tiktok",
-   "status": "error",
-   "dueAt": "2026-12-12T15:30:00.000Z",
+   "status": "scheduled",
+   "dueAt": "2026-12-18T06:30:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-11T13:20:43+00:00"
+   "created": "2026-12-11T13:20:43+00:00",
+   "moved": "2026-12-12T19:37:29+00:00"
   },
   "en.instagram": {
    "via": "ig-direct",
