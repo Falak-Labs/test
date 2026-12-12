@@ -1,4 +1,4 @@
-# Post status 2026-12-12T18:03:41+00:00
+# Post status 2026-12-12T19:30:36+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -267,7 +267,7 @@
 | ep15-station | en.tiktok | sent |  | 2026-11-10T17:20:48.361Z https://www.tiktok.com/@congratsengineer/video/7706593643599105294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | en.youtube | sent |  | 2026-11-11T17:31:23.622Z https://www.youtube.com/shorts/luE_0LBf-D8 |
 | ep150-shampoo | ar.instagram | not created |  |  |
-| ep150-shampoo | ar.tiktok | scheduled |  | 2026-12-12T18:30:00.000Z |
+| ep150-shampoo | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-12T18:30:00.000Z |
 | ep150-shampoo | en.instagram | not created |  |  |
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://www.tiktok.com/@congratsengineer/video/7718015468786765069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep151-bikechain | ar.instagram | not created |  |  |
@@ -307,7 +307,7 @@
 | ep162-spamfilter | en.tiktok | sent |  | 2026-12-12T12:03:46.515Z https://www.tiktok.com/@congratsengineer/video/7718386315770842382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
-| ep165-faradaycage | en.tiktok | sending |  | 2026-12-12T18:00:00.000Z |
+| ep165-faradaycage | en.tiktok | sent |  | 2026-12-12T18:04:15.379Z https://tiktok.com/@congratsengineer/video/7718479268820307213 |
 | ep166-greenwave | en.tiktok | scheduled |  | 2026-12-12T20:00:00.000Z |
 | ep167-sonar | en.tiktok | scheduled |  | 2026-12-12T22:00:00.000Z |
 | ep168-stiletto | en.tiktok | scheduled |  | 2026-12-13T00:00:00.000Z |
