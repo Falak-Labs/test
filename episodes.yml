@@ -195,3 +195,6 @@ episodes:
   - {slug: ep190-pivot, kit: pivot, look: 2}
   - {slug: ep191-mixertruck, kit: mixertruck, look: 2}
   - {slug: ep192-popbag, kit: popbag, look: 2}
+  - {slug: ep193-battgauge, kit: battgauge, look: 2}
+  - {slug: ep194-shelflabel, kit: shelflabel, look: 2}
+  - {slug: ep195-mirage, kit: mirage, look: 2}
