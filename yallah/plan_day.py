@@ -104,8 +104,18 @@ for lang, ac in CFG["accounts"].items():
                 # keep Buffer's daily allowance for the first and the last Short, as far apart as the day allows
                 keep = sorted({0, len(todo) - 1})[:limits[p]] if limits[p] >= 2 else [len(todo) - 1][:limits[p]]
                 r = "buffer" if k in keep else next((x for x in order if x != "buffer"), "studio")
+            if p == "youtube" and k >= ac.get("youtube_per_day", len(todo)):
+                continue        # test 4 (Dec 13): only the first lesson of the day goes to YouTube
             (buf if r in ("buffer", "meta-api") else stu).append(p)       # meta-api: post_due.py publishes it at its time
         stamp(slug, ep, lang, slots[k], buf, stu)
+        own = ac.get("platform_slots", {})        # test 6 (Dec 13): a platform may post at its own time, e.g. Morocco TikTok late in the evening
+        for p, times in own.items():
+            if k < len(times) and times[k] != slots[k] and p in ep[lang].get("platforms", []):
+                h, m = (int(x) for x in times[k].split(":"))
+                ep[lang]["at_" + p] = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=zoneinfo.ZoneInfo(ac["zone"])).isoformat(timespec="seconds")
+                print(f"{'':8s} {lang}: {p} at {times[k]} {ac['zone'].split('/')[1]} instead")
+            else:
+                ep[lang].pop("at_" + p, None)
     if long_slug:
         ep = changed.get(long_slug) or load(long_slug)
         if ep and ep.get(lang):

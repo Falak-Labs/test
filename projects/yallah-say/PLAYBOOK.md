@@ -36,10 +36,10 @@ YouTube slot: `hub/youtube-timetable.yml`.
 ## Style tests
 | Started | Change | Videos | Result after 7 days | Kept? |
 |---|---|---|---|---|
-| Dec 13 | Test 5, situation phrase: in both dialects one of the 3 daily lessons is one English phrase for one real situation (the bill, directions, "I didn't understand"), 25-35 s, said slowly then twice at speed, one polite and one casual variant, the reply you hear back; title = the situation as a question in the dialect, no lesson number. Judge: 2x the Instagram + TikTok views of the other lessons of the same days | 1 a day per dialect, Dec 13-19 | | |
-| Dec 13 | Test 4, YouTube one Short a day per dialect, same slot (the first slot: ma 5:00, pa 3:30 PT). The other lessons still go to Instagram and TikTok. Judge: 700 views on 2 of 7 days | 1 a day per dialect, Dec 13-19 | | |
-| Dec 13 | Test 6, Morocco TikTok's 13:00 UTC post moves to late evening. Judge: zero "potential spam" refusals in 7 days. The 14 refused old lessons are not resent | Morocco TikTok, Dec 13-19 | | |
-| Dec 13 | Test 7, Instagram Trial Reels with two openings, only if the Meta API allows it (check first) | Dec 13-19 | | |
+| Dec 13 | Test 5, situation phrase (lesson `"kind": "situation"`, example lessons/69.json; gen2.build_situation): in both dialects one of the 3 daily lessons is one English phrase for one real situation (the bill, directions, "I didn't understand"), 25-35 s, said slowly then twice at speed, one polite and one casual variant, the reply you hear back; title = the situation as a question in the dialect, no lesson number. Judge: 2x the Instagram + TikTok views of the other lessons of the same days | 1 a day per dialect, Dec 13-19 | | |
+| Dec 13 | Test 4 (config `youtube_per_day: 1`), YouTube one Short a day per dialect, same slot (the first slot: ma 5:00, pa 3:30 PT). The other lessons still go to Instagram and TikTok. Judge: 700 views on 2 of 7 days | 1 a day per dialect, Dec 13-19 | | |
+| Dec 13 | Test 6 (config ma `platform_slots.tiktok`, 22:15 Casablanca; queue key `at_tiktok`), Morocco TikTok's 13:00 UTC post moves to late evening. Judge: zero "potential spam" refusals in 7 days. The 14 refused old lessons are not resent | Morocco TikTok, Dec 13-19 | | |
+| Dec 13 | Test 7, Instagram Trial Reels with two openings, only if the Meta API allows it (checked Dec 12: it does, `trial_params` on the reel container since Dec 2025; queue key `"ig_trial": "MANUAL"` or `"SS_PERFORMANCE"` on a dialect posted through meta-api, so Palestine only while Morocco Instagram goes through Buffer) | Dec 13-19 | | |
 
 Rules for every test: winners switch on by themselves on Dec 20 with one message to Ahmad; a test stops by itself if
 views halve three days in a row.

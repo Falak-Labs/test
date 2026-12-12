@@ -114,8 +114,9 @@ def items(all_of_them=False):
                     last = dt.datetime.fromisoformat(done["at"])
                     if NOW < last + dt.timedelta(minutes=20 * done.get("tries", 1) - 5):     # 15, 35 min: off the clock's 10-min slots
                         continue
-                if all_of_them or NOW >= at - lead:
-                    yield ep, lang, platform, tgt, at, st
+                when = dt.datetime.fromisoformat(d["at_" + platform]) if d.get("at_" + platform) else at     # a platform may keep its own time (test 6, Dec 13)
+                if all_of_them or NOW >= when - lead:
+                    yield ep, lang, platform, tgt, when, st
 
 
 def check():
@@ -183,6 +184,9 @@ def ig_post(lang, ep, d, text, at, st, tgt):
         if not cid:
             body = {"media_type": "REELS", "video_url": video_url(d["video"]), "caption": text,
                     "thumb_offset": str(int(ep.get("cover_ms", 0))), "share_to_feed": "true"}
+            if d.get("ig_trial"):       # a Trial Reel: shown to non-followers first (Meta's trial_params, test 7)
+                body["trial_params"] = json.dumps({"graduation_strategy": d["ig_trial"]})
+                body.pop("share_to_feed")
             cid = call("POST", f"/{uid}/media", data=body)["id"]
             st["targets"][tgt] = {"container": cid, "service": "instagram", "via": "meta-api", "planned": at.isoformat(),
                                   "created": NOW.isoformat(timespec="seconds"), "tries": done.get("tries", 0)}

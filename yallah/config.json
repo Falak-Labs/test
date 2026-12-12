@@ -63,7 +63,16 @@
     "youtube": 0
    },
    "ig_user_id": "17841429946052297",
-   "instagram_note": "Dec 11 2026: Meta API refuses reels on yallahsayma (Fatal, code -1, subcode 2207085, 3 tries) while pa works; Buffer posts ma reels until that is solved."
+   "instagram_note": "Dec 11 2026: Meta API refuses reels on yallahsayma (Fatal, code -1, subcode 2207085, 3 tries) while pa works; Buffer posts ma reels until that is solved.",
+   "youtube_per_day": 1,
+   "platform_slots": {
+    "tiktok": [
+     "22:15",
+     "18:30",
+     "21:30"
+    ]
+   },
+   "platform_slots_note": "Test 6 (Dec 13-19): Morocco TikTok's 13:00 post moves to 22:15 (TikTok refused most 13:00 posts as potential spam)."
   },
   "pa": {
    "secret": "BUFFER_KEY_PA",
@@ -111,7 +120,8 @@
     "youtube": 0
    },
    "youtube_handle": "YallahSay-Pa",
-   "ig_user_id": "17841468522473274"
+   "ig_user_id": "17841468522473274",
+   "youtube_per_day": 1
   }
  },
  "youtube": {
