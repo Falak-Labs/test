@@ -15,14 +15,12 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 118,
+ "requested_characters": 123,
  "recorded_this_run": [
   "h1",
   "p01t",
   "p02t",
   "p03t",
-  "p04t",
-  "p05t",
   "tw",
   "w6",
   "v2",
@@ -34,37 +32,37 @@
    "id": "h1",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Lamb: الB ما بتنسمع! ليش؟ ضلك للآخر!",
-   "characters": 36,
+   "text": "Handsome: الD ما بتنسمع! ليش؟ ضلك للآخر!",
+   "characters": 40,
    "model": "eleven_v4",
-   "seconds": 4.56
+   "seconds": 4.64
   },
   {
    "id": "p01t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "هو زغير.",
-   "characters": 8,
+   "text": "شوف عليه!",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 1.12
+   "seconds": 1.04
   },
   {
    "id": "p02t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بعجبني.",
-   "characters": 7,
+   "text": "هو طويل.",
+   "characters": 8,
    "model": "eleven_v4",
-   "seconds": 0.96
+   "seconds": 1.12
   },
   {
    "id": "p03t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "شوف عليه!",
-   "characters": 9,
+   "text": "بعجبني ضحكتو.",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 1.12
+   "seconds": 1.36
   },
   {
    "id": "p04t",
@@ -88,26 +86,26 @@
    "id": "tw",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Lamb.",
-   "characters": 5,
+   "text": "Handsome.",
+   "characters": 9,
    "model": "eleven_v4",
-   "seconds": 0.88
+   "seconds": 1.04
   },
   {
    "id": "w6",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Good job! Lamb!",
-   "characters": 15,
+   "text": "Good job! Handsome!",
+   "characters": 19,
    "model": "eleven_v4",
-   "seconds": 2.08
+   "seconds": 2.32
   },
   {
    "id": "v2",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "بنوكل خاروف بالعيد.",
-   "characters": 19,
+   "text": "سيدي حلو كتير.",
+   "characters": 14,
    "model": "eleven_v4",
    "seconds": 1.92
   },
@@ -115,10 +113,10 @@
    "id": "Tsl",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "La... m.",
-   "characters": 8,
+   "text": "Han... sum.",
+   "characters": 11,
    "model": "eleven_v4",
-   "seconds": 1.68
+   "seconds": 1.84
   }
  ]
 }

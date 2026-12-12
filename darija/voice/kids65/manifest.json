@@ -15,15 +15,8 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 93,
+ "requested_characters": 20,
  "recorded_this_run": [
-  "p01k",
-  "p02k",
-  "p03k",
-  "p04k",
-  "p05k",
-  "w5",
-  "Lw",
   "Asl",
   "Lsl"
  ],
@@ -96,16 +89,16 @@
    "id": "Asl",
    "speaker": "A",
    "voice": "tJHJUEHzOkMoPmJJ5jo2",
-   "text": "Fre... nd.",
+   "text": "Fren... d.",
    "characters": 10,
    "model": "eleven_v4",
-   "seconds": 1.92
+   "seconds": 1.84
   },
   {
    "id": "Lsl",
    "speaker": "L",
    "voice": "Nggzl2QAXh3OijoXD116",
-   "text": "Fre... nd.",
+   "text": "Fren... d.",
    "characters": 10,
    "model": "eleven_v4",
    "seconds": 2.08

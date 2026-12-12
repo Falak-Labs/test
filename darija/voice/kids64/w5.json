@@ -1,1 +1,1 @@
-{"id": "w5", "speaker": "A", "text": "Lamb!", "voice": "tJHJUEHzOkMoPmJJ5jo2", "model": "eleven_v4", "settings": {}, "chars": ["L", "a", "m", "b", "!"], "starts": [0.0, 0.16, 0.32, 0.48, 0.64], "ends": [0.16, 0.32, 0.48, 0.64, 1.04]}
+{"id": "w5", "speaker": "A", "text": "Handsome!", "voice": "tJHJUEHzOkMoPmJJ5jo2", "model": "eleven_v4", "settings": {}, "chars": ["H", "a", "n", "d", "s", "o", "m", "e", "!"], "starts": [0.0, 0.3, 0.36, 0.42, 0.48, 0.56, 0.64, 0.72, 0.8], "ends": [0.3, 0.36, 0.42, 0.48, 0.56, 0.64, 0.72, 0.8, 1.04]}
