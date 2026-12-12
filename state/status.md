@@ -1,4 +1,4 @@
-# Post status 2026-12-12T11:13:57+00:00
+# Post status 2026-12-12T13:31:29+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -253,7 +253,7 @@
 | ep147-bathscale | en.instagram | not created |  |  |
 | ep147-bathscale | en.tiktok | sent |  | 2026-12-12T09:02:36.210Z https://tiktok.com/@congratsengineer/video/7718339890332716301 |
 | ep148-tapexray | ar.instagram | not created |  |  |
-| ep148-tapexray | ar.tiktok | scheduled |  | 2026-12-12T12:30:00.000Z |
+| ep148-tapexray | ar.tiktok | sent |  | 2026-12-12T12:31:58.647Z https://tiktok.com/@kef.tenbeni/video/7718393758777232654 |
 | ep148-tapexray | en.instagram | not created |  |  |
 | ep148-tapexray | en.tiktok | sent |  | 2026-12-11T08:02:15.930Z https://tiktok.com/@congratsengineer/video/7717953493255965966 |
 | ep149-dashcam | ar.instagram | not created |  |  |
@@ -274,7 +274,9 @@
 | ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
 | ep151-bikechain | en.instagram | not created |  |  |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://tiktok.com/@congratsengineer/video/7718046638668827918 |
+| ep152-nightmirror | ar.instagram | not created |  |  |
 | ep152-nightmirror | ar.tiktok | scheduled |  | 2026-12-13T00:30:00.000Z |
+| ep152-nightmirror | en.instagram | not created |  |  |
 | ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://tiktok.com/@congratsengineer/video/7718077656062856462 |
 | ep153-polarized | ar.tiktok | scheduled |  | 2026-12-13T03:30:00.000Z |
 | ep153-polarized | en.tiktok | sent |  | 2026-12-11T18:04:21.769Z https://tiktok.com/@congratsengineer/video/7718108563809324301 |
@@ -286,6 +288,7 @@
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://tiktok.com/@congratsengineer/video/7718200935348014350 |
 | ep157-studfinder | ar.tiktok | scheduled |  | 2026-12-13T15:30:00.000Z |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://tiktok.com/@congratsengineer/video/7718231558502550797 |
+| ep158-differential | ar.tiktok | scheduled |  | 2026-12-13T18:30:00.000Z |
 | ep158-differential | en.tiktok | sent |  | 2026-12-12T04:02:30.386Z https://tiktok.com/@congratsengineer/video/7718262534800755982 |
 | ep159-aerogel | en.tiktok | sent |  | 2026-12-12T06:01:28.677Z https://tiktok.com/@congratsengineer/video/7718293436180204813 |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
@@ -296,7 +299,7 @@
 | ep16-bridge | en.youtube | sent |  | 2026-11-11T17:40:11.085Z https://www.youtube.com/shorts/3A8ovnXV9gE |
 | ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://tiktok.com/@congratsengineer/video/7718324341192035615 |
 | ep161-cottoncandy | en.tiktok | sent |  | 2026-12-12T10:01:59.561Z https://tiktok.com/@congratsengineer/video/7718355039147920670 |
-| ep162-spamfilter | en.tiktok | scheduled |  | 2026-12-12T12:00:00.000Z |
+| ep162-spamfilter | en.tiktok | sent |  | 2026-12-12T12:03:46.515Z https://tiktok.com/@congratsengineer/video/7718386315770842382 |
 | ep163-webcam | en.tiktok | scheduled |  | 2026-12-12T14:00:00.000Z |
 | ep164-autofocus | en.tiktok | scheduled |  | 2026-12-12T16:00:00.000Z |
 | ep165-faradaycage | en.tiktok | scheduled |  | 2026-12-12T18:00:00.000Z |
@@ -312,6 +315,7 @@
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
 | ep170-ups | en.tiktok | scheduled |  | 2026-12-13T04:00:00.000Z |
 | ep171-tuningfork | en.tiktok | scheduled |  | 2026-12-13T06:00:00.000Z |
+| ep172-swampcooler | en.tiktok | scheduled |  | 2026-12-13T08:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |
