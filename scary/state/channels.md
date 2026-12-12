@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-12T02:46:28+00:00
+# Yallah Say Buffer channels, checked 2026-12-12T18:46:59+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -16,7 +16,7 @@
 - aishaqandisha-p2-en en.tiktok: sent, sent 2026-12-07T21:05:50.302Z, https://www.tiktok.com/@thedarktoldme/video/7716671017174813966
 - aishaqandisha-p3-en en.instagram: sent, sent 2026-12-08T00:06:58.658Z, https://www.instagram.com/reel/DgqrQ-nypgX/
 - aishaqandisha-p3-en en.tiktok: sent, sent 2026-12-08T00:05:53.525Z, https://www.tiktok.com/@thedarktoldme/video/7716717450833841421
-- almadam-p1-en en.tiktok: scheduled, due 2026-12-12T17:02:01.000Z
+- almadam-p1-en en.tiktok: sent, sent 2026-12-12T17:10:01.069Z, https://tiktok.com/@thedarktoldme/video/7718465587449548046
 - almadam-p2-en en.tiktok: scheduled, due 2026-12-12T21:01:47.000Z
 - almadam-p3-en en.tiktok: scheduled, due 2026-12-13T00:01:25.000Z
 - bahla-p1-en en.instagram: sent, sent 2026-11-29T17:10:04.355Z, https://www.instagram.com/reel/DgVVQ_BpkCI/
@@ -188,8 +188,8 @@
 - aishaqandisha-p2-ar ar.tiktok: sent, sent 2026-12-07T17:34:03.511Z, https://www.tiktok.com/@thedarktoldmear/video/7716616399447215373
 - aishaqandisha-p3-ar ar.instagram: sent, sent 2026-12-07T20:08:11.032Z, https://www.instagram.com/reel/DgqQAhsxp3f/
 - aishaqandisha-p3-ar ar.tiktok: sent, sent 2026-12-07T20:06:34.369Z, https://www.tiktok.com/@thedarktoldmear/video/7716655735794322701
-- almadam-p1-ar ar.tiktok: scheduled, due 2026-12-12T15:02:03.000Z
-- almadam-p2-ar ar.tiktok: scheduled, due 2026-12-12T17:32:19.000Z
+- almadam-p1-ar ar.tiktok: sent, sent 2026-12-12T15:07:22.954Z, https://tiktok.com/@thedarktoldmear/video/7718434059071933709
+- almadam-p2-ar ar.tiktok: sent, sent 2026-12-12T17:33:53.162Z, https://tiktok.com/@thedarktoldmear/video/7718471814766202126
 - almadam-p3-ar ar.tiktok: scheduled, due 2026-12-12T20:01:26.000Z
 - bahla-p1-ar ar.instagram: sent, sent 2026-11-29T15:06:52.539Z, https://www.instagram.com/reel/DgVHIhdOfLt/
 - bahla-p1-ar ar.tiktok: sent, sent 2026-11-29T15:06:01.509Z, https://www.tiktok.com/@thedarktoldmear/video/7713609569829784845
