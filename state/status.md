@@ -1,4 +1,4 @@
-# Post status 2026-12-12T06:40:36+00:00
+# Post status 2026-12-12T08:57:51+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -266,7 +266,9 @@
 | ep15-station | en.instagram | sent |  | 2026-11-10T17:23:05.175Z https://www.instagram.com/reel/Dfkba08PI3w/ |
 | ep15-station | en.tiktok | sent |  | 2026-11-10T17:20:48.361Z https://www.tiktok.com/@congratsengineer/video/7706593643599105294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | en.youtube | sent |  | 2026-11-11T17:31:23.622Z https://www.youtube.com/shorts/luE_0LBf-D8 |
+| ep150-shampoo | ar.instagram | not created |  |  |
 | ep150-shampoo | ar.tiktok | scheduled |  | 2026-12-12T18:30:00.000Z |
+| ep150-shampoo | en.instagram | not created |  |  |
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://tiktok.com/@congratsengineer/video/7718015468786765069 |
 | ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://tiktok.com/@congratsengineer/video/7718046638668827918 |
@@ -289,7 +291,7 @@
 | ep16-bridge | en.instagram | sent |  | 2026-11-10T17:31:33.915Z https://www.instagram.com/reel/DfkcmpfhAcV/ |
 | ep16-bridge | en.tiktok | sent |  | 2026-11-12T02:17:42.977Z https://www.tiktok.com/@congratsengineer/video/7707102974220225806?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | en.youtube | sent |  | 2026-11-11T17:40:11.085Z https://www.youtube.com/shorts/3A8ovnXV9gE |
-| ep160-rustspray | en.tiktok | scheduled |  | 2026-12-12T08:00:00.000Z |
+| ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://tiktok.com/@congratsengineer/video/7718324341192035615 |
 | ep161-cottoncandy | en.tiktok | scheduled |  | 2026-12-12T10:00:00.000Z |
 | ep162-spamfilter | en.tiktok | scheduled |  | 2026-12-12T12:00:00.000Z |
 | ep163-webcam | en.tiktok | scheduled |  | 2026-12-12T14:00:00.000Z |
@@ -298,6 +300,7 @@
 | ep166-greenwave | en.tiktok | scheduled |  | 2026-12-12T20:00:00.000Z |
 | ep167-sonar | en.tiktok | scheduled |  | 2026-12-12T22:00:00.000Z |
 | ep168-stiletto | en.tiktok | scheduled |  | 2026-12-13T00:00:00.000Z |
+| ep169-rangehood | en.tiktok | scheduled |  | 2026-12-13T02:00:00.000Z |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
 | ep17-vending | ar.tiktok | sent |  | 2026-11-12T04:32:07.009Z https://www.tiktok.com/@kef.tenbeni/video/7707137547444555022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | ar.youtube | sent |  | 2026-11-11T17:50:08.973Z https://www.youtube.com/shorts/IPfPIvHICaU |
