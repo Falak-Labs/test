@@ -1,4 +1,4 @@
-# Last posting run 2026-12-12T02:05:10+00:00
+# Last posting run 2026-12-12T03:04:53+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -265,7 +265,6 @@
 - ep152-nightmirror ar.youtube: on hold in posts/ep152-nightmirror.yml
 - ep153-polarized en.youtube: on hold in posts/ep153-polarized.yml
 - ep153-polarized ar.youtube: on hold in posts/ep153-polarized.yml
-- ep153-polarized ar.tiktok: scheduled (Sun 13 Dec 03:30 UTC) id 6b1cabd9669944ad5fabc53e
 - ep154-freezerburn en.youtube: on hold in posts/ep154-freezerburn.yml
 - ep154-freezerburn ar.youtube: on hold in posts/ep154-freezerburn.yml
 - ep154-freezerburn ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -311,7 +310,6 @@
 - ep165-faradaycage ar.youtube: on hold in posts/ep165-faradaycage.yml
 - ep165-faradaycage ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep166-greenwave en.youtube: on hold in posts/ep166-greenwave.yml
-- ep166-greenwave en.tiktok: scheduled (Sat 12 Dec 20:00 UTC) id 6b1cabdabc9ba00e323fa82b
 - ep166-greenwave ar.youtube: on hold in posts/ep166-greenwave.yml
 - ep166-greenwave ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep167-sonar en.youtube: on hold in posts/ep167-sonar.yml
@@ -434,5 +432,5 @@
 - ep192-popbag ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep190-pivot-q ar.youtube: on hold in posts/ep190-pivot-q.yml
 - ep190-pivot-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=480; t=22339, "30d"; r=2725; t=2435266; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=487; t=22340, "30d"; r=2746; t=2442767; ratelimit-policy="15m"; q=1
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=464; t=18759, "30d"; r=2709; t=2431687; ratelimit-policy="15m"; q=1
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=473; t=18759, "30d"; r=2732; t=2439186; ratelimit-policy="15m"; q=1

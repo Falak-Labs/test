@@ -1,4 +1,4 @@
-# Post status 2026-12-12T02:34:14+00:00
+# Post status 2026-12-12T03:05:10+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -252,7 +252,9 @@
 | ep147-bathscale | ar.tiktok | scheduled |  | 2026-12-12T09:30:00.000Z |
 | ep147-bathscale | en.instagram | not created |  |  |
 | ep147-bathscale | en.tiktok | scheduled | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-12T09:00:00.000Z |
+| ep148-tapexray | ar.instagram | not created |  |  |
 | ep148-tapexray | ar.tiktok | scheduled |  | 2026-12-12T12:30:00.000Z |
+| ep148-tapexray | en.instagram | not created |  |  |
 | ep148-tapexray | en.tiktok | sent |  | 2026-12-11T08:02:15.930Z https://tiktok.com/@congratsengineer/video/7717953493255965966 |
 | ep149-dashcam | ar.tiktok | scheduled |  | 2026-12-12T15:30:00.000Z |
 | ep149-dashcam | en.tiktok | sent |  | 2026-12-11T10:02:12.886Z https://tiktok.com/@congratsengineer/video/7717984185566203149 |
