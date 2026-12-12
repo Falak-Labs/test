@@ -1,4 +1,4 @@
-# Post status 2026-12-11T22:30:15+00:00
+# Post status 2026-12-12T00:49:40+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -237,7 +237,7 @@
 | ep143-babyscan | en.instagram | not created |  |  |
 | ep143-babyscan | en.tiktok | sent |  | 2026-12-10T22:02:43.154Z https://tiktok.com/@congratsengineer/video/7717798891193683213 |
 | ep144-coalarm | ar.instagram | not created |  |  |
-| ep144-coalarm | ar.tiktok | scheduled |  | 2026-12-12T00:30:00.000Z |
+| ep144-coalarm | ar.tiktok | sent |  | 2026-12-12T00:31:34.165Z https://tiktok.com/@kef.tenbeni/video/7718208351280188702 |
 | ep144-coalarm | en.instagram | not created |  |  |
 | ep144-coalarm | en.tiktok | sent |  | 2026-12-11T00:02:53.818Z https://tiktok.com/@congratsengineer/video/7717829758746168589 |
 | ep145-hearingaid | ar.instagram | not created |  |  |
@@ -248,7 +248,9 @@
 | ep146-highlighter | ar.tiktok | scheduled |  | 2026-12-12T06:30:00.000Z |
 | ep146-highlighter | en.instagram | not created |  |  |
 | ep146-highlighter | en.tiktok | sent |  | 2026-12-11T07:02:25.158Z https://tiktok.com/@congratsengineer/video/7717938047488150797 |
+| ep147-bathscale | ar.instagram | not created |  |  |
 | ep147-bathscale | ar.tiktok | scheduled |  | 2026-12-12T09:30:00.000Z |
+| ep147-bathscale | en.instagram | not created |  |  |
 | ep147-bathscale | en.tiktok | scheduled | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-12T09:00:00.000Z |
 | ep148-tapexray | ar.tiktok | scheduled |  | 2026-12-12T12:30:00.000Z |
 | ep148-tapexray | en.tiktok | sent |  | 2026-12-11T08:02:15.930Z https://tiktok.com/@congratsengineer/video/7717953493255965966 |
@@ -264,11 +266,12 @@
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://tiktok.com/@congratsengineer/video/7718015468786765069 |
 | ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://tiktok.com/@congratsengineer/video/7718046638668827918 |
+| ep152-nightmirror | ar.tiktok | scheduled |  | 2026-12-13T00:30:00.000Z |
 | ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://tiktok.com/@congratsengineer/video/7718077656062856462 |
 | ep153-polarized | en.tiktok | sent |  | 2026-12-11T18:04:21.769Z https://tiktok.com/@congratsengineer/video/7718108563809324301 |
 | ep154-freezerburn | en.tiktok | sent |  | 2026-12-11T20:03:15.086Z https://tiktok.com/@congratsengineer/video/7718139196052966670 |
 | ep155-plasmaball | en.tiktok | sent |  | 2026-12-11T22:02:16.339Z https://tiktok.com/@congratsengineer/video/7718169918234971406 |
-| ep156-soapbubble | en.tiktok | scheduled |  | 2026-12-12T00:00:00.000Z |
+| ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://tiktok.com/@congratsengineer/video/7718200935348014350 |
 | ep157-studfinder | en.tiktok | scheduled |  | 2026-12-12T02:00:00.000Z |
 | ep158-differential | en.tiktok | scheduled |  | 2026-12-12T04:00:00.000Z |
 | ep159-aerogel | en.tiktok | scheduled |  | 2026-12-12T06:00:00.000Z |
@@ -283,6 +286,7 @@
 | ep162-spamfilter | en.tiktok | scheduled |  | 2026-12-12T12:00:00.000Z |
 | ep163-webcam | en.tiktok | scheduled |  | 2026-12-12T14:00:00.000Z |
 | ep164-autofocus | en.tiktok | scheduled |  | 2026-12-12T16:00:00.000Z |
+| ep165-faradaycage | en.tiktok | scheduled |  | 2026-12-12T18:00:00.000Z |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
 | ep17-vending | ar.tiktok | sent |  | 2026-11-12T04:32:07.009Z https://www.tiktok.com/@kef.tenbeni/video/7707137547444555022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | ar.youtube | sent |  | 2026-11-11T17:50:08.973Z https://www.youtube.com/shorts/IPfPIvHICaU |
