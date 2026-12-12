@@ -1,4 +1,4 @@
-# Post status 2026-12-12T19:30:36+00:00
+# Post status 2026-12-12T19:58:59+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -257,7 +257,7 @@
 | ep148-tapexray | en.instagram | not created |  |  |
 | ep148-tapexray | en.tiktok | sent |  | 2026-12-11T08:02:15.930Z https://www.tiktok.com/@congratsengineer/video/7717953493255965966?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep149-dashcam | ar.instagram | not created |  |  |
-| ep149-dashcam | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-12T15:30:00.000Z |
+| ep149-dashcam | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T06:30:00.000Z |
 | ep149-dashcam | en.instagram | not created |  |  |
 | ep149-dashcam | en.tiktok | sent |  | 2026-12-11T10:02:12.886Z https://www.tiktok.com/@congratsengineer/video/7717984185566203149?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | ar.instagram | sent |  | 2026-11-10T17:23:04.842Z https://www.instagram.com/reel/Dfkbb_4hmaw/ |
