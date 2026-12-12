@@ -248,7 +248,7 @@ lines = ['window.TL={"dur":%s,"nf":%d,' % (round(dur, 4), nf), '"shots":' + J(sh
 open(f'{PAGE}/tl.js', 'w').write('\n'.join(lines) + '\n')
 first = lambda k: next((s['a'] for s in shots if s['k'] == k), None)
 print('duration %d:%05.2f (%d frames) | %d shots, %d beats | %.1f LUFS, peak %.3f' % (dur // 60, dur % 60, nf, len(shots), len(beats), meter.integrated_loudness(yy), np.abs(yy).max()))
-print('quiz', first('R'), '| hard word', first('H'), '| end card', first('C'), '| word parts (s):', {sp: [round(len(clip_of(f'{sp}_{s}')[0]) / SR, 2) for s in SYL] for sp in 'TAL'})
+print('quiz', first('R'), '| hard word', first('H'), '| end card', first('C'), '| word parts (s):', {sp: [round(len(clip_of(f'{sp}_{s}')[0]) / SR, 2) for s in SYL] for sp in 'TAL'} if first('H') is not None else 'none (no hard word)')
 if MISSING:
     print('DRY RUN, missing takes:', len(MISSING))
 for n in notes:
