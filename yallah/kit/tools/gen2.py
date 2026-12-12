@@ -71,9 +71,57 @@ def common(loc):
 KIDSCOMMON = [("L", "o2", "See you next time!"), ("A", "o3", "Bye!")]
 
 
+SIT = {     # what a situation lesson (test 5, Dec 13 2026) says on its end card, in each dialect
+    "ma": {"endWord": "جملة اليوم", "cta": "كتبها فالتعليقات!", "endQ": "عجباتك؟"},
+    "pa": {"endWord": "جملة اليوم", "cta": "اكتبها بالتعليقات!", "endQ": "عجبتك؟"},
+}
+
+
+def build_situation(EP, loc):
+    """A situation lesson (25-35 s): one English phrase for one everyday moment.
+    hook (the situation as a question, in the dialect) -> five turns, each the teacher's cue in the dialect, then a pupil:
+    the phrase said slowly, at speed, at speed again, the casual way, and the reply you will hear -> end card.
+    The lesson file: "kind": "situation", "word" (the phrase: full, parts, say, tts, mean; parts are drawn on the end card),
+    "en": the five pupils' turns [english, who, sticker, {"tts": what the voice reads, if not the english}],
+    and per dialect: hook, board, ph (the teacher's five cues [dz, ar]), mean (the phrase in the dialect), o1 (the goodbye)."""
+    LC, X = LOCALES[loc], EP[loc]
+    W = EP["word"]
+    WORD = {"full": W["full"], "parts": W["parts"], "say": W.get("say", W["parts"]), "tts": W.get("tts", W["parts"]), "ah": X.get("ah", [""] * len(W["parts"])), "joint": " ",
+            "sent": {"en": W["full"], "hot": [], "dz": X["mean"], "ar": X["mean"]}}
+    L = dict(LC["L"], **SIT[loc], meanAr="المعنى: " + X["mean"], endEq=X["mean"], ctaEn="Write the phrase in the comments!")
+    PH = [(dz, ar, en, who, icon, {k: v for k, v in fl.items() if k != "tts"}) for (dz, ar), (en, who, icon, fl) in zip(X["ph"], EP["en"])]
+    SAY = [fl.get("tts", en) for (en, who, icon, fl) in EP["en"]]
+    assert len(PH) == 5 and len(SAY) == 5
+    B, LINES = [], []
+    add = lambda **k: B.append(k)
+    say = sayer(LC)
+    line = lambda sp, tid, text: LINES.append((sp, tid, say(text) if sp == "T" else text))
+    for n, (dz, ar, gl) in enumerate(X["hook"]):
+        add(id=f"h{n + 1}", sp="T", shot="T", p=-1, dz=dz, ar=ar, gl=gl, board=X["board"], pre=0.25 if n == 0 else 0.3); line("T", f"h{n + 1}", say(ar))
+    for i, (dz, ar, en, who, icon, fl) in enumerate(PH):
+        n = i + 1
+        add(id=f"p{n:02d}t", sp="T", shot="T", p=i, dz=dz, ar=ar, pre=0.3)
+        add(id=f"p{n:02d}k", sp=who, shot="K", p=i, en=en, fx="ding", pre=0.3, lead=0.22, post=0.5 if n == 5 else 0.25)
+        line("T", f"p{n:02d}t", ar); line(who, f"p{n:02d}k", SAY[i])
+    O1 = X["o1"]
+    add(id="o1", sp="T", shot="C", ar=O1, pre=0.4, fx="whoosh"); line("T", "o1", O1)
+    add(id="o2", sp="L", shot="C", en="See you next time!", pre=0.3); line("L", "o2", "See you next time!")
+    add(id="o3", sp="A", shot="C", en="Bye!", pre=0.2, post=0.9); line("A", "o3", "Bye!")
+    for b in B:
+        if b.get("dz"):
+            assert len(b["dz"].split(" ")) == len(b["ar"].split(" ")), b["id"]
+    for b, t in zip([b for b in B if b["shot"] == "K"], SAY):        # the voice may read the phrase slowly ("Can I... have")
+        assert len(b["en"].split(" ")) == len(t.split(" ")), (b["id"], "the words shown and the words read must match one to one")
+    ids = [l[1] for l in LINES]; assert len(ids) == len(set(ids)), ids
+    kids = [{"name": n, "look": k} for n, k in LC["kids"]]
+    return {"EP": EP, "X": X, "L": L, "WORD": WORD, "PH": PH, "B": B, "LINES": LINES, "kids": kids}
+
+
 def build(ep, loc):
     """Everything one lesson needs in one dialect: what the page draws and every voice line, in order."""
     EP = lesson(ep)
+    if EP.get("kind") == "situation":
+        return build_situation(EP, loc)
     LC, X = LOCALES[loc], EP[loc]
     WORD = dict({k: EP["word"][k] for k in ("full", "parts", "say", "tts", "slow", "teacher_says", "teacher_slow") if k in EP["word"]}, ah=X["ah"], sent={k: X["sent"][k] for k in ("en", "hot", "dz", "ar")})
     mean, tr = X.get("mean") or EP["word"]["mean"], EP["word"]["ar"]          # what the word means (a dialect may have its own word for it), and how it sounds in Arabic letters

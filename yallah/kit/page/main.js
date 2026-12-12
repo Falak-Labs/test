@@ -34,7 +34,7 @@
     b.N = b.shot === 'T' || b.shot === 'K' ? b.p + 1 : b.shot === 'R' ? (b.round + 1) * 5 + .5 : b.shot === 'X' ? -1 : b.shot === 'H' ? NP + 1 : NP + 2;
   });
   SH.forEach((s, k) => { s.j = k + 1 < SH.length ? SH[k + 1].i : B.length; });
-  const DING = PH.map((p, k) => B.find(b => b.shot === 'K' && b.p === k).b + 0.08), WIN = BI.w5.b + 0.05, CHEER = BI.v4.a + 0.05;
+  const DING = PH.map((p, k) => B.find(b => b.shot === 'K' && b.p === k).b + 0.08), WIN = BI.w5 ? BI.w5.b + 0.05 : BI.o1.a, CHEER = BI.v4 ? BI.v4.a + 0.05 : 1e9;   // a situation lesson has no hard word: the star lights at the end card
   const mouthOf = (b, t) => { const x = (t - b.a) * FPS, e = b.env || ''; if (x < 0) return 0; const i = Math.floor(x), p = +(e[i] || 0), q = +(e[i + 1] || 0); return (p + (q - p) * (x - i)) / 9; };
   const beatAt = (sh, t) => { let k = sh.i; for (let i = sh.i + 1; i < sh.j; i++) if (t >= B[i].a - 0.12) k = i; return B[k]; };
 
@@ -340,7 +340,7 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     CC.t = el('g', {}, gC); arLine(CC.t, { x: 540, y: 486, 'font-size': 84, fill: '#fff' }, L.endQ, 760);
     CC.wc = el('g', {}, gC); CC.wc.innerHTML = `<g filter="url(#fSh)"><rect x="80" y="536" width="920" height="278" rx="42" fill="#FFFBF1"/></g>`;
     arLine(CC.wc, { x: 540, y: 600, 'font-size': 40, fill: P.red }, L.endWord, 700);
-    const cw = el('text', { x: 540, y: 706, 'font-size': 96, 'text-anchor': 'middle', fill: P.navy }, CC.wc); cw.textContent = WD.parts.join('·'); fit(cw, 840);
+    const cw = el('text', { x: 540, y: 706, 'font-size': 96, 'text-anchor': 'middle', fill: P.navy }, CC.wc); cw.textContent = WD.parts.join(WD.joint || '·'); fit(cw, 840);
     arLine(CC.wc, { x: 540, y: 780, 'font-size': 44, fill: P.cobalt }, L.endEq, 760);
     CC.cta = el('g', {}, gC); const ct = arLine(CC.cta, { x: 500, y: 916, 'font-size': 88, fill: '#FFD23F' }, L.cta, 640);
     CC.ic = el('g', {}, CC.cta); CC.ix = 500 + ct.getComputedTextLength() / 2 + 84;

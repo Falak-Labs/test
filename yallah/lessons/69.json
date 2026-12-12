@@ -1,0 +1,122 @@
+{
+ "kind": "situation",
+ "title": "At the café",
+ "word": {
+  "full": "Can I have a coffee, please?",
+  "parts": [
+   "Can I have",
+   "a coffee,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I have a coffee, please?",
+   "A",
+   "fe:turtle",
+   {
+    "tts": "Can I... have... a coffee... please?"
+   }
+  ],
+  [
+   "Can I have a coffee, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I have a coffee, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Coffee, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure! Here you go.",
+   "A",
+   "fe:coffee",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti qahwa f-London? Kifach tgoulha?",
+    "بغيتي قهوة فلندن؟ كيفاش تقولها؟",
+    "Want a coffee in London? How do you ask?"
+   ]
+  ],
+  "board": [
+   "قهوة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قول معايا بشوية:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزربة!"
+   ],
+   [
+    "3awdha!",
+    "عاودها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صحابك، قول غير:"
+   ],
+   [
+    "L-garson ghadi yjawbek:",
+    "الگارسون غادي يجاوبك:"
+   ]
+  ],
+  "mean": "عافاك، واحد القهوة؟",
+  "title": "كيفاش تطلب قهوة بالإنجليزية؟ ☕",
+  "o1": "عجباتك؟ جربها فالقهوة الجاية، وتابعنا باش تتعلم جملة جديدة كل نهار!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Biddak qahweh b-London? Kif bit2ulha?",
+    "بدك قهوة بلندن؟ كيف بتقولها؟",
+    "Want a coffee in London? How do you ask?"
+   ]
+  ],
+  "board": [
+   "قهوة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول معي شوي شوي:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هسا بسرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مرة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابك، قول بس:"
+   ],
+   [
+    "El-garson rah yrudd:",
+    "الجرسون رح يرد:"
+   ]
+  ],
+  "mean": "لو سمحت، فنجان قهوة؟",
+  "title": "كيف بتطلب قهوة بالإنجليزي؟ ☕",
+  "o1": "عجبتك؟ جربها بالقهوة الجاي، وتابعنا عشان تتعلم جملة جديدة كل يوم!"
+ }
+}

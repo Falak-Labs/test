@@ -218,7 +218,10 @@ if REPORT["video"]["frames"] != NF or (v.get("width"), v.get("height")) != (1080
     REPORT["problems"].append(f"picture is not {NF} frames of 1080x1920 at 30 a second: {REPORT['video']}")
 if not a or abs(float(a.get("duration", 0)) - DUR) > 0.08:
     REPORT["problems"].append(f"sound is {a.get('duration')} s, the lesson is {DUR} s")
-if not 60 <= DUR <= 175:
+if LJ.get("kind") == "situation":
+    if not 20 <= DUR <= 45:
+        REPORT["problems"].append(f"{DUR:.0f} s: a situation lesson runs 25 to 35 s (20 to 45 at most)")
+elif not 60 <= DUR <= 175:
     REPORT["problems"].append(f"{DUR:.0f} s: a Short that can earn runs over 1 minute and stays under 3")
 if not DRY:
     out = run("takes", [sys.executable, os.path.join(TOOLS, "corrcheck2.py"), final, PAGE, *alts], env={"VO": VOICE}, keep=3)
