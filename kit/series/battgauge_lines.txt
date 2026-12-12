@@ -1,0 +1,14 @@
+Your phone shows forty percent but no fuel tank hides inside the battery.
+So how can a phone know how much charge it has left?
+So a tiny chip called a fuel gauge reads the voltage, because a full battery pushes harder than an empty one.
+But the voltage sags when you play a game and bounces back when you stop.
+So the chip also counts the charge going in and out, like a bank balance.
+But a count needs a starting point, and an old battery holds less than a new one.
+So every full charge teaches the chip the real size of the battery again, and that shows its health.
+But heat wears a battery out faster, so that full size keeps shrinking.
+So the chip keeps a record, and a laptop report shows the size it had next to the size it has now.
+Follow along, because next we are building the price tag that changes by itself.
+A battery gauge is a careful guess: it reads the voltage, counts the charge, and keeps learning the size.
+One study of real phones found that more than half had already lost some of their full charge.
+And congrats, you just built a battery gauge yourself.
+Now you know why your phone at one percent always begs for two more minutes.

@@ -1,0 +1,14 @@
+Hundreds of tiny screens on a supermarket shelf flip to new prices at the same moment.
+So how does a price tag change by itself with no one touching it?
+So each tag is a small screen, and the new price is typed once into the store's computer.
+But a wire to every tag on every shelf would turn the store into a mess of cables.
+So the price travels through the air, by radio or by light, to a tiny receiver in each tag.
+But thousands of tags, each with its own battery, would need new batteries all the time.
+So the screen is e-paper, like an e-reader, which uses power only when the number changes.
+But how does the right price land on the right tag, and not on the one next to it?
+So every tag has its own address, like a house number, and it only listens for its number.
+Follow along, because next we are building the fake water you see on a hot road.
+A shelf label is a tiny screen with a mailbox: the store sends once, and each tag takes its own.
+One Bluetooth setup alone can give more than thirty-two thousand tags their own addresses.
+And congrats, you just built a shelf label yourself.
+Now you know why the price always seems to change just as you reach for the box.
