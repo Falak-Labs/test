@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Lamb",
+  "parts": [
+   "La",
+   "mb"
+  ],
+  "say": [
+   "LA",
+   "m"
+  ],
+  "tts": [
+   "La",
+   "m"
+  ],
+  "slow": "La... m.",
+  "mean": "خروف",
+  "ar": {
+   "ma": "لام",
+   "pa": "لام"
+  }
+ },
+ "en": [
+  [
+   "It is small.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I like it.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Look at it!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Lamb",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Lamb: l-B ma kat-tsma3ch! 3lach? Bqa 7ta l-akhir!",
+    "Lamb: الB ما كتتسمعش! علاش؟ بقا حتى للآخر!",
+    "Lamb: you do not hear the B! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خروف",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Huwa sghir.",
+    "هو صغير."
+   ],
+   [
+    "Kay3jebni.",
+    "كيعجبني."
+   ],
+   [
+    "Chouf fih!",
+    "شوف فيه!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We eat lamb on Eid.",
+   "hot": [
+    2
+   ],
+   "dz": "Kanaklo l-7awli f l-3id.",
+   "ar": "كناكلو الحولي ف العيد."
+  },
+  "ah": [
+   "لا",
+   "م"
+  ],
+  "mean": "خروف",
+  "hookq": "علاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Lamb: el-B ma btinsma3! Laish? Dallak la-akher!",
+    "Lamb: الB ما بتنسمع! ليش؟ ضلك للآخر!",
+    "Lamb: you do not hear the B! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خروف",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Huwwe zghir.",
+    "هو زغير."
+   ],
+   [
+    "Bi3jebni.",
+    "بعجبني."
+   ],
+   [
+    "Shuf 3aleh!",
+    "شوف عليه!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We eat lamb on Eid.",
+   "hot": [
+    2
+   ],
+   "dz": "Bnookel kharoof bel-3eed.",
+   "ar": "بنوكل خاروف بالعيد."
+  },
+  "ah": [
+   "لا",
+   "م"
+  ],
+  "mean": "خروف",
+  "hookq": "ليش؟",
+  "stay": "ضلك للآخر!"
+ }
+}

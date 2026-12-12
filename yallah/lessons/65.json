@@ -1,0 +1,170 @@
+{
+ "title": "People",
+ "slow_take": true,
+ "word": {
+  "full": "Friend",
+  "parts": [
+   "Fri",
+   "end"
+  ],
+  "say": [
+   "FR",
+   "end"
+  ],
+  "tts": [
+   "Fre",
+   "nd"
+  ],
+  "slow": "Fre... nd.",
+  "mean": "صاحب",
+  "ar": {
+   "ma": "فريند",
+   "pa": "فريند"
+  }
+ },
+ "en": [
+  [
+   "He is my friend.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "She is kind.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Let us play!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Friend",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Friend: wach katgoulha 'Fraynd'? La! Bqa 7ta l-akhir!",
+    "Friend: واش كتقولها 'فرايند'؟ لا! بقا حتى للآخر!",
+    "Friend: do you say 'Fraynd'? No! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "صاحب",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Huwa sa7bi.",
+    "هو صاحبي."
+   ],
+   [
+    "Hiya drifa.",
+    "هي ظريفة."
+   ],
+   [
+    "Yallah nl3bo!",
+    "يالله نلعبو!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My friend lives in Fes.",
+   "hot": [
+    1
+   ],
+   "dz": "Sa7bi saken f Fas.",
+   "ar": "صاحبي ساكن ف فاس."
+  },
+  "ah": [
+   "فري",
+   "ند"
+  ],
+  "mean": "صاحب",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Friend: btihkiha 'Fraynd'? La! Dallak la-akher!",
+    "Friend: بتحكيها 'فرايند'؟ لا! ضلك للآخر!",
+    "Friend: do you say 'Fraynd'? No! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "صاحب",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Huwwe sa7bi.",
+    "هو صاحبي."
+   ],
+   [
+    "Hiyye latife.",
+    "هي لطيفة."
+   ],
+   [
+    "Yalla nil3ab!",
+    "يلا نلعب!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My friend lives in Jerusalem.",
+   "hot": [
+    1
+   ],
+   "dz": "Sa7bi saken bil-Quds.",
+   "ar": "صاحبي ساكن بالقدس."
+  },
+  "ah": [
+   "فري",
+   "ند"
+  ],
+  "mean": "صاحب",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}

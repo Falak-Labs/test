@@ -1,0 +1,170 @@
+{
+ "title": "Food",
+ "slow_take": true,
+ "word": {
+  "full": "Bread",
+  "parts": [
+   "Brea",
+   "d"
+  ],
+  "say": [
+   "BRE",
+   "d"
+  ],
+  "tts": [
+   "Bre",
+   "d"
+  ],
+  "slow": "Bre... d.",
+  "mean": "خبز",
+  "ar": {
+   "ma": "بريد",
+   "pa": "بريد"
+  }
+ },
+ "en": [
+  [
+   "It is hot.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I am hungry.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Give me some.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Bread",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Bread: EA katgoulha E! Kifach? Bqa 7ta l-akhir!",
+    "Bread: EA كتقولها E! كيفاش؟ بقا حتى للآخر!",
+    "Bread: we say EA like E! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خبز",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Huwa sokhon.",
+    "هو سخون."
+   ],
+   [
+    "Ana ji3an.",
+    "أنا جيعان."
+   ],
+   [
+    "3tini chwiya.",
+    "عطيني شوية."
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My mother makes bread every day.",
+   "hot": [
+    3
+   ],
+   "dz": "Mmi katsawb l-khobz kol nhar.",
+   "ar": "مي كتصاوب الخبز كل نهار."
+  },
+  "ah": [
+   "بر",
+   "يد"
+  ],
+  "mean": "خبز",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bread: EA bnihkiha E! Kif? Dallak la-akher!",
+    "Bread: EA بنحكيها E! كيف؟ ضلك للآخر!",
+    "Bread: we say EA like E! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "خبز",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Huwwe sukhun.",
+    "هو سخن."
+   ],
+   [
+    "Ana ju3an.",
+    "أنا جوعان."
+   ],
+   [
+    "A3tini shwayy.",
+    "أعطيني شوي."
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My mother makes bread every day.",
+   "hot": [
+    3
+   ],
+   "dz": "Immi bti3mal khobez kul yom.",
+   "ar": "إمي بتعمل خبز كل يوم."
+  },
+  "ah": [
+   "بر",
+   "يد"
+  ],
+  "mean": "خبز",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}
