@@ -10,4 +10,4 @@ T | tw | Friend.
 T | w6 | Good job! Friend!
 L | v1 | My friend lives in Fes.
 T | v2 | صاحبي ساكن ف فاس.
-T | Tsl | Fre... nd.
+T | Tsl | Fren... d.

@@ -7,5 +7,5 @@ L | p04k | Good job!
 A | p05k | Thank you!
 A | w5 | Friend!
 L | Lw | Friend!
-A | Asl | Fre... nd.
-L | Lsl | Fre... nd.
+A | Asl | Fren... d.
+L | Lsl | Fren... d.

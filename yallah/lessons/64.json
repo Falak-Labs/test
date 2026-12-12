@@ -1,42 +1,42 @@
 {
- "title": "Food",
+ "title": "Family",
  "slow_take": true,
  "word": {
-  "full": "Lamb",
+  "full": "Handsome",
   "parts": [
-   "La",
-   "mb"
+   "Hand",
+   "some"
   ],
   "say": [
-   "LA",
-   "m"
+   "HAN",
+   "sum"
   ],
   "tts": [
-   "La",
-   "m"
+   "Han",
+   "sum"
   ],
-  "slow": "La... m.",
-  "mean": "خروف",
+  "slow": "Han... sum.",
+  "mean": "وسيم",
   "ar": {
-   "ma": "لام",
-   "pa": "لام"
+   "ma": "هانسم",
+   "pa": "هانسم"
   }
  },
  "en": [
   [
-   "It is small.",
+   "Look at him!",
    "A",
    "speech",
    {}
   ],
   [
-   "I like it.",
+   "He is tall.",
    "L",
    "star",
    {}
   ],
   [
-   "Look at it!",
+   "I like his smile.",
    "A",
    "heart",
    {}
@@ -49,7 +49,7 @@
   ]
  ],
  "hookword": {
-  "word": "Lamb",
+  "word": "Handsome",
   "mark": [
    3,
    4
@@ -58,27 +58,27 @@
  "ma": {
   "hook": [
    [
-    "Lamb: l-B ma kat-tsma3ch! 3lach? Bqa 7ta l-akhir!",
-    "Lamb: الB ما كتتسمعش! علاش؟ بقا حتى للآخر!",
-    "Lamb: you do not hear the B! Why? Stay to the end!"
+    "Handsome: l-D ma kat-tsma3ch! 3lach? Bqa 7ta l-akhir!",
+    "Handsome: الD ما كتتسمعش! علاش؟ بقا حتى للآخر!",
+    "Handsome: you do not hear the D! Why? Stay to the end!"
    ]
   ],
   "board": [
-   "خروف",
+   "وسيم",
    "= ? ?"
   ],
   "ph": [
    [
-    "Huwa sghir.",
-    "هو صغير."
-   ],
-   [
-    "Kay3jebni.",
-    "كيعجبني."
-   ],
-   [
     "Chouf fih!",
     "شوف فيه!"
+   ],
+   [
+    "Huwa twil.",
+    "هو طويل."
+   ],
+   [
+    "Kay3jebni d7ko.",
+    "كيعجبني ضحكو."
    ],
    [
     "Bravo!",
@@ -96,45 +96,45 @@
    {}
   ],
   "sent": {
-   "en": "We eat lamb on Eid.",
+   "en": "My grandfather is very handsome.",
    "hot": [
-    2
+    4
    ],
-   "dz": "Kanaklo l-7awli f l-3id.",
-   "ar": "كناكلو الحولي ف العيد."
+   "dz": "Jeddi zwin bzzaf.",
+   "ar": "جدي زوين بزاف."
   },
   "ah": [
-   "لا",
-   "م"
+   "هان",
+   "سم"
   ],
-  "mean": "خروف",
+  "mean": "وسيم",
   "hookq": "علاش؟",
   "stay": "بقا حتى للآخر!"
  },
  "pa": {
   "hook": [
    [
-    "Lamb: el-B ma btinsma3! Laish? Dallak la-akher!",
-    "Lamb: الB ما بتنسمع! ليش؟ ضلك للآخر!",
-    "Lamb: you do not hear the B! Why? Stay to the end!"
+    "Handsome: el-D ma btinsma3! Laish? Dallak la-akher!",
+    "Handsome: الD ما بتنسمع! ليش؟ ضلك للآخر!",
+    "Handsome: you do not hear the D! Why? Stay to the end!"
    ]
   ],
   "board": [
-   "خروف",
+   "وسيم",
    "= ? ?"
   ],
   "ph": [
    [
-    "Huwwe zghir.",
-    "هو زغير."
-   ],
-   [
-    "Bi3jebni.",
-    "بعجبني."
-   ],
-   [
     "Shuf 3aleh!",
     "شوف عليه!"
+   ],
+   [
+    "Huwwe tawil.",
+    "هو طويل."
+   ],
+   [
+    "Bi3jebni d7ktu.",
+    "بعجبني ضحكتو."
    ],
    [
     "Brafo!",
@@ -152,18 +152,18 @@
    {}
   ],
   "sent": {
-   "en": "We eat lamb on Eid.",
+   "en": "My grandfather is very handsome.",
    "hot": [
-    2
+    4
    ],
-   "dz": "Bnookel kharoof bel-3eed.",
-   "ar": "بنوكل خاروف بالعيد."
+   "dz": "Siddi 7ilu ktir.",
+   "ar": "سيدي حلو كتير."
   },
   "ah": [
-   "لا",
-   "م"
+   "هان",
+   "سم"
   ],
-  "mean": "خروف",
+  "mean": "وسيم",
   "hookq": "ليش؟",
   "stay": "ضلك للآخر!"
  }

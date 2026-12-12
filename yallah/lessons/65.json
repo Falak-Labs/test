@@ -4,18 +4,18 @@
  "word": {
   "full": "Friend",
   "parts": [
-   "Fri",
-   "end"
+   "Frien",
+   "d"
   ],
   "say": [
-   "FR",
-   "end"
+   "FREN",
+   "d"
   ],
   "tts": [
-   "Fre",
-   "nd"
+   "Fren",
+   "d"
   ],
-  "slow": "Fre... nd.",
+  "slow": "Fren... d.",
   "mean": "صاحب",
   "ar": {
    "ma": "فريند",

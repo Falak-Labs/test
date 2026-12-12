@@ -1,12 +1,12 @@
-# Yallah Say, episode 64 (pa): five phrases, quiz, hard word (Lamb) in a sentence.
+# Yallah Say, episode 64 (pa): five phrases, quiz, hard word (Handsome) in a sentence.
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | Lamb: الB ما بتنسمع! ليش؟ ضلك للآخر!
-T | p01t | هو زغير.
-T | p02t | بعجبني.
-T | p03t | شوف عليه!
+T | h1 | Handsome: الD ما بتنسمع! ليش؟ ضلك للآخر!
+T | p01t | شوف عليه!
+T | p02t | هو طويل.
+T | p03t | بعجبني ضحكتو.
 T | p04t | برافو!
 T | p05t | شكرا!
-T | tw | Lamb.
-T | w6 | Good job! Lamb!
-T | v2 | بنوكل خاروف بالعيد.
-T | Tsl | La... m.
+T | tw | Handsome.
+T | w6 | Good job! Handsome!
+T | v2 | سيدي حلو كتير.
+T | Tsl | Han... sum.

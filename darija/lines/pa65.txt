@@ -10,4 +10,4 @@ T | tw | Friend.
 T | w6 | Good job! Friend!
 L | v1 | My friend lives in Jerusalem.
 T | v2 | صاحبي ساكن بالقدس.
-T | Tsl | Fre... nd.
+T | Tsl | Fren... d.

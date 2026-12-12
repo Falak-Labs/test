@@ -1,12 +1,12 @@
-# Yallah Say, episode 64: the pupils' English lines that both dialects share (hard word: Lamb).
+# Yallah Say, episode 64: the pupils' English lines that both dialects share (hard word: Handsome).
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | It is small.
-L | p02k | I like it.
-A | p03k | Look at it!
+A | p01k | Look at him!
+L | p02k | He is tall.
+A | p03k | I like his smile.
 L | p04k | Good job!
 A | p05k | Thank you!
-A | w5 | Lamb!
-L | v1 | We eat lamb on Eid.
-L | Lw | Lamb!
-A | Asl | La... m.
-L | Lsl | La... m.
+A | w5 | Handsome!
+L | v1 | My grandfather is very handsome.
+L | Lw | Handsome!
+A | Asl | Han... sum.
+L | Lsl | Han... sum.
