@@ -1,4 +1,4 @@
-# Post status 2026-12-12T15:50:56+00:00
+# Post status 2026-12-12T18:03:41+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -282,7 +282,9 @@
 | ep153-polarized | ar.tiktok | scheduled |  | 2026-12-13T03:30:00.000Z |
 | ep153-polarized | en.instagram | not created |  |  |
 | ep153-polarized | en.tiktok | sent |  | 2026-12-11T18:04:21.769Z https://www.tiktok.com/@congratsengineer/video/7718108563809324301?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep154-freezerburn | ar.instagram | not created |  |  |
 | ep154-freezerburn | ar.tiktok | scheduled |  | 2026-12-13T06:30:00.000Z |
+| ep154-freezerburn | en.instagram | not created |  |  |
 | ep154-freezerburn | en.tiktok | sent |  | 2026-12-11T20:03:15.086Z https://www.tiktok.com/@congratsengineer/video/7718139196052966670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep155-plasmaball | ar.tiktok | scheduled |  | 2026-12-13T09:30:00.000Z |
 | ep155-plasmaball | en.tiktok | sent |  | 2026-12-11T22:02:16.339Z https://www.tiktok.com/@congratsengineer/video/7718169918234971406?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -304,8 +306,8 @@
 | ep161-cottoncandy | en.tiktok | sent |  | 2026-12-12T10:01:59.561Z https://www.tiktok.com/@congratsengineer/video/7718355039147920670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep162-spamfilter | en.tiktok | sent |  | 2026-12-12T12:03:46.515Z https://www.tiktok.com/@congratsengineer/video/7718386315770842382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep164-autofocus | en.tiktok | scheduled |  | 2026-12-12T16:00:00.000Z |
-| ep165-faradaycage | en.tiktok | scheduled |  | 2026-12-12T18:00:00.000Z |
+| ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
+| ep165-faradaycage | en.tiktok | sending |  | 2026-12-12T18:00:00.000Z |
 | ep166-greenwave | en.tiktok | scheduled |  | 2026-12-12T20:00:00.000Z |
 | ep167-sonar | en.tiktok | scheduled |  | 2026-12-12T22:00:00.000Z |
 | ep168-stiletto | en.tiktok | scheduled |  | 2026-12-13T00:00:00.000Z |
@@ -320,6 +322,8 @@
 | ep171-tuningfork | en.tiktok | scheduled |  | 2026-12-13T06:00:00.000Z |
 | ep172-swampcooler | en.tiktok | scheduled |  | 2026-12-13T08:00:00.000Z |
 | ep173-carbattery | en.tiktok | scheduled |  | 2026-12-13T10:00:00.000Z |
+| ep174-doorcloser | en.tiktok | scheduled |  | 2026-12-13T12:00:00.000Z |
+| ep175-fluorescent | en.tiktok | scheduled |  | 2026-12-13T14:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |
