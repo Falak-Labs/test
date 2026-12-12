@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-11T22:45:31+00:00
+# Yallah Say Buffer channels, checked 2026-12-12T02:46:28+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -51,7 +51,7 @@
 - borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://www.tiktok.com/@thedarktoldme/video/7714862070830730509
 - chellah-p1-en en.tiktok: sent, sent 2026-12-11T17:12:59.690Z, https://tiktok.com/@thedarktoldme/video/7718095283871157517
 - chellah-p2-en en.tiktok: sent, sent 2026-12-11T21:04:54.360Z, https://tiktok.com/@thedarktoldme/video/7718155063885319437
-- chellah-p3-en en.tiktok: scheduled, due 2026-12-12T00:01:39.000Z
+- chellah-p3-en en.tiktok: sent, sent 2026-12-12T00:06:33.629Z, https://tiktok.com/@thedarktoldme/video/7718201770861661453
 - ep01-en-yt en.youtube: sent, sent 2026-11-24T00:11:03.841Z, https://www.youtube.com/shorts/wM39ojvsH_c
 - ep01-en en.instagram: sent, sent 2026-11-23T01:04:41.839Z, https://www.instagram.com/reel/DgEKAIUpN1I/
 - ep01-en en.tiktok: sent, sent 2026-11-23T01:04:25.012Z, https://www.tiktok.com/@thedarktoldme/video/7711166052100492558
@@ -144,6 +144,7 @@
 - naddaha-p3-en en.tiktok: sent, sent 2026-11-27T00:06:11.373Z, https://www.tiktok.com/@thedarktoldme/video/7712635350690057485
 - poveglia-p1-en en.tiktok: scheduled, due 2026-12-13T17:00:06.000Z
 - poveglia-p2-en en.tiktok: scheduled, due 2026-12-13T21:01:36.000Z
+- poveglia-p3-en en.tiktok: scheduled, due 2026-12-14T00:02:04.000Z
 - qasimi-p1-en en.instagram: sent, sent 2026-12-04T17:16:44.213Z, https://www.instagram.com/reel/DgiN3EJuNVr/
 - qasimi-p1-en en.tiktok: sent, sent 2026-12-04T17:11:54.244Z, https://www.tiktok.com/@thedarktoldme/video/7715497527839182093
 - qasimi-p2-en en.instagram: sent, sent 2026-12-04T21:06:37.449Z, https://www.instagram.com/reel/DgioTZNy43z/
