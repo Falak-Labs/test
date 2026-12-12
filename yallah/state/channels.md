@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-12T01:56:35+00:00
+# Yallah Say Buffer channels, checked 2026-12-12T17:02:17+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -138,6 +138,12 @@
 - ep62 ma.instagram: sent, sent 2026-12-11T18:58:11.764Z, https://www.instagram.com/reel/Dg0bLgkzomY/
 - ep63 ma.tiktok: sent, sent 2026-12-11T21:32:59.280Z, https://tiktok.com/@yallah.say/video/7718162138715491598
 - ep63 ma.instagram: sent, sent 2026-12-11T21:32:34.241Z, https://www.instagram.com/reel/Dg0s1ZZAJdX/
+- ep64 ma.instagram: sent, sent 2026-12-12T13:07:25.905Z, https://www.instagram.com/reel/Dg2X15uOjO2/
+- ep64 ma.tiktok: error, due 2026-12-12T13:02:26.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep65 ma.instagram: scheduled, due 2026-12-12T18:32:34.000Z
+- ep65 ma.tiktok: scheduled, due 2026-12-12T18:32:36.000Z
+- ep66 ma.instagram: scheduled, due 2026-12-12T21:30:48.000Z
+- ep66 ma.tiktok: scheduled, due 2026-12-12T21:30:03.000Z
 - pa: Buffer sees youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
 - pa.youtube: will post to Yalla Say 🇵🇸
 - pa.instagram: will post to yallahsaypa
@@ -276,3 +282,8 @@
 - ep62 pa.instagram: not in Buffer's lists (id 18089310188562937)
 - ep63 pa.tiktok: sent, sent 2026-12-11T19:08:14.111Z, https://tiktok.com/@yallahsaypa/video/7718125088452726029
 - ep63 pa.instagram: not in Buffer's lists (id 18658467448037344)
+- ep64 pa.tiktok: sent, sent 2026-12-12T11:32:20.089Z, https://tiktok.com/@yallahsaypa/video/7718378381414386958
+- ep64 pa.instagram: not in Buffer's lists (id 17961072756297332)
+- ep65 pa.tiktok: sent, sent 2026-12-12T16:07:55.255Z, https://tiktok.com/@yallahsaypa/video/7718449533251865886
+- ep65 pa.instagram: not in Buffer's lists (id 18121385497822902)
+- ep66 pa.tiktok: scheduled, due 2026-12-12T19:01:17.000Z

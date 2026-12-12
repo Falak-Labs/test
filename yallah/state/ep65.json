@@ -22,10 +22,12 @@
    "id": "6b1cad11669944ad5fac13d0",
    "channel": "6b0256a78541f09ecb5cf94e",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-12T16:01:44.000Z",
    "planned": "2026-12-12T18:00:00+02:00",
-   "created": "2026-12-12T02:10:22+00:00"
+   "created": "2026-12-12T02:10:22+00:00",
+   "sentAt": "2026-12-12T16:07:55.255Z",
+   "link": "https://tiktok.com/@yallahsaypa/video/7718449533251865886"
   },
   "pa.instagram": {
    "id": "18121385497822902",
