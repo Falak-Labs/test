@@ -1,0 +1,896 @@
+{
+"2026-12-09": {
+"_elevenlabs": {
+"first_time_unknown": 416384,
+"used": 416384
+},
+"build-it.ar.instagram": {
+"followers": 80,
+"media_count": 121,
+"recent_views": 7723
+},
+"build-it.ar.youtube": {
+"recent_views": 4896,
+"subscribers": 81
+},
+"build-it.en.instagram": {
+"followers": 214,
+"media_count": 140,
+"recent_views": 2549
+},
+"build-it.en.youtube": {
+"recent_views": 223,
+"subscribers": 69
+},
+"dark-told-me.ar.instagram": {
+"followers": 75,
+"media_count": 67,
+"recent_views": 2373
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 205,
+"subscribers": 8
+},
+"dark-told-me.en.instagram": {
+"followers": 33,
+"media_count": 67,
+"recent_views": 121
+},
+"dark-told-me.en.youtube": {
+"recent_views": 87,
+"subscribers": 20
+},
+"yallah-say.ma.instagram": {
+"followers": 3036,
+"media_count": 57,
+"recent_views": 10551
+},
+"yallah-say.ma.youtube": {
+"recent_views": 1017,
+"subscribers": 52
+},
+"yallah-say.pa.instagram": {
+"followers": 79,
+"media_count": 57,
+"recent_views": 2844
+},
+"yallah-say.pa.youtube": {
+"recent_views": 1074,
+"subscribers": 49
+}
+},
+"2026-12-10": {
+"_elevenlabs": {
+"first": 416384,
+"first_at": "2026-12-10T08:38:48Z",
+"used": 423304,
+"used_at": "2026-12-11T07:49:31Z"
+},
+"build-it.ar.instagram": {
+"followers": 81,
+"media_count": 129,
+"recent_views": 2772,
+"typical": {
+"reels": 151
+}
+},
+"build-it.ar.tiktok": {
+"followers": 331,
+"typical": {
+"videos": 129
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 4526,
+"subscribers": 83,
+"typical": {
+"long": 6,
+"shorts": 544
+}
+},
+"build-it.en.instagram": {
+"followers": 215,
+"media_count": 148,
+"recent_views": 3805,
+"typical": {
+"reels": 244
+}
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 167,
+"subscribers": 69,
+"typical": {
+"long": 0,
+"shorts": 26
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 82,
+"media_count": 70,
+"recent_views": 2622,
+"typical": {
+"reels": 173
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 21,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 43,
+"subscribers": 8,
+"typical": {
+"long": 1,
+"shorts": 1
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 34,
+"media_count": 70,
+"recent_views": 114,
+"typical": {
+"reels": 9
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 17,
+"typical": {
+"videos": 65
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 86,
+"subscribers": 20,
+"typical": {
+"long": 2,
+"shorts": 1
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3040,
+"media_count": 60,
+"recent_views": 9230,
+"typical": {
+"reels": 1204
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2110,
+"typical": {
+"videos": 118
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 792,
+"subscribers": 52,
+"typical": {
+"long": 1,
+"shorts": 2
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 80,
+"media_count": 60,
+"recent_views": 4085,
+"typical": {
+"reels": 148
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 22,
+"typical": {
+"videos": 98
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 133,
+"subscribers": 49,
+"typical": {
+"long": 7,
+"shorts": 3
+}
+}
+},
+"2026-12-11": {
+"_elevenlabs": {
+"first": 423304,
+"first_at": "2026-12-11T08:04:21Z",
+"used": 429402,
+"used_at": "2026-12-12T07:34:14Z"
+},
+"build-it.ar.instagram": {
+"followers": 82,
+"media_count": 139,
+"recent_views": 1529
+},
+"build-it.ar.tiktok": {
+"followers": 332,
+"typical": {
+"videos": 4
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 3708,
+"subscribers": 83
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 158,
+"recent_views": 2865
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1171,
+"typical": {
+"shorts": 20
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 87,
+"media_count": 73,
+"recent_views": 2653,
+"typical": {
+"reels": 170
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 21,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 45,
+"typical": {
+"long": 3,
+"shorts": 2
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 34,
+"media_count": 73,
+"recent_views": 179,
+"typical": {
+"reels": 9
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 17,
+"typical": {
+"videos": 73
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 85,
+"typical": {
+"long": 2
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3054,
+"media_count": 63,
+"recent_views": 10236,
+"typical": {
+"reels": 312
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2108,
+"typical": {
+"videos": 119
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 385,
+"typical": {
+"long": 1,
+"shorts": 3
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 84,
+"media_count": 63,
+"recent_views": 3012,
+"typical": {
+"reels": 146
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 22,
+"typical": {
+"videos": 75
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 135,
+"subscribers": 49,
+"typical": {
+"long": 7,
+"shorts": 2
+}
+}
+},
+"2026-12-12": {
+"_elevenlabs": {
+"first": 429402,
+"first_at": "2026-12-12T08:04:13Z",
+"used": 432411,
+"used_at": "2026-12-12T20:34:14Z"
+},
+"_tiktok": {
+"congratsengineer": {
+"followers": 288,
+"likes": 1510,
+"seen_at": "2026-12-12T20:34:14Z",
+"videos": [
+{
+"at": "2026-12-12T20:01:24Z",
+"id": "7718510143050091807",
+"title": "Drive at the right speed and every light turns green. 🚦 One light on its own mak",
+"views": 0
+},
+{
+"at": "2026-12-12T18:01:36Z",
+"id": "7718479268820307213",
+"title": "Your microwave door is full of holes, but the waves stay in. ⚡ Those waves heat ",
+"views": 0
+},
+{
+"at": "2026-12-12T16:02:27Z",
+"id": "7718448566162705678",
+"title": "Your camera has no idea how far away your cat is. 🐱 It sees only a flat picture,",
+"views": 1
+},
+{
+"at": "2026-12-12T14:01:25Z",
+"id": "7718417376013798670",
+"title": "One of the first webcams watched a coffee pot. ☕ People at a lab kept walking to",
+"views": 0
+},
+{
+"at": "2026-12-12T12:00:53Z",
+"id": "7718386315770842382",
+"title": "Your email can spot junk mail it has never seen before. 📧 Spammers beat any rule",
+"views": 1
+},
+{
+"at": "2026-12-12T09:59:31Z",
+"id": "7718355039147920670",
+"title": "A dentist helped invent cotton candy. 🍭 Sugar is hard little crystals, like sand",
+"views": 2
+},
+{
+"at": "2026-12-12T09:00:44Z",
+"id": "7718339890332716301",
+"title": "Four small metal bars bend every time you step on a bathroom scale. ⚖️ But bendi",
+"views": 0
+},
+{
+"at": "2026-12-12T08:00:24Z",
+"id": "7718324341192035615",
+"title": "The spray in your garage was first made to protect a rocket. 🚀 Rust needs water,",
+"views": 0
+},
+{
+"at": "2026-12-12T06:00:28Z",
+"id": "7718293436180204813",
+"title": "Frozen smoke is a real solid that is almost all empty space. 🌫️ Drying crushes a",
+"views": 2
+},
+{
+"at": "2026-12-12T04:00:33Z",
+"id": "7718262534800755982",
+"title": "One of your car's wheels spins faster every time you turn. 🚗 One engine turns bo",
+"views": 1
+},
+{
+"at": "2025-10-26T02:40:26Z",
+"id": "7565354793754821646"
+}
+]
+},
+"kef.tenbeni": {
+"followers": 332,
+"likes": 892,
+"seen_at": "2026-12-12T20:34:14Z",
+"videos": [
+{
+"at": "2026-12-12T12:29:46Z",
+"id": "7718393758777232654",
+"title": "الشريط اللاصق يطلع أشعة إكس لما تقشره في مكان ما فيه هوا! 🩻 الشريط مجرد بلاستيك ",
+"views": 4
+},
+{
+"at": "2026-12-12T09:29:32Z",
+"id": "7718347309464964365",
+"title": "أربع قطع معدن صغيرة تنحني كل ما تقف على ميزان الوزن! ⚖️ بس الانحناء مو رقم. على ",
+"views": 5
+},
+{
+"at": "2026-12-12T06:29:44Z",
+"id": "7718300978662870286",
+"title": "القلم الفسفوري ما فيه بطارية ومع كذا حبره يلمع! 🖍️ الحبر الأصفر العادي يغطي كلام",
+"views": 4
+},
+{
+"at": "2026-12-12T05:01:07Z",
+"id": "7718278140467957006",
+"title": "أول سماعة دكتور كانت ورق ملفوف! 📜 قبل أكثر من مئتين سنة دكتور ما قدر يحط أذنه عل",
+"views": 3
+},
+{
+"at": "2026-12-12T03:30:01Z",
+"id": "7718254663262276878",
+"title": "جهاز السمع يصفّر لنفس السبب اللي يخلّي مايك العرس يصفّر! 🎤 صوته يطلع من أذنك وير",
+"views": 2
+},
+{
+"at": "2026-12-12T00:30:18Z",
+"id": "7718208351280188702",
+"title": "أول أكسيد الكربون ما له لون ولا ريحة ولا طعم! 👃 النار أو الدفاية بدون هوا كفاية ",
+"views": 1
+},
+{
+"at": "2026-12-11T21:30:28Z",
+"id": "7718162007572090126",
+"title": "السونار بدأ كجهاز يكشف الشقوق داخل الحديد! 🔍 الصوت يرجع صدى من الشق، فجرب الأطبا",
+"views": 1
+},
+{
+"at": "2026-12-11T12:30:33Z",
+"id": "7718022872249191693",
+"title": "في الليل، قبل الإقلاع، يخفتون إضاءة الطيارة عن قصد! ✈️ عيونك تتأخر في التعود: لو",
+"views": 8
+},
+{
+"at": "2026-12-11T11:01:08Z",
+"id": "7717999832366861582",
+"title": "نافورة في دبي ترمي الموية أعلى من برج ثلاثين دور! ⛲ ضغط قوي يدفع الموية في فوهة ",
+"views": 14
+},
+{
+"at": "2026-12-11T09:30:22Z",
+"id": "7717976440511155469",
+"title": "مروحة السقف ما تبرّد الغرفة أبد! 🌀 هي بس تحرك الهوا. ريشها المايلة تدفع نسيم علي",
+"views": 2
+},
+{
+"at": "2026-10-11T07:20:33Z",
+"id": "7695306790200214542"
+}
+]
+},
+"thedarktoldme": {
+"followers": 17,
+"likes": 214,
+"seen_at": "2026-12-12T20:34:14Z",
+"videos": [
+{
+"at": "2026-12-12T17:08:30Z",
+"id": "7718465587449548046",
+"title": "Part 1/3 — Out in the Sharjah desert there is a whole village nobody lives in. P",
+"views": 7
+},
+{
+"at": "2026-12-12T00:04:46Z",
+"id": "7718201770861661453",
+"title": "Part 3/3 — Scholars say the eel pool was probably just a washing place that floo",
+"views": 9
+},
+{
+"at": "2026-12-11T21:03:31Z",
+"id": "7718155063885319437",
+"title": "Part 2/3 — A queen called Morning Sun, a woman in white at dusk, and treasure th",
+"views": 75
+},
+{
+"at": "2026-12-11T17:11:32Z",
+"id": "7718095283871157517",
+"title": "Part 1/3 — On a hill in Rabat there is a ruined city with a dark pool full of ee",
+"views": 0
+},
+{
+"at": "2026-12-11T00:04:09Z",
+"id": "7717830526853254430",
+"title": "Part 3/3 — Scholars say it was mostly a royal storehouse. So is Habs Kara haunte",
+"views": 83
+},
+{
+"at": "2026-12-10T21:04:37Z",
+"id": "7717784264498072846",
+"title": "Part 2/3 — Marks scratched in the stone, French scholars who got lost, and passa",
+"views": 75
+},
+{
+"at": "2026-12-10T17:12:30Z",
+"id": "7717724446223666445",
+"title": "Part 1/3 — Under the old city of Meknes, a staircase goes down into the dark. Pe",
+"views": 63
+},
+{
+"at": "2026-12-10T00:05:22Z",
+"id": "7717459754708192543",
+"title": "Part 3/3 — Archaeologists found temples, seals and coins under Failaka. Is it ha",
+"views": 74
+},
+{
+"at": "2026-12-09T21:04:22Z",
+"id": "7717413112961305870",
+"title": "Part 2/3 — A school corridor full of sand, a donkey of legend, a black dog with ",
+"views": 90
+},
+{
+"at": "2026-12-09T17:12:41Z",
+"id": "7717353407228464397",
+"title": "Part 1/3 — A Kuwaiti island with two thousand people, then one day everyone was ",
+"views": 88
+},
+{
+"at": "2026-11-22T04:02:09Z",
+"id": "7710841241566725133"
+}
+]
+},
+"thedarktoldmear": {
+"followers": 24,
+"likes": 233,
+"seen_at": "2026-12-12T20:34:14Z",
+"videos": [
+{
+"at": "2026-12-12T20:04:04Z",
+"id": "7718510829489966349",
+"title": "الجزء الثالث — باحثون جربوا كيف يدخل الرمل البيوت. فهل المدام مسكونة؟ تدخل البيت",
+"views": 64
+},
+{
+"at": "2026-12-12T17:32:40Z",
+"id": "7718471814766202126",
+"title": "الجزء الثاني — أم الدويس، أشهر جنية في حكايات الإمارات، وتحذيرات الجدات منها، حس",
+"views": 150
+},
+{
+"at": "2026-12-12T15:06:09Z",
+"id": "7718434059071933709",
+"title": "الجزء الأول — في صحرا الشارقة قرية كاملة ما يسكنها أحد. والناس يقولون إن أهلها م",
+"views": 180
+},
+{
+"at": "2026-12-11T20:06:11Z",
+"id": "7718140290728496414",
+"title": "الجزء الثالث — العلماء يقولون إن بركة الأنقليس غالبًا كانت مكان وضوء غرق بالماي.",
+"views": 122
+},
+{
+"at": "2026-12-11T17:33:31Z",
+"id": "7718100947112693005",
+"title": "الجزء الثاني — ملكة اسمها شمس الضحى، وامرأة بالأبيض وقت الغروب، وكنز يحرسه الجن،",
+"views": 106
+},
+{
+"at": "2026-12-11T15:07:51Z",
+"id": "7718063408293235982",
+"title": "الجزء الأول — على تلة في الرباط مدينة خربانة وفيها بركة غامقة مليانة أسماك أنقلي",
+"views": 121
+},
+{
+"at": "2026-12-10T20:05:28Z",
+"id": "7717769018588876046",
+"title": "الجزء الثالث — العلماء يقولون إنه كان مخزن للقصر الملكي في الأغلب. فهل حبس قارا ",
+"views": 92
+},
+{
+"at": "2026-12-10T17:34:08Z",
+"id": "7717730021737024782",
+"title": "الجزء الثاني — علامات محفورة في الحجر، وعلماء فرنسيون ضاعوا، وممرات سدّوها بالإس",
+"views": 82
+},
+{
+"at": "2026-12-10T15:11:45Z",
+"id": "7717693331584650509",
+"title": "الجزء الأول — تحت مدينة مكناس القديمة درج ينزل إلى الظلام، والناس يقولون إن السل",
+"views": 170
+},
+{
+"at": "2026-12-09T20:05:30Z",
+"id": "7717397943891905805",
+"title": "الجزء الثالث — علماء الآثار لقوا معابد وأختام وعملات تحت فيلكا. هل هي مسكونة، أو",
+"views": 81
+},
+{
+"at": "2026-11-22T04:08:03Z",
+"id": "7710842762723066911"
+}
+]
+},
+"yallah.say": {
+"followers": 2106,
+"likes": 3188,
+"seen_at": "2026-12-12T20:34:14Z",
+"videos": [
+{
+"at": "2026-12-11T21:30:58Z",
+"id": "7718162138715491598",
+"title": "الدرس 63 🔪 Knife فيها K ساكتة! فين هي؟ الكلمة الصعيبة: Knife = سكين بقا حتى للآخ",
+"views": 111
+},
+{
+"at": "2026-12-10T21:31:10Z",
+"id": "7717791105621773582",
+"title": "الدرس 60 🤝 Honest كتبدا ب H ولكن ما كتنطقش H! علاش؟ الكلمة الصعيبة: Honest = صاد",
+"views": 89
+},
+{
+"at": "2026-12-09T21:31:10Z",
+"id": "7717420020074171662",
+"title": "الدرس 57 🏠 Pizza فيها ZZ كتنطق TS! علاش؟ الكلمة الصعيبة: Pizza = بيتزا بقا حتى ل",
+"views": 73
+},
+{
+"at": "2026-12-08T21:30:58Z",
+"id": "7717048884693863693",
+"title": "الدرس 54 🏠 Listen فيها T ساكتة! شكون سكتها؟ الكلمة الصعيبة: Listen = سمع بقا حتى",
+"views": 140
+},
+{
+"at": "2026-12-07T21:30:48Z",
+"id": "7716677754107874574",
+"title": "الدرس 51 🏠 Machine فيها CH كتنطق SH! علاش؟ الكلمة الصعيبة: Machine = آلة بقا حتى",
+"views": 100
+},
+{
+"at": "2026-12-06T21:31:31Z",
+"id": "7716306853285596430",
+"title": "الدرس 48 🏠 Neighbour فيها GH ساكتين! شكون سكتهم؟ الكلمة الصعيبة: Neighbour = جار",
+"views": 194
+},
+{
+"at": "2026-12-06T18:32:26Z",
+"id": "7716260702842834189",
+"title": "الدرس 47 ⏰ Often واش كتنطقها بـ T؟ غلط! الكلمة الصعيبة: Often = غالبا بقا حتى لل",
+"views": 258
+},
+{
+"at": "2026-12-05T21:30:39Z",
+"id": "7715935543657303310",
+"title": "الدرس 45 🎸 Guitar فيها U وما كتنطقش! فين مشات؟ الكلمة الصعيبة: Guitar = جيتار بق",
+"views": 133
+},
+{
+"at": "2026-12-05T18:31:25Z",
+"id": "7715889356099095838",
+"title": "الدرس 44 🍪 Biscuit فيها 7 حروف وكتنطق بـ 6! أي حرف سكت؟ الكلمة الصعيبة: Biscuit ",
+"views": 134
+},
+{
+"at": "2026-12-04T21:32:25Z",
+"id": "7715564917805337870",
+"title": "الدرس 42 💼 Business ما فيها Z وكتنطق بـ Z! كيفاش؟ الكلمة الصعيبة: Business = تجا",
+"views": 71
+},
+{
+"at": "2026-11-23T14:33:02Z",
+"id": "7711374902502165774",
+"title": "الدرس 7 😋 كيفاش تقول راك جيعان بالإنجليزية؟ الكلمة الصعيبة ديال اليوم: Vegetable",
+"views": 52500
+},
+{
+"at": "2026-11-22T06:59:16Z",
+"id": "7710886883647065358",
+"title": "الدرس 2 🤝 كيفاش تعرّف براسك بالإنجليزية؟ Metcharfin = Nice to meet you الكلمة ال",
+"views": 18900
+}
+]
+},
+"yallahsaypa": {
+"followers": 23,
+"likes": 76,
+"seen_at": "2026-12-12T20:34:14Z",
+"videos": [
+{
+"at": "2026-12-12T19:05:04Z",
+"id": "7718495624668269838",
+"title": "الدرس 66 🍞 Bread EA بتنقرا E! كيف؟ الكلمة الصعيبة: Bread = خبز ضلك للآخر واكتبها",
+"views": 117
+},
+{
+"at": "2026-12-12T16:06:12Z",
+"id": "7718449533251865886",
+"title": "الدرس 65 🤝 Friend فيها I ما بتنقرا! كيف؟ الكلمة الصعيبة: Friend = صاحب ضلك للآخر",
+"views": 100
+},
+{
+"at": "2026-12-12T11:30:06Z",
+"id": "7718378381414386958",
+"title": "الدرس 64 😎 Handsome فيها D ساكتة! ليش؟ الكلمة الصعيبة: Handsome = وسيم ضلك للآخر",
+"views": 120
+},
+{
+"at": "2026-12-11T19:07:12Z",
+"id": "7718125088452726029",
+"title": "الدرس 63 🔪 Knife فيها K ساكتة! وين هي؟ الكلمة الصعيبة: Knife = سكين ضلك للآخر وا",
+"views": 45
+},
+{
+"at": "2026-12-11T16:08:06Z",
+"id": "7718078937355652382",
+"title": "الدرس 62 🎵 Whistle فيها T ساكتة! وين هي؟ الكلمة الصعيبة: Whistle = صفارة ضلك للآ",
+"views": 108
+},
+{
+"at": "2026-12-11T11:30:42Z",
+"id": "7718007451227819277",
+"title": "الدرس 61 🍬 Sugar فيها S بس بتنقرا SH! كيف؟ الكلمة الصعيبة: Sugar = سكر ضلك للآخر",
+"views": 25
+},
+{
+"at": "2026-12-10T19:07:00Z",
+"id": "7717753953697533198",
+"title": "الدرس 60 🤝 Honest بتبدا ب H بس ما بتنلفظ H! ليش؟ الكلمة الصعيبة: Honest = صادق ض",
+"views": 121
+},
+{
+"at": "2026-12-10T16:09:43Z",
+"id": "7717708266905570574",
+"title": "الدرس 59 📅 Wednesday فيها D ساكتة! وين هي؟ الكلمة الصعيبة: Wednesday = الأربعاء ",
+"views": 42
+},
+{
+"at": "2026-12-10T11:32:05Z",
+"id": "7717636720224685326",
+"title": "الدرس 58 🍫 Chocolate فيها 9 حروف وجزئين بس! كم جزء؟ الكلمة الصعيبة: Chocolate = ",
+"views": 50
+},
+{
+"at": "2026-12-09T19:06:59Z",
+"id": "7717382863674461453",
+"title": "الدرس 57 🏠 Pizza فيها ZZ بتنلفظ TS! ليش؟ الكلمة الصعيبة: Pizza = بيتزا ضلك للآخر",
+"views": 132
+},
+{
+"at": "2026-11-19T05:21:57Z",
+"id": "7709748551124059149"
+}
+]
+}
+},
+"build-it.ar.instagram": {
+"followers": 83,
+"media_count": 144,
+"recent_views": 1554,
+"typical": {
+"reels": 122
+}
+},
+"build-it.ar.tiktok": {
+"followers": 332,
+"typical": {
+"videos": 3
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 4323,
+"typical": {
+"long": 4,
+"shorts": 153
+}
+},
+"build-it.en.instagram": {
+"followers": 217,
+"media_count": 163,
+"recent_views": 4013,
+"typical": {
+"reels": 155
+}
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1330,
+"typical": {
+"long": 0,
+"shorts": 42
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 104,
+"media_count": 76,
+"recent_views": 5110,
+"typical": {
+"reels": 298
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 24,
+"typical": {
+"videos": 121
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 51,
+"typical": {
+"long": 3,
+"shorts": 1
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 35,
+"media_count": 74,
+"recent_views": 198,
+"typical": {
+"reels": 12
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 17,
+"typical": {
+"videos": 74
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 92,
+"typical": {
+"long": 2,
+"shorts": 1
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3052,
+"media_count": 65,
+"recent_views": 10303,
+"typical": {
+"reels": 1250
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2106,
+"typical": {
+"videos": 122
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 746,
+"typical": {
+"long": 0,
+"shorts": 2
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 88,
+"media_count": 66,
+"recent_views": 3074,
+"typical": {
+"reels": 153
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 23,
+"typical": {
+"videos": 100
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 1447,
+"typical": {
+"long": 6,
+"shorts": 1
+}
+}
+}
+}
