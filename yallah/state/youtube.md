@@ -148,3 +148,10 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Notes: Studio's today was Dec 10, so the dialog's default date was already Dec 11 (only the time typed, frame 1516x784: time field (624,442), heading (470,172)); the long also defaults to Dec 11 and 9:00/7:00 could be typed in the upload dialog, no edit-page fix needed. Details JS must fetch the sheet itself (window state may be lost).
 - hear.py's English model (deleted /home/claude/tts) now uses the turbo model in /home/claude/models. Running 6 check_final2 jobs at once got killed for memory: run them one at a time.
 - Queue ep61–63: ma TikTok caption no longer has "@" (hub finding: ma TikToks flagged potential spam); post_due.py keeps 800 chars of Buffer error text. Instagram of ep61–63 should go via Meta API (first live test Dec 11 13:00 UTC).
+
+## Day 22 (Dec 12) — scheduled by the Video Hub project, lessons 64–66 (Handsome / Friend / Bread)
+- ma: 64 euRaFBTFX6w (5:00), 65 vInzAUw_wPM (10:30), 66 P5vyBCbs09Q (13:30), long eMMt7iktKeo (9:00)
+- pa: 64 zrktkIZ5Xzo (3:30), 65 uE__K_0tpbc (8:00), 66 0MYPGruxGMc (11:00), long Ck4nlHbbOzg (7:00)
+- Dec 11 pa videos verified Public. All 8 Dec 12 videos scheduled at the times above.
+- Studio change (Dec 11 evening PT): typing the time (insertText) no longer sticks, every ma upload landed at 12:00 AM; fixed on /video/<id>/edit. What works: click the time input, wait, click the tp-yt-paper-item whose text is the time (a list of 96 quarter hours); retry once if the list is not open yet. Same list in the edit page's visibility popup (#save-button, then ytcp-button#save).
+- Uploads took ~8 min per Short ("processing is taking longer than expected").
