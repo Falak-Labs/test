@@ -10,6 +10,15 @@
    "created": "2026-12-11T01:29:42+00:00",
    "link": "https://tiktok.com/@congratsengineer/video/7718139196052966670",
    "sentAt": "2026-12-11T20:03:15.086Z"
+  },
+  "ar.tiktok": {
+   "id": "6b1cec53eb81417f37f2d6d7",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-13T06:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-12T06:40:16+00:00"
   }
  }
 }
