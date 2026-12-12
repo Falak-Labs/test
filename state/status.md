@@ -1,4 +1,4 @@
-# Post status 2026-12-12T08:57:51+00:00
+# Post status 2026-12-12T11:13:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -249,9 +249,9 @@
 | ep146-highlighter | en.instagram | not created |  |  |
 | ep146-highlighter | en.tiktok | sent |  | 2026-12-11T07:02:25.158Z https://tiktok.com/@congratsengineer/video/7717938047488150797 |
 | ep147-bathscale | ar.instagram | not created |  |  |
-| ep147-bathscale | ar.tiktok | scheduled |  | 2026-12-12T09:30:00.000Z |
+| ep147-bathscale | ar.tiktok | sent |  | 2026-12-12T09:31:23.357Z https://tiktok.com/@kef.tenbeni/video/7718347309464964365 |
 | ep147-bathscale | en.instagram | not created |  |  |
-| ep147-bathscale | en.tiktok | scheduled | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-12T09:00:00.000Z |
+| ep147-bathscale | en.tiktok | sent |  | 2026-12-12T09:02:36.210Z https://tiktok.com/@congratsengineer/video/7718339890332716301 |
 | ep148-tapexray | ar.instagram | not created |  |  |
 | ep148-tapexray | ar.tiktok | scheduled |  | 2026-12-12T12:30:00.000Z |
 | ep148-tapexray | en.instagram | not created |  |  |
@@ -270,7 +270,9 @@
 | ep150-shampoo | ar.tiktok | scheduled |  | 2026-12-12T18:30:00.000Z |
 | ep150-shampoo | en.instagram | not created |  |  |
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://tiktok.com/@congratsengineer/video/7718015468786765069 |
+| ep151-bikechain | ar.instagram | not created |  |  |
 | ep151-bikechain | ar.tiktok | scheduled |  | 2026-12-12T21:30:00.000Z |
+| ep151-bikechain | en.instagram | not created |  |  |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://tiktok.com/@congratsengineer/video/7718046638668827918 |
 | ep152-nightmirror | ar.tiktok | scheduled |  | 2026-12-13T00:30:00.000Z |
 | ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://tiktok.com/@congratsengineer/video/7718077656062856462 |
@@ -282,6 +284,7 @@
 | ep155-plasmaball | en.tiktok | sent |  | 2026-12-11T22:02:16.339Z https://tiktok.com/@congratsengineer/video/7718169918234971406 |
 | ep156-soapbubble | ar.tiktok | scheduled |  | 2026-12-13T12:30:00.000Z |
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://tiktok.com/@congratsengineer/video/7718200935348014350 |
+| ep157-studfinder | ar.tiktok | scheduled |  | 2026-12-13T15:30:00.000Z |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://tiktok.com/@congratsengineer/video/7718231558502550797 |
 | ep158-differential | en.tiktok | sent |  | 2026-12-12T04:02:30.386Z https://tiktok.com/@congratsengineer/video/7718262534800755982 |
 | ep159-aerogel | en.tiktok | sent |  | 2026-12-12T06:01:28.677Z https://tiktok.com/@congratsengineer/video/7718293436180204813 |
@@ -292,7 +295,7 @@
 | ep16-bridge | en.tiktok | sent |  | 2026-11-12T02:17:42.977Z https://www.tiktok.com/@congratsengineer/video/7707102974220225806?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | en.youtube | sent |  | 2026-11-11T17:40:11.085Z https://www.youtube.com/shorts/3A8ovnXV9gE |
 | ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://tiktok.com/@congratsengineer/video/7718324341192035615 |
-| ep161-cottoncandy | en.tiktok | scheduled |  | 2026-12-12T10:00:00.000Z |
+| ep161-cottoncandy | en.tiktok | sent |  | 2026-12-12T10:01:59.561Z https://tiktok.com/@congratsengineer/video/7718355039147920670 |
 | ep162-spamfilter | en.tiktok | scheduled |  | 2026-12-12T12:00:00.000Z |
 | ep163-webcam | en.tiktok | scheduled |  | 2026-12-12T14:00:00.000Z |
 | ep164-autofocus | en.tiktok | scheduled |  | 2026-12-12T16:00:00.000Z |
@@ -307,6 +310,8 @@
 | ep17-vending | en.instagram | sent |  | 2026-11-10T17:41:03.314Z https://www.instagram.com/reel/DfkdtXIOXq5/ |
 | ep17-vending | en.tiktok | sent |  | 2026-11-12T02:18:42.138Z https://www.tiktok.com/@congratsengineer/video/7707103247839841549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
+| ep170-ups | en.tiktok | scheduled |  | 2026-12-13T04:00:00.000Z |
+| ep171-tuningfork | en.tiktok | scheduled |  | 2026-12-13T06:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |
