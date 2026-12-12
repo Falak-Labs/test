@@ -1,4 +1,4 @@
-# Yallah Say: posts that need another method, checked 2026-12-10T16:39:05+00:00
+# Yallah Say: posts that need another method, checked 2026-12-12T01:56:35+00:00
 
 Buffer did not post these. studio = YouTube Studio in the owner's Chrome (/YOUTUBE_STUDIO_UPLOAD.md); browser = the
 platform's own site in the owner's Chrome. When one of them goes out, note its link in state/youtube.md or here.
@@ -19,4 +19,7 @@ platform's own site in the owner's Chrome. When one of them goes out, note its l
 - ep55 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep56 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep58 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
+- ep59 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
+- ep61 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
+- ep62 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep10 pa.youtube: Buffer could not publish it: {'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.',  Next: studio.

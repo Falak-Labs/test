@@ -19,7 +19,7 @@
    "dueAt": "2026-12-04T18:31:36.000Z",
    "planned": "2026-12-04T18:30:00+00:00",
    "created": "2026-12-04T08:42:27+00:00",
-   "error": "{'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok updat"
+   "error": "{'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}"
   },
   "pa.instagram": {
    "id": "6b127cf6cdf2d3a04141d909",

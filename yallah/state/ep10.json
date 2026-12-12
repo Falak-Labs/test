@@ -8,7 +8,7 @@
    "dueAt": "2026-11-24T13:02:41.000Z",
    "planned": "2026-11-24T13:00:00+00:00",
    "created": "2026-11-23T22:22:19+00:00",
-   "error": "{'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.', 'rawError': \"Looks like you've hit the limit of 2 posts per 24 hours.\", 'supportUrl': 'https://support.buffer.com/articles/daily-posting-lim"
+   "error": "{'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.', 'rawError': \"Looks like you've hit the limit of 2 posts per 24 hours.\", 'supportUrl': 'https://support.buffer.com/articles/daily-posting-limits-kJ0JtpsdvD?utm_source=buffer&utm_medium=error-message-link&utm_campaign=error-message'}"
   },
   "ma.instagram": {
    "id": "6b04bc9cc0a1a00006e80ace",
@@ -40,7 +40,7 @@
    "dueAt": "2026-11-24T11:32:25.000Z",
    "planned": "2026-11-24T13:30:00+02:00",
    "created": "2026-11-23T22:22:19+00:00",
-   "error": "{'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.', 'rawError': \"Looks like you've hit the limit of 2 posts per 24 hours.\", 'supportUrl': 'https://support.buffer.com/articles/daily-posting-lim"
+   "error": "{'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.', 'rawError': \"Looks like you've hit the limit of 2 posts per 24 hours.\", 'supportUrl': 'https://support.buffer.com/articles/daily-posting-limits-kJ0JtpsdvD?utm_source=buffer&utm_medium=error-message-link&utm_campaign=error-message'}"
   },
   "pa.instagram": {
    "id": "6b04bc9ef72f10e188399d10",
