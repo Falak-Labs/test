@@ -1,0 +1,7 @@
+shelflabel_ar_sa: 77.30s, 2319 frames
+cover out/shelflabel_ar_sa/cover.png: ['بطاقة', 'سعر ذكية'] (frame 0 of the video)
+video done in 363s
+audio done
+final out/shelflabel_ar_sa/shelflabel_ar_sa_final.mp4
+QA  duration 77.30s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2319
+QA sheet out/shelflabel_ar_sa/qa_sheet.png

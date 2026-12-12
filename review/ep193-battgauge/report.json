@@ -1,0 +1,234 @@
+{
+ "slug": "ep193-battgauge",
+ "kit": "battgauge",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your phone shows forty percent but no fuel tank hides inside the battery.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how can a phone know how much charge it has left?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a tiny chip called a fuel gauge reads the voltage, because a full battery pushes harder than an empty one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the voltage sags when you play a game and bounces back when you stop.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the chip also counts the charge going in and out, like a bank balance.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a count needs a starting point, and an old battery holds less than a new one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So every full charge teaches the chip the real size of the battery again, and that shows its health.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But heat wears a battery out faster, so that full size keeps shrinking.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the chip keeps a record, and a laptop report shows the size it had next to the size it has now.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the price tag that changes by itself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A battery gauge is a careful guess: it reads the voltage, counts the charge, and keeps learning the size.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "One study of real phones found that more than half had already lost some of their full charge.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a battery gauge yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why your phone at one percent always begs for two more minutes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.4,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/222",
+   "mix_lines_off": [
+    "L 1 2 diff  | Your phone shows 40% but no fuel tank hides inside the battery.",
+    "L 6 2 diff  | But account needs a starting point, and an old battery holds less than a new one.",
+    "L14 1 diff  | Now you know why your phone at 1% always begs for 2 more minutes."
+   ],
+   "size_mb": 9.8,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "جوالك يقول أربعين بالمية وما فيه مؤشر بنزين داخل البطارية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف الجوال يعرف كم باقي في بطاريته؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فيه شريحة صغيرة تقرا الجهد، لأن البطارية المليانة تدفع أقوى من الفاضية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الجهد ينزل لما تلعب، ويرجع يرتفع لما توقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالشريحة تعد الشحنة اللي تدخل وتطلع، زي رصيد البنك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس العد يبي نقطة بداية، والبطارية القديمة تشيل أقل من الجديدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فكل شحنة كاملة تعلم الشريحة حجم البطارية الحقيقي، وهذا يبين صحتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الحرارة تتعب البطارية أسرع، عشان كذا حجمها يقعد ينقص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالشريحة تحفظ سجل، وتقرير اللابتوب يقارن حجمها القديم بحجمها اليوم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني بطاقة السعر اللي تتغير لحالها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "مقياس البطارية تخمين ذكي. يقرا الجهد، ويعد الشحنة، ويتعلم الحجم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "ودراسة على جوالات حقيقية لقت إن أكثر من نصها خسرت شي من شحنتها الكاملة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مقياس بطارية بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا لما يوصل جوالك واحد بالمية، تقوله: بس دقيقتين بعد!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.97,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 9.8,
+   "cover": true
+  }
+ }
+}
