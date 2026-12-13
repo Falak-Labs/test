@@ -1,4 +1,4 @@
-# Post status 2026-12-13T19:31:05+00:00
+# Post status 2026-12-13T20:12:10+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -225,7 +225,7 @@
 | ep140-cabinlights | en.instagram | not created |  |  |
 | ep140-cabinlights | en.tiktok | sent |  | 2026-12-10T06:35:56.556Z https://www.tiktok.com/@congratsengineer/video/7717560177251126542?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep141-contrail | ar.instagram | not created |  |  |
-| ep141-contrail | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-12T02:00:00.000Z |
+| ep141-contrail | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T12:30:00.000Z |
 | ep141-contrail | en.instagram | not created |  |  |
 | ep141-contrail | en.tiktok | sent |  | 2026-12-10T06:35:56.417Z https://www.tiktok.com/@congratsengineer/video/7717560022133181710?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep142-stethoscope | ar.instagram | not created |  |  |
@@ -328,7 +328,9 @@
 | ep163-webcam | ar.tiktok | scheduled |  | 2026-12-14T09:30:00.000Z |
 | ep163-webcam | en.instagram | not created |  |  |
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep164-autofocus | ar.instagram | not created |  |  |
 | ep164-autofocus | ar.tiktok | scheduled |  | 2026-12-14T12:30:00.000Z |
+| ep164-autofocus | en.instagram | not created |  |  |
 | ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
 | ep165-faradaycage | ar.tiktok | scheduled |  | 2026-12-14T15:30:00.000Z |
 | ep165-faradaycage | en.tiktok | sent |  | 2026-12-12T18:04:15.379Z https://tiktok.com/@congratsengineer/video/7718479268820307213 |
@@ -350,7 +352,7 @@
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
 | ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
-| ep178-mouse | en.tiktok | scheduled |  | 2026-12-13T20:00:00.000Z |
+| ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
 | ep179-selfcheckout | en.tiktok | scheduled |  | 2026-12-13T22:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -365,6 +367,7 @@
 | ep184-photofinish | en.tiktok | scheduled |  | 2026-12-14T08:00:00.000Z |
 | ep185-spacesignal | en.tiktok | scheduled |  | 2026-12-14T10:00:00.000Z |
 | ep186-enginevalve | en.tiktok | scheduled |  | 2026-12-14T12:00:00.000Z |
+| ep187-shopgate | en.tiktok | scheduled |  | 2026-12-14T14:00:00.000Z |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
 | ep19-dam | ar.tiktok | sent |  | 2026-11-12T06:01:18.759Z https://www.tiktok.com/@kef.tenbeni/video/7707160795318127885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.youtube | sent |  | 2026-11-11T18:10:08.829Z https://www.youtube.com/shorts/8OyBWYQxH-Q |
@@ -783,3 +786,4 @@
 | sm09 | en.tiktok | sent |  | 2026-11-30T20:17:05.129Z https://www.tiktok.com/@congratsengineer/video/7714060708857548046?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm10 | en.instagram | sent |  | 2026-12-01T20:18:47.778Z https://www.instagram.com/reel/Dga0Qo3BDhH/ |
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| sm21 | en.tiktok | scheduled |  | 2026-12-13T20:13:56.000Z |
