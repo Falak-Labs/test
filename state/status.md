@@ -1,4 +1,4 @@
-# Post status 2026-12-13T05:03:33+00:00
+# Post status 2026-12-13T07:19:38+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -283,7 +283,7 @@
 | ep153-polarized | en.instagram | not created |  |  |
 | ep153-polarized | en.tiktok | sent |  | 2026-12-11T18:04:21.769Z https://www.tiktok.com/@congratsengineer/video/7718108563809324301?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep154-freezerburn | ar.instagram | not created |  |  |
-| ep154-freezerburn | ar.tiktok | scheduled |  | 2026-12-13T06:30:00.000Z |
+| ep154-freezerburn | ar.tiktok | sent |  | 2026-12-13T06:32:09.251Z https://tiktok.com/@kef.tenbeni/video/7718672105239285006 |
 | ep154-freezerburn | en.instagram | not created |  |  |
 | ep154-freezerburn | en.tiktok | sent |  | 2026-12-11T20:03:15.086Z https://www.tiktok.com/@congratsengineer/video/7718139196052966670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep155-plasmaball | ar.instagram | not created |  |  |
@@ -302,7 +302,9 @@
 | ep158-differential | ar.tiktok | scheduled |  | 2026-12-13T18:30:00.000Z |
 | ep158-differential | en.instagram | not created |  |  |
 | ep158-differential | en.tiktok | sent |  | 2026-12-12T04:02:30.386Z https://www.tiktok.com/@congratsengineer/video/7718262534800755982?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep159-aerogel | ar.instagram | not created |  |  |
 | ep159-aerogel | ar.tiktok | scheduled |  | 2026-12-13T21:30:00.000Z |
+| ep159-aerogel | en.instagram | not created |  |  |
 | ep159-aerogel | en.tiktok | sent |  | 2026-12-12T06:01:28.677Z https://www.tiktok.com/@congratsengineer/video/7718293436180204813?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | ar.instagram | sent |  | 2026-11-10T17:31:28.621Z https://www.instagram.com/reel/Dfkcm_ztD_E/ |
 | ep16-bridge | ar.tiktok | sent |  | 2026-11-12T03:46:45.494Z https://www.tiktok.com/@kef.tenbeni/video/7707125917608430861?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -314,6 +316,7 @@
 | ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://www.tiktok.com/@congratsengineer/video/7718324341192035615?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep161-cottoncandy | ar.tiktok | scheduled |  | 2026-12-14T03:30:00.000Z |
 | ep161-cottoncandy | en.tiktok | sent |  | 2026-12-12T10:01:59.561Z https://www.tiktok.com/@congratsengineer/video/7718355039147920670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep162-spamfilter | ar.tiktok | scheduled |  | 2026-12-14T06:30:00.000Z |
 | ep162-spamfilter | en.tiktok | sent |  | 2026-12-12T12:03:46.515Z https://www.tiktok.com/@congratsengineer/video/7718386315770842382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
@@ -329,7 +332,7 @@
 | ep17-vending | en.tiktok | sent |  | 2026-11-12T02:18:42.138Z https://www.tiktok.com/@congratsengineer/video/7707103247839841549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
 | ep170-ups | en.tiktok | sent |  | 2026-12-13T04:02:25.766Z https://tiktok.com/@congratsengineer/video/7718633592657628429 |
-| ep171-tuningfork | en.tiktok | scheduled |  | 2026-12-13T06:00:00.000Z |
+| ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
 | ep172-swampcooler | en.tiktok | scheduled |  | 2026-12-13T08:00:00.000Z |
 | ep173-carbattery | en.tiktok | scheduled |  | 2026-12-13T10:00:00.000Z |
 | ep174-doorcloser | en.tiktok | scheduled |  | 2026-12-13T12:00:00.000Z |
@@ -345,6 +348,7 @@
 | ep18-metro | en.tiktok | sent |  | 2026-11-12T02:19:42.556Z https://www.tiktok.com/@congratsengineer/video/7707103512072572173?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
 | ep180-moonlander | en.tiktok | scheduled |  | 2026-12-14T00:00:00.000Z |
+| ep181-chessclock | en.tiktok | scheduled |  | 2026-12-14T02:00:00.000Z |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
 | ep19-dam | ar.tiktok | sent |  | 2026-11-12T06:01:18.759Z https://www.tiktok.com/@kef.tenbeni/video/7707160795318127885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.youtube | sent |  | 2026-11-11T18:10:08.829Z https://www.youtube.com/shorts/8OyBWYQxH-Q |
