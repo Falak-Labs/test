@@ -6468,3 +6468,4 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Test 2: qcut.py autodoor ep197-autodoor "كيف باب المحل يعرف إنك جاي؟" -> media/ep197-autodoor-q-ar.mp4, 31.3 s. posts/ep197-autodoor-q.yml: Arabic only, IG 17:00Z Dec 15 (09:00 PT), TikTok 18:30Z Dec 19, YouTube via the desk.
 - Videos and covers copied to the hub's project files build-it/2026-12-15/.
 - NEXT RUN (Mon Dec 14): builds 199-201 (198 promises 199 ABS). Tue Dec 15 evening is blocked by 197-q's IG at 09:00 PT, so the first free day is Wed Dec 16 (midday slots). Test 1 day 4 (last) = Dec 16. TikTok after EN 12:00Z Dec 15, AR 18:30Z Dec 19.
+- 157 retry (run 49166835235, 21:35Z): refused "Scheduled posts limit reached" (the post runs keep the Arabic queue topped up at 10 with the catch-up 160-176). 157 and 158 stay "error": the next run requeues them at 03:30Z and 06:30Z Dec 19 (kept free) once the queue has room.
