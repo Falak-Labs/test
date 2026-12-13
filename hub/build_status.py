@@ -189,7 +189,8 @@ def fixed_time(ep, platform, lang):
 
 
 def queue_items(src, langs):
-    """Yield (slug, lang, platform, at, held) for every queued post."""
+    """Yield (slug, lang, platform, at, held, direct) for every queued post. direct: the project's own poster sends
+    this one straight to the platform, so no handover to Buffer will ever show in a state file."""
     fmt = src.get("format")
     for path in sorted(glob.glob(os.path.join(ROOT, src["glob"]))):
         slug = os.path.splitext(os.path.basename(path))[0]
@@ -205,7 +206,7 @@ def queue_items(src, langs):
                     continue
                 for platform in PLATFORMS:
                     t = fixed_time(ep, platform, lang) or parse_time(ep.get("date"))
-                    yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold
+                    yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold, False
         elif fmt in ("json-queue", "hub-queue"):
             j = load_yaml(path) if path.endswith((".yml", ".yaml")) else load_json(path)
             slug = j.get("slug") or j.get("id") or slug
@@ -214,9 +215,21 @@ def queue_items(src, langs):
                 if not isinstance(d, dict):
                     continue
                 at = d.get("at")
-                for platform in d.get("platforms") or ("instagram", "tiktok"):
-                    t = at.get(platform) if isinstance(at, dict) else at
-                    yield slug, lang, platform, parse_time(t), platform in (d.get("hold") or [])
+                # platforms is the item's list for Buffer: an empty one means nothing goes through Buffer
+                # (yallah/post_due.py), only a missing one means the usual two
+                listed = d.get("platforms")
+                platforms = list(listed) if isinstance(listed, (list, tuple)) else ["instagram", "tiktok"]
+                # The Dark Told Me's reels go straight to Instagram (scary/ig_post.py): such an item says
+                # "ig_direct": true and leaves Instagram out of that list
+                direct = bool(d.get("ig_direct"))
+                if direct and "instagram" not in platforms:
+                    platforms.append("instagram")
+                for platform in platforms:
+                    own = direct and platform == "instagram"
+                    # a platform may keep a time of its own, at_<platform> (post_due.py) or at: {<platform>: ...};
+                    # the direct poster reads the item's at: only
+                    t = at if own else d.get("at_" + platform) or (at.get(platform) if isinstance(at, dict) else at)
+                    yield slug, lang, platform, parse_time(t), platform in (d.get("hold") or []), own
 
 
 _REPO_FILES = {}
@@ -252,6 +265,25 @@ def enqueue(acc, t, slug, via):
     acc.setdefault("queue_times", []).append((t, slug, via))
     if not acc["next_post"] or t < parse_time(acc["next_post"]["at"]):
         acc["next_post"] = {"slug": slug, "at": iso(t), "via": via}
+
+
+def note_failure(acc, slug, ev, when):
+    """One failed post on the account, if it failed in the last 24 hours: the count, the reason, the newest error."""
+    if not when or NOW - when > dt.timedelta(hours=24):
+        return
+    acc["failed_24h"] += 1
+    if ev.get("requeued"):                         # refused, and already given a new time by its project
+        acc["requeued_24h"] = acc.get("requeued_24h", 0) + 1
+    msg, detail = error_parts(ev.get("error"))
+    if not acc["last_error"] or when >= parse_time(acc["last_error"]["at"]):
+        acc["last_error"] = {"slug": slug, "at": iso(when), "error": msg[:200]}
+        if detail:                                 # the platform's own words, where the poster kept them
+            acc["last_error"]["detail"] = detail[:300]
+        if ev.get("requeued"):
+            acc["last_error"]["requeued"] = True
+    why = first_sentence(msg) or "no reason recorded"
+    acc.setdefault("fail_reasons", {})
+    acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
 
 
 def settle(acc, proofs):
@@ -944,21 +976,7 @@ def build_project(entry, online=True):
             elif ev["status"] in WAITING and t:
                 enqueue(acc, t, slug, ev["via"])
             elif ev["status"] == "error":
-                tt = ev["tried"] or t
-                if tt and NOW - tt <= dt.timedelta(hours=24):
-                    acc["failed_24h"] += 1
-                    if ev.get("requeued"):         # refused, and already given a new time by its project
-                        acc["requeued_24h"] = acc.get("requeued_24h", 0) + 1
-                    msg, detail = error_parts(ev["error"])
-                    if not acc["last_error"] or tt >= parse_time(acc["last_error"]["at"]):
-                        acc["last_error"] = {"slug": slug, "at": iso(tt), "error": msg[:200]}
-                        if detail:                 # the platform's own words, where the poster kept them
-                            acc["last_error"]["detail"] = detail[:300]
-                        if ev.get("requeued"):
-                            acc["last_error"]["requeued"] = True
-                    why = first_sentence(msg) or "no reason recorded"
-                    acc.setdefault("fail_reasons", {})
-                    acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
+                note_failure(acc, slug, ev, ev["tried"] or t)
     ledger = src.get("youtube_ledger")
     if ledger:                                    # Build-It's own record of Studio uploads
         by_name = {(v or {}).get("account_name", "").lower(): k for k, v in (p.get("langs") or {}).items()}
@@ -979,18 +997,33 @@ def build_project(entry, online=True):
     oldest_first = {b.get("platform") or "instagram" for b, _ in backlogs}
     q = src.get("queue")
     if q:
-        for slug, lang, platform, t, held in queue_items(q, langs):
+        for slug, lang, platform, t, held, direct in queue_items(q, langs):
             if platform in oldest_first:
                 continue                          # counted below, by its own poster's rules
             acc = accounts.get(f"{lang}.{platform}")
-            if acc is None or held or not t or t < NOW - dt.timedelta(hours=2):
+            if acc is None or held or not t:
                 continue
-            if seen.get((slug, lang, platform)) in SENT | WAITING:
-                continue
+            status = seen.get((slug, lang, platform))
             ev = evs.get((slug, lang, platform)) or {}
+            # A state entry that keeps no time of its own could not be placed by the loop above (The Dark Told Me's
+            # Instagram state has a time only once the reel is published): the queue's time stands for it
+            undated = bool(ev) and not ev.get("at") and not ev.get("tried")
+            if undated and status == "error" and t <= NOW:
+                note_failure(acc, slug, ev, t)    # it failed at its time, and it is not the next post
+                continue
+            if status in SENT or (status in WAITING and not undated):
+                continue                          # counted above
+            if t < NOW - dt.timedelta(hours=2):
+                # Due, and no state file says that it went out or failed: where the poster would have written exactly
+                # that (a direct post, or one it had started on), the platform's own list decides (judge)
+                unknown = (direct and status is None) or (undated and status in WAITING)
+                if unknown and platform in ("tiktok", "instagram") and NOW - t <= dt.timedelta(hours=72):
+                    acc.setdefault("due_recent", {}).setdefault(slug, iso(t))
+                continue
             if ev.get("status") == "error" and ev.get("id"):
                 continue                          # refused after the handover: it is a failure, not the next post
-            enqueue(acc, t, slug, "queue")
+            started = undated and status in WAITING     # in its poster's hands already, waiting for its time
+            enqueue(acc, t, slug, ev.get("via") or "queue" if started else "queue")
     for b, cfg in backlogs:
         count_backlog(b, cfg, langs, accounts, evs)
     # YouTube: public feed of each channel (covers Studio uploads that no state file records)
