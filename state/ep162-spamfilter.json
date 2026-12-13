@@ -19,6 +19,24 @@
    "dueAt": "2026-12-14T06:30:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-13T07:19:20+00:00"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18123317357048937",
+   "link": "https://www.instagram.com/reel/Dg5NGxqs8BA/",
+   "sentAt": "2026-12-13T15:31:35+00:00",
+   "dueAt": "2026-12-08T19:00:00+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "17923941177536918",
+   "link": "https://www.instagram.com/reel/Dg5NPz6Jucg/",
+   "sentAt": "2026-12-13T15:32:49+00:00",
+   "dueAt": "2026-12-08T14:00:00+00:00"
   }
  }
 }
