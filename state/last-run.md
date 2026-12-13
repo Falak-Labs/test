@@ -1,4 +1,4 @@
-# Last posting run 2026-12-13T13:19:13+00:00
+# Last posting run 2026-12-13T15:38:28+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -295,10 +295,9 @@
 - sm17 ar.tiktok: on hold in posts/sm17.yml
 - ep164-autofocus en.youtube: on hold in posts/ep164-autofocus.yml
 - ep164-autofocus ar.youtube: on hold in posts/ep164-autofocus.yml
-- ep164-autofocus ar.tiktok: scheduled (Mon 14 Dec 12:30 UTC) id 6b1e9b55bee0e9daaee1c1ff
 - ep165-faradaycage en.youtube: on hold in posts/ep165-faradaycage.yml
 - ep165-faradaycage ar.youtube: on hold in posts/ep165-faradaycage.yml
-- ep165-faradaycage ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep165-faradaycage ar.tiktok: scheduled (Mon 14 Dec 15:30 UTC) id 6b1ebbf64e5641fbcccf053c
 - ep166-greenwave en.youtube: on hold in posts/ep166-greenwave.yml
 - ep166-greenwave ar.youtube: on hold in posts/ep166-greenwave.yml
 - ep166-greenwave ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -366,11 +365,10 @@
 - ep183-railgauge ar.youtube: on hold in posts/ep183-railgauge.yml
 - ep183-railgauge ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep184-photofinish en.youtube: on hold in posts/ep184-photofinish.yml
-- ep184-photofinish en.tiktok: scheduled (Mon 14 Dec 08:00 UTC) id 6b1e9b57cc218f1d97a83153
 - ep184-photofinish ar.youtube: on hold in posts/ep184-photofinish.yml
 - ep184-photofinish ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep185-spacesignal en.youtube: on hold in posts/ep185-spacesignal.yml
-- ep185-spacesignal en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep185-spacesignal en.tiktok: scheduled (Mon 14 Dec 10:00 UTC) id 6b1ebbf84e5641fbcccf053d
 - ep185-spacesignal ar.youtube: on hold in posts/ep185-spacesignal.yml
 - ep185-spacesignal ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep186-enginevalve en.youtube: on hold in posts/ep186-enginevalve.yml
@@ -417,5 +415,5 @@
 - ep195-mirage ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep195-mirage-q ar.youtube: on hold in posts/ep195-mirage-q.yml
 - ep195-mirage-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=895, "24h"; r=587; t=78251, "30d"; r=2522; t=2308421; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=587; t=78253, "30d"; r=2546; t=2315923; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=577; t=69899, "30d"; r=2512; t=2300069; ratelimit-policy="15m"; q=1
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=577; t=69900, "30d"; r=2536; t=2307570; ratelimit-policy="15m"; q=1
