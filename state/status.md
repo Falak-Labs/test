@@ -1,4 +1,4 @@
-# Post status 2026-12-13T01:22:45+00:00
+# Post status 2026-12-13T02:49:16+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -294,7 +294,9 @@
 | ep156-soapbubble | ar.tiktok | scheduled |  | 2026-12-13T12:30:00.000Z |
 | ep156-soapbubble | en.instagram | not created |  |  |
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://www.tiktok.com/@congratsengineer/video/7718200935348014350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep157-studfinder | ar.instagram | not created |  |  |
 | ep157-studfinder | ar.tiktok | scheduled |  | 2026-12-13T15:30:00.000Z |
+| ep157-studfinder | en.instagram | not created |  |  |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://www.tiktok.com/@congratsengineer/video/7718231558502550797?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep158-differential | ar.tiktok | scheduled |  | 2026-12-13T18:30:00.000Z |
 | ep158-differential | en.tiktok | sent |  | 2026-12-12T04:02:30.386Z https://www.tiktok.com/@congratsengineer/video/7718262534800755982?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -316,7 +318,7 @@
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
-| ep169-rangehood | en.tiktok | scheduled |  | 2026-12-13T02:00:00.000Z |
+| ep169-rangehood | en.tiktok | sent |  | 2026-12-13T02:02:00.949Z https://tiktok.com/@congratsengineer/video/7718602720868846861 |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
 | ep17-vending | ar.tiktok | sent |  | 2026-11-12T04:32:07.009Z https://www.tiktok.com/@kef.tenbeni/video/7707137547444555022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | ar.youtube | sent |  | 2026-11-11T17:50:08.973Z https://www.youtube.com/shorts/IPfPIvHICaU |
@@ -332,6 +334,7 @@
 | ep176-container | en.tiktok | scheduled |  | 2026-12-13T16:00:00.000Z |
 | ep177-powerline | en.tiktok | scheduled |  | 2026-12-13T18:00:00.000Z |
 | ep178-mouse | en.tiktok | scheduled |  | 2026-12-13T20:00:00.000Z |
+| ep179-selfcheckout | en.tiktok | scheduled |  | 2026-12-13T22:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |
