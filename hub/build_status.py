@@ -189,8 +189,9 @@ def fixed_time(ep, platform, lang):
 
 
 def queue_items(src, langs):
-    """Yield (slug, lang, platform, at, held, direct) for every queued post. direct: the project's own poster sends
-    this one straight to the platform, so no handover to Buffer will ever show in a state file."""
+    """Yield (slug, lang, platform, at, held, how) for every queued post. how is "direct" when the project's own
+    poster sends this one straight to the platform, so that no handover to Buffer will ever show in a state file;
+    "trial" for an Instagram Trial Reel (the entry says "ig_trial"); else ""."""
     fmt = src.get("format")
     for path in sorted(glob.glob(os.path.join(ROOT, src["glob"]))):
         slug = os.path.splitext(os.path.basename(path))[0]
@@ -206,7 +207,7 @@ def queue_items(src, langs):
                     continue
                 for platform in PLATFORMS:
                     t = fixed_time(ep, platform, lang) or parse_time(ep.get("date"))
-                    yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold, False
+                    yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold, ""
         elif fmt in ("json-queue", "hub-queue"):
             j = load_yaml(path) if path.endswith((".yml", ".yaml")) else load_json(path)
             slug = j.get("slug") or j.get("id") or slug
@@ -229,7 +230,8 @@ def queue_items(src, langs):
                     # a platform may keep a time of its own, at_<platform> (post_due.py) or at: {<platform>: ...};
                     # the direct poster reads the item's at: only
                     t = at if own else d.get("at_" + platform) or (at.get(platform) if isinstance(at, dict) else at)
-                    yield slug, lang, platform, parse_time(t), platform in (d.get("hold") or []), own
+                    how = "direct" if own else "trial" if d.get("ig_trial") and platform == "instagram" else ""
+                    yield slug, lang, platform, parse_time(t), platform in (d.get("hold") or []), how
 
 
 _REPO_FILES = {}
@@ -949,6 +951,12 @@ def build_project(entry, online=True):
     states = states if isinstance(states, list) else [states]
     seen = {}                                     # (slug, lang, platform) -> status, to avoid queue double counting
     evs = {}                                      # (slug, lang, platform) -> what the state file says
+    queued = list(queue_items(src["queue"], langs)) if src.get("queue") else []
+    # A Trial Reel (yallah/post_due.py sends "ig_trial" entries through Meta's API with trial_params) is shown to
+    # people who do not follow the account and stays off its profile until it is shared to everyone. Meta does not
+    # say whether the account's media list holds it before that, so its state file's word stands and it is not
+    # asked of that list (judge). The same entry sent through Buffer is a plain reel.
+    trial = {(slug, lang, platform) for slug, lang, platform, _, _, how in queued if how == "trial"}
     for s in states:
         for slug, lang, platform, ev in events_from_state(s):
             acc = accounts.get(f"{lang}.{platform}")
@@ -960,7 +968,8 @@ def build_project(entry, online=True):
             seen[(slug, lang, platform)] = ev["status"]
             evs[(slug, lang, platform)] = ev
             t = ev["at"]
-            if platform in ("tiktok", "instagram") and t and ev["status"] in SENT | WAITING \
+            unlisted = (slug, lang, platform) in trial and ev["status"] in SENT and ev.get("via") == "meta-api"
+            if platform in ("tiktok", "instagram") and t and ev["status"] in SENT | WAITING and not unlisted \
                     and dt.timedelta(hours=2) <= NOW - t <= dt.timedelta(hours=72):
                 acc.setdefault("due_recent", {})[slug] = iso(t)
             if ev["status"] in SENT and t:
@@ -995,9 +1004,9 @@ def build_project(entry, online=True):
     backlogs = [(b, backlog_settings(b)) for b in (backlogs if isinstance(backlogs, list) else [backlogs])]
     backlogs = [(b, cfg) for b, cfg in backlogs if cfg is not None]
     oldest_first = {b.get("platform") or "instagram" for b, _ in backlogs}
-    q = src.get("queue")
-    if q:
-        for slug, lang, platform, t, held, direct in queue_items(q, langs):
+    if queued:
+        for slug, lang, platform, t, held, how in queued:
+            direct = how == "direct"
             if platform in oldest_first:
                 continue                          # counted below, by its own poster's rules
             acc = accounts.get(f"{lang}.{platform}")
