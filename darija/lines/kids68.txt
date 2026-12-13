@@ -1,0 +1,12 @@
+# Yallah Say, episode 68: the pupils' English lines that both dialects share (hard word: Water).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I am thirsty.
+L | p02k | It is cold.
+A | p03k | Drink it!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Water!
+L | v1 | Please give me some water.
+L | Lw | Water!
+A | Asl | Wa... ter.
+L | Lsl | Wa... ter.

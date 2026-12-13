@@ -1,0 +1,12 @@
+# Yallah Say, episode 67 (ma): five phrases, quiz, hard word (Kitchen) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Kitchen: الT ما كتتسمعش! علاش؟ بقا حتى للآخر!
+T | p01t | ريحتها زوينة!
+T | p02t | أنا كنطيب.
+T | p03t | أجي تاكل!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Kitchen.
+T | w6 | Good job! Kitchen!
+T | v2 | مي ف الكوزينة.
+T | Tsl | Kit... chen.
