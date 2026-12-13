@@ -1,4 +1,4 @@
-# Post status 2026-12-13T07:19:38+00:00
+# Post status 2026-12-13T08:48:39+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -333,7 +333,7 @@
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
 | ep170-ups | en.tiktok | sent |  | 2026-12-13T04:02:25.766Z https://tiktok.com/@congratsengineer/video/7718633592657628429 |
 | ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
-| ep172-swampcooler | en.tiktok | scheduled |  | 2026-12-13T08:00:00.000Z |
+| ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
 | ep173-carbattery | en.tiktok | scheduled |  | 2026-12-13T10:00:00.000Z |
 | ep174-doorcloser | en.tiktok | scheduled |  | 2026-12-13T12:00:00.000Z |
 | ep175-fluorescent | en.tiktok | scheduled |  | 2026-12-13T14:00:00.000Z |
@@ -349,6 +349,7 @@
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
 | ep180-moonlander | en.tiktok | scheduled |  | 2026-12-14T00:00:00.000Z |
 | ep181-chessclock | en.tiktok | scheduled |  | 2026-12-14T02:00:00.000Z |
+| ep182-steadycamera | en.tiktok | scheduled |  | 2026-12-14T04:00:00.000Z |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
 | ep19-dam | ar.tiktok | sent |  | 2026-11-12T06:01:18.759Z https://www.tiktok.com/@kef.tenbeni/video/7707160795318127885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.youtube | sent |  | 2026-11-11T18:10:08.829Z https://www.youtube.com/shorts/8OyBWYQxH-Q |
