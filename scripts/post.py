@@ -19,6 +19,11 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from buffer import Buffer, BufferError, save_left, unwrap  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(os.path.join(ROOT, "hub", "storage"))
+try:                             # the hub's media store: hub/storage/store-links.txt names the posts that hand over
+    import store_links           # the store's link (hub/README.md, "The media store"). No rule there, no change here.
+except Exception:  # noqa: BLE001 - without the hub's file every post keeps the link it always had
+    store_links = None
 PLATFORMS = ("youtube", "instagram", "tiktok")
 HASHTAG = re.compile(r"#[^\s#]+")
 TAG_LIMIT = {"instagram": 5, "tiktok": 5, "youtube": 15}      # Instagram allows 5 per post; YouTube ignores all past 15
@@ -52,8 +57,17 @@ def save_state(slug, st):
 _URLS = {}
 
 
-def media_url(cfg, rel):
-    """Public URL Buffer can fetch: GitHub Pages (video/mp4) once it serves the file, else raw.githubusercontent."""
+def media_url(cfg, rel, slug=None, tgt=None):
+    """Public URL Buffer can fetch: GitHub Pages (video/mp4) once it serves the file, else raw.githubusercontent.
+    A post that hub/storage/store-links.txt names gets the media store's link instead, when the store holds this
+    very file; in every other case store_links.pick answers None and nothing changes here."""
+    if slug and tgt and store_links:
+        try:
+            link = store_links.pick(ROOT, "build-it", rel, slug, tgt, say=log)
+        except Exception:  # noqa: BLE001 - the store must never stop a post
+            link = None
+        if link:
+            return link
     if rel in _URLS:
         return _URLS[rel]
     size = os.path.getsize(os.path.join(ROOT, rel))
@@ -346,8 +360,9 @@ def main():
                 if issues:
                     log(f"{slug} {tgt}: not posted, fix posts/{fn}: " + "; ".join(issues))
                     continue
+                url = media_url(cfg, video, slug, tgt)
                 inp = {"channelId": ch["id"], "text": text, "schedulingType": "automatic",
-                       "assets": acc.video_assets(media_url(cfg, video), platform, ep.get("cover_ms", 0))}
+                       "assets": acc.video_assets(url, platform, ep.get("cover_ms", 0))}
                 if tgt in now_targets and "shareNow" in acc.modes:
                     inp["mode"] = "shareNow"
                     when = None
@@ -376,6 +391,8 @@ def main():
                     st["targets"][tgt] = {"id": post.get("id"), "channel": ch["id"], "service": platform,
                                           "status": post.get("status"), "dueAt": post.get("dueAt") or inp.get("dueAt"),
                                           "mode": inp["mode"], "created": NOW.isoformat(timespec="seconds")}
+                    if "/releases/download/hub-media-" in str(url):     # the store must keep this file until the post is out
+                        st["targets"][tgt]["media"] = "store"
                     last[tgt] = when or NOW
                     if when and when > dt.datetime.now(dt.timezone.utc):
                         queued[tgt] = queued.get(tgt, 0) + 1

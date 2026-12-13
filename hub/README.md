@@ -228,14 +228,26 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
 - The computer holds no GitHub token, so its receipt is carried to the repo by a short daily hub check-in.
 - A project switches side by side: first `put` next to the old commit, then post from the store link with the old
   link as `--fallback`, then stop committing the file (ignore rule), and only then let `cleanup` run.
+- Which posts take the store link is the hub's own list, `hub/storage/store-links.txt`. One line names a project, a
+  posts file and a target (`build-it ep131-velcro en.tiktok`; a star stands for every posts file or every target).
+  A poster asks `store_links.pick(...)` for each post and gets the store's link only when a line names the post,
+  the store holds a whole file with the size and the sha256 of the file in the checkout, and the link, asked
+  without a sign-in, leads to a file of that size. In every other case it gets nothing and goes on with the link
+  it always used: a rule can only add a second way, and a post that no line names costs no request. A change of
+  the list starts no poster; the next posting run reads it. Build-It's `scripts/post.py` asks this way, and the
+  state record of a post that went out by a store link carries `"media": "store"` (the store must keep that file
+  until the post is out). `python3 hub/storage/store_links.py pick <project> <path> <posts file> <target>` shows
+  what a poster would get.
 - "Media store test" (`media-store-test.yml`) proves all of this on GitHub with made-up files, cuts one upload off
-  in the middle on purpose, and removes its own test release again.
+  in the middle on purpose, and removes its own test release again. Before that it runs
+  `store_links_selftest.py`: whole posting runs of the real `scripts/post.py` against a made-up GitHub and a
+  made-up Buffer on the runner (no rule, one rule, a star rule, a store that fails), with no network.
 
 Where each project builds its public link today, which is where a store link goes in:
 
 | Project | Finished video lands | Link built by | Read by |
 |---|---|---|---|
-| Build-It | `media/*.mp4` on main (`produce.yml`, job collect, then a Pages build) | `scripts/post.py` `media_url()`: Pages, else raw; it needs the file in the checkout for its size | Buffer (`post.py`, `requeue.py`, `move_up.py`), Instagram (`ig.py`), the YouTube sheet (`yt_meta.py`, raw link) |
+| Build-It | `media/*.mp4` on main, and since Dec 11 2026 a copy in the store (`produce.yml`, job collect, then a Pages build) | `scripts/post.py` `media_url()`: the store's link for a post that `store-links.txt` names; else Pages, else raw. It needs the file in the checkout for its size and its sha256 | Buffer (`post.py`; `requeue.py` and `move_up.py` ask the old way), Instagram (`ig.py`, the old way), the YouTube sheet (`yt_meta.py`, raw link) |
 | Yallah Say | branch `yallah-media` (`yallah/save_videos.sh`) | `yallah/post_due.py` `video_url()`: `raw_base` of `yallah/config.json`, or the full link a queue entry carries | Buffer and Instagram (`post_due.py`), the long videos (`yallah/kit/tools/mklong.py` reads the Shorts by raw link) |
 | The Dark Told Me | Higgsfield CDN, never in git | `yallah/post_due.py` and `scary/ig_post.py` with `raw_base` of `scary/config.json` | Buffer, Instagram. Nothing to switch: the computer copies from the CDN |
 | Islamic | branch `isl-out`, one commit, kept 4 days (`islamic-render.yml`) | `raw_base` of `islamic-post/config.json` | the YouTube Studio route. Already temporary |
