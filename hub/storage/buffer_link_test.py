@@ -12,17 +12,25 @@ file instead of a link. This test asks that service two questions:
           no public link is needed at all. Asked only with --bytes.
 
 Each "yes" leaves one stored file at Buffer that belongs to no post; Buffer removes such a file by itself after
-seven days. A key made before uploads existed may lack the "assets:write" right: Buffer then answers 403 and the
-test says so. With --read-posts a third part only reads: where Buffer keeps the video of the posts that wait there
-now and were handed over the old way, with a link inside the post.
+seven days. A key made before uploads existed lacks the "assets:write" right: Buffer then answers 403 and the test
+says so (the Build-It English key on Dec 13 2026: "insufficient_scope" for both).
 
-    BUFFER_KEY=... python hub/storage/buffer_link_test.py --url URL [--bytes] [--read-posts]
+Two more parts need no such right, because they use what the posters use every day:
 
-Prints facts only: never the key, no captions, and of an address at Buffer only its host. It ends with one
-"ANSWER" line per question and exits 1 when a question got no clear answer.
+  posts   only reads: where is the video of the posts that wait at Buffer now (they were handed over with a link
+          inside the post), and has Buffer already looked inside the file (its size, its length, a cover picture)?
+  draft   hands Buffer a DRAFT with the link inside the post, reads what Buffer makes of the file, and removes
+          the draft again. A draft is never sent. It is dated four weeks ahead as well, so that even a draft
+          that Buffer took as a normal post could not go out before the test has removed it.
+
+    BUFFER_KEY=... python hub/storage/buffer_link_test.py --url URL [--ask link,bytes,posts,draft] [--service tiktok]
+
+Prints facts only: never the key, no captions, and of an address only its host. It ends with one "ANSWER" line
+per question and exits 1 when a question got no clear answer or a draft could not be removed.
 """
 import argparse
 import base64
+import datetime as dt
 import hashlib
 import os
 import re
@@ -41,7 +49,7 @@ UPLOADS = "https://uploads.buffer.com"
 VIDEO_NAME = re.compile(r"\.(mp4|mov|m4v|avi|webm)$", re.I)
 SAFE_ID = re.compile(r"[0-9A-Za-z_-]{6,80}")
 WAITS = (5, 10, 20, 40, 60)             # seconds between looks at a file Buffer is still working on
-GITHUB_HOSTS = ("github.com", "githubusercontent.com", "github.io")
+DRAFT_TEXT = "Hub link test. Not for posting."
 KEY = ""
 
 
@@ -57,22 +65,45 @@ def host_of(url):
         return "?"
 
 
-def on_github(host):
-    return any(host == h or host.endswith("." + h) for h in GITHUB_HOSTS)
+def at_buffer(host):
+    """Buffer's own storage (buffer-media-uploads.s3.amazonaws.com, *.buffer.com), not the link a post was given."""
+    return "buffer" in host.lower()
 
 
 class Reader(Buffer):
     """The posters' own client (scripts/buffer.py); it also reads where the media of a listed post is kept."""
+
+    def plain(self, type_name, wanted):
+        """The wanted fields of a type that are plain values and need no argument."""
+        return [g["name"] for g in self.type(type_name).get("fields") or []
+                if g["name"] in wanted and unwrap(g["type"])["kind"] in ("SCALAR", "ENUM")
+                and not any(a["type"]["kind"] == "NON_NULL" for a in g.get("args") or [])]
 
     def media_part(self, type_name):
         f = self.field(type_name, "assets")
         t = unwrap(f["type"]) if f else None
         if not t or t.get("kind") not in ("OBJECT", "INTERFACE"):
             return ""
-        names = [g["name"] for g in self.type(t["name"]).get("fields") or []
-                 if g["name"] in ("mimeType", "source", "status") and unwrap(g["type"])["kind"] in ("SCALAR", "ENUM")
-                 and not any(a["type"]["kind"] == "NON_NULL" for a in g.get("args") or [])]
-        return "assets { __typename %s }" % " ".join(names)
+        part = " ".join(self.plain(t["name"], ("mimeType", "source", "status", "thumbnail")))
+        for member in [m["name"] for m in self.type(t["name"]).get("possibleTypes") or []] or [t["name"]]:
+            vf = self.field(member, "video") if "video" in member.lower() else None
+            vt = unwrap(vf["type"]) if vf else None
+            inner = self.plain(vt["name"], ("width", "height", "durationMs")) if vt and vt.get("kind") == "OBJECT" else []
+            if inner:
+                part += " ... on %s { video { %s } }" % (member, " ".join(inner))
+        return "assets { __typename %s }" % part
+
+    def removal_field(self):
+        """The name of the one value deletePost wants (the post's id), read from Buffer's own description of it."""
+        mf = self.field("Mutation", "deletePost")
+        arg = next((a for a in (mf or {}).get("args") or [] if a["name"] == "input"), None)
+        fields = (self.type(unwrap(arg["type"])["name"]).get("inputFields") or []) if arg else []
+        names = [f["name"] for f in fields]
+        if "id" in names:
+            return "id"
+        if len(names) == 1:
+            return names[0]
+        raise BufferError(f"deletePost takes {names or 'no input this test knows'}: not removing by guesswork")
 
     def selection(self, type_name, wanted, depth=0):
         sel = super().selection(type_name, wanted, depth)
@@ -198,29 +229,118 @@ def ask_bytes(buf, org, path, name):
     return judge(buf, org, r, "bytes")
 
 
+def media_facts(a):
+    """One media file of a post as Buffer shows it: (words, host of the file, has Buffer looked inside it)."""
+    video = a.get("video") if isinstance(a.get("video"), dict) else {}
+    known = [video.get(k) for k in ("width", "height", "durationMs")]
+    host = host_of(a.get("source") or "")
+    cover = host_of(a["thumbnail"]) if a.get("thumbnail") else None
+    looked = any(isinstance(v, (int, float)) and v > 0 for v in known) or bool(cover and at_buffer(cover))
+    words = (f"{a.get('__typename')} {a.get('mimeType')} {a.get('status') or 'no state'}, file on {host}, "
+             f"size {known[0]}x{known[1]}, length {known[2]} ms, cover picture on {cover}")
+    return words, host, looked
+
+
 def read_posts(buf, org, most=8):
-    """Where Buffer keeps the media of the posts that wait there now (they were handed over with a link)."""
+    """Where the media of the waiting posts is, and whether Buffer has looked inside it: two answers."""
     try:
         posts = buf.posts(org, ["scheduled"], extra=("assets",))
     except (BufferError, requests.RequestException, KeyError, TypeError, StopIteration) as e:
-        return "unclear", f"the waiting posts could not be read ({str(e)[:200]})"
+        return {"posts": ("unclear", f"the waiting posts could not be read ({str(e)[:200]})")}
     media = [(p, a) for p in posts for a in p.get("assets") or []]
     say(f"posts: {len(posts)} wait at Buffer, with {len(media)} media files")
-    hosts = set()
+    hosts, looked = set(), []
     for p, a in media[:most]:
-        host = host_of(a.get("source") or "")
+        words, host, seen = media_facts(a)
         hosts.add(host)
-        say(f"  {p.get('channelService')} due {p.get('dueAt')}: {a.get('__typename')} {a.get('mimeType')} "
-            f"{a.get('status') or ''} kept on {host}")
+        looked.append(seen)
+        say(f"  {p.get('channelService')} due {p.get('dueAt')}: {words}")
     if not hosts:
-        return "unclear", "no waiting post with media to look at right now"
-    ours = sorted(h for h in hosts if on_github(h))
-    if ours:
-        return "link", f"a waiting post still points at the link it was given ({', '.join(ours)})"
-    return "buffer", f"waiting posts keep their video on Buffer's side ({', '.join(sorted(hosts))})"
+        return {"posts": ("unclear", "no waiting post with media to look at right now")}
+    given = sorted(h for h in hosts if not at_buffer(h))
+    where = (("link", f"a waiting post points at the link it was given ({', '.join(given)}): Buffer fetches it later")
+             if given else ("buffer", f"waiting posts keep their video on Buffer's side ({', '.join(sorted(hosts))})"))
+    inside = (("yes", "Buffer knows the size, the length or a cover picture of a waiting video: it read the file at the handover")
+              if all(looked) else
+              ("no", "Buffer shows no size, length or cover picture of its own for a waiting video: no sign that it read the file yet")
+              if not any(looked) else ("unclear", "Buffer has looked inside some waiting videos and not others"))
+    return {"posts": where, "looked": inside}
 
 
-def run(url, name, with_bytes, with_posts):
+def listed(buf, org, post_id):
+    """The post as Buffer lists it among drafts and waiting posts, or None."""
+    for p in buf.posts(org, ["draft", "scheduled"], extra=("assets",)):
+        if p.get("id") == post_id:
+            return p
+    return None
+
+
+def remove_draft(buf, org, post_id, field):
+    """Remove the test's own draft and look that it is gone: True, or False with the draft still listed."""
+    try:
+        d = buf.q('mutation { deletePost(input: { %s: "%s" }) { __typename } }' % (field, post_id))
+        say(f"draft: Buffer answered the removal with {(d.get('deletePost') or {}).get('__typename')}")
+    except (BufferError, requests.RequestException) as e:
+        say(f"draft: the removal was refused ({str(e)[:300]})")
+    try:
+        return listed(buf, org, post_id) is None
+    except (BufferError, requests.RequestException, KeyError, TypeError, StopIteration) as e:
+        say(f"draft: the list could not be read after the removal ({str(e)[:200]})")
+        return False
+
+
+def ask_draft(buf, org, url, service):
+    """A draft with the link inside the post, read back and removed: {"draft": (answer, why)}."""
+    try:
+        channel = next((c for c in buf.channels() if c.get("organizationId") == org
+                        and str(c.get("service")).lower() == service), None)
+    except (BufferError, requests.RequestException) as e:
+        return {"draft": ("unclear", f"the channels could not be read ({str(e)[:200]})")}
+    if not channel:
+        return {"draft": ("unclear", f"this Buffer account has no {service} channel")}
+    try:
+        field = buf.removal_field()          # before any draft exists: no draft that could not be removed again
+    except (BufferError, requests.RequestException, KeyError, TypeError) as e:
+        return {"draft": ("unclear", f"no draft was made, because its removal is not understood ({str(e)[:200]})")}
+    due = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=28)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    inp = {"channelId": channel["id"], "text": DRAFT_TEXT, "schedulingType": "automatic", "mode": "customScheduled",
+           "dueAt": due, "saveToDraft": True, "assets": [{"video": {"url": url}}]}
+    try:
+        post = buf.create_post(inp)
+    except (BufferError, requests.RequestException) as e:
+        return {"draft": ("refused", f"Buffer made no draft with this link ({str(e)[:300]})")}
+    post_id = str(post.get("id") or "")
+    say(f"draft: Buffer made it on the {service} channel, state {post.get('status')}, dated {post.get('dueAt')}")
+    if not SAFE_ID.fullmatch(post_id):
+        return {"draft": ("unclear", "Buffer made a draft but gave no usable id: LOOK FOR IT IN BUFFER AND REMOVE IT BY HAND")}
+    answer = ("unclear", "the draft could not be read back")
+    try:
+        for pause in WAITS[:4]:
+            time.sleep(pause)
+            p = listed(buf, org, post_id)
+            media = (p or {}).get("assets") or []
+            if not p or not media:
+                say(f"  {pause} s later: {'no media on the draft' if p else 'the draft is not listed'}")
+                continue
+            words, host, looked = media_facts(media[0])
+            state = media[0].get("status")
+            say(f"  {pause} s later: post state {p.get('status')}; {words}")
+            if state == "failed":
+                answer = ("no", "Buffer took the draft, then marked its video as failed")
+                break
+            if looked:
+                answer = ("yes", f"Buffer read the video behind the link ({words})")
+                break
+            answer = ("unclear", f"Buffer took the draft and shows no sign that it read the file ({words})")
+    except (BufferError, requests.RequestException, KeyError, TypeError, StopIteration) as e:
+        answer = ("unclear", f"the draft could not be read back ({str(e)[:200]})")
+    finally:
+        gone = remove_draft(buf, org, post_id, field)
+        say("draft: removed again" if gone else "draft: STILL AT BUFFER, remove it by hand (it is a draft and is never sent)")
+    return {"draft": answer} if gone else {"draft": answer, "cleanup": ("unclear", "the test's draft is still at Buffer")}
+
+
+def run(url, name, ask, service="tiktok"):
     buf = Reader(KEY, "test")
     try:
         orgs = buf.organizations()
@@ -234,8 +354,10 @@ def run(url, name, with_bytes, with_posts):
     say(f"Buffer account: {len(orgs)} organization(s), testing in the first")
     say(f"link tested: {url}")
     link_facts(url)
-    answers = {"link": ask_link(buf, org, url, name)}
-    if with_bytes:
+    answers = {}
+    if "link" in ask:
+        answers["link"] = ask_link(buf, org, url, name)
+    if "bytes" in ask:
         try:
             with tempfile.TemporaryDirectory() as folder:
                 path, size, sha = fetch(url, folder)
@@ -243,8 +365,10 @@ def run(url, name, with_bytes, with_posts):
                 answers["bytes"] = ask_bytes(buf, org, path, name)
         except (requests.RequestException, RuntimeError, OSError) as e:
             answers["bytes"] = ("unclear", f"the runner could not get the file itself ({type(e).__name__})")
-    if with_posts:
-        answers["posts"] = read_posts(buf, org)
+    if "posts" in ask:
+        answers.update(read_posts(buf, org))
+    if "draft" in ask:
+        answers.update(ask_draft(buf, org, url, service))
     say()
     for question, (answer, why) in answers.items():
         say(f"ANSWER {question}: {answer.upper()} - {why}")
@@ -257,9 +381,16 @@ def main():
     ap = argparse.ArgumentParser(description="Can Buffer take a video from the media store? Creates no post.")
     ap.add_argument("--url", required=True, help="the public link to test, for example a media store link")
     ap.add_argument("--name", help="the file name given to Buffer (default: the link's own file name)")
-    ap.add_argument("--bytes", action="store_true", help="also hand Buffer the file's bytes from the runner")
-    ap.add_argument("--read-posts", action="store_true", help="also read where Buffer keeps the media of waiting posts")
+    ap.add_argument("--ask", default="link,bytes,posts", help="what to ask, of: link, bytes, posts, draft")
+    ap.add_argument("--service", default="tiktok", help="the channel a draft is made on (tiktok, youtube, instagram)")
     a = ap.parse_args()
+    ask = [w for w in re.split(r"[,\s]+", a.ask.strip().lower()) if w]
+    if not ask or set(ask) - {"link", "bytes", "posts", "draft"}:
+        print("--ask takes a list of: link, bytes, posts, draft")
+        return 2
+    if a.service.lower() not in ("tiktok", "youtube", "instagram"):
+        print("--service is one of: tiktok, youtube, instagram")
+        return 2
     KEY = (os.environ.get("BUFFER_KEY") or "").strip()
     if not KEY:
         print("no Buffer key (BUFFER_KEY)")
@@ -271,7 +402,7 @@ def main():
     if not VIDEO_NAME.search(name):
         print(f"the file name {name!r} has no video ending (mp4, mov, m4v, avi, webm): pass --name")
         return 2
-    return run(a.url, name, a.bytes, a.read_posts)
+    return run(a.url, name, ask, a.service.lower())
 
 
 if __name__ == "__main__":
