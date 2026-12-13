@@ -1,4 +1,4 @@
-# Post status 2026-12-12T22:14:40+00:00
+# Post status 2026-12-13T00:32:25+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -275,7 +275,7 @@
 | ep151-bikechain | en.instagram | not created |  |  |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://www.tiktok.com/@congratsengineer/video/7718046638668827918?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep152-nightmirror | ar.instagram | not created |  |  |
-| ep152-nightmirror | ar.tiktok | scheduled |  | 2026-12-13T00:30:00.000Z |
+| ep152-nightmirror | ar.tiktok | sending |  | 2026-12-13T00:30:00.000Z |
 | ep152-nightmirror | en.instagram | not created |  |  |
 | ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://www.tiktok.com/@congratsengineer/video/7718077656062856462?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep153-polarized | ar.instagram | not created |  |  |
@@ -290,7 +290,9 @@
 | ep155-plasmaball | ar.tiktok | scheduled |  | 2026-12-13T09:30:00.000Z |
 | ep155-plasmaball | en.instagram | not created |  |  |
 | ep155-plasmaball | en.tiktok | sent |  | 2026-12-11T22:02:16.339Z https://www.tiktok.com/@congratsengineer/video/7718169918234971406?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep156-soapbubble | ar.instagram | not created |  |  |
 | ep156-soapbubble | ar.tiktok | scheduled |  | 2026-12-13T12:30:00.000Z |
+| ep156-soapbubble | en.instagram | not created |  |  |
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://www.tiktok.com/@congratsengineer/video/7718200935348014350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep157-studfinder | ar.tiktok | scheduled |  | 2026-12-13T15:30:00.000Z |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://www.tiktok.com/@congratsengineer/video/7718231558502550797?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -304,6 +306,7 @@
 | ep16-bridge | en.instagram | sent |  | 2026-11-10T17:31:33.915Z https://www.instagram.com/reel/DfkcmpfhAcV/ |
 | ep16-bridge | en.tiktok | sent |  | 2026-11-12T02:17:42.977Z https://www.tiktok.com/@congratsengineer/video/7707102974220225806?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | en.youtube | sent |  | 2026-11-11T17:40:11.085Z https://www.youtube.com/shorts/3A8ovnXV9gE |
+| ep160-rustspray | ar.tiktok | scheduled |  | 2026-12-14T00:30:00.000Z |
 | ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://www.tiktok.com/@congratsengineer/video/7718324341192035615?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep161-cottoncandy | en.tiktok | sent |  | 2026-12-12T10:01:59.561Z https://www.tiktok.com/@congratsengineer/video/7718355039147920670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep162-spamfilter | en.tiktok | sent |  | 2026-12-12T12:03:46.515Z https://www.tiktok.com/@congratsengineer/video/7718386315770842382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -312,7 +315,7 @@
 | ep165-faradaycage | en.tiktok | sent |  | 2026-12-12T18:04:15.379Z https://tiktok.com/@congratsengineer/video/7718479268820307213 |
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
-| ep168-stiletto | en.tiktok | scheduled |  | 2026-12-13T00:00:00.000Z |
+| ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
 | ep169-rangehood | en.tiktok | scheduled |  | 2026-12-13T02:00:00.000Z |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
 | ep17-vending | ar.tiktok | sent |  | 2026-11-12T04:32:07.009Z https://www.tiktok.com/@kef.tenbeni/video/7707137547444555022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -328,6 +331,7 @@
 | ep175-fluorescent | en.tiktok | scheduled |  | 2026-12-13T14:00:00.000Z |
 | ep176-container | en.tiktok | scheduled |  | 2026-12-13T16:00:00.000Z |
 | ep177-powerline | en.tiktok | scheduled |  | 2026-12-13T18:00:00.000Z |
+| ep178-mouse | en.tiktok | scheduled |  | 2026-12-13T20:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | ar.youtube | sent |  | 2026-11-11T18:01:27.830Z https://www.youtube.com/shorts/NZ31KfF7Z-U |

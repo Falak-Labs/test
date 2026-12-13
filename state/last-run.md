@@ -1,4 +1,4 @@
-# Last posting run 2026-12-12T22:14:22+00:00
+# Last posting run 2026-12-13T00:32:09+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -283,7 +283,7 @@
 - ep159-aerogel ar.youtube: on hold in posts/ep159-aerogel.yml
 - ep160-rustspray en.youtube: on hold in posts/ep160-rustspray.yml
 - ep160-rustspray ar.youtube: on hold in posts/ep160-rustspray.yml
-- ep160-rustspray ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep160-rustspray ar.tiktok: scheduled (Mon 14 Dec 00:30 UTC) id 6b1de78c4e5641fbcc90db1f
 - ep161-cottoncandy en.youtube: on hold in posts/ep161-cottoncandy.yml
 - ep161-cottoncandy ar.youtube: on hold in posts/ep161-cottoncandy.yml
 - ep161-cottoncandy ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -345,11 +345,10 @@
 - ep176-container ar.youtube: on hold in posts/ep176-container.yml
 - ep176-container ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep177-powerline en.youtube: on hold in posts/ep177-powerline.yml
-- ep177-powerline en.tiktok: scheduled (Sun 13 Dec 18:00 UTC) id 6b1dc742466ad54a07925962
 - ep177-powerline ar.youtube: on hold in posts/ep177-powerline.yml
 - ep177-powerline ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep178-mouse en.youtube: on hold in posts/ep178-mouse.yml
-- ep178-mouse en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep178-mouse en.tiktok: scheduled (Sun 13 Dec 20:00 UTC) id 6b1de78d74fb133409219ddd
 - ep178-mouse ar.youtube: on hold in posts/ep178-mouse.yml
 - ep178-mouse ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep179-selfcheckout en.youtube: on hold in posts/ep179-selfcheckout.yml
@@ -428,5 +427,5 @@
 - ep195-mirage ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep195-mirage-q ar.youtube: on hold in posts/ep195-mirage-q.yml
 - ep195-mirage-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=517; t=38591, "30d"; r=2608; t=2362715; ratelimit-policy="15m"; q=1
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=514; t=38593, "30d"; r=2629; t=2370216; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=897, "24h"; r=507; t=30323, "30d"; r=2598; t=2354448; ratelimit-policy="15m"; q=1
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=505; t=30325, "30d"; r=2620; t=2361948; ratelimit-policy="15m"; q=1
