@@ -26,6 +26,11 @@ by its poster's own rules, and the other platforms are counted as before.
     counted twice, a switched-off project is left out, and a video without a view count is not counted
   - Instagram is asked for each post's caption (its title on the page) together with its views; when it refuses the
     caption, the views are still read, and when it refuses both, the posts are still listed
+  - a reel that its project posts straight to Instagram (The Dark Told Me: "ig_direct": true in the queue entry, with
+    Instagram left out of the entry's list for Buffer) is a queued Instagram post: it waits until its time, also
+    once its container is made; a failed try counts for the time the reel was due, and only once that time has
+    passed; a reel that was due with no word from its poster is left to the account's own list. An empty list for
+    Buffer means no Buffer post, and a platform's own time (at_<platform>) is read
 """
 import datetime as dt
 import json
@@ -149,8 +154,50 @@ def fixture(root, last_sent_minutes_ago=30, direct=True):
     bs._REPO_FILES.clear()
 
 
-def build():
-    p = bs.build_project({"name": "demo", "title": "Demo", "enabled": True}, online=False)
+def direct_fixture(root):
+    """A second made-up project, queued like The Dark Told Me: one json file per post, the reel straight to Instagram
+    ("ig_direct": true, Instagram left out of platforms, the list for Buffer), and an Instagram state file that keeps
+    a time only for a published reel."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    write(root, "projects/reels/project.yml", {
+        "name": "reels", "title": "Reels", "langs": {"en": {}, "ar": {}},
+        "accounts": [{"lang": "en", "platform": "instagram", "handle": "reels.en"},
+                     {"lang": "ar", "platform": "instagram", "handle": "reels.ar"},
+                     {"lang": "en", "platform": "tiktok", "handle": "reels.en"}],
+        "sources": {"queue": {"format": "json-queue", "glob": "rq/queue/*.json"},
+                    "state": [{"format": "targets-json", "glob": "rq/state/*.json"},
+                              {"format": "lang-json", "glob": "rq/ig_state/*.json", "platform": "instagram"}]}})
+
+    def reel(slug, at, state=None, lang="en", platforms=("tiktok",), direct=True, **more):
+        block = {"video": f"{slug}.mp4", "at": at, "platforms": list(platforms), **more}
+        if direct:
+            block["ig_direct"] = True
+        write(root, f"rq/queue/{slug}.json", {"slug": slug, lang: block})
+        if state is not None:
+            write(root, f"rq/ig_state/{slug}.json", {lang: state})
+    reel("ahead", ahead(hours=3))                                            # no word from the poster yet: it waits
+    reel("both-lists", ahead(hours=5), platforms=("instagram", "tiktok"))    # named twice, counted once
+    reel("out", ago(hours=3), {"container": "c1", "media_id": "m1", "link": "https://x/out", "published": ago(hours=3)})
+    reel("started", ahead(minutes=40), {"container": "c2"})                  # container made, waiting for its time
+    reel("failed", ago(minutes=30), {"container": "c3", "tries": 2,          # a failed try: the state keeps no time
+                                     "error": "container ERROR: the video could not be fetched"})
+    reel("failed-long-ago", ago(hours=30), {"tries": 3, "error": "given up"})
+    reel("failed-early", ahead(minutes=50), {"tries": 1, "error": "media -> HTTP 400"})   # the next run tries again
+    reel("late", ago(hours=1))                                               # due, no word yet: the next post, late
+    reel("silent", ago(hours=12))                                            # due long ago and never a word
+    reel("stuck", ago(hours=9), {"container": "c4"})                         # started on and never finished
+    reel("ancient", ago(hours=80))                                           # older than the proof looks back
+    reel("buffer-only", ahead(hours=2), direct=False)                        # no reel: TikTok through Buffer only
+    reel("reel-only", ahead(hours=6), platforms=(), at_instagram=ahead(hours=20))   # nothing through Buffer
+    reel("own-time", ahead(hours=1), direct=False, platforms=("instagram", "tiktok"), at_tiktok=ahead(hours=9))
+    reel("ar-ahead", ahead(hours=2), lang="ar")
+    bs.ROOT = root
+    bs._REPO_FILES.clear()
+
+
+def build(name="demo"):
+    p = bs.build_project({"name": name, "title": name.title(), "enabled": True}, online=False)
     return p, {f"{a['lang']}.{a['platform']}": a for a in p["accounts"]}
 
 
@@ -555,6 +602,70 @@ def main():
               row["media"][0]["title"] == "" and row["media"][0]["views"] is None
               and row["media"][0]["link"] == "https://example.com/reel/1" and len([f for f in asked if "permalink" in f]) == 3,
               (row, asked))
+
+        # 12. reels that their project posts straight to Instagram (The Dark Told Me, "ig_direct": true)
+        direct_fixture(root)
+        p, acc = build("reels")
+        en, ar, tt = acc["en.instagram"], acc["ar.instagram"], acc["en.tiktok"]
+
+        def waits(a):
+            return {slug: (round((when - NOW).total_seconds() / 60), via) for when, slug, via in a.get("queue_times") or []}
+        check("direct reels wait on Instagram at their own time, each once, though Instagram is not in the list for "
+              "Buffer; a reel named in both is counted once",
+              waits(en) == {"late": (-60, "queue"), "started": (40, "meta-api"), "failed-early": (50, "queue"),
+                            "own-time": (60, "queue"), "ahead": (180, "queue"), "both-lists": (300, "queue"),
+                            "reel-only": (360, "queue")} and en["waiting"] == 7, (en["waiting"], waits(en)))
+        check("a reel whose container is made waits for its time, in its poster's hands",
+              waits(en).get("started") == (40, "meta-api"), waits(en).get("started"))
+        check("a reel that is due with no word from its poster yet is the next post, and late",
+              en["next_post"] == {"slug": "late", "at": bs.iso(t(hours=1)), "via": "queue"}, en["next_post"])
+        check("a published reel is the last post and does not wait",
+              (en["last_post"] or {}).get("slug") == "out" and en["posted_24h"] == 1 and "out" not in waits(en),
+              (en["last_post"], en["posted_24h"]))
+        le = en.get("last_error") or {}
+        check("a failed try whose time has passed is a failure of that time, with the poster's own words, and not "
+              "the next post",
+              en["failed_24h"] == 1 and le == {"slug": "failed", "at": bs.iso(t(minutes=30)),
+                                               "error": "container ERROR: the video could not be fetched"}
+              and en.get("fail_reasons") == {"container ERROR: the video could not be fetched": 1}
+              and "failed" not in waits(en), (en["failed_24h"], le, en.get("fail_reasons")))
+        check("a failed try before the reel's time is no failure yet: the reel still waits",
+              waits(en).get("failed-early") == (50, "queue"), waits(en).get("failed-early"))
+        check("a failure of more than 24 hours ago is not counted", "failed-long-ago" not in waits(en)
+              and en["failed_24h"] == 1, en["failed_24h"])
+        check("reels that were due more than 2 hours ago with no word that they went out or failed are kept for "
+              "the proof on the account, not older than 72 hours",
+              en.get("due_recent") == {"out": bs.iso(t(hours=3)), "silent": bs.iso(t(hours=12)),
+                                       "stuck": bs.iso(t(hours=9))}, en.get("due_recent"))
+        check("the other platforms of the same entries keep the plain rule: Buffer's list, nothing kept for the proof "
+              "without a handover, no failure of the reel",
+              set(waits(tt)) == {"late", "failed", "started", "failed-early", "buffer-only", "ahead", "both-lists",
+                                 "own-time"} and tt["waiting"] == 8 and not tt.get("due_recent")
+              and tt["failed_24h"] == 0, (tt["waiting"], waits(tt), tt.get("due_recent"), tt["failed_24h"]))
+        check("an entry without the direct mark is not on Instagram, and an empty list for Buffer means no Buffer post",
+              "buffer-only" not in waits(en) and "buffer-only" in waits(tt) and "reel-only" not in waits(tt)
+              and "reel-only" in waits(en), (waits(en), waits(tt)))
+        check("a platform's own time is read (at_tiktok), and the direct reel goes by the entry's time alone",
+              waits(tt).get("own-time") == (540, "queue") and waits(en).get("own-time") == (60, "queue")
+              and waits(en).get("reel-only") == (360, "queue"), (waits(tt).get("own-time"), waits(en).get("reel-only")))
+        check("the second language is counted the same way", waits(ar) == {"ar-ahead": (120, "queue")}, waits(ar))
+        texts = [w["text"] for w in bs.warnings([p], {}, {})]
+        check("no 'nothing queued' while direct reels wait, and the failed reel is named with its reason",
+              not any("instagram: nothing queued" in x for x in texts)
+              and "Reels en instagram: 1 failed post(s) in 24 h: 1 x container ERROR: the video could not be fetched"
+              in texts, texts)
+        bs.settle(en, [t(minutes=58)])
+        check("a due reel that is on the account already is out: the next post is the one that waits for its time",
+              en["waiting"] == 6 and en["next_post"] == {"slug": "started", "at": bs.iso(NOW + dt.timedelta(minutes=40)),
+                                                         "via": "meta-api"}, (en["waiting"], en["next_post"]))
+        bs.apply_instagram_media(en, [t(minutes=58), t(hours=3)], listed_all=True)
+        missing = [m["slug"] for m in en["on_instagram"]["missing"]]
+        check("the account's own list decides for those reels: the published one is there, the two without a word "
+              "are missing", en["on_instagram"]["due"] == 3 and missing == ["silent", "stuck"], en["on_instagram"])
+        texts = [w["text"] for w in bs.warnings([p], {}, {})]
+        check("and they are reported as missing on Instagram",
+              any(x.startswith("Reels en instagram: 2 of the 3 posts due lately did not appear on Instagram within "
+                               "2 hours of their time") for x in texts), texts)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]

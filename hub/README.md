@@ -60,6 +60,15 @@ one JSON:
   one gap after the last one. Before Dec 10 the hub counted only posts with a time still ahead and showed 14 and 0
   waiting while 53 and 53 were in the backlog. `hub/build_status_selftest.py` checks these rules on a made-up project
   (workflow "Hub numbers test");
+- a reel that its project posts straight to Instagram (The Dark Told Me: `scary/ig_post.py`, a queue entry with
+  `"ig_direct": true`, which leaves Instagram out of `platforms`, its list for Buffer) is a queued Instagram post
+  like any other. That poster's state file keeps a time only once the reel is published, so the queue's time
+  stands for the rest: the reel waits until its time, also while its container is already made; a failed try
+  counts as a failure of the time the reel was due, once that time has passed; and a reel that was due more than
+  2 hours ago with no word that it went out or failed is left to the account's own list (below). The reader also
+  follows the Buffer poster (`yallah/post_due.py`): an empty `platforms` list means nothing goes through Buffer,
+  and `at_<platform>` is that platform's own time. Before Dec 13 the hub read only `platforms` and warned "nothing
+  queued" for both Instagram accounts while 5 and 3 reels were waiting;
 - YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
   (no sign-in; watch hours still need the one-time OAuth per channel);
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
