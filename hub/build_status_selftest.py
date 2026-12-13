@@ -31,6 +31,8 @@ by its poster's own rules, and the other platforms are counted as before.
     once its container is made; a failed try counts for the time the reel was due, and only once that time has
     passed; a reel that was due with no word from its poster is left to the account's own list. An empty list for
     Buffer means no Buffer post, and a platform's own time (at_<platform>) is read
+  - a Trial Reel that Meta's API published ("ig_trial" in the queue entry) is not asked of the account's list, which
+    may not hold it before it is shared to everyone; the same entry sent through Buffer is a plain reel
 """
 import datetime as dt
 import json
@@ -169,13 +171,15 @@ def direct_fixture(root):
                     "state": [{"format": "targets-json", "glob": "rq/state/*.json"},
                               {"format": "lang-json", "glob": "rq/ig_state/*.json", "platform": "instagram"}]}})
 
-    def reel(slug, at, state=None, lang="en", platforms=("tiktok",), direct=True, **more):
+    def reel(slug, at, state=None, lang="en", platforms=("tiktok",), direct=True, targets=None, **more):
         block = {"video": f"{slug}.mp4", "at": at, "platforms": list(platforms), **more}
         if direct:
             block["ig_direct"] = True
         write(root, f"rq/queue/{slug}.json", {"slug": slug, lang: block})
         if state is not None:
             write(root, f"rq/ig_state/{slug}.json", {lang: state})
+        if targets is not None:
+            write(root, f"rq/state/{slug}.json", {"targets": targets})
     reel("ahead", ahead(hours=3))                                            # no word from the poster yet: it waits
     reel("both-lists", ahead(hours=5), platforms=("instagram", "tiktok"))    # named twice, counted once
     reel("out", ago(hours=3), {"container": "c1", "media_id": "m1", "link": "https://x/out", "published": ago(hours=3)})
@@ -185,13 +189,26 @@ def direct_fixture(root):
     reel("failed-long-ago", ago(hours=30), {"tries": 3, "error": "given up"})
     reel("failed-early", ahead(minutes=50), {"tries": 1, "error": "media -> HTTP 400"})   # the next run tries again
     reel("late", ago(hours=1))                                               # due, no word yet: the next post, late
-    reel("silent", ago(hours=12))                                            # due long ago and never a word
-    reel("stuck", ago(hours=9), {"container": "c4"})                         # started on and never finished
+    reel("silent", ago(hours=20))                                            # due long ago and never a word
+    reel("stuck", ago(hours=16), {"container": "c4"})                        # started on and never finished
     reel("ancient", ago(hours=80))                                           # older than the proof looks back
     reel("buffer-only", ahead(hours=2), direct=False)                        # no reel: TikTok through Buffer only
     reel("reel-only", ahead(hours=6), platforms=(), at_instagram=ahead(hours=20))   # nothing through Buffer
     reel("own-time", ahead(hours=1), direct=False, platforms=("instagram", "tiktok"), at_tiktok=ahead(hours=9))
     reel("ar-ahead", ahead(hours=2), lang="ar")
+    # the way yallah/post_due.py posts: Instagram through Meta's API or Buffer, with a state file of targets
+    both = {"direct": False, "platforms": ("instagram", "tiktok")}
+
+    def by_meta(hours, **more):
+        return {"en.instagram": {"service": "instagram", "via": "meta-api", "planned": ago(hours=hours),
+                                 "created": ago(hours=hours), **more}}
+    reel("plain-by-meta", ago(hours=12), targets=by_meta(12, id="m3", status="published", link="https://x/3"), **both)
+    reel("trial-out", ago(hours=5), targets=by_meta(5, id="m4", status="published", link="https://x/4"),
+         ig_trial="MANUAL", **both)                                           # a Trial Reel that Meta published
+    reel("trial-by-buffer", ago(hours=7), ig_trial="MANUAL", targets={"en.instagram": {   # the mark, but Buffer sent it
+        "id": "b7", "status": "sent", "sentAt": ago(hours=7), "dueAt": ago(hours=7), "link": "https://x/7"}}, **both)
+    reel("trial-stuck", ago(hours=10), targets=by_meta(10, container="c9", tries=0),     # container made, never out
+         ig_trial="SS_PERFORMANCE", **both)
     bs.ROOT = root
     bs._REPO_FILES.clear()
 
@@ -620,7 +637,7 @@ def main():
         check("a reel that is due with no word from its poster yet is the next post, and late",
               en["next_post"] == {"slug": "late", "at": bs.iso(t(hours=1)), "via": "queue"}, en["next_post"])
         check("a published reel is the last post and does not wait",
-              (en["last_post"] or {}).get("slug") == "out" and en["posted_24h"] == 1 and "out" not in waits(en),
+              (en["last_post"] or {}).get("slug") == "out" and en["posted_24h"] == 4 and "out" not in waits(en),
               (en["last_post"], en["posted_24h"]))
         le = en.get("last_error") or {}
         check("a failed try whose time has passed is a failure of that time, with the poster's own words, and not "
@@ -635,8 +652,15 @@ def main():
               and en["failed_24h"] == 1, en["failed_24h"])
         check("reels that were due more than 2 hours ago with no word that they went out or failed are kept for "
               "the proof on the account, not older than 72 hours",
-              en.get("due_recent") == {"out": bs.iso(t(hours=3)), "silent": bs.iso(t(hours=12)),
-                                       "stuck": bs.iso(t(hours=9))}, en.get("due_recent"))
+              {k: v for k, v in (en.get("due_recent") or {}).items() if "-by-" not in k and "trial" not in k}
+              == {"out": bs.iso(t(hours=3)), "silent": bs.iso(t(hours=20)), "stuck": bs.iso(t(hours=16))},
+              en.get("due_recent"))
+        check("a Trial Reel that Meta's API published is not asked of the account's list; a plain reel published that "
+              "way, the same mark sent through Buffer and a Trial Reel that never got out are",
+              {k: v for k, v in en["due_recent"].items() if "-by-" in k or "trial" in k}
+              == {"plain-by-meta": bs.iso(t(hours=12)), "trial-by-buffer": bs.iso(t(hours=7)),
+                  "trial-stuck": bs.iso(t(hours=10))} and not {"trial-out", "trial-stuck"} & set(waits(en)),
+              en.get("due_recent"))
         check("the other platforms of the same entries keep the plain rule: Buffer's list, nothing kept for the proof "
               "without a handover, no failure of the reel",
               set(waits(tt)) == {"late", "failed", "started", "failed-early", "buffer-only", "ahead", "both-lists",
@@ -658,13 +682,16 @@ def main():
         check("a due reel that is on the account already is out: the next post is the one that waits for its time",
               en["waiting"] == 6 and en["next_post"] == {"slug": "started", "at": bs.iso(NOW + dt.timedelta(minutes=40)),
                                                          "via": "meta-api"}, (en["waiting"], en["next_post"]))
-        bs.apply_instagram_media(en, [t(minutes=58), t(hours=3)], listed_all=True)
+        # the account's list as Meta might give it: every plain reel, and not the Trial Reel of 5 hours ago
+        bs.apply_instagram_media(en, [t(minutes=58), t(hours=3), t(hours=7), t(hours=12)], listed_all=True)
         missing = [m["slug"] for m in en["on_instagram"]["missing"]]
-        check("the account's own list decides for those reels: the published one is there, the two without a word "
-              "are missing", en["on_instagram"]["due"] == 3 and missing == ["silent", "stuck"], en["on_instagram"])
+        check("the account's own list decides: the published reels are there, the two without a word and the Trial "
+              "Reel that never got out are missing, and the published Trial Reel that the list does not hold is no "
+              "alarm",
+              en["on_instagram"]["due"] == 6 and missing == ["silent", "stuck", "trial-stuck"], en["on_instagram"])
         texts = [w["text"] for w in bs.warnings([p], {}, {})]
         check("and they are reported as missing on Instagram",
-              any(x.startswith("Reels en instagram: 2 of the 3 posts due lately did not appear on Instagram within "
+              any(x.startswith("Reels en instagram: 3 of the 6 posts due lately did not appear on Instagram within "
                                "2 hours of their time") for x in texts), texts)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)

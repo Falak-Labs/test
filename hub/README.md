@@ -69,6 +69,11 @@ one JSON:
   follows the Buffer poster (`yallah/post_due.py`): an empty `platforms` list means nothing goes through Buffer,
   and `at_<platform>` is that platform's own time. Before Dec 13 the hub read only `platforms` and warned "nothing
   queued" for both Instagram accounts while 5 and 3 reels were waiting;
+- a Trial Reel (a queue entry with `"ig_trial"`, which `yallah/post_due.py` publishes through Meta's API with
+  `trial_params`) is shown to people who do not follow the account and stays off its profile until it is shared to
+  everyone. Meta does not say whether the account's media list holds it before that, so a Trial Reel that its
+  state file calls published is not asked of that list and can never be reported as missing. The same entry sent
+  through Buffer is a plain reel and is checked like any other;
 - YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
   (no sign-in; watch hours still need the one-time OAuth per channel);
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
