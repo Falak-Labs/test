@@ -199,11 +199,26 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
   hour, then removed here by `cleanup`.
 - Who can read such a link (it answers 302, then the bytes come as `application/octet-stream` from a signed
   address; a HEAD request on that address answers 401, a GET works): Instagram fetched a release link in every
-  test run of Dec 10 2026, on both Build-It accounts ("Media link test", nothing published). Buffer: asked of the
-  Buffer chat on Dec 10, answer open. A direct upload from the runner to Instagram, with no link at all, worked
-  once that day and has answered HTTP 400 since (six runs, two videos, both accounts, request as Meta documents
-  it), so nothing relies on it. The owner took that step out of the automatic check on Dec 10 2026; it runs only
-  when "Media link test" is started by hand with "direct" switched on.
+  test run of Dec 10 2026, on both Build-It accounts ("Media link test", nothing published). A direct upload from
+  the runner to Instagram, with no link at all, worked once that day and has answered HTTP 400 since (six runs,
+  two videos, both accounts, request as Meta documents it), so nothing relies on it. The owner took that step out
+  of the automatic check on Dec 10 2026; it runs only when "Media link test" is started by hand with "direct"
+  switched on.
+- Buffer reads such a link too (Dec 13 2026, Build-It's English key, "Media link test" with `buffer: draft`): a
+  draft made with a store link inside the post came back within seconds with the file's true size (1080x1920) and
+  length (69.3 s) and a cover picture made by Buffer, and the test removed the draft again. Nothing was sent.
+  What the same test read from the posts that wait at Buffer (`buffer: posts`): Buffer looks into a file at the
+  handover and goes on naming the link it was given as the file's address (an uploaded file gets an address at
+  Buffer instead), and its own troubleshooting page says that a link which expires before a post is due makes
+  that post fail. So count on Buffer reading the link again when it sends. Two rules follow. A poster hands
+  Buffer the plain release address, never the short-lived signed address that it forwards to
+  (`requests.head(..., allow_redirects=True).url`, as `scripts/post.py` does for a Pages link, would return
+  exactly that one). And a file stays in the store until its post is out. Still to prove: a post that is really
+  sent from a store link.
+- Buffer's newer way needs no link at all: the file is uploaded ahead of the post and the post names the stored
+  file (https://developers.buffer.com/guides/hosting-media). The same test asked for it (`buffer: link,bytes`):
+  Buffer answers 403 "insufficient_scope" to the Build-It English key. It needs a key that was made with the
+  `assets:write` right, and making keys is the owner's.
 - Who cannot: a web page. A release link carries no `access-control-allow-origin` header (a raw link has `*`), and
   the YouTube Studio route downloads the video inside the Studio page (`youtube/desk_fast.js`). That route keeps
   its throwaway `uploads` branch until the YouTube uploader reads from the computer's own copy.

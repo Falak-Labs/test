@@ -13,7 +13,14 @@ name: Media link test
 # left alone and hub/storage/buffer_link_test.py asks what the list names: "link" and "bytes" ask Buffer's upload
 # service (can it download the link, does it take the file's bytes from the runner), "posts" only reads how
 # Buffer keeps the video of the posts that wait there, and "draft" makes a draft with the link inside, reads what
-# Buffer makes of the file and removes the draft again. Nothing is ever sent to a platform.
+# Buffer makes of the file and removes the draft again. Nothing is ever sent to a platform. The script checks
+# itself against a made-up Buffer on the runner first (hub/storage/buffer_link_selftest.py).
+# Results of Dec 13 2026 (Build-It's English key, a real store link; runs 49162836800, 49163682182, 49163789078):
+# Buffer read the video behind the store link when a draft with that link was made (it gave the file's true size
+# and length and made a cover picture of its own), and the draft was removed again. For a waiting post Buffer goes
+# on naming the link it was given as the file's address, so count on it reading the link again when it sends.
+# Its upload service answers 403 "insufficient_scope" to that key: an upload ahead of the post needs a key with
+# the assets:write right.
 on:
   workflow_dispatch:
     inputs:
@@ -89,6 +96,9 @@ jobs:
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
           IG_BUSINESS_ID: "4319185338171002"
         run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO"
+      - name: The Buffer test checks itself first, against a made-up Buffer on the runner (no network)
+        if: github.event_name == 'workflow_dispatch' && inputs.buffer
+        run: python hub/storage/buffer_link_selftest.py
       - name: Buffer and the link (nothing is sent to a platform; a draft is removed again)
         if: github.event_name == 'workflow_dispatch' && inputs.buffer
         env:

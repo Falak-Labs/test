@@ -258,12 +258,16 @@ def read_posts(buf, org, most=8):
     if not hosts:
         return {"posts": ("unclear", "no waiting post with media to look at right now")}
     given = sorted(h for h in hosts if not at_buffer(h))
-    where = (("link", f"a waiting post points at the link it was given ({', '.join(given)}): Buffer fetches it later")
-             if given else ("buffer", f"waiting posts keep their video on Buffer's side ({', '.join(sorted(hosts))})"))
-    inside = (("yes", "Buffer knows the size, the length or a cover picture of a waiting video: it read the file at the handover")
-              if all(looked) else
-              ("no", "Buffer shows no size, length or cover picture of its own for a waiting video: no sign that it read the file yet")
-              if not any(looked) else ("unclear", "Buffer has looked inside some waiting videos and not others"))
+    if given:
+        where = "link", f"a waiting post names the link it was given as its file ({', '.join(given)}): Buffer reads it again to send"
+    else:
+        where = "buffer", f"waiting posts keep their video on Buffer's side ({', '.join(sorted(hosts))})"
+    if all(looked):
+        inside = "yes", "Buffer knows the size, the length or a cover picture of a waiting video: it read the file at the handover"
+    elif not any(looked):
+        inside = "no", "Buffer shows no size, length or cover picture of its own for a waiting video: no sign that it read the file"
+    else:
+        inside = "unclear", "Buffer has looked inside some waiting videos and not others"
     return {"posts": where, "looked": inside}
 
 
