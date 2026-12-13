@@ -198,3 +198,6 @@ episodes:
   - {slug: ep193-battgauge, kit: battgauge, look: 2}
   - {slug: ep194-shelflabel, kit: shelflabel, look: 2}
   - {slug: ep195-mirage, kit: mirage, look: 2}
+  - {slug: ep196-barcode, kit: barcode, look: 2}
+  - {slug: ep197-autodoor, kit: autodoor, look: 2}
+  - {slug: ep198-irthermo, kit: irthermo, look: 2}

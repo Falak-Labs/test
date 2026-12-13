@@ -207,7 +207,7 @@ class IRThermo(Build4):
             km = self.kk(t, "fix1", 3)
             cols = ["#60A5FA", "#FBBF24", "#EF4444"]
             for i, (x, col) in enumerate(zip((230, 540, 850), cols)):
-                c.drawRRect(rr(x - 90, 800, 180, 180, 30), P(col, a * kw))
+                c.drawRRect(rr(x - 90, 800, 180, 180, 30), P(col, a * max(kw, 0.4)))
                 glow_rings(c, x, 890, 100, a, self.kk(t, "fix1", 1) * (0.25 + 0.75 * km * i / 2.0 if km > 0.02 else 0.4), t,
                            col=HOT, n=2 + i)
             self.pill(c, "u_ir", 540, 1100, HOT, self.kk(t, "fix1", 2), a, w=220)
@@ -298,6 +298,8 @@ class IRThermo(Build4):
         elif ph == "stat":
             self._bgr(c, a)
             ka = self.kk(t, "stat", 1)
+            gun(c, 470, 820, 1.0, a * max(self.kk(t, "stat", 0), 0.3), temp="36.5")
+            text(c, "±2°", 800, 700, 64, GOLD, "Poppins-Black", a=a * self.kk(t, "stat", 0))
             for i in range(3):
                 walker(c, 260 + 280 * i, 1180, 0.75, a * ka, t=t + i, walk=0.6, face=1, shirt=["#60A5FA", "#F472B6", "#34D399"][i])
         elif ph == "tag":
