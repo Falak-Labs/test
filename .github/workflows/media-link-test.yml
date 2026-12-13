@@ -8,6 +8,11 @@ name: Media link test
 # HTTP 400 "ProcessingFailedError" since (six runs, two videos, both accounts), with a request that matches Meta's
 # documentation. Nothing in the hub relies on it, so the owner took it out of the automatic check on Dec 10 2026.
 # It can still be tried by hand: Run workflow with "direct" switched on.
+#
+# Since Dec 13 2026 the same question can be put to Buffer: Run workflow with "buffer" switched on. Then Instagram
+# is left alone and hub/storage/buffer_link_test.py asks Buffer's upload service to download the link, and to take
+# the file's bytes straight from the runner. It creates no post and no draft. A file that Buffer stores for no post
+# is removed by Buffer after seven days.
 on:
   workflow_dispatch:
     inputs:
@@ -18,6 +23,18 @@ on:
         description: "Also try a direct upload of the file's bytes from the runner (no public link)"
         type: boolean
         default: false
+      buffer:
+        description: "Ask Buffer instead of Instagram: can it take the link, and the file's bytes? (no post, no draft)"
+        type: boolean
+        default: false
+      account:
+        description: "Which Buffer key the Buffer test uses (the end of the secret's name BUFFER_KEY_...)"
+        type: choice
+        default: "EN"
+        options: ["EN", "AR", "MA", "PA", "SCARY_EN", "SCARY_AR"]
+      link:
+        description: "Public https link to test (empty: the first line of hub/storage/test-url.txt)"
+        default: ""
   push:
     branches: ["hub/**"]
     paths:
@@ -36,6 +53,7 @@ jobs:
     env:
       HANDLE: ${{ inputs.handle || 'congratsengineer' }}
       VIDEO: media/ep131-velcro-en.mp4
+      LINK: ${{ inputs.link }}
     steps:
       - uses: actions/checkout@v4      # only the few files the test reads (the full repo is ~6 GB)
         with:
@@ -43,6 +61,7 @@ jobs:
             scripts
             hub/storage
             state/ig-accounts.json
+            state/buffer-schema.json
             yallah/config.json
             media/ep131-velcro-en.mp4
           sparse-checkout-cone-mode: false
@@ -51,16 +70,25 @@ jobs:
           python-version: "3.12"
       - run: pip install --quiet requests
       - name: Instagram fetches the public link of hub/storage/test-url.txt (never published)
+        if: ${{ !inputs.buffer }}
         env:
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
           IG_BUSINESS_ID: "4319185338171002"
         run: |
-          url="$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')"
-          case "$url" in https://*) ;; *) echo "hub/storage/test-url.txt holds no https link"; exit 1;; esac
+          url="${LINK:-$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')}"
+          case "$url" in https://*) ;; *) echo "no https link to test (the input, or hub/storage/test-url.txt)"; exit 1;; esac
           python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO" --url "$url"
       - name: Direct upload from the runner, only when asked for by hand (never published)
-        if: (success() || failure()) && github.event_name == 'workflow_dispatch' && inputs.direct
+        if: (success() || failure()) && github.event_name == 'workflow_dispatch' && inputs.direct && !inputs.buffer
         env:
           IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
           IG_BUSINESS_ID: "4319185338171002"
         run: python hub/storage/ig_upload_test.py "$HANDLE" "$VIDEO"
+      - name: Buffer takes the link, and the file's bytes from the runner (no post, no draft)
+        if: github.event_name == 'workflow_dispatch' && inputs.buffer
+        env:
+          BUFFER_KEY: ${{ secrets[format('BUFFER_KEY_{0}', inputs.account)] }}
+        run: |
+          url="${LINK:-$(head -n 1 hub/storage/test-url.txt | tr -d '[:space:]')}"
+          case "$url" in https://*) ;; *) echo "no https link to test (the input, or hub/storage/test-url.txt)"; exit 1;; esac
+          python hub/storage/buffer_link_test.py --url "$url" --bytes --read-posts
