@@ -1,0 +1,233 @@
+{
+ "slug": "ep197-autodoor",
+ "kit": "autodoor",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A shop door slides open for you before you even reach it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how does a door know someone is coming?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a box above the door sends out radio waves, like a bat sending sounds, and listens for the echo.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But walls echo too, so why does the door not open all day?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the box only cares about change. A wall's echo never changes, but a walking person's does, and that opens the door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But if you stop in the doorway, your echo stops changing, and the box forgets you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a second eye shines invisible light onto the doorway, and keeps the door open while someone stands there.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But sensors can miss someone very slow, like a grandma with a cane.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So many doors also keep a mat that feels your weight, like the first sliding doors of 1954.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the thermometer that reads a fever without touching you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The door knows you are coming because your echo changes, and a second eye guards the doorway.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Two thousand years ago, an engineer in Alexandria described doors opened by fire.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built an automatic door yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why the door opens for a cat but ignores you waving.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.67,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/211",
+   "mix_lines_off": [
+    "L 5 1 diff  | So the box only cares about change. A wall's echo never changes, but a walking person does, and that opens the door.",
+    "L11 1 diff  | The door knows you are coming because your echo changes, and the second eye guards the doorway."
+   ],
+   "size_mb": 11.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "باب المحل ينفتح لك قبل ما توصله.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف الباب يعرف إن فيه أحد جاي؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالصندوق اللي فوقه يرسل موجات راديو، زي الخفاش، ويسمع الصدى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الجدران كمان يرجعون صدى، فليش ما ينفتح طول اليوم؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالصندوق يهمه التغيير بس. صدى الجدار ثابت، بس اللي يمشي يغير صداه، وهذا يفتح الباب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو وقفت في نص الباب، صداك يثبت، والصندوق ينساك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالباب له عين ثانية بضوء ما نشوفه، تخليه مفتوح طول ما فيه أحد واقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الحساسات ممكن ما تنتبه لأحد بطيء مرة، زي جدتك وعصاها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فأبواب كثير فيها دعاسة تحس بوزنك، زي أول أبواب سحب أوتوماتيك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني ميزان الحرارة اللي يقيس السخونة بدون ما يلمسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الباب يعرف إنك جاي لأن صداك يتغير، والعين الثانية تحرس المدخل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وقبل ألفين سنة، مهندس في الإسكندرية وصف أبواب تنفتح بالنار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت باب أوتوماتيك بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا الباب ينفتح للقطوة، ويطنشك وأنت واقف تأشر له.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.6,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.7,
+   "cover": true
+  }
+ }
+}
