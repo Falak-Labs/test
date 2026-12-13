@@ -1,4 +1,4 @@
-# Post status 2026-12-13T00:32:25+00:00
+# Post status 2026-12-13T01:16:46+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -275,7 +275,7 @@
 | ep151-bikechain | en.instagram | not created |  |  |
 | ep151-bikechain | en.tiktok | sent |  | 2026-12-11T14:03:49.896Z https://www.tiktok.com/@congratsengineer/video/7718046638668827918?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep152-nightmirror | ar.instagram | not created |  |  |
-| ep152-nightmirror | ar.tiktok | sending |  | 2026-12-13T00:30:00.000Z |
+| ep152-nightmirror | ar.tiktok | sent |  | 2026-12-13T00:32:25.968Z https://tiktok.com/@kef.tenbeni/video/7718579480196844813 |
 | ep152-nightmirror | en.instagram | not created |  |  |
 | ep152-nightmirror | en.tiktok | sent |  | 2026-12-11T16:05:07.981Z https://www.tiktok.com/@congratsengineer/video/7718077656062856462?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep153-polarized | ar.instagram | not created |  |  |
