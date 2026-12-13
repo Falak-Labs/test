@@ -1,0 +1,25 @@
+episode: 197
+date: 2026-12-15
+video:
+  ar: media/ep197-autodoor-q-ar.mp4
+# Upgrade-plan test 2 (owner's "Yes, all as recommended", Dec 10 9:47 PM PT): the Arabic one-question cut of build 197,
+# cut from its Arabic video (tools/qcut.py; no new voice). Arabic only: YouTube through the desk (studio: 1, hold ar.youtube),
+# Instagram direct, TikTok through Buffer 3 h after 198's Arabic TikTok. Judge after the week: stay rate 10+ points above the
+# 70 s builds, views not lower.
+hold: [ar.youtube]
+studio: 1
+ar:
+  at:
+    default: "2026-12-15T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Tue Dec 15 (a free Arabic evening slot), 3 h after 198's
+    tiktok: "2026-12-19T18:30:00Z"    # 3 h after 198's Arabic TikTok (15:30Z Dec 19)
+  title: "كيف باب المحل يعرف إنك جاي؟ 🚪"
+  text: |
+    باب المحل ينفتح لك قبل ما توصله. 🚪
+    فالصندوق اللي فوقه يرسل موجات راديو، زي الخفاش، ويسمع الصدى. فالصندوق يهمه التغيير بس. صدى الجدار ثابت، بس اللي يمشي يغير صداه، وهذا يفتح الباب. فالباب له عين ثانية بضوء ما نشوفه، تخليه مفتوح طول ما فيه أحد واقف. فأبواب كثير فيها دعاسة تحس بوزنك، زي أول أبواب سحب أوتوماتيك. الباب يعرف إنك جاي لأن صداك يتغير، والعين الثانية تحرس المدخل.
+    منشن اللي يأشر للباب عشان ينفتح 👇
+  next: "ميزان الحرارة اللي يقيس السخونة بدون ما يلمسك 🌡️"
+  seo: "كيف باب المحل يعرف إنك جاي؟ باب المحل ينفتح لك قبل ما توصله. فالصندوق اللي فوقه يرسل موجات راديو، زي الخفاش، ويسمع الصدى. فالصندوق يهمه التغيير بس. صدى الجدار ثابت، بس اللي يمشي يغير صداه، وهذا يفتح الباب. فالباب له عين ثانية بضوء ما نشوفه، تخليه مفتوح طول ما فيه أحد واقف. فأبواب كثير فيها دعاسة تحس بوزنك، زي أول أبواب سحب أوتوماتيك. الباب يعرف إنك جاي لأن صداك يتغير، والعين الثانية تحرس المدخل."
+  tags:
+    tiktok: "#باب #هندسة #علوم #معلومات"
+    instagram: "#باب #هندسة #علوم #معلومات"
+    youtube: "#باب #هندسة #علوم"

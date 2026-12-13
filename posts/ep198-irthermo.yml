@@ -1,0 +1,41 @@
+episode: 198
+date: 2026-12-15
+video:
+  en: media/ep198-irthermo-en.mp4
+  ar: media/ep198-irthermo-ar.mp4
+# Posts Tue Dec 15 PT, day 3 of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT; HUB NOTE D):
+# one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below; Arabic
+# YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
+hold: [ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-15T19:00:00Z"    # 11:00 PT Tue Dec 15, after 197 (197's line 10 promises this one)
+    youtube: "2026-12-16T00:20:00Z"    # 16:20 PT Tue Dec 15: English two-a-day Buffer test (day 3), Short 2 of the day
+    tiktok: "2026-12-15T12:00:00Z"    # 2 h after 197's English TikTok
+  title: "How Can a Thermometer Read a Fever Without Touching You? 🌡️"
+  text: |
+    A fever gun reads your forehead from a few fingers away and never touches you. 🌡️
+    So how can it feel heat it never touches? So everything warm gives off a light we cannot see, called infrared. The warmer it is, the more it gives off. But that light is faint and spreads everywhere, so how do you catch it? So a small lens gathers it onto a tiny detector, like a magnifying glass. A chip turns its signal into degrees. But shiny things give off less infrared than dull things at the same heat, so a mirror looks cold. So the thermometer is set for skin, which glows almost like a dull dark surface. But hold it too far away and it reads a big circle, the wall behind you included. So every one has a distance rule. Farther away means a bigger circle, so forehead ones are held close. It reads a fever without touching because your skin glows with invisible light, and a lens catches it. Simple ones can be off by two degrees Celsius, yet airports have used them to check arriving travelers for fever.
+    Tag the friend whose tea always has a fever 👇
+  next: "the brakes that shake when you stop hard 🚗"
+  seo: "How Can a Thermometer Read a Fever Without Touching You? A fever gun reads your forehead from a few fingers away and never touches you. So how can it feel heat it never touches? So everything warm gives off a light we cannot see, called infrared. The warmer it is, the more it gives off. But that light is faint and spreads everywhere, so how do you catch it? So a small lens gathers it onto a tiny detector, like a magnifying glass. A chip turns its signal into degrees. But shiny things give off less infrared than dull things at the same heat, so a mirror looks cold. So the thermometer is set for skin, which glows almost like a dull dark surface. But hold it too far away and it reads a big circle, the wall behind you included. So every one has a distance rule. Farther away means a bigger circle, so forehead ones are held close. Follow along, because next we are building the brakes that shake under your foot when you stop hard. It reads a fever without touching because your skin glows with invisible light, and a lens catches it. Simple ones can be off by two degrees Celsius, yet airports have used them to check arriving travelers for fever. Now you know why pointing it at your tea makes the tea look seriously sick. And congrats, you just built an infrared thermometer yourself."
+  tags:
+    tiktok: "#thermometer #science #howitworks #learnontiktok"
+    instagram: "#thermometer #science #howitworks #tech"
+    youtube: "#thermometer #science #howitworks"
+ar:
+  at:
+    default: "2026-12-15T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Tue Dec 15, 3 h after 197's
+    tiktok: "2026-12-19T15:30:00Z"    # 3 h after 197's Arabic TikTok
+  title: "كيف ميزان الحرارة يقيس سخونتك بدون ما يلمسك؟ 🌡️"
+  text: |
+    ميزان الحرارة حق الجبهة يقيس سخونتك من بعيد بدون ما يلمسك. 🌡️
+    طيب، كيف يحس بحرارة شي ما لمسه؟ فكل شي دافي يطلع ضوء ما نشوفه، اسمه الأشعة تحت الحمرا. وكل ما كان أحر، يطلع أكثر. بس هذا الضوء ضعيف ومنتشر، فكيف تمسكه؟ فعدسة صغيرة تجمعه على حساس، زي المكبر مع الشمس. والشريحة تحوله لدرجات. بس اللامع يطلع أشعة أقل من المطفي بنفس الحرارة، فالمراية تبان باردة. فالميزان مضبوط على الجلد، والجلد يطلع الأشعة زي سطح غامق مطفي. بس لو بعدته كثير، يقيس دايرة كبيرة، ويدخل معها الجدار اللي وراك. فكل ما بعدته، الدايرة تكبر، وعشان كذا تقرب ميزان الجبهة. هو يقيس السخونة بدون ما يلمسك لأن جلدك يطلع ضوء ما نشوفه، والعدسة تجمعه. الأجهزة البسيطة ممكن تغلط بحوالي درجتين، ومع كذا المطارات استخدمتها تفحص المسافرين.
+    منشن اللي شاهيه دايم حار 👇
+  next: "الفرامل اللي ترجف لما توقف بقوة 🚗"
+  seo: "كيف ميزان الحرارة يقيس سخونتك بدون ما يلمسك؟ ميزان الحرارة حق الجبهة يقيس سخونتك من بعيد بدون ما يلمسك. طيب، كيف يحس بحرارة شي ما لمسه؟ فكل شي دافي يطلع ضوء ما نشوفه، اسمه الأشعة تحت الحمرا. وكل ما كان أحر، يطلع أكثر. بس هذا الضوء ضعيف ومنتشر، فكيف تمسكه؟ فعدسة صغيرة تجمعه على حساس، زي المكبر مع الشمس. والشريحة تحوله لدرجات. بس اللامع يطلع أشعة أقل من المطفي بنفس الحرارة، فالمراية تبان باردة. فالميزان مضبوط على الجلد، والجلد يطلع الأشعة زي سطح غامق مطفي. بس لو بعدته كثير، يقيس دايرة كبيرة، ويدخل معها الجدار اللي وراك. فكل ما بعدته، الدايرة تكبر، وعشان كذا تقرب ميزان الجبهة. تابعنا، لأن المرة الجاية بنبني الفرامل اللي ترجف تحت رجلك لما توقف بقوة. هو يقيس السخونة بدون ما يلمسك لأن جلدك يطلع ضوء ما نشوفه، والعدسة تجمعه. الأجهزة البسيطة ممكن تغلط بحوالي درجتين، ومع كذا المطارات استخدمتها تفحص المسافرين. وعشان كذا لو وجهته على كاسة الشاهي، بيقولك الشاهي عنده سخونة. ومبروك، كذا صنعت ميزان حرارة بالأشعة بنفسك."
+  tags:
+    tiktok: "#ميزان_حرارة #علوم #معلومات #تقنية"
+    instagram: "#ميزان_حرارة #علوم #معلومات #تقنية"
+    youtube: "#ميزان_حرارة #علوم #معلومات"
