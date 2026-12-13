@@ -1,4 +1,4 @@
-# Post status 2026-12-13T20:12:10+00:00
+# Post status 2026-12-13T21:27:18+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -368,6 +368,7 @@
 | ep185-spacesignal | en.tiktok | scheduled |  | 2026-12-14T10:00:00.000Z |
 | ep186-enginevalve | en.tiktok | scheduled |  | 2026-12-14T12:00:00.000Z |
 | ep187-shopgate | en.tiktok | scheduled |  | 2026-12-14T14:00:00.000Z |
+| ep188-smartcruise | en.tiktok | scheduled |  | 2026-12-14T16:00:00.000Z |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
 | ep19-dam | ar.tiktok | sent |  | 2026-11-12T06:01:18.759Z https://www.tiktok.com/@kef.tenbeni/video/7707160795318127885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.youtube | sent |  | 2026-11-11T18:10:08.829Z https://www.youtube.com/shorts/8OyBWYQxH-Q |
@@ -786,4 +787,4 @@
 | sm09 | en.tiktok | sent |  | 2026-11-30T20:17:05.129Z https://www.tiktok.com/@congratsengineer/video/7714060708857548046?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm10 | en.instagram | sent |  | 2026-12-01T20:18:47.778Z https://www.instagram.com/reel/Dga0Qo3BDhH/ |
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| sm21 | en.tiktok | scheduled |  | 2026-12-13T20:13:56.000Z |
+| sm21 | en.tiktok | sent |  | 2026-12-13T20:15:44.883Z https://tiktok.com/@congratsengineer/video/7718884400175287565 |
