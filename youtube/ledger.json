@@ -338,7 +338,11 @@
   {"key": "ep186-enginevalve-ar", "id": "_9AnmAIrL18", "channel": "Kef Tenbeni", "at": "2026-12-12T01:51Z"},
   {"key": "ep187-shopgate-ar", "id": "qCl56AqXVzE", "channel": "Kef Tenbeni", "at": "2026-12-12T01:56Z"},
   {"key": "ep188-smartcruise-ar", "id": "aVqQEr3OcAw", "channel": "Kef Tenbeni", "at": "2026-12-12T01:56Z"},
-  {"key": "ep189-dollyzoom-ar", "id": "mcXf_viljFQ", "channel": "Kef Tenbeni", "at": "2026-12-12T01:58Z"}
+  {"key": "ep189-dollyzoom-ar", "id": "mcXf_viljFQ", "channel": "Kef Tenbeni", "at": "2026-12-12T01:58Z"},
+  {"key": "ep190-pivot-ar", "id": "Yiep3PoY3Zg", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
+  {"key": "ep191-mixertruck-ar", "id": "CJCAz9Tb-IE", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
+  {"key": "ep192-popbag-ar", "id": "MNkTZRr3_n8", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
+  {"key": "ep190-pivot-q-ar", "id": "zCNcqhWJw_8", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
