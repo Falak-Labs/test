@@ -1,0 +1,14 @@
+A shop door slides open for you before you even reach it.
+So how does a door know someone is coming?
+So a box above the door sends out radio waves, like a bat sending sounds, and listens for the echo.
+But walls send echoes back too, so why does the door not open all day?
+So the box only cares about change. A wall's echo never changes, but a walking person's does, and that opens the door.
+But if you stop in the doorway, your echo stops changing, and the box forgets you.
+So a second eye shines invisible light onto the doorway, and keeps the door open while someone stands there.
+But sensors can miss someone very slow, like a grandma with a cane.
+So many doors also keep a mat that feels your weight. The first sliding doors that opened alone, in 1954, used one.
+Follow along, because next we are building the thermometer that reads a fever without touching you.
+The door knows you are coming because your echo changes, and a second eye checks the doorway before closing.
+About two thousand years ago, an engineer in Alexandria wrote about doors opened by the heat of a fire.
+And congrats, you just built an automatic door yourself.
+Now you know why the door opens for a passing cat but ignores you standing still and waving.
