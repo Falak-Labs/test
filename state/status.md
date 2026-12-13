@@ -1,4 +1,4 @@
-# Post status 2026-12-13T17:55:24+00:00
+# Post status 2026-12-13T19:31:05+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -299,7 +299,7 @@
 | ep157-studfinder | en.instagram | not created |  |  |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://www.tiktok.com/@congratsengineer/video/7718231558502550797?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep158-differential | ar.instagram | not created |  |  |
-| ep158-differential | ar.tiktok | scheduled |  | 2026-12-13T18:30:00.000Z |
+| ep158-differential | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-13T18:30:00.000Z |
 | ep158-differential | en.instagram | not created |  |  |
 | ep158-differential | en.tiktok | sent |  | 2026-12-12T04:02:30.386Z https://www.tiktok.com/@congratsengineer/video/7718262534800755982?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep159-aerogel | ar.instagram | not created |  |  |
@@ -349,7 +349,7 @@
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
-| ep177-powerline | en.tiktok | scheduled |  | 2026-12-13T18:00:00.000Z |
+| ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
 | ep178-mouse | en.tiktok | scheduled |  | 2026-12-13T20:00:00.000Z |
 | ep179-selfcheckout | en.tiktok | scheduled |  | 2026-12-13T22:00:00.000Z |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
@@ -371,7 +371,7 @@
 | ep19-dam | en.instagram | sent |  | 2026-11-10T18:02:13.785Z https://www.instagram.com/reel/DfkgDDgSaSQ/ |
 | ep19-dam | en.tiktok | sent |  | 2026-11-12T02:20:42.922Z https://www.tiktok.com/@congratsengineer/video/7707103740859337998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
-| ep190-pivot | en.youtube | scheduled |  | 2026-12-13T18:00:00.000Z |
+| ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
 | ep192-popbag | en.youtube | scheduled |  | 2026-12-14T00:00:00.000Z |
 | ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
