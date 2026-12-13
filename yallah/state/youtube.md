@@ -155,3 +155,7 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Dec 11 pa videos verified Public. All 8 Dec 12 videos scheduled at the times above.
 - Studio change (Dec 11 evening PT): typing the time (insertText) no longer sticks, every ma upload landed at 12:00 AM; fixed on /video/<id>/edit. What works: click the time input, wait, click the tp-yt-paper-item whose text is the time (a list of 96 quarter hours); retry once if the list is not open yet. Same list in the edit page's visibility popup (#save-button, then ytcp-button#save).
 - Uploads took ~8 min per Short ("processing is taking longer than expected").
+
+## Day 23 (Dec 13) — first test day (tests 4-6), lessons 67–69 (Kitchen / Water / "Can I have a coffee, please?" situation lesson)
+- Test 4: one Short a day per channel. ma 67 53dEX5wH5aY (5:00 PT); pa 67 KawKHP-ecwQ (3:30 PT). Both scheduled at the right time on the first pass (time picked from Studio's list, retried).
+- Lessons 68 and 69 go to Instagram and TikTok only. No long video (weekly from now on).
