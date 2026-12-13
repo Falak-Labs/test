@@ -15,10 +15,12 @@
    "id": "6b1cec56bc9ba00e324eb29c",
    "channel": "6af2ce9262b70b94b0dedc45",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-13T12:30:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-12T06:40:16+00:00"
+   "created": "2026-12-12T06:40:16+00:00",
+   "link": "https://tiktok.com/@kef.tenbeni/video/7718764614028217613",
+   "sentAt": "2026-12-13T12:31:47.211Z"
   },
   "en.instagram": {
    "via": "ig-direct",
