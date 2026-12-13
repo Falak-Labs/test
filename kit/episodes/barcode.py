@@ -359,7 +359,7 @@ class Barcode(Build4):
                 if bar:
                     c.drawRect(R(xs, 680, w_ * m * (0.4 + 0.6 * kf), 260), P("#0B0F1A", a))
                 if kf > 0.5:
-                    text(c, str(w_), xs + w_ * m / 2, 975 if bar else 975, 34, CYAN if bar else GOLD, "Poppins-Black", a=a * kf)
+                    text(c, str(w_), xs + w_ * m / 2, 985, 46, "#1D4ED8" if bar else "#B45309", "Poppins-Black", a=a * kf)
                 xs += w_ * m
             kr = self.kk(t, "fix3", 2)
             if kr > 0.02:
