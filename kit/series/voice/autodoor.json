@@ -1,0 +1,1268 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0315,
+ "gap": 0.35,
+ "duration": 74.995,
+ "words": 229,
+ "words_per_sec": 3.05,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.257,
+   "text": "A shop door slides open for you before you even reach it.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.078
+    },
+    {
+     "w": "shop",
+     "start": 0.155,
+     "end": 0.388
+    },
+    {
+     "w": "door",
+     "start": 0.465,
+     "end": 0.62
+    },
+    {
+     "w": "slides",
+     "start": 0.776,
+     "end": 1.163
+    },
+    {
+     "w": "open",
+     "start": 1.241,
+     "end": 1.474
+    },
+    {
+     "w": "for",
+     "start": 1.551,
+     "end": 1.629
+    },
+    {
+     "w": "you",
+     "start": 1.706,
+     "end": 1.861
+    },
+    {
+     "w": "before",
+     "start": 2.016,
+     "end": 2.172
+    },
+    {
+     "w": "you",
+     "start": 2.249,
+     "end": 2.327
+    },
+    {
+     "w": "even",
+     "start": 2.404,
+     "end": 2.559
+    },
+    {
+     "w": "reach",
+     "start": 2.637,
+     "end": 2.87
+    },
+    {
+     "w": "it.",
+     "start": 2.986,
+     "end": 3.257
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.597,
+   "end": 6.174,
+   "text": "So how does a door know someone is coming?",
+   "words": [
+    {
+     "w": "So",
+     "start": 3.597,
+     "end": 3.829
+    },
+    {
+     "w": "how",
+     "start": 4.14,
+     "end": 4.295
+    },
+    {
+     "w": "does",
+     "start": 4.372,
+     "end": 4.45
+    },
+    {
+     "w": "a",
+     "start": 4.489,
+     "end": 4.527
+    },
+    {
+     "w": "door",
+     "start": 4.682,
+     "end": 4.993
+    },
+    {
+     "w": "know",
+     "start": 5.07,
+     "end": 5.225
+    },
+    {
+     "w": "someone",
+     "start": 5.303,
+     "end": 5.536
+    },
+    {
+     "w": "is",
+     "start": 5.613,
+     "end": 5.691
+    },
+    {
+     "w": "coming?",
+     "start": 5.768,
+     "end": 6.389
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.513,
+   "end": 12.566,
+   "text": "So a box above the door sends out radio waves, like a bat sending sounds, and listens for the echo.",
+   "words": [
+    {
+     "w": "So",
+     "start": 6.513,
+     "end": 6.746
+    },
+    {
+     "w": "a",
+     "start": 6.901,
+     "end": 6.978
+    },
+    {
+     "w": "box",
+     "start": 7.056,
+     "end": 7.288
+    },
+    {
+     "w": "above",
+     "start": 7.366,
+     "end": 7.599
+    },
+    {
+     "w": "the",
+     "start": 7.637,
+     "end": 7.676
+    },
+    {
+     "w": "door",
+     "start": 7.754,
+     "end": 8.064
+    },
+    {
+     "w": "sends",
+     "start": 8.142,
+     "end": 8.374
+    },
+    {
+     "w": "out",
+     "start": 8.452,
+     "end": 8.529
+    },
+    {
+     "w": "radio",
+     "start": 8.607,
+     "end": 8.917
+    },
+    {
+     "w": "waves,",
+     "start": 8.995,
+     "end": 9.538
+    },
+    {
+     "w": "like",
+     "start": 9.615,
+     "end": 9.693
+    },
+    {
+     "w": "a",
+     "start": 9.731,
+     "end": 9.77
+    },
+    {
+     "w": "bat",
+     "start": 9.848,
+     "end": 10.08
+    },
+    {
+     "w": "sending",
+     "start": 10.158,
+     "end": 10.391
+    },
+    {
+     "w": "sounds,",
+     "start": 10.468,
+     "end": 11.166
+    },
+    {
+     "w": "and",
+     "start": 11.244,
+     "end": 11.321
+    },
+    {
+     "w": "listens",
+     "start": 11.399,
+     "end": 11.787
+    },
+    {
+     "w": "for",
+     "start": 11.864,
+     "end": 11.942
+    },
+    {
+     "w": "the",
+     "start": 11.981,
+     "end": 12.019
+    },
+    {
+     "w": "echo.",
+     "start": 12.097,
+     "end": 12.717
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.905,
+   "end": 17.418,
+   "text": "But walls send echoes back too, so why does the door not open all day?",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.905,
+     "end": 13.051
+    },
+    {
+     "w": "walls",
+     "start": 13.128,
+     "end": 13.516
+    },
+    {
+     "w": "send",
+     "start": 13.633,
+     "end": 13.749
+    },
+    {
+     "w": "echoes",
+     "start": 13.904,
+     "end": 14.214
+    },
+    {
+     "w": "back",
+     "start": 14.292,
+     "end": 14.524
+    },
+    {
+     "w": "too,",
+     "start": 14.718,
+     "end": 15.174
+    },
+    {
+     "w": "so",
+     "start": 15.252,
+     "end": 15.484
+    },
+    {
+     "w": "why",
+     "start": 15.717,
+     "end": 15.794
+    },
+    {
+     "w": "does",
+     "start": 15.872,
+     "end": 16.027
+    },
+    {
+     "w": "the",
+     "start": 16.066,
+     "end": 16.105
+    },
+    {
+     "w": "door",
+     "start": 16.182,
+     "end": 16.415
+    },
+    {
+     "w": "not",
+     "start": 16.492,
+     "end": 16.57
+    },
+    {
+     "w": "open",
+     "start": 16.648,
+     "end": 16.88
+    },
+    {
+     "w": "all",
+     "start": 16.958,
+     "end": 17.035
+    },
+    {
+     "w": "day?",
+     "start": 17.113,
+     "end": 17.578
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.758,
+   "end": 25.255,
+   "text": "So the box only cares about change. A wall's echo never changes, but a walking person's does, and that opens the door.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.758,
+     "end": 17.913
+    },
+    {
+     "w": "the",
+     "start": 17.952,
+     "end": 17.99
+    },
+    {
+     "w": "box",
+     "start": 18.068,
+     "end": 18.378
+    },
+    {
+     "w": "only",
+     "start": 18.533,
+     "end": 18.766
+    },
+    {
+     "w": "cares",
+     "start": 18.843,
+     "end": 19.076
+    },
+    {
+     "w": "about",
+     "start": 19.192,
+     "end": 19.309
+    },
+    {
+     "w": "change.",
+     "start": 19.464,
+     "end": 20.084
+    },
+    {
+     "w": "A",
+     "start": 20.22,
+     "end": 20.298
+    },
+    {
+     "w": "wall's",
+     "start": 20.375,
+     "end": 20.685
+    },
+    {
+     "w": "echo",
+     "start": 20.879,
+     "end": 21.073
+    },
+    {
+     "w": "never",
+     "start": 21.151,
+     "end": 21.383
+    },
+    {
+     "w": "changes,",
+     "start": 21.461,
+     "end": 22.149
+    },
+    {
+     "w": "but",
+     "start": 22.227,
+     "end": 22.304
+    },
+    {
+     "w": "a",
+     "start": 22.331,
+     "end": 22.356
+    },
+    {
+     "w": "walking",
+     "start": 22.382,
+     "end": 22.692
+    },
+    {
+     "w": "person's",
+     "start": 22.77,
+     "end": 23.158
+    },
+    {
+     "w": "does,",
+     "start": 23.235,
+     "end": 23.856
+    },
+    {
+     "w": "and",
+     "start": 23.933,
+     "end": 24.011
+    },
+    {
+     "w": "that",
+     "start": 24.088,
+     "end": 24.321
+    },
+    {
+     "w": "opens",
+     "start": 24.398,
+     "end": 24.709
+    },
+    {
+     "w": "the",
+     "start": 24.747,
+     "end": 24.786
+    },
+    {
+     "w": "door.",
+     "start": 24.864,
+     "end": 25.329
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.595,
+   "end": 30.145,
+   "text": "But if you stop in the doorway, your echo stops changing, and the box forgets you.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.595,
+     "end": 25.732
+    },
+    {
+     "w": "if",
+     "start": 25.771,
+     "end": 25.81
+    },
+    {
+     "w": "you",
+     "start": 25.888,
+     "end": 25.965
+    },
+    {
+     "w": "stop",
+     "start": 26.12,
+     "end": 26.275
+    },
+    {
+     "w": "in",
+     "start": 26.314,
+     "end": 26.353
+    },
+    {
+     "w": "the",
+     "start": 26.392,
+     "end": 26.43
+    },
+    {
+     "w": "doorway,",
+     "start": 26.508,
+     "end": 27.206
+    },
+    {
+     "w": "your",
+     "start": 27.284,
+     "end": 27.439
+    },
+    {
+     "w": "echo",
+     "start": 27.555,
+     "end": 27.671
+    },
+    {
+     "w": "stops",
+     "start": 27.826,
+     "end": 28.137
+    },
+    {
+     "w": "changing,",
+     "start": 28.214,
+     "end": 28.912
+    },
+    {
+     "w": "and",
+     "start": 28.951,
+     "end": 28.99
+    },
+    {
+     "w": "the",
+     "start": 29.067,
+     "end": 29.106
+    },
+    {
+     "w": "box",
+     "start": 29.145,
+     "end": 29.455
+    },
+    {
+     "w": "forgets",
+     "start": 29.533,
+     "end": 29.843
+    },
+    {
+     "w": "you.",
+     "start": 29.92,
+     "end": 30.308
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.485,
+   "end": 36.482,
+   "text": "So a second eye shines invisible light onto the doorway, and keeps the door open while someone stands there.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.485,
+     "end": 30.706
+    },
+    {
+     "w": "a",
+     "start": 30.938,
+     "end": 31.016
+    },
+    {
+     "w": "second",
+     "start": 31.094,
+     "end": 31.404
+    },
+    {
+     "w": "eye",
+     "start": 31.481,
+     "end": 31.714
+    },
+    {
+     "w": "shines",
+     "start": 31.792,
+     "end": 32.102
+    },
+    {
+     "w": "invisible",
+     "start": 32.373,
+     "end": 32.645
+    },
+    {
+     "w": "light",
+     "start": 32.722,
+     "end": 32.955
+    },
+    {
+     "w": "onto",
+     "start": 33.032,
+     "end": 33.265
+    },
+    {
+     "w": "the",
+     "start": 33.304,
+     "end": 33.343
+    },
+    {
+     "w": "doorway,",
+     "start": 33.42,
+     "end": 34.041
+    },
+    {
+     "w": "and",
+     "start": 34.118,
+     "end": 34.196
+    },
+    {
+     "w": "keeps",
+     "start": 34.235,
+     "end": 34.428
+    },
+    {
+     "w": "the",
+     "start": 34.506,
+     "end": 34.545
+    },
+    {
+     "w": "door",
+     "start": 34.584,
+     "end": 34.739
+    },
+    {
+     "w": "open",
+     "start": 34.816,
+     "end": 35.204
+    },
+    {
+     "w": "while",
+     "start": 35.282,
+     "end": 35.437
+    },
+    {
+     "w": "someone",
+     "start": 35.514,
+     "end": 35.747
+    },
+    {
+     "w": "stands",
+     "start": 35.825,
+     "end": 36.135
+    },
+    {
+     "w": "there.",
+     "start": 36.251,
+     "end": 36.6
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.821,
+   "end": 40.87,
+   "text": "But sensors can miss someone very slow, like a grandma with a cane.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.821,
+     "end": 36.955
+    },
+    {
+     "w": "sensors",
+     "start": 37.032,
+     "end": 37.42
+    },
+    {
+     "w": "can",
+     "start": 37.498,
+     "end": 37.575
+    },
+    {
+     "w": "miss",
+     "start": 37.653,
+     "end": 37.808
+    },
+    {
+     "w": "someone",
+     "start": 38.002,
+     "end": 38.196
+    },
+    {
+     "w": "very",
+     "start": 38.273,
+     "end": 38.584
+    },
+    {
+     "w": "slow,",
+     "start": 38.739,
+     "end": 39.359
+    },
+    {
+     "w": "like",
+     "start": 39.437,
+     "end": 39.592
+    },
+    {
+     "w": "a",
+     "start": 39.631,
+     "end": 39.669
+    },
+    {
+     "w": "grandma",
+     "start": 39.747,
+     "end": 40.135
+    },
+    {
+     "w": "with",
+     "start": 40.212,
+     "end": 40.29
+    },
+    {
+     "w": "a",
+     "start": 40.341,
+     "end": 40.394
+    },
+    {
+     "w": "cane.",
+     "start": 40.445,
+     "end": 41.065
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.209,
+   "end": 48.251,
+   "text": "So many doors also keep a mat that feels your weight. The first sliding doors that opened alone, in 1954, used one.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.209,
+     "end": 41.424
+    },
+    {
+     "w": "many",
+     "start": 41.502,
+     "end": 41.657
+    },
+    {
+     "w": "doors",
+     "start": 41.734,
+     "end": 42.122
+    },
+    {
+     "w": "also",
+     "start": 42.2,
+     "end": 42.432
+    },
+    {
+     "w": "keep",
+     "start": 42.51,
+     "end": 42.665
+    },
+    {
+     "w": "a",
+     "start": 42.704,
+     "end": 42.743
+    },
+    {
+     "w": "mat",
+     "start": 42.82,
+     "end": 43.13
+    },
+    {
+     "w": "that",
+     "start": 43.208,
+     "end": 43.285
+    },
+    {
+     "w": "feels",
+     "start": 43.363,
+     "end": 43.596
+    },
+    {
+     "w": "your",
+     "start": 43.673,
+     "end": 43.751
+    },
+    {
+     "w": "weight.",
+     "start": 43.828,
+     "end": 44.272
+    },
+    {
+     "w": "The",
+     "start": 44.42,
+     "end": 44.497
+    },
+    {
+     "w": "first",
+     "start": 44.575,
+     "end": 44.73
+    },
+    {
+     "w": "sliding",
+     "start": 44.808,
+     "end": 45.04
+    },
+    {
+     "w": "doors",
+     "start": 45.118,
+     "end": 45.35
+    },
+    {
+     "w": "that",
+     "start": 45.389,
+     "end": 45.428
+    },
+    {
+     "w": "opened",
+     "start": 45.506,
+     "end": 45.738
+    },
+    {
+     "w": "alone,",
+     "start": 45.816,
+     "end": 46.359
+    },
+    {
+     "w": "in",
+     "start": 46.397,
+     "end": 46.436
+    },
+    {
+     "w": "1954,",
+     "start": 46.514,
+     "end": 47.677
+    },
+    {
+     "w": "used",
+     "start": 47.793,
+     "end": 47.91
+    },
+    {
+     "w": "one.",
+     "start": 47.987,
+     "end": 48.453
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 48.59,
+   "end": 53.827,
+   "text": "Follow along, because next we are building the thermometer that reads a fever without touching you.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 48.59,
+     "end": 48.901
+    },
+    {
+     "w": "along,",
+     "start": 49.133,
+     "end": 49.521
+    },
+    {
+     "w": "because",
+     "start": 49.676,
+     "end": 49.831
+    },
+    {
+     "w": "next",
+     "start": 49.909,
+     "end": 50.297
+    },
+    {
+     "w": "we",
+     "start": 50.374,
+     "end": 50.452
+    },
+    {
+     "w": "are",
+     "start": 50.529,
+     "end": 50.607
+    },
+    {
+     "w": "building",
+     "start": 50.762,
+     "end": 50.917
+    },
+    {
+     "w": "the",
+     "start": 50.956,
+     "end": 50.995
+    },
+    {
+     "w": "thermometer",
+     "start": 51.072,
+     "end": 51.615
+    },
+    {
+     "w": "that",
+     "start": 51.693,
+     "end": 51.77
+    },
+    {
+     "w": "reads",
+     "start": 51.848,
+     "end": 52.08
+    },
+    {
+     "w": "a",
+     "start": 52.158,
+     "end": 52.236
+    },
+    {
+     "w": "fever",
+     "start": 52.274,
+     "end": 52.701
+    },
+    {
+     "w": "without",
+     "start": 52.934,
+     "end": 53.166
+    },
+    {
+     "w": "touching",
+     "start": 53.283,
+     "end": 53.554
+    },
+    {
+     "w": "you.",
+     "start": 53.632,
+     "end": 53.942
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 54.167,
+   "end": 59.699,
+   "text": "The door knows you are coming because your echo changes, and a second eye checks the doorway before closing.",
+   "words": [
+    {
+     "w": "The",
+     "start": 54.167,
+     "end": 54.301
+    },
+    {
+     "w": "door",
+     "start": 54.418,
+     "end": 54.534
+    },
+    {
+     "w": "knows",
+     "start": 54.689,
+     "end": 54.922
+    },
+    {
+     "w": "you",
+     "start": 54.961,
+     "end": 54.999
+    },
+    {
+     "w": "are",
+     "start": 55.077,
+     "end": 55.155
+    },
+    {
+     "w": "coming",
+     "start": 55.348,
+     "end": 55.542
+    },
+    {
+     "w": "because",
+     "start": 55.62,
+     "end": 55.853
+    },
+    {
+     "w": "your",
+     "start": 55.93,
+     "end": 56.008
+    },
+    {
+     "w": "echo",
+     "start": 56.085,
+     "end": 56.318
+    },
+    {
+     "w": "changes,",
+     "start": 56.396,
+     "end": 57.094
+    },
+    {
+     "w": "and",
+     "start": 57.132,
+     "end": 57.171
+    },
+    {
+     "w": "a",
+     "start": 57.249,
+     "end": 57.326
+    },
+    {
+     "w": "second",
+     "start": 57.404,
+     "end": 57.636
+    },
+    {
+     "w": "eye",
+     "start": 57.714,
+     "end": 57.947
+    },
+    {
+     "w": "checks",
+     "start": 58.024,
+     "end": 58.257
+    },
+    {
+     "w": "the",
+     "start": 58.296,
+     "end": 58.334
+    },
+    {
+     "w": "doorway",
+     "start": 58.451,
+     "end": 58.8
+    },
+    {
+     "w": "before",
+     "start": 58.955,
+     "end": 59.11
+    },
+    {
+     "w": "closing.",
+     "start": 59.188,
+     "end": 59.886
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 60.039,
+   "end": 66.065,
+   "text": "About two thousand years ago, an engineer in Alexandria wrote about doors opened by the heat of a fire.",
+   "words": [
+    {
+     "w": "About",
+     "start": 60.039,
+     "end": 60.338
+    },
+    {
+     "w": "two",
+     "start": 60.416,
+     "end": 60.493
+    },
+    {
+     "w": "thousand",
+     "start": 60.571,
+     "end": 60.881
+    },
+    {
+     "w": "years",
+     "start": 60.959,
+     "end": 61.114
+    },
+    {
+     "w": "ago,",
+     "start": 61.191,
+     "end": 61.734
+    },
+    {
+     "w": "an",
+     "start": 61.812,
+     "end": 61.889
+    },
+    {
+     "w": "engineer",
+     "start": 62.045,
+     "end": 62.355
+    },
+    {
+     "w": "in",
+     "start": 62.432,
+     "end": 62.51
+    },
+    {
+     "w": "Alexandria",
+     "start": 62.587,
+     "end": 63.363
+    },
+    {
+     "w": "wrote",
+     "start": 63.441,
+     "end": 63.596
+    },
+    {
+     "w": "about",
+     "start": 63.751,
+     "end": 63.906
+    },
+    {
+     "w": "doors",
+     "start": 64.139,
+     "end": 64.371
+    },
+    {
+     "w": "opened",
+     "start": 64.449,
+     "end": 64.759
+    },
+    {
+     "w": "by",
+     "start": 64.837,
+     "end": 64.914
+    },
+    {
+     "w": "the",
+     "start": 64.992,
+     "end": 65.069
+    },
+    {
+     "w": "heat",
+     "start": 65.186,
+     "end": 65.302
+    },
+    {
+     "w": "of",
+     "start": 65.341,
+     "end": 65.38
+    },
+    {
+     "w": "a",
+     "start": 65.457,
+     "end": 65.535
+    },
+    {
+     "w": "fire.",
+     "start": 65.612,
+     "end": 66.233
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 66.404,
+   "end": 69.66,
+   "text": "And congrats, you just built an automatic door yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.404,
+     "end": 66.559
+    },
+    {
+     "w": "congrats,",
+     "start": 66.637,
+     "end": 67.412
+    },
+    {
+     "w": "you",
+     "start": 67.49,
+     "end": 67.645
+    },
+    {
+     "w": "just",
+     "start": 67.723,
+     "end": 67.8
+    },
+    {
+     "w": "built",
+     "start": 67.878,
+     "end": 68.033
+    },
+    {
+     "w": "an",
+     "start": 68.11,
+     "end": 68.266
+    },
+    {
+     "w": "automatic",
+     "start": 68.498,
+     "end": 68.731
+    },
+    {
+     "w": "door",
+     "start": 68.808,
+     "end": 68.964
+    },
+    {
+     "w": "yourself.",
+     "start": 69.08,
+     "end": 69.817
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.999,
+   "end": 75.0,
+   "text": "Now you know why the door opens for a passing cat but ignores you standing still and waving.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 69.999,
+     "end": 70.232
+    },
+    {
+     "w": "you",
+     "start": 70.309,
+     "end": 70.387
+    },
+    {
+     "w": "know",
+     "start": 70.426,
+     "end": 70.464
+    },
+    {
+     "w": "why",
+     "start": 70.542,
+     "end": 70.697
+    },
+    {
+     "w": "the",
+     "start": 70.736,
+     "end": 70.775
+    },
+    {
+     "w": "door",
+     "start": 70.852,
+     "end": 71.085
+    },
+    {
+     "w": "opens",
+     "start": 71.162,
+     "end": 71.473
+    },
+    {
+     "w": "for",
+     "start": 71.511,
+     "end": 71.55
+    },
+    {
+     "w": "a",
+     "start": 71.628,
+     "end": 71.666
+    },
+    {
+     "w": "passing",
+     "start": 71.705,
+     "end": 72.093
+    },
+    {
+     "w": "cat",
+     "start": 72.171,
+     "end": 72.558
+    },
+    {
+     "w": "but",
+     "start": 72.713,
+     "end": 72.791
+    },
+    {
+     "w": "ignores",
+     "start": 72.907,
+     "end": 73.334
+    },
+    {
+     "w": "you",
+     "start": 73.411,
+     "end": 73.489
+    },
+    {
+     "w": "standing",
+     "start": 73.567,
+     "end": 73.877
+    },
+    {
+     "w": "still",
+     "start": 74.032,
+     "end": 74.265
+    },
+    {
+     "w": "and",
+     "start": 74.342,
+     "end": 74.42
+    },
+    {
+     "w": "waving.",
+     "start": 74.497,
+     "end": 75.118
+    }
+   ]
+  }
+ ]
+}
