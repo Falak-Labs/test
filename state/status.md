@@ -1,4 +1,4 @@
-# Post status 2026-12-14T07:14:33+00:00
+# Post status 2026-12-14T09:38:16+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -325,7 +325,7 @@
 | ep162-spamfilter | en.instagram | not created |  |  |
 | ep162-spamfilter | en.tiktok | sent |  | 2026-12-12T12:03:46.515Z https://www.tiktok.com/@congratsengineer/video/7718386315770842382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep163-webcam | ar.instagram | not created |  |  |
-| ep163-webcam | ar.tiktok | scheduled |  | 2026-12-14T09:30:00.000Z |
+| ep163-webcam | ar.tiktok | sent |  | 2026-12-14T09:31:06.547Z https://tiktok.com/@kef.tenbeni/video/7719089444153838878 |
 | ep163-webcam | en.instagram | not created |  |  |
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep164-autofocus | ar.instagram | not created |  |  |
@@ -344,7 +344,9 @@
 | ep167-sonar | ar.tiktok | scheduled |  | 2026-12-14T21:30:00.000Z |
 | ep167-sonar | en.instagram | not created |  |  |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
+| ep168-stiletto | ar.instagram | not created |  |  |
 | ep168-stiletto | ar.tiktok | scheduled |  | 2026-12-15T00:30:00.000Z |
+| ep168-stiletto | en.instagram | not created |  |  |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
 | ep169-rangehood | ar.tiktok | scheduled |  | 2026-12-15T03:30:00.000Z |
 | ep169-rangehood | en.tiktok | sent |  | 2026-12-13T02:02:00.949Z https://tiktok.com/@congratsengineer/video/7718602720868846861 |
@@ -354,6 +356,7 @@
 | ep17-vending | en.instagram | sent |  | 2026-11-10T17:41:03.314Z https://www.instagram.com/reel/DfkdtXIOXq5/ |
 | ep17-vending | en.tiktok | sent |  | 2026-11-12T02:18:42.138Z https://www.tiktok.com/@congratsengineer/video/7707103247839841549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
+| ep170-ups | ar.tiktok | scheduled |  | 2026-12-15T06:30:00.000Z |
 | ep170-ups | en.tiktok | sent |  | 2026-12-13T04:02:25.766Z https://tiktok.com/@congratsengineer/video/7718633592657628429 |
 | ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
 | ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
@@ -374,7 +377,7 @@
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://tiktok.com/@congratsengineer/video/7718973841095068958 |
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://tiktok.com/@congratsengineer/video/7719004654020988191 |
 | ep183-railgauge | en.tiktok | sent |  | 2026-12-14T06:01:28.630Z https://tiktok.com/@congratsengineer/video/7719035507790925069 |
-| ep184-photofinish | en.tiktok | scheduled |  | 2026-12-14T08:00:00.000Z |
+| ep184-photofinish | en.tiktok | sent |  | 2026-12-14T08:02:59.488Z https://tiktok.com/@congratsengineer/video/7719066809944542478 |
 | ep185-spacesignal | en.tiktok | scheduled |  | 2026-12-14T10:00:00.000Z |
 | ep186-enginevalve | en.tiktok | scheduled |  | 2026-12-14T12:00:00.000Z |
 | ep187-shopgate | en.tiktok | scheduled |  | 2026-12-14T14:00:00.000Z |
@@ -393,6 +396,7 @@
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
 | ep193-battgauge | en.tiktok | scheduled |  | 2026-12-15T02:00:00.000Z |
 | ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
+| ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |

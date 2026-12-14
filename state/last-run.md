@@ -1,4 +1,4 @@
-# Last posting run 2026-12-14T07:14:15+00:00
+# Last posting run 2026-12-14T09:37:53+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -305,14 +305,13 @@
 - ep168-stiletto ar.youtube: on hold in posts/ep168-stiletto.yml
 - ep169-rangehood en.youtube: on hold in posts/ep169-rangehood.yml
 - ep169-rangehood ar.youtube: on hold in posts/ep169-rangehood.yml
-- ep169-rangehood ar.tiktok: scheduled (Tue 15 Dec 03:30 UTC) id 6b1f974a409ff95798ba0fb1
 - sm18 en.youtube: on hold in posts/sm18.yml
 - sm18 en.tiktok: on hold in posts/sm18.yml
 - sm18 ar.youtube: on hold in posts/sm18.yml
 - sm18 ar.tiktok: on hold in posts/sm18.yml
 - ep170-ups en.youtube: on hold in posts/ep170-ups.yml
 - ep170-ups ar.youtube: on hold in posts/ep170-ups.yml
-- ep170-ups ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep170-ups ar.tiktok: scheduled (Tue 15 Dec 06:30 UTC) id 6b1fb8f560ef84edf21f6c7d
 - ep171-tuningfork en.youtube: on hold in posts/ep171-tuningfork.yml
 - ep171-tuningfork ar.youtube: on hold in posts/ep171-tuningfork.yml
 - ep171-tuningfork ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -390,11 +389,10 @@
 - ep192-popbag ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep190-pivot-q ar.youtube: on hold in posts/ep190-pivot-q.yml
 - ep190-pivot-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep193-battgauge en.tiktok: scheduled (Tue 15 Dec 02:00 UTC) id 6b1f974b4e5641fbcc0e03c8
 - ep193-battgauge ar.youtube: on hold in posts/ep193-battgauge.yml
 - ep193-battgauge ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep194-shelflabel en.youtube: on hold in posts/ep194-shelflabel.yml
-- ep194-shelflabel en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep194-shelflabel en.tiktok: scheduled (Tue 15 Dec 04:00 UTC) id 6b1fb8f9be3397d923a5fb4f
 - ep194-shelflabel ar.youtube: on hold in posts/ep194-shelflabel.yml
 - ep194-shelflabel ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep195-mirage en.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -414,5 +412,5 @@
 - ep198-irthermo ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep197-autodoor-q ar.youtube: on hold in posts/ep197-autodoor-q.yml
 - ep197-autodoor-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=898, "24h"; r=456; t=13751, "30d"; r=2391; t=2243921; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=460; t=13753, "30d"; r=2419; t=2251422; ratelimit-policy="15m"; q=1
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=896, "24h"; r=445; t=5132, "30d"; r=2380; t=2235302; ratelimit-policy="15m"; q=15
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=450; t=5134, "30d"; r=2409; t=2242803; ratelimit-policy="15m"; q=15
