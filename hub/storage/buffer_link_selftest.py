@@ -91,8 +91,11 @@ TYPES = {t["name"]: t for t in (
 )}
 
 
-def asset(host, dims=True, cover="buffer-media-uploads.s3.amazonaws.com", status="ready"):
-    return {"__typename": "VideoAsset", "mimeType": "video/mp4", "status": status, "source": f"https://{host}/a/b.mp4?sig=PRIVATE",
+STORE_LINK = "https://github.com/o/r/releases/download/hub-media-build-it-2026-12/main__media__ep1-test-en.mp4?v=7&sig=PRIVATE"
+
+
+def asset(host, dims=True, cover="buffer-media-uploads.s3.amazonaws.com", status="ready", source=None):
+    return {"__typename": "VideoAsset", "mimeType": "video/mp4", "status": status, "source": source or f"https://{host}/a/b.mp4?sig=PRIVATE",
             "thumbnail": f"https://{cover}/t.jpg" if cover else None,
             "video": {"width": 1080, "height": 1920, "durationMs": 66000} if dims else {"width": None, "height": None, "durationMs": None}}
 
@@ -162,6 +165,13 @@ class Fake(BaseHTTPRequestHandler):
                            "text": "SECRET CAPTION", "assets": [a]},
                           {"id": "p2", "status": "scheduled", "dueAt": "2026-12-14T01:00:00.000Z", "channelService": "tiktok",
                            "text": "SECRET CAPTION", "assets": []}]
+                for i, read in enumerate(MODE.get("stored", ())):       # waiting posts that came by a media store link
+                    nodes.append({"id": f"s{i}", "status": "scheduled", "dueAt": f"2026-12-15T1{i}:00:00.000Z",
+                                  "channelService": "tiktok", "text": "SECRET CAPTION",
+                                  "assets": [asset("github.com", dims=read, cover=None, source=STORE_LINK)]})
+                for i in range(MODE.get("more", 0)):                    # a long queue
+                    nodes.append({"id": f"m{i}", "status": "scheduled", "dueAt": "2026-12-16T00:00:00.000Z", "channelService": "tiktok",
+                                  "text": "SECRET CAPTION", "assets": [a]})
             for d in DRAFTS.values():
                 if d["status"] in statuses:
                     d["looks"] += 1
@@ -321,6 +331,24 @@ def main():
          {"posts": "LINK", "looked": "YES"}, 0)
     case("posts: a cover on the link's own host is no sign", {"cover": "falaklabs.com"}, "posts", {"posts": "LINK", "looked": "NO"}, 0)
     case("posts: kept at Buffer", {"posts": "buffer-media-uploads.s3.amazonaws.com", "dims": True}, "posts", {"posts": "BUFFER", "looked": "YES"}, 0)
+    check("no store link among them: no word of the store and no third answer", "media store link" not in t)
+    case("posts: one came by a media store link and Buffer has read it", {"dims": True, "stored": [True]}, "posts",
+         {"posts": "LINK", "looked": "YES", "store": "YES"}, 0,
+         also=("tiktok due 2026-12-15T10:00:00.000Z: VideoAsset video/mp4 ready, file on github.com, size 1080x1920, length 66000 ms, "
+               "cover picture on None, a media store link (main__media__ep1-test-en.mp4)", "3 wait at Buffer, with 2 media files",
+               "1 waiting video(s) came by a media store link, and Buffer has read each of them"), never=("v=7",))
+    case("posts: two came by a media store link and Buffer has not read one", {"dims": True, "stored": [True, False]}, "posts",
+         {"posts": "LINK", "looked": "UNCLEAR", "store": "NO"}, 1, also=("for 1 of them",))
+    t = case("posts: a long queue is shown up to 40 videos", {"dims": True, "more": 44, "stored": [True]}, "posts",
+             {"posts": "LINK", "looked": "YES", "store": "YES"}, 0,
+             also=("47 wait at Buffer, with 46 media files", "(6 more media files are not shown)"))
+    check("40 lines of videos, the store link among them", t.count(": VideoAsset ") == 40 and t.count("a media store link (") == 1)
+    check("only the store's own file name counts as a store link",
+          mod.store_file(STORE_LINK) == "main__media__ep1-test-en.mp4"
+          and mod.store_file("https://github.com/o/r/releases/download/v1.0/app.mp4") is None
+          and mod.store_file("https://github.com/o/r/releases/download/hub-media-build-it-2026-12/a/b.mp4") is None
+          and mod.store_file("https://falaklabs.com/media/ep1.mp4") is None and mod.store_file(None) is None
+          and mod.store_file("http://[bad") is None)
     case("posts: none waiting", {"posts": "none"}, "posts", {"posts": "UNCLEAR"}, 1)
     case("posts: cannot be read", {"posts": "error"}, "posts", {"posts": "UNCLEAR"}, 1)
     # --- the draft
