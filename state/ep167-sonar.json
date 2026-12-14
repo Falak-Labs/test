@@ -22,13 +22,21 @@
   },
   "en.instagram": {
    "via": "ig-direct",
-   "lastError": "1/None An unknown error has occurred.",
-   "triedAt": "2026-12-14T04:47:41+00:00"
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18104526080540081",
+   "link": "https://www.instagram.com/reel/Dg64LjCBWao/",
+   "sentAt": "2026-12-14T07:07:04+00:00",
+   "dueAt": "2026-12-09T16:30:00+00:00"
   },
   "ar.instagram": {
    "via": "ig-direct",
-   "lastError": "2/None An unexpected error has occurred. Please retry your request later.",
-   "triedAt": "2026-12-14T04:47:41+00:00"
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18133360480843257",
+   "link": "https://www.instagram.com/reel/Dg64Sv0S5HW/",
+   "sentAt": "2026-12-14T07:08:11+00:00",
+   "dueAt": "2026-12-09T11:00:00+00:00"
   }
  }
 }
