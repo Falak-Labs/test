@@ -1,0 +1,13 @@
+handdryer: 75.91s, 2277 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/handdryer/cover.png: ['JET HAND', 'DRYER'] (frame 0 of the video)
+video done in 269s
+audio done
+final out/handdryer/handdryer_final.mp4
+QA  duration 75.90s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2277
+QA sheet out/handdryer/qa_sheet.png
