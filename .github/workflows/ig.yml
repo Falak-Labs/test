@@ -73,7 +73,11 @@ jobs:
           echo "reels waiting: $n"
           [ "$n" -gt 0 ] || exit 0
           sleep "$(( $(python3 -c "import yaml;print(int(yaml.safe_load(open('config.yml'))['ig'].get('gap_minutes',120)))") * 60 + 120 ))"
-          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ig.yml/dispatches" -f ref=main -f "inputs[cmd]=post"
           # Also refill Buffer's TikTok queue (post.yml's own 4-hour schedule fires rarely). Safe to run twice:
           # post.py never re-creates a target that already has a Buffer id.
+          # post.yml goes FIRST: both share the "posting" group, and when it is busy GitHub keeps only the newest
+          # waiting run. Started second, post.yml cancelled the waiting Instagram run (Dec 14, 21:08Z). Started
+          # first, a busy group drops only this TikTok refill, which the next cycle does anyway.
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/post.yml/dispatches" -f ref=main || true
+          sleep 5
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ig.yml/dispatches" -f ref=main -f "inputs[cmd]=post"
