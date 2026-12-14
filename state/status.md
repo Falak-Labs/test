@@ -1,4 +1,4 @@
-# Post status 2026-12-14T02:39:59+00:00
+# Post status 2026-12-14T03:59:06+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -317,7 +317,7 @@
 | ep160-rustspray | en.instagram | not created |  |  |
 | ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://www.tiktok.com/@congratsengineer/video/7718324341192035615?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep161-cottoncandy | ar.instagram | not created |  |  |
-| ep161-cottoncandy | ar.tiktok | scheduled |  | 2026-12-14T03:30:00.000Z |
+| ep161-cottoncandy | ar.tiktok | sent |  | 2026-12-14T03:32:16.164Z https://tiktok.com/@kef.tenbeni/video/7718996911042170126 |
 | ep161-cottoncandy | en.instagram | not created |  |  |
 | ep161-cottoncandy | en.tiktok | sent |  | 2026-12-12T10:01:59.561Z https://www.tiktok.com/@congratsengineer/video/7718355039147920670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep162-spamfilter | ar.instagram | not created |  |  |
@@ -342,6 +342,7 @@
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
 | ep167-sonar | ar.tiktok | scheduled |  | 2026-12-14T21:30:00.000Z |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
+| ep168-stiletto | ar.tiktok | scheduled |  | 2026-12-15T00:30:00.000Z |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
 | ep169-rangehood | en.tiktok | sent |  | 2026-12-13T02:02:00.949Z https://tiktok.com/@congratsengineer/video/7718602720868846861 |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
