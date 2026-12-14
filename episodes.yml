@@ -201,3 +201,6 @@ episodes:
   - {slug: ep196-barcode, kit: barcode, look: 2}
   - {slug: ep197-autodoor, kit: autodoor, look: 2}
   - {slug: ep198-irthermo, kit: irthermo, look: 2}
+  - {slug: ep199-abs, kit: abs, look: 2}
+  - {slug: ep200-keytag, kit: keytag, look: 2}
+  - {slug: ep201-handdryer, kit: handdryer, look: 2}
