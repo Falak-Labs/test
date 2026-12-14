@@ -7,3 +7,6 @@
 # A post that no rule names keeps the link it always had. So does a named post whenever the store does not hold
 # exactly the file of the checkout, or the store's link does not answer: a rule can only add a second way.
 # A change here starts no poster. The next posting run reads the file.
+#
+# The first post that goes out by a store link (Dec 14 2026): one English TikTok post of Build-It.
+build-it ep201-handdryer en.tiktok

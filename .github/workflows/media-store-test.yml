@@ -14,6 +14,7 @@ on:
       - "hub/storage/media_store_selftest.py"
       - "hub/storage/store_links.py"
       - "hub/storage/store_links_selftest.py"
+      - "hub/storage/store-links.txt"
       - "scripts/post.py"
       - "scripts/buffer.py"
       - ".github/workflows/media-store-test.yml"
@@ -40,6 +41,8 @@ jobs:
       - run: pip install --quiet requests pyyaml
       - name: Which link a poster hands over (made-up GitHub and Buffer on the runner, no network)
         run: python3 hub/storage/store_links_selftest.py
+      - name: The list of posts that hand over a store link reads cleanly (a line that is no rule fails here)
+        run: python3 hub/storage/store_links.py rules
       - name: Store, fetch, compare, clean up
         env:
           GH_TOKEN: ${{ github.token }}
