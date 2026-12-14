@@ -19,14 +19,17 @@ Two more parts need no such right, because they use what the posters use every d
 
   posts   only reads: where is the video of the posts that wait at Buffer now (they were handed over with a link
           inside the post), and has Buffer already looked inside the file (its size, its length, a cover picture)?
+          A waiting video that came by a media store link is marked with the store's file name, and gets an
+          answer of its own ("store": has Buffer read each of them?).
   draft   hands Buffer a DRAFT with the link inside the post, reads what Buffer makes of the file, and removes
           the draft again. A draft is never sent. It is dated four weeks ahead as well, so that even a draft
           that Buffer took as a normal post could not go out before the test has removed it.
 
     BUFFER_KEY=... python hub/storage/buffer_link_test.py --url URL [--ask link,bytes,posts,draft] [--service tiktok]
 
-Prints facts only: never the key, no captions, and of an address only its host. It ends with one "ANSWER" line
-per question and exits 1 when a question got no clear answer or a draft could not be removed.
+Prints facts only: never the key, no captions, and of an address only its host (of a media store link also the
+store's own file name, which is the public path of the video). It ends with one "ANSWER" line per question and
+exits 1 when a question got no clear answer or a draft could not be removed.
 """
 import argparse
 import base64
@@ -48,6 +51,7 @@ from buffer import Buffer, BufferError, unwrap  # noqa: E402
 UPLOADS = "https://uploads.buffer.com"
 VIDEO_NAME = re.compile(r"\.(mp4|mov|m4v|avi|webm)$", re.I)
 SAFE_ID = re.compile(r"[0-9A-Za-z_-]{6,80}")
+STORE_FILE = re.compile(r"/releases/download/hub-media-[a-z0-9-]+/([0-9A-Za-z._-]{1,200})$")    # hub/storage/media_store.py
 WAITS = (5, 10, 20, 40, 60)             # seconds between looks at a file Buffer is still working on
 DRAFT_TEXT = "Hub link test. Not for posting."
 KEY = ""
@@ -63,6 +67,15 @@ def host_of(url):
         return urllib.parse.urlsplit(str(url)).hostname or "?"
     except ValueError:
         return "?"
+
+
+def store_file(url):
+    """The store's file name when the address is a media store link (hub/storage/media_store.py), else None."""
+    try:
+        m = STORE_FILE.search(urllib.parse.urlsplit(str(url or "")).path)
+    except ValueError:
+        return None
+    return m.group(1) if m else None
 
 
 def at_buffer(host):
@@ -241,20 +254,27 @@ def media_facts(a):
     return words, host, looked
 
 
-def read_posts(buf, org, most=8):
-    """Where the media of the waiting posts is, and whether Buffer has looked inside it: two answers."""
+def read_posts(buf, org, most=40):
+    """Where the media of the waiting posts is, and whether Buffer has looked inside it: two answers. A third,
+    "store", when a waiting video came by a media store link: has Buffer read each of those?"""
     try:
         posts = buf.posts(org, ["scheduled"], extra=("assets",))
     except (BufferError, requests.RequestException, KeyError, TypeError, StopIteration) as e:
         return {"posts": ("unclear", f"the waiting posts could not be read ({str(e)[:200]})")}
     media = [(p, a) for p in posts for a in p.get("assets") or []]
     say(f"posts: {len(posts)} wait at Buffer, with {len(media)} media files")
-    hosts, looked = set(), []
+    hosts, looked, stored = set(), [], []
     for p, a in media[:most]:
         words, host, seen = media_facts(a)
         hosts.add(host)
         looked.append(seen)
+        name = store_file(a.get("source"))
+        if name:
+            stored.append(seen)
+            words += f", a media store link ({name})"
         say(f"  {p.get('channelService')} due {p.get('dueAt')}: {words}")
+    if len(media) > most:
+        say(f"  ({len(media) - most} more media files are not shown)")
     if not hosts:
         return {"posts": ("unclear", "no waiting post with media to look at right now")}
     given = sorted(h for h in hosts if not at_buffer(h))
@@ -268,7 +288,13 @@ def read_posts(buf, org, most=8):
         inside = "no", "Buffer shows no size, length or cover picture of its own for a waiting video: no sign that it read the file"
     else:
         inside = "unclear", "Buffer has looked inside some waiting videos and not others"
-    return {"posts": where, "looked": inside}
+    answers = {"posts": where, "looked": inside}
+    if stored:
+        n, unread = len(stored), stored.count(False)
+        answers["store"] = (("yes", f"{n} waiting video(s) came by a media store link, and Buffer has read each of them") if not unread else
+                            ("no", f"{n} waiting video(s) came by a media store link, and Buffer shows no size, length or cover "
+                                   f"picture of its own for {unread} of them"))
+    return answers
 
 
 def listed(buf, org, post_id):
