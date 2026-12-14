@@ -1,0 +1,12 @@
+# Yallah Say, episode 70 (ma): five phrases, quiz, hard word (Purple) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Purple: P ماشي B! كيفاش؟ بقا حتى للآخر!
+T | p01t | كيعجبني!
+T | p02t | هو زوين.
+T | p03t | شوف صباطي!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Purple.
+T | w6 | Good job! Purple!
+T | v2 | صاكي موڤ.
+T | Tsl | Pur... pel.

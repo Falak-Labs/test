@@ -1,0 +1,12 @@
+# Yallah Say, episode 70: the pupils' English lines that both dialects share (hard word: Purple).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I like it!
+L | p02k | It is pretty.
+A | p03k | Look at my shoes!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Purple!
+L | v1 | My bag is purple.
+L | Lw | Purple!
+A | Asl | Pur... pel.
+L | Lsl | Pur... pel.
