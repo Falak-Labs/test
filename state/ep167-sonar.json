@@ -19,6 +19,16 @@
    "dueAt": "2026-12-14T21:30:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-14T01:23:20+00:00"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "lastError": "1/None An unknown error has occurred.",
+   "triedAt": "2026-12-14T04:47:41+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "lastError": "2/None An unexpected error has occurred. Please retry your request later.",
+   "triedAt": "2026-12-14T04:47:41+00:00"
   }
  }
 }
