@@ -159,3 +159,7 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 ## Day 23 (Dec 13) — first test day (tests 4-6), lessons 67–69 (Kitchen / Water / "Can I have a coffee, please?" situation lesson)
 - Test 4: one Short a day per channel. ma 67 53dEX5wH5aY (5:00 PT); pa 67 KawKHP-ecwQ (3:30 PT). Both scheduled at the right time on the first pass (time picked from Studio's list, retried).
 - Lessons 68 and 69 go to Instagram and TikTok only. No long video (weekly from now on).
+
+## Day 24 (Dec 14) — lessons 70–72 (Purple / Seven / "Sorry, I didn't understand." situation lesson)
+- Test 4: ma 70 cBBJbEbcKbk (5:00 PT); pa 70 hCv_UcMBXrk (3:30 PT). Both scheduled right on the first pass.
+- Lessons 71 and 72 go to Instagram and TikTok only. ma TikTok slots now 22:15 / 23:00 / 21:30 UTC (18:30 was refused as spam on Dec 13).
