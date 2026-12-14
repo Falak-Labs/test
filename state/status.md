@@ -1,4 +1,4 @@
-# Post status 2026-12-14T11:54:25+00:00
+# Post status 2026-12-14T14:15:50+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -329,7 +329,7 @@
 | ep163-webcam | en.instagram | not created |  |  |
 | ep163-webcam | en.tiktok | sent |  | 2026-12-12T14:04:02.947Z https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep164-autofocus | ar.instagram | not created |  |  |
-| ep164-autofocus | ar.tiktok | scheduled |  | 2026-12-14T12:30:00.000Z |
+| ep164-autofocus | ar.tiktok | sent |  | 2026-12-14T12:32:36.071Z https://tiktok.com/@kef.tenbeni/video/7719136204905581854 |
 | ep164-autofocus | en.instagram | not created |  |  |
 | ep164-autofocus | en.tiktok | sent |  | 2026-12-12T16:05:03.570Z https://tiktok.com/@congratsengineer/video/7718448566162705678 |
 | ep165-faradaycage | ar.instagram | not created |  |  |
@@ -358,8 +358,11 @@
 | ep17-vending | en.instagram | sent |  | 2026-11-10T17:41:03.314Z https://www.instagram.com/reel/DfkdtXIOXq5/ |
 | ep17-vending | en.tiktok | sent |  | 2026-11-12T02:18:42.138Z https://www.tiktok.com/@congratsengineer/video/7707103247839841549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
+| ep170-ups | ar.instagram | not created |  |  |
 | ep170-ups | ar.tiktok | scheduled |  | 2026-12-15T06:30:00.000Z |
+| ep170-ups | en.instagram | not created |  |  |
 | ep170-ups | en.tiktok | sent |  | 2026-12-13T04:02:25.766Z https://tiktok.com/@congratsengineer/video/7718633592657628429 |
+| ep171-tuningfork | ar.tiktok | scheduled |  | 2026-12-15T09:30:00.000Z |
 | ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
 | ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
 | ep173-carbattery | en.tiktok | sent |  | 2026-12-13T10:01:58.974Z https://tiktok.com/@congratsengineer/video/7718726425137761550 |
@@ -381,8 +384,8 @@
 | ep183-railgauge | en.tiktok | sent |  | 2026-12-14T06:01:28.630Z https://tiktok.com/@congratsengineer/video/7719035507790925069 |
 | ep184-photofinish | en.tiktok | sent |  | 2026-12-14T08:02:59.488Z https://tiktok.com/@congratsengineer/video/7719066809944542478 |
 | ep185-spacesignal | en.tiktok | sent |  | 2026-12-14T10:02:41.384Z https://tiktok.com/@congratsengineer/video/7719097443178024205 |
-| ep186-enginevalve | en.tiktok | scheduled |  | 2026-12-14T12:00:00.000Z |
-| ep187-shopgate | en.tiktok | scheduled |  | 2026-12-14T14:00:00.000Z |
+| ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://tiktok.com/@congratsengineer/video/7719128840554974478 |
+| ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://tiktok.com/@congratsengineer/video/7719159964543012109 |
 | ep188-smartcruise | en.tiktok | scheduled |  | 2026-12-14T16:00:00.000Z |
 | ep189-dollyzoom | en.tiktok | scheduled |  | 2026-12-14T18:00:00.000Z |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
@@ -401,7 +404,9 @@
 | ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
 | ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
+| ep196-barcode | en.tiktok | scheduled |  | 2026-12-15T08:00:00.000Z |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
+| ep197-autodoor | en.tiktok | scheduled |  | 2026-12-15T10:00:00.000Z |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
 | ep20-racecar | ar.tiktok | sent |  | 2026-11-12T02:17:38.813Z https://www.tiktok.com/@kef.tenbeni/video/7707103272519126285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
