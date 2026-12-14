@@ -27,6 +27,7 @@ jobs:
         env:
           BUFFER_KEY_EN: ${{ secrets.BUFFER_KEY_EN }}
           BUFFER_KEY_AR: ${{ secrets.BUFFER_KEY_AR }}
+          GH_TOKEN: ${{ github.token }}    # only to list the hub's media store (hub/storage/store_links.py; it reads, never writes)
         run: python scripts/post.py
       - name: Check statuses
         # Not on push runs: a full status look costs about 11 Buffer API requests per account and the 30-day
