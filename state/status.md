@@ -1,4 +1,4 @@
-# Post status 2026-12-14T09:38:16+00:00
+# Post status 2026-12-14T11:54:25+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -348,7 +348,9 @@
 | ep168-stiletto | ar.tiktok | scheduled |  | 2026-12-15T00:30:00.000Z |
 | ep168-stiletto | en.instagram | not created |  |  |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
+| ep169-rangehood | ar.instagram | not created |  |  |
 | ep169-rangehood | ar.tiktok | scheduled |  | 2026-12-15T03:30:00.000Z |
+| ep169-rangehood | en.instagram | not created |  |  |
 | ep169-rangehood | en.tiktok | sent |  | 2026-12-13T02:02:00.949Z https://tiktok.com/@congratsengineer/video/7718602720868846861 |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
 | ep17-vending | ar.tiktok | sent |  | 2026-11-12T04:32:07.009Z https://www.tiktok.com/@kef.tenbeni/video/7707137547444555022?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -378,7 +380,7 @@
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://tiktok.com/@congratsengineer/video/7719004654020988191 |
 | ep183-railgauge | en.tiktok | sent |  | 2026-12-14T06:01:28.630Z https://tiktok.com/@congratsengineer/video/7719035507790925069 |
 | ep184-photofinish | en.tiktok | sent |  | 2026-12-14T08:02:59.488Z https://tiktok.com/@congratsengineer/video/7719066809944542478 |
-| ep185-spacesignal | en.tiktok | scheduled |  | 2026-12-14T10:00:00.000Z |
+| ep185-spacesignal | en.tiktok | sent |  | 2026-12-14T10:02:41.384Z https://tiktok.com/@congratsengineer/video/7719097443178024205 |
 | ep186-enginevalve | en.tiktok | scheduled |  | 2026-12-14T12:00:00.000Z |
 | ep187-shopgate | en.tiktok | scheduled |  | 2026-12-14T14:00:00.000Z |
 | ep188-smartcruise | en.tiktok | scheduled |  | 2026-12-14T16:00:00.000Z |
@@ -397,6 +399,7 @@
 | ep193-battgauge | en.tiktok | scheduled |  | 2026-12-15T02:00:00.000Z |
 | ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
 | ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
+| ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |
