@@ -1,4 +1,4 @@
-# Last posting run 2026-12-14T21:10:33+00:00
+# Last posting run 2026-12-14T21:17:42+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -403,5 +403,5 @@
 - ep198-irthermo ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep197-autodoor-q ar.youtube: on hold in posts/ep197-autodoor-q.yml
 - ep197-autodoor-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=544; t=53012, "30d"; r=2316; t=2193746; ratelimit-policy="15m"; q=1
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=550; t=53012, "30d"; r=2352; t=2201245; ratelimit-policy="15m"; q=1
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=138; t=471, "24h"; r=534; t=52583, "30d"; r=2306; t=2193317; ratelimit-policy="15m"; q=1
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=139; t=471, "24h"; r=541; t=52583, "30d"; r=2343; t=2200816; ratelimit-policy="15m"; q=1
