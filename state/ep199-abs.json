@@ -1,0 +1,22 @@
+{
+ "targets": {
+  "en.youtube": {
+   "id": "6b206ad848a3319c55ffc673",
+   "channel": "6af2b54962b70b94b0ddd768",
+   "service": "youtube",
+   "status": "scheduled",
+   "dueAt": "2026-12-16T18:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-14T22:16:53+00:00"
+  },
+  "en.tiktok": {
+   "id": "6b206ad88f61f5c2da37fd93",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-15T14:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-14T22:16:53+00:00"
+  }
+ }
+}
