@@ -342,7 +342,11 @@
   {"key": "ep190-pivot-ar", "id": "Yiep3PoY3Zg", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
   {"key": "ep191-mixertruck-ar", "id": "CJCAz9Tb-IE", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
   {"key": "ep192-popbag-ar", "id": "MNkTZRr3_n8", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
-  {"key": "ep190-pivot-q-ar", "id": "zCNcqhWJw_8", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"}
+  {"key": "ep190-pivot-q-ar", "id": "zCNcqhWJw_8", "channel": "Kef Tenbeni", "at": "2026-12-13T01:15Z"},
+  {"key": "ep193-battgauge-ar", "id": "3PhhtSpn8t8", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
+  {"key": "ep194-shelflabel-ar", "id": "jFGYDAucYfw", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
+  {"key": "ep195-mirage-ar", "id": "el1JONlPAzw", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
+  {"key": "ep195-mirage-q-ar", "id": "UgCUWMHyK_I", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
