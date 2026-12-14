@@ -1,4 +1,4 @@
-# Post status 2026-12-14T03:59:06+00:00
+# Post status 2026-12-14T04:55:22+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -340,7 +340,9 @@
 | ep166-greenwave | ar.tiktok | scheduled |  | 2026-12-14T18:30:00.000Z |
 | ep166-greenwave | en.instagram | not created |  |  |
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
+| ep167-sonar | ar.instagram | not created |  |  |
 | ep167-sonar | ar.tiktok | scheduled |  | 2026-12-14T21:30:00.000Z |
+| ep167-sonar | en.instagram | not created |  |  |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
 | ep168-stiletto | ar.tiktok | scheduled |  | 2026-12-15T00:30:00.000Z |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
@@ -369,7 +371,7 @@
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://tiktok.com/@congratsengineer/video/7718943037551824141 |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://tiktok.com/@congratsengineer/video/7718973841095068958 |
-| ep182-steadycamera | en.tiktok | scheduled |  | 2026-12-14T04:00:00.000Z |
+| ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://tiktok.com/@congratsengineer/video/7719004654020988191 |
 | ep183-railgauge | en.tiktok | scheduled |  | 2026-12-14T06:00:00.000Z |
 | ep184-photofinish | en.tiktok | scheduled |  | 2026-12-14T08:00:00.000Z |
 | ep185-spacesignal | en.tiktok | scheduled |  | 2026-12-14T10:00:00.000Z |
@@ -386,6 +388,7 @@
 | ep190-pivot | en.tiktok | scheduled |  | 2026-12-14T20:00:00.000Z |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
 | ep191-mixertruck | en.tiktok | scheduled |  | 2026-12-14T22:00:00.000Z |
+| ep192-popbag | en.tiktok | scheduled |  | 2026-12-15T00:00:00.000Z |
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
 | ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
