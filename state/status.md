@@ -1,4 +1,4 @@
-# Post status 2026-12-14T16:47:52+00:00
+# Post status 2026-12-14T19:05:27+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -337,7 +337,7 @@
 | ep165-faradaycage | en.instagram | not created |  |  |
 | ep165-faradaycage | en.tiktok | sent |  | 2026-12-12T18:04:15.379Z https://tiktok.com/@congratsengineer/video/7718479268820307213 |
 | ep166-greenwave | ar.instagram | not created |  |  |
-| ep166-greenwave | ar.tiktok | scheduled |  | 2026-12-14T18:30:00.000Z |
+| ep166-greenwave | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-14T18:30:00.000Z |
 | ep166-greenwave | en.instagram | not created |  |  |
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
 | ep167-sonar | ar.instagram | not created |  |  |
@@ -366,8 +366,11 @@
 | ep171-tuningfork | ar.tiktok | scheduled |  | 2026-12-15T09:30:00.000Z |
 | ep171-tuningfork | en.instagram | not created |  |  |
 | ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
+| ep172-swampcooler | ar.instagram | not created |  |  |
 | ep172-swampcooler | ar.tiktok | scheduled |  | 2026-12-15T12:30:00.000Z |
+| ep172-swampcooler | en.instagram | not created |  |  |
 | ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
+| ep173-carbattery | ar.tiktok | scheduled |  | 2026-12-15T15:30:00.000Z |
 | ep173-carbattery | en.tiktok | sent |  | 2026-12-13T10:01:58.974Z https://tiktok.com/@congratsengineer/video/7718726425137761550 |
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
@@ -390,7 +393,7 @@
 | ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://tiktok.com/@congratsengineer/video/7719128840554974478 |
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://tiktok.com/@congratsengineer/video/7719159964543012109 |
 | ep188-smartcruise | en.tiktok | sent |  | 2026-12-14T16:05:22.550Z https://tiktok.com/@congratsengineer/video/7719190944947522829 |
-| ep189-dollyzoom | en.tiktok | scheduled |  | 2026-12-14T18:00:00.000Z |
+| ep189-dollyzoom | en.tiktok | sent |  | 2026-12-14T18:06:16.997Z https://tiktok.com/@congratsengineer/video/7719222066704108813 |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
 | ep19-dam | ar.tiktok | sent |  | 2026-11-12T06:01:18.759Z https://www.tiktok.com/@kef.tenbeni/video/7707160795318127885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.youtube | sent |  | 2026-11-11T18:10:08.829Z https://www.youtube.com/shorts/8OyBWYQxH-Q |
@@ -403,7 +406,7 @@
 | ep192-popbag | en.tiktok | scheduled |  | 2026-12-15T00:00:00.000Z |
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
 | ep193-battgauge | en.tiktok | scheduled |  | 2026-12-15T02:00:00.000Z |
-| ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
+| ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
 | ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
