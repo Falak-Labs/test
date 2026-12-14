@@ -1,0 +1,41 @@
+episode: 200
+date: 2026-12-16
+video:
+  en: media/ep200-keytag-en.mp4
+  ar: media/ep200-keytag-ar.mp4
+# Posts Wed Dec 16 PT, day 4 (the last) of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT;
+# HUB NOTE D): one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below;
+# Arabic YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
+hold: [ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-16T16:30:00Z"    # 08:30 PT Wed Dec 16, after 199 (199's line 10 promises this one)
+    youtube: "2026-12-17T00:30:00Z"    # 16:30 PT Wed Dec 16: English two-a-day Buffer test (day 4, the last), Short 2 of the day
+    tiktok: "2026-12-15T16:00:00Z"    # 2 h after 199's English TikTok
+  title: "How Does a Tiny Tag Find Your Lost Keys? 🔑"
+  text: |
+    Your keys are lost under the sofa and your phone points an arrow right at them. 🔑
+    So how does a tag smaller than a cookie know where it is? So it does not know. It just keeps calling out by Bluetooth, and your phone listens for it. But Bluetooth only reaches about ninety meters. What if you left the keys at a café? So any phone that walks past hears the tag and passes on where it was, locked so only you can read it. But a dot on a map only says the keys are somewhere in this room. So up close, some tags also use a second radio. It times how long a blink takes to come back. But knowing the distance does not tell you which way to turn. So the phone listens with more than one antenna, and the tiny difference between them gives the direction. The tag finds your keys because it never stops calling, and every phone nearby can help. And a coin battery keeps it calling for about a year.
+    Tag the friend who loses their keys every day 👇
+  next: "the hand dryer that blasts your hands dry in seconds 💨"
+  seo: "How Does a Tiny Tag Find Your Lost Keys? Your keys are lost under the sofa and your phone points an arrow right at them. So how does a tag smaller than a cookie know where it is? So it does not know. It just keeps calling out by Bluetooth, and your phone listens for it. But Bluetooth only reaches about ninety meters. What if you left the keys at a café? So any phone that walks past hears the tag and passes on where it was, locked so only you can read it. But a dot on a map only says the keys are somewhere in this room. So up close, some tags also use a second radio. It times how long a blink takes to come back. But knowing the distance does not tell you which way to turn. So the phone listens with more than one antenna, and the tiny difference between them gives the direction. Follow along, because next we are building the hand dryer that blasts your hands dry in seconds. The tag finds your keys because it never stops calling, and every phone nearby can help. And a coin battery keeps it calling for about a year. Now you know the tag found your keys, but nothing can find the remote. And congrats, you just built a key finder tag yourself."
+  tags:
+    tiktok: "#keys #tech #howitworks #learnontiktok"
+    instagram: "#keys #tech #howitworks #gadgets"
+    youtube: "#keys #tech #howitworks"
+ar:
+  at:
+    default: "2026-12-16T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Wed Dec 16, 3 h after 199's
+    tiktok: "2026-12-20T00:30:00Z"    # 3 h after 199's Arabic TikTok
+  title: "كيف قطعة صغيرة تلقى مفاتيحك الضايعة؟ 🔑"
+  text: |
+    مفاتيحك ضايعة تحت الكنب وجوالك يطلع سهم يأشر عليها بالضبط. 🔑
+    طيب، كيف قطعة أصغر من البسكوتة تعرف هي وين؟ هي ما تعرف. بس تنادي على طول بالبلوتوث، وجوالك يسمعها. بس البلوتوث يوصل تسعين متر تقريبا. طيب لو نسيت المفاتيح بالكوفي؟ فأي جوال يمر جنبها يسمعها، ويرسل وين سمعها، بقفل ما يفتحه غيرك. بس النقطة على الخريطة تقول إن المفاتيح بهذي الغرفة وبس. فمن قريب، بعضها فيه راديو ثاني، يحسب كم تاخذ الإشارة عشان ترجع. بس المسافة ما تقولك تلف يمين ولا يسار. فالجوال يسمع بأكثر من هوائي، والفرق الصغير بينهم يعطيه الاتجاه. القطعة تلقى مفاتيحك لأنها ما توقف تنادي، وكل جوال قريب يساعد. وبطارية قد العملة تخليها تنادي سنة تقريبا.
+    منشن اللي يضيع مفاتيحه كل يوم 👇
+  next: "نشافة اليدين اللي تنشفها بثواني 💨"
+  seo: "كيف قطعة صغيرة تلقى مفاتيحك الضايعة؟ مفاتيحك ضايعة تحت الكنب وجوالك يطلع سهم يأشر عليها بالضبط. طيب، كيف قطعة أصغر من البسكوتة تعرف هي وين؟ هي ما تعرف. بس تنادي على طول بالبلوتوث، وجوالك يسمعها. بس البلوتوث يوصل تسعين متر تقريبا. طيب لو نسيت المفاتيح بالكوفي؟ فأي جوال يمر جنبها يسمعها، ويرسل وين سمعها، بقفل ما يفتحه غيرك. بس النقطة على الخريطة تقول إن المفاتيح بهذي الغرفة وبس. فمن قريب، بعضها فيه راديو ثاني، يحسب كم تاخذ الإشارة عشان ترجع. بس المسافة ما تقولك تلف يمين ولا يسار. فالجوال يسمع بأكثر من هوائي، والفرق الصغير بينهم يعطيه الاتجاه. تابعنا، لأن المرة الجاية بنبني نشافة اليدين اللي تنشفها بثواني. القطعة تلقى مفاتيحك لأنها ما توقف تنادي، وكل جوال قريب يساعد. وبطارية قد العملة تخليها تنادي سنة تقريبا. والحين لقيت المفاتيح، بس الريموت للأسف محد يقدر يلقاه. ومبروك، كذا صنعت قطعة تلقى المفاتيح بنفسك."
+  tags:
+    tiktok: "#تقنية #مفاتيح #علوم #معلومات"
+    instagram: "#تقنية #مفاتيح #علوم #معلومات"
+    youtube: "#تقنية #مفاتيح #علوم"

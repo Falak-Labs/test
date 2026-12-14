@@ -1,0 +1,41 @@
+episode: 199
+date: 2026-12-16
+video:
+  en: media/ep199-abs-en.mp4
+  ar: media/ep199-abs-ar.mp4
+# Posts Wed Dec 16 PT, day 4 (the last) of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT;
+# HUB NOTE D): one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below;
+# Arabic YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
+hold: [ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-16T14:00:00Z"    # 06:00 PT Wed Dec 16 (198's line 10 promises this one)
+    youtube: "2026-12-16T18:30:00Z"    # 10:30 PT Wed Dec 16: English two-a-day Buffer test (day 4, the last), Short 1 of the day
+    tiktok: "2026-12-15T14:00:00Z"    # 2 h after 198's English TikTok
+  title: "Why Does the Brake Pedal Shake When You Stop Hard? 🚗"
+  text: |
+    Stomp on the brakes on a wet road and the pedal shakes under your foot. 🚗
+    So is the car broken, or is it doing that on purpose? So it is on purpose. A locked wheel slides like a hockey puck, and it cannot steer. But the car cannot see the wheels, so how does it know one is about to lock? So each wheel has a small sensor that counts how fast it turns, and a computer watches all four. But if one wheel slows much faster than the car, it is about to lock. What then? So a valve in that wheel's brake line lets a little pressure go, and the wheel spins up again. But now that wheel brakes less, and the car still needs to stop. So a pump pushes the pressure back, and the valve lets it go again. Some systems do this fifteen times a second. The pedal shakes because valves are opening and closing under your foot. The shaking means it is working. And the car keeps steering while it stops, because the wheels keep turning.
+    Tag the friend who thought their car was broken 👇
+  next: "the tiny tag that finds your lost keys 🔑"
+  seo: "Why Does the Brake Pedal Shake When You Stop Hard? Stomp on the brakes on a wet road and the pedal shakes under your foot. So is the car broken, or is it doing that on purpose? So it is on purpose. A locked wheel slides like a hockey puck, and it cannot steer. But the car cannot see the wheels, so how does it know one is about to lock? So each wheel has a small sensor that counts how fast it turns, and a computer watches all four. But if one wheel slows much faster than the car, it is about to lock. What then? So a valve in that wheel's brake line lets a little pressure go, and the wheel spins up again. But now that wheel brakes less, and the car still needs to stop. So a pump pushes the pressure back, and the valve lets it go again. Some systems do this fifteen times a second. Follow along, because next we are building the tiny tag that finds your lost keys. The pedal shakes because valves are opening and closing under your foot. The shaking means it is working. And the car keeps steering while it stops, because the wheels keep turning. Now you know the pedal is not scared. It just brakes faster than any human could. And congrats, you just built anti-lock brakes yourself."
+  tags:
+    tiktok: "#abs #cars #howitworks #learnontiktok"
+    instagram: "#abs #cars #howitworks #engineering"
+    youtube: "#abs #cars #howitworks"
+ar:
+  at:
+    default: "2026-12-16T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Wed Dec 16
+    tiktok: "2026-12-19T21:30:00Z"    # 3 h after 197-q's Arabic TikTok (18:30Z Dec 19)
+  title: "ليش دواسة الفرامل ترجف لما توقف بقوة؟ 🚗"
+  text: |
+    لو دست فرامل قوية على شارع مبلول الدواسة ترجف تحت رجلك. 🚗
+    طيب، السيارة خربانة، ولا تسويها عن قصد؟ لا، عن قصد. الكفر اللي يقفل يتزحلق، والكفر اللي يتزحلق ما يلف بالسيارة. بس السيارة ما تشوف الكفرات، فكيف تعرف إن واحد بيقفل؟ فكل كفر عنده حساس صغير يحسب سرعة لفته، والكمبيوتر يراقب الأربعة. بس لو كفر بطأ فجأة أكثر من السيارة، معناها بيقفل. وش يصير؟ فصمام في خط الفرامل حقه يفك شوية ضغط، والكفر يرجع يلف. بس كذا الكفر يفرمل أقل، والسيارة لازم توقف. فمضخة ترجع الضغط، والصمام يفكه مرة ثانية. بعض الأنظمة تسويها خمستعش مرة بالثانية. الدواسة ترجف لأن الصمامات تفتح وتسكر تحت رجلك. والرجفة معناها إنه شغال. والسيارة تقدر تلف وهي توقف، لأن الكفرات ما وقفت تلف.
+    منشن اللي حسب سيارته خربانة 👇
+  next: "القطعة الصغيرة اللي تلقى مفاتيحك الضايعة 🔑"
+  seo: "ليش دواسة الفرامل ترجف لما توقف بقوة؟ لو دست فرامل قوية على شارع مبلول الدواسة ترجف تحت رجلك. طيب، السيارة خربانة، ولا تسويها عن قصد؟ لا، عن قصد. الكفر اللي يقفل يتزحلق، والكفر اللي يتزحلق ما يلف بالسيارة. بس السيارة ما تشوف الكفرات، فكيف تعرف إن واحد بيقفل؟ فكل كفر عنده حساس صغير يحسب سرعة لفته، والكمبيوتر يراقب الأربعة. بس لو كفر بطأ فجأة أكثر من السيارة، معناها بيقفل. وش يصير؟ فصمام في خط الفرامل حقه يفك شوية ضغط، والكفر يرجع يلف. بس كذا الكفر يفرمل أقل، والسيارة لازم توقف. فمضخة ترجع الضغط، والصمام يفكه مرة ثانية. بعض الأنظمة تسويها خمستعش مرة بالثانية. تابعنا، لأن المرة الجاية بنبني القطعة الصغيرة اللي تلقى مفاتيحك الضايعة. الدواسة ترجف لأن الصمامات تفتح وتسكر تحت رجلك. والرجفة معناها إنه شغال. والسيارة تقدر تلف وهي توقف، لأن الكفرات ما وقفت تلف. والدواسة مو خايفة، بس تضغط الفرامل أسرع من أي إنسان. ومبروك، كذا صنعت فرامل ضد الانغلاق بنفسك."
+  tags:
+    tiktok: "#سيارات #فرامل #علوم #معلومات"
+    instagram: "#سيارات #فرامل #علوم #معلومات"
+    youtube: "#سيارات #فرامل #علوم"
