@@ -1,4 +1,4 @@
-# Post status 2026-12-14T19:31:43+00:00
+# Post status 2026-12-14T21:10:49+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -400,7 +400,7 @@
 | ep19-dam | en.instagram | sent |  | 2026-11-10T18:02:13.785Z https://www.instagram.com/reel/DfkgDDgSaSQ/ |
 | ep19-dam | en.tiktok | sent |  | 2026-11-12T02:20:42.922Z https://www.tiktok.com/@congratsengineer/video/7707103740859337998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
-| ep190-pivot | en.tiktok | scheduled |  | 2026-12-14T20:00:00.000Z |
+| ep190-pivot | en.tiktok | sent |  | 2026-12-14T20:04:16.067Z https://tiktok.com/@congratsengineer/video/7719252662633385230 |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
 | ep191-mixertruck | en.tiktok | scheduled |  | 2026-12-14T22:00:00.000Z |
 | ep192-popbag | en.tiktok | scheduled |  | 2026-12-15T00:00:00.000Z |
