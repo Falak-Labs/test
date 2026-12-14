@@ -1,4 +1,4 @@
-# Post status 2026-12-13T22:28:08+00:00
+# Post status 2026-12-14T01:01:06+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -313,7 +313,7 @@
 | ep16-bridge | en.tiktok | sent |  | 2026-11-12T02:17:42.977Z https://www.tiktok.com/@congratsengineer/video/7707102974220225806?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep16-bridge | en.youtube | sent |  | 2026-11-11T17:40:11.085Z https://www.youtube.com/shorts/3A8ovnXV9gE |
 | ep160-rustspray | ar.instagram | not created |  |  |
-| ep160-rustspray | ar.tiktok | scheduled |  | 2026-12-14T00:30:00.000Z |
+| ep160-rustspray | ar.tiktok | sent |  | 2026-12-14T00:32:40.506Z https://tiktok.com/@kef.tenbeni/video/7718950589308144909 |
 | ep160-rustspray | en.instagram | not created |  |  |
 | ep160-rustspray | en.tiktok | sent |  | 2026-12-12T08:01:52.840Z https://www.tiktok.com/@congratsengineer/video/7718324341192035615?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep161-cottoncandy | ar.instagram | not created |  |  |
@@ -363,7 +363,7 @@
 | ep18-metro | en.instagram | sent |  | 2026-11-10T17:51:09.817Z https://www.instagram.com/reel/Dfke2nNBVnL/ |
 | ep18-metro | en.tiktok | sent |  | 2026-11-12T02:19:42.556Z https://www.tiktok.com/@congratsengineer/video/7707103512072572173?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
-| ep180-moonlander | en.tiktok | scheduled |  | 2026-12-14T00:00:00.000Z |
+| ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://tiktok.com/@congratsengineer/video/7718943037551824141 |
 | ep181-chessclock | en.tiktok | scheduled |  | 2026-12-14T02:00:00.000Z |
 | ep182-steadycamera | en.tiktok | scheduled |  | 2026-12-14T04:00:00.000Z |
 | ep183-railgauge | en.tiktok | scheduled |  | 2026-12-14T06:00:00.000Z |
@@ -380,7 +380,7 @@
 | ep19-dam | en.tiktok | sent |  | 2026-11-12T02:20:42.922Z https://www.tiktok.com/@congratsengineer/video/7707103740859337998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
-| ep192-popbag | en.youtube | scheduled |  | 2026-12-14T00:00:00.000Z |
+| ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
 | ep193-battgauge | en.youtube | scheduled |  | 2026-12-14T18:10:00.000Z |
 | ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
