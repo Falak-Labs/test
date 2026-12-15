@@ -1,4 +1,4 @@
-# Last posting run 2026-12-15T14:08:21+00:00
+# Last posting run 2026-12-15T15:09:05+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -331,7 +331,6 @@
 - ep177-powerline ar.youtube: on hold in posts/ep177-powerline.yml
 - ep178-mouse en.youtube: on hold in posts/ep178-mouse.yml
 - ep178-mouse ar.youtube: on hold in posts/ep178-mouse.yml
-- ep178-mouse ar.tiktok: scheduled (Wed 16 Dec 06:30 UTC) id 6b2149d8be282bea7b7b538a
 - ep179-selfcheckout en.youtube: on hold in posts/ep179-selfcheckout.yml
 - ep179-selfcheckout ar.youtube: on hold in posts/ep179-selfcheckout.yml
 - ep179-selfcheckout ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -406,7 +405,12 @@
 - ep201-handdryer en.youtube: on hold in posts/ep201-handdryer.yml
 - ep201-handdryer ar.youtube: on hold in posts/ep201-handdryer.yml
 - ep201-handdryer ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep202-suitcase en.youtube: on hold in posts/ep202-suitcase.yml
+-   note: GitHub Pages is not serving media/ep202-suitcase-en.mp4; using the raw GitHub link
+- ep202-suitcase en.tiktok: scheduled (Tue 15 Dec 20:00 UTC) id 6b2159064f485d112ab42fdf
+- ep202-suitcase ar.youtube: on hold in posts/ep202-suitcase.yml
+- ep202-suitcase ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep200-keytag-q ar.youtube: on hold in posts/ep200-keytag-q.yml
 - ep200-keytag-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

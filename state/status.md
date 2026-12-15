@@ -1,4 +1,4 @@
-# Post status 2026-12-15T14:08:42+00:00
+# Post status 2026-12-15T15:13:28+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -394,6 +394,8 @@
 | ep178-mouse | ar.tiktok | scheduled |  | 2026-12-16T06:30:00.000Z |
 | ep178-mouse | en.instagram | not created |  |  |
 | ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
+| ep179-selfcheckout | ar.instagram | not created |  |  |
+| ep179-selfcheckout | en.instagram | not created |  |  |
 | ep179-selfcheckout | en.tiktok | sent |  | 2026-12-13T22:02:06.983Z https://tiktok.com/@congratsengineer/video/7718912016387263758 |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
 | ep18-metro | ar.tiktok | sent |  | 2026-11-12T05:16:47.603Z https://www.tiktok.com/@kef.tenbeni/video/7707149077577862413?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -443,6 +445,7 @@
 | ep200-keytag | en.tiktok | scheduled |  | 2026-12-15T16:00:00.000Z |
 | ep200-keytag | en.youtube | scheduled |  | 2026-12-17T00:30:00.000Z |
 | ep201-handdryer | en.tiktok | scheduled |  | 2026-12-15T18:00:00.000Z |
+| ep202-suitcase | en.tiktok | scheduled |  | 2026-12-15T20:00:00.000Z |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
 | ep21-cruise | ar.tiktok | sent |  | 2026-11-12T23:01:48.686Z https://www.tiktok.com/@kef.tenbeni/video/7707423795463654669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | ar.youtube | sent |  | 2026-11-12T17:01:08.447Z https://www.youtube.com/shorts/pzpI4AhsfIw |
