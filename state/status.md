@@ -1,4 +1,4 @@
-# Post status 2026-12-15T02:25:27+00:00
+# Post status 2026-12-15T04:49:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -349,7 +349,7 @@
 | ep168-stiletto | en.instagram | not created |  |  |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
 | ep169-rangehood | ar.instagram | not created |  |  |
-| ep169-rangehood | ar.tiktok | scheduled |  | 2026-12-15T03:30:00.000Z |
+| ep169-rangehood | ar.tiktok | sent |  | 2026-12-15T03:32:18.293Z https://tiktok.com/@kef.tenbeni/video/7719367999303568653 |
 | ep169-rangehood | en.instagram | not created |  |  |
 | ep169-rangehood | en.tiktok | sent |  | 2026-12-13T02:02:00.949Z https://tiktok.com/@congratsengineer/video/7718602720868846861 |
 | ep17-vending | ar.instagram | sent |  | 2026-11-10T17:43:03.461Z https://www.instagram.com/reel/DfkdvCUOZLB/ |
@@ -378,6 +378,9 @@
 | ep174-doorcloser | ar.tiktok | scheduled |  | 2026-12-15T18:30:00.000Z |
 | ep174-doorcloser | en.instagram | not created |  |  |
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
+| ep175-fluorescent | ar.instagram | not created |  |  |
+| ep175-fluorescent | ar.tiktok | scheduled |  | 2026-12-15T21:30:00.000Z |
+| ep175-fluorescent | en.instagram | not created |  |  |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
 | ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
@@ -412,7 +415,7 @@
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
 | ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://tiktok.com/@congratsengineer/video/7719344989116943630 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
-| ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
+| ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://tiktok.com/@congratsengineer/video/7719375809403751693 |
 | ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | en.tiktok | scheduled |  | 2026-12-15T08:00:00.000Z |
