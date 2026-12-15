@@ -1,4 +1,4 @@
-# Post status 2026-12-15T18:01:14+00:00
+# Post status 2026-12-15T18:12:19+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -447,7 +447,8 @@
 | ep20-racecar | en.youtube | sent |  | 2026-11-11T18:20:06.913Z https://www.youtube.com/shorts/bpjcPQGFwpU |
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://tiktok.com/@congratsengineer/video/7719562079736204558 |
 | ep200-keytag | en.youtube | scheduled |  | 2026-12-17T00:30:00.000Z |
-| ep201-handdryer | en.tiktok | scheduled |  | 2026-12-15T18:00:00.000Z |
+| ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://tiktok.com/@congratsengineer/video/7719593178101320974 |
+| ep202-coin | en.tiktok | scheduled |  | 2026-12-15T22:00:00.000Z |
 | ep202-suitcase | en.tiktok | scheduled |  | 2026-12-15T20:00:00.000Z |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
 | ep21-cruise | ar.tiktok | sent |  | 2026-11-12T23:01:48.686Z https://www.tiktok.com/@kef.tenbeni/video/7707423795463654669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
