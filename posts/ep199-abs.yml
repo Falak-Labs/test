@@ -11,7 +11,7 @@ studio: 1
 en:
   at:
     default: "2026-12-16T14:00:00Z"    # 06:00 PT Wed Dec 16 (198's line 10 promises this one)
-    youtube: "2026-12-16T18:30:00Z"    # 10:30 PT Wed Dec 16: English two-a-day Buffer test (day 4, the last), Short 1 of the day
+    youtube: "2026-12-18T00:40:00Z"    # 16:40 PT Thu Dec 17, still Buffer (requeued Dec 15: free plan now 1 YouTube Short / 24 h, 200 goes 00:30Z Dec 17)
     tiktok: "2026-12-15T14:00:00Z"    # 2 h after 198's English TikTok
   title: "Why Does the Brake Pedal Shake When You Stop Hard? 🚗"
   text: |
