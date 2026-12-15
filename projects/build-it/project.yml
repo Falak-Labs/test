@@ -18,7 +18,10 @@ sources:
   # per account every ig.gap_minutes, and ignores holds. The hub counts that backlog by the same rules and reads the
   # numbers from config.yml (block ig), so the two cannot drift. With ig.direct false this entry does nothing.
   backlog: {platform: instagram, glob: "posts/ep*.yml", settings: config.yml, key: ig, via: ig-direct}
-  state:   [{format: targets-json, glob: "state/ep*.json"}, {format: targets-json, glob: "state/sm*.json"}]
+  # reasons: when Buffer refuses a post at its time, scripts/status.py writes "error" into the state file and keeps
+  # Buffer's words only in its table, state/status.md. The hub reads the reason there for such a post.
+  state:   [{format: targets-json, glob: "state/ep*.json", reasons: state/status.md},
+            {format: targets-json, glob: "state/sm*.json", reasons: state/status.md}]
   youtube_ledger: youtube/ledger.json
 workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml]
 routines:      # Claude scheduled tasks (times America/Los_Angeles). Do not change or pause one without Ahmad's yes.

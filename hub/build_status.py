@@ -43,6 +43,15 @@ SETTLED_HOURS = {"tiktok": 3, "instagram": 24, "youtube": 24}
 REACH_DAYS = 14
 # The day's count of videos that went out and were hardly shown: this old, with fewer views than this.
 UNSEEN_AFTER_HOURS, UNSEEN_VIEWS = 3, 10
+# Buffer sends only so many posts on one channel in any 24 hours and refuses the rest at their time ("The daily posting
+# limit for this channel has been reached!"). These are Buffer's own numbers for its free plan
+# (https://support.buffer.com/article/646-daily-posting-limits, read Dec 15 2026: that day YouTube went from 2 to 1),
+# and that page says they may change. A project on another plan names its own in its project.yml:
+# buffer_daily_limit: {youtube: 15}.
+BUFFER_DAILY_LIMIT = {"youtube": 1, "tiktok": 15, "instagram": 50}
+# Buffer counts from the minute a post really went out, a few minutes after its time at most. So a post whose time is
+# this long after an earlier one's is clear of it (seen Dec 14 2026: sent 24 h 8 min after the one before).
+BUFFER_DAY = dt.timedelta(hours=24, minutes=5)
 
 
 # ---------------------------------------------------------------- helpers
@@ -123,6 +132,29 @@ def earlier_refusal(t):
     return re.sub(r"\s*\([^()]*\)\s*$", "", text) or text, when
 
 
+_REASONS = {}
+
+
+def table_reasons(path):
+    """{(slug, target): reason} from a poster's status table (Build-It's state/status.md, which scripts/status.py
+    writes at each look at Buffer: | Episode | Target | Status | Error | When / link |). When Buffer refuses a post at
+    its time, that table is the only place that keeps Buffer's reason: the state file gets the status alone."""
+    full = os.path.join(ROOT, path)
+    if full not in _REASONS:
+        rows = {}
+        try:
+            with open(full, encoding="utf-8") as fh:
+                for line in fh:
+                    cells = [c.strip() for c in line.strip().strip("|").split("|")]
+                    reason = " | ".join(cells[3:-1]).strip() if len(cells) >= 5 else ""
+                    if reason:                       # asked for only when the state file says the post failed
+                        rows[(cells[0], cells[1])] = reason
+        except OSError:                              # no table (yet): the failures stay without a reason
+            pass
+        _REASONS[full] = rows
+    return _REASONS[full]
+
+
 def http_get(url, headers=None, timeout=20):
     try:
         import requests
@@ -141,6 +173,7 @@ def events_from_state(src):
         slug = os.path.splitext(os.path.basename(path))[0]
         j = load_json(path)
         if fmt == "targets-json":
+            reasons = table_reasons(src["reasons"]) if src.get("reasons") else {}
             for key, t in (j.get("targets") or {}).items():
                 if "." not in key or not isinstance(t, dict):
                     continue
@@ -162,8 +195,10 @@ def events_from_state(src):
                     or parse_time(t.get("created"))
                 yield slug, lang, platform, {
                     "status": status, "at": parse_time(when), "link": t.get("link"),
-                    "error": t.get("error") or t.get("lastError"), "via": t.get("via") or "buffer",
-                    "tried": tried,
+                    # the poster's own words, else what its status table kept for a post refused at its time
+                    "error": t.get("error") or t.get("lastError")
+                    or (reasons.get((slug, key)) if status == "error" else None),
+                    "via": t.get("via") or "buffer", "tried": tried,
                     # the file's own words, for posters that decide by them (count_backlog)
                     "raw": t.get("status"), "id": t.get("id"), "sent": parse_time(t.get("sentAt"))}
         elif fmt == "lang-json":                 # scary/ig_state: {lang: {container, media_id, link, published, error}}
@@ -286,6 +321,40 @@ def note_failure(acc, slug, ev, when):
     why = first_sentence(msg) or "no reason recorded"
     acc.setdefault("fail_reasons", {})
     acc["fail_reasons"][why] = acc["fail_reasons"].get(why, 0) + 1
+
+
+def buffer_forecast(out, waiting, limit):
+    """Which waiting posts Buffer will refuse for its daily limit, by Buffer's own rule: a post goes out only while
+    fewer than `limit` posts went out on that channel in the 24 hours before it, and a refused post does not count.
+    out and waiting are lists of (time, slug). Returns (refused, most): refused = one row for every waiting post that
+    will not go out, with the post that takes its place; most = the largest number of posts in any 24 hours."""
+    done, refused, most = sorted(out), [], 0
+    for t, slug in sorted(waiting):
+        inside = [o for o in done if dt.timedelta(0) <= t - o[0] < BUFFER_DAY]
+        if len(inside) >= limit:
+            refused.append({"slug": slug, "at": iso(t), "after": inside[-1][1], "after_at": iso(inside[-1][0])})
+            continue
+        done.append((t, slug))
+        done.sort()
+        most = max(most, len(inside) + 1)
+    return refused, most
+
+
+def refusal_words(r):
+    """One row of buffer_forecast for a warning: the post, its time, and how long after which post it comes."""
+    gap = (parse_time(r["at"]) - parse_time(r["after_at"])).total_seconds() / 60
+    after = f"{gap:.0f} min" if gap < 60 else f"{gap / 60:.0f} h"
+    return f"{r['slug']} (due {parse_time(r['at']):%b %-d %H:%M} UTC, {after} after {r['after']})"
+
+
+def note_buffer_limit(acc, limit):
+    """Put the forecast on an account whose posts go through Buffer: its limit, the fullest 24 hours ahead, and the
+    posts that will be refused if nothing changes."""
+    out, waiting = acc.pop("buffer_out", []), acc.pop("buffer_wait", [])
+    if not waiting or not limit:
+        return
+    refused, most = buffer_forecast(out, waiting, limit)
+    acc["buffer_limit"] = {"per_24h": limit, "fullest_24h": most, "refused": refused}
 
 
 def settle(acc, proofs):
@@ -972,6 +1041,9 @@ def build_project(entry, online=True):
             if platform in ("tiktok", "instagram") and t and ev["status"] in SENT | WAITING and not unlisted \
                     and dt.timedelta(hours=2) <= NOW - t <= dt.timedelta(hours=72):
                 acc.setdefault("due_recent", {})[slug] = iso(t)
+            if t and ev.get("via") == "buffer" and ev.get("id") and ev["status"] in SENT | WAITING:
+                # Buffer has this post: it went out, or it waits there for its time (buffer_forecast)
+                acc.setdefault("buffer_out" if ev["status"] in SENT else "buffer_wait", []).append((t, slug))
             if ev["status"] in SENT and t:
                 if not acc["last_post"] or t > parse_time(acc["last_post"]["at"]):
                     acc["last_post"] = {"slug": slug, "at": iso(t), "link": ev["link"], "via": ev["via"]}
@@ -1033,8 +1105,13 @@ def build_project(entry, online=True):
                 continue                          # refused after the handover: it is a failure, not the next post
             started = undated and status in WAITING     # in its poster's hands already, waiting for its time
             enqueue(acc, t, slug, ev.get("via") or "queue" if started else "queue")
+            if not how and not started:                 # not handed over yet: its poster gives it to Buffer later
+                acc.setdefault("buffer_wait", []).append((t, slug))
     for b, cfg in backlogs:
         count_backlog(b, cfg, langs, accounts, evs)
+    limits = {**BUFFER_DAILY_LIMIT, **(p.get("buffer_daily_limit") or {})}
+    for acc in accounts.values():
+        note_buffer_limit(acc, limits.get(acc["platform"]))
     # YouTube: public feed of each channel (covers Studio uploads that no state file records)
     if online:
         for acc in accounts.values():
@@ -1089,6 +1166,15 @@ def warnings(projects, wf, budget):
                 again = f" ({a['requeued_24h']} already moved to a new time)" if a.get("requeued_24h") else ""
                 out.append({"level": "error", "project": p["name"],
                             "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300] + again})
+            cap = a.get("buffer_limit") or {}
+            ahead = [r for r in cap.get("refused") or [] if parse_time(r["at"]) > NOW]
+            if ahead:                              # still time to move it: Buffer refuses it only at its time
+                n = cap["per_24h"]
+                out.append({"level": "error", "project": p["name"],
+                            "text": f"{label}: Buffer sends {n} post{'s' if n != 1 else ''} on this channel in 24 "
+                                    f"hours and will refuse {len(ahead)} that wait{'s' if len(ahead) == 1 else ''}: "
+                                    f"{', '.join(refusal_words(r) for r in ahead[:3])}"
+                                    f"{' and more' if len(ahead) > 3 else ''}"})
             last = parse_time((a["last_post"] or {}).get("at"))
             lu = parse_time((a.get("last_unconfirmed") or {}).get("at"))
             live = False
