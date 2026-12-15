@@ -136,6 +136,7 @@ so nothing is skipped or started twice.
 ```json
 {"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4}
 {"name": "yallah posts", "workflow": "yallah-post.yml", "every_minutes": 10, "at_minute": 0, "inputs": {"preview": "false"}}
+{"name": "media store feed", "workflow": "media-store-feed.yml", "every_minutes": 30, "at_minute": 19}
 ```
 
 - A job on the clock must have `workflow_dispatch` and must be safe to start twice. `inputs` in a line go to the
@@ -151,6 +152,11 @@ so nothing is skipped or started twice.
   The poster checks out only `yallah`, `scripts` and `state`, so a run takes seconds. With a run every 10 minutes, a
   queue entry that is due but can never be handed over (a channel that is not connected) would open Buffer on every
   run, about 290 requests a day of the 3,000 a month: its lead keeps such entries out of the queue.
+- The media store's feed is on the clock since Dec 15 2026, at 19 and 49 minutes past the hour: every new video of
+  Build-It's `media` folder gets its copy in the store within half an hour, whoever put it on main ("The media
+  store" below). It posts nothing. A run that finds nothing new takes about ten seconds and a handful of reads.
+  The clock knows a job by its workflow file, so a second project's feed needs its own way in, not a second line
+  with the same file.
 
 The publisher of Phase 1 goes on this clock. A project's lead agent can move its own timed jobs onto it by asking the
 hub for a line in the table.
