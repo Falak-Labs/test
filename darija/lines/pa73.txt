@@ -1,0 +1,12 @@
+# Yallah Say, episode 73 (pa): five phrases, quiz, hard word (Pepper) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Pepper: P مش B! كيف؟ ضلك للآخر!
+T | p01t | بحبها سخنة!
+T | p02t | شوي كمان!
+T | p03t | هاي حارة!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Pepper.
+T | w6 | Good job! Pepper!
+T | v2 | ناولني الفلفل لو سمحت.
+T | Tsl | Pep... er.
