@@ -54,3 +54,12 @@ It replaces the "Congrats, you just built X" 62-71 s animation for every NEW bui
 - Times and slots exactly as HUB NOTE C of the midday task (EN 06:00/08:30/11:00 PT, AR 00:00/03:00/06:00 PT, evening
   slots when the midday ones are taken; English TikTok 2 h after the previous English TikTok, Arabic TikTok 3 h after
   the previous Arabic one). Commit with "[skip ci]", then dispatch post.yml.
+
+## Notes
+- Dec 15 2026 (hub midday run, 203-205): queuing many prompts fast on higgsfield.ai drops some. Clicking Generate
+  only 2 s apart while 4 were already running lost 4 of 18 (no job was made, nothing charged). Wait ~8 s between
+  clicks, then check show_generations for every "pNNN-k" tag before rendering; redo the missing ones.
+- The Unlimited switch stayed on for all 18 generations in one page visit; it is off again after a reload.
+- sandbox_exec refuses a base64 blob in the command; write specs and word lists into the sandbox as plain JSON
+  heredocs instead (about 4 KB each is fine).
+- Render takes ~1 min a language; two background jobs can run at once.
