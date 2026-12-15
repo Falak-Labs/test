@@ -74,6 +74,20 @@ one JSON:
   everyone. Meta does not say whether the account's media list holds it before that, so a Trial Reel that its
   state file calls published is not asked of that list and can never be reported as missing. The same entry sent
   through Buffer is a plain reel and is checked like any other;
+- why Buffer refused a post at its time: Build-It's `scripts/status.py` writes only `"status": "error"` into the
+  state file and keeps Buffer's words in its table, `state/status.md`. A state source names that table in its
+  `project.yml` (`reasons: state/status.md`), and the hub reads the reason there for a post whose state file says
+  it failed and keeps no reason of its own. Before Dec 15 2026 such a post showed as "no reason recorded";
+- Buffer's daily limit, before it costs a post: Buffer sends only so many posts on one channel in any 24 hours,
+  counted from the minute a post went out, and refuses the next one at its time ("The daily posting limit for
+  this channel has been reached!"). On its free plan that is 1 YouTube Short, 15 TikTok posts and 50 Instagram
+  posts (https://support.buffer.com/article/646-daily-posting-limits, read Dec 15 2026: that day YouTube went
+  from 2 to 1, and the second Short of Build-It's day was refused). For every account with posts that wait for
+  Buffer the hub walks through them by Buffer's rule (a refused post does not count; a post within 24 h 5 min of
+  an earlier one does, because a post goes out up to a few minutes after its time) and writes `buffer_limit`: the
+  limit, the fullest 24 hours ahead, and every waiting post that will be refused, with the post that takes its
+  place. The numbers are `BUFFER_DAILY_LIMIT` in `hub/build_status.py`; Buffer's page says they may change, and a
+  project on another plan names its own in its `project.yml` (`buffer_daily_limit: {youtube: 15}`);
 - YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
   (no sign-in; watch hours still need the one-time OAuth per channel);
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
@@ -100,7 +114,8 @@ one JSON:
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons (a refused post that its project has already given a new time still
-  counts for the time it was due, and the warning says that it was moved), a post missing on TikTok or Instagram, an
+  counts for the time it was due, and the warning says that it was moved), a waiting post that Buffer will refuse
+  for its daily limit (named while there is still time to move it), a post missing on TikTok or Instagram, an
   account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
   not run; an error once a whole turn was missed), videos that went out and were shown to almost nobody (the 3
   newest that had time to be seen all stayed at a tenth of the ones before them), a failed workflow (a run that is
@@ -213,8 +228,14 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
   that post fail. So count on Buffer reading the link again when it sends. Two rules follow. A poster hands
   Buffer the plain release address, never the short-lived signed address that it forwards to
   (`requests.head(..., allow_redirects=True).url`, as `scripts/post.py` does for a Pages link, would return
-  exactly that one). And a file stays in the store until its post is out. Still to prove: a post that is really
-  sent from a store link.
+  exactly that one). And a file stays in the store until its post is out.
+- A post was really sent from a store link on Dec 15 2026: the English TikTok of Build-It's build 201, the one
+  post that `store-links.txt` named. The posting run of Dec 14 handed Buffer the store's link (`"media": "store"`
+  in `state/ep201-handdryer.json`), Buffer showed the file as read the same day ("Media link test" with
+  `buffer: posts`: ready, 1080x1920, 75.9 s, "a media store link"), sent it at its time, and TikTok's public page
+  listed the video an hour later, with nothing missing on the account. Still to prove: a reel that Instagram
+  fetches from a store link for a real post (`scripts/ig.py` keeps the old link), and a YouTube post through
+  Buffer.
 - Buffer's newer way needs no link at all: the file is uploaded ahead of the post and the post names the stored
   file (https://developers.buffer.com/guides/hosting-media). The same test asked for it (`buffer: link,bytes`):
   Buffer answers 403 "insufficient_scope" to the Build-It English key. It needs a key that was made with the

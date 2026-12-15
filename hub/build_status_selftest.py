@@ -33,6 +33,13 @@ by its poster's own rules, and the other platforms are counted as before.
     Buffer means no Buffer post, and a platform's own time (at_<platform>) is read
   - a Trial Reel that Meta's API published ("ig_trial" in the queue entry) is not asked of the account's list, which
     may not hold it before it is shared to everyone; the same entry sent through Buffer is a plain reel
+  - a post that Buffer refused at its time has its reason only in the poster's status table (Build-It's
+    state/status.md): the reason is read there when the state file keeps none, the state file's own words win, a row
+    of a post that is not failed is ignored, and a missing table changes nothing
+  - Buffer sends only so many posts on one channel in 24 hours (one on YouTube, fifteen on TikTok on its free plan):
+    a waiting post that will find the channel full at its time is named before it fails, with the post that takes
+    its place. A refused post does not count, a post that its project sends straight to the platform does not count,
+    a held post does not count, a post not handed to Buffer yet does, and a project can name its own limit
 """
 import datetime as dt
 import json
@@ -154,6 +161,7 @@ def fixture(root, last_sent_minutes_ago=30, direct=True):
     os.remove(os.path.join(root, "media", "ep09-sparse-en.mp4"))
     bs.ROOT = root
     bs._REPO_FILES.clear()
+    bs._REASONS.clear()
 
 
 def direct_fixture(root):
@@ -211,6 +219,71 @@ def direct_fixture(root):
          ig_trial="SS_PERFORMANCE", **both)
     bs.ROOT = root
     bs._REPO_FILES.clear()
+    bs._REASONS.clear()
+
+
+LIMIT_WORDS = ("The daily posting limit for this channel has been reached! Please try reducing the amount of times per "
+               "day in your schedule and try again later.")
+
+
+def limit_fixture(root, own_limit=None, table=True):
+    """A third made-up project, posted through Buffer alone: YouTube (Buffer sends one post in 24 hours) and TikTok
+    (fifteen), with the status table that scripts/status.py writes beside the state files."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    project = {
+        "name": "cap", "title": "Cap", "langs": {"en": {}},
+        "accounts": [{"lang": "en", "platform": "youtube", "handle": "cap.en"},
+                     {"lang": "en", "platform": "tiktok", "handle": "cap.en"}],
+        "sources": {"queue": {"format": "posts-yml", "glob": "posts/*.yml"},
+                    "state": [{"format": "targets-json", "glob": "state/ep*.json", "reasons": "state/status.md"}]}}
+    if own_limit:
+        project["buffer_daily_limit"] = own_limit
+    write(root, "projects/cap/project.yml", project)
+
+    def short(slug, number, at, state=None):           # a YouTube post, held off TikTok
+        post(root, slug, number, en={"at": at}, hold=["en.tiktok"], state={"en.youtube": state} if state else None)
+
+    def clip(slug, number, at, state=None):            # a TikTok post, held off YouTube
+        post(root, slug, number, en={"at": at}, hold=["en.youtube"], state={"en.tiktok": state} if state else None)
+
+    def sent(n, hours):
+        return {"id": f"b{n}", "status": "sent", "sentAt": ago(hours=hours), "dueAt": ago(hours=hours),
+                "link": f"https://x/{n}"}
+
+    def waits_at(n, at):
+        return {"id": f"b{n}", "status": "scheduled", "dueAt": at, "created": ago(hours=30)}
+
+    def refused(n, hours, **more):                      # as scripts/status.py leaves it: the status, no reason
+        return {"id": f"b{n}", "status": "error", "dueAt": ago(hours=hours), "created": ago(hours=30), **more}
+    short("ep20-out", 20, ago(hours=20), sent(20, 20))                          # the one post of these 24 hours
+    short("ep26-late", 26, ago(minutes=30), waits_at(26, ago(minutes=30)))      # due, no word yet: it met a full day
+    short("ep21-a", 21, ahead(hours=2), waits_at(21, ahead(hours=2)))           # 22 h after ep20-out: no room
+    short("ep22-b", 22, ahead(hours=5), waits_at(22, ahead(hours=5)))           # 25 h after it: goes out
+    short("ep23-c", 23, ahead(hours=20))                                        # not at Buffer yet, 15 h after ep22-b
+    short("ep24-d", 24, ahead(hours=30))                                        # 25 h after ep22-b: goes out
+    post(root, "ep25-held", 25, en={"at": ahead(hours=6)}, hold=["youtube", "tiktok"])     # held: never Buffer's
+    short("ep27-refused", 27, ago(hours=3), refused(27, 3))                     # its reason is in the table alone
+    for k in range(1, 15):                                                      # 14 TikTok posts in 14 hours
+        clip(f"ep{40 + k}-sent", 40 + k, ago(hours=k), sent(40 + k, k))
+    clip("ep60-next", 60, ahead(hours=1), waits_at(60, ahead(hours=1)))         # the fifteenth: goes out
+    clip("ep61-over", 61, ahead(hours=2))                                       # the sixteenth in 24 hours
+    clip("ep62-clear", 62, ahead(hours=11))                                     # by then one has left the 24 hours
+    clip("ep28-own-words", 28, ago(hours=2), refused(28, 2, error=REFUSED))     # the state file kept the reason
+    clip("ep29-no-row", 29, ago(hours=4), refused(29, 4))                       # no reason anywhere
+    clip("ep30-bar", 30, ago(hours=5), refused(30, 5))                          # a reason with a bar in it
+    if table:
+        write(root, "state/status.md", "\n".join([
+            "# Post status " + ago(minutes=40), "", "| Episode | Target | Status | Error | When / link |",
+            "|---|---|---|---|---|",
+            "| ep20-out | en.youtube | error | a stale row: the state file says it went out |  |",
+            "| ep21-a | en.youtube | scheduled | a word in the wrong cell | " + ahead(hours=2) + " |",
+            "| ep27-refused | en.youtube | error | " + LIMIT_WORDS + " | " + ago(hours=3) + " |",
+            "| ep28-own-words | en.tiktok | error | the table's words | " + ago(hours=2) + " |",
+            "| ep30-bar | en.tiktok | error | Refused twice | once by the platform. | " + ago(hours=5) + " |"]) + "\n")
+    bs.ROOT = root
+    bs._REPO_FILES.clear()
+    bs._REASONS.clear()
 
 
 def build(name="demo"):
@@ -693,6 +766,92 @@ def main():
         check("and they are reported as missing on Instagram",
               any(x.startswith("Reels en instagram: 3 of the 6 posts due lately did not appear on Instagram within "
                                "2 hours of their time") for x in texts), texts)
+        check("Buffer's limit on that project: the reels that go straight to Instagram are not Buffer's, the reel that "
+              "Buffer sent and the one it will get are, and the working lists stay out of the numbers file",
+              acc["en.instagram"].get("buffer_limit") == {"per_24h": 50, "fullest_24h": 2, "refused": []}
+              and acc["en.tiktok"].get("buffer_limit") == {"per_24h": 15, "fullest_24h": 8, "refused": []}
+              and "buffer_limit" not in acc["ar.instagram"]
+              and not any(k in a for a in acc.values() for k in ("buffer_out", "buffer_wait")),
+              [a.get("buffer_limit") for a in acc.values()])
+
+        # 9. a project that posts through Buffer alone: Buffer's reason for a refused post, and its daily limit
+        limit_fixture(root)
+        p, acc = build("cap")
+        yt, tt = acc["en.youtube"], acc["en.tiktok"]
+        texts = [w["text"] for w in bs.warnings([p], {}, {})]
+        check("a post that Buffer refused at its time takes its reason from the poster's status table",
+              yt["failed_24h"] == 1 and (yt.get("last_error") or {}).get("error") == LIMIT_WORDS
+              and yt.get("fail_reasons") == {"The daily posting limit for this channel has been reached!": 1}
+              and "Cap en youtube: 1 failed post(s) in 24 h: 1 x The daily posting limit for this channel has been "
+                  "reached!" in texts, (yt["failed_24h"], yt.get("last_error"), yt.get("fail_reasons")))
+        check("the state file's own words win over the table, a reason with a bar in it is read whole, a post with no "
+              "reason anywhere says so, and the row of a post that went out is not a failure",
+              tt["failed_24h"] == 3 and tt.get("fail_reasons") == {
+                  "TikTok flagged this post as potential spam and blocked it from publishing.": 1,
+                  "Refused twice | once by the platform.": 1, "no reason recorded": 1}
+              and yt["last_post"]["slug"] == "ep20-out", (tt["failed_24h"], tt.get("fail_reasons"), yt["last_post"]))
+
+        said = {(slug, lang, platform): ev["error"] for slug, lang, platform, ev in bs.events_from_state(
+            {"format": "targets-json", "glob": "state/ep*.json", "reasons": "state/status.md"})}
+        check("the table speaks only for a post that its state file calls failed: not for one that went out, and not "
+              "for one that waits",
+              said[("ep20-out", "en", "youtube")] is None and said[("ep21-a", "en", "youtube")] is None
+              and said[("ep27-refused", "en", "youtube")] == LIMIT_WORDS, said)
+
+        def turned_away(a):
+            return [(r["slug"], r["after"]) for r in (a.get("buffer_limit") or {}).get("refused") or []]
+        check("YouTube, one post in 24 hours: a post 22 h after the last one will be refused and one 25 h after it "
+              "goes out; a refused post does not count, so the next one is judged by the last that went out; a post "
+              "that is not at Buffer yet counts and a held one does not",
+              yt["buffer_limit"]["per_24h"] == 1 and yt["buffer_limit"]["fullest_24h"] == 1
+              and turned_away(yt) == [("ep26-late", "ep20-out"), ("ep21-a", "ep20-out"), ("ep23-c", "ep22-b")],
+              yt.get("buffer_limit"))
+
+        def due(hours):
+            return f"{NOW + dt.timedelta(hours=hours):%b %-d %H:%M}"
+        check("the warning names the posts that can still be moved, each with the post that takes its place, and "
+              "leaves out the one whose time has passed",
+              f"Cap en youtube: Buffer sends 1 post on this channel in 24 hours and will refuse 2 that wait: ep21-a "
+              f"(due {due(2)} UTC, 22 h after ep20-out), ep23-c (due {due(20)} UTC, 15 h after ep22-b)" in texts,
+              [x for x in texts if "Buffer sends" in x])
+        check("TikTok, fifteen posts in 24 hours: the fifteenth goes out, the sixteenth will be refused, and a later "
+              "one goes out because an old one has left its 24 hours",
+              tt["buffer_limit"] == {"per_24h": 15, "fullest_24h": 15, "refused": [
+                  {"slug": "ep61-over", "at": bs.iso(NOW + dt.timedelta(hours=2)), "after": "ep60-next",
+                   "after_at": bs.iso(NOW + dt.timedelta(hours=1))}]}
+              and f"Cap en tiktok: Buffer sends 15 posts on this channel in 24 hours and will refuse 1 that waits: "
+                  f"ep61-over (due {due(2)} UTC, 1 h after ep60-next)" in texts, tt.get("buffer_limit"))
+        t0 = NOW.replace(microsecond=0)
+        cut = bs.buffer_forecast([(t0, "out")], [(t0 + dt.timedelta(hours=24, minutes=4), "close"),
+                                                 (t0 + dt.timedelta(hours=24, minutes=6), "clear"),
+                                                 (t0, "same-minute")], 1)
+        check("the 24 hours are counted with five minutes to spare: 24 h 4 min after a post is too close, 24 h 6 min "
+              "is clear, and a post in the same minute as one that went out is refused",
+              ([r["slug"] for r in cut[0]], cut[1]) == (["same-minute", "close"], 1), cut)
+        check("nothing waits: nothing to say; two posts fit a limit of two; and a post whose time has passed is not "
+              "judged by one that went out after it",
+              bs.buffer_forecast([(t0, "out")], [], 1) == ([], 0)
+              and bs.buffer_forecast([], [(t0, "a"), (t0 + dt.timedelta(hours=1), "b")], 2) == ([], 2)
+              and bs.buffer_forecast([(t0, "out")], [(t0 - dt.timedelta(hours=1), "late")], 1) == ([], 1))
+        near = bs.buffer_forecast([(t0, "out")], [(t0 + dt.timedelta(minutes=40), "soon")], 1)[0]
+        check("a post that comes less than an hour after the one in its way is described in minutes",
+              [bs.refusal_words(r) for r in near]
+              == [f"soon (due {t0 + dt.timedelta(minutes=40):%b %-d %H:%M} UTC, 40 min after out)"], near)
+
+        limit_fixture(root, own_limit={"youtube": 2})
+        p, acc = build("cap")
+        yt = acc["en.youtube"]
+        check("a project's own limit is used (two on YouTube): the late post went out, so it is the one in the way",
+              yt["buffer_limit"]["per_24h"] == 2 and yt["buffer_limit"]["fullest_24h"] == 2
+              and turned_away(yt) == [("ep21-a", "ep26-late"), ("ep23-c", "ep22-b")]
+              and acc["en.tiktok"]["buffer_limit"]["per_24h"] == 15, yt.get("buffer_limit"))
+
+        limit_fixture(root, table=False)
+        p, acc = build("cap")
+        check("without a status table the refused post is still counted, with no reason",
+              acc["en.youtube"]["failed_24h"] == 1
+              and acc["en.youtube"].get("fail_reasons") == {"no reason recorded": 1},
+              acc["en.youtube"].get("fail_reasons"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]
