@@ -1,4 +1,4 @@
-# Post status 2026-12-15T21:24:49+00:00
+# Post status 2026-12-15T21:35:16+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -379,7 +379,7 @@
 | ep174-doorcloser | en.instagram | not created |  |  |
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
 | ep175-fluorescent | ar.instagram | not created |  |  |
-| ep175-fluorescent | ar.tiktok | scheduled |  | 2026-12-15T21:30:00.000Z |
+| ep175-fluorescent | ar.tiktok | sent |  | 2026-12-15T21:32:18.706Z https://tiktok.com/@kef.tenbeni/video/7719646324244729102 |
 | ep175-fluorescent | en.instagram | not created |  |  |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
 | ep176-container | ar.instagram | not created |  |  |
@@ -408,6 +408,8 @@
 | ep180-moonlander | ar.tiktok | scheduled |  | 2026-12-16T12:30:00.000Z |
 | ep180-moonlander | en.instagram | not created |  |  |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://tiktok.com/@congratsengineer/video/7718943037551824141 |
+| ep181-chessclock | ar.instagram | not created |  |  |
+| ep181-chessclock | en.instagram | not created |  |  |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://tiktok.com/@congratsengineer/video/7718973841095068958 |
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://tiktok.com/@congratsengineer/video/7719004654020988191 |
 | ep183-railgauge | en.tiktok | sent |  | 2026-12-14T06:01:28.630Z https://tiktok.com/@congratsengineer/video/7719035507790925069 |
