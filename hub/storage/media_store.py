@@ -22,8 +22,9 @@ Rules this tool keeps:
     checked, so a failed upload never leaves the store without the file. A half-finished upload of an earlier run
     is cleared away, and an upload whose answer got lost is recognised by its bytes.
   * A new version stays in the release that holds the old one, also when the month has changed since. A link's
-    address is the release and the name (GitHub answers whatever "?v=" says), so a link that is already out, at
-    Buffer for a waiting post, keeps leading to the file.
+    address is the release and the name (GitHub gives the same file whatever "?v=" says), so a link that is
+    already out, at Buffer for a waiting post, leads to the new version. Only in the first seconds after the swap
+    can GitHub still give the old bytes or nothing for a link it was asked before (20 seconds when measured).
   * cleanup deletes nothing without --apply, and with it only a file that the computer's receipt lists with the
     same sha256 AND that the project's own list says is posted AND that is older than --min-age-days.
   * The token comes from the environment (GH_TOKEN or GITHUB_TOKEN) and is never printed. In GitHub Actions use the
