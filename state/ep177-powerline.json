@@ -28,6 +28,15 @@
    "link": "https://www.instagram.com/reel/Dg9fjKrC-Kz/",
    "sentAt": "2026-12-15T07:29:30+00:00",
    "dueAt": "2026-12-10T23:00:00+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b210c0de8a49a7f8b88b1ed",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-16T03:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-15T09:44:42+00:00"
   }
  }
 }

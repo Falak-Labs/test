@@ -1,4 +1,4 @@
-# Post status 2026-12-15T07:21:03+00:00
+# Post status 2026-12-15T09:44:56+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -363,7 +363,7 @@
 | ep170-ups | en.instagram | not created |  |  |
 | ep170-ups | en.tiktok | sent |  | 2026-12-13T04:02:25.766Z https://tiktok.com/@congratsengineer/video/7718633592657628429 |
 | ep171-tuningfork | ar.instagram | not created |  |  |
-| ep171-tuningfork | ar.tiktok | scheduled |  | 2026-12-15T09:30:00.000Z |
+| ep171-tuningfork | ar.tiktok | sent |  | 2026-12-15T09:31:30.962Z https://tiktok.com/@kef.tenbeni/video/7719460464006106399 |
 | ep171-tuningfork | en.instagram | not created |  |  |
 | ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
 | ep172-swampcooler | ar.instagram | not created |  |  |
@@ -386,6 +386,9 @@
 | ep176-container | ar.tiktok | scheduled |  | 2026-12-16T00:30:00.000Z |
 | ep176-container | en.instagram | not created |  |  |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
+| ep177-powerline | ar.instagram | not created |  |  |
+| ep177-powerline | ar.tiktok | scheduled |  | 2026-12-16T03:30:00.000Z |
+| ep177-powerline | en.instagram | not created |  |  |
 | ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
 | ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
 | ep179-selfcheckout | en.tiktok | sent |  | 2026-12-13T22:02:06.983Z https://tiktok.com/@congratsengineer/video/7718912016387263758 |
@@ -421,7 +424,7 @@
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://tiktok.com/@congratsengineer/video/7719375809403751693 |
 | ep195-mirage | en.tiktok | sent |  | 2026-12-15T06:02:29.903Z https://tiktok.com/@congratsengineer/video/7719406665438711053 |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
-| ep196-barcode | en.tiktok | scheduled |  | 2026-12-15T08:00:00.000Z |
+| ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://tiktok.com/@congratsengineer/video/7719437592395074829 |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
 | ep197-autodoor | en.tiktok | scheduled |  | 2026-12-15T10:00:00.000Z |
 | ep198-irthermo | en.tiktok | scheduled |  | 2026-12-15T12:00:00.000Z |
