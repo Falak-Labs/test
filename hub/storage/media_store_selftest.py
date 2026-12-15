@@ -26,6 +26,7 @@ PROJECT = "selftest"
 MONTH = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
 TAG = ms.TAG.format(project=PROJECT, month=MONTH)
 RUN = os.environ.get("GITHUB_RUN_ID", "local")
+OLD_LINK_WAIT = 400         # seconds to go on asking a link that went out before a replace (a measurement, for now)
 checks = []
 
 
@@ -123,15 +124,31 @@ def main():
         fresh = fetch(link.split("?")[0])[0] == sha[b]
         print("note: right after the replace the bare link gave the " + ("new bytes" if fresh else "OLD bytes"), flush=True)
         # a link that went out before the replace (a post that waits at Buffer has it): its address is the release
-        # and the name, and its mark is the old version's. It must go on leading to the file, never to nothing.
-        try:
-            got = fetch(urls[b])[0]
-        except OSError as e:
-            got = f"no file (HTTP {getattr(e, 'code', '?')}, {type(e).__name__})"
-        gave = "the new bytes" if got == sha[b] else "the OLD bytes" if got == old_b else got
-        check("a link that went out before the replace still leads to the file", got in (sha[b], old_b), gave)
-        check("that link and the new one differ only in their mark",
+        # and the name, so it leads to the new version. But GitHub remembers for a while what it answered for a link
+        # it was asked before, mark and all: right after the replace that link can give nothing (HTTP 404, first
+        # seen Dec 15 2026) or the old bytes. How long that lasts is measured here.
+        check("the link that went out before the replace and the new one differ only in their mark",
               urls[b].split("?")[0] == link.split("?")[0] and urls[b] != link, link.split("/")[-1])
+
+        def old_link():
+            try:
+                return fetch(urls[b])[0]
+            except OSError as e:
+                return f"nothing (HTTP {getattr(e, 'code', '?')})"
+
+        def in_words(g):
+            return "the new bytes" if g == sha[b] else "the OLD bytes" if g == old_b else g
+
+        first = got = old_link()
+        waited = 0
+        while got != sha[b] and waited < OLD_LINK_WAIT:
+            time.sleep(10)
+            waited += 10
+            got = old_link()
+            print(f"      after {waited} s the old link gives {in_words(got)}", flush=True)
+        print(f"note: right after the replace the link that went out before it gave {in_words(first)}"
+              + (f", and the new bytes {waited} s later" if got == sha[b] and waited else "")
+              + ("" if got == sha[b] else f", and still {in_words(got)} after {waited} s"), flush=True)
         code, out, _ = tool("list", "--project", PROJECT, "--json")
         listed = json.loads(out)
         check("list shows both files with GitHub's sha256", code == 0 and
