@@ -10,6 +10,24 @@
    "created": "2026-12-12T18:03:23+00:00",
    "link": "https://tiktok.com/@congratsengineer/video/7718788290081541390",
    "sentAt": "2026-12-13T14:02:36.000Z"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "17971546425237125",
+   "link": "https://www.instagram.com/reel/Dg89qcYA-Tg/",
+   "sentAt": "2026-12-15T02:33:23+00:00",
+   "dueAt": "2026-12-10T21:30:00+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18082606979725243",
+   "link": "https://www.instagram.com/reel/Dg89xEBhl3P/",
+   "sentAt": "2026-12-15T02:34:21+00:00",
+   "dueAt": "2026-12-10T17:00:00+00:00"
   }
  }
 }
