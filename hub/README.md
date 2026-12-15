@@ -275,13 +275,15 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
 - A video that is remade while a post with its store link waits at Buffer: the new version takes the place of the
   stored file under the same name in the same release, also when the month has changed since, so the link that is
   already out keeps its address and leads to the new version. The `?v=` mark is no part of the address: GitHub
-  gives the same file for the true mark, a made-up one and none (checked on a stored video, Dec 15 2026). Only
-  in the first seconds after the swap is that not so: GitHub remembers what it answered for a link it was asked
-  before, and such a link gave nothing (HTTP 404) in one run of "Media store test" and the old bytes in the next,
-  then the new bytes 20 seconds later. The test now waits for that and fails when it takes more than 2 minutes.
-  What Buffer shows or sends when the bytes behind a waiting post's link change is not tested: a post that must
-  carry the new version is handed over again. (Until Dec 15 2026 a new version that came in a later month moved
-  to that month's release, and the old link then found nothing for good.)
+  gives the same file for the true mark, a made-up one and none (checked on a stored video, Dec 15 2026). One
+  limit, measured in four runs of "Media store test" on Dec 15 2026: a link that was asked shortly before the swap
+  is still answered the old way for a while. It gave nothing (HTTP 404) right after the swap in one run, and the
+  old bytes for under 20 seconds in one and for a little over 2 minutes in two. Asking again did not keep that
+  alive. A link that was never asked, or last asked 4 minutes or more before, gave the new version at once, and
+  the test checks the first of these. What Buffer shows or sends when the bytes behind a waiting post's link
+  change is not tested: a post that must carry the new version is handed over again. (Until Dec 15 2026 a new
+  version that came in a later month moved to that month's release, and the old link then found nothing for
+  good.)
 - Which posts take the store link is the hub's own list, `hub/storage/store-links.txt`. One line names a project, a
   posts file and a target (`build-it ep131-velcro en.tiktok`; a star stands for every posts file or every target).
   A poster asks `store_links.pick(...)` for each post and gets the store's link only when a line names the post,
