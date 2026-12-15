@@ -1,4 +1,4 @@
-# Last posting run 2026-12-15T21:24:32+00:00
+# Last posting run 2026-12-15T23:39:49+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -337,7 +337,7 @@
 - ep180-moonlander ar.youtube: on hold in posts/ep180-moonlander.yml
 - ep181-chessclock en.youtube: on hold in posts/ep181-chessclock.yml
 - ep181-chessclock ar.youtube: on hold in posts/ep181-chessclock.yml
-- ep181-chessclock ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep181-chessclock ar.tiktok: scheduled (Wed 16 Dec 15:30 UTC) id 6b21cfca47f497f32760d3a9
 - sm20 en.youtube: on hold in posts/sm20.yml
 - sm20 en.tiktok: on hold in posts/sm20.yml
 - sm20 ar.youtube: on hold in posts/sm20.yml
@@ -419,4 +419,4 @@
 - ep200-keytag-q ar.youtube: on hold in posts/ep200-keytag-q.yml
 - ep200-keytag-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

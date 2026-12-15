@@ -1,4 +1,4 @@
-# Post status 2026-12-15T21:35:16+00:00
+# Post status 2026-12-15T23:40:08+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -409,6 +409,7 @@
 | ep180-moonlander | en.instagram | not created |  |  |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://tiktok.com/@congratsengineer/video/7718943037551824141 |
 | ep181-chessclock | ar.instagram | not created |  |  |
+| ep181-chessclock | ar.tiktok | scheduled |  | 2026-12-16T15:30:00.000Z |
 | ep181-chessclock | en.instagram | not created |  |  |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://tiktok.com/@congratsengineer/video/7718973841095068958 |
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://tiktok.com/@congratsengineer/video/7719004654020988191 |
@@ -451,7 +452,7 @@
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://tiktok.com/@congratsengineer/video/7719562079736204558 |
 | ep200-keytag | en.youtube | scheduled |  | 2026-12-17T00:30:00.000Z |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://tiktok.com/@congratsengineer/video/7719593178101320974 |
-| ep202-coin | en.tiktok | scheduled |  | 2026-12-15T22:00:00.000Z |
+| ep202-coin | en.tiktok | sent |  | 2026-12-15T22:01:45.503Z https://tiktok.com/@congratsengineer/video/7719654164376112398 |
 | ep202-suitcase | en.tiktok | sent |  | 2026-12-15T20:02:49.681Z https://tiktok.com/@congratsengineer/video/7719623416285809933 |
 | ep203-letter | en.tiktok | scheduled |  | 2026-12-16T00:00:00.000Z |
 | ep204-carwash | en.tiktok | scheduled |  | 2026-12-16T02:00:00.000Z |
