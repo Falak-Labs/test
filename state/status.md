@@ -1,4 +1,4 @@
-# Post status 2026-12-14T21:28:19+00:00
+# Post status 2026-12-15T00:15:44+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -295,7 +295,7 @@
 | ep156-soapbubble | en.instagram | not created |  |  |
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://www.tiktok.com/@congratsengineer/video/7718200935348014350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep157-studfinder | ar.instagram | not created |  |  |
-| ep157-studfinder | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-13T15:30:00.000Z |
+| ep157-studfinder | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-19T03:30:00.000Z |
 | ep157-studfinder | en.instagram | not created |  |  |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://www.tiktok.com/@congratsengineer/video/7718231558502550797?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep158-differential | ar.instagram | not created |  |  |
@@ -341,7 +341,7 @@
 | ep166-greenwave | en.instagram | not created |  |  |
 | ep166-greenwave | en.tiktok | sent |  | 2026-12-12T20:02:38.380Z https://tiktok.com/@congratsengineer/video/7718510143050091807 |
 | ep167-sonar | ar.instagram | not created |  |  |
-| ep167-sonar | ar.tiktok | scheduled |  | 2026-12-14T21:30:00.000Z |
+| ep167-sonar | ar.tiktok | sent |  | 2026-12-14T21:32:28.050Z https://tiktok.com/@kef.tenbeni/video/7719275262721953037 |
 | ep167-sonar | en.instagram | not created |  |  |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
 | ep168-stiletto | ar.instagram | not created |  |  |
@@ -370,8 +370,12 @@
 | ep172-swampcooler | ar.tiktok | scheduled |  | 2026-12-15T12:30:00.000Z |
 | ep172-swampcooler | en.instagram | not created |  |  |
 | ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
+| ep173-carbattery | ar.instagram | not created |  |  |
 | ep173-carbattery | ar.tiktok | scheduled |  | 2026-12-15T15:30:00.000Z |
+| ep173-carbattery | en.instagram | not created |  |  |
 | ep173-carbattery | en.tiktok | sent |  | 2026-12-13T10:01:58.974Z https://tiktok.com/@congratsengineer/video/7718726425137761550 |
+| ep174-doorcloser | ar.instagram | not created |  |  |
+| ep174-doorcloser | en.instagram | not created |  |  |
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
@@ -402,25 +406,30 @@
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
 | ep190-pivot | en.tiktok | sent |  | 2026-12-14T20:04:16.067Z https://tiktok.com/@congratsengineer/video/7719252662633385230 |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
-| ep191-mixertruck | en.tiktok | scheduled |  | 2026-12-14T22:00:00.000Z |
-| ep192-popbag | en.tiktok | scheduled |  | 2026-12-15T00:00:00.000Z |
+| ep191-mixertruck | en.tiktok | sent |  | 2026-12-14T22:02:59.000Z https://tiktok.com/@congratsengineer/video/7719283348752878862 |
+| ep192-popbag | en.tiktok | sent |  | 2026-12-15T00:02:48.511Z https://tiktok.com/@congratsengineer/video/7719314269971434765 |
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
 | ep193-battgauge | en.tiktok | scheduled |  | 2026-12-15T02:00:00.000Z |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
 | ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
-| ep195-mirage | en.youtube | scheduled |  | 2026-12-15T00:10:00.000Z |
+| ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | en.tiktok | scheduled |  | 2026-12-15T08:00:00.000Z |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
 | ep197-autodoor | en.tiktok | scheduled |  | 2026-12-15T10:00:00.000Z |
 | ep198-irthermo | en.tiktok | scheduled |  | 2026-12-15T12:00:00.000Z |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |
+| ep199-abs | en.tiktok | scheduled |  | 2026-12-15T14:00:00.000Z |
+| ep199-abs | en.youtube | scheduled |  | 2026-12-16T18:30:00.000Z |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
 | ep20-racecar | ar.tiktok | sent |  | 2026-11-12T02:17:38.813Z https://www.tiktok.com/@kef.tenbeni/video/7707103272519126285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | ar.youtube | sent |  | 2026-11-11T18:20:07.049Z https://www.youtube.com/shorts/cnyaBcVMP18 |
 | ep20-racecar | en.instagram | sent |  | 2026-11-10T18:10:57.646Z https://www.instagram.com/reel/DfkhJFaBc-S/ |
 | ep20-racecar | en.tiktok | sent |  | 2026-11-12T02:21:47.864Z https://www.tiktok.com/@congratsengineer/video/7707104013971410190?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | en.youtube | sent |  | 2026-11-11T18:20:06.913Z https://www.youtube.com/shorts/bpjcPQGFwpU |
+| ep200-keytag | en.tiktok | scheduled |  | 2026-12-15T16:00:00.000Z |
+| ep200-keytag | en.youtube | scheduled |  | 2026-12-17T00:30:00.000Z |
+| ep201-handdryer | en.tiktok | scheduled |  | 2026-12-15T18:00:00.000Z |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
 | ep21-cruise | ar.tiktok | sent |  | 2026-11-12T23:01:48.686Z https://www.tiktok.com/@kef.tenbeni/video/7707423795463654669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | ar.youtube | sent |  | 2026-11-12T17:01:08.447Z https://www.youtube.com/shorts/pzpI4AhsfIw |

@@ -1,4 +1,4 @@
-# Last posting run 2026-12-14T22:16:53+00:00
+# Last posting run 2026-12-15T00:15:29+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -401,22 +401,16 @@
 - ep197-autodoor ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep198-irthermo ar.youtube: on hold in posts/ep198-irthermo.yml
 - ep198-irthermo ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep199-abs en.youtube: scheduled (Wed 16 Dec 18:30 UTC) id 6b206ad848a3319c55ffc673
-- ep199-abs en.tiktok: scheduled (Tue 15 Dec 14:00 UTC) id 6b206ad88f61f5c2da37fd93
 - ep199-abs ar.youtube: on hold in posts/ep199-abs.yml
 - ep199-abs ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- ep200-keytag en.youtube: scheduled (Thu 17 Dec 00:30 UTC) id 6b206adaac21d036a8c081d7
-- ep200-keytag en.tiktok: scheduled (Tue 15 Dec 16:00 UTC) id 6b206adb48a3319c55ffc691
 - ep200-keytag ar.youtube: on hold in posts/ep200-keytag.yml
 - ep200-keytag ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep197-autodoor-q ar.youtube: on hold in posts/ep197-autodoor-q.yml
 - ep197-autodoor-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep201-handdryer en.youtube: on hold in posts/ep201-handdryer.yml
--   note: ep201-handdryer en.tiktok: the video goes out by its media store link
-- ep201-handdryer en.tiktok: scheduled (Tue 15 Dec 18:00 UTC) id 6b206add8f61f5c2da37fed1
 - ep201-handdryer ar.youtube: on hold in posts/ep201-handdryer.yml
 - ep201-handdryer ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep200-keytag-q ar.youtube: on hold in posts/ep200-keytag-q.yml
 - ep200-keytag-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 7 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=143; t=894, "24h"; r=511; t=49026, "30d"; r=2283; t=2189760; ratelimit-policy="15m"; q=1
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=509; t=49032, "30d"; r=2311; t=2197266; ratelimit-policy="15m"; q=1
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=507; t=41916, "30d"; r=2279; t=2182651; ratelimit-policy="15m"; q=1
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=507; t=41916, "30d"; r=2309; t=2190150; ratelimit-policy="15m"; q=1
