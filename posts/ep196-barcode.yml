@@ -6,12 +6,12 @@ video:
 # Posts Tue Dec 15 PT, day 3 of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT; HUB NOTE D):
 # one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below; Arabic
 # YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
-hold: [ar.youtube, ar.instagram]
+hold: [en.youtube, ar.youtube, ar.instagram]   # en.youtube: Buffer refused it Dec 15 (free plan now 1 YouTube Short / 24 h); Studio instead
 studio: 1
 en:
   at:
     default: "2026-12-15T14:00:00Z"    # 06:00 PT Tue Dec 15
-    youtube: "2026-12-15T18:20:00Z"    # 10:20 PT Tue Dec 15: English two-a-day Buffer test (day 3), Short 1 of the day
+    youtube: "2026-12-18T00:00:00Z"    # 16:00 PT Thu Dec 17 in Studio (desk, Dec 16 round). Was 18:20Z Dec 15 via Buffer: refused, daily limit
     tiktok: "2026-12-15T08:00:00Z"    # 2 h after 195's English TikTok
   title: "How Does the Till Know the Price From a Barcode? 🛒"
   text: |
