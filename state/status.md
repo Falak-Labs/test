@@ -1,4 +1,4 @@
-# Post status 2026-12-15T15:13:28+00:00
+# Post status 2026-12-15T16:38:16+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -371,7 +371,7 @@
 | ep172-swampcooler | en.instagram | not created |  |  |
 | ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
 | ep173-carbattery | ar.instagram | not created |  |  |
-| ep173-carbattery | ar.tiktok | scheduled |  | 2026-12-15T15:30:00.000Z |
+| ep173-carbattery | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-15T15:30:00.000Z |
 | ep173-carbattery | en.instagram | not created |  |  |
 | ep173-carbattery | en.tiktok | sent |  | 2026-12-13T10:01:58.974Z https://tiktok.com/@congratsengineer/video/7718726425137761550 |
 | ep174-doorcloser | ar.instagram | not created |  |  |
@@ -395,6 +395,7 @@
 | ep178-mouse | en.instagram | not created |  |  |
 | ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
 | ep179-selfcheckout | ar.instagram | not created |  |  |
+| ep179-selfcheckout | ar.tiktok | scheduled |  | 2026-12-16T09:30:00.000Z |
 | ep179-selfcheckout | en.instagram | not created |  |  |
 | ep179-selfcheckout | en.tiktok | sent |  | 2026-12-13T22:02:06.983Z https://tiktok.com/@congratsengineer/video/7718912016387263758 |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
@@ -442,7 +443,7 @@
 | ep20-racecar | en.instagram | sent |  | 2026-11-10T18:10:57.646Z https://www.instagram.com/reel/DfkhJFaBc-S/ |
 | ep20-racecar | en.tiktok | sent |  | 2026-11-12T02:21:47.864Z https://www.tiktok.com/@congratsengineer/video/7707104013971410190?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | en.youtube | sent |  | 2026-11-11T18:20:06.913Z https://www.youtube.com/shorts/bpjcPQGFwpU |
-| ep200-keytag | en.tiktok | scheduled |  | 2026-12-15T16:00:00.000Z |
+| ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://tiktok.com/@congratsengineer/video/7719562079736204558 |
 | ep200-keytag | en.youtube | scheduled |  | 2026-12-17T00:30:00.000Z |
 | ep201-handdryer | en.tiktok | scheduled |  | 2026-12-15T18:00:00.000Z |
 | ep202-suitcase | en.tiktok | scheduled |  | 2026-12-15T20:00:00.000Z |
