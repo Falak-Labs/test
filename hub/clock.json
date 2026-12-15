@@ -3,6 +3,7 @@
   "enabled": true,
   "jobs": [
     {"name": "dashboard numbers", "workflow": "hub-status.yml", "every_minutes": 30, "at_minute": 4},
-    {"name": "yallah posts", "workflow": "yallah-post.yml", "every_minutes": 10, "at_minute": 0, "inputs": {"preview": "false"}}
+    {"name": "yallah posts", "workflow": "yallah-post.yml", "every_minutes": 10, "at_minute": 0, "inputs": {"preview": "false"}},
+    {"name": "media store feed", "workflow": "media-store-feed.yml", "every_minutes": 30, "at_minute": 19}
   ]
 }
