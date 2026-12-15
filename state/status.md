@@ -1,4 +1,4 @@
-# Post status 2026-12-15T18:12:19+00:00
+# Post status 2026-12-15T19:03:28+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -375,7 +375,7 @@
 | ep173-carbattery | en.instagram | not created |  |  |
 | ep173-carbattery | en.tiktok | sent |  | 2026-12-13T10:01:58.974Z https://tiktok.com/@congratsengineer/video/7718726425137761550 |
 | ep174-doorcloser | ar.instagram | not created |  |  |
-| ep174-doorcloser | ar.tiktok | scheduled |  | 2026-12-15T18:30:00.000Z |
+| ep174-doorcloser | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-15T18:30:00.000Z |
 | ep174-doorcloser | en.instagram | not created |  |  |
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
 | ep175-fluorescent | ar.instagram | not created |  |  |
@@ -405,6 +405,7 @@
 | ep18-metro | en.tiktok | sent |  | 2026-11-12T02:19:42.556Z https://www.tiktok.com/@congratsengineer/video/7707103512072572173?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
 | ep180-moonlander | ar.instagram | not created |  |  |
+| ep180-moonlander | ar.tiktok | scheduled |  | 2026-12-16T12:30:00.000Z |
 | ep180-moonlander | en.instagram | not created |  |  |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://tiktok.com/@congratsengineer/video/7718943037551824141 |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://tiktok.com/@congratsengineer/video/7718973841095068958 |
@@ -433,7 +434,7 @@
 | ep195-mirage | en.tiktok | sent |  | 2026-12-15T06:02:29.903Z https://tiktok.com/@congratsengineer/video/7719406665438711053 |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://tiktok.com/@congratsengineer/video/7719437592395074829 |
-| ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
+| ep196-barcode | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-15T18:20:00.000Z |
 | ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://tiktok.com/@congratsengineer/video/7719468537017896205 |
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://tiktok.com/@congratsengineer/video/7719499870427548941 |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |

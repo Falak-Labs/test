@@ -20,6 +20,15 @@
    "via": "ig-direct",
    "lastError": "container ERROR: Error: Media upload has failed with error code 2207077",
    "triedAt": "2026-12-15T16:45:26+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b218ef28d03dfd0b222575e",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-16T12:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-15T19:03:11+00:00"
   }
  }
 }
