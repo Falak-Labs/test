@@ -1,4 +1,4 @@
-# Last posting run 2026-12-15T19:59:00+00:00
+# Last posting run 2026-12-15T21:24:32+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -408,21 +408,15 @@
 - ep202-suitcase ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep202-coin en.youtube: on hold in posts/ep202-coin.yml
 - ep203-letter en.youtube: on hold in posts/ep203-letter.yml
--   note: GitHub Pages is not serving media/ep203-letter-en.mp4; using the raw GitHub link
-- ep203-letter en.tiktok: scheduled (Wed 16 Dec 00:00 UTC) id 6b219cfa9f30ec2de909b10d
 - ep203-letter ar.youtube: on hold in posts/ep203-letter.yml
 - ep203-letter ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep204-carwash en.youtube: on hold in posts/ep204-carwash.yml
--   note: GitHub Pages is not serving media/ep204-carwash-en.mp4; using the raw GitHub link
-- ep204-carwash en.tiktok: scheduled (Wed 16 Dec 02:00 UTC) id 6b219dec5356aafa371ff3dd
 - ep204-carwash ar.youtube: on hold in posts/ep204-carwash.yml
 - ep204-carwash ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep205-sodacan en.youtube: on hold in posts/ep205-sodacan.yml
--   note: GitHub Pages is not serving media/ep205-sodacan-en.mp4; using the raw GitHub link
-- ep205-sodacan en.tiktok: scheduled (Wed 16 Dec 04:00 UTC) id 6b219edf5356aafa37204bcc
 - ep205-sodacan ar.youtube: on hold in posts/ep205-sodacan.yml
 - ep205-sodacan ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep200-keytag-q ar.youtube: on hold in posts/ep200-keytag-q.yml
 - ep200-keytag-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
 - ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
