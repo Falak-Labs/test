@@ -1,0 +1,21 @@
+episode: 202
+date: 2026-12-17
+video:
+  en: media/ep202-coin-en.mp4
+# Extra post: the moving-video POV pilot (Grok clips, Timothy), approved by Ahmad on Dec 15 2026, 9:39 AM PT
+# ("Yes, about 100 credits"). English Instagram + one English TikTok only; no YouTube (held, no studio line).
+# Its views are read after 48 h before anything changes in the daily tasks.
+hold: [en.youtube]
+en:
+  at:
+    default: "2026-12-18T02:30:00Z"    # Instagram 18:30 PT Thu Dec 17 (a free English evening slot)
+    tiktok: "2026-12-15T22:00:00Z"    # 14:00 PT Tue Dec 15, 2 h after 202-suitcase's English TikTok
+  title: "POV: You're a Coin in a Vending Machine 🪙"
+  text: |
+    POV: you're a coin, and a vending machine is about to judge you. 🪙
+    It weighs you, measures you and checks what metal you are, all while you roll. Pass, and you drop into the right tube. Fail, and it spits you straight back out.
+    Would you pass the test? 👇
+  next: "POV: you're a letter ✉️"
+  tags:
+    tiktok: "#pov #vendingmachine #howitworks #learnontiktok"
+    instagram: "#pov #vendingmachine #howitworks #engineering"
