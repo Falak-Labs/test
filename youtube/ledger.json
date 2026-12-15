@@ -346,7 +346,11 @@
   {"key": "ep193-battgauge-ar", "id": "3PhhtSpn8t8", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
   {"key": "ep194-shelflabel-ar", "id": "jFGYDAucYfw", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
   {"key": "ep195-mirage-ar", "id": "el1JONlPAzw", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
-  {"key": "ep195-mirage-q-ar", "id": "UgCUWMHyK_I", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"}
+  {"key": "ep195-mirage-q-ar", "id": "UgCUWMHyK_I", "channel": "Kef Tenbeni", "at": "2026-12-14T01:16Z"},
+  {"key": "ep196-barcode-ar", "id": "FufC_giLIz8", "channel": "Kef Tenbeni", "at": "2026-12-15T01:15Z"},
+  {"key": "ep197-autodoor-ar", "id": "4NGHarJSb3g", "channel": "Kef Tenbeni", "at": "2026-12-15T01:15Z"},
+  {"key": "ep198-irthermo-ar", "id": "LdGe--D688o", "channel": "Kef Tenbeni", "at": "2026-12-15T01:15Z"},
+  {"key": "ep197-autodoor-q-ar", "id": "NQll5Sfc07I", "channel": "Kef Tenbeni", "at": "2026-12-15T01:15Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
