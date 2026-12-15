@@ -23,7 +23,7 @@ sources:
   state:   [{format: targets-json, glob: "state/ep*.json", reasons: state/status.md},
             {format: targets-json, glob: "state/sm*.json", reasons: state/status.md}]
   youtube_ledger: youtube/ledger.json
-workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml]
+workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml, media-store-feed.yml]
 routines:      # Claude scheduled tasks (times America/Los_Angeles). Do not change or pause one without Ahmad's yes.
   # kind routine = fixed daily schedule with a stable id; kind reminder = re-arms itself after each run, so its id
   # changes every day and the hub finds it by name (match). A reminder with no next run set is a broken chain.
