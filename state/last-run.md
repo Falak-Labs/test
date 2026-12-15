@@ -1,4 +1,4 @@
-# Last posting run 2026-12-15T01:22:16+00:00
+# Last posting run 2026-12-15T02:25:13+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -319,7 +319,6 @@
 - ep173-carbattery ar.youtube: on hold in posts/ep173-carbattery.yml
 - ep174-doorcloser en.youtube: on hold in posts/ep174-doorcloser.yml
 - ep174-doorcloser ar.youtube: on hold in posts/ep174-doorcloser.yml
-- ep174-doorcloser ar.tiktok: scheduled (Tue 15 Dec 18:30 UTC) id 6b20964b48a3319c550d2f87
 - ep175-fluorescent en.youtube: on hold in posts/ep175-fluorescent.yml
 - ep175-fluorescent ar.youtube: on hold in posts/ep175-fluorescent.yml
 - ep175-fluorescent ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -412,5 +411,5 @@
 - ep201-handdryer ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep200-keytag-q ar.youtube: on hold in posts/ep200-keytag-q.yml
 - ep200-keytag-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=497; t=37909, "30d"; r=2269; t=2178644; ratelimit-policy="15m"; q=1
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=147; t=899, "24h"; r=497; t=37908, "30d"; r=2299; t=2186141; ratelimit-policy="15m"; q=1
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=487; t=34132, "30d"; r=2259; t=2174867; ratelimit-policy="15m"; q=1
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=148; t=900, "24h"; r=488; t=34132, "30d"; r=2290; t=2182366; ratelimit-policy="15m"; q=1

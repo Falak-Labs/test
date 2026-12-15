@@ -1,4 +1,4 @@
-# Post status 2026-12-15T01:22:30+00:00
+# Post status 2026-12-15T02:25:27+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -410,7 +410,7 @@
 | ep191-mixertruck | en.tiktok | sent |  | 2026-12-14T22:02:59.000Z https://tiktok.com/@congratsengineer/video/7719283348752878862 |
 | ep192-popbag | en.tiktok | sent |  | 2026-12-15T00:02:48.511Z https://tiktok.com/@congratsengineer/video/7719314269971434765 |
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
-| ep193-battgauge | en.tiktok | scheduled |  | 2026-12-15T02:00:00.000Z |
+| ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://tiktok.com/@congratsengineer/video/7719344989116943630 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | en.tiktok | scheduled |  | 2026-12-15T04:00:00.000Z |
 | ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
