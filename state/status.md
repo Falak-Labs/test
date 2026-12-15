@@ -1,4 +1,4 @@
-# Post status 2026-12-15T19:44:17+00:00
+# Post status 2026-12-15T20:11:28+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -439,7 +439,7 @@
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://tiktok.com/@congratsengineer/video/7719499870427548941 |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |
 | ep199-abs | en.tiktok | sent |  | 2026-12-15T14:04:16.652Z https://tiktok.com/@congratsengineer/video/7719530833270377742 |
-| ep199-abs | en.youtube | scheduled |  | 2026-12-16T18:30:00.000Z |
+| ep199-abs | en.youtube | scheduled |  | 2026-12-18T00:40:00.000Z |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
 | ep20-racecar | ar.tiktok | sent |  | 2026-11-12T02:17:38.813Z https://www.tiktok.com/@kef.tenbeni/video/7707103272519126285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | ar.youtube | sent |  | 2026-11-11T18:20:07.049Z https://www.youtube.com/shorts/cnyaBcVMP18 |
@@ -450,7 +450,10 @@
 | ep200-keytag | en.youtube | scheduled |  | 2026-12-17T00:30:00.000Z |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://tiktok.com/@congratsengineer/video/7719593178101320974 |
 | ep202-coin | en.tiktok | scheduled |  | 2026-12-15T22:00:00.000Z |
-| ep202-suitcase | en.tiktok | scheduled |  | 2026-12-15T20:00:00.000Z |
+| ep202-suitcase | en.tiktok | sent |  | 2026-12-15T20:02:49.681Z https://tiktok.com/@congratsengineer/video/7719623416285809933 |
+| ep203-letter | en.tiktok | scheduled |  | 2026-12-16T00:00:00.000Z |
+| ep204-carwash | en.tiktok | scheduled |  | 2026-12-16T02:00:00.000Z |
+| ep205-sodacan | en.tiktok | scheduled |  | 2026-12-16T04:00:00.000Z |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
 | ep21-cruise | ar.tiktok | sent |  | 2026-11-12T23:01:48.686Z https://www.tiktok.com/@kef.tenbeni/video/7707423795463654669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | ar.youtube | sent |  | 2026-11-12T17:01:08.447Z https://www.youtube.com/shorts/pzpI4AhsfIw |
