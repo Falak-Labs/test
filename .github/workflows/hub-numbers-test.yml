@@ -2,18 +2,8 @@ name: Hub numbers test
 # Checks the dashboard's counting rules (hub/build_status.py) on a made-up project in a temporary folder
 # (hub/build_status_selftest.py). It reads no real project, needs no secret and no network, and posts nothing.
 # Runs when the numbers builder or its test changes on a hub/ branch, or by hand.
-# TEMPORARY on this branch (taken out again before the merge): started by hand with youtube_probe on, it also asks
-# YouTube for the channels' public subscriber counts and prints what comes back (hub/youtube_probe.py, read only).
 on:
   workflow_dispatch:
-    inputs:
-      youtube_probe:
-        description: "TEMPORARY: also ask YouTube for the channels' subscriber counts and print what comes back"
-        type: boolean
-        default: false
-      rounds:
-        description: "TEMPORARY: how many rounds the probe asks"
-        default: "3"
   push:
     branches: ["hub/**"]
     paths:
@@ -28,23 +18,16 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4      # only the hub's own files (the full repo is ~6 GB)
         with:
           sparse-checkout: |
             hub
-            projects.yml
-            projects
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install --quiet pyyaml requests
+      - run: pip install --quiet pyyaml
       - name: Counting rules on a made-up project
         run: python3 hub/build_status_selftest.py
-      - name: TEMPORARY what YouTube answers (read only)
-        if: ${{ inputs.youtube_probe }}
-        env:
-          PROBE_ROUNDS: ${{ inputs.rounds }}
-        run: python3 hub/youtube_probe.py

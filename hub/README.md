@@ -89,8 +89,17 @@ one JSON:
   limit, the fullest 24 hours ahead, and every waiting post that will be refused, with the post that takes its
   place. The numbers are `BUFFER_DAILY_LIMIT` in `hub/build_status.py`; Buffer's page says they may change, and a
   project on another plan names its own in its `project.yml` (`buffer_daily_limit: {youtube: 15}`);
-- YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages
-  (no sign-in; watch hours still need the one-time OAuth per channel);
+- YouTube, all 6 channels: the latest uploads, their views and the subscriber count, from YouTube's public pages (no
+  sign-in; watch hours still need the one-time OAuth per channel). The channel page does not give the count on every
+  read: in four builds of Dec 15 2026 that were looked at, three, four, one and three of the six channels came back
+  without one, a different set each time, so the dashboard's audience total jumped and the day's saved reading was
+  whatever the last build happened to get. A channel that gives no count now keeps its last saved reading:
+  `subscribers`, with the time of that reading in `subscribers_at` (the day alone for a reading saved before Dec 15
+  2026), the mark `subscribers_stale`, and in `subscribers_error` why this build's read failed (the HTTP code, or
+  the size and title of a page that held no count). A day of `history.json` keeps the reading that one of its builds
+  made, a kept reading is never saved as a later day's, and how the count moved (`change_1d`, `change_7d`) is worked
+  out only from a reading of today. Why the page comes back without a count is not known: the reasons are collected
+  from Dec 15 2026 on, in the numbers file and in the build's log;
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
   page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
   so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
@@ -119,8 +128,10 @@ one JSON:
   for its daily limit (named while there is still time to move it), a post missing on TikTok or Instagram, an
   account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
   not run; an error once a whole turn was missed), videos that went out and were shown to almost nobody (the 3
-  newest that had time to be seen all stayed at a tenth of the ones before them), a failed workflow (a run that is
-  still going replaces an older failure), a stopped clock, a budget over its line.
+  newest that had time to be seen all stayed at a tenth of the ones before them), YouTube channels whose
+  last saved subscriber count is more than 48 hours old (one line for the hub, because the page then shows an old
+  count), a failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over
+  its line.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.

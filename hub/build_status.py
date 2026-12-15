@@ -470,15 +470,23 @@ def youtube_feed(channel_id=None, playlist=None):
 
 
 def youtube_subscribers(channel_id):
-    """Subscriber count text from the public channel page (best effort; YouTube may change the page)."""
+    """(count, None) from the channel's public page, or (None, why) when the page gave no count.
+    YouTube does not give the count on every read: in four builds of Dec 15 2026, three, four, one and three of
+    the six channels came back without one, a different set each time. So the caller keeps the last good reading
+    (keep_subscribers), and the reason goes into the numbers file instead of being lost."""
     code, text = http_get(f"https://www.youtube.com/channel/{channel_id}",
                           headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9"})
     if code != 200:
-        return None
+        return None, f"HTTP {code}" if code else "no answer"
     m = re.search(r'"subscriberCountText":\{.{0,300}?"simpleText":"([^"]+)"', text, re.S) or \
         re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', text) or \
         re.search(r'"([0-9.,]+[KMB]? subscribers?)"', text)
-    return parse_count(m.group(1)) if m else None
+    count = parse_count(m.group(1)) if m else None
+    if count is not None:
+        return count, None
+    title = re.search(r"<title[^>]*>(.*?)</title>", text, re.S)
+    words = " ".join(title.group(1).split())[:60] if title else ""
+    return None, f"no count on the page ({len(text) // 1000} KB, title: {words or 'none'})"
 
 
 def parse_count(text):
@@ -650,12 +658,16 @@ def views_summary(projects):
 
 # ---------------------------------------------------------------- history (one snapshot a day, for growth)
 
-def hub_today():
+def hub_zone():
     try:
         from zoneinfo import ZoneInfo
-        return NOW.astimezone(ZoneInfo("America/Los_Angeles")).date().isoformat()
+        return ZoneInfo("America/Los_Angeles")
     except Exception:
-        return NOW.date().isoformat()
+        return dt.timezone.utc
+
+
+def hub_today():
+    return NOW.astimezone(hub_zone()).date().isoformat()
 
 
 def load_history():
@@ -663,9 +675,57 @@ def load_history():
     return load_json(path) if os.path.exists(path) else {}
 
 
+# A channel whose last saved subscriber count is this old gets a warning: the page then shows an old reading.
+SUBSCRIBERS_LATE_HOURS = 48
+_DAY = re.compile(r"\d{4}-\d\d-\d\d")
+
+
+def reading_time(when):
+    """When a saved reading was made. A reading saved before Dec 15 2026 is known by its day alone: it counts as made
+    at the end of that day in the hub's time zone, because the day's last build wrote it."""
+    if isinstance(when, str) and _DAY.fullmatch(when):
+        try:
+            end = dt.datetime.combine(dt.date.fromisoformat(when) + dt.timedelta(days=1), dt.time(0), hub_zone())
+        except ValueError:
+            return None
+        return end.astimezone(dt.timezone.utc)
+    return parse_time(when)
+
+
+def reading_day(when):
+    """The day of a saved reading in the hub's time zone, as history names its days."""
+    if isinstance(when, str) and _DAY.fullmatch(when):
+        return when
+    t = parse_time(when)
+    return t.astimezone(hub_zone()).date().isoformat() if t else None
+
+
+def keep_subscribers(projects, hist):
+    """A channel whose page gave no subscriber count in this build keeps its newest saved reading, with the time that
+    reading was made (subscribers_at) and the mark subscribers_stale, so an old reading is never taken for a fresh
+    one. Without it the count fell out of the numbers at random, and the dashboard's audience total jumped by the
+    subscribers of whichever channels were not read."""
+    today = hub_today()
+    days = sorted((d for d in hist if d <= today and isinstance(hist[d], dict)), reverse=True)
+    for p in projects:
+        for a in p["accounts"]:
+            if a["platform"] != "youtube" or a.get("subscribers") is not None or not a.get("subscribers_error"):
+                continue                           # read in this build, or never asked (offline, no channel id)
+            key = f"{p['name']}.{a['lang']}.{a['platform']}"
+            for day in days:
+                row = hist[day].get(key)
+                n = row.get("subscribers") if isinstance(row, dict) else None
+                if isinstance(n, int) and not isinstance(n, bool):
+                    a["subscribers"], a["subscribers_at"] = n, row.get("subscribers_at") or day
+                    a["subscribers_stale"] = True
+                    break
+
+
 def update_history(projects, credits=None, tiktok=None):
     """status/history.json: {date: {account key: {subs|followers, views}}} in the hub's time zone, 120 days kept.
     The workflow fetches the last copy from the hub-status branch before the build, so the file grows day by day.
+    A day keeps the newest reading of each number that a build of that day made: a build that could not read one
+    leaves the earlier reading in place, and a reading kept from before (keep_subscribers) is never saved as today's.
     The key "_elevenlabs" keeps the day's first reading of the month's used credits with its time, and the latest.
     The key "_tiktok" keeps the latest good reading of each TikTok account (TikTok does not always answer)."""
     path = os.path.join(ROOT, "status", "history.json")
@@ -683,11 +743,15 @@ def update_history(projects, credits=None, tiktok=None):
         for a in p["accounts"]:
             key = f"{p['name']}.{a['lang']}.{a['platform']}"
             v = {k: a[k] for k in ("subscribers", "followers", "recent_views", "media_count") if a.get(k) is not None}
+            if a.get("subscribers_stale"):
+                v.pop("subscribers", None)         # kept from an earlier build: the day's own reading stays as it is
+            elif "subscribers" in v and a.get("subscribers_at"):
+                v["subscribers_at"] = a["subscribers_at"]
             typical = {r["kind"]: r["typical"] for r in a.get("reach") or [] if r.get("typical") is not None}
             if typical:                            # what a new video gets, kept by day to see it move
                 v["typical"] = typical
-            if v:
-                snap[key] = v
+            if v:                                  # added to what an earlier build of the day read, not in its place
+                snap[key] = {**(snap[key] if isinstance(snap.get(key), dict) else {}), **v}
     for day, v in hist.items():                    # a first reading without its time cannot give a daily pace
         e = v.get("_elevenlabs") if isinstance(v, dict) else None
         if day != today and isinstance(e, dict) and "first" in e and not e.get("first_at"):
@@ -712,6 +776,8 @@ def update_history(projects, credits=None, tiktok=None):
             now_v = a.get(metric)
             if now_v is None:
                 continue
+            if metric == "subscribers" and a.get("subscribers_stale") and reading_day(a.get("subscribers_at")) != today:
+                continue                           # no reading of today: how it moved since then is not known
             for label, back in (("change_1d", 1), ("change_7d", 7)):
                 target = (dt.date.fromisoformat(today) - dt.timedelta(days=back)).isoformat()
                 older = [d for d in days if d <= target]
@@ -1120,6 +1186,7 @@ def build_project(entry, online=True):
             feed = youtube_feed(acc["id"])
             if feed is None:
                 acc["youtube_feed"] = "unreachable"
+                acc["subscribers"], acc["subscribers_error"] = None, "not asked: the channel's feed gave no answer"
                 continue
             if feed:
                 top = feed[0]
@@ -1141,7 +1208,11 @@ def build_project(entry, online=True):
                     if rows[0] or rows[1]:
                         acc[kind] = {"recent": rows[0], "top": rows[1]}
                         add_reach(acc, reach_row(kind, rows[0], SETTLED_HOURS["youtube"], rows[1]))
-            acc["subscribers"] = youtube_subscribers(acc["id"])
+            acc["subscribers"], why = youtube_subscribers(acc["id"])
+            if acc["subscribers"] is not None:
+                acc["subscribers_at"] = iso(NOW)
+            else:                                   # main() puts the last good reading here (keep_subscribers)
+                acc["subscribers_error"] = why
     return {
         "name": name, "title": p.get("title") or entry.get("title"), "enabled": entry.get("enabled", True),
         "series": p.get("series"), "daily_output": p.get("daily_output"), "youtube_slot": p.get("youtube_slot"),
@@ -1155,11 +1226,15 @@ def build_project(entry, online=True):
 
 def warnings(projects, wf, budget):
     out = []
+    unread = []                                    # channels whose subscribers YouTube has not given for a long time
     for p in projects:
         if not p["enabled"]:
             continue
         for a in p["accounts"]:
             label = f"{p['title']} {a['lang']} {a['platform']}"
+            read_at = reading_time(a.get("subscribers_at")) if a.get("subscribers_stale") else None
+            if read_at and NOW - read_at > dt.timedelta(hours=SUBSCRIBERS_LATE_HOURS):
+                unread.append((read_at, f"{p['title']} {a['lang']}", a.get("subscribers_error") or "no reason kept"))
             if a["failed_24h"]:
                 reasons = sorted((a.get("fail_reasons") or {}).items(), key=lambda kv: -kv[1])
                 why = "; ".join(f"{n} x {r}" for r, n in reasons[:3]) or "no reason recorded"
@@ -1217,6 +1292,14 @@ def warnings(projects, wf, budget):
                 out.append({"level": "error" if missed else "warn", "project": p["name"],
                             "text": f"{label}: {bl['due_now']} posts wait in the backlog and the next one is {by} "
                                     f"late (one is due every {bl['gap_minutes']} min): its poster has not run"})
+    if unread:                                     # one line for the hub: the cause is YouTube's page, not a project
+        unread.sort()
+        age = NOW - unread[0][0]
+        out.append({"level": "warn", "project": "hub",
+                    "text": f"YouTube subscribers of {len(unread)} channel{'s' if len(unread) != 1 else ''} "
+                            f"({', '.join(name for _, name, _ in unread[:6])}): the last saved reading is "
+                            f"{age.days} d {age.seconds // 3600} h old, so an old count is shown "
+                            f"({unread[0][2]})"[:300]})
     for name, r in wf.items():
         going = parse_time((r.get("running") or {}).get("since"))
         if name == CLOCK_WORKFLOW:
@@ -1305,6 +1388,8 @@ def main():
     live = elevenlabs_live() if online else {}
     fresh = {h: {k: v for k, v in r.items() if k not in ("stale", "error")}
              for h, r in tt.items() if r.get("seen_at") and not r.get("stale")}
+    if online:
+        keep_subscribers(projects, load_history())
     history_days = update_history(projects, live, fresh) if online else 0
     wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]} | {CLOCK_WORKFLOW})
     wf = workflow_runs(wf_names) if online else {}
@@ -1337,6 +1422,10 @@ def main():
                 lp, np = a["last_post"] or {}, a["next_post"] or {}
                 print(f"  {a['lang']:>2} {a['platform']:<9} last {lp.get('at') or '-':<22} next {np.get('at') or '-':<22}"
                       f" 24h ok {a['posted_24h']} failed {a['failed_24h']}")
+                if a.get("subscribers") is not None or a.get("subscribers_error"):
+                    print(f"       subscribers {a['subscribers'] if a.get('subscribers') is not None else '-'}"
+                          f"{' (kept from ' + str(a.get('subscribers_at')) + ')' if a.get('subscribers_stale') else ''}"
+                          f"{': ' + a['subscribers_error'] if a.get('subscribers_error') else ''}")
                 for r in a.get("reach") or []:
                     print(f"       {r['kind']:<7} a new one gets {r['typical'] if r['typical'] is not None else '-'}"
                           f" views (last {r['videos']}: {r['views']}), best {(r['best'] or {}).get('views')}"
