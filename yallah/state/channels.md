@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-14T01:22:35+00:00
+# Yallah Say Buffer channels, checked 2026-12-15T01:34:03+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -150,6 +150,12 @@
 - ep68 ma.tiktok: sent, sent 2026-12-13T21:32:45.779Z, https://www.tiktok.com/@yallah.say/video/7718904231046040846
 - ep69 ma.instagram: sent, sent 2026-12-13T18:34:37.691Z, https://www.instagram.com/reel/Dg5iGwLhzel/
 - ep69 ma.tiktok: error, due 2026-12-13T18:31:08.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep70 ma.instagram: sent, sent 2026-12-14T13:09:48.052Z, https://www.instagram.com/reel/Dg7htBHqLJE/
+- ep70 ma.tiktok: error, due 2026-12-14T22:17:30.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep71 ma.instagram: sent, sent 2026-12-14T21:33:14.997Z, https://www.instagram.com/reel/Dg8bTbVssKA/
+- ep71 ma.tiktok: sent, sent 2026-12-14T21:33:12.043Z, https://tiktok.com/@yallah.say/video/7719275470398754061
+- ep72 ma.instagram: sent, sent 2026-12-14T18:35:34.643Z, https://www.instagram.com/reel/Dg8HA2WOnxu/
+- ep72 ma.tiktok: error, due 2026-12-14T23:01:41.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - pa: Buffer sees youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
 - pa.youtube: will post to Yalla Say 🇵🇸
 - pa.instagram: will post to yallahsaypa
@@ -300,3 +306,9 @@
 - ep68 pa.instagram: not in Buffer's lists (id 17960875455335731)
 - ep69 pa.tiktok: sent, sent 2026-12-13T16:08:14.681Z, https://www.tiktok.com/@yallahsaypa/video/7718820824903388429
 - ep69 pa.instagram: not in Buffer's lists (id 18442907641198702)
+- ep70 pa.tiktok: sent, sent 2026-12-14T11:32:15.174Z, https://tiktok.com/@yallahsaypa/video/7719120651973348622
+- ep70 pa.instagram: not in Buffer's lists (id 18215992492316851)
+- ep71 pa.tiktok: sent, sent 2026-12-14T19:08:35.207Z, https://tiktok.com/@yallahsaypa/video/7719238239365729550
+- ep71 pa.instagram: not in Buffer's lists (id 18198201913407274)
+- ep72 pa.tiktok: sent, sent 2026-12-14T16:10:48.646Z, https://tiktok.com/@yallahsaypa/video/7719192419329133838
+- ep72 pa.instagram: not in Buffer's lists (id 18157437136552309)
