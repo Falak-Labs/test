@@ -1,4 +1,4 @@
-# Post status 2026-12-15T09:44:56+00:00
+# Post status 2026-12-15T14:08:42+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -367,7 +367,7 @@
 | ep171-tuningfork | en.instagram | not created |  |  |
 | ep171-tuningfork | en.tiktok | sent |  | 2026-12-13T06:01:20.283Z https://tiktok.com/@congratsengineer/video/7718664485384359182 |
 | ep172-swampcooler | ar.instagram | not created |  |  |
-| ep172-swampcooler | ar.tiktok | scheduled |  | 2026-12-15T12:30:00.000Z |
+| ep172-swampcooler | ar.tiktok | sent |  | 2026-12-15T12:32:24.712Z https://tiktok.com/@kef.tenbeni/video/7719507331888860430 |
 | ep172-swampcooler | en.instagram | not created |  |  |
 | ep172-swampcooler | en.tiktok | sent |  | 2026-12-13T08:02:08.306Z https://tiktok.com/@congratsengineer/video/7718695544801021197 |
 | ep173-carbattery | ar.instagram | not created |  |  |
@@ -390,6 +390,9 @@
 | ep177-powerline | ar.tiktok | scheduled |  | 2026-12-16T03:30:00.000Z |
 | ep177-powerline | en.instagram | not created |  |  |
 | ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
+| ep178-mouse | ar.instagram | not created |  |  |
+| ep178-mouse | ar.tiktok | scheduled |  | 2026-12-16T06:30:00.000Z |
+| ep178-mouse | en.instagram | not created |  |  |
 | ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
 | ep179-selfcheckout | en.tiktok | sent |  | 2026-12-13T22:02:06.983Z https://tiktok.com/@congratsengineer/video/7718912016387263758 |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
@@ -426,10 +429,10 @@
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://tiktok.com/@congratsengineer/video/7719437592395074829 |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
-| ep197-autodoor | en.tiktok | scheduled |  | 2026-12-15T10:00:00.000Z |
-| ep198-irthermo | en.tiktok | scheduled |  | 2026-12-15T12:00:00.000Z |
+| ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://tiktok.com/@congratsengineer/video/7719468537017896205 |
+| ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://tiktok.com/@congratsengineer/video/7719499870427548941 |
 | ep198-irthermo | en.youtube | scheduled |  | 2026-12-16T00:20:00.000Z |
-| ep199-abs | en.tiktok | scheduled |  | 2026-12-15T14:00:00.000Z |
+| ep199-abs | en.tiktok | sent |  | 2026-12-15T14:04:16.652Z https://tiktok.com/@congratsengineer/video/7719530833270377742 |
 | ep199-abs | en.youtube | scheduled |  | 2026-12-16T18:30:00.000Z |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
 | ep20-racecar | ar.tiktok | sent |  | 2026-11-12T02:17:38.813Z https://www.tiktok.com/@kef.tenbeni/video/7707103272519126285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
