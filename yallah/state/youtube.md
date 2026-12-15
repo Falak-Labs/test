@@ -163,3 +163,7 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 ## Day 24 (Dec 14) — lessons 70–72 (Purple / Seven / "Sorry, I didn't understand." situation lesson)
 - Test 4: ma 70 cBBJbEbcKbk (5:00 PT); pa 70 hCv_UcMBXrk (3:30 PT). Both scheduled right on the first pass.
 - Lessons 71 and 72 go to Instagram and TikTok only. ma TikTok slots now 22:15 / 23:00 / 21:30 UTC (18:30 was refused as spam on Dec 13).
+
+## Day 25 (Dec 15) — lessons 73–75 (Pepper / River / "Excuse me, where is the station?" situation lesson)
+- Test 4: ma 73 tqEq0O0sd68 (5:00 PT); pa 73 luR2x1mQ0ek (3:30 PT). Both at the right time.
+- Lessons 74 and 75 go to Instagram and TikTok only. Dec 14 read-back: ma TikTok 21:30 passed, 22:15 and 23:00 refused as potential spam.
