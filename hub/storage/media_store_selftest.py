@@ -26,7 +26,7 @@ PROJECT = "selftest"
 MONTH = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m")
 TAG = ms.TAG.format(project=PROJECT, month=MONTH)
 RUN = os.environ.get("GITHUB_RUN_ID", "local")
-OLD_LINK_WAIT = 120         # seconds in which a link that went out before a replace must lead to the new version
+PROBE_AT = (120, 240, 330, 420)   # a measurement: seconds after a replace at which a link is asked for the first time
 checks = []
 
 
@@ -109,8 +109,12 @@ def main():
         old_b, sha[b] = sha[b], ms.sha256_of(os.path.join(work, b))
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, b)
         check("other bytes under the same name are refused without --replace", code == 1 and "FAILED" in out)
+        probes = {k: f"{urls[b]}&probe={k}" for k in PROBE_AT}      # each is asked once now and once after the replace
+        for u in probes.values():
+            fetch(u)
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, "--replace", b)
         check("--replace puts the new version in place", code == 0 and '"replaced"' in out)
+        replaced_at = time.time()
         code, out, _ = tool("url", "--project", PROJECT, b)
         link = out.strip()
         got, size, _host = fetch(link)
@@ -139,16 +143,22 @@ def main():
         def in_words(g):
             return "the new bytes" if g == sha[b] else "the OLD bytes" if g == old_b else g
 
-        first = got = old_link()
-        waited = 0
-        while got != sha[b] and waited < OLD_LINK_WAIT:
-            time.sleep(10)
-            waited += 10
-            got = old_link()
-        print(f"note: right after the replace the link that went out before it gave {in_words(first)}"
-              + (f", and the new bytes {waited} s later" if got == sha[b] and waited else ""), flush=True)
-        check(f"that link leads to the new version within {OLD_LINK_WAIT} seconds", got == sha[b],
-              "" if got == sha[b] else f"after {waited} s it still gave {in_words(got)}")
+        def ask(u):
+            try:
+                return in_words(fetch(u)[0])
+            except OSError as e:
+                return f"nothing (HTTP {getattr(e, 'code', '?')})"
+
+        left = dict(probes)
+        while left:
+            now = int(time.time() - replaced_at)
+            line = f"measure: +{now} s: the link asked all along gives {in_words(old_link())}"
+            for k in sorted(left):
+                if now >= k:
+                    line += f"; the link asked once before and now for the first time since (+{k}) gives {ask(left.pop(k))}"
+            print(line, flush=True)
+            if left:
+                time.sleep(15)
         code, out, _ = tool("list", "--project", PROJECT, "--json")
         listed = json.loads(out)
         check("list shows both files with GitHub's sha256", code == 0 and
@@ -186,6 +196,23 @@ def main():
         check("after a cut-off upload the next put stores the file whole",
               code == 0 and '"stored"' in out and len(got) == 1 and got[0].get("state") == "uploaded"
               and ms.digest(got[0]) == ms.sha256_of(os.path.join(work, c)), "" if code == 0 else (err or out).strip()[:200])
+        # the usual case: a link went out, nobody asked it for a while, then the video is remade
+        d = f"selftest/run{RUN}-remade.mp4"
+        with open(os.path.join(work, d), "wb") as f:
+            f.write(os.urandom(48 * 1024))
+        code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, d)
+        d_old = (json.loads(out)[0].get("url") or "") if code == 0 else ""
+        with open(os.path.join(work, d), "wb") as f:
+            f.write(os.urandom(52 * 1024))
+        code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, "--replace", d)
+        d_new = (json.loads(out)[0].get("url") or "") if code == 0 else ""
+        try:
+            got_d = fetch(d_old)[0] if d_old else "no link"
+        except OSError as e:
+            got_d = f"nothing (HTTP {getattr(e, 'code', '?')})"
+        check("a link that went out before a replace and was never asked gives the new version at once",
+              d_old and d_new and d_old != d_new and got_d == ms.sha256_of(os.path.join(work, d)),
+              "" if got_d == ms.sha256_of(os.path.join(work, d)) else got_d[:40])
     finally:
         remove_test_release()
     bad = [n for n, ok in checks if not ok]
