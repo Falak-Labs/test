@@ -43,6 +43,7 @@ the changes listed under "What changed from the plan".
 | `hub/clock.py`, `hub/clock.json` | The hub's clock and its table: which workflow starts every how many minutes | Hub (a lead agent asks the hub to add its job) |
 | `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
 | `hub/storage/media_store.py` | The temporary public copy: big files as release files instead of commits | every build and posting job |
+| `hub/storage/store_feed.py` | Gives every new video its copy in the media store, whoever made the video | GitHub Actions `media-store-feed.yml` |
 | `hub/storage/inventory.py` | Measures every branch (files and sizes by kind) through the GitHub API | Hub, on demand |
 | `hub/storage/history_report.py` | Read-only: what the history weighs with and without media (for the shrink plan) | runs on his computer, on demand |
 
@@ -249,6 +250,24 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
 - The computer holds no GitHub token, so its receipt is carried to the repo by a short daily hub check-in.
 - A project switches side by side: first `put` next to the old commit, then post from the store link with the old
   link as `--fallback`, then stop committing the file (ignore rule), and only then let `cleanup` run.
+- Who puts a video in the store: the hub, not the job that made the video. `hub/storage/store_feed.py` (workflow
+  "Media store feed", `media-store-feed.yml`) compares a project's video folder as it is now with the folder as it
+  was 3 days ago, and stores every video that came or changed there and that the store does not hold with its
+  size. The bytes are fetched from git by the file's id and checked against that id, stored by the same code as
+  `put --replace` (the branch is the truth), and the new link is asked once without a sign-in. Which job, pull
+  request or person put the video on the branch plays no part. That was the gap of Dec 15 2026: until then one
+  step of `produce.yml` fed the store, the new POV builds no longer went through `produce.yml`, and twelve videos
+  (builds 202 to 205 and three Arabic question cuts) had no copy while nothing noticed.
+  `python3 hub/storage/store_feed.py plan --project build-it` says what a run would store and reads only. A run
+  that finds the folder as it was costs four reads of the API, and a video that is already there costs no
+  download. One run takes at most 40 files and 1,500 MB; the rest waits for the next run. A video that cannot be
+  fetched, stored or reached by its link fails the run, and the dashboard then shows the failed run. A video of
+  exactly the same size as the stored version is not noticed as new (a poster is safe all the same: it compares
+  the sha256). Its self-test (`store_feed_selftest.py`, a made-up GitHub on the runner) runs when the tool
+  changes on a hub/ branch and when the workflow is started with `plan_only`.
+- To mind before `store-links.txt` names more posts: a new version of a video replaces the stored file, and the
+  `?v=` id in its link changes with it. A post that already waits at Buffer with the old link would then find
+  nothing when it is due. So a video that is remade after its handover needs its post handed over again.
 - Which posts take the store link is the hub's own list, `hub/storage/store-links.txt`. One line names a project, a
   posts file and a target (`build-it ep131-velcro en.tiktok`; a star stands for every posts file or every target).
   A poster asks `store_links.pick(...)` for each post and gets the store's link only when a line names the post,
@@ -268,7 +287,7 @@ Where each project builds its public link today, which is where a store link goe
 
 | Project | Finished video lands | Link built by | Read by |
 |---|---|---|---|
-| Build-It | `media/*.mp4` on main, and since Dec 11 2026 a copy in the store (`produce.yml`, job collect, then a Pages build) | `scripts/post.py` `media_url()`: the store's link for a post that `store-links.txt` names; else Pages, else raw. It needs the file in the checkout for its size and its sha256 | Buffer (`post.py`; `requeue.py` and `move_up.py` ask the old way), Instagram (`ig.py`, the old way), the YouTube sheet (`yt_meta.py`, raw link) |
+| Build-It | `media/*.mp4` on main, and a copy in the store: since Dec 11 2026 by `produce.yml` (job collect, then a Pages build) for the builds it makes, since Dec 15 2026 by "Media store feed" for every video, whoever committed it | `scripts/post.py` `media_url()`: the store's link for a post that `store-links.txt` names; else Pages, else raw. It needs the file in the checkout for its size and its sha256 | Buffer (`post.py`; `requeue.py` and `move_up.py` ask the old way), Instagram (`ig.py`, the old way), the YouTube sheet (`yt_meta.py`, raw link) |
 | Yallah Say | branch `yallah-media` (`yallah/save_videos.sh`) | `yallah/post_due.py` `video_url()`: `raw_base` of `yallah/config.json`, or the full link a queue entry carries | Buffer and Instagram (`post_due.py`), the long videos (`yallah/kit/tools/mklong.py` reads the Shorts by raw link) |
 | The Dark Told Me | Higgsfield CDN, never in git | `yallah/post_due.py` and `scary/ig_post.py` with `raw_base` of `scary/config.json` | Buffer, Instagram. Nothing to switch: the computer copies from the CDN |
 | Islamic | branch `isl-out`, one commit, kept 4 days (`islamic-render.yml`) | `raw_base` of `islamic-post/config.json` | the YouTube Studio route. Already temporary |
