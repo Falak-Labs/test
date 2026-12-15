@@ -13,13 +13,21 @@
   },
   "en.instagram": {
    "via": "ig-direct",
-   "lastError": "container ERROR: Error: Media upload has failed with error code 2207077",
-   "triedAt": "2026-12-15T16:45:26+00:00"
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18142627894634214",
+   "link": "https://www.instagram.com/reel/Dg-v9Teq7sv/",
+   "sentAt": "2026-12-15T19:12:21+00:00",
+   "dueAt": "2026-12-11T19:00:00+00:00"
   },
   "ar.instagram": {
    "via": "ig-direct",
-   "lastError": "container ERROR: Error: Media upload has failed with error code 2207077",
-   "triedAt": "2026-12-15T16:45:26+00:00"
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18345154723278598",
+   "link": "https://www.instagram.com/reel/Dg-wF4cpYDH/",
+   "sentAt": "2026-12-15T19:13:22+00:00",
+   "dueAt": "2026-12-11T14:00:00+00:00"
   },
   "ar.tiktok": {
    "id": "6b218ef28d03dfd0b222575e",
