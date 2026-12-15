@@ -1,4 +1,4 @@
-# Post status 2026-12-15T06:45:33+00:00
+# Post status 2026-12-15T07:21:03+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -383,6 +383,7 @@
 | ep175-fluorescent | en.instagram | not created |  |  |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
 | ep176-container | ar.instagram | not created |  |  |
+| ep176-container | ar.tiktok | scheduled |  | 2026-12-16T00:30:00.000Z |
 | ep176-container | en.instagram | not created |  |  |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
 | ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
