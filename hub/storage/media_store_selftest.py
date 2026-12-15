@@ -105,7 +105,7 @@ def main():
         check("the same file again is not uploaded twice", code == 0 and '"already there"' in out)
         with open(os.path.join(work, b), "wb") as f:
             f.write(os.urandom(70 * 1024))
-        sha[b] = ms.sha256_of(os.path.join(work, b))
+        old_b, sha[b] = sha[b], ms.sha256_of(os.path.join(work, b))
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, b)
         check("other bytes under the same name are refused without --replace", code == 1 and "FAILED" in out)
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, "--replace", b)
@@ -122,6 +122,16 @@ def main():
         # while (first seen Dec 10 2026), which is why every link the store hands out carries the version
         fresh = fetch(link.split("?")[0])[0] == sha[b]
         print("note: right after the replace the bare link gave the " + ("new bytes" if fresh else "OLD bytes"), flush=True)
+        # a link that went out before the replace (a post that waits at Buffer has it): its address is the release
+        # and the name, and its mark is the old version's. It must go on leading to the file, never to nothing.
+        try:
+            got = fetch(urls[b])[0]
+        except OSError as e:
+            got = f"no file (HTTP {getattr(e, 'code', '?')}, {type(e).__name__})"
+        gave = "the new bytes" if got == sha[b] else "the OLD bytes" if got == old_b else got
+        check("a link that went out before the replace still leads to the file", got in (sha[b], old_b), gave)
+        check("that link and the new one differ only in their mark",
+              urls[b].split("?")[0] == link.split("?")[0] and urls[b] != link, link.split("/")[-1])
         code, out, _ = tool("list", "--project", PROJECT, "--json")
         listed = json.loads(out)
         check("list shows both files with GitHub's sha256", code == 0 and
