@@ -211,9 +211,10 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
 - A file keeps its repo path as its name (`main__media__ep131-velcro-en.mp4`), so the computer files it exactly
   where the same file went when it came from git, and no poster has to learn a new naming.
 - `put` checks what GitHub stored (size and sha256) and never replaces other bytes without `--replace`.
-- A new version first waits next to the old one (`<name>.hub-part`) and takes its place only once it is stored and
-  checked, so a failed upload never leaves the store without the file. A half-finished upload of a cancelled run
-  is cleared away by the next `put`, and an upload whose answer got lost is recognised by its bytes.
+- A new version first waits next to the old one (`<name>.hub-part`, in the release that holds the old one) and
+  takes its place only once it is stored and checked, so a failed upload never leaves the store without the file.
+  A half-finished upload of a cancelled run is cleared away by the next `put`, and an upload whose answer got
+  lost is recognised by its bytes.
 - Every link carries `?v=<id of this version>`: right after a file is replaced the bare link can still give the old
   bytes for a while (seen on GitHub, Dec 10 2026).
 - In a workflow: `permissions: contents: write` and `env: GH_TOKEN: ${{ github.token }}`. No other secret.
@@ -271,9 +272,18 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
   exactly the same size as the stored version is not noticed as new (a poster is safe all the same: it compares
   the sha256). Its self-test (`store_feed_selftest.py`, a made-up GitHub on the runner) runs when the tool
   changes on a hub/ branch and when the workflow is started with `plan_only`.
-- To mind before `store-links.txt` names more posts: a new version of a video replaces the stored file, and the
-  `?v=` id in its link changes with it. A post that already waits at Buffer with the old link would then find
-  nothing when it is due. So a video that is remade after its handover needs its post handed over again.
+- A video that is remade while a post with its store link waits at Buffer: the new version takes the place of the
+  stored file under the same name in the same release, also when the month has changed since, so the link that is
+  already out keeps its address and leads to the new version. The `?v=` mark is no part of the address: GitHub
+  gives the same file for the true mark, a made-up one and none (checked on a stored video, Dec 15 2026). One
+  limit, measured in four runs of "Media store test" on Dec 15 2026: a link that was asked shortly before the swap
+  is still answered the old way for a while. It gave nothing (HTTP 404) right after the swap in one run, and the
+  old bytes for under 20 seconds in one and for a little over 2 minutes in two. Asking again did not keep that
+  alive. A link that was never asked, or last asked 4 minutes or more before, gave the new version at once, and
+  the test checks the first of these. What Buffer shows or sends when the bytes behind a waiting post's link
+  change is not tested: a post that must carry the new version is handed over again. (Until Dec 15 2026 a new
+  version that came in a later month moved to that month's release, and the old link then found nothing for
+  good.)
 - Which posts take the store link is the hub's own list, `hub/storage/store-links.txt`. One line names a project, a
   posts file and a target (`build-it ep131-velcro en.tiktok`; a star stands for every posts file or every target).
   A poster asks `store_links.pick(...)` for each post and gets the store's link only when a line names the post,

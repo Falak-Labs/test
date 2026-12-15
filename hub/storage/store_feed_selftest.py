@@ -18,6 +18,7 @@ import re
 import sys
 import tempfile
 import threading
+import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlsplit
 
@@ -26,6 +27,7 @@ TOKEN = "ghs_selftest0123456789SECRET"
 NOW = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
 MONTH = NOW.strftime("%Y-%m")
 TAG, OTHER = f"hub-media-build-it-{MONTH}", f"hub-media-yallah-say-{MONTH}"
+LAST = "hub-media-build-it-" + (NOW.replace(day=1) - dt.timedelta(days=1)).strftime("%Y-%m")
 GIT, TREES, COMMITS, RELEASES, FILES = {}, {}, [], [], {}
 MODE, HITS, BASE, IDS, RESULTS, WORK, LYING = {}, [], [""], [9000], [], [None], []
 
@@ -261,6 +263,17 @@ def world():
                            dict(asset(TAG, name_of("media/new1-ar.mp4"), b""), state="starter")]),
         release(502, OTHER, [asset(OTHER, name_of("media/new2-en.mp4"), N3)])]             # another project's
     HITS[:] = []
+
+
+def month_ago():
+    """The same world one month on: everything the project stored lies in last month's release, and this month has
+    none yet. Returns that release."""
+    world()
+    r = next(r for r in RELEASES if r["tag_name"] == TAG)
+    r["tag_name"] = LAST
+    for a in r["assets"]:
+        a["browser_download_url"] = f"{BASE[0]}/o/r/releases/download/{LAST}/{a['name']}"
+    return r
 
 
 def stored_now(tag=TAG):
@@ -501,6 +514,55 @@ def main():
         code, j, text = run(SF, "plan", "--project", "build-it")
         check("a folder GitHub cannot list in one piece fails the run",
               code == 1 and "too big for GitHub to list" in text, text)
+
+        # ---- a video is remade after the month has changed: its link's address must stay as it is
+        keep = name_of("media/keep-en.mp4")
+        r = month_ago()
+        old = next(a for a in r["assets"] if a["name"] == keep)
+        old_link = f"{old['browser_download_url']}?v={old['id']}"       # what a waiting post at Buffer was given
+        code, j, text = run(SF, "run", *base, "--max-files", "1")
+        printed.append(text)
+        row = ((j or {}).get("rows") or [{}])[0]
+        check("a remade video takes its place in the release of its old version, also in a new month",
+              code == 0 and row.get("path") == "media/keep-en.mp4" and row.get("result") == "replaced"
+              and row.get("release") == LAST and stored_now(LAST).get(keep) == K2, text)
+        check("and no release of the new month is made for it",
+              [x["tag_name"] for x in RELEASES] == ["ai-media", LAST, OTHER]
+              and not any(h[1] == "POST" and h[2] == "/repos/o/r/releases" for h in HITS),
+              [x["tag_name"] for x in RELEASES])
+        check("its new link has the address of the old one, only the mark is new",
+              str(row.get("url")).split("?")[0] == old_link.split("?")[0] and row.get("url") != old_link,
+              (old_link, row.get("url")))
+        try:
+            with urllib.request.build_opener(urllib.request.ProxyHandler({})).open(old_link, timeout=20) as got:
+                gave = got.read()
+        except OSError as e:
+            gave = f"no file ({type(e).__name__} {getattr(e, 'code', '')})"
+        check("so the link that went out before the remake leads to the new version", gave == K2,
+              gave if isinstance(gave, str) else f"{len(gave)} bytes")
+        code, j, text = run(SF, "run", *base)
+        check("videos that are new in the new month go to the new month's release, which is made then",
+              code == 0 and j and [(x["path"], x["result"], x["release"]) for x in j["rows"]]
+              == [(p, "stored", TAG) for p in need_all[1:]]
+              and sorted(stored_now(TAG)) == sorted(name_of(p) for p in need_all[1:])
+              and sorted(stored_now(LAST)) == sorted(name_of(p) for p in (
+                  "media/keep-en.mp4", "media/there-en.mp4", "media/stored-en.mp4")), text)
+        r = month_ago()
+        RELEASES.append(release(503, TAG, [asset(TAG, keep + ".hub-part", K2)]))     # left by a run that was cut off
+        code, j, text = run(SF, "run", *base, "--max-files", "1")
+        row = ((j or {}).get("rows") or [{}])[0]
+        check("a waiting copy in another release is not taken for it: the new version goes next to the old one",
+              code == 0 and row.get("result") == "replaced" and row.get("release") == LAST
+              and stored_now(LAST).get(keep) == K2 and len([h for h in HITS if h[0] == "upload"]) == 1
+              and not any(n.endswith(".hub-part") for t in (TAG, LAST) for n in ids(t)), text)
+        r = month_ago()
+        r["assets"].append(asset(LAST, keep + ".hub-part", K2))
+        code, j, text = run(SF, "run", *base, "--max-files", "1")
+        row = ((j or {}).get("rows") or [{}])[0]
+        check("a waiting copy with the new bytes next to the old version takes its place with no second upload",
+              code == 0 and row.get("result") == "replaced" and row.get("release") == LAST
+              and stored_now(LAST).get(keep) == K2 and not [h for h in HITS if h[0] == "upload"]
+              and not any(n.endswith(".hub-part") for n in ids(LAST)), text)
 
         # ---- other folders, endings, wrong words
         world()

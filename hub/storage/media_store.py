@@ -21,6 +21,11 @@ Rules this tool keeps:
   * A new version first waits next to the old one ("<name>.hub-part") and takes its place only once it is stored and
     checked, so a failed upload never leaves the store without the file. A half-finished upload of an earlier run
     is cleared away, and an upload whose answer got lost is recognised by its bytes.
+  * A new version stays in the release that holds the old one, also when the month has changed since. A link's
+    address is the release and the name (GitHub gives the same file whatever "?v=" says), so a link that is
+    already out, at Buffer for a waiting post, leads to the new version. Only a link that was asked in the
+    minutes before the swap is still answered the old way for a while: the old bytes or nothing, for up to a
+    little over 2 minutes when measured on Dec 15 2026.
   * cleanup deletes nothing without --apply, and with it only a file that the computer's receipt lists with the
     same sha256 AND that the project's own list says is posted AND that is older than --min-age-days.
   * The token comes from the environment (GH_TOKEN or GITHUB_TOKEN) and is never printed. In GitHub Actions use the
@@ -276,7 +281,10 @@ def put_one(args, idx, box, local, repo_path):
         remove(a, f"a half-finished upload of {name}")              # an earlier run was cut off in the middle
     good = [x for x in idx.get(name, []) if is_whole(x[1])]
     waiting = idx.get(part, [])
-    ready = next((x for x in waiting if same_bytes(x[1], size, sha)), None)
+    # a new version stays in the release of the old one: the address of a link that is already out must not change
+    old_home = good[0][0] if good else None
+    ready = next((x for x in waiting if same_bytes(x[1], size, sha)
+                  and (old_home is None or x[0].get("id") == old_home.get("id"))), None)
 
     def clear_waiting(keep=None):
         for _r, a in waiting:
@@ -293,9 +301,12 @@ def put_one(args, idx, box, local, repo_path):
         idx[name] = good
         raise Fail(f"{name} is already stored with other bytes in {good[0][0]['tag_name']}; "
                    "use --replace to put the new version in its place")
-    if not box.get("rel"):
-        box["rel"] = release_for(args.project, box["month"])
-    rel = box["rel"]
+    if old_home or ready:
+        rel = old_home or ready[0]
+    else:
+        if not box.get("rel"):
+            box["rel"] = release_for(args.project, box["month"])
+        rel = box["rel"]
     if not good and not ready:
         clear_waiting()
         new, home = upload(rel, name, local, size, sha), rel

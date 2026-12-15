@@ -3,8 +3,9 @@
 
 It stores two made-up files in a release of its own ("hub-media-selftest-<month>"), fetches them through their
 public links without any sign-in, compares every byte, replaces one, runs the cleanup rules, cuts an upload off in
-the middle to see that the name is not blocked afterwards, and at the end removes its own test release and tag
-whatever happened before. Run by the workflow "Media store test".
+the middle to see that the name is not blocked afterwards, sees that a link which went out before a replace leads to
+the new version, and at the end removes its own test release and tag whatever happened before. Run by the workflow
+"Media store test".
 """
 import datetime as dt
 import hashlib
@@ -105,7 +106,7 @@ def main():
         check("the same file again is not uploaded twice", code == 0 and '"already there"' in out)
         with open(os.path.join(work, b), "wb") as f:
             f.write(os.urandom(70 * 1024))
-        sha[b] = ms.sha256_of(os.path.join(work, b))
+        old_b, sha[b] = sha[b], ms.sha256_of(os.path.join(work, b))
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, b)
         check("other bytes under the same name are refused without --replace", code == 1 and "FAILED" in out)
         code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, "--replace", b)
@@ -122,6 +123,22 @@ def main():
         # while (first seen Dec 10 2026), which is why every link the store hands out carries the version
         fresh = fetch(link.split("?")[0])[0] == sha[b]
         print("note: right after the replace the bare link gave the " + ("new bytes" if fresh else "OLD bytes"), flush=True)
+        # a link that went out before the replace (a post that waits at Buffer has it): its address is the release
+        # and the name, so it leads to the new version. But GitHub goes on answering a link the old way for a while
+        # when it was asked shortly before the replace, as this one was. Measured here on Dec 15 2026 (runs
+        # 49643000994, 49643448886, 49644152989, 49645435868): nothing (HTTP 404) right after the replace in one run,
+        # the old bytes for under 20 seconds in one and for a little over 2 minutes in two. Asking again did not
+        # keep that alive, and a link last asked 4 minutes or more before gave the new bytes. So this is a note,
+        # and the check on the usual case (a link nobody asked) is at the end of the test.
+        check("the link that went out before the replace and the new one differ only in their mark",
+              urls[b].split("?")[0] == link.split("?")[0] and urls[b] != link, link.split("/")[-1])
+
+        try:
+            got = fetch(urls[b])[0]
+        except OSError as e:
+            got = f"nothing (HTTP {getattr(e, 'code', '?')})"
+        print("note: right after the replace the link that was asked just before it gave "
+              + ("the new bytes" if got == sha[b] else "the OLD bytes" if got == old_b else got), flush=True)
         code, out, _ = tool("list", "--project", PROJECT, "--json")
         listed = json.loads(out)
         check("list shows both files with GitHub's sha256", code == 0 and
@@ -159,6 +176,24 @@ def main():
         check("after a cut-off upload the next put stores the file whole",
               code == 0 and '"stored"' in out and len(got) == 1 and got[0].get("state") == "uploaded"
               and ms.digest(got[0]) == ms.sha256_of(os.path.join(work, c)), "" if code == 0 else (err or out).strip()[:200])
+        # the usual case: a link went out (a post waits at Buffer with it), nobody asked it since, and then the
+        # video is remade. That link must lead to the new version at once.
+        d = f"selftest/run{RUN}-remade.mp4"
+        with open(os.path.join(work, d), "wb") as f:
+            f.write(os.urandom(48 * 1024))
+        code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, d)
+        d_old = (json.loads(out)[0].get("url") or "") if code == 0 else ""
+        with open(os.path.join(work, d), "wb") as f:
+            f.write(os.urandom(52 * 1024))
+        code, out, _ = tool("put", "--project", PROJECT, "--month", MONTH, "--root", work, "--replace", d)
+        d_new = (json.loads(out)[0].get("url") or "") if code == 0 else ""
+        try:
+            got = fetch(d_old)[0] if d_old else "no link"
+        except OSError as e:
+            got = f"nothing (HTTP {getattr(e, 'code', '?')})"
+        check("a link that went out before a replace and was never asked gives the new version at once",
+              d_old and d_new and d_old != d_new and got == ms.sha256_of(os.path.join(work, d)),
+              "" if got == ms.sha256_of(os.path.join(work, d)) else got[:40])
     finally:
         remove_test_release()
     bad = [n for n, ok in checks if not ok]
