@@ -1,4 +1,4 @@
-# Post status 2026-12-15T16:38:16+00:00
+# Post status 2026-12-15T18:01:14+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -404,6 +404,8 @@
 | ep18-metro | en.instagram | sent |  | 2026-11-10T17:51:09.817Z https://www.instagram.com/reel/Dfke2nNBVnL/ |
 | ep18-metro | en.tiktok | sent |  | 2026-11-12T02:19:42.556Z https://www.tiktok.com/@congratsengineer/video/7707103512072572173?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
+| ep180-moonlander | ar.instagram | not created |  |  |
+| ep180-moonlander | en.instagram | not created |  |  |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://tiktok.com/@congratsengineer/video/7718943037551824141 |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://tiktok.com/@congratsengineer/video/7718973841095068958 |
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://tiktok.com/@congratsengineer/video/7719004654020988191 |
