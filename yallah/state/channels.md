@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-15T01:34:03+00:00
+# Yallah Say Buffer channels, checked 2026-12-15T20:45:35+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -156,6 +156,14 @@
 - ep71 ma.tiktok: sent, sent 2026-12-14T21:33:12.043Z, https://tiktok.com/@yallah.say/video/7719275470398754061
 - ep72 ma.instagram: sent, sent 2026-12-14T18:35:34.643Z, https://www.instagram.com/reel/Dg8HA2WOnxu/
 - ep72 ma.tiktok: error, due 2026-12-14T23:01:41.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep73 ma.instagram: sent, sent 2026-12-15T13:10:18.751Z, https://www.instagram.com/reel/Dg-Gi0cBIgP/
+- ep73 ma.tiktok: scheduled, due 2026-12-15T22:16:17.000Z
+- ep74 ma.instagram: scheduled, due 2026-12-15T21:30:40.000Z
+- ep74 ma.tiktok: scheduled, due 2026-12-15T21:32:28.000Z
+- ep75 ma.instagram: sent, sent 2026-12-15T18:35:37.394Z, https://www.instagram.com/reel/Dg-rzrCyrz2/
+- ep75 ma.tiktok: scheduled, due 2026-12-15T23:00:40.000Z
+- pilot1 ma.instagram: sent, sent 2026-12-15T20:09:20.414Z, https://www.instagram.com/reel/Dg-2cfch46T/
+- pilot1 ma.tiktok: error, due 2026-12-15T20:02:16.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - pa: Buffer sees youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
 - pa.youtube: will post to Yalla Say 🇵🇸
 - pa.instagram: will post to yallahsaypa
@@ -312,3 +320,9 @@
 - ep71 pa.instagram: not in Buffer's lists (id 18198201913407274)
 - ep72 pa.tiktok: sent, sent 2026-12-14T16:10:48.646Z, https://tiktok.com/@yallahsaypa/video/7719192419329133838
 - ep72 pa.instagram: not in Buffer's lists (id 18157437136552309)
+- ep73 pa.tiktok: sent, sent 2026-12-15T11:34:44.552Z, https://tiktok.com/@yallahsaypa/video/7719492068602596622
+- ep73 pa.instagram: not in Buffer's lists (id 18129069739906831)
+- ep74 pa.tiktok: sent, sent 2026-12-15T19:08:35.270Z, https://tiktok.com/@yallahsaypa/video/7719609475371437326
+- ep74 pa.instagram: not in Buffer's lists (id 17919349146665553)
+- ep75 pa.tiktok: sent, sent 2026-12-15T16:11:00.606Z, https://tiktok.com/@yallahsaypa/video/7719563659843767566
+- ep75 pa.instagram: not in Buffer's lists (id 18189453115422053)
