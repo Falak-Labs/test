@@ -1,4 +1,4 @@
-# Post status 2026-12-15T04:49:57+00:00
+# Post status 2026-12-15T06:45:33+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -359,7 +359,7 @@
 | ep17-vending | en.tiktok | sent |  | 2026-11-12T02:18:42.138Z https://www.tiktok.com/@congratsengineer/video/7707103247839841549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep17-vending | en.youtube | sent |  | 2026-11-11T17:50:08.700Z https://www.youtube.com/shorts/yL0AveYu6Pk |
 | ep170-ups | ar.instagram | not created |  |  |
-| ep170-ups | ar.tiktok | scheduled |  | 2026-12-15T06:30:00.000Z |
+| ep170-ups | ar.tiktok | sent |  | 2026-12-15T06:31:00.842Z https://tiktok.com/@kef.tenbeni/video/7719414349328043278 |
 | ep170-ups | en.instagram | not created |  |  |
 | ep170-ups | en.tiktok | sent |  | 2026-12-13T04:02:25.766Z https://tiktok.com/@congratsengineer/video/7718633592657628429 |
 | ep171-tuningfork | ar.instagram | not created |  |  |
@@ -382,6 +382,8 @@
 | ep175-fluorescent | ar.tiktok | scheduled |  | 2026-12-15T21:30:00.000Z |
 | ep175-fluorescent | en.instagram | not created |  |  |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
+| ep176-container | ar.instagram | not created |  |  |
+| ep176-container | en.instagram | not created |  |  |
 | ep176-container | en.tiktok | sent |  | 2026-12-13T16:03:03.297Z https://tiktok.com/@congratsengineer/video/7718819479408381198 |
 | ep177-powerline | en.tiktok | sent |  | 2026-12-13T18:04:52.339Z https://tiktok.com/@congratsengineer/video/7718850555480755469 |
 | ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
@@ -416,7 +418,7 @@
 | ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://tiktok.com/@congratsengineer/video/7719344989116943630 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://tiktok.com/@congratsengineer/video/7719375809403751693 |
-| ep195-mirage | en.tiktok | scheduled |  | 2026-12-15T06:00:00.000Z |
+| ep195-mirage | en.tiktok | sent |  | 2026-12-15T06:02:29.903Z https://tiktok.com/@congratsengineer/video/7719406665438711053 |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | en.tiktok | scheduled |  | 2026-12-15T08:00:00.000Z |
 | ep196-barcode | en.youtube | scheduled |  | 2026-12-15T18:20:00.000Z |
