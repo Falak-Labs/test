@@ -1,4 +1,4 @@
-# Post status 2026-12-15T00:15:44+00:00
+# Post status 2026-12-15T01:22:30+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -345,7 +345,7 @@
 | ep167-sonar | en.instagram | not created |  |  |
 | ep167-sonar | en.tiktok | sent |  | 2026-12-12T22:02:34.685Z https://tiktok.com/@congratsengineer/video/7718540969922153741 |
 | ep168-stiletto | ar.instagram | not created |  |  |
-| ep168-stiletto | ar.tiktok | scheduled |  | 2026-12-15T00:30:00.000Z |
+| ep168-stiletto | ar.tiktok | sent |  | 2026-12-15T00:31:41.102Z https://tiktok.com/@kef.tenbeni/video/7719321683231788301 |
 | ep168-stiletto | en.instagram | not created |  |  |
 | ep168-stiletto | en.tiktok | sent |  | 2026-12-13T00:02:43.159Z https://tiktok.com/@congratsengineer/video/7718571853018631437 |
 | ep169-rangehood | ar.instagram | not created |  |  |
@@ -375,6 +375,7 @@
 | ep173-carbattery | en.instagram | not created |  |  |
 | ep173-carbattery | en.tiktok | sent |  | 2026-12-13T10:01:58.974Z https://tiktok.com/@congratsengineer/video/7718726425137761550 |
 | ep174-doorcloser | ar.instagram | not created |  |  |
+| ep174-doorcloser | ar.tiktok | scheduled |  | 2026-12-15T18:30:00.000Z |
 | ep174-doorcloser | en.instagram | not created |  |  |
 | ep174-doorcloser | en.tiktok | sent |  | 2026-12-13T12:03:24.117Z https://tiktok.com/@congratsengineer/video/7718757348361161998 |
 | ep175-fluorescent | en.tiktok | sent |  | 2026-12-13T14:02:36.000Z https://tiktok.com/@congratsengineer/video/7718788290081541390 |
