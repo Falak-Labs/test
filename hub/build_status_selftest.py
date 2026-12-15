@@ -40,8 +40,15 @@ by its poster's own rules, and the other platforms are counted as before.
     a waiting post that will find the channel full at its time is named before it fails, with the post that takes
     its place. A refused post does not count, a post that its project sends straight to the platform does not count,
     a held post does not count, a post not handed to Buffer yet does, and a project can name its own limit
+  - YouTube does not give a channel's subscriber count on every read (whole builds of a made-up hub, with a stand-in
+    for the network): a channel that gave none keeps its last saved reading, with the time of that reading, a mark
+    and the reason, so the audience total does not jump; a day keeps the reading that one of its builds made, and a
+    reading kept from an earlier day is never saved as today's or used to say how the count moved; a channel whose
+    last saved reading is two days old raises one line
 """
+import contextlib
 import datetime as dt
+import io
 import json
 import os
 import shutil
@@ -284,6 +291,233 @@ def limit_fixture(root, own_limit=None, table=True):
     bs.ROOT = root
     bs._REPO_FILES.clear()
     bs._REASONS.clear()
+
+
+# A made-up channel page for each of the two forms of the count that the hub's reader looks for, and one without it
+YT_OLD_PAGE = ('<html><head><title>En - YouTube</title></head><script>var ytInitialData = {"header":'
+               '{"c4TabbedHeaderRenderer":{"subscriberCountText":{"accessibility":{"accessibilityData":{"label":'
+               '"76 subscribers"}},"simpleText":"76 subscribers"}}}};</script></html>')
+YT_NEW_PAGE = ('<html><head><title>Ar - YouTube</title></head><script>var ytInitialData = {"header":'
+               '{"pageHeaderRenderer":{"metadataParts":[{"text":{"content":"%s subscribers"}},{"text":{"content":'
+               '"54 videos"}}]}}};</script></html>')
+YT_NO_COUNT = "<html><head><title>Before you continue\n to YouTube</title></head>" + "x" * 3000 + "</html>"
+NO_COUNT_WORDS = "no count on the page (3 KB, title: Before you continue to YouTube)"
+NOT_ASKED = "not asked: the channel's feed gave no answer"
+YT_FEED = ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015" '
+           'xmlns:media="http://search.yahoo.com/mrss/"><entry><yt:videoId>v1</yt:videoId><title>One</title>'
+           '<link rel="alternate" href="https://www.youtube.com/watch?v=v1"/><published>%s</published><media:group>'
+           '<media:community><media:statistics views="5"/></media:community></media:group></entry></feed>')
+CHANNELS = {"en": "UCen", "ar": "UCar", "ma": "UCma", "pa": "UCpa"}
+
+
+class Web:
+    """Stands in for bs.http_get, so nothing leaves the machine: each made-up channel's page as given, a feed of one
+    video for every channel and list (none for a channel named in no_feed), and nothing at any other address.
+    It keeps the addresses that were asked, never the headers."""
+
+    def __init__(self, pages, no_feed=()):
+        self.pages, self.no_feed, self.asked = pages, no_feed, []
+
+    def __call__(self, url, headers=None, timeout=20):
+        self.asked.append(url)
+        if "/feeds/videos.xml" in url:
+            down = any(url.endswith("channel_id=" + CHANNELS[lang]) for lang in self.no_feed)
+            return (0, "timed out") if down else (200, YT_FEED % ago(days=2))
+        for lang, answer in self.pages.items():
+            if url.endswith("/channel/" + CHANNELS[lang]):
+                return answer
+        return 404, ""
+
+
+def hub_fixture(root, history=None):
+    """A made-up hub as bs.main() reads it: one project with four YouTube channels, and the saved history."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    write(root, "projects.yml", {"projects": [{"name": "yt", "title": "Yt", "enabled": True}]})
+    write(root, "projects/yt/project.yml", {
+        "name": "yt", "title": "Yt", "langs": {lang: {} for lang in CHANNELS},
+        "accounts": [{"lang": lang, "platform": "youtube", "handle": f"yt.{lang}", "id": cid}
+                     for lang, cid in CHANNELS.items()]})
+    write(root, "budgets/elevenlabs.yml", {"plan": "none"})
+    write(root, "hub/youtube-timetable.yml", {"slots": []})
+    if history is not None:
+        write(root, "status/history.json", history)
+    bs.ROOT, bs.OUT = root, os.path.join(root, "status", "dashboard.json")
+    bs._REPO_FILES.clear()
+    bs._REASONS.clear()
+
+
+def hub_build(pages, no_feed=(), show=False):
+    """One whole build of the made-up hub (bs.main, as the workflow "Hub status" runs it) with no key in its
+    environment: (the numbers file, its accounts by language, the saved history, the stand-in network), and with
+    `show` also what the build printed."""
+    web, real, argv, said = Web(pages, no_feed), bs.http_get, sys.argv, io.StringIO()
+    env = {k: os.environ.pop(k, None) for k in ("HUB_OFFLINE", "HUB_TIKTOK", "IG_ACCOUNTS", "ELEVENLABS_API_KEY")}
+    os.environ["HUB_TIKTOK"], bs.http_get, sys.argv = "0", web, argv[:1] + ["--print"]
+    try:
+        with contextlib.redirect_stdout(said):
+            bs.main()
+    finally:
+        bs.http_get, sys.argv = real, argv
+        os.environ.pop("HUB_TIKTOK", None)
+        os.environ.update({k: v for k, v in env.items() if v is not None})
+    data = bs.load_json(bs.OUT)
+    out = data, {a["lang"]: a for a in data["projects"][0]["accounts"]}, bs.load_history(), web
+    return (*out, said.getvalue()) if show else out
+
+
+def hub_day(days_back, hour=None):
+    """A day of the hub's own calendar, as history names it; with an hour, that time of that day."""
+    d = dt.date.fromisoformat(bs.hub_today()) - dt.timedelta(days=days_back)
+    return d.isoformat() if hour is None else bs.iso(dt.datetime.combine(d, dt.time(hour), bs.hub_zone()))
+
+
+def subscriber_checks(root):
+    """YouTube's subscriber counts, through whole builds of a made-up hub."""
+    utc, key = dt.timezone.utc, "yt.%s.youtube"
+    today, now = bs.hub_today(), bs.iso(NOW)
+
+    def reading(a):
+        return a.get("subscribers"), a.get("subscribers_at"), a.get("subscribers_stale"), a.get("subscribers_error")
+
+    def saved(hist, lang, day=today):
+        row = (hist.get(day) or {}).get(key % lang) or {}
+        return row.get("subscribers"), row.get("subscribers_at")
+    # the day's first build: two channels give their count, one page has none, one channel's feed is down
+    hub_fixture(root)
+    data, acc, hist, web = hub_build({"en": (200, YT_OLD_PAGE), "ar": (200, YT_NEW_PAGE % "1.2K"),
+                                      "ma": (200, YT_NO_COUNT), "pa": (200, YT_NEW_PAGE % "64")}, no_feed=("pa",))
+    check("a count that YouTube gave is published with the time of its reading and no mark, in both forms of the "
+          "count that the reader looks for",
+          reading(acc["en"]) == (76, now, None, None) and reading(acc["ar"]) == (1200, now, None, None),
+          (reading(acc["en"]), reading(acc["ar"])))
+    check("a channel that was never read stays empty and says why: a page without a count is named by its size and "
+          "title, and a channel whose feed gave no answer is not asked for its page",
+          reading(acc["ma"]) == (None, None, None, NO_COUNT_WORDS)
+          and reading(acc["pa"]) == (None, None, None, NOT_ASKED)
+          and not any(u.endswith("/channel/UCpa") for u in web.asked), (reading(acc["ma"]), reading(acc["pa"])))
+    check("the day's history keeps each count that was read with its time, and none for a channel that gave none",
+          saved(hist, "en") == (76, now) and saved(hist, "ar") == (1200, now)
+          and saved(hist, "ma") == (None, None) and key % "ma" in hist[today], hist.get(today))
+    # the next build of the same day: the two that were read give nothing now, the other two give their count
+    data, acc, hist, web = hub_build({"en": (200, YT_NO_COUNT), "ar": (429, "slow down"),
+                                      "ma": (200, YT_NEW_PAGE % "57"), "pa": (200, YT_NEW_PAGE % "64")})
+    check("a channel that gives no count in this build keeps its last reading, with the time of that reading, the "
+          "mark and the reason of this build",
+          reading(acc["en"]) == (76, now, True, NO_COUNT_WORDS) and reading(acc["ar"]) == (1200, now, True, "HTTP 429"),
+          (reading(acc["en"]), reading(acc["ar"])))
+    check("so the audience does not jump: every channel that was read once has its count in the numbers file",
+          sum(a["subscribers"] or 0 for a in acc.values()) == 76 + 1200 + 57 + 64,
+          [reading(a)[0] for a in acc.values()])
+    check("a build that could not read a count leaves the day's earlier reading in the history, beside the numbers "
+          "that it did read",
+          saved(hist, "en") == (76, now) and saved(hist, "ar") == (1200, now) and saved(hist, "ma") == (57, now)
+          and hist[today][key % "en"].get("recent_views") == 5, hist.get(today))
+    # a day later. The readings above are yesterday's now; the first one is known by its day alone, as the history
+    # that was saved before Dec 15 2026 is
+    old = {**hist[today], key % "en": {"subscribers": 76, "recent_views": 5}}
+    for lang in ("ar", "ma", "pa"):
+        old[key % lang] = {**old[key % lang], "subscribers_at": hub_day(1, hour=12)}
+    hub_fixture(root, {hub_day(7): {key % "en": {"subscribers": 70}, key % "ar": {"subscribers": 1000}},
+                       hub_day(1): old})
+    data, acc, hist, web = hub_build({"en": (200, YT_NO_COUNT), "ar": (200, YT_NEW_PAGE % "1.3K"),
+                                      "ma": (500, "broken"), "pa": (200, YT_NEW_PAGE % "65")}, no_feed=("pa",))
+    check("a reading kept from an earlier day shows that day (the time when the history has it), also for a channel "
+          "that was not asked",
+          reading(acc["en"]) == (76, hub_day(1), True, NO_COUNT_WORDS)
+          and reading(acc["ma"]) == (57, hub_day(1, hour=12), True, "HTTP 500")
+          and reading(acc["pa"]) == (64, hub_day(1, hour=12), True, NOT_ASKED), [reading(a) for a in acc.values()])
+    check("a reading kept from an earlier day is never saved as today's: the day's history holds only what was read "
+          "today",
+          saved(hist, "ar") == (1300, now) and all(saved(hist, lang) == (None, None) for lang in ("en", "ma", "pa"))
+          and hist[today][key % "en"].get("recent_views") == 5 and saved(hist, "en", hub_day(1)) == (76, None),
+          hist.get(today))
+    check("how a count moved is said only from a reading of today: a channel read today against yesterday and "
+          "seven days ago, and nothing for a reading kept from yesterday",
+          (acc["ar"].get("change_1d"), acc["ar"].get("change_7d")) == (100, 300)
+          and not any(k in acc[lang] for lang in ("en", "ma", "pa") for k in ("change_1d", "change_7d")),
+          [(a.get("change_1d"), a.get("change_7d")) for a in acc.values()])
+    check("a reading of yesterday raises no warning", not [w for w in data["warnings"] if "subscribers" in w["text"]],
+          data["warnings"])
+    # later that day the first channel gives its count again, and the one that was read this morning gives none
+    data, acc, hist, web = hub_build({"en": (200, YT_NEW_PAGE % "80"), "ar": (0, "timed out"),
+                                      "ma": (200, YT_NEW_PAGE % "57"), "pa": (200, YT_NEW_PAGE % "65")})
+    check("when YouTube gives the count again, the mark and the reason are gone and the day has its reading",
+          reading(acc["en"]) == (80, now, None, None) and saved(hist, "en") == (80, now)
+          and (acc["en"].get("change_1d"), acc["en"].get("change_7d")) == (4, 10),
+          (reading(acc["en"]), hist.get(today)))
+    check("a count kept from an earlier build of today still says how it moved, and a read with no answer at all "
+          "says so",
+          reading(acc["ar"]) == (1300, now, True, "no answer")
+          and (acc["ar"].get("change_1d"), acc["ar"].get("change_7d")) == (100, 300), reading(acc["ar"]))
+    # channels that YouTube has not given for days: two last read four days ago, one yesterday
+    hub_fixture(root, {hub_day(4): {key % "en": {"subscribers": 70}, key % "ma": {"subscribers": 50}},
+                       hub_day(1): {key % "ar": {"subscribers": 40}}})
+    data, acc, hist, web, said = hub_build({"en": (429, "slow down"), "ar": (200, YT_NO_COUNT),
+                                            "ma": (429, "slow down"), "pa": (200, YT_NEW_PAGE % "64")}, show=True)
+    age = NOW - bs.reading_time(hub_day(4))
+    lines = [w for w in data["warnings"] if "subscribers" in w["text"]]
+    check("channels whose count was not read for days raise one line for the hub, with their names, the age of the "
+          "oldest reading and its reason; a channel read yesterday is not in it",
+          lines == [{"level": "warn", "project": "hub",
+                     "text": f"YouTube subscribers of 2 channels (Yt en, Yt ma): the last saved reading is "
+                             f"{age.days} d {age.seconds // 3600} h old, so an old count is shown (HTTP 429)"}]
+          and reading(acc["ar"]) == (40, hub_day(1), True, NO_COUNT_WORDS), lines)
+    check("the build's own log names each channel's count, the reading it was kept from and the reason",
+          f"subscribers 70 (kept from {hub_day(4)}): HTTP 429" in said and "subscribers 64\n" in said
+          and f"subscribers 40 (kept from {hub_day(1)}): {NO_COUNT_WORDS}" in said,
+          [x.strip() for x in said.splitlines() if "subscribers" in x])
+
+    def channel(lang, hours, why="HTTP 429"):          # a row as the build leaves it, read that many hours ago
+        return {"lang": lang, "platform": "youtube", "failed_24h": 0, "last_post": {"at": now}, "next_post": None,
+                "subscribers": 5, "subscribers_at": ago(hours=hours), "subscribers_stale": True,
+                "subscribers_error": why}
+    rows = [channel("en", 47, "HTTP 500"), channel("ar", 49), {**channel("ma", 49), "subscribers_stale": None}]
+    hub = {"name": "yt", "title": "Yt", "enabled": True, "accounts": rows}
+    lines = [w["text"] for w in bs.warnings([hub], {}, {})]
+    check("the line is drawn at 48 hours since the reading, and a count that was read in this build is never in it",
+          lines == ["YouTube subscribers of 1 channel (Yt ar): the last saved reading is 2 d 1 h old, so an old count "
+                    "is shown (HTTP 429)"], lines)
+    rows.append(channel("pa", 75, "no answer"))
+    lines = [w["text"] for w in bs.warnings([hub], {}, {})]
+    check("the line starts with the channel that was not read for the longest time, and gives that age and reason",
+          lines == ["YouTube subscribers of 2 channels (Yt pa, Yt ar): the last saved reading is 3 d 3 h old, so an "
+                    "old count is shown (no answer)"], lines)
+    # the rules themselves, on plain data
+    en = {"lang": "en", "platform": "youtube", "subscribers": None, "subscribers_error": "HTTP 500"}
+    tiktok = {"lang": "en", "platform": "tiktok", "subscribers": None, "subscribers_error": "HTTP 500"}
+    idle = {"lang": "ar", "platform": "youtube", "subscribers": None}
+    read = {"lang": "pa", "platform": "youtube", "subscribers": 5, "subscribers_at": now, "subscribers_error": "?"}
+    bs.keep_subscribers([{"name": "yt", "accounts": [en, tiktok, idle, read]}], {
+        hub_day(-1): {key % "en": {"subscribers": 99}},                      # a day that has not come: not a reading
+        today: {key % "en": {"subscribers": True}, "yt.en.tiktok": {"subscribers": 9}, key % "ar": {"subscribers": 9},
+                key % "pa": {"subscribers": 9}},
+        hub_day(1): {key % "en": {"subscribers": "76"}}, hub_day(2): "not a day's numbers",
+        hub_day(4): {key % "en": {"subscribers": 70}}, hub_day(9): {key % "en": {"subscribers": 60}}})
+    check("the kept reading is the newest saved number of that channel: text, a yes or no, a day that has not come "
+          "and another account's numbers are passed over; an account that was not asked and a count that was read "
+          "in this build are left alone",
+          reading(en) == (70, hub_day(4), True, "HTTP 500") and reading(tiktok) == (None, None, None, "HTTP 500")
+          and reading(idle) == (None, None, None, None) and reading(read) == (5, now, None, "?"),
+          (reading(en), reading(tiktok), reading(idle), reading(read)))
+    check("a reading known by its day alone counts as made at the end of that day in the hub's time zone, winter and "
+          "summer, and a reading with its time counts from that time",
+          bs.reading_time("2026-12-10") == dt.datetime(2026, 12, 11, 8, tzinfo=utc)
+          and bs.reading_time("2026-07-01") == dt.datetime(2026, 7, 2, 7, tzinfo=utc)
+          and bs.reading_time("2026-12-15T07:30:00Z") == dt.datetime(2026, 12, 15, 7, 30, tzinfo=utc)
+          and bs.reading_time("2026-13-45") is None and bs.reading_time(None) is None,
+          (bs.reading_time("2026-12-10"), bs.reading_time("2026-07-01")))
+    try:                                                # half past eleven in the evening in the hub's time zone
+        bs.NOW = dt.datetime(2026, 12, 15, 7, 30, tzinfo=utc)
+        evening = bs.hub_today()
+    finally:
+        bs.NOW = NOW
+    check("the day of a reading, and the day that history files a build under, is the hub's day, not the day in UTC",
+          bs.reading_day("2026-12-15T07:30:00Z") == "2026-12-14"
+          and bs.reading_day("2026-12-15T08:30:00Z") == "2026-12-15"
+          and bs.reading_day("2026-12-10") == "2026-12-10" and bs.reading_day(None) is None
+          and evening == "2026-12-14" and bs.hub_today() == today,
+          (bs.reading_day("2026-12-15T07:30:00Z"), bs.reading_day("2026-12-15T08:30:00Z"), evening))
 
 
 def build(name="demo"):
@@ -852,6 +1086,8 @@ def main():
               acc["en.youtube"]["failed_24h"] == 1
               and acc["en.youtube"].get("fail_reasons") == {"no reason recorded": 1},
               acc["en.youtube"].get("fail_reasons"))
+
+        subscriber_checks(os.path.join(tmp, "hub"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]
