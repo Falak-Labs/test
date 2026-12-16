@@ -1,4 +1,4 @@
-# Post status 2026-12-16T19:41:41+00:00
+# Post status 2026-12-16T19:57:35+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -469,6 +469,9 @@
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep206-race2 | en.tiktok | scheduled |  | 2026-12-17T01:00:00.000Z |
+| ep207-race3 | en.tiktok | scheduled |  | 2026-12-17T03:00:00.000Z |
+| ep208-race4 | en.tiktok | scheduled |  | 2026-12-17T05:00:00.000Z |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
 | ep21-cruise | ar.tiktok | sent |  | 2026-11-12T23:01:48.686Z https://www.tiktok.com/@kef.tenbeni/video/7707423795463654669?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | ar.youtube | sent |  | 2026-11-12T17:01:08.447Z https://www.youtube.com/shorts/pzpI4AhsfIw |
