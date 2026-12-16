@@ -1,4 +1,4 @@
-# Post status 2026-12-16T16:49:26+00:00
+# Post status 2026-12-16T19:22:56+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -413,7 +413,7 @@
 | ep181-chessclock | en.instagram | not created |  |  |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://www.tiktok.com/@congratsengineer/video/7718973841095068958?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep182-steadycamera | ar.instagram | not created |  |  |
-| ep182-steadycamera | ar.tiktok | scheduled |  | 2026-12-16T18:30:00.000Z |
+| ep182-steadycamera | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-16T18:30:00.000Z |
 | ep182-steadycamera | en.instagram | not created |  |  |
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://www.tiktok.com/@congratsengineer/video/7719004654020988191?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep183-railgauge | ar.instagram | not created |  |  |
@@ -870,4 +870,5 @@
 | sm09 | en.tiktok | sent |  | 2026-11-30T20:17:05.129Z https://www.tiktok.com/@congratsengineer/video/7714060708857548046?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm10 | en.instagram | sent |  | 2026-12-01T20:18:47.778Z https://www.instagram.com/reel/Dga0Qo3BDhH/ |
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| sm21 | ar.tiktok | scheduled |  | 2026-12-16T19:24:39.000Z |
 | sm21 | en.tiktok | sent |  | 2026-12-13T20:15:44.883Z https://www.tiktok.com/@congratsengineer/video/7718884400175287565?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
