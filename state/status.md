@@ -1,4 +1,4 @@
-# Post status 2026-12-16T09:15:56+00:00
+# Post status 2026-12-16T10:16:13+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -395,7 +395,7 @@
 | ep178-mouse | en.instagram | not created |  |  |
 | ep178-mouse | en.tiktok | sent |  | 2026-12-13T20:04:43.304Z https://tiktok.com/@congratsengineer/video/7718881565773663502 |
 | ep179-selfcheckout | ar.instagram | not created |  |  |
-| ep179-selfcheckout | ar.tiktok | scheduled |  | 2026-12-16T09:30:00.000Z |
+| ep179-selfcheckout | ar.tiktok | sent |  | 2026-12-16T09:31:45.482Z https://tiktok.com/@kef.tenbeni/video/7719831984557624589 |
 | ep179-selfcheckout | en.instagram | not created |  |  |
 | ep179-selfcheckout | en.tiktok | sent |  | 2026-12-13T22:02:06.983Z https://tiktok.com/@congratsengineer/video/7718912016387263758 |
 | ep18-metro | ar.instagram | sent |  | 2026-11-10T17:53:06.775Z https://www.instagram.com/reel/Dfke9mPAGFS/ |
@@ -422,6 +422,7 @@
 | ep183-railgauge | en.tiktok | sent |  | 2026-12-14T06:01:28.630Z https://tiktok.com/@congratsengineer/video/7719035507790925069 |
 | ep184-photofinish | ar.tiktok | scheduled |  | 2026-12-17T00:30:00.000Z |
 | ep184-photofinish | en.tiktok | sent |  | 2026-12-14T08:02:59.488Z https://tiktok.com/@congratsengineer/video/7719066809944542478 |
+| ep185-spacesignal | ar.tiktok | scheduled |  | 2026-12-17T03:30:00.000Z |
 | ep185-spacesignal | en.tiktok | sent |  | 2026-12-14T10:02:41.384Z https://tiktok.com/@congratsengineer/video/7719097443178024205 |
 | ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://tiktok.com/@congratsengineer/video/7719128840554974478 |
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://tiktok.com/@congratsengineer/video/7719159964543012109 |
