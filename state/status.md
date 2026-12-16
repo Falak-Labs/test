@@ -1,4 +1,4 @@
-# Post status 2026-12-16T14:37:40+00:00
+# Post status 2026-12-16T16:49:26+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -409,7 +409,7 @@
 | ep180-moonlander | en.instagram | not created |  |  |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://www.tiktok.com/@congratsengineer/video/7718943037551824141?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep181-chessclock | ar.instagram | not created |  |  |
-| ep181-chessclock | ar.tiktok | scheduled |  | 2026-12-16T15:30:00.000Z |
+| ep181-chessclock | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-16T15:30:00.000Z |
 | ep181-chessclock | en.instagram | not created |  |  |
 | ep181-chessclock | en.tiktok | sent |  | 2026-12-14T02:02:43.287Z https://www.tiktok.com/@congratsengineer/video/7718973841095068958?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep182-steadycamera | ar.instagram | not created |  |  |
@@ -426,6 +426,7 @@
 | ep185-spacesignal | en.tiktok | sent |  | 2026-12-14T10:02:41.384Z https://www.tiktok.com/@congratsengineer/video/7719097443178024205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep186-enginevalve | ar.tiktok | scheduled |  | 2026-12-17T06:30:00.000Z |
 | ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://www.tiktok.com/@congratsengineer/video/7719128840554974478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep187-shopgate | ar.tiktok | scheduled |  | 2026-12-17T09:30:00.000Z |
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://www.tiktok.com/@congratsengineer/video/7719159964543012109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep188-smartcruise | en.tiktok | sent |  | 2026-12-14T16:05:22.550Z https://www.tiktok.com/@congratsengineer/video/7719190944947522829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep189-dollyzoom | en.tiktok | sent |  | 2026-12-14T18:06:16.997Z https://www.tiktok.com/@congratsengineer/video/7719222066704108813?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
