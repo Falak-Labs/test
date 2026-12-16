@@ -36,7 +36,7 @@ def creak(L=1.6):
     return lp(saw * (np.sin(2 * np.pi * 23 * t) > -0.2), 0.15) * 0.5 * env(n, 0.1, 0.6)
 def riser(L):
     n = int(L * SR); t = np.arange(n) / SR; f = 80 + 600 * (t / L) ** 2
-    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.25 + lp(rng.standard_normal(n), 0.05 + 0.4 * t / L) * 0.6) * (t / L) ** 1.5
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.25 + (lp(w := rng.standard_normal(n), 0.05) * (1 - t / L) + lp(w, 0.45) * (t / L)) * 0.6) * (t / L) ** 1.5
 def boom():
     n = int(3.0 * SR); t = np.arange(n) / SR; f = 90 * np.exp(-t * 1.2) + 30
     return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 1.1) * 1.2 + lp(rng.standard_normal(n), 0.3) * np.exp(-t * 4) * 0.6
