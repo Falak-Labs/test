@@ -1,4 +1,4 @@
-# Last posting run 2026-12-16T19:22:35+00:00
+# Last posting run 2026-12-16T19:41:23+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -355,10 +355,9 @@
 - ep187-shopgate ar.youtube: on hold in posts/ep187-shopgate.yml
 - sm21 en.youtube: on hold in posts/sm21.yml
 - sm21 ar.youtube: on hold in posts/sm21.yml
-- sm21 ar.tiktok: scheduled (Wed 16 Dec 19:24 UTC) id 6b22e5016cc3958aef057566
 - ep188-smartcruise en.youtube: on hold in posts/ep188-smartcruise.yml
 - ep188-smartcruise ar.youtube: on hold in posts/ep188-smartcruise.yml
-- ep188-smartcruise ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep188-smartcruise ar.tiktok: scheduled (Thu 17 Dec 12:30 UTC) id 6b22e9675ee1b74468d43f1f
 - ep189-dollyzoom en.youtube: on hold in posts/ep189-dollyzoom.yml
 - ep189-dollyzoom ar.youtube: on hold in posts/ep189-dollyzoom.yml
 - ep189-dollyzoom ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -412,5 +411,17 @@
 - ep200-keytag-q ar.youtube: on hold in posts/ep200-keytag-q.yml
 - ep200-keytag-q ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep202-race en.youtube: on hold in posts/ep202-race.yml
+- ep206-race2 en.youtube: on hold in posts/ep206-race2.yml
+- ep206-race2 en.tiktok: not posted, fix posts/ep206-race2.yml: 6 hashtags (limit 5)
+- ep206-race2 ar.youtube: on hold in posts/ep206-race2.yml
+- ep206-race2 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep207-race3 en.youtube: on hold in posts/ep207-race3.yml
+- ep207-race3 en.tiktok: not posted, fix posts/ep207-race3.yml: 6 hashtags (limit 5)
+- ep207-race3 ar.youtube: on hold in posts/ep207-race3.yml
+- ep207-race3 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep208-race4 en.youtube: on hold in posts/ep208-race4.yml
+- ep208-race4 en.tiktok: not posted, fix posts/ep208-race4.yml: 6 hashtags (limit 5)
+- ep208-race4 ar.youtube: on hold in posts/ep208-race4.yml
+- ep208-race4 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
 - ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

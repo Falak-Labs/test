@@ -1,4 +1,4 @@
-# Post status 2026-12-16T19:29:53+00:00
+# Post status 2026-12-16T19:41:41+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -428,6 +428,7 @@
 | ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://www.tiktok.com/@congratsengineer/video/7719128840554974478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep187-shopgate | ar.tiktok | scheduled |  | 2026-12-17T09:30:00.000Z |
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://www.tiktok.com/@congratsengineer/video/7719159964543012109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep188-smartcruise | ar.tiktok | scheduled |  | 2026-12-17T12:30:00.000Z |
 | ep188-smartcruise | en.tiktok | sent |  | 2026-12-14T16:05:22.550Z https://www.tiktok.com/@congratsengineer/video/7719190944947522829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep189-dollyzoom | en.tiktok | sent |  | 2026-12-14T18:06:16.997Z https://www.tiktok.com/@congratsengineer/video/7719222066704108813?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
