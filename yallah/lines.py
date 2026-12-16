@@ -25,15 +25,30 @@ args = [a for a in sys.argv[1:] if not a.startswith("--")]
 if len(args) != 1:
     sys.exit(__doc__)
 NN, write = args[0], "--write" in sys.argv
-EP = gen2.lesson(NN)
-word = EP["word"]["full"]
-g = {loc: gen2.groups(NN, loc) for loc in ("ma", "pa")}
-assert g["ma"]["kids"] == g["pa"]["kids"], "the pupils' shared lines differ between the dialects"
-
+LJ = json.load(open(os.path.join(HERE, "lessons", NN + ".json"), encoding="utf-8"))
 scripts = []        # (script name, title line, rows)
-for loc in ("ma", "pa"):
+
+
+def asked(q):
+    """What the teacher says in a wheel round: its question lines as one sentence."""
+    return q.get("say") or " ".join(l if l[-1:] in "؟?!.،," or i == len(q["q"]) - 1 else l + "،" for i, l in enumerate(q["q"]))
+
+
+if LJ.get("kind") == "wheel":
+    # "Spin the wheel" (yallah/wheel.py): the teacher's 3 questions per dialect, the 3 English answers shared by both
+    word = " / ".join(r["a"] for r in LJ["rounds"])
+    for loc in ("ma", "pa"):
+        scripts.append((f"{loc}{NN}", f"# Yallah Say wheel {NN} ({loc}): the teacher's three questions.", [("T", f"q{k + 1}", asked(r[loc])) for k, r in enumerate(LJ["rounds"])]))
+    scripts.append((f"en{NN}", f"# Yallah Say wheel {NN}: the three English answers both dialects share.", [("E", f"a{k + 1}", r["a"]) for k, r in enumerate(LJ["rounds"])]))
+    EP = {"own_lines": True}
+else:
+    EP = gen2.lesson(NN)
+    word = EP["word"]["full"]
+    g = {loc: gen2.groups(NN, loc) for loc in ("ma", "pa")}
+    assert g["ma"]["kids"] == g["pa"]["kids"], "the pupils' shared lines differ between the dialects"
+for loc in (("ma", "pa") if LJ.get("kind") != "wheel" else ()):
     scripts.append((f"{loc}{NN}", f"# Yallah Say, episode {NN} ({loc}): five phrases, quiz, hard word ({word}) in a sentence.", g[loc]["own"]))
-if g["ma"]["kids"]:
+if LJ.get("kind") != "wheel" and g["ma"]["kids"]:
     scripts.append((f"kids{NN}", f"# Yallah Say, episode {NN}: the pupils' English lines that both dialects share (hard word: {word}).", g["ma"]["kids"]))
 if not EP.get("own_lines"):
     for loc in ("ma", "pa"):

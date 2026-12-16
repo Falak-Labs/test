@@ -65,7 +65,7 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fontconfig libraqm0 libfribidi0
           pip install --quiet -r yallah/requirements.txt
           python -m playwright install --with-deps chromium
           mkdir -p ~/.fonts && cp yallah/kit/fonts/*.ttf ~/.fonts/ && fc-cache -f

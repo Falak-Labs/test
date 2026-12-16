@@ -79,6 +79,29 @@ def probe(path, what):
     return json.loads(r.stdout or "{}")
 
 
+# a "Spin the wheel" lesson (Ahmad's new plan of Dec 15 2026) is drawn start to finish by wheel.py, then checked here
+if json.load(open(os.path.join(HERE, "lessons", LESSON + ".json"), encoding="utf-8")).get("kind") == "wheel":
+    said = run("wheel", [sys.executable, os.path.join(HERE, "wheel.py"), LESSON, LOC, OUT, *(["--dry"] if DRY else []), *(["--sheet"] if SHEET else [])], keep=3)
+    w = json.loads([l for l in said.splitlines() if l.startswith("WHEEL ")][-1][6:])
+    REPORT.update(kind="wheel", frames=w["frames"], duration=w["duration"], takes_below_0_9="n/a (wheel)")
+    if SHEET:
+        finish(0)
+    final = os.path.join(OUT, NAME)
+    p = probe(final, ["-show_entries", "stream=codec_name,width,height,r_frame_rate,nb_frames,duration:format=duration,size"])
+    v = next((s for s in p.get("streams", []) if s.get("codec_name") == "h264"), {})
+    a = next((s for s in p.get("streams", []) if s.get("codec_name") == "aac"), {})
+    REPORT["video"] = {"size": int(p.get("format", {}).get("size", 0)), "frames": int(v.get("nb_frames", 0)), "width": v.get("width"), "height": v.get("height"),
+                       "rate": v.get("r_frame_rate"), "audio_seconds": round(float(a.get("duration", 0)), 3)}
+    REPORT["sha256"] = {NAME: hashlib.sha256(open(final, "rb").read()).hexdigest()}
+    if abs(REPORT["video"]["frames"] - w["frames"]) > 1 or (v.get("width"), v.get("height")) != (1080, 1920) or v.get("r_frame_rate") != "30/1":
+        REPORT["problems"].append(f"picture is not {w['frames']} frames of 1080x1920 at 30 a second: {REPORT['video']}")
+    if not a or abs(float(a.get("duration", 0)) - w["duration"]) > 0.15:
+        REPORT["problems"].append(f"sound is {a.get('duration')} s, the video is {w['duration']} s")
+    if not 25 <= w["duration"] <= 60:
+        REPORT["problems"].append(f"{w['duration']:.0f} s: a wheel Short runs 35 to 50 s (25 to 60 at most)")
+    finish(0)
+
+
 def version(cmd):
     try:
         return subprocess.run(cmd, capture_output=True, text=True).stdout.strip().splitlines()[0][:80]
