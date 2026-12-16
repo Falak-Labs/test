@@ -1,11 +1,13 @@
-# Last Yallah Say posting run 2026-12-15T07:59:13+00:00
+# Last Yallah Say posting run 2026-12-16T03:18:05+00:00
 
 - ar: Buffer channels: instagram (thedarktoldmear), youtube (The Dark Told Me AR), tiktok (thedarktoldmear)
-- leap-ar ar.tiktok: handed to Buffer, goes out Wed 16 Dec 07:01 (id 6b20f3539694cc336624a427)
+- dunes-ar ar.tiktok: handed to Buffer, goes out Thu 17 Dec 09:31 (id 6b2202ee5737ad864461ffd4)
 - en: Buffer channels: tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
-- pendle-p1-en en.tiktok: handed to Buffer, goes out Wed 16 Dec 09:00 (id 6b20f355c9b6d3500d929284)
-- pendle-p2-en en.tiktok: handed to Buffer, goes out Wed 16 Dec 13:02 (id 6b20f35674ffe4dab464f348)
-- pendle-p3-en en.tiktok: handed to Buffer, goes out Wed 16 Dec 16:02 (id 6b20f357b81aed2a34687bd6)
-- tower-ar ar.tiktok: handed to Buffer, goes out Wed 16 Dec 12:01 (id 6b20f3599694cc336624a449)
-- ar: 4 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=146; t=895, "24h"; r=596; t=86395, "30d"; r=2276; t=601386; ratelimit-policy="15m"; q=15
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-upgrade-1&upgradePathName=apiRateLimit-upgrade; ratelimit="15m"; r=145; t=898, "24h"; r=595; t=86398, "30d"; r=2230; t=601387; ratelimit-policy="15m"; q=15
+- pov-alcatraz-en en.tiktok: handed to Buffer, goes out Thu 17 Dec 13:02 (id 6b2202ef39263067903af1ad)
+- pov-bran-ar ar.tiktok: handed to Buffer, goes out Thu 17 Dec 12:01 (id 6b2202f05737ad864461ffd7)
+- pov-centralia-ar ar.tiktok: handed to Buffer, goes out Thu 17 Dec 07:01 (id 6b2202f139263067903af1b2)
+- pov-poveglia-ar ar.tiktok: handed to Buffer, goes out Wed 16 Dec 09:30 (id 6b2202f25737ad864461ffdb)
+- pov-poveglia-en en.tiktok: handed to Buffer, goes out Wed 16 Dec 19:01 (id 6b2202f35737ad864461ffdf)
+- pov-waverly-en en.tiktok: handed to Buffer, goes out Thu 17 Dec 09:00 (id 6b2202f43bd148c2c9a5ce25)
+- ar: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
