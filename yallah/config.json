@@ -64,7 +64,8 @@
    },
    "ig_user_id": "17841429946052297",
    "instagram_note": "Dec 11 2026: Meta API refuses reels on yallahsayma (Fatal, code -1, subcode 2207085, 3 tries) while pa works; Buffer posts ma reels until that is solved.",
-   "youtube_per_day": 1,
+   "youtube_per_day": 3,
+   "youtube_note": "Dec 16 2026: Ahmad's pace, 3 Shorts + 2 long videos a day on every account (the 1-a-day test 4 ends). Longs: yallah/kit/tools/mklong2.py, uploaded in Studio.",
    "platform_slots": {
     "tiktok": [
      "22:15",
@@ -121,7 +122,7 @@
    },
    "youtube_handle": "YallahSay-Pa",
    "ig_user_id": "17841468522473274",
-   "youtube_per_day": 1
+   "youtube_per_day": 3
   }
  },
  "youtube": {
