@@ -1,4 +1,4 @@
-# Post status 2026-12-16T12:27:32+00:00
+# Post status 2026-12-16T14:37:40+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -405,7 +405,7 @@
 | ep18-metro | en.tiktok | sent |  | 2026-11-12T02:19:42.556Z https://www.tiktok.com/@congratsengineer/video/7707103512072572173?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep18-metro | en.youtube | sent |  | 2026-11-11T18:01:24.009Z https://www.youtube.com/shorts/bwSLlAvWY4U |
 | ep180-moonlander | ar.instagram | not created |  |  |
-| ep180-moonlander | ar.tiktok | scheduled |  | 2026-12-16T12:30:00.000Z |
+| ep180-moonlander | ar.tiktok | sent |  | 2026-12-16T12:32:13.716Z https://tiktok.com/@kef.tenbeni/video/7719878523623640334 |
 | ep180-moonlander | en.instagram | not created |  |  |
 | ep180-moonlander | en.tiktok | sent |  | 2026-12-14T00:02:51.696Z https://www.tiktok.com/@congratsengineer/video/7718943037551824141?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep181-chessclock | ar.instagram | not created |  |  |
@@ -424,6 +424,7 @@
 | ep184-photofinish | en.tiktok | sent |  | 2026-12-14T08:02:59.488Z https://www.tiktok.com/@congratsengineer/video/7719066809944542478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep185-spacesignal | ar.tiktok | scheduled |  | 2026-12-17T03:30:00.000Z |
 | ep185-spacesignal | en.tiktok | sent |  | 2026-12-14T10:02:41.384Z https://www.tiktok.com/@congratsengineer/video/7719097443178024205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep186-enginevalve | ar.tiktok | scheduled |  | 2026-12-17T06:30:00.000Z |
 | ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://www.tiktok.com/@congratsengineer/video/7719128840554974478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://www.tiktok.com/@congratsengineer/video/7719159964543012109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep188-smartcruise | en.tiktok | sent |  | 2026-12-14T16:05:22.550Z https://www.tiktok.com/@congratsengineer/video/7719190944947522829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
