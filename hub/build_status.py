@@ -172,6 +172,8 @@ def events_from_state(src):
     for path in sorted(glob.glob(os.path.join(ROOT, src["glob"]))):
         slug = os.path.splitext(os.path.basename(path))[0]
         j = load_json(path)
+        if not isinstance(j, dict):                # a list or a bare value is some other tool's file, not a post's
+            continue
         if fmt == "targets-json":
             reasons = table_reasons(src["reasons"]) if src.get("reasons") else {}
             for key, t in (j.get("targets") or {}).items():
@@ -235,6 +237,8 @@ def queue_items(src, langs):
                 ep = load_yaml(path)
             except yaml.YAMLError:
                 continue
+            if not isinstance(ep, dict):
+                continue
             hold = set(ep.get("hold") or [])
             for lang in langs:
                 d = ep.get(lang)
@@ -244,7 +248,12 @@ def queue_items(src, langs):
                     t = fixed_time(ep, platform, lang) or parse_time(ep.get("date"))
                     yield slug, lang, platform, t, f"{lang}.{platform}" in hold or platform in hold, ""
         elif fmt in ("json-queue", "hub-queue"):
-            j = load_yaml(path) if path.endswith((".yml", ".yaml")) else load_json(path)
+            try:
+                j = load_yaml(path) if path.endswith((".yml", ".yaml")) else load_json(path)
+            except yaml.YAMLError:
+                continue
+            if not isinstance(j, dict):
+                continue
             slug = j.get("slug") or j.get("id") or slug
             for lang in langs:
                 d = j.get(lang)
@@ -419,6 +428,8 @@ def count_backlog(b, cfg, langs, accounts, evs):
             try:
                 ep = load_yaml(path)
             except yaml.YAMLError:
+                continue
+            if not isinstance(ep, dict):
                 continue
             try:
                 number = int(ep.get("episode") or 0)

@@ -13,7 +13,11 @@ accounts:
   - {lang: pa, platform: tiktok,    handle: yallahsaypa}
 sources:
   queue:   {format: json-queue,   glob: "yallah/queue/*.json"}
-  state:   [{format: targets-json, glob: "yallah/state/ep*.json"}]
+  # Every state file of the folder: a post's state has the name of its queue file (yallah/post_due.py), and that is
+  # not always epNN. With "ep*.json" the hub did not see the pilots of Dec 15 and 16 (pilot1, pilot1b): a refusal was
+  # not counted and a post handed to Buffer showed as not handed over. A file without "targets" (longs.json) holds
+  # no post and is skipped.
+  state:   [{format: targets-json, glob: "yallah/state/*.json"}]
 workflows: [yallah-post.yml, yallah-produce.yml, yallah-v2.yml, yallah-art.yml]
 routines:
   - {name: Daily run (needs alex-EVO-X3), kind: reminder, match: "^Yallah Say Day", at: "19:20"}
