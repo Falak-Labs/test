@@ -205,6 +205,8 @@ def frame(t):
         if t < SPIN:
             ctext(d, 40, D["header"], fAs, (255, 255, 255), 5)
             ctext(d, 1300, D["hook"], fHk, (255, 214, 0), 7)
+            if D.get("cta"):
+                ctext(d, 1440, D["cta"], fAs, (255, 255, 255), 5)
         else:
             ctext(d, 110, f"{k + 1}/3", fB, (255, 214, 0), 5)
         if lt >= QT - 0.1:
@@ -227,7 +229,9 @@ def frame(t):
     else:
         ctext(d, 700, D["end"][0], fEnd, (255, 255, 255), 6)
         ctext(d, 840, D["end"][1], fEnd, (255, 214, 0), 6)
-        ctext(d, 1060, "YALLAH SAY", fB, (255, 255, 255), 5)
+        ctext(d, 1060, "YALLAH SAY" + (f"  #{LJ['no']}" if LJ.get("no") else ""), fB, (255, 255, 255), 5)
+        if D.get("follow"):
+            ctext(d, 1200, D["follow"], fAs, (255, 214, 0), 5)
     return im
 
 
@@ -239,7 +243,8 @@ for r in ROUNDS:
     answer_lines(r["a"])
 for line in D["end"] + [D["hook"]]:
     assert probe_d.textlength(line, font=fEnd) <= W - 40, f"too wide: {line}"
-assert probe_d.textlength(D["header"], font=fAs) <= W - 40, f"too wide: {D['header']}"
+for line in [D["header"], D.get("cta", ""), D.get("follow", "")]:
+    assert probe_d.textlength(line, font=fAs) <= W - 40, f"too wide: {line}"
 
 times = []
 for k in range(3):
