@@ -1,0 +1,5 @@
+# Build-It drawn races (HUB NOTE I). One line per build: build, race number, sides (winner first), rule, tune.
+ep202 race #1: BLUE beat RED (1 ring away); 10 rings each, gaps ~37-40 deg; Grieg, In the Hall of the Mountain King (pilot, ball2.py)
+ep206 race #2: RED beat BLUE (1 ring away); 12 rings each (r0 76, dr 24), gap 32-44 deg; Beethoven, Ode to Joy (race.py)
+ep207 race #3: PINK beat GREEN (1 ring away); 10 rings, gaps shrink ~52 -> 24 deg outward; Mozart, Rondo alla Turca
+ep208 race #4: YELLOW beat RED and BLUE (both 1 ring away); 3 balls, 8 rings each (r0 70, dr 22), gap 24-34 deg; Petzold, Minuet in G
