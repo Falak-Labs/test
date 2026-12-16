@@ -20,3 +20,8 @@ Check 5-7 stills (ffmpeg -ss T before -i) before posting. Each day must be NEW c
 - Script: wheel.py. Wheel of 8 places (ريسطو مطار طاكسي أوطيل سبيطار حانوت بنك خدمة), 3 rounds of 12.6 s: spin 3 s with clicks -> ding -> Darija question card + Ghizlane (OfGMGmhShO8iL9jCkXy8) -> 3-2-1 countdown beeps -> green English answer + English voice (Joe Tx7VLgfksXHVnoY6jDGU) -> end "شحال جبتي من 3؟ كتبها فالكومنتير / YALLAH SAY".
 - Voice: one take for the 3 Darija questions, one take for the 3 English answers, cut by the word times ElevenLabs returns.
 - New situations every video; Palestine channel: same game with a Palestinian voice and Palestinian wording.
+
+## Notes
+- Dec 16 (hub midday run, builds 206-208): race.py is the general renderer (2 or 3 balls, any ring count, shrinking gaps via race_sim's new `gaps` list) and makes EN + AR from one config file; race_find.py searches a rule in parallel (160 sims take ~5 s, 600 for more lead changes). The configs used are logged in USED.txt.
+- Layout traps: a 12-ring arena (r0 76, dr 24) reaches radius 340, so side labels must start ~20 px inside the arena's top (else the 2-ball banner at y 990 hits the lower label); Arabic labels sit on the LEFT too and the small "حلقات باقية" is 30 px, or it touches the outer ring. With 3 balls, banners go in the subtitle line under the title.
+- One-pass loudnorm lands ~2 dB under target on these plucks: race.py uses I=-12 + alimiter 0.84, giving -14.3 to -15 LUFS, peak about -0.5 dBFS.

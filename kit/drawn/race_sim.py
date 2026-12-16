@@ -1,8 +1,9 @@
 import math, numpy as np
 FPS = 30
-def simulate(gap_deg, v0, spin, nr=10, r0=90, dr=28, g=700.0, vmin=430.0, br=14, max_t=70.0, seed=0):
+def simulate(gap_deg, v0, spin, nr=10, r0=90, dr=28, g=700.0, vmin=430.0, br=14, max_t=70.0, seed=0, gaps=None):
+    # gaps: optional list of gap degrees per ring (inner first), e.g. shrinking gaps; overrides gap_deg
     rng = np.random.default_rng(seed)
-    rings = [dict(r=r0 + i * dr, gap=math.radians(gap_deg), rot=rng.random() * 6.28, w=spin * (0.85 + 0.1 * i) * (1 if i % 2 == 0 else -1), alive=True) for i in range(nr)]
+    rings = [dict(r=r0 + i * dr, gap=math.radians(gaps[i] if gaps else gap_deg), rot=rng.random() * 6.28, w=spin * (0.85 + 0.1 * i) * (1 if i % 2 == 0 else -1), alive=True) for i in range(nr)]
     p = np.array([0.0, -20.0]); v = np.array(v0, float)
     events = []; frames = []; steps = 10; dt = 1 / FPS / steps; t = 0.0; trail = []; esc = None
     while t < max_t:
