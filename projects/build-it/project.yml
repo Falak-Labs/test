@@ -17,13 +17,23 @@ sources:
   # Instagram does not go out at each post's own time: scripts/ig.py takes the oldest reel that is not out yet, one
   # per account every ig.gap_minutes, and ignores holds. The hub counts that backlog by the same rules and reads the
   # numbers from config.yml (block ig), so the two cannot drift. With ig.direct false this entry does nothing.
-  backlog: {platform: instagram, glob: "posts/ep*.yml", settings: config.yml, key: ig, via: ig-direct}
+  # turn_minutes: how often that poster takes a turn. Since Dec 15 2026 the gap is 8 hours, but ig.yml's "again" job
+  # starts the poster every min(ig.gap_minutes, 120) + 2 minutes and a run takes 5 to 25, so a reel can wait up to
+  # about 150 minutes past its time. The hub calls it late only after that. Change the number with that job.
+  backlog: {platform: instagram, glob: "posts/ep*.yml", settings: config.yml, key: ig, via: ig-direct,
+            turn_minutes: 150}
   # reasons: when Buffer refuses a post at its time, scripts/status.py writes "error" into the state file and keeps
   # Buffer's words only in its table, state/status.md. The hub reads the reason there for such a post.
   state:   [{format: targets-json, glob: "state/ep*.json", reasons: state/status.md},
             {format: targets-json, glob: "state/sm*.json", reasons: state/status.md}]
   youtube_ledger: youtube/ledger.json
 workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml, media-store-feed.yml]
+# A workflow that only its own run starts again (GitHub's timer does not fire for it dependably), and what stops with
+# it. When no run of it is going, nothing starts it any more: the dashboard says so within the hour, before a post
+# is missed (Dec 15 2026: a longer gap would have ended ig.yml's chain unseen). Take the line out if ig.yml is ever
+# started another way (the hub clock, a schedule that works).
+restarts_itself:
+  ig.yml: "Build-It's Instagram reels and the TikTok refill (post.yml) that it starts every 2 hours"
 routines:      # Claude scheduled tasks (times America/Los_Angeles). Do not change or pause one without Ahmad's yes.
   # kind routine = fixed daily schedule with a stable id; kind reminder = re-arms itself after each run, so its id
   # changes every day and the hub finds it by name (match). A reminder with no next run set is a broken chain.

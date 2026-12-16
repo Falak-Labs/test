@@ -45,12 +45,22 @@ by its poster's own rules, and the other platforms are counted as before.
     and the reason, so the audience total does not jump; a day keeps the reading that one of its builds made, and a
     reading kept from an earlier day is never saved as today's or used to say how the count moved; a channel whose
     last saved reading is two days old raises one line
+  - a backlog poster that takes a turn only every so often (turn_minutes in the project's backlog entry: Build-It's
+    Instagram sends one reel every 8 hours, but its workflow looks about every 2.5 hours) is not called late while a
+    reel only waits for that turn: the warning comes a turn and 45 minutes after the reel's time, the error after two
+    turns, a reel's own time counts when it is the later one, and a project that names no turn keeps the plain rule
+  - a workflow that only its own run starts again (restarts_itself in the project file) raises one line as soon as no
+    run of it is going, because nothing starts it any more. A run that is going or waiting, an older run that still
+    sleeps behind a short one started by hand, the ten minutes after the last run ended, a list that could not be
+    read and a switched-off project raise none, and a failed last run gives this one line, not two. Its list of runs
+    is read 20 back, not 5, so that six short runs started by hand do not hide the run that waits
 """
 import contextlib
 import datetime as dt
 import io
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -312,14 +322,20 @@ CHANNELS = {"en": "UCen", "ar": "UCar", "ma": "UCma", "pa": "UCpa"}
 
 class Web:
     """Stands in for bs.http_get, so nothing leaves the machine: each made-up channel's page as given, a feed of one
-    video for every channel and list (none for a channel named in no_feed), and nothing at any other address.
-    It keeps the addresses that were asked, never the headers."""
+    video for every channel and list (none for a channel named in no_feed), GitHub's list of runs for a workflow
+    named in `runs` (as many as the address asks for), and nothing at any other address. It keeps the addresses that
+    were asked, never the headers."""
 
-    def __init__(self, pages, no_feed=()):
-        self.pages, self.no_feed, self.asked = pages, no_feed, []
+    def __init__(self, pages, no_feed=(), runs=None):
+        self.pages, self.no_feed, self.runs, self.asked = pages, no_feed, runs or {}, []
 
     def __call__(self, url, headers=None, timeout=20):
         self.asked.append(url)
+        if "/actions/workflows/" in url:
+            name = url.split("/actions/workflows/")[1].split("/")[0]
+            if name not in self.runs:
+                return 404, ""
+            return 200, json.dumps({"workflow_runs": page_of(self.runs[name], url)})
         if "/feeds/videos.xml" in url:
             down = any(url.endswith("channel_id=" + CHANNELS[lang]) for lang in self.no_feed)
             return (0, "timed out") if down else (200, YT_FEED % ago(days=2))
@@ -329,15 +345,22 @@ class Web:
         return 404, ""
 
 
-def hub_fixture(root, history=None):
-    """A made-up hub as bs.main() reads it: one project with four YouTube channels, and the saved history."""
+def page_of(runs, url):
+    """The first page of a list of runs as GitHub gives it: as many as per_page in the address says (30 without)."""
+    asked = re.search(r"[?&]per_page=(\d+)", url)
+    return runs[:int(asked.group(1)) if asked else 30]
+
+
+def hub_fixture(root, history=None, extra=None):
+    """A made-up hub as bs.main() reads it: one project with four YouTube channels (and the settings in `extra`),
+    and the saved history."""
     shutil.rmtree(root, ignore_errors=True)
     os.makedirs(root)
     write(root, "projects.yml", {"projects": [{"name": "yt", "title": "Yt", "enabled": True}]})
     write(root, "projects/yt/project.yml", {
         "name": "yt", "title": "Yt", "langs": {lang: {} for lang in CHANNELS},
         "accounts": [{"lang": lang, "platform": "youtube", "handle": f"yt.{lang}", "id": cid}
-                     for lang, cid in CHANNELS.items()]})
+                     for lang, cid in CHANNELS.items()], **(extra or {})})
     write(root, "budgets/elevenlabs.yml", {"plan": "none"})
     write(root, "hub/youtube-timetable.yml", {"slots": []})
     if history is not None:
@@ -347,11 +370,11 @@ def hub_fixture(root, history=None):
     bs._REASONS.clear()
 
 
-def hub_build(pages, no_feed=(), show=False):
+def hub_build(pages, no_feed=(), show=False, runs=None):
     """One whole build of the made-up hub (bs.main, as the workflow "Hub status" runs it) with no key in its
     environment: (the numbers file, its accounts by language, the saved history, the stand-in network), and with
-    `show` also what the build printed."""
-    web, real, argv, said = Web(pages, no_feed), bs.http_get, sys.argv, io.StringIO()
+    `show` also what the build printed. `runs` is what GitHub lists for each workflow that it knows."""
+    web, real, argv, said = Web(pages, no_feed, runs), bs.http_get, sys.argv, io.StringIO()
     env = {k: os.environ.pop(k, None) for k in ("HUB_OFFLINE", "HUB_TIKTOK", "IG_ACCOUNTS", "ELEVENLABS_API_KEY")}
     os.environ["HUB_TIKTOK"], bs.http_get, sys.argv = "0", web, argv[:1] + ["--print"]
     try:
@@ -518,6 +541,175 @@ def subscriber_checks(root):
           and bs.reading_day("2026-12-10") == "2026-12-10" and bs.reading_day(None) is None
           and evening == "2026-12-14" and bs.hub_today() == today,
           (bs.reading_day("2026-12-15T07:30:00Z"), bs.reading_day("2026-12-15T08:30:00Z"), evening))
+
+
+def turn_fixture(root, late, turn=None, gap=480, own_time=False):
+    """A made-up project that sends one reel per gap from a backlog. The last reel went out one gap and `late` minutes
+    ago and a reel waits whose time passed long before, so that reel is `late` minutes late. With own_time the last
+    reel went out long ago and the waiting reel's own time was `late` minutes ago. `turn` is how often the poster
+    takes a turn (turn_minutes). Its workflow ig.yml is one that only its own run starts again."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    write(root, "config.yml", {"ig": {"direct": True, "gap_minutes": gap, "first_episode": 1}})
+    backlog = {"platform": "instagram", "glob": "posts/ep*.yml", "settings": "config.yml", "key": "ig",
+               "via": "ig-direct", **({"turn_minutes": turn} if turn else {})}
+    write(root, "projects/turn/project.yml", {
+        "name": "turn", "title": "Turn", "langs": {"en": {}},
+        "accounts": [{"lang": "en", "platform": "instagram", "handle": "turn.en"}],
+        "workflows": ["ig.yml"], "restarts_itself": {"ig.yml": "the reels"},
+        "sources": {"queue": {"format": "posts-yml", "glob": "posts/*.yml"},
+                    "state": [{"format": "targets-json", "glob": "state/ep*.json"}], "backlog": backlog}})
+    long_ago = 3000
+    post(root, "ep01-sent", 1, date=day(9), en={}, state={"en.instagram": {
+        "via": "ig-direct", "status": "sent", "link": "https://x/1",
+        "sentAt": ago(minutes=gap + (long_ago if own_time else late))}})
+    post(root, "ep02-waits", 2, date=day(9), en={"at": ago(minutes=late if own_time else late + long_ago)})
+    bs.ROOT = root
+    bs._REPO_FILES.clear()
+    bs._REASONS.clear()
+
+
+def listed(*runs):
+    """GitHub's list of a workflow's runs, newest first, from (status, conclusion, minutes since it last changed)."""
+    return [{"status": status, "conclusion": conclusion, "updated_at": ago(minutes=m), "created_at": ago(minutes=m + 9),
+             "run_started_at": ago(minutes=m + 8), "html_url": f"https://x/run/{i}", "event": "workflow_dispatch"}
+            for i, (status, conclusion, m) in enumerate(runs)]
+
+
+def poster_checks(root):
+    """A poster that takes a turn only every so often, and a workflow that only its own run starts again."""
+    def late_line(late, **how):
+        turn_fixture(root, late, **how)
+        p, acc = build("turn")
+        w = backlog_warnings(p)
+        return (w[0]["level"], w[0]["text"]) if len(w) == 1 else (None, w), acc["en.instagram"]
+    start = "Turn en instagram: 1 post waits in the backlog and the next one is "
+    turned = " late (its poster takes a turn about every 150 min): no turn has posted it"
+    (level, text), en = late_line(190, turn=150)
+    check("a reel that only waits for its poster's next turn is not late: no line 3 h 10 min after its time, with a "
+          "turn every 2.5 hours", level is None and text == [] and en["backlog"].get("turn_minutes") == 150
+          and (en["backlog"]["due_now"], minutes_from_now(en["backlog"]["next"])) == (1, -190), (text, en["backlog"]))
+    (level, text), _ = late_line(200, turn=150)
+    check("a turn and 45 minutes after its time: a warning that names the turn",
+          (level, text) == ("warn", start + "3 h 20 min" + turned), (level, text))
+    (level, text), _ = late_line(295, turn=150)
+    (level2, text2), _ = late_line(305, turn=150)
+    check("just under two turns it is still a warning, after two turns an error",
+          (level, text) == ("warn", start + "4 h 55 min" + turned)
+          and (level2, text2) == ("error", start + "5 h 5 min" + turned), (level, text, level2, text2))
+    (level, text), en = late_line(200, turn=150, own_time=True)
+    (level2, text2), en2 = late_line(100, turn=150, own_time=True)
+    check("a reel whose own time comes later than one gap after the last reel is judged by its own time",
+          (level, text) == ("warn", start + "3 h 20 min" + turned) and minutes_from_now(en["backlog"]["next"]) == -200
+          and level2 is None and text2 == [] and minutes_from_now(en2["backlog"]["next"]) == -100,
+          (level, text, en["backlog"], text2))
+    (level, text), en = late_line(50)
+    (level2, _), _ = late_line(475)
+    (level3, text3), _ = late_line(485)
+    check("a project that names no turn keeps the plain rule: 45 minutes late is a warning, a whole gap an error",
+          (level, text) == ("warn", start + "50 min late (one is due every 480 min): its poster has not run")
+          and "turn_minutes" not in en["backlog"] and level2 == "warn"
+          and (level3, text3) == ("error", start + "8 h 5 min late (one is due every 480 min): its poster has not run"),
+          (level, text, en["backlog"], level2, level3, text3))
+
+    # the workflow that only its own run starts again: the reels are on time here, so every line is about the workflow
+    turn_fixture(root, 10, turn=150)
+    p, _ = build("turn")
+    ended, url = bs.iso(NOW - dt.timedelta(minutes=40)), "https://x/last"
+    done = {"last": ended, "conclusion": "success", "url": url, "event": "workflow_dispatch", "failures_of_last5": 0}
+    going = {"since": bs.iso(NOW - dt.timedelta(minutes=30)), "url": "https://x/now"}
+
+    def chain(row, project=p):
+        return [w for w in bs.warnings([project], {} if row is None else {"ig.yml": row}, {}) if "ig.yml" in w["text"]]
+    w = chain({**done, "active": 0})
+    check("a workflow that only its own run starts again has no run going: one error for its project, with what "
+          "stops and when its last run ended",
+          p["restarts_itself"] == {"ig.yml": "the reels"} and len(w) == 1
+          and (w[0]["level"], w[0]["project"], w[0].get("link")) == ("error", "turn", url)
+          and w[0]["text"] == "workflow ig.yml is not running, and only its own run starts the next one. Stopped "
+                              f"with it: the reels (its last run ended {ended})", w)
+    check("a run that is going, and a first run that has not finished: no line",
+          chain({**done, "active": 1, "running": going}) == []
+          and chain({"last": None, "active": 1, "running": going}) == [])
+    check("an older run that still waits behind a short run started by hand: no line",
+          chain({**done, "active": 1}) == [], chain({**done, "active": 1}))
+    w = chain({**done, "conclusion": "failure", "failures_of_last5": 1, "active": 0})
+    check("its last run failed and none is going: this one line, not a second one about the failure",
+          len(w) == 1 and w[0]["text"].endswith(f"Stopped with it: the reels (its last run failed {ended})"), w)
+    w = chain({**done, "last": bs.iso(NOW - dt.timedelta(minutes=15)), "active": 0})
+    check("the last run ended five minutes ago: the next one may not be listed yet, so no line; after a quarter of an "
+          "hour there is one",
+          chain({**done, "last": bs.iso(NOW - dt.timedelta(minutes=5)), "active": 0}) == [] and len(w) == 1, w)
+    w = chain({"last": None, "active": 0})
+    check("a workflow that never ran is named too, and a list that could not be read or was not asked (a build "
+          "without the network) raises no line",
+          len(w) == 1 and w[0]["text"].endswith("Stopped with it: the reels (it has never run)")
+          and chain({"error": "HTTP 502"}) == [] and chain(None) == [], w)
+    plain = {**p, "restarts_itself": {}}
+    w = chain({**done, "conclusion": "failure", "failures_of_last5": 1, "active": 0}, plain)
+    check("a switched-off project raises none, and a workflow that is not named keeps the plain rules: no line when "
+          "its last run was fine, the failure line when it failed",
+          chain({**done, "active": 0}, {**p, "enabled": False}) == [] and chain({**done, "active": 0}, plain) == []
+          and len(w) == 1 and w[0]["text"] == f"workflow ig.yml: last run failed ({ended})", w)
+
+    # GitHub's list of runs, as the build reads it
+    def read(code, runs=None, deep=()):
+        real = bs.http_get
+        bs.http_get = lambda url, headers=None, timeout=20: (
+            code, json.dumps({"workflow_runs": page_of(runs or [], url)}))
+        try:
+            return bs.workflow_runs(["ig.yml"], deep)["ig.yml"]
+        finally:
+            bs.http_get = real
+    a = read(200, listed(("in_progress", None, 1), ("completed", "success", 130)))
+    b = read(200, listed(("completed", "success", 3), ("in_progress", None, 60)))
+    c = read(200, listed(("queued", None, 0), ("completed", "failure", 1)))
+    check("the list of a workflow's runs: a run that is going or waiting counts as active, and it is 'running' only "
+          "when it is the newest one",
+          (a["active"], "running" in a, a["conclusion"]) == (1, True, "success")
+          and (b["active"], "running" in b) == (1, False) and (c["active"], "running" in c) == (1, True), (a, b, c))
+    d = read(200, listed(("completed", "cancelled", 5), ("completed", "success", 140)))
+    check("no run going: none active; a workflow without runs has none; a list that could not be read says so",
+          (d["active"], d["conclusion"]) == (0, "cancelled") and read(200) == {"last": None, "active": 0}
+          and read(500) == {"error": "HTTP 500"}, (d, read(200), read(500)))
+    # six short runs that someone started by hand since the run that waits began; the third and the sixth failed
+    hidden = listed(*[("completed", "failure" if m in (4, 7) else "success", m) for m in range(2, 8)],
+                    ("in_progress", None, 100), ("completed", "success", 130))
+    e, f = read(200, hidden, deep=["ig.yml"]), read(200, hidden)
+    check("a workflow that restarts itself is read 20 runs back: the run that waits counts behind six short runs, "
+          "which five runs would not show; every other number still comes from the newest five (one failure, not two)",
+          e["active"] == 1 and f["active"] == 0 and "running" not in e
+          and {k: v for k, v in e.items() if k != "active"} == {k: v for k, v in f.items() if k != "active"}
+          and (e["failures_of_last5"], e["last"], e["url"]) == (1, hidden[0]["updated_at"], "https://x/run/0"), (e, f))
+
+    # whole builds of a made-up hub: the project's list of workflows leaves the one that restarts itself out
+    hub = root + "-hub"
+    hub_fixture(hub, extra={"workflows": ["other.yml"], "restarts_itself": {"ig.yml": "the reels"}})
+    pages = {lang: (200, YT_NEW_PAGE % "5") for lang in CHANNELS}
+    fine = listed(("completed", "success", 40))
+    data, _, _, web = hub_build(pages, runs={"ig.yml": fine, "other.yml": fine})
+    lines = [w["text"] for w in data["warnings"] if "yml" in w["text"]]
+    asked = [u for u in web.asked if "/actions/workflows/ig.yml/runs" in u]
+    plain_asked = [u for u in web.asked if "/actions/workflows/other.yml/runs" in u]
+
+    def active(data, name):
+        return (data["workflows"].get(name) or {}).get("active")
+    check("a whole build: the workflow is read although the project's list leaves it out (20 runs back, a plain one "
+          "5), its line is in the numbers file with the project's hint, and a plain workflow that is not running "
+          "raises none",
+          len(asked) == 1 and "per_page=20&" in asked[0] and len(plain_asked) == 1 and "per_page=5&" in plain_asked[0]
+          and len(lines) == 1 and lines[0].startswith("workflow ig.yml is not running")
+          and active(data, "ig.yml") == 0 and active(data, "other.yml") == 0
+          and data["projects"][0]["restarts_itself"] == {"ig.yml": "the reels"}, (asked, lines))
+    data, _, _, _ = hub_build(pages, runs={"ig.yml": listed(("in_progress", None, 1), ("completed", "success", 130))})
+    check("a whole build with its run going: no line",
+          not any("yml" in w["text"] for w in data["warnings"]) and active(data, "ig.yml") == 1,
+          [w["text"] for w in data["warnings"]])
+    data, _, _, _ = hub_build(pages, runs={"ig.yml": hidden, "other.yml": hidden})
+    check("a whole build with its run waiting behind six short runs: no line, although two of the short runs failed "
+          "(the newest one was fine); the plain workflow is read 5 runs back and shows none going",
+          not any("yml" in w["text"] for w in data["warnings"]) and active(data, "ig.yml") == 1
+          and active(data, "other.yml") == 0, [w["text"] for w in data["warnings"]])
 
 
 def build(name="demo"):
@@ -1088,6 +1280,7 @@ def main():
               acc["en.youtube"].get("fail_reasons"))
 
         subscriber_checks(os.path.join(tmp, "hub"))
+        poster_checks(os.path.join(tmp, "turn"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]

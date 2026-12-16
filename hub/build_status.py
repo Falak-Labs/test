@@ -397,10 +397,14 @@ def count_backlog(b, cfg, langs, accounts, evs):
     """A platform whose poster takes the oldest post that is not out yet, one per account per gap, whatever time the
     post file names (Build-It's Instagram, scripts/ig.py). Counted by that poster's own rules (ig.py pending and
     last_direct): holds do not apply, a time in the past means due now, and the next post goes out one gap after
-    the last one. So the count is the real backlog, not only the posts with a time still ahead."""
+    the last one. So the count is the real backlog, not only the posts with a time still ahead.
+    turn_minutes in the entry says how often that poster takes a turn where this is not the gap (Build-It's Instagram
+    since Dec 15 2026: one reel every 8 hours, but its workflow looks about every 2.5 hours): a post may wait that
+    long past its time before it is called late (warnings)."""
     platform = b.get("platform") or "instagram"
     first = int(cfg.get("first_episode") or 0)
     gap = dt.timedelta(minutes=int(cfg.get("gap_minutes") or 120))
+    turn = int(b.get("turn_minutes") or 0)         # how often its poster takes a turn, where that is not the gap
     via = b.get("via")
     for lang in langs:
         acc = accounts.get(f"{lang}.{platform}")
@@ -438,7 +442,7 @@ def count_backlog(b, cfg, langs, accounts, evs):
             at = NOW if due_now else due       # never posted this way yet: the first one goes at the next run
         acc["waiting"] += len(due_now) + len(later)
         acc["backlog"] = {"due_now": len(due_now), "later": len(later), "gap_minutes": int(gap.total_seconds() // 60),
-                          "last": iso(last), "next": iso(at)}
+                          "last": iso(last), "next": iso(at), **({"turn_minutes": turn} if turn else {})}
         if not acc["next_post"] or at < parse_time(acc["next_post"]["at"]):
             acc["next_post"] = {"slug": slug, "at": iso(at), "via": via or "queue"}
 
@@ -791,19 +795,24 @@ def update_history(projects, credits=None, tiktok=None):
 
 # ---------------------------------------------------------------- workflows (GitHub Actions)
 
-def workflow_runs(names):
+def workflow_runs(names, deep=()):
+    """The newest runs of each workflow, as GitHub lists them. A name in deep is a workflow that only its own run
+    starts again: its list is read further back, so the run that waits is still found behind short runs that someone
+    started by hand in between. Every other number comes from the newest RUNS_LISTED runs, for all workflows alike."""
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     hdr = {"Accept": "application/vnd.github+json"}
     if token:
         hdr["Authorization"] = f"Bearer {token}"
     out = {}
     for wf in names:
-        code, text = http_get(f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/runs?per_page=5"
+        n = RUNS_DEEP if wf in deep else RUNS_LISTED
+        code, text = http_get(f"https://api.github.com/repos/{REPO}/actions/workflows/{wf}/runs?per_page={n}"
                               "&exclude_pull_requests=true", headers=hdr)
         if code != 200:
             out[wf] = {"error": f"HTTP {code}"}
             continue
-        every = json.loads(text).get("workflow_runs", [])
+        listed = json.loads(text).get("workflow_runs", [])
+        every = listed[:RUNS_LISTED]
         runs = [r for r in every if r.get("status") == "completed"]
         row = {"last": None}
         if runs:
@@ -814,6 +823,9 @@ def workflow_runs(names):
             # the newest run is still going (some jobs wait for hours between posts): it replaces an older failure
             row["running"] = {"since": every[0].get("run_started_at") or every[0].get("created_at"),
                               "url": every[0].get("html_url")}
+        # how many of the listed runs are not finished: a run that waits for hours to start its workflow again
+        # (restarts_itself) can be older than a short run that someone started by hand in between
+        row["active"] = sum(1 for r in listed if r.get("status") != "completed")
         out[wf] = row
     return out
 
@@ -824,6 +836,10 @@ TIKTOK_ID = re.compile(r'"id":"(\d{18,20})"')
 CLOCK_WORKFLOW = "hub-clock.yml"                   # the hub's own clock; GitHub's timer is not dependable here
 BACKLOG_LATE_MIN = 45                              # a backlog post this late means its poster has not run (a normal
                                                    # turn is about 15 minutes late: two repo downloads and the upload)
+CHAIN_GRACE_MIN = 10                               # a workflow that starts itself again shows its next run within
+                                                   # seconds; with none this long after the last one ended, none comes
+RUNS_LISTED, RUNS_DEEP = 5, 20                     # how many of a workflow's newest runs are read; the larger number
+                                                   # is for a workflow that starts itself again (workflow_runs)
 
 
 TIKTOK_STATE = re.compile(r'<script id="__FRONTITY_CONNECT_STATE__"[^>]*>(.*?)</script>', re.S)
@@ -1217,6 +1233,8 @@ def build_project(entry, online=True):
         "name": name, "title": p.get("title") or entry.get("title"), "enabled": entry.get("enabled", True),
         "series": p.get("series"), "daily_output": p.get("daily_output"), "youtube_slot": p.get("youtube_slot"),
         "routines": p.get("routines") or [], "workflows": p.get("workflows") or [],
+        # workflows that only their own run starts again, with a few words on what stops with them (warnings)
+        "restarts_itself": p["restarts_itself"] if isinstance(p.get("restarts_itself"), dict) else {},
         "elevenlabs_per_day": (p.get("budget") or {}).get("elevenlabs_per_day"),
         "accounts": list(accounts.values()), "runs": runs_log(name),
     }
@@ -1285,13 +1303,18 @@ def warnings(projects, wf, budget):
                                         f"{d['before']:,}"})
             bl = a.get("backlog") or {}
             nxt = parse_time(bl.get("next"))
-            if bl.get("due_now") and nxt and NOW - nxt > dt.timedelta(minutes=BACKLOG_LATE_MIN):
+            # A poster that takes a turn only every turn_minutes lets a post wait that long past its time: no delay.
+            turn = int(bl.get("turn_minutes") or 0)
+            if bl.get("due_now") and nxt and NOW - nxt > dt.timedelta(minutes=turn + BACKLOG_LATE_MIN):
                 late = int((NOW - nxt).total_seconds() // 60)
-                missed = late >= bl["gap_minutes"]             # a whole turn went by without a post
+                missed = late >= turn + (turn or bl["gap_minutes"])    # a whole turn went by without a post
                 by = f"{late // 60} h {late % 60} min" if late >= 60 else f"{late} min"
+                why = (f"its poster takes a turn about every {turn} min): no turn has posted it" if turn
+                       else f"one is due every {bl['gap_minutes']} min): its poster has not run")
+                n = bl["due_now"]
                 out.append({"level": "error" if missed else "warn", "project": p["name"],
-                            "text": f"{label}: {bl['due_now']} posts wait in the backlog and the next one is {by} "
-                                    f"late (one is due every {bl['gap_minutes']} min): its poster has not run"})
+                            "text": f"{label}: {n} post{' waits' if n == 1 else 's wait'} in the backlog and the next "
+                                    f"one is {by} late ({why}"})
     if unread:                                     # one line for the hub: the cause is YouTube's page, not a project
         unread.sort()
         age = NOW - unread[0][0]
@@ -1300,13 +1323,26 @@ def warnings(projects, wf, budget):
                             f"({', '.join(name for _, name, _ in unread[:6])}): the last saved reading is "
                             f"{age.days} d {age.seconds // 3600} h old, so an old count is shown "
                             f"({unread[0][2]})"[:300]})
+    # A workflow that only its own run starts again (a project's restarts_itself): with no run of it going, nothing
+    # starts it any more, and what it posts stops without a failed run to show for it.
+    chained = {name: (p["name"], str(what or "its posts")) for p in projects if p["enabled"]
+               for name, what in (p.get("restarts_itself") or {}).items()}
     for name, r in wf.items():
         going = parse_time((r.get("running") or {}).get("since"))
+        ended = parse_time(r.get("last"))
         if name == CLOCK_WORKFLOW:
             if not r.get("error") and not r.get("running"):
                 out.append({"level": "error", "project": "hub", "link": r.get("url"),
                             "text": "the hub clock is not running: timed jobs start only when GitHub's own timer fires "
                                     f"(last clock run ended {r.get('last') or 'never'})"})
+        elif name in chained and not r.get("error") and not r.get("active") \
+                and (not ended or NOW - ended > dt.timedelta(minutes=CHAIN_GRACE_MIN)):
+            proj, what = chained[name]
+            how = "failed" if r.get("conclusion") == "failure" else "ended"
+            last = f"its last run {how} {r['last']}" if r.get("last") else "it has never run"
+            out.append({"level": "error", "project": proj, "link": r.get("url"),
+                        "text": f"workflow {name} is not running, and only its own run starts the next one. Stopped "
+                                f"with it: {what} ({last})"})
         elif r.get("conclusion") == "failure" and not r.get("running"):
             out.append({"level": "error", "project": "hub", "text": f"workflow {name}: last run failed ({r.get('last')})",
                         "link": r.get("url")})
@@ -1391,8 +1427,9 @@ def main():
     if online:
         keep_subscribers(projects, load_history())
     history_days = update_history(projects, live, fresh) if online else 0
-    wf_names = sorted({w for p in projects if p["enabled"] for w in p["workflows"]} | {CLOCK_WORKFLOW})
-    wf = workflow_runs(wf_names) if online else {}
+    wf_names = sorted({w for p in projects if p["enabled"] for w in [*p["workflows"], *p["restarts_itself"]]}
+                      | {CLOCK_WORKFLOW})
+    wf = workflow_runs(wf_names, {w for p in projects if p["enabled"] for w in p["restarts_itself"]}) if online else {}
     clock = wf.get(CLOCK_WORKFLOW) or {}
     if clock.get("error"):
         wf.pop(CLOCK_WORKFLOW, None)               # not readable (or not on main yet): no row in the jobs table
