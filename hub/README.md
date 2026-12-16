@@ -58,9 +58,12 @@ one JSON:
 - a platform that is posted oldest first from a backlog (Build-It's Instagram: `scripts/ig.py`, one reel per account
   every `ig.gap_minutes`) is counted by its poster's own rules, read from the project's `config.yml` through the
   `backlog:` entry of its `project.yml`: holds do not apply, a time in the past means due now, and the next post is
-  one gap after the last one. Before Dec 10 the hub counted only posts with a time still ahead and showed 14 and 0
-  waiting while 53 and 53 were in the backlog. `hub/build_status_selftest.py` checks these rules on a made-up project
-  (workflow "Hub numbers test");
+  one gap after the last one, or at its own time when that is later. Before Dec 10 the hub counted only posts with a
+  time still ahead and showed 14 and 0 waiting while 53 and 53 were in the backlog. A poster that does not run at
+  each post's time but takes a turn every so often has that turn named in the entry (`turn_minutes: 150` for
+  Build-It since Dec 15, when the gap became 8 hours and the poster kept its turn of about 2 hours 10 minutes): a
+  post then waits up to one turn past its time, and that is no delay. `hub/build_status_selftest.py` checks these
+  rules on a made-up project (workflow "Hub numbers test");
 - a reel that its project posts straight to Instagram (The Dark Told Me: `scary/ig_post.py`, a queue entry with
   `"ig_direct": true`, which leaves Instagram out of `platforms`, its list for Buffer) is a queued Instagram post
   like any other. That poster's state file keeps a time only once the reel is published, so the queue's time
@@ -127,7 +130,12 @@ one JSON:
   counts for the time it was due, and the warning says that it was moved), a waiting post that Buffer will refuse
   for its daily limit (named while there is still time to move it), a post missing on TikTok or Instagram, an
   account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
-  not run; an error once a whole turn was missed), videos that went out and were shown to almost nobody (the 3
+  not run; an error once a whole turn was missed; with `turn_minutes` in the entry the line comes 45 minutes after
+  one such turn and is an error after two), a workflow that only its own run starts again and that has no run going
+  or waiting (`restarts_itself` in the project's file, with what stops with it: nothing starts such a workflow any
+  more and no failed run shows it, so this is one error for its project, 10 minutes after its last run ended; its
+  runs are read 20 back, not 5, so that short runs started by hand do not hide the one that waits, and a list
+  that could not be read raises nothing), videos that went out and were shown to almost nobody (the 3
   newest that had time to be seen all stayed at a tenth of the ones before them), YouTube channels whose
   last saved subscriber count is more than 48 hours old (one line for the hub, because the page then shows an old
   count), a failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over
@@ -356,7 +364,10 @@ only after he has confirmed the copy, after 2 to 3 good days on the new flow, an
 4. **One Instagram secret reader** (`scripts/ig_secret.py`) used by all three posters today and by the shared
    publisher later. It understands every shape the secret could take and prints only its shape.
 5. **Watchdog instead of self-re-arming chains.** A silent account or a failed workflow shows on the dashboard within
-   30 minutes, whatever caused it. Fixed daily scheduled tasks replace the reminder chains in Phase 3.
+   30 minutes, whatever caused it. Fixed daily scheduled tasks replace the reminder chains in Phase 3. A chain that
+   is still in use is named in its project's file (`restarts_itself`), so the dashboard says when it has ended:
+   Build-It's `ig.yml` starts itself and the TikTok refill again, and on Dec 15 a longer gap between reels would
+   have ended it without a failed run (found the same evening and fixed before it stopped).
 6. **One clock for the hub.** GitHub's timer cannot carry a 24/7 schedule in this repo, so the hub has its own clock
    with one table (see "The hub clock"). It replaces the per-project clock workflows and waiting chains over time.
 7. **TikTok is checked on TikTok.** "Handed to Buffer" is not "posted". The dashboard reads each account's public
