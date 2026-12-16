@@ -1,4 +1,4 @@
-# Post status 2026-12-16T21:26:33+00:00
+# Post status 2026-12-16T21:34:33+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -417,7 +417,7 @@
 | ep182-steadycamera | en.instagram | not created |  |  |
 | ep182-steadycamera | en.tiktok | sent |  | 2026-12-14T04:02:29.536Z https://www.tiktok.com/@congratsengineer/video/7719004654020988191?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep183-railgauge | ar.instagram | not created |  |  |
-| ep183-railgauge | ar.tiktok | scheduled |  | 2026-12-16T21:30:00.000Z |
+| ep183-railgauge | ar.tiktok | sent |  | 2026-12-16T21:32:16.459Z https://tiktok.com/@kef.tenbeni/video/7720017381417946382 |
 | ep183-railgauge | en.instagram | not created |  |  |
 | ep183-railgauge | en.tiktok | sent |  | 2026-12-14T06:01:28.630Z https://www.tiktok.com/@congratsengineer/video/7719035507790925069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep184-photofinish | ar.tiktok | scheduled |  | 2026-12-17T00:30:00.000Z |
@@ -430,6 +430,7 @@
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://www.tiktok.com/@congratsengineer/video/7719159964543012109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep188-smartcruise | ar.tiktok | scheduled |  | 2026-12-17T12:30:00.000Z |
 | ep188-smartcruise | en.tiktok | sent |  | 2026-12-14T16:05:22.550Z https://www.tiktok.com/@congratsengineer/video/7719190944947522829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep189-dollyzoom | ar.tiktok | scheduled |  | 2026-12-17T15:30:00.000Z |
 | ep189-dollyzoom | en.tiktok | sent |  | 2026-12-14T18:06:16.997Z https://www.tiktok.com/@congratsengineer/video/7719222066704108813?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | ar.instagram | sent |  | 2026-11-10T18:01:15.833Z https://www.instagram.com/reel/DfkgAqrtSJc/ |
 | ep19-dam | ar.tiktok | sent |  | 2026-11-12T06:01:18.759Z https://www.tiktok.com/@kef.tenbeni/video/7707160795318127885?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
