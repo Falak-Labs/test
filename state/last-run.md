@@ -1,4 +1,4 @@
-# Last posting run 2026-12-15T23:39:49+00:00
+# Last posting run 2026-12-16T01:21:42+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -337,14 +337,13 @@
 - ep180-moonlander ar.youtube: on hold in posts/ep180-moonlander.yml
 - ep181-chessclock en.youtube: on hold in posts/ep181-chessclock.yml
 - ep181-chessclock ar.youtube: on hold in posts/ep181-chessclock.yml
-- ep181-chessclock ar.tiktok: scheduled (Wed 16 Dec 15:30 UTC) id 6b21cfca47f497f32760d3a9
 - sm20 en.youtube: on hold in posts/sm20.yml
 - sm20 en.tiktok: on hold in posts/sm20.yml
 - sm20 ar.youtube: on hold in posts/sm20.yml
 - sm20 ar.tiktok: on hold in posts/sm20.yml
 - ep182-steadycamera en.youtube: on hold in posts/ep182-steadycamera.yml
 - ep182-steadycamera ar.youtube: on hold in posts/ep182-steadycamera.yml
-- ep182-steadycamera ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep182-steadycamera ar.tiktok: scheduled (Wed 16 Dec 18:30 UTC) id 6b21e7a98e9c89beb3a75b76
 - ep183-railgauge en.youtube: on hold in posts/ep183-railgauge.yml
 - ep183-railgauge ar.youtube: on hold in posts/ep183-railgauge.yml
 - ep183-railgauge ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
