@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-16T08:47:12+00:00
+# Yallah Say Buffer channels, checked 2026-12-16T19:35:04+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -145,7 +145,7 @@
 - naddaha-p2-en en.tiktok: sent, sent 2026-11-26T21:05:17.488Z, https://www.tiktok.com/@thedarktoldme/video/7712588756594756878
 - naddaha-p3-en en.instagram: sent, sent 2026-11-27T00:05:01.253Z, https://www.instagram.com/reel/DgOWXmPhtwa/
 - naddaha-p3-en en.tiktok: sent, sent 2026-11-27T00:06:11.373Z, https://www.tiktok.com/@thedarktoldme/video/7712635350690057485
-- pendle-p1-en en.tiktok: scheduled, due 2026-12-16T17:00:11.000Z
+- pendle-p1-en en.tiktok: sent, sent 2026-12-16T17:17:10.769Z, https://tiktok.com/@thedarktoldme/video/7719951544841538829
 - pendle-p2-en en.tiktok: scheduled, due 2026-12-16T21:02:10.000Z
 - pendle-p3-en en.tiktok: scheduled, due 2026-12-17T00:02:31.000Z
 - pov-alcatraz-en en.tiktok: scheduled, due 2026-12-17T21:02:45.000Z
@@ -234,7 +234,7 @@
 - borley-p3-ar ar.instagram: sent, sent 2026-12-02T20:10:01.277Z, https://www.instagram.com/reel/DgdYFB0Obef/
 - borley-p3-ar ar.tiktok: sent, sent 2026-12-02T20:07:08.028Z, https://www.tiktok.com/@thedarktoldmear/video/7714800459919150350
 - catacombs-ar ar.tiktok: sent, sent 2026-12-15T20:07:34.199Z, https://tiktok.com/@thedarktoldmear/video/7719624671620025613
-- chat-ar-pilot ar.tiktok: scheduled, due 2026-12-16T18:45:06.000Z
+- chat-ar-pilot ar.tiktok: sent, sent 2026-12-16T18:47:13.945Z, https://tiktok.com/@thedarktoldmear/video/7719974719298063629
 - chellah-p1-ar ar.instagram: sent, sent 2026-12-11T15:14:10.741Z, https://www.instagram.com/reel/Dg0BaP5uSGP/
 - chellah-p1-ar ar.tiktok: sent, sent 2026-12-11T15:09:14.423Z, https://www.tiktok.com/@thedarktoldmear/video/7718063408293235982
 - chellah-p2-ar ar.instagram: sent, sent 2026-12-11T17:37:55.019Z, https://www.instagram.com/reel/Dg0R6kmPdMA/
@@ -324,7 +324,7 @@
 - jazirah-p3-ar ar.instagram: sent, sent 2026-11-27T20:06:41.724Z, https://www.instagram.com/reel/DgQf47BidwW/
 - jazirah-p3-ar ar.tiktok: sent, sent 2026-11-27T20:06:18.662Z, https://www.tiktok.com/@thedarktoldmear/video/7712944624460893453
 - kuldhara-ar ar.tiktok: sent, sent 2026-12-13T20:14:46.967Z, https://www.tiktok.com/@thedarktoldmear/video/7718883180530470157
-- leap-ar ar.tiktok: scheduled, due 2026-12-16T15:01:02.000Z
+- leap-ar ar.tiktok: sent, sent 2026-12-16T15:12:30.044Z, https://tiktok.com/@thedarktoldmear/video/7719919760225488159
 - mary-p1-ar ar.instagram: sent, sent 2026-11-28T15:08:52.598Z, https://www.instagram.com/reel/DgSilXjBlXv/
 - mary-p1-ar ar.tiktok: sent, sent 2026-11-28T15:06:49.513Z, https://www.tiktok.com/@thedarktoldmear/video/7713238735218855182
 - mary-p2-ar ar.instagram: sent, sent 2026-11-28T17:36:36.183Z, https://www.instagram.com/reel/DgSzYblhX8r/
@@ -339,7 +339,7 @@
 - naddaha-p3-ar ar.tiktok: sent, sent 2026-11-26T20:07:06.114Z, https://www.tiktok.com/@thedarktoldmear/video/7712573751002402062
 - pov-bran-ar ar.tiktok: scheduled, due 2026-12-17T20:01:00.000Z
 - pov-centralia-ar ar.tiktok: scheduled, due 2026-12-17T15:01:59.000Z
-- pov-poveglia-ar ar.tiktok: scheduled, due 2026-12-16T17:30:42.000Z
+- pov-poveglia-ar ar.tiktok: sent, sent 2026-12-16T17:35:14.725Z, https://tiktok.com/@thedarktoldmear/video/7719956593357475086
 - poveglia-ar ar.tiktok: sent, sent 2026-12-13T15:06:57.935Z, https://www.tiktok.com/@thedarktoldmear/video/7718805053263318285
 - pripyat-ar ar.tiktok: sent, sent 2026-12-15T15:11:02.766Z, https://tiktok.com/@thedarktoldmear/video/7719548211609849102
 - qasimi-p1-ar ar.instagram: sent, sent 2026-12-04T15:12:21.703Z, https://www.instagram.com/reel/Dgh_vnysxNq/
