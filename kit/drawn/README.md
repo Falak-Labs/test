@@ -1,0 +1,22 @@
+# Drawn video styles (approved by Ahmad, Dec 16 2026 03:21 UTC: "Great that's the new plan")
+
+Rule from Ahmad (Dec 16 00:02 UTC): videos are DRAWN in code by Claude. No AI-generated pictures or AI video (no Higgsfield images/video). ElevenLabs voice is fine.
+All scripts here: Python + PIL frames piped to ffmpeg (1080x1920, 30 fps, libx264 crf 19, aac). Fonts: /home/user/draw/fonts = repo fonts (Poppins-Black/Bold, Tajawal-ExtraBold/Bold). Pillow needs RAQM for Arabic. No scipy needed.
+Check 5-7 stills (ffmpeg -ss T before -i) before posting. Each day must be NEW content (new story / new race / new situations): never repost the same pilot.
+
+## 1. The Dark Told Me: chat horror (pilot pilot_dark_chat_ar_v2.mp4, 62 s)
+- Script: dark_chat2.py + chat.py (phone chat renderer; supports voice-note bubbles: msg dict with vn=<seconds>).
+- Ahmad: longer, better sound effects, NO "قصة خيالية" label. Keep 55-65 s.
+- Recipe: a text conversation at night (mom/brother/friend), hook overlay 0-3.4 s ("رسالة من أمي الساعة 2:47 الفجر"), 15-20 messages, a twist every ~10 s, synthesized SFX timed to the story (footsteps, knocks, door handle rattle, creak, riser, boom+sting, heartbeats, wind + hum bed, clock ticks), 1-2 short ElevenLabs lines (Fahad YCN2uLvOoKxKJtRmeub3 AR / George JBFqnCBsd6RMkjVDRZzb EN), one as a voice note, one muffled through the door (ffmpeg lowpass+echo). Ending: glitch + end card "تبي الجزء الثاني؟ / اكتب 1 في التعليقات".
+- Loudness: after render, ffmpeg -c:v copy -af "volume=10dB,alimiter=limit=0.89:attack=3:release=80:level=false" (about -18 LUFS).
+- EN version: same renderer with rtl=False and an English story.
+
+## 2. Build-It: "RED vs BLUE" ball race (pilot pilot_buildit_race.mp4, 53 s)
+- Scripts: race_sim.py (physics), ball2.py (render + audio), race_pick.json (the chosen pair).
+- Two balls each in 10 spinning rings (top RED, bottom BLUE); first to escape wins. Each bounce plays the next note of a public-domain melody (now Grieg "Hall of the Mountain King"; rotate other public-domain tunes), ring breaks shatter, a pulse speeds up, "X TAKES THE LEAD!" banners on lead changes, "LAST RING!", winner card, "Comment your color for round 2".
+- Pick each race by searching random gaps/spins/seeds (race_search idea: run simulate for ~150 combos, pick winner escape 46-52 s, loser 1 ring away, most lead changes). Alternate which color wins; vary colors/rules (3 balls, shrinking gaps, etc.) so it never looks like a template. Handle text @congratsengineer (change per account). AR version: same video with Arabic text overlays.
+
+## 3. Yallah Say: "Spin the wheel, answer in English in 3 seconds" (pilot pilot_yallah_wheel_ma.mp4, 41 s)
+- Script: wheel.py. Wheel of 8 places (ريسطو مطار طاكسي أوطيل سبيطار حانوت بنك خدمة), 3 rounds of 12.6 s: spin 3 s with clicks -> ding -> Darija question card + Ghizlane (OfGMGmhShO8iL9jCkXy8) -> 3-2-1 countdown beeps -> green English answer + English voice (Joe Tx7VLgfksXHVnoY6jDGU) -> end "شحال جبتي من 3؟ كتبها فالكومنتير / YALLAH SAY".
+- Voice: one take for the 3 Darija questions, one take for the 3 English answers, cut by the word times ElevenLabs returns.
+- New situations every video; Palestine channel: same game with a Palestinian voice and Palestinian wording.
