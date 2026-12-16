@@ -73,6 +73,11 @@ one JSON:
   follows the Buffer poster (`yallah/post_due.py`): an empty `platforms` list means nothing goes through Buffer,
   and `at_<platform>` is that platform's own time. Before Dec 13 the hub read only `platforms` and warned "nothing
   queued" for both Instagram accounts while 5 and 3 reels were waiting;
+- a post's state is read from the file that has the name of its queue file, so a project's state glob names every
+  file of the folder (`yallah/state/*.json`, `scary/state/*.json`). Until Dec 16 Yallah Say's named only `ep*.json`,
+  and the pilots `pilot1` and `pilot1b` were queued posts whose handover to Buffer and whose refusal by TikTok the
+  hub did not see. A file in a queue or state folder that is no post's (another tool's notes without `targets`, a
+  list, a bare value) is skipped and the build goes on;
 - a Trial Reel (a queue entry with `"ig_trial"`, which `yallah/post_due.py` publishes through Meta's API with
   `trial_params`) is shown to people who do not follow the account and stays off its profile until it is shared to
   everyone. Meta does not say whether the account's media list holds it before that, so a Trial Reel that its

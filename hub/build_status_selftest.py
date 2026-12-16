@@ -54,6 +54,9 @@ by its poster's own rules, and the other platforms are counted as before.
     sleeps behind a short one started by hand, the ten minutes after the last run ended, a list that could not be
     read and a switched-off project raise none, and a failed last run gives this one line, not two. Its list of runs
     is read 20 back, not 5, so that six short runs started by hand do not hide the run that waits
+  - a queue or state folder may hold files that are not a post's (another tool's notes without targets, a list, a
+    bare value): they are skipped, the build goes on and no count changes. So a project's state glob can name every
+    file of the folder, and a post whose file has another name (a pilot) is read like the rest
 """
 import contextlib
 import datetime as dt
@@ -712,6 +715,56 @@ def poster_checks(root):
           and active(data, "other.yml") == 0, [w["text"] for w in data["warnings"]])
 
 
+def odd_file_checks(root):
+    """Files in a queue or state folder that are not a post's, and a post whose files have another name."""
+    def rows(name):
+        try:
+            return json.dumps(build(name)[0]["accounts"], sort_keys=True, default=str)
+        except Exception as e:                       # the whole dashboard build would stop here
+            return f"the build stopped: {type(e).__name__}: {e}"
+
+    # one json file per post (The Dark Told Me, Yallah Say): the state glob names every file of the folder
+    direct_fixture(root)
+    before = rows("reels")
+    write(root, "rq/state/longs.json", {"en": [{"no": 23, "lessons": ["01", "02"], "seconds": 552.5}], "ar": []})
+    write(root, "rq/state/list.json", [1, 2, 3])
+    write(root, "rq/state/word.json", "notes")
+    write(root, "rq/ig_state/list.json", [{"en": {"published": ago(hours=1)}}])
+    write(root, "rq/queue/list.json", [{"slug": "list", "en": {"at": ahead(hours=1)}}])
+    write(root, "rq/queue/number.json", 7)
+    after = rows("reels")
+    check("one json file per post: another tool's notes without targets, a list and a bare value in the queue and "
+          "state folders are skipped, and every count stays as it was", before == after and "stopped" not in after,
+          after[:300])
+    # a post whose files are not named like the rest (a pilot): read like any other when the glob names its state
+    write(root, "rq/queue/pilot1.json", {"slug": "pilot1", "en": {"at": ago(hours=2), "platforms": ["tiktok"]}})
+    write(root, "rq/state/pilot1.json", {"targets": {"en.tiktok": {
+        "id": "p1", "status": "error", "dueAt": ago(hours=2), "planned": ago(hours=2), "created": ago(hours=9),
+        "error": "{'message': 'TikTok flagged this post as potential spam and blocked it from publishing.'}"}}})
+
+    def tiktok(text):
+        try:
+            return next(a for a in json.loads(text) if (a["lang"], a["platform"]) == ("en", "tiktok"))
+        except ValueError:                           # the build stopped: no rows to read
+            return {"failed_24h": None}
+    tt0, tt1 = tiktok(before), tiktok(rows("reels"))
+    check("a post with another file name: its refusal counts, with the platform's reason",
+          None not in (tt0["failed_24h"], tt1["failed_24h"]) and tt1["failed_24h"] == tt0["failed_24h"] + 1
+          and any(r.startswith("TikTok flagged this post") for r in tt1.get("fail_reasons") or {}),
+          (tt0["failed_24h"], tt1["failed_24h"], tt1.get("fail_reasons")))
+
+    # one post file per episode (Build-It), with its backlog
+    fixture(root)
+    before = rows("demo")
+    write(root, "posts/ep98-list.yml", "- not\n- a post\n")
+    write(root, "posts/ep99-word.yml", "notes\n")
+    write(root, "state/ep98-list.json", [1])
+    after = rows("demo")
+    check("one post file per episode: a post file and a state file that hold a list or a bare value are skipped, "
+          "in the queue and in the backlog, and every count stays as it was",
+          before == after and "stopped" not in after, after[:300])
+
+
 def build(name="demo"):
     p = bs.build_project({"name": name, "title": name.title(), "enabled": True}, online=False)
     return p, {f"{a['lang']}.{a['platform']}": a for a in p["accounts"]}
@@ -1281,6 +1334,7 @@ def main():
 
         subscriber_checks(os.path.join(tmp, "hub"))
         poster_checks(os.path.join(tmp, "turn"))
+        odd_file_checks(os.path.join(tmp, "odd"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]
