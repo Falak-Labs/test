@@ -167,3 +167,7 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 ## Day 25 (Dec 15) — lessons 73–75 (Pepper / River / "Excuse me, where is the station?" situation lesson)
 - Test 4: ma 73 tqEq0O0sd68 (5:00 PT); pa 73 luR2x1mQ0ek (3:30 PT). Both at the right time.
 - Lessons 74 and 75 go to Instagram and TikTok only. Dec 14 read-back: ma TikTok 21:30 passed, 22:15 and 23:00 refused as potential spam.
+
+## Day 26 (Dec 16) — lessons 76–78 (Happy / Heavy / "How much is this, please?" situation lesson)
+- Test 4: ma 76 aBRywa3Vzg8 (5:00 PT); pa 76 Qe-yuXS9hwI (3:30 PT). Both at the right time.
+- Lessons 77 and 78 go to Instagram and TikTok only. Dec 15 read-back: ma TikTok 21:30 passed (4th day running), 22:15 and 23:00 refused.
