@@ -97,13 +97,13 @@ card = os.path.join(W, f"card_{d}{no}.png"); im.save(card)
 parts = [os.path.join(W, f"i_{d}{no}.mp4")]
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-t", "4", "-i", card, "-f", "lavfi", "-t", "4", "-i", "anullsrc=r=44100:cl=stereo",
                 "-vf", "format=yuv420p", "-map", "0:v", "-map", "1:a", *ENC, parts[0]], check=True)
-chap, t = ["0:00 Yallah Say #%d" % no], 4.0
+chap, t = [], 4.0  # first chapter at 0:00 covers the 4 s intro (YouTube needs chapters of 10 s+)
 for e in lessons:
     out = os.path.join(W, f"m_{d}{e}.mp4")
     if not os.path.exists(out):
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", fetch(e), "-filter_complex", VF, "-map", "[v]", "-map", "0:a", *ENC, out + ".part.mp4"], check=True)
         os.replace(out + ".part.mp4", out)
-    chap.append(f"{int(t // 60)}:{int(t % 60):02d} {name(e)}"); t += dur(out); parts.append(out)
+    chap.append(f"{int(t // 60)}:{int(t % 60):02d} {name(e)}" if chap else f"0:00 {name(e)}"); t += dur(out); parts.append(out)
 lst = os.path.join(W, f"list_{d}{no}.txt")
 open(lst, "w").write("".join(f"file '{p}'\n" for p in parts))
 final = os.path.join(W, f"yallah-say-{d}-long{no}.mp4")
