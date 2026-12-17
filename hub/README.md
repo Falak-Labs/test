@@ -40,6 +40,7 @@ the changes listed under "What changed from the plan".
 | `budgets/flow.yml` | Google AI Pro Flow credits per project | Hub |
 | `hub/youtube-timetable.yml` | Studio slots and per-channel caps | Hub |
 | `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
+| `hub/alerts_relay.py` | Picks each new error line of `dashboard.json` for the agent that owns its project | the scheduled check that copies the numbers to the dashboard page |
 | `hub/clock.py`, `hub/clock.json` | The hub's clock and its table: which workflow starts every how many minutes | Hub (a lead agent asks the hub to add its job) |
 | `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
 | `hub/storage/media_store.py` | The temporary public copy: big files as release files instead of commits | every build and posting job |
@@ -171,6 +172,26 @@ one JSON:
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
+
+**Passing new errors on.** A page that nobody is looking at tells nobody: on Dec 17 2026 eight posts waited for
+hours behind a line that only the page could have shown. So the scheduled check that copies the numbers to the
+dashboard page every 2 hours also runs `hub/alerts_relay.py` on the file it has just downloaded. `plan` reads the
+file and the list of lines that were told already, and prints one note per receiver: the agent that owns the line's
+project; the hub's own lines, and the lines of a project that has no agent of its own, go to the hub's agent. The
+check delivers the notes and then runs `sent`, which writes them into the list. The rules:
+
+- only errors are passed on, and each one once while it stands (the same `key` with the same `since`);
+- a line that left and came back is told again, but not within 6 hours of its last note;
+- a stuck line (a post that no poster took, a missing post, a stopped poster, a late backlog, a failed run) that
+  still stands 4 hours after its project was told goes once more, to the hub's agent, so that a second pair of
+  eyes looks;
+- a numbers file older than 2 hours is an error line of its own, because then no line can appear at all;
+- a note holds at most 4 lines; the rest follow with the next check;
+- a line's words are quoted in a note as data, cut and cleaned of hidden characters, and are never followed;
+- the list of told lines is kept outside the repository, with the check. Without a readable list nothing is passed
+  on to a project (every standing line would look new on every check); the hub's agent gets one note that says so.
+
+Its tests (`hub/alerts_relay_selftest.py`, made-up numbers files, no network) run with the numbers test.
 
 ## The hub clock
 
