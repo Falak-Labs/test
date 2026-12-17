@@ -1,4 +1,4 @@
-# Post status 2026-12-17T20:39:52+00:00
+# Post status 2026-12-17T21:26:08+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -482,6 +482,7 @@
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | ar.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep205-sodacan | ar.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
