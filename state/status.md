@@ -1,4 +1,4 @@
-# Post status 2026-12-17T15:52:09+00:00
+# Post status 2026-12-17T19:07:44+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -439,7 +439,7 @@
 | ep19-dam | en.tiktok | sent |  | 2026-11-12T02:20:42.922Z https://www.tiktok.com/@congratsengineer/video/7707103740859337998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
 | ep190-pivot-q | ar.tiktok | scheduled |  | 2026-12-18T03:30:00.000Z |
-| ep190-pivot | ar.tiktok | scheduled |  | 2026-12-17T18:30:00.000Z |
+| ep190-pivot | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-17T18:30:00.000Z |
 | ep190-pivot | en.tiktok | sent |  | 2026-12-14T20:04:16.067Z https://www.tiktok.com/@congratsengineer/video/7719252662633385230?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
 | ep191-mixertruck | ar.tiktok | scheduled |  | 2026-12-17T21:30:00.000Z |
@@ -450,7 +450,9 @@
 | ep193-battgauge | ar.tiktok | scheduled |  | 2026-12-18T15:30:00.000Z |
 | ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://www.tiktok.com/@congratsengineer/video/7719344989116943630?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
+| ep194-shelflabel | ar.tiktok | scheduled |  | 2026-12-18T18:30:00.000Z |
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://www.tiktok.com/@congratsengineer/video/7719375809403751693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep195-mirage | ar.tiktok | scheduled |  | 2026-12-18T21:30:00.000Z |
 | ep195-mirage | en.tiktok | sent |  | 2026-12-15T06:02:29.903Z https://www.tiktok.com/@congratsengineer/video/7719406665438711053?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://www.tiktok.com/@congratsengineer/video/7719437592395074829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -476,6 +478,7 @@
 | ep202-suitcase | en.instagram | not created |  |  |
 | ep202-suitcase | en.tiktok | sent |  | 2026-12-15T20:02:49.681Z https://www.tiktok.com/@congratsengineer/video/7719623416285809933?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep203-letter | ar.instagram | not created |  |  |
+| ep203-letter | en.instagram | not created |  |  |
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | ar.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
