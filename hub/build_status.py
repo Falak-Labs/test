@@ -847,6 +847,8 @@ TIKTOK_ID = re.compile(r'"id":"(\d{18,20})"')
 CLOCK_WORKFLOW = "hub-clock.yml"                   # the hub's own clock; GitHub's timer is not dependable here
 BACKLOG_LATE_MIN = 45                              # a backlog post this late means its poster has not run (a normal
                                                    # turn is about 15 minutes late: two repo downloads and the upload)
+OVERDUE_MIN = 30                                   # a queued post this long past its time without any state file:
+OVERDUE_HOURS = 72                                 # no poster has taken it (looked for this far back)
 CHAIN_GRACE_MIN = 10                               # a workflow that starts itself again shows its next run within
                                                    # seconds; with none this long after the last one ended, none comes
 RUNS_LISTED, RUNS_DEEP = 5, 20                     # how many of a workflow's newest runs are read; the larger number
@@ -1187,6 +1189,17 @@ def build_project(entry, online=True):
                 continue
             if status in SENT or (status in WAITING and not undated):
                 continue                          # counted above
+            # Past its time, and no state file says that a poster took this post: it was not sent, however its
+            # poster's runs ended. A poster writes the state when it hands a post to Buffer or publishes it; a post
+            # that was refused and given a new time keeps an entry that says nothing until it is handed over again.
+            # (Dec 17 2026: Yallah Say's poster refused every post of the day over a hashtag count, for 8 hours; each
+            # run ended green and nothing here said so, because a post that is 2 hours past its time is no longer
+            # "the next post".) Not for a reel that its project posts straight to Instagram: that poster keeps no
+            # state until the reel is out, and the account's own list judges it (just below). Not for YouTube: a
+            # Short may go up in Studio, which no state file records.
+            if not status and not ev.get("id") and not direct and platform in ("tiktok", "instagram") \
+                    and dt.timedelta(minutes=OVERDUE_MIN) <= NOW - t <= dt.timedelta(hours=OVERDUE_HOURS):
+                acc.setdefault("overdue", []).append({"slug": slug, "at": iso(t)})
             if t < NOW - dt.timedelta(hours=2):
                 # Due, and no state file says that it went out or failed: where the poster would have written exactly
                 # that (a direct post, or one it had started on), the platform's own list decides (judge)
@@ -1200,6 +1213,9 @@ def build_project(entry, online=True):
             enqueue(acc, t, slug, ev.get("via") or "queue" if started else "queue")
             if not how and not started:                 # not handed over yet: its poster gives it to Buffer later
                 acc.setdefault("buffer_wait", []).append((t, slug))
+    for acc in accounts.values():
+        if acc.get("overdue"):
+            acc["overdue"].sort(key=lambda o: (parse_time(o["at"]), o["slug"]))
     for b, cfg in backlogs:
         count_backlog(b, cfg, langs, accounts, evs)
     limits = {**BUFFER_DAILY_LIMIT, **(p.get("buffer_daily_limit") or {})}
@@ -1300,7 +1316,16 @@ def warnings(projects, wf, budget):
             if not last or NOW - last > dt.timedelta(hours=36):
                 out.append({"level": "warn", "project": p["name"],
                             "text": f"{label}: nothing posted for {'ever' if not last else str((NOW - last).days) + ' d ' + str((NOW - last).seconds // 3600) + ' h'}"})
-            if a["platform"] != "youtube" and not a["next_post"]:
+            late = a.get("overdue") or []
+            if late:                               # due, and no state file says that any poster took it
+                n, mins = len(late), int((NOW - parse_time(late[0]["at"])).total_seconds() // 60)
+                by = f"{mins // 60} h {mins % 60} min" if mins >= 60 else f"{mins} min"
+                names = ", ".join(f"{o['slug']} due {parse_time(o['at']):%b %-d %H:%M}" for o in late[:3])
+                out.append({"level": "error", "project": p["name"],
+                            "text": f"{label}: {n} post{'s' if n != 1 else ''} past {'their' if n != 1 else 'its'} "
+                                    f"time that no poster has taken ({names}{' and more' if n > 3 else ''} UTC); "
+                                    f"the oldest is {by} late"})
+            if a["platform"] != "youtube" and not a["next_post"] and not late:
                 out.append({"level": "warn", "project": p["name"], "text": f"{label}: nothing queued"})
             for r in a.get("reach") or []:
                 d = r.get("drop")

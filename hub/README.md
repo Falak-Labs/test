@@ -133,7 +133,10 @@ one JSON:
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons (a refused post that its project has already given a new time still
   counts for the time it was due, and the warning says that it was moved), a waiting post that Buffer will refuse
-  for its daily limit (named while there is still time to move it), a post missing on TikTok or Instagram, an
+  for its daily limit (named while there is still time to move it), a post missing on TikTok or Instagram, a
+  TikTok or Instagram post that is 30 minutes past its time and that no poster has taken (no state file says that
+  it was handed to Buffer or published: an error that names each such post for 72 hours, because a poster can
+  refuse a post and still end its run green, as Yallah Say's did for a whole day's posts on Dec 17 2026), an
   account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
   not run; an error once a whole turn was missed; with `turn_minutes` in the entry the line comes 45 minutes after
   one such turn and is an error after two), a workflow that only its own run starts again and that has no run going
