@@ -45,6 +45,12 @@ by its poster's own rules, and the other platforms are counted as before.
     and the reason, so the audience total does not jump; a day keeps the reading that one of its builds made, and a
     reading kept from an earlier day is never saved as today's or used to say how the count moved; a channel whose
     last saved reading is two days old raises one line
+  - a count that a channel page hides from the reader is still read: one wrapped in marks for the reading direction
+    or written with a space that does not break (as characters or spelled out), one in data that is written in hex
+    codes, and one that is both. Taking these away never makes a count out of other words. The build's log says what
+    such a count stood behind, and for a page that gives no count it says how often the page holds the word
+    "subscriber", which known parts it has and the text around the word, with unseen characters made visible, so
+    that a change of YouTube's page can be read there. None of the page's text goes into the numbers file
   - a backlog poster that takes a turn only every so often (turn_minutes in the project's backlog entry: Build-It's
     Instagram sends one reel every 8 hours, but its workflow looks about every 2.5 hours) is not called late while a
     reel only waits for that turn: the warning comes a turn and 45 minutes after the reel's time, the error after two
@@ -341,6 +347,22 @@ YT_NEW_PAGE = ('<html><head><title>Ar - YouTube</title></head><script>var ytInit
 YT_NO_COUNT = "<html><head><title>Before you continue\n to YouTube</title></head>" + "x" * 3000 + "</html>"
 NO_COUNT_WORDS = "no count on the page (3 KB, title: Before you continue to YouTube)"
 NOT_ASKED = "not asked: the channel's feed gave no answer"
+# Channel pages whose count the reader does not see as the page comes, in each of the ways that it takes away: marks
+# for the reading direction and a space that does not break (as characters, and spelled out), and through hex_coded
+# data written in hex codes. And a page that says a lot about subscribers and names no count that can be read.
+YT_MARKED_PAGE = YT_NEW_PAGE.replace("%s subscribers", "\u200e%s\u00a0subscribers\u200f")
+YT_SPELLED_PAGE = YT_NEW_PAGE.replace("%s subscribers", "\\u2068%s\\u202Fsubscribers\\u2069")
+YT_TALK_PAGE = ('<html><head><title>Ma - YouTube</title></head><script>var ytInitialData = {"header":'
+                '{"pageHeaderViewModel":{"metadataRows":[{"metadataParts":[{"text":{"content":'
+                '"@ma \u2022 57\u00a0abonn\u00e9s"}}]}]}},"tabs":[{"title":"Road to 1000 subscribers"},{"title":'
+                '"Join 5,000 subscribers today"},{"note":"subscriberCountZEBRA"},{"label":"Subscribe"},{"k":'
+                '"12 Subscribers joined, SUBSCRIBER wall"}]};</script></html>')
+TALK_WORDS = "no count on the page (0 KB, title: Ma - YouTube)"
+
+
+def hex_coded(page):
+    """The page with every brace, quote and backslash written as a hex code, the way a page carries data as text."""
+    return re.sub(r'[{}"\\]', lambda m: "\\x%02x" % ord(m.group(0)), page)
 YT_FEED = ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtube.com/xml/schemas/2015" '
            'xmlns:media="http://search.yahoo.com/mrss/"><entry><yt:videoId>v1</yt:videoId><title>One</title>'
            '<link rel="alternate" href="https://www.youtube.com/watch?v=v1"/><published>%s</published><media:group>'
@@ -586,6 +608,173 @@ def subscriber_checks(root):
           and bs.reading_day("2026-12-10") == "2026-12-10" and bs.reading_day(None) is None
           and evening == "2026-12-14" and bs.hub_today() == today,
           (bs.reading_day("2026-12-15T07:30:00Z"), bs.reading_day("2026-12-15T08:30:00Z"), evening))
+
+
+def hidden_count_checks(root):
+    """A subscriber count that the channel page hides, and what the build's log says about a page."""
+    def read(page):
+        """What the reader gives for a channel whose page is this text, and its note for the log."""
+        real, bs.http_get = bs.http_get, (lambda url, headers=None, timeout=20: (200, page))
+        try:
+            return bs.youtube_subscribers("UCx"), bs._YT_PAGE.get("UCx")
+        finally:
+            bs.http_get = real
+
+    def notes(said):
+        """language -> the page note that a build printed under that channel's line (None when it printed none)."""
+        out, lang = {}, None
+        for line in said.splitlines():
+            m = re.match(r"\s+(\w\w) youtube\s", line)
+            if m:
+                lang = m.group(1)
+                out[lang] = None
+            elif lang and line.strip().startswith("page note: "):
+                out[lang] = line.strip()[len("page note: "):]
+        return out
+    marks, codes = "hidden marks or spaces", "hex codes"
+    marked, spelled = read(YT_MARKED_PAGE % "77"), read(YT_SPELLED_PAGE % "1.2K")
+    check("a count wrapped in marks for the reading direction and written with a space that does not break is read, "
+          "whether those stand in the page as characters or spelled out",
+          marked[0] == (77, None) and spelled[0] == (1200, None), (marked, spelled))
+    coded, both, old = (read(hex_coded(page)) for page in (YT_NEW_PAGE % "64", YT_SPELLED_PAGE % "2,345", YT_OLD_PAGE))
+    check("a count in a page whose data is written in hex codes is read, in both forms of the count, and also when "
+          "it is wrapped in spelled-out marks as well",
+          coded[0] == (64, None) and both[0] == (2345, None) and old[0] == (76, None), (coded, both, old))
+    alone = [read(hex_coded(page))[0] for page in ('{"subscriberCountText":{"simpleText":"76"}}',
+                                                   '{"content":"1.2K subscribers"}', '{"label":"64 subscribers"}')]
+    check("each form of the count is looked for in the page as the steps leave it, not in the page as it came",
+          alone == [(76, None), (1200, None), (64, None)], alone)
+    plain = read(YT_NEW_PAGE % "64"), read(YT_OLD_PAGE)
+    check("the note for the log says what such a count stood behind, and a count that is read from the page as it "
+          "came leaves no note",
+          (marked[1], spelled[1]) == (f"the count stood behind {marks}",) * 2
+          and (coded[1], old[1]) == (f"the count stood behind {codes}",) * 2
+          and both[1] == f"the count stood behind {codes} and {marks}"
+          and plain == (((64, None), None), ((76, None), None)), (marked[1], spelled[1], coded[1], both[1], plain))
+    busy = read(YT_NEW_PAGE % "64" + "<p>a\u00a0b \u200e c</p><script>var q = '\\x22'</script>")
+    check("a count that stands in plain sight is read from the page as it came, with no note, also when the page "
+          "holds hidden marks and hex codes somewhere else", busy == ((64, None), None), busy)
+    mixed = YT_MARKED_PAGE % "64" + "<script>var q = '\\x22'</script>"
+    apart = read(mixed), read(hex_coded(YT_NEW_PAGE % "64") + "<p>a\u00a0b</p>")
+    check("the note names only what had to go: a count behind marks on a page with hex codes elsewhere stood behind "
+          "the marks, and a count in coded data on a page with an odd space elsewhere stood behind the codes",
+          apart == (((64, None), f"the count stood behind {marks}"), ((64, None), f"the count stood behind {codes}"))
+          and [away for away, _ in bs.page_forms(mixed)] == [[], [marks], [codes], [codes, marks]], apart)
+    talk = ['{"title":"Road to 1000 subscribers"}', '{"content":"Join 5,000 subscribers today"}',
+            '{"content":"57\u00a0abonn\u00e9s"}', '{"content":"\u200esubscribers"}', '{"content":"12 subscribed"}',
+            '{"content":"\\u200e 9 subscribers"}', '{"content":"9 \u200fsubscribers of 12"}', YT_TALK_PAGE]
+    got = [read(wrap(page))[0][0] for page in talk for wrap in (str, hex_coded)]
+    check("taking these away never makes a count out of other words: a title that names a number of subscribers, a "
+          "line that starts or ends with other words, a count in another language, the word alone",
+          got == [None] * (2 * len(talk)), got)
+    forms = {name: list(bs.page_forms(page)) for name, page in (
+        ("plain", YT_NEW_PAGE % "64"), ("marked", YT_MARKED_PAGE % "64"), ("coded", hex_coded(YT_NEW_PAGE % "64")),
+        ("both", hex_coded(YT_SPELLED_PAGE % "64")))}
+    check("the page is read again only when a step changes it, and what comes out of the steps is the plain page",
+          {name: [away for away, _ in rows] for name, rows in forms.items()} == {
+              "plain": [[]], "marked": [[], [marks]], "coded": [[], [codes]], "both": [[], [codes], [codes, marks]]}
+          and all(rows[-1][1] == YT_NEW_PAGE % "64" for rows in forms.values())
+          and forms["both"][1][1] == YT_SPELLED_PAGE % "64",
+          {name: [away for away, _ in rows] for name, rows in forms.items()})
+    check("a hex code is a backslash, an x and two hex digits: nothing else is written out",
+          bs.unhex("\\x41\\x4a\\x4A \\x4 \\xZZ x41 \\\\x \\u0041") == "AJJ \\x4 \\xZZ x41 \\\\x \\u0041",
+          bs.unhex("\\x41\\x4a\\x4A \\x4 \\xZZ x41 \\\\x \\u0041"))
+    every = ("a\u200eb\u200fc\u202ad\u202be\u202cf\u202dg\u202eh\u2066i\u2067j\u2068k\u2069l\u00a0m\u2009n\u202fo"
+             "|\\u200E|\\u2069|\\u00A0|\\u202f|\\u0026|\\u2022|\u2022|\u00e9")
+    check("every mark for the reading direction goes and every odd space becomes a plain one, as a character and "
+          "spelled out in either case; any other character stays, spelled or not",
+          list(bs.page_forms(every))[-1] == ([marks], "abcdefghijkl m n o||| | |\\u0026|\\u2022|\u2022|\u00e9"),
+          list(bs.page_forms(every))[-1])
+    # what the log says about a page that gave no count
+    check("a page that gave no count is described by how often it holds the word, and the place of the word is shown "
+          "with the text around it; a page without the word says so and shows no place",
+          bs.page_hint('ab "5 subscribers!" cd') == '"subscriber" 1 time; parts: none; near the word: '
+                                                      '"ab \\"5 subscribers!\\" cd"'
+          and bs.page_hint("nothing here, only a Subscribe button") == '"subscriber" 0 times; parts: none',
+          (bs.page_hint('ab "5 subscribers!" cd'), bs.page_hint("nothing here, only a Subscribe button")))
+    check("at the word itself a character that the eye does not see shows as its code, and one that the page spells "
+          "out shows with a doubled backslash",
+          bs.page_hint('"\u200e77\u00a0subscribers"') == '"subscriber" 1 time; parts: none; near the word: '
+                                                         '"\\"\\u200e77\\u00a0subscribers\\""'
+          and bs.page_hint('"\\u200e77 subscribers"') == '"subscriber" 1 time; parts: none; near the word: '
+                                                        '"\\"\\\\u200e77 subscribers\\""',
+          (bs.page_hint('"\u200e77\u00a0subscribers"'), bs.page_hint('"\\u200e77 subscribers"')))
+    block = "x" * 45 + "subscriberKEY" + "y" * 55          # a place whose surroundings are the same each time
+    many = block * 3 + "".join(f"<{n} Subscribers>" + "-" * 70 for n in range(1, 9))
+    first = '"' + "y" * 37 + "<1 Subscribers>" + "-" * 48 + '"'
+    later = ['"' + "-" * 37 + f"<{n} Subscribers>" + "-" * 48 + '"' for n in range(2, 7)]
+    check("the word is counted in any case of its letters; a place is shown with 40 characters before the word and "
+          "60 from it on, the places with a number just before the word come first, and no more than six are shown",
+          bs.page_hint(many) == '"subscriber" 11 times; parts: none; near the word: ' + " | ".join([first] + later),
+          bs.page_hint(many))
+    few = block * 3 + "<1 subscribers>"
+    check("a place whose text repeats is shown once, after the places that have a number",
+          bs.page_hint(few) == '"subscriber" 4 times; parts: none; near the word: "' + "y" * 37 + '<1 subscribers>" | "'
+          + "x" * 40 + "subscriberKEY" + "y" * 47 + '"', bs.page_hint(few))
+    rows = 'metadataRows":[{"content":"\u200e57\u00a0subs"},{"spelled":"\\u00a0"}]}}'
+    said = bs.page_hint('{"ytInitialData":1,"pageHeaderViewModel":{"' + rows + "z" * 300 + "metadataRows again")
+    check("the parts that a page is known by are named, and what follows the first metadataRows is shown, 240 "
+          "characters of it; a character that the eye does not see shows as its code, and one that the page itself "
+          "spells out shows with a doubled backslash, so the two cannot be mixed up",
+          said == '"subscriber" 0 times; parts: ytInitialData, pageHeaderViewModel, metadataRows; after metadataRows: '
+                  '"metadataRows\\":[{\\"content\\":\\"\\u200e57\\u00a0subs\\"},{\\"spelled\\":\\"\\\\u00a0\\"}]}}'
+                  + "z" * (240 - len(rows)) + '"' and len(rows) == 61 and said.isascii()
+          and bs.page_hint("metadataRows!") == '"subscriber" 0 times; parts: metadataRows; after metadataRows: '
+                                               '"metadataRows!"', said)
+    said = bs.page_hint("c4TabbedHeaderRenderer consent.youtube.com says unusual traffic "
+                        + hex_coded('{"a":"12 subscribers left"}'))
+    check("a page whose data is written in hex codes is described with the codes written out, and says that it was "
+          "coded; the old header, a consent page and a refusal are named as parts too",
+          said == '"subscriber" 1 time; parts: c4TabbedHeaderRenderer, consent.youtube.com, unusual traffic, hex '
+                  'codes; near the word: "utube.com says unusual traffic {\\"a\\":\\"12 subscribers left\\"}"',
+          said)
+    far = "9" + "." * 13 + "subscribers" + " " * 80 + "8" + "." * 12 + "subscribers"
+    check("a number counts as just before the word when at most 12 other characters stand between them",
+          bs.page_hint(far).split("near the word: ")[1].startswith('"' + " " * 27 + "8" + "." * 12 + "subscribers"),
+          bs.page_hint(far))
+    crowd = "".join(f"[{'abcdefghij'[n // 10 % 10]}{'abcdefghij'[n % 10]}{'abcdefghij'[n // 100]} subscriber]"
+                    + "-" * 90 for n in range(399)) + "<7 subscribers>" + "-" * 90 + "<8 subscribers>"
+    said = bs.page_hint(crowd)
+    check("every place of the word is counted, and the first 400 are looked at for the places to show: a number at "
+          "the 400th place is shown first, one at the 401st is not shown",
+          said.startswith('"subscriber" 401 times; parts: none; near the word: "' + "-" * 37 + "<7 subscribers>"
+                          + "-" * 48 + '" | "[aaa subscriber]' + "-" * 49 + '" | "')
+          and "<8 subscribers>" not in said and said.count(" | ") == 5, said[:260])
+    # whole builds: the notes are in the build's log, under the channel's line, and nowhere in the numbers file
+    hub_fixture(root)
+    data, acc, hist, web, said = hub_build({"en": (200, YT_OLD_PAGE), "ar": (200, YT_MARKED_PAGE % "1.2K"),
+                                            "ma": (200, YT_TALK_PAGE),
+                                            "pa": (200, hex_coded(YT_NEW_PAGE % "64"))}, show=True)
+    told = notes(said)
+    check("a build reads the hidden counts like the plain one, and a page that names no count gives the same reason "
+          "in the numbers file as before",
+          [acc[lang].get("subscribers") for lang in CHANNELS] == [76, 1200, None, 64]
+          and acc["ma"].get("subscribers_error") == TALK_WORDS and not acc["ar"].get("subscribers_error"),
+          [(acc[lang].get("subscribers"), acc[lang].get("subscribers_error")) for lang in CHANNELS])
+    check("the build's log has a page note under each channel whose count was hidden or missing, and none under a "
+          "channel that was read plainly",
+          (told["en"], told["ar"], told["pa"]) == (None, f"the count stood behind {marks}",
+                                                   f"the count stood behind {codes}")
+          and told["ma"] == bs.page_hint(YT_TALK_PAGE) and said.count("page note: ") == 3, told)
+    check("the note on the page without a count names the word five times, the page's parts, the places with a number "
+          "first, and the channel's line of numbers with its unseen space made visible",
+          told["ma"].startswith('"subscriber" 5 times; parts: ytInitialData, pageHeaderViewModel, metadataRows; near '
+                                'the word: "\\"}}]}]}},\\"tabs\\":[{\\"title\\":\\"Road to 1000 subscribers\\"}')
+          and "ZEBRA" in told["ma"] and '57\\u00a0abonn\\u00e9s' in told["ma"].split("after metadataRows: ")[1],
+          told["ma"])
+    kept = json.dumps([data, hist], ensure_ascii=False)
+    check("none of a page's text goes into the numbers file or the saved history: not the note, not a word of it",
+          not any(word in kept for word in ("ZEBRA", "page note", "stood behind", "abonn", "near the word")),
+          [word for word in ("ZEBRA", "page note", "stood behind", "abonn", "near the word") if word in kept])
+    data, acc, hist, web, said = hub_build({"en": (200, YT_TALK_PAGE), "ar": (200, YT_MARKED_PAGE % "1.2K"),
+                                            "ma": (200, YT_NEW_PAGE % "57"), "pa": (429, "slow down")},
+                                           no_feed=("ar",), show=True)
+    told = notes(said)
+    check("a note belongs to one build's read: a channel that is not asked in the next build, one that gives its "
+          "count plainly now and one whose page did not come have none, and the one that gives no count now has it",
+          (told["ar"], told["ma"], told["pa"]) == (None, None, None) and told["en"] == bs.page_hint(YT_TALK_PAGE)
+          and (acc["ar"].get("subscribers"), acc["ar"].get("subscribers_stale")) == (1200, True)
+          and acc["en"].get("subscribers") == 76 and acc["ma"].get("subscribers") == 57, told)
 
 
 def turn_fixture(root, late, turn=None, gap=480, own_time=False):
@@ -2008,6 +2197,7 @@ def main():
               acc["en.youtube"].get("fail_reasons"))
 
         subscriber_checks(os.path.join(tmp, "hub"))
+        hidden_count_checks(os.path.join(tmp, "page"))
         poster_checks(os.path.join(tmp, "turn"))
         odd_file_checks(os.path.join(tmp, "odd"))
         overdue_checks(os.path.join(tmp, "due"))

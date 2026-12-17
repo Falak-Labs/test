@@ -503,21 +503,98 @@ def youtube_feed(channel_id=None, playlist=None):
     return out
 
 
+# What can hide a count on a channel page from the reader below: data written in hex codes (a quote is \x22), and
+# around the words the marks for the reading direction and the spaces that are not the plain one, as characters or
+# spelled \uXXXX. The reader looks at the page as it came first, and then with these taken away (page_forms).
+# Whether YouTube writes a count in one of these ways was not known when this was written (Dec 17 2026).
+YT_MARKS = "\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069"
+YT_SPACES = "\u00a0\u2009\u202f"
+YT_SPELLED = re.compile(r"\\u(%s)" % "|".join(f"{ord(c):04x}" for c in YT_MARKS + YT_SPACES), re.I)
+YT_PLAIN = {**{ord(c): None for c in YT_MARKS}, **{ord(c): " " for c in YT_SPACES}}
+YT_PARTS = ("ytInitialData", "pageHeaderViewModel", "c4TabbedHeaderRenderer", "metadataRows", "consent.youtube.com",
+            "unusual traffic")                     # what a channel page, a consent page and a refusal are known by
+YT_NEAR, YT_BEFORE, YT_AFTER, YT_HEAD = 6, 40, 60, 240   # places of the word in the log, and the text around them
+_YT_PAGE = {}                                      # channel id -> a word on its page, for the build's log only
+
+
+def unhex(text):
+    """The text with its hex codes (a backslash, an x and two digits) written out as the characters they stand
+    for."""
+    return re.sub(r"\\x([0-9a-fA-F]{2})", lambda m: chr(int(m.group(1), 16)), text)
+
+
+def unmark(text):
+    """The text without the marks for the reading direction and with plain spaces, however they were written."""
+    return YT_SPELLED.sub(lambda m: chr(int(m.group(1), 16)), text).translate(YT_PLAIN)
+
+
+def page_forms(text):
+    """(what was taken away, the text): the page as it came; then without the hidden marks and with plain spaces;
+    then, when its data is written in hex codes, with the codes written out; then that without the marks. A step
+    that changes nothing is left out. So a count is found in the first form that shows it, and the note for the
+    log names only what had to go."""
+    yield [], text
+    plain = unmark(text)
+    if plain != text:
+        yield ["hidden marks or spaces"], plain
+    if "\\x22" in text:
+        text = unhex(text)
+        yield ["hex codes"], text
+        plain = unmark(text)
+        if plain != text:
+            yield ["hex codes", "hidden marks or spaces"], plain
+
+
+def page_hint(text):
+    """A word for the build's log on a channel page that gave no count: how often it holds the word "subscriber",
+    which of the parts that a page is known by it has, up to six different places of the word (of its first 400;
+    those with a number just before the word come first) and what follows the first "metadataRows", where a
+    channel's line of numbers stands. Each piece is written as JSON, so a character that the eye does not see shows
+    as its \\uXXXX. So the next change of YouTube's page can be read from the log. Page text stays out of the
+    numbers file."""
+    coded = "\\x22" in text
+    if coded:
+        text = unhex(text)
+    spots = [m.start() for m in re.finditer("subscriber", text, re.I)]
+    near = []
+    for i in spots[:400]:
+        piece = (text[max(0, i - YT_BEFORE):i], text[i:i + YT_AFTER])
+        if piece not in near:
+            near.append(piece)
+    near.sort(key=lambda piece: not re.search(r"\d\D{0,12}$", piece[0]))
+    parts = [w for w in YT_PARTS if w in text] + (["hex codes"] if coded else [])
+    said = [f'"subscriber" {len(spots)} time{"" if len(spots) == 1 else "s"}', "parts: " + (", ".join(parts) or "none")]
+    if near:
+        said.append("near the word: " + " | ".join(json.dumps(before + after) for before, after in near[:YT_NEAR]))
+    at = text.find("metadataRows")
+    if at >= 0:
+        said.append("after metadataRows: " + json.dumps(text[at:at + YT_HEAD]))
+    return "; ".join(said)
+
+
 def youtube_subscribers(channel_id):
     """(count, None) from the channel's public page, or (None, why) when the page gave no count.
     YouTube does not give the count on every read: in four builds of Dec 15 2026, three, four, one and three of
     the six channels came back without one, a different set each time. So the caller keeps the last good reading
-    (keep_subscribers), and the reason goes into the numbers file instead of being lost."""
+    (keep_subscribers), and the reason goes into the numbers file instead of being lost. From Dec 16 2026, about
+    15:40 UTC, no read of any of the six channels gave a count for more than a day. So the page is also read with
+    what may hide a count taken away (page_forms), and a page that still gives none is described in the build's
+    log (page_hint), as is a count that was found only that way."""
+    _YT_PAGE.pop(channel_id, None)
     code, text = http_get(f"https://www.youtube.com/channel/{channel_id}",
                           headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9"})
     if code != 200:
         return None, f"HTTP {code}" if code else "no answer"
-    m = re.search(r'"subscriberCountText":\{.{0,300}?"simpleText":"([^"]+)"', text, re.S) or \
-        re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', text) or \
-        re.search(r'"([0-9.,]+[KMB]? subscribers?)"', text)
-    count = parse_count(m.group(1)) if m else None
-    if count is not None:
-        return count, None
+    for away, page in page_forms(text):
+        m = re.search(r'"subscriberCountText":\{.{0,300}?"simpleText":"([^"]+)"', page, re.S) or \
+            re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', page) or \
+            re.search(r'"([0-9.,]+[KMB]? subscribers?)"', page)
+        count = parse_count(m.group(1)) if m else None
+        if count is not None:
+            if away:
+                _YT_PAGE[channel_id] = "the count stood behind " + " and ".join(away)
+            return count, None
+    _YT_PAGE[channel_id] = page_hint(text)
     title = re.search(r"<title[^>]*>(.*?)</title>", text, re.S)
     words = " ".join(title.group(1).split())[:60] if title else ""
     return None, f"no count on the page ({len(text) // 1000} KB, title: {words or 'none'})"
@@ -1550,6 +1627,7 @@ def keep_alerts(lines):
 
 def main():
     online = os.environ.get("HUB_OFFLINE") != "1"
+    _YT_PAGE.clear()                               # a note on a channel's page belongs to this build's read of it
     reg = load_yaml(os.path.join(ROOT, "projects.yml"))
     projects = [build_project(e, online) for e in reg.get("projects", [])]
     ig_handles = [a["handle"] for p in projects if p["enabled"] for a in p["accounts"] if a["platform"] == "instagram"]
@@ -1644,6 +1722,8 @@ def main():
                     print(f"       subscribers {a['subscribers'] if a.get('subscribers') is not None else '-'}"
                           f"{' (kept from ' + str(a.get('subscribers_at')) + ')' if a.get('subscribers_stale') else ''}"
                           f"{': ' + a['subscribers_error'] if a.get('subscribers_error') else ''}")
+                    if _YT_PAGE.get(a.get("id")):
+                        print(f"       page note: {_YT_PAGE[a['id']]}")
                 pace = a.get("pace") or {}
                 said = [f"{k} {'at least ' if r.get('at_least') else ''}{r.get('got', '-')} of {r['want']}"
                         f"{' UNDER' if r.get('under') else ''}" for k in ("short", "long") if (r := pace.get(k))]
