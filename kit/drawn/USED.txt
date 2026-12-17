@@ -3,3 +3,6 @@ ep202 race #1: BLUE beat RED (1 ring away); 10 rings each, gaps ~37-40 deg; Grie
 ep206 race #2: RED beat BLUE (1 ring away); 12 rings each (r0 76, dr 24), gap 32-44 deg; Beethoven, Ode to Joy (race.py)
 ep207 race #3: PINK beat GREEN (1 ring away); 10 rings, gaps shrink ~52 -> 24 deg outward; Mozart, Rondo alla Turca
 ep208 race #4: YELLOW beat RED and BLUE (both 1 ring away); 3 balls, 8 rings each (r0 70, dr 22), gap 24-34 deg; Petzold, Minuet in G
+ep209 race #5: PURPLE beat ORANGE (1 ring away); 15 rings each (r0 70, dr 18), gap 34-46 deg; Beethoven, Fur Elise (configs kit/drawn/builds/b5,r5,p5.json)
+ep210 race #6: BLUE beat RED (1 ring away); 10 rings, gaps GROW outward ~22 -> 52 deg (r0 90, dr 26); Offenbach, Can-can (b6,r6,p6)
+ep211 race #7: GREEN beat PINK (1 ring away) and CYAN (2 away); 3 balls, 6 rings each, tiny gaps 16-22 deg (r0 90, dr 26); Mozart, Eine kleine Nachtmusik (b7,r7,p7)
