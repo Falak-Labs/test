@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-17T18:01:38+00:00
+# Yallah Say Buffer channels, checked 2026-12-17T22:23:51+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -151,7 +151,7 @@
 - pendle-p1-en en.tiktok: sent, sent 2026-12-16T17:17:10.769Z, https://tiktok.com/@thedarktoldme/video/7719951544841538829
 - pendle-p2-en en.tiktok: sent, sent 2026-12-16T21:07:19.826Z, https://tiktok.com/@thedarktoldme/video/7720010894872268045
 - pendle-p3-en en.tiktok: sent, sent 2026-12-17T00:06:41.375Z, https://tiktok.com/@thedarktoldme/video/7720057154639596814
-- pov-alcatraz-en en.tiktok: scheduled, due 2026-12-17T21:02:45.000Z
+- pov-alcatraz-en en.tiktok: sent, sent 2026-12-17T21:06:51.950Z, https://tiktok.com/@thedarktoldme/video/7720382166525365518
 - pov-poveglia-en en.tiktok: sent, sent 2026-12-17T03:04:29.516Z, https://tiktok.com/@thedarktoldme/video/7720103072197889293
 - pov-waverly-en en.tiktok: sent, sent 2026-12-17T17:16:42.105Z, https://tiktok.com/@thedarktoldme/video/7720322653902408973
 - poveglia-p1-en en.tiktok: sent, sent 2026-12-13T17:08:53.272Z, https://www.tiktok.com/@thedarktoldme/video/7718836456369720589
@@ -343,7 +343,7 @@
 - naddaha-p2-ar ar.tiktok: sent, sent 2026-11-26T17:34:55.156Z, https://www.tiktok.com/@thedarktoldmear/video/7712534573753584910
 - naddaha-p3-ar ar.instagram: sent, sent 2026-11-26T20:09:52.316Z, https://www.instagram.com/reel/DgN7Qp0hjwp/
 - naddaha-p3-ar ar.tiktok: sent, sent 2026-11-26T20:07:06.114Z, https://www.tiktok.com/@thedarktoldmear/video/7712573751002402062
-- pov-bran-ar ar.tiktok: scheduled, due 2026-12-17T20:01:00.000Z
+- pov-bran-ar ar.tiktok: sent, sent 2026-12-17T20:08:55.766Z, https://tiktok.com/@thedarktoldmear/video/7720367036324482317
 - pov-centralia-ar ar.tiktok: sent, sent 2026-12-17T15:12:07.850Z, https://tiktok.com/@thedarktoldmear/video/7720290792647953678
 - pov-poveglia-ar ar.tiktok: sent, sent 2026-12-16T17:35:14.725Z, https://tiktok.com/@thedarktoldmear/video/7719956593357475086
 - poveglia-ar ar.tiktok: sent, sent 2026-12-13T15:06:57.935Z, https://www.tiktok.com/@thedarktoldmear/video/7718805053263318285
