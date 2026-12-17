@@ -23,7 +23,7 @@ def card(path, big, lines, accent=(200, 30, 30), small=None):
     for l in [x for t in lines for x in wrap(d, t, f, 920)]:
         d.text((W / 2, y), l, font=f, fill='white', anchor='mm', direction='rtl' if AR else None); y += 100
     if small:
-        fs = font(FB, 52); d.rounded_rectangle([140, 1500, 940, 1600], 40, fill=(255, 205, 0))
+        fs = font(FB, 52); tw = d.textlength(small, font=fs, direction='rtl' if AR else None); hw = max(400, tw / 2 + 60); d.rounded_rectangle([W / 2 - hw, 1500, W / 2 + hw, 1600], 40, fill=(255, 205, 0))
         d.text((W / 2, 1550), small, font=fs, fill='black', anchor='mm', direction='rtl' if AR else None)
     im.save(path)
 ENC = '-c:v libx264 -preset veryfast -crf 23 -maxrate 3M -bufsize 6M -pix_fmt yuv420p -r 30 -c:a aac -ar 44100 -ac 2 -b:a 128k'
@@ -32,6 +32,7 @@ def still(png, sec, out):
 n = len(S['parts']); lst = []
 card('intro.png', S['num'], [S['title'], S['sub']], small=S['follow']); still('intro.png', 4, 'p00.mp4'); lst.append('p00.mp4')
 for i, (cdn, label) in enumerate(S['parts'], 1):
+    if os.path.exists(f'e{i}.mp4'): lst += [f'c{i}.mp4', f'e{i}.mp4']; continue  # part already encoded (re-run after a card fix)
     run(f'curl -sf -o src{i}.mp4 {CDN}{cdn}')
     card(f'c{i}.png', f'#{i}', [label]); still(f'c{i}.png', 2, f'c{i}.mp4'); lst.append(f'c{i}.mp4')
     run(f'ffmpeg -loglevel error -y -i src{i}.mp4 -vf "scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,setsar=1,fps=30" -af "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=44100" {ENC} e{i}.mp4'); lst.append(f'e{i}.mp4')
