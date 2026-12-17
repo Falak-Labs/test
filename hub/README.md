@@ -108,7 +108,15 @@ one JSON:
   the size and title of a page that held no count). A day of `history.json` keeps the reading that one of its builds
   made, a kept reading is never saved as a later day's, and how the count moved (`change_1d`, `change_7d`) is worked
   out only from a reading of today. Why the page comes back without a count is not known: the reasons are collected
-  from Dec 15 2026 on, in the numbers file and in the build's log;
+  from Dec 15 2026 on, in the numbers file and in the build's log. From Dec 16 2026, about 15:40 UTC, no read of any
+  of the six channels held a count in the forms the reader knew (seen in the numbers files of Dec 17: every
+  channel's reading was more than a day old). So since Dec 17 the reader also looks at the page without the marks
+  for the reading direction and with plain spaces, and with data that is written in hex codes written out. Whether
+  YouTube writes a count in one of these ways was not known when this was added: the build's log shows it. It has a
+  line `page note:` under a channel whose count was found only that way (what the count stood behind), and under a
+  channel whose page gave no count: how often the page holds the word "subscriber", which known parts it has, and
+  the text around the word with unseen characters made visible, so that a change of YouTube's page can be read
+  there. Page text stays in the log and is not put into the numbers file;
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
   page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
   so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
