@@ -1,0 +1,5 @@
+# Yallah Say wheel 81 (pa): the teacher's three questions.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | q1 | الأواعي زغيرة عليك، وبدك قياس أكبر
+T | q2 | أول يوم بالشغل، وبتسلم على المدير
+T | q3 | فتت على المطعم، وبدك طاولة لاتنين
