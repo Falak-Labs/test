@@ -171,3 +171,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 ## Day 26 (Dec 16) — lessons 76–78 (Happy / Heavy / "How much is this, please?" situation lesson)
 - Test 4: ma 76 aBRywa3Vzg8 (5:00 PT); pa 76 Qe-yuXS9hwI (3:30 PT). Both at the right time.
 - Lessons 77 and 78 go to Instagram and TikTok only. Dec 15 read-back: ma TikTok 21:30 passed (4th day running), 22:15 and 23:00 refused.
+
+## Day 27 — Thu Dec 17 2026 (first wheel day: 3 Shorts + 2 longs per channel)
+- ma-79 wMnbkTMkyVc 5:00 AM PT · ma-80 Kzl-CBF41bc 10:30 AM · ma-81 RpN_9o19-bk 1:30 PM · ma-long23 MM1bXgeLanQ 9:00 AM · ma-long24 KS0Ga12mvt8 4:00 PM
+- pa-79 1EySA05Bf7o 3:30 AM PT · pa-80 O67xCvkJJGk 8:00 AM · pa-81 QSky58duPEs 11:00 AM · pa-long23 ZCsVSsVUAYk 7:00 AM · pa-long24 PL7bCH_8mZ0 2:00 PM
+- All 10 confirmed "will be set to public on December 17, 2026 at <time>". A broken first try of pa-81 left one private, unfinished draft on Yallah Say 🇵🇸 (never public).
