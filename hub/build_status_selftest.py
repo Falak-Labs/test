@@ -51,6 +51,11 @@ by its poster's own rules, and the other platforms are counted as before.
     such a count stood behind, and for a page that gives no count it says how often the page holds the word
     "subscriber", which known parts it has and the text around the word, with unseen characters made visible, so
     that a change of YouTube's page can be read there. None of the page's text goes into the numbers file
+  - the form that those notes showed on Dec 17 2026 is read: a count that the page names only in a label for screen
+    readers, beside the number of videos ("76 subscribers, 218 videos"), also a large count written with a letter
+    or a word, and also behind hex codes or hidden marks. Only a label that starts with a count is read, labels
+    that name different counts give none, and one of the older forms on the same page is read as before. The
+    build's log says that the count stood in a label
   - a backlog poster that takes a turn only every so often (turn_minutes in the project's backlog entry: Build-It's
     Instagram sends one reel every 8 hours, but its workflow looks about every 2.5 hours) is not called late while a
     reel only waits for that turn: the warning comes a turn and 45 minutes after the reel's time, the error after two
@@ -360,6 +365,38 @@ YT_TALK_PAGE = ('<html><head><title>Ma - YouTube</title></head><script>var ytIni
 TALK_WORDS = "no count on the page (0 KB, title: Ma - YouTube)"
 
 
+# The form of Dec 17 2026: the count stands only in a label for screen readers, beside the number of videos and after
+# the label of a video's views; the word "subscriber" stands nowhere else on the page
+YT_LABEL_PAGE = ('<html><head><title>Pa - YouTube</title></head><script>var ytInitialData = {"contents":'
+                 '{"metadataRows":[{"metadataParts":[{"text":{"content":"1"},"accessibilityLabel":"1 view"}]}]},'
+                 '"header":{"pageHeaderViewModel":{"metadataParts":[{"text":{"content":"x","attachmentRuns":'
+                 '[{"alignment":"ALIGNMENT_VERTICAL_CENTER"}]},"accessibilityLabel":"%s, 218 videos","leadingIcon":'
+                 '{"height":12}}]}}};</script></html>')
+LABEL_NOTE = "the count is in a label for screen readers"
+
+
+def page_read(page):
+    """What the reader gives for a channel whose page is this text, and its note for the log."""
+    real, bs.http_get = bs.http_get, (lambda url, headers=None, timeout=20: (200, page))
+    try:
+        return bs.youtube_subscribers("UCx"), bs._YT_PAGE.get("UCx")
+    finally:
+        bs.http_get = real
+
+
+def page_notes(said):
+    """language -> the page note that a build printed under that channel's line (None when it printed none)."""
+    out, lang = {}, None
+    for line in said.splitlines():
+        m = re.match(r"\s+(\w\w) youtube\s", line)
+        if m:
+            lang = m.group(1)
+            out[lang] = None
+        elif lang and line.strip().startswith("page note: "):
+            out[lang] = line.strip()[len("page note: "):]
+    return out
+
+
 def hex_coded(page):
     """The page with every brace, quote and backslash written as a hex code, the way a page carries data as text."""
     return re.sub(r'[{}"\\]', lambda m: "\\x%02x" % ord(m.group(0)), page)
@@ -612,25 +649,7 @@ def subscriber_checks(root):
 
 def hidden_count_checks(root):
     """A subscriber count that the channel page hides, and what the build's log says about a page."""
-    def read(page):
-        """What the reader gives for a channel whose page is this text, and its note for the log."""
-        real, bs.http_get = bs.http_get, (lambda url, headers=None, timeout=20: (200, page))
-        try:
-            return bs.youtube_subscribers("UCx"), bs._YT_PAGE.get("UCx")
-        finally:
-            bs.http_get = real
-
-    def notes(said):
-        """language -> the page note that a build printed under that channel's line (None when it printed none)."""
-        out, lang = {}, None
-        for line in said.splitlines():
-            m = re.match(r"\s+(\w\w) youtube\s", line)
-            if m:
-                lang = m.group(1)
-                out[lang] = None
-            elif lang and line.strip().startswith("page note: "):
-                out[lang] = line.strip()[len("page note: "):]
-        return out
+    read, notes = page_read, page_notes
     marks, codes = "hidden marks or spaces", "hex codes"
     marked, spelled = read(YT_MARKED_PAGE % "77"), read(YT_SPELLED_PAGE % "1.2K")
     check("a count wrapped in marks for the reading direction and written with a space that does not break is read, "
@@ -775,6 +794,76 @@ def hidden_count_checks(root):
           (told["ar"], told["ma"], told["pa"]) == (None, None, None) and told["en"] == bs.page_hint(YT_TALK_PAGE)
           and (acc["ar"].get("subscribers"), acc["ar"].get("subscribers_stale")) == (1200, True)
           and acc["en"].get("subscribers") == 76 and acc["ma"].get("subscribers") == 57, told)
+
+
+def label_checks(root):
+    """The form of Dec 17 2026: a subscriber count that the page names only in a label for screen readers."""
+    read, notes = page_read, page_notes
+    got = [read(YT_LABEL_PAGE % words) for words in ("76 subscribers", "1 subscriber")]
+    check("a count that the page names only in a label for screen readers, beside the number of videos, is read, one "
+          "subscriber too, and the note for the log says that it stood in a label",
+          got == [((76, None), LABEL_NOTE), ((1, None), LABEL_NOTE)], got)
+    large = {words: read(YT_LABEL_PAGE % words)[0][0] for words in (
+        "1.2K subscribers", "1.02 thousand subscribers", "2 million subscribers", "1.5 billion subscribers",
+        "3M subscribers", "4B subscribers", "12,345 subscribers")}
+    check("a large count in such a label is read whether it is written with a letter or with a word",
+          list(large.values()) == [1200, 1020, 2000000, 1500000000, 3000000, 4000000000, 12345], large)
+    hidden = YT_LABEL_PAGE % "\u200e76\u00a0subscribers"
+    coded, marked, mixed = read(hex_coded(YT_LABEL_PAGE % "76 subscribers")), read(hidden), read(hex_coded(hidden))
+    check("a label in data that is written in hex codes, or with hidden marks around its count, or both, is read "
+          "too, and the note names both the label and what it stood behind",
+          coded == ((76, None), LABEL_NOTE + " and stood behind hex codes")
+          and marked == ((76, None), LABEL_NOTE + " and stood behind hidden marks or spaces")
+          and mixed == ((76, None), LABEL_NOTE + " and stood behind hex codes and hidden marks or spaces"),
+          (coded, marked, mixed))
+    other = ['"About 76 subscribers, 218 videos"', '"76 subscribers and 218 videos"', '"76 subscribed, 218 videos"',
+             '"76 thousands subscribers, 218 videos"', '"76 views"', '"subscribers, 218 videos"',
+             '"7 6 subscribers, 2 videos"', '"1.2.3K subscribers, 2 videos"']
+    got = [read('{"accessibilityLabel":' + words + "}")[0][0] for words in other]
+    got += [read(page)[0][0] for page in ('{"title":"76 subscribers, 218 videos"}',
+                                          '{"label":"76 subscribers, 218 videos"}',
+                                          '{"ariaLabel":"76 subscribers, 218 videos"}')]
+    check("only a label that starts with a count and then ends or goes on with a comma is read, and only under the "
+          "label's own name: other words before or after the count, a number that is no count, or the same words "
+          "under another name give none", got == [None] * (len(other) + 3), got)
+    ends = read('{"accessibilityLabel":"1.02 thousand subscribers"}')
+    check("a label that ends with the count is read", ends == ((1020, None), LABEL_NOTE), ends)
+    two = '{"a":{"accessibilityLabel":"%s, 9 videos"},"b":{"accessibilityLabel":"%s, 218 videos"}}'
+    same, differ = read(two % ("76 subscribers", "76 subscribers")), read(two % ("1.2M subscribers", "76 subscribers"))
+    check("labels that name the same count give it; labels that name different counts give none, because nothing "
+          "says which one is this channel's, and the note for the log shows both places",
+          same == ((76, None), LABEL_NOTE) and differ[0] == (None, "no count on the page (0 KB, title: none)")
+          and differ[1].startswith('"subscriber" 2 times; parts: none; near the word: "{\\"a\\":{\\"accessibilityLabel'
+                                   '\\":\\"1.2M subscribers, 9 videos\\"}')
+          and "76 subscribers, 218 videos" in differ[1], (same, differ))
+    odd = read(two % ("1.2.3K subscribers", "76 subscribers"))
+    check("a label whose number cannot be read counts as a different one: the page gives no count",
+          odd[0] == (None, "no count on the page (0 KB, title: none)") and odd[1].startswith('"subscriber" 2 times; '),
+          odd)
+    both = read('{"content":"80 subscribers"},' + YT_LABEL_PAGE % "76 subscribers")
+    words = read('{"subscriberCountText":{"simpleText":"many subscribers"}},' + YT_LABEL_PAGE % "76 subscribers")
+    check("where the page still has one of the older forms, that one is read as before and no note is left; where "
+          "the older form holds words that are no count, the label is read",
+          both == ((80, None), None) and words == ((76, None), LABEL_NOTE), (both, words))
+    hub_fixture(root)
+    data, acc, hist, web, said = hub_build({"en": (200, YT_OLD_PAGE), "ar": (200, YT_LABEL_PAGE % "1.2K subscribers"),
+                                            "ma": (200, hex_coded(YT_LABEL_PAGE % "57 subscribers")),
+                                            "pa": (200, two % ("1.2M subscribers", "64 subscribers"))}, show=True)
+    told, today, now = notes(said), bs.hub_today(), bs.iso(NOW)
+    check("a build reads the label's count like any other: it is in the numbers file with the time of its reading "
+          "and no mark, the day's history keeps it, and a channel whose labels disagree stays empty with the usual "
+          "reason",
+          [acc[lang].get("subscribers") for lang in CHANNELS] == [76, 1200, 57, None]
+          and [acc["ar"].get(k) for k in ("subscribers_at", "subscribers_stale", "subscribers_error")] == [
+              now, None, None]
+          and [(hist[today]["yt.%s.youtube" % lang].get("subscribers"), hist[today]["yt.%s.youtube" % lang].get(
+              "subscribers_at")) for lang in ("ar", "ma", "pa")] == [(1200, now), (57, now), (None, None)]
+          and acc["pa"].get("subscribers_error") == "no count on the page (0 KB, title: none)",
+          [(acc[lang].get("subscribers"), acc[lang].get("subscribers_error")) for lang in CHANNELS])
+    check("the build's log says under each channel where its count stood: nothing for an older form, the label, the "
+          "label behind hex codes, and the places of the word for the channel whose labels disagree",
+          (told["en"], told["ar"], told["ma"]) == (None, LABEL_NOTE, LABEL_NOTE + " and stood behind hex codes")
+          and told["pa"].startswith('"subscriber" 2 times; ') and said.count("page note: ") == 3, told)
 
 
 def turn_fixture(root, late, turn=None, gap=480, own_time=False):
@@ -2198,6 +2287,7 @@ def main():
 
         subscriber_checks(os.path.join(tmp, "hub"))
         hidden_count_checks(os.path.join(tmp, "page"))
+        label_checks(os.path.join(tmp, "label"))
         poster_checks(os.path.join(tmp, "turn"))
         odd_file_checks(os.path.join(tmp, "odd"))
         overdue_checks(os.path.join(tmp, "due"))

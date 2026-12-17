@@ -507,6 +507,12 @@ def youtube_feed(channel_id=None, playlist=None):
 # around the words the marks for the reading direction and the spaces that are not the plain one, as characters or
 # spelled \uXXXX. The reader looks at the page as it came first, and then with these taken away (page_forms).
 # Whether YouTube writes a count in one of these ways was not known when this was written (Dec 17 2026).
+# What was seen that day, in the page notes of the first build that had them, on all six channels: the page names
+# the count only in a label for screen readers, beside the number of videos ("76 subscribers, 218 videos"), and the
+# word "subscriber" stands nowhere else on it. So a label that starts with a count is read (label_count). A count of
+# a thousand or more was not seen yet: it is read with K, M or B and with the word thousand, million or billion.
+YT_LABEL = re.compile(r'"accessibilityLabel":"([0-9][0-9.,]*) ?(K|M|B|thousand|million|billion)? subscribers?[,"]')
+YT_WORDS = {"thousand": "K", "million": "M", "billion": "B"}
 YT_MARKS = "\u200e\u200f\u202a\u202b\u202c\u202d\u202e\u2066\u2067\u2068\u2069"
 YT_SPACES = "\u00a0\u2009\u202f"
 YT_SPELLED = re.compile(r"\\u(%s)" % "|".join(f"{ord(c):04x}" for c in YT_MARKS + YT_SPACES), re.I)
@@ -545,6 +551,14 @@ def page_forms(text):
             yield ["hex codes", "hidden marks or spaces"], plain
 
 
+def label_count(page):
+    """The count that a page names in its labels for screen readers, or None: when it has no such label, and when
+    its labels do not all name one count (a page that lists other channels too, or a number that cannot be read),
+    because nothing says which of them is this channel's."""
+    found = {parse_count(number + YT_WORDS.get(unit, unit)) for number, unit in YT_LABEL.findall(page)}
+    return found.pop() if len(found) == 1 else None
+
+
 def page_hint(text):
     """A word for the build's log on a channel page that gave no count: how often it holds the word "subscriber",
     which of the parts that a page is known by it has, up to six different places of the word (of its first 400;
@@ -577,9 +591,10 @@ def youtube_subscribers(channel_id):
     YouTube does not give the count on every read: in four builds of Dec 15 2026, three, four, one and three of
     the six channels came back without one, a different set each time. So the caller keeps the last good reading
     (keep_subscribers), and the reason goes into the numbers file instead of being lost. From Dec 16 2026, about
-    15:40 UTC, no read of any of the six channels gave a count for more than a day. So the page is also read with
-    what may hide a count taken away (page_forms), and a page that still gives none is described in the build's
-    log (page_hint), as is a count that was found only that way."""
+    15:40 UTC, no read of any of the six channels gave a count for more than a day: the page named it only in a
+    label for screen readers (label_count), which is read when the three older forms find nothing. The page is also
+    read with what may hide a count taken away (page_forms). A page that still gives none is described in the
+    build's log (page_hint), and so is a count that was found in a label or only with something taken away."""
     _YT_PAGE.pop(channel_id, None)
     code, text = http_get(f"https://www.youtube.com/channel/{channel_id}",
                           headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US,en;q=0.9"})
@@ -589,10 +604,15 @@ def youtube_subscribers(channel_id):
         m = re.search(r'"subscriberCountText":\{.{0,300}?"simpleText":"([^"]+)"', page, re.S) or \
             re.search(r'"content":"([0-9.,KMB]+ subscribers?)"', page) or \
             re.search(r'"([0-9.,]+[KMB]? subscribers?)"', page)
-        count = parse_count(m.group(1)) if m else None
+        count, label = parse_count(m.group(1)) if m else None, False
+        if count is None:
+            count, label = label_count(page), True
         if count is not None:
+            said = ["is in a label for screen readers"] if label else []
             if away:
-                _YT_PAGE[channel_id] = "the count stood behind " + " and ".join(away)
+                said.append("stood behind " + " and ".join(away))
+            if said:
+                _YT_PAGE[channel_id] = "the count " + " and ".join(said)
             return count, None
     _YT_PAGE[channel_id] = page_hint(text)
     title = re.search(r"<title[^>]*>(.*?)</title>", text, re.S)

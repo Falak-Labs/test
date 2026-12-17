@@ -116,7 +116,13 @@ one JSON:
   line `page note:` under a channel whose count was found only that way (what the count stood behind), and under a
   channel whose page gave no count: how often the page holds the word "subscriber", which known parts it has, and
   the text around the word with unseen characters made visible, so that a change of YouTube's page can be read
-  there. Page text stays in the log and is not put into the numbers file;
+  there. Page text stays in the log and is not put into the numbers file. What those notes showed in the first
+  build that had them (Dec 17 2026, all six channels): the page names the count only in a label for screen readers,
+  beside the number of videos (`"accessibilityLabel":"76 subscribers, 218 videos"`), and the word "subscriber"
+  stands nowhere else on it. So the reader reads such a label when the older forms find nothing, and the line
+  `page note:` then says that the count is in a label. A count of a thousand or more was not seen in a label yet:
+  it is read with K, M or B and with the word thousand, million or billion. Labels on one page that name different
+  counts give none (nothing says which one is the channel's), and the channel keeps its last reading;
 - TikTok, all 6 accounts: followers and the newest videos with their real upload times, from TikTok's public embed
   page (no sign-in, no key; a video's id holds its upload time). The state files only know what was handed to Buffer,
   so this is the proof: a post that was due and has no video within 2 hours of its time is reported as missing.
