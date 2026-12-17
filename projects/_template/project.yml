@@ -16,6 +16,8 @@ workflows: []
 routines: []              # {name, kind: routine, id: trig_..., at: "HH:MM"}: fixed daily schedule, Sonnet 5.5 medium, one runbook each
 daily_output: ""
 youtube_slot: ""          # a free slot from hub/youtube-timetable.yml
+pace_from: ""             # the first whole day on the hub's pace (projects.yml, hub: pace), like 2027-01-05, or one
+                          # day for each platform: {youtube: 2027-01-05, tiktok: 2027-01-08}. Empty: not judged
 budget:
   elevenlabs_per_day: 0   # must be set in budgets/elevenlabs.yml before any voicing
 playbook: projects/my-project/PLAYBOOK.md

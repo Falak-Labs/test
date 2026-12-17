@@ -129,6 +129,18 @@ one JSON:
   stayed under 10 views, and the 5 most viewed videos of the last 14 days with their titles (on Instagram the
   start of the caption). A platform lists 8 to 15 videos per account, so an account that posts more than that in
   a day is counted short;
+- the pace, for every account that is on it. What the hub asks of an account in a day is in `projects.yml`
+  (`hub: pace`; today `short: 3` for Shorts, reels and TikTok videos on every account and `long: 2` for long videos
+  on every YouTube channel, from Ahmad's words of Dec 15 2026: "All accounts should be posting 3 shorts / reels + 2
+  longs video"), and a project names in its `project.yml` the first whole day its accounts are on it (`pace_from`:
+  one day, or one for each platform). Each account row then holds `pace`: per kind what a day asks (`per_day`), what
+  the last 48 hours ask (`want`) and what the platform's own list shows as out in those hours (`got`, or `at_least`
+  when the list does not reach back that far: YouTube's feeds hold 15 videos, Instagram is asked for 12 posts, and
+  TikTok's page is complete only from its fifth oldest entry). Two days of posts are counted whatever the hour and
+  the time zone, so a slow morning does not flip it, and one post short is let pass (a poster that takes a turn
+  every 8 hours and a bit sends 5 reels in some 48 hours). `under` is set when an account is two or more short on a
+  list that is complete for those hours, and only once its pace is two days old (`judged`); before that the counts
+  are given and nothing is said. A list that was not read in this build gives no count;
 - ElevenLabs allowance vs use (the daily pace is measured only between timed readings a day apart); Buffer quota; the
   YouTube timetable; whether the hub clock is on;
 - warnings: a failed post with its reasons (a refused post that its project has already given a new time still
@@ -137,7 +149,9 @@ one JSON:
   TikTok or Instagram post that is 30 minutes past its time and that no poster has taken (no state file says that
   it was handed to Buffer or published: an error that names each such post for 72 hours, because a poster can
   refuse a post and still end its run green, as Yallah Say's did for a whole day's posts on Dec 17 2026), an
-  account silent for 36 h, nothing queued, a backlog whose next post is more than 45 minutes late (its poster has
+  account silent for 36 h, nothing queued, an account that is under the hub's pace (two or more posts short in its
+  last 48 hours, Shorts and long videos apart; the line names the count and the pace), a backlog whose next post is
+  more than 45 minutes late (its poster has
   not run; an error once a whole turn was missed; with `turn_minutes` in the entry the line comes 45 minutes after
   one such turn and is an error after two), a workflow that only its own run starts again and that has no run going
   or waiting (`restarts_itself` in the project's file, with what stops with it: nothing starts such a workflow any

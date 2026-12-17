@@ -5,6 +5,11 @@ hub:
   owner: Ahmad
   timezone: America/Los_Angeles
   repo: Falak-Labs/test
+  # What every account is asked to put out, in posts a day: short = Shorts, reels and TikTok videos on every account,
+  # long = long videos on every YouTube channel. Ahmad, Dec 15 2026: "All accounts should be posting 3 shorts / reels +
+  # 2 longs video" (read as: a day). The dashboard counts each account's last 48 hours against it, from the day that
+  # the account's project names in its project.yml (pace_from); hub/README.md says how.
+  pace: {short: 3, long: 2}
   models:
     build: claude-fable-5-2 (max effort)       # designing and building the hub
     agents: claude-sonnet-5-5 (medium effort)  # every agent that runs: hub, lead agents, workers
