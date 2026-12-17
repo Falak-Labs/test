@@ -3,8 +3,8 @@
 
 The numbers file (status/dashboard.json, built by hub/build_status.py) gives every warning line a lasting name (key),
 the project it belongs to (owner) and the time since it stands (since). A page that nobody is looking at tells nobody:
-on Dec 17 2026 eight posts waited for hours behind a line that only the page could have shown. So the scheduled check
-that copies the numbers file to the dashboard page also runs this script, and passes each new error line on, once.
+on Dec 17 2026 eight posts waited for hours behind a line that only the page could have shown. This script is the
+tool for passing each new error line on, once. Nothing runs it today: see "Passing new errors on" in hub/README.md.
 
     python3 hub/alerts_relay.py plan dashboard.json told.json pending.json --route build-it=NAME ... --default NAME
         Reads the numbers file and the list of lines that were told already (told.json), and prints the notes to
