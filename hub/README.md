@@ -40,7 +40,7 @@ the changes listed under "What changed from the plan".
 | `budgets/flow.yml` | Google AI Pro Flow credits per project | Hub |
 | `hub/youtube-timetable.yml` | Studio slots and per-channel caps | Hub |
 | `hub/build_status.py` | Builds `dashboard.json` | GitHub Actions `hub-status.yml` |
-| `hub/alerts_relay.py` | Picks each new error line of `dashboard.json` for the agent that owns its project | the scheduled check that copies the numbers to the dashboard page |
+| `hub/alerts_relay.py` | Picks each new error line of `dashboard.json` for the agent that owns its project | nobody: the step is not switched on (see Dashboard data) |
 | `hub/clock.py`, `hub/clock.json` | The hub's clock and its table: which workflow starts every how many minutes | Hub (a lead agent asks the hub to add its job) |
 | `hub/storage/pc_sync.py` | Keeps Ahmad's computer the home copy of every video, voice and picture | runs on his computer |
 | `hub/storage/media_store.py` | The temporary public copy: big files as release files instead of commits | every build and posting job |
@@ -173,12 +173,15 @@ one JSON:
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
 
-**Passing new errors on.** A page that nobody is looking at tells nobody: on Dec 17 2026 eight posts waited for
-hours behind a line that only the page could have shown. So the scheduled check that copies the numbers to the
-dashboard page every 2 hours also runs `hub/alerts_relay.py` on the file it has just downloaded. `plan` reads the
-file and the list of lines that were told already, and prints one note per receiver: the agent that owns the line's
-project; the hub's own lines, and the lines of a project that has no agent of its own, go to the hub's agent. The
-check delivers the notes and then runs `sent`, which writes them into the list. The rules:
+**Passing new errors on (not switched on).** A page that nobody is looking at tells nobody: on Dec 17 2026 eight
+posts waited for hours behind a line that only the page could have shown. `hub/alerts_relay.py` is the tool for
+the step that would pass each new error line on. `plan` reads the numbers file and the list of lines that were
+told already, and prints one note per receiver: the agent that owns the line's project; the hub's own lines, and
+the lines of a project that has no agent of its own, go to the hub's agent. `sent` writes the delivered notes into
+the list. Nothing runs it today. It was tried once, on Dec 17 2026, inside a scheduled check that would have
+delivered the notes: that session's own permission check refused to run the tool, no note was sent, and the check
+was switched off again. The refusal stands: the step is not to be run in another way, and whether it comes back
+is the owner's decision. The rules it would follow:
 
 - only errors are passed on, and each one once while it stands (the same `key` with the same `since`);
 - a line that left and came back is told again, but not within 6 hours of its last note;
