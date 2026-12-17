@@ -1,4 +1,4 @@
-# Post status 2026-12-17T10:14:19+00:00
+# Post status 2026-12-17T12:49:15+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -428,7 +428,7 @@
 | ep186-enginevalve | en.tiktok | sent |  | 2026-12-14T12:04:41.394Z https://www.tiktok.com/@congratsengineer/video/7719128840554974478?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep187-shopgate | ar.tiktok | sent |  | 2026-12-17T09:31:26.288Z https://tiktok.com/@kef.tenbeni/video/7720203011988999438 |
 | ep187-shopgate | en.tiktok | sent |  | 2026-12-14T14:04:14.495Z https://www.tiktok.com/@congratsengineer/video/7719159964543012109?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep188-smartcruise | ar.tiktok | scheduled |  | 2026-12-17T12:30:00.000Z |
+| ep188-smartcruise | ar.tiktok | sent |  | 2026-12-17T12:32:26.715Z https://tiktok.com/@kef.tenbeni/video/7720249603165080863 |
 | ep188-smartcruise | en.tiktok | sent |  | 2026-12-14T16:05:22.550Z https://www.tiktok.com/@congratsengineer/video/7719190944947522829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep189-dollyzoom | ar.tiktok | scheduled |  | 2026-12-17T15:30:00.000Z |
 | ep189-dollyzoom | en.tiktok | sent |  | 2026-12-14T18:06:16.997Z https://www.tiktok.com/@congratsengineer/video/7719222066704108813?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -447,6 +447,7 @@
 | ep192-popbag | ar.tiktok | scheduled |  | 2026-12-18T00:30:00.000Z |
 | ep192-popbag | en.tiktok | sent |  | 2026-12-15T00:02:48.511Z https://www.tiktok.com/@congratsengineer/video/7719314269971434765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
+| ep193-battgauge | ar.tiktok | scheduled |  | 2026-12-18T15:30:00.000Z |
 | ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://www.tiktok.com/@congratsengineer/video/7719344989116943630?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://www.tiktok.com/@congratsengineer/video/7719375809403751693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -469,6 +470,7 @@
 | ep200-keytag | en.youtube | sent |  | 2026-12-17T00:31:11.293Z https://www.youtube.com/shorts/A2i3OMVFbXQ |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://www.tiktok.com/@congratsengineer/video/7719593178101320974?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep202-coin | en.tiktok | sent |  | 2026-12-15T22:01:45.503Z https://www.tiktok.com/@congratsengineer/video/7719654164376112398?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep202-race | en.instagram | not created |  |  |
 | ep202-race | en.tiktok | sent |  | 2026-12-16T23:02:20.893Z https://tiktok.com/@congratsengineer/video/7720040865904758029 |
 | ep202-suitcase | ar.instagram | not created |  |  |
 | ep202-suitcase | en.instagram | not created |  |  |
