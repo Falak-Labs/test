@@ -23,6 +23,10 @@ routines:
   - {name: Daily run (needs alex-EVO-X3), kind: reminder, match: "^Yallah Say Day", at: "19:20"}
 daily_output: 3 lessons x 2 dialects = 6 Shorts + 2 long videos
 youtube_slot: "19:30-20:30 PT (Ma, then Pa)"
+# The first whole day (hub time zone) on which these accounts are on the hub's pace (projects.yml, hub: pace), as
+# planned on Dec 15 2026. The dashboard shows each account's count from now on and judges it from two days after its
+# day. Move a day here if the plan moves; take a platform out and its accounts are not judged.
+pace_from: 2026-12-17
 budget:
   elevenlabs_per_day: 6000
 playbook: projects/yallah-say/PLAYBOOK.md

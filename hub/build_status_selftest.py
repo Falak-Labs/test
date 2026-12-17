@@ -65,6 +65,15 @@ by its poster's own rules, and the other platforms are counted as before.
     straight to Instagram, not a post whose own time on that platform is still ahead. A post that was refused and
     given a new time counts again once that time has passed without a new handover. While such a post waits, the
     account is not said to have "nothing queued"
+  - the pace that the hub asks of every account (projects.yml, hub: pace, in posts a day) is counted on what the
+    platform itself lists as out in the account's last 48 hours: an upload 2 minutes inside those hours counts, one
+    2 minutes outside does not. One post short is not said, two are (a line that names the count and the pace), and a
+    channel's long videos are judged apart from its Shorts. A list that starts inside those hours (a full list, or
+    TikTok's page from its fifth oldest entry on) gives "at least" and no line; a list that was not read in this build
+    gives no count and no line. Nothing is said before an account's pace is two days old (pace_from in its project's
+    file: a day for all its accounts or one per platform), nor for a switched-off project, a platform that names no
+    day, or a hub that asks no pace. Whole builds of the made-up hub read the lists of Shorts and long videos through
+    the stand-in network; the working lists never reach the numbers file
 """
 import contextlib
 import datetime as dt
@@ -328,17 +337,26 @@ YT_FEED = ('<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="http://www.youtu
            'xmlns:media="http://search.yahoo.com/mrss/"><entry><yt:videoId>v1</yt:videoId><title>One</title>'
            '<link rel="alternate" href="https://www.youtube.com/watch?v=v1"/><published>%s</published><media:group>'
            '<media:community><media:statistics views="5"/></media:community></media:group></entry></feed>')
+YT_ENTRY = ('<entry><yt:videoId>v%d</yt:videoId><title>Video %d</title><link rel="alternate" href="https://www.youtube.'
+            'com/watch?v=v%d"/><published>%s</published><media:group><media:community><media:statistics views="5"/>'
+            '</media:community></media:group></entry>')
 CHANNELS = {"en": "UCen", "ar": "UCar", "ma": "UCma", "pa": "UCpa"}
+
+
+def feed_of(times):
+    """A feed as YouTube gives it, with one video for each of the given times."""
+    return YT_FEED.split("<entry>")[0] + "".join(YT_ENTRY % (i, i, i, at) for i, at in enumerate(times)) + "</feed>"
 
 
 class Web:
     """Stands in for bs.http_get, so nothing leaves the machine: each made-up channel's page as given, a feed of one
-    video for every channel and list (none for a channel named in no_feed), GitHub's list of runs for a workflow
-    named in `runs` (as many as the address asks for), and nothing at any other address. It keeps the addresses that
-    were asked, never the headers."""
+    video for every channel and list (none for a channel named in no_feed; for a list named in `feeds` the videos
+    of the times given there, or no answer where it gives None), GitHub's list of runs for a workflow named in `runs`
+    (as many as the address asks for), and nothing at any other address. It keeps the addresses that were asked,
+    never the headers."""
 
-    def __init__(self, pages, no_feed=(), runs=None):
-        self.pages, self.no_feed, self.runs, self.asked = pages, no_feed, runs or {}, []
+    def __init__(self, pages, no_feed=(), runs=None, feeds=None):
+        self.pages, self.no_feed, self.runs, self.feeds, self.asked = pages, no_feed, runs or {}, feeds or {}, []
 
     def __call__(self, url, headers=None, timeout=20):
         self.asked.append(url)
@@ -347,6 +365,9 @@ class Web:
             if name not in self.runs:
                 return 404, ""
             return 200, json.dumps({"workflow_runs": page_of(self.runs[name], url)})
+        if "/feeds/videos.xml" in url and url.rsplit("=", 1)[-1] in self.feeds:
+            times = self.feeds[url.rsplit("=", 1)[-1]]
+            return (0, "timed out") if times is None else (200, feed_of(times))
         if "/feeds/videos.xml" in url:
             down = any(url.endswith("channel_id=" + CHANNELS[lang]) for lang in self.no_feed)
             return (0, "timed out") if down else (200, YT_FEED % ago(days=2))
@@ -362,12 +383,13 @@ def page_of(runs, url):
     return runs[:int(asked.group(1)) if asked else 30]
 
 
-def hub_fixture(root, history=None, extra=None):
+def hub_fixture(root, history=None, extra=None, hub=None):
     """A made-up hub as bs.main() reads it: one project with four YouTube channels (and the settings in `extra`),
-    and the saved history."""
+    the saved history, and the hub's own settings in `hub`."""
     shutil.rmtree(root, ignore_errors=True)
     os.makedirs(root)
-    write(root, "projects.yml", {"projects": [{"name": "yt", "title": "Yt", "enabled": True}]})
+    write(root, "projects.yml", {**({"hub": hub} if hub else {}),
+                                 "projects": [{"name": "yt", "title": "Yt", "enabled": True}]})
     write(root, "projects/yt/project.yml", {
         "name": "yt", "title": "Yt", "langs": {lang: {} for lang in CHANNELS},
         "accounts": [{"lang": lang, "platform": "youtube", "handle": f"yt.{lang}", "id": cid}
@@ -381,11 +403,12 @@ def hub_fixture(root, history=None, extra=None):
     bs._REASONS.clear()
 
 
-def hub_build(pages, no_feed=(), show=False, runs=None):
+def hub_build(pages, no_feed=(), show=False, runs=None, feeds=None):
     """One whole build of the made-up hub (bs.main, as the workflow "Hub status" runs it) with no key in its
     environment: (the numbers file, its accounts by language, the saved history, the stand-in network), and with
-    `show` also what the build printed. `runs` is what GitHub lists for each workflow that it knows."""
-    web, real, argv, said = Web(pages, no_feed, runs), bs.http_get, sys.argv, io.StringIO()
+    `show` also what the build printed. `runs` is what GitHub lists for each workflow that it knows, `feeds` what
+    YouTube lists in the feeds named there."""
+    web, real, argv, said = Web(pages, no_feed, runs, feeds), bs.http_get, sys.argv, io.StringIO()
     env = {k: os.environ.pop(k, None) for k in ("HUB_OFFLINE", "HUB_TIKTOK", "IG_ACCOUNTS", "ELEVENLABS_API_KEY")}
     os.environ["HUB_TIKTOK"], bs.http_get, sys.argv = "0", web, argv[:1] + ["--print"]
     try:
@@ -930,6 +953,237 @@ def overdue_checks(root):
           "overdue" not in acc["en.instagram"] and "overdue" not in acc["ar.instagram"]
           and "ep20-untaken" in late(acc, "en.tiktok") and "ep20-untaken" in late(acc, "ar.tiktok"),
           {k: late(acc, k) for k in acc})
+
+
+def pace_checks(root):
+    """Each account against the pace that the hub asks for (hub/build_status.py: note_out, add_pace, pace_start)."""
+    asked, long_ago = {"short": 3, "long": 2}, hub_day(10)
+
+    def t(hours):
+        return NOW - dt.timedelta(hours=hours)
+
+    def account(platform="tiktok"):
+        return {"lang": "en", "platform": platform, "handle": "p.en", "failed_24h": 0, "waiting": 1, "last_error": None,
+                "last_post": {"at": bs.iso(NOW)}, "next_post": {"at": ahead(hours=1)}}
+
+    def lines(p):
+        return [(w["level"], w["project"], w["text"]) for w in bs.warnings([p], {}, {}) if "the pace is" in w["text"]]
+
+    def paced(a, start=long_ago, pace=asked, enabled=True):
+        """The account after add_pace, in a project that is on the pace since `start`, and the lines it raises."""
+        p = {"name": "pace", "title": "Pace", "enabled": enabled, "pace_from": start, "accounts": [a]}
+        bs.add_pace([p], pace)
+        return a, lines(p)
+
+    def listed(platform, start=long_ago, pace=asked, enabled=True, **lists):
+        """An account whose platform listed uploads so many hours ago: short=[hours], long=[hours], or
+        short=([hours], {"full": True}) for how the list was read (note_out)."""
+        a = account(platform)
+        for kind, hours in lists.items():
+            hours, how = hours if isinstance(hours, tuple) else (hours, {})
+            bs.note_out(a, kind, [t(h) for h in hours], **how)
+        return paced(a, start, pace, enabled)
+
+    # the hours that are counted, and what is asked
+    a, said = listed("tiktok", short=[0.01, 10, 20, 30, 40, 47.97, 48.03, 60])
+    check("the pace is counted over the account's last 48 hours: an upload 2 minutes inside them counts, one 2 minutes "
+          "outside does not", a["pace"]["short"].get("got") == 6, a.get("pace"))
+    check("3 a day asks for 6 in those hours; an account that has them is not under, and nothing is said",
+          a["pace"]["short"] == {"per_day": 3, "want": 6, "got": 6} and said == [], (a["pace"], said))
+    check("the row says since which day the account is on the pace, over how many hours it is counted, and that it "
+          "is judged", (a["pace"]["from"], a["pace"]["hours"], a["pace"]["judged"]) == (long_ago, 48, True), a["pace"])
+    a, said = listed("tiktok", short=[1, 10, 20, 30, 40, 60])
+    check("one post short of the pace is not said (5 of 6)",
+          a["pace"]["short"].get("got") == 5 and "under" not in a["pace"]["short"] and said == [], (a["pace"], said))
+    a, said = listed("tiktok", short=[1, 10, 20, 30, 60])
+    check("two posts short is under the pace: one line that names the count, the pace and what a day asks",
+          a["pace"]["short"].get("under") is True
+          and said == [("warn", "pace", "Pace en tiktok: 4 videos in the last 48 hours; the pace is 6 (3 a day)")],
+          (a["pace"], said))
+    check("a TikTok or Instagram account is asked for no long videos",
+          "long" not in a["pace"] and "long" not in listed("instagram", short=[1])[0]["pace"], a["pace"])
+
+    # a YouTube channel: its Shorts and its long videos are judged apart
+    a, said = listed("youtube", short=[1, 10, 20, 30, 40, 45], long=[5, 29, 60])
+    check("a YouTube channel is asked for long videos too, 2 a day: 4 in those hours, counted apart from its Shorts",
+          a["pace"]["long"] == {"per_day": 2, "want": 4, "got": 2, "under": True} and a["pace"]["short"].get("got") == 6
+          and said == [("warn", "pace",
+                        "Pace en youtube: 2 long videos in the last 48 hours; the pace is 4 (2 a day)")],
+          (a["pace"], said))
+    a, said = listed("youtube", short=[1, 10, 20, 30, 60], long=[5, 29, 40])
+    check("one long video short is not said (3 of 4), while the same channel's Shorts are (4 of 6)",
+          "under" not in a["pace"]["long"]
+          and said == [("warn", "pace", "Pace en youtube: 4 Shorts in the last 48 hours; the pace is 6 (3 a day)")],
+          (a["pace"], said))
+    words = [listed(platform, **{kind: hours})[1][0][2].split(": ")[1].split(" in the last")[0]
+             for platform, kind, hours in (("youtube", "short", [1]), ("youtube", "long", [1]),
+                                           ("instagram", "short", [1]), ("tiktok", "short", [1]),
+                                           ("instagram", "short", [1, 2]), ("instagram", "short", [50]),
+                                           ("youtube", "long", [50]))]
+    check("the line names what the platform calls it, one or many, and says when there is none",
+          words == ["1 Short", "1 long video", "1 reel", "1 video", "2 reels", "no reels", "no long videos"], words)
+
+    # a list that does not reach back the whole 48 hours, and a list that was not read
+    a, said = listed("instagram", short=([1, 5, 9, 13], {"full": True}))
+    check("a full list whose oldest entry is inside those hours may have left posts out: the count is at least that, "
+          "and nothing is said",
+          a["pace"]["short"] == {"per_day": 3, "want": 6, "got": 4, "at_least": True} and said == [], (a["pace"], said))
+    a, said = listed("instagram", short=([1, 5, 9, 60], {"full": True}))
+    check("a full list that reaches back further is complete for those hours and is judged (3 of 6)",
+          a["pace"]["short"].get("got") == 3 and a["pace"]["short"].get("under") is True
+          and "at_least" not in a["pace"]["short"] and len(said) == 1, (a["pace"], said))
+    a, said = listed("instagram", short=[1, 5])
+    check("a list that is not full is the whole account, and is judged (2 of 6)",
+          a["pace"]["short"].get("under") is True and "at_least" not in a["pace"]["short"], a["pace"])
+    a, said = listed("tiktok", short=([1, 5, 9, 60], {"since": t(20)}))
+    b, _ = listed("tiktok", short=([1, 5, 9, 60], {"since": t(49)}))
+    check("a list that is complete only from a time inside those hours gives at least, one that is complete from "
+          "before them is judged", a["pace"]["short"].get("at_least") is True and "under" not in a["pace"]["short"]
+          and said == [] and b["pace"]["short"].get("under") is True and "at_least" not in b["pace"]["short"],
+          (a["pace"], b["pace"]))
+    a, said = listed("instagram", short=([1, 2, 3, 4, 5, 6, 7], {"full": True}))
+    check("a full list that already holds the pace is counted as at least that many (7), and nothing is said",
+          a["pace"]["short"].get("got") == 7 and a["pace"]["short"].get("at_least") is True and said == [], a["pace"])
+    a, said = listed("youtube", short=[1, 2])
+    check("a list that was not read in this build gives no count and no line: what is asked is still shown",
+          a["pace"]["long"] == {"per_day": 2, "want": 4} and len(said) == 1 and "Shorts" in said[0][2],
+          (a["pace"], said))
+    a, said = paced(account("tiktok"))
+    check("an account with no list at all is not judged",
+          a["pace"]["short"] == {"per_day": 3, "want": 6} and said == [], (a["pace"], said))
+    a = account("tiktok")
+    bs.note_out(a, "short", [t(1), None, t(2), None])
+    a, _ = paced(a)
+    check("an upload whose time could not be read is left out of the count", a["pace"]["short"].get("got") == 2,
+          a["pace"])
+
+    # from when an account is judged
+    a, said = listed("tiktok", start=hub_day(2), short=[1])
+    b, said_b = listed("tiktok", start=hub_day(1), short=[1])
+    check("an account is judged once its pace is two days old: the day before yesterday yes, yesterday not yet",
+          a["pace"]["judged"] is True and len(said) == 1 and b["pace"]["judged"] is False and said_b == []
+          and b["pace"]["short"] == {"per_day": 3, "want": 6, "got": 1} and b["pace"]["from"] == hub_day(1),
+          (a["pace"], b["pace"], said_b))
+    edge = bs.pace_start(hub_day(2), "tiktok")
+    check("the pace starts at midnight of that day in the hub's time zone",
+          edge == bs.parse_time(hub_day(2, 0)) and bs.pace_start({"tiktok": hub_day(2)}, "tiktok") == edge
+          and NOW - dt.timedelta(hours=72) < edge <= NOW - dt.timedelta(hours=48), edge)
+    b, said_b = listed("tiktok", start=hub_day(-3), short=[1])
+    check("a pace that starts on a day still ahead judges nothing and still shows the count",
+          b["pace"]["judged"] is False and b["pace"]["short"].get("got") == 1 and said_b == [], b["pace"])
+    day = dt.date.fromisoformat(long_ago)
+    forms = {"a date, as the project file gives it": day, "a day as text": long_ago,
+             "a date with a time": dt.datetime.combine(day, dt.time(15)),
+             "one day for each platform": {"tiktok": day, "youtube": hub_day(1)}}
+    got = {name: listed("tiktok", start=start, short=[1])[0].get("pace", {}).get("from")
+           for name, start in forms.items()}
+    check("the day may be written as a date, as text, with a time, or as one day for each platform",
+          set(got.values()) == {long_ago}, got)
+    none = {name: "pace" in listed("tiktok", start=start, short=[1])[0]
+            for name, start in {"no day": None, "a word": "soon", "a number": 5, "yes": True, "an empty text": "",
+                                "a platform that is not named": {"youtube": day}, "a list": [long_ago]}.items()}
+    check("a project that names no day for the platform, or something that is no day, is not on the pace: no row",
+          not any(none.values()), none)
+
+    # who is asked at all
+    a, said = listed("tiktok", enabled=False, short=[1])
+    check("a switched-off project is not on the pace", "pace" not in a and said == [], a)
+    asks = {name: "pace" in listed("tiktok", pace=pace, short=[1])[0]
+            for name, pace in {"nothing": None, "an empty table": {}, "zero": {"short": 0}, "a word": {"short": "3"},
+                               "yes": {"short": True}, "a list": [3], "a kind that the hub does not know": {"reels": 3},
+                               "only long videos": {"long": 2}}.items()}
+    check("a hub that asks no pace, or asks it in a way that is no number, puts no pace on a TikTok account",
+          asks == {**{k: False for k in asks}, "only long videos": True}, asks)
+    a, _ = listed("tiktok", pace={"long": 2}, short=[1])
+    b, said = listed("youtube", pace={"short": 3}, short=[1], long=[])
+    check("only what the hub asks is judged: with no pace for long videos a channel with none raises nothing for them",
+          "short" not in a["pace"] and "long" not in b["pace"] and len(said) == 1 and "Short" in said[0][2],
+          (a["pace"], b["pace"], said))
+    rows = [listed("tiktok", short=[1])[0], listed("tiktok", enabled=False, short=[1])[0],
+            listed("tiktok", start=None, short=[1])[0], listed("tiktok", pace=None, short=[1])[0]]
+    check("the working lists are taken off every account, on the pace or not",
+          not any("out_lists" in row for row in rows), [sorted(row) for row in rows])
+
+    # the platforms' own readers keep the right list
+    def tiktok(hours, **reading):
+        a = account("tiktok")
+        a.update(last_post=None, posted_24h=0, next_post=None)
+        bs.apply_tiktok(a, {"seen_at": bs.iso(NOW), "followers": 10,
+                            "videos": [{"id": str(i), "at": bs.iso(t(h))} for i, h in enumerate(hours)], **reading})
+        return paced(a)
+    a, said = tiktok([2, 26, 40, 100, 200, 300, 400, 500])
+    check("TikTok's page: with its fifth oldest entry older than those hours, the account is judged (3 of 6), also "
+          "when the sixth oldest is inside them",
+          a["pace"]["short"] == {"per_day": 3, "want": 6, "got": 3, "under": True} and len(said) == 1,
+          (a["pace"], said))
+    a, said = tiktok([1, 5, 9, 20, 50, 60, 70, 80])
+    check("TikTok's page: with its fifth oldest entry inside those hours, the count is at least what is listed there, "
+          "also when the fourth oldest is outside them",
+          a["pace"]["short"] == {"per_day": 3, "want": 6, "got": 4, "at_least": True} and said == [], (a["pace"], said))
+    a, said = tiktok([2, 26, 40, 100, 200, 300, 400, 500], stale=True)
+    b, said_b = tiktok([2, 26, 100, 200])
+    check("TikTok's page: an old reading, or a page with fewer than five entries, gives no count and no line",
+          "got" not in a["pace"]["short"] and "got" not in b["pace"]["short"] and said == [] and said_b == [],
+          (a["pace"], b["pace"]))
+
+    def instagram(hours, listed_all):
+        a = account("instagram")
+        bs.apply_instagram_media(a, [t(h) for h in hours], listed_all)
+        return paced(a)
+    a, said = instagram([1, 30], True)
+    b, said_b = instagram([1, 20, 30, 40], False)
+    check("Instagram's media list: the whole account is judged (2 of 6), a list cut at its limit inside those hours "
+          "gives at least", a["pace"]["short"] == {"per_day": 3, "want": 6, "got": 2, "under": True} and len(said) == 1
+          and b["pace"]["short"] == {"per_day": 3, "want": 6, "got": 4, "at_least": True} and said_b == [],
+          (a["pace"], b["pace"]))
+
+    # whole builds: the lists of Shorts and long videos, read through the stand-in network
+    def hours_ago(*hours):
+        return [ago(hours=h) for h in hours]
+    full = hours_ago(*range(1, 16))
+    feeds = {"UUSHen": hours_ago(2, 10, 18, 26, 34, 42, 70, 90), "UULFen": hours_ago(3, 20, 30, 44, 300),
+             "UUSHar": hours_ago(2, 10, 18, 26, 70), "UULFar": hours_ago(3, 20, 30, 80),
+             "UUSHma": None, "UULFma": full, "UUSHpa": [], "UULFpa": full[:14]}
+    pages = {lang: (200, YT_NEW_PAGE % "5") for lang in CHANNELS}
+    hub_fixture(root, extra={"pace_from": {"youtube": dt.date.fromisoformat(long_ago)}}, hub={"pace": asked})
+    data, acc, _, _, printed = hub_build(pages, feeds=feeds, show=True)
+    check("a whole build: a channel with 6 Shorts and 4 long videos in those hours is on the pace",
+          acc["en"]["pace"] == {"from": long_ago, "hours": 48, "judged": True,
+                                "short": {"per_day": 3, "want": 6, "got": 6},
+                                "long": {"per_day": 2, "want": 4, "got": 4}}, acc["en"].get("pace"))
+    check("a whole build: 4 Shorts are under the pace, 3 long videos are not",
+          acc["ar"]["pace"]["short"] == {"per_day": 3, "want": 6, "got": 4, "under": True}
+          and acc["ar"]["pace"]["long"] == {"per_day": 2, "want": 4, "got": 3}, acc["ar"].get("pace"))
+    check("a whole build: a list that gave no answer has no count, and a feed that is full inside those hours gives "
+          "at least its 15", acc["ma"]["pace"]["short"] == {"per_day": 3, "want": 6}
+          and acc["ma"]["pace"]["long"] == {"per_day": 2, "want": 4, "got": 15, "at_least": True},
+          acc["ma"].get("pace"))
+    check("a whole build: a list that was read and is empty counts as none, and a list one short of full is the "
+          "whole channel", acc["pa"]["pace"]["short"] == {"per_day": 3, "want": 6, "got": 0, "under": True}
+          and acc["pa"]["pace"]["long"] == {"per_day": 2, "want": 4, "got": 14}, acc["pa"].get("pace"))
+    said = sorted(w["text"] for w in data["warnings"] if "the pace is" in w["text"])
+    check("a whole build: the numbers file names each account that is under, and no other",
+          said == ["Yt ar youtube: 4 Shorts in the last 48 hours; the pace is 6 (3 a day)",
+                   "Yt pa youtube: no Shorts in the last 48 hours; the pace is 6 (3 a day)"], said)
+    check("a whole build: the working lists are not in the numbers file, and the project row keeps its day",
+          not any("out_lists" in a for a in acc.values())
+          and data["projects"][0].get("pace_from") == {"youtube": long_ago}, data["projects"][0].get("pace_from"))
+    summary = [line.strip() for line in printed.splitlines() if "pace," in line]
+    check("a whole build: the printed summary gives each channel's pace",
+          summary == ["pace, last 48 h: short 6 of 6, long 4 of 4", "pace, last 48 h: short 4 of 6 UNDER, long 3 of 4",
+                      "pace, last 48 h: short - of 6, long at least 15 of 4",
+                      "pace, last 48 h: short 0 of 6 UNDER, long 14 of 4"], summary)
+    hub_fixture(root, extra={"pace_from": hub_day(1)}, hub={"pace": asked})
+    data, acc, _, _, printed = hub_build(pages, feeds=feeds, show=True)
+    check("a whole build: a project whose pace began yesterday shows its counts and raises no line yet",
+          acc["ar"]["pace"]["short"] == {"per_day": 3, "want": 6, "got": 4} and acc["ar"]["pace"]["judged"] is False
+          and not any("the pace is" in w["text"] for w in data["warnings"])
+          and f"short 4 of 6, long 3 of 4 (on the pace from {hub_day(1)}, not judged yet)" in printed,
+          acc["ar"].get("pace"))
+    hub_fixture(root, extra={"pace_from": long_ago})
+    data, acc, _, _ = hub_build(pages, feeds=feeds)
+    check("a whole build: a hub that asks no pace puts none on any account",
+          not any("pace" in a or "out_lists" in a for a in acc.values()), sorted(acc["en"]))
 
 
 def build(name="demo"):
@@ -1503,6 +1757,7 @@ def main():
         poster_checks(os.path.join(tmp, "turn"))
         odd_file_checks(os.path.join(tmp, "odd"))
         overdue_checks(os.path.join(tmp, "due"))
+        pace_checks(os.path.join(tmp, "pace"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]

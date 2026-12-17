@@ -52,6 +52,16 @@ BUFFER_DAILY_LIMIT = {"youtube": 1, "tiktok": 15, "instagram": 50}
 # Buffer counts from the minute a post really went out, a few minutes after its time at most. So a post whose time is
 # this long after an earlier one's is clear of it (seen Dec 14 2026: sent 24 h 8 min after the one before).
 BUFFER_DAY = dt.timedelta(hours=24, minutes=5)
+# The pace that every account is asked to keep is in projects.yml (hub: pace, in posts a day). It is counted over an
+# account's last 48 hours, on the platform's own list of what is out: two days of posts whatever the hour and the time
+# zone, so one slow morning does not flip it. One post short in those hours is not said: a post that goes out a minute
+# later than the one two days before it leaves the window first, and a poster that takes a turn every 8 hours and a
+# bit (Build-It's Instagram) sends 5 reels in some 48 hours.
+PACE_HOURS = 48
+PACE_SHORT_OK = 1
+# YouTube's feed of a list holds this many videos (Instagram is asked for IG_MEDIA_LIMIT posts): a list that is full
+# may have left out older posts of those 48 hours, and then the count is "at least".
+YT_FEED_LIMIT = 15
 
 
 # ---------------------------------------------------------------- helpers
@@ -364,6 +374,15 @@ def note_buffer_limit(acc, limit):
         return
     refused, most = buffer_forecast(out, waiting, limit)
     acc["buffer_limit"] = {"per_24h": limit, "fullest_24h": most, "refused": refused}
+
+
+def note_out(a, kind, times, full=False, since=None):
+    """Keep what the platform's own list says is out on an account, for the pace (add_pace): the upload times, and
+    from when that list is complete. A list that is `full` (as long as the platform ever makes it) may have left older
+    posts out, so it is complete only from its oldest entry; `since` names another start (TikTok's page); with
+    neither, the list is the whole account. A time that could not be read is left out."""
+    times = [t for t in times if t]
+    a.setdefault("out_lists", {})[kind] = (times, min(times, default=None) if full else since)
 
 
 def settle(acc, proofs):
@@ -945,6 +964,7 @@ def apply_tiktok(a, r):
     times = sorted(parse_time(v["at"]) for v in vids)
     if len(times) < 5:
         return
+    note_out(a, "short", times, since=times[4])    # for the pace (add_pace), by the same rule
     judge(a, "on_tiktok", times, max(NOW - dt.timedelta(hours=72), times[4]))
 
 
@@ -977,6 +997,7 @@ def apply_instagram_media(a, times, listed_all):
     everything since its oldest entry is on it; a list shorter than what was asked for is the whole account."""
     times = sorted(times)
     a["on_instagram"] = {"seen_at": iso(NOW), "newest": [iso(t) for t in times[::-1][:8]]}
+    note_out(a, "short", times, full=not listed_all)    # for the pace (add_pace)
     start = NOW - dt.timedelta(hours=72)
     judge(a, "on_instagram", times, start if listed_all else max(start, times[0]))
 
@@ -1245,6 +1266,9 @@ def build_project(entry, online=True):
             if str(acc["id"]).startswith("UC"):     # Shorts and long videos apart: they are seen very differently
                 for kind, lists in YT_LISTS.items():
                     newest, top = (youtube_feed(playlist=pre + acc["id"][2:]) for pre in lists)
+                    if newest is not None:          # the list was read: what is out lately, for the pace (add_pace)
+                        note_out(acc, "short" if kind == "shorts" else "long",
+                                 [parse_time(v["published"]) for v in newest], full=len(newest) >= YT_FEED_LIMIT)
                     rows = [[video_row(v["published"], v["views"], v["link"], v["title"]) for v in lst or []]
                             for lst in (newest, top)]
                     rows[1] = sorted(rows[1], key=lambda v: -(v["views"] or 0))[:5]
@@ -1259,12 +1283,64 @@ def build_project(entry, online=True):
     return {
         "name": name, "title": p.get("title") or entry.get("title"), "enabled": entry.get("enabled", True),
         "series": p.get("series"), "daily_output": p.get("daily_output"), "youtube_slot": p.get("youtube_slot"),
+        "pace_from": p.get("pace_from"),          # the first whole day on the hub's pace (add_pace)
         "routines": p.get("routines") or [], "workflows": p.get("workflows") or [],
         # workflows that only their own run starts again, with a few words on what stops with them (warnings)
         "restarts_itself": p["restarts_itself"] if isinstance(p.get("restarts_itself"), dict) else {},
         "elevenlabs_per_day": (p.get("budget") or {}).get("elevenlabs_per_day"),
         "accounts": list(accounts.values()), "runs": runs_log(name),
     }
+
+
+# ---------------------------------------------------------------- pace (does every account put out what is asked)
+
+def pace_start(starts, platform):
+    """When an account's pace begins: midnight, in the hub's time zone, of the first whole day that its project names
+    (pace_from in its project.yml: one day for all its accounts, or one for each platform). None when the project
+    names none for this platform, or something that is no day."""
+    day = starts.get(platform) if isinstance(starts, dict) else starts
+    if not isinstance(day, dt.date):
+        try:
+            day = dt.date.fromisoformat(str(day))
+        except ValueError:
+            return None
+    return dt.datetime.combine(day, dt.time(0), hub_zone())
+
+
+def add_pace(projects, pace):
+    """Put on every account how it stands against the pace that the hub asks for (projects.yml, hub: pace, in posts a
+    day: `short` for Shorts, reels and TikTok videos on every account, `long` for long videos on a YouTube channel),
+    for the projects that name the day their accounts are on it (pace_from).
+
+    Counted on what is really out, by the platform's own list as this build read it (note_out), over the last
+    PACE_HOURS: `got`, of `want`. A list that does not reach back that far gives `at_least`. An account is `under`
+    when it is more than PACE_SHORT_OK short, the list is complete for those hours, and its pace began at least that
+    long ago (`judged`); before that the numbers are given and nothing is said. A list that was not read in this build
+    (the platform gave no answer, or an old reading was kept) gives no count and no judgment.
+    The working lists are taken off every account here, so they never reach the numbers file."""
+    want = {k: v for k, v in (pace if isinstance(pace, dict) else {}).items()
+            if k in ("short", "long") and isinstance(v, int) and not isinstance(v, bool) and v > 0}
+    edge = NOW - dt.timedelta(hours=PACE_HOURS)
+    for p in projects:
+        for a in p["accounts"]:
+            lists = a.pop("out_lists", {})
+            start = pace_start(p.get("pace_from"), a["platform"]) if want and p.get("enabled", True) else None
+            if not start:
+                continue
+            row = {"from": start.date().isoformat(), "hours": PACE_HOURS, "judged": start <= edge}
+            for kind in ("short", "long"):
+                if kind not in want or (kind == "long" and a["platform"] != "youtube"):
+                    continue
+                r = {"per_day": want[kind], "want": want[kind] * PACE_HOURS // 24}
+                if kind in lists:
+                    times, since = lists[kind]
+                    r["got"] = sum(1 for t in times if t > edge)
+                    if since and since > edge:
+                        r["at_least"] = True       # the list starts inside those hours: there may be more
+                    elif row["judged"] and r["got"] < r["want"] - PACE_SHORT_OK:
+                        r["under"] = True
+                row[kind] = r
+            a["pace"] = row
 
 
 # ---------------------------------------------------------------- warnings
@@ -1327,6 +1403,15 @@ def warnings(projects, wf, budget):
                                     f"the oldest is {by} late"})
             if a["platform"] != "youtube" and not a["next_post"] and not late:
                 out.append({"level": "warn", "project": p["name"], "text": f"{label}: nothing queued"})
+            pace = a.get("pace") or {}
+            for kind in ("short", "long"):
+                r = pace.get(kind) or {}
+                if r.get("under"):                 # the platform's own list, complete for those hours, holds fewer
+                    one = "long video" if kind == "long" else \
+                        {"youtube": "Short", "instagram": "reel"}.get(a["platform"], "video")
+                    out.append({"level": "warn", "project": p["name"],
+                                "text": f"{label}: {r['got'] or 'no'} {one}{'' if r['got'] == 1 else 's'} in the last "
+                                        f"{pace['hours']} hours; the pace is {r['want']} ({r['per_day']} a day)"})
             for r in a.get("reach") or []:
                 d = r.get("drop")
                 if d:
@@ -1453,6 +1538,7 @@ def main():
             for a in p["accounts"]:
                 if a["platform"] == "tiktok" and a.get("handle"):
                     apply_tiktok(a, tt.get(a["handle"].lower()))
+    add_pace(projects, (reg.get("hub") or {}).get("pace"))
     for p in projects:
         for a in p["accounts"]:
             a.pop("due_recent", None)              # working data, not for the published file
@@ -1499,6 +1585,12 @@ def main():
                     print(f"       subscribers {a['subscribers'] if a.get('subscribers') is not None else '-'}"
                           f"{' (kept from ' + str(a.get('subscribers_at')) + ')' if a.get('subscribers_stale') else ''}"
                           f"{': ' + a['subscribers_error'] if a.get('subscribers_error') else ''}")
+                pace = a.get("pace") or {}
+                said = [f"{k} {'at least ' if r.get('at_least') else ''}{r.get('got', '-')} of {r['want']}"
+                        f"{' UNDER' if r.get('under') else ''}" for k in ("short", "long") if (r := pace.get(k))]
+                if said:
+                    print(f"       pace, last {pace['hours']} h: {', '.join(said)}"
+                          f"{'' if pace['judged'] else ' (on the pace from ' + pace['from'] + ', not judged yet)'}")
                 for r in a.get("reach") or []:
                     print(f"       {r['kind']:<7} a new one gets {r['typical'] if r['typical'] is not None else '-'}"
                           f" views (last {r['videos']}: {r['views']}), best {(r['best'] or {}).get('views')}"

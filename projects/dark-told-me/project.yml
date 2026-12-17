@@ -19,6 +19,10 @@ routines:
   - {name: Daily round (needs alex-EVO-X3), kind: reminder, match: "^Scary (daily )?round", at: "13:40"}
 daily_output: 1 story = 2 long videos + 6 Shorts
 youtube_slot: "13:45-15:15 PT (EN, then AR)"
+# The first whole day (hub time zone) on which these accounts are on the hub's pace (projects.yml, hub: pace), as
+# planned on Dec 15 2026. The dashboard shows each account's count from now on and judges it from two days after its
+# day. Move a day here if the plan moves; take a platform out and its accounts are not judged.
+pace_from: {youtube: 2026-12-18, instagram: 2026-12-18, tiktok: 2026-12-21}
 budget:
   elevenlabs_per_day: 5500
 pictures: Higgsfield free Unlimited until 2027-01-13 (never spend credits)
