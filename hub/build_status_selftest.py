@@ -57,6 +57,14 @@ by its poster's own rules, and the other platforms are counted as before.
   - a queue or state folder may hold files that are not a post's (another tool's notes without targets, a list, a
     bare value): they are skipped, the build goes on and no count changes. So a project's state glob can name every
     file of the folder, and a post whose file has another name (a pilot) is read like the rest
+  - a queued TikTok or Instagram post that is 30 minutes past its time, and that no state file says a poster took,
+    is named in an error with its time and how late the oldest one is, for 72 hours (Dec 17 2026: a poster refused
+    a whole day's posts over a hashtag count, its runs ended green, and nothing said so). Not before 30 minutes, not
+    a held post, not one with any word from its poster (waiting, sent, refused, a container made, an id at Buffer),
+    not a platform that is posted from a backlog by its own rules, not YouTube, not a reel that its project posts
+    straight to Instagram, not a post whose own time on that platform is still ahead. A post that was refused and
+    given a new time counts again once that time has passed without a new handover. While such a post waits, the
+    account is not said to have "nothing queued"
 """
 import contextlib
 import datetime as dt
@@ -765,6 +773,165 @@ def odd_file_checks(root):
           before == after and "stopped" not in after, after[:300])
 
 
+def overdue_fixture(root):
+    """A made-up project queued like Yallah Say: one json file per post, and a poster that writes a state file of
+    targets when it hands a post to Buffer or publishes it."""
+    shutil.rmtree(root, ignore_errors=True)
+    os.makedirs(root)
+    write(root, "projects/due/project.yml", {
+        "name": "due", "title": "Due", "langs": {"en": {}, "ar": {}},
+        "accounts": [{"lang": "en", "platform": "tiktok", "handle": "due.en"},
+                     {"lang": "en", "platform": "instagram", "handle": "due.en"},
+                     {"lang": "en", "platform": "youtube", "handle": "due.en"},
+                     {"lang": "ar", "platform": "tiktok", "handle": "due.ar"},
+                     {"lang": "ar", "platform": "instagram", "handle": "due.ar"}],
+        "sources": {"queue": {"format": "json-queue", "glob": "dq/queue/*.json"},
+                    "state": [{"format": "targets-json", "glob": "dq/state/*.json"}]}})
+    bs.ROOT = root
+    bs._REPO_FILES.clear()
+    bs._REASONS.clear()
+
+
+def overdue_checks(root):
+    """A post that is past its time and that no poster has taken (hub/build_status.py, "overdue")."""
+    def item(slug, at, targets=None, lang="en", platforms=("tiktok",), **more):
+        write(root, f"dq/queue/{slug}.json", {"slug": slug, lang: {"at": at, "platforms": list(platforms), **more}})
+        if targets is not None:
+            write(root, f"dq/state/{slug}.json", {"targets": targets})
+
+    def late(acc, key):
+        return [o["slug"] for o in acc[key].get("overdue") or []]
+
+    def lines(p, key=""):
+        return [w for w in bs.warnings([p], {}, {}) if "no poster has taken" in w["text"] and key in w["text"]]
+
+    # the edges of the time, on one account
+    overdue_fixture(root)
+    item("soon", ahead(hours=2))
+    item("just", ago(minutes=29))
+    item("late", ago(minutes=31))
+    item("old", ago(hours=71, minutes=58))
+    item("ancient", ago(hours=72, minutes=2))
+    p, acc = build("due")
+    tt = acc["en.tiktok"]
+    check("a post 31 minutes past its time with no state file is named, one that is 29 minutes past is not; it is "
+          "looked for 72 hours back, oldest first", late(acc, "en.tiktok") == ["old", "late"], tt.get("overdue"))
+    due = (NOW - dt.timedelta(minutes=31)).astimezone(dt.timezone.utc)
+    check("each one keeps its slug and its time, in UTC",
+          (tt.get("overdue") or [{}])[-1] == {"slug": "late", "at": due.strftime("%Y-%m-%dT%H:%M:%SZ")},
+          tt.get("overdue"))
+    check("a post that is less than 2 hours late is still the next post, as before: the count of waiting posts and "
+          "the next post do not change", tt["waiting"] == 3 and (tt["next_post"] or {}).get("slug") == "late",
+          (tt["waiting"], tt["next_post"]))
+    got = lines(p)
+    old_due = NOW - dt.timedelta(hours=71, minutes=58)
+    want = (f"Due en tiktok: 2 posts past their time that no poster has taken (old due {old_due:%b %-d %H:%M}, "
+            f"late due {due:%b %-d %H:%M} UTC); the oldest is 71 h 58 min late")
+    check("the error names the account, how many, each post with its time, and how late the oldest is",
+          [(w["level"], w["project"], w["text"]) for w in got] == [("error", "due", want)], got)
+    check("an account with no such post has no list and no line",
+          all("overdue" not in acc[k] for k in ("en.instagram", "en.youtube", "ar.tiktok", "ar.instagram"))
+          and len(got) == 1, [k for k in acc if "overdue" in acc[k]])
+
+    # what its poster has said about a post
+    overdue_fixture(root)
+    item("silent", ago(hours=5))
+    item("quiet", ago(hours=12))
+    item("at-buffer", ago(hours=3), {"en.tiktok": {"id": "b1", "status": "scheduled", "dueAt": ago(hours=3),
+                                                   "created": ago(hours=20)}})
+    item("out", ago(hours=4), {"en.tiktok": {"id": "b2", "status": "sent", "sentAt": ago(hours=4),
+                                             "dueAt": ago(hours=4), "link": "https://x/out"}})
+    item("refused", ago(hours=6), {"en.tiktok": {"id": "b3", "status": "error", "dueAt": ago(hours=6),
+                                                 "created": ago(hours=20), "error": REFUSED}})
+    item("container", ago(hours=7), {"en.tiktok": {"via": "meta-api", "container": "c1", "planned": ago(hours=7)}})
+    item("own-try-failed", ago(hours=8), {"en.tiktok": {"via": "meta-api", "lastError": "HTTP 400",
+                                                        "triedAt": ago(hours=8)}})
+    item("id-only", ago(hours=2, minutes=30), {"en.tiktok": {"id": "b9", "created": ago(hours=20)}})
+    was_due = (NOW - dt.timedelta(hours=9)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    again = {"previous_id": "b6", "reset": "a new time", "previous_error": f"refused (Buffer, due {was_due})"}
+    item("moved-and-left", ago(hours=1), {"en.tiktok": dict(again)})
+    item("moved-ahead", ahead(hours=3), {"en.tiktok": dict(again)})
+    item("moved-and-taken", ago(hours=2), {"en.tiktok": {**again, "id": "b7", "status": "scheduled",
+                                                         "dueAt": ago(hours=2), "created": ago(hours=5)}})
+    item("other-target", ago(hours=10), {"en.instagram": {"id": "b8", "status": "sent", "sentAt": ago(hours=10),
+                                                          "dueAt": ago(hours=10), "link": "https://x/8"}},
+         platforms=("tiktok", "instagram"))
+    p, acc = build("due")
+    check("a post with any word from its poster is left out: waiting at Buffer, sent, refused, a container made, a "
+          "failed try of its own, an id at Buffer with no status yet; a post with no word at all is named",
+          set(late(acc, "en.tiktok")) & {"silent", "quiet", "at-buffer", "out", "refused", "container",
+                                         "own-try-failed", "id-only"} == {"silent", "quiet"}, late(acc, "en.tiktok"))
+    check("a refused post that was given a new time counts once that time has passed without a new handover, and "
+          "not while the new time is ahead or after it was handed over again",
+          set(late(acc, "en.tiktok")) & {"moved-and-left", "moved-ahead", "moved-and-taken"} == {"moved-and-left"},
+          late(acc, "en.tiktok"))
+    check("each platform of a post is judged on its own: the state names Instagram only, so the TikTok post is "
+          "named and the Instagram post is not",
+          "other-target" in late(acc, "en.tiktok") and late(acc, "en.instagram") == [],
+          (late(acc, "en.tiktok"), late(acc, "en.instagram")))
+    check("the failures of the day are counted as before: the refused post, the failed try, and the first refusal "
+          "of each of the three that were given a new time", acc["en.tiktok"]["failed_24h"] == 5,
+          acc["en.tiktok"]["failed_24h"])
+    got = lines(p, "Due en tiktok")
+    check("more than three are named as the three oldest and more",
+          len(got) == 1 and got[0]["text"].startswith("Due en tiktok: 4 posts past their time that no poster has "
+                                                      "taken (quiet due ")
+          and ", other-target due " in got[0]["text"] and ", silent due " in got[0]["text"]
+          and "moved-and-left" not in got[0]["text"]
+          and got[0]["text"].endswith(" and more UTC); the oldest is 12 h 0 min late"), got)
+
+    # which posts are not this rule's
+    overdue_fixture(root)
+    item("held", ago(hours=3), platforms=("tiktok", "instagram"), hold=["tiktok"])
+    item("own-time", ago(hours=4), platforms=("tiktok", "instagram"), at_tiktok=ahead(hours=2))
+    item("reel", ago(hours=5), ig_direct=True)
+    item("short", ago(hours=6), platforms=("youtube", "tiktok"))
+    item("arabic", ago(hours=7), lang="ar", platforms=("instagram",))
+    item("off-list", ago(hours=9), platforms=())
+    item("third", ago(hours=11), platforms=("instagram",))
+    p, acc = build("due")
+    check("a held post is left out, and the other platform of the same post is named",
+          "held" not in late(acc, "en.tiktok") and "held" in late(acc, "en.instagram"),
+          (late(acc, "en.tiktok"), late(acc, "en.instagram")))
+    check("a platform's own time counts: ahead on TikTok, past on Instagram",
+          "own-time" not in late(acc, "en.tiktok") and "own-time" in late(acc, "en.instagram"),
+          (late(acc, "en.tiktok"), late(acc, "en.instagram")))
+    check("a reel that its project posts straight to Instagram is left to the account's own list; the TikTok post "
+          "of the same entry is named", "reel" not in late(acc, "en.instagram") and "reel" in late(acc, "en.tiktok"),
+          (late(acc, "en.tiktok"), late(acc, "en.instagram")))
+    check("YouTube is left out (a Short may go up in Studio), TikTok of the same post is named",
+          "overdue" not in acc["en.youtube"] and "short" in late(acc, "en.tiktok"), acc["en.youtube"].get("overdue"))
+    check("each account has its own list, and a platform that the post does not name has none",
+          late(acc, "ar.instagram") == ["arabic"] and "overdue" not in acc["ar.tiktok"]
+          and not any("off-list" in late(acc, k) for k in acc), late(acc, "ar.instagram"))
+    one = lines(p, "Due ar instagram")
+    check("one post reads as one post, with hours and minutes",
+          [w["text"] for w in one] == [f"Due ar instagram: 1 post past its time that no poster has taken (arabic "
+                                       f"due {NOW - dt.timedelta(hours=7):%b %-d %H:%M} UTC); the oldest is 7 h 0 "
+                                       f"min late"], one)
+    three = [w["text"] for w in lines(p, "Due en instagram")]
+    check("exactly three are all named, oldest first, with no more to come",
+          len(three) == 1 and three[0].startswith("Due en instagram: 3 posts past their time that no poster has taken "
+                                                  "(third due ")
+          and three[0].index(", own-time due ") < three[0].index(", held due ") and "and more" not in three[0]
+          and three[0].endswith(" UTC); the oldest is 11 h 0 min late"), three)
+    quiet = [w["text"] for w in bs.warnings([p], {}, {}) if "nothing queued" in w["text"]]
+    check("an account whose posts wait past their time is not said to have nothing queued; one with no post at "
+          "all still is", quiet == ["Due ar tiktok: nothing queued"], quiet)
+    off = dict(p, enabled=False)
+    check("a switched-off project raises no such line", lines(off) == [] and len(lines(p)) == 3, lines(off))
+
+    # a platform that is posted oldest first from a backlog keeps its own rules (Build-It's Instagram)
+    fixture(root)
+    post(root, "ep20-untaken", 20, date=day(0), en={"at": ago(hours=3)}, ar={"at": ago(hours=3)})
+    p, acc = build()
+    check("posted from a backlog (Instagram here): counted by the backlog's rules only, with no such list; TikTok "
+          "of the same post file is named, in both languages",
+          "overdue" not in acc["en.instagram"] and "overdue" not in acc["ar.instagram"]
+          and "ep20-untaken" in late(acc, "en.tiktok") and "ep20-untaken" in late(acc, "ar.tiktok"),
+          {k: late(acc, k) for k in acc})
+
+
 def build(name="demo"):
     p = bs.build_project({"name": name, "title": name.title(), "enabled": True}, online=False)
     return p, {f"{a['lang']}.{a['platform']}": a for a in p["accounts"]}
@@ -1335,6 +1502,7 @@ def main():
         subscriber_checks(os.path.join(tmp, "hub"))
         poster_checks(os.path.join(tmp, "turn"))
         odd_file_checks(os.path.join(tmp, "odd"))
+        overdue_checks(os.path.join(tmp, "due"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]
