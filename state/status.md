@@ -1,4 +1,4 @@
-# Post status 2026-12-17T21:26:08+00:00
+# Post status 2026-12-17T23:23:12+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -442,7 +442,7 @@
 | ep190-pivot | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-17T18:30:00.000Z |
 | ep190-pivot | en.tiktok | sent |  | 2026-12-14T20:04:16.067Z https://www.tiktok.com/@congratsengineer/video/7719252662633385230?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
-| ep191-mixertruck | ar.tiktok | scheduled |  | 2026-12-17T21:30:00.000Z |
+| ep191-mixertruck | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-17T21:30:00.000Z |
 | ep191-mixertruck | en.tiktok | sent |  | 2026-12-14T22:02:59.000Z https://www.tiktok.com/@congratsengineer/video/7719283348752878862?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep192-popbag | ar.tiktok | scheduled |  | 2026-12-18T00:30:00.000Z |
 | ep192-popbag | en.tiktok | sent |  | 2026-12-15T00:02:48.511Z https://www.tiktok.com/@congratsengineer/video/7719314269971434765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -452,6 +452,7 @@
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | ar.tiktok | scheduled |  | 2026-12-18T18:30:00.000Z |
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://www.tiktok.com/@congratsengineer/video/7719375809403751693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep195-mirage-q | ar.tiktok | scheduled |  | 2026-12-19T00:30:00.000Z |
 | ep195-mirage | ar.tiktok | scheduled |  | 2026-12-18T21:30:00.000Z |
 | ep195-mirage | en.tiktok | sent |  | 2026-12-15T06:02:29.903Z https://www.tiktok.com/@congratsengineer/video/7719406665438711053?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
