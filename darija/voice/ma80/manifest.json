@@ -1,0 +1,54 @@
+{
+ "episode": "ma80",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 90,
+ "recorded_this_run": [
+  "q1",
+  "q2",
+  "q3"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "q1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "ركبتي فالطاكسي، وبغيتي تمشي لمحطة التران",
+   "characters": 40,
+   "model": "eleven_v4",
+   "seconds": 3.36
+  },
+  {
+   "id": "q2",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "راسك كيضرك، وكتهضر مع الطبيب",
+   "characters": 28,
+   "model": "eleven_v4",
+   "seconds": 2.96
+  },
+  {
+   "id": "q3",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "بغيتي تحل حساب، فالبنك",
+   "characters": 22,
+   "model": "eleven_v4",
+   "seconds": 2.48
+  }
+ ]
+}
