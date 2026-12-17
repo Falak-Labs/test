@@ -197,9 +197,9 @@ picture was committed. The target:
 | A temporary public copy on GitHub | A finished video only until it is posted **and** saved on the computer |
 
 `hub/storage/pc_sync.py` does the computer side (`first-copy`, then `sync` every hour from cron, `verify`, `status`).
-It saves three kinds of things: every media file of every branch (from git), The Dark Told Me videos that live on the
-Higgsfield CDN (short ones named in `scary/queue/*.json`, long ones with their thumbnails in `scary/long/*.json`), and
-the files of GitHub releases (read from the public list, each checked against the size and sha256 GitHub gives):
+It saves three kinds of things: every media file of every branch (from git), the finished videos that are not in git
+and live on the Higgsfield CDN, and the files of GitHub releases (read from the public list, each checked against the
+size and sha256 GitHub gives):
 
 ```
 Videos/
@@ -209,13 +209,43 @@ Videos/
   islamic/        _project/
   _releases/<tag>/  files of GitHub releases that belong to no project (the release "ai-media" goes to
                     build-it/_project/ai-media/)
+  _unsorted/<branch>/  what a work branch changed or added (main's own files are not copied a second time)
   _code/test/     the repo as on GitHub      _backup/   full copy with all history, frozen
   _versions/      older versions of changed files     _conflicts/   _manifest/   _logs/
 ```
 
+A channel folder holds the short videos (`episodes/`, `show/` or `videos/`) and `long/`, the long videos with their
+thumbnails.
+
+**A video on the CDN reaches the computer only if a small JSON file on main names it.** One file a video, one part a
+language: `{"slug": "long-2026-12-18-1-machines", "en": {"video": LINK, "thumb": LINK}, "ar": {"video": LINK}}`. LINK
+is a full https link, or a bare file name under the CDN folder that `scary/config.json` names (`raw_base`). Other
+keys (`title`, `youtube`) are free. The file names the place: `<slug>.mp4` and `<slug>-thumb.jpg` in the channel's
+folder. Nothing posts from these files and no workflow starts on them (the queue aside, which is the posting queue).
+
+| Folder on main | Whose videos | Parts | Lands in |
+|---|---|---|---|
+| `scary/queue/*.json` | The Dark Told Me, short (the posting queue itself) | `en`, `ar` | `dark-told-me/<channel>/videos/` |
+| `scary/long/*.json` | The Dark Told Me, long | `en`, `ar` | `dark-told-me/<channel>/long/` |
+| `youtube/long/*.json` | Build-It, long | `en`, `ar` | `build-it/<channel>/long/` |
+| `yallah/long/*.json` | Yallah Say, long, once they leave git | `ma`, `pa` | `yallah-say/<channel>/long/` |
+
+A long video that no such file names exists only on the CDN. A remade video gets a new link in the same file: the
+computer saves the new one in the same place and moves the old one to `_versions/`. Build-It's long videos are made
+since Dec 17 2026 and were never in git. Yallah Say's are on branch `yallah-media` today and are copied from there;
+its list folder is ready for the day they move to the CDN.
+
 It never deletes or overwrites, checks every file against git's own id, needs no password or token and stores none.
 The cron job runs a pinned copy of the tool (`_code/pc_sync.py`), so a push to this public repo cannot change what
-runs on his computer.
+runs on his computer. `hub/storage/pc_sync_selftest.py` proves the tool with no network: a made-up repo with
+branches, a made-up video host, made-up releases and a made-up home folder, the real commands run on them, every
+file compared byte for byte in its place, and nothing that was once saved may ever be gone ("Media store test" runs
+it on two Python versions).
+
+| Version | Since | What changed |
+|---|---|---|
+| 3 | Dec 10 2026 | Files of GitHub releases and of the media store |
+| 4 | Dec 17 2026 | Long videos of Build-It and Yallah Say from their list folders. A work branch gives only what it changed or added (before, two of them were copied whole, 20,000 files each). A download that breaks off in the middle is a failed file, not the end of the run. Every run names the tool's version in its log, and so does `status` |
 
 ### The media store: the temporary public copy
 
@@ -321,7 +351,8 @@ python3 hub/storage/media_store.py cleanup --project build-it --receipts R.json 
 - "Media store test" (`media-store-test.yml`) proves all of this on GitHub with made-up files, cuts one upload off
   in the middle on purpose, and removes its own test release again. Before that it runs
   `store_links_selftest.py`: whole posting runs of the real `scripts/post.py` against a made-up GitHub and a
-  made-up Buffer on the runner (no rule, one rule, a star rule, a store that fails), with no network.
+  made-up Buffer on the runner (no rule, one rule, a star rule, a store that fails), with no network. A second job
+  of the same workflow, with no token at all, runs the computer tool's own test (`pc_sync_selftest.py`).
 
 Where each project builds its public link today, which is where a store link goes in:
 
@@ -343,9 +374,10 @@ read back, the count of every folder equal to GitHub's); 3. new flow per project
 4. ignore rules for big files, only once a project's builds no longer commit media; 5. shrinking the old history,
 only with Ahmad's yes (it rewrites every branch). Small assets that renders need (fonts, brand art) stay in git.
 
-The hourly job is in the crontab of user `alex` (minute 17, log in `_logs/cron.log`). The pinned tool was the
-`pc_sync.py` of commit `e964e097`; a newer one reaches the computer only when the hub sends it there on purpose
-(the hub names the commit and the file's sha256, and the computer checks both before it swaps the file).
+The hourly job is in the crontab of user `alex` (minute 17, log in `_logs/cron.log`). The pinned tool is swapped
+only with Ahmad's own yes: the hub then names the commit and the file's sha256, and the computer checks both before
+it swaps the file (the older tool moves to `_versions/_code/`). A newer version on main changes nothing on the
+computer by itself.
 `_manifest/saved-from-releases.json` lists what the computer holds of each release: it is the "saved" half of the
 receipt the new flow needs before a temporary GitHub copy may be deleted.
 

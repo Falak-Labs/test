@@ -14,12 +14,17 @@ Rules this tool keeps:
   * It needs no password, token or key (the repo, its releases and the video links are public) and it stores none.
   * It writes only inside FOLDER and never writes to GitHub.
 
+What it saves: every video, voice and picture of every branch (from git), the finished videos that are not in git
+and live on the Higgsfield CDN (small JSON files on main name them, see CDN_SOURCES), and the files of GitHub
+releases.
+
 Needs: Python 3.8 or newer and git. Nothing else.
 """
 import argparse
 import datetime as dt
 import fnmatch
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -31,7 +36,8 @@ import urllib.error
 import urllib.request
 
 REPO_URL = os.environ.get("VIDEOS_HUB_REPO") or "https://github.com/Falak-Labs/test.git"   # public: no sign-in
-AGENT = "videos-hub-sync/3"
+VERSION = 4                    # goes up when what the tool does changes; every run names it in the log
+AGENT = f"videos-hub-sync/{VERSION}"
 LINK_LIMIT = 20 << 30          # one downloaded file is never larger than this (a sign that a link is wrong)
 
 VIDEO = {".mp4", ".mov", ".webm", ".mkv", ".m4v", ".avi"}
@@ -71,15 +77,28 @@ RULES = [
     ("main", r"^(?P<p>(islamic|islamic-post)/.+)$", "islamic/_project/{p}"),
     # Anything else
     ("main", r"^(?P<p>.+)$", "_shared/{p}"),
+    # A branch that no rule above names is somebody's work branch: only what the branch itself changed or added is
+    # copied (git_plan). Before version 4 such a branch was copied whole, 20,000 files that main already had.
     ("*", r"^(?P<p>.+)$", "_unsorted/{branch}/{p}"),
 ]
 
-# The Dark Told Me: the queue files name each video on the Higgsfield CDN, per language.
-CDN_CHANNELS = {"en": "dark-told-me/the-dark-told-me-en", "ar": "dark-told-me/the-dark-told-me-ar"}
+# Finished videos that are not in git: they live on the Higgsfield CDN, and small JSON files on main name them. Such
+# a file holds one part per language, like {"slug": "...", "en": {"video": LINK, "thumb": LINK}, "ar": {...}}; LINK is
+# a full https link, or a bare file name that is looked up under the CDN folder named in CDN_CONFIG (raw_base).
+# (folder of JSON files on main, project folder, channel folder per language, folder inside the channel, keys that
+# name a file). A language without a channel goes to <project>/_project/lang-<language>/.
+#   The Dark Told Me: the short videos come from the posting queue, the long videos and their thumbnails from one
+#                     file per long video.
+#   Build-It: one file per long video (its daily long videos, made since Dec 17 2026, are not in git).
+#   Yallah Say: the same, for the day its long videos leave git (today they are on branch yallah-media).
 CDN_CONFIG = "scary/config.json"
-# (folder of JSON files on main, folder inside the channel, keys that name a file): the short videos come from the
-# posting queue, the long videos and their thumbnails from one file per story.
-CDN_SOURCES = [("scary/queue/", "videos", ("video",)), ("scary/long/", "long", ("video", "thumb"))]
+DARK_CHANNELS = {"en": "the-dark-told-me-en", "ar": "the-dark-told-me-ar"}
+CDN_SOURCES = [
+    ("scary/queue/", "dark-told-me", DARK_CHANNELS, "videos", ("video",)),
+    ("scary/long/", "dark-told-me", DARK_CHANNELS, "long", ("video", "thumb")),
+    ("youtube/long/", "build-it", {"en": "congrats-engineer-en", "ar": "kef-tenbeni-ar"}, "long", ("video", "thumb")),
+    ("yallah/long/", "yallah-say", {"ma": "yallah-say-ma", "pa": "yallah-say-pa"}, "long", ("video", "thumb")),
+]
 
 # GitHub releases hold files that are not in git: AI footage today, finished videos once the builds stop committing
 # them. (pattern of the release tag, pattern of the file name, place). First match wins.
@@ -99,9 +118,11 @@ README = """Videos Hub: the home copy of everything
 
 GitHub (Falak-Labs/test) is only where the work runs. This folder keeps everything.
 
-build-it/        congrats-engineer-en, kef-tenbeni-ar: finished videos. _project: voices, review pictures, AI footage.
-dark-told-me/    the-dark-told-me-en, the-dark-told-me-ar: videos/ (short) and long/ (full stories). _project: work files.
-yallah-say/      yallah-say-ma, yallah-say-pa: finished videos. _project: voices, art, tests.
+build-it/        congrats-engineer-en, kef-tenbeni-ar: finished videos, long/ (long videos). _project: voices, review
+                 pictures, AI footage.
+dark-told-me/    the-dark-told-me-en, the-dark-told-me-ar: videos/ (short), long/ (long videos). _project: work files.
+yallah-say/      yallah-say-ma, yallah-say-pa: finished videos, long/ (long videos). _project: voices, art, tests.
+_unsorted/       what a work branch changed or added (main's own files are not copied twice).
 islamic/         _project: takes, music, finished tests.
 _releases/       files from GitHub releases that have no project folder yet.
 _code/test/      the code, settings and state files, exactly as on GitHub (updated every hour).
@@ -286,19 +307,43 @@ def route(branch, path):
     return None
 
 
+def has_own_place(branch):
+    """True when a rule names this branch or its family, and not only the catch-all rule at the end."""
+    return any(pat != "*" and fnmatch.fnmatch(branch, pat) for pat, _rx, _place in RULES)
+
+
 def git_plan(repo):
     """What GitHub's branches hold and where each file goes: (wanted, per-branch numbers)."""
     wanted, numbers = {}, {}
-    for branch, commit in sorted(branches(repo).items()):
+    heads = branches(repo)
+    main, trees = heads.get("main"), {}
+
+    def tree_of(commit):
+        if commit not in trees:
+            trees[commit] = {path: sha for path, sha, _size, _mode in ls_tree(repo, commit)}
+        return trees[commit]
+
+    for branch, commit in sorted(heads.items()):
         if any(fnmatch.fnmatch(branch, pat) for pat in SKIP_BRANCHES):
             numbers[branch] = {"commit": commit, "skipped": True}
             continue
-        n = {"commit": commit, "files": 0, "bytes": 0, "copy_files": 0, "copy_bytes": 0, "links": 0}
+        n = {"commit": commit, "files": 0, "bytes": 0, "copy_files": 0, "copy_bytes": 0, "links": 0, "as_on_main": 0}
+        # A work branch (no rule names it) is mostly a copy of main. What main holds now, and what main held when the
+        # branch left it, is main's own and is not copied a second time. What the branch changed or added is copied.
+        mains = []
+        if main and not has_own_place(branch):
+            mains.append(tree_of(main))
+            rc, left_at, _err = git(repo, "merge-base", main, commit, check=False)
+            if rc == 0 and left_at.strip() not in ("", main):
+                mains.append(tree_of(left_at.strip()))
         for path, sha, size, mode in ls_tree(repo, commit):
             n["files"] += 1
             n["bytes"] += size
             if mode == "120000":
                 n["links"] += 1
+                continue
+            if any(tree.get(path) == sha for tree in mains):
+                n["as_on_main"] += 1
                 continue
             to = route(branch, path)
             if not to:
@@ -314,23 +359,24 @@ def git_plan(repo):
 
 
 def cdn_plan(repo, cat, log):
-    """The Dark Told Me files on the Higgsfield CDN, named by JSON files on main (CDN_SOURCES)."""
+    """The finished videos on the Higgsfield CDN, named by JSON files on main (CDN_SOURCES)."""
     heads = branches(repo)
     if "main" not in heads:
         return {}
     tree = {path: sha for path, sha, _size, _mode in ls_tree(repo, heads["main"])}
-    if CDN_CONFIG not in tree:
+    listed = [(path, sha, source) for path, sha in sorted(tree.items())
+              for source in [next((x for x in CDN_SOURCES if path.startswith(x[0]) and path.endswith(".json")), None)]
+              if source]
+    if not listed:
         return {}
-    try:
-        base = json.loads(cat.read(tree[CDN_CONFIG]))["raw_base"].rstrip("/")
-    except (ValueError, KeyError) as e:
-        log(f"WARNING: {CDN_CONFIG} could not be read ({e}); no CDN videos planned")
-        return {}
-    names = {}                                # (language, folder, key, link) -> every name that uses it
-    for path, sha in sorted(tree.items()):
-        source = next((x for x in CDN_SOURCES if path.startswith(x[0]) and path.endswith(".json")), None)
-        if not source:
-            continue
+    base = None                               # the CDN folder that a bare file name is looked up in
+    if CDN_CONFIG in tree:
+        try:
+            base = json.loads(cat.read(tree[CDN_CONFIG]))["raw_base"].rstrip("/")
+        except (ValueError, KeyError, TypeError, AttributeError) as e:
+            log(f"WARNING: {CDN_CONFIG} could not be read ({e!r}); only files named by a full link are planned")
+    names, bare = {}, 0                       # (channel folder, folder inside it, key, link) -> every name that uses it
+    for path, sha, (_from, project, channels, sub, keys) in listed:
         try:
             item = json.loads(cat.read(sha))
         except ValueError:
@@ -342,21 +388,26 @@ def cdn_plan(repo, cat, log):
         for lang, part in item.items():
             if not isinstance(part, dict):
                 continue
-            for key in source[2]:
+            for key in keys:
                 if not (part.get(key) and isinstance(part[key], str)):
                     continue
                 link = part[key]
+                if not link.startswith("http") and not base:
+                    bare += 1
+                    continue
                 url = link if link.startswith("http") else base + "/" + link.lstrip("/")
                 if not url.startswith("https://"):
                     log(f"WARNING: {path} names a link that is not https, skipped")
                     continue
-                names.setdefault((lang, source[1], key, url), []).append(slug)
+                folder = f"{project}/{channels[lang]}" if lang in channels else f"{project}/_project/lang-{lang}"
+                names.setdefault((folder, sub, key, url), []).append(slug)
+    if bare:
+        log(f"WARNING: {bare} files are named without a full link and {CDN_CONFIG} gives no CDN folder; not planned")
     wanted = {}
-    for (lang, sub, key, url), slugs in sorted(names.items()):
+    for (folder, sub, key, url), slugs in sorted(names.items()):
         # one video is often queued several times (ep01-ar, ep01-ar-yt, ep01-ar-tt): save it once, shortest name
         slugs = sorted(set(slugs), key=lambda x: (len(x), x))
         ext = os.path.splitext(url.split("?")[0])[1].lower() or ".mp4"
-        folder = CDN_CHANNELS.get(lang, f"dark-told-me/_project/lang-{lang}")
         stem = slugs[0] if key == "video" else f"{slugs[0]}-{key}"
         to = safe_place(f"{folder}/{sub}/{stem}{ext}")
         if not to:
@@ -398,7 +449,7 @@ def release_plan(log):
             # the list of files inside a release's own record may be cut short when it is long: read it in full
             if len(rel.get("assets") or []) >= 30 and rel.get("id"):
                 rel["assets"] = api_pages(f"{api}/releases/{rel['id']}/assets")
-    except (urllib.error.URLError, OSError, ValueError) as e:
+    except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError) as e:
         log(f"WARNING: the list of GitHub releases could not be read ({str(e)[:120]}); no release files planned this run")
         return None
     wanted = {}
@@ -595,8 +646,8 @@ def download(url, tmp, tries=4):
             last = f"HTTP {e.code}"
             if e.code in (401, 403, 404, 410):
                 break                                      # asking again will not help
-        except (urllib.error.URLError, OSError, ValueError) as e:
-            last = str(e)[:200]
+        except (urllib.error.URLError, http.client.HTTPException, OSError, ValueError) as e:
+            last = str(e)[:200] or type(e).__name__     # also a download that breaks off in the middle
     if os.path.exists(tmp):
         os.remove(tmp)                                     # our own unfinished temp file
     raise Fail(last or "could not be fetched")
@@ -851,8 +902,11 @@ def report(home, counts, man, log, checked=None):
             lines.append(f"  {branch:18} code or status only; it is in the backup and the code copy")
             continue
         rest = n["files"] - n["copy_files"]
+        same = n.get("as_on_main", 0)
         lines.append(f"  {branch:18} {n['files']:6} files {human(n['bytes']):>10}: {n['copy_files']} copied out "
-                     f"({human(n['copy_bytes'])})" + (f", {rest} code and text files stay in the code copy" if rest else ""))
+                     f"({human(n['copy_bytes'])})"
+                     + (f", {same} are main's own files and are not copied twice" if same else "")
+                     + (f", {rest - same} code and text files stay in the code copy" if rest - same else ""))
     got = sum(1 for r in man.files.values() if str(r.get("from", "")).startswith("http"))
     lines.append(f"From the Higgsfield CDN: {got} files saved, {counts['planned_cdn']} named in the repo now")
     got = sum(1 for r in man.files.values() if r.get("release"))
@@ -966,6 +1020,7 @@ def cmd_verify(home, log, args):
 def cmd_status(home, log, args):
     man = Manifest(home)
     print(f"Home folder: {home}")
+    print(f"Tool: pc_sync version {VERSION}")
     print(f"Saved here: {len(man.files)} files, {human(sum(r.get('bytes') or 0 for r in man.files.values()))}")
     for key, (n, size) in sorted(folder_totals(man).items()):
         print(f"  {key:44} {n:6} files {human(size):>10}")
@@ -994,7 +1049,7 @@ def main():
         if args.command == "status":
             return 0 if run(home, log, args) else 1
         with Lock(home):
-            log(f"{args.command} started", show=False)
+            log(f"{args.command} started (pc_sync version {VERSION})", show=False)
             ok = run(home, log, args)
             return 0 if ok else 1
     except Fail as e:

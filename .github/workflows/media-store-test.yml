@@ -5,6 +5,8 @@ name: Media store test
 # its tag are removed again at the end. Runs when the store tool changes on a hub/ branch, or by hand.
 # First it proves, with no network at all, which link a poster hands over (hub/storage/store_links.py and Build-It's
 # scripts/post.py, against a made-up GitHub and a made-up Buffer on the runner).
+# A second job, with no token and no network, proves the tool that runs on Ahmad's computer (hub/storage/pc_sync.py)
+# on a made-up repo, video host and home folder. It changes nothing on his computer: that runs a pinned copy.
 on:
   workflow_dispatch:
   push:
@@ -15,6 +17,8 @@ on:
       - "hub/storage/store_links.py"
       - "hub/storage/store_links_selftest.py"
       - "hub/storage/store-links.txt"
+      - "hub/storage/pc_sync.py"
+      - "hub/storage/pc_sync_selftest.py"
       - "scripts/post.py"
       - "scripts/buffer.py"
       - ".github/workflows/media-store-test.yml"
@@ -47,3 +51,23 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 hub/storage/media_store_selftest.py
+  pc-copy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.14"]         # the posters' version and a newer one
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            hub/storage
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: The computer's copy tool on a made-up repo, video host and home folder (no network, no token)
+        run: python3 hub/storage/pc_sync_selftest.py
