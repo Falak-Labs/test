@@ -1,1 +1,197 @@
-{"lang": "en", "name": "Front Desk", "hook": ["Text from the hotel front desk", "2:14 AM"], "cta": "Would you open the bathroom?", "end": ["Want part 2?", "Comment 1"], "follow": "Follow for Message #6", "msgs": [{"t": 1.2, "side": "them", "text": "Hello, guest in room 406. Is everything okay?", "typing": 1.4}, {"t": 3.6, "side": "me", "text": "yes? why"}, {"t": 6.0, "side": "them", "text": "Your room phone has called the front desk 9 times", "typing": 1.8}, {"t": 8.8, "side": "me", "text": "I haven't touched the phone"}, {"t": 12.0, "side": "them", "text": "Is anyone in the room with you?", "typing": 1.4}, {"t": 14.4, "side": "me", "text": "no, I'm alone. traveling for work"}, {"t": 17.8, "side": "them", "text": "The calls come from the bathroom extension", "typing": 1.8}, {"t": 20.4, "side": "me", "text": "the bathroom door is closed"}, {"t": 22.8, "side": "me", "text": "I didn't close it"}, {"t": 25.6, "side": "them", "text": "", "typing": 1.4, "vn": "v.mp3"}, {"t": 34.4, "side": "me", "text": "the shower just turned on"}, {"t": 37.4, "side": "them", "text": "Please leave the room. Take the stairs.", "typing": 1.6}, {"t": 40.2, "side": "me", "text": "I'm at the door. it won't open"}, {"t": 43.4, "side": "me", "text": "the chain is on. from the inside"}, {"t": 46.6, "side": "them", "text": "Sir, did you put the chain on?", "typing": 1.4}, {"t": 49.0, "side": "me", "text": "no"}, {"t": 51.6, "side": "them", "text": "Then who is in the bathroom?", "typing": 1.6}, {"t": 54.0, "side": "me", "text": "the shower stopped"}], "ev": [[0.6, "bell"], [7.0, "bell"], [10.0, "bell"], [21.0, "heart"], [21.8, "heart"], [23.0, "creak"], [34.6, "gust"], [40.6, "rattle"], [41.6, "rattle"], [44.0, "heart"], [44.8, "heart"], [50.6, "riser", 4.6], [52.0, "heart"], [52.7, "heart"], [53.4, "heart"], [54.6, "step"], [55.4, "creak"]], "voice": [], "quiet": [[25.8, 33.6]], "glitch": 56.8, "total": 62.0, "ticks_until": 0, "out": "chat-hotel-en.mp4"}
+{
+ "lang": "en",
+ "name": "Front Desk",
+ "hook": [
+  "Text from the hotel front desk",
+  "2:14 AM"
+ ],
+ "cta": "Would you open the bathroom?",
+ "end": [
+  "Want part 2?",
+  "Comment 1"
+ ],
+ "follow": "Follow for Message #6",
+ "msgs": [
+  {
+   "t": 1.2,
+   "side": "them",
+   "text": "Hello, guest in room 406. Is everything okay?",
+   "typing": 1.0
+  },
+  {
+   "t": 3.6,
+   "side": "me",
+   "text": "yes? why"
+  },
+  {
+   "t": 6.0,
+   "side": "them",
+   "text": "Your room phone has called the front desk 9 times",
+   "typing": 1.8
+  },
+  {
+   "t": 8.8,
+   "side": "me",
+   "text": "I haven't touched the phone"
+  },
+  {
+   "t": 12.0,
+   "side": "them",
+   "text": "Is anyone in the room with you?",
+   "typing": 1.4
+  },
+  {
+   "t": 14.4,
+   "side": "me",
+   "text": "no, I'm alone. traveling for work"
+  },
+  {
+   "t": 17.8,
+   "side": "them",
+   "text": "The calls come from the bathroom extension",
+   "typing": 1.8
+  },
+  {
+   "t": 20.4,
+   "side": "me",
+   "text": "the bathroom door is closed"
+  },
+  {
+   "t": 22.8,
+   "side": "me",
+   "text": "I didn't close it"
+  },
+  {
+   "t": 25.6,
+   "side": "them",
+   "text": "",
+   "typing": 1.4,
+   "vn": "v.mp3"
+  },
+  {
+   "t": 34.4,
+   "side": "me",
+   "text": "the shower just turned on"
+  },
+  {
+   "t": 37.4,
+   "side": "them",
+   "text": "Please leave the room. Take the stairs.",
+   "typing": 1.6
+  },
+  {
+   "t": 40.2,
+   "side": "me",
+   "text": "I'm at the door. it won't open"
+  },
+  {
+   "t": 43.4,
+   "side": "me",
+   "text": "the chain is on. from the inside"
+  },
+  {
+   "t": 46.6,
+   "side": "them",
+   "text": "Sir, did you put the chain on?",
+   "typing": 1.4
+  },
+  {
+   "t": 49.0,
+   "side": "me",
+   "text": "no"
+  },
+  {
+   "t": 51.6,
+   "side": "them",
+   "text": "Then who is in the bathroom?",
+   "typing": 1.6
+  },
+  {
+   "t": 54.0,
+   "side": "me",
+   "text": "the shower stopped"
+  }
+ ],
+ "ev": [
+  [
+   0.6,
+   "bell"
+  ],
+  [
+   7.0,
+   "bell"
+  ],
+  [
+   10.0,
+   "bell"
+  ],
+  [
+   21.0,
+   "heart"
+  ],
+  [
+   21.8,
+   "heart"
+  ],
+  [
+   23.0,
+   "creak"
+  ],
+  [
+   34.6,
+   "gust"
+  ],
+  [
+   40.6,
+   "rattle"
+  ],
+  [
+   41.6,
+   "rattle"
+  ],
+  [
+   44.0,
+   "heart"
+  ],
+  [
+   44.8,
+   "heart"
+  ],
+  [
+   50.6,
+   "riser",
+   4.6
+  ],
+  [
+   52.0,
+   "heart"
+  ],
+  [
+   52.7,
+   "heart"
+  ],
+  [
+   53.4,
+   "heart"
+  ],
+  [
+   54.6,
+   "step"
+  ],
+  [
+   55.4,
+   "creak"
+  ]
+ ],
+ "voice": [],
+ "quiet": [
+  [
+   25.8,
+   33.6
+  ]
+ ],
+ "glitch": 56.8,
+ "total": 62.0,
+ "ticks_until": 0,
+ "out": "chat-hotel-en.mp4"
+}
