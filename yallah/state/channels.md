@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-16T20:16:13+00:00
+# Yallah Say Buffer channels, checked 2026-12-17T01:26:57+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -163,11 +163,11 @@
 - ep75 ma.instagram: sent, sent 2026-12-15T18:35:37.394Z, https://www.instagram.com/reel/Dg-rzrCyrz2/
 - ep75 ma.tiktok: error, due 2026-12-15T23:00:40.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - ep76 ma.instagram: sent, sent 2026-12-16T13:11:06.800Z, https://www.instagram.com/reel/DhArXBMNjHp/
-- ep76 ma.tiktok: scheduled, due 2026-12-16T22:15:16.000Z
-- ep77 ma.instagram: scheduled, due 2026-12-16T21:31:13.000Z
-- ep77 ma.tiktok: scheduled, due 2026-12-16T21:31:40.000Z
+- ep76 ma.tiktok: error, due 2026-12-16T22:15:16.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep77 ma.instagram: sent, sent 2026-12-16T21:32:45.268Z, https://www.instagram.com/reel/DhBk18IJrkd/
+- ep77 ma.tiktok: error, due 2026-12-16T21:31:40.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - ep78 ma.instagram: sent, sent 2026-12-16T18:36:22.903Z, https://www.instagram.com/reel/DhBQpuog3hE/
-- ep78 ma.tiktok: scheduled, due 2026-12-16T23:01:02.000Z
+- ep78 ma.tiktok: error, due 2026-12-16T23:01:02.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - pilot1 ma.instagram: sent, sent 2026-12-15T20:09:20.414Z, https://www.instagram.com/reel/Dg-2cfch46T/
 - pilot1 ma.tiktok: error, due 2026-12-15T20:02:16.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - pilot1b ma.tiktok: error, due 2026-12-16T19:31:00.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
