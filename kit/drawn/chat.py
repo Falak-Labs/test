@@ -40,7 +40,7 @@ def render(out, title, status, msgs, theme, overlays, total, bed=None, voice=Non
     audio = np.zeros(int((total + 2) * SR))
     if bed is not None: audio[:] += bed(len(audio))
     def put(t, s):
-        a = int(t * SR); audio[a:a + len(s)] += s[:max(0, len(audio) - a)]
+        a = max(0, int(t * SR)); audio[a:a + len(s)] += s[:max(0, len(audio) - a)]
     for m in msgs:
         if m.get('typing') and m['side'] == 'them':
             tt = m['t'] - m['typing']
