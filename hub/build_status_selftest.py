@@ -74,6 +74,14 @@ by its poster's own rules, and the other platforms are counted as before.
     file: a day for all its accounts or one per platform), nor for a switched-off project, a platform that names no
     day, or a hub that asks no pace. Whole builds of the made-up hub read the lists of Shorts and long videos through
     the stand-in network; the working lists never reach the numbers file
+  - every warning line has a kind, an owner (the project whose poster or routine it is about: for a workflow's line
+    under the hub, the one switched-on project that names the workflow, else the hub) and a key made of its project,
+    what it is about and its kind. The key stays the same while the text's numbers change, and no two lines of a
+    build share one. An online build also says since when each line stands: the build that first raised it, kept
+    while builds go on raising it, also when it was away for up to 90 minutes (a page that gave no answer); after
+    that it is a new line. What is kept lives in one place in the saved history, moves into the newest day, and
+    leaves the day's other numbers alone; saved rows that cannot be read count as never seen; a build without the
+    network dates nothing and leaves the saved history as it is
 """
 import contextlib
 import datetime as dt
@@ -403,20 +411,23 @@ def hub_fixture(root, history=None, extra=None, hub=None):
     bs._REASONS.clear()
 
 
-def hub_build(pages, no_feed=(), show=False, runs=None, feeds=None):
+def hub_build(pages, no_feed=(), show=False, runs=None, feeds=None, offline=False):
     """One whole build of the made-up hub (bs.main, as the workflow "Hub status" runs it) with no key in its
     environment: (the numbers file, its accounts by language, the saved history, the stand-in network), and with
     `show` also what the build printed. `runs` is what GitHub lists for each workflow that it knows, `feeds` what
-    YouTube lists in the feeds named there."""
+    YouTube lists in the feeds named there. With `offline` the build is told not to use the network at all."""
     web, real, argv, said = Web(pages, no_feed, runs, feeds), bs.http_get, sys.argv, io.StringIO()
     env = {k: os.environ.pop(k, None) for k in ("HUB_OFFLINE", "HUB_TIKTOK", "IG_ACCOUNTS", "ELEVENLABS_API_KEY")}
     os.environ["HUB_TIKTOK"], bs.http_get, sys.argv = "0", web, argv[:1] + ["--print"]
+    if offline:
+        os.environ["HUB_OFFLINE"] = "1"
     try:
         with contextlib.redirect_stdout(said):
             bs.main()
     finally:
         bs.http_get, sys.argv = real, argv
         os.environ.pop("HUB_TIKTOK", None)
+        os.environ.pop("HUB_OFFLINE", None)
         os.environ.update({k: v for k, v in env.items() if v is not None})
     data = bs.load_json(bs.OUT)
     out = data, {a["lang"]: a for a in data["projects"][0]["accounts"]}, bs.load_history(), web
@@ -516,9 +527,9 @@ def subscriber_checks(root):
     lines = [w for w in data["warnings"] if "subscribers" in w["text"]]
     check("channels whose count was not read for days raise one line for the hub, with their names, the age of the "
           "oldest reading and its reason; a channel read yesterday is not in it",
-          lines == [{"level": "warn", "project": "hub",
-                     "text": f"YouTube subscribers of 2 channels (Yt en, Yt ma): the last saved reading is "
-                             f"{age.days} d {age.seconds // 3600} h old, so an old count is shown (HTTP 429)"}]
+          [(w["level"], w["project"], w["text"]) for w in lines] == [
+              ("warn", "hub", f"YouTube subscribers of 2 channels (Yt en, Yt ma): the last saved reading is "
+                              f"{age.days} d {age.seconds // 3600} h old, so an old count is shown (HTTP 429)")]
           and reading(acc["ar"]) == (40, hub_day(1), True, NO_COUNT_WORDS), lines)
     check("the build's own log names each channel's count, the reading it was kept from and the reason",
           f"subscribers 70 (kept from {hub_day(4)}): HTTP 429" in said and "subscribers 64\n" in said
@@ -1186,6 +1197,249 @@ def pace_checks(root):
           not any("pace" in a or "out_lists" in a for a in acc.values()), sorted(acc["en"]))
 
 
+def alert_checks(root):
+    """What each warning line is called (kind, key, owner), and since when it stands (keep_alerts)."""
+    gap = bs.ALERT_GAP_MIN
+
+    def acc(platform="tiktok", lang="en", **more):      # an account with nothing to say about it
+        return {"lang": lang, "platform": platform, "failed_24h": 0, "last_post": {"at": ago(hours=1)},
+                "next_post": {"at": ahead(hours=1)}, **more}
+
+    def project(*accounts, name="demo", **more):
+        return {"name": name, "title": name.title(), "enabled": True, "accounts": list(accounts), **more}
+
+    def named(projects, wf=None, budget=None):
+        return [(w["kind"], w["key"], w["owner"]) for w in bs.warnings(projects, wf or {}, budget or {})]
+
+    def one(**more):                                    # the lines of one TikTok account with this trouble
+        return named([project(acc(**more))])
+
+    def z(**kw):                                        # a time before now, as the builder writes times
+        return bs.iso(NOW - dt.timedelta(**kw))
+    under = {"under": True, "got": 1, "want": 6, "per_day": 3}
+    drop = {"kind": "shorts", "drop": {"views": [0, 2], "hours": [5, 20], "videos_before": 8, "before": 1200}}
+    refused = {"per_24h": 1, "refused": [{"slug": "ep2", "at": ahead(hours=3), "after": "ep1",
+                                          "after_at": ahead(hours=1)}]}
+    gone = {"seen_at": bs.iso(NOW), "due": 4, "missing": [{"slug": "ep1", "at": ago(hours=3)}]}
+    late = [{"slug": "ep1", "at": ago(hours=1)}]
+    check("a quiet account raises no line", one() == [], one())
+    got = [one(failed_24h=2, fail_reasons={"spam": 2}), one(buffer_limit=refused), one(on_tiktok=gone),
+           one(last_post=None), one(overdue=late), one(next_post=None), one(pace={"hours": 48, "short": under}),
+           one(reach=[drop]), one(backlog={"due_now": 2, "next": ago(hours=1), "gap_minutes": 480})]
+    kinds = ["failed", "buffer_full", "missing", "silent", "overdue", "empty_queue", "pace_short", "reach_shorts",
+             "backlog_late"]
+    check("each trouble of an account has its own kind, a key of project, account and kind, and the project as owner",
+          got == [[(k, f"demo/en.tiktok/{k}", "demo")] for k in kinds], got)
+    yt = named([project(acc("youtube", pace={"hours": 48, "short": under, "long": under},
+                            reach=[{**drop, "kind": "long"}]))])
+    check("a channel's Shorts and long videos are named apart, for the pace and for what a new video gets",
+          yt == [("pace_short", "demo/en.youtube/pace_short", "demo"),
+                 ("pace_long", "demo/en.youtube/pace_long", "demo"),
+                 ("reach_long", "demo/en.youtube/reach_long", "demo")], yt)
+    everything = acc(failed_24h=2, fail_reasons={"spam": 2}, buffer_limit=refused, on_tiktok=gone, last_post=None,
+                     overdue=late, pace={"hours": 48, "short": under}, reach=[drop],
+                     backlog={"due_now": 2, "next": ago(hours=1), "gap_minutes": 480})
+    lines = bs.warnings([project(everything, acc(lang="ar", next_post=None), acc("instagram", next_post=None)),
+                         project(acc(next_post=None), name="other")], {}, {})
+    keys = [w["key"] for w in lines]
+    check("no two lines of a build share a key: the account's language, its platform and its project are in it",
+          len(keys) == 11 and len(set(keys)) == 11 and {"demo/ar.tiktok/empty_queue", "demo/en.instagram/empty_queue",
+                                                         "other/en.tiktok/empty_queue"} <= set(keys), keys)
+    check("a line holds its level, project, kind, key, owner and text, a link where it has one, and nothing else",
+          all(set(w) == {"level", "project", "kind", "key", "owner", "text"} for w in lines),
+          [sorted(w) for w in lines])
+    a = bs.warnings([project(acc(failed_24h=2, fail_reasons={"spam": 2}, overdue=late))], {}, {})
+    b = bs.warnings([project(acc(failed_24h=5, fail_reasons={"no video": 5},
+                                 overdue=late + [{"slug": "ep2", "at": ago(minutes=50)}]))], {}, {})
+    check("the key stays the same while the numbers and names in the text change",
+          [w["key"] for w in a] == [w["key"] for w in b] and all(x["text"] != y["text"] for x, y in zip(a, b)),
+          [(w["key"], w["text"]) for w in a + b])
+    warn = bs.warnings([project(acc(backlog={"due_now": 2, "next": ago(hours=1), "gap_minutes": 480}))], {}, {})
+    err = bs.warnings([project(acc(backlog={"due_now": 2, "next": ago(hours=9), "gap_minutes": 480}))], {}, {})
+    check("a warning that grows into an error keeps its key",
+          [(w["level"], w["key"]) for w in warn + err] == [("warn", "demo/en.tiktok/backlog_late"),
+                                                           ("error", "demo/en.tiktok/backlog_late")], warn + err)
+    # the hub's own lines, and whose routine a workflow is
+    stale = acc("youtube", subscribers=5, subscribers_at=ago(hours=49), subscribers_stale=True,
+                subscribers_error="HTTP 429")
+    ended = {"last": ago(minutes=40), "conclusion": "success", "url": "https://x/last"}
+    failed = {**ended, "conclusion": "failure"}
+    going = {**ended, "running": {"since": ago(hours=8), "url": "https://x/now"}}
+    hub = [named([project(stale)]), named([project()], {bs.CLOCK_WORKFLOW: ended}),
+           named([project()], {}, {"left": 5, "warn_below_month": 100}),
+           named([project()], {}, {"live_error": "no key"}),
+           named([project()], {}, {"at_pace": {"runs_out": ahead(days=1), "per_day": 1000, "short": 500}}),
+           named([project()], {}, {"used_today": {"demo": 9}, "allowance_per_day": {"demo": 5}})]
+    check("the hub's own lines: old subscriber counts, the clock, and the four about ElevenLabs credits (the one about "
+          "a project's daily line is that project's)",
+          hub == [[("subscribers_old", "hub/youtube/subscribers_old", "hub")],
+                  [("clock_stopped", f"hub/{bs.CLOCK_WORKFLOW}/clock_stopped", "hub")],
+                  [("credits_low", "hub/elevenlabs/credits_low", "hub")],
+                  [("credits_unread", "hub/elevenlabs/credits_unread", "hub")],
+                  [("credits_end", "hub/elevenlabs/credits_end", "hub")],
+                  [("credits_over", "demo/elevenlabs/credits_over", "demo")]], hub)
+    chain = named([project(restarts_itself={"ig.yml": "the reels"})], {"ig.yml": {**ended, "active": 0}})
+    check("a workflow that only its own run starts and that stopped: its project's line, named by the workflow",
+          chain == [("chain_stopped", "demo/ig.yml/chain_stopped", "demo")], chain)
+    mine, also, off = project(workflows=["post.yml"]), project(name="other", workflows=["post.yml"]), \
+        {**project(workflows=["post.yml"]), "enabled": False}
+    owners = [named(ps, {"post.yml": row}) for row in (failed, going)
+              for ps in ([mine], [mine, also], [project()], [off])]
+    check("a failed or endless run is filed under the hub; its owner is the one switched-on project that names the "
+          "workflow, and the hub when two name it, none does, or only a switched-off one",
+          owners == [[(k, f"hub/post.yml/{k}", who)] for k in ("workflow_failed", "workflow_long")
+                     for who in ("demo", "hub", "hub", "hub")], owners)
+    own = named([project(restarts_itself={"ig.yml": "the reels"})], {"ig.yml": {**failed, "active": 1}})
+    check("a workflow that a project names only as one that starts itself again is that project's too",
+          own == [("workflow_failed", "hub/ig.yml/workflow_failed", "demo")], own)
+    linked = bs.warnings([mine], {"post.yml": failed, bs.CLOCK_WORKFLOW: ended}, {})
+    check("the hub's lines about a workflow keep their link",
+          [(w["kind"], w["link"]) for w in linked] == [("workflow_failed", "https://x/last"),
+                                                        ("clock_stopped", "https://x/last")]
+          and all(set(w) == {"level", "project", "kind", "key", "owner", "text", "link"} for w in linked), linked)
+
+    # since when a line stands: keep_alerts on the saved history
+    def kept():                                         # what the saved history keeps, wherever it keeps it
+        found = [v["_alerts"] for v in bs.load_history().values() if isinstance(v, dict) and "_alerts" in v]
+        return found[0] if len(found) == 1 else found
+
+    def raised(*keys, minutes=0):                       # a build that many minutes from now raises these lines
+        bs.NOW = NOW + dt.timedelta(minutes=minutes)
+        rows = [{"key": k} for k in keys]
+        bs.keep_alerts(rows)
+        return [r["since"] for r in rows]
+
+    def t(minutes):
+        return bs.iso(NOW + dt.timedelta(minutes=minutes))
+    path = os.path.join(root, "status", "history.json")
+    try:
+        hub_fixture(root)
+        first = raised("a", "b")
+        check("a line that is raised for the first time stands since this build, and the history keeps it so",
+              first == [t(0), t(0)] and kept() == {k: {"since": t(0), "seen": t(0)} for k in "ab"}, (first, kept()))
+        again = raised("a", "b", minutes=30)
+        check("the next build raises it again: it stands since the first build, and was last seen now",
+              again == [t(0), t(0)] and kept() == {k: {"since": t(0), "seen": t(30)} for k in "ab"}, (again, kept()))
+        without = raised("b", minutes=60)
+        mid = kept()
+        back = raised("a", "b", minutes=90)
+        check("a line that was away for one build is the same trouble when it comes back, and the history kept it "
+              "meanwhile", without == [t(0)] and mid == {"a": {"since": t(0), "seen": t(30)},
+                                                         "b": {"since": t(0), "seen": t(60)}}
+              and back == [t(0), t(0)] and kept()["a"] == {"since": t(0), "seen": t(90)}, (without, mid, back))
+        hub_fixture(root, {hub_day(0): {"_alerts": {"a": {"since": z(hours=5), "seen": z(minutes=gap - 1)},
+                                                    "b": {"since": z(hours=5), "seen": z(minutes=gap + 1)}}}})
+        edge = raised("a", "b")
+        check(f"away for {gap - 1} minutes: still the same line; away for {gap + 1}: a new one",
+              gap == 90 and edge == [z(hours=5), t(0)], edge)
+        hub_fixture(root, {hub_day(0): {"_alerts": {"old": {"since": z(hours=9), "seen": z(minutes=gap + 1)},
+                                                    "near": {"since": z(hours=9), "seen": z(minutes=gap - 1)}}}})
+        raised("x")
+        check("a line that no build has raised for longer than that is dropped from the history, a nearer one stays",
+              kept() == {"near": {"since": z(hours=9), "seen": z(minutes=gap - 1)},
+                         "x": {"since": t(0), "seen": t(0)}}, kept())
+        bad = {"text": "since yesterday", "half": {"since": z(hours=1)}, "other": {"seen": z(minutes=5)},
+               "words": {"since": "soon", "seen": z(minutes=5)}, "seen-words": {"since": z(hours=1), "seen": "now"},
+               "backwards": {"since": z(minutes=10), "seen": z(minutes=20)},
+               "ahead": {"since": z(hours=1), "seen": t(5)}, "list": [z(hours=1), z(minutes=5)]}
+        hub_fixture(root, {hub_day(0): {"_alerts": bad}})
+        fresh = raised(*bad)
+        check("a saved row that cannot be read (no time, half a row, words, a row that ends before it starts or was "
+              "seen in the future) counts as never seen: the line is new and its row is written again",
+              fresh == [t(0)] * len(bad) and kept() == {k: {"since": t(0), "seen": t(0)} for k in bad}, (fresh, kept()))
+        hub_fixture(root, {hub_day(0): {"_alerts": bad}})
+        raised("x")
+        check("and such a row is not kept for a line that is not raised",
+              kept() == {"x": {"since": t(0), "seen": t(0)}}, kept())
+        hub_fixture(root, {hub_day(0): {"_alerts": ["a"], "yt.en.youtube": {"subscribers": 7}}})
+        listed = raised("a")
+        check("saved alerts that are no table at all are replaced, beside the day's other numbers",
+              listed == [t(0)] and bs.load_history()[hub_day(0)] == {
+                  "_alerts": {"a": {"since": t(0), "seen": t(0)}}, "yt.en.youtube": {"subscribers": 7}},
+              bs.load_history())
+        row = {"since": z(hours=20), "seen": z(minutes=30)}
+        hub_fixture(root, {hub_day(5): ["_alerts"], hub_day(3): {"yt.en.youtube": {"subscribers": 5}},
+                           hub_day(1): {"_alerts": {"a": row}, "yt.en.youtube": {"subscribers": 7},
+                                        "_tiktok": {"x": 1}}})
+        moved, hist = raised("a"), bs.load_history()
+        check("the first build of a day: the line still stands since yesterday, and what is kept moves into today's "
+              "snapshot; the older days keep their other numbers, also a day that is no table",
+              moved == [z(hours=20)] and hist == {
+                  hub_day(5): ["_alerts"], hub_day(3): {"yt.en.youtube": {"subscribers": 5}},
+                  hub_day(1): {"yt.en.youtube": {"subscribers": 7}, "_tiktok": {"x": 1}},
+                  hub_day(0): {"_alerts": {"a": {"since": z(hours=20), "seen": t(0)}}}}, (moved, hist))
+        hub_fixture(root, {hub_day(0): "none"})
+        raised("a")
+        check("today's snapshot is no table: it is made anew with what is kept",
+              bs.load_history() == {hub_day(0): {"_alerts": {"a": {"since": t(0), "seen": t(0)}}}}, bs.load_history())
+        other = {"since": ago(hours=3), "seen": ago(minutes=30), "note": "x"}      # another way to write a time
+        hub_fixture(root, {hub_day(0): {"_alerts": {"a": other, "near": other}}})
+        plain = raised("a")
+        check("a kept row is read whatever way its times are written, and written back plain",
+              plain == [z(hours=3)] and kept() == {"a": {"since": z(hours=3), "seen": t(0)},
+                                                   "near": {"since": z(hours=3), "seen": z(minutes=30)}},
+              (plain, kept()))
+        hub_fixture(root, {hub_day(1): {"_alerts": {"a": row}},
+                           hub_day(0): {"_alerts": {"a": {**row, "since": z(hours=2)}},
+                                        "yt.en.youtube": {"subscribers": 7}}})
+        newest, hist = raised("a"), bs.load_history()
+        check("kept in two days by mistake: the newest day's counts, one copy is left, and today's numbers stay",
+              newest == [z(hours=2)] and hist == {hub_day(1): {}, hub_day(0): {
+                  "_alerts": {"a": {"since": z(hours=2), "seen": t(0)}}, "yt.en.youtube": {"subscribers": 7}}},
+              (newest, hist))
+        hub_fixture(root, {hub_day(0): {"yt.en.youtube": {"subscribers": 7}}})
+        saved = open(path, "rb").read()
+        nothing = raised()
+        check("no line and nothing kept: the saved history is not written again",
+              nothing == [] and open(path, "rb").read() == saved, bs.load_history())
+        hub_fixture(root)
+        raised()
+        check("and none is made where there was none", not os.path.exists(path), os.path.exists(path))
+        hub_fixture(root, {hub_day(0): {"_alerts": {"old": {"since": z(hours=9), "seen": z(minutes=gap + 1)}},
+                                        "yt.en.youtube": {"subscribers": 7}}})
+        raised()
+        check("no line now and the kept one too old: the history lets go of it and keeps the day's numbers",
+              bs.load_history() == {hub_day(0): {"yt.en.youtube": {"subscribers": 7}}}, bs.load_history())
+        hub_fixture(root)
+        twice = raised("a", "a")
+        check("two lines of one key stand since the same build", twice == [t(0), t(0)] and list(kept()) == ["a"], twice)
+
+        # whole builds of the made-up hub: every channel's newest video is two days old, so each has a line
+        bs.NOW = NOW
+        hub_fixture(root)
+        pages = {lang: (200, YT_NEW_PAGE % "64") for lang in CHANNELS}
+        data, _, hist, _ = hub_build(pages)
+        w = data["warnings"]
+        check("a whole build dates every line by its own time and keeps as many rows as it raised lines",
+              len(w) == 5 and all(x["since"] == t(0) and x["kind"] and x["owner"] for x in w)
+              and sorted(hist[hub_day(0)]["_alerts"]) == sorted(x["key"] for x in w), w)
+        bs.NOW = NOW + dt.timedelta(minutes=30)
+        data, _, _, _, said = hub_build(pages, show=True)
+        check("the next build, half an hour later: every line still stands since the first one, and the build's own "
+              "log says so",
+              [x["since"] for x in data["warnings"]] == [t(0)] * 5
+              and said.count(f"(since {t(0)})") == 5 and f"nothing posted for 2 d 0 h (since {t(0)})" in said,
+              [x for x in said.splitlines() if "since" in x])
+        bs.NOW = NOW + dt.timedelta(minutes=60)
+        data, _, _, _ = hub_build(pages, feeds={CHANNELS["en"]: [t(50)]})
+        keys = [x["key"] for x in data["warnings"]]
+        bs.NOW = NOW + dt.timedelta(minutes=90)
+        data, _, _, _ = hub_build(pages)
+        en = [x["since"] for x in data["warnings"] if x["key"] == "yt/en.youtube/silent"]
+        check("a channel that posted has no line in that build, and its line is the old one when it is back",
+              "yt/en.youtube/silent" not in keys and len(keys) == 4 and en == [t(0)], (keys, en))
+        saved = open(path, "rb").read()
+        bs.NOW = NOW + dt.timedelta(minutes=120)
+        data, _, _, web = hub_build(pages, offline=True)
+        w = data["warnings"]
+        check("a build without the network names its lines and dates none, asks nothing, and leaves the saved "
+              "history as it is",
+              w and all("since" not in x and x["key"] and x["kind"] and x["owner"] for x in w)
+              and web.asked == [] and open(path, "rb").read() == saved, w)
+    finally:
+        bs.NOW = NOW
+
+
 def build(name="demo"):
     p = bs.build_project({"name": name, "title": name.title(), "enabled": True}, online=False)
     return p, {f"{a['lang']}.{a['platform']}": a for a in p["accounts"]}
@@ -1758,6 +2012,7 @@ def main():
         odd_file_checks(os.path.join(tmp, "odd"))
         overdue_checks(os.path.join(tmp, "due"))
         pace_checks(os.path.join(tmp, "pace"))
+        alert_checks(os.path.join(tmp, "alerts"))
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     bad = [n for n, ok in checks if not ok]
