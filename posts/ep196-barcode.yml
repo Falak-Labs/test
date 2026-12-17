@@ -8,6 +8,8 @@ video:
 # YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
 hold: [en.youtube, ar.youtube, ar.instagram]   # en.youtube: Buffer refused it Dec 15 (free plan now 1 YouTube Short / 24 h); Studio instead
 studio: 1
+# Dec 16 desk: English YouTube dropped (old style; 3 Shorts/day per channel). Not on YouTube in English at all.
+studio_skip: [en]
 en:
   at:
     default: "2026-12-15T14:00:00Z"    # 06:00 PT Tue Dec 15

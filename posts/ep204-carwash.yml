@@ -6,6 +6,8 @@ video:
 # POV style (kit/pov/README.md). Hub midday run of Dec 15, second build of Thu Dec 17's midday slots.
 hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
+# Dec 16 desk: English YouTube dropped (Ahmad's pace, 3 Shorts/day per channel; Dec 17 keeps ep203, ep205, ep202-race; Dec 18+ are race days).
+studio_skip: [en]
 en:
   at:
     default: "2026-12-17T16:30:00Z"    # 08:30 PT Thu Dec 17

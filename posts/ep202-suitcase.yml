@@ -8,6 +8,8 @@ video:
 # Thu Dec 17 (no English Studio Short during the two-a-day Buffer test, Dec 13-16); the desk uploads both languages.
 hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
+# Dec 16 desk: English YouTube dropped (3 Shorts/day per channel; POV style replaced by the drawn races).
+studio_skip: [en]
 en:
   at:
     default: "2026-12-17T02:30:00Z"    # 18:30 PT Wed Dec 16 (a free English evening slot)
