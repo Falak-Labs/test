@@ -1,4 +1,4 @@
-# Last posting run 2026-12-16T21:34:16+00:00
+# Last posting run 2026-12-17T01:24:35+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -359,9 +359,8 @@
 - ep188-smartcruise ar.youtube: on hold in posts/ep188-smartcruise.yml
 - ep189-dollyzoom en.youtube: on hold in posts/ep189-dollyzoom.yml
 - ep189-dollyzoom ar.youtube: on hold in posts/ep189-dollyzoom.yml
-- ep189-dollyzoom ar.tiktok: scheduled (Thu 17 Dec 15:30 UTC) id 6b2303dc6a2b041304ee1a78
 - ep190-pivot ar.youtube: on hold in posts/ep190-pivot.yml
-- ep190-pivot ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep190-pivot ar.tiktok: scheduled (Thu 17 Dec 18:30 UTC) id 6b2339d69cdc00899a6af86d
 - ep191-mixertruck en.youtube: on hold in posts/ep191-mixertruck.yml
 - ep191-mixertruck ar.youtube: on hold in posts/ep191-mixertruck.yml
 - ep191-mixertruck ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
