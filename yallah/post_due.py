@@ -24,7 +24,7 @@ HERE = os.environ.get("YALLAH_DIR") or os.path.dirname(os.path.abspath(__file__)
 ROOT = os.path.dirname(HERE)
 CFG = json.load(open(os.path.join(HERE, "config.json"), encoding="utf-8"))
 PLATFORMS = ("youtube", "instagram", "tiktok")
-HASHTAG = re.compile(r"#[^\s#]+")
+HASHTAG = re.compile(r"#(?!\d)[^\s#]+")   # "#1:" in a numbered title (الروضة #1) is no hashtag (fixed Dec 17)
 TAG_LIMIT = {"instagram": 5, "tiktok": 5, "youtube": 15}
 TEXT_LIMIT = {"instagram": 2200, "tiktok": 2200, "youtube": 5000}
 NOW = dt.datetime.now(dt.timezone.utc)
