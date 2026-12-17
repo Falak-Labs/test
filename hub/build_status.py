@@ -761,7 +761,8 @@ def update_history(projects, credits=None, tiktok=None):
     A day keeps the newest reading of each number that a build of that day made: a build that could not read one
     leaves the earlier reading in place, and a reading kept from before (keep_subscribers) is never saved as today's.
     The key "_elevenlabs" keeps the day's first reading of the month's used credits with its time, and the latest.
-    The key "_tiktok" keeps the latest good reading of each TikTok account (TikTok does not always answer)."""
+    The key "_tiktok" keeps the latest good reading of each TikTok account (TikTok does not always answer).
+    The key "_alerts" is keep_alerts' own: since when each warning line stands."""
     path = os.path.join(ROOT, "status", "history.json")
     hist = load_history()
     today = hub_today()
@@ -870,6 +871,9 @@ OVERDUE_MIN = 30                                   # a queued post this long pas
 OVERDUE_HOURS = 72                                 # no poster has taken it (looked for this far back)
 CHAIN_GRACE_MIN = 10                               # a workflow that starts itself again shows its next run within
                                                    # seconds; with none this long after the last one ended, none comes
+ALERT_GAP_MIN = 90                                 # a warning line that was away no longer than this is the same
+                                                   # trouble when it comes back (a platform's page that gave no answer
+                                                   # for a build or two takes its lines away with it); see keep_alerts
 RUNS_LISTED, RUNS_DEEP = 5, 20                     # how many of a workflow's newest runs are read; the larger number
                                                    # is for a workflow that starts itself again (workflow_runs)
 
@@ -1346,6 +1350,10 @@ def add_pace(projects, pace):
 # ---------------------------------------------------------------- warnings
 
 def warnings(projects, wf, budget):
+    """Everything that needs a look, one line each: level, project, text, and for some a link. Each line also has a
+    kind and a key (project/what it is about/kind) that stays the same from build to build while the trouble lasts,
+    whatever numbers its text holds, and an owner: the project whose poster or routine the line is about (for a
+    line that is filed under the hub, the one project that names the workflow; else the hub)."""
     out = []
     unread = []                                    # channels whose subscribers YouTube has not given for a long time
     for p in projects:
@@ -1353,6 +1361,7 @@ def warnings(projects, wf, budget):
             continue
         for a in p["accounts"]:
             label = f"{p['title']} {a['lang']} {a['platform']}"
+            about = f"{a['lang']}.{a['platform']}"
             read_at = reading_time(a.get("subscribers_at")) if a.get("subscribers_stale") else None
             if read_at and NOW - read_at > dt.timedelta(hours=SUBSCRIBERS_LATE_HOURS):
                 unread.append((read_at, f"{p['title']} {a['lang']}", a.get("subscribers_error") or "no reason kept"))
@@ -1360,13 +1369,13 @@ def warnings(projects, wf, budget):
                 reasons = sorted((a.get("fail_reasons") or {}).items(), key=lambda kv: -kv[1])
                 why = "; ".join(f"{n} x {r}" for r, n in reasons[:3]) or "no reason recorded"
                 again = f" ({a['requeued_24h']} already moved to a new time)" if a.get("requeued_24h") else ""
-                out.append({"level": "error", "project": p["name"],
+                out.append({"level": "error", "project": p["name"], "kind": "failed", "about": about,
                             "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300] + again})
             cap = a.get("buffer_limit") or {}
             ahead = [r for r in cap.get("refused") or [] if parse_time(r["at"]) > NOW]
             if ahead:                              # still time to move it: Buffer refuses it only at its time
                 n = cap["per_24h"]
-                out.append({"level": "error", "project": p["name"],
+                out.append({"level": "error", "project": p["name"], "kind": "buffer_full", "about": about,
                             "text": f"{label}: Buffer sends {n} post{'s' if n != 1 else ''} on this channel in 24 "
                                     f"hours and will refuse {len(ahead)} that wait{'s' if len(ahead) == 1 else ''}: "
                                     f"{', '.join(refusal_words(r) for r in ahead[:3])}"
@@ -1383,33 +1392,34 @@ def warnings(projects, wf, budget):
                 gone = seen.get("missing") or []
                 if gone:
                     when = ", ".join(f"{parse_time(g['at']):%b %-d %H:%M}" for g in gone[:4])
-                    out.append({"level": "error", "project": p["name"],
+                    out.append({"level": "error", "project": p["name"], "kind": "missing", "about": about,
                                 "text": f"{label}: {len(gone)} of the {seen.get('due')} posts due lately did not "
                                         f"appear on {site} within 2 hours of their time (due {when}"
                                         f"{' and more' if len(gone) > 4 else ''} UTC)"})
             if not live and lu and (not last or lu > last):
                 last = lu
             if not last or NOW - last > dt.timedelta(hours=36):
-                out.append({"level": "warn", "project": p["name"],
+                out.append({"level": "warn", "project": p["name"], "kind": "silent", "about": about,
                             "text": f"{label}: nothing posted for {'ever' if not last else str((NOW - last).days) + ' d ' + str((NOW - last).seconds // 3600) + ' h'}"})
             late = a.get("overdue") or []
             if late:                               # due, and no state file says that any poster took it
                 n, mins = len(late), int((NOW - parse_time(late[0]["at"])).total_seconds() // 60)
                 by = f"{mins // 60} h {mins % 60} min" if mins >= 60 else f"{mins} min"
                 names = ", ".join(f"{o['slug']} due {parse_time(o['at']):%b %-d %H:%M}" for o in late[:3])
-                out.append({"level": "error", "project": p["name"],
+                out.append({"level": "error", "project": p["name"], "kind": "overdue", "about": about,
                             "text": f"{label}: {n} post{'s' if n != 1 else ''} past {'their' if n != 1 else 'its'} "
                                     f"time that no poster has taken ({names}{' and more' if n > 3 else ''} UTC); "
                                     f"the oldest is {by} late"})
             if a["platform"] != "youtube" and not a["next_post"] and not late:
-                out.append({"level": "warn", "project": p["name"], "text": f"{label}: nothing queued"})
+                out.append({"level": "warn", "project": p["name"], "kind": "empty_queue", "about": about,
+                            "text": f"{label}: nothing queued"})
             pace = a.get("pace") or {}
             for kind in ("short", "long"):
                 r = pace.get(kind) or {}
                 if r.get("under"):                 # the platform's own list, complete for those hours, holds fewer
                     one = "long video" if kind == "long" else \
                         {"youtube": "Short", "instagram": "reel"}.get(a["platform"], "video")
-                    out.append({"level": "warn", "project": p["name"],
+                    out.append({"level": "warn", "project": p["name"], "kind": "pace_" + kind, "about": about,
                                 "text": f"{label}: {r['got'] or 'no'} {one}{'' if r['got'] == 1 else 's'} in the last "
                                         f"{pace['hours']} hours; the pace is {r['want']} ({r['per_day']} a day)"})
             for r in a.get("reach") or []:
@@ -1418,7 +1428,7 @@ def warnings(projects, wf, budget):
                     noun = {"shorts": "Shorts", "long": "long videos", "reels": "reels"}.get(r["kind"], "videos")
                     lo, hi = d["views"]
                     got = "no views" if hi == 0 else f"{lo} to {hi} views" if lo != hi else f"{hi} view{'s' if hi != 1 else ''}"
-                    out.append({"level": "warn", "project": p["name"],
+                    out.append({"level": "warn", "project": p["name"], "kind": "reach_" + r["kind"], "about": about,
                                 "text": f"{label}: the last 3 {noun} got {got} in their first {d['hours'][0]} to "
                                         f"{d['hours'][1]} hours; the {d['videos_before']} before them got about "
                                         f"{d['before']:,}"})
@@ -1433,13 +1443,14 @@ def warnings(projects, wf, budget):
                 why = (f"its poster takes a turn about every {turn} min): no turn has posted it" if turn
                        else f"one is due every {bl['gap_minutes']} min): its poster has not run")
                 n = bl["due_now"]
-                out.append({"level": "error" if missed else "warn", "project": p["name"],
+                out.append({"level": "error" if missed else "warn", "project": p["name"], "kind": "backlog_late",
+                            "about": about,
                             "text": f"{label}: {n} post{' waits' if n == 1 else 's wait'} in the backlog and the next "
                                     f"one is {by} late ({why}"})
     if unread:                                     # one line for the hub: the cause is YouTube's page, not a project
         unread.sort()
         age = NOW - unread[0][0]
-        out.append({"level": "warn", "project": "hub",
+        out.append({"level": "warn", "project": "hub", "kind": "subscribers_old", "about": "youtube",
                     "text": f"YouTube subscribers of {len(unread)} channel{'s' if len(unread) != 1 else ''} "
                             f"({', '.join(name for _, name, _ in unread[:6])}): the last saved reading is "
                             f"{age.days} d {age.seconds // 3600} h old, so an old count is shown "
@@ -1448,12 +1459,19 @@ def warnings(projects, wf, budget):
     # starts it any more, and what it posts stops without a failed run to show for it.
     chained = {name: (p["name"], str(what or "its posts")) for p in projects if p["enabled"]
                for name, what in (p.get("restarts_itself") or {}).items()}
+    users = {}                                     # whose routine a workflow is: the one project that names it
+    for p in projects:
+        if p["enabled"]:
+            for name in {*(p.get("workflows") or []), *(p.get("restarts_itself") or {})}:
+                users.setdefault(name, set()).add(p["name"])
+    used_by = {name: min(who) for name, who in users.items() if len(who) == 1}
     for name, r in wf.items():
         going = parse_time((r.get("running") or {}).get("since"))
         ended = parse_time(r.get("last"))
         if name == CLOCK_WORKFLOW:
             if not r.get("error") and not r.get("running"):
-                out.append({"level": "error", "project": "hub", "link": r.get("url"),
+                out.append({"level": "error", "project": "hub", "kind": "clock_stopped", "about": name,
+                            "link": r.get("url"),
                             "text": "the hub clock is not running: timed jobs start only when GitHub's own timer fires "
                                     f"(last clock run ended {r.get('last') or 'never'})"})
         elif name in chained and not r.get("error") and not r.get("active") \
@@ -1461,34 +1479,73 @@ def warnings(projects, wf, budget):
             proj, what = chained[name]
             how = "failed" if r.get("conclusion") == "failure" else "ended"
             last = f"its last run {how} {r['last']}" if r.get("last") else "it has never run"
-            out.append({"level": "error", "project": proj, "link": r.get("url"),
+            out.append({"level": "error", "project": proj, "kind": "chain_stopped", "about": name,
+                        "link": r.get("url"),
                         "text": f"workflow {name} is not running, and only its own run starts the next one. Stopped "
                                 f"with it: {what} ({last})"})
         elif r.get("conclusion") == "failure" and not r.get("running"):
-            out.append({"level": "error", "project": "hub", "text": f"workflow {name}: last run failed ({r.get('last')})",
-                        "link": r.get("url")})
+            out.append({"level": "error", "project": "hub", "kind": "workflow_failed", "about": name,
+                        "owner": used_by.get(name, "hub"),
+                        "text": f"workflow {name}: last run failed ({r.get('last')})", "link": r.get("url")})
         elif going and NOW - going > dt.timedelta(hours=7):   # GitHub ends a job after 6 hours
-            out.append({"level": "warn", "project": "hub", "link": r["running"].get("url"),
+            out.append({"level": "warn", "project": "hub", "kind": "workflow_long", "about": name,
+                        "owner": used_by.get(name, "hub"), "link": r["running"].get("url"),
                         "text": f"workflow {name}: a run has been going for {int((NOW - going).total_seconds() // 3600)} h"})
     left = budget.get("left")
     if left is not None and budget.get("warn_below_month") and left < budget["warn_below_month"]:
-        out.append({"level": "error", "project": "hub", "text": f"ElevenLabs: only {left} characters left this month"})
+        out.append({"level": "error", "project": "hub", "kind": "credits_low", "about": "elevenlabs",
+                    "text": f"ElevenLabs: only {left} characters left this month"})
     if budget.get("live_error"):
-        out.append({"level": "warn", "project": "hub", "text": f"ElevenLabs credits could not be read: {budget['live_error']}"})
+        out.append({"level": "warn", "project": "hub", "kind": "credits_unread", "about": "elevenlabs",
+                    "text": f"ElevenLabs credits could not be read: {budget['live_error']}"})
     fc = budget.get("at_pace") or budget.get("at_budget") or {}
     empty = parse_time(fc.get("runs_out"))
     if empty:                                       # the credits end before the month starts again
         days = (empty - NOW).total_seconds() / 86400
         near = days <= float((budget.get("until_reset") or {}).get("warn_days_before_empty") or 2)
         cost = f", about ${fc['topup_usd']:.2f}" if fc.get("topup_usd") is not None else ""
-        out.append({"level": "error" if near else "warn", "project": "hub",
+        out.append({"level": "error" if near else "warn", "project": "hub", "kind": "credits_end",
+                    "about": "elevenlabs",
                     "text": f"ElevenLabs: at {fc['per_day']:,} a day the credits run out in {days:.1f} days, before the reset. "
                             f"To reach the reset add about {fc['short']:,} credits{cost}"})
     for proj, used in budget.get("used_today", {}).items():
         allow = (budget.get("allowance_per_day") or {}).get(proj)
         if allow and used > allow:
-            out.append({"level": "warn", "project": proj, "text": f"ElevenLabs: {used} used today, over its {allow} line"})
+            out.append({"level": "warn", "project": proj, "kind": "credits_over", "about": "elevenlabs",
+                        "text": f"ElevenLabs: {used} used today, over its {allow} line"})
+    for w in out:                                  # the line's own name: see the head of this function
+        w["key"] = f"{w['project']}/{w.pop('about')}/{w['kind']}"
+        w.setdefault("owner", w["project"])
     return out
+
+
+def keep_alerts(lines):
+    """Say since when each warning line stands. `since` is the build that first raised a line with that key, kept for
+    as long as builds go on raising it: status/history.json holds, in the key "_alerts" of its newest day, for each
+    key the build that first raised it and the last one that did. A line that was away no longer than ALERT_GAP_MIN
+    is the same trouble when it comes back; after that it is a new one. By a line's key and since, whoever passes
+    new errors on knows which ones were passed on already."""
+    path = os.path.join(ROOT, "status", "history.json")
+    hist = load_history()
+    before = None
+    for day in sorted(hist):                       # one copy, carried into today's snapshot
+        if isinstance(hist[day], dict) and "_alerts" in hist[day]:
+            before = hist[day].pop("_alerts")
+    edge, kept = NOW - dt.timedelta(minutes=ALERT_GAP_MIN), {}
+    for key, row in (before if isinstance(before, dict) else {}).items():
+        since, seen = [parse_time(row.get(k)) for k in ("since", "seen")] if isinstance(row, dict) else (None, None)
+        if since and seen and since <= seen <= NOW and seen >= edge:
+            kept[key] = {"since": iso(since), "seen": iso(seen)}
+    for w in lines:
+        row = kept.setdefault(w["key"], {"since": iso(NOW)})
+        row["seen"], w["since"] = iso(NOW), row["since"]
+    if kept:
+        today = hub_today()
+        hist[today] = {**(hist[today] if isinstance(hist.get(today), dict) else {}), "_alerts": kept}
+    if kept or before is not None:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        with open(path, "w", encoding="utf-8") as fh:
+            json.dump(hist, fh, ensure_ascii=False, indent=0, sort_keys=True)
 
 
 def main():
@@ -1571,6 +1628,8 @@ def main():
     if seen:
         data["views"] = seen
     data["warnings"] = warnings(projects, wf, budget)
+    if online:
+        keep_alerts(data["warnings"])
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(data, fh, ensure_ascii=False, indent=1, default=str)
@@ -1603,7 +1662,7 @@ def main():
                 print(f"  {v['views']:>7} {v['project']} {v['lang']} {v['platform']} {v['kind'] or ''} {v['at']} {v['link']}")
         print(f"warnings: {len(data['warnings'])}")
         for w in data["warnings"][:30]:
-            print(f"  [{w['level']}] {w['text']}")
+            print(f"  [{w['level']}] {w['text']}{' (since ' + w['since'] + ')' if w.get('since') else ''}")
 
 
 if __name__ == "__main__":

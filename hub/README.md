@@ -161,7 +161,13 @@ one JSON:
   newest that had time to be seen all stayed at a tenth of the ones before them), YouTube channels whose
   last saved subscriber count is more than 48 hours old (one line for the hub, because the page then shows an old
   count), a failed workflow (a run that is still going replaces an older failure), a stopped clock, a budget over
-  its line.
+  its line. Every line has a `kind` and a `key` (its project, what it is about, its kind) that stays the same from
+  build to build while the trouble lasts, whatever numbers its text holds; an `owner`, the project whose poster or
+  routine it is about (for a workflow's line that is filed under the hub: the one project that names the workflow);
+  and `since`, the build that first raised it. That is kept in `history.json` under `_alerts`, and a line that was
+  away for up to 90 minutes is the same line when it comes back, because a platform's page that gives no answer
+  takes its lines away for a build or two. By `key` and `since`, whoever passes new errors on to the people or
+  agents that own a project knows which ones were passed on already.
 
 It is force-pushed as a single commit to the branch `hub-status`, so main gets no extra commits and Pages is not
 rebuilt: `https://raw.githubusercontent.com/Falak-Labs/test/hub-status/dashboard.json`.
