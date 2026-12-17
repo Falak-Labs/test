@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-16T19:35:04+00:00
+# Yallah Say Buffer channels, checked 2026-12-17T01:54:46+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -49,6 +49,9 @@
 - borley-p2-en en.tiktok: sent, sent 2026-12-02T21:07:30.795Z, https://www.tiktok.com/@thedarktoldme/video/7714815792759508238
 - borley-p3-en en.instagram: sent, sent 2026-12-03T00:09:32.761Z, https://www.instagram.com/reel/DgdzdZhSW4y/
 - borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://www.tiktok.com/@thedarktoldme/video/7714862070830730509
+- chat-babysit-en en.tiktok: scheduled, due 2026-12-18T21:00:18.000Z
+- chat-gas-en en.tiktok: scheduled, due 2026-12-19T00:02:07.000Z
+- chat-roommate-en en.tiktok: scheduled, due 2026-12-18T17:01:53.000Z
 - chellah-p1-en en.tiktok: sent, sent 2026-12-11T17:12:59.690Z, https://www.tiktok.com/@thedarktoldme/video/7718095283871157517
 - chellah-p2-en en.tiktok: sent, sent 2026-12-11T21:04:54.360Z, https://www.tiktok.com/@thedarktoldme/video/7718155063885319437
 - chellah-p3-en en.tiktok: sent, sent 2026-12-12T00:06:33.629Z, https://www.tiktok.com/@thedarktoldme/video/7718201770861661453
@@ -146,8 +149,8 @@
 - naddaha-p3-en en.instagram: sent, sent 2026-11-27T00:05:01.253Z, https://www.instagram.com/reel/DgOWXmPhtwa/
 - naddaha-p3-en en.tiktok: sent, sent 2026-11-27T00:06:11.373Z, https://www.tiktok.com/@thedarktoldme/video/7712635350690057485
 - pendle-p1-en en.tiktok: sent, sent 2026-12-16T17:17:10.769Z, https://tiktok.com/@thedarktoldme/video/7719951544841538829
-- pendle-p2-en en.tiktok: scheduled, due 2026-12-16T21:02:10.000Z
-- pendle-p3-en en.tiktok: scheduled, due 2026-12-17T00:02:31.000Z
+- pendle-p2-en en.tiktok: sent, sent 2026-12-16T21:07:19.826Z, https://tiktok.com/@thedarktoldme/video/7720010894872268045
+- pendle-p3-en en.tiktok: sent, sent 2026-12-17T00:06:41.375Z, https://tiktok.com/@thedarktoldme/video/7720057154639596814
 - pov-alcatraz-en en.tiktok: scheduled, due 2026-12-17T21:02:45.000Z
 - pov-poveglia-en en.tiktok: scheduled, due 2026-12-17T03:01:42.000Z
 - pov-waverly-en en.tiktok: scheduled, due 2026-12-17T17:00:33.000Z
@@ -235,6 +238,9 @@
 - borley-p3-ar ar.tiktok: sent, sent 2026-12-02T20:07:08.028Z, https://www.tiktok.com/@thedarktoldmear/video/7714800459919150350
 - catacombs-ar ar.tiktok: sent, sent 2026-12-15T20:07:34.199Z, https://tiktok.com/@thedarktoldmear/video/7719624671620025613
 - chat-ar-pilot ar.tiktok: sent, sent 2026-12-16T18:47:13.945Z, https://tiktok.com/@thedarktoldmear/video/7719974719298063629
+- chat-building-ar ar.tiktok: scheduled, due 2026-12-18T17:30:22.000Z
+- chat-camp-ar ar.tiktok: scheduled, due 2026-12-18T15:02:40.000Z
+- chat-office-ar ar.tiktok: scheduled, due 2026-12-18T20:02:32.000Z
 - chellah-p1-ar ar.instagram: sent, sent 2026-12-11T15:14:10.741Z, https://www.instagram.com/reel/Dg0BaP5uSGP/
 - chellah-p1-ar ar.tiktok: sent, sent 2026-12-11T15:09:14.423Z, https://www.tiktok.com/@thedarktoldmear/video/7718063408293235982
 - chellah-p2-ar ar.instagram: sent, sent 2026-12-11T17:37:55.019Z, https://www.instagram.com/reel/Dg0R6kmPdMA/
@@ -363,7 +369,7 @@
 - sp01-ar-yt ar.youtube: sent, sent 2026-12-01T20:15:49.048Z, https://www.youtube.com/watch
 - sp01-ar ar.instagram: sent, sent 2026-11-22T23:07:58.643Z, https://www.instagram.com/reel/DgD8qnonC4r/
 - sp01-ar ar.tiktok: sent, sent 2026-11-22T23:08:14.371Z, https://www.tiktok.com/@thedarktoldmear/video/7711136092736490765
-- tower-ar ar.tiktok: scheduled, due 2026-12-16T20:01:46.000Z
+- tower-ar ar.tiktok: sent, sent 2026-12-16T20:07:39.061Z, https://tiktok.com/@thedarktoldmear/video/7719995627135847694
 - winchester-p1-ar ar.instagram: sent, sent 2026-12-06T15:08:30.133Z, https://www.instagram.com/reel/DgnI5sOC7Ls/
 - winchester-p1-ar ar.tiktok: sent, sent 2026-12-06T15:06:57.574Z, https://www.tiktok.com/@thedarktoldmear/video/7716207355377110286
 - winchester-p2-ar ar.instagram: sent, sent 2026-12-06T17:34:14.488Z, https://www.instagram.com/reel/DgnZgu3hPwU/
