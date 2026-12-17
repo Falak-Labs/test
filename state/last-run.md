@@ -1,4 +1,4 @@
-# Last posting run 2026-12-17T12:48:54+00:00
+# Last posting run 2026-12-17T15:01:08+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -365,7 +365,6 @@
 - ep192-popbag ar.youtube: on hold in posts/ep192-popbag.yml
 - ep190-pivot-q ar.youtube: on hold in posts/ep190-pivot-q.yml
 - ep193-battgauge ar.youtube: on hold in posts/ep193-battgauge.yml
-- ep193-battgauge ar.tiktok: scheduled (Fri 18 Dec 15:30 UTC) id 6b23da3a3d798ec344dec243
 - ep194-shelflabel en.youtube: on hold in posts/ep194-shelflabel.yml
 - ep194-shelflabel ar.youtube: on hold in posts/ep194-shelflabel.yml
 - ep194-shelflabel ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -415,4 +414,4 @@
 - ep208-race4 ar.youtube: on hold in posts/ep208-race4.yml
 - ep208-race4 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
