@@ -56,6 +56,8 @@ def dur(p):
 
 if "--pick" in sys.argv:
     have = sorted(f[:-5] for f in os.listdir(os.path.join(YS, "lessons")) if f[:-5].isdigit() and f.endswith(".json"))
+    # Ahmad, Dec 18 2026: Yallah Say is back on the old lesson style; longs leave the wheel lessons out.
+    have = [e for e in have if json.load(open(os.path.join(YS, "lessons", e + ".json"), encoding="utf-8")).get("kind") != "wheel"]
     uses = {}
     for L in state[d]:
         for e in L["lessons"]:
