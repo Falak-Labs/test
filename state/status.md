@@ -1,4 +1,4 @@
-# Post status 2026-12-18T08:46:37+00:00
+# Post status 2026-12-18T10:59:26+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -267,7 +267,7 @@
 | ep15-station | en.tiktok | sent |  | 2026-11-10T17:20:48.361Z https://www.tiktok.com/@congratsengineer/video/7706593643599105294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | en.youtube | sent |  | 2026-11-11T17:31:23.622Z https://www.youtube.com/shorts/luE_0LBf-D8 |
 | ep150-shampoo | ar.instagram | not created |  |  |
-| ep150-shampoo | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T09:30:00.000Z |
+| ep150-shampoo | ar.tiktok | sent |  | 2026-12-18T09:31:34.018Z https://tiktok.com/@kef.tenbeni/video/7720573874034806030 |
 | ep150-shampoo | en.instagram | not created |  |  |
 | ep150-shampoo | en.tiktok | sent |  | 2026-12-11T12:03:33.218Z https://www.tiktok.com/@congratsengineer/video/7718015468786765069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep151-bikechain | ar.instagram | not created |  |  |
@@ -464,6 +464,7 @@
 | ep198-irthermo | ar.tiktok | scheduled |  | 2026-12-19T15:30:00.000Z |
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://www.tiktok.com/@congratsengineer/video/7719499870427548941?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | en.youtube | sent |  | 2026-12-16T00:20:05.890Z https://www.youtube.com/shorts/SjpGYLrFSso |
+| ep199-abs | ar.tiktok | scheduled |  | 2026-12-19T21:30:00.000Z |
 | ep199-abs | en.tiktok | sent |  | 2026-12-15T14:04:16.652Z https://www.tiktok.com/@congratsengineer/video/7719530833270377742?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep199-abs | en.youtube | sent |  | 2026-12-18T00:40:07.675Z https://www.youtube.com/shorts/tiT2i_kr-pQ |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
@@ -490,6 +491,7 @@
 | ep205-sodacan | ar.instagram | not created |  |  |
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep206-race2 | ar.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://tiktok.com/@congratsengineer/video/7720133379584199949 |
