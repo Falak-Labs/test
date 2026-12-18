@@ -1,4 +1,4 @@
-# Post status 2026-12-18T15:35:30+00:00
+# Post status 2026-12-18T15:49:09+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -496,6 +496,7 @@
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
+| ep207-race3 | ar.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://tiktok.com/@congratsengineer/video/7720133379584199949 |
 | ep209-race5 | en.tiktok | sent |  | 2026-12-18T01:02:49.311Z https://tiktok.com/@congratsengineer/video/7720442792454933791 |
