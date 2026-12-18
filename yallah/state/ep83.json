@@ -1,0 +1,19 @@
+{
+ "targets": {
+  "ma.instagram": {
+   "error": "Invalid post: Video could not be read from its URL.",
+   "tries": 1,
+   "at": "2026-12-18T01:30:15+00:00"
+  },
+  "ma.tiktok": {
+   "error": "Invalid post: Video could not be read from its URL.",
+   "tries": 1,
+   "at": "2026-12-18T01:30:15+00:00"
+  },
+  "pa.tiktok": {
+   "error": "Invalid post: Video could not be read from its URL.",
+   "tries": 1,
+   "at": "2026-12-18T01:30:15+00:00"
+  }
+ }
+}
