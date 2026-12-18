@@ -361,7 +361,13 @@
   {"key": "ep205-sodacan-ar", "id": "iQHlmd25h6g", "channel": "Kef Tenbeni", "at": "2026-12-17T01:14Z"},
   {"key": "ep203-letter-en", "id": "DyDMzK1a3Fg", "channel": "Congrats Engineer", "at": "2026-12-17T01:17Z"},
   {"key": "ep205-sodacan-en", "id": "dSguARbyR2E", "channel": "Congrats Engineer", "at": "2026-12-17T01:19Z"},
-  {"key": "ep202-race-en", "id": "luoQw2NnfsM", "channel": "Congrats Engineer", "at": "2026-12-17T01:21Z"}
+  {"key": "ep202-race-en", "id": "luoQw2NnfsM", "channel": "Congrats Engineer", "at": "2026-12-17T01:21Z"},
+  {"key": "ep206-race2-en", "id": "JpDjS1dH-fc", "channel": "Congrats Engineer", "at": "2026-12-18T01:12Z"},
+  {"key": "ep207-race3-en", "id": "Dk158gaXuI4", "channel": "Congrats Engineer", "at": "2026-12-18T01:12Z"},
+  {"key": "ep208-race4-en", "id": "eoKAm_NPu9Q", "channel": "Congrats Engineer", "at": "2026-12-18T01:12Z"},
+  {"key": "ep206-race2-ar", "id": "70_9fit_sQo", "channel": "Kef Tenbeni", "at": "2026-12-18T01:30Z"},
+  {"key": "ep207-race3-ar", "id": "TbHByCEKpwI", "channel": "Kef Tenbeni", "at": "2026-12-18T01:30Z"},
+  {"key": "ep208-race4-ar", "id": "R1taX9CrodQ", "channel": "Kef Tenbeni", "at": "2026-12-18T01:32Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
