@@ -176,3 +176,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - ma-79 wMnbkTMkyVc 5:00 AM PT · ma-80 Kzl-CBF41bc 10:30 AM · ma-81 RpN_9o19-bk 1:30 PM · ma-long23 MM1bXgeLanQ 9:00 AM · ma-long24 KS0Ga12mvt8 4:00 PM
 - pa-79 1EySA05Bf7o 3:30 AM PT · pa-80 O67xCvkJJGk 8:00 AM · pa-81 QSky58duPEs 11:00 AM · pa-long23 ZCsVSsVUAYk 7:00 AM · pa-long24 PL7bCH_8mZ0 2:00 PM
 - All 10 confirmed "will be set to public on December 17, 2026 at <time>". A broken first try of pa-81 left one private, unfinished draft on Yallah Say 🇵🇸 (never public).
+
+## Day 28 — Fri Dec 18 2026 (wheel #4-6, longs 25-26)
+- ma-82 YMOdYxMmNGo 5:00 AM PT · ma-83 A1_XhtjmI-s 10:30 AM · ma-84 DxrkBGA_wNk 1:30 PM · ma-long25 ClzgC-AXec8 9:00 AM · ma-long26 b1VFCseGhBs 4:00 PM
+- pa-82 pxNi9xbESA4 3:30 AM PT · pa-83 sbFoCFCD5GY 8:00 AM · pa-84 aPjZfuenJF0 11:00 AM · pa-long25 MuOIpyFwkLc 7:00 AM · pa-long26 7c6uS2YKZmE 2:00 PM
+- All 10 confirmed "will be set to public on December 18, 2026 at <time>".
