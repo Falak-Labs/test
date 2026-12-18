@@ -1,4 +1,4 @@
-# Post status 2026-12-18T03:10:13+00:00
+# Post status 2026-12-18T05:21:59+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -438,7 +438,7 @@
 | ep19-dam | en.instagram | sent |  | 2026-11-10T18:02:13.785Z https://www.instagram.com/reel/DfkgDDgSaSQ/ |
 | ep19-dam | en.tiktok | sent |  | 2026-11-12T02:20:42.922Z https://www.tiktok.com/@congratsengineer/video/7707103740859337998?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep19-dam | en.youtube | sent |  | 2026-11-11T18:10:08.688Z https://www.youtube.com/shorts/alTl9mz6Uv8 |
-| ep190-pivot-q | ar.tiktok | scheduled |  | 2026-12-18T03:30:00.000Z |
+| ep190-pivot-q | ar.tiktok | sent |  | 2026-12-18T03:32:07.166Z https://tiktok.com/@kef.tenbeni/video/7720481199973534989 |
 | ep190-pivot | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-17T18:30:00.000Z |
 | ep190-pivot | en.tiktok | sent |  | 2026-12-14T20:04:16.067Z https://www.tiktok.com/@congratsengineer/video/7719252662633385230?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep190-pivot | en.youtube | sent |  | 2026-12-13T18:03:19.550Z https://www.youtube.com/shorts/ClWqUEW3n70 |
@@ -459,6 +459,7 @@
 | ep196-barcode | ar.tiktok | scheduled |  | 2026-12-19T09:30:00.000Z |
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://www.tiktok.com/@congratsengineer/video/7719437592395074829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep196-barcode | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-15T18:20:00.000Z |
+| ep197-autodoor | ar.tiktok | scheduled |  | 2026-12-19T12:30:00.000Z |
 | ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://www.tiktok.com/@congratsengineer/video/7719468537017896205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://www.tiktok.com/@congratsengineer/video/7719499870427548941?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | en.youtube | sent |  | 2026-12-16T00:20:05.890Z https://www.youtube.com/shorts/SjpGYLrFSso |
@@ -498,7 +499,7 @@
 | ep21-cruise | en.tiktok | sent |  | 2026-11-12T14:03:28.997Z https://www.tiktok.com/@congratsengineer/video/7707284566070889741?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | en.youtube | sent |  | 2026-11-12T22:01:02.256Z https://www.youtube.com/shorts/rZJXBckNN4Q |
 | ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
-| ep211-race7 | en.tiktok | scheduled |  | 2026-12-18T05:00:00.000Z |
+| ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://tiktok.com/@congratsengineer/video/7720504439764798733 |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.youtube | sent |  | 2026-11-12T19:01:52.056Z https://www.youtube.com/shorts/ASZ-gewifFk |
