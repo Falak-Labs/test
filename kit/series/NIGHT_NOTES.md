@@ -6483,3 +6483,20 @@ Owner approved the samples ("تمام كلشي. اعتمد هذا الستايل
 - Videos and covers copied to the hub's project files build-it/2026-12-16/. Pages run 49402626413 on c1599352 (after the produce commit) ended in success at about 22:08Z; the post files went up after it. yt_desk check: nothing overdue; build_entries() lists only ep199-abs-ar, ep200-keytag-ar, ep200-keytag-q-ar, ep201-handdryer-ar.
 - Requeues: 157 -> 03:30Z Dec 19 scheduled (run 49398054944, right after 167's 21:30Z post left the queue). 158 -> 06:30Z Dec 19 refused "Scheduled posts limit reached" (the post run refilled the queue to 10 within minutes). 158 (06:30Z Dec 19), 165 (09:30Z Dec 20) and 166 (12:30Z Dec 20) stay "error" with those slots kept free: the next run requeues them when the queue has room (the next Arabic post leaves at 00:30Z Dec 15).
 - NEXT RUN (Tue Dec 15): builds 202-204 (201 promises 202 induction stove). Wed Dec 16 evening is blocked by 200-q's IG at 09:00 PT, so the first free day is Thu Dec 17 (midday slots). Arabic test 2 runs to builds posting Dec 19. TikTok after EN 18:00Z Dec 15, AR after 12:30Z Dec 20 (09:30Z and 12:30Z Dec 20 are kept for 165/166).
+
+## Dec 18 2026 (hub show run, 13:22 PT): Survival Mode 22 "You vs the Supermarket" (sm22) for Sat Dec 19; the one episode of test 8's weekly week
+- Status row (the project doc is not reachable from the hub). TODAY Fri Dec 18 PT, TOMORROW Sat Dec 19 PT. Hand-off done about 13:55 PT.
+- Step 0: tools status run 50391701236. Failed show target: sm21 ar.tiktok (error, due 19:24Z Dec 16) -> requeued once to 06:30Z Dec 20 (22:30 PT Sat Dec 19; run 50392518296, scheduled).
+  Old sm03/sm04 Arabic TikTok errors left alone as before. yt_desk check: nothing overdue. The Arabic TikTok queue holds 10 (09:30Z Dec 19 to 03:30Z Dec 20, 3 h grid).
+- Pick: autodoor (197), shelflabel (194), barcode (196), shopgate (187), all posted by Dec 17. Idea: ONE SHOP, in at the door, along the shelf, pay at the till, out the gate.
+  "No staff. No cables. No help." (بدون موظفين. بدون أسلاك. بدون مساعدة.), icons person/bolt/hand, ribbon icon card. Bosses THE CLOSED DOOR / THE OLD PRICE / THE SMUDGE / THE BEEP
+  (الباب المسكّر / السعر القديم / الرقم الغلط / الصفارة); joke row WRONG PRICES 0 (كم سعر غلط؟). Shots 2.3 / 1.5 / 2.0 / 4.0 s. Other free shop build: selfcheckout (179).
+- Chips from the builds' scripts only (2000 years doors by fire, 2 eyes, 1 mat; 32,000+ tags, 1 price typed once, 0 power to hold; 1974 gum, 1-4 steps, 1 check digit; 8M rings/s, 1964, 0 batteries).
+- Voices: one voice.yml run (50391998923), no retakes. Whisper small: EN 4/169 (digits only), AR weak lines none.
+- Cuts: EN full 5:13.0, AR full 5:20.2 (chapters EN 0:00 0:12 1:21 2:32 3:43 4:50, AR 0:00 0:14 1:22 2:33 3:45 4:57), EN short 1:32.0, AR short 1:34.1; all -14 LUFS, TP -2.1 to -2.5 dBFS.
+  Looked at both stills sheets, contact sheets of the final files and both thumbnails; all four decode end to end.
+- Hand-off: media/sm22-en.mp4 + media/sm22-ar.mp4, posts/sm22.yml (ALL six on hold; EN 20:15Z = 12:15 PT; AR 19:30Z = 11:30 PT, NOT 10:30, because ep197-autodoor-q's Arabic TikTok
+  holds 18:30Z Dec 19 and level 1 is the same door build), kit/show/youtube/sm22.yml (date 2026-12-19). handoff.py: AR full 09:00, EN full 10:00, AR short 10:30, EN short 12:15 PT;
+  `show` branch sheet.json 200, full cuts 200. YouTube: the hub's desk round 17:05 PT (21:50 PT backup).
+- TRAPS: in this sparse clone `git pull` removes media/ files after the commit: copy the shorts back before handoff.py. Do not run scripts/post.py locally (it rewrites state/last-run.md).
+- Next: the Dec 19 run goes back to daily unless the hub changes the show note. Build-It's daily style changed on Dec 17 (Ahmad dropped the races); the show still cuts the old v4 builds.
