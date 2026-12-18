@@ -1,0 +1,920 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 56.287,
+ "words": 169,
+ "words_per_sec": 3.0,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.884,
+   "text": "No staff. No cables. No help.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.238
+    },
+    {
+     "w": "staff.",
+     "start": 0.318,
+     "end": 0.87
+    },
+    {
+     "w": "No",
+     "start": 1.058,
+     "end": 1.138
+    },
+    {
+     "w": "cables.",
+     "start": 1.298,
+     "end": 2.03
+    },
+    {
+     "w": "No",
+     "start": 2.228,
+     "end": 2.388
+    },
+    {
+     "w": "help.",
+     "start": 2.468,
+     "end": 3.028
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.234,
+   "end": 6.573,
+   "text": "Just you, and four machines in one supermarket.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.234,
+     "end": 3.519
+    },
+    {
+     "w": "you,",
+     "start": 3.599,
+     "end": 4.159
+    },
+    {
+     "w": "and",
+     "start": 4.239,
+     "end": 4.319
+    },
+    {
+     "w": "four",
+     "start": 4.479,
+     "end": 4.639
+    },
+    {
+     "w": "machines",
+     "start": 4.719,
+     "end": 5.279
+    },
+    {
+     "w": "in",
+     "start": 5.359,
+     "end": 5.519
+    },
+    {
+     "w": "one",
+     "start": 5.599,
+     "end": 5.759
+    },
+    {
+     "w": "supermarket.",
+     "start": 5.839,
+     "end": 6.799
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.923,
+   "end": 11.04,
+   "text": "Beat all four, and congrats, you just survived the supermarket.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 6.923,
+     "end": 7.163
+    },
+    {
+     "w": "all",
+     "start": 7.243,
+     "end": 7.403
+    },
+    {
+     "w": "four,",
+     "start": 7.483,
+     "end": 7.963
+    },
+    {
+     "w": "and",
+     "start": 8.083,
+     "end": 8.203
+    },
+    {
+     "w": "congrats,",
+     "start": 8.283,
+     "end": 9.163
+    },
+    {
+     "w": "you",
+     "start": 9.243,
+     "end": 9.403
+    },
+    {
+     "w": "just",
+     "start": 9.483,
+     "end": 9.563
+    },
+    {
+     "w": "survived",
+     "start": 9.683,
+     "end": 10.043
+    },
+    {
+     "w": "the",
+     "start": 10.083,
+     "end": 10.123
+    },
+    {
+     "w": "supermarket.",
+     "start": 10.203,
+     "end": 11.163
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.39,
+   "end": 18.541,
+   "text": "Level one. The door. A shop door slides open before you even reach it. So how does a door know you are coming?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.39,
+     "end": 11.679
+    },
+    {
+     "w": "one.",
+     "start": 11.759,
+     "end": 12.23
+    },
+    {
+     "w": "The",
+     "start": 12.419,
+     "end": 12.459
+    },
+    {
+     "w": "door.",
+     "start": 12.499,
+     "end": 13.03
+    },
+    {
+     "w": "A",
+     "start": 13.149,
+     "end": 13.229
+    },
+    {
+     "w": "shop",
+     "start": 13.309,
+     "end": 13.549
+    },
+    {
+     "w": "door",
+     "start": 13.669,
+     "end": 13.789
+    },
+    {
+     "w": "slides",
+     "start": 13.869,
+     "end": 14.269
+    },
+    {
+     "w": "open",
+     "start": 14.349,
+     "end": 14.589
+    },
+    {
+     "w": "before",
+     "start": 14.669,
+     "end": 14.909
+    },
+    {
+     "w": "you",
+     "start": 14.989,
+     "end": 15.149
+    },
+    {
+     "w": "even",
+     "start": 15.229,
+     "end": 15.389
+    },
+    {
+     "w": "reach",
+     "start": 15.549,
+     "end": 15.789
+    },
+    {
+     "w": "it.",
+     "start": 15.869,
+     "end": 16.259
+    },
+    {
+     "w": "So",
+     "start": 16.339,
+     "end": 16.419
+    },
+    {
+     "w": "how",
+     "start": 16.739,
+     "end": 16.819
+    },
+    {
+     "w": "does",
+     "start": 16.899,
+     "end": 16.979
+    },
+    {
+     "w": "a",
+     "start": 17.059,
+     "end": 17.219
+    },
+    {
+     "w": "door",
+     "start": 17.379,
+     "end": 17.539
+    },
+    {
+     "w": "know",
+     "start": 17.619,
+     "end": 17.779
+    },
+    {
+     "w": "you",
+     "start": 17.859,
+     "end": 17.939
+    },
+    {
+     "w": "are",
+     "start": 17.979,
+     "end": 18.019
+    },
+    {
+     "w": "coming?",
+     "start": 18.099,
+     "end": 18.739
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.891,
+   "end": 25.519,
+   "text": "Level two. The shelf. Hundreds of price tags change at the same moment. So how, when no one touches them?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.891,
+     "end": 19.157
+    },
+    {
+     "w": "two.",
+     "start": 19.237,
+     "end": 19.701
+    },
+    {
+     "w": "The",
+     "start": 19.847,
+     "end": 19.927
+    },
+    {
+     "w": "shelf.",
+     "start": 20.007,
+     "end": 20.421
+    },
+    {
+     "w": "Hundreds",
+     "start": 20.577,
+     "end": 20.977
+    },
+    {
+     "w": "of",
+     "start": 21.017,
+     "end": 21.057
+    },
+    {
+     "w": "price",
+     "start": 21.137,
+     "end": 21.377
+    },
+    {
+     "w": "tags",
+     "start": 21.457,
+     "end": 21.777
+    },
+    {
+     "w": "change",
+     "start": 21.857,
+     "end": 22.177
+    },
+    {
+     "w": "at",
+     "start": 22.217,
+     "end": 22.257
+    },
+    {
+     "w": "the",
+     "start": 22.337,
+     "end": 22.497
+    },
+    {
+     "w": "same",
+     "start": 22.617,
+     "end": 22.737
+    },
+    {
+     "w": "moment.",
+     "start": 22.817,
+     "end": 23.457
+    },
+    {
+     "w": "So",
+     "start": 23.537,
+     "end": 23.617
+    },
+    {
+     "w": "how,",
+     "start": 23.777,
+     "end": 24.257
+    },
+    {
+     "w": "when",
+     "start": 24.377,
+     "end": 24.497
+    },
+    {
+     "w": "no",
+     "start": 24.577,
+     "end": 24.657
+    },
+    {
+     "w": "one",
+     "start": 24.737,
+     "end": 24.817
+    },
+    {
+     "w": "touches",
+     "start": 25.017,
+     "end": 25.217
+    },
+    {
+     "w": "them?",
+     "start": 25.297,
+     "end": 25.697
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.869,
+   "end": 32.966,
+   "text": "Level three. The till. A barcode never holds the price of the thing you buy. So how does the till know what to charge you?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 25.869,
+     "end": 26.123
+    },
+    {
+     "w": "three.",
+     "start": 26.155,
+     "end": 26.635
+    },
+    {
+     "w": "The",
+     "start": 26.769,
+     "end": 26.978
+    },
+    {
+     "w": "till.",
+     "start": 27.005,
+     "end": 27.485
+    },
+    {
+     "w": "A",
+     "start": 27.675,
+     "end": 27.755
+    },
+    {
+     "w": "barcode",
+     "start": 27.835,
+     "end": 28.315
+    },
+    {
+     "w": "never",
+     "start": 28.475,
+     "end": 28.715
+    },
+    {
+     "w": "holds",
+     "start": 28.795,
+     "end": 29.035
+    },
+    {
+     "w": "the",
+     "start": 29.075,
+     "end": 29.115
+    },
+    {
+     "w": "price",
+     "start": 29.195,
+     "end": 29.435
+    },
+    {
+     "w": "of",
+     "start": 29.515,
+     "end": 29.595
+    },
+    {
+     "w": "the",
+     "start": 29.635,
+     "end": 29.675
+    },
+    {
+     "w": "thing",
+     "start": 29.755,
+     "end": 29.915
+    },
+    {
+     "w": "you",
+     "start": 29.995,
+     "end": 30.075
+    },
+    {
+     "w": "buy.",
+     "start": 30.235,
+     "end": 30.475
+    },
+    {
+     "w": "So",
+     "start": 30.725,
+     "end": 30.885
+    },
+    {
+     "w": "how",
+     "start": 31.125,
+     "end": 31.205
+    },
+    {
+     "w": "does",
+     "start": 31.285,
+     "end": 31.365
+    },
+    {
+     "w": "the",
+     "start": 31.445,
+     "end": 31.525
+    },
+    {
+     "w": "till",
+     "start": 31.605,
+     "end": 31.845
+    },
+    {
+     "w": "know",
+     "start": 31.925,
+     "end": 32.005
+    },
+    {
+     "w": "what",
+     "start": 32.085,
+     "end": 32.245
+    },
+    {
+     "w": "to",
+     "start": 32.285,
+     "end": 32.325
+    },
+    {
+     "w": "charge",
+     "start": 32.405,
+     "end": 32.645
+    },
+    {
+     "w": "you?",
+     "start": 32.725,
+     "end": 33.125
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 33.316,
+   "end": 41.402,
+   "text": "Final level. The gate. A gate beeps because a tiny tag in your bag rang like a bell. So how does it hear a tag with no battery?",
+   "words": [
+    {
+     "w": "Final",
+     "start": 33.316,
+     "end": 33.681
+    },
+    {
+     "w": "level.",
+     "start": 33.841,
+     "end": 34.081
+    },
+    {
+     "w": "The",
+     "start": 34.391,
+     "end": 34.471
+    },
+    {
+     "w": "gate.",
+     "start": 34.551,
+     "end": 35.006
+    },
+    {
+     "w": "A",
+     "start": 35.141,
+     "end": 35.181
+    },
+    {
+     "w": "gate",
+     "start": 35.221,
+     "end": 35.461
+    },
+    {
+     "w": "beeps",
+     "start": 35.541,
+     "end": 35.941
+    },
+    {
+     "w": "because",
+     "start": 36.021,
+     "end": 36.261
+    },
+    {
+     "w": "a",
+     "start": 36.341,
+     "end": 36.421
+    },
+    {
+     "w": "tiny",
+     "start": 36.581,
+     "end": 36.741
+    },
+    {
+     "w": "tag",
+     "start": 36.821,
+     "end": 37.061
+    },
+    {
+     "w": "in",
+     "start": 37.101,
+     "end": 37.141
+    },
+    {
+     "w": "your",
+     "start": 37.221,
+     "end": 37.301
+    },
+    {
+     "w": "bag",
+     "start": 37.381,
+     "end": 37.701
+    },
+    {
+     "w": "rang",
+     "start": 37.781,
+     "end": 38.021
+    },
+    {
+     "w": "like",
+     "start": 38.101,
+     "end": 38.181
+    },
+    {
+     "w": "a",
+     "start": 38.221,
+     "end": 38.261
+    },
+    {
+     "w": "bell.",
+     "start": 38.341,
+     "end": 38.661
+    },
+    {
+     "w": "So",
+     "start": 38.921,
+     "end": 39.081
+    },
+    {
+     "w": "how",
+     "start": 39.321,
+     "end": 39.401
+    },
+    {
+     "w": "does",
+     "start": 39.481,
+     "end": 39.561
+    },
+    {
+     "w": "it",
+     "start": 39.641,
+     "end": 39.721
+    },
+    {
+     "w": "hear",
+     "start": 39.801,
+     "end": 39.881
+    },
+    {
+     "w": "a",
+     "start": 39.961,
+     "end": 40.041
+    },
+    {
+     "w": "tag",
+     "start": 40.241,
+     "end": 40.441
+    },
+    {
+     "w": "with",
+     "start": 40.521,
+     "end": 40.601
+    },
+    {
+     "w": "no",
+     "start": 40.681,
+     "end": 40.841
+    },
+    {
+     "w": "battery?",
+     "start": 40.921,
+     "end": 41.561
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 41.752,
+   "end": 56.287,
+   "text": "Four levels, and not one wrong price. Not even for the one item with no barcode. You just beat the closed door, the old price, the smudge and the beep. All it took was an echo, an address, a check digit and a tag that rings at one note.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 41.752,
+     "end": 41.989
+    },
+    {
+     "w": "levels,",
+     "start": 42.069,
+     "end": 42.709
+    },
+    {
+     "w": "and",
+     "start": 42.789,
+     "end": 42.869
+    },
+    {
+     "w": "not",
+     "start": 42.949,
+     "end": 43.109
+    },
+    {
+     "w": "one",
+     "start": 43.349,
+     "end": 43.509
+    },
+    {
+     "w": "wrong",
+     "start": 43.589,
+     "end": 43.749
+    },
+    {
+     "w": "price.",
+     "start": 43.829,
+     "end": 44.459
+    },
+    {
+     "w": "Not",
+     "start": 44.619,
+     "end": 44.779
+    },
+    {
+     "w": "even",
+     "start": 44.859,
+     "end": 44.939
+    },
+    {
+     "w": "for",
+     "start": 45.019,
+     "end": 45.099
+    },
+    {
+     "w": "the",
+     "start": 45.179,
+     "end": 45.259
+    },
+    {
+     "w": "one",
+     "start": 45.339,
+     "end": 45.499
+    },
+    {
+     "w": "item",
+     "start": 45.579,
+     "end": 45.819
+    },
+    {
+     "w": "with",
+     "start": 45.899,
+     "end": 45.979
+    },
+    {
+     "w": "no",
+     "start": 46.059,
+     "end": 46.219
+    },
+    {
+     "w": "barcode.",
+     "start": 46.299,
+     "end": 47.059
+    },
+    {
+     "w": "You",
+     "start": 47.139,
+     "end": 47.219
+    },
+    {
+     "w": "just",
+     "start": 47.299,
+     "end": 47.379
+    },
+    {
+     "w": "beat",
+     "start": 47.459,
+     "end": 47.619
+    },
+    {
+     "w": "the",
+     "start": 47.659,
+     "end": 47.699
+    },
+    {
+     "w": "closed",
+     "start": 47.779,
+     "end": 48.099
+    },
+    {
+     "w": "door,",
+     "start": 48.259,
+     "end": 48.659
+    },
+    {
+     "w": "the",
+     "start": 48.699,
+     "end": 48.739
+    },
+    {
+     "w": "old",
+     "start": 48.819,
+     "end": 48.979
+    },
+    {
+     "w": "price,",
+     "start": 49.059,
+     "end": 49.619
+    },
+    {
+     "w": "the",
+     "start": 49.659,
+     "end": 49.699
+    },
+    {
+     "w": "smudge",
+     "start": 49.779,
+     "end": 50.259
+    },
+    {
+     "w": "and",
+     "start": 50.419,
+     "end": 50.579
+    },
+    {
+     "w": "the",
+     "start": 50.619,
+     "end": 50.659
+    },
+    {
+     "w": "beep.",
+     "start": 50.739,
+     "end": 51.159
+    },
+    {
+     "w": "All",
+     "start": 51.239,
+     "end": 51.319
+    },
+    {
+     "w": "it",
+     "start": 51.399,
+     "end": 51.479
+    },
+    {
+     "w": "took",
+     "start": 51.599,
+     "end": 51.719
+    },
+    {
+     "w": "was",
+     "start": 51.799,
+     "end": 51.879
+    },
+    {
+     "w": "an",
+     "start": 51.959,
+     "end": 52.039
+    },
+    {
+     "w": "echo,",
+     "start": 52.239,
+     "end": 52.599
+    },
+    {
+     "w": "an",
+     "start": 52.679,
+     "end": 52.759
+    },
+    {
+     "w": "address,",
+     "start": 52.839,
+     "end": 53.479
+    },
+    {
+     "w": "a",
+     "start": 53.559,
+     "end": 53.639
+    },
+    {
+     "w": "check",
+     "start": 53.719,
+     "end": 53.799
+    },
+    {
+     "w": "digit",
+     "start": 53.879,
+     "end": 54.279
+    },
+    {
+     "w": "and",
+     "start": 54.359,
+     "end": 54.439
+    },
+    {
+     "w": "a",
+     "start": 54.519,
+     "end": 54.599
+    },
+    {
+     "w": "tag",
+     "start": 54.759,
+     "end": 54.919
+    },
+    {
+     "w": "that",
+     "start": 54.999,
+     "end": 55.079
+    },
+    {
+     "w": "rings",
+     "start": 55.159,
+     "end": 55.399
+    },
+    {
+     "w": "at",
+     "start": 55.519,
+     "end": 55.639
+    },
+    {
+     "w": "one",
+     "start": 55.719,
+     "end": 55.879
+    },
+    {
+     "w": "note.",
+     "start": 56.039,
+     "end": 56.439
+    }
+   ]
+  }
+ ]
+}
