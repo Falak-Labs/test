@@ -1,4 +1,4 @@
-# Last posting run 2026-12-17T23:22:54+00:00
+# Last posting run 2026-12-18T01:43:49+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -369,9 +369,8 @@
 - ep194-shelflabel ar.youtube: on hold in posts/ep194-shelflabel.yml
 - ep195-mirage ar.youtube: on hold in posts/ep195-mirage.yml
 - ep195-mirage-q ar.youtube: on hold in posts/ep195-mirage-q.yml
-- ep195-mirage-q ar.tiktok: scheduled (Sat 19 Dec 00:30 UTC) id 6b246ed0c0c7ba1de160b8c5
 - ep196-barcode ar.youtube: on hold in posts/ep196-barcode.yml
-- ep196-barcode ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep196-barcode ar.tiktok: scheduled (Sat 19 Dec 09:30 UTC) id 6b248fd951188606e60761f4
 - ep197-autodoor en.youtube: on hold in posts/ep197-autodoor.yml
 - ep197-autodoor ar.youtube: on hold in posts/ep197-autodoor.yml
 - ep197-autodoor ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
