@@ -1,0 +1,42 @@
+episode: sm22                     # Survival Mode 22: You vs the Supermarket (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-19
+video:
+  en: media/sm22-en.mp4
+  ar: media/sm22-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the hub's desk rounds, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the desk releases them with
+# scripts/yt_desk.py release sm22 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Instagram: scripts/ig.py reads only posts/ep*.yml, so a released show post reaches TikTok only; see NIGHT_NOTES, Dec 10 show run.)
+# Arabic at 11:30 PT, not the usual 10:30: ep197-autodoor-q's Arabic TikTok already holds 18:30Z Dec 19 (10:30 PT), and level 1
+# of this episode is the same automatic door build.
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-19T20:15:00Z"      # 12:15 PT Sat Dec 19; the full video goes public on YouTube at 10:00 PT
+  title: "How Does a Shop Door Know You're Coming? 🛒 Survival Mode: You vs the Supermarket"
+  text: |
+    No staff. No cables. No help. 🛒
+    Level 1: The door. A shop door slides open before you even reach it. A box above it sends out radio waves and only cares about change: a wall's echo never changes, a walking person's does.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the closed door, the old price, the smudge or the beep? 👇
+  tags:
+    tiktok: "#survival #engineering #supermarket #howitworks #learnontiktok"
+    instagram: "#survival #engineering #supermarket #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-19T19:30:00Z"      # 11:30 PT Sat Dec 19 = 22:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "كيف باب المحل يعرف إنك جاي؟ 🛒 طور البقاء: أنت ضد السوبرماركت"
+  text:
+    default: |
+      بدون موظفين. بدون أسلاك. بدون مساعدة. 🛒
+      المرحلة الأولى: الباب. باب المحل ينفتح لك قبل ما توصله. الصندوق اللي فوقه يرسل موجات راديو ويهمه التغيير بس: صدى الجدار ثابت، واللي يمشي يتغير صداه.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يغلبك أول: الباب المسكّر، ولا السعر القديم، ولا الرقم الغلط، ولا الصفارة؟ 👇
+    tiktok: |
+      بدون موظفين. بدون أسلاك. بدون مساعدة. 🛒
+      المرحلة الأولى: الباب. باب المحل ينفتح لك قبل ما توصله. الصندوق اللي فوقه يرسل موجات راديو ويهمه التغيير بس: صدى الجدار ثابت، واللي يمشي يتغير صداه.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يغلبك أول: الباب المسكّر، ولا السعر القديم، ولا الرقم الغلط، ولا الصفارة؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #سوبرماركت #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #سوبرماركت #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

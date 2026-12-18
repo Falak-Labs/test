@@ -10,8 +10,8 @@ levels:
   - kit: autodoor
     music: desert
     color: "#7CE0A0"
-    shot: 3.0
-    still: 4.0
+    shot: 2.3                         # the door open with you glowing in it (2.0-3.0 s)
+    still: 2.6
     en: {world: "THE DOOR", boss: "THE CLOSED DOOR", sub: "RADIO ECHO  ·  INVISIBLE LIGHT", unlocked: "AN AUTOMATIC DOOR",
          stamp: "ECHO", chips: [["2000", "YEARS: DOORS BY FIRE"], ["2", "EYES: ECHO AND LIGHT"], ["1", "MAT FEELS YOUR WEIGHT"]]}
     ar: {world: "الباب", boss: "الباب المسكّر", sub: "صدى وضوء", unlocked: "باب أوتوماتيك",
@@ -19,7 +19,7 @@ levels:
   - kit: shelflabel
     music: oasis
     color: "#FFD23F"
-    shot: 3.0
+    shot: 1.5                         # the whole shelf of glowing price tags (1-5 s)
     still: 4.0
     en: {world: "THE SHELF", boss: "THE OLD PRICE", sub: "HUNDREDS OF TAGS", unlocked: "A SHELF LABEL",
          stamp: "OWN ADDRESS", chips: [["32,000+", "TAGS ON ONE NETWORK"], ["1", "PRICE TYPED ONCE"], ["0", "POWER TO HOLD A NUMBER"]]}
@@ -28,8 +28,8 @@ levels:
   - kit: barcode
     music: arctic
     color: "#FF8F6B"
-    shot: 3.0
-    still: 4.0
+    shot: 2.0                         # the big barcode with PRICE? under it (2-3 s)
+    still: 2.5
     en: {world: "THE TILL", boss: "THE SMUDGE", sub: "INK AND STRIPES", unlocked: "A BARCODE",
          stamp: "CHECK DIGIT", chips: [["1974", "FIRST SCAN: GUM"], ["1-4", "STEPS PER BAR"], ["1", "CHECK DIGIT"]]}
     ar: {world: "الكاشير", boss: "الرقم الغلط", sub: "حبر وخطوط", unlocked: "باركود",
@@ -37,8 +37,8 @@ levels:
   - kit: shopgate
     music: ondol
     color: "#B8A6FF"
-    shot: 3.0
-    still: 4.0
+    shot: 4.0                         # RING: the gate and the glowing tag in the bag (3.5-4.5 s)
+    still: 3.0
     en: {world: "THE GATE", boss: "THE BEEP", sub: "A TAG WITH NO BATTERY", unlocked: "A SECURITY GATE",
          stamp: "ONE NOTE", chips: [["8M", "RINGS A SECOND"], ["1964", "FIRST TAGS"], ["0", "BATTERIES IN THE TAG"]]}
     ar: {world: "البوابة", boss: "الصفارة", sub: "ملصق صغير", unlocked: "بوابة إنذار",
