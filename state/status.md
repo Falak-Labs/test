@@ -1,4 +1,4 @@
-# Post status 2026-12-18T05:33:16+00:00
+# Post status 2026-12-18T08:46:37+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -257,7 +257,7 @@
 | ep148-tapexray | en.instagram | not created |  |  |
 | ep148-tapexray | en.tiktok | sent |  | 2026-12-11T08:02:15.930Z https://www.tiktok.com/@congratsengineer/video/7717953493255965966?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep149-dashcam | ar.instagram | not created |  |  |
-| ep149-dashcam | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T06:30:00.000Z |
+| ep149-dashcam | ar.tiktok | sent |  | 2026-12-18T06:32:28.727Z https://tiktok.com/@kef.tenbeni/video/7720527591328795918 |
 | ep149-dashcam | en.instagram | not created |  |  |
 | ep149-dashcam | en.tiktok | sent |  | 2026-12-11T10:02:12.886Z https://www.tiktok.com/@congratsengineer/video/7717984185566203149?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep15-station | ar.instagram | sent |  | 2026-11-10T17:23:04.842Z https://www.instagram.com/reel/Dfkbb_4hmaw/ |
@@ -461,6 +461,7 @@
 | ep196-barcode | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-15T18:20:00.000Z |
 | ep197-autodoor | ar.tiktok | scheduled |  | 2026-12-19T12:30:00.000Z |
 | ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://www.tiktok.com/@congratsengineer/video/7719468537017896205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep198-irthermo | ar.tiktok | scheduled |  | 2026-12-19T15:30:00.000Z |
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://www.tiktok.com/@congratsengineer/video/7719499870427548941?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | en.youtube | sent |  | 2026-12-16T00:20:05.890Z https://www.youtube.com/shorts/SjpGYLrFSso |
 | ep199-abs | en.tiktok | sent |  | 2026-12-15T14:04:16.652Z https://www.tiktok.com/@congratsengineer/video/7719530833270377742?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -487,6 +488,7 @@
 | ep204-carwash | en.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | ar.instagram | not created |  |  |
+| ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
