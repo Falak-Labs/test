@@ -6,3 +6,7 @@ ep208 race #4: YELLOW beat RED and BLUE (both 1 ring away); 3 balls, 8 rings eac
 ep209 race #5: PURPLE beat ORANGE (1 ring away); 15 rings each (r0 70, dr 18), gap 34-46 deg; Beethoven, Fur Elise (configs kit/drawn/builds/b5,r5,p5.json)
 ep210 race #6: BLUE beat RED (1 ring away); 10 rings, gaps GROW outward ~22 -> 52 deg (r0 90, dr 26); Offenbach, Can-can (b6,r6,p6)
 ep211 race #7: GREEN beat PINK (1 ring away) and CYAN (2 away); 3 balls, 6 rings each, tiny gaps 16-22 deg (r0 90, dr 26); Mozart, Eine kleine Nachtmusik (b7,r7,p7)
+# HUB NOTE J styles from Dec 18 (rotate bridge / blueprint / sizes; never repeat a set). Scripts in kit/drawn/builds/epNNN_*.py, helpers kit/drawn/safe.py.
+ep212 bridge test #1: Pratt truss at dusk; loads CAR 1.5 t, ELEPHANT 6 t, FIRE TRUCK 20 t, BULLDOZER 49 t (Cat D9) hold; 74 SOLDIERS ~5 t marching in step break it by resonance (Broughton Suspension Bridge, England, 12 Apr 1831, 74 men, none killed; army breaks step since)
+ep213 guess the machine #1: STEAM TRAIN (first ran 21 Feb 1804, Penydarren, Wales, Trevithick) / TOWER CRANE (climbs itself one ~6 m mast section at a time) / SUBMARINE (Drebbel ~1620, rowed with oars, Thames)
+ep214 how big #1 (tallest machines): person 1.8 m, Bigfoot 5 4.72 m (3.05 m tires), Airbus A380 24.1 m, Space Shuttle stack 56 m (~27,870 km/h), Starship V3 124 m (tallest rocket), High Roller 167.6 m (1,120 riders), Ain Dubai 250 m (largest observation wheel)

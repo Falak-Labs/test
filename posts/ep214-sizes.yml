@@ -1,0 +1,40 @@
+episode: 214
+date: 2026-12-20
+video:
+  en: media/ep214-sizes-en.mp4
+  ar: media/ep214-sizes-ar.mp4
+# DRAWN style 3 "How big are machines?" zoom-out (HUB NOTE J; kit/drawn/builds/ep214_sizes.py). Hub midday run of Dec 18.
+# How Big? 1, tallest machines: person 1.8 m, Bigfoot 5 4.72 m, A380 24.1 m, Space Shuttle stack 56 m, Starship 124 m,
+# High Roller 167.6 m, Ain Dubai 250 m.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-20T19:00:00Z"    # 11:00 PT Sun Dec 20
+    tiktok: "2026-12-19T05:00:00Z"    # 21:00 PT Fri Dec 18, 2 h after 213's English TikTok
+  title: "How Big? #1: Is a rocket taller than a Ferris wheel? 📏"
+  text: |
+    How Big? 1: from you to a monster truck, an A380, the Space Shuttle, Starship and the biggest Ferris wheels on Earth. 📏
+    Guess how tall each one is before the number shows!
+    Which one shocked you? 👇
+  next: "Next: Bridge Test 2 🌉"
+  seo: "How Big? 1, a drawn size comparison of the tallest machines: a person, Bigfoot 5 monster truck, Airbus A380, Space Shuttle, SpaceX Starship, High Roller and Ain Dubai, all together at the end."
+  tags:
+    tiktok: "#engineering #sizecomparison #rocket #machines"
+    instagram: "#engineering #sizecomparison #rocket #machines"
+    youtube: "#engineering #sizecomparison #rocket"
+ar:
+  at:
+    default: "2026-12-20T14:00:00Z"    # 06:00 PT = 17:00 Riyadh Sun Dec 20 (Studio)
+    tiktok: "2026-12-22T03:30:00Z"    # 3 h after 213's Arabic TikTok
+  title: "كم حجمها؟ رقم 1: الصاروخ أطول ولا عجلة دبي؟ 📏"
+  text: |
+    كم حجمها؟ 1: منك إنت لشاحنة عملاقة، إيرباص A380، مكوك الفضاء، ستارشيب، وأكبر عجلات بالعالم. 📏
+    خمّن طول كل وحدة قبل لا يطلع الرقم!
+    مين فيهم صدمك أكثر؟ 👇
+  next: "الجاي: اختبار الجسر 2 🌉"
+  seo: "كم حجمها؟ 1: مقارنة أطوال أطول الآلات، إنسان وشاحنة بيغ فوت 5 وإيرباص A380 ومكوك الفضاء وستارشيب وهاي رولر وعين دبي، وكلهم مع بعض بالآخر."
+  tags:
+    tiktok: "#هندسة #مقارنة #صاروخ #عين_دبي"
+    instagram: "#هندسة #مقارنة #صاروخ #عين_دبي"
+    youtube: "#هندسة #مقارنة #صاروخ"
