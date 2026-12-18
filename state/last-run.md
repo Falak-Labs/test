@@ -1,4 +1,4 @@
-# Last posting run 2026-12-18T05:21:42+00:00
+# Last posting run 2026-12-18T05:33:00+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -372,7 +372,6 @@
 - ep196-barcode ar.youtube: on hold in posts/ep196-barcode.yml
 - ep197-autodoor en.youtube: on hold in posts/ep197-autodoor.yml
 - ep197-autodoor ar.youtube: on hold in posts/ep197-autodoor.yml
-- ep197-autodoor ar.tiktok: scheduled (Sat 19 Dec 12:30 UTC) id 6b24c2e91944729d88af1e6e
 - ep198-irthermo ar.youtube: on hold in posts/ep198-irthermo.yml
 - ep198-irthermo ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep199-abs ar.youtube: on hold in posts/ep199-abs.yml
@@ -419,4 +418,4 @@
 - ep211-race7 ar.youtube: on hold in posts/ep211-race7.yml
 - ep211-race7 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
