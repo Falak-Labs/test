@@ -1,0 +1,40 @@
+episode: 212
+date: 2026-12-20
+video:
+  en: media/ep212-bridge-en.mp4
+  ar: media/ep212-bridge-ar.mp4
+# DRAWN style 1 "Which one breaks the bridge?" (HUB NOTE J; kit/drawn/builds/ep212_bridge.py). Hub midday run of Dec 18.
+# Bridge Test 1: car, elephant, fire truck, 49 t bulldozer all cross; 74 soldiers marching in step (~5 t) make it resonate and fall
+# (Broughton Suspension Bridge, England, 1831). YouTube in Studio through the desk in both languages; Arabic Instagram held.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-20T14:00:00Z"    # 06:00 PT Sun Dec 20
+    tiktok: "2026-12-19T01:00:00Z"    # 17:00 PT Fri Dec 18, 20 h after 211's English TikTok
+  title: "Bridge Test #1: Which one breaks it? 🌉"
+  text: |
+    Bridge Test 1: a car, an elephant, a fire truck, a 49-ton bulldozer... and 74 soldiers. Only one breaks the bridge. 🌉
+    Guess 1 to 5 in the comments before it breaks!
+    It really happened: England, 1831. 👇
+  next: "Next: Guess the Machine 1 🔧"
+  seo: "Bridge Test 1, drawn bridge stress test: a car, an elephant, a fire truck and a 49 ton bulldozer cross a truss bridge, then 74 soldiers marching in step make it resonate and collapse, like the Broughton Suspension Bridge in 1831."
+  tags:
+    tiktok: "#engineering #bridge #physics #satisfying"
+    instagram: "#engineering #bridge #physics #satisfying"
+    youtube: "#engineering #bridge #physics"
+ar:
+  at:
+    default: "2026-12-20T08:00:00Z"    # 00:00 PT = 11:00 Riyadh Sun Dec 20 (Studio)
+    tiktok: "2026-12-21T21:30:00Z"    # 6 h after 211's Arabic TikTok
+  title: "اختبار الجسر رقم 1: مين بيكسره؟ 🌉"
+  text: |
+    اختبار الجسر 1: سيارة، فيل، سيارة إطفاء، جرافة 49 طن... و74 جندي. واحد بس يكسر الجسر. 🌉
+    خمّن من 1 لـ 5 في التعليقات قبل لا ينكسر!
+    القصة صارت جد: إنجلترا 1831. 👇
+  next: "الجاي: خمّن الآلة 1 🔧"
+  seo: "اختبار الجسر 1: سيارة وفيل وسيارة إطفاء وجرافة 49 طن يعبرون جسر، وبعدين 74 جندي ماشيين على نفس الخطوة يهزّونه لين ينهار، مثل جسر بروتون في إنجلترا سنة 1831."
+  tags:
+    tiktok: "#هندسة #جسر #فيزياء #تحدي"
+    instagram: "#هندسة #جسر #فيزياء #تحدي"
+    youtube: "#هندسة #جسر #فيزياء"
