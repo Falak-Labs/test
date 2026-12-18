@@ -1,4 +1,4 @@
-# Post status 2026-12-18T15:09:34+00:00
+# Post status 2026-12-18T15:35:30+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -447,7 +447,7 @@
 | ep192-popbag | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T00:30:00.000Z |
 | ep192-popbag | en.tiktok | sent |  | 2026-12-15T00:02:48.511Z https://www.tiktok.com/@congratsengineer/video/7719314269971434765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep192-popbag | en.youtube | sent |  | 2026-12-14T00:02:00.138Z https://www.youtube.com/shorts/qlvTEK1Uc8g |
-| ep193-battgauge | ar.tiktok | scheduled |  | 2026-12-18T15:30:00.000Z |
+| ep193-battgauge | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T15:30:00.000Z |
 | ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://www.tiktok.com/@congratsengineer/video/7719344989116943630?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | ar.tiktok | scheduled |  | 2026-12-18T18:30:00.000Z |
@@ -459,6 +459,7 @@
 | ep196-barcode | ar.tiktok | scheduled |  | 2026-12-19T09:30:00.000Z |
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://www.tiktok.com/@congratsengineer/video/7719437592395074829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep196-barcode | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-15T18:20:00.000Z |
+| ep197-autodoor-q | ar.tiktok | scheduled |  | 2026-12-19T18:30:00.000Z |
 | ep197-autodoor | ar.tiktok | scheduled |  | 2026-12-19T12:30:00.000Z |
 | ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://www.tiktok.com/@congratsengineer/video/7719468537017896205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | ar.tiktok | scheduled |  | 2026-12-19T15:30:00.000Z |
