@@ -19,6 +19,15 @@
    "link": "https://www.instagram.com/reel/DhEHpo7KbxT/",
    "sentAt": "2026-12-17T21:15:23+00:00",
    "dueAt": "2026-12-17T14:00:00+00:00"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18135575644835544",
+   "link": "https://www.instagram.com/reel/DhFH2_Xz5hM/",
+   "sentAt": "2026-12-18T06:36:10+00:00",
+   "dueAt": "2026-12-17T19:00:00+00:00"
   }
  }
 }
