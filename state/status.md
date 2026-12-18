@@ -1,4 +1,4 @@
-# Post status 2026-12-18T13:09:51+00:00
+# Post status 2026-12-18T15:09:34+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -477,6 +477,7 @@
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://www.tiktok.com/@congratsengineer/video/7719562079736204558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep200-keytag | en.youtube | sent |  | 2026-12-17T00:31:11.293Z https://www.youtube.com/shorts/A2i3OMVFbXQ |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://www.tiktok.com/@congratsengineer/video/7719593178101320974?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep202-coin | en.instagram | not created |  |  |
 | ep202-coin | en.tiktok | sent |  | 2026-12-15T22:01:45.503Z https://www.tiktok.com/@congratsengineer/video/7719654164376112398?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep202-race | en.instagram | not created |  |  |
 | ep202-race | en.tiktok | sent |  | 2026-12-16T23:02:20.893Z https://tiktok.com/@congratsengineer/video/7720040865904758029 |
