@@ -2,7 +2,7 @@
 blurred copy of itself, after a 4-second drawn intro that names this compilation's lessons. Ahmad's pace of Dec 15
 2026: every YouTube channel posts 2 long videos a day. Each long gets its own number, set and order of lessons.
 
-usage: python3 mklong2.py <ma|pa> <work_dir> --pick         choose the next lessons (least used first), build, record
+usage: python3 mklong2.py <ma|pa> <work_dir> --pick [--no-wheel] choose the next lessons (least used first), build, record
        python3 mklong2.py <ma|pa> <work_dir> <no> <ep> ...    build exactly these (e.g. 23 05 41 70)
 The Shorts come from the yallah-media branch. Writes <work_dir>/yallah-say-<d>-long<no>.mp4 and long<no>.json
 (title, description with chapters, lessons). --pick records the long in yallah/state/longs.json (commit it)."""
@@ -60,6 +60,8 @@ if "--pick" in sys.argv:
     for L in state[d]:
         for e in L["lessons"]:
             uses[e] = uses.get(e, 0) + 1
+    if "--no-wheel" in sys.argv:      # Ahmad retired the wheel style on Dec 18: longs use the old-style lessons only
+        have = [e for e in have if json.load(open(os.path.join(YS, "lessons", e + ".json"), encoding="utf-8")).get("kind") != "wheel"]
     pool = sorted(have, key=lambda e: (uses.get(e, 0), int(e)))
     pick, total, prev = [], 0.0, {tuple(sorted(L["lessons"])) for L in state[d]}
     for e in pool:
