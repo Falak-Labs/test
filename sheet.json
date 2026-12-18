@@ -1,0 +1,52 @@
+{
+ "sm22-en-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm22-en-full.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "full",
+  "title": "Survival Mode: You vs the Supermarket 🛒 Door, Shelf, Barcode + Gate",
+  "desc": "No staff. No cables. No help. Four machines in one supermarket, and you beat them with an echo, an address, a check digit and a tag that rings at one note.\n\n0:00 No staff. No cables. No help.\n0:12 Level 1: an automatic door\n1:21 Level 2: a smart shelf label\n2:32 Level 3: a barcode at the till\n3:43 Final level: a shop security gate\n4:50 Results\n\nEvery level is a real build. An automatic door listens for a changing radio echo, and a second eye of invisible light keeps it open while you stand there. A shelf label is a tiny e-paper screen with its own address, and one Bluetooth setup can address more than thirty-two thousand tags.\nA barcode holds only a product number, never the price; the first item scanned at a real shop till was a pack of gum, in June 1974. A shop gate's tag has no battery: it rings back at one note, about eight million times a second, until the till silences it.\n\nNew episode every day. Subscribe, or the boss wins.\n#engineering #survival #howitworks",
+  "date": "Dec 19, 2026",
+  "time": "10:00 AM",
+  "utc": "2026-12-19T18:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm22-en-thumb.jpg"
+ },
+ "sm22-en-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm22-en.mp4",
+  "channel": "Congrats Engineer",
+  "channel_id": "UCDkfxHa7q5Ea0OoiSSi8DHA",
+  "language": "English",
+  "kind": "short",
+  "title": "How Does a Shop Door Know You're Coming? 🛒 Survival Mode",
+  "desc": "Level 1 of 4: The door. A shop door slides open before you even reach it, so how does it know? It listens for an echo that changes, and walls never change.\nThe full episode with all four levels is on this channel: \"Survival Mode: You vs the Supermarket\".\n#Shorts #engineering #survival",
+  "date": "Dec 19, 2026",
+  "time": "12:15 PM",
+  "utc": "2026-12-19T20:15Z"
+ },
+ "sm22-ar-full": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm22-ar-full.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "full",
+  "title": "طور البقاء: أنت ضد السوبرماركت 🛒 باب ورف وباركود وبوابة",
+  "desc": "بدون موظفين. بدون أسلاك. بدون مساعدة. أربع آلات في سوبرماركت واحد، وأنت تهزمها بصدى وعنوان ورقم تحقق وملصق يرنّ بنغمة وحدة.\n\n0:00 بدون موظفين وبدون أسلاك وبدون مساعدة\n0:14 المرحلة الأولى: باب أوتوماتيك\n1:22 المرحلة الثانية: بطاقة سعر ذكية\n2:33 المرحلة الثالثة: الباركود عند الكاشير\n3:45 المرحلة الأخيرة: بوابة إنذار المحلات\n4:57 النتيجة\n\nكل مرحلة بناء حقيقي. الباب الأوتوماتيك يسمع صدى الراديو لما يتغير، وعين ثانية بضوء ما نشوفه تخليه مفتوح طول ما أنت واقف. وبطاقة الرف شاشة ورق إلكتروني لها عنوان خاص، وشبكة بلوتوث وحدة تقدر تعطي أكثر من اثنين وثلاثين ألف بطاقة عناوينها.\nوالباركود فيه رقم المنتج بس، مو السعر، وأول باركود قراه كاشير كان على علبة علك سنة 1974. وملصق بوابة المحل بدون بطارية: يرد بنغمة وحدة، تقريبا ثمانية ملايين مرة في الثانية، لين يسكته الكاشير.\n\nحلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.\n#هندسة #طور_البقاء #كيف_تنبني",
+  "date": "Dec 19, 2026",
+  "time": "9:00 AM",
+  "utc": "2026-12-19T17:00Z",
+  "thumb": "https://raw.githubusercontent.com/Falak-Labs/test/show/sm22-ar-thumb.jpg"
+ },
+ "sm22-ar-short": {
+  "url": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/sm22-ar.mp4",
+  "channel": "Kef Tenbeni",
+  "channel_id": "UC8qDuZpMDQXRrowaNp29vow",
+  "language": "Arabic",
+  "kind": "short",
+  "title": "كيف باب المحل يعرف إنك جاي؟ 🛒 طور البقاء",
+  "desc": "المرحلة الأولى من أربع: الباب. باب المحل ينفتح لك قبل ما توصله، طيب كيف يعرف؟ يسمع صدى يتغير، والجدار صداه ثابت.\nالحلقة الكاملة بالمراحل الأربع على القناة: \"طور البقاء: أنت ضد السوبرماركت\".\n#Shorts #هندسة #طور_البقاء",
+  "date": "Dec 19, 2026",
+  "time": "10:30 AM",
+  "utc": "2026-12-19T18:30Z"
+ }
+}
