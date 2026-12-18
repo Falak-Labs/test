@@ -1,4 +1,4 @@
-# Post status 2026-12-18T10:59:26+00:00
+# Post status 2026-12-18T13:09:51+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -225,7 +225,7 @@
 | ep140-cabinlights | en.instagram | not created |  |  |
 | ep140-cabinlights | en.tiktok | sent |  | 2026-12-10T06:35:56.556Z https://www.tiktok.com/@congratsengineer/video/7717560177251126542?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep141-contrail | ar.instagram | not created |  |  |
-| ep141-contrail | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T12:30:00.000Z |
+| ep141-contrail | ar.tiktok | sent |  | 2026-12-18T12:34:01.099Z https://tiktok.com/@kef.tenbeni/video/7720621075142315278 |
 | ep141-contrail | en.instagram | not created |  |  |
 | ep141-contrail | en.tiktok | sent |  | 2026-12-10T06:35:56.417Z https://www.tiktok.com/@congratsengineer/video/7717560022133181710?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep142-stethoscope | ar.instagram | not created |  |  |
@@ -473,6 +473,7 @@
 | ep20-racecar | en.instagram | sent |  | 2026-11-10T18:10:57.646Z https://www.instagram.com/reel/DfkhJFaBc-S/ |
 | ep20-racecar | en.tiktok | sent |  | 2026-11-12T02:21:47.864Z https://www.tiktok.com/@congratsengineer/video/7707104013971410190?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | en.youtube | sent |  | 2026-11-11T18:20:06.913Z https://www.youtube.com/shorts/bpjcPQGFwpU |
+| ep200-keytag | ar.tiktok | scheduled |  | 2026-12-20T00:30:00.000Z |
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://www.tiktok.com/@congratsengineer/video/7719562079736204558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep200-keytag | en.youtube | sent |  | 2026-12-17T00:31:11.293Z https://www.youtube.com/shorts/A2i3OMVFbXQ |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://www.tiktok.com/@congratsengineer/video/7719593178101320974?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
