@@ -1,4 +1,4 @@
-# Post status 2026-12-18T17:47:25+00:00
+# Post status 2026-12-18T19:46:00+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -450,7 +450,7 @@
 | ep193-battgauge | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T15:30:00.000Z |
 | ep193-battgauge | en.tiktok | sent |  | 2026-12-15T02:03:01.684Z https://www.tiktok.com/@congratsengineer/video/7719344989116943630?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
-| ep194-shelflabel | ar.tiktok | scheduled |  | 2026-12-18T18:30:00.000Z |
+| ep194-shelflabel | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T18:30:00.000Z |
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://www.tiktok.com/@congratsengineer/video/7719375809403751693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep195-mirage-q | ar.tiktok | scheduled |  | 2026-12-19T00:30:00.000Z |
 | ep195-mirage | ar.tiktok | scheduled |  | 2026-12-18T21:30:00.000Z |
@@ -477,6 +477,7 @@
 | ep200-keytag | ar.tiktok | scheduled |  | 2026-12-20T00:30:00.000Z |
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://www.tiktok.com/@congratsengineer/video/7719562079736204558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep200-keytag | en.youtube | sent |  | 2026-12-17T00:31:11.293Z https://www.youtube.com/shorts/A2i3OMVFbXQ |
+| ep201-handdryer | ar.tiktok | scheduled |  | 2026-12-20T03:30:00.000Z |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://www.tiktok.com/@congratsengineer/video/7719593178101320974?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep202-coin | en.instagram | not created |  |  |
 | ep202-coin | en.tiktok | sent |  | 2026-12-15T22:01:45.503Z https://www.tiktok.com/@congratsengineer/video/7719654164376112398?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -508,6 +509,9 @@
 | ep21-cruise | en.youtube | sent |  | 2026-11-12T22:01:02.256Z https://www.youtube.com/shorts/rZJXBckNN4Q |
 | ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://tiktok.com/@congratsengineer/video/7720504439764798733 |
+| ep212-bridge | en.tiktok | scheduled |  | 2026-12-19T01:00:00.000Z |
+| ep213-blueprint | en.tiktok | scheduled |  | 2026-12-19T03:00:00.000Z |
+| ep214-sizes | en.tiktok | scheduled |  | 2026-12-19T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.youtube | sent |  | 2026-11-12T19:01:52.056Z https://www.youtube.com/shorts/ASZ-gewifFk |

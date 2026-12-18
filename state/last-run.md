@@ -1,4 +1,4 @@
-# Last posting run 2026-12-18T17:47:07+00:00
+# Last posting run 2026-12-18T19:41:20+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -378,7 +378,7 @@
 - ep197-autodoor-q ar.youtube: on hold in posts/ep197-autodoor-q.yml
 - ep201-handdryer en.youtube: on hold in posts/ep201-handdryer.yml
 - ep201-handdryer ar.youtube: on hold in posts/ep201-handdryer.yml
-- ep201-handdryer ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep201-handdryer ar.tiktok: scheduled (Sun 20 Dec 03:30 UTC) id 6b258c6481f4f96425e61333
 - ep202-suitcase en.youtube: on hold in posts/ep202-suitcase.yml
 - ep202-suitcase ar.youtube: on hold in posts/ep202-suitcase.yml
 - ep202-suitcase ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -413,5 +413,18 @@
 - ep211-race7 en.youtube: on hold in posts/ep211-race7.yml
 - ep211-race7 ar.youtube: on hold in posts/ep211-race7.yml
 - ep211-race7 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ep212-bridge en.youtube: on hold in posts/ep212-bridge.yml
+-   note: GitHub Pages is not serving media/ep212-bridge-en.mp4; using the raw GitHub link
+- ep212-bridge en.tiktok: scheduled (Sat 19 Dec 01:00 UTC) id 6b258d562b182f5020c2c8ee
+- ep212-bridge ar.youtube: on hold in posts/ep212-bridge.yml
+- ep212-bridge ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep213-blueprint en.youtube: on hold in posts/ep213-blueprint.yml
+- ep213-blueprint en.tiktok: scheduled (Sat 19 Dec 03:00 UTC) id 6b258d6b6fd6c774bcc5f9c7
+- ep213-blueprint ar.youtube: on hold in posts/ep213-blueprint.yml
+- ep213-blueprint ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep214-sizes en.youtube: on hold in posts/ep214-sizes.yml
+- ep214-sizes en.tiktok: scheduled (Sat 19 Dec 05:00 UTC) id 6b258d6c582f23ac1b02bfe4
+- ep214-sizes ar.youtube: on hold in posts/ep214-sizes.yml
+- ep214-sizes ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
