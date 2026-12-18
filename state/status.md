@@ -1,4 +1,4 @@
-# Post status 2026-12-18T01:44:08+00:00
+# Post status 2026-12-18T03:10:13+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -497,7 +497,7 @@
 | ep21-cruise | en.instagram | sent |  | 2026-11-12T14:02:59.889Z https://www.instagram.com/reel/DfpORhEtKwW/ |
 | ep21-cruise | en.tiktok | sent |  | 2026-11-12T14:03:28.997Z https://www.tiktok.com/@congratsengineer/video/7707284566070889741?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | en.youtube | sent |  | 2026-11-12T22:01:02.256Z https://www.youtube.com/shorts/rZJXBckNN4Q |
-| ep210-race6 | en.tiktok | scheduled |  | 2026-12-18T03:00:00.000Z |
+| ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
 | ep211-race7 | en.tiktok | scheduled |  | 2026-12-18T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
