@@ -1,19 +1,31 @@
 {
  "targets": {
   "ma.instagram": {
-   "error": "Invalid post: Video could not be read from its URL.",
-   "tries": 1,
-   "at": "2026-12-18T01:30:15+00:00"
+   "id": "6b24910bc0c7ba1de16c9063",
+   "channel": "6b02347bece6dfde5f4e33e8",
+   "service": "instagram",
+   "status": "scheduled",
+   "dueAt": "2026-12-18T18:31:32.000Z",
+   "planned": "2026-12-18T18:30:00+00:00",
+   "created": "2026-12-18T01:48:47+00:00"
   },
   "ma.tiktok": {
-   "error": "Invalid post: Video could not be read from its URL.",
-   "tries": 1,
-   "at": "2026-12-18T01:30:15+00:00"
+   "id": "6b24910bc0c7ba1de16c9065",
+   "channel": "6b0259038541f09ecb5d0742",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-18T23:00:30.000Z",
+   "planned": "2026-12-18T23:00:00+00:00",
+   "created": "2026-12-18T01:48:47+00:00"
   },
   "pa.tiktok": {
-   "error": "Invalid post: Video could not be read from its URL.",
-   "tries": 1,
-   "at": "2026-12-18T01:30:15+00:00"
+   "id": "6b24910c1944729d889fe17a",
+   "channel": "6b0256a78541f09ecb5cf94e",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-18T16:02:57.000Z",
+   "planned": "2026-12-18T18:00:00+02:00",
+   "created": "2026-12-18T01:48:47+00:00"
   }
  }
 }
