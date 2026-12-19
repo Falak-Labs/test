@@ -1,4 +1,4 @@
-# Post status 2026-12-19T18:26:27+00:00
+# Post status 2026-12-19T19:56:11+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -459,7 +459,7 @@
 | ep196-barcode | ar.tiktok | sent |  | 2026-12-19T09:31:17.036Z https://tiktok.com/@kef.tenbeni/video/7720944949717503246 |
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://www.tiktok.com/@congratsengineer/video/7719437592395074829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep196-barcode | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-15T18:20:00.000Z |
-| ep197-autodoor-q | ar.tiktok | scheduled |  | 2026-12-19T18:30:00.000Z |
+| ep197-autodoor-q | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-19T18:30:00.000Z |
 | ep197-autodoor | ar.tiktok | sent |  | 2026-12-19T12:31:48.235Z https://tiktok.com/@kef.tenbeni/video/7720991476796116238 |
 | ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://www.tiktok.com/@congratsengineer/video/7719468537017896205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-19T15:30:00.000Z |
@@ -501,6 +501,7 @@
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
+| ep206-race2 | ar.tiktok | scheduled |  | 2026-12-21T00:30:00.000Z |
 | ep206-race2 | en.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
 | ep207-race3 | ar.instagram | not created |  |  |
