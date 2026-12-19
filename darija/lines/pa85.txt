@@ -1,0 +1,12 @@
+# Yallah Say, episode 85 (pa): five phrases, quiz, hard word (Paper) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Paper: P مش B! كيف؟ ضلك للآخر!
+T | p01t | أعطيني ورق!
+T | p02t | ورق لو سمحت!
+T | p03t | بحب أرسم!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Paper.
+T | w6 | Good job! Paper!
+T | v2 | بدي شوية ورق.
+T | Tsl | Pay... per.
