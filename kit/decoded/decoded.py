@@ -9,7 +9,8 @@
 #
 # A build file sits in builds/<slug>/ next to <slug>-<lang>.mp3 and <slug>-<lang>.words.json ([[word, start, end], ...],
 # the word times the ElevenLabs MCP returns). It defines, and may use every helper below:
-#   ANCHORS = {'en': [...], 'ar': [...]}  first word of each scene (searched in order, startswith)
+#   ANCHORS = {'en': [...], 'ar': [...]}  first word of each scene (searched in order after the previous anchor, startswith),
+#             or its word index (int) when a word repeats inside the scene before
 #   EVENTS  = {'en': {name: word}, 'ar': {...}}  -> EVT[name] = start time of that word (after the first scene)
 #   MERGE   = {'ar': [(first_word, n_words, 'shown')]}  caption tokens to merge (numbers said as words, "آي بي إم")
 #   LABELS  = {'en': {...}, 'ar': {...}}  -> L[key]
@@ -190,7 +191,7 @@ SCENES = []; MATI = []; ANCHORS = {}; EVENTS = {}; MERGE = {}; LABELS = {}; sfx 
 exec(compile(open(BUILD).read(), BUILD, 'exec'), globals())
 L = LABELS.get(LANG, {})
 ai = []; _p = 0
-for a in ANCHORS[LANG]: _p = find(a, _p); ai.append(_p)
+for a in ANCHORS[LANG]: _p = a if isinstance(a, int) else find(a, _p + (1 if ai else 0)); ai.append(_p)   # word, or word index
 assert len(ai) == len(SCENES) == len(MATI), (len(ai), len(SCENES), len(MATI))
 SC = [max(0, ST[i] - 0.12) for i in ai] + [END + 1.9]
 SC[0] = 0
