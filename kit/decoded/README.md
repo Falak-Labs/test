@@ -1,0 +1,34 @@
+# Build-It "decoded" cartoon videos (Ahmad's choice, Dec 19 2026)
+
+Ahmad sent a TikTok of @theworlddcd (The World Decoded) and wrote "For build it and kef… Lets try this style more fun".
+After the bubble wrap pilot: "Yes I like it , everyday day we gonna have 3 short more then 1 min like those and one long
+5 mins you figure it out. Have a team that's gives ideas of new topics".
+
+## Every day, per language (EN @congratsengineer, AR @kef.tenbeni)
+- 3 Shorts, each MORE than 60 s (aim 65-80 s; the pilot was 54 s EN, too short). One topic each from TOPICS.md.
+- 1 long of about 5 min: `long.py` joins 4-5 stories (made with `--story`) with an intro card, numbered chapter cards
+  and a follow card. At least 2 stories in each long are NEW (made for the long); the rest may be earlier decoded
+  Shorts. Never the same set or order twice (YouTube's inauthentic-content rule). Log it in routines/LONGS.md.
+
+## Making one story
+1. Pick the top `todo` row of TOPICS.md, check the fact on the web (mark doubtful ones "legend says").
+2. Script: hook in the first sentence (the surprise), then the story, then 3-5 making steps, then a twist fact, then the
+   follow line ("Follow to see how everyday things are made." / "تابعنا عشان تعرف كيف تنصنع الأشياء اللي حولك.").
+   EN about 170-200 words. AR: Mansour's white Saudi dialect with easy words, no fusha (voices.yml).
+3. Voice: ElevenLabs MCP creative_generate_speech, eleven_v4, generations_count 1, never a retry. EN Timothy
+   lfBVYbXnblkOddWFfEIg, AR Mansour 5HAezIQAaoSgJypcI0NP. creative_get_flow_run_status gives media[0].words: save them
+   as builds/<slug>/<slug>-<lang>.words.json ([[text, start, end], ...]). Download the mp3 from fallback_download_url
+   (storage.googleapis.com is reachable) to builds/<slug>/<slug>-<lang>.mp3. About 400 credits a language.
+4. Copy builds/bubblewrap/bubblewrap.py to builds/<slug>/<slug>.py and draw NEW scenes for the new object: one scene
+   per sentence group (ANCHORS = first word of each scene, both languages), EVENTS for the moments a sound or stamp
+   must land on, LABELS for the chunky words, MERGE for Arabic numbers said as words. Reuse the engine helpers
+   (T.ell/rr/poly/thick/text, person, hand, burst, stamp, label, follow_card) and keep the cozy workshop.
+5. Check stills first (`python3 decoded.py builds/<slug>/<slug>.py en 1 10 20 30 ...` -> /home/user/draw/*.png):
+   captions readable, nothing important right of x 760 below y 860 on screen, the object fills the frame, Arabic joined.
+6. Render: `python3 decoded.py builds/<slug>/<slug>.py en` and `... ar` (~1 min each on 4 cores, about -14 LUFS).
+   For a long: add `--story` (drops the follow ending), then
+   `python3 long.py en "<title>" /home/user/draw/<long>.mp4 a-en-story.mp4 "<name>" b-en-story.mp4 "<name>" ...`.
+
+## Notes
+- Engine: decoded.py (2x supersampled PIL frames, 4 processes, ffmpeg). It needs kit/drawn/safe.py and kit/fonts.
+- The bed is synthesized (key changes per build); pops, thuds, dings and hums come from the build's sfx().
