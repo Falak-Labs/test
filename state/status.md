@@ -1,4 +1,4 @@
-# Post status 2026-12-19T19:56:11+00:00
+# Post status 2026-12-19T20:08:27+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -525,6 +525,9 @@
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://tiktok.com/@congratsengineer/video/7720844711228968223 |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://tiktok.com/@congratsengineer/video/7720875476474006798 |
 | ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
+| ep216-playdoh | en.tiktok | scheduled |  | 2026-12-20T01:00:00.000Z |
+| ep217-postit | en.tiktok | scheduled |  | 2026-12-20T03:00:00.000Z |
+| ep218-velcro | en.tiktok | scheduled |  | 2026-12-20T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.youtube | sent |  | 2026-11-12T19:01:52.056Z https://www.youtube.com/shorts/ASZ-gewifFk |
