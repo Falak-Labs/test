@@ -9,9 +9,9 @@ video:
 # (Instagram: scripts/ig.py reads only posts/ep*.yml, so a released show post reaches TikTok only; see NIGHT_NOTES, Dec 10 show run.)
 # Arabic at 11:30 PT, not the usual 10:30: ep197-autodoor-q's Arabic TikTok already holds 18:30Z Dec 19 (10:30 PT), and level 1
 # of this episode is the same automatic door build.
-hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+hold: [en.youtube, ar.youtube]    # the TikTok and Instagram posts were released after the YouTube uploads
 en:
-  at: "2026-12-19T20:15:00Z"      # 12:15 PT Sat Dec 19; the full video goes public on YouTube at 10:00 PT
+  at: "2026-12-20T02:15:00Z"      # 18:15 PT Sat Dec 19 (released late by the desk at 1:30 PM PT; was 12:15 PT)
   title: "How Does a Shop Door Know You're Coming? 🛒 Survival Mode: You vs the Supermarket"
   text: |
     No staff. No cables. No help. 🛒
@@ -23,7 +23,7 @@ en:
     instagram: "#survival #engineering #supermarket #howitworks #science"
     youtube: "#survival #engineering"
 ar:
-  at: "2026-12-19T19:30:00Z"      # 11:30 PT Sat Dec 19 = 22:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  at: "2026-12-20T12:30:00Z"      # 04:30 PT Sun Dec 20 = 15:30 Riyadh (released late; free gap in the Arabic TikTok chain)
   title: "كيف باب المحل يعرف إنك جاي؟ 🛒 طور البقاء: أنت ضد السوبرماركت"
   text:
     default: |
