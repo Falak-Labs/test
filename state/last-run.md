@@ -1,4 +1,4 @@
-# Last posting run 2026-12-19T00:43:04+00:00
+# Last posting run 2026-12-19T01:49:20+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -380,7 +380,6 @@
 - ep201-handdryer ar.youtube: on hold in posts/ep201-handdryer.yml
 - ep202-suitcase en.youtube: on hold in posts/ep202-suitcase.yml
 - ep202-suitcase ar.youtube: on hold in posts/ep202-suitcase.yml
-- ep202-suitcase ar.tiktok: scheduled (Sun 20 Dec 09:30 UTC) id 6b25d31b47b676a5063dcabb
 - ep202-coin en.youtube: on hold in posts/ep202-coin.yml
 - ep203-letter en.youtube: on hold in posts/ep203-letter.yml
 - ep203-letter ar.youtube: on hold in posts/ep203-letter.yml
@@ -426,4 +425,4 @@
 - sm22 ar.youtube: on hold in posts/sm22.yml
 - sm22 ar.tiktok: on hold in posts/sm22.yml
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

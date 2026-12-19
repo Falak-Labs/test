@@ -1,4 +1,4 @@
-# Post status 2026-12-19T00:43:18+00:00
+# Post status 2026-12-19T01:49:34+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -512,7 +512,7 @@
 | ep21-cruise | en.youtube | sent |  | 2026-11-12T22:01:02.256Z https://www.youtube.com/shorts/rZJXBckNN4Q |
 | ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://tiktok.com/@congratsengineer/video/7720504439764798733 |
-| ep212-bridge | en.tiktok | scheduled |  | 2026-12-19T01:00:00.000Z |
+| ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://tiktok.com/@congratsengineer/video/7720813755931577613 |
 | ep213-blueprint | en.tiktok | scheduled |  | 2026-12-19T03:00:00.000Z |
 | ep214-sizes | en.tiktok | scheduled |  | 2026-12-19T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
