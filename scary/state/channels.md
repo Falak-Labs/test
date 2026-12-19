@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-19T09:32:51+00:00
+# Yallah Say Buffer channels, checked 2026-12-19T17:17:45+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -50,7 +50,7 @@
 - borley-p3-en en.instagram: sent, sent 2026-12-03T00:09:32.761Z, https://www.instagram.com/reel/DgdzdZhSW4y/
 - borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://www.tiktok.com/@thedarktoldme/video/7714862070830730509
 - chat-babysit-en en.tiktok: sent, sent 2026-12-18T21:05:50.006Z, https://tiktok.com/@thedarktoldme/video/7720752979913084174
-- chat-doorbell-en en.tiktok: scheduled, due 2026-12-19T17:01:05.000Z
+- chat-doorbell-en en.tiktok: sent, sent 2026-12-19T17:10:48.082Z, https://tiktok.com/@thedarktoldme/video/7721063470300515598
 - chat-drivethru-en en.tiktok: scheduled, due 2026-12-20T21:00:31.000Z
 - chat-elevator-en en.tiktok: scheduled, due 2026-12-20T17:01:52.000Z
 - chat-gas-en en.tiktok: sent, sent 2026-12-19T00:06:42.352Z, https://tiktok.com/@thedarktoldme/video/7720799347947916558
@@ -251,7 +251,7 @@
 - chat-grandpa-ar ar.tiktok: scheduled, due 2026-12-19T20:01:27.000Z
 - chat-guard-ar ar.tiktok: scheduled, due 2026-12-20T20:02:17.000Z
 - chat-istiraha-ar ar.tiktok: scheduled, due 2026-12-19T17:32:22.000Z
-- chat-nurse-ar ar.tiktok: scheduled, due 2026-12-19T15:01:53.000Z
+- chat-nurse-ar ar.tiktok: sent, sent 2026-12-19T15:09:57.703Z, https://tiktok.com/@thedarktoldmear/video/7721032018506697998
 - chat-office-ar ar.tiktok: sent, sent 2026-12-18T20:09:03.617Z, https://tiktok.com/@thedarktoldmear/video/7720738095980645645
 - chellah-p1-ar ar.instagram: sent, sent 2026-12-11T15:14:10.741Z, https://www.instagram.com/reel/Dg0BaP5uSGP/
 - chellah-p1-ar ar.tiktok: sent, sent 2026-12-11T15:09:14.423Z, https://www.tiktok.com/@thedarktoldmear/video/7718063408293235982
