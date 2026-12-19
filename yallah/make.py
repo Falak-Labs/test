@@ -220,13 +220,18 @@ for i, ok, msg in done:
 if REPORT["problems"]:
     finish(1)
 
-# 5. join the pieces, 6. add the sound (the picture is copied, never encoded twice)
+# 5. join the pieces, 6. add the sound and fit the picture to the phone's safe area (one encode)
 with open(os.path.join(OUT, "list.txt"), "w") as f:
     f.write("".join(f"file 'vid/p{i:02d}.mp4'\n" for i, _, _ in pieces))
 run("join", ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, "list.txt"), "-c", "copy", os.path.join(OUT, "join.tmp.mp4")])
 part, final = os.path.join(OUT, NAME.replace(".mp4", ".part.mp4")), os.path.join(OUT, NAME)
-run("mux", ["ffmpeg", "-v", "error", "-y", "-i", os.path.join(OUT, "join.tmp.mp4"), "-i", os.path.join(OUT, "final.wav"), "-map", "0:v", "-map", "1:a",
-            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", part])
+# phone safe area (Ahmad, Dec 19 2026: "make sure the screen size"): the drawn lesson is shrunk to 0.82 and set at x 60, y 150
+# over a blurred copy of itself, so every card and word sits inside x 60-940, y 220-1440, clear of the app's tabs, buttons and caption
+SAFE_FIT = ("[0:v]split[a][b];[b]scale=270:480,boxblur=12:2,scale=1080:1920,eq=brightness=-0.06[bg];"
+            "[a]scale=886:1574:flags=lanczos[fg];[bg][fg]overlay=60:150,format=yuv420p[v]")
+run("mux", ["ffmpeg", "-v", "error", "-y", "-i", os.path.join(OUT, "join.tmp.mp4"), "-i", os.path.join(OUT, "final.wav"),
+            "-filter_complex", SAFE_FIT, "-map", "[v]", "-map", "1:a", "-r", "30",
+            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", part])
 os.replace(part, final)
 os.remove(os.path.join(OUT, "join.tmp.mp4"))
 
