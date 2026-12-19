@@ -1,4 +1,4 @@
-# Post status 2026-12-19T21:29:49+00:00
+# Post status 2026-12-19T23:12:55+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -465,7 +465,7 @@
 | ep198-irthermo | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-19T15:30:00.000Z |
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://www.tiktok.com/@congratsengineer/video/7719499870427548941?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | en.youtube | sent |  | 2026-12-16T00:20:05.890Z https://www.youtube.com/shorts/SjpGYLrFSso |
-| ep199-abs | ar.tiktok | scheduled |  | 2026-12-19T21:30:00.000Z |
+| ep199-abs | ar.tiktok | sent |  | 2026-12-19T21:32:14.132Z https://tiktok.com/@kef.tenbeni/video/7721130627763932446 |
 | ep199-abs | en.tiktok | sent |  | 2026-12-15T14:04:16.652Z https://www.tiktok.com/@congratsengineer/video/7719530833270377742?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep199-abs | en.youtube | sent |  | 2026-12-18T00:40:07.675Z https://www.youtube.com/shorts/tiT2i_kr-pQ |
 | ep20-racecar | ar.instagram | sent |  | 2026-11-10T18:11:38.935Z https://www.instagram.com/reel/DfkhNZ2h2RN/ |
@@ -505,6 +505,7 @@
 | ep206-race2 | en.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
 | ep207-race3 | ar.instagram | not created |  |  |
+| ep207-race3 | ar.tiktok | scheduled |  | 2026-12-21T03:30:00.000Z |
 | ep207-race3 | en.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
 | ep208-race4 | ar.instagram | not created |  |  |
