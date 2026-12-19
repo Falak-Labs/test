@@ -1,4 +1,4 @@
-# Post status 2026-12-19T11:25:34+00:00
+# Post status 2026-12-19T14:19:34+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -460,7 +460,7 @@
 | ep196-barcode | en.tiktok | sent |  | 2026-12-15T08:02:13.757Z https://www.tiktok.com/@congratsengineer/video/7719437592395074829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep196-barcode | en.youtube | error | The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later. | 2026-12-15T18:20:00.000Z |
 | ep197-autodoor-q | ar.tiktok | scheduled |  | 2026-12-19T18:30:00.000Z |
-| ep197-autodoor | ar.tiktok | scheduled |  | 2026-12-19T12:30:00.000Z |
+| ep197-autodoor | ar.tiktok | sent |  | 2026-12-19T12:31:48.235Z https://tiktok.com/@kef.tenbeni/video/7720991476796116238 |
 | ep197-autodoor | en.tiktok | sent |  | 2026-12-15T10:02:55.648Z https://www.tiktok.com/@congratsengineer/video/7719468537017896205?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep198-irthermo | ar.tiktok | scheduled |  | 2026-12-19T15:30:00.000Z |
 | ep198-irthermo | en.tiktok | sent |  | 2026-12-15T12:03:45.448Z https://www.tiktok.com/@congratsengineer/video/7719499870427548941?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -496,6 +496,7 @@
 | ep204-carwash | en.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | ar.instagram | not created |  |  |
+| ep205-sodacan | ar.tiktok | scheduled |  | 2026-12-20T21:30:00.000Z |
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
@@ -505,6 +506,7 @@
 | ep207-race3 | en.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
 | ep208-race4 | ar.instagram | not created |  |  |
+| ep208-race4 | en.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://tiktok.com/@congratsengineer/video/7720133379584199949 |
 | ep209-race5 | ar.instagram | not created |  |  |
 | ep209-race5 | en.tiktok | sent |  | 2026-12-18T01:02:49.311Z https://tiktok.com/@congratsengineer/video/7720442792454933791 |
