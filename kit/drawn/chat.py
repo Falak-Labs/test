@@ -1,9 +1,13 @@
-"""Code-drawn chat-story renderer (phone chat UI), used by the Dark Told Me and Yallah Say pilots."""
+"""Code-drawn chat-story renderer (phone chat UI), used by the Dark Told Me and Yallah Say pilots.
+Phone safe box (Dec 19 2026, Ahmad: "make sure the screen size"): every text, bubble and button sits inside
+x 60-940, y 220-1440 (TikTok/Reels/Shorts cover the top 220 px, the right 140 px and the bottom 480 px).
+Only plain background is drawn outside it."""
 import math, subprocess, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 W, H, FPS, SR = 1080, 1920, 30, 44100
+SAFE_X0, SAFE_X1, SAFE_Y0, SAFE_Y1 = 60, 940, 220, 1440
 FD = '/home/user/draw/fonts/'
 def font(name, size): return ImageFont.truetype(FD + name, size, layout_engine=ImageFont.Layout.RAQM)
 
@@ -60,7 +64,7 @@ def render(out, title, status, msgs, theme, overlays, total, bed=None, voice=Non
                              '-i', out + '.wav', '-c:v', 'libx264', '-preset', 'medium', '-crf', '19', '-pix_fmt', 'yuv420p',
                              '-c:a', 'aac', '-b:a', '192k', '-shortest', '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     tmp = ImageDraw.Draw(Image.new('RGB', (10, 10)))
-    maxw = 720
+    maxw = 700
     # pre-layout bubbles
     lay = []
     for m in msgs:
@@ -72,7 +76,7 @@ def render(out, title, status, msgs, theme, overlays, total, bed=None, voice=Non
         bw = max(tmp.textlength(l, font=ff) for l in lines) + 56
         bh = lh * len(lines) + 40 + (44 if m.get('sender') else 0)
         lay.append((lines, bw, bh, lh))
-    top, bottom = 250, 1680
+    top, bottom = 390, 1340   # chat area; header 220-370, composer 1350-1440
     nfr = int(total * FPS)
     for fi in range(nfr):
         t = fi / FPS
@@ -87,12 +91,12 @@ def render(out, title, status, msgs, theme, overlays, total, bed=None, voice=Non
             age = t - m['t']; sc = min(1.0, 0.6 + age * 4)
             me = m['side'] == 'me'
             right = (not me) if rtl else me
-            x1 = (W - 50) if right else (50 + bw)
+            x1 = (SAFE_X1 - 10) if right else (SAFE_X0 + 10 + bw)
             if m['side'] == 'note': x1 = (W + bw) / 2
             x0 = x1 - bw
             col = theme['me'] if me else theme['them']
             if m.get('color'): col = m['color']
-            if y + bh > top - 40:
+            if y + bh > top - 40:   # the header bar is drawn over anything scrolled above the chat area
                 d.rounded_rectangle((x0, y, x1, y + bh), 34, fill=col)
                 yy = y + 20
                 if m.get('sender'):
@@ -123,27 +127,32 @@ def render(out, title, status, msgs, theme, overlays, total, bed=None, voice=Non
                     yy += lh
             y += hh
         if typing:
-            x1 = (W - 50) if rtl else 230
+            x1 = (SAFE_X1 - 10) if rtl else (SAFE_X0 + 190)
             d.rounded_rectangle((x1 - 180, y, x1, y + 84), 34, fill=theme['them'])
             for k in range(3):
                 ph = (t * 6 + k * 0.8) % 3
                 r = 11 + (4 if ph < 1 else 0)
                 cx = x1 - 140 + k * 50
                 d.ellipse((cx - r, y + 42 - r, cx + r, y + 42 + r), fill=theme['dots'])
-        # header
-        d.rectangle((0, 0, W, 210), fill=theme['bar'])
-        d.ellipse((W - 190 if rtl else 60, 60, W - 60 if rtl else 190, 190), fill=theme['avatar'])
-        cx = (W - 125) if rtl else 125
-        d.ellipse((cx - 22, 88, cx + 22, 132), fill=(200, 205, 210)); d.pieslice((cx - 42, 132, cx + 42, 216), 180, 360, fill=(200, 205, 210))
-        nx = (W - 220 - d.textlength(title, font=fN)) if rtl else 220
-        d.text((nx, 72), title, font=fN, fill=theme['name'])
+        # header (bar colour fills the top as plain background; avatar, name and status inside the safe box)
+        d.rectangle((0, 0, W, 375), fill=theme['bar'])
+        ax0 = (SAFE_X1 - 130) if rtl else (SAFE_X0 + 10)
+        d.ellipse((ax0, 235, ax0 + 120, 355), fill=theme['avatar'])
+        cx = ax0 + 60
+        d.ellipse((cx - 20, 260, cx + 20, 300), fill=(200, 205, 210)); d.pieslice((cx - 38, 300, cx + 38, 376), 180, 360, fill=(200, 205, 210))
+        d.rectangle((0, 356, W, 375), fill=theme['bar'])
+        nmax = SAFE_X1 - SAFE_X0 - 170
+        fN2 = fN
+        while d.textlength(title, font=fN2) > nmax and fN2.size > 30: fN2 = font(theme['font_b'], fN2.size - 4)
+        nx = (ax0 - 30 - d.textlength(title, font=fN2)) if rtl else (ax0 + 150)
+        d.text((nx, 245), title, font=fN2, fill=theme['name'])
         st = status(t) if callable(status) else status
-        sx = (W - 220 - d.textlength(st, font=fS)) if rtl else 220
-        d.text((sx, 138), st, font=fS, fill=theme['status'])
-        # composer bar
-        d.rectangle((0, 1760, W, H), fill=theme['bar'])
-        d.rounded_rectangle((40, 1790, W - 160, 1880), 45, fill=theme['field'])
-        d.ellipse((W - 140, 1790, W - 50, 1880), fill=theme['avatar'])
+        sx = (ax0 - 30 - d.textlength(st, font=fS)) if rtl else (ax0 + 150)
+        d.text((sx, 312), st, font=fS, fill=theme['status'])
+        # composer bar (bar colour fills the bottom as plain background)
+        d.rectangle((0, 1345, W, H), fill=theme['bar'])
+        d.rounded_rectangle((SAFE_X0 + 10, 1355, SAFE_X1 - 110, 1430), 38, fill=theme['field'])
+        d.ellipse((SAFE_X1 - 90, 1355, SAFE_X1 - 15, 1430), fill=theme['avatar'])
         for (t0, t1, fn) in overlays:
             if t0 <= t < t1: fn(d, im, t)
         if glitch_at is not None and t >= glitch_at:
