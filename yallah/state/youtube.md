@@ -181,3 +181,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - ma-82 YMOdYxMmNGo 5:00 AM PT · ma-83 A1_XhtjmI-s 10:30 AM · ma-84 DxrkBGA_wNk 1:30 PM · ma-long25 ClzgC-AXec8 9:00 AM · ma-long26 b1VFCseGhBs 4:00 PM
 - pa-82 pxNi9xbESA4 3:30 AM PT · pa-83 sbFoCFCD5GY 8:00 AM · pa-84 aPjZfuenJF0 11:00 AM · pa-long25 MuOIpyFwkLc 7:00 AM · pa-long26 7c6uS2YKZmE 2:00 PM
 - All 10 confirmed "will be set to public on December 18, 2026 at <time>".
+
+## Day 29 — Sat Dec 19 2026 (back to the old style: 85 Paper, 86 help phrase, 87 Very; longs 27-28)
+- ma-85 ZpTudT1lWQ0 5:00 AM PT · ma-86 4gmg1dFA0go 10:30 AM · ma-87 y1kWtehc_kM 1:30 PM · ma-long27 OTAiGFVyAgs 9:00 AM · ma-long28 c6hgR8j3T78 4:00 PM
+- pa-85 cpsa8Kpu758 3:30 AM PT · pa-86 HV5s8f15bQ8 8:00 AM · pa-87 LHpY_dcFPY8 11:00 AM · pa-long27 USmpxCfnGV0 7:00 AM · pa-long28 0HwDpUGY_-s 2:00 PM
+- All 10 confirmed "will be set to public on December 19, 2026 at <time>".
