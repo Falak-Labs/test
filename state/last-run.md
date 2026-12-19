@@ -1,4 +1,4 @@
-# Last posting run 2026-12-19T20:02:23+00:00
+# Last posting run 2026-12-19T21:29:34+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -415,25 +415,21 @@
 - ep214-sizes en.youtube: on hold in posts/ep214-sizes.yml
 - ep214-sizes ar.youtube: on hold in posts/ep214-sizes.yml
 - ep214-sizes ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- sm22 en.youtube: on hold in posts/sm22.yml
-- sm22 en.tiktok: on hold in posts/sm22.yml
-- sm22 ar.youtube: on hold in posts/sm22.yml
-- sm22 ar.tiktok: on hold in posts/sm22.yml
 - ep216-playdoh en.youtube: on hold in posts/ep216-playdoh.yml
--   note: GitHub Pages is not serving media/ep216-playdoh-en.mp4; using the raw GitHub link
-- ep216-playdoh en.tiktok: scheduled (Sun 20 Dec 01:00 UTC) id 6b26e3c3425e7504c458341c
 - ep216-playdoh ar.youtube: on hold in posts/ep216-playdoh.yml
 - ep216-playdoh ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- sm22 en.youtube: on hold in posts/sm22.yml
+- sm22 en.tiktok: scheduled (Sun 20 Dec 02:15 UTC) id 6b26f741c7a6e541bdeecf98
+- sm22 ar.youtube: on hold in posts/sm22.yml
+- sm22 ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep217-postit en.youtube: on hold in posts/ep217-postit.yml
-- ep217-postit en.tiktok: scheduled (Sun 20 Dec 03:00 UTC) id 6b26e429425e7504c4586850
 - ep217-postit ar.youtube: on hold in posts/ep217-postit.yml
 - ep217-postit ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep218-velcro en.youtube: on hold in posts/ep218-velcro.yml
-- ep218-velcro en.tiktok: scheduled (Sun 20 Dec 05:00 UTC) id 6b26e42b544619e160bb7879
 - ep218-velcro ar.youtube: on hold in posts/ep218-velcro.yml
 - ep218-velcro ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep215-bubblewrap en.youtube: on hold in posts/ep215-bubblewrap.yml
 - ep215-bubblewrap ar.youtube: on hold in posts/ep215-bubblewrap.yml
 - ep215-bubblewrap ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
 - ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
