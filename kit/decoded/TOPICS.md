@@ -1,5 +1,8 @@
 # Topic list for the "decoded" Build-It videos (the ideas team keeps this list full)
 
+THE LIVE LIST IS /mnt/project-files/build-it/decoded-kit/TOPICS.md (shared by the daily run and the ideas run, no merge
+needed). This copy in the repo is only a snapshot.
+
 Rules (Ahmad, Dec 19 2026): every day 3 Shorts over 1 minute + 1 long of about 5 minutes, EN (@congratsengineer) and AR
 (@kef.tenbeni). Every story is NEW (never remake a done topic). A good topic = an everyday object + a surprise origin or
 fact + 3-5 drawable making steps. Mark a fact "legend says" when historians doubt it. No brand logos drawn (a brand may be
