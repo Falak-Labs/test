@@ -1,4 +1,4 @@
-# Post status 2026-12-18T21:29:11+00:00
+# Post status 2026-12-19T00:43:18+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -452,8 +452,8 @@
 | ep193-battgauge | en.youtube | sent |  | 2026-12-14T18:11:28.530Z https://www.youtube.com/shorts/pubZx_VdiZo |
 | ep194-shelflabel | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-18T18:30:00.000Z |
 | ep194-shelflabel | en.tiktok | sent |  | 2026-12-15T04:01:48.437Z https://www.tiktok.com/@congratsengineer/video/7719375809403751693?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep195-mirage-q | ar.tiktok | scheduled |  | 2026-12-19T00:30:00.000Z |
-| ep195-mirage | ar.tiktok | scheduled |  | 2026-12-18T21:30:00.000Z |
+| ep195-mirage-q | ar.tiktok | sent |  | 2026-12-19T00:31:49.576Z https://tiktok.com/@kef.tenbeni/video/7720806062613400845 |
+| ep195-mirage | ar.tiktok | sent |  | 2026-12-18T21:32:36.798Z https://tiktok.com/@kef.tenbeni/video/7720759592153664781 |
 | ep195-mirage | en.tiktok | sent |  | 2026-12-15T06:02:29.903Z https://www.tiktok.com/@congratsengineer/video/7719406665438711053?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep195-mirage | en.youtube | sent |  | 2026-12-15T00:10:08.682Z https://www.youtube.com/shorts/ZI3EbYDR3fw |
 | ep196-barcode | ar.tiktok | scheduled |  | 2026-12-19T09:30:00.000Z |
@@ -484,6 +484,7 @@
 | ep202-race | en.instagram | not created |  |  |
 | ep202-race | en.tiktok | sent |  | 2026-12-16T23:02:20.893Z https://tiktok.com/@congratsengineer/video/7720040865904758029 |
 | ep202-suitcase | ar.instagram | not created |  |  |
+| ep202-suitcase | ar.tiktok | scheduled |  | 2026-12-20T09:30:00.000Z |
 | ep202-suitcase | en.instagram | not created |  |  |
 | ep202-suitcase | en.tiktok | sent |  | 2026-12-15T20:02:49.681Z https://www.tiktok.com/@congratsengineer/video/7719623416285809933?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep203-letter | ar.instagram | not created |  |  |
@@ -496,9 +497,11 @@
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
+| ep206-race2 | en.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://tiktok.com/@congratsengineer/video/7720071646324739342 |
 | ep207-race3 | ar.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
+| ep208-race4 | ar.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://tiktok.com/@congratsengineer/video/7720133379584199949 |
 | ep209-race5 | en.tiktok | sent |  | 2026-12-18T01:02:49.311Z https://tiktok.com/@congratsengineer/video/7720442792454933791 |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
@@ -908,5 +911,5 @@
 | sm09 | en.tiktok | sent |  | 2026-11-30T20:17:05.129Z https://www.tiktok.com/@congratsengineer/video/7714060708857548046?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm10 | en.instagram | sent |  | 2026-12-01T20:18:47.778Z https://www.instagram.com/reel/Dga0Qo3BDhH/ |
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| sm21 | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-16T19:24:39.000Z |
+| sm21 | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-20T06:30:00.000Z |
 | sm21 | en.tiktok | sent |  | 2026-12-13T20:15:44.883Z https://www.tiktok.com/@congratsengineer/video/7718884400175287565?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
