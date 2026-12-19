@@ -7,6 +7,8 @@ video:
 # Race 7: 3 balls PINK / GREEN / CYAN, 6 rings each with tiny gaps (16-22 deg), GREEN wins, PINK 1 ring away, CYAN 2, on Eine kleine Nachtmusik (Mozart). YouTube in Studio through the desk in both languages; Arabic Instagram held as for 203.
 hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
+# Dec 18 desk: Sat Dec 19 already has 3 Shorts per channel (209, 210 and the sm22 show short), so race 7 stays off YouTube in both languages (3-a-day pace).
+studio_skip: [en, ar]
 en:
   at:
     default: "2026-12-19T19:00:00Z"    # 11:00 PT Sat Dec 19

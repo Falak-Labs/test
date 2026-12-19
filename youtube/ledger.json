@@ -367,7 +367,19 @@
   {"key": "ep208-race4-en", "id": "eoKAm_NPu9Q", "channel": "Congrats Engineer", "at": "2026-12-18T01:12Z"},
   {"key": "ep206-race2-ar", "id": "70_9fit_sQo", "channel": "Kef Tenbeni", "at": "2026-12-18T01:30Z"},
   {"key": "ep207-race3-ar", "id": "TbHByCEKpwI", "channel": "Kef Tenbeni", "at": "2026-12-18T01:30Z"},
-  {"key": "ep208-race4-ar", "id": "R1taX9CrodQ", "channel": "Kef Tenbeni", "at": "2026-12-18T01:32Z"}
+  {"key": "ep208-race4-ar", "id": "R1taX9CrodQ", "channel": "Kef Tenbeni", "at": "2026-12-18T01:32Z"},
+  {"key": "sm22-en-full", "id": "1xBvAUMAduA", "channel": "Congrats Engineer", "at": "2026-12-19T01:09Z"},
+  {"key": "sm22-en-short", "id": "Bcy1Pxw95w4", "channel": "Congrats Engineer", "at": "2026-12-19T01:12Z"},
+  {"key": "ep209-race5-en", "id": "yt4yPr5hEX0", "channel": "Congrats Engineer", "at": "2026-12-19T01:15Z"},
+  {"key": "ep210-race6-en", "id": "wGzn7Foln9Y", "channel": "Congrats Engineer", "at": "2026-12-19T01:17Z"},
+  {"key": "bi-long-2026-12-19-1-gadgets-en", "id": "cNhkO-dNjxg", "channel": "Congrats Engineer", "at": "2026-12-19T01:21Z"},
+  {"key": "bi-long-2026-12-19-2-home-en", "id": "-PL6lvu4tkU", "channel": "Congrats Engineer", "at": "2026-12-19T01:27Z"},
+  {"key": "sm22-ar-full", "id": "WaAZclrsPOk", "channel": "Kef Tenbeni", "at": "2026-12-19T01:32Z"},
+  {"key": "sm22-ar-short", "id": "TsWkj2oSUSE", "channel": "Kef Tenbeni", "at": "2026-12-19T01:34Z"},
+  {"key": "ep209-race5-ar", "id": "w4WRxyIbNa0", "channel": "Kef Tenbeni", "at": "2026-12-19T01:35Z"},
+  {"key": "ep210-race6-ar", "id": "pieF-dp876I", "channel": "Kef Tenbeni", "at": "2026-12-19T01:37Z"},
+  {"key": "bi-long-2026-12-19-2-home-ar", "id": "IaOdAiSrbP0", "channel": "Kef Tenbeni", "at": "2026-12-19T01:41Z"},
+  {"key": "bi-long-2026-12-19-1-gadgets-ar", "id": "KHcqRy2iayw", "channel": "Kef Tenbeni", "at": "2026-12-19T01:45Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
