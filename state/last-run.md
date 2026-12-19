@@ -1,4 +1,4 @@
-# Last posting run 2026-12-19T09:11:46+00:00
+# Last posting run 2026-12-19T11:25:12+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -385,7 +385,7 @@
 - ep203-letter ar.youtube: on hold in posts/ep203-letter.yml
 - ep204-carwash en.youtube: on hold in posts/ep204-carwash.yml
 - ep204-carwash ar.youtube: on hold in posts/ep204-carwash.yml
-- ep204-carwash ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep204-carwash ar.tiktok: scheduled (Sun 20 Dec 18:30 UTC) id 6b26699d4d1fecd24aa777b5
 - ep205-sodacan en.youtube: on hold in posts/ep205-sodacan.yml
 - ep205-sodacan ar.youtube: on hold in posts/ep205-sodacan.yml
 - ep205-sodacan ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -424,4 +424,4 @@
 - sm22 ar.youtube: on hold in posts/sm22.yml
 - sm22 ar.tiktok: on hold in posts/sm22.yml
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
