@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-19T17:17:45+00:00
+# Yallah Say Buffer channels, checked 2026-12-19T21:38:11+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -54,7 +54,7 @@
 - chat-drivethru-en en.tiktok: scheduled, due 2026-12-20T21:00:31.000Z
 - chat-elevator-en en.tiktok: scheduled, due 2026-12-20T17:01:52.000Z
 - chat-gas-en en.tiktok: sent, sent 2026-12-19T00:06:42.352Z, https://tiktok.com/@thedarktoldme/video/7720799347947916558
-- chat-hotel-en en.tiktok: scheduled, due 2026-12-19T21:01:54.000Z
+- chat-hotel-en en.tiktok: sent, sent 2026-12-19T21:05:43.987Z, https://tiktok.com/@thedarktoldme/video/7721123807204822285
 - chat-lake-en en.tiktok: scheduled, due 2026-12-21T00:01:41.000Z
 - chat-roommate-en en.tiktok: sent, sent 2026-12-18T17:18:36.512Z, https://tiktok.com/@thedarktoldme/video/7720694127293222157
 - chat-train-en en.tiktok: scheduled, due 2026-12-20T00:02:21.000Z
@@ -248,9 +248,9 @@
 - chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://tiktok.com/@thedarktoldmear/video/7720661829961256205
 - chat-chalet-ar ar.tiktok: scheduled, due 2026-12-20T17:30:35.000Z
 - chat-desert-ar ar.tiktok: scheduled, due 2026-12-20T15:02:56.000Z
-- chat-grandpa-ar ar.tiktok: scheduled, due 2026-12-19T20:01:27.000Z
+- chat-grandpa-ar ar.tiktok: sent, sent 2026-12-19T20:07:08.549Z, https://tiktok.com/@thedarktoldmear/video/7721108703302225183
 - chat-guard-ar ar.tiktok: scheduled, due 2026-12-20T20:02:17.000Z
-- chat-istiraha-ar ar.tiktok: scheduled, due 2026-12-19T17:32:22.000Z
+- chat-istiraha-ar ar.tiktok: sent, sent 2026-12-19T17:33:38.172Z, https://tiktok.com/@thedarktoldmear/video/7721069382591368462
 - chat-nurse-ar ar.tiktok: sent, sent 2026-12-19T15:09:57.703Z, https://tiktok.com/@thedarktoldmear/video/7721032018506697998
 - chat-office-ar ar.tiktok: sent, sent 2026-12-18T20:09:03.617Z, https://tiktok.com/@thedarktoldmear/video/7720738095980645645
 - chellah-p1-ar ar.instagram: sent, sent 2026-12-11T15:14:10.741Z, https://www.instagram.com/reel/Dg0BaP5uSGP/
