@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-18T13:11:32+00:00
+# Yallah Say Buffer channels, checked 2026-12-19T00:50:54+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -49,11 +49,14 @@
 - borley-p2-en en.tiktok: sent, sent 2026-12-02T21:07:30.795Z, https://www.tiktok.com/@thedarktoldme/video/7714815792759508238
 - borley-p3-en en.instagram: sent, sent 2026-12-03T00:09:32.761Z, https://www.instagram.com/reel/DgdzdZhSW4y/
 - borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://www.tiktok.com/@thedarktoldme/video/7714862070830730509
-- chat-babysit-en en.tiktok: scheduled, due 2026-12-18T21:00:18.000Z
+- chat-babysit-en en.tiktok: sent, sent 2026-12-18T21:05:50.006Z, https://tiktok.com/@thedarktoldme/video/7720752979913084174
 - chat-doorbell-en en.tiktok: scheduled, due 2026-12-19T17:01:05.000Z
-- chat-gas-en en.tiktok: scheduled, due 2026-12-19T00:02:07.000Z
+- chat-drivethru-en en.tiktok: scheduled, due 2026-12-20T21:00:31.000Z
+- chat-elevator-en en.tiktok: scheduled, due 2026-12-20T17:01:52.000Z
+- chat-gas-en en.tiktok: sent, sent 2026-12-19T00:06:42.352Z, https://tiktok.com/@thedarktoldme/video/7720799347947916558
 - chat-hotel-en en.tiktok: scheduled, due 2026-12-19T21:01:54.000Z
-- chat-roommate-en en.tiktok: scheduled, due 2026-12-18T17:01:53.000Z
+- chat-lake-en en.tiktok: scheduled, due 2026-12-21T00:01:41.000Z
+- chat-roommate-en en.tiktok: sent, sent 2026-12-18T17:18:36.512Z, https://tiktok.com/@thedarktoldme/video/7720694127293222157
 - chat-train-en en.tiktok: scheduled, due 2026-12-20T00:02:21.000Z
 - chellah-p1-en en.tiktok: sent, sent 2026-12-11T17:12:59.690Z, https://www.tiktok.com/@thedarktoldme/video/7718095283871157517
 - chellah-p2-en en.tiktok: sent, sent 2026-12-11T21:04:54.360Z, https://www.tiktok.com/@thedarktoldme/video/7718155063885319437
@@ -241,12 +244,15 @@
 - borley-p3-ar ar.tiktok: sent, sent 2026-12-02T20:07:08.028Z, https://www.tiktok.com/@thedarktoldmear/video/7714800459919150350
 - catacombs-ar ar.tiktok: sent, sent 2026-12-15T20:07:34.199Z, https://www.tiktok.com/@thedarktoldmear/video/7719624671620025613
 - chat-ar-pilot ar.tiktok: sent, sent 2026-12-16T18:47:13.945Z, https://www.tiktok.com/@thedarktoldmear/video/7719974719298063629
-- chat-building-ar ar.tiktok: scheduled, due 2026-12-18T17:30:22.000Z
-- chat-camp-ar ar.tiktok: scheduled, due 2026-12-18T15:02:40.000Z
+- chat-building-ar ar.tiktok: sent, sent 2026-12-18T17:35:45.060Z, https://tiktok.com/@thedarktoldmear/video/7720698875807419661
+- chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://tiktok.com/@thedarktoldmear/video/7720661829961256205
+- chat-chalet-ar ar.tiktok: scheduled, due 2026-12-20T17:30:35.000Z
+- chat-desert-ar ar.tiktok: scheduled, due 2026-12-20T15:02:56.000Z
 - chat-grandpa-ar ar.tiktok: scheduled, due 2026-12-19T20:01:27.000Z
+- chat-guard-ar ar.tiktok: scheduled, due 2026-12-20T20:02:17.000Z
 - chat-istiraha-ar ar.tiktok: scheduled, due 2026-12-19T17:32:22.000Z
 - chat-nurse-ar ar.tiktok: scheduled, due 2026-12-19T15:01:53.000Z
-- chat-office-ar ar.tiktok: scheduled, due 2026-12-18T20:02:32.000Z
+- chat-office-ar ar.tiktok: sent, sent 2026-12-18T20:09:03.617Z, https://tiktok.com/@thedarktoldmear/video/7720738095980645645
 - chellah-p1-ar ar.instagram: sent, sent 2026-12-11T15:14:10.741Z, https://www.instagram.com/reel/Dg0BaP5uSGP/
 - chellah-p1-ar ar.tiktok: sent, sent 2026-12-11T15:09:14.423Z, https://www.tiktok.com/@thedarktoldmear/video/7718063408293235982
 - chellah-p2-ar ar.instagram: sent, sent 2026-12-11T17:37:55.019Z, https://www.instagram.com/reel/Dg0R6kmPdMA/
