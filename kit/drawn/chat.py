@@ -92,7 +92,7 @@ def render(out, title, status, msgs, theme, overlays, total, bed=None, voice=Non
             me = m['side'] == 'me'
             right = (not me) if rtl else me
             x1 = (SAFE_X1 - 10) if right else (SAFE_X0 + 10 + bw)
-            if m['side'] == 'note': x1 = (W + bw) / 2
+            if m['side'] == 'note': x1 = (SAFE_X0 + SAFE_X1 + bw) / 2
             x0 = x1 - bw
             col = theme['me'] if me else theme['them']
             if m.get('color'): col = m['color']
