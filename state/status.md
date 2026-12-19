@@ -1,4 +1,4 @@
-# Post status 2026-12-19T01:49:34+00:00
+# Post status 2026-12-19T03:53:01+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -295,7 +295,7 @@
 | ep156-soapbubble | en.instagram | not created |  |  |
 | ep156-soapbubble | en.tiktok | sent |  | 2026-12-12T00:02:28.409Z https://www.tiktok.com/@congratsengineer/video/7718200935348014350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep157-studfinder | ar.instagram | not created |  |  |
-| ep157-studfinder | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-19T03:30:00.000Z |
+| ep157-studfinder | ar.tiktok | sent |  | 2026-12-19T03:34:22.716Z https://tiktok.com/@kef.tenbeni/video/7720852370854399246 |
 | ep157-studfinder | en.instagram | not created |  |  |
 | ep157-studfinder | en.tiktok | sent |  | 2026-12-12T02:01:32.563Z https://www.tiktok.com/@congratsengineer/video/7718231558502550797?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep158-differential | ar.instagram | not created |  |  |
@@ -488,6 +488,7 @@
 | ep202-suitcase | en.instagram | not created |  |  |
 | ep202-suitcase | en.tiktok | sent |  | 2026-12-15T20:02:49.681Z https://www.tiktok.com/@congratsengineer/video/7719623416285809933?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep203-letter | ar.instagram | not created |  |  |
+| ep203-letter | ar.tiktok | scheduled |  | 2026-12-20T15:30:00.000Z |
 | ep203-letter | en.instagram | not created |  |  |
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | ar.instagram | not created |  |  |
@@ -513,7 +514,7 @@
 | ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://tiktok.com/@congratsengineer/video/7720504439764798733 |
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://tiktok.com/@congratsengineer/video/7720813755931577613 |
-| ep213-blueprint | en.tiktok | scheduled |  | 2026-12-19T03:00:00.000Z |
+| ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://tiktok.com/@congratsengineer/video/7720844711228968223 |
 | ep214-sizes | en.tiktok | scheduled |  | 2026-12-19T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
