@@ -26,6 +26,15 @@
    "dueAt": "2026-12-19T11:30:38.000Z",
    "planned": "2026-12-19T13:30:00+02:00",
    "created": "2026-12-19T01:50:40+00:00"
+  },
+  "pa.instagram": {
+   "id": "18151204678720158",
+   "service": "instagram",
+   "via": "meta-api",
+   "link": "https://www.instagram.com/reel/DhIOZSrhsof/",
+   "planned": "2026-12-19T13:30:00+02:00",
+   "created": "2026-12-19T11:30:20+00:00",
+   "status": "published"
   }
  }
 }
