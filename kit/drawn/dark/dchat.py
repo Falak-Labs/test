@@ -98,18 +98,22 @@ def bed(n):
 L = S['lang']; rtl = L == 'ar'
 FB = 'Tajawal-ExtraBold.ttf' if rtl else 'Poppins-Black.ttf'
 fH = font(FB, 66 if rtl else 58); fC = font(FB, 60 if rtl else 52); fE = font(FB, 84 if rtl else 70); fF = font(FB, 54 if rtl else 46)
+CX = 500   # centre of the safe box x 60-940
+def fit(d, txt, f, maxw=800):   # phone safe box x 60-940 (Dec 19): shrink until the text fits
+    while d.textlength(txt, font=f) > maxw and f.size > 28: f = font(FB, f.size - 4)
+    return f
 def pill(d, txt, f, y, fill, col=(255, 255, 255)):
-    w = d.textlength(txt, font=f)
-    d.rounded_rectangle(((W - w) / 2 - 34, y, (W + w) / 2 + 34, y + f.size + 54), 30, fill=fill)
-    d.text(((W - w) / 2, y + 22), txt, font=f, fill=col)
+    f = fit(d, txt, f); w = d.textlength(txt, font=f)
+    d.rounded_rectangle((CX - w / 2 - 34, y, CX + w / 2 + 34, y + f.size + 54), 30, fill=fill)
+    d.text((CX - w / 2, y + 22), txt, font=f, fill=col)
 def hook(d, im, t):
-    for i, txt in enumerate(S['hook']): pill(d, txt, fH, 1380 + i * 130, (150, 20, 20))
+    for i, txt in enumerate(S['hook']): pill(d, txt, fH, 1050 + i * 135, (150, 20, 20))   # ends by y 1440
 def cta(d, im, t):   # call to act from the first second
     pill(d, S['cta'], fC, 250, (255, 214, 0), (20, 20, 20))
 def end(d, im, t):
     for i, txt in enumerate(S['end']):
-        w = d.textlength(txt, font=fE)
-        d.text(((W - w) / 2, 760 + i * 130), txt, font=fE, fill=(255, 255, 255) if i == 0 else (230, 60, 60))
+        f = fit(d, txt, fE, 860); w = d.textlength(txt, font=f)
+        d.text((CX - w / 2, 760 + i * 130), txt, font=f, fill=(255, 255, 255) if i == 0 else (230, 60, 60))
     if t >= TOTAL - 3.0: pill(d, S['follow'], fF, 1120, (255, 214, 0), (20, 20, 20))
 def status(t):
     for m in msgs:
