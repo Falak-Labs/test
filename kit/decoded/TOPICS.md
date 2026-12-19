@@ -15,12 +15,12 @@ new ones up. Keep at least 25 `todo` rows.
 | # | Topic | Hook / surprise | Making steps to draw | Status |
 |---|---|---|---|---|
 | 1 | Bubble wrap | It was meant to be wallpaper (1957), then greenhouse insulation; IBM shipped a computer in it (1960) | melt film, vacuum drum, seal, roll | short pilot 2026-12-19 |
-| 2 | Play-Doh | It was sold first as WALLPAPER CLEANER; became a toy in the 1950s when coal heating faded | flour-salt dough mix, colour, extrude, tub | todo |
-| 3 | Post-it notes | A failed super glue (1968) that only stuck a little; a choir singer used it as a bookmark (1974) | weak adhesive coat on paper, dry, cut, pad | todo |
-| 4 | Velcro | A Swiss engineer looked at burrs stuck to his dog after a walk (1941) | hooks loop weave, cut loops, heat set | todo |
-| 5 | Pencil | There is no lead in it, only graphite + clay; one pencil can draw a line about 50 km long | graphite+clay rods, bake, slats, glue, shape, paint | todo |
-| 6 | Zipper | First called a "clasp locker" (1893); the name "zipper" came from rubber boots (1920s) | teeth stamped on tape, slider, stop | todo |
-| 7 | Safety pin | Invented in about 3 hours to pay a 15 dollar debt; the patent was sold for 400 dollars (1849) | wire cut, coil spring, clasp stamp | todo |
+| 2 | Play-Doh | It was sold first as WALLPAPER CLEANER; became a toy in the 1950s when coal heating faded | flour-salt dough mix, colour, extrude, tub | short 216 2026-12-21 |
+| 3 | Post-it notes | A failed super glue (1968) that only stuck a little; a choir singer used it as a bookmark (1974) | weak adhesive coat on paper, dry, cut, pad | short 217 2026-12-21 |
+| 4 | Velcro | A Swiss engineer looked at burrs stuck to his dog after a walk (1941) | hooks loop weave, cut loops, heat set | short 218 2026-12-21 |
+| 5 | Pencil | There is no lead in it, only graphite + clay; one pencil can draw a line about 50 km long | graphite+clay rods, bake, slats, glue, shape, paint | long 2026-12-19 |
+| 6 | Zipper | First called a "clasp locker" (1893); the name "zipper" came from rubber boots (1920s) | teeth stamped on tape, slider, stop | long 2026-12-19 |
+| 7 | Safety pin | Invented in about 3 hours to pay a 15 dollar debt; the patent was sold for 400 dollars (1849) | wire cut, coil spring, clasp stamp | long 2026-12-19 |
 | 8 | Super glue | Rejected twice (gun sights 1942, jet canopies) because it stuck to everything | chemical in sealed tube, moisture makes it set | todo |
 | 9 | Slinky | A navy engineer dropped a spring off a shelf and it "walked" (1943) | flat wire coiled 80 times, ends crimped | todo |
 | 10 | Microwave oven | A radar engineer's chocolate bar melted in his pocket (1945); the first one was taller than a man | magnetron, waveguide, turntable | todo |

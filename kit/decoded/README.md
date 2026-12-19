@@ -32,3 +32,13 @@ After the bubble wrap pilot: "Yes I like it , everyday day we gonna have 3 short
 ## Notes
 - Engine: decoded.py (2x supersampled PIL frames, 4 processes, ffmpeg). It needs kit/drawn/safe.py and kit/fonts.
 - The bed is synthesized (key changes per build); pops, thuds, dings and hums come from the build's sfx().
+- Dec 19 midday run (216-218 + 3 long stories): the ElevenLabs MCP returned word times (media[0].words) for the ARABIC
+  voices only; the English ones came back without words. `python3 align.py <mp3> <script.txt> <out.words.json>` makes the
+  words file from the mp3 and the exact script (pauses matched to punctuation; checked on the bubblewrap pilot: mean error
+  0.09 s, sentence starts within ~0.15 s). It is fine to use it for both languages.
+- The elevenlabsusercontent.com download_url is blocked by the proxy; fallback_download_url (storage.googleapis.com) works.
+- ANCHORS may be word indexes (ints): a first word like "He"/"The" that also appears inside the scene before would match
+  too early (each anchor is searched after the previous one, startswith). props.py holds shared props (belt, machine,
+  press, blade, gear, arrow, house, money, calendar, lightbulb...). PIL alpha fills draw OPAQUE here (the frame is RGBA and
+  is flattened without blending): never use alpha 0 to "hide" a fill, draw an outline instead.
+- Render time on 4 cores: ~80 s per 65 s video when nothing else runs.
