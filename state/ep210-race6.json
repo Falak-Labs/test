@@ -10,6 +10,15 @@
    "created": "2026-12-17T19:43:13+00:00",
    "link": "https://tiktok.com/@congratsengineer/video/7720473528797056269",
    "sentAt": "2026-12-18T03:01:19.223Z"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18001900116024286",
+   "link": "https://www.instagram.com/reel/DhIp_hgh_sX/",
+   "sentAt": "2026-12-19T15:32:44+00:00",
+   "dueAt": "2026-12-19T11:00:00+00:00"
   }
  }
 }
