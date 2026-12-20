@@ -1,4 +1,4 @@
-# Post status 2026-12-19T23:30:49+00:00
+# Post status 2026-12-20T01:39:09+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -475,7 +475,7 @@
 | ep20-racecar | en.tiktok | sent |  | 2026-11-12T02:21:47.864Z https://www.tiktok.com/@congratsengineer/video/7707104013971410190?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep20-racecar | en.youtube | sent |  | 2026-11-11T18:20:06.913Z https://www.youtube.com/shorts/bpjcPQGFwpU |
 | ep200-keytag-q | ar.tiktok | scheduled |  | 2026-12-20T06:30:00.000Z |
-| ep200-keytag | ar.tiktok | scheduled |  | 2026-12-20T00:30:00.000Z |
+| ep200-keytag | ar.tiktok | sent |  | 2026-12-20T00:32:08.798Z https://tiktok.com/@kef.tenbeni/video/7721177016292216078 |
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://www.tiktok.com/@congratsengineer/video/7719562079736204558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep200-keytag | en.youtube | sent |  | 2026-12-17T00:31:11.293Z https://www.youtube.com/shorts/A2i3OMVFbXQ |
 | ep201-handdryer | ar.tiktok | scheduled |  | 2026-12-20T03:30:00.000Z |
@@ -509,6 +509,7 @@
 | ep207-race3 | en.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://tiktok.com/@congratsengineer/video/7720102481740549390 |
 | ep208-race4 | ar.instagram | not created |  |  |
+| ep208-race4 | ar.tiktok | scheduled |  | 2026-12-21T06:30:00.000Z |
 | ep208-race4 | en.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://tiktok.com/@congratsengineer/video/7720133379584199949 |
 | ep209-race5 | ar.instagram | not created |  |  |
@@ -522,12 +523,13 @@
 | ep21-cruise | en.youtube | sent |  | 2026-11-12T22:01:02.256Z https://www.youtube.com/shorts/rZJXBckNN4Q |
 | ep210-race6 | ar.instagram | not created |  |  |
 | ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
+| ep211-race7 | ar.instagram | not created |  |  |
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://tiktok.com/@congratsengineer/video/7720504439764798733 |
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://tiktok.com/@congratsengineer/video/7720813755931577613 |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://tiktok.com/@congratsengineer/video/7720844711228968223 |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://tiktok.com/@congratsengineer/video/7720875476474006798 |
 | ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
-| ep216-playdoh | en.tiktok | scheduled |  | 2026-12-20T01:00:00.000Z |
+| ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://tiktok.com/@congratsengineer/video/7721184865663683870 |
 | ep217-postit | en.tiktok | scheduled |  | 2026-12-20T03:00:00.000Z |
 | ep218-velcro | en.tiktok | scheduled |  | 2026-12-20T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
