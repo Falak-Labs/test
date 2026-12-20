@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-20T12:47:19+00:00
+# Yallah Say Buffer channels, checked 2026-12-20T19:30:00+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -53,7 +53,7 @@
 - chat-cabin-en en.tiktok: scheduled, due 2026-12-22T00:02:24.000Z
 - chat-doorbell-en en.tiktok: sent, sent 2026-12-19T17:10:48.082Z, https://tiktok.com/@thedarktoldme/video/7721063470300515598
 - chat-drivethru-en en.tiktok: scheduled, due 2026-12-20T21:00:31.000Z
-- chat-elevator-en en.tiktok: scheduled, due 2026-12-20T17:01:52.000Z
+- chat-elevator-en en.tiktok: sent, sent 2026-12-20T17:10:17.863Z, https://tiktok.com/@thedarktoldme/video/7721434418237181197
 - chat-garage-en en.tiktok: scheduled, due 2026-12-21T17:00:24.000Z
 - chat-gas-en en.tiktok: sent, sent 2026-12-19T00:06:42.352Z, https://tiktok.com/@thedarktoldme/video/7720799347947916558
 - chat-hotel-en en.tiktok: sent, sent 2026-12-19T21:05:43.987Z, https://tiktok.com/@thedarktoldme/video/7721123807204822285
@@ -249,8 +249,8 @@
 - chat-ar-pilot ar.tiktok: sent, sent 2026-12-16T18:47:13.945Z, https://www.tiktok.com/@thedarktoldmear/video/7719974719298063629
 - chat-building-ar ar.tiktok: sent, sent 2026-12-18T17:35:45.060Z, https://tiktok.com/@thedarktoldmear/video/7720698875807419661
 - chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://tiktok.com/@thedarktoldmear/video/7720661829961256205
-- chat-chalet-ar ar.tiktok: scheduled, due 2026-12-20T17:30:35.000Z
-- chat-desert-ar ar.tiktok: scheduled, due 2026-12-20T15:02:56.000Z
+- chat-chalet-ar ar.tiktok: sent, sent 2026-12-20T17:33:36.406Z, https://tiktok.com/@thedarktoldmear/video/7721440490968730893
+- chat-desert-ar ar.tiktok: sent, sent 2026-12-20T15:08:32.309Z, https://tiktok.com/@thedarktoldmear/video/7721403025486515470
 - chat-farm-ar ar.tiktok: scheduled, due 2026-12-21T17:30:35.000Z
 - chat-grandpa-ar ar.tiktok: sent, sent 2026-12-19T20:07:08.549Z, https://tiktok.com/@thedarktoldmear/video/7721108703302225183
 - chat-guard-ar ar.tiktok: scheduled, due 2026-12-20T20:02:17.000Z
