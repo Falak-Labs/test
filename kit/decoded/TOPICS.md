@@ -21,6 +21,9 @@ new ones up. Keep at least 25 `todo` rows.
 | 5 | Pencil | There is no lead in it, only graphite + clay; one pencil can draw a line about 50 km long | graphite+clay rods, bake, slats, glue, shape, paint | long 2026-12-19 |
 | 6 | Zipper | First called a "clasp locker" (1893); the name "zipper" came from rubber boots (1920s) | teeth stamped on tape, slider, stop | long 2026-12-19 |
 | 7 | Safety pin | Invented in about 3 hours to pay a 15 dollar debt; the patent was sold for 400 dollars (1849) | wire cut, coil spring, clasp stamp | long 2026-12-19 |
+| 36 | Gift wrap | In 1917 a Kansas City card shop ran OUT of tissue paper before Christmas, sold fancy French envelope-lining paper instead, and it sold out [https://corporate.hallmark.com/Product/Gift-Wrap-Overview] | colour rollers print a big paper roll, dry, cut, roll onto tubes | todo |
+| 37 | Candy cane | Legend says a German choirmaster (1670) bent sugar sticks into shepherd's crooks to keep children quiet; for about 250 years the hook was bent BY HAND until a 1950s machine [https://www.history.com/articles/candy-canes-invented-germany] | boil sugar, pull it white, twist on a red stripe, cut sticks, bend the hook | short 219 2026-12-22 |
+| 38 | Stacked chip can | The engineer who designed the stacked-chip can (Fredric Baur, Pringles) asked to be buried in one; in 2008 part of his ashes were [https://en.wikipedia.org/wiki/Fred_Baur] | potato flake dough, roll a sheet, cut ovals, fry in curved saddle moulds, stack into the tube | short 221 2026-12-22 |
 | 8 | Super glue | Rejected twice (gun sights 1942, jet canopies) because it stuck to everything | chemical in sealed tube, moisture makes it set | todo |
 | 9 | Slinky | A navy engineer dropped a spring off a shelf and it "walked" (1943) | flat wire coiled 80 times, ends crimped | todo |
 | 10 | Microwave oven | A radar engineer's chocolate bar melted in his pocket (1945); the first one was taller than a man | magnetron, waveguide, turntable | todo |
@@ -37,7 +40,7 @@ new ones up. Keep at least 25 `todo` rows.
 | 21 | Pop-up toaster | Made because a factory canteen kept burning toast (1919) | heating wires, spring tray, timer | todo |
 | 22 | Headphones | First made on a kitchen table and sent to the Navy (1910) | magnet, coil, thin diaphragm | todo |
 | 23 | Matches | The safety match keeps the red stuff on the BOX, not the stick | wood splints, dip head, dry, box strip | todo |
-| 24 | Aluminium can | Made from one flat disc pulled into a cup; the bottom dome holds the pressure | blank, cup, draw and iron, dome, neck | todo |
+| 24 | Aluminium can | Made from one flat disc pulled into a cup; the bottom dome holds the pressure | blank, cup, draw and iron, dome, neck | short 220 2026-12-22 |
 | 25 | Glass bottle | Sand melts at about 1,500 C; a drop of glass ("gob") is blown into a mould | furnace, gob, blank mould, blow, anneal | todo |
 | 26 | Paper | Made from wood chips; paper can be recycled about 5 to 7 times | chips, pulp, screen, press, dry rollers | todo |
 | 27 | Crayons | Coloured wax poured into moulds; a factory makes millions a day | melt wax, pigment, mould, cool, label | todo |
@@ -49,3 +52,11 @@ new ones up. Keep at least 25 `todo` rows.
 | 33 | Traffic light | The first one (London, 1868) ran on gas and exploded | red/green lamps, timer, sensors | todo |
 | 34 | Paper clip | Bent wire in a double loop; in WWII Norway people wore it as a protest pin | wire feed, three bends, cut | todo |
 | 35 | Ice cream cone | Legend says a 1904 fair ran out of bowls, so a waffle seller rolled cones | batter, iron, roll, cool | todo |
+| 39 | Three-point seat belt | Volvo engineer Nils Bohlin made it in 1959 and Volvo gave the patent away FREE to every car maker [https://www.volvogroup.com/en/about-us/heritage/three-point-safety-belt.html] | weave strap, reel with locking pendulum, buckle, bolt three anchor points | todo |
+| 40 | Ballpoint pen | A newspaper journalist (Biro, 1938) saw newspaper ink dry fast but clog his fountain pen, so he put a tiny rolling ball at the tip [https://www.smithsonianmag.com/smart-news/the-story-of-laszlo-biro-the-man-who-invented-the-ballpoint-pen-30631082/] | brass tip, tiny steel ball pressed in, fill ink tube, snap in barrel | todo |
+| 41 | Toothbrush | The first mass-made toothbrush was invented in PRISON (William Addis, about 1770) from a saved bone and bristles [https://www.history.com/articles/who-invented-the-toothbrush] | mould plastic handle, drill holes, punch bristle tufts in with tiny metal anchors, trim | todo |
+| 42 | Sliced bread | The inventor's first machine plans burned in a fire (1917); sliced bread was first sold in 1928 in Chillicothe, Missouri [https://www.smithsonianmag.com/smart-news/take-look-patents-behind-sliced-bread-180963870/] | bake loaves, push through many moving blades, wrap in a bag | todo |
+| 43 | Fortune cookie | It is not from China: it came from Japan, brought to California by Japanese bakers in the early 1900s [https://www.smithsonianmag.com/arts-culture/cracking-open-the-history-of-fortune-cookies-28538557/] | pour thin batter circles, bake, drop paper fortune, fold twice while hot | todo |
+| 44 | Ketchup | In the 1830s tomato ketchup was sold as MEDICINE, even as pills, after a doctor (John Cook Bennett) praised tomatoes [https://www.atlasobscura.com/articles/tomato-pill] | crush tomatoes, cook down, add vinegar and sugar, strain, fill bottles | todo |
+| 45 | Flying disc | Students threw empty pie tins from the Frisbie Pie Company in Connecticut; the plastic toy took the bakery's name [https://www.mentalfloss.com/article/29137/how-empty-dessert-plate-inspired-frisbee] | melt plastic pellets, inject into a disc mould, cool, pop out | todo |
+| 46 | Adhesive bandage | A cotton buyer (Earle Dickson, 1920) made it for his wife, who kept cutting her fingers while cooking [https://lemelson.mit.edu/resources/earle-dickson] | gauze pad onto sticky tape, cover with peel strips, cut, wrap | todo |
