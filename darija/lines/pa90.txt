@@ -1,14 +1,13 @@
-# lab: whole word said slowly in one take, to be cut at the pauses (test, Nov 23)
+# Yallah Say, episode 90 (pa): five phrases, quiz, hard word (Visit) in a sentence.
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | s04a | Grand... moth... er.
-T | s04b | grand... muh... ther.
-T | s05a | Com... for... ta... ble.
-T | s05b | kum... fer... tuh... bul.
-T | s06a | Ce... le... bra... tion.
-T | s06b | seh... luh... bray... shun.
-T | s07a | Veg... ta... bles.
-T | s07b | vej... tuh... bulz.
-T | s12a | U... su... al... ly.
-T | s12b | yoo... zhoo... uh... lee.
-T | s03a | Pro... nun... ci... a... tion.
-T | s03b | pruh... nun... see... ay... shun.
+T | h1 | Visit: V مش F! كيف؟ ضلك للآخر!
+T | p01t | تعال زورنا!
+T | p02t | يلا نزور ستي!
+T | p03t | بحب أزور!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Visit.
+T | w6 | Good job! Visit!
+L | v1 | We visit Palestine every summer.
+T | v2 | بنزور فلسطين كل صيف.
+T | Tsl | Viz... it.

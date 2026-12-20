@@ -1,0 +1,122 @@
+{
+ "kind": "situation",
+ "title": "Asking the time",
+ "word": {
+  "full": "What time is it, please?",
+  "parts": [
+   "What time",
+   "is it,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "What time is it, please?",
+   "A",
+   "fe:clock",
+   {
+    "tts": "What time... is it... please?"
+   }
+  ],
+  [
+   "What time is it, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "What time is it, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "What time?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "It's three o'clock.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti t3ref lwe9t? Kifach tsewwel?",
+    "بغيتي تعرف الوقت؟ كيفاش تسول؟",
+    "Want to know the time? How do you ask?"
+   ]
+  ],
+  "board": [
+   "شحال فالساعة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قول معايا بشوية:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزربة!"
+   ],
+   [
+    "3awdha!",
+    "عاودها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوبك:"
+   ]
+  ],
+  "mean": "شحال فالساعة عافاك؟",
+  "title": "كيفاش تقول «شحال فالساعة» بالإنجليزية؟ ⏰🇲🇦",
+  "o1": "عجباتك؟ جربها اليوم، وتابعنا باش تتعلم جملة جديدة كل نهار!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bidak ta3ref is-sa3a? Kif bitis2al?",
+    "بدك تعرف الساعة؟ كيف بتسأل؟",
+    "Want to know the time? How do you ask?"
+   ]
+  ],
+  "board": [
+   "قديش الساعة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول معي شوي شوي:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هسا بسرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مرة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابك، قول بس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رح يردلك:"
+   ]
+  ],
+  "mean": "قديش الساعة لو سمحت؟",
+  "title": "كيف بتحكي «قديش الساعة» بالإنجليزي؟ ⏰🇵🇸",
+  "o1": "عجبتك؟ جربها اليوم، وتابعنا عشان تتعلم جملة جديدة كل يوم!"
+ }
+}
