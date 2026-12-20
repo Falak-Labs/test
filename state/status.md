@@ -1,4 +1,4 @@
-# Post status 2026-12-20T22:20:25+00:00
+# Post status 2026-12-20T23:43:43+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -536,10 +536,12 @@
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://www.tiktok.com/@congratsengineer/video/7720813755931577613?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep213-blueprint | ar.instagram | not created |  |  |
 | ep213-blueprint | ar.tiktok | scheduled |  | 2026-12-22T00:30:00.000Z |
+| ep213-blueprint | en.instagram | not created |  |  |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep214-sizes | ar.instagram | not created |  |  |
 | ep214-sizes | ar.tiktok | scheduled |  | 2026-12-22T03:30:00.000Z |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
+| ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
