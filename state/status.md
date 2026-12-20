@@ -1,4 +1,4 @@
-# Post status 2026-12-20T20:15:29+00:00
+# Post status 2026-12-20T22:20:25+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -497,7 +497,7 @@
 | ep204-carwash | en.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | ar.instagram | not created |  |  |
-| ep205-sodacan | ar.tiktok | scheduled |  | 2026-12-20T21:30:00.000Z |
+| ep205-sodacan | ar.tiktok | sent |  | 2026-12-20T21:32:26.476Z https://tiktok.com/@kef.tenbeni/video/7721501754088541453 |
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
@@ -540,6 +540,7 @@
 | ep214-sizes | ar.tiktok | scheduled |  | 2026-12-22T03:30:00.000Z |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
+| ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
