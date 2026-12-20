@@ -1,5 +1,5 @@
 """Dark Told Me drawn chat-horror episode from a JSON spec (Dec 16 2026). python3 dchat.py spec.json
-spec: {lang, name (chat title), msgs:[{t,side,text,typing?,vn?:voicefile}], ev:[[t,kind,arg?]], voice:[[t,file,'vn'|'door']],
+spec: {lang, name (chat title), msgs:[{t,side,text,typing?,vn?:voicefile}], ev:[[t,kind,arg?]], voice:[[t,file,'vn'|'door'|'clear']]; hook:[] = no title card (cold open on a bubble at t=0),
  hook:[l1,l2], cta:"Would you open the door?", end:[l1,l2], follow:"Follow for Message #3", glitch:t, total:t, ticks_until:t,
  quiet:[[a,b]], out}"""
 import json, sys, subprocess, wave, os
@@ -67,7 +67,8 @@ def load(p, g=1.0):
     return x * g / max(1e-6, np.abs(x).max()) * 0.8
 def prep_voice(src, mode):
     out = os.path.join(D, os.path.basename(src) + f'.{mode}.wav')
-    af = 'highpass=f=200,lowpass=f=900,aecho=0.8:0.6:40:0.35,volume=1.6' if mode == 'door' else 'highpass=f=250,lowpass=f=3800,volume=1.2'
+    af = {'door': 'highpass=f=200,lowpass=f=900,aecho=0.8:0.6:40:0.35,volume=1.6',
+          'clear': 'highpass=f=80,volume=1.5'}.get(mode, 'highpass=f=250,lowpass=f=3800,volume=1.2')   # clear = narrator (Grandma's Rule first line, Dec 20)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(D, src), '-ac', '1', '-ar', str(SR), '-af', af, out], check=True)
     return load(out, 0.9 if mode == 'door' else 1.0)
 
