@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-19T01:23:23+00:00
+# Yallah Say Buffer channels, checked 2026-12-20T01:32:14+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -180,6 +180,12 @@
 - ep83 ma.tiktok: error, due 2026-12-18T23:00:30.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - ep84 ma.instagram: sent, sent 2026-12-18T21:33:23.506Z, https://www.instagram.com/reel/DhGuf2PgS0K/
 - ep84 ma.tiktok: sent, sent 2026-12-18T21:33:12.582Z, https://tiktok.com/@yallah.say/video/7720759764313033997
+- ep85 ma.instagram: sent, sent 2026-12-19T13:09:17.415Z, https://www.instagram.com/reel/DhIZfAVNsU4/
+- ep85 ma.tiktok: error, due 2026-12-19T22:16:35.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep86 ma.instagram: sent, sent 2026-12-19T18:34:01.677Z, https://www.instagram.com/reel/DhI-yKch4Y8/
+- ep86 ma.tiktok: error, due 2026-12-19T23:00:37.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep87 ma.instagram: sent, sent 2026-12-19T21:32:39.364Z, https://www.instagram.com/reel/DhJTMgfsZiI/
+- ep87 ma.tiktok: sent, sent 2026-12-19T21:33:26.511Z, https://tiktok.com/@yallah.say/video/7721130933381860621
 - pilot1 ma.instagram: sent, sent 2026-12-15T20:09:20.414Z, https://www.instagram.com/reel/Dg-2cfch46T/
 - pilot1 ma.tiktok: error, due 2026-12-15T20:02:16.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - pilot1b ma.tiktok: error, due 2026-12-16T19:31:00.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
@@ -363,3 +369,9 @@
 - ep83 pa.instagram: not in Buffer's lists (id 18139143373757760)
 - ep84 pa.tiktok: sent, sent 2026-12-18T19:08:15.357Z, https://tiktok.com/@yallahsaypa/video/7720722659331411213
 - ep84 pa.instagram: not in Buffer's lists (id 18082123040443728)
+- ep85 pa.tiktok: sent, sent 2026-12-19T11:32:26.199Z, https://tiktok.com/@yallahsaypa/video/7720976333412617485
+- ep85 pa.instagram: not in Buffer's lists (id 18151204678720158)
+- ep86 pa.tiktok: sent, sent 2026-12-19T16:08:50.956Z, https://tiktok.com/@yallahsaypa/video/7721047514018860302
+- ep86 pa.instagram: not in Buffer's lists (id 18149202070716225)
+- ep87 pa.tiktok: sent, sent 2026-12-19T19:07:24.921Z, https://tiktok.com/@yallahsaypa/video/7721093369862032671
+- ep87 pa.instagram: not in Buffer's lists (id 18172496194470031)
