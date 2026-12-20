@@ -1,4 +1,4 @@
-# Post status 2026-12-20T16:11:49+00:00
+# Post status 2026-12-20T18:29:11+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -532,7 +532,9 @@
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://www.tiktok.com/@congratsengineer/video/7720504439764798733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep212-bridge | ar.instagram | not created |  |  |
 | ep212-bridge | ar.tiktok | scheduled |  | 2026-12-21T21:30:00.000Z |
+| ep212-bridge | en.instagram | not created |  |  |
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://www.tiktok.com/@congratsengineer/video/7720813755931577613?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep213-blueprint | ar.instagram | not created |  |  |
 | ep213-blueprint | ar.tiktok | scheduled |  | 2026-12-22T00:30:00.000Z |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
