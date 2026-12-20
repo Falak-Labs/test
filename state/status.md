@@ -1,4 +1,4 @@
-# Post status 2026-12-20T15:21:03+00:00
+# Post status 2026-12-20T16:11:49+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -489,7 +489,7 @@
 | ep202-suitcase | en.instagram | not created |  |  |
 | ep202-suitcase | en.tiktok | sent |  | 2026-12-15T20:02:49.681Z https://www.tiktok.com/@congratsengineer/video/7719623416285809933?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep203-letter | ar.instagram | not created |  |  |
-| ep203-letter | ar.tiktok | scheduled |  | 2026-12-20T15:30:00.000Z |
+| ep203-letter | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-20T15:30:00.000Z |
 | ep203-letter | en.instagram | not created |  |  |
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | ar.instagram | not created |  |  |
@@ -533,6 +533,7 @@
 | ep212-bridge | ar.instagram | not created |  |  |
 | ep212-bridge | ar.tiktok | scheduled |  | 2026-12-21T21:30:00.000Z |
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://www.tiktok.com/@congratsengineer/video/7720813755931577613?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep213-blueprint | ar.tiktok | scheduled |  | 2026-12-22T00:30:00.000Z |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
@@ -875,6 +876,7 @@
 | ep90-pen | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T14:00:00.000Z |
 | ep90-pen | en.instagram | sent |  | 2026-11-26T11:06:07.122Z https://www.instagram.com/reel/DgM8_7fprjC/ |
 | ep90-pen | en.tiktok | sent |  | 2026-11-26T11:03:24.955Z https://www.tiktok.com/@congratsengineer/video/7712433617896525069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep900-xmaslights | en.tiktok | scheduled |  | 2026-12-21T02:30:00.000Z |
 | ep91-arch | ar.instagram | sent |  | 2026-11-26T22:31:34.012Z https://www.instagram.com/reel/DgOLrBrSWFK/ |
 | ep91-arch | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T02:30:00.000Z |
 | ep91-arch | en.instagram | sent |  | 2026-11-26T18:32:45.318Z https://www.instagram.com/reel/DgNwTStBNd_/ |

@@ -1,4 +1,4 @@
-# Last posting run 2026-12-20T15:16:35+00:00
+# Last posting run 2026-12-20T16:07:31+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -405,7 +405,7 @@
 - ep212-bridge ar.youtube: on hold in posts/ep212-bridge.yml
 - ep213-blueprint en.youtube: on hold in posts/ep213-blueprint.yml
 - ep213-blueprint ar.youtube: on hold in posts/ep213-blueprint.yml
-- ep213-blueprint ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep213-blueprint ar.tiktok: scheduled (Tue 22 Dec 00:30 UTC) id 6b27fd45c7a6e541bd4938ff
 - ep214-sizes en.youtube: on hold in posts/ep214-sizes.yml
 - ep214-sizes ar.youtube: on hold in posts/ep214-sizes.yml
 - ep214-sizes ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -424,5 +424,10 @@
 - ep215-bubblewrap en.youtube: on hold in posts/ep215-bubblewrap.yml
 - ep215-bubblewrap ar.youtube: on hold in posts/ep215-bubblewrap.yml
 - ep215-bubblewrap ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ep900-xmaslights en.youtube: on hold in posts/ep900-xmaslights.yml
+-   note: GitHub Pages is not serving media/ep900-xmaslights-en.mp4; using the raw GitHub link
+- ep900-xmaslights en.tiktok: scheduled (Mon 21 Dec 02:30 UTC) id 6b27fe37ba690c34a159d7fd
+- ep900-xmaslights ar.youtube: on hold in posts/ep900-xmaslights.yml
+- ep900-xmaslights ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
