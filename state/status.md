@@ -1,4 +1,4 @@
-# Post status 2026-12-20T18:29:11+00:00
+# Post status 2026-12-20T19:51:56+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -493,7 +493,7 @@
 | ep203-letter | en.instagram | not created |  |  |
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | ar.instagram | not created |  |  |
-| ep204-carwash | ar.tiktok | scheduled |  | 2026-12-20T18:30:00.000Z |
+| ep204-carwash | ar.tiktok | sent |  | 2026-12-20T18:32:26.040Z https://tiktok.com/@kef.tenbeni/video/7721455556271066382 |
 | ep204-carwash | en.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | ar.instagram | not created |  |  |
@@ -537,17 +537,21 @@
 | ep213-blueprint | ar.instagram | not created |  |  |
 | ep213-blueprint | ar.tiktok | scheduled |  | 2026-12-22T00:30:00.000Z |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep214-sizes | ar.tiktok | scheduled |  | 2026-12-22T03:30:00.000Z |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep219-candycane | en.tiktok | scheduled |  | 2026-12-21T01:30:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.youtube | sent |  | 2026-11-12T19:01:52.056Z https://www.youtube.com/shorts/ASZ-gewifFk |
 | ep22-datacenter | en.instagram | sent |  | 2026-11-12T18:02:53.973Z https://www.instagram.com/reel/Dfppwv9MGpQ/ |
 | ep22-datacenter | en.tiktok | sent |  | 2026-11-12T18:02:30.666Z https://www.tiktok.com/@congratsengineer/video/7707346707947834655?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | en.youtube | sent |  | 2026-11-12T18:01:20.767Z https://www.youtube.com/shorts/ymZ7GCa-wAk |
+| ep220-candome | en.tiktok | scheduled |  | 2026-12-21T03:30:00.000Z |
+| ep221-saddlechip | en.tiktok | scheduled |  | 2026-12-21T05:30:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | ar.youtube | sent |  | 2026-11-12T21:00:34.358Z https://www.youtube.com/shorts/jJtWOINg798 |
