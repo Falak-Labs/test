@@ -1,10 +1,13 @@
 # Build: "What if you plug 1 million Christmas lights into your house" -- first WHAT-IF chain pilot (Dec 20 2026).
 # Format from the car-lights study (growth/trends/2026-12-20-car-lights-study.md): promise + picture in second 1,
 # "So you / But" problem-fix chain, faceless mascot "you", comedy visual ending. Night street instead of the workshop.
-_orig_find = find
+import re as _re
+def _plain(x): return _re.sub('[\u064B-\u0652\u0670\u0640]', '', x)   # strip Arabic diacritics (tashkeel rule, Dec 20)
 def find(w, after=0):                       # '>So' = the NEXT 'So' after the previous anchor
-    if w.startswith('>'): return _orig_find(w[1:], after + 1)
-    return _orig_find(w, after)
+    if w.startswith('>'): w, after = w[1:], after + 1
+    for i in range(after, len(WORDS)):
+        if _plain(WORDS[i]).startswith(_plain(w)): return i
+    raise KeyError(w)
 
 ANCHORS = {'en': ['If', 'But', 'Because', 'Your', 'So', 'Now', 'So', '>So', 'Which', 'So', 'The', 'At', 'Follow'],
            'ar': ['لو', 'بس', 'لأن', 'وجيرانك', 'فتمد', 'الحين', 'فتركب', 'فتحط', 'وهنا', 'فتخلي', 'الطيارة', 'نص', 'تابعنا']}
@@ -224,7 +227,7 @@ def sc4(t, u, D):                     # private cable to the power plant
     n = max(2, int(len(pts) * k) + 1)
     t.thick(pts[:n], (40, 40, 40), 14)
     label(t, 420, 720, L['cable'], u / 0.8, (255, 214, 60), 90)
-    label(t, 760, 880, L['plant'], (u - 0.8) / 0.8, (255, 255, 255), 54)
+    label(t, 640, 880, L['plant'], (u - 0.8) / 0.8, (255, 255, 255), 54)
 
 def sc5(t, u, D):                     # lights on, meter smokes
     house(t, u, cx=330, on=1)
