@@ -1,4 +1,4 @@
-# Last posting run 2026-12-20T19:40:34+00:00
+# Last posting run 2026-12-20T20:15:09+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -407,7 +407,6 @@
 - ep213-blueprint ar.youtube: on hold in posts/ep213-blueprint.yml
 - ep214-sizes en.youtube: on hold in posts/ep214-sizes.yml
 - ep214-sizes ar.youtube: on hold in posts/ep214-sizes.yml
-- ep214-sizes ar.tiktok: scheduled (Tue 22 Dec 03:30 UTC) id 6b282f35544619e16032cd26
 - ep216-playdoh en.youtube: on hold in posts/ep216-playdoh.yml
 - ep216-playdoh ar.youtube: on hold in posts/ep216-playdoh.yml
 - ep216-playdoh ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -427,18 +426,13 @@
 - ep900-xmaslights ar.youtube: on hold in posts/ep900-xmaslights.yml
 - ep900-xmaslights ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep219-candycane en.youtube: on hold in posts/ep219-candycane.yml
--   note: GitHub Pages is not serving media/ep219-candycane-en.mp4; using the raw GitHub link
-- ep219-candycane en.tiktok: scheduled (Mon 21 Dec 01:30 UTC) id 6b283027c7a6e541bd5d8945
 - ep219-candycane ar.youtube: on hold in posts/ep219-candycane.yml
 - ep219-candycane ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep220-candome en.youtube: on hold in posts/ep220-candome.yml
--   note: GitHub Pages is not serving media/ep220-candome-en.mp4; using the raw GitHub link
-- ep220-candome en.tiktok: scheduled (Mon 21 Dec 03:30 UTC) id 6b283119f2c012c1b7790be0
 - ep220-candome ar.youtube: on hold in posts/ep220-candome.yml
 - ep220-candome ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - ep221-saddlechip en.youtube: on hold in posts/ep221-saddlechip.yml
-- ep221-saddlechip en.tiktok: scheduled (Mon 21 Dec 05:30 UTC) id 6b2831cff2c012c1b7793559
 - ep221-saddlechip ar.youtube: on hold in posts/ep221-saddlechip.yml
 - ep221-saddlechip ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
