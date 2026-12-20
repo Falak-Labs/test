@@ -1,4 +1,4 @@
-# Post status 2026-12-20T02:16:11+00:00
+# Post status 2026-12-20T04:30:55+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -478,7 +478,7 @@
 | ep200-keytag | ar.tiktok | sent |  | 2026-12-20T00:32:08.798Z https://tiktok.com/@kef.tenbeni/video/7721177016292216078 |
 | ep200-keytag | en.tiktok | sent |  | 2026-12-15T16:05:09.777Z https://www.tiktok.com/@congratsengineer/video/7719562079736204558?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep200-keytag | en.youtube | sent |  | 2026-12-17T00:31:11.293Z https://www.youtube.com/shorts/A2i3OMVFbXQ |
-| ep201-handdryer | ar.tiktok | scheduled |  | 2026-12-20T03:30:00.000Z |
+| ep201-handdryer | ar.tiktok | sent |  | 2026-12-20T03:32:16.921Z https://tiktok.com/@kef.tenbeni/video/7721223413498514702 |
 | ep201-handdryer | en.tiktok | sent |  | 2026-12-15T18:05:30.741Z https://www.tiktok.com/@congratsengineer/video/7719593178101320974?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep202-coin | en.instagram | not created |  |  |
 | ep202-coin | en.tiktok | sent |  | 2026-12-15T22:01:45.503Z https://www.tiktok.com/@congratsengineer/video/7719654164376112398?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -513,6 +513,7 @@
 | ep208-race4 | en.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://tiktok.com/@congratsengineer/video/7720133379584199949 |
 | ep209-race5 | ar.instagram | not created |  |  |
+| ep209-race5 | ar.tiktok | scheduled |  | 2026-12-21T09:30:00.000Z |
 | ep209-race5 | en.instagram | not created |  |  |
 | ep209-race5 | en.tiktok | sent |  | 2026-12-18T01:02:49.311Z https://tiktok.com/@congratsengineer/video/7720442792454933791 |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
@@ -522,6 +523,7 @@
 | ep21-cruise | en.tiktok | sent |  | 2026-11-12T14:03:28.997Z https://www.tiktok.com/@congratsengineer/video/7707284566070889741?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | en.youtube | sent |  | 2026-11-12T22:01:02.256Z https://www.youtube.com/shorts/rZJXBckNN4Q |
 | ep210-race6 | ar.instagram | not created |  |  |
+| ep210-race6 | en.instagram | not created |  |  |
 | ep210-race6 | en.tiktok | sent |  | 2026-12-18T03:01:19.223Z https://tiktok.com/@congratsengineer/video/7720473528797056269 |
 | ep211-race7 | ar.instagram | not created |  |  |
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://tiktok.com/@congratsengineer/video/7720504439764798733 |
@@ -530,7 +532,7 @@
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://tiktok.com/@congratsengineer/video/7720875476474006798 |
 | ep215-bubblewrap | en.tiktok | scheduled |  | 2026-12-20T23:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://tiktok.com/@congratsengineer/video/7721184865663683870 |
-| ep217-postit | en.tiktok | scheduled |  | 2026-12-20T03:00:00.000Z |
+| ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://tiktok.com/@congratsengineer/video/7721215874224491790 |
 | ep218-velcro | en.tiktok | scheduled |  | 2026-12-20T05:00:00.000Z |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -930,4 +932,4 @@
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm21 | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-20T06:30:00.000Z |
 | sm21 | en.tiktok | sent |  | 2026-12-13T20:15:44.883Z https://www.tiktok.com/@congratsengineer/video/7718884400175287565?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| sm22 | en.tiktok | sending |  | 2026-12-20T02:15:00.000Z |
+| sm22 | en.tiktok | sent |  | 2026-12-20T02:16:50.028Z https://tiktok.com/@congratsengineer/video/7721203993300520206 |
