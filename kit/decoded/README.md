@@ -19,6 +19,9 @@ After the bubble wrap pilot: "Yes I like it , everyday day we gonna have 3 short
    lfBVYbXnblkOddWFfEIg, AR Mansour 5HAezIQAaoSgJypcI0NP. creative_get_flow_run_status gives media[0].words: save them
    as builds/<slug>/<slug>-<lang>.words.json ([[text, start, end], ...]). Download the mp3 from fallback_download_url
    (storage.googleapis.com is reachable) to builds/<slug>/<slug>-<lang>.mp3. About 400 credits a language.
+   Pace: decoded.py plays the voice 1.12x faster (ffmpeg atempo, pitch kept) and scales the word times to match
+   (Ahmad, Dec 20: "make it speak a lil faster"). Keep the saved mp3 and words at the recorded pace; VOICE_SPEED=1 renders the old pace.
+   Target after the speed-up: 40-55 s per Short (midday HUB NOTE L).
 4. Copy builds/bubblewrap/bubblewrap.py to builds/<slug>/<slug>.py and draw NEW scenes for the new object: one scene
    per sentence group (ANCHORS = first word of each scene, both languages), EVENTS for the moments a sound or stamp
    must land on, LABELS for the chunky words, MERGE for Arabic numbers said as words. Reuse the engine helpers
