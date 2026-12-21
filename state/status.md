@@ -1,4 +1,4 @@
-# Post status 2026-12-21T01:34:49+00:00
+# Post status 2026-12-21T01:45:21+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -544,6 +544,7 @@
 | ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep217-postit | ar.tiktok | scheduled |  | 2026-12-22T09:30:00.000Z |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://tiktok.com/@congratsengineer/video/7721563502242024718 |
@@ -948,5 +949,5 @@
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm21 | ar.tiktok | sent |  | 2026-12-20T06:32:03.074Z https://www.tiktok.com/@kef.tenbeni/video/7721269713312943373?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm21 | en.tiktok | sent |  | 2026-12-13T20:15:44.883Z https://www.tiktok.com/@congratsengineer/video/7718884400175287565?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| sm22 | ar.tiktok | scheduled |  | 2026-12-21T01:36:34.000Z |
+| sm22 | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-21T01:36:34.000Z |
 | sm22 | en.tiktok | sent |  | 2026-12-20T02:16:50.028Z https://www.tiktok.com/@congratsengineer/video/7721203993300520206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
