@@ -1,4 +1,4 @@
-# Post status 2026-12-21T01:45:21+00:00
+# Post status 2026-12-21T04:56:00+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -505,7 +505,7 @@
 | ep206-race2 | en.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://www.tiktok.com/@congratsengineer/video/7720071646324739342?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep207-race3 | ar.instagram | not created |  |  |
-| ep207-race3 | ar.tiktok | scheduled |  | 2026-12-21T03:30:00.000Z |
+| ep207-race3 | ar.tiktok | sent |  | 2026-12-21T03:31:35.829Z https://tiktok.com/@kef.tenbeni/video/7721594607758232845 |
 | ep207-race3 | en.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://www.tiktok.com/@congratsengineer/video/7720102481740549390?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep208-race4 | ar.instagram | not created |  |  |
@@ -546,6 +546,7 @@
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | ar.tiktok | scheduled |  | 2026-12-22T09:30:00.000Z |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep218-velcro | ar.tiktok | scheduled |  | 2026-12-22T12:30:00.000Z |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://tiktok.com/@congratsengineer/video/7721563502242024718 |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
@@ -554,7 +555,7 @@
 | ep22-datacenter | en.instagram | sent |  | 2026-11-12T18:02:53.973Z https://www.instagram.com/reel/Dfppwv9MGpQ/ |
 | ep22-datacenter | en.tiktok | sent |  | 2026-11-12T18:02:30.666Z https://www.tiktok.com/@congratsengineer/video/7707346707947834655?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | en.youtube | sent |  | 2026-11-12T18:01:20.767Z https://www.youtube.com/shorts/ymZ7GCa-wAk |
-| ep220-candome | en.tiktok | scheduled |  | 2026-12-21T03:30:00.000Z |
+| ep220-candome | en.tiktok | sending |  | 2026-12-21T03:30:00.000Z |
 | ep221-saddlechip | en.tiktok | scheduled |  | 2026-12-21T05:30:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -886,7 +887,7 @@
 | ep90-pen | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T14:00:00.000Z |
 | ep90-pen | en.instagram | sent |  | 2026-11-26T11:06:07.122Z https://www.instagram.com/reel/DgM8_7fprjC/ |
 | ep90-pen | en.tiktok | sent |  | 2026-11-26T11:03:24.955Z https://www.tiktok.com/@congratsengineer/video/7712433617896525069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep900-xmaslights | en.tiktok | scheduled |  | 2026-12-21T02:30:00.000Z |
+| ep900-xmaslights | en.tiktok | sent |  | 2026-12-21T02:30:58.507Z https://tiktok.com/@congratsengineer/video/7721578970763758862 |
 | ep91-arch | ar.instagram | sent |  | 2026-11-26T22:31:34.012Z https://www.instagram.com/reel/DgOLrBrSWFK/ |
 | ep91-arch | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T02:30:00.000Z |
 | ep91-arch | en.instagram | sent |  | 2026-11-26T18:32:45.318Z https://www.instagram.com/reel/DgNwTStBNd_/ |
