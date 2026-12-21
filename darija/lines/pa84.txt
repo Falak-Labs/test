@@ -1,5 +1,0 @@
-# Yallah Say wheel 84 (pa): the teacher's three questions.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | q1 | بالتاكسي وبدك، تنزل هون
-T | q2 | ضاعت منك البطاقة، ورحت على البنك
-T | q3 | الشنطة تبعتك ما إجت، بالمطار

@@ -1,7 +1,0 @@
-# Yallah Say, episode 89: the pupils' English lines that both dialects share (hard word: What time is it, please?).
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | What time... is it... please?
-L | p02k | What time is it, please?
-A | p03k | What time is it, please?
-L | p04k | What time?
-A | p05k | It's three o'clock.
