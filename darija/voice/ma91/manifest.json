@@ -15,50 +15,80 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 63,
+ "requested_characters": 160,
  "recorded_this_run": [
-  "s12c",
-  "s12d",
-  "s12e",
-  "s12f"
+  "h1",
+  "p01t",
+  "p02t",
+  "p03t",
+  "p04t",
+  "p05t",
+  "o1"
  ],
  "notes": [],
  "lines": [
   {
-   "id": "s12c",
+   "id": "h1",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Yoo... zhuh... lee.",
+   "text": "فالمَطعم بغيتي الطّواليت؟ كِيفاش تسَوّل؟",
+   "characters": 40,
+   "model": "eleven_v4",
+   "seconds": 3.36
+  },
+  {
+   "id": "p01t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "قُول معايا بشْوِيّة:",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "p02t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "دابا بالزّربة!",
+   "characters": 14,
+   "model": "eleven_v4",
+   "seconds": 1.6
+  },
+  {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "عاوْدها!",
+   "characters": 8,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "p04t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "مع صْحابك، قول غير:",
    "characters": 19,
    "model": "eleven_v4",
-   "seconds": 2.64
+   "seconds": 2.08
   },
   {
-   "id": "s12d",
+   "id": "p05t",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "U... sual... ly.",
-   "characters": 16,
+   "text": "غادي يجاوْبك:",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 2.72
+   "seconds": 1.36
   },
   {
-   "id": "s12e",
+   "id": "o1",
    "speaker": "T",
    "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "Usu... ally.",
-   "characters": 12,
+   "text": "الجّاية رقم جوج: كِيفاش تطلب الحْساب. تابْعنا!",
+   "characters": 46,
    "model": "eleven_v4",
-   "seconds": 1.84
-  },
-  {
-   "id": "s12f",
-   "speaker": "T",
-   "voice": "OfGMGmhShO8iL9jCkXy8",
-   "text": "U... su... ally.",
-   "characters": 16,
-   "model": "eleven_v4",
-   "seconds": 2.56
+   "seconds": 4.32
   }
  ]
 }

@@ -15,50 +15,80 @@
   "eleven_flash_v2",
   "eleven_storytel_v2"
  ],
- "requested_characters": 63,
+ "requested_characters": 164,
  "recorded_this_run": [
-  "s12c",
-  "s12d",
-  "s12e",
-  "s12f"
+  "h1",
+  "p01t",
+  "p02t",
+  "p03t",
+  "p04t",
+  "p05t",
+  "o1"
  ],
  "notes": [],
  "lines": [
   {
-   "id": "s12c",
+   "id": "h1",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Yoo... zhuh... lee.",
-   "characters": 19,
+   "text": "بالمَطعم بِدّك الحَمّام؟ كيف بِتِسأل؟",
+   "characters": 37,
    "model": "eleven_v4",
-   "seconds": 2.72
+   "seconds": 3.36
   },
   {
-   "id": "s12d",
+   "id": "p01t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "U... sual... ly.",
-   "characters": 16,
-   "model": "eleven_v4",
-   "seconds": 2.0
-  },
-  {
-   "id": "s12e",
-   "speaker": "T",
-   "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "Usu... ally.",
-   "characters": 12,
+   "text": "قول مَعي شْوَيّ شْوَيّ:",
+   "characters": 23,
    "model": "eleven_v4",
    "seconds": 1.92
   },
   {
-   "id": "s12f",
+   "id": "p02t",
    "speaker": "T",
    "voice": "jAAHNNqlbAX9iWjJPEtE",
-   "text": "U... su... ally.",
-   "characters": 16,
+   "text": "هَسّا بسُرعة!",
+   "characters": 13,
    "model": "eleven_v4",
-   "seconds": 2.56
+   "seconds": 1.52
+  },
+  {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "كمان مَرّة!",
+   "characters": 11,
+   "model": "eleven_v4",
+   "seconds": 1.12
+  },
+  {
+   "id": "p04t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "مع شبابَك، قول بَس:",
+   "characters": 19,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "p05t",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "رَح يرُدّلَك:",
+   "characters": 13,
+   "model": "eleven_v4",
+   "seconds": 1.28
+  },
+  {
+   "id": "o1",
+   "speaker": "T",
+   "voice": "jAAHNNqlbAX9iWjJPEtE",
+   "text": "الجاية رقم اتنين: كيف بِتُطلب الحِساب. تابْعونا!",
+   "characters": 48,
+   "model": "eleven_v4",
+   "seconds": 4.48
   }
  ]
 }
