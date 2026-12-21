@@ -1,7 +1,0 @@
-# Yallah Say, episode 92: the pupils' English lines that both dialects share (hard word: Can I get the bill, please?).
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | Can I get... the bill... please?
-L | p02k | Can I get the bill, please?
-A | p03k | Can I get the bill, please?
-L | p04k | The bill, please!
-A | p05k | Sure, one moment.

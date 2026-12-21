@@ -1,7 +1,0 @@
-# Yallah Say, episode 72: the pupils' English lines that both dialects share (hard word: Sorry, I didn't understand.).
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | Sorry... I didn't... understand.
-L | p02k | Sorry, I didn't understand.
-A | p03k | Sorry, I didn't understand.
-L | p04k | Sorry, what?
-A | p05k | No problem! I will say it again.

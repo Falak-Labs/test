@@ -1,5 +1,0 @@
-# One line per POV build: episode, the thing, the system (never repeat a system)
-202 suitcase / airport baggage system (pilot, Dec 15 2026)
-203 letter / postal mail sorting plant (hub midday run, Dec 15 2026)
-204 car / tunnel car wash (hub midday run, Dec 15 2026)
-205 soda can / aluminium can recycling (hub midday run, Dec 15 2026)
