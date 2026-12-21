@@ -1,5 +1,0 @@
-# Yallah Say wheel 82: the three English answers both dialects share.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-E | a1 | Where can I get a taxi?
-E | a2 | How much is the water?
-E | a3 | I have a reservation.

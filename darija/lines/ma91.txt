@@ -1,9 +1,0 @@
-# Yallah Say, episode 91 (ma): five phrases, quiz, hard word (Where is the bathroom, please?) in a sentence.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | فالمَطعم بغيتي الطّواليت؟ كِيفاش تسَوّل؟
-T | p01t | قُول معايا بشْوِيّة:
-T | p02t | دابا بالزّربة!
-T | p03t | عاوْدها!
-T | p04t | مع صْحابك، قول غير:
-T | p05t | غادي يجاوْبك:
-T | o1 | الجّاية رقم جوج: كِيفاش تطلب الحْساب. تابْعنا!

@@ -1,7 +1,0 @@
-# Yallah Say, episode 93: the pupils' English lines that both dialects share (hard word: I'm lost, can you help me, please?).
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-A | p01k | I'm lost... can you... help me... please?
-L | p02k | I'm lost, can you help me, please?
-A | p03k | I'm lost, can you help me, please?
-L | p04k | I'm lost!
-A | p05k | Sure, where to?

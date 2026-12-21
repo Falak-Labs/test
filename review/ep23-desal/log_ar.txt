@@ -1,6 +1,0 @@
-desal_ar_sa: 70.47s, 2114 frames
-video done in 466s
-audio done
-final out/desal_ar_sa/desal_ar_sa_final.mp4
-QA  duration 70.47s  loudness -14.0 LUFS  true peak -1.3 dBFS  1080x1920 @ 30/1  frames 2114
-QA sheet out/desal_ar_sa/qa_sheet.png

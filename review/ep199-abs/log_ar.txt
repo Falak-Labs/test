@@ -1,7 +1,0 @@
-abs_ar_sa: 77.79s, 2334 frames
-cover out/abs_ar_sa/cover.png: ['فرامل ضد', 'الانغلاق'] (frame 0 of the video)
-video done in 366s
-audio done
-final out/abs_ar_sa/abs_ar_sa_final.mp4
-QA  duration 77.80s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2334
-QA sheet out/abs_ar_sa/qa_sheet.png

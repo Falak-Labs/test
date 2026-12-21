@@ -1,5 +1,0 @@
-# Yallah Say wheel 80 (ma): the teacher's three questions.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | q1 | ركبتي فالطاكسي، وبغيتي تمشي لمحطة التران
-T | q2 | راسك كيضرك، وكتهضر مع الطبيب
-T | q3 | بغيتي تحل حساب، فالبنك

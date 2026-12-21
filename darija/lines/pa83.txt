@@ -1,5 +1,0 @@
-# Yallah Say wheel 83 (pa): the teacher's three questions.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | q1 | طلبت شاي بالمطعم، وما بدك سكر
-T | q2 | رح توصل متأخر، على الشغل
-T | q3 | بالمستشفى وبتدوّر، على الصيدلية

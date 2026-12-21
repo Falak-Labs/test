@@ -1,5 +1,0 @@
-# Yallah Say wheel 81 (ma): the teacher's three questions.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | q1 | الحوايج صغار عليك، وبغيتي قياس كبر
-T | q2 | أول نهار فالخدمة، وكتسلم على المدير
-T | q3 | دخلتي للريسطو، وبغيتي طابلة لجوج

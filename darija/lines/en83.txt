@@ -1,5 +1,0 @@
-# Yallah Say wheel 83: the three English answers both dialects share.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-E | a1 | No sugar, please.
-E | a2 | I'm running late, sorry!
-E | a3 | Where is the pharmacy?
