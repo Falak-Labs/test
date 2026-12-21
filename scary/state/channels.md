@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-20T19:30:00+00:00
+# Yallah Say Buffer channels, checked 2026-12-21T00:38:52+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -52,14 +52,17 @@
 - chat-babysit-en en.tiktok: sent, sent 2026-12-18T21:05:50.006Z, https://tiktok.com/@thedarktoldme/video/7720752979913084174
 - chat-cabin-en en.tiktok: scheduled, due 2026-12-22T00:02:24.000Z
 - chat-doorbell-en en.tiktok: sent, sent 2026-12-19T17:10:48.082Z, https://tiktok.com/@thedarktoldme/video/7721063470300515598
-- chat-drivethru-en en.tiktok: scheduled, due 2026-12-20T21:00:31.000Z
+- chat-drivethru-en en.tiktok: sent, sent 2026-12-20T21:04:32.253Z, https://tiktok.com/@thedarktoldme/video/7721494805934656781
 - chat-elevator-en en.tiktok: sent, sent 2026-12-20T17:10:17.863Z, https://tiktok.com/@thedarktoldme/video/7721434418237181197
 - chat-garage-en en.tiktok: scheduled, due 2026-12-21T17:00:24.000Z
 - chat-gas-en en.tiktok: sent, sent 2026-12-19T00:06:42.352Z, https://tiktok.com/@thedarktoldme/video/7720799347947916558
 - chat-hotel-en en.tiktok: sent, sent 2026-12-19T21:05:43.987Z, https://tiktok.com/@thedarktoldme/video/7721123807204822285
-- chat-lake-en en.tiktok: scheduled, due 2026-12-21T00:01:41.000Z
+- chat-lake-en en.tiktok: sent, sent 2026-12-21T00:05:56.731Z, https://tiktok.com/@thedarktoldme/video/7721541316475227405
 - chat-monitor-en en.tiktok: scheduled, due 2026-12-21T21:02:14.000Z
 - chat-roommate-en en.tiktok: sent, sent 2026-12-18T17:18:36.512Z, https://tiktok.com/@thedarktoldme/video/7720694127293222157
+- chat-rule1-en en.tiktok: scheduled, due 2026-12-22T17:02:30.000Z
+- chat-rule2-en en.tiktok: scheduled, due 2026-12-22T21:02:47.000Z
+- chat-rule3-en en.tiktok: scheduled, due 2026-12-23T00:01:06.000Z
 - chat-train-en en.tiktok: sent, sent 2026-12-20T00:05:28.965Z, https://tiktok.com/@thedarktoldme/video/7721170101000490253
 - chellah-p1-en en.tiktok: sent, sent 2026-12-11T17:12:59.690Z, https://www.tiktok.com/@thedarktoldme/video/7718095283871157517
 - chellah-p2-en en.tiktok: sent, sent 2026-12-11T21:04:54.360Z, https://www.tiktok.com/@thedarktoldme/video/7718155063885319437
@@ -145,6 +148,7 @@
 - jazirah-p2-en en.tiktok: sent, sent 2026-11-27T21:05:05.713Z, https://www.tiktok.com/@thedarktoldme/video/7712959742091496718
 - jazirah-p3-en en.instagram: sent, sent 2026-11-28T00:05:20.423Z, https://www.instagram.com/reel/DgQ7MVZBvaF/
 - jazirah-p3-en en.tiktok: sent, sent 2026-11-28T00:03:55.639Z, https://www.tiktok.com/@thedarktoldme/video/7713006076458781966
+- jinn-bahla-en en.tiktok: scheduled, due 2026-12-22T03:02:12.000Z
 - mary-p1-en en.instagram: sent, sent 2026-11-28T17:11:38.539Z, https://www.instagram.com/reel/DgSwjcpS6Ch/
 - mary-p1-en en.tiktok: sent, sent 2026-11-28T17:08:24.197Z, https://www.tiktok.com/@thedarktoldme/video/7713270054317460750
 - mary-p2-en en.instagram: sent, sent 2026-11-28T21:04:24.826Z, https://www.instagram.com/reel/DgTLSY0BHbm/
@@ -247,18 +251,21 @@
 - borley-p3-ar ar.tiktok: sent, sent 2026-12-02T20:07:08.028Z, https://www.tiktok.com/@thedarktoldmear/video/7714800459919150350
 - catacombs-ar ar.tiktok: sent, sent 2026-12-15T20:07:34.199Z, https://www.tiktok.com/@thedarktoldmear/video/7719624671620025613
 - chat-ar-pilot ar.tiktok: sent, sent 2026-12-16T18:47:13.945Z, https://www.tiktok.com/@thedarktoldmear/video/7719974719298063629
+- chat-beach-ar ar.tiktok: scheduled, due 2026-12-22T20:01:32.000Z
 - chat-building-ar ar.tiktok: sent, sent 2026-12-18T17:35:45.060Z, https://tiktok.com/@thedarktoldmear/video/7720698875807419661
 - chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://tiktok.com/@thedarktoldmear/video/7720661829961256205
 - chat-chalet-ar ar.tiktok: sent, sent 2026-12-20T17:33:36.406Z, https://tiktok.com/@thedarktoldmear/video/7721440490968730893
 - chat-desert-ar ar.tiktok: sent, sent 2026-12-20T15:08:32.309Z, https://tiktok.com/@thedarktoldmear/video/7721403025486515470
 - chat-farm-ar ar.tiktok: scheduled, due 2026-12-21T17:30:35.000Z
 - chat-grandpa-ar ar.tiktok: sent, sent 2026-12-19T20:07:08.549Z, https://tiktok.com/@thedarktoldmear/video/7721108703302225183
-- chat-guard-ar ar.tiktok: scheduled, due 2026-12-20T20:02:17.000Z
+- chat-guard-ar ar.tiktok: sent, sent 2026-12-20T20:05:28.258Z, https://tiktok.com/@thedarktoldmear/video/7721479583031250189
 - chat-istiraha-ar ar.tiktok: sent, sent 2026-12-19T17:33:38.172Z, https://tiktok.com/@thedarktoldmear/video/7721069382591368462
 - chat-library-ar ar.tiktok: scheduled, due 2026-12-21T20:02:48.000Z
 - chat-nurse-ar ar.tiktok: sent, sent 2026-12-19T15:09:57.703Z, https://tiktok.com/@thedarktoldmear/video/7721032018506697998
 - chat-office-ar ar.tiktok: sent, sent 2026-12-18T20:09:03.617Z, https://tiktok.com/@thedarktoldmear/video/7720738095980645645
+- chat-rule1-ar ar.tiktok: scheduled, due 2026-12-22T15:02:21.000Z
 - chat-taxi-ar ar.tiktok: scheduled, due 2026-12-21T15:00:32.000Z
+- chat-wedding-ar ar.tiktok: scheduled, due 2026-12-22T17:30:12.000Z
 - chellah-p1-ar ar.instagram: sent, sent 2026-12-11T15:14:10.741Z, https://www.instagram.com/reel/Dg0BaP5uSGP/
 - chellah-p1-ar ar.tiktok: sent, sent 2026-12-11T15:09:14.423Z, https://www.tiktok.com/@thedarktoldmear/video/7718063408293235982
 - chellah-p2-ar ar.instagram: sent, sent 2026-12-11T17:37:55.019Z, https://www.instagram.com/reel/Dg0R6kmPdMA/
@@ -347,6 +354,7 @@
 - jazirah-p2-ar ar.tiktok: sent, sent 2026-11-27T17:33:27.105Z, https://www.tiktok.com/@thedarktoldmear/video/7712905445488266510
 - jazirah-p3-ar ar.instagram: sent, sent 2026-11-27T20:06:41.724Z, https://www.instagram.com/reel/DgQf47BidwW/
 - jazirah-p3-ar ar.tiktok: sent, sent 2026-11-27T20:06:18.662Z, https://www.tiktok.com/@thedarktoldmear/video/7712944624460893453
+- jinn-bahla-ar ar.tiktok: scheduled, due 2026-12-21T23:00:48.000Z
 - kuldhara-ar ar.tiktok: sent, sent 2026-12-13T20:14:46.967Z, https://www.tiktok.com/@thedarktoldmear/video/7718883180530470157
 - leap-ar ar.tiktok: sent, sent 2026-12-16T15:12:30.044Z, https://www.tiktok.com/@thedarktoldmear/video/7719919760225488159
 - mary-p1-ar ar.instagram: sent, sent 2026-11-28T15:08:52.598Z, https://www.instagram.com/reel/DgSilXjBlXv/
