@@ -1,4 +1,4 @@
-# Post status 2026-12-20T23:43:43+00:00
+# Post status 2026-12-21T01:34:49+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -501,7 +501,7 @@
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
-| ep206-race2 | ar.tiktok | scheduled |  | 2026-12-21T00:30:00.000Z |
+| ep206-race2 | ar.tiktok | sent |  | 2026-12-21T00:32:33.501Z https://tiktok.com/@kef.tenbeni/video/7721548190369025294 |
 | ep206-race2 | en.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://www.tiktok.com/@congratsengineer/video/7720071646324739342?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep207-race3 | ar.instagram | not created |  |  |
@@ -546,7 +546,7 @@
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep219-candycane | en.tiktok | scheduled |  | 2026-12-21T01:30:00.000Z |
+| ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://tiktok.com/@congratsengineer/video/7721563502242024718 |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.youtube | sent |  | 2026-11-12T19:01:52.056Z https://www.youtube.com/shorts/ASZ-gewifFk |
@@ -948,4 +948,5 @@
 | sm10 | en.tiktok | sent |  | 2026-12-01T20:17:07.966Z https://www.tiktok.com/@congratsengineer/video/7714431800218520845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm21 | ar.tiktok | sent |  | 2026-12-20T06:32:03.074Z https://www.tiktok.com/@kef.tenbeni/video/7721269713312943373?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | sm21 | en.tiktok | sent |  | 2026-12-13T20:15:44.883Z https://www.tiktok.com/@congratsengineer/video/7718884400175287565?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| sm22 | ar.tiktok | scheduled |  | 2026-12-21T01:36:34.000Z |
 | sm22 | en.tiktok | sent |  | 2026-12-20T02:16:50.028Z https://www.tiktok.com/@congratsengineer/video/7721203993300520206?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
