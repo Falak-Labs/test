@@ -1,4 +1,4 @@
-# Last posting run 2026-12-21T04:55:39+00:00
+# Last posting run 2026-12-21T05:52:58+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -415,7 +415,6 @@
 - ep217-postit ar.youtube: on hold in posts/ep217-postit.yml
 - ep218-velcro en.youtube: on hold in posts/ep218-velcro.yml
 - ep218-velcro ar.youtube: on hold in posts/ep218-velcro.yml
-- ep218-velcro ar.tiktok: scheduled (Tue 22 Dec 12:30 UTC) id 6b28b150f2c012c1b7a4be06
 - ep215-bubblewrap en.youtube: on hold in posts/ep215-bubblewrap.yml
 - ep215-bubblewrap ar.youtube: on hold in posts/ep215-bubblewrap.yml
 - ep215-bubblewrap ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
@@ -432,4 +431,4 @@
 - ep221-saddlechip ar.youtube: on hold in posts/ep221-saddlechip.yml
 - ep221-saddlechip ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

@@ -1,4 +1,4 @@
-# Post status 2026-12-21T04:56:00+00:00
+# Post status 2026-12-21T05:53:13+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -540,7 +540,9 @@
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep214-sizes | ar.instagram | not created |  |  |
 | ep214-sizes | ar.tiktok | scheduled |  | 2026-12-22T03:30:00.000Z |
+| ep214-sizes | en.instagram | not created |  |  |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep215-bubblewrap | ar.instagram | not created |  |  |
 | ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -555,8 +557,8 @@
 | ep22-datacenter | en.instagram | sent |  | 2026-11-12T18:02:53.973Z https://www.instagram.com/reel/Dfppwv9MGpQ/ |
 | ep22-datacenter | en.tiktok | sent |  | 2026-11-12T18:02:30.666Z https://www.tiktok.com/@congratsengineer/video/7707346707947834655?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | en.youtube | sent |  | 2026-11-12T18:01:20.767Z https://www.youtube.com/shorts/ymZ7GCa-wAk |
-| ep220-candome | en.tiktok | sending |  | 2026-12-21T03:30:00.000Z |
-| ep221-saddlechip | en.tiktok | scheduled |  | 2026-12-21T05:30:00.000Z |
+| ep220-candome | en.tiktok | error | The media for this post hit some delays while processing. Please retry the post or reach out to support at hello@buffer.com so we can help. | 2026-12-21T03:30:00.000Z |
+| ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | ar.youtube | sent |  | 2026-11-12T21:00:34.358Z https://www.youtube.com/shorts/jJtWOINg798 |
