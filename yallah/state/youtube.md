@@ -186,3 +186,14 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - ma-85 ZpTudT1lWQ0 5:00 AM PT · ma-86 4gmg1dFA0go 10:30 AM · ma-87 y1kWtehc_kM 1:30 PM · ma-long27 OTAiGFVyAgs 9:00 AM · ma-long28 c6hgR8j3T78 4:00 PM
 - pa-85 cpsa8Kpu758 3:30 AM PT · pa-86 HV5s8f15bQ8 8:00 AM · pa-87 LHpY_dcFPY8 11:00 AM · pa-long27 USmpxCfnGV0 7:00 AM · pa-long28 0HwDpUGY_-s 2:00 PM
 - All 10 confirmed "will be set to public on December 19, 2026 at <time>".
+
+## Day 30 — Sun Dec 20 2026 (88 Pencil, 89 "What time is it, please?", 90 Visit; longs 29-30)
+- ma-88 ttc44L7yAuc · ma-89 HNViFWm50Y8 (finished from its draft) · ma-90 BphMK2_5Dx4 · ma-long29 e0Elypm6_QU · ma-long30 P1w2F_vszIM
+- pa-88 q9dSV1shWVQ · pa-89 l_WD0OwXi8s (Dec 20 6:00 PM PT, late: PC Chrome stopped drawing) · pa-90 NNn0aqypUBU (Dec 20 9:00 PM PT)
+- pa-long29 Mrd5teCs8f0 = private unfinished draft (left as is, growth thread's call); pa-long30 not uploaded (no more longs from Day 31).
+
+## Day 31 — Mon Dec 21 2026 (series "How do you say ___ please?" #1-#3: 91 bathroom, 92 the bill, 93 I'm lost; Shorts only)
+- pa-91 uGVi6czNWok 3:30 AM PT · pa-92 ZQyTgTGkAdg 8:00 AM · pa-93 ykz6zJWy9eg 11:00 AM
+- ma-91 U8YCsuuFeyU 5:00 AM PT
+- ma-92 IIEEGC0OgMA 10:30 AM · ma-93 m6VhormCAwU 1:30 PM
+- All 6 confirmed "will be set to public on December 21, 2026 at <time>". No long videos from today (growth thread's decision).
