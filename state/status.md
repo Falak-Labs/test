@@ -1,4 +1,4 @@
-# Post status 2026-12-21T07:14:54+00:00
+# Post status 2026-12-21T09:31:58+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -513,7 +513,7 @@
 | ep208-race4 | en.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://www.tiktok.com/@congratsengineer/video/7720133379584199949?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep209-race5 | ar.instagram | not created |  |  |
-| ep209-race5 | ar.tiktok | scheduled |  | 2026-12-21T09:30:00.000Z |
+| ep209-race5 | ar.tiktok | sent |  | 2026-12-21T09:31:21.171Z https://tiktok.com/@kef.tenbeni/video/7721687318058339597 |
 | ep209-race5 | en.instagram | not created |  |  |
 | ep209-race5 | en.tiktok | sent |  | 2026-12-18T01:02:49.311Z https://www.tiktok.com/@congratsengineer/video/7720442792454933791?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
@@ -890,6 +890,7 @@
 | ep90-pen | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-26T14:00:00.000Z |
 | ep90-pen | en.instagram | sent |  | 2026-11-26T11:06:07.122Z https://www.instagram.com/reel/DgM8_7fprjC/ |
 | ep90-pen | en.tiktok | sent |  | 2026-11-26T11:03:24.955Z https://www.tiktok.com/@congratsengineer/video/7712433617896525069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep900-xmaslights | ar.tiktok | scheduled |  | 2026-12-21T09:33:35.000Z |
 | ep900-xmaslights | en.tiktok | sent |  | 2026-12-21T02:30:58.507Z https://tiktok.com/@congratsengineer/video/7721578970763758862 |
 | ep91-arch | ar.instagram | sent |  | 2026-11-26T22:31:34.012Z https://www.instagram.com/reel/DgOLrBrSWFK/ |
 | ep91-arch | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T02:30:00.000Z |
