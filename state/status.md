@@ -1,4 +1,4 @@
-# Post status 2026-12-21T18:01:55+00:00
+# Post status 2026-12-21T18:54:22+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -543,7 +543,7 @@
 | ep214-sizes | en.instagram | not created |  |  |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep215-bubblewrap | ar.instagram | not created |  |  |
-| ep215-bubblewrap | ar.tiktok | scheduled |  | 2026-12-21T18:30:00.000Z |
+| ep215-bubblewrap | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-21T18:30:00.000Z |
 | ep215-bubblewrap | en.instagram | not created |  |  |
 | ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
