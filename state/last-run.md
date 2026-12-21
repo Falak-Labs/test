@@ -1,4 +1,4 @@
-# Last posting run 2026-12-21T18:54:00+00:00
+# Last posting run 2026-12-21T19:53:05+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -425,5 +425,18 @@
 - ep220-candome ar.youtube: on hold in posts/ep220-candome.yml
 - ep221-saddlechip en.youtube: on hold in posts/ep221-saddlechip.yml
 - ep221-saddlechip ar.youtube: on hold in posts/ep221-saddlechip.yml
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ep222-toothpaste en.youtube: on hold in posts/ep222-toothpaste.yml
+-   note: GitHub Pages is not serving media/ep222-toothpaste-en.mp4; using the raw GitHub link
+- ep222-toothpaste en.tiktok: scheduled (Tue 22 Dec 05:00 UTC) id 6b298496801eb03ba48f7764
+- ep222-toothpaste ar.youtube: on hold in posts/ep222-toothpaste.yml
+- ep222-toothpaste ar.tiktok: scheduled (Wed 23 Dec 00:30 UTC) id 6b298538863ca9cf1ddca88e
+- ep223-snowglobe en.youtube: on hold in posts/ep223-snowglobe.yml
+- ep223-snowglobe en.tiktok: scheduled (Tue 22 Dec 07:00 UTC) id 6b298539d24a61f816c5bd87
+- ep223-snowglobe ar.youtube: on hold in posts/ep223-snowglobe.yml
+- ep223-snowglobe ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep224-cookie en.youtube: on hold in posts/ep224-cookie.yml
+- ep224-cookie en.tiktok: scheduled (Tue 22 Dec 09:00 UTC) id 6b29853a9fbd59a0909fcaea
+- ep224-cookie ar.youtube: on hold in posts/ep224-cookie.yml
+- ep224-cookie ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

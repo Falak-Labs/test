@@ -1,4 +1,4 @@
-# Post status 2026-12-21T19:31:32+00:00
+# Post status 2026-12-21T20:00:39+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -564,6 +564,10 @@
 | ep220-candome | en.tiktok | error | The media for this post hit some delays while processing. Please retry the post or reach out to support at hello@buffer.com so we can help. | 2026-12-21T03:30:00.000Z |
 | ep221-saddlechip | ar.tiktok | scheduled |  | 2026-12-22T21:30:00.000Z |
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
+| ep222-toothpaste | ar.tiktok | scheduled |  | 2026-12-23T00:30:00.000Z |
+| ep222-toothpaste | en.tiktok | scheduled |  | 2026-12-22T05:00:00.000Z |
+| ep223-snowglobe | en.tiktok | scheduled |  | 2026-12-22T07:00:00.000Z |
+| ep224-cookie | en.tiktok | scheduled |  | 2026-12-22T09:00:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | ar.youtube | sent |  | 2026-11-12T21:00:34.358Z https://www.youtube.com/shorts/jJtWOINg798 |
