@@ -41,7 +41,11 @@ BUILD = sys.argv[1]; LANG = sys.argv[2]
 STORY = '--story' in sys.argv
 STILLS = [a for a in sys.argv[3:] if a != '--story']
 BDIR = os.path.dirname(os.path.abspath(BUILD)); SLUG = os.path.basename(BDIR)
+# Voice pace (Ahmad, Dec 20 2026: "make it speak a lil faster"): the mp3 is sped up by VOICE_SPEED with ffmpeg atempo
+# (pitch kept) and every word time is divided by it. Set VOICE_SPEED=1 in the environment to render at the recorded pace.
+VOICE_SPEED = float(os.environ.get('VOICE_SPEED', '1.12'))
 _w = json.load(open(os.path.join(BDIR, f'{SLUG}-{LANG}.words.json')))
+_w = [[x[0], x[1] / VOICE_SPEED, x[2] / VOICE_SPEED] for x in _w]
 WORDS = [x[0] for x in _w]; ST = [x[1] for x in _w]; END = _w[-1][2]
 def find(w, after=0):
     for i in range(after, len(WORDS)):
@@ -305,7 +309,7 @@ def build_audio(path):
     for k in range(1, len(SCENES)): a.put(max(0, SC[k] - 0.15), whoosh(0.4, 0.10))
     if sfx: sfx(a)
     vw = path + '.v.wav'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(BDIR, f'{SLUG}-{LANG}.mp3'), '-ac', '1', '-ar', str(SR), vw], check=True)
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(BDIR, f'{SLUG}-{LANG}.mp3'), '-af', f'atempo={VOICE_SPEED}', '-ac', '1', '-ar', str(SR), vw], check=True)
     with wave.open(vw) as wf: v = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768
     os.remove(vw)
     if STORY: v = v[:int((SC[-1] - 0.4) * SR)]; v[-int(0.05 * SR):] *= np.linspace(1, 0, int(0.05 * SR))
