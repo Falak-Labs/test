@@ -1,6 +1,9 @@
-# lab: whole word said slowly in one take, to be cut at the pauses (test, Nov 23)
+# Yallah Say, episode 91 (ma): five phrases, quiz, hard word (Where is the bathroom, please?) in a sentence.
 # SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | s12c | Yoo... zhuh... lee.
-T | s12d | U... sual... ly.
-T | s12e | Usu... ally.
-T | s12f | U... su... ally.
+T | h1 | فالمَطعم بغيتي الطّواليت؟ كِيفاش تسَوّل؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها!
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم جوج: كِيفاش تطلب الحْساب. تابْعنا!

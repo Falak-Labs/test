@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "When you are lost",
+ "word": {
+  "full": "I'm lost, can you help me, please?",
+  "parts": [
+   "I'm lost,",
+   "can you help me,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "I'm lost, can you help me, please?",
+   "A",
+   "fe:confused",
+   {
+    "tts": "I'm lost... can you... help me... please?"
+   }
+  ],
+  [
+   "I'm lost, can you help me, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "I'm lost, can you help me, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "I'm lost!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, where to?",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Tlefti f mdina jdida? Chno tgoul?",
+    "تلفتي ف مدينة جْديدة؟ شْنو تقول؟",
+    "Lost in a new city? What do you say?"
+   ]
+  ],
+  "board": [
+   "تلفت، عاوني",
+   "I'm lost, can you help me, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "تلفت، واش تقدر تعاوني عافاك؟",
+  "title": "كيفاش تقول «تلفت، عاوني» بالإنجليزية؟ #3 🇲🇦",
+  "o1": "تابْعنا باش ما تفوتكش الحلقة رقم ربعة!",
+  "endQ": "الجاية: #4"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Dayi3 b-madina jdide? Shu bt2ul?",
+    "ضايِع بمدينة جْديدة؟ شو بِتقول؟",
+    "Lost in a new city? What do you say?"
+   ]
+  ],
+  "board": [
+   "ضعت، ساعدني",
+   "I'm lost, can you help me, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ضعت، بتقدر تساعدني لو سمحت؟",
+  "title": "كيف بتحكي «ضعت، ساعدني» بالإنجليزي؟ #3 🇵🇸",
+  "o1": "تابْعونا عشان ما تفوتكم الحلقة رقم أربعة!",
+  "endQ": "الجاية: #4"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 3
+ }
+}

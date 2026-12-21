@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Asking for the bill",
+ "word": {
+  "full": "Can I get the bill, please?",
+  "parts": [
+   "Can I get",
+   "the bill,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I get the bill, please?",
+   "A",
+   "fe:plate",
+   {
+    "tts": "Can I get... the bill... please?"
+   }
+  ],
+  [
+   "Can I get the bill, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I get the bill, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "The bill, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, one moment.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Kmmlti lmakla? Kifach ttleb l7sab?",
+    "كمّلتي الماكلة؟ كِيفاش تطلب الحْساب؟",
+    "Done eating? How do you ask for the bill?"
+   ]
+  ],
+  "board": [
+   "الحساب عافاك",
+   "Can I get the bill, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "جيب ليا الحساب عافاك",
+  "title": "كيفاش تقول «الحساب عافاك» بالإنجليزية؟ #2 🇲🇦",
+  "o1": "الجّاية رقم تلاتة: إلى تلفتي. تابْعنا!",
+  "endQ": "الجاية #3: تلفت"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Khallasit il-akel? Kif bitotlob il-7isab?",
+    "خَلّصت الأكِل؟ كيف بِتُطلب الحِساب؟",
+    "Done eating? How do you ask for the bill?"
+   ]
+  ],
+  "board": [
+   "الحساب لو سمحت",
+   "Can I get the bill, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن الحساب لو سمحت؟",
+  "title": "كيف بتحكي «الحساب لو سمحت» بالإنجليزي؟ #2 🇵🇸",
+  "o1": "الجاية رقم تلاتة: إذا ضِعت. تابْعونا!",
+  "endQ": "الجاية #3: ضعت"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 2
+ }
+}

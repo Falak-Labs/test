@@ -206,7 +206,12 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     B.forEach(b => {
       if (b.shot === 'T') { // chalk text on the teacher's board
         const g = el('g', { id: 'bd' + b.i }, E('bd'));
-        if (b.board) { // the hook: the word in the dialect, and a question
+        if (b.board && /[A-Za-z]/.test(b.board[1])) { // series hook (Dec 21 2026): the English phrase big on the board from the first frame, the dialect above it
+          b.en0 = 1; b.bd = arText(g, { x: 335, y: 640, 'font-size': 84, fill: '#FFD45C' }, [b.board[0]]); fit(b.bd[0].parentNode, 360);
+          const ws = b.board[1].split(' '), h = ws.length > 3 ? Math.ceil(ws.length / 2) : ws.length;
+          b.bq = el('g', {}, g);
+          [ws.slice(0, h), ws.slice(h)].filter(x => x.length).forEach((x, k, all) => { const t = el('text', { x: 335, y: all.length > 1 ? 742 + k * 84 : 780, 'font-size': 76, 'text-anchor': 'middle', fill: '#FDFBF3', 'font-weight': 700 }, b.bq); t.textContent = x.join(' '); fit(t, 360); });
+        } else if (b.board) { // the hook: the word in the dialect, and a question
           b.bd = arText(g, { x: 380, y: 676, 'font-size': 124, fill: '#FFD45C' }, [b.board[0]]); fit(b.bd[0].parentNode, 440);
           b.bq = el('text', { x: 380, y: 808, 'font-size': 92, 'text-anchor': 'middle', fill: '#FDFBF3' }, g); b.bq.textContent = b.board[1]; fit(b.bq, 430);
         } else {
@@ -405,7 +410,9 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     tf('sT', zoom(1 + .035 * u + .03 * (1 - eo((t - sh.a) / .24)), 640, 820));
     lanterns(t, ['ln1', 'ln2']);
     TBD.forEach(x => show('bd' + x.i, x === b));
-    if (b.board) {
+    if (b.board && b.en0) {      // shown at once: nothing waits on frame 1
+      b.bd[0].setAttribute('fill-opacity', 1); b.bq.setAttribute('opacity', 1); tf(b.bq, zoom(1 + .04 * Math.sin(t * 6.5), 335, 780));
+    } else if (b.board) {
       b.bd[0].setAttribute('fill-opacity', r2(clamp((t - sh.a - .05) / .25)));
       b.bq.setAttribute('opacity', r2(clamp((t - sh.a - .3) / .25))); tf(b.bq, zoom(1 + .07 * Math.sin(t * 6.5), 380, 780));
     } else b.bd.forEach((s, k) => s.setAttribute('fill-opacity', r2(clamp((t - b.ws[k] + .06) / .2))));

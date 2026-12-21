@@ -89,6 +89,8 @@ def build_situation(EP, loc):
     WORD = {"full": W["full"], "parts": W["parts"], "say": W.get("say", W["parts"]), "tts": W.get("tts", W["parts"]), "ah": X.get("ah", [""] * len(W["parts"])), "joint": " ",
             "sent": {"en": W["full"], "hot": [], "dz": X["mean"], "ar": X["mean"]}}
     L = dict(LC["L"], **SIT[loc], meanAr="المعنى: " + X["mean"], endEq=X["mean"], ctaEn="Write the phrase in the comments!")
+    if X.get("endQ"):           # a numbered series puts the next number on the end card (Dec 21 2026)
+        L["endQ"] = X["endQ"]
     PH = [(dz, ar, en, who, icon, {k: v for k, v in fl.items() if k != "tts"}) for (dz, ar), (en, who, icon, fl) in zip(X["ph"], EP["en"])]
     SAY = [fl.get("tts", en) for (en, who, icon, fl) in EP["en"]]
     assert len(PH) == 5 and len(SAY) == 5
