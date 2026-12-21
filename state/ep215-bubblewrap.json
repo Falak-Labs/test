@@ -19,6 +19,15 @@
    "link": "https://www.instagram.com/reel/DhMri_gBI5I/",
    "sentAt": "2026-12-21T05:03:39+00:00",
    "dueAt": "2026-12-20T17:00:00+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b28d1e0e5e3a1422b589013",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-21T18:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-21T07:14:37+00:00"
   }
  }
 }

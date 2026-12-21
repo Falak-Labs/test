@@ -1,4 +1,4 @@
-# Post status 2026-12-21T05:53:13+00:00
+# Post status 2026-12-21T07:14:54+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -509,7 +509,7 @@
 | ep207-race3 | en.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://www.tiktok.com/@congratsengineer/video/7720102481740549390?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep208-race4 | ar.instagram | not created |  |  |
-| ep208-race4 | ar.tiktok | scheduled |  | 2026-12-21T06:30:00.000Z |
+| ep208-race4 | ar.tiktok | sent |  | 2026-12-21T06:31:16.429Z https://tiktok.com/@kef.tenbeni/video/7721640801700302093 |
 | ep208-race4 | en.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://www.tiktok.com/@congratsengineer/video/7720133379584199949?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep209-race5 | ar.instagram | not created |  |  |
@@ -543,6 +543,7 @@
 | ep214-sizes | en.instagram | not created |  |  |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep215-bubblewrap | ar.instagram | not created |  |  |
+| ep215-bubblewrap | ar.tiktok | scheduled |  | 2026-12-21T18:30:00.000Z |
 | ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
