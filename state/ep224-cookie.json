@@ -1,13 +1,22 @@
 {
-  "targets": {
-    "ar.tiktok": {
-      "id": "6b29c745b73269c5660c438a",
-      "channel": "6af2ce9262b70b94b0dedc45",
-      "service": "tiktok",
-      "status": "scheduled",
-      "dueAt": "2026-12-23T06:30:00.000Z",
-      "mode": "customScheduled",
-      "created": "2026-12-22T00:41:38+00:00"
-    }
+ "targets": {
+  "ar.tiktok": {
+   "id": "6b29c745b73269c5660c438a",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-23T06:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-22T00:41:38+00:00"
+  },
+  "en.tiktok": {
+   "id": "6b2af1290e2d6912ecac901d",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-22T21:54:40.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-22T21:52:37+00:00"
   }
+ }
 }

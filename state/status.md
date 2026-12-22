@@ -1,4 +1,4 @@
-# Post status 2026-12-22T21:45:56+00:00
+# Post status 2026-12-22T21:52:58+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -572,9 +572,9 @@
 | ep222-toothpaste | ar.tiktok | scheduled |  | 2026-12-23T00:30:00.000Z |
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
 | ep223-snowglobe | ar.tiktok | scheduled |  | 2026-12-23T03:30:00.000Z |
-| ep223-snowglobe | en.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T07:00:00.000Z |
+| ep223-snowglobe | en.tiktok | scheduled |  | 2026-12-22T21:54:39.000Z |
 | ep224-cookie | ar.tiktok | scheduled |  | 2026-12-23T06:30:00.000Z |
-| ep224-cookie | en.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T09:00:00.000Z |
+| ep224-cookie | en.tiktok | scheduled |  | 2026-12-22T21:54:40.000Z |
 | ep225-giftwrap | ar.tiktok | scheduled |  | 2026-12-24T11:00:00.000Z |
 | ep225-giftwrap | en.tiktok | scheduled |  | 2026-12-24T16:00:00.000Z |
 | ep226-slinky | ar.tiktok | scheduled |  | 2026-12-24T14:30:00.000Z |
