@@ -2,7 +2,7 @@ window.SCRIPT={"theme":"ma","ep":"95","L":{"lang":"Darija","TAB":"DARIJA","think
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Yassine","look":"boy2"},{"name":"Imane","look":"girl2"},{"name":"Mehdi","look":"boy3"},{"name":"Kenza","look":"girl3"}],
 "word":{"full":"Can I pay by card, please?","parts":["Can I pay","by card,","please?"],"say":["Can I pay","by card,","please?"],"tts":["Can I pay","by card,","please?"],"ah":["","",""],"joint":" ","sent":{"en":"Can I pay by card, please?","hot":[],"dz":"ممكن أدفع بالكارط عافاك؟","ar":"ممكن أدفع بالكارط عافاك؟"}},
 "phrases":[
-{"dz":"Goul m3aya b-chwiya:","ar":"قُول معايا بشْوِيّة:","en":"Can I pay by card, please?","who":"A","icon":"fe:credit_card"},
+{"dz":"Goul m3aya b-chwiya:","ar":"قُول معايا بشْوِيّة:","en":"Can I pay by card, please?","who":"A","icon":"fe:star"},
 {"dz":"Daba b-zzerba!","ar":"دابا بالزّربة!","en":"Can I pay by card, please?","who":"L","icon":"fe:running"},
 {"dz":"3awdha!","ar":"عاوْدها!","en":"Can I pay by card, please?","who":"A","icon":"fe:running"},
 {"dz":"M3a s7abk, goul ghir:","ar":"مع صْحابك، قول غير:","en":"By card, please!","who":"L","icon":"fe:speech"},
