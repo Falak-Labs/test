@@ -2,7 +2,7 @@ window.SCRIPT={"theme":"ma","ep":"96","L":{"lang":"Darija","TAB":"DARIJA","think
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Yassine","look":"boy2"},{"name":"Imane","look":"girl2"},{"name":"Mehdi","look":"boy3"},{"name":"Kenza","look":"girl3"}],
 "word":{"full":"Can you call a taxi for me, please?","parts":["Can you call","a taxi for me,","please?"],"say":["Can you call","a taxi for me,","please?"],"tts":["Can you call","a taxi for me,","please?"],"ah":["","",""],"joint":" ","sent":{"en":"Can you call a taxi for me, please?","hot":[],"dz":"ممكن تطلب لي تاكسي عافاك؟","ar":"ممكن تطلب لي تاكسي عافاك؟"}},
 "phrases":[
-{"dz":"Goul m3aya b-chwiya:","ar":"قُول معايا بشْوِيّة:","en":"Can you call a taxi for me, please?","who":"A","icon":"fe:car"},
+{"dz":"Goul m3aya b-chwiya:","ar":"قُول معايا بشْوِيّة:","en":"Can you call a taxi for me, please?","who":"A","icon":"fe:luggage"},
 {"dz":"Daba b-zzerba!","ar":"دابا بالزّربة!","en":"Can you call a taxi for me, please?","who":"L","icon":"fe:running"},
 {"dz":"3awdha!","ar":"عاوْدها!","en":"Can you call a taxi for me, please?","who":"A","icon":"fe:running"},
 {"dz":"M3a s7abk, goul ghir:","ar":"مع صْحابك، قول غير:","en":"A taxi, please!","who":"L","icon":"fe:speech"},

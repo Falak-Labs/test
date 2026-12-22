@@ -2,7 +2,7 @@ window.SCRIPT={"theme":"pa","ep":"96","L":{"lang":"Palestinian","TAB":"PALESTINI
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Omar","look":"boy2"},{"name":"Yara","look":"girl2"},{"name":"Kareem","look":"boy3"},{"name":"Tala","look":"girl3"}],
 "word":{"full":"Can you call a taxi for me, please?","parts":["Can you call","a taxi for me,","please?"],"say":["Can you call","a taxi for me,","please?"],"tts":["Can you call","a taxi for me,","please?"],"ah":["","",""],"joint":" ","sent":{"en":"Can you call a taxi for me, please?","hot":[],"dz":"ممكن تطلب إلي تاكسي لو سمحت؟","ar":"ممكن تطلب إلي تاكسي لو سمحت؟"}},
 "phrases":[
-{"dz":"2ul ma3i shwayy shwayy:","ar":"قول مَعي شْوَيّ شْوَيّ:","en":"Can you call a taxi for me, please?","who":"A","icon":"fe:car"},
+{"dz":"2ul ma3i shwayy shwayy:","ar":"قول مَعي شْوَيّ شْوَيّ:","en":"Can you call a taxi for me, please?","who":"A","icon":"fe:luggage"},
 {"dz":"Hassa b-sur3a!","ar":"هَسّا بسُرعة!","en":"Can you call a taxi for me, please?","who":"L","icon":"fe:running"},
 {"dz":"Kamaan marra!","ar":"كمان مَرّة!","en":"Can you call a taxi for me, please?","who":"A","icon":"fe:running"},
 {"dz":"Ma3 shababak, 2ul bas:","ar":"مع شبابَك، قول بَس:","en":"A taxi, please!","who":"L","icon":"fe:speech"},
