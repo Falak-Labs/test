@@ -1,19 +1,19 @@
 {
- "slug": "chat-rule2-en",
- "cover_ms": 1500,
- "en": {
-  "video": "e6d426bf-e2b2-4471-9e27-3876e7d57013.mp4",
-  "title": "Grandma's Rule #2: never open the door after the third knock 🚪",
-  "text": "3 AM at grandma's house. Two knocks... then a third. Adam opened the door 😨 Would you? Comment YES or NO",
-  "tags": {
-   "instagram": "#scarystories #horror #creepytexts #scary #grandmasrules",
-   "tiktok": "#scarystories #horror #creepytexts #scary #grandmasrules",
-   "youtube": "#scarystories #horror #grandmasrules"
-  },
-  "at": "2026-12-22T13:00:00-08:00",
-  "platforms": [
-   "tiktok"
-  ],
-  "ig_direct": true
- }
+  "slug": "chat-rule2-en",
+  "cover_ms": 1500,
+  "en": {
+    "video": "e6d426bf-e2b2-4471-9e27-3876e7d57013.mp4",
+    "title": "Grandma's Rule #2: never open the door after the third knock 🚪",
+    "text": "3 AM at grandma's house. Two knocks... then a third. Adam opened the door 😨 Would you? Comment YES or NO",
+    "tags": {
+      "instagram": "#scarystories #horror #creepytexts #scary #grandmasrules",
+      "tiktok": "#scarystories #horror #creepytexts #scary #grandmasrules",
+      "youtube": "#scarystories #horror #grandmasrules"
+    },
+    "at": "2026-12-22T18:30:00-08:00",
+    "platforms": [
+      "tiktok"
+    ],
+    "ig_direct": true
+  }
 }
