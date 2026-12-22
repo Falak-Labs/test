@@ -1,0 +1,39 @@
+episode: 227
+date: 2026-12-24
+video:
+  en: media/ep227-popsicle-en.mp4
+  ar: media/ep227-popsicle-ar.mp4
+# "Why is a popsicle frozen on a stick? #9" question Short (decoded cartoon engine, kit/decoded/builds/popsicle). Hub midday run of Dec 22.
+# EN 35.0 s, AR 35.1 s: SHORTER than the 40-55 s target (flagged in the report). Frank Epperson, 11 years old, 1905, California.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-24T19:00:00Z"    # 11:00 PT Thu Dec 24
+    tiktok: "2026-12-24T21:00:00Z"     # 13:00 PT
+  title: "Why is a popsicle frozen on a stick? #9 🍧"
+  text: |
+    Why is a popsicle frozen on a stick? 🍧
+    An 11-year-old boy invented it by accident.
+    Would you have guessed? 👇
+  next: "Follow for part 10, the next question in the series."
+  seo: "Why a popsicle is frozen on a stick: in 1905 an 11-year-old, Frank Epperson, left soda powder and water outside overnight with the stirring stick in it. Question series part 9."
+  tags:
+    tiktok: "#howitsmade #popsicle #summer #whyisit"
+    instagram: "#howitsmade #popsicle #summer #whyisit"
+    youtube: "#howitsmade #popsicle #summer"
+ar:
+  at:
+    default: "2026-12-24T14:00:00Z"    # 06:00 PT Thu Dec 24 (Studio)
+    tiktok: "2026-12-24T18:00:00Z"     # 10:00 PT, 3.5 h after 226's Arabic TikTok
+  title: "ليش البوبسيكل مجمد على عصاية؟ #9 🍧"
+  text: |
+    ليش البوبسيكل مجمد على عصاية؟ 🍧
+    ولد عمره 11 سنة اخترعه بالصدفة.
+    كنت تتوقع؟ 👇
+  next: "تابعنا عشان الجزء 10."
+  seo: "ليش البوبسيكل مجمد على عصاية: سنة 1905 ولد عمره 11 سنة اسمه فرانك إيبرسن ترك الصودا برا بالليل والعصاية فيها. سلسلة أسئلة، الجزء 9."
+  tags:
+    tiktok: "#كيف_ينصنع #بوبسيكل #صيف #ليش"
+    instagram: "#كيف_ينصنع #بوبسيكل #صيف #ليش"
+    youtube: "#كيف_ينصنع #بوبسيكل #صيف"

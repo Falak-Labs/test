@@ -1,0 +1,39 @@
+episode: 225
+date: 2026-12-24
+video:
+  en: media/ep225-giftwrap-en.mp4
+  ar: media/ep225-giftwrap-ar.mp4
+# "Why does gift wrap come in long rolls? #7" question Short (decoded cartoon engine, kit/decoded/builds/giftwrap). Hub midday run of Dec 22.
+# EN 41.8 s, AR 43.8 s. 1917 Kansas City card shop, the story as Hallmark and KCUR tell it.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-24T14:00:00Z"    # 06:00 PT Thu Dec 24
+    tiktok: "2026-12-24T16:00:00Z"     # 08:00 PT
+  title: "Why does gift wrap come in long rolls? #7 🎁"
+  text: |
+    Why does gift wrap come in long rolls? 🎁
+    In 1917 a card shop ran out of wrapping paper.
+    Did you know this? 👇
+  next: "Part 8 next: why does a Slinky walk down the stairs? Follow so you don't miss it."
+  seo: "Why gift wrap comes in long rolls: in 1917 a Kansas City card shop ran out of tissue paper before Christmas. Question series part 7."
+  tags:
+    tiktok: "#howitsmade #giftwrap #christmas #whyisit"
+    instagram: "#howitsmade #giftwrap #christmas #whyisit"
+    youtube: "#howitsmade #giftwrap #christmas"
+ar:
+  at:
+    default: "2026-12-24T08:00:00Z"    # 00:00 PT Thu Dec 24 (Studio)
+    tiktok: "2026-12-24T11:00:00Z"     # 03:00 PT, 3 h before 226's Arabic TikTok
+  title: "ليش ورق الهدايا يجي في لفافات؟ #7 🎁"
+  text: |
+    ليش ورق الهدايا يجي في لفافات طويلة؟ 🎁
+    سنة 1917 محل كروت خلص عنده ورق اللف.
+    تعرف القصة؟ 👇
+  next: "الجزء 8 بكرا: ليش السلينكي ينزل الدرج لحاله؟ تابعنا عشان ما يفوتك."
+  seo: "ليش ورق الهدايا يجي في لفافات: سنة 1917 محل كروت في كانساس سيتي خلص ورق اللف قبل العيد. سلسلة أسئلة، الجزء 7."
+  tags:
+    tiktok: "#كيف_ينصنع #ورق_الهدايا #العيد #ليش"
+    instagram: "#كيف_ينصنع #ورق_الهدايا #العيد #ليش"
+    youtube: "#كيف_ينصنع #ورق_الهدايا #العيد"

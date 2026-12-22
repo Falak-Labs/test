@@ -1,0 +1,39 @@
+episode: 226
+date: 2026-12-24
+video:
+  en: media/ep226-slinky-en.mp4
+  ar: media/ep226-slinky-ar.mp4
+# "Why does a Slinky walk down the stairs? #8" question Short (decoded cartoon engine, kit/decoded/builds/slinky). Hub midday run of Dec 22.
+# EN 39.5 s, AR 40.9 s. Richard James, navy engineer, 1943: a spring fell off a shelf and walked.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-24T16:30:00Z"    # 08:30 PT Thu Dec 24
+    tiktok: "2026-12-24T18:30:00Z"     # 10:30 PT
+  title: "Why does a Slinky walk down the stairs? #8 🌀"
+  text: |
+    Why does a Slinky walk down the stairs? 🌀
+    It was never meant to be a toy.
+    Can you guess how it was invented? 👇
+  next: "Part 9 next: why is a popsicle frozen on a stick? Follow so you don't miss it."
+  seo: "Why a Slinky walks down the stairs: in 1943 navy engineer Richard James made a spring that fell off a shelf and walked. Question series part 8."
+  tags:
+    tiktok: "#howitsmade #slinky #toys #whyisit"
+    instagram: "#howitsmade #slinky #toys #whyisit"
+    youtube: "#howitsmade #slinky #toys"
+ar:
+  at:
+    default: "2026-12-24T11:00:00Z"    # 03:00 PT Thu Dec 24 (Studio)
+    tiktok: "2026-12-24T14:30:00Z"     # 06:30 PT, 3.5 h after 225's Arabic TikTok
+  title: "ليش السلينكي ينزل الدرج لحاله؟ #8 🌀"
+  text: |
+    ليش السلينكي ينزل الدرج لحاله؟ 🌀
+    لأنه ما كان لعبة أصلاً.
+    تتوقع كيف اخترعوه؟ 👇
+  next: "الجزء 9 بكرا: ليش البوبسيكل مجمد على عصاية؟ تابعنا عشان ما يفوتك."
+  seo: "ليش السلينكي ينزل الدرج لحاله: سنة 1943 مهندس في البحرية ريتشارد جيمس، نابض وقع من الرف ومشى. سلسلة أسئلة، الجزء 8."
+  tags:
+    tiktok: "#كيف_ينصنع #سلينكي #ألعاب #ليش"
+    instagram: "#كيف_ينصنع #سلينكي #ألعاب #ليش"
+    youtube: "#كيف_ينصنع #سلينكي #ألعاب"
