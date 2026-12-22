@@ -1,4 +1,4 @@
-# Last posting run 2026-12-21T22:22:07+00:00
+# Last posting run 2026-12-22T00:41:38+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -429,9 +429,8 @@
 - ep222-toothpaste ar.youtube: on hold in posts/ep222-toothpaste.yml
 - ep223-snowglobe en.youtube: on hold in posts/ep223-snowglobe.yml
 - ep223-snowglobe ar.youtube: on hold in posts/ep223-snowglobe.yml
-- ep223-snowglobe ar.tiktok: scheduled (Wed 23 Dec 03:30 UTC) id 6b29a692365ff22725446c1f
 - ep224-cookie en.youtube: on hold in posts/ep224-cookie.yml
 - ep224-cookie ar.youtube: on hold in posts/ep224-cookie.yml
-- ep224-cookie ar.tiktok: waits - 10 posts already queued on this channel (Buffer's limit); a later run adds it
+- ep224-cookie ar.tiktok: scheduled (Wed 23 Dec 06:30 UTC) id 6b29c745b73269c5660c438a
 - en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
 - ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

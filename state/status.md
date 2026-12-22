@@ -1,4 +1,4 @@
-# Post status 2026-12-21T22:22:27+00:00
+# Post status 2026-12-22T00:41:58+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -535,7 +535,7 @@
 | ep212-bridge | en.instagram | not created |  |  |
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://www.tiktok.com/@congratsengineer/video/7720813755931577613?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep213-blueprint | ar.instagram | not created |  |  |
-| ep213-blueprint | ar.tiktok | scheduled |  | 2026-12-22T00:30:00.000Z |
+| ep213-blueprint | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-22T00:30:00.000Z |
 | ep213-blueprint | en.instagram | not created |  |  |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep214-sizes | ar.instagram | not created |  |  |
@@ -569,6 +569,7 @@
 | ep222-toothpaste | en.tiktok | scheduled |  | 2026-12-22T05:00:00.000Z |
 | ep223-snowglobe | ar.tiktok | scheduled |  | 2026-12-23T03:30:00.000Z |
 | ep223-snowglobe | en.tiktok | scheduled |  | 2026-12-22T07:00:00.000Z |
+| ep224-cookie | ar.tiktok | scheduled |  | 2026-12-23T06:30:00.000Z |
 | ep224-cookie | en.tiktok | scheduled |  | 2026-12-22T09:00:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
