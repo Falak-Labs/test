@@ -1,0 +1,235 @@
+{
+ "slug": "ep172-swampcooler",
+ "kit": "swampcooler",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Hot air blown through a wet pad comes out colder.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Air conditioners use a lot of power. So how can plain water cool a room?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "When water dries into the air, it takes heat with it, like wet skin in a breeze.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a small puddle touches only a little air, so the air barely changes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a fan pulls hot air through a wet pad, which spreads the water over a huge surface.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the pad dries out, and then the cooling stops.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a small pump lifts water from a tray and keeps the pad wet.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the cooled air carries that water with it. If the room fills up, no more water can dry.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So you crack a window open, and the wet air has a way out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a car battery.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Water cools the air because it takes heat with it when it dries. The name swamp cooler may come from the smell of algae in early units.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It uses far less electricity than an air conditioner. But on a humid day the air is already full of water, so the cooling nearly stops.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a swamp cooler yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A swamp cooler works best where nothing is swampy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.7,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/212",
+   "mix_lines_off": [
+    "L 3 1 diff  | When water dries into the air, it takes heat with it, like wet skin and a breeze.",
+    "L 7 1 diff  | Show a small pump lifts water from a tray and keeps the pad wet.",
+    "L10 2 diff  | Follow along, because next we're building a car battery.",
+    "L11 1 diff  | Water cools the air because it takes heat with it when it dries. The name \"Swap Cooler\" may come from the smell of algae in early units."
+   ],
+   "size_mb": 12.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الهوا الحار يمرّ على قطعة مبلولة ويطلع أبرد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "المكيّف العادي يصرف كهرباء كثير. طيب، كيف الموية تبرّد غرفة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "لما الموية تنشف في الهوا، تاخذ معها حرارته، مثل الجلد المبلول مع الهوا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس بركة موية صغيرة تلمس شوي من الهوا، فما يتغيّر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فمروحة تسحب الهوا الحار من قطعة كبيرة مبلولة، لأن سطحها واسع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس القطعة تنشف، ويوقف التبريد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فمضخة صغيرة ترفع الموية من حوض وتخلّي القطعة مبلولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الهوا البارد يطلع ومعه موية. ولو امتلت الغرفة، ما تنشف موية ثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فتفتح شباك شوي، ويلقى الهوا الرطب طريق يطلع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني بطارية السيارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الموية تبرّد الهوا لأنها تاخذ معها حرارته لما تنشف. وبالإنجليزي اسمه مكيّف المستنقع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "يصرف كهرباء أقل بكثير من المكيّف العادي. بس في يوم رطب الهوا ممتلي موية، فما يبرّد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مكيّف صحراوي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ومكيّف المستنقع هذا أحسن ما يشتغل في مكان ما فيه أي مستنقع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.77,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.6,
+   "cover": true
+  }
+ }
+}

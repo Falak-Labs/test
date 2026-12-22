@@ -1,0 +1,233 @@
+{
+ "slug": "ep142-stethoscope",
+ "kit": "stethoscope",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "The stethoscope began as a roll of paper.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "In 1816, a doctor could not put his ear on a patient's chest. How could he hear the heart?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So he rolled paper into a tube, and the tube carried the heartbeat straight to his ear.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But paper is floppy. What could hold the sound in?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So he made a wooden tube. Its firm walls keep the sound in and the room's noise out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But one tube fits one ear, and noise still leaks in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So in the 1850s, doctors used two bendy tubes. Soft tips seal the ears, so the room stays out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But some body sounds are low and some are high. Can one tool hear both?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the end has two sides: a little cup for low sounds and a flat disc for high ones.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a baby scan.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A stethoscope hears a heart because a sealed tube carries the sound to your ears and keeps the room out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "That was in 1816. Over two hundred years later, the same idea still hangs around doctors' necks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a stethoscope yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And a kid with a kitchen roll is already listening to dad.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.93,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "6/203",
+   "mix_lines_off": [
+    "L 8 2 diff  | But somebody sounds are low and some are high. Can one tool hear both?",
+    "L12 4 diff  | That was in 1816. Over 200 years later, the same idea still hangs around doctors next."
+   ],
+   "size_mb": 12.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "أول سماعة دكتور كانت ورق ملفوف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "دكتور ما قدر يحط أذنه على صدر المريض. كيف يسمع القلب؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "لف الورق مثل الأنبوب، فوصل صوت القلب لأذنه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الورق طري. كيف نخلي الصوت يبقى داخله؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فسوّى أنبوب خشب. جدرانه القاسية تحبس الصوت، عشان كذا ضجة الغرفة ما تدخل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الأنبوب الواحد لأذن وحدة، والضجة لسا تدخل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "بعدين استخدموا أنبوبين مرنين، واحد لكل أذن. وأطرافهم الطرية تسد الأذن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس أصوات الجسم بعضها واطي وبعضها عالي. كيف تسمعها أداة وحدة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالسماعة لها وجهين: كاس صغير للأصوات الواطية، وقرص مسطح للعالية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني جهاز السونار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "السماعة تسمع القلب لأن أنبوبها المقفل يوصل الصوت ويمنع ضجة الغرفة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "هذا قبل أكثر من مئتين سنة، ولسا الفكرة معلقة في رقاب الأطباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت سماعة دكتور بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وأي طفل معه أنبوب ورق مطبخ يقدر الحين يفحص أبوه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.73,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.6,
+   "cover": true
+  }
+ }
+}

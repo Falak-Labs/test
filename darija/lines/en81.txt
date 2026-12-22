@@ -1,0 +1,5 @@
+# Yallah Say wheel 81: the three English answers both dialects share.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+E | a1 | Do you have a bigger size?
+E | a2 | Nice to meet you!
+E | a3 | A table for two, please.

@@ -1,0 +1,1128 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.4,
+ "words": 201,
+ "words_per_sec": 2.94,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.448,
+   "text": "A fluorescent tube works by making light that you cannot see.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.076
+    },
+    {
+     "w": "fluorescent",
+     "start": 0.156,
+     "end": 0.636
+    },
+    {
+     "w": "tube",
+     "start": 0.716,
+     "end": 1.036
+    },
+    {
+     "w": "works",
+     "start": 1.116,
+     "end": 1.436
+    },
+    {
+     "w": "by",
+     "start": 1.516,
+     "end": 1.596
+    },
+    {
+     "w": "making",
+     "start": 1.756,
+     "end": 1.916
+    },
+    {
+     "w": "light",
+     "start": 1.996,
+     "end": 2.236
+    },
+    {
+     "w": "that",
+     "start": 2.316,
+     "end": 2.396
+    },
+    {
+     "w": "you",
+     "start": 2.476,
+     "end": 2.556
+    },
+    {
+     "w": "cannot",
+     "start": 2.756,
+     "end": 2.956
+    },
+    {
+     "w": "see.",
+     "start": 3.116,
+     "end": 3.596
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.798,
+   "end": 7.567,
+   "text": "A little mercury gas makes it. So why does the tube look white?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.798,
+     "end": 3.877
+    },
+    {
+     "w": "little",
+     "start": 3.957,
+     "end": 4.117
+    },
+    {
+     "w": "mercury",
+     "start": 4.197,
+     "end": 4.597
+    },
+    {
+     "w": "gas",
+     "start": 4.677,
+     "end": 4.917
+    },
+    {
+     "w": "makes",
+     "start": 4.997,
+     "end": 5.157
+    },
+    {
+     "w": "it.",
+     "start": 5.237,
+     "end": 5.477
+    },
+    {
+     "w": "So",
+     "start": 5.707,
+     "end": 5.867
+    },
+    {
+     "w": "why",
+     "start": 6.107,
+     "end": 6.267
+    },
+    {
+     "w": "does",
+     "start": 6.347,
+     "end": 6.427
+    },
+    {
+     "w": "the",
+     "start": 6.507,
+     "end": 6.587
+    },
+    {
+     "w": "tube",
+     "start": 6.667,
+     "end": 6.827
+    },
+    {
+     "w": "look",
+     "start": 6.907,
+     "end": 7.067
+    },
+    {
+     "w": "white?",
+     "start": 7.147,
+     "end": 7.707
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.917,
+   "end": 13.507,
+   "text": "So the glass is coated inside with a white powder. It soaks up the invisible light and glows white.",
+   "words": [
+    {
+     "w": "So",
+     "start": 7.917,
+     "end": 8.077
+    },
+    {
+     "w": "the",
+     "start": 8.117,
+     "end": 8.157
+    },
+    {
+     "w": "glass",
+     "start": 8.317,
+     "end": 8.477
+    },
+    {
+     "w": "is",
+     "start": 8.557,
+     "end": 8.637
+    },
+    {
+     "w": "coated",
+     "start": 8.677,
+     "end": 8.957
+    },
+    {
+     "w": "inside",
+     "start": 9.037,
+     "end": 9.597
+    },
+    {
+     "w": "with",
+     "start": 9.677,
+     "end": 9.757
+    },
+    {
+     "w": "a",
+     "start": 9.797,
+     "end": 9.837
+    },
+    {
+     "w": "white",
+     "start": 9.917,
+     "end": 10.077
+    },
+    {
+     "w": "powder.",
+     "start": 10.157,
+     "end": 10.697
+    },
+    {
+     "w": "It",
+     "start": 10.787,
+     "end": 10.947
+    },
+    {
+     "w": "soaks",
+     "start": 11.027,
+     "end": 11.267
+    },
+    {
+     "w": "up",
+     "start": 11.347,
+     "end": 11.427
+    },
+    {
+     "w": "the",
+     "start": 11.467,
+     "end": 11.507
+    },
+    {
+     "w": "invisible",
+     "start": 11.747,
+     "end": 11.987
+    },
+    {
+     "w": "light",
+     "start": 12.067,
+     "end": 12.467
+    },
+    {
+     "w": "and",
+     "start": 12.507,
+     "end": 12.547
+    },
+    {
+     "w": "glows",
+     "start": 12.627,
+     "end": 12.947
+    },
+    {
+     "w": "white.",
+     "start": 13.027,
+     "end": 13.587
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.857,
+   "end": 18.88,
+   "text": "But the more current this gas carries, the more it lets through, so the current would run away.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.857,
+     "end": 13.971
+    },
+    {
+     "w": "the",
+     "start": 14.011,
+     "end": 14.051
+    },
+    {
+     "w": "more",
+     "start": 14.131,
+     "end": 14.291
+    },
+    {
+     "w": "current",
+     "start": 14.371,
+     "end": 14.691
+    },
+    {
+     "w": "this",
+     "start": 14.771,
+     "end": 14.851
+    },
+    {
+     "w": "gas",
+     "start": 14.931,
+     "end": 15.171
+    },
+    {
+     "w": "carries,",
+     "start": 15.251,
+     "end": 15.971
+    },
+    {
+     "w": "the",
+     "start": 16.011,
+     "end": 16.051
+    },
+    {
+     "w": "more",
+     "start": 16.131,
+     "end": 16.211
+    },
+    {
+     "w": "it",
+     "start": 16.291,
+     "end": 16.371
+    },
+    {
+     "w": "lets",
+     "start": 16.491,
+     "end": 16.611
+    },
+    {
+     "w": "through,",
+     "start": 16.691,
+     "end": 17.251
+    },
+    {
+     "w": "so",
+     "start": 17.331,
+     "end": 17.571
+    },
+    {
+     "w": "the",
+     "start": 17.651,
+     "end": 17.731
+    },
+    {
+     "w": "current",
+     "start": 17.811,
+     "end": 18.051
+    },
+    {
+     "w": "would",
+     "start": 18.131,
+     "end": 18.211
+    },
+    {
+     "w": "run",
+     "start": 18.291,
+     "end": 18.371
+    },
+    {
+     "w": "away.",
+     "start": 18.451,
+     "end": 19.011
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.23,
+   "end": 25.192,
+   "text": "So a ballast, a small box, holds the current down, like a tap turned almost closed.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.23,
+     "end": 19.47
+    },
+    {
+     "w": "a",
+     "start": 19.63,
+     "end": 19.71
+    },
+    {
+     "w": "ballast,",
+     "start": 19.79,
+     "end": 20.59
+    },
+    {
+     "w": "a",
+     "start": 20.617,
+     "end": 20.643
+    },
+    {
+     "w": "small",
+     "start": 20.67,
+     "end": 20.91
+    },
+    {
+     "w": "box,",
+     "start": 20.99,
+     "end": 21.63
+    },
+    {
+     "w": "holds",
+     "start": 21.71,
+     "end": 21.95
+    },
+    {
+     "w": "the",
+     "start": 22.03,
+     "end": 22.07
+    },
+    {
+     "w": "current",
+     "start": 22.11,
+     "end": 22.43
+    },
+    {
+     "w": "down,",
+     "start": 22.51,
+     "end": 23.14
+    },
+    {
+     "w": "like",
+     "start": 23.22,
+     "end": 23.3
+    },
+    {
+     "w": "a",
+     "start": 23.38,
+     "end": 23.46
+    },
+    {
+     "w": "tap",
+     "start": 23.62,
+     "end": 23.78
+    },
+    {
+     "w": "turned",
+     "start": 23.86,
+     "end": 24.18
+    },
+    {
+     "w": "almost",
+     "start": 24.26,
+     "end": 24.58
+    },
+    {
+     "w": "closed.",
+     "start": 24.66,
+     "end": 25.38
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.542,
+   "end": 28.901,
+   "text": "But the glow needs a push to start, like striking a match.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.542,
+     "end": 25.646
+    },
+    {
+     "w": "the",
+     "start": 25.686,
+     "end": 25.726
+    },
+    {
+     "w": "glow",
+     "start": 25.806,
+     "end": 26.046
+    },
+    {
+     "w": "needs",
+     "start": 26.126,
+     "end": 26.286
+    },
+    {
+     "w": "a",
+     "start": 26.366,
+     "end": 26.446
+    },
+    {
+     "w": "push",
+     "start": 26.606,
+     "end": 26.766
+    },
+    {
+     "w": "to",
+     "start": 26.806,
+     "end": 26.846
+    },
+    {
+     "w": "start,",
+     "start": 26.926,
+     "end": 27.526
+    },
+    {
+     "w": "like",
+     "start": 27.646,
+     "end": 27.766
+    },
+    {
+     "w": "striking",
+     "start": 27.846,
+     "end": 28.166
+    },
+    {
+     "w": "a",
+     "start": 28.246,
+     "end": 28.286
+    },
+    {
+     "w": "match.",
+     "start": 28.326,
+     "end": 29.046
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.251,
+   "end": 34.539,
+   "text": "So a starter warms both ends first, then sends a quick pulse that strikes the glow.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.251,
+     "end": 29.491
+    },
+    {
+     "w": "a",
+     "start": 29.731,
+     "end": 29.771
+    },
+    {
+     "w": "starter",
+     "start": 29.811,
+     "end": 30.211
+    },
+    {
+     "w": "warms",
+     "start": 30.291,
+     "end": 30.611
+    },
+    {
+     "w": "both",
+     "start": 30.691,
+     "end": 30.931
+    },
+    {
+     "w": "ends",
+     "start": 31.011,
+     "end": 31.251
+    },
+    {
+     "w": "first,",
+     "start": 31.331,
+     "end": 31.971
+    },
+    {
+     "w": "then",
+     "start": 32.051,
+     "end": 32.291
+    },
+    {
+     "w": "sends",
+     "start": 32.451,
+     "end": 32.611
+    },
+    {
+     "w": "a",
+     "start": 32.691,
+     "end": 32.771
+    },
+    {
+     "w": "quick",
+     "start": 32.851,
+     "end": 33.011
+    },
+    {
+     "w": "pulse",
+     "start": 33.091,
+     "end": 33.411
+    },
+    {
+     "w": "that",
+     "start": 33.491,
+     "end": 33.571
+    },
+    {
+     "w": "strikes",
+     "start": 33.651,
+     "end": 33.971
+    },
+    {
+     "w": "the",
+     "start": 34.011,
+     "end": 34.051
+    },
+    {
+     "w": "glow.",
+     "start": 34.131,
+     "end": 34.691
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.889,
+   "end": 39.792,
+   "text": "But the tube has a cost. It holds a little mercury, a metal that harms nature.",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.889,
+     "end": 35.034
+    },
+    {
+     "w": "the",
+     "start": 35.074,
+     "end": 35.114
+    },
+    {
+     "w": "tube",
+     "start": 35.194,
+     "end": 35.514
+    },
+    {
+     "w": "has",
+     "start": 35.594,
+     "end": 35.674
+    },
+    {
+     "w": "a",
+     "start": 35.714,
+     "end": 35.754
+    },
+    {
+     "w": "cost.",
+     "start": 35.834,
+     "end": 36.394
+    },
+    {
+     "w": "It",
+     "start": 36.584,
+     "end": 36.744
+    },
+    {
+     "w": "holds",
+     "start": 36.864,
+     "end": 36.984
+    },
+    {
+     "w": "a",
+     "start": 37.024,
+     "end": 37.064
+    },
+    {
+     "w": "little",
+     "start": 37.144,
+     "end": 37.224
+    },
+    {
+     "w": "mercury,",
+     "start": 37.384,
+     "end": 38.184
+    },
+    {
+     "w": "a",
+     "start": 38.224,
+     "end": 38.264
+    },
+    {
+     "w": "metal",
+     "start": 38.344,
+     "end": 38.584
+    },
+    {
+     "w": "that",
+     "start": 38.664,
+     "end": 38.744
+    },
+    {
+     "w": "harms",
+     "start": 38.904,
+     "end": 39.224
+    },
+    {
+     "w": "nature.",
+     "start": 39.464,
+     "end": 39.944
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 40.142,
+   "end": 45.692,
+   "text": "So countries that joined a United Nations treaty on mercury agreed end dates for making these lamps.",
+   "words": [
+    {
+     "w": "So",
+     "start": 40.142,
+     "end": 40.302
+    },
+    {
+     "w": "countries",
+     "start": 40.382,
+     "end": 40.702
+    },
+    {
+     "w": "that",
+     "start": 40.782,
+     "end": 40.862
+    },
+    {
+     "w": "joined",
+     "start": 40.942,
+     "end": 41.182
+    },
+    {
+     "w": "a",
+     "start": 41.222,
+     "end": 41.262
+    },
+    {
+     "w": "United",
+     "start": 41.342,
+     "end": 41.662
+    },
+    {
+     "w": "Nations",
+     "start": 41.742,
+     "end": 42.142
+    },
+    {
+     "w": "treaty",
+     "start": 42.222,
+     "end": 42.542
+    },
+    {
+     "w": "on",
+     "start": 42.622,
+     "end": 42.702
+    },
+    {
+     "w": "mercury",
+     "start": 42.782,
+     "end": 43.262
+    },
+    {
+     "w": "agreed",
+     "start": 43.422,
+     "end": 43.822
+    },
+    {
+     "w": "end",
+     "start": 43.902,
+     "end": 44.062
+    },
+    {
+     "w": "dates",
+     "start": 44.142,
+     "end": 44.462
+    },
+    {
+     "w": "for",
+     "start": 44.542,
+     "end": 44.622
+    },
+    {
+     "w": "making",
+     "start": 44.782,
+     "end": 44.942
+    },
+    {
+     "w": "these",
+     "start": 45.022,
+     "end": 45.102
+    },
+    {
+     "w": "lamps.",
+     "start": 45.182,
+     "end": 45.822
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.042,
+   "end": 49.799,
+   "text": "Follow along, because next we are building a shipping container.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.042,
+     "end": 46.343
+    },
+    {
+     "w": "along,",
+     "start": 46.583,
+     "end": 46.983
+    },
+    {
+     "w": "because",
+     "start": 47.143,
+     "end": 47.303
+    },
+    {
+     "w": "next",
+     "start": 47.503,
+     "end": 47.703
+    },
+    {
+     "w": "we",
+     "start": 47.863,
+     "end": 47.943
+    },
+    {
+     "w": "are",
+     "start": 48.063,
+     "end": 48.183
+    },
+    {
+     "w": "building",
+     "start": 48.383,
+     "end": 48.583
+    },
+    {
+     "w": "a",
+     "start": 48.623,
+     "end": 48.663
+    },
+    {
+     "w": "shipping",
+     "start": 48.823,
+     "end": 49.143
+    },
+    {
+     "w": "container.",
+     "start": 49.383,
+     "end": 49.943
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.149,
+   "end": 54.009,
+   "text": "The white comes from the powder, which works like a translator for light.",
+   "words": [
+    {
+     "w": "The",
+     "start": 50.149,
+     "end": 50.299
+    },
+    {
+     "w": "white",
+     "start": 50.379,
+     "end": 50.699
+    },
+    {
+     "w": "comes",
+     "start": 50.779,
+     "end": 50.939
+    },
+    {
+     "w": "from",
+     "start": 51.019,
+     "end": 51.099
+    },
+    {
+     "w": "the",
+     "start": 51.179,
+     "end": 51.259
+    },
+    {
+     "w": "powder,",
+     "start": 51.339,
+     "end": 51.979
+    },
+    {
+     "w": "which",
+     "start": 52.059,
+     "end": 52.139
+    },
+    {
+     "w": "works",
+     "start": 52.219,
+     "end": 52.459
+    },
+    {
+     "w": "like",
+     "start": 52.499,
+     "end": 52.539
+    },
+    {
+     "w": "a",
+     "start": 52.619,
+     "end": 52.699
+    },
+    {
+     "w": "translator",
+     "start": 52.779,
+     "end": 53.339
+    },
+    {
+     "w": "for",
+     "start": 53.419,
+     "end": 53.499
+    },
+    {
+     "w": "light.",
+     "start": 53.579,
+     "end": 54.139
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.359,
+   "end": 60.462,
+   "text": "These tubes first went on sale in nineteen thirty-eight. The last end date for long ones is twenty twenty-seven.",
+   "words": [
+    {
+     "w": "These",
+     "start": 54.359,
+     "end": 54.599
+    },
+    {
+     "w": "tubes",
+     "start": 54.679,
+     "end": 54.999
+    },
+    {
+     "w": "first",
+     "start": 55.079,
+     "end": 55.319
+    },
+    {
+     "w": "went",
+     "start": 55.399,
+     "end": 55.479
+    },
+    {
+     "w": "on",
+     "start": 55.559,
+     "end": 55.639
+    },
+    {
+     "w": "sale",
+     "start": 55.719,
+     "end": 55.959
+    },
+    {
+     "w": "in",
+     "start": 56.039,
+     "end": 56.199
+    },
+    {
+     "w": "nineteen",
+     "start": 56.279,
+     "end": 56.639
+    },
+    {
+     "w": "thirty-eight.",
+     "start": 56.759,
+     "end": 57.479
+    },
+    {
+     "w": "The",
+     "start": 57.559,
+     "end": 57.599
+    },
+    {
+     "w": "last",
+     "start": 57.639,
+     "end": 57.879
+    },
+    {
+     "w": "end",
+     "start": 57.959,
+     "end": 58.119
+    },
+    {
+     "w": "date",
+     "start": 58.239,
+     "end": 58.359
+    },
+    {
+     "w": "for",
+     "start": 58.399,
+     "end": 58.439
+    },
+    {
+     "w": "long",
+     "start": 58.519,
+     "end": 58.759
+    },
+    {
+     "w": "ones",
+     "start": 58.839,
+     "end": 59.159
+    },
+    {
+     "w": "is",
+     "start": 59.239,
+     "end": 59.399
+    },
+    {
+     "w": "twenty",
+     "start": 59.559,
+     "end": 59.719
+    },
+    {
+     "w": "twenty-seven.",
+     "start": 59.799,
+     "end": 60.599
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 60.812,
+   "end": 64.153,
+   "text": "And congrats, you just built a fluorescent tube yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 60.812,
+     "end": 60.958
+    },
+    {
+     "w": "congrats,",
+     "start": 61.038,
+     "end": 61.918
+    },
+    {
+     "w": "you",
+     "start": 61.998,
+     "end": 62.078
+    },
+    {
+     "w": "just",
+     "start": 62.158,
+     "end": 62.318
+    },
+    {
+     "w": "built",
+     "start": 62.438,
+     "end": 62.558
+    },
+    {
+     "w": "a",
+     "start": 62.598,
+     "end": 62.638
+    },
+    {
+     "w": "fluorescent",
+     "start": 62.718,
+     "end": 63.198
+    },
+    {
+     "w": "tube",
+     "start": 63.318,
+     "end": 63.438
+    },
+    {
+     "w": "yourself.",
+     "start": 63.518,
+     "end": 64.318
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 64.503,
+   "end": 68.4,
+   "text": "A fluorescent tube flickers a little first, as if it is thinking.",
+   "words": [
+    {
+     "w": "A",
+     "start": 64.503,
+     "end": 64.524
+    },
+    {
+     "w": "fluorescent",
+     "start": 64.604,
+     "end": 65.084
+    },
+    {
+     "w": "tube",
+     "start": 65.164,
+     "end": 65.484
+    },
+    {
+     "w": "flickers",
+     "start": 65.644,
+     "end": 65.964
+    },
+    {
+     "w": "a",
+     "start": 66.044,
+     "end": 66.084
+    },
+    {
+     "w": "little",
+     "start": 66.124,
+     "end": 66.284
+    },
+    {
+     "w": "first,",
+     "start": 66.364,
+     "end": 67.164
+    },
+    {
+     "w": "as",
+     "start": 67.244,
+     "end": 67.324
+    },
+    {
+     "w": "if",
+     "start": 67.404,
+     "end": 67.484
+    },
+    {
+     "w": "it",
+     "start": 67.524,
+     "end": 67.564
+    },
+    {
+     "w": "is",
+     "start": 67.644,
+     "end": 67.724
+    },
+    {
+     "w": "thinking.",
+     "start": 67.804,
+     "end": 68.524
+    }
+   ]
+  }
+ ]
+}

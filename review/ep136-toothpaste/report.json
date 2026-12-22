@@ -1,0 +1,232 @@
+{
+ "slug": "ep136-toothpaste",
+ "kit": "toothpaste",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Nothing inside a striped toothpaste tube keeps the colors apart.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "The white paste and the stripes touch all the way down. So why don't they mix?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Toothpaste is thick, a bit like ketchup. A thick paste does not swirl, so the colors stay put.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But squeezing a tube should stir it up. Why doesn't it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Squeezing only pushes it along. Even ketchup and mayonnaise in one squeezed bag do not fully mix.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But how do the colors get in side by side?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "At the factory, the tube is filled with the colors side by side, like slices of pizza.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But stripes started in the 1950s with a different trick. What was it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "The color sat around a little pipe in the neck. White paste ran up the pipe, and the squeeze pushed color in through holes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a plug with one extra long pin.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Thick paste does not swirl, so the stripes stay apart with no wall at all.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "A patent for a striped tube was filed in 1955. Cut one open today, and you find one chamber.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a striped toothpaste tube yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Squeezing it from the middle still starts a family argument.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.4,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/204",
+   "mix_lines_off": [
+    "L10 2 diff  | Follow along, because next we're building a plug with one extra long pin."
+   ],
+   "size_mb": 11.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "ما فيه شي داخل أنبوب معجون الخطوط يفصل بين الألوان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الأبيض والملوّن لاصقين في بعض. طيب، ليش ما يختلطون؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "المعجون سميك مثل الكاتشب. والسميك ما يتخلط، عشان كذا الألوان تبقى مكانها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس العصر المفروض يخلطه. ليش ما يخلطه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "العصر بس يدفعه لقدام. حتى كاتشب ومايونيز في كيس ما يتخلطون كويس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كيف دخلت الألوان جنب بعض؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "في المصنع يعبّون الأنبوب بالألوان جنب بعض، مثل شرايح البيتزا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الخطوط بدت في الخمسينات بحيلة ثانية. وش كانت؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "اللون كان حول ماسورة صغيرة. الأبيض يمر فيها، والعصر يدفع اللون من فتحات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني فيشة فيها رجل طويلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "المعجون السميك ما يتخلط، عشان كذا الخطوط تبقى منفصلة بدون ولا جدار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "سجلوا براءة أنبوب الخطوط قبل سبعين سنة. لو قطعته اليوم تلقى حجرة وحدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت معجون أسنان بخطوط بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ولسا اللي يعصره من النص يسوي مشكلة في البيت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.27,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.3,
+   "cover": true
+  }
+ }
+}

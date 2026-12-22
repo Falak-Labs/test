@@ -1,0 +1,12 @@
+# Yallah Say, episode 32 (pa): five phrases, quiz, hard word (Honest) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Honest فيها H، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!
+T | p01t | قلّي الحقيقة.
+T | p02t | عمري ما كذبت.
+T | p03t | بتوعد؟
+T | p04t | بصدقك.
+T | p05t | صدقني.
+T | tw | Honest.
+T | w6 | Good job! Honest!
+T | v2 | جدي كان رجّال صادق.
+T | Tsl | On... ist.

@@ -1,0 +1,1183 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.046,
+ "words": 212,
+ "words_per_sec": 2.9,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.333,
+   "text": "A fever gun reads your forehead from a few fingers away and never touches you.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.075
+    },
+    {
+     "w": "fever",
+     "start": 0.155,
+     "end": 0.395
+    },
+    {
+     "w": "gun",
+     "start": 0.475,
+     "end": 0.715
+    },
+    {
+     "w": "reads",
+     "start": 0.795,
+     "end": 1.035
+    },
+    {
+     "w": "your",
+     "start": 1.115,
+     "end": 1.195
+    },
+    {
+     "w": "forehead",
+     "start": 1.315,
+     "end": 1.675
+    },
+    {
+     "w": "from",
+     "start": 1.755,
+     "end": 1.835
+    },
+    {
+     "w": "a",
+     "start": 1.915,
+     "end": 1.995
+    },
+    {
+     "w": "few",
+     "start": 2.075,
+     "end": 2.155
+    },
+    {
+     "w": "fingers",
+     "start": 2.235,
+     "end": 2.555
+    },
+    {
+     "w": "away",
+     "start": 2.635,
+     "end": 3.035
+    },
+    {
+     "w": "and",
+     "start": 3.155,
+     "end": 3.275
+    },
+    {
+     "w": "never",
+     "start": 3.355,
+     "end": 3.595
+    },
+    {
+     "w": "touches",
+     "start": 3.675,
+     "end": 3.995
+    },
+    {
+     "w": "you.",
+     "start": 4.075,
+     "end": 4.475
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.683,
+   "end": 7.643,
+   "text": "So how can it feel heat it never touches?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.683,
+     "end": 4.923
+    },
+    {
+     "w": "how",
+     "start": 5.163,
+     "end": 5.323
+    },
+    {
+     "w": "can",
+     "start": 5.403,
+     "end": 5.483
+    },
+    {
+     "w": "it",
+     "start": 5.563,
+     "end": 5.643
+    },
+    {
+     "w": "feel",
+     "start": 5.723,
+     "end": 5.963
+    },
+    {
+     "w": "heat",
+     "start": 6.043,
+     "end": 6.363
+    },
+    {
+     "w": "it",
+     "start": 6.443,
+     "end": 6.603
+    },
+    {
+     "w": "never",
+     "start": 6.683,
+     "end": 6.843
+    },
+    {
+     "w": "touches?",
+     "start": 6.923,
+     "end": 7.723
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.993,
+   "end": 14.377,
+   "text": "So everything warm glows with a light we cannot see, called infrared, and warmer means more.",
+   "words": [
+    {
+     "w": "So",
+     "start": 7.993,
+     "end": 8.233
+    },
+    {
+     "w": "everything",
+     "start": 8.473,
+     "end": 8.873
+    },
+    {
+     "w": "warm",
+     "start": 9.033,
+     "end": 9.433
+    },
+    {
+     "w": "glows",
+     "start": 9.593,
+     "end": 9.913
+    },
+    {
+     "w": "with",
+     "start": 9.993,
+     "end": 10.073
+    },
+    {
+     "w": "a",
+     "start": 10.113,
+     "end": 10.153
+    },
+    {
+     "w": "light",
+     "start": 10.233,
+     "end": 10.393
+    },
+    {
+     "w": "we",
+     "start": 10.473,
+     "end": 10.633
+    },
+    {
+     "w": "cannot",
+     "start": 10.833,
+     "end": 11.033
+    },
+    {
+     "w": "see,",
+     "start": 11.113,
+     "end": 11.593
+    },
+    {
+     "w": "called",
+     "start": 11.713,
+     "end": 11.833
+    },
+    {
+     "w": "infrared,",
+     "start": 11.993,
+     "end": 12.763
+    },
+    {
+     "w": "and",
+     "start": 12.843,
+     "end": 13.003
+    },
+    {
+     "w": "warmer",
+     "start": 13.083,
+     "end": 13.643
+    },
+    {
+     "w": "means",
+     "start": 13.763,
+     "end": 13.883
+    },
+    {
+     "w": "more.",
+     "start": 13.963,
+     "end": 14.523
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.726,
+   "end": 19.093,
+   "text": "But that light is faint and spreads everywhere, so how do you catch it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.727,
+     "end": 14.863
+    },
+    {
+     "w": "that",
+     "start": 14.943,
+     "end": 15.103
+    },
+    {
+     "w": "light",
+     "start": 15.223,
+     "end": 15.343
+    },
+    {
+     "w": "is",
+     "start": 15.423,
+     "end": 15.503
+    },
+    {
+     "w": "faint",
+     "start": 15.663,
+     "end": 16.063
+    },
+    {
+     "w": "and",
+     "start": 16.223,
+     "end": 16.303
+    },
+    {
+     "w": "spreads",
+     "start": 16.383,
+     "end": 16.703
+    },
+    {
+     "w": "everywhere,",
+     "start": 16.863,
+     "end": 17.743
+    },
+    {
+     "w": "so",
+     "start": 17.823,
+     "end": 17.983
+    },
+    {
+     "w": "how",
+     "start": 18.223,
+     "end": 18.303
+    },
+    {
+     "w": "do",
+     "start": 18.383,
+     "end": 18.423
+    },
+    {
+     "w": "you",
+     "start": 18.463,
+     "end": 18.543
+    },
+    {
+     "w": "catch",
+     "start": 18.623,
+     "end": 18.863
+    },
+    {
+     "w": "it?",
+     "start": 18.943,
+     "end": 19.263
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.443,
+   "end": 26.816,
+   "text": "So a small lens gathers it onto a tiny detector, like a magnifying glass. A chip turns its signal into degrees.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.443,
+     "end": 19.683
+    },
+    {
+     "w": "a",
+     "start": 19.843,
+     "end": 19.923
+    },
+    {
+     "w": "small",
+     "start": 20.003,
+     "end": 20.323
+    },
+    {
+     "w": "lens",
+     "start": 20.363,
+     "end": 20.723
+    },
+    {
+     "w": "gathers",
+     "start": 20.803,
+     "end": 21.123
+    },
+    {
+     "w": "it",
+     "start": 21.203,
+     "end": 21.283
+    },
+    {
+     "w": "onto",
+     "start": 21.363,
+     "end": 21.603
+    },
+    {
+     "w": "a",
+     "start": 21.683,
+     "end": 21.763
+    },
+    {
+     "w": "tiny",
+     "start": 21.923,
+     "end": 22.083
+    },
+    {
+     "w": "detector,",
+     "start": 22.163,
+     "end": 22.883
+    },
+    {
+     "w": "like",
+     "start": 22.963,
+     "end": 23.043
+    },
+    {
+     "w": "a",
+     "start": 23.07,
+     "end": 23.096
+    },
+    {
+     "w": "magnifying",
+     "start": 23.123,
+     "end": 23.683
+    },
+    {
+     "w": "glass.",
+     "start": 23.883,
+     "end": 24.233
+    },
+    {
+     "w": "A",
+     "start": 24.363,
+     "end": 24.523
+    },
+    {
+     "w": "chip",
+     "start": 24.683,
+     "end": 24.843
+    },
+    {
+     "w": "turns",
+     "start": 24.923,
+     "end": 25.203
+    },
+    {
+     "w": "its",
+     "start": 25.243,
+     "end": 25.403
+    },
+    {
+     "w": "signal",
+     "start": 25.603,
+     "end": 25.803
+    },
+    {
+     "w": "into",
+     "start": 25.883,
+     "end": 26.043
+    },
+    {
+     "w": "degrees.",
+     "start": 26.123,
+     "end": 27.003
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.166,
+   "end": 32.433,
+   "text": "But shiny things glow less than dull things at the same heat, so a mirror looks cold.",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.166,
+     "end": 27.378
+    },
+    {
+     "w": "shiny",
+     "start": 27.458,
+     "end": 27.778
+    },
+    {
+     "w": "things",
+     "start": 27.938,
+     "end": 28.098
+    },
+    {
+     "w": "glow",
+     "start": 28.178,
+     "end": 28.338
+    },
+    {
+     "w": "less",
+     "start": 28.498,
+     "end": 28.738
+    },
+    {
+     "w": "than",
+     "start": 28.818,
+     "end": 28.898
+    },
+    {
+     "w": "dull",
+     "start": 29.058,
+     "end": 29.218
+    },
+    {
+     "w": "things",
+     "start": 29.298,
+     "end": 29.538
+    },
+    {
+     "w": "at",
+     "start": 29.618,
+     "end": 29.698
+    },
+    {
+     "w": "the",
+     "start": 29.738,
+     "end": 29.778
+    },
+    {
+     "w": "same",
+     "start": 29.858,
+     "end": 30.018
+    },
+    {
+     "w": "heat,",
+     "start": 30.098,
+     "end": 30.658
+    },
+    {
+     "w": "so",
+     "start": 30.738,
+     "end": 30.978
+    },
+    {
+     "w": "a",
+     "start": 31.138,
+     "end": 31.218
+    },
+    {
+     "w": "mirror",
+     "start": 31.298,
+     "end": 31.618
+    },
+    {
+     "w": "looks",
+     "start": 31.698,
+     "end": 31.938
+    },
+    {
+     "w": "cold.",
+     "start": 32.138,
+     "end": 32.578
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.783,
+   "end": 37.736,
+   "text": "So the thermometer is set for skin, which glows almost like a dull dark surface.",
+   "words": [
+    {
+     "w": "So",
+     "start": 32.783,
+     "end": 32.943
+    },
+    {
+     "w": "the",
+     "start": 33.023,
+     "end": 33.063
+    },
+    {
+     "w": "thermometer",
+     "start": 33.103,
+     "end": 33.663
+    },
+    {
+     "w": "is",
+     "start": 33.743,
+     "end": 33.823
+    },
+    {
+     "w": "set",
+     "start": 33.943,
+     "end": 34.063
+    },
+    {
+     "w": "for",
+     "start": 34.143,
+     "end": 34.223
+    },
+    {
+     "w": "skin,",
+     "start": 34.303,
+     "end": 34.943
+    },
+    {
+     "w": "which",
+     "start": 35.023,
+     "end": 35.103
+    },
+    {
+     "w": "glows",
+     "start": 35.183,
+     "end": 35.503
+    },
+    {
+     "w": "almost",
+     "start": 35.583,
+     "end": 35.903
+    },
+    {
+     "w": "like",
+     "start": 35.983,
+     "end": 36.063
+    },
+    {
+     "w": "a",
+     "start": 36.183,
+     "end": 36.303
+    },
+    {
+     "w": "dull",
+     "start": 36.343,
+     "end": 36.623
+    },
+    {
+     "w": "dark",
+     "start": 36.783,
+     "end": 37.023
+    },
+    {
+     "w": "surface.",
+     "start": 37.103,
+     "end": 37.903
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.086,
+   "end": 42.734,
+   "text": "But hold it too far away and it reads a big circle, the wall behind you included.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.086,
+     "end": 38.204
+    },
+    {
+     "w": "hold",
+     "start": 38.284,
+     "end": 38.364
+    },
+    {
+     "w": "it",
+     "start": 38.444,
+     "end": 38.524
+    },
+    {
+     "w": "too",
+     "start": 38.604,
+     "end": 38.764
+    },
+    {
+     "w": "far",
+     "start": 38.844,
+     "end": 39.004
+    },
+    {
+     "w": "away",
+     "start": 39.084,
+     "end": 39.404
+    },
+    {
+     "w": "and",
+     "start": 39.564,
+     "end": 39.644
+    },
+    {
+     "w": "it",
+     "start": 39.724,
+     "end": 39.764
+    },
+    {
+     "w": "reads",
+     "start": 39.804,
+     "end": 39.964
+    },
+    {
+     "w": "a",
+     "start": 40.044,
+     "end": 40.124
+    },
+    {
+     "w": "big",
+     "start": 40.204,
+     "end": 40.364
+    },
+    {
+     "w": "circle,",
+     "start": 40.524,
+     "end": 41.174
+    },
+    {
+     "w": "the",
+     "start": 41.214,
+     "end": 41.254
+    },
+    {
+     "w": "wall",
+     "start": 41.334,
+     "end": 41.494
+    },
+    {
+     "w": "behind",
+     "start": 41.574,
+     "end": 41.894
+    },
+    {
+     "w": "you",
+     "start": 41.974,
+     "end": 42.054
+    },
+    {
+     "w": "included.",
+     "start": 42.134,
+     "end": 42.934
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 43.084,
+   "end": 48.104,
+   "text": "So farther away means a bigger circle, and forehead ones are held close.",
+   "words": [
+    {
+     "w": "So",
+     "start": 43.084,
+     "end": 43.324
+    },
+    {
+     "w": "farther",
+     "start": 43.564,
+     "end": 43.884
+    },
+    {
+     "w": "away",
+     "start": 43.964,
+     "end": 44.364
+    },
+    {
+     "w": "means",
+     "start": 44.524,
+     "end": 44.764
+    },
+    {
+     "w": "a",
+     "start": 44.844,
+     "end": 44.924
+    },
+    {
+     "w": "bigger",
+     "start": 45.004,
+     "end": 45.244
+    },
+    {
+     "w": "circle,",
+     "start": 45.324,
+     "end": 45.964
+    },
+    {
+     "w": "and",
+     "start": 46.044,
+     "end": 46.204
+    },
+    {
+     "w": "forehead",
+     "start": 46.364,
+     "end": 46.764
+    },
+    {
+     "w": "ones",
+     "start": 46.844,
+     "end": 47.084
+    },
+    {
+     "w": "are",
+     "start": 47.164,
+     "end": 47.244
+    },
+    {
+     "w": "held",
+     "start": 47.364,
+     "end": 47.484
+    },
+    {
+     "w": "close.",
+     "start": 47.564,
+     "end": 48.204
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 48.454,
+   "end": 53.744,
+   "text": "Follow along, because next we are building the brakes that shake under your foot when you stop hard.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 48.454,
+     "end": 48.726
+    },
+    {
+     "w": "along,",
+     "start": 48.966,
+     "end": 49.366
+    },
+    {
+     "w": "because",
+     "start": 49.526,
+     "end": 49.686
+    },
+    {
+     "w": "next",
+     "start": 49.886,
+     "end": 50.086
+    },
+    {
+     "w": "we",
+     "start": 50.166,
+     "end": 50.246
+    },
+    {
+     "w": "are",
+     "start": 50.326,
+     "end": 50.406
+    },
+    {
+     "w": "building",
+     "start": 50.566,
+     "end": 50.726
+    },
+    {
+     "w": "the",
+     "start": 50.766,
+     "end": 50.806
+    },
+    {
+     "w": "brakes",
+     "start": 50.886,
+     "end": 51.286
+    },
+    {
+     "w": "that",
+     "start": 51.406,
+     "end": 51.526
+    },
+    {
+     "w": "shake",
+     "start": 51.606,
+     "end": 51.846
+    },
+    {
+     "w": "under",
+     "start": 51.926,
+     "end": 52.006
+    },
+    {
+     "w": "your",
+     "start": 52.086,
+     "end": 52.246
+    },
+    {
+     "w": "foot",
+     "start": 52.326,
+     "end": 52.566
+    },
+    {
+     "w": "when",
+     "start": 52.646,
+     "end": 52.726
+    },
+    {
+     "w": "you",
+     "start": 52.806,
+     "end": 52.886
+    },
+    {
+     "w": "stop",
+     "start": 53.046,
+     "end": 53.206
+    },
+    {
+     "w": "hard.",
+     "start": 53.406,
+     "end": 53.846
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 54.094,
+   "end": 60.184,
+   "text": "It reads a fever without touching because your skin glows with invisible light, and a lens catches it.",
+   "words": [
+    {
+     "w": "It",
+     "start": 54.094,
+     "end": 54.226
+    },
+    {
+     "w": "reads",
+     "start": 54.306,
+     "end": 54.466
+    },
+    {
+     "w": "a",
+     "start": 54.546,
+     "end": 54.626
+    },
+    {
+     "w": "fever",
+     "start": 54.706,
+     "end": 55.026
+    },
+    {
+     "w": "without",
+     "start": 55.106,
+     "end": 55.426
+    },
+    {
+     "w": "touching",
+     "start": 55.506,
+     "end": 55.986
+    },
+    {
+     "w": "because",
+     "start": 56.146,
+     "end": 56.386
+    },
+    {
+     "w": "your",
+     "start": 56.466,
+     "end": 56.546
+    },
+    {
+     "w": "skin",
+     "start": 56.626,
+     "end": 56.866
+    },
+    {
+     "w": "glows",
+     "start": 57.026,
+     "end": 57.506
+    },
+    {
+     "w": "with",
+     "start": 57.586,
+     "end": 57.666
+    },
+    {
+     "w": "invisible",
+     "start": 57.946,
+     "end": 58.226
+    },
+    {
+     "w": "light,",
+     "start": 58.306,
+     "end": 58.866
+    },
+    {
+     "w": "and",
+     "start": 58.906,
+     "end": 58.946
+    },
+    {
+     "w": "a",
+     "start": 59.026,
+     "end": 59.066
+    },
+    {
+     "w": "lens",
+     "start": 59.106,
+     "end": 59.426
+    },
+    {
+     "w": "catches",
+     "start": 59.506,
+     "end": 59.826
+    },
+    {
+     "w": "it.",
+     "start": 59.906,
+     "end": 60.306
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 60.534,
+   "end": 65.879,
+   "text": "Simple ones can be off by two degrees, yet airports have used them to check travelers for fever.",
+   "words": [
+    {
+     "w": "Simple",
+     "start": 60.534,
+     "end": 60.85
+    },
+    {
+     "w": "ones",
+     "start": 60.93,
+     "end": 61.17
+    },
+    {
+     "w": "can",
+     "start": 61.25,
+     "end": 61.33
+    },
+    {
+     "w": "be",
+     "start": 61.41,
+     "end": 61.49
+    },
+    {
+     "w": "off",
+     "start": 61.61,
+     "end": 61.73
+    },
+    {
+     "w": "by",
+     "start": 61.85,
+     "end": 61.97
+    },
+    {
+     "w": "two",
+     "start": 62.05,
+     "end": 62.13
+    },
+    {
+     "w": "degrees,",
+     "start": 62.21,
+     "end": 63.07
+    },
+    {
+     "w": "yet",
+     "start": 63.15,
+     "end": 63.31
+    },
+    {
+     "w": "airports",
+     "start": 63.43,
+     "end": 63.79
+    },
+    {
+     "w": "have",
+     "start": 63.87,
+     "end": 63.95
+    },
+    {
+     "w": "used",
+     "start": 64.03,
+     "end": 64.11
+    },
+    {
+     "w": "them",
+     "start": 64.19,
+     "end": 64.27
+    },
+    {
+     "w": "to",
+     "start": 64.35,
+     "end": 64.43
+    },
+    {
+     "w": "check",
+     "start": 64.55,
+     "end": 64.67
+    },
+    {
+     "w": "travelers",
+     "start": 64.83,
+     "end": 65.15
+    },
+    {
+     "w": "for",
+     "start": 65.23,
+     "end": 65.31
+    },
+    {
+     "w": "fever.",
+     "start": 65.39,
+     "end": 66.03
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 66.229,
+   "end": 69.683,
+   "text": "And congrats, you just built an infrared thermometer yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.229,
+     "end": 66.374
+    },
+    {
+     "w": "congrats,",
+     "start": 66.454,
+     "end": 67.254
+    },
+    {
+     "w": "you",
+     "start": 67.334,
+     "end": 67.414
+    },
+    {
+     "w": "just",
+     "start": 67.494,
+     "end": 67.654
+    },
+    {
+     "w": "built",
+     "start": 67.774,
+     "end": 67.894
+    },
+    {
+     "w": "an",
+     "start": 67.974,
+     "end": 68.054
+    },
+    {
+     "w": "infrared",
+     "start": 68.134,
+     "end": 68.454
+    },
+    {
+     "w": "thermometer",
+     "start": 68.534,
+     "end": 69.014
+    },
+    {
+     "w": "yourself.",
+     "start": 69.134,
+     "end": 69.814
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 70.033,
+   "end": 73.046,
+   "text": "Now you know why your tea always seems to have a fever.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 70.033,
+     "end": 70.273
+    },
+    {
+     "w": "you",
+     "start": 70.353,
+     "end": 70.433
+    },
+    {
+     "w": "know",
+     "start": 70.513,
+     "end": 70.593
+    },
+    {
+     "w": "why",
+     "start": 70.673,
+     "end": 70.833
+    },
+    {
+     "w": "your",
+     "start": 70.953,
+     "end": 71.073
+    },
+    {
+     "w": "tea",
+     "start": 71.233,
+     "end": 71.393
+    },
+    {
+     "w": "always",
+     "start": 71.473,
+     "end": 71.793
+    },
+    {
+     "w": "seems",
+     "start": 71.833,
+     "end": 72.033
+    },
+    {
+     "w": "to",
+     "start": 72.113,
+     "end": 72.153
+    },
+    {
+     "w": "have",
+     "start": 72.193,
+     "end": 72.273
+    },
+    {
+     "w": "a",
+     "start": 72.353,
+     "end": 72.433
+    },
+    {
+     "w": "fever.",
+     "start": 72.513,
+     "end": 73.233
+    }
+   ]
+  }
+ ]
+}

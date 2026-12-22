@@ -1,0 +1,235 @@
+{
+ "slug": "ep167-sonar",
+ "kit": "sonar",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A ship can hear an iceberg it cannot see.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Fog hides ice until it is close. So how can a ship find it first?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So an inventor built a steel tube that sends sound through water and hears it come back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But would ice send an echo back at all? Nobody knew until a ship tried.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "In 1914, a ship sent a sound at a tall iceberg. A little more than a second later, the echo came back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But an echo is only a sound, and a ship needs a number. How far away is the ice?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "The sound goes there and back, so the ship halves the wait and multiplies by the speed of sound.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But ships also need to know how deep the water is.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the same ping, aimed down, measures the sea floor. Ships still use the idea today.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a stiletto heel.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A ship sends out a sound, and the ice sends it back. The wait tells how far away it is.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The first echo took a little over a second. Tests heard ice from half a mile to about two miles away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built sonar yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And the iceberg just repeated everything you said.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.3,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "6/209",
+   "mix_lines_off": [
+    "L 4 1 diff  | But would I send an echo back at all? Nobody knew until a ship tried.",
+    "L 7 1 diff  | The sound goes there and back, so the ship halves the weight and multiplies by the speed of sound.",
+    "L 9 3 diff  | So the same pain aimed down measures the seafloor. Ships still use the idea today.",
+    "L11 1 diff  | A ship sends out a sound, and the ice sends it back. The weight tells how far away it is."
+   ],
+   "size_mb": 10.7,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "السفينة تقدر تسمع جبل جليد وهي ما تشوفه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الضباب يخبّي الجليد لحد ما يصير قريب. طيب، كيف تلقاه السفينة قبل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فمخترع صنع أسطوانة حديد، عشان ترسل صوت في الماء وتسمعه لما يرجع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس هل الجليد يرجّع صدى أصلًا؟ ما أحد يعرف لحد ما سفينة جرّبت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "سنة ألف وتسعمية وأربعة عشر، أرسلت سفينة صوت على جبل جليد. وبعد ثانية وشوي رجع الصدى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الصدى مجرد صوت، والسفينة تحتاج رقم. كم يبعد الجليد؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "الصوت راح ورجع، عشان كذا السفينة تقسم الوقت على اثنين وتضربه في سرعة الصوت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس السفينة لازم تعرف كمان كم عمق الماء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فنفس الصوت لو وجّهوه لتحت، يقيس قاع البحر. والسفن لسا تستخدم الفكرة اليوم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الكعب الرفيع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "السفينة ترسل صوت، والجليد يرجّعه. والوقت يقول كم يبعد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الصدى جاء من نص ميل لحد ميلين تقريبًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت سونار بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وجبل الجليد كرّر كل كلمة قلتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.53,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.8,
+   "cover": true
+  }
+ }
+}

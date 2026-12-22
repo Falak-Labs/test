@@ -1,0 +1,7 @@
+touchscreen_ar_sa: 74.17s, 2225 frames
+cover out/touchscreen_ar_sa/cover.png: ['شاشة', 'اللمس'] (frame 0 of the video)
+video done in 447s
+audio done
+final out/touchscreen_ar_sa/touchscreen_ar_sa_final.mp4
+QA  duration 74.17s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2225
+QA sheet out/touchscreen_ar_sa/qa_sheet.png

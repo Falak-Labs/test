@@ -1,0 +1,943 @@
+{
+ "voice": "elevenlabs:2LxhCRvenFtT95JOekmF",
+ "model": "eleven_v4",
+ "tempo": 1.1146,
+ "gap": 0.35,
+ "duration": 66.016,
+ "words": 164,
+ "words_per_sec": 2.48,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.772,
+   "text": "Y'all, instant noodles are full of tiny holes. On purpose.",
+   "words": [
+    {
+     "w": "Y'all,",
+     "start": 0.107,
+     "end": 0.717
+    },
+    {
+     "w": "instant",
+     "start": 0.896,
+     "end": 1.255
+    },
+    {
+     "w": "noodles",
+     "start": 1.327,
+     "end": 1.614
+    },
+    {
+     "w": "are",
+     "start": 1.722,
+     "end": 1.829
+    },
+    {
+     "w": "full",
+     "start": 1.901,
+     "end": 2.116
+    },
+    {
+     "w": "of",
+     "start": 2.188,
+     "end": 2.26
+    },
+    {
+     "w": "tiny",
+     "start": 2.332,
+     "end": 2.619
+    },
+    {
+     "w": "holes.",
+     "start": 2.691,
+     "end": 3.193
+    },
+    {
+     "w": "On",
+     "start": 3.767,
+     "end": 3.911
+    },
+    {
+     "w": "purpose.",
+     "start": 4.054,
+     "end": 4.844
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.086,
+   "end": 8.761,
+   "text": "Fresh noodles go bad in days. So what are the holes for?",
+   "words": [
+    {
+     "w": "Fresh",
+     "start": 5.205,
+     "end": 5.42
+    },
+    {
+     "w": "noodles",
+     "start": 5.492,
+     "end": 5.851
+    },
+    {
+     "w": "go",
+     "start": 5.922,
+     "end": 5.994
+    },
+    {
+     "w": "bad",
+     "start": 6.066,
+     "end": 6.281
+    },
+    {
+     "w": "in",
+     "start": 6.353,
+     "end": 6.425
+    },
+    {
+     "w": "days.",
+     "start": 6.568,
+     "end": 7.25
+    },
+    {
+     "w": "So",
+     "start": 7.394,
+     "end": 7.537
+    },
+    {
+     "w": "what",
+     "start": 7.681,
+     "end": 7.753
+    },
+    {
+     "w": "are",
+     "start": 7.824,
+     "end": 7.896
+    },
+    {
+     "w": "the",
+     "start": 7.932,
+     "end": 7.968
+    },
+    {
+     "w": "holes",
+     "start": 8.04,
+     "end": 8.327
+    },
+    {
+     "w": "for?",
+     "start": 8.399,
+     "end": 8.901
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.075,
+   "end": 13.067,
+   "text": "So you dry them out. No water inside, nothing spoils.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.291,
+     "end": 9.506
+    },
+    {
+     "w": "you",
+     "start": 9.578,
+     "end": 9.721
+    },
+    {
+     "w": "dry",
+     "start": 9.793,
+     "end": 10.008
+    },
+    {
+     "w": "them",
+     "start": 10.116,
+     "end": 10.224
+    },
+    {
+     "w": "out.",
+     "start": 10.295,
+     "end": 10.627
+    },
+    {
+     "w": "No",
+     "start": 10.789,
+     "end": 10.932
+    },
+    {
+     "w": "water",
+     "start": 11.004,
+     "end": 11.219
+    },
+    {
+     "w": "inside,",
+     "start": 11.291,
+     "end": 12.009
+    },
+    {
+     "w": "nothing",
+     "start": 12.081,
+     "end": 12.368
+    },
+    {
+     "w": "spoils.",
+     "start": 12.476,
+     "end": 13.157
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.381,
+   "end": 17.685,
+   "text": "But dry noodles cook slow, and hungry people hate waiting.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.923,
+     "end": 14.066
+    },
+    {
+     "w": "dry",
+     "start": 14.138,
+     "end": 14.425
+    },
+    {
+     "w": "noodles",
+     "start": 14.497,
+     "end": 14.784
+    },
+    {
+     "w": "cook",
+     "start": 14.856,
+     "end": 15.071
+    },
+    {
+     "w": "slow,",
+     "start": 15.143,
+     "end": 15.78
+    },
+    {
+     "w": "and",
+     "start": 15.852,
+     "end": 15.924
+    },
+    {
+     "w": "hungry",
+     "start": 15.995,
+     "end": 16.282
+    },
+    {
+     "w": "people",
+     "start": 16.354,
+     "end": 16.641
+    },
+    {
+     "w": "hate",
+     "start": 16.857,
+     "end": 17.072
+    },
+    {
+     "w": "waiting.",
+     "start": 17.144,
+     "end": 17.861
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.999,
+   "end": 22.574,
+   "text": "So in a backyard shed, Momofuku Ando fried them, like tempura.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.195,
+     "end": 18.339
+    },
+    {
+     "w": "in",
+     "start": 18.411,
+     "end": 18.554
+    },
+    {
+     "w": "a",
+     "start": 18.626,
+     "end": 18.698
+    },
+    {
+     "w": "backyard",
+     "start": 18.841,
+     "end": 19.2
+    },
+    {
+     "w": "shed,",
+     "start": 19.272,
+     "end": 19.918
+    },
+    {
+     "w": "Momofuku",
+     "start": 20.026,
+     "end": 20.492
+    },
+    {
+     "w": "Ando",
+     "start": 20.6,
+     "end": 20.779
+    },
+    {
+     "w": "fried",
+     "start": 20.923,
+     "end": 21.21
+    },
+    {
+     "w": "them,",
+     "start": 21.317,
+     "end": 21.64
+    },
+    {
+     "w": "like",
+     "start": 21.748,
+     "end": 21.856
+    },
+    {
+     "w": "tempura.",
+     "start": 21.999,
+     "end": 22.717
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 22.888,
+   "end": 25.015,
+   "text": "But you still need a pot and a stove.",
+   "words": [
+    {
+     "w": "But",
+     "start": 23.104,
+     "end": 23.247
+    },
+    {
+     "w": "you",
+     "start": 23.319,
+     "end": 23.391
+    },
+    {
+     "w": "still",
+     "start": 23.463,
+     "end": 23.678
+    },
+    {
+     "w": "need",
+     "start": 23.75,
+     "end": 23.893
+    },
+    {
+     "w": "a",
+     "start": 23.929,
+     "end": 23.965
+    },
+    {
+     "w": "pot",
+     "start": 24.037,
+     "end": 24.252
+    },
+    {
+     "w": "and",
+     "start": 24.288,
+     "end": 24.324
+    },
+    {
+     "w": "a",
+     "start": 24.36,
+     "end": 24.396
+    },
+    {
+     "w": "stove.",
+     "start": 24.468,
+     "end": 25.257
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 25.329,
+   "end": 28.736,
+   "text": "So he put the noodles in a cup. Just add hot water.",
+   "words": [
+    {
+     "w": "So",
+     "start": 25.537,
+     "end": 25.681
+    },
+    {
+     "w": "he",
+     "start": 25.752,
+     "end": 25.968
+    },
+    {
+     "w": "put",
+     "start": 26.039,
+     "end": 26.111
+    },
+    {
+     "w": "the",
+     "start": 26.183,
+     "end": 26.255
+    },
+    {
+     "w": "noodles",
+     "start": 26.327,
+     "end": 26.685
+    },
+    {
+     "w": "in",
+     "start": 26.721,
+     "end": 26.757
+    },
+    {
+     "w": "a",
+     "start": 26.829,
+     "end": 26.901
+    },
+    {
+     "w": "cup.",
+     "start": 26.973,
+     "end": 27.601
+    },
+    {
+     "w": "Just",
+     "start": 27.672,
+     "end": 27.816
+    },
+    {
+     "w": "add",
+     "start": 27.924,
+     "end": 28.031
+    },
+    {
+     "w": "hot",
+     "start": 28.139,
+     "end": 28.247
+    },
+    {
+     "w": "water.",
+     "start": 28.318,
+     "end": 28.893
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 29.05,
+   "end": 33.931,
+   "text": "But on a bumpy road the noodles crack, and water can't reach the bottom.",
+   "words": [
+    {
+     "w": "But",
+     "start": 29.76,
+     "end": 29.904
+    },
+    {
+     "w": "on",
+     "start": 29.975,
+     "end": 30.047
+    },
+    {
+     "w": "a",
+     "start": 30.119,
+     "end": 30.191
+    },
+    {
+     "w": "bumpy",
+     "start": 30.263,
+     "end": 30.55
+    },
+    {
+     "w": "road",
+     "start": 30.621,
+     "end": 30.98
+    },
+    {
+     "w": "the",
+     "start": 31.196,
+     "end": 31.267
+    },
+    {
+     "w": "noodles",
+     "start": 31.339,
+     "end": 31.626
+    },
+    {
+     "w": "crack,",
+     "start": 31.77,
+     "end": 32.227
+    },
+    {
+     "w": "and",
+     "start": 32.299,
+     "end": 32.371
+    },
+    {
+     "w": "water",
+     "start": 32.443,
+     "end": 32.73
+    },
+    {
+     "w": "can't",
+     "start": 32.802,
+     "end": 33.017
+    },
+    {
+     "w": "reach",
+     "start": 33.089,
+     "end": 33.232
+    },
+    {
+     "w": "the",
+     "start": 33.304,
+     "end": 33.376
+    },
+    {
+     "w": "bottom.",
+     "start": 33.448,
+     "end": 34.094
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 34.245,
+   "end": 37.932,
+   "text": "So the block hangs mid-cup, with room for water underneath.",
+   "words": [
+    {
+     "w": "So",
+     "start": 34.389,
+     "end": 34.532
+    },
+    {
+     "w": "the",
+     "start": 34.604,
+     "end": 34.676
+    },
+    {
+     "w": "block",
+     "start": 34.748,
+     "end": 35.035
+    },
+    {
+     "w": "hangs",
+     "start": 35.107,
+     "end": 35.394
+    },
+    {
+     "w": "mid-cup,",
+     "start": 35.537,
+     "end": 36.183
+    },
+    {
+     "w": "with",
+     "start": 36.47,
+     "end": 36.614
+    },
+    {
+     "w": "room",
+     "start": 36.686,
+     "end": 36.829
+    },
+    {
+     "w": "for",
+     "start": 36.901,
+     "end": 36.973
+    },
+    {
+     "w": "water",
+     "start": 37.045,
+     "end": 37.332
+    },
+    {
+     "w": "underneath.",
+     "start": 37.403,
+     "end": 38.193
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 38.246,
+   "end": 44.012,
+   "text": "Hit follow, 'cause next is Build one hundred... a tower going past one kilometer.",
+   "words": [
+    {
+     "w": "Hit",
+     "start": 38.312,
+     "end": 38.456
+    },
+    {
+     "w": "follow,",
+     "start": 38.599,
+     "end": 39.174
+    },
+    {
+     "w": "'cause",
+     "start": 39.317,
+     "end": 39.532
+    },
+    {
+     "w": "next",
+     "start": 39.604,
+     "end": 39.891
+    },
+    {
+     "w": "is",
+     "start": 39.963,
+     "end": 40.107
+    },
+    {
+     "w": "Build",
+     "start": 40.178,
+     "end": 40.394
+    },
+    {
+     "w": "one",
+     "start": 40.466,
+     "end": 40.609
+    },
+    {
+     "w": "hundred...",
+     "start": 40.681,
+     "end": 41.255
+    },
+    {
+     "w": "a",
+     "start": 41.399,
+     "end": 41.542
+    },
+    {
+     "w": "tower",
+     "start": 41.722,
+     "end": 41.901
+    },
+    {
+     "w": "going",
+     "start": 42.045,
+     "end": 42.188
+    },
+    {
+     "w": "past",
+     "start": 42.332,
+     "end": 42.475
+    },
+    {
+     "w": "one",
+     "start": 42.619,
+     "end": 42.762
+    },
+    {
+     "w": "kilometer.",
+     "start": 42.906,
+     "end": 43.552
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 44.326,
+   "end": 50.389,
+   "text": "The answer? Frying blasts the water out, leaving tiny holes... and hot water soaks right back in!",
+   "words": [
+    {
+     "w": "The",
+     "start": 44.47,
+     "end": 44.613
+    },
+    {
+     "w": "answer?",
+     "start": 44.685,
+     "end": 45.268
+    },
+    {
+     "w": "Frying",
+     "start": 45.519,
+     "end": 45.878
+    },
+    {
+     "w": "blasts",
+     "start": 46.022,
+     "end": 46.453
+    },
+    {
+     "w": "the",
+     "start": 46.488,
+     "end": 46.524
+    },
+    {
+     "w": "water",
+     "start": 46.596,
+     "end": 46.811
+    },
+    {
+     "w": "out,",
+     "start": 46.883,
+     "end": 47.099
+    },
+    {
+     "w": "leaving",
+     "start": 47.17,
+     "end": 47.457
+    },
+    {
+     "w": "tiny",
+     "start": 47.637,
+     "end": 47.816
+    },
+    {
+     "w": "holes...",
+     "start": 47.888,
+     "end": 48.51
+    },
+    {
+     "w": "and",
+     "start": 48.558,
+     "end": 48.606
+    },
+    {
+     "w": "hot",
+     "start": 48.678,
+     "end": 48.821
+    },
+    {
+     "w": "water",
+     "start": 48.893,
+     "end": 49.108
+    },
+    {
+     "w": "soaks",
+     "start": 49.18,
+     "end": 49.467
+    },
+    {
+     "w": "right",
+     "start": 49.539,
+     "end": 49.754
+    },
+    {
+     "w": "back",
+     "start": 49.862,
+     "end": 49.97
+    },
+    {
+     "w": "in!",
+     "start": 50.041,
+     "end": 50.544
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 50.703,
+   "end": 56.37,
+   "text": "Nineteen fifty-eight, one year in a shed, and a hundred twenty-four billion servings last year.",
+   "words": [
+    {
+     "w": "Nineteen",
+     "start": 50.847,
+     "end": 51.349
+    },
+    {
+     "w": "fifty-eight,",
+     "start": 51.445,
+     "end": 52.211
+    },
+    {
+     "w": "one",
+     "start": 52.283,
+     "end": 52.426
+    },
+    {
+     "w": "year",
+     "start": 52.498,
+     "end": 52.641
+    },
+    {
+     "w": "in",
+     "start": 52.677,
+     "end": 52.713
+    },
+    {
+     "w": "a",
+     "start": 52.785,
+     "end": 52.857
+    },
+    {
+     "w": "shed,",
+     "start": 53.0,
+     "end": 53.359
+    },
+    {
+     "w": "and",
+     "start": 53.431,
+     "end": 53.503
+    },
+    {
+     "w": "a",
+     "start": 53.575,
+     "end": 53.646
+    },
+    {
+     "w": "hundred",
+     "start": 53.718,
+     "end": 53.933
+    },
+    {
+     "w": "twenty-four",
+     "start": 54.077,
+     "end": 54.579
+    },
+    {
+     "w": "billion",
+     "start": 54.795,
+     "end": 55.154
+    },
+    {
+     "w": "servings",
+     "start": 55.225,
+     "end": 55.656
+    },
+    {
+     "w": "last",
+     "start": 55.8,
+     "end": 55.943
+    },
+    {
+     "w": "year.",
+     "start": 56.015,
+     "end": 56.517
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 56.684,
+   "end": 59.85,
+   "text": "And congrats, you just built instant noodles yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 56.807,
+     "end": 56.828
+    },
+    {
+     "w": "congrats,",
+     "start": 56.9,
+     "end": 57.761
+    },
+    {
+     "w": "you",
+     "start": 57.904,
+     "end": 58.048
+    },
+    {
+     "w": "just",
+     "start": 58.156,
+     "end": 58.263
+    },
+    {
+     "w": "built",
+     "start": 58.371,
+     "end": 58.479
+    },
+    {
+     "w": "instant",
+     "start": 58.55,
+     "end": 58.909
+    },
+    {
+     "w": "noodles",
+     "start": 58.945,
+     "end": 59.196
+    },
+    {
+     "w": "yourself.",
+     "start": 59.268,
+     "end": 60.058
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 60.164,
+   "end": 66.0,
+   "text": "The cup says wait three minutes. Nobody has ever waited three minutes.",
+   "words": [
+    {
+     "w": "The",
+     "start": 60.81,
+     "end": 60.882
+    },
+    {
+     "w": "cup",
+     "start": 60.954,
+     "end": 61.169
+    },
+    {
+     "w": "says",
+     "start": 61.241,
+     "end": 61.456
+    },
+    {
+     "w": "wait",
+     "start": 61.528,
+     "end": 61.744
+    },
+    {
+     "w": "three",
+     "start": 61.815,
+     "end": 62.031
+    },
+    {
+     "w": "minutes.",
+     "start": 62.102,
+     "end": 62.713
+    },
+    {
+     "w": "Nobody",
+     "start": 63.681,
+     "end": 64.04
+    },
+    {
+     "w": "has",
+     "start": 64.112,
+     "end": 64.399
+    },
+    {
+     "w": "ever",
+     "start": 64.471,
+     "end": 64.758
+    },
+    {
+     "w": "waited",
+     "start": 64.83,
+     "end": 65.189
+    },
+    {
+     "w": "three",
+     "start": 65.296,
+     "end": 65.404
+    },
+    {
+     "w": "minutes.",
+     "start": 65.476,
+     "end": 66.122
+    }
+   ]
+  }
+ ]
+}

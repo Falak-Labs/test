@@ -1,0 +1,234 @@
+{
+ "slug": "ep171-tuningfork",
+ "kit": "tuningfork",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A tuning fork is almost silent until its stem touches a table.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "It rings one steady note. So why is it shaped like a U?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Musicians need a note that never changes, and steel rings the same note every time.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But you must hold it, and a hand can stop a bar shaking.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a fork has two prongs that swing apart and together. Where they join, it hardly moves, so you can hold it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a struck bar also rings with higher notes, and they muddy the sound.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "In a fork, those higher notes fade much faster, leaving one pure note.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But in open air it is almost silent, because its prongs push the air in opposite ways and cancel out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So you press the stem on a table, and the big flat table pushes much more air.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a swamp cooler.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "It is a U because two prongs swinging in opposite ways leave a still spot to hold.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The first higher note is about six times higher, and it fades fast. The fork was invented in seventeen eleven.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a tuning fork yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A tuning fork cannot play a song. It only tells the truth about one note.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.03,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/210",
+   "mix_lines_off": [
+    "L10 2 diff  | Follow along, because next we're building a swamp cooler.",
+    "L11 1 diff  | It is a \"you\" because two prongs swinging in opposite ways leave a still spot to hold.",
+    "L12 2 diff  | The first higher note is about six times higher, and it fades fast. The fork was invented in 1711."
+   ],
+   "size_mb": 12.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "صوت الشوكة الرنانة ضعيف جدًا لحد ما تلمس طاولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "ترنّ نغمة وحدة ثابتة. طيب، ليش شكلها كذا؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الموسيقي يحتاج نغمة ما تتغيّر، والحديد يرنّ نفس النغمة كل مرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لازم تمسكه، واليد ممكن توقّف الاهتزاز.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فللشوكة ذراعين يتحركون عكس بعض. وعند القاعدة تقريبًا ما تتحرك، فتمسكها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس القضيب يرنّ بنغمات أعلى معها، وتخلّط الصوت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "وفي الشوكة تختفي النغمات العالية أسرع، وتبقى نغمة وحدة صافية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس في الهوا صوتها ضعيف، لأن الذراعين يدفعون الهوا عكس بعض، فتلغي الدفعات بعضها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فتحط ساقها على طاولة، والطاولة الكبيرة تدفع هوا أكثر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني المكيّف الصحراوي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "شكلها حرف يو، لأن الذراعين يتحركون عكس بعض ويتركون نقطة ثابتة تمسكها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أول نغمة أعلى أعلى بست مرات، وتختفي بسرعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت شوكة رنانة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الشوكة الرنانة ما تعزف أغنية، بس تقول لك الحقيقة عن نغمة وحدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.7,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.3,
+   "cover": true
+  }
+ }
+}

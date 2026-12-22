@@ -1,0 +1,233 @@
+{
+ "slug": "ep152-nightmirror",
+ "kit": "nightmirror",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A rear-view mirror makes a bright picture and a dim picture of the road.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But at night, headlights hurt your eyes. So what is the little tab for?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the glass is a thin wedge. Its front makes a weak picture, and its shiny back a strong one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the strong picture still hurts. How do you lose it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the tab tilts the mirror. The strong picture swings away from your eyes, and the dim one stays.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a dim mirror is no use by day. So why is it fine at night?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So you flip it back by day. At night the road is dark, so a dim copy still shows headlights.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But you must reach up and flip it. Can the mirror flip itself?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So in 1959 a carmaker used a magnet to flip it. Today, an electric current darkens the glass itself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building polarized sunglasses.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The tab tilts the mirror, so your eyes get the dim picture, not the bright one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The glass front reflects only about 4 percent of light. Flip-tab mirrors began in the 1930s.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a day-night mirror yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And the car behind always has the brightest lights.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.57,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/208",
+   "mix_lines_off": [
+    "L 9 2 diff  | So in 1959, a car maker used a magnet to flip it. Today, an electric current darkens the glass itself.",
+    "L12 1 diff  | The glass front reflects only about 4% of light. Flip tab mirrors began in the 1930s."
+   ],
+   "size_mb": 11.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "مراية السيارة الوسط تعرض الطريق بصورة قوية وصورة ضعيفة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس بالليل أنوار السيارات تتعب عينك. وش الزر الصغير تحت المراية؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالزجاج أرفع من جهة. وجهه يطلع صورة ضعيفة، وظهره اللامع صورة قوية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الصورة القوية لسا تتعب عينك. كيف تتخلص منها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالزر يميّل المراية، عشان تروح القوية بعيد وتبقى الضعيفة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الضعيفة ما تنفع بالنهار. فكيف تنفع بالليل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فبالنهار ترجعها. وبالليل الطريق مظلم، فالضعيفة تكفي تبين الأنوار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس لازم تمد يدك وتقلبها. هل تقلب المراية نفسها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "ففي ألف وتسعمية وتسعة وخمسين، شركة سيارات استخدمت مغناطيس يقلبها. واليوم تيار كهربا يغمّق الزجاج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني نظارة الشمس اللي تقطع لمعة الموية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الزر يميّل المراية، فتوصل عينك الضعيفة بدل القوية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "زجاج المراية الأمامي يعكس أربعة بالمية من الضوء. وزر القلب بدأ في الثلاثينات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مراية سيارة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والسيارة اللي وراك دايمًا أنوارها أقوى وحدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.87,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.1,
+   "cover": true
+  }
+ }
+}

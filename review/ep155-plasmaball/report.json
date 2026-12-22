@@ -1,0 +1,234 @@
+{
+ "slug": "ep155-plasmaball",
+ "kit": "plasmaball",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Touch a glass ball and threads of light run to your finger.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But why would light chase a finger? The ball cannot see you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So a metal tip in the middle sends thousands of volts into the gas, and the gas glows.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But one gas alone glows as a dull red blob. Where do the thin threads come from?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So makers mix gases. A little argon makes the threads. A tiny bit of xenon adds flowers at their tips.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But glass blocks electricity, so it should stay inside. What does your finger change?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So your hand is the easy way out. Your body is mostly salt water, so charge can flow through it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But the ball is also a tiny radio transmitter. It can disturb cordless phones, Wi-Fi and laptop touchpads.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So keep phones and laptops away from it, and they work fine.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a soap bubble.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The light chases your finger because your body gives the electricity an easier way out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The power swings back and forth about thirty-five thousand times every second.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a plasma ball yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And it is the only lamp that wants to hold your hand.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.17,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "7/203",
+   "mix_lines_off": [
+    "L 5 2 diff  | So, maker's mixed gases. A little argon makes the threads. A tiny bit of xenon adds flowers at their tips.",
+    "L 8 2 diff  | But the ball is also a tiny radio transmitter. It can disturb cordless phones, Wi-Fi, and laptop touch pads.",
+    "L12 3 diff  | The power swings back and forth about 35,000 times every second."
+   ],
+   "size_mb": 14.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "حط إصبعك على كرة زجاج وخيوط الضوء تركض له.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس ليش يلحق الضوء إصبعك؟ الكرة ما تشوفك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فأول شي، الضوء. طرف معدني بالنص يرسل آلاف الفولتات للغاز، والغاز ينوّر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس غاز واحد يعطي توهج أحمر باهت. من وين تجي الخيوط الرفيعة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيخلطون غازات. شوي أرغون يسوي الخيوط، وقليل من الزينون يسوي زهور في أطرافها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الزجاج عازل، والكهرباء المفروض تبقى جوا. وش يغيّر إصبعك؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فيدك هي الطريق الأسهل. جسمك أغلبه موية مالحة، عشان كذا الشحنة تمشي فيه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الكرة بعد جهاز بث راديو صغير. وتشوّش على الواي فاي واللابتوب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فبعّد جوالك ولابتوبك عنها، وتشتغل أجهزتك عادي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني فقاعة الصابون.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الضوء يلحق إصبعك لأن جسمك يعطي الكهرباء طريق أسهل تطلع منه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "والكهرباء جواها تروح وترجع حوالي خمسة وثلاثين ألف مرة بالثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كرة بلازما بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وهي اللمبة الوحيدة اللي تحب تسلّم عليك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.63,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.7,
+   "cover": true
+  }
+ }
+}

@@ -1,0 +1,10 @@
+# Yallah Say v2, lesson s001 (At the café, pa): the host's own lines.
+# SPEAKER | id | text to say      (Y the local host, E the English-speaking friend)
+Y | h1 | فهمت شو حكت؟ تلات عبارات… وبتطلب قهوتك بالإنجليزي!
+Y | p1 | ممكن قهوة، لو سمحت؟
+Y | p2 | مع حليب، بدون سكر.
+Y | mid | دير بالك! هاي الكلمة ما بتنقرا زي ما هي مكتوبة. هلأ بشرحلك!
+Y | p3 | الحساب، لو سمحت.
+Y | st | بدون سكر، لو سمحت.
+Y | q1 | كيف بتحكي: الحساب، لو سمحت؟
+Y | q2 | وكيف بتحكي: بدون سكر، لو سمحت؟

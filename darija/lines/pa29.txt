@@ -1,0 +1,13 @@
+# Yallah Say, episode 29 (pa): five phrases, quiz, hard word (Beautiful) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Beautiful فيها 3 حروف ورا بعض: E، A، U! كيف بنقراهم؟
+T | p01t | شو هاليوم الحلو!
+T | p02t | عجبتني بلوزتك.
+T | p03t | الأكل طيب.
+T | p04t | هالمحل كتير حلو.
+T | p05t | شكرا!
+T | tw | Beautiful.
+T | w6 | Good job! Beautiful!
+L | v1 | Palestine is a beautiful country!
+T | v2 | فلسطين بلد حلو!
+T | Tsl | Byoo... tih... full.

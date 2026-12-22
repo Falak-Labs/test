@@ -1,0 +1,820 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 52.326,
+ "words": 149,
+ "words_per_sec": 2.85,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.897,
+   "text": "No sight. No sound. No smell.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.231
+    },
+    {
+     "w": "sight.",
+     "start": 0.311,
+     "end": 0.971
+    },
+    {
+     "w": "No",
+     "start": 1.051,
+     "end": 1.211
+    },
+    {
+     "w": "sound.",
+     "start": 1.291,
+     "end": 2.061
+    },
+    {
+     "w": "No",
+     "start": 2.141,
+     "end": 2.221
+    },
+    {
+     "w": "smell.",
+     "start": 2.381,
+     "end": 3.101
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.248,
+   "end": 6.835,
+   "text": "Just you, and four things that hide from your senses.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.247,
+     "end": 3.541
+    },
+    {
+     "w": "you,",
+     "start": 3.621,
+     "end": 4.121
+    },
+    {
+     "w": "and",
+     "start": 4.201,
+     "end": 4.361
+    },
+    {
+     "w": "four",
+     "start": 4.521,
+     "end": 4.681
+    },
+    {
+     "w": "things",
+     "start": 4.841,
+     "end": 5.161
+    },
+    {
+     "w": "that",
+     "start": 5.241,
+     "end": 5.401
+    },
+    {
+     "w": "hide",
+     "start": 5.481,
+     "end": 5.721
+    },
+    {
+     "w": "from",
+     "start": 5.801,
+     "end": 5.961
+    },
+    {
+     "w": "your",
+     "start": 6.001,
+     "end": 6.041
+    },
+    {
+     "w": "senses.",
+     "start": 6.121,
+     "end": 7.001
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.185,
+   "end": 10.934,
+   "text": "Beat all four, and congrats, you just saw the invisible.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 7.185,
+     "end": 7.425
+    },
+    {
+     "w": "all",
+     "start": 7.505,
+     "end": 7.665
+    },
+    {
+     "w": "four,",
+     "start": 7.745,
+     "end": 8.145
+    },
+    {
+     "w": "and",
+     "start": 8.225,
+     "end": 8.385
+    },
+    {
+     "w": "congrats,",
+     "start": 8.545,
+     "end": 9.425
+    },
+    {
+     "w": "you",
+     "start": 9.505,
+     "end": 9.585
+    },
+    {
+     "w": "just",
+     "start": 9.665,
+     "end": 9.825
+    },
+    {
+     "w": "saw",
+     "start": 9.905,
+     "end": 10.065
+    },
+    {
+     "w": "the",
+     "start": 10.145,
+     "end": 10.185
+    },
+    {
+     "w": "invisible.",
+     "start": 10.225,
+     "end": 11.105
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.284,
+   "end": 19.004,
+   "text": "Level one. The scan room. A scan sends sound into your body, but a thin layer of air bounces almost all of it back.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.284,
+     "end": 11.557
+    },
+    {
+     "w": "one.",
+     "start": 11.637,
+     "end": 12.084
+    },
+    {
+     "w": "The",
+     "start": 12.207,
+     "end": 12.287
+    },
+    {
+     "w": "scan",
+     "start": 12.367,
+     "end": 12.687
+    },
+    {
+     "w": "room.",
+     "start": 12.767,
+     "end": 13.154
+    },
+    {
+     "w": "A",
+     "start": 13.307,
+     "end": 13.347
+    },
+    {
+     "w": "scan",
+     "start": 13.387,
+     "end": 13.787
+    },
+    {
+     "w": "sends",
+     "start": 13.867,
+     "end": 14.107
+    },
+    {
+     "w": "sound",
+     "start": 14.187,
+     "end": 14.587
+    },
+    {
+     "w": "into",
+     "start": 14.707,
+     "end": 14.827
+    },
+    {
+     "w": "your",
+     "start": 14.907,
+     "end": 14.987
+    },
+    {
+     "w": "body,",
+     "start": 15.067,
+     "end": 15.627
+    },
+    {
+     "w": "but",
+     "start": 15.747,
+     "end": 15.867
+    },
+    {
+     "w": "a",
+     "start": 15.947,
+     "end": 16.027
+    },
+    {
+     "w": "thin",
+     "start": 16.107,
+     "end": 16.267
+    },
+    {
+     "w": "layer",
+     "start": 16.347,
+     "end": 16.507
+    },
+    {
+     "w": "of",
+     "start": 16.587,
+     "end": 16.747
+    },
+    {
+     "w": "air",
+     "start": 16.827,
+     "end": 17.067
+    },
+    {
+     "w": "bounces",
+     "start": 17.147,
+     "end": 17.627
+    },
+    {
+     "w": "almost",
+     "start": 17.827,
+     "end": 18.027
+    },
+    {
+     "w": "all",
+     "start": 18.107,
+     "end": 18.267
+    },
+    {
+     "w": "of",
+     "start": 18.307,
+     "end": 18.347
+    },
+    {
+     "w": "it",
+     "start": 18.427,
+     "end": 18.507
+    },
+    {
+     "w": "back.",
+     "start": 18.587,
+     "end": 19.147
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.354,
+   "end": 26.127,
+   "text": "Level two. The clinic. A doctor cannot put his ear on a patient's chest, so how can he hear the heart?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 19.354,
+     "end": 19.625
+    },
+    {
+     "w": "two.",
+     "start": 19.705,
+     "end": 20.105
+    },
+    {
+     "w": "The",
+     "start": 20.325,
+     "end": 20.405
+    },
+    {
+     "w": "clinic.",
+     "start": 20.485,
+     "end": 21.024
+    },
+    {
+     "w": "A",
+     "start": 21.175,
+     "end": 21.215
+    },
+    {
+     "w": "doctor",
+     "start": 21.255,
+     "end": 21.575
+    },
+    {
+     "w": "cannot",
+     "start": 21.655,
+     "end": 21.975
+    },
+    {
+     "w": "put",
+     "start": 22.055,
+     "end": 22.135
+    },
+    {
+     "w": "his",
+     "start": 22.255,
+     "end": 22.375
+    },
+    {
+     "w": "ear",
+     "start": 22.455,
+     "end": 22.695
+    },
+    {
+     "w": "on",
+     "start": 22.735,
+     "end": 22.775
+    },
+    {
+     "w": "a",
+     "start": 22.855,
+     "end": 22.935
+    },
+    {
+     "w": "patient's",
+     "start": 23.095,
+     "end": 23.495
+    },
+    {
+     "w": "chest,",
+     "start": 23.735,
+     "end": 24.275
+    },
+    {
+     "w": "so",
+     "start": 24.355,
+     "end": 24.595
+    },
+    {
+     "w": "how",
+     "start": 24.835,
+     "end": 24.995
+    },
+    {
+     "w": "can",
+     "start": 25.075,
+     "end": 25.155
+    },
+    {
+     "w": "he",
+     "start": 25.235,
+     "end": 25.315
+    },
+    {
+     "w": "hear",
+     "start": 25.395,
+     "end": 25.475
+    },
+    {
+     "w": "the",
+     "start": 25.555,
+     "end": 25.635
+    },
+    {
+     "w": "heart?",
+     "start": 25.795,
+     "end": 26.275
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.477,
+   "end": 33.113,
+   "text": "Level three. The home. A heater with too little air makes a gas you cannot see, smell or taste.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 26.477,
+     "end": 26.761
+    },
+    {
+     "w": "three.",
+     "start": 26.841,
+     "end": 27.357
+    },
+    {
+     "w": "The",
+     "start": 27.501,
+     "end": 27.581
+    },
+    {
+     "w": "home.",
+     "start": 27.661,
+     "end": 28.061
+    },
+    {
+     "w": "A",
+     "start": 28.291,
+     "end": 28.371
+    },
+    {
+     "w": "heater",
+     "start": 28.451,
+     "end": 28.691
+    },
+    {
+     "w": "with",
+     "start": 28.771,
+     "end": 28.931
+    },
+    {
+     "w": "too",
+     "start": 29.011,
+     "end": 29.171
+    },
+    {
+     "w": "little",
+     "start": 29.251,
+     "end": 29.411
+    },
+    {
+     "w": "air",
+     "start": 29.571,
+     "end": 29.891
+    },
+    {
+     "w": "makes",
+     "start": 29.971,
+     "end": 30.131
+    },
+    {
+     "w": "a",
+     "start": 30.211,
+     "end": 30.251
+    },
+    {
+     "w": "gas",
+     "start": 30.291,
+     "end": 30.611
+    },
+    {
+     "w": "you",
+     "start": 30.691,
+     "end": 30.771
+    },
+    {
+     "w": "cannot",
+     "start": 30.931,
+     "end": 31.091
+    },
+    {
+     "w": "see,",
+     "start": 31.251,
+     "end": 31.811
+    },
+    {
+     "w": "smell",
+     "start": 31.891,
+     "end": 32.211
+    },
+    {
+     "w": "or",
+     "start": 32.371,
+     "end": 32.451
+    },
+    {
+     "w": "taste.",
+     "start": 32.531,
+     "end": 33.251
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 33.463,
+   "end": 39.584,
+   "text": "Final level. The sky. A plane's hot vapor is invisible, but it leaves a white line behind.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 33.463,
+     "end": 33.819
+    },
+    {
+     "w": "level.",
+     "start": 33.899,
+     "end": 34.373
+    },
+    {
+     "w": "The",
+     "start": 34.539,
+     "end": 34.619
+    },
+    {
+     "w": "sky.",
+     "start": 34.699,
+     "end": 35.283
+    },
+    {
+     "w": "A",
+     "start": 35.429,
+     "end": 35.509
+    },
+    {
+     "w": "plane's",
+     "start": 35.669,
+     "end": 35.909
+    },
+    {
+     "w": "hot",
+     "start": 35.989,
+     "end": 36.229
+    },
+    {
+     "w": "vapor",
+     "start": 36.309,
+     "end": 36.629
+    },
+    {
+     "w": "is",
+     "start": 36.709,
+     "end": 36.869
+    },
+    {
+     "w": "invisible,",
+     "start": 37.149,
+     "end": 37.699
+    },
+    {
+     "w": "but",
+     "start": 37.779,
+     "end": 37.859
+    },
+    {
+     "w": "it",
+     "start": 37.939,
+     "end": 38.019
+    },
+    {
+     "w": "leaves",
+     "start": 38.059,
+     "end": 38.259
+    },
+    {
+     "w": "a",
+     "start": 38.339,
+     "end": 38.419
+    },
+    {
+     "w": "white",
+     "start": 38.539,
+     "end": 38.659
+    },
+    {
+     "w": "line",
+     "start": 38.739,
+     "end": 38.979
+    },
+    {
+     "w": "behind.",
+     "start": 39.059,
+     "end": 39.699
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 39.934,
+   "end": 52.326,
+   "text": "Four levels, and you missed nothing. Not even a gas with no smell. You just beat the air, the noise, the gas and the vapor. All it took was a cold gel, a paper tube, a sensor and a change of height.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 39.934,
+     "end": 40.171
+    },
+    {
+     "w": "levels,",
+     "start": 40.251,
+     "end": 40.891
+    },
+    {
+     "w": "and",
+     "start": 40.971,
+     "end": 41.051
+    },
+    {
+     "w": "you",
+     "start": 41.091,
+     "end": 41.131
+    },
+    {
+     "w": "missed",
+     "start": 41.211,
+     "end": 41.531
+    },
+    {
+     "w": "nothing.",
+     "start": 41.691,
+     "end": 42.214
+    },
+    {
+     "w": "Not",
+     "start": 42.371,
+     "end": 42.451
+    },
+    {
+     "w": "even",
+     "start": 42.531,
+     "end": 42.611
+    },
+    {
+     "w": "a",
+     "start": 42.691,
+     "end": 42.771
+    },
+    {
+     "w": "gas",
+     "start": 42.851,
+     "end": 43.171
+    },
+    {
+     "w": "with",
+     "start": 43.251,
+     "end": 43.331
+    },
+    {
+     "w": "no",
+     "start": 43.411,
+     "end": 43.491
+    },
+    {
+     "w": "smell.",
+     "start": 43.571,
+     "end": 44.104
+    },
+    {
+     "w": "You",
+     "start": 44.261,
+     "end": 44.341
+    },
+    {
+     "w": "just",
+     "start": 44.421,
+     "end": 44.501
+    },
+    {
+     "w": "beat",
+     "start": 44.581,
+     "end": 44.741
+    },
+    {
+     "w": "the",
+     "start": 44.781,
+     "end": 44.821
+    },
+    {
+     "w": "air,",
+     "start": 44.981,
+     "end": 45.461
+    },
+    {
+     "w": "the",
+     "start": 45.501,
+     "end": 45.541
+    },
+    {
+     "w": "noise,",
+     "start": 45.701,
+     "end": 46.261
+    },
+    {
+     "w": "the",
+     "start": 46.301,
+     "end": 46.341
+    },
+    {
+     "w": "gas",
+     "start": 46.421,
+     "end": 46.821
+    },
+    {
+     "w": "and",
+     "start": 46.981,
+     "end": 47.141
+    },
+    {
+     "w": "the",
+     "start": 47.221,
+     "end": 47.261
+    },
+    {
+     "w": "vapor.",
+     "start": 47.301,
+     "end": 47.844
+    },
+    {
+     "w": "All",
+     "start": 47.991,
+     "end": 48.071
+    },
+    {
+     "w": "it",
+     "start": 48.151,
+     "end": 48.231
+    },
+    {
+     "w": "took",
+     "start": 48.311,
+     "end": 48.471
+    },
+    {
+     "w": "was",
+     "start": 48.551,
+     "end": 48.631
+    },
+    {
+     "w": "a",
+     "start": 48.671,
+     "end": 48.711
+    },
+    {
+     "w": "cold",
+     "start": 48.791,
+     "end": 49.031
+    },
+    {
+     "w": "gel,",
+     "start": 49.111,
+     "end": 49.591
+    },
+    {
+     "w": "a",
+     "start": 49.644,
+     "end": 49.698
+    },
+    {
+     "w": "paper",
+     "start": 49.751,
+     "end": 49.991
+    },
+    {
+     "w": "tube,",
+     "start": 50.071,
+     "end": 50.551
+    },
+    {
+     "w": "a",
+     "start": 50.591,
+     "end": 50.631
+    },
+    {
+     "w": "sensor",
+     "start": 50.711,
+     "end": 51.111
+    },
+    {
+     "w": "and",
+     "start": 51.351,
+     "end": 51.431
+    },
+    {
+     "w": "a",
+     "start": 51.471,
+     "end": 51.511
+    },
+    {
+     "w": "change",
+     "start": 51.591,
+     "end": 51.751
+    },
+    {
+     "w": "of",
+     "start": 51.831,
+     "end": 51.911
+    },
+    {
+     "w": "height.",
+     "start": 52.071,
+     "end": 52.391
+    }
+   ]
+  }
+ ]
+}

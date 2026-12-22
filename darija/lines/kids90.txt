@@ -1,0 +1,11 @@
+# Yallah Say, episode 90: the pupils' English lines that both dialects share (hard word: Visit).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Come visit us!
+L | p02k | Let's visit Grandma!
+A | p03k | I love to visit!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Visit!
+L | Lw | Visit!
+A | Asl | Viz... it.
+L | Lsl | Viz... it.

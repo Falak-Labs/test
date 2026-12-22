@@ -1,0 +1,238 @@
+{
+ "slug": "ep117-floatglass",
+ "kit": "floatglass",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] Y'all, almost every window you look through... was floated on melted metal.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] Old glass came out wavy! So why doesn't hot glass just sink?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] So they ground it flat and polished it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] But grinding threw away a fifth of the glass... as sand!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] So Alastair Pilkington poured hot glass onto melted tin... and it spread flat by itself!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] But hot metal goes crusty in air... and sticks to the glass!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] So the tin hides under a blanket of gas. No air allowed!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] But cool that glass too fast... and it cracks!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] So it cools slowly, through a long, warm tunnel.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] Hit follow, 'cause next we're building a road across the sea to Bahrain.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] The answer? That metal is almost three times heavier than glass... [chuckles] so the glass just floats!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] Eleven hundred degrees, seven years of trying, and lines that run over ten years nonstop!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[proudly] And congrats, you just built a float glass window yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] Glass so clear it's invisible... [laughs harder] ask anyone who's walked into a glass door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.1,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "14/167",
+   "mix_lines_off": [
+    "L 1 2 diff  | Yo, almost every window you looked through was floated on melted metal.",
+    "L 2 1 diff  | whole glass came out wavy so why doesn't hot glass just sink",
+    "L 4 2 diff  | But grinding through away a fifth of the glass, as saying",
+    "L 5 1 diff  | So, Alistair Pilkington poured hot glass onto melted tin and it spread flat by itself.",
+    "L10 1 diff  | Hit follow, cause next we're building a road across the sea to Bahrain.",
+    "L12 5 diff  | 1100 degrees, 7 years of trying, and lines that run over 10 years non-stop.",
+    "L13 2 diff  | And congr! You just built a float blast window yourself."
+   ],
+   "size_mb": 12.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] يا جماعة، تقريبا كل شباك تشوف منه... انصنع طافي على معدن ذايب!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] زمان كان الزجاج يطلع متموّج! وليش ما يغرق في المعدن؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] فكانوا يحكّونه ويلمّعونه لين يصير مستوي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] بس الحكّ يضيّع عشرين بالمية من الزجاج... رمل!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] فمهندس اسمه ألستير بيلكنغتون صبّ الزجاج الحار على قصدير ذايب... وانفرد مستوي لحاله!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] بس القصدير الحار يصدّي من الهوا... والصدا يلصق في الزجاج!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] فيغطّون القصدير ببطانية غاز، ولا ذرة هوا!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] بس إذا برد الزجاج بسرعة... ينكسر تحت القطّاعة!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] فيبرد شوي شوي في نفق طويل ودافي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] اضغط متابعة، لأن الجاي بنبني طريق فوق البحر من السعودية للبحرين!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] الجواب؟ القصدير الذايب أثقل من الزجاج بثلاث مرات تقريبا... [chuckles] فالزجاج يطفو!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] ألف ومية درجة، سبع سنين محاولات، ومصانع تشتغل بدون وقفة أكثر من عشر سنين!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] ومبروك، كذا سويت لك زجاج الشبابيك بيدك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] زجاج صافي لدرجة ما تشوفه... [laughs harder] اسأل خالك اللي دخل في باب المول!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.53,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.2,
+   "cover": true
+  }
+ }
+}

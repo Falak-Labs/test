@@ -1,0 +1,12 @@
+# Yallah Say, episode 66 (ma): five phrases, quiz, hard word (Bread) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Bread: EA كتقولها E! كيفاش؟ بقا حتى للآخر!
+T | p01t | هو سخون.
+T | p02t | أنا جيعان.
+T | p03t | عطيني شوية.
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Bread.
+T | w6 | Good job! Bread!
+T | v2 | مي كتصاوب الخبز كل نهار.
+T | Tsl | Bre... d.

@@ -1,0 +1,7 @@
+spacesignal_ar_sa: 74.39s, 2232 frames
+cover out/spacesignal_ar_sa/cover.png: ['برج جوال', 'في الفضاء'] (frame 0 of the video)
+video done in 322s
+audio done
+final out/spacesignal_ar_sa/spacesignal_ar_sa_final.mp4
+QA  duration 74.40s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2232
+QA sheet out/spacesignal_ar_sa/qa_sheet.png

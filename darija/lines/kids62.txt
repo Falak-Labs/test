@@ -1,0 +1,12 @@
+# Yallah Say, episode 62: the pupils' English lines that both dialects share (hard word: Whistle).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I like music.
+L | p02k | Can you sing?
+A | p03k | Try it.
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Whistle!
+L | v1 | The teacher has a whistle.
+L | Lw | Whistle!
+A | Asl | Wis... ul.
+L | Lsl | Wis... ul.

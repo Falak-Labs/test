@@ -1,0 +1,230 @@
+{
+ "slug": "ep139-fanswitch",
+ "kit": "fanswitch",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A ceiling fan does not make a room any cooler.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "It only moves air. So why does its motor have a little switch?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "The tilted blades push a breeze onto you. Moving air takes heat off your skin, so you feel cooler.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But warm air floats. In winter it sits up by the ceiling.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "A breeze from above feels like a draft. So the blades turn the other way, slowly, and the warm air comes back down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a fan in an empty room cools nobody. So how does it save power?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "With a fan on, you can raise the thermostat and feel the same. So the air conditioner works less.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a fan cools you, not the air. When you walk out, it spins for nobody.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So turn it off when you leave.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the dimmed lights of an airplane cabin.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The switch turns the motor the other way. Counterclockwise blows air down in summer. Clockwise, on low, lifts it in winter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Four degrees Fahrenheit: how much higher the thermostat can go.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a ceiling fan yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "The switch is on the motor, so most of us climbed a chair for it once.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.07,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "0/204",
+   "mix_lines_off": [],
+   "size_mb": 12.5,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "مروحة السقف ما تبرّد الغرفة أبد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "هي بس تحرك الهوا. طيب، ليش على موتورها مفتاح صغير؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "الريش مايلة وتدفع نسيم عليك. والهوا المتحرك ياخذ حرارة جلدك، فتحس بالبرد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الهوا الدافي يطلع لفوق. في الشتاء يتجمع عند السقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "النسيم من فوق مثل تيار بارد. عشان كذا تلف الريش بالعكس ببطء، وينزل الدفا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس المروحة في غرفة فاضية ما تبرّد أحد. كيف توفر كهرباء؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "مع المروحة تقدر ترفع حرارة المكيف وتبقى مرتاح. فالمكيف يشتغل أقل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس المروحة تبردك انت، مو الهوا. لو طلعت، تظل تدور بدون أحد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "عشان كذا طفها لما تطلع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كابينة طيارة بإضاءة خافتة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "المفتاح يلف الموتور بالعكس. عكس عقارب الساعة يدفع الهوا لتحت في الصيف، ومعها يرفعه في الشتاء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "درجتين تقريبا: كم ترفع حرارة المكيف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مروحة سقف بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "المفتاح على الموتور، فأغلبنا طلع له الكرسي مرة بس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.17,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.4,
+   "cover": true
+  }
+ }
+}

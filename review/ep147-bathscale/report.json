@@ -1,0 +1,232 @@
+{
+ "slug": "ep147-bathscale",
+ "kit": "bathscale",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Four small metal bars bend every time you step on a bathroom scale.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But bending is not a number. How does a scale turn it into one?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So each bar wears a thin metal strip. When it stretches, electricity flows through it differently.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But that change is tiny. How can a chip read it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So four strips form a diamond called a bridge. Your weight throws it off balance and makes a small voltage.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a voltage is not your weight. What turns it into a number?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a chip reads the voltage, and shows it as a number on the screen.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But old scales had no chip and no power. How did they work?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Four levers cut your weight to a twelfth, so a small spring could carry it. The spring turned a dial.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building sticky tape.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A scale turns a bend into a number, because strips change how electricity flows, and a chip reads it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Four bars, four strips, one chip. In old scales, only a twelfth of your weight reached the spring.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a bathroom scale yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And no, holding your breath does not make the number smaller.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.93,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "2/201",
+   "mix_lines_off": [
+    "L10 2 diff  | Follow along, because next we're building sticky tape."
+   ],
+   "size_mb": 11.6,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "أربع قطع معدن صغيرة تنحني كل ما تقف على ميزان الوزن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الانحناء مو رقم. كيف يحوله الميزان لرقم؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فكل قطعة عليها شريط معدن رفيع. لما يتمدد، تتغير طريقة مرور الكهرباء فيه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس التغيير صغير جدًا. كيف تقرأه الشريحة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فأربع شرايط توصل مع بعض في دائرة اسمها الجسر. وزنك يخلّ توازنها، فتطلع إشارة كهرباء صغيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الإشارة مو وزنك. مين يحوّلها لرقم؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالشريحة تقرأ الإشارة وتعرضها رقم على الشاشة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الموازين القديمة ما فيها شريحة ولا كهرباء. كيف تشتغل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فيها أربع روافع وزنبرك. الروافع تقلل وزنك لواحد من اثني عشر، فيكفي زنبرك صغير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني شريط لاصق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الميزان يحوّل الانحناء لرقم، لأن شرايطه تغيّر مرور الكهرباء والشريحة تقرأها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أربع قطع، أربع شرايط، شريحة وحدة. وفي القديم، يوصل للزنبرك جزء من اثني عشر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت ميزان وزن بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ولا، حبس نفسك ما يصغّر الرقم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.63,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.6,
+   "cover": true
+  }
+ }
+}

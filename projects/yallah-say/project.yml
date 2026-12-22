@@ -1,0 +1,32 @@
+name: yallah-say
+title: Yallah Say
+series: English lessons for Arabic speakers, in Moroccan Darija (ma) and Palestinian Arabic (pa)
+langs:
+  ma: {label: Darija (Morocco), zone: Africa/Casablanca}
+  pa: {label: Palestinian, zone: Asia/Hebron}
+accounts:
+  - {lang: ma, platform: youtube,   handle: YallahSayMa,  id: UC_c7QhlukkSAR-qHKeSvkPA}
+  - {lang: pa, platform: youtube,   handle: YallahSay-Pa, id: UCXJLd8EVa_XOLnQwnfxtoxw}
+  - {lang: ma, platform: instagram, handle: yallahsayma,  ig_user_id: "17841429946052297"}
+  - {lang: pa, platform: instagram, handle: yallahsaypa,  ig_user_id: "17841468522473274"}
+  - {lang: ma, platform: tiktok,    handle: yallah.say}
+  - {lang: pa, platform: tiktok,    handle: yallahsaypa}
+sources:
+  queue:   {format: json-queue,   glob: "yallah/queue/*.json"}
+  # Every state file of the folder: a post's state has the name of its queue file (yallah/post_due.py), and that is
+  # not always epNN. With "ep*.json" the hub did not see the pilots of Dec 15 and 16 (pilot1, pilot1b): a refusal was
+  # not counted and a post handed to Buffer showed as not handed over. A file without "targets" (longs.json) holds
+  # no post and is skipped.
+  state:   [{format: targets-json, glob: "yallah/state/*.json"}]
+workflows: [yallah-post.yml, yallah-produce.yml, yallah-v2.yml, yallah-art.yml]
+routines:
+  - {name: Daily run (needs alex-EVO-X3), kind: reminder, match: "^Yallah Say Day", at: "19:20"}
+daily_output: 3 lessons x 2 dialects = 6 Shorts + 2 long videos
+youtube_slot: "19:30-20:30 PT (Ma, then Pa)"
+# The first whole day (hub time zone) on which these accounts are on the hub's pace (projects.yml, hub: pace), as
+# planned on Dec 15 2026. The dashboard shows each account's count from now on and judges it from two days after its
+# day. Move a day here if the plan moves; take a platform out and its accounts are not judged.
+pace_from: 2026-12-17
+budget:
+  elevenlabs_per_day: 6000
+playbook: projects/yallah-say/PLAYBOOK.md

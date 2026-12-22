@@ -1,0 +1,12 @@
+# Yallah Say, episode 52: the pupils' English lines that both dialects share (hard word: Library).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Where is the library?
+L | p02k | I need a book.
+A | p03k | Is it open?
+L | p04k | Be quiet, please.
+A | p05k | I love reading!
+A | w5 | Library!
+L | v1 | I go to the library on Friday.
+L | Lw | Library!
+A | Asl | Li... brary.
+L | Lsl | Li... brary.

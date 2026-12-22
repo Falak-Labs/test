@@ -1,0 +1,230 @@
+{
+ "slug": "ep129-tappay",
+ "kit": "tappay",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your bank card has no battery but still runs a tiny computer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "There is no plug either. So where does the power come from?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "The reader makes an invisible magnetic field. A wire loop in your card turns it into electricity.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But what if someone tries to read your card across the room?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "They can't, because the field only reaches a few centimeters, about two thumbs wide.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "And what if a thief records the signal when you tap?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "The chip makes a new secret code for every purchase, so a copy is useless.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "Phones do it too, but a phone has no card inside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So it keeps a stand-in number, and the shop never sees your real one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the halo that protects a Formula 1 driver.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The reader lends the card power for a moment, and the chip answers with its code.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "A tap should take under half a second. Hong Kong's trains took tap cards in 1997.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a tap-to-pay card yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Paying takes half a second. Finding the card in your bag takes much longer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 66.1,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "0/191",
+   "mix_lines_off": [],
+   "size_mb": 12.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "بطاقتك البنكية ما فيها بطارية ومع كذا تشغّل كمبيوتر صغير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "وما فيها سلك. من وين تجيها الطاقة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "جهاز الدفع يسوي مجال مغناطيسي ما ينشاف، ولفة سلك داخل البطاقة تحوّله لكهربا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "طيب، لو أحد حاول يقرأ بطاقتك من بعيد؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "ما يقدر، لأن المجال ضعيف ويوصل كم سنتيمتر بس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "طيب، ولو سارق سجّل الإشارة وقت ما تقرّب؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "الشريحة تسوي رمز سري جديد لكل عملية، عشان كذا النسخة ما تنفع مرة ثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "والجوال يدفع كذا كمان، بس ما فيه بطاقة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فيحط رقم بديل، لأن المحل ما لازم يشوف رقمك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني حلقة الحماية فوق راس سائق الفورمولا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "جهاز الدفع يعطي البطاقة طاقة لحظة التقريب، وتردّ الشريحة برمزها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "التقريب ياخذ أقل من نص ثانية. وقطارات هونغ كونغ قبلته قبل ثلاثين سنة تقريباً.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت بطاقة الدفع بالتقريب بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الدفع ياخذ نص ثانية، بس تدوير البطاقة في الشنطة ياخذ دقيقة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.7,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.7,
+   "cover": true
+  }
+ }
+}

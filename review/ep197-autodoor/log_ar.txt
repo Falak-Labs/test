@@ -1,0 +1,7 @@
+autodoor_ar_sa: 75.61s, 2268 frames
+cover out/autodoor_ar_sa/cover.png: ['باب', 'أوتوماتيك'] (frame 0 of the video)
+video done in 350s
+audio done
+final out/autodoor_ar_sa/autodoor_ar_sa_final.mp4
+QA  duration 75.60s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2268
+QA sheet out/autodoor_ar_sa/qa_sheet.png

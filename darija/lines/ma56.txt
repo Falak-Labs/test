@@ -1,0 +1,12 @@
+# Yallah Say, episode 56 (ma): five phrases, quiz, hard word (Giraffe) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | أي حيوان طويل بزاف؟ Giraffe! كيفاش كنقولوها؟ بقا حتى للآخر!
+T | p01t | شوف هاد الحيوان!
+T | p02t | طويل بزاف.
+T | p03t | اش كياكل؟
+T | p04t | الورق.
+T | p05t | كيعجبني!
+T | tw | Giraffe.
+T | w6 | Good job! Giraffe!
+T | v2 | الزرافة طويلة بزاف.
+T | Tsl | Ji... raf.

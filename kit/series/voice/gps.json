@@ -1,0 +1,1093 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.58,
+ "words": 194,
+ "words_per_sec": 2.75,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.429,
+   "text": "Your phone finds you by listening to clocks in space.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.229
+    },
+    {
+     "w": "phone",
+     "start": 0.389,
+     "end": 0.549
+    },
+    {
+     "w": "finds",
+     "start": 0.629,
+     "end": 0.949
+    },
+    {
+     "w": "you",
+     "start": 1.069,
+     "end": 1.189
+    },
+    {
+     "w": "by",
+     "start": 1.269,
+     "end": 1.349
+    },
+    {
+     "w": "listening",
+     "start": 1.429,
+     "end": 1.829
+    },
+    {
+     "w": "to",
+     "start": 1.909,
+     "end": 1.989
+    },
+    {
+     "w": "clocks",
+     "start": 2.189,
+     "end": 2.469
+    },
+    {
+     "w": "in",
+     "start": 2.549,
+     "end": 2.709
+    },
+    {
+     "w": "space.",
+     "start": 2.989,
+     "end": 3.509
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.779,
+   "end": 7.376,
+   "text": "It never sends them a thing. So how does it know where you are?",
+   "words": [
+    {
+     "w": "It",
+     "start": 3.779,
+     "end": 3.933
+    },
+    {
+     "w": "never",
+     "start": 4.013,
+     "end": 4.253
+    },
+    {
+     "w": "sends",
+     "start": 4.333,
+     "end": 4.573
+    },
+    {
+     "w": "them",
+     "start": 4.653,
+     "end": 4.733
+    },
+    {
+     "w": "a",
+     "start": 4.786,
+     "end": 4.84
+    },
+    {
+     "w": "thing.",
+     "start": 4.893,
+     "end": 5.419
+    },
+    {
+     "w": "So",
+     "start": 5.603,
+     "end": 5.843
+    },
+    {
+     "w": "how",
+     "start": 6.083,
+     "end": 6.163
+    },
+    {
+     "w": "does",
+     "start": 6.243,
+     "end": 6.323
+    },
+    {
+     "w": "it",
+     "start": 6.403,
+     "end": 6.483
+    },
+    {
+     "w": "know",
+     "start": 6.563,
+     "end": 6.643
+    },
+    {
+     "w": "where",
+     "start": 6.723,
+     "end": 6.803
+    },
+    {
+     "w": "you",
+     "start": 6.883,
+     "end": 6.963
+    },
+    {
+     "w": "are?",
+     "start": 7.043,
+     "end": 7.603
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.726,
+   "end": 12.648,
+   "text": "About thirty satellites circle Earth, each sending the exact time from its atomic clock.",
+   "words": [
+    {
+     "w": "About",
+     "start": 7.726,
+     "end": 8.03
+    },
+    {
+     "w": "thirty",
+     "start": 8.11,
+     "end": 8.35
+    },
+    {
+     "w": "satellites",
+     "start": 8.43,
+     "end": 8.91
+    },
+    {
+     "w": "circle",
+     "start": 8.99,
+     "end": 9.31
+    },
+    {
+     "w": "Earth,",
+     "start": 9.39,
+     "end": 9.82
+    },
+    {
+     "w": "each",
+     "start": 9.94,
+     "end": 10.06
+    },
+    {
+     "w": "sending",
+     "start": 10.14,
+     "end": 10.46
+    },
+    {
+     "w": "the",
+     "start": 10.5,
+     "end": 10.54
+    },
+    {
+     "w": "exact",
+     "start": 10.62,
+     "end": 11.02
+    },
+    {
+     "w": "time",
+     "start": 11.1,
+     "end": 11.42
+    },
+    {
+     "w": "from",
+     "start": 11.5,
+     "end": 11.58
+    },
+    {
+     "w": "its",
+     "start": 11.66,
+     "end": 11.74
+    },
+    {
+     "w": "atomic",
+     "start": 11.94,
+     "end": 12.14
+    },
+    {
+     "w": "clock.",
+     "start": 12.22,
+     "end": 12.78
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.998,
+   "end": 17.078,
+   "text": "But the phone needs distances, and there's no tape measure to space.",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.998,
+     "end": 13.158
+    },
+    {
+     "w": "the",
+     "start": 13.198,
+     "end": 13.238
+    },
+    {
+     "w": "phone",
+     "start": 13.398,
+     "end": 13.638
+    },
+    {
+     "w": "needs",
+     "start": 13.718,
+     "end": 13.958
+    },
+    {
+     "w": "distances,",
+     "start": 14.038,
+     "end": 14.998
+    },
+    {
+     "w": "and",
+     "start": 15.118,
+     "end": 15.238
+    },
+    {
+     "w": "there's",
+     "start": 15.318,
+     "end": 15.478
+    },
+    {
+     "w": "no",
+     "start": 15.558,
+     "end": 15.638
+    },
+    {
+     "w": "tape",
+     "start": 15.718,
+     "end": 15.958
+    },
+    {
+     "w": "measure",
+     "start": 16.038,
+     "end": 16.278
+    },
+    {
+     "w": "to",
+     "start": 16.318,
+     "end": 16.358
+    },
+    {
+     "w": "space.",
+     "start": 16.438,
+     "end": 17.158
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.428,
+   "end": 24.118,
+   "text": "So it checks how late each time signal arrives. Signals travel at light speed, so late means far.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.428,
+     "end": 17.588
+    },
+    {
+     "w": "it",
+     "start": 17.668,
+     "end": 17.748
+    },
+    {
+     "w": "checks",
+     "start": 17.908,
+     "end": 18.068
+    },
+    {
+     "w": "how",
+     "start": 18.188,
+     "end": 18.308
+    },
+    {
+     "w": "late",
+     "start": 18.388,
+     "end": 18.708
+    },
+    {
+     "w": "each",
+     "start": 18.788,
+     "end": 18.948
+    },
+    {
+     "w": "time",
+     "start": 19.028,
+     "end": 19.268
+    },
+    {
+     "w": "signal",
+     "start": 19.348,
+     "end": 19.588
+    },
+    {
+     "w": "arrives.",
+     "start": 19.708,
+     "end": 20.308
+    },
+    {
+     "w": "Signals",
+     "start": 20.508,
+     "end": 20.828
+    },
+    {
+     "w": "travel",
+     "start": 20.908,
+     "end": 21.228
+    },
+    {
+     "w": "at",
+     "start": 21.308,
+     "end": 21.388
+    },
+    {
+     "w": "light",
+     "start": 21.548,
+     "end": 21.708
+    },
+    {
+     "w": "speed,",
+     "start": 21.788,
+     "end": 22.348
+    },
+    {
+     "w": "so",
+     "start": 22.428,
+     "end": 22.668
+    },
+    {
+     "w": "late",
+     "start": 22.828,
+     "end": 23.308
+    },
+    {
+     "w": "means",
+     "start": 23.428,
+     "end": 23.548
+    },
+    {
+     "w": "far.",
+     "start": 23.628,
+     "end": 24.268
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.468,
+   "end": 28.69,
+   "text": "One distance isn't a place. You could be anywhere on a giant circle.",
+   "words": [
+    {
+     "w": "One",
+     "start": 24.468,
+     "end": 24.708
+    },
+    {
+     "w": "distance",
+     "start": 24.788,
+     "end": 25.268
+    },
+    {
+     "w": "isn't",
+     "start": 25.348,
+     "end": 25.561
+    },
+    {
+     "w": "a",
+     "start": 25.588,
+     "end": 25.668
+    },
+    {
+     "w": "place.",
+     "start": 25.748,
+     "end": 26.388
+    },
+    {
+     "w": "You",
+     "start": 26.518,
+     "end": 26.598
+    },
+    {
+     "w": "could",
+     "start": 26.678,
+     "end": 26.758
+    },
+    {
+     "w": "be",
+     "start": 26.878,
+     "end": 26.998
+    },
+    {
+     "w": "anywhere",
+     "start": 27.078,
+     "end": 27.478
+    },
+    {
+     "w": "on",
+     "start": 27.518,
+     "end": 27.558
+    },
+    {
+     "w": "a",
+     "start": 27.638,
+     "end": 27.718
+    },
+    {
+     "w": "giant",
+     "start": 27.798,
+     "end": 28.038
+    },
+    {
+     "w": "circle.",
+     "start": 28.198,
+     "end": 28.838
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.04,
+   "end": 33.455,
+   "text": "So it uses more satellites. Where their circles cross is where you are.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.04,
+     "end": 29.28
+    },
+    {
+     "w": "it",
+     "start": 29.44,
+     "end": 29.52
+    },
+    {
+     "w": "uses",
+     "start": 29.6,
+     "end": 29.92
+    },
+    {
+     "w": "more",
+     "start": 30.0,
+     "end": 30.24
+    },
+    {
+     "w": "satellites.",
+     "start": 30.32,
+     "end": 31.11
+    },
+    {
+     "w": "Where",
+     "start": 31.25,
+     "end": 31.33
+    },
+    {
+     "w": "their",
+     "start": 31.41,
+     "end": 31.49
+    },
+    {
+     "w": "circles",
+     "start": 31.57,
+     "end": 31.89
+    },
+    {
+     "w": "cross",
+     "start": 31.97,
+     "end": 32.45
+    },
+    {
+     "w": "is",
+     "start": 32.53,
+     "end": 32.61
+    },
+    {
+     "w": "where",
+     "start": 32.69,
+     "end": 32.85
+    },
+    {
+     "w": "you",
+     "start": 32.93,
+     "end": 33.09
+    },
+    {
+     "w": "are.",
+     "start": 33.21,
+     "end": 33.65
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.805,
+   "end": 39.102,
+   "text": "But your phone's clock is cheap. A millionth of a second off puts you 300 metres away.",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.805,
+     "end": 33.92
+    },
+    {
+     "w": "your",
+     "start": 34.0,
+     "end": 34.08
+    },
+    {
+     "w": "phone's",
+     "start": 34.16,
+     "end": 34.48
+    },
+    {
+     "w": "clock",
+     "start": 34.64,
+     "end": 34.8
+    },
+    {
+     "w": "is",
+     "start": 34.88,
+     "end": 34.96
+    },
+    {
+     "w": "cheap.",
+     "start": 35.12,
+     "end": 35.52
+    },
+    {
+     "w": "A",
+     "start": 35.77,
+     "end": 35.93
+    },
+    {
+     "w": "millionth",
+     "start": 36.01,
+     "end": 36.33
+    },
+    {
+     "w": "of",
+     "start": 36.37,
+     "end": 36.41
+    },
+    {
+     "w": "a",
+     "start": 36.49,
+     "end": 36.53
+    },
+    {
+     "w": "second",
+     "start": 36.57,
+     "end": 36.89
+    },
+    {
+     "w": "off",
+     "start": 36.97,
+     "end": 37.21
+    },
+    {
+     "w": "puts",
+     "start": 37.29,
+     "end": 37.45
+    },
+    {
+     "w": "you",
+     "start": 37.57,
+     "end": 37.69
+    },
+    {
+     "w": "300",
+     "start": 37.81,
+     "end": 38.25
+    },
+    {
+     "w": "metres",
+     "start": 38.33,
+     "end": 38.65
+    },
+    {
+     "w": "away.",
+     "start": 38.81,
+     "end": 39.29
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.452,
+   "end": 42.726,
+   "text": "So a fourth satellite helps it fix its own clock.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.452,
+     "end": 39.692
+    },
+    {
+     "w": "a",
+     "start": 39.852,
+     "end": 40.012
+    },
+    {
+     "w": "fourth",
+     "start": 40.092,
+     "end": 40.332
+    },
+    {
+     "w": "satellite",
+     "start": 40.412,
+     "end": 40.892
+    },
+    {
+     "w": "helps",
+     "start": 40.972,
+     "end": 41.212
+    },
+    {
+     "w": "it",
+     "start": 41.252,
+     "end": 41.292
+    },
+    {
+     "w": "fix",
+     "start": 41.452,
+     "end": 41.692
+    },
+    {
+     "w": "its",
+     "start": 41.812,
+     "end": 41.932
+    },
+    {
+     "w": "own",
+     "start": 42.012,
+     "end": 42.172
+    },
+    {
+     "w": "clock.",
+     "start": 42.252,
+     "end": 42.812
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 43.076,
+   "end": 47.56,
+   "text": "Follow along, because next we are building a golf ball, dimples and all.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 43.076,
+     "end": 43.344
+    },
+    {
+     "w": "along,",
+     "start": 43.584,
+     "end": 43.984
+    },
+    {
+     "w": "because",
+     "start": 44.144,
+     "end": 44.304
+    },
+    {
+     "w": "next",
+     "start": 44.384,
+     "end": 44.704
+    },
+    {
+     "w": "we",
+     "start": 44.864,
+     "end": 44.944
+    },
+    {
+     "w": "are",
+     "start": 45.024,
+     "end": 45.104
+    },
+    {
+     "w": "building",
+     "start": 45.264,
+     "end": 45.424
+    },
+    {
+     "w": "a",
+     "start": 45.504,
+     "end": 45.584
+    },
+    {
+     "w": "golf",
+     "start": 45.664,
+     "end": 45.904
+    },
+    {
+     "w": "ball,",
+     "start": 45.984,
+     "end": 46.504
+    },
+    {
+     "w": "dimples",
+     "start": 46.584,
+     "end": 46.984
+    },
+    {
+     "w": "and",
+     "start": 47.064,
+     "end": 47.144
+    },
+    {
+     "w": "all.",
+     "start": 47.224,
+     "end": 47.704
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 47.91,
+   "end": 54.225,
+   "text": "It times the signals. Each delay gives a distance, and four distances meet at one spot: you.",
+   "words": [
+    {
+     "w": "It",
+     "start": 47.91,
+     "end": 48.054
+    },
+    {
+     "w": "times",
+     "start": 48.134,
+     "end": 48.534
+    },
+    {
+     "w": "the",
+     "start": 48.574,
+     "end": 48.614
+    },
+    {
+     "w": "signals.",
+     "start": 48.694,
+     "end": 49.4
+    },
+    {
+     "w": "Each",
+     "start": 49.524,
+     "end": 49.764
+    },
+    {
+     "w": "delay",
+     "start": 49.964,
+     "end": 50.164
+    },
+    {
+     "w": "gives",
+     "start": 50.204,
+     "end": 50.324
+    },
+    {
+     "w": "a",
+     "start": 50.404,
+     "end": 50.484
+    },
+    {
+     "w": "distance,",
+     "start": 50.764,
+     "end": 51.204
+    },
+    {
+     "w": "and",
+     "start": 51.284,
+     "end": 51.444
+    },
+    {
+     "w": "four",
+     "start": 51.524,
+     "end": 51.684
+    },
+    {
+     "w": "distances",
+     "start": 51.764,
+     "end": 52.324
+    },
+    {
+     "w": "meet",
+     "start": 52.404,
+     "end": 52.564
+    },
+    {
+     "w": "at",
+     "start": 52.644,
+     "end": 52.804
+    },
+    {
+     "w": "one",
+     "start": 52.884,
+     "end": 53.044
+    },
+    {
+     "w": "spot:",
+     "start": 53.124,
+     "end": 53.814
+    },
+    {
+     "w": "you.",
+     "start": 53.894,
+     "end": 54.374
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.575,
+   "end": 61.76,
+   "text": "Up there, clocks tick a little fast, as Einstein said. Uncorrected, maps would drift about ten kilometres a day.",
+   "words": [
+    {
+     "w": "Up",
+     "start": 54.575,
+     "end": 54.77
+    },
+    {
+     "w": "there,",
+     "start": 54.85,
+     "end": 55.41
+    },
+    {
+     "w": "clocks",
+     "start": 55.57,
+     "end": 55.81
+    },
+    {
+     "w": "tick",
+     "start": 55.93,
+     "end": 56.05
+    },
+    {
+     "w": "a",
+     "start": 56.103,
+     "end": 56.157
+    },
+    {
+     "w": "little",
+     "start": 56.21,
+     "end": 56.37
+    },
+    {
+     "w": "fast,",
+     "start": 56.45,
+     "end": 57.09
+    },
+    {
+     "w": "as",
+     "start": 57.17,
+     "end": 57.25
+    },
+    {
+     "w": "Einstein",
+     "start": 57.29,
+     "end": 57.73
+    },
+    {
+     "w": "said.",
+     "start": 57.85,
+     "end": 58.05
+    },
+    {
+     "w": "Uncorrected,",
+     "start": 58.32,
+     "end": 59.2
+    },
+    {
+     "w": "maps",
+     "start": 59.28,
+     "end": 59.52
+    },
+    {
+     "w": "would",
+     "start": 59.6,
+     "end": 59.68
+    },
+    {
+     "w": "drift",
+     "start": 59.72,
+     "end": 59.92
+    },
+    {
+     "w": "about",
+     "start": 60.0,
+     "end": 60.32
+    },
+    {
+     "w": "ten",
+     "start": 60.44,
+     "end": 60.56
+    },
+    {
+     "w": "kilometres",
+     "start": 60.64,
+     "end": 61.12
+    },
+    {
+     "w": "a",
+     "start": 61.2,
+     "end": 61.24
+    },
+    {
+     "w": "day.",
+     "start": 61.28,
+     "end": 61.84
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.11,
+   "end": 65.004,
+   "text": "And congrats, you just built GPS yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.11,
+     "end": 62.27
+    },
+    {
+     "w": "congrats,",
+     "start": 62.35,
+     "end": 63.15
+    },
+    {
+     "w": "you",
+     "start": 63.23,
+     "end": 63.31
+    },
+    {
+     "w": "just",
+     "start": 63.39,
+     "end": 63.55
+    },
+    {
+     "w": "built",
+     "start": 63.67,
+     "end": 63.79
+    },
+    {
+     "w": "GPS",
+     "start": 63.87,
+     "end": 64.35
+    },
+    {
+     "w": "yourself.",
+     "start": 64.47,
+     "end": 65.15
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.354,
+   "end": 70.58,
+   "text": "All those satellites and Einstein's math, and you still spin around to see which way to walk.",
+   "words": [
+    {
+     "w": "All",
+     "start": 65.354,
+     "end": 65.562
+    },
+    {
+     "w": "those",
+     "start": 65.682,
+     "end": 65.802
+    },
+    {
+     "w": "satellites",
+     "start": 65.882,
+     "end": 66.522
+    },
+    {
+     "w": "and",
+     "start": 66.602,
+     "end": 66.682
+    },
+    {
+     "w": "Einstein's",
+     "start": 66.842,
+     "end": 67.402
+    },
+    {
+     "w": "math,",
+     "start": 67.482,
+     "end": 68.042
+    },
+    {
+     "w": "and",
+     "start": 68.122,
+     "end": 68.202
+    },
+    {
+     "w": "you",
+     "start": 68.282,
+     "end": 68.362
+    },
+    {
+     "w": "still",
+     "start": 68.442,
+     "end": 68.682
+    },
+    {
+     "w": "spin",
+     "start": 68.762,
+     "end": 68.922
+    },
+    {
+     "w": "around",
+     "start": 69.002,
+     "end": 69.322
+    },
+    {
+     "w": "to",
+     "start": 69.402,
+     "end": 69.482
+    },
+    {
+     "w": "see",
+     "start": 69.562,
+     "end": 69.642
+    },
+    {
+     "w": "which",
+     "start": 69.722,
+     "end": 69.802
+    },
+    {
+     "w": "way",
+     "start": 69.882,
+     "end": 69.962
+    },
+    {
+     "w": "to",
+     "start": 70.042,
+     "end": 70.122
+    },
+    {
+     "w": "walk.",
+     "start": 70.282,
+     "end": 70.602
+    }
+   ]
+  }
+ ]
+}

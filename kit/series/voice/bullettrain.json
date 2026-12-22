@@ -1,0 +1,1262 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 64.42,
+ "words": 228,
+ "words_per_sec": 3.54,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.542,
+   "text": "If you build a train with a bird's beak for a nose, congrats, you just built a bullet train.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.13,
+     "end": 0.345
+    },
+    {
+     "w": "you",
+     "start": 0.345,
+     "end": 0.559
+    },
+    {
+     "w": "build",
+     "start": 0.559,
+     "end": 0.774
+    },
+    {
+     "w": "a",
+     "start": 0.774,
+     "end": 0.989
+    },
+    {
+     "w": "train",
+     "start": 0.989,
+     "end": 1.203
+    },
+    {
+     "w": "with",
+     "start": 1.203,
+     "end": 1.418
+    },
+    {
+     "w": "a",
+     "start": 1.418,
+     "end": 1.633
+    },
+    {
+     "w": "bird's",
+     "start": 1.633,
+     "end": 1.848
+    },
+    {
+     "w": "beak",
+     "start": 1.848,
+     "end": 2.062
+    },
+    {
+     "w": "for",
+     "start": 2.062,
+     "end": 2.277
+    },
+    {
+     "w": "a",
+     "start": 2.277,
+     "end": 2.492
+    },
+    {
+     "w": "nose,",
+     "start": 2.492,
+     "end": 2.706
+    },
+    {
+     "w": "congrats,",
+     "start": 2.706,
+     "end": 3.08
+    },
+    {
+     "w": "you",
+     "start": 3.21,
+     "end": 3.398
+    },
+    {
+     "w": "just",
+     "start": 3.398,
+     "end": 3.587
+    },
+    {
+     "w": "built",
+     "start": 3.587,
+     "end": 3.775
+    },
+    {
+     "w": "a",
+     "start": 3.775,
+     "end": 3.964
+    },
+    {
+     "w": "bullet",
+     "start": 3.964,
+     "end": 4.292
+    },
+    {
+     "w": "train.",
+     "start": 4.292,
+     "end": 4.48
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.906,
+   "end": 8.656,
+   "text": "But one engine dragging sixteen heavy cars is way too slow to speed up.",
+   "words": [
+    {
+     "w": "But",
+     "start": 5.036,
+     "end": 5.242
+    },
+    {
+     "w": "one",
+     "start": 5.242,
+     "end": 5.449
+    },
+    {
+     "w": "engine",
+     "start": 5.449,
+     "end": 5.808
+    },
+    {
+     "w": "dragging",
+     "start": 5.808,
+     "end": 6.167
+    },
+    {
+     "w": "sixteen",
+     "start": 6.167,
+     "end": 6.526
+    },
+    {
+     "w": "heavy",
+     "start": 6.526,
+     "end": 6.885
+    },
+    {
+     "w": "cars",
+     "start": 6.885,
+     "end": 7.092
+    },
+    {
+     "w": "is",
+     "start": 7.092,
+     "end": 7.298
+    },
+    {
+     "w": "way",
+     "start": 7.298,
+     "end": 7.504
+    },
+    {
+     "w": "too",
+     "start": 7.504,
+     "end": 7.711
+    },
+    {
+     "w": "slow",
+     "start": 7.711,
+     "end": 7.917
+    },
+    {
+     "w": "to",
+     "start": 7.917,
+     "end": 8.123
+    },
+    {
+     "w": "speed",
+     "start": 8.123,
+     "end": 8.33
+    },
+    {
+     "w": "up.",
+     "start": 8.33,
+     "end": 8.536
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.021,
+   "end": 12.979,
+   "text": "So you put small motors under almost every car, and the whole train pulls together.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.131,
+     "end": 9.314
+    },
+    {
+     "w": "you",
+     "start": 9.314,
+     "end": 9.496
+    },
+    {
+     "w": "put",
+     "start": 9.496,
+     "end": 9.679
+    },
+    {
+     "w": "small",
+     "start": 9.679,
+     "end": 9.861
+    },
+    {
+     "w": "motors",
+     "start": 9.861,
+     "end": 10.179
+    },
+    {
+     "w": "under",
+     "start": 10.179,
+     "end": 10.497
+    },
+    {
+     "w": "almost",
+     "start": 10.497,
+     "end": 10.815
+    },
+    {
+     "w": "every",
+     "start": 10.815,
+     "end": 11.268
+    },
+    {
+     "w": "car,",
+     "start": 11.268,
+     "end": 11.451
+    },
+    {
+     "w": "and",
+     "start": 11.601,
+     "end": 11.777
+    },
+    {
+     "w": "the",
+     "start": 11.777,
+     "end": 11.954
+    },
+    {
+     "w": "whole",
+     "start": 11.954,
+     "end": 12.13
+    },
+    {
+     "w": "train",
+     "start": 12.13,
+     "end": 12.307
+    },
+    {
+     "w": "pulls",
+     "start": 12.307,
+     "end": 12.483
+    },
+    {
+     "w": "together.",
+     "start": 12.483,
+     "end": 12.921
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.344,
+   "end": 18.146,
+   "text": "Now it's fast, but old tracks have tight bends and crossings, and it flies off the first curve.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 13.444,
+     "end": 13.687
+    },
+    {
+     "w": "it's",
+     "start": 13.687,
+     "end": 13.931
+    },
+    {
+     "w": "fast,",
+     "start": 13.931,
+     "end": 14.174
+    },
+    {
+     "w": "but",
+     "start": 14.354,
+     "end": 14.588
+    },
+    {
+     "w": "old",
+     "start": 14.588,
+     "end": 14.823
+    },
+    {
+     "w": "tracks",
+     "start": 14.823,
+     "end": 15.057
+    },
+    {
+     "w": "have",
+     "start": 15.057,
+     "end": 15.292
+    },
+    {
+     "w": "tight",
+     "start": 15.292,
+     "end": 15.526
+    },
+    {
+     "w": "bends",
+     "start": 15.526,
+     "end": 15.761
+    },
+    {
+     "w": "and",
+     "start": 15.761,
+     "end": 15.995
+    },
+    {
+     "w": "crossings,",
+     "start": 15.995,
+     "end": 16.403
+    },
+    {
+     "w": "and",
+     "start": 16.403,
+     "end": 16.637
+    },
+    {
+     "w": "it",
+     "start": 16.637,
+     "end": 16.872
+    },
+    {
+     "w": "flies",
+     "start": 16.872,
+     "end": 17.106
+    },
+    {
+     "w": "off",
+     "start": 17.106,
+     "end": 17.341
+    },
+    {
+     "w": "the",
+     "start": 17.341,
+     "end": 17.575
+    },
+    {
+     "w": "first",
+     "start": 17.575,
+     "end": 17.81
+    },
+    {
+     "w": "curve.",
+     "start": 17.81,
+     "end": 18.044
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.51,
+   "end": 23.083,
+   "text": "So it gets its own track: wide curves tilted inward, no crossings, nothing in the way.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.63,
+     "end": 18.807
+    },
+    {
+     "w": "it",
+     "start": 18.807,
+     "end": 18.983
+    },
+    {
+     "w": "gets",
+     "start": 18.983,
+     "end": 19.16
+    },
+    {
+     "w": "its",
+     "start": 19.16,
+     "end": 19.337
+    },
+    {
+     "w": "own",
+     "start": 19.337,
+     "end": 19.513
+    },
+    {
+     "w": "track:",
+     "start": 19.513,
+     "end": 19.69
+    },
+    {
+     "w": "wide",
+     "start": 19.88,
+     "end": 20.105
+    },
+    {
+     "w": "curves",
+     "start": 20.105,
+     "end": 20.497
+    },
+    {
+     "w": "tilted",
+     "start": 20.497,
+     "end": 20.888
+    },
+    {
+     "w": "inward,",
+     "start": 20.888,
+     "end": 21.28
+    },
+    {
+     "w": "no",
+     "start": 21.42,
+     "end": 21.631
+    },
+    {
+     "w": "crossings,",
+     "start": 21.631,
+     "end": 21.999
+    },
+    {
+     "w": "nothing",
+     "start": 21.999,
+     "end": 22.366
+    },
+    {
+     "w": "in",
+     "start": 22.366,
+     "end": 22.578
+    },
+    {
+     "w": "the",
+     "start": 22.578,
+     "end": 22.789
+    },
+    {
+     "w": "way.",
+     "start": 22.789,
+     "end": 23.0
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.448,
+   "end": 27.948,
+   "text": "But when it shoots into a tunnel, it shoves the air ahead, and the far end booms like a cannon.",
+   "words": [
+    {
+     "w": "But",
+     "start": 23.598,
+     "end": 23.754
+    },
+    {
+     "w": "when",
+     "start": 23.754,
+     "end": 23.909
+    },
+    {
+     "w": "it",
+     "start": 23.909,
+     "end": 24.065
+    },
+    {
+     "w": "shoots",
+     "start": 24.065,
+     "end": 24.221
+    },
+    {
+     "w": "into",
+     "start": 24.221,
+     "end": 24.491
+    },
+    {
+     "w": "a",
+     "start": 24.491,
+     "end": 24.647
+    },
+    {
+     "w": "tunnel,",
+     "start": 24.647,
+     "end": 24.918
+    },
+    {
+     "w": "it",
+     "start": 25.078,
+     "end": 25.246
+    },
+    {
+     "w": "shoves",
+     "start": 25.246,
+     "end": 25.539
+    },
+    {
+     "w": "the",
+     "start": 25.539,
+     "end": 25.707
+    },
+    {
+     "w": "air",
+     "start": 25.707,
+     "end": 25.875
+    },
+    {
+     "w": "ahead,",
+     "start": 25.875,
+     "end": 26.168
+    },
+    {
+     "w": "and",
+     "start": 26.318,
+     "end": 26.498
+    },
+    {
+     "w": "the",
+     "start": 26.498,
+     "end": 26.677
+    },
+    {
+     "w": "far",
+     "start": 26.677,
+     "end": 26.857
+    },
+    {
+     "w": "end",
+     "start": 26.857,
+     "end": 27.036
+    },
+    {
+     "w": "booms",
+     "start": 27.036,
+     "end": 27.216
+    },
+    {
+     "w": "like",
+     "start": 27.216,
+     "end": 27.396
+    },
+    {
+     "w": "a",
+     "start": 27.396,
+     "end": 27.575
+    },
+    {
+     "w": "cannon.",
+     "start": 27.575,
+     "end": 27.888
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.312,
+   "end": 33.729,
+   "text": "So an engineer who loved birds copied the kingfisher, which dives into water without a splash, and gave it a beak.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.422,
+     "end": 28.583
+    },
+    {
+     "w": "an",
+     "start": 28.583,
+     "end": 28.745
+    },
+    {
+     "w": "engineer",
+     "start": 28.745,
+     "end": 29.145
+    },
+    {
+     "w": "who",
+     "start": 29.145,
+     "end": 29.307
+    },
+    {
+     "w": "loved",
+     "start": 29.307,
+     "end": 29.588
+    },
+    {
+     "w": "birds",
+     "start": 29.588,
+     "end": 29.749
+    },
+    {
+     "w": "copied",
+     "start": 29.749,
+     "end": 30.03
+    },
+    {
+     "w": "the",
+     "start": 30.03,
+     "end": 30.191
+    },
+    {
+     "w": "kingfisher,",
+     "start": 30.191,
+     "end": 30.592
+    },
+    {
+     "w": "which",
+     "start": 30.642,
+     "end": 30.822
+    },
+    {
+     "w": "dives",
+     "start": 30.822,
+     "end": 31.134
+    },
+    {
+     "w": "into",
+     "start": 31.134,
+     "end": 31.447
+    },
+    {
+     "w": "water",
+     "start": 31.447,
+     "end": 31.76
+    },
+    {
+     "w": "without",
+     "start": 31.76,
+     "end": 32.073
+    },
+    {
+     "w": "a",
+     "start": 32.073,
+     "end": 32.252
+    },
+    {
+     "w": "splash,",
+     "start": 32.252,
+     "end": 32.432
+    },
+    {
+     "w": "and",
+     "start": 32.512,
+     "end": 32.734
+    },
+    {
+     "w": "gave",
+     "start": 32.734,
+     "end": 32.956
+    },
+    {
+     "w": "it",
+     "start": 32.956,
+     "end": 33.178
+    },
+    {
+     "w": "a",
+     "start": 33.178,
+     "end": 33.4
+    },
+    {
+     "w": "beak.",
+     "start": 33.4,
+     "end": 33.622
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.094,
+   "end": 38.323,
+   "text": "Now it's quiet, but Japan has earthquakes, and this fast, it can't stop in time.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 34.204,
+     "end": 34.451
+    },
+    {
+     "w": "it's",
+     "start": 34.451,
+     "end": 34.697
+    },
+    {
+     "w": "quiet,",
+     "start": 34.697,
+     "end": 34.944
+    },
+    {
+     "w": "but",
+     "start": 35.074,
+     "end": 35.273
+    },
+    {
+     "w": "Japan",
+     "start": 35.273,
+     "end": 35.62
+    },
+    {
+     "w": "has",
+     "start": 35.62,
+     "end": 35.819
+    },
+    {
+     "w": "earthquakes,",
+     "start": 35.819,
+     "end": 36.314
+    },
+    {
+     "w": "and",
+     "start": 36.464,
+     "end": 36.681
+    },
+    {
+     "w": "this",
+     "start": 36.681,
+     "end": 36.897
+    },
+    {
+     "w": "fast,",
+     "start": 36.897,
+     "end": 37.114
+    },
+    {
+     "w": "it",
+     "start": 37.284,
+     "end": 37.478
+    },
+    {
+     "w": "can't",
+     "start": 37.478,
+     "end": 37.672
+    },
+    {
+     "w": "stop",
+     "start": 37.672,
+     "end": 37.866
+    },
+    {
+     "w": "in",
+     "start": 37.866,
+     "end": 38.06
+    },
+    {
+     "w": "time.",
+     "start": 38.06,
+     "end": 38.254
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.688,
+   "end": 43.813,
+   "text": "So sensors along the line feel the first small wave of a quake and cut the power before the big shake hits.",
+   "words": [
+    {
+     "w": "So",
+     "start": 38.798,
+     "end": 38.996
+    },
+    {
+     "w": "sensors",
+     "start": 38.996,
+     "end": 39.34
+    },
+    {
+     "w": "along",
+     "start": 39.34,
+     "end": 39.685
+    },
+    {
+     "w": "the",
+     "start": 39.685,
+     "end": 39.883
+    },
+    {
+     "w": "line",
+     "start": 39.883,
+     "end": 40.081
+    },
+    {
+     "w": "feel",
+     "start": 40.081,
+     "end": 40.279
+    },
+    {
+     "w": "the",
+     "start": 40.279,
+     "end": 40.476
+    },
+    {
+     "w": "first",
+     "start": 40.476,
+     "end": 40.674
+    },
+    {
+     "w": "small",
+     "start": 40.674,
+     "end": 40.872
+    },
+    {
+     "w": "wave",
+     "start": 40.872,
+     "end": 41.07
+    },
+    {
+     "w": "of",
+     "start": 41.07,
+     "end": 41.268
+    },
+    {
+     "w": "a",
+     "start": 41.268,
+     "end": 41.466
+    },
+    {
+     "w": "quake",
+     "start": 41.466,
+     "end": 41.664
+    },
+    {
+     "w": "and",
+     "start": 41.664,
+     "end": 41.862
+    },
+    {
+     "w": "cut",
+     "start": 41.862,
+     "end": 42.06
+    },
+    {
+     "w": "the",
+     "start": 42.06,
+     "end": 42.257
+    },
+    {
+     "w": "power",
+     "start": 42.257,
+     "end": 42.602
+    },
+    {
+     "w": "before",
+     "start": 42.602,
+     "end": 42.946
+    },
+    {
+     "w": "the",
+     "start": 42.946,
+     "end": 43.144
+    },
+    {
+     "w": "big",
+     "start": 43.144,
+     "end": 43.342
+    },
+    {
+     "w": "shake",
+     "start": 43.342,
+     "end": 43.54
+    },
+    {
+     "w": "hits.",
+     "start": 43.54,
+     "end": 43.738
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.177,
+   "end": 47.854,
+   "text": "But before you board, follow, because next we're building a humanoid robot.",
+   "words": [
+    {
+     "w": "But",
+     "start": 44.317,
+     "end": 44.52
+    },
+    {
+     "w": "before",
+     "start": 44.52,
+     "end": 44.872
+    },
+    {
+     "w": "you",
+     "start": 44.872,
+     "end": 45.074
+    },
+    {
+     "w": "board,",
+     "start": 45.074,
+     "end": 45.277
+    },
+    {
+     "w": "follow,",
+     "start": 45.427,
+     "end": 45.767
+    },
+    {
+     "w": "because",
+     "start": 45.887,
+     "end": 46.194
+    },
+    {
+     "w": "next",
+     "start": 46.194,
+     "end": 46.371
+    },
+    {
+     "w": "we're",
+     "start": 46.371,
+     "end": 46.548
+    },
+    {
+     "w": "building",
+     "start": 46.548,
+     "end": 46.855
+    },
+    {
+     "w": "a",
+     "start": 46.855,
+     "end": 47.031
+    },
+    {
+     "w": "humanoid",
+     "start": 47.031,
+     "end": 47.47
+    },
+    {
+     "w": "robot.",
+     "start": 47.47,
+     "end": 47.777
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.219,
+   "end": 52.396,
+   "text": "Now just let a crew clean it in seven minutes flat, take a bow, and open the doors.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 48.329,
+     "end": 48.498
+    },
+    {
+     "w": "just",
+     "start": 48.498,
+     "end": 48.668
+    },
+    {
+     "w": "let",
+     "start": 48.668,
+     "end": 48.837
+    },
+    {
+     "w": "a",
+     "start": 48.837,
+     "end": 49.007
+    },
+    {
+     "w": "crew",
+     "start": 49.007,
+     "end": 49.176
+    },
+    {
+     "w": "clean",
+     "start": 49.176,
+     "end": 49.345
+    },
+    {
+     "w": "it",
+     "start": 49.345,
+     "end": 49.515
+    },
+    {
+     "w": "in",
+     "start": 49.515,
+     "end": 49.684
+    },
+    {
+     "w": "seven",
+     "start": 49.684,
+     "end": 49.979
+    },
+    {
+     "w": "minutes",
+     "start": 49.979,
+     "end": 50.4
+    },
+    {
+     "w": "flat,",
+     "start": 50.4,
+     "end": 50.569
+    },
+    {
+     "w": "take",
+     "start": 50.709,
+     "end": 50.896
+    },
+    {
+     "w": "a",
+     "start": 50.896,
+     "end": 51.082
+    },
+    {
+     "w": "bow,",
+     "start": 51.082,
+     "end": 51.269
+    },
+    {
+     "w": "and",
+     "start": 51.499,
+     "end": 51.674
+    },
+    {
+     "w": "open",
+     "start": 51.674,
+     "end": 51.979
+    },
+    {
+     "w": "the",
+     "start": 51.979,
+     "end": 52.154
+    },
+    {
+     "w": "doors.",
+     "start": 52.154,
+     "end": 52.329
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 52.76,
+   "end": 57.646,
+   "text": "Three hundred twenty kilometers an hour, sixteen cars, and on average just twenty-four seconds late.",
+   "words": [
+    {
+     "w": "Three",
+     "start": 52.89,
+     "end": 53.063
+    },
+    {
+     "w": "hundred",
+     "start": 53.063,
+     "end": 53.365
+    },
+    {
+     "w": "twenty",
+     "start": 53.365,
+     "end": 53.666
+    },
+    {
+     "w": "kilometers",
+     "start": 53.666,
+     "end": 54.224
+    },
+    {
+     "w": "an",
+     "start": 54.224,
+     "end": 54.397
+    },
+    {
+     "w": "hour,",
+     "start": 54.397,
+     "end": 54.57
+    },
+    {
+     "w": "sixteen",
+     "start": 54.7,
+     "end": 55.072
+    },
+    {
+     "w": "cars,",
+     "start": 55.072,
+     "end": 55.285
+    },
+    {
+     "w": "and",
+     "start": 55.285,
+     "end": 55.499
+    },
+    {
+     "w": "on",
+     "start": 55.499,
+     "end": 55.712
+    },
+    {
+     "w": "average",
+     "start": 55.712,
+     "end": 56.242
+    },
+    {
+     "w": "just",
+     "start": 56.242,
+     "end": 56.455
+    },
+    {
+     "w": "twenty-four",
+     "start": 56.455,
+     "end": 56.985
+    },
+    {
+     "w": "seconds",
+     "start": 56.985,
+     "end": 57.357
+    },
+    {
+     "w": "late.",
+     "start": 57.357,
+     "end": 57.57
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 58.01,
+   "end": 60.583,
+   "text": "And congrats, you just built a bullet train yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 58.13,
+     "end": 58.339
+    },
+    {
+     "w": "congrats,",
+     "start": 58.339,
+     "end": 58.701
+    },
+    {
+     "w": "you",
+     "start": 58.701,
+     "end": 58.91
+    },
+    {
+     "w": "just",
+     "start": 58.91,
+     "end": 59.119
+    },
+    {
+     "w": "built",
+     "start": 59.119,
+     "end": 59.327
+    },
+    {
+     "w": "a",
+     "start": 59.327,
+     "end": 59.536
+    },
+    {
+     "w": "bullet",
+     "start": 59.536,
+     "end": 59.899
+    },
+    {
+     "w": "train",
+     "start": 59.899,
+     "end": 60.107
+    },
+    {
+     "w": "yourself.",
+     "start": 60.107,
+     "end": 60.47
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 60.948,
+   "end": 64.427,
+   "text": "And after all that? You still miss it, because it left exactly on time.",
+   "words": [
+    {
+     "w": "And",
+     "start": 61.058,
+     "end": 61.218
+    },
+    {
+     "w": "after",
+     "start": 61.218,
+     "end": 61.497
+    },
+    {
+     "w": "all",
+     "start": 61.497,
+     "end": 61.658
+    },
+    {
+     "w": "that?",
+     "start": 61.658,
+     "end": 61.818
+    },
+    {
+     "w": "You",
+     "start": 61.998,
+     "end": 62.178
+    },
+    {
+     "w": "still",
+     "start": 62.178,
+     "end": 62.358
+    },
+    {
+     "w": "miss",
+     "start": 62.358,
+     "end": 62.538
+    },
+    {
+     "w": "it,",
+     "start": 62.538,
+     "end": 62.718
+    },
+    {
+     "w": "because",
+     "start": 62.918,
+     "end": 63.229
+    },
+    {
+     "w": "it",
+     "start": 63.229,
+     "end": 63.408
+    },
+    {
+     "w": "left",
+     "start": 63.408,
+     "end": 63.587
+    },
+    {
+     "w": "exactly",
+     "start": 63.587,
+     "end": 64.03
+    },
+    {
+     "w": "on",
+     "start": 64.03,
+     "end": 64.209
+    },
+    {
+     "w": "time.",
+     "start": 64.209,
+     "end": 64.388
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+# Yallah Say, episode 92 (pa): five phrases, quiz, hard word (Can I get the bill, please?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | خَلّصت الأكِل؟ كيف بِتُطلب الحِساب؟
+T | p01t | قول مَعي شْوَيّ شْوَيّ:
+T | p02t | هَسّا بسُرعة!
+T | p03t | كمان مَرّة!
+T | p04t | مع شبابَك، قول بَس:
+T | p05t | رَح يرُدّلَك:
+T | o1 | الجاية رقم تلاتة: إذا ضِعت. تابْعونا!

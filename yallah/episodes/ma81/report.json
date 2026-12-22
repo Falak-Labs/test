@@ -1,0 +1,31 @@
+{
+ "lesson": "81",
+ "dialect": "ma",
+ "file": "yallah-say-ma-ep81.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "wheel": {
+   "seconds": 65.8,
+   "says": [
+    "WHEEL {\"duration\": 40.767, \"frames\": 1223, \"file\": \"yallah-say-ma-ep81.mp4\"}"
+   ]
+  }
+ },
+ "kind": "wheel",
+ "frames": 1223,
+ "duration": 40.767,
+ "takes_below_0_9": "n/a (wheel)",
+ "video": {
+  "size": 7264454,
+  "frames": 1223,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 40.766
+ },
+ "sha256": {
+  "yallah-say-ma-ep81.mp4": "4f0ab77caea905c5361dc98d4577d76567aeaac0f82d76acee4151a92351083c"
+ },
+ "seconds": 65.9
+}

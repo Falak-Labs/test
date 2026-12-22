@@ -1,0 +1,12 @@
+# Yallah Say, episode 54: the pupils' English lines that both dialects share (hard word: Listen).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Listen to me.
+L | p02k | I can't hear you.
+A | p03k | Turn it up.
+L | p04k | What is that sound?
+A | p05k | Nice song!
+A | w5 | Listen!
+L | v1 | I listen to music every day.
+L | Lw | Listen!
+A | Asl | Lis... en.
+L | Lsl | Lis... en.

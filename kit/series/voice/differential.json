@@ -1,0 +1,1128 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.401,
+ "words": 201,
+ "words_per_sec": 2.82,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.604,
+   "text": "One of your car's wheels spins faster every time you turn.",
+   "words": [
+    {
+     "w": "One",
+     "start": 0.0,
+     "end": 0.16
+    },
+    {
+     "w": "of",
+     "start": 0.2,
+     "end": 0.24
+    },
+    {
+     "w": "your",
+     "start": 0.32,
+     "end": 0.4
+    },
+    {
+     "w": "car's",
+     "start": 0.48,
+     "end": 0.8
+    },
+    {
+     "w": "wheels",
+     "start": 0.84,
+     "end": 1.28
+    },
+    {
+     "w": "spins",
+     "start": 1.36,
+     "end": 1.68
+    },
+    {
+     "w": "faster",
+     "start": 1.76,
+     "end": 2.24
+    },
+    {
+     "w": "every",
+     "start": 2.4,
+     "end": 2.72
+    },
+    {
+     "w": "time",
+     "start": 2.84,
+     "end": 2.96
+    },
+    {
+     "w": "you",
+     "start": 3.04,
+     "end": 3.12
+    },
+    {
+     "w": "turn.",
+     "start": 3.32,
+     "end": 3.76
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.954,
+   "end": 8.391,
+   "text": "But one engine turns both wheels. So how can one spin faster?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.954,
+     "end": 4.113
+    },
+    {
+     "w": "one",
+     "start": 4.273,
+     "end": 4.433
+    },
+    {
+     "w": "engine",
+     "start": 4.513,
+     "end": 4.833
+    },
+    {
+     "w": "turns",
+     "start": 4.913,
+     "end": 5.313
+    },
+    {
+     "w": "both",
+     "start": 5.433,
+     "end": 5.553
+    },
+    {
+     "w": "wheels.",
+     "start": 5.633,
+     "end": 6.323
+    },
+    {
+     "w": "So",
+     "start": 6.443,
+     "end": 6.563
+    },
+    {
+     "w": "how",
+     "start": 6.803,
+     "end": 6.963
+    },
+    {
+     "w": "can",
+     "start": 7.083,
+     "end": 7.203
+    },
+    {
+     "w": "one",
+     "start": 7.283,
+     "end": 7.443
+    },
+    {
+     "w": "spin",
+     "start": 7.523,
+     "end": 7.763
+    },
+    {
+     "w": "faster?",
+     "start": 7.843,
+     "end": 8.563
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.741,
+   "end": 14.252,
+   "text": "So small gears sit between them. The outer wheel rolls farther, so they let it spin faster.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.741,
+     "end": 8.897
+    },
+    {
+     "w": "small",
+     "start": 8.977,
+     "end": 9.297
+    },
+    {
+     "w": "gears",
+     "start": 9.377,
+     "end": 9.697
+    },
+    {
+     "w": "sit",
+     "start": 9.777,
+     "end": 9.937
+    },
+    {
+     "w": "between",
+     "start": 10.137,
+     "end": 10.337
+    },
+    {
+     "w": "them.",
+     "start": 10.457,
+     "end": 10.751
+    },
+    {
+     "w": "The",
+     "start": 10.867,
+     "end": 11.027
+    },
+    {
+     "w": "outer",
+     "start": 11.147,
+     "end": 11.267
+    },
+    {
+     "w": "wheel",
+     "start": 11.347,
+     "end": 11.587
+    },
+    {
+     "w": "rolls",
+     "start": 11.667,
+     "end": 11.907
+    },
+    {
+     "w": "farther,",
+     "start": 12.067,
+     "end": 12.707
+    },
+    {
+     "w": "so",
+     "start": 12.787,
+     "end": 12.867
+    },
+    {
+     "w": "they",
+     "start": 12.947,
+     "end": 13.027
+    },
+    {
+     "w": "let",
+     "start": 13.067,
+     "end": 13.107
+    },
+    {
+     "w": "it",
+     "start": 13.187,
+     "end": 13.267
+    },
+    {
+     "w": "spin",
+     "start": 13.387,
+     "end": 13.507
+    },
+    {
+     "w": "faster.",
+     "start": 13.667,
+     "end": 14.387
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.602,
+   "end": 19.779,
+   "text": "But the push goes to the easiest wheel. On ice, one wheel spins and takes it all.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.602,
+     "end": 14.73
+    },
+    {
+     "w": "the",
+     "start": 14.77,
+     "end": 14.81
+    },
+    {
+     "w": "push",
+     "start": 14.89,
+     "end": 15.13
+    },
+    {
+     "w": "goes",
+     "start": 15.21,
+     "end": 15.45
+    },
+    {
+     "w": "to",
+     "start": 15.53,
+     "end": 15.61
+    },
+    {
+     "w": "the",
+     "start": 15.65,
+     "end": 15.69
+    },
+    {
+     "w": "easiest",
+     "start": 15.85,
+     "end": 16.25
+    },
+    {
+     "w": "wheel.",
+     "start": 16.33,
+     "end": 16.792
+    },
+    {
+     "w": "On",
+     "start": 16.89,
+     "end": 17.05
+    },
+    {
+     "w": "ice,",
+     "start": 17.13,
+     "end": 17.77
+    },
+    {
+     "w": "one",
+     "start": 17.85,
+     "end": 17.93
+    },
+    {
+     "w": "wheel",
+     "start": 18.01,
+     "end": 18.17
+    },
+    {
+     "w": "spins",
+     "start": 18.25,
+     "end": 18.73
+    },
+    {
+     "w": "and",
+     "start": 18.85,
+     "end": 18.97
+    },
+    {
+     "w": "takes",
+     "start": 19.13,
+     "end": 19.29
+    },
+    {
+     "w": "it",
+     "start": 19.33,
+     "end": 19.37
+    },
+    {
+     "w": "all.",
+     "start": 19.45,
+     "end": 19.93
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.129,
+   "end": 25.975,
+   "text": "So makers add a limited slip. Clutch plates link the wheels, so the grippy one still gets pushed.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.129,
+     "end": 20.339
+    },
+    {
+     "w": "makers",
+     "start": 20.419,
+     "end": 20.819
+    },
+    {
+     "w": "add",
+     "start": 20.899,
+     "end": 21.059
+    },
+    {
+     "w": "a",
+     "start": 21.139,
+     "end": 21.219
+    },
+    {
+     "w": "limited",
+     "start": 21.299,
+     "end": 21.619
+    },
+    {
+     "w": "slip.",
+     "start": 21.779,
+     "end": 22.229
+    },
+    {
+     "w": "Clutch",
+     "start": 22.359,
+     "end": 22.599
+    },
+    {
+     "w": "plates",
+     "start": 22.679,
+     "end": 22.919
+    },
+    {
+     "w": "link",
+     "start": 22.999,
+     "end": 23.159
+    },
+    {
+     "w": "the",
+     "start": 23.239,
+     "end": 23.319
+    },
+    {
+     "w": "wheels,",
+     "start": 23.399,
+     "end": 23.959
+    },
+    {
+     "w": "so",
+     "start": 24.039,
+     "end": 24.119
+    },
+    {
+     "w": "the",
+     "start": 24.159,
+     "end": 24.199
+    },
+    {
+     "w": "grippy",
+     "start": 24.279,
+     "end": 24.519
+    },
+    {
+     "w": "one",
+     "start": 24.599,
+     "end": 24.759
+    },
+    {
+     "w": "still",
+     "start": 24.919,
+     "end": 25.159
+    },
+    {
+     "w": "gets",
+     "start": 25.239,
+     "end": 25.399
+    },
+    {
+     "w": "pushed.",
+     "start": 25.479,
+     "end": 26.119
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.325,
+   "end": 30.727,
+   "text": "But a wheel lifted into the air spins freely, and the car stays stuck.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.325,
+     "end": 26.485
+    },
+    {
+     "w": "a",
+     "start": 26.525,
+     "end": 26.565
+    },
+    {
+     "w": "wheel",
+     "start": 26.645,
+     "end": 26.965
+    },
+    {
+     "w": "lifted",
+     "start": 27.085,
+     "end": 27.285
+    },
+    {
+     "w": "into",
+     "start": 27.365,
+     "end": 27.525
+    },
+    {
+     "w": "the",
+     "start": 27.605,
+     "end": 27.685
+    },
+    {
+     "w": "air",
+     "start": 27.765,
+     "end": 28.085
+    },
+    {
+     "w": "spins",
+     "start": 28.165,
+     "end": 28.485
+    },
+    {
+     "w": "freely,",
+     "start": 28.645,
+     "end": 29.285
+    },
+    {
+     "w": "and",
+     "start": 29.325,
+     "end": 29.365
+    },
+    {
+     "w": "the",
+     "start": 29.445,
+     "end": 29.485
+    },
+    {
+     "w": "car",
+     "start": 29.525,
+     "end": 29.765
+    },
+    {
+     "w": "stays",
+     "start": 29.925,
+     "end": 30.165
+    },
+    {
+     "w": "stuck.",
+     "start": 30.245,
+     "end": 30.885
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.077,
+   "end": 35.801,
+   "text": "So off-road cars use a locking differential. It splits the push fifty-fifty.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.077,
+     "end": 31.317
+    },
+    {
+     "w": "off-road",
+     "start": 31.557,
+     "end": 31.957
+    },
+    {
+     "w": "cars",
+     "start": 32.117,
+     "end": 32.277
+    },
+    {
+     "w": "use",
+     "start": 32.357,
+     "end": 32.517
+    },
+    {
+     "w": "a",
+     "start": 32.557,
+     "end": 32.597
+    },
+    {
+     "w": "locking",
+     "start": 32.677,
+     "end": 32.997
+    },
+    {
+     "w": "differential.",
+     "start": 33.077,
+     "end": 33.897
+    },
+    {
+     "w": "It",
+     "start": 33.977,
+     "end": 34.057
+    },
+    {
+     "w": "splits",
+     "start": 34.097,
+     "end": 34.377
+    },
+    {
+     "w": "the",
+     "start": 34.457,
+     "end": 34.537
+    },
+    {
+     "w": "push",
+     "start": 34.697,
+     "end": 34.857
+    },
+    {
+     "w": "fifty-fifty.",
+     "start": 35.017,
+     "end": 35.977
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.151,
+   "end": 41.428,
+   "text": "But locked wheels cannot differ, so on a road a tire would drag in every turn.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.151,
+     "end": 36.305
+    },
+    {
+     "w": "locked",
+     "start": 36.385,
+     "end": 36.705
+    },
+    {
+     "w": "wheels",
+     "start": 36.785,
+     "end": 37.105
+    },
+    {
+     "w": "cannot",
+     "start": 37.185,
+     "end": 37.505
+    },
+    {
+     "w": "differ,",
+     "start": 37.585,
+     "end": 38.215
+    },
+    {
+     "w": "so",
+     "start": 38.295,
+     "end": 38.535
+    },
+    {
+     "w": "on",
+     "start": 38.615,
+     "end": 38.775
+    },
+    {
+     "w": "a",
+     "start": 38.815,
+     "end": 38.855
+    },
+    {
+     "w": "road",
+     "start": 38.935,
+     "end": 39.255
+    },
+    {
+     "w": "a",
+     "start": 39.335,
+     "end": 39.415
+    },
+    {
+     "w": "tire",
+     "start": 39.495,
+     "end": 39.815
+    },
+    {
+     "w": "would",
+     "start": 39.935,
+     "end": 40.055
+    },
+    {
+     "w": "drag",
+     "start": 40.255,
+     "end": 40.455
+    },
+    {
+     "w": "in",
+     "start": 40.535,
+     "end": 40.615
+    },
+    {
+     "w": "every",
+     "start": 40.695,
+     "end": 40.935
+    },
+    {
+     "w": "turn.",
+     "start": 41.015,
+     "end": 41.655
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.778,
+   "end": 47.243,
+   "text": "So new cars use sensors. They brake the spinning wheel, so the push moves to the grippy one.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.778,
+     "end": 42.018
+    },
+    {
+     "w": "new",
+     "start": 42.258,
+     "end": 42.418
+    },
+    {
+     "w": "cars",
+     "start": 42.498,
+     "end": 42.818
+    },
+    {
+     "w": "use",
+     "start": 42.898,
+     "end": 43.058
+    },
+    {
+     "w": "sensors.",
+     "start": 43.098,
+     "end": 43.958
+    },
+    {
+     "w": "They",
+     "start": 44.038,
+     "end": 44.118
+    },
+    {
+     "w": "brake",
+     "start": 44.158,
+     "end": 44.358
+    },
+    {
+     "w": "the",
+     "start": 44.438,
+     "end": 44.478
+    },
+    {
+     "w": "spinning",
+     "start": 44.518,
+     "end": 44.918
+    },
+    {
+     "w": "wheel,",
+     "start": 45.078,
+     "end": 45.318
+    },
+    {
+     "w": "so",
+     "start": 45.398,
+     "end": 45.478
+    },
+    {
+     "w": "the",
+     "start": 45.558,
+     "end": 45.638
+    },
+    {
+     "w": "push",
+     "start": 45.718,
+     "end": 46.038
+    },
+    {
+     "w": "moves",
+     "start": 46.118,
+     "end": 46.358
+    },
+    {
+     "w": "to",
+     "start": 46.398,
+     "end": 46.438
+    },
+    {
+     "w": "the",
+     "start": 46.478,
+     "end": 46.518
+    },
+    {
+     "w": "grippy",
+     "start": 46.598,
+     "end": 46.918
+    },
+    {
+     "w": "one.",
+     "start": 47.038,
+     "end": 47.398
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.593,
+   "end": 51.292,
+   "text": "Follow along, because next we are building frozen smoke.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.593,
+     "end": 47.911
+    },
+    {
+     "w": "along,",
+     "start": 48.151,
+     "end": 48.551
+    },
+    {
+     "w": "because",
+     "start": 48.711,
+     "end": 48.871
+    },
+    {
+     "w": "next",
+     "start": 48.951,
+     "end": 49.351
+    },
+    {
+     "w": "we",
+     "start": 49.511,
+     "end": 49.591
+    },
+    {
+     "w": "are",
+     "start": 49.671,
+     "end": 49.751
+    },
+    {
+     "w": "building",
+     "start": 49.911,
+     "end": 50.071
+    },
+    {
+     "w": "frozen",
+     "start": 50.231,
+     "end": 50.631
+    },
+    {
+     "w": "smoke.",
+     "start": 50.791,
+     "end": 51.431
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.642,
+   "end": 57.112,
+   "text": "The wheels differ because the gears between them spin. One gains speed, the other loses it.",
+   "words": [
+    {
+     "w": "The",
+     "start": 51.642,
+     "end": 51.774
+    },
+    {
+     "w": "wheels",
+     "start": 51.814,
+     "end": 52.094
+    },
+    {
+     "w": "differ",
+     "start": 52.174,
+     "end": 52.494
+    },
+    {
+     "w": "because",
+     "start": 52.574,
+     "end": 52.894
+    },
+    {
+     "w": "the",
+     "start": 52.934,
+     "end": 52.974
+    },
+    {
+     "w": "gears",
+     "start": 53.054,
+     "end": 53.374
+    },
+    {
+     "w": "between",
+     "start": 53.574,
+     "end": 53.774
+    },
+    {
+     "w": "them",
+     "start": 53.894,
+     "end": 54.014
+    },
+    {
+     "w": "spin.",
+     "start": 54.094,
+     "end": 54.642
+    },
+    {
+     "w": "One",
+     "start": 54.824,
+     "end": 54.984
+    },
+    {
+     "w": "gains",
+     "start": 55.064,
+     "end": 55.304
+    },
+    {
+     "w": "speed,",
+     "start": 55.504,
+     "end": 56.024
+    },
+    {
+     "w": "the",
+     "start": 56.064,
+     "end": 56.104
+    },
+    {
+     "w": "other",
+     "start": 56.184,
+     "end": 56.424
+    },
+    {
+     "w": "loses",
+     "start": 56.504,
+     "end": 56.824
+    },
+    {
+     "w": "it.",
+     "start": 56.904,
+     "end": 57.304
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.462,
+   "end": 62.605,
+   "text": "In a quarter turn, the outer wheel rolls over two meters farther, as tall as a door.",
+   "words": [
+    {
+     "w": "In",
+     "start": 57.462,
+     "end": 57.565
+    },
+    {
+     "w": "a",
+     "start": 57.618,
+     "end": 57.672
+    },
+    {
+     "w": "quarter",
+     "start": 57.725,
+     "end": 57.965
+    },
+    {
+     "w": "turn,",
+     "start": 58.045,
+     "end": 58.605
+    },
+    {
+     "w": "the",
+     "start": 58.685,
+     "end": 58.765
+    },
+    {
+     "w": "outer",
+     "start": 58.885,
+     "end": 59.005
+    },
+    {
+     "w": "wheel",
+     "start": 59.085,
+     "end": 59.245
+    },
+    {
+     "w": "rolls",
+     "start": 59.325,
+     "end": 59.565
+    },
+    {
+     "w": "over",
+     "start": 59.645,
+     "end": 59.965
+    },
+    {
+     "w": "two",
+     "start": 60.045,
+     "end": 60.125
+    },
+    {
+     "w": "meters",
+     "start": 60.205,
+     "end": 60.525
+    },
+    {
+     "w": "farther,",
+     "start": 60.605,
+     "end": 61.215
+    },
+    {
+     "w": "as",
+     "start": 61.335,
+     "end": 61.455
+    },
+    {
+     "w": "tall",
+     "start": 61.535,
+     "end": 61.775
+    },
+    {
+     "w": "as",
+     "start": 61.815,
+     "end": 61.855
+    },
+    {
+     "w": "a",
+     "start": 61.935,
+     "end": 62.095
+    },
+    {
+     "w": "door.",
+     "start": 62.295,
+     "end": 62.655
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.955,
+   "end": 66.322,
+   "text": "And congrats, you just built a car differential yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.955,
+     "end": 63.115
+    },
+    {
+     "w": "congrats,",
+     "start": 63.195,
+     "end": 64.075
+    },
+    {
+     "w": "you",
+     "start": 64.155,
+     "end": 64.235
+    },
+    {
+     "w": "just",
+     "start": 64.315,
+     "end": 64.475
+    },
+    {
+     "w": "built",
+     "start": 64.555,
+     "end": 64.635
+    },
+    {
+     "w": "a",
+     "start": 64.715,
+     "end": 64.795
+    },
+    {
+     "w": "car",
+     "start": 64.875,
+     "end": 64.955
+    },
+    {
+     "w": "differential",
+     "start": 65.035,
+     "end": 65.595
+    },
+    {
+     "w": "yourself.",
+     "start": 65.715,
+     "end": 66.475
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.672,
+   "end": 71.401,
+   "text": "And a simple differential is a group project. The laziest wheel gets all the effort.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.672,
+     "end": 66.781
+    },
+    {
+     "w": "a",
+     "start": 66.821,
+     "end": 66.861
+    },
+    {
+     "w": "simple",
+     "start": 66.941,
+     "end": 67.181
+    },
+    {
+     "w": "differential",
+     "start": 67.261,
+     "end": 67.901
+    },
+    {
+     "w": "is",
+     "start": 67.981,
+     "end": 68.061
+    },
+    {
+     "w": "a",
+     "start": 68.101,
+     "end": 68.141
+    },
+    {
+     "w": "group",
+     "start": 68.221,
+     "end": 68.461
+    },
+    {
+     "w": "project.",
+     "start": 68.741,
+     "end": 69.032
+    },
+    {
+     "w": "The",
+     "start": 69.091,
+     "end": 69.251
+    },
+    {
+     "w": "laziest",
+     "start": 69.331,
+     "end": 69.811
+    },
+    {
+     "w": "wheel",
+     "start": 69.891,
+     "end": 70.131
+    },
+    {
+     "w": "gets",
+     "start": 70.211,
+     "end": 70.531
+    },
+    {
+     "w": "all",
+     "start": 70.611,
+     "end": 70.691
+    },
+    {
+     "w": "the",
+     "start": 70.771,
+     "end": 70.851
+    },
+    {
+     "w": "effort.",
+     "start": 70.931,
+     "end": 71.571
+    }
+   ]
+  }
+ ]
+}

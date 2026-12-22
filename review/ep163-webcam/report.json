@@ -1,0 +1,234 @@
+{
+ "slug": "ep163-webcam",
+ "kit": "webcam",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "One of the first webcams watched a coffee pot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "At a lab, people walked to the coffee room, and the pot was often empty. So how do you check from your desk?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So they pointed a camera at the pot. A computer turned the picture into numbers, and a program showed it on anyone's screen.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the picture was tiny, 128 by 128 grey dots, and it changed about three times a minute.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "That was fine. The coffee was grey too, and a pot fills slowly.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the picture stayed on the lab's network, so it could have been forgotten.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "Two years later, two colleagues put it on the Web, and anyone could watch the pot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But after almost ten years, the camera was switched off.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the coffee machine was sold on eBay, and a German news website bought it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building camera autofocus.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A camera watches the pot, and a program shows the picture on your screen.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "People loaded its picture more than a million times. In the end, the machine sold for 3,350 pounds.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a webcam yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And not one person watching ever got a cup of coffee.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.47,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/202",
+   "mix_lines_off": [
+    "L 4 1 diff  | But the picture was tiny. 128 by 128 gray dots. And it changed about three times a minute.",
+    "L 5 1 diff  | That was fine. The coffee was grey too, and a pot fell slowly.",
+    "L12 1 diff  | People loaded its picture more than a million times. In the end, the machine sold for £3,350."
+   ],
+   "size_mb": 11.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "من أوائل كاميرات الويب كانت تراقب ماكينة قهوة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الناس يمشون لغرفة القهوة، ومرات يلقون الإبريق فاضي. كيف تعرف من مكتبك؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فوجّهوا كاميرا على الإبريق. كمبيوتر حوّل الصورة لأرقام، وبرنامج عرضها على أي شاشة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الصورة صغيرة ورمادية، وما تتغيّر إلا ثلاث مرات في الدقيقة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "وكان هذا كفاية، لأن القهوة رمادية بعد، والإبريق يمتلي ببطء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الصورة بقيت في شبكة المعمل، عشان كذا ممكن الناس تنساها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "بعد سنتين، زميلين حطّوها على الويب، فصار أي واحد يشوف الإبريق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس بعد حوالي عشر سنين، طفوا الكاميرا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فانباعت ماكينة القهوة في مزاد، واشتراها موقع أخبار ألماني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني التركيز التلقائي للكاميرا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "كاميرا تراقب الإبريق، وبرنامج يعرض الصورة على شاشتك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "حمّل الناس صورته أكثر من مليون مرة. وانباعت الماكينة بثلاثة آلاف وثلاثمية وخمسين جنيه إسترليني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كاميرا ويب بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ولا واحد من المشاهدين شرب فنجان قهوة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.73,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.9,
+   "cover": true
+  }
+ }
+}

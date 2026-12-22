@@ -1,0 +1,170 @@
+{
+ "title": "Work",
+ "slow_take": true,
+ "word": {
+  "full": "Business",
+  "parts": [
+   "Busi",
+   "ness"
+  ],
+  "say": [
+   "BIZ",
+   "nis"
+  ],
+  "tts": [
+   "Biz",
+   "ness"
+  ],
+  "slow": "Biz... ness.",
+  "mean": "تجارة",
+  "ar": {
+   "ma": "بزنس",
+   "pa": "بزنس"
+  }
+ },
+ "en": [
+  [
+   "I have a meeting.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Can you help me?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "What time do we start?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "See you tomorrow!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Business",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Business ma fihach Z, walakin kaytnt9 b Z! Kifach? Bqa 7ta l-akhir!",
+    "Business ما فيهاش Z، ولكن كتنطق ب Z! كيفاش؟ بقا حتى للآخر!",
+    "Business has no Z, but it is said with a Z! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "تجارة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "3ndi ijtima3.",
+    "عندي اجتماع."
+   ],
+   [
+    "T9dar t3awnni?",
+    "تقدر تعاوني؟"
+   ],
+   [
+    "F ina sa3a kanbdaw?",
+    "ف أي ساعة كنبداو؟"
+   ],
+   [
+    "Nchoufk ghedda!",
+    "نشوفك غدا!"
+   ],
+   [
+    "Khdma mzyana lyoum!",
+    "خدمة مزيانة اليوم!"
+   ]
+  ],
+  "ph5": [
+   "Good job today!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "She has a small business.",
+   "hot": [
+    4
+   ],
+   "dz": "3andha business sghir.",
+   "ar": "عندها بزنس صغير."
+  },
+  "ah": [
+   "بيز",
+   "نس"
+  ],
+  "mean": "تجارة",
+  "hookq": "فين الZ؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Business ma fiha Z, bas btinlafez b Z! Keef? Dallak la-akher!",
+    "Business ما فيها Z، بس بتنلفظ ب Z! كيف؟ ضلك للآخر!",
+    "Business has no Z, but it is said with a Z! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "تجارة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "3indi ijtima3.",
+    "عندي اجتماع."
+   ],
+   [
+    "Btiqdar tisa3dni?",
+    "بتقدر تساعدني؟"
+   ],
+   [
+    "Be-ay sa3a mnibda?",
+    "بأي ساعة منبدأ؟"
+   ],
+   [
+    "Bashufak bukra!",
+    "بشوفك بكرة!"
+   ],
+   [
+    "Shaghl helu el-yom!",
+    "شغل حلو اليوم!"
+   ]
+  ],
+  "ph5": [
+   "Good job today!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "She has a small business.",
+   "hot": [
+    4
+   ],
+   "dz": "3indha business zghir.",
+   "ar": "عندها بزنس زغير."
+  },
+  "ah": [
+   "بيز",
+   "نس"
+  ],
+  "mean": "تجارة",
+  "hookq": "وين الZ؟",
+  "stay": "ضلك للآخر!"
+ }
+}

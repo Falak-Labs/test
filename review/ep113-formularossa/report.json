@@ -1,0 +1,242 @@
+{
+ "slug": "ep113-formularossa",
+ "kit": "formularossa",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] Y'all, this roller coaster makes you wear... safety goggles.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] It hits two-forty in under five seconds! So what are the goggles for?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] No hill could do that, so a catapult flings it, like a jet off a ship.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] But pulling that hard needs more power than the wires can give!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] So pumps squeeze oil into tanks of gas, like winding a giant spring.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] But the train can't stay hooked on. It has to fly free!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] So a little cart underneath pulls it, then lets go at full speed.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] But stopping from two-forty? Normal brakes would glow red-hot!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] So magnets slow it down... without even touching.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] Hit follow, 'cause next we're building a soda can that's stronger when it's full.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] The answer? Desert sand and bugs! [chuckles] At two-forty, even one fly hurts.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] Zero to two-forty in four point nine seconds: a Guinness World Record.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] And congrats, you just built Formula Rossa yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] Zero to two-forty in five seconds... [laughs harder] and the drive-thru line hasn't moved.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.1,
+   "lufs": -13.9,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "24/170",
+   "mix_lines_off": [
+    "L 1 1 diff  | Yo, this roller coaster makes you wear safety goggles.",
+    "L 2 4 diff  | It's 240 in under 5 seconds! So what are the goggles for?",
+    "L 5 1 diff  | So pump squeeze oil into tanks of gas, like winding a giant spring.",
+    "L 7 1 diff  | So a little cart underneath pulls it, then let's go at full speed.",
+    "L 8 4 diff  | But stopping from 240? Normal breaks with glow red hot.",
+    "L 9 1 diff  | So magnet slow it down without even touching",
+    "L10 1 diff  | Hit follow, cause next we're building a soda can that's stronger when it's full.",
+    "L11 2 diff  | The answer? Desert sand and bugs? At 240 even one fly hurts.",
+    "L12 5 diff  | 0-240 in 4.9 seconds, a Guinness World Record.",
+    "L13 1 diff  | And congrats, you just built Formula Rosa yourself.",
+    "L14 3 diff  | Zero to 240 in five seconds and the drive-through line hasn't moved!"
+   ],
+   "size_mb": 15.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] يا جماعة، قطار الموت هذا في أبوظبي يلبّسك... نظارات حماية!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] يوصل ميتين وأربعين بأقل من خمس ثواني! طيب ليش النظارات؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] ولا طلعة تعطيه هالسرعة، فينقذف مثل طيارة من حاملة طائرات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] بس سحبة بهالقوة تبي كهربا أكثر من اللي تعطيها الأسلاك!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] فمضخات تعبّي زيت في خزانات غاز، مثل اللي يضغط زنبرك عملاق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] بس القطار ما يقدر يظل مربوط بالكيبل، لازم يطير حر!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] فعربية صغيرة تحته تسحبه، وتفكّه وهو في أقصى سرعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] بس كيف توقّف من هالسرعة؟ الفرامل العادية بتحمر!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] فمغناطيسات تهدّيه... بدون ما تلمسه!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] اضغط متابعة، لأن الجاي بنبني علبة غازي، وهي مليانة أقوى منها فاضية!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] الجواب؟ رمل الصحرا والحشرات! [chuckles] على ميتين وأربعين، حتى الذبانة توجع!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] من صفر لميتين وأربعين، في أربعة فاصلة تسعة ثانية: رقم قياسي في غينيس!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] ومبروك، كذا سويت لك فورمولا روسا بيدك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] خمس ثواني ويوصل ميتين وأربعين... [laughs harder] واللي قدامك عند الإشارة، للحين يطالع جواله!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.77,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 15.3,
+   "cover": true
+  }
+ }
+}

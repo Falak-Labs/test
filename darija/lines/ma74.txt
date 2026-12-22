@@ -1,0 +1,12 @@
+# Yallah Say, episode 74 (ma): five phrases, quiz, hard word (River) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | River: V ماشي F! كيفاش؟ بقا حتى للآخر!
+T | p01t | كنعوم فيه!
+T | p02t | كبير بزاف!
+T | p03t | شوف الما!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | River.
+T | w6 | Good job! River!
+T | v2 | كنتساراو حدا الواد.
+T | Tsl | Riv... er.

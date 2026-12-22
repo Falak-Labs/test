@@ -1,0 +1,232 @@
+{
+ "slug": "ep148-tapexray",
+ "kit": "tapexray",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Peel a roll of sticky tape in a vacuum and it flashes X-rays.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But tape is just plastic and glue. How can it make X-rays?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So look at the peel. Electrons, tiny bits of electricity, jump from the roll to the sticky side, giving off X-rays.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a steady pull should give a steady glow. Why does the tape flash?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the tape sticks, then slips, again and again. Each slip sends a burst of electrons across.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a flash that short is gone before you blink. How do you know?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the scientists used it. The flashes could take an X-ray picture of a finger.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But in normal air, there are no X-rays. So where did they peel it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the team peeled it in a vacuum, a chamber with the air pumped out. There, the X-rays showed up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a dash cam.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Tape makes X-rays because electrons jump across the peel.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Each flash lasts about a billionth of a second. The first clear tape came in 1930, from Richard Drew.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built sticky tape yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And at your desk, it makes no X-rays. It only hides the end of the roll.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.4,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/210",
+   "mix_lines_off": [
+    "L 4 1 diff  | But a steady pole should give a steady glow. Why does the tape flash?"
+   ],
+   "size_mb": 12.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الشريط اللاصق يطلع أشعة إكس لما تقشره في مكان ما فيه هوا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الشريط مجرد بلاستيك وصمغ. كيف يطلع أشعة إكس؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فشوف التقشير. الإلكترونات، وهي حبيبات كهرباء صغيرة، تقفز من الرول للجهة اللاصقة وتطلع أشعة إكس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس السحب الهادي يعطي نور هادي. ليش يطلع ومضات؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالشريط يلتصق وينزلق، مرة بعد مرة. وكل انزلاق يرسل دفعة إلكترونات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الومضة أسرع من رمشة عين. كيف تعرف؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فاستخدمها العلماء، وكانت قوية تكفي عشان تصوّر إصبع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس في الهوا العادي ما فيه أشعة إكس. وين قشروه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فقشروه داخل غرفة طلعوا منها الهوا. وهناك بس ظهرت الأشعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كاميرا السيارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الشريط يطلع الأشعة لأن الإلكترونات تقفز وقت التقشير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "كل ومضة جزء من مليار من الثانية. وأول شريط شفاف جاء سنة ألف وتسعمية وثلاثين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت شريط لاصق بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعلى مكتبك ما يطلع أشعة. بس يخبي طرف الرول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.03,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.6,
+   "cover": true
+  }
+ }
+}

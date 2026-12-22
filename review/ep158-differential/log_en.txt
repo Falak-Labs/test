@@ -1,0 +1,13 @@
+differential: 74.50s, 2235 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/differential/cover.png: ['CAR', 'DIFFERENTIAL'] (frame 0 of the video)
+video done in 344s
+audio done
+final out/differential/differential_final.mp4
+QA  duration 74.50s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2235
+QA sheet out/differential/qa_sheet.png

@@ -1,0 +1,235 @@
+{
+ "slug": "ep199-abs",
+ "kit": "abs",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Stomp on the brakes on a wet road and the pedal shakes under your foot.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So is the car broken, or is it doing that on purpose?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So it is on purpose. A locked wheel slides like a hockey puck, and it cannot steer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the car cannot see the wheels, so how does it know one is about to lock?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So each wheel has a small sensor that counts how fast it turns, and a computer watches all four.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But if one wheel slows much faster than the car, it is about to lock. What then?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a valve in that wheel's brake line lets a little pressure go, and the wheel spins up again.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But now that wheel brakes less, and the car still needs to stop.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a pump pushes the pressure back, and the valve lets it go again. Some systems do this fifteen times a second.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the tiny tag that finds your lost keys.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The pedal shakes because valves are opening and closing under your foot. The shaking means it is working.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "And the car keeps steering while it stops, because the wheels keep turning.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built anti-lock brakes yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know the pedal is not scared. It just brakes faster than any human could.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.63,
+   "lufs": -14.0,
+   "peak": -1.7,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/222",
+   "mix_lines_off": [
+    "L 7 1 diff  | So a valve in that wheels brake line lets a little pressure go and the wheel spins up again.",
+    "L 8 1 diff  | But now that wheel breaks less and the car still needs to stop.",
+    "L 9 1 diff  | So a pump pushes the pressure back and the valve lets it go again. Some systems do this 15 times a second.",
+    "L14 1 diff  | Now you know, the pedal is not scared. It just breaks faster than any human could."
+   ],
+   "size_mb": 11.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "لو دست فرامل قوية على شارع مبلول الدواسة ترجف تحت رجلك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، السيارة خربانة، ولا تسويها عن قصد؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "لا، عن قصد. الكفر اللي يقفل يتزحلق، والكفر اللي يتزحلق ما يلف بالسيارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس السيارة ما تشوف الكفرات، فكيف تعرف إن واحد بيقفل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فكل كفر عنده حساس صغير يحسب سرعة لفته، والكمبيوتر يراقب الأربعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو كفر بطأ فجأة أكثر من السيارة، معناها بيقفل. وش يصير؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فصمام في خط الفرامل حقه يفك شوية ضغط، والكفر يرجع يلف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس كذا الكفر يفرمل أقل، والسيارة لازم توقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فمضخة ترجع الضغط، والصمام يفكه مرة ثانية. بعض الأنظمة تسويها خمستعش مرة بالثانية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني القطعة الصغيرة اللي تلقى مفاتيحك الضايعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الدواسة ترجف لأن الصمامات تفتح وتسكر تحت رجلك. والرجفة معناها إنه شغال.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "والسيارة تقدر تلف وهي توقف، لأن الكفرات ما وقفت تلف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت فرامل ضد الانغلاق بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "والدواسة مو خايفة، بس تضغط الفرامل أسرع من أي إنسان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.8,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.0,
+   "cover": true
+  }
+ }
+}

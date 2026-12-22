@@ -1,0 +1,1278 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 72.558,
+ "words": 231,
+ "words_per_sec": 3.18,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.909,
+   "text": "A barcode never holds the price of the thing you buy.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.105
+    },
+    {
+     "w": "barcode",
+     "start": 0.385,
+     "end": 0.665
+    },
+    {
+     "w": "never",
+     "start": 0.745,
+     "end": 0.985
+    },
+    {
+     "w": "holds",
+     "start": 1.065,
+     "end": 1.305
+    },
+    {
+     "w": "the",
+     "start": 1.385,
+     "end": 1.465
+    },
+    {
+     "w": "price",
+     "start": 1.545,
+     "end": 1.865
+    },
+    {
+     "w": "of",
+     "start": 1.905,
+     "end": 1.945
+    },
+    {
+     "w": "the",
+     "start": 2.025,
+     "end": 2.065
+    },
+    {
+     "w": "thing",
+     "start": 2.105,
+     "end": 2.265
+    },
+    {
+     "w": "you",
+     "start": 2.345,
+     "end": 2.425
+    },
+    {
+     "w": "buy.",
+     "start": 2.505,
+     "end": 3.065
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.259,
+   "end": 5.756,
+   "text": "So how does the till know what to charge you?",
+   "words": [
+    {
+     "w": "So",
+     "start": 3.259,
+     "end": 3.485
+    },
+    {
+     "w": "how",
+     "start": 3.725,
+     "end": 3.885
+    },
+    {
+     "w": "does",
+     "start": 3.965,
+     "end": 4.045
+    },
+    {
+     "w": "the",
+     "start": 4.125,
+     "end": 4.205
+    },
+    {
+     "w": "till",
+     "start": 4.285,
+     "end": 4.525
+    },
+    {
+     "w": "know",
+     "start": 4.605,
+     "end": 4.765
+    },
+    {
+     "w": "what",
+     "start": 4.845,
+     "end": 4.925
+    },
+    {
+     "w": "to",
+     "start": 5.005,
+     "end": 5.085
+    },
+    {
+     "w": "charge",
+     "start": 5.165,
+     "end": 5.405
+    },
+    {
+     "w": "you?",
+     "start": 5.485,
+     "end": 5.885
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.106,
+   "end": 11.756,
+   "text": "So the stripes hold only a product number, and the shop's computer looks it up, like a name in your contacts.",
+   "words": [
+    {
+     "w": "So",
+     "start": 6.106,
+     "end": 6.266
+    },
+    {
+     "w": "the",
+     "start": 6.306,
+     "end": 6.346
+    },
+    {
+     "w": "stripes",
+     "start": 6.426,
+     "end": 6.746
+    },
+    {
+     "w": "hold",
+     "start": 6.826,
+     "end": 7.066
+    },
+    {
+     "w": "only",
+     "start": 7.146,
+     "end": 7.386
+    },
+    {
+     "w": "a",
+     "start": 7.426,
+     "end": 7.466
+    },
+    {
+     "w": "product",
+     "start": 7.546,
+     "end": 7.866
+    },
+    {
+     "w": "number,",
+     "start": 7.946,
+     "end": 8.506
+    },
+    {
+     "w": "and",
+     "start": 8.586,
+     "end": 8.666
+    },
+    {
+     "w": "the",
+     "start": 8.706,
+     "end": 8.746
+    },
+    {
+     "w": "shop's",
+     "start": 8.826,
+     "end": 9.066
+    },
+    {
+     "w": "computer",
+     "start": 9.306,
+     "end": 9.546
+    },
+    {
+     "w": "looks",
+     "start": 9.666,
+     "end": 9.786
+    },
+    {
+     "w": "it",
+     "start": 9.826,
+     "end": 9.866
+    },
+    {
+     "w": "up,",
+     "start": 9.946,
+     "end": 10.346
+    },
+    {
+     "w": "like",
+     "start": 10.426,
+     "end": 10.506
+    },
+    {
+     "w": "a",
+     "start": 10.586,
+     "end": 10.626
+    },
+    {
+     "w": "name",
+     "start": 10.666,
+     "end": 10.826
+    },
+    {
+     "w": "in",
+     "start": 10.866,
+     "end": 10.906
+    },
+    {
+     "w": "your",
+     "start": 10.946,
+     "end": 10.986
+    },
+    {
+     "w": "contacts.",
+     "start": 11.066,
+     "end": 11.866
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.106,
+   "end": 16.792,
+   "text": "But a computer cannot read ink, so how do stripes turn into digits?",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.106,
+     "end": 12.249
+    },
+    {
+     "w": "a",
+     "start": 12.276,
+     "end": 12.302
+    },
+    {
+     "w": "computer",
+     "start": 12.329,
+     "end": 12.809
+    },
+    {
+     "w": "cannot",
+     "start": 12.889,
+     "end": 13.289
+    },
+    {
+     "w": "read",
+     "start": 13.369,
+     "end": 13.529
+    },
+    {
+     "w": "ink,",
+     "start": 13.689,
+     "end": 14.259
+    },
+    {
+     "w": "so",
+     "start": 14.339,
+     "end": 14.579
+    },
+    {
+     "w": "how",
+     "start": 14.819,
+     "end": 14.899
+    },
+    {
+     "w": "do",
+     "start": 14.979,
+     "end": 15.059
+    },
+    {
+     "w": "stripes",
+     "start": 15.139,
+     "end": 15.619
+    },
+    {
+     "w": "turn",
+     "start": 15.699,
+     "end": 15.859
+    },
+    {
+     "w": "into",
+     "start": 15.979,
+     "end": 16.099
+    },
+    {
+     "w": "digits?",
+     "start": 16.179,
+     "end": 16.899
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.142,
+   "end": 24.58,
+   "text": "So the scanner shines red light across them. White gaps bounce it back, black bars swallow it, and a sensor reads the blinks.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.142,
+     "end": 17.29
+    },
+    {
+     "w": "the",
+     "start": 17.33,
+     "end": 17.37
+    },
+    {
+     "w": "scanner",
+     "start": 17.45,
+     "end": 17.77
+    },
+    {
+     "w": "shines",
+     "start": 17.85,
+     "end": 18.17
+    },
+    {
+     "w": "red",
+     "start": 18.25,
+     "end": 18.41
+    },
+    {
+     "w": "light",
+     "start": 18.49,
+     "end": 18.73
+    },
+    {
+     "w": "across",
+     "start": 18.81,
+     "end": 19.13
+    },
+    {
+     "w": "them.",
+     "start": 19.25,
+     "end": 19.512
+    },
+    {
+     "w": "White",
+     "start": 19.65,
+     "end": 19.81
+    },
+    {
+     "w": "gaps",
+     "start": 19.89,
+     "end": 20.21
+    },
+    {
+     "w": "bounce",
+     "start": 20.29,
+     "end": 20.53
+    },
+    {
+     "w": "it",
+     "start": 20.61,
+     "end": 20.69
+    },
+    {
+     "w": "back,",
+     "start": 20.85,
+     "end": 21.27
+    },
+    {
+     "w": "black",
+     "start": 21.43,
+     "end": 21.59
+    },
+    {
+     "w": "bars",
+     "start": 21.79,
+     "end": 21.99
+    },
+    {
+     "w": "swallow",
+     "start": 22.07,
+     "end": 22.39
+    },
+    {
+     "w": "it,",
+     "start": 22.47,
+     "end": 22.82
+    },
+    {
+     "w": "and",
+     "start": 22.86,
+     "end": 22.9
+    },
+    {
+     "w": "a",
+     "start": 22.98,
+     "end": 23.06
+    },
+    {
+     "w": "sensor",
+     "start": 23.3,
+     "end": 23.54
+    },
+    {
+     "w": "reads",
+     "start": 23.62,
+     "end": 23.86
+    },
+    {
+     "w": "the",
+     "start": 23.9,
+     "end": 23.94
+    },
+    {
+     "w": "blinks.",
+     "start": 24.02,
+     "end": 24.74
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.93,
+   "end": 28.45,
+   "text": "But one thick bar and two thin bars could look alike.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.93,
+     "end": 25.15
+    },
+    {
+     "w": "one",
+     "start": 25.23,
+     "end": 25.39
+    },
+    {
+     "w": "thick",
+     "start": 25.55,
+     "end": 25.71
+    },
+    {
+     "w": "bar",
+     "start": 25.79,
+     "end": 26.11
+    },
+    {
+     "w": "and",
+     "start": 26.19,
+     "end": 26.43
+    },
+    {
+     "w": "two",
+     "start": 26.51,
+     "end": 26.67
+    },
+    {
+     "w": "thin",
+     "start": 26.83,
+     "end": 26.99
+    },
+    {
+     "w": "bars",
+     "start": 27.07,
+     "end": 27.47
+    },
+    {
+     "w": "could",
+     "start": 27.55,
+     "end": 27.71
+    },
+    {
+     "w": "look",
+     "start": 27.79,
+     "end": 27.87
+    },
+    {
+     "w": "alike.",
+     "start": 27.95,
+     "end": 28.59
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.8,
+   "end": 34.547,
+   "text": "So every bar and gap is one to four steps of one basic width, like marks on a ruler.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.8,
+     "end": 29.04
+    },
+    {
+     "w": "every",
+     "start": 29.2,
+     "end": 29.44
+    },
+    {
+     "w": "bar",
+     "start": 29.52,
+     "end": 29.76
+    },
+    {
+     "w": "and",
+     "start": 29.84,
+     "end": 29.92
+    },
+    {
+     "w": "gap",
+     "start": 30.08,
+     "end": 30.4
+    },
+    {
+     "w": "is",
+     "start": 30.48,
+     "end": 30.64
+    },
+    {
+     "w": "one",
+     "start": 30.8,
+     "end": 30.88
+    },
+    {
+     "w": "to",
+     "start": 30.96,
+     "end": 31.12
+    },
+    {
+     "w": "four",
+     "start": 31.2,
+     "end": 31.28
+    },
+    {
+     "w": "steps",
+     "start": 31.44,
+     "end": 31.76
+    },
+    {
+     "w": "of",
+     "start": 31.84,
+     "end": 32.0
+    },
+    {
+     "w": "one",
+     "start": 32.08,
+     "end": 32.24
+    },
+    {
+     "w": "basic",
+     "start": 32.32,
+     "end": 32.64
+    },
+    {
+     "w": "width,",
+     "start": 32.72,
+     "end": 33.27
+    },
+    {
+     "w": "like",
+     "start": 33.39,
+     "end": 33.51
+    },
+    {
+     "w": "marks",
+     "start": 33.59,
+     "end": 33.83
+    },
+    {
+     "w": "on",
+     "start": 33.87,
+     "end": 33.91
+    },
+    {
+     "w": "a",
+     "start": 33.99,
+     "end": 34.03
+    },
+    {
+     "w": "ruler.",
+     "start": 34.07,
+     "end": 34.71
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.897,
+   "end": 39.389,
+   "text": "But a smudge could turn one digit into another, and you would pay for the wrong thing.",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.897,
+     "end": 35.033
+    },
+    {
+     "w": "a",
+     "start": 35.073,
+     "end": 35.113
+    },
+    {
+     "w": "smudge",
+     "start": 35.193,
+     "end": 35.593
+    },
+    {
+     "w": "could",
+     "start": 35.673,
+     "end": 35.753
+    },
+    {
+     "w": "turn",
+     "start": 35.873,
+     "end": 35.993
+    },
+    {
+     "w": "one",
+     "start": 36.153,
+     "end": 36.313
+    },
+    {
+     "w": "digit",
+     "start": 36.393,
+     "end": 36.713
+    },
+    {
+     "w": "into",
+     "start": 36.833,
+     "end": 36.953
+    },
+    {
+     "w": "another,",
+     "start": 37.033,
+     "end": 37.673
+    },
+    {
+     "w": "and",
+     "start": 37.753,
+     "end": 37.833
+    },
+    {
+     "w": "you",
+     "start": 37.873,
+     "end": 37.913
+    },
+    {
+     "w": "would",
+     "start": 37.993,
+     "end": 38.073
+    },
+    {
+     "w": "pay",
+     "start": 38.193,
+     "end": 38.313
+    },
+    {
+     "w": "for",
+     "start": 38.393,
+     "end": 38.473
+    },
+    {
+     "w": "the",
+     "start": 38.513,
+     "end": 38.553
+    },
+    {
+     "w": "wrong",
+     "start": 38.633,
+     "end": 38.873
+    },
+    {
+     "w": "thing.",
+     "start": 38.953,
+     "end": 39.513
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.739,
+   "end": 46.102,
+   "text": "So the last digit is a check digit. The scanner does a quick sum, and if it fails, it beeps for another scan.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.739,
+     "end": 39.899
+    },
+    {
+     "w": "the",
+     "start": 39.939,
+     "end": 39.979
+    },
+    {
+     "w": "last",
+     "start": 40.059,
+     "end": 40.299
+    },
+    {
+     "w": "digit",
+     "start": 40.379,
+     "end": 40.699
+    },
+    {
+     "w": "is",
+     "start": 40.779,
+     "end": 40.859
+    },
+    {
+     "w": "a",
+     "start": 40.939,
+     "end": 41.019
+    },
+    {
+     "w": "check",
+     "start": 41.139,
+     "end": 41.259
+    },
+    {
+     "w": "digit.",
+     "start": 41.339,
+     "end": 41.859
+    },
+    {
+     "w": "The",
+     "start": 41.899,
+     "end": 41.939
+    },
+    {
+     "w": "scanner",
+     "start": 42.139,
+     "end": 42.339
+    },
+    {
+     "w": "does",
+     "start": 42.419,
+     "end": 42.499
+    },
+    {
+     "w": "a",
+     "start": 42.539,
+     "end": 42.579
+    },
+    {
+     "w": "quick",
+     "start": 42.659,
+     "end": 42.819
+    },
+    {
+     "w": "sum,",
+     "start": 42.899,
+     "end": 43.379
+    },
+    {
+     "w": "and",
+     "start": 43.499,
+     "end": 43.619
+    },
+    {
+     "w": "if",
+     "start": 43.659,
+     "end": 43.699
+    },
+    {
+     "w": "it",
+     "start": 43.779,
+     "end": 43.939
+    },
+    {
+     "w": "fails,",
+     "start": 44.179,
+     "end": 44.579
+    },
+    {
+     "w": "it",
+     "start": 44.659,
+     "end": 44.739
+    },
+    {
+     "w": "beeps",
+     "start": 44.819,
+     "end": 45.059
+    },
+    {
+     "w": "for",
+     "start": 45.139,
+     "end": 45.219
+    },
+    {
+     "w": "another",
+     "start": 45.379,
+     "end": 45.539
+    },
+    {
+     "w": "scan.",
+     "start": 45.619,
+     "end": 46.259
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.452,
+   "end": 50.953,
+   "text": "Follow along, because next we are building the shop door that opens by itself.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.452,
+     "end": 46.715
+    },
+    {
+     "w": "along,",
+     "start": 46.955,
+     "end": 47.355
+    },
+    {
+     "w": "because",
+     "start": 47.515,
+     "end": 47.675
+    },
+    {
+     "w": "next",
+     "start": 47.875,
+     "end": 48.075
+    },
+    {
+     "w": "we",
+     "start": 48.155,
+     "end": 48.235
+    },
+    {
+     "w": "are",
+     "start": 48.315,
+     "end": 48.395
+    },
+    {
+     "w": "building",
+     "start": 48.555,
+     "end": 48.715
+    },
+    {
+     "w": "the",
+     "start": 48.755,
+     "end": 48.795
+    },
+    {
+     "w": "shop",
+     "start": 48.875,
+     "end": 49.115
+    },
+    {
+     "w": "door",
+     "start": 49.195,
+     "end": 49.435
+    },
+    {
+     "w": "that",
+     "start": 49.515,
+     "end": 49.675
+    },
+    {
+     "w": "opens",
+     "start": 49.755,
+     "end": 50.075
+    },
+    {
+     "w": "by",
+     "start": 50.155,
+     "end": 50.235
+    },
+    {
+     "w": "itself.",
+     "start": 50.355,
+     "end": 51.115
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.303,
+   "end": 58.747,
+   "text": "The till finds the price because the barcode is only a name tag. The price lives in the computer, so it can change without touching a pack.",
+   "words": [
+    {
+     "w": "The",
+     "start": 51.303,
+     "end": 51.446
+    },
+    {
+     "w": "till",
+     "start": 51.486,
+     "end": 51.686
+    },
+    {
+     "w": "finds",
+     "start": 51.766,
+     "end": 52.006
+    },
+    {
+     "w": "the",
+     "start": 52.046,
+     "end": 52.086
+    },
+    {
+     "w": "price",
+     "start": 52.166,
+     "end": 52.566
+    },
+    {
+     "w": "because",
+     "start": 52.646,
+     "end": 52.886
+    },
+    {
+     "w": "the",
+     "start": 52.966,
+     "end": 53.046
+    },
+    {
+     "w": "barcode",
+     "start": 53.286,
+     "end": 53.526
+    },
+    {
+     "w": "is",
+     "start": 53.606,
+     "end": 53.766
+    },
+    {
+     "w": "only",
+     "start": 53.846,
+     "end": 54.086
+    },
+    {
+     "w": "a",
+     "start": 54.126,
+     "end": 54.166
+    },
+    {
+     "w": "name",
+     "start": 54.246,
+     "end": 54.406
+    },
+    {
+     "w": "tag.",
+     "start": 54.486,
+     "end": 54.986
+    },
+    {
+     "w": "The",
+     "start": 55.066,
+     "end": 55.146
+    },
+    {
+     "w": "price",
+     "start": 55.306,
+     "end": 55.466
+    },
+    {
+     "w": "lives",
+     "start": 55.546,
+     "end": 55.706
+    },
+    {
+     "w": "in",
+     "start": 55.746,
+     "end": 55.786
+    },
+    {
+     "w": "the",
+     "start": 55.826,
+     "end": 55.866
+    },
+    {
+     "w": "computer,",
+     "start": 56.146,
+     "end": 56.666
+    },
+    {
+     "w": "so",
+     "start": 56.706,
+     "end": 56.746
+    },
+    {
+     "w": "it",
+     "start": 56.826,
+     "end": 56.906
+    },
+    {
+     "w": "can",
+     "start": 56.986,
+     "end": 57.066
+    },
+    {
+     "w": "change",
+     "start": 57.146,
+     "end": 57.466
+    },
+    {
+     "w": "without",
+     "start": 57.666,
+     "end": 57.866
+    },
+    {
+     "w": "touching",
+     "start": 57.946,
+     "end": 58.106
+    },
+    {
+     "w": "a",
+     "start": 58.186,
+     "end": 58.266
+    },
+    {
+     "w": "pack.",
+     "start": 58.466,
+     "end": 58.906
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 59.097,
+   "end": 64.477,
+   "text": "The first item scanned at a real shop till was a pack of gum, in June 1974.",
+   "words": [
+    {
+     "w": "The",
+     "start": 59.097,
+     "end": 59.239
+    },
+    {
+     "w": "first",
+     "start": 59.359,
+     "end": 59.479
+    },
+    {
+     "w": "item",
+     "start": 59.559,
+     "end": 59.799
+    },
+    {
+     "w": "scanned",
+     "start": 59.879,
+     "end": 60.199
+    },
+    {
+     "w": "at",
+     "start": 60.239,
+     "end": 60.279
+    },
+    {
+     "w": "a",
+     "start": 60.359,
+     "end": 60.399
+    },
+    {
+     "w": "real",
+     "start": 60.439,
+     "end": 60.679
+    },
+    {
+     "w": "shop",
+     "start": 60.759,
+     "end": 60.999
+    },
+    {
+     "w": "till",
+     "start": 61.079,
+     "end": 61.319
+    },
+    {
+     "w": "was",
+     "start": 61.399,
+     "end": 61.559
+    },
+    {
+     "w": "a",
+     "start": 61.599,
+     "end": 61.639
+    },
+    {
+     "w": "pack",
+     "start": 61.719,
+     "end": 61.879
+    },
+    {
+     "w": "of",
+     "start": 61.919,
+     "end": 61.959
+    },
+    {
+     "w": "gum,",
+     "start": 62.119,
+     "end": 62.599
+    },
+    {
+     "w": "in",
+     "start": 62.679,
+     "end": 62.759
+    },
+    {
+     "w": "June",
+     "start": 62.919,
+     "end": 63.159
+    },
+    {
+     "w": "1974.",
+     "start": 63.319,
+     "end": 64.679
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.827,
+   "end": 67.801,
+   "text": "And congrats, you just built a barcode yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.827,
+     "end": 64.987
+    },
+    {
+     "w": "congrats,",
+     "start": 65.067,
+     "end": 65.867
+    },
+    {
+     "w": "you",
+     "start": 65.947,
+     "end": 66.107
+    },
+    {
+     "w": "just",
+     "start": 66.227,
+     "end": 66.347
+    },
+    {
+     "w": "built",
+     "start": 66.427,
+     "end": 66.507
+    },
+    {
+     "w": "a",
+     "start": 66.587,
+     "end": 66.667
+    },
+    {
+     "w": "barcode",
+     "start": 66.907,
+     "end": 67.147
+    },
+    {
+     "w": "yourself.",
+     "start": 67.227,
+     "end": 67.947
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.151,
+   "end": 72.558,
+   "text": "Now you know why the one item with no barcode is always the one in your hand.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 68.151,
+     "end": 68.391
+    },
+    {
+     "w": "you",
+     "start": 68.471,
+     "end": 68.551
+    },
+    {
+     "w": "know",
+     "start": 68.591,
+     "end": 68.631
+    },
+    {
+     "w": "why",
+     "start": 68.711,
+     "end": 68.871
+    },
+    {
+     "w": "the",
+     "start": 68.951,
+     "end": 69.111
+    },
+    {
+     "w": "one",
+     "start": 69.191,
+     "end": 69.271
+    },
+    {
+     "w": "item",
+     "start": 69.431,
+     "end": 69.671
+    },
+    {
+     "w": "with",
+     "start": 69.751,
+     "end": 69.831
+    },
+    {
+     "w": "no",
+     "start": 69.991,
+     "end": 70.151
+    },
+    {
+     "w": "barcode",
+     "start": 70.231,
+     "end": 70.791
+    },
+    {
+     "w": "is",
+     "start": 70.871,
+     "end": 71.111
+    },
+    {
+     "w": "always",
+     "start": 71.191,
+     "end": 71.511
+    },
+    {
+     "w": "the",
+     "start": 71.591,
+     "end": 71.671
+    },
+    {
+     "w": "one",
+     "start": 71.751,
+     "end": 71.831
+    },
+    {
+     "w": "in",
+     "start": 71.871,
+     "end": 71.911
+    },
+    {
+     "w": "your",
+     "start": 71.991,
+     "end": 72.071
+    },
+    {
+     "w": "hand.",
+     "start": 72.151,
+     "end": 72.711
+    }
+   ]
+  }
+ ]
+}

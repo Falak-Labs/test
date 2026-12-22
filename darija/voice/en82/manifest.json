@@ -1,0 +1,54 @@
+{
+ "episode": "en82",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 66,
+ "recorded_this_run": [
+  "a1",
+  "a2",
+  "a3"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "a1",
+   "speaker": "E",
+   "voice": "Tx7VLgfksXHVnoY6jDGU",
+   "text": "Where can I get a taxi?",
+   "characters": 23,
+   "model": "eleven_v4",
+   "seconds": 1.68
+  },
+  {
+   "id": "a2",
+   "speaker": "E",
+   "voice": "Tx7VLgfksXHVnoY6jDGU",
+   "text": "How much is the water?",
+   "characters": 22,
+   "model": "eleven_v4",
+   "seconds": 1.44
+  },
+  {
+   "id": "a3",
+   "speaker": "E",
+   "voice": "Tx7VLgfksXHVnoY6jDGU",
+   "text": "I have a reservation.",
+   "characters": 21,
+   "model": "eleven_v4",
+   "seconds": 1.6
+  }
+ ]
+}

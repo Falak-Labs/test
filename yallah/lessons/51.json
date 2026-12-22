@@ -1,0 +1,170 @@
+{
+ "title": "Home",
+ "slow_take": true,
+ "word": {
+  "full": "Machine",
+  "parts": [
+   "Ma",
+   "chine"
+  ],
+  "say": [
+   "muh",
+   "SHEEN"
+  ],
+  "tts": [
+   "Ma",
+   "sheen"
+  ],
+  "slow": "Ma... sheen.",
+  "mean": "آلة",
+  "ar": {
+   "ma": "ماشين",
+   "pa": "ماشين"
+  }
+ },
+ "en": [
+  [
+   "Is it working?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Turn it on, please.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "It is too loud!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Can you fix it?",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Machine",
+  "mark": [
+   2,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Machine fiha CH, walakin kaytnt9 SH! 3lach? Bqa 7ta l-akhir!",
+    "Machine فيها CH، ولكن كتنطق SH! علاش؟ بقا حتى للآخر!",
+    "Machine has a CH, but it is said SH! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "آلة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wach khddama?",
+    "واش خدامة؟"
+   ],
+   [
+    "Cha3lha, 3afak.",
+    "شعلها، عافاك."
+   ],
+   [
+    "Hiya 3aliya bzzaf!",
+    "هي عالية بزاف!"
+   ],
+   [
+    "T9der tsewbha?",
+    "تقدر تصوبها؟"
+   ],
+   [
+    "Mzyan bzzaf!",
+    "مزيان بزاف!"
+   ]
+  ],
+  "ph5": [
+   "Perfect!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We have a new machine.",
+   "hot": [
+    4
+   ],
+   "dz": "3ndna machine jdida.",
+   "ar": "عندنا ماشين جديدة."
+  },
+  "ah": [
+   "ما",
+   "شين"
+  ],
+  "mean": "آلة",
+  "hookq": "علاش SH؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Machine fiha CH, bas btinlafez SH! Leish? Dallak la-akher!",
+    "Machine فيها CH، بس بتنلفظ SH! ليش؟ ضلك للآخر!",
+    "Machine has a CH, but it is said SH! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "آلة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Hay shaghale?",
+    "هاي شغالة؟"
+   ],
+   [
+    "Shaghilha, min fadlak.",
+    "شغلها، من فضلك."
+   ],
+   [
+    "Hay 3aliye kteer!",
+    "هاي عالية كتير!"
+   ],
+   [
+    "Btiqdar tsallihha?",
+    "بتقدر تصلحها؟"
+   ],
+   [
+    "Tamam kteer!",
+    "تمام كتير!"
+   ]
+  ],
+  "ph5": [
+   "Perfect!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "We have a new machine.",
+   "hot": [
+    4
+   ],
+   "dz": "3indna machine jdide.",
+   "ar": "عندنا ماشين جديدة."
+  },
+  "ah": [
+   "ما",
+   "شين"
+  ],
+  "mean": "آلة",
+  "hookq": "ليش SH؟",
+  "stay": "ضلك للآخر!"
+ }
+}

@@ -1,0 +1,12 @@
+# Yallah Say, episode 28: the pupils' English lines that both dialects share (hard word: Island).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Let's go swimming.
+L | p02k | The sea is warm.
+A | p03k | Bring a towel.
+L | p04k | I love the sand.
+A | p05k | Look at the boat!
+A | w5 | Island!
+L | v1 | We visited a small island.
+L | Lw | Island!
+A | Asl | Eye... lund.
+L | Lsl | Eye... lund.

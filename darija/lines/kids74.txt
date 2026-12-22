@@ -1,0 +1,12 @@
+# Yallah Say, episode 74: the pupils' English lines that both dialects share (hard word: River).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I swim in it!
+L | p02k | It is so big!
+A | p03k | Look at the water!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | River!
+L | v1 | We walk by the river.
+L | Lw | River!
+A | Asl | Riv... er.
+L | Lsl | Riv... er.

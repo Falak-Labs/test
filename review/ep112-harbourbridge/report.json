@@ -1,0 +1,238 @@
+{
+ "slug": "ep112-harbourbridge",
+ "kit": "harbourbridge",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] Y'all, Sydney built this bridge from both ends... and hoped they'd meet.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] No pillars allowed in a busy harbor! So how do two halves meet?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] So each half grew out from its own shore, piece by piece.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] But a half-arch over water would tip right in!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] So thick cables held each half back, tied into tunnels in the rock.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] But how do you lift metal that high?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[playful] So two giant cranes crawled up the arch... as it grew.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] But hot sun makes metal grow... and that's a lot of metal!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] So it's built to move. On hot days, the top rises eighteen centimeters!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] Hit follow, 'cause next we're building a roller coaster that launches like a fighter jet.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] The answer? They let the cables out, bit by bit... [chuckles] till one night, the two tips touched!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] Nineteen thirty-two, six million rivets, and a test with ninety-six trains.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] And congrats, you just built the Sydney Harbour Bridge yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] Sydney calls it the Coathanger... [laughs harder] and your coat still lives on a chair.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.1,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "17/172",
+   "mix_lines_off": [
+    "L 1 3 diff  | Yo, Sydney built this bridge from both ends and hope they meet.",
+    "L 6 1 diff  | How do you lift metal that high?",
+    "L 7 2 diff  | So two giant cranes crawled up the arch as a group.",
+    "L 9 1 diff  | So it's built to move! On hot days, the top rises 18 centimeters!",
+    "L10 1 diff  | Hit follow, cause next we're building a roller coaster that launches like a fighter jet.",
+    "L12 6 diff  | 1932, 6 million rivets and a test with 96 trains.",
+    "L14 3 diff  | Sidney calls it the coat hanger and your coat still lives on a chair"
+   ],
+   "size_mb": 14.8,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] يا جماعة، سيدني بنت هالجسر من الطرفين... وتمنّت إنهم يتلاقون!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] ممنوع أعمدة في ميناء مليان سفن! طيب كيف النصّين يتلاقون؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] فكل نص طلع من شاطئه، قطعة ورا قطعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] بس نص قوس معلّق فوق البحر... بيطيح فيه على طول!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] فكيابل غليظة مسكت كل نص من ورا، مربوطة في أنفاق داخل الصخر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] بس كيف ترفع هالحديد كله لفوق؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] فرافعتين عملاقة زحفت فوق القوس، وهو يكبر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] بس الشمس تمدّد الحديد... وهذا حديد مرة كثير!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] فبنوه يتحرك: بالحر، راس القوس يرتفع ثمنطعش سانتي!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] اضغط متابعة، لأن الجاي بنبني قطار موت ينطلق مثل الطيارة الحربية!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] الجواب؟ رخّوا الكيابل شوي شوي... [chuckles] لين في ليلة، الطرفين تلامسوا!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] ألف وتسعمية واثنين وثلاثين، ستة ملايين مسمار، واختبروه بستة وتسعين قطار!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] ومبروك، كذا سويت لك جسر ميناء سيدني بيدك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] أهل سيدني يسمّونه الشمّاعة... [laughs harder] وثوبك للحين مرمي على الكنب!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.1,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 14.7,
+   "cover": true
+  }
+ }
+}

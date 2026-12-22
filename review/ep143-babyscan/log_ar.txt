@@ -1,0 +1,7 @@
+babyscan_ar_sa: 72.45s, 2174 frames
+cover out/babyscan_ar_sa/cover.png: ['جهاز السونار'] (frame 0 of the video)
+video done in 316s
+audio done
+final out/babyscan_ar_sa/babyscan_ar_sa_final.mp4
+QA  duration 72.47s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2174
+QA sheet out/babyscan_ar_sa/qa_sheet.png

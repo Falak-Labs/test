@@ -1,0 +1,10 @@
+{
+ "model": "eleven_v4",
+ "output_format": "mp3_44100_128",
+ "speakers": {
+  "E": {
+   "name": "English answers in the wheel game (Conversational Joe, British)",
+   "voice": "Tx7VLgfksXHVnoY6jDGU"
+  }
+ }
+}

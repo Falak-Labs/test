@@ -1,0 +1,170 @@
+{
+ "title": "Animals",
+ "slow_take": true,
+ "word": {
+  "full": "Giraffe",
+  "parts": [
+   "Gi",
+   "raffe"
+  ],
+  "say": [
+   "juh",
+   "RAF"
+  ],
+  "tts": [
+   "Ji",
+   "raf"
+  ],
+  "slow": "Ji... raf.",
+  "mean": "زرافة",
+  "ar": {
+   "ma": "جيراف",
+   "pa": "جيراف"
+  }
+ },
+ "en": [
+  [
+   "Look at that animal!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "It is very tall.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "What does it eat?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Leaves.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Giraffe",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Ay 7ywan tawil bzzaf? Giraffe! Kifach kanqolouha? Bqa 7ta l-akhir!",
+    "أي حيوان طويل بزاف؟ Giraffe! كيفاش كنقولوها؟ بقا حتى للآخر!",
+    "Which animal is very tall? Giraffe! How do we say it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "زرافة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Chouf had l-7ywan!",
+    "شوف هاد الحيوان!"
+   ],
+   [
+    "Tawil bzzaf.",
+    "طويل بزاف."
+   ],
+   [
+    "Ach kayakol?",
+    "اش كياكل؟"
+   ],
+   [
+    "L-wraq.",
+    "الورق."
+   ],
+   [
+    "Kay3jbni!",
+    "كيعجبني!"
+   ]
+  ],
+  "ph5": [
+   "I like it!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The giraffe is very tall.",
+   "hot": [
+    1
+   ],
+   "dz": "Zrafa tawila bzzaf.",
+   "ar": "الزرافة طويلة بزاف."
+  },
+  "ah": [
+   "جي",
+   "راف"
+  ],
+  "mean": "زرافة",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ay hayawan tawil kteer? Giraffe! Kif binqulha? Dallak la-akher!",
+    "أي حيوان طويل كتير؟ Giraffe! كيف بنقولها؟ ضلك للآخر!",
+    "Which animal is very tall? Giraffe! How do we say it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "زرافة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Shuf hay el-hayawan!",
+    "شوف هاد الحيوان!"
+   ],
+   [
+    "Tawil kteer.",
+    "طويل كتير."
+   ],
+   [
+    "Shu bya'kol?",
+    "شو بياكل؟"
+   ],
+   [
+    "Waraq.",
+    "ورق."
+   ],
+   [
+    "Bye3jibni!",
+    "بيعجبني!"
+   ]
+  ],
+  "ph5": [
+   "I like it!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "The giraffe is very tall.",
+   "hot": [
+    1
+   ],
+   "dz": "Ez-zarafe tawile kteer.",
+   "ar": "الزرافة طويلة كتير."
+  },
+  "ah": [
+   "جي",
+   "راف"
+  ],
+  "mean": "زرافة",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}

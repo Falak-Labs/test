@@ -1,0 +1,820 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 50.654,
+ "words": 149,
+ "words_per_sec": 2.94,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.18,
+   "text": "No airbag. No bridge. No headphones.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "airbag.",
+     "start": 0.32,
+     "end": 0.99
+    },
+    {
+     "w": "No",
+     "start": 1.2,
+     "end": 1.28
+    },
+    {
+     "w": "bridge.",
+     "start": 1.36,
+     "end": 1.92
+    },
+    {
+     "w": "No",
+     "start": 2.19,
+     "end": 2.35
+    },
+    {
+     "w": "headphones.",
+     "start": 2.43,
+     "end": 3.31
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.53,
+   "end": 7.128,
+   "text": "Just you, and four problems that can ruin a trip.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.53,
+     "end": 3.85
+    },
+    {
+     "w": "you,",
+     "start": 3.93,
+     "end": 4.41
+    },
+    {
+     "w": "and",
+     "start": 4.49,
+     "end": 4.73
+    },
+    {
+     "w": "four",
+     "start": 4.89,
+     "end": 5.05
+    },
+    {
+     "w": "problems",
+     "start": 5.21,
+     "end": 5.69
+    },
+    {
+     "w": "that",
+     "start": 5.77,
+     "end": 5.85
+    },
+    {
+     "w": "can",
+     "start": 5.93,
+     "end": 6.01
+    },
+    {
+     "w": "ruin",
+     "start": 6.25,
+     "end": 6.49
+    },
+    {
+     "w": "a",
+     "start": 6.57,
+     "end": 6.61
+    },
+    {
+     "w": "trip.",
+     "start": 6.65,
+     "end": 7.29
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.478,
+   "end": 10.989,
+   "text": "Beat all four, and congrats, you just survived the trip.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 7.478,
+     "end": 7.718
+    },
+    {
+     "w": "all",
+     "start": 7.798,
+     "end": 7.878
+    },
+    {
+     "w": "four,",
+     "start": 8.038,
+     "end": 8.518
+    },
+    {
+     "w": "and",
+     "start": 8.598,
+     "end": 8.678
+    },
+    {
+     "w": "congrats,",
+     "start": 8.758,
+     "end": 9.558
+    },
+    {
+     "w": "you",
+     "start": 9.638,
+     "end": 9.798
+    },
+    {
+     "w": "just",
+     "start": 9.878,
+     "end": 9.958
+    },
+    {
+     "w": "survived",
+     "start": 10.078,
+     "end": 10.438
+    },
+    {
+     "w": "the",
+     "start": 10.478,
+     "end": 10.518
+    },
+    {
+     "w": "trip.",
+     "start": 10.598,
+     "end": 11.158
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.339,
+   "end": 16.959,
+   "text": "Level one. The road. A car hits a wall, and a bag must be ready before you reach it.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.339,
+     "end": 11.629
+    },
+    {
+     "w": "one.",
+     "start": 11.789,
+     "end": 12.109
+    },
+    {
+     "w": "The",
+     "start": 12.379,
+     "end": 12.459
+    },
+    {
+     "w": "road.",
+     "start": 12.539,
+     "end": 13.039
+    },
+    {
+     "w": "A",
+     "start": 13.199,
+     "end": 13.279
+    },
+    {
+     "w": "car",
+     "start": 13.359,
+     "end": 13.519
+    },
+    {
+     "w": "hits",
+     "start": 13.599,
+     "end": 13.759
+    },
+    {
+     "w": "a",
+     "start": 13.839,
+     "end": 13.919
+    },
+    {
+     "w": "wall,",
+     "start": 13.999,
+     "end": 14.479
+    },
+    {
+     "w": "and",
+     "start": 14.519,
+     "end": 14.559
+    },
+    {
+     "w": "a",
+     "start": 14.639,
+     "end": 14.679
+    },
+    {
+     "w": "bag",
+     "start": 14.719,
+     "end": 15.039
+    },
+    {
+     "w": "must",
+     "start": 15.199,
+     "end": 15.439
+    },
+    {
+     "w": "be",
+     "start": 15.519,
+     "end": 15.599
+    },
+    {
+     "w": "ready",
+     "start": 15.679,
+     "end": 15.919
+    },
+    {
+     "w": "before",
+     "start": 16.079,
+     "end": 16.239
+    },
+    {
+     "w": "you",
+     "start": 16.319,
+     "end": 16.399
+    },
+    {
+     "w": "reach",
+     "start": 16.519,
+     "end": 16.639
+    },
+    {
+     "w": "it.",
+     "start": 16.719,
+     "end": 17.039
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.309,
+   "end": 23.043,
+   "text": "Level two. Bahrain. It is an island, so the road has to cross a hot, salty sea.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 17.309,
+     "end": 17.547
+    },
+    {
+     "w": "two.",
+     "start": 17.707,
+     "end": 18.199
+    },
+    {
+     "w": "Bahrain.",
+     "start": 18.367,
+     "end": 19.149
+    },
+    {
+     "w": "It",
+     "start": 19.267,
+     "end": 19.347
+    },
+    {
+     "w": "is",
+     "start": 19.387,
+     "end": 19.427
+    },
+    {
+     "w": "an",
+     "start": 19.507,
+     "end": 19.667
+    },
+    {
+     "w": "island,",
+     "start": 19.747,
+     "end": 20.307
+    },
+    {
+     "w": "so",
+     "start": 20.387,
+     "end": 20.467
+    },
+    {
+     "w": "the",
+     "start": 20.507,
+     "end": 20.547
+    },
+    {
+     "w": "road",
+     "start": 20.627,
+     "end": 20.867
+    },
+    {
+     "w": "has",
+     "start": 20.947,
+     "end": 21.027
+    },
+    {
+     "w": "to",
+     "start": 21.107,
+     "end": 21.187
+    },
+    {
+     "w": "cross",
+     "start": 21.347,
+     "end": 21.507
+    },
+    {
+     "w": "a",
+     "start": 21.587,
+     "end": 21.667
+    },
+    {
+     "w": "hot,",
+     "start": 21.747,
+     "end": 22.147
+    },
+    {
+     "w": "salty",
+     "start": 22.187,
+     "end": 22.547
+    },
+    {
+     "w": "sea.",
+     "start": 22.627,
+     "end": 23.267
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.393,
+   "end": 30.594,
+   "text": "Level three. The sky. A jet flies where the air is too thin to breathe, and a crack at a window can tear it open.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 23.393,
+     "end": 23.695
+    },
+    {
+     "w": "three.",
+     "start": 23.775,
+     "end": 24.283
+    },
+    {
+     "w": "The",
+     "start": 24.425,
+     "end": 24.505
+    },
+    {
+     "w": "sky.",
+     "start": 24.585,
+     "end": 25.123
+    },
+    {
+     "w": "A",
+     "start": 25.275,
+     "end": 25.355
+    },
+    {
+     "w": "jet",
+     "start": 25.435,
+     "end": 25.595
+    },
+    {
+     "w": "flies",
+     "start": 25.675,
+     "end": 26.075
+    },
+    {
+     "w": "where",
+     "start": 26.155,
+     "end": 26.235
+    },
+    {
+     "w": "the",
+     "start": 26.315,
+     "end": 26.395
+    },
+    {
+     "w": "air",
+     "start": 26.515,
+     "end": 26.635
+    },
+    {
+     "w": "is",
+     "start": 26.755,
+     "end": 26.875
+    },
+    {
+     "w": "too",
+     "start": 26.955,
+     "end": 27.115
+    },
+    {
+     "w": "thin",
+     "start": 27.275,
+     "end": 27.435
+    },
+    {
+     "w": "to",
+     "start": 27.515,
+     "end": 27.595
+    },
+    {
+     "w": "breathe,",
+     "start": 27.675,
+     "end": 28.255
+    },
+    {
+     "w": "and",
+     "start": 28.295,
+     "end": 28.335
+    },
+    {
+     "w": "a",
+     "start": 28.415,
+     "end": 28.495
+    },
+    {
+     "w": "crack",
+     "start": 28.575,
+     "end": 28.815
+    },
+    {
+     "w": "at",
+     "start": 28.855,
+     "end": 28.895
+    },
+    {
+     "w": "a",
+     "start": 28.975,
+     "end": 29.015
+    },
+    {
+     "w": "window",
+     "start": 29.055,
+     "end": 29.455
+    },
+    {
+     "w": "can",
+     "start": 29.535,
+     "end": 29.695
+    },
+    {
+     "w": "tear",
+     "start": 29.775,
+     "end": 29.935
+    },
+    {
+     "w": "it",
+     "start": 30.015,
+     "end": 30.095
+    },
+    {
+     "w": "open.",
+     "start": 30.175,
+     "end": 30.735
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.944,
+   "end": 36.795,
+   "text": "Final level. Your seat. The engines and the wind make a deep hum, and it keeps changing.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 30.944,
+     "end": 31.289
+    },
+    {
+     "w": "level.",
+     "start": 31.369,
+     "end": 31.834
+    },
+    {
+     "w": "Your",
+     "start": 32.019,
+     "end": 32.179
+    },
+    {
+     "w": "seat.",
+     "start": 32.339,
+     "end": 32.739
+    },
+    {
+     "w": "The",
+     "start": 32.949,
+     "end": 33.029
+    },
+    {
+     "w": "engines",
+     "start": 33.109,
+     "end": 33.509
+    },
+    {
+     "w": "and",
+     "start": 33.589,
+     "end": 33.669
+    },
+    {
+     "w": "the",
+     "start": 33.709,
+     "end": 33.749
+    },
+    {
+     "w": "wind",
+     "start": 33.829,
+     "end": 34.149
+    },
+    {
+     "w": "make",
+     "start": 34.229,
+     "end": 34.389
+    },
+    {
+     "w": "a",
+     "start": 34.429,
+     "end": 34.469
+    },
+    {
+     "w": "deep",
+     "start": 34.629,
+     "end": 34.869
+    },
+    {
+     "w": "hum,",
+     "start": 34.949,
+     "end": 35.589
+    },
+    {
+     "w": "and",
+     "start": 35.629,
+     "end": 35.669
+    },
+    {
+     "w": "it",
+     "start": 35.749,
+     "end": 35.829
+    },
+    {
+     "w": "keeps",
+     "start": 35.869,
+     "end": 36.069
+    },
+    {
+     "w": "changing.",
+     "start": 36.229,
+     "end": 37.029
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 37.145,
+   "end": 50.654,
+   "text": "Four levels, and nobody asked if we were there yet. Not even on a holiday weekend. You just beat the crash, the sea, the crack and the noise. All it took was a tiny chip, some big rocks, a round window and a flipped wave.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 37.145,
+     "end": 37.351
+    },
+    {
+     "w": "levels,",
+     "start": 37.511,
+     "end": 38.151
+    },
+    {
+     "w": "and",
+     "start": 38.231,
+     "end": 38.311
+    },
+    {
+     "w": "nobody",
+     "start": 38.391,
+     "end": 38.791
+    },
+    {
+     "w": "asked",
+     "start": 38.871,
+     "end": 39.111
+    },
+    {
+     "w": "if",
+     "start": 39.151,
+     "end": 39.191
+    },
+    {
+     "w": "we",
+     "start": 39.271,
+     "end": 39.351
+    },
+    {
+     "w": "were",
+     "start": 39.431,
+     "end": 39.511
+    },
+    {
+     "w": "there",
+     "start": 39.631,
+     "end": 39.751
+    },
+    {
+     "w": "yet.",
+     "start": 39.871,
+     "end": 40.191
+    },
+    {
+     "w": "Not",
+     "start": 40.271,
+     "end": 40.431
+    },
+    {
+     "w": "even",
+     "start": 40.511,
+     "end": 40.591
+    },
+    {
+     "w": "on",
+     "start": 40.671,
+     "end": 40.751
+    },
+    {
+     "w": "a",
+     "start": 40.791,
+     "end": 40.831
+    },
+    {
+     "w": "holiday",
+     "start": 40.911,
+     "end": 41.231
+    },
+    {
+     "w": "weekend.",
+     "start": 41.311,
+     "end": 42.051
+    },
+    {
+     "w": "You",
+     "start": 42.131,
+     "end": 42.211
+    },
+    {
+     "w": "just",
+     "start": 42.291,
+     "end": 42.371
+    },
+    {
+     "w": "beat",
+     "start": 42.451,
+     "end": 42.531
+    },
+    {
+     "w": "the",
+     "start": 42.611,
+     "end": 42.691
+    },
+    {
+     "w": "crash,",
+     "start": 42.771,
+     "end": 43.411
+    },
+    {
+     "w": "the",
+     "start": 43.451,
+     "end": 43.491
+    },
+    {
+     "w": "sea,",
+     "start": 43.651,
+     "end": 44.211
+    },
+    {
+     "w": "the",
+     "start": 44.251,
+     "end": 44.291
+    },
+    {
+     "w": "crack",
+     "start": 44.371,
+     "end": 44.771
+    },
+    {
+     "w": "and",
+     "start": 44.931,
+     "end": 45.011
+    },
+    {
+     "w": "the",
+     "start": 45.051,
+     "end": 45.091
+    },
+    {
+     "w": "noise.",
+     "start": 45.171,
+     "end": 45.851
+    },
+    {
+     "w": "All",
+     "start": 45.931,
+     "end": 46.011
+    },
+    {
+     "w": "it",
+     "start": 46.091,
+     "end": 46.171
+    },
+    {
+     "w": "took",
+     "start": 46.291,
+     "end": 46.411
+    },
+    {
+     "w": "was",
+     "start": 46.491,
+     "end": 46.571
+    },
+    {
+     "w": "a",
+     "start": 46.611,
+     "end": 46.651
+    },
+    {
+     "w": "tiny",
+     "start": 46.731,
+     "end": 46.971
+    },
+    {
+     "w": "chip,",
+     "start": 47.051,
+     "end": 47.511
+    },
+    {
+     "w": "some",
+     "start": 47.631,
+     "end": 47.751
+    },
+    {
+     "w": "big",
+     "start": 47.831,
+     "end": 47.991
+    },
+    {
+     "w": "rocks,",
+     "start": 48.071,
+     "end": 48.631
+    },
+    {
+     "w": "a",
+     "start": 48.711,
+     "end": 48.791
+    },
+    {
+     "w": "round",
+     "start": 48.911,
+     "end": 49.031
+    },
+    {
+     "w": "window",
+     "start": 49.111,
+     "end": 49.591
+    },
+    {
+     "w": "and",
+     "start": 49.631,
+     "end": 49.671
+    },
+    {
+     "w": "a",
+     "start": 49.751,
+     "end": 49.831
+    },
+    {
+     "w": "flipped",
+     "start": 49.911,
+     "end": 50.151
+    },
+    {
+     "w": "wave.",
+     "start": 50.231,
+     "end": 50.791
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "episode": "ma69",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 173,
+ "recorded_this_run": [
+  "h1",
+  "p01t",
+  "p02t",
+  "p03t",
+  "p04t",
+  "p05t",
+  "o1"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "بغيتي قهوة فلندن؟ كيفاش تقولها؟",
+   "characters": 31,
+   "model": "eleven_v4",
+   "seconds": 2.72
+  },
+  {
+   "id": "p01t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "قول معايا بشوية:",
+   "characters": 16,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "p02t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "دابا بالزربة!",
+   "characters": 13,
+   "model": "eleven_v4",
+   "seconds": 1.44
+  },
+  {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "عاودها!",
+   "characters": 7,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "p04t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "مع صحابك، قول غير:",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "p05t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "الگارسون غادي يجاوبك:",
+   "characters": 21,
+   "model": "eleven_v4",
+   "seconds": 1.84
+  },
+  {
+   "id": "o1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "عجباتك؟ جربها فالقهوة الجاية، وتابعنا باش تتعلم جملة جديدة كل نهار!",
+   "characters": 67,
+   "model": "eleven_v4",
+   "seconds": 6.08
+  }
+ ]
+}

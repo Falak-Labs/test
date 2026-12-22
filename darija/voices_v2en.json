@@ -1,0 +1,10 @@
+{
+ "model": "eleven_v4",
+ "output_format": "mp3_44100_128",
+ "speakers": {
+  "E": {
+   "name": "Emma, the English-speaking friend (Jessica)",
+   "voice": "cgSgspJ2msm6clMCkdW9"
+  }
+ }
+}

@@ -1,0 +1,7 @@
+wingbend_ar_sa: 74.54s, 2236 frames
+cover out/wingbend_ar_sa/cover.png: ['جناح طيارة'] (frame 0 of the video)
+video done in 525s
+audio done
+final out/wingbend_ar_sa/wingbend_ar_sa_final.mp4
+QA  duration 74.53s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2236
+QA sheet out/wingbend_ar_sa/qa_sheet.png

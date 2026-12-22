@@ -1,0 +1,239 @@
+{
+ "slug": "ep116-akashi",
+ "kit": "akashi",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] Y'all, an earthquake made this bridge a meter longer... before it was even done.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] The quake shoved its two lonely towers apart! Did they start over?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] Well, those towers were built for way bigger quakes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] But typhoon winds push on towers almost as tall as the Eiffel Tower!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] So each tower hides twenty swinging weights that fight the sway.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] But a span that long needs super strong cables!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] So each cable is over a meter thick... almost thirty-seven thousand wires!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] But summer sun makes all that metal grow!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] So the road stretches up to two meters a day!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] Hit follow, 'cause next we're building glass that floats on melted metal.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] The answer? Nope! The road wasn't hung yet... [chuckles] so they just made the bridge a meter longer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] Nearly two kilometers between towers, enough wire to wrap the Earth seven times, and open since nineteen ninety-eight.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] And congrats, you just built the Akashi Kaikyo Bridge yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] It grew a meter in one quake... [laughs harder] and you still can't reach the top shelf.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.5,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "16/172",
+   "mix_lines_off": [
+    "L 2 3 diff  | The quick shove that's two lonely towers apart! Did they start over?",
+    "L 3 1 diff  | Those towers were built for way bigger quakes.",
+    "L 5 2 diff  | So each tower hides 20 swinging weights that fight this way.",
+    "L 6 1 diff  | But a spend that long needs super strong cables.",
+    "L 7 3 diff  | So each cable is over a meter thick almost 37,000 wires",
+    "L10 1 diff  | Hit follow cause next we're building glass that floats on melted metal.",
+    "L12 3 diff  | Nearly two kilometers between towers, enough wire to wrap the Earth seven times and open since 1998.",
+    "L13 2 diff  | Hey, congrats! You just built the Akashi Kaikou bridge yourself!"
+   ],
+   "size_mb": 12.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] يا جماعة، زلزال طوّل هالجسر متر كامل... قبل لا يخلص!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] برجينه كانوا لحالهم في البحر، والزلزال بعّدهم عن بعض! يعني يهدّونهم؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] لا، البرجين مبنيين لزلازل أقوى من كذا بكثير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] بس رياح الأعاصير تضرب برجين قريب طول برج إيفل!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] فكل برج مخبّي داخله عشرين ثقل يتمرجح عكس الريح.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] بس جسر بهالطول يبي كيابل تشيل الطريق كله!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] فكل كيبل أعرض من متر... وفيه قريب سبعة وثلاثين ألف سلك!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] بس شمس الصيف تمدّد كل هالحديد!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] فالطريق مبني يتمدد... لين مترين في يوم واحد!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] اضغط متابعة، لأن الجاي بنبني زجاج يطفو على معدن ذايب!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] الجواب؟ لا! الطريق ما كان معلّق للحين... [chuckles] فبس طوّلوا الجسر متر!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] قريب كيلين بين البرجين، أسلاك تلف الأرض سبع مرات، وانفتح سنة ألف وتسعمية وثمانية وتسعين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] ومبروك، كذا سويت لك جسر أكاشي كايكيو بيدك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] زلزال طوّله متر في ليلة... [laughs harder] وأنت للحين ما توصل للرف اللي فوق!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.67,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.6,
+   "cover": true
+  }
+ }
+}

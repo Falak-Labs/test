@@ -1,0 +1,7 @@
+dashcam_ar_sa: 73.16s, 2195 frames
+cover out/dashcam_ar_sa/cover.png: ['كاميرا سيارة'] (frame 0 of the video)
+video done in 305s
+audio done
+final out/dashcam_ar_sa/dashcam_ar_sa_final.mp4
+QA  duration 73.17s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2195
+QA sheet out/dashcam_ar_sa/qa_sheet.png

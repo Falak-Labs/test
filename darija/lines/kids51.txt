@@ -1,0 +1,12 @@
+# Yallah Say, episode 51: the pupils' English lines that both dialects share (hard word: Machine).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Is it working?
+L | p02k | Turn it on, please.
+A | p03k | It is too loud!
+L | p04k | Can you fix it?
+A | p05k | Perfect!
+A | w5 | Machine!
+L | v1 | We have a new machine.
+L | Lw | Machine!
+A | Asl | Ma... sheen.
+L | Lsl | Ma... sheen.

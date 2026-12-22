@@ -1,0 +1,7 @@
+shopgate_ar_sa: 76.26s, 2288 frames
+cover out/shopgate_ar_sa/cover.png: ['بوابة إنذار', 'المحلات'] (frame 0 of the video)
+video done in 354s
+audio done
+final out/shopgate_ar_sa/shopgate_ar_sa_final.mp4
+QA  duration 76.27s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2288
+QA sheet out/shopgate_ar_sa/qa_sheet.png

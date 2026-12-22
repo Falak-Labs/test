@@ -1,0 +1,232 @@
+{
+ "slug": "ep149-dashcam",
+ "kit": "dashcam",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A dash cam records your whole drive and never runs out of space.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But a small card holds only about four hours. So how does it keep going?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So it records in short clips. When the card is full, it records over the oldest one.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But it erases old clips without asking. What keeps it from erasing a crash?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a motion sensor inside feels the car stop hard. It locks that clip, so nothing can record over it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But power goes off when you park. How does it save its last clip?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it keeps a small battery, or a capacitor that stores a little energy, just for this.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But a parked car sees an empty street for hours. Why record all of that?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So parking mode waits. It records only when the sensor feels a bump or the camera sees movement.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building shampoo.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "It never fills up, because it records over old clips, and a sensor locks the one that matters.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In 2013, most videos of a meteor over a Russian city came from dash cams.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a dash cam yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And yes, it saw you park on the fourth try.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.0,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/203",
+   "mix_lines_off": [
+    "L11 1 diff  | It never fills up because it records over old clips and the sensor locks the one that matters."
+   ],
+   "size_mb": 10.6,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "كاميرا السيارة تسجل كل رحلتك وما تخلص مساحتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الكرت الصغير يشيل حوالي أربع ساعات. كيف تكمل التسجيل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فهي تسجل مقاطع قصيرة. ولما يمتلي الكرت، تسجل فوق أقدم مقطع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس هي تمسح القديم من غير ما تسأل. وش يمنعها تمسح حادث؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فجواها حساس حركة. إذا وقفت السيارة بقوة، يقفل المقطع وما أحد يسجل فوقه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الكهرباء تنقطع لما توقف السيارة. كيف تحفظ آخر مقطع؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فعندها بطارية صغيرة، أو مكثف يخزن شوي طاقة، يكفي عشان تحفظ المقطع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس السيارة الواقفة تشوف شارع فاضي. ليش تسجل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فوضع الوقوف ينتظر. ما يسجل إلا لما يحس بضربة أو يشوف حركة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني شامبو.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الكاميرا ما تمتلي، لأنها تسجل فوق القديم، والحساس يقفل المقطع المهم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وفي ألفين وثلاثة عشر، أغلب فيديوهات نيزك فوق روسيا كانت من هذي الكاميرات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كاميرا سيارة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وأكيد، صورتك وانت تركن بالمحاولة الرابعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.17,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.3,
+   "cover": true
+  }
+ }
+}

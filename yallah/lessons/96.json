@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Calling a taxi",
+ "word": {
+  "full": "Can you call a taxi for me, please?",
+  "parts": [
+   "Can you call",
+   "a taxi for me,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can you call a taxi for me, please?",
+   "A",
+   "fe:luggage",
+   {
+    "tts": "Can you call... a taxi... for me... please?"
+   }
+  ],
+  [
+   "Can you call a taxi for me, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can you call a taxi for me, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "A taxi, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, I'll call one now.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti taxi, ma 3raftch tkellmo? Kifach tsewwel?",
+    "بغيتي طاكسي وما عرفتيش تكلمو؟ كِيفاش تسَوّل؟",
+    "Need a taxi and don't know how to call one? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن تطلب لي تاكسي؟",
+   "Can you call a taxi for me, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "ممكن تطلب لي تاكسي عافاك؟",
+  "title": "كيفاش تقول «اطلب لي تاكسي» بالإنجليزية؟ #6 🇲🇦",
+  "o1": "الجّاية رقم سبعة: تابْعنا باش ما تفوتكش.",
+  "endQ": "الجاية: #7"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Biddak taxi, ma 3arafit tekellmo? Kif bitis2al?",
+    "بِدّك تاكسي وما عرفت تكلّمه؟ كيف بِتِسأل؟",
+    "Need a taxi and don't know how to call one? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن تطلب لي تاكسي؟",
+   "Can you call a taxi for me, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن تطلب إلي تاكسي لو سمحت؟",
+  "title": "كيف بتحكي «اطلبلي تاكسي» بالإنجليزي؟ #6 🇵🇸",
+  "o1": "تابْعونا عشان ما تفوتكم الحلقة رقم سبعة!",
+  "endQ": "الجاية: #7"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 6
+ }
+}

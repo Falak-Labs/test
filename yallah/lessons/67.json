@@ -1,0 +1,170 @@
+{
+ "title": "Home",
+ "slow_take": true,
+ "word": {
+  "full": "Kitchen",
+  "parts": [
+   "Kit",
+   "chen"
+  ],
+  "say": [
+   "KIT",
+   "chen"
+  ],
+  "tts": [
+   "Kit",
+   "chen"
+  ],
+  "slow": "Kit... chen.",
+  "mean": "مطبخ",
+  "ar": {
+   "ma": "كيتشن",
+   "pa": "كيتشن"
+  }
+ },
+ "en": [
+  [
+   "It smells good!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I am cooking.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Come and eat!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Kitchen",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Kitchen: l-T ma kat-tsma3ch! 3lach? Bqa 7ta l-akhir!",
+    "Kitchen: الT ما كتتسمعش! علاش؟ بقا حتى للآخر!",
+    "Kitchen: you do not hear the T! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "كوزينة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ri7tha zwina!",
+    "ريحتها زوينة!"
+   ],
+   [
+    "Ana kanTiyb.",
+    "أنا كنطيب."
+   ],
+   [
+    "Aji takol!",
+    "أجي تاكل!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My mother is in the kitchen.",
+   "hot": [
+    5
+   ],
+   "dz": "Mmi f l-kuzina.",
+   "ar": "مي ف الكوزينة."
+  },
+  "ah": [
+   "كيت",
+   "شن"
+  ],
+  "mean": "كوزينة",
+  "hookq": "علاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Kitchen: el-T ma btinsma3! Laish? Dallak la-akher!",
+    "Kitchen: الT ما بتنسمع! ليش؟ ضلك للآخر!",
+    "Kitchen: you do not hear the T! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "مطبخ",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ri7ito 7elwe!",
+    "ريحته حلوة!"
+   ],
+   [
+    "Ana bTbukh.",
+    "أنا بطبخ."
+   ],
+   [
+    "Ta3al kul!",
+    "تعال كول!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My mother is in the kitchen.",
+   "hot": [
+    5
+   ],
+   "dz": "Immi bil-matbakh.",
+   "ar": "إمي بالمطبخ."
+  },
+  "ah": [
+   "كيت",
+   "شن"
+  ],
+  "mean": "مطبخ",
+  "hookq": "ليش؟",
+  "stay": "ضلك للآخر!"
+ }
+}

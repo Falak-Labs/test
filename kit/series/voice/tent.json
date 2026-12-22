@@ -1,0 +1,1257 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 64.0,
+ "words": 227,
+ "words_per_sec": 3.55,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 6.521,
+   "text": "If you can weave a house from goat hair that stops desert rain and still lets the breeze through, congrats, you just built a Bedouin tent.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.13,
+     "end": 0.34
+    },
+    {
+     "w": "you",
+     "start": 0.34,
+     "end": 0.549
+    },
+    {
+     "w": "can",
+     "start": 0.549,
+     "end": 0.759
+    },
+    {
+     "w": "weave",
+     "start": 0.759,
+     "end": 0.969
+    },
+    {
+     "w": "a",
+     "start": 0.969,
+     "end": 1.179
+    },
+    {
+     "w": "house",
+     "start": 1.179,
+     "end": 1.388
+    },
+    {
+     "w": "from",
+     "start": 1.388,
+     "end": 1.598
+    },
+    {
+     "w": "goat",
+     "start": 1.598,
+     "end": 1.808
+    },
+    {
+     "w": "hair",
+     "start": 1.808,
+     "end": 2.017
+    },
+    {
+     "w": "that",
+     "start": 2.017,
+     "end": 2.227
+    },
+    {
+     "w": "stops",
+     "start": 2.227,
+     "end": 2.437
+    },
+    {
+     "w": "desert",
+     "start": 2.437,
+     "end": 2.802
+    },
+    {
+     "w": "rain",
+     "start": 2.802,
+     "end": 3.012
+    },
+    {
+     "w": "and",
+     "start": 3.012,
+     "end": 3.221
+    },
+    {
+     "w": "still",
+     "start": 3.221,
+     "end": 3.431
+    },
+    {
+     "w": "lets",
+     "start": 3.431,
+     "end": 3.641
+    },
+    {
+     "w": "the",
+     "start": 3.641,
+     "end": 3.851
+    },
+    {
+     "w": "breeze",
+     "start": 3.851,
+     "end": 4.06
+    },
+    {
+     "w": "through,",
+     "start": 4.06,
+     "end": 4.27
+    },
+    {
+     "w": "congrats,",
+     "start": 4.41,
+     "end": 4.818
+    },
+    {
+     "w": "you",
+     "start": 4.818,
+     "end": 5.053
+    },
+    {
+     "w": "just",
+     "start": 5.053,
+     "end": 5.288
+    },
+    {
+     "w": "built",
+     "start": 5.288,
+     "end": 5.522
+    },
+    {
+     "w": "a",
+     "start": 5.522,
+     "end": 5.757
+    },
+    {
+     "w": "Bedouin",
+     "start": 5.757,
+     "end": 6.165
+    },
+    {
+     "w": "tent.",
+     "start": 6.165,
+     "end": 6.4
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 6.885,
+   "end": 10.438,
+   "text": "But the desert sun is brutal, and a thin tent turns into an oven.",
+   "words": [
+    {
+     "w": "But",
+     "start": 7.035,
+     "end": 7.229
+    },
+    {
+     "w": "the",
+     "start": 7.229,
+     "end": 7.423
+    },
+    {
+     "w": "desert",
+     "start": 7.423,
+     "end": 7.76
+    },
+    {
+     "w": "sun",
+     "start": 7.76,
+     "end": 7.954
+    },
+    {
+     "w": "is",
+     "start": 7.954,
+     "end": 8.148
+    },
+    {
+     "w": "brutal,",
+     "start": 8.148,
+     "end": 8.485
+    },
+    {
+     "w": "and",
+     "start": 8.635,
+     "end": 8.815
+    },
+    {
+     "w": "a",
+     "start": 8.815,
+     "end": 8.996
+    },
+    {
+     "w": "thin",
+     "start": 8.996,
+     "end": 9.176
+    },
+    {
+     "w": "tent",
+     "start": 9.176,
+     "end": 9.356
+    },
+    {
+     "w": "turns",
+     "start": 9.356,
+     "end": 9.537
+    },
+    {
+     "w": "into",
+     "start": 9.537,
+     "end": 9.851
+    },
+    {
+     "w": "an",
+     "start": 9.851,
+     "end": 10.031
+    },
+    {
+     "w": "oven.",
+     "start": 10.031,
+     "end": 10.345
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 10.802,
+   "end": 15.271,
+   "text": "So you make it black and thick. It throws deep shade, and the hot air slips out through the weave.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.912,
+     "end": 11.128
+    },
+    {
+     "w": "you",
+     "start": 11.128,
+     "end": 11.343
+    },
+    {
+     "w": "make",
+     "start": 11.343,
+     "end": 11.559
+    },
+    {
+     "w": "it",
+     "start": 11.559,
+     "end": 11.775
+    },
+    {
+     "w": "black",
+     "start": 11.775,
+     "end": 11.991
+    },
+    {
+     "w": "and",
+     "start": 11.991,
+     "end": 12.206
+    },
+    {
+     "w": "thick.",
+     "start": 12.206,
+     "end": 12.422
+    },
+    {
+     "w": "It",
+     "start": 12.482,
+     "end": 12.714
+    },
+    {
+     "w": "throws",
+     "start": 12.714,
+     "end": 12.947
+    },
+    {
+     "w": "deep",
+     "start": 12.947,
+     "end": 13.18
+    },
+    {
+     "w": "shade,",
+     "start": 13.18,
+     "end": 13.412
+    },
+    {
+     "w": "and",
+     "start": 13.572,
+     "end": 13.749
+    },
+    {
+     "w": "the",
+     "start": 13.749,
+     "end": 13.925
+    },
+    {
+     "w": "hot",
+     "start": 13.925,
+     "end": 14.102
+    },
+    {
+     "w": "air",
+     "start": 14.102,
+     "end": 14.279
+    },
+    {
+     "w": "slips",
+     "start": 14.279,
+     "end": 14.455
+    },
+    {
+     "w": "out",
+     "start": 14.455,
+     "end": 14.632
+    },
+    {
+     "w": "through",
+     "start": 14.632,
+     "end": 14.809
+    },
+    {
+     "w": "the",
+     "start": 14.809,
+     "end": 14.985
+    },
+    {
+     "w": "weave.",
+     "start": 14.985,
+     "end": 15.162
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.635,
+   "end": 17.74,
+   "text": "But if air gets through, so does the rain.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.765,
+     "end": 15.973
+    },
+    {
+     "w": "if",
+     "start": 15.973,
+     "end": 16.181
+    },
+    {
+     "w": "air",
+     "start": 16.181,
+     "end": 16.389
+    },
+    {
+     "w": "gets",
+     "start": 16.389,
+     "end": 16.597
+    },
+    {
+     "w": "through,",
+     "start": 16.597,
+     "end": 16.805
+    },
+    {
+     "w": "so",
+     "start": 16.975,
+     "end": 17.152
+    },
+    {
+     "w": "does",
+     "start": 17.152,
+     "end": 17.33
+    },
+    {
+     "w": "the",
+     "start": 17.33,
+     "end": 17.508
+    },
+    {
+     "w": "rain.",
+     "start": 17.508,
+     "end": 17.685
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.104,
+   "end": 23.208,
+   "text": "So you trust the goats. When their hair gets wet, it swells and closes the gaps, and the rain runs off.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.214,
+     "end": 18.426
+    },
+    {
+     "w": "you",
+     "start": 18.426,
+     "end": 18.638
+    },
+    {
+     "w": "trust",
+     "start": 18.638,
+     "end": 18.85
+    },
+    {
+     "w": "the",
+     "start": 18.85,
+     "end": 19.062
+    },
+    {
+     "w": "goats.",
+     "start": 19.062,
+     "end": 19.274
+    },
+    {
+     "w": "When",
+     "start": 19.394,
+     "end": 19.586
+    },
+    {
+     "w": "their",
+     "start": 19.586,
+     "end": 19.778
+    },
+    {
+     "w": "hair",
+     "start": 19.778,
+     "end": 19.97
+    },
+    {
+     "w": "gets",
+     "start": 19.97,
+     "end": 20.162
+    },
+    {
+     "w": "wet,",
+     "start": 20.162,
+     "end": 20.354
+    },
+    {
+     "w": "it",
+     "start": 20.534,
+     "end": 20.752
+    },
+    {
+     "w": "swells",
+     "start": 20.752,
+     "end": 20.97
+    },
+    {
+     "w": "and",
+     "start": 20.97,
+     "end": 21.188
+    },
+    {
+     "w": "closes",
+     "start": 21.188,
+     "end": 21.568
+    },
+    {
+     "w": "the",
+     "start": 21.568,
+     "end": 21.786
+    },
+    {
+     "w": "gaps,",
+     "start": 21.786,
+     "end": 22.004
+    },
+    {
+     "w": "and",
+     "start": 22.004,
+     "end": 22.222
+    },
+    {
+     "w": "the",
+     "start": 22.222,
+     "end": 22.44
+    },
+    {
+     "w": "rain",
+     "start": 22.44,
+     "end": 22.658
+    },
+    {
+     "w": "runs",
+     "start": 22.658,
+     "end": 22.876
+    },
+    {
+     "w": "off.",
+     "start": 22.876,
+     "end": 23.094
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.573,
+   "end": 27.125,
+   "text": "But desert wind keeps changing direction and throws sand in your face.",
+   "words": [
+    {
+     "w": "But",
+     "start": 23.703,
+     "end": 23.927
+    },
+    {
+     "w": "desert",
+     "start": 23.927,
+     "end": 24.317
+    },
+    {
+     "w": "wind",
+     "start": 24.317,
+     "end": 24.54
+    },
+    {
+     "w": "keeps",
+     "start": 24.54,
+     "end": 24.764
+    },
+    {
+     "w": "changing",
+     "start": 24.764,
+     "end": 25.154
+    },
+    {
+     "w": "direction",
+     "start": 25.154,
+     "end": 25.71
+    },
+    {
+     "w": "and",
+     "start": 25.71,
+     "end": 25.934
+    },
+    {
+     "w": "throws",
+     "start": 25.934,
+     "end": 26.157
+    },
+    {
+     "w": "sand",
+     "start": 26.157,
+     "end": 26.381
+    },
+    {
+     "w": "in",
+     "start": 26.381,
+     "end": 26.605
+    },
+    {
+     "w": "your",
+     "start": 26.605,
+     "end": 26.829
+    },
+    {
+     "w": "face.",
+     "start": 26.829,
+     "end": 27.053
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 27.49,
+   "end": 31.781,
+   "text": "So the walls are loose panels on pins. Drop them on the windy side, and open the other.",
+   "words": [
+    {
+     "w": "So",
+     "start": 27.6,
+     "end": 27.796
+    },
+    {
+     "w": "the",
+     "start": 27.796,
+     "end": 27.991
+    },
+    {
+     "w": "walls",
+     "start": 27.991,
+     "end": 28.187
+    },
+    {
+     "w": "are",
+     "start": 28.187,
+     "end": 28.382
+    },
+    {
+     "w": "loose",
+     "start": 28.382,
+     "end": 28.578
+    },
+    {
+     "w": "panels",
+     "start": 28.578,
+     "end": 28.918
+    },
+    {
+     "w": "on",
+     "start": 28.918,
+     "end": 29.114
+    },
+    {
+     "w": "pins.",
+     "start": 29.114,
+     "end": 29.31
+    },
+    {
+     "w": "Drop",
+     "start": 29.31,
+     "end": 29.505
+    },
+    {
+     "w": "them",
+     "start": 29.505,
+     "end": 29.701
+    },
+    {
+     "w": "on",
+     "start": 29.701,
+     "end": 29.896
+    },
+    {
+     "w": "the",
+     "start": 29.896,
+     "end": 30.092
+    },
+    {
+     "w": "windy",
+     "start": 30.092,
+     "end": 30.432
+    },
+    {
+     "w": "side,",
+     "start": 30.432,
+     "end": 30.628
+    },
+    {
+     "w": "and",
+     "start": 30.628,
+     "end": 30.823
+    },
+    {
+     "w": "open",
+     "start": 30.823,
+     "end": 31.164
+    },
+    {
+     "w": "the",
+     "start": 31.164,
+     "end": 31.36
+    },
+    {
+     "w": "other.",
+     "start": 31.36,
+     "end": 31.7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.146,
+   "end": 34.917,
+   "text": "But the family moves with its herds, again and again.",
+   "words": [
+    {
+     "w": "But",
+     "start": 32.286,
+     "end": 32.468
+    },
+    {
+     "w": "the",
+     "start": 32.468,
+     "end": 32.65
+    },
+    {
+     "w": "family",
+     "start": 32.65,
+     "end": 33.102
+    },
+    {
+     "w": "moves",
+     "start": 33.102,
+     "end": 33.419
+    },
+    {
+     "w": "with",
+     "start": 33.419,
+     "end": 33.602
+    },
+    {
+     "w": "its",
+     "start": 33.602,
+     "end": 33.784
+    },
+    {
+     "w": "herds,",
+     "start": 33.784,
+     "end": 33.966
+    },
+    {
+     "w": "again",
+     "start": 34.096,
+     "end": 34.38
+    },
+    {
+     "w": "and",
+     "start": 34.38,
+     "end": 34.542
+    },
+    {
+     "w": "again.",
+     "start": 34.542,
+     "end": 34.826
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 35.281,
+   "end": 39.917,
+   "text": "So the whole house is just woven strips, wooden poles and ropes, and it packs onto a camel.",
+   "words": [
+    {
+     "w": "So",
+     "start": 35.391,
+     "end": 35.585
+    },
+    {
+     "w": "the",
+     "start": 35.585,
+     "end": 35.78
+    },
+    {
+     "w": "whole",
+     "start": 35.78,
+     "end": 35.974
+    },
+    {
+     "w": "house",
+     "start": 35.974,
+     "end": 36.169
+    },
+    {
+     "w": "is",
+     "start": 36.169,
+     "end": 36.363
+    },
+    {
+     "w": "just",
+     "start": 36.363,
+     "end": 36.558
+    },
+    {
+     "w": "woven",
+     "start": 36.558,
+     "end": 36.897
+    },
+    {
+     "w": "strips,",
+     "start": 36.897,
+     "end": 37.091
+    },
+    {
+     "w": "wooden",
+     "start": 37.141,
+     "end": 37.502
+    },
+    {
+     "w": "poles",
+     "start": 37.502,
+     "end": 37.863
+    },
+    {
+     "w": "and",
+     "start": 37.863,
+     "end": 38.07
+    },
+    {
+     "w": "ropes,",
+     "start": 38.07,
+     "end": 38.431
+    },
+    {
+     "w": "and",
+     "start": 38.481,
+     "end": 38.663
+    },
+    {
+     "w": "it",
+     "start": 38.663,
+     "end": 38.845
+    },
+    {
+     "w": "packs",
+     "start": 38.845,
+     "end": 39.026
+    },
+    {
+     "w": "onto",
+     "start": 39.026,
+     "end": 39.343
+    },
+    {
+     "w": "a",
+     "start": 39.343,
+     "end": 39.525
+    },
+    {
+     "w": "camel.",
+     "start": 39.525,
+     "end": 39.841
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 40.281,
+   "end": 43.969,
+   "text": "But before you pack up, follow, because next we're building a washing machine.",
+   "words": [
+    {
+     "w": "But",
+     "start": 40.431,
+     "end": 40.603
+    },
+    {
+     "w": "before",
+     "start": 40.603,
+     "end": 40.904
+    },
+    {
+     "w": "you",
+     "start": 40.904,
+     "end": 41.076
+    },
+    {
+     "w": "pack",
+     "start": 41.076,
+     "end": 41.249
+    },
+    {
+     "w": "up,",
+     "start": 41.249,
+     "end": 41.421
+    },
+    {
+     "w": "follow,",
+     "start": 41.591,
+     "end": 41.931
+    },
+    {
+     "w": "because",
+     "start": 42.061,
+     "end": 42.379
+    },
+    {
+     "w": "next",
+     "start": 42.379,
+     "end": 42.562
+    },
+    {
+     "w": "we're",
+     "start": 42.562,
+     "end": 42.744
+    },
+    {
+     "w": "building",
+     "start": 42.744,
+     "end": 43.062
+    },
+    {
+     "w": "a",
+     "start": 43.062,
+     "end": 43.245
+    },
+    {
+     "w": "washing",
+     "start": 43.245,
+     "end": 43.563
+    },
+    {
+     "w": "machine.",
+     "start": 43.563,
+     "end": 43.881
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 44.333,
+   "end": 51.188,
+   "text": "Now the story: women weave every strip by hand on a loom on the ground, and a curtain splits the tent into the guests' side and the family's.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 44.433,
+     "end": 44.639
+    },
+    {
+     "w": "the",
+     "start": 44.639,
+     "end": 44.845
+    },
+    {
+     "w": "story:",
+     "start": 44.845,
+     "end": 45.203
+    },
+    {
+     "w": "women",
+     "start": 45.373,
+     "end": 45.702
+    },
+    {
+     "w": "weave",
+     "start": 45.702,
+     "end": 45.891
+    },
+    {
+     "w": "every",
+     "start": 45.891,
+     "end": 46.361
+    },
+    {
+     "w": "strip",
+     "start": 46.361,
+     "end": 46.55
+    },
+    {
+     "w": "by",
+     "start": 46.55,
+     "end": 46.739
+    },
+    {
+     "w": "hand",
+     "start": 46.739,
+     "end": 46.928
+    },
+    {
+     "w": "on",
+     "start": 46.928,
+     "end": 47.117
+    },
+    {
+     "w": "a",
+     "start": 47.117,
+     "end": 47.306
+    },
+    {
+     "w": "loom",
+     "start": 47.306,
+     "end": 47.496
+    },
+    {
+     "w": "on",
+     "start": 47.496,
+     "end": 47.685
+    },
+    {
+     "w": "the",
+     "start": 47.685,
+     "end": 47.874
+    },
+    {
+     "w": "ground,",
+     "start": 47.874,
+     "end": 48.063
+    },
+    {
+     "w": "and",
+     "start": 48.193,
+     "end": 48.377
+    },
+    {
+     "w": "a",
+     "start": 48.377,
+     "end": 48.56
+    },
+    {
+     "w": "curtain",
+     "start": 48.56,
+     "end": 48.88
+    },
+    {
+     "w": "splits",
+     "start": 48.88,
+     "end": 49.063
+    },
+    {
+     "w": "the",
+     "start": 49.063,
+     "end": 49.247
+    },
+    {
+     "w": "tent",
+     "start": 49.247,
+     "end": 49.43
+    },
+    {
+     "w": "into",
+     "start": 49.43,
+     "end": 49.75
+    },
+    {
+     "w": "the",
+     "start": 49.75,
+     "end": 49.933
+    },
+    {
+     "w": "guests'",
+     "start": 49.933,
+     "end": 50.117
+    },
+    {
+     "w": "side",
+     "start": 50.117,
+     "end": 50.3
+    },
+    {
+     "w": "and",
+     "start": 50.3,
+     "end": 50.484
+    },
+    {
+     "w": "the",
+     "start": 50.484,
+     "end": 50.668
+    },
+    {
+     "w": "family's.",
+     "start": 50.668,
+     "end": 51.123
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 51.552,
+   "end": 55.594,
+   "text": "Zero nails, zero bricks, and thousands of years of desert storms.",
+   "words": [
+    {
+     "w": "Zero",
+     "start": 51.632,
+     "end": 52.166
+    },
+    {
+     "w": "nails,",
+     "start": 52.166,
+     "end": 52.472
+    },
+    {
+     "w": "zero",
+     "start": 52.602,
+     "end": 53.11
+    },
+    {
+     "w": "bricks,",
+     "start": 53.11,
+     "end": 53.402
+    },
+    {
+     "w": "and",
+     "start": 53.562,
+     "end": 53.794
+    },
+    {
+     "w": "thousands",
+     "start": 53.794,
+     "end": 54.199
+    },
+    {
+     "w": "of",
+     "start": 54.199,
+     "end": 54.431
+    },
+    {
+     "w": "years",
+     "start": 54.431,
+     "end": 54.663
+    },
+    {
+     "w": "of",
+     "start": 54.663,
+     "end": 54.895
+    },
+    {
+     "w": "desert",
+     "start": 54.895,
+     "end": 55.3
+    },
+    {
+     "w": "storms.",
+     "start": 55.3,
+     "end": 55.532
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 55.958,
+   "end": 58.74,
+   "text": "And congrats, you just built a Bedouin tent yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 56.088,
+     "end": 56.336
+    },
+    {
+     "w": "congrats,",
+     "start": 56.336,
+     "end": 56.768
+    },
+    {
+     "w": "you",
+     "start": 56.928,
+     "end": 57.125
+    },
+    {
+     "w": "just",
+     "start": 57.125,
+     "end": 57.322
+    },
+    {
+     "w": "built",
+     "start": 57.322,
+     "end": 57.519
+    },
+    {
+     "w": "a",
+     "start": 57.519,
+     "end": 57.716
+    },
+    {
+     "w": "Bedouin",
+     "start": 57.716,
+     "end": 58.058
+    },
+    {
+     "w": "tent",
+     "start": 58.058,
+     "end": 58.255
+    },
+    {
+     "w": "yourself.",
+     "start": 58.255,
+     "end": 58.598
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 59.104,
+   "end": 64.021,
+   "text": "It keeps out desert storms with goat hair, and your umbrella flips inside out at the first breeze.",
+   "words": [
+    {
+     "w": "It",
+     "start": 59.244,
+     "end": 59.468
+    },
+    {
+     "w": "keeps",
+     "start": 59.468,
+     "end": 59.692
+    },
+    {
+     "w": "out",
+     "start": 59.692,
+     "end": 59.917
+    },
+    {
+     "w": "desert",
+     "start": 59.917,
+     "end": 60.307
+    },
+    {
+     "w": "storms",
+     "start": 60.307,
+     "end": 60.531
+    },
+    {
+     "w": "with",
+     "start": 60.531,
+     "end": 60.755
+    },
+    {
+     "w": "goat",
+     "start": 60.755,
+     "end": 60.98
+    },
+    {
+     "w": "hair,",
+     "start": 60.98,
+     "end": 61.204
+    },
+    {
+     "w": "and",
+     "start": 61.204,
+     "end": 61.428
+    },
+    {
+     "w": "your",
+     "start": 61.428,
+     "end": 61.652
+    },
+    {
+     "w": "umbrella",
+     "start": 61.652,
+     "end": 62.208
+    },
+    {
+     "w": "flips",
+     "start": 62.208,
+     "end": 62.433
+    },
+    {
+     "w": "inside",
+     "start": 62.433,
+     "end": 62.823
+    },
+    {
+     "w": "out",
+     "start": 62.823,
+     "end": 63.047
+    },
+    {
+     "w": "at",
+     "start": 63.047,
+     "end": 63.271
+    },
+    {
+     "w": "the",
+     "start": 63.271,
+     "end": 63.496
+    },
+    {
+     "w": "first",
+     "start": 63.496,
+     "end": 63.72
+    },
+    {
+     "w": "breeze.",
+     "start": 63.72,
+     "end": 63.944
+    }
+   ]
+  }
+ ]
+}

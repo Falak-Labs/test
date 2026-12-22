@@ -1,0 +1,122 @@
+{
+ "kind": "situation",
+ "title": "Asking the way",
+ "word": {
+  "full": "Excuse me, where is the station?",
+  "parts": [
+   "Excuse me,",
+   "where is",
+   "the station?"
+  ]
+ },
+ "en": [
+  [
+   "Excuse me, where is the station?",
+   "A",
+   "fe:raised_hand",
+   {
+    "tts": "Excuse me... where is... the station?"
+   }
+  ],
+  [
+   "Excuse me, where is the station?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Excuse me, where is the station?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Where's the station?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Go straight, then turn left.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Tlefti fblad jdida? Kifach tsawel 3la l-mo7atta?",
+    "تلفتي فبلاد جديدة؟ كيفاش تسول على المحطة؟",
+    "Lost in a new country? How do you ask for the station?"
+   ]
+  ],
+  "board": [
+   "فين المحطة؟",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قول معايا بشوية:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزربة!"
+   ],
+   [
+    "3awdha!",
+    "عاودها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوبك:"
+   ]
+  ],
+  "mean": "سمح ليا، فين المحطة؟",
+  "title": "كيفاش تسول «فين المحطة؟» بالإنجليزية؟ 🚉🇲🇦",
+  "o1": "عجباتك؟ جربها فأول سفر ليك، وتابعنا باش تتعلم جملة جديدة كل نهار!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Dayi3 bi-balad jdid? Kif bitsa2al 3an il-ma7atta?",
+    "ضايع ببلد جديد؟ كيف بتسأل عن المحطة؟",
+    "Lost in a new country? How do you ask for the station?"
+   ]
+  ],
+  "board": [
+   "وين المحطة؟",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول معي شوي شوي:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هسا بسرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مرة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابك، قول بس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رح يردلك:"
+   ]
+  ],
+  "mean": "لو سمحت، وين المحطة؟",
+  "title": "كيف بتسأل «وين المحطة؟» بالإنجليزي؟ 🚉🇵🇸",
+  "o1": "عجبتك؟ جربها بأول سفرة إلك، وتابعنا عشان تتعلم جملة جديدة كل يوم!"
+ }
+}

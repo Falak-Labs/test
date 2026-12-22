@@ -1,0 +1,12 @@
+# Yallah Say, episode 62 (pa): five phrases, quiz, hard word (Whistle) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Whistle فيها T ساكتة! وين هي؟ ضلك للآخر!
+T | p01t | بحب الموسيقى.
+T | p02t | بتقدر تغني؟
+T | p03t | جرب، من فضلك.
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Whistle.
+T | w6 | Good job! Whistle!
+T | v2 | الأستاذ عنده صفارة.
+T | Tsl | Wis... ul.

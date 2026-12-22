@@ -1,0 +1,283 @@
+
+three_L004  PASS  cost 8.5
+  ref     : رسول الله صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قال
+  expected: r s w l (a) l l h sˤ a l aː (a) l aː h (u) ʕ a l a j h (i) w a s a l a m (a) q l
+  heard   : ɹ a s uː ɹ l l aː h s a l a l l aː h ʕ a l iː h w s l l a m q aː l
+    . عليه: vowel: a not heard; cons: j heard as iː
+    . وسلم: vowel: a not heard; vowel: a not heard
+
+three_L005  CHECK  cost 8.5
+  ref     : يَتْبَعُ الْمَيِّتَ ثَلَاثَةٌ، فَيَرْجِعُ اثْنَانِ وَيَبْقَى مَعَهُ وَاحِدٌ
+  expected: j a t b a ʕ (u) (a) l m a j i t (a) θ a l aː θ a (t) (u) (n) f a j a r dʒ i ʕ (u) (i) θ n aː n (i) w a j a b q aː m a ʕ a h (u) w aː ħ i d (u) (n)
+  heard   : j a t b ʕ l m a iː t a f l aː θ a f a j a r dʒ ʔ u θ n aː n w j a b q aː m a ʕ h uː w aː ħ d
+    . يتبع: vowel: a not heard
+    . الميت: cons: j not heard
+   !! ثلاثة: CONS: θ heard as f; vowel: a not heard
+    . فيرجع: vowel: i not heard
+    . ويبقى: vowel: a not heard
+    . معه: vowel: a not heard
+    . واحد: vowel: i not heard
+
+three_L006  CHECK  cost 5.6
+  ref     : يَتْبَعُهُ أَهْلُهُ وَمَالُهُ وَعَمَلُهُ
+  expected: j a t b a ʕ u h (u) ʔ a h l u h (u) w a m aː l u h (u) w a ʕ a m a l u h (u)
+  heard   : j a ts b a ʕ h u ʔ a h l u w a m aː n o w a ʕ a m a d o
+   !! يتبعه: CONS: t heard as ts; vowel: u not heard
+   !! وماله: CONS: l heard as n
+   !! وعمله: CONS: l heard as d
+
+three_L007  CHECK  cost 5.5
+  ref     : فَيَرْجِعُ أَهْلُهُ وَمَالُهُ وَيَبْقَى عَمَلُهُ
+  expected: f a j a r dʒ i ʕ (u) ʔ a h l u h (u) w a m aː l u h (u) w a j a b q aː ʕ a m a l u h (u)
+  heard   : f a j a r dʒ ʕ ʔ a h l h uː w a m aː l h w a j a b q aː ʕ a m d h
+    . فيرجع: vowel: i not heard
+    . أهله: vowel: u not heard
+    . وماله: vowel: u not heard
+   !! عمله: vowel: a not heard; CONS: l heard as d; vowel: u not heard
+
+seven_L003  PASS  cost 8.5
+  ref     : رسول الله صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ قال
+  expected: r s w l (a) l l h sˤ a l aː (a) l aː h (u) ʕ a l a j h (i) w a s a l a m (a) q l
+  heard   : ɹ a s uː ɹ l l aː h s l a l l aː h ʕ l iː h w a s a l l a m q aː l
+    . صلى: vowel: a not heard
+    . عليه: vowel: a not heard; vowel: a not heard; cons: j heard as iː
+
+seven_L004  PASS  cost 6.1
+  ref     : سَبْعَةٌ يُظِلُّهُمُ اللَّهُ فِي ظِلِّهِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ
+  expected: s a b ʕ a (t) (u) (n) j u ðˤ i l u h u m (u) (a) l aː h (u) f iː ðˤ i l i h (i) j a w m (a) l aː ðˤ i l (a) ʔ i l aː ðˤ i l u h (u)
+  heard   : s a b ʕ t u n j u ð i l l h u m l l aː h u f iː ð i l l j aː m a l aː ð i l l a ʔ i l l aː ð l l h
+    . سبعة: vowel: a not heard
+    . يظلهم: vowel: u not heard
+    . ظله: vowel: i not heard
+    . يوم: cons: w not heard
+    . ظله: vowel: i not heard; vowel: u not heard
+
+seven_L005  PASS  cost 1.8
+  ref     : الْإِمَامُ الْعَادِلُ
+  expected: (a) l ʔ i m aː m (u) (a) l ʕ aː d i l (u)
+  heard   : ʔ a l ʔ i m aː m l ʕ aː d l
+    . العادل: vowel: i not heard
+
+seven_L006  PASS  cost 2.2
+  ref     : وَشَابٌّ نَشَأَ فِي عِبَادَةِ رَبِّهِ
+  expected: w a ʃ aː b (u) (n) n a ʃ a ʔ (a) f iː ʕ i b aː d a (t) (i) r a b i h (i)
+  heard   : w a ʃ aː b u n a ʃ a ʔ f iː ʔ i b aː d a t r a b
+    . ربه: vowel: i not heard
+
+seven_L007  CHECK  cost 5.4
+  ref     : وَرَجُلٌ قَلْبُهُ مُعَلَّقٌ فِي الْمَسَاجِدِ
+  expected: w a r a dʒ u l (u) (n) q a l b u h (u) m u ʕ a l a q (u) (n) f iː (a) l m a s aː dʒ i d (i)
+  heard   : w a ɹ a dʒ l n ʔ a l b h uː m u ʕ a l l a q u n f l m a s aː dʒ t
+    . ورجل: vowel: u not heard
+    . قلبه: vowel: u not heard
+    . في: vowel: iː not heard
+   !! المساجد: vowel: i not heard; CONS: d heard as t
+
+seven_L008  PASS  cost 10.2
+  ref     : وَرَجُلَانِ تَحَابَّا فِي اللَّهِ اجْتَمَعَا عَلَيْهِ وَتَفَرَّقَا عَلَيْهِ
+  expected: w a r a dʒ u l aː n (i) t a ħ aː b aː f iː (a) l aː h (i) (i) dʒ t a m a ʕ aː ʕ a l a j h (i) w a t a f a r a q aː ʕ a l a j h (i)
+  heard   : w a r a dʒ u l aː n iː t ħ aː b aː f l l aː ʔ dʒ t a m ʕ aː ʕ a l a w a t f a r r q aː ʕ l
+    . تحابا: vowel: a not heard
+    . في: vowel: iː not heard
+    . اجتمعا: vowel: a not heard
+    . عليه: cons: j not heard
+    . وتفرقا: vowel: a not heard; vowel: a not heard
+    . عليه: vowel: a not heard; vowel: a not heard; cons: j not heard
+
+seven_L009  CHECK  cost 7.2
+  ref     : وَرَجُلٌ طَلَبَتْهُ امْرَأَةٌ ذَاتُ مَنْصِبٍ وَجَمَالٍ فَقَالَ إِنِّي أَخَافُ اللَّهَ
+  expected: w a r a dʒ u l (u) (n) tˤ a l a b a t h (u) (i) m r a ʔ a (t) (u) (n) ð aː t (u) m a n sˤ i b (i) (n) w a dʒ a m aː l (i) (n) f a q aː l (a) ʔ i n iː ʔ a x aː f (u) (a) l aː h (a)
+  heard   : w a r a dʒ u n n q a l b a t h u m ɹ a ʔ n ð aː t m a n θ i b i n w a dʒ a m aː l f a q aː l ʔ i n m iː a x aː f a l l aː h
+    . ورجل: cons: l not heard
+   !! طلبته: CONS: tˤ heard as q; vowel: a not heard
+    . امرأة: vowel: a not heard
+
+seven_L010  PASS  cost 8.6
+  ref     : وَرَجُلٌ تَصَدَّقَ أَخْفَى حَتَّى لَا تَعْلَمَ شِمَالُهُ مَا تُنْفِقُ يَمِينُهُ
+  expected: w a r a dʒ u l (u) (n) t a sˤ a d a q (a) ʔ a x f aː ħ a t aː l aː t a ʕ l a m (a) ʃ i m aː l u h (u) m aː t u n f i q (u) j a m iː n u h (u)
+  heard   : w a ɹ dʒ n n t a s a d a q ʔ a x f aː ħ a t aː l aː t ʕ l a m a ʃ m aː l h m aː t u f q u j a m iː n h
+    . ورجل: vowel: a not heard; vowel: u not heard; cons: l not heard
+    . تعلم: vowel: a not heard
+    . شماله: vowel: i not heard; vowel: u not heard
+    . تنفق: cons: n not heard; vowel: i not heard
+    . يمينه: vowel: u not heard
+
+seven_L011  PASS  cost 5.2
+  ref     : وَرَجُلٌ ذَكَرَ اللَّهَ خَالِيًا فَفَاضَتْ عَيْنَاهُ
+  expected: w a r a dʒ u l (u) (n) ð a k a r (a) (a) l aː h (a) x aː l i j (a) (n) f a f aː dˤ a t ʕ a j n aː h (u)
+  heard   : w a r a dʒ l u n ð a k r a l l aː h a x aː l i n f a f aː v a t ʔ iː n aː h
+    . ورجل: vowel: u not heard
+    . ذكر: vowel: a not heard
+    . خاليا: cons: j not heard
+    . عيناه: vowel: a not heard; cons: j heard as iː
+
+long01_L005  PASS  cost 16.5
+  ref     : النبي صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ هو اللي حكى هذي القصة لأصحابه قال
+  expected: (a) l n b j sˤ a l aː (a) l aː h (u) ʕ a l a j h (i) w a s a l a m (a) h w (a) l l j ħ k h ð j (a) l q sˤ (t) l ʔ sˤ ħ b h q l
+  heard   : ʔ n n a b iː s a l a l l a h ʕ l a h w a s a l l a m h uː l l i ħ a k a h aː d i a l q s a l ʔ a s ħ aː b a ɡ aː l
+    . عليه: vowel: a not heard; cons: j not heard
+
+long01_L006  PASS  cost 4.8
+  ref     : كَانَ فِيمَنْ كَانَ قَبْلَكُمْ رَجُلٌ قَتَلَ تِسْعَةً وَتِسْعِينَ نَفْسًا
+  expected: k aː n (a) f iː m a n k aː n (a) q a b l a k u m r a dʒ u l (u) (n) q a t a l (a) t i s ʕ a (t) (a) (n) w a t i s ʕ iː n (a) n a f s (a) (n)
+  heard   : k aː n a f iː m a n k aː n a q a b l a k u m r a dʒ u l q a t a l a t i s ʕ t i s ʔ iː n n a f s a n
+    . تسعة: vowel: a not heard
+    . وتسعين: cons: w not heard; vowel: a not heard; cons: n not heard
+
+long01_L043  PASS  cost 5.6
+  ref     : نَعَمْ، وَمَنْ يَحُولُ بَيْنَهُ وَبَيْنَ التَّوْبَةِ
+  expected: n a ʕ a m w a m a n j a ħ uː l (u) b a j n a h (u) w a b a j n (a) (a) t a w b a (t) (i)
+  heard   : n aː m w a m ə n j a ħ uː l uː b a n a h uː w a b a h iː n a t b a
+    . نعم: vowel: a not heard
+    . بينه: cons: j not heard
+    . وبين: cons: j heard as iː
+    . التوبة: vowel: a not heard; cons: w not heard
+
+long01_L048  CHECK  cost 6.7
+  ref     : انْطَلِقْ إِلَى أَرْضِ كَذَا وَكَذَا، فَإِنَّ بِهَا أُنَاسًا يَعْبُدُونَ اللَّهَ، فَاعْبُدِ اللَّهَ مَعَهُمْ، وَلَا تَرْجِعْ إِلَى أَرْضِكَ، فَإِنَّهَا أَرْضُ سَوْءٍ
+  expected: (i) n tˤ a l i q ʔ i l aː ʔ a r dˤ (i) k a ð aː w a k a ð aː f a ʔ i n (a) b i h aː ʔ u n aː s (a) (n) j a ʕ b u d uː n (a) (a) l aː h (a) f a ʕ b u d (i) (a) l aː h (a) m a ʕ a h u m w a l aː t a r dʒ i ʕ ʔ i l aː ʔ a r dˤ i k (a) f a ʔ i n a h aː ʔ a r dˤ (u) s a w ʔ (i) (n)
+  heard   : ʔ n q l i q ʔ i l aː ʔ a r d iː k a ð aː w a k a ð aː f a ʔ i n n a b i h aː ʔ u n aː s a n j a ʕ b d uː n a l l aː ħ f aː ʕ b u d l l aː h a m a ʕ h u m w a l aː t a r dʒ ʔ i l aː ʔ a r d i k f a ʔ i n n a h aː ʔ a r d u s a w ʔ
+   !! انطلق: CONS: tˤ heard as q; vowel: a not heard
+    . يعبدون: vowel: u not heard
+    . معهم: vowel: a not heard
+    . ترجع: vowel: i not heard
+
+long01_L076  PASS  cost 2.2
+  ref     : جَاءَ تَائِبًا مُقْبِلًا بِقَلْبِهِ إِلَى اللَّهِ
+  expected: dʒ aː ʔ (a) t aː ʔ i b (a) (n) m u q b i l (a) (n) b i q a l b i h (i) ʔ i l aː (a) l aː h (i)
+  heard   : dʒ aː ʔ a t aː ʔ i b a n m u q b i l a n b q a l b i h iː ʔ l a l l aː ħ
+    . بقلبه: vowel: i not heard
+    . إلى: vowel: i not heard
+
+long01_L078  PASS  cost 2.3
+  ref     : إِنَّهُ لَمْ يَعْمَلْ خَيْرًا قَطُّ
+  expected: ʔ i n a h (u) l a m j a ʕ m a l x a j r (a) (n) q a tˤ (u)
+  heard   : ʔ i n n a h uː l a m j ʕ m a l x a ɹ a n q a t
+    . يعمل: vowel: a not heard
+    . خيرا: cons: j not heard
+
+long01_L090  PASS  cost 14.4
+  ref     : وصلوا أسرى للنبي صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وفيهم امرأة تدوّر
+  expected: w sˤ l w ʔ s r l l n b j sˤ a l aː (a) l aː h (u) ʕ a l a j h (i) w a s a l a m (a) w f j h m (i) m r ʔ (t) t d w r
+  heard   : w s a l w ʔ s ɹ aː l n n a b iː s a l a l l aː h ʕ l a h w a s l l a m ʔ u f iː h u m ʔ m ɹ a ʕ a t d a w r
+    . عليه: vowel: a not heard; cons: j not heard
+    . وسلم: vowel: a not heard
+
+long01_L093  PASS  cost 8.9
+  ref     : فقال النبي صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ لأصحابه
+  expected: f q l (a) l n b j sˤ a l aː (a) l aː h (u) ʕ a l a j h (i) w a s a l a m (a) l ʔ sˤ ħ b h
+  heard   : f a ɡ aː l n a b iː s a l a l aː h ʔ ʕ l a h w a s a l l a m l i ʔ s ħ aː b
+    . عليه: vowel: a not heard; cons: j not heard
+
+long01_L094  PASS  cost 4.6
+  ref     : أَتُرَوْنَ هَذِهِ طَارِحَةً وَلَدَهَا فِي النَّارِ
+  expected: ʔ a t u r a w n (a) h a ð i h (i) tˤ aː r i ħ a (t) (a) (n) w a l a d a h aː f iː (a) n aː r (i)
+  heard   : ʔ a t ɹ a n a h aː ð i h iː t aː ɹ i ħ a t a w a l a d h aː f n n aː r
+    . أترون: vowel: u not heard; cons: w not heard
+    . ولدها: vowel: a not heard
+    . في: vowel: iː not heard
+
+long01_L095  CHECK  cost 10.3
+  ref     : قالوا: لَا، وَهِيَ تَقْدِرُ عَلَى أَلَّا تَطْرَحَهُ
+  expected: q l w l aː w a h i j (a) t a q d i r (u) ʕ a l aː ʔ a l aː t a tˤ r a ħ a h (u)
+  heard   : ɡ aː l l aː w h i t q d i ɹ ʕ l aː ʔ a l l aː t t ɹ a ħ a f
+    . وهي: vowel: a not heard; cons: j not heard
+    . تقدر: vowel: a not heard
+    . على: vowel: a not heard
+    . ألا: vowel: aː not heard
+   !! تطرحه: cons: t not heard; CONS: h heard as f
+
+long01_L097  PASS  cost 3.3
+  ref     : لَلَّهُ أَرْحَمُ بِعِبَادِهِ مِنْ هَذِهِ بِوَلَدِهَا
+  expected: l a l aː h (u) ʔ a r ħ a m (u) b i ʕ i b aː d i h (i) m i n h a ð i h (i) b i w a l a d i h aː
+  heard   : l a l l aː h ʔ a r ħ a m uː b i ʕ b aː d h iː m i n h aː ð i h iː b w a l d i h aː
+    . بعباده: vowel: i not heard; vowel: i not heard
+    . بولدها: vowel: i not heard; vowel: a not heard
+
+long02_L009  PASS  cost 14.6
+  ref     : النبي صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ.. هو اللي قال هذي القصة لأصحابه. قال:
+  expected: (a) l n b j sˤ a l aː (a) l aː h (u) ʕ a l a j h (i) w a s a l a m (a) h w (a) l l j q l h ð j (a) l q sˤ (t) l ʔ sˤ ħ b h q l
+  heard   : ʔ n a b iː s a l a l l aː h ʕ l a h w a s a l l a m h u l l i ɡ aː l h aː d ʔ a l q s s a l ʔ s ħ aː b ɡ aː l
+    . عليه: vowel: a not heard; cons: j not heard
+
+long02_L010  CHECK  cost 5.5
+  ref     : انْطَلَقَ ثَلَاثَةُ رَهْطٍ مِمَّنْ كَانَ قَبْلَكُمْ، حَتَّى أَوَوُا الْمَبِيتَ إِلَى غَارٍ فَدَخَلُوهُ
+  expected: (i) n tˤ a l a q (a) θ a l aː θ a (t) (u) r a h tˤ (i) (n) m i m a n k aː n (a) q a b l a k u m ħ a t aː ʔ a w a w u (a) l m a b iː t (a) ʔ i l aː ɣ aː r (i) (n) f a d a x a l uː h (u)
+  heard   : i n q a l q a θ a l aː θ a t ɹ h t i n m i m m a n k aː n a q a b l a k u m ħ a t aː ʔ a w a w l m a b iː t a ʔ i l aː q aː r i n f a d a q a l uː h
+   !! انطلق: CONS: tˤ heard as q; vowel: a not heard
+    . رهط: vowel: a not heard
+    . أووا: vowel: u not heard
+   !! فدخلوه: CONS: x heard as q
+
+long02_L020  PASS  cost 4.7
+  ref     : إِنَّهُ لَا يُنْجِيكُمْ مِنْ هَذِهِ الصَّخْرَةِ إِلَّا أَنْ تَدْعُوا اللَّهَ بِصَالِحِ أَعْمَالِكُمْ
+  expected: ʔ i n a h (u) l aː j u n dʒ iː k u m m i n h a ð i h (i) (a) sˤ a x r a (t) (i) ʔ i l aː ʔ a n t a d ʕ uː (a) l aː h (a) b i sˤ aː l i ħ (i) ʔ a ʕ m aː l i k u m
+  heard   : ʔ i n n a h u l aː j u n dʒ iː k u m m n h aː ð i h s s a x ɹ a ʔ i l l aː a n t a d ʔ u l l aː h a b i s aː l i ħ ʔ ʕ m aː l i k u m
+    . ينجيكم: cons: m not heard
+    . من: vowel: i not heard
+    . أعمالكم: vowel: a not heard
+
+long02_L034  PASS  cost 6.5
+  ref     : وَالصِّبْيَةُ يَتَضَاغَوْنَ عِنْدَ قَدَمَيَّ
+  expected: w a sˤ i b j a (t) (u) j a t a dˤ aː ɣ a w n (a) ʕ i n d (a) q a d a m a j (a)
+  heard   : w a s θ i b a t j a t ð q n a ʔ i n d a q a d a m a j j a
+    . والصبية: cons: j not heard
+    . يتضاغون: vowel: a not heard; vowel: aː not heard; vowel: a not heard; cons: w not heard
+
+long02_L045  PASS  cost 8.2
+  ref     : اللَّهُمَّ إِنْ كُنْتُ فَعَلْتُ ذَلِكَ ابْتِغَاءَ وَجْهِكَ، فَفَرِّجْ عَنَّا مَا نَحْنُ فِيهِ مِنْ هَذِهِ الصَّخْرَةِ
+  expected: (a) l aː h u m (a) ʔ i n k u n t (u) f a ʕ a l t (u) ð a l i k (a) (i) b t i ɣ aː ʔ (a) w a dʒ h i k (a) f a f a r i dʒ ʕ a n aː m aː n a ħ n (u) f iː h (i) m i n h a ð i h (i) (a) sˤ a x r a (t) (i)
+  heard   : ʔ a l l h u m m a ʔ i k u n t u f a ʕ a l t ð aː l i k a b t i q aː a w a dʒ h k f f a r r i dʒ ʕ a n aː m aː n a ħ n u f iː h i m n h aː ð i h a s s x r a
+    . اللهم: vowel: aː not heard
+    . إن: cons: n not heard
+    . وجهك: vowel: i not heard
+    . ففرج: cons: f not heard; vowel: a not heard
+    . من: vowel: i not heard
+    . الصخرة: vowel: a not heard
+
+long02_L058  PASS  cost 0.8
+  ref     : اتَّقِ اللَّهَ
+  expected: (i) t a q (i) (a) l aː h (a)
+  heard   : t a q i l l a ħ
+
+long02_L068  PASS  cost 10.8
+  ref     : وتقدر. بس تتذكر: اتَّقِ اللَّهَ.. وتقفل الجوال
+  expected: w t q d r b s t t ð k r (i) t a q (i) (a) l aː h (a) w t q f l (a) l dʒ w l
+  heard   : u t i ɡ d ə r b ɛ s t ð ɛ k ə r e t ɛ q i l l a h w u t ɡ e f ɔ l ə l dʒ ɔ w a l
+
+long02_L080  PASS  cost 2.6
+  ref     : يَا عَبْدَ اللَّهِ، أَدِّ إِلَيَّ أَجْرِي
+  expected: j aː ʕ a b d (a) (a) l aː h (i) ʔ a d (i) ʔ i l a j (a) ʔ a dʒ r iː
+  heard   : j aː ʔ a b d a l l aː a d ʔ i l a j ʔ dʒ r i
+    . أجري: vowel: a not heard
+
+long02_L083  PASS  cost 1.0
+  ref     : كُلُّ مَا تَرَى مِنْ أَجْرِكَ
+  expected: k u l (u) m aː t a r aː m i n ʔ a dʒ r i k (a)
+  heard   : k u l l u m aː t a r aː m n ʔ a dʒ r i k
+    . من: vowel: i not heard
+
+long02_L087  PASS  cost 2.5
+  ref     : يَا عَبْدَ اللَّهِ، لَا تَسْتَهْزِئْ بِي
+  expected: j aː ʕ a b d (a) (a) l aː h (i) l aː t a s t a h z i ʔ b iː
+  heard   : j ʔ a b d l l aː l aː t a s t a h z i b i
+    . يا: vowel: aː not heard
+
+long02_L090  PASS  cost 1.5
+  ref     : إِنِّي لَا أَسْتَهْزِئُ بِكَ
+  expected: ʔ i n iː l aː ʔ a s t a h z i ʔ (u) b i k (a)
+  heard   : ɪ n n iː l ɛ ɛ s t ɛ h z iː o b e k
+
+long02_L102  PASS  cost 2.6
+  ref     : فَانْفَرَجَتِ الصَّخْرَةُ، فَخَرَجُوا يَمْشُونَ
+  expected: f a n f a r a dʒ a t (i) (a) sˤ a x r a (t) (u) f a x a r a dʒ uː j a m ʃ uː n (a)
+  heard   : f m f a r a dʒ a t i s s a x ɹ a h f a x a r a dʒ uː j a m ʃ uː n
+    . فانفرجت: vowel: a not heard
+
+long02_L116  CHECK  cost 2.4
+  ref     : ابْتِغَاءَ وَجْهِكَ
+  expected: (i) b t i ɣ aː ʔ (a) w a dʒ h i k (a)
+  heard   : e b t i r a a w ə tʃ ɛ k
+   !! وجهك: CONS: dʒ heard as tʃ
+
+28 of 37 lines with no strong flag; controls flagged: 0 of 0

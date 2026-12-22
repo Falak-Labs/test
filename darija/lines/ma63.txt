@@ -1,0 +1,12 @@
+# Yallah Say, episode 63 (ma): five phrases, quiz, hard word (Knife) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Knife فيها K ساكتة! فين هي؟ بقا حتى للآخر!
+T | p01t | دير بال.
+T | p02t | هي حادة بزاف.
+T | p03t | عاوني، عافاك.
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Knife.
+T | w6 | Good job! Knife!
+T | v2 | كنقطع الخبز ب سكينة.
+T | Tsl | Ny... f.

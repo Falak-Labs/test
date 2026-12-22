@@ -1,0 +1,233 @@
+{
+ "slug": "ep130-halo",
+ "kit": "halo",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A Formula 1 driver sits under a hoop that can hold up a bus.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "The driver's head has no roof. So how do you protect it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "You add a hoop of titanium, because titanium is as strong as steel but much lighter.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a hoop in the air is useless. What holds it to the car?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "Three arms bolt it to the car's body. So a hit spreads through the whole car.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "And what if something very heavy lands on it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "It must pass a test with twelve tons pushing down, about a bus, before it may race.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But could a hoop trap the driver if the car catches fire?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "No, because every driver must climb out in under five seconds, hoop or no hoop.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building Velcro.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A strong hoop on three arms takes the hit, so the head stays clear.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It weighs about seven kilos. In Bahrain in 2020 it parted a steel barrier, and the driver walked out.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a Formula 1 halo yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It can hold up a bus, but it can't save you from the cabinet door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 66.57,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/191",
+   "mix_lines_off": [
+    "L 3 3 diff  | You add a hoop of titanium, because titanium is a strongest steel but much lighter.",
+    "L 7 1 diff  | It must pass a test with 12 tons pushing down, about a bus before it may race."
+   ],
+   "size_mb": 11.3,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "فوق راس سائق الفورمولا حلقة تتحمل وزن باص.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس راس السائق مكشوف. كيف نحميه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "نحط حلقة من التيتانيوم، لأن التيتانيوم قوي مثل الحديد وأخف منه بكثير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الحلقة في الهوا ما تنفع. وش اللي يثبتها بالسيارة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "ثلاث أذرع تربطها بجسم السيارة، عشان الضربة تتوزع على كل الجسم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "طيب، ولو نزل عليها شي ثقيل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "يختبرونها بضغط اثني عشر طن، يعني وزن باص، ولازم تتحمل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ولو شبّت النار، ما تحبس السائق؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "لا، لأن لازم السائق يطلع في أقل من خمس ثواني، مع الحلقة وبدونها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الفيلكرو.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "حلقة قوية على ثلاث أذرع تاخذ الضربة، عشان يبقى الراس سليم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وزنها حوالي سبع كيلو. وفي البحرين سنة ألفين وعشرين شقّت حاجز حديد، وسائق طلع من النار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت حلقة حماية الفورمولا بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "تتحمل وزن باص، بس ما تحميك من باب دولاب المطبخ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.93,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.4,
+   "cover": true
+  }
+ }
+}

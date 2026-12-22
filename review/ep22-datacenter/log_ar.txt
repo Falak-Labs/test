@@ -1,0 +1,6 @@
+datacenter_ar_sa: 69.46s, 2084 frames
+video done in 485s
+audio done
+final out/datacenter_ar_sa/datacenter_ar_sa_final.mp4
+QA  duration 69.47s  loudness -14.0 LUFS  true peak -1.2 dBFS  1080x1920 @ 30/1  frames 2084
+QA sheet out/datacenter_ar_sa/qa_sheet.png

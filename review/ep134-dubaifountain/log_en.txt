@@ -1,0 +1,13 @@
+dubaifountain: 70.12s, 2104 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/dubaifountain/cover.png: ['THE DUBAI', 'FOUNTAIN'] (frame 0 of the video)
+video done in 395s
+audio done
+final out/dubaifountain/dubaifountain_final.mp4
+QA  duration 70.13s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2104
+QA sheet out/dubaifountain/qa_sheet.png

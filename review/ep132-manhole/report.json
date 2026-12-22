@@ -1,0 +1,233 @@
+{
+ "slug": "ep132-manhole",
+ "kit": "manhole",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A round manhole cover can never fall into its own hole.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A square one can. So why is a circle safe?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "A square drops in along its long diagonal. A circle is the same width every way, so it never can.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But an iron lid can weigh as much as a grown man. How can one worker move it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "He rolls it on its edge like a wheel, because a circle rolls straight.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Trucks drive over it all day. What keeps it from cracking or jumping out?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "It is thick cast iron on a ring that carries the weight, so it stays put.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But wet iron is slippery. What keeps shoes and tires from sliding?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "Raised lines on top grip them, because the water runs away between the lines.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a parachute with a hole in the top.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A heavy round lid sits on a ring, so it carries trucks, rolls like a wheel and never falls in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Most covers are about sixty centimeters wide, and some weigh more than a hundred kilos.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a manhole cover yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It can never fall in, but it still clunks every time a truck drives over it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.43,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/204",
+   "mix_lines_off": [
+    "L 5 1 diff  | He rolls it on its edge like a wheel, because the circle rolls straight.",
+    "L12 3 diff  | Most covers are about 60 centimeters wide and some weigh more than 100 kilos."
+   ],
+   "size_mb": 11.8,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "غطاء المنهول المدوّر عمره ما يسقط في فتحته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس المربع يسقط. ليش الدائرة آمنة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "المربع ينزل من قطره الطويل. والدائرة عرضها واحد في كل جهة، فما تنزل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس غطاء الحديد ثقيل، ممكن يوزن مثل شخص بالغ. كيف يحركه عامل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "يدحرجه على حافته مثل العجلة، لأن الدائرة تتدحرج بسهولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "والشاحنات تمر عليه طول اليوم. وش يمنعه ينكسر أو يطلع؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "هو حديد سميك، يقعد على حلقة تشيل الوزن، عشان كذا يثبت مكانه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الحديد لما يتبلل يزلق. وش يمسك الأحذية والإطارات؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "خطوط بارزة على السطح تمسكها، لأن الموية تمشي بين الخطوط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني باراشوت فيه فتحة فوق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "غطاء ثقيل مدوّر على حلقة، يتحمل الشاحنات ويتدحرج مثل العجلة وما يسقط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أغلب الأغطية عرضها ستين سنتيمتر، وبعضها يزن أكثر من مية كيلو.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت غطاء منهول بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ما يسقط أبداً، بس يسوي صوت كل ما تمر عليه شاحنة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.43,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.0,
+   "cover": true
+  }
+ }
+}

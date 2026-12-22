@@ -1,0 +1,7 @@
+smartcruise_ar_sa: 76.48s, 2294 frames
+cover out/smartcruise_ar_sa/cover.png: ['مثبت السرعة', 'الذكي'] (frame 0 of the video)
+video done in 452s
+audio done
+final out/smartcruise_ar_sa/smartcruise_ar_sa_final.mp4
+QA  duration 76.47s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2294
+QA sheet out/smartcruise_ar_sa/qa_sheet.png

@@ -1,0 +1,57 @@
+name: build-it
+title: Build-It
+series: "\"Congrats, you just built X\" (65-70 s explainers) + the daily 4-minute show"
+langs:
+  en: {label: English, account_name: Congrats Engineer}
+  ar: {label: Arabic, account_name: Kef Tenbeni}
+accounts:
+  - {lang: en, platform: youtube,   handle: congratsengineer, id: UCDkfxHa7q5Ea0OoiSSi8DHA}
+  - {lang: ar, platform: youtube,   handle: kef.tenbeni,      id: UC8qDuZpMDQXRrowaNp29vow}
+  - {lang: en, platform: instagram, handle: congratsengineer, ig_user_id: "17841464342944745"}
+  - {lang: ar, platform: instagram, handle: kef.tenbeni, ig_user_id: "17841451954807603"}
+  - {lang: en, platform: tiktok,    handle: congratsengineer}
+  - {lang: ar, platform: tiktok,    handle: kef.tenbeni}
+# Where the hub reads this project's data today. Old paths keep working: nothing moves until the project is migrated.
+sources:
+  queue:   {format: posts-yml,    glob: "posts/*.yml"}
+  # Instagram does not go out at each post's own time: scripts/ig.py takes the oldest reel that is not out yet, one
+  # per account every ig.gap_minutes, and ignores holds. The hub counts that backlog by the same rules and reads the
+  # numbers from config.yml (block ig), so the two cannot drift. With ig.direct false this entry does nothing.
+  # turn_minutes: how often that poster takes a turn. Since Dec 15 2026 the gap is 8 hours, but ig.yml's "again" job
+  # starts the poster every min(ig.gap_minutes, 120) + 2 minutes and a run takes 5 to 25, so a reel can wait up to
+  # about 150 minutes past its time. The hub calls it late only after that. Change the number with that job.
+  backlog: {platform: instagram, glob: "posts/ep*.yml", settings: config.yml, key: ig, via: ig-direct,
+            turn_minutes: 150}
+  # reasons: when Buffer refuses a post at its time, scripts/status.py writes "error" into the state file and keeps
+  # Buffer's words only in its table, state/status.md. The hub reads the reason there for such a post.
+  state:   [{format: targets-json, glob: "state/ep*.json", reasons: state/status.md},
+            {format: targets-json, glob: "state/sm*.json", reasons: state/status.md}]
+  youtube_ledger: youtube/ledger.json
+workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml, media-store-feed.yml]
+# A workflow that only its own run starts again (GitHub's timer does not fire for it dependably), and what stops with
+# it. When no run of it is going, nothing starts it any more: the dashboard says so within the hour, before a post
+# is missed (Dec 15 2026: a longer gap would have ended ig.yml's chain unseen). Take the line out if ig.yml is ever
+# started another way (the hub clock, a schedule that works).
+restarts_itself:
+  ig.yml: "Build-It's Instagram reels and the TikTok refill (post.yml) that it starts every 2 hours"
+routines:      # Claude scheduled tasks (times America/Los_Angeles). Do not change or pause one without Ahmad's yes.
+  # kind routine = fixed daily schedule with a stable id; kind reminder = re-arms itself after each run, so its id
+  # changes every day and the hub finds it by name (match). A reminder with no next run set is a broken chain.
+  - {name: Midday production (builds 1-3), kind: routine, id: trig_01ALubp472TNeQtwzvYgGG9A, at: "11:23"}
+  - {name: 4-minute show, kind: routine, id: trig_018AnffWmT1851DDCqrhrSCz, at: "13:17"}
+  - {name: YouTube desk afternoon round, kind: reminder, match: "^Build-It YouTube desk: afternoon", at: "16:45"}
+  - {name: Evening production (builds 4-6 + numbers), kind: routine, id: trig_018LnswgiUywWnrkauA1Ujhd, at: "18:37"}
+  - {name: YouTube desk evening round, kind: reminder, match: "^Build-It YouTube desk: evening", at: "21:30"}
+  - {name: Higgsfield runner (this computer), kind: routine, id: trig_016hZ7y3HSktsrgbo86WDWGP, at: "hourly :08"}
+  - {name: Higgsfield runner (Build-It footage), kind: routine, id: trig_01NPjox2BW13X1wFiNq8vZ6Q, at: "hourly :44"}
+# Until the ElevenLabs reset on Dec 22 2026: 3 builds a day (Ahmad's choice of Dec 9, 11:49 PM PT; budgets/elevenlabs.yml).
+# From the Dec 22 evening run: 6 builds x 2 languages = 12 Shorts again.
+daily_output: 3 builds x 2 languages = 6 Shorts until Dec 22 (then 6 builds), plus the show (2 long, 2 Shorts)
+youtube_slot: "16:45-17:45 PT, then 21:30-22:00 PT checks"   # hub/youtube-timetable.yml
+# The first whole day (hub time zone) on which these accounts are on the hub's pace (projects.yml, hub: pace), as
+# planned on Dec 15 2026. The dashboard shows each account's count from now on and judges it from two days after its
+# day. Move a day here if the plan moves; take a platform out and its accounts are not judged.
+pace_from: {youtube: 2026-12-18, instagram: 2026-12-18, tiktok: 2026-12-21}
+budget:
+  elevenlabs_per_day: 6600      # budgets/elevenlabs.yml; 6 builds a day needs ~13,200 (back on Dec 22, his choice)
+playbook: projects/build-it/PLAYBOOK.md

@@ -1,0 +1,170 @@
+{
+ "title": "Colors",
+ "slow_take": true,
+ "word": {
+  "full": "Purple",
+  "parts": [
+   "Pur",
+   "ple"
+  ],
+  "say": [
+   "PUR",
+   "pel"
+  ],
+  "tts": [
+   "Pur",
+   "pel"
+  ],
+  "slow": "Pur... pel.",
+  "mean": "بنفسجي",
+  "ar": {
+   "ma": "بيربل",
+   "pa": "بيربل"
+  }
+ },
+ "en": [
+  [
+   "I like it!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "It is pretty.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Look at my shoes!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Purple",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Purple: P machi B! Kifach? Bqa 7ta l-akhir!",
+    "Purple: P ماشي B! كيفاش؟ بقا حتى للآخر!",
+    "Purple: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "موڤ",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Kay3jebni!",
+    "كيعجبني!"
+   ],
+   [
+    "Huwa zwin.",
+    "هو زوين."
+   ],
+   [
+    "Chouf sbabti!",
+    "شوف صباطي!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My bag is purple.",
+   "hot": [
+    3
+   ],
+   "dz": "Sakki move.",
+   "ar": "صاكي موڤ."
+  },
+  "ah": [
+   "بير",
+   "بل"
+  ],
+  "mean": "موڤ",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Purple: P mish B! Kif? Dallak la-akher!",
+    "Purple: P مش B! كيف؟ ضلك للآخر!",
+    "Purple: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "بنفسجي",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bi3jebni!",
+    "بعجبني!"
+   ],
+   [
+    "Hiyye 7elwe.",
+    "هي حلوة."
+   ],
+   [
+    "Shuf kundarti!",
+    "شوف كندرتي!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My bag is purple.",
+   "hot": [
+    3
+   ],
+   "dz": "Shanti banafsaji.",
+   "ar": "شنطتي بنفسجي."
+  },
+  "ah": [
+   "بير",
+   "بل"
+  ],
+  "mean": "بنفسجي",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}

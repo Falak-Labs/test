@@ -1,0 +1,7 @@
+sidemirror_ar_sa: 76.70s, 2301 frames
+cover out/sidemirror_ar_sa/cover.png: ['مراية جانبية'] (frame 0 of the video)
+video done in 274s
+audio done
+final out/sidemirror_ar_sa/sidemirror_ar_sa_final.mp4
+QA  duration 76.70s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2301
+QA sheet out/sidemirror_ar_sa/qa_sheet.png

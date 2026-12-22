@@ -1,0 +1,12 @@
+# Yallah Say, episode 45: the pupils' English lines that both dialects share (hard word: Guitar).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | What do you like?
+L | p02k | I like music.
+A | p03k | Can you play?
+L | p04k | That sounds great!
+A | p05k | Play it again!
+A | w5 | Guitar!
+L | v1 | He plays the guitar.
+L | Lw | Guitar!
+A | Asl | Gi... tar.
+L | Lsl | Gi... tar.

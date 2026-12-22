@@ -1,0 +1,12 @@
+# Yallah Say, episode 73: the pupils' English lines that both dialects share (hard word: Pepper).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I like it hot!
+L | p02k | A little more!
+A | p03k | It is spicy!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Pepper!
+L | v1 | Pass the pepper, please.
+L | Lw | Pepper!
+A | Asl | Pep... er.
+L | Lsl | Pep... er.

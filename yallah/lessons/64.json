@@ -1,0 +1,170 @@
+{
+ "title": "Family",
+ "slow_take": true,
+ "word": {
+  "full": "Handsome",
+  "parts": [
+   "Hand",
+   "some"
+  ],
+  "say": [
+   "HAN",
+   "sum"
+  ],
+  "tts": [
+   "Han",
+   "sum"
+  ],
+  "slow": "Han... sum.",
+  "mean": "وسيم",
+  "ar": {
+   "ma": "هانسم",
+   "pa": "هانسم"
+  }
+ },
+ "en": [
+  [
+   "Look at him!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "He is tall.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "I like his smile.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Handsome",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Handsome: l-D ma kat-tsma3ch! 3lach? Bqa 7ta l-akhir!",
+    "Handsome: الD ما كتتسمعش! علاش؟ بقا حتى للآخر!",
+    "Handsome: you do not hear the D! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "وسيم",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Chouf fih!",
+    "شوف فيه!"
+   ],
+   [
+    "Huwa twil.",
+    "هو طويل."
+   ],
+   [
+    "Kay3jebni d7ko.",
+    "كيعجبني ضحكو."
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My grandfather is very handsome.",
+   "hot": [
+    4
+   ],
+   "dz": "Jeddi zwin bzzaf.",
+   "ar": "جدي زوين بزاف."
+  },
+  "ah": [
+   "هان",
+   "سم"
+  ],
+  "mean": "وسيم",
+  "hookq": "علاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Handsome: el-D ma btinsma3! Laish? Dallak la-akher!",
+    "Handsome: الD ما بتنسمع! ليش؟ ضلك للآخر!",
+    "Handsome: you do not hear the D! Why? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "وسيم",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Shuf 3aleh!",
+    "شوف عليه!"
+   ],
+   [
+    "Huwwe tawil.",
+    "هو طويل."
+   ],
+   [
+    "Bi3jebni d7ktu.",
+    "بعجبني ضحكتو."
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My grandfather is very handsome.",
+   "hot": [
+    4
+   ],
+   "dz": "Siddi 7ilu ktir.",
+   "ar": "سيدي حلو كتير."
+  },
+  "ah": [
+   "هان",
+   "سم"
+  ],
+  "mean": "وسيم",
+  "hookq": "ليش؟",
+  "stay": "ضلك للآخر!"
+ }
+}

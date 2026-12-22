@@ -1,0 +1,12 @@
+# Yallah Say, episode 56: the pupils' English lines that both dialects share (hard word: Giraffe).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Look at that animal!
+L | p02k | It is very tall.
+A | p03k | What does it eat?
+L | p04k | Leaves.
+A | p05k | I like it!
+A | w5 | Giraffe!
+L | v1 | The giraffe is very tall.
+L | Lw | Giraffe!
+A | Asl | Ji... raf.
+L | Lsl | Ji... raf.

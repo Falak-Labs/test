@@ -1,0 +1,12 @@
+# Yallah Say, episode 68 (ma): five phrases, quiz, hard word (Water) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Water: ماشي 'واتير'! كيفاش؟ بقا حتى للآخر!
+T | p01t | أنا عطشان.
+T | p02t | هو بارد.
+T | p03t | شربو!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Water.
+T | w6 | Good job! Water!
+T | v2 | عافاك عطيني شوية د الما.
+T | Tsl | Wa... ter.

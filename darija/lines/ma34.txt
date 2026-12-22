@@ -1,0 +1,13 @@
+# Yallah Say, episode 34 (ma): five phrases, quiz, hard word (Stomach) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Stomach فيها CH، ولكن ما كينطقش تش! شنو السر؟ بقا حتى للآخر!
+T | p01t | شنو بيك؟
+T | p02t | راسي كيضرني.
+T | p03t | ارتاح شوية.
+T | p04t | شرب الماء بزاف.
+T | p05t | ولّيت مزيان دابا.
+T | tw | Stomach.
+T | w6 | Good job! Stomach!
+L | v1 | My stomach hurts after couscous!
+T | v2 | كرشي كتضرني من الكسكس!
+T | Tsl | Stum... ik.

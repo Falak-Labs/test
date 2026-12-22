@@ -1,0 +1,1173 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.933,
+ "words": 210,
+ "words_per_sec": 2.92,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.068,
+   "text": "A tuning fork is almost silent until its stem touches a table.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.114
+    },
+    {
+     "w": "tuning",
+     "start": 0.154,
+     "end": 0.434
+    },
+    {
+     "w": "fork",
+     "start": 0.514,
+     "end": 0.754
+    },
+    {
+     "w": "is",
+     "start": 0.834,
+     "end": 1.074
+    },
+    {
+     "w": "almost",
+     "start": 1.314,
+     "end": 1.554
+    },
+    {
+     "w": "silent",
+     "start": 1.634,
+     "end": 2.194
+    },
+    {
+     "w": "until",
+     "start": 2.354,
+     "end": 2.514
+    },
+    {
+     "w": "its",
+     "start": 2.594,
+     "end": 2.674
+    },
+    {
+     "w": "stem",
+     "start": 2.754,
+     "end": 3.074
+    },
+    {
+     "w": "touches",
+     "start": 3.154,
+     "end": 3.394
+    },
+    {
+     "w": "a",
+     "start": 3.474,
+     "end": 3.554
+    },
+    {
+     "w": "table.",
+     "start": 3.754,
+     "end": 4.194
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.418,
+   "end": 8.518,
+   "text": "It rings one steady note. So why is it shaped like a U?",
+   "words": [
+    {
+     "w": "It",
+     "start": 4.418,
+     "end": 4.545
+    },
+    {
+     "w": "rings",
+     "start": 4.625,
+     "end": 4.945
+    },
+    {
+     "w": "one",
+     "start": 5.025,
+     "end": 5.265
+    },
+    {
+     "w": "steady",
+     "start": 5.425,
+     "end": 5.745
+    },
+    {
+     "w": "note.",
+     "start": 5.825,
+     "end": 6.288
+    },
+    {
+     "w": "So",
+     "start": 6.505,
+     "end": 6.745
+    },
+    {
+     "w": "why",
+     "start": 6.985,
+     "end": 7.145
+    },
+    {
+     "w": "is",
+     "start": 7.225,
+     "end": 7.305
+    },
+    {
+     "w": "it",
+     "start": 7.385,
+     "end": 7.465
+    },
+    {
+     "w": "shaped",
+     "start": 7.505,
+     "end": 7.705
+    },
+    {
+     "w": "like",
+     "start": 7.785,
+     "end": 7.865
+    },
+    {
+     "w": "a",
+     "start": 7.945,
+     "end": 8.025
+    },
+    {
+     "w": "U?",
+     "start": 8.105,
+     "end": 8.665
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.868,
+   "end": 14.043,
+   "text": "Musicians need a note that never changes, and steel rings the same note every time.",
+   "words": [
+    {
+     "w": "Musicians",
+     "start": 8.868,
+     "end": 9.395
+    },
+    {
+     "w": "need",
+     "start": 9.475,
+     "end": 9.555
+    },
+    {
+     "w": "a",
+     "start": 9.635,
+     "end": 9.715
+    },
+    {
+     "w": "note",
+     "start": 9.795,
+     "end": 10.035
+    },
+    {
+     "w": "that",
+     "start": 10.115,
+     "end": 10.195
+    },
+    {
+     "w": "never",
+     "start": 10.355,
+     "end": 10.515
+    },
+    {
+     "w": "changes,",
+     "start": 10.675,
+     "end": 11.425
+    },
+    {
+     "w": "and",
+     "start": 11.505,
+     "end": 11.585
+    },
+    {
+     "w": "steel",
+     "start": 11.665,
+     "end": 11.985
+    },
+    {
+     "w": "rings",
+     "start": 12.145,
+     "end": 12.385
+    },
+    {
+     "w": "the",
+     "start": 12.465,
+     "end": 12.625
+    },
+    {
+     "w": "same",
+     "start": 12.705,
+     "end": 12.865
+    },
+    {
+     "w": "note",
+     "start": 12.945,
+     "end": 13.265
+    },
+    {
+     "w": "every",
+     "start": 13.345,
+     "end": 13.585
+    },
+    {
+     "w": "time.",
+     "start": 13.665,
+     "end": 14.225
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.393,
+   "end": 18.002,
+   "text": "But you must hold it, and a hand can stop a bar shaking.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.393,
+     "end": 14.545
+    },
+    {
+     "w": "you",
+     "start": 14.625,
+     "end": 14.785
+    },
+    {
+     "w": "must",
+     "start": 14.865,
+     "end": 15.105
+    },
+    {
+     "w": "hold",
+     "start": 15.185,
+     "end": 15.425
+    },
+    {
+     "w": "it,",
+     "start": 15.545,
+     "end": 15.805
+    },
+    {
+     "w": "and",
+     "start": 15.885,
+     "end": 15.965
+    },
+    {
+     "w": "a",
+     "start": 16.045,
+     "end": 16.085
+    },
+    {
+     "w": "hand",
+     "start": 16.125,
+     "end": 16.445
+    },
+    {
+     "w": "can",
+     "start": 16.525,
+     "end": 16.685
+    },
+    {
+     "w": "stop",
+     "start": 16.765,
+     "end": 17.005
+    },
+    {
+     "w": "a",
+     "start": 17.045,
+     "end": 17.085
+    },
+    {
+     "w": "bar",
+     "start": 17.165,
+     "end": 17.405
+    },
+    {
+     "w": "shaking.",
+     "start": 17.485,
+     "end": 18.125
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.352,
+   "end": 24.909,
+   "text": "So a fork has two prongs that swing apart and together. Where they join, it hardly moves, so you can hold it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.352,
+     "end": 18.588
+    },
+    {
+     "w": "a",
+     "start": 18.748,
+     "end": 18.828
+    },
+    {
+     "w": "fork",
+     "start": 18.908,
+     "end": 19.228
+    },
+    {
+     "w": "has",
+     "start": 19.348,
+     "end": 19.468
+    },
+    {
+     "w": "two",
+     "start": 19.548,
+     "end": 19.708
+    },
+    {
+     "w": "prongs",
+     "start": 19.788,
+     "end": 20.268
+    },
+    {
+     "w": "that",
+     "start": 20.348,
+     "end": 20.428
+    },
+    {
+     "w": "swing",
+     "start": 20.508,
+     "end": 20.668
+    },
+    {
+     "w": "apart",
+     "start": 20.748,
+     "end": 21.148
+    },
+    {
+     "w": "and",
+     "start": 21.228,
+     "end": 21.308
+    },
+    {
+     "w": "together.",
+     "start": 21.388,
+     "end": 21.868
+    },
+    {
+     "w": "Where",
+     "start": 22.078,
+     "end": 22.238
+    },
+    {
+     "w": "they",
+     "start": 22.318,
+     "end": 22.398
+    },
+    {
+     "w": "join,",
+     "start": 22.478,
+     "end": 22.958
+    },
+    {
+     "w": "it",
+     "start": 23.038,
+     "end": 23.118
+    },
+    {
+     "w": "hardly",
+     "start": 23.238,
+     "end": 23.438
+    },
+    {
+     "w": "moves,",
+     "start": 23.518,
+     "end": 24.078
+    },
+    {
+     "w": "so",
+     "start": 24.158,
+     "end": 24.238
+    },
+    {
+     "w": "you",
+     "start": 24.278,
+     "end": 24.318
+    },
+    {
+     "w": "can",
+     "start": 24.398,
+     "end": 24.478
+    },
+    {
+     "w": "hold",
+     "start": 24.558,
+     "end": 24.638
+    },
+    {
+     "w": "it.",
+     "start": 24.718,
+     "end": 25.118
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.259,
+   "end": 29.552,
+   "text": "But a struck bar also rings with higher notes, and they muddy the sound.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.259,
+     "end": 25.419
+    },
+    {
+     "w": "a",
+     "start": 25.458,
+     "end": 25.498
+    },
+    {
+     "w": "struck",
+     "start": 25.579,
+     "end": 25.818
+    },
+    {
+     "w": "bar",
+     "start": 25.899,
+     "end": 26.219
+    },
+    {
+     "w": "also",
+     "start": 26.298,
+     "end": 26.618
+    },
+    {
+     "w": "rings",
+     "start": 26.699,
+     "end": 26.938
+    },
+    {
+     "w": "with",
+     "start": 27.059,
+     "end": 27.178
+    },
+    {
+     "w": "higher",
+     "start": 27.339,
+     "end": 27.498
+    },
+    {
+     "w": "notes,",
+     "start": 27.579,
+     "end": 28.138
+    },
+    {
+     "w": "and",
+     "start": 28.259,
+     "end": 28.379
+    },
+    {
+     "w": "they",
+     "start": 28.498,
+     "end": 28.618
+    },
+    {
+     "w": "muddy",
+     "start": 28.699,
+     "end": 28.859
+    },
+    {
+     "w": "the",
+     "start": 28.899,
+     "end": 28.938
+    },
+    {
+     "w": "sound.",
+     "start": 29.019,
+     "end": 29.739
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.902,
+   "end": 34.694,
+   "text": "In a fork, those higher notes fade much faster, leaving one pure note.",
+   "words": [
+    {
+     "w": "In",
+     "start": 29.902,
+     "end": 29.968
+    },
+    {
+     "w": "a",
+     "start": 30.008,
+     "end": 30.048
+    },
+    {
+     "w": "fork,",
+     "start": 30.208,
+     "end": 30.768
+    },
+    {
+     "w": "those",
+     "start": 30.848,
+     "end": 31.008
+    },
+    {
+     "w": "higher",
+     "start": 31.088,
+     "end": 31.328
+    },
+    {
+     "w": "notes",
+     "start": 31.408,
+     "end": 31.648
+    },
+    {
+     "w": "fade",
+     "start": 31.728,
+     "end": 31.888
+    },
+    {
+     "w": "much",
+     "start": 32.048,
+     "end": 32.288
+    },
+    {
+     "w": "faster,",
+     "start": 32.368,
+     "end": 33.088
+    },
+    {
+     "w": "leaving",
+     "start": 33.128,
+     "end": 33.408
+    },
+    {
+     "w": "one",
+     "start": 33.568,
+     "end": 33.808
+    },
+    {
+     "w": "pure",
+     "start": 33.968,
+     "end": 34.208
+    },
+    {
+     "w": "note.",
+     "start": 34.288,
+     "end": 34.848
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.044,
+   "end": 41.462,
+   "text": "But in open air it is almost silent, because its prongs push the air in opposite ways and cancel out.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.044,
+     "end": 35.204
+    },
+    {
+     "w": "in",
+     "start": 35.284,
+     "end": 35.444
+    },
+    {
+     "w": "open",
+     "start": 35.604,
+     "end": 35.764
+    },
+    {
+     "w": "air",
+     "start": 35.844,
+     "end": 36.084
+    },
+    {
+     "w": "it",
+     "start": 36.244,
+     "end": 36.324
+    },
+    {
+     "w": "is",
+     "start": 36.444,
+     "end": 36.564
+    },
+    {
+     "w": "almost",
+     "start": 36.764,
+     "end": 36.964
+    },
+    {
+     "w": "silent,",
+     "start": 37.124,
+     "end": 37.794
+    },
+    {
+     "w": "because",
+     "start": 37.874,
+     "end": 38.034
+    },
+    {
+     "w": "its",
+     "start": 38.114,
+     "end": 38.274
+    },
+    {
+     "w": "prongs",
+     "start": 38.354,
+     "end": 38.754
+    },
+    {
+     "w": "push",
+     "start": 38.834,
+     "end": 38.994
+    },
+    {
+     "w": "the",
+     "start": 39.074,
+     "end": 39.154
+    },
+    {
+     "w": "air",
+     "start": 39.234,
+     "end": 39.394
+    },
+    {
+     "w": "in",
+     "start": 39.514,
+     "end": 39.634
+    },
+    {
+     "w": "opposite",
+     "start": 39.714,
+     "end": 40.034
+    },
+    {
+     "w": "ways",
+     "start": 40.114,
+     "end": 40.514
+    },
+    {
+     "w": "and",
+     "start": 40.594,
+     "end": 40.674
+    },
+    {
+     "w": "cancel",
+     "start": 40.754,
+     "end": 41.074
+    },
+    {
+     "w": "out.",
+     "start": 41.154,
+     "end": 41.634
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.812,
+   "end": 46.549,
+   "text": "So you press the stem on a table, and the big flat table pushes much more air.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.812,
+     "end": 41.972
+    },
+    {
+     "w": "you",
+     "start": 42.052,
+     "end": 42.132
+    },
+    {
+     "w": "press",
+     "start": 42.252,
+     "end": 42.372
+    },
+    {
+     "w": "the",
+     "start": 42.452,
+     "end": 42.532
+    },
+    {
+     "w": "stem",
+     "start": 42.612,
+     "end": 42.852
+    },
+    {
+     "w": "on",
+     "start": 42.892,
+     "end": 42.932
+    },
+    {
+     "w": "a",
+     "start": 43.012,
+     "end": 43.092
+    },
+    {
+     "w": "table,",
+     "start": 43.332,
+     "end": 43.732
+    },
+    {
+     "w": "and",
+     "start": 43.812,
+     "end": 43.892
+    },
+    {
+     "w": "the",
+     "start": 43.972,
+     "end": 44.052
+    },
+    {
+     "w": "big",
+     "start": 44.132,
+     "end": 44.292
+    },
+    {
+     "w": "flat",
+     "start": 44.452,
+     "end": 44.692
+    },
+    {
+     "w": "table",
+     "start": 44.772,
+     "end": 45.092
+    },
+    {
+     "w": "pushes",
+     "start": 45.172,
+     "end": 45.652
+    },
+    {
+     "w": "much",
+     "start": 45.772,
+     "end": 45.892
+    },
+    {
+     "w": "more",
+     "start": 45.972,
+     "end": 46.132
+    },
+    {
+     "w": "air.",
+     "start": 46.212,
+     "end": 46.692
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.899,
+   "end": 50.472,
+   "text": "Follow along, because next we are building a swamp cooler.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.899,
+     "end": 47.199
+    },
+    {
+     "w": "along,",
+     "start": 47.439,
+     "end": 47.839
+    },
+    {
+     "w": "because",
+     "start": 47.999,
+     "end": 48.159
+    },
+    {
+     "w": "next",
+     "start": 48.239,
+     "end": 48.639
+    },
+    {
+     "w": "we",
+     "start": 48.799,
+     "end": 48.879
+    },
+    {
+     "w": "are",
+     "start": 48.959,
+     "end": 49.039
+    },
+    {
+     "w": "building",
+     "start": 49.199,
+     "end": 49.359
+    },
+    {
+     "w": "a",
+     "start": 49.439,
+     "end": 49.519
+    },
+    {
+     "w": "swamp",
+     "start": 49.599,
+     "end": 49.919
+    },
+    {
+     "w": "cooler.",
+     "start": 49.999,
+     "end": 50.639
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.822,
+   "end": 56.153,
+   "text": "It is a U because two prongs swinging in opposite ways leave a still spot to hold.",
+   "words": [
+    {
+     "w": "It",
+     "start": 50.822,
+     "end": 50.921
+    },
+    {
+     "w": "is",
+     "start": 51.001,
+     "end": 51.081
+    },
+    {
+     "w": "a",
+     "start": 51.121,
+     "end": 51.161
+    },
+    {
+     "w": "U",
+     "start": 51.321,
+     "end": 51.721
+    },
+    {
+     "w": "because",
+     "start": 51.801,
+     "end": 52.121
+    },
+    {
+     "w": "two",
+     "start": 52.201,
+     "end": 52.361
+    },
+    {
+     "w": "prongs",
+     "start": 52.441,
+     "end": 52.921
+    },
+    {
+     "w": "swinging",
+     "start": 53.001,
+     "end": 53.401
+    },
+    {
+     "w": "in",
+     "start": 53.481,
+     "end": 53.561
+    },
+    {
+     "w": "opposite",
+     "start": 53.641,
+     "end": 53.961
+    },
+    {
+     "w": "ways",
+     "start": 54.121,
+     "end": 54.441
+    },
+    {
+     "w": "leave",
+     "start": 54.521,
+     "end": 54.681
+    },
+    {
+     "w": "a",
+     "start": 54.761,
+     "end": 54.841
+    },
+    {
+     "w": "still",
+     "start": 54.921,
+     "end": 55.161
+    },
+    {
+     "w": "spot",
+     "start": 55.241,
+     "end": 55.481
+    },
+    {
+     "w": "to",
+     "start": 55.561,
+     "end": 55.641
+    },
+    {
+     "w": "hold.",
+     "start": 55.721,
+     "end": 56.281
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.503,
+   "end": 63.411,
+   "text": "The first higher note is about six times higher, and it fades fast. The fork was invented in seventeen eleven.",
+   "words": [
+    {
+     "w": "The",
+     "start": 56.503,
+     "end": 56.647
+    },
+    {
+     "w": "first",
+     "start": 56.807,
+     "end": 56.967
+    },
+    {
+     "w": "higher",
+     "start": 57.087,
+     "end": 57.207
+    },
+    {
+     "w": "note",
+     "start": 57.287,
+     "end": 57.527
+    },
+    {
+     "w": "is",
+     "start": 57.607,
+     "end": 57.687
+    },
+    {
+     "w": "about",
+     "start": 57.807,
+     "end": 57.927
+    },
+    {
+     "w": "six",
+     "start": 58.167,
+     "end": 58.407
+    },
+    {
+     "w": "times",
+     "start": 58.567,
+     "end": 58.727
+    },
+    {
+     "w": "higher,",
+     "start": 58.807,
+     "end": 59.287
+    },
+    {
+     "w": "and",
+     "start": 59.327,
+     "end": 59.367
+    },
+    {
+     "w": "it",
+     "start": 59.447,
+     "end": 59.527
+    },
+    {
+     "w": "fades",
+     "start": 59.687,
+     "end": 60.007
+    },
+    {
+     "w": "fast.",
+     "start": 60.167,
+     "end": 60.877
+    },
+    {
+     "w": "The",
+     "start": 60.957,
+     "end": 61.037
+    },
+    {
+     "w": "fork",
+     "start": 61.157,
+     "end": 61.277
+    },
+    {
+     "w": "was",
+     "start": 61.357,
+     "end": 61.437
+    },
+    {
+     "w": "invented",
+     "start": 61.517,
+     "end": 61.997
+    },
+    {
+     "w": "in",
+     "start": 62.117,
+     "end": 62.237
+    },
+    {
+     "w": "seventeen",
+     "start": 62.317,
+     "end": 62.717
+    },
+    {
+     "w": "eleven.",
+     "start": 62.877,
+     "end": 63.597
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.761,
+   "end": 66.919,
+   "text": "And congrats, you just built a tuning fork yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.761,
+     "end": 63.921
+    },
+    {
+     "w": "congrats,",
+     "start": 64.041,
+     "end": 64.881
+    },
+    {
+     "w": "you",
+     "start": 64.961,
+     "end": 65.121
+    },
+    {
+     "w": "just",
+     "start": 65.201,
+     "end": 65.281
+    },
+    {
+     "w": "built",
+     "start": 65.361,
+     "end": 65.521
+    },
+    {
+     "w": "a",
+     "start": 65.601,
+     "end": 65.681
+    },
+    {
+     "w": "tuning",
+     "start": 65.721,
+     "end": 66.001
+    },
+    {
+     "w": "fork",
+     "start": 66.081,
+     "end": 66.241
+    },
+    {
+     "w": "yourself.",
+     "start": 66.321,
+     "end": 67.121
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.269,
+   "end": 71.933,
+   "text": "A tuning fork cannot play a song. It only tells the truth about one note.",
+   "words": [
+    {
+     "w": "A",
+     "start": 67.269,
+     "end": 67.366
+    },
+    {
+     "w": "tuning",
+     "start": 67.446,
+     "end": 67.686
+    },
+    {
+     "w": "fork",
+     "start": 67.766,
+     "end": 68.086
+    },
+    {
+     "w": "cannot",
+     "start": 68.166,
+     "end": 68.566
+    },
+    {
+     "w": "play",
+     "start": 68.646,
+     "end": 68.806
+    },
+    {
+     "w": "a",
+     "start": 68.846,
+     "end": 68.886
+    },
+    {
+     "w": "song.",
+     "start": 68.966,
+     "end": 69.586
+    },
+    {
+     "w": "It",
+     "start": 69.666,
+     "end": 69.746
+    },
+    {
+     "w": "only",
+     "start": 69.826,
+     "end": 69.986
+    },
+    {
+     "w": "tells",
+     "start": 70.066,
+     "end": 70.226
+    },
+    {
+     "w": "the",
+     "start": 70.306,
+     "end": 70.386
+    },
+    {
+     "w": "truth",
+     "start": 70.466,
+     "end": 70.786
+    },
+    {
+     "w": "about",
+     "start": 70.946,
+     "end": 71.106
+    },
+    {
+     "w": "one",
+     "start": 71.266,
+     "end": 71.426
+    },
+    {
+     "w": "note.",
+     "start": 71.506,
+     "end": 72.066
+    }
+   ]
+  }
+ ]
+}

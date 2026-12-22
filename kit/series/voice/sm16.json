@@ -1,0 +1,825 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 52.69,
+ "words": 150,
+ "words_per_sec": 2.85,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.35,
+   "text": "No toothpaste. No shampoo. No scale.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "toothpaste.",
+     "start": 0.4,
+     "end": 1.31
+    },
+    {
+     "w": "No",
+     "start": 1.39,
+     "end": 1.47
+    },
+    {
+     "w": "shampoo.",
+     "start": 1.55,
+     "end": 2.39
+    },
+    {
+     "w": "No",
+     "start": 2.47,
+     "end": 2.55
+    },
+    {
+     "w": "scale.",
+     "start": 2.71,
+     "end": 3.43
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.7,
+   "end": 7.017,
+   "text": "Just you, and four small things that start your day.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.7,
+     "end": 3.995
+    },
+    {
+     "w": "you,",
+     "start": 4.075,
+     "end": 4.555
+    },
+    {
+     "w": "and",
+     "start": 4.635,
+     "end": 4.795
+    },
+    {
+     "w": "four",
+     "start": 4.955,
+     "end": 5.115
+    },
+    {
+     "w": "small",
+     "start": 5.275,
+     "end": 5.515
+    },
+    {
+     "w": "things",
+     "start": 5.595,
+     "end": 5.915
+    },
+    {
+     "w": "that",
+     "start": 5.995,
+     "end": 6.155
+    },
+    {
+     "w": "start",
+     "start": 6.235,
+     "end": 6.475
+    },
+    {
+     "w": "your",
+     "start": 6.555,
+     "end": 6.635
+    },
+    {
+     "w": "day.",
+     "start": 6.755,
+     "end": 7.195
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.367,
+   "end": 11.059,
+   "text": "Beat all four, and congrats, you just survived the morning.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 7.367,
+     "end": 7.607
+    },
+    {
+     "w": "all",
+     "start": 7.687,
+     "end": 7.767
+    },
+    {
+     "w": "four,",
+     "start": 7.847,
+     "end": 8.327
+    },
+    {
+     "w": "and",
+     "start": 8.447,
+     "end": 8.567
+    },
+    {
+     "w": "congrats,",
+     "start": 8.647,
+     "end": 9.527
+    },
+    {
+     "w": "you",
+     "start": 9.607,
+     "end": 9.767
+    },
+    {
+     "w": "just",
+     "start": 9.847,
+     "end": 10.007
+    },
+    {
+     "w": "survived",
+     "start": 10.087,
+     "end": 10.487
+    },
+    {
+     "w": "the",
+     "start": 10.54,
+     "end": 10.594
+    },
+    {
+     "w": "morning.",
+     "start": 10.647,
+     "end": 11.207
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.409,
+   "end": 18.154,
+   "text": "Level one. The sink. Nothing inside a striped toothpaste tube keeps the colors apart, so why don't they mix?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.409,
+     "end": 11.713
+    },
+    {
+     "w": "one.",
+     "start": 11.793,
+     "end": 12.249
+    },
+    {
+     "w": "The",
+     "start": 12.433,
+     "end": 12.513
+    },
+    {
+     "w": "sink.",
+     "start": 12.593,
+     "end": 13.029
+    },
+    {
+     "w": "Nothing",
+     "start": 13.233,
+     "end": 13.473
+    },
+    {
+     "w": "inside",
+     "start": 13.553,
+     "end": 13.873
+    },
+    {
+     "w": "a",
+     "start": 13.953,
+     "end": 14.033
+    },
+    {
+     "w": "striped",
+     "start": 14.153,
+     "end": 14.433
+    },
+    {
+     "w": "toothpaste",
+     "start": 14.513,
+     "end": 14.993
+    },
+    {
+     "w": "tube",
+     "start": 15.073,
+     "end": 15.313
+    },
+    {
+     "w": "keeps",
+     "start": 15.393,
+     "end": 15.633
+    },
+    {
+     "w": "the",
+     "start": 15.673,
+     "end": 15.713
+    },
+    {
+     "w": "colors",
+     "start": 15.793,
+     "end": 16.033
+    },
+    {
+     "w": "apart,",
+     "start": 16.113,
+     "end": 16.693
+    },
+    {
+     "w": "so",
+     "start": 16.773,
+     "end": 17.093
+    },
+    {
+     "w": "why",
+     "start": 17.173,
+     "end": 17.253
+    },
+    {
+     "w": "don't",
+     "start": 17.333,
+     "end": 17.453
+    },
+    {
+     "w": "they",
+     "start": 17.493,
+     "end": 17.573
+    },
+    {
+     "w": "mix?",
+     "start": 17.653,
+     "end": 18.293
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.504,
+   "end": 25.445,
+   "text": "Level two. The shower. Plain water cannot wash oil out of your hair, because oil and water do not mix.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.504,
+     "end": 18.756
+    },
+    {
+     "w": "two.",
+     "start": 18.916,
+     "end": 19.236
+    },
+    {
+     "w": "The",
+     "start": 19.496,
+     "end": 19.576
+    },
+    {
+     "w": "shower.",
+     "start": 19.656,
+     "end": 20.136
+    },
+    {
+     "w": "Plain",
+     "start": 20.386,
+     "end": 20.626
+    },
+    {
+     "w": "water",
+     "start": 20.706,
+     "end": 21.026
+    },
+    {
+     "w": "cannot",
+     "start": 21.106,
+     "end": 21.506
+    },
+    {
+     "w": "wash",
+     "start": 21.586,
+     "end": 21.826
+    },
+    {
+     "w": "oil",
+     "start": 21.906,
+     "end": 22.146
+    },
+    {
+     "w": "out",
+     "start": 22.226,
+     "end": 22.306
+    },
+    {
+     "w": "of",
+     "start": 22.346,
+     "end": 22.386
+    },
+    {
+     "w": "your",
+     "start": 22.466,
+     "end": 22.546
+    },
+    {
+     "w": "hair,",
+     "start": 22.626,
+     "end": 23.106
+    },
+    {
+     "w": "because",
+     "start": 23.266,
+     "end": 23.426
+    },
+    {
+     "w": "oil",
+     "start": 23.506,
+     "end": 23.746
+    },
+    {
+     "w": "and",
+     "start": 23.826,
+     "end": 23.906
+    },
+    {
+     "w": "water",
+     "start": 23.986,
+     "end": 24.306
+    },
+    {
+     "w": "do",
+     "start": 24.386,
+     "end": 24.466
+    },
+    {
+     "w": "not",
+     "start": 24.626,
+     "end": 24.866
+    },
+    {
+     "w": "mix.",
+     "start": 24.946,
+     "end": 25.586
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.795,
+   "end": 32.506,
+   "text": "Level three. The scale. Four small metal bars bend when you step on it, but a bend is not a number.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 25.795,
+     "end": 26.021
+    },
+    {
+     "w": "three.",
+     "start": 26.181,
+     "end": 26.685
+    },
+    {
+     "w": "The",
+     "start": 26.811,
+     "end": 26.891
+    },
+    {
+     "w": "scale.",
+     "start": 26.971,
+     "end": 27.595
+    },
+    {
+     "w": "Four",
+     "start": 27.741,
+     "end": 27.981
+    },
+    {
+     "w": "small",
+     "start": 28.141,
+     "end": 28.381
+    },
+    {
+     "w": "metal",
+     "start": 28.461,
+     "end": 28.701
+    },
+    {
+     "w": "bars",
+     "start": 28.781,
+     "end": 29.101
+    },
+    {
+     "w": "bend",
+     "start": 29.261,
+     "end": 29.581
+    },
+    {
+     "w": "when",
+     "start": 29.661,
+     "end": 29.741
+    },
+    {
+     "w": "you",
+     "start": 29.781,
+     "end": 29.821
+    },
+    {
+     "w": "step",
+     "start": 29.901,
+     "end": 30.141
+    },
+    {
+     "w": "on",
+     "start": 30.221,
+     "end": 30.301
+    },
+    {
+     "w": "it,",
+     "start": 30.381,
+     "end": 30.621
+    },
+    {
+     "w": "but",
+     "start": 30.701,
+     "end": 30.781
+    },
+    {
+     "w": "a",
+     "start": 30.821,
+     "end": 30.861
+    },
+    {
+     "w": "bend",
+     "start": 30.941,
+     "end": 31.341
+    },
+    {
+     "w": "is",
+     "start": 31.421,
+     "end": 31.581
+    },
+    {
+     "w": "not",
+     "start": 31.661,
+     "end": 31.821
+    },
+    {
+     "w": "a",
+     "start": 31.901,
+     "end": 31.981
+    },
+    {
+     "w": "number.",
+     "start": 32.061,
+     "end": 32.701
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.856,
+   "end": 38.926,
+   "text": "Final level. The door. A strap on your shoe has to grip hard, yet let go with one tug.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 32.856,
+     "end": 33.236
+    },
+    {
+     "w": "level.",
+     "start": 33.316,
+     "end": 33.786
+    },
+    {
+     "w": "The",
+     "start": 33.936,
+     "end": 34.016
+    },
+    {
+     "w": "door.",
+     "start": 34.096,
+     "end": 34.616
+    },
+    {
+     "w": "A",
+     "start": 34.716,
+     "end": 34.796
+    },
+    {
+     "w": "strap",
+     "start": 34.876,
+     "end": 35.116
+    },
+    {
+     "w": "on",
+     "start": 35.196,
+     "end": 35.276
+    },
+    {
+     "w": "your",
+     "start": 35.316,
+     "end": 35.356
+    },
+    {
+     "w": "shoe",
+     "start": 35.516,
+     "end": 35.756
+    },
+    {
+     "w": "has",
+     "start": 35.836,
+     "end": 35.996
+    },
+    {
+     "w": "to",
+     "start": 36.076,
+     "end": 36.116
+    },
+    {
+     "w": "grip",
+     "start": 36.156,
+     "end": 36.396
+    },
+    {
+     "w": "hard,",
+     "start": 36.476,
+     "end": 37.116
+    },
+    {
+     "w": "yet",
+     "start": 37.196,
+     "end": 37.356
+    },
+    {
+     "w": "let",
+     "start": 37.476,
+     "end": 37.596
+    },
+    {
+     "w": "go",
+     "start": 37.676,
+     "end": 37.916
+    },
+    {
+     "w": "with",
+     "start": 37.996,
+     "end": 38.156
+    },
+    {
+     "w": "one",
+     "start": 38.236,
+     "end": 38.396
+    },
+    {
+     "w": "tug.",
+     "start": 38.476,
+     "end": 39.116
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 39.276,
+   "end": 52.69,
+   "text": "Four levels, and you never asked for five more minutes. Not even on a Monday. You just beat the mix, the oil, the bend and the grip. All it took was thick paste, a molecule with two ends, a metal strip and a tiny hook.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 39.276,
+     "end": 39.516
+    },
+    {
+     "w": "levels,",
+     "start": 39.596,
+     "end": 40.236
+    },
+    {
+     "w": "and",
+     "start": 40.316,
+     "end": 40.396
+    },
+    {
+     "w": "you",
+     "start": 40.436,
+     "end": 40.476
+    },
+    {
+     "w": "never",
+     "start": 40.716,
+     "end": 40.956
+    },
+    {
+     "w": "asked",
+     "start": 41.036,
+     "end": 41.276
+    },
+    {
+     "w": "for",
+     "start": 41.316,
+     "end": 41.356
+    },
+    {
+     "w": "five",
+     "start": 41.516,
+     "end": 41.676
+    },
+    {
+     "w": "more",
+     "start": 41.756,
+     "end": 41.836
+    },
+    {
+     "w": "minutes.",
+     "start": 41.916,
+     "end": 42.476
+    },
+    {
+     "w": "Not",
+     "start": 42.636,
+     "end": 42.716
+    },
+    {
+     "w": "even",
+     "start": 42.796,
+     "end": 42.956
+    },
+    {
+     "w": "on",
+     "start": 42.996,
+     "end": 43.036
+    },
+    {
+     "w": "a",
+     "start": 43.116,
+     "end": 43.196
+    },
+    {
+     "w": "Monday.",
+     "start": 43.276,
+     "end": 43.796
+    },
+    {
+     "w": "You",
+     "start": 43.926,
+     "end": 44.006
+    },
+    {
+     "w": "just",
+     "start": 44.086,
+     "end": 44.166
+    },
+    {
+     "w": "beat",
+     "start": 44.246,
+     "end": 44.406
+    },
+    {
+     "w": "the",
+     "start": 44.446,
+     "end": 44.486
+    },
+    {
+     "w": "mix,",
+     "start": 44.646,
+     "end": 45.126
+    },
+    {
+     "w": "the",
+     "start": 45.206,
+     "end": 45.286
+    },
+    {
+     "w": "oil,",
+     "start": 45.366,
+     "end": 45.926
+    },
+    {
+     "w": "the",
+     "start": 45.966,
+     "end": 46.006
+    },
+    {
+     "w": "bend",
+     "start": 46.086,
+     "end": 46.406
+    },
+    {
+     "w": "and",
+     "start": 46.646,
+     "end": 46.806
+    },
+    {
+     "w": "the",
+     "start": 46.846,
+     "end": 46.886
+    },
+    {
+     "w": "grip.",
+     "start": 46.966,
+     "end": 47.286
+    },
+    {
+     "w": "All",
+     "start": 47.416,
+     "end": 47.576
+    },
+    {
+     "w": "it",
+     "start": 47.656,
+     "end": 47.736
+    },
+    {
+     "w": "took",
+     "start": 47.856,
+     "end": 47.976
+    },
+    {
+     "w": "was",
+     "start": 48.056,
+     "end": 48.216
+    },
+    {
+     "w": "thick",
+     "start": 48.296,
+     "end": 48.456
+    },
+    {
+     "w": "paste,",
+     "start": 48.536,
+     "end": 49.096
+    },
+    {
+     "w": "a",
+     "start": 49.176,
+     "end": 49.216
+    },
+    {
+     "w": "molecule",
+     "start": 49.256,
+     "end": 49.736
+    },
+    {
+     "w": "with",
+     "start": 49.856,
+     "end": 49.976
+    },
+    {
+     "w": "two",
+     "start": 50.056,
+     "end": 50.136
+    },
+    {
+     "w": "ends,",
+     "start": 50.216,
+     "end": 50.776
+    },
+    {
+     "w": "a",
+     "start": 50.816,
+     "end": 50.856
+    },
+    {
+     "w": "metal",
+     "start": 50.936,
+     "end": 51.096
+    },
+    {
+     "w": "strip",
+     "start": 51.176,
+     "end": 51.496
+    },
+    {
+     "w": "and",
+     "start": 51.716,
+     "end": 51.796
+    },
+    {
+     "w": "a",
+     "start": 51.836,
+     "end": 51.876
+    },
+    {
+     "w": "tiny",
+     "start": 51.956,
+     "end": 52.276
+    },
+    {
+     "w": "hook.",
+     "start": 52.356,
+     "end": 52.836
+    }
+   ]
+  }
+ ]
+}

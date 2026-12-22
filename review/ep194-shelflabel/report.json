@@ -1,0 +1,233 @@
+{
+ "slug": "ep194-shelflabel",
+ "kit": "shelflabel",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Hundreds of tiny screens on a supermarket shelf flip to new prices at the same moment.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how does a price tag change by itself with no one touching it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So each tag is a small screen, and the new price is typed once into the store's computer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a wire to every tag on every shelf would turn the store into a mess of cables.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the price travels through the air, by radio or by light, to a tiny receiver in each tag.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But thousands of tags, each with its own battery, would need new batteries all the time.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the screen is e-paper, like an e-reader, which uses power only when the number changes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But how does the right price land on the right tag, and not on the one next to it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So every tag has its own address, like a house number, and it only listens for its number.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the fake water you see on a hot road.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A shelf label is a tiny screen with a mailbox: the store sends once, and each tag takes its own.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "One Bluetooth setup alone can give more than thirty-two thousand tags their own addresses.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a shelf label yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why the price always seems to change just as you reach for the box.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.77,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/233",
+   "mix_lines_off": [
+    "L11 2 diff  | A shell flable is a tiny screen with a mailbox. The store sends once, and each tag takes its own.",
+    "L12 3 diff  | One Bluetooth setup alone can give more than 32,000 tags their own addresses."
+   ],
+   "size_mb": 11.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "مئات الشاشات الصغيرة في رف السوبرماركت تغير أسعارها بنفس اللحظة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، كيف بطاقة السعر تتغير لحالها وما أحد لمسها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فكل بطاقة شاشة صغيرة، والسعر الجديد ينكتب مرة وحدة في كمبيوتر المحل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس سلك لكل بطاقة في كل رف بيخلي المحل كله أسلاك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالسعر يطير في الهوا بالراديو أو بالضوء لمستقبل صغير داخل البطاقة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس آلاف البطاقات بتبي بطاريات جديدة كل شوي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالشاشة ورق إلكتروني، تاخذ كهربا بس لما يتغير الرقم، عشان كذا تعيش طويل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس كيف السعر الصح يوصل للبطاقة الصح، مو للي جنبها؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فكل بطاقة لها عنوان زي رقم البيت، وما تسمع إلا رسالتها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الموية الوهمية اللي تشوفها في الشارع الحار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "بطاقة الرف شاشة معها صندوق بريد. المحل يرسل مرة، وكل بطاقة تاخذ حقها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وشبكة بلوتوث وحدة تقدر تعطي أكثر من اثنين وثلاثين ألف بطاقة عناوينها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت بطاقة سعر ذكية بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا تحس إن السعر دايم يتغير أول ما تمد يدك على الغرض.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.3,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.7,
+   "cover": true
+  }
+ }
+}

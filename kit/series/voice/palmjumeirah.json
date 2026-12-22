@@ -1,0 +1,1257 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 63.27,
+ "words": 227,
+ "words_per_sec": 3.59,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 5.365,
+   "text": "If you can grow a palm tree out of the sea, big enough to live on, congrats, you just built the Palm Jumeirah.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.13,
+     "end": 0.301
+    },
+    {
+     "w": "you",
+     "start": 0.301,
+     "end": 0.472
+    },
+    {
+     "w": "can",
+     "start": 0.472,
+     "end": 0.643
+    },
+    {
+     "w": "grow",
+     "start": 0.643,
+     "end": 0.814
+    },
+    {
+     "w": "a",
+     "start": 0.814,
+     "end": 0.985
+    },
+    {
+     "w": "palm",
+     "start": 0.985,
+     "end": 1.155
+    },
+    {
+     "w": "tree",
+     "start": 1.155,
+     "end": 1.326
+    },
+    {
+     "w": "out",
+     "start": 1.326,
+     "end": 1.497
+    },
+    {
+     "w": "of",
+     "start": 1.497,
+     "end": 1.668
+    },
+    {
+     "w": "the",
+     "start": 1.668,
+     "end": 1.839
+    },
+    {
+     "w": "sea,",
+     "start": 1.839,
+     "end": 2.01
+    },
+    {
+     "w": "big",
+     "start": 2.15,
+     "end": 2.371
+    },
+    {
+     "w": "enough",
+     "start": 2.371,
+     "end": 2.754
+    },
+    {
+     "w": "to",
+     "start": 2.754,
+     "end": 2.975
+    },
+    {
+     "w": "live",
+     "start": 2.975,
+     "end": 3.196
+    },
+    {
+     "w": "on,",
+     "start": 3.196,
+     "end": 3.416
+    },
+    {
+     "w": "congrats,",
+     "start": 3.416,
+     "end": 3.8
+    },
+    {
+     "w": "you",
+     "start": 3.94,
+     "end": 4.122
+    },
+    {
+     "w": "just",
+     "start": 4.122,
+     "end": 4.304
+    },
+    {
+     "w": "built",
+     "start": 4.304,
+     "end": 4.485
+    },
+    {
+     "w": "the",
+     "start": 4.485,
+     "end": 4.667
+    },
+    {
+     "w": "Palm",
+     "start": 4.667,
+     "end": 4.849
+    },
+    {
+     "w": "Jumeirah.",
+     "start": 4.849,
+     "end": 5.3
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.729,
+   "end": 9.74,
+   "text": "But Dubai has only a short strip of beach, and every hotel wants a spot on it.",
+   "words": [
+    {
+     "w": "But",
+     "start": 5.869,
+     "end": 6.031
+    },
+    {
+     "w": "Dubai",
+     "start": 6.031,
+     "end": 6.314
+    },
+    {
+     "w": "has",
+     "start": 6.314,
+     "end": 6.476
+    },
+    {
+     "w": "only",
+     "start": 6.476,
+     "end": 6.758
+    },
+    {
+     "w": "a",
+     "start": 6.758,
+     "end": 6.92
+    },
+    {
+     "w": "short",
+     "start": 6.92,
+     "end": 7.082
+    },
+    {
+     "w": "strip",
+     "start": 7.082,
+     "end": 7.245
+    },
+    {
+     "w": "of",
+     "start": 7.245,
+     "end": 7.407
+    },
+    {
+     "w": "beach,",
+     "start": 7.407,
+     "end": 7.569
+    },
+    {
+     "w": "and",
+     "start": 7.639,
+     "end": 7.837
+    },
+    {
+     "w": "every",
+     "start": 7.837,
+     "end": 8.327
+    },
+    {
+     "w": "hotel",
+     "start": 8.327,
+     "end": 8.671
+    },
+    {
+     "w": "wants",
+     "start": 8.671,
+     "end": 8.869
+    },
+    {
+     "w": "a",
+     "start": 8.869,
+     "end": 9.066
+    },
+    {
+     "w": "spot",
+     "start": 9.066,
+     "end": 9.264
+    },
+    {
+     "w": "on",
+     "start": 9.264,
+     "end": 9.461
+    },
+    {
+     "w": "it.",
+     "start": 9.461,
+     "end": 9.659
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 10.104,
+   "end": 14.719,
+   "text": "So you shape new land like a palm: a trunk and sixteen fronds, each lined with beach.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.224,
+     "end": 10.436
+    },
+    {
+     "w": "you",
+     "start": 10.436,
+     "end": 10.649
+    },
+    {
+     "w": "shape",
+     "start": 10.649,
+     "end": 10.862
+    },
+    {
+     "w": "new",
+     "start": 10.862,
+     "end": 11.074
+    },
+    {
+     "w": "land",
+     "start": 11.074,
+     "end": 11.286
+    },
+    {
+     "w": "like",
+     "start": 11.286,
+     "end": 11.499
+    },
+    {
+     "w": "a",
+     "start": 11.499,
+     "end": 11.712
+    },
+    {
+     "w": "palm:",
+     "start": 11.712,
+     "end": 11.924
+    },
+    {
+     "w": "a",
+     "start": 12.084,
+     "end": 12.333
+    },
+    {
+     "w": "trunk",
+     "start": 12.333,
+     "end": 12.582
+    },
+    {
+     "w": "and",
+     "start": 12.582,
+     "end": 12.831
+    },
+    {
+     "w": "sixteen",
+     "start": 12.831,
+     "end": 13.265
+    },
+    {
+     "w": "fronds,",
+     "start": 13.265,
+     "end": 13.514
+    },
+    {
+     "w": "each",
+     "start": 13.654,
+     "end": 13.865
+    },
+    {
+     "w": "lined",
+     "start": 13.865,
+     "end": 14.232
+    },
+    {
+     "w": "with",
+     "start": 14.232,
+     "end": 14.443
+    },
+    {
+     "w": "beach.",
+     "start": 14.443,
+     "end": 14.654
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.083,
+   "end": 19.021,
+   "text": "But desert sand won't do. Its grains are so fine the sea would wash them away.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.213,
+     "end": 15.439
+    },
+    {
+     "w": "desert",
+     "start": 15.439,
+     "end": 15.834
+    },
+    {
+     "w": "sand",
+     "start": 15.834,
+     "end": 16.06
+    },
+    {
+     "w": "won't",
+     "start": 16.06,
+     "end": 16.287
+    },
+    {
+     "w": "do.",
+     "start": 16.287,
+     "end": 16.513
+    },
+    {
+     "w": "Its",
+     "start": 16.673,
+     "end": 16.867
+    },
+    {
+     "w": "grains",
+     "start": 16.867,
+     "end": 17.061
+    },
+    {
+     "w": "are",
+     "start": 17.061,
+     "end": 17.256
+    },
+    {
+     "w": "so",
+     "start": 17.256,
+     "end": 17.45
+    },
+    {
+     "w": "fine",
+     "start": 17.45,
+     "end": 17.644
+    },
+    {
+     "w": "the",
+     "start": 17.644,
+     "end": 17.838
+    },
+    {
+     "w": "sea",
+     "start": 17.838,
+     "end": 18.032
+    },
+    {
+     "w": "would",
+     "start": 18.032,
+     "end": 18.227
+    },
+    {
+     "w": "wash",
+     "start": 18.227,
+     "end": 18.421
+    },
+    {
+     "w": "them",
+     "start": 18.421,
+     "end": 18.615
+    },
+    {
+     "w": "away.",
+     "start": 18.615,
+     "end": 18.953
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.385,
+   "end": 24.271,
+   "text": "So ships suck sand off the sea floor and spray it into place in huge arcs. Builders call it rainbowing.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.495,
+     "end": 19.703
+    },
+    {
+     "w": "ships",
+     "start": 19.703,
+     "end": 19.912
+    },
+    {
+     "w": "suck",
+     "start": 19.912,
+     "end": 20.12
+    },
+    {
+     "w": "sand",
+     "start": 20.12,
+     "end": 20.329
+    },
+    {
+     "w": "off",
+     "start": 20.329,
+     "end": 20.537
+    },
+    {
+     "w": "the",
+     "start": 20.537,
+     "end": 20.746
+    },
+    {
+     "w": "sea",
+     "start": 20.746,
+     "end": 20.954
+    },
+    {
+     "w": "floor",
+     "start": 20.954,
+     "end": 21.163
+    },
+    {
+     "w": "and",
+     "start": 21.163,
+     "end": 21.371
+    },
+    {
+     "w": "spray",
+     "start": 21.371,
+     "end": 21.58
+    },
+    {
+     "w": "it",
+     "start": 21.58,
+     "end": 21.788
+    },
+    {
+     "w": "into",
+     "start": 21.788,
+     "end": 22.151
+    },
+    {
+     "w": "place",
+     "start": 22.151,
+     "end": 22.36
+    },
+    {
+     "w": "in",
+     "start": 22.36,
+     "end": 22.568
+    },
+    {
+     "w": "huge",
+     "start": 22.568,
+     "end": 22.777
+    },
+    {
+     "w": "arcs.",
+     "start": 22.777,
+     "end": 22.985
+    },
+    {
+     "w": "Builders",
+     "start": 23.125,
+     "end": 23.43
+    },
+    {
+     "w": "call",
+     "start": 23.43,
+     "end": 23.605
+    },
+    {
+     "w": "it",
+     "start": 23.605,
+     "end": 23.78
+    },
+    {
+     "w": "rainbowing.",
+     "start": 23.78,
+     "end": 24.215
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.635,
+   "end": 26.896,
+   "text": "But one big storm would tear the fronds apart.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.765,
+     "end": 24.976
+    },
+    {
+     "w": "one",
+     "start": 24.976,
+     "end": 25.188
+    },
+    {
+     "w": "big",
+     "start": 25.188,
+     "end": 25.399
+    },
+    {
+     "w": "storm",
+     "start": 25.399,
+     "end": 25.611
+    },
+    {
+     "w": "would",
+     "start": 25.611,
+     "end": 25.822
+    },
+    {
+     "w": "tear",
+     "start": 25.822,
+     "end": 26.034
+    },
+    {
+     "w": "the",
+     "start": 26.034,
+     "end": 26.245
+    },
+    {
+     "w": "fronds",
+     "start": 26.245,
+     "end": 26.457
+    },
+    {
+     "w": "apart.",
+     "start": 26.457,
+     "end": 26.825
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 27.26,
+   "end": 31.719,
+   "text": "So you wrap it in a crescent of rock eleven kilometers long, every boulder placed by crane.",
+   "words": [
+    {
+     "w": "So",
+     "start": 27.37,
+     "end": 27.535
+    },
+    {
+     "w": "you",
+     "start": 27.535,
+     "end": 27.701
+    },
+    {
+     "w": "wrap",
+     "start": 27.701,
+     "end": 27.866
+    },
+    {
+     "w": "it",
+     "start": 27.866,
+     "end": 28.032
+    },
+    {
+     "w": "in",
+     "start": 28.032,
+     "end": 28.197
+    },
+    {
+     "w": "a",
+     "start": 28.197,
+     "end": 28.362
+    },
+    {
+     "w": "crescent",
+     "start": 28.362,
+     "end": 28.65
+    },
+    {
+     "w": "of",
+     "start": 28.65,
+     "end": 28.816
+    },
+    {
+     "w": "rock",
+     "start": 28.816,
+     "end": 28.981
+    },
+    {
+     "w": "eleven",
+     "start": 28.981,
+     "end": 29.392
+    },
+    {
+     "w": "kilometers",
+     "start": 29.392,
+     "end": 29.925
+    },
+    {
+     "w": "long,",
+     "start": 29.925,
+     "end": 30.09
+    },
+    {
+     "w": "every",
+     "start": 30.26,
+     "end": 30.699
+    },
+    {
+     "w": "boulder",
+     "start": 30.699,
+     "end": 31.008
+    },
+    {
+     "w": "placed",
+     "start": 31.008,
+     "end": 31.316
+    },
+    {
+     "w": "by",
+     "start": 31.316,
+     "end": 31.493
+    },
+    {
+     "w": "crane.",
+     "start": 31.493,
+     "end": 31.67
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.083,
+   "end": 34.969,
+   "text": "But in an earthquake, loose wet sand can turn to soup.",
+   "words": [
+    {
+     "w": "But",
+     "start": 32.213,
+     "end": 32.401
+    },
+    {
+     "w": "in",
+     "start": 32.401,
+     "end": 32.588
+    },
+    {
+     "w": "an",
+     "start": 32.588,
+     "end": 32.776
+    },
+    {
+     "w": "earthquake,",
+     "start": 32.776,
+     "end": 33.103
+    },
+    {
+     "w": "loose",
+     "start": 33.253,
+     "end": 33.48
+    },
+    {
+     "w": "wet",
+     "start": 33.48,
+     "end": 33.707
+    },
+    {
+     "w": "sand",
+     "start": 33.707,
+     "end": 33.934
+    },
+    {
+     "w": "can",
+     "start": 33.934,
+     "end": 34.162
+    },
+    {
+     "w": "turn",
+     "start": 34.162,
+     "end": 34.389
+    },
+    {
+     "w": "to",
+     "start": 34.389,
+     "end": 34.616
+    },
+    {
+     "w": "soup.",
+     "start": 34.616,
+     "end": 34.843
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 35.333,
+   "end": 39.135,
+   "text": "So you push giant vibrating probes into the island and shake the grains tight.",
+   "words": [
+    {
+     "w": "So",
+     "start": 35.453,
+     "end": 35.657
+    },
+    {
+     "w": "you",
+     "start": 35.657,
+     "end": 35.862
+    },
+    {
+     "w": "push",
+     "start": 35.862,
+     "end": 36.066
+    },
+    {
+     "w": "giant",
+     "start": 36.066,
+     "end": 36.271
+    },
+    {
+     "w": "vibrating",
+     "start": 36.271,
+     "end": 36.778
+    },
+    {
+     "w": "probes",
+     "start": 36.778,
+     "end": 37.134
+    },
+    {
+     "w": "into",
+     "start": 37.134,
+     "end": 37.49
+    },
+    {
+     "w": "the",
+     "start": 37.49,
+     "end": 37.695
+    },
+    {
+     "w": "island",
+     "start": 37.695,
+     "end": 38.051
+    },
+    {
+     "w": "and",
+     "start": 38.051,
+     "end": 38.255
+    },
+    {
+     "w": "shake",
+     "start": 38.255,
+     "end": 38.46
+    },
+    {
+     "w": "the",
+     "start": 38.46,
+     "end": 38.664
+    },
+    {
+     "w": "grains",
+     "start": 38.664,
+     "end": 38.869
+    },
+    {
+     "w": "tight.",
+     "start": 38.869,
+     "end": 39.073
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 39.5,
+   "end": 43.354,
+   "text": "But before you grab your towel, follow, because next we're building a refrigerator.",
+   "words": [
+    {
+     "w": "But",
+     "start": 39.64,
+     "end": 39.819
+    },
+    {
+     "w": "before",
+     "start": 39.819,
+     "end": 40.131
+    },
+    {
+     "w": "you",
+     "start": 40.131,
+     "end": 40.31
+    },
+    {
+     "w": "grab",
+     "start": 40.31,
+     "end": 40.489
+    },
+    {
+     "w": "your",
+     "start": 40.489,
+     "end": 40.668
+    },
+    {
+     "w": "towel,",
+     "start": 40.668,
+     "end": 40.98
+    },
+    {
+     "w": "follow,",
+     "start": 41.16,
+     "end": 41.48
+    },
+    {
+     "w": "because",
+     "start": 41.62,
+     "end": 41.897
+    },
+    {
+     "w": "next",
+     "start": 41.897,
+     "end": 42.056
+    },
+    {
+     "w": "we're",
+     "start": 42.056,
+     "end": 42.215
+    },
+    {
+     "w": "building",
+     "start": 42.215,
+     "end": 42.491
+    },
+    {
+     "w": "a",
+     "start": 42.491,
+     "end": 42.65
+    },
+    {
+     "w": "refrigerator.",
+     "start": 42.65,
+     "end": 43.28
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 43.719,
+   "end": 48.562,
+   "text": "Now cut two gaps in the crescent so fresh sea water flows in, and fill the fronds with villas.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 43.829,
+     "end": 44.047
+    },
+    {
+     "w": "cut",
+     "start": 44.047,
+     "end": 44.265
+    },
+    {
+     "w": "two",
+     "start": 44.265,
+     "end": 44.484
+    },
+    {
+     "w": "gaps",
+     "start": 44.484,
+     "end": 44.702
+    },
+    {
+     "w": "in",
+     "start": 44.702,
+     "end": 44.92
+    },
+    {
+     "w": "the",
+     "start": 44.92,
+     "end": 45.138
+    },
+    {
+     "w": "crescent",
+     "start": 45.138,
+     "end": 45.518
+    },
+    {
+     "w": "so",
+     "start": 45.518,
+     "end": 45.736
+    },
+    {
+     "w": "fresh",
+     "start": 45.736,
+     "end": 45.955
+    },
+    {
+     "w": "sea",
+     "start": 45.955,
+     "end": 46.173
+    },
+    {
+     "w": "water",
+     "start": 46.173,
+     "end": 46.553
+    },
+    {
+     "w": "flows",
+     "start": 46.553,
+     "end": 46.771
+    },
+    {
+     "w": "in,",
+     "start": 46.771,
+     "end": 46.989
+    },
+    {
+     "w": "and",
+     "start": 47.139,
+     "end": 47.338
+    },
+    {
+     "w": "fill",
+     "start": 47.338,
+     "end": 47.537
+    },
+    {
+     "w": "the",
+     "start": 47.537,
+     "end": 47.735
+    },
+    {
+     "w": "fronds",
+     "start": 47.735,
+     "end": 47.934
+    },
+    {
+     "w": "with",
+     "start": 47.934,
+     "end": 48.133
+    },
+    {
+     "w": "villas.",
+     "start": 48.133,
+     "end": 48.479
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 48.927,
+   "end": 55.083,
+   "text": "Ninety-four million cubic meters of sand, seven million tonnes of rock, and no concrete or steel in the island itself.",
+   "words": [
+    {
+     "w": "Ninety-four",
+     "start": 49.007,
+     "end": 49.68
+    },
+    {
+     "w": "million",
+     "start": 49.68,
+     "end": 50.043
+    },
+    {
+     "w": "cubic",
+     "start": 50.043,
+     "end": 50.406
+    },
+    {
+     "w": "meters",
+     "start": 50.406,
+     "end": 50.77
+    },
+    {
+     "w": "of",
+     "start": 50.77,
+     "end": 50.978
+    },
+    {
+     "w": "sand,",
+     "start": 50.978,
+     "end": 51.187
+    },
+    {
+     "w": "seven",
+     "start": 51.347,
+     "end": 51.665
+    },
+    {
+     "w": "million",
+     "start": 51.665,
+     "end": 51.983
+    },
+    {
+     "w": "tonnes",
+     "start": 51.983,
+     "end": 52.301
+    },
+    {
+     "w": "of",
+     "start": 52.301,
+     "end": 52.484
+    },
+    {
+     "w": "rock,",
+     "start": 52.484,
+     "end": 52.667
+    },
+    {
+     "w": "and",
+     "start": 52.847,
+     "end": 53.038
+    },
+    {
+     "w": "no",
+     "start": 53.038,
+     "end": 53.228
+    },
+    {
+     "w": "concrete",
+     "start": 53.228,
+     "end": 53.56
+    },
+    {
+     "w": "or",
+     "start": 53.56,
+     "end": 53.751
+    },
+    {
+     "w": "steel",
+     "start": 53.751,
+     "end": 53.942
+    },
+    {
+     "w": "in",
+     "start": 53.942,
+     "end": 54.132
+    },
+    {
+     "w": "the",
+     "start": 54.132,
+     "end": 54.323
+    },
+    {
+     "w": "island",
+     "start": 54.323,
+     "end": 54.655
+    },
+    {
+     "w": "itself.",
+     "start": 54.655,
+     "end": 54.987
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 55.448,
+   "end": 58.333,
+   "text": "And congrats, you just built the Palm Jumeirah yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 55.568,
+     "end": 55.787
+    },
+    {
+     "w": "congrats,",
+     "start": 55.787,
+     "end": 56.168
+    },
+    {
+     "w": "you",
+     "start": 56.168,
+     "end": 56.387
+    },
+    {
+     "w": "just",
+     "start": 56.387,
+     "end": 56.606
+    },
+    {
+     "w": "built",
+     "start": 56.606,
+     "end": 56.825
+    },
+    {
+     "w": "the",
+     "start": 56.825,
+     "end": 57.044
+    },
+    {
+     "w": "Palm",
+     "start": 57.044,
+     "end": 57.263
+    },
+    {
+     "w": "Jumeirah",
+     "start": 57.263,
+     "end": 57.807
+    },
+    {
+     "w": "yourself.",
+     "start": 57.807,
+     "end": 58.188
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 58.698,
+   "end": 63.292,
+   "text": "They built a whole island out of sand, and you still can't eat one sandwich at the beach without sand in it.",
+   "words": [
+    {
+     "w": "They",
+     "start": 58.818,
+     "end": 59.0
+    },
+    {
+     "w": "built",
+     "start": 59.0,
+     "end": 59.182
+    },
+    {
+     "w": "a",
+     "start": 59.182,
+     "end": 59.364
+    },
+    {
+     "w": "whole",
+     "start": 59.364,
+     "end": 59.546
+    },
+    {
+     "w": "island",
+     "start": 59.546,
+     "end": 59.863
+    },
+    {
+     "w": "out",
+     "start": 59.863,
+     "end": 60.045
+    },
+    {
+     "w": "of",
+     "start": 60.045,
+     "end": 60.227
+    },
+    {
+     "w": "sand,",
+     "start": 60.227,
+     "end": 60.409
+    },
+    {
+     "w": "and",
+     "start": 60.409,
+     "end": 60.591
+    },
+    {
+     "w": "you",
+     "start": 60.591,
+     "end": 60.774
+    },
+    {
+     "w": "still",
+     "start": 60.774,
+     "end": 60.956
+    },
+    {
+     "w": "can't",
+     "start": 60.956,
+     "end": 61.138
+    },
+    {
+     "w": "eat",
+     "start": 61.138,
+     "end": 61.32
+    },
+    {
+     "w": "one",
+     "start": 61.32,
+     "end": 61.502
+    },
+    {
+     "w": "sandwich",
+     "start": 61.502,
+     "end": 61.819
+    },
+    {
+     "w": "at",
+     "start": 61.819,
+     "end": 62.001
+    },
+    {
+     "w": "the",
+     "start": 62.001,
+     "end": 62.183
+    },
+    {
+     "w": "beach",
+     "start": 62.183,
+     "end": 62.365
+    },
+    {
+     "w": "without",
+     "start": 62.365,
+     "end": 62.682
+    },
+    {
+     "w": "sand",
+     "start": 62.682,
+     "end": 62.864
+    },
+    {
+     "w": "in",
+     "start": 62.864,
+     "end": 63.046
+    },
+    {
+     "w": "it.",
+     "start": 63.046,
+     "end": 63.228
+    }
+   ]
+  }
+ ]
+}

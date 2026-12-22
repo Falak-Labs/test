@@ -1,0 +1,1148 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.703,
+ "words": 205,
+ "words_per_sec": 2.98,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.18,
+   "text": "A self-checkout machine cannot see what you put in the bag.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.106
+    },
+    {
+     "w": "self-checkout",
+     "start": 0.226,
+     "end": 0.746
+    },
+    {
+     "w": "machine",
+     "start": 0.826,
+     "end": 1.226
+    },
+    {
+     "w": "cannot",
+     "start": 1.466,
+     "end": 1.706
+    },
+    {
+     "w": "see",
+     "start": 1.786,
+     "end": 1.946
+    },
+    {
+     "w": "what",
+     "start": 2.026,
+     "end": 2.106
+    },
+    {
+     "w": "you",
+     "start": 2.186,
+     "end": 2.266
+    },
+    {
+     "w": "put",
+     "start": 2.346,
+     "end": 2.426
+    },
+    {
+     "w": "in",
+     "start": 2.466,
+     "end": 2.506
+    },
+    {
+     "w": "the",
+     "start": 2.546,
+     "end": 2.586
+    },
+    {
+     "w": "bag.",
+     "start": 2.666,
+     "end": 3.306
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.53,
+   "end": 7.995,
+   "text": "Yet it says something is wrong in the bagging area. So how does it know?",
+   "words": [
+    {
+     "w": "Yet",
+     "start": 3.53,
+     "end": 3.77
+    },
+    {
+     "w": "it",
+     "start": 3.93,
+     "end": 4.09
+    },
+    {
+     "w": "says",
+     "start": 4.17,
+     "end": 4.33
+    },
+    {
+     "w": "something",
+     "start": 4.49,
+     "end": 4.65
+    },
+    {
+     "w": "is",
+     "start": 4.73,
+     "end": 4.81
+    },
+    {
+     "w": "wrong",
+     "start": 4.97,
+     "end": 5.29
+    },
+    {
+     "w": "in",
+     "start": 5.33,
+     "end": 5.37
+    },
+    {
+     "w": "the",
+     "start": 5.41,
+     "end": 5.45
+    },
+    {
+     "w": "bagging",
+     "start": 5.53,
+     "end": 5.85
+    },
+    {
+     "w": "area.",
+     "start": 5.93,
+     "end": 6.46
+    },
+    {
+     "w": "So",
+     "start": 6.65,
+     "end": 6.89
+    },
+    {
+     "w": "how",
+     "start": 7.13,
+     "end": 7.21
+    },
+    {
+     "w": "does",
+     "start": 7.29,
+     "end": 7.37
+    },
+    {
+     "w": "it",
+     "start": 7.45,
+     "end": 7.53
+    },
+    {
+     "w": "know?",
+     "start": 7.61,
+     "end": 8.17
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.345,
+   "end": 15.875,
+   "text": "So it weighs the bagging area. Each item you scan has a weight the machine expects, and you may go on only if the two match.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.345,
+     "end": 8.585
+    },
+    {
+     "w": "it",
+     "start": 8.825,
+     "end": 8.985
+    },
+    {
+     "w": "weighs",
+     "start": 9.065,
+     "end": 9.385
+    },
+    {
+     "w": "the",
+     "start": 9.425,
+     "end": 9.465
+    },
+    {
+     "w": "bagging",
+     "start": 9.545,
+     "end": 9.865
+    },
+    {
+     "w": "area.",
+     "start": 9.945,
+     "end": 10.435
+    },
+    {
+     "w": "Each",
+     "start": 10.635,
+     "end": 10.795
+    },
+    {
+     "w": "item",
+     "start": 10.875,
+     "end": 11.035
+    },
+    {
+     "w": "you",
+     "start": 11.115,
+     "end": 11.195
+    },
+    {
+     "w": "scan",
+     "start": 11.275,
+     "end": 11.595
+    },
+    {
+     "w": "has",
+     "start": 11.675,
+     "end": 11.755
+    },
+    {
+     "w": "a",
+     "start": 11.795,
+     "end": 11.835
+    },
+    {
+     "w": "weight",
+     "start": 11.915,
+     "end": 12.155
+    },
+    {
+     "w": "the",
+     "start": 12.195,
+     "end": 12.235
+    },
+    {
+     "w": "machine",
+     "start": 12.395,
+     "end": 12.555
+    },
+    {
+     "w": "expects,",
+     "start": 12.875,
+     "end": 13.355
+    },
+    {
+     "w": "and",
+     "start": 13.395,
+     "end": 13.435
+    },
+    {
+     "w": "you",
+     "start": 13.515,
+     "end": 13.595
+    },
+    {
+     "w": "may",
+     "start": 13.675,
+     "end": 13.755
+    },
+    {
+     "w": "go",
+     "start": 13.835,
+     "end": 13.995
+    },
+    {
+     "w": "on",
+     "start": 14.115,
+     "end": 14.235
+    },
+    {
+     "w": "only",
+     "start": 14.475,
+     "end": 14.795
+    },
+    {
+     "w": "if",
+     "start": 14.875,
+     "end": 14.955
+    },
+    {
+     "w": "the",
+     "start": 15.035,
+     "end": 15.075
+    },
+    {
+     "w": "two",
+     "start": 15.115,
+     "end": 15.275
+    },
+    {
+     "w": "match.",
+     "start": 15.355,
+     "end": 15.995
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.225,
+   "end": 20.348,
+   "text": "But loose fruit has no barcode, so the machine cannot know what it is.",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.225,
+     "end": 16.385
+    },
+    {
+     "w": "loose",
+     "start": 16.465,
+     "end": 16.705
+    },
+    {
+     "w": "fruit",
+     "start": 16.785,
+     "end": 17.025
+    },
+    {
+     "w": "has",
+     "start": 17.105,
+     "end": 17.265
+    },
+    {
+     "w": "no",
+     "start": 17.345,
+     "end": 17.425
+    },
+    {
+     "w": "barcode,",
+     "start": 17.505,
+     "end": 18.305
+    },
+    {
+     "w": "so",
+     "start": 18.385,
+     "end": 18.465
+    },
+    {
+     "w": "the",
+     "start": 18.505,
+     "end": 18.545
+    },
+    {
+     "w": "machine",
+     "start": 18.745,
+     "end": 18.945
+    },
+    {
+     "w": "cannot",
+     "start": 19.145,
+     "end": 19.345
+    },
+    {
+     "w": "know",
+     "start": 19.425,
+     "end": 19.585
+    },
+    {
+     "w": "what",
+     "start": 19.665,
+     "end": 19.745
+    },
+    {
+     "w": "it",
+     "start": 19.785,
+     "end": 19.825
+    },
+    {
+     "w": "is.",
+     "start": 19.905,
+     "end": 20.465
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.698,
+   "end": 23.807,
+   "text": "So you pick the kind on the screen, and the scale weighs it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.698,
+     "end": 20.858
+    },
+    {
+     "w": "you",
+     "start": 20.938,
+     "end": 21.018
+    },
+    {
+     "w": "pick",
+     "start": 21.098,
+     "end": 21.178
+    },
+    {
+     "w": "the",
+     "start": 21.258,
+     "end": 21.338
+    },
+    {
+     "w": "kind",
+     "start": 21.498,
+     "end": 21.658
+    },
+    {
+     "w": "on",
+     "start": 21.698,
+     "end": 21.738
+    },
+    {
+     "w": "the",
+     "start": 21.818,
+     "end": 21.898
+    },
+    {
+     "w": "screen,",
+     "start": 22.138,
+     "end": 22.538
+    },
+    {
+     "w": "and",
+     "start": 22.658,
+     "end": 22.778
+    },
+    {
+     "w": "the",
+     "start": 22.818,
+     "end": 22.858
+    },
+    {
+     "w": "scale",
+     "start": 22.938,
+     "end": 23.258
+    },
+    {
+     "w": "weighs",
+     "start": 23.338,
+     "end": 23.578
+    },
+    {
+     "w": "it.",
+     "start": 23.658,
+     "end": 23.978
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.157,
+   "end": 28.999,
+   "text": "But no scale is exact. A patent says weight measurement errors do occur.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.157,
+     "end": 24.317
+    },
+    {
+     "w": "no",
+     "start": 24.477,
+     "end": 24.637
+    },
+    {
+     "w": "scale",
+     "start": 24.717,
+     "end": 25.037
+    },
+    {
+     "w": "is",
+     "start": 25.117,
+     "end": 25.197
+    },
+    {
+     "w": "exact.",
+     "start": 25.277,
+     "end": 25.977
+    },
+    {
+     "w": "A",
+     "start": 26.107,
+     "end": 26.187
+    },
+    {
+     "w": "patent",
+     "start": 26.307,
+     "end": 26.587
+    },
+    {
+     "w": "says",
+     "start": 26.747,
+     "end": 26.907
+    },
+    {
+     "w": "weight",
+     "start": 27.067,
+     "end": 27.307
+    },
+    {
+     "w": "measurement",
+     "start": 27.387,
+     "end": 27.707
+    },
+    {
+     "w": "errors",
+     "start": 27.787,
+     "end": 28.187
+    },
+    {
+     "w": "do",
+     "start": 28.267,
+     "end": 28.427
+    },
+    {
+     "w": "occur.",
+     "start": 28.507,
+     "end": 29.147
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.349,
+   "end": 35.29,
+   "text": "So a match only has to be close. The machine stops when the weights differ by more than a set amount.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.349,
+     "end": 29.589
+    },
+    {
+     "w": "a",
+     "start": 29.829,
+     "end": 29.909
+    },
+    {
+     "w": "match",
+     "start": 29.989,
+     "end": 30.229
+    },
+    {
+     "w": "only",
+     "start": 30.309,
+     "end": 30.549
+    },
+    {
+     "w": "has",
+     "start": 30.629,
+     "end": 30.789
+    },
+    {
+     "w": "to",
+     "start": 30.829,
+     "end": 30.869
+    },
+    {
+     "w": "be",
+     "start": 30.949,
+     "end": 31.029
+    },
+    {
+     "w": "close.",
+     "start": 31.109,
+     "end": 31.769
+    },
+    {
+     "w": "The",
+     "start": 31.909,
+     "end": 31.949
+    },
+    {
+     "w": "machine",
+     "start": 31.989,
+     "end": 32.309
+    },
+    {
+     "w": "stops",
+     "start": 32.389,
+     "end": 32.789
+    },
+    {
+     "w": "when",
+     "start": 32.869,
+     "end": 32.949
+    },
+    {
+     "w": "the",
+     "start": 32.989,
+     "end": 33.029
+    },
+    {
+     "w": "weights",
+     "start": 33.189,
+     "end": 33.349
+    },
+    {
+     "w": "differ",
+     "start": 33.429,
+     "end": 33.669
+    },
+    {
+     "w": "by",
+     "start": 33.749,
+     "end": 33.989
+    },
+    {
+     "w": "more",
+     "start": 34.109,
+     "end": 34.229
+    },
+    {
+     "w": "than",
+     "start": 34.309,
+     "end": 34.389
+    },
+    {
+     "w": "a",
+     "start": 34.429,
+     "end": 34.469
+    },
+    {
+     "w": "set",
+     "start": 34.549,
+     "end": 34.709
+    },
+    {
+     "w": "amount.",
+     "start": 34.789,
+     "end": 35.429
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.64,
+   "end": 41.443,
+   "text": "But one article says light things, like bread or a thin fruit bag, can confuse the scale.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.64,
+     "end": 35.784
+    },
+    {
+     "w": "one",
+     "start": 35.944,
+     "end": 36.024
+    },
+    {
+     "w": "article",
+     "start": 36.104,
+     "end": 36.424
+    },
+    {
+     "w": "says",
+     "start": 36.504,
+     "end": 36.824
+    },
+    {
+     "w": "light",
+     "start": 37.144,
+     "end": 37.384
+    },
+    {
+     "w": "things,",
+     "start": 37.464,
+     "end": 37.864
+    },
+    {
+     "w": "like",
+     "start": 37.944,
+     "end": 38.104
+    },
+    {
+     "w": "bread",
+     "start": 38.264,
+     "end": 38.664
+    },
+    {
+     "w": "or",
+     "start": 38.744,
+     "end": 38.904
+    },
+    {
+     "w": "a",
+     "start": 38.944,
+     "end": 38.984
+    },
+    {
+     "w": "thin",
+     "start": 39.144,
+     "end": 39.304
+    },
+    {
+     "w": "fruit",
+     "start": 39.384,
+     "end": 39.624
+    },
+    {
+     "w": "bag,",
+     "start": 39.784,
+     "end": 40.104
+    },
+    {
+     "w": "can",
+     "start": 40.184,
+     "end": 40.264
+    },
+    {
+     "w": "confuse",
+     "start": 40.344,
+     "end": 40.744
+    },
+    {
+     "w": "the",
+     "start": 40.824,
+     "end": 40.904
+    },
+    {
+     "w": "scale.",
+     "start": 41.104,
+     "end": 41.624
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.793,
+   "end": 45.393,
+   "text": "So the machine tells you to wait, and a person comes to check.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.793,
+     "end": 41.953
+    },
+    {
+     "w": "the",
+     "start": 42.113,
+     "end": 42.193
+    },
+    {
+     "w": "machine",
+     "start": 42.393,
+     "end": 42.593
+    },
+    {
+     "w": "tells",
+     "start": 42.633,
+     "end": 42.833
+    },
+    {
+     "w": "you",
+     "start": 42.913,
+     "end": 42.993
+    },
+    {
+     "w": "to",
+     "start": 43.033,
+     "end": 43.073
+    },
+    {
+     "w": "wait,",
+     "start": 43.233,
+     "end": 43.793
+    },
+    {
+     "w": "and",
+     "start": 43.913,
+     "end": 44.033
+    },
+    {
+     "w": "a",
+     "start": 44.073,
+     "end": 44.113
+    },
+    {
+     "w": "person",
+     "start": 44.193,
+     "end": 44.513
+    },
+    {
+     "w": "comes",
+     "start": 44.593,
+     "end": 44.833
+    },
+    {
+     "w": "to",
+     "start": 44.873,
+     "end": 44.913
+    },
+    {
+     "w": "check.",
+     "start": 44.993,
+     "end": 45.553
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.743,
+   "end": 49.478,
+   "text": "Follow along, because next we are building a lunar lander.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.743,
+     "end": 46.006
+    },
+    {
+     "w": "along,",
+     "start": 46.246,
+     "end": 46.646
+    },
+    {
+     "w": "because",
+     "start": 46.806,
+     "end": 46.966
+    },
+    {
+     "w": "next",
+     "start": 47.046,
+     "end": 47.446
+    },
+    {
+     "w": "we",
+     "start": 47.606,
+     "end": 47.686
+    },
+    {
+     "w": "are",
+     "start": 47.766,
+     "end": 47.846
+    },
+    {
+     "w": "building",
+     "start": 48.046,
+     "end": 48.246
+    },
+    {
+     "w": "a",
+     "start": 48.326,
+     "end": 48.406
+    },
+    {
+     "w": "lunar",
+     "start": 48.486,
+     "end": 48.806
+    },
+    {
+     "w": "lander.",
+     "start": 48.886,
+     "end": 49.606
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 49.828,
+   "end": 54.441,
+   "text": "The machine does not see your bag. It only checks that the weight is what it expected.",
+   "words": [
+    {
+     "w": "The",
+     "start": 49.828,
+     "end": 49.908
+    },
+    {
+     "w": "machine",
+     "start": 50.108,
+     "end": 50.308
+    },
+    {
+     "w": "does",
+     "start": 50.388,
+     "end": 50.548
+    },
+    {
+     "w": "not",
+     "start": 50.628,
+     "end": 50.868
+    },
+    {
+     "w": "see",
+     "start": 50.948,
+     "end": 51.028
+    },
+    {
+     "w": "your",
+     "start": 51.108,
+     "end": 51.188
+    },
+    {
+     "w": "bag.",
+     "start": 51.268,
+     "end": 51.668
+    },
+    {
+     "w": "It",
+     "start": 51.898,
+     "end": 52.058
+    },
+    {
+     "w": "only",
+     "start": 52.138,
+     "end": 52.298
+    },
+    {
+     "w": "checks",
+     "start": 52.378,
+     "end": 52.698
+    },
+    {
+     "w": "that",
+     "start": 52.778,
+     "end": 52.858
+    },
+    {
+     "w": "the",
+     "start": 52.898,
+     "end": 52.938
+    },
+    {
+     "w": "weight",
+     "start": 53.018,
+     "end": 53.338
+    },
+    {
+     "w": "is",
+     "start": 53.418,
+     "end": 53.498
+    },
+    {
+     "w": "what",
+     "start": 53.538,
+     "end": 53.578
+    },
+    {
+     "w": "it",
+     "start": 53.658,
+     "end": 53.738
+    },
+    {
+     "w": "expected.",
+     "start": 54.018,
+     "end": 54.618
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.791,
+   "end": 62.317,
+   "text": "These machines reached shoppers in July nineteen eighty-six, and by twenty thirteen there were one hundred ninety-one thousand of them.",
+   "words": [
+    {
+     "w": "These",
+     "start": 54.791,
+     "end": 55.029
+    },
+    {
+     "w": "machines",
+     "start": 55.149,
+     "end": 55.509
+    },
+    {
+     "w": "reached",
+     "start": 55.549,
+     "end": 55.829
+    },
+    {
+     "w": "shoppers",
+     "start": 55.909,
+     "end": 56.309
+    },
+    {
+     "w": "in",
+     "start": 56.389,
+     "end": 56.469
+    },
+    {
+     "w": "July",
+     "start": 56.669,
+     "end": 56.869
+    },
+    {
+     "w": "nineteen",
+     "start": 56.949,
+     "end": 57.349
+    },
+    {
+     "w": "eighty-six,",
+     "start": 57.429,
+     "end": 58.309
+    },
+    {
+     "w": "and",
+     "start": 58.349,
+     "end": 58.389
+    },
+    {
+     "w": "by",
+     "start": 58.469,
+     "end": 58.549
+    },
+    {
+     "w": "twenty",
+     "start": 58.629,
+     "end": 58.789
+    },
+    {
+     "w": "thirteen",
+     "start": 58.869,
+     "end": 59.429
+    },
+    {
+     "w": "there",
+     "start": 59.669,
+     "end": 59.749
+    },
+    {
+     "w": "were",
+     "start": 59.869,
+     "end": 59.989
+    },
+    {
+     "w": "one",
+     "start": 60.069,
+     "end": 60.229
+    },
+    {
+     "w": "hundred",
+     "start": 60.309,
+     "end": 60.629
+    },
+    {
+     "w": "ninety-one",
+     "start": 60.709,
+     "end": 61.269
+    },
+    {
+     "w": "thousand",
+     "start": 61.509,
+     "end": 61.829
+    },
+    {
+     "w": "of",
+     "start": 61.909,
+     "end": 61.989
+    },
+    {
+     "w": "them.",
+     "start": 62.069,
+     "end": 62.469
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.667,
+   "end": 65.735,
+   "text": "And congrats, you just built a self-checkout yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.667,
+     "end": 62.827
+    },
+    {
+     "w": "congrats,",
+     "start": 62.907,
+     "end": 63.707
+    },
+    {
+     "w": "you",
+     "start": 63.787,
+     "end": 63.867
+    },
+    {
+     "w": "just",
+     "start": 63.947,
+     "end": 64.107
+    },
+    {
+     "w": "built",
+     "start": 64.187,
+     "end": 64.267
+    },
+    {
+     "w": "a",
+     "start": 64.347,
+     "end": 64.427
+    },
+    {
+     "w": "self-checkout",
+     "start": 64.547,
+     "end": 65.067
+    },
+    {
+     "w": "yourself.",
+     "start": 65.187,
+     "end": 65.867
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.085,
+   "end": 68.703,
+   "text": "The scale has never once doubted itself.",
+   "words": [
+    {
+     "w": "The",
+     "start": 66.085,
+     "end": 66.219
+    },
+    {
+     "w": "scale",
+     "start": 66.419,
+     "end": 66.619
+    },
+    {
+     "w": "has",
+     "start": 66.699,
+     "end": 66.859
+    },
+    {
+     "w": "never",
+     "start": 67.019,
+     "end": 67.259
+    },
+    {
+     "w": "once",
+     "start": 67.499,
+     "end": 67.819
+    },
+    {
+     "w": "doubted",
+     "start": 67.899,
+     "end": 68.219
+    },
+    {
+     "w": "itself.",
+     "start": 68.299,
+     "end": 69.019
+    }
+   ]
+  }
+ ]
+}

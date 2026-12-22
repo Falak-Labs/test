@@ -1,0 +1,1078 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.618,
+ "words": 191,
+ "words_per_sec": 2.78,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.04,
+   "text": "Your phone's screen works with a sausage but not with a warm glove.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.187
+    },
+    {
+     "w": "phone's",
+     "start": 0.307,
+     "end": 0.507
+    },
+    {
+     "w": "screen",
+     "start": 0.707,
+     "end": 0.907
+    },
+    {
+     "w": "works",
+     "start": 1.027,
+     "end": 1.147
+    },
+    {
+     "w": "with",
+     "start": 1.227,
+     "end": 1.307
+    },
+    {
+     "w": "a",
+     "start": 1.387,
+     "end": 1.467
+    },
+    {
+     "w": "sausage",
+     "start": 1.547,
+     "end": 2.187
+    },
+    {
+     "w": "but",
+     "start": 2.347,
+     "end": 2.587
+    },
+    {
+     "w": "not",
+     "start": 2.747,
+     "end": 2.907
+    },
+    {
+     "w": "with",
+     "start": 2.987,
+     "end": 3.067
+    },
+    {
+     "w": "a",
+     "start": 3.107,
+     "end": 3.147
+    },
+    {
+     "w": "warm",
+     "start": 3.227,
+     "end": 3.467
+    },
+    {
+     "w": "glove.",
+     "start": 3.547,
+     "end": 4.187
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.39,
+   "end": 8.402,
+   "text": "Tapping doesn't even bend the glass. So how does it feel your finger?",
+   "words": [
+    {
+     "w": "Tapping",
+     "start": 4.39,
+     "end": 4.79
+    },
+    {
+     "w": "doesn't",
+     "start": 4.91,
+     "end": 5.07
+    },
+    {
+     "w": "even",
+     "start": 5.11,
+     "end": 5.27
+    },
+    {
+     "w": "bend",
+     "start": 5.43,
+     "end": 5.59
+    },
+    {
+     "w": "the",
+     "start": 5.67,
+     "end": 5.71
+    },
+    {
+     "w": "glass.",
+     "start": 5.75,
+     "end": 6.51
+    },
+    {
+     "w": "So",
+     "start": 6.71,
+     "end": 6.87
+    },
+    {
+     "w": "how",
+     "start": 7.11,
+     "end": 7.19
+    },
+    {
+     "w": "does",
+     "start": 7.27,
+     "end": 7.35
+    },
+    {
+     "w": "it",
+     "start": 7.39,
+     "end": 7.43
+    },
+    {
+     "w": "feel",
+     "start": 7.51,
+     "end": 7.67
+    },
+    {
+     "w": "your",
+     "start": 7.75,
+     "end": 7.83
+    },
+    {
+     "w": "finger?",
+     "start": 7.91,
+     "end": 8.55
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.752,
+   "end": 13.695,
+   "text": "Under the glass is a grid of invisible wires, holding a tiny electric charge.",
+   "words": [
+    {
+     "w": "Under",
+     "start": 8.752,
+     "end": 9.029
+    },
+    {
+     "w": "the",
+     "start": 9.056,
+     "end": 9.082
+    },
+    {
+     "w": "glass",
+     "start": 9.109,
+     "end": 9.589
+    },
+    {
+     "w": "is",
+     "start": 9.669,
+     "end": 9.749
+    },
+    {
+     "w": "a",
+     "start": 9.802,
+     "end": 9.856
+    },
+    {
+     "w": "grid",
+     "start": 9.909,
+     "end": 10.149
+    },
+    {
+     "w": "of",
+     "start": 10.229,
+     "end": 10.309
+    },
+    {
+     "w": "invisible",
+     "start": 10.389,
+     "end": 10.869
+    },
+    {
+     "w": "wires,",
+     "start": 10.949,
+     "end": 11.669
+    },
+    {
+     "w": "holding",
+     "start": 11.829,
+     "end": 11.989
+    },
+    {
+     "w": "a",
+     "start": 12.069,
+     "end": 12.149
+    },
+    {
+     "w": "tiny",
+     "start": 12.349,
+     "end": 12.549
+    },
+    {
+     "w": "electric",
+     "start": 12.629,
+     "end": 13.029
+    },
+    {
+     "w": "charge.",
+     "start": 13.109,
+     "end": 13.829
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.045,
+   "end": 18.07,
+   "text": "But the phone must know exactly where you touched, not just that you did.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.045,
+     "end": 14.176
+    },
+    {
+     "w": "the",
+     "start": 14.216,
+     "end": 14.256
+    },
+    {
+     "w": "phone",
+     "start": 14.336,
+     "end": 14.576
+    },
+    {
+     "w": "must",
+     "start": 14.656,
+     "end": 14.816
+    },
+    {
+     "w": "know",
+     "start": 14.896,
+     "end": 15.056
+    },
+    {
+     "w": "exactly",
+     "start": 15.136,
+     "end": 15.776
+    },
+    {
+     "w": "where",
+     "start": 15.856,
+     "end": 15.936
+    },
+    {
+     "w": "you",
+     "start": 16.016,
+     "end": 16.096
+    },
+    {
+     "w": "touched,",
+     "start": 16.136,
+     "end": 16.796
+    },
+    {
+     "w": "not",
+     "start": 16.916,
+     "end": 17.036
+    },
+    {
+     "w": "just",
+     "start": 17.156,
+     "end": 17.276
+    },
+    {
+     "w": "that",
+     "start": 17.356,
+     "end": 17.516
+    },
+    {
+     "w": "you",
+     "start": 17.596,
+     "end": 17.676
+    },
+    {
+     "w": "did.",
+     "start": 17.756,
+     "end": 18.236
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.42,
+   "end": 24.199,
+   "text": "So the wires run in rows and columns, and a chip checks every crossing, over and over.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.42,
+     "end": 18.58
+    },
+    {
+     "w": "the",
+     "start": 18.62,
+     "end": 18.66
+    },
+    {
+     "w": "wires",
+     "start": 18.74,
+     "end": 19.14
+    },
+    {
+     "w": "run",
+     "start": 19.26,
+     "end": 19.38
+    },
+    {
+     "w": "in",
+     "start": 19.46,
+     "end": 19.54
+    },
+    {
+     "w": "rows",
+     "start": 19.62,
+     "end": 20.02
+    },
+    {
+     "w": "and",
+     "start": 20.1,
+     "end": 20.18
+    },
+    {
+     "w": "columns,",
+     "start": 20.26,
+     "end": 20.98
+    },
+    {
+     "w": "and",
+     "start": 21.02,
+     "end": 21.06
+    },
+    {
+     "w": "a",
+     "start": 21.14,
+     "end": 21.18
+    },
+    {
+     "w": "chip",
+     "start": 21.22,
+     "end": 21.46
+    },
+    {
+     "w": "checks",
+     "start": 21.54,
+     "end": 21.86
+    },
+    {
+     "w": "every",
+     "start": 21.94,
+     "end": 22.18
+    },
+    {
+     "w": "crossing,",
+     "start": 22.26,
+     "end": 22.99
+    },
+    {
+     "w": "over",
+     "start": 23.23,
+     "end": 23.47
+    },
+    {
+     "w": "and",
+     "start": 23.55,
+     "end": 23.71
+    },
+    {
+     "w": "over.",
+     "start": 23.79,
+     "end": 24.35
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.549,
+   "end": 29.178,
+   "text": "Older touchscreens needed a hard press and felt only one finger at a time.",
+   "words": [
+    {
+     "w": "Older",
+     "start": 24.549,
+     "end": 24.858
+    },
+    {
+     "w": "touchscreens",
+     "start": 24.938,
+     "end": 25.578
+    },
+    {
+     "w": "needed",
+     "start": 25.738,
+     "end": 25.898
+    },
+    {
+     "w": "a",
+     "start": 25.978,
+     "end": 26.058
+    },
+    {
+     "w": "hard",
+     "start": 26.138,
+     "end": 26.378
+    },
+    {
+     "w": "press",
+     "start": 26.458,
+     "end": 26.858
+    },
+    {
+     "w": "and",
+     "start": 26.938,
+     "end": 27.098
+    },
+    {
+     "w": "felt",
+     "start": 27.218,
+     "end": 27.338
+    },
+    {
+     "w": "only",
+     "start": 27.418,
+     "end": 27.658
+    },
+    {
+     "w": "one",
+     "start": 27.818,
+     "end": 27.978
+    },
+    {
+     "w": "finger",
+     "start": 28.058,
+     "end": 28.378
+    },
+    {
+     "w": "at",
+     "start": 28.418,
+     "end": 28.458
+    },
+    {
+     "w": "a",
+     "start": 28.538,
+     "end": 28.578
+    },
+    {
+     "w": "time.",
+     "start": 28.618,
+     "end": 29.258
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.528,
+   "end": 35.68,
+   "text": "This grid feels each crossing on its own, so two fingers make two spots. That's pinch to zoom.",
+   "words": [
+    {
+     "w": "This",
+     "start": 29.528,
+     "end": 29.736
+    },
+    {
+     "w": "grid",
+     "start": 29.816,
+     "end": 30.056
+    },
+    {
+     "w": "feels",
+     "start": 30.136,
+     "end": 30.376
+    },
+    {
+     "w": "each",
+     "start": 30.536,
+     "end": 30.696
+    },
+    {
+     "w": "crossing",
+     "start": 30.776,
+     "end": 31.176
+    },
+    {
+     "w": "on",
+     "start": 31.216,
+     "end": 31.256
+    },
+    {
+     "w": "its",
+     "start": 31.376,
+     "end": 31.496
+    },
+    {
+     "w": "own,",
+     "start": 31.576,
+     "end": 32.056
+    },
+    {
+     "w": "so",
+     "start": 32.136,
+     "end": 32.376
+    },
+    {
+     "w": "two",
+     "start": 32.536,
+     "end": 32.696
+    },
+    {
+     "w": "fingers",
+     "start": 32.776,
+     "end": 33.176
+    },
+    {
+     "w": "make",
+     "start": 33.256,
+     "end": 33.416
+    },
+    {
+     "w": "two",
+     "start": 33.496,
+     "end": 33.656
+    },
+    {
+     "w": "spots.",
+     "start": 33.736,
+     "end": 34.348
+    },
+    {
+     "w": "That's",
+     "start": 34.496,
+     "end": 34.736
+    },
+    {
+     "w": "pinch",
+     "start": 34.816,
+     "end": 35.056
+    },
+    {
+     "w": "to",
+     "start": 35.136,
+     "end": 35.216
+    },
+    {
+     "w": "zoom.",
+     "start": 35.296,
+     "end": 35.856
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.03,
+   "end": 39.798,
+   "text": "But wool gloves block it, because wool doesn't carry electricity.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.03,
+     "end": 36.19
+    },
+    {
+     "w": "wool",
+     "start": 36.27,
+     "end": 36.51
+    },
+    {
+     "w": "gloves",
+     "start": 36.59,
+     "end": 36.91
+    },
+    {
+     "w": "block",
+     "start": 37.07,
+     "end": 37.31
+    },
+    {
+     "w": "it,",
+     "start": 37.39,
+     "end": 37.67
+    },
+    {
+     "w": "because",
+     "start": 37.71,
+     "end": 37.95
+    },
+    {
+     "w": "wool",
+     "start": 38.03,
+     "end": 38.27
+    },
+    {
+     "w": "doesn't",
+     "start": 38.35,
+     "end": 38.67
+    },
+    {
+     "w": "carry",
+     "start": 38.83,
+     "end": 38.99
+    },
+    {
+     "w": "electricity.",
+     "start": 39.23,
+     "end": 39.95
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 40.148,
+   "end": 44.086,
+   "text": "So touchscreen gloves have metal threads sewn into the fingertips.",
+   "words": [
+    {
+     "w": "So",
+     "start": 40.148,
+     "end": 40.36
+    },
+    {
+     "w": "touchscreen",
+     "start": 40.52,
+     "end": 41.0
+    },
+    {
+     "w": "gloves",
+     "start": 41.08,
+     "end": 41.48
+    },
+    {
+     "w": "have",
+     "start": 41.56,
+     "end": 41.72
+    },
+    {
+     "w": "metal",
+     "start": 41.8,
+     "end": 42.04
+    },
+    {
+     "w": "threads",
+     "start": 42.12,
+     "end": 42.6
+    },
+    {
+     "w": "sewn",
+     "start": 42.68,
+     "end": 42.92
+    },
+    {
+     "w": "into",
+     "start": 43.04,
+     "end": 43.16
+    },
+    {
+     "w": "the",
+     "start": 43.2,
+     "end": 43.24
+    },
+    {
+     "w": "fingertips.",
+     "start": 43.32,
+     "end": 44.2
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.436,
+   "end": 49.795,
+   "text": "Follow along, because next we are building GPS, the way your phone knows where you are.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 44.436,
+     "end": 44.685
+    },
+    {
+     "w": "along,",
+     "start": 44.925,
+     "end": 45.325
+    },
+    {
+     "w": "because",
+     "start": 45.485,
+     "end": 45.645
+    },
+    {
+     "w": "next",
+     "start": 45.725,
+     "end": 46.045
+    },
+    {
+     "w": "we",
+     "start": 46.125,
+     "end": 46.205
+    },
+    {
+     "w": "are",
+     "start": 46.285,
+     "end": 46.365
+    },
+    {
+     "w": "building",
+     "start": 46.565,
+     "end": 46.765
+    },
+    {
+     "w": "GPS,",
+     "start": 46.845,
+     "end": 47.875
+    },
+    {
+     "w": "the",
+     "start": 47.955,
+     "end": 47.995
+    },
+    {
+     "w": "way",
+     "start": 48.035,
+     "end": 48.195
+    },
+    {
+     "w": "your",
+     "start": 48.315,
+     "end": 48.435
+    },
+    {
+     "w": "phone",
+     "start": 48.595,
+     "end": 48.755
+    },
+    {
+     "w": "knows",
+     "start": 48.835,
+     "end": 48.995
+    },
+    {
+     "w": "where",
+     "start": 49.075,
+     "end": 49.155
+    },
+    {
+     "w": "you",
+     "start": 49.235,
+     "end": 49.315
+    },
+    {
+     "w": "are.",
+     "start": 49.395,
+     "end": 49.875
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.145,
+   "end": 55.629,
+   "text": "Your finger becomes part of the circuit. It's salty and wet, so it pulls a little charge away.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 50.145,
+     "end": 50.372
+    },
+    {
+     "w": "finger",
+     "start": 50.532,
+     "end": 50.692
+    },
+    {
+     "w": "becomes",
+     "start": 50.772,
+     "end": 51.092
+    },
+    {
+     "w": "part",
+     "start": 51.252,
+     "end": 51.412
+    },
+    {
+     "w": "of",
+     "start": 51.452,
+     "end": 51.492
+    },
+    {
+     "w": "the",
+     "start": 51.572,
+     "end": 51.652
+    },
+    {
+     "w": "circuit.",
+     "start": 51.732,
+     "end": 52.225
+    },
+    {
+     "w": "It's",
+     "start": 52.342,
+     "end": 52.582
+    },
+    {
+     "w": "salty",
+     "start": 52.622,
+     "end": 53.062
+    },
+    {
+     "w": "and",
+     "start": 53.142,
+     "end": 53.222
+    },
+    {
+     "w": "wet,",
+     "start": 53.302,
+     "end": 53.782
+    },
+    {
+     "w": "so",
+     "start": 53.862,
+     "end": 54.022
+    },
+    {
+     "w": "it",
+     "start": 54.102,
+     "end": 54.262
+    },
+    {
+     "w": "pulls",
+     "start": 54.382,
+     "end": 54.542
+    },
+    {
+     "w": "a",
+     "start": 54.582,
+     "end": 54.622
+    },
+    {
+     "w": "little",
+     "start": 54.662,
+     "end": 54.822
+    },
+    {
+     "w": "charge",
+     "start": 54.902,
+     "end": 55.222
+    },
+    {
+     "w": "away.",
+     "start": 55.382,
+     "end": 55.782
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 55.979,
+   "end": 61.674,
+   "text": "In South Korea in 2010, people in the cold really tapped their phones with snack sausages.",
+   "words": [
+    {
+     "w": "In",
+     "start": 55.979,
+     "end": 56.111
+    },
+    {
+     "w": "South",
+     "start": 56.191,
+     "end": 56.351
+    },
+    {
+     "w": "Korea",
+     "start": 56.431,
+     "end": 56.831
+    },
+    {
+     "w": "in",
+     "start": 56.911,
+     "end": 56.991
+    },
+    {
+     "w": "2010,",
+     "start": 57.071,
+     "end": 58.031
+    },
+    {
+     "w": "people",
+     "start": 58.191,
+     "end": 58.351
+    },
+    {
+     "w": "in",
+     "start": 58.391,
+     "end": 58.431
+    },
+    {
+     "w": "the",
+     "start": 58.511,
+     "end": 58.591
+    },
+    {
+     "w": "cold",
+     "start": 58.791,
+     "end": 58.991
+    },
+    {
+     "w": "really",
+     "start": 59.151,
+     "end": 59.551
+    },
+    {
+     "w": "tapped",
+     "start": 59.631,
+     "end": 59.791
+    },
+    {
+     "w": "their",
+     "start": 59.911,
+     "end": 60.031
+    },
+    {
+     "w": "phones",
+     "start": 60.191,
+     "end": 60.351
+    },
+    {
+     "w": "with",
+     "start": 60.431,
+     "end": 60.511
+    },
+    {
+     "w": "snack",
+     "start": 60.591,
+     "end": 60.911
+    },
+    {
+     "w": "sausages.",
+     "start": 60.991,
+     "end": 61.791
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.024,
+   "end": 64.972,
+   "text": "And congrats, you just built a touchscreen yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.024,
+     "end": 62.184
+    },
+    {
+     "w": "congrats,",
+     "start": 62.264,
+     "end": 63.144
+    },
+    {
+     "w": "you",
+     "start": 63.224,
+     "end": 63.304
+    },
+    {
+     "w": "just",
+     "start": 63.384,
+     "end": 63.544
+    },
+    {
+     "w": "built",
+     "start": 63.624,
+     "end": 63.704
+    },
+    {
+     "w": "a",
+     "start": 63.784,
+     "end": 63.864
+    },
+    {
+     "w": "touchscreen",
+     "start": 63.984,
+     "end": 64.344
+    },
+    {
+     "w": "yourself.",
+     "start": 64.424,
+     "end": 65.144
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.322,
+   "end": 68.618,
+   "text": "Which also explains how your cheek keeps muting your calls.",
+   "words": [
+    {
+     "w": "Which",
+     "start": 65.322,
+     "end": 65.545
+    },
+    {
+     "w": "also",
+     "start": 65.625,
+     "end": 65.865
+    },
+    {
+     "w": "explains",
+     "start": 65.945,
+     "end": 66.425
+    },
+    {
+     "w": "how",
+     "start": 66.505,
+     "end": 66.585
+    },
+    {
+     "w": "your",
+     "start": 66.705,
+     "end": 66.824
+    },
+    {
+     "w": "cheek",
+     "start": 66.904,
+     "end": 67.145
+    },
+    {
+     "w": "keeps",
+     "start": 67.184,
+     "end": 67.385
+    },
+    {
+     "w": "muting",
+     "start": 67.464,
+     "end": 67.785
+    },
+    {
+     "w": "your",
+     "start": 67.865,
+     "end": 67.945
+    },
+    {
+     "w": "calls.",
+     "start": 68.225,
+     "end": 68.665
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "model": "klein4b",
+ "items": [
+  {
+   "group": "y1",
+   "name": "yasmine_a",
+   "w": 768,
+   "h": 1024,
+   "seed": 101,
+   "prompt": "Upper body portrait of a friendly young Moroccan woman about 24 years old, wearing a mustard yellow hijab and a light blue denim jacket over a white top, warm brown eyes, soft natural look, confident friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "y2",
+   "name": "yasmine_b",
+   "w": 768,
+   "h": 1024,
+   "seed": 202,
+   "prompt": "Upper body portrait of a friendly young Moroccan woman about 24 years old, wearing a mustard yellow hijab and a light blue denim jacket over a white top, warm brown eyes, soft natural look, confident friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "e1",
+   "name": "emma_a",
+   "w": 768,
+   "h": 1024,
+   "seed": 111,
+   "prompt": "Upper body portrait of a cheerful young woman about 25 years old, a friendly traveller, shoulder-length wavy auburn hair, light freckles, green eyes, wearing a teal long-sleeve shirt and the straps of a small tan backpack on her shoulders, friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "e2",
+   "name": "emma_b",
+   "w": 768,
+   "h": 1024,
+   "seed": 212,
+   "prompt": "Upper body portrait of a cheerful young woman about 25 years old, a friendly traveller, shoulder-length wavy auburn hair, light freckles, green eyes, wearing a teal long-sleeve shirt and the straps of a small tan backpack on her shoulders, friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "n1",
+   "name": "nour_a",
+   "w": 768,
+   "h": 1024,
+   "seed": 121,
+   "prompt": "Upper body portrait of a friendly young Palestinian woman about 24 years old, wearing an olive green hijab and a cream white blouse with red Palestinian tatreez cross-stitch embroidery on the chest, warm brown eyes, soft natural look, confident friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "n2",
+   "name": "nour_b",
+   "w": 768,
+   "h": 1024,
+   "seed": 222,
+   "prompt": "Upper body portrait of a friendly young Palestinian woman about 24 years old, wearing an olive green hijab and a cream white blouse with red Palestinian tatreez cross-stitch embroidery on the chest, warm brown eyes, soft natural look, confident friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "c1",
+   "name": "cafe_ma_a",
+   "w": 768,
+   "h": 1344,
+   "seed": 131,
+   "prompt": "A cosy Moroccan cafe terrace in a sunny medina alley in Marrakech, small round tables with colourful zellige mosaic tops, wooden chairs, glasses of mint tea and a silver Moroccan teapot on a table, terracotta pink walls, a carved wooden arched door, hanging brass lanterns, potted palms and pink bougainvillea flowers, warm morning sunlight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos"
+  },
+  {
+   "group": "c2",
+   "name": "cafe_ma_b",
+   "w": 768,
+   "h": 1344,
+   "seed": 232,
+   "prompt": "A cosy Moroccan cafe terrace in a sunny medina alley in Marrakech, small round tables with colourful zellige mosaic tops, wooden chairs, glasses of mint tea and a silver Moroccan teapot on a table, terracotta pink walls, a carved wooden arched door, hanging brass lanterns, potted palms and pink bougainvillea flowers, warm morning sunlight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos"
+  },
+  {
+   "group": "p1",
+   "name": "cafe_pa_a",
+   "w": 768,
+   "h": 1344,
+   "seed": 141,
+   "prompt": "A cosy cafe terrace in a sunny old stone alley of a Palestinian old city, pale limestone walls and stone arches, small round tables with little cups of Arabic coffee and a brass dallah coffee pot, a plate of golden knafeh, wooden chairs with red embroidered cushions, an olive tree in a clay pot, strings of small warm lights overhead, warm morning sunlight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos"
+  },
+  {
+   "group": "p2",
+   "name": "cafe_pa_b",
+   "w": 768,
+   "h": 1344,
+   "seed": 242,
+   "prompt": "A cosy cafe terrace in a sunny old stone alley of a Palestinian old city, pale limestone walls and stone arches, small round tables with little cups of Arabic coffee and a brass dallah coffee pot, a plate of golden knafeh, wooden chairs with red embroidered cushions, an olive tree in a clay pot, strings of small warm lights overhead, warm morning sunlight, stylized 3D animated family film look, smooth rounded shapes, vivid warm colours, soft global illumination, vertical composition, wide shot at eye level, no people, no text, no signs, no logos"
+  }
+ ]
+}

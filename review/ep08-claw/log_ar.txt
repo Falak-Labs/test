@@ -1,0 +1,12 @@
+claw_ar_sa: 68.31s, 2049 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+video done in 603s
+audio done
+final out/claw_ar_sa/claw_ar_sa_final.mp4
+QA  duration 68.30s  loudness -14.0 LUFS  true peak -1.7 dBFS  1080x1920 @ 30/1  frames 2049
+QA sheet out/claw_ar_sa/qa_sheet.png

@@ -1,0 +1,14 @@
+ElevenLabs XA3P1cj7XJexe6Zq0ATX (eleven_multilingual_v2): 14 lines, 236 words, 66.45s of voice (tempo x1.120), 0 characters requested this run -> series/voice/cruise.wav
+cruise: 69.55s, 2086 frames
+unknown element "reset-dirs"
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+video done in 344s
+audio done
+final out/cruise/cruise_final.mp4
+QA  duration 69.53s  loudness -14.1 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2086
+QA sheet out/cruise/qa_sheet.png

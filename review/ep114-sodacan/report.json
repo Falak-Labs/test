@@ -1,0 +1,237 @@
+{
+ "slug": "ep114-sodacan",
+ "kit": "sodacan",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] Y'all, a soda can's wall is... about as thin as paper.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] And the fizz pushes as hard as a car tire! Stronger full, or empty?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] So the bottom bends in, like a dome, to hold that push.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] But how do you shape metal that thin into a tall cup?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] So a flat disk gets punched into a cup, then squeezed taller through rings.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] But bare aluminum makes soda taste like metal!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] So the inside gets a thin plastic coat, like a raincoat.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] But old tabs came right off... and littered every beach!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] So today's tab stays on: a little lever that pushes the lid in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] Hit follow, 'cause next we're building a crane that makes itself taller.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] The answer? Full! [chuckles] The fizz pushes the wall tight, so it barely dents.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] A tenth of a millimeter, up to ninety PSI, and over a hundred billion a year.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] And congrats, you just built an aluminum soda can yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] It survives trucks, ships and hot cars... [laughs harder] then your buddy shakes it before handing it over.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.47,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "11/172",
+   "mix_lines_off": [
+    "L 2 1 diff  | And the fist pushes as hard as a car tire. Stronger, full or empty.",
+    "L 4 1 diff  | But how do you shake metal that thin into a tall cup?",
+    "L 5 2 diff  | So a flat disc gets punched into a cup then squeeze taller through rings.",
+    "L 6 3 diff  | He but Baraluminum makes soda taste like metal.",
+    "L10 1 diff  | Hit follow cuz next we're building a crane that makes itself taller.",
+    "L12 3 diff  | A tenth of a millimeter, up to 90 psi and over 100 billion a year."
+   ],
+   "size_mb": 12.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "[amused] يا جماعة، جدار علبة الغازي... رقيق مثل الورقة!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "[playful] والغاز داخلها يدف مثل كفر السيارة! طيب وهي مليانة أقوى، ولا فاضية؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "[amused] فقاعها مقوّس لداخل مثل القبّة، عشان يتحمّل الدفّة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "[chuckles] بس كيف تسوي من ألمنيوم بهالرقّة كوب طويل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "[amused] فقرص مسطّح ينكبس لكوب، وبعدين يتمطّط أطول من خلال حلقات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "[playful] بس الألمنيوم لحاله يخلّي طعم الغازي مثل الحديد!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "[amused] فيرشّون داخلها طبقة بلاستيك رقيقة، تحمي الطعم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "[chuckles] بس زمان، الفتّاحة تنقلع... وتتعبّى فيها الشواطئ!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "[amused] فصارت تظل مكانها: رافعة صغيرة تدف الغطا لداخل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "[playful] اضغط متابعة، لأن الجاي بنبني رافعة تطوّل نفسها بنفسها!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "[amused] الجواب؟ مليانة! [chuckles] الغاز يشد الجدار، فما تنبعج بسهولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "[proudly] عُشر مِلّي، ست مرات ضغط الهوا، وأكثر من مية مليار علبة بالسنة!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "[warmly] ومبروك، كذا سويت لك علبة الغازي بيدك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "[laughs] تتحمّل الشاحنات والسفن وحر السيارة... [laughs harder] وأخوك يرجّها قبل ما يعطيك إياها!",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.1,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.2,
+   "cover": true
+  }
+ }
+}

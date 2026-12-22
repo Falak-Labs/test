@@ -1,0 +1,12 @@
+# Yallah Say, episode 59 (ma): five phrases, quiz, hard word (Wednesday) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Wednesday فيها D ساكتة! فين هي؟ بقا حتى للآخر!
+T | p01t | اش من نهار اليوم؟
+T | p02t | اليوم نهار زوين.
+T | p03t | نشوفك غدا.
+T | p04t | نهار سعيد!
+T | p05t | شكرا!
+T | tw | Wednesday.
+T | w6 | Good job! Wednesday!
+T | v2 | كاين القراية نهار الأربعاء.
+T | Tsl | Wenz... day.
