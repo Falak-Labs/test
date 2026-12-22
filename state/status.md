@@ -1,4 +1,4 @@
-# Post status 2026-12-22T01:29:50+00:00
+# Post status 2026-12-22T02:20:53+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -548,7 +548,9 @@
 | ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.instagram | not created |  |  |
 | ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
+| ep216-playdoh | en.instagram | not created |  |  |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep217-postit | ar.instagram | not created |  |  |
 | ep217-postit | ar.tiktok | scheduled |  | 2026-12-22T09:30:00.000Z |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep218-velcro | ar.tiktok | scheduled |  | 2026-12-22T12:30:00.000Z |
