@@ -13,7 +13,7 @@
   [
    "Can I pay by card, please?",
    "A",
-   "fe:credit_card",
+   "fe:star",
    {
     "tts": "Can I pay... by card... please?"
    }
