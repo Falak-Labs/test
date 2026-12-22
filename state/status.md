@@ -1,4 +1,4 @@
-# Post status 2026-12-22T02:20:53+00:00
+# Post status 2026-12-22T04:29:29+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -539,7 +539,7 @@
 | ep213-blueprint | en.instagram | not created |  |  |
 | ep213-blueprint | en.tiktok | sent |  | 2026-12-19T03:01:39.196Z https://www.tiktok.com/@congratsengineer/video/7720844711228968223?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep214-sizes | ar.instagram | not created |  |  |
-| ep214-sizes | ar.tiktok | scheduled |  | 2026-12-22T03:30:00.000Z |
+| ep214-sizes | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-22T03:30:00.000Z |
 | ep214-sizes | en.instagram | not created |  |  |
 | ep214-sizes | en.tiktok | sent |  | 2026-12-19T05:01:16.165Z https://www.tiktok.com/@congratsengineer/video/7720875476474006798?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep215-bubblewrap | ar.instagram | not created |  |  |
