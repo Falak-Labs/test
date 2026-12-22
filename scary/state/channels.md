@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-21T21:16:49+00:00
+# Yallah Say Buffer channels, checked 2026-12-22T02:53:12+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -50,7 +50,7 @@
 - borley-p3-en en.instagram: sent, sent 2026-12-03T00:09:32.761Z, https://www.instagram.com/reel/DgdzdZhSW4y/
 - borley-p3-en en.tiktok: sent, sent 2026-12-03T00:09:10.950Z, https://www.tiktok.com/@thedarktoldme/video/7714862070830730509
 - chat-babysit-en en.tiktok: sent, sent 2026-12-18T21:05:50.006Z, https://tiktok.com/@thedarktoldme/video/7720752979913084174
-- chat-cabin-en en.tiktok: scheduled, due 2026-12-22T00:02:24.000Z
+- chat-cabin-en en.tiktok: sent, sent 2026-12-22T00:05:48.704Z, https://tiktok.com/@thedarktoldme/video/7721912693786971406
 - chat-doorbell-en en.tiktok: sent, sent 2026-12-19T17:10:48.082Z, https://tiktok.com/@thedarktoldme/video/7721063470300515598
 - chat-drivethru-en en.tiktok: sent, sent 2026-12-20T21:04:32.253Z, https://tiktok.com/@thedarktoldme/video/7721494805934656781
 - chat-elevator-en en.tiktok: sent, sent 2026-12-20T17:10:17.863Z, https://tiktok.com/@thedarktoldme/video/7721434418237181197
@@ -354,7 +354,7 @@
 - jazirah-p2-ar ar.tiktok: sent, sent 2026-11-27T17:33:27.105Z, https://www.tiktok.com/@thedarktoldmear/video/7712905445488266510
 - jazirah-p3-ar ar.instagram: sent, sent 2026-11-27T20:06:41.724Z, https://www.instagram.com/reel/DgQf47BidwW/
 - jazirah-p3-ar ar.tiktok: sent, sent 2026-11-27T20:06:18.662Z, https://www.tiktok.com/@thedarktoldmear/video/7712944624460893453
-- jinn-bahla-ar ar.tiktok: scheduled, due 2026-12-21T23:00:48.000Z
+- jinn-bahla-ar ar.tiktok: sent, sent 2026-12-21T23:06:41.855Z, https://tiktok.com/@thedarktoldmear/video/7721897193283636493
 - kuldhara-ar ar.tiktok: sent, sent 2026-12-13T20:14:46.967Z, https://www.tiktok.com/@thedarktoldmear/video/7718883180530470157
 - leap-ar ar.tiktok: sent, sent 2026-12-16T15:12:30.044Z, https://www.tiktok.com/@thedarktoldmear/video/7719919760225488159
 - mary-p1-ar ar.instagram: sent, sent 2026-11-28T15:08:52.598Z, https://www.instagram.com/reel/DgSilXjBlXv/
