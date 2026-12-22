@@ -1,0 +1,40 @@
+episode: 194
+date: 2026-12-14
+video:
+  en: media/ep194-shelflabel-en.mp4
+  ar: media/ep194-shelflabel-ar.mp4
+# Posts Mon Dec 14 PT, day 2 of the English two-a-day YouTube test (HUB NOTE D): the day's third build stays off English
+# YouTube entirely: en.youtube on hold AND studio_skip: [en], so the desk uploads only its Arabic (yt_desk.py).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+studio_skip: [en]
+en:
+  at:
+    default: "2026-12-14T16:30:00Z"    # 08:30 PT Mon Dec 14, after 193 (193's line 10 promises this one)
+    tiktok: "2026-12-15T04:00:00Z"    # 2 h after 193's English TikTok
+  title: "How Does a Shelf Price Tag Change by Itself? 🏷️"
+  text: |
+    Hundreds of tiny screens on a supermarket shelf flip to new prices at the same moment. 🏷️
+    So how does a price tag change by itself with no one touching it? So each tag is a small screen, and the new price is typed once into the store's computer. But a wire to every tag on every shelf would turn the store into a mess of cables. So the price travels through the air, by radio or by light, to a tiny receiver in each tag. But thousands of tags, each with its own battery, would need new batteries all the time. So the screen is e-paper, like an e-reader, which uses power only when the number changes. But how does the right price land on the right tag, and not on the one next to it? So every tag has its own address, like a house number, and it only listens for its number. A shelf label is a tiny screen with a mailbox: the store sends once, and each tag takes its own. One Bluetooth setup alone can give more than thirty-two thousand tags their own addresses.
+    Tag the friend who always grabs the last box 👇
+  next: "the fake water you see on a hot road 🌡️"
+  seo: "How Does a Shelf Price Tag Change by Itself? Hundreds of tiny screens on a supermarket shelf flip to new prices at the same moment. So how does a price tag change by itself with no one touching it? So each tag is a small screen, and the new price is typed once into the store's computer. But a wire to every tag on every shelf would turn the store into a mess of cables. So the price travels through the air, by radio or by light, to a tiny receiver in each tag. But thousands of tags, each with its own battery, would need new batteries all the time. So the screen is e-paper, like an e-reader, which uses power only when the number changes. But how does the right price land on the right tag, and not on the one next to it? So every tag has its own address, like a house number, and it only listens for its number. Follow along, because next we are building the fake water you see on a hot road. A shelf label is a tiny screen with a mailbox: the store sends once, and each tag takes its own. One Bluetooth setup alone can give more than thirty-two thousand tags their own addresses. Now you know why the price always seems to change just as you reach for the box. And congrats, you just built a shelf label yourself."
+  tags:
+    tiktok: "#supermarket #price #howitworks #learnontiktok"
+    instagram: "#supermarket #shopping #howitworks #tech"
+    youtube: "#supermarket #price #howitworks"
+ar:
+  at:
+    default: "2026-12-14T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Mon Dec 14, 3 h after 193's
+    tiktok: "2026-12-18T18:30:00Z"    # 3 h after 193's Arabic TikTok
+  title: "كيف بطاقة السعر تتغير لحالها؟ 🏷️"
+  text: |
+    مئات الشاشات الصغيرة في رف السوبرماركت تغير أسعارها بنفس اللحظة. 🏷️
+    طيب، كيف بطاقة السعر تتغير لحالها وما أحد لمسها؟ فكل بطاقة شاشة صغيرة، والسعر الجديد ينكتب مرة وحدة في كمبيوتر المحل. بس سلك لكل بطاقة في كل رف بيخلي المحل كله أسلاك. فالسعر يطير في الهوا بالراديو أو بالضوء لمستقبل صغير داخل البطاقة. بس آلاف البطاقات بتبي بطاريات جديدة كل شوي. فالشاشة ورق إلكتروني، تاخذ كهربا بس لما يتغير الرقم، عشان كذا تعيش طويل. بس كيف السعر الصح يوصل للبطاقة الصح، مو للي جنبها؟ فكل بطاقة لها عنوان زي رقم البيت، وما تسمع إلا رسالتها. بطاقة الرف شاشة معها صندوق بريد. المحل يرسل مرة، وكل بطاقة تاخذ حقها. وشبكة بلوتوث وحدة تقدر تعطي أكثر من اثنين وثلاثين ألف بطاقة عناوينها.
+    منشن اللي دايم ياخذ آخر علبة 👇
+  next: "الموية الوهمية في الشارع الحار 🌡️"
+  seo: "كيف بطاقة السعر تتغير لحالها؟ مئات الشاشات الصغيرة في رف السوبرماركت تغير أسعارها بنفس اللحظة. طيب، كيف بطاقة السعر تتغير لحالها وما أحد لمسها؟ فكل بطاقة شاشة صغيرة، والسعر الجديد ينكتب مرة وحدة في كمبيوتر المحل. بس سلك لكل بطاقة في كل رف بيخلي المحل كله أسلاك. فالسعر يطير في الهوا بالراديو أو بالضوء لمستقبل صغير داخل البطاقة. بس آلاف البطاقات بتبي بطاريات جديدة كل شوي. فالشاشة ورق إلكتروني، تاخذ كهربا بس لما يتغير الرقم، عشان كذا تعيش طويل. بس كيف السعر الصح يوصل للبطاقة الصح، مو للي جنبها؟ فكل بطاقة لها عنوان زي رقم البيت، وما تسمع إلا رسالتها. تابعنا، لأن المرة الجاية بنبني الموية الوهمية اللي تشوفها في الشارع الحار. بطاقة الرف شاشة معها صندوق بريد. المحل يرسل مرة، وكل بطاقة تاخذ حقها. وشبكة بلوتوث وحدة تقدر تعطي أكثر من اثنين وثلاثين ألف بطاقة عناوينها. وعشان كذا تحس إن السعر دايم يتغير أول ما تمد يدك على الغرض. ومبروك، كذا صنعت بطاقة سعر ذكية بنفسك."
+  tags:
+    tiktok: "#سوبرماركت #الأسعار #علوم #معلومات"
+    instagram: "#سوبرماركت #تسوق #علوم #معلومات"
+    youtube: "#سوبرماركت #الأسعار #علوم"

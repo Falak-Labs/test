@@ -1,0 +1,38 @@
+episode: 126
+date: 2026-12-02
+video:
+  en: media/ep126-gps-en.mp4
+  ar: media/ep126-gps-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-02T19:00:00Z"    # 11:00 PT Wed Dec 2, after 125 (125's line 10 promises it)
+  title: "How Does Your Phone Know Where You Are? 🛰️"
+  text: |
+    Your phone finds you by listening to clocks in space. 🛰️
+    It never sends the satellites a thing. About thirty GPS satellites circle Earth, each sending the exact time from its atomic clock. The signal travels at light speed, so the later it arrives, the farther away the satellite is: a millionth of a second is about 300 metres. One distance puts you somewhere on a circle, and more satellites cross at one spot. Your phone's clock is cheap, so a fourth satellite helps fix it. Clocks up there also tick a little fast, as Einstein said: uncorrected, maps would drift about ten kilometres a day.
+    Tag the friend who still walks the wrong way out of the mall 👇
+  next: "a golf ball, dimples and all ⛳"
+  seo: "How GPS works on a phone: about 31 GPS satellites orbit about 20,000 km up, each broadcasting the exact time from its atomic clocks and its own position. The phone only listens. Signals travel at the speed of light, so the delay of each signal gives a distance, about 300 metres for every millionth of a second. One distance places the phone on a sphere (a circle on the map), and the distances from several satellites cross at one point. A phone's quartz clock is not precise enough, so a fourth satellite lets the receiver solve for its clock error too. Because of relativity, clocks in orbit run about 38 microseconds a day fast, so they are corrected; without that, positions would drift about 10 km a day."
+  tags:
+    tiktok: "#gps #phone #science #howitworks #learnontiktok"
+    instagram: "#gps #satellite #science #tech #howitworks"
+    youtube: "#gps #satellite #science"
+ar:
+  at:
+    default: "2026-12-02T14:00:00Z"    # Instagram 06:00 PT Wed Dec 2 = 17:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-02T14:30:00Z"     # 06:30 PT, 3 h after 125's Arabic TikTok (on hold, see above)
+  title: "كيف جوالك يعرف وين أنت؟ 🛰️"
+  text: |
+    جوالك يعرف مكانك لأنه يسمع ساعات في الفضاء! 🛰️
+    وهو ما يرسل لها شي. فيه حوالي ثلاثين قمر صناعي، وكل واحد يرسل الوقت بالضبط من ساعته الدقيقة جدًا. والإشارة تمشي بسرعة الضوء، فكل ما تأخرت أكثر، معناها القمر أبعد، وجزء من مليون من الثانية يعني حوالي ثلاث مية متر. ومسافة وحدة تحطك على دايرة، والأقمار الزيادة تتقاطع دوايرها في نقطة وحدة. وساعة الجوال رخيصة، عشان كذا قمر رابع يساعده يصلّحها. وفوق، الساعات تمشي أسرع شوي، ولو ما صلّحوها، الخريطة تغلط حوالي عشرة كيلو باليوم.
+    منشن صاحبك اللي لسّا يلف حول نفسه وهو ماسك الخريطة 👇
+  next: "كورة الجولف، وليش فيها حفر ⛳"
+  seo: "كيف يعمل نظام تحديد المواقع جي بي إس في الجوال: يدور نحو ٣١ قمرًا صناعيًا على ارتفاع نحو ٢٠ ألف كيلومتر، ويبث كل قمر الوقت الدقيق من ساعاته الذرية وموقعه، والجوال يستقبل فقط ولا يرسل. تنتقل الإشارة بسرعة الضوء، فيعطي تأخر كل إشارة مسافة، نحو ٣٠٠ متر لكل جزء من مليون من الثانية. والمسافة من قمر واحد تضع الجوال على دائرة، وتتقاطع مسافات عدة أقمار في نقطة واحدة. وساعة الجوال غير دقيقة بما يكفي، لذلك يساعد قمر رابع في تصحيح خطئها. وبسبب النسبية تسبق ساعات الأقمار بنحو ٣٨ جزءًا من مليون من الثانية كل يوم، فتُصحَّح، ولولا ذلك لانحرف الموقع نحو ١٠ كيلومترات كل يوم."
+  tags:
+    tiktok: "#جي_بي_إس #جوال #علوم #كيف_يعمل #معلومات"
+    instagram: "#جي_بي_إس #أقمار_صناعية #تقنية #علوم #معلومات"
+    youtube: "#جي_بي_إس #جوال #علوم"

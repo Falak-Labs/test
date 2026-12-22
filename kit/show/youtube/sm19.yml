@@ -1,0 +1,51 @@
+# What YouTube shows for Survival Mode 19: You vs the Dark. show/handoff.py turns this into the upload sheet.
+date: 2026-12-10                 # the Pacific day it goes public
+chapters:
+  en: ["No lamp. No fire. No sun.", "Level 1: a plasma ball's threads of light", "Level 2: sticky tape that flashes X-rays",
+       "Level 3: a highlighter that glows", "Final level: the Dubai Fountain at night", "Results"]
+  ar: ["بدون لمبة وبدون نار وبدون شمس", "المرحلة الأولى: كرة البلازما وخيوط الضوء", "المرحلة الثانية: الشريط اللاصق وأشعة إكس",
+       "المرحلة الثالثة: القلم الفسفوري واللمعان", "المرحلة الأخيرة: نافورة دبي بالليل", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Dark 🔦 Plasma Ball, Tape X-Rays, Highlighter + 1"
+    desc: |
+      No lamp. No fire. No sun. Four levels, four kinds of dark, and you beat them with a metal tip, a vacuum, a dye and thousands of lights.
+
+      {chapters}
+
+      Every level is a real build. A plasma ball has a metal tip that sends thousands of volts into the gas. One gas alone glows as a dull red blob, so makers mix gases: a little argon makes the threads and a tiny bit of xenon adds flowers at their tips. Your finger is the easy way out for the electricity, because your body is mostly salt water, and the power swings back and forth about thirty-five thousand times every second.
+      Peel a roll of sticky tape in a vacuum, a chamber with the air pumped out, and electrons jump across the peel and give off X-rays. Each flash lasts about a billionth of a second, and the flashes could take an X-ray picture of a finger. A highlighter's ink holds a dye that soaks up light you cannot see and gives it back as yellow, and under a black light it glows hard.
+      The Dubai Fountain throws water higher than a thirty-floor tower. Its lake is 275 meters long, more than eighty thousand liters of water hang in the air at once, and thousands of lights make every jet glow.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Why a Plasma Ball Chases Your Finger ⚡ Survival Mode: You vs the Dark"
+    desc: |
+      Level 1 of 4: The glass ball. Touch a plasma ball and threads of light run to your finger, so why? A metal tip sends thousands of volts into the gas, a little argon makes the threads, and your hand is the easy way out for the electricity.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Dark".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد الظلام 🔦 كرة البلازما وأشعة الشريط والفسفوري وأكثر"
+    desc: |
+      بدون لمبة. بدون نار. بدون شمس. أربع مراحل وأربعة أنواع من الظلام، وأنت تهزمها بطرف معدني وفراغ وصبغة وآلاف الأضواء.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. كرة البلازما فيها طرف معدني يرسل آلاف الفولتات للغاز. والغاز الواحد يعطي بقعة حمرا باهتة، عشان كذا يخلطون غازات: شوي أرغون يسوي الخيوط، وقليل من الزينون يسوي زهور في أطرافها. ويدك الطريق الأسهل للكهرباء، لأن جسمك أغلبه موية مالحة، والكهرباء جواها تروح وترجع حوالي خمسة وثلاثين ألف مرة بالثانية.
+      والشريط اللاصق لما تقشره داخل غرفة طلعوا منها الهوا، تقفز الإلكترونات عبر التقشير وتطلع أشعة إكس. كل ومضة جزء من مليار من الثانية، وكانت قوية تكفي عشان تصوّر إصبع. وحبر القلم الفسفوري فيه صبغة تمتص ضوء ما تشوفه وترجعه أصفر، وتحت الضوء الأسود يلمع بقوة.
+      ونافورة دبي ترمي الموية أعلى من برج ثلاثين دور. طول بحيرتها ميتين وخمسة وسبعين متر، وفي الهوا أكثر من ثمانين ألف لتر موية، وآلاف الأضواء تخلي كل نافورة تلمع.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "ليش كرة البلازما تلحق إصبعك ⚡ طور البقاء: أنت ضد الظلام"
+    desc: |
+      المرحلة الأولى من أربع: كرة الزجاج. حط إصبعك على كرة بلازما وخيوط الضوء تركض له، طيب ليش؟ طرف معدني يرسل آلاف الفولتات للغاز، وشوي أرغون يسوي الخيوط، ويدك الطريق الأسهل للكهرباء.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد الظلام".
+      #Shorts #هندسة #طور_البقاء

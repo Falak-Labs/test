@@ -1,0 +1,49 @@
+name: Scary Instagram
+# Posts The Dark Told Me Reels straight to Instagram through Meta's Graph API (rule of Dec 9 2026; TikTok stays on Buffer).
+# Queue entries with "ig_direct": true in scary/queue/ are posted at their "at" time by scary/ig_post.py.
+# Token: Actions secret IG_ACCOUNTS (read by scripts/ig_secret.py). It is only read here, never printed.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scary/queue/**"
+      - "scary/ig_post.py"
+      - "scripts/ig_secret.py"
+      - ".github/workflows/scary-ig.yml"
+  schedule:
+    - cron: "7 * * * *"
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: scary-ig
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Post what is due to Instagram
+        id: ig
+        run: python3 scary/ig_post.py
+      - name: Save state
+        if: always()
+        run: bash scripts/save_state.sh "scary instagram $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" scary/ig_state
+      - name: Wait, then start this workflow again while posts are still waiting
+        if: always() && steps.ig.outputs.again == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep "$(( ${{ steps.ig.outputs.minutes }} * 60 ))"
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/scary-ig.yml/dispatches" -f ref=main

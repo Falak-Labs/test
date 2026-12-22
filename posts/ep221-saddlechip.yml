@@ -1,0 +1,40 @@
+episode: 221
+date: 2026-12-22
+video:
+  en: media/ep221-saddlechip-en.mp4
+  ar: media/ep221-saddlechip-ar.mp4
+# "Why is ___ like that? #3" question Short (HUB NOTE L, decoded cartoon engine, kit/decoded/builds/saddlechip). Hub midday run
+# of Dec 20. EN 47 s, AR 47 s. Dried potato flakes -> dough -> sheet -> ovals fried in curved moulds = a saddle (hyperbolic
+# paraboloid) that nests, so the chips stack in a tube. EN twist: Fredric Baur's ashes in a tube (2008); AR twist: saddle roofs.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-22T19:00:00Z"    # 11:00 PT Tue Dec 22
+    tiktok: "2026-12-21T05:30:00Z"    # 21:30 PT Sun Dec 20, 2 h after 220's English TikTok
+  title: "Why are these chips shaped like a saddle? #3 🥔"
+  text: |
+    Why are these chips shaped like a saddle? 🥔
+    They aren't potato slices... and the shape has a math name.
+    Tube or bag: which chips win? 👇
+  next: "Part 4 next: why don't toothpaste stripes mix? Follow so you don't miss it."
+  seo: "Why stacked tube chips are saddle shaped: made from dried potato flakes, rolled and cut into ovals, fried in curved moulds into a hyperbolic paraboloid so they stack in a tube. The tube's designer Fredric Baur was buried in one. Question series part 3."
+  tags:
+    tiktok: "#howitsmade #chips #math #whyisit"
+    instagram: "#howitsmade #chips #math #whyisit"
+    youtube: "#howitsmade #chips #math"
+ar:
+  at:
+    default: "2026-12-22T14:00:00Z"    # 06:00 PT = 17:00 Riyadh Tue Dec 22 (Studio)
+    tiktok: "2026-12-22T21:30:00Z"    # 3 h after 220's Arabic TikTok
+  title: "ليش هالشيبس شكله مثل سرج الخيل؟ #3 🥔"
+  text: |
+    ليش هالشيبس شكله مثل سرج الخيل؟ 🥔
+    مو شرايح بطاطس أصلاً... والشكل له اسم في الرياضيات!
+    علبة ولا كيس: أي واحد أحسن؟ 👇
+  next: "الجزء 4 بعدها: ليش خطوط معجون الأسنان ما تختلط؟ تابعنا عشان ما يفوتك."
+  seo: "ليش بعض الشيبس شكله مثل سرج الخيل: ينصنع من رقايق بطاطس ناشفة تصير عجينة، تنفرد وتنقص وتنقلي في قالب منحني، فتنرص في علبة. ونفس الشكل في أسقف بعض الملاعب."
+  tags:
+    tiktok: "#كيف_ينصنع #شيبس #رياضيات #ليش"
+    instagram: "#كيف_ينصنع #شيبس #رياضيات #ليش"
+    youtube: "#كيف_ينصنع #رياضيات #ليش"

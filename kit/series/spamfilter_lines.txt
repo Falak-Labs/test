@@ -1,0 +1,14 @@
+Your email can spot junk mail it has never seen before.
+But spammers beat any rule by changing one word. So how can a filter learn what junk is?
+So you give it two piles of mail, good and junk. It counts how often each word shows up in each pile.
+But one word alone is blunt. A filter that blocks the word click would also block good mail.
+So it weighs many words at once, and treats losing a good mail as worse than letting junk through.
+But spammers pad their junk with random good words.
+So it ignores the filler and looks only at the fifteen most telling words.
+But spammers keep changing tricks, like swapping letters for numbers.
+So it keeps learning. When you mark a mail as junk, its junk pile grows.
+Follow along, because next we are building the first webcam.
+It counts which words show up in junk and in good mail, then weighs the most telling ones in a new mail.
+Years ago, Paul Graham tried one on his own mail. In one month, only four of about 1,750 junk mails got through.
+And congrats, you just built a spam filter yourself.
+And your uncle's good morning pictures still get through.

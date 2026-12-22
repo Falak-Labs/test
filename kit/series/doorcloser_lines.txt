@@ -1,0 +1,14 @@
+A door can shut itself and never slam.
+People leave doors open. So how does a door shut itself without a slam?
+First comes a spring. Opening the door stores your push in it, and the spring pulls the door shut.
+But a spring alone would pull the door shut fast, and it would slam.
+So a piston pushes oil through small holes. Oil squeezes through slowly, so it works like a brake.
+But a slow door can stop just short of closing, and the latch never clicks.
+So the last few degrees get their own valve and speed, and the door finishes the job.
+But someone can throw the door open, and it swings into the wall.
+So a backcheck slows the opening swing near the end, and the door stops softly.
+Follow along, because next we are building a fluorescent tube.
+A door shuts without a slam because a spring pulls it while oil slows it.
+Some fire doors are held open by a magnet. When the alarm sounds, the magnet lets go and the door shuts to help stop smoke and fire spreading.
+And congrats, you just built a door closer yourself.
+A door closer always closes calmly, usually right after you remember your keys are inside.

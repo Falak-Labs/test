@@ -1,0 +1,40 @@
+episode: 188
+date: 2026-12-12
+video:
+  en: media/ep188-smartcruise-en.mp4
+  ar: media/ep188-smartcruise-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the desk rounds (studio: 1).
+# Posts Sat Dec 12 PT, the first day with three free slots (evening slots: the evening builds are paused until Dec 22).
+# Not a Dec 13-16 build, so it is not part of the English two-a-day Buffer test. Instagram is direct (ig.yml ignores holds).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-13T00:00:00Z"    # 16:00 PT Sat Dec 12, after 187 (13:30 PT; 187's line 10 promises this one)
+    tiktok: "2026-12-14T16:00:00Z"    # 2 h after the last English TikTok in the queue (Dec 10 rule)
+  title: "How Does a Car Keep Its Distance by Itself? 🚗"
+  text: |
+    This car brakes by itself while nobody touches the pedal. 🚗
+    The car ahead is slower. So how does a car keep its distance by itself? So the driver picks a speed and a gap: close, medium or far. But the car cannot see the car ahead. So a radar in the front sends a radio wave and times the echo. That gives the gap and how fast it closes. But now the gap is shrinking. The car ahead slowed down. So the car eases off the engine, and brakes if it needs to, until the gap is back. But then the road clears, and the car is still crawling. So it speeds back up to the speed the driver picked. Some even stop and go in traffic. Adaptive cruise control times a radio echo off the car ahead, then eases off or speeds up to keep the gap. Many of these radar waves wiggle seventy-seven billion times a second. It came to cars in the nineteen nineties, and the driver still watches the road.
+    Tag the friend who always tailgates 👇
+  next: "a movie trick that makes you dizzy 🎬"
+  seo: "How does a car keep its distance by itself? This car brakes by itself while nobody touches the pedal. The car ahead is slower. So how does a car keep its distance by itself? So the driver picks a speed and a gap: close, medium or far. But the car cannot see the car ahead. So a radar in the front sends a radio wave and times the echo. That gives the gap and how fast it closes. But now the gap is shrinking. The car ahead slowed down. So the car eases off the engine, and brakes if it needs to, until the gap is back. But then the road clears, and the car is still crawling. So it speeds back up to the speed the driver picked. Some even stop and go in traffic. Follow along, because next we are building a movie trick that makes a scene feel dizzy. Adaptive cruise control times a radio echo off the car ahead, then eases off or speeds up to keep the gap. Many of these radar waves wiggle seventy-seven billion times a second. It came to cars in the nineteen nineties, and the driver still watches the road. It is the one driver on the road who never tailgates. Congrats, you just built adaptive cruise control yourself."
+  tags:
+    tiktok: "#adaptivecruisecontrol #cars #howitworks #learnontiktok"
+    instagram: "#adaptivecruisecontrol #cars #howitworks #science"
+    youtube: "#adaptivecruisecontrol #cars #howitworks"
+ar:
+  at:
+    default: "2026-12-12T20:00:00Z"    # Instagram 12:00 PT = 23:00 Riyadh Sat Dec 12, 3 h after 187's
+    tiktok: "2026-12-17T12:30:00Z"    # 3 h after the last Arabic TikTok in the queue (Dec 10 rule)
+  title: "كيف السيارة تحافظ على المسافة لحالها؟ 🚗"
+  text: |
+    السيارة هذي تفرمل لحالها ومحد لمس الدواسة. 🚗
+    السواق حط سرعة، بس اللي قدامه أبطأ. طيب، كيف تحافظ السيارة على المسافة؟ فالسواق يختار سرعة ومسافة: قريبة، متوسطة، أو بعيدة. بس السيارة ما تشوف اللي قدامها. فرادار في الصدام يرسل موجة راديو، ويحسب كم تاخذ عشان ترجع، وكذا يعرف المسافة. بس المسافة تقصر، لأن اللي قدام هدّى. فالسيارة تخفف البنزين، وتفرمل لو احتاجت، لحد ما ترجع المسافة. بس بعدين الطريق يفضى، والسيارة لسا تمشي ببطء. فترجع تسرع لحد السرعة اللي اختارها السواق. وبعضها يوقف ويمشي في الزحمة. مثبت السرعة الذكي يحسب صدى الراديو من اللي قدام، ويخفف أو يسرع عشان المسافة. كثير منها موجته تهتز سبعة وسبعين مليار مرة في الثانية. ودخل السيارات في التسعينات، والسواق لازم ينتبه.
+    منشن اللي دايم يلصق في اللي قدامه 👇
+  next: "حركة أفلام تدوّخ 🎬"
+  seo: "كيف السيارة تحافظ على المسافة لحالها؟ السيارة هذي تفرمل لحالها ومحد لمس الدواسة. السواق حط سرعة، بس اللي قدامه أبطأ. طيب، كيف تحافظ السيارة على المسافة؟ فالسواق يختار سرعة ومسافة: قريبة، متوسطة، أو بعيدة. بس السيارة ما تشوف اللي قدامها. فرادار في الصدام يرسل موجة راديو، ويحسب كم تاخذ عشان ترجع، وكذا يعرف المسافة. بس المسافة تقصر، لأن اللي قدام هدّى. فالسيارة تخفف البنزين، وتفرمل لو احتاجت، لحد ما ترجع المسافة. بس بعدين الطريق يفضى، والسيارة لسا تمشي ببطء. فترجع تسرع لحد السرعة اللي اختارها السواق. وبعضها يوقف ويمشي في الزحمة. تابعنا، لأن المرة الجاية بنبني حركة أفلام تخلي المشهد يدوّخ. مثبت السرعة الذكي يحسب صدى الراديو من اللي قدام، ويخفف أو يسرع عشان المسافة. كثير منها موجته تهتز سبعة وسبعين مليار مرة في الثانية. ودخل السيارات في التسعينات، والسواق لازم ينتبه. هو السواق الوحيد اللي عمره ما يلصق في اللي قدامه. ومبروك، كذا صنعت مثبت السرعة الذكي بنفسك."
+  tags:
+    tiktok: "#مثبت_السرعة #سيارات #علوم #معلومات"
+    instagram: "#مثبت_السرعة #سيارات #علوم #معلومات"
+    youtube: "#مثبت_السرعة #سيارات #علوم"

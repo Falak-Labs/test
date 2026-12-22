@@ -1,0 +1,78 @@
+# Survival Mode 20: You vs Almost Nothing. Four things that are almost nothing and still win: a stiletto heel whose tiny patch presses harder
+# than an elephant's foot (the elephant), cotton candy, sugar spun into threads that cool before they can turn into crystals (the
+# crystals), a soap bubble whose thin skin swirls with colors although soap and water are clear (the thin skin) and aerogel, "frozen
+# smoke", a solid that is almost all empty space (the crush).
+# ALL FOUR BUILDS ARE STYLE v4 ONES (168, 161, 156, 159): Miles in English and Mansour in Arabic read the show's own lines AND the four
+# builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white Saudi dialect with
+# easy words (the Nov 30 rule); English has no tags and no slang.
+# "No weight. No bubbles. No smoke." is the premise (the crossed-out icons are the existing scale, bubbles and scent lines, so no new
+# icon was drawn); the four bosses are the problems each build solves, in the builds' own words: THE ELEPHANT ("an elephant weighs far
+# more than you"), THE CRYSTALS ("sugar is hard little crystals, like sand"), THE THIN SKIN ("soap and water are clear" and a skin that
+# thin should tear) and THE CRUSH ("drying crushes a gel, like jelly").
+# Worlds: the floor, the fair, the bubble, the lab. Joke row: ELEPHANTS HARMED 0; line 8 says no elephant was harmed, not even by a
+# stiletto (the stiletto build's own elephant; the bubble build's pop joke is already played in level 3 and is not repeated).
+levels:
+  - kit: stiletto
+    music: desert
+    color: "#FF7A7A"
+    shot: 5.0                         # the elephant on the see-saw (EN 4.4-6.7 s, AR 4.9-7.0 s: one shot fits both); the card backdrop is the heel on its floor
+    still: 1.0
+    en: {world: "THE FLOOR", boss: "THE ELEPHANT", sub: "A TINY HEEL  ·  A HARD PRESS", unlocked: "THE STILETTO HEEL",
+         stamp: "TINY HEEL", chips: [["15x", "AN ELEPHANT'S FOOT"], ["40x", "THE AIR AROUND US"], ["1950s", "THIN WAS IN"]]}
+    ar: {world: "الأرضية", boss: "الفيل", sub: "كعب صغير  ·  ضغط كبير", unlocked: "الكعب الرفيع",
+         stamp: "كعب صغير", chips: [["15x", "ضعف رجل الفيل"], ["40x", "ضعف ضغط الهواء"], ["1950s", "الناس يبون الرفيع"]]}
+  - kit: cottoncandy
+    music: oasis
+    color: "#FF9AD5"
+    shot: 1.4                         # the big pink cone beside the tooth (the tooth is full size from 1 s in EN and from 2 s in AR)
+    still: 1.0
+    en: {world: "THE FAIR", boss: "THE CRYSTALS", sub: "HARD SUGAR  ·  SOFT THREADS", unlocked: "COTTON CANDY",
+         stamp: "SPUN SUGAR", chips: [["3,400", "SPINS A MINUTE"], ["68,655", "BOXES SOLD IN 1904"], ["1949", "THE SPRING BASE"]]}
+    ar: {world: "المعرض", boss: "الحبات الصلبة", sub: "سكر  ·  وخيوط ناعمة", unlocked: "غزل البنات",
+         stamp: "خيوط سكر", chips: [["3,400", "مرة بالدقيقة"], ["68,655", "علبة انباعت"], ["1949", "قاعدة الزنبرك"]]}
+  - kit: soapbubble
+    music: arctic
+    color: "#6FE3FF"
+    shot: 1.5                         # the big bubble with its swirling colors (the same in both languages)
+    still: 1.0
+    en: {world: "THE BUBBLE", boss: "THE THIN SKIN", sub: "CLEAR SOAP  ·  ALL THE COLORS", unlocked: "A SOAP BUBBLE",
+         stamp: "SWIRLING COLORS", chips: [["3", "LAYERS IN THE SKIN"], ["2", "BOUNCES OF LIGHT"], ["1", "STICKY LIQUID ADDED"]]}
+    ar: {world: "الفقاعة", boss: "الشفاف", sub: "صابون وموية  ·  وألوان", unlocked: "فقاعة صابون",
+         stamp: "كل الألوان", chips: [["3", "طبقات في الغشاء"], ["2", "ضوء يرتد مرتين"], ["1", "سائل لزج مضاف"]]}
+  - kit: aerogel
+    music: ondol
+    color: "#A9B8FF"
+    shot: 2.5                         # the block with the magnifier on its net of empty space (EN 2.0-4.6 s, AR 2.0-3.9 s)
+    still: 1.0
+    en: {world: "THE LAB", boss: "THE CRUSH", sub: "A GEL  ·  ALMOST ALL SPACE", unlocked: "AEROGEL",
+         stamp: "FROZEN SMOKE", chips: [["99.8%", "AIR"], ["1,000x", "LIGHTER THAN GLASS"], ["10,000+", "GRAINS BROUGHT HOME"]]}
+    ar: {world: "المختبر", boss: "الانكماش", sub: "جل  ·  أغلبه فراغ", unlocked: "الإيروجل",
+         stamp: "دخان متجمد", chips: [["99.8%", "هوا"], ["1,000x", "أخف من الزجاج"], ["10,000+", "حبة رجّعها المسبار"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS ALMOST NOTHING"
+  ribbon: "YOU VS ALMOST NOTHING"
+  ribbon_icon: bubbles
+  ribbon_crossed: false
+  no_icons: [scale, bubbles, scent]
+  result_label: "ELEPHANTS HARMED"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: nothing, stat: harmed}
+  emph: [WEIGHT, BUBBLES, SMOKE, FOUR, ALMOST, NOTHING, CONGRATS, SURVIVED, FLOOR, ELEPHANT, HEAVIER, TINY, HEEL, PRESS, FAIR, SUGAR,
+         SAND, THREADS, BUBBLE, SOAP, CLEAR, THIN, SKIN, COLORS, LAB, FROZEN, GEL, JELLY, CRUSHES, SPACE, HARMED, STILETTO, CRYSTALS,
+         CRUSH, STEEL, STRIP, SPINNING, HEAD, GAS, LEVELS, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد شبه ولا شي"
+  ribbon: "أنت ضد شبه ولا شي"
+  ribbon_icon: bubbles
+  ribbon_crossed: false
+  no_icons: [scale, bubbles, scent]
+  result_label: "كم فيل تأذّى؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "شي", stat: "تأذ"}
+  emph: ["وزن", "فقاعات", "دخان", "أربعة", "شبه", "ولا", "ومبروك", "نجوت", "الأرضية", "الفيل", "أثقل", "كعب", "يضغط", "المعرض", "السكر",
+         "الرمل", "خيوط", "الفقاعة", "الصابون", "شفافين", "الألوان", "المختبر", "الدخان", "المتجمد", "فراغ", "ينكمش", "الفراغ", "تأذّى",
+         "الرفيع", "الحبات", "الشفاف", "والانكماش", "حديد", "ينتشر", "وغاز", "مراحل", "زعماء", "يوتيوب", "اشترك", "الزعيم"]

@@ -1,0 +1,14 @@
+Four small metal bars bend every time you step on a bathroom scale.
+But bending is not a number. How does a scale turn it into one?
+So each bar wears a thin metal strip. When it stretches, electricity flows through it differently.
+But that change is tiny. How can a chip read it?
+So four strips form a diamond called a bridge. Your weight throws it off balance and makes a small voltage.
+But a voltage is not your weight. What turns it into a number?
+So a chip reads the voltage, and shows it as a number on the screen.
+But old scales had no chip and no power. How did they work?
+Four levers cut your weight to a twelfth, so a small spring could carry it. The spring turned a dial.
+Follow along, because next we are building sticky tape.
+A scale turns a bend into a number, because strips change how electricity flows, and a chip reads it.
+Four bars, four strips, one chip. In old scales, only a twelfth of your weight reached the spring.
+And congrats, you just built a bathroom scale yourself.
+And no, holding your breath does not make the number smaller.

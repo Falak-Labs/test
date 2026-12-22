@@ -1,0 +1,129 @@
+name: Yallah Say v2 production
+# New-style Yallah Say Shorts (yallah/v2), made on this runner from what is in the repo: the lesson
+# (yallah/v2/lessons/<id>.json), the recorded voices (darija/voice/v2*/), the cast and places (yallah/v2/art/) and the
+# drawing page (yallah/v2/page/). yallah/v2/make.py does one Short from start to finish and checks it.
+# Spends nothing and needs no key. One parallel runner per lesson and dialect.
+#   dest=lab    a test copy, with its report and a sheet of frames, on the yallah-lab branch under produce/
+#   dest=media  the video goes to the yallah-media branch, where the posting links point (only if every check passed)
+on:
+  workflow_dispatch:
+    inputs:
+      lessons:
+        description: "lesson ids, comma separated, as in yallah/v2/lessons/<id>.json"
+        required: true
+        default: "s001"
+      dialects:
+        description: "ma, pa or ma,pa"
+        default: "ma,pa"
+      dest:
+        description: "lab (test copy) or media (publish for posting)"
+        default: "lab"
+permissions:
+  contents: write
+concurrency:
+  group: yallah-v2-${{ inputs.lessons }}-${{ inputs.dialects }}-${{ inputs.dest }}
+  cancel-in-progress: false
+jobs:
+  plan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      jobs: ${{ steps.p.outputs.jobs }}
+    steps:
+      - id: p
+        env:
+          LESSONS: ${{ inputs.lessons }}
+          DIALECTS: ${{ inputs.dialects }}
+          DEST: ${{ inputs.dest }}
+        run: |
+          set -euo pipefail
+          case "$DEST" in lab|media) ;; *) echo "dest must be lab or media"; exit 1;; esac
+          python3 -I - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os, re, sys
+          lessons = [x for x in os.environ["LESSONS"].replace(" ", "").split(",") if x]
+          dialects = [x for x in os.environ["DIALECTS"].replace(" ", "").split(",") if x]
+          if not lessons or len(lessons) > 12 or any(not re.fullmatch(r"[0-9A-Za-z_-]{1,24}", x) for x in lessons):
+              sys.exit("bad lesson list")
+          if not dialects or any(x not in ("ma", "pa") for x in dialects):
+              sys.exit("dialects must be ma, pa or ma,pa")
+          print("jobs=" + json.dumps([{"lesson": l, "dialect": d} for l in lessons for d in dict.fromkeys(dialects)]))
+          PY
+  make:
+    needs: plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        job: ${{ fromJson(needs.plan.outputs.jobs) }}
+    env:
+      LESSON: ${{ matrix.job.lesson }}
+      DIALECT: ${{ matrix.job.dialect }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            yallah
+            darija
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: yallah/requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ hashFiles('yallah/requirements.txt') }}
+      - name: Tools
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg
+          pip install --quiet -r yallah/requirements.txt
+          python -m playwright install --with-deps chromium
+          ffmpeg -version | head -1
+          echo "CPUs: $(nproc)"
+      - name: Make the Short
+        run: python -u yallah/v2/make.py "$LESSON" "$DIALECT" "out/v2${DIALECT}${LESSON}"
+      - name: Keep only what is needed afterwards
+        if: always()
+        run: rm -rf out/*/vid out/*/fr out/*/*.wav out/*/list.txt out/*/*.tmp.mp4 out/*/*.part.mp4 out/*/page/art out/*/page/fonts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: yallah-v2-${{ matrix.job.lesson }}-${{ matrix.job.dialect }}
+          path: out/
+          retention-days: 3
+          if-no-files-found: ignore
+  save:
+    needs: make
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      LESSONS: ${{ inputs.lessons }}
+      DEST: ${{ inputs.dest }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            yallah
+            scripts
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: yallah-v2-*
+          path: got
+          merge-multiple: true
+      - name: Save the videos
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash yallah/save_videos.sh "$DEST"
+      - name: Record what was published
+        if: inputs.dest == 'media'
+        run: |
+          set -euo pipefail
+          for d in got/*/; do
+            s="$(basename "$d")"; mkdir -p "yallah/episodes/$s"
+            for f in "$d/report.json" "$d/page/script.js" "$d/page/tl.js"; do [ -e "$f" ] && cp "$f" "yallah/episodes/$s/"; done
+          done
+          bash scripts/save_state.sh "yallah v2 produce ${LESSONS} $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" yallah/episodes

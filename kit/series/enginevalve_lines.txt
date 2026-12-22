@@ -1,0 +1,14 @@
+An engine breathes through two little plugs that open on cue.
+It must open, shut, then open again. So how does an engine breathe?
+So the burning chamber gets two plugs in its roof, called valves. Each one fits its seat, so it seals tight.
+But who lifts a plug at exactly the right moment?
+So a spinning shaft has egg-shaped bumps, called cams. As a bump rolls around, it presses a plug open.
+But a bump can only push. Who closes the plug again?
+So a coiled spring pushes the plug shut, the moment the bump rolls away.
+But the engine takes one breath for every two turns of its main shaft, the crank.
+So a belt, a chain or gears turn the cam shaft at half that speed, and keep it in step.
+Follow along, because next we are building a shop security gate.
+An engine breathes through valves that a spinning cam opens and a spring shuts, in step with the crank.
+In one full breath, the crank turns twice. The cam shaft turns once, at half the speed.
+And congrats, you just built an engine valve yourself.
+An engine valve is the held breath before a family photo.

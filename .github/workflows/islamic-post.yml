@@ -1,0 +1,46 @@
+name: Islamic posts
+# Hands each queued short of the Islamic channel to Buffer ahead of its time (up to lead_minutes in
+# islamic-post/config.json); Buffer publishes it at its time. It is the Yallah Say script (yallah/post_due.py) pointed
+# at the islamic-post/ folder. Nothing is sent while "enabled" is false in islamic-post/config.json.
+# Buffer key: the owner's Actions secret BUFFER_KEY_ISLAMIC. What happened is saved in islamic-post/state/ (names and
+# links only, never a key). No timer yet: add a schedule or a clock workflow when posting starts.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "islamic-post/config.json"
+      - "islamic-post/queue/**"
+permissions:
+  contents: write
+concurrency:
+  group: islamic-posting
+  cancel-in-progress: false
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YALLAH_DIR: ${{ github.workspace }}/islamic-post
+      BUFFER_KEY_ISLAMIC: ${{ secrets.BUFFER_KEY_ISLAMIC || secrets.ISLAMIC }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - name: Is anything due?
+        id: due
+        run: python3 yallah/post_due.py --check
+      - uses: actions/setup-python@v5
+        if: steps.due.outputs.due == 'true'
+        with:
+          python-version: "3.12"
+      - name: Libraries
+        if: steps.due.outputs.due == 'true'
+        run: pip install --quiet requests pyyaml
+      - name: Send what is due to Buffer
+        if: steps.due.outputs.due == 'true'
+        run: python yallah/post_due.py
+      - name: Save state
+        if: always() && steps.due.outputs.due == 'true'
+        run: bash scripts/save_state.sh "islamic posts $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" islamic-post/state state/buffer-schema.json

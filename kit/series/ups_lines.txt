@@ -1,0 +1,14 @@
+One computer does not even blink when the power dies.
+But a computer needs power every second. So how does it not notice?
+So we put a battery in a box between the wall and the computer. That box is called a UPS.
+But a battery pushes electricity one way, and the wall pushes it back and forth.
+So an inverter turns battery power into wall power, and a charger fills the battery.
+But if the switch to the battery is slow, the computer goes dark first.
+So a switch watches the wall and moves the computer to the battery the moment the power dies.
+But even a fast switch leaves a tiny gap.
+So the best kind runs the computer from the battery all the time. The wall only keeps it full.
+Follow along, because next we are building a tuning fork.
+The battery takes over so fast that the computer never feels the gap.
+But a battery only lasts minutes, up to about fifteen. That is enough to save your work and shut down.
+And congrats, you just built a UPS yourself.
+A UPS cannot beat a blackout. It just gives you time to hit save.

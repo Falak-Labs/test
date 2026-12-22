@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 15: You vs the Invisible. show/handoff.py turns this into the upload sheet.
+date: 2026-12-06                 # the Pacific day it goes public
+chapters:
+  en: ["No sight. No sound. No smell.", "Level 1: the cold gel vs the air", "Level 2: the paper tube vs the noise",
+       "Level 3: the gas sensor vs the gas", "Final level: the right height vs the vapor", "Results"]
+  ar: ["ما تشوف وما تسمع وما تشم", "المرحلة الأولى: الجل البارد والهوا", "المرحلة الثانية: الأنبوب والضجة",
+       "المرحلة الثالثة: الحساس والغاز", "المرحلة الأخيرة: الارتفاع الصح والبخار", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Invisible 👁️ Baby Scans, CO Alarms + 2 More"
+    desc: |
+      No sight. No sound. No smell. Four levels, four things that hide from your senses, and you beat them with a cold gel, a paper tube, a gas sensor and the right height.
+
+      {chapters}
+
+      Every level is a real build. A baby scan began as a way to find cracks in steel: a scan sends sound into your body, but a thin layer of air bounces almost all of it back, so a cold gel pushes the air out. The stethoscope began in 1816 as a roll of paper, because a doctor could not put his ear on a patient's chest.
+      You cannot see, smell or taste carbon monoxide, so an alarm with a sensor made just for that gas finds it for you: four beeps mean carbon monoxide, so go outside and call for help. And the white line behind a plane is a cloud the plane makes: hot, invisible vapor freezes onto specks of soot, and wet air decides whether the line fades in seconds or lasts for hours.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "A Baby Scan Began as a Steel Crack Tester 👶 Survival Mode: You vs the Invisible"
+    desc: |
+      Level 1 of 4: The scan room. A baby scan began as a way to find cracks in steel. A scan sends sound into your body, but a thin layer of air bounces almost all of it back, so a cold gel pushes the air out.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Invisible".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد الخفي 👁️ جل السونار وسماعة الدكتور وأكثر"
+    desc: |
+      ما تشوف. ما تسمع. ما تشم. أربع مراحل وأربعة أشياء تختبي من حواسك، وأنت تهزمها بجل بارد وأنبوب ورق وحساس غاز وارتفاع صح.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. السونار بدأ كجهاز يكشف الشقوق داخل الحديد: يرسل صوت داخل جسمك، بس طبقة هوا رقيقة ترجّع أغلبه، فالجل البارد يطلع الهوا. وسماعة الدكتور بدأت قبل أكثر من مئتين سنة كورق ملفوف، لأن الدكتور ما قدر يحط أذنه على صدر المريض.
+      وأول أكسيد الكربون ما له لون ولا ريحة ولا طعم، فجهاز الإنذار يكشفه بحساس مصنوع له بس: أربع بيبات معناها الغاز، فاطلع برا. والخط الأبيض ورا الطيارة غيمة هي اللي تصنعها: عادم الطيارة بخار حار ما تشوفه، يتجمد على ذرات دخان ويصير غيمة جليد، والرطوبة هي اللي تقرر، فالخط يختفي بسرعة أو يبقى ساعات.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "السونار بدأ كجهاز يكشف الشقوق داخل الحديد 👶 طور البقاء: أنت ضد الخفي"
+    desc: |
+      المرحلة الأولى من أربع: غرفة الفحص. السونار بدأ كجهاز يكشف الشقوق داخل الحديد. يرسل صوت داخل جسمك، بس طبقة هوا رقيقة ترجّع أغلبه، فالجل البارد يطلع الهوا.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد الخفي".
+      #Shorts #هندسة #طور_البقاء

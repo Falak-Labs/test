@@ -1,0 +1,14 @@
+A falling box on the Moon has nothing to slow it down.
+There is almost no air, so no parachute. So how does a rocket land on the Moon?
+So the rocket points at the ground and fires all the way down.
+But one fixed push fails: too weak and it crashes, too strong and it climbs away.
+So the engine has a throttle, like a gas pedal, to push less or more.
+But a computer helps fly it, and computers get swamped. A programmer remembers an alarm on Apollo eleven.
+So it restarted only the important jobs, like steering the engine.
+But the engine has to shut off the moment the feet touch the ground.
+So long probes under the feet light a lamp, and the legs crumple a little to soften the landing.
+Follow along, because next we are building a chess clock.
+A rocket lands on the Moon by pushing against its own fall, gently.
+The crew could hover for up to two minutes to look at the spot. The last Apollo landing was in December nineteen seventy-two.
+And congrats, you just built a lunar lander yourself.
+A moon lander parks with a very long stick and a light.

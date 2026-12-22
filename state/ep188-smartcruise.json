@@ -1,0 +1,26 @@
+{
+ "targets": {
+  "en.tiktok": {
+   "id": "6b1f049257640054289d9522",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-14T16:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-13T20:48:16+00:00",
+   "link": "https://www.tiktok.com/@congratsengineer/video/7719190944947522829?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-12-14T16:05:22.550Z"
+  },
+  "ar.tiktok": {
+   "id": "6b22e9675ee1b74468d43f1f",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-17T12:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-16T19:41:23+00:00",
+   "link": "https://www.tiktok.com/@kef.tenbeni/video/7720249603165080863?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-12-17T12:32:26.715Z"
+  }
+ }
+}

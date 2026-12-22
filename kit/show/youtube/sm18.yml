@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 18: You vs the Noise. show/handoff.py turns this into the upload sheet.
+date: 2026-12-09                 # the Pacific day it goes public
+chapters:
+  en: ["No waves. No glare. No whistle.", "Level 1: a metal cage vs the waves", "Level 2: a light filter vs the glare",
+       "Level 3: a small chip vs the whistle", "Final level: a word count vs the junk", "Results"]
+  ar: ["بدون موجات وبدون لمعة وبدون صفير", "المرحلة الأولى: القفص المعدني والموجات", "المرحلة الثانية: الفلتر واللمعة",
+       "المرحلة الثالثة: الشريحة والصفير", "المرحلة الأخيرة: عدّ الكلمات والمزعج", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Noise 🔇 Microwave Door, Sunglasses, Spam + 1"
+    desc: |
+      No waves. No glare. No whistle. Four levels, four kinds of noise, and you beat them with a metal cage, a light filter, a small chip and a count of words.
+
+      {chapters}
+
+      Every level is a real build. A microwave oven is a closed metal box, and the tiny holes in its door are far too small for its waves to pass: the waves are about 120 times longer than the holes, while light is about 2,000 times smaller, so you can still see your food. Polarized sunglasses have a filter that passes only up-and-down light, and light bouncing off a lake or a road mostly wiggles sideways, so the glare fades.
+      A hearing aid whistles when its own sound leaks back into its microphone, and since about 1990 a small chip listens for the whistle and takes it out. A spam filter keeps two piles of mail, good and junk, counts how often each word shows up in each pile and weighs the fifteen most telling words. In one test years ago, only four of about 1,750 junk mails got through.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Why Your Microwave Door Has Holes 🔇 Survival Mode: You vs the Noise"
+    desc: |
+      Level 1 of 4: The kitchen. A microwave door is full of holes, but its waves stay in, so how? The oven is a closed metal box, and the tiny holes are too small for the waves to pass, but light is small enough to get through. That is a Faraday cage.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Noise".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد الإزعاج 🔇 الميكروويف والنظارة والصفير وأكثر"
+    desc: |
+      بدون موجات. بدون لمعة. بدون صفير. أربع مراحل وأربعة أنواع من الإزعاج، وأنت تهزمها بقفص معدن وفلتر للضوء وشريحة صغيرة وعدّ كلمات.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. الميكروويف صندوق معدن مقفول، وثقوب بابه أصغر من موجاته: الموجات أطول من الثقوب بمية وعشرين مرة فما تمر، والضوء أصغر بألفين مرة فيمر وتشوف أكلك. ونظارة الشمس المستقطبة فيها فلتر يمرر بس الضوء اللي يهتز لفوق ولتحت، عشان كذا تخف اللمعة اللي ترتد من الموية والشارع.
+      وجهاز السمع يصفّر لما صوته يرجع لمايكه، وشريحة صغيرة تسمع الصفير وتشيله من حوالي ست وثلاثين سنة. وفلتر الرسائل المزعجة يعدّ كم مرة تطلع كل كلمة في كومة سليمة وكومة مزعجة، ويوزن أقوى خمس عشرة كلمة تدل. في تجربة قبل سنين، مرّت أربع رسائل مزعجة بس من حوالي ألف وسبعمية وخمسين.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "ليش باب الميكروويف كله ثقوب 🔇 طور البقاء: أنت ضد الإزعاج"
+    desc: |
+      المرحلة الأولى من أربع: المطبخ. باب الميكروويف كله ثقوب ويحبس الموجات، طيب كيف؟ الفرن صندوق معدن مقفول، والثقوب أصغر من الموجات فما تمر، والضوء أصغر فيمر. هذا قفص فاراداي.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد الإزعاج".
+      #Shorts #هندسة #طور_البقاء

@@ -1,0 +1,14 @@
+Your car starts because of a box of lead and acid.
+A starter needs a big push of electricity. So how can a box of lead hold it?
+So the box holds two kinds of lead plate in acid, and together they make electricity.
+But one pair of plates, a cell, gives only about two volts. A car needs twelve.
+So six cells sit in a row, and their volts add up to twelve point six.
+But every start uses the plates up, and both kinds slowly turn into lead sulfate.
+So the engine's generator, the alternator, pushes electricity back in and runs the chemistry backwards.
+But if a battery sits flat for too long, the sulfate builds up and cracks the plates.
+So a start takes under three percent of the charge, and the alternator puts it back.
+Follow along, because next we are building a door closer.
+A box of lead starts your car because lead plates in acid turn chemistry into electricity.
+The cold weakens it. A motoring club says it is about a third weaker at freezing, and more than half weaker at minus eighteen Celsius.
+And congrats, you just built a car battery yourself.
+A car battery can start an engine, but it cannot start a cold morning.

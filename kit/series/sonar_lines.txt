@@ -1,0 +1,14 @@
+A ship can hear an iceberg it cannot see.
+Fog hides ice until it is close. So how can a ship find it first?
+So an inventor built a steel tube that sends sound through water and hears it come back.
+But would ice send an echo back at all? Nobody knew until a ship tried.
+In 1914, a ship sent a sound at a tall iceberg. A little more than a second later, the echo came back.
+But an echo is only a sound, and a ship needs a number. How far away is the ice?
+The sound goes there and back, so the ship halves the wait and multiplies by the speed of sound.
+But ships also need to know how deep the water is.
+So the same ping, aimed down, measures the sea floor. Ships still use the idea today.
+Follow along, because next we are building a stiletto heel.
+A ship sends out a sound, and the ice sends it back. The wait tells how far away it is.
+The first echo took a little over a second. Tests heard ice from half a mile to about two miles away.
+And congrats, you just built sonar yourself.
+And the iceberg just repeated everything you said.

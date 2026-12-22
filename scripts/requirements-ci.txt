@@ -1,0 +1,10 @@
+numpy
+scipy
+soundfile
+pillow
+skia-python
+uharfbuzz
+sherpa-onnx
+pyyaml
+requests
+ptts==0.6.0

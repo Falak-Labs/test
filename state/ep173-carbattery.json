@@ -1,0 +1,42 @@
+{
+ "targets": {
+  "en.tiktok": {
+   "id": "6b1d6d516424bceeb2260b4b",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-13T10:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-12T15:50:37+00:00",
+   "link": "https://www.tiktok.com/@congratsengineer/video/7718726425137761550?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-12-13T10:01:58.974Z"
+  },
+  "ar.tiktok": {
+   "id": "6b203de69db49fb932ea69a7",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "error",
+   "dueAt": "2026-12-15T15:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-14T19:05:06+00:00"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18000022800102791",
+   "link": "https://www.instagram.com/reel/Dg8c99Usknr/",
+   "sentAt": "2026-12-14T21:47:39+00:00",
+   "dueAt": "2026-12-10T16:30:00+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18037282994684080",
+   "link": "https://www.instagram.com/reel/Dg8dGAdgNj8/",
+   "sentAt": "2026-12-14T21:48:38+00:00",
+   "dueAt": "2026-12-10T11:00:00+00:00"
+  }
+ }
+}

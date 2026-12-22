@@ -1,0 +1,39 @@
+episode: 210
+date: 2026-12-19
+video:
+  en: media/ep210-race6-en.mp4
+  ar: media/ep210-race6-ar.mp4
+# DRAWN style ball race (HUB NOTE I; kit/drawn/race.py, README section 2). Hub midday run of Dec 17.
+# Race 6: RED vs BLUE, 10 rings whose gaps get wider outward (~22 -> 52 deg), BLUE wins, RED 1 ring away, on the Can-can (Offenbach). YouTube in Studio through the desk in both languages; Arabic Instagram held as for 203.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-19T16:30:00Z"    # 08:30 PT Sat Dec 19
+    tiktok: "2026-12-18T03:00:00Z"    # 19:00 PT Thu Dec 17, 2 h after 209's English TikTok
+  title: "Race #6: Can RED escape when the gaps get wider? 🔴🔵"
+  text: |
+    Race 6: every ring's gap is wider than the one inside it. First ball out wins. 🔴🔵
+    Pick RED or BLUE in the comments before it starts. Every bounce plays the next note of the Can-can.
+    Who did you pick? 👇
+  next: "Race 7: three balls, tiny gaps 🩷🟢🩵"
+  seo: "Race 6 of the RED vs BLUE ball race: two balls inside 10 spinning rings whose gaps get wider, every bounce plays Offenbach's Can-can, first ball to escape wins."
+  tags:
+    tiktok: "#satisfying #ballrace #redvsblue #physics"
+    instagram: "#satisfying #ballrace #redvsblue #physics"
+    youtube: "#satisfying #ballrace #redvsblue"
+ar:
+  at:
+    default: "2026-12-19T11:00:00Z"    # 03:00 PT = 14:00 Riyadh Sat Dec 19 (Studio)
+    tiktok: "2026-12-21T12:30:00Z"    # 3 h after 209's Arabic TikTok
+  title: "السباق رقم 6: الأحمر يقدر يطلع لما الفتحات تكبر؟ 🔴🔵"
+  text: |
+    السباق رقم 6: كل حلقة فتحتها أكبر من اللي داخلها. أول كرة تطلع تفوز. 🔴🔵
+    اختار الأحمر أو الأزرق في التعليقات قبل لا يبدأ. كل نطة تعزف النوتة الجاية من الكان كان.
+    مين اخترت؟ 👇
+  next: "السباق رقم 7: ثلاث كرات وفتحات صغيرة 🩷🟢🩵"
+  seo: "السباق رقم 6: الأحمر ضد الأزرق، عشر حلقات تدور وفتحاتها تكبر، كل نطة نوتة من الكان كان، وأول كرة تطلع تفوز."
+  tags:
+    tiktok: "#سباق #الأحمر_ضد_الأزرق #ممتع #فيزياء"
+    instagram: "#سباق #الأحمر_ضد_الأزرق #ممتع #فيزياء"
+    youtube: "#سباق #ممتع #فيزياء"

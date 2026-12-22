@@ -1,0 +1,73 @@
+name: Media store feed
+# Posts nothing and changes no branch, post or state file. Gives every new video of a project its copy in the hub's
+# media store (hub/storage/store_feed.py): a video that came to the folder in the last days and that the store does
+# not hold is fetched from git by its id, stored, and its public link is asked once without sign-in. Which job or
+# person put the video on the branch plays no part. Safe to start twice: a second run finds nothing left to store.
+# Runs by hand or from the hub clock. On a hub/ branch, when its own files change, and by hand with plan_only, it
+# only tests itself and says what a run would store.
+on:
+  workflow_dispatch:
+    inputs:
+      project:
+        description: "Project name as in projects.yml"
+        default: build-it
+      branch:
+        description: "Branch that holds the videos"
+        default: main
+      folder:
+        description: "Folder of the videos on that branch"
+        default: media
+      days:
+        description: "How many days back a video may have come"
+        default: "3"
+      plan_only:
+        description: "true: test the tool and say what a run would store, and store nothing"
+        default: "false"
+  push:
+    branches: ["hub/**"]
+    paths:
+      - "hub/storage/store_feed.py"
+      - "hub/storage/store_feed_selftest.py"
+      - ".github/workflows/media-store-feed.yml"
+permissions:
+  contents: write
+concurrency:
+  group: media-store-feed-${{ inputs.project || 'build-it' }}
+  cancel-in-progress: false
+env:
+  PROJECT: ${{ inputs.project || 'build-it' }}
+  BRANCH: ${{ inputs.branch || 'main' }}
+  FOLDER: ${{ inputs.folder || 'media' }}
+  DAYS: ${{ inputs.days || '3' }}
+  STORE: ${{ github.event_name == 'workflow_dispatch' && inputs.plan_only != 'true' }}
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check the words
+        run: |
+          set -euo pipefail
+          [[ "$PROJECT" =~ ^[a-z0-9][a-z0-9-]*$ ]] || { echo "::error::that is not a project name"; exit 1; }
+          [[ "$BRANCH" =~ ^[A-Za-z0-9][A-Za-z0-9._/-]*$ && "$BRANCH" != *..* ]] || { echo "::error::that branch name is not accepted"; exit 1; }
+          [[ "$FOLDER" =~ ^[A-Za-z0-9][A-Za-z0-9._/-]*$ && "$FOLDER" != *..* ]] || { echo "::error::that folder is not accepted"; exit 1; }
+          [[ "$DAYS" =~ ^[0-9]{1,2}(\.[0-9]{1,3})?$ ]] || { echo "::error::days is a number like 3"; exit 1; }
+          echo "project $PROJECT, branch $BRANCH, folder $FOLDER, $DAYS days back, store: $STORE"
+      - uses: actions/checkout@v4      # the store's tools only (the full repo is ~6 GB)
+        with:
+          sparse-checkout: |
+            hub/storage
+          sparse-checkout-cone-mode: false
+      - name: The tool tests itself (made-up GitHub on the runner, no network)
+        if: env.STORE != 'true'
+        run: python3 hub/storage/store_feed_selftest.py
+      - name: What a run would store (reads only)
+        if: env.STORE != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 hub/storage/store_feed.py plan --project "$PROJECT" --branch "$BRANCH" --folder "$FOLDER" --days "$DAYS"
+      - name: Store the new videos
+        if: env.STORE == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 hub/storage/store_feed.py run --project "$PROJECT" --branch "$BRANCH" --folder "$FOLDER" --days "$DAYS"

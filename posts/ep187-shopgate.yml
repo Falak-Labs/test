@@ -1,0 +1,40 @@
+episode: 187
+date: 2026-12-12
+video:
+  en: media/ep187-shopgate-en.mp4
+  ar: media/ep187-shopgate-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the desk rounds (studio: 1).
+# Posts Sat Dec 12 PT, the first day with three free slots (evening slots: the evening builds are paused until Dec 22).
+# Not a Dec 13-16 build, so it is not part of the English two-a-day Buffer test. Instagram is direct (ig.yml ignores holds).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-12T21:30:00Z"    # 13:30 PT Sat Dec 12, the first evening slot (Dec 12's morning slots hold 184-186; 186's line 10 promises this one)
+    tiktok: "2026-12-14T14:00:00Z"    # 2 h after the last English TikTok in the queue (Dec 10 rule)
+  title: "How Does a Shop Gate Know You Didn't Pay? 🚪"
+  text: |
+    A shop gate beeps because a tiny tag in your bag just rang like a bell. 🚪
+    Nobody can watch every item, so how does a gate know? So we hide a thin tag inside the label. It has a coil, a tiny plate and no battery. But a tag with no battery cannot shout. So how does the gate hear it? So the gate sends a radio wave. The tag rings back at one note, like a humming glass. But a paid item would ring too, and beep at the door. So at the till, a pad hits the label with a strong wave, and a tiny part burns out. The tag goes quiet. But clothes need a tag that will not peel off. So a hard plastic tag clips on, and only a tool at the till lets it go. A shop gate listens for a tag that rings at one note, and the till silences it when you pay. One common kind rings about eight million times a second. The first tags came in nineteen sixty-four.
+    Tag the friend who always sets off the gate 👇
+  next: "a car that keeps its distance 🚗"
+  seo: "How does a shop gate know what you did not pay for? A shop gate beeps because a tiny tag in your bag just rang like a bell. Nobody can watch every item, so how does a gate know? So we hide a thin tag inside the label. It has a coil, a tiny plate and no battery. But a tag with no battery cannot shout. So how does the gate hear it? So the gate sends a radio wave. The tag rings back at one note, like a humming glass. But a paid item would ring too, and beep at the door. So at the till, a pad hits the label with a strong wave, and a tiny part burns out. The tag goes quiet. But clothes need a tag that will not peel off. So a hard plastic tag clips on, and only a tool at the till lets it go. Follow along, because next we are building a car that keeps its distance by itself. A shop gate listens for a tag that rings at one note, and the till silences it when you pay. One common kind rings about eight million times a second. The first tags came in nineteen sixty-four. It even beeps when you walk in, because another shop forgot to switch off your tag. Congrats, you just built a shop security gate yourself."
+  tags:
+    tiktok: "#shopsecurity #securitytag #howitworks #learnontiktok"
+    instagram: "#shopsecurity #securitytag #howitworks #science"
+    youtube: "#shopsecurity #securitytag #howitworks"
+ar:
+  at:
+    default: "2026-12-12T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Sat Dec 12, 3 h after 186's (06:00 PT)
+    tiktok: "2026-12-17T09:30:00Z"    # 3 h after the last Arabic TikTok in the queue (Dec 10 rule)
+  title: "كيف تعرف بوابة المحل إنك ما دفعت؟ 🚪"
+  text: |
+    بوابة المحل تصفّر لأن ملصق صغير رنّ مثل الجرس. 🚪
+    محد يراقب كل غرض. طيب، كيف تعرف البوابة؟ فنحط ملصق رفيع داخل السعر، فيه لفّة سلك وقطعة صغيرة، وبدون بطارية. بس ملصق بدون بطارية ما يقدر يصارخ. فكيف تسمعه البوابة؟ فالبوابة ترسل موجة راديو، والملصق يرد بنغمة وحدة، مثل كاسة تطنّ. بس الغرض اللي دفعت حقه بيرنّ كمان، ويصفّر عند الباب. فعند الكاشير، جهاز يعطيه موجة قوية تحرق شي صغير داخله، ويسكت. بس الملابس تحتاج قطعة ما تنشال بسهولة. فنركّب قطعة قاسية، وما يفكّها إلا جهاز عند الكاشير. بوابة المحل تسمع ملصق يرنّ بنغمة وحدة. والكاشير يسكته لما تدفع. نوع مشهور يرنّ تقريبا ثمانية ملايين مرة في الثانية. وأول ملصقات طلعت في الستينات.
+    منشن اللي دايم تصفّر له البوابة 👇
+  next: "سيارة تحافظ على المسافة 🚗"
+  seo: "كيف تعرف بوابة المحل وش ما دفعت حقه؟ بوابة المحل تصفّر لأن ملصق صغير رنّ مثل الجرس. محد يراقب كل غرض. طيب، كيف تعرف البوابة؟ فنحط ملصق رفيع داخل السعر، فيه لفّة سلك وقطعة صغيرة، وبدون بطارية. بس ملصق بدون بطارية ما يقدر يصارخ. فكيف تسمعه البوابة؟ فالبوابة ترسل موجة راديو، والملصق يرد بنغمة وحدة، مثل كاسة تطنّ. بس الغرض اللي دفعت حقه بيرنّ كمان، ويصفّر عند الباب. فعند الكاشير، جهاز يعطيه موجة قوية تحرق شي صغير داخله، ويسكت. بس الملابس تحتاج قطعة ما تنشال بسهولة. فنركّب قطعة قاسية، وما يفكّها إلا جهاز عند الكاشير. تابعنا، لأن المرة الجاية بنبني سيارة تحافظ على المسافة لحالها. بوابة المحل تسمع ملصق يرنّ بنغمة وحدة. والكاشير يسكته لما تدفع. نوع مشهور يرنّ تقريبا ثمانية ملايين مرة في الثانية. وأول ملصقات طلعت في الستينات. وتصفّر لك وانت داخل، لأن محل ثاني نسي يسكّته. ومبروك، كذا صنعت بوابة إنذار المحلات بنفسك."
+  tags:
+    tiktok: "#بوابة_الانذار #تسوق #علوم #معلومات"
+    instagram: "#بوابة_الانذار #تسوق #علوم #معلومات"
+    youtube: "#بوابة_الانذار #تسوق #علوم"

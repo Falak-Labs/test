@@ -1,0 +1,73 @@
+# Survival Mode 13: You vs Common Sense. Four designs that look like mistakes and are not: a hole in a parachute, dents on a golf
+# ball, a wing that bends and a hoop over a racing driver's head. The order is the sky, the course, the track, the storm.
+# ALL FOUR BUILDS ARE STYLE v4 ONES (127, 130, 133, 135): Miles in English and Mansour in Arabic read the show's own lines AND
+# the four builds at normal speed, so one calm voice per language runs through the whole cut. The Arabic is Mansour's white
+# Saudi dialect with easy words (the Nov 30 rule); English has no tags and no slang.
+# "No holes. No dents. No bends." names three of the four; the F1 halo is the surprise of level 3.
+# Worlds: the sky, the fairway, the track, the storm. Bosses: the swing, the swirl, the crash, the gust.
+# Joke row: MISTAKES FOUND 0; line 8 says not one mistake, not even the hole in the parachute.
+levels:
+  - kit: parachute
+    music: desert
+    color: "#FFD08A"
+    shot: 2.2                         # the big striped canopy with the hole at the top and its "A HOLE IN THE TOP" call-out (both languages show it from 1.5 s)
+    still: 2.8
+    en: {world: "THE SKY", boss: "THE SWING", sub: "A HOLE  ·  ON PURPOSE", unlocked: "THE PARACHUTE HOLE",
+         stamp: "ON PURPOSE", chips: [["0.5 m", "THE HOLE"], ["10 m", "WIDE CLOTH"], ["6-7 m/s", "LANDING SPEED"]]}
+    ar: {world: "السما", boss: "التمايل", sub: "فتحة فوق", unlocked: "فتحة الباراشوت",
+         stamp: "مقصودة", chips: [["0.5 m", "الفتحة"], ["10 m", "عرض القماش"], ["6-7 m/s", "سرعة النزول"]]}
+  - kit: golfball
+    music: oasis
+    color: "#6FE0C0"
+    shot: 5.2                         # the big white ball on its tee at sunset (EN and AR both hold it from 4.5 s; the first seconds are two small arcs)
+    still: 5.6
+    en: {world: "THE FAIRWAY", boss: "THE SWIRL", sub: "SMOOTH  ·  HALF AS FAR", unlocked: "THE DIMPLE",
+         stamp: "DENTS", chips: [["2×", "AS FAR WITH DIMPLES"], ["300-500", "DIMPLES ON A BALL"], ["1/2", "THE LIFT IS DIMPLES"]]}
+    ar: {world: "الملعب", boss: "الدوامة", sub: "ناعمة · نص المسافة", unlocked: "حفر الكورة",
+         stamp: "حفر", chips: [["2×", "ضعف المسافة"], ["300-500", "حفرة في الكورة"], ["1/2", "نص الرفع من الحفر"]]}
+  - kit: halo
+    music: arctic
+    color: "#FF8F6B"
+    shot: 3.9                         # the F1 car with the halo and the red bus on top of it (the bus lands at about 3.8 s in both languages)
+    still: 4.1
+    en: {world: "THE TRACK", boss: "THE CRASH", sub: "A HOOP  ·  OVER YOUR HEAD", unlocked: "THE HALO",
+         stamp: "A BUS", chips: [["12 t", "TEST LOAD"], ["7 kg", "THE WHOLE HOOP"], ["5 s", "TO CLIMB OUT"]]}
+    ar: {world: "الحلبة", boss: "الحادث", sub: "حلقة فوق راسك", unlocked: "حلقة الحماية",
+         stamp: "باص", chips: [["12 t", "حمل الاختبار"], ["7 kg", "وزن الحلقة"], ["5 s", "للطلوع من السيارة"]]}
+  - kit: wingbend
+    music: ondol
+    color: "#7CC4FF"
+    shot: 3.6                         # the wing bent up beside the two-story house (the snap comes at about 5.0 s in English and 5.5 s in Arabic)
+    still: 3.9
+    en: {world: "THE STORM", boss: "THE GUST", sub: "A WING  ·  THAT BENDS", unlocked: "THE BENDING WING",
+         stamp: "IT SNAPPED", chips: [["7.4 m", "THE WING ROSE"], ["1.5×", "THE WORST LOAD"], ["3%", "COMPUTER MISSED BY"]]}
+    ar: {world: "العاصفة", boss: "الهزة", sub: "جناح ينحني", unlocked: "الجناح المنحني",
+         stamp: "انكسر", chips: [["7.4 m", "ارتفع الجناح"], ["1.5×", "أكبر حمل"], ["3%", "فرق الكمبيوتر"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS COMMON SENSE"
+  ribbon: "YOU VS COMMON SENSE"
+  ribbon_icon: bulb
+  ribbon_crossed: false
+  no_icons: [chute, ball, wing]
+  result_label: "MISTAKES FOUND"
+  result_value: "0"
+  promo: survivalpromov4              # the closing lines read by Miles at normal speed (series/survivalpromov4_lines.txt)
+  cues: {sub: survived, stat: mistake}
+  emph: [HOLES, DENTS, BENDS, FOUR, DESIGNS, SENSE, CONGRATS, SURVIVED, SKY, PARACHUTE, HOLE, MISTAKE, FAIRWAY, SMOOTH, BALL,
+         HALF, TRACK, DRIVER, HOOP, ROOF, TRAP, FIRE, STORM, WING, BEND, SNAPS, SWING, SWIRL, CRASH, GUST, TITANIUM, DENTS,
+         BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, LEVELS, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد المنطق"
+  ribbon: "أنت ضد المنطق"
+  ribbon_icon: bulb
+  ribbon_crossed: false
+  no_icons: [chute, ball, wing]
+  result_label: "كم غلطة لقينا؟"
+  result_value: "0"
+  promo: survivalpromov5              # the closing lines in the narrator's dialect, read by Mansour at normal speed (series/survivalpromov5_lines_ar_sa.txt)
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "نجوت", stat: "غلطة"}
+  emph: ["فتحة", "حفر", "انحناء", "أربعة", "تصاميم", "معنى", "ومبروك", "نجوت", "المنطق", "السما", "الباراشوت", "غلط", "الملعب",
+         "الناعمة", "نص", "الحلبة", "حلقة", "تحبسه", "النار", "العاصفة", "ينحني", "ينكسر", "التمايل", "الدوامة", "الحادث",
+         "الهزة", "غلطة", "تيتانيوم", "زعماء", "يوتيوب", "اشترك", "الزعيم"]

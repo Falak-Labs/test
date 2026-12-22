@@ -1,0 +1,35 @@
+episode: 115
+date: 2026-11-30
+video:
+  en: media/ep115-towercrane-en.mp4
+  ar: media/ep115-towercrane-ar.mp4
+hold: [en.youtube, ar.youtube]    # both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat
+studio: 1
+en:
+  at: "2026-11-30T21:30:00Z"    # 13:30 PT Mon Nov 30, after 114 (114's line 10 promises it)
+  title: "Tower Crane: The Machine That Makes Itself Taller 🏗️"
+  text: |
+    This crane builds a skyscraper… and makes itself taller. 🏗️
+    It stands on a concrete slab heavier than a hundred cars, poured weeks before the crane arrives, and concrete blocks on the short arm balance the load on the long one. When the building rises past it, a climbing frame's hydraulic rams push the whole top up about 6 m, and the crane lifts a new piece of its own tower into the gap. After work the long arm is left free to swing with the wind like a weathervane, so a storm never catches it side-on. The twist: when the building is done, the crane takes its own tower apart, and smaller and smaller cranes lower the rest.
+    Have you ever watched a crane grow outside your window? 👇
+  next: "the bridge an earthquake made longer 🌉"
+  seo: "How a tower crane works and climbs: the crane is bolted to a large concrete pad (about 10 x 10 x 1.3 m and 182,000 kg for a typical crane) poured weeks before it arrives. Concrete counterweights on the short machinery arm balance the loads on the long jib, and limit switches stop a load that is too heavy or too far out (a typical crane lifts up to about 18 tonnes). Standing alone, a typical crane reaches about 80 m. To grow, a climbing frame (top climber) under the slewing unit uses hydraulic rams to push the top up about 6 m, and the crane lifts a new mast section into the gap. Out of service, the slewing brake is released so the jib can turn freely with the wind like a weathervane (HSE). When the building is finished, the crane takes its own mast apart and smaller cranes lower the rest."
+  tags:
+    tiktok: "#crane #construction #howitworks #engineering #learnontiktok"
+    instagram: "#crane #construction #skyscraper #engineering #howitworks"
+    youtube: "#crane #construction #engineering"
+ar:
+  at:
+    default: "2026-11-30T17:00:00Z"    # Instagram 09:00 PT Mon Nov 30 = 20:00 Riyadh, after 114 (06:00 PT)
+    tiktok: "2026-11-30T20:30:00Z"     # 12:30 PT: 6 h after 114's Arabic TikTok (06:30 PT), 2 h after the show's 10:30 PT
+  title: "الرافعة البرجية: الآلة اللي تطوّل نفسها بنفسها 🏗️"
+  text: |
+    هالرافعة تبني ناطحة سحاب... وتطوّل نفسها وهي تشتغل! 🏗️
+    توقف على قاعدة خرسانة أثقل من مية سيارة، يصبّونها قبل لا توصل الرافعة بأسابيع، وبلوكات خرسانة على الذراع القصير توزن الحمل اللي على الذراع الطويل. وإذا العمارة طلعت وعدّتها، إطار تسلّق فيه مكابس هيدروليك يرفع راسها كله حوالي ستة متر، وهي ترفع بنفسها قطعة جديدة من برجها وتدخّلها في الفراغ. وبعد الدوام يخلّون الذراع الطويل يدور على راحته مع الهوا مثل دوارة الريح، عشان العاصفة ما تمسكه من الجنب. والمفاجأة: إذا خلصت العمارة، الرافعة تفكك برجها بنفسها، ورافعات أصغر وأصغر تنزّل الباقي!
+    منشن اللي يتابع الكرين من شباكه كل يوم 👇
+  next: "جسر طوّله زلزال 🌉"
+  seo: "كيف تشتغل الرافعة البرجية وكيف تطوّل نفسها: الرافعة مثبّتة ببراغي كبيرة على قاعدة خرسانة ضخمة (حوالي عشرة في عشرة متر وسماكتها متر وثلث، ووزنها حوالي ١٨٢ طن لرافعة عادية) يصبّونها قبل لا توصل الرافعة بأسابيع. وأثقال خرسانة على الذراع القصير توزن الحمل اللي على الذراع الطويل، وحسّاسات توقف أي حمل ثقيل زيادة أو بعيد زيادة (رافعة عادية ترفع لين حوالي ١٨ طن). ولحالها توصل حوالي ٨٠ متر. وعشان تطوّل، إطار تسلّق تحت راسها فيه مكابس هيدروليك يدف الراس لفوق حوالي ستة متر، والرافعة ترفع قطعة برج جديدة وتدخّلها في الفراغ. وبعد الدوام يفكّون فرامل الدوران عشان الذراع يلف مع الهوا مثل دوارة الريح. وإذا خلصت العمارة، الرافعة تفكك برجها بنفسها ورافعات أصغر تنزّل الباقي."
+  tags:
+    tiktok: "#رافعة #بناء #كيف_يشتغل #هندسة #تعلم_على_التيك_توك"
+    instagram: "#رافعة #بناء #ناطحات_سحاب #هندسة #معلومات"
+    youtube: "#رافعة #بناء #هندسة"

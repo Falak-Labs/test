@@ -1,0 +1,51 @@
+# What YouTube shows for Survival Mode 9: You vs a Bad Day. show/handoff.py turns this into the upload sheet.
+date: 2026-11-30                 # the Pacific day it goes public
+chapters:
+  en: ["No fire. No kitchen. No guard.", "Level 1: the hand warmer vs the cold", "Level 2: instant noodles vs the hunger",
+       "Level 3: bubble wrap vs the drop", "Final level: the door lock vs the wrong key", "Results"]
+  ar: ["بدون نار ولا مطبخ ولا حارس", "المرحلة الأولى: مدفأة اليد والبرد", "المرحلة الثانية: النودلز والجوع",
+       "المرحلة الثالثة: غلاف الفقاعات والسقوط", "المرحلة الأخيرة: قفل الباب والمفتاح الخطأ", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs a Bad Day ⛈️ It Gets Hot by Freezing + 3 More"
+    desc: |
+      No fire. No kitchen. No guard. Four levels, four small problems that can ruin a whole day, and you beat them with a salty liquid, tiny holes, trapped air and five little pins.
+
+      {chapters}
+
+      Every level is a real everyday invention: a hand warmer gets hot by freezing. One click on its little disc, and the cold salty liquid turns into hot crystals: fifty four degrees.
+      Instant noodles are full of tiny holes on purpose: in 1958 Momofuku Ando fried them like tempura in a backyard shed, so hot water soaks right back in.
+      Bubble wrap was invented to be wallpaper, and a pin tumbler lock guards your front door with five little pins, a trick about four thousand years old.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "It Gets Hot by Freezing 🧊🔥 Survival Mode: You vs a Bad Day"
+    desc: |
+      Level 1 of 4: 6 AM. Frozen fingers and no fire in your pocket, so you click a little disc in a pouch of salty liquid, and it turns into hot crystals: fifty four degrees.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs a Bad Day".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد يوم صعب ⛈️ مدفأة اليد والنودلز وقفل الباب"
+    desc: |
+      بدون نار. بدون مطبخ. بدون حارس. أربع مراحل وأربع مشكلات صغيرة قد تُفسد يومك كله، وأنت تهزمها بسائل مالح وثقوب صغيرة وهواء محبوس وخمسة دبابيس صغيرة.
+
+      {chapters}
+
+      كل مرحلة اختراع حقيقي نستعمله كل يوم: مدفأة اليد تسخن لأنها تتجمد. تضغط قرصها الصغير مرة واحدة، فيتحول السائل المالح البارد إلى بلورات ساخنة، حرارتها أربع وخمسون درجة.
+      والنودلز السريعة مليئة بثقوب صغيرة عن قصد: في سنة 1958 قلاها موموفوكو أندو بالزيت في مخزن خلف بيته، لذلك يدخلها الماء الساخن بسرعة.
+      وغلاف الفقاعات اختُرع ليكون ورق جدران، وباب بيتك تحرسه خمسة دبابيس صغيرة داخل القفل، وهي فكرة عمرها نحو أربعة آلاف سنة.
+
+      حلقة جديدة كل يوم. اشترك، وإلا سيفوز الزعيم.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "كيس يسخن لأنه يتجمد 🧊🔥 طور البقاء: أنت ضد يوم صعب"
+    desc: |
+      المرحلة الأولى من أربع: السادسة صباحًا. أصابعك متجمدة ولا نار في جيبك، فتضغط قرصًا صغيرًا في كيس فيه سائل مالح، فيتحول إلى بلورات ساخنة: أربع وخمسون درجة.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد يوم صعب".
+      #Shorts #هندسة #طور_البقاء

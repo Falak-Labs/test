@@ -1,0 +1,25 @@
+episode: 195
+date: 2026-12-14
+video:
+  ar: media/ep195-mirage-q-ar.mp4
+# Upgrade-plan test 2 (owner's "Yes, all as recommended", Dec 10 9:47 PM PT): the Arabic one-question cut of build 195,
+# cut from its Arabic video (tools/qcut.py; no new voice). Arabic only: YouTube through the desk (studio: 1, hold ar.youtube),
+# Instagram direct, TikTok through Buffer 3 h after 195's Arabic TikTok. Judge after the week: stay rate 10+ points above the
+# 70 s builds, views not lower.
+hold: [ar.youtube]
+studio: 1
+ar:
+  at:
+    default: "2026-12-14T17:00:00Z"    # Instagram 09:00 PT = 20:00 Riyadh Mon Dec 14 (a free Arabic evening slot), 3 h after 195's
+    tiktok: "2026-12-19T00:30:00Z"    # 3 h after 195's Arabic TikTok (21:30Z Dec 18)
+  title: "ليش الشارع الحار يبان مبلول؟ 🌡️"
+  text: |
+    تشوف موية تلمع في الشارع الحار قدامك وتبعد كل ما تقرب. 🌡️
+    فالشمس تسخن الشارع، والشارع يسخن طبقة هوا رقيقة فوقه على طول. فالضوء ينحني بين الهوا البارد والحار، والشعاع النازل للشارع يرجع يطلع. فهو جاي من السما، والبقعة الزرقا على الشارع صورة للسما منحنية لعندك. فالهوا الحار يطلع ويختلط، عشان كذا الانحناء يتغير وصورة السما تتموج. السراب مو خدعة في مخك. هو ضوء حقيقي من السما، والكاميرا تقدر تصوره.
+    منشن اللي للحين يلحق الموية 👇
+  next: "الباركود اللي يقراه الكاشير 🛒"
+  seo: "ليش الشارع الحار يبان مبلول؟ تشوف موية تلمع في الشارع الحار قدامك وتبعد كل ما تقرب. فالشمس تسخن الشارع، والشارع يسخن طبقة هوا رقيقة فوقه على طول. فالضوء ينحني بين الهوا البارد والحار، والشعاع النازل للشارع يرجع يطلع. فهو جاي من السما، والبقعة الزرقا على الشارع صورة للسما منحنية لعندك. فالهوا الحار يطلع ويختلط، عشان كذا الانحناء يتغير وصورة السما تتموج. السراب مو خدعة في مخك. هو ضوء حقيقي من السما، والكاميرا تقدر تصوره."
+  tags:
+    tiktok: "#سراب #الصيف #علوم #معلومات"
+    instagram: "#سراب #الصيف #علوم #معلومات"
+    youtube: "#سراب #الصيف #علوم"

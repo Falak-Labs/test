@@ -1,0 +1,43 @@
+episode: sm17                     # Survival Mode 17: You vs the Road (the 4-minute show). This file posts its SHORT cuts to TikTok + Instagram.
+date: 2026-12-08
+video:
+  en: media/sm17-en.mp4
+  ar: media/sm17-ar.mp4
+# YouTube gets both the full video and this short through YouTube Studio (the main chat, `show` branch), so both YouTube
+# targets stay on hold for good. TikTok and Instagram start on hold too: the main chat releases them with
+# scripts/yt_desk.py release sm17 after the YouTube uploads. No build run may take any target of this file off hold.
+# (Buffer's Arabic allowance is 0 until about Dec 10, so the Arabic TikTok + Instagram posts wait for it anyway. English: only
+# 2 requests were left at 21:39Z on Dec 1, and a posting run needs about 2 to open the account plus 1 per target: the
+# English TikTok + Instagram posts of sm11 to sm17 cannot be queued before Dec 10 either, unless the owner upgrades
+# Buffer or posts media/sm17-en.mp4 and media/sm17-ar.mp4 by hand. Read state/buffer-quota.json before a release.)
+hold: [en.youtube, ar.youtube, en.instagram, en.tiktok, ar.instagram, ar.tiktok]
+en:
+  at: "2026-12-08T20:15:00Z"      # 12:15 PT Tue Dec 8; the full video goes public on YouTube at 10:00 PT
+  title: "Why One Wheel Spins Faster When You Turn 🚗 Survival Mode: You vs the Road"
+  text: |
+    No gears. No mirror. No chain. 🚗
+    Level 1: The corner. One of your car's wheels spins faster every time you turn, so how can one engine drive both wheels? Small gears sit between them, and the outer wheel rolls farther, so they let it spin faster.
+    Three more bosses are waiting. All 4 levels are on our YouTube channel: @congratsengineer
+    Which one would beat you first: the spin, the glare, the scrape or the full card? 👇
+  tags:
+    tiktok: "#survival #engineering #cars #howitworks #learnontiktok"
+    instagram: "#survival #engineering #cars #howitworks #science"
+    youtube: "#survival #engineering"
+ar:
+  at: "2026-12-08T18:30:00Z"      # 10:30 PT Tue Dec 8 = 21:30 Riyadh; the full video goes public on YouTube at 09:00 PT (20:00 Riyadh)
+  title: "ليش عجلة من سيارتك تلف أسرع من الثانية 🚗 طور البقاء: أنت ضد الطريق"
+  text:
+    default: |
+      بدون تروس. بدون مراية. بدون جنزير. 🚗
+      المرحلة الأولى: المنعطف. عجلة من سيارتك تلف أسرع من الثانية كل ما تلف، والمحرك واحد، طيب كيف؟ بين العجلتين تروس صغيرة، والعجلة اللي برا تمشي أكثر، فالتروس تسرّعها.
+      باقي ثلاثة زعماء. المراحل الأربع كلها على قناتنا في يوتيوب: @kef.tenbeni
+      مين يغلبك أول: الدوران، ولا الوهج، ولا الحك، ولا الكرت المليان؟ 👇
+    tiktok: |
+      بدون تروس. بدون مراية. بدون جنزير. 🚗
+      المرحلة الأولى: المنعطف. عجلة من سيارتك تلف أسرع من الثانية كل ما تلف، والمحرك واحد، طيب كيف؟ بين العجلتين تروس صغيرة، والعجلة اللي برا تمشي أكثر، فالتروس تسرّعها.
+      باقي ثلاثة زعماء في الحلقة الكاملة.
+      مين يغلبك أول: الدوران، ولا الوهج، ولا الحك، ولا الكرت المليان؟ 👇
+  tags:
+    tiktok: "#طور_البقاء #هندسة #السيارات #كيف_تنبني #تعلم_على_التيك_توك"
+    instagram: "#طور_البقاء #هندسة #السيارات #كيف_تنبني #معلومات"
+    youtube: "#طور_البقاء #هندسة"

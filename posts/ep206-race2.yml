@@ -1,0 +1,39 @@
+episode: 206
+date: 2026-12-18
+video:
+  en: media/ep206-race2-en.mp4
+  ar: media/ep206-race2-ar.mp4
+# DRAWN style "RED vs BLUE" ball race (HUB NOTE I; kit/drawn/race.py, README section 2). Hub midday run of Dec 16.
+# Race 2: 12 rings each, RED wins on Ode to Joy (Beethoven). YouTube in Studio through the desk in both languages; Arabic Instagram held as for 203.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-18T14:00:00Z"    # 06:00 PT Fri Dec 18
+    tiktok: "2026-12-17T01:00:00Z"    # 17:00 PT Wed Dec 16, 2 h after 202-race's English TikTok
+  title: "Race #2: Can RED escape 12 rings? 🔴🔵"
+  text: |
+    Race 2: two balls, TWELVE spinning rings each this time. First one out wins. 🔴🔵
+    Pick RED or BLUE in the comments before it starts, then watch till the end. Every bounce plays the next note of Ode to Joy.
+    Who did you pick? 👇
+  next: "Race 3: the gaps get smaller 🟢🩷"
+  seo: "Race 2 of the RED vs BLUE ball race: two balls bounce inside 12 spinning rings each, every bounce plays Beethoven's Ode to Joy, first ball to escape wins."
+  tags:
+    tiktok: "#satisfying #ballrace #redvsblue #physics"
+    instagram: "#satisfying #ballrace #redvsblue #physics"
+    youtube: "#satisfying #ballrace #redvsblue"
+ar:
+  at:
+    default: "2026-12-18T08:00:00Z"    # 00:00 PT = 11:00 Riyadh Fri Dec 18 (Studio)
+    tiktok: "2026-12-21T00:30:00Z"    # 3 h after 205's Arabic TikTok (21:30Z Dec 20)
+  title: "السباق رقم 2: الأحمر يقدر يطلع من 12 حلقة؟ 🔴🔵"
+  text: |
+    السباق رقم 2: كرتين، وكل وحدة داخل اثنعش حلقة تدور هالمرة. اللي تطلع أول تفوز. 🔴🔵
+    اختار الأحمر أو الأزرق في التعليقات قبل لا يبدأ، وكمّل للآخر. كل نطة تعزف النوتة الجاية من نشيد الفرح.
+    مين اخترت؟ 👇
+  next: "السباق رقم 3: الفتحات تضيق 🟢🩷"
+  seo: "السباق رقم 2 من سباق الأحمر ضد الأزرق: كرتين تنط داخل اثنعش حلقة تدور، كل نطة نوتة من نشيد الفرح لبيتهوفن، وأول كرة تطلع تفوز."
+  tags:
+    tiktok: "#سباق #الأحمر_ضد_الأزرق #ممتع #فيزياء"
+    instagram: "#سباق #الأحمر_ضد_الأزرق #ممتع #فيزياء"
+    youtube: "#سباق #الأحمر_ضد_الأزرق #ممتع"

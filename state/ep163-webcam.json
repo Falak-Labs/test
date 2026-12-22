@@ -1,0 +1,44 @@
+{
+ "targets": {
+  "en.tiktok": {
+   "id": "6b1c597a2db604a5089dcd1c",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-12T14:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-11T20:13:43+00:00",
+   "link": "https://www.tiktok.com/@congratsengineer/video/7718417376013798670?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-12-12T14:04:02.947Z"
+  },
+  "ar.tiktok": {
+   "id": "6b1e7b83cc218f1d979cd66c",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-14T09:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-13T11:03:29+00:00",
+   "link": "https://www.tiktok.com/@kef.tenbeni/video/7719089444153838878?utm_campaign=tt4d_open_api&utm_source=7103819247981182978",
+   "sentAt": "2026-12-14T09:31:06.547Z"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18138223598507388",
+   "link": "https://www.instagram.com/reel/Dg5cwVlBDBT/",
+   "sentAt": "2026-12-13T17:48:10+00:00",
+   "dueAt": "2026-12-08T21:30:00+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18202008820402480",
+   "link": "https://www.instagram.com/reel/Dg5c3gqtW4i/",
+   "sentAt": "2026-12-13T17:49:07+00:00",
+   "dueAt": "2026-12-08T17:00:00+00:00"
+  }
+ }
+}

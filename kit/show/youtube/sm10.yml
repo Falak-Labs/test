@@ -1,0 +1,51 @@
+# What YouTube shows for Survival Mode 10: You vs the City. show/handoff.py turns this into the upload sheet.
+date: 2026-12-01                 # the Pacific day it goes public
+chapters:
+  en: ["No bridge. No driver. No drain.", "Level 1: the Brooklyn Bridge vs the river", "Level 2: the Riyadh Metro vs the traffic",
+       "Level 3: Tokyo's flood tunnel vs the flood", "Final level: the fire sprinkler vs the fire", "Results"]
+  ar: ["بدون جسر ولا سواق ولا بلاعة", "المرحلة الأولى: جسر بروكلين والنهر", "المرحلة الثانية: مترو الرياض والزحمة",
+       "المرحلة الثالثة: نفق طوكيو والفيضان", "المرحلة الأخيرة: رشاش الحريق والحريق", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the City 🌆 21 Elephants on a Bridge + 3 More"
+    desc: |
+      No bridge. No driver. No drain. Four levels, four problems that can stop a whole city, and you beat them with giant cables, a train with no driver, fifty-nine pillars and one little glass bulb.
+
+      {chapters}
+
+      Every level is a real build. The Brooklyn Bridge was finished by the engineer's wife, Emily: she learned the math, ran the job and rode across first, and twenty-one elephants once marched over it, on purpose.
+      The Riyadh Metro is the longest driverless metro on Earth: 176 kilometers, 85 stations, and a train every two and a half minutes. Tokyo's flood tunnel has fifty-nine pillars and four pumps spun by jet engines, and it moves almost a whole swimming pool every second.
+      A fire sprinkler waits on one tiny glass bulb: the red ones pop near seventy degrees, and the first idea came from a piano maker in 1874.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "21 Elephants Crossed This Bridge 🐘 Survival Mode: You vs the City"
+    desc: |
+      Level 1 of 4: Brooklyn. A river blocks the way, and the engineer who planned the bridge died before the work even started. So who finished it? His wife, Emily. She learned the math, ran the job and rode across first.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the City".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد المدينة 🌆 جسر بروكلين ومترو الرياض ونفق طوكيو"
+    desc: |
+      بدون جسر. بدون سواق. بدون بلاعة. أربع مراحل وأربع مشاكل تقدر توقّف مدينة كاملة، وأنت تهزمها بأربع كيابل وقطار بدون سواق وتسعة وخمسين عمود وحبة زجاج صغيرة.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. جسر بروكلين كمّلته زوجة المهندس، إميلي: تعلّمت الحساب، وأدارت الشغل، وأول وحدة عبرته، وواحد وعشرين فيل مشوا عليه عن قصد.
+      ومترو الرياض أطول مترو بدون سواق في العالم: 176 كيلو، و85 محطة، وقطار كل دقيقتين ونص. ونفق طوكيو فيه تسعة وخمسين عمود وأربع مضخات تشغّلها محركات طيارات، وتطلّع تقريبًا مسبح كامل كل ثانية.
+      ورشاش الحريق يستنى حبة زجاج صغيرة: الحمرا تنكسر عند سبعين درجة، والفكرة الأولى جات من واحد يصنع بيانوهات سنة 1874.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "21 فيل مشوا على هالجسر 🐘 طور البقاء: أنت ضد المدينة"
+    desc: |
+      المرحلة الأولى من أربع: بروكلين. نهر في الطريق، والمهندس اللي خطّط الجسر مات قبل ما يبدأ الشغل. فمين كمّله؟ زوجته إميلي: تعلّمت الحساب، وأدارت الشغل، وأول وحدة عبرته.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد المدينة".
+      #Shorts #هندسة #طور_البقاء

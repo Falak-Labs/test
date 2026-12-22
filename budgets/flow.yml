@@ -1,0 +1,9 @@
+# Google AI Pro: 1,000 Flow credits a month (Veo clips). Used through Ahmad's Chrome (plan limits, no extra cost).
+# Heavy Veo through the API costs money and waits for Ahmad's yes.
+monthly_credits: 1000
+projects:
+  dark-told-me: 400     # story scene clips (replaces the free Higgsfield video that ended Nov 28)
+  build-it: 250         # b-roll for builds and the show
+  yallah-say: 150       # lesson scenes
+  reserve: 200          # style tests, trials
+flow_music_credits: 10000

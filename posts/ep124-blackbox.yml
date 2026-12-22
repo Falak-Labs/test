@@ -1,0 +1,38 @@
+episode: 124
+date: 2026-12-02
+video:
+  en: media/ep124-blackbox-en.mp4
+  ar: media/ep124-blackbox-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-02T14:00:00Z"    # 06:00 PT Wed Dec 2 (Tue Dec 1 carries 118-123)
+  title: "Why Is the Black Box Orange? ✈️"
+  text: |
+    The black box on every airliner is not black. It's bright orange. ✈️
+    It records the flight, so after an accident it holds the answers. It sits in the tail, which usually takes the least damage. Its memory chips sit inside steel armor, tested by firing it from a cannon, and a thick layer keeps the heat of a jet fuel fire out for a whole hour. If it sinks, a small beacon wakes up in the water and beeps every second for a month. And the orange? In black, burnt wreckage, bright orange is what searchers spot first.
+    Tag the friend who always loses the TV remote 👇
+  next: "a touchscreen that feels your finger 📱"
+  seo: "Why is an airplane's black box orange? The flight recorders, the flight data recorder and the cockpit voice recorder, are painted bright orange with reflective stripes so search teams can find them in wreckage. They are usually mounted in the tail. The crash-survivable memory unit is tested to survive an impact of 3,400 g (it is fired from an air cannon), a 1,100 °C fire for an hour and the pressure of the deep sea, and an underwater locator beacon pings once a second for at least 30 days. The Australian scientist David Warren built the first flight memory unit in the 1950s, after the unexplained Comet jet accidents."
+  tags:
+    tiktok: "#blackbox #aviation #airplane #howitworks #learnontiktok"
+    instagram: "#blackbox #aviation #airplane #engineering #howitworks"
+    youtube: "#blackbox #aviation #airplane"
+ar:
+  at:
+    default: "2026-12-02T08:00:00Z"    # Instagram 00:00 PT Wed Dec 2 = 11:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-02T08:30:00Z"     # 00:30 PT, 6 h after 123's Arabic TikTok (on hold, see above)
+  title: "ليش الصندوق الأسود لونه برتقالي؟ ✈️"
+  text: |
+    الصندوق الأسود في كل طيارة مو أسود، لونه برتقالي فاقع! ✈️
+    هو يسجّل الرحلة، وبعد أي حادث الأجوبة كلها فيه. مكانه في ذيل الطيارة، لأن الذيل غالبًا يتضرر أقل شي. وذاكرته داخل درع حديد يجربونه وهم يطلقونه من مدفع، وفيه طبقة سميكة تصد حرارة نار الوقود ساعة كاملة. ولو غرق في البحر، فيه جهاز صغير يشتغل أول ما يتبلل ويصفّر كل ثانية لمدة شهر. وليش برتقالي؟ عشان وسط الحطام الأسود والمحروق، البرتقالي أول لون يبان لفريق البحث.
+    منشن صاحبك اللي دايمًا يضيّع ريموت التلفزيون 👇
+  next: "شاشة اللمس اللي تحس بإصبعك 📱"
+  seo: "لماذا لون الصندوق الأسود في الطائرة برتقالي؟ يُطلى مسجّلا الرحلة، مسجّل بيانات الطيران ومسجّل أصوات قمرة القيادة، باللون البرتقالي الفاقع مع أشرطة عاكسة ليسهل على فرق البحث العثور عليهما بين الحطام، ويُركّبان عادة في ذيل الطائرة. وتُختبر وحدة الذاكرة المحمية لتتحمل صدمة تعادل ٣٤٠٠ ضعف الجاذبية بإطلاقها من مدفع هوائي، ونارًا حرارتها ١١٠٠ درجة مئوية لمدة ساعة، وضغط أعماق البحر، ويرسل جهاز تحديد الموقع تحت الماء نبضة كل ثانية لمدة ثلاثين يومًا على الأقل. وصنع العالم الأسترالي ديفيد وارن أول جهاز لتسجيل بيانات الرحلة في الخمسينات، بعد حوادث طائرة كوميت التي لم يُعرف سببها."
+  tags:
+    tiktok: "#الصندوق_الأسود #طيران #طيارات #كيف_يعمل #معلومات"
+    instagram: "#الصندوق_الأسود #طيران #طيارات #هندسة #معلومات"
+    youtube: "#الصندوق_الأسود #طيران #معلومات"

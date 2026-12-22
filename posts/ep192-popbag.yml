@@ -1,0 +1,41 @@
+episode: 192
+date: 2026-12-13
+video:
+  en: media/ep192-popbag-en.mp4
+  ar: media/ep192-popbag-ar.mp4
+# Posts Sun Dec 13 PT, a day of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT; HUB NOTE D):
+# one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below; Arabic
+# YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
+hold: [ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-13T19:00:00Z"    # 11:00 PT Sun Dec 13, after 191 (08:30 PT; 191's line 10 promises this one)
+    youtube: "2026-12-14T00:00:00Z"    # 16:00 PT Sun Dec 13: English two-a-day Buffer test, Short 2 of the day
+    tiktok: "2026-12-15T00:00:00Z"    # 2 h after 191's English TikTok
+  title: "How Does a Popcorn Bag Cook Itself? 🍿"
+  text: |
+    A flat paper bag goes into the microwave and puffs up like a balloon. 🍿
+    So how does a paper bag pop corn with no pan and no stove? So each kernel is a tiny pressure pot: a hard shell sealing a little water inside. But microwaves heat food unevenly, so a kernel in a cold spot never pops. So the paper hides a thin metal film, called a susceptor. It soaks up microwaves and gets hot like a pan. But a hot patch only helps the kernels touching it. So the bag goes in folded, with the kernels and oil packed flat on that hot patch. But what happens when the steam inside a shell has nowhere to go? So the shell bursts, the soft inside puffs out, and the steam blows the whole bag up. A popcorn bag is a tiny pan built into the paper: the film heats the oil, and the kernels do the rest. But leave it too long, and popped corn burns past about one hundred fifty degrees Celsius.
+    Tag the friend who counts the pops 👇
+  next: "the battery percentage on your phone 🔋"
+  seo: "How Does a Popcorn Bag Cook Itself? A flat paper bag goes into the microwave and puffs up like a balloon. So how does a paper bag pop corn with no pan and no stove? So each kernel is a tiny pressure pot: a hard shell sealing a little water inside. But microwaves heat food unevenly, so a kernel in a cold spot never pops. So the paper hides a thin metal film, called a susceptor. It soaks up microwaves and gets hot like a pan. But a hot patch only helps the kernels touching it. So the bag goes in folded, with the kernels and oil packed flat on that hot patch. But what happens when the steam inside a shell has nowhere to go? So the shell bursts, the soft inside puffs out, and the steam blows the whole bag up. Follow along, because next we are building the battery percentage on your phone. A popcorn bag is a tiny pan built into the paper: the film heats the oil, and the kernels do the rest. But leave it too long, and popped corn burns past about one hundred fifty degrees Celsius. Now you know why everyone stands at the microwave counting the gaps between pops. And congrats, you just built a popcorn bag yourself."
+  tags:
+    tiktok: "#popcorn #microwave #howitworks #learnontiktok"
+    instagram: "#popcorn #microwave #howitworks #kitchen"
+    youtube: "#popcorn #microwave #howitworks"
+ar:
+  at:
+    default: "2026-12-13T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Sun Dec 13, 3 h after 191's
+    tiktok: "2026-12-18T00:30:00Z"    # 3 h after 191's Arabic TikTok
+  title: "كيف كيس الفشار يطبخ نفسه؟ 🍿"
+  text: |
+    كيس ورق مسطح يدخل المايكرويف وينتفخ زي البالونة. 🍿
+    طيب، كيف كيس ورق يفقع الفشار بدون مقلاة ولا نار؟ فكل حبة ذرة زي قدر ضغط صغير، قشرة قوية وجواها شوية موية. بس المايكرويف ما يسخن بالتساوي، عشان كذا الحبة اللي في مكان بارد ما تفقع. فالورق مخبي طبقة معدن رقيقة، تشرب موجات المايكرويف وتحمى زي المقلاة. بس الطبقة الحارة تفيد بس الحبوب اللي لامستها. فالكيس يدخل مطوي، عشان الحبوب والزيت ينرصون على هالطبقة الحارة. بس وش يصير لما البخار جوا القشرة ما يلقى طريق يطلع؟ فالقشرة تنفجر، والداخل الطري ينتفخ، والبخار ينفخ الكيس كله. كيس الفشار مقلاة صغيرة داخل الورق. الطبقة تسخن الزيت، والحبوب تكمل الباقي. بس لو طولت، الفشار يحترق إذا عدى تقريبا مية وخمسين درجة.
+    منشن اللي يعد الفقعات 👇
+  next: "نسبة البطارية في جوالك 🔋"
+  seo: "كيف كيس الفشار يطبخ نفسه؟ كيس ورق مسطح يدخل المايكرويف وينتفخ زي البالونة. طيب، كيف كيس ورق يفقع الفشار بدون مقلاة ولا نار؟ فكل حبة ذرة زي قدر ضغط صغير، قشرة قوية وجواها شوية موية. بس المايكرويف ما يسخن بالتساوي، عشان كذا الحبة اللي في مكان بارد ما تفقع. فالورق مخبي طبقة معدن رقيقة، تشرب موجات المايكرويف وتحمى زي المقلاة. بس الطبقة الحارة تفيد بس الحبوب اللي لامستها. فالكيس يدخل مطوي، عشان الحبوب والزيت ينرصون على هالطبقة الحارة. بس وش يصير لما البخار جوا القشرة ما يلقى طريق يطلع؟ فالقشرة تنفجر، والداخل الطري ينتفخ، والبخار ينفخ الكيس كله. تابعنا، لأن المرة الجاية بنبني نسبة البطارية في جوالك. كيس الفشار مقلاة صغيرة داخل الورق. الطبقة تسخن الزيت، والحبوب تكمل الباقي. بس لو طولت، الفشار يحترق إذا عدى تقريبا مية وخمسين درجة. وعشان كذا الكل يوقف عند المايكرويف يعد الوقت بين الفقعات. ومبروك، كذا صنعت كيس فشار بنفسك."
+  tags:
+    tiktok: "#فشار #مايكرويف #علوم #معلومات"
+    instagram: "#فشار #مايكرويف #علوم #معلومات"
+    youtube: "#فشار #مايكرويف #علوم"
