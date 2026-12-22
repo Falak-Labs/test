@@ -1,19 +1,19 @@
 {
- "slug": "chat-rule1-en",
- "cover_ms": 1500,
- "en": {
-  "video": "b575d5d7-32ef-4a84-9200-e3a96666ad52.mp4",
-  "title": "Grandma's Rule #1: never answer if someone calls your name from the roof 🏠",
-  "text": "Grandma had one rule: if someone calls your name from the roof at night, you don't answer. Omar answered 😨 Would you? Comment YES or NO",
-  "tags": {
-   "instagram": "#scarystories #horror #creepytexts #scary #grandmasrules",
-   "tiktok": "#scarystories #horror #creepytexts #scary #grandmasrules",
-   "youtube": "#scarystories #horror #grandmasrules"
-  },
-  "at": "2026-12-22T09:00:00-08:00",
-  "platforms": [
-   "tiktok"
-  ],
-  "ig_direct": true
- }
+  "slug": "chat-rule1-en",
+  "cover_ms": 1500,
+  "en": {
+    "video": "b575d5d7-32ef-4a84-9200-e3a96666ad52.mp4",
+    "title": "Grandma's Rule #1: never answer if someone calls your name from the roof 🏠",
+    "text": "Grandma had one rule: if someone calls your name from the roof at night, you don't answer. Omar answered 😨 Would you? Comment YES or NO",
+    "tags": {
+      "instagram": "#scarystories #horror #creepytexts #scary #grandmasrules",
+      "tiktok": "#scarystories #horror #creepytexts #scary #grandmasrules",
+      "youtube": "#scarystories #horror #grandmasrules"
+    },
+    "at": "2026-12-22T15:30:00-08:00",
+    "platforms": [
+      "tiktok"
+    ],
+    "ig_direct": true
+  }
 }
