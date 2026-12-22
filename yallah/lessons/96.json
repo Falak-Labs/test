@@ -46,7 +46,7 @@
  "ma": {
   "hook": [
    [
-    "Bghiti taxi w ma 3raftch tkellmo? Kifach tsewwel?",
+    "Bghiti taxi, ma 3raftch tkellmo? Kifach tsewwel?",
     "بغيتي طاكسي وما عرفتيش تكلمو؟ كِيفاش تسَوّل؟",
     "Need a taxi and don't know how to call one? How do you ask?"
    ]
@@ -85,7 +85,7 @@
  "pa": {
   "hook": [
    [
-    "Biddak taxi w ma 3arafit tekellmo? Kif bitis2al?",
+    "Biddak taxi, ma 3arafit tekellmo? Kif bitis2al?",
     "بِدّك تاكسي وما عرفت تكلّمه؟ كيف بِتِسأل؟",
     "Need a taxi and don't know how to call one? How do you ask?"
    ]

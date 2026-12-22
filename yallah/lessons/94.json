@@ -46,8 +46,8 @@
  "ma": {
   "hook": [
    [
-    "Mrid w bghiti tji l-farmasyan? Kifach tsewwel?",
-    "مْريض وبغيتي تْجيب الدّوا؟ كِيفاش تسَوّل؟",
+    "Mrid w bghiti dwa? Kifach tsewwel?",
+    "مريض، وبغيتي تجيب الدوا؟ كيفاش تسوّل؟",
     "Feeling sick and need medicine? How do you ask?"
    ]
   ],
@@ -85,7 +85,7 @@
  "pa": {
   "hook": [
    [
-    "Ta3bane w bidak tjib id-dawa? Kif bitis2al?",
+    "Ta3bane w bidak dawa? Kif bitis2al?",
     "تعبان وبِدّك تِجيب الدّوا؟ كيف بِتِسأل؟",
     "Feeling sick and need medicine? How do you ask?"
    ]

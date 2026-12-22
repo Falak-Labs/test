@@ -1,0 +1,7 @@
+# Yallah Say, episode 96: the pupils' English lines that both dialects share (hard word: Can you call a taxi for me, please?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Can you call... a taxi... for me... please?
+L | p02k | Can you call a taxi for me, please?
+A | p03k | Can you call a taxi for me, please?
+L | p04k | A taxi, please!
+A | p05k | Sure, I'll call one now.
