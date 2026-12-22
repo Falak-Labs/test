@@ -1,0 +1,41 @@
+{
+ "lesson": "96",
+ "dialect": "pa",
+ "file": "yallah-say-pa-ep96.mp4",
+ "ok": false,
+ "problems": [
+  "page failed: sticker fe:car is not in the kit: add it with kit/tools/sticker.py"
+ ],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "14 beats, 7 voice lines, 160 characters"
+   ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "sticker fe:car is not in the kit: add it with kit/tools/sticker.py"
+   ]
+  }
+ },
+ "voice_lines": {
+  "own": {
+   "folder": "darija/voice/pa96",
+   "lines": 7,
+   "characters": 160
+  },
+  "kids": {
+   "folder": "darija/voice/kids96",
+   "lines": 5,
+   "characters": 152
+  },
+  "kidscommon": {
+   "folder": "darija/voice/kidscommon",
+   "lines": 2,
+   "characters": 22
+  }
+ },
+ "seconds": 0.2
+}
