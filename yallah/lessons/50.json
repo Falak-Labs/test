@@ -1,0 +1,170 @@
+{
+ "title": "Time",
+ "slow_take": true,
+ "word": {
+  "full": "Autumn",
+  "parts": [
+   "Au",
+   "tumn"
+  ],
+  "say": [
+   "AW",
+   "tum"
+  ],
+  "tts": [
+   "Aw",
+   "tum"
+  ],
+  "slow": "Aw... tum.",
+  "mean": "الخريف",
+  "ar": {
+   "ma": "أوتم",
+   "pa": "أوتم"
+  }
+ },
+ "en": [
+  [
+   "It is getting cold.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I love the leaves.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Let's go for a walk.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Look at the colours!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Autumn",
+  "mark": [
+   5,
+   6
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Autumn wla Autum? Ayya s7i7a? Bqa 7ta l-akhir!",
+    "Autumn ولا Autum؟ أنهي صحيحة؟ بقا حتى للآخر!",
+    "Autumn or Autum? Which one is right? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الخريف",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bda kaybrd.",
+    "بدا كيبرد."
+   ],
+   [
+    "Kan7ab l-wraq.",
+    "كنحب الورق."
+   ],
+   [
+    "Yallah ntmchaw.",
+    "يالله نتمشاو."
+   ],
+   [
+    "Chouf l-alwan!",
+    "شوف الألوان!"
+   ],
+   [
+    "Nhar zwin!",
+    "نهار زوين!"
+   ]
+  ],
+  "ph5": [
+   "What a beautiful day!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "Autumn is my favourite season.",
+   "hot": [
+    0
+   ],
+   "dz": "Autumn howa fsli lmofadal.",
+   "ar": "الخريف هو فصلي المفضل."
+  },
+  "ah": [
+   "أو",
+   "تم"
+  ],
+  "mean": "الخريف",
+  "hookq": "واش فيها N؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Autumn wala Autum? Ayya wa7de sa7e7a? Dallak la-akher!",
+    "Autumn ولا Autum؟ أي وحدة صحيحة؟ ضلك للآخر!",
+    "Autumn or Autum? Which one is right? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الخريف",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bda yibrod.",
+    "بدا يبرد."
+   ],
+   [
+    "Ba7eb el-waraq.",
+    "بحب الورق."
+   ],
+   [
+    "Yalla nimshi.",
+    "يلا نمشي."
+   ],
+   [
+    "Shuf el-alwan!",
+    "شوف الألوان!"
+   ],
+   [
+    "Yom helu!",
+    "يوم حلو!"
+   ]
+  ],
+  "ph5": [
+   "What a beautiful day!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "Autumn is my favourite season.",
+   "hot": [
+    0
+   ],
+   "dz": "Autumn howe fasli el-mufaddal.",
+   "ar": "الخريف هو فصلي المفضل."
+  },
+  "ah": [
+   "أو",
+   "تم"
+  ],
+  "mean": "الخريف",
+  "hookq": "فيها N؟",
+  "stay": "ضلك للآخر!"
+ }
+}

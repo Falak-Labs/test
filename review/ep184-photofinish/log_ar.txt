@@ -1,0 +1,7 @@
+photofinish_ar_sa: 78.70s, 2361 frames
+cover out/photofinish_ar_sa/cover.png: ['كاميرا خط', 'النهاية'] (frame 0 of the video)
+video done in 260s
+audio done
+final out/photofinish_ar_sa/photofinish_ar_sa_final.mp4
+QA  duration 78.70s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2361
+QA sheet out/photofinish_ar_sa/qa_sheet.png

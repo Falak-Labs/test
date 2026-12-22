@@ -1,0 +1,104 @@
+{
+ "episode": "v2ens001",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 181,
+ "recorded_this_run": [
+  "c0",
+  "e1",
+  "e2",
+  "e3",
+  "wn",
+  "ws",
+  "ww",
+  "es"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "c0",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Hi! Can I have a coffee with milk, no sugar, please?",
+   "characters": 52,
+   "model": "eleven_v4",
+   "seconds": 3.84
+  },
+  {
+   "id": "e1",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Can I have a coffee, please?",
+   "characters": 28,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  },
+  {
+   "id": "e2",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "With milk, no sugar.",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 2.0
+  },
+  {
+   "id": "e3",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Can I have the check, please?",
+   "characters": 29,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  },
+  {
+   "id": "wn",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "It's not soo-gar.",
+   "characters": 17,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  },
+  {
+   "id": "ws",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Shuh... ger.",
+   "characters": 12,
+   "model": "eleven_v4",
+   "seconds": 2.32
+  },
+  {
+   "id": "ww",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "Sugar.",
+   "characters": 6,
+   "model": "eleven_v4",
+   "seconds": 0.88
+  },
+  {
+   "id": "es",
+   "speaker": "E",
+   "voice": "cgSgspJ2msm6clMCkdW9",
+   "text": "No sugar, please.",
+   "characters": 17,
+   "model": "eleven_v4",
+   "seconds": 1.6
+  }
+ ]
+}

@@ -1,0 +1,232 @@
+{
+ "slug": "ep170-ups",
+ "kit": "ups",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "One computer does not even blink when the power dies.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But a computer needs power every second. So how does it not notice?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So we put a battery in a box between the wall and the computer. That box is called a UPS.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a battery pushes electricity one way, and the wall pushes it back and forth.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So an inverter turns battery power into wall power, and a charger fills the battery.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But if the switch to the battery is slow, the computer goes dark first.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a switch watches the wall and moves the computer to the battery the moment the power dies.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But even a fast switch leaves a tiny gap.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the best kind runs the computer from the battery all the time. The wall only keeps it full.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a tuning fork.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The battery takes over so fast that the computer never feels the gap.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "But a battery only lasts minutes, up to about fifteen. That is enough to save your work and shut down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a UPS yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A UPS cannot beat a blackout. It just gives you time to hit save.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 69.4,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/198",
+   "mix_lines_off": [
+    "L12 1 diff  | But a battery only lasts minutes, up to about 15. That is enough to save your work and shut down."
+   ],
+   "size_mb": 12.6,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "فيه كمبيوتر ما يحس بشي لما تنقطع الكهرباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الكمبيوتر يحتاج كهرباء كل ثانية. طيب، كيف ما يحس؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فنحط بطارية في صندوق بين الجدار والكمبيوتر. هذا الصندوق اسمه يو بي إس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس البطارية تدفع الكهرباء في اتجاه واحد، والجدار يدفعها رايحة جاية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالعاكس يحوّل كهرباء البطارية لكهرباء مثل الجدار، والشاحن يعبّيها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو التبديل للبطارية بطيء، الكمبيوتر يطفي قبل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فمفتاح يراقب الجدار، وينقل الكمبيوتر للبطارية أول ما تنقطع الكهرباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس حتى المفتاح السريع يترك فجوة صغيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فأحسن نوع يشغّل الكمبيوتر من البطارية دايمًا، عشان ما تصير فجوة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الشوكة الرنانة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "ما يحس، لأن البطارية تشتغل قبل ما يلاحظ شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بس البطارية تكفي دقايق، لحد خمس عشرة، تكفيك تحفظ شغلك وتطفّي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت يو بي إس بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "اليو بي إس ما يغلب انقطاع الكهرباء، بس يعطيك وقت تضغط حفظ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.83,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.2,
+   "cover": true
+  }
+ }
+}

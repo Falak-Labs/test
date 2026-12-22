@@ -1,0 +1,47 @@
+{
+ "targets": {
+  "ma.instagram": {
+   "id": "6b19d1f509eb5b8168a17373",
+   "channel": "6b02347bece6dfde5f4e33e8",
+   "service": "instagram",
+   "status": "sent",
+   "dueAt": "2026-12-10T18:31:41.000Z",
+   "planned": "2026-12-10T18:30:00+00:00",
+   "created": "2026-12-09T22:10:57+00:00",
+   "sentAt": "2026-12-10T18:35:38.084Z",
+   "link": "https://www.instagram.com/reel/DgxzyYROv5m/"
+  },
+  "ma.tiktok": {
+   "id": "6b19d1f6317e5b32caf4e835",
+   "channel": "6b0259038541f09ecb5d0742",
+   "service": "tiktok",
+   "status": "error",
+   "dueAt": "2026-12-10T18:31:56.000Z",
+   "planned": "2026-12-10T18:30:00+00:00",
+   "created": "2026-12-09T22:10:57+00:00",
+   "error": "{'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}"
+  },
+  "pa.instagram": {
+   "id": "6b19d1f7658bb36a5f69fabc",
+   "channel": "6b0255998541f09ecb5cf287",
+   "service": "instagram",
+   "status": "sent",
+   "dueAt": "2026-12-10T16:02:46.000Z",
+   "planned": "2026-12-10T18:00:00+02:00",
+   "created": "2026-12-09T22:10:57+00:00",
+   "sentAt": "2026-12-10T16:12:51.817Z",
+   "link": "https://www.instagram.com/reel/DgxjeQAzZr8/"
+  },
+  "pa.tiktok": {
+   "id": "6b19d1f8658bb36a5f69fada",
+   "channel": "6b0256a78541f09ecb5cf94e",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-10T16:01:05.000Z",
+   "planned": "2026-12-10T18:00:00+02:00",
+   "created": "2026-12-09T22:10:57+00:00",
+   "sentAt": "2026-12-10T16:10:43.253Z",
+   "link": "https://www.tiktok.com/@yallahsaypa/video/7717708266905570574"
+  }
+ }
+}

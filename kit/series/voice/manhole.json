@@ -1,0 +1,1143 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 66.338,
+ "words": 204,
+ "words_per_sec": 3.08,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.398,
+   "text": "A round manhole cover can never fall into its own hole.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.099
+    },
+    {
+     "w": "round",
+     "start": 0.179,
+     "end": 0.419
+    },
+    {
+     "w": "manhole",
+     "start": 0.499,
+     "end": 0.899
+    },
+    {
+     "w": "cover",
+     "start": 0.979,
+     "end": 1.299
+    },
+    {
+     "w": "can",
+     "start": 1.379,
+     "end": 1.619
+    },
+    {
+     "w": "never",
+     "start": 1.699,
+     "end": 1.939
+    },
+    {
+     "w": "fall",
+     "start": 2.019,
+     "end": 2.259
+    },
+    {
+     "w": "into",
+     "start": 2.339,
+     "end": 2.499
+    },
+    {
+     "w": "its",
+     "start": 2.579,
+     "end": 2.659
+    },
+    {
+     "w": "own",
+     "start": 2.739,
+     "end": 2.899
+    },
+    {
+     "w": "hole.",
+     "start": 2.979,
+     "end": 3.539
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.748,
+   "end": 7.149,
+   "text": "A square one can. So why is a circle safe?",
+   "words": [
+    {
+     "w": "A",
+     "start": 3.748,
+     "end": 3.9
+    },
+    {
+     "w": "square",
+     "start": 4.1,
+     "end": 4.3
+    },
+    {
+     "w": "one",
+     "start": 4.38,
+     "end": 4.54
+    },
+    {
+     "w": "can.",
+     "start": 4.62,
+     "end": 5.28
+    },
+    {
+     "w": "So",
+     "start": 5.52,
+     "end": 5.76
+    },
+    {
+     "w": "why",
+     "start": 5.84,
+     "end": 5.92
+    },
+    {
+     "w": "is",
+     "start": 6.0,
+     "end": 6.08
+    },
+    {
+     "w": "a",
+     "start": 6.16,
+     "end": 6.24
+    },
+    {
+     "w": "circle",
+     "start": 6.32,
+     "end": 6.64
+    },
+    {
+     "w": "safe?",
+     "start": 6.72,
+     "end": 7.36
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.499,
+   "end": 13.851,
+   "text": "A square drops in along its long diagonal. A circle is the same width every way, so it never can.",
+   "words": [
+    {
+     "w": "A",
+     "start": 7.499,
+     "end": 7.572
+    },
+    {
+     "w": "square",
+     "start": 7.652,
+     "end": 7.972
+    },
+    {
+     "w": "drops",
+     "start": 8.052,
+     "end": 8.372
+    },
+    {
+     "w": "in",
+     "start": 8.492,
+     "end": 8.612
+    },
+    {
+     "w": "along",
+     "start": 8.772,
+     "end": 8.932
+    },
+    {
+     "w": "its",
+     "start": 9.012,
+     "end": 9.092
+    },
+    {
+     "w": "long",
+     "start": 9.172,
+     "end": 9.412
+    },
+    {
+     "w": "diagonal.",
+     "start": 9.492,
+     "end": 10.302
+    },
+    {
+     "w": "A",
+     "start": 10.382,
+     "end": 10.462
+    },
+    {
+     "w": "circle",
+     "start": 10.662,
+     "end": 10.862
+    },
+    {
+     "w": "is",
+     "start": 10.942,
+     "end": 11.022
+    },
+    {
+     "w": "the",
+     "start": 11.102,
+     "end": 11.182
+    },
+    {
+     "w": "same",
+     "start": 11.302,
+     "end": 11.422
+    },
+    {
+     "w": "width",
+     "start": 11.502,
+     "end": 11.822
+    },
+    {
+     "w": "every",
+     "start": 11.902,
+     "end": 12.142
+    },
+    {
+     "w": "way,",
+     "start": 12.222,
+     "end": 12.702
+    },
+    {
+     "w": "so",
+     "start": 12.822,
+     "end": 12.942
+    },
+    {
+     "w": "it",
+     "start": 13.022,
+     "end": 13.102
+    },
+    {
+     "w": "never",
+     "start": 13.182,
+     "end": 13.422
+    },
+    {
+     "w": "can.",
+     "start": 13.582,
+     "end": 13.982
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.201,
+   "end": 18.903,
+   "text": "But an iron lid can weigh as much as a grown man. How can one worker move it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.201,
+     "end": 14.332
+    },
+    {
+     "w": "an",
+     "start": 14.412,
+     "end": 14.492
+    },
+    {
+     "w": "iron",
+     "start": 14.652,
+     "end": 14.892
+    },
+    {
+     "w": "lid",
+     "start": 15.052,
+     "end": 15.292
+    },
+    {
+     "w": "can",
+     "start": 15.372,
+     "end": 15.452
+    },
+    {
+     "w": "weigh",
+     "start": 15.532,
+     "end": 15.612
+    },
+    {
+     "w": "as",
+     "start": 15.692,
+     "end": 15.852
+    },
+    {
+     "w": "much",
+     "start": 15.932,
+     "end": 16.012
+    },
+    {
+     "w": "as",
+     "start": 16.052,
+     "end": 16.092
+    },
+    {
+     "w": "a",
+     "start": 16.172,
+     "end": 16.252
+    },
+    {
+     "w": "grown",
+     "start": 16.332,
+     "end": 16.652
+    },
+    {
+     "w": "man.",
+     "start": 16.852,
+     "end": 17.312
+    },
+    {
+     "w": "How",
+     "start": 17.392,
+     "end": 17.472
+    },
+    {
+     "w": "can",
+     "start": 17.552,
+     "end": 17.712
+    },
+    {
+     "w": "one",
+     "start": 17.792,
+     "end": 17.952
+    },
+    {
+     "w": "worker",
+     "start": 18.032,
+     "end": 18.352
+    },
+    {
+     "w": "move",
+     "start": 18.432,
+     "end": 18.592
+    },
+    {
+     "w": "it?",
+     "start": 18.672,
+     "end": 19.072
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.253,
+   "end": 23.113,
+   "text": "He rolls it on its edge like a wheel, because a circle rolls straight.",
+   "words": [
+    {
+     "w": "He",
+     "start": 19.253,
+     "end": 19.383
+    },
+    {
+     "w": "rolls",
+     "start": 19.464,
+     "end": 19.624
+    },
+    {
+     "w": "it",
+     "start": 19.703,
+     "end": 19.784
+    },
+    {
+     "w": "on",
+     "start": 19.823,
+     "end": 19.863
+    },
+    {
+     "w": "its",
+     "start": 19.944,
+     "end": 20.104
+    },
+    {
+     "w": "edge",
+     "start": 20.183,
+     "end": 20.424
+    },
+    {
+     "w": "like",
+     "start": 20.503,
+     "end": 20.584
+    },
+    {
+     "w": "a",
+     "start": 20.624,
+     "end": 20.663
+    },
+    {
+     "w": "wheel,",
+     "start": 20.744,
+     "end": 21.383
+    },
+    {
+     "w": "because",
+     "start": 21.503,
+     "end": 21.624
+    },
+    {
+     "w": "a",
+     "start": 21.703,
+     "end": 21.784
+    },
+    {
+     "w": "circle",
+     "start": 21.983,
+     "end": 22.183
+    },
+    {
+     "w": "rolls",
+     "start": 22.264,
+     "end": 22.584
+    },
+    {
+     "w": "straight.",
+     "start": 22.823,
+     "end": 23.304
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 23.463,
+   "end": 27.787,
+   "text": "Trucks drive over it all day. What keeps it from cracking or jumping out?",
+   "words": [
+    {
+     "w": "Trucks",
+     "start": 23.463,
+     "end": 23.764
+    },
+    {
+     "w": "drive",
+     "start": 23.844,
+     "end": 24.084
+    },
+    {
+     "w": "over",
+     "start": 24.204,
+     "end": 24.324
+    },
+    {
+     "w": "it",
+     "start": 24.444,
+     "end": 24.564
+    },
+    {
+     "w": "all",
+     "start": 24.684,
+     "end": 24.804
+    },
+    {
+     "w": "day.",
+     "start": 24.884,
+     "end": 25.433
+    },
+    {
+     "w": "What",
+     "start": 25.544,
+     "end": 25.704
+    },
+    {
+     "w": "keeps",
+     "start": 25.784,
+     "end": 25.944
+    },
+    {
+     "w": "it",
+     "start": 25.984,
+     "end": 26.024
+    },
+    {
+     "w": "from",
+     "start": 26.104,
+     "end": 26.184
+    },
+    {
+     "w": "cracking",
+     "start": 26.344,
+     "end": 26.824
+    },
+    {
+     "w": "or",
+     "start": 26.904,
+     "end": 26.984
+    },
+    {
+     "w": "jumping",
+     "start": 27.144,
+     "end": 27.384
+    },
+    {
+     "w": "out?",
+     "start": 27.464,
+     "end": 27.944
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.137,
+   "end": 32.381,
+   "text": "It is thick cast iron on a ring that carries the weight, so it stays put.",
+   "words": [
+    {
+     "w": "It",
+     "start": 28.137,
+     "end": 28.238
+    },
+    {
+     "w": "is",
+     "start": 28.318,
+     "end": 28.398
+    },
+    {
+     "w": "thick",
+     "start": 28.558,
+     "end": 28.798
+    },
+    {
+     "w": "cast",
+     "start": 28.878,
+     "end": 29.198
+    },
+    {
+     "w": "iron",
+     "start": 29.278,
+     "end": 29.598
+    },
+    {
+     "w": "on",
+     "start": 29.678,
+     "end": 29.758
+    },
+    {
+     "w": "a",
+     "start": 29.798,
+     "end": 29.838
+    },
+    {
+     "w": "ring",
+     "start": 29.918,
+     "end": 30.238
+    },
+    {
+     "w": "that",
+     "start": 30.318,
+     "end": 30.398
+    },
+    {
+     "w": "carries",
+     "start": 30.478,
+     "end": 30.798
+    },
+    {
+     "w": "the",
+     "start": 30.838,
+     "end": 30.878
+    },
+    {
+     "w": "weight,",
+     "start": 30.958,
+     "end": 31.438
+    },
+    {
+     "w": "so",
+     "start": 31.518,
+     "end": 31.598
+    },
+    {
+     "w": "it",
+     "start": 31.638,
+     "end": 31.678
+    },
+    {
+     "w": "stays",
+     "start": 31.758,
+     "end": 31.998
+    },
+    {
+     "w": "put.",
+     "start": 32.078,
+     "end": 32.558
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.731,
+   "end": 36.805,
+   "text": "But wet iron is slippery. What keeps shoes and tires from sliding?",
+   "words": [
+    {
+     "w": "But",
+     "start": 32.731,
+     "end": 32.887
+    },
+    {
+     "w": "wet",
+     "start": 32.967,
+     "end": 33.207
+    },
+    {
+     "w": "iron",
+     "start": 33.287,
+     "end": 33.527
+    },
+    {
+     "w": "is",
+     "start": 33.607,
+     "end": 33.767
+    },
+    {
+     "w": "slippery.",
+     "start": 33.847,
+     "end": 34.497
+    },
+    {
+     "w": "What",
+     "start": 34.577,
+     "end": 34.737
+    },
+    {
+     "w": "keeps",
+     "start": 34.817,
+     "end": 35.057
+    },
+    {
+     "w": "shoes",
+     "start": 35.137,
+     "end": 35.457
+    },
+    {
+     "w": "and",
+     "start": 35.497,
+     "end": 35.537
+    },
+    {
+     "w": "tires",
+     "start": 35.617,
+     "end": 36.017
+    },
+    {
+     "w": "from",
+     "start": 36.097,
+     "end": 36.177
+    },
+    {
+     "w": "sliding?",
+     "start": 36.257,
+     "end": 36.977
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 37.155,
+   "end": 41.823,
+   "text": "Raised lines on top grip them, because the water runs away between the lines.",
+   "words": [
+    {
+     "w": "Raised",
+     "start": 37.155,
+     "end": 37.555
+    },
+    {
+     "w": "lines",
+     "start": 37.635,
+     "end": 37.875
+    },
+    {
+     "w": "on",
+     "start": 37.915,
+     "end": 37.955
+    },
+    {
+     "w": "top",
+     "start": 38.115,
+     "end": 38.435
+    },
+    {
+     "w": "grip",
+     "start": 38.595,
+     "end": 38.835
+    },
+    {
+     "w": "them,",
+     "start": 38.915,
+     "end": 39.315
+    },
+    {
+     "w": "because",
+     "start": 39.435,
+     "end": 39.555
+    },
+    {
+     "w": "the",
+     "start": 39.595,
+     "end": 39.635
+    },
+    {
+     "w": "water",
+     "start": 39.715,
+     "end": 39.955
+    },
+    {
+     "w": "runs",
+     "start": 40.035,
+     "end": 40.275
+    },
+    {
+     "w": "away",
+     "start": 40.475,
+     "end": 40.675
+    },
+    {
+     "w": "between",
+     "start": 40.755,
+     "end": 41.075
+    },
+    {
+     "w": "the",
+     "start": 41.115,
+     "end": 41.155
+    },
+    {
+     "w": "lines.",
+     "start": 41.235,
+     "end": 41.955
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 42.173,
+   "end": 46.398,
+   "text": "Follow along, because next we are building a parachute with a hole in the top.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 42.173,
+     "end": 42.416
+    },
+    {
+     "w": "along,",
+     "start": 42.656,
+     "end": 43.056
+    },
+    {
+     "w": "because",
+     "start": 43.216,
+     "end": 43.376
+    },
+    {
+     "w": "next",
+     "start": 43.456,
+     "end": 43.856
+    },
+    {
+     "w": "we",
+     "start": 43.936,
+     "end": 44.016
+    },
+    {
+     "w": "are",
+     "start": 44.096,
+     "end": 44.176
+    },
+    {
+     "w": "building",
+     "start": 44.296,
+     "end": 44.416
+    },
+    {
+     "w": "a",
+     "start": 44.496,
+     "end": 44.576
+    },
+    {
+     "w": "parachute",
+     "start": 44.696,
+     "end": 45.216
+    },
+    {
+     "w": "with",
+     "start": 45.296,
+     "end": 45.376
+    },
+    {
+     "w": "a",
+     "start": 45.416,
+     "end": 45.456
+    },
+    {
+     "w": "hole",
+     "start": 45.616,
+     "end": 45.776
+    },
+    {
+     "w": "in",
+     "start": 45.856,
+     "end": 45.936
+    },
+    {
+     "w": "the",
+     "start": 45.976,
+     "end": 46.016
+    },
+    {
+     "w": "top.",
+     "start": 46.096,
+     "end": 46.576
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.748,
+   "end": 52.709,
+   "text": "A heavy round lid sits on a ring, so it carries trucks, rolls like a wheel and never falls in.",
+   "words": [
+    {
+     "w": "A",
+     "start": 46.748,
+     "end": 46.853
+    },
+    {
+     "w": "heavy",
+     "start": 46.933,
+     "end": 47.173
+    },
+    {
+     "w": "round",
+     "start": 47.253,
+     "end": 47.573
+    },
+    {
+     "w": "lid",
+     "start": 47.653,
+     "end": 47.893
+    },
+    {
+     "w": "sits",
+     "start": 47.973,
+     "end": 48.213
+    },
+    {
+     "w": "on",
+     "start": 48.253,
+     "end": 48.293
+    },
+    {
+     "w": "a",
+     "start": 48.373,
+     "end": 48.413
+    },
+    {
+     "w": "ring,",
+     "start": 48.453,
+     "end": 49.013
+    },
+    {
+     "w": "so",
+     "start": 49.093,
+     "end": 49.173
+    },
+    {
+     "w": "it",
+     "start": 49.213,
+     "end": 49.253
+    },
+    {
+     "w": "carries",
+     "start": 49.333,
+     "end": 49.653
+    },
+    {
+     "w": "trucks,",
+     "start": 49.733,
+     "end": 50.373
+    },
+    {
+     "w": "rolls",
+     "start": 50.453,
+     "end": 50.693
+    },
+    {
+     "w": "like",
+     "start": 50.773,
+     "end": 50.853
+    },
+    {
+     "w": "a",
+     "start": 50.933,
+     "end": 50.973
+    },
+    {
+     "w": "wheel",
+     "start": 51.013,
+     "end": 51.333
+    },
+    {
+     "w": "and",
+     "start": 51.493,
+     "end": 51.653
+    },
+    {
+     "w": "never",
+     "start": 51.733,
+     "end": 51.973
+    },
+    {
+     "w": "falls",
+     "start": 52.053,
+     "end": 52.373
+    },
+    {
+     "w": "in.",
+     "start": 52.493,
+     "end": 52.933
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 53.059,
+   "end": 58.259,
+   "text": "Most covers are about sixty centimeters wide, and some weigh more than a hundred kilos.",
+   "words": [
+    {
+     "w": "Most",
+     "start": 53.059,
+     "end": 53.379
+    },
+    {
+     "w": "covers",
+     "start": 53.579,
+     "end": 53.779
+    },
+    {
+     "w": "are",
+     "start": 53.819,
+     "end": 53.859
+    },
+    {
+     "w": "about",
+     "start": 53.939,
+     "end": 54.179
+    },
+    {
+     "w": "sixty",
+     "start": 54.339,
+     "end": 54.579
+    },
+    {
+     "w": "centimeters",
+     "start": 54.659,
+     "end": 55.139
+    },
+    {
+     "w": "wide,",
+     "start": 55.299,
+     "end": 55.779
+    },
+    {
+     "w": "and",
+     "start": 55.899,
+     "end": 56.019
+    },
+    {
+     "w": "some",
+     "start": 56.099,
+     "end": 56.339
+    },
+    {
+     "w": "weigh",
+     "start": 56.419,
+     "end": 56.579
+    },
+    {
+     "w": "more",
+     "start": 56.659,
+     "end": 56.739
+    },
+    {
+     "w": "than",
+     "start": 56.819,
+     "end": 56.899
+    },
+    {
+     "w": "a",
+     "start": 56.979,
+     "end": 57.059
+    },
+    {
+     "w": "hundred",
+     "start": 57.139,
+     "end": 57.459
+    },
+    {
+     "w": "kilos.",
+     "start": 57.539,
+     "end": 58.339
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 58.609,
+   "end": 61.671,
+   "text": "And congrats, you just built a manhole cover yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 58.609,
+     "end": 58.742
+    },
+    {
+     "w": "congrats,",
+     "start": 58.822,
+     "end": 59.622
+    },
+    {
+     "w": "you",
+     "start": 59.702,
+     "end": 59.782
+    },
+    {
+     "w": "just",
+     "start": 59.862,
+     "end": 60.022
+    },
+    {
+     "w": "built",
+     "start": 60.102,
+     "end": 60.182
+    },
+    {
+     "w": "a",
+     "start": 60.262,
+     "end": 60.342
+    },
+    {
+     "w": "manhole",
+     "start": 60.462,
+     "end": 60.742
+    },
+    {
+     "w": "cover",
+     "start": 60.862,
+     "end": 60.982
+    },
+    {
+     "w": "yourself.",
+     "start": 61.062,
+     "end": 61.862
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 62.021,
+   "end": 66.338,
+   "text": "It can never fall in, but it still clunks every time a truck drives over it.",
+   "words": [
+    {
+     "w": "It",
+     "start": 62.021,
+     "end": 62.181
+    },
+    {
+     "w": "can",
+     "start": 62.301,
+     "end": 62.421
+    },
+    {
+     "w": "never",
+     "start": 62.541,
+     "end": 62.661
+    },
+    {
+     "w": "fall",
+     "start": 62.741,
+     "end": 62.981
+    },
+    {
+     "w": "in,",
+     "start": 63.061,
+     "end": 63.541
+    },
+    {
+     "w": "but",
+     "start": 63.581,
+     "end": 63.621
+    },
+    {
+     "w": "it",
+     "start": 63.701,
+     "end": 63.781
+    },
+    {
+     "w": "still",
+     "start": 63.941,
+     "end": 64.101
+    },
+    {
+     "w": "clunks",
+     "start": 64.181,
+     "end": 64.661
+    },
+    {
+     "w": "every",
+     "start": 64.741,
+     "end": 64.981
+    },
+    {
+     "w": "time",
+     "start": 65.061,
+     "end": 65.141
+    },
+    {
+     "w": "a",
+     "start": 65.221,
+     "end": 65.301
+    },
+    {
+     "w": "truck",
+     "start": 65.421,
+     "end": 65.541
+    },
+    {
+     "w": "drives",
+     "start": 65.621,
+     "end": 65.861
+    },
+    {
+     "w": "over",
+     "start": 65.941,
+     "end": 66.101
+    },
+    {
+     "w": "it.",
+     "start": 66.181,
+     "end": 66.581
+    }
+   ]
+  }
+ ]
+}

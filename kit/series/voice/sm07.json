@@ -1,0 +1,870 @@
+{
+ "voice": "elevenlabs:2LxhCRvenFtT95JOekmF",
+ "model": "eleven_v4",
+ "tempo": 1.1139,
+ "gap": 0.35,
+ "duration": 54.342,
+ "words": 159,
+ "words_per_sec": 2.93,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.912,
+   "text": "No hands. No ice. No broom.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.14,
+     "end": 0.284
+    },
+    {
+     "w": "hands.",
+     "start": 0.356,
+     "end": 1.002
+    },
+    {
+     "w": "No",
+     "start": 1.146,
+     "end": 1.289
+    },
+    {
+     "w": "ice.",
+     "start": 1.433,
+     "end": 1.936
+    },
+    {
+     "w": "No",
+     "start": 2.079,
+     "end": 2.223
+    },
+    {
+     "w": "broom.",
+     "start": 2.295,
+     "end": 2.941
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.227,
+   "end": 7.625,
+   "text": "Just you, and four fights with your chores that you are not supposed to win.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.514,
+     "end": 3.729
+    },
+    {
+     "w": "you,",
+     "start": 3.873,
+     "end": 4.304
+    },
+    {
+     "w": "and",
+     "start": 4.492,
+     "end": 4.636
+    },
+    {
+     "w": "four",
+     "start": 4.78,
+     "end": 4.995
+    },
+    {
+     "w": "fights",
+     "start": 5.067,
+     "end": 5.282
+    },
+    {
+     "w": "with",
+     "start": 5.354,
+     "end": 5.426
+    },
+    {
+     "w": "your",
+     "start": 5.498,
+     "end": 5.641
+    },
+    {
+     "w": "chores",
+     "start": 5.713,
+     "end": 5.929
+    },
+    {
+     "w": "that",
+     "start": 6.001,
+     "end": 6.072
+    },
+    {
+     "w": "you",
+     "start": 6.144,
+     "end": 6.216
+    },
+    {
+     "w": "are",
+     "start": 6.324,
+     "end": 6.431
+    },
+    {
+     "w": "not",
+     "start": 6.503,
+     "end": 6.719
+    },
+    {
+     "w": "supposed",
+     "start": 6.791,
+     "end": 7.078
+    },
+    {
+     "w": "to",
+     "start": 7.15,
+     "end": 7.221
+    },
+    {
+     "w": "win.",
+     "start": 7.365,
+     "end": 7.796
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.939,
+   "end": 11.528,
+   "text": "Win all four, and congrats, you just beat your chores.",
+   "words": [
+    {
+     "w": "Win",
+     "start": 8.183,
+     "end": 8.226
+    },
+    {
+     "w": "all",
+     "start": 8.298,
+     "end": 8.513
+    },
+    {
+     "w": "four,",
+     "start": 8.585,
+     "end": 8.98
+    },
+    {
+     "w": "and",
+     "start": 9.088,
+     "end": 9.232
+    },
+    {
+     "w": "congrats,",
+     "start": 9.339,
+     "end": 10.022
+    },
+    {
+     "w": "you",
+     "start": 10.165,
+     "end": 10.309
+    },
+    {
+     "w": "just",
+     "start": 10.381,
+     "end": 10.524
+    },
+    {
+     "w": "beat",
+     "start": 10.596,
+     "end": 10.668
+    },
+    {
+     "w": "your",
+     "start": 10.74,
+     "end": 10.883
+    },
+    {
+     "w": "chores.",
+     "start": 10.991,
+     "end": 11.602
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.842,
+   "end": 19.583,
+   "text": "Level one. The dinner table. A big dinner is over, and washing it all by hand can send up to a hundred liters down the drain.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.981,
+     "end": 12.197
+    },
+    {
+     "w": "one.",
+     "start": 12.34,
+     "end": 12.803
+    },
+    {
+     "w": "The",
+     "start": 12.951,
+     "end": 13.023
+    },
+    {
+     "w": "dinner",
+     "start": 13.095,
+     "end": 13.31
+    },
+    {
+     "w": "table.",
+     "start": 13.382,
+     "end": 13.813
+    },
+    {
+     "w": "A",
+     "start": 13.965,
+     "end": 14.037
+    },
+    {
+     "w": "big",
+     "start": 14.253,
+     "end": 14.468
+    },
+    {
+     "w": "dinner",
+     "start": 14.54,
+     "end": 14.755
+    },
+    {
+     "w": "is",
+     "start": 14.827,
+     "end": 14.899
+    },
+    {
+     "w": "over,",
+     "start": 14.971,
+     "end": 15.474
+    },
+    {
+     "w": "and",
+     "start": 15.545,
+     "end": 15.617
+    },
+    {
+     "w": "washing",
+     "start": 15.689,
+     "end": 15.976
+    },
+    {
+     "w": "it",
+     "start": 16.012,
+     "end": 16.048
+    },
+    {
+     "w": "all",
+     "start": 16.192,
+     "end": 16.335
+    },
+    {
+     "w": "by",
+     "start": 16.407,
+     "end": 16.551
+    },
+    {
+     "w": "hand",
+     "start": 16.623,
+     "end": 16.91
+    },
+    {
+     "w": "can",
+     "start": 16.982,
+     "end": 17.125
+    },
+    {
+     "w": "send",
+     "start": 17.233,
+     "end": 17.341
+    },
+    {
+     "w": "up",
+     "start": 17.413,
+     "end": 17.485
+    },
+    {
+     "w": "to",
+     "start": 17.556,
+     "end": 17.628
+    },
+    {
+     "w": "a",
+     "start": 17.736,
+     "end": 17.844
+    },
+    {
+     "w": "hundred",
+     "start": 17.915,
+     "end": 18.203
+    },
+    {
+     "w": "liters",
+     "start": 18.346,
+     "end": 18.705
+    },
+    {
+     "w": "down",
+     "start": 18.777,
+     "end": 18.921
+    },
+    {
+     "w": "the",
+     "start": 18.993,
+     "end": 19.065
+    },
+    {
+     "w": "drain.",
+     "start": 19.136,
+     "end": 19.711
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.898,
+   "end": 27.675,
+   "text": "Level two. Wash day. A pile of dirty clothes, and soaking them does nothing, because the dirt hides deep in the threads.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 20.037,
+     "end": 20.252
+    },
+    {
+     "w": "two.",
+     "start": 20.396,
+     "end": 20.926
+    },
+    {
+     "w": "Wash",
+     "start": 21.141,
+     "end": 21.428
+    },
+    {
+     "w": "day.",
+     "start": 21.5,
+     "end": 21.873
+    },
+    {
+     "w": "A",
+     "start": 21.958,
+     "end": 22.03
+    },
+    {
+     "w": "pile",
+     "start": 22.173,
+     "end": 22.461
+    },
+    {
+     "w": "of",
+     "start": 22.533,
+     "end": 22.604
+    },
+    {
+     "w": "dirty",
+     "start": 22.676,
+     "end": 22.892
+    },
+    {
+     "w": "clothes,",
+     "start": 22.963,
+     "end": 23.574
+    },
+    {
+     "w": "and",
+     "start": 23.682,
+     "end": 23.753
+    },
+    {
+     "w": "soaking",
+     "start": 23.897,
+     "end": 24.184
+    },
+    {
+     "w": "them",
+     "start": 24.256,
+     "end": 24.4
+    },
+    {
+     "w": "does",
+     "start": 24.508,
+     "end": 24.615
+    },
+    {
+     "w": "nothing,",
+     "start": 24.831,
+     "end": 25.298
+    },
+    {
+     "w": "because",
+     "start": 25.405,
+     "end": 25.621
+    },
+    {
+     "w": "the",
+     "start": 25.693,
+     "end": 25.764
+    },
+    {
+     "w": "dirt",
+     "start": 25.836,
+     "end": 26.052
+    },
+    {
+     "w": "hides",
+     "start": 26.124,
+     "end": 26.411
+    },
+    {
+     "w": "deep",
+     "start": 26.554,
+     "end": 26.77
+    },
+    {
+     "w": "in",
+     "start": 26.842,
+     "end": 26.914
+    },
+    {
+     "w": "the",
+     "start": 26.949,
+     "end": 26.985
+    },
+    {
+     "w": "threads.",
+     "start": 27.057,
+     "end": 27.775
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.989,
+   "end": 35.066,
+   "text": "Level three. The kitchen. It's a heatwave, the milk is going warm, and there's not a single cube of ice in the house.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 28.126,
+     "end": 28.413
+    },
+    {
+     "w": "three.",
+     "start": 28.556,
+     "end": 29.147
+    },
+    {
+     "w": "The",
+     "start": 29.293,
+     "end": 29.364
+    },
+    {
+     "w": "kitchen.",
+     "start": 29.508,
+     "end": 30.045
+    },
+    {
+     "w": "It's",
+     "start": 30.11,
+     "end": 30.253
+    },
+    {
+     "w": "a",
+     "start": 30.325,
+     "end": 30.469
+    },
+    {
+     "w": "heatwave,",
+     "start": 30.612,
+     "end": 31.277
+    },
+    {
+     "w": "the",
+     "start": 31.348,
+     "end": 31.42
+    },
+    {
+     "w": "milk",
+     "start": 31.456,
+     "end": 31.636
+    },
+    {
+     "w": "is",
+     "start": 31.708,
+     "end": 31.779
+    },
+    {
+     "w": "going",
+     "start": 31.923,
+     "end": 32.067
+    },
+    {
+     "w": "warm,",
+     "start": 32.246,
+     "end": 32.498
+    },
+    {
+     "w": "and",
+     "start": 32.569,
+     "end": 32.641
+    },
+    {
+     "w": "there's",
+     "start": 32.677,
+     "end": 32.857
+    },
+    {
+     "w": "not",
+     "start": 32.928,
+     "end": 33.0
+    },
+    {
+     "w": "a",
+     "start": 33.072,
+     "end": 33.288
+    },
+    {
+     "w": "single",
+     "start": 33.467,
+     "end": 33.647
+    },
+    {
+     "w": "cube",
+     "start": 33.718,
+     "end": 33.862
+    },
+    {
+     "w": "of",
+     "start": 33.934,
+     "end": 34.006
+    },
+    {
+     "w": "ice",
+     "start": 34.078,
+     "end": 34.293
+    },
+    {
+     "w": "in",
+     "start": 34.329,
+     "end": 34.365
+    },
+    {
+     "w": "the",
+     "start": 34.437,
+     "end": 34.508
+    },
+    {
+     "w": "house.",
+     "start": 34.724,
+     "end": 35.155
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 35.38,
+   "end": 42.179,
+   "text": "Final level. The living room. A broom just throws the fine dust into the air, and it lands right back on the carpet.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 35.442,
+     "end": 35.729
+    },
+    {
+     "w": "level.",
+     "start": 35.873,
+     "end": 36.431
+    },
+    {
+     "w": "The",
+     "start": 36.555,
+     "end": 36.627
+    },
+    {
+     "w": "living",
+     "start": 36.699,
+     "end": 36.986
+    },
+    {
+     "w": "room.",
+     "start": 37.058,
+     "end": 37.508
+    },
+    {
+     "w": "A",
+     "start": 37.588,
+     "end": 37.66
+    },
+    {
+     "w": "broom",
+     "start": 37.731,
+     "end": 38.019
+    },
+    {
+     "w": "just",
+     "start": 38.09,
+     "end": 38.234
+    },
+    {
+     "w": "throws",
+     "start": 38.378,
+     "end": 38.737
+    },
+    {
+     "w": "the",
+     "start": 38.809,
+     "end": 38.881
+    },
+    {
+     "w": "fine",
+     "start": 38.952,
+     "end": 39.24
+    },
+    {
+     "w": "dust",
+     "start": 39.311,
+     "end": 39.527
+    },
+    {
+     "w": "into",
+     "start": 39.635,
+     "end": 39.742
+    },
+    {
+     "w": "the",
+     "start": 39.814,
+     "end": 39.886
+    },
+    {
+     "w": "air,",
+     "start": 39.958,
+     "end": 40.281
+    },
+    {
+     "w": "and",
+     "start": 40.389,
+     "end": 40.461
+    },
+    {
+     "w": "it",
+     "start": 40.532,
+     "end": 40.604
+    },
+    {
+     "w": "lands",
+     "start": 40.784,
+     "end": 40.963
+    },
+    {
+     "w": "right",
+     "start": 41.035,
+     "end": 41.251
+    },
+    {
+     "w": "back",
+     "start": 41.358,
+     "end": 41.466
+    },
+    {
+     "w": "on",
+     "start": 41.538,
+     "end": 41.61
+    },
+    {
+     "w": "the",
+     "start": 41.646,
+     "end": 41.681
+    },
+    {
+     "w": "carpet.",
+     "start": 41.753,
+     "end": 42.328
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 42.493,
+   "end": 54.33,
+   "text": "Four levels, and you never lifted a finger. Your hands say thank you. You just beat the dishes, the laundry, the heat and the dust, with enzymes, concrete, a boiling liquid and a tornado.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 42.978,
+     "end": 43.193
+    },
+    {
+     "w": "levels,",
+     "start": 43.337,
+     "end": 43.929
+    },
+    {
+     "w": "and",
+     "start": 44.001,
+     "end": 44.073
+    },
+    {
+     "w": "you",
+     "start": 44.145,
+     "end": 44.217
+    },
+    {
+     "w": "never",
+     "start": 44.432,
+     "end": 44.648
+    },
+    {
+     "w": "lifted",
+     "start": 44.719,
+     "end": 45.007
+    },
+    {
+     "w": "a",
+     "start": 45.043,
+     "end": 45.079
+    },
+    {
+     "w": "finger.",
+     "start": 45.15,
+     "end": 45.581
+    },
+    {
+     "w": "Your",
+     "start": 45.77,
+     "end": 45.913
+    },
+    {
+     "w": "hands",
+     "start": 45.985,
+     "end": 46.273
+    },
+    {
+     "w": "say",
+     "start": 46.344,
+     "end": 46.488
+    },
+    {
+     "w": "thank",
+     "start": 46.632,
+     "end": 46.847
+    },
+    {
+     "w": "you.",
+     "start": 46.919,
+     "end": 47.134
+    },
+    {
+     "w": "You",
+     "start": 47.442,
+     "end": 47.467
+    },
+    {
+     "w": "just",
+     "start": 47.538,
+     "end": 47.61
+    },
+    {
+     "w": "beat",
+     "start": 47.682,
+     "end": 47.826
+    },
+    {
+     "w": "the",
+     "start": 47.897,
+     "end": 47.969
+    },
+    {
+     "w": "dishes,",
+     "start": 48.041,
+     "end": 48.616
+    },
+    {
+     "w": "the",
+     "start": 48.687,
+     "end": 48.759
+    },
+    {
+     "w": "laundry,",
+     "start": 48.831,
+     "end": 49.334
+    },
+    {
+     "w": "the",
+     "start": 49.406,
+     "end": 49.478
+    },
+    {
+     "w": "heat",
+     "start": 49.549,
+     "end": 49.765
+    },
+    {
+     "w": "and",
+     "start": 49.908,
+     "end": 50.052
+    },
+    {
+     "w": "the",
+     "start": 50.124,
+     "end": 50.196
+    },
+    {
+     "w": "dust,",
+     "start": 50.268,
+     "end": 50.663
+    },
+    {
+     "w": "with",
+     "start": 50.77,
+     "end": 50.914
+    },
+    {
+     "w": "enzymes,",
+     "start": 50.986,
+     "end": 51.632
+    },
+    {
+     "w": "concrete,",
+     "start": 51.704,
+     "end": 52.314
+    },
+    {
+     "w": "a",
+     "start": 52.422,
+     "end": 52.494
+    },
+    {
+     "w": "boiling",
+     "start": 52.566,
+     "end": 52.853
+    },
+    {
+     "w": "liquid",
+     "start": 52.925,
+     "end": 53.212
+    },
+    {
+     "w": "and",
+     "start": 53.356,
+     "end": 53.499
+    },
+    {
+     "w": "a",
+     "start": 53.571,
+     "end": 53.643
+    },
+    {
+     "w": "tornado.",
+     "start": 53.679,
+     "end": 54.433
+    }
+   ]
+  }
+ ]
+}

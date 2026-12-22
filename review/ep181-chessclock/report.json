@@ -1,0 +1,237 @@
+{
+ "slug": "ep181-chessclock",
+ "kit": "chessclock",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A chess clock has two faces and only one ever runs.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Without a limit, a game could last forever. So how do you share time fairly?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So people timed games with sandglasses, small glasses where sand runs down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a sandglass keeps running. It cannot stop for one player and start for the other.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So each player got a clock, and tournaments started to use mechanical ones.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But if both clocks run, a player loses time while the other player thinks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So in eighteen eighty-three, a tournament used the first double-sided clock. Press your button, and yours stops while theirs starts.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But when time runs low, players rush, and one slip can lose the game.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So modern clocks can add a few seconds after every move.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a steady camera.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Each player gets their own clock, and only one runs at a time, so you only spend time on your turn.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In this year's world title match, each player gets two hours for the first forty moves. Then they get thirty more minutes, plus thirty seconds a move.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a chess clock yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A chess clock never plays a move, yet it wins every argument about time.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.63,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "12/209",
+   "mix_lines_off": [
+    "L 1 1 diff  | A chest clock has two faces and only one ever runs.",
+    "L 3 2 diff  | So, people timed games with sand glasses. Small glasses where sand runs down.",
+    "L 4 2 diff  | But a sand glass keeps running. It cannot stop for one player and start for the other.",
+    "L 7 3 diff  | So, in 1883, a tournament used the first double-sided clock. Press your button and yours stops while theirs starts.",
+    "L12 3 diff  | In this year's World Title match, each player gets two hours for the first 40 moves. Then, they get 30 more minutes, plus 30 seconds a move.",
+    "L13 1 diff  | And congrats, you just built a chest clock yourself."
+   ],
+   "size_mb": 11.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "ساعة الشطرنج لها وجهين وما يشتغل إلا واحد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بدون حد، اللعبة تطول للأبد. كيف نقسم الوقت بالعدل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فبدأ الناس يقيسون الوقت بساعة رملية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الرمل ما يتوقف، عشان كذا ما تقدر توقفه لواحد وتشغله للثاني.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فصار لكل لاعب ساعة ميكانيكية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس لو الساعتين شغالتين، يخسر اللاعب وقته عشان الثاني يفكر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فسنة ألف وثمانمية وثلاثة وثمانين، ظهرت أول ساعة بوجهين. تضغط زرّك، فتوقف ساعتك وتشتغل ساعته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس لما يقل الوقت، يستعجل اللاعب، وغلطة وحدة تخسره.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالساعات الحديثة تزيد كم ثانية بعد كل نقلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كاميرا ثابتة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "ساعة الشطرنج تعطي كل لاعب ساعة، وواحدة بس تمشي. فما تصرف وقتك إلا في دورك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "في بطولة العالم هذا العام: مية وعشرين دقيقة لأول أربعين نقلة. وبعدها ثلاثين دقيقة، وثلاثين ثانية لكل نقلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت ساعة شطرنج بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ساعة الشطرنج ما تلعب نقلة، ومع كذا تكسب كل نقاش عن الوقت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.57,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.4,
+   "cover": true
+  }
+ }
+}

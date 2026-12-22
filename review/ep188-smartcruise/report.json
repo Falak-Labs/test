@@ -1,0 +1,235 @@
+{
+ "slug": "ep188-smartcruise",
+ "kit": "smartcruise",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "This car brakes by itself while nobody touches the pedal.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "The car ahead is slower. So how does a car keep its distance by itself?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the driver picks a speed and a gap: close, medium or far.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the car cannot see the car ahead.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a radar in the front sends a radio wave and times the echo. That gives the gap and how fast it closes.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But now the gap is shrinking. The car ahead slowed down.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the car eases off the engine, and brakes if it needs to, until the gap is back.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But then the road clears, and the car is still crawling.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So it speeds back up to the speed the driver picked. Some even stop and go in traffic.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a movie trick that makes a scene feel dizzy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Adaptive cruise control times a radio echo off the car ahead, then eases off or speeds up to keep the gap.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Many of these radar waves wiggle seventy-seven billion times a second. It came to cars in the nineteen nineties, and the driver still watches the road.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built adaptive cruise control yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It is the one driver on the road who never tailgates.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.43,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "8/211",
+   "mix_lines_off": [
+    "L 1 1 diff  | This car breaks by itself while nobody touches the pedal.",
+    "L 7 1 diff  | So the car eases off the engine and breaks if it needs to until the gap is back.",
+    "L10 2 diff  | Follow along, because next, we're building a movie trick that makes a scene feel dizzy.",
+    "L12 4 diff  | Many of these radar waves wiggle 77 billion times a second. It came to cars in the 1990s, and the driver still watches the road."
+   ],
+   "size_mb": 12.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "السيارة هذي تفرمل لحالها ومحد لمس الدواسة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "السواق حط سرعة، بس اللي قدامه أبطأ. طيب، كيف تحافظ السيارة على المسافة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالسواق يختار سرعة ومسافة: قريبة، متوسطة، أو بعيدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس السيارة ما تشوف اللي قدامها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فرادار في الصدام يرسل موجة راديو، ويحسب كم تاخذ عشان ترجع، وكذا يعرف المسافة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس المسافة تقصر، لأن اللي قدام هدّى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالسيارة تخفف البنزين، وتفرمل لو احتاجت، لحد ما ترجع المسافة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس بعدين الطريق يفضى، والسيارة لسا تمشي ببطء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فترجع تسرع لحد السرعة اللي اختارها السواق. وبعضها يوقف ويمشي في الزحمة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني حركة أفلام تخلي المشهد يدوّخ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "مثبت السرعة الذكي يحسب صدى الراديو من اللي قدام، ويخفف أو يسرع عشان المسافة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "كثير منها موجته تهتز سبعة وسبعين مليار مرة في الثانية. ودخل السيارات في التسعينات، والسواق لازم ينتبه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت مثبت السرعة الذكي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "هو السواق الوحيد اللي عمره ما يلصق في اللي قدامه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.47,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.0,
+   "cover": true
+  }
+ }
+}

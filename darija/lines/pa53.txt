@@ -1,0 +1,12 @@
+# Yallah Say, episode 53 (pa): five phrases, quiz, hard word (Scissors) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Scissors فيها 8 حروف بس 5 أصوات! ضلك للآخر!
+T | p01t | بدي مقص.
+T | p02t | وين هنن؟
+T | p03t | قص الورقة.
+T | p04t | خلي بالك!
+T | p05t | شكرا!
+T | tw | Scissors.
+T | w6 | Good job! Scissors!
+T | v2 | بقص الورقة بالمقص.
+T | Tsl | Siz... erz.

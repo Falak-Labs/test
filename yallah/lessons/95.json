@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Paying by card",
+ "word": {
+  "full": "Can I pay by card, please?",
+  "parts": [
+   "Can I pay",
+   "by card,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I pay by card, please?",
+   "A",
+   "fe:star",
+   {
+    "tts": "Can I pay... by card... please?"
+   }
+  ],
+  [
+   "Can I pay by card, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I pay by card, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "By card, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Yes, you can.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Ma 3andekch flous cash? Kifach tkhellas b-kart?",
+    "ما عِندِكش فْلوس كاش؟ كِيفاش تْخَلّص بالكارط؟",
+    "No cash on you? How do you pay by card?"
+   ]
+  ],
+  "board": [
+   "ممكن أدفع بالكارط؟",
+   "Can I pay by card, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "ممكن أدفع بالكارط عافاك؟",
+  "title": "كيفاش تقول «ندفع بالكارط» بالإنجليزية؟ #5 🇲🇦",
+  "o1": "الجّاية رقم ستة: كِيفاش تطلب تاكسي. تابْعنا!",
+  "endQ": "الجاية #6: التاكسي"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ma m3ak masari cash? Kif bt3mel bil-karet?",
+    "ما معَك مصاري كاش؟ كيف بتدفع بالكرت؟",
+    "No cash on you? How do you pay by card?"
+   ]
+  ],
+  "board": [
+   "بدّي أدفع بالكرت",
+   "Can I pay by card, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "بقدر أدفع بالكرت لو سمحت؟",
+  "title": "كيف بتحكي «بدفع بالكرت» بالإنجليزي؟ #5 🇵🇸",
+  "o1": "الجاية رقم ستة: كيف بتطلب تاكسي. تابْعونا!",
+  "endQ": "الجاية #6: التاكسي"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 5
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "targets": {
+  "en.tiktok": {
+   "id": "6b2497a44487d8c96917644b",
+   "channel": "6b02882f8541f09ecb5fa9fe",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-20T00:02:21.000Z",
+   "planned": "2026-12-19T16:00:00-08:00",
+   "created": "2026-12-18T02:17:06+00:00",
+   "sentAt": "2026-12-20T00:05:28.965Z",
+   "link": "https://tiktok.com/@thedarktoldme/video/7721170101000490253"
+  }
+ }
+}

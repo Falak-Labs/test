@@ -1,0 +1,31 @@
+{
+ "lesson": "82",
+ "dialect": "pa",
+ "file": "yallah-say-pa-ep82.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "wheel": {
+   "seconds": 88.0,
+   "says": [
+    "WHEEL {\"duration\": 40.533, \"frames\": 1216, \"file\": \"yallah-say-pa-ep82.mp4\"}"
+   ]
+  }
+ },
+ "kind": "wheel",
+ "frames": 1216,
+ "duration": 40.533,
+ "takes_below_0_9": "n/a (wheel)",
+ "video": {
+  "size": 7099309,
+  "frames": 1216,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 40.533
+ },
+ "sha256": {
+  "yallah-say-pa-ep82.mp4": "705418d75b84639d7313ea98c3e5ad0b943bf157bffe8f06474a674c098a82e0"
+ },
+ "seconds": 88.1
+}

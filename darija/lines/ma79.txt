@@ -1,0 +1,5 @@
+# Yallah Say wheel 79 (ma): the teacher's three questions.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | q1 | بغيتي الحساب فالريسطو، كيفاش تقولها بالنجليزية؟
+T | q2 | كتقلب على الباب ديال، الطيارة فالمطار
+T | q3 | الما السخون ما خدامش، فالأوطيل

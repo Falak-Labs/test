@@ -1,0 +1,12 @@
+# Yallah Say, episode 32: the pupils' English lines that both dialects share (hard word: Honest).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Tell me the truth.
+L | p02k | I never lie.
+A | p03k | Do you promise?
+L | p04k | I believe you.
+A | p05k | You can trust me.
+A | w5 | Honest!
+L | v1 | My grandfather was an honest man.
+L | Lw | Honest!
+A | Asl | On... ist.
+L | Lsl | On... ist.

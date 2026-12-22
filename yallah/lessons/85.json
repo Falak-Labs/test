@@ -1,0 +1,170 @@
+{
+ "title": "School",
+ "slow_take": true,
+ "word": {
+  "full": "Paper",
+  "parts": [
+   "Pa",
+   "per"
+  ],
+  "say": [
+   "PAY",
+   "per"
+  ],
+  "tts": [
+   "Pay",
+   "per"
+  ],
+  "slow": "Pay... per.",
+  "mean": "كاغيط",
+  "ar": {
+   "ma": "بايبر",
+   "pa": "بايبر"
+  }
+ },
+ "en": [
+  [
+   "Give me paper!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Paper, please!",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "I love to draw!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Paper",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Paper: P machi B! Kifach? Bqa 7ta l-akhir!",
+    "Paper: P ماشي B! كيفاش؟ بقا حتى للآخر!",
+    "Paper: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "كاغيط",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "3tini lkaghit!",
+    "عطيني الكاغيط!"
+   ],
+   [
+    "Lkaghit 3afak!",
+    "الكاغيط عافاك!"
+   ],
+   [
+    "Kanbghi nrsem!",
+    "كنبغي نرسم!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I need some paper.",
+   "hot": [
+    3
+   ],
+   "dz": "Khassni chwiya dyal lkaghit.",
+   "ar": "خصني شوية ديال الكاغيط."
+  },
+  "ah": [
+   "باي",
+   "بر"
+  ],
+  "mean": "كاغيط",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Paper: P mish B! Kif? Dallak la-akher!",
+    "Paper: P مش B! كيف؟ ضلك للآخر!",
+    "Paper: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "ورق",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "A3tini wara2!",
+    "أعطيني ورق!"
+   ],
+   [
+    "Wara2 law sama7t!",
+    "ورق لو سمحت!"
+   ],
+   [
+    "Ba7ebb arsom!",
+    "بحب أرسم!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I need some paper.",
+   "hot": [
+    3
+   ],
+   "dz": "Bidi shwayet wara2.",
+   "ar": "بدي شوية ورق."
+  },
+  "ah": [
+   "باي",
+   "بر"
+  ],
+  "mean": "ورق",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}

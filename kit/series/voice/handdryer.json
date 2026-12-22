@@ -1,0 +1,1243 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 72.806,
+ "words": 224,
+ "words_per_sec": 3.08,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.728,
+   "text": "Slide wet hands into a slot and the water flies off them in one thin sheet.",
+   "words": [
+    {
+     "w": "Slide",
+     "start": 0.0,
+     "end": 0.4
+    },
+    {
+     "w": "wet",
+     "start": 0.48,
+     "end": 0.64
+    },
+    {
+     "w": "hands",
+     "start": 0.72,
+     "end": 0.96
+    },
+    {
+     "w": "into",
+     "start": 1.08,
+     "end": 1.2
+    },
+    {
+     "w": "a",
+     "start": 1.24,
+     "end": 1.28
+    },
+    {
+     "w": "slot",
+     "start": 1.36,
+     "end": 1.76
+    },
+    {
+     "w": "and",
+     "start": 1.92,
+     "end": 2.0
+    },
+    {
+     "w": "the",
+     "start": 2.08,
+     "end": 2.12
+    },
+    {
+     "w": "water",
+     "start": 2.16,
+     "end": 2.4
+    },
+    {
+     "w": "flies",
+     "start": 2.56,
+     "end": 2.96
+    },
+    {
+     "w": "off",
+     "start": 3.08,
+     "end": 3.2
+    },
+    {
+     "w": "them",
+     "start": 3.28,
+     "end": 3.36
+    },
+    {
+     "w": "in",
+     "start": 3.48,
+     "end": 3.6
+    },
+    {
+     "w": "one",
+     "start": 3.68,
+     "end": 3.84
+    },
+    {
+     "w": "thin",
+     "start": 4.0,
+     "end": 4.24
+    },
+    {
+     "w": "sheet.",
+     "start": 4.32,
+     "end": 4.88
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.078,
+   "end": 9.383,
+   "text": "So why does this dryer take ten seconds when the old one takes ages?",
+   "words": [
+    {
+     "w": "So",
+     "start": 5.078,
+     "end": 5.238
+    },
+    {
+     "w": "why",
+     "start": 5.478,
+     "end": 5.638
+    },
+    {
+     "w": "does",
+     "start": 5.718,
+     "end": 5.798
+    },
+    {
+     "w": "this",
+     "start": 5.878,
+     "end": 6.038
+    },
+    {
+     "w": "dryer",
+     "start": 6.118,
+     "end": 6.358
+    },
+    {
+     "w": "take",
+     "start": 6.438,
+     "end": 6.678
+    },
+    {
+     "w": "ten",
+     "start": 6.758,
+     "end": 6.998
+    },
+    {
+     "w": "seconds",
+     "start": 7.158,
+     "end": 7.558
+    },
+    {
+     "w": "when",
+     "start": 7.638,
+     "end": 7.718
+    },
+    {
+     "w": "the",
+     "start": 7.798,
+     "end": 7.878
+    },
+    {
+     "w": "old",
+     "start": 7.958,
+     "end": 8.118
+    },
+    {
+     "w": "one",
+     "start": 8.198,
+     "end": 8.278
+    },
+    {
+     "w": "takes",
+     "start": 8.358,
+     "end": 8.598
+    },
+    {
+     "w": "ages?",
+     "start": 8.758,
+     "end": 9.478
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.733,
+   "end": 16.277,
+   "text": "So the old dryer blows warm air and waits for the water to dry up, drop by drop. That is slow.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.733,
+     "end": 9.883
+    },
+    {
+     "w": "the",
+     "start": 9.963,
+     "end": 10.043
+    },
+    {
+     "w": "old",
+     "start": 10.123,
+     "end": 10.283
+    },
+    {
+     "w": "dryer",
+     "start": 10.363,
+     "end": 10.683
+    },
+    {
+     "w": "blows",
+     "start": 10.763,
+     "end": 11.083
+    },
+    {
+     "w": "warm",
+     "start": 11.163,
+     "end": 11.483
+    },
+    {
+     "w": "air",
+     "start": 11.563,
+     "end": 11.883
+    },
+    {
+     "w": "and",
+     "start": 12.003,
+     "end": 12.123
+    },
+    {
+     "w": "waits",
+     "start": 12.163,
+     "end": 12.363
+    },
+    {
+     "w": "for",
+     "start": 12.443,
+     "end": 12.523
+    },
+    {
+     "w": "the",
+     "start": 12.563,
+     "end": 12.603
+    },
+    {
+     "w": "water",
+     "start": 12.683,
+     "end": 12.923
+    },
+    {
+     "w": "to",
+     "start": 13.003,
+     "end": 13.083
+    },
+    {
+     "w": "dry",
+     "start": 13.163,
+     "end": 13.403
+    },
+    {
+     "w": "up,",
+     "start": 13.483,
+     "end": 13.813
+    },
+    {
+     "w": "drop",
+     "start": 14.013,
+     "end": 14.213
+    },
+    {
+     "w": "by",
+     "start": 14.293,
+     "end": 14.373
+    },
+    {
+     "w": "drop.",
+     "start": 14.453,
+     "end": 14.984
+    },
+    {
+     "w": "That",
+     "start": 15.133,
+     "end": 15.293
+    },
+    {
+     "w": "is",
+     "start": 15.413,
+     "end": 15.533
+    },
+    {
+     "w": "slow.",
+     "start": 15.613,
+     "end": 16.413
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.627,
+   "end": 20.566,
+   "text": "But this one does not wait for the water to go away. Where does it go?",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.627,
+     "end": 16.787
+    },
+    {
+     "w": "this",
+     "start": 16.907,
+     "end": 17.027
+    },
+    {
+     "w": "one",
+     "start": 17.107,
+     "end": 17.267
+    },
+    {
+     "w": "does",
+     "start": 17.387,
+     "end": 17.507
+    },
+    {
+     "w": "not",
+     "start": 17.587,
+     "end": 17.827
+    },
+    {
+     "w": "wait",
+     "start": 17.907,
+     "end": 18.147
+    },
+    {
+     "w": "for",
+     "start": 18.187,
+     "end": 18.227
+    },
+    {
+     "w": "the",
+     "start": 18.307,
+     "end": 18.387
+    },
+    {
+     "w": "water",
+     "start": 18.467,
+     "end": 18.627
+    },
+    {
+     "w": "to",
+     "start": 18.707,
+     "end": 18.787
+    },
+    {
+     "w": "go",
+     "start": 18.867,
+     "end": 18.947
+    },
+    {
+     "w": "away.",
+     "start": 19.027,
+     "end": 19.567
+    },
+    {
+     "w": "Where",
+     "start": 19.687,
+     "end": 19.847
+    },
+    {
+     "w": "does",
+     "start": 19.927,
+     "end": 20.007
+    },
+    {
+     "w": "it",
+     "start": 20.047,
+     "end": 20.087
+    },
+    {
+     "w": "go?",
+     "start": 20.167,
+     "end": 20.727
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.916,
+   "end": 27.562,
+   "text": "So it pushes it off. A blade of air, thinner than a pencil line, scrapes your skin like a window wiper.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.916,
+     "end": 21.156
+    },
+    {
+     "w": "it",
+     "start": 21.396,
+     "end": 21.556
+    },
+    {
+     "w": "pushes",
+     "start": 21.636,
+     "end": 21.876
+    },
+    {
+     "w": "it",
+     "start": 21.956,
+     "end": 22.036
+    },
+    {
+     "w": "off.",
+     "start": 22.116,
+     "end": 22.486
+    },
+    {
+     "w": "A",
+     "start": 22.576,
+     "end": 22.656
+    },
+    {
+     "w": "blade",
+     "start": 22.736,
+     "end": 22.976
+    },
+    {
+     "w": "of",
+     "start": 23.016,
+     "end": 23.056
+    },
+    {
+     "w": "air,",
+     "start": 23.216,
+     "end": 23.776
+    },
+    {
+     "w": "thinner",
+     "start": 23.816,
+     "end": 24.096
+    },
+    {
+     "w": "than",
+     "start": 24.176,
+     "end": 24.256
+    },
+    {
+     "w": "a",
+     "start": 24.309,
+     "end": 24.363
+    },
+    {
+     "w": "pencil",
+     "start": 24.416,
+     "end": 24.736
+    },
+    {
+     "w": "line,",
+     "start": 24.816,
+     "end": 25.296
+    },
+    {
+     "w": "scrapes",
+     "start": 25.376,
+     "end": 25.776
+    },
+    {
+     "w": "your",
+     "start": 25.856,
+     "end": 26.016
+    },
+    {
+     "w": "skin",
+     "start": 26.176,
+     "end": 26.336
+    },
+    {
+     "w": "like",
+     "start": 26.416,
+     "end": 26.576
+    },
+    {
+     "w": "a",
+     "start": 26.616,
+     "end": 26.656
+    },
+    {
+     "w": "window",
+     "start": 26.736,
+     "end": 26.976
+    },
+    {
+     "w": "wiper.",
+     "start": 27.056,
+     "end": 27.696
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.912,
+   "end": 33.218,
+   "text": "But a wiper needs to press hard, and air is soft. How can air push water?",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.912,
+     "end": 28.05
+    },
+    {
+     "w": "a",
+     "start": 28.09,
+     "end": 28.13
+    },
+    {
+     "w": "wiper",
+     "start": 28.21,
+     "end": 28.53
+    },
+    {
+     "w": "needs",
+     "start": 28.65,
+     "end": 28.77
+    },
+    {
+     "w": "to",
+     "start": 28.85,
+     "end": 28.93
+    },
+    {
+     "w": "press",
+     "start": 29.09,
+     "end": 29.25
+    },
+    {
+     "w": "hard,",
+     "start": 29.33,
+     "end": 29.97
+    },
+    {
+     "w": "and",
+     "start": 30.05,
+     "end": 30.13
+    },
+    {
+     "w": "air",
+     "start": 30.21,
+     "end": 30.53
+    },
+    {
+     "w": "is",
+     "start": 30.61,
+     "end": 30.77
+    },
+    {
+     "w": "soft.",
+     "start": 31.01,
+     "end": 31.5
+    },
+    {
+     "w": "How",
+     "start": 31.58,
+     "end": 31.66
+    },
+    {
+     "w": "can",
+     "start": 31.74,
+     "end": 31.98
+    },
+    {
+     "w": "air",
+     "start": 32.06,
+     "end": 32.3
+    },
+    {
+     "w": "push",
+     "start": 32.38,
+     "end": 32.62
+    },
+    {
+     "w": "water?",
+     "start": 32.7,
+     "end": 33.42
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 33.569,
+   "end": 39.205,
+   "text": "So the air leaves a narrow slit faster than a race car, and fast air hits like a squeegee.",
+   "words": [
+    {
+     "w": "So",
+     "start": 33.568,
+     "end": 33.723
+    },
+    {
+     "w": "the",
+     "start": 33.763,
+     "end": 33.803
+    },
+    {
+     "w": "air",
+     "start": 33.883,
+     "end": 34.043
+    },
+    {
+     "w": "leaves",
+     "start": 34.123,
+     "end": 34.283
+    },
+    {
+     "w": "a",
+     "start": 34.363,
+     "end": 34.443
+    },
+    {
+     "w": "narrow",
+     "start": 34.523,
+     "end": 34.843
+    },
+    {
+     "w": "slit",
+     "start": 34.923,
+     "end": 35.243
+    },
+    {
+     "w": "faster",
+     "start": 35.483,
+     "end": 35.803
+    },
+    {
+     "w": "than",
+     "start": 35.883,
+     "end": 35.963
+    },
+    {
+     "w": "a",
+     "start": 36.003,
+     "end": 36.043
+    },
+    {
+     "w": "race",
+     "start": 36.123,
+     "end": 36.363
+    },
+    {
+     "w": "car,",
+     "start": 36.443,
+     "end": 36.903
+    },
+    {
+     "w": "and",
+     "start": 36.983,
+     "end": 37.063
+    },
+    {
+     "w": "fast",
+     "start": 37.223,
+     "end": 37.543
+    },
+    {
+     "w": "air",
+     "start": 37.623,
+     "end": 37.863
+    },
+    {
+     "w": "hits",
+     "start": 38.023,
+     "end": 38.263
+    },
+    {
+     "w": "like",
+     "start": 38.343,
+     "end": 38.423
+    },
+    {
+     "w": "a",
+     "start": 38.463,
+     "end": 38.503
+    },
+    {
+     "w": "squeegee.",
+     "start": 38.583,
+     "end": 39.383
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 39.555,
+   "end": 42.511,
+   "text": "But you would waste power blowing when nobody is there.",
+   "words": [
+    {
+     "w": "But",
+     "start": 39.555,
+     "end": 39.67
+    },
+    {
+     "w": "you",
+     "start": 39.75,
+     "end": 39.83
+    },
+    {
+     "w": "would",
+     "start": 39.91,
+     "end": 39.99
+    },
+    {
+     "w": "waste",
+     "start": 40.03,
+     "end": 40.31
+    },
+    {
+     "w": "power",
+     "start": 40.39,
+     "end": 40.71
+    },
+    {
+     "w": "blowing",
+     "start": 40.79,
+     "end": 41.27
+    },
+    {
+     "w": "when",
+     "start": 41.35,
+     "end": 41.43
+    },
+    {
+     "w": "nobody",
+     "start": 41.51,
+     "end": 41.83
+    },
+    {
+     "w": "is",
+     "start": 41.91,
+     "end": 41.99
+    },
+    {
+     "w": "there.",
+     "start": 42.07,
+     "end": 42.63
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.861,
+   "end": 48.81,
+   "text": "So two sensors watch the slot. The lower one starts it when hands go in, and the upper one stops it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 42.861,
+     "end": 43.041
+    },
+    {
+     "w": "two",
+     "start": 43.101,
+     "end": 43.368
+    },
+    {
+     "w": "sensors",
+     "start": 43.421,
+     "end": 43.848
+    },
+    {
+     "w": "watch",
+     "start": 43.901,
+     "end": 44.221
+    },
+    {
+     "w": "the",
+     "start": 44.261,
+     "end": 44.301
+    },
+    {
+     "w": "slot.",
+     "start": 44.381,
+     "end": 44.931
+    },
+    {
+     "w": "The",
+     "start": 45.011,
+     "end": 45.091
+    },
+    {
+     "w": "lower",
+     "start": 45.211,
+     "end": 45.331
+    },
+    {
+     "w": "one",
+     "start": 45.411,
+     "end": 45.571
+    },
+    {
+     "w": "starts",
+     "start": 45.651,
+     "end": 45.971
+    },
+    {
+     "w": "it",
+     "start": 46.051,
+     "end": 46.131
+    },
+    {
+     "w": "when",
+     "start": 46.211,
+     "end": 46.291
+    },
+    {
+     "w": "hands",
+     "start": 46.411,
+     "end": 46.531
+    },
+    {
+     "w": "go",
+     "start": 46.611,
+     "end": 46.771
+    },
+    {
+     "w": "in,",
+     "start": 46.851,
+     "end": 47.331
+    },
+    {
+     "w": "and",
+     "start": 47.411,
+     "end": 47.491
+    },
+    {
+     "w": "the",
+     "start": 47.531,
+     "end": 47.571
+    },
+    {
+     "w": "upper",
+     "start": 47.651,
+     "end": 47.891
+    },
+    {
+     "w": "one",
+     "start": 47.971,
+     "end": 48.131
+    },
+    {
+     "w": "stops",
+     "start": 48.211,
+     "end": 48.531
+    },
+    {
+     "w": "it.",
+     "start": 48.611,
+     "end": 49.011
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 49.16,
+   "end": 54.632,
+   "text": "Follow along, because next we are building the stove that boils water but stays cool to touch.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 49.16,
+     "end": 49.432
+    },
+    {
+     "w": "along,",
+     "start": 49.672,
+     "end": 50.072
+    },
+    {
+     "w": "because",
+     "start": 50.232,
+     "end": 50.392
+    },
+    {
+     "w": "next",
+     "start": 50.592,
+     "end": 50.792
+    },
+    {
+     "w": "we",
+     "start": 50.872,
+     "end": 50.952
+    },
+    {
+     "w": "are",
+     "start": 51.032,
+     "end": 51.112
+    },
+    {
+     "w": "building",
+     "start": 51.272,
+     "end": 51.432
+    },
+    {
+     "w": "the",
+     "start": 51.472,
+     "end": 51.512
+    },
+    {
+     "w": "stove",
+     "start": 51.592,
+     "end": 51.912
+    },
+    {
+     "w": "that",
+     "start": 51.992,
+     "end": 52.152
+    },
+    {
+     "w": "boils",
+     "start": 52.232,
+     "end": 52.552
+    },
+    {
+     "w": "water",
+     "start": 52.792,
+     "end": 53.032
+    },
+    {
+     "w": "but",
+     "start": 53.112,
+     "end": 53.192
+    },
+    {
+     "w": "stays",
+     "start": 53.272,
+     "end": 53.592
+    },
+    {
+     "w": "cool",
+     "start": 53.672,
+     "end": 53.912
+    },
+    {
+     "w": "to",
+     "start": 53.992,
+     "end": 54.072
+    },
+    {
+     "w": "touch.",
+     "start": 54.152,
+     "end": 54.712
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 54.982,
+   "end": 60.124,
+   "text": "It dries so fast because it does not dry your hands at all. It wipes them with air.",
+   "words": [
+    {
+     "w": "It",
+     "start": 54.982,
+     "end": 55.114
+    },
+    {
+     "w": "dries",
+     "start": 55.154,
+     "end": 55.514
+    },
+    {
+     "w": "so",
+     "start": 55.594,
+     "end": 55.754
+    },
+    {
+     "w": "fast",
+     "start": 55.914,
+     "end": 56.314
+    },
+    {
+     "w": "because",
+     "start": 56.394,
+     "end": 56.634
+    },
+    {
+     "w": "it",
+     "start": 56.674,
+     "end": 56.714
+    },
+    {
+     "w": "does",
+     "start": 56.794,
+     "end": 56.954
+    },
+    {
+     "w": "not",
+     "start": 57.074,
+     "end": 57.194
+    },
+    {
+     "w": "dry",
+     "start": 57.274,
+     "end": 57.434
+    },
+    {
+     "w": "your",
+     "start": 57.514,
+     "end": 57.594
+    },
+    {
+     "w": "hands",
+     "start": 57.754,
+     "end": 57.914
+    },
+    {
+     "w": "at",
+     "start": 57.994,
+     "end": 58.074
+    },
+    {
+     "w": "all.",
+     "start": 58.154,
+     "end": 58.674
+    },
+    {
+     "w": "It",
+     "start": 58.754,
+     "end": 58.834
+    },
+    {
+     "w": "wipes",
+     "start": 58.914,
+     "end": 59.234
+    },
+    {
+     "w": "them",
+     "start": 59.314,
+     "end": 59.394
+    },
+    {
+     "w": "with",
+     "start": 59.514,
+     "end": 59.634
+    },
+    {
+     "w": "air.",
+     "start": 59.834,
+     "end": 60.274
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 60.474,
+   "end": 64.963,
+   "text": "One maker says its blasts reach about three hundred eighty kilometers an hour.",
+   "words": [
+    {
+     "w": "One",
+     "start": 60.474,
+     "end": 60.691
+    },
+    {
+     "w": "maker",
+     "start": 60.851,
+     "end": 61.011
+    },
+    {
+     "w": "says",
+     "start": 61.091,
+     "end": 61.411
+    },
+    {
+     "w": "its",
+     "start": 61.571,
+     "end": 61.731
+    },
+    {
+     "w": "blasts",
+     "start": 61.811,
+     "end": 62.291
+    },
+    {
+     "w": "reach",
+     "start": 62.411,
+     "end": 62.531
+    },
+    {
+     "w": "about",
+     "start": 62.651,
+     "end": 62.771
+    },
+    {
+     "w": "three",
+     "start": 62.931,
+     "end": 63.091
+    },
+    {
+     "w": "hundred",
+     "start": 63.171,
+     "end": 63.331
+    },
+    {
+     "w": "eighty",
+     "start": 63.571,
+     "end": 63.811
+    },
+    {
+     "w": "kilometers",
+     "start": 63.891,
+     "end": 64.371
+    },
+    {
+     "w": "an",
+     "start": 64.411,
+     "end": 64.451
+    },
+    {
+     "w": "hour.",
+     "start": 64.531,
+     "end": 65.091
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.313,
+   "end": 68.987,
+   "text": "And congrats, you just built a jet hand dryer yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.313,
+     "end": 65.473
+    },
+    {
+     "w": "congrats,",
+     "start": 65.553,
+     "end": 66.433
+    },
+    {
+     "w": "you",
+     "start": 66.513,
+     "end": 66.673
+    },
+    {
+     "w": "just",
+     "start": 66.753,
+     "end": 66.833
+    },
+    {
+     "w": "built",
+     "start": 66.913,
+     "end": 67.073
+    },
+    {
+     "w": "a",
+     "start": 67.153,
+     "end": 67.233
+    },
+    {
+     "w": "jet",
+     "start": 67.393,
+     "end": 67.553
+    },
+    {
+     "w": "hand",
+     "start": 67.633,
+     "end": 67.793
+    },
+    {
+     "w": "dryer",
+     "start": 67.873,
+     "end": 68.193
+    },
+    {
+     "w": "yourself.",
+     "start": 68.273,
+     "end": 69.153
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.337,
+   "end": 72.806,
+   "text": "Now you know why everyone still wipes their hands on their jeans.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 69.337,
+     "end": 69.577
+    },
+    {
+     "w": "you",
+     "start": 69.657,
+     "end": 69.737
+    },
+    {
+     "w": "know",
+     "start": 69.817,
+     "end": 69.897
+    },
+    {
+     "w": "why",
+     "start": 69.977,
+     "end": 70.217
+    },
+    {
+     "w": "everyone",
+     "start": 70.297,
+     "end": 70.697
+    },
+    {
+     "w": "still",
+     "start": 70.857,
+     "end": 71.097
+    },
+    {
+     "w": "wipes",
+     "start": 71.177,
+     "end": 71.417
+    },
+    {
+     "w": "their",
+     "start": 71.497,
+     "end": 71.577
+    },
+    {
+     "w": "hands",
+     "start": 71.657,
+     "end": 71.897
+    },
+    {
+     "w": "on",
+     "start": 71.937,
+     "end": 71.977
+    },
+    {
+     "w": "their",
+     "start": 72.057,
+     "end": 72.137
+    },
+    {
+     "w": "jeans.",
+     "start": 72.217,
+     "end": 72.937
+    }
+   ]
+  }
+ ]
+}

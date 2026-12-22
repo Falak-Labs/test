@@ -1,0 +1,7 @@
+fluorescent_ar_sa: 78.98s, 2369 frames
+cover out/fluorescent_ar_sa/cover.png: ['لمبة', 'فلورسنت'] (frame 0 of the video)
+video done in 429s
+audio done
+final out/fluorescent_ar_sa/fluorescent_ar_sa_final.mp4
+QA  duration 78.97s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2369
+QA sheet out/fluorescent_ar_sa/qa_sheet.png

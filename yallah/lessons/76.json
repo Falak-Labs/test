@@ -1,0 +1,170 @@
+{
+ "title": "Feelings",
+ "slow_take": true,
+ "word": {
+  "full": "Happy",
+  "parts": [
+   "Hap",
+   "py"
+  ],
+  "say": [
+   "HAP",
+   "ee"
+  ],
+  "tts": [
+   "Hap",
+   "ee"
+  ],
+  "slow": "Hap... ee.",
+  "mean": "فرحان",
+  "ar": {
+   "ma": "هابي",
+   "pa": "هابي"
+  }
+ },
+ "en": [
+  [
+   "I am so happy!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Happy birthday!",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Let's smile!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Happy",
+  "mark": [
+   2,
+   3
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Happy: P machi B! Kifach? Bqa 7ta l-akhir!",
+    "Happy: P ماشي B! كيفاش؟ بقا حتى للآخر!",
+    "Happy: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "فرحان",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ana fer7an bezzaf!",
+    "أنا فرحان بزاف!"
+   ],
+   [
+    "Mbrouk 3id milad!",
+    "مبروك عيد ميلاد!"
+   ],
+   [
+    "Yallah nedd7ku!",
+    "يالله نضحكو!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I am happy today.",
+   "hot": [
+    2
+   ],
+   "dz": "Ana fer7an lyoum.",
+   "ar": "أنا فرحان اليوم."
+  },
+  "ah": [
+   "هاب",
+   "ي"
+  ],
+  "mean": "فرحان",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Happy: P mish B! Kif? Dallak la-akher!",
+    "Happy: P مش B! كيف؟ ضلك للآخر!",
+    "Happy: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "مبسوط",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Ana mabsut kteer!",
+    "أنا مبسوط كتير!"
+   ],
+   [
+    "Kul sane winte salem!",
+    "كل سنة وإنت سالم!"
+   ],
+   [
+    "Yalla nid7ak!",
+    "يلا نضحك!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I am happy today.",
+   "hot": [
+    2
+   ],
+   "dz": "Ana mabsut il-yom.",
+   "ar": "أنا مبسوط اليوم."
+  },
+  "ah": [
+   "هاب",
+   "ي"
+  ],
+  "mean": "مبسوط",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}

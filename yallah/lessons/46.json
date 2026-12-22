@@ -1,0 +1,170 @@
+{
+ "title": "Body",
+ "slow_take": true,
+ "word": {
+  "full": "Muscle",
+  "parts": [
+   "Mus",
+   "cle"
+  ],
+  "say": [
+   "MUS",
+   "el"
+  ],
+  "tts": [
+   "Mus",
+   "el"
+  ],
+  "slow": "Mus... el.",
+  "mean": "عضلة",
+  "ar": {
+   "ma": "ماسل",
+   "pa": "ماسل"
+  }
+ },
+ "en": [
+  [
+   "I go to the gym.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Is it hard?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Can you help me?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Great work!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Muscle",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Wach 3reft anna Muscle fiha C khafya? Fin hiya? Bqa 7ta l-akhir!",
+    "واش عرفتي أن Muscle فيها C خافية؟ فين هي؟ بقا حتى للآخر!",
+    "Did you know Muscle has a hidden C? Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "عضلة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Kanmchi l-jim.",
+    "كنمشي للجيم."
+   ],
+   [
+    "Wach s3ib?",
+    "واش صعيب؟"
+   ],
+   [
+    "T9dar t3awnni?",
+    "تقدر تعاوني؟"
+   ],
+   [
+    "Khdma mzyana!",
+    "خدمة مزيانة!"
+   ],
+   [
+    "Ana 9wi!",
+    "أنا قوي!"
+   ]
+  ],
+  "ph5": [
+   "I feel strong!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "He has a big muscle.",
+   "hot": [
+    4
+   ],
+   "dz": "3ndo muscle kbir.",
+   "ar": "عندو عضلة كبيرة."
+  },
+  "ah": [
+   "ماس",
+   "ل"
+  ],
+  "mean": "عضلة",
+  "hookq": "فين C؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bti3raf inno Muscle fiha C mkhabbe? Wein hiye? Dallak la-akher!",
+    "بتعرف إنو Muscle فيها C مخبية؟ وين هي؟ ضلك للآخر!",
+    "Did you know Muscle has a hidden C? Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "عضلة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Baruh 3al-jim.",
+    "بروح عالجيم."
+   ],
+   [
+    "Hay sa3be?",
+    "هاي صعبة؟"
+   ],
+   [
+    "Btiqdar tisa3dni?",
+    "بتقدر تساعدني؟"
+   ],
+   [
+    "Shughl mniih!",
+    "شغل منيح!"
+   ],
+   [
+    "Ana qawi!",
+    "أنا قوي!"
+   ]
+  ],
+  "ph5": [
+   "I feel strong!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "He has a big muscle.",
+   "hot": [
+    4
+   ],
+   "dz": "3indo muscle kbir.",
+   "ar": "عنده عضلة كبيرة."
+  },
+  "ah": [
+   "ماس",
+   "ل"
+  ],
+  "mean": "عضلة",
+  "hookq": "وين C؟",
+  "stay": "ضلك للآخر!"
+ }
+}

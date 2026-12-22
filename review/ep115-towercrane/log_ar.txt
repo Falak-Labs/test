@@ -1,0 +1,7 @@
+towercrane_ar_sa: 72.58s, 2177 frames
+cover out/towercrane_ar_sa/cover.png: ['رافعة برجية'] (frame 0 of the video)
+video done in 409s
+audio done
+final out/towercrane_ar_sa/towercrane_ar_sa_final.mp4
+QA  duration 72.57s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2177
+QA sheet out/towercrane_ar_sa/qa_sheet.png

@@ -1,0 +1,87 @@
+{
+ "model": "klein4b",
+ "items": [
+  {
+   "group": "ytalk1",
+   "name": "yasmine_talk1",
+   "w": 768,
+   "h": 1024,
+   "seed": 101,
+   "ref": [
+    "yallah/v2/art/src/yasmine.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her mouth: it is slightly open in the middle of a word, as if she is speaking calmly."
+  },
+  {
+   "group": "ytalk2",
+   "name": "yasmine_talk2",
+   "w": 768,
+   "h": 1024,
+   "seed": 101,
+   "ref": [
+    "yallah/v2/art/src/yasmine.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her mouth: it is wide open, as if she is saying a loud 'ah' while speaking happily."
+  },
+  {
+   "group": "yblink",
+   "name": "yasmine_blink",
+   "w": 768,
+   "h": 1024,
+   "seed": 101,
+   "ref": [
+    "yallah/v2/art/src/yasmine.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her eyes: both of her eyes are closed with relaxed eyelids, as in a blink. Her mouth stays closed in the same smile."
+  },
+  {
+   "group": "ntalk1",
+   "name": "nour_talk1",
+   "w": 768,
+   "h": 1024,
+   "seed": 121,
+   "ref": [
+    "yallah/v2/art/src/nour.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her mouth: it is slightly open in the middle of a word, as if she is speaking calmly."
+  },
+  {
+   "group": "ntalk2",
+   "name": "nour_talk2",
+   "w": 768,
+   "h": 1024,
+   "seed": 121,
+   "ref": [
+    "yallah/v2/art/src/nour.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her mouth: it is wide open, as if she is saying a loud 'ah' while speaking happily."
+  },
+  {
+   "group": "nblink",
+   "name": "nour_blink",
+   "w": 768,
+   "h": 1024,
+   "seed": 121,
+   "ref": [
+    "yallah/v2/art/src/nour.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her eyes: both of her eyes are closed with relaxed eyelids, as in a blink. Her mouth stays closed in the same smile."
+  },
+  {
+   "group": "e3",
+   "name": "emma_c",
+   "w": 768,
+   "h": 1024,
+   "seed": 311,
+   "prompt": "Upper body portrait of a cheerful young woman about 25 years old, a friendly traveller, shoulder-length wavy auburn hair, light freckles, green eyes, wearing a loose olive green open shirt jacket over a plain teal t-shirt, relaxed fit clothes, the straps of a small tan backpack on her shoulders, friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  },
+  {
+   "group": "e4",
+   "name": "emma_d",
+   "w": 768,
+   "h": 1024,
+   "seed": 412,
+   "prompt": "Upper body portrait of a cheerful young woman about 25 years old, a friendly traveller, shoulder-length wavy auburn hair, light freckles, green eyes, wearing a loose olive green open shirt jacket over a plain teal t-shirt, relaxed fit clothes, the straps of a small tan backpack on her shoulders, friendly closed-mouth smile, standing and facing the camera, arms relaxed at her sides, stylized 3D animated family film look, smooth rounded shapes, big expressive eyes, soft skin shading, vivid warm colours, soft global illumination, plain light grey studio background, even soft lighting, no text"
+  }
+ ]
+}

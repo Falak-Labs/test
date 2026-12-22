@@ -1,0 +1,170 @@
+{
+ "title": "Sounds",
+ "slow_take": true,
+ "word": {
+  "full": "Listen",
+  "parts": [
+   "Lis",
+   "ten"
+  ],
+  "say": [
+   "LIS",
+   "en"
+  ],
+  "tts": [
+   "Lis",
+   "en"
+  ],
+  "slow": "Lis... en.",
+  "mean": "سمع",
+  "ar": {
+   "ma": "ليسن",
+   "pa": "ليسن"
+  }
+ },
+ "en": [
+  [
+   "Listen to me.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I can't hear you.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Turn it up.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "What is that sound?",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Listen",
+  "mark": [
+   3,
+   4
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Listen: T fiha wla la? Bqa 7ta l-akhir!",
+    "Listen: T فيها ولا لا؟ بقا حتى للآخر!",
+    "Listen: is there a T or not? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سمع",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Sma3 liya.",
+    "سمع ليا."
+   ],
+   [
+    "Ma kansm3ekch.",
+    "ما كنسمعكش."
+   ],
+   [
+    "3liha, 3afak.",
+    "علّيها، عافاك."
+   ],
+   [
+    "Achno hada s-sout?",
+    "شنو هاد الصوت؟"
+   ],
+   [
+    "Ghnia zwina!",
+    "غنية زوينة!"
+   ]
+  ],
+  "ph5": [
+   "Nice song!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I listen to music every day.",
+   "hot": [
+    1
+   ],
+   "dz": "Kansm3 l-mousiqa koul nhar.",
+   "ar": "كنسمع الموسيقى كل نهار."
+  },
+  "ah": [
+   "ليس",
+   "ن"
+  ],
+  "mean": "سمع",
+  "hookq": "فين T؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Listen: fiha T wala la? Dallak la-akher!",
+    "Listen: فيها T ولا لا؟ ضلك للآخر!",
+    "Listen: is there a T or not? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سمع",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Isma3 ili.",
+    "اسمع إلي."
+   ],
+   [
+    "Ma basma3ak.",
+    "ما بسمعك."
+   ],
+   [
+    "3alliha, min fadlak.",
+    "علّيها، من فضلك."
+   ],
+   [
+    "Shu hada es-sot?",
+    "شو هاد الصوت؟"
+   ],
+   [
+    "Oghniye helwe!",
+    "أغنية حلوة!"
+   ]
+  ],
+  "ph5": [
+   "Nice song!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I listen to music every day.",
+   "hot": [
+    1
+   ],
+   "dz": "Basma3 musiqa kol yom.",
+   "ar": "بسمع موسيقى كل يوم."
+  },
+  "ah": [
+   "ليس",
+   "ن"
+  ],
+  "mean": "سمع",
+  "hookq": "وين T؟",
+  "stay": "ضلك للآخر!"
+ }
+}

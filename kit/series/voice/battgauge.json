@@ -1,0 +1,1233 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.308,
+ "words": 222,
+ "words_per_sec": 3.16,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.35,
+   "text": "Your phone shows forty percent but no fuel tank hides inside the battery.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.192
+    },
+    {
+     "w": "phone",
+     "start": 0.312,
+     "end": 0.432
+    },
+    {
+     "w": "shows",
+     "start": 0.512,
+     "end": 0.752
+    },
+    {
+     "w": "forty",
+     "start": 0.832,
+     "end": 1.072
+    },
+    {
+     "w": "percent",
+     "start": 1.152,
+     "end": 1.632
+    },
+    {
+     "w": "but",
+     "start": 1.872,
+     "end": 2.032
+    },
+    {
+     "w": "no",
+     "start": 2.112,
+     "end": 2.272
+    },
+    {
+     "w": "fuel",
+     "start": 2.432,
+     "end": 2.592
+    },
+    {
+     "w": "tank",
+     "start": 2.672,
+     "end": 2.912
+    },
+    {
+     "w": "hides",
+     "start": 2.992,
+     "end": 3.232
+    },
+    {
+     "w": "inside",
+     "start": 3.312,
+     "end": 3.632
+    },
+    {
+     "w": "the",
+     "start": 3.672,
+     "end": 3.712
+    },
+    {
+     "w": "battery.",
+     "start": 3.792,
+     "end": 4.512
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.7,
+   "end": 7.818,
+   "text": "So how can a phone know how much charge it has left?",
+   "words": [
+    {
+     "w": "So",
+     "start": 4.7,
+     "end": 4.94
+    },
+    {
+     "w": "how",
+     "start": 5.18,
+     "end": 5.34
+    },
+    {
+     "w": "can",
+     "start": 5.42,
+     "end": 5.5
+    },
+    {
+     "w": "a",
+     "start": 5.58,
+     "end": 5.66
+    },
+    {
+     "w": "phone",
+     "start": 5.82,
+     "end": 5.98
+    },
+    {
+     "w": "know",
+     "start": 6.06,
+     "end": 6.22
+    },
+    {
+     "w": "how",
+     "start": 6.3,
+     "end": 6.38
+    },
+    {
+     "w": "much",
+     "start": 6.46,
+     "end": 6.62
+    },
+    {
+     "w": "charge",
+     "start": 6.78,
+     "end": 7.02
+    },
+    {
+     "w": "it",
+     "start": 7.06,
+     "end": 7.1
+    },
+    {
+     "w": "has",
+     "start": 7.18,
+     "end": 7.34
+    },
+    {
+     "w": "left?",
+     "start": 7.42,
+     "end": 7.98
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.168,
+   "end": 14.748,
+   "text": "So a tiny chip called a fuel gauge reads the voltage, because a full battery pushes harder than an empty one.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.168,
+     "end": 8.407
+    },
+    {
+     "w": "a",
+     "start": 8.647,
+     "end": 8.727
+    },
+    {
+     "w": "tiny",
+     "start": 8.807,
+     "end": 9.127
+    },
+    {
+     "w": "chip",
+     "start": 9.207,
+     "end": 9.447
+    },
+    {
+     "w": "called",
+     "start": 9.527,
+     "end": 9.687
+    },
+    {
+     "w": "a",
+     "start": 9.767,
+     "end": 9.847
+    },
+    {
+     "w": "fuel",
+     "start": 9.927,
+     "end": 10.167
+    },
+    {
+     "w": "gauge",
+     "start": 10.247,
+     "end": 10.567
+    },
+    {
+     "w": "reads",
+     "start": 10.727,
+     "end": 10.967
+    },
+    {
+     "w": "the",
+     "start": 11.047,
+     "end": 11.087
+    },
+    {
+     "w": "voltage,",
+     "start": 11.127,
+     "end": 11.847
+    },
+    {
+     "w": "because",
+     "start": 11.927,
+     "end": 12.087
+    },
+    {
+     "w": "a",
+     "start": 12.167,
+     "end": 12.247
+    },
+    {
+     "w": "full",
+     "start": 12.327,
+     "end": 12.487
+    },
+    {
+     "w": "battery",
+     "start": 12.567,
+     "end": 12.887
+    },
+    {
+     "w": "pushes",
+     "start": 12.967,
+     "end": 13.367
+    },
+    {
+     "w": "harder",
+     "start": 13.487,
+     "end": 13.767
+    },
+    {
+     "w": "than",
+     "start": 13.847,
+     "end": 13.927
+    },
+    {
+     "w": "an",
+     "start": 14.007,
+     "end": 14.087
+    },
+    {
+     "w": "empty",
+     "start": 14.247,
+     "end": 14.407
+    },
+    {
+     "w": "one.",
+     "start": 14.487,
+     "end": 14.887
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.098,
+   "end": 19.238,
+   "text": "But the voltage sags when you play a game and bounces back when you stop.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.098,
+     "end": 15.234
+    },
+    {
+     "w": "the",
+     "start": 15.274,
+     "end": 15.314
+    },
+    {
+     "w": "voltage",
+     "start": 15.394,
+     "end": 15.794
+    },
+    {
+     "w": "sags",
+     "start": 15.874,
+     "end": 16.354
+    },
+    {
+     "w": "when",
+     "start": 16.434,
+     "end": 16.514
+    },
+    {
+     "w": "you",
+     "start": 16.554,
+     "end": 16.594
+    },
+    {
+     "w": "play",
+     "start": 16.674,
+     "end": 16.754
+    },
+    {
+     "w": "a",
+     "start": 16.834,
+     "end": 16.914
+    },
+    {
+     "w": "game",
+     "start": 16.994,
+     "end": 17.394
+    },
+    {
+     "w": "and",
+     "start": 17.474,
+     "end": 17.714
+    },
+    {
+     "w": "bounces",
+     "start": 17.794,
+     "end": 18.114
+    },
+    {
+     "w": "back",
+     "start": 18.194,
+     "end": 18.434
+    },
+    {
+     "w": "when",
+     "start": 18.514,
+     "end": 18.594
+    },
+    {
+     "w": "you",
+     "start": 18.674,
+     "end": 18.754
+    },
+    {
+     "w": "stop.",
+     "start": 18.954,
+     "end": 19.394
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.588,
+   "end": 24.004,
+   "text": "So the chip also counts the charge going in and out, like a bank balance.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.588,
+     "end": 19.728
+    },
+    {
+     "w": "the",
+     "start": 19.768,
+     "end": 19.808
+    },
+    {
+     "w": "chip",
+     "start": 19.888,
+     "end": 20.128
+    },
+    {
+     "w": "also",
+     "start": 20.288,
+     "end": 20.528
+    },
+    {
+     "w": "counts",
+     "start": 20.608,
+     "end": 20.848
+    },
+    {
+     "w": "the",
+     "start": 20.928,
+     "end": 21.008
+    },
+    {
+     "w": "charge",
+     "start": 21.168,
+     "end": 21.328
+    },
+    {
+     "w": "going",
+     "start": 21.528,
+     "end": 21.728
+    },
+    {
+     "w": "in",
+     "start": 21.808,
+     "end": 22.048
+    },
+    {
+     "w": "and",
+     "start": 22.168,
+     "end": 22.288
+    },
+    {
+     "w": "out,",
+     "start": 22.368,
+     "end": 22.848
+    },
+    {
+     "w": "like",
+     "start": 22.928,
+     "end": 23.008
+    },
+    {
+     "w": "a",
+     "start": 23.048,
+     "end": 23.088
+    },
+    {
+     "w": "bank",
+     "start": 23.168,
+     "end": 23.328
+    },
+    {
+     "w": "balance.",
+     "start": 23.408,
+     "end": 24.128
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.354,
+   "end": 28.762,
+   "text": "But a count needs a starting point, and an old battery holds less than a new one.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.354,
+     "end": 24.457
+    },
+    {
+     "w": "a",
+     "start": 24.497,
+     "end": 24.537
+    },
+    {
+     "w": "count",
+     "start": 24.617,
+     "end": 24.937
+    },
+    {
+     "w": "needs",
+     "start": 25.017,
+     "end": 25.097
+    },
+    {
+     "w": "a",
+     "start": 25.177,
+     "end": 25.217
+    },
+    {
+     "w": "starting",
+     "start": 25.257,
+     "end": 25.577
+    },
+    {
+     "w": "point,",
+     "start": 25.737,
+     "end": 26.267
+    },
+    {
+     "w": "and",
+     "start": 26.307,
+     "end": 26.347
+    },
+    {
+     "w": "an",
+     "start": 26.427,
+     "end": 26.587
+    },
+    {
+     "w": "old",
+     "start": 26.707,
+     "end": 26.827
+    },
+    {
+     "w": "battery",
+     "start": 27.067,
+     "end": 27.307
+    },
+    {
+     "w": "holds",
+     "start": 27.467,
+     "end": 27.627
+    },
+    {
+     "w": "less",
+     "start": 27.707,
+     "end": 27.947
+    },
+    {
+     "w": "than",
+     "start": 28.027,
+     "end": 28.107
+    },
+    {
+     "w": "a",
+     "start": 28.147,
+     "end": 28.187
+    },
+    {
+     "w": "new",
+     "start": 28.267,
+     "end": 28.427
+    },
+    {
+     "w": "one.",
+     "start": 28.507,
+     "end": 28.907
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.112,
+   "end": 34.551,
+   "text": "So every full charge teaches the chip the real size of the battery again, and that shows its health.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.112,
+     "end": 29.347
+    },
+    {
+     "w": "every",
+     "start": 29.427,
+     "end": 29.667
+    },
+    {
+     "w": "full",
+     "start": 29.827,
+     "end": 29.987
+    },
+    {
+     "w": "charge",
+     "start": 30.067,
+     "end": 30.467
+    },
+    {
+     "w": "teaches",
+     "start": 30.547,
+     "end": 30.867
+    },
+    {
+     "w": "the",
+     "start": 30.907,
+     "end": 30.947
+    },
+    {
+     "w": "chip",
+     "start": 31.027,
+     "end": 31.267
+    },
+    {
+     "w": "the",
+     "start": 31.307,
+     "end": 31.347
+    },
+    {
+     "w": "real",
+     "start": 31.507,
+     "end": 31.747
+    },
+    {
+     "w": "size",
+     "start": 31.827,
+     "end": 32.067
+    },
+    {
+     "w": "of",
+     "start": 32.107,
+     "end": 32.147
+    },
+    {
+     "w": "the",
+     "start": 32.227,
+     "end": 32.267
+    },
+    {
+     "w": "battery",
+     "start": 32.307,
+     "end": 32.707
+    },
+    {
+     "w": "again,",
+     "start": 32.867,
+     "end": 33.267
+    },
+    {
+     "w": "and",
+     "start": 33.347,
+     "end": 33.427
+    },
+    {
+     "w": "that",
+     "start": 33.507,
+     "end": 33.747
+    },
+    {
+     "w": "shows",
+     "start": 33.827,
+     "end": 34.067
+    },
+    {
+     "w": "its",
+     "start": 34.147,
+     "end": 34.227
+    },
+    {
+     "w": "health.",
+     "start": 34.427,
+     "end": 34.867
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 34.901,
+   "end": 39.251,
+   "text": "But heat wears a battery out faster, so that full size keeps shrinking.",
+   "words": [
+    {
+     "w": "But",
+     "start": 34.901,
+     "end": 35.04
+    },
+    {
+     "w": "heat",
+     "start": 35.12,
+     "end": 35.36
+    },
+    {
+     "w": "wears",
+     "start": 35.44,
+     "end": 35.68
+    },
+    {
+     "w": "a",
+     "start": 35.72,
+     "end": 35.76
+    },
+    {
+     "w": "battery",
+     "start": 35.84,
+     "end": 36.16
+    },
+    {
+     "w": "out",
+     "start": 36.28,
+     "end": 36.4
+    },
+    {
+     "w": "faster,",
+     "start": 36.48,
+     "end": 37.2
+    },
+    {
+     "w": "so",
+     "start": 37.28,
+     "end": 37.52
+    },
+    {
+     "w": "that",
+     "start": 37.6,
+     "end": 37.76
+    },
+    {
+     "w": "full",
+     "start": 37.84,
+     "end": 38.0
+    },
+    {
+     "w": "size",
+     "start": 38.08,
+     "end": 38.4
+    },
+    {
+     "w": "keeps",
+     "start": 38.48,
+     "end": 38.64
+    },
+    {
+     "w": "shrinking.",
+     "start": 38.72,
+     "end": 39.44
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.601,
+   "end": 45.256,
+   "text": "So the chip keeps a record, and a laptop report shows the size it had next to the size it has now.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.601,
+     "end": 39.761
+    },
+    {
+     "w": "the",
+     "start": 39.801,
+     "end": 39.841
+    },
+    {
+     "w": "chip",
+     "start": 39.921,
+     "end": 40.161
+    },
+    {
+     "w": "keeps",
+     "start": 40.201,
+     "end": 40.401
+    },
+    {
+     "w": "a",
+     "start": 40.441,
+     "end": 40.481
+    },
+    {
+     "w": "record,",
+     "start": 40.561,
+     "end": 41.201
+    },
+    {
+     "w": "and",
+     "start": 41.241,
+     "end": 41.281
+    },
+    {
+     "w": "a",
+     "start": 41.361,
+     "end": 41.401
+    },
+    {
+     "w": "laptop",
+     "start": 41.441,
+     "end": 41.841
+    },
+    {
+     "w": "report",
+     "start": 42.041,
+     "end": 42.241
+    },
+    {
+     "w": "shows",
+     "start": 42.361,
+     "end": 42.481
+    },
+    {
+     "w": "the",
+     "start": 42.561,
+     "end": 42.641
+    },
+    {
+     "w": "size",
+     "start": 42.721,
+     "end": 42.961
+    },
+    {
+     "w": "it",
+     "start": 43.041,
+     "end": 43.121
+    },
+    {
+     "w": "had",
+     "start": 43.201,
+     "end": 43.441
+    },
+    {
+     "w": "next",
+     "start": 43.601,
+     "end": 43.841
+    },
+    {
+     "w": "to",
+     "start": 43.881,
+     "end": 43.921
+    },
+    {
+     "w": "the",
+     "start": 44.001,
+     "end": 44.081
+    },
+    {
+     "w": "size",
+     "start": 44.161,
+     "end": 44.401
+    },
+    {
+     "w": "it",
+     "start": 44.481,
+     "end": 44.561
+    },
+    {
+     "w": "has",
+     "start": 44.641,
+     "end": 44.721
+    },
+    {
+     "w": "now.",
+     "start": 44.801,
+     "end": 45.361
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.606,
+   "end": 50.208,
+   "text": "Follow along, because next we are building the price tag that changes by itself.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.606,
+     "end": 45.878
+    },
+    {
+     "w": "along,",
+     "start": 46.118,
+     "end": 46.518
+    },
+    {
+     "w": "because",
+     "start": 46.678,
+     "end": 46.838
+    },
+    {
+     "w": "next",
+     "start": 46.918,
+     "end": 47.318
+    },
+    {
+     "w": "we",
+     "start": 47.398,
+     "end": 47.478
+    },
+    {
+     "w": "are",
+     "start": 47.558,
+     "end": 47.638
+    },
+    {
+     "w": "building",
+     "start": 47.798,
+     "end": 47.958
+    },
+    {
+     "w": "the",
+     "start": 47.998,
+     "end": 48.038
+    },
+    {
+     "w": "price",
+     "start": 48.118,
+     "end": 48.358
+    },
+    {
+     "w": "tag",
+     "start": 48.438,
+     "end": 48.678
+    },
+    {
+     "w": "that",
+     "start": 48.758,
+     "end": 48.838
+    },
+    {
+     "w": "changes",
+     "start": 48.918,
+     "end": 49.318
+    },
+    {
+     "w": "by",
+     "start": 49.398,
+     "end": 49.478
+    },
+    {
+     "w": "itself.",
+     "start": 49.598,
+     "end": 50.358
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.558,
+   "end": 56.877,
+   "text": "A battery gauge is a careful guess: it reads the voltage, counts the charge, and keeps learning the size.",
+   "words": [
+    {
+     "w": "A",
+     "start": 50.558,
+     "end": 50.638
+    },
+    {
+     "w": "battery",
+     "start": 50.718,
+     "end": 51.038
+    },
+    {
+     "w": "gauge",
+     "start": 51.118,
+     "end": 51.438
+    },
+    {
+     "w": "is",
+     "start": 51.518,
+     "end": 51.598
+    },
+    {
+     "w": "a",
+     "start": 51.678,
+     "end": 51.758
+    },
+    {
+     "w": "careful",
+     "start": 51.878,
+     "end": 52.158
+    },
+    {
+     "w": "guess:",
+     "start": 52.238,
+     "end": 52.928
+    },
+    {
+     "w": "it",
+     "start": 53.008,
+     "end": 53.088
+    },
+    {
+     "w": "reads",
+     "start": 53.208,
+     "end": 53.328
+    },
+    {
+     "w": "the",
+     "start": 53.408,
+     "end": 53.448
+    },
+    {
+     "w": "voltage,",
+     "start": 53.488,
+     "end": 54.208
+    },
+    {
+     "w": "counts",
+     "start": 54.368,
+     "end": 54.528
+    },
+    {
+     "w": "the",
+     "start": 54.568,
+     "end": 54.608
+    },
+    {
+     "w": "charge,",
+     "start": 54.688,
+     "end": 55.328
+    },
+    {
+     "w": "and",
+     "start": 55.408,
+     "end": 55.488
+    },
+    {
+     "w": "keeps",
+     "start": 55.528,
+     "end": 55.728
+    },
+    {
+     "w": "learning",
+     "start": 55.808,
+     "end": 56.128
+    },
+    {
+     "w": "the",
+     "start": 56.168,
+     "end": 56.208
+    },
+    {
+     "w": "size.",
+     "start": 56.288,
+     "end": 57.008
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.227,
+   "end": 62.502,
+   "text": "One study of real phones found that more than half had already lost some of their full charge.",
+   "words": [
+    {
+     "w": "One",
+     "start": 57.227,
+     "end": 57.467
+    },
+    {
+     "w": "study",
+     "start": 57.627,
+     "end": 57.787
+    },
+    {
+     "w": "of",
+     "start": 57.867,
+     "end": 57.947
+    },
+    {
+     "w": "real",
+     "start": 58.027,
+     "end": 58.267
+    },
+    {
+     "w": "phones",
+     "start": 58.347,
+     "end": 58.747
+    },
+    {
+     "w": "found",
+     "start": 58.827,
+     "end": 58.987
+    },
+    {
+     "w": "that",
+     "start": 59.067,
+     "end": 59.147
+    },
+    {
+     "w": "more",
+     "start": 59.227,
+     "end": 59.307
+    },
+    {
+     "w": "than",
+     "start": 59.387,
+     "end": 59.627
+    },
+    {
+     "w": "half",
+     "start": 59.707,
+     "end": 60.027
+    },
+    {
+     "w": "had",
+     "start": 60.147,
+     "end": 60.267
+    },
+    {
+     "w": "already",
+     "start": 60.507,
+     "end": 60.747
+    },
+    {
+     "w": "lost",
+     "start": 60.947,
+     "end": 61.147
+    },
+    {
+     "w": "some",
+     "start": 61.227,
+     "end": 61.307
+    },
+    {
+     "w": "of",
+     "start": 61.387,
+     "end": 61.467
+    },
+    {
+     "w": "their",
+     "start": 61.547,
+     "end": 61.627
+    },
+    {
+     "w": "full",
+     "start": 61.707,
+     "end": 61.787
+    },
+    {
+     "w": "charge.",
+     "start": 61.947,
+     "end": 62.507
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.852,
+   "end": 65.822,
+   "text": "And congrats, you just built a battery gauge yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.852,
+     "end": 63.012
+    },
+    {
+     "w": "congrats,",
+     "start": 63.092,
+     "end": 63.892
+    },
+    {
+     "w": "you",
+     "start": 63.972,
+     "end": 64.052
+    },
+    {
+     "w": "just",
+     "start": 64.132,
+     "end": 64.292
+    },
+    {
+     "w": "built",
+     "start": 64.372,
+     "end": 64.452
+    },
+    {
+     "w": "a",
+     "start": 64.532,
+     "end": 64.612
+    },
+    {
+     "w": "battery",
+     "start": 64.772,
+     "end": 64.932
+    },
+    {
+     "w": "gauge",
+     "start": 65.012,
+     "end": 65.172
+    },
+    {
+     "w": "yourself.",
+     "start": 65.252,
+     "end": 65.972
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.172,
+   "end": 70.308,
+   "text": "Now you know why your phone at one percent always begs for two more minutes.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 66.172,
+     "end": 66.412
+    },
+    {
+     "w": "you",
+     "start": 66.492,
+     "end": 66.572
+    },
+    {
+     "w": "know",
+     "start": 66.652,
+     "end": 66.732
+    },
+    {
+     "w": "why",
+     "start": 66.812,
+     "end": 66.892
+    },
+    {
+     "w": "your",
+     "start": 66.972,
+     "end": 67.052
+    },
+    {
+     "w": "phone",
+     "start": 67.132,
+     "end": 67.292
+    },
+    {
+     "w": "at",
+     "start": 67.372,
+     "end": 67.452
+    },
+    {
+     "w": "one",
+     "start": 67.532,
+     "end": 67.612
+    },
+    {
+     "w": "percent",
+     "start": 67.692,
+     "end": 68.172
+    },
+    {
+     "w": "always",
+     "start": 68.252,
+     "end": 68.732
+    },
+    {
+     "w": "begs",
+     "start": 68.852,
+     "end": 69.012
+    },
+    {
+     "w": "for",
+     "start": 69.052,
+     "end": 69.212
+    },
+    {
+     "w": "two",
+     "start": 69.292,
+     "end": 69.452
+    },
+    {
+     "w": "more",
+     "start": 69.532,
+     "end": 69.692
+    },
+    {
+     "w": "minutes.",
+     "start": 69.772,
+     "end": 70.412
+    }
+   ]
+  }
+ ]
+}

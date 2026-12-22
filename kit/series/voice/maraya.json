@@ -1,0 +1,1197 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 61.31,
+ "words": 215,
+ "words_per_sec": 3.51,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.792,
+   "text": "If you wrap a concert hall with mirrors so it vanishes, congrats, you just built Maraya.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.14,
+     "end": 0.374
+    },
+    {
+     "w": "you",
+     "start": 0.374,
+     "end": 0.608
+    },
+    {
+     "w": "wrap",
+     "start": 0.608,
+     "end": 0.843
+    },
+    {
+     "w": "a",
+     "start": 0.843,
+     "end": 1.077
+    },
+    {
+     "w": "concert",
+     "start": 1.077,
+     "end": 1.484
+    },
+    {
+     "w": "hall",
+     "start": 1.484,
+     "end": 1.719
+    },
+    {
+     "w": "with",
+     "start": 1.719,
+     "end": 1.953
+    },
+    {
+     "w": "mirrors",
+     "start": 1.953,
+     "end": 2.36
+    },
+    {
+     "w": "so",
+     "start": 2.36,
+     "end": 2.595
+    },
+    {
+     "w": "it",
+     "start": 2.595,
+     "end": 2.829
+    },
+    {
+     "w": "vanishes,",
+     "start": 2.829,
+     "end": 3.41
+    },
+    {
+     "w": "congrats,",
+     "start": 3.54,
+     "end": 3.81
+    },
+    {
+     "w": "you",
+     "start": 3.88,
+     "end": 4.057
+    },
+    {
+     "w": "just",
+     "start": 4.057,
+     "end": 4.234
+    },
+    {
+     "w": "built",
+     "start": 4.234,
+     "end": 4.412
+    },
+    {
+     "w": "Maraya.",
+     "start": 4.412,
+     "end": 4.72
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.156,
+   "end": 9.167,
+   "text": "But a giant box would spoil this desert valley. So how much mirror would you need?",
+   "words": [
+    {
+     "w": "But",
+     "start": 5.296,
+     "end": 5.503
+    },
+    {
+     "w": "a",
+     "start": 5.503,
+     "end": 5.711
+    },
+    {
+     "w": "giant",
+     "start": 5.711,
+     "end": 5.918
+    },
+    {
+     "w": "box",
+     "start": 5.918,
+     "end": 6.126
+    },
+    {
+     "w": "would",
+     "start": 6.126,
+     "end": 6.333
+    },
+    {
+     "w": "spoil",
+     "start": 6.333,
+     "end": 6.541
+    },
+    {
+     "w": "this",
+     "start": 6.541,
+     "end": 6.748
+    },
+    {
+     "w": "desert",
+     "start": 6.748,
+     "end": 7.109
+    },
+    {
+     "w": "valley.",
+     "start": 7.109,
+     "end": 7.47
+    },
+    {
+     "w": "So",
+     "start": 7.47,
+     "end": 7.678
+    },
+    {
+     "w": "how",
+     "start": 7.678,
+     "end": 7.885
+    },
+    {
+     "w": "much",
+     "start": 7.885,
+     "end": 8.093
+    },
+    {
+     "w": "mirror",
+     "start": 8.093,
+     "end": 8.454
+    },
+    {
+     "w": "would",
+     "start": 8.454,
+     "end": 8.661
+    },
+    {
+     "w": "you",
+     "start": 8.661,
+     "end": 8.869
+    },
+    {
+     "w": "need?",
+     "start": 8.869,
+     "end": 9.076
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.531,
+   "end": 14.104,
+   "text": "So you cover all four walls with mirrors, and they show the rocks and sky instead of the building.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.651,
+     "end": 9.859
+    },
+    {
+     "w": "you",
+     "start": 9.859,
+     "end": 10.067
+    },
+    {
+     "w": "cover",
+     "start": 10.067,
+     "end": 10.428
+    },
+    {
+     "w": "all",
+     "start": 10.428,
+     "end": 10.636
+    },
+    {
+     "w": "four",
+     "start": 10.636,
+     "end": 10.844
+    },
+    {
+     "w": "walls",
+     "start": 10.844,
+     "end": 11.052
+    },
+    {
+     "w": "with",
+     "start": 11.052,
+     "end": 11.259
+    },
+    {
+     "w": "mirrors,",
+     "start": 11.259,
+     "end": 11.621
+    },
+    {
+     "w": "and",
+     "start": 11.741,
+     "end": 11.924
+    },
+    {
+     "w": "they",
+     "start": 11.924,
+     "end": 12.108
+    },
+    {
+     "w": "show",
+     "start": 12.108,
+     "end": 12.291
+    },
+    {
+     "w": "the",
+     "start": 12.291,
+     "end": 12.475
+    },
+    {
+     "w": "rocks",
+     "start": 12.475,
+     "end": 12.658
+    },
+    {
+     "w": "and",
+     "start": 12.658,
+     "end": 12.842
+    },
+    {
+     "w": "sky",
+     "start": 12.842,
+     "end": 13.025
+    },
+    {
+     "w": "instead",
+     "start": 13.025,
+     "end": 13.345
+    },
+    {
+     "w": "of",
+     "start": 13.345,
+     "end": 13.528
+    },
+    {
+     "w": "the",
+     "start": 13.528,
+     "end": 13.712
+    },
+    {
+     "w": "building.",
+     "start": 13.712,
+     "end": 14.031
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.469,
+   "end": 17.438,
+   "text": "But the desert sun here would bake a big box like an oven.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.609,
+     "end": 14.799
+    },
+    {
+     "w": "the",
+     "start": 14.799,
+     "end": 14.989
+    },
+    {
+     "w": "desert",
+     "start": 14.989,
+     "end": 15.319
+    },
+    {
+     "w": "sun",
+     "start": 15.319,
+     "end": 15.509
+    },
+    {
+     "w": "here",
+     "start": 15.509,
+     "end": 15.699
+    },
+    {
+     "w": "would",
+     "start": 15.699,
+     "end": 15.889
+    },
+    {
+     "w": "bake",
+     "start": 15.889,
+     "end": 16.079
+    },
+    {
+     "w": "a",
+     "start": 16.079,
+     "end": 16.269
+    },
+    {
+     "w": "big",
+     "start": 16.269,
+     "end": 16.459
+    },
+    {
+     "w": "box",
+     "start": 16.459,
+     "end": 16.649
+    },
+    {
+     "w": "like",
+     "start": 16.649,
+     "end": 16.839
+    },
+    {
+     "w": "an",
+     "start": 16.839,
+     "end": 17.028
+    },
+    {
+     "w": "oven.",
+     "start": 17.028,
+     "end": 17.359
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.802,
+   "end": 21.646,
+   "text": "So the mirrors bounce most of the sunlight, and its heat, straight back to the sky.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.912,
+     "end": 18.107
+    },
+    {
+     "w": "the",
+     "start": 18.107,
+     "end": 18.302
+    },
+    {
+     "w": "mirrors",
+     "start": 18.302,
+     "end": 18.642
+    },
+    {
+     "w": "bounce",
+     "start": 18.642,
+     "end": 18.837
+    },
+    {
+     "w": "most",
+     "start": 18.837,
+     "end": 19.032
+    },
+    {
+     "w": "of",
+     "start": 19.032,
+     "end": 19.227
+    },
+    {
+     "w": "the",
+     "start": 19.227,
+     "end": 19.422
+    },
+    {
+     "w": "sunlight,",
+     "start": 19.422,
+     "end": 19.762
+    },
+    {
+     "w": "and",
+     "start": 19.892,
+     "end": 20.059
+    },
+    {
+     "w": "its",
+     "start": 20.059,
+     "end": 20.225
+    },
+    {
+     "w": "heat,",
+     "start": 20.225,
+     "end": 20.392
+    },
+    {
+     "w": "straight",
+     "start": 20.562,
+     "end": 20.768
+    },
+    {
+     "w": "back",
+     "start": 20.768,
+     "end": 20.974
+    },
+    {
+     "w": "to",
+     "start": 20.974,
+     "end": 21.18
+    },
+    {
+     "w": "the",
+     "start": 21.18,
+     "end": 21.386
+    },
+    {
+     "w": "sky.",
+     "start": 21.386,
+     "end": 21.592
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 22.01,
+   "end": 26.781,
+   "text": "But the desert is hot by day and cold at night, and glass that grows and shrinks can crack.",
+   "words": [
+    {
+     "w": "But",
+     "start": 22.15,
+     "end": 22.379
+    },
+    {
+     "w": "the",
+     "start": 22.379,
+     "end": 22.608
+    },
+    {
+     "w": "desert",
+     "start": 22.608,
+     "end": 23.007
+    },
+    {
+     "w": "is",
+     "start": 23.007,
+     "end": 23.235
+    },
+    {
+     "w": "hot",
+     "start": 23.235,
+     "end": 23.464
+    },
+    {
+     "w": "by",
+     "start": 23.464,
+     "end": 23.693
+    },
+    {
+     "w": "day",
+     "start": 23.693,
+     "end": 23.922
+    },
+    {
+     "w": "and",
+     "start": 23.922,
+     "end": 24.151
+    },
+    {
+     "w": "cold",
+     "start": 24.151,
+     "end": 24.38
+    },
+    {
+     "w": "at",
+     "start": 24.38,
+     "end": 24.609
+    },
+    {
+     "w": "night,",
+     "start": 24.609,
+     "end": 24.838
+    },
+    {
+     "w": "and",
+     "start": 24.838,
+     "end": 25.067
+    },
+    {
+     "w": "glass",
+     "start": 25.067,
+     "end": 25.296
+    },
+    {
+     "w": "that",
+     "start": 25.296,
+     "end": 25.525
+    },
+    {
+     "w": "grows",
+     "start": 25.525,
+     "end": 25.754
+    },
+    {
+     "w": "and",
+     "start": 25.754,
+     "end": 25.983
+    },
+    {
+     "w": "shrinks",
+     "start": 25.983,
+     "end": 26.212
+    },
+    {
+     "w": "can",
+     "start": 26.212,
+     "end": 26.441
+    },
+    {
+     "w": "crack.",
+     "start": 26.441,
+     "end": 26.67
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 27.146,
+   "end": 30.938,
+   "text": "So every panel hangs with a tiny gap around it, so it can move without breaking.",
+   "words": [
+    {
+     "w": "So",
+     "start": 27.256,
+     "end": 27.422
+    },
+    {
+     "w": "every",
+     "start": 27.422,
+     "end": 27.835
+    },
+    {
+     "w": "panel",
+     "start": 27.835,
+     "end": 28.125
+    },
+    {
+     "w": "hangs",
+     "start": 28.125,
+     "end": 28.291
+    },
+    {
+     "w": "with",
+     "start": 28.291,
+     "end": 28.458
+    },
+    {
+     "w": "a",
+     "start": 28.458,
+     "end": 28.624
+    },
+    {
+     "w": "tiny",
+     "start": 28.624,
+     "end": 28.914
+    },
+    {
+     "w": "gap",
+     "start": 28.914,
+     "end": 29.08
+    },
+    {
+     "w": "around",
+     "start": 29.08,
+     "end": 29.37
+    },
+    {
+     "w": "it,",
+     "start": 29.37,
+     "end": 29.536
+    },
+    {
+     "w": "so",
+     "start": 29.696,
+     "end": 29.855
+    },
+    {
+     "w": "it",
+     "start": 29.855,
+     "end": 30.014
+    },
+    {
+     "w": "can",
+     "start": 30.014,
+     "end": 30.173
+    },
+    {
+     "w": "move",
+     "start": 30.173,
+     "end": 30.332
+    },
+    {
+     "w": "without",
+     "start": 30.332,
+     "end": 30.609
+    },
+    {
+     "w": "breaking.",
+     "start": 30.609,
+     "end": 30.886
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.302,
+   "end": 34.49,
+   "text": "But sandstorms here can sandblast glass until it turns dull.",
+   "words": [
+    {
+     "w": "But",
+     "start": 31.442,
+     "end": 31.685
+    },
+    {
+     "w": "sandstorms",
+     "start": 31.685,
+     "end": 32.108
+    },
+    {
+     "w": "here",
+     "start": 32.108,
+     "end": 32.351
+    },
+    {
+     "w": "can",
+     "start": 32.351,
+     "end": 32.594
+    },
+    {
+     "w": "sandblast",
+     "start": 32.594,
+     "end": 33.017
+    },
+    {
+     "w": "glass",
+     "start": 33.017,
+     "end": 33.26
+    },
+    {
+     "w": "until",
+     "start": 33.26,
+     "end": 33.683
+    },
+    {
+     "w": "it",
+     "start": 33.683,
+     "end": 33.926
+    },
+    {
+     "w": "turns",
+     "start": 33.926,
+     "end": 34.169
+    },
+    {
+     "w": "dull.",
+     "start": 34.169,
+     "end": 34.412
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 34.854,
+   "end": 37.958,
+   "text": "So the panels get a tough coating, made for heat and sand.",
+   "words": [
+    {
+     "w": "So",
+     "start": 34.964,
+     "end": 35.2
+    },
+    {
+     "w": "the",
+     "start": 35.2,
+     "end": 35.436
+    },
+    {
+     "w": "panels",
+     "start": 35.436,
+     "end": 35.846
+    },
+    {
+     "w": "get",
+     "start": 35.846,
+     "end": 36.082
+    },
+    {
+     "w": "a",
+     "start": 36.082,
+     "end": 36.318
+    },
+    {
+     "w": "tough",
+     "start": 36.318,
+     "end": 36.554
+    },
+    {
+     "w": "coating,",
+     "start": 36.554,
+     "end": 36.964
+    },
+    {
+     "w": "made",
+     "start": 37.014,
+     "end": 37.184
+    },
+    {
+     "w": "for",
+     "start": 37.184,
+     "end": 37.354
+    },
+    {
+     "w": "heat",
+     "start": 37.354,
+     "end": 37.524
+    },
+    {
+     "w": "and",
+     "start": 37.524,
+     "end": 37.694
+    },
+    {
+     "w": "sand.",
+     "start": 37.694,
+     "end": 37.864
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 38.323,
+   "end": 43.469,
+   "text": "But before you fix your hair in it, follow, because next we're building a well with thirty-five hundred steps.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.463,
+     "end": 38.684
+    },
+    {
+     "w": "before",
+     "start": 38.684,
+     "end": 39.068
+    },
+    {
+     "w": "you",
+     "start": 39.068,
+     "end": 39.289
+    },
+    {
+     "w": "fix",
+     "start": 39.289,
+     "end": 39.51
+    },
+    {
+     "w": "your",
+     "start": 39.51,
+     "end": 39.731
+    },
+    {
+     "w": "hair",
+     "start": 39.731,
+     "end": 39.951
+    },
+    {
+     "w": "in",
+     "start": 39.951,
+     "end": 40.172
+    },
+    {
+     "w": "it,",
+     "start": 40.172,
+     "end": 40.393
+    },
+    {
+     "w": "follow,",
+     "start": 40.533,
+     "end": 40.856
+    },
+    {
+     "w": "because",
+     "start": 40.856,
+     "end": 41.18
+    },
+    {
+     "w": "next",
+     "start": 41.18,
+     "end": 41.366
+    },
+    {
+     "w": "we're",
+     "start": 41.366,
+     "end": 41.552
+    },
+    {
+     "w": "building",
+     "start": 41.552,
+     "end": 41.875
+    },
+    {
+     "w": "a",
+     "start": 41.875,
+     "end": 42.061
+    },
+    {
+     "w": "well",
+     "start": 42.061,
+     "end": 42.247
+    },
+    {
+     "w": "with",
+     "start": 42.247,
+     "end": 42.433
+    },
+    {
+     "w": "thirty-five",
+     "start": 42.433,
+     "end": 42.894
+    },
+    {
+     "w": "hundred",
+     "start": 42.894,
+     "end": 43.217
+    },
+    {
+     "w": "steps.",
+     "start": 43.217,
+     "end": 43.403
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 43.833,
+   "end": 48.573,
+   "text": "Now the story: almost ten thousand square meters of it, the most mirror on any building on Earth.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 43.943,
+     "end": 44.143
+    },
+    {
+     "w": "the",
+     "start": 44.143,
+     "end": 44.344
+    },
+    {
+     "w": "story:",
+     "start": 44.344,
+     "end": 44.693
+    },
+    {
+     "w": "almost",
+     "start": 44.833,
+     "end": 45.182
+    },
+    {
+     "w": "ten",
+     "start": 45.182,
+     "end": 45.383
+    },
+    {
+     "w": "thousand",
+     "start": 45.383,
+     "end": 45.732
+    },
+    {
+     "w": "square",
+     "start": 45.732,
+     "end": 45.933
+    },
+    {
+     "w": "meters",
+     "start": 45.933,
+     "end": 46.282
+    },
+    {
+     "w": "of",
+     "start": 46.282,
+     "end": 46.482
+    },
+    {
+     "w": "it,",
+     "start": 46.482,
+     "end": 46.683
+    },
+    {
+     "w": "the",
+     "start": 46.823,
+     "end": 46.986
+    },
+    {
+     "w": "most",
+     "start": 46.986,
+     "end": 47.15
+    },
+    {
+     "w": "mirror",
+     "start": 47.15,
+     "end": 47.434
+    },
+    {
+     "w": "on",
+     "start": 47.434,
+     "end": 47.597
+    },
+    {
+     "w": "any",
+     "start": 47.597,
+     "end": 47.882
+    },
+    {
+     "w": "building",
+     "start": 47.882,
+     "end": 48.166
+    },
+    {
+     "w": "on",
+     "start": 48.166,
+     "end": 48.33
+    },
+    {
+     "w": "Earth.",
+     "start": 48.33,
+     "end": 48.493
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 48.938,
+   "end": 53.854,
+   "text": "Five hundred seats, four walls of mirror, and one Guinness world record for the largest mirrored building.",
+   "words": [
+    {
+     "w": "Five",
+     "start": 49.078,
+     "end": 49.313
+    },
+    {
+     "w": "hundred",
+     "start": 49.313,
+     "end": 49.723
+    },
+    {
+     "w": "seats,",
+     "start": 49.723,
+     "end": 49.958
+    },
+    {
+     "w": "four",
+     "start": 50.098,
+     "end": 50.303
+    },
+    {
+     "w": "walls",
+     "start": 50.303,
+     "end": 50.507
+    },
+    {
+     "w": "of",
+     "start": 50.507,
+     "end": 50.712
+    },
+    {
+     "w": "mirror,",
+     "start": 50.712,
+     "end": 51.068
+    },
+    {
+     "w": "and",
+     "start": 51.228,
+     "end": 51.405
+    },
+    {
+     "w": "one",
+     "start": 51.405,
+     "end": 51.581
+    },
+    {
+     "w": "Guinness",
+     "start": 51.581,
+     "end": 51.888
+    },
+    {
+     "w": "world",
+     "start": 51.888,
+     "end": 52.065
+    },
+    {
+     "w": "record",
+     "start": 52.065,
+     "end": 52.372
+    },
+    {
+     "w": "for",
+     "start": 52.372,
+     "end": 52.549
+    },
+    {
+     "w": "the",
+     "start": 52.549,
+     "end": 52.725
+    },
+    {
+     "w": "largest",
+     "start": 52.725,
+     "end": 53.033
+    },
+    {
+     "w": "mirrored",
+     "start": 53.033,
+     "end": 53.471
+    },
+    {
+     "w": "building.",
+     "start": 53.471,
+     "end": 53.778
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 54.219,
+   "end": 56.969,
+   "text": "And congrats, you just built Maraya yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 54.339,
+     "end": 54.591
+    },
+    {
+     "w": "congrats,",
+     "start": 54.591,
+     "end": 55.029
+    },
+    {
+     "w": "you",
+     "start": 55.189,
+     "end": 55.445
+    },
+    {
+     "w": "just",
+     "start": 55.445,
+     "end": 55.701
+    },
+    {
+     "w": "built",
+     "start": 55.701,
+     "end": 55.957
+    },
+    {
+     "w": "Maraya",
+     "start": 55.957,
+     "end": 56.403
+    },
+    {
+     "w": "yourself.",
+     "start": 56.403,
+     "end": 56.849
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 57.333,
+   "end": 61.323,
+   "text": "A whole building can vanish, but you can't vanish when it's your turn to do the dishes.",
+   "words": [
+    {
+     "w": "A",
+     "start": 57.453,
+     "end": 57.663
+    },
+    {
+     "w": "whole",
+     "start": 57.663,
+     "end": 57.873
+    },
+    {
+     "w": "building",
+     "start": 57.873,
+     "end": 58.238
+    },
+    {
+     "w": "can",
+     "start": 58.238,
+     "end": 58.448
+    },
+    {
+     "w": "vanish,",
+     "start": 58.448,
+     "end": 58.813
+    },
+    {
+     "w": "but",
+     "start": 58.943,
+     "end": 59.114
+    },
+    {
+     "w": "you",
+     "start": 59.114,
+     "end": 59.286
+    },
+    {
+     "w": "can't",
+     "start": 59.286,
+     "end": 59.457
+    },
+    {
+     "w": "vanish",
+     "start": 59.457,
+     "end": 59.755
+    },
+    {
+     "w": "when",
+     "start": 59.755,
+     "end": 59.927
+    },
+    {
+     "w": "it's",
+     "start": 59.927,
+     "end": 60.098
+    },
+    {
+     "w": "your",
+     "start": 60.098,
+     "end": 60.269
+    },
+    {
+     "w": "turn",
+     "start": 60.269,
+     "end": 60.441
+    },
+    {
+     "w": "to",
+     "start": 60.441,
+     "end": 60.612
+    },
+    {
+     "w": "do",
+     "start": 60.612,
+     "end": 60.783
+    },
+    {
+     "w": "the",
+     "start": 60.783,
+     "end": 60.955
+    },
+    {
+     "w": "dishes.",
+     "start": 60.955,
+     "end": 61.253
+    }
+   ]
+  }
+ ]
+}

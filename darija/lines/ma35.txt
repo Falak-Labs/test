@@ -1,0 +1,13 @@
+# Yallah Say, episode 35 (ma): five phrases, quiz, hard word (Chocolate) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Chocolate فيها 3 مقاطع فالكتابة، ولكن كنقولوها بـ2 غير! كيفاش؟ بقا حتى للآخر!
+T | p01t | واش بغيتي شوية؟
+T | p02t | غير شوية.
+T | p03t | حلو بزاف.
+T | p04t | غادي ناخد جوج.
+T | p05t | عطيني الكيس عافاك.
+T | tw | Chocolate.
+T | w6 | Good job! Chocolate!
+L | v1 | I love chocolate with Moroccan tea!
+T | v2 | كنحب الشوكولا مع أتاي!
+T | Tsl | Chock... lit.

@@ -1,0 +1,74 @@
+{
+ "episode": "kids69",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 125,
+ "recorded_this_run": [
+  "p01k",
+  "p02k",
+  "p03k",
+  "p04k",
+  "p05k"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "p01k",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "Can I... have... a coffee... please?",
+   "characters": 36,
+   "model": "eleven_v4",
+   "seconds": 3.68
+  },
+  {
+   "id": "p02k",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "Can I have a coffee, please?",
+   "characters": 28,
+   "model": "eleven_v4",
+   "seconds": 2.0
+  },
+  {
+   "id": "p03k",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "Can I have a coffee, please?",
+   "characters": 28,
+   "model": "eleven_v4",
+   "seconds": 1.92
+  },
+  {
+   "id": "p04k",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "Coffee, please!",
+   "characters": 15,
+   "model": "eleven_v4",
+   "seconds": 1.36
+  },
+  {
+   "id": "p05k",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "Sure! Here you go.",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 1.76
+  }
+ ]
+}

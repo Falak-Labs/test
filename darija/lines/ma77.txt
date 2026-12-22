@@ -1,0 +1,12 @@
+# Yallah Say, episode 77 (ma): five phrases, quiz, hard word (Heavy) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Heavy: V ماشي F! كيفاش؟ بقا حتى للآخر!
+T | p01t | عاوني عافاك!
+T | p02t | صاكي كبير!
+T | p03t | أنا نقدر!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Heavy.
+T | w6 | Good job! Heavy!
+T | v2 | هاد الكرطون تقيل.
+T | Tsl | Hev... ee.

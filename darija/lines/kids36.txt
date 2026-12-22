@@ -1,0 +1,12 @@
+# Yallah Say, episode 36: the pupils' English lines that both dialects share (hard word: Receipt).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | How much is it?
+L | p02k | That is too expensive.
+A | p03k | Can I pay by card?
+L | p04k | Keep the change.
+A | p05k | Thank you, see you soon!
+A | w5 | Receipt!
+L | v1 | I always ask for a receipt.
+L | Lw | Receipt!
+A | Asl | Ri... seet.
+L | Lsl | Ri... seet.

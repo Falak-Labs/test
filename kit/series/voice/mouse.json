@@ -1,0 +1,1148 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.836,
+ "words": 205,
+ "words_per_sec": 2.85,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.599,
+   "text": "Your computer cannot see your hand at all.",
+   "words": [
+    {
+     "w": "Your",
+     "start": 0.0,
+     "end": 0.135
+    },
+    {
+     "w": "computer",
+     "start": 0.215,
+     "end": 0.615
+    },
+    {
+     "w": "cannot",
+     "start": 0.775,
+     "end": 1.175
+    },
+    {
+     "w": "see",
+     "start": 1.255,
+     "end": 1.335
+    },
+    {
+     "w": "your",
+     "start": 1.415,
+     "end": 1.495
+    },
+    {
+     "w": "hand",
+     "start": 1.575,
+     "end": 1.815
+    },
+    {
+     "w": "at",
+     "start": 1.895,
+     "end": 2.055
+    },
+    {
+     "w": "all.",
+     "start": 2.135,
+     "end": 2.775
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 2.949,
+   "end": 5.609,
+   "text": "So how does a mouse know where your hand went?",
+   "words": [
+    {
+     "w": "So",
+     "start": 2.949,
+     "end": 3.188
+    },
+    {
+     "w": "how",
+     "start": 3.429,
+     "end": 3.589
+    },
+    {
+     "w": "does",
+     "start": 3.669,
+     "end": 3.749
+    },
+    {
+     "w": "a",
+     "start": 3.788,
+     "end": 3.828
+    },
+    {
+     "w": "mouse",
+     "start": 3.989,
+     "end": 4.308
+    },
+    {
+     "w": "know",
+     "start": 4.388,
+     "end": 4.549
+    },
+    {
+     "w": "where",
+     "start": 4.629,
+     "end": 4.709
+    },
+    {
+     "w": "your",
+     "start": 4.789,
+     "end": 4.948
+    },
+    {
+     "w": "hand",
+     "start": 5.069,
+     "end": 5.188
+    },
+    {
+     "w": "went?",
+     "start": 5.268,
+     "end": 5.749
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 5.959,
+   "end": 12.234,
+   "text": "So a mouse turns how your hand slides into two numbers: left and right, and forward and back.",
+   "words": [
+    {
+     "w": "So",
+     "start": 5.959,
+     "end": 6.119
+    },
+    {
+     "w": "a",
+     "start": 6.199,
+     "end": 6.279
+    },
+    {
+     "w": "mouse",
+     "start": 6.359,
+     "end": 6.679
+    },
+    {
+     "w": "turns",
+     "start": 6.839,
+     "end": 7.079
+    },
+    {
+     "w": "how",
+     "start": 7.159,
+     "end": 7.319
+    },
+    {
+     "w": "your",
+     "start": 7.399,
+     "end": 7.479
+    },
+    {
+     "w": "hand",
+     "start": 7.559,
+     "end": 7.799
+    },
+    {
+     "w": "slides",
+     "start": 7.879,
+     "end": 8.279
+    },
+    {
+     "w": "into",
+     "start": 8.399,
+     "end": 8.519
+    },
+    {
+     "w": "two",
+     "start": 8.599,
+     "end": 8.759
+    },
+    {
+     "w": "numbers:",
+     "start": 8.839,
+     "end": 9.589
+    },
+    {
+     "w": "left",
+     "start": 9.789,
+     "end": 9.989
+    },
+    {
+     "w": "and",
+     "start": 10.069,
+     "end": 10.149
+    },
+    {
+     "w": "right,",
+     "start": 10.309,
+     "end": 10.709
+    },
+    {
+     "w": "and",
+     "start": 10.789,
+     "end": 11.029
+    },
+    {
+     "w": "forward",
+     "start": 11.189,
+     "end": 11.589
+    },
+    {
+     "w": "and",
+     "start": 11.669,
+     "end": 11.749
+    },
+    {
+     "w": "back.",
+     "start": 11.829,
+     "end": 12.389
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.584,
+   "end": 16.995,
+   "text": "But a computer needs steps it can count, and which way each one went.",
+   "words": [
+    {
+     "w": "But",
+     "start": 12.584,
+     "end": 12.734
+    },
+    {
+     "w": "a",
+     "start": 12.761,
+     "end": 12.787
+    },
+    {
+     "w": "computer",
+     "start": 12.814,
+     "end": 13.294
+    },
+    {
+     "w": "needs",
+     "start": 13.374,
+     "end": 13.614
+    },
+    {
+     "w": "steps",
+     "start": 13.774,
+     "end": 13.934
+    },
+    {
+     "w": "it",
+     "start": 13.974,
+     "end": 14.014
+    },
+    {
+     "w": "can",
+     "start": 14.094,
+     "end": 14.254
+    },
+    {
+     "w": "count,",
+     "start": 14.334,
+     "end": 14.984
+    },
+    {
+     "w": "and",
+     "start": 15.144,
+     "end": 15.304
+    },
+    {
+     "w": "which",
+     "start": 15.464,
+     "end": 15.704
+    },
+    {
+     "w": "way",
+     "start": 15.784,
+     "end": 16.024
+    },
+    {
+     "w": "each",
+     "start": 16.104,
+     "end": 16.264
+    },
+    {
+     "w": "one",
+     "start": 16.344,
+     "end": 16.504
+    },
+    {
+     "w": "went.",
+     "start": 16.584,
+     "end": 17.144
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.345,
+   "end": 27.047,
+   "text": "So a rubber ball pushes two rollers, one for each number. Each roller spins a slotted wheel that breaks a beam of light, and the order of two beams shows the way.",
+   "words": [
+    {
+     "w": "So",
+     "start": 17.345,
+     "end": 17.575
+    },
+    {
+     "w": "a",
+     "start": 17.735,
+     "end": 17.815
+    },
+    {
+     "w": "rubber",
+     "start": 17.895,
+     "end": 18.135
+    },
+    {
+     "w": "ball",
+     "start": 18.215,
+     "end": 18.455
+    },
+    {
+     "w": "pushes",
+     "start": 18.535,
+     "end": 18.935
+    },
+    {
+     "w": "two",
+     "start": 19.055,
+     "end": 19.175
+    },
+    {
+     "w": "rollers,",
+     "start": 19.255,
+     "end": 19.975
+    },
+    {
+     "w": "one",
+     "start": 20.055,
+     "end": 20.135
+    },
+    {
+     "w": "for",
+     "start": 20.215,
+     "end": 20.375
+    },
+    {
+     "w": "each",
+     "start": 20.455,
+     "end": 20.535
+    },
+    {
+     "w": "number.",
+     "start": 20.615,
+     "end": 21.185
+    },
+    {
+     "w": "Each",
+     "start": 21.305,
+     "end": 21.425
+    },
+    {
+     "w": "roller",
+     "start": 21.585,
+     "end": 21.745
+    },
+    {
+     "w": "spins",
+     "start": 21.825,
+     "end": 22.065
+    },
+    {
+     "w": "a",
+     "start": 22.145,
+     "end": 22.225
+    },
+    {
+     "w": "slotted",
+     "start": 22.305,
+     "end": 22.625
+    },
+    {
+     "w": "wheel",
+     "start": 22.705,
+     "end": 23.025
+    },
+    {
+     "w": "that",
+     "start": 23.105,
+     "end": 23.185
+    },
+    {
+     "w": "breaks",
+     "start": 23.265,
+     "end": 23.505
+    },
+    {
+     "w": "a",
+     "start": 23.585,
+     "end": 23.665
+    },
+    {
+     "w": "beam",
+     "start": 23.745,
+     "end": 23.825
+    },
+    {
+     "w": "of",
+     "start": 23.905,
+     "end": 23.985
+    },
+    {
+     "w": "light,",
+     "start": 24.065,
+     "end": 24.625
+    },
+    {
+     "w": "and",
+     "start": 24.665,
+     "end": 24.705
+    },
+    {
+     "w": "the",
+     "start": 24.785,
+     "end": 24.865
+    },
+    {
+     "w": "order",
+     "start": 24.945,
+     "end": 25.185
+    },
+    {
+     "w": "of",
+     "start": 25.265,
+     "end": 25.425
+    },
+    {
+     "w": "two",
+     "start": 25.505,
+     "end": 25.585
+    },
+    {
+     "w": "beams",
+     "start": 25.745,
+     "end": 26.225
+    },
+    {
+     "w": "shows",
+     "start": 26.385,
+     "end": 26.545
+    },
+    {
+     "w": "the",
+     "start": 26.585,
+     "end": 26.625
+    },
+    {
+     "w": "way.",
+     "start": 26.705,
+     "end": 27.185
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.397,
+   "end": 31.172,
+   "text": "But the rollers pick up dirt and lint, and the pointer stutters.",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.397,
+     "end": 27.539
+    },
+    {
+     "w": "the",
+     "start": 27.579,
+     "end": 27.619
+    },
+    {
+     "w": "rollers",
+     "start": 27.699,
+     "end": 28.099
+    },
+    {
+     "w": "pick",
+     "start": 28.179,
+     "end": 28.259
+    },
+    {
+     "w": "up",
+     "start": 28.339,
+     "end": 28.499
+    },
+    {
+     "w": "dirt",
+     "start": 28.539,
+     "end": 28.819
+    },
+    {
+     "w": "and",
+     "start": 28.899,
+     "end": 28.979
+    },
+    {
+     "w": "lint,",
+     "start": 29.059,
+     "end": 29.699
+    },
+    {
+     "w": "and",
+     "start": 29.739,
+     "end": 29.779
+    },
+    {
+     "w": "the",
+     "start": 29.859,
+     "end": 29.939
+    },
+    {
+     "w": "pointer",
+     "start": 30.019,
+     "end": 30.339
+    },
+    {
+     "w": "stutters.",
+     "start": 30.419,
+     "end": 31.299
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.522,
+   "end": 37.656,
+   "text": "So the ball goes, and a tiny camera takes its place. A chip works out how far each picture slid.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.522,
+     "end": 31.669
+    },
+    {
+     "w": "the",
+     "start": 31.709,
+     "end": 31.749
+    },
+    {
+     "w": "ball",
+     "start": 31.829,
+     "end": 31.989
+    },
+    {
+     "w": "goes,",
+     "start": 32.069,
+     "end": 32.709
+    },
+    {
+     "w": "and",
+     "start": 32.749,
+     "end": 32.789
+    },
+    {
+     "w": "a",
+     "start": 32.869,
+     "end": 32.949
+    },
+    {
+     "w": "tiny",
+     "start": 33.109,
+     "end": 33.269
+    },
+    {
+     "w": "camera",
+     "start": 33.429,
+     "end": 33.749
+    },
+    {
+     "w": "takes",
+     "start": 33.829,
+     "end": 33.989
+    },
+    {
+     "w": "its",
+     "start": 34.069,
+     "end": 34.229
+    },
+    {
+     "w": "place.",
+     "start": 34.309,
+     "end": 34.842
+    },
+    {
+     "w": "A",
+     "start": 34.949,
+     "end": 35.109
+    },
+    {
+     "w": "chip",
+     "start": 35.229,
+     "end": 35.349
+    },
+    {
+     "w": "works",
+     "start": 35.469,
+     "end": 35.589
+    },
+    {
+     "w": "out",
+     "start": 35.669,
+     "end": 35.829
+    },
+    {
+     "w": "how",
+     "start": 35.909,
+     "end": 36.069
+    },
+    {
+     "w": "far",
+     "start": 36.229,
+     "end": 36.469
+    },
+    {
+     "w": "each",
+     "start": 36.549,
+     "end": 36.709
+    },
+    {
+     "w": "picture",
+     "start": 36.789,
+     "end": 37.109
+    },
+    {
+     "w": "slid.",
+     "start": 37.189,
+     "end": 37.829
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.006,
+   "end": 45.623,
+   "text": "But early ones needed a printed pad, and their small light fails on polished stone, and on glossy or clear surfaces.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.006,
+     "end": 38.155
+    },
+    {
+     "w": "early",
+     "start": 38.235,
+     "end": 38.475
+    },
+    {
+     "w": "ones",
+     "start": 38.555,
+     "end": 38.795
+    },
+    {
+     "w": "needed",
+     "start": 38.875,
+     "end": 39.115
+    },
+    {
+     "w": "a",
+     "start": 39.155,
+     "end": 39.195
+    },
+    {
+     "w": "printed",
+     "start": 39.275,
+     "end": 39.595
+    },
+    {
+     "w": "pad,",
+     "start": 39.675,
+     "end": 40.315
+    },
+    {
+     "w": "and",
+     "start": 40.395,
+     "end": 40.475
+    },
+    {
+     "w": "their",
+     "start": 40.555,
+     "end": 40.635
+    },
+    {
+     "w": "small",
+     "start": 40.715,
+     "end": 41.035
+    },
+    {
+     "w": "light",
+     "start": 41.115,
+     "end": 41.435
+    },
+    {
+     "w": "fails",
+     "start": 41.595,
+     "end": 41.915
+    },
+    {
+     "w": "on",
+     "start": 41.995,
+     "end": 42.075
+    },
+    {
+     "w": "polished",
+     "start": 42.155,
+     "end": 42.555
+    },
+    {
+     "w": "stone,",
+     "start": 42.635,
+     "end": 43.275
+    },
+    {
+     "w": "and",
+     "start": 43.395,
+     "end": 43.515
+    },
+    {
+     "w": "on",
+     "start": 43.595,
+     "end": 43.755
+    },
+    {
+     "w": "glossy",
+     "start": 43.835,
+     "end": 44.315
+    },
+    {
+     "w": "or",
+     "start": 44.395,
+     "end": 44.475
+    },
+    {
+     "w": "clear",
+     "start": 44.555,
+     "end": 44.795
+    },
+    {
+     "w": "surfaces.",
+     "start": 44.875,
+     "end": 45.755
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 45.973,
+   "end": 50.591,
+   "text": "So some mice use a laser instead, which does better on glossy surfaces.",
+   "words": [
+    {
+     "w": "So",
+     "start": 45.973,
+     "end": 46.202
+    },
+    {
+     "w": "some",
+     "start": 46.442,
+     "end": 46.602
+    },
+    {
+     "w": "mice",
+     "start": 46.682,
+     "end": 47.002
+    },
+    {
+     "w": "use",
+     "start": 47.082,
+     "end": 47.162
+    },
+    {
+     "w": "a",
+     "start": 47.242,
+     "end": 47.322
+    },
+    {
+     "w": "laser",
+     "start": 47.402,
+     "end": 47.722
+    },
+    {
+     "w": "instead,",
+     "start": 47.802,
+     "end": 48.522
+    },
+    {
+     "w": "which",
+     "start": 48.642,
+     "end": 48.762
+    },
+    {
+     "w": "does",
+     "start": 48.842,
+     "end": 48.922
+    },
+    {
+     "w": "better",
+     "start": 49.002,
+     "end": 49.242
+    },
+    {
+     "w": "on",
+     "start": 49.322,
+     "end": 49.402
+    },
+    {
+     "w": "glossy",
+     "start": 49.482,
+     "end": 49.802
+    },
+    {
+     "w": "surfaces.",
+     "start": 49.882,
+     "end": 50.682
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 50.941,
+   "end": 54.592,
+   "text": "Follow along, because next we are building a self-checkout.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 50.941,
+     "end": 51.2
+    },
+    {
+     "w": "along,",
+     "start": 51.44,
+     "end": 51.84
+    },
+    {
+     "w": "because",
+     "start": 52.0,
+     "end": 52.16
+    },
+    {
+     "w": "next",
+     "start": 52.24,
+     "end": 52.64
+    },
+    {
+     "w": "we",
+     "start": 52.8,
+     "end": 52.88
+    },
+    {
+     "w": "are",
+     "start": 52.96,
+     "end": 53.04
+    },
+    {
+     "w": "building",
+     "start": 53.24,
+     "end": 53.44
+    },
+    {
+     "w": "a",
+     "start": 53.48,
+     "end": 53.52
+    },
+    {
+     "w": "self-checkout.",
+     "start": 53.68,
+     "end": 54.72
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 54.942,
+   "end": 59.348,
+   "text": "A mouse never feels your hand. It only measures how the desk slid under it.",
+   "words": [
+    {
+     "w": "A",
+     "start": 54.942,
+     "end": 55.044
+    },
+    {
+     "w": "mouse",
+     "start": 55.244,
+     "end": 55.444
+    },
+    {
+     "w": "never",
+     "start": 55.524,
+     "end": 55.764
+    },
+    {
+     "w": "feels",
+     "start": 55.924,
+     "end": 56.164
+    },
+    {
+     "w": "your",
+     "start": 56.244,
+     "end": 56.324
+    },
+    {
+     "w": "hand.",
+     "start": 56.524,
+     "end": 56.974
+    },
+    {
+     "w": "It",
+     "start": 57.054,
+     "end": 57.134
+    },
+    {
+     "w": "only",
+     "start": 57.214,
+     "end": 57.374
+    },
+    {
+     "w": "measures",
+     "start": 57.454,
+     "end": 57.774
+    },
+    {
+     "w": "how",
+     "start": 57.854,
+     "end": 57.934
+    },
+    {
+     "w": "the",
+     "start": 58.014,
+     "end": 58.174
+    },
+    {
+     "w": "desk",
+     "start": 58.374,
+     "end": 58.574
+    },
+    {
+     "w": "slid",
+     "start": 58.654,
+     "end": 58.814
+    },
+    {
+     "w": "under",
+     "start": 58.894,
+     "end": 59.054
+    },
+    {
+     "w": "it.",
+     "start": 59.134,
+     "end": 59.534
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 59.698,
+   "end": 63.923,
+   "text": "An optical mouse takes one thousand pictures or more every second.",
+   "words": [
+    {
+     "w": "An",
+     "start": 59.698,
+     "end": 59.804
+    },
+    {
+     "w": "optical",
+     "start": 59.884,
+     "end": 60.284
+    },
+    {
+     "w": "mouse",
+     "start": 60.364,
+     "end": 60.684
+    },
+    {
+     "w": "takes",
+     "start": 60.764,
+     "end": 61.004
+    },
+    {
+     "w": "one",
+     "start": 61.164,
+     "end": 61.244
+    },
+    {
+     "w": "thousand",
+     "start": 61.404,
+     "end": 61.724
+    },
+    {
+     "w": "pictures",
+     "start": 61.804,
+     "end": 62.204
+    },
+    {
+     "w": "or",
+     "start": 62.284,
+     "end": 62.364
+    },
+    {
+     "w": "more",
+     "start": 62.444,
+     "end": 62.844
+    },
+    {
+     "w": "every",
+     "start": 62.924,
+     "end": 63.244
+    },
+    {
+     "w": "second.",
+     "start": 63.404,
+     "end": 64.124
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.273,
+   "end": 67.505,
+   "text": "And congrats, you just built a computer mouse yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.273,
+     "end": 64.454
+    },
+    {
+     "w": "congrats,",
+     "start": 64.574,
+     "end": 65.414
+    },
+    {
+     "w": "you",
+     "start": 65.494,
+     "end": 65.574
+    },
+    {
+     "w": "just",
+     "start": 65.654,
+     "end": 65.814
+    },
+    {
+     "w": "built",
+     "start": 65.934,
+     "end": 66.054
+    },
+    {
+     "w": "a",
+     "start": 66.094,
+     "end": 66.134
+    },
+    {
+     "w": "computer",
+     "start": 66.334,
+     "end": 66.534
+    },
+    {
+     "w": "mouse",
+     "start": 66.614,
+     "end": 66.854
+    },
+    {
+     "w": "yourself.",
+     "start": 66.934,
+     "end": 67.574
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.855,
+   "end": 71.836,
+   "text": "A mouse stares at your desk all day, and never once looks up.",
+   "words": [
+    {
+     "w": "A",
+     "start": 67.855,
+     "end": 67.959
+    },
+    {
+     "w": "mouse",
+     "start": 68.039,
+     "end": 68.359
+    },
+    {
+     "w": "stares",
+     "start": 68.439,
+     "end": 68.679
+    },
+    {
+     "w": "at",
+     "start": 68.759,
+     "end": 68.839
+    },
+    {
+     "w": "your",
+     "start": 68.919,
+     "end": 68.999
+    },
+    {
+     "w": "desk",
+     "start": 69.199,
+     "end": 69.399
+    },
+    {
+     "w": "all",
+     "start": 69.519,
+     "end": 69.639
+    },
+    {
+     "w": "day,",
+     "start": 69.719,
+     "end": 70.199
+    },
+    {
+     "w": "and",
+     "start": 70.319,
+     "end": 70.439
+    },
+    {
+     "w": "never",
+     "start": 70.519,
+     "end": 70.759
+    },
+    {
+     "w": "once",
+     "start": 70.919,
+     "end": 71.159
+    },
+    {
+     "w": "looks",
+     "start": 71.239,
+     "end": 71.479
+    },
+    {
+     "w": "up.",
+     "start": 71.559,
+     "end": 71.959
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,233 @@
+{
+ "slug": "ep187-shopgate",
+ "kit": "shopgate",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A shop gate beeps because a tiny tag in your bag just rang like a bell.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Nobody can watch every item, so how does a gate know?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So we hide a thin tag inside the label. It has a coil, a tiny plate and no battery.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a tag with no battery cannot shout. So how does the gate hear it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the gate sends a radio wave. The tag rings back at one note, like a humming glass.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a paid item would ring too, and beep at the door.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So at the till, a pad hits the label with a strong wave, and a tiny part burns out. The tag goes quiet.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But clothes need a tag that will not peel off.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a hard plastic tag clips on, and only a tool at the till lets it go.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a car that keeps its distance by itself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A shop gate listens for a tag that rings at one note, and the till silences it when you pay.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "One common kind rings about eight million times a second. The first tags came in nineteen sixty-four.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a shop security gate yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "It even beeps when you walk in, because another shop forgot to switch off your tag.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.37,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/220",
+   "mix_lines_off": [
+    "L 6 1 diff  | but a paid item would ring 2 and beep at the door.",
+    "L12 4 diff  | One common kind rings about 8 million times a second. The first tags came in 1964."
+   ],
+   "size_mb": 11.6,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "بوابة المحل تصفّر لأن ملصق صغير رنّ مثل الجرس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "محد يراقب كل غرض. طيب، كيف تعرف البوابة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فنحط ملصق رفيع داخل السعر، فيه لفّة سلك وقطعة صغيرة، وبدون بطارية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس ملصق بدون بطارية ما يقدر يصارخ. فكيف تسمعه البوابة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالبوابة ترسل موجة راديو، والملصق يرد بنغمة وحدة، مثل كاسة تطنّ.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الغرض اللي دفعت حقه بيرنّ كمان، ويصفّر عند الباب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فعند الكاشير، جهاز يعطيه موجة قوية تحرق شي صغير داخله، ويسكت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الملابس تحتاج قطعة ما تنشال بسهولة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فنركّب قطعة قاسية، وما يفكّها إلا جهاز عند الكاشير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني سيارة تحافظ على المسافة لحالها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "بوابة المحل تسمع ملصق يرنّ بنغمة وحدة. والكاشير يسكته لما تدفع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "نوع مشهور يرنّ تقريبا ثمانية ملايين مرة في الثانية. وأول ملصقات طلعت في الستينات.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت بوابة إنذار المحلات بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وتصفّر لك وانت داخل، لأن محل ثاني نسي يسكّته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.27,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.8,
+   "cover": true
+  }
+ }
+}

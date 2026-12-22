@@ -1,0 +1,234 @@
+{
+ "slug": "ep157-studfinder",
+ "kit": "studfinder",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A small box can find the wood hiding inside your wall.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But the wall looks blank. So how does a box know?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the first box used a magnet. Wall boards are nailed to wooden studs, and it finds the nails.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a nail can sit anywhere along a stud. So the magnet cannot show where the wood ends.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the next box makes a tiny electric field. Wood changes it more than air does, and it feels that.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But walls differ, so a box can guess wrong. Its edge can be off by an inch or more.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So start on a spot with no wood. Press the button, slide along, and mark where it beeps.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But some old walls are hard to read. And wood is not all that hides in there.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So some boxes use radar. They find pipes and live wires too, so you can avoid them.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a car differential.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The box knows because wood changes an electric field more than air does. It never sees the wood.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Studs usually sit sixteen or twenty-four inches apart. Find one, and you know where to look next.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a stud finder yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And after all that, the shelf still hangs crooked.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.83,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "6/214",
+   "mix_lines_off": [
+    "L 3 2 diff  | So the first box used a magnet. Wallboards are nailed to wooden studs, and it finds the nails.",
+    "L 7 1 diff  | So, start on the spot with no wood. Press the button, slide along, and mark where it beeps.",
+    "L12 3 diff  | Studs usually sit 16 or 24 inches apart. Find one and you know where to look next."
+   ],
+   "size_mb": 13.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "جهاز صغير يلقى الخشب المخبّى جوا الجدار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس الجدار شكله واحد. كيف يعرف الجهاز؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فأول جهاز استخدم مغناطيس. الألواح مسمّرة بأعمدة خشب، والمغناطيس يلقى المسامير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس المسمار يكون بأي مكان بالعمود، عشان كذا ما يبين وين ينتهي الخشب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالثاني يسوي مجال كهربائي صغير. الخشب يغيّره أكثر من الهوا، فيحس به.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كل جدار يختلف، فالجهاز ممكن يغلط بإنش أو أكثر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فابدأ من مكان بدون خشب. اكبس الزر، وحرّك الجهاز، وعلّم مكان الصفير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الجدران القديمة صعبة القراءة. والخشب مو الشي الوحيد جوا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فبعض الأجهزة تستخدم الرادار، وتلقى الأنابيب والأسلاك عشان تتجنبها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني دفرنس السيارة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "يعرف لأن الخشب يغيّر المجال الكهربائي أكثر من الهوا. هو ما يشوف الخشب أبدًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "الأعمدة غالبًا تبعد ستة عشر أو أربعة وعشرين إنش. لقيت واحد؟ عرفت اللي بعده.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كاشف الخشب بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وبعد كل هذا، الرف يطلع مايل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 76.0,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 12.8,
+   "cover": true
+  }
+ }
+}

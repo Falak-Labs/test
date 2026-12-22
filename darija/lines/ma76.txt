@@ -1,0 +1,12 @@
+# Yallah Say, episode 76 (ma): five phrases, quiz, hard word (Happy) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Happy: P ماشي B! كيفاش؟ بقا حتى للآخر!
+T | p01t | أنا فرحان بزاف!
+T | p02t | مبروك عيد ميلاد!
+T | p03t | يالله نضحكو!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Happy.
+T | w6 | Good job! Happy!
+T | v2 | أنا فرحان اليوم.
+T | Tsl | Hap... ee.

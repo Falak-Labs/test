@@ -1,0 +1,13 @@
+fluorescent: 71.50s, 2145 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/fluorescent/cover.png: ['FLUORESCENT', 'TUBE'] (frame 0 of the video)
+video done in 389s
+audio done
+final out/fluorescent/fluorescent_final.mp4
+QA  duration 71.50s  loudness -14.0 LUFS  true peak -1.9 dBFS  1080x1920 @ 30/1  frames 2145
+QA sheet out/fluorescent/qa_sheet.png

@@ -1,0 +1,15 @@
+{
+ "targets": {
+  "ar.tiktok": {
+   "id": "6b25be1047b676a50636e8ca",
+   "channel": "6b028c3b8541f09ecb5fd4ae",
+   "service": "tiktok",
+   "status": "sent",
+   "dueAt": "2026-12-20T15:02:56.000Z",
+   "planned": "2026-12-20T07:00:00-08:00",
+   "created": "2026-12-18T23:13:18+00:00",
+   "sentAt": "2026-12-20T15:08:32.309Z",
+   "link": "https://tiktok.com/@thedarktoldmear/video/7721403025486515470"
+  }
+ }
+}

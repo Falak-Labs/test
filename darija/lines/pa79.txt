@@ -1,0 +1,5 @@
+# Yallah Say wheel 79 (pa): the teacher's three questions.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | q1 | بدك الحساب بالمطعم، كيف بتحكيها بالإنجليزي؟
+T | q2 | بتدوّر على البوابة تبعت، الطيارة بالمطار
+T | q3 | المي السخنة مش شغالة، بالفندق

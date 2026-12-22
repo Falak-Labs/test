@@ -1,0 +1,170 @@
+{
+ "title": "Tools",
+ "slow_take": true,
+ "word": {
+  "full": "Scissors",
+  "parts": [
+   "Scis",
+   "sors"
+  ],
+  "say": [
+   "SIZ",
+   "erz"
+  ],
+  "tts": [
+   "Siz",
+   "erz"
+  ],
+  "slow": "Siz... erz.",
+  "mean": "مقص",
+  "ar": {
+   "ma": "سيزرز",
+   "pa": "سيزرز"
+  }
+ },
+ "en": [
+  [
+   "I need scissors.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Where are they?",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Cut the paper.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Be careful!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Scissors",
+  "mark": [
+   1,
+   2
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Scissors fiha 8 d l7rouf walakin 5 dyal l-aswat! Bqa 7ta l-akhir!",
+    "Scissors فيها 8 د الحروف ولكن 5 د الأصوات! بقا حتى للآخر!",
+    "Scissors has 8 letters but 5 sounds! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "مقص",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Bghit mqass.",
+    "بغيت مقص."
+   ],
+   [
+    "Fin homa?",
+    "فين هوما؟"
+   ],
+   [
+    "Qta3 l-wraqa.",
+    "قطع الورقة."
+   ],
+   [
+    "Dir balek!",
+    "دير بالك!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I cut the paper with scissors.",
+   "hot": [
+    5
+   ],
+   "dz": "Kanqta3 l-wraqa blmqass.",
+   "ar": "كنقطع الورقة بالمقص."
+  },
+  "ah": [
+   "سيـ",
+   "زرز"
+  ],
+  "mean": "مقص",
+  "hookq": "شنو السكتة؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Scissors fiha 8 7aruf bas 5 aswat! Dallak la-akher!",
+    "Scissors فيها 8 حروف بس 5 أصوات! ضلك للآخر!",
+    "Scissors has 8 letters but 5 sounds! Stay to the end!"
+   ]
+  ],
+  "board": [
+   "مقص",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Biddi maqas.",
+    "بدي مقص."
+   ],
+   [
+    "Wein hinne?",
+    "وين هنن؟"
+   ],
+   [
+    "Qos el-waraqa.",
+    "قص الورقة."
+   ],
+   [
+    "Khalli balak!",
+    "خلي بالك!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I cut the paper with scissors.",
+   "hot": [
+    5
+   ],
+   "dz": "Baqus el-waraqa bel-maqas.",
+   "ar": "بقص الورقة بالمقص."
+  },
+  "ah": [
+   "سيـ",
+   "زرز"
+  ],
+  "mean": "مقص",
+  "hookq": "شو السكتة؟",
+  "stay": "ضلك للآخر!"
+ }
+}

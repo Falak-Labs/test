@@ -1,0 +1,1113 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 66.287,
+ "words": 198,
+ "words_per_sec": 2.99,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.055,
+   "text": "One computer does not even blink when the power dies.",
+   "words": [
+    {
+     "w": "One",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "computer",
+     "start": 0.48,
+     "end": 0.72
+    },
+    {
+     "w": "does",
+     "start": 0.8,
+     "end": 0.88
+    },
+    {
+     "w": "not",
+     "start": 0.96,
+     "end": 1.12
+    },
+    {
+     "w": "even",
+     "start": 1.24,
+     "end": 1.36
+    },
+    {
+     "w": "blink",
+     "start": 1.44,
+     "end": 1.92
+    },
+    {
+     "w": "when",
+     "start": 2.0,
+     "end": 2.08
+    },
+    {
+     "w": "the",
+     "start": 2.12,
+     "end": 2.16
+    },
+    {
+     "w": "power",
+     "start": 2.24,
+     "end": 2.48
+    },
+    {
+     "w": "dies.",
+     "start": 2.56,
+     "end": 3.2
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.405,
+   "end": 7.734,
+   "text": "But a computer needs power every second. So how does it not notice?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.405,
+     "end": 3.563
+    },
+    {
+     "w": "a",
+     "start": 3.59,
+     "end": 3.616
+    },
+    {
+     "w": "computer",
+     "start": 3.643,
+     "end": 4.043
+    },
+    {
+     "w": "needs",
+     "start": 4.123,
+     "end": 4.283
+    },
+    {
+     "w": "power",
+     "start": 4.363,
+     "end": 4.683
+    },
+    {
+     "w": "every",
+     "start": 4.843,
+     "end": 5.083
+    },
+    {
+     "w": "second.",
+     "start": 5.243,
+     "end": 5.723
+    },
+    {
+     "w": "So",
+     "start": 5.993,
+     "end": 6.153
+    },
+    {
+     "w": "how",
+     "start": 6.393,
+     "end": 6.473
+    },
+    {
+     "w": "does",
+     "start": 6.553,
+     "end": 6.633
+    },
+    {
+     "w": "it",
+     "start": 6.713,
+     "end": 6.793
+    },
+    {
+     "w": "not",
+     "start": 6.873,
+     "end": 7.033
+    },
+    {
+     "w": "notice?",
+     "start": 7.113,
+     "end": 7.913
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.084,
+   "end": 14.111,
+   "text": "So we put a battery in a box between the wall and the computer. That box is called a UPS.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.084,
+     "end": 8.259
+    },
+    {
+     "w": "we",
+     "start": 8.319,
+     "end": 8.519
+    },
+    {
+     "w": "put",
+     "start": 8.559,
+     "end": 8.692
+    },
+    {
+     "w": "a",
+     "start": 8.719,
+     "end": 8.76
+    },
+    {
+     "w": "battery",
+     "start": 8.799,
+     "end": 9.28
+    },
+    {
+     "w": "in",
+     "start": 9.32,
+     "end": 9.36
+    },
+    {
+     "w": "a",
+     "start": 9.44,
+     "end": 9.52
+    },
+    {
+     "w": "box",
+     "start": 9.719,
+     "end": 9.92
+    },
+    {
+     "w": "between",
+     "start": 10.0,
+     "end": 10.32
+    },
+    {
+     "w": "the",
+     "start": 10.36,
+     "end": 10.399
+    },
+    {
+     "w": "wall",
+     "start": 10.48,
+     "end": 10.8
+    },
+    {
+     "w": "and",
+     "start": 10.879,
+     "end": 10.959
+    },
+    {
+     "w": "the",
+     "start": 11.0,
+     "end": 11.039
+    },
+    {
+     "w": "computer.",
+     "start": 11.119,
+     "end": 11.734
+    },
+    {
+     "w": "That",
+     "start": 11.91,
+     "end": 12.07
+    },
+    {
+     "w": "box",
+     "start": 12.15,
+     "end": 12.39
+    },
+    {
+     "w": "is",
+     "start": 12.469,
+     "end": 12.629
+    },
+    {
+     "w": "called",
+     "start": 12.789,
+     "end": 12.949
+    },
+    {
+     "w": "a",
+     "start": 13.03,
+     "end": 13.11
+    },
+    {
+     "w": "UPS.",
+     "start": 13.19,
+     "end": 14.23
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.461,
+   "end": 19.199,
+   "text": "But a battery pushes electricity one way, and the wall pushes it back and forth.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.461,
+     "end": 14.621
+    },
+    {
+     "w": "a",
+     "start": 14.661,
+     "end": 14.701
+    },
+    {
+     "w": "battery",
+     "start": 14.781,
+     "end": 15.181
+    },
+    {
+     "w": "pushes",
+     "start": 15.261,
+     "end": 15.581
+    },
+    {
+     "w": "electricity",
+     "start": 15.821,
+     "end": 16.301
+    },
+    {
+     "w": "one",
+     "start": 16.381,
+     "end": 16.541
+    },
+    {
+     "w": "way,",
+     "start": 16.621,
+     "end": 17.051
+    },
+    {
+     "w": "and",
+     "start": 17.131,
+     "end": 17.211
+    },
+    {
+     "w": "the",
+     "start": 17.251,
+     "end": 17.291
+    },
+    {
+     "w": "wall",
+     "start": 17.371,
+     "end": 17.691
+    },
+    {
+     "w": "pushes",
+     "start": 17.771,
+     "end": 18.091
+    },
+    {
+     "w": "it",
+     "start": 18.171,
+     "end": 18.251
+    },
+    {
+     "w": "back",
+     "start": 18.331,
+     "end": 18.491
+    },
+    {
+     "w": "and",
+     "start": 18.571,
+     "end": 18.731
+    },
+    {
+     "w": "forth.",
+     "start": 18.931,
+     "end": 19.371
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.549,
+   "end": 24.667,
+   "text": "So an inverter turns battery power into wall power, and a charger fills the battery.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.549,
+     "end": 19.774
+    },
+    {
+     "w": "an",
+     "start": 19.934,
+     "end": 20.014
+    },
+    {
+     "w": "inverter",
+     "start": 20.094,
+     "end": 20.494
+    },
+    {
+     "w": "turns",
+     "start": 20.574,
+     "end": 20.894
+    },
+    {
+     "w": "battery",
+     "start": 20.974,
+     "end": 21.294
+    },
+    {
+     "w": "power",
+     "start": 21.374,
+     "end": 21.694
+    },
+    {
+     "w": "into",
+     "start": 21.774,
+     "end": 22.014
+    },
+    {
+     "w": "wall",
+     "start": 22.094,
+     "end": 22.254
+    },
+    {
+     "w": "power,",
+     "start": 22.334,
+     "end": 22.894
+    },
+    {
+     "w": "and",
+     "start": 22.974,
+     "end": 23.054
+    },
+    {
+     "w": "a",
+     "start": 23.094,
+     "end": 23.134
+    },
+    {
+     "w": "charger",
+     "start": 23.214,
+     "end": 23.694
+    },
+    {
+     "w": "fills",
+     "start": 23.774,
+     "end": 24.014
+    },
+    {
+     "w": "the",
+     "start": 24.094,
+     "end": 24.134
+    },
+    {
+     "w": "battery.",
+     "start": 24.174,
+     "end": 24.814
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.017,
+   "end": 29.273,
+   "text": "But if the switch to the battery is slow, the computer goes dark first.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.017,
+     "end": 25.17
+    },
+    {
+     "w": "if",
+     "start": 25.25,
+     "end": 25.33
+    },
+    {
+     "w": "the",
+     "start": 25.41,
+     "end": 25.49
+    },
+    {
+     "w": "switch",
+     "start": 25.57,
+     "end": 25.81
+    },
+    {
+     "w": "to",
+     "start": 25.89,
+     "end": 25.97
+    },
+    {
+     "w": "the",
+     "start": 26.01,
+     "end": 26.05
+    },
+    {
+     "w": "battery",
+     "start": 26.25,
+     "end": 26.45
+    },
+    {
+     "w": "is",
+     "start": 26.57,
+     "end": 26.69
+    },
+    {
+     "w": "slow,",
+     "start": 26.93,
+     "end": 27.49
+    },
+    {
+     "w": "the",
+     "start": 27.53,
+     "end": 27.57
+    },
+    {
+     "w": "computer",
+     "start": 27.65,
+     "end": 28.05
+    },
+    {
+     "w": "goes",
+     "start": 28.09,
+     "end": 28.29
+    },
+    {
+     "w": "dark",
+     "start": 28.37,
+     "end": 28.61
+    },
+    {
+     "w": "first.",
+     "start": 28.69,
+     "end": 29.41
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.623,
+   "end": 34.92,
+   "text": "So a switch watches the wall and moves the computer to the battery the moment the power dies.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.623,
+     "end": 29.854
+    },
+    {
+     "w": "a",
+     "start": 30.014,
+     "end": 30.093
+    },
+    {
+     "w": "switch",
+     "start": 30.174,
+     "end": 30.494
+    },
+    {
+     "w": "watches",
+     "start": 30.573,
+     "end": 30.974
+    },
+    {
+     "w": "the",
+     "start": 31.014,
+     "end": 31.054
+    },
+    {
+     "w": "wall",
+     "start": 31.134,
+     "end": 31.534
+    },
+    {
+     "w": "and",
+     "start": 31.613,
+     "end": 31.694
+    },
+    {
+     "w": "moves",
+     "start": 31.773,
+     "end": 32.014
+    },
+    {
+     "w": "the",
+     "start": 32.054,
+     "end": 32.093
+    },
+    {
+     "w": "computer",
+     "start": 32.334,
+     "end": 32.574
+    },
+    {
+     "w": "to",
+     "start": 32.614,
+     "end": 32.654
+    },
+    {
+     "w": "the",
+     "start": 32.733,
+     "end": 32.813
+    },
+    {
+     "w": "battery",
+     "start": 33.054,
+     "end": 33.294
+    },
+    {
+     "w": "the",
+     "start": 33.414,
+     "end": 33.533
+    },
+    {
+     "w": "moment",
+     "start": 33.614,
+     "end": 33.854
+    },
+    {
+     "w": "the",
+     "start": 33.934,
+     "end": 34.014
+    },
+    {
+     "w": "power",
+     "start": 34.173,
+     "end": 34.334
+    },
+    {
+     "w": "dies.",
+     "start": 34.374,
+     "end": 35.054
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.27,
+   "end": 38.067,
+   "text": "But even a fast switch leaves a tiny gap.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.27,
+     "end": 35.405
+    },
+    {
+     "w": "even",
+     "start": 35.485,
+     "end": 35.645
+    },
+    {
+     "w": "a",
+     "start": 35.725,
+     "end": 35.885
+    },
+    {
+     "w": "fast",
+     "start": 36.085,
+     "end": 36.285
+    },
+    {
+     "w": "switch",
+     "start": 36.365,
+     "end": 36.765
+    },
+    {
+     "w": "leaves",
+     "start": 36.845,
+     "end": 37.085
+    },
+    {
+     "w": "a",
+     "start": 37.165,
+     "end": 37.245
+    },
+    {
+     "w": "tiny",
+     "start": 37.445,
+     "end": 37.645
+    },
+    {
+     "w": "gap.",
+     "start": 37.725,
+     "end": 38.285
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.417,
+   "end": 43.73,
+   "text": "So the best kind runs the computer from the battery all the time. The wall only keeps it full.",
+   "words": [
+    {
+     "w": "So",
+     "start": 38.417,
+     "end": 38.577
+    },
+    {
+     "w": "the",
+     "start": 38.617,
+     "end": 38.657
+    },
+    {
+     "w": "best",
+     "start": 38.737,
+     "end": 38.977
+    },
+    {
+     "w": "kind",
+     "start": 39.057,
+     "end": 39.377
+    },
+    {
+     "w": "runs",
+     "start": 39.457,
+     "end": 39.697
+    },
+    {
+     "w": "the",
+     "start": 39.737,
+     "end": 39.777
+    },
+    {
+     "w": "computer",
+     "start": 39.857,
+     "end": 40.257
+    },
+    {
+     "w": "from",
+     "start": 40.337,
+     "end": 40.417
+    },
+    {
+     "w": "the",
+     "start": 40.457,
+     "end": 40.497
+    },
+    {
+     "w": "battery",
+     "start": 40.577,
+     "end": 40.977
+    },
+    {
+     "w": "all",
+     "start": 41.137,
+     "end": 41.297
+    },
+    {
+     "w": "the",
+     "start": 41.377,
+     "end": 41.457
+    },
+    {
+     "w": "time.",
+     "start": 41.537,
+     "end": 41.937
+    },
+    {
+     "w": "The",
+     "start": 42.177,
+     "end": 42.257
+    },
+    {
+     "w": "wall",
+     "start": 42.337,
+     "end": 42.657
+    },
+    {
+     "w": "only",
+     "start": 42.737,
+     "end": 42.897
+    },
+    {
+     "w": "keeps",
+     "start": 42.977,
+     "end": 43.137
+    },
+    {
+     "w": "it",
+     "start": 43.217,
+     "end": 43.297
+    },
+    {
+     "w": "full.",
+     "start": 43.377,
+     "end": 43.857
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 44.081,
+   "end": 47.694,
+   "text": "Follow along, because next we are building a tuning fork.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 44.08,
+     "end": 44.4
+    },
+    {
+     "w": "along,",
+     "start": 44.641,
+     "end": 45.041
+    },
+    {
+     "w": "because",
+     "start": 45.2,
+     "end": 45.361
+    },
+    {
+     "w": "next",
+     "start": 45.44,
+     "end": 45.84
+    },
+    {
+     "w": "we",
+     "start": 46.001,
+     "end": 46.08
+    },
+    {
+     "w": "are",
+     "start": 46.16,
+     "end": 46.241
+    },
+    {
+     "w": "building",
+     "start": 46.44,
+     "end": 46.641
+    },
+    {
+     "w": "a",
+     "start": 46.72,
+     "end": 46.8
+    },
+    {
+     "w": "tuning",
+     "start": 46.88,
+     "end": 47.2
+    },
+    {
+     "w": "fork.",
+     "start": 47.281,
+     "end": 47.84
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.044,
+   "end": 51.998,
+   "text": "The battery takes over so fast that the computer never feels the gap.",
+   "words": [
+    {
+     "w": "The",
+     "start": 48.044,
+     "end": 48.204
+    },
+    {
+     "w": "battery",
+     "start": 48.364,
+     "end": 48.524
+    },
+    {
+     "w": "takes",
+     "start": 48.644,
+     "end": 48.764
+    },
+    {
+     "w": "over",
+     "start": 48.844,
+     "end": 49.164
+    },
+    {
+     "w": "so",
+     "start": 49.324,
+     "end": 49.484
+    },
+    {
+     "w": "fast",
+     "start": 49.724,
+     "end": 49.964
+    },
+    {
+     "w": "that",
+     "start": 50.044,
+     "end": 50.124
+    },
+    {
+     "w": "the",
+     "start": 50.164,
+     "end": 50.204
+    },
+    {
+     "w": "computer",
+     "start": 50.444,
+     "end": 50.684
+    },
+    {
+     "w": "never",
+     "start": 50.844,
+     "end": 51.084
+    },
+    {
+     "w": "feels",
+     "start": 51.164,
+     "end": 51.404
+    },
+    {
+     "w": "the",
+     "start": 51.444,
+     "end": 51.484
+    },
+    {
+     "w": "gap.",
+     "start": 51.564,
+     "end": 52.124
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 52.348,
+   "end": 58.507,
+   "text": "But a battery only lasts minutes, up to about fifteen. That is enough to save your work and shut down.",
+   "words": [
+    {
+     "w": "But",
+     "start": 52.348,
+     "end": 52.498
+    },
+    {
+     "w": "a",
+     "start": 52.658,
+     "end": 52.738
+    },
+    {
+     "w": "battery",
+     "start": 52.818,
+     "end": 53.218
+    },
+    {
+     "w": "only",
+     "start": 53.298,
+     "end": 53.458
+    },
+    {
+     "w": "lasts",
+     "start": 53.538,
+     "end": 53.938
+    },
+    {
+     "w": "minutes,",
+     "start": 54.018,
+     "end": 54.658
+    },
+    {
+     "w": "up",
+     "start": 54.738,
+     "end": 54.818
+    },
+    {
+     "w": "to",
+     "start": 54.858,
+     "end": 54.898
+    },
+    {
+     "w": "about",
+     "start": 54.978,
+     "end": 55.218
+    },
+    {
+     "w": "fifteen.",
+     "start": 55.298,
+     "end": 56.118
+    },
+    {
+     "w": "That",
+     "start": 56.198,
+     "end": 56.278
+    },
+    {
+     "w": "is",
+     "start": 56.358,
+     "end": 56.438
+    },
+    {
+     "w": "enough",
+     "start": 56.518,
+     "end": 56.678
+    },
+    {
+     "w": "to",
+     "start": 56.758,
+     "end": 56.838
+    },
+    {
+     "w": "save",
+     "start": 56.918,
+     "end": 57.078
+    },
+    {
+     "w": "your",
+     "start": 57.158,
+     "end": 57.238
+    },
+    {
+     "w": "work",
+     "start": 57.318,
+     "end": 57.638
+    },
+    {
+     "w": "and",
+     "start": 57.678,
+     "end": 57.718
+    },
+    {
+     "w": "shut",
+     "start": 57.878,
+     "end": 58.038
+    },
+    {
+     "w": "down.",
+     "start": 58.118,
+     "end": 58.678
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 58.857,
+   "end": 61.817,
+   "text": "And congrats, you just built a UPS yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 58.857,
+     "end": 59.017
+    },
+    {
+     "w": "congrats,",
+     "start": 59.097,
+     "end": 59.897
+    },
+    {
+     "w": "you",
+     "start": 59.977,
+     "end": 60.057
+    },
+    {
+     "w": "just",
+     "start": 60.137,
+     "end": 60.297
+    },
+    {
+     "w": "built",
+     "start": 60.417,
+     "end": 60.537
+    },
+    {
+     "w": "a",
+     "start": 60.577,
+     "end": 60.617
+    },
+    {
+     "w": "UPS",
+     "start": 60.697,
+     "end": 61.177
+    },
+    {
+     "w": "yourself.",
+     "start": 61.297,
+     "end": 61.977
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 62.167,
+   "end": 66.287,
+   "text": "A UPS cannot beat a blackout. It just gives you time to hit save.",
+   "words": [
+    {
+     "w": "A",
+     "start": 62.167,
+     "end": 62.268
+    },
+    {
+     "w": "UPS",
+     "start": 62.348,
+     "end": 62.908
+    },
+    {
+     "w": "cannot",
+     "start": 62.988,
+     "end": 63.468
+    },
+    {
+     "w": "beat",
+     "start": 63.548,
+     "end": 63.708
+    },
+    {
+     "w": "a",
+     "start": 63.735,
+     "end": 63.761
+    },
+    {
+     "w": "blackout.",
+     "start": 63.788,
+     "end": 64.538
+    },
+    {
+     "w": "It",
+     "start": 64.578,
+     "end": 64.618
+    },
+    {
+     "w": "just",
+     "start": 64.698,
+     "end": 64.778
+    },
+    {
+     "w": "gives",
+     "start": 64.858,
+     "end": 65.018
+    },
+    {
+     "w": "you",
+     "start": 65.058,
+     "end": 65.098
+    },
+    {
+     "w": "time",
+     "start": 65.178,
+     "end": 65.418
+    },
+    {
+     "w": "to",
+     "start": 65.498,
+     "end": 65.538
+    },
+    {
+     "w": "hit",
+     "start": 65.578,
+     "end": 65.738
+    },
+    {
+     "w": "save.",
+     "start": 65.818,
+     "end": 66.458
+    }
+   ]
+  }
+ ]
+}

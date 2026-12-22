@@ -1,0 +1,233 @@
+{
+ "slug": "ep144-coalarm",
+ "kit": "coalarm",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "You cannot see or smell or taste carbon monoxide.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "A fire or heater with too little air makes it. So how do you find it?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "An alarm senses it for you. Inside, a small chemical cell makes a tiny electric signal when the gas touches it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But you already have a smoke alarm. Is that enough?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "No. A smoke alarm waits for smoke, and this gas is not smoke, so it needs its own sensor.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But how much is too much? The gas takes the place of oxygen in your blood.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the alarm tracks amount and time. A little for hours sounds it, and a lot sounds it fast.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But charcoal burns with very little smoke, so nothing else warns you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So never burn charcoal inside a home, garage, car or tent. Light it outside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a hearing aid.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "An alarm finds this gas with a sensor made just for it, because no nose can.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Four beeps means carbon monoxide, so go outside and call for help. Replace the alarm every five to seven years.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a carbon monoxide alarm yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And it is the one alarm you hope never to hear.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.67,
+   "lufs": -14.0,
+   "peak": -1.9,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/203",
+   "mix_lines_off": [
+    "L10 2 diff  | Follow along, because next we're building a hearing aid.",
+    "L12 1 diff  | 4 beeps means carbon monoxide, so go outside and call for help. Replace the alarm every 5 to 7 years."
+   ],
+   "size_mb": 11.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "أول أكسيد الكربون ما له لون ولا ريحة ولا طعم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "نار أو دفاية بدون هوا كفاية تطلعه. كيف تكشفه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالجهاز يحس فيه عنك. خلية داخله تحوّل الغاز لإشارة كهرباء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس عندك جهاز دخان. ما يكفي؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "لا. الغاز مو دخان، عشان كذا جهاز الدخان ما يحس فيه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كم الكمية الخطرة؟ الغاز يحل مكان الأكسجين في دمك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالجهاز يحسب الكمية والوقت. قليل لساعات يشغل الإنذار، وكثير في دقايق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ناس كثير يشعلون الفحم داخل الخيمة. ودخانه قليل، فما ينذرك شي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فلا تشعل الفحم داخل البيت ولا الخيمة ولا السيارة. اشعله برا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني جهاز السمع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الجهاز يكشف الغاز بحساس مصنوع له بس، لأن أنفك ما يقدر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "أربع بيبات معناها الغاز، فاطلع برا. وبدل الجهاز كل خمس لسبع سنين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت جهاز إنذار أول أكسيد الكربون بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وهو الجهاز الوحيد اللي تتمنى ما تسمعه أبد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.37,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.3,
+   "cover": true
+  }
+ }
+}

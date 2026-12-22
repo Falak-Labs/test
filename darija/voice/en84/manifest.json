@@ -1,0 +1,54 @@
+{
+ "episode": "en84",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 51,
+ "recorded_this_run": [
+  "a1",
+  "a2",
+  "a3"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "a1",
+   "speaker": "E",
+   "voice": "Tx7VLgfksXHVnoY6jDGU",
+   "text": "Stop here, please.",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "a2",
+   "speaker": "E",
+   "voice": "Tx7VLgfksXHVnoY6jDGU",
+   "text": "I lost my card.",
+   "characters": 15,
+   "model": "eleven_v4",
+   "seconds": 1.6
+  },
+  {
+   "id": "a3",
+   "speaker": "E",
+   "voice": "Tx7VLgfksXHVnoY6jDGU",
+   "text": "My bag is missing.",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 1.68
+  }
+ ]
+}

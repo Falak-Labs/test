@@ -1,0 +1,13 @@
+enginevalve: 73.35s, 2200 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/enginevalve/cover.png: ['ENGINE', 'VALVE'] (frame 0 of the video)
+video done in 258s
+audio done
+final out/enginevalve/enginevalve_final.mp4
+QA  duration 73.33s  loudness -14.0 LUFS  true peak -1.8 dBFS  1080x1920 @ 30/1  frames 2200
+QA sheet out/enginevalve/qa_sheet.png

@@ -1,0 +1,1188 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.725,
+ "words": 213,
+ "words_per_sec": 3.01,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.211,
+   "text": "A small box can find the wood hiding inside your wall.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.079
+    },
+    {
+     "w": "small",
+     "start": 0.159,
+     "end": 0.399
+    },
+    {
+     "w": "box",
+     "start": 0.479,
+     "end": 0.879
+    },
+    {
+     "w": "can",
+     "start": 0.959,
+     "end": 1.039
+    },
+    {
+     "w": "find",
+     "start": 1.119,
+     "end": 1.279
+    },
+    {
+     "w": "the",
+     "start": 1.359,
+     "end": 1.439
+    },
+    {
+     "w": "wood",
+     "start": 1.519,
+     "end": 1.759
+    },
+    {
+     "w": "hiding",
+     "start": 1.839,
+     "end": 2.159
+    },
+    {
+     "w": "inside",
+     "start": 2.359,
+     "end": 2.559
+    },
+    {
+     "w": "your",
+     "start": 2.599,
+     "end": 2.639
+    },
+    {
+     "w": "wall.",
+     "start": 2.799,
+     "end": 3.359
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.561,
+   "end": 7.041,
+   "text": "But the wall looks blank. So how does a box know?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.561,
+     "end": 3.663
+    },
+    {
+     "w": "the",
+     "start": 3.703,
+     "end": 3.743
+    },
+    {
+     "w": "wall",
+     "start": 3.823,
+     "end": 4.063
+    },
+    {
+     "w": "looks",
+     "start": 4.143,
+     "end": 4.383
+    },
+    {
+     "w": "blank.",
+     "start": 4.623,
+     "end": 5.021
+    },
+    {
+     "w": "So",
+     "start": 5.233,
+     "end": 5.473
+    },
+    {
+     "w": "how",
+     "start": 5.793,
+     "end": 5.873
+    },
+    {
+     "w": "does",
+     "start": 5.953,
+     "end": 6.033
+    },
+    {
+     "w": "a",
+     "start": 6.113,
+     "end": 6.193
+    },
+    {
+     "w": "box",
+     "start": 6.353,
+     "end": 6.513
+    },
+    {
+     "w": "know?",
+     "start": 6.593,
+     "end": 7.153
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.391,
+   "end": 13.14,
+   "text": "So the first box used a magnet. Wall boards are nailed to wooden studs, and it finds the nails.",
+   "words": [
+    {
+     "w": "So",
+     "start": 7.391,
+     "end": 7.551
+    },
+    {
+     "w": "the",
+     "start": 7.711,
+     "end": 7.871
+    },
+    {
+     "w": "first",
+     "start": 7.991,
+     "end": 8.111
+    },
+    {
+     "w": "box",
+     "start": 8.191,
+     "end": 8.511
+    },
+    {
+     "w": "used",
+     "start": 8.591,
+     "end": 8.751
+    },
+    {
+     "w": "a",
+     "start": 8.831,
+     "end": 8.871
+    },
+    {
+     "w": "magnet.",
+     "start": 8.911,
+     "end": 9.461
+    },
+    {
+     "w": "Wall",
+     "start": 9.571,
+     "end": 9.731
+    },
+    {
+     "w": "boards",
+     "start": 9.811,
+     "end": 10.051
+    },
+    {
+     "w": "are",
+     "start": 10.131,
+     "end": 10.291
+    },
+    {
+     "w": "nailed",
+     "start": 10.371,
+     "end": 10.611
+    },
+    {
+     "w": "to",
+     "start": 10.651,
+     "end": 10.691
+    },
+    {
+     "w": "wooden",
+     "start": 10.771,
+     "end": 11.011
+    },
+    {
+     "w": "studs,",
+     "start": 11.091,
+     "end": 11.731
+    },
+    {
+     "w": "and",
+     "start": 11.851,
+     "end": 11.971
+    },
+    {
+     "w": "it",
+     "start": 12.051,
+     "end": 12.131
+    },
+    {
+     "w": "finds",
+     "start": 12.211,
+     "end": 12.491
+    },
+    {
+     "w": "the",
+     "start": 12.531,
+     "end": 12.571
+    },
+    {
+     "w": "nails.",
+     "start": 12.611,
+     "end": 13.251
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.49,
+   "end": 18.81,
+   "text": "But a nail can sit anywhere along a stud. So the magnet cannot show where the wood ends.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.49,
+     "end": 13.65
+    },
+    {
+     "w": "a",
+     "start": 13.69,
+     "end": 13.73
+    },
+    {
+     "w": "nail",
+     "start": 13.81,
+     "end": 14.05
+    },
+    {
+     "w": "can",
+     "start": 14.13,
+     "end": 14.291
+    },
+    {
+     "w": "sit",
+     "start": 14.371,
+     "end": 14.611
+    },
+    {
+     "w": "anywhere",
+     "start": 14.77,
+     "end": 15.09
+    },
+    {
+     "w": "along",
+     "start": 15.211,
+     "end": 15.33
+    },
+    {
+     "w": "a",
+     "start": 15.37,
+     "end": 15.41
+    },
+    {
+     "w": "stud.",
+     "start": 15.49,
+     "end": 16.06
+    },
+    {
+     "w": "So",
+     "start": 16.14,
+     "end": 16.22
+    },
+    {
+     "w": "the",
+     "start": 16.26,
+     "end": 16.3
+    },
+    {
+     "w": "magnet",
+     "start": 16.38,
+     "end": 16.78
+    },
+    {
+     "w": "cannot",
+     "start": 17.021,
+     "end": 17.26
+    },
+    {
+     "w": "show",
+     "start": 17.38,
+     "end": 17.501
+    },
+    {
+     "w": "where",
+     "start": 17.58,
+     "end": 17.74
+    },
+    {
+     "w": "the",
+     "start": 17.78,
+     "end": 17.821
+    },
+    {
+     "w": "wood",
+     "start": 17.9,
+     "end": 18.14
+    },
+    {
+     "w": "ends.",
+     "start": 18.22,
+     "end": 18.94
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.16,
+   "end": 25.012,
+   "text": "So the next box makes a tiny electric field. Wood changes it more than air does, and it feels that.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.16,
+     "end": 19.32
+    },
+    {
+     "w": "the",
+     "start": 19.36,
+     "end": 19.4
+    },
+    {
+     "w": "next",
+     "start": 19.48,
+     "end": 19.72
+    },
+    {
+     "w": "box",
+     "start": 19.8,
+     "end": 20.12
+    },
+    {
+     "w": "makes",
+     "start": 20.2,
+     "end": 20.36
+    },
+    {
+     "w": "a",
+     "start": 20.44,
+     "end": 20.52
+    },
+    {
+     "w": "tiny",
+     "start": 20.72,
+     "end": 20.92
+    },
+    {
+     "w": "electric",
+     "start": 21.0,
+     "end": 21.4
+    },
+    {
+     "w": "field.",
+     "start": 21.48,
+     "end": 21.98
+    },
+    {
+     "w": "Wood",
+     "start": 22.16,
+     "end": 22.4
+    },
+    {
+     "w": "changes",
+     "start": 22.56,
+     "end": 22.72
+    },
+    {
+     "w": "it",
+     "start": 22.8,
+     "end": 22.88
+    },
+    {
+     "w": "more",
+     "start": 22.96,
+     "end": 23.12
+    },
+    {
+     "w": "than",
+     "start": 23.2,
+     "end": 23.28
+    },
+    {
+     "w": "air",
+     "start": 23.36,
+     "end": 23.52
+    },
+    {
+     "w": "does,",
+     "start": 23.6,
+     "end": 24.08
+    },
+    {
+     "w": "and",
+     "start": 24.12,
+     "end": 24.16
+    },
+    {
+     "w": "it",
+     "start": 24.24,
+     "end": 24.32
+    },
+    {
+     "w": "feels",
+     "start": 24.4,
+     "end": 24.64
+    },
+    {
+     "w": "that.",
+     "start": 24.72,
+     "end": 25.2
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.362,
+   "end": 30.671,
+   "text": "But walls differ, so a box can guess wrong. Its edge can be off by an inch or more.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.362,
+     "end": 25.516
+    },
+    {
+     "w": "walls",
+     "start": 25.596,
+     "end": 25.916
+    },
+    {
+     "w": "differ,",
+     "start": 25.996,
+     "end": 26.636
+    },
+    {
+     "w": "so",
+     "start": 26.716,
+     "end": 26.956
+    },
+    {
+     "w": "a",
+     "start": 27.036,
+     "end": 27.116
+    },
+    {
+     "w": "box",
+     "start": 27.276,
+     "end": 27.436
+    },
+    {
+     "w": "can",
+     "start": 27.516,
+     "end": 27.596
+    },
+    {
+     "w": "guess",
+     "start": 27.716,
+     "end": 27.836
+    },
+    {
+     "w": "wrong.",
+     "start": 28.036,
+     "end": 28.422
+    },
+    {
+     "w": "Its",
+     "start": 28.546,
+     "end": 28.706
+    },
+    {
+     "w": "edge",
+     "start": 28.786,
+     "end": 28.946
+    },
+    {
+     "w": "can",
+     "start": 29.026,
+     "end": 29.106
+    },
+    {
+     "w": "be",
+     "start": 29.186,
+     "end": 29.266
+    },
+    {
+     "w": "off",
+     "start": 29.386,
+     "end": 29.506
+    },
+    {
+     "w": "by",
+     "start": 29.586,
+     "end": 29.666
+    },
+    {
+     "w": "an",
+     "start": 29.746,
+     "end": 29.826
+    },
+    {
+     "w": "inch",
+     "start": 29.946,
+     "end": 30.066
+    },
+    {
+     "w": "or",
+     "start": 30.146,
+     "end": 30.226
+    },
+    {
+     "w": "more.",
+     "start": 30.386,
+     "end": 30.866
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.021,
+   "end": 36.468,
+   "text": "So start on a spot with no wood. Press the button, slide along, and mark where it beeps.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.021,
+     "end": 31.261
+    },
+    {
+     "w": "start",
+     "start": 31.421,
+     "end": 31.661
+    },
+    {
+     "w": "on",
+     "start": 31.701,
+     "end": 31.741
+    },
+    {
+     "w": "a",
+     "start": 31.821,
+     "end": 31.861
+    },
+    {
+     "w": "spot",
+     "start": 31.901,
+     "end": 32.221
+    },
+    {
+     "w": "with",
+     "start": 32.301,
+     "end": 32.381
+    },
+    {
+     "w": "no",
+     "start": 32.541,
+     "end": 32.701
+    },
+    {
+     "w": "wood.",
+     "start": 32.781,
+     "end": 33.101
+    },
+    {
+     "w": "Press",
+     "start": 33.251,
+     "end": 33.491
+    },
+    {
+     "w": "the",
+     "start": 33.571,
+     "end": 33.611
+    },
+    {
+     "w": "button,",
+     "start": 33.651,
+     "end": 34.211
+    },
+    {
+     "w": "slide",
+     "start": 34.291,
+     "end": 34.531
+    },
+    {
+     "w": "along,",
+     "start": 34.611,
+     "end": 35.171
+    },
+    {
+     "w": "and",
+     "start": 35.251,
+     "end": 35.331
+    },
+    {
+     "w": "mark",
+     "start": 35.411,
+     "end": 35.651
+    },
+    {
+     "w": "where",
+     "start": 35.731,
+     "end": 35.811
+    },
+    {
+     "w": "it",
+     "start": 35.851,
+     "end": 35.891
+    },
+    {
+     "w": "beeps.",
+     "start": 35.971,
+     "end": 36.611
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.818,
+   "end": 41.732,
+   "text": "But some old walls are hard to read. And wood is not all that hides in there.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.818,
+     "end": 36.932
+    },
+    {
+     "w": "some",
+     "start": 37.012,
+     "end": 37.252
+    },
+    {
+     "w": "old",
+     "start": 37.332,
+     "end": 37.492
+    },
+    {
+     "w": "walls",
+     "start": 37.572,
+     "end": 37.972
+    },
+    {
+     "w": "are",
+     "start": 38.052,
+     "end": 38.132
+    },
+    {
+     "w": "hard",
+     "start": 38.212,
+     "end": 38.452
+    },
+    {
+     "w": "to",
+     "start": 38.532,
+     "end": 38.612
+    },
+    {
+     "w": "read.",
+     "start": 38.812,
+     "end": 39.352
+    },
+    {
+     "w": "And",
+     "start": 39.432,
+     "end": 39.512
+    },
+    {
+     "w": "wood",
+     "start": 39.592,
+     "end": 39.912
+    },
+    {
+     "w": "is",
+     "start": 39.992,
+     "end": 40.072
+    },
+    {
+     "w": "not",
+     "start": 40.152,
+     "end": 40.392
+    },
+    {
+     "w": "all",
+     "start": 40.472,
+     "end": 40.632
+    },
+    {
+     "w": "that",
+     "start": 40.712,
+     "end": 40.792
+    },
+    {
+     "w": "hides",
+     "start": 40.872,
+     "end": 41.192
+    },
+    {
+     "w": "in",
+     "start": 41.232,
+     "end": 41.272
+    },
+    {
+     "w": "there.",
+     "start": 41.352,
+     "end": 41.912
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.082,
+   "end": 47.439,
+   "text": "So some boxes use radar. They find pipes and live wires too, so you can avoid them.",
+   "words": [
+    {
+     "w": "So",
+     "start": 42.082,
+     "end": 42.312
+    },
+    {
+     "w": "some",
+     "start": 42.552,
+     "end": 42.712
+    },
+    {
+     "w": "boxes",
+     "start": 42.792,
+     "end": 43.192
+    },
+    {
+     "w": "use",
+     "start": 43.272,
+     "end": 43.432
+    },
+    {
+     "w": "radar.",
+     "start": 43.512,
+     "end": 43.992
+    },
+    {
+     "w": "They",
+     "start": 44.152,
+     "end": 44.312
+    },
+    {
+     "w": "find",
+     "start": 44.432,
+     "end": 44.552
+    },
+    {
+     "w": "pipes",
+     "start": 44.632,
+     "end": 44.952
+    },
+    {
+     "w": "and",
+     "start": 45.032,
+     "end": 45.112
+    },
+    {
+     "w": "live",
+     "start": 45.192,
+     "end": 45.432
+    },
+    {
+     "w": "wires",
+     "start": 45.512,
+     "end": 45.832
+    },
+    {
+     "w": "too,",
+     "start": 45.912,
+     "end": 46.392
+    },
+    {
+     "w": "so",
+     "start": 46.472,
+     "end": 46.552
+    },
+    {
+     "w": "you",
+     "start": 46.592,
+     "end": 46.632
+    },
+    {
+     "w": "can",
+     "start": 46.712,
+     "end": 46.792
+    },
+    {
+     "w": "avoid",
+     "start": 46.952,
+     "end": 47.112
+    },
+    {
+     "w": "them.",
+     "start": 47.192,
+     "end": 47.592
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.789,
+   "end": 51.48,
+   "text": "Follow along, because next we are building a car differential.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.789,
+     "end": 48.075
+    },
+    {
+     "w": "along,",
+     "start": 48.314,
+     "end": 48.714
+    },
+    {
+     "w": "because",
+     "start": 48.874,
+     "end": 49.034
+    },
+    {
+     "w": "next",
+     "start": 49.115,
+     "end": 49.515
+    },
+    {
+     "w": "we",
+     "start": 49.674,
+     "end": 49.755
+    },
+    {
+     "w": "are",
+     "start": 49.835,
+     "end": 49.914
+    },
+    {
+     "w": "building",
+     "start": 50.075,
+     "end": 50.234
+    },
+    {
+     "w": "a",
+     "start": 50.314,
+     "end": 50.395
+    },
+    {
+     "w": "car",
+     "start": 50.475,
+     "end": 50.715
+    },
+    {
+     "w": "differential.",
+     "start": 50.795,
+     "end": 51.594
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.83,
+   "end": 57.71,
+   "text": "The box knows because wood changes an electric field more than air does. It never sees the wood.",
+   "words": [
+    {
+     "w": "The",
+     "start": 51.83,
+     "end": 51.893
+    },
+    {
+     "w": "box",
+     "start": 51.973,
+     "end": 52.293
+    },
+    {
+     "w": "knows",
+     "start": 52.373,
+     "end": 52.853
+    },
+    {
+     "w": "because",
+     "start": 52.933,
+     "end": 53.173
+    },
+    {
+     "w": "wood",
+     "start": 53.333,
+     "end": 53.573
+    },
+    {
+     "w": "changes",
+     "start": 53.653,
+     "end": 53.973
+    },
+    {
+     "w": "an",
+     "start": 54.013,
+     "end": 54.053
+    },
+    {
+     "w": "electric",
+     "start": 54.133,
+     "end": 54.533
+    },
+    {
+     "w": "field",
+     "start": 54.613,
+     "end": 54.933
+    },
+    {
+     "w": "more",
+     "start": 55.013,
+     "end": 55.173
+    },
+    {
+     "w": "than",
+     "start": 55.253,
+     "end": 55.413
+    },
+    {
+     "w": "air",
+     "start": 55.533,
+     "end": 55.653
+    },
+    {
+     "w": "does.",
+     "start": 55.853,
+     "end": 56.323
+    },
+    {
+     "w": "It",
+     "start": 56.403,
+     "end": 56.483
+    },
+    {
+     "w": "never",
+     "start": 56.563,
+     "end": 56.803
+    },
+    {
+     "w": "sees",
+     "start": 56.963,
+     "end": 57.203
+    },
+    {
+     "w": "the",
+     "start": 57.283,
+     "end": 57.323
+    },
+    {
+     "w": "wood.",
+     "start": 57.363,
+     "end": 57.843
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 58.06,
+   "end": 63.797,
+   "text": "Studs usually sit sixteen or twenty-four inches apart. Find one, and you know where to look next.",
+   "words": [
+    {
+     "w": "Studs",
+     "start": 58.06,
+     "end": 58.448
+    },
+    {
+     "w": "usually",
+     "start": 58.528,
+     "end": 58.848
+    },
+    {
+     "w": "sit",
+     "start": 58.928,
+     "end": 59.168
+    },
+    {
+     "w": "sixteen",
+     "start": 59.248,
+     "end": 59.808
+    },
+    {
+     "w": "or",
+     "start": 59.888,
+     "end": 60.128
+    },
+    {
+     "w": "twenty-four",
+     "start": 60.248,
+     "end": 60.608
+    },
+    {
+     "w": "inches",
+     "start": 60.688,
+     "end": 60.928
+    },
+    {
+     "w": "apart.",
+     "start": 61.008,
+     "end": 61.408
+    },
+    {
+     "w": "Find",
+     "start": 61.548,
+     "end": 61.788
+    },
+    {
+     "w": "one,",
+     "start": 61.868,
+     "end": 62.268
+    },
+    {
+     "w": "and",
+     "start": 62.388,
+     "end": 62.508
+    },
+    {
+     "w": "you",
+     "start": 62.588,
+     "end": 62.668
+    },
+    {
+     "w": "know",
+     "start": 62.748,
+     "end": 62.828
+    },
+    {
+     "w": "where",
+     "start": 62.908,
+     "end": 62.988
+    },
+    {
+     "w": "to",
+     "start": 63.028,
+     "end": 63.068
+    },
+    {
+     "w": "look",
+     "start": 63.148,
+     "end": 63.228
+    },
+    {
+     "w": "next.",
+     "start": 63.308,
+     "end": 63.948
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.147,
+   "end": 67.217,
+   "text": "And congrats, you just built a stud finder yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.147,
+     "end": 64.29
+    },
+    {
+     "w": "congrats,",
+     "start": 64.37,
+     "end": 65.17
+    },
+    {
+     "w": "you",
+     "start": 65.25,
+     "end": 65.33
+    },
+    {
+     "w": "just",
+     "start": 65.41,
+     "end": 65.57
+    },
+    {
+     "w": "built",
+     "start": 65.65,
+     "end": 65.73
+    },
+    {
+     "w": "a",
+     "start": 65.81,
+     "end": 65.89
+    },
+    {
+     "w": "stud",
+     "start": 66.01,
+     "end": 66.13
+    },
+    {
+     "w": "finder",
+     "start": 66.21,
+     "end": 66.53
+    },
+    {
+     "w": "yourself.",
+     "start": 66.65,
+     "end": 67.33
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.567,
+   "end": 70.725,
+   "text": "And after all that, the shelf still hangs crooked.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.567,
+     "end": 67.697
+    },
+    {
+     "w": "after",
+     "start": 67.857,
+     "end": 68.017
+    },
+    {
+     "w": "all",
+     "start": 68.097,
+     "end": 68.257
+    },
+    {
+     "w": "that,",
+     "start": 68.417,
+     "end": 68.977
+    },
+    {
+     "w": "the",
+     "start": 69.017,
+     "end": 69.057
+    },
+    {
+     "w": "shelf",
+     "start": 69.137,
+     "end": 69.457
+    },
+    {
+     "w": "still",
+     "start": 69.537,
+     "end": 69.857
+    },
+    {
+     "w": "hangs",
+     "start": 69.937,
+     "end": 70.177
+    },
+    {
+     "w": "crooked.",
+     "start": 70.257,
+     "end": 70.897
+    }
+   ]
+  }
+ ]
+}

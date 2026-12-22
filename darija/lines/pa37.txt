@@ -1,0 +1,12 @@
+# Yallah Say, episode 37 (pa): five phrases, quiz, hard word (Wednesday) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | كل واحد بيقرا Wed-nes-day، بس غلط! كيف بتنلفظ؟ ضلك للآخر!
+T | p01t | أي يوم اليوم؟
+T | p02t | اليوم يوم الاثنين.
+T | p03t | بشوفك يوم الجمعة.
+T | p04t | بشتغل كل يوم.
+T | p05t | الويكند قريب.
+T | tw | Wednesday.
+T | w6 | Good job! Wednesday!
+T | v2 | ماما بتزورنا يوم الأربعاء!
+T | Tsl | Wenz... day.

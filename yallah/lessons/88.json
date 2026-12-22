@@ -1,0 +1,170 @@
+{
+ "title": "School",
+ "slow_take": true,
+ "word": {
+  "full": "Pencil",
+  "parts": [
+   "Pen",
+   "cil"
+  ],
+  "say": [
+   "PEN",
+   "sil"
+  ],
+  "tts": [
+   "Pen",
+   "sil"
+  ],
+  "slow": "Pen... sil.",
+  "mean": "كرايون",
+  "ar": {
+   "ma": "بينسيل",
+   "pa": "بينسيل"
+  }
+ },
+ "en": [
+  [
+   "Give me a pencil!",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "Pencil, please!",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "I want to write!",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Pencil",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Pencil: P machi B! Kifach? Bqa 7ta l-akhir!",
+    "Pencil: P ماشي B! كيفاش؟ بقا حتى للآخر!",
+    "Pencil: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "الكرايون",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "3tini lkriyon!",
+    "عطيني الكرايون!"
+   ],
+   [
+    "Lkriyon 3afak!",
+    "الكرايون عافاك!"
+   ],
+   [
+    "Bghit nkteb!",
+    "بغيت نكتب!"
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My pencil is on the table.",
+   "hot": [
+    1
+   ],
+   "dz": "Lkriyon dyali 3la tabla.",
+   "ar": "الكرايون ديالي على الطبلة."
+  },
+  "ah": [
+   "بين",
+   "سيل"
+  ],
+  "mean": "الكرايون",
+  "hookq": "كيفاش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Pencil: P mish B! Kif? Dallak la-akher!",
+    "Pencil: P مش B! كيف؟ ضلك للآخر!",
+    "Pencil: P is not B! How? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "قلم رصاص",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "A3tini qalam rsas!",
+    "أعطيني قلم رصاص!"
+   ],
+   [
+    "Qalam rsas law sama7t!",
+    "قلم رصاص لو سمحت!"
+   ],
+   [
+    "Bidi aktob!",
+    "بدي أكتب!"
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My pencil is on the table.",
+   "hot": [
+    1
+   ],
+   "dz": "Qalam ir-rsas taba3i 3at-tawle.",
+   "ar": "قلم الرصاص تبعي عالطاولة."
+  },
+  "ah": [
+   "بين",
+   "سيل"
+  ],
+  "mean": "قلم رصاص",
+  "hookq": "كيف؟",
+  "stay": "ضلك للآخر!"
+ }
+}

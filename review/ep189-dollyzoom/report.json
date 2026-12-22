@@ -1,0 +1,232 @@
+{
+ "slug": "ep189-dollyzoom",
+ "kit": "dollyzoom",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "In this hallway the man never grows while the walls behind him run away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So how does a camera make a whole room feel dizzy?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the camera rolls toward him on a little cart, called a dolly.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But moving closer makes the man bigger, and the trick is lost.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So at the same time, the lens zooms out. The zoom cancels the move, so the man stays the same size.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But then why does the room move at all?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So here is the secret. Moving closer grows near things a lot and far things only a little. The zoom shrinks it all evenly, so the far walls shrink away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But what if a scene needs the world to close in instead?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So roll the cart back and zoom in. Now the background swells up behind him, closer than it really is.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the green circles in the Saudi desert.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A dolly zoom moves the camera one way and zooms the other way, so the person stays and the world stretches.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It needs three things together: the direction, the speed and the lens. Filmmakers use it to make you feel dizzy.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a dolly zoom yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why the hallway to the fridge stretches at midnight.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.73,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/218",
+   "mix_lines_off": [
+    "L 4 1 diff  | But moving closer makes the man bigger and the trek is lost."
+   ],
+   "size_mb": 11.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "في هالممر الرجال ما يكبر والجدران وراه تهرب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الفيلم يبي الغرفة كأنها تطيح. طيب، كيف الكاميرا تخلي المشهد يدوّخ؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالكاميرا تقرب من الرجال على عربية صغيرة اسمها دولي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لما تقرب، الرجال يكبر، عشان كذا تروح الحركة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فبنفس الوقت العدسة تبعّد الزوم، والرجال يبقى بنفس الحجم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس طيب، ليش الغرفة تتحرك أصلا؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالسر إن القرب يكبّر القريب مرة، والبعيد شوي. والزوم يصغّر الكل، عشان كذا الجدران تصغر وتهرب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس لو المشهد يبي الدنيا تقرب عليه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فنرجّع العربية ونقرّب الزوم، وكذا الخلفية تكبر وراه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الدواير الخضرا في صحرا السعودية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الدولي زوم يحرّك الكاميرا لجهة، والزوم للجهة الثانية. الشخص ثابت، والدنيا حوله تمتد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "يحتاج الاتجاه والسرعة والعدسة مع بعض. والمخرجين يستخدمونه عشان تحس بالدوخة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت دولي زوم بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا الممر للثلاجة بالليل يطول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 75.87,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.8,
+   "cover": true
+  }
+ }
+}

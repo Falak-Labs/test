@@ -1,0 +1,54 @@
+{
+ "episode": "ma81",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 101,
+ "recorded_this_run": [
+  "q1",
+  "q2",
+  "q3"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "q1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "الحوايج صغار عليك، وبغيتي قياس كبر",
+   "characters": 34,
+   "model": "eleven_v4",
+   "seconds": 2.96
+  },
+  {
+   "id": "q2",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "أول نهار فالخدمة، وكتسلم على المدير",
+   "characters": 35,
+   "model": "eleven_v4",
+   "seconds": 3.04
+  },
+  {
+   "id": "q3",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "دخلتي للريسطو، وبغيتي طابلة لجوج",
+   "characters": 32,
+   "model": "eleven_v4",
+   "seconds": 2.88
+  }
+ ]
+}

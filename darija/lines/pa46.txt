@@ -1,0 +1,12 @@
+# Yallah Say, episode 46 (pa): five phrases, quiz, hard word (Muscle) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | بتعرف إنو Muscle فيها C مخبية؟ وين هي؟ ضلك للآخر!
+T | p01t | بروح عالجيم.
+T | p02t | هاي صعبة؟
+T | p03t | بتقدر تساعدني؟
+T | p04t | شغل منيح!
+T | p05t | أنا قوي!
+T | tw | Muscle.
+T | w6 | Good job! Muscle!
+T | v2 | عنده عضلة كبيرة.
+T | Tsl | Mus... el.

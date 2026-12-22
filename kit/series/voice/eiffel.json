@@ -1,0 +1,1237 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 66.06,
+ "words": 223,
+ "words_per_sec": 3.38,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 5.469,
+   "text": "If you can raise three hundred meters of iron over Paris in two years, congrats, you just built the Eiffel Tower.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.13,
+     "end": 0.312
+    },
+    {
+     "w": "you",
+     "start": 0.312,
+     "end": 0.495
+    },
+    {
+     "w": "can",
+     "start": 0.495,
+     "end": 0.677
+    },
+    {
+     "w": "raise",
+     "start": 0.677,
+     "end": 0.86
+    },
+    {
+     "w": "three",
+     "start": 0.86,
+     "end": 1.042
+    },
+    {
+     "w": "hundred",
+     "start": 1.042,
+     "end": 1.36
+    },
+    {
+     "w": "meters",
+     "start": 1.36,
+     "end": 1.677
+    },
+    {
+     "w": "of",
+     "start": 1.677,
+     "end": 1.86
+    },
+    {
+     "w": "iron",
+     "start": 1.86,
+     "end": 2.177
+    },
+    {
+     "w": "over",
+     "start": 2.177,
+     "end": 2.495
+    },
+    {
+     "w": "Paris",
+     "start": 2.495,
+     "end": 2.813
+    },
+    {
+     "w": "in",
+     "start": 2.813,
+     "end": 2.995
+    },
+    {
+     "w": "two",
+     "start": 2.995,
+     "end": 3.178
+    },
+    {
+     "w": "years,",
+     "start": 3.178,
+     "end": 3.36
+    },
+    {
+     "w": "congrats,",
+     "start": 3.49,
+     "end": 3.852
+    },
+    {
+     "w": "you",
+     "start": 3.852,
+     "end": 4.061
+    },
+    {
+     "w": "just",
+     "start": 4.061,
+     "end": 4.269
+    },
+    {
+     "w": "built",
+     "start": 4.269,
+     "end": 4.477
+    },
+    {
+     "w": "the",
+     "start": 4.477,
+     "end": 4.685
+    },
+    {
+     "w": "Eiffel",
+     "start": 4.685,
+     "end": 5.048
+    },
+    {
+     "w": "Tower.",
+     "start": 5.048,
+     "end": 5.41
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.833,
+   "end": 9.625,
+   "text": "But up there, the wind is brutal. A solid tower would catch it like a sail.",
+   "words": [
+    {
+     "w": "But",
+     "start": 5.973,
+     "end": 6.183
+    },
+    {
+     "w": "up",
+     "start": 6.183,
+     "end": 6.393
+    },
+    {
+     "w": "there,",
+     "start": 6.393,
+     "end": 6.603
+    },
+    {
+     "w": "the",
+     "start": 6.743,
+     "end": 6.912
+    },
+    {
+     "w": "wind",
+     "start": 6.912,
+     "end": 7.081
+    },
+    {
+     "w": "is",
+     "start": 7.081,
+     "end": 7.249
+    },
+    {
+     "w": "brutal.",
+     "start": 7.249,
+     "end": 7.543
+    },
+    {
+     "w": "A",
+     "start": 7.683,
+     "end": 7.859
+    },
+    {
+     "w": "solid",
+     "start": 7.859,
+     "end": 8.164
+    },
+    {
+     "w": "tower",
+     "start": 8.164,
+     "end": 8.47
+    },
+    {
+     "w": "would",
+     "start": 8.47,
+     "end": 8.645
+    },
+    {
+     "w": "catch",
+     "start": 8.645,
+     "end": 8.821
+    },
+    {
+     "w": "it",
+     "start": 8.821,
+     "end": 8.996
+    },
+    {
+     "w": "like",
+     "start": 8.996,
+     "end": 9.172
+    },
+    {
+     "w": "a",
+     "start": 9.172,
+     "end": 9.347
+    },
+    {
+     "w": "sail.",
+     "start": 9.347,
+     "end": 9.523
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.99,
+   "end": 14.667,
+   "text": "So you make it open iron lace the wind blows through, on curved legs that carry its push down.",
+   "words": [
+    {
+     "w": "So",
+     "start": 10.11,
+     "end": 10.298
+    },
+    {
+     "w": "you",
+     "start": 10.298,
+     "end": 10.487
+    },
+    {
+     "w": "make",
+     "start": 10.487,
+     "end": 10.675
+    },
+    {
+     "w": "it",
+     "start": 10.675,
+     "end": 10.863
+    },
+    {
+     "w": "open",
+     "start": 10.863,
+     "end": 11.191
+    },
+    {
+     "w": "iron",
+     "start": 11.191,
+     "end": 11.519
+    },
+    {
+     "w": "lace",
+     "start": 11.519,
+     "end": 11.707
+    },
+    {
+     "w": "the",
+     "start": 11.707,
+     "end": 11.895
+    },
+    {
+     "w": "wind",
+     "start": 11.895,
+     "end": 12.083
+    },
+    {
+     "w": "blows",
+     "start": 12.083,
+     "end": 12.272
+    },
+    {
+     "w": "through,",
+     "start": 12.272,
+     "end": 12.46
+    },
+    {
+     "w": "on",
+     "start": 12.71,
+     "end": 12.908
+    },
+    {
+     "w": "curved",
+     "start": 12.908,
+     "end": 13.253
+    },
+    {
+     "w": "legs",
+     "start": 13.253,
+     "end": 13.452
+    },
+    {
+     "w": "that",
+     "start": 13.452,
+     "end": 13.65
+    },
+    {
+     "w": "carry",
+     "start": 13.65,
+     "end": 13.995
+    },
+    {
+     "w": "its",
+     "start": 13.995,
+     "end": 14.193
+    },
+    {
+     "w": "push",
+     "start": 14.193,
+     "end": 14.392
+    },
+    {
+     "w": "down.",
+     "start": 14.392,
+     "end": 14.59
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.031,
+   "end": 18.271,
+   "text": "But two legs stand by the river, on soft, wet ground.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.171,
+     "end": 15.374
+    },
+    {
+     "w": "two",
+     "start": 15.374,
+     "end": 15.577
+    },
+    {
+     "w": "legs",
+     "start": 15.577,
+     "end": 15.779
+    },
+    {
+     "w": "stand",
+     "start": 15.779,
+     "end": 15.982
+    },
+    {
+     "w": "by",
+     "start": 15.982,
+     "end": 16.185
+    },
+    {
+     "w": "the",
+     "start": 16.185,
+     "end": 16.388
+    },
+    {
+     "w": "river,",
+     "start": 16.388,
+     "end": 16.741
+    },
+    {
+     "w": "on",
+     "start": 16.901,
+     "end": 17.196
+    },
+    {
+     "w": "soft,",
+     "start": 17.196,
+     "end": 17.491
+    },
+    {
+     "w": "wet",
+     "start": 17.581,
+     "end": 17.881
+    },
+    {
+     "w": "ground.",
+     "start": 17.881,
+     "end": 18.181
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.635,
+   "end": 24.021,
+   "text": "So you sink iron boxes full of pumped-in air, and workers dig inside, dry, to firm ground.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.745,
+     "end": 18.992
+    },
+    {
+     "w": "you",
+     "start": 18.992,
+     "end": 19.24
+    },
+    {
+     "w": "sink",
+     "start": 19.24,
+     "end": 19.487
+    },
+    {
+     "w": "iron",
+     "start": 19.487,
+     "end": 19.918
+    },
+    {
+     "w": "boxes",
+     "start": 19.918,
+     "end": 20.349
+    },
+    {
+     "w": "full",
+     "start": 20.349,
+     "end": 20.596
+    },
+    {
+     "w": "of",
+     "start": 20.596,
+     "end": 20.844
+    },
+    {
+     "w": "pumped-in",
+     "start": 20.844,
+     "end": 21.458
+    },
+    {
+     "w": "air,",
+     "start": 21.458,
+     "end": 21.705
+    },
+    {
+     "w": "and",
+     "start": 21.765,
+     "end": 21.997
+    },
+    {
+     "w": "workers",
+     "start": 21.997,
+     "end": 22.4
+    },
+    {
+     "w": "dig",
+     "start": 22.4,
+     "end": 22.632
+    },
+    {
+     "w": "inside,",
+     "start": 22.632,
+     "end": 23.035
+    },
+    {
+     "w": "dry,",
+     "start": 23.205,
+     "end": 23.285
+    },
+    {
+     "w": "to",
+     "start": 23.365,
+     "end": 23.555
+    },
+    {
+     "w": "firm",
+     "start": 23.555,
+     "end": 23.745
+    },
+    {
+     "w": "ground.",
+     "start": 23.745,
+     "end": 23.935
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.385,
+   "end": 28.031,
+   "text": "But the legs lean in, and all four must meet, fifty-seven meters up.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.535,
+     "end": 24.741
+    },
+    {
+     "w": "the",
+     "start": 24.741,
+     "end": 24.947
+    },
+    {
+     "w": "legs",
+     "start": 24.947,
+     "end": 25.153
+    },
+    {
+     "w": "lean",
+     "start": 25.153,
+     "end": 25.359
+    },
+    {
+     "w": "in,",
+     "start": 25.359,
+     "end": 25.565
+    },
+    {
+     "w": "and",
+     "start": 25.755,
+     "end": 25.961
+    },
+    {
+     "w": "all",
+     "start": 25.961,
+     "end": 26.167
+    },
+    {
+     "w": "four",
+     "start": 26.167,
+     "end": 26.373
+    },
+    {
+     "w": "must",
+     "start": 26.373,
+     "end": 26.579
+    },
+    {
+     "w": "meet,",
+     "start": 26.579,
+     "end": 26.785
+    },
+    {
+     "w": "fifty-seven",
+     "start": 26.945,
+     "end": 27.48
+    },
+    {
+     "w": "meters",
+     "start": 27.48,
+     "end": 27.769
+    },
+    {
+     "w": "up.",
+     "start": 27.769,
+     "end": 27.935
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.396,
+   "end": 32.708,
+   "text": "So hydraulic jacks in the feet nudge each leg, a millimeter at a time, into line.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.506,
+     "end": 28.701
+    },
+    {
+     "w": "hydraulic",
+     "start": 28.701,
+     "end": 29.184
+    },
+    {
+     "w": "jacks",
+     "start": 29.184,
+     "end": 29.379
+    },
+    {
+     "w": "in",
+     "start": 29.379,
+     "end": 29.574
+    },
+    {
+     "w": "the",
+     "start": 29.574,
+     "end": 29.769
+    },
+    {
+     "w": "feet",
+     "start": 29.769,
+     "end": 29.964
+    },
+    {
+     "w": "nudge",
+     "start": 29.964,
+     "end": 30.159
+    },
+    {
+     "w": "each",
+     "start": 30.159,
+     "end": 30.354
+    },
+    {
+     "w": "leg,",
+     "start": 30.354,
+     "end": 30.549
+    },
+    {
+     "w": "a",
+     "start": 30.549,
+     "end": 30.743
+    },
+    {
+     "w": "millimeter",
+     "start": 30.743,
+     "end": 31.371
+    },
+    {
+     "w": "at",
+     "start": 31.371,
+     "end": 31.566
+    },
+    {
+     "w": "a",
+     "start": 31.566,
+     "end": 31.761
+    },
+    {
+     "w": "time,",
+     "start": 31.761,
+     "end": 31.956
+    },
+    {
+     "w": "into",
+     "start": 32.096,
+     "end": 32.439
+    },
+    {
+     "w": "line.",
+     "start": 32.439,
+     "end": 32.636
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 33.073,
+   "end": 36.083,
+   "text": "But eighteen thousand pieces must hold together up in the wind.",
+   "words": [
+    {
+     "w": "But",
+     "start": 33.203,
+     "end": 33.394
+    },
+    {
+     "w": "eighteen",
+     "start": 33.394,
+     "end": 33.727
+    },
+    {
+     "w": "thousand",
+     "start": 33.727,
+     "end": 34.059
+    },
+    {
+     "w": "pieces",
+     "start": 34.059,
+     "end": 34.392
+    },
+    {
+     "w": "must",
+     "start": 34.392,
+     "end": 34.583
+    },
+    {
+     "w": "hold",
+     "start": 34.583,
+     "end": 34.774
+    },
+    {
+     "w": "together",
+     "start": 34.774,
+     "end": 35.249
+    },
+    {
+     "w": "up",
+     "start": 35.249,
+     "end": 35.44
+    },
+    {
+     "w": "in",
+     "start": 35.44,
+     "end": 35.631
+    },
+    {
+     "w": "the",
+     "start": 35.631,
+     "end": 35.822
+    },
+    {
+     "w": "wind.",
+     "start": 35.822,
+     "end": 36.013
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 36.448,
+   "end": 41.25,
+   "text": "So you join them with two and a half million red-hot rivets. As they cool, they shrink and clamp tight.",
+   "words": [
+    {
+     "w": "So",
+     "start": 36.558,
+     "end": 36.757
+    },
+    {
+     "w": "you",
+     "start": 36.757,
+     "end": 36.955
+    },
+    {
+     "w": "join",
+     "start": 36.955,
+     "end": 37.154
+    },
+    {
+     "w": "them",
+     "start": 37.154,
+     "end": 37.352
+    },
+    {
+     "w": "with",
+     "start": 37.352,
+     "end": 37.551
+    },
+    {
+     "w": "two",
+     "start": 37.551,
+     "end": 37.749
+    },
+    {
+     "w": "and",
+     "start": 37.749,
+     "end": 37.948
+    },
+    {
+     "w": "a",
+     "start": 37.948,
+     "end": 38.147
+    },
+    {
+     "w": "half",
+     "start": 38.147,
+     "end": 38.345
+    },
+    {
+     "w": "million",
+     "start": 38.345,
+     "end": 38.691
+    },
+    {
+     "w": "red-hot",
+     "start": 38.691,
+     "end": 39.037
+    },
+    {
+     "w": "rivets.",
+     "start": 39.037,
+     "end": 39.382
+    },
+    {
+     "w": "As",
+     "start": 39.382,
+     "end": 39.581
+    },
+    {
+     "w": "they",
+     "start": 39.581,
+     "end": 39.779
+    },
+    {
+     "w": "cool,",
+     "start": 39.779,
+     "end": 39.978
+    },
+    {
+     "w": "they",
+     "start": 40.148,
+     "end": 40.354
+    },
+    {
+     "w": "shrink",
+     "start": 40.354,
+     "end": 40.56
+    },
+    {
+     "w": "and",
+     "start": 40.56,
+     "end": 40.766
+    },
+    {
+     "w": "clamp",
+     "start": 40.766,
+     "end": 40.972
+    },
+    {
+     "w": "tight.",
+     "start": 40.972,
+     "end": 41.178
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 41.615,
+   "end": 45.615,
+   "text": "But before you climb the stairs, follow, because next we're building the Suez Canal.",
+   "words": [
+    {
+     "w": "But",
+     "start": 41.755,
+     "end": 41.961
+    },
+    {
+     "w": "before",
+     "start": 41.961,
+     "end": 42.32
+    },
+    {
+     "w": "you",
+     "start": 42.32,
+     "end": 42.526
+    },
+    {
+     "w": "climb",
+     "start": 42.526,
+     "end": 42.733
+    },
+    {
+     "w": "the",
+     "start": 42.733,
+     "end": 42.939
+    },
+    {
+     "w": "stairs,",
+     "start": 42.939,
+     "end": 43.145
+    },
+    {
+     "w": "follow,",
+     "start": 43.275,
+     "end": 43.605
+    },
+    {
+     "w": "because",
+     "start": 43.735,
+     "end": 44.077
+    },
+    {
+     "w": "next",
+     "start": 44.077,
+     "end": 44.273
+    },
+    {
+     "w": "we're",
+     "start": 44.273,
+     "end": 44.469
+    },
+    {
+     "w": "building",
+     "start": 44.469,
+     "end": 44.811
+    },
+    {
+     "w": "the",
+     "start": 44.811,
+     "end": 45.007
+    },
+    {
+     "w": "Suez",
+     "start": 45.007,
+     "end": 45.203
+    },
+    {
+     "w": "Canal.",
+     "start": 45.203,
+     "end": 45.545
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 45.979,
+   "end": 50.844,
+   "text": "Now paint it by hand: sixty tonnes, three shades, lighter at the top so it looks even.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 46.079,
+     "end": 46.325
+    },
+    {
+     "w": "paint",
+     "start": 46.325,
+     "end": 46.571
+    },
+    {
+     "w": "it",
+     "start": 46.571,
+     "end": 46.817
+    },
+    {
+     "w": "by",
+     "start": 46.817,
+     "end": 47.063
+    },
+    {
+     "w": "hand:",
+     "start": 47.063,
+     "end": 47.309
+    },
+    {
+     "w": "sixty",
+     "start": 47.459,
+     "end": 47.828
+    },
+    {
+     "w": "tonnes,",
+     "start": 47.828,
+     "end": 48.197
+    },
+    {
+     "w": "three",
+     "start": 48.197,
+     "end": 48.409
+    },
+    {
+     "w": "shades,",
+     "start": 48.409,
+     "end": 48.778
+    },
+    {
+     "w": "lighter",
+     "start": 48.778,
+     "end": 49.148
+    },
+    {
+     "w": "at",
+     "start": 49.148,
+     "end": 49.36
+    },
+    {
+     "w": "the",
+     "start": 49.36,
+     "end": 49.572
+    },
+    {
+     "w": "top",
+     "start": 49.572,
+     "end": 49.784
+    },
+    {
+     "w": "so",
+     "start": 49.784,
+     "end": 49.996
+    },
+    {
+     "w": "it",
+     "start": 49.996,
+     "end": 50.208
+    },
+    {
+     "w": "looks",
+     "start": 50.208,
+     "end": 50.42
+    },
+    {
+     "w": "even.",
+     "start": 50.42,
+     "end": 50.789
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 51.208,
+   "end": 57.156,
+   "text": "Built to last twenty years, it grows fifteen centimeters in summer, and melted down it would be six centimeters thick.",
+   "words": [
+    {
+     "w": "Built",
+     "start": 51.308,
+     "end": 51.545
+    },
+    {
+     "w": "to",
+     "start": 51.545,
+     "end": 51.782
+    },
+    {
+     "w": "last",
+     "start": 51.782,
+     "end": 52.019
+    },
+    {
+     "w": "twenty",
+     "start": 52.019,
+     "end": 52.431
+    },
+    {
+     "w": "years,",
+     "start": 52.431,
+     "end": 52.668
+    },
+    {
+     "w": "it",
+     "start": 52.798,
+     "end": 52.997
+    },
+    {
+     "w": "grows",
+     "start": 52.997,
+     "end": 53.196
+    },
+    {
+     "w": "fifteen",
+     "start": 53.196,
+     "end": 53.542
+    },
+    {
+     "w": "centimeters",
+     "start": 53.542,
+     "end": 54.183
+    },
+    {
+     "w": "in",
+     "start": 54.183,
+     "end": 54.382
+    },
+    {
+     "w": "summer,",
+     "start": 54.382,
+     "end": 54.728
+    },
+    {
+     "w": "and",
+     "start": 54.888,
+     "end": 55.065
+    },
+    {
+     "w": "melted",
+     "start": 55.065,
+     "end": 55.374
+    },
+    {
+     "w": "down",
+     "start": 55.374,
+     "end": 55.551
+    },
+    {
+     "w": "it",
+     "start": 55.551,
+     "end": 55.728
+    },
+    {
+     "w": "would",
+     "start": 55.728,
+     "end": 55.905
+    },
+    {
+     "w": "be",
+     "start": 55.905,
+     "end": 56.083
+    },
+    {
+     "w": "six",
+     "start": 56.083,
+     "end": 56.26
+    },
+    {
+     "w": "centimeters",
+     "start": 56.26,
+     "end": 56.831
+    },
+    {
+     "w": "thick.",
+     "start": 56.831,
+     "end": 57.008
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 57.521,
+   "end": 60.271,
+   "text": "And congrats, you just built the Eiffel Tower yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 57.641,
+     "end": 57.85
+    },
+    {
+     "w": "congrats,",
+     "start": 57.85,
+     "end": 58.214
+    },
+    {
+     "w": "you",
+     "start": 58.214,
+     "end": 58.423
+    },
+    {
+     "w": "just",
+     "start": 58.423,
+     "end": 58.632
+    },
+    {
+     "w": "built",
+     "start": 58.632,
+     "end": 58.841
+    },
+    {
+     "w": "the",
+     "start": 58.841,
+     "end": 59.05
+    },
+    {
+     "w": "Eiffel",
+     "start": 59.05,
+     "end": 59.413
+    },
+    {
+     "w": "Tower",
+     "start": 59.413,
+     "end": 59.777
+    },
+    {
+     "w": "yourself.",
+     "start": 59.777,
+     "end": 60.141
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 60.635,
+   "end": 66.083,
+   "text": "Top artists called it a useless monster. Now everyone takes the same photo, pinching its tip between two fingers.",
+   "words": [
+    {
+     "w": "Top",
+     "start": 60.785,
+     "end": 60.954
+    },
+    {
+     "w": "artists",
+     "start": 60.954,
+     "end": 61.248
+    },
+    {
+     "w": "called",
+     "start": 61.248,
+     "end": 61.543
+    },
+    {
+     "w": "it",
+     "start": 61.543,
+     "end": 61.712
+    },
+    {
+     "w": "a",
+     "start": 61.712,
+     "end": 61.881
+    },
+    {
+     "w": "useless",
+     "start": 61.881,
+     "end": 62.301
+    },
+    {
+     "w": "monster.",
+     "start": 62.301,
+     "end": 62.595
+    },
+    {
+     "w": "Now",
+     "start": 62.705,
+     "end": 62.873
+    },
+    {
+     "w": "everyone",
+     "start": 62.873,
+     "end": 63.292
+    },
+    {
+     "w": "takes",
+     "start": 63.292,
+     "end": 63.585
+    },
+    {
+     "w": "the",
+     "start": 63.585,
+     "end": 63.753
+    },
+    {
+     "w": "same",
+     "start": 63.753,
+     "end": 63.922
+    },
+    {
+     "w": "photo,",
+     "start": 63.922,
+     "end": 64.215
+    },
+    {
+     "w": "pinching",
+     "start": 64.385,
+     "end": 64.726
+    },
+    {
+     "w": "its",
+     "start": 64.726,
+     "end": 64.922
+    },
+    {
+     "w": "tip",
+     "start": 64.922,
+     "end": 65.117
+    },
+    {
+     "w": "between",
+     "start": 65.117,
+     "end": 65.458
+    },
+    {
+     "w": "two",
+     "start": 65.458,
+     "end": 65.654
+    },
+    {
+     "w": "fingers.",
+     "start": 65.654,
+     "end": 65.995
+    }
+   ]
+  }
+ ]
+}

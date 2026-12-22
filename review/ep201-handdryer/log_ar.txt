@@ -1,0 +1,7 @@
+handdryer_ar_sa: 78.60s, 2358 frames
+cover out/handdryer_ar_sa/cover.png: ['نشافة', 'يدين نفاثة'] (frame 0 of the video)
+video done in 276s
+audio done
+final out/handdryer_ar_sa/handdryer_ar_sa_final.mp4
+QA  duration 78.60s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2358
+QA sheet out/handdryer_ar_sa/qa_sheet.png

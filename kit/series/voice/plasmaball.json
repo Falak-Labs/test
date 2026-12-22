@@ -1,0 +1,1128 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.07,
+ "words": 201,
+ "words_per_sec": 2.87,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.568,
+   "text": "Touch a glass ball and threads of light run to your finger.",
+   "words": [
+    {
+     "w": "Touch",
+     "start": 0.0,
+     "end": 0.239
+    },
+    {
+     "w": "a",
+     "start": 0.292,
+     "end": 0.346
+    },
+    {
+     "w": "glass",
+     "start": 0.399,
+     "end": 0.639
+    },
+    {
+     "w": "ball",
+     "start": 0.799,
+     "end": 1.119
+    },
+    {
+     "w": "and",
+     "start": 1.279,
+     "end": 1.439
+    },
+    {
+     "w": "threads",
+     "start": 1.519,
+     "end": 1.839
+    },
+    {
+     "w": "of",
+     "start": 1.919,
+     "end": 1.999
+    },
+    {
+     "w": "light",
+     "start": 2.079,
+     "end": 2.399
+    },
+    {
+     "w": "run",
+     "start": 2.479,
+     "end": 2.719
+    },
+    {
+     "w": "to",
+     "start": 2.759,
+     "end": 2.799
+    },
+    {
+     "w": "your",
+     "start": 2.879,
+     "end": 3.039
+    },
+    {
+     "w": "finger.",
+     "start": 3.239,
+     "end": 3.759
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.918,
+   "end": 7.647,
+   "text": "But why would light chase a finger? The ball cannot see you.",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.918,
+     "end": 4.071
+    },
+    {
+     "w": "why",
+     "start": 4.231,
+     "end": 4.471
+    },
+    {
+     "w": "would",
+     "start": 4.591,
+     "end": 4.711
+    },
+    {
+     "w": "light",
+     "start": 4.791,
+     "end": 5.031
+    },
+    {
+     "w": "chase",
+     "start": 5.111,
+     "end": 5.351
+    },
+    {
+     "w": "a",
+     "start": 5.391,
+     "end": 5.431
+    },
+    {
+     "w": "finger?",
+     "start": 5.591,
+     "end": 6.108
+    },
+    {
+     "w": "The",
+     "start": 6.261,
+     "end": 6.341
+    },
+    {
+     "w": "ball",
+     "start": 6.421,
+     "end": 6.661
+    },
+    {
+     "w": "cannot",
+     "start": 6.821,
+     "end": 6.981
+    },
+    {
+     "w": "see",
+     "start": 7.141,
+     "end": 7.301
+    },
+    {
+     "w": "you.",
+     "start": 7.381,
+     "end": 7.781
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.997,
+   "end": 13.285,
+   "text": "So a metal tip in the middle sends thousands of volts into the gas, and the gas glows.",
+   "words": [
+    {
+     "w": "So",
+     "start": 7.997,
+     "end": 8.21
+    },
+    {
+     "w": "a",
+     "start": 8.37,
+     "end": 8.45
+    },
+    {
+     "w": "metal",
+     "start": 8.53,
+     "end": 8.69
+    },
+    {
+     "w": "tip",
+     "start": 8.85,
+     "end": 9.01
+    },
+    {
+     "w": "in",
+     "start": 9.05,
+     "end": 9.09
+    },
+    {
+     "w": "the",
+     "start": 9.17,
+     "end": 9.25
+    },
+    {
+     "w": "middle",
+     "start": 9.41,
+     "end": 9.57
+    },
+    {
+     "w": "sends",
+     "start": 9.65,
+     "end": 10.05
+    },
+    {
+     "w": "thousands",
+     "start": 10.13,
+     "end": 10.53
+    },
+    {
+     "w": "of",
+     "start": 10.61,
+     "end": 10.69
+    },
+    {
+     "w": "volts",
+     "start": 10.77,
+     "end": 11.01
+    },
+    {
+     "w": "into",
+     "start": 11.13,
+     "end": 11.25
+    },
+    {
+     "w": "the",
+     "start": 11.29,
+     "end": 11.33
+    },
+    {
+     "w": "gas,",
+     "start": 11.41,
+     "end": 12.05
+    },
+    {
+     "w": "and",
+     "start": 12.09,
+     "end": 12.13
+    },
+    {
+     "w": "the",
+     "start": 12.21,
+     "end": 12.25
+    },
+    {
+     "w": "gas",
+     "start": 12.29,
+     "end": 12.61
+    },
+    {
+     "w": "glows.",
+     "start": 12.69,
+     "end": 13.41
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.635,
+   "end": 18.902,
+   "text": "But one gas alone glows as a dull red blob. Where do the thin threads come from?",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.635,
+     "end": 13.864
+    },
+    {
+     "w": "one",
+     "start": 13.944,
+     "end": 14.104
+    },
+    {
+     "w": "gas",
+     "start": 14.184,
+     "end": 14.424
+    },
+    {
+     "w": "alone",
+     "start": 14.664,
+     "end": 14.904
+    },
+    {
+     "w": "glows",
+     "start": 15.064,
+     "end": 15.384
+    },
+    {
+     "w": "as",
+     "start": 15.464,
+     "end": 15.544
+    },
+    {
+     "w": "a",
+     "start": 15.624,
+     "end": 15.704
+    },
+    {
+     "w": "dull",
+     "start": 15.744,
+     "end": 16.024
+    },
+    {
+     "w": "red",
+     "start": 16.104,
+     "end": 16.344
+    },
+    {
+     "w": "blob.",
+     "start": 16.424,
+     "end": 17.085
+    },
+    {
+     "w": "Where",
+     "start": 17.224,
+     "end": 17.384
+    },
+    {
+     "w": "do",
+     "start": 17.424,
+     "end": 17.464
+    },
+    {
+     "w": "the",
+     "start": 17.544,
+     "end": 17.624
+    },
+    {
+     "w": "thin",
+     "start": 17.704,
+     "end": 17.864
+    },
+    {
+     "w": "threads",
+     "start": 17.944,
+     "end": 18.264
+    },
+    {
+     "w": "come",
+     "start": 18.344,
+     "end": 18.504
+    },
+    {
+     "w": "from?",
+     "start": 18.624,
+     "end": 19.064
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.252,
+   "end": 26.412,
+   "text": "So makers mix gases. A little argon makes the threads. A tiny bit of xenon adds flowers at their tips.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.252,
+     "end": 19.415
+    },
+    {
+     "w": "makers",
+     "start": 19.475,
+     "end": 20.048
+    },
+    {
+     "w": "mix",
+     "start": 20.115,
+     "end": 20.435
+    },
+    {
+     "w": "gases.",
+     "start": 20.515,
+     "end": 21.252
+    },
+    {
+     "w": "A",
+     "start": 21.385,
+     "end": 21.425
+    },
+    {
+     "w": "little",
+     "start": 21.465,
+     "end": 21.625
+    },
+    {
+     "w": "argon",
+     "start": 21.705,
+     "end": 22.185
+    },
+    {
+     "w": "makes",
+     "start": 22.305,
+     "end": 22.425
+    },
+    {
+     "w": "the",
+     "start": 22.505,
+     "end": 22.545
+    },
+    {
+     "w": "threads.",
+     "start": 22.585,
+     "end": 23.145
+    },
+    {
+     "w": "A",
+     "start": 23.355,
+     "end": 23.515
+    },
+    {
+     "w": "tiny",
+     "start": 23.675,
+     "end": 23.835
+    },
+    {
+     "w": "bit",
+     "start": 23.915,
+     "end": 23.995
+    },
+    {
+     "w": "of",
+     "start": 24.075,
+     "end": 24.155
+    },
+    {
+     "w": "xenon",
+     "start": 24.235,
+     "end": 24.715
+    },
+    {
+     "w": "adds",
+     "start": 24.795,
+     "end": 25.035
+    },
+    {
+     "w": "flowers",
+     "start": 25.115,
+     "end": 25.515
+    },
+    {
+     "w": "at",
+     "start": 25.595,
+     "end": 25.675
+    },
+    {
+     "w": "their",
+     "start": 25.755,
+     "end": 25.835
+    },
+    {
+     "w": "tips.",
+     "start": 26.035,
+     "end": 26.555
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.762,
+   "end": 31.859,
+   "text": "But glass blocks electricity, so it should stay inside. What does your finger change?",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.762,
+     "end": 26.898
+    },
+    {
+     "w": "glass",
+     "start": 26.978,
+     "end": 27.378
+    },
+    {
+     "w": "blocks",
+     "start": 27.458,
+     "end": 27.778
+    },
+    {
+     "w": "electricity,",
+     "start": 28.058,
+     "end": 28.738
+    },
+    {
+     "w": "so",
+     "start": 28.818,
+     "end": 29.058
+    },
+    {
+     "w": "it",
+     "start": 29.138,
+     "end": 29.218
+    },
+    {
+     "w": "should",
+     "start": 29.298,
+     "end": 29.378
+    },
+    {
+     "w": "stay",
+     "start": 29.498,
+     "end": 29.618
+    },
+    {
+     "w": "inside.",
+     "start": 29.898,
+     "end": 30.302
+    },
+    {
+     "w": "What",
+     "start": 30.408,
+     "end": 30.568
+    },
+    {
+     "w": "does",
+     "start": 30.648,
+     "end": 30.728
+    },
+    {
+     "w": "your",
+     "start": 30.768,
+     "end": 30.808
+    },
+    {
+     "w": "finger",
+     "start": 30.968,
+     "end": 31.208
+    },
+    {
+     "w": "change?",
+     "start": 31.288,
+     "end": 32.008
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.209,
+   "end": 38.037,
+   "text": "So your hand is the easy way out. Your body is mostly salt water, so charge can flow through it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 32.209,
+     "end": 32.449
+    },
+    {
+     "w": "your",
+     "start": 32.689,
+     "end": 32.849
+    },
+    {
+     "w": "hand",
+     "start": 32.929,
+     "end": 33.249
+    },
+    {
+     "w": "is",
+     "start": 33.329,
+     "end": 33.409
+    },
+    {
+     "w": "the",
+     "start": 33.489,
+     "end": 33.569
+    },
+    {
+     "w": "easy",
+     "start": 33.649,
+     "end": 33.889
+    },
+    {
+     "w": "way",
+     "start": 33.969,
+     "end": 34.049
+    },
+    {
+     "w": "out.",
+     "start": 34.129,
+     "end": 34.599
+    },
+    {
+     "w": "Your",
+     "start": 34.679,
+     "end": 34.759
+    },
+    {
+     "w": "body",
+     "start": 34.919,
+     "end": 35.079
+    },
+    {
+     "w": "is",
+     "start": 35.159,
+     "end": 35.239
+    },
+    {
+     "w": "mostly",
+     "start": 35.399,
+     "end": 35.559
+    },
+    {
+     "w": "salt",
+     "start": 35.719,
+     "end": 35.959
+    },
+    {
+     "w": "water,",
+     "start": 36.119,
+     "end": 36.439
+    },
+    {
+     "w": "so",
+     "start": 36.519,
+     "end": 36.679
+    },
+    {
+     "w": "charge",
+     "start": 36.839,
+     "end": 37.079
+    },
+    {
+     "w": "can",
+     "start": 37.159,
+     "end": 37.319
+    },
+    {
+     "w": "flow",
+     "start": 37.439,
+     "end": 37.559
+    },
+    {
+     "w": "through",
+     "start": 37.679,
+     "end": 37.799
+    },
+    {
+     "w": "it.",
+     "start": 37.879,
+     "end": 38.199
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.387,
+   "end": 45.612,
+   "text": "But the ball is also a tiny radio transmitter. It can disturb cordless phones, Wi-Fi and laptop touchpads.",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.387,
+     "end": 38.53
+    },
+    {
+     "w": "the",
+     "start": 38.57,
+     "end": 38.61
+    },
+    {
+     "w": "ball",
+     "start": 38.69,
+     "end": 39.01
+    },
+    {
+     "w": "is",
+     "start": 39.09,
+     "end": 39.33
+    },
+    {
+     "w": "also",
+     "start": 39.53,
+     "end": 39.73
+    },
+    {
+     "w": "a",
+     "start": 39.81,
+     "end": 39.97
+    },
+    {
+     "w": "tiny",
+     "start": 40.17,
+     "end": 40.37
+    },
+    {
+     "w": "radio",
+     "start": 40.45,
+     "end": 40.77
+    },
+    {
+     "w": "transmitter.",
+     "start": 40.85,
+     "end": 41.547
+    },
+    {
+     "w": "It",
+     "start": 41.67,
+     "end": 41.75
+    },
+    {
+     "w": "can",
+     "start": 41.79,
+     "end": 41.83
+    },
+    {
+     "w": "disturb",
+     "start": 41.91,
+     "end": 42.31
+    },
+    {
+     "w": "cordless",
+     "start": 42.43,
+     "end": 42.71
+    },
+    {
+     "w": "phones,",
+     "start": 42.79,
+     "end": 43.43
+    },
+    {
+     "w": "Wi-Fi",
+     "start": 43.51,
+     "end": 44.07
+    },
+    {
+     "w": "and",
+     "start": 44.15,
+     "end": 44.31
+    },
+    {
+     "w": "laptop",
+     "start": 44.39,
+     "end": 44.79
+    },
+    {
+     "w": "touchpads.",
+     "start": 44.87,
+     "end": 45.75
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 45.962,
+   "end": 49.258,
+   "text": "So keep phones and laptops away from it, and they work fine.",
+   "words": [
+    {
+     "w": "So",
+     "start": 45.962,
+     "end": 46.112
+    },
+    {
+     "w": "keep",
+     "start": 46.192,
+     "end": 46.352
+    },
+    {
+     "w": "phones",
+     "start": 46.432,
+     "end": 46.752
+    },
+    {
+     "w": "and",
+     "start": 46.792,
+     "end": 46.832
+    },
+    {
+     "w": "laptops",
+     "start": 46.912,
+     "end": 47.392
+    },
+    {
+     "w": "away",
+     "start": 47.472,
+     "end": 47.712
+    },
+    {
+     "w": "from",
+     "start": 47.792,
+     "end": 47.952
+    },
+    {
+     "w": "it,",
+     "start": 48.032,
+     "end": 48.352
+    },
+    {
+     "w": "and",
+     "start": 48.392,
+     "end": 48.432
+    },
+    {
+     "w": "they",
+     "start": 48.512,
+     "end": 48.592
+    },
+    {
+     "w": "work",
+     "start": 48.712,
+     "end": 48.832
+    },
+    {
+     "w": "fine.",
+     "start": 48.992,
+     "end": 49.312
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 49.608,
+   "end": 53.149,
+   "text": "Follow along, because next we are building a soap bubble.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 49.608,
+     "end": 49.88
+    },
+    {
+     "w": "along,",
+     "start": 50.12,
+     "end": 50.52
+    },
+    {
+     "w": "because",
+     "start": 50.68,
+     "end": 50.84
+    },
+    {
+     "w": "next",
+     "start": 50.92,
+     "end": 51.32
+    },
+    {
+     "w": "we",
+     "start": 51.48,
+     "end": 51.56
+    },
+    {
+     "w": "are",
+     "start": 51.64,
+     "end": 51.72
+    },
+    {
+     "w": "building",
+     "start": 51.92,
+     "end": 52.12
+    },
+    {
+     "w": "a",
+     "start": 52.2,
+     "end": 52.32
+    },
+    {
+     "w": "soap",
+     "start": 52.44,
+     "end": 52.68
+    },
+    {
+     "w": "bubble.",
+     "start": 52.84,
+     "end": 53.32
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 53.499,
+   "end": 58.137,
+   "text": "The light chases your finger because your body gives the electricity an easier way out.",
+   "words": [
+    {
+     "w": "The",
+     "start": 53.499,
+     "end": 53.636
+    },
+    {
+     "w": "light",
+     "start": 53.756,
+     "end": 53.876
+    },
+    {
+     "w": "chases",
+     "start": 53.956,
+     "end": 54.356
+    },
+    {
+     "w": "your",
+     "start": 54.436,
+     "end": 54.516
+    },
+    {
+     "w": "finger",
+     "start": 54.596,
+     "end": 54.916
+    },
+    {
+     "w": "because",
+     "start": 55.076,
+     "end": 55.316
+    },
+    {
+     "w": "your",
+     "start": 55.396,
+     "end": 55.476
+    },
+    {
+     "w": "body",
+     "start": 55.556,
+     "end": 55.796
+    },
+    {
+     "w": "gives",
+     "start": 55.876,
+     "end": 56.036
+    },
+    {
+     "w": "the",
+     "start": 56.076,
+     "end": 56.116
+    },
+    {
+     "w": "electricity",
+     "start": 56.356,
+     "end": 56.836
+    },
+    {
+     "w": "an",
+     "start": 56.956,
+     "end": 57.076
+    },
+    {
+     "w": "easier",
+     "start": 57.116,
+     "end": 57.476
+    },
+    {
+     "w": "way",
+     "start": 57.556,
+     "end": 57.716
+    },
+    {
+     "w": "out.",
+     "start": 57.796,
+     "end": 58.276
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 58.487,
+   "end": 63.148,
+   "text": "The power swings back and forth about thirty-five thousand times every second.",
+   "words": [
+    {
+     "w": "The",
+     "start": 58.487,
+     "end": 58.618
+    },
+    {
+     "w": "power",
+     "start": 58.738,
+     "end": 58.858
+    },
+    {
+     "w": "swings",
+     "start": 58.938,
+     "end": 59.258
+    },
+    {
+     "w": "back",
+     "start": 59.338,
+     "end": 59.498
+    },
+    {
+     "w": "and",
+     "start": 59.578,
+     "end": 59.738
+    },
+    {
+     "w": "forth",
+     "start": 59.898,
+     "end": 60.058
+    },
+    {
+     "w": "about",
+     "start": 60.138,
+     "end": 60.458
+    },
+    {
+     "w": "thirty-five",
+     "start": 60.538,
+     "end": 61.018
+    },
+    {
+     "w": "thousand",
+     "start": 61.258,
+     "end": 61.658
+    },
+    {
+     "w": "times",
+     "start": 61.898,
+     "end": 62.138
+    },
+    {
+     "w": "every",
+     "start": 62.218,
+     "end": 62.458
+    },
+    {
+     "w": "second.",
+     "start": 62.618,
+     "end": 63.258
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.498,
+   "end": 66.625,
+   "text": "And congrats, you just built a plasma ball yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.498,
+     "end": 63.658
+    },
+    {
+     "w": "congrats,",
+     "start": 63.738,
+     "end": 64.618
+    },
+    {
+     "w": "you",
+     "start": 64.698,
+     "end": 64.778
+    },
+    {
+     "w": "just",
+     "start": 64.858,
+     "end": 65.018
+    },
+    {
+     "w": "built",
+     "start": 65.098,
+     "end": 65.178
+    },
+    {
+     "w": "a",
+     "start": 65.258,
+     "end": 65.338
+    },
+    {
+     "w": "plasma",
+     "start": 65.378,
+     "end": 65.658
+    },
+    {
+     "w": "ball",
+     "start": 65.738,
+     "end": 65.898
+    },
+    {
+     "w": "yourself.",
+     "start": 66.018,
+     "end": 66.778
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.975,
+   "end": 70.07,
+   "text": "And it is the only lamp that wants to hold your hand.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.975,
+     "end": 67.089
+    },
+    {
+     "w": "it",
+     "start": 67.169,
+     "end": 67.249
+    },
+    {
+     "w": "is",
+     "start": 67.329,
+     "end": 67.409
+    },
+    {
+     "w": "the",
+     "start": 67.529,
+     "end": 67.649
+    },
+    {
+     "w": "only",
+     "start": 67.729,
+     "end": 68.049
+    },
+    {
+     "w": "lamp",
+     "start": 68.129,
+     "end": 68.449
+    },
+    {
+     "w": "that",
+     "start": 68.609,
+     "end": 68.769
+    },
+    {
+     "w": "wants",
+     "start": 68.809,
+     "end": 69.009
+    },
+    {
+     "w": "to",
+     "start": 69.089,
+     "end": 69.169
+    },
+    {
+     "w": "hold",
+     "start": 69.249,
+     "end": 69.409
+    },
+    {
+     "w": "your",
+     "start": 69.489,
+     "end": 69.569
+    },
+    {
+     "w": "hand.",
+     "start": 69.649,
+     "end": 70.289
+    }
+   ]
+  }
+ ]
+}

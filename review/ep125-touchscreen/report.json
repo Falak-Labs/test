@@ -1,0 +1,233 @@
+{
+ "slug": "ep125-touchscreen",
+ "kit": "touchscreen",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your phone's screen works with a sausage but not with a warm glove.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Tapping doesn't even bend the glass. So how does it feel your finger?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Under the glass is a grid of invisible wires, holding a tiny electric charge.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the phone must know exactly where you touched, not just that you did.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the wires run in rows and columns, and a chip checks every crossing, over and over.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "Older touchscreens needed a hard press and felt only one finger at a time.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "This grid feels each crossing on its own, so two fingers make two spots. That's pinch to zoom.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But wool gloves block it, because wool doesn't carry electricity.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So touchscreen gloves have metal threads sewn into the fingertips.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building GPS, the way your phone knows where you are.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Your finger becomes part of the circuit. It's salty and wet, so it pulls a little charge away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "In South Korea in 2010, people in the cold really tapped their phones with snack sausages.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a touchscreen yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Which also explains how your cheek keeps muting your calls.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.73,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/191",
+   "mix_lines_off": [
+    "L 1 1 diff  | Your phone screen works with a sausage, but not with a warm glove.",
+    "L 6 2 diff  | Older touch screens needed a hard press and felt only one finger at a time."
+   ],
+   "size_mb": 11.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "شاشة جوالك تشتغل بالسجق بس ما تشتغل بالقفاز.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الزجاج ما يتحرك. كيف تحس الشاشة بإصبعك؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "تحت الزجاج شبكة أسلاك رفيعة ما تنشاف، فيها شحنة كهربا صغيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الجوال لازم يعرف وين لمست بالضبط، مو بس إنك لمست.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "عشان كذا الأسلاك صفوف وأعمدة، وشريحة تفحص كل تقاطع بدون توقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "الشاشات القديمة كانت تحتاج ضغطة قوية، وتحس بإصبع واحد بس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فهذي الشبكة تحس بكل تقاطع لحاله، فالإصبعين نقطتين، وكذا تكبّر الصورة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس قفاز الصوف يوقفها، لأن الصوف ما يوصّل الكهربا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فقفازات الشاشة فيها خيوط معدن في أطراف الأصابع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الجي بي إس، اللي يعرف وين أنت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "إصبعك يصير جزء من الدائرة. فيه ملح وموية، فيسحب شوية من الشحنة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وفي كوريا الجنوبية سنة ألفين وعشرة، ناس في البرد لمسوا جوالاتهم بالسجق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت شاشة اللمس بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وهذا يفسّر ليش خدّك دايمًا يسكّت المكالمة بالغلط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.17,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.2,
+   "cover": true
+  }
+ }
+}

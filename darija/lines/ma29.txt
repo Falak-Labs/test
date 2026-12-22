@@ -1,0 +1,13 @@
+# Yallah Say, episode 29 (ma): five phrases, quiz, hard word (Beautiful) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Beautiful فيها 3 د الحروف ملصقين: E، A، U! كيفاش كتقراهم؟
+T | p01t | إينا نهار زوين!
+T | p02t | عجباتني القاميجة ديالك.
+T | p03t | الماكلة بنينة.
+T | p04t | هاد البلاصة واعرة.
+T | p05t | شكرا!
+T | tw | Beautiful.
+T | w6 | Good job! Beautiful!
+L | v1 | Morocco is a beautiful country!
+T | v2 | المغرب بلاد زوينة!
+T | Tsl | Byoo... tih... full.

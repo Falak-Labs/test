@@ -1,0 +1,770 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 52.642,
+ "words": 139,
+ "words_per_sec": 2.64,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.922,
+   "text": "No bridge. No driver. No drain.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "bridge.",
+     "start": 0.32,
+     "end": 0.96
+    },
+    {
+     "w": "No",
+     "start": 1.12,
+     "end": 1.28
+    },
+    {
+     "w": "driver.",
+     "start": 1.36,
+     "end": 1.95
+    },
+    {
+     "w": "No",
+     "start": 2.11,
+     "end": 2.27
+    },
+    {
+     "w": "drain.",
+     "start": 2.35,
+     "end": 3.07
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.272,
+   "end": 6.922,
+   "text": "Just you, and four problems that can stop a whole city.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.272,
+     "end": 3.558
+    },
+    {
+     "w": "you,",
+     "start": 3.638,
+     "end": 4.048
+    },
+    {
+     "w": "and",
+     "start": 4.128,
+     "end": 4.288
+    },
+    {
+     "w": "four",
+     "start": 4.368,
+     "end": 4.608
+    },
+    {
+     "w": "problems",
+     "start": 4.688,
+     "end": 5.168
+    },
+    {
+     "w": "that",
+     "start": 5.208,
+     "end": 5.248
+    },
+    {
+     "w": "can",
+     "start": 5.328,
+     "end": 5.488
+    },
+    {
+     "w": "stop",
+     "start": 5.568,
+     "end": 5.808
+    },
+    {
+     "w": "a",
+     "start": 5.888,
+     "end": 5.968
+    },
+    {
+     "w": "whole",
+     "start": 6.128,
+     "end": 6.368
+    },
+    {
+     "w": "city.",
+     "start": 6.528,
+     "end": 7.088
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 7.272,
+   "end": 11.089,
+   "text": "Beat all four, and congrats, you just survived the city.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 7.272,
+     "end": 7.512
+    },
+    {
+     "w": "all",
+     "start": 7.592,
+     "end": 7.752
+    },
+    {
+     "w": "four,",
+     "start": 7.832,
+     "end": 8.312
+    },
+    {
+     "w": "and",
+     "start": 8.432,
+     "end": 8.552
+    },
+    {
+     "w": "congrats,",
+     "start": 8.632,
+     "end": 9.512
+    },
+    {
+     "w": "you",
+     "start": 9.592,
+     "end": 9.752
+    },
+    {
+     "w": "just",
+     "start": 9.832,
+     "end": 9.912
+    },
+    {
+     "w": "survived",
+     "start": 9.992,
+     "end": 10.472
+    },
+    {
+     "w": "the",
+     "start": 10.512,
+     "end": 10.552
+    },
+    {
+     "w": "city.",
+     "start": 10.712,
+     "end": 11.272
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 11.439,
+   "end": 18.469,
+   "text": "Level one. Brooklyn. A river blocks the way, and the engineer who planned the bridge died before the work even started.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 11.439,
+     "end": 11.667
+    },
+    {
+     "w": "one.",
+     "start": 11.699,
+     "end": 12.099
+    },
+    {
+     "w": "Brooklyn.",
+     "start": 12.179,
+     "end": 13.009
+    },
+    {
+     "w": "A",
+     "start": 13.109,
+     "end": 13.189
+    },
+    {
+     "w": "river",
+     "start": 13.269,
+     "end": 13.509
+    },
+    {
+     "w": "blocks",
+     "start": 13.589,
+     "end": 13.909
+    },
+    {
+     "w": "the",
+     "start": 13.949,
+     "end": 13.989
+    },
+    {
+     "w": "way,",
+     "start": 14.069,
+     "end": 14.549
+    },
+    {
+     "w": "and",
+     "start": 14.589,
+     "end": 14.629
+    },
+    {
+     "w": "the",
+     "start": 14.709,
+     "end": 14.789
+    },
+    {
+     "w": "engineer",
+     "start": 14.869,
+     "end": 15.269
+    },
+    {
+     "w": "who",
+     "start": 15.349,
+     "end": 15.429
+    },
+    {
+     "w": "planned",
+     "start": 15.509,
+     "end": 15.749
+    },
+    {
+     "w": "the",
+     "start": 15.829,
+     "end": 15.869
+    },
+    {
+     "w": "bridge",
+     "start": 15.909,
+     "end": 16.229
+    },
+    {
+     "w": "died",
+     "start": 16.389,
+     "end": 16.709
+    },
+    {
+     "w": "before",
+     "start": 16.789,
+     "end": 17.029
+    },
+    {
+     "w": "the",
+     "start": 17.069,
+     "end": 17.109
+    },
+    {
+     "w": "work",
+     "start": 17.189,
+     "end": 17.429
+    },
+    {
+     "w": "even",
+     "start": 17.549,
+     "end": 17.669
+    },
+    {
+     "w": "started.",
+     "start": 17.829,
+     "end": 18.549
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.819,
+   "end": 24.499,
+   "text": "Level two. Riyadh. A city of millions is stuck in traffic, and the road is full.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 18.819,
+     "end": 19.086
+    },
+    {
+     "w": "two.",
+     "start": 19.166,
+     "end": 19.659
+    },
+    {
+     "w": "Riyadh.",
+     "start": 19.816,
+     "end": 20.376
+    },
+    {
+     "w": "A",
+     "start": 20.576,
+     "end": 20.656
+    },
+    {
+     "w": "city",
+     "start": 20.736,
+     "end": 20.976
+    },
+    {
+     "w": "of",
+     "start": 21.056,
+     "end": 21.136
+    },
+    {
+     "w": "millions",
+     "start": 21.216,
+     "end": 21.776
+    },
+    {
+     "w": "is",
+     "start": 21.856,
+     "end": 21.936
+    },
+    {
+     "w": "stuck",
+     "start": 22.016,
+     "end": 22.256
+    },
+    {
+     "w": "in",
+     "start": 22.296,
+     "end": 22.336
+    },
+    {
+     "w": "traffic,",
+     "start": 22.416,
+     "end": 23.136
+    },
+    {
+     "w": "and",
+     "start": 23.176,
+     "end": 23.216
+    },
+    {
+     "w": "the",
+     "start": 23.296,
+     "end": 23.376
+    },
+    {
+     "w": "road",
+     "start": 23.456,
+     "end": 23.696
+    },
+    {
+     "w": "is",
+     "start": 23.776,
+     "end": 23.936
+    },
+    {
+     "w": "full.",
+     "start": 24.096,
+     "end": 24.656
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.849,
+   "end": 30.603,
+   "text": "Level three. Tokyo. Typhoons flood the towns near the city, and the rivers overflow.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 24.849,
+     "end": 25.123
+    },
+    {
+     "w": "three.",
+     "start": 25.203,
+     "end": 25.719
+    },
+    {
+     "w": "Tokyo.",
+     "start": 25.873,
+     "end": 26.449
+    },
+    {
+     "w": "Typhoons",
+     "start": 26.603,
+     "end": 27.163
+    },
+    {
+     "w": "flood",
+     "start": 27.243,
+     "end": 27.563
+    },
+    {
+     "w": "the",
+     "start": 27.603,
+     "end": 27.643
+    },
+    {
+     "w": "towns",
+     "start": 27.723,
+     "end": 28.043
+    },
+    {
+     "w": "near",
+     "start": 28.123,
+     "end": 28.203
+    },
+    {
+     "w": "the",
+     "start": 28.283,
+     "end": 28.363
+    },
+    {
+     "w": "city,",
+     "start": 28.443,
+     "end": 28.923
+    },
+    {
+     "w": "and",
+     "start": 28.963,
+     "end": 29.003
+    },
+    {
+     "w": "the",
+     "start": 29.083,
+     "end": 29.163
+    },
+    {
+     "w": "rivers",
+     "start": 29.243,
+     "end": 29.643
+    },
+    {
+     "w": "overflow.",
+     "start": 29.723,
+     "end": 30.683
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.953,
+   "end": 37.904,
+   "text": "Final level. The office. A fire starts, and a hundred sprinklers hang above it, but only one should turn on.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 30.953,
+     "end": 31.304
+    },
+    {
+     "w": "level.",
+     "start": 31.384,
+     "end": 31.913
+    },
+    {
+     "w": "The",
+     "start": 32.074,
+     "end": 32.154
+    },
+    {
+     "w": "office.",
+     "start": 32.234,
+     "end": 32.893
+    },
+    {
+     "w": "A",
+     "start": 33.034,
+     "end": 33.114
+    },
+    {
+     "w": "fire",
+     "start": 33.194,
+     "end": 33.434
+    },
+    {
+     "w": "starts,",
+     "start": 33.514,
+     "end": 33.994
+    },
+    {
+     "w": "and",
+     "start": 34.074,
+     "end": 34.154
+    },
+    {
+     "w": "a",
+     "start": 34.234,
+     "end": 34.314
+    },
+    {
+     "w": "hundred",
+     "start": 34.354,
+     "end": 34.634
+    },
+    {
+     "w": "sprinklers",
+     "start": 34.714,
+     "end": 35.194
+    },
+    {
+     "w": "hang",
+     "start": 35.274,
+     "end": 35.434
+    },
+    {
+     "w": "above",
+     "start": 35.554,
+     "end": 35.674
+    },
+    {
+     "w": "it,",
+     "start": 35.754,
+     "end": 36.064
+    },
+    {
+     "w": "but",
+     "start": 36.144,
+     "end": 36.224
+    },
+    {
+     "w": "only",
+     "start": 36.304,
+     "end": 36.544
+    },
+    {
+     "w": "one",
+     "start": 36.704,
+     "end": 36.944
+    },
+    {
+     "w": "should",
+     "start": 37.024,
+     "end": 37.184
+    },
+    {
+     "w": "turn",
+     "start": 37.264,
+     "end": 37.424
+    },
+    {
+     "w": "on.",
+     "start": 37.504,
+     "end": 37.984
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.254,
+   "end": 52.642,
+   "text": "Four levels, and nobody honked once. Not even the twenty-one elephants. You just beat the river, the traffic, the flood and the fire. All it took was four cables, a train with no driver, fifty-nine pillars and one little glass bulb.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 38.254,
+     "end": 38.464
+    },
+    {
+     "w": "levels,",
+     "start": 38.624,
+     "end": 39.264
+    },
+    {
+     "w": "and",
+     "start": 39.344,
+     "end": 39.424
+    },
+    {
+     "w": "nobody",
+     "start": 39.584,
+     "end": 39.904
+    },
+    {
+     "w": "honked",
+     "start": 39.984,
+     "end": 40.304
+    },
+    {
+     "w": "once.",
+     "start": 40.464,
+     "end": 41.024
+    },
+    {
+     "w": "Not",
+     "start": 41.194,
+     "end": 41.274
+    },
+    {
+     "w": "even",
+     "start": 41.354,
+     "end": 41.514
+    },
+    {
+     "w": "the",
+     "start": 41.554,
+     "end": 41.594
+    },
+    {
+     "w": "twenty-one",
+     "start": 41.674,
+     "end": 41.994
+    },
+    {
+     "w": "elephants.",
+     "start": 42.074,
+     "end": 42.794
+    },
+    {
+     "w": "You",
+     "start": 42.914,
+     "end": 42.994
+    },
+    {
+     "w": "just",
+     "start": 43.074,
+     "end": 43.234
+    },
+    {
+     "w": "beat",
+     "start": 43.314,
+     "end": 43.394
+    },
+    {
+     "w": "the",
+     "start": 43.434,
+     "end": 43.474
+    },
+    {
+     "w": "river,",
+     "start": 43.554,
+     "end": 44.114
+    },
+    {
+     "w": "the",
+     "start": 44.154,
+     "end": 44.194
+    },
+    {
+     "w": "traffic,",
+     "start": 44.274,
+     "end": 44.914
+    },
+    {
+     "w": "the",
+     "start": 44.967,
+     "end": 45.021
+    },
+    {
+     "w": "flood",
+     "start": 45.074,
+     "end": 45.394
+    },
+    {
+     "w": "and",
+     "start": 45.634,
+     "end": 45.794
+    },
+    {
+     "w": "the",
+     "start": 45.874,
+     "end": 45.914
+    },
+    {
+     "w": "fire.",
+     "start": 45.954,
+     "end": 46.564
+    },
+    {
+     "w": "All",
+     "start": 46.644,
+     "end": 46.724
+    },
+    {
+     "w": "it",
+     "start": 46.804,
+     "end": 46.884
+    },
+    {
+     "w": "took",
+     "start": 47.004,
+     "end": 47.124
+    },
+    {
+     "w": "was",
+     "start": 47.204,
+     "end": 47.284
+    },
+    {
+     "w": "four",
+     "start": 47.364,
+     "end": 47.604
+    },
+    {
+     "w": "cables,",
+     "start": 47.684,
+     "end": 48.324
+    },
+    {
+     "w": "a",
+     "start": 48.404,
+     "end": 48.484
+    },
+    {
+     "w": "train",
+     "start": 48.604,
+     "end": 48.724
+    },
+    {
+     "w": "with",
+     "start": 48.804,
+     "end": 48.884
+    },
+    {
+     "w": "no",
+     "start": 48.964,
+     "end": 49.044
+    },
+    {
+     "w": "driver,",
+     "start": 49.124,
+     "end": 49.834
+    },
+    {
+     "w": "fifty-nine",
+     "start": 49.914,
+     "end": 50.394
+    },
+    {
+     "w": "pillars",
+     "start": 50.474,
+     "end": 50.954
+    },
+    {
+     "w": "and",
+     "start": 51.074,
+     "end": 51.194
+    },
+    {
+     "w": "one",
+     "start": 51.354,
+     "end": 51.514
+    },
+    {
+     "w": "little",
+     "start": 51.594,
+     "end": 51.754
+    },
+    {
+     "w": "glass",
+     "start": 51.834,
+     "end": 52.154
+    },
+    {
+     "w": "bulb.",
+     "start": 52.234,
+     "end": 52.794
+    }
+   ]
+  }
+ ]
+}

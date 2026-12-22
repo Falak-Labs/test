@@ -1,0 +1,7 @@
+nightmirror_ar_sa: 78.87s, 2366 frames
+cover out/nightmirror_ar_sa/cover.png: ['مراية سيارة'] (frame 0 of the video)
+video done in 419s
+audio done
+final out/nightmirror_ar_sa/nightmirror_ar_sa_final.mp4
+QA  duration 78.87s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2366
+QA sheet out/nightmirror_ar_sa/qa_sheet.png

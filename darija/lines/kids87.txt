@@ -1,0 +1,12 @@
+# Yallah Say, episode 87: the pupils' English lines that both dialects share (hard word: Very).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Thank you very much!
+L | p02k | It's very good!
+A | p03k | I'm very happy!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Very!
+L | v1 | It is very hot today.
+L | Lw | Very!
+A | Asl | Veh... ree.
+L | Lsl | Veh... ree.

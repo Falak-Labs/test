@@ -1,0 +1,810 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 53.823,
+ "words": 147,
+ "words_per_sec": 2.73,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.932,
+   "text": "No waves. No glare. No whistle.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "waves.",
+     "start": 0.32,
+     "end": 1.01
+    },
+    {
+     "w": "No",
+     "start": 1.15,
+     "end": 1.31
+    },
+    {
+     "w": "glare.",
+     "start": 1.39,
+     "end": 2.05
+    },
+    {
+     "w": "No",
+     "start": 2.21,
+     "end": 2.37
+    },
+    {
+     "w": "whistle.",
+     "start": 2.45,
+     "end": 3.17
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.282,
+   "end": 5.998,
+   "text": "Just you, and four kinds of noise.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.282,
+     "end": 3.583
+    },
+    {
+     "w": "you,",
+     "start": 3.663,
+     "end": 4.223
+    },
+    {
+     "w": "and",
+     "start": 4.303,
+     "end": 4.543
+    },
+    {
+     "w": "four",
+     "start": 4.703,
+     "end": 4.863
+    },
+    {
+     "w": "kinds",
+     "start": 5.023,
+     "end": 5.263
+    },
+    {
+     "w": "of",
+     "start": 5.303,
+     "end": 5.343
+    },
+    {
+     "w": "noise.",
+     "start": 5.423,
+     "end": 6.143
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 6.348,
+   "end": 10.133,
+   "text": "Beat all four, and congrats, you just survived the noise.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 6.348,
+     "end": 6.588
+    },
+    {
+     "w": "all",
+     "start": 6.668,
+     "end": 6.748
+    },
+    {
+     "w": "four,",
+     "start": 6.908,
+     "end": 7.388
+    },
+    {
+     "w": "and",
+     "start": 7.468,
+     "end": 7.548
+    },
+    {
+     "w": "congrats,",
+     "start": 7.628,
+     "end": 8.428
+    },
+    {
+     "w": "you",
+     "start": 8.508,
+     "end": 8.668
+    },
+    {
+     "w": "just",
+     "start": 8.748,
+     "end": 8.828
+    },
+    {
+     "w": "survived",
+     "start": 8.948,
+     "end": 9.388
+    },
+    {
+     "w": "the",
+     "start": 9.428,
+     "end": 9.467
+    },
+    {
+     "w": "noise.",
+     "start": 9.548,
+     "end": 10.268
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 10.483,
+   "end": 16.76,
+   "text": "Level one. The kitchen. A microwave door is full of holes, so how do its waves stay in?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 10.483,
+     "end": 10.726
+    },
+    {
+     "w": "one.",
+     "start": 10.886,
+     "end": 11.206
+    },
+    {
+     "w": "The",
+     "start": 11.506,
+     "end": 11.546
+    },
+    {
+     "w": "kitchen.",
+     "start": 11.586,
+     "end": 12.066
+    },
+    {
+     "w": "A",
+     "start": 12.286,
+     "end": 12.366
+    },
+    {
+     "w": "microwave",
+     "start": 12.486,
+     "end": 12.846
+    },
+    {
+     "w": "door",
+     "start": 12.926,
+     "end": 13.166
+    },
+    {
+     "w": "is",
+     "start": 13.246,
+     "end": 13.406
+    },
+    {
+     "w": "full",
+     "start": 13.566,
+     "end": 13.726
+    },
+    {
+     "w": "of",
+     "start": 13.806,
+     "end": 13.886
+    },
+    {
+     "w": "holes,",
+     "start": 13.966,
+     "end": 14.686
+    },
+    {
+     "w": "so",
+     "start": 14.766,
+     "end": 15.006
+    },
+    {
+     "w": "how",
+     "start": 15.246,
+     "end": 15.326
+    },
+    {
+     "w": "do",
+     "start": 15.406,
+     "end": 15.486
+    },
+    {
+     "w": "its",
+     "start": 15.566,
+     "end": 15.646
+    },
+    {
+     "w": "waves",
+     "start": 15.726,
+     "end": 16.046
+    },
+    {
+     "w": "stay",
+     "start": 16.126,
+     "end": 16.366
+    },
+    {
+     "w": "in?",
+     "start": 16.446,
+     "end": 16.926
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.11,
+   "end": 23.723,
+   "text": "Level two. The lake. A dark lens dims everything, so how can a lens block only the glare?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 17.11,
+     "end": 17.353
+    },
+    {
+     "w": "two.",
+     "start": 17.513,
+     "end": 17.833
+    },
+    {
+     "w": "The",
+     "start": 18.153,
+     "end": 18.233
+    },
+    {
+     "w": "lake.",
+     "start": 18.313,
+     "end": 18.713
+    },
+    {
+     "w": "A",
+     "start": 18.843,
+     "end": 18.923
+    },
+    {
+     "w": "dark",
+     "start": 19.003,
+     "end": 19.243
+    },
+    {
+     "w": "lens",
+     "start": 19.323,
+     "end": 19.643
+    },
+    {
+     "w": "dims",
+     "start": 19.723,
+     "end": 20.043
+    },
+    {
+     "w": "everything,",
+     "start": 20.123,
+     "end": 21.003
+    },
+    {
+     "w": "so",
+     "start": 21.083,
+     "end": 21.323
+    },
+    {
+     "w": "how",
+     "start": 21.563,
+     "end": 21.723
+    },
+    {
+     "w": "can",
+     "start": 21.803,
+     "end": 21.883
+    },
+    {
+     "w": "a",
+     "start": 21.923,
+     "end": 21.963
+    },
+    {
+     "w": "lens",
+     "start": 22.043,
+     "end": 22.283
+    },
+    {
+     "w": "block",
+     "start": 22.443,
+     "end": 22.603
+    },
+    {
+     "w": "only",
+     "start": 22.763,
+     "end": 23.003
+    },
+    {
+     "w": "the",
+     "start": 23.043,
+     "end": 23.083
+    },
+    {
+     "w": "glare?",
+     "start": 23.163,
+     "end": 23.883
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.073,
+   "end": 31.211,
+   "text": "Level three. The ear. A hearing aid's own sound leaks back into its microphone, so how do you stop the whistle?",
+   "words": [
+    {
+     "w": "Level",
+     "start": 24.073,
+     "end": 24.337
+    },
+    {
+     "w": "three.",
+     "start": 24.497,
+     "end": 24.963
+    },
+    {
+     "w": "The",
+     "start": 25.127,
+     "end": 25.207
+    },
+    {
+     "w": "ear.",
+     "start": 25.287,
+     "end": 25.793
+    },
+    {
+     "w": "A",
+     "start": 25.917,
+     "end": 25.997
+    },
+    {
+     "w": "hearing",
+     "start": 26.077,
+     "end": 26.317
+    },
+    {
+     "w": "aid's",
+     "start": 26.397,
+     "end": 26.637
+    },
+    {
+     "w": "own",
+     "start": 26.717,
+     "end": 26.877
+    },
+    {
+     "w": "sound",
+     "start": 27.037,
+     "end": 27.357
+    },
+    {
+     "w": "leaks",
+     "start": 27.517,
+     "end": 27.837
+    },
+    {
+     "w": "back",
+     "start": 27.917,
+     "end": 28.077
+    },
+    {
+     "w": "into",
+     "start": 28.157,
+     "end": 28.317
+    },
+    {
+     "w": "its",
+     "start": 28.397,
+     "end": 28.477
+    },
+    {
+     "w": "microphone,",
+     "start": 28.557,
+     "end": 29.397
+    },
+    {
+     "w": "so",
+     "start": 29.477,
+     "end": 29.717
+    },
+    {
+     "w": "how",
+     "start": 29.957,
+     "end": 30.037
+    },
+    {
+     "w": "do",
+     "start": 30.117,
+     "end": 30.157
+    },
+    {
+     "w": "you",
+     "start": 30.197,
+     "end": 30.277
+    },
+    {
+     "w": "stop",
+     "start": 30.357,
+     "end": 30.517
+    },
+    {
+     "w": "the",
+     "start": 30.597,
+     "end": 30.677
+    },
+    {
+     "w": "whistle?",
+     "start": 30.757,
+     "end": 31.317
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.561,
+   "end": 39.822,
+   "text": "Final level. The inbox. Spammers beat any rule by changing one word, so how can a filter spot junk it has never seen?",
+   "words": [
+    {
+     "w": "Final",
+     "start": 31.561,
+     "end": 31.961
+    },
+    {
+     "w": "level.",
+     "start": 32.161,
+     "end": 32.521
+    },
+    {
+     "w": "The",
+     "start": 32.671,
+     "end": 32.751
+    },
+    {
+     "w": "inbox.",
+     "start": 32.831,
+     "end": 33.611
+    },
+    {
+     "w": "Spammers",
+     "start": 33.781,
+     "end": 34.261
+    },
+    {
+     "w": "beat",
+     "start": 34.421,
+     "end": 34.581
+    },
+    {
+     "w": "any",
+     "start": 34.701,
+     "end": 34.821
+    },
+    {
+     "w": "rule",
+     "start": 34.901,
+     "end": 35.221
+    },
+    {
+     "w": "by",
+     "start": 35.301,
+     "end": 35.381
+    },
+    {
+     "w": "changing",
+     "start": 35.461,
+     "end": 35.861
+    },
+    {
+     "w": "one",
+     "start": 35.941,
+     "end": 36.101
+    },
+    {
+     "w": "word,",
+     "start": 36.181,
+     "end": 36.781
+    },
+    {
+     "w": "so",
+     "start": 36.861,
+     "end": 37.101
+    },
+    {
+     "w": "how",
+     "start": 37.341,
+     "end": 37.501
+    },
+    {
+     "w": "can",
+     "start": 37.581,
+     "end": 37.661
+    },
+    {
+     "w": "a",
+     "start": 37.701,
+     "end": 37.741
+    },
+    {
+     "w": "filter",
+     "start": 37.821,
+     "end": 38.061
+    },
+    {
+     "w": "spot",
+     "start": 38.141,
+     "end": 38.461
+    },
+    {
+     "w": "junk",
+     "start": 38.541,
+     "end": 38.861
+    },
+    {
+     "w": "it",
+     "start": 38.901,
+     "end": 38.941
+    },
+    {
+     "w": "has",
+     "start": 39.021,
+     "end": 39.101
+    },
+    {
+     "w": "never",
+     "start": 39.181,
+     "end": 39.341
+    },
+    {
+     "w": "seen?",
+     "start": 39.421,
+     "end": 40.061
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 40.172,
+   "end": 53.823,
+   "text": "Four levels, and no noise left. Well, almost. Your uncle's good morning pictures still get through. You just beat the waves, the glare, the whistle and the junk. All it took was a metal cage, a filter, a chip and a count of words.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 40.172,
+     "end": 40.358
+    },
+    {
+     "w": "levels,",
+     "start": 40.438,
+     "end": 41.078
+    },
+    {
+     "w": "and",
+     "start": 41.158,
+     "end": 41.238
+    },
+    {
+     "w": "no",
+     "start": 41.398,
+     "end": 41.558
+    },
+    {
+     "w": "noise",
+     "start": 41.638,
+     "end": 41.878
+    },
+    {
+     "w": "left.",
+     "start": 41.958,
+     "end": 42.278
+    },
+    {
+     "w": "Well,",
+     "start": 42.468,
+     "end": 42.948
+    },
+    {
+     "w": "almost.",
+     "start": 43.028,
+     "end": 43.592
+    },
+    {
+     "w": "Your",
+     "start": 43.738,
+     "end": 43.818
+    },
+    {
+     "w": "uncle's",
+     "start": 43.898,
+     "end": 44.138
+    },
+    {
+     "w": "good",
+     "start": 44.218,
+     "end": 44.298
+    },
+    {
+     "w": "morning",
+     "start": 44.378,
+     "end": 44.618
+    },
+    {
+     "w": "pictures",
+     "start": 44.818,
+     "end": 45.018
+    },
+    {
+     "w": "still",
+     "start": 45.098,
+     "end": 45.178
+    },
+    {
+     "w": "get",
+     "start": 45.258,
+     "end": 45.418
+    },
+    {
+     "w": "through.",
+     "start": 45.578,
+     "end": 45.892
+    },
+    {
+     "w": "You",
+     "start": 46.058,
+     "end": 46.138
+    },
+    {
+     "w": "just",
+     "start": 46.218,
+     "end": 46.298
+    },
+    {
+     "w": "beat",
+     "start": 46.378,
+     "end": 46.538
+    },
+    {
+     "w": "the",
+     "start": 46.578,
+     "end": 46.618
+    },
+    {
+     "w": "waves,",
+     "start": 46.698,
+     "end": 47.338
+    },
+    {
+     "w": "the",
+     "start": 47.378,
+     "end": 47.418
+    },
+    {
+     "w": "glare,",
+     "start": 47.498,
+     "end": 48.058
+    },
+    {
+     "w": "the",
+     "start": 48.098,
+     "end": 48.138
+    },
+    {
+     "w": "whistle",
+     "start": 48.218,
+     "end": 48.538
+    },
+    {
+     "w": "and",
+     "start": 48.778,
+     "end": 48.938
+    },
+    {
+     "w": "the",
+     "start": 48.978,
+     "end": 49.018
+    },
+    {
+     "w": "junk.",
+     "start": 49.178,
+     "end": 49.622
+    },
+    {
+     "w": "All",
+     "start": 49.758,
+     "end": 49.838
+    },
+    {
+     "w": "it",
+     "start": 49.918,
+     "end": 49.998
+    },
+    {
+     "w": "took",
+     "start": 50.078,
+     "end": 50.238
+    },
+    {
+     "w": "was",
+     "start": 50.318,
+     "end": 50.398
+    },
+    {
+     "w": "a",
+     "start": 50.438,
+     "end": 50.478
+    },
+    {
+     "w": "metal",
+     "start": 50.558,
+     "end": 50.718
+    },
+    {
+     "w": "cage,",
+     "start": 50.798,
+     "end": 51.358
+    },
+    {
+     "w": "a",
+     "start": 51.398,
+     "end": 51.438
+    },
+    {
+     "w": "filter,",
+     "start": 51.518,
+     "end": 52.078
+    },
+    {
+     "w": "a",
+     "start": 52.118,
+     "end": 52.158
+    },
+    {
+     "w": "chip",
+     "start": 52.238,
+     "end": 52.558
+    },
+    {
+     "w": "and",
+     "start": 52.738,
+     "end": 52.818
+    },
+    {
+     "w": "a",
+     "start": 52.858,
+     "end": 52.898
+    },
+    {
+     "w": "count",
+     "start": 53.018,
+     "end": 53.138
+    },
+    {
+     "w": "of",
+     "start": 53.178,
+     "end": 53.218
+    },
+    {
+     "w": "words.",
+     "start": 53.298,
+     "end": 53.938
+    }
+   ]
+  }
+ ]
+}

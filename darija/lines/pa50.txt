@@ -1,0 +1,12 @@
+# Yallah Say, episode 50 (pa): five phrases, quiz, hard word (Autumn) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Autumn ولا Autum؟ أي وحدة صحيحة؟ ضلك للآخر!
+T | p01t | بدا يبرد.
+T | p02t | بحب الورق.
+T | p03t | يلا نمشي.
+T | p04t | شوف الألوان!
+T | p05t | يوم حلو!
+T | tw | Autumn.
+T | w6 | Good job! Autumn!
+T | v2 | الخريف هو فصلي المفضل.
+T | Tsl | Aw... tum.

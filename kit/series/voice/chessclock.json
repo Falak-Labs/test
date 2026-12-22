@@ -1,0 +1,1158 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 73.54,
+ "words": 207,
+ "words_per_sec": 2.81,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.835,
+   "text": "A chess clock has two faces and only one ever runs.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.072
+    },
+    {
+     "w": "chess",
+     "start": 0.152,
+     "end": 0.312
+    },
+    {
+     "w": "clock",
+     "start": 0.392,
+     "end": 0.632
+    },
+    {
+     "w": "has",
+     "start": 0.712,
+     "end": 0.952
+    },
+    {
+     "w": "two",
+     "start": 1.072,
+     "end": 1.192
+    },
+    {
+     "w": "faces",
+     "start": 1.272,
+     "end": 1.832
+    },
+    {
+     "w": "and",
+     "start": 1.992,
+     "end": 2.152
+    },
+    {
+     "w": "only",
+     "start": 2.232,
+     "end": 2.392
+    },
+    {
+     "w": "one",
+     "start": 2.632,
+     "end": 2.872
+    },
+    {
+     "w": "ever",
+     "start": 2.952,
+     "end": 3.192
+    },
+    {
+     "w": "runs.",
+     "start": 3.272,
+     "end": 3.992
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.185,
+   "end": 9.069,
+   "text": "Without a limit, a game could last forever. So how do you share time fairly?",
+   "words": [
+    {
+     "w": "Without",
+     "start": 4.185,
+     "end": 4.484
+    },
+    {
+     "w": "a",
+     "start": 4.564,
+     "end": 4.604
+    },
+    {
+     "w": "limit,",
+     "start": 4.644,
+     "end": 5.204
+    },
+    {
+     "w": "a",
+     "start": 5.244,
+     "end": 5.284
+    },
+    {
+     "w": "game",
+     "start": 5.364,
+     "end": 5.604
+    },
+    {
+     "w": "could",
+     "start": 5.684,
+     "end": 5.764
+    },
+    {
+     "w": "last",
+     "start": 5.884,
+     "end": 6.004
+    },
+    {
+     "w": "forever.",
+     "start": 6.084,
+     "end": 6.924
+    },
+    {
+     "w": "So",
+     "start": 7.044,
+     "end": 7.164
+    },
+    {
+     "w": "how",
+     "start": 7.404,
+     "end": 7.484
+    },
+    {
+     "w": "do",
+     "start": 7.564,
+     "end": 7.644
+    },
+    {
+     "w": "you",
+     "start": 7.724,
+     "end": 7.804
+    },
+    {
+     "w": "share",
+     "start": 7.924,
+     "end": 8.044
+    },
+    {
+     "w": "time",
+     "start": 8.124,
+     "end": 8.364
+    },
+    {
+     "w": "fairly?",
+     "start": 8.524,
+     "end": 9.244
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.419,
+   "end": 14.256,
+   "text": "So people timed games with sandglasses, small glasses where sand runs down.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.419,
+     "end": 9.659
+    },
+    {
+     "w": "people",
+     "start": 9.819,
+     "end": 10.059
+    },
+    {
+     "w": "timed",
+     "start": 10.139,
+     "end": 10.459
+    },
+    {
+     "w": "games",
+     "start": 10.619,
+     "end": 10.779
+    },
+    {
+     "w": "with",
+     "start": 10.859,
+     "end": 10.939
+    },
+    {
+     "w": "sandglasses,",
+     "start": 11.019,
+     "end": 12.169
+    },
+    {
+     "w": "small",
+     "start": 12.329,
+     "end": 12.489
+    },
+    {
+     "w": "glasses",
+     "start": 12.569,
+     "end": 12.969
+    },
+    {
+     "w": "where",
+     "start": 13.049,
+     "end": 13.209
+    },
+    {
+     "w": "sand",
+     "start": 13.289,
+     "end": 13.529
+    },
+    {
+     "w": "runs",
+     "start": 13.609,
+     "end": 13.849
+    },
+    {
+     "w": "down.",
+     "start": 14.009,
+     "end": 14.409
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.606,
+   "end": 19.599,
+   "text": "But a sandglass keeps running. It cannot stop for one player and start for the other.",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.606,
+     "end": 14.748
+    },
+    {
+     "w": "a",
+     "start": 14.788,
+     "end": 14.828
+    },
+    {
+     "w": "sandglass",
+     "start": 14.908,
+     "end": 15.548
+    },
+    {
+     "w": "keeps",
+     "start": 15.628,
+     "end": 15.948
+    },
+    {
+     "w": "running.",
+     "start": 16.028,
+     "end": 16.566
+    },
+    {
+     "w": "It",
+     "start": 16.718,
+     "end": 16.798
+    },
+    {
+     "w": "cannot",
+     "start": 16.878,
+     "end": 17.118
+    },
+    {
+     "w": "stop",
+     "start": 17.198,
+     "end": 17.438
+    },
+    {
+     "w": "for",
+     "start": 17.558,
+     "end": 17.678
+    },
+    {
+     "w": "one",
+     "start": 17.758,
+     "end": 17.838
+    },
+    {
+     "w": "player",
+     "start": 17.918,
+     "end": 18.318
+    },
+    {
+     "w": "and",
+     "start": 18.398,
+     "end": 18.478
+    },
+    {
+     "w": "start",
+     "start": 18.558,
+     "end": 18.878
+    },
+    {
+     "w": "for",
+     "start": 18.958,
+     "end": 19.038
+    },
+    {
+     "w": "the",
+     "start": 19.078,
+     "end": 19.118
+    },
+    {
+     "w": "other.",
+     "start": 19.198,
+     "end": 19.758
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.949,
+   "end": 24.388,
+   "text": "So each player got a clock, and tournaments started to use mechanical ones.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.949,
+     "end": 20.175
+    },
+    {
+     "w": "each",
+     "start": 20.415,
+     "end": 20.575
+    },
+    {
+     "w": "player",
+     "start": 20.655,
+     "end": 20.815
+    },
+    {
+     "w": "got",
+     "start": 20.895,
+     "end": 21.055
+    },
+    {
+     "w": "a",
+     "start": 21.095,
+     "end": 21.135
+    },
+    {
+     "w": "clock,",
+     "start": 21.215,
+     "end": 21.855
+    },
+    {
+     "w": "and",
+     "start": 21.975,
+     "end": 22.095
+    },
+    {
+     "w": "tournaments",
+     "start": 22.175,
+     "end": 22.575
+    },
+    {
+     "w": "started",
+     "start": 22.735,
+     "end": 22.895
+    },
+    {
+     "w": "to",
+     "start": 22.975,
+     "end": 23.055
+    },
+    {
+     "w": "use",
+     "start": 23.135,
+     "end": 23.295
+    },
+    {
+     "w": "mechanical",
+     "start": 23.375,
+     "end": 23.855
+    },
+    {
+     "w": "ones.",
+     "start": 23.935,
+     "end": 24.495
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.738,
+   "end": 29.276,
+   "text": "But if both clocks run, a player loses time while the other player thinks.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.738,
+     "end": 24.898
+    },
+    {
+     "w": "if",
+     "start": 24.978,
+     "end": 25.058
+    },
+    {
+     "w": "both",
+     "start": 25.138,
+     "end": 25.378
+    },
+    {
+     "w": "clocks",
+     "start": 25.458,
+     "end": 25.778
+    },
+    {
+     "w": "run,",
+     "start": 25.858,
+     "end": 26.338
+    },
+    {
+     "w": "a",
+     "start": 26.418,
+     "end": 26.498
+    },
+    {
+     "w": "player",
+     "start": 26.658,
+     "end": 26.818
+    },
+    {
+     "w": "loses",
+     "start": 26.898,
+     "end": 27.218
+    },
+    {
+     "w": "time",
+     "start": 27.298,
+     "end": 27.698
+    },
+    {
+     "w": "while",
+     "start": 27.778,
+     "end": 27.938
+    },
+    {
+     "w": "the",
+     "start": 28.018,
+     "end": 28.098
+    },
+    {
+     "w": "other",
+     "start": 28.218,
+     "end": 28.338
+    },
+    {
+     "w": "player",
+     "start": 28.418,
+     "end": 28.658
+    },
+    {
+     "w": "thinks.",
+     "start": 28.738,
+     "end": 29.378
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.626,
+   "end": 37.443,
+   "text": "So in eighteen eighty-three, a tournament used the first double-sided clock. Press your button, and yours stops while theirs starts.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.626,
+     "end": 29.857
+    },
+    {
+     "w": "in",
+     "start": 30.097,
+     "end": 30.257
+    },
+    {
+     "w": "eighteen",
+     "start": 30.337,
+     "end": 30.577
+    },
+    {
+     "w": "eighty-three,",
+     "start": 30.737,
+     "end": 31.537
+    },
+    {
+     "w": "a",
+     "start": 31.577,
+     "end": 31.617
+    },
+    {
+     "w": "tournament",
+     "start": 31.697,
+     "end": 32.017
+    },
+    {
+     "w": "used",
+     "start": 32.097,
+     "end": 32.337
+    },
+    {
+     "w": "the",
+     "start": 32.417,
+     "end": 32.497
+    },
+    {
+     "w": "first",
+     "start": 32.577,
+     "end": 32.817
+    },
+    {
+     "w": "double-sided",
+     "start": 32.977,
+     "end": 33.537
+    },
+    {
+     "w": "clock.",
+     "start": 33.617,
+     "end": 34.156
+    },
+    {
+     "w": "Press",
+     "start": 34.287,
+     "end": 34.447
+    },
+    {
+     "w": "your",
+     "start": 34.527,
+     "end": 34.607
+    },
+    {
+     "w": "button,",
+     "start": 34.767,
+     "end": 35.087
+    },
+    {
+     "w": "and",
+     "start": 35.167,
+     "end": 35.247
+    },
+    {
+     "w": "yours",
+     "start": 35.327,
+     "end": 35.567
+    },
+    {
+     "w": "stops",
+     "start": 35.647,
+     "end": 36.127
+    },
+    {
+     "w": "while",
+     "start": 36.207,
+     "end": 36.367
+    },
+    {
+     "w": "theirs",
+     "start": 36.447,
+     "end": 36.767
+    },
+    {
+     "w": "starts.",
+     "start": 36.847,
+     "end": 37.567
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 37.793,
+   "end": 42.354,
+   "text": "But when time runs low, players rush, and one slip can lose the game.",
+   "words": [
+    {
+     "w": "But",
+     "start": 37.793,
+     "end": 37.892
+    },
+    {
+     "w": "when",
+     "start": 37.972,
+     "end": 38.052
+    },
+    {
+     "w": "time",
+     "start": 38.132,
+     "end": 38.372
+    },
+    {
+     "w": "runs",
+     "start": 38.452,
+     "end": 38.612
+    },
+    {
+     "w": "low,",
+     "start": 38.692,
+     "end": 39.252
+    },
+    {
+     "w": "players",
+     "start": 39.452,
+     "end": 39.652
+    },
+    {
+     "w": "rush,",
+     "start": 39.732,
+     "end": 40.372
+    },
+    {
+     "w": "and",
+     "start": 40.452,
+     "end": 40.532
+    },
+    {
+     "w": "one",
+     "start": 40.692,
+     "end": 40.852
+    },
+    {
+     "w": "slip",
+     "start": 40.932,
+     "end": 41.252
+    },
+    {
+     "w": "can",
+     "start": 41.332,
+     "end": 41.492
+    },
+    {
+     "w": "lose",
+     "start": 41.572,
+     "end": 41.732
+    },
+    {
+     "w": "the",
+     "start": 41.812,
+     "end": 41.892
+    },
+    {
+     "w": "game.",
+     "start": 42.052,
+     "end": 42.532
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.704,
+   "end": 46.235,
+   "text": "So modern clocks can add a few seconds after every move.",
+   "words": [
+    {
+     "w": "So",
+     "start": 42.704,
+     "end": 42.944
+    },
+    {
+     "w": "modern",
+     "start": 43.184,
+     "end": 43.424
+    },
+    {
+     "w": "clocks",
+     "start": 43.504,
+     "end": 43.904
+    },
+    {
+     "w": "can",
+     "start": 43.984,
+     "end": 44.144
+    },
+    {
+     "w": "add",
+     "start": 44.224,
+     "end": 44.304
+    },
+    {
+     "w": "a",
+     "start": 44.384,
+     "end": 44.464
+    },
+    {
+     "w": "few",
+     "start": 44.544,
+     "end": 44.624
+    },
+    {
+     "w": "seconds",
+     "start": 44.784,
+     "end": 45.184
+    },
+    {
+     "w": "after",
+     "start": 45.264,
+     "end": 45.504
+    },
+    {
+     "w": "every",
+     "start": 45.584,
+     "end": 45.824
+    },
+    {
+     "w": "move.",
+     "start": 45.904,
+     "end": 46.464
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 46.585,
+   "end": 50.153,
+   "text": "Follow along, because next we are building a steady camera.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 46.585,
+     "end": 46.857
+    },
+    {
+     "w": "along,",
+     "start": 47.097,
+     "end": 47.497
+    },
+    {
+     "w": "because",
+     "start": 47.657,
+     "end": 47.817
+    },
+    {
+     "w": "next",
+     "start": 47.897,
+     "end": 48.297
+    },
+    {
+     "w": "we",
+     "start": 48.377,
+     "end": 48.457
+    },
+    {
+     "w": "are",
+     "start": 48.537,
+     "end": 48.617
+    },
+    {
+     "w": "building",
+     "start": 48.817,
+     "end": 49.017
+    },
+    {
+     "w": "a",
+     "start": 49.097,
+     "end": 49.177
+    },
+    {
+     "w": "steady",
+     "start": 49.257,
+     "end": 49.577
+    },
+    {
+     "w": "camera.",
+     "start": 49.657,
+     "end": 50.297
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.503,
+   "end": 56.431,
+   "text": "Each player gets their own clock, and only one runs at a time, so you only spend time on your turn.",
+   "words": [
+    {
+     "w": "Each",
+     "start": 50.503,
+     "end": 50.743
+    },
+    {
+     "w": "player",
+     "start": 50.823,
+     "end": 51.063
+    },
+    {
+     "w": "gets",
+     "start": 51.143,
+     "end": 51.303
+    },
+    {
+     "w": "their",
+     "start": 51.423,
+     "end": 51.543
+    },
+    {
+     "w": "own",
+     "start": 51.623,
+     "end": 51.703
+    },
+    {
+     "w": "clock,",
+     "start": 51.783,
+     "end": 52.343
+    },
+    {
+     "w": "and",
+     "start": 52.423,
+     "end": 52.503
+    },
+    {
+     "w": "only",
+     "start": 52.583,
+     "end": 52.743
+    },
+    {
+     "w": "one",
+     "start": 52.903,
+     "end": 53.063
+    },
+    {
+     "w": "runs",
+     "start": 53.143,
+     "end": 53.383
+    },
+    {
+     "w": "at",
+     "start": 53.423,
+     "end": 53.463
+    },
+    {
+     "w": "a",
+     "start": 53.503,
+     "end": 53.543
+    },
+    {
+     "w": "time,",
+     "start": 53.623,
+     "end": 54.183
+    },
+    {
+     "w": "so",
+     "start": 54.263,
+     "end": 54.423
+    },
+    {
+     "w": "you",
+     "start": 54.503,
+     "end": 54.663
+    },
+    {
+     "w": "only",
+     "start": 54.783,
+     "end": 54.903
+    },
+    {
+     "w": "spend",
+     "start": 54.983,
+     "end": 55.143
+    },
+    {
+     "w": "time",
+     "start": 55.223,
+     "end": 55.463
+    },
+    {
+     "w": "on",
+     "start": 55.543,
+     "end": 55.703
+    },
+    {
+     "w": "your",
+     "start": 55.783,
+     "end": 55.863
+    },
+    {
+     "w": "turn.",
+     "start": 56.023,
+     "end": 56.583
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.781,
+   "end": 65.145,
+   "text": "In this year's world title match, each player gets two hours for the first forty moves. Then they get thirty more minutes, plus thirty seconds a move.",
+   "words": [
+    {
+     "w": "In",
+     "start": 56.781,
+     "end": 56.895
+    },
+    {
+     "w": "this",
+     "start": 56.975,
+     "end": 57.055
+    },
+    {
+     "w": "year's",
+     "start": 57.135,
+     "end": 57.295
+    },
+    {
+     "w": "world",
+     "start": 57.375,
+     "end": 57.615
+    },
+    {
+     "w": "title",
+     "start": 57.735,
+     "end": 57.855
+    },
+    {
+     "w": "match,",
+     "start": 57.935,
+     "end": 58.495
+    },
+    {
+     "w": "each",
+     "start": 58.575,
+     "end": 58.655
+    },
+    {
+     "w": "player",
+     "start": 58.735,
+     "end": 58.975
+    },
+    {
+     "w": "gets",
+     "start": 59.135,
+     "end": 59.295
+    },
+    {
+     "w": "two",
+     "start": 59.375,
+     "end": 59.535
+    },
+    {
+     "w": "hours",
+     "start": 59.615,
+     "end": 59.935
+    },
+    {
+     "w": "for",
+     "start": 60.015,
+     "end": 60.095
+    },
+    {
+     "w": "the",
+     "start": 60.175,
+     "end": 60.255
+    },
+    {
+     "w": "first",
+     "start": 60.375,
+     "end": 60.495
+    },
+    {
+     "w": "forty",
+     "start": 60.655,
+     "end": 60.895
+    },
+    {
+     "w": "moves.",
+     "start": 60.975,
+     "end": 61.625
+    },
+    {
+     "w": "Then",
+     "start": 61.785,
+     "end": 61.945
+    },
+    {
+     "w": "they",
+     "start": 62.105,
+     "end": 62.185
+    },
+    {
+     "w": "get",
+     "start": 62.305,
+     "end": 62.425
+    },
+    {
+     "w": "thirty",
+     "start": 62.505,
+     "end": 62.665
+    },
+    {
+     "w": "more",
+     "start": 62.745,
+     "end": 62.905
+    },
+    {
+     "w": "minutes,",
+     "start": 63.105,
+     "end": 63.465
+    },
+    {
+     "w": "plus",
+     "start": 63.625,
+     "end": 63.785
+    },
+    {
+     "w": "thirty",
+     "start": 63.945,
+     "end": 64.105
+    },
+    {
+     "w": "seconds",
+     "start": 64.185,
+     "end": 64.505
+    },
+    {
+     "w": "a",
+     "start": 64.545,
+     "end": 64.585
+    },
+    {
+     "w": "move.",
+     "start": 64.665,
+     "end": 65.225
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 65.495,
+   "end": 68.483,
+   "text": "And congrats, you just built a chess clock yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.495,
+     "end": 65.685
+    },
+    {
+     "w": "congrats,",
+     "start": 65.765,
+     "end": 66.565
+    },
+    {
+     "w": "you",
+     "start": 66.645,
+     "end": 66.805
+    },
+    {
+     "w": "just",
+     "start": 66.885,
+     "end": 66.965
+    },
+    {
+     "w": "built",
+     "start": 67.045,
+     "end": 67.205
+    },
+    {
+     "w": "a",
+     "start": 67.245,
+     "end": 67.285
+    },
+    {
+     "w": "chess",
+     "start": 67.365,
+     "end": 67.525
+    },
+    {
+     "w": "clock",
+     "start": 67.605,
+     "end": 67.845
+    },
+    {
+     "w": "yourself.",
+     "start": 67.925,
+     "end": 68.645
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 68.833,
+   "end": 73.54,
+   "text": "A chess clock never plays a move, yet it wins every argument about time.",
+   "words": [
+    {
+     "w": "A",
+     "start": 68.833,
+     "end": 68.905
+    },
+    {
+     "w": "chess",
+     "start": 68.985,
+     "end": 69.225
+    },
+    {
+     "w": "clock",
+     "start": 69.305,
+     "end": 69.545
+    },
+    {
+     "w": "never",
+     "start": 69.705,
+     "end": 69.945
+    },
+    {
+     "w": "plays",
+     "start": 70.025,
+     "end": 70.265
+    },
+    {
+     "w": "a",
+     "start": 70.305,
+     "end": 70.345
+    },
+    {
+     "w": "move,",
+     "start": 70.425,
+     "end": 70.955
+    },
+    {
+     "w": "yet",
+     "start": 71.115,
+     "end": 71.275
+    },
+    {
+     "w": "it",
+     "start": 71.355,
+     "end": 71.435
+    },
+    {
+     "w": "wins",
+     "start": 71.515,
+     "end": 71.915
+    },
+    {
+     "w": "every",
+     "start": 72.075,
+     "end": 72.235
+    },
+    {
+     "w": "argument",
+     "start": 72.315,
+     "end": 72.715
+    },
+    {
+     "w": "about",
+     "start": 72.795,
+     "end": 72.955
+    },
+    {
+     "w": "time.",
+     "start": 73.035,
+     "end": 73.675
+    }
+   ]
+  }
+ ]
+}

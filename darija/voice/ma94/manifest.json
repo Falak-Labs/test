@@ -1,0 +1,94 @@
+{
+ "episode": "ma94",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 159,
+ "recorded_this_run": [
+  "h1",
+  "p01t",
+  "p02t",
+  "p03t",
+  "p04t",
+  "p05t",
+  "o1"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "h1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "مريض، وبغيتي تجيب الدوا؟ كيفاش تسوّل؟",
+   "characters": 37,
+   "model": "eleven_v4",
+   "seconds": 3.36
+  },
+  {
+   "id": "p01t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "قُول معايا بشْوِيّة:",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "p02t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "دابا بالزّربة!",
+   "characters": 14,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "p03t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "عاوْدها!",
+   "characters": 8,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "p04t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "مع صْحابك، قول غير:",
+   "characters": 19,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "p05t",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "غادي يجاوْبك:",
+   "characters": 13,
+   "model": "eleven_v4",
+   "seconds": 1.28
+  },
+  {
+   "id": "o1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "الجّاية رقم خمسة: كِيفاش تخلّص بالكارط. تابْعنا!",
+   "characters": 48,
+   "model": "eleven_v4",
+   "seconds": 4.24
+  }
+ ]
+}

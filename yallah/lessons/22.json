@@ -1,0 +1,161 @@
+{
+ "title": "At the airport",
+ "slow_take": true,
+ "word": {
+  "full": "Luggage",
+  "parts": [
+   "Lug",
+   "gage"
+  ],
+  "say": [
+   "LUG",
+   "ij"
+  ],
+  "tts": [
+   "Lug",
+   "gidge"
+  ],
+  "slow": "Lug... gidge.",
+  "mean": "الباليزات",
+  "ar": {
+   "ma": "لاغيدج",
+   "pa": "لاغيدج"
+  }
+ },
+ "en": [
+  [
+   "Where is my bag?",
+   "A",
+   "bag",
+   {}
+  ],
+  [
+   "My flight is late.",
+   "L",
+   "fe:clock",
+   {}
+  ],
+  [
+   "Here is my passport.",
+   "A",
+   "fe:passport",
+   {}
+  ],
+  [
+   "I'm going home.",
+   "L",
+   "fe:airplane",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Luggage fiha jouj d G, walakin t-tanya kat9ra J! Kifach kat9raha?",
+    "Luggage فيها جوج د G، ولكن التانية كتقرا J! كيفاش كتقراها؟",
+    "Luggage has two Gs, but the second one sounds like J! How do you read it?"
+   ]
+  ],
+  "board": [
+   "الباليزات",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Fin l-chanta dyali?",
+    "فين الشانطة ديالي؟"
+   ],
+   [
+    "Tiyara dyali m3e2tla.",
+    "الطيارة ديالي معطلة."
+   ],
+   [
+    "Ha l-passport dyali.",
+    "ها الباسبور ديالي."
+   ],
+   [
+    "Ana raje3 l-dar.",
+    "أنا راجع للدار."
+   ],
+   [
+    "L7amdoullah 3la slama!",
+    "الحمدلله على السلامة!"
+   ]
+  ],
+  "ph5": [
+   "Welcome back!",
+   "A",
+   "fe:hug",
+   {}
+  ],
+  "sent": {
+   "en": "My luggage is very heavy!",
+   "hot": [
+    1
+   ],
+   "dz": "L-balizat dyali t9al bzaf!",
+   "ar": "الباليزات ديالي ثقال بزاف!"
+  },
+  "ah": [
+   "لاغ",
+   "يدج"
+  ],
+  "mean": "الباليزات",
+  "teacher_slow": "Lug... edge."
+ },
+ "pa": {
+  "hook": [
+   [
+    "Luggage fiha 7arfen G, bas et-tani byin2ara J! Kif bin2raha?",
+    "Luggage فيها حرفين G، بس التاني بينقرا J! كيف بنقراها؟",
+    "Luggage has two Gs, but the second one sounds like J! How do you read it?"
+   ]
+  ],
+  "board": [
+   "الشنط",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wen shantiti?",
+    "وين شنطتي؟"
+   ],
+   [
+    "Re7lti mit2akhre.",
+    "رحلتي متأخرة."
+   ],
+   [
+    "Hai basbori.",
+    "هاي باسبوري."
+   ],
+   [
+    "Ana rawe7 3ad-dar.",
+    "أنا راوح عالدار."
+   ],
+   [
+    "El7amdilla 3as-salame!",
+    "الحمدلله عالسلامة!"
+   ]
+  ],
+  "ph5": [
+   "Welcome back!",
+   "A",
+   "fe:hug",
+   {}
+  ],
+  "sent": {
+   "en": "My luggage is very heavy!",
+   "hot": [
+    1
+   ],
+   "dz": "Shantiti ti2ile ktir!",
+   "ar": "شنطتي تقيلة كتير!"
+  },
+  "ah": [
+   "لاغ",
+   "يدج"
+  ],
+  "mean": "الشنط",
+  "teacher_slow": "Lug... edge."
+ }
+}

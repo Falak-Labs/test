@@ -1,0 +1,1282 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 64.93,
+ "words": 232,
+ "words_per_sec": 3.57,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 7.646,
+   "text": "If you can swing two steel arms, each longer than two football fields, across a river to stop the sea, congrats, you just built the Dutch storm barrier.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.13,
+     "end": 0.351
+    },
+    {
+     "w": "you",
+     "start": 0.351,
+     "end": 0.573
+    },
+    {
+     "w": "can",
+     "start": 0.573,
+     "end": 0.794
+    },
+    {
+     "w": "swing",
+     "start": 0.794,
+     "end": 1.016
+    },
+    {
+     "w": "two",
+     "start": 1.016,
+     "end": 1.237
+    },
+    {
+     "w": "steel",
+     "start": 1.237,
+     "end": 1.459
+    },
+    {
+     "w": "arms,",
+     "start": 1.459,
+     "end": 1.68
+    },
+    {
+     "w": "each",
+     "start": 1.81,
+     "end": 2.036
+    },
+    {
+     "w": "longer",
+     "start": 2.036,
+     "end": 2.429
+    },
+    {
+     "w": "than",
+     "start": 2.429,
+     "end": 2.655
+    },
+    {
+     "w": "two",
+     "start": 2.655,
+     "end": 2.881
+    },
+    {
+     "w": "football",
+     "start": 2.881,
+     "end": 3.274
+    },
+    {
+     "w": "fields,",
+     "start": 3.274,
+     "end": 3.5
+    },
+    {
+     "w": "across",
+     "start": 3.62,
+     "end": 3.995
+    },
+    {
+     "w": "a",
+     "start": 3.995,
+     "end": 4.21
+    },
+    {
+     "w": "river",
+     "start": 4.21,
+     "end": 4.584
+    },
+    {
+     "w": "to",
+     "start": 4.584,
+     "end": 4.8
+    },
+    {
+     "w": "stop",
+     "start": 4.8,
+     "end": 5.015
+    },
+    {
+     "w": "the",
+     "start": 5.015,
+     "end": 5.23
+    },
+    {
+     "w": "sea,",
+     "start": 5.23,
+     "end": 5.445
+    },
+    {
+     "w": "congrats,",
+     "start": 5.445,
+     "end": 5.82
+    },
+    {
+     "w": "you",
+     "start": 5.95,
+     "end": 6.159
+    },
+    {
+     "w": "just",
+     "start": 6.159,
+     "end": 6.369
+    },
+    {
+     "w": "built",
+     "start": 6.369,
+     "end": 6.578
+    },
+    {
+     "w": "the",
+     "start": 6.578,
+     "end": 6.787
+    },
+    {
+     "w": "Dutch",
+     "start": 6.787,
+     "end": 6.996
+    },
+    {
+     "w": "storm",
+     "start": 6.996,
+     "end": 7.206
+    },
+    {
+     "w": "barrier.",
+     "start": 7.206,
+     "end": 7.57
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 8.01,
+   "end": 13.156,
+   "text": "But a quarter of the Netherlands is below the sea, and storms push the North Sea up the river to Rotterdam.",
+   "words": [
+    {
+     "w": "But",
+     "start": 8.15,
+     "end": 8.323
+    },
+    {
+     "w": "a",
+     "start": 8.323,
+     "end": 8.496
+    },
+    {
+     "w": "quarter",
+     "start": 8.496,
+     "end": 8.796
+    },
+    {
+     "w": "of",
+     "start": 8.796,
+     "end": 8.969
+    },
+    {
+     "w": "the",
+     "start": 8.969,
+     "end": 9.142
+    },
+    {
+     "w": "Netherlands",
+     "start": 9.142,
+     "end": 9.571
+    },
+    {
+     "w": "is",
+     "start": 9.571,
+     "end": 9.744
+    },
+    {
+     "w": "below",
+     "start": 9.744,
+     "end": 10.044
+    },
+    {
+     "w": "the",
+     "start": 10.044,
+     "end": 10.217
+    },
+    {
+     "w": "sea,",
+     "start": 10.217,
+     "end": 10.39
+    },
+    {
+     "w": "and",
+     "start": 10.52,
+     "end": 10.714
+    },
+    {
+     "w": "storms",
+     "start": 10.714,
+     "end": 10.909
+    },
+    {
+     "w": "push",
+     "start": 10.909,
+     "end": 11.103
+    },
+    {
+     "w": "the",
+     "start": 11.103,
+     "end": 11.297
+    },
+    {
+     "w": "North",
+     "start": 11.297,
+     "end": 11.492
+    },
+    {
+     "w": "Sea",
+     "start": 11.492,
+     "end": 11.686
+    },
+    {
+     "w": "up",
+     "start": 11.686,
+     "end": 11.881
+    },
+    {
+     "w": "the",
+     "start": 11.881,
+     "end": 12.075
+    },
+    {
+     "w": "river",
+     "start": 12.075,
+     "end": 12.413
+    },
+    {
+     "w": "to",
+     "start": 12.413,
+     "end": 12.608
+    },
+    {
+     "w": "Rotterdam.",
+     "start": 12.608,
+     "end": 13.09
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 13.521,
+   "end": 15.365,
+   "text": "So you'd wall the river off with a dam.",
+   "words": [
+    {
+     "w": "So",
+     "start": 13.621,
+     "end": 13.792
+    },
+    {
+     "w": "you'd",
+     "start": 13.792,
+     "end": 13.964
+    },
+    {
+     "w": "wall",
+     "start": 13.964,
+     "end": 14.135
+    },
+    {
+     "w": "the",
+     "start": 14.135,
+     "end": 14.307
+    },
+    {
+     "w": "river",
+     "start": 14.307,
+     "end": 14.605
+    },
+    {
+     "w": "off",
+     "start": 14.605,
+     "end": 14.777
+    },
+    {
+     "w": "with",
+     "start": 14.777,
+     "end": 14.948
+    },
+    {
+     "w": "a",
+     "start": 14.948,
+     "end": 15.12
+    },
+    {
+     "w": "dam.",
+     "start": 15.12,
+     "end": 15.291
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 15.729,
+   "end": 18.083,
+   "text": "But that river is the road to Europe's biggest port.",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.869,
+     "end": 16.033
+    },
+    {
+     "w": "that",
+     "start": 16.033,
+     "end": 16.198
+    },
+    {
+     "w": "river",
+     "start": 16.198,
+     "end": 16.484
+    },
+    {
+     "w": "is",
+     "start": 16.484,
+     "end": 16.648
+    },
+    {
+     "w": "the",
+     "start": 16.648,
+     "end": 16.812
+    },
+    {
+     "w": "road",
+     "start": 16.812,
+     "end": 16.977
+    },
+    {
+     "w": "to",
+     "start": 16.977,
+     "end": 17.141
+    },
+    {
+     "w": "Europe's",
+     "start": 17.141,
+     "end": 17.549
+    },
+    {
+     "w": "biggest",
+     "start": 17.549,
+     "end": 17.835
+    },
+    {
+     "w": "port.",
+     "start": 17.835,
+     "end": 17.999
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.448,
+   "end": 22.0,
+   "text": "So you build two hollow gates that wait open in dry docks on the banks.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.558,
+     "end": 18.754
+    },
+    {
+     "w": "you",
+     "start": 18.754,
+     "end": 18.951
+    },
+    {
+     "w": "build",
+     "start": 18.951,
+     "end": 19.147
+    },
+    {
+     "w": "two",
+     "start": 19.147,
+     "end": 19.343
+    },
+    {
+     "w": "hollow",
+     "start": 19.343,
+     "end": 19.685
+    },
+    {
+     "w": "gates",
+     "start": 19.685,
+     "end": 20.026
+    },
+    {
+     "w": "that",
+     "start": 20.026,
+     "end": 20.223
+    },
+    {
+     "w": "wait",
+     "start": 20.223,
+     "end": 20.419
+    },
+    {
+     "w": "open",
+     "start": 20.419,
+     "end": 20.76
+    },
+    {
+     "w": "in",
+     "start": 20.76,
+     "end": 20.957
+    },
+    {
+     "w": "dry",
+     "start": 20.957,
+     "end": 21.153
+    },
+    {
+     "w": "docks",
+     "start": 21.153,
+     "end": 21.349
+    },
+    {
+     "w": "on",
+     "start": 21.349,
+     "end": 21.545
+    },
+    {
+     "w": "the",
+     "start": 21.545,
+     "end": 21.742
+    },
+    {
+     "w": "banks.",
+     "start": 21.742,
+     "end": 21.938
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 22.365,
+   "end": 25.885,
+   "text": "But each is heavier than a thousand elephants: no hinge can swing that.",
+   "words": [
+    {
+     "w": "But",
+     "start": 22.505,
+     "end": 22.711
+    },
+    {
+     "w": "each",
+     "start": 22.711,
+     "end": 22.917
+    },
+    {
+     "w": "is",
+     "start": 22.917,
+     "end": 23.123
+    },
+    {
+     "w": "heavier",
+     "start": 23.123,
+     "end": 23.482
+    },
+    {
+     "w": "than",
+     "start": 23.482,
+     "end": 23.688
+    },
+    {
+     "w": "a",
+     "start": 23.688,
+     "end": 23.894
+    },
+    {
+     "w": "thousand",
+     "start": 23.894,
+     "end": 24.253
+    },
+    {
+     "w": "elephants:",
+     "start": 24.253,
+     "end": 24.764
+    },
+    {
+     "w": "no",
+     "start": 24.764,
+     "end": 24.971
+    },
+    {
+     "w": "hinge",
+     "start": 24.971,
+     "end": 25.177
+    },
+    {
+     "w": "can",
+     "start": 25.177,
+     "end": 25.383
+    },
+    {
+     "w": "swing",
+     "start": 25.383,
+     "end": 25.589
+    },
+    {
+     "w": "that.",
+     "start": 25.589,
+     "end": 25.795
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 26.25,
+   "end": 31.365,
+   "text": "So you flood the docks, the gates float, and each swings out on a giant steel ball joint, like a shoulder.",
+   "words": [
+    {
+     "w": "So",
+     "start": 26.36,
+     "end": 26.546
+    },
+    {
+     "w": "you",
+     "start": 26.546,
+     "end": 26.732
+    },
+    {
+     "w": "flood",
+     "start": 26.732,
+     "end": 26.918
+    },
+    {
+     "w": "the",
+     "start": 26.918,
+     "end": 27.104
+    },
+    {
+     "w": "docks,",
+     "start": 27.104,
+     "end": 27.29
+    },
+    {
+     "w": "the",
+     "start": 27.34,
+     "end": 27.591
+    },
+    {
+     "w": "gates",
+     "start": 27.591,
+     "end": 28.029
+    },
+    {
+     "w": "float,",
+     "start": 28.029,
+     "end": 28.28
+    },
+    {
+     "w": "and",
+     "start": 28.45,
+     "end": 28.663
+    },
+    {
+     "w": "each",
+     "start": 28.663,
+     "end": 28.876
+    },
+    {
+     "w": "swings",
+     "start": 28.876,
+     "end": 29.089
+    },
+    {
+     "w": "out",
+     "start": 29.089,
+     "end": 29.302
+    },
+    {
+     "w": "on",
+     "start": 29.302,
+     "end": 29.515
+    },
+    {
+     "w": "a",
+     "start": 29.515,
+     "end": 29.728
+    },
+    {
+     "w": "giant",
+     "start": 29.728,
+     "end": 29.941
+    },
+    {
+     "w": "steel",
+     "start": 29.941,
+     "end": 30.154
+    },
+    {
+     "w": "ball",
+     "start": 30.154,
+     "end": 30.367
+    },
+    {
+     "w": "joint,",
+     "start": 30.367,
+     "end": 30.58
+    },
+    {
+     "w": "like",
+     "start": 30.72,
+     "end": 30.875
+    },
+    {
+     "w": "a",
+     "start": 30.875,
+     "end": 31.03
+    },
+    {
+     "w": "shoulder.",
+     "start": 31.03,
+     "end": 31.3
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.729,
+   "end": 34.917,
+   "text": "But a floating gate bobs on the waves, and the sea slips under it.",
+   "words": [
+    {
+     "w": "But",
+     "start": 31.869,
+     "end": 32.061
+    },
+    {
+     "w": "a",
+     "start": 32.061,
+     "end": 32.253
+    },
+    {
+     "w": "floating",
+     "start": 32.253,
+     "end": 32.587
+    },
+    {
+     "w": "gate",
+     "start": 32.587,
+     "end": 32.779
+    },
+    {
+     "w": "bobs",
+     "start": 32.779,
+     "end": 32.971
+    },
+    {
+     "w": "on",
+     "start": 32.971,
+     "end": 33.163
+    },
+    {
+     "w": "the",
+     "start": 33.163,
+     "end": 33.355
+    },
+    {
+     "w": "waves,",
+     "start": 33.355,
+     "end": 33.689
+    },
+    {
+     "w": "and",
+     "start": 33.809,
+     "end": 33.963
+    },
+    {
+     "w": "the",
+     "start": 33.963,
+     "end": 34.118
+    },
+    {
+     "w": "sea",
+     "start": 34.118,
+     "end": 34.272
+    },
+    {
+     "w": "slips",
+     "start": 34.272,
+     "end": 34.426
+    },
+    {
+     "w": "under",
+     "start": 34.426,
+     "end": 34.695
+    },
+    {
+     "w": "it.",
+     "start": 34.695,
+     "end": 34.849
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 35.281,
+   "end": 40.344,
+   "text": "So when they meet, you let water in, and they sink to the bottom: a steel wall twenty-two meters tall.",
+   "words": [
+    {
+     "w": "So",
+     "start": 35.391,
+     "end": 35.566
+    },
+    {
+     "w": "when",
+     "start": 35.566,
+     "end": 35.741
+    },
+    {
+     "w": "they",
+     "start": 35.741,
+     "end": 35.916
+    },
+    {
+     "w": "meet,",
+     "start": 35.916,
+     "end": 36.091
+    },
+    {
+     "w": "you",
+     "start": 36.251,
+     "end": 36.445
+    },
+    {
+     "w": "let",
+     "start": 36.445,
+     "end": 36.639
+    },
+    {
+     "w": "water",
+     "start": 36.639,
+     "end": 36.977
+    },
+    {
+     "w": "in,",
+     "start": 36.977,
+     "end": 37.171
+    },
+    {
+     "w": "and",
+     "start": 37.331,
+     "end": 37.529
+    },
+    {
+     "w": "they",
+     "start": 37.529,
+     "end": 37.727
+    },
+    {
+     "w": "sink",
+     "start": 37.727,
+     "end": 37.924
+    },
+    {
+     "w": "to",
+     "start": 37.924,
+     "end": 38.122
+    },
+    {
+     "w": "the",
+     "start": 38.122,
+     "end": 38.32
+    },
+    {
+     "w": "bottom:",
+     "start": 38.32,
+     "end": 38.664
+    },
+    {
+     "w": "a",
+     "start": 38.664,
+     "end": 38.862
+    },
+    {
+     "w": "steel",
+     "start": 38.862,
+     "end": 39.06
+    },
+    {
+     "w": "wall",
+     "start": 39.06,
+     "end": 39.258
+    },
+    {
+     "w": "twenty-two",
+     "start": 39.258,
+     "end": 39.749
+    },
+    {
+     "w": "meters",
+     "start": 39.749,
+     "end": 40.093
+    },
+    {
+     "w": "tall.",
+     "start": 40.093,
+     "end": 40.291
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 40.708,
+   "end": 45.01,
+   "text": "But before the storm hits, follow, because next we're building Venice on wooden piles.",
+   "words": [
+    {
+     "w": "But",
+     "start": 40.858,
+     "end": 41.072
+    },
+    {
+     "w": "before",
+     "start": 41.072,
+     "end": 41.445
+    },
+    {
+     "w": "the",
+     "start": 41.445,
+     "end": 41.659
+    },
+    {
+     "w": "storm",
+     "start": 41.659,
+     "end": 41.874
+    },
+    {
+     "w": "hits,",
+     "start": 41.874,
+     "end": 42.088
+    },
+    {
+     "w": "follow,",
+     "start": 42.258,
+     "end": 42.588
+    },
+    {
+     "w": "because",
+     "start": 42.708,
+     "end": 43.041
+    },
+    {
+     "w": "next",
+     "start": 43.041,
+     "end": 43.233
+    },
+    {
+     "w": "we're",
+     "start": 43.233,
+     "end": 43.424
+    },
+    {
+     "w": "building",
+     "start": 43.424,
+     "end": 43.757
+    },
+    {
+     "w": "Venice",
+     "start": 43.757,
+     "end": 44.09
+    },
+    {
+     "w": "on",
+     "start": 44.09,
+     "end": 44.282
+    },
+    {
+     "w": "wooden",
+     "start": 44.282,
+     "end": 44.615
+    },
+    {
+     "w": "piles.",
+     "start": 44.615,
+     "end": 44.948
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 45.375,
+   "end": 49.917,
+   "text": "Now hand the button to a computer: if the sea will rise three meters, it closes by itself.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 45.475,
+     "end": 45.66
+    },
+    {
+     "w": "hand",
+     "start": 45.66,
+     "end": 45.846
+    },
+    {
+     "w": "the",
+     "start": 45.846,
+     "end": 46.031
+    },
+    {
+     "w": "button",
+     "start": 46.031,
+     "end": 46.354
+    },
+    {
+     "w": "to",
+     "start": 46.354,
+     "end": 46.539
+    },
+    {
+     "w": "a",
+     "start": 46.539,
+     "end": 46.725
+    },
+    {
+     "w": "computer:",
+     "start": 46.725,
+     "end": 47.185
+    },
+    {
+     "w": "if",
+     "start": 47.245,
+     "end": 47.427
+    },
+    {
+     "w": "the",
+     "start": 47.427,
+     "end": 47.609
+    },
+    {
+     "w": "sea",
+     "start": 47.609,
+     "end": 47.791
+    },
+    {
+     "w": "will",
+     "start": 47.791,
+     "end": 47.974
+    },
+    {
+     "w": "rise",
+     "start": 47.974,
+     "end": 48.156
+    },
+    {
+     "w": "three",
+     "start": 48.156,
+     "end": 48.338
+    },
+    {
+     "w": "meters,",
+     "start": 48.338,
+     "end": 48.655
+    },
+    {
+     "w": "it",
+     "start": 48.785,
+     "end": 48.969
+    },
+    {
+     "w": "closes",
+     "start": 48.969,
+     "end": 49.29
+    },
+    {
+     "w": "by",
+     "start": 49.29,
+     "end": 49.474
+    },
+    {
+     "w": "itself.",
+     "start": 49.474,
+     "end": 49.795
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 50.281,
+   "end": 55.865,
+   "text": "Six thousand eight hundred tonnes per arm, ten-meter ball joints, and ten years of waiting for its first real storm.",
+   "words": [
+    {
+     "w": "Six",
+     "start": 50.381,
+     "end": 50.594
+    },
+    {
+     "w": "thousand",
+     "start": 50.594,
+     "end": 50.963
+    },
+    {
+     "w": "eight",
+     "start": 50.963,
+     "end": 51.176
+    },
+    {
+     "w": "hundred",
+     "start": 51.176,
+     "end": 51.546
+    },
+    {
+     "w": "tonnes",
+     "start": 51.546,
+     "end": 51.916
+    },
+    {
+     "w": "per",
+     "start": 51.916,
+     "end": 52.128
+    },
+    {
+     "w": "arm,",
+     "start": 52.128,
+     "end": 52.341
+    },
+    {
+     "w": "ten-meter",
+     "start": 52.501,
+     "end": 53.077
+    },
+    {
+     "w": "ball",
+     "start": 53.077,
+     "end": 53.309
+    },
+    {
+     "w": "joints,",
+     "start": 53.309,
+     "end": 53.541
+    },
+    {
+     "w": "and",
+     "start": 53.651,
+     "end": 53.849
+    },
+    {
+     "w": "ten",
+     "start": 53.849,
+     "end": 54.048
+    },
+    {
+     "w": "years",
+     "start": 54.048,
+     "end": 54.246
+    },
+    {
+     "w": "of",
+     "start": 54.246,
+     "end": 54.444
+    },
+    {
+     "w": "waiting",
+     "start": 54.444,
+     "end": 54.789
+    },
+    {
+     "w": "for",
+     "start": 54.789,
+     "end": 54.988
+    },
+    {
+     "w": "its",
+     "start": 54.988,
+     "end": 55.186
+    },
+    {
+     "w": "first",
+     "start": 55.186,
+     "end": 55.384
+    },
+    {
+     "w": "real",
+     "start": 55.384,
+     "end": 55.583
+    },
+    {
+     "w": "storm.",
+     "start": 55.583,
+     "end": 55.781
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 56.229,
+   "end": 59.385,
+   "text": "And congrats, you just built the Dutch storm barrier yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 56.349,
+     "end": 56.608
+    },
+    {
+     "w": "congrats,",
+     "start": 56.608,
+     "end": 57.059
+    },
+    {
+     "w": "you",
+     "start": 57.199,
+     "end": 57.416
+    },
+    {
+     "w": "just",
+     "start": 57.416,
+     "end": 57.634
+    },
+    {
+     "w": "built",
+     "start": 57.634,
+     "end": 57.851
+    },
+    {
+     "w": "the",
+     "start": 57.851,
+     "end": 58.068
+    },
+    {
+     "w": "Dutch",
+     "start": 58.068,
+     "end": 58.285
+    },
+    {
+     "w": "storm",
+     "start": 58.285,
+     "end": 58.503
+    },
+    {
+     "w": "barrier",
+     "start": 58.503,
+     "end": 58.881
+    },
+    {
+     "w": "yourself.",
+     "start": 58.881,
+     "end": 59.259
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 59.75,
+   "end": 64.938,
+   "text": "And in a storm, the Dutch race old bikes straight into it, on a storm barrier: the headwind championship.",
+   "words": [
+    {
+     "w": "And",
+     "start": 59.88,
+     "end": 60.062
+    },
+    {
+     "w": "in",
+     "start": 60.062,
+     "end": 60.245
+    },
+    {
+     "w": "a",
+     "start": 60.245,
+     "end": 60.428
+    },
+    {
+     "w": "storm,",
+     "start": 60.428,
+     "end": 60.61
+    },
+    {
+     "w": "the",
+     "start": 60.79,
+     "end": 60.977
+    },
+    {
+     "w": "Dutch",
+     "start": 60.977,
+     "end": 61.163
+    },
+    {
+     "w": "race",
+     "start": 61.163,
+     "end": 61.35
+    },
+    {
+     "w": "old",
+     "start": 61.35,
+     "end": 61.537
+    },
+    {
+     "w": "bikes",
+     "start": 61.537,
+     "end": 61.862
+    },
+    {
+     "w": "straight",
+     "start": 61.862,
+     "end": 62.048
+    },
+    {
+     "w": "into",
+     "start": 62.048,
+     "end": 62.373
+    },
+    {
+     "w": "it,",
+     "start": 62.373,
+     "end": 62.56
+    },
+    {
+     "w": "on",
+     "start": 62.68,
+     "end": 62.878
+    },
+    {
+     "w": "a",
+     "start": 62.878,
+     "end": 63.077
+    },
+    {
+     "w": "storm",
+     "start": 63.077,
+     "end": 63.275
+    },
+    {
+     "w": "barrier:",
+     "start": 63.275,
+     "end": 63.62
+    },
+    {
+     "w": "the",
+     "start": 63.78,
+     "end": 63.981
+    },
+    {
+     "w": "headwind",
+     "start": 63.981,
+     "end": 64.331
+    },
+    {
+     "w": "championship.",
+     "start": 64.331,
+     "end": 64.83
+    }
+   ]
+  }
+ ]
+}

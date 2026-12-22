@@ -1,0 +1,1192 @@
+{
+ "voice": "Easton",
+ "tempo": 0.96,
+ "gap": 0.35,
+ "duration": 65.76,
+ "words": 214,
+ "words_per_sec": 3.25,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 7.49,
+   "text": "If you can build a city on a knife-edge mountain, in two meters of rain a year, that hasn't slid in five centuries, congrats, you just built Machu Picchu.",
+   "words": [
+    {
+     "w": "If",
+     "start": 0.13,
+     "end": 0.292
+    },
+    {
+     "w": "you",
+     "start": 0.292,
+     "end": 0.454
+    },
+    {
+     "w": "can",
+     "start": 0.454,
+     "end": 0.616
+    },
+    {
+     "w": "build",
+     "start": 0.616,
+     "end": 0.778
+    },
+    {
+     "w": "a",
+     "start": 0.778,
+     "end": 0.94
+    },
+    {
+     "w": "city",
+     "start": 0.94,
+     "end": 1.222
+    },
+    {
+     "w": "on",
+     "start": 1.222,
+     "end": 1.384
+    },
+    {
+     "w": "a",
+     "start": 1.384,
+     "end": 1.546
+    },
+    {
+     "w": "knife-edge",
+     "start": 1.546,
+     "end": 1.828
+    },
+    {
+     "w": "mountain,",
+     "start": 1.828,
+     "end": 2.11
+    },
+    {
+     "w": "in",
+     "start": 2.24,
+     "end": 2.42
+    },
+    {
+     "w": "two",
+     "start": 2.42,
+     "end": 2.599
+    },
+    {
+     "w": "meters",
+     "start": 2.599,
+     "end": 2.912
+    },
+    {
+     "w": "of",
+     "start": 2.912,
+     "end": 3.091
+    },
+    {
+     "w": "rain",
+     "start": 3.091,
+     "end": 3.271
+    },
+    {
+     "w": "a",
+     "start": 3.271,
+     "end": 3.45
+    },
+    {
+     "w": "year,",
+     "start": 3.45,
+     "end": 3.63
+    },
+    {
+     "w": "that",
+     "start": 3.78,
+     "end": 3.983
+    },
+    {
+     "w": "hasn't",
+     "start": 3.983,
+     "end": 4.186
+    },
+    {
+     "w": "slid",
+     "start": 4.186,
+     "end": 4.39
+    },
+    {
+     "w": "in",
+     "start": 4.39,
+     "end": 4.593
+    },
+    {
+     "w": "five",
+     "start": 4.593,
+     "end": 4.796
+    },
+    {
+     "w": "centuries,",
+     "start": 4.796,
+     "end": 5.3
+    },
+    {
+     "w": "congrats,",
+     "start": 5.43,
+     "end": 5.97
+    },
+    {
+     "w": "you",
+     "start": 6.11,
+     "end": 6.312
+    },
+    {
+     "w": "just",
+     "start": 6.312,
+     "end": 6.514
+    },
+    {
+     "w": "built",
+     "start": 6.514,
+     "end": 6.716
+    },
+    {
+     "w": "Machu",
+     "start": 6.716,
+     "end": 7.068
+    },
+    {
+     "w": "Picchu.",
+     "start": 7.068,
+     "end": 7.42
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 7.854,
+   "end": 11.719,
+   "text": "But on a slope this steep, rain turns soil to mud, and mud slides.",
+   "words": [
+    {
+     "w": "But",
+     "start": 7.984,
+     "end": 8.229
+    },
+    {
+     "w": "on",
+     "start": 8.229,
+     "end": 8.473
+    },
+    {
+     "w": "a",
+     "start": 8.473,
+     "end": 8.718
+    },
+    {
+     "w": "slope",
+     "start": 8.718,
+     "end": 8.962
+    },
+    {
+     "w": "this",
+     "start": 8.962,
+     "end": 9.207
+    },
+    {
+     "w": "steep,",
+     "start": 9.207,
+     "end": 9.451
+    },
+    {
+     "w": "rain",
+     "start": 9.451,
+     "end": 9.696
+    },
+    {
+     "w": "turns",
+     "start": 9.696,
+     "end": 9.94
+    },
+    {
+     "w": "soil",
+     "start": 9.94,
+     "end": 10.185
+    },
+    {
+     "w": "to",
+     "start": 10.185,
+     "end": 10.429
+    },
+    {
+     "w": "mud,",
+     "start": 10.429,
+     "end": 10.674
+    },
+    {
+     "w": "and",
+     "start": 10.804,
+     "end": 11.029
+    },
+    {
+     "w": "mud",
+     "start": 11.029,
+     "end": 11.253
+    },
+    {
+     "w": "slides.",
+     "start": 11.253,
+     "end": 11.644
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 12.083,
+   "end": 16.438,
+   "text": "So you carve the mountain into giant steps, hundreds of terraces, each held by a wall.",
+   "words": [
+    {
+     "w": "So",
+     "start": 12.193,
+     "end": 12.405
+    },
+    {
+     "w": "you",
+     "start": 12.405,
+     "end": 12.617
+    },
+    {
+     "w": "carve",
+     "start": 12.617,
+     "end": 12.829
+    },
+    {
+     "w": "the",
+     "start": 12.829,
+     "end": 13.041
+    },
+    {
+     "w": "mountain",
+     "start": 13.041,
+     "end": 13.41
+    },
+    {
+     "w": "into",
+     "start": 13.41,
+     "end": 13.779
+    },
+    {
+     "w": "giant",
+     "start": 13.779,
+     "end": 13.991
+    },
+    {
+     "w": "steps,",
+     "start": 13.991,
+     "end": 14.203
+    },
+    {
+     "w": "hundreds",
+     "start": 14.363,
+     "end": 14.676
+    },
+    {
+     "w": "of",
+     "start": 14.676,
+     "end": 14.856
+    },
+    {
+     "w": "terraces,",
+     "start": 14.856,
+     "end": 15.303
+    },
+    {
+     "w": "each",
+     "start": 15.423,
+     "end": 15.613
+    },
+    {
+     "w": "held",
+     "start": 15.613,
+     "end": 15.803
+    },
+    {
+     "w": "by",
+     "start": 15.803,
+     "end": 15.993
+    },
+    {
+     "w": "a",
+     "start": 15.993,
+     "end": 16.183
+    },
+    {
+     "w": "wall.",
+     "start": 16.183,
+     "end": 16.373
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.802,
+   "end": 20.823,
+   "text": "But flat steps hold rain, and soaked soil gets heavy enough to burst a wall.",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.942,
+     "end": 17.163
+    },
+    {
+     "w": "flat",
+     "start": 17.163,
+     "end": 17.384
+    },
+    {
+     "w": "steps",
+     "start": 17.384,
+     "end": 17.606
+    },
+    {
+     "w": "hold",
+     "start": 17.606,
+     "end": 17.827
+    },
+    {
+     "w": "rain,",
+     "start": 17.827,
+     "end": 18.048
+    },
+    {
+     "w": "and",
+     "start": 18.048,
+     "end": 18.269
+    },
+    {
+     "w": "soaked",
+     "start": 18.269,
+     "end": 18.654
+    },
+    {
+     "w": "soil",
+     "start": 18.654,
+     "end": 18.876
+    },
+    {
+     "w": "gets",
+     "start": 18.876,
+     "end": 19.097
+    },
+    {
+     "w": "heavy",
+     "start": 19.097,
+     "end": 19.482
+    },
+    {
+     "w": "enough",
+     "start": 19.482,
+     "end": 19.867
+    },
+    {
+     "w": "to",
+     "start": 19.867,
+     "end": 20.088
+    },
+    {
+     "w": "burst",
+     "start": 20.088,
+     "end": 20.31
+    },
+    {
+     "w": "a",
+     "start": 20.31,
+     "end": 20.531
+    },
+    {
+     "w": "wall.",
+     "start": 20.531,
+     "end": 20.752
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 21.188,
+   "end": 27.031,
+   "text": "So you fill each terrace in layers: stones, gravel, sand, topsoil, and rain runs straight through.",
+   "words": [
+    {
+     "w": "So",
+     "start": 21.298,
+     "end": 21.6
+    },
+    {
+     "w": "you",
+     "start": 21.6,
+     "end": 21.903
+    },
+    {
+     "w": "fill",
+     "start": 21.903,
+     "end": 22.205
+    },
+    {
+     "w": "each",
+     "start": 22.205,
+     "end": 22.507
+    },
+    {
+     "w": "terrace",
+     "start": 22.507,
+     "end": 23.033
+    },
+    {
+     "w": "in",
+     "start": 23.033,
+     "end": 23.336
+    },
+    {
+     "w": "layers:",
+     "start": 23.336,
+     "end": 23.638
+    },
+    {
+     "w": "stones,",
+     "start": 23.798,
+     "end": 24.278
+    },
+    {
+     "w": "gravel,",
+     "start": 24.338,
+     "end": 24.818
+    },
+    {
+     "w": "sand,",
+     "start": 24.958,
+     "end": 25.206
+    },
+    {
+     "w": "topsoil,",
+     "start": 25.206,
+     "end": 25.638
+    },
+    {
+     "w": "and",
+     "start": 25.808,
+     "end": 26.038
+    },
+    {
+     "w": "rain",
+     "start": 26.038,
+     "end": 26.268
+    },
+    {
+     "w": "runs",
+     "start": 26.268,
+     "end": 26.498
+    },
+    {
+     "w": "straight",
+     "start": 26.498,
+     "end": 26.728
+    },
+    {
+     "w": "through.",
+     "start": 26.728,
+     "end": 26.958
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.396,
+   "end": 29.875,
+   "text": "The city needs water too, but not floods.",
+   "words": [
+    {
+     "w": "The",
+     "start": 27.536,
+     "end": 27.746
+    },
+    {
+     "w": "city",
+     "start": 27.746,
+     "end": 28.111
+    },
+    {
+     "w": "needs",
+     "start": 28.111,
+     "end": 28.321
+    },
+    {
+     "w": "water",
+     "start": 28.321,
+     "end": 28.686
+    },
+    {
+     "w": "too,",
+     "start": 28.686,
+     "end": 28.896
+    },
+    {
+     "w": "but",
+     "start": 29.046,
+     "end": 29.293
+    },
+    {
+     "w": "not",
+     "start": 29.293,
+     "end": 29.539
+    },
+    {
+     "w": "floods.",
+     "start": 29.539,
+     "end": 29.786
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.24,
+   "end": 35.052,
+   "text": "So a stone canal feeds sixteen fountains, and over a hundred drain holes carry storms away.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.34,
+     "end": 30.532
+    },
+    {
+     "w": "a",
+     "start": 30.532,
+     "end": 30.724
+    },
+    {
+     "w": "stone",
+     "start": 30.724,
+     "end": 30.916
+    },
+    {
+     "w": "canal",
+     "start": 30.916,
+     "end": 31.25
+    },
+    {
+     "w": "feeds",
+     "start": 31.25,
+     "end": 31.442
+    },
+    {
+     "w": "sixteen",
+     "start": 31.442,
+     "end": 31.776
+    },
+    {
+     "w": "fountains,",
+     "start": 31.776,
+     "end": 32.11
+    },
+    {
+     "w": "and",
+     "start": 32.16,
+     "end": 32.383
+    },
+    {
+     "w": "over",
+     "start": 32.383,
+     "end": 32.771
+    },
+    {
+     "w": "a",
+     "start": 32.771,
+     "end": 32.993
+    },
+    {
+     "w": "hundred",
+     "start": 32.993,
+     "end": 33.381
+    },
+    {
+     "w": "drain",
+     "start": 33.381,
+     "end": 33.604
+    },
+    {
+     "w": "holes",
+     "start": 33.604,
+     "end": 33.992
+    },
+    {
+     "w": "carry",
+     "start": 33.992,
+     "end": 34.379
+    },
+    {
+     "w": "storms",
+     "start": 34.379,
+     "end": 34.602
+    },
+    {
+     "w": "away.",
+     "start": 34.602,
+     "end": 34.99
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.417,
+   "end": 38.354,
+   "text": "But it sits on fault lines, and earthquakes keep shaking it.",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.557,
+     "end": 35.753
+    },
+    {
+     "w": "it",
+     "start": 35.753,
+     "end": 35.949
+    },
+    {
+     "w": "sits",
+     "start": 35.949,
+     "end": 36.144
+    },
+    {
+     "w": "on",
+     "start": 36.144,
+     "end": 36.34
+    },
+    {
+     "w": "fault",
+     "start": 36.34,
+     "end": 36.536
+    },
+    {
+     "w": "lines,",
+     "start": 36.536,
+     "end": 36.877
+    },
+    {
+     "w": "and",
+     "start": 36.997,
+     "end": 37.174
+    },
+    {
+     "w": "earthquakes",
+     "start": 37.174,
+     "end": 37.614
+    },
+    {
+     "w": "keep",
+     "start": 37.614,
+     "end": 37.791
+    },
+    {
+     "w": "shaking",
+     "start": 37.791,
+     "end": 38.1
+    },
+    {
+     "w": "it.",
+     "start": 38.1,
+     "end": 38.277
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.719,
+   "end": 43.271,
+   "text": "So you cut every stone so tight that paper won't slip between them, and lean the doors inward.",
+   "words": [
+    {
+     "w": "So",
+     "start": 38.829,
+     "end": 39.027
+    },
+    {
+     "w": "you",
+     "start": 39.027,
+     "end": 39.225
+    },
+    {
+     "w": "cut",
+     "start": 39.225,
+     "end": 39.423
+    },
+    {
+     "w": "every",
+     "start": 39.423,
+     "end": 39.914
+    },
+    {
+     "w": "stone",
+     "start": 39.914,
+     "end": 40.112
+    },
+    {
+     "w": "so",
+     "start": 40.112,
+     "end": 40.31
+    },
+    {
+     "w": "tight",
+     "start": 40.31,
+     "end": 40.508
+    },
+    {
+     "w": "that",
+     "start": 40.508,
+     "end": 40.706
+    },
+    {
+     "w": "paper",
+     "start": 40.706,
+     "end": 41.051
+    },
+    {
+     "w": "won't",
+     "start": 41.051,
+     "end": 41.248
+    },
+    {
+     "w": "slip",
+     "start": 41.248,
+     "end": 41.446
+    },
+    {
+     "w": "between",
+     "start": 41.446,
+     "end": 41.791
+    },
+    {
+     "w": "them,",
+     "start": 41.791,
+     "end": 41.989
+    },
+    {
+     "w": "and",
+     "start": 42.149,
+     "end": 42.33
+    },
+    {
+     "w": "lean",
+     "start": 42.33,
+     "end": 42.511
+    },
+    {
+     "w": "the",
+     "start": 42.511,
+     "end": 42.692
+    },
+    {
+     "w": "doors",
+     "start": 42.692,
+     "end": 42.874
+    },
+    {
+     "w": "inward.",
+     "start": 42.874,
+     "end": 43.189
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 43.635,
+   "end": 47.938,
+   "text": "But before you climb the last step, follow, because next we're building the Aswan High Dam.",
+   "words": [
+    {
+     "w": "But",
+     "start": 43.775,
+     "end": 43.964
+    },
+    {
+     "w": "before",
+     "start": 43.964,
+     "end": 44.292
+    },
+    {
+     "w": "you",
+     "start": 44.292,
+     "end": 44.481
+    },
+    {
+     "w": "climb",
+     "start": 44.481,
+     "end": 44.669
+    },
+    {
+     "w": "the",
+     "start": 44.669,
+     "end": 44.858
+    },
+    {
+     "w": "last",
+     "start": 44.858,
+     "end": 45.046
+    },
+    {
+     "w": "step,",
+     "start": 45.046,
+     "end": 45.235
+    },
+    {
+     "w": "follow,",
+     "start": 45.415,
+     "end": 45.735
+    },
+    {
+     "w": "because",
+     "start": 45.855,
+     "end": 46.199
+    },
+    {
+     "w": "next",
+     "start": 46.199,
+     "end": 46.397
+    },
+    {
+     "w": "we're",
+     "start": 46.397,
+     "end": 46.594
+    },
+    {
+     "w": "building",
+     "start": 46.594,
+     "end": 46.938
+    },
+    {
+     "w": "the",
+     "start": 46.938,
+     "end": 47.136
+    },
+    {
+     "w": "Aswan",
+     "start": 47.136,
+     "end": 47.48
+    },
+    {
+     "w": "High",
+     "start": 47.48,
+     "end": 47.677
+    },
+    {
+     "w": "Dam.",
+     "start": 47.677,
+     "end": 47.875
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.302,
+   "end": 52.25,
+   "text": "Now add palaces for the emperor Pachacuti, in a city the Spanish never found.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 48.402,
+     "end": 48.58
+    },
+    {
+     "w": "add",
+     "start": 48.58,
+     "end": 48.758
+    },
+    {
+     "w": "palaces",
+     "start": 48.758,
+     "end": 49.2
+    },
+    {
+     "w": "for",
+     "start": 49.2,
+     "end": 49.378
+    },
+    {
+     "w": "the",
+     "start": 49.378,
+     "end": 49.556
+    },
+    {
+     "w": "emperor",
+     "start": 49.556,
+     "end": 49.998
+    },
+    {
+     "w": "Pachacuti,",
+     "start": 49.998,
+     "end": 50.572
+    },
+    {
+     "w": "in",
+     "start": 50.732,
+     "end": 50.889
+    },
+    {
+     "w": "a",
+     "start": 50.889,
+     "end": 51.046
+    },
+    {
+     "w": "city",
+     "start": 51.046,
+     "end": 51.32
+    },
+    {
+     "w": "the",
+     "start": 51.32,
+     "end": 51.477
+    },
+    {
+     "w": "Spanish",
+     "start": 51.477,
+     "end": 51.751
+    },
+    {
+     "w": "never",
+     "start": 51.751,
+     "end": 52.025
+    },
+    {
+     "w": "found.",
+     "start": 52.025,
+     "end": 52.182
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 52.615,
+   "end": 57.281,
+   "text": "Twenty-four hundred meters up, sixty percent of it underground, and five centuries without a slide.",
+   "words": [
+    {
+     "w": "Twenty-four",
+     "start": 52.735,
+     "end": 53.184
+    },
+    {
+     "w": "hundred",
+     "start": 53.184,
+     "end": 53.499
+    },
+    {
+     "w": "meters",
+     "start": 53.499,
+     "end": 53.814
+    },
+    {
+     "w": "up,",
+     "start": 53.814,
+     "end": 53.995
+    },
+    {
+     "w": "sixty",
+     "start": 54.195,
+     "end": 54.49
+    },
+    {
+     "w": "percent",
+     "start": 54.49,
+     "end": 54.785
+    },
+    {
+     "w": "of",
+     "start": 54.785,
+     "end": 54.955
+    },
+    {
+     "w": "it",
+     "start": 54.955,
+     "end": 55.124
+    },
+    {
+     "w": "underground,",
+     "start": 55.124,
+     "end": 55.545
+    },
+    {
+     "w": "and",
+     "start": 55.705,
+     "end": 55.887
+    },
+    {
+     "w": "five",
+     "start": 55.887,
+     "end": 56.07
+    },
+    {
+     "w": "centuries",
+     "start": 56.07,
+     "end": 56.523
+    },
+    {
+     "w": "without",
+     "start": 56.523,
+     "end": 56.84
+    },
+    {
+     "w": "a",
+     "start": 56.84,
+     "end": 57.023
+    },
+    {
+     "w": "slide.",
+     "start": 57.023,
+     "end": 57.205
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 57.646,
+   "end": 60.562,
+   "text": "And congrats, you just built Machu Picchu yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 57.766,
+     "end": 58.025
+    },
+    {
+     "w": "congrats,",
+     "start": 58.025,
+     "end": 58.476
+    },
+    {
+     "w": "you",
+     "start": 58.616,
+     "end": 58.839
+    },
+    {
+     "w": "just",
+     "start": 58.839,
+     "end": 59.061
+    },
+    {
+     "w": "built",
+     "start": 59.061,
+     "end": 59.284
+    },
+    {
+     "w": "Machu",
+     "start": 59.284,
+     "end": 59.671
+    },
+    {
+     "w": "Picchu",
+     "start": 59.671,
+     "end": 60.059
+    },
+    {
+     "w": "yourself.",
+     "start": 60.059,
+     "end": 60.446
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 60.927,
+   "end": 65.781,
+   "text": "Five centuries of storms, every drop goes where they planned, and your neighbor's AC drips on your head.",
+   "words": [
+    {
+     "w": "Five",
+     "start": 61.047,
+     "end": 61.264
+    },
+    {
+     "w": "centuries",
+     "start": 61.264,
+     "end": 61.803
+    },
+    {
+     "w": "of",
+     "start": 61.803,
+     "end": 62.02
+    },
+    {
+     "w": "storms,",
+     "start": 62.02,
+     "end": 62.237
+    },
+    {
+     "w": "every",
+     "start": 62.337,
+     "end": 62.796
+    },
+    {
+     "w": "drop",
+     "start": 62.796,
+     "end": 62.981
+    },
+    {
+     "w": "goes",
+     "start": 62.981,
+     "end": 63.165
+    },
+    {
+     "w": "where",
+     "start": 63.165,
+     "end": 63.35
+    },
+    {
+     "w": "they",
+     "start": 63.35,
+     "end": 63.535
+    },
+    {
+     "w": "planned,",
+     "start": 63.535,
+     "end": 63.857
+    },
+    {
+     "w": "and",
+     "start": 63.997,
+     "end": 64.193
+    },
+    {
+     "w": "your",
+     "start": 64.193,
+     "end": 64.388
+    },
+    {
+     "w": "neighbor's",
+     "start": 64.388,
+     "end": 64.729
+    },
+    {
+     "w": "AC",
+     "start": 64.729,
+     "end": 64.924
+    },
+    {
+     "w": "drips",
+     "start": 64.924,
+     "end": 65.12
+    },
+    {
+     "w": "on",
+     "start": 65.12,
+     "end": 65.316
+    },
+    {
+     "w": "your",
+     "start": 65.316,
+     "end": 65.511
+    },
+    {
+     "w": "head.",
+     "start": 65.511,
+     "end": 65.707
+    }
+   ]
+  }
+ ]
+}

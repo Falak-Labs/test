@@ -1,0 +1,850 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 54.857,
+ "words": 155,
+ "words_per_sec": 2.83,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.934,
+   "text": "No fire. No kitchen. No guard.",
+   "words": [
+    {
+     "w": "No",
+     "start": 0.0,
+     "end": 0.24
+    },
+    {
+     "w": "fire.",
+     "start": 0.32,
+     "end": 1.02
+    },
+    {
+     "w": "No",
+     "start": 1.18,
+     "end": 1.34
+    },
+    {
+     "w": "kitchen.",
+     "start": 1.42,
+     "end": 2.14
+    },
+    {
+     "w": "No",
+     "start": 2.22,
+     "end": 2.38
+    },
+    {
+     "w": "guard.",
+     "start": 2.46,
+     "end": 3.1
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.284,
+   "end": 7.68,
+   "text": "Just you, and four small problems that can ruin a whole day.",
+   "words": [
+    {
+     "w": "Just",
+     "start": 3.284,
+     "end": 3.586
+    },
+    {
+     "w": "you,",
+     "start": 3.666,
+     "end": 4.206
+    },
+    {
+     "w": "and",
+     "start": 4.286,
+     "end": 4.446
+    },
+    {
+     "w": "four",
+     "start": 4.606,
+     "end": 4.846
+    },
+    {
+     "w": "small",
+     "start": 5.006,
+     "end": 5.246
+    },
+    {
+     "w": "problems",
+     "start": 5.326,
+     "end": 5.886
+    },
+    {
+     "w": "that",
+     "start": 5.966,
+     "end": 6.046
+    },
+    {
+     "w": "can",
+     "start": 6.126,
+     "end": 6.206
+    },
+    {
+     "w": "ruin",
+     "start": 6.366,
+     "end": 6.606
+    },
+    {
+     "w": "a",
+     "start": 6.686,
+     "end": 6.766
+    },
+    {
+     "w": "whole",
+     "start": 6.926,
+     "end": 7.166
+    },
+    {
+     "w": "day.",
+     "start": 7.246,
+     "end": 7.806
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.03,
+   "end": 12.107,
+   "text": "Beat all four, and congrats, you just survived a bad day.",
+   "words": [
+    {
+     "w": "Beat",
+     "start": 8.03,
+     "end": 8.27
+    },
+    {
+     "w": "all",
+     "start": 8.35,
+     "end": 8.51
+    },
+    {
+     "w": "four,",
+     "start": 8.59,
+     "end": 9.07
+    },
+    {
+     "w": "and",
+     "start": 9.15,
+     "end": 9.31
+    },
+    {
+     "w": "congrats,",
+     "start": 9.39,
+     "end": 10.27
+    },
+    {
+     "w": "you",
+     "start": 10.35,
+     "end": 10.43
+    },
+    {
+     "w": "just",
+     "start": 10.51,
+     "end": 10.67
+    },
+    {
+     "w": "survived",
+     "start": 10.75,
+     "end": 11.15
+    },
+    {
+     "w": "a",
+     "start": 11.19,
+     "end": 11.23
+    },
+    {
+     "w": "bad",
+     "start": 11.39,
+     "end": 11.63
+    },
+    {
+     "w": "day.",
+     "start": 11.71,
+     "end": 12.27
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 12.457,
+   "end": 19.896,
+   "text": "Level one. Six in the morning. It is freezing outside, your fingers are frozen, and you cannot keep a fire in your pocket.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 12.457,
+     "end": 12.76
+    },
+    {
+     "w": "one.",
+     "start": 12.84,
+     "end": 13.298
+    },
+    {
+     "w": "Six",
+     "start": 13.53,
+     "end": 13.77
+    },
+    {
+     "w": "in",
+     "start": 13.81,
+     "end": 13.85
+    },
+    {
+     "w": "the",
+     "start": 13.93,
+     "end": 13.97
+    },
+    {
+     "w": "morning.",
+     "start": 14.01,
+     "end": 14.538
+    },
+    {
+     "w": "It",
+     "start": 14.65,
+     "end": 14.73
+    },
+    {
+     "w": "is",
+     "start": 14.81,
+     "end": 14.97
+    },
+    {
+     "w": "freezing",
+     "start": 15.13,
+     "end": 15.53
+    },
+    {
+     "w": "outside,",
+     "start": 15.61,
+     "end": 16.33
+    },
+    {
+     "w": "your",
+     "start": 16.41,
+     "end": 16.57
+    },
+    {
+     "w": "fingers",
+     "start": 16.65,
+     "end": 16.97
+    },
+    {
+     "w": "are",
+     "start": 17.09,
+     "end": 17.21
+    },
+    {
+     "w": "frozen,",
+     "start": 17.37,
+     "end": 17.77
+    },
+    {
+     "w": "and",
+     "start": 17.81,
+     "end": 17.85
+    },
+    {
+     "w": "you",
+     "start": 17.93,
+     "end": 18.09
+    },
+    {
+     "w": "cannot",
+     "start": 18.33,
+     "end": 18.57
+    },
+    {
+     "w": "keep",
+     "start": 18.65,
+     "end": 18.73
+    },
+    {
+     "w": "a",
+     "start": 18.81,
+     "end": 18.89
+    },
+    {
+     "w": "fire",
+     "start": 19.01,
+     "end": 19.13
+    },
+    {
+     "w": "in",
+     "start": 19.21,
+     "end": 19.29
+    },
+    {
+     "w": "your",
+     "start": 19.37,
+     "end": 19.45
+    },
+    {
+     "w": "pocket.",
+     "start": 19.583,
+     "end": 20.01
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.246,
+   "end": 27.241,
+   "text": "Level two. Lunch time. You are hungry, but dry noodles cook slowly, and you have no pot and no stove.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 20.246,
+     "end": 20.494
+    },
+    {
+     "w": "two.",
+     "start": 20.654,
+     "end": 20.974
+    },
+    {
+     "w": "Lunch",
+     "start": 21.264,
+     "end": 21.424
+    },
+    {
+     "w": "time.",
+     "start": 21.504,
+     "end": 21.966
+    },
+    {
+     "w": "You",
+     "start": 22.134,
+     "end": 22.214
+    },
+    {
+     "w": "are",
+     "start": 22.294,
+     "end": 22.374
+    },
+    {
+     "w": "hungry,",
+     "start": 22.454,
+     "end": 23.094
+    },
+    {
+     "w": "but",
+     "start": 23.214,
+     "end": 23.334
+    },
+    {
+     "w": "dry",
+     "start": 23.414,
+     "end": 23.654
+    },
+    {
+     "w": "noodles",
+     "start": 23.734,
+     "end": 24.054
+    },
+    {
+     "w": "cook",
+     "start": 24.134,
+     "end": 24.294
+    },
+    {
+     "w": "slowly,",
+     "start": 24.374,
+     "end": 25.094
+    },
+    {
+     "w": "and",
+     "start": 25.174,
+     "end": 25.254
+    },
+    {
+     "w": "you",
+     "start": 25.294,
+     "end": 25.334
+    },
+    {
+     "w": "have",
+     "start": 25.414,
+     "end": 25.574
+    },
+    {
+     "w": "no",
+     "start": 25.654,
+     "end": 25.814
+    },
+    {
+     "w": "pot",
+     "start": 25.894,
+     "end": 26.214
+    },
+    {
+     "w": "and",
+     "start": 26.294,
+     "end": 26.454
+    },
+    {
+     "w": "no",
+     "start": 26.534,
+     "end": 26.694
+    },
+    {
+     "w": "stove.",
+     "start": 26.774,
+     "end": 27.494
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.591,
+   "end": 33.833,
+   "text": "Level three. Five in the afternoon. Your new things travel in a box, and one hard fall can break them.",
+   "words": [
+    {
+     "w": "Level",
+     "start": 27.591,
+     "end": 27.873
+    },
+    {
+     "w": "three.",
+     "start": 27.953,
+     "end": 28.353
+    },
+    {
+     "w": "Five",
+     "start": 28.543,
+     "end": 28.783
+    },
+    {
+     "w": "in",
+     "start": 28.863,
+     "end": 28.943
+    },
+    {
+     "w": "the",
+     "start": 28.983,
+     "end": 29.023
+    },
+    {
+     "w": "afternoon.",
+     "start": 29.103,
+     "end": 29.801
+    },
+    {
+     "w": "Your",
+     "start": 29.893,
+     "end": 30.053
+    },
+    {
+     "w": "new",
+     "start": 30.133,
+     "end": 30.213
+    },
+    {
+     "w": "things",
+     "start": 30.293,
+     "end": 30.613
+    },
+    {
+     "w": "travel",
+     "start": 30.773,
+     "end": 30.933
+    },
+    {
+     "w": "in",
+     "start": 31.013,
+     "end": 31.053
+    },
+    {
+     "w": "a",
+     "start": 31.093,
+     "end": 31.173
+    },
+    {
+     "w": "box,",
+     "start": 31.253,
+     "end": 31.813
+    },
+    {
+     "w": "and",
+     "start": 31.893,
+     "end": 31.973
+    },
+    {
+     "w": "one",
+     "start": 32.133,
+     "end": 32.293
+    },
+    {
+     "w": "hard",
+     "start": 32.373,
+     "end": 32.613
+    },
+    {
+     "w": "fall",
+     "start": 32.693,
+     "end": 32.933
+    },
+    {
+     "w": "can",
+     "start": 33.013,
+     "end": 33.173
+    },
+    {
+     "w": "break",
+     "start": 33.253,
+     "end": 33.493
+    },
+    {
+     "w": "them.",
+     "start": 33.613,
+     "end": 33.973
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 34.183,
+   "end": 40.554,
+   "text": "Final level. Midnight. You want to sleep, but a lock that any key can turn is not a lock at all.",
+   "words": [
+    {
+     "w": "Final",
+     "start": 34.183,
+     "end": 34.55
+    },
+    {
+     "w": "level.",
+     "start": 34.63,
+     "end": 35.093
+    },
+    {
+     "w": "Midnight.",
+     "start": 35.29,
+     "end": 35.823
+    },
+    {
+     "w": "You",
+     "start": 36.0,
+     "end": 36.08
+    },
+    {
+     "w": "want",
+     "start": 36.16,
+     "end": 36.24
+    },
+    {
+     "w": "to",
+     "start": 36.32,
+     "end": 36.4
+    },
+    {
+     "w": "sleep,",
+     "start": 36.48,
+     "end": 37.18
+    },
+    {
+     "w": "but",
+     "start": 37.26,
+     "end": 37.34
+    },
+    {
+     "w": "a",
+     "start": 37.393,
+     "end": 37.447
+    },
+    {
+     "w": "lock",
+     "start": 37.5,
+     "end": 37.74
+    },
+    {
+     "w": "that",
+     "start": 37.86,
+     "end": 37.98
+    },
+    {
+     "w": "any",
+     "start": 38.1,
+     "end": 38.22
+    },
+    {
+     "w": "key",
+     "start": 38.3,
+     "end": 38.46
+    },
+    {
+     "w": "can",
+     "start": 38.54,
+     "end": 38.7
+    },
+    {
+     "w": "turn",
+     "start": 38.94,
+     "end": 39.18
+    },
+    {
+     "w": "is",
+     "start": 39.26,
+     "end": 39.5
+    },
+    {
+     "w": "not",
+     "start": 39.58,
+     "end": 39.66
+    },
+    {
+     "w": "a",
+     "start": 39.74,
+     "end": 39.78
+    },
+    {
+     "w": "lock",
+     "start": 39.82,
+     "end": 39.98
+    },
+    {
+     "w": "at",
+     "start": 40.06,
+     "end": 40.14
+    },
+    {
+     "w": "all.",
+     "start": 40.3,
+     "end": 40.7
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 40.904,
+   "end": 54.857,
+   "text": "Four levels, and you did not complain once. Nobody at home will believe it. You just beat the cold, the hunger, the drop and the wrong key. All it took was a salty liquid, tiny holes, trapped air and five little pins.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 40.904,
+     "end": 41.088
+    },
+    {
+     "w": "levels,",
+     "start": 41.248,
+     "end": 41.888
+    },
+    {
+     "w": "and",
+     "start": 41.928,
+     "end": 41.968
+    },
+    {
+     "w": "you",
+     "start": 42.048,
+     "end": 42.128
+    },
+    {
+     "w": "did",
+     "start": 42.208,
+     "end": 42.288
+    },
+    {
+     "w": "not",
+     "start": 42.368,
+     "end": 42.528
+    },
+    {
+     "w": "complain",
+     "start": 42.608,
+     "end": 43.088
+    },
+    {
+     "w": "once.",
+     "start": 43.248,
+     "end": 43.824
+    },
+    {
+     "w": "Nobody",
+     "start": 44.048,
+     "end": 44.448
+    },
+    {
+     "w": "at",
+     "start": 44.528,
+     "end": 44.608
+    },
+    {
+     "w": "home",
+     "start": 44.688,
+     "end": 44.848
+    },
+    {
+     "w": "will",
+     "start": 44.888,
+     "end": 44.928
+    },
+    {
+     "w": "believe",
+     "start": 45.008,
+     "end": 45.328
+    },
+    {
+     "w": "it.",
+     "start": 45.408,
+     "end": 45.674
+    },
+    {
+     "w": "You",
+     "start": 45.838,
+     "end": 45.918
+    },
+    {
+     "w": "just",
+     "start": 45.998,
+     "end": 46.078
+    },
+    {
+     "w": "beat",
+     "start": 46.158,
+     "end": 46.318
+    },
+    {
+     "w": "the",
+     "start": 46.358,
+     "end": 46.398
+    },
+    {
+     "w": "cold,",
+     "start": 46.478,
+     "end": 47.038
+    },
+    {
+     "w": "the",
+     "start": 47.118,
+     "end": 47.198
+    },
+    {
+     "w": "hunger,",
+     "start": 47.278,
+     "end": 47.838
+    },
+    {
+     "w": "the",
+     "start": 47.918,
+     "end": 47.998
+    },
+    {
+     "w": "drop",
+     "start": 48.078,
+     "end": 48.478
+    },
+    {
+     "w": "and",
+     "start": 48.638,
+     "end": 48.798
+    },
+    {
+     "w": "the",
+     "start": 48.878,
+     "end": 48.918
+    },
+    {
+     "w": "wrong",
+     "start": 48.958,
+     "end": 49.198
+    },
+    {
+     "w": "key.",
+     "start": 49.278,
+     "end": 49.744
+    },
+    {
+     "w": "All",
+     "start": 49.868,
+     "end": 50.028
+    },
+    {
+     "w": "it",
+     "start": 50.068,
+     "end": 50.108
+    },
+    {
+     "w": "took",
+     "start": 50.188,
+     "end": 50.348
+    },
+    {
+     "w": "was",
+     "start": 50.428,
+     "end": 50.508
+    },
+    {
+     "w": "a",
+     "start": 50.588,
+     "end": 50.668
+    },
+    {
+     "w": "salty",
+     "start": 50.708,
+     "end": 50.988
+    },
+    {
+     "w": "liquid,",
+     "start": 51.068,
+     "end": 51.628
+    },
+    {
+     "w": "tiny",
+     "start": 51.708,
+     "end": 51.948
+    },
+    {
+     "w": "holes,",
+     "start": 52.028,
+     "end": 52.668
+    },
+    {
+     "w": "trapped",
+     "start": 52.748,
+     "end": 52.988
+    },
+    {
+     "w": "air",
+     "start": 53.068,
+     "end": 53.388
+    },
+    {
+     "w": "and",
+     "start": 53.468,
+     "end": 53.628
+    },
+    {
+     "w": "five",
+     "start": 53.788,
+     "end": 54.028
+    },
+    {
+     "w": "little",
+     "start": 54.108,
+     "end": 54.268
+    },
+    {
+     "w": "pins.",
+     "start": 54.348,
+     "end": 54.988
+    }
+   ]
+  }
+ ]
+}

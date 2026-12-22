@@ -1,0 +1,13 @@
+smartcruise: 72.44s, 2173 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/smartcruise/cover.png: ['ADAPTIVE', 'CRUISE CONTROL'] (frame 0 of the video)
+video done in 430s
+audio done
+final out/smartcruise/smartcruise_final.mp4
+QA  duration 72.43s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2173
+QA sheet out/smartcruise/qa_sheet.png

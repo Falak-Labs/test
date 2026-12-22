@@ -1,0 +1,12 @@
+# Yallah Say, episode 37 (ma): five phrases, quiz, hard word (Wednesday) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | كولشي كيقرا Wed-nes-day، ولكن غلط! كيفاش كتنطق؟ بقا حتى للآخر!
+T | p01t | شنو النهار اليوم؟
+T | p02t | اليوم نهار الاثنين.
+T | p03t | نشوفك نهار الجمعة.
+T | p04t | كنخدم كل نهار.
+T | p05t | الويكند قريب.
+T | tw | Wednesday.
+T | w6 | Good job! Wednesday!
+T | v2 | ماما كتزورنا نهار الأربعاء!
+T | Tsl | Wenz... day.

@@ -1,0 +1,232 @@
+{
+ "slug": "ep195-mirage",
+ "kit": "mirage",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A shiny puddle waits on the hot road ahead and slides away as you drive closer.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So why does a dry road look wet on a hot day?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So the sun heats the road, and the road heats a thin layer of air right on top of it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But light usually travels in a straight line, so how could hot air change what you see?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So light bends between cool air and hot air, and a ray aimed at the road curves back up.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a ray that curves up into your eye must have started somewhere.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it started in the sky, and the bright blue patch on the road is a bent picture of the sky.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But then why does it shimmer and wobble like real water?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the hot air keeps rising and mixing, the bending keeps changing, and the sky picture ripples.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the barcode the shop scans.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A mirage is real light from the sky, bent by hot air, so a camera can film it too.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "It is often upside down, and it moves away as you come closer, like a rainbow.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a mirage yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why the puddle on the road is the one drink you can never reach.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.6,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/218",
+   "mix_lines_off": [
+    "L 5 3 diff  | So light bends between cool air and hot air, an array aimed at the road curves back up."
+   ],
+   "size_mb": 9.9,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "تشوف موية تلمع في الشارع الحار قدامك وتبعد كل ما تقرب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، ليش الشارع الناشف يبان مبلول في يوم حار؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالشمس تسخن الشارع، والشارع يسخن طبقة هوا رقيقة فوقه على طول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الضوء عادة يمشي مستقيم، فكيف الهوا الحار يغير اللي تشوفه؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالضوء ينحني بين الهوا البارد والحار، والشعاع النازل للشارع يرجع يطلع.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الشعاع اللي طلع لعينك، أكيد جاي من مكان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فهو جاي من السما، والبقعة الزرقا على الشارع صورة للسما منحنية لعندك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ليش تتموج وتهتز زي الموية الحقيقية؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالهوا الحار يطلع ويختلط، عشان كذا الانحناء يتغير وصورة السما تتموج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني الباركود اللي يقراه الكاشير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "السراب مو خدعة في مخك. هو ضوء حقيقي من السما، والكاميرا تقدر تصوره.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وغالبا يكون مقلوب، ويبعد كل ما تقرب، زي قوس قزح.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت سراب بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا موية الشارع هي الشربة الوحيدة اللي عمرك ما توصلها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.13,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 9.8,
+   "cover": true
+  }
+ }
+}

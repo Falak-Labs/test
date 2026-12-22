@@ -1,0 +1,12 @@
+# Yallah Say, episode 77: the pupils' English lines that both dialects share (hard word: Heavy).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Help me, please!
+L | p02k | My bag is big!
+A | p03k | I can do it!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Heavy!
+L | v1 | This box is heavy.
+L | Lw | Heavy!
+A | Asl | Hev... ee.
+L | Lsl | Hev... ee.

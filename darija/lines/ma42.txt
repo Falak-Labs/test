@@ -1,0 +1,12 @@
+# Yallah Say, episode 42 (ma): five phrases, quiz, hard word (Business) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Business ما فيهاش Z، ولكن كتنطق ب Z! كيفاش؟ بقا حتى للآخر!
+T | p01t | عندي اجتماع.
+T | p02t | تقدر تعاوني؟
+T | p03t | ف أي ساعة كنبداو؟
+T | p04t | نشوفك غدا!
+T | p05t | خدمة مزيانة اليوم!
+T | tw | Business.
+T | w6 | Good job! Business!
+T | v2 | عندها بزنس صغير.
+T | Tsl | Biz... ness.

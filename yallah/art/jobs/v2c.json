@@ -1,0 +1,38 @@
+{
+ "model": "klein4b",
+ "items": [
+  {
+   "group": "etalk1",
+   "name": "emma_talk1",
+   "w": 768,
+   "h": 1024,
+   "seed": 412,
+   "ref": [
+    "yallah/v2/art/src/emma.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her mouth: it is slightly open in the middle of a word, as if she is speaking calmly."
+  },
+  {
+   "group": "etalk2",
+   "name": "emma_talk2",
+   "w": 768,
+   "h": 1024,
+   "seed": 412,
+   "ref": [
+    "yallah/v2/art/src/emma.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her mouth: it is wide open, as if she is saying a loud 'ah' while speaking happily."
+  },
+  {
+   "group": "eblink",
+   "name": "emma_blink",
+   "w": 768,
+   "h": 1024,
+   "seed": 412,
+   "ref": [
+    "yallah/v2/art/src/emma.png"
+   ],
+   "prompt": "Keep the same woman, the same clothes, the same pose, the same framing and the same background. Change only her eyes: both of her eyes are closed with relaxed eyelids, as in a blink. Her mouth stays closed in the same smile."
+  }
+ ]
+}

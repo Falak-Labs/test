@@ -1,0 +1,54 @@
+{
+ "episode": "ma84",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 86,
+ "recorded_this_run": [
+  "q1",
+  "q2",
+  "q3"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "q1",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "فالطاكسي وبغيتي، تهبط هنا",
+   "characters": 25,
+   "model": "eleven_v4",
+   "seconds": 2.24
+  },
+  {
+   "id": "q2",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "ضاعت ليك الكارطة، ومشيتي للبنك",
+   "characters": 30,
+   "model": "eleven_v4",
+   "seconds": 2.64
+  },
+  {
+   "id": "q3",
+   "speaker": "T",
+   "voice": "OfGMGmhShO8iL9jCkXy8",
+   "text": "الباليزة ديالك ما جاتش، فالمطار",
+   "characters": 31,
+   "model": "eleven_v4",
+   "seconds": 2.64
+  }
+ ]
+}

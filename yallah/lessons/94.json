@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Where is the pharmacy",
+ "word": {
+  "full": "Where is the pharmacy, please?",
+  "parts": [
+   "Where is",
+   "the pharmacy,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Where is the pharmacy, please?",
+   "A",
+   "fe:plate",
+   {
+    "tts": "Where is... the pharmacy... please?"
+   }
+  ],
+  [
+   "Where is the pharmacy, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Where is the pharmacy, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Pharmacy, please?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Right there, across the street.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Mrid w bghiti dwa? Kifach tsewwel?",
+    "مريض، وبغيتي تجيب الدوا؟ كيفاش تسوّل؟",
+    "Feeling sick and need medicine? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فين الصيدلية؟",
+   "Where is the pharmacy, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فين كاين الصيدلية عافاك؟",
+  "title": "كيفاش تقول «فين الصيدلية» بالإنجليزية؟ #4 🇲🇦",
+  "o1": "الجّاية رقم خمسة: كِيفاش تخلّص بالكارط. تابْعنا!",
+  "endQ": "الجاية #5: الكارط"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ta3bane w bidak dawa? Kif bitis2al?",
+    "تعبان وبِدّك تِجيب الدّوا؟ كيف بِتِسأل؟",
+    "Feeling sick and need medicine? How do you ask?"
+   ]
+  ],
+  "board": [
+   "وين الصيدلية؟",
+   "Where is the pharmacy, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "وين الصيدلية لو سمحت؟",
+  "title": "كيف بتحكي «وين الصيدلية» بالإنجليزي؟ #4 🇵🇸",
+  "o1": "الجاية رقم خمسة: كيف بتدفع بالكرت. تابْعونا!",
+  "endQ": "الجاية #5: الكرت"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 4
+ }
+}

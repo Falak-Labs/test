@@ -1,0 +1,170 @@
+{
+ "title": "Places",
+ "slow_take": true,
+ "word": {
+  "full": "Library",
+  "parts": [
+   "Li",
+   "brary"
+  ],
+  "say": [
+   "LIE",
+   "brer-ee"
+  ],
+  "tts": [
+   "Li",
+   "brary"
+  ],
+  "slow": "Li... brary.",
+  "mean": "مكتبة",
+  "ar": {
+   "ma": "لايبري",
+   "pa": "لايبري"
+  }
+ },
+ "en": [
+  [
+   "Where is the library?",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I need a book.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Is it open?",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Be quiet, please.",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Library",
+  "mark": [
+   4,
+   5
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Library kanqolha Liberry! Wach ghalat? Bqa 7ta l-akhir!",
+    "Library كنقولها Liberry! واش غلط؟ بقا حتى للآخر!",
+    "We say it Liberry! Is it wrong? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "مكتبة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Fin l-mktaba?",
+    "فين المكتبة؟"
+   ],
+   [
+    "Bghit ktab.",
+    "بغيت كتاب."
+   ],
+   [
+    "Wach hiya m7loula?",
+    "واش هي محلولة؟"
+   ],
+   [
+    "Skt, 3afak.",
+    "سكت، عافاك."
+   ],
+   [
+    "Kan7ab l9raya!",
+    "كنحب القراية!"
+   ]
+  ],
+  "ph5": [
+   "I love reading!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I go to the library on Friday.",
+   "hot": [
+    4
+   ],
+   "dz": "Kanmchi l-mktaba nhar jm3a.",
+   "ar": "كنمشي للمكتبة نهار جمعة."
+  },
+  "ah": [
+   "لاي",
+   "بري"
+  ],
+  "mean": "مكتبة",
+  "hookq": "شنو الغلط؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Library bnqulha Liberry! Ghalat? Dallak la-akher!",
+    "Library بنقولها Liberry! غلط؟ ضلك للآخر!",
+    "We say it Liberry! Is it wrong? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "مكتبة",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Wein el-maktabe?",
+    "وين المكتبة؟"
+   ],
+   [
+    "Biddi ktab.",
+    "بدي كتاب."
+   ],
+   [
+    "Hiyye maftu7a?",
+    "هي مفتوحة؟"
+   ],
+   [
+    "Uskut, min fadlak.",
+    "اسكت، من فضلك."
+   ],
+   [
+    "Ba7eb el-qira'a!",
+    "بحب القراءة!"
+   ]
+  ],
+  "ph5": [
+   "I love reading!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I go to the library on Friday.",
+   "hot": [
+    4
+   ],
+   "dz": "Brouh 3al-maktabe yom el-jum3a.",
+   "ar": "بروح عالمكتبة يوم الجمعة."
+  },
+  "ah": [
+   "لاي",
+   "بري"
+  ],
+  "mean": "مكتبة",
+  "hookq": "شو الغلط؟",
+  "stay": "ضلك للآخر!"
+ }
+}

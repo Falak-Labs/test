@@ -1,0 +1,12 @@
+# Yallah Say, episode 39: the pupils' English lines that both dialects share (hard word: Answer).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | What is the question?
+L | p02k | I don't know.
+A | p03k | Can you repeat that?
+L | p04k | Speak slowly, please.
+A | p05k | I understand now!
+A | w5 | Answer!
+L | v1 | Do you know the answer?
+L | Lw | Answer!
+A | Asl | An... ser.
+L | Lsl | An... ser.

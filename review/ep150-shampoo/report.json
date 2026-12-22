@@ -1,0 +1,233 @@
+{
+ "slug": "ep150-shampoo",
+ "kit": "shampoo",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Rinse oily hair with plain water for an hour and the oil stays.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Oil and water do not mix. So how does shampoo get the oil out?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So shampoo is made of molecules with two ends. One end loves water, and the other end loves oil.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But two ends are not enough. How do they pull the oil off your hair?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the oil-loving ends grab the oil. The molecules form tiny balls, oil inside, water-loving ends outside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But the balls are still in your hair. How do they leave?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the outside of each ball loves water. The rinse carries the balls away, oil and all.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But shampoo makes lots of foam. Is the foam what cleans?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So here is the surprise. Foam is not the cleaning. It only helps spread the shampoo.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a bicycle chain.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "Shampoo gets the oil out because one end of its molecule grabs oil and the other end grabs water.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Hair is a little acidic, about five on a scale where plain water is seven. Shampoo is made that way too.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built shampoo yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And that is why the bottle says rinse, not just lather.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.9,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "3/204",
+   "mix_lines_off": [
+    "L 9 2 diff  | So here's the surprise. Foam is not the cleaning. It only helps spread the shampoo.",
+    "L12 1 diff  | Hair is a little acidic, about 5 on a scale where plain water is 7. Shampoo is made that way too."
+   ],
+   "size_mb": 12.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "اشطف شعرك الدهني بموية عادية ساعة كاملة ويبقى الدهن فيه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الدهن والموية ما يختلطون. طيب، كيف يطلعه الشامبو؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فالشامبو فيه جزيئات صغيرة لها طرفين. طرف يحب الموية، وطرف يحب الدهن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الطرفين ما يكفي. كيف يشيلون الدهن من شعرك؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالطرف اللي يحب الدهن يمسكه. وتصير كرات صغيرة، الدهن جواها وطرف الموية برا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الكرات لسا في شعرك. كيف تروح؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فالطرف اللي برا يحب الموية. والشطف يشيل الكرات مع الدهن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس الشامبو يسوي رغوة كثيرة. يعني الرغوة هي اللي تنظف؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فهذي المفاجأة. الرغوة مو هي التنظيف. هي بس تساعد توزع الشامبو.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني جنزير الدراجة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الشامبو يطلع الدهن لأن طرف جزيئه يمسك الدهن والطرف الثاني يمسك الموية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "شعرك فيه حموضة خفيفة، حوالي خمسة على مقياس الموية العادية سبعة. وعشان كذا الشامبو مثله.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت شامبو بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا العلبة تقول اشطف، مو بس سوّي رغوة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.57,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.7,
+   "cover": true
+  }
+ }
+}

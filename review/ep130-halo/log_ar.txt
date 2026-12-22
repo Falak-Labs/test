@@ -1,0 +1,7 @@
+halo_ar_sa: 69.93s, 2098 frames
+cover out/halo_ar_sa/cover.png: ['حلقة حماية', 'الفورمولا'] (frame 0 of the video)
+video done in 240s
+audio done
+final out/halo_ar_sa/halo_ar_sa_final.mp4
+QA  duration 69.93s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2098
+QA sheet out/halo_ar_sa/qa_sheet.png

@@ -1,0 +1,7 @@
+formularossa_ar_sa: 69.76s, 2093 frames
+cover out/formularossa_ar_sa/cover.png: ['فورمولا', 'روسا'] (frame 0 of the video)
+video done in 390s
+audio done
+final out/formularossa_ar_sa/formularossa_ar_sa_final.mp4
+QA  duration 69.77s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2093
+QA sheet out/formularossa_ar_sa/qa_sheet.png

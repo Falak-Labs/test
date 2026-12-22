@@ -1,0 +1,170 @@
+{
+ "title": "The truth",
+ "slow_take": true,
+ "word": {
+  "full": "Honest",
+  "parts": [
+   "Hon",
+   "est"
+  ],
+  "say": [
+   "ON",
+   "ist"
+  ],
+  "tts": [
+   "On",
+   "ist"
+  ],
+  "slow": "On... ist.",
+  "mean": "صادق",
+  "ar": {
+   "ma": "أُنِست",
+   "pa": "أُنِست"
+  }
+ },
+ "en": [
+  [
+   "Tell me the truth.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "I never lie.",
+   "L",
+   "cross",
+   {}
+  ],
+  [
+   "Do you promise?",
+   "A",
+   "thumbs_up",
+   {}
+  ],
+  [
+   "I believe you.",
+   "L",
+   "heart",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Honest",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Honest fiha H, walakin 7ta wa7d ma kaynte9ha! Chno s-ser? Bqa 7ta l-akhir!",
+    "Honest فيها H، ولكن حتى واحد ما كينطقها! شنو السر؟ بقا حتى للآخر!",
+    "Honest has an H, but nobody says it! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "صادق",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Qol liya l-7a9.",
+    "قول ليا الحق."
+   ],
+   [
+    "3mri ma kdebt.",
+    "عمري ما كذبت."
+   ],
+   [
+    "Wach katw3ed?",
+    "واش كتوعد؟"
+   ],
+   [
+    "Kansedde9k.",
+    "كنصدقك."
+   ],
+   [
+    "Tiq fiya.",
+    "تيق فيا."
+   ]
+  ],
+  "ph5": [
+   "You can trust me.",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My grandfather was an honest man.",
+   "hot": [
+    4
+   ],
+   "dz": "Jeddi kan rajel sadi9.",
+   "ar": "جدي كان راجل صادق."
+  },
+  "ah": [
+   "أن",
+   "يست"
+  ],
+  "mean": "صادق",
+  "hookq": "علاش H ما كيتقراش؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Honest fiha H, bas wala 7ada byilfozha! Shu es-sirr? Dallak la-akher!",
+    "Honest فيها H، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!",
+    "Honest has an H, but nobody says it! What's the secret? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "صادق",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "2illi el-7a2i2a.",
+    "قلّي الحقيقة."
+   ],
+   [
+    "3umri ma kdhibt.",
+    "عمري ما كذبت."
+   ],
+   [
+    "Bitw3id?",
+    "بتوعد؟"
+   ],
+   [
+    "Bsaddi2ak.",
+    "بصدقك."
+   ],
+   [
+    "Saddi2ni.",
+    "صدقني."
+   ]
+  ],
+  "ph5": [
+   "You can trust me.",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "My grandfather was an honest man.",
+   "hot": [
+    4
+   ],
+   "dz": "Jiddi kan rajjal sadi2.",
+   "ar": "جدي كان رجّال صادق."
+  },
+  "ah": [
+   "أن",
+   "يست"
+  ],
+  "mean": "صادق",
+  "hookq": "ليش H ما بتنلفظ؟",
+  "stay": "ضلك للآخر!"
+ }
+}

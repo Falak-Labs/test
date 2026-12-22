@@ -1,0 +1,236 @@
+{
+ "slug": "ep162-spamfilter",
+ "kit": "spamfilter",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your email can spot junk mail it has never seen before.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "But spammers beat any rule by changing one word. So how can a filter learn what junk is?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So you give it two piles of mail, good and junk. It counts how often each word shows up in each pile.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But one word alone is blunt. A filter that blocks the word click would also block good mail.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So it weighs many words at once, and treats losing a good mail as worse than letting junk through.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But spammers pad their junk with random good words.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it ignores the filler and looks only at the fifteen most telling words.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But spammers keep changing tricks, like swapping letters for numbers.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So it keeps learning. When you mark a mail as junk, its junk pile grows.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building the first webcam.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "It counts which words show up in junk and in good mail, then weighs the most telling ones in a new mail.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Years ago, Paul Graham tried one on his own mail. In one month, only four of about 1,750 junk mails got through.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a spam filter yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "And your uncle's good morning pictures still get through.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 74.97,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/209",
+   "mix_lines_off": [
+    "L 4 1 diff  | But one word alone is blunt. A filter that blocks the word click would also block good man.",
+    "L 5 1 diff  | So it weighs many words at once, and treats losing a good male as worse than letting junk through.",
+    "L 7 1 diff  | So it ignores the filler and looks only at the 15 most telling words.",
+    "L 9 1 diff  | So it keeps learning. When you mark a male as junk, its junk pile grows.",
+    "L12 1 diff  | Years ago, Paul Graham tried one on his own mail. In one month, only four of about 1,750 junk mail got through."
+   ],
+   "size_mb": 11.2,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "إيميلك يعرف رسالة مزعجة ما شافها من قبل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "بس القواعد تفشل، لأن المزعج يغيّر كلمة. كيف يتعلم الفلتر وش المزعج؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فنعطيه كومتين، سليمة ومزعجة، ويعدّ كم مرة تطلع كل كلمة في كل كومة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الكلمة الوحدة ما تكفي. منع كلمة اضغط يمنع رسائل سليمة بعد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيوزن كلمات كثيرة مع بعض، وخسارة رسالة سليمة أسوأ من مرور مزعجة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس المزعجين يحشون رسائلهم بكلمات عادية عشوائية.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فيتجاهل الحشو، عشان يشوف بس أقوى خمس عشرة كلمة تدل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس المزعجين يغيّرون حيلهم، مثل تبديل الحروف بأرقام.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فيظل يتعلم، وكل رسالة مزعجة تكبّر كومة المزعج.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني أول كاميرا ويب.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "يعدّ الكلمات في كومتين، ويوزن أقواها في رسالة جديدة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "قبل سنين، جرّب بول غراهام فلتر على بريده. في شهر مرّت أربع رسائل بس من حوالي ألف وسبعمية وخمسين.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت فلتر الرسائل المزعجة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وصور صباح الخير من عمك لسا تمر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 77.3,
+   "lufs": -14.0,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.0,
+   "cover": true
+  }
+ }
+}

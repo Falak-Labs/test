@@ -1,0 +1,5 @@
+# Yallah Say wheel 80: the three English answers both dialects share.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+E | a1 | To the train station, please.
+E | a2 | I have a headache.
+E | a3 | I want to open an account.

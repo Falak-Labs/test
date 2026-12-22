@@ -1,0 +1,9 @@
+# Yallah Say, episode 91 (pa): five phrases, quiz, hard word (Where is the bathroom, please?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | بالمَطعم بِدّك الحَمّام؟ كيف بِتِسأل؟
+T | p01t | قول مَعي شْوَيّ شْوَيّ:
+T | p02t | هَسّا بسُرعة!
+T | p03t | كمان مَرّة!
+T | p04t | مع شبابَك، قول بَس:
+T | p05t | رَح يرُدّلَك:
+T | o1 | الجاية رقم اتنين: كيف بِتُطلب الحِساب. تابْعونا!

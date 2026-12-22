@@ -1,0 +1,7 @@
+popbag_ar_sa: 76.94s, 2308 frames
+cover out/popbag_ar_sa/cover.png: ['كيس فشار'] (frame 0 of the video)
+video done in 335s
+audio done
+final out/popbag_ar_sa/popbag_ar_sa_final.mp4
+QA  duration 76.93s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2308
+QA sheet out/popbag_ar_sa/qa_sheet.png

@@ -1,0 +1,1133 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 69.022,
+ "words": 202,
+ "words_per_sec": 2.93,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.018,
+   "text": "A hearing aid whistles for the same reason a wedding microphone squeals.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.064
+    },
+    {
+     "w": "hearing",
+     "start": 0.144,
+     "end": 0.464
+    },
+    {
+     "w": "aid",
+     "start": 0.584,
+     "end": 0.704
+    },
+    {
+     "w": "whistles",
+     "start": 0.784,
+     "end": 1.184
+    },
+    {
+     "w": "for",
+     "start": 1.264,
+     "end": 1.344
+    },
+    {
+     "w": "the",
+     "start": 1.424,
+     "end": 1.504
+    },
+    {
+     "w": "same",
+     "start": 1.584,
+     "end": 1.744
+    },
+    {
+     "w": "reason",
+     "start": 1.824,
+     "end": 2.144
+    },
+    {
+     "w": "a",
+     "start": 2.224,
+     "end": 2.304
+    },
+    {
+     "w": "wedding",
+     "start": 2.384,
+     "end": 2.624
+    },
+    {
+     "w": "microphone",
+     "start": 2.704,
+     "end": 3.184
+    },
+    {
+     "w": "squeals.",
+     "start": 3.264,
+     "end": 4.144
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.368,
+   "end": 8.529,
+   "text": "Its sound leaks from your ear into its microphone. How do you stop that?",
+   "words": [
+    {
+     "w": "Its",
+     "start": 4.368,
+     "end": 4.607
+    },
+    {
+     "w": "sound",
+     "start": 4.687,
+     "end": 5.007
+    },
+    {
+     "w": "leaks",
+     "start": 5.087,
+     "end": 5.327
+    },
+    {
+     "w": "from",
+     "start": 5.407,
+     "end": 5.487
+    },
+    {
+     "w": "your",
+     "start": 5.567,
+     "end": 5.727
+    },
+    {
+     "w": "ear",
+     "start": 5.807,
+     "end": 6.047
+    },
+    {
+     "w": "into",
+     "start": 6.127,
+     "end": 6.287
+    },
+    {
+     "w": "its",
+     "start": 6.367,
+     "end": 6.527
+    },
+    {
+     "w": "microphone.",
+     "start": 6.687,
+     "end": 7.298
+    },
+    {
+     "w": "How",
+     "start": 7.497,
+     "end": 7.577
+    },
+    {
+     "w": "do",
+     "start": 7.657,
+     "end": 7.697
+    },
+    {
+     "w": "you",
+     "start": 7.737,
+     "end": 7.817
+    },
+    {
+     "w": "stop",
+     "start": 7.897,
+     "end": 8.137
+    },
+    {
+     "w": "that?",
+     "start": 8.217,
+     "end": 8.697
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.879,
+   "end": 15.878,
+   "text": "So the aid must keep its sound in the ear. A snug fit and a small vent of the right size let less sound out.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.879,
+     "end": 9.109
+    },
+    {
+     "w": "the",
+     "start": 9.349,
+     "end": 9.429
+    },
+    {
+     "w": "aid",
+     "start": 9.509,
+     "end": 9.749
+    },
+    {
+     "w": "must",
+     "start": 9.829,
+     "end": 9.989
+    },
+    {
+     "w": "keep",
+     "start": 10.069,
+     "end": 10.229
+    },
+    {
+     "w": "its",
+     "start": 10.309,
+     "end": 10.469
+    },
+    {
+     "w": "sound",
+     "start": 10.549,
+     "end": 10.869
+    },
+    {
+     "w": "in",
+     "start": 10.909,
+     "end": 10.949
+    },
+    {
+     "w": "the",
+     "start": 11.029,
+     "end": 11.109
+    },
+    {
+     "w": "ear.",
+     "start": 11.189,
+     "end": 11.609
+    },
+    {
+     "w": "A",
+     "start": 11.709,
+     "end": 11.869
+    },
+    {
+     "w": "snug",
+     "start": 11.949,
+     "end": 12.189
+    },
+    {
+     "w": "fit",
+     "start": 12.269,
+     "end": 12.589
+    },
+    {
+     "w": "and",
+     "start": 12.629,
+     "end": 12.669
+    },
+    {
+     "w": "a",
+     "start": 12.749,
+     "end": 12.789
+    },
+    {
+     "w": "small",
+     "start": 12.829,
+     "end": 13.149
+    },
+    {
+     "w": "vent",
+     "start": 13.229,
+     "end": 13.469
+    },
+    {
+     "w": "of",
+     "start": 13.509,
+     "end": 13.549
+    },
+    {
+     "w": "the",
+     "start": 13.629,
+     "end": 13.669
+    },
+    {
+     "w": "right",
+     "start": 13.709,
+     "end": 13.949
+    },
+    {
+     "w": "size",
+     "start": 14.029,
+     "end": 14.429
+    },
+    {
+     "w": "let",
+     "start": 14.509,
+     "end": 14.749
+    },
+    {
+     "w": "less",
+     "start": 14.829,
+     "end": 15.069
+    },
+    {
+     "w": "sound",
+     "start": 15.229,
+     "end": 15.389
+    },
+    {
+     "w": "out.",
+     "start": 15.469,
+     "end": 16.029
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.228,
+   "end": 22.38,
+   "text": "But ears change and wax builds up. Turning the volume down stops the leak, but then you hear less.",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.228,
+     "end": 16.38
+    },
+    {
+     "w": "ears",
+     "start": 16.46,
+     "end": 16.78
+    },
+    {
+     "w": "change",
+     "start": 16.86,
+     "end": 17.34
+    },
+    {
+     "w": "and",
+     "start": 17.5,
+     "end": 17.74
+    },
+    {
+     "w": "wax",
+     "start": 17.82,
+     "end": 18.14
+    },
+    {
+     "w": "builds",
+     "start": 18.26,
+     "end": 18.42
+    },
+    {
+     "w": "up.",
+     "start": 18.46,
+     "end": 18.818
+    },
+    {
+     "w": "Turning",
+     "start": 18.96,
+     "end": 19.2
+    },
+    {
+     "w": "the",
+     "start": 19.24,
+     "end": 19.28
+    },
+    {
+     "w": "volume",
+     "start": 19.36,
+     "end": 19.68
+    },
+    {
+     "w": "down",
+     "start": 19.76,
+     "end": 20.0
+    },
+    {
+     "w": "stops",
+     "start": 20.08,
+     "end": 20.4
+    },
+    {
+     "w": "the",
+     "start": 20.44,
+     "end": 20.48
+    },
+    {
+     "w": "leak,",
+     "start": 20.56,
+     "end": 21.04
+    },
+    {
+     "w": "but",
+     "start": 21.16,
+     "end": 21.28
+    },
+    {
+     "w": "then",
+     "start": 21.36,
+     "end": 21.44
+    },
+    {
+     "w": "you",
+     "start": 21.52,
+     "end": 21.6
+    },
+    {
+     "w": "hear",
+     "start": 21.68,
+     "end": 21.84
+    },
+    {
+     "w": "less.",
+     "start": 21.92,
+     "end": 22.48
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 22.73,
+   "end": 27.463,
+   "text": "So a chip listens for the whistle and takes it out. This began around 1990.",
+   "words": [
+    {
+     "w": "So",
+     "start": 22.73,
+     "end": 22.958
+    },
+    {
+     "w": "a",
+     "start": 23.118,
+     "end": 23.198
+    },
+    {
+     "w": "chip",
+     "start": 23.278,
+     "end": 23.518
+    },
+    {
+     "w": "listens",
+     "start": 23.598,
+     "end": 23.998
+    },
+    {
+     "w": "for",
+     "start": 24.038,
+     "end": 24.078
+    },
+    {
+     "w": "the",
+     "start": 24.158,
+     "end": 24.198
+    },
+    {
+     "w": "whistle",
+     "start": 24.238,
+     "end": 24.638
+    },
+    {
+     "w": "and",
+     "start": 24.718,
+     "end": 24.798
+    },
+    {
+     "w": "takes",
+     "start": 24.878,
+     "end": 25.038
+    },
+    {
+     "w": "it",
+     "start": 25.118,
+     "end": 25.198
+    },
+    {
+     "w": "out.",
+     "start": 25.358,
+     "end": 25.58
+    },
+    {
+     "w": "This",
+     "start": 25.718,
+     "end": 25.798
+    },
+    {
+     "w": "began",
+     "start": 25.878,
+     "end": 26.198
+    },
+    {
+     "w": "around",
+     "start": 26.358,
+     "end": 26.518
+    },
+    {
+     "w": "1990.",
+     "start": 26.598,
+     "end": 27.638
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.813,
+   "end": 31.563,
+   "text": "But some people need a loud aid, and a louder aid whistles sooner.",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.813,
+     "end": 27.956
+    },
+    {
+     "w": "some",
+     "start": 28.036,
+     "end": 28.196
+    },
+    {
+     "w": "people",
+     "start": 28.276,
+     "end": 28.516
+    },
+    {
+     "w": "need",
+     "start": 28.676,
+     "end": 28.836
+    },
+    {
+     "w": "a",
+     "start": 28.916,
+     "end": 28.956
+    },
+    {
+     "w": "loud",
+     "start": 28.996,
+     "end": 29.236
+    },
+    {
+     "w": "aid,",
+     "start": 29.316,
+     "end": 29.716
+    },
+    {
+     "w": "and",
+     "start": 29.796,
+     "end": 29.876
+    },
+    {
+     "w": "a",
+     "start": 29.916,
+     "end": 29.956
+    },
+    {
+     "w": "louder",
+     "start": 30.036,
+     "end": 30.356
+    },
+    {
+     "w": "aid",
+     "start": 30.436,
+     "end": 30.596
+    },
+    {
+     "w": "whistles",
+     "start": 30.676,
+     "end": 31.076
+    },
+    {
+     "w": "sooner.",
+     "start": 31.156,
+     "end": 31.796
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.913,
+   "end": 36.139,
+   "text": "So with the chip, the aid can be louder before the whistle starts.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.913,
+     "end": 32.153
+    },
+    {
+     "w": "with",
+     "start": 32.393,
+     "end": 32.553
+    },
+    {
+     "w": "the",
+     "start": 32.593,
+     "end": 32.633
+    },
+    {
+     "w": "chip,",
+     "start": 32.793,
+     "end": 33.353
+    },
+    {
+     "w": "the",
+     "start": 33.433,
+     "end": 33.513
+    },
+    {
+     "w": "aid",
+     "start": 33.593,
+     "end": 33.753
+    },
+    {
+     "w": "can",
+     "start": 33.833,
+     "end": 33.913
+    },
+    {
+     "w": "be",
+     "start": 33.993,
+     "end": 34.073
+    },
+    {
+     "w": "louder",
+     "start": 34.233,
+     "end": 34.633
+    },
+    {
+     "w": "before",
+     "start": 34.833,
+     "end": 35.033
+    },
+    {
+     "w": "the",
+     "start": 35.113,
+     "end": 35.153
+    },
+    {
+     "w": "whistle",
+     "start": 35.193,
+     "end": 35.433
+    },
+    {
+     "w": "starts.",
+     "start": 35.513,
+     "end": 36.233
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.489,
+   "end": 39.849,
+   "text": "But a loose fit or wax can still bring the whistle back.",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.489,
+     "end": 36.649
+    },
+    {
+     "w": "a",
+     "start": 36.689,
+     "end": 36.729
+    },
+    {
+     "w": "loose",
+     "start": 36.809,
+     "end": 37.049
+    },
+    {
+     "w": "fit",
+     "start": 37.129,
+     "end": 37.369
+    },
+    {
+     "w": "or",
+     "start": 37.449,
+     "end": 37.529
+    },
+    {
+     "w": "wax",
+     "start": 37.689,
+     "end": 38.089
+    },
+    {
+     "w": "can",
+     "start": 38.169,
+     "end": 38.409
+    },
+    {
+     "w": "still",
+     "start": 38.529,
+     "end": 38.649
+    },
+    {
+     "w": "bring",
+     "start": 38.729,
+     "end": 38.889
+    },
+    {
+     "w": "the",
+     "start": 38.929,
+     "end": 38.969
+    },
+    {
+     "w": "whistle",
+     "start": 39.049,
+     "end": 39.289
+    },
+    {
+     "w": "back.",
+     "start": 39.369,
+     "end": 39.849
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 40.199,
+   "end": 44.679,
+   "text": "So check the simple things: wax, a loose fit, a worn tube.",
+   "words": [
+    {
+     "w": "So",
+     "start": 40.199,
+     "end": 40.359
+    },
+    {
+     "w": "check",
+     "start": 40.439,
+     "end": 40.599
+    },
+    {
+     "w": "the",
+     "start": 40.639,
+     "end": 40.679
+    },
+    {
+     "w": "simple",
+     "start": 40.759,
+     "end": 41.079
+    },
+    {
+     "w": "things:",
+     "start": 41.159,
+     "end": 41.879
+    },
+    {
+     "w": "wax,",
+     "start": 41.959,
+     "end": 42.599
+    },
+    {
+     "w": "a",
+     "start": 42.639,
+     "end": 42.679
+    },
+    {
+     "w": "loose",
+     "start": 42.759,
+     "end": 42.999
+    },
+    {
+     "w": "fit,",
+     "start": 43.079,
+     "end": 43.639
+    },
+    {
+     "w": "a",
+     "start": 43.679,
+     "end": 43.719
+    },
+    {
+     "w": "worn",
+     "start": 43.799,
+     "end": 44.039
+    },
+    {
+     "w": "tube.",
+     "start": 44.119,
+     "end": 44.759
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.029,
+   "end": 48.464,
+   "text": "Follow along, because next we are building a highlighter.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.029,
+     "end": 45.344
+    },
+    {
+     "w": "along,",
+     "start": 45.584,
+     "end": 45.984
+    },
+    {
+     "w": "because",
+     "start": 46.144,
+     "end": 46.304
+    },
+    {
+     "w": "next",
+     "start": 46.384,
+     "end": 46.784
+    },
+    {
+     "w": "we",
+     "start": 46.944,
+     "end": 47.024
+    },
+    {
+     "w": "are",
+     "start": 47.104,
+     "end": 47.184
+    },
+    {
+     "w": "building",
+     "start": 47.344,
+     "end": 47.504
+    },
+    {
+     "w": "a",
+     "start": 47.584,
+     "end": 47.664
+    },
+    {
+     "w": "highlighter.",
+     "start": 47.744,
+     "end": 48.544
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 48.814,
+   "end": 53.799,
+   "text": "A hearing aid stops its whistle by keeping the sound in, and taking the whistle out.",
+   "words": [
+    {
+     "w": "A",
+     "start": 48.814,
+     "end": 48.888
+    },
+    {
+     "w": "hearing",
+     "start": 48.968,
+     "end": 49.208
+    },
+    {
+     "w": "aid",
+     "start": 49.288,
+     "end": 49.448
+    },
+    {
+     "w": "stops",
+     "start": 49.528,
+     "end": 49.848
+    },
+    {
+     "w": "its",
+     "start": 49.928,
+     "end": 50.008
+    },
+    {
+     "w": "whistle",
+     "start": 50.088,
+     "end": 50.408
+    },
+    {
+     "w": "by",
+     "start": 50.488,
+     "end": 50.648
+    },
+    {
+     "w": "keeping",
+     "start": 50.728,
+     "end": 50.968
+    },
+    {
+     "w": "the",
+     "start": 51.008,
+     "end": 51.048
+    },
+    {
+     "w": "sound",
+     "start": 51.128,
+     "end": 51.368
+    },
+    {
+     "w": "in,",
+     "start": 51.528,
+     "end": 52.008
+    },
+    {
+     "w": "and",
+     "start": 52.168,
+     "end": 52.328
+    },
+    {
+     "w": "taking",
+     "start": 52.568,
+     "end": 52.888
+    },
+    {
+     "w": "the",
+     "start": 52.928,
+     "end": 52.968
+    },
+    {
+     "w": "whistle",
+     "start": 53.008,
+     "end": 53.288
+    },
+    {
+     "w": "out.",
+     "start": 53.448,
+     "end": 53.928
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.149,
+   "end": 61.266,
+   "text": "The first electric aid, in 1898, needed a six-volt battery in a rubber case. It was very bulky.",
+   "words": [
+    {
+     "w": "The",
+     "start": 54.149,
+     "end": 54.279
+    },
+    {
+     "w": "first",
+     "start": 54.359,
+     "end": 54.599
+    },
+    {
+     "w": "electric",
+     "start": 54.679,
+     "end": 55.079
+    },
+    {
+     "w": "aid,",
+     "start": 55.159,
+     "end": 55.559
+    },
+    {
+     "w": "in",
+     "start": 55.639,
+     "end": 55.799
+    },
+    {
+     "w": "1898,",
+     "start": 55.879,
+     "end": 57.069
+    },
+    {
+     "w": "needed",
+     "start": 57.149,
+     "end": 57.389
+    },
+    {
+     "w": "a",
+     "start": 57.469,
+     "end": 57.549
+    },
+    {
+     "w": "six-volt",
+     "start": 57.629,
+     "end": 58.109
+    },
+    {
+     "w": "battery",
+     "start": 58.189,
+     "end": 58.589
+    },
+    {
+     "w": "in",
+     "start": 58.669,
+     "end": 58.749
+    },
+    {
+     "w": "a",
+     "start": 58.789,
+     "end": 58.829
+    },
+    {
+     "w": "rubber",
+     "start": 58.909,
+     "end": 59.149
+    },
+    {
+     "w": "case.",
+     "start": 59.229,
+     "end": 59.919
+    },
+    {
+     "w": "It",
+     "start": 59.959,
+     "end": 59.999
+    },
+    {
+     "w": "was",
+     "start": 60.159,
+     "end": 60.319
+    },
+    {
+     "w": "very",
+     "start": 60.399,
+     "end": 60.719
+    },
+    {
+     "w": "bulky.",
+     "start": 60.799,
+     "end": 61.439
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 61.616,
+   "end": 64.582,
+   "text": "And congrats, you just built a hearing aid yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 61.616,
+     "end": 61.776
+    },
+    {
+     "w": "congrats,",
+     "start": 61.856,
+     "end": 62.736
+    },
+    {
+     "w": "you",
+     "start": 62.816,
+     "end": 62.896
+    },
+    {
+     "w": "just",
+     "start": 62.976,
+     "end": 63.136
+    },
+    {
+     "w": "built",
+     "start": 63.256,
+     "end": 63.376
+    },
+    {
+     "w": "a",
+     "start": 63.416,
+     "end": 63.456
+    },
+    {
+     "w": "hearing",
+     "start": 63.496,
+     "end": 63.776
+    },
+    {
+     "w": "aid",
+     "start": 63.856,
+     "end": 63.936
+    },
+    {
+     "w": "yourself.",
+     "start": 64.016,
+     "end": 64.736
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 64.932,
+   "end": 69.022,
+   "text": "And now you know why the wedding DJ keeps the microphone away from the speaker.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.932,
+     "end": 65.088
+    },
+    {
+     "w": "now",
+     "start": 65.208,
+     "end": 65.328
+    },
+    {
+     "w": "you",
+     "start": 65.408,
+     "end": 65.488
+    },
+    {
+     "w": "know",
+     "start": 65.568,
+     "end": 65.648
+    },
+    {
+     "w": "why",
+     "start": 65.728,
+     "end": 65.808
+    },
+    {
+     "w": "the",
+     "start": 65.888,
+     "end": 65.928
+    },
+    {
+     "w": "wedding",
+     "start": 65.968,
+     "end": 66.208
+    },
+    {
+     "w": "DJ",
+     "start": 66.288,
+     "end": 66.688
+    },
+    {
+     "w": "keeps",
+     "start": 66.728,
+     "end": 66.928
+    },
+    {
+     "w": "the",
+     "start": 67.008,
+     "end": 67.048
+    },
+    {
+     "w": "microphone",
+     "start": 67.088,
+     "end": 67.648
+    },
+    {
+     "w": "away",
+     "start": 67.728,
+     "end": 68.128
+    },
+    {
+     "w": "from",
+     "start": 68.208,
+     "end": 68.288
+    },
+    {
+     "w": "the",
+     "start": 68.328,
+     "end": 68.368
+    },
+    {
+     "w": "speaker.",
+     "start": 68.448,
+     "end": 69.168
+    }
+   ]
+  }
+ ]
+}

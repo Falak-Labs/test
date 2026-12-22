@@ -1,0 +1,124 @@
+{
+ "episode": "kids50",
+ "status": "ok",
+ "error": null,
+ "model": "eleven_v4",
+ "models_available": [
+  "eleven_v4",
+  "eleven_v4_turbo",
+  "eleven_v3",
+  "eleven_v3_conversational",
+  "eleven_multilingual_v2",
+  "eleven_flash_v2_5",
+  "eleven_turbo_v2_5",
+  "eleven_turbo_v2",
+  "eleven_flash_v2",
+  "eleven_storytel_v2"
+ ],
+ "requested_characters": 162,
+ "recorded_this_run": [
+  "p01k",
+  "p02k",
+  "p03k",
+  "p04k",
+  "p05k",
+  "w5",
+  "v1",
+  "Lw",
+  "Asl",
+  "Lsl"
+ ],
+ "notes": [],
+ "lines": [
+  {
+   "id": "p01k",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "It is getting cold.",
+   "characters": 19,
+   "model": "eleven_v4",
+   "seconds": 1.84
+  },
+  {
+   "id": "p02k",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "I love the leaves.",
+   "characters": 18,
+   "model": "eleven_v4",
+   "seconds": 1.92
+  },
+  {
+   "id": "p03k",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "Let's go for a walk.",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 1.52
+  },
+  {
+   "id": "p04k",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "Look at the colours!",
+   "characters": 20,
+   "model": "eleven_v4",
+   "seconds": 1.84
+  },
+  {
+   "id": "p05k",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "What a beautiful day!",
+   "characters": 21,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  },
+  {
+   "id": "w5",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "Autumn!",
+   "characters": 7,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "v1",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "Autumn is my favourite season.",
+   "characters": 30,
+   "model": "eleven_v4",
+   "seconds": 2.56
+  },
+  {
+   "id": "Lw",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "Autumn!",
+   "characters": 7,
+   "model": "eleven_v4",
+   "seconds": 0.96
+  },
+  {
+   "id": "Asl",
+   "speaker": "A",
+   "voice": "tJHJUEHzOkMoPmJJ5jo2",
+   "text": "Aw... tum.",
+   "characters": 10,
+   "model": "eleven_v4",
+   "seconds": 2.0
+  },
+  {
+   "id": "Lsl",
+   "speaker": "L",
+   "voice": "Nggzl2QAXh3OijoXD116",
+   "text": "Aw... tum.",
+   "characters": 10,
+   "model": "eleven_v4",
+   "seconds": 2.08
+  }
+ ]
+}

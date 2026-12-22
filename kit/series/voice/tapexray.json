@@ -1,0 +1,1133 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 70.297,
+ "words": 202,
+ "words_per_sec": 2.87,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.739,
+   "text": "Peel a roll of sticky tape in a vacuum and it flashes X-rays.",
+   "words": [
+    {
+     "w": "Peel",
+     "start": 0.0,
+     "end": 0.229
+    },
+    {
+     "w": "a",
+     "start": 0.309,
+     "end": 0.349
+    },
+    {
+     "w": "roll",
+     "start": 0.389,
+     "end": 0.549
+    },
+    {
+     "w": "of",
+     "start": 0.629,
+     "end": 0.709
+    },
+    {
+     "w": "sticky",
+     "start": 0.789,
+     "end": 1.029
+    },
+    {
+     "w": "tape",
+     "start": 1.109,
+     "end": 1.349
+    },
+    {
+     "w": "in",
+     "start": 1.389,
+     "end": 1.429
+    },
+    {
+     "w": "a",
+     "start": 1.469,
+     "end": 1.509
+    },
+    {
+     "w": "vacuum",
+     "start": 1.589,
+     "end": 2.149
+    },
+    {
+     "w": "and",
+     "start": 2.229,
+     "end": 2.309
+    },
+    {
+     "w": "it",
+     "start": 2.389,
+     "end": 2.469
+    },
+    {
+     "w": "flashes",
+     "start": 2.509,
+     "end": 2.949
+    },
+    {
+     "w": "X-rays.",
+     "start": 3.029,
+     "end": 3.909
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.089,
+   "end": 7.918,
+   "text": "But tape is just plastic and glue. How can it make X-rays?",
+   "words": [
+    {
+     "w": "But",
+     "start": 4.089,
+     "end": 4.329
+    },
+    {
+     "w": "tape",
+     "start": 4.409,
+     "end": 4.649
+    },
+    {
+     "w": "is",
+     "start": 4.729,
+     "end": 4.809
+    },
+    {
+     "w": "just",
+     "start": 4.889,
+     "end": 5.049
+    },
+    {
+     "w": "plastic",
+     "start": 5.129,
+     "end": 5.609
+    },
+    {
+     "w": "and",
+     "start": 5.649,
+     "end": 5.689
+    },
+    {
+     "w": "glue.",
+     "start": 5.849,
+     "end": 6.529
+    },
+    {
+     "w": "How",
+     "start": 6.609,
+     "end": 6.689
+    },
+    {
+     "w": "can",
+     "start": 6.769,
+     "end": 6.849
+    },
+    {
+     "w": "it",
+     "start": 6.889,
+     "end": 6.929
+    },
+    {
+     "w": "make",
+     "start": 7.009,
+     "end": 7.169
+    },
+    {
+     "w": "X-rays?",
+     "start": 7.249,
+     "end": 8.049
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.268,
+   "end": 15.699,
+   "text": "So look at the peel. Electrons, tiny bits of electricity, jump from the roll to the sticky side, giving off X-rays.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.268,
+     "end": 8.489
+    },
+    {
+     "w": "look",
+     "start": 8.649,
+     "end": 8.809
+    },
+    {
+     "w": "at",
+     "start": 8.849,
+     "end": 8.889
+    },
+    {
+     "w": "the",
+     "start": 8.929,
+     "end": 8.969
+    },
+    {
+     "w": "peel.",
+     "start": 9.049,
+     "end": 9.608
+    },
+    {
+     "w": "Electrons,",
+     "start": 9.739,
+     "end": 10.699
+    },
+    {
+     "w": "tiny",
+     "start": 10.859,
+     "end": 11.019
+    },
+    {
+     "w": "bits",
+     "start": 11.099,
+     "end": 11.259
+    },
+    {
+     "w": "of",
+     "start": 11.299,
+     "end": 11.339
+    },
+    {
+     "w": "electricity,",
+     "start": 11.419,
+     "end": 12.299
+    },
+    {
+     "w": "jump",
+     "start": 12.379,
+     "end": 12.539
+    },
+    {
+     "w": "from",
+     "start": 12.619,
+     "end": 12.699
+    },
+    {
+     "w": "the",
+     "start": 12.779,
+     "end": 12.859
+    },
+    {
+     "w": "roll",
+     "start": 12.939,
+     "end": 13.179
+    },
+    {
+     "w": "to",
+     "start": 13.259,
+     "end": 13.339
+    },
+    {
+     "w": "the",
+     "start": 13.379,
+     "end": 13.419
+    },
+    {
+     "w": "sticky",
+     "start": 13.499,
+     "end": 13.819
+    },
+    {
+     "w": "side,",
+     "start": 13.899,
+     "end": 14.379
+    },
+    {
+     "w": "giving",
+     "start": 14.459,
+     "end": 14.619
+    },
+    {
+     "w": "off",
+     "start": 14.699,
+     "end": 14.939
+    },
+    {
+     "w": "X-rays.",
+     "start": 15.019,
+     "end": 15.819
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.049,
+   "end": 20.441,
+   "text": "But a steady pull should give a steady glow. Why does the tape flash?",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.049,
+     "end": 16.209
+    },
+    {
+     "w": "a",
+     "start": 16.249,
+     "end": 16.289
+    },
+    {
+     "w": "steady",
+     "start": 16.369,
+     "end": 16.689
+    },
+    {
+     "w": "pull",
+     "start": 16.769,
+     "end": 17.169
+    },
+    {
+     "w": "should",
+     "start": 17.249,
+     "end": 17.489
+    },
+    {
+     "w": "give",
+     "start": 17.569,
+     "end": 17.649
+    },
+    {
+     "w": "a",
+     "start": 17.689,
+     "end": 17.729
+    },
+    {
+     "w": "steady",
+     "start": 17.809,
+     "end": 18.129
+    },
+    {
+     "w": "glow.",
+     "start": 18.209,
+     "end": 18.789
+    },
+    {
+     "w": "Why",
+     "start": 18.909,
+     "end": 19.069
+    },
+    {
+     "w": "does",
+     "start": 19.149,
+     "end": 19.229
+    },
+    {
+     "w": "the",
+     "start": 19.309,
+     "end": 19.389
+    },
+    {
+     "w": "tape",
+     "start": 19.469,
+     "end": 19.709
+    },
+    {
+     "w": "flash?",
+     "start": 19.789,
+     "end": 20.589
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.791,
+   "end": 27.511,
+   "text": "So the tape sticks, then slips, again and again. Each slip sends a burst of electrons across.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.791,
+     "end": 20.951
+    },
+    {
+     "w": "the",
+     "start": 20.99,
+     "end": 21.03
+    },
+    {
+     "w": "tape",
+     "start": 21.111,
+     "end": 21.35
+    },
+    {
+     "w": "sticks,",
+     "start": 21.431,
+     "end": 22.231
+    },
+    {
+     "w": "then",
+     "start": 22.31,
+     "end": 22.391
+    },
+    {
+     "w": "slips,",
+     "start": 22.47,
+     "end": 23.26
+    },
+    {
+     "w": "again",
+     "start": 23.541,
+     "end": 23.821
+    },
+    {
+     "w": "and",
+     "start": 23.981,
+     "end": 24.06
+    },
+    {
+     "w": "again.",
+     "start": 24.3,
+     "end": 24.69
+    },
+    {
+     "w": "Each",
+     "start": 24.841,
+     "end": 25.08
+    },
+    {
+     "w": "slip",
+     "start": 25.16,
+     "end": 25.48
+    },
+    {
+     "w": "sends",
+     "start": 25.521,
+     "end": 25.72
+    },
+    {
+     "w": "a",
+     "start": 25.8,
+     "end": 25.88
+    },
+    {
+     "w": "burst",
+     "start": 26.041,
+     "end": 26.201
+    },
+    {
+     "w": "of",
+     "start": 26.24,
+     "end": 26.281
+    },
+    {
+     "w": "electrons",
+     "start": 26.44,
+     "end": 26.841
+    },
+    {
+     "w": "across.",
+     "start": 26.921,
+     "end": 27.641
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 27.861,
+   "end": 31.58,
+   "text": "But a flash that short is gone before you blink. How do you know?",
+   "words": [
+    {
+     "w": "But",
+     "start": 27.861,
+     "end": 27.99
+    },
+    {
+     "w": "a",
+     "start": 28.03,
+     "end": 28.07
+    },
+    {
+     "w": "flash",
+     "start": 28.15,
+     "end": 28.47
+    },
+    {
+     "w": "that",
+     "start": 28.55,
+     "end": 28.71
+    },
+    {
+     "w": "short",
+     "start": 28.87,
+     "end": 29.11
+    },
+    {
+     "w": "is",
+     "start": 29.19,
+     "end": 29.35
+    },
+    {
+     "w": "gone",
+     "start": 29.43,
+     "end": 29.67
+    },
+    {
+     "w": "before",
+     "start": 29.79,
+     "end": 29.91
+    },
+    {
+     "w": "you",
+     "start": 29.99,
+     "end": 30.07
+    },
+    {
+     "w": "blink.",
+     "start": 30.15,
+     "end": 30.671
+    },
+    {
+     "w": "How",
+     "start": 30.83,
+     "end": 30.91
+    },
+    {
+     "w": "do",
+     "start": 30.95,
+     "end": 30.99
+    },
+    {
+     "w": "you",
+     "start": 31.07,
+     "end": 31.15
+    },
+    {
+     "w": "know?",
+     "start": 31.31,
+     "end": 31.71
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.93,
+   "end": 36.467,
+   "text": "So the scientists used it. The flashes could take an X-ray picture of a finger.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.93,
+     "end": 32.166
+    },
+    {
+     "w": "the",
+     "start": 32.326,
+     "end": 32.406
+    },
+    {
+     "w": "scientists",
+     "start": 32.486,
+     "end": 33.046
+    },
+    {
+     "w": "used",
+     "start": 33.126,
+     "end": 33.286
+    },
+    {
+     "w": "it.",
+     "start": 33.366,
+     "end": 33.62
+    },
+    {
+     "w": "The",
+     "start": 33.756,
+     "end": 33.836
+    },
+    {
+     "w": "flashes",
+     "start": 33.916,
+     "end": 34.316
+    },
+    {
+     "w": "could",
+     "start": 34.396,
+     "end": 34.476
+    },
+    {
+     "w": "take",
+     "start": 34.556,
+     "end": 34.636
+    },
+    {
+     "w": "an",
+     "start": 34.716,
+     "end": 34.876
+    },
+    {
+     "w": "X-ray",
+     "start": 34.956,
+     "end": 35.276
+    },
+    {
+     "w": "picture",
+     "start": 35.356,
+     "end": 35.676
+    },
+    {
+     "w": "of",
+     "start": 35.756,
+     "end": 35.836
+    },
+    {
+     "w": "a",
+     "start": 35.889,
+     "end": 35.943
+    },
+    {
+     "w": "finger.",
+     "start": 35.996,
+     "end": 36.636
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.817,
+   "end": 40.963,
+   "text": "But in normal air, there are no X-rays. So where did they peel it?",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.817,
+     "end": 36.977
+    },
+    {
+     "w": "in",
+     "start": 37.057,
+     "end": 37.137
+    },
+    {
+     "w": "normal",
+     "start": 37.337,
+     "end": 37.537
+    },
+    {
+     "w": "air,",
+     "start": 37.697,
+     "end": 38.017
+    },
+    {
+     "w": "there",
+     "start": 38.097,
+     "end": 38.257
+    },
+    {
+     "w": "are",
+     "start": 38.337,
+     "end": 38.417
+    },
+    {
+     "w": "no",
+     "start": 38.497,
+     "end": 38.577
+    },
+    {
+     "w": "X-rays.",
+     "start": 38.657,
+     "end": 39.537
+    },
+    {
+     "w": "So",
+     "start": 39.657,
+     "end": 39.777
+    },
+    {
+     "w": "where",
+     "start": 40.017,
+     "end": 40.177
+    },
+    {
+     "w": "did",
+     "start": 40.217,
+     "end": 40.257
+    },
+    {
+     "w": "they",
+     "start": 40.337,
+     "end": 40.497
+    },
+    {
+     "w": "peel",
+     "start": 40.537,
+     "end": 40.737
+    },
+    {
+     "w": "it?",
+     "start": 40.817,
+     "end": 41.217
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.313,
+   "end": 47.136,
+   "text": "So the team peeled it in a vacuum, a chamber with the air pumped out. There, the X-rays showed up.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.313,
+     "end": 41.473
+    },
+    {
+     "w": "the",
+     "start": 41.553,
+     "end": 41.633
+    },
+    {
+     "w": "team",
+     "start": 41.793,
+     "end": 41.953
+    },
+    {
+     "w": "peeled",
+     "start": 42.033,
+     "end": 42.273
+    },
+    {
+     "w": "it",
+     "start": 42.353,
+     "end": 42.433
+    },
+    {
+     "w": "in",
+     "start": 42.473,
+     "end": 42.513
+    },
+    {
+     "w": "a",
+     "start": 42.593,
+     "end": 42.633
+    },
+    {
+     "w": "vacuum,",
+     "start": 42.673,
+     "end": 43.473
+    },
+    {
+     "w": "a",
+     "start": 43.553,
+     "end": 43.633
+    },
+    {
+     "w": "chamber",
+     "start": 43.673,
+     "end": 44.033
+    },
+    {
+     "w": "with",
+     "start": 44.113,
+     "end": 44.193
+    },
+    {
+     "w": "the",
+     "start": 44.273,
+     "end": 44.353
+    },
+    {
+     "w": "air",
+     "start": 44.473,
+     "end": 44.593
+    },
+    {
+     "w": "pumped",
+     "start": 44.673,
+     "end": 44.833
+    },
+    {
+     "w": "out.",
+     "start": 44.913,
+     "end": 45.373
+    },
+    {
+     "w": "There,",
+     "start": 45.613,
+     "end": 45.893
+    },
+    {
+     "w": "the",
+     "start": 45.933,
+     "end": 46.093
+    },
+    {
+     "w": "X-rays",
+     "start": 46.173,
+     "end": 46.573
+    },
+    {
+     "w": "showed",
+     "start": 46.653,
+     "end": 46.813
+    },
+    {
+     "w": "up.",
+     "start": 46.893,
+     "end": 47.293
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.486,
+   "end": 50.892,
+   "text": "Follow along, because next we are building a dash cam.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.486,
+     "end": 47.729
+    },
+    {
+     "w": "along,",
+     "start": 47.969,
+     "end": 48.369
+    },
+    {
+     "w": "because",
+     "start": 48.529,
+     "end": 48.689
+    },
+    {
+     "w": "next",
+     "start": 48.769,
+     "end": 49.169
+    },
+    {
+     "w": "we",
+     "start": 49.329,
+     "end": 49.409
+    },
+    {
+     "w": "are",
+     "start": 49.489,
+     "end": 49.569
+    },
+    {
+     "w": "building",
+     "start": 49.729,
+     "end": 49.889
+    },
+    {
+     "w": "a",
+     "start": 49.969,
+     "end": 50.049
+    },
+    {
+     "w": "dash",
+     "start": 50.129,
+     "end": 50.369
+    },
+    {
+     "w": "cam.",
+     "start": 50.449,
+     "end": 51.009
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.242,
+   "end": 54.923,
+   "text": "Tape makes X-rays because electrons jump across the peel.",
+   "words": [
+    {
+     "w": "Tape",
+     "start": 51.242,
+     "end": 51.535
+    },
+    {
+     "w": "makes",
+     "start": 51.615,
+     "end": 51.855
+    },
+    {
+     "w": "X-rays",
+     "start": 51.935,
+     "end": 52.495
+    },
+    {
+     "w": "because",
+     "start": 52.575,
+     "end": 52.815
+    },
+    {
+     "w": "electrons",
+     "start": 52.895,
+     "end": 53.535
+    },
+    {
+     "w": "jump",
+     "start": 53.695,
+     "end": 53.855
+    },
+    {
+     "w": "across",
+     "start": 53.935,
+     "end": 54.255
+    },
+    {
+     "w": "the",
+     "start": 54.335,
+     "end": 54.375
+    },
+    {
+     "w": "peel.",
+     "start": 54.415,
+     "end": 55.055
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 55.273,
+   "end": 61.847,
+   "text": "Each flash lasts about a billionth of a second. The first clear tape came in 1930, from Richard Drew.",
+   "words": [
+    {
+     "w": "Each",
+     "start": 55.273,
+     "end": 55.513
+    },
+    {
+     "w": "flash",
+     "start": 55.593,
+     "end": 55.993
+    },
+    {
+     "w": "lasts",
+     "start": 56.073,
+     "end": 56.393
+    },
+    {
+     "w": "about",
+     "start": 56.513,
+     "end": 56.633
+    },
+    {
+     "w": "a",
+     "start": 56.753,
+     "end": 56.873
+    },
+    {
+     "w": "billionth",
+     "start": 56.913,
+     "end": 57.353
+    },
+    {
+     "w": "of",
+     "start": 57.433,
+     "end": 57.473
+    },
+    {
+     "w": "a",
+     "start": 57.513,
+     "end": 57.593
+    },
+    {
+     "w": "second.",
+     "start": 57.673,
+     "end": 58.313
+    },
+    {
+     "w": "The",
+     "start": 58.393,
+     "end": 58.473
+    },
+    {
+     "w": "first",
+     "start": 58.593,
+     "end": 58.713
+    },
+    {
+     "w": "clear",
+     "start": 58.793,
+     "end": 59.033
+    },
+    {
+     "w": "tape",
+     "start": 59.113,
+     "end": 59.353
+    },
+    {
+     "w": "came",
+     "start": 59.433,
+     "end": 59.593
+    },
+    {
+     "w": "in",
+     "start": 59.673,
+     "end": 59.753
+    },
+    {
+     "w": "1930,",
+     "start": 59.793,
+     "end": 60.793
+    },
+    {
+     "w": "from",
+     "start": 60.873,
+     "end": 60.953
+    },
+    {
+     "w": "Richard",
+     "start": 61.033,
+     "end": 61.353
+    },
+    {
+     "w": "Drew.",
+     "start": 61.433,
+     "end": 61.993
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.197,
+   "end": 65.304,
+   "text": "And congrats, you just built sticky tape yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.197,
+     "end": 62.333
+    },
+    {
+     "w": "congrats,",
+     "start": 62.413,
+     "end": 63.293
+    },
+    {
+     "w": "you",
+     "start": 63.373,
+     "end": 63.533
+    },
+    {
+     "w": "just",
+     "start": 63.653,
+     "end": 63.773
+    },
+    {
+     "w": "built",
+     "start": 63.893,
+     "end": 64.013
+    },
+    {
+     "w": "sticky",
+     "start": 64.093,
+     "end": 64.413
+    },
+    {
+     "w": "tape",
+     "start": 64.533,
+     "end": 64.653
+    },
+    {
+     "w": "yourself.",
+     "start": 64.733,
+     "end": 65.453
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.654,
+   "end": 70.297,
+   "text": "And at your desk, it makes no X-rays. It only hides the end of the roll.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.654,
+     "end": 65.761
+    },
+    {
+     "w": "at",
+     "start": 65.841,
+     "end": 65.921
+    },
+    {
+     "w": "your",
+     "start": 66.001,
+     "end": 66.081
+    },
+    {
+     "w": "desk,",
+     "start": 66.321,
+     "end": 66.721
+    },
+    {
+     "w": "it",
+     "start": 66.801,
+     "end": 66.881
+    },
+    {
+     "w": "makes",
+     "start": 67.041,
+     "end": 67.201
+    },
+    {
+     "w": "no",
+     "start": 67.281,
+     "end": 67.441
+    },
+    {
+     "w": "X-rays.",
+     "start": 67.601,
+     "end": 68.401
+    },
+    {
+     "w": "It",
+     "start": 68.481,
+     "end": 68.561
+    },
+    {
+     "w": "only",
+     "start": 68.641,
+     "end": 68.881
+    },
+    {
+     "w": "hides",
+     "start": 68.961,
+     "end": 69.281
+    },
+    {
+     "w": "the",
+     "start": 69.361,
+     "end": 69.441
+    },
+    {
+     "w": "end",
+     "start": 69.521,
+     "end": 69.601
+    },
+    {
+     "w": "of",
+     "start": 69.641,
+     "end": 69.681
+    },
+    {
+     "w": "the",
+     "start": 69.761,
+     "end": 69.801
+    },
+    {
+     "w": "roll.",
+     "start": 69.841,
+     "end": 70.401
+    }
+   ]
+  }
+ ]
+}

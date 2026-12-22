@@ -1,0 +1,7 @@
+golfball_ar_sa: 74.98s, 2250 frames
+cover out/golfball_ar_sa/cover.png: ['كورة الجولف'] (frame 0 of the video)
+video done in 356s
+audio done
+final out/golfball_ar_sa/golfball_ar_sa_final.mp4
+QA  duration 75.00s  loudness -14.0 LUFS  true peak -2.2 dBFS  1080x1920 @ 30/1  frames 2250
+QA sheet out/golfball_ar_sa/qa_sheet.png

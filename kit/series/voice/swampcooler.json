@@ -1,0 +1,1183 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 69.612,
+ "words": 212,
+ "words_per_sec": 3.05,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 2.888,
+   "text": "Hot air blown through a wet pad comes out colder.",
+   "words": [
+    {
+     "w": "Hot",
+     "start": 0.0,
+     "end": 0.225
+    },
+    {
+     "w": "air",
+     "start": 0.305,
+     "end": 0.465
+    },
+    {
+     "w": "blown",
+     "start": 0.545,
+     "end": 0.865
+    },
+    {
+     "w": "through",
+     "start": 0.945,
+     "end": 1.025
+    },
+    {
+     "w": "a",
+     "start": 1.105,
+     "end": 1.145
+    },
+    {
+     "w": "wet",
+     "start": 1.185,
+     "end": 1.425
+    },
+    {
+     "w": "pad",
+     "start": 1.625,
+     "end": 1.825
+    },
+    {
+     "w": "comes",
+     "start": 1.905,
+     "end": 2.065
+    },
+    {
+     "w": "out",
+     "start": 2.145,
+     "end": 2.305
+    },
+    {
+     "w": "colder.",
+     "start": 2.345,
+     "end": 3.025
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.238,
+   "end": 8.366,
+   "text": "Air conditioners use a lot of power. So how can plain water cool a room?",
+   "words": [
+    {
+     "w": "Air",
+     "start": 3.238,
+     "end": 3.398
+    },
+    {
+     "w": "conditioners",
+     "start": 3.478,
+     "end": 4.038
+    },
+    {
+     "w": "use",
+     "start": 4.118,
+     "end": 4.278
+    },
+    {
+     "w": "a",
+     "start": 4.358,
+     "end": 4.438
+    },
+    {
+     "w": "lot",
+     "start": 4.598,
+     "end": 4.838
+    },
+    {
+     "w": "of",
+     "start": 4.918,
+     "end": 4.998
+    },
+    {
+     "w": "power.",
+     "start": 5.078,
+     "end": 5.788
+    },
+    {
+     "w": "So",
+     "start": 5.908,
+     "end": 6.028
+    },
+    {
+     "w": "how",
+     "start": 6.268,
+     "end": 6.348
+    },
+    {
+     "w": "can",
+     "start": 6.428,
+     "end": 6.588
+    },
+    {
+     "w": "plain",
+     "start": 6.668,
+     "end": 6.988
+    },
+    {
+     "w": "water",
+     "start": 7.148,
+     "end": 7.468
+    },
+    {
+     "w": "cool",
+     "start": 7.548,
+     "end": 7.788
+    },
+    {
+     "w": "a",
+     "start": 7.828,
+     "end": 7.868
+    },
+    {
+     "w": "room?",
+     "start": 7.948,
+     "end": 8.428
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.716,
+   "end": 13.631,
+   "text": "When water dries into the air, it takes heat with it, like wet skin in a breeze.",
+   "words": [
+    {
+     "w": "When",
+     "start": 8.716,
+     "end": 8.895
+    },
+    {
+     "w": "water",
+     "start": 8.975,
+     "end": 9.215
+    },
+    {
+     "w": "dries",
+     "start": 9.295,
+     "end": 9.615
+    },
+    {
+     "w": "into",
+     "start": 9.735,
+     "end": 9.855
+    },
+    {
+     "w": "the",
+     "start": 9.895,
+     "end": 9.935
+    },
+    {
+     "w": "air,",
+     "start": 10.095,
+     "end": 10.575
+    },
+    {
+     "w": "it",
+     "start": 10.655,
+     "end": 10.735
+    },
+    {
+     "w": "takes",
+     "start": 10.855,
+     "end": 10.975
+    },
+    {
+     "w": "heat",
+     "start": 11.055,
+     "end": 11.295
+    },
+    {
+     "w": "with",
+     "start": 11.375,
+     "end": 11.535
+    },
+    {
+     "w": "it,",
+     "start": 11.615,
+     "end": 11.915
+    },
+    {
+     "w": "like",
+     "start": 12.035,
+     "end": 12.155
+    },
+    {
+     "w": "wet",
+     "start": 12.235,
+     "end": 12.395
+    },
+    {
+     "w": "skin",
+     "start": 12.475,
+     "end": 12.795
+    },
+    {
+     "w": "in",
+     "start": 12.875,
+     "end": 12.955
+    },
+    {
+     "w": "a",
+     "start": 12.995,
+     "end": 13.035
+    },
+    {
+     "w": "breeze.",
+     "start": 13.075,
+     "end": 13.835
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.981,
+   "end": 18.523,
+   "text": "But a small puddle touches only a little air, so the air barely changes.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.981,
+     "end": 14.141
+    },
+    {
+     "w": "a",
+     "start": 14.181,
+     "end": 14.221
+    },
+    {
+     "w": "small",
+     "start": 14.301,
+     "end": 14.541
+    },
+    {
+     "w": "puddle",
+     "start": 14.621,
+     "end": 14.941
+    },
+    {
+     "w": "touches",
+     "start": 15.021,
+     "end": 15.421
+    },
+    {
+     "w": "only",
+     "start": 15.501,
+     "end": 15.741
+    },
+    {
+     "w": "a",
+     "start": 15.821,
+     "end": 15.901
+    },
+    {
+     "w": "little",
+     "start": 15.981,
+     "end": 16.141
+    },
+    {
+     "w": "air,",
+     "start": 16.221,
+     "end": 16.761
+    },
+    {
+     "w": "so",
+     "start": 16.841,
+     "end": 17.001
+    },
+    {
+     "w": "the",
+     "start": 17.041,
+     "end": 17.081
+    },
+    {
+     "w": "air",
+     "start": 17.161,
+     "end": 17.401
+    },
+    {
+     "w": "barely",
+     "start": 17.481,
+     "end": 17.801
+    },
+    {
+     "w": "changes.",
+     "start": 17.881,
+     "end": 18.681
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 18.873,
+   "end": 24.348,
+   "text": "So a fan pulls hot air through a wet pad, which spreads the water over a huge surface.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.873,
+     "end": 19.113
+    },
+    {
+     "w": "a",
+     "start": 19.273,
+     "end": 19.353
+    },
+    {
+     "w": "fan",
+     "start": 19.433,
+     "end": 19.673
+    },
+    {
+     "w": "pulls",
+     "start": 19.753,
+     "end": 20.033
+    },
+    {
+     "w": "hot",
+     "start": 20.073,
+     "end": 20.313
+    },
+    {
+     "w": "air",
+     "start": 20.393,
+     "end": 20.633
+    },
+    {
+     "w": "through",
+     "start": 20.713,
+     "end": 20.873
+    },
+    {
+     "w": "a",
+     "start": 20.913,
+     "end": 20.953
+    },
+    {
+     "w": "wet",
+     "start": 21.033,
+     "end": 21.193
+    },
+    {
+     "w": "pad,",
+     "start": 21.273,
+     "end": 21.753
+    },
+    {
+     "w": "which",
+     "start": 21.833,
+     "end": 21.913
+    },
+    {
+     "w": "spreads",
+     "start": 21.993,
+     "end": 22.313
+    },
+    {
+     "w": "the",
+     "start": 22.353,
+     "end": 22.393
+    },
+    {
+     "w": "water",
+     "start": 22.473,
+     "end": 22.793
+    },
+    {
+     "w": "over",
+     "start": 22.913,
+     "end": 23.033
+    },
+    {
+     "w": "a",
+     "start": 23.113,
+     "end": 23.193
+    },
+    {
+     "w": "huge",
+     "start": 23.273,
+     "end": 23.593
+    },
+    {
+     "w": "surface.",
+     "start": 23.673,
+     "end": 24.473
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 24.698,
+   "end": 28.068,
+   "text": "But the pad dries out, and then the cooling stops.",
+   "words": [
+    {
+     "w": "But",
+     "start": 24.698,
+     "end": 24.834
+    },
+    {
+     "w": "the",
+     "start": 24.874,
+     "end": 24.914
+    },
+    {
+     "w": "pad",
+     "start": 24.994,
+     "end": 25.234
+    },
+    {
+     "w": "dries",
+     "start": 25.314,
+     "end": 25.634
+    },
+    {
+     "w": "out,",
+     "start": 25.714,
+     "end": 26.274
+    },
+    {
+     "w": "and",
+     "start": 26.354,
+     "end": 26.434
+    },
+    {
+     "w": "then",
+     "start": 26.594,
+     "end": 26.754
+    },
+    {
+     "w": "the",
+     "start": 26.994,
+     "end": 27.034
+    },
+    {
+     "w": "cooling",
+     "start": 27.074,
+     "end": 27.394
+    },
+    {
+     "w": "stops.",
+     "start": 27.474,
+     "end": 28.194
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 28.418,
+   "end": 32.404,
+   "text": "So a small pump lifts water from a tray and keeps the pad wet.",
+   "words": [
+    {
+     "w": "So",
+     "start": 28.418,
+     "end": 28.561
+    },
+    {
+     "w": "a",
+     "start": 28.641,
+     "end": 28.721
+    },
+    {
+     "w": "small",
+     "start": 28.801,
+     "end": 29.041
+    },
+    {
+     "w": "pump",
+     "start": 29.201,
+     "end": 29.441
+    },
+    {
+     "w": "lifts",
+     "start": 29.601,
+     "end": 29.921
+    },
+    {
+     "w": "water",
+     "start": 30.001,
+     "end": 30.241
+    },
+    {
+     "w": "from",
+     "start": 30.321,
+     "end": 30.401
+    },
+    {
+     "w": "a",
+     "start": 30.481,
+     "end": 30.561
+    },
+    {
+     "w": "tray",
+     "start": 30.641,
+     "end": 31.041
+    },
+    {
+     "w": "and",
+     "start": 31.121,
+     "end": 31.201
+    },
+    {
+     "w": "keeps",
+     "start": 31.281,
+     "end": 31.521
+    },
+    {
+     "w": "the",
+     "start": 31.561,
+     "end": 31.601
+    },
+    {
+     "w": "pad",
+     "start": 31.681,
+     "end": 31.921
+    },
+    {
+     "w": "wet.",
+     "start": 32.001,
+     "end": 32.561
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 32.754,
+   "end": 38.07,
+   "text": "But the cooled air carries that water with it. If the room fills up, no more water can dry.",
+   "words": [
+    {
+     "w": "But",
+     "start": 32.754,
+     "end": 32.887
+    },
+    {
+     "w": "the",
+     "start": 32.967,
+     "end": 33.047
+    },
+    {
+     "w": "cooled",
+     "start": 33.127,
+     "end": 33.367
+    },
+    {
+     "w": "air",
+     "start": 33.447,
+     "end": 33.687
+    },
+    {
+     "w": "carries",
+     "start": 33.767,
+     "end": 34.167
+    },
+    {
+     "w": "that",
+     "start": 34.247,
+     "end": 34.327
+    },
+    {
+     "w": "water",
+     "start": 34.407,
+     "end": 34.647
+    },
+    {
+     "w": "with",
+     "start": 34.727,
+     "end": 34.887
+    },
+    {
+     "w": "it.",
+     "start": 35.007,
+     "end": 35.337
+    },
+    {
+     "w": "If",
+     "start": 35.417,
+     "end": 35.497
+    },
+    {
+     "w": "the",
+     "start": 35.537,
+     "end": 35.577
+    },
+    {
+     "w": "room",
+     "start": 35.697,
+     "end": 35.817
+    },
+    {
+     "w": "fills",
+     "start": 35.897,
+     "end": 36.137
+    },
+    {
+     "w": "up,",
+     "start": 36.217,
+     "end": 36.617
+    },
+    {
+     "w": "no",
+     "start": 36.697,
+     "end": 36.777
+    },
+    {
+     "w": "more",
+     "start": 36.857,
+     "end": 37.017
+    },
+    {
+     "w": "water",
+     "start": 37.097,
+     "end": 37.337
+    },
+    {
+     "w": "can",
+     "start": 37.417,
+     "end": 37.497
+    },
+    {
+     "w": "dry.",
+     "start": 37.577,
+     "end": 38.217
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 38.42,
+   "end": 41.957,
+   "text": "So you crack a window open, and the wet air has a way out.",
+   "words": [
+    {
+     "w": "So",
+     "start": 38.42,
+     "end": 38.66
+    },
+    {
+     "w": "you",
+     "start": 38.82,
+     "end": 38.98
+    },
+    {
+     "w": "crack",
+     "start": 39.02,
+     "end": 39.22
+    },
+    {
+     "w": "a",
+     "start": 39.3,
+     "end": 39.34
+    },
+    {
+     "w": "window",
+     "start": 39.38,
+     "end": 39.62
+    },
+    {
+     "w": "open,",
+     "start": 39.7,
+     "end": 40.18
+    },
+    {
+     "w": "and",
+     "start": 40.26,
+     "end": 40.34
+    },
+    {
+     "w": "the",
+     "start": 40.38,
+     "end": 40.42
+    },
+    {
+     "w": "wet",
+     "start": 40.5,
+     "end": 40.66
+    },
+    {
+     "w": "air",
+     "start": 40.74,
+     "end": 40.98
+    },
+    {
+     "w": "has",
+     "start": 41.06,
+     "end": 41.22
+    },
+    {
+     "w": "a",
+     "start": 41.26,
+     "end": 41.3
+    },
+    {
+     "w": "way",
+     "start": 41.38,
+     "end": 41.46
+    },
+    {
+     "w": "out.",
+     "start": 41.54,
+     "end": 42.1
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 42.307,
+   "end": 45.795,
+   "text": "Follow along, because next we are building a car battery.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 42.307,
+     "end": 42.579
+    },
+    {
+     "w": "along,",
+     "start": 42.819,
+     "end": 43.219
+    },
+    {
+     "w": "because",
+     "start": 43.379,
+     "end": 43.539
+    },
+    {
+     "w": "next",
+     "start": 43.619,
+     "end": 44.019
+    },
+    {
+     "w": "we",
+     "start": 44.179,
+     "end": 44.259
+    },
+    {
+     "w": "are",
+     "start": 44.339,
+     "end": 44.419
+    },
+    {
+     "w": "building",
+     "start": 44.579,
+     "end": 44.739
+    },
+    {
+     "w": "a",
+     "start": 44.819,
+     "end": 44.899
+    },
+    {
+     "w": "car",
+     "start": 44.979,
+     "end": 45.219
+    },
+    {
+     "w": "battery.",
+     "start": 45.299,
+     "end": 45.939
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 46.145,
+   "end": 53.948,
+   "text": "Water cools the air because it takes heat with it when it dries. The name swamp cooler may come from the smell of algae in early units.",
+   "words": [
+    {
+     "w": "Water",
+     "start": 46.145,
+     "end": 46.465
+    },
+    {
+     "w": "cools",
+     "start": 46.545,
+     "end": 46.865
+    },
+    {
+     "w": "the",
+     "start": 46.945,
+     "end": 47.025
+    },
+    {
+     "w": "air",
+     "start": 47.105,
+     "end": 47.425
+    },
+    {
+     "w": "because",
+     "start": 47.505,
+     "end": 47.745
+    },
+    {
+     "w": "it",
+     "start": 47.825,
+     "end": 47.905
+    },
+    {
+     "w": "takes",
+     "start": 48.025,
+     "end": 48.145
+    },
+    {
+     "w": "heat",
+     "start": 48.225,
+     "end": 48.465
+    },
+    {
+     "w": "with",
+     "start": 48.545,
+     "end": 48.625
+    },
+    {
+     "w": "it",
+     "start": 48.705,
+     "end": 48.785
+    },
+    {
+     "w": "when",
+     "start": 48.865,
+     "end": 48.945
+    },
+    {
+     "w": "it",
+     "start": 49.025,
+     "end": 49.105
+    },
+    {
+     "w": "dries.",
+     "start": 49.145,
+     "end": 49.795
+    },
+    {
+     "w": "The",
+     "start": 49.935,
+     "end": 50.015
+    },
+    {
+     "w": "name",
+     "start": 50.135,
+     "end": 50.255
+    },
+    {
+     "w": "swamp",
+     "start": 50.335,
+     "end": 50.655
+    },
+    {
+     "w": "cooler",
+     "start": 50.735,
+     "end": 51.135
+    },
+    {
+     "w": "may",
+     "start": 51.215,
+     "end": 51.455
+    },
+    {
+     "w": "come",
+     "start": 51.535,
+     "end": 51.615
+    },
+    {
+     "w": "from",
+     "start": 51.695,
+     "end": 51.775
+    },
+    {
+     "w": "the",
+     "start": 51.855,
+     "end": 51.935
+    },
+    {
+     "w": "smell",
+     "start": 52.015,
+     "end": 52.175
+    },
+    {
+     "w": "of",
+     "start": 52.255,
+     "end": 52.415
+    },
+    {
+     "w": "algae",
+     "start": 52.575,
+     "end": 52.815
+    },
+    {
+     "w": "in",
+     "start": 52.895,
+     "end": 53.055
+    },
+    {
+     "w": "early",
+     "start": 53.175,
+     "end": 53.295
+    },
+    {
+     "w": "units.",
+     "start": 53.375,
+     "end": 54.095
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 54.298,
+   "end": 62.657,
+   "text": "It uses far less electricity than an air conditioner. But on a humid day the air is already full of water, so the cooling nearly stops.",
+   "words": [
+    {
+     "w": "It",
+     "start": 54.298,
+     "end": 54.424
+    },
+    {
+     "w": "uses",
+     "start": 54.504,
+     "end": 54.824
+    },
+    {
+     "w": "far",
+     "start": 54.984,
+     "end": 55.224
+    },
+    {
+     "w": "less",
+     "start": 55.304,
+     "end": 55.464
+    },
+    {
+     "w": "electricity",
+     "start": 55.704,
+     "end": 56.104
+    },
+    {
+     "w": "than",
+     "start": 56.184,
+     "end": 56.264
+    },
+    {
+     "w": "an",
+     "start": 56.344,
+     "end": 56.424
+    },
+    {
+     "w": "air",
+     "start": 56.504,
+     "end": 56.584
+    },
+    {
+     "w": "conditioner.",
+     "start": 56.664,
+     "end": 57.268
+    },
+    {
+     "w": "But",
+     "start": 57.444,
+     "end": 57.684
+    },
+    {
+     "w": "on",
+     "start": 57.764,
+     "end": 57.844
+    },
+    {
+     "w": "a",
+     "start": 57.884,
+     "end": 57.924
+    },
+    {
+     "w": "humid",
+     "start": 58.004,
+     "end": 58.324
+    },
+    {
+     "w": "day",
+     "start": 58.444,
+     "end": 58.564
+    },
+    {
+     "w": "the",
+     "start": 58.804,
+     "end": 58.884
+    },
+    {
+     "w": "air",
+     "start": 58.964,
+     "end": 59.124
+    },
+    {
+     "w": "is",
+     "start": 59.204,
+     "end": 59.284
+    },
+    {
+     "w": "already",
+     "start": 59.364,
+     "end": 59.764
+    },
+    {
+     "w": "full",
+     "start": 59.924,
+     "end": 60.084
+    },
+    {
+     "w": "of",
+     "start": 60.164,
+     "end": 60.244
+    },
+    {
+     "w": "water,",
+     "start": 60.324,
+     "end": 60.804
+    },
+    {
+     "w": "so",
+     "start": 60.884,
+     "end": 60.964
+    },
+    {
+     "w": "the",
+     "start": 61.044,
+     "end": 61.124
+    },
+    {
+     "w": "cooling",
+     "start": 61.244,
+     "end": 61.524
+    },
+    {
+     "w": "nearly",
+     "start": 61.604,
+     "end": 61.924
+    },
+    {
+     "w": "stops.",
+     "start": 62.004,
+     "end": 62.804
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 63.007,
+   "end": 66.147,
+   "text": "And congrats, you just built a swamp cooler yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 63.007,
+     "end": 63.167
+    },
+    {
+     "w": "congrats,",
+     "start": 63.247,
+     "end": 64.197
+    },
+    {
+     "w": "you",
+     "start": 64.277,
+     "end": 64.357
+    },
+    {
+     "w": "just",
+     "start": 64.437,
+     "end": 64.517
+    },
+    {
+     "w": "built",
+     "start": 64.597,
+     "end": 64.757
+    },
+    {
+     "w": "a",
+     "start": 64.797,
+     "end": 64.837
+    },
+    {
+     "w": "swamp",
+     "start": 64.917,
+     "end": 65.157
+    },
+    {
+     "w": "cooler",
+     "start": 65.237,
+     "end": 65.477
+    },
+    {
+     "w": "yourself.",
+     "start": 65.597,
+     "end": 66.277
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 66.497,
+   "end": 69.612,
+   "text": "A swamp cooler works best where nothing is swampy.",
+   "words": [
+    {
+     "w": "A",
+     "start": 66.497,
+     "end": 66.57
+    },
+    {
+     "w": "swamp",
+     "start": 66.65,
+     "end": 66.89
+    },
+    {
+     "w": "cooler",
+     "start": 66.97,
+     "end": 67.29
+    },
+    {
+     "w": "works",
+     "start": 67.37,
+     "end": 67.61
+    },
+    {
+     "w": "best",
+     "start": 67.69,
+     "end": 68.01
+    },
+    {
+     "w": "where",
+     "start": 68.09,
+     "end": 68.33
+    },
+    {
+     "w": "nothing",
+     "start": 68.49,
+     "end": 68.81
+    },
+    {
+     "w": "is",
+     "start": 68.89,
+     "end": 68.97
+    },
+    {
+     "w": "swampy.",
+     "start": 69.05,
+     "end": 69.77
+    }
+   ]
+  }
+ ]
+}

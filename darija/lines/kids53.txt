@@ -1,0 +1,12 @@
+# Yallah Say, episode 53: the pupils' English lines that both dialects share (hard word: Scissors).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I need scissors.
+L | p02k | Where are they?
+A | p03k | Cut the paper.
+L | p04k | Be careful!
+A | p05k | Thank you!
+A | w5 | Scissors!
+L | v1 | I cut the paper with scissors.
+L | Lw | Scissors!
+A | Asl | Siz... erz.
+L | Lsl | Siz... erz.

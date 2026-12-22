@@ -1,0 +1,12 @@
+# Yallah Say, episode 88 (ma): five phrases, quiz, hard word (Pencil) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Pencil: P ماشي B! كيفاش؟ بقا حتى للآخر!
+T | p01t | عطيني الكرايون!
+T | p02t | الكرايون عافاك!
+T | p03t | بغيت نكتب!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Pencil.
+T | w6 | Good job! Pencil!
+T | v2 | الكرايون ديالي على الطبلة.
+T | Tsl | Pen... sil.

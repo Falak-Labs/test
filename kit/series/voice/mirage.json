@@ -1,0 +1,1213 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.504,
+ "words": 218,
+ "words_per_sec": 3.18,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.866,
+   "text": "A shiny puddle waits on the hot road ahead and slides away as you drive closer.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.146
+    },
+    {
+     "w": "shiny",
+     "start": 0.186,
+     "end": 0.466
+    },
+    {
+     "w": "puddle",
+     "start": 0.546,
+     "end": 0.946
+    },
+    {
+     "w": "waits",
+     "start": 1.026,
+     "end": 1.266
+    },
+    {
+     "w": "on",
+     "start": 1.346,
+     "end": 1.426
+    },
+    {
+     "w": "the",
+     "start": 1.466,
+     "end": 1.506
+    },
+    {
+     "w": "hot",
+     "start": 1.586,
+     "end": 1.746
+    },
+    {
+     "w": "road",
+     "start": 1.826,
+     "end": 1.986
+    },
+    {
+     "w": "ahead",
+     "start": 2.066,
+     "end": 2.546
+    },
+    {
+     "w": "and",
+     "start": 2.666,
+     "end": 2.786
+    },
+    {
+     "w": "slides",
+     "start": 2.986,
+     "end": 3.186
+    },
+    {
+     "w": "away",
+     "start": 3.426,
+     "end": 3.666
+    },
+    {
+     "w": "as",
+     "start": 3.746,
+     "end": 3.826
+    },
+    {
+     "w": "you",
+     "start": 3.866,
+     "end": 3.906
+    },
+    {
+     "w": "drive",
+     "start": 3.986,
+     "end": 4.226
+    },
+    {
+     "w": "closer.",
+     "start": 4.306,
+     "end": 4.946
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.216,
+   "end": 8.499,
+   "text": "So why does a dry road look wet on a hot day?",
+   "words": [
+    {
+     "w": "So",
+     "start": 5.216,
+     "end": 5.446
+    },
+    {
+     "w": "why",
+     "start": 5.686,
+     "end": 5.846
+    },
+    {
+     "w": "does",
+     "start": 5.926,
+     "end": 6.006
+    },
+    {
+     "w": "a",
+     "start": 6.046,
+     "end": 6.086
+    },
+    {
+     "w": "dry",
+     "start": 6.246,
+     "end": 6.486
+    },
+    {
+     "w": "road",
+     "start": 6.566,
+     "end": 6.886
+    },
+    {
+     "w": "look",
+     "start": 6.966,
+     "end": 7.126
+    },
+    {
+     "w": "wet",
+     "start": 7.286,
+     "end": 7.526
+    },
+    {
+     "w": "on",
+     "start": 7.606,
+     "end": 7.686
+    },
+    {
+     "w": "a",
+     "start": 7.766,
+     "end": 7.806
+    },
+    {
+     "w": "hot",
+     "start": 7.846,
+     "end": 8.006
+    },
+    {
+     "w": "day?",
+     "start": 8.086,
+     "end": 8.566
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.849,
+   "end": 13.86,
+   "text": "So the sun heats the road, and the road heats a thin layer of air right on top of it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.849,
+     "end": 9.009
+    },
+    {
+     "w": "the",
+     "start": 9.049,
+     "end": 9.089
+    },
+    {
+     "w": "sun",
+     "start": 9.249,
+     "end": 9.489
+    },
+    {
+     "w": "heats",
+     "start": 9.569,
+     "end": 9.809
+    },
+    {
+     "w": "the",
+     "start": 9.889,
+     "end": 9.969
+    },
+    {
+     "w": "road,",
+     "start": 10.049,
+     "end": 10.609
+    },
+    {
+     "w": "and",
+     "start": 10.649,
+     "end": 10.689
+    },
+    {
+     "w": "the",
+     "start": 10.769,
+     "end": 10.849
+    },
+    {
+     "w": "road",
+     "start": 10.929,
+     "end": 11.249
+    },
+    {
+     "w": "heats",
+     "start": 11.329,
+     "end": 11.569
+    },
+    {
+     "w": "a",
+     "start": 11.609,
+     "end": 11.649
+    },
+    {
+     "w": "thin",
+     "start": 11.809,
+     "end": 11.969
+    },
+    {
+     "w": "layer",
+     "start": 12.049,
+     "end": 12.289
+    },
+    {
+     "w": "of",
+     "start": 12.329,
+     "end": 12.369
+    },
+    {
+     "w": "air",
+     "start": 12.529,
+     "end": 12.769
+    },
+    {
+     "w": "right",
+     "start": 12.929,
+     "end": 13.089
+    },
+    {
+     "w": "on",
+     "start": 13.169,
+     "end": 13.249
+    },
+    {
+     "w": "top",
+     "start": 13.329,
+     "end": 13.489
+    },
+    {
+     "w": "of",
+     "start": 13.529,
+     "end": 13.569
+    },
+    {
+     "w": "it.",
+     "start": 13.649,
+     "end": 14.049
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.21,
+   "end": 19.398,
+   "text": "But light usually travels in a straight line, so how could hot air change what you see?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.21,
+     "end": 14.364
+    },
+    {
+     "w": "light",
+     "start": 14.524,
+     "end": 14.764
+    },
+    {
+     "w": "usually",
+     "start": 14.844,
+     "end": 15.164
+    },
+    {
+     "w": "travels",
+     "start": 15.244,
+     "end": 15.564
+    },
+    {
+     "w": "in",
+     "start": 15.604,
+     "end": 15.644
+    },
+    {
+     "w": "a",
+     "start": 15.724,
+     "end": 15.804
+    },
+    {
+     "w": "straight",
+     "start": 15.964,
+     "end": 16.124
+    },
+    {
+     "w": "line,",
+     "start": 16.204,
+     "end": 16.844
+    },
+    {
+     "w": "so",
+     "start": 16.924,
+     "end": 17.244
+    },
+    {
+     "w": "how",
+     "start": 17.404,
+     "end": 17.564
+    },
+    {
+     "w": "could",
+     "start": 17.644,
+     "end": 17.724
+    },
+    {
+     "w": "hot",
+     "start": 17.804,
+     "end": 18.044
+    },
+    {
+     "w": "air",
+     "start": 18.124,
+     "end": 18.364
+    },
+    {
+     "w": "change",
+     "start": 18.444,
+     "end": 18.684
+    },
+    {
+     "w": "what",
+     "start": 18.764,
+     "end": 18.844
+    },
+    {
+     "w": "you",
+     "start": 18.924,
+     "end": 19.004
+    },
+    {
+     "w": "see?",
+     "start": 19.084,
+     "end": 19.484
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.748,
+   "end": 25.41,
+   "text": "So light bends between cool air and hot air, and a ray aimed at the road curves back up.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.748,
+     "end": 19.956
+    },
+    {
+     "w": "light",
+     "start": 20.116,
+     "end": 20.356
+    },
+    {
+     "w": "bends",
+     "start": 20.436,
+     "end": 20.676
+    },
+    {
+     "w": "between",
+     "start": 20.836,
+     "end": 20.996
+    },
+    {
+     "w": "cool",
+     "start": 21.156,
+     "end": 21.396
+    },
+    {
+     "w": "air",
+     "start": 21.476,
+     "end": 21.796
+    },
+    {
+     "w": "and",
+     "start": 21.876,
+     "end": 21.956
+    },
+    {
+     "w": "hot",
+     "start": 22.036,
+     "end": 22.276
+    },
+    {
+     "w": "air,",
+     "start": 22.356,
+     "end": 22.826
+    },
+    {
+     "w": "and",
+     "start": 22.866,
+     "end": 22.906
+    },
+    {
+     "w": "a",
+     "start": 22.986,
+     "end": 23.026
+    },
+    {
+     "w": "ray",
+     "start": 23.066,
+     "end": 23.386
+    },
+    {
+     "w": "aimed",
+     "start": 23.466,
+     "end": 23.626
+    },
+    {
+     "w": "at",
+     "start": 23.666,
+     "end": 23.706
+    },
+    {
+     "w": "the",
+     "start": 23.786,
+     "end": 23.866
+    },
+    {
+     "w": "road",
+     "start": 23.946,
+     "end": 24.266
+    },
+    {
+     "w": "curves",
+     "start": 24.426,
+     "end": 24.746
+    },
+    {
+     "w": "back",
+     "start": 24.826,
+     "end": 24.986
+    },
+    {
+     "w": "up.",
+     "start": 25.066,
+     "end": 25.546
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 25.76,
+   "end": 29.387,
+   "text": "But a ray that curves up into your eye must have started somewhere.",
+   "words": [
+    {
+     "w": "But",
+     "start": 25.76,
+     "end": 25.92
+    },
+    {
+     "w": "a",
+     "start": 25.96,
+     "end": 26.0
+    },
+    {
+     "w": "ray",
+     "start": 26.08,
+     "end": 26.24
+    },
+    {
+     "w": "that",
+     "start": 26.36,
+     "end": 26.48
+    },
+    {
+     "w": "curves",
+     "start": 26.56,
+     "end": 26.88
+    },
+    {
+     "w": "up",
+     "start": 26.96,
+     "end": 27.12
+    },
+    {
+     "w": "into",
+     "start": 27.24,
+     "end": 27.36
+    },
+    {
+     "w": "your",
+     "start": 27.44,
+     "end": 27.52
+    },
+    {
+     "w": "eye",
+     "start": 27.6,
+     "end": 27.92
+    },
+    {
+     "w": "must",
+     "start": 28.04,
+     "end": 28.16
+    },
+    {
+     "w": "have",
+     "start": 28.24,
+     "end": 28.32
+    },
+    {
+     "w": "started",
+     "start": 28.4,
+     "end": 28.8
+    },
+    {
+     "w": "somewhere.",
+     "start": 28.88,
+     "end": 29.52
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 29.737,
+   "end": 35.35,
+   "text": "So it started in the sky, and the bright blue patch on the road is a bent picture of the sky.",
+   "words": [
+    {
+     "w": "So",
+     "start": 29.737,
+     "end": 29.973
+    },
+    {
+     "w": "it",
+     "start": 30.133,
+     "end": 30.213
+    },
+    {
+     "w": "started",
+     "start": 30.293,
+     "end": 30.613
+    },
+    {
+     "w": "in",
+     "start": 30.693,
+     "end": 30.773
+    },
+    {
+     "w": "the",
+     "start": 30.813,
+     "end": 30.853
+    },
+    {
+     "w": "sky,",
+     "start": 30.933,
+     "end": 31.653
+    },
+    {
+     "w": "and",
+     "start": 31.693,
+     "end": 31.733
+    },
+    {
+     "w": "the",
+     "start": 31.813,
+     "end": 31.893
+    },
+    {
+     "w": "bright",
+     "start": 31.973,
+     "end": 32.213
+    },
+    {
+     "w": "blue",
+     "start": 32.293,
+     "end": 32.453
+    },
+    {
+     "w": "patch",
+     "start": 32.533,
+     "end": 32.773
+    },
+    {
+     "w": "on",
+     "start": 32.813,
+     "end": 32.853
+    },
+    {
+     "w": "the",
+     "start": 32.933,
+     "end": 33.013
+    },
+    {
+     "w": "road",
+     "start": 33.093,
+     "end": 33.493
+    },
+    {
+     "w": "is",
+     "start": 33.573,
+     "end": 33.653
+    },
+    {
+     "w": "a",
+     "start": 33.693,
+     "end": 33.733
+    },
+    {
+     "w": "bent",
+     "start": 33.893,
+     "end": 34.133
+    },
+    {
+     "w": "picture",
+     "start": 34.213,
+     "end": 34.613
+    },
+    {
+     "w": "of",
+     "start": 34.653,
+     "end": 34.693
+    },
+    {
+     "w": "the",
+     "start": 34.773,
+     "end": 34.813
+    },
+    {
+     "w": "sky.",
+     "start": 34.853,
+     "end": 35.493
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 35.7,
+   "end": 39.047,
+   "text": "But then why does it shimmer and wobble like real water?",
+   "words": [
+    {
+     "w": "But",
+     "start": 35.7,
+     "end": 35.84
+    },
+    {
+     "w": "then",
+     "start": 35.92,
+     "end": 36.16
+    },
+    {
+     "w": "why",
+     "start": 36.4,
+     "end": 36.56
+    },
+    {
+     "w": "does",
+     "start": 36.64,
+     "end": 36.72
+    },
+    {
+     "w": "it",
+     "start": 36.8,
+     "end": 36.88
+    },
+    {
+     "w": "shimmer",
+     "start": 37.04,
+     "end": 37.36
+    },
+    {
+     "w": "and",
+     "start": 37.44,
+     "end": 37.52
+    },
+    {
+     "w": "wobble",
+     "start": 37.68,
+     "end": 38.0
+    },
+    {
+     "w": "like",
+     "start": 38.08,
+     "end": 38.24
+    },
+    {
+     "w": "real",
+     "start": 38.32,
+     "end": 38.48
+    },
+    {
+     "w": "water?",
+     "start": 38.56,
+     "end": 39.2
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 39.397,
+   "end": 45.431,
+   "text": "So the hot air keeps rising and mixing, the bending keeps changing, and the sky picture ripples.",
+   "words": [
+    {
+     "w": "So",
+     "start": 39.397,
+     "end": 39.557
+    },
+    {
+     "w": "the",
+     "start": 39.597,
+     "end": 39.637
+    },
+    {
+     "w": "hot",
+     "start": 39.717,
+     "end": 39.877
+    },
+    {
+     "w": "air",
+     "start": 39.957,
+     "end": 40.117
+    },
+    {
+     "w": "keeps",
+     "start": 40.197,
+     "end": 40.437
+    },
+    {
+     "w": "rising",
+     "start": 40.597,
+     "end": 41.077
+    },
+    {
+     "w": "and",
+     "start": 41.157,
+     "end": 41.237
+    },
+    {
+     "w": "mixing,",
+     "start": 41.317,
+     "end": 42.037
+    },
+    {
+     "w": "the",
+     "start": 42.117,
+     "end": 42.197
+    },
+    {
+     "w": "bending",
+     "start": 42.237,
+     "end": 42.597
+    },
+    {
+     "w": "keeps",
+     "start": 42.677,
+     "end": 42.917
+    },
+    {
+     "w": "changing,",
+     "start": 42.997,
+     "end": 43.717
+    },
+    {
+     "w": "and",
+     "start": 43.757,
+     "end": 43.797
+    },
+    {
+     "w": "the",
+     "start": 43.877,
+     "end": 43.917
+    },
+    {
+     "w": "sky",
+     "start": 43.957,
+     "end": 44.277
+    },
+    {
+     "w": "picture",
+     "start": 44.357,
+     "end": 44.677
+    },
+    {
+     "w": "ripples.",
+     "start": 44.757,
+     "end": 45.557
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 45.781,
+   "end": 49.869,
+   "text": "Follow along, because next we are building the barcode the shop scans.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 45.781,
+     "end": 46.029
+    },
+    {
+     "w": "along,",
+     "start": 46.269,
+     "end": 46.669
+    },
+    {
+     "w": "because",
+     "start": 46.829,
+     "end": 46.989
+    },
+    {
+     "w": "next",
+     "start": 47.069,
+     "end": 47.469
+    },
+    {
+     "w": "we",
+     "start": 47.549,
+     "end": 47.629
+    },
+    {
+     "w": "are",
+     "start": 47.709,
+     "end": 47.789
+    },
+    {
+     "w": "building",
+     "start": 47.949,
+     "end": 48.109
+    },
+    {
+     "w": "the",
+     "start": 48.149,
+     "end": 48.189
+    },
+    {
+     "w": "barcode",
+     "start": 48.269,
+     "end": 48.749
+    },
+    {
+     "w": "the",
+     "start": 48.789,
+     "end": 48.829
+    },
+    {
+     "w": "shop",
+     "start": 48.909,
+     "end": 49.149
+    },
+    {
+     "w": "scans.",
+     "start": 49.229,
+     "end": 49.949
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 50.219,
+   "end": 55.659,
+   "text": "A mirage is real light from the sky, bent by hot air, so a camera can film it too.",
+   "words": [
+    {
+     "w": "A",
+     "start": 50.219,
+     "end": 50.299
+    },
+    {
+     "w": "mirage",
+     "start": 50.419,
+     "end": 50.779
+    },
+    {
+     "w": "is",
+     "start": 50.859,
+     "end": 51.019
+    },
+    {
+     "w": "real",
+     "start": 51.099,
+     "end": 51.339
+    },
+    {
+     "w": "light",
+     "start": 51.419,
+     "end": 51.659
+    },
+    {
+     "w": "from",
+     "start": 51.739,
+     "end": 51.819
+    },
+    {
+     "w": "the",
+     "start": 51.859,
+     "end": 51.899
+    },
+    {
+     "w": "sky,",
+     "start": 51.979,
+     "end": 52.619
+    },
+    {
+     "w": "bent",
+     "start": 52.699,
+     "end": 52.859
+    },
+    {
+     "w": "by",
+     "start": 52.939,
+     "end": 53.019
+    },
+    {
+     "w": "hot",
+     "start": 53.099,
+     "end": 53.339
+    },
+    {
+     "w": "air,",
+     "start": 53.419,
+     "end": 53.899
+    },
+    {
+     "w": "so",
+     "start": 53.979,
+     "end": 54.059
+    },
+    {
+     "w": "a",
+     "start": 54.139,
+     "end": 54.219
+    },
+    {
+     "w": "camera",
+     "start": 54.379,
+     "end": 54.539
+    },
+    {
+     "w": "can",
+     "start": 54.619,
+     "end": 54.779
+    },
+    {
+     "w": "film",
+     "start": 54.859,
+     "end": 55.019
+    },
+    {
+     "w": "it",
+     "start": 55.099,
+     "end": 55.179
+    },
+    {
+     "w": "too.",
+     "start": 55.299,
+     "end": 55.739
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 56.009,
+   "end": 60.671,
+   "text": "It is often upside down, and it moves away as you come closer, like a rainbow.",
+   "words": [
+    {
+     "w": "It",
+     "start": 56.009,
+     "end": 56.075
+    },
+    {
+     "w": "is",
+     "start": 56.155,
+     "end": 56.235
+    },
+    {
+     "w": "often",
+     "start": 56.315,
+     "end": 56.555
+    },
+    {
+     "w": "upside",
+     "start": 56.635,
+     "end": 57.035
+    },
+    {
+     "w": "down,",
+     "start": 57.115,
+     "end": 57.675
+    },
+    {
+     "w": "and",
+     "start": 57.715,
+     "end": 57.755
+    },
+    {
+     "w": "it",
+     "start": 57.835,
+     "end": 57.915
+    },
+    {
+     "w": "moves",
+     "start": 58.035,
+     "end": 58.155
+    },
+    {
+     "w": "away",
+     "start": 58.235,
+     "end": 58.555
+    },
+    {
+     "w": "as",
+     "start": 58.635,
+     "end": 58.715
+    },
+    {
+     "w": "you",
+     "start": 58.795,
+     "end": 58.875
+    },
+    {
+     "w": "come",
+     "start": 58.955,
+     "end": 59.035
+    },
+    {
+     "w": "closer,",
+     "start": 59.115,
+     "end": 59.755
+    },
+    {
+     "w": "like",
+     "start": 59.835,
+     "end": 59.915
+    },
+    {
+     "w": "a",
+     "start": 59.955,
+     "end": 59.995
+    },
+    {
+     "w": "rainbow.",
+     "start": 60.075,
+     "end": 60.795
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 61.021,
+   "end": 63.864,
+   "text": "And congrats, you just built a mirage yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 61.021,
+     "end": 61.169
+    },
+    {
+     "w": "congrats,",
+     "start": 61.289,
+     "end": 62.129
+    },
+    {
+     "w": "you",
+     "start": 62.209,
+     "end": 62.289
+    },
+    {
+     "w": "just",
+     "start": 62.369,
+     "end": 62.529
+    },
+    {
+     "w": "built",
+     "start": 62.609,
+     "end": 62.689
+    },
+    {
+     "w": "a",
+     "start": 62.769,
+     "end": 62.809
+    },
+    {
+     "w": "mirage",
+     "start": 62.849,
+     "end": 63.169
+    },
+    {
+     "w": "yourself.",
+     "start": 63.249,
+     "end": 64.049
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 64.214,
+   "end": 68.504,
+   "text": "Now you know why the puddle on the road is the one drink you can never reach.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 64.214,
+     "end": 64.454
+    },
+    {
+     "w": "you",
+     "start": 64.534,
+     "end": 64.614
+    },
+    {
+     "w": "know",
+     "start": 64.694,
+     "end": 64.774
+    },
+    {
+     "w": "why",
+     "start": 64.854,
+     "end": 65.014
+    },
+    {
+     "w": "the",
+     "start": 65.054,
+     "end": 65.094
+    },
+    {
+     "w": "puddle",
+     "start": 65.254,
+     "end": 65.494
+    },
+    {
+     "w": "on",
+     "start": 65.534,
+     "end": 65.574
+    },
+    {
+     "w": "the",
+     "start": 65.654,
+     "end": 65.734
+    },
+    {
+     "w": "road",
+     "start": 65.814,
+     "end": 66.134
+    },
+    {
+     "w": "is",
+     "start": 66.214,
+     "end": 66.294
+    },
+    {
+     "w": "the",
+     "start": 66.334,
+     "end": 66.374
+    },
+    {
+     "w": "one",
+     "start": 66.614,
+     "end": 66.774
+    },
+    {
+     "w": "drink",
+     "start": 66.854,
+     "end": 67.174
+    },
+    {
+     "w": "you",
+     "start": 67.254,
+     "end": 67.334
+    },
+    {
+     "w": "can",
+     "start": 67.454,
+     "end": 67.574
+    },
+    {
+     "w": "never",
+     "start": 67.654,
+     "end": 67.894
+    },
+    {
+     "w": "reach.",
+     "start": 67.974,
+     "end": 68.614
+    }
+   ]
+  }
+ ]
+}

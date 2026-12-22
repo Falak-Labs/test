@@ -1,0 +1,234 @@
+{
+ "slug": "ep174-doorcloser",
+ "kit": "doorcloser",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A door can shut itself and never slam.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "People leave doors open. So how does a door shut itself without a slam?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "First comes a spring. Opening the door stores your push in it, and the spring pulls the door shut.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a spring alone would pull the door shut fast, and it would slam.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So a piston pushes oil through small holes. Oil squeezes through slowly, so it works like a brake.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But a slow door can stop just short of closing, and the latch never clicks.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So the last few degrees get their own valve and speed, and the door finishes the job.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But someone can throw the door open, and it swings into the wall.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a backcheck slows the opening swing near the end, and the door stops softly.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a fluorescent tube.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "A door shuts without a slam because a spring pulls it while oil slows it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Some fire doors are held open by a magnet. When the alarm sounds, the magnet lets go and the door shuts to help stop smoke and fire spreading.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a door closer yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "A door closer always closes calmly, usually right after you remember your keys are inside.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.5,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "4/210",
+   "mix_lines_off": [
+    "L 5 1 diff  | So, a piston pushes oil through small holes. Oil squeezes through slowly, so it works like a break.",
+    "L 9 2 diff  | So, a back check slows the opening swing near the end, and the door stops softly.",
+    "L14 1 diff  | A door closeer always closes calmly, usually right after you remember your keys are inside."
+   ],
+   "size_mb": 13.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "الباب يقفل نفسه وما يخبط أبدًا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "الناس يفتحون الأبواب وما يقفلونها. طيب، كيف الباب يقفل نفسه بدون خبطة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "أول شي نابض. لما تفتح الباب يخزّن دفعتك، وبعدين يسحبه ويقفله.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس النابض لحاله يسحب الباب بسرعة، ويخبط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فمكبس يدفع الزيت من فتحات صغيرة. الزيت يمرّ ببطء، فيشتغل مثل الفرامل.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس الباب البطيء ممكن يوقف قبل ما يقفل، لأن القفل يحتاج دفعة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فآخر درجات قليلة لها صمام خاص وسرعة خاصة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس واحد ممكن يفتح الباب بقوة، ويضرب الجدار.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فيبطّئ الجهاز فتح الباب قرب نهايته، والباب يوقف بهدوء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني لمبة الفلورسنت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "الباب يقفل بدون خبطة لأن نابض يسحبه وزيت يبطّئه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وبعض أبواب الحريق يمسكها مغناطيس. لما يرنّ الإنذار، المغناطيس يترك الباب فيقفل ويقلّل انتشار النار والدخان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت ذراع باب هيدروليكي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "ذراع الباب يقفل بهدوء، وغالبًا بعد ما تتذكر إن المفاتيح جوّا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 78.7,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 13.2,
+   "cover": true
+  }
+ }
+}

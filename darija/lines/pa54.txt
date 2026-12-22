@@ -1,0 +1,12 @@
+# Yallah Say, episode 54 (pa): five phrases, quiz, hard word (Listen) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Listen: فيها T ولا لا؟ ضلك للآخر!
+T | p01t | اسمع إلي.
+T | p02t | ما بسمعك.
+T | p03t | علّيها، من فضلك.
+T | p04t | شو هاد الصوت؟
+T | p05t | أغنية حلوة!
+T | tw | Listen.
+T | w6 | Good job! Listen!
+T | v2 | بسمع موسيقى كل يوم.
+T | Tsl | Lis... en.

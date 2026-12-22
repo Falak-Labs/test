@@ -1,0 +1,1123 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.327,
+ "words": 200,
+ "words_per_sec": 2.8,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.383,
+   "text": "A frozen steak can lose its ice without ever melting.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.105
+    },
+    {
+     "w": "frozen",
+     "start": 0.145,
+     "end": 0.505
+    },
+    {
+     "w": "steak",
+     "start": 0.585,
+     "end": 0.985
+    },
+    {
+     "w": "can",
+     "start": 1.065,
+     "end": 1.225
+    },
+    {
+     "w": "lose",
+     "start": 1.305,
+     "end": 1.465
+    },
+    {
+     "w": "its",
+     "start": 1.545,
+     "end": 1.705
+    },
+    {
+     "w": "ice",
+     "start": 1.785,
+     "end": 2.025
+    },
+    {
+     "w": "without",
+     "start": 2.265,
+     "end": 2.505
+    },
+    {
+     "w": "ever",
+     "start": 2.585,
+     "end": 2.745
+    },
+    {
+     "w": "melting.",
+     "start": 2.825,
+     "end": 3.545
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 3.733,
+   "end": 7.811,
+   "text": "But dry, grey patches appear. Why does frozen food do that?",
+   "words": [
+    {
+     "w": "But",
+     "start": 3.733,
+     "end": 3.939
+    },
+    {
+     "w": "dry,",
+     "start": 4.019,
+     "end": 4.579
+    },
+    {
+     "w": "grey",
+     "start": 4.739,
+     "end": 4.899
+    },
+    {
+     "w": "patches",
+     "start": 4.979,
+     "end": 5.299
+    },
+    {
+     "w": "appear.",
+     "start": 5.379,
+     "end": 6.139
+    },
+    {
+     "w": "Why",
+     "start": 6.219,
+     "end": 6.299
+    },
+    {
+     "w": "does",
+     "start": 6.379,
+     "end": 6.539
+    },
+    {
+     "w": "frozen",
+     "start": 6.619,
+     "end": 6.939
+    },
+    {
+     "w": "food",
+     "start": 7.019,
+     "end": 7.179
+    },
+    {
+     "w": "do",
+     "start": 7.259,
+     "end": 7.419
+    },
+    {
+     "w": "that?",
+     "start": 7.499,
+     "end": 7.979
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 8.161,
+   "end": 13.434,
+   "text": "So ice can skip the puddle and turn straight into vapor. That is called sublimation.",
+   "words": [
+    {
+     "w": "So",
+     "start": 8.161,
+     "end": 8.374
+    },
+    {
+     "w": "ice",
+     "start": 8.614,
+     "end": 8.774
+    },
+    {
+     "w": "can",
+     "start": 8.854,
+     "end": 9.014
+    },
+    {
+     "w": "skip",
+     "start": 9.094,
+     "end": 9.334
+    },
+    {
+     "w": "the",
+     "start": 9.374,
+     "end": 9.414
+    },
+    {
+     "w": "puddle",
+     "start": 9.494,
+     "end": 9.894
+    },
+    {
+     "w": "and",
+     "start": 9.974,
+     "end": 10.054
+    },
+    {
+     "w": "turn",
+     "start": 10.214,
+     "end": 10.374
+    },
+    {
+     "w": "straight",
+     "start": 10.574,
+     "end": 10.774
+    },
+    {
+     "w": "into",
+     "start": 10.894,
+     "end": 11.014
+    },
+    {
+     "w": "vapor.",
+     "start": 11.094,
+     "end": 11.754
+    },
+    {
+     "w": "That",
+     "start": 11.874,
+     "end": 11.994
+    },
+    {
+     "w": "is",
+     "start": 12.074,
+     "end": 12.234
+    },
+    {
+     "w": "called",
+     "start": 12.354,
+     "end": 12.474
+    },
+    {
+     "w": "sublimation.",
+     "start": 12.554,
+     "end": 13.514
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 13.784,
+   "end": 20.412,
+   "text": "But a loose wrap makes it worse. Air reaches the food, so the vapor escapes and turns to frost inside the bag.",
+   "words": [
+    {
+     "w": "But",
+     "start": 13.784,
+     "end": 13.923
+    },
+    {
+     "w": "a",
+     "start": 13.963,
+     "end": 14.003
+    },
+    {
+     "w": "loose",
+     "start": 14.083,
+     "end": 14.323
+    },
+    {
+     "w": "wrap",
+     "start": 14.403,
+     "end": 14.643
+    },
+    {
+     "w": "makes",
+     "start": 14.723,
+     "end": 14.883
+    },
+    {
+     "w": "it",
+     "start": 14.923,
+     "end": 14.963
+    },
+    {
+     "w": "worse.",
+     "start": 15.123,
+     "end": 15.704
+    },
+    {
+     "w": "Air",
+     "start": 15.813,
+     "end": 16.053
+    },
+    {
+     "w": "reaches",
+     "start": 16.093,
+     "end": 16.453
+    },
+    {
+     "w": "the",
+     "start": 16.533,
+     "end": 16.613
+    },
+    {
+     "w": "food,",
+     "start": 16.773,
+     "end": 17.093
+    },
+    {
+     "w": "so",
+     "start": 17.173,
+     "end": 17.253
+    },
+    {
+     "w": "the",
+     "start": 17.293,
+     "end": 17.333
+    },
+    {
+     "w": "vapor",
+     "start": 17.413,
+     "end": 17.653
+    },
+    {
+     "w": "escapes",
+     "start": 17.733,
+     "end": 18.293
+    },
+    {
+     "w": "and",
+     "start": 18.373,
+     "end": 18.453
+    },
+    {
+     "w": "turns",
+     "start": 18.573,
+     "end": 18.733
+    },
+    {
+     "w": "to",
+     "start": 18.773,
+     "end": 18.933
+    },
+    {
+     "w": "frost",
+     "start": 18.973,
+     "end": 19.413
+    },
+    {
+     "w": "inside",
+     "start": 19.613,
+     "end": 19.813
+    },
+    {
+     "w": "the",
+     "start": 19.853,
+     "end": 19.893
+    },
+    {
+     "w": "bag.",
+     "start": 20.093,
+     "end": 20.613
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.762,
+   "end": 25.945,
+   "text": "So wrap food tight and push the air out. A vacuum sealer works, and so does a straw.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.762,
+     "end": 20.918
+    },
+    {
+     "w": "wrap",
+     "start": 20.998,
+     "end": 21.238
+    },
+    {
+     "w": "food",
+     "start": 21.318,
+     "end": 21.478
+    },
+    {
+     "w": "tight",
+     "start": 21.558,
+     "end": 21.878
+    },
+    {
+     "w": "and",
+     "start": 21.958,
+     "end": 22.118
+    },
+    {
+     "w": "push",
+     "start": 22.198,
+     "end": 22.358
+    },
+    {
+     "w": "the",
+     "start": 22.438,
+     "end": 22.518
+    },
+    {
+     "w": "air",
+     "start": 22.598,
+     "end": 22.758
+    },
+    {
+     "w": "out.",
+     "start": 22.838,
+     "end": 23.212
+    },
+    {
+     "w": "A",
+     "start": 23.328,
+     "end": 23.408
+    },
+    {
+     "w": "vacuum",
+     "start": 23.528,
+     "end": 23.728
+    },
+    {
+     "w": "sealer",
+     "start": 23.808,
+     "end": 24.128
+    },
+    {
+     "w": "works,",
+     "start": 24.328,
+     "end": 24.688
+    },
+    {
+     "w": "and",
+     "start": 24.808,
+     "end": 24.928
+    },
+    {
+     "w": "so",
+     "start": 25.008,
+     "end": 25.168
+    },
+    {
+     "w": "does",
+     "start": 25.248,
+     "end": 25.328
+    },
+    {
+     "w": "a",
+     "start": 25.368,
+     "end": 25.408
+    },
+    {
+     "w": "straw.",
+     "start": 25.488,
+     "end": 25.968
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.295,
+   "end": 31.116,
+   "text": "But every time the door opens, the freezer warms and cools. That speeds it up.",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.295,
+     "end": 26.413
+    },
+    {
+     "w": "every",
+     "start": 26.493,
+     "end": 26.733
+    },
+    {
+     "w": "time",
+     "start": 26.853,
+     "end": 26.973
+    },
+    {
+     "w": "the",
+     "start": 27.013,
+     "end": 27.053
+    },
+    {
+     "w": "door",
+     "start": 27.133,
+     "end": 27.373
+    },
+    {
+     "w": "opens,",
+     "start": 27.453,
+     "end": 28.093
+    },
+    {
+     "w": "the",
+     "start": 28.133,
+     "end": 28.173
+    },
+    {
+     "w": "freezer",
+     "start": 28.253,
+     "end": 28.573
+    },
+    {
+     "w": "warms",
+     "start": 28.733,
+     "end": 29.213
+    },
+    {
+     "w": "and",
+     "start": 29.253,
+     "end": 29.293
+    },
+    {
+     "w": "cools.",
+     "start": 29.453,
+     "end": 30.193
+    },
+    {
+     "w": "That",
+     "start": 30.273,
+     "end": 30.353
+    },
+    {
+     "w": "speeds",
+     "start": 30.473,
+     "end": 30.633
+    },
+    {
+     "w": "it",
+     "start": 30.673,
+     "end": 30.753
+    },
+    {
+     "w": "up.",
+     "start": 30.833,
+     "end": 31.233
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 31.466,
+   "end": 37.973,
+   "text": "So keep it at zero Fahrenheit, minus eighteen Celsius, or colder, so the ice stays frozen solid.",
+   "words": [
+    {
+     "w": "So",
+     "start": 31.466,
+     "end": 31.626
+    },
+    {
+     "w": "keep",
+     "start": 31.706,
+     "end": 31.786
+    },
+    {
+     "w": "it",
+     "start": 31.866,
+     "end": 31.946
+    },
+    {
+     "w": "at",
+     "start": 32.026,
+     "end": 32.106
+    },
+    {
+     "w": "zero",
+     "start": 32.186,
+     "end": 32.426
+    },
+    {
+     "w": "Fahrenheit,",
+     "start": 32.586,
+     "end": 33.386
+    },
+    {
+     "w": "minus",
+     "start": 33.466,
+     "end": 33.706
+    },
+    {
+     "w": "eighteen",
+     "start": 33.786,
+     "end": 34.106
+    },
+    {
+     "w": "Celsius,",
+     "start": 34.266,
+     "end": 34.986
+    },
+    {
+     "w": "or",
+     "start": 35.026,
+     "end": 35.066
+    },
+    {
+     "w": "colder,",
+     "start": 35.226,
+     "end": 35.946
+    },
+    {
+     "w": "so",
+     "start": 36.026,
+     "end": 36.106
+    },
+    {
+     "w": "the",
+     "start": 36.146,
+     "end": 36.186
+    },
+    {
+     "w": "ice",
+     "start": 36.266,
+     "end": 36.506
+    },
+    {
+     "w": "stays",
+     "start": 36.546,
+     "end": 36.826
+    },
+    {
+     "w": "frozen",
+     "start": 36.906,
+     "end": 37.306
+    },
+    {
+     "w": "solid.",
+     "start": 37.466,
+     "end": 38.186
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.323,
+   "end": 42.501,
+   "text": "But no wrap stops it forever. What about food forgotten for a year?",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.323,
+     "end": 38.563
+    },
+    {
+     "w": "no",
+     "start": 38.723,
+     "end": 38.883
+    },
+    {
+     "w": "wrap",
+     "start": 39.043,
+     "end": 39.203
+    },
+    {
+     "w": "stops",
+     "start": 39.363,
+     "end": 39.523
+    },
+    {
+     "w": "it",
+     "start": 39.563,
+     "end": 39.603
+    },
+    {
+     "w": "forever.",
+     "start": 39.683,
+     "end": 40.373
+    },
+    {
+     "w": "What",
+     "start": 40.493,
+     "end": 40.573
+    },
+    {
+     "w": "about",
+     "start": 40.653,
+     "end": 40.813
+    },
+    {
+     "w": "food",
+     "start": 40.973,
+     "end": 41.213
+    },
+    {
+     "w": "forgotten",
+     "start": 41.293,
+     "end": 41.693
+    },
+    {
+     "w": "for",
+     "start": 41.773,
+     "end": 41.853
+    },
+    {
+     "w": "a",
+     "start": 41.933,
+     "end": 42.013
+    },
+    {
+     "w": "year?",
+     "start": 42.093,
+     "end": 42.653
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 42.851,
+   "end": 47.285,
+   "text": "So eat frozen food within two to four months, and write the date on the bag.",
+   "words": [
+    {
+     "w": "So",
+     "start": 42.851,
+     "end": 43.078
+    },
+    {
+     "w": "eat",
+     "start": 43.238,
+     "end": 43.398
+    },
+    {
+     "w": "frozen",
+     "start": 43.478,
+     "end": 43.798
+    },
+    {
+     "w": "food",
+     "start": 43.878,
+     "end": 44.118
+    },
+    {
+     "w": "within",
+     "start": 44.318,
+     "end": 44.518
+    },
+    {
+     "w": "two",
+     "start": 44.558,
+     "end": 44.598
+    },
+    {
+     "w": "to",
+     "start": 44.678,
+     "end": 44.838
+    },
+    {
+     "w": "four",
+     "start": 44.918,
+     "end": 44.998
+    },
+    {
+     "w": "months,",
+     "start": 45.078,
+     "end": 45.638
+    },
+    {
+     "w": "and",
+     "start": 45.758,
+     "end": 45.878
+    },
+    {
+     "w": "write",
+     "start": 45.958,
+     "end": 46.198
+    },
+    {
+     "w": "the",
+     "start": 46.238,
+     "end": 46.278
+    },
+    {
+     "w": "date",
+     "start": 46.358,
+     "end": 46.598
+    },
+    {
+     "w": "on",
+     "start": 46.638,
+     "end": 46.678
+    },
+    {
+     "w": "the",
+     "start": 46.758,
+     "end": 46.798
+    },
+    {
+     "w": "bag.",
+     "start": 46.838,
+     "end": 47.478
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.635,
+   "end": 51.236,
+   "text": "Follow along, because next we are building a plasma ball.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.635,
+     "end": 47.906
+    },
+    {
+     "w": "along,",
+     "start": 48.146,
+     "end": 48.546
+    },
+    {
+     "w": "because",
+     "start": 48.707,
+     "end": 48.866
+    },
+    {
+     "w": "next",
+     "start": 48.947,
+     "end": 49.347
+    },
+    {
+     "w": "we",
+     "start": 49.506,
+     "end": 49.586
+    },
+    {
+     "w": "are",
+     "start": 49.667,
+     "end": 49.746
+    },
+    {
+     "w": "building",
+     "start": 49.906,
+     "end": 50.066
+    },
+    {
+     "w": "a",
+     "start": 50.146,
+     "end": 50.226
+    },
+    {
+     "w": "plasma",
+     "start": 50.307,
+     "end": 50.786
+    },
+    {
+     "w": "ball.",
+     "start": 50.866,
+     "end": 51.347
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.586,
+   "end": 58.605,
+   "text": "Frozen food dries out because its ice turns straight into vapor. Food safety pages say it is still safe, just dry.",
+   "words": [
+    {
+     "w": "Frozen",
+     "start": 51.586,
+     "end": 51.923
+    },
+    {
+     "w": "food",
+     "start": 52.003,
+     "end": 52.163
+    },
+    {
+     "w": "dries",
+     "start": 52.243,
+     "end": 52.563
+    },
+    {
+     "w": "out",
+     "start": 52.643,
+     "end": 52.883
+    },
+    {
+     "w": "because",
+     "start": 53.003,
+     "end": 53.123
+    },
+    {
+     "w": "its",
+     "start": 53.243,
+     "end": 53.363
+    },
+    {
+     "w": "ice",
+     "start": 53.443,
+     "end": 53.683
+    },
+    {
+     "w": "turns",
+     "start": 53.763,
+     "end": 54.083
+    },
+    {
+     "w": "straight",
+     "start": 54.243,
+     "end": 54.403
+    },
+    {
+     "w": "into",
+     "start": 54.523,
+     "end": 54.643
+    },
+    {
+     "w": "vapor.",
+     "start": 54.723,
+     "end": 55.243
+    },
+    {
+     "w": "Food",
+     "start": 55.363,
+     "end": 55.483
+    },
+    {
+     "w": "safety",
+     "start": 55.563,
+     "end": 55.803
+    },
+    {
+     "w": "pages",
+     "start": 55.883,
+     "end": 56.283
+    },
+    {
+     "w": "say",
+     "start": 56.403,
+     "end": 56.523
+    },
+    {
+     "w": "it",
+     "start": 56.603,
+     "end": 56.683
+    },
+    {
+     "w": "is",
+     "start": 56.763,
+     "end": 56.843
+    },
+    {
+     "w": "still",
+     "start": 56.963,
+     "end": 57.083
+    },
+    {
+     "w": "safe,",
+     "start": 57.243,
+     "end": 57.803
+    },
+    {
+     "w": "just",
+     "start": 57.883,
+     "end": 58.043
+    },
+    {
+     "w": "dry.",
+     "start": 58.203,
+     "end": 58.763
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 58.955,
+   "end": 63.795,
+   "text": "Remember two numbers: zero degrees Fahrenheit, and two to four months.",
+   "words": [
+    {
+     "w": "Remember",
+     "start": 58.955,
+     "end": 59.322
+    },
+    {
+     "w": "two",
+     "start": 59.482,
+     "end": 59.642
+    },
+    {
+     "w": "numbers:",
+     "start": 59.722,
+     "end": 60.472
+    },
+    {
+     "w": "zero",
+     "start": 60.632,
+     "end": 60.792
+    },
+    {
+     "w": "degrees",
+     "start": 60.872,
+     "end": 61.192
+    },
+    {
+     "w": "Fahrenheit,",
+     "start": 61.272,
+     "end": 61.952
+    },
+    {
+     "w": "and",
+     "start": 62.072,
+     "end": 62.312
+    },
+    {
+     "w": "two",
+     "start": 62.632,
+     "end": 62.712
+    },
+    {
+     "w": "to",
+     "start": 62.792,
+     "end": 62.952
+    },
+    {
+     "w": "four",
+     "start": 63.032,
+     "end": 63.112
+    },
+    {
+     "w": "months.",
+     "start": 63.272,
+     "end": 63.912
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 64.145,
+   "end": 67.287,
+   "text": "And congrats, you just built freezer burn yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 64.145,
+     "end": 64.332
+    },
+    {
+     "w": "congrats,",
+     "start": 64.412,
+     "end": 65.292
+    },
+    {
+     "w": "you",
+     "start": 65.372,
+     "end": 65.452
+    },
+    {
+     "w": "just",
+     "start": 65.532,
+     "end": 65.692
+    },
+    {
+     "w": "built",
+     "start": 65.812,
+     "end": 65.932
+    },
+    {
+     "w": "freezer",
+     "start": 66.012,
+     "end": 66.332
+    },
+    {
+     "w": "burn",
+     "start": 66.412,
+     "end": 66.572
+    },
+    {
+     "w": "yourself.",
+     "start": 66.652,
+     "end": 67.452
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 67.637,
+   "end": 71.327,
+   "text": "And that pizza at the back? It has been drying since last winter.",
+   "words": [
+    {
+     "w": "And",
+     "start": 67.637,
+     "end": 67.753
+    },
+    {
+     "w": "that",
+     "start": 67.873,
+     "end": 67.993
+    },
+    {
+     "w": "pizza",
+     "start": 68.153,
+     "end": 68.313
+    },
+    {
+     "w": "at",
+     "start": 68.393,
+     "end": 68.473
+    },
+    {
+     "w": "the",
+     "start": 68.513,
+     "end": 68.553
+    },
+    {
+     "w": "back?",
+     "start": 68.633,
+     "end": 69.113
+    },
+    {
+     "w": "It",
+     "start": 69.243,
+     "end": 69.323
+    },
+    {
+     "w": "has",
+     "start": 69.403,
+     "end": 69.483
+    },
+    {
+     "w": "been",
+     "start": 69.603,
+     "end": 69.723
+    },
+    {
+     "w": "drying",
+     "start": 69.763,
+     "end": 70.203
+    },
+    {
+     "w": "since",
+     "start": 70.323,
+     "end": 70.443
+    },
+    {
+     "w": "last",
+     "start": 70.563,
+     "end": 70.683
+    },
+    {
+     "w": "winter.",
+     "start": 70.843,
+     "end": 71.483
+    }
+   ]
+  }
+ ]
+}

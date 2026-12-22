@@ -1,0 +1,13 @@
+# Yallah Say, episode 90 (pa): five phrases, quiz, hard word (Visit) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Visit: V مش F! كيف؟ ضلك للآخر!
+T | p01t | تعال زورنا!
+T | p02t | يلا نزور ستي!
+T | p03t | بحب أزور!
+T | p04t | برافو!
+T | p05t | شكرا!
+T | tw | Visit.
+T | w6 | Good job! Visit!
+L | v1 | We visit Palestine every summer.
+T | v2 | بنزور فلسطين كل صيف.
+T | Tsl | Viz... it.

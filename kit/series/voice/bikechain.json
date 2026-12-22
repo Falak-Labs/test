@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 71.768,
+ "words": 203,
+ "words_per_sec": 2.83,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.732,
+   "text": "A good bike chain delivers about 98 percent of your leg power.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.116
+    },
+    {
+     "w": "good",
+     "start": 0.236,
+     "end": 0.356
+    },
+    {
+     "w": "bike",
+     "start": 0.476,
+     "end": 0.596
+    },
+    {
+     "w": "chain",
+     "start": 0.676,
+     "end": 0.916
+    },
+    {
+     "w": "delivers",
+     "start": 0.996,
+     "end": 1.316
+    },
+    {
+     "w": "about",
+     "start": 1.476,
+     "end": 1.636
+    },
+    {
+     "w": "98",
+     "start": 1.716,
+     "end": 2.116
+    },
+    {
+     "w": "percent",
+     "start": 2.276,
+     "end": 2.676
+    },
+    {
+     "w": "of",
+     "start": 2.756,
+     "end": 2.836
+    },
+    {
+     "w": "your",
+     "start": 2.916,
+     "end": 2.996
+    },
+    {
+     "w": "leg",
+     "start": 3.116,
+     "end": 3.236
+    },
+    {
+     "w": "power.",
+     "start": 3.436,
+     "end": 3.876
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.082,
+   "end": 9.114,
+   "text": "But metal scraping metal wastes power. So how does a chain waste so little?",
+   "words": [
+    {
+     "w": "But",
+     "start": 4.082,
+     "end": 4.238
+    },
+    {
+     "w": "metal",
+     "start": 4.398,
+     "end": 4.638
+    },
+    {
+     "w": "scraping",
+     "start": 4.718,
+     "end": 5.118
+    },
+    {
+     "w": "metal",
+     "start": 5.198,
+     "end": 5.438
+    },
+    {
+     "w": "wastes",
+     "start": 5.598,
+     "end": 5.998
+    },
+    {
+     "w": "power.",
+     "start": 6.078,
+     "end": 6.558
+    },
+    {
+     "w": "So",
+     "start": 6.848,
+     "end": 7.008
+    },
+    {
+     "w": "how",
+     "start": 7.248,
+     "end": 7.328
+    },
+    {
+     "w": "does",
+     "start": 7.408,
+     "end": 7.488
+    },
+    {
+     "w": "a",
+     "start": 7.568,
+     "end": 7.648
+    },
+    {
+     "w": "chain",
+     "start": 7.728,
+     "end": 8.048
+    },
+    {
+     "w": "waste",
+     "start": 8.088,
+     "end": 8.368
+    },
+    {
+     "w": "so",
+     "start": 8.448,
+     "end": 8.608
+    },
+    {
+     "w": "little?",
+     "start": 8.688,
+     "end": 9.168
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.464,
+   "end": 15.808,
+   "text": "So a chain is built from tiny rollers. A tooth pushes a roller, and it turns instead of scraping.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.464,
+     "end": 9.704
+    },
+    {
+     "w": "a",
+     "start": 9.864,
+     "end": 9.944
+    },
+    {
+     "w": "chain",
+     "start": 10.024,
+     "end": 10.344
+    },
+    {
+     "w": "is",
+     "start": 10.424,
+     "end": 10.504
+    },
+    {
+     "w": "built",
+     "start": 10.624,
+     "end": 10.744
+    },
+    {
+     "w": "from",
+     "start": 10.824,
+     "end": 10.904
+    },
+    {
+     "w": "tiny",
+     "start": 11.064,
+     "end": 11.384
+    },
+    {
+     "w": "rollers.",
+     "start": 11.464,
+     "end": 12.174
+    },
+    {
+     "w": "A",
+     "start": 12.284,
+     "end": 12.444
+    },
+    {
+     "w": "tooth",
+     "start": 12.524,
+     "end": 12.844
+    },
+    {
+     "w": "pushes",
+     "start": 12.964,
+     "end": 13.164
+    },
+    {
+     "w": "a",
+     "start": 13.244,
+     "end": 13.324
+    },
+    {
+     "w": "roller,",
+     "start": 13.524,
+     "end": 13.804
+    },
+    {
+     "w": "and",
+     "start": 13.884,
+     "end": 13.964
+    },
+    {
+     "w": "it",
+     "start": 14.044,
+     "end": 14.124
+    },
+    {
+     "w": "turns",
+     "start": 14.324,
+     "end": 14.684
+    },
+    {
+     "w": "instead",
+     "start": 14.764,
+     "end": 15.084
+    },
+    {
+     "w": "of",
+     "start": 15.124,
+     "end": 15.164
+    },
+    {
+     "w": "scraping.",
+     "start": 15.244,
+     "end": 15.964
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 16.158,
+   "end": 20.257,
+   "text": "But a chain is a loop with no ends. How does it get onto a bike?",
+   "words": [
+    {
+     "w": "But",
+     "start": 16.158,
+     "end": 16.318
+    },
+    {
+     "w": "a",
+     "start": 16.358,
+     "end": 16.398
+    },
+    {
+     "w": "chain",
+     "start": 16.558,
+     "end": 16.958
+    },
+    {
+     "w": "is",
+     "start": 17.038,
+     "end": 17.118
+    },
+    {
+     "w": "a",
+     "start": 17.198,
+     "end": 17.278
+    },
+    {
+     "w": "loop",
+     "start": 17.358,
+     "end": 17.598
+    },
+    {
+     "w": "with",
+     "start": 17.678,
+     "end": 17.758
+    },
+    {
+     "w": "no",
+     "start": 17.838,
+     "end": 17.998
+    },
+    {
+     "w": "ends.",
+     "start": 18.078,
+     "end": 18.758
+    },
+    {
+     "w": "How",
+     "start": 18.928,
+     "end": 19.008
+    },
+    {
+     "w": "does",
+     "start": 19.088,
+     "end": 19.168
+    },
+    {
+     "w": "it",
+     "start": 19.208,
+     "end": 19.248
+    },
+    {
+     "w": "get",
+     "start": 19.328,
+     "end": 19.408
+    },
+    {
+     "w": "onto",
+     "start": 19.528,
+     "end": 19.648
+    },
+    {
+     "w": "a",
+     "start": 19.688,
+     "end": 19.728
+    },
+    {
+     "w": "bike?",
+     "start": 19.808,
+     "end": 20.368
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 20.607,
+   "end": 26.467,
+   "text": "So one link can open. A small tool presses out its pin, or a quick link clicks shut.",
+   "words": [
+    {
+     "w": "So",
+     "start": 20.607,
+     "end": 20.847
+    },
+    {
+     "w": "one",
+     "start": 21.007,
+     "end": 21.167
+    },
+    {
+     "w": "link",
+     "start": 21.247,
+     "end": 21.487
+    },
+    {
+     "w": "can",
+     "start": 21.567,
+     "end": 21.647
+    },
+    {
+     "w": "open.",
+     "start": 21.727,
+     "end": 22.257
+    },
+    {
+     "w": "A",
+     "start": 22.337,
+     "end": 22.417
+    },
+    {
+     "w": "small",
+     "start": 22.497,
+     "end": 22.737
+    },
+    {
+     "w": "tool",
+     "start": 22.817,
+     "end": 23.057
+    },
+    {
+     "w": "presses",
+     "start": 23.217,
+     "end": 23.537
+    },
+    {
+     "w": "out",
+     "start": 23.617,
+     "end": 23.697
+    },
+    {
+     "w": "its",
+     "start": 23.777,
+     "end": 23.937
+    },
+    {
+     "w": "pin,",
+     "start": 24.017,
+     "end": 24.497
+    },
+    {
+     "w": "or",
+     "start": 24.577,
+     "end": 24.817
+    },
+    {
+     "w": "a",
+     "start": 24.977,
+     "end": 25.057
+    },
+    {
+     "w": "quick",
+     "start": 25.137,
+     "end": 25.297
+    },
+    {
+     "w": "link",
+     "start": 25.377,
+     "end": 25.617
+    },
+    {
+     "w": "clicks",
+     "start": 25.697,
+     "end": 26.017
+    },
+    {
+     "w": "shut.",
+     "start": 26.097,
+     "end": 26.657
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.817,
+   "end": 31.663,
+   "text": "But an old chain grows longer, and metal does not stretch like rubber. Why?",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.817,
+     "end": 26.927
+    },
+    {
+     "w": "an",
+     "start": 27.007,
+     "end": 27.087
+    },
+    {
+     "w": "old",
+     "start": 27.167,
+     "end": 27.407
+    },
+    {
+     "w": "chain",
+     "start": 27.487,
+     "end": 27.807
+    },
+    {
+     "w": "grows",
+     "start": 27.887,
+     "end": 28.127
+    },
+    {
+     "w": "longer,",
+     "start": 28.207,
+     "end": 28.877
+    },
+    {
+     "w": "and",
+     "start": 28.957,
+     "end": 29.037
+    },
+    {
+     "w": "metal",
+     "start": 29.117,
+     "end": 29.437
+    },
+    {
+     "w": "does",
+     "start": 29.517,
+     "end": 29.677
+    },
+    {
+     "w": "not",
+     "start": 29.757,
+     "end": 29.997
+    },
+    {
+     "w": "stretch",
+     "start": 30.077,
+     "end": 30.397
+    },
+    {
+     "w": "like",
+     "start": 30.477,
+     "end": 30.557
+    },
+    {
+     "w": "rubber.",
+     "start": 30.637,
+     "end": 31.177
+    },
+    {
+     "w": "Why?",
+     "start": 31.257,
+     "end": 31.897
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 32.013,
+   "end": 38.363,
+   "text": "So it is wear, not stretch. The pins inside rub thinner, so each link sits farther apart.",
+   "words": [
+    {
+     "w": "So",
+     "start": 32.013,
+     "end": 32.193
+    },
+    {
+     "w": "it",
+     "start": 32.253,
+     "end": 32.453
+    },
+    {
+     "w": "is",
+     "start": 32.493,
+     "end": 32.653
+    },
+    {
+     "w": "wear,",
+     "start": 32.733,
+     "end": 33.493
+    },
+    {
+     "w": "not",
+     "start": 33.613,
+     "end": 33.733
+    },
+    {
+     "w": "stretch.",
+     "start": 33.813,
+     "end": 34.373
+    },
+    {
+     "w": "The",
+     "start": 34.613,
+     "end": 34.693
+    },
+    {
+     "w": "pins",
+     "start": 34.773,
+     "end": 35.013
+    },
+    {
+     "w": "inside",
+     "start": 35.213,
+     "end": 35.413
+    },
+    {
+     "w": "rub",
+     "start": 35.493,
+     "end": 35.733
+    },
+    {
+     "w": "thinner,",
+     "start": 35.813,
+     "end": 36.373
+    },
+    {
+     "w": "so",
+     "start": 36.493,
+     "end": 36.613
+    },
+    {
+     "w": "each",
+     "start": 36.693,
+     "end": 36.933
+    },
+    {
+     "w": "link",
+     "start": 37.013,
+     "end": 37.253
+    },
+    {
+     "w": "sits",
+     "start": 37.293,
+     "end": 37.493
+    },
+    {
+     "w": "farther",
+     "start": 37.573,
+     "end": 37.813
+    },
+    {
+     "w": "apart.",
+     "start": 37.893,
+     "end": 38.533
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 38.713,
+   "end": 43.674,
+   "text": "But back gears sit close together. A wide chain would rub the next one. What then?",
+   "words": [
+    {
+     "w": "But",
+     "start": 38.713,
+     "end": 38.932
+    },
+    {
+     "w": "back",
+     "start": 39.012,
+     "end": 39.252
+    },
+    {
+     "w": "gears",
+     "start": 39.332,
+     "end": 39.652
+    },
+    {
+     "w": "sit",
+     "start": 39.772,
+     "end": 39.892
+    },
+    {
+     "w": "close",
+     "start": 40.012,
+     "end": 40.132
+    },
+    {
+     "w": "together.",
+     "start": 40.212,
+     "end": 40.942
+    },
+    {
+     "w": "A",
+     "start": 41.022,
+     "end": 41.102
+    },
+    {
+     "w": "wide",
+     "start": 41.262,
+     "end": 41.422
+    },
+    {
+     "w": "chain",
+     "start": 41.542,
+     "end": 41.662
+    },
+    {
+     "w": "would",
+     "start": 41.782,
+     "end": 41.902
+    },
+    {
+     "w": "rub",
+     "start": 42.022,
+     "end": 42.142
+    },
+    {
+     "w": "the",
+     "start": 42.182,
+     "end": 42.222
+    },
+    {
+     "w": "next",
+     "start": 42.302,
+     "end": 42.542
+    },
+    {
+     "w": "one.",
+     "start": 42.662,
+     "end": 43.022
+    },
+    {
+     "w": "What",
+     "start": 43.142,
+     "end": 43.262
+    },
+    {
+     "w": "then?",
+     "start": 43.422,
+     "end": 43.822
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 44.024,
+   "end": 49.552,
+   "text": "So more gears means a thinner chain. With thirteen gears, it is thinner than a pencil.",
+   "words": [
+    {
+     "w": "So",
+     "start": 44.024,
+     "end": 44.248
+    },
+    {
+     "w": "more",
+     "start": 44.488,
+     "end": 44.728
+    },
+    {
+     "w": "gears",
+     "start": 44.808,
+     "end": 45.288
+    },
+    {
+     "w": "means",
+     "start": 45.368,
+     "end": 45.608
+    },
+    {
+     "w": "a",
+     "start": 45.688,
+     "end": 45.768
+    },
+    {
+     "w": "thinner",
+     "start": 45.848,
+     "end": 46.088
+    },
+    {
+     "w": "chain.",
+     "start": 46.168,
+     "end": 46.704
+    },
+    {
+     "w": "With",
+     "start": 46.818,
+     "end": 46.978
+    },
+    {
+     "w": "thirteen",
+     "start": 47.058,
+     "end": 47.458
+    },
+    {
+     "w": "gears,",
+     "start": 47.538,
+     "end": 48.098
+    },
+    {
+     "w": "it",
+     "start": 48.138,
+     "end": 48.178
+    },
+    {
+     "w": "is",
+     "start": 48.298,
+     "end": 48.418
+    },
+    {
+     "w": "thinner",
+     "start": 48.458,
+     "end": 48.658
+    },
+    {
+     "w": "than",
+     "start": 48.738,
+     "end": 48.818
+    },
+    {
+     "w": "a",
+     "start": 48.898,
+     "end": 48.978
+    },
+    {
+     "w": "pencil.",
+     "start": 49.018,
+     "end": 49.778
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 49.902,
+   "end": 53.651,
+   "text": "Follow along, because next we are building a day-night mirror.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 49.902,
+     "end": 50.209
+    },
+    {
+     "w": "along,",
+     "start": 50.449,
+     "end": 50.849
+    },
+    {
+     "w": "because",
+     "start": 51.009,
+     "end": 51.169
+    },
+    {
+     "w": "next",
+     "start": 51.249,
+     "end": 51.649
+    },
+    {
+     "w": "we",
+     "start": 51.729,
+     "end": 51.809
+    },
+    {
+     "w": "are",
+     "start": 51.889,
+     "end": 51.969
+    },
+    {
+     "w": "building",
+     "start": 52.169,
+     "end": 52.369
+    },
+    {
+     "w": "a",
+     "start": 52.449,
+     "end": 52.529
+    },
+    {
+     "w": "day-night",
+     "start": 52.609,
+     "end": 53.089
+    },
+    {
+     "w": "mirror.",
+     "start": 53.169,
+     "end": 53.809
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 54.001,
+   "end": 59.183,
+   "text": "A chain wastes so little because every tooth meets a turning roller, not scraping metal.",
+   "words": [
+    {
+     "w": "A",
+     "start": 54.001,
+     "end": 54.062
+    },
+    {
+     "w": "chain",
+     "start": 54.142,
+     "end": 54.462
+    },
+    {
+     "w": "wastes",
+     "start": 54.542,
+     "end": 54.942
+    },
+    {
+     "w": "so",
+     "start": 55.022,
+     "end": 55.102
+    },
+    {
+     "w": "little",
+     "start": 55.182,
+     "end": 55.502
+    },
+    {
+     "w": "because",
+     "start": 55.662,
+     "end": 55.902
+    },
+    {
+     "w": "every",
+     "start": 56.062,
+     "end": 56.222
+    },
+    {
+     "w": "tooth",
+     "start": 56.382,
+     "end": 56.622
+    },
+    {
+     "w": "meets",
+     "start": 56.702,
+     "end": 56.862
+    },
+    {
+     "w": "a",
+     "start": 56.902,
+     "end": 56.942
+    },
+    {
+     "w": "turning",
+     "start": 57.022,
+     "end": 57.342
+    },
+    {
+     "w": "roller,",
+     "start": 57.422,
+     "end": 57.982
+    },
+    {
+     "w": "not",
+     "start": 58.062,
+     "end": 58.302
+    },
+    {
+     "w": "scraping",
+     "start": 58.382,
+     "end": 58.702
+    },
+    {
+     "w": "metal.",
+     "start": 58.782,
+     "end": 59.262
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 59.533,
+   "end": 65.717,
+   "text": "One rule: twenty steps of a new chain are ten inches. At ten and a sixteenth, it is worn out.",
+   "words": [
+    {
+     "w": "One",
+     "start": 59.533,
+     "end": 59.773
+    },
+    {
+     "w": "rule:",
+     "start": 59.853,
+     "end": 60.373
+    },
+    {
+     "w": "twenty",
+     "start": 60.453,
+     "end": 60.693
+    },
+    {
+     "w": "steps",
+     "start": 60.773,
+     "end": 61.093
+    },
+    {
+     "w": "of",
+     "start": 61.133,
+     "end": 61.173
+    },
+    {
+     "w": "a",
+     "start": 61.253,
+     "end": 61.293
+    },
+    {
+     "w": "new",
+     "start": 61.333,
+     "end": 61.493
+    },
+    {
+     "w": "chain",
+     "start": 61.573,
+     "end": 61.893
+    },
+    {
+     "w": "are",
+     "start": 61.973,
+     "end": 62.133
+    },
+    {
+     "w": "ten",
+     "start": 62.253,
+     "end": 62.373
+    },
+    {
+     "w": "inches.",
+     "start": 62.453,
+     "end": 63.183
+    },
+    {
+     "w": "At",
+     "start": 63.303,
+     "end": 63.423
+    },
+    {
+     "w": "ten",
+     "start": 63.543,
+     "end": 63.663
+    },
+    {
+     "w": "and",
+     "start": 63.743,
+     "end": 63.823
+    },
+    {
+     "w": "a",
+     "start": 63.903,
+     "end": 63.983
+    },
+    {
+     "w": "sixteenth,",
+     "start": 64.103,
+     "end": 64.773
+    },
+    {
+     "w": "it",
+     "start": 64.853,
+     "end": 64.933
+    },
+    {
+     "w": "is",
+     "start": 64.973,
+     "end": 65.013
+    },
+    {
+     "w": "worn",
+     "start": 65.093,
+     "end": 65.333
+    },
+    {
+     "w": "out.",
+     "start": 65.453,
+     "end": 65.813
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 66.067,
+   "end": 69.354,
+   "text": "And congrats, you just built a bicycle chain yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 66.067,
+     "end": 66.212
+    },
+    {
+     "w": "congrats,",
+     "start": 66.332,
+     "end": 67.172
+    },
+    {
+     "w": "you",
+     "start": 67.252,
+     "end": 67.412
+    },
+    {
+     "w": "just",
+     "start": 67.532,
+     "end": 67.652
+    },
+    {
+     "w": "built",
+     "start": 67.732,
+     "end": 67.812
+    },
+    {
+     "w": "a",
+     "start": 67.892,
+     "end": 67.932
+    },
+    {
+     "w": "bicycle",
+     "start": 67.972,
+     "end": 68.372
+    },
+    {
+     "w": "chain",
+     "start": 68.452,
+     "end": 68.612
+    },
+    {
+     "w": "yourself.",
+     "start": 68.692,
+     "end": 69.412
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 69.704,
+   "end": 71.768,
+   "text": "And it still finds your trouser leg.",
+   "words": [
+    {
+     "w": "And",
+     "start": 69.704,
+     "end": 69.816
+    },
+    {
+     "w": "it",
+     "start": 69.896,
+     "end": 69.976
+    },
+    {
+     "w": "still",
+     "start": 70.056,
+     "end": 70.376
+    },
+    {
+     "w": "finds",
+     "start": 70.536,
+     "end": 70.829
+    },
+    {
+     "w": "your",
+     "start": 70.883,
+     "end": 70.936
+    },
+    {
+     "w": "trouser",
+     "start": 71.016,
+     "end": 71.336
+    },
+    {
+     "w": "leg.",
+     "start": 71.416,
+     "end": 71.976
+    }
+   ]
+  }
+ ]
+}

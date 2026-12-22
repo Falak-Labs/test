@@ -1,0 +1,13 @@
+golfball: 74.65s, 2240 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/golfball/cover.png: ['GOLF BALL'] (frame 0 of the video)
+video done in 355s
+audio done
+final out/golfball/golfball_final.mp4
+QA  duration 74.67s  loudness -14.0 LUFS  true peak -1.8 dBFS  1080x1920 @ 30/1  frames 2240
+QA sheet out/golfball/qa_sheet.png

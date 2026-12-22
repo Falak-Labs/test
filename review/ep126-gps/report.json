@@ -1,0 +1,235 @@
+{
+ "slug": "ep126-gps",
+ "kit": "gps",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "Your phone finds you by listening to clocks in space.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "It never sends them a thing. So how does it know where you are?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "About thirty satellites circle Earth, each sending the exact time from its atomic clock.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But the phone needs distances, and there's no tape measure to space.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So it checks how late each time signal arrives. Signals travel at light speed, so late means far.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "One distance isn't a place. You could be anywhere on a giant circle.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So it uses more satellites. Where their circles cross is where you are.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But your phone's clock is cheap. A millionth of a second off puts you 300 metres away.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So a fourth satellite helps it fix its own clock.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a golf ball, dimples and all.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "It times the signals. Each delay gives a distance, and four distances meet at one spot: you.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "Up there, clocks tick a little fast, as Einstein said. Uncorrected, maps would drift about ten kilometres a day.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built GPS yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "All those satellites and Einstein's math, and you still spin around to see which way to walk.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 73.67,
+   "lufs": -14.0,
+   "peak": -1.8,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "5/194",
+   "mix_lines_off": [
+    "L 3 1 diff  | About 30 satellites circle Earth, each sending the exact time from its atomic clock.",
+    "L 8 1 diff  | But your phone's clock is cheap. A millionth of a second off puts you 300 meters away.",
+    "L12 1 diff  | Up there, clocks tick a little fast, as Einstein said. Uncorrected, maps would drift about 10 kilometers a day.",
+    "L14 2 diff  | All those satellites and Einstein's math have you still been around to see which way to walk?"
+   ],
+   "size_mb": 12.0,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "جوالك يعرف مكانك لأنه يسمع ساعات في الفضاء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "وما يرسل لها شي. كيف يعرف وين أنت؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فيه حوالي ثلاثين قمر صناعي، وكل واحد يرسل الوقت بالضبط.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الجوال يحتاج مسافات، وما فيه متر للفضاء.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فيقيس كم تأخرت كل إشارة، لأن التأخير يعني إن القمر بعيد.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس مسافة وحدة ما تكفي، ممكن تكون في أي مكان على دايرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "عشان كذا يستخدم أقمار أكثر، ووين تتقاطع الدواير، هناك أنت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس ساعة الجوال رخيصة. وغلطة جزء من مليون من الثانية تبعدك ثلاث مية متر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالحل قمر رابع، يساعده يصلّح ساعته.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كورة الجولف، وليش فيها حفر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "يحسب وقت الإشارات. كل تأخير يعطي مسافة، وأربع مسافات تتلاقى عندك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وفوق، الساعات تمشي أسرع شوي، ولو ما صلّحوها، الخريطة تغلط عشرة كيلو باليوم.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت الجي بي إس بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "كل هذي الأقمار، وأنت لسّا تلف حول نفسك تدوّر الطريق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.1,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.4,
+   "cover": true
+  }
+ }
+}

@@ -1,0 +1,12 @@
+fireworks_ar_sa: 66.30s, 1989 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+video done in 474s
+audio done
+final out/fireworks_ar_sa/fireworks_ar_sa_final.mp4
+QA  duration 66.30s  loudness -14.0 LUFS  true peak -1.7 dBFS  1080x1920 @ 30/1  frames 1989
+QA sheet out/fireworks_ar_sa/qa_sheet.png

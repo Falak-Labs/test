@@ -1,0 +1,923 @@
+{
+ "voice": "elevenlabs:2LxhCRvenFtT95JOekmF",
+ "model": "eleven_v4",
+ "tempo": 1.12,
+ "gap": 0.35,
+ "duration": 66.344,
+ "words": 160,
+ "words_per_sec": 2.41,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 4.911,
+   "text": "Y'all, twenty-one elephants once marched across this bridge... on purpose.",
+   "words": [
+    {
+     "w": "Y'all,",
+     "start": 0.143,
+     "end": 0.75
+    },
+    {
+     "w": "twenty-one",
+     "start": 0.929,
+     "end": 1.429
+    },
+    {
+     "w": "elephants",
+     "start": 1.571,
+     "end": 2.0
+    },
+    {
+     "w": "once",
+     "start": 2.143,
+     "end": 2.357
+    },
+    {
+     "w": "marched",
+     "start": 2.429,
+     "end": 2.643
+    },
+    {
+     "w": "across",
+     "start": 2.714,
+     "end": 3.0
+    },
+    {
+     "w": "this",
+     "start": 3.107,
+     "end": 3.214
+    },
+    {
+     "w": "bridge...",
+     "start": 3.536,
+     "end": 3.911
+    },
+    {
+     "w": "on",
+     "start": 3.982,
+     "end": 4.196
+    },
+    {
+     "w": "purpose.",
+     "start": 4.482,
+     "end": 4.982
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 5.223,
+   "end": 9.288,
+   "text": "Its engineer died before work even started. So who finished it?",
+   "words": [
+    {
+     "w": "Its",
+     "start": 5.366,
+     "end": 5.509
+    },
+    {
+     "w": "engineer",
+     "start": 5.58,
+     "end": 6.009
+    },
+    {
+     "w": "died",
+     "start": 6.152,
+     "end": 6.437
+    },
+    {
+     "w": "before",
+     "start": 6.509,
+     "end": 6.723
+    },
+    {
+     "w": "work",
+     "start": 6.866,
+     "end": 7.009
+    },
+    {
+     "w": "even",
+     "start": 7.08,
+     "end": 7.295
+    },
+    {
+     "w": "started.",
+     "start": 7.366,
+     "end": 8.009
+    },
+    {
+     "w": "So",
+     "start": 8.152,
+     "end": 8.295
+    },
+    {
+     "w": "who",
+     "start": 8.509,
+     "end": 8.652
+    },
+    {
+     "w": "finished",
+     "start": 8.723,
+     "end": 9.08
+    },
+    {
+     "w": "it?",
+     "start": 9.152,
+     "end": 9.509
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.601,
+   "end": 14.045,
+   "text": "So his son took over, sinking giant wooden boxes to the riverbed.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.873,
+     "end": 10.016
+    },
+    {
+     "w": "his",
+     "start": 10.087,
+     "end": 10.302
+    },
+    {
+     "w": "son",
+     "start": 10.373,
+     "end": 10.588
+    },
+    {
+     "w": "took",
+     "start": 10.659,
+     "end": 10.802
+    },
+    {
+     "w": "over,",
+     "start": 10.873,
+     "end": 11.445
+    },
+    {
+     "w": "sinking",
+     "start": 11.516,
+     "end": 11.873
+    },
+    {
+     "w": "giant",
+     "start": 12.016,
+     "end": 12.373
+    },
+    {
+     "w": "wooden",
+     "start": 12.445,
+     "end": 12.659
+    },
+    {
+     "w": "boxes",
+     "start": 12.73,
+     "end": 13.087
+    },
+    {
+     "w": "to",
+     "start": 13.159,
+     "end": 13.23
+    },
+    {
+     "w": "the",
+     "start": 13.302,
+     "end": 13.337
+    },
+    {
+     "w": "riverbed.",
+     "start": 13.373,
+     "end": 14.23
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.357,
+   "end": 17.554,
+   "text": "But river water rushes in from below!",
+   "words": [
+    {
+     "w": "But",
+     "start": 15.045,
+     "end": 15.188
+    },
+    {
+     "w": "river",
+     "start": 15.33,
+     "end": 15.545
+    },
+    {
+     "w": "water",
+     "start": 15.616,
+     "end": 15.902
+    },
+    {
+     "w": "rushes",
+     "start": 16.116,
+     "end": 16.473
+    },
+    {
+     "w": "in",
+     "start": 16.545,
+     "end": 16.688
+    },
+    {
+     "w": "from",
+     "start": 16.759,
+     "end": 16.902
+    },
+    {
+     "w": "below!",
+     "start": 16.973,
+     "end": 17.759
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 17.867,
+   "end": 22.251,
+   "text": "So pumped-in air pushes the water out, and men dig inside.",
+   "words": [
+    {
+     "w": "So",
+     "start": 18.081,
+     "end": 18.296
+    },
+    {
+     "w": "pumped-in",
+     "start": 18.438,
+     "end": 18.867
+    },
+    {
+     "w": "air",
+     "start": 19.01,
+     "end": 19.224
+    },
+    {
+     "w": "pushes",
+     "start": 19.367,
+     "end": 19.724
+    },
+    {
+     "w": "the",
+     "start": 19.796,
+     "end": 19.867
+    },
+    {
+     "w": "water",
+     "start": 20.01,
+     "end": 20.153
+    },
+    {
+     "w": "out,",
+     "start": 20.224,
+     "end": 20.546
+    },
+    {
+     "w": "and",
+     "start": 20.724,
+     "end": 20.867
+    },
+    {
+     "w": "men",
+     "start": 20.938,
+     "end": 21.224
+    },
+    {
+     "w": "dig",
+     "start": 21.367,
+     "end": 21.51
+    },
+    {
+     "w": "inside.",
+     "start": 21.581,
+     "end": 22.367
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 22.563,
+   "end": 26.787,
+   "text": "But climb out too fast, and you get the bends. Even the boss got them!",
+   "words": [
+    {
+     "w": "But",
+     "start": 22.706,
+     "end": 22.849
+    },
+    {
+     "w": "climb",
+     "start": 22.921,
+     "end": 23.135
+    },
+    {
+     "w": "out",
+     "start": 23.206,
+     "end": 23.349
+    },
+    {
+     "w": "too",
+     "start": 23.456,
+     "end": 23.563
+    },
+    {
+     "w": "fast,",
+     "start": 23.778,
+     "end": 24.028
+    },
+    {
+     "w": "and",
+     "start": 24.063,
+     "end": 24.206
+    },
+    {
+     "w": "you",
+     "start": 24.278,
+     "end": 24.421
+    },
+    {
+     "w": "get",
+     "start": 24.492,
+     "end": 24.563
+    },
+    {
+     "w": "the",
+     "start": 24.671,
+     "end": 24.778
+    },
+    {
+     "w": "bends.",
+     "start": 24.813,
+     "end": 25.483
+    },
+    {
+     "w": "Even",
+     "start": 25.59,
+     "end": 25.697
+    },
+    {
+     "w": "the",
+     "start": 25.769,
+     "end": 25.84
+    },
+    {
+     "w": "boss",
+     "start": 25.983,
+     "end": 26.126
+    },
+    {
+     "w": "got",
+     "start": 26.197,
+     "end": 26.412
+    },
+    {
+     "w": "them!",
+     "start": 26.483,
+     "end": 26.787
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 27.099,
+   "end": 30.995,
+   "text": "So he ran the job from his bed, watching through a telescope.",
+   "words": [
+    {
+     "w": "So",
+     "start": 27.281,
+     "end": 27.424
+    },
+    {
+     "w": "he",
+     "start": 27.496,
+     "end": 27.71
+    },
+    {
+     "w": "ran",
+     "start": 27.817,
+     "end": 27.924
+    },
+    {
+     "w": "the",
+     "start": 27.996,
+     "end": 28.067
+    },
+    {
+     "w": "job",
+     "start": 28.138,
+     "end": 28.353
+    },
+    {
+     "w": "from",
+     "start": 28.424,
+     "end": 28.496
+    },
+    {
+     "w": "his",
+     "start": 28.567,
+     "end": 28.781
+    },
+    {
+     "w": "bed,",
+     "start": 28.853,
+     "end": 29.379
+    },
+    {
+     "w": "watching",
+     "start": 29.558,
+     "end": 29.915
+    },
+    {
+     "w": "through",
+     "start": 29.987,
+     "end": 30.058
+    },
+    {
+     "w": "a",
+     "start": 30.129,
+     "end": 30.201
+    },
+    {
+     "w": "telescope.",
+     "start": 30.272,
+     "end": 31.129
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 31.307,
+   "end": 34.978,
+   "text": "But a crook sold them bad wire for the cables!",
+   "words": [
+    {
+     "w": "But",
+     "start": 32.005,
+     "end": 32.148
+    },
+    {
+     "w": "a",
+     "start": 32.184,
+     "end": 32.22
+    },
+    {
+     "w": "crook",
+     "start": 32.362,
+     "end": 32.648
+    },
+    {
+     "w": "sold",
+     "start": 32.72,
+     "end": 32.934
+    },
+    {
+     "w": "them",
+     "start": 33.041,
+     "end": 33.148
+    },
+    {
+     "w": "bad",
+     "start": 33.22,
+     "end": 33.505
+    },
+    {
+     "w": "wire",
+     "start": 33.648,
+     "end": 33.934
+    },
+    {
+     "w": "for",
+     "start": 34.005,
+     "end": 34.077
+    },
+    {
+     "w": "the",
+     "start": 34.148,
+     "end": 34.22
+    },
+    {
+     "w": "cables!",
+     "start": 34.291,
+     "end": 35.148
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 35.29,
+   "end": 38.991,
+   "text": "So they added a hundred fifty extra wires to every cable.",
+   "words": [
+    {
+     "w": "So",
+     "start": 35.431,
+     "end": 35.574
+    },
+    {
+     "w": "they",
+     "start": 35.646,
+     "end": 35.788
+    },
+    {
+     "w": "added",
+     "start": 35.86,
+     "end": 36.074
+    },
+    {
+     "w": "a",
+     "start": 36.146,
+     "end": 36.217
+    },
+    {
+     "w": "hundred",
+     "start": 36.288,
+     "end": 36.503
+    },
+    {
+     "w": "fifty",
+     "start": 36.646,
+     "end": 36.86
+    },
+    {
+     "w": "extra",
+     "start": 37.074,
+     "end": 37.36
+    },
+    {
+     "w": "wires",
+     "start": 37.431,
+     "end": 37.788
+    },
+    {
+     "w": "to",
+     "start": 37.86,
+     "end": 38.074
+    },
+    {
+     "w": "every",
+     "start": 38.146,
+     "end": 38.431
+    },
+    {
+     "w": "cable.",
+     "start": 38.467,
+     "end": 39.074
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 39.304,
+   "end": 43.918,
+   "text": "Hit follow, 'cause next we're building a metro where the trains drive themselves.",
+   "words": [
+    {
+     "w": "Hit",
+     "start": 39.375,
+     "end": 39.518
+    },
+    {
+     "w": "follow,",
+     "start": 39.661,
+     "end": 40.161
+    },
+    {
+     "w": "'cause",
+     "start": 40.446,
+     "end": 40.661
+    },
+    {
+     "w": "next",
+     "start": 40.804,
+     "end": 40.946
+    },
+    {
+     "w": "we're",
+     "start": 41.089,
+     "end": 41.232
+    },
+    {
+     "w": "building",
+     "start": 41.375,
+     "end": 41.518
+    },
+    {
+     "w": "a",
+     "start": 41.589,
+     "end": 41.661
+    },
+    {
+     "w": "metro",
+     "start": 41.839,
+     "end": 42.018
+    },
+    {
+     "w": "where",
+     "start": 42.089,
+     "end": 42.161
+    },
+    {
+     "w": "the",
+     "start": 42.232,
+     "end": 42.375
+    },
+    {
+     "w": "trains",
+     "start": 42.446,
+     "end": 42.732
+    },
+    {
+     "w": "drive",
+     "start": 42.804,
+     "end": 43.018
+    },
+    {
+     "w": "themselves.",
+     "start": 43.089,
+     "end": 44.018
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 44.23,
+   "end": 50.57,
+   "text": "The answer? His wife, Emily! She learned the math, ran the job, and rode across first.",
+   "words": [
+    {
+     "w": "The",
+     "start": 44.445,
+     "end": 44.516
+    },
+    {
+     "w": "answer?",
+     "start": 44.587,
+     "end": 45.177
+    },
+    {
+     "w": "His",
+     "start": 45.248,
+     "end": 45.391
+    },
+    {
+     "w": "wife,",
+     "start": 45.534,
+     "end": 45.891
+    },
+    {
+     "w": "Emily!",
+     "start": 45.962,
+     "end": 46.498
+    },
+    {
+     "w": "She",
+     "start": 47.141,
+     "end": 47.248
+    },
+    {
+     "w": "learned",
+     "start": 47.355,
+     "end": 47.498
+    },
+    {
+     "w": "the",
+     "start": 47.534,
+     "end": 47.605
+    },
+    {
+     "w": "math,",
+     "start": 47.677,
+     "end": 48.105
+    },
+    {
+     "w": "ran",
+     "start": 48.248,
+     "end": 48.462
+    },
+    {
+     "w": "the",
+     "start": 48.534,
+     "end": 48.605
+    },
+    {
+     "w": "job,",
+     "start": 48.784,
+     "end": 49.07
+    },
+    {
+     "w": "and",
+     "start": 49.177,
+     "end": 49.391
+    },
+    {
+     "w": "rode",
+     "start": 49.462,
+     "end": 49.605
+    },
+    {
+     "w": "across",
+     "start": 49.677,
+     "end": 49.962
+    },
+    {
+     "w": "first.",
+     "start": 50.105,
+     "end": 50.677
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 50.882,
+   "end": 55.563,
+   "text": "Four cables, over five thousand wires each, and twenty-one elephants.",
+   "words": [
+    {
+     "w": "Four",
+     "start": 50.947,
+     "end": 51.09
+    },
+    {
+     "w": "cables,",
+     "start": 51.233,
+     "end": 51.84
+    },
+    {
+     "w": "over",
+     "start": 51.947,
+     "end": 52.233
+    },
+    {
+     "w": "five",
+     "start": 52.304,
+     "end": 52.519
+    },
+    {
+     "w": "thousand",
+     "start": 52.733,
+     "end": 53.09
+    },
+    {
+     "w": "wires",
+     "start": 53.162,
+     "end": 53.519
+    },
+    {
+     "w": "each,",
+     "start": 53.59,
+     "end": 54.019
+    },
+    {
+     "w": "and",
+     "start": 54.09,
+     "end": 54.162
+    },
+    {
+     "w": "twenty-one",
+     "start": 54.233,
+     "end": 54.804
+    },
+    {
+     "w": "elephants.",
+     "start": 54.876,
+     "end": 55.662
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 55.876,
+   "end": 59.206,
+   "text": "And congrats, you just built the Brooklyn Bridge yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 55.947,
+     "end": 56.09
+    },
+    {
+     "w": "congrats,",
+     "start": 56.162,
+     "end": 57.054
+    },
+    {
+     "w": "you",
+     "start": 57.233,
+     "end": 57.376
+    },
+    {
+     "w": "just",
+     "start": 57.483,
+     "end": 57.59
+    },
+    {
+     "w": "built",
+     "start": 57.662,
+     "end": 57.733
+    },
+    {
+     "w": "the",
+     "start": 57.804,
+     "end": 57.876
+    },
+    {
+     "w": "Brooklyn",
+     "start": 57.947,
+     "end": 58.233
+    },
+    {
+     "w": "Bridge",
+     "start": 58.304,
+     "end": 58.519
+    },
+    {
+     "w": "yourself.",
+     "start": 58.626,
+     "end": 59.376
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 59.519,
+   "end": 66.327,
+   "text": "Twenty-one elephants, and it held... Your uncle sits on a plastic chair: crack!",
+   "words": [
+    {
+     "w": "Twenty-one",
+     "start": 59.802,
+     "end": 60.864
+    },
+    {
+     "w": "elephants,",
+     "start": 61.007,
+     "end": 61.793
+    },
+    {
+     "w": "and",
+     "start": 61.864,
+     "end": 61.936
+    },
+    {
+     "w": "it",
+     "start": 62.007,
+     "end": 62.079
+    },
+    {
+     "w": "held...",
+     "start": 62.15,
+     "end": 62.704
+    },
+    {
+     "w": "Your",
+     "start": 63.748,
+     "end": 63.891
+    },
+    {
+     "w": "uncle",
+     "start": 63.998,
+     "end": 64.177
+    },
+    {
+     "w": "sits",
+     "start": 64.248,
+     "end": 64.462
+    },
+    {
+     "w": "on",
+     "start": 64.534,
+     "end": 64.605
+    },
+    {
+     "w": "a",
+     "start": 64.641,
+     "end": 64.677
+    },
+    {
+     "w": "plastic",
+     "start": 64.748,
+     "end": 65.105
+    },
+    {
+     "w": "chair:",
+     "start": 65.177,
+     "end": 65.721
+    },
+    {
+     "w": "crack!",
+     "start": 65.793,
+     "end": 66.436
+    }
+   ]
+  }
+ ]
+}

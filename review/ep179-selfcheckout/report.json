@@ -1,0 +1,233 @@
+{
+ "slug": "ep179-selfcheckout",
+ "kit": "selfcheckout",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A self-checkout machine cannot see what you put in the bag.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "Yet it says something is wrong in the bagging area. So how does it know?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "So it weighs the bagging area. Each item you scan has a weight the machine expects, and you may go on only if the two match.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But loose fruit has no barcode, so the machine cannot know what it is.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So you pick the kind on the screen, and the scale weighs it.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But no scale is exact. A patent says weight measurement errors do occur.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So a match only has to be close. The machine stops when the weights differ by more than a set amount.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But one article says light things, like bread or a thin fruit bag, can confuse the scale.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the machine tells you to wait, and a person comes to check.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a lunar lander.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The machine does not see your bag. It only checks that the weight is what it expected.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "These machines reached shoppers in July nineteen eighty-six, and by twenty thirteen there were one hundred ninety-one thousand of them.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a self-checkout yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "The scale has never once doubted itself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.8,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "12/209",
+   "mix_lines_off": [
+    "L12 10 diff | These machines reached shoppers in July 1986, and by 2013 there were 191,000 of them.",
+    "L13 2 diff  | And congrats, you just built a self check out yourself."
+   ],
+   "size_mb": 10.4,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "مكينة الكاشير الذاتي ما تقدر تشوف وش حطّيت في الكيس.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "ومع كذا تقول إن فيه شي غلط في الأكياس. طيب، كيف تعرف؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "فهي تزن الأكياس. وكل غرض تمسحه له وزن متوقع، وما تكمّل إلا لو الوزن نفسه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس الفواكه ما عليها باركود، فالمكينة ما تعرف وش هي.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فتختار نوعها من الشاشة، عشان الميزان يوزنها.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس ما فيه ميزان دقيق. وبراءة اختراع تقول إن أخطاء الوزن تصير.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فيكفي إن الوزنين يتقاربون، وتوقف المكينة لو الفرق أكبر من حد معيّن.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس مقالة تقول إن الأشياء الخفيفة، مثل الخبز، تلخبط الميزان.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فتقول لك انتظر، عشان يجي موظف يشوف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني مركبة هبوط على القمر.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "المكينة ما تشوف كيسك. هي بس تتأكد إن الوزن مثل ما توقعت.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "بدأت في يوليو ألف وتسعمية وستة وثمانين. وفي ألفين وثلاثة عشر صارت مية وواحد وتسعين ألف مكينة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت كاشير ذاتي بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "الميزان عمره ما شك في نفسه ولا مرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 72.9,
+   "lufs": -14.0,
+   "peak": -2.1,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 10.1,
+   "cover": true
+  }
+ }
+}

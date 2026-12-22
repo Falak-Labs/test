@@ -1,0 +1,170 @@
+{
+ "title": "Kitchen",
+ "slow_take": true,
+ "word": {
+  "full": "Knife",
+  "parts": [
+   "Kni",
+   "fe"
+  ],
+  "say": [
+   "NY",
+   "f"
+  ],
+  "tts": [
+   "Ny",
+   "f"
+  ],
+  "slow": "Ny... f.",
+  "mean": "سكين",
+  "ar": {
+   "ma": "نايف",
+   "pa": "نايف"
+  }
+ },
+ "en": [
+  [
+   "Be careful.",
+   "A",
+   "speech",
+   {}
+  ],
+  [
+   "It is very sharp.",
+   "L",
+   "star",
+   {}
+  ],
+  [
+   "Please help me.",
+   "A",
+   "heart",
+   {}
+  ],
+  [
+   "Good job!",
+   "L",
+   "thumbs_up",
+   {}
+  ]
+ ],
+ "hookword": {
+  "word": "Knife",
+  "mark": [
+   0,
+   1
+  ]
+ },
+ "ma": {
+  "hook": [
+   [
+    "Knife fiha K skita! Fin hiya? Bqa 7ta l-akhir!",
+    "Knife فيها K ساكتة! فين هي؟ بقا حتى للآخر!",
+    "Knife has a silent K! Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سكين",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Dir bal.",
+    "دير بال."
+   ],
+   [
+    "Hiya 7adda bzzaf.",
+    "هي حادة بزاف."
+   ],
+   [
+    "3awenni, 3afak.",
+    "عاوني، عافاك."
+   ],
+   [
+    "Bravo!",
+    "برافو!"
+   ],
+   [
+    "Choukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I cut bread with a knife.",
+   "hot": [
+    5
+   ],
+   "dz": "Kan9ta3 l-khobz b skina.",
+   "ar": "كنقطع الخبز ب سكينة."
+  },
+  "ah": [
+   "ناي",
+   "ف"
+  ],
+  "mean": "سكين",
+  "hookq": "فين هي؟",
+  "stay": "بقا حتى للآخر!"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Knife fiha K sakta! Wein hiyye? Dallak la-akher!",
+    "Knife فيها K ساكتة! وين هي؟ ضلك للآخر!",
+    "Knife has a silent K! Where is it? Stay to the end!"
+   ]
+  ],
+  "board": [
+   "سكين",
+   "= ? ?"
+  ],
+  "ph": [
+   [
+    "Intabeh.",
+    "انتبه."
+   ],
+   [
+    "Hiyye hadde ktir.",
+    "هي حادة كتير."
+   ],
+   [
+    "Sa3idni, min fadlak.",
+    "ساعدني، من فضلك."
+   ],
+   [
+    "Brafo!",
+    "برافو!"
+   ],
+   [
+    "Shukran!",
+    "شكرا!"
+   ]
+  ],
+  "ph5": [
+   "Thank you!",
+   "A",
+   "smile",
+   {}
+  ],
+  "sent": {
+   "en": "I cut bread with a knife.",
+   "hot": [
+    5
+   ],
+   "dz": "Bqta3 el-khobez bel-sikkeen.",
+   "ar": "بقطع الخبز بالسكين."
+  },
+  "ah": [
+   "ناي",
+   "ف"
+  ],
+  "mean": "سكين",
+  "hookq": "وين هي؟",
+  "stay": "ضلك للآخر!"
+ }
+}

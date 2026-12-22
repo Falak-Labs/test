@@ -1,0 +1,9 @@
+# Yallah Say, episode 72 (pa): five phrases, quiz, hard word (Sorry, I didn't understand.) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | ما فهمت الإنجليزي؟ كيف بتقولها؟
+T | p01t | قول معي شوي شوي:
+T | p02t | هسا بسرعة!
+T | p03t | كمان مرة!
+T | p04t | مع شبابك، قول بس:
+T | p05t | رح يردلك:
+T | o1 | عجبتك؟ جربها مع أول حدا يحكي معك إنجليزي، وتابعنا عشان تتعلم جملة جديدة كل يوم!

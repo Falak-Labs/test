@@ -1,0 +1,13 @@
+greenwave: 72.64s, 2179 frames
+Unable to revert mtime: /usr/share/fonts
+Unable to revert mtime: /usr/share/fonts/truetype
+Unable to revert mtime: /usr/share/fonts/truetype/dejavu
+Unable to revert mtime: /usr/share/fonts/truetype/lato
+Unable to revert mtime: /usr/share/fonts/truetype/liberation
+Unable to revert mtime: /usr/share/fonts/truetype/noto
+cover out/greenwave/cover.png: ['GREEN', 'WAVE'] (frame 0 of the video)
+video done in 402s
+audio done
+final out/greenwave/greenwave_final.mp4
+QA  duration 72.63s  loudness -14.0 LUFS  true peak -2.0 dBFS  1080x1920 @ 30/1  frames 2179
+QA sheet out/greenwave/qa_sheet.png

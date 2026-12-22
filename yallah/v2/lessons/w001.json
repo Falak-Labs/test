@@ -1,0 +1,146 @@
+{
+ "id": "w001",
+ "kind": "word",
+ "place": "cafe",
+ "icon": "coffee",
+ "title_en": "Hard word: chocolate",
+ "en": {
+  "cold": "Who ate all the chocolate?",
+  "lines": [
+   {
+    "en": "I love chocolate.",
+    "hot": [
+     2
+    ]
+   },
+   {
+    "en": "A hot chocolate, please.",
+    "hot": [
+     2
+    ]
+   },
+   {
+    "en": "Do you want some chocolate?",
+    "hot": [
+     4
+    ]
+   }
+  ],
+  "word": {
+   "full": "Chocolate",
+   "parts": [
+    "Choc",
+    "late"
+   ],
+   "say": [
+    "CHOK",
+    "lit"
+   ],
+   "not": "It's not cho-co-lah-teh.",
+   "trap": {
+    "from": 4,
+    "to": 5,
+    "reads": "ساكتة"
+   }
+  },
+  "sent": {
+   "en": "I bought chocolate for Eid.",
+   "hot": [
+    2
+   ]
+  }
+ },
+ "ma": {
+  "title": "كلمة صعيبة",
+  "hook": {
+   "ar": "واش كتگول «شوكولايت»؟ غلط! فيها غير 2 ديال المقاطع… سمع!",
+   "say": "واش كتگول «شوكولايت»؟ غلط! فيها غير جوج ديال المقاطع… سمع!",
+   "lat": "Wach katgoul «chocolate»? Ghalat! Fiha ghir 2 dyal l-ma9ati3… sme3!",
+   "banner": "2 مقاطع وصافي!"
+  },
+  "lines": [
+   {
+    "ar": "كنبغي الشكلاط.",
+    "lat": "Kanbghi ch-choklat."
+   },
+   {
+    "ar": "واحد الشكلاط سخون، عافاك.",
+    "lat": "Wa7ed ch-choklat skhoun, 3afak."
+   },
+   {
+    "ar": "بغيتي شوية ديال الشكلاط؟",
+    "lat": "Bghiti chwiya dyal ch-choklat?"
+   }
+  ],
+  "sent": {
+   "ar": "شريت الشكلاط للعيد.",
+   "lat": "Chrit ch-choklat l-l3id."
+  },
+  "word_ar": [
+   "تشوك",
+   "لِت"
+  ],
+  "word_mean": "الشكلاط",
+  "quiz": [
+   {
+    "ar": "كيفاش تگول: كنبغي الشكلاط؟",
+    "lat": "Kifach tgoul: kanbghi ch-choklat?",
+    "show": "كنبغي الشكلاط",
+    "answer": "l1"
+   },
+   {
+    "ar": "وكيفاش تگول: شريت الشكلاط للعيد؟",
+    "lat": "W kifach tgoul: chrit ch-choklat l-l3id?",
+    "show": "شريت الشكلاط للعيد",
+    "answer": "sent"
+   }
+  ],
+  "cold_tr": "شكون كلا الشكلاط كامل؟"
+ },
+ "pa": {
+  "title": "كلمة صعبة",
+  "hook": {
+   "ar": "بتحكي «شوكولايت»؟ غلط! هي مقطعين بس… اسمع!",
+   "lat": "Bte7ki «chocolate»? Ghalat! Hiyye ma2ta3en bas… isma3!",
+   "banner": "مقطعين وبس!"
+  },
+  "lines": [
+   {
+    "ar": "بحب الشوكولاتة.",
+    "lat": "Ba7ebb esh-shokolata."
+   },
+   {
+    "ar": "شوكولاتة سخنة، لو سمحت.",
+    "lat": "Shokolata sukhne, law sama7t."
+   },
+   {
+    "ar": "بدك شوية شوكولاتة؟",
+    "lat": "Biddak shwayyet shokolata?"
+   }
+  ],
+  "sent": {
+   "ar": "اشتريت شوكولاتة للعيد.",
+   "lat": "Ishtaret shokolata lal-3id."
+  },
+  "word_ar": [
+   "تشوك",
+   "لِت"
+  ],
+  "word_mean": "الشوكولاتة",
+  "quiz": [
+   {
+    "ar": "كيف بتحكي: بحب الشوكولاتة؟",
+    "lat": "Kif bte7ki: ba7ebb esh-shokolata?",
+    "show": "بحب الشوكولاتة",
+    "answer": "l1"
+   },
+   {
+    "ar": "وكيف بتحكي: اشتريت شوكولاتة للعيد؟",
+    "lat": "W kif bte7ki: ishtaret shokolata lal-3id?",
+    "show": "اشتريت شوكولاتة للعيد",
+    "answer": "sent"
+   }
+  ],
+  "cold_tr": "مين أكل كل الشوكولاتة؟"
+ }
+}

@@ -1,0 +1,9 @@
+# Yallah Say, episode 89 (pa): five phrases, quiz, hard word (What time is it, please?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | بدك تعرف الساعة؟ كيف بتسأل؟
+T | p01t | قول معي شوي شوي:
+T | p02t | هسا بسرعة!
+T | p03t | كمان مرة!
+T | p04t | مع شبابك، قول بس:
+T | p05t | رح يردلك:
+T | o1 | عجبتك؟ جربها اليوم، وتابعنا عشان تتعلم جملة جديدة كل يوم!

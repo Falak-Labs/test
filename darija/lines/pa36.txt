@@ -1,0 +1,12 @@
+# Yallah Say, episode 36 (pa): five phrases, quiz, hard word (Receipt) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | Receipt فيها P، بس ولا حدا بيلفظها! شو السر؟ ضلك للآخر!
+T | p01t | بكم هاد؟
+T | p02t | كتير غالي.
+T | p03t | بقدر أدفع بالكرت؟
+T | p04t | خلّيها معك.
+T | p05t | شكرا، منشوفك قريب.
+T | tw | Receipt.
+T | w6 | Good job! Receipt!
+T | v2 | دايما بطلب الإيصال.
+T | Tsl | Ri... seet.

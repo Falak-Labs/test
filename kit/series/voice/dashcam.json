@@ -1,0 +1,1138 @@
+{
+ "voice": "elevenlabs:nqaA40rgmx8bErepAi0Y",
+ "model": "eleven_v4",
+ "tempo": 1.0,
+ "gap": 0.35,
+ "duration": 68.916,
+ "words": 203,
+ "words_per_sec": 2.95,
+ "lines": [
+  {
+   "line": 1,
+   "start": 0.0,
+   "end": 3.678,
+   "text": "A dash cam records your whole drive and never runs out of space.",
+   "words": [
+    {
+     "w": "A",
+     "start": 0.0,
+     "end": 0.073
+    },
+    {
+     "w": "dash",
+     "start": 0.153,
+     "end": 0.393
+    },
+    {
+     "w": "cam",
+     "start": 0.473,
+     "end": 0.633
+    },
+    {
+     "w": "records",
+     "start": 0.713,
+     "end": 1.033
+    },
+    {
+     "w": "your",
+     "start": 1.153,
+     "end": 1.273
+    },
+    {
+     "w": "whole",
+     "start": 1.393,
+     "end": 1.513
+    },
+    {
+     "w": "drive",
+     "start": 1.753,
+     "end": 1.993
+    },
+    {
+     "w": "and",
+     "start": 2.113,
+     "end": 2.233
+    },
+    {
+     "w": "never",
+     "start": 2.313,
+     "end": 2.553
+    },
+    {
+     "w": "runs",
+     "start": 2.633,
+     "end": 2.793
+    },
+    {
+     "w": "out",
+     "start": 2.873,
+     "end": 2.953
+    },
+    {
+     "w": "of",
+     "start": 2.993,
+     "end": 3.033
+    },
+    {
+     "w": "space.",
+     "start": 3.113,
+     "end": 3.833
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "start": 4.028,
+   "end": 8.735,
+   "text": "But a small card holds only about four hours. So how does it keep going?",
+   "words": [
+    {
+     "w": "But",
+     "start": 4.028,
+     "end": 4.188
+    },
+    {
+     "w": "a",
+     "start": 4.241,
+     "end": 4.295
+    },
+    {
+     "w": "small",
+     "start": 4.348,
+     "end": 4.588
+    },
+    {
+     "w": "card",
+     "start": 4.668,
+     "end": 5.068
+    },
+    {
+     "w": "holds",
+     "start": 5.148,
+     "end": 5.388
+    },
+    {
+     "w": "only",
+     "start": 5.468,
+     "end": 5.628
+    },
+    {
+     "w": "about",
+     "start": 5.708,
+     "end": 5.948
+    },
+    {
+     "w": "four",
+     "start": 6.108,
+     "end": 6.348
+    },
+    {
+     "w": "hours.",
+     "start": 6.428,
+     "end": 7.078
+    },
+    {
+     "w": "So",
+     "start": 7.268,
+     "end": 7.428
+    },
+    {
+     "w": "how",
+     "start": 7.668,
+     "end": 7.748
+    },
+    {
+     "w": "does",
+     "start": 7.828,
+     "end": 7.908
+    },
+    {
+     "w": "it",
+     "start": 7.948,
+     "end": 7.988
+    },
+    {
+     "w": "keep",
+     "start": 8.068,
+     "end": 8.228
+    },
+    {
+     "w": "going?",
+     "start": 8.428,
+     "end": 8.948
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "start": 9.085,
+   "end": 14.199,
+   "text": "So it records in short clips. When the card is full, it records over the oldest one.",
+   "words": [
+    {
+     "w": "So",
+     "start": 9.085,
+     "end": 9.31
+    },
+    {
+     "w": "it",
+     "start": 9.47,
+     "end": 9.55
+    },
+    {
+     "w": "records",
+     "start": 9.79,
+     "end": 10.03
+    },
+    {
+     "w": "in",
+     "start": 10.11,
+     "end": 10.19
+    },
+    {
+     "w": "short",
+     "start": 10.27,
+     "end": 10.51
+    },
+    {
+     "w": "clips.",
+     "start": 10.59,
+     "end": 11.23
+    },
+    {
+     "w": "When",
+     "start": 11.36,
+     "end": 11.44
+    },
+    {
+     "w": "the",
+     "start": 11.48,
+     "end": 11.52
+    },
+    {
+     "w": "card",
+     "start": 11.6,
+     "end": 11.76
+    },
+    {
+     "w": "is",
+     "start": 11.84,
+     "end": 11.92
+    },
+    {
+     "w": "full,",
+     "start": 12.0,
+     "end": 12.48
+    },
+    {
+     "w": "it",
+     "start": 12.52,
+     "end": 12.56
+    },
+    {
+     "w": "records",
+     "start": 12.64,
+     "end": 13.04
+    },
+    {
+     "w": "over",
+     "start": 13.12,
+     "end": 13.28
+    },
+    {
+     "w": "the",
+     "start": 13.36,
+     "end": 13.44
+    },
+    {
+     "w": "oldest",
+     "start": 13.52,
+     "end": 13.84
+    },
+    {
+     "w": "one.",
+     "start": 13.92,
+     "end": 14.32
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "start": 14.549,
+   "end": 19.347,
+   "text": "But it erases old clips without asking. What keeps it from erasing a crash?",
+   "words": [
+    {
+     "w": "But",
+     "start": 14.549,
+     "end": 14.699
+    },
+    {
+     "w": "it",
+     "start": 14.779,
+     "end": 14.939
+    },
+    {
+     "w": "erases",
+     "start": 15.019,
+     "end": 15.499
+    },
+    {
+     "w": "old",
+     "start": 15.659,
+     "end": 15.819
+    },
+    {
+     "w": "clips",
+     "start": 15.899,
+     "end": 16.219
+    },
+    {
+     "w": "without",
+     "start": 16.379,
+     "end": 16.539
+    },
+    {
+     "w": "asking.",
+     "start": 16.819,
+     "end": 17.269
+    },
+    {
+     "w": "What",
+     "start": 17.419,
+     "end": 17.579
+    },
+    {
+     "w": "keeps",
+     "start": 17.659,
+     "end": 17.819
+    },
+    {
+     "w": "it",
+     "start": 17.899,
+     "end": 17.939
+    },
+    {
+     "w": "from",
+     "start": 17.979,
+     "end": 18.139
+    },
+    {
+     "w": "erasing",
+     "start": 18.219,
+     "end": 18.539
+    },
+    {
+     "w": "a",
+     "start": 18.579,
+     "end": 18.619
+    },
+    {
+     "w": "crash?",
+     "start": 18.699,
+     "end": 19.499
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "start": 19.697,
+   "end": 26.309,
+   "text": "So a motion sensor inside feels the car stop hard. It locks that clip, so nothing can record over it.",
+   "words": [
+    {
+     "w": "So",
+     "start": 19.697,
+     "end": 19.934
+    },
+    {
+     "w": "a",
+     "start": 20.094,
+     "end": 20.174
+    },
+    {
+     "w": "motion",
+     "start": 20.254,
+     "end": 20.574
+    },
+    {
+     "w": "sensor",
+     "start": 20.654,
+     "end": 20.974
+    },
+    {
+     "w": "inside",
+     "start": 21.254,
+     "end": 21.534
+    },
+    {
+     "w": "feels",
+     "start": 21.694,
+     "end": 21.934
+    },
+    {
+     "w": "the",
+     "start": 21.974,
+     "end": 22.014
+    },
+    {
+     "w": "car",
+     "start": 22.094,
+     "end": 22.254
+    },
+    {
+     "w": "stop",
+     "start": 22.414,
+     "end": 22.734
+    },
+    {
+     "w": "hard.",
+     "start": 22.814,
+     "end": 23.347
+    },
+    {
+     "w": "It",
+     "start": 23.474,
+     "end": 23.634
+    },
+    {
+     "w": "locks",
+     "start": 23.714,
+     "end": 23.954
+    },
+    {
+     "w": "that",
+     "start": 24.034,
+     "end": 24.194
+    },
+    {
+     "w": "clip,",
+     "start": 24.274,
+     "end": 24.674
+    },
+    {
+     "w": "so",
+     "start": 24.794,
+     "end": 24.914
+    },
+    {
+     "w": "nothing",
+     "start": 24.994,
+     "end": 25.314
+    },
+    {
+     "w": "can",
+     "start": 25.394,
+     "end": 25.474
+    },
+    {
+     "w": "record",
+     "start": 25.634,
+     "end": 25.794
+    },
+    {
+     "w": "over",
+     "start": 25.874,
+     "end": 26.034
+    },
+    {
+     "w": "it.",
+     "start": 26.114,
+     "end": 26.514
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "start": 26.659,
+   "end": 30.384,
+   "text": "But power goes off when you park. How does it save its last clip?",
+   "words": [
+    {
+     "w": "But",
+     "start": 26.659,
+     "end": 26.796
+    },
+    {
+     "w": "power",
+     "start": 26.876,
+     "end": 27.116
+    },
+    {
+     "w": "goes",
+     "start": 27.196,
+     "end": 27.356
+    },
+    {
+     "w": "off",
+     "start": 27.436,
+     "end": 27.596
+    },
+    {
+     "w": "when",
+     "start": 27.676,
+     "end": 27.756
+    },
+    {
+     "w": "you",
+     "start": 27.836,
+     "end": 27.916
+    },
+    {
+     "w": "park.",
+     "start": 28.116,
+     "end": 28.396
+    },
+    {
+     "w": "How",
+     "start": 28.666,
+     "end": 28.826
+    },
+    {
+     "w": "does",
+     "start": 28.906,
+     "end": 28.986
+    },
+    {
+     "w": "it",
+     "start": 29.066,
+     "end": 29.146
+    },
+    {
+     "w": "save",
+     "start": 29.226,
+     "end": 29.386
+    },
+    {
+     "w": "its",
+     "start": 29.466,
+     "end": 29.546
+    },
+    {
+     "w": "last",
+     "start": 29.626,
+     "end": 29.866
+    },
+    {
+     "w": "clip?",
+     "start": 29.946,
+     "end": 30.506
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "start": 30.734,
+   "end": 36.135,
+   "text": "So it keeps a small battery, or a capacitor that stores a little energy, just for this.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.734,
+     "end": 30.894
+    },
+    {
+     "w": "it",
+     "start": 30.974,
+     "end": 31.054
+    },
+    {
+     "w": "keeps",
+     "start": 31.094,
+     "end": 31.294
+    },
+    {
+     "w": "a",
+     "start": 31.374,
+     "end": 31.454
+    },
+    {
+     "w": "small",
+     "start": 31.614,
+     "end": 31.774
+    },
+    {
+     "w": "battery,",
+     "start": 31.854,
+     "end": 32.494
+    },
+    {
+     "w": "or",
+     "start": 32.614,
+     "end": 32.734
+    },
+    {
+     "w": "a",
+     "start": 32.814,
+     "end": 32.854
+    },
+    {
+     "w": "capacitor",
+     "start": 32.894,
+     "end": 33.534
+    },
+    {
+     "w": "that",
+     "start": 33.614,
+     "end": 33.774
+    },
+    {
+     "w": "stores",
+     "start": 33.934,
+     "end": 34.094
+    },
+    {
+     "w": "a",
+     "start": 34.174,
+     "end": 34.254
+    },
+    {
+     "w": "little",
+     "start": 34.334,
+     "end": 34.494
+    },
+    {
+     "w": "energy,",
+     "start": 34.574,
+     "end": 35.204
+    },
+    {
+     "w": "just",
+     "start": 35.284,
+     "end": 35.444
+    },
+    {
+     "w": "for",
+     "start": 35.524,
+     "end": 35.604
+    },
+    {
+     "w": "this.",
+     "start": 35.684,
+     "end": 36.244
+    }
+   ]
+  },
+  {
+   "line": 8,
+   "start": 36.485,
+   "end": 41.191,
+   "text": "But a parked car sees an empty street for hours. Why record all of that?",
+   "words": [
+    {
+     "w": "But",
+     "start": 36.485,
+     "end": 36.641
+    },
+    {
+     "w": "a",
+     "start": 36.681,
+     "end": 36.721
+    },
+    {
+     "w": "parked",
+     "start": 36.801,
+     "end": 37.041
+    },
+    {
+     "w": "car",
+     "start": 37.121,
+     "end": 37.441
+    },
+    {
+     "w": "sees",
+     "start": 37.521,
+     "end": 37.681
+    },
+    {
+     "w": "an",
+     "start": 37.761,
+     "end": 37.921
+    },
+    {
+     "w": "empty",
+     "start": 38.081,
+     "end": 38.241
+    },
+    {
+     "w": "street",
+     "start": 38.321,
+     "end": 38.641
+    },
+    {
+     "w": "for",
+     "start": 38.761,
+     "end": 38.881
+    },
+    {
+     "w": "hours.",
+     "start": 39.201,
+     "end": 39.841
+    },
+    {
+     "w": "Why",
+     "start": 39.961,
+     "end": 40.081
+    },
+    {
+     "w": "record",
+     "start": 40.281,
+     "end": 40.481
+    },
+    {
+     "w": "all",
+     "start": 40.561,
+     "end": 40.641
+    },
+    {
+     "w": "of",
+     "start": 40.721,
+     "end": 40.801
+    },
+    {
+     "w": "that?",
+     "start": 40.881,
+     "end": 41.361
+    }
+   ]
+  },
+  {
+   "line": 9,
+   "start": 41.541,
+   "end": 47.408,
+   "text": "So parking mode waits. It records only when the sensor feels a bump or the camera sees movement.",
+   "words": [
+    {
+     "w": "So",
+     "start": 41.541,
+     "end": 41.765
+    },
+    {
+     "w": "parking",
+     "start": 42.005,
+     "end": 42.325
+    },
+    {
+     "w": "mode",
+     "start": 42.405,
+     "end": 42.565
+    },
+    {
+     "w": "waits.",
+     "start": 42.725,
+     "end": 43.291
+    },
+    {
+     "w": "It",
+     "start": 43.415,
+     "end": 43.495
+    },
+    {
+     "w": "records",
+     "start": 43.735,
+     "end": 43.975
+    },
+    {
+     "w": "only",
+     "start": 44.055,
+     "end": 44.295
+    },
+    {
+     "w": "when",
+     "start": 44.375,
+     "end": 44.455
+    },
+    {
+     "w": "the",
+     "start": 44.495,
+     "end": 44.535
+    },
+    {
+     "w": "sensor",
+     "start": 44.615,
+     "end": 44.935
+    },
+    {
+     "w": "feels",
+     "start": 45.015,
+     "end": 45.175
+    },
+    {
+     "w": "a",
+     "start": 45.255,
+     "end": 45.335
+    },
+    {
+     "w": "bump",
+     "start": 45.415,
+     "end": 45.815
+    },
+    {
+     "w": "or",
+     "start": 45.935,
+     "end": 46.055
+    },
+    {
+     "w": "the",
+     "start": 46.135,
+     "end": 46.215
+    },
+    {
+     "w": "camera",
+     "start": 46.375,
+     "end": 46.535
+    },
+    {
+     "w": "sees",
+     "start": 46.615,
+     "end": 46.775
+    },
+    {
+     "w": "movement.",
+     "start": 46.855,
+     "end": 47.575
+    }
+   ]
+  },
+  {
+   "line": 10,
+   "start": 47.758,
+   "end": 50.913,
+   "text": "Follow along, because next we are building shampoo.",
+   "words": [
+    {
+     "w": "Follow",
+     "start": 47.758,
+     "end": 48.022
+    },
+    {
+     "w": "along,",
+     "start": 48.262,
+     "end": 48.662
+    },
+    {
+     "w": "because",
+     "start": 48.822,
+     "end": 48.982
+    },
+    {
+     "w": "next",
+     "start": 49.062,
+     "end": 49.462
+    },
+    {
+     "w": "we",
+     "start": 49.622,
+     "end": 49.702
+    },
+    {
+     "w": "are",
+     "start": 49.782,
+     "end": 49.862
+    },
+    {
+     "w": "building",
+     "start": 50.022,
+     "end": 50.182
+    },
+    {
+     "w": "shampoo.",
+     "start": 50.262,
+     "end": 51.062
+    }
+   ]
+  },
+  {
+   "line": 11,
+   "start": 51.263,
+   "end": 56.668,
+   "text": "It never fills up, because it records over old clips, and a sensor locks the one that matters.",
+   "words": [
+    {
+     "w": "It",
+     "start": 51.263,
+     "end": 51.421
+    },
+    {
+     "w": "never",
+     "start": 51.501,
+     "end": 51.741
+    },
+    {
+     "w": "fills",
+     "start": 51.821,
+     "end": 52.061
+    },
+    {
+     "w": "up,",
+     "start": 52.141,
+     "end": 52.541
+    },
+    {
+     "w": "because",
+     "start": 52.661,
+     "end": 52.781
+    },
+    {
+     "w": "it",
+     "start": 52.821,
+     "end": 52.861
+    },
+    {
+     "w": "records",
+     "start": 53.101,
+     "end": 53.341
+    },
+    {
+     "w": "over",
+     "start": 53.461,
+     "end": 53.581
+    },
+    {
+     "w": "old",
+     "start": 53.661,
+     "end": 53.821
+    },
+    {
+     "w": "clips,",
+     "start": 53.901,
+     "end": 54.461
+    },
+    {
+     "w": "and",
+     "start": 54.501,
+     "end": 54.541
+    },
+    {
+     "w": "a",
+     "start": 54.621,
+     "end": 54.701
+    },
+    {
+     "w": "sensor",
+     "start": 54.781,
+     "end": 55.181
+    },
+    {
+     "w": "locks",
+     "start": 55.261,
+     "end": 55.581
+    },
+    {
+     "w": "the",
+     "start": 55.621,
+     "end": 55.661
+    },
+    {
+     "w": "one",
+     "start": 55.741,
+     "end": 55.821
+    },
+    {
+     "w": "that",
+     "start": 55.901,
+     "end": 55.981
+    },
+    {
+     "w": "matters.",
+     "start": 56.061,
+     "end": 56.781
+    }
+   ]
+  },
+  {
+   "line": 12,
+   "start": 57.018,
+   "end": 62.206,
+   "text": "In 2013, most videos of a meteor over a Russian city came from dash cams.",
+   "words": [
+    {
+     "w": "In",
+     "start": 57.018,
+     "end": 57.142
+    },
+    {
+     "w": "2013,",
+     "start": 57.262,
+     "end": 58.262
+    },
+    {
+     "w": "most",
+     "start": 58.342,
+     "end": 58.582
+    },
+    {
+     "w": "videos",
+     "start": 58.662,
+     "end": 58.982
+    },
+    {
+     "w": "of",
+     "start": 59.022,
+     "end": 59.062
+    },
+    {
+     "w": "a",
+     "start": 59.142,
+     "end": 59.182
+    },
+    {
+     "w": "meteor",
+     "start": 59.222,
+     "end": 59.702
+    },
+    {
+     "w": "over",
+     "start": 59.822,
+     "end": 59.942
+    },
+    {
+     "w": "a",
+     "start": 59.982,
+     "end": 60.022
+    },
+    {
+     "w": "Russian",
+     "start": 60.102,
+     "end": 60.422
+    },
+    {
+     "w": "city",
+     "start": 60.502,
+     "end": 60.902
+    },
+    {
+     "w": "came",
+     "start": 61.022,
+     "end": 61.142
+    },
+    {
+     "w": "from",
+     "start": 61.222,
+     "end": 61.302
+    },
+    {
+     "w": "dash",
+     "start": 61.382,
+     "end": 61.622
+    },
+    {
+     "w": "cams.",
+     "start": 61.702,
+     "end": 62.262
+    }
+   ]
+  },
+  {
+   "line": 13,
+   "start": 62.556,
+   "end": 65.431,
+   "text": "And congrats, you just built a dash cam yourself.",
+   "words": [
+    {
+     "w": "And",
+     "start": 62.556,
+     "end": 62.683
+    },
+    {
+     "w": "congrats,",
+     "start": 62.763,
+     "end": 63.563
+    },
+    {
+     "w": "you",
+     "start": 63.643,
+     "end": 63.803
+    },
+    {
+     "w": "just",
+     "start": 63.883,
+     "end": 63.963
+    },
+    {
+     "w": "built",
+     "start": 64.043,
+     "end": 64.203
+    },
+    {
+     "w": "a",
+     "start": 64.243,
+     "end": 64.283
+    },
+    {
+     "w": "dash",
+     "start": 64.363,
+     "end": 64.523
+    },
+    {
+     "w": "cam",
+     "start": 64.603,
+     "end": 64.763
+    },
+    {
+     "w": "yourself.",
+     "start": 64.843,
+     "end": 65.643
+    }
+   ]
+  },
+  {
+   "line": 14,
+   "start": 65.781,
+   "end": 68.916,
+   "text": "And yes, it saw you park on the fourth try.",
+   "words": [
+    {
+     "w": "And",
+     "start": 65.781,
+     "end": 66.021
+    },
+    {
+     "w": "yes,",
+     "start": 66.261,
+     "end": 66.661
+    },
+    {
+     "w": "it",
+     "start": 66.741,
+     "end": 66.901
+    },
+    {
+     "w": "saw",
+     "start": 66.941,
+     "end": 67.141
+    },
+    {
+     "w": "you",
+     "start": 67.221,
+     "end": 67.301
+    },
+    {
+     "w": "park",
+     "start": 67.461,
+     "end": 67.621
+    },
+    {
+     "w": "on",
+     "start": 67.701,
+     "end": 67.781
+    },
+    {
+     "w": "the",
+     "start": 67.901,
+     "end": 68.021
+    },
+    {
+     "w": "fourth",
+     "start": 68.101,
+     "end": 68.341
+    },
+    {
+     "w": "try.",
+     "start": 68.421,
+     "end": 69.061
+    }
+   ]
+  }
+ ]
+}

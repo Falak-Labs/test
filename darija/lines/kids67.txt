@@ -1,0 +1,12 @@
+# Yallah Say, episode 67: the pupils' English lines that both dialects share (hard word: Kitchen).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | It smells good!
+L | p02k | I am cooking.
+A | p03k | Come and eat!
+L | p04k | Good job!
+A | p05k | Thank you!
+A | w5 | Kitchen!
+L | v1 | My mother is in the kitchen.
+L | Lw | Kitchen!
+A | Asl | Kit... chen.
+L | Lsl | Kit... chen.

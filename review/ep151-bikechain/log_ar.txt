@@ -1,0 +1,7 @@
+bikechain_ar_sa: 75.12s, 2254 frames
+cover out/bikechain_ar_sa/cover.png: ['جنزير دراجة'] (frame 0 of the video)
+video done in 396s
+audio done
+final out/bikechain_ar_sa/bikechain_ar_sa_final.mp4
+QA  duration 75.13s  loudness -14.0 LUFS  true peak -2.1 dBFS  1080x1920 @ 30/1  frames 2254
+QA sheet out/bikechain_ar_sa/qa_sheet.png

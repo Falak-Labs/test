@@ -1,0 +1,232 @@
+{
+ "slug": "ep191-mixertruck",
+ "kit": "mixertruck",
+ "langs": {
+  "en": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "A concrete truck drives across town with its big drum spinning the whole way.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "So why can't it just stop the drum and save the fuel?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "Because the moment water meets cement, a clock starts, and the mix begins to set hard.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "But a full drum that sits still would turn into one giant stone.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "So the drum keeps turning on the road, stirring the mix so it stays soft and runny.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "But how do you get a heavy wet load out of a drum with no door?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "So inside there is a spiral blade, like a giant screw. Turn one way, and it pushes the load deeper in.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "But what happens when the truck reaches the building site?",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "So the driver turns the drum the other way, and the same spiral pushes the concrete out down the chute.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "Follow along, because next we are building a popcorn bag that cooks itself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "The most common truck carries about ten cubic yards, almost eight cubic meters of concrete.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "The buyer and the maker agree on a time limit, because even a turning drum cannot stop the clock forever.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "And congrats, you just built a concrete mixer truck yourself.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "Now you know why that truck looks like a washing machine nobody told to stop.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 71.2,
+   "lufs": -14.0,
+   "peak": -2.0,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "mix_word_errors": "1/212",
+   "mix_lines_off": [
+    "L11 1 diff  | The most common truck carries about 10 cubic yards, almost 8 cubic meters of concrete."
+   ],
+   "size_mb": 12.1,
+   "cover": true
+  },
+  "ar": {
+   "ok": true,
+   "lines": [
+    {
+     "line": "01",
+     "text": "شاحنة الخرسانة برميلها الكبير يدور طول الطريق.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "02",
+     "text": "طيب، ليش ما توقف البرميل وتوفر الديزل؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "03",
+     "text": "لأن أول ما الموية تلمس الإسمنت، يبدا العد، والخلطة تبدا تقسى.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "04",
+     "text": "بس لو البرميل وقف وهو مليان، بيصير صخرة وحدة كبيرة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "05",
+     "text": "فالبرميل يدور طول الطريق، عشان الخلطة تبقى لينة وسايلة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "06",
+     "text": "بس كيف تطلع حمل ثقيل ومبلول من برميل ما له باب؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "07",
+     "text": "فجوا البرميل ريشة حلزونية زي البرغي الكبير. لما يدور لجهة، يدف الخلطة لجوا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "08",
+     "text": "بس وش يصير لما توصل الشاحنة للعمارة؟",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "09",
+     "text": "فالسواق يدوّر البرميل للجهة الثانية، ونفس الحلزون يدف الخرسانة لبرا.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "10",
+     "text": "تابعنا، لأن المرة الجاية بنبني كيس الفشار اللي يطبخ نفسه.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "11",
+     "text": "أشهر شاحنة تشيل تقريبا ثمانية متر مكعب من الخرسانة.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "12",
+     "text": "وفيه وقت يتفق عليه المشتري والمصنع، لأن البرميل ما يوقف العد على طول.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "13",
+     "text": "ومبروك، كذا صنعت شاحنة خلط الخرسانة بنفسك.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    },
+    {
+     "line": "14",
+     "text": "وعشان كذا الشاحنة شكلها غسالة محد قال لها توقف.",
+     "heard": null,
+     "problems": null,
+     "seed": null
+    }
+   ],
+   "duration": 70.47,
+   "lufs": -13.9,
+   "peak": -2.2,
+   "frame": "1080x1920",
+   "fps": "30/1",
+   "issues": [],
+   "size_mb": 11.5,
+   "cover": true
+  }
+ }
+}
