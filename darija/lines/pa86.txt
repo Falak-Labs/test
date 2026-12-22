@@ -1,9 +1,0 @@
-# Yallah Say, episode 86 (pa): five phrases, quiz, hard word (Can you help me, please?) in a sentence.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | ضايع؟ كيف بتطلب مساعدة؟
-T | p01t | قول معي شوي شوي:
-T | p02t | هسا بسرعة!
-T | p03t | كمان مرة!
-T | p04t | مع شبابك، قول بس:
-T | p05t | رح يردلك:
-T | o1 | عجبتك؟ جربها أول مرة بتحتاج حدا، وتابعنا عشان تتعلم جملة جديدة كل يوم!

@@ -1,9 +1,0 @@
-# Yallah Say, episode 94 (pa): five phrases, quiz, hard word (Where is the pharmacy, please?) in a sentence.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | تعبان وبِدّك تِجيب الدّوا؟ كيف بِتِسأل؟
-T | p01t | قول مَعي شْوَيّ شْوَيّ:
-T | p02t | هَسّا بسُرعة!
-T | p03t | كمان مَرّة!
-T | p04t | مع شبابَك، قول بَس:
-T | p05t | رَح يرُدّلَك:
-T | o1 | الجاية رقم خمسة: كيف بتدفع بالكرت. تابْعونا!

@@ -1,9 +1,0 @@
-# Yallah Say, episode 94 (ma): five phrases, quiz, hard word (Where is the pharmacy, please?) in a sentence.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | مريض، وبغيتي تجيب الدوا؟ كيفاش تسوّل؟
-T | p01t | قُول معايا بشْوِيّة:
-T | p02t | دابا بالزّربة!
-T | p03t | عاوْدها!
-T | p04t | مع صْحابك، قول غير:
-T | p05t | غادي يجاوْبك:
-T | o1 | الجّاية رقم خمسة: كِيفاش تخلّص بالكارط. تابْعنا!

@@ -1,9 +1,0 @@
-# Yallah Say, episode 95 (pa): five phrases, quiz, hard word (Can I pay by card, please?) in a sentence.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | h1 | ما معَك مصاري كاش؟ كيف بتدفع بالكرت؟
-T | p01t | قول مَعي شْوَيّ شْوَيّ:
-T | p02t | هَسّا بسُرعة!
-T | p03t | كمان مَرّة!
-T | p04t | مع شبابَك، قول بَس:
-T | p05t | رَح يرُدّلَك:
-T | o1 | الجاية رقم ستة: كيف بتطلب تاكسي. تابْعونا!

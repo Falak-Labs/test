@@ -1,5 +1,0 @@
-# Yallah Say wheel 83 (ma): the teacher's three questions.
-# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
-T | q1 | طلبتي أتاي فالريسطو، وما بغيتيش السكر
-T | q2 | غادي توصل معطل، للخدمة
-T | q3 | فالسبيطار وكتقلب، على الفرمسيان
