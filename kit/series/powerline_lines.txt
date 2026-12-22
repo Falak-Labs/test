@@ -1,0 +1,14 @@
+A bird can sit on a wire with thousands of volts and be fine.
+That much push could hurt a person. So why is the bird fine?
+Current only flows across a voltage difference, like water down a slope. Both feet share one wire, so nothing pushes current through the bird.
+But a big bird can touch two wires. Then its body joins two voltages, and current can flow through it.
+So utilities space the wires far apart, sized for an eagle.
+But a bird touching a wire and a part of the pole joined to the ground joins two voltages.
+So where there is no room, crews cover the wire and its holder, so a bird cannot touch them.
+But birds perch anywhere, even in risky spots.
+So perch guards nudge birds to safer spots, as a second choice.
+Follow along, because next we are building a computer mouse.
+A bird is fine because only a difference in voltage makes current flow. But a power line is never something for a person to touch.
+The gap is at least sixty inches across and forty inches up.
+And congrats, you just built a power line yourself.
+The bird has no idea how brave it looks.

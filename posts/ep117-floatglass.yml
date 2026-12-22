@@ -1,0 +1,35 @@
+episode: 117
+date: 2026-11-30
+video:
+  en: media/ep117-floatglass-en.mp4
+  ar: media/ep117-floatglass-ar.mp4
+hold: [en.youtube, ar.youtube]    # both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat
+studio: 1
+en:
+  at: "2026-12-01T02:30:00Z"    # 18:30 PT Mon Nov 30, after 116 (116's line 10 promises it)
+  title: "Float Glass: Every Window Floated on Melted Metal 🪟"
+  text: |
+    Almost every window you look through… was floated on melted metal. 🪟
+    Old window glass came out wavy, so plate glass was ground flat and polished, and about a fifth of it went away as sand. Then Alastair Pilkington's team poured hot glass onto a bath of melted tin, and it spread flat and smooth all by itself. A blanket of nitrogen and hydrogen keeps air off the tin so no crust sticks to the glass, and a long warm tunnel cools the ribbon slowly so it doesn't crack. The twist: melted tin is almost three times heavier than glass, so the glass simply floats on it.
+    Who in your family has walked into a glass door? 👇
+  next: "a road across the sea, from Saudi Arabia to Bahrain 🌊"
+  seo: "How float glass is made: molten glass at about 1,100 °C flows from the furnace onto a bath of molten tin, where it spreads out by itself into a flat, smooth ribbon of even thickness (about 6-7 mm on its own; rollers above the tin make it thinner or thicker), and it leaves the bath as a solid ribbon at about 600 °C. Tin works because it is much denser than glass and stays liquid the whole way; a protective atmosphere of nitrogen and hydrogen stops the tin from oxidizing into dross that would stick to the glass. The ribbon then cools slowly in a long annealing lehr so it does not crack under the cutter. Before float glass, plate glass was rolled, ground and polished, losing about a fifth of the glass. Alastair Pilkington and Kenneth Bickerstaff developed the process at Pilkington from 1952; it was announced in January 1959, and float lines run nonstop for 11 to 15 years."
+  tags:
+    tiktok: "#glass #howitsmade #howitworks #engineering #learnontiktok"
+    instagram: "#glass #window #howitsmade #engineering #howitworks"
+    youtube: "#glass #howitsmade #engineering"
+ar:
+  at:
+    default: "2026-11-30T23:00:00Z"    # Instagram 15:00 PT Mon Nov 30 = 02:00 Riyadh Tue, after 116 (12:00 PT)
+    tiktok: "2026-12-01T02:30:00Z"     # 18:30 PT: 3 h after 116's Arabic TikTok (15:30 PT)
+  title: "زجاج الشبابيك: يطفو على معدن ذايب 🪟"
+  text: |
+    تقريباً كل شباك تشوف منه... انصنع وهو طافي على معدن ذايب! 🪟
+    زمان كان زجاج الشبابيك يطلع متموّج، فكانوا يحكّونه ويلمّعونه، ويروح قريب خُمسه رمل. وبعدين فريق ألستير بيلكنغتون صبّ الزجاج الحار على حوض قصدير ذايب، فانفرد مستوي وناعم لحاله. وبطانية غاز من النيتروجين والهيدروجين تمنع الهوا عن القصدير عشان ما يصدّي ويلصق صداه في الزجاج، ونفق طويل ودافي يبرّد الزجاج شوي شوي عشان ما ينكسر. والمفاجأة: القصدير الذايب أثقل من الزجاج بثلاث مرات تقريباً، فالزجاج يطفو عليه!
+    منشن اللي دخل في باب زجاج قدام الناس 👇
+  next: "طريق فوق البحر من السعودية للبحرين 🌊"
+  seo: "كيف ينصنع زجاج الشبابيك (الزجاج الطافي): الزجاج الذايب بحرارة حوالي ١١٠٠ درجة ينزل من الفرن على حوض قصدير ذايب، وهناك ينفرد لحاله شريط مستوي وناعم وسماكته واحدة (حوالي ست لسبع ملي لحاله، وبكرات فوق القصدير تخلّيه أرق أو أسمك)، ويطلع من الحوض شريط صلب بحرارة حوالي ٦٠٠ درجة. القصدير يصلح لأنه أثقل من الزجاج بكثير ويظل ذايب طول الطريق، وجو من النيتروجين والهيدروجين يمنع القصدير يصدّي ويلصق في الزجاج. وبعدين الشريط يبرد شوي شوي في نفق تبريد طويل عشان ما ينكسر تحت القطّاعة. وقبل هالطريقة كان الزجاج ينفرد ويتحك ويتلمّع، ويروح حوالي خُمسه. ألستير بيلكنغتون وكينيث بيكرستاف طوّروا الطريقة في شركة بيلكنغتون من ١٩٥٢، وأعلنوها في يناير ١٩٥٩، وخطوط الزجاج الطافي تشتغل بدون وقفة من ١١ لين ١٥ سنة."
+  tags:
+    tiktok: "#زجاج #كيف_يصنع #كيف_يشتغل #هندسة #تعلم_على_التيك_توك"
+    instagram: "#زجاج #شبابيك #كيف_يصنع #هندسة #معلومات"
+    youtube: "#زجاج #هندسة #معلومات"

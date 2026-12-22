@@ -1,0 +1,35 @@
+episode: 112
+date: 2026-11-30
+video:
+  en: media/ep112-harbourbridge-en.mp4
+  ar: media/ep112-harbourbridge-ar.mp4
+hold: [en.youtube, ar.youtube]    # both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat
+studio: 1
+en:
+  at: "2026-11-30T14:00:00Z"    # 06:00 PT Mon Nov 30, after 111 (111's line 10 promises it); Sunday already carries 106-111
+  title: "Sydney Harbour Bridge: Built From Both Ends at Once 🌉"
+  text: |
+    Sydney built this bridge from both ends… and hoped they'd meet. 🌉
+    Ships needed the harbour clear, so nothing could hold up the middle. Each half of the arch was built out from its own shore, held back by steel cables tied into tunnels dug in the rock, while two creeper cranes crawled up the arch as it grew. Then the cables were let out bit by bit, and one night in August 1930 the two halves touched. It opened in 1932 after a test with 96 steam locomotives parked across it, and it still moves: on a hot day the top of the arch rises about 18 cm.
+    Would you climb it? 👇
+  next: "a roller coaster that launches like a fighter jet 🎢"
+  seo: "How the Sydney Harbour Bridge was built: its steel arch spans 503 metres and its top stands 134 metres above the water. The two half-arches were built out from each shore by creeper cranes riding on top of them, held back by 128 steel cables anchored in tunnels dug into the sandstone on each side, and on 19 August 1930 the cables were let out until the halves met; riveting them together made the arch hold itself up. About six million rivets and 52,800 tonnes of steel went into the bridge, and in January 1932 it was load tested with 96 steam locomotives lined up end to end across its rail tracks before it opened on 19 March 1932. The arch stands on four giant steel bearing pins and rises or falls by up to 18 cm as the steel heats and cools. Sydney calls it the Coathanger."
+  tags:
+    tiktok: "#sydney #harbourbridge #australia #engineering #learnontiktok"
+    instagram: "#sydney #harbourbridge #australia #engineering #howitworks"
+    youtube: "#sydney #harbourbridge #engineering"
+ar:
+  at:
+    default: "2026-11-30T08:00:00Z"    # Instagram 00:00 PT Mon Nov 30 = 11:00 Riyadh, after 111 (15:00 PT Sun)
+    tiktok: "2026-11-30T08:30:00Z"     # 00:30 PT: 6 h after 111's Arabic TikTok (18:30 PT Sun)
+  title: "جسر ميناء سيدني: بنوه من الطرفين بنفس الوقت 🌉"
+  text: |
+    سيدني بنت هالجسر من الطرفين... وتمنّت إنهم يتلاقون! 🌉
+    الميناء مليان سفن فممنوع أعمدة في النص، فطلع كل نص من القوس من شاطئه، وكيابل حديد مربوطة في أنفاق داخل الصخر ماسكته من ورا، ورافعتين تزحف فوق القوس وهو يكبر. وبعدين رخّوا الكيابل شوي شوي، لين في ليلة من أغسطس ١٩٣٠ تلامسوا الطرفين. افتتحوه سنة ١٩٣٢ بعد ما اختبروه بـ٩٦ قطار بخار واقفين عليه، وللحين يتحرك: بالحر راس القوس يرتفع حوالي ١٨ سانتي.
+    منشن واحد دايم يرمي ثوبه على الكنب 👇
+  next: "قطار موت ينطلق مثل الطيارة الحربية 🎢"
+  seo: "كيف انبنى جسر ميناء سيدني: قوسه الحديد طوله ٥٠٣ متر وأعلى نقطة فيه ١٣٤ متر فوق البحر. انبنى نصّين من الشاطئين، ورافعات زاحفة راكبة فوقهم، وكان ماسكهم ١٢٨ كيبل حديد مربوطة في أنفاق محفورة في الصخر من الجهتين، وفي ١٩ أغسطس ١٩٣٠ رخّوا الكيابل لين تلاقى النصّين، وبعد ما ثبّتوهم بالمسامير صار القوس يشيل نفسه. فيه حوالي ستة ملايين مسمار و٥٢٨٠٠ طن حديد، وفي يناير ١٩٣٢ اختبروه بـ٩٦ قطار بخار واقفين ورا بعض على سككه، وافتتح في ١٩ مارس ١٩٣٢. والقوس واقف على أربع محاور حديد ضخمة، ويرتفع وينزل لين ١٨ سانتي مع الحر والبرد. وأهل سيدني يسمّونه الشمّاعة."
+  tags:
+    tiktok: "#سيدني #أستراليا #جسور #هندسة #تعلم_على_التيك_توك"
+    instagram: "#سيدني #أستراليا #جسور #هندسة #معلومات"
+    youtube: "#سيدني #جسور #هندسة"

@@ -1,0 +1,14 @@
+Your phone's screen works with a sausage but not with a warm glove.
+Tapping doesn't even bend the glass. So how does it feel your finger?
+Under the glass is a grid of invisible wires, holding a tiny electric charge.
+But the phone must know exactly where you touched, not just that you did.
+So the wires run in rows and columns, and a chip checks every crossing, over and over.
+Older touchscreens needed a hard press and felt only one finger at a time.
+This grid feels each crossing on its own, so two fingers make two spots. That's pinch to zoom.
+But wool gloves block it, because wool doesn't carry electricity.
+So touchscreen gloves have metal threads sewn into the fingertips.
+Follow along, because next we are building GPS, the way your phone knows where you are.
+Your finger becomes part of the circuit. It's salty and wet, so it pulls a little charge away.
+In South Korea in 2010, people in the cold really tapped their phones with snack sausages.
+And congrats, you just built a touchscreen yourself.
+Which also explains how your cheek keeps muting your calls.

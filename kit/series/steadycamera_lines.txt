@@ -1,0 +1,14 @@
+A shake too small to feel can ruin a photo.
+Your hand moves, and the picture smears. So how does a phone camera hold still?
+So the camera feels the shake, with a tiny gyro chip that senses turning.
+But feeling it is not enough. Something must move to cancel it, fast.
+So one piece of the lens floats on magnets. They slide it against the shake, the way a loudspeaker moves its cone.
+But that piece fixes only tilts. It cannot fix a twist around the lens.
+So a second kind moves the chip that catches the light, in up to five ways, even a twist.
+But video needs a steady picture, and magnets can only move so far.
+So video also crops the picture and slides the crop against the shake, for a narrower view.
+Follow along, because next we are building a railway.
+A steady camera cannot stop your hand. It feels the shake and moves something against it.
+A tenth of a degree is too small to feel. On a long lens, it slides the picture about a millimeter.
+And congrats, you just built a steady camera yourself.
+A steady camera is a waiter who crosses a bumpy floor and never spills a drop.

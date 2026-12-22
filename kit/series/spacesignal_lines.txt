@@ -1,0 +1,14 @@
+Some normal phones can text a satellite in the sky.
+A phone is a weak little radio. So how does a satellite hear it?
+So the satellite, hundreds of kilometers up, unfolds a giant antenna, a big ear in the sky.
+But the satellite flies more than seven kilometers every second. Like an ambulance siren, its signal gets squeezed and stretched.
+So the network predicts the change and undoes it before the phone hears it.
+But the answer also comes back late, because the trip is so long.
+So the network fixes the timing too, and the phone thinks it talks to a tower.
+But the satellite is overhead for only a few minutes.
+So the call moves to the next satellite, and the signal stays aimed at one patch of ground.
+Follow along, because next we are building an engine valve.
+A satellite hears a normal phone with a giant antenna, and the network fixes the shift and the timing.
+One company says its antenna spans nearly twenty-four hundred square feet. The satellite serving you changes every five to ten minutes.
+And congrats, you just built a phone tower in space yourself.
+And yes, you will still hold your phone up to the sky.

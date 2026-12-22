@@ -1,0 +1,39 @@
+name: Hub clock
+# The hub's own clock (hub/clock.py). GitHub's timer runs hours late in this repo: on Dec 8-9 2026 a job that asked
+# for a run every 10 minutes got 3 to 4 runs a day. So one run of this workflow stays on, starts the workflows listed
+# in hub/clock.json when they are due (checked once a minute), and after about 5.5 hours hands over to a new run.
+# Start it once: Actions > Hub clock > Run workflow (the hub does this). Stop it: set "enabled": false in
+# hub/clock.json on main, or cancel the run. The schedule below is only a safety net that starts a clock again within
+# hours if one ever stops; while a clock is on, such a run waits its turn and takes over at the next handover.
+# Uses only this run's own token (actions: write, to start workflows). No secret is read here.
+on:
+  workflow_dispatch:
+    inputs:
+      handover:
+        description: "Leave empty. The clock sets it when one run hands over to the next."
+        default: ""
+  schedule:
+    - cron: "19 */3 * * *"
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: hub-clock
+  cancel-in-progress: false
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            hub/clock.py
+          sparse-checkout-cone-mode: false
+      - name: Keep time
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CLOCK_HANDOVER: ${{ inputs.handover }}
+        run: python3 hub/clock.py

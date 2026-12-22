@@ -1,0 +1,22 @@
+episode: 202
+date: 2026-12-16
+video:
+  en: media/ep202-race-en.mp4
+# Extra post: first video of the new DRAWN Build-It style "RED vs BLUE" ball race (drawn in code, no AI pictures),
+# approved by Ahmad on Dec 16 2026, 03:21 UTC ("Great that's the new plan"). English only; YouTube via Studio.
+hold: [en.youtube]
+studio: 1
+en:
+  at:
+    default: "2026-12-17T04:30:00Z"   # Instagram 20:30 PT Wed Dec 16
+    tiktok: "2026-12-16T23:00:00Z"    # 15:00 PT Wed Dec 16
+    youtube: "2026-12-18T03:00:00Z"   # Studio, 19:00 PT Thu Dec 17 (desk round of Dec 16)
+  title: "RED vs BLUE: First Ball to Escape Wins 🔴🔵"
+  text: |
+    Two balls. Ten spinning rings each. First one out wins. 🔴🔵
+    Every bounce plays the next note, every broken ring brings it closer. Pick your color before it starts and watch till the end.
+    Who did you pick? Comment your color for round 2 👇
+  next: "Round 2: a new race 🔴🔵"
+  tags:
+    tiktok: "#satisfying #ballrace #redvsblue #physics"
+    instagram: "#satisfying #ballrace #redvsblue #physics"

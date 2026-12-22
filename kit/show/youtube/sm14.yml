@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 14: You vs Danger. show/handoff.py turns this into the upload sheet.
+date: 2026-12-05                 # the Pacific day it goes public
+chapters:
+  en: ["No shock. No fall. No crash.", "Level 1: the long pin vs the shock", "Level 2: the round lid vs the fall",
+       "Level 3: the curved mirror vs the crash", "Final level: the dim cabin vs the dark", "Results"]
+  ar: ["بدون صعقة ولا سقوط ولا حادث", "المرحلة الأولى: الرجل الطويلة والصعقة", "المرحلة الثانية: الغطاء المدوّر والسقوط",
+       "المرحلة الثالثة: المراية المقوسة والحادث", "المرحلة الأخيرة: الإضاءة الخافتة والظلام", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs Danger 🔌 Why Plugs Have a Long Pin + 3 More"
+    desc: |
+      No shock. No fall. No crash. Four levels, four things built to keep you safe, and you beat them with a long pin, a round lid, a curved mirror and a dim light.
+
+      {chapters}
+
+      Every level is a real build. The longest pin on a plug carries no electricity at all: it opens the two shutters, and if a wire touches a toaster's metal case, it links the case to the ground, so the extra current flows away and a fuse melts. A round manhole cover can never fall into its own hole, because a circle is the same width every way, and most covers are about sixty centimeters wide.
+      A curved side mirror shows much more road than a flat one, but it makes a car look farther back than it is, so glance over your shoulder before you change lanes. And before a night take-off the crew dims the cabin on purpose, because eyes need twenty to thirty minutes to see best in the dark.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "The Longest Plug Pin Carries No Electricity 🔌 Survival Mode: You vs Danger"
+    desc: |
+      Level 1 of 4: The kitchen. The longest pin on a plug carries no electricity at all. If a wire touches a toaster's metal case, the long pin links the case to the ground, so the extra current flows away and a fuse melts.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs Danger".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد الخطر 🔌 رجل الفيشة الطويلة ومراية السيارة وأكثر"
+    desc: |
+      بدون صعقة. بدون سقوط. بدون حادث. أربع مراحل وأربعة أشياء تحميك من الخطر، وأنت تهزمها برجل طويلة وغطاء مدوّر ومراية مقوسة وإضاءة خافتة.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. أطول رجل في الفيشة ما تشيل كهرباء أبد: هي تفتح الأغطية، ولو سلك لمس جسم التوستر المعدني توصّله بالأرض، فالكهرباء الزايدة تهرب وفيوز صغير يحترق. وغطاء المنهول المدوّر عمره ما يسقط في فتحته، لأن الدائرة عرضها واحد في كل جهة، وأغلب الأغطية عرضها ستين سنتيمتر.
+      والمراية المقوسة تعرض شارع أكثر بس أصغر، فتبان الأشياء أبعد من حقيقتها، عشان كذا التفت فوق كتفك قبل ما تغير المسار. وقبل الإقلاع في الليل يخفتون إضاءة الطيارة عن قصد، لأن عيونك تحتاج عشرين لثلاثين دقيقة عشان تشوف في الظلام.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "أطول رجل في الفيشة ما تشيل كهرباء 🔌 طور البقاء: أنت ضد الخطر"
+    desc: |
+      المرحلة الأولى من أربع: المطبخ. أطول رجل في الفيشة ما تشيل كهرباء أبد. ولو سلك لمس جسم التوستر المعدني، الرجل الطويلة توصّله بالأرض، فالكهرباء الزايدة تهرب وفيوز صغير يحترق.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد الخطر".
+      #Shorts #هندسة #طور_البقاء

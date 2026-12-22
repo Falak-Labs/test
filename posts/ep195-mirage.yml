@@ -1,0 +1,41 @@
+episode: 195
+date: 2026-12-14
+video:
+  en: media/ep195-mirage-en.mp4
+  ar: media/ep195-mirage-ar.mp4
+# Posts Mon Dec 14 PT, day 2 of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT; HUB NOTE D):
+# one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below; Arabic
+# YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
+hold: [ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-14T19:00:00Z"    # 11:00 PT Mon Dec 14, after 194 (194's line 10 promises this one)
+    youtube: "2026-12-15T00:10:00Z"    # 16:10 PT Mon Dec 14: English two-a-day Buffer test, Short 2 of the day
+    tiktok: "2026-12-15T06:00:00Z"    # 2 h after 194's English TikTok
+  title: "Why Does a Hot Road Look Wet? 🌡️"
+  text: |
+    A shiny puddle waits on the hot road ahead and slides away as you drive closer. 🌡️
+    So why does a dry road look wet on a hot day? So the sun heats the road, and the road heats a thin layer of air right on top of it. But light usually travels in a straight line, so how could hot air change what you see? So light bends between cool air and hot air, and a ray aimed at the road curves back up. But a ray that curves up into your eye must have started somewhere. So it started in the sky, and the bright blue patch on the road is a bent picture of the sky. But then why does it shimmer and wobble like real water? So the hot air keeps rising and mixing, the bending keeps changing, and the sky picture ripples. A mirage is real light from the sky, bent by hot air, so a camera can film it too. It is often upside down, and it moves away as you come closer, like a rainbow.
+    Tag the friend who still chases the puddle 👇
+  next: "the barcode the shop scans 🛒"
+  seo: "Why Does a Hot Road Look Wet? A shiny puddle waits on the hot road ahead and slides away as you drive closer. So why does a dry road look wet on a hot day? So the sun heats the road, and the road heats a thin layer of air right on top of it. But light usually travels in a straight line, so how could hot air change what you see? So light bends between cool air and hot air, and a ray aimed at the road curves back up. But a ray that curves up into your eye must have started somewhere. So it started in the sky, and the bright blue patch on the road is a bent picture of the sky. But then why does it shimmer and wobble like real water? So the hot air keeps rising and mixing, the bending keeps changing, and the sky picture ripples. Follow along, because next we are building the barcode the shop scans. A mirage is real light from the sky, bent by hot air, so a camera can film it too. It is often upside down, and it moves away as you come closer, like a rainbow. Now you know why the puddle on the road is the one drink you can never reach. And congrats, you just built a mirage yourself."
+  tags:
+    tiktok: "#mirage #science #howitworks #learnontiktok"
+    instagram: "#mirage #science #howitworks #physics"
+    youtube: "#mirage #science #howitworks"
+ar:
+  at:
+    default: "2026-12-14T14:00:00Z"    # Instagram 06:00 PT = 17:00 Riyadh Mon Dec 14, 3 h after 194's
+    tiktok: "2026-12-18T21:30:00Z"    # 3 h after 194's Arabic TikTok
+  title: "ليش الشارع الحار يبان مبلول؟ 🌡️"
+  text: |
+    تشوف موية تلمع في الشارع الحار قدامك وتبعد كل ما تقرب. 🌡️
+    طيب، ليش الشارع الناشف يبان مبلول في يوم حار؟ فالشمس تسخن الشارع، والشارع يسخن طبقة هوا رقيقة فوقه على طول. بس الضوء عادة يمشي مستقيم، فكيف الهوا الحار يغير اللي تشوفه؟ فالضوء ينحني بين الهوا البارد والحار، والشعاع النازل للشارع يرجع يطلع. بس الشعاع اللي طلع لعينك، أكيد جاي من مكان. فهو جاي من السما، والبقعة الزرقا على الشارع صورة للسما منحنية لعندك. بس ليش تتموج وتهتز زي الموية الحقيقية؟ فالهوا الحار يطلع ويختلط، عشان كذا الانحناء يتغير وصورة السما تتموج. السراب مو خدعة في مخك. هو ضوء حقيقي من السما، والكاميرا تقدر تصوره. وغالبا يكون مقلوب، ويبعد كل ما تقرب، زي قوس قزح.
+    منشن اللي للحين يلحق الموية 👇
+  next: "الباركود اللي يقراه الكاشير 🛒"
+  seo: "ليش الشارع الحار يبان مبلول؟ تشوف موية تلمع في الشارع الحار قدامك وتبعد كل ما تقرب. طيب، ليش الشارع الناشف يبان مبلول في يوم حار؟ فالشمس تسخن الشارع، والشارع يسخن طبقة هوا رقيقة فوقه على طول. بس الضوء عادة يمشي مستقيم، فكيف الهوا الحار يغير اللي تشوفه؟ فالضوء ينحني بين الهوا البارد والحار، والشعاع النازل للشارع يرجع يطلع. بس الشعاع اللي طلع لعينك، أكيد جاي من مكان. فهو جاي من السما، والبقعة الزرقا على الشارع صورة للسما منحنية لعندك. بس ليش تتموج وتهتز زي الموية الحقيقية؟ فالهوا الحار يطلع ويختلط، عشان كذا الانحناء يتغير وصورة السما تتموج. تابعنا، لأن المرة الجاية بنبني الباركود اللي يقراه الكاشير. السراب مو خدعة في مخك. هو ضوء حقيقي من السما، والكاميرا تقدر تصوره. وغالبا يكون مقلوب، ويبعد كل ما تقرب، زي قوس قزح. وعشان كذا موية الشارع هي الشربة الوحيدة اللي عمرك ما توصلها. ومبروك، كذا صنعت سراب بنفسك."
+  tags:
+    tiktok: "#سراب #الصيف #علوم #معلومات"
+    instagram: "#سراب #الصيف #علوم #معلومات"
+    youtube: "#سراب #الصيف #علوم"

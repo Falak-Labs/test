@@ -1,0 +1,14 @@
+Drive at the right speed and every light turns green.
+A light on its own stops you. So how do these turn green one after another?
+So engineers put all the lights on one clock, so they stay in step.
+But a car needs time to reach the next light, so it can arrive on red.
+So each green starts later. The delay is distance divided by speed. At fifty kilometers an hour, four hundred meters takes twenty-nine seconds.
+But cars travel in a group, and a short green lets only a few through.
+So engineers draw time against distance and find the widest green band. A good one fills about half the cycle.
+But bikes are slower than cars, so a car wave stops them at every light.
+So one street in Copenhagen times its lights for bikes, at twenty kilometers an hour.
+Follow along, because next we are building sonar.
+The lights share one clock, and each green starts just as the cars arrive.
+That gap is twenty-nine seconds. The bike street's green wave runs two and a half kilometers.
+And congrats, you just built a green wave yourself.
+The only thing it cannot fix is the car that stops at a green light.

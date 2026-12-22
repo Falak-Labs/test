@@ -1,0 +1,14 @@
+A fever gun reads your forehead from a few fingers away and never touches you.
+So how can it feel heat it never touches?
+So everything warm glows with a light we cannot see, called infrared, and warmer means more.
+But that light is faint and spreads everywhere, so how do you catch it?
+So a small lens gathers it onto a tiny detector, like a magnifying glass. A chip turns its signal into degrees.
+But shiny things glow less than dull things at the same heat, so a mirror looks cold.
+So the thermometer is set for skin, which glows almost like a dull dark surface.
+But hold it too far away and it reads a big circle, the wall behind you included.
+So farther away means a bigger circle, and forehead ones are held close.
+Follow along, because next we are building the brakes that shake under your foot when you stop hard.
+It reads a fever without touching because your skin glows with invisible light, and a lens catches it.
+Simple ones can be off by two degrees, yet airports have used them to check travelers for fever.
+And congrats, you just built an infrared thermometer yourself.
+Now you know why your tea always seems to have a fever.

@@ -1,0 +1,39 @@
+episode: 207
+date: 2026-12-18
+video:
+  en: media/ep207-race3-en.mp4
+  ar: media/ep207-race3-ar.mp4
+# DRAWN style "RED vs BLUE" ball race (HUB NOTE I; kit/drawn/race.py, README section 2). Hub midday run of Dec 16.
+# Race 3: GREEN vs PINK, gaps shrink from about 52 to 24 degrees outward, PINK wins on Rondo alla Turca (Mozart). YouTube in Studio through the desk in both languages; Arabic Instagram held as for 203.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-18T16:30:00Z"    # 08:30 PT Fri Dec 18
+    tiktok: "2026-12-17T03:00:00Z"    # 2 h after 206's English TikTok
+  title: "Race #3: Can GREEN escape when the gaps shrink? 🟢🩷"
+  text: |
+    Race 3: GREEN vs PINK, and every ring's gap is smaller than the last. First ball out wins. 🟢🩷
+    Pick GREEN or PINK in the comments before it starts. Every bounce plays the next note of Mozart's Turkish March.
+    Who did you pick? 👇
+  next: "Race 4: three balls 🔴🟡🔵"
+  seo: "Race 3 of the drawn ball race: GREEN vs PINK, each ball inside 10 spinning rings whose gaps get smaller, every bounce plays Mozart's Rondo alla Turca, first ball to escape wins."
+  tags:
+    tiktok: "#satisfying #ballrace #physics #asmr"
+    instagram: "#satisfying #ballrace #physics #asmr"
+    youtube: "#satisfying #ballrace #physics"
+ar:
+  at:
+    default: "2026-12-18T11:00:00Z"    # 03:00 PT = 14:00 Riyadh Fri Dec 18 (Studio)
+    tiktok: "2026-12-21T03:30:00Z"    # 3 h after 206's Arabic TikTok
+  title: "السباق رقم 3: الأخضر يقدر يطلع والفتحات تضيق؟ 🟢🩷"
+  text: |
+    السباق رقم 3: الأخضر ضد الوردي، وكل حلقة فتحتها أصغر من اللي قبلها. أول كرة تطلع تفوز. 🟢🩷
+    اختار الأخضر أو الوردي في التعليقات قبل لا يبدأ. كل نطة تعزف النوتة الجاية من المارش التركي لموزارت.
+    مين اخترت؟ 👇
+  next: "السباق رقم 4: ثلاث كرات 🔴🟡🔵"
+  seo: "السباق رقم 3: الأخضر ضد الوردي، كل كرة داخل عشر حلقات تدور وفتحاتها تضيق، كل نطة نوتة من المارش التركي لموزارت، وأول كرة تطلع تفوز."
+  tags:
+    tiktok: "#سباق #ممتع #فيزياء #تحدي"
+    instagram: "#سباق #ممتع #فيزياء #تحدي"
+    youtube: "#سباق #ممتع #فيزياء"

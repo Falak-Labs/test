@@ -1,0 +1,13 @@
+# One YouTube uploader, one timetable (America/Los_Angeles). The Studio channel switcher is never used by two jobs at
+# once. Each upload must show "Upload complete" / "Checks complete" before switching channel. Never click "Verify",
+# never type a password or a code. Leave Studio on The Dark Told Me EN at the end.
+timezone: America/Los_Angeles
+slots:
+  - {from: "13:45", to: "15:15", project: dark-told-me, channels: [TheDarkToldMe, TheDarkToldMeAR]}
+  - {from: "16:45", to: "17:45", project: build-it,     channels: [congratsengineer, kef.tenbeni]}
+  - {from: "19:30", to: "20:30", project: yallah-say,   channels: [YallahSayMa, YallahSay-Pa]}
+  - {from: "21:30", to: "22:00", project: build-it,     channels: [congratsengineer, kef.tenbeni], what: checks and fixes}
+caps_per_channel_per_24h:     # stop before the cap; keep a per-channel count in the ledger
+  default: 6                  # unverified channels hit "Daily upload limit reached" at about 6
+  congratsengineer: 8
+  kef.tenbeni: 8

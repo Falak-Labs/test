@@ -1,0 +1,40 @@
+episode: 197
+date: 2026-12-15
+video:
+  en: media/ep197-autodoor-en.mp4
+  ar: media/ep197-autodoor-ar.mp4
+# Posts Tue Dec 15 PT, day 3 of the English two-a-day YouTube test (HUB NOTE D): the day's third build stays off English
+# YouTube entirely: en.youtube on hold AND studio_skip: [en], so the desk uploads only its Arabic (yt_desk.py).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+studio_skip: [en]
+en:
+  at:
+    default: "2026-12-15T16:30:00Z"    # 08:30 PT Tue Dec 15, after 196 (196's line 10 promises this one)
+    tiktok: "2026-12-15T10:00:00Z"    # 2 h after 196's English TikTok
+  title: "How Does a Shop Door Know You Are Coming? 🚪"
+  text: |
+    A shop door slides open for you before you even reach it. 🚪
+    So how does a door know someone is coming? So a box above the door sends out radio waves, like a bat sending sounds, and listens for the echo. But walls send echoes back too, so why does the door not open all day? So the box only cares about change. A wall's echo never changes, but a walking person's does, and that opens the door. But if you stop in the doorway, your echo stops changing, and the box forgets you. So a second eye shines invisible light onto the doorway, and keeps the door open while someone stands there. But sensors can miss someone very slow, like a grandma with a cane. So many doors also keep a mat that feels your weight. The first sliding doors that opened alone, in 1954, used one. The door knows you are coming because your echo changes, and a second eye checks the doorway before closing. About two thousand years ago, an engineer in Alexandria wrote about doors opened by the heat of a fire.
+    Tag the friend who waves at the door to make it open 👇
+  next: "the thermometer that reads a fever without touching you 🌡️"
+  seo: "How Does a Shop Door Know You Are Coming? A shop door slides open for you before you even reach it. So how does a door know someone is coming? So a box above the door sends out radio waves, like a bat sending sounds, and listens for the echo. But walls send echoes back too, so why does the door not open all day? So the box only cares about change. A wall's echo never changes, but a walking person's does, and that opens the door. But if you stop in the doorway, your echo stops changing, and the box forgets you. So a second eye shines invisible light onto the doorway, and keeps the door open while someone stands there. But sensors can miss someone very slow, like a grandma with a cane. So many doors also keep a mat that feels your weight. The first sliding doors that opened alone, in 1954, used one. Follow along, because next we are building the thermometer that reads a fever without touching you. The door knows you are coming because your echo changes, and a second eye checks the doorway before closing. About two thousand years ago, an engineer in Alexandria wrote about doors opened by the heat of a fire. Now you know why the door opens for a passing cat but ignores you standing still and waving. And congrats, you just built an automatic door yourself."
+  tags:
+    tiktok: "#automaticdoor #engineering #howitworks #learnontiktok"
+    instagram: "#automaticdoor #engineering #howitworks #tech"
+    youtube: "#automaticdoor #engineering #howitworks"
+ar:
+  at:
+    default: "2026-12-15T11:00:00Z"    # Instagram 03:00 PT = 14:00 Riyadh Tue Dec 15, 3 h after 196's
+    tiktok: "2026-12-19T12:30:00Z"    # 3 h after 196's Arabic TikTok
+  title: "كيف باب المحل يعرف إنك جاي؟ 🚪"
+  text: |
+    باب المحل ينفتح لك قبل ما توصله. 🚪
+    طيب، كيف الباب يعرف إن فيه أحد جاي؟ فالصندوق اللي فوقه يرسل موجات راديو، زي الخفاش، ويسمع الصدى. بس الجدران كمان يرجعون صدى، فليش ما ينفتح طول اليوم؟ فالصندوق يهمه التغيير بس. صدى الجدار ثابت، بس اللي يمشي يغير صداه، وهذا يفتح الباب. بس لو وقفت في نص الباب، صداك يثبت، والصندوق ينساك. فالباب له عين ثانية بضوء ما نشوفه، تخليه مفتوح طول ما فيه أحد واقف. بس الحساسات ممكن ما تنتبه لأحد بطيء مرة، زي جدتك وعصاها. فأبواب كثير فيها دعاسة تحس بوزنك. وأول أبواب سحب تنفتح لحالها، سنة ألف وتسعمية وأربعة وخمسين، كانت بدعاسة. الباب يعرف إنك جاي لأن صداك يتغير. والعين الثانية تتأكد إن المدخل فاضي. وقبل حوالي ألفين سنة، مهندس في الإسكندرية كتب عن أبواب تنفتح بحرارة النار.
+    منشن اللي يأشر للباب عشان ينفتح 👇
+  next: "ميزان الحرارة اللي يقيس السخونة بدون ما يلمسك 🌡️"
+  seo: "كيف باب المحل يعرف إنك جاي؟ باب المحل ينفتح لك قبل ما توصله. طيب، كيف الباب يعرف إن فيه أحد جاي؟ فالصندوق اللي فوقه يرسل موجات راديو، زي الخفاش، ويسمع الصدى. بس الجدران كمان يرجعون صدى، فليش ما ينفتح طول اليوم؟ فالصندوق يهمه التغيير بس. صدى الجدار ثابت، بس اللي يمشي يغير صداه، وهذا يفتح الباب. بس لو وقفت في نص الباب، صداك يثبت، والصندوق ينساك. فالباب له عين ثانية بضوء ما نشوفه، تخليه مفتوح طول ما فيه أحد واقف. بس الحساسات ممكن ما تنتبه لأحد بطيء مرة، زي جدتك وعصاها. فأبواب كثير فيها دعاسة تحس بوزنك. وأول أبواب سحب تنفتح لحالها، سنة ألف وتسعمية وأربعة وخمسين، كانت بدعاسة. تابعنا، لأن المرة الجاية بنبني ميزان الحرارة اللي يقيس السخونة بدون ما يلمسك. الباب يعرف إنك جاي لأن صداك يتغير. والعين الثانية تتأكد إن المدخل فاضي. وقبل حوالي ألفين سنة، مهندس في الإسكندرية كتب عن أبواب تنفتح بحرارة النار. وعشان كذا الباب ينفتح للقطوة، ويطنشك وأنت واقف تأشر له. ومبروك، كذا صنعت باب أوتوماتيك بنفسك."
+  tags:
+    tiktok: "#باب #هندسة #علوم #معلومات"
+    instagram: "#باب #هندسة #علوم #معلومات"
+    youtube: "#باب #هندسة #علوم"

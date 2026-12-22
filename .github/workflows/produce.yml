@@ -1,0 +1,139 @@
+name: Produce videos
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "episode slugs, comma separated (empty = everything that is missing)"
+        required: false
+        default: ""
+      langs:
+        description: "languages to make"
+        required: false
+        default: "en,ar"
+      force:
+        description: "remake even if the video exists"
+        type: boolean
+        default: false
+      fix:
+        description: "Saudi voice lines to record again, e.g. 6,11 (one episode, langs=ar, force on)"
+        required: false
+        default: ""
+permissions:
+  contents: write
+  actions: write
+  pages: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+      any: ${{ steps.p.outputs.any }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyyaml
+      - id: p
+        run: |
+          python scripts/produce.py plan --only "${{ inputs.only }}" --langs "${{ inputs.langs }}" ${{ inputs.force && '--force' || '' }} | tee -a "$GITHUB_OUTPUT"
+  make:
+    needs: plan
+    if: needs.plan.outputs.any == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        include: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      TTS_HOME: /home/runner/tts
+      BIK_WORKERS: "4"
+      WHISPER_DIR: /home/runner/tts/asr/sherpa-onnx-whisper-base.en
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: scripts/requirements-ci*.txt
+      - name: ffmpeg and the libraries Skia needs
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg libegl1 libgl1 libgles2 libfontconfig1
+      - name: Python packages
+        run: |
+          pip install --quiet -r scripts/requirements-ci.txt
+          if [ "${{ matrix.ar }}" = "true" ]; then
+            pip install --quiet torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            pip install --quiet --no-deps chatterbox-tts==0.1.7
+            pip install --quiet -r scripts/requirements-ci-saudi.txt
+          fi
+          pip list 2>/dev/null | grep -i -E "^(torch|numpy|transformers|diffusers|chatterbox|skia|scipy|sherpa)" || true
+      - uses: actions/cache@v4
+        with:
+          path: /home/runner/tts
+          key: tts-${{ matrix.ar }}-v1
+      - name: Models
+        run: |
+          bash scripts/ci_models.sh "${{ matrix.langs }}"
+      - name: Make the videos
+        env:
+          FIX_LINES: ${{ inputs.fix }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python scripts/produce.py make "${{ matrix.slug }}" "${{ matrix.kit }}" "${{ matrix.langs }}" "${{ matrix.look }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: out-${{ matrix.slug }}
+          path: ci_out/${{ matrix.slug }}
+          if-no-files-found: warn
+          retention-days: 7
+  collect:
+    needs: [plan, make]
+    if: always() && needs.plan.outputs.any == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: out-*
+          path: ci_out
+      - run: |
+          pip install --quiet pyyaml
+          python scripts/produce.py collect
+      - name: Note the new videos (for the media store)
+        continue-on-error: true
+        run: |
+          list="$RUNNER_TEMP/new-videos.txt"
+          : > "$list"
+          git status --porcelain --untracked-files=all -- media | awk '{print $NF}' > "$RUNNER_TEMP/changed-media.txt" || true
+          while read -r f; do
+            case "$f" in
+              media/*.mp4) if [ -f "$f" ]; then echo "$f" >> "$list"; fi ;;
+            esac
+          done < "$RUNNER_TEMP/changed-media.txt"
+          echo "$(wc -l < "$list") new or changed videos"
+      - name: Save to the repo
+        run: |
+          bash scripts/save_state.sh "produce: $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]" media review kit/series/voice
+      - name: Refresh the public video links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+      # Step 1 of the move to the hub's media store (hub/README.md, "The media store"). The videos stay in git
+      # exactly as before, and a copy goes to a GitHub release, where the owner's computer saves it within the hour.
+      # Nothing reads that copy yet, so a failure here or in the note above changes nothing for a build or a post.
+      # It runs last on purpose: everything the old flow does is finished before it starts.
+      - name: Copy the new videos to the media store (side by side with the commit)
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          list="$RUNNER_TEMP/new-videos.txt"
+          if [ -s "$list" ]; then
+            xargs -a "$list" python3 hub/storage/media_store.py put --replace --project build-it
+          else
+            echo "no new video in this run"
+          fi

@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 22: You vs the Supermarket. show/handoff.py turns this into the upload sheet.
+date: 2026-12-19                 # the Pacific day it goes public
+chapters:
+  en: ["No staff. No cables. No help.", "Level 1: an automatic door", "Level 2: a smart shelf label",
+       "Level 3: a barcode at the till", "Final level: a shop security gate", "Results"]
+  ar: ["بدون موظفين وبدون أسلاك وبدون مساعدة", "المرحلة الأولى: باب أوتوماتيك", "المرحلة الثانية: بطاقة سعر ذكية",
+       "المرحلة الثالثة: الباركود عند الكاشير", "المرحلة الأخيرة: بوابة إنذار المحلات", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs the Supermarket 🛒 Door, Shelf, Barcode + Gate"
+    desc: |
+      No staff. No cables. No help. Four machines in one supermarket, and you beat them with an echo, an address, a check digit and a tag that rings at one note.
+
+      {chapters}
+
+      Every level is a real build. An automatic door listens for a changing radio echo, and a second eye of invisible light keeps it open while you stand there. A shelf label is a tiny e-paper screen with its own address, and one Bluetooth setup can address more than thirty-two thousand tags.
+      A barcode holds only a product number, never the price; the first item scanned at a real shop till was a pack of gum, in June 1974. A shop gate's tag has no battery: it rings back at one note, about eight million times a second, until the till silences it.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "How Does a Shop Door Know You're Coming? 🛒 Survival Mode"
+    desc: |
+      Level 1 of 4: The door. A shop door slides open before you even reach it, so how does it know? It listens for an echo that changes, and walls never change.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs the Supermarket".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد السوبرماركت 🛒 باب ورف وباركود وبوابة"
+    desc: |
+      بدون موظفين. بدون أسلاك. بدون مساعدة. أربع آلات في سوبرماركت واحد، وأنت تهزمها بصدى وعنوان ورقم تحقق وملصق يرنّ بنغمة وحدة.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. الباب الأوتوماتيك يسمع صدى الراديو لما يتغير، وعين ثانية بضوء ما نشوفه تخليه مفتوح طول ما أنت واقف. وبطاقة الرف شاشة ورق إلكتروني لها عنوان خاص، وشبكة بلوتوث وحدة تقدر تعطي أكثر من اثنين وثلاثين ألف بطاقة عناوينها.
+      والباركود فيه رقم المنتج بس، مو السعر، وأول باركود قراه كاشير كان على علبة علك سنة 1974. وملصق بوابة المحل بدون بطارية: يرد بنغمة وحدة، تقريبا ثمانية ملايين مرة في الثانية، لين يسكته الكاشير.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "كيف باب المحل يعرف إنك جاي؟ 🛒 طور البقاء"
+    desc: |
+      المرحلة الأولى من أربع: الباب. باب المحل ينفتح لك قبل ما توصله، طيب كيف يعرف؟ يسمع صدى يتغير، والجدار صداه ثابت.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد السوبرماركت".
+      #Shorts #هندسة #طور_البقاء

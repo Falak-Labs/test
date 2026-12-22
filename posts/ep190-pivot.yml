@@ -1,0 +1,41 @@
+episode: 190
+date: 2026-12-13
+video:
+  en: media/ep190-pivot-en.mp4
+  ar: media/ep190-pivot-ar.mp4
+# Posts Sun Dec 13 PT, a day of the English two-a-day YouTube test (owner's card choice of Dec 10, 3:00 PM PT; HUB NOTE D):
+# one of the day's two strongest builds, so English YouTube goes through Buffer at the youtube: time below; Arabic
+# YouTube goes up in Studio through the desk (studio: 1, hold ar.youtube). Instagram is direct (ig.yml ignores holds).
+hold: [ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-13T14:00:00Z"    # 06:00 PT Sun Dec 13, the first midday slot (Dec 12 is full: 184-189; 189's line 10 promises this one)
+    youtube: "2026-12-13T18:00:00Z"    # 10:00 PT Sun Dec 13: English two-a-day Buffer test, Short 1 of the day
+    tiktok: "2026-12-14T20:00:00Z"    # 2 h after the last English TikTok in the queue (189 at 18:00Z Dec 14)
+  title: "Why Are There Green Circles in the Saudi Desert? 🟢"
+  text: |
+    From space the Saudi desert is covered in perfect green circles. 🟢
+    So how do you grow a field in sand where it almost never rains? So you pump water up from deep under the desert, water trapped there since the last Ice Age. But carrying that water across a whole field by hand would take forever. So lay one long pipe on wheeled towers, with sprinklers all along it. But a pipe that drives in a straight line soon runs off the field. So pin one end to the well and let the pipe swing around it, like a clock hand. That is why every field is a circle. But the outer tower travels much farther than the inner ones, so the pipe could bend and snap. So the outside wheels set the pace, and each inner tower moves only when its joint starts to bend. A center pivot waters a circle about a kilometer wide, and one turn can take most of a day. The catch: that old water does not refill, so it will not last forever.
+    Tag the friend who thinks the desert is all sand 👇
+  next: "a concrete truck that never stops turning 🚛"
+  seo: "Why Are There Green Circles in the Saudi Desert? From space the Saudi desert is covered in perfect green circles. So how do you grow a field in sand where it almost never rains? So you pump water up from deep under the desert, water trapped there since the last Ice Age. But carrying that water across a whole field by hand would take forever. So lay one long pipe on wheeled towers, with sprinklers all along it. But a pipe that drives in a straight line soon runs off the field. So pin one end to the well and let the pipe swing around it, like a clock hand. That is why every field is a circle. But the outer tower travels much farther than the inner ones, so the pipe could bend and snap. So the outside wheels set the pace, and each inner tower moves only when its joint starts to bend. Follow along, because next we are building a concrete truck that never stops turning. A center pivot waters a circle about a kilometer wide, and one turn can take most of a day. The catch: that old water does not refill, so it will not last forever. Now you know why the desert looks like someone dropped green coins on the sand. And congrats, you just built a center pivot yourself."
+  tags:
+    tiktok: "#centerpivot #farming #howitworks #learnontiktok"
+    instagram: "#centerpivot #saudiarabia #farming #howitworks"
+    youtube: "#centerpivot #farming #howitworks"
+ar:
+  at:
+    default: "2026-12-13T08:00:00Z"    # Instagram 00:00 PT = 11:00 Riyadh Sun Dec 13
+    tiktok: "2026-12-17T18:30:00Z"    # 3 h after the last Arabic TikTok in the queue (189 at 15:30Z Dec 17)
+  title: "ليش فيه دواير خضرا في صحرا السعودية؟ 🟢"
+  text: |
+    من الفضاء صحرا السعودية مليانة دواير خضرا مرتبة. 🟢
+    طيب، كيف تزرع في رمل ما ينزل عليه مطر تقريبا؟ فنطلع الموية من تحت الصحرا، موية محبوسة هناك من أيام العصر الجليدي. بس توزيع هالموية على المزرعة باليد ياخذ وقت طويل. فنمد ماسورة طويلة على أبراج لها عجلات، وفيها رشاشات. بس لو الماسورة تمشي على خط مستقيم، بتطلع من المزرعة. فنثبت طرفها عند البير، وتدور حوله زي عقرب الساعة. وعشان كذا كل مزرعة دايرة. بس البرج اللي برا يمشي أبعد بكثير، والماسورة ممكن تنثني وتنكسر. فالعجلات اللي برا تحدد السرعة. وكل برج جوا يتحرك بس لما مفصله ينثني. الرشاش المحوري يسقي دايرة عرضها تقريبا كيلو، واللفة ممكن تاخذ أغلب اليوم. بس الموية القديمة ما تتعوض، عشان كذا ما بتدوم على طول.
+    منشن اللي يحسب الصحرا كلها رمل 👇
+  next: "شاحنة الخرسانة اللي ما توقف تدور 🚛"
+  seo: "ليش فيه دواير خضرا في صحرا السعودية؟ من الفضاء صحرا السعودية مليانة دواير خضرا مرتبة. طيب، كيف تزرع في رمل ما ينزل عليه مطر تقريبا؟ فنطلع الموية من تحت الصحرا، موية محبوسة هناك من أيام العصر الجليدي. بس توزيع هالموية على المزرعة باليد ياخذ وقت طويل. فنمد ماسورة طويلة على أبراج لها عجلات، وفيها رشاشات. بس لو الماسورة تمشي على خط مستقيم، بتطلع من المزرعة. فنثبت طرفها عند البير، وتدور حوله زي عقرب الساعة. وعشان كذا كل مزرعة دايرة. بس البرج اللي برا يمشي أبعد بكثير، والماسورة ممكن تنثني وتنكسر. فالعجلات اللي برا تحدد السرعة. وكل برج جوا يتحرك بس لما مفصله ينثني. تابعنا، لأن المرة الجاية بنبني شاحنة الخرسانة اللي ما توقف تدور. الرشاش المحوري يسقي دايرة عرضها تقريبا كيلو، واللفة ممكن تاخذ أغلب اليوم. بس الموية القديمة ما تتعوض، عشان كذا ما بتدوم على طول. وعشان كذا الصحرا من فوق كأن أحد نثر عليها فلوس خضرا. ومبروك، كذا صنعت رشاش محوري بنفسك."
+  tags:
+    tiktok: "#الرشاش_المحوري #زراعة #السعودية #معلومات"
+    instagram: "#الرشاش_المحوري #زراعة #السعودية #معلومات"
+    youtube: "#الرشاش_المحوري #زراعة #علوم"

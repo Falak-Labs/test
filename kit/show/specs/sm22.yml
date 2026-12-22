@@ -1,0 +1,73 @@
+# Survival Mode 22: You vs the Supermarket. Four machines that run a shop with no staff: a door that must know you are coming
+# (the closed door), hundreds of price tags that change with no one touching them (the old price), a till that must read a price
+# the barcode does not hold (the smudge) and a gate that must hear a tag with no battery (the beep).
+# ALL FOUR BUILDS ARE STYLE v4 ONES (197, 194, 196, 187): Miles in English and Mansour in Arabic read the show's own lines AND the
+# four builds at normal speed. Arabic in Mansour's white Saudi dialect with easy words (the Nov 30 rule); English no tags, no slang.
+# The levels walk through one shop: in at the door, along the shelf, pay at the till, out through the gate.
+# Premise "No staff. No cables. No help." (icons person, bolt, hand: no new icon). Joke row WRONG PRICES 0; line 8 borrows the
+# barcode build's joke (the one item with no barcode).
+levels:
+  - kit: autodoor
+    music: desert
+    color: "#7CE0A0"
+    shot: 2.3                         # the door open with you glowing in it (2.0-3.0 s)
+    still: 2.6
+    en: {world: "THE DOOR", boss: "THE CLOSED DOOR", sub: "RADIO ECHO  ·  INVISIBLE LIGHT", unlocked: "AN AUTOMATIC DOOR",
+         stamp: "ECHO", chips: [["2000", "YEARS: DOORS BY FIRE"], ["2", "EYES: ECHO AND LIGHT"], ["1", "MAT FEELS YOUR WEIGHT"]]}
+    ar: {world: "الباب", boss: "الباب المسكّر", sub: "صدى وضوء", unlocked: "باب أوتوماتيك",
+         stamp: "صدى", chips: [["2000", "سنة: أبواب بالنار"], ["2", "عيون: صدى وضوء"], ["1", "دعاسة تحس بوزنك"]]}
+  - kit: shelflabel
+    music: oasis
+    color: "#FFD23F"
+    shot: 1.5                         # the whole shelf of glowing price tags (1-5 s)
+    still: 4.0
+    en: {world: "THE SHELF", boss: "THE OLD PRICE", sub: "HUNDREDS OF TAGS", unlocked: "A SHELF LABEL",
+         stamp: "OWN ADDRESS", chips: [["32,000+", "TAGS ON ONE NETWORK"], ["1", "PRICE TYPED ONCE"], ["0", "POWER TO HOLD A NUMBER"]]}
+    ar: {world: "الرف", boss: "السعر القديم", sub: "مئات البطاقات", unlocked: "بطاقة سعر ذكية",
+         stamp: "عنوان خاص", chips: [["32,000+", "بطاقة بشبكة وحدة"], ["1", "سعر ينكتب مرة"], ["0", "كهربا لحفظ الرقم"]]}
+  - kit: barcode
+    music: arctic
+    color: "#FF8F6B"
+    shot: 2.0                         # the big barcode with PRICE? under it (2-3 s)
+    still: 2.5
+    en: {world: "THE TILL", boss: "THE SMUDGE", sub: "INK AND STRIPES", unlocked: "A BARCODE",
+         stamp: "CHECK DIGIT", chips: [["1974", "FIRST SCAN: GUM"], ["1-4", "STEPS PER BAR"], ["1", "CHECK DIGIT"]]}
+    ar: {world: "الكاشير", boss: "الرقم الغلط", sub: "حبر وخطوط", unlocked: "باركود",
+         stamp: "رقم تحقق", chips: [["1974", "أول مسح: علك"], ["1-4", "خطوات لكل خط"], ["1", "رقم تحقق"]]}
+  - kit: shopgate
+    music: ondol
+    color: "#B8A6FF"
+    shot: 4.0                         # RING: the gate and the glowing tag in the bag (3.5-4.5 s)
+    still: 3.0
+    en: {world: "THE GATE", boss: "THE BEEP", sub: "A TAG WITH NO BATTERY", unlocked: "A SECURITY GATE",
+         stamp: "ONE NOTE", chips: [["8M", "RINGS A SECOND"], ["1964", "FIRST TAGS"], ["0", "BATTERIES IN THE TAG"]]}
+    ar: {world: "البوابة", boss: "الصفارة", sub: "ملصق صغير", unlocked: "بوابة إنذار",
+         stamp: "نغمة وحدة", chips: [["8M", "رنة بالثانية"], ["1964", "أول ملصقات"], ["0", "بطاريات بالملصق"]]}
+en:
+  chip: "SURVIVAL MODE  ·  YOU VS THE SUPERMARKET"
+  ribbon: "YOU VS THE SUPERMARKET"
+  ribbon_icon: card
+  ribbon_crossed: false
+  no_icons: [person, bolt, hand]
+  result_label: "WRONG PRICES"
+  result_value: "0"
+  promo: survivalpromov4
+  cues: {sub: supermarket, stat: wrong}
+  emph: [STAFF, CABLES, HELP, FOUR, MACHINES, SUPERMARKET, CONGRATS, SURVIVED, DOOR, SLIDES, COMING, SHELF, PRICE, TAGS,
+         MOMENT, TOUCHES, TILL, BARCODE, CHARGE, GATE, BEEPS, TAG, BELL, BATTERY, WRONG, CLOSED, OLD, SMUDGE, BEEP, ECHO,
+         ADDRESS, CHECK, DIGIT, NOTE, LEVELS, BOSSES, YOUTUBE, SUBSCRIBE, FINAL, TWO, THREE, WAITING, NEXT]
+ar:
+  chip: "طور البقاء  ·  أنت ضد السوبرماركت"
+  ribbon: "أنت ضد السوبرماركت"
+  ribbon_icon: card
+  ribbon_crossed: false
+  no_icons: [person, bolt, hand]
+  result_label: "كم سعر غلط؟"
+  result_value: "0"
+  promo: survivalpromov5
+  or_boss: "ولا الزعيم يفوز"
+  next: "العالم الجاي قريب"
+  cues: {sub: "السوبرماركت", stat: "غلط"}
+  emph: ["موظفين", "أسلاك", "مساعدة", "أربع", "آلات", "سوبرماركت", "ومبروك", "نجوت", "السوبرماركت", "الباب", "ينفتح", "جاي",
+         "الرف", "الأسعار", "اللحظة", "الكاشير", "الباركود", "يحاسبك", "البوابة", "تصفّر", "ملصق", "الجرس", "بطارية", "غلط",
+         "المسكّر", "القديم", "الغلط", "والصفارة", "صدى", "وعنوان", "تحقق", "بنغمة", "مراحل", "زعماء", "يوتيوب", "اشترك", "الزعيم"]

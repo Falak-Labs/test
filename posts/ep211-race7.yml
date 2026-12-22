@@ -1,0 +1,41 @@
+episode: 211
+date: 2026-12-19
+video:
+  en: media/ep211-race7-en.mp4
+  ar: media/ep211-race7-ar.mp4
+# DRAWN style ball race (HUB NOTE I; kit/drawn/race.py, README section 2). Hub midday run of Dec 17.
+# Race 7: 3 balls PINK / GREEN / CYAN, 6 rings each with tiny gaps (16-22 deg), GREEN wins, PINK 1 ring away, CYAN 2, on Eine kleine Nachtmusik (Mozart). YouTube in Studio through the desk in both languages; Arabic Instagram held as for 203.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+# Dec 18 desk: Sat Dec 19 already has 3 Shorts per channel (209, 210 and the sm22 show short), so race 7 stays off YouTube in both languages (3-a-day pace).
+studio_skip: [en, ar]
+en:
+  at:
+    default: "2026-12-19T19:00:00Z"    # 11:00 PT Sat Dec 19
+    tiktok: "2026-12-18T05:00:00Z"    # 21:00 PT Thu Dec 17, 2 h after 210's English TikTok
+  title: "Race #7: Can PINK beat GREEN and CYAN? 🩷🟢🩵"
+  text: |
+    Race 7: THREE balls, six rings each, and the gaps are tiny. First one out wins. 🩷🟢🩵
+    Pick PINK, GREEN or CYAN in the comments before it starts. Every bounce plays the next note of Mozart's Eine kleine Nachtmusik.
+    Who did you pick? 👇
+  next: "Race 8: a brand new race 🔴🔵"
+  seo: "Race 7 of the drawn ball race: three balls, PINK, GREEN and CYAN, each inside 6 spinning rings with tiny gaps, every bounce plays Mozart, first ball to escape wins."
+  tags:
+    tiktok: "#satisfying #ballrace #physics #oddlysatisfying"
+    instagram: "#satisfying #ballrace #physics #oddlysatisfying"
+    youtube: "#satisfying #ballrace #physics"
+ar:
+  at:
+    default: "2026-12-19T14:00:00Z"    # 06:00 PT = 17:00 Riyadh Sat Dec 19 (Studio)
+    tiktok: "2026-12-21T15:30:00Z"    # 3 h after 210's Arabic TikTok
+  title: "السباق رقم 7: الوردي يقدر يغلب الأخضر والسماوي؟ 🩷🟢🩵"
+  text: |
+    السباق رقم 7: ثلاث كرات، كل وحدة داخل ست حلقات، والفتحات صغيرة. أول كرة تطلع تفوز. 🩷🟢🩵
+    اختار الوردي أو الأخضر أو السماوي في التعليقات قبل لا يبدأ. كل نطة تعزف النوتة الجاية من موتسارت.
+    مين اخترت؟ 👇
+  next: "السباق رقم 8: سباق جديد 🔴🔵"
+  seo: "السباق رقم 7: ثلاث كرات، الوردي والأخضر والسماوي، كل كرة داخل ست حلقات بفتحات صغيرة، كل نطة نوتة من موتسارت، وأول كرة تطلع تفوز."
+  tags:
+    tiktok: "#سباق #ممتع #فيزياء #تحدي"
+    instagram: "#سباق #ممتع #فيزياء #تحدي"
+    youtube: "#سباق #ممتع #فيزياء"

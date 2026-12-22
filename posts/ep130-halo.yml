@@ -1,0 +1,38 @@
+episode: 130
+date: 2026-12-03
+video:
+  en: media/ep130-halo-en.mp4
+  ar: media/ep130-halo-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-03T14:00:00Z"    # 06:00 PT Thu Dec 3, after 129 (129's line 10 promises it)
+  title: "Why Do F1 Cars Have a Halo Over the Driver's Head? 🏎️"
+  text: |
+    A Formula 1 driver sits under a hoop that can hold up a bus. 🏎️
+    The driver's head has no roof, so the car gets a halo: a hoop of titanium, as strong as steel but much lighter. Three arms bolt it to the car's body, so a hit spreads through the whole car. It must pass a test with twelve tons pushing down, about a bus, before it may race, and every driver must still climb out in under five seconds, hoop or no hoop. It weighs about seven kilos, and in Bahrain in 2020 it parted a steel barrier while the driver walked out.
+    Tag the friend who keeps hitting their head on the kitchen cabinet door 👇
+  next: "Velcro, copied from a seed that stuck to a dog 🐕"
+  seo: "Why do Formula 1 cars have a halo? The halo is a hoop of titanium that sits above the driver's head. Titanium is as strong as steel but much lighter, and the halo weighs about 7 kilograms. Three arms bolt it to the car's body, so a hit is spread through the whole car. Before it may race, a halo must pass a test with about 12 tons pushing down, roughly the weight of a bus. The rules also say every driver must be able to climb out of the car in under five seconds, with the halo or without it. In Bahrain in 2020 a halo parted a steel barrier in a crash and the driver walked out of the fire. Formula 1 made the halo mandatory in 2018."
+  tags:
+    tiktok: "#formula1 #f1 #halo #engineering #learnontiktok"
+    instagram: "#formula1 #f1 #racing #engineering #howitworks"
+    youtube: "#formula1 #f1halo #engineering"
+ar:
+  at:
+    default: "2026-12-03T08:00:00Z"    # Instagram 00:00 PT Thu Dec 3 = 11:00 Riyadh, after 129 (15:00 PT Wed; on hold, see above)
+    tiktok: "2026-12-03T08:30:00Z"     # 00:30 PT: 6 h after 129's Arabic TikTok (18:30 PT Wed; on hold, see above)
+  title: "ليش فوق راس سائق الفورمولا حلقة؟ 🏎️"
+  text: |
+    فوق راس سائق الفورمولا حلقة تتحمل وزن باص! 🏎️
+    راس السائق مكشوف، فنحط حلقة من التيتانيوم، قوية مثل الحديد وأخف منه بكثير. ثلاث أذرع تربطها بجسم السيارة، عشان الضربة تتوزع على كل الجسم. ويختبرونها بضغط اثني عشر طن، يعني وزن باص، ولازم تتحمل. ولازم السائق يطلع من السيارة في أقل من خمس ثواني، مع الحلقة وبدونها. وزنها حوالي سبع كيلو، وفي البحرين سنة ألفين وعشرين شقّت حاجز حديد، وسائق طلع من النار.
+    منشن صاحبك اللي كل مرة يخبّط راسه في باب دولاب المطبخ 👇
+  next: "الفيلكرو اللي نسخوه من بذرة علقت بكلب 🐕"
+  seo: "لماذا تحتوي سيارة الفورمولا 1 على حلقة فوق رأس السائق؟ الحلقة قوس من التيتانيوم يعلو رأس السائق، والتيتانيوم بقوة الفولاذ لكنه أخف منه بكثير، ويبلغ وزن الحلقة نحو ٧ كيلوغرامات. وتثبّتها ثلاث أذرع بجسم السيارة، فتتوزع الضربة على كامل الجسم. وقبل أن يُسمح لها بالسباق تُختبر بحمل يقارب ١٢ طنًا، أي ما يعادل وزن حافلة. وتشترط القوانين أن يخرج السائق من السيارة خلال أقل من خمس ثوانٍ، مع الحلقة أو بدونها. وفي البحرين عام ٢٠٢٠ شقّت الحلقة حاجزًا فولاذيًا في حادث، وخرج السائق من النار. وأصبحت الحلقة إلزامية في الفورمولا 1 منذ عام ٢٠١٨."
+  tags:
+    tiktok: "#فورمولا_1 #سباقات #سيارات #هندسة #معلومات"
+    instagram: "#فورمولا_1 #سباق_السيارات #سيارات #هندسة #معلومات"
+    youtube: "#فورمولا_1 #سيارات #هندسة"

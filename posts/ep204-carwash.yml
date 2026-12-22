@@ -1,0 +1,40 @@
+episode: 204
+date: 2026-12-17
+video:
+  en: media/ep204-carwash-en.mp4
+  ar: media/ep204-carwash-ar.mp4
+# POV style (kit/pov/README.md). Hub midday run of Dec 15, second build of Thu Dec 17's midday slots.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+# Dec 16 desk: English YouTube dropped (Ahmad's pace, 3 Shorts/day per channel; Dec 17 keeps ep203, ep205, ep202-race; Dec 18+ are race days).
+studio_skip: [en]
+en:
+  at:
+    default: "2026-12-17T16:30:00Z"    # 08:30 PT Thu Dec 17
+    tiktok: "2026-12-16T02:00:00Z"    # 2 h after 203's English TikTok
+  title: "POV: You're a Car in a Car Wash 🚗"
+  text: |
+    POV: you're a dirty car, and the next five minutes are wild. 🚗
+    A conveyor grabs your wheel. Neutral, hands off, you're not driving anymore. A thick alkaline foam soaks you and loosens the road grime. Soft cloth strips slap you from every side. Up to 120 gallons of water hit you, and most of it gets cleaned and reused. The last rinse is reverse osmosis water, so pure it dries without spots. Giant blowers push the water off. Wheels free. Shiny again.
+    Do you go through the car wash or wash it yourself? 👇
+  next: "POV: you're a soda can 🥤"
+  seo: "POV you're a car in a tunnel car wash: the conveyor, alkaline presoak foam, soft cloth, reclaimed water, the reverse osmosis spot free rinse and the blowers."
+  tags:
+    tiktok: "#pov #carwash #howitworks #learnontiktok"
+    instagram: "#pov #carwash #howitworks #cars"
+    youtube: "#pov #carwash #howitworks"
+ar:
+  at:
+    default: "2026-12-17T11:00:00Z"    # 03:00 PT = 14:00 Riyadh Thu Dec 17 (Studio)
+    tiktok: "2026-12-20T18:30:00Z"    # 3 h after 203's Arabic TikTok
+  title: "تخيّل انك سيارة في المغسلة 🚗"
+  text: |
+    تخيّل انك سيارة وسخانة، والخمس دقايق الجاية مجنونة. 🚗
+    سير يمسك كفرك. على نيوترال، وشيل يدك، انت ما تسوق الحين. رغوة قلوية ثقيلة تغطيك وتفكك وسخ الطريق. شرايط قماش ناعمة تضربك من كل جهة. ينزل عليك لين أربعمية وخمسين لتر موية، وأغلبها يتنظف ويرجع يُستخدم. آخر شطفة موية مصفّاة بالتناضح العكسي، نقية لدرجة تنشف بدون بقع. مراوح ضخمة تطيّر الموية. الكفرات تتحرر. رجعت تلمع.
+    تغسلها بالمغسلة ولا بيدك؟ 👇
+  next: "تخيّل انك علبة مشروب 🥤"
+  seo: "تخيل انك سيارة في مغسلة السيارات: السير، الرغوة القلوية، القماش الناعم، الموية المعاد تدويرها، شطفة التناضح العكسي والمراوح."
+  tags:
+    tiktok: "#مغسلة_سيارات #سيارات #علوم #معلومات"
+    instagram: "#مغسلة_سيارات #سيارات #علوم #معلومات"
+    youtube: "#سيارات #علوم #معلومات"

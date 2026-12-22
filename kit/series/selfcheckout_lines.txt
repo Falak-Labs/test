@@ -1,0 +1,14 @@
+A self-checkout machine cannot see what you put in the bag.
+Yet it says something is wrong in the bagging area. So how does it know?
+So it weighs the bagging area. Each item you scan has a weight the machine expects, and you may go on only if the two match.
+But loose fruit has no barcode, so the machine cannot know what it is.
+So you pick the kind on the screen, and the scale weighs it.
+But no scale is exact. A patent says weight measurement errors do occur.
+So a match only has to be close. The machine stops when the weights differ by more than a set amount.
+But one article says light things, like bread or a thin fruit bag, can confuse the scale.
+So the machine tells you to wait, and a person comes to check.
+Follow along, because next we are building a lunar lander.
+The machine does not see your bag. It only checks that the weight is what it expected.
+These machines reached shoppers in July nineteen eighty-six, and by twenty thirteen there were one hundred ninety-one thousand of them.
+And congrats, you just built a self-checkout yourself.
+The scale has never once doubted itself.

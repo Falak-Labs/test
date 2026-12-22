@@ -1,0 +1,43 @@
+episode: 202
+date: 2026-12-16
+video:
+  en: media/ep202-suitcase-en.mp4
+  ar: media/ep202-suitcase-ar.mp4
+# The first build in the new "POV: you're a ___" style (Ahmad approved it Dec 15 2026, 6:54 AM PT; kit/pov/README.md).
+# An extra post on Wed Dec 16's free evening slots, next to the three builds of that day. English YouTube waits for
+# Thu Dec 17 (no English Studio Short during the two-a-day Buffer test, Dec 13-16); the desk uploads both languages.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+# Dec 16 desk: English YouTube dropped (3 Shorts/day per channel; POV style replaced by the drawn races).
+studio_skip: [en]
+en:
+  at:
+    default: "2026-12-17T02:30:00Z"    # 18:30 PT Wed Dec 16 (a free English evening slot)
+    youtube: "2026-12-17T21:30:00Z"    # 13:30 PT Thu Dec 17 in Studio (the test ends Dec 16)
+    tiktok: "2026-12-15T20:00:00Z"    # 2 h after 201's English TikTok
+  title: "POV: You're a Suitcase at the Airport 🧳"
+  text: |
+    POV: you're a suitcase, and the next forty minutes are wild. 🧳
+    First a barcode tag, that's your passport now. Lasers read it from every side in a split second. Then a CT scanner, the same tech hospitals use, looks through every layer of you. The sorter moves thousands of bags an hour and a tray tips you into exactly the right chute. A tug drives you across the tarmac and into the hold. Door closed. See you in Dubai.
+    Did you know your bag goes through all this? 👇
+  next: "POV: you're a letter ✉️"
+  seo: "POV you're a suitcase: how an airport baggage handling system works, from the barcode tag and laser scanners to the CT scanner, the sorter, the tug and the plane's hold."
+  tags:
+    tiktok: "#pov #airport #howitworks #learnontiktok"
+    instagram: "#pov #airport #howitworks #engineering"
+    youtube: "#pov #airport #howitworks"
+ar:
+  at:
+    default: "2026-12-16T20:00:00Z"    # 12:00 PT = 23:00 Riyadh Wed Dec 16 (a free Arabic evening slot), Studio
+    tiktok: "2026-12-20T09:30:00Z"    # 3 h after 200-q's Arabic TikTok (06:30Z Dec 20)
+  title: "تخيّل انك شنطة سفر في المطار 🧳"
+  text: |
+    تخيّل انك شنطة سفر، والأربعين دقيقة الجاية مجنونة. 🧳
+    أول شي ملصق باركود، هذا جوازك الحين. الليزر يقرا الملصق من كل جهة في جزء من الثانية. بعدين جهاز أشعة مقطعية، نفس اللي في المستشفيات، يشوف كل طبقة فيك. جهاز الفرز يمشي آلاف الشنط بالساعة، وصينية تقلبك بالضبط في المزلقة الصح. سيارة تسحبك على المدرج وتدخلك بطن الطيارة. الباب تسكّر. نشوفك في دبي.
+    كنت تدري ان شنطتك تمر بكل هذا؟ 👇
+  next: "تخيّل انك رسالة بالبريد ✉️"
+  seo: "تخيل انك شنطة سفر: كيف يشتغل نظام الشنط في المطار، من ملصق الباركود والليزر الى جهاز الأشعة المقطعية والفرز وبطن الطيارة."
+  tags:
+    tiktok: "#مطار #سفر #علوم #معلومات"
+    instagram: "#مطار #سفر #علوم #معلومات"
+    youtube: "#مطار #سفر #علوم"

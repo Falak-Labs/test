@@ -1,0 +1,39 @@
+name: Instagram accounts check
+# Fast and read-only (about 30 s, posts nothing): the shape of the secret IG_ACCOUNTS (never its value), who the token
+# belongs to, which permissions it has, and for each of the six Instagram accounts its id, followers and how much of
+# today's publishing quota is used (scripts/ig_secret.py check). Run it after any change to the token or the accounts.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["fix/**", "hub/**"]
+    paths:
+      - "scripts/ig_secret.py"
+      - ".github/workflows/ig-check.yml"
+permissions:
+  contents: read
+concurrency:
+  group: ig-check-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4      # only the few small files the check reads (the full repo is ~6 GB)
+        with:
+          sparse-checkout: |
+            scripts
+            state/ig-accounts.json
+            yallah/config.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: Token, permissions and the six accounts
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+          IG_BUSINESS_ID: "4319185338171002"     # Ultra Baaz portfolio (not a secret; also in config.yml)
+        run: >
+          python scripts/ig_secret.py check
+          congratsengineer kef.tenbeni thedarktoldme thedarktoldmear yallahsayma yallahsaypa

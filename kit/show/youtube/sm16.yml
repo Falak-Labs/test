@@ -1,0 +1,49 @@
+# What YouTube shows for Survival Mode 16: You vs Your Morning. show/handoff.py turns this into the upload sheet.
+date: 2026-12-07                 # the Pacific day it goes public
+chapters:
+  en: ["No toothpaste. No shampoo. No scale.", "Level 1: thick paste vs the mix", "Level 2: the two-ended molecule vs the oil",
+       "Level 3: the metal strip vs the bend", "Final level: hooks and loops vs the grip", "Results"]
+  ar: ["بدون معجون وبدون شامبو وبدون ميزان", "المرحلة الأولى: المعجون السميك والخلط", "المرحلة الثانية: الجزيء بطرفين والدهن",
+       "المرحلة الثالثة: الشريط المعدني والانحناء", "المرحلة الأخيرة: الخطاطيف والحلقات والمسكة", "النتيجة"]
+en:
+  full:
+    time: "10:00"
+    title: "Survival Mode: You vs Your Morning 🪥 Toothpaste, Shampoo, Velcro + 1 More"
+    desc: |
+      No toothpaste. No shampoo. No scale. Four levels, four small things that start your day, and you beat them with thick paste, a molecule with two ends, a metal strip and a tiny hook.
+
+      {chapters}
+
+      Every level is a real build. Nothing inside a striped toothpaste tube keeps the colors apart: the paste is thick, a bit like ketchup, so it does not swirl, and squeezing only pushes it along. Shampoo molecules have two ends, one that loves water and one that loves oil, so they pull the oil off your hair in tiny balls and the rinse carries it away.
+      A bathroom scale turns a bend into a number: four metal bars bend under your feet, a thin metal strip on each one changes how electricity flows, and a chip reads it. And Velcro was copied from a seed that stuck to a dog: tiny hooks lock into soft loops, and a peel lets go one row at a time.
+
+      New episode every day. Subscribe, or the boss wins.
+      #engineering #survival #howitworks
+  short:
+    time: "12:15"
+    title: "Why Toothpaste Stripes Don't Mix 🪥 Survival Mode: You vs Your Morning"
+    desc: |
+      Level 1 of 4: The sink. Nothing inside a striped toothpaste tube keeps the colors apart, so why don't they mix? Toothpaste is thick, a bit like ketchup, and a thick paste does not swirl.
+      The full episode with all four levels is on this channel: "Survival Mode: You vs Your Morning".
+      #Shorts #engineering #survival
+ar:
+  full:
+    time: "09:00"
+    title: "طور البقاء: أنت ضد الصباح 🪥 المعجون والشامبو والفيلكرو وأكثر"
+    desc: |
+      بدون معجون. بدون شامبو. بدون ميزان. أربع مراحل وأربعة أشياء صغيرة في صباحك، وأنت تهزمها بمعجون سميك وجزيء بطرفين وشريط معدن وخطاف صغير.
+
+      {chapters}
+
+      كل مرحلة بناء حقيقي. ما فيه شي داخل أنبوب معجون الخطوط يفصل بين الألوان: المعجون سميك مثل الكاتشب، والسميك ما يتخلط، والعصر بس يدفعه لقدام. والشامبو فيه جزيئات لها طرفين: طرف يحب الموية وطرف يحب الدهن، فتمسك الدهن في كرات صغيرة والشطف يشيلها.
+      وميزان الوزن يحوّل الانحناء لرقم: أربع قطع معدن تنحني تحت رجولك، وعلى كل قطعة شريط معدن رفيع يغيّر مرور الكهرباء، والشريحة تقرأه. والفيلكرو نسخوه من بذرة علقت بكلب: آلاف الخطاطيف الصغيرة تدخل في حلقات ناعمة، والتقشير يفتحها صف صف.
+
+      حلقة جديدة كل يوم. اشترك، ولا الزعيم يفوز.
+      #هندسة #طور_البقاء #كيف_تنبني
+  short:
+    time: "10:30"
+    title: "ليش خطوط المعجون ما تختلط 🪥 طور البقاء: أنت ضد الصباح"
+    desc: |
+      المرحلة الأولى من أربع: المغسلة. ما فيه شي داخل أنبوب معجون الخطوط يفصل بين الألوان، طيب ليش ما تختلط؟ المعجون سميك مثل الكاتشب، والسميك ما يتخلط.
+      الحلقة الكاملة بالمراحل الأربع على القناة: "طور البقاء: أنت ضد الصباح".
+      #Shorts #هندسة #طور_البقاء

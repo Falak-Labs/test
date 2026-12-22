@@ -1,0 +1,38 @@
+episode: 119
+date: 2026-12-01
+video:
+  en: media/ep119-airwindow-en.mp4
+  ar: media/ep119-airwindow-ar.mp4
+# Both channels are verified (youtube/desk.yml): YouTube goes up in Studio through the main chat.
+# Arabic Instagram + TikTok held: Buffer's Arabic API allowance is used up until about Dec 10 (state/buffer-quota.json).
+# Release them (take them off hold, times ahead) once the Arabic account has requests again.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at: "2026-12-01T16:30:00Z"    # 08:30 PT Tue Dec 1, after 118 (118's line 10 promises it)
+  title: "Why Are Airplane Windows Round? ✈️"
+  text: |
+    Two nearly new jets broke apart in midair because of their windows. ✈️
+    The first jet airliner, the Comet, had nearly square windows. Jets fly where the air is too thin to breathe, so the cabin is pumped full of air, and every flight stretches the metal. To find the weak spot, engineers put a whole plane in a giant water tank and pumped it up and down, again and again. Water can't be squeezed, so a crack only leaks instead of exploding. After about three thousand flights, real and pretend, it split open, and the crack began at a window's sharp corner. A sharp corner piles all the stretch into one spot. A round window spreads it out.
+    Window seat or aisle? 👇
+  next: "a car airbag that fills faster than a blink 🚗"
+  seo: "Why airplane windows are round: the de Havilland Comet, the world's first jet airliner (in service from 1952), had nearly square windows. In 1954 two Comets broke apart in flight. At Farnborough, investigators put a whole Comet in a water tank and pressurised it again and again to imitate flights; water was used because it cannot be compressed, so a failure would not explode. After 3,057 pressure cycles, real and simulated, the cabin split open, with the crack starting at the corner of a window opening. Metal fatigue: each flight stretches the pressurised cabin, and sharp corners concentrate the stress. The Comet 4 returned with rounded windows and flew the first transatlantic jet passenger service in October 1958. Today airliner windows have rounded corners that spread the load."
+  tags:
+    tiktok: "#airplane #aviation #engineering #howitworks #learnontiktok"
+    instagram: "#airplane #aviation #engineering #history #howitworks"
+    youtube: "#airplane #aviation #engineering"
+ar:
+  at:
+    default: "2026-12-01T11:00:00Z"    # Instagram 03:00 PT Tue Dec 1 = 14:00 Riyadh (on hold, see above)
+    tiktok: "2026-12-01T11:30:00Z"     # 03:30 PT, 3 h after 118's Arabic TikTok (on hold, see above)
+  title: "ليش شبابيك الطيارة مدوّرة؟ ✈️"
+  text: |
+    طيارتين جديدة تحطّمت في الجو، والسبب شبابيكها! ✈️
+    أول طيارة ركاب نفاثة كانت شبابيكها شبه مربعة. والطيارة تطير فوق والهوا هناك خفيف جدًا، فيضخّون هوا داخلها عشان نتنفس، وكل رحلة تشدّ المعدن. عشان كذا حطّ المهندسين طيارة كاملة في حوض موية كبير، وعبّوها وفضّوها مرات كثيرة. والموية ما تنضغط، فالشق يسرّب موية وبس وما ينفجر. وبعد حوالي ثلاثة آلاف رحلة انشقّت الطيارة، والشق بدأ من زاوية شباك حادة. الزاوية الحادة تجمع الشدّ في نقطة صغيرة، بس الشباك المدوّر يوزّعه.
+    مقعد الشباك ولا الممر؟ 👇
+  next: "الوسادة الهوائية في السيارة 🚗"
+  seo: "لماذا نوافذ الطائرات مستديرة: أول طائرة ركاب نفاثة في العالم، دي هافيلاند كوميت (بدأت الرحلات سنة ١٩٥٢)، كانت نوافذها شبه مربعة. وفي سنة ١٩٥٤ تحطمت طائرتان منها في الجو. فوضع المحققون طائرة كاملة في حوض ماء، وضغطوها مرة بعد مرة كأنها تطير؛ واستعملوا الماء لأنه لا ينضغط، فلا ينفجر الهيكل عندما يتشقق. وبعد ٣٠٥٧ دورة ضغط، بين رحلات حقيقية وتجريبية، انشق الهيكل، وبدأ الشق عند زاوية فتحة نافذة. هذا هو إجهاد المعدن: كل رحلة تشدّ المقصورة، والزوايا الحادة تجمع الشد. وعادت كوميت ٤ بنوافذ مستديرة، وعبرت المحيط الأطلسي بالركاب في أكتوبر ١٩٥٨."
+  tags:
+    tiktok: "#طائرات #طيران #هندسة #كيف_يعمل #معلومات"
+    instagram: "#طائرات #طيران #هندسة #تاريخ #معلومات"
+    youtube: "#طائرات #طيران #هندسة"
