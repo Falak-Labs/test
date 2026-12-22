@@ -1,4 +1,4 @@
-# Post status 2026-12-22T21:03:00+00:00
+# Post status 2026-12-22T21:45:56+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -552,7 +552,9 @@
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | ar.instagram | not created |  |  |
 | ep217-postit | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T09:30:00.000Z |
+| ep217-postit | en.instagram | not created |  |  |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep218-velcro | ar.instagram | not created |  |  |
 | ep218-velcro | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T12:30:00.000Z |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep219-candycane | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T15:30:00.000Z |
@@ -565,7 +567,7 @@
 | ep22-datacenter | en.youtube | sent |  | 2026-11-12T18:01:20.767Z https://www.youtube.com/shorts/ymZ7GCa-wAk |
 | ep220-candome | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T18:30:00.000Z |
 | ep220-candome | en.tiktok | error | The media for this post hit some delays while processing. Please retry the post or reach out to support at hello@buffer.com so we can help. | 2026-12-21T03:30:00.000Z |
-| ep221-saddlechip | ar.tiktok | scheduled |  | 2026-12-22T21:30:00.000Z |
+| ep221-saddlechip | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T21:30:00.000Z |
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
 | ep222-toothpaste | ar.tiktok | scheduled |  | 2026-12-23T00:30:00.000Z |
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
