@@ -15,7 +15,7 @@
    "id": "6b2914bc5697d6cc92142ce6",
    "channel": "6af2ce9262b70b94b0dedc45",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "error",
    "dueAt": "2026-12-22T15:30:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-21T11:59:53+00:00"

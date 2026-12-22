@@ -1,4 +1,4 @@
-# Post status 2026-12-22T04:29:29+00:00
+# Post status 2026-12-22T21:03:00+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -547,15 +547,15 @@
 | ep215-bubblewrap | en.instagram | not created |  |  |
 | ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
 | ep216-playdoh | ar.instagram | not created |  |  |
-| ep216-playdoh | ar.tiktok | scheduled |  | 2026-12-22T06:30:00.000Z |
+| ep216-playdoh | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.instagram | not created |  |  |
 | ep216-playdoh | en.tiktok | sent |  | 2026-12-20T01:02:40.496Z https://www.tiktok.com/@congratsengineer/video/7721184865663683870?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep217-postit | ar.instagram | not created |  |  |
-| ep217-postit | ar.tiktok | scheduled |  | 2026-12-22T09:30:00.000Z |
+| ep217-postit | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T09:30:00.000Z |
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep218-velcro | ar.tiktok | scheduled |  | 2026-12-22T12:30:00.000Z |
+| ep218-velcro | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T12:30:00.000Z |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep219-candycane | ar.tiktok | scheduled |  | 2026-12-22T15:30:00.000Z |
+| ep219-candycane | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T15:30:00.000Z |
 | ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://tiktok.com/@congratsengineer/video/7721563502242024718 |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -563,16 +563,22 @@
 | ep22-datacenter | en.instagram | sent |  | 2026-11-12T18:02:53.973Z https://www.instagram.com/reel/Dfppwv9MGpQ/ |
 | ep22-datacenter | en.tiktok | sent |  | 2026-11-12T18:02:30.666Z https://www.tiktok.com/@congratsengineer/video/7707346707947834655?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | en.youtube | sent |  | 2026-11-12T18:01:20.767Z https://www.youtube.com/shorts/ymZ7GCa-wAk |
-| ep220-candome | ar.tiktok | scheduled |  | 2026-12-22T18:30:00.000Z |
+| ep220-candome | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T18:30:00.000Z |
 | ep220-candome | en.tiktok | error | The media for this post hit some delays while processing. Please retry the post or reach out to support at hello@buffer.com so we can help. | 2026-12-21T03:30:00.000Z |
 | ep221-saddlechip | ar.tiktok | scheduled |  | 2026-12-22T21:30:00.000Z |
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
 | ep222-toothpaste | ar.tiktok | scheduled |  | 2026-12-23T00:30:00.000Z |
-| ep222-toothpaste | en.tiktok | scheduled |  | 2026-12-22T05:00:00.000Z |
+| ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
 | ep223-snowglobe | ar.tiktok | scheduled |  | 2026-12-23T03:30:00.000Z |
-| ep223-snowglobe | en.tiktok | scheduled |  | 2026-12-22T07:00:00.000Z |
+| ep223-snowglobe | en.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T07:00:00.000Z |
 | ep224-cookie | ar.tiktok | scheduled |  | 2026-12-23T06:30:00.000Z |
-| ep224-cookie | en.tiktok | scheduled |  | 2026-12-22T09:00:00.000Z |
+| ep224-cookie | en.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T09:00:00.000Z |
+| ep225-giftwrap | ar.tiktok | scheduled |  | 2026-12-24T11:00:00.000Z |
+| ep225-giftwrap | en.tiktok | scheduled |  | 2026-12-24T16:00:00.000Z |
+| ep226-slinky | ar.tiktok | scheduled |  | 2026-12-24T14:30:00.000Z |
+| ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
+| ep227-popsicle | ar.tiktok | scheduled |  | 2026-12-24T18:00:00.000Z |
+| ep227-popsicle | en.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | ar.youtube | sent |  | 2026-11-12T21:00:34.358Z https://www.youtube.com/shorts/jJtWOINg798 |

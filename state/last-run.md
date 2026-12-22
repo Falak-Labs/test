@@ -1,4 +1,4 @@
-# Last posting run 2026-12-22T19:41:10+00:00
+# Last posting run 2026-12-22T20:59:29+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -431,5 +431,17 @@
 - ep223-snowglobe ar.youtube: on hold in posts/ep223-snowglobe.yml
 - ep224-cookie en.youtube: on hold in posts/ep224-cookie.yml
 - ep224-cookie ar.youtube: on hold in posts/ep224-cookie.yml
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ep225-giftwrap en.youtube: on hold in posts/ep225-giftwrap.yml
+- ep225-giftwrap en.tiktok: scheduled (Thu 24 Dec 16:00 UTC) id 6b2ae569955a94e58bf177d2
+- ep225-giftwrap ar.youtube: on hold in posts/ep225-giftwrap.yml
+- ep225-giftwrap ar.tiktok: scheduled (Thu 24 Dec 11:00 UTC) id 6b2ae56aa7f3c175858f877c
+- ep226-slinky en.youtube: on hold in posts/ep226-slinky.yml
+- ep226-slinky en.tiktok: scheduled (Thu 24 Dec 18:30 UTC) id 6b2ae56ba7f3c175858f877f
+- ep226-slinky ar.youtube: on hold in posts/ep226-slinky.yml
+- ep226-slinky ar.tiktok: scheduled (Thu 24 Dec 14:30 UTC) id 6b2ae56c0e2d6912eca6cde3
+- ep227-popsicle en.youtube: on hold in posts/ep227-popsicle.yml
+- ep227-popsicle en.tiktok: scheduled (Thu 24 Dec 21:00 UTC) id 6b2ae56d26d3a0dbe53bd0f4
+- ep227-popsicle ar.youtube: on hold in posts/ep227-popsicle.yml
+- ep227-popsicle ar.tiktok: scheduled (Thu 24 Dec 18:00 UTC) id 6b2ae56ee4cc67a486bc2348
+- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
