@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-23T10:36:10+00:00
+# Yallah Say Buffer channels, checked 2026-12-23T18:57:15+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -256,6 +256,7 @@
 - chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://www.tiktok.com/@thedarktoldmear/video/7720661829961256205
 - chat-chalet-ar ar.tiktok: sent, sent 2026-12-20T17:33:36.406Z, https://www.tiktok.com/@thedarktoldmear/video/7721440490968730893
 - chat-desert-ar ar.tiktok: sent, sent 2026-12-20T15:08:32.309Z, https://www.tiktok.com/@thedarktoldmear/video/7721403025486515470
+- chat-desert2-ar ar.tiktok: scheduled, due 2026-12-23T20:02:49.000Z
 - chat-farm-ar ar.tiktok: sent, sent 2026-12-21T17:34:58.631Z, https://www.tiktok.com/@thedarktoldmear/video/7721811963646332191
 - chat-grandpa-ar ar.tiktok: sent, sent 2026-12-19T20:07:08.549Z, https://www.tiktok.com/@thedarktoldmear/video/7721108703302225183
 - chat-guard-ar ar.tiktok: sent, sent 2026-12-20T20:05:28.258Z, https://www.tiktok.com/@thedarktoldmear/video/7721479583031250189
