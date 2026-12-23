@@ -1,4 +1,4 @@
-# Last posting run 2026-12-23T19:46:34+00:00
+# Last posting run 2026-12-23T22:20:26+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -438,17 +438,12 @@
 - ep227-popsicle en.youtube: on hold in posts/ep227-popsicle.yml
 - ep227-popsicle ar.youtube: on hold in posts/ep227-popsicle.yml
 - ep228-paperbag en.youtube: on hold in posts/ep228-paperbag.yml
--   note: GitHub Pages is not serving media/ep228-paperbag-en.mp4; using the raw GitHub link
-- ep228-paperbag en.tiktok: scheduled (Thu 24 Dec 23:30 UTC) id 6b2c260f08354b5a40a6725e
 - ep228-paperbag ar.youtube: on hold in posts/ep228-paperbag.yml
-- ep228-paperbag ar.tiktok: scheduled (Thu 24 Dec 21:00 UTC) id 6b2c26892880381f190d144c
 - ep229-tincan en.youtube: on hold in posts/ep229-tincan.yml
-- ep229-tincan en.tiktok: scheduled (Fri 25 Dec 02:00 UTC) id 6b2c268b0af4bcbb625be674
 - ep229-tincan ar.youtube: on hold in posts/ep229-tincan.yml
 - ep229-tincan ar.tiktok: on hold in posts/ep229-tincan.yml
 - ep230-elevator en.youtube: on hold in posts/ep230-elevator.yml
-- ep230-elevator en.tiktok: scheduled (Fri 25 Dec 04:30 UTC) id 6b2c268cee91708c6ecac2ae
 - ep230-elevator ar.youtube: on hold in posts/ep230-elevator.yml
 - ep230-elevator ar.tiktok: on hold in posts/ep230-elevator.yml
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
