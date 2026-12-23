@@ -95,6 +95,7 @@ def bed(n):
     for k in range(4, int(S.get('ticks_until', 0))):
         s = tick(); i = int(k * SR); a[i:i + len(s)] += s
     for e in S['ev']:
+        if e[1] == 'sting' and abs(e[0] - G) < 0.3: continue   # the glitch has its own boom and sting (two lines down): a second sting on the same moment doubled it and left everything else 6 dB quieter (the four stories of Dec 23)
         s = KIND[e[1]](e[2] if len(e) > 2 else None); i = int(e[0] * SR); a[i:i + len(s)] += s[:max(0, n - i)]
     s = boom() * 0.5; i = int(G * SR); a[i:i + len(s)] += s[:max(0, n - i)]
     s = sting(); a[i:i + len(s)] += s[:max(0, n - i)]
@@ -133,12 +134,22 @@ theme = dict(font='Tajawal-Bold.ttf' if rtl else 'Poppins-Bold.ttf', font_b=FB, 
 tmp = S['out'] + '.raw.mp4'
 render(tmp, S['name'], status, msgs, theme, [(0, 3.4, hook), (0, 3.4, cta)], total=TOTAL, bed=bed, voice=voices, rtl=rtl,
        glitch_at=G, end_card=(G + 1.5, end))
-# loudness (Dec 23): measure the mix and lift it to about -14 LUFS (it was a fixed +10 dB, which left quiet stories near -18), peaks held under -1.5 dB
+# loudness (Dec 23): measure the mix and lift it (it was a fixed +10 dB, which left quiet stories near -18).
+# The limiter's ceiling is -4 dB, not -1.5: the AAC encode adds about 2 dB of true peak to a limited mix, and the first
+# daily run's four videos came out at +0.1 to +0.9 dB true peak. A second measure, after the limiter, makes up what the
+# lower ceiling takes, so the finished video lands near -16 LUFS with its true peak near -2 dB.
 import re
-_m = re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"', subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'],
-                                                           capture_output=True, text=True).stderr)
-GAIN = max(0.0, min(26.0, -13.2 - float(_m.group(1)))) if _m else 10.0
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af', f'volume={GAIN:.1f}dB,alimiter=limit=0.84:attack=3:release=80:level=false',
+LIM = 'alimiter=limit=0.63:attack=3:release=80:level=false'
+def _lufs(af=''):
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-vn', '-af', af + 'loudnorm=print_format=json', '-f', 'null', '-'],
+                       capture_output=True, text=True).stderr
+    m = re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"', r)
+    return float(m.group(1)) if m else None
+_i = _lufs()
+GAIN = max(0.0, min(26.0, -13.2 - _i)) if _i is not None else 10.0
+_i = _lufs(f'volume={GAIN:.1f}dB,{LIM},')
+if _i is not None: GAIN += max(0.0, min(5.0, -15.3 - _i))
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af', f'volume={GAIN:.1f}dB,{LIM}',
                 '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', S['out']], check=True)
 os.remove(tmp)
 r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size', '-of', 'csv=p=0', S['out']], capture_output=True, text=True)
