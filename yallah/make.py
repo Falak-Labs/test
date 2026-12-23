@@ -225,10 +225,14 @@ with open(os.path.join(OUT, "list.txt"), "w") as f:
     f.write("".join(f"file 'vid/p{i:02d}.mp4'\n" for i, _, _ in pieces))
 run("join", ["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(OUT, "list.txt"), "-c", "copy", os.path.join(OUT, "join.tmp.mp4")])
 part, final = os.path.join(OUT, NAME.replace(".mp4", ".part.mp4")), os.path.join(OUT, NAME)
-# phone safe area (Ahmad, Dec 19 2026: "make sure the screen size"): the drawn lesson is shrunk to 0.82 and set at x 60, y 150
-# over a blurred copy of itself, so every card and word sits inside x 60-940, y 220-1440, clear of the app's tabs, buttons and caption
+# phone safe area (Ahmad, Dec 19 2026: "make sure the screen size"): every card and word must sit inside x 60-940, y 220-1440,
+# clear of the app's tabs, buttons and caption. The page draws its cards in x 60-1018, y 248-1512 (measured Dec 23 on lessons
+# 90, 94 and 95), so the picture is set at 0.915 in the top left corner: cards land in x 61-937, y 227-1383 and the only blurred
+# strips are on the right (86 px) and at the bottom (164 px), under the app's own buttons and caption.
+# Until Dec 23 it was shrunk to 0.82 at x 60, y 150 with blur on all four sides: a small picture in a frame. YouTube Studio
+# showed fewer viewers staying after that change (about 8 points on the word lessons), so the picture is 25% larger again.
 SAFE_FIT = ("[0:v]split[a][b];[b]scale=270:480,boxblur=12:2,scale=1080:1920,eq=brightness=-0.06[bg];"
-            "[a]scale=886:1574:flags=lanczos[fg];[bg][fg]overlay=60:150,format=yuv420p[v]")
+            "[a]scale=988:1756:flags=lanczos[fg];[bg][fg]overlay=6:0,format=yuv420p[v]")
 run("mux", ["ffmpeg", "-v", "error", "-y", "-i", os.path.join(OUT, "join.tmp.mp4"), "-i", os.path.join(OUT, "final.wav"),
             "-filter_complex", SAFE_FIT, "-map", "[v]", "-map", "1:a", "-r", "30",
             "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", part])
