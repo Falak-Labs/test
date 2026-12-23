@@ -1,9 +1,9 @@
-# Yallah Say: posts that need another method, checked 2026-12-21T01:34:50+00:00
+# Yallah Say: posts that need another method, checked 2026-12-23T13:25:42+00:00
 
 Buffer did not post these. studio = YouTube Studio in the owner's Chrome (/YOUTUBE_STUDIO_UPLOAD.md); browser = the
 platform's own site in the owner's Chrome. When one of them goes out, note its link in state/youtube.md or here.
 
-- ep10 ma.youtube: Buffer could not publish it: {'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.',  Next: studio.
+- ep10 ma.youtube: Buffer could not publish it: {'message': "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts Next: studio.
 - ep33 ma.tiktok: Buffer could not publish it: {'message': 'An unknown error has occurred. Please retry the post again, and get in touch if this persists.', 'rawError': 'Failed to create media container for  Next: browser.
 - ep35 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep37 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
@@ -40,6 +40,8 @@ platform's own site in the owner's Chrome. When one of them goes out, note its l
 - ep86 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep88 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep89 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
+- ep91 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
+- ep92 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - pilot1 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - pilot1b ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
-- ep10 pa.youtube: Buffer could not publish it: {'message': 'The daily posting limit for this channel has been reached! Please try reducing the amount of times per day in your schedule and try again later.',  Next: studio.
+- ep10 pa.youtube: Buffer could not publish it: {'message': "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts Next: studio.
