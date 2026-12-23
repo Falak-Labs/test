@@ -22,6 +22,7 @@ BANDS = {                                    # seconds (min, max) per project an
     ('dark', 'chat'): (26, 45), ('dark', 'rule'): (24, 40), ('dark', 'jinn'): (45, 75), ('dark', None): (24, 75),
     ('yallah', 'phrase'): (22, 40), ('yallah', 'wheel'): (28, 45), ('yallah', None): (22, 45),
 }
+MOVE = {'build-it': 3.0, 'dark': 0.8, 'yallah': 1.5}   # least change between the stills at 0.1, 1.0 and 2.0 s (a chat adds one bubble, a drawn scene moves the whole picture)
 LOG = os.environ.get('GATE_LOG') or '/mnt/project-files/growth/learn/gate-log.tsv'   # skipped when that folder is not there
 AR = re.compile(r'[\u0621-\u064A]')
 TASHKEEL = re.compile(r'[\u064B-\u0652\u0670]')
@@ -154,7 +155,8 @@ def main():
             mean, sd = stats(f0)
             (ok if (sd >= 10 and 15 <= mean <= 245) else fail)(f'first frame is a real picture (brightness {mean:.0f}, contrast {sd:.0f})')
         m01, m12 = diff(f0, f1), diff(f1, f2)
-        (ok if (m01 >= 3.0 and m12 >= 3.0) else fail)(f'first 2 seconds move (change {m01:.1f} and {m12:.1f}, 3.0 or more each): no static title card')
+        mv = MOVE.get(a.project, 3.0)
+        (ok if (m01 >= mv and m12 >= mv) else fail)(f'first 2 seconds move (change {m01:.1f} and {m12:.1f}, {mv:g} or more each): no static title card')
         prev = None; run_ = 0.0; t = dur - 0.25
         while t > max(0, dur - 8):
             g = gray(a.video, t)
