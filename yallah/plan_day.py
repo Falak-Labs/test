@@ -17,7 +17,8 @@ For every dialect a queue file holds, this sets
 A platform's methods are config.json's accounts.<dialect>.routes, in the order they are tried: the first one is planned
 here, the next ones are what to try when it fails (the owner's rule: always try every method). Buffer's free plan sends
 2 YouTube posts per channel in any 24 hours: with "buffer_limits": {"youtube": 2} only the first and the last Short of
-the day use Buffer for YouTube and the others go up through YouTube Studio."""
+the day use Buffer for YouTube and the others go up through YouTube Studio. With "only_lessons": {"tiktok": [3]} a
+platform gets only those lessons of the day (counted from 1) and is left out of the others."""
 import datetime as dt
 import json
 import os
@@ -106,6 +107,9 @@ for lang, ac in CFG["accounts"].items():
                 r = "buffer" if k in keep else next((x for x in order if x != "buffer"), "studio")
             if p == "youtube" and k >= ac.get("youtube_per_day", len(todo)):
                 continue        # test 4 (Dec 13): only the first lesson of the day goes to YouTube
+            only = ac.get("only_lessons", {}).get(p)
+            if only and (k + 1) not in only:
+                continue        # test 10 (Dec 23): a platform that takes only some of the day's lessons, e.g. Morocco TikTok the third
             (buf if r in ("buffer", "meta-api") else stu).append(p)       # meta-api: post_due.py publishes it at its time
         stamp(slug, ep, lang, slots[k], buf, stu)
         own = ac.get("platform_slots", {})        # test 6 (Dec 13): a platform may post at its own time, e.g. Morocco TikTok late in the evening
