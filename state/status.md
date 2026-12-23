@@ -1,4 +1,4 @@
-# Post status 2026-12-23T02:44:13+00:00
+# Post status 2026-12-23T05:01:12+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -571,7 +571,7 @@
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
 | ep222-toothpaste | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T00:30:00.000Z |
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
-| ep223-snowglobe | ar.tiktok | scheduled |  | 2026-12-23T03:30:00.000Z |
+| ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
 | ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://tiktok.com/@congratsengineer/video/7722250153284947213 |
 | ep224-cookie | ar.tiktok | scheduled |  | 2026-12-23T06:30:00.000Z |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://tiktok.com/@congratsengineer/video/7722250171739802894 |
