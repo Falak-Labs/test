@@ -133,7 +133,12 @@ theme = dict(font='Tajawal-Bold.ttf' if rtl else 'Poppins-Bold.ttf', font_b=FB, 
 tmp = S['out'] + '.raw.mp4'
 render(tmp, S['name'], status, msgs, theme, [(0, 3.4, hook), (0, 3.4, cta)], total=TOTAL, bed=bed, voice=voices, rtl=rtl,
        glitch_at=G, end_card=(G + 1.5, end))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af', 'volume=10dB,alimiter=limit=0.89:attack=3:release=80:level=false',
+# loudness (Dec 23): measure the mix and lift it to about -14 LUFS (it was a fixed +10 dB, which left quiet stories near -18), peaks held under -1.5 dB
+import re
+_m = re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"', subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-af', 'loudnorm=print_format=json', '-f', 'null', '-'],
+                                                           capture_output=True, text=True).stderr)
+GAIN = max(0.0, min(26.0, -13.2 - float(_m.group(1)))) if _m else 10.0
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af', f'volume={GAIN:.1f}dB,alimiter=limit=0.84:attack=3:release=80:level=false',
                 '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', S['out']], check=True)
 os.remove(tmp)
 r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size', '-of', 'csv=p=0', S['out']], capture_output=True, text=True)
