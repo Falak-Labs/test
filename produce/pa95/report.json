@@ -18,28 +18,28 @@
    ]
   },
   "sound": {
-   "seconds": 2.2,
+   "seconds": 2.4,
    "says": [
     "duration 0:31.47 (944 frames) | 11 shots, 14 beats | -14.0 LUFS, peak 0.655",
     "quiz None | hard word None | end card 24.0 | word parts (s): none (no hard word)"
    ]
   },
   "picture": {
-   "seconds": 68.6,
+   "seconds": 58.8,
    "pieces": 2,
    "at_once": 4,
-   "frames_per_second": 13.8
+   "frames_per_second": 16.1
   },
   "join": {
    "seconds": 0.1,
    "says": []
   },
   "mux": {
-   "seconds": 26.1,
+   "seconds": 21.4,
    "says": []
   },
   "takes": {
-   "seconds": 1.9,
+   "seconds": 1.7,
    "says": [
     "ok   o2      at   28.55s len 1.19s  match 0.944  (take offset +0.03s)",
     "ok   o3      at   29.94s len 0.62s  match 0.993  (take offset +0.01s)",
@@ -47,7 +47,7 @@
    ]
   },
   "frames": {
-   "seconds": 3.0,
+   "seconds": 2.5,
    "says": []
   }
  },
@@ -73,11 +73,11 @@
  "sha256": {
   "page/script.js": "0aaa66120d15cb4f7166a48b3792a4eabbd29b6a8b083516ffb65e633c9d34db",
   "page/tl.js": "8fd67420f4942d49b1c13f5e21eb378bbeb4f12433185e0b868611a1999a8886",
-  "final.wav": "859a56751661f030086bd42081c53ede9708d1349a5834850bfd0df007c4c7dd",
-  "yallah-say-pa-ep95.mp4": "330c2cd2702267118a8bb029bb5637480f16f906466cf66cc91064553084b4aa"
+  "final.wav": "4187b86e69ab8905d89adc61aef21b260231d82b531b14dc1eb728c9ab7c2ef5",
+  "yallah-say-pa-ep95.mp4": "fe9295634deb0f5306575e256a1b4c8420a5318fb67e9f15482603edb7d16f21"
  },
  "video": {
-  "size": 10583848,
+  "size": 10753907,
   "frames": 944,
   "width": 1080,
   "height": 1920,
@@ -105,5 +105,5 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 103.0
+ "seconds": 87.9
 }
