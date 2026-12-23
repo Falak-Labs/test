@@ -197,3 +197,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - ma-91 U8YCsuuFeyU 5:00 AM PT
 - ma-92 IIEEGC0OgMA 10:30 AM · ma-93 m6VhormCAwU 1:30 PM
 - All 6 confirmed "will be set to public on December 21, 2026 at <time>". No long videos from today (growth thread's decision).
+
+## Day 32 — Tue Dec 22 2026 (series #4-#6: 94 pharmacy, 95 card, 96 taxi), uploaded on Dec 23 by the growth thread
+- pa-94 shWSi059Qz0 Dec 23 11:45 AM PT · pa-95 huZ8Sx62Xps Dec 23 11:30 PM · pa-96 hLhK3H6KRZE Dec 24 1:30 AM
+- ma-94 bW26S5eKsSU Dec 23 11:45 AM PT · ma-95 2DEYyf2pAsc Dec 24 1:00 AM · ma-96 OXdXCxasgg8 Dec 24 3:00 AM
+- All 6 confirmed "will be set to public on <date> at <time>". The Dec 22 run could not upload them (Studio did not answer). Do not upload them again.
+- Dec 23 itself has no lessons: the daily run slipped a day. From Dec 24 the run is one fixed daily task (5:07 PM PT).
