@@ -1,4 +1,4 @@
-# Post status 2026-12-23T05:01:12+00:00
+# Post status 2026-12-23T08:48:33+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -556,7 +556,9 @@
 | ep217-postit | en.tiktok | sent |  | 2026-12-20T03:02:08.228Z https://www.tiktok.com/@congratsengineer/video/7721215874224491790?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep218-velcro | ar.instagram | not created |  |  |
 | ep218-velcro | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T12:30:00.000Z |
+| ep218-velcro | en.instagram | not created |  |  |
 | ep218-velcro | en.tiktok | sent |  | 2026-12-20T05:01:09.553Z https://www.tiktok.com/@congratsengineer/video/7721246471613467917?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep219-candycane | ar.instagram | not created |  |  |
 | ep219-candycane | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T15:30:00.000Z |
 | ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://tiktok.com/@congratsengineer/video/7721563502242024718 |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
@@ -573,7 +575,7 @@
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
 | ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
 | ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://tiktok.com/@congratsengineer/video/7722250153284947213 |
-| ep224-cookie | ar.tiktok | scheduled |  | 2026-12-23T06:30:00.000Z |
+| ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://tiktok.com/@kef.tenbeni/video/7722383084775066894 |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://tiktok.com/@congratsengineer/video/7722250171739802894 |
 | ep225-giftwrap | ar.tiktok | scheduled |  | 2026-12-24T11:00:00.000Z |
 | ep225-giftwrap | en.tiktok | scheduled |  | 2026-12-24T16:00:00.000Z |
