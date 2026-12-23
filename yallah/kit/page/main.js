@@ -5,7 +5,7 @@
   const TL = window.TL, SC = window.SCRIPT, A = window.A, C = window.C, P = A.P, FPS = 30, WD = SC.word, PH = SC.phrases, L = SC.L, NP = PH.length, PA = SC.theme === 'pa', SN = WD.sent;
   const NS = 'http://www.w3.org/2000/svg';
   const E = id => document.getElementById(id);
-  const HK = {};
+  const HK = {}, QO = {};
   const S = E('stage');
   const clamp = (x, a, b) => Math.min(b == null ? 1 : b, Math.max(a == null ? 0 : a, x));
   const lerp = (a, b, u) => a + (b - a) * u;
@@ -14,6 +14,7 @@
   const pop = (t, t0, d) => t < t0 ? 0 : back((t - t0) / (d || 0.28));
   const hash = x => { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); };
   const r2 = n => Math.round(n * 100) / 100;
+  const mix = (a, b, u) => '#' + [1, 3, 5].map(k => Math.round(lerp(parseInt(a.substr(k, 2), 16), parseInt(b.substr(k, 2), 16), u)).toString(16).padStart(2, '0')).join('');
   const zoom = (z, cx, cy) => `translate(${r2(cx * (1 - z))},${r2(cy * (1 - z))}) scale(${z.toFixed(4)})`;
   const ps = (x, y, s, r) => `translate(${r2(x)},${r2(y)})${r ? ` rotate(${r2(r)})` : ''} scale(${(s + 0.001).toFixed(3)})`;
   const G = e => typeof e === 'string' ? E(e) : e;
@@ -340,6 +341,40 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
       HK.bar = el('rect', { x: 150, y: 1226, width: 780, height: 14, rx: 7, fill: '#fff', 'fill-opacity': .85 }, g);
     }
 
+    // quiz opening (test 11, Dec 23 2026; the script says "open":"quiz"): the first seconds ask before they tell.  A big card over the
+    // lower half, in place of the caption card: the phrase in the dialect, "how do you say it in English?", the answer as blank boxes
+    // and a 3-2-1 ring.  The English appears when the hook's sentence ends (with the ding) and stays until the shot changes; the
+    // board shows question marks until then.  Anything that goes wrong here leaves the lesson as it was without it.
+    if (SC.open === 'quiz' && !HC && B[0].en0) try {
+      const hk = B.filter(b => b.i < SH[0].j && b.en0), en = B[0].board[1].split(' ');
+      const g = el('g', { id: 'gQuiz' }); S.insertBefore(g, card); QO.g = g;
+      el('rect', { x: 60, y: 880, width: 960, height: 620, rx: 46, fill: '#FFFBF1' }, el('g', { filter: 'url(#fSh)' }, g));
+      const tabs = el('g', { transform: 'translate(0,-292)' }, g);      // the caption card's two tabs, on this card's top edge
+      tabs.innerHTML = `<g><rect x="104" y="1136" width="${r2(TABW.D)}" height="70" rx="35" fill="${P.red}"/>${flagDot(146, 1172, 19, 'cpFq', 1)}
+<text x="176" y="1185" font-size="${dt.getAttribute('font-size')}" fill="#fff" letter-spacing="2">${L.TAB}</text></g>
+<g><rect x="104" y="1136" width="276" height="70" rx="35" fill="${P.cobalt}"/>
+<path d="M130 1158H164Q170 1158 170 1164V1180Q170 1186 164 1186H146L136 1196V1186H130Q124 1186 124 1180V1164Q124 1158 130 1158Z" fill="#fff"/>
+<text x="272" y="1185" font-size="36" text-anchor="middle" fill="#fff" letter-spacing="2">ENGLISH</text></g>`;
+      QO.tD = tabs.children[0]; QO.tE = tabs.children[1];
+      arLine(g, { x: 540, y: 1076, 'font-size': 140, fill: P.navy }, B[0].board[0], 840);
+      const red = { x: 540, y: 1188, 'font-size': 60, fill: P.red };
+      QO.ask = el('g', {}, g); arLine(QO.ask, red, L.ask || L.think, 820);
+      QO.say = {};      // the teacher's next line in the same shot ("say it with me") takes the question's place
+      B.forEach(b => { if (b.i < SH[0].j && !b.en0 && b.ar) { QO.say[b.i] = el('g', {}, g); arLine(QO.say[b.i], red, b.ar, 820); } });
+      QO.W = words(g, en, { cx: 540, cy: 1344, maxW: 840, size: 92, min: 70, fill: P.cobalt, mark: '#E6DAC2' });
+      QO.st = Math.min(.09, .45 / en.length); QO.lit = /^#[0-9a-f]{6}$/i.test(P.cobalt) ? P.cobalt : '#2F52CF';
+      QO.W.forEach(it => { it.q = el('text', { y: r2(-.08 * QO.W.L[0].size), 'font-size': r2(.62 * QO.W.L[0].size), 'text-anchor': 'middle' }, it.g); it.q.textContent = '?'; });
+      QO.rg = el('g', {}, g);
+      QO.rg.innerHTML = `<g filter="url(#fSh2)"><circle r="66" fill="#FFFDF6"/></g>
+<g><circle r="47" fill="none" stroke="#EADBC0" stroke-width="13"/><circle r="47" fill="none" stroke-width="13" stroke-linecap="round" pathLength="100" stroke-dasharray="100" transform="rotate(-90)"/>
+<text y="31" font-size="88" text-anchor="middle" fill="${P.navy}"></text></g>
+<g><circle r="58" fill="#2BB673"/><path d="${tick}" transform="scale(2.5)" fill="none" stroke="#fff" stroke-width="5.4" stroke-linecap="round" stroke-linejoin="round"/></g>`;
+      QO.cd = QO.rg.children[1]; QO.arc = QO.cd.children[1]; QO.num = QO.cd.children[2]; QO.ok = QO.rg.children[2];
+      QO.bm = hk.map(b => { const m = el('g', {}, E('bd' + b.i)); [0, 1, 2].forEach(() => { el('text', { 'font-size': 112, 'text-anchor': 'middle', fill: '#FDFBF3' }, m).textContent = '?'; }); return m; });
+      QO.R = hk[hk.length - 1].b + .08;
+      hk.forEach((b, k) => { b.qm = QO.bm[k]; }); QO.on = true;
+    } catch (e) { console.error('quiz opening left out: ' + e); if (QO.g) QO.g.remove(); (QO.bm || []).forEach(m => m.remove()); QO.on = false; }
+
     // end card
     const gC = E('gC');
     CC.t = el('g', {}, gC); arLine(CC.t, { x: 540, y: 486, 'font-size': 84, fill: '#fff' }, L.endQ, 760);
@@ -410,8 +445,13 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     tf('sT', zoom(1 + .035 * u + .03 * (1 - eo((t - sh.a) / .24)), 640, 820));
     lanterns(t, ['ln1', 'ln2']);
     TBD.forEach(x => show('bd' + x.i, x === b));
-    if (b.board && b.en0) {      // shown at once: nothing waits on frame 1
-      b.bd[0].setAttribute('fill-opacity', 1); b.bq.setAttribute('opacity', 1); tf(b.bq, zoom(1 + .04 * Math.sin(t * 6.5), 335, 780));
+    if (b.board && b.en0) {      // shown at once: nothing waits on frame 1 (the quiz opening keeps the English back until its count ends)
+      const r = b.qm ? clamp((t - QO.R) / .2) : 1;
+      b.bd[0].setAttribute('fill-opacity', 1); b.bq.setAttribute('opacity', r2(r)); tf(b.bq, zoom(1 + .04 * Math.sin(t * 6.5), 335, 780));
+      if (b.qm) {
+        op(b.qm, 1 - r);
+        Array.from(b.qm.children).forEach((q, k) => { const ph = t * 5.2 - k * .9; tf(q, `translate(${239 + k * 96},${r2(808 - 14 * Math.max(0, Math.sin(ph)))}) rotate(${r2((k - 1) * 8 + 5 * Math.sin(ph))})`); });
+      }
     } else if (b.board) {
       b.bd[0].setAttribute('fill-opacity', r2(clamp((t - sh.a - .05) / .25)));
       b.bq.setAttribute('opacity', r2(clamp((t - sh.a - .3) / .25))); tf(b.bq, zoom(1 + .07 * Math.sin(t * 6.5), 380, 780));
@@ -586,18 +626,39 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     op(HK.mk, m); tf(HK.mk, `translate(${r2(5 * Math.sin(t * 38) * m * (1 - clamp((t - h.a - 1.4) / .5)))},0)`);
     tf(HK.st, zoom(pop(t, h.a + 1.2, .34) + .001, 540, 1146)); HK.bar.setAttribute('width', r2(780 * clamp(1 - t / Math.max(1, end))));
   }
+  function quizCard(t, sh, b) {       // the quiz opening: up while the first shot lasts
+    if (!QO.on) return;
+    const on = sh === SH[0];
+    show(QO.g, on); if (!on) return;
+    const R = QO.R, D = clamp(R - .3, 1.2, 4.5), fr = clamp((R - t) / D), n = Math.max(1, Math.ceil(fr * 3 - 1e-6)), d = t - R, say = QO.say[b.i];
+    tf(QO.g, `translate(0,${r2(110 * (1 - eo(t / .35)))}) ` + zoom(.92 + .08 * back(t / .35), 540, 1190));       // it comes up into place: the first frame already shows all of it
+    show(QO.tD, d < 0); show(QO.tE, d >= 0);
+    show(QO.ask, !say); for (const i in QO.say) show(QO.say[i], QO.say[i] === say);
+    const M = QO.W.length;
+    QO.W.forEach((it, i) => {       // blank boxes with a light running over them, then the words one after the other
+      const x = d - i * QO.st, ph = ((t * 7.37 - i) % M + M) % M, c = x < 0 && ph < 1 ? Math.sin(Math.PI * ph) : 0, s = 1 + (x >= 0 ? .2 * Math.exp(-x / .12) : .08 * c);
+      tf(it.g, `translate(${r2(it.x)},${r2(it.y - 8 * c)}) scale(${s.toFixed(3)})`);
+      it.tx.setAttribute('opacity', r2(clamp(x / .07))); op(it.q, x >= 0 ? 0 : 1); it.q.setAttribute('fill', mix('#B4A583', '#FFFFFF', c));
+      it.mk.setAttribute('fill', x >= 0 ? '#FFDA6B' : mix('#E6DAC2', QO.lit, c)); it.mk.setAttribute('opacity', x >= 0 ? r2(1 - clamp((x - .3) / .4)) : 1);
+    });
+    const u = ((1 - fr) * 3) % 1 * D / 3;       // seconds since the number changed
+    op(QO.cd, 1 - d / .1); QO.arc.setAttribute('stroke-dashoffset', r2(100 * (1 - fr))); QO.arc.setAttribute('stroke', n === 1 ? '#E4572E' : '#F2B134');
+    QO.num.textContent = n; tf(QO.num, `scale(${(1 + (fr < 1 ? .3 * Math.exp(-u / .09) : .05 * Math.sin(t * 7))).toFixed(3)})`);
+    tf(QO.ok, `scale(${(pop(t, R, .3) + .001).toFixed(3)})`);
+    tf(QO.rg, `translate(934,878) rotate(${r2(d < 0 ? (n === 1 ? 5 : 2) * Math.sin(t * 9) : 0)})`);
+  }
   window.renderFrame = function (t) {
     t = clamp(t, 0, TL.dur - 0.0001);
     let sh = SH[SH.length - 1];
     for (const s of SH) if (t < s.b - 1e-6) { sh = s; break; }
-    const k = sh.k, b = beatAt(sh, t), blue = k === 'R' || k === 'C' || k === 'X', carded = !blue && (!!b.cap || !!b.fast);
+    const k = sh.k, b = beatAt(sh, t), blue = k === 'R' || k === 'C' || k === 'X', carded = !blue && (!!b.cap || !!b.fast) && !(QO.on && sh === SH[0]);
     show('sT', k === 'T'); show('sK', k === 'K'); show('sH', k === 'H'); show('sB', blue); show('gX', k === 'X'); show('gR', k === 'R'); show('gC', k === 'C');
     show('card', carded); show('cast', blue || k === 'H'); show('names', blue || k === 'H'); show('cft', false);
     if (k === 'T') drawT(t, sh, b); else if (k === 'K') drawK(t, sh, b); else if (k === 'H') drawH(t, sh, b);
     else { blueBg(t, sh); (k === 'R' ? drawR : k === 'X' ? drawX : drawC)(t, sh, b); }
     if (carded) card(t, sh, b);
     hud(t, b, k);
-    hookCard(t);
+    hookCard(t); quizCard(t, sh, b);
     op('fl', k === 'T' || k === 'K' ? 0 : .5 * (1 - (t - sh.a) / .22));
   };
   window.RENDER_DURATION = TL.dur;
