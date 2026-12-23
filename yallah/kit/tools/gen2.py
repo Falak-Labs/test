@@ -71,13 +71,24 @@ def common(loc):
 KIDSCOMMON = [("L", "o2", "See you next time!"), ("A", "o3", "Bye!")]
 
 
-SIT = {     # what a situation lesson (test 5, Dec 13 2026) says on its end card, in each dialect
-    "ma": {"endWord": "جملة اليوم", "cta": "كتبها فالتعليقات!", "endQ": "عجباتك؟"},
-    "pa": {"endWord": "جملة اليوم", "cta": "اكتبها بالتعليقات!", "endQ": "عجبتك؟"},
+SIT = {     # what a situation lesson (test 5, Dec 13 2026) says on its end card, in each dialect; "ask" is the question on the quiz opening
+    "ma": {"endWord": "جملة اليوم", "cta": "كتبها فالتعليقات!", "endQ": "عجباتك؟", "ask": "كيفاش تقول بالإنجليزية؟"},
+    "pa": {"endWord": "جملة اليوم", "cta": "اكتبها بالتعليقات!", "endQ": "عجبتك؟", "ask": "كيف بتحكي بالإنجليزي؟"},
 }
 
 
-def build_situation(EP, loc):
+def opening(EP, ep, loc):
+    """How a situation lesson opens (test 11, Dec 23 2026).  "quiz": the first seconds ask before they tell: a big card with the phrase
+    in the dialect, the question, the English as blank boxes and a 3-2-1 count; the English appears when the hook's sentence ends,
+    with a ding.  "board": the English is on the board from the first frame (the look until Dec 23, and the control of the test).
+    The lesson file may say "open"; without it the odd lesson numbers open as a quiz and the even ones stay as they were, so the
+    two can be compared day by day.  A lesson whose board has no English line cannot open as a quiz."""
+    o = EP.get("open") or ("quiz" if str(ep).isdigit() and int(ep) % 2 == 1 else "board")
+    assert o in ("quiz", "board"), o
+    return o if any(c.isascii() and c.isalpha() for c in EP[loc]["board"][1]) else "board"
+
+
+def build_situation(EP, loc, ep=""):
     """A situation lesson (25-35 s): one English phrase for one everyday moment.
     hook (the situation as a question, in the dialect) -> five turns, each the teacher's cue in the dialect, then a pupil:
     the phrase said slowly, at speed, at speed again, the casual way, and the reply you will hear -> end card.
@@ -98,8 +109,10 @@ def build_situation(EP, loc):
     add = lambda **k: B.append(k)
     say = sayer(LC)
     line = lambda sp, tid, text: LINES.append((sp, tid, say(text) if sp == "T" else text))
+    OPEN = opening(EP, ep, loc)
     for n, (dz, ar, gl) in enumerate(X["hook"]):
-        add(id=f"h{n + 1}", sp="T", shot="T", p=-1, dz=dz, ar=ar, gl=gl, board=X["board"], pre=0.25 if n == 0 else 0.3); line("T", f"h{n + 1}", say(ar))
+        ding = {"fx": "ding"} if OPEN == "quiz" and n == len(X["hook"]) - 1 else {}       # the sound of the answer appearing
+        add(id=f"h{n + 1}", sp="T", shot="T", p=-1, dz=dz, ar=ar, gl=gl, board=X["board"], pre=0.25 if n == 0 else 0.3, **ding); line("T", f"h{n + 1}", say(ar))
     for i, (dz, ar, en, who, icon, fl) in enumerate(PH):
         n = i + 1
         add(id=f"p{n:02d}t", sp="T", shot="T", p=i, dz=dz, ar=ar, pre=0.3)
@@ -116,14 +129,14 @@ def build_situation(EP, loc):
         assert len(b["en"].split(" ")) == len(t.split(" ")), (b["id"], "the words shown and the words read must match one to one")
     ids = [l[1] for l in LINES]; assert len(ids) == len(set(ids)), ids
     kids = [{"name": n, "look": k} for n, k in LC["kids"]]
-    return {"EP": EP, "X": X, "L": L, "WORD": WORD, "PH": PH, "B": B, "LINES": LINES, "kids": kids}
+    return {"EP": EP, "X": X, "L": L, "WORD": WORD, "PH": PH, "B": B, "LINES": LINES, "kids": kids, "open": OPEN}
 
 
 def build(ep, loc):
     """Everything one lesson needs in one dialect: what the page draws and every voice line, in order."""
     EP = lesson(ep)
     if EP.get("kind") == "situation":
-        return build_situation(EP, loc)
+        return build_situation(EP, loc, ep)
     LC, X = LOCALES[loc], EP[loc]
     WORD = dict({k: EP["word"][k] for k in ("full", "parts", "say", "tts", "slow", "teacher_says", "teacher_slow") if k in EP["word"]}, ah=X["ah"], sent={k: X["sent"][k] for k in ("en", "hot", "dz", "ar")})
     mean, tr = X.get("mean") or EP["word"]["mean"], EP["word"]["ar"]          # what the word means (a dialect may have its own word for it), and how it sounds in Arabic letters
@@ -243,7 +256,7 @@ if __name__ == "__main__":
     EP, X = me["EP"], me["X"]
     LINES = groups(ep, loc)["own"]
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
-    out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', '"word":' + J(WORD) + ',', *(['"hookcard":' + J({"word": EP["hookword"]["word"], "mark": EP["hookword"]["mark"], "q": X["hookq"], "stay": X["stay"]}) + ','] if EP.get("hookword") else []), '"phrases":[',
+    out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', *(['"open":' + J(me["open"]) + ','] if me.get("open") else []), '"word":' + J(WORD) + ',', *(['"hookcard":' + J({"word": EP["hookword"]["word"], "mark": EP["hookword"]["mark"], "q": X["hookq"], "stay": X["stay"]}) + ','] if EP.get("hookword") else []), '"phrases":[',
            *[J({"dz": p[0], "ar": p[1], "en": p[2], "who": p[3], "icon": p[4], **p[5]}) + ("," if i < len(PH) - 1 else "") for i, p in enumerate(PH)], '],', '"beats":[',
            *[J(b) + ("," if i < len(B) - 1 else "") for i, b in enumerate(B)], ']};']
     open(f"{page}/script.js", "w", encoding="utf-8").write("\n".join(out) + "\n")
