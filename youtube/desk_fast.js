@@ -24,6 +24,12 @@
 //   (Visibility box > time field > Done > Save), in the SAME tab that is on the right channel. A video left as 'draft' needs 'Edit draft' > Next x3 > schedule.
 // (c) the 'Help us improve YouTube Studio' survey or a stray Create menu can stall up1 ('no upload box'): click 'No thanks', click 'Upload videos' by hand, run U.run on the rest.
 // (d) WORKS ONLY BY PASTING: Studio's Trusted Types refuse eval/new Function of fetched text. Paste this file's code (grep -v '^//') into one javascript call after setting META.
+// (e) TIME STEP (Dec 23 2026): the time is now picked by clicking its item in Studio's time list (times are quarter hours: '7:00 AM',
+//   '11:45 AM'); typing it is only the fallback. Typing alone often left 12:00 AM. Tested on 6 Shorts on Dec 23: all 6 right at the first try.
+// (f) WITHOUT A SHEET: put the entries in the paste itself. Add  U.m={ "<key>": {url, channel, language, title, desc, date, time}, ... };
+//   on the line after `const U=window.__U={res:{}};` and nothing is fetched. `channel` must equal the name in Studio's left drawer.
+//   A whole round of 3 Shorts takes about 5 minutes with U.run([...keys],'Arabic'); ask U.stat() every 30 to 40 seconds (a call that
+//   waits longer than 45 seconds is cut off, the page goes on).
 const META='https://raw.githubusercontent.com/Falak-Labs/test/uploads/SHEET.json';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const norm=s=>(s||'').replace(/\s+/g,' ').trim(); const vis=e=>!!e&&e.getClientRects().length>0;
 const U=window.__U={res:{}};
@@ -72,8 +78,9 @@ U.finish=async(KEY)=>{ const m=(await U.meta())[KEY]; const d=document.querySele
  const inp=dp.querySelector('#time-of-day-container input');
  let prog=''; for(let i=0;i<150;i++){ prog=norm((d.querySelector('.progress-label')||{innerText:''}).innerText); if(!/Uploading/i.test(prog)) break; await sleep(2000); }
  for(let i=0;i<60&&!/Checks complete/i.test(norm((d.querySelector('.progress-label')||{innerText:''}).innerText));i++) await sleep(2000);
- inp.focus(); inp.select(); document.execCommand('insertText',false,m.time); inp.dispatchEvent(new Event('input',{bubbles:true})); await sleep(600);
- inp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true})); inp.dispatchEvent(new Event('change',{bubbles:true})); inp.blur(); await sleep(1000);
+ let tok=false; for(let t=0;t<5&&!tok;t++){ inp.click(); inp.focus(); await sleep(1500); const it=[...document.querySelectorAll('tp-yt-paper-item')].filter(vis).find(e=>norm(e.innerText)===m.time); if(it){ it.scrollIntoView({block:'center'}); await sleep(400); it.click(); await sleep(1200); } tok=norm(inp.value)===m.time; if(!tok) await sleep(2000); }
+ if(!tok){ inp.focus(); inp.select(); document.execCommand('insertText',false,m.time); inp.dispatchEvent(new Event('input',{bubbles:true})); await sleep(600);
+ inp.dispatchEvent(new KeyboardEvent('keydown',{key:'Enter',code:'Enter',keyCode:13,which:13,bubbles:true})); inp.dispatchEvent(new Event('change',{bubbles:true})); inp.blur(); await sleep(1000); }
  const link=[...new Set([...d.querySelectorAll('a')].map(a=>a.href).filter(h=>/youtu\.be|youtube\.com\/(watch|shorts)/.test(h)).map(h=>h.split('?')[0]))][0]||'';
  const time=norm(inp.value); if(date!==m.date||time!==m.time||!link||U.chan()!==m.channel) throw new Error('finish: '+date+' '+time+' '+link);
  d.querySelector('#done-button').click(); let ans=''; for(let i=0;i<45&&!ans;i++){ await sleep(1000); U.gotit(); const mm=document.body.innerText.replace(/\s+/g,' ').match(/will be set to public on .*? at \d+:\d\d (AM|PM)/); if(mm) ans=mm[0]; }
