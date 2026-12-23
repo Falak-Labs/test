@@ -95,7 +95,7 @@ def bed(n):
     for k in range(4, int(S.get('ticks_until', 0))):
         s = tick(); i = int(k * SR); a[i:i + len(s)] += s
     for e in S['ev']:
-        if e[1] == 'sting' and abs(e[0] - G) < 0.3: continue   # the glitch has its own boom and sting (two lines down): a second sting on the same moment doubled it and left everything else 6 dB quieter (the four stories of Dec 23)
+        if e[1] == 'sting' and abs(e[0] - G) < 0.3: continue   # the glitch has its own boom and sting (two lines down): a second sting on the same moment doubled it, and since the mix is scaled by its peak, everything else came out about 3 dB quieter (the four stories of Dec 23)
         s = KIND[e[1]](e[2] if len(e) > 2 else None); i = int(e[0] * SR); a[i:i + len(s)] += s[:max(0, n - i)]
     s = boom() * 0.5; i = int(G * SR); a[i:i + len(s)] += s[:max(0, n - i)]
     s = sting(); a[i:i + len(s)] += s[:max(0, n - i)]
@@ -134,23 +134,32 @@ theme = dict(font='Tajawal-Bold.ttf' if rtl else 'Poppins-Bold.ttf', font_b=FB, 
 tmp = S['out'] + '.raw.mp4'
 render(tmp, S['name'], status, msgs, theme, [(0, 3.4, hook), (0, 3.4, cta)], total=TOTAL, bed=bed, voice=voices, rtl=rtl,
        glitch_at=G, end_card=(G + 1.5, end))
-# loudness (Dec 23): measure the mix and lift it (it was a fixed +10 dB, which left quiet stories near -18).
-# The limiter's ceiling is -4 dB, not -1.5: the AAC encode adds about 2 dB of true peak to a limited mix, and the first
-# daily run's four videos came out at +0.1 to +0.9 dB true peak. A second measure, after the limiter, makes up what the
-# lower ceiling takes, so the finished video lands near -16 LUFS with its true peak near -2 dB.
+# loudness (Dec 23). The level is set from the story's BODY (the start up to 2 s before the glitch), so the bubbles, the
+# steps and the voice sit at the same level in every story and the riser still climbs into the scare. Two earlier tries
+# and why they went: a fixed +10 dB left quiet stories near -18 LUFS; measuring the WHOLE mix let the scare decide the
+# gain, and the limiter then pressed the build-up flat (body, riser and scare all at one level).
+# The limiter's ceiling starts at -2.9 dB, because the AAC encode adds about 2 dB of true peak to a limited mix (the
+# first daily run's videos came out at +0.1 to +0.9 dB). The finished file is measured, and the ceiling or the gain is
+# corrected until it reads -16.8 to -13 LUFS with its true peak under -0.5 dB.
 import re
-LIM = 'alimiter=limit=0.63:attack=3:release=80:level=false'
-def _lufs(af=''):
-    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', tmp, '-vn', '-af', af + 'loudnorm=print_format=json', '-f', 'null', '-'],
+def _meas(path, af=''):
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', path, '-vn', '-af', af + 'loudnorm=print_format=json', '-f', 'null', '-'],
                        capture_output=True, text=True).stderr
-    m = re.search(r'"input_i"\s*:\s*"(-?[\d.]+)"', r)
-    return float(m.group(1)) if m else None
-_i = _lufs()
-GAIN = max(0.0, min(26.0, -13.2 - _i)) if _i is not None else 10.0
-_i = _lufs(f'volume={GAIN:.1f}dB,{LIM},')
-if _i is not None: GAIN += max(0.0, min(5.0, -15.3 - _i))
-subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af', f'volume={GAIN:.1f}dB,{LIM}',
-                '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', S['out']], check=True)
+    v = {k: float(x) for k, x in re.findall(r'"(input_i|input_tp)"\s*:\s*"(-?[\d.]+)"', r)}
+    return v.get('input_i'), v.get('input_tp')
+_body, _ = _meas(tmp, f'atrim=end={max(4.0, G - 2.0):.2f},')
+GAIN = max(0.0, min(26.0, -16.0 - _body)) if _body is not None else 10.0
+LIM = 0.72
+for _try in range(4):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', tmp, '-c:v', 'copy', '-af', f'volume={GAIN:.1f}dB,alimiter=limit={LIM}:attack=3:release=80:level=false',
+                    '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', S['out']], check=True)
+    _i, _tp = _meas(S['out']); _used = (GAIN, LIM)
+    if _i is None or _tp is None or _try == 3: break
+    if _tp > -0.5: LIM = round(LIM * 0.92, 3)
+    elif _i < -16.8: GAIN += min(3.0, -16.2 - _i)
+    elif _i > -13.0: GAIN -= _i + 14.0
+    else: break
+print(f'sound: body {_body} LUFS, gain {_used[0]:.1f} dB, ceiling {_used[1]}, finished {_i} LUFS, true peak {_tp} dB')
 os.remove(tmp)
 r = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration,size', '-of', 'csv=p=0', S['out']], capture_output=True, text=True)
 print('OK', S['out'], r.stdout.strip())
