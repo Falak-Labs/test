@@ -14,6 +14,7 @@
   const pop = (t, t0, d) => t < t0 ? 0 : back((t - t0) / (d || 0.28));
   const hash = x => { const s = Math.sin(x * 127.1) * 43758.5453; return s - Math.floor(s); };
   const r2 = n => Math.round(n * 100) / 100;
+  const mix = (a, b, u) => '#' + [1, 3, 5].map(k => Math.round(lerp(parseInt(a.substr(k, 2), 16), parseInt(b.substr(k, 2), 16), u)).toString(16).padStart(2, '0')).join('');
   const zoom = (z, cx, cy) => `translate(${r2(cx * (1 - z))},${r2(cy * (1 - z))}) scale(${z.toFixed(4)})`;
   const ps = (x, y, s, r) => `translate(${r2(x)},${r2(y)})${r ? ` rotate(${r2(r)})` : ''} scale(${(s + 0.001).toFixed(3)})`;
   const G = e => typeof e === 'string' ? E(e) : e;
@@ -361,7 +362,8 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
       QO.say = {};      // the teacher's next line in the same shot ("say it with me") takes the question's place
       B.forEach(b => { if (b.i < SH[0].j && !b.en0 && b.ar) { QO.say[b.i] = el('g', {}, g); arLine(QO.say[b.i], red, b.ar, 820); } });
       QO.W = words(g, en, { cx: 540, cy: 1344, maxW: 840, size: 92, min: 70, fill: P.cobalt, mark: '#E6DAC2' });
-      QO.st = Math.min(.09, .45 / en.length);
+      QO.st = Math.min(.09, .45 / en.length); QO.lit = /^#[0-9a-f]{6}$/i.test(P.cobalt) ? P.cobalt : '#2F52CF';
+      QO.W.forEach(it => { it.q = el('text', { y: r2(-.08 * QO.W.L[0].size), 'font-size': r2(.62 * QO.W.L[0].size), 'text-anchor': 'middle' }, it.g); it.q.textContent = '?'; });
       QO.rg = el('g', {}, g);
       QO.rg.innerHTML = `<g filter="url(#fSh2)"><circle r="66" fill="#FFFDF6"/></g>
 <g><circle r="47" fill="none" stroke="#EADBC0" stroke-width="13"/><circle r="47" fill="none" stroke-width="13" stroke-linecap="round" pathLength="100" stroke-dasharray="100" transform="rotate(-90)"/>
@@ -628,15 +630,16 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     if (!QO.on) return;
     const on = sh === SH[0];
     show(QO.g, on); if (!on) return;
-    const R = QO.R, D = clamp(R - .3, 1.2, 3), fr = clamp((R - t) / D), n = Math.max(1, Math.ceil(fr * 3 - 1e-6)), d = t - R, say = QO.say[b.i];
-    tf(QO.g, zoom(.94 + .06 * back(t / .3), 540, 1190));
+    const R = QO.R, D = clamp(R - .3, 1.2, 4.5), fr = clamp((R - t) / D), n = Math.max(1, Math.ceil(fr * 3 - 1e-6)), d = t - R, say = QO.say[b.i];
+    tf(QO.g, `translate(0,${r2(110 * (1 - eo(t / .35)))}) ` + zoom(.92 + .08 * back(t / .35), 540, 1190));       // it comes up into place: the first frame already shows all of it
     show(QO.tD, d < 0); show(QO.tE, d >= 0);
     show(QO.ask, !say); for (const i in QO.say) show(QO.say[i], QO.say[i] === say);
-    QO.W.forEach((it, i) => {       // blank boxes, then the words one after the other
-      const x = d - i * QO.st, s = 1 + (x >= 0 ? .2 * Math.exp(-x / .12) : 0);
-      tf(it.g, `translate(${r2(it.x)},${r2(it.y)}) scale(${s.toFixed(3)})`);
-      it.tx.setAttribute('opacity', r2(clamp(x / .07)));
-      it.mk.setAttribute('fill', x >= 0 ? '#FFDA6B' : '#E6DAC2'); it.mk.setAttribute('opacity', x >= 0 ? r2(1 - clamp((x - .3) / .4)) : 1);
+    const M = QO.W.length;
+    QO.W.forEach((it, i) => {       // blank boxes with a light running over them, then the words one after the other
+      const x = d - i * QO.st, ph = ((t * 7.37 - i) % M + M) % M, c = x < 0 && ph < 1 ? Math.sin(Math.PI * ph) : 0, s = 1 + (x >= 0 ? .2 * Math.exp(-x / .12) : .08 * c);
+      tf(it.g, `translate(${r2(it.x)},${r2(it.y - 8 * c)}) scale(${s.toFixed(3)})`);
+      it.tx.setAttribute('opacity', r2(clamp(x / .07))); op(it.q, x >= 0 ? 0 : 1); it.q.setAttribute('fill', mix('#B4A583', '#FFFFFF', c));
+      it.mk.setAttribute('fill', x >= 0 ? '#FFDA6B' : mix('#E6DAC2', QO.lit, c)); it.mk.setAttribute('opacity', x >= 0 ? r2(1 - clamp((x - .3) / .4)) : 1);
     });
     const u = ((1 - fr) * 3) % 1 * D / 3;       // seconds since the number changed
     op(QO.cd, 1 - d / .1); QO.arc.setAttribute('stroke-dashoffset', r2(100 * (1 - fr))); QO.arc.setAttribute('stroke', n === 1 ? '#E4572E' : '#F2B134');
