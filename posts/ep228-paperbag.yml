@@ -1,0 +1,40 @@
+episode: 228
+date: 2026-12-24
+video:
+  en: media/ep228-paperbag-en.mp4
+  ar: media/ep228-paperbag-ar.mp4
+# "Why does a paper bag have a flat bottom? #10" (question series, decoded engine, kit/decoded/builds/paperbag). Hub midday run of Dec 23.
+# EN 29.2 s, AR 32.5 s. Facts: Margaret Knight, machine that folds the flat bottom, patent 1871; older bags had a pointed bottom.
+# Thu Dec 24 EVENING slots (the midday slots are taken by 225-227). Video A: the one Arabic TikTok of this run.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-24T21:30:00Z"    # 13:30 PT Thu Dec 24
+    tiktok: "2026-12-24T23:30:00Z"     # 15:30 PT
+  title: "Why does a paper bag have a flat bottom? #10 🛍️"
+  text: |
+    Why does a paper bag have a flat bottom? 🛍️
+    One factory worker made it stand up.
+    Did you know that? 👇
+  next: "Follow for part 11, the next question in the series."
+  seo: "Why a paper bag has a flat bottom: in 1871 factory worker Margaret Knight built the machine that folds it flat. Question series part 10."
+  tags:
+    tiktok: "#howitsmade #paperbag #packaging #whyisit"
+    instagram: "#howitsmade #paperbag #packaging #whyisit"
+    youtube: "#howitsmade #paperbag #packaging"
+ar:
+  at:
+    default: "2026-12-24T17:00:00Z"    # 09:00 PT Thu Dec 24 (Studio)
+    tiktok: "2026-12-24T21:00:00Z"     # 13:00 PT, 3 h after 227's Arabic TikTok
+  title: "ليش كيس الورق له قاع مسطّح؟ #10 🛍️"
+  text: |
+    ليش كيس الورق له قاع مسطّح؟ 🛍️
+    عاملة في مصنع خلّته يوقف لحاله.
+    كنت تعرف هذي؟ 👇
+  next: "تابعنا عشان الجزء 11."
+  seo: "ليش كيس الورق له قاع مسطّح: سنة 1871 مارغريت نايت سوّت الآلة اللي تطويه. سلسلة أسئلة، الجزء 10."
+  tags:
+    tiktok: "#كيف_ينصنع #كيس_ورق #تغليف #ليش"
+    instagram: "#كيف_ينصنع #كيس_ورق #تغليف #ليش"
+    youtube: "#كيف_ينصنع #كيس_ورق #تغليف"

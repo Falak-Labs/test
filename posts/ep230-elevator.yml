@@ -1,0 +1,39 @@
+episode: 230
+date: 2026-12-24
+video:
+  en: media/ep230-elevator-en.mp4
+  ar: media/ep230-elevator-ar.mp4
+# "What if an elevator cable snaps while you are inside? #2" (What-if series, decoded engine, kit/decoded/builds/elevator). Hub midday run of Dec 23.
+# EN 42.0 s, AR 44.2 s. Facts: cars hang on several ropes, each built to hold the car; speed governor pulls spring-pressed wedges that bite the guide rails.
+# Thu Dec 24 evening slots. Arabic TikTok held (playbook section 3).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-25T02:30:00Z"    # 18:30 PT Thu Dec 24
+    tiktok: "2026-12-25T04:30:00Z"     # 20:30 PT
+  title: "What if an elevator cable snaps? #2 🛗"
+  text: |
+    What if an elevator cable snaps with you inside? 🛗
+    The car has several ropes, and brakes that grab the rails.
+    Would you ride again? 👇
+  next: "Follow for part 3, the next what-if."
+  seo: "What if an elevator cable snaps: several ropes, a speed governor and spring-loaded safety brakes that bite the guide rails. What-if series part 2."
+  tags:
+    tiktok: "#howitsmade #elevator #engineering #whatif"
+    instagram: "#howitsmade #elevator #engineering #whatif"
+    youtube: "#howitsmade #elevator #engineering"
+ar:
+  at:
+    default: "2026-12-24T23:00:00Z"    # 15:00 PT Thu Dec 24 (Studio)
+  title: "وش يصير لو انقطع حبل المصعد؟ #2 🛗"
+  text: |
+    وش يصير لو انقطع حبل المصعد وانت داخله؟ 🛗
+    الكابينة لها حبال كثيرة، وفرامل تمسك القضبان.
+    تركبه مرة ثانية؟ 👇
+  next: "تابعنا عشان الجزء 3."
+  seo: "وش يصير لو انقطع حبل المصعد: حبال كثيرة ومحافظ للسرعة وفرامل بزنبركات تعضّ القضبان. سلسلة وش يصير لو، الجزء 2."
+  tags:
+    tiktok: "#كيف_ينصنع #مصعد #هندسة #ليش"
+    instagram: "#كيف_ينصنع #مصعد #هندسة #ليش"
+    youtube: "#كيف_ينصنع #مصعد #هندسة"
