@@ -1,4 +1,4 @@
-# Post status 2026-12-23T19:40:45+00:00
+# Post status 2026-12-23T19:52:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -587,12 +587,16 @@
 | ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
 | ep227-popsicle | ar.tiktok | scheduled |  | 2026-12-24T18:00:00.000Z |
 | ep227-popsicle | en.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
+| ep228-paperbag | ar.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
+| ep228-paperbag | en.tiktok | scheduled |  | 2026-12-24T23:30:00.000Z |
+| ep229-tincan | en.tiktok | scheduled |  | 2026-12-25T02:00:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | ar.youtube | sent |  | 2026-11-12T21:00:34.358Z https://www.youtube.com/shorts/jJtWOINg798 |
 | ep23-desal | en.instagram | sent |  | 2026-11-13T00:04:15.370Z https://www.instagram.com/reel/DfqS9BBBik4/ |
 | ep23-desal | en.tiktok | sent |  | 2026-11-13T00:02:53.514Z https://www.tiktok.com/@congratsengineer/video/7707439328452021518?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | en.youtube | sent |  | 2026-11-13T00:01:04.202Z https://www.youtube.com/shorts/WZa91FYM6oY |
+| ep230-elevator | en.tiktok | scheduled |  | 2026-12-25T04:30:00.000Z |
 | ep24-nuclear | ar.instagram | sent |  | 2026-11-13T17:04:23.508Z https://www.instagram.com/reel/DfsH5d9TrwE/ |
 | ep24-nuclear | ar.tiktok | sent |  | 2026-11-14T06:01:14.337Z https://www.tiktok.com/@kef.tenbeni/video/7707902946935115021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep24-nuclear | ar.youtube | sent |  | 2026-11-13T17:02:49.559Z https://www.youtube.com/shorts/XyFgXUUBNJo |
