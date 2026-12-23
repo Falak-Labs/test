@@ -1,4 +1,4 @@
-# Post status 2026-12-23T18:46:44+00:00
+# Post status 2026-12-23T19:13:41+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -570,7 +570,9 @@
 | ep22-datacenter | en.youtube | sent |  | 2026-11-12T18:01:20.767Z https://www.youtube.com/shorts/ymZ7GCa-wAk |
 | ep220-candome | ar.instagram | not created |  |  |
 | ep220-candome | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T18:30:00.000Z |
+| ep220-candome | en.instagram | not created |  |  |
 | ep220-candome | en.tiktok | error | The media for this post hit some delays while processing. Please retry the post or reach out to support at hello@buffer.com so we can help. | 2026-12-21T03:30:00.000Z |
+| ep221-saddlechip | ar.instagram | not created |  |  |
 | ep221-saddlechip | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T21:30:00.000Z |
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
 | ep222-toothpaste | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T00:30:00.000Z |
