@@ -1,0 +1,39 @@
+episode: 229
+date: 2026-12-24
+video:
+  en: media/ep229-tincan-en.mp4
+  ar: media/ep229-tincan-ar.mp4
+# "Why did cans wait forty-eight years for an opener? #11" (question series, decoded engine, kit/decoded/builds/tincan). Hub midday run of Dec 23.
+# EN 31.7 s, AR 32.9 s. Facts: Peter Durand patented the tin can in 1810; Ezra Warner patented the first can opener (cutting wheel) in 1858.
+# Thu Dec 24 evening slots. Arabic TikTok held: only video A goes to Arabic TikTok (playbook section 3).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-25T00:00:00Z"    # 16:00 PT Thu Dec 24
+    tiktok: "2026-12-25T02:00:00Z"     # 18:00 PT
+  title: "Why did cans wait forty-eight years for an opener? #11 🥫"
+  text: |
+    Why did cans wait almost 50 years for an opener? 🥫
+    The can was invented first. The opener came later.
+    Would you have guessed? 👇
+  next: "Follow for part 12, the next question in the series."
+  seo: "Why cans waited forty-eight years for an opener: the tin can was patented in 1810, the first can opener in 1858. Question series part 11."
+  tags:
+    tiktok: "#howitsmade #tincan #invention #whyisit"
+    instagram: "#howitsmade #tincan #invention #whyisit"
+    youtube: "#howitsmade #tincan #invention"
+ar:
+  at:
+    default: "2026-12-24T20:00:00Z"    # 12:00 PT Thu Dec 24 (Studio)
+  title: "ليش العلب انتظرت فتّاحة؟ #11 🥫"
+  text: |
+    ليش العلب انتظرت فتّاحة قرابة 50 سنة؟ 🥫
+    العلبة انخترعت أول، والفتّاحة جت بعدين.
+    كنت تتوقع؟ 👇
+  next: "تابعنا عشان الجزء 12."
+  seo: "ليش العلب انتظرت فتّاحة: العلبة سنة 1810 والفتّاحة سنة 1858. سلسلة أسئلة، الجزء 11."
+  tags:
+    tiktok: "#كيف_ينصنع #علب #اختراعات #ليش"
+    instagram: "#كيف_ينصنع #علب #اختراعات #ليش"
+    youtube: "#كيف_ينصنع #علب #اختراعات"
