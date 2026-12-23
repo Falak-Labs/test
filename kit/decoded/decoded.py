@@ -17,6 +17,11 @@
 #   SCENES  = [fn, ...] one per anchor; fn(t, u, D) draws scene at local time u (s) of a scene D long; the LAST is the
 #             follow ending (dropped with --story). MATI = table-mat colour index per scene (0-3).
 #   sfx(a)  optional: extra sounds on the Audio a (pops, thuds...). Whoosh on cuts, music bed and voice are automatic.
+#   AUTO_FOLLOW = True  (NEW ENDING, Dec 23 2026; the growth playbook asks for it): the build has NO follow scene and the
+#             script has NO spoken follow sentence. The last scene is the payoff and keeps moving; a small FOLLOW banner slides
+#             in over the last FOLLOW_SECS (3.0) seconds, inside the phone safe box, and the video ends TAIL (0.5 s) after the
+#             last word. NEXT = {'en': 'PART 11 NEXT', 'ar': '...'} adds a line to the banner. Studio measured why: viewers
+#             swiped away from the 4-5 s static FOLLOW card, and YouTube picked that card as the thumbnail.
 # SCREEN RULE: drawn coordinates are 1080x1920 BEFORE the camera; the camera zooms ~1.16-1.33 around (470, 1010), so put
 # labels at y 680-880 (they land under the captions), the hero object in x 120-780, y 860-1520. Captions sit at y 340.
 import sys, math, random, os, subprocess, json, wave
@@ -190,16 +195,35 @@ def follow_card(t, u, prop=None):
     label(t, 450, 720, 'FOLLOW' if LANG == 'en' else 'تابعنا', u / 0.6, (255, 214, 60), 140)
     label(t, 450, 880, HANDLE, (u - 0.4) / 0.6, (255, 255, 255), 58)
 
+def follow_banner(im, k):
+    """New follow ending: a banner on the finished frame (screen coordinates, left of the platform buttons, inside the
+    phone safe box). k = seconds since it appeared. It never stands still (small bob), so the ending is not a static card."""
+    if k <= 0: return
+    d = ImageDraw.Draw(im, 'RGBA')
+    nxt = NEXT.get(LANG) if isinstance(NEXT, dict) else None
+    a = ease(min(1, k / 0.35)); bob = 5 * math.sin(k * 5)
+    x0, x1 = 80, 750; hgt = 212 if nxt else 158
+    y1 = 1418 + (1 - a) * 300 + bob - 5; y0 = y1 - hgt; cx = (x0 + x1) / 2
+    d.rounded_rectangle([x0 + 7, y0 + 9, x1 + 7, y1 + 9], 36, fill=(20, 20, 40, 150))
+    d.rounded_rectangle([x0, y0, x1, y1], 36, fill=(255, 214, 60, 255), outline=OUT, width=6)
+    def line(txt, f, yc, col):          # centred on (cx, yc) by its real ink box (Latin and Arabic fonts sit differently)
+        b = d.textbbox((0, 0), txt, font=f); d.text((cx - (b[0] + b[2]) / 2, yc - (b[1] + b[3]) / 2), txt, font=f, fill=col)
+    pulse = 1 + 0.06 * math.sin(k * 7)
+    line('FOLLOW' if LANG == 'en' else 'تابعنا', F(BIG, int(62 * pulse)), y0 + 50, (44, 34, 52))
+    line(HANDLE, F(REG, 42), y0 + 114, (44, 34, 52))
+    if nxt: line(nxt, F(REG, 40), y0 + 170, (150, 40, 50))
+
 # ---------------------------------------------------------------- load the build
 SCENES = []; MATI = []; ANCHORS = {}; EVENTS = {}; MERGE = {}; LABELS = {}; sfx = None
+AUTO_FOLLOW = False; NEXT = {}; FOLLOW_SECS = 3.0; TAIL = None      # a build may set these (see the header)
 exec(compile(open(BUILD).read(), BUILD, 'exec'), globals())
 L = LABELS.get(LANG, {})
 ai = []; _p = 0
 for a in ANCHORS[LANG]: _p = a if isinstance(a, int) else find(a, _p + (1 if ai else 0)); ai.append(_p)   # word, or word index
 assert len(ai) == len(SCENES) == len(MATI), (len(ai), len(SCENES), len(MATI))
-SC = [max(0, ST[i] - 0.12) for i in ai] + [END + 1.9]
+SC = [max(0, ST[i] - 0.12) for i in ai] + [END + (TAIL if TAIL is not None else (0.5 if AUTO_FOLLOW else 1.9))]
 SC[0] = 0
-if STORY: SC = SC[:-1]; SCENES = SCENES[:-1]; SC[-1] = SC[-1] + 0.5
+if STORY and not AUTO_FOLLOW: SC = SC[:-1]; SCENES = SCENES[:-1]; SC[-1] = SC[-1] + 0.5
 DUR = SC[-1]
 EVT = {k: ST[find(w)] for k, w in EVENTS.get(LANG, {}).items()}
 _m = {}; _c = 0
@@ -289,6 +313,7 @@ def frame(fi):
     cw, ch_ = W / z, H / z; cx = 470; cy = min(H - ch_ / 2, max(ch_ / 2, 1010))
     im = im.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch_ / 2, cx + cw / 2, cy + ch_ / 2))
     captions(im, tm)
+    if AUTO_FOLLOW and not STORY and tm >= DUR - FOLLOW_SECS: follow_banner(im, tm - (DUR - FOLLOW_SECS))
     return im.tobytes()
 
 # ---------------------------------------------------------------- audio
@@ -308,6 +333,7 @@ def build_audio(path):
         if i % 4 == 2: a.put(i * beat / 2, noise(0.05, 0.03, 60))
     for k in range(1, len(SCENES)): a.put(max(0, SC[k] - 0.15), whoosh(0.4, 0.10))
     if sfx: sfx(a)
+    if AUTO_FOLLOW and not STORY: a.put(max(0, DUR - FOLLOW_SECS), popsnd(0.5))
     vw = path + '.v.wav'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', os.path.join(BDIR, f'{SLUG}-{LANG}.mp3'), '-af', f'atempo={VOICE_SPEED}', '-ac', '1', '-ar', str(SR), vw], check=True)
     with wave.open(vw) as wf: v = np.frombuffer(wf.readframes(wf.getnframes()), np.int16).astype(np.float32) / 32768
