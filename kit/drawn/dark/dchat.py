@@ -1,4 +1,7 @@
 """Dark Told Me drawn chat-horror episode from a JSON spec (Dec 16 2026). python3 dchat.py spec.json
+Empty sandbox: `curl -fsSL https://raw.githubusercontent.com/Falak-Labs/test/main/kit/drawn/dark/setup.sh | bash` puts this file, chat.py, the fonts
+and the quality gate in /home/user/draw. Rules for stories, lengths and endings: /mnt/project-files/growth/playbook/dark.md (growth lead).
+RULES since Dec 23: hook [] (cold open: bubbles at 0.0, before 1.0 and before 2.0 s), 30-45 s, total = glitch + 3.4 (a short end card).
 spec: {lang, name (chat title), msgs:[{t,side,text,typing?,vn?:voicefile}], ev:[[t,kind,arg?]], voice:[[t,file,'vn'|'door'|'clear']]; hook:[] = no title card (cold open on a bubble at t=0),
  hook:[l1,l2], cta:"Would you open the door?", end:[l1,l2], follow:"Follow for Message #3", glitch:t, total:t, ticks_until:t,
  quiet:[[a,b]], out}"""
@@ -111,11 +114,13 @@ def hook(d, im, t):
     for i, txt in enumerate(S['hook']): pill(d, txt, fH, 1050 + i * 135, (150, 20, 20))   # ends by y 1440
 def cta(d, im, t):   # call to act from the first second
     pill(d, S['cta'], fC, 250, (255, 214, 0), (20, 20, 20))
-def end(d, im, t):
+def end(d, im, t):   # Dec 23: the end card keeps moving (the question twitches, the follow pill bobs), so the last seconds are never a frozen picture
+    k = int(t * 30); dx = int(np.random.default_rng(k // 2).integers(-8, 9)) if k % 11 < 3 else 0
     for i, txt in enumerate(S['end']):
-        f = fit(d, txt, fE, 860); w = d.textlength(txt, font=f)
-        d.text((CX - w / 2, 760 + i * 130), txt, font=f, fill=(255, 255, 255) if i == 0 else (230, 60, 60))
-    if t >= TOTAL - 3.0: pill(d, S['follow'], fF, 1120, (255, 214, 0), (20, 20, 20))
+        f = fit(d, txt, fE, 860); w = d.textlength(txt, font=f); y = 760 + i * 130
+        if dx and i: d.text((CX - w / 2 - dx, y + 3), txt, font=f, fill=(60, 200, 215))   # cold ghost behind the red line
+        d.text((CX - w / 2 + (dx if i else 0), y), txt, font=f, fill=(255, 255, 255) if i == 0 else (230, 60, 60))
+    if t >= TOTAL - 3.0: pill(d, S['follow'], fF, 1120 + int(round(7 * np.sin(t * 7))), (255, 214, 0), (20, 20, 20))
 def status(t):
     for m in msgs:
         if m['side'] == 'them' and m.get('typing') and m['t'] - m['typing'] <= t < m['t']:
