@@ -4,6 +4,20 @@ Ahmad sent a TikTok of @theworlddcd (The World Decoded) and wrote "For build it 
 After the bubble wrap pilot: "Yes I like it , everyday day we gonna have 3 short more then 1 min like those and one long
 5 mins you figure it out. Have a team that's gives ideas of new topics".
 
+## CURRENT RULES (growth lead, Dec 23 2026): they replace the lengths, the script shape and the ending written above
+
+The live rules are in /mnt/project-files/growth/playbook/build-it.md (read it first; it is updated from the real numbers).
+What YouTube Studio showed on Dec 23: the question in the first second keeps 74-78% of viewers (best ever here), but they
+watch only 20-29 s of a 48 s video, and they swipe away from the static FOLLOW card.
+- Length: "Why is ___? #N" 30-36 s (EN 85-100 words), "What if ___? #N" 40-48 s (EN 110-130 words).
+- Shape of a "Why": question (0-3 s), wrong guess crossed out, real reason by second 12, one crazy NUMBER, payoff that leads
+  back to the question so the video loops. No sentence that only repeats the picture; a new picture or motion every 2.5 s.
+- ENDING: no spoken follow sentence and no follow scene. In the build file write
+  `AUTO_FOLLOW = True` and `NEXT = {'en': 'PART 11 NEXT', 'ar': 'الجزء 11 بكرا'}`; the engine slides a FOLLOW banner over the
+  last 3 s of the last (still moving) scene and ends 0.5 s after the last word. `follow_card` stays only for old builds.
+- Before queueing: `python3 -I kit/gate/gate.py <mp4> --project build-it --lang en|ar --kind why|whatif --title "<title>"`
+  (same file as /mnt/project-files/growth/tools/gate.py). Look at the `<mp4>.gate.jpg` it writes. Never queue a FAIL.
+
 ## Every day, per language (EN @congratsengineer, AR @kef.tenbeni)
 - 3 Shorts, each MORE than 60 s (aim 65-80 s; the pilot was 54 s EN, too short). One topic each from TOPICS.md.
 - 1 long of about 5 min: `long.py` joins 4-5 stories (made with `--story`) with an intro card, numbered chapter cards
