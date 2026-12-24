@@ -2080,8 +2080,10 @@ def main():
                     if "caption" in fields:
                         post["caption"] = "Lesson 7:\n  how to say   you are hungry " + "#darija " * 20
                     if "insights" in fields:
-                        post["insights"] = {"data": [{"name": "views", "values": [{"value": 1200}]},
-                                                     {"name": "reach", "values": [{"value": 0}]}]}
+                        given = {"views": 1200, "reach": 0, "saved": 4, "shares": 2, "ig_reels_avg_watch_time": 8300,
+                                 "reels_skip_rate": 41.5}
+                        wanted = re.search(r"insights\.metric\(([^)]*)\)", fields).group(1).split(",")
+                        post["insights"] = {"data": [{"name": n, "values": [{"value": given[n]}]} for n in wanted]}
                     return {"data": [post]}
                 if path.endswith("/content_publishing_limit"):
                     return {"data": [{"quota_usage": 1, "config": {"quota_total": 100}}]}
@@ -2124,6 +2126,36 @@ def main():
               row["media"][0]["title"] == "" and row["media"][0]["views"] is None
               and row["media"][0]["link"] == "https://example.com/reel/1" and len([f for f in asked if "permalink" in f]) == 3,
               (row, asked))
+        check("Instagram: a list that came without its views is asked nothing more",
+              not any("saved" in f for f in asked) and "watched_note" not in row, (row, asked))
+
+        # 11b. how a reel was watched (saves, shares, average watch time, skipped in the first 3 seconds): a call of
+        # its own, so that a metric Meta refuses can never cost the views
+        watched = ("saves", "shares", "watch_avg", "skip_rate")
+        row = instagram()
+        check("Instagram: how a reel was watched is asked for in a call of its own and lands beside its views",
+              [row["media"][0].get(k) for k in watched] == [4, 2, 8300, 41.5] and row["media"][0]["views"] == 1200
+              and [f for f in asked if "saved" in f]
+              == ["id,insights.metric(saved,shares,ig_reels_avg_watch_time,reels_skip_rate)"]
+              and "watched_note" not in row, (row, asked))
+        row = instagram("reels_skip_rate")
+        check("Instagram: Meta refuses the skip rate: the other three are still read, and a note says why",
+              [row["media"][0].get(k) for k in watched] == [4, 2, 8300, None] and row["media"][0]["views"] == 1200
+              and [f for f in asked if "saved" in f][1:] == ["id,insights.metric(saved,shares,ig_reels_avg_watch_time)"]
+              and "#100" in row.get("watched_note", ""), (row, asked))
+        row = instagram("saved")
+        check("Instagram: Meta refuses all of them: views, title and link are as before, and a note says why",
+              not any(k in row["media"][0] for k in watched) and row["media"][0]["views"] == 1200
+              and row["media"][0]["title"].startswith("Lesson 7") and row["media"][0]["link"] == "https://example.com/reel/1"
+              and len([f for f in asked if "saved" in f]) == 2 and "#100" in row.get("watched_note", ""), (row, asked))
+        rows = bs.instagram_recent([{"at": bs.iso(t(hours=5)), "link": "https://example.com/reel/1", "views": 1200,
+                                     "reach": 900, "likes": 3, "comments": 0, "title": "one", "saves": 4,
+                                     "watch_avg": 8300, "skip_rate": 0},
+                                    {"at": bs.iso(t(hours=9)), "link": "https://example.com/reel/2", "views": 7}])
+        check("Instagram: the numbers file shows how a reel was watched only where Meta gave it, and keeps a zero",
+              [rows[0].get(k) for k in watched] == [4, None, 8300, 0] and "shares" not in rows[0]
+              and set(rows[1]) == {"at", "link", "views", "reach", "likes", "comments", "title"} and rows[1]["title"] == "",
+              rows)
 
         # 12. reels that their project posts straight to Instagram (The Dark Told Me, "ig_direct": true)
         direct_fixture(root)

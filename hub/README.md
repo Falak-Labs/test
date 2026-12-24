@@ -133,7 +133,14 @@ one JSON:
 - Instagram, all 6 accounts: followers, the day's publishing quota and the newest posts with their views, from
   Meta's API (read only, with `IG_ACCOUNTS`). The account's own list is the same proof as TikTok's page: a reel that
   was due in the last 72 hours and is not on the account within 2 hours of its time is reported as missing,
-  whether Buffer or the hub's own poster was to send it. Only the time the list really covers is judged;
+  whether Buffer or the hub's own poster was to send it. Only the time the list really covers is judged.
+  Since Dec 24 2026 each listed reel also carries how it was watched, where Meta gives it: `saves`, `shares`,
+  `watch_avg` (Meta's `ig_reels_avg_watch_time`, the average time a viewer played the reel, as Meta gives it) and
+  `skip_rate` (Meta's `reels_skip_rate`, the share of first views that left in the first 3 seconds; Meta marks it
+  "in development"). They are asked for in a call of their own, after the list came with its views, so a metric that
+  Meta refuses costs nothing else: without the skip rate the other three are asked again, and the account's
+  `watched_note` keeps Meta's answer. A key that is absent means "not given", never zero. The growth lead asked for
+  them (Dec 24 review): views alone did not say why a reel stops at its first audience;
 - views, all 18 accounts, without a sign-in and without spending Buffer requests: YouTube's ready-made lists of
   each channel (the newest 15 Shorts and 15 long videos, and the most viewed of each), the plays of every video on
   TikTok's public page, and the views of the newest 12 Instagram posts. Per account and kind of video the file
