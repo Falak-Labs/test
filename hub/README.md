@@ -140,7 +140,17 @@ one JSON:
   "in development"). They are asked for in a call of their own, after the list came with its views, so a metric that
   Meta refuses costs nothing else: without the skip rate the other three are asked again, and the account's
   `watched_note` keeps Meta's answer. A key that is absent means "not given", never zero. The growth lead asked for
-  them (Dec 24 review): views alone did not say why a reel stops at its first audience;
+  them (Dec 24 review): views alone did not say why a reel stops at its first audience.
+  Also since Dec 24 2026: Instagram's AI label. Since Dec 2 2026 Instagram does not recommend a reel with a
+  realistic AI voice or AI-made pictures that has no AI label, and a profile that keeps posting them loses
+  recommendations for all its content. Our three posters declare the label on every reel since `IG_LABEL_SINCE`
+  (`is_ai_generated` on Meta's route, `isAiGenerated` through Buffer), and the hub reads Meta's `is_ai_generated`
+  for the account's whole list, in calls of their own: each listed reel gets `ai_label` (true or false), and the
+  account gets `ai_labels` with `posts`, `with_label`, `without_label`, `not_told`, `old_with_label` (older posts
+  that carry the label now: put on by hand in the app, or by Instagram) and `new_without_label` (posted since then
+  without it, which also raises the warning `no_ai_label`; the poster's log says why the label was left off). If
+  Meta refuses the field, `ai_note` keeps its answer and nothing else is lost. Meta's API cannot add the label to
+  a reel that is already out: that is done by hand in the app;
 - views, all 18 accounts, without a sign-in and without spending Buffer requests: YouTube's ready-made lists of
   each channel (the newest 15 Shorts and 15 long videos, and the most viewed of each), the plays of every video on
   TikTok's public page, and the views of the newest 12 Instagram posts. Per account and kind of video the file
