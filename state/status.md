@@ -1,4 +1,4 @@
-# Post status 2026-12-23T22:20:43+00:00
+# Post status 2026-12-24T00:35:22+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -582,7 +582,7 @@
 | ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://tiktok.com/@kef.tenbeni/video/7722383084775066894 |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://tiktok.com/@congratsengineer/video/7722250171739802894 |
 | ep225-giftwrap | ar.tiktok | scheduled |  | 2026-12-24T11:00:00.000Z |
-| ep225-giftwrap | en.tiktok | scheduled |  | 2026-12-24T16:00:00.000Z |
+| ep225-giftwrap | en.tiktok | scheduled |  | 2026-12-24T01:00:00.000Z |
 | ep226-slinky | ar.tiktok | scheduled |  | 2026-12-24T14:30:00.000Z |
 | ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
 | ep227-popsicle | ar.tiktok | scheduled |  | 2026-12-24T18:00:00.000Z |
