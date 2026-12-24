@@ -2075,6 +2075,17 @@ def main():
                 if path.endswith("/media"):
                     if any(word in fields for word in refuse):
                         raise RuntimeError("100/None (#100) a field that this token may not read")
+                    if "is_ai_generated" in fields:        # the account's whole list, in two pages (see 11c)
+                        since = bs.parse_time(bs.IG_LABEL_SINCE)
+                        new, old = bs.iso(since + dt.timedelta(hours=1)), bs.iso(since - dt.timedelta(days=20))
+
+                        def reel(n, when, **more):
+                            return {"id": str(n), "timestamp": when, "permalink": f"https://example.com/reel/{n}", **more}
+                        if not params.get("after"):
+                            return {"data": [reel(1, new, is_ai_generated=True), reel(2, new, is_ai_generated=False)],
+                                    "paging": {"cursors": {"after": "page-2"}, "next": "https://example.com/next"}}
+                        return {"data": [reel(3, old, is_ai_generated=True), reel(4, old, is_ai_generated=False),
+                                         reel(5, old)], "paging": {"cursors": {"after": "the-end"}}}
                     post = {"id": "1", "permalink": "https://example.com/reel/1", "timestamp": bs.iso(t(hours=5)),
                             "media_product_type": "REELS", "like_count": 3, "comments_count": 0}
                     if "caption" in fields:
@@ -2115,16 +2126,16 @@ def main():
         check("Instagram: a post's title is its caption on one line, cut to 80 characters, beside its views",
               row["media"][0]["title"] == ("Lesson 7: how to say you are hungry " + "#darija " * 20)[:80]
               and row["media"][0]["views"] == 1200 and row["followers"] == 5
-              and len([f for f in asked if "permalink" in f]) == 1, (row, asked))
+              and len([f for f in asked if "like_count" in f]) == 1, (row, asked))
         row = instagram("caption")
         check("Instagram: no caption allowed: the views are still read, the title is empty",
               row["media"][0]["title"] == "" and row["media"][0]["views"] == 1200
-              and [("caption" in f, "insights" in f) for f in asked if "permalink" in f] == [(True, True), (False, True)],
+              and [("caption" in f, "insights" in f) for f in asked if "like_count" in f] == [(True, True), (False, True)],
               (row, asked))
         row = instagram("caption", "insights")
         check("Instagram: neither allowed: the posts are still listed, for the proof that a due post went out",
               row["media"][0]["title"] == "" and row["media"][0]["views"] is None
-              and row["media"][0]["link"] == "https://example.com/reel/1" and len([f for f in asked if "permalink" in f]) == 3,
+              and row["media"][0]["link"] == "https://example.com/reel/1" and len([f for f in asked if "like_count" in f]) == 3,
               (row, asked))
         check("Instagram: a list that came without its views is asked nothing more",
               not any("saved" in f for f in asked) and "watched_note" not in row, (row, asked))
@@ -2157,10 +2168,42 @@ def main():
               and set(rows[1]) == {"at", "link", "views", "reach", "likes", "comments", "title"} and rows[1]["title"] == "",
               rows)
 
+        # 11c. Instagram's AI label: the account's whole list, in calls of their own
+        row = instagram()
+        lab = row.get("ai_labels") or {}
+        check("Instagram: the AI label is read for the whole account, page after page, and lands on the listed post",
+              (lab.get("posts"), lab.get("with_label"), lab.get("without_label"), lab.get("not_told")) == (5, 2, 2, 1)
+              and [x["link"] for x in lab["old_with_label"]] == ["https://example.com/reel/3"]
+              and [x["link"] for x in lab["new_without_label"]] == ["https://example.com/reel/2"]
+              and row["media"][0].get("ai_label") is True and len([f for f in asked if "is_ai_generated" in f]) == 2
+              and "ai_note" not in row, (lab, asked))
+        row = instagram("is_ai_generated")
+        check("Instagram: Meta refuses the AI label: views, title and watch numbers are as before, and a note says why",
+              "ai_labels" not in row and "#100" in row.get("ai_note", "") and row["media"][0]["views"] == 1200
+              and [row["media"][0].get(k) for k in watched] == [4, 2, 8300, 41.5] and "ai_label" not in row["media"][0]
+              and row["media"][0]["title"].startswith("Lesson 7"), (row, asked))
+        row = instagram("caption", "insights")
+        check("Instagram: the AI label is still read when the views are refused",
+              (row.get("ai_labels") or {}).get("posts") == 5 and row["media"][0].get("ai_label") is True
+              and row["media"][0]["views"] is None, row)
+        rows = bs.instagram_recent([{"at": bs.iso(t(hours=5)), "link": "https://example.com/reel/1", "views": 1,
+                                     "ai_label": False},
+                                    {"at": bs.iso(t(hours=9)), "link": "https://example.com/reel/2", "views": 7}])
+        check("Instagram: the numbers file says whether a reel carries the AI label only where Meta told it",
+              rows[0].get("ai_label") is False and "ai_label" not in rows[1], rows)
+
         # 12. reels that their project posts straight to Instagram (The Dark Told Me, "ig_direct": true)
         direct_fixture(root)
         p, acc = build("reels")
         en, ar, tt = acc["en.instagram"], acc["ar.instagram"], acc["en.tiktok"]
+        en["ai_labels"] = {"new_without_label": [{"at": bs.iso(t(hours=2)), "link": "https://example.com/reel/9"}]}
+        bare = [w for w in bs.warnings([p], {}, {}) if w["kind"] == "no_ai_label"]
+        del en["ai_labels"]
+        check("a reel that went out without Instagram's AI label gets a warning line with its link",
+              len(bare) == 1 and bare[0]["level"] == "warn" and bare[0]["link"] == "https://example.com/reel/9"
+              and bare[0]["key"] == "reels/en.instagram/no_ai_label" and "1 reel posted since" in bare[0]["text"], bare)
+        check("no such line for an account whose new reels all carry the label",
+              not [w for w in bs.warnings([p], {}, {}) if w["kind"] == "no_ai_label"])
 
         def waits(a):
             return {slug: (round((when - NOW).total_seconds() / 60), via) for when, slug, via in a.get("queue_times") or []}

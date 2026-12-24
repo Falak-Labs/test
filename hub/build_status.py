@@ -642,6 +642,13 @@ IG_MEDIA_LIMIT = 12                                # how many of an account's ne
 IG_WATCHED = (("saves", "saved"), ("shares", "shares"), ("watch_avg", "ig_reels_avg_watch_time"),
               ("skip_rate", "reels_skip_rate"))
 IG_WATCHED_SURE = IG_WATCHED[:3]
+# Instagram's AI label. Since Dec 2 2026 Instagram does not recommend a reel with a realistic AI voice or AI-made
+# pictures that carries no label, and a profile that keeps posting them loses recommendations for all its content.
+# Our posters declare the label on every reel since the time below (PR 122); Meta says which posts carry it
+# (is_ai_generated, readable since June 2026). A reel posted after that time without it gets a warning line.
+IG_LABEL_SINCE = "2026-12-24T20:46:00+00:00"
+IG_LABEL_PAGES = 10                                # an account's whole list is read, 100 posts a call
+IG_LABEL_LIST = 40                                 # how many posts each of the two lists names at most
 
 
 def instagram_recent(media):
@@ -650,8 +657,40 @@ def instagram_recent(media):
     "not given" from zero."""
     return [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"), "reach": m.get("reach"),
              "likes": m.get("likes"), "comments": m.get("comments"), "title": m.get("title") or "",
-             **{key: m[key] for key, _ in IG_WATCHED if m.get(key) is not None}}
+             **{key: m[key] for key, _ in IG_WATCHED if m.get(key) is not None},
+             **({"ai_label": m["ai_label"]} if isinstance(m.get("ai_label"), bool) else {})}
             for m in media]
+
+
+def instagram_labels(read, by_id):
+    """Which of an account's posts carry Instagram's AI label. `read(**params)` asks Meta for one page of the account's
+    posts. Returns the account's count, the posts from before IG_LABEL_SINCE that carry the label now (put on by hand
+    in the app, or by Instagram) and the posts since then that went out without it, both newest first; and it writes
+    ai_label into the listed posts (by_id: Meta's id -> the post's row) that Meta told it for."""
+    since, posts, after = parse_time(IG_LABEL_SINCE), [], None
+    for _ in range(IG_LABEL_PAGES):
+        page = read(fields="id,timestamp,permalink,is_ai_generated", limit=100, **({"after": after} if after else {}))
+        posts += page.get("data") or []
+        paging = page.get("paging") or {}
+        after = (paging.get("cursors") or {}).get("after")
+        if not after or not paging.get("next"):
+            break
+    out = {"posts": len(posts), "with_label": 0, "without_label": 0, "not_told": 0, "since": iso(since),
+           "old_with_label": [], "new_without_label": []}
+    for m in posts:
+        raw, at = m.get("is_ai_generated"), parse_time(m.get("timestamp"))
+        told = raw if isinstance(raw, bool) else {"true": True, "false": False}.get(str(raw).lower())
+        if told is None:
+            out["not_told"] += 1
+            continue
+        out["with_label" if told else "without_label"] += 1
+        if str(m.get("id")) in by_id:
+            by_id[str(m.get("id"))]["ai_label"] = told
+        name = "old_with_label" if told and at and at < since else \
+            "new_without_label" if not told and at and at >= since else None
+        if name and len(out[name]) < IG_LABEL_LIST:
+            out[name].append({"at": iso(at), "link": m.get("permalink")})
+    return out
 
 
 def instagram_stats(handles):
@@ -688,7 +727,7 @@ def instagram_stats(handles):
         except RuntimeError as e:
             row.setdefault("error", str(e)[:160])
         base = "id,permalink,timestamp,media_product_type,like_count,comments_count"
-        media = None
+        media, by_id = None, {}
         # views need insights and the title is the caption: fall back without the caption, then without both
         for fields in (base + ",caption,insights.metric(views,reach)", base + ",insights.metric(views,reach)", base):
             try:
@@ -698,7 +737,7 @@ def instagram_stats(handles):
             except RuntimeError as e:
                 row["media_note"] = str(e)[:160]
         if media is not None:
-            row["media"], by_id = [], {}
+            row["media"] = []
             for m in media:
                 ins = {d.get("name"): (d.get("values") or [{}])[0].get("value")
                        for d in ((m.get("insights") or {}).get("data") or [])}
@@ -730,6 +769,13 @@ def instagram_stats(handles):
                             if isinstance(ins.get(name), (int, float)):
                                 post[key] = ins[name]
                     break                          # a note left by the first try says why the short list was used
+        # Which posts carry Instagram's AI label: the whole account, in calls of their own like the watch numbers,
+        # so that a refusal here can never cost the views or the proof that a due post went out.
+        try:
+            row["ai_labels"] = instagram_labels(
+                lambda **kw: ig_secret.graph(creds, "GET", f"{i}/media", token=tok, **kw), by_id)
+        except RuntimeError as e:
+            row["ai_note"] = str(e)[:160]
         out[h.lower()] = row
     return out
 
@@ -1507,6 +1553,13 @@ def warnings(projects, wf, budget):
                 again = f" ({a['requeued_24h']} already moved to a new time)" if a.get("requeued_24h") else ""
                 out.append({"level": "error", "project": p["name"], "kind": "failed", "about": about,
                             "text": f"{label}: {a['failed_24h']} failed post(s) in 24 h: {why}"[:300] + again})
+            bare = (a.get("ai_labels") or {}).get("new_without_label") or []
+            if bare:                               # see IG_LABEL_SINCE: the poster's log says why the label was left off
+                out.append({"level": "warn", "project": p["name"], "kind": "no_ai_label", "about": about,
+                            "link": bare[0].get("link"),
+                            "text": f"{label}: {len(bare)} reel{'s' if len(bare) != 1 else ''} posted since "
+                                    f"{IG_LABEL_SINCE[:10]} without Instagram's AI label (unlabelled AI content is not "
+                                    f"recommended); the newest went out {bare[0].get('at')}"})
             cap = a.get("buffer_limit") or {}
             ahead = [r for r in cap.get("refused") or [] if parse_time(r["at"]) > NOW]
             if ahead:                              # still time to move it: Buffer refuses it only at its time
@@ -1701,6 +1754,9 @@ def main():
                     a[k] = row[k]
             if row.get("error"):
                 a["api_error"] = row["error"]
+            for k in ("ai_labels", "ai_note"):     # Instagram's AI label on the account's posts, or why it was not read
+                if row.get(k):
+                    a[k] = row[k]
             media = [m for m in row.get("media") or [] if parse_time(m.get("at"))]
             if media:                              # what is really on the account, whichever route posted it
                 media.sort(key=lambda m: parse_time(m["at"]), reverse=True)
@@ -1782,6 +1838,14 @@ def main():
                           f"{': ' + a['subscribers_error'] if a.get('subscribers_error') else ''}")
                     if _YT_PAGE.get(a.get("id")):
                         print(f"       page note: {_YT_PAGE[a['id']]}")
+                lab = a.get("ai_labels")
+                if lab:
+                    print(f"       AI label on {lab['with_label']} of {lab['posts']} posts"
+                          f"{', not told for ' + str(lab['not_told']) if lab['not_told'] else ''}; from before "
+                          f"{IG_LABEL_SINCE[:10]} {len(lab['old_with_label'])}, since then without it "
+                          f"{len(lab['new_without_label'])}")
+                elif a.get("ai_note"):
+                    print(f"       AI label not read: {a['ai_note']}")
                 pace = a.get("pace") or {}
                 said = [f"{k} {'at least ' if r.get('at_least') else ''}{r.get('got', '-')} of {r['want']}"
                         f"{' UNDER' if r.get('under') else ''}" for k in ("short", "long") if (r := pace.get(k))]
