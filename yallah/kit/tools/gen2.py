@@ -83,13 +83,36 @@ def dialect_problems(EP):
     return out
 
 
+def tashkeel_problems(EP):
+    """The Arabic lines the VOICE reads (hook, the five cues, the goodbye) with no tashkeel mark at all (Ahmad's rule,
+    Dec 20 2026: mark every word a voice can read two ways). Lessons 91 to 99 had 2 such lines in 126."""
+    out = []
+    for loc in ("ma", "pa"):
+        X = EP.get(loc) or {}
+        said = [("hook", h[1]) for h in X.get("hook") or [] if isinstance(h, list) and len(h) > 1]
+        said += [(f"ph[{i}]", c[1]) for i, c in enumerate(X.get("ph") or []) if isinstance(c, list) and len(c) > 1]
+        said += [("o1", X["o1"])] if isinstance(X.get("o1"), str) else []
+        for field, text in said:
+            letters = any("\u0621" <= c <= "\u064a" for c in text)
+            marks = any("\u064b" <= c <= "\u0652" or c == "\u0670" for c in text)
+            if letters and not marks:
+                out.append(f'{loc}.{field}: "{text}" has no tashkeel. Mark the words the voice can read two ways (المَخْرَج, not المخرج).')
+    return out
+
+
 def lesson(ep):
     EP = json.load(open(os.path.join(LESSONS, ep + ".json"), encoding="utf-8"))
     if str(ep).isdigit() and int(ep) >= 100:
-        bad = dialect_problems(EP)
+        bad, bare = dialect_problems(EP), tashkeel_problems(EP)
+        msg = []
         if bad:
-            sys.exit(f"DIALECT CHECK FAILED, lesson {ep}:\n  " + "\n  ".join(bad) + f"\nChange these words in yallah/lessons/{ep}.json "
-                     "(board, mean and title are what the viewer reads; the lesson's own hook line shows the dialect's words), then run this step again.")
+            msg.append(f"DIALECT CHECK FAILED, lesson {ep}:\n  " + "\n  ".join(bad) + f"\nChange these words in yallah/lessons/{ep}.json "
+                       "(board, mean and title are what the viewer reads; the lesson's own hook line shows the dialect's words), then run this step again.")
+        if bare:
+            msg.append(f"TASHKEEL CHECK FAILED, lesson {ep}:\n  " + "\n  ".join(bare) + f"\nAdd the marks in yallah/lessons/{ep}.json, then run this step again. "
+                       "Nothing has been recorded yet.")
+        if msg:
+            sys.exit("\n".join(msg))
     return EP
 
 

@@ -2,7 +2,7 @@
 """Quality gate for a finished Short, run BEFORE it is queued or uploaded.
 
     python3 -I gate.py VIDEO.mp4 --project build-it|dark|yallah --lang en|ar|ma|pa
-                       [--kind why|whatif|chat|rule|jinn|phrase|wheel] [--title "..."]
+                       [--kind why|whatif|fact|chat|rule|jinn|phrase|wheel] [--title "..."]
                        [--caption "..." | --caption-file F] [--script-file F]
                        [--min SECONDS] [--max SECONDS] [--no-log]
 
@@ -18,7 +18,7 @@ import argparse, hashlib, json, os, re, subprocess, sys, time
 W, H = 1080, 1920
 SAFE = (60, 220, 940, 1440)                 # x0, y0, x1, y1 on 1080x1920 (Ahmad's phone rule)
 BANDS = {                                    # seconds (min, max) per project and kind
-    ('build-it', 'why'): (28, 38), ('build-it', 'whatif'): (38, 50), ('build-it', None): (28, 50),
+    ('build-it', 'why'): (28, 38), ('build-it', 'whatif'): (38, 50), ('build-it', 'fact'): (18, 30), ('build-it', None): (18, 50),
     ('dark', 'chat'): (26, 45), ('dark', 'rule'): (24, 40), ('dark', 'jinn'): (45, 75), ('dark', None): (24, 75),
     ('yallah', 'phrase'): (22, 40), ('yallah', 'wheel'): (28, 45), ('yallah', None): (22, 45),
 }
@@ -182,7 +182,7 @@ def main():
             if len(t) > 100: fail(f'title has {len(t)} characters (YouTube allows 100)')
             elif len(t) > 70: warn(f'title has {len(t)} characters (over 70 gets cut on phones)')
             if a.lang in ('ar', 'ma', 'pa') and not AR.search(t): fail('title has no Arabic for an Arabic account')
-            if a.kind in ('why', 'whatif', 'rule', 'phrase', 'jinn') and not re.search(r'#\s?\d+', t): warn('numbered series title without "#N"')
+            if a.kind in ('why', 'whatif', 'fact', 'rule', 'phrase', 'jinn') and not re.search(r'#\s?\d+', t): warn('numbered series title without "#N"')
             if a.project == 'dark' and re.search(r'قصة خيالية|fiction', t, re.I): fail('fiction label in the title (Ahmad: no label)')
             if not [f for f in fails if 'title' in f]: ok(f'title: {t}')
 

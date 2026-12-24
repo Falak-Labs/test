@@ -1,5 +1,9 @@
 # Build-It Kit — "Congrats, you just built X" series
 
+> OLD ENGINE (Dec 24 2026, growth lead). This kit made the "Congrats, you just built X" explainers (65-70 s) until
+> Dec 15 2026. No run uses it now, and its "61-70 s" ship rule applies to nothing that is made today. Live Build-It
+> videos come from `kit/decoded/` (lengths, voices and the check: `kit/decoded/README.md`, CURRENT RULES).
+
 Everything needed to make one 65–70 s vertical explainer (TikTok, YouTube Shorts, Instagram Reels — one
 cut for all three) with free, open tools: Phonon voice (Apache 2.0), skia drawing, ffmpeg, Poppins (OFL).
 

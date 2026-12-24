@@ -15,11 +15,13 @@ watch only 20-29 s of a 48 s video, and they swipe away from the static FOLLOW c
 - ENDING: no spoken follow sentence and no follow scene. In the build file write
   `AUTO_FOLLOW = True` and `NEXT = {'en': 'PART 11 NEXT', 'ar': 'الجزء 11 بكرا'}`; the engine slides a FOLLOW banner over the
   last 3 s of the last (still moving) scene and ends 0.5 s after the last word. `follow_card` stays only for old builds.
-- Before queueing: `python3 -I kit/gate/gate.py <mp4> --project build-it --lang en|ar --kind why|whatif --title "<title>"`
+- "Hidden feature #N" (from Dec 24, a test until Jan 4): 20-28 s (EN 55-75 words); shape and topics in the playbook.
+- Before queueing: `python3 -I kit/gate/gate.py <mp4> --project build-it --lang en|ar --kind why|whatif|fact --title "<title>"`
   (same file as /mnt/project-files/growth/tools/gate.py). Look at the `<mp4>.gate.jpg` it writes. Never queue a FAIL.
 
 ## Every day, per language (EN @congratsengineer, AR @kef.tenbeni)
-- 3 Shorts, each MORE than 60 s (aim 65-80 s; the pilot was 54 s EN, too short). One topic each from TOPICS.md.
+- 3 Shorts a day; their lengths and series are in CURRENT RULES above and in the playbook (the old "more than 60 s,
+  65-80 s" line is dead since Dec 23). One topic each from TOPICS.md.
 - 1 long of about 5 min: `long.py` joins 4-5 stories (made with `--story`) with an intro card, numbered chapter cards
   and a follow card. At least 2 stories in each long are NEW (made for the long); the rest may be earlier decoded
   Shorts. Never the same set or order twice (YouTube's inauthentic-content rule). Log it in routines/LONGS.md.
@@ -28,14 +30,16 @@ watch only 20-29 s of a 48 s video, and they swipe away from the static FOLLOW c
 1. Pick the top `todo` row of TOPICS.md, check the fact on the web (mark doubtful ones "legend says").
 2. Script: hook in the first sentence (the surprise), then the story, then 3-5 making steps, then a twist fact, then the
    follow line ("Follow to see how everyday things are made." / "تابعنا عشان تعرف كيف تنصنع الأشياء اللي حولك.").
-   EN about 170-200 words. AR: Mansour's white Saudi dialect with easy words, no fusha (voices.yml).
-3. Voice: ElevenLabs MCP creative_generate_speech, eleven_v4, generations_count 1, never a retry. EN Timothy
+   Word counts: CURRENT RULES above (the old "170-200 words" is dead). AR: Mansour's white Saudi dialect with easy words,
+   no fusha.
+3. Voice: ElevenLabs MCP creative_generate_speech, eleven_v4, generations_count 1, never a retry. These two are the ONLY
+   live Build-It voices (voices.yml, with "Miles", belongs to the old series engine and is not used). EN Timothy
    lfBVYbXnblkOddWFfEIg, AR Mansour 5HAezIQAaoSgJypcI0NP. creative_get_flow_run_status gives media[0].words: save them
    as builds/<slug>/<slug>-<lang>.words.json ([[text, start, end], ...]). Download the mp3 from fallback_download_url
    (storage.googleapis.com is reachable) to builds/<slug>/<slug>-<lang>.mp3. About 400 credits a language.
    Pace: decoded.py plays the voice 1.12x faster (ffmpeg atempo, pitch kept) and scales the word times to match
    (Ahmad, Dec 20: "make it speak a lil faster"). Keep the saved mp3 and words at the recorded pace; VOICE_SPEED=1 renders the old pace.
-   Target after the speed-up: 40-55 s per Short (midday HUB NOTE L).
+   Length after the speed-up: CURRENT RULES above (the old "40-55 s" target is dead).
 4. Copy builds/bubblewrap/bubblewrap.py to builds/<slug>/<slug>.py and draw NEW scenes for the new object: one scene
    per sentence group (ANCHORS = first word of each scene, both languages), EVENTS for the moments a sound or stamp
    must land on, LABELS for the chunky words, MERGE for Arabic numbers said as words. Reuse the engine helpers
