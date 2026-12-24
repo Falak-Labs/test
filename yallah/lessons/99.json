@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Speak more slowly",
+ "word": {
+  "full": "Can you speak more slowly, please?",
+  "parts": [
+   "Can you speak",
+   "more slowly,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can you speak more slowly, please?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can you speak... more slowly... please?"
+   }
+  ],
+  [
+   "Can you speak more slowly, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can you speak more slowly, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Slower, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, no problem.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Hdar bchwiya? Kifach tsewwel?",
+    "هضّر بشويّة؟ كيفاش تسوّل؟",
+    "Speaking too fast? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن تحكي أبطأ؟",
+   "Can you speak more slowly, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "ممكن تحكي أبطأ شوي عافاك؟",
+  "title": "كيفاش تقول «احكي أبطأ» بالإنجليزية؟ #9 🇲🇦",
+  "o1": "تابْعنا باش ما تفوتكش الحلقة رقم عشرة!",
+  "endQ": "الجاية: #10"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ehki shwayy? Kif bitis2al?",
+    "احكي شوي؟ كيف بتسأل؟",
+    "Speaking too fast? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن تحكي أبطأ؟",
+   "Can you speak more slowly, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن تحكي أبطأ شوي لو سمحت؟",
+  "title": "كيف بتحكي «احكي أبطأ» بالإنجليزي؟ #9 🇵🇸",
+  "o1": "تابْعونا عشان ما تفوتكم الحلقة رقم عشرة!",
+  "endQ": "الجاية: #10"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 9
+ }
+}
