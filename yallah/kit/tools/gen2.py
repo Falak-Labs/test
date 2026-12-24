@@ -48,8 +48,46 @@ FIXED_K = ("o2", "o3")                                    # the pupils' goodbye
 SPARE = ("sT", "sA", "sL", "v1b")
 
 
+# Dialect check (Dec 24 2026), for lessons 100 and later. The words a viewer READS in one dialect (board, mean, title) may
+# not be the other dialect's words. Lesson 99 showed "ممكن تحكي أبطأ؟" in big letters on the Morocco card, under the word
+# DARIJA: the phrase had been copied from the Palestinian side (lessons 95 to 97 had the same drift). The voiced lines
+# (hook, cues) were right every time, so the hook of a lesson shows which words its dialect uses.
+# Each entry: a word that gives the wrong dialect away -> what this dialect says instead.
+NOT_DARIJA = {"تحكي": "تهضر (speak) or تقول (tell)", "احكي": "هضر", "بتحكي": "كتهضر", "أبطأ": "بشوية", "ابطأ": "بشوية", "بدي": "بغيت", "بدك": "بغيتي",
+              "وين": "فين", "سمحت": "عافاك (not لو سمحت)", "هلأ": "دابا", "كتير": "بزاف", "منيح": "مزيان", "ليش": "علاش", "قديش": "شحال / بشحال",
+              "إيصال": "الوصل", "أدفع": "نخلص", "ادفع": "نخلص"}
+NOT_PALESTINIAN = {"عافاك": "لو سمحت", "فين": "وين", "كيفاش": "كيف", "بغيت": "بدي", "بغيتي": "بدك", "دابا": "هلأ", "واش": "(leave it out)", "بزاف": "كتير",
+                   "ديال": "تبع", "شحال": "قديش", "بشحال": "قديش", "تهضر": "تحكي", "هضر": "احكي", "بشوية": "شوي شوي"}
+
+
+def _words(text):          # Arabic text as plain words: no tashkeel, no tatweel, no punctuation
+    text = "".join(c for c in text if not ("\u064b" <= c <= "\u0652" or c in "\u0670\u0640"))
+    return "".join(c if c.isalnum() else " " for c in text).split()
+
+
+def dialect_problems(EP):
+    """What is wrong with the words on screen, as a list of sentences (empty = fine)."""
+    out = []
+    for loc, banned, name in (("ma", NOT_DARIJA, "Darija"), ("pa", NOT_PALESTINIAN, "Palestinian")):
+        X = EP.get(loc) or {}
+        for field in ("board", "mean", "title"):
+            v = X.get(field)
+            text = v[0] if isinstance(v, list) and v else v if isinstance(v, str) else ""
+            out += [f'{loc}.{field}: "{w}" is not {name}. Use: {banned[w]}' for w in _words(text) if w in banned]
+    m, p = (EP.get("ma") or {}).get("board"), (EP.get("pa") or {}).get("board")
+    if isinstance(m, list) and isinstance(p, list) and m and p and len(_words(m[0])) > 1 and _words(m[0]) == _words(p[0]):
+        out.append("ma.board and pa.board are the same words, so one was copied from the other. Write each in its own dialect.")
+    return out
+
+
 def lesson(ep):
-    return json.load(open(os.path.join(LESSONS, ep + ".json"), encoding="utf-8"))
+    EP = json.load(open(os.path.join(LESSONS, ep + ".json"), encoding="utf-8"))
+    if str(ep).isdigit() and int(ep) >= 100:
+        bad = dialect_problems(EP)
+        if bad:
+            sys.exit(f"DIALECT CHECK FAILED, lesson {ep}:\n  " + "\n  ".join(bad) + f"\nChange these words in yallah/lessons/{ep}.json "
+                     "(board, mean and title are what the viewer reads; the lesson's own hook line shows the dialect's words), then run this step again.")
+    return EP
 
 
 def sayer(LC):          # what the teacher's voice reads: no quote marks, and this dialect's spelling fixes
