@@ -1,31 +1,37 @@
 {
  "targets": {
   "ma.instagram": {
-   "id": "6b2c7f0ecf4001168b4a465a",
+   "id": "6b2ca2bdcf4001168b54c2db",
    "channel": "6b02347bece6dfde5f4e33e8",
    "service": "instagram",
    "status": "scheduled",
    "dueAt": "2026-12-24T10:30:26.000Z",
    "planned": "2026-12-24T10:30:00+00:00",
-   "created": "2026-12-24T02:10:18+00:00"
+   "created": "2026-12-24T04:42:36+00:00",
+   "replaced": "6b2c7f0ecf4001168b4a465a",
+   "video_tag": "v2"
   },
   "ma.tiktok": {
-   "id": "6b2c7f0e03970872cc940ffb",
+   "id": "6b2ca2bef3f624c49fba275d",
    "channel": "6b0259038541f09ecb5d0742",
    "service": "tiktok",
    "status": "scheduled",
    "dueAt": "2026-12-24T21:30:28.000Z",
    "planned": "2026-12-24T21:30:00+00:00",
-   "created": "2026-12-24T02:10:18+00:00"
+   "created": "2026-12-24T04:42:36+00:00",
+   "replaced": "6b2c7f0e03970872cc940ffb",
+   "video_tag": "v2"
   },
   "pa.tiktok": {
-   "id": "6b2c7f0fa67e7d5caa653554",
+   "id": "6b2ca2c0f3f624c49fba275e",
    "channel": "6b0256a78541f09ecb5cf94e",
    "service": "tiktok",
    "status": "scheduled",
    "dueAt": "2026-12-24T19:01:06.000Z",
    "planned": "2026-12-24T21:00:00+02:00",
-   "created": "2026-12-24T02:10:18+00:00"
+   "created": "2026-12-24T04:42:36+00:00",
+   "replaced": "6b2c7f0fa67e7d5caa653554",
+   "video_tag": "v2"
   }
  }
 }

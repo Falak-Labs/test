@@ -1,13 +1,18 @@
-# Last Yallah Say posting run 2026-12-24T02:10:18+00:00
+# Yallah Say refresh of ep99 2026-12-24T04:42:36+00:00
 
-- ma: Buffer channels: youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
-- ep97 ma.instagram: handed to Buffer, goes out Thu 24 Dec 13:02 (id 6b2c7f0b2880381f192a9698)
-- pa: Buffer channels: youtube (Yalla Say 🇵🇸), tiktok (yallahsaypa), instagram (yallahsaypa)
-- ep97 pa.tiktok: handed to Buffer, goes out Thu 24 Dec 13:31 (id 6b2c7f0c3bd26f9f1312148c)
-- ep98 ma.instagram: handed to Buffer, goes out Thu 24 Dec 18:30 (id 6b2c7f0c03970872cc940fe3)
-- ep98 pa.tiktok: handed to Buffer, goes out Thu 24 Dec 18:00 (id 6b2c7f0d03970872cc940fe4)
-- ep99 ma.instagram: handed to Buffer, goes out Thu 24 Dec 10:30 (id 6b2c7f0ecf4001168b4a465a)
-- ep99 ma.tiktok: handed to Buffer, goes out Thu 24 Dec 21:30 (id 6b2c7f0e03970872cc940ffb)
-- ep99 pa.tiktok: handed to Buffer, goes out Thu 24 Dec 21:01 (id 6b2c7f0fa67e7d5caa653554)
-- ma: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- pa: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ep99 ma.youtube: nothing scheduled to refresh (None)
+- ep99 ma.instagram: editPost refused ([{"message": "Variable \"$input\" got invalid value { channelId: \"6b02347bece6dfde5f4e33e8\", text: \"🗣️ كيفاش تقول «هضر بشوية» بالإنجليزية؟ #9\\nCan you speak); deleting and making it again
+- ep99 ma.instagram: made again with the new video (id 6b2ca2bdcf4001168b54c2db, replaces 6b2c7f0ecf4001168b4a465a)
+- ep99 ma.tiktok: editPost refused ([{"message": "Variable \"$input\" got invalid value { channelId: \"6b0259038541f09ecb5d0742\", text: \"🗣️ كيفاش تقول «هضر بشوية» بالإنجليزية؟ #9\\nCan you speak); deleting and making it again
+- ep99 ma.tiktok: made again with the new video (id 6b2ca2bef3f624c49fba275d, replaces 6b2c7f0e03970872cc940ffb)
+- ep99 pa.youtube: nothing scheduled to refresh (None)
+- ep99 pa.instagram: nothing scheduled to refresh (None)
+- ep99 pa.tiktok: editPost refused ([{"message": "Variable \"$input\" got invalid value { channelId: \"6b0256a78541f09ecb5cf94e\", text: \"🗣️ كيف بتحكي «احكي أبطأ» بالإنجليزي؟ #9\\nCan you speak m); deleting and making it again
+- ep99 pa.tiktok: made again with the new video (id 6b2ca2c0f3f624c49fba275e, replaces 6b2c7f0fa67e7d5caa653554)
+- ma scheduled: 2026-12-24T21:30:28.000Z tiktok 6b2ca2bef3f624c49fba275d (ep ep99) 🗣️ كيفاش تقول «هضر بشوية» بالإ
+- ma scheduled: 2026-12-24T10:30:26.000Z instagram 6b2ca2bdcf4001168b54c2db (ep ep99) 🗣️ كيفاش تقول «هضر بشوية» بالإ
+- ma scheduled: 2026-12-24T18:30:24.000Z instagram 6b2c7f0c03970872cc940fe3 (other) 🚪 كيفاش تقول «فين المخرج» بالإ
+- ma scheduled: 2026-12-24T13:02:31.000Z instagram 6b2c7f0b2880381f192a9698 (other) 🧾 كيفاش تقول «ممكن ريسيت» بالإ
+- pa scheduled: 2026-12-24T19:01:06.000Z tiktok 6b2ca2c0f3f624c49fba275e (ep ep99) 🗣️ كيف بتحكي «احكي أبطأ» بالإن
+- pa scheduled: 2026-12-24T16:00:50.000Z tiktok 6b2c7f0d03970872cc940fe4 (other) 🚪 كيف بتحكي «وين المخرج» بالإن
+- pa scheduled: 2026-12-24T11:31:02.000Z tiktok 6b2c7f0c3bd26f9f1312148c (other) 🧾 كيف بتحكي «ممكن إيصال» بالإن
