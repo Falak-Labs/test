@@ -1,3 +1,7 @@
+# READ FIRST (Dec 24 2026, growth lead): this file serves ONLY the old series engine (kit/series, "Congrats, you just
+# built X", builds up to 205). No run uses that engine now. The LIVE Build-It voices since Dec 15 2026 are English
+# Timothy lfBVYbXnblkOddWFfEIg and Arabic Mansour 5HAezIQAaoSgJypcI0NP (kit/decoded/README.md and the playbook
+# /mnt/project-files/growth/playbook/build-it.md). "Miles" below is not a second live voice; leave this file as it is.
 # Narrator voice per language for NEW episodes. An episode whose voice files already exist in kit/series/voice keeps
 # them (Episodes 1-20: Easton + NAMAA Saudi; builds 21-23: ElevenLabs for both).
 #   engine: phonon = Phonon 31M (gradium/phonon-31m-en, Apache 2.0, free, runs on the runner's CPU); voice = catalogue name
