@@ -1,4 +1,4 @@
-# Post status 2026-12-24T08:56:28+00:00
+# Post status 2026-12-24T11:12:17+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -578,12 +578,14 @@
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
 | ep222-toothpaste | ar.instagram | not created |  |  |
 | ep222-toothpaste | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T00:30:00.000Z |
+| ep222-toothpaste | en.instagram | not created |  |  |
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
+| ep223-snowglobe | ar.instagram | not created |  |  |
 | ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
 | ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://tiktok.com/@congratsengineer/video/7722250153284947213 |
 | ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://tiktok.com/@kef.tenbeni/video/7722383084775066894 |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://tiktok.com/@congratsengineer/video/7722250171739802894 |
-| ep225-giftwrap | ar.tiktok | scheduled |  | 2026-12-24T11:00:00.000Z |
+| ep225-giftwrap | ar.tiktok | sent |  | 2026-12-24T11:04:35.027Z https://tiktok.com/@kef.tenbeni/video/7722824488156433677 |
 | ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://tiktok.com/@congratsengineer/video/7722669507541519629 |
 | ep226-slinky | ar.tiktok | scheduled |  | 2026-12-24T14:30:00.000Z |
 | ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
