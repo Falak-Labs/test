@@ -138,9 +138,23 @@ def main():
                     body["cover_url"] = d["cover_url"]
                 else:
                     body["thumb_offset"] = str(int(d.get("cover_ms", 1000)))
-                s["container"] = api("POST", f"{uid}/media", data=body)["id"]
+                # Instagram's AI label (Meta's is_ai_generated, in the publishing API since June 2026). Since Dec 2 2026
+                # Instagram does not recommend a reel with a realistic AI voice or AI-made pictures that has no label,
+                # and a profile that keeps posting them loses recommendations for everything. Every story here has an
+                # AI voice, so every reel declares it, unless its queue entry says "ai_label": false. A refusal of
+                # the label must never cost the post: the container is then made once more without it.
+                labelled = bool(d.get("ai_label", True))
+                try:
+                    s["container"] = api("POST", f"{uid}/media", data={**body, "is_ai_generated": "true"} if labelled else body)["id"]
+                except RuntimeError as e:
+                    if not labelled:
+                        raise
+                    log(f"{slug} {lang}: Instagram refused the container with the AI label ({e}); making it without the label")
+                    labelled = False
+                    s["container"] = api("POST", f"{uid}/media", data=body)["id"]
+                s["ai_label"] = labelled
                 save(slug, st)
-                log(f"{slug} {lang}: container made")
+                log(f"{slug} {lang}: container made, " + ("with the AI label" if labelled else "WITHOUT the AI label"))
             wait_finished(s["container"])
             lag = (at - dt.datetime.now(dt.timezone.utc)).total_seconds()
             if lag > 0:

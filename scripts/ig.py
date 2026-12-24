@@ -108,8 +108,23 @@ def pending(lang):
 
 
 def publish(ig_id, video_url, caption, cover_ms, tok=None):
-    c = api("POST", f"{ig_id}/media", _token=tok, media_type="REELS", video_url=video_url, caption=caption,
-            share_to_feed="true", thumb_offset=str(int(cover_ms or 0)))
+    body = dict(media_type="REELS", video_url=video_url, caption=caption, share_to_feed="true",
+                thumb_offset=str(int(cover_ms or 0)))
+    # Instagram's AI label (Meta's is_ai_generated, in the publishing API since June 2026). Since Dec 2 2026 Instagram
+    # does not recommend a reel with a realistic AI voice that has no label, and a profile that keeps posting them
+    # loses recommendations for everything. Every Build-It video has an AI voice, so every reel declares it
+    # (config.yml `ig.ai_label: false` turns it off). A refusal of the label must never cost the post: the container
+    # is then made once more without it.
+    labelled = bool(IG.get("ai_label", True))
+    try:
+        c = api("POST", f"{ig_id}/media", _token=tok, **body, **({"is_ai_generated": "true"} if labelled else {}))
+    except RuntimeError as e:
+        if not labelled:
+            raise
+        log(f"Instagram refused the container with the AI label ({e}); making it without the label")
+        labelled = False
+        c = api("POST", f"{ig_id}/media", _token=tok, **body)
+    log("container made, " + ("with the AI label" if labelled else "WITHOUT the AI label"))
     cid = c["id"]
     for _ in range(40):                    # up to ~10 min
         time.sleep(15)

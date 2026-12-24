@@ -187,10 +187,23 @@ def ig_post(lang, ep, d, text, at, st, tgt):
             if d.get("ig_trial"):       # a Trial Reel: shown to non-followers first (Meta's trial_params, test 7)
                 body["trial_params"] = json.dumps({"graduation_strategy": d["ig_trial"]})
                 body.pop("share_to_feed")
-            cid = call("POST", f"/{uid}/media", data=body)["id"]
+            # Instagram's AI label (Meta's is_ai_generated, in the publishing API since June 2026). Since Dec 2 2026
+            # Instagram does not recommend a reel with a realistic AI voice that has no label, and a profile that keeps
+            # posting them loses recommendations for everything. Every lesson has AI voices, so every reel declares
+            # it, unless its queue entry says "ai_label": false. A refusal of the label must never cost the post:
+            # the container is then made once more without it.
+            labelled = bool(d.get("ai_label", True))
+            try:
+                cid = call("POST", f"/{uid}/media", data={**body, "is_ai_generated": "true"} if labelled else body)["id"]
+            except RuntimeError as e:
+                if not labelled:
+                    raise
+                log(f"{ep['slug']} {tgt}: Instagram refused the container with the AI label ({str(e)[:300]}); making it without the label")
+                labelled = False
+                cid = call("POST", f"/{uid}/media", data=body)["id"]
             st["targets"][tgt] = {"container": cid, "service": "instagram", "via": "meta-api", "planned": at.isoformat(),
                                   "created": NOW.isoformat(timespec="seconds"), "tries": done.get("tries", 0)}
-            log(f"{ep['slug']} {tgt}: Instagram container made")
+            log(f"{ep['slug']} {tgt}: Instagram container made, " + ("with the AI label" if labelled else "WITHOUT the AI label"))
         status = ""
         for i in range(6):
             status = call("GET", f"/{cid}", params={"fields": "status_code,status"}).get("status_code", "")
@@ -215,6 +228,15 @@ def ig_post(lang, ep, d, text, at, st, tgt):
                               "service": "instagram", "via": "meta-api"}
         log(f"{ep['slug']} {tgt}: Instagram FAILED: {clean(e)}")
     return True
+
+
+def buffer_ai_label(acc):
+    """True when Buffer's own schema lets an Instagram post say that it holds AI-made content (isAiGenerated on
+    InstagramPostMetadataInput, read Dec 24 2026). Any trouble reading the schema means no label, never a lost post."""
+    try:
+        return bool(acc.buf.input_field("InstagramPostMetadataInput", "isAiGenerated"))
+    except Exception:
+        return False
 
 
 def send():
@@ -273,11 +295,23 @@ def send():
                                            "madeForKids": bool(CFG["youtube"].get("madeForKids", False)), "notifySubscribers": True}}
         elif platform == "instagram":
             inp["metadata"] = {"instagram": {"type": acc.reel(), "shouldShareToFeed": True}}
+            if d.get("ai_label", True) and buffer_ai_label(acc):       # Instagram's AI label, see ig_post
+                inp["metadata"]["instagram"]["isAiGenerated"] = True
         try:
-            post = acc.buf.create_post(inp)
+            labelled = bool(((inp.get("metadata") or {}).get("instagram") or {}).get("isAiGenerated"))
+            try:
+                post = acc.buf.create_post(inp)
+            except BufferError as e:       # a refusal of the label must never cost the post: once more without it
+                if not labelled:
+                    raise
+                log(f"{slug} {tgt}: Buffer refused the post with the AI label ({str(e)[:200]}); handing it over without the label")
+                labelled = False
+                inp["metadata"]["instagram"].pop("isAiGenerated", None)
+                post = acc.buf.create_post(inp)
             st["targets"][tgt] = {"id": post.get("id"), "channel": ch["id"], "service": platform, "status": post.get("status"),
                                   "dueAt": post.get("dueAt") or inp["dueAt"], "planned": at.isoformat(), "created": NOW.isoformat(timespec="seconds")}
-            log(f"{slug} {tgt}: handed to Buffer, goes out {when.astimezone(at.tzinfo).strftime('%a %d %b %H:%M')} (id {post.get('id')})")
+            log(f"{slug} {tgt}: handed to Buffer, goes out {when.astimezone(at.tzinfo).strftime('%a %d %b %H:%M')} (id {post.get('id')})"
+                + (", with the AI label" if labelled else ", WITHOUT the AI label" if platform == "instagram" else ""))
         except (BufferError, requests.RequestException, RuntimeError) as e:
             st["targets"][tgt] = {"error": str(e)[:600], "tries": done.get("tries", 0) + 1, "at": NOW.isoformat(timespec="seconds")}
             log(f"{slug} {tgt}: FAILED: {str(e)[:300]}")
