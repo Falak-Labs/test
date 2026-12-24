@@ -2,16 +2,53 @@
  "lesson": "98",
  "dialect": "ma",
  "file": "yallah-say-ma-ep98.mp4",
- "ok": false,
- "problems": [
-  "12 voice takes are missing: ma98/h1, ma98/p01t, ma98/p02t, ma98/p03t, ma98/p04t, ma98/p05t, ma98/o1, kids98/p01k ..."
- ],
+ "ok": true,
+ "problems": [],
  "steps": {
   "script": {
    "seconds": 0.0,
    "says": [
     "14 beats, 7 voice lines, 151 characters"
    ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "page /home/runner/work/test/test/out/ma98/page theme ma stickers door running speech thumbs_up"
+   ]
+  },
+  "sound": {
+   "seconds": 2.0,
+   "says": [
+    "duration 0:30.47 (914 frames) | 11 shots, 14 beats | -14.0 LUFS, peak 0.645",
+    "quiz None | hard word None | end card 22.0 | word parts (s): none (no hard word)"
+   ]
+  },
+  "picture": {
+   "seconds": 44.5,
+   "pieces": 2,
+   "at_once": 4,
+   "frames_per_second": 20.5
+  },
+  "join": {
+   "seconds": 0.1,
+   "says": []
+  },
+  "mux": {
+   "seconds": 16.1,
+   "says": []
+  },
+  "takes": {
+   "seconds": 1.2,
+   "says": [
+    "ok   o2      at   27.55s len 1.19s  match 0.945  (take offset +0.03s)",
+    "ok   o3      at   28.94s len 0.62s  match 0.993  (take offset +0.01s)",
+    "below 0.9: none"
+   ]
+  },
+  "frames": {
+   "seconds": 2.0,
+   "says": []
   }
  },
  "voice_lines": {
@@ -31,5 +68,42 @@
    "characters": 22
   }
  },
- "seconds": 0.0
+ "frames": 914,
+ "duration": 30.4667,
+ "sha256": {
+  "page/script.js": "773b780fbd6f8eeaefc712e6d34672843ad04ed9c0b582d053606311f7a424e9",
+  "page/tl.js": "5407a9e739668fba6da785955890345315b18a8b8c9711a4cb28989a7fa7b197",
+  "final.wav": "10c510250f0805322e3535d99cf74b482675cf4a628c8e005b3d990ce7fc3a9d",
+  "yallah-say-ma-ep98.mp4": "4b66e70c974bed7e6da5137cac7e71a0e77215b6c7548016ce9bceb620e9e496"
+ },
+ "video": {
+  "size": 11541753,
+  "frames": 914,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 30.466,
+  "audio_rate": "48000"
+ },
+ "takes_below_0.9": "none",
+ "sheet_times": [
+  1.6,
+  5.57,
+  8.53,
+  10.63,
+  12.21,
+  13.97,
+  16.13,
+  18.09,
+  19.65,
+  21.28,
+  23.6,
+  29.97
+ ],
+ "made_with": {
+  "python": "3.13.18",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "playwright": "Version 1.63.0"
+ },
+ "seconds": 66.7
 }
