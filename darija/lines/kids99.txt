@@ -1,0 +1,7 @@
+# Yallah Say, episode 99: the pupils' English lines that both dialects share (hard word: Can you speak more slowly, please?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Can you speak... more slowly... please?
+L | p02k | Can you speak more slowly, please?
+A | p03k | Can you speak more slowly, please?
+L | p04k | Slower, please!
+A | p05k | Sure, no problem.

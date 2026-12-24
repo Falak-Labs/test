@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Where is the exit",
+ "word": {
+  "full": "Where is the exit, please?",
+  "parts": [
+   "Where is",
+   "the exit,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Where is the exit, please?",
+   "A",
+   "fe:door",
+   {
+    "tts": "Where is... the exit... please?"
+   }
+  ],
+  [
+   "Where is the exit, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Where is the exit, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "The exit, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Straight ahead.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Fin lmakhraj? Kifach tsewwel?",
+    "فين المخرج؟ كيفاش تسوّل؟",
+    "Lost for the exit? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فين المخرج؟",
+   "Where is the exit, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فين كاين المخرج عافاك؟",
+  "title": "كيفاش تقول «فين المخرج» بالإنجليزية؟ #8 🇲🇦",
+  "o1": "الجّاية رقم تسعة: كيفاش تقول «تكلم شوية أبطأ». تابْعنا!",
+  "endQ": "الجاية #9: أبطأ"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Wen lmakhrej? Kif bitis2al?",
+    "وين المخرج؟ كيف بتسأل؟",
+    "Lost for the exit? How do you ask?"
+   ]
+  ],
+  "board": [
+   "وين المخرج؟",
+   "Where is the exit, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "وين المخرج لو سمحت؟",
+  "title": "كيف بتحكي «وين المخرج» بالإنجليزي؟ #8 🇵🇸",
+  "o1": "الجاية رقم تسعة: كيف بتقول «احكي أبطأ شوي». تابْعونا!",
+  "endQ": "الجاية #9: أبطأ"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 8
+ }
+}

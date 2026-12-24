@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Asking for a receipt",
+ "word": {
+  "full": "Can I have a receipt, please?",
+  "parts": [
+   "Can I have",
+   "a receipt,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I have a receipt, please?",
+   "A",
+   "fe:plate",
+   {
+    "tts": "Can I have... a receipt... please?"
+   }
+  ],
+  [
+   "Can I have a receipt, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I have a receipt, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "A receipt, please!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Here you go.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti recu? Kifach tsewwel?",
+    "بغيتي ريسيّو؟ كيفاش تسوّل؟",
+    "Want a receipt? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن ريسيت؟",
+   "Can I have a receipt, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "ممكن تعطيني الريسيت عافاك؟",
+  "title": "كيفاش تقول «ممكن ريسيت» بالإنجليزية؟ #7 🇲🇦",
+  "o1": "الجّاية رقم تمنية: كيفاش تقول «فين المخرج». تابْعنا!",
+  "endQ": "الجاية #8: المخرج"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Biddak recu? Kif bitis2al?",
+    "بدّك إيصال؟ كيف بتسأل؟",
+    "Want a receipt? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن إيصال؟",
+   "Can I have a receipt, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن تعطيني الإيصال لو سمحت؟",
+  "title": "كيف بتحكي «ممكن إيصال» بالإنجليزي؟ #7 🇵🇸",
+  "o1": "الجاية رقم تمنية: كيف بتقول «وين المخرج». تابْعونا!",
+  "endQ": "الجاية #8: المخرج"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 7
+ }
+}
