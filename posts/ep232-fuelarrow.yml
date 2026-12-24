@@ -12,6 +12,7 @@ studio: 1
 en:
   at:
     default: "2026-12-25T16:30:00Z"    # 08:30 PT Fri Dec 25
+    youtube: "2026-12-25T23:30:00Z"    # 15:30 PT: English YouTube only (lead, Dec 24: the 08:30 PT Short got under 100 views on 4 of the last 5 days; test, judged Dec 30)
     tiktok: "2026-12-25T18:30:00Z"     # 10:30 PT
   title: "The tiny arrow on your fuel gauge points to your gas cap ⛽ Hidden feature #1"
   text: |
