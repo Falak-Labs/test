@@ -1,0 +1,39 @@
+episode: 233
+date: 2026-12-25
+video:
+  en: media/ep233-planedoor-en.mp4
+  ar: media/ep233-planedoor-ar.mp4
+# "What if you try to open a plane door in flight? #3" (What-if series, decoded engine, kit/decoded/builds/planedoor).
+# Hub midday run of Dec 24. EN 42.1 s, AR 42.6 s. Facts: airliner plug doors open inward and are pushed into their frame by cabin
+# pressure (AirlineRatings: cabin about 10 psi at 8,000 ft); about 8 psi on a standard door is about 20,000 lb (our arithmetic). Fri Dec 25 midday slots.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-25T19:00:00Z"    # 11:00 PT Fri Dec 25
+    tiktok: "2026-12-25T21:00:00Z"     # 13:00 PT
+  title: "What if you try to open a plane door in flight? #3 ✈️"
+  text: |
+    What if you try to open a plane door in flight? ✈️
+    The cabin pressure pushes the door hard into its frame.
+    Would you still try? 👇
+  next: "Follow for part 4, the next what-if."
+  seo: "What if you try to open a plane door in flight: the cabin pressure pushes the plug door into its frame. What-if series part 3."
+  tags:
+    tiktok: "#howitsmade #plane #aviation #whatif"
+    instagram: "#howitsmade #plane #aviation #whatif"
+    youtube: "#howitsmade #plane #aviation"
+ar:
+  at:
+    default: "2026-12-25T15:00:00Z"    # 07:00 PT Fri Dec 25 (Studio)
+  title: "وش يصير لو حاولت تفتح باب الطيارة وهي طايرة؟ #3 ✈️"
+  text: |
+    وش يصير لو حاولت تفتح باب الطيارة وهي طايرة؟ ✈️
+    ضغط الهوا داخل الطيارة يدفع الباب على الإطار بقوّة.
+    تبي تجرّب؟ 👇
+  next: "تابعنا عشان الجزء 4."
+  seo: "وش يصير لو حاولت تفتح باب الطيارة وهي طايرة: ضغط الهوا يدفع باب السدّادة على الإطار. سلسلة وش يصير لو، الجزء 3."
+  tags:
+    tiktok: "#كيف_ينصنع #طيارات #طيران #وش_يصير_لو"
+    instagram: "#كيف_ينصنع #طيارات #طيران #وش_يصير_لو"
+    youtube: "#كيف_ينصنع #طيارات #طيران"
