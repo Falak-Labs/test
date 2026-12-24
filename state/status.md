@@ -1,4 +1,4 @@
-# Post status 2026-12-24T11:45:50+00:00
+# Post status 2026-12-24T13:23:09+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -493,27 +493,27 @@
 | ep203-letter | en.instagram | not created |  |  |
 | ep203-letter | en.tiktok | sent |  | 2026-12-16T00:01:55.477Z https://www.tiktok.com/@congratsengineer/video/7719685008029519118?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | ar.instagram | not created |  |  |
-| ep204-carwash | ar.tiktok | sent |  | 2026-12-20T18:32:26.040Z https://tiktok.com/@kef.tenbeni/video/7721455556271066382 |
+| ep204-carwash | ar.tiktok | sent |  | 2026-12-20T18:32:26.040Z https://www.tiktok.com/@kef.tenbeni/video/7721455556271066382?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep204-carwash | en.instagram | not created |  |  |
 | ep204-carwash | en.tiktok | sent |  | 2026-12-16T02:01:28.837Z https://www.tiktok.com/@congratsengineer/video/7719715951289077006?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | ar.instagram | not created |  |  |
-| ep205-sodacan | ar.tiktok | sent |  | 2026-12-20T21:32:26.476Z https://tiktok.com/@kef.tenbeni/video/7721501754088541453 |
+| ep205-sodacan | ar.tiktok | sent |  | 2026-12-20T21:32:26.476Z https://www.tiktok.com/@kef.tenbeni/video/7721501754088541453?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep205-sodacan | en.instagram | not created |  |  |
 | ep205-sodacan | en.tiktok | sent |  | 2026-12-16T04:01:24.952Z https://www.tiktok.com/@congratsengineer/video/7719746881793887502?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | ar.instagram | not created |  |  |
-| ep206-race2 | ar.tiktok | sent |  | 2026-12-21T00:32:33.501Z https://tiktok.com/@kef.tenbeni/video/7721548190369025294 |
+| ep206-race2 | ar.tiktok | sent |  | 2026-12-21T00:32:33.501Z https://www.tiktok.com/@kef.tenbeni/video/7721548190369025294?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep206-race2 | en.instagram | not created |  |  |
 | ep206-race2 | en.tiktok | sent |  | 2026-12-17T01:02:56.083Z https://www.tiktok.com/@congratsengineer/video/7720071646324739342?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep207-race3 | ar.instagram | not created |  |  |
-| ep207-race3 | ar.tiktok | sent |  | 2026-12-21T03:31:35.829Z https://tiktok.com/@kef.tenbeni/video/7721594607758232845 |
+| ep207-race3 | ar.tiktok | sent |  | 2026-12-21T03:31:35.829Z https://www.tiktok.com/@kef.tenbeni/video/7721594607758232845?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep207-race3 | en.instagram | not created |  |  |
 | ep207-race3 | en.tiktok | sent |  | 2026-12-17T03:02:22.749Z https://www.tiktok.com/@congratsengineer/video/7720102481740549390?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep208-race4 | ar.instagram | not created |  |  |
-| ep208-race4 | ar.tiktok | sent |  | 2026-12-21T06:31:16.429Z https://tiktok.com/@kef.tenbeni/video/7721640801700302093 |
+| ep208-race4 | ar.tiktok | sent |  | 2026-12-21T06:31:16.429Z https://www.tiktok.com/@kef.tenbeni/video/7721640801700302093?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep208-race4 | en.instagram | not created |  |  |
 | ep208-race4 | en.tiktok | sent |  | 2026-12-17T05:01:46.980Z https://www.tiktok.com/@congratsengineer/video/7720133379584199949?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep209-race5 | ar.instagram | not created |  |  |
-| ep209-race5 | ar.tiktok | sent |  | 2026-12-21T09:31:21.171Z https://tiktok.com/@kef.tenbeni/video/7721687318058339597 |
+| ep209-race5 | ar.tiktok | sent |  | 2026-12-21T09:31:21.171Z https://www.tiktok.com/@kef.tenbeni/video/7721687318058339597?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep209-race5 | en.instagram | not created |  |  |
 | ep209-race5 | en.tiktok | sent |  | 2026-12-18T01:02:49.311Z https://www.tiktok.com/@congratsengineer/video/7720442792454933791?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep21-cruise | ar.instagram | sent |  | 2026-11-12T17:02:19.579Z https://www.instagram.com/reel/Dfpi2MoIo2n/ |
@@ -531,7 +531,7 @@
 | ep211-race7 | en.instagram | not created |  |  |
 | ep211-race7 | en.tiktok | sent |  | 2026-12-18T05:01:17.179Z https://www.tiktok.com/@congratsengineer/video/7720504439764798733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep212-bridge | ar.instagram | not created |  |  |
-| ep212-bridge | ar.tiktok | sent |  | 2026-12-21T21:32:53.936Z https://tiktok.com/@kef.tenbeni/video/7721873017491459342 |
+| ep212-bridge | ar.tiktok | sent |  | 2026-12-21T21:32:53.936Z https://www.tiktok.com/@kef.tenbeni/video/7721873017491459342?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep212-bridge | en.instagram | not created |  |  |
 | ep212-bridge | en.tiktok | sent |  | 2026-12-19T01:01:39.250Z https://www.tiktok.com/@congratsengineer/video/7720813755931577613?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep213-blueprint | ar.instagram | not created |  |  |
@@ -583,9 +583,9 @@
 | ep223-snowglobe | ar.instagram | not created |  |  |
 | ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
 | ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://tiktok.com/@congratsengineer/video/7722250153284947213 |
-| ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://tiktok.com/@kef.tenbeni/video/7722383084775066894 |
+| ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://www.tiktok.com/@kef.tenbeni/video/7722383084775066894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://tiktok.com/@congratsengineer/video/7722250171739802894 |
-| ep225-giftwrap | ar.tiktok | sent |  | 2026-12-24T11:04:35.027Z https://tiktok.com/@kef.tenbeni/video/7722824488156433677 |
+| ep225-giftwrap | ar.tiktok | sent |  | 2026-12-24T11:04:35.027Z https://www.tiktok.com/@kef.tenbeni/video/7722824488156433677?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://tiktok.com/@congratsengineer/video/7722669507541519629 |
 | ep226-slinky | ar.tiktok | scheduled |  | 2026-12-24T14:30:00.000Z |
 | ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
@@ -926,7 +926,7 @@
 | ep90-pen | en.instagram | sent |  | 2026-11-26T11:06:07.122Z https://www.instagram.com/reel/DgM8_7fprjC/ |
 | ep90-pen | en.tiktok | sent |  | 2026-11-26T11:03:24.955Z https://www.tiktok.com/@congratsengineer/video/7712433617896525069?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep900-xmaslights | ar.instagram | not created |  |  |
-| ep900-xmaslights | ar.tiktok | sent |  | 2026-12-21T09:34:26.560Z https://tiktok.com/@kef.tenbeni/video/7721688114061708557 |
+| ep900-xmaslights | ar.tiktok | sent |  | 2026-12-21T09:34:26.560Z https://www.tiktok.com/@kef.tenbeni/video/7721688114061708557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep900-xmaslights | en.instagram | not created |  |  |
 | ep900-xmaslights | en.tiktok | sent |  | 2026-12-21T02:30:58.507Z https://tiktok.com/@congratsengineer/video/7721578970763758862 |
 | ep91-arch | ar.instagram | sent |  | 2026-11-26T22:31:34.012Z https://www.instagram.com/reel/DgOLrBrSWFK/ |
