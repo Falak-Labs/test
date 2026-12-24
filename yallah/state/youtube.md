@@ -205,6 +205,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Dec 23 itself has no lessons: the daily run slipped a day. From Dec 24 the run is one fixed daily task (5:07 PM PT).
 
 ## Day 33 — Thu Dec 24 2026 (series #7-#9: receipt 97, exit 98, slower 99; Shorts only)
-- ma-97 Rtw1dv3gySI 5:00 AM PT · ma-98 O_1TRa07hzY 10:30 AM · ma-99 9Lguko1HoJk 1:30 PM
+- ma-97 Rtw1dv3gySI 5:00 AM PT · ma-98 O_1TRa07hzY 10:30 AM · ma-99 gMrPTexIYP4 1:30 PM
 - pa-97 8MQZKXFSpX8 3:30 AM PT · pa-98 N3Fb-SEXuVc 8:00 AM · pa-99 TPwl1DPk76A 11:00 AM
 - All 6 confirmed for Dec 24 at the planned times. Dec 22 (lessons 94-96) Studio ids are logged above in the Dec 23 section.
+- ma-99 was replaced on Dec 23, 8:42 PM PT (growth lead): the card showed a Palestinian phrase ("ممكن تحكي أبطأ؟") on the Morocco
+  channel. The corrected video ("ممكن تهضر بشوية؟", same voice) is gMrPTexIYP4, scheduled Dec 24 1:30 PM PT. The first upload
+  9Lguko1HoJk is set to Private and has no schedule (not deleted; do not publish it).
