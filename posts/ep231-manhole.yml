@@ -1,0 +1,41 @@
+episode: 231
+date: 2026-12-25
+video:
+  en: media/ep231-manhole-en.mp4
+  ar: media/ep231-manhole-ar.mp4
+# "Why is a manhole cover round? #12" (Why series, decoded engine, kit/decoded/builds/manhole). Hub midday run of Dec 24.
+# EN 28.6 s, AR 32.1 s. Facts: a circle is the same width in every direction; a square cover can fall in if inserted diagonally
+# (Mental Floss, citing Larry Scheckel); covers weigh about 200-300 lb (Live Science). Fri Dec 25 midday slots.
+# Arabic TikTok allowed for this video (playbook section 3: video A only).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-25T14:00:00Z"    # 06:00 PT Fri Dec 25
+    tiktok: "2026-12-25T16:00:00Z"     # 08:00 PT
+  title: "Why is a manhole cover round? #12 🕳️"
+  text: |
+    Why is a manhole cover round? 🕳️
+    A round lid can never fall through its own hole, however you turn it.
+    Would you have guessed it? 👇
+  next: "Follow for part 13, the next why."
+  seo: "Why is a manhole cover round: a circle is the same width in every direction, so the lid can never fall through its own hole. Why series part 12."
+  tags:
+    tiktok: "#howitsmade #manhole #engineering #whyisit"
+    instagram: "#howitsmade #manhole #engineering #whyisit"
+    youtube: "#howitsmade #manhole #engineering"
+ar:
+  at:
+    default: "2026-12-25T08:00:00Z"    # 00:00 PT Fri Dec 25 (Studio)
+    tiktok: "2026-12-25T11:00:00Z"     # 03:00 PT
+  title: "ليش غطا البالوعة دايري؟ #12 🕳️"
+  text: |
+    ليش غطا البالوعة دايري؟ 🕳️
+    الغطا الدايري ما يقدر يوقع داخل فتحته، مهما لفّيته.
+    تتوقع ليش؟ 👇
+  next: "تابعنا عشان الجزء 13."
+  seo: "ليش غطا البالوعة دايري: الدايرة عرضها واحد من أي اتجاه، فالغطا ما يوقع داخل فتحته. سلسلة ليش، الجزء 12."
+  tags:
+    tiktok: "#كيف_ينصنع #بالوعة #هندسة #ليش"
+    instagram: "#كيف_ينصنع #بالوعة #هندسة #ليش"
+    youtube: "#كيف_ينصنع #بالوعة #هندسة"

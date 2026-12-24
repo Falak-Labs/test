@@ -1,0 +1,40 @@
+episode: 232
+date: 2026-12-25
+video:
+  en: media/ep232-fuelarrow-en.mp4
+  ar: media/ep232-fuelarrow-ar.mp4
+# "The tiny arrow on your fuel gauge points to your gas cap ⛽ Hidden feature #1" (test slot B, decoded engine, kit/decoded/builds/fuelarrow).
+# Hub midday run of Dec 24. EN 21.4 s, AR 25.4 s. Facts (lead's model, checked in two places): the triangle by the fuel gauge
+# points to the fuel door side; Jim Moylan at Ford asked for it in April 1986 (Ford 1989 models). Fri Dec 25 midday slots.
+# Arabic TikTok held (playbook section 3: only video A goes to Arabic TikTok).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-25T16:30:00Z"    # 08:30 PT Fri Dec 25
+    tiktok: "2026-12-25T18:30:00Z"     # 10:30 PT
+  title: "The tiny arrow on your fuel gauge points to your gas cap ⛽ Hidden feature #1"
+  text: |
+    The tiny arrow on your fuel gauge points to your gas cap. ⛽
+    Next time you drive a car you don't know, look there first.
+    Did you know it? 👇
+  next: "Follow for hidden feature 2."
+  seo: "Hidden feature: the small arrow by the fuel gauge shows which side the fuel door is on. Hidden feature series part 1."
+  tags:
+    tiktok: "#howitsmade #fuel #cars #hiddenfeature"
+    instagram: "#howitsmade #fuel #cars #hiddenfeature"
+    youtube: "#howitsmade #fuel #cars"
+ar:
+  at:
+    default: "2026-12-25T12:00:00Z"    # 04:00 PT Fri Dec 25 (Studio)
+  title: "السهم الصغير جنب علامة البنزين يعلّمك وين فتحة التانكي ⛽ ميزة مخفية #1"
+  text: |
+    السهم الصغير جنب علامة البنزين يعلّمك وين فتحة التانكي. ⛽
+    أول ما تسوق سيارة ما تعرفها، طالع هنا.
+    تعرف هالميزة؟ 👇
+  next: "تابعنا عشان ميزة مخفية 2."
+  seo: "ميزة مخفية: السهم الصغير جنب عداد البنزين يقولك وين فتحة التانكي. سلسلة ميزة مخفية، الجزء 1."
+  tags:
+    tiktok: "#كيف_ينصنع #سيارات #ميزة_مخفية #ليش"
+    instagram: "#كيف_ينصنع #سيارات #ميزة_مخفية #ليش"
+    youtube: "#كيف_ينصنع #سيارات #ميزة_مخفية"
