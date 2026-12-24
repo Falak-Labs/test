@@ -1,4 +1,4 @@
-# Post status 2026-12-24T17:01:02+00:00
+# Post status 2026-12-24T19:00:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -582,14 +582,16 @@
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://www.tiktok.com/@congratsengineer/video/7721988875928866062?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep223-snowglobe | ar.instagram | not created |  |  |
 | ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
+| ep223-snowglobe | en.instagram | not created |  |  |
 | ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://www.tiktok.com/@congratsengineer/video/7722250153284947213?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep224-cookie | ar.instagram | not created |  |  |
 | ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://www.tiktok.com/@kef.tenbeni/video/7722383084775066894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://www.tiktok.com/@congratsengineer/video/7722250171739802894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep225-giftwrap | ar.tiktok | sent |  | 2026-12-24T11:04:35.027Z https://www.tiktok.com/@kef.tenbeni/video/7722824488156433677?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://www.tiktok.com/@congratsengineer/video/7722669507541519629?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep226-slinky | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T14:30:00.000Z |
-| ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
-| ep227-popsicle | ar.tiktok | scheduled |  | 2026-12-24T18:00:00.000Z |
+| ep226-slinky | en.tiktok | sent |  | 2026-12-24T18:32:12.958Z https://tiktok.com/@congratsengineer/video/7722939938001489165 |
+| ep227-popsicle | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T18:00:00.000Z |
 | ep227-popsicle | en.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
 | ep228-paperbag | ar.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
 | ep228-paperbag | en.tiktok | scheduled |  | 2026-12-24T23:30:00.000Z |
