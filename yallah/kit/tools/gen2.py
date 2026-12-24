@@ -75,8 +75,11 @@ def dialect_problems(EP):
             text = v[0] if isinstance(v, list) and v else v if isinstance(v, str) else ""
             out += [f'{loc}.{field}: "{w}" is not {name}. Use: {banned[w]}' for w in _words(text) if w in banned]
     m, p = (EP.get("ma") or {}).get("board"), (EP.get("pa") or {}).get("board")
-    if isinstance(m, list) and isinstance(p, list) and m and p and len(_words(m[0])) > 1 and _words(m[0]) == _words(p[0]):
-        out.append("ma.board and pa.board are the same words, so one was copied from the other. Write each in its own dialect.")
+    if (isinstance(m, list) and isinstance(p, list) and m and p and len(_words(m[0])) > 1 and _words(m[0]) == _words(p[0])
+            and not EP.get("same_board")):
+        out.append("ma.board and pa.board are the same words, so one was copied from the other. Write each in its own dialect. "
+                   "Only when Moroccans and Palestinians really say it with the very same words (like صباح الخير), "
+                   'add  "same_board": "<why>"  to the lesson file.')
     return out
 
 
