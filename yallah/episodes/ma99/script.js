@@ -1,7 +1,7 @@
-window.SCRIPT={"theme":"ma","ep":"99","L":{"lang":"Darija","TAB":"DARIJA","think":"شنو هي بالإنجليزية؟","quizAr":"نعاودو!","quizSub":"N3awdou!  ·  Quick quiz","hardAr":"الكلمة الصعيبة","turnAr":"دورك! قولها بصوت عالي","endQ":"الجاية: #10","endWord":"جملة اليوم","cta":"كتبها فالتعليقات!","ctaEn":"Write the phrase in the comments!","follow":"تابعنا","sub":"باش تتعلم كل نهار","handle":"@YallahSayMa","ask":"كيفاش تقول بالإنجليزية؟","meanAr":"المعنى: ممكن تحكي أبطأ شوي عافاك؟","endEq":"ممكن تحكي أبطأ شوي عافاك؟"},
+window.SCRIPT={"theme":"ma","ep":"99","L":{"lang":"Darija","TAB":"DARIJA","think":"شنو هي بالإنجليزية؟","quizAr":"نعاودو!","quizSub":"N3awdou!  ·  Quick quiz","hardAr":"الكلمة الصعيبة","turnAr":"دورك! قولها بصوت عالي","endQ":"الجاية: #10","endWord":"جملة اليوم","cta":"كتبها فالتعليقات!","ctaEn":"Write the phrase in the comments!","follow":"تابعنا","sub":"باش تتعلم كل نهار","handle":"@YallahSayMa","ask":"كيفاش تقول بالإنجليزية؟","meanAr":"المعنى: واش ممكن تهضر بشوية عافاك؟","endEq":"واش ممكن تهضر بشوية عافاك؟"},
 "kids":[{"name":"Adam","look":"boy"},{"name":"Lina","look":"girl"},{"name":"Yassine","look":"boy2"},{"name":"Imane","look":"girl2"},{"name":"Mehdi","look":"boy3"},{"name":"Kenza","look":"girl3"}],
 "open":"quiz",
-"word":{"full":"Can you speak more slowly, please?","parts":["Can you speak","more slowly,","please?"],"say":["Can you speak","more slowly,","please?"],"tts":["Can you speak","more slowly,","please?"],"ah":["","",""],"joint":" ","sent":{"en":"Can you speak more slowly, please?","hot":[],"dz":"ممكن تحكي أبطأ شوي عافاك؟","ar":"ممكن تحكي أبطأ شوي عافاك؟"}},
+"word":{"full":"Can you speak more slowly, please?","parts":["Can you speak","more slowly,","please?"],"say":["Can you speak","more slowly,","please?"],"tts":["Can you speak","more slowly,","please?"],"ah":["","",""],"joint":" ","sent":{"en":"Can you speak more slowly, please?","hot":[],"dz":"واش ممكن تهضر بشوية عافاك؟","ar":"واش ممكن تهضر بشوية عافاك؟"}},
 "phrases":[
 {"dz":"Goul m3aya b-chwiya:","ar":"قُول معايا بشْوِيّة:","en":"Can you speak more slowly, please?","who":"A","icon":"fe:speech"},
 {"dz":"Daba b-zzerba!","ar":"دابا بالزّربة!","en":"Can you speak more slowly, please?","who":"L","icon":"fe:running"},
@@ -10,7 +10,7 @@ window.SCRIPT={"theme":"ma","ep":"99","L":{"lang":"Darija","TAB":"DARIJA","think
 {"dz":"Ghadi yjawbek:","ar":"غادي يجاوْبك:","en":"Sure, no problem.","who":"A","icon":"fe:thumbs_up"}
 ],
 "beats":[
-{"id":"h1","sp":"T","shot":"T","p":-1,"dz":"Hdar bchwiya? Kifach tsewwel?","ar":"هضّر بشويّة؟ كيفاش تسوّل؟","gl":"Speaking too fast? How do you ask?","board":["ممكن تحكي أبطأ؟","Can you speak more slowly, please?"],"pre":0.25,"fx":"ding"},
+{"id":"h1","sp":"T","shot":"T","p":-1,"dz":"Hdar bchwiya? Kifach tsewwel?","ar":"هضّر بشويّة؟ كيفاش تسوّل؟","gl":"Speaking too fast? How do you ask?","board":["ممكن تهضر بشوية؟","Can you speak more slowly, please?"],"pre":0.25,"fx":"ding"},
 {"id":"p01t","sp":"T","shot":"T","p":0,"dz":"Goul m3aya b-chwiya:","ar":"قُول معايا بشْوِيّة:","pre":0.3},
 {"id":"p01k","sp":"A","shot":"K","p":0,"en":"Can you speak more slowly, please?","fx":"ding","pre":0.3,"lead":0.22,"post":0.25},
 {"id":"p02t","sp":"T","shot":"T","p":1,"dz":"Daba b-zzerba!","ar":"دابا بالزّربة!","pre":0.3},

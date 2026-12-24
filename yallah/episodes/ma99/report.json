@@ -18,28 +18,28 @@
    ]
   },
   "sound": {
-   "seconds": 2.5,
+   "seconds": 2.4,
    "says": [
     "duration 0:31.43 (943 frames) | 11 shots, 14 beats | -14.0 LUFS, peak 0.642",
     "quiz None | hard word None | end card 25.0 | word parts (s): none (no hard word)"
    ]
   },
   "picture": {
-   "seconds": 65.2,
+   "seconds": 70.8,
    "pieces": 2,
    "at_once": 4,
-   "frames_per_second": 14.5
+   "frames_per_second": 13.3
   },
   "join": {
    "seconds": 0.1,
    "says": []
   },
   "mux": {
-   "seconds": 30.7,
+   "seconds": 27.1,
    "says": []
   },
   "takes": {
-   "seconds": 1.9,
+   "seconds": 1.8,
    "says": [
     "ok   o2      at   28.51s len 1.19s  match 0.945  (take offset +0.03s)",
     "ok   o3      at   29.90s len 0.62s  match 0.993  (take offset +0.01s)",
@@ -47,7 +47,7 @@
    ]
   },
   "frames": {
-   "seconds": 2.9,
+   "seconds": 3.1,
    "says": []
   }
  },
@@ -71,13 +71,13 @@
  "frames": 943,
  "duration": 31.4333,
  "sha256": {
-  "page/script.js": "eaff368212b6dd72242e833efde9a5b53e11e73fbde22db8147c284edf3eb5a8",
+  "page/script.js": "379f99778502b9a6e53eece84caad6b370222d7f7824cb83e7c2e901c01c8e6a",
   "page/tl.js": "a9f5cd5ccaa65185305940fba17d2cf4abd886693af2993e645a3831dc84b12f",
-  "final.wav": "8b0301a6295732a1ca5ccef61340552624327b8602e7c884dc82b1b3c94f6153",
-  "yallah-say-ma-ep99.mp4": "13eab9c3c07e744a1f096db7e9855ee729240a2a0d06be93bda67bc3ed5108a8"
+  "final.wav": "6cb3fc27b6814d3ea865c377375bd4b17a2214e89c5f105248667db8f25adc93",
+  "yallah-say-ma-ep99.mp4": "d21aafb1724b02b55bedcf8b332aa91cf89a9157ce45f08a3787d20145bd7361"
  },
  "video": {
-  "size": 11470494,
+  "size": 11512239,
   "frames": 943,
   "width": 1080,
   "height": 1920,
@@ -105,5 +105,5 @@
   "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
   "playwright": "Version 1.63.0"
  },
- "seconds": 104.4
+ "seconds": 106.4
 }
