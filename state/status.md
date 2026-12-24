@@ -1,4 +1,4 @@
-# Post status 2026-12-24T13:23:09+00:00
+# Post status 2026-12-24T16:36:48+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -545,7 +545,7 @@
 | ep215-bubblewrap | ar.instagram | not created |  |  |
 | ep215-bubblewrap | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-21T18:30:00.000Z |
 | ep215-bubblewrap | en.instagram | not created |  |  |
-| ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://tiktok.com/@congratsengineer/video/7721532670244621581 |
+| ep215-bubblewrap | en.tiktok | sent |  | 2026-12-20T23:32:13.227Z https://www.tiktok.com/@congratsengineer/video/7721532670244621581?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep216-playdoh | ar.instagram | not created |  |  |
 | ep216-playdoh | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T06:30:00.000Z |
 | ep216-playdoh | en.instagram | not created |  |  |
@@ -561,7 +561,7 @@
 | ep219-candycane | ar.instagram | not created |  |  |
 | ep219-candycane | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T15:30:00.000Z |
 | ep219-candycane | en.instagram | not created |  |  |
-| ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://tiktok.com/@congratsengineer/video/7721563502242024718 |
+| ep219-candycane | en.tiktok | sent |  | 2026-12-21T01:31:56.947Z https://www.tiktok.com/@congratsengineer/video/7721563502242024718?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.instagram | sent |  | 2026-11-12T19:03:37.733Z https://www.instagram.com/reel/DfpwtAPC_lH/ |
 | ep22-datacenter | ar.tiktok | sent |  | 2026-11-12T19:02:51.637Z https://www.tiktok.com/@kef.tenbeni/video/7707362217875787021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep22-datacenter | ar.youtube | sent |  | 2026-11-12T19:01:52.056Z https://www.youtube.com/shorts/ASZ-gewifFk |
@@ -575,19 +575,19 @@
 | ep221-saddlechip | ar.instagram | not created |  |  |
 | ep221-saddlechip | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T21:30:00.000Z |
 | ep221-saddlechip | en.instagram | not created |  |  |
-| ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
+| ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://www.tiktok.com/@congratsengineer/video/7721625316849929485?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep222-toothpaste | ar.instagram | not created |  |  |
 | ep222-toothpaste | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T00:30:00.000Z |
 | ep222-toothpaste | en.instagram | not created |  |  |
-| ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
+| ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://www.tiktok.com/@congratsengineer/video/7721988875928866062?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep223-snowglobe | ar.instagram | not created |  |  |
 | ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
-| ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://tiktok.com/@congratsengineer/video/7722250153284947213 |
+| ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://www.tiktok.com/@congratsengineer/video/7722250153284947213?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://www.tiktok.com/@kef.tenbeni/video/7722383084775066894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://tiktok.com/@congratsengineer/video/7722250171739802894 |
+| ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://www.tiktok.com/@congratsengineer/video/7722250171739802894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep225-giftwrap | ar.tiktok | sent |  | 2026-12-24T11:04:35.027Z https://www.tiktok.com/@kef.tenbeni/video/7722824488156433677?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://tiktok.com/@congratsengineer/video/7722669507541519629 |
-| ep226-slinky | ar.tiktok | scheduled |  | 2026-12-24T14:30:00.000Z |
+| ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://www.tiktok.com/@congratsengineer/video/7722669507541519629?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep226-slinky | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T14:30:00.000Z |
 | ep226-slinky | en.tiktok | scheduled |  | 2026-12-24T18:30:00.000Z |
 | ep227-popsicle | ar.tiktok | scheduled |  | 2026-12-24T18:00:00.000Z |
 | ep227-popsicle | en.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
@@ -928,7 +928,7 @@
 | ep900-xmaslights | ar.instagram | not created |  |  |
 | ep900-xmaslights | ar.tiktok | sent |  | 2026-12-21T09:34:26.560Z https://www.tiktok.com/@kef.tenbeni/video/7721688114061708557?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep900-xmaslights | en.instagram | not created |  |  |
-| ep900-xmaslights | en.tiktok | sent |  | 2026-12-21T02:30:58.507Z https://tiktok.com/@congratsengineer/video/7721578970763758862 |
+| ep900-xmaslights | en.tiktok | sent |  | 2026-12-21T02:30:58.507Z https://www.tiktok.com/@congratsengineer/video/7721578970763758862?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep91-arch | ar.instagram | sent |  | 2026-11-26T22:31:34.012Z https://www.instagram.com/reel/DgOLrBrSWFK/ |
 | ep91-arch | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-27T02:30:00.000Z |
 | ep91-arch | en.instagram | sent |  | 2026-11-26T18:32:45.318Z https://www.instagram.com/reel/DgNwTStBNd_/ |
