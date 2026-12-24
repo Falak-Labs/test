@@ -1,4 +1,4 @@
-# Post status 2026-12-24T02:38:36+00:00
+# Post status 2026-12-24T04:54:56+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -574,7 +574,9 @@
 | ep220-candome | en.tiktok | error | The media for this post hit some delays while processing. Please retry the post or reach out to support at hello@buffer.com so we can help. | 2026-12-21T03:30:00.000Z |
 | ep221-saddlechip | ar.instagram | not created |  |  |
 | ep221-saddlechip | ar.tiktok | error | Please update the media URL to be publicly accessible before retrying the post. | 2026-12-22T21:30:00.000Z |
+| ep221-saddlechip | en.instagram | not created |  |  |
 | ep221-saddlechip | en.tiktok | sent |  | 2026-12-21T05:30:52.286Z https://tiktok.com/@congratsengineer/video/7721625316849929485 |
+| ep222-toothpaste | ar.instagram | not created |  |  |
 | ep222-toothpaste | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T00:30:00.000Z |
 | ep222-toothpaste | en.tiktok | sent |  | 2026-12-22T05:01:33.996Z https://tiktok.com/@congratsengineer/video/7721988875928866062 |
 | ep223-snowglobe | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-23T03:30:00.000Z |
