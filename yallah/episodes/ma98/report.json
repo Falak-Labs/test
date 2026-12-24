@@ -1,0 +1,35 @@
+{
+ "lesson": "98",
+ "dialect": "ma",
+ "file": "yallah-say-ma-ep98.mp4",
+ "ok": false,
+ "problems": [
+  "12 voice takes are missing: ma98/h1, ma98/p01t, ma98/p02t, ma98/p03t, ma98/p04t, ma98/p05t, ma98/o1, kids98/p01k ..."
+ ],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "14 beats, 7 voice lines, 151 characters"
+   ]
+  }
+ },
+ "voice_lines": {
+  "own": {
+   "folder": "darija/voice/ma98",
+   "lines": 7,
+   "characters": 151
+  },
+  "kids": {
+   "folder": "darija/voice/kids98",
+   "lines": 5,
+   "characters": 115
+  },
+  "kidscommon": {
+   "folder": "darija/voice/kidscommon",
+   "lines": 2,
+   "characters": 22
+  }
+ },
+ "seconds": 0.0
+}
