@@ -1,4 +1,4 @@
-# Post status 2026-12-24T19:49:52+00:00
+# Post status 2026-12-24T22:51:21+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -592,8 +592,8 @@
 | ep226-slinky | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T14:30:00.000Z |
 | ep226-slinky | en.tiktok | sent |  | 2026-12-24T18:32:12.958Z https://tiktok.com/@congratsengineer/video/7722939938001489165 |
 | ep227-popsicle | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T18:00:00.000Z |
-| ep227-popsicle | en.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
-| ep228-paperbag | ar.tiktok | scheduled |  | 2026-12-24T21:00:00.000Z |
+| ep227-popsicle | en.tiktok | sent |  | 2026-12-24T21:03:48.357Z https://tiktok.com/@congratsengineer/video/7722978981162585357 |
+| ep228-paperbag | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T21:00:00.000Z |
 | ep228-paperbag | en.tiktok | scheduled |  | 2026-12-24T23:30:00.000Z |
 | ep229-tincan | en.tiktok | scheduled |  | 2026-12-25T02:00:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
