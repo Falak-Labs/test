@@ -32,6 +32,15 @@
    "created": "2026-12-24T04:42:36+00:00",
    "replaced": "6b2c7f0fa67e7d5caa653554",
    "video_tag": "v2"
+  },
+  "pa.instagram": {
+   "id": "18117130037185201",
+   "service": "instagram",
+   "via": "meta-api",
+   "link": "https://www.instagram.com/reel/DhV53pmRH-1/",
+   "planned": "2026-12-24T21:00:00+02:00",
+   "created": "2026-12-24T19:00:22+00:00",
+   "status": "published"
   }
  }
 }
