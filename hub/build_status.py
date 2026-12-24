@@ -637,6 +637,21 @@ def parse_count(text):
 # ---------------------------------------------------------------- Instagram numbers from Meta (needs IG_ACCOUNTS)
 
 IG_MEDIA_LIMIT = 12                                # how many of an account's newest posts are read
+# How a reel was watched, in Meta's own names, asked for in a call of its own (see instagram_stats). The first list is
+# tried first; the second leaves out what Meta still marks as "in development", for an account that is refused it.
+IG_WATCHED = (("saves", "saved"), ("shares", "shares"), ("watch_avg", "ig_reels_avg_watch_time"),
+              ("skip_rate", "reels_skip_rate"))
+IG_WATCHED_SURE = IG_WATCHED[:3]
+
+
+def instagram_recent(media):
+    """An account's listed posts as the numbers file shows them. How a reel was watched (IG_WATCHED: saves, shares,
+    watch_avg as Meta gives the average watch time, skip_rate) is there only where Meta gave it, so a reader can tell
+    "not given" from zero."""
+    return [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"), "reach": m.get("reach"),
+             "likes": m.get("likes"), "comments": m.get("comments"), "title": m.get("title") or "",
+             **{key: m[key] for key, _ in IG_WATCHED if m.get(key) is not None}}
+            for m in media]
 
 
 def instagram_stats(handles):
@@ -683,7 +698,7 @@ def instagram_stats(handles):
             except RuntimeError as e:
                 row["media_note"] = str(e)[:160]
         if media is not None:
-            row["media"] = []
+            row["media"], by_id = [], {}
             for m in media:
                 ins = {d.get("name"): (d.get("values") or [{}])[0].get("value")
                        for d in ((m.get("insights") or {}).get("data") or [])}
@@ -691,6 +706,30 @@ def instagram_stats(handles):
                                      "likes": m.get("like_count"), "comments": m.get("comments_count"),
                                      "views": ins.get("views"), "reach": ins.get("reach"),
                                      "title": " ".join(str(m.get("caption") or "").split())[:80]})
+                if m.get("id") is not None:
+                    by_id[str(m["id"])] = row["media"][-1]
+            # How each reel was watched (saves, shares, average watch time, the share that skipped in the first 3
+            # seconds). Asked for apart from the list above, and only when that list came with its views: a metric
+            # that Meta refuses here can then never cost the views, the reach or the proof that a due post went out.
+            if any(m.get("views") is not None for m in row["media"]):
+                for wanted in (IG_WATCHED, IG_WATCHED_SURE):
+                    try:
+                        more = ig_secret.graph(creds, "GET", f"{i}/media", token=tok, limit=IG_MEDIA_LIMIT,
+                                               fields="id,insights.metric(" + ",".join(n for _, n in wanted) + ")"
+                                               ).get("data", [])
+                    except RuntimeError as e:
+                        row["watched_note"] = str(e)[:160]
+                        continue
+                    for m in more:
+                        ins = {d.get("name"): (d.get("values") or [{}])[0].get("value")
+                               for d in ((m.get("insights") or {}).get("data") or [])}
+                        post = by_id.get(str(m.get("id")))
+                        if post is None:
+                            continue
+                        for key, name in wanted:
+                            if isinstance(ins.get(name), (int, float)):
+                                post[key] = ins[name]
+                    break                          # a note left by the first try says why the short list was used
         out[h.lower()] = row
     return out
 
@@ -1672,10 +1711,9 @@ def main():
                 apply_instagram_media(a, [parse_time(m["at"]) for m in media],
                                       len(row.get("media") or []) < IG_MEDIA_LIMIT)
                 # every listed post, not only a few: the day's numbers (views_summary) are counted from this list
-                a["recent"] = [{"at": iso(parse_time(m["at"])), "link": m.get("link"), "views": m.get("views"),
-                                "reach": m.get("reach"), "likes": m.get("likes"), "comments": m.get("comments"),
-                                "title": m.get("title") or ""}
-                               for m in media]
+                a["recent"] = instagram_recent(media)
+                if row.get("watched_note"):        # why a watch number is missing (Meta's answer, masked)
+                    a["watched_note"] = row["watched_note"]
                 views = [m["views"] for m in media if m.get("views") is not None]
                 if views:
                     a["recent_views"], a["recent_videos"] = sum(views), len(views)
