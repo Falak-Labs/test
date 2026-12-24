@@ -145,9 +145,11 @@ one JSON:
   start of the caption). A platform lists 8 to 15 videos per account, so an account that posts more than that in
   a day is counted short;
 - the pace, for every account that is on it. What the hub asks of an account in a day is in `projects.yml`
-  (`hub: pace`; today `short: 3` for Shorts, reels and TikTok videos on every account and `long: 2` for long videos
-  on every YouTube channel, from Ahmad's words of Dec 15 2026: "All accounts should be posting 3 shorts / reels + 2
-  longs video"), and a project names in its `project.yml` the first whole day its accounts are on it (`pace_from`:
+  (`hub: pace`; today `short: 3` for Shorts, reels and TikTok videos on every account, from Ahmad's words of Dec 15
+  2026: "All accounts should be posting 3 shorts / reels + 2 longs video". Until Dec 24 2026 it also held `long: 2`
+  for long videos on every YouTube channel; the growth lead, who sets the pace since Ahmad's "You decide how many
+  videos and how long" of Dec 20, stopped long videos and took that kind out, so no long-video row or warning is
+  made), and a project names in its `project.yml` the first whole day its accounts are on it (`pace_from`:
   one day, or one for each platform). Each account row then holds `pace`: per kind what a day asks (`per_day`), what
   the last 48 hours ask (`want`) and what the platform's own list shows as out in those hours (`got`, or `at_least`
   when the list does not reach back that far: YouTube's feeds hold 15 videos, Instagram is asked for 12 posts, and

@@ -9,7 +9,11 @@ hub:
   # long = long videos on every YouTube channel. Ahmad, Dec 15 2026: "All accounts should be posting 3 shorts / reels +
   # 2 longs video" (read as: a day). The dashboard counts each account's last 48 hours against it, from the day that
   # the account's project names in its project.yml (pace_from); hub/README.md says how.
-  pace: {short: 3, long: 2}
+  # Dec 24 2026 (growth lead): no pace for long videos any more, so `long` is left out. Ahmad, Dec 20 2026: "You decide
+  # how many videos and how long"; the lead stopped long videos that day (each got 0 to 3 views). Until then this
+  # line was {short: 3, long: 2}. Put `long: N` back if long videos return. The lead's pace per account, where it is
+  # lower than 3 a day, is in /mnt/project-files/growth/playbook/ (the dashboard cannot hold a pace per account yet).
+  pace: {short: 3}
   models:
     build: claude-fable-5-2 (max effort)       # designing and building the hub
     agents: claude-sonnet-5-5 (medium effort)  # every agent that runs: hub, lead agents, workers
