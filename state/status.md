@@ -1,4 +1,4 @@
-# Post status 2026-12-24T22:51:21+00:00
+# Post status 2026-12-25T00:26:06+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -594,7 +594,7 @@
 | ep227-popsicle | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T18:00:00.000Z |
 | ep227-popsicle | en.tiktok | sent |  | 2026-12-24T21:03:48.357Z https://tiktok.com/@congratsengineer/video/7722978981162585357 |
 | ep228-paperbag | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T21:00:00.000Z |
-| ep228-paperbag | en.tiktok | scheduled |  | 2026-12-24T23:30:00.000Z |
+| ep228-paperbag | en.tiktok | sent |  | 2026-12-24T23:31:16.588Z https://tiktok.com/@congratsengineer/video/7723016976825617678 |
 | ep229-tincan | en.tiktok | scheduled |  | 2026-12-25T02:00:00.000Z |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
