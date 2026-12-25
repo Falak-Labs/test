@@ -1,4 +1,4 @@
-# Post status 2026-12-25T14:13:42+00:00
+# Post status 2026-12-25T15:53:03+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -594,7 +594,9 @@
 | ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://www.tiktok.com/@congratsengineer/video/7722669507541519629?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep226-slinky | ar.instagram | not created |  |  |
 | ep226-slinky | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T14:30:00.000Z |
+| ep226-slinky | en.instagram | not created |  |  |
 | ep226-slinky | en.tiktok | sent |  | 2026-12-24T18:32:12.958Z https://tiktok.com/@congratsengineer/video/7722939938001489165 |
+| ep227-popsicle | ar.instagram | not created |  |  |
 | ep227-popsicle | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T18:00:00.000Z |
 | ep227-popsicle | en.tiktok | sent |  | 2026-12-24T21:03:48.357Z https://tiktok.com/@congratsengineer/video/7722978981162585357 |
 | ep228-paperbag | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T21:00:00.000Z |
