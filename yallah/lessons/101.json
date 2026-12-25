@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Is this seat free",
+ "word": {
+  "full": "Is this seat free, please?",
+  "parts": [
+   "Is this seat",
+   "free,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Is this seat free, please?",
+   "A",
+   "fe:chair",
+   {
+    "tts": "Is this seat... free... please?"
+   }
+  ],
+  [
+   "Is this seat free, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Is this seat free, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Is it free?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Yes, it is.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach had lkursi khawi? Kifach tsewwel?",
+    "وَاش هَاد الْكُرْسِي خَاوِي؟ كِيفَاش تْسَوّل؟",
+    "Is this seat free? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش هاد الكرسي خاوي؟",
+   "Is this seat free, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش هاد الكرسي خاوي عافاك؟",
+  "title": "كيفاش تقول «واش الكرسي خاوي» بالإنجليزية؟ #11 🇲🇦",
+  "o1": "الجّاية رقم تنعاش: فين نشري كارط سيم. تابْعنا!",
+  "endQ": "الجاية #12: كارط سيم"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Fi kursi fadi? Kif bitis2al?",
+    "في كُرْسِي فَاضِي؟ كيف بِتْسَأل؟",
+    "Is this seat free? How do you ask?"
+   ]
+  ],
+  "board": [
+   "هل هالكرسي فاضي؟",
+   "Is this seat free, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "هل هالكرسي فاضي لو سمحت؟",
+  "title": "كيف بتحكي «هل هالكرسي فاضي» بالإنجليزي؟ #11 🇵🇸",
+  "o1": "الجاية رقم تنعاش: كيف بتقول «وين بشتري شريحة». تابْعونا!",
+  "endQ": "الجاية #12: الشريحة"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 11
+ }
+}

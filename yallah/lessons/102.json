@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Buying a SIM card",
+ "word": {
+  "full": "Where can I buy a SIM card?",
+  "parts": [
+   "Where can I",
+   "buy a SIM",
+   "card?"
+  ]
+ },
+ "en": [
+  [
+   "Where can I buy a SIM card?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Where can I... buy a SIM... card?"
+   }
+  ],
+  [
+   "Where can I buy a SIM card?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Where can I buy a SIM card?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "A SIM card?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Right over there.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Fin nqder nchri karet sim? Kifach tsewwel?",
+    "فِين نَقْدَر نَشْرِي كَارْط سِيم؟ كِيفَاش تْسَوّل؟",
+    "Need a SIM card? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فين نشري كارط سيم؟",
+   "Where can I buy a SIM card?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فين نقدر نشري كارط سيم عافاك؟",
+  "title": "كيفاش تقول «فين نشري كارط سيم» بالإنجليزية؟ #12 🇲🇦",
+  "o1": "الجّاية رقم تلتاشر: تابْعنا باش ما تفوتكش!",
+  "endQ": "الجاية: #13"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Wen bdi ashtari shareeha? Kif bitis2al?",
+    "وِين بِدّي أِشْتَري شَرِيحَة؟ كِيف بِتْسَأل؟",
+    "Need a SIM card? How do you ask?"
+   ]
+  ],
+  "board": [
+   "وين بدي أشتري شريحة؟",
+   "Where can I buy a SIM card?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "وين بقدر أشتري شريحة لو سمحت؟",
+  "title": "كيف بتحكي «وين بشتري شريحة» بالإنجليزي؟ #12 🇵🇸",
+  "o1": "تابْعونا عشان ما تفوتكم الحلقة رقم تلاتاشر!",
+  "endQ": "الجاية: #13"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 12
+ }
+}
