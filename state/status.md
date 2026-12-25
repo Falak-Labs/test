@@ -1,4 +1,4 @@
-# Post status 2026-12-25T02:59:37+00:00
+# Post status 2026-12-25T05:13:49+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -604,7 +604,7 @@
 | ep23-desal | en.instagram | sent |  | 2026-11-13T00:04:15.370Z https://www.instagram.com/reel/DfqS9BBBik4/ |
 | ep23-desal | en.tiktok | sent |  | 2026-11-13T00:02:53.514Z https://www.tiktok.com/@congratsengineer/video/7707439328452021518?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | en.youtube | sent |  | 2026-11-13T00:01:04.202Z https://www.youtube.com/shorts/WZa91FYM6oY |
-| ep230-elevator | en.tiktok | scheduled |  | 2026-12-25T04:30:00.000Z |
+| ep230-elevator | en.tiktok | sent |  | 2026-12-25T04:31:03.174Z https://tiktok.com/@congratsengineer/video/7723094251793321229 |
 | ep231-manhole | ar.tiktok | scheduled |  | 2026-12-25T11:00:00.000Z |
 | ep231-manhole | en.tiktok | scheduled |  | 2026-12-25T16:00:00.000Z |
 | ep232-fuelarrow | en.tiktok | scheduled |  | 2026-12-25T18:30:00.000Z |

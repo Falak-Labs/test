@@ -4,10 +4,12 @@
    "id": "6b2c268cee91708c6ecac2ae",
    "channel": "6af2d49862b70b94b0df5758",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-25T04:30:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-23T19:46:34+00:00"
+   "created": "2026-12-23T19:46:34+00:00",
+   "link": "https://tiktok.com/@congratsengineer/video/7723094251793321229",
+   "sentAt": "2026-12-25T04:31:03.174Z"
   }
  }
 }
