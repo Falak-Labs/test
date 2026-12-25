@@ -457,8 +457,10 @@ def count_backlog(b, cfg, langs, accounts, evs):
             if lang not in ep or number < first:
                 continue
             e = evs.get((slug, lang, platform)) or {}
-            if e.get("raw") in ("sent", "scheduled", "publishing") or e.get("id"):
-                continue                       # out already, or still with Buffer (the poster never posts it twice)
+            if e.get("raw") in ("sent", "scheduled", "publishing", "skipped") or e.get("id"):
+                # out already, or still with Buffer (the poster never posts it twice), or skipped by hand: ig.py's
+                # pending() leaves such a reel out since Dec 25 2026, and removing the entry puts it back
+                continue
             if not in_repo((ep.get("video") or {}).get(lang) if isinstance(ep.get("video"), dict) else None):
                 continue
             due = fixed_time(ep, platform, lang) or parse_time(ep.get("date")) or NOW
