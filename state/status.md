@@ -1,4 +1,4 @@
-# Post status 2026-12-25T17:27:21+00:00
+# Post status 2026-12-25T19:44:56+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -611,8 +611,12 @@
 | ep230-elevator | en.tiktok | sent |  | 2026-12-25T04:31:03.174Z https://tiktok.com/@congratsengineer/video/7723094251793321229 |
 | ep231-manhole | ar.tiktok | sent |  | 2026-12-25T11:02:31.418Z https://tiktok.com/@kef.tenbeni/video/7723194988711906573 |
 | ep231-manhole | en.tiktok | sent |  | 2026-12-25T16:03:49.210Z https://tiktok.com/@congratsengineer/video/7723272645822795022 |
-| ep232-fuelarrow | en.tiktok | scheduled |  | 2026-12-25T18:30:00.000Z |
+| ep232-fuelarrow | en.tiktok | sent |  | 2026-12-25T18:32:07.167Z https://tiktok.com/@congratsengineer/video/7723310855923731725 |
 | ep233-planedoor | en.tiktok | scheduled |  | 2026-12-25T21:00:00.000Z |
+| ep234-tyres | ar.tiktok | scheduled |  | 2026-12-26T20:00:00.000Z |
+| ep234-tyres | en.tiktok | scheduled |  | 2026-12-26T16:00:00.000Z |
+| ep235-heelock | en.tiktok | scheduled |  | 2026-12-26T18:30:00.000Z |
+| ep236-flush | en.tiktok | scheduled |  | 2026-12-26T21:00:00.000Z |
 | ep24-nuclear | ar.instagram | sent |  | 2026-11-13T17:04:23.508Z https://www.instagram.com/reel/DfsH5d9TrwE/ |
 | ep24-nuclear | ar.tiktok | sent |  | 2026-11-14T06:01:14.337Z https://www.tiktok.com/@kef.tenbeni/video/7707902946935115021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep24-nuclear | ar.youtube | sent |  | 2026-11-13T17:02:49.559Z https://www.youtube.com/shorts/XyFgXUUBNJo |

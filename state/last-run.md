@@ -1,4 +1,4 @@
-# Last posting run 2026-12-25T17:27:03+00:00
+# Last posting run 2026-12-25T19:39:50+00:00
 
 - en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
 - ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
@@ -453,5 +453,18 @@
 - ep233-planedoor en.youtube: on hold in posts/ep233-planedoor.yml
 - ep233-planedoor ar.youtube: on hold in posts/ep233-planedoor.yml
 - ep233-planedoor ar.tiktok: on hold in posts/ep233-planedoor.yml
-- en: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 2 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ep234-tyres en.youtube: on hold in posts/ep234-tyres.yml
+-   note: GitHub Pages is not serving media/ep234-tyres-en.mp4; using the raw GitHub link
+- ep234-tyres en.tiktok: scheduled (Sat 26 Dec 16:00 UTC) id 6b2ec77c6a8dfd2bf7e8956d, with the AI label
+- ep234-tyres ar.youtube: on hold in posts/ep234-tyres.yml
+- ep234-tyres ar.tiktok: scheduled (Sat 26 Dec 20:00 UTC) id 6b2ec7a72b0a871074f24fac, with the AI label
+- ep235-heelock en.youtube: on hold in posts/ep235-heelock.yml
+- ep235-heelock en.tiktok: scheduled (Sat 26 Dec 18:30 UTC) id 6b2ec7a89150bd720a6045fb, with the AI label
+- ep235-heelock ar.youtube: on hold in posts/ep235-heelock.yml
+- ep235-heelock ar.tiktok: on hold in posts/ep235-heelock.yml
+- ep236-flush en.youtube: on hold in posts/ep236-flush.yml
+- ep236-flush en.tiktok: scheduled (Sat 26 Dec 21:00 UTC) id 6b2ec7aa1190b2fe84b8661a, with the AI label
+- ep236-flush ar.youtube: on hold in posts/ep236-flush.yml
+- ep236-flush ar.tiktok: on hold in posts/ep236-flush.yml
+- en: 7 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
