@@ -1,0 +1,38 @@
+episode: 236
+date: 2026-12-26
+video:
+  en: media/ep236-flush-en.mp4
+  ar: media/ep236-flush-ar.mp4
+# "What if the whole city flushes the toilet at the same second? #4" (What-if series, decoded engine, kit/decoded/builds/flush).
+# Hub midday run of Dec 25. EN 39.3 s, AR 41.4 s (recorded voice pace, VOICE_SPEED 1.0, so the gate's 38-50 s holds).
+# Facts: a flush refills the tank and drops the mains pressure; water towers lose pressure on the top floors first; sewers and
+# plants are built for peak hours (Live Science, NBC, HowStuffWorks on simultaneous flushes). Sat Dec 26 late midday slots.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-26T19:00:00Z"    # 11:00 PT
+    tiktok: "2026-12-26T21:00:00Z"     # 13:00 PT
+  title: "What if the whole city flushes the toilet at the same second? #4 🚽"
+  text: |
+    What if the whole city flushes the toilet at the same second? 🚽
+    Send this to the friend who wants to test it.
+  next: "Follow for part 5, the next what-if."
+  seo: "What if the whole city flushes at once: the pressure drops and the top-floor shower goes cold. What-if series part 4."
+  tags:
+    tiktok: "#howitsmade #whatif #water #city"
+    instagram: "#howitsmade #whatif #water #city"
+    youtube: "#howitsmade #whatif #water"
+ar:
+  at:
+    default: "2026-12-26T18:00:00Z"    # 10:00 PT (Studio)
+  title: "وش يصير لو كل أهل المدينة سحبوا السيفون بنفس الثانية؟ #4 🚽"
+  text: |
+    وش يصير لو كل أهل المدينة سحبوا السيفون بنفس الثانية؟ 🚽
+    ارسلها لصاحبك اللي دايم يبي يجرّب الأشياء الغريبة.
+  next: "تابعنا عشان الجزء 5."
+  seo: "وش يصير لو كل أهل المدينة سحبوا السيفون بنفس الثانية: الضغط ينزل والدش الأخير يبرد. سلسلة وش يصير لو، الجزء 4."
+  tags:
+    tiktok: "#كيف_ينصنع #ماء #وش_يصير_لو #مدينة"
+    instagram: "#كيف_ينصنع #ماء #وش_يصير_لو #مدينة"
+    youtube: "#كيف_ينصنع #ماء #وش_يصير_لو"

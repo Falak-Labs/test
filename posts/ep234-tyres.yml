@@ -1,0 +1,38 @@
+episode: 234
+date: 2026-12-26
+video:
+  en: media/ep234-tyres-en.mp4
+  ar: media/ep234-tyres-ar.mp4
+# "Why are car tyres black? #13" (Why series, decoded engine, kit/decoded/builds/tyres). Hub midday run of Dec 25.
+# EN 28.8 s, AR 31.7 s. Facts: natural rubber is milky white; carbon black is added for strength and UV protection (Motor1, ANSI).
+# Sat Dec 26 midday slots. Arabic TikTok is this video only (playbook section 3).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-26T14:00:00Z"    # 06:00 PT Sat Dec 26
+    tiktok: "2026-12-26T16:00:00Z"     # 08:00 PT
+  title: "Why are car tyres black? #13 ⚫"
+  text: |
+    Why are car tyres black? ⚫
+    Send this to the friend who always asks why about cars.
+  next: "Follow for Why #14."
+  seo: "Why are car tyres black: carbon black makes the rubber tougher and protects it from the sun. Why series part 13."
+  tags:
+    tiktok: "#howitsmade #tyres #cars #whyseries"
+    instagram: "#howitsmade #tyres #cars #whyseries"
+    youtube: "#howitsmade #tyres #cars"
+ar:
+  at:
+    default: "2026-12-26T12:00:00Z"    # 04:00 PT Sat Dec 26 (Studio)
+    tiktok: "2026-12-26T20:00:00Z"     # 12:00 PT
+  title: "ليش إطارات السيارة سودا؟ #13 ⚫"
+  text: |
+    ليش إطارات السيارة سودا؟ ⚫
+    ارسلها للي دايم يسأل ليش عن السيارات.
+  next: "تابعنا عشان ليش #14."
+  seo: "ليش إطارات السيارة سودا: الكربون الأسود يقوّي المطاط ويحميه من الشمس. سلسلة ليش، الجزء 13."
+  tags:
+    tiktok: "#كيف_ينصنع #سيارات #إطارات #ليش"
+    instagram: "#كيف_ينصنع #سيارات #إطارات #ليش"
+    youtube: "#كيف_ينصنع #سيارات #إطارات"
