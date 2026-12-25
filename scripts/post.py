@@ -353,32 +353,42 @@ def main():
     queued, limit = queued_counts(files), int(cfg.get("queue_limit") or 0)
     burst_slots = {}
     held = set()
-    accounts = {}
+    keys, accounts, refused = {}, {}, set()
     for lang, var in cfg["keys"].items():
         key = os.environ.get(var, "").strip()
-        if not key:
+        if key:
+            keys[lang] = key
+        else:
             log(f"{lang}: no Buffer key yet (secret {var}) - its posts wait")
-            continue
-        try:
-            accounts[lang] = Account(key, lang)
-            log(f"{lang}: Buffer channels: " + ", ".join(f"{s} ({c['displayName'] or c['name']})"
-                                                        for s, c in accounts[lang].channels.items()))
-        except BufferError as e:
-            log(f"{lang}: Buffer error: {e}")
+
+    def account(lang):
+        """The language's Buffer account, opened at the first post of this run that is ready to hand over; None when
+        Buffer refuses it. Opening costs 2 API requests (the account's channels). Until Dec 25 2026 every run opened
+        both accounts first, also the 11 runs a day with nothing new: 22 requests a day per account, of the 100 a
+        day that Buffer's allowance (3,000 per 30 days) gives."""
+        if lang not in accounts and lang not in refused:
+            try:
+                accounts[lang] = Account(keys[lang], lang)
+                log(f"{lang}: Buffer channels: " + ", ".join(f"{s} ({c['displayName'] or c['name']})"
+                                                            for s, c in accounts[lang].channels.items()))
+            except (BufferError, requests.RequestException) as e:
+                refused.add(lang)
+                log(f"{lang}: Buffer error: {str(e)[:300]}")
+        return accounts.get(lang)
+
     for fn in sorted(files, key=first_due):
         ep = load_yaml(os.path.join(ROOT, "posts", fn))
         slug = fn[:-4]
         st = load_state(slug)
         now_targets = set(ep.get("now") or [])
         for lang in ("en", "ar"):
-            if lang not in accounts or lang not in ep:
+            if lang not in keys or lang not in ep:
                 continue
             if (cfg.get("hold") or {}).get(lang) and not set(ep.get("now") or []) & {f"{lang}.{p}" for p in PLATFORMS}:
                 if lang not in held:
                     log(f"{lang}: on hold in config.yml - nothing is posted for this language")
                     held.add(lang)
                 continue
-            acc = accounts[lang]
             video = ep["video"].get(lang)
             for platform in PLATFORMS:
                 tgt = f"{lang}.{platform}"
@@ -395,16 +405,19 @@ def main():
                 if not video or not os.path.exists(os.path.join(ROOT, video)):
                     log(f"{slug} {tgt}: waiting for the video {video}")
                     break
-                ch, problem = acc.pick(cfg, lang, platform)
-                if not ch:
-                    log(f"{slug} {tgt}: {problem} - skipped")
-                    continue
                 if done.get("tries", 0) >= 3:
                     log(f"{slug} {tgt}: failed 3 times, not retrying (last error: {done.get('error')})")
                     continue
                 if limit and tgt not in now_targets and queued.get(tgt, 0) >= limit:
                     log(f"{slug} {tgt}: waits - {limit} posts already queued on this channel (Buffer's limit); "
                         "a later run adds it")
+                    continue
+                acc = account(lang)                         # only now: this target may really go to Buffer
+                if not acc:
+                    break                                   # Buffer refused the account in this run (logged once)
+                ch, problem = acc.pick(cfg, lang, platform)
+                if not ch:
+                    log(f"{slug} {tgt}: {problem} - skipped")
                     continue
                 text = caption_for(cfg, ep, lang, platform)
                 issues = check_post(platform, ep[lang].get("title", ""), text)
@@ -465,8 +478,12 @@ def main():
                                           "at": NOW.isoformat(timespec="seconds")}
                     log(f"{slug} {tgt}: FAILED: {str(e)[:300]}")
         save_state(slug, st)
-    for lang, acc in accounts.items():
-        log(f"{lang}: {acc.buf.calls} Buffer API requests this run; allowance left: {Buffer.quota.get(lang, 'not reported')}")
+    for lang in keys:
+        if lang in accounts:
+            log(f"{lang}: {accounts[lang].buf.calls} Buffer API requests this run; allowance left: "
+                f"{Buffer.quota.get(lang, 'not reported')}")
+        elif lang not in refused:
+            log(f"{lang}: nothing to hand over in this run, no Buffer API request")
     save_left()
     with open(os.path.join(ROOT, "state", "last-run.md"), "w", encoding="utf-8") as f:
         f.write(f"# Last posting run {NOW.isoformat(timespec='seconds')}\n\n" + "\n".join(f"- {m}" for m in LOG) + "\n")
