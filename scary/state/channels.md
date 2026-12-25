@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-25T10:55:12+00:00
+# Yallah Say Buffer channels, checked 2026-12-25T18:55:58+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -253,7 +253,7 @@
 - borley-p3-ar ar.tiktok: sent, sent 2026-12-02T20:07:08.028Z, https://www.tiktok.com/@thedarktoldmear/video/7714800459919150350
 - catacombs-ar ar.tiktok: sent, sent 2026-12-15T20:07:34.199Z, https://www.tiktok.com/@thedarktoldmear/video/7719624671620025613
 - chat-ar-pilot ar.tiktok: sent, sent 2026-12-16T18:47:13.945Z, https://www.tiktok.com/@thedarktoldmear/video/7719974719298063629
-- chat-babysit-ar ar.tiktok: scheduled, due 2026-12-25T17:30:16.000Z
+- chat-babysit-ar ar.tiktok: sent, sent 2026-12-25T17:33:59.744Z, https://tiktok.com/@thedarktoldmear/video/7723295960570416397
 - chat-beach-ar ar.tiktok: sent, sent 2026-12-22T20:07:25.327Z, https://tiktok.com/@thedarktoldmear/video/7722222066413423885
 - chat-building-ar ar.tiktok: sent, sent 2026-12-18T17:35:45.060Z, https://www.tiktok.com/@thedarktoldmear/video/7720698875807419661
 - chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://www.tiktok.com/@thedarktoldmear/video/7720661829961256205
@@ -269,7 +269,7 @@
 - chat-library-ar ar.tiktok: sent, sent 2026-12-21T20:08:50.124Z, https://www.tiktok.com/@thedarktoldmear/video/7721851622514494750
 - chat-nurse-ar ar.tiktok: sent, sent 2026-12-19T15:09:57.703Z, https://www.tiktok.com/@thedarktoldmear/video/7721032018506697998
 - chat-office-ar ar.tiktok: sent, sent 2026-12-18T20:09:03.617Z, https://www.tiktok.com/@thedarktoldmear/video/7720738095980645645
-- chat-recipe-ar ar.tiktok: scheduled, due 2026-12-25T15:02:19.000Z
+- chat-recipe-ar ar.tiktok: sent, sent 2026-12-25T15:09:15.347Z, https://tiktok.com/@thedarktoldmear/video/7723258666337471758
 - chat-road-ar ar.tiktok: sent, sent 2026-12-24T17:34:23.371Z, https://tiktok.com/@thedarktoldmear/video/7722925042144709901
 - chat-rule1-ar ar.tiktok: sent, sent 2026-12-22T15:10:02.615Z, https://tiktok.com/@thedarktoldmear/video/7722145670848662797
 - chat-taxi-ar ar.tiktok: sent, sent 2026-12-21T15:11:43.872Z, https://www.tiktok.com/@thedarktoldmear/video/7721775051388800269
