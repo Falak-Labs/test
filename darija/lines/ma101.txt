@@ -1,0 +1,9 @@
+# Yallah Say, episode 101 (ma): five phrases, quiz, hard word (Is this seat free, please?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | وَاش هَاد الْكُرْسِي خَاوِي؟ كِيفَاش تْسَوّل؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها!
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم تنعاش: فين نشري كارط سيم. تابْعنا!

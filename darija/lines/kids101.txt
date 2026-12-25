@@ -1,0 +1,7 @@
+# Yallah Say, episode 101: the pupils' English lines that both dialects share (hard word: Is this seat free, please?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Is this seat... free... please?
+L | p02k | Is this seat free, please?
+A | p03k | Is this seat free, please?
+L | p04k | Is it free?
+A | p05k | Yes, it is.

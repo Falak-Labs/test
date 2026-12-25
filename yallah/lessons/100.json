@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Table for two",
+ "word": {
+  "full": "Do you have a table for two, please?",
+  "parts": [
+   "Do you have",
+   "a table for two,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Do you have a table for two, please?",
+   "A",
+   "fe:chair",
+   {
+    "tts": "Do you have... a table for two... please?"
+   }
+  ],
+  [
+   "Do you have a table for two, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Do you have a table for two, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "A table for two!",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Yes, this way.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach 3ndkom tabla ljouj? Kifach tsewwel?",
+    "وَاش عِنْدْكُم طَابْلَة لْجُوج؟ كِيفَاش تْسَوّل؟",
+    "Want a table for two? How do you ask?"
+   ]
+  ],
+  "board": [
+   "عندكم طابلة لجوج؟",
+   "Do you have a table for two, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش عندكم طابلة لجوج عافاك؟",
+  "title": "كيفاش تقول «عندكم طابلة لجوج» بالإنجليزية؟ #10 🇲🇦",
+  "o1": "الجّاية رقم حداش: كيفاش تقول «واش هاد الكرسي خاوي». تابْعنا!",
+  "endQ": "الجاية #11: الكرسي"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Fi tawle l-itnein? Kif bitis2al?",
+    "في طَاوْلَة لِاثْنين؟ كيف بِتْسَأل؟",
+    "Want a table for two? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فيكم طاولة لاتنين؟",
+   "Do you have a table for two, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "فيكم طاولة لاتنين لو سمحت؟",
+  "title": "كيف بتحكي «فيكم طاولة لاتنين» بالإنجليزي؟ #10 🇵🇸",
+  "o1": "الجاية رقم حداش: كيف بتقول «هل هالكرسي فاضي». تابْعونا!",
+  "endQ": "الجاية #11: الكرسي"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 10
+ }
+}
