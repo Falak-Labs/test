@@ -28,6 +28,11 @@
    "link": "https://www.instagram.com/reel/DhX-XDSTN6j/",
    "sentAt": "2026-12-25T14:19:18+00:00",
    "dueAt": "2026-12-24T14:00:00+00:00"
+  },
+  "en.instagram": {
+   "via": "skipped-by-hand",
+   "status": "skipped",
+   "note": "Skipped by hand Dec 25 2026 (late English reel, the Instagram backlog; not deleted). Coordinator/card pick; the reel can be put back by removing this entry."
   }
  }
 }

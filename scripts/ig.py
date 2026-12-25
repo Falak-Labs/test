@@ -96,7 +96,7 @@ def pending(lang):
         if lang not in ep or int(ep.get("episode") or 0) < first:
             continue
         t = P.load_state(slug)["targets"].get(f"{lang}.instagram") or {}
-        if t.get("status") in ("sent", "scheduled", "publishing") or t.get("id"):
+        if t.get("status") in ("sent", "scheduled", "publishing", "skipped") or t.get("id"):
             continue                       # done directly, or still with Buffer (do not double-post)
         video = (ep.get("video") or {}).get(lang)
         if not video or not os.path.exists(os.path.join(ROOT, video)):

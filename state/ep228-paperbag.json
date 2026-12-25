@@ -19,6 +19,11 @@
    "dueAt": "2026-12-24T21:00:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-23T19:46:34+00:00"
+  },
+  "en.instagram": {
+   "via": "skipped-by-hand",
+   "status": "skipped",
+   "note": "Skipped by hand Dec 25 2026 (late English reel, the Instagram backlog; not deleted). Coordinator/card pick; the reel can be put back by removing this entry."
   }
  }
 }
