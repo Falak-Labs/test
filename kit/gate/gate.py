@@ -22,6 +22,7 @@ BANDS = {                                    # seconds (min, max) per project an
     ('dark', 'chat'): (26, 45), ('dark', 'rule'): (24, 40), ('dark', 'jinn'): (45, 75), ('dark', None): (24, 75),
     ('yallah', 'phrase'): (22, 40), ('yallah', 'wheel'): (28, 45), ('yallah', None): (22, 45),
 }
+WORDS_A_SECOND = {'en': 3.3, 'ar': 2.3}      # Build-It voices at the engine's pace 1.12 (Timothy, Mansour): words spoken per second
 MOVE = {'build-it': 3.0, 'dark': 0.8, 'yallah': 1.5}   # least change between the stills at 0.1, 1.0 and 2.0 s (a chat adds one bubble, a drawn scene moves the whole picture)
 LOG = os.environ.get('GATE_LOG') or '/mnt/project-files/growth/learn/gate-log.tsv'   # skipped when that folder is not there
 AR = re.compile(r'[\u0621-\u064A]')
@@ -44,6 +45,18 @@ def probe(path):
         n, _, d = (v.get('avg_frame_rate') or '0/1').partition('/')
         fps = float(n) / float(d or 1) if float(d or 1) else 0.0
     return v, a, dur, fps
+
+
+def label_check(path):
+    """Build-It: the engine (kit/decoded/decoded.py) measures every label of a render on the finished picture and
+    writes the result into the file itself (mp4 comment "labels=OK" or "labels=FAIL:<n>") and, with the details, next
+    to its render as <video>.safe.txt. Returns (verdict or None, detail lines)."""
+    out, _ = run(['ffprobe', '-v', 'error', '-show_entries', 'format_tags=comment', '-of', 'default=nw=1:nk=1', path])
+    m = re.search(r'labels=(OK|FAIL)', out)
+    rows = []
+    if os.path.isfile(path + '.safe.txt'):
+        rows = [x.strip() for x in open(path + '.safe.txt', encoding='utf-8') if x.strip() and x.strip() != 'OK']
+    return (m.group(1) if m else None), rows
 
 
 def gray(path, t, w=90, h=160):
@@ -131,6 +144,11 @@ def main():
     lo, hi = BANDS.get((a.project, a.kind), BANDS[(a.project, None)])
     lo = a.min if a.min is not None else lo; hi = a.max if a.max is not None else hi
     (ok if lo <= dur <= hi else fail)(f'length {dur:.1f} s (allowed {lo:g}-{hi:g} s for {a.project} {a.kind or "any"})')
+    if a.project == 'build-it' and dur and not lo <= dur <= hi:
+        wps = WORDS_A_SECOND['ar' if a.lang == 'ar' else 'en']      # measured on 26 builds at the engine's pace of 1.12
+        if dur < lo: print(f'      too short: add about {int((lo + 2 - dur) * wps) + 1} words to the script (one more step or number) and voice it again.')
+        else: print(f'      too long: cut about {int((dur - hi + 2) * wps) + 1} words from the script and voice it again.')
+        print("      Never change the voice pace to reach a length: VOICE_SPEED stays 1.12 (Ahmad's rule), the engine ignores a slower one.")
 
     # 2. sound
     lufs = tp = None
@@ -170,6 +188,13 @@ def main():
         times = [0.1, 1.0, 2.0, dur * 0.25, dur * 0.5, dur * 0.75, max(0, dur - 2.5), max(0, dur - 0.4)]
         out = a.video + '.gate.jpg'
         if sheet(a.video, times, out): print(f'LOOK  {out}  (yellow box = phone safe area; all text must be inside it)')
+        if a.project == 'build-it':
+            verdict, rows = label_check(a.video)
+            if verdict == 'FAIL' or rows:
+                for r in rows[:6]: print('      ' + r)
+                fail('a label leaves the phone safe area (x 60-940, y 220-1440): put it above the captions with slabel() or move it, and render again')
+            elif verdict == 'OK': ok('every label stays inside the phone safe area (measured by the engine on every frame)')
+            else: warn('no label check in this file (not rendered by the current kit/decoded/decoded.py): judge the labels on the picture')
         else: warn('Pillow missing: no picture written, check stills by hand')
 
     # 4. title

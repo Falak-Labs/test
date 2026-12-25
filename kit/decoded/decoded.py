@@ -24,6 +24,12 @@
 #             swiped away from the 4-5 s static FOLLOW card, and YouTube picked that card as the thumbnail.
 # SCREEN RULE: drawn coordinates are 1080x1920 BEFORE the camera; the camera zooms ~1.16-1.33 around (470, 1010), so put
 # labels at y 680-880 (they land under the captions), the hero object in x 120-780, y 860-1520. Captions sit at y 340.
+# A label ABOVE the captions (when the object fills the picture): slabel(t, txt, k, col). It is pinned to the finished
+# picture between the top of the phone safe area (y 220) and the captions. Never put a label() above y 680: it rides the
+# camera out of the safe area (the builds of Dec 24-25 2026 did, LAB_Y = 420; Arabic stood half above the line).
+# LABEL CHECK: every label() and slabel() of a render is measured on the finished picture. A label whose ink leaves the
+# safe area (x 60-940, y 220-1440) is printed after the render and written to <video>.mp4.safe.txt, and the verdict goes
+# into the video itself (mp4 comment "labels=OK" or "labels=FAIL"). The gate (kit/gate/gate.py) fails the video on it.
 import sys, math, random, os, subprocess, json, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -47,8 +53,13 @@ STORY = '--story' in sys.argv
 STILLS = [a for a in sys.argv[3:] if a != '--story']
 BDIR = os.path.dirname(os.path.abspath(BUILD)); SLUG = os.path.basename(BDIR)
 # Voice pace (Ahmad, Dec 20 2026: "make it speak a lil faster"): the mp3 is sped up by VOICE_SPEED with ffmpeg atempo
-# (pitch kept) and every word time is divided by it. Set VOICE_SPEED=1 in the environment to render at the recorded pace.
-VOICE_SPEED = float(os.environ.get('VOICE_SPEED', '1.12'))
+# (pitch kept) and every word time is divided by it. 1.12 is the FLOOR: the environment may ask for a faster pace, never
+# for a slower one (on Dec 25 2026 a run rendered at 1.0 to reach the gate's length). A video that comes out too short
+# needs more words in its script and a new voice take, not a slower voice.
+PACE_FLOOR = 1.12
+VOICE_SPEED = max(PACE_FLOOR, float(os.environ.get('VOICE_SPEED', PACE_FLOOR)))
+if 'VOICE_SPEED' in os.environ and float(os.environ['VOICE_SPEED']) < PACE_FLOOR:
+    print(f"VOICE_SPEED={os.environ['VOICE_SPEED']} is ignored: the voice never runs slower than {PACE_FLOOR} (Ahmad's rule)")
 _w = json.load(open(os.path.join(BDIR, f'{SLUG}-{LANG}.words.json')))
 _w = [[x[0], x[1] / VOICE_SPEED, x[2] / VOICE_SPEED] for x in _w]
 WORDS = [x[0] for x in _w]; ST = [x[1] for x in _w]; END = _w[-1][2]
@@ -150,6 +161,49 @@ def label(t: T, cx, cy, txt, k, col=(255, 214, 60), size=96, rot=0):
     if k <= 0: return
     pop = 1 + 0.35 * math.sin(min(1, k * 3) * math.pi) * (1 - min(1, k * 3)) if k < .34 else 1
     t.text(cx, cy, txt, int(size * min(1, k * 5) * pop) + 1, col + (255,), 9, rot=rot)
+    if k >= .34 and rot == 0:                       # settled: where does its ink stand on the finished picture?
+        f = F(BIG, (int(size) + 1) * S)
+        b = t.d.textbbox((cx * S - t.d.textlength(txt, font=f) / 2, cy * S - (int(size) + 1) * S * .62), txt, font=f)
+        safe_note(txt, to_screen(b[0] / S, b[1] / S) + to_screen(b[2] / S, b[3] / S))
+
+# ---------------------------------------------------------------- the camera, and text pinned to the finished picture
+SAFE = (60, 220, 940, 1440)                 # phone safe area on the finished 1080x1920 picture (Ahmad's screen rule)
+TOP_LABEL = (500, 278, 790, 90)             # slabel's place: centre x, centre y, widest ink, tallest ink (finished pixels)
+CAMZ = 1.2                                  # the camera's zoom for the frame being drawn; frame() sets it before the scene
+NOW_T = 0.0                                 # that frame's time in seconds
+SAFE_LOG = None                             # while a video renders: the file the label check writes to
+def _cam_y():
+    ch_ = H / CAMZ
+    return min(H - ch_ / 2, max(ch_ / 2, 1010))
+def to_screen(x, y):
+    """A drawn point -> where the camera puts it on the finished picture (for the frame being drawn)."""
+    return (W / 2 + (x - 470) * CAMZ, H / 2 + (y - _cam_y()) * CAMZ)
+def to_drawn(sx, sy):
+    """A point of the finished picture -> where to draw it before the camera (for the frame being drawn)."""
+    return (470 + (sx - W / 2) / CAMZ, _cam_y() + (sy - H / 2) / CAMZ)
+def safe_note(txt, box, slack=4):
+    """Remember a label whose ink (left, top, right, bottom on the finished picture) leaves the phone safe area."""
+    if SAFE_LOG and (box[0] < SAFE[0] - slack or box[1] < SAFE[1] - slack or box[2] > SAFE[2] + slack or box[3] > SAFE[3] + slack):
+        with open(SAFE_LOG, 'a', encoding='utf-8') as f:
+            f.write('\t'.join([f'{NOW_T:.2f}', txt] + [f'{v:.0f}' for v in box]) + '\n')
+def slabel(t: T, txt, k, col=(255, 214, 60), size=120, at=None):
+    """The chunky label ABOVE the captions, pinned to the finished picture: it does not ride the camera, so in every
+    frame it stays inside the phone safe area and clear of the captions (y 340 and below).
+    size = the wished font size in finished-picture pixels; the text is shrunk until its ink fits the band (Arabic with
+    tashkeel is taller than Latin capitals, so it comes out smaller). k = seconds since it appeared / 0.6, as for label().
+    at = (centre x, centre y, widest ink, tallest ink) on the finished picture, when the band of TOP_LABEL does not fit."""
+    if k <= 0: return
+    sx, sy, maxw, maxh = at or TOP_LABEL
+    b = t.d.textbbox((0, 0), txt, font=F(BIG, int(size)))                     # ink at the wished size, no outline
+    fit = min(1, maxw / max(1, b[2] - b[0]), maxh / max(1, b[3] - b[1]))
+    pop = 1 + 0.05 * math.sin(min(1, k * 3) * math.pi) if k < .34 else 1      # a small pop that stays inside the band
+    px = size * fit * min(1, k * 5) * pop                                     # font size on the finished picture, this frame
+    f = F(BIG, max(2, int(px / CAMZ * S)))                                    # the same before the camera, supersampled
+    b = t.d.textbbox((0, 0), txt, font=f)
+    dx, dy = to_drawn(sx, sy)
+    x0, y0 = dx * S - (b[0] + b[2]) / 2, dy * S - (b[1] + b[3]) / 2           # centred by its real ink box
+    t.d.text((x0, y0), txt, font=f, fill=col + (255,), stroke_width=max(2, int(px * 0.08 / CAMZ * S)), stroke_fill=OUT)
+    if k >= .34: safe_note(txt, to_screen((x0 + b[0]) / S, (y0 + b[1]) / S) + to_screen((x0 + b[2]) / S, (y0 + b[3]) / S))
 
 # ---------------------------------------------------------------- background (cozy workshop), drawn once per mat colour
 MATS = [(38, 150, 140), (112, 74, 176), (60, 78, 176), (214, 92, 72)]
@@ -300,16 +354,18 @@ def scene_at(tm):
         if SC[k] <= tm < SC[k + 1]: return k
     return len(SCENES) - 1
 def frame(fi):
+    global CAMZ, NOW_T
     tm = fi / FPS
     k = scene_at(tm); u = tm - SC[k]; D = SC[k + 1] - SC[k]
     mi = MATI[k]
     if mi not in BG: BG[mi] = make_bg(MATS[mi])
     img = BG[mi].copy(); t = T(img)
     random.seed(k * 1000 + fi)
+    # camera: punch-in at each cut, then a slow push. Known before the scene is drawn, so that slabel() and the label
+    # check can work on the finished picture (to_screen, to_drawn).
+    z = CAMZ = 1.16 + 0.07 * (u / max(D, 1)) + 0.10 * (1 - ease(u / 0.3)); NOW_T = tm
     SCENES[k](t, u, D)
     im = img.convert('RGB').reduce(S)
-    # camera: punch-in at each cut, then a slow push
-    z = 1.16 + 0.07 * (u / max(D, 1)) + 0.10 * (1 - ease(u / 0.3))
     cw, ch_ = W / z, H / z; cx = 470; cy = min(H - ch_ / 2, max(ch_ / 2, 1010))
     im = im.resize((W, H), Image.BILINEAR, box=(cx - cw / 2, cy - ch_ / 2, cx + cw / 2, cy + ch_ / 2))
     captions(im, tm)
@@ -343,11 +399,40 @@ def build_audio(path):
     a.put(0.0, v / max(1e-6, np.abs(v).max()) * 0.9)
     a.save(path)
 
+def safe_report(out=None):
+    """Sum up the label check: print it, and for a video write <out>.safe.txt ("OK", or one line per label) for the gate."""
+    rows = {}
+    if os.path.exists(SAFE_LOG):
+        for ln in open(SAFE_LOG, encoding='utf-8'):
+            tm, txt, l, t_, r, b = ln.rstrip('\n').split('\t')
+            e = rows.setdefault(txt, [0, float(tm), 1e9, 1e9, -1e9, -1e9])
+            e[0] += 1; e[1] = min(e[1], float(tm)); e[2] = min(e[2], float(l)); e[3] = min(e[3], float(t_))
+            e[4] = max(e[4], float(r)); e[5] = max(e[5], float(b))
+        os.remove(SAFE_LOG)
+    lines = [f'label "{txt}" leaves the phone safe area in {n} frame(s), first at {tm:.1f} s: ink x {l:.0f}-{r:.0f}, y {t_:.0f}-{b:.0f} '
+             f'(allowed x {SAFE[0]}-{SAFE[2]}, y {SAFE[1]}-{SAFE[3]})' for txt, (n, tm, l, t_, r, b) in rows.items()]
+    if out:
+        with open(out + '.safe.txt', 'w', encoding='utf-8') as f: f.write('\n'.join(lines) + '\n' if lines else 'OK\n')
+    for ln in lines: print('SAFE AREA:', ln)
+    if lines: print('SAFE AREA: FAIL. Put a label above the captions with slabel(), or move it, and render again.')
+    else: print('SAFE AREA: ok, every label that was drawn stays inside the phone safe area')
+    if out:                                 # the verdict travels inside the video, so the gate finds it wherever the file is copied
+        tmp = out + '.tag.mp4'
+        r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-c', 'copy', '-movflags', '+faststart',
+                            '-metadata', 'comment=labels=' + ('FAIL' if lines else 'OK'), tmp])
+        if r.returncode == 0 and os.path.getsize(tmp) > 1000: os.replace(tmp, out)
+        else:
+            print('SAFE AREA: the verdict could not be written into the video (the gate will only warn)')
+            if os.path.exists(tmp): os.remove(tmp)
+
 if __name__ == '__main__':
     os.makedirs('/home/user/draw', exist_ok=True)
     name = f'{SLUG}-{LANG}' + ('-story' if STORY else '')
+    SAFE_LOG = f'/home/user/draw/{name}.safe.log'
+    if os.path.exists(SAFE_LOG): os.remove(SAFE_LOG)
     if STILLS:
         for s in STILLS: Image.frombytes('RGB', (W, H), frame(int(float(s) * FPS))).save(f'/home/user/draw/{name}-{s}.png')
+        safe_report()
         sys.exit()
     out = f'/home/user/draw/{name}.mp4'; wav = f'/home/user/draw/{name}.wav'
     build_audio(wav)
@@ -356,4 +441,4 @@ if __name__ == '__main__':
         '-movflags', '+faststart', out], stdin=subprocess.PIPE)
     with Pool(4) as pool:
         for b in pool.imap(frame, range(int(DUR * FPS)), chunksize=6): pr.stdin.write(b)
-    pr.stdin.close(); pr.wait(); os.remove(wav); print('done', out, round(DUR, 2))
+    pr.stdin.close(); pr.wait(); os.remove(wav); safe_report(out); print('done', out, round(DUR, 2))

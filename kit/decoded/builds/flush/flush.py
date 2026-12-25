@@ -23,9 +23,9 @@ MATS = [0, 1]                               # 0 = neighbours' windows lit, 1 = b
 LAB_Y = 420
 
 def lab(t, cx, cy, txt, k, col=YEL, size=90, rot=0, maxw=740):
-    w = t.d.textlength(txt, font=F(BIG, size * S)) / S
-    if w > maxw: size = int(size * maxw / w)
-    label(t, cx, cy, txt, k, col, size, rot)
+    # The label above the captions is pinned to the finished picture (engine: slabel), inside the phone safe area.
+    # cx, cy, rot and maxw are not used any more: a label drawn at LAB_Y rode the camera above y 220.
+    slabel(t, txt, k, col, size * 1.2)
 def sfx(a):
     a.put(0.1, thud(0.3)); a.put(EVT['tank'], tick(0.2)); a.put(EVT['towers'], tick(0.2))
     a.put(EVT['sewer'], thud(0.2)); a.put(EVT['full'], tick(0.2)); a.put(EVT['twist'], ding(0.1))

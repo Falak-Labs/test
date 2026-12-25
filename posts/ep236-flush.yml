@@ -4,7 +4,9 @@ video:
   en: media/ep236-flush-en.mp4
   ar: media/ep236-flush-ar.mp4
 # "What if the whole city flushes the toilet at the same second? #4" (What-if series, decoded engine, kit/decoded/builds/flush).
-# Hub midday run of Dec 25. EN 39.3 s, AR 41.4 s (recorded voice pace, VOICE_SPEED 1.0, so the gate's 38-50 s holds).
+# Hub midday run of Dec 25. EN 35.6 s, AR 37.6 s at the engine's voice pace 1.12 (Ahmad's rule). The run's first files
+# (39.8 s and 42.0 s) were rendered at the recorded pace to reach the gate's 38 s; the growth lead rendered both again
+# on Dec 25, 2:35 PM PT, with the label inside the phone safe area. The English TikTok post was handed to Buffer before that.
 # Facts: a flush refills the tank and drops the mains pressure; water towers lose pressure on the top floors first; sewers and
 # plants are built for peak hours (Live Science, NBC, HowStuffWorks on simultaneous flushes). Sat Dec 26 late midday slots.
 hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
