@@ -30,10 +30,24 @@
 //   on the line after `const U=window.__U={res:{}};` and nothing is fetched. `channel` must equal the name in Studio's left drawer.
 //   A whole round of 3 Shorts takes about 5 minutes with U.run([...keys],'Arabic'); ask U.stat() every 30 to 40 seconds (a call that
 //   waits longer than 45 seconds is cut off, the page goes on).
-const META='https://raw.githubusercontent.com/Falak-Labs/test/uploads/SHEET.json';
+// LESSONS of Dec 25 2026 (the PC's Chrome made NO animation frames after the PC had been offline: pages loaded and scripts ran, but
+//   screenshots timed out, Studio's upload window stayed hidden and the account menu did not open, not even on a real click):
+// (g) this file tests for frames when it is pasted. If none come it swaps the frame timer for a plain timer (window.__rafShim) and
+//   flushes Polymer; U.stat() then says frames:false. Paste it right after the page load, BEFORE anything is clicked: a dialog that
+//   was opened before the paste stays hidden (load the page again). Use the channel's DASHBOARD (studio.youtube.com, the root) in
+//   that state, not /videos: up1 first tries the dashboard's "Upload videos" tile (#upload-icon), then the Create menu.
+//   Never tell the owner that Chrome is frozen and do not ask for a restart: this state needs neither.
+// (h) the file host can fail: raw.githubusercontent.com answered 503 "Backend.max_conn reached" for the sheet and the videos.
+//   U.get asks api.github.com for the same file then (public files up to 100 MB, 60 calls an hour without a key).
+// (i) the form can come later than 4 s after the file is set ('refused or no form: ' with nothing after it): up2 now waits up to 30 s.
+// (j) switching channel without the account menu: youtube/desk_switch.js.
+const META='https://raw.githubusercontent.com/Falak-Labs/test/uploads/sheet.json';
 const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const norm=s=>(s||'').replace(/\s+/g,' ').trim(); const vis=e=>!!e&&e.getClientRects().length>0;
-const U=window.__U={res:{}};
-U.meta=async()=>U.m||(U.m=await (await fetch(META)).json());
+const FRAMES=await new Promise(r=>{ let ok=false; requestAnimationFrame(()=>{ ok=true; r(true); }); setTimeout(()=>r(ok),1000); });
+if(!FRAMES&&!window.__rafShim){ const T=new Map(); let n=1e9; window.requestAnimationFrame=cb=>{ const id=++n; T.set(id,setTimeout(()=>{ T.delete(id); cb(performance.now()); },16)); return id; }; window.cancelAnimationFrame=id=>{ if(T.has(id)){ clearTimeout(T.get(id)); T.delete(id); } }; window.__rafShim=true; try{ window.Polymer.RenderStatus.flush(); window.Polymer.flush(); }catch(e){} await sleep(800); }
+const U=window.__U={res:{}}; U.frames=FRAMES&&!window.__rafShim;
+U.get=async(u)=>{ let r=await fetch(u); const g=r.status===200?null:u.match(/^https:\/\/raw\.githubusercontent\.com\/([^\/]+)\/([^\/]+)\/([^\/]+)\/(.+)$/); if(g) r=await fetch('https://api.github.com/repos/'+g[1]+'/'+g[2]+'/contents/'+g[4]+'?ref='+g[3],{headers:{Accept:'application/vnd.github.raw'}}); return r; };
+U.meta=async()=>U.m||(U.m=await (await U.get(META)).json());
 U.chan=()=>Array.from(document.querySelectorAll('ytcp-navigation-drawer #entity-name')).map(e=>e.textContent.trim())[0];
 U.gotit=()=>{ const b=Array.from(document.querySelectorAll('ytcp-button, button, tp-yt-paper-button')).filter(x=>vis(x)&&norm(x.innerText)==='Got it'); b.forEach(x=>x.click()); return b.length; };
 U.bad=[];
@@ -42,16 +56,17 @@ U.picker=()=>{ const d=document.querySelector('ytcp-uploads-dialog'); const p=d&
 U.up1=async(KEY)=>{ const m=(await U.meta())[KEY]; if(!m) throw new Error('no entry '+KEY); if(U.chan()!==m.channel) throw new Error('wrong channel '+U.chan());
   await U.closeAll(); [...document.querySelectorAll('button,tp-yt-paper-button,ytcp-button')].filter(b=>vis(b)&&norm(b.innerText)==='No thanks').forEach(b=>b.click()); let inp=U.picker();
   const item=()=>Array.from(document.querySelectorAll('tp-yt-paper-item, [role=menuitem]')).filter(vis).find(e=>/^Upload videos?$/.test(norm(e.innerText)));
+  if(!inp){ const qa=document.querySelector('#upload-icon'); if(vis(qa)){ qa.click(); for(let i=0;i<12&&!(inp=U.picker());i++) await sleep(500); } }
   for(let t=0;t<4&&!inp;t++){ if(!item()){ document.querySelector('ytcp-header button[aria-label="Create"]').click(); await sleep(1800); } const it=item(); if(it){ it.click(); for(let i=0;i<20&&!(inp=U.picker());i++) await sleep(500);} else await sleep(1500); }
   if(!inp) throw new Error('no upload box');
-  const r=await fetch(m.url); const b=await r.blob(); if(r.status!==200||b.size<1e6) throw new Error('file '+r.status+' '+b.size);
+  const r=await U.get(m.url); const b=await r.blob(); if(r.status!==200||b.size<1e6) throw new Error('file '+r.status+' '+b.size);
   const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.mp4',{type:'video/mp4'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
   return JSON.stringify({key:KEY,size:b.size}); };
-U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; const b=await (await fetch(m.thumb)).blob(); const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.jpg',{type:'image/jpeg'}));
+U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; const b=await (await U.get(m.thumb)).blob(); const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.jpg',{type:'image/jpeg'}));
   let inp=null; for(let i=0;i<40&&!inp;i++){ inp=document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader input#file-loader'); if(!inp) await sleep(500); } if(!inp) throw new Error('no thumbnail box');
   inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true})); await sleep(4000);
   return JSON.stringify({size:b.size, shown:!!document.querySelector('ytcp-uploads-dialog ytcp-thumbnail-uploader img')}); };
-U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); const d=document.querySelector('ytcp-uploads-dialog');
+U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); for(let i=0;i<52&&!document.querySelector('ytcp-uploads-dialog #title-textarea #textbox');i++) await sleep(500); const d=document.querySelector('ytcp-uploads-dialog');
   const errs=()=>d?Array.from(d.querySelectorAll('.error-short, .error-details')).filter(vis).map(e=>norm(e.innerText)).filter(Boolean):[];
   const tb=d&&d.querySelector('#title-textarea #textbox'); if(errs().length||!tb) throw new Error('refused or no form: '+errs().join(' | '));
   const cur=norm(tb.innerText); const fresh=cur.includes(KEY.replace(/-/g,' '))||cur.includes(KEY);
@@ -89,5 +104,5 @@ U.fixLang=async(lg)=>{ const d=document.querySelector('ytcp-uploads-dialog'); co
  const it=[...document.querySelectorAll('tp-yt-paper-item')].filter(vis).find(e=>norm(e.innerText)===lg); if(it){it.scrollIntoView({block:'center'}); await sleep(400); it.click();} await sleep(2000);
  if(!norm(li.innerText).includes(lg)) throw new Error('lang '+norm(li.innerText)); };
 U.run=(keys,lg)=>{ U.q=keys.slice(); U.err=null; U.busy=true; (async()=>{ for(const k of keys){ try{ const m=(await U.meta())[k]; await U.up1(k); if(m.thumb) await U.thumb(k); try{ await U.up2(k); }catch(e){ if(/form not as planned/.test(String(e.message))){ await U.fixLang(lg); const d=document.querySelector('ytcp-uploads-dialog'); for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800);} await U.finish(k); } else throw e; } U.q.shift(); }catch(e){ U.err={key:k,msg:String(e.message||e).slice(0,300)}; break; } } U.busy=false; })(); return 'started '+keys.length; };
-U.stat=()=>JSON.stringify({busy:U.busy, left:U.q, err:U.err, n:Object.keys(U.res).length, bad:U.bad, last:Object.values(U.res).slice(-1).map(o=>o.key+' '+o.id+' '+o.date+' '+o.time)});
+U.stat=()=>JSON.stringify({busy:U.busy, frames:U.frames, left:U.q, err:U.err, n:Object.keys(U.res).length, bad:U.bad, last:Object.values(U.res).slice(-1).map(o=>o.key+' '+o.id+' '+o.date+' '+o.time)});
 JSON.stringify({ready:true, chan:U.chan(), n:Object.keys(await U.meta()).length})
