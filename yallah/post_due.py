@@ -297,21 +297,27 @@ def send():
             inp["metadata"] = {"instagram": {"type": acc.reel(), "shouldShareToFeed": True}}
             if d.get("ai_label", True) and buffer_ai_label(acc):       # Instagram's AI label, see ig_post
                 inp["metadata"]["instagram"]["isAiGenerated"] = True
+        # TikTok asks for its own AI label on a video with a realistic AI voice (every video of ours) and may remove one
+        # without it. Buffer passes the flag on; its name comes from Buffer's schema (Account.ai_field in scripts/post.py).
+        tiktok_ai = acc.label_ai(inp, "tiktok") if platform == "tiktok" and d.get("ai_label", True) else None
         try:
-            labelled = bool(((inp.get("metadata") or {}).get("instagram") or {}).get("isAiGenerated"))
+            labelled = bool(tiktok_ai or ((inp.get("metadata") or {}).get("instagram") or {}).get("isAiGenerated"))
             try:
                 post = acc.buf.create_post(inp)
             except BufferError as e:       # a refusal of the label must never cost the post: once more without it
-                if not labelled:
+                if not labelled or not acc.about_the_post(e):
                     raise
                 log(f"{slug} {tgt}: Buffer refused the post with the AI label ({str(e)[:200]}); handing it over without the label")
                 labelled = False
-                inp["metadata"]["instagram"].pop("isAiGenerated", None)
+                if tiktok_ai:
+                    acc.unlabel_ai(inp, "tiktok", tiktok_ai)
+                else:
+                    inp["metadata"]["instagram"].pop("isAiGenerated", None)
                 post = acc.buf.create_post(inp)
             st["targets"][tgt] = {"id": post.get("id"), "channel": ch["id"], "service": platform, "status": post.get("status"),
                                   "dueAt": post.get("dueAt") or inp["dueAt"], "planned": at.isoformat(), "created": NOW.isoformat(timespec="seconds")}
             log(f"{slug} {tgt}: handed to Buffer, goes out {when.astimezone(at.tzinfo).strftime('%a %d %b %H:%M')} (id {post.get('id')})"
-                + (", with the AI label" if labelled else ", WITHOUT the AI label" if platform == "instagram" else ""))
+                + (", with the AI label" if labelled else ", WITHOUT the AI label" if platform in ("instagram", "tiktok") else ""))
         except (BufferError, requests.RequestException, RuntimeError) as e:
             st["targets"][tgt] = {"error": str(e)[:600], "tries": done.get("tries", 0) + 1, "at": NOW.isoformat(timespec="seconds")}
             log(f"{slug} {tgt}: FAILED: {str(e)[:300]}")
