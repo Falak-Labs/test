@@ -935,6 +935,19 @@ def poster_checks(root):
           and (level3, text3) == ("error", start + "8 h 5 min late (one is due every 480 min): its poster has not run"),
           (level, text, en["backlog"], level2, level3, text3))
 
+    # a reel that was skipped by hand: its poster leaves it out (scripts/ig.py pending()), so it is no backlog
+    turn_fixture(root, 10, turn=150)
+    post(root, "ep03-skipped", 3, date=day(9), en={"at": ago(days=2)}, state={"en.instagram": {
+        "via": "skipped-by-hand", "status": "skipped", "note": "skipped by hand; removing this entry puts it back"}})
+    bs._REPO_FILES.clear()
+    p, acc = build("turn")
+    en = acc["en.instagram"]
+    check("a reel marked skipped in its state file is left out of the backlog, as its poster leaves it out: one reel "
+          "waits, not two, and no line is raised for the skipped one",
+          (en["backlog"]["due_now"], en["backlog"]["later"], en["waiting"]) == (1, 0, 1)
+          and (en["next_post"] or {}).get("slug") == "ep02-waits" and en["failed_24h"] == 0
+          and backlog_warnings(p) == [], (en["backlog"], en["waiting"], en["next_post"], backlog_warnings(p)))
+
     # the workflow that only its own run starts again: the reels are on time here, so every line is about the workflow
     turn_fixture(root, 10, turn=150)
     p, _ = build("turn")
