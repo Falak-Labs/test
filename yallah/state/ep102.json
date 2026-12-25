@@ -4,10 +4,12 @@
    "id": "6b2dc9846a8dfd2bf795c754",
    "channel": "6b02347bece6dfde5f4e33e8",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-25T10:32:01.000Z",
    "planned": "2026-12-25T10:30:00+00:00",
-   "created": "2026-12-25T01:40:16+00:00"
+   "created": "2026-12-25T01:40:16+00:00",
+   "sentAt": "2026-12-25T10:32:57.709Z",
+   "link": "https://www.instagram.com/reel/DhXkiK0NjEz/"
   },
   "ma.tiktok": {
    "id": "6b2dc98420526577bb280a9a",
