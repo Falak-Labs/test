@@ -28,6 +28,11 @@ PLATFORMS = ("youtube", "instagram", "tiktok")
 HASHTAG = re.compile(r"#[^\s#]+")
 TAG_LIMIT = {"instagram": 5, "tiktok": 5, "youtube": 15}      # Instagram allows 5 per post; YouTube ignores all past 15
 TEXT_LIMIT = {"instagram": 2200, "tiktok": 2200, "youtube": 5000}
+# Platforms whose posts say that they hold AI-made content (every video of ours has a realistic AI voice). TikTok asks
+# for its label on realistic AI audio and may remove a video without it; Instagram does not recommend one without it.
+# YouTube is left out on purpose: its question is about realistic scenes and real people's voices, and it exempts
+# animation, which is what our videos are (the three help pages were read Dec 24 and 25 2026).
+AI_LABEL = ("instagram", "tiktok")
 PREVIEW = "--preview" in sys.argv
 NOW = dt.datetime.now(dt.timezone.utc)
 LOG = []
@@ -169,6 +174,7 @@ class Account:
         self.assets_list = t["kind"] == "LIST"
         self.asset_type = unwrap(assets["type"])["name"]
         self.post_types = self.buf.enum_values("PostType")
+        self._ai = {}
 
     def pick(self, cfg, lang, platform):
         """The connected channel for this platform whose name matches config.yml `channels` (so an English post can
@@ -202,6 +208,51 @@ class Account:
 
     def reel(self):
         return next((v for v in self.post_types if v.lower() in ("reel", "reels")), "reel")
+
+    def ai_field(self, platform):
+        """How a post on this platform tells Buffer that it holds AI-made content: (the field's name in that platform's
+        metadata block, the other fields that block demands). (None, []) when Buffer has no such field there. Buffer
+        passes the flag on and the network shows its own label (Instagram, TikTok videos, YouTube Shorts: Buffer's
+        help page "Flagging posts as AI-generated in Buffer", read Dec 25 2026). The name is read from Buffer's own
+        schema, never guessed, and any trouble reading it means no label, never a lost post."""
+        if platform not in self._ai:
+            name, need = None, []
+            try:
+                meta = self.buf.input_field(self.in_type, "metadata")
+                block = self.buf.input_field(unwrap(meta["type"])["name"], platform) if meta else None
+                fields = (self.buf.type(unwrap(block["type"])["name"]).get("inputFields") or []) if block else []
+                name = next((f["name"] for f in fields if f["name"].lower() in ("isaigenerated", "aigenerated")), None)
+                need = [f["name"] for f in fields if f["type"]["kind"] == "NON_NULL" and f["name"] != name] if name else []
+            except Exception:  # noqa: BLE001 - see the docstring
+                name, need = None, []
+            self._ai[platform] = (name, need)
+        return self._ai[platform]
+
+    def label_ai(self, inp, platform):
+        """Put the AI flag into a post's input when Buffer takes one for this platform and the platform's block is
+        complete without anything we do not send. Returns the field's name (the post carries the flag) or None."""
+        name, need = self.ai_field(platform)
+        block = (inp.get("metadata") or {}).get(platform) or {}
+        if not name or any(n not in block for n in need):
+            return None
+        inp.setdefault("metadata", {}).setdefault(platform, {})[name] = True
+        return name
+
+    @staticmethod
+    def unlabel_ai(inp, platform, name):
+        """Take the AI flag out again (Buffer refused the post with it), leaving the input as it was before label_ai."""
+        block = (inp.get("metadata") or {}).get(platform) or {}
+        block.pop(name, None)
+        if not block and platform in (inp.get("metadata") or {}):
+            inp["metadata"].pop(platform)
+        if "metadata" in inp and not inp["metadata"]:
+            inp.pop("metadata")
+
+    @staticmethod
+    def about_the_post(err):
+        """False when Buffer never looked at the post (no allowance left, a bad key, only 429/5xx answers): then a
+        second try without the AI flag would change nothing and, after a lost answer, could post the video twice."""
+        return not any(w in str(err) for w in ("allowance used up", "refused the API key", "kept answering 429/5xx"))
 
 
 def caption_for(cfg, ep, lang, platform):
@@ -386,8 +437,18 @@ def main():
                                                    "notifySubscribers": True}}
                 elif platform == "instagram":
                     inp["metadata"] = {"instagram": {"type": acc.reel(), "shouldShareToFeed": True}}
+                # the AI label (AI_LABEL above); `ai_label: false` in the posts file turns it off for one episode
+                ai = acc.label_ai(inp, platform) if platform in AI_LABEL and ep.get("ai_label", True) else None
                 try:
-                    post = acc.buf.create_post(inp)
+                    try:
+                        post = acc.buf.create_post(inp)
+                    except BufferError as e:       # a refusal of the label must never cost the post: once more without it
+                        if not ai or not acc.about_the_post(e):
+                            raise
+                        log(f"{slug} {tgt}: Buffer refused the post with the AI label ({str(e)[:200]}); handing it over without the label")
+                        acc.unlabel_ai(inp, platform, ai)
+                        ai = None
+                        post = acc.buf.create_post(inp)
                     st["targets"][tgt] = {"id": post.get("id"), "channel": ch["id"], "service": platform,
                                           "status": post.get("status"), "dueAt": post.get("dueAt") or inp.get("dueAt"),
                                           "mode": inp["mode"], "created": NOW.isoformat(timespec="seconds")}
@@ -397,7 +458,8 @@ def main():
                     if when and when > dt.datetime.now(dt.timezone.utc):
                         queued[tgt] = queued.get(tgt, 0) + 1
                     shown = when.strftime("%a %d %b %H:%M %Z") if when else "now"
-                    log(f"{slug} {tgt}: scheduled ({shown}) id {post.get('id')}")
+                    log(f"{slug} {tgt}: scheduled ({shown}) id {post.get('id')}"
+                        + (", with the AI label" if ai else ", WITHOUT the AI label" if platform in AI_LABEL else ""))
                 except (BufferError, requests.RequestException, RuntimeError) as e:
                     st["targets"][tgt] = {"error": str(e)[:600], "tries": done.get("tries", 0) + 1,
                                           "at": NOW.isoformat(timespec="seconds")}

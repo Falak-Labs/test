@@ -255,9 +255,12 @@ Working copy: `/home/claude/bi` (a slim worktree of /home/claude/test: no media,
 ## When Chrome draws nothing (Dec 25 2026): upload anyway, no restart
 
 Signs: a screenshot times out ("Page.captureScreenshot timed out"), yet pages load and javascript calls answer. Studio's
-upload window then stays hidden and the account menu does not open, by script or by a real click. The cause seen so far:
-the PC's screen is off or locked, so Chrome makes no animation frames. Do NOT tell the owner that Chrome is frozen and do
-NOT ask for a restart. All 16 Shorts of Dec 25 went up in this state, from one new tab:
+upload window then stays hidden and the account menu does not open, by script or by a real click. Chrome makes no
+animation frames in this state. The cause is NOT known: it was seen on Dec 20 with the PC's screen and power fine (a
+restart of Chrome ended it then) and again on Dec 25 after the PC had been offline for a night. Do NOT tell the owner
+that Chrome is frozen and do NOT restart Chrome for an upload: on Dec 25 the PC's own session refused a restart
+without the owner's word, and a refused restart is never done another way. All 16 Shorts of Dec 25 went up in this
+state, from one new tab:
 
 1. Open a NEW tab (an old Studio tab can hang). Switch channel with `youtube/desk_switch.js` (its header says how): it
    reads YouTube's own channel list at www.youtube.com/channel_switcher and follows that row's link. After the switch

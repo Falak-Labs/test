@@ -150,7 +150,14 @@ one JSON:
   that carry the label now: put on by hand in the app, or by Instagram) and `new_without_label` (posted since then
   without it, which also raises the warning `no_ai_label`; the poster's log says why the label was left off). If
   Meta refuses the field, `ai_note` keeps its answer and nothing else is lost. Meta's API cannot add the label to
-  a reel that is already out: that is done by hand in the app;
+  a reel that is already out: that is done by hand in the app.
+  Since Dec 25 2026 TikTok posts carry TikTok's AI label too. TikTok asks for it on a video with realistic AI
+  audio and may remove one without it. Both Buffer posters (`scripts/post.py`, `yallah/post_due.py`, which also
+  posts The Dark Told Me) set the flag that Buffer passes on to TikTok. Its name is read from Buffer's schema
+  (`Account.ai_field`), and a post that Buffer refuses with the flag is handed over once more without it: the log
+  line then says "WITHOUT the AI label". Off switch for one video: `ai_label: false` in its posts or queue file.
+  YouTube is left out on purpose: its question is about realistic scenes and real people's voices, and it exempts
+  animation. The hub does not read TikTok's label back yet: TikTok's public page of the video shows it;
 - views, all 18 accounts, without a sign-in and without spending Buffer requests: YouTube's ready-made lists of
   each channel (the newest 15 Shorts and 15 long videos, and the most viewed of each), the plays of every video on
   TikTok's public page, and the views of the newest 12 Instagram posts. Per account and kind of video the file

@@ -5,11 +5,15 @@
 //         exact name and ID to its channel id. It reads YouTube's own list of this account's channels and follows the link that
 //         YouTube gives for that row (the link a click on the row follows). It types nothing and signs in nowhere.
 //         It answers {frames, names, res}: res is 'switching to <name>', '<name> is already active', or what was wrong.
-//      3) the tab lands on Studio's page for that channel. Read the channel name (`ytcp-navigation-drawer #entity-name`).
-//         If the page says "Oops" instead, navigate to https://studio.youtube.com/ (the root) and read the name there. If the
-//         root shows the OLD channel, navigate to https://studio.youtube.com/channel/<ID> and read again (Dec 25: each of five
-//         switches needed one of these two extra loads, none needed more). Only then paste desk_fast.js: a page load
-//         forgets it, so never paste before the name is right.
+//      3) the tab lands on Studio's page for that channel. Read the channel name (`ytcp-navigation-drawer #entity-name`,
+//         by textContent: innerText is empty while Chrome draws nothing). What the tab's TITLE says tells the next step:
+//         "Oops": navigate to https://studio.youtube.com/ (the root) and read the name there;
+//         "YouTube Creator Studio" with no name, or a name that is still the OLD channel: navigate to
+//         https://studio.youtube.com/channel/<ID> and read again; a navigate that "ended without loading a page" (the tab
+//         stayed on youtube.com/account): navigate once more to the channel's address.
+//         Dec 25: all eleven switches ended on the right channel with these steps. Only then paste desk_fast.js: a page
+//         load forgets it, so never paste before the name is right. Do not put an analytics address into `next`: it
+//         lands on "Oops". Open the channel first, check the name, then go on from there with location.assign.
 // The list holds the six project channels (Yallah Say 🇲🇦 UC_c7QhlukkSAR-qHKeSvkPA, Congrats Engineer UCDkfxHa7q5Ea0OoiSSi8DHA,
 // The Dark Told Me AR UCzwjwEz-9pso6UiPg9-6QSA, Yallah Say 🇵🇸 UCXJLd8EVa_XOLnQwnfxtoxw, Kef Tenbeni UC8qDuZpMDQXRrowaNp29vow,
 // The Dark Told Me UCXm0SVD8jw0hv7dhL2KsjXA). Never pick anything else. The list can take 20 s to arrive: the code waits 35 s.
