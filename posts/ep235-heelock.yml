@@ -1,0 +1,39 @@
+episode: 235
+date: 2026-12-26
+video:
+  en: media/ep235-heelock-en.mp4
+  ar: media/ep235-heelock-ar.mp4
+# "Hidden feature #2" (test slot B, decoded engine, kit/decoded/builds/heelock). Hub midday run of Dec 25.
+# EN 21.4 s, AR 21.5 s. Facts: the extra top eyelet, looped as the "heel lock" (Road Runner Sports, Nike, ASICS lacing guides).
+# Sat Dec 26 midday slots, EN TikTok two hours after the others and English YouTube at 15:30 PT (playbook section 3).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-26T16:30:00Z"    # 08:30 PT
+    youtube: "2026-12-26T23:30:00Z"    # 15:30 PT, English YouTube only
+    tiktok: "2026-12-26T18:30:00Z"     # 10:30 PT
+  title: "The top lace hole on running shoes locks your heel 👟 Hidden feature #2"
+  text: |
+    The top lace hole on your running shoes locks your heel in place. 👟
+    Next time your heel slips, try it before you buy new shoes.
+    Send this to the runner who always complains about blisters.
+  next: "Follow for hidden feature 3."
+  seo: "Hidden feature: the top lace hole on running shoes can lock your heel in place. Hidden feature series part 2."
+  tags:
+    tiktok: "#howitsmade #running #shoes #hiddenfeature"
+    instagram: "#howitsmade #running #shoes #hiddenfeature"
+    youtube: "#howitsmade #running #shoes"
+ar:
+  at:
+    default: "2026-12-26T15:00:00Z"    # 07:00 PT (Studio)
+  title: "الفتحة الفوقية لحذاء الجري تثبّت كعبك 👟 ميزة مخفية #2"
+  text: |
+    الفتحة الفوقية في حذاء الجري تثبّت كعبك. 👟
+    ارسلها لصاحبك اللي دايم يشتكي من البثور.
+  next: "تابعنا عشان ميزة مخفية 3."
+  seo: "ميزة مخفية: الفتحة الفوقية في حذاء الجري تثبّت الكعب. سلسلة ميزة مخفية، الجزء 2."
+  tags:
+    tiktok: "#كيف_ينصنع #جري #أحذية #ميزة_مخفية"
+    instagram: "#كيف_ينصنع #جري #أحذية #ميزة_مخفية"
+    youtube: "#كيف_ينصنع #جري #أحذية"
