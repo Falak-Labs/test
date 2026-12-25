@@ -251,3 +251,21 @@ Working copy: `/home/claude/bi` (a slim worktree of /home/claude/test: no media,
 9. "Daily upload limit reached": close the box, `python3 scripts/yt_desk.py refused en|ar`, set `verified: false` in
    youtube/desk.yml, stop, tell the owner. Never click "Verify", never type a password or code, never print a URL
    containing "?".
+
+## When Chrome draws nothing (Dec 25 2026): upload anyway, no restart
+
+Signs: a screenshot times out ("Page.captureScreenshot timed out"), yet pages load and javascript calls answer. Studio's
+upload window then stays hidden and the account menu does not open, by script or by a real click. The cause seen so far:
+the PC's screen is off or locked, so Chrome makes no animation frames. Do NOT tell the owner that Chrome is frozen and do
+NOT ask for a restart. All 16 Shorts of Dec 25 went up in this state, from one new tab:
+
+1. Open a NEW tab (an old Studio tab can hang). Switch channel with `youtube/desk_switch.js` (its header says how): it
+   reads YouTube's own channel list at www.youtube.com/channel_switcher and follows that row's link. After the switch
+   read the channel name before anything else; Studio can lag one page load behind (the helper's step 3 says what to open).
+2. On the channel's DASHBOARD (the root, not /videos) paste `youtube/desk_fast.js` as always, before any click. It finds
+   that no frames come, swaps the frame timer for a plain timer and opens the upload window from the dashboard's
+   "Upload videos" tile. `window.__U.stat()` then says `frames:false`. From there the round is the same: `U.run`, `U.stat`.
+3. If the sheet or a video cannot be fetched (raw.githubusercontent.com answered 503 that morning), the code asks
+   api.github.com for the same file. If the sheet still fails, put the entries into the paste (`U.m={...}`, lesson (f)).
+4. A javascript call may not answer with a link that holds "?" or a cookie: the tool blocks such an answer. Answer with
+   names and numbers only.

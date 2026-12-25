@@ -211,3 +211,13 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - ma-99 was replaced on Dec 23, 8:42 PM PT (growth lead): the card showed a Palestinian phrase ("ممكن تحكي أبطأ؟") on the Morocco
   channel. The corrected video ("ممكن تهضر بشوية؟", same voice) is gMrPTexIYP4, scheduled Dec 24 1:30 PM PT. The first upload
   9Lguko1HoJk is set to Private and has no schedule (not deleted; do not publish it).
+
+## Day 34 — Fri Dec 25 2026 (series #10-#12: table for two 100, is this seat free 101, SIM card 102; Shorts only), uploaded on Dec 25 by the growth thread
+- ma-100 fUjAnqd2UGg 5:30 AM PT (planned 5:00) · ma-101 VA61A5yvC1E 10:30 AM · ma-102 bayJq87KHb8 1:30 PM
+- pa-100 AWwUsL3INdM 5:45 AM PT (planned 3:30) · pa-101 WpDTg2TJ9CY 8:00 AM · pa-102 X8XG3quPUuM 11:00 AM
+- All 6 confirmed by Studio's own "will be set to public on December 25, 2026 at <time>" line. Do NOT upload lessons 100-102 again.
+- Why late and by another thread: the PC was offline through the night of Dec 24, so the evening run could not upload, and after it came
+  back its Chrome drew no frames (Studio's upload dialog and account menu stayed hidden). The uploads went through anyway with the
+  frame timer replaced by a plain timer: `youtube/desk_fast.js` does that by itself now, `youtube/desk_switch.js` changes the channel
+  without the account menu, and `YOUTUBE_STUDIO_UPLOAD.md` ("When Chrome draws nothing") has the four steps. No browser restart needed.
+- The two first Shorts went out 30 min and 2 h 15 min after their usual hour: do not read lesson 100's YouTube numbers as a format result.
