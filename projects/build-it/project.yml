@@ -17,7 +17,7 @@ sources:
   # Instagram does not go out at each post's own time: scripts/ig.py takes the oldest reel that is not out yet, one
   # per account every ig.gap_minutes, and ignores holds. The hub counts that backlog by the same rules and reads the
   # numbers from config.yml (block ig), so the two cannot drift. With ig.direct false this entry does nothing.
-  # turn_minutes: how often that poster takes a turn. Since Dec 15 2026 the gap is 8 hours, but ig.yml's "again" job
+  # turn_minutes: how often that poster takes a turn. Whatever the gap (240 since Dec 25 2026), ig.yml's "again" job
   # starts the poster every min(ig.gap_minutes, 120) + 2 minutes and a run takes 5 to 25, so a reel can wait up to
   # about 150 minutes past its time. The hub calls it late only after that. Change the number with that job.
   backlog: {platform: instagram, glob: "posts/ep*.yml", settings: config.yml, key: ig, via: ig-direct,

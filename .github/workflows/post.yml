@@ -30,8 +30,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}    # only to list the hub's media store (hub/storage/store_links.py; it reads, never writes)
         run: python scripts/post.py
       - name: Check statuses
-        # Not on push runs: a full status look costs about 11 Buffer API requests per account and the 30-day
-        # allowance ran low (Nov 26: Arabic 174, English 253 left); post.py counts queue places from state/ by dueAt.
+        # Not on push runs; post.py counts queue places from state/ by dueAt. Since Dec 25 2026 status.py asks Buffer
+        # only when a post is 6 to 12 hours past its time without an outcome, about one look a day per account. A
+        # look after each of the 11 runs a day took all of the 100 requests a day that Buffer gives an account
+        # (Nov 26: Arabic 174, English 253 left; Dec 25: both would have been empty eleven days before the reset).
         if: always() && github.event_name != 'push'
         env:
           BUFFER_KEY_EN: ${{ secrets.BUFFER_KEY_EN }}

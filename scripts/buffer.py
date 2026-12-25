@@ -14,6 +14,12 @@ CACHE_DAYS = 3      # the schema is re-read after this many days (it costs ~15 o
 # Nov 28 2026: what each account has left of Buffer's 30-day API allowance, as its last answer said (see save_left).
 QUOTA = os.path.join(os.path.dirname(CACHE), "buffer-quota.json")
 READ_RESERVE = 20   # status and metrics reads skip an account with fewer requests left than this: posts come first
+# Dec 25 2026: a fixed 20 did not protect the posts. Status looks took 150 to 180 requests a day from each account, and
+# both would have been empty on Dec 29 and 30, eleven days before the window resets: no post could have been handed
+# over until Jan 9. So a status look now also leaves what posting needs for EVERY day until the reset. A day's new
+# posts cost an account about 5 requests (2 to open it, 1 for each post), a new copy of the schema about 27 every
+# CACHE_DAYS: 15 a day covers both with room.
+POSTING_PER_DAY = 15
 TYPE_REF = "kind name ofType { kind name ofType { kind name ofType { kind name } } }"
 
 
@@ -52,16 +58,28 @@ def save_left():
         pass
 
 
+def reads_leave(resets, now=None):
+    """How many requests a read leaves for posting: POSTING_PER_DAY for each day until the window resets, and never
+    fewer than READ_RESERVE."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    days = max(0.0, (resets - now).total_seconds() / 86400)
+    return max(READ_RESERVE, int(days * POSTING_PER_DAY + 0.999))
+
+
 def low_allowance(label, reserve=READ_RESERVE):
     """(True, n) when the account's last answer left fewer than `reserve` requests of the 30-day allowance and that
-    window has not reset since; (False, n or None) otherwise (also when nothing was recorded yet)."""
+    window has not reset since; (False, n or None) otherwise (also when nothing was recorded yet).
+    reserve None = what posting needs until the reset (reads_leave)."""
     try:
         rec = json.load(open(QUOTA, encoding="utf-8")).get(label) or {}
         left = int(rec["left"])
         resets = dt.datetime.fromisoformat(rec["resets"])
     except (OSError, ValueError, KeyError, TypeError):
         return False, None
-    return left < reserve and dt.datetime.now(dt.timezone.utc) < resets, left
+    now = dt.datetime.now(dt.timezone.utc)
+    if reserve is None:
+        reserve = reads_leave(resets, now)
+    return left < reserve and now < resets, left
 
 
 class Buffer:
