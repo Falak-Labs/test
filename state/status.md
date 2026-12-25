@@ -1,4 +1,4 @@
-# Post status 2026-12-25T00:26:06+00:00
+# Post status 2026-12-25T02:59:37+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -586,7 +586,9 @@
 | ep223-snowglobe | en.tiktok | sent |  | 2026-12-22T21:56:26.501Z https://www.tiktok.com/@congratsengineer/video/7722250153284947213?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep224-cookie | ar.instagram | not created |  |  |
 | ep224-cookie | ar.tiktok | sent |  | 2026-12-23T06:31:09.713Z https://www.tiktok.com/@kef.tenbeni/video/7722383084775066894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep224-cookie | en.instagram | not created |  |  |
 | ep224-cookie | en.tiktok | sent |  | 2026-12-22T21:55:27.691Z https://www.tiktok.com/@congratsengineer/video/7722250171739802894?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
+| ep225-giftwrap | ar.instagram | not created |  |  |
 | ep225-giftwrap | ar.tiktok | sent |  | 2026-12-24T11:04:35.027Z https://www.tiktok.com/@kef.tenbeni/video/7722824488156433677?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep225-giftwrap | en.tiktok | sent |  | 2026-12-24T01:02:51.969Z https://www.tiktok.com/@congratsengineer/video/7722669507541519629?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep226-slinky | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T14:30:00.000Z |
@@ -595,7 +597,7 @@
 | ep227-popsicle | en.tiktok | sent |  | 2026-12-24T21:03:48.357Z https://tiktok.com/@congratsengineer/video/7722978981162585357 |
 | ep228-paperbag | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-24T21:00:00.000Z |
 | ep228-paperbag | en.tiktok | sent |  | 2026-12-24T23:31:16.588Z https://tiktok.com/@congratsengineer/video/7723016976825617678 |
-| ep229-tincan | en.tiktok | scheduled |  | 2026-12-25T02:00:00.000Z |
+| ep229-tincan | en.tiktok | sent |  | 2026-12-25T02:02:38.055Z https://tiktok.com/@congratsengineer/video/7723055847068142879 |
 | ep23-desal | ar.instagram | sent |  | 2026-11-12T21:03:10.429Z https://www.instagram.com/reel/Dfp-So5tTDN/ |
 | ep23-desal | ar.tiktok | sent |  | 2026-11-13T01:01:34.827Z https://www.tiktok.com/@kef.tenbeni/video/7707454640471870733?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | ar.youtube | sent |  | 2026-11-12T21:00:34.358Z https://www.youtube.com/shorts/jJtWOINg798 |
