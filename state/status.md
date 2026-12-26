@@ -1,4 +1,4 @@
-# Post status 2026-12-26T16:39:58+00:00
+# Post status 2026-12-26T18:53:45+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -620,6 +620,7 @@
 | ep231-manhole | ar.tiktok | sent |  | 2026-12-25T11:02:31.418Z https://tiktok.com/@kef.tenbeni/video/7723194988711906573 |
 | ep231-manhole | en.instagram | not created |  |  |
 | ep231-manhole | en.tiktok | sent |  | 2026-12-25T16:03:49.210Z https://tiktok.com/@congratsengineer/video/7723272645822795022 |
+| ep232-fuelarrow | ar.instagram | not created |  |  |
 | ep232-fuelarrow | en.instagram | not created |  |  |
 | ep232-fuelarrow | en.tiktok | sent |  | 2026-12-25T18:32:07.167Z https://tiktok.com/@congratsengineer/video/7723310855923731725 |
 | ep233-planedoor | en.instagram | not created |  |  |
