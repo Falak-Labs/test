@@ -1,4 +1,4 @@
-# Last posting run 2026-12-26T19:53:14+00:00
+# Last posting run 2026-12-26T20:16:47+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -460,19 +460,12 @@
 - ep236-flush ar.youtube: on hold in posts/ep236-flush.yml
 - ep236-flush ar.tiktok: on hold in posts/ep236-flush.yml
 - ep237-ubend en.youtube: on hold in posts/ep237-ubend.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep237-ubend-en.mp4; using the raw GitHub link
-- ep237-ubend en.tiktok: scheduled (Sun 27 Dec 16:00 UTC) id 6b301c1d9150bd720ad5de8a, with the AI label
 - ep237-ubend ar.youtube: on hold in posts/ep237-ubend.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
-- ep237-ubend ar.tiktok: scheduled (Sun 27 Dec 20:00 UTC) id 6b301c9708ffecf39e9bd349, with the AI label
 - ep238-pencap en.youtube: on hold in posts/ep238-pencap.yml
-- ep238-pencap en.tiktok: scheduled (Sun 27 Dec 18:30 UTC) id 6b301c98e8f6f9c9e77141b7, with the AI label
 - ep238-pencap ar.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.tiktok: on hold in posts/ep238-pencap.yml
 - ep239-tap en.youtube: on hold in posts/ep239-tap.yml
-- ep239-tap en.tiktok: scheduled (Sun 27 Dec 21:00 UTC) id 6b301c999150bd720ad5f6e3, with the AI label
 - ep239-tap ar.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.tiktok: on hold in posts/ep239-tap.yml
-- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: nothing to hand over in this run, no Buffer API request
+- ar: nothing to hand over in this run, no Buffer API request
