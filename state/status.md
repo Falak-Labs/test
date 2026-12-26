@@ -1,4 +1,4 @@
-# Post status 2026-12-26T13:50:22+00:00
+# Post status 2026-12-26T15:04:04+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -625,6 +625,7 @@
 | ep233-planedoor | en.instagram | not created |  |  |
 | ep233-planedoor | en.tiktok | sent |  | 2026-12-25T21:02:45.342Z https://tiktok.com/@congratsengineer/video/7723349649930718477 |
 | ep234-tyres | ar.tiktok | scheduled (not re-read) |  | 2026-12-26T20:00:00.000Z |
+| ep234-tyres | en.instagram | not created |  |  |
 | ep234-tyres | en.tiktok | scheduled (not re-read) |  | 2026-12-26T16:00:00.000Z |
 | ep235-heelock | en.tiktok | scheduled (not re-read) |  | 2026-12-26T18:30:00.000Z |
 | ep236-flush | en.tiktok | scheduled (not re-read) |  | 2026-12-26T21:00:00.000Z |
