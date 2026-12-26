@@ -59,6 +59,14 @@ def label_check(path):
     return (m.group(1) if m else None), rows
 
 
+def place_check(path):
+    """Build-It: the engine also notes in the mp4 comment whether the build drew its own background ("bg=own") or stands
+    in the workshop ("bg=workshop"). Returns 'own', 'workshop' or None (a file rendered before Dec 26 2026)."""
+    out, _ = run(['ffprobe', '-v', 'error', '-show_entries', 'format_tags=comment', '-of', 'default=nw=1:nk=1', path])
+    m = re.search(r'bg=(own|workshop)', out)
+    return m.group(1) if m else None
+
+
 def gray(path, t, w=90, h=160):
     """One frame at time t as w*h grey bytes (fast seek)."""
     out, _ = run(['ffmpeg', '-v', 'error', '-ss', f'{max(0, t):.3f}', '-i', path, '-frames:v', '1',
@@ -195,6 +203,15 @@ def main():
                 fail('a label leaves the phone safe area (x 60-940, y 220-1440): put it above the captions with slabel() or move it, and render again')
             elif verdict == 'OK': ok('every label stays inside the phone safe area (measured by the engine on every frame)')
             else: warn('no label check in this file (not rendered by the current kit/decoded/decoded.py): judge the labels on the picture')
+            if a.kind == 'whatif':
+                place = place_check(a.video)
+                if place == 'workshop':
+                    fail('this "What if" stands in the workshop: its build has no make_bg(kind) of its own. Do this: copy make_bg '
+                         'and MATS from kit/decoded/builds/tap/tap.py into the build, draw the PLACE of the question there (no bench, '
+                         'no pegboard, no workshop window in any scene), make the thing big in frame 1, and render again '
+                         '(playbook/build-it.md, rule "WHAT IF OPENS IN ITS OWN PLACE"). Do not send the video as it is')
+                elif place == 'own': ok('a "What if" in its own place (the build draws its own background)')
+                else: warn('no place note in this file (rendered before Dec 26 2026): check on the picture that no scene stands in the workshop')
         else: warn('Pillow missing: no picture written, check stills by hand')
 
     # 4. title
