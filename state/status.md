@@ -1,4 +1,4 @@
-# Post status 2026-12-26T05:44:21+00:00
+# Post status 2026-12-26T06:18:07+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -613,6 +613,7 @@
 | ep23-desal | en.instagram | sent |  | 2026-11-13T00:04:15.370Z https://www.instagram.com/reel/DfqS9BBBik4/ |
 | ep23-desal | en.tiktok | sent |  | 2026-11-13T00:02:53.514Z https://www.tiktok.com/@congratsengineer/video/7707439328452021518?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep23-desal | en.youtube | sent |  | 2026-11-13T00:01:04.202Z https://www.youtube.com/shorts/WZa91FYM6oY |
+| ep230-elevator | ar.instagram | not created |  |  |
 | ep230-elevator | en.instagram | not created |  |  |
 | ep230-elevator | en.tiktok | sent |  | 2026-12-25T04:31:03.174Z https://tiktok.com/@congratsengineer/video/7723094251793321229 |
 | ep231-manhole | ar.tiktok | sent |  | 2026-12-25T11:02:31.418Z https://tiktok.com/@kef.tenbeni/video/7723194988711906573 |
@@ -620,6 +621,7 @@
 | ep231-manhole | en.tiktok | sent |  | 2026-12-25T16:03:49.210Z https://tiktok.com/@congratsengineer/video/7723272645822795022 |
 | ep232-fuelarrow | en.instagram | not created |  |  |
 | ep232-fuelarrow | en.tiktok | sent |  | 2026-12-25T18:32:07.167Z https://tiktok.com/@congratsengineer/video/7723310855923731725 |
+| ep233-planedoor | en.instagram | not created |  |  |
 | ep233-planedoor | en.tiktok | sent |  | 2026-12-25T21:02:45.342Z https://tiktok.com/@congratsengineer/video/7723349649930718477 |
 | ep234-tyres | ar.tiktok | scheduled (not re-read) |  | 2026-12-26T20:00:00.000Z |
 | ep234-tyres | en.tiktok | scheduled (not re-read) |  | 2026-12-26T16:00:00.000Z |
