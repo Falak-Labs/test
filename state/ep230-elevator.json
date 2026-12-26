@@ -15,6 +15,15 @@
    "via": "skipped-by-hand",
    "status": "skipped",
    "note": "Skipped by hand Dec 25 2026 (late English reel, the Instagram backlog; not deleted). Coordinator/card pick; the reel can be put back by removing this entry."
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "17946904122392468",
+   "link": "https://www.instagram.com/reel/DhZo2KnQCUv/",
+   "sentAt": "2026-12-26T05:50:17+00:00",
+   "dueAt": "2026-12-24T23:00:00+00:00"
   }
  }
 }
