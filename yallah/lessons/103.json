@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Paying by card",
+ "word": {
+  "full": "Can I pay by card?",
+  "parts": [
+   "Can I pay",
+   "by card?"
+  ]
+ },
+ "en": [
+  [
+   "Can I pay by card?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can I pay by card"
+   }
+  ],
+  [
+   "Can I pay by card?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I pay by card?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "By card? Yes.",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Right over there.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach kanqdr nkhallas b-karta? Kifach tsewwel?",
+    "وَاش كَنْقْدَر نْخَلّْص بْكَارْطَة؟ كِيفَاش تْسَوّل؟",
+    "Want to pay by card? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش نقدر نخلص بالكارط؟",
+   "Can I pay by card?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش نقدر نخلص بالكارط عافاك؟",
+  "title": "كيفاش تقول «واش نقدر نخلص بالكارط؟» بالإنجليزية؟ #13 🇲🇦",
+  "o1": "الجّاية رقم أربعتاشر: تابْعنا باش ما تفوتكش!",
+  "endQ": "الجاية: #14"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bdi adfa3 bil-kart? Kif bitis2al?",
+    "بِدّي أِدْفَع بِالكَرْت؟ كِيف بِتْسَأل؟",
+    "Want to pay by card? How do you ask?"
+   ]
+  ],
+  "board": [
+   "بدي أدفع بالكرت؟",
+   "Can I pay by card?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "بقدر أدفع بالكرت لو سمحت؟",
+  "title": "كيف بتحكي «بدي أدفع بالكرت» بالإنجليزي؟ #13 🇵🇸",
+  "o1": "تابْعونا عشان ما تفوتكم الحلقة رقم أربعتاشر!",
+  "endQ": "الجاية: #14"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 13
+ }
+}
