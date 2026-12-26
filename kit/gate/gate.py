@@ -18,7 +18,7 @@ import argparse, hashlib, json, os, re, subprocess, sys, time
 W, H = 1080, 1920
 SAFE = (60, 220, 940, 1440)                 # x0, y0, x1, y1 on 1080x1920 (Ahmad's phone rule)
 BANDS = {                                    # seconds (min, max) per project and kind
-    ('build-it', 'why'): (28, 38), ('build-it', 'whatif'): (38, 50), ('build-it', 'fact'): (18, 30), ('build-it', None): (18, 50),
+    ('build-it', 'why'): (28, 38), ('build-it', 'whatif'): (38, 50), ('build-it', 'fact'): (13, 30), ('build-it', None): (18, 50),
     ('dark', 'chat'): (26, 45), ('dark', 'rule'): (24, 40), ('dark', 'jinn'): (45, 75), ('dark', None): (24, 75),
     ('yallah', 'phrase'): (22, 40), ('yallah', 'wheel'): (28, 45), ('yallah', None): (22, 45),
 }
