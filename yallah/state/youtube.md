@@ -221,3 +221,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
   frame timer replaced by a plain timer: `youtube/desk_fast.js` does that by itself now, `youtube/desk_switch.js` changes the channel
   without the account menu, and `YOUTUBE_STUDIO_UPLOAD.md` ("When Chrome draws nothing") has the four steps. No browser restart needed.
 - The two first Shorts went out 30 min and 2 h 15 min after their usual hour: do not read lesson 100's YouTube numbers as a format result.
+
+## Day 35 — Sat Dec 26 2026 (series #13-#15: pay by card 103, menu 104, hotel room 105; Shorts only), uploaded Dec 25 evening PT
+- Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-103 VKOBODwuQfo (Dec 26 5:00 AM PT), ma-104 N_PgUe6OmiQ (10:30 AM), ma-105 eJRYjQW50QQ (1:30 PM).
+- Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-103 wKfJtlR-Kcc (Dec 26 3:30 AM PT), pa-104 WRJeqeYoN-8 (8:00 AM), pa-105 9OmA4A_whuI (11:00 AM).
+- Test 11 openings: 103 and 105 quiz (odd), 104 control (even). Sheet: uploads commit e156ed2e.
