@@ -1,0 +1,36 @@
+episode: 237
+date: 2026-12-26
+video:
+  en: media/ep237-ubend-en.mp4
+  ar: media/ep237-ubend-ar.mp4
+# "Why is the pipe under your sink bent like a U? #14" (Why series, decoded engine, kit/decoded/builds/ubend). Hub midday run of Dec 26.
+# EN 30.5 s, AR 32.0 s at the engine's pace 1.12. Facts: a U-bend keeps water in its bend; that water is an air seal against sewer gas
+# (Wikipedia, "P-trap"). Sun Dec 27 midday slots. Arabic TikTok is this video only (playbook section 3); no send line (odd day).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-27T14:00:00Z"    # 06:00 PT Sun Dec 27
+    tiktok: "2026-12-27T16:00:00Z"     # 08:00 PT
+  title: "Why is the pipe under your sink bent like a U? #14 🚰"
+  text: |
+    Why is the pipe under your sink bent like a U? 🚰
+  next: "Follow for Why #15."
+  seo: "Why is the pipe under your sink bent like a U: the water in the bend is an air seal against sewer gas. Why series part 14."
+  tags:
+    tiktok: "#howitsmade #plumbing #sink #whyseries"
+    instagram: "#howitsmade #plumbing #sink #whyseries"
+    youtube: "#howitsmade #plumbing #sink"
+ar:
+  at:
+    default: "2026-12-27T12:00:00Z"    # 04:00 PT Sun Dec 27 (Studio)
+    tiktok: "2026-12-27T20:00:00Z"     # 12:00 PT
+  title: "ليش الأنبوب اللي تحت الحوض منحني على شكل U؟ #14 🚰"
+  text: |
+    ليش الأنبوب اللي تحت الحوض منحني على شكل U؟ 🚰
+  next: "تابعنا عشان ليش #15."
+  seo: "ليش الأنبوب اللي تحت الحوض منحني على شكل U: الموية في الانحناء تسوي ختم هوا ضد ريحة المجاري. سلسلة ليش، الجزء 14."
+  tags:
+    tiktok: "#كيف_ينصنع #حوض #سباكة #ليش"
+    instagram: "#كيف_ينصنع #حوض #سباكة #ليش"
+    youtube: "#كيف_ينصنع #حوض #سباكة"

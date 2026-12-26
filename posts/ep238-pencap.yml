@@ -1,0 +1,36 @@
+episode: 238
+date: 2026-12-26
+video:
+  en: media/ep238-pencap-en.mp4
+  ar: media/ep238-pencap-ar.mp4
+# "Hidden feature #3" (test slot B, the 15-second video of the playbook, decoded engine, kit/decoded/builds/pencap). Hub midday run of Dec 26.
+# EN 16.6 s, AR 15.5 s. Facts: the vented pen cap (Snopes, quoting BIC); ISO 11540 pen-cap standard from 1993 (Britain BS 7272 from 1990).
+# Sun Dec 27 midday slots. English YouTube at 15:30 PT (playbook section 3). No send line (odd day).
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-27T16:30:00Z"    # 08:30 PT
+    youtube: "2026-12-27T23:30:00Z"    # 15:30 PT, English YouTube only
+    tiktok: "2026-12-27T18:30:00Z"     # 10:30 PT
+  title: "The tiny hole in your pen cap can save a life 🖊️ Hidden feature #3"
+  text: |
+    This tiny hole in your pen cap can save a life. 🖊️
+  next: "Follow for hidden feature 4."
+  seo: "Hidden feature: the tiny hole in a pen cap lets air through if a child swallows it. Hidden feature series part 3."
+  tags:
+    tiktok: "#howitsmade #pens #safety #hiddenfeature"
+    instagram: "#howitsmade #pens #safety #hiddenfeature"
+    youtube: "#howitsmade #pens #safety"
+ar:
+  at:
+    default: "2026-12-27T15:00:00Z"    # 07:00 PT (Studio)
+  title: "الفتحة الصغيرة في غطا القلم ممكن تنقذ حياة 🖊️ ميزة مخفية #3"
+  text: |
+    الفتحة الصغيرة في غطا القلم ممكن تنقذ حياة. 🖊️
+  next: "تابعنا عشان ميزة مخفية 4."
+  seo: "ميزة مخفية: الفتحة الصغيرة في غطا القلم تخلي الهوا يمرّ لو الطفل بلعه. سلسلة ميزة مخفية، الجزء 3."
+  tags:
+    tiktok: "#كيف_ينصنع #أقلام #أمان #ميزة_مخفية"
+    instagram: "#كيف_ينصنع #أقلام #أمان #ميزة_مخفية"
+    youtube: "#كيف_ينصنع #أقلام #أمان"
