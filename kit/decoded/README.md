@@ -18,7 +18,10 @@ watch only 20-29 s of a 48 s video, and they swipe away from the static FOLLOW c
 - ENDING: no spoken follow sentence and no follow scene. In the build file write
   `AUTO_FOLLOW = True` and `NEXT = {'en': 'PART 11 NEXT', 'ar': 'الجزء 11 بكرا'}`; the engine slides a FOLLOW banner over the
   last 3 s of the last (still moving) scene and ends 0.5 s after the last word. `follow_card` stays only for old builds.
-- "Hidden feature #N" (from Dec 24, a test until Jan 4): 20-28 s (EN 68-88 words, AR 48-62); shape and topics in the playbook.
+- "Hidden feature #N" (from Dec 24, a test until Jan 4): #1 and #2 were 20-28 s (EN 68-88 words, AR 48-62). From #3 (made Dec 26)
+  it is the 15-SECOND video: 13-17 s (EN 43-55 words, AR 30-38), the reveal in the last 4 seconds, the last picture leads back to
+  the first. Why: viewers watched 12-13 s of #1 on YouTube whatever its length (22 s and 26 s), so half of it was not watched.
+  The gate allows 13-30 s for `--kind fact`. Shape and topics in the playbook.
 - The big label above the captions: `slabel(t, txt, k, col)` (pinned to the finished picture, inside the phone safe area).
   Never a `label()` above y 680. Every render ends with "SAFE AREA: ok" or "SAFE AREA: FAIL" (the label check, see the
   header of decoded.py); the result is written into the mp4 (comment "labels=OK") and the gate reads it there.
