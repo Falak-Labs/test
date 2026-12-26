@@ -30,6 +30,9 @@
 # LABEL CHECK: every label() and slabel() of a render is measured on the finished picture. A label whose ink leaves the
 # safe area (x 60-940, y 220-1440) is printed after the render and written to <video>.mp4.safe.txt, and the verdict goes
 # into the video itself (mp4 comment "labels=OK" or "labels=FAIL"). The gate (kit/gate/gate.py) fails the video on it.
+# PLACE NOTE (Dec 26 2026): the same comment says whether the build drew its own background ("bg=own": it defines
+# make_bg(kind), as builds/flush and builds/tap do) or stands in the workshop ("bg=workshop"). The gate fails a "What if"
+# that stands in the workshop: a "What if" opens in the place of its question (playbook/build-it.md).
 import sys, math, random, os, subprocess, json, wave
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -270,7 +273,9 @@ def follow_banner(im, k):
 # ---------------------------------------------------------------- load the build
 SCENES = []; MATI = []; ANCHORS = {}; EVENTS = {}; MERGE = {}; LABELS = {}; sfx = None
 AUTO_FOLLOW = False; NEXT = {}; FOLLOW_SECS = 3.0; TAIL = None      # a build may set these (see the header)
+_ENGINE_BG = make_bg
 exec(compile(open(BUILD).read(), BUILD, 'exec'), globals())
+OWN_BG = make_bg is not _ENGINE_BG          # the build drew its own place (see PLACE NOTE in the header)
 L = LABELS.get(LANG, {})
 ai = []; _p = 0
 for a in ANCHORS[LANG]: _p = a if isinstance(a, int) else find(a, _p + (1 if ai else 0)); ai.append(_p)   # word, or word index
@@ -416,10 +421,12 @@ def safe_report(out=None):
     for ln in lines: print('SAFE AREA:', ln)
     if lines: print('SAFE AREA: FAIL. Put a label above the captions with slabel(), or move it, and render again.')
     else: print('SAFE AREA: ok, every label that was drawn stays inside the phone safe area')
+    print('PLACE: ' + ('the build draws its own background' if OWN_BG else
+                       'the workshop. Fine for a "Why" or a "Hidden feature"; a "What if" needs its own make_bg(kind), the gate fails it otherwise'))
     if out:                                 # the verdict travels inside the video, so the gate finds it wherever the file is copied
         tmp = out + '.tag.mp4'
         r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', out, '-c', 'copy', '-movflags', '+faststart',
-                            '-metadata', 'comment=labels=' + ('FAIL' if lines else 'OK'), tmp])
+                            '-metadata', 'comment=labels=' + ('FAIL' if lines else 'OK') + ' bg=' + ('own' if OWN_BG else 'workshop'), tmp])
         if r.returncode == 0 and os.path.getsize(tmp) > 1000: os.replace(tmp, out)
         else:
             print('SAFE AREA: the verdict could not be written into the video (the gate will only warn)')
