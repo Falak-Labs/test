@@ -1,0 +1,7 @@
+# Yallah Say, episode 103: the pupils' English lines that both dialects share (hard word: Can I pay by card?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Can I pay by card
+L | p02k | Can I pay by card?
+A | p03k | Can I pay by card?
+L | p04k | By card? Yes.
+A | p05k | Right over there.

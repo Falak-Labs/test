@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Asking for the menu",
+ "word": {
+  "full": "Can I see the menu, please?",
+  "parts": [
+   "Can I see",
+   "the menu, please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I see the menu, please?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can I see the menu please"
+   }
+  ],
+  [
+   "Can I see the menu, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I see the menu, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "The menu, please.",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Right over there.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach mumkin nshoof la carte? Kifach tsewwel?",
+    "وَاش مُمْكِن نْشُوف لَا كَارْط؟ كِيفَاش تْسَوّل؟",
+    "Can I see the menu? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش ممكن نشوف لاكارط؟",
+   "Can I see the menu, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش ممكن نشوف لاكارط عافاك؟",
+  "title": "كيفاش تقول «واش ممكن نشوف لاكارط؟» بالإنجليزية؟ #14 🇲🇦",
+  "o1": "الجّاية رقم خمستاشر: تابْعنا باش ما تفوتكش!",
+  "endQ": "الجاية: #15"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bi2dar ashuf el-menu? Kif bitis2al?",
+    "بِقْدَر أِشُوف المَنْيُو؟ كِيف بِتْسَأل؟",
+    "Can I see the menu? How do you ask?"
+   ]
+  ],
+  "board": [
+   "بقدر أشوف المنيو؟",
+   "Can I see the menu, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "بقدر أشوف المنيو لو سمحت؟",
+  "title": "كيف بتحكي «بقدر أشوف المنيو؟» بالإنجليزي؟ #14 🇵🇸",
+  "o1": "تابْعونا عشان ما تفوتكم الحلقة رقم خمستاشر!",
+  "endQ": "الجاية: #15"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 14
+ }
+}
