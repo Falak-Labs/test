@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-26T10:26:56+00:00
+# Yallah Say Buffer channels, checked 2026-12-26T17:49:27+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -273,9 +273,9 @@
 - chat-office-ar ar.tiktok: sent, sent 2026-12-18T20:09:03.617Z, https://www.tiktok.com/@thedarktoldmear/video/7720738095980645645
 - chat-recipe-ar ar.tiktok: sent, sent 2026-12-25T15:09:15.347Z, https://www.tiktok.com/@thedarktoldmear/video/7723258666337471758
 - chat-road-ar ar.tiktok: sent, sent 2026-12-24T17:34:23.371Z, https://www.tiktok.com/@thedarktoldmear/video/7722925042144709901
-- chat-roof-ar ar.tiktok: scheduled, due 2026-12-26T17:32:17.000Z
+- chat-roof-ar ar.tiktok: sent, sent 2026-12-26T17:34:21.573Z, https://tiktok.com/@thedarktoldmear/video/7723667097049500941
 - chat-rule1-ar ar.tiktok: sent, sent 2026-12-22T15:10:02.615Z, https://www.tiktok.com/@thedarktoldmear/video/7722145670848662797
-- chat-school-ar ar.tiktok: scheduled, due 2026-12-26T15:01:05.000Z
+- chat-school-ar ar.tiktok: sent, sent 2026-12-26T15:08:15.734Z, https://tiktok.com/@thedarktoldmear/video/7723629417330674957
 - chat-taxi-ar ar.tiktok: sent, sent 2026-12-21T15:11:43.872Z, https://www.tiktok.com/@thedarktoldmear/video/7721775051388800269
 - chat-upstairs-ar ar.tiktok: sent, sent 2026-12-24T15:10:55.312Z, https://www.tiktok.com/@thedarktoldmear/video/7722888029391572237
 - chat-wedding-ar ar.tiktok: sent, sent 2026-12-22T17:34:41.778Z, https://www.tiktok.com/@thedarktoldmear/video/7722182908978449677
