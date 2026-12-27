@@ -53,10 +53,10 @@ SPARE = ("sT", "sA", "sL", "v1b")
 # DARIJA: the phrase had been copied from the Palestinian side (lessons 95 to 97 had the same drift). The voiced lines
 # (hook, cues) were right every time, so the hook of a lesson shows which words its dialect uses.
 # Each entry: a word that gives the wrong dialect away -> what this dialect says instead.
-NOT_DARIJA = {"تحكي": "تهضر (speak) or تقول (tell)", "احكي": "هضر", "بتحكي": "كتهضر", "أبطأ": "بشوية", "ابطأ": "بشوية", "بدي": "بغيت", "بدك": "بغيتي",
+NOT_DARIJA = {"هل": "واش", "تحكي": "تهضر (speak) or تقول (tell)","احكي": "هضر", "بتحكي": "كتهضر", "أبطأ": "بشوية", "ابطأ": "بشوية", "بدي": "بغيت", "بدك": "بغيتي",
               "وين": "فين", "سمحت": "عافاك (not لو سمحت)", "هلأ": "دابا", "كتير": "بزاف", "منيح": "مزيان", "ليش": "علاش", "قديش": "شحال / بشحال",
               "إيصال": "الوصل", "أدفع": "نخلص", "ادفع": "نخلص"}
-NOT_PALESTINIAN = {"عافاك": "لو سمحت", "فين": "وين", "كيفاش": "كيف", "بغيت": "بدي", "بغيتي": "بدك", "دابا": "هلأ", "واش": "(leave it out)", "بزاف": "كتير",
+NOT_PALESTINIAN = {"هل": "(leave it out)", "عافاك": "لو سمحت", "فين": "وين", "كيفاش": "كيف", "بغيت": "بدي", "بغيتي": "بدك", "دابا": "هلأ", "واش": "(leave it out)", "بزاف": "كتير",
                    "ديال": "تبع", "شحال": "قديش", "بشحال": "قديش", "تهضر": "تحكي", "هضر": "احكي", "بشوية": "شوي شوي"}
 
 
@@ -70,7 +70,7 @@ def dialect_problems(EP):
     out = []
     for loc, banned, name in (("ma", NOT_DARIJA, "Darija"), ("pa", NOT_PALESTINIAN, "Palestinian")):
         X = EP.get(loc) or {}
-        for field in ("board", "mean", "title"):
+        for field in ("board", "mean", "title", "ask"):
             v = X.get(field)
             text = v[0] if isinstance(v, list) and v else v if isinstance(v, str) else ""
             out += [f'{loc}.{field}: "{w}" is not {name}. Use: {banned[w]}' for w in _words(text) if w in banned]
@@ -100,11 +100,40 @@ def tashkeel_problems(EP):
     return out
 
 
+def _english(text):      # an English sentence as plain words, without "please": "Can I pay by card, please?" = "can i pay by card"
+    text = "".join(c if c.isalnum() else " " for c in text.lower())
+    return " ".join(w for w in text.split() if w != "please")
+
+
+def repeat_problems(EP, ep):
+    """A phrase or a reply that an earlier situation lesson (from 91 on) already has (playbook rule 9, "never a phrase twice").
+    Lessons 103 to 105 all answered "Right over there.", and 103 was lesson 95's phrase again.  A list of sentences (empty = fine)."""
+    out = []
+    word, reply = _english(EP["word"]["full"]), _english(EP["en"][4][0])
+    for n in range(91, int(ep)):
+        try:
+            old = json.load(open(os.path.join(LESSONS, f"{n}.json"), encoding="utf-8"))
+        except FileNotFoundError:
+            continue
+        if old.get("kind") != "situation":
+            continue
+        if _english(old["word"]["full"]) == word:
+            out.append(f'word.full: "{EP["word"]["full"]}" is the phrase of lesson {n}. Take the next phrase of the PHRASE BANK (playbook section 5).')
+        if _english(old["en"][4][0]) == reply:
+            out.append(f'en[4]: the reply "{EP["en"][4][0]}" is the reply of lesson {n}. Write the reply a real person gives to THIS phrase.')
+    return out
+
+
 def lesson(ep):
     EP = json.load(open(os.path.join(LESSONS, ep + ".json"), encoding="utf-8"))
     if str(ep).isdigit() and int(ep) >= 100:
         bad, bare = dialect_problems(EP), tashkeel_problems(EP)
         msg = []
+        if int(ep) >= FIRST_SEND and EP.get("kind") == "situation":
+            again = repeat_problems(EP, ep)
+            if again:
+                msg.append(f"REPEAT CHECK FAILED, lesson {ep}:\n  " + "\n  ".join(again) + f"\nChange yallah/lessons/{ep}.json, then run this step again. "
+                           "Nothing has been recorded yet.")
         if bad:
             msg.append(f"DIALECT CHECK FAILED, lesson {ep}:\n  " + "\n  ".join(bad) + f"\nChange these words in yallah/lessons/{ep}.json "
                        "(board, mean and title are what the viewer reads; the lesson's own hook line shows the dialect's words), then run this step again.")
@@ -140,14 +169,25 @@ SIT = {     # what a situation lesson (test 5, Dec 13 2026) says on its end card
     "pa": {"endWord": "جملة اليوم", "cta": "اكتبها بالتعليقات!", "endQ": "عجبتك؟", "ask": "كيف بتحكي بالإنجليزي؟"},
 }
 
+# The send line (Dec 27 2026, from lesson 109): the closing card names who to send the lesson to, in place of the comment call.
+# Sends are what carry a reel past its first audience, and our phrase lessons are the ones people send most.
+SEND = {
+    "ma": {"send": "صيفطها لصاحبك!", "sendSub": "اللي كيتعلم الإنجليزية"},
+    "pa": {"send": "ابعتها لصاحبك!", "sendSub": "اللي بيتعلّم إنجليزي"},
+}
+FIRST_SEND = 109
+FIRST_QUIZ = 109      # test 11 was read Dec 27: the quiz opening held more viewers on both channels, so every lesson opens so from here
+
 
 def opening(EP, ep, loc):
-    """How a situation lesson opens (test 11, Dec 23 2026).  "quiz": the first seconds ask before they tell: a big card with the phrase
-    in the dialect, the question, the English as blank boxes and a 3-2-1 count; the English appears when the hook's sentence ends,
-    with a ding.  "board": the English is on the board from the first frame (the look until Dec 23, and the control of the test).
-    The lesson file may say "open"; without it the odd lesson numbers open as a quiz and the even ones stay as they were, so the
-    two can be compared day by day.  A lesson whose board has no English line cannot open as a quiz."""
-    o = EP.get("open") or ("quiz" if str(ep).isdigit() and int(ep) % 2 == 1 else "board")
+    """How a situation lesson opens (test 11, Dec 23 2026; read Dec 27: the quiz wins).  "quiz": the first seconds ask before they
+    tell: a big card with the phrase in the dialect, the question, the English as blank boxes and a 3-2-1 count; the English appears
+    when the hook's sentence ends, with a ding.  "board": the English is on the board from the first frame (the look until Dec 23).
+    The lesson file may say "open"; without it every lesson from FIRST_QUIZ on opens as a quiz, and the lessons before it render as
+    they were made (odd numbers as a quiz, even numbers with the board).  A lesson whose board has no English line cannot open
+    as a quiz."""
+    n = int(ep) if str(ep).isdigit() else None
+    o = EP.get("open") or ("quiz" if n is not None and (n >= FIRST_QUIZ or n % 2 == 1) else "board")
     assert o in ("quiz", "board"), o
     return o if any(c.isascii() and c.isalpha() for c in EP[loc]["board"][1]) else "board"
 
@@ -166,6 +206,10 @@ def build_situation(EP, loc, ep=""):
     L = dict(LC["L"], **SIT[loc], meanAr="المعنى: " + X["mean"], endEq=X["mean"], ctaEn="Write the phrase in the comments!")
     if X.get("endQ"):           # a numbered series puts the next number on the end card (Dec 21 2026)
         L["endQ"] = X["endQ"]
+    if X.get("ask"):            # the red question of the quiz card, when the lesson has its own (a trap lesson names the mistake)
+        L["ask"] = X["ask"]
+    if str(ep).isdigit() and int(ep) >= FIRST_SEND:      # older lessons render as they were made
+        L.update(SEND[loc])
     PH = [(dz, ar, en, who, icon, {k: v for k, v in fl.items() if k != "tts"}) for (dz, ar), (en, who, icon, fl) in zip(X["ph"], EP["en"])]
     SAY = [fl.get("tts", en) for (en, who, icon, fl) in EP["en"]]
     assert len(PH) == 5 and len(SAY) == 5
