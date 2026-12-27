@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Wi-Fi password",
+ "word": {
+  "full": "What's the Wi-Fi password, please?",
+  "parts": [
+   "What's the",
+   "Wi-Fi password, please?"
+  ]
+ },
+ "en": [
+  [
+   "What's the Wi-Fi password, please?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "What's the Wi-Fi password... please"
+   }
+  ],
+  [
+   "What's the Wi-Fi password, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "What's the Wi-Fi password, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "The Wi-Fi password?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "It's on the receipt.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Shno huwa l-kod dyal l-wifi? Kifach tsewwel?",
+    "شْنُو هُوَ الْكُودْ دْيَالْ الْوِيفِي؟ كِيفَاش تْسَوّل؟",
+    "What's the Wi-Fi password? How do you ask?"
+   ]
+  ],
+  "board": [
+   "شنو هو الكود ديال الويفي؟",
+   "What's the Wi-Fi password, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "شنو هو الكود ديال الويفي عافاك؟",
+  "title": "كيفاش تقول «شنو هو الكود ديال الويفي؟» بالإنجليزية؟ #16 🇲🇦",
+  "o1": "الجّاية رقم سبعتاشر: واش نقدر نجلس هنا؟ تابْعنا!",
+  "endQ": "الجاية #17: واش نقدر نجلس هنا؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Shu l-password ta3 l-wifi? Kif bitis2al?",
+    "شُو الْبَاسْوُورْد تَبَع الْوَايْفَاي؟ كِيف بِتْسَأل؟",
+    "What's the Wi-Fi password? How do you ask?"
+   ]
+  ],
+  "board": [
+   "شو الباسوورد تبع الواي فاي؟",
+   "What's the Wi-Fi password, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "شو الباسوورد تبع الواي فاي لو سمحت؟",
+  "title": "كيف بتحكي «شو الباسوورد تبع الواي فاي؟» بالإنجليزي؟ #16 🇵🇸",
+  "o1": "الجّاية رقم سبعتاشر: بقدر أقعد هون؟ تابعونا!",
+  "endQ": "الجاية #17: بقدر أقعد هون؟"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 16
+ }
+}

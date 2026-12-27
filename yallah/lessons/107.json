@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Can I sit here?",
+ "word": {
+  "full": "Can I sit here, please?",
+  "parts": [
+   "Can I sit",
+   "here, please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I sit here, please?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can I sit here... please"
+   }
+  ],
+  [
+   "Can I sit here, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I sit here, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I sit here?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Yes, of course.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach nqder njles hna? Kifach tsewwel?",
+    "وَاش نْقْدَر نْجْلِس هْنَا؟ كِيفَاش تْسَوّل؟",
+    "Can I sit here? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش نقدر نجلس هنا؟",
+   "Can I sit here, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش نقدر نجلس هنا عافاك؟",
+  "title": "كيفاش تقول «واش نقدر نجلس هنا؟» بالإنجليزية؟ #17 🇲🇦",
+  "o1": "الجّاية رقم تمنتاشر: واش ممكن تصورنا؟ تابْعنا!",
+  "endQ": "الجاية #18: واش ممكن تصورنا؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bi2dar a2od hon? Kif bitis2al?",
+    "بِقْدَر أَقْعُد هُون؟ كِيف بِتْسَأل؟",
+    "Can I sit here? How do you ask?"
+   ]
+  ],
+  "board": [
+   "بقدر أقعد هون؟",
+   "Can I sit here, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "بقدر أقعد هون لو سمحت؟",
+  "title": "كيف بتحكي «بقدر أقعد هون؟» بالإنجليزي؟ #17 🇵🇸",
+  "o1": "الجّاية رقم تمنتاشر: ممكن تصوّرنا؟ تابعونا!",
+  "endQ": "الجاية #18: ممكن تصوّرنا؟"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 17
+ }
+}
