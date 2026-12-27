@@ -446,7 +446,8 @@
   {"key": "ep242-pulldoor-ar", "id": "UwkydGYVaxk", "channel": "Kef Tenbeni", "at": "2026-12-27T19:13Z"},
   {"key": "ep241-trip-en", "id": "GVutkkE-BF0", "channel": "Congrats Engineer", "at": "2026-12-27T19:16Z"},
   {"key": "ep242-pulldoor-en", "id": "okGINJZoqJI", "channel": "Congrats Engineer", "at": "2026-12-27T19:18Z"},
-  {"key": "ep246-waiter-en", "id": "L9dM9WkS5iE", "channel": "Congrats Engineer", "at": "2026-12-27T21:37Z"}
+  {"key": "ep246-waiter-en", "id": "L9dM9WkS5iE", "channel": "Congrats Engineer", "at": "2026-12-27T21:37Z"},
+  {"key": "ep246-waiter-ar", "id": "WfAbw2U6aWk", "channel": "Kef Tenbeni", "at": "2026-12-27T22:03Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
