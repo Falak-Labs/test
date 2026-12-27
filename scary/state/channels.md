@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-26T22:12:30+00:00
+# Yallah Say Buffer channels, checked 2026-12-27T06:10:25+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -60,7 +60,7 @@
 - chat-hotel-en en.tiktok: sent, sent 2026-12-19T21:05:43.987Z, https://www.tiktok.com/@thedarktoldme/video/7721123807204822285
 - chat-lake-en en.tiktok: sent, sent 2026-12-21T00:05:56.731Z, https://www.tiktok.com/@thedarktoldme/video/7721541316475227405
 - chat-monitor-en en.tiktok: sent, sent 2026-12-21T21:08:18.548Z, https://www.tiktok.com/@thedarktoldme/video/7721866674990861581
-- chat-recipe-en en.tiktok: scheduled, due 2026-12-27T00:00:22.000Z
+- chat-recipe-en en.tiktok: sent, sent 2026-12-27T00:05:40.169Z, https://tiktok.com/@thedarktoldme/video/7723767991267101966
 - chat-roommate-en en.tiktok: sent, sent 2026-12-18T17:18:36.512Z, https://www.tiktok.com/@thedarktoldme/video/7720694127293222157
 - chat-rule1-en en.tiktok: sent, sent 2026-12-22T17:14:30.576Z, https://www.tiktok.com/@thedarktoldme/video/7722177658888441119
 - chat-rule2-en en.tiktok: sent, sent 2026-12-22T21:04:53.984Z, https://www.tiktok.com/@thedarktoldme/video/7722237147264093453
