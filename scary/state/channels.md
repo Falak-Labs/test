@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-27T19:57:19+00:00
+# Yallah Say Buffer channels, checked 2026-12-27T20:48:32+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -266,7 +266,7 @@
 - chat-desert-ar ar.tiktok: sent, sent 2026-12-20T15:08:32.309Z, https://www.tiktok.com/@thedarktoldmear/video/7721403025486515470
 - chat-desert2-ar ar.tiktok: sent, sent 2026-12-23T20:06:44.300Z, https://www.tiktok.com/@thedarktoldmear/video/7722593173473725710
 - chat-farm-ar ar.tiktok: sent, sent 2026-12-21T17:34:58.631Z, https://www.tiktok.com/@thedarktoldmear/video/7721811963646332191
-- chat-firewood-ar ar.tiktok: scheduled, due 2026-12-27T20:02:06.000Z
+- chat-firewood-ar ar.tiktok: sent, sent 2026-12-27T20:06:05.270Z, https://tiktok.com/@thedarktoldmear/video/7724077312865586446
 - chat-grandpa-ar ar.tiktok: sent, sent 2026-12-19T20:07:08.549Z, https://www.tiktok.com/@thedarktoldmear/video/7721108703302225183
 - chat-group7-ar ar.tiktok: sent, sent 2026-12-27T17:34:06.046Z, https://tiktok.com/@thedarktoldmear/video/7724038129010658573
 - chat-guard-ar ar.tiktok: sent, sent 2026-12-20T20:05:28.258Z, https://www.tiktok.com/@thedarktoldmear/video/7721479583031250189
@@ -289,6 +289,7 @@
 - chellah-p2-ar ar.tiktok: sent, sent 2026-12-11T17:35:01.614Z, https://www.tiktok.com/@thedarktoldmear/video/7718100947112693005
 - chellah-p3-ar ar.instagram: sent, sent 2026-12-11T20:07:58.248Z, https://www.instagram.com/reel/Dg0jMPKIaMt/
 - chellah-p3-ar ar.tiktok: sent, sent 2026-12-11T20:07:01.522Z, https://www.tiktok.com/@thedarktoldmear/video/7718140290728496414
+- dark3d-whocame-p1-ar ar.tiktok: scheduled, due 2026-12-27T20:54:15.000Z
 - dolls-ar ar.tiktok: sent, sent 2026-12-14T15:11:29.339Z, https://www.tiktok.com/@thedarktoldmear/video/7719177297688841485
 - dunes-ar ar.tiktok: sent, sent 2026-12-17T17:35:37.926Z, https://www.tiktok.com/@thedarktoldmear/video/7720327723763240205
 - ep01-ar-yt ar.youtube: sent, sent 2026-11-24T17:55:20.652Z, https://www.youtube.com/shorts/ss_Dsqc3jFc
