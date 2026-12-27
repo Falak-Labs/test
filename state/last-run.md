@@ -1,4 +1,4 @@
-# Last posting run 2026-12-27T19:17:17+00:00
+# Last posting run 2026-12-27T19:37:18+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -464,14 +464,9 @@
 - ep240-wrongwave en.youtube: on hold in posts/ep240-wrongwave.yml
 - ep240-wrongwave ar.youtube: on hold in posts/ep240-wrongwave.yml
 - ep241-trip en.youtube: on hold in posts/ep241-trip.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep241-trip-en.mp4; using the raw GitHub link
-- ep241-trip en.tiktok: scheduled (Sun 27 Dec 22:10 UTC) id 6b316530cd21efd262b38736, with the AI label
 - ep241-trip ar.youtube: on hold in posts/ep241-trip.yml
 - ep241-trip ar.tiktok: on hold in posts/ep241-trip.yml
 - ep242-pulldoor en.youtube: on hold in posts/ep242-pulldoor.yml
--   note: GitHub Pages is not serving media/ep242-pulldoor-en.mp4; using the raw GitHub link
-- ep242-pulldoor en.tiktok: scheduled (Mon 28 Dec 00:40 UTC) id 6b316621099bea9d0329fa32, with the AI label
 - ep242-pulldoor ar.youtube: on hold in posts/ep242-pulldoor.yml
 - ep242-pulldoor ar.tiktok: on hold in posts/ep242-pulldoor.yml
 - ep238-pencap en.youtube: on hold in posts/ep238-pencap.yml
@@ -480,5 +475,20 @@
 - ep239-tap en.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.tiktok: on hold in posts/ep239-tap.yml
-- en: 4 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: nothing to hand over in this run, no Buffer API request
+- ep243-hug en.youtube: on hold in posts/ep243-hug.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+-   note: GitHub Pages is not serving media/ep243-hug-en.mp4; using the raw GitHub link
+- ep243-hug en.tiktok: scheduled (Mon 28 Dec 16:00 UTC) id 6b3169e3099bea9d032b93ec, with the AI label
+- ep243-hug ar.youtube: on hold in posts/ep243-hug.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+- ep243-hug ar.tiktok: scheduled (Mon 28 Dec 11:00 UTC) id 6b316a99becfa982019a39de, with the AI label
+- ep244-card en.youtube: on hold in posts/ep244-card.yml
+- ep244-card en.tiktok: scheduled (Mon 28 Dec 18:30 UTC) id 6b316a9a7b4f623d92942d3a, with the AI label
+- ep244-card ar.youtube: on hold in posts/ep244-card.yml
+- ep244-card ar.tiktok: on hold in posts/ep244-card.yml
+- ep245-car en.youtube: on hold in posts/ep245-car.yml
+- ep245-car en.tiktok: scheduled (Mon 28 Dec 21:00 UTC) id 6b316a9bcd21efd262b57172, with the AI label
+- ep245-car ar.youtube: on hold in posts/ep245-car.yml
+- ep245-car ar.tiktok: on hold in posts/ep245-car.yml
+- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
