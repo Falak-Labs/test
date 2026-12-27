@@ -1,4 +1,4 @@
-# Last posting run 2026-12-27T20:34:56+00:00
+# Last posting run 2026-12-27T20:51:34+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -465,11 +465,8 @@
 - ep240-wrongwave ar.youtube: on hold in posts/ep240-wrongwave.yml
 - ep241-trip en.youtube: on hold in posts/ep241-trip.yml
 - ep241-trip ar.youtube: on hold in posts/ep241-trip.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
-- ep241-trip ar.tiktok: scheduled (Sun 27 Dec 23:00 UTC) id 6b317673cd21efd262ba3e3d, with the AI label
 - ep242-pulldoor en.youtube: on hold in posts/ep242-pulldoor.yml
 - ep242-pulldoor ar.youtube: on hold in posts/ep242-pulldoor.yml
-- ep242-pulldoor ar.tiktok: scheduled (Mon 28 Dec 02:00 UTC) id 6b317674becfa982019ef9fa, with the AI label
 - ep238-pencap en.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.tiktok: on hold in posts/ep238-pencap.yml
@@ -480,9 +477,7 @@
 - ep243-hug ar.youtube: on hold in posts/ep243-hug.yml
 - ep244-card en.youtube: on hold in posts/ep244-card.yml
 - ep244-card ar.youtube: on hold in posts/ep244-card.yml
-- ep244-card ar.tiktok: scheduled (Mon 28 Dec 15:00 UTC) id 6b317675ff2c8162da89cdf9, with the AI label
 - ep245-car en.youtube: on hold in posts/ep245-car.yml
 - ep245-car ar.youtube: on hold in posts/ep245-car.yml
-- ep245-car ar.tiktok: scheduled (Mon 28 Dec 18:00 UTC) id 6b317677cd21efd262ba40e6, with the AI label
 - en: nothing to hand over in this run, no Buffer API request
-- ar: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: nothing to hand over in this run, no Buffer API request

@@ -1,4 +1,4 @@
-# Post status 2026-12-27T20:35:09+00:00
+# Post status 2026-12-27T20:51:36+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -648,7 +648,9 @@
 | ep24-nuclear | en.instagram | sent |  | 2026-11-13T18:03:53.880Z https://www.instagram.com/reel/DfsOrIiBXY_/ |
 | ep24-nuclear | en.tiktok | sent |  | 2026-11-13T18:02:37.770Z https://www.tiktok.com/@congratsengineer/video/7707717724159446285?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep24-nuclear | en.youtube | sent |  | 2026-11-13T18:01:59.505Z https://www.youtube.com/shorts/x_OopPVzYJY |
+| ep240-wrongwave | ar.instagram | not created |  |  |
 | ep240-wrongwave | ar.tiktok | scheduled (not re-read) |  | 2026-12-27T19:45:00.000Z |
+| ep240-wrongwave | en.instagram | not created |  |  |
 | ep240-wrongwave | en.tiktok | scheduled (not re-read) |  | 2026-12-27T19:40:00.000Z |
 | ep241-trip | ar.tiktok | scheduled (not re-read) |  | 2026-12-27T23:00:00.000Z |
 | ep241-trip | en.tiktok | scheduled (not re-read) |  | 2026-12-27T22:10:00.000Z |
