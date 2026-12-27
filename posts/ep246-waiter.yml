@@ -2,6 +2,7 @@ episode: 246
 date: 2026-12-27
 video:
   en: media/ep246-waiter-en.mp4
+  ar: media/ep246-waiter-ar.mp4
 # Build-It 3D long story (about 5 minutes), Sun Dec 27, made by the thread "Switch Engineer and Kef to funny 3D".
 # Owner, Dec 27: "a long story 5 mines for each on every day". YouTube is uploaded by hand (no studio: key, so the desk
 # leaves it). Instagram takes it after today's shorts: Reels over 3 minutes are not recommended to non-followers.
@@ -20,3 +21,17 @@ en:
     tiktok: "#funny #awkward #storytime"
     instagram: "#funny #awkward #storytime"
     youtube: "#funny #awkward #storytime"
+ar:
+  at:
+    default: "2026-12-28T04:00:00Z"     # 8:00 PM PT Dec 27
+    instagram: "2026-12-28T04:00:00Z"
+    tiktok: "2026-12-28T04:00:00Z"
+  title: "قلت للجرسون «وإنت بعد».. وصرت تحكم المدينة"
+  text: |
+    قال لك بالعافية وقلت له وإنت بعد. فيه حل واحد بس.
+    تابعنا عشان الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: قلت للجرسون وإنت بعد وصرت تحكم المدينة."
+  tags:
+    tiktok: "#قصص #مواقف #ضحك"
+    instagram: "#قصص #مواقف #ضحك"
+    youtube: "#قصص #مواقف #ضحك"
