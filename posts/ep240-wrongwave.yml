@@ -1,0 +1,37 @@
+episode: 240
+date: 2026-12-27
+video:
+  en: media/ep240-wrongwave-en.mp4
+  ar: media/ep240-wrongwave-ar.mp4
+# Funny 3D week, video 1 ("waved back at the wrong person"). Ahmad approved this pilot and asked for 3 a day from Dec 27.
+# Made by the thread "Switch Engineer and Kef to funny 3D" (growth/pilots/funny-3d). Microsoft Rocketbox assets, MIT.
+# No spoken follow line: the video loops; the follow ask is in the caption. YouTube is uploaded by hand (growth lead).
+hold: [en.youtube, ar.youtube, ar.instagram]
+en:
+  at:
+    default: "2026-12-27T19:30:00Z"
+    instagram: "2026-12-27T16:00:00Z"   # early on purpose: the Instagram poster takes the oldest due time first
+    tiktok: "2026-12-27T19:40:00Z"      # 11:40 PT
+  title: "Waved back at the wrong person? 👋"
+  text: |
+    Waved back at the wrong person? 👋 Has this happened to you?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when you wave back at someone who was waving at the person behind you."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-27T19:30:00Z"
+    instagram: "2026-12-27T14:00:00Z"   # early on purpose, as above
+    tiktok: "2026-12-27T19:45:00Z"      # 11:45 PT
+  title: "لوّحت لواحد وطلع يسلم على اللي وراك؟ 👋"
+  text: |
+    لوّحت لواحد وطلع يسلم على اللي وراك؟ 👋 صارت معك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو لوّحت لواحد وطلع يسلم على اللي وراك."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
