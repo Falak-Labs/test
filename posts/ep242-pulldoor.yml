@@ -5,8 +5,8 @@ video:
   ar: media/ep242-pulldoor-ar.mp4
 # Funny 3D week, video 3 (pushing a pull door).
 # Made by the thread "Switch Engineer and Kef to funny 3D" (kit/funny3d). Microsoft Rocketbox assets, MIT. No spoken follow
-# line: the video loops; the follow ask is in the caption. Arabic TikTok takes one 3D a day, so this one is held there.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+# line: the video loops; the follow ask is in the caption.
+hold: [en.youtube, ar.youtube, ar.instagram]
 en:
   at:
     default: "2026-12-28T00:30:00Z"
@@ -24,6 +24,7 @@ en:
 ar:
   at:
     default: "2026-12-27T23:30:00Z"
+    tiktok: "2026-12-28T02:00:00Z"   # Dec 27: all three go to Arabic TikTok (owner: 3 a day in the new style)
     instagram: "2026-12-27T14:10:00Z"   # early on purpose, as above
   title: "دفيت باب مكتوب عليه اسحب؟ 🚪"
   text: |
