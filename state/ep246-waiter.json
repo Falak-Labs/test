@@ -8,6 +8,15 @@
    "dueAt": "2026-12-28T01:00:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-27T21:28:32+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b318761ff2c8162da9144df",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-28T04:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-27T21:43:09+00:00"
   }
  }
 }

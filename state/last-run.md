@@ -1,4 +1,4 @@
-# Last posting run 2026-12-27T21:28:32+00:00
+# Last posting run 2026-12-27T21:43:09+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -474,14 +474,15 @@
 - ep239-tap ar.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.tiktok: on hold in posts/ep239-tap.yml
 - ep246-waiter en.youtube: on hold in posts/ep246-waiter.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep246-waiter-en.mp4; using the raw GitHub link
-- ep246-waiter en.tiktok: scheduled (Mon 28 Dec 01:00 UTC) id 6b3183f531208f43e1b4ce62, with the AI label
+- ep246-waiter ar.youtube: on hold in posts/ep246-waiter.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+-   note: GitHub Pages is not serving media/ep246-waiter-ar.mp4; using the raw GitHub link
+- ep246-waiter ar.tiktok: scheduled (Mon 28 Dec 04:00 UTC) id 6b318761ff2c8162da9144df, with the AI label
 - ep243-hug en.youtube: on hold in posts/ep243-hug.yml
 - ep243-hug ar.youtube: on hold in posts/ep243-hug.yml
 - ep244-card en.youtube: on hold in posts/ep244-card.yml
 - ep244-card ar.youtube: on hold in posts/ep244-card.yml
 - ep245-car en.youtube: on hold in posts/ep245-car.yml
 - ep245-car ar.youtube: on hold in posts/ep245-car.yml
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: nothing to hand over in this run, no Buffer API request
+- en: nothing to hand over in this run, no Buffer API request
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

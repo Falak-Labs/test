@@ -1,4 +1,4 @@
-# Post status 2026-12-27T21:32:38+00:00
+# Post status 2026-12-27T21:47:14+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -662,6 +662,7 @@
 | ep244-card | en.tiktok | scheduled (not re-read) |  | 2026-12-28T18:30:00.000Z |
 | ep245-car | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T18:00:00.000Z |
 | ep245-car | en.tiktok | scheduled (not re-read) |  | 2026-12-28T21:00:00.000Z |
+| ep246-waiter | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T04:00:00.000Z |
 | ep246-waiter | en.tiktok | scheduled (not re-read) |  | 2026-12-28T01:00:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
 | ep25-carrier | ar.tiktok | sent |  | 2026-11-14T04:01:15.046Z https://www.tiktok.com/@kef.tenbeni/video/7707872083191139598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
