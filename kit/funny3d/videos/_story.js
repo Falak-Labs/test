@@ -12,17 +12,23 @@ const CLIP = {idle:'idle_neutral_01', look:'idle_look_around_01', nervous:'idle_
   photo:'take_picture', cool:'walk_cool_01', hurt:'walk_bruised', funny:'walk_funny_01'};
 // captions: no punctuation, no tashkeel, *word* becomes a yellow word
 const caption = c => c.replace(/[.,!?:…،؟\u064b-\u0652]/g,'').replace(/\*([^*]+)\*/g,'{y:$1}');
+// a caption longer than 22 letters shrinks too small to read on a phone, so it is cut at the middle word
+const cut = c => { const w = c.split(' '); const len = s => s.replace(/[*\u064b-\u0652]/g,'').length;
+  if(len(c) <= 22 || w.length < 2) return [c];
+  let best = 1; for(let i=2;i<w.length;i++) if(Math.abs(len(w.slice(0,i).join(' '))-len(c)/2) < Math.abs(len(w.slice(0,best).join(' '))-len(c)/2)) best = i;
+  return [...cut(w.slice(0,best).join(' ')), ...cut(w.slice(best).join(' '))]; };
+const chunks = t => t.split(' / ').flatMap(cut);
 const spoken = b => b.replace(/ \/ /g,' ').replace(/\*/g,'');
 function parts(beats, i, max=1300){ const out = ['']; for(const b of beats){ const s = spoken(b[i]); if(out.at(-1).length + s.length > max) out.push(''); out[out.length-1] += (out.at(-1)?' ':'') + s; } return out; }
 export function story(beats, opt={}){
   const lang = i => ({ set: opt.set?.[i] || (i ? 'mall' : 'park'), hero: i ? 'Male_Adult_21' : 'Male_Adult_13', extra: i ? 'Male_Adult_19' : undefined,
-    captions: beats.flatMap(b => b[i].split(' / ').map(caption)), sfx: [] , shots: [], sets: {} });
+    captions: beats.flatMap(b => chunks(b[i]).map(caption)), sfx: [] , shots: [], sets: {} });
   const out = {en: lang(0), ar: lang(1)};
   for(const [i,L] of [[0,out.en],[1,out.ar]]){ let n = 0;
     beats.forEach((b,k) => { const name = 'b'+k; L.shots.push([n, name]); if(b[3]) L.sets[name] = (b[3]==='out') ? (i?'mall':'park') : b[3];
       const kind = b[2].split(' ')[0]; const fx = {crowd:'whoa', above:'whoa', run:'slide', walk:'pop', table:'pop', counter:'pop', phone:'pop', leave:'slide'}[kind];
       if(fx && k%2) L.sfx.push([n, fx]); else if(/shock/.test(b[2])) L.sfx.push([n,'thud']);
-      n += b[i].split(' / ').length; }); }
+      n += chunks(b[i]).length; }); }
   out.text = {en: parts(beats,0), ar: parts(beats,1)};
   out.stage = async api => {
     const {T, V, scene, look, face, put, person, crowdOf, mat, mesh, box, cyl} = api;
