@@ -1,0 +1,39 @@
+episode: 247
+date: 2026-12-28
+video:
+  en: media/ep247-name-en.mp4
+  ar: media/ep247-name-ar.mp4
+# Build-It 3D long story (about 5 minutes), Mon Dec 28, made by the thread "Switch Engineer and Kef to funny 3D".
+# YouTube is uploaded by hand (no studio: key, so the desk leaves it). Instagram takes it after the day's shorts.
+# Arabic TikTok goes at 08:00 UTC: first of the day's Kef posts and 3 h before the first short (TikTok refused one
+# of that account's posts as "potential spam" on Dec 27, so the long story goes first).
+hold: [en.youtube, ar.youtube]
+long: true
+en:
+  at:
+    default: "2026-12-29T01:00:00Z"     # 5:00 PM PT Dec 28
+    instagram: "2026-12-29T01:00:00Z"
+    tiktok: "2026-12-29T01:00:00Z"
+  title: "A Stranger Knows Your Name. You Don't Know His."
+  text: |
+    He knows your job and your mother. You said "of course I remember you".
+    Follow for the next one.
+  seo: "Funny 3D story: a stranger knows your name, your job and your mother, and you said of course I remember you."
+  tags:
+    tiktok: "#funny #awkward #storytime"
+    instagram: "#funny #awkward #storytime"
+    youtube: "#funny #awkward #storytime"
+ar:
+  at:
+    default: "2026-12-28T17:00:00Z"     # 9:00 AM PT Dec 28
+    instagram: "2026-12-28T17:00:00Z"
+    tiktok: "2026-12-28T08:00:00Z"      # 12:00 AM PT Dec 28
+  title: "يعرف اسمك.. وإنت ما تعرف اسمه"
+  text: |
+    قلت له أكيد متذكرك. وبعدين بدت المشكلة.
+    تابعنا عشان الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: واحد يعرف اسمك وإنت ما تعرف اسمه."
+  tags:
+    tiktok: "#قصص #مواقف #ضحك"
+    instagram: "#قصص #مواقف #ضحك"
+    youtube: "#قصص #مواقف #ضحك"
