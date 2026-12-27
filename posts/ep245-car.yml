@@ -1,0 +1,35 @@
+episode: 245
+date: 2026-12-27
+video:
+  en: media/ep245-car-en.mp4
+  ar: media/ep245-car-ar.mp4
+# Funny 3D week (Build-It), slot C, Mon Dec 28. Made by the thread "Switch Engineer and Kef to funny 3D" (kit/funny3d,
+# PR 156), queued by the hub midday run of Dec 27. Microsoft Rocketbox assets, MIT. No spoken follow line: the video loops;
+# the follow ask is in the caption. Arabic TikTok takes slot A only.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+studio: 1
+en:
+  at:
+    default: "2026-12-28T19:00:00Z"
+    tiktok: "2026-12-28T21:00:00Z"
+  title: "Jumped into the wrong car? 🚗"
+  text: |
+    Jumped into the wrong car? 🚗 What do you do next?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when you get into a stranger's car by mistake."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-28T18:00:00Z"
+  title: "ركبت سيارة مو سيارتك؟ 🚗"
+  text: |
+    ركبت سيارة مو سيارتك؟ 🚗 وش تسوي؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو ركبت سيارة واحد غريب بالغلط."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
