@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-27T20:48:32+00:00
+# Yallah Say Buffer channels, checked 2026-12-27T20:59:01+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -71,6 +71,7 @@
 - chellah-p1-en en.tiktok: sent, sent 2026-12-11T17:12:59.690Z, https://www.tiktok.com/@thedarktoldme/video/7718095283871157517
 - chellah-p2-en en.tiktok: sent, sent 2026-12-11T21:04:54.360Z, https://www.tiktok.com/@thedarktoldme/video/7718155063885319437
 - chellah-p3-en en.tiktok: sent, sent 2026-12-12T00:06:33.629Z, https://www.tiktok.com/@thedarktoldme/video/7718201770861661453
+- dark3d-whocame-p1-en en.tiktok: scheduled, due 2026-12-27T21:04:50.000Z
 - easternstate-p1-en en.tiktok: sent, sent 2026-12-14T17:13:44.173Z, https://www.tiktok.com/@thedarktoldme/video/7719208765651782942
 - easternstate-p2-en en.tiktok: sent, sent 2026-12-14T21:06:11.349Z, https://www.tiktok.com/@thedarktoldme/video/7719268745985756430
 - easternstate-p3-en en.tiktok: sent, sent 2026-12-15T00:05:33.047Z, https://www.tiktok.com/@thedarktoldme/video/7719314968423746829
@@ -289,7 +290,7 @@
 - chellah-p2-ar ar.tiktok: sent, sent 2026-12-11T17:35:01.614Z, https://www.tiktok.com/@thedarktoldmear/video/7718100947112693005
 - chellah-p3-ar ar.instagram: sent, sent 2026-12-11T20:07:58.248Z, https://www.instagram.com/reel/Dg0jMPKIaMt/
 - chellah-p3-ar ar.tiktok: sent, sent 2026-12-11T20:07:01.522Z, https://www.tiktok.com/@thedarktoldmear/video/7718140290728496414
-- dark3d-whocame-p1-ar ar.tiktok: scheduled, due 2026-12-27T20:54:15.000Z
+- dark3d-whocame-p1-ar ar.tiktok: sent, sent 2026-12-27T20:55:56.710Z, https://tiktok.com/@thedarktoldmear/video/7724089912051485965
 - dolls-ar ar.tiktok: sent, sent 2026-12-14T15:11:29.339Z, https://www.tiktok.com/@thedarktoldmear/video/7719177297688841485
 - dunes-ar ar.tiktok: sent, sent 2026-12-17T17:35:37.926Z, https://www.tiktok.com/@thedarktoldmear/video/7720327723763240205
 - ep01-ar-yt ar.youtube: sent, sent 2026-11-24T17:55:20.652Z, https://www.youtube.com/shorts/ss_Dsqc3jFc
