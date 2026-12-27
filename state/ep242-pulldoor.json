@@ -14,9 +14,10 @@
    "channel": "6af2ce9262b70b94b0dedc45",
    "service": "tiktok",
    "status": "scheduled",
-   "dueAt": "2026-12-28T02:00:00.000Z",
+   "dueAt": "2026-12-28T04:00:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-27T20:34:56+00:00"
+   "created": "2026-12-27T20:34:56+00:00",
+   "moved": "2026-12-27T22:10:54+00:00"
   }
  }
 }
