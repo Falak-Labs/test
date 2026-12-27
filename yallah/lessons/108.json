@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Taking a photo",
+ "word": {
+  "full": "Can you take a photo of us, please?",
+  "parts": [
+   "Can you take",
+   "a photo of us, please?"
+  ]
+ },
+ "en": [
+  [
+   "Can you take a photo of us, please?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can you take a photo of us... please"
+   }
+  ],
+  [
+   "Can you take a photo of us, please?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can you take a photo of us, please?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "A photo of us?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure! Say cheese!",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach mumkin tsawrna 3afak? Kifach tsewwel?",
+    "وَاش مُمْكِن تْصَوّرْنَا عَافَاك؟ كِيفَاش تْسَوّل؟",
+    "Can you take a photo of us? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش ممكن تصورنا؟",
+   "Can you take a photo of us, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش ممكن تصورنا عافاك؟",
+  "title": "كيفاش تقول «واش ممكن تصورنا؟» بالإنجليزية؟ #18 🇲🇦",
+  "o1": "الجّاية رقم تسعتاشر: ملّيت؟ تابْعنا!",
+  "endQ": "الجاية #19: ملّيت؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Mumkin tsawwirna lo sam7t? Kif bitis2al?",
+    "مُمْكِن تَصَوِّرْنا لُو سَمَحْت؟ كِيف بِتْسَأل؟",
+    "Can you take a photo of us? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن تصوّرنا؟",
+   "Can you take a photo of us, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن تصوّرنا لو سمحت؟",
+  "title": "كيف بتحكي «ممكن تصوّرنا؟» بالإنجليزي؟ #18 🇵🇸",
+  "o1": "الجّاية رقم تسعتاشر: زهقان؟ تابعونا!",
+  "endQ": "الجاية #19: زهقان؟"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 18
+ }
+}
