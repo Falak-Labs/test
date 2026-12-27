@@ -1,0 +1,22 @@
+episode: 246
+date: 2026-12-27
+video:
+  en: media/ep246-waiter-en.mp4
+# Build-It 3D long story (about 5 minutes), Sun Dec 27, made by the thread "Switch Engineer and Kef to funny 3D".
+# Owner, Dec 27: "a long story 5 mines for each on every day". YouTube is uploaded by hand (no studio: key, so the desk
+# leaves it). Instagram takes it after today's shorts: Reels over 3 minutes are not recommended to non-followers.
+hold: [en.youtube, ar.youtube]
+en:
+  at:
+    default: "2026-12-28T01:00:00Z"     # 5:00 PM PT
+    instagram: "2026-12-28T01:00:00Z"
+    tiktok: "2026-12-28T01:00:00Z"
+  title: "You Said \"You Too\" To A Waiter. Now You Run The City."
+  text: |
+    You said "you too" to a waiter. There is only one way to fix it.
+    Follow for the next one.
+  seo: "Funny 3D story: you said you too to a waiter, and now you run the city."
+  tags:
+    tiktok: "#funny #awkward #storytime"
+    instagram: "#funny #awkward #storytime"
+    youtube: "#funny #awkward #storytime"
