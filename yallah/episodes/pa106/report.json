@@ -1,0 +1,109 @@
+{
+ "lesson": "106",
+ "dialect": "pa",
+ "file": "yallah-say-pa-ep106.mp4",
+ "ok": true,
+ "problems": [],
+ "steps": {
+  "script": {
+   "seconds": 0.0,
+   "says": [
+    "14 beats, 7 voice lines, 176 characters"
+   ]
+  },
+  "page": {
+   "seconds": 0.1,
+   "says": [
+    "page /home/runner/work/test/test/out/pa106/page theme pa stickers running speech thumbs_up"
+   ]
+  },
+  "sound": {
+   "seconds": 2.5,
+   "says": [
+    "duration 0:31.63 (949 frames) | 11 shots, 14 beats | -14.0 LUFS, peak 0.657",
+    "quiz None | hard word None | end card 24.0667 | word parts (s): none (no hard word)"
+   ]
+  },
+  "picture": {
+   "seconds": 58.0,
+   "pieces": 2,
+   "at_once": 4,
+   "frames_per_second": 16.4
+  },
+  "join": {
+   "seconds": 0.1,
+   "says": []
+  },
+  "mux": {
+   "seconds": 21.3,
+   "says": []
+  },
+  "takes": {
+   "seconds": 1.6,
+   "says": [
+    "ok   o2      at   28.71s len 1.19s  match 0.944  (take offset +0.03s)",
+    "ok   o3      at   30.10s len 0.62s  match 0.993  (take offset +0.01s)",
+    "below 0.9: none"
+   ]
+  },
+  "frames": {
+   "seconds": 2.5,
+   "says": []
+  }
+ },
+ "voice_lines": {
+  "own": {
+   "folder": "darija/voice/pa106",
+   "lines": 7,
+   "characters": 176
+  },
+  "kids": {
+   "folder": "darija/voice/kids106",
+   "lines": 5,
+   "characters": 142
+  },
+  "kidscommon": {
+   "folder": "darija/voice/kidscommon",
+   "lines": 2,
+   "characters": 22
+  }
+ },
+ "frames": 949,
+ "duration": 31.6333,
+ "sha256": {
+  "page/script.js": "eb84e4f0468a34236d20ced5010fc5a5b0953ae1c8a22ea42357a7067604d64e",
+  "page/tl.js": "4a5bf1bfb97bb607f30c8a8fdcd8c563d94374dae2cc4147119c3174686dbfff",
+  "final.wav": "dbe1a72e297e77c05247a69192b3a1ec31d04832b80bab29cb4d66c54e764eda",
+  "yallah-say-pa-ep106.mp4": "7a3e55b03b605dadfa146b8f00b87ffee885446924cb9906a1e76856266057e0"
+ },
+ "video": {
+  "size": 11164790,
+  "frames": 949,
+  "width": 1080,
+  "height": 1920,
+  "rate": "30/1",
+  "audio_seconds": 31.633,
+  "audio_rate": "48000"
+ },
+ "takes_below_0.9": "none",
+ "sheet_times": [
+  1.6,
+  7.0,
+  9.7,
+  11.8,
+  13.54,
+  15.51,
+  17.84,
+  19.89,
+  21.51,
+  23.27,
+  25.67,
+  31.13
+ ],
+ "made_with": {
+  "python": "3.13.18",
+  "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers",
+  "playwright": "Version 1.63.0"
+ },
+ "seconds": 86.9
+}
