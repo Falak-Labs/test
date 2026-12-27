@@ -28,6 +28,15 @@
    "dueAt": "2026-12-27T19:02:25.000Z",
    "planned": "2026-12-27T21:00:00+02:00",
    "created": "2026-12-27T01:50:22+00:00"
+  },
+  "pa.instagram": {
+   "id": "18155613340566150",
+   "service": "instagram",
+   "via": "meta-api",
+   "link": "https://www.instagram.com/reel/DhdoRSMCHI4/",
+   "planned": "2026-12-27T21:00:00+02:00",
+   "created": "2026-12-27T19:00:19+00:00",
+   "status": "published"
   }
  }
 }
