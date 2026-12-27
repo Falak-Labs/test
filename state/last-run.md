@@ -1,4 +1,4 @@
-# Last posting run 2026-12-27T18:49:23+00:00
+# Last posting run 2026-12-27T19:05:19+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -461,11 +461,19 @@
 - ep236-flush ar.tiktok: on hold in posts/ep236-flush.yml
 - ep237-ubend en.youtube: on hold in posts/ep237-ubend.yml
 - ep237-ubend ar.youtube: on hold in posts/ep237-ubend.yml
+- ep240-wrongwave en.youtube: on hold in posts/ep240-wrongwave.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+-   note: GitHub Pages is not serving media/ep240-wrongwave-en.mp4; using the raw GitHub link
+- ep240-wrongwave en.tiktok: scheduled (Sun 27 Dec 19:40 UTC) id 6b316262463a1e3678840568, with the AI label
+- ep240-wrongwave ar.youtube: on hold in posts/ep240-wrongwave.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+-   note: GitHub Pages is not serving media/ep240-wrongwave-ar.mp4; using the raw GitHub link
+- ep240-wrongwave ar.tiktok: scheduled (Sun 27 Dec 19:45 UTC) id 6b316355463a1e36788482c0, with the AI label
 - ep238-pencap en.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.tiktok: on hold in posts/ep238-pencap.yml
 - ep239-tap en.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.tiktok: on hold in posts/ep239-tap.yml
-- en: nothing to hand over in this run, no Buffer API request
-- ar: nothing to hand over in this run, no Buffer API request
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
