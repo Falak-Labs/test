@@ -275,7 +275,7 @@ def caption_for(cfg, ep, lang, platform):
     tags = d.get("tags") or {}
     tags = tags if isinstance(tags, dict) else {"default": tags}
     t = (tags.get(platform) or tags.get("default") or "").strip()
-    if platform == "youtube":
+    if platform == "youtube" and not ep.get("long"):      # long: true = a video over 3 minutes, not a Short
         t = (t + " #Shorts").strip()
     if t:
         parts.append(t)
