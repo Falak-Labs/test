@@ -1,4 +1,4 @@
-# Last posting run 2026-12-27T22:20:22+00:00
+# Last posting run 2026-12-27T23:15:49+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -476,18 +476,12 @@
 - ep246-waiter en.youtube: on hold in posts/ep246-waiter.yml
 - ep246-waiter ar.youtube: on hold in posts/ep246-waiter.yml
 - ep247-name en.youtube: on hold in posts/ep247-name.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep247-name-en.mp4; using the raw GitHub link
-- ep247-name en.tiktok: scheduled (Tue 29 Dec 01:00 UTC) id 6b31901bcd21efd262c4cf70, with the AI label
 - ep247-name ar.youtube: on hold in posts/ep247-name.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
--   note: GitHub Pages is not serving media/ep247-name-ar.mp4; using the raw GitHub link
-- ep247-name ar.tiktok: scheduled (Mon 28 Dec 08:00 UTC) id 6b31910e7b4f623d92a3a68b, with the AI label
 - ep243-hug en.youtube: on hold in posts/ep243-hug.yml
 - ep243-hug ar.youtube: on hold in posts/ep243-hug.yml
 - ep244-card en.youtube: on hold in posts/ep244-card.yml
 - ep244-card ar.youtube: on hold in posts/ep244-card.yml
 - ep245-car en.youtube: on hold in posts/ep245-car.yml
 - ep245-car ar.youtube: on hold in posts/ep245-car.yml
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: nothing to hand over in this run, no Buffer API request
+- ar: nothing to hand over in this run, no Buffer API request
