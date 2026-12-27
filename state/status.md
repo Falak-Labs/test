@@ -1,4 +1,4 @@
-# Post status 2026-12-27T16:12:35+00:00
+# Post status 2026-12-27T18:49:34+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -636,7 +636,9 @@
 | ep236-flush | ar.instagram | not created |  |  |
 | ep236-flush | en.instagram | not created |  |  |
 | ep236-flush | en.tiktok | sent |  | 2026-12-27T00:31:28.110Z https://tiktok.com/@congratsengineer/video/7723774682872188173 |
-| ep237-ubend | ar.tiktok | scheduled (not re-read) |  | 2026-12-27T11:00:00.000Z |
+| ep237-ubend | ar.instagram | not created |  |  |
+| ep237-ubend | ar.tiktok | sent |  | 2026-12-27T11:02:44.787Z https://tiktok.com/@kef.tenbeni/video/7723937026122304781 |
+| ep237-ubend | en.instagram | not created |  |  |
 | ep237-ubend | en.tiktok | scheduled (not re-read) |  | 2026-12-27T16:00:00.000Z |
 | ep238-pencap | en.tiktok | scheduled (not re-read) |  | 2026-12-27T18:30:00.000Z |
 | ep239-tap | en.tiktok | scheduled (not re-read) |  | 2026-12-27T21:00:00.000Z |
