@@ -382,10 +382,13 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     arLine(CC.wc, { x: 540, y: 600, 'font-size': 40, fill: P.red }, L.endWord, 700);
     const cw = el('text', { x: 540, y: 706, 'font-size': 96, 'text-anchor': 'middle', fill: P.navy }, CC.wc); cw.textContent = WD.parts.join(WD.joint || '·'); fit(cw, 840);
     arLine(CC.wc, { x: 540, y: 780, 'font-size': 44, fill: P.cobalt }, L.endEq, 760);
-    CC.cta = el('g', {}, gC); const ct = arLine(CC.cta, { x: 500, y: 916, 'font-size': 88, fill: '#FFD23F' }, L.cta, 640);
+    // the call: "write it in the comments", or (L.send, from lesson 109) "send it to your friend" who is learning English
+    CC.cta = el('g', {}, gC); const ct = arLine(CC.cta, { x: 500, y: 916, 'font-size': 88, fill: '#FFD23F' }, L.send || L.cta, 640);
     CC.ic = el('g', {}, CC.cta); CC.ix = 500 + ct.getComputedTextLength() / 2 + 84;
-    CC.ic.innerHTML = `<path d="M-40 -36H40Q52 -36 52 -24V14Q52 26 40 26H-6L-30 48V26H-40Q-52 26 -52 14V-24Q-52 -36 -40 -36Z" fill="#fff"/><circle cx="-24" cy="-5" r="7" fill="${P.cobalt}"/><circle cx="0" cy="-5" r="7" fill="${P.cobalt}"/><circle cx="24" cy="-5" r="7" fill="${P.cobalt}"/>`;
-    CC.en = el('text', { x: 540, y: 968, 'font-size': 36, 'text-anchor': 'middle', fill: '#fff' }, gC); CC.en.textContent = L.ctaEn;
+    CC.ic.innerHTML = L.send ? `<path d="M-50 -8L50 -42L22 44L0 14Z" fill="#fff"/><path d="M0 14L50 -42L-16 6Z" fill="#DCE3F7"/><path d="M0 14V40L13 27Z" fill="#B9C6EE"/>`
+      : `<path d="M-40 -36H40Q52 -36 52 -24V14Q52 26 40 26H-6L-30 48V26H-40Q-52 26 -52 14V-24Q-52 -36 -40 -36Z" fill="#fff"/><circle cx="-24" cy="-5" r="7" fill="${P.cobalt}"/><circle cx="0" cy="-5" r="7" fill="${P.cobalt}"/><circle cx="24" cy="-5" r="7" fill="${P.cobalt}"/>`;
+    if (L.send) CC.en = arLine(gC, { x: 540, y: 978, 'font-size': 46, fill: '#fff' }, L.sendSub, 760);
+    else { CC.en = el('text', { x: 540, y: 968, 'font-size': 36, 'text-anchor': 'middle', fill: '#fff' }, gC); CC.en.textContent = L.ctaEn; }
     CC.fol = el('g', {}, gC); CC.fol.innerHTML = `<g filter="url(#fSh2)"><rect x="-200" y="-41" width="400" height="82" rx="41" fill="#F2B134"/></g><circle cx="132" cy="0" r="27" fill="${P.ink}"/><path d="M119 0H145M132 -13V13" stroke="#fff" stroke-width="7" stroke-linecap="round"/>`;
     arLine(CC.fol, { x: -34, y: 19, 'font-size': 52, fill: P.ink }, L.follow, 240);
     CC.sub = arLine(gC, { x: 540, y: 1128, 'font-size': 36, fill: '#fff' }, L.sub, 520);
