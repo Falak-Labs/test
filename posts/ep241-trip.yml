@@ -1,0 +1,35 @@
+episode: 241
+date: 2026-12-27
+video:
+  en: media/ep241-trip-en.mp4
+  ar: media/ep241-trip-ar.mp4
+# Funny 3D week, video 2 (tripping in front of strangers).
+# Made by the thread "Switch Engineer and Kef to funny 3D" (kit/funny3d). Microsoft Rocketbox assets, MIT. No spoken follow
+# line: the video loops; the follow ask is in the caption. Arabic TikTok takes one 3D a day, so this one is held there.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+en:
+  at:
+    default: "2026-12-27T22:00:00Z"
+    instagram: "2026-12-27T16:05:00Z"   # early on purpose: the Instagram poster takes the oldest due time first
+    tiktok: "2026-12-27T22:10:00Z"
+  title: "Tripped over nothing in public? 🫣"
+  text: |
+    Tripped over nothing in front of strangers? 🫣 What do you do next?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when you trip over nothing in front of strangers."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-27T21:30:00Z"
+    instagram: "2026-12-27T14:05:00Z"   # early on purpose, as above
+  title: "تكعبلت وطحت قدام الناس؟ 🫣"
+  text: |
+    تكعبلت وطحت قدام الناس؟ 🫣 وش تسوي بعدها؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو تكعبلت وطحت قدام الناس."
+  tags:
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

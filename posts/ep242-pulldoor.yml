@@ -1,0 +1,35 @@
+episode: 242
+date: 2026-12-27
+video:
+  en: media/ep242-pulldoor-en.mp4
+  ar: media/ep242-pulldoor-ar.mp4
+# Funny 3D week, video 3 (pushing a pull door).
+# Made by the thread "Switch Engineer and Kef to funny 3D" (kit/funny3d). Microsoft Rocketbox assets, MIT. No spoken follow
+# line: the video loops; the follow ask is in the caption. Arabic TikTok takes one 3D a day, so this one is held there.
+hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+en:
+  at:
+    default: "2026-12-28T00:30:00Z"
+    instagram: "2026-12-27T16:10:00Z"   # early on purpose: the Instagram poster takes the oldest due time first
+    tiktok: "2026-12-28T00:40:00Z"
+  title: "Pushed a door that says PULL? 🚪"
+  text: |
+    Pushed a door that says PULL, in front of a full cafe? 🚪 Been there?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when you push a door that says pull."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-27T23:30:00Z"
+    instagram: "2026-12-27T14:10:00Z"   # early on purpose, as above
+  title: "دفيت باب مكتوب عليه اسحب؟ 🚪"
+  text: |
+    دفيت باب مكتوب عليه اسحب والمقهى كله يشوفك؟ 🚪 صارت معك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو دفيت باب مكتوب عليه اسحب."
+  tags:
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
