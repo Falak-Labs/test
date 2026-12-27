@@ -226,3 +226,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-103 VKOBODwuQfo (Dec 26 5:00 AM PT), ma-104 N_PgUe6OmiQ (10:30 AM), ma-105 eJRYjQW50QQ (1:30 PM).
 - Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-103 wKfJtlR-Kcc (Dec 26 3:30 AM PT), pa-104 WRJeqeYoN-8 (8:00 AM), pa-105 9OmA4A_whuI (11:00 AM).
 - Test 11 openings: 103 and 105 quiz (odd), 104 control (even). Sheet: uploads commit e156ed2e.
+
+## Day 36 — Sun Dec 27 2026 (series #16-#18: Wi-Fi password 106, sit here 107, photo 108; Shorts only), uploaded Dec 26 evening PT
+- Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-106 Gq12hOX-Il4 (Dec 27 5:00 AM PT), ma-107 4ixjMyX6rvM (10:30 AM), ma-108 5-ZtjPbyULk (1:30 PM).
+- Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-106 3xYw4R8mStQ (Dec 27 3:30 AM PT), pa-107 0h0HWSslKv8 (8:00 AM), pa-108 T_MOfFf-Q84 (11:00 AM).
+- Test 11 openings: 107 quiz (odd), 106 and 108 control (even). 108's card names #19, the first trap of test 13.
