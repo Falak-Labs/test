@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-27T13:45:48+00:00
+# Yallah Say Buffer channels, checked 2026-12-27T19:57:19+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -260,7 +260,7 @@
 - chat-brother-ar ar.tiktok: sent, sent 2026-12-26T20:06:22.109Z, https://tiktok.com/@thedarktoldmear/video/7723706263900572942
 - chat-building-ar ar.tiktok: sent, sent 2026-12-18T17:35:45.060Z, https://www.tiktok.com/@thedarktoldmear/video/7720698875807419661
 - chat-camp-ar ar.tiktok: sent, sent 2026-12-18T15:12:39.751Z, https://www.tiktok.com/@thedarktoldmear/video/7720661829961256205
-- chat-carpark-ar ar.tiktok: scheduled, due 2026-12-27T15:02:07.000Z
+- chat-carpark-ar ar.tiktok: sent, sent 2026-12-27T15:08:30.203Z, https://tiktok.com/@thedarktoldmear/video/7724000493822921997
 - chat-chalet-ar ar.tiktok: sent, sent 2026-12-20T17:33:36.406Z, https://www.tiktok.com/@thedarktoldmear/video/7721440490968730893
 - chat-delivery-ar ar.tiktok: sent, sent 2026-12-24T20:05:55.226Z, https://www.tiktok.com/@thedarktoldmear/video/7722964116331105549
 - chat-desert-ar ar.tiktok: sent, sent 2026-12-20T15:08:32.309Z, https://www.tiktok.com/@thedarktoldmear/video/7721403025486515470
@@ -268,7 +268,7 @@
 - chat-farm-ar ar.tiktok: sent, sent 2026-12-21T17:34:58.631Z, https://www.tiktok.com/@thedarktoldmear/video/7721811963646332191
 - chat-firewood-ar ar.tiktok: scheduled, due 2026-12-27T20:02:06.000Z
 - chat-grandpa-ar ar.tiktok: sent, sent 2026-12-19T20:07:08.549Z, https://www.tiktok.com/@thedarktoldmear/video/7721108703302225183
-- chat-group7-ar ar.tiktok: scheduled, due 2026-12-27T17:30:51.000Z
+- chat-group7-ar ar.tiktok: sent, sent 2026-12-27T17:34:06.046Z, https://tiktok.com/@thedarktoldmear/video/7724038129010658573
 - chat-guard-ar ar.tiktok: sent, sent 2026-12-20T20:05:28.258Z, https://www.tiktok.com/@thedarktoldmear/video/7721479583031250189
 - chat-hotel-ar ar.tiktok: sent, sent 2026-12-25T20:05:17.894Z, https://www.tiktok.com/@thedarktoldmear/video/7723335014192057630
 - chat-istiraha-ar ar.tiktok: sent, sent 2026-12-19T17:33:38.172Z, https://www.tiktok.com/@thedarktoldmear/video/7721069382591368462
