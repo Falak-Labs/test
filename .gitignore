@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 ci_out/
 kit/out/
+kit/funny3d/node_modules/
