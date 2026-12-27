@@ -47,6 +47,7 @@ with wave.open(wav, 'wb') as w:
 mp4 = f'{OUT}/{slug}-{lang}.mp4'
 sh('ffmpeg','-v','error','-y','-i',f'{OUT}/{slug}-{lang}-silent.mp4','-i',wav,'-c:v','copy','-af','loudnorm=I=-14:TP=-1','-ar','48000','-c:a','aac','-b:a','160k','-shortest',mp4)
 d = info['duration']
-if not 22 <= d <= 36: print(f'FAIL  length {d:.1f} s (22 to 36): change the script')
-print(('GATE: FAIL ' if info['bad'] or not 22 <= d <= 36 else 'MADE ') + mp4)
-sys.exit(1 if info['bad'] or not 22 <= d <= 36 else 0)
+lo, hi = (240, 360) if slug.startswith('long-') else (22, 36)   # a long story is about 5 minutes
+if not lo <= d <= hi: print(f'FAIL  length {d:.1f} s ({lo} to {hi}): change the script')
+print(('GATE: FAIL ' if info['bad'] or not lo <= d <= hi else 'MADE ') + mp4)
+sys.exit(1 if info['bad'] or not lo <= d <= hi else 0)

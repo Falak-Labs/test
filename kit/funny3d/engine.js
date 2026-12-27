@@ -115,8 +115,14 @@ function face(a, dist=.95, fov=30, side=0, up=.02){ const h = headOf(a); look(h.
 
 // ---------- cast, props, staging ----------
 for(const f of [new FontFace('Poppins','url(/fonts/Poppins-ExtraBold.ttf)',{weight:'800'}), new FontFace('Tajawal','url(/fonts/ar/Tajawal-ExtraBold.ttf)',{weight:'800'})]){ await f.load(); document.fonts.add(f); }
-const SETS = {park, mall}; const main = SETS[V.set](); const extraSets = {harbour: harbour()};
-scene.add(main, ...Object.values(extraSets));
+function room(){ const g = new T.Group();
+  for(let x=-6;x<6;x++) for(let z=-4;z<14;z++) mesh(box(.995,.04,.995), mat((x+z&1)?0xb98a5e:0xac7f55, {roughness:.6}), x+.5,-.02,z+.5, g, false);
+  mesh(box(14,6,.3), mat(0xe9d8bd), 0,3,-4.2, g, false); for(const s of [-1,1]) mesh(box(.3,6,16), mat(0xdcc6a4), s*5.6,3,3.8, g, false);
+  for(const x of [-2.4,2.4]){ mesh(box(1.7,1.6,.08), mat(0x7a5236), x,2.4,-4.02, g, false); mesh(box(1.5,1.4,.06), lit(0xbfe4f5), x,2.4,-3.96, g, false); }
+  mesh(box(1.1,.8,.06), mat(0x35507a), 0,2.8,-4.0, g, false); mesh(box(1.9,.55,.8), mat(0x2f6b58), -3.6,.35,-2.8, g); mesh(box(1.9,.7,.22), mat(0x2f6b58), -3.6,.85,-3.2, g);
+  mesh(cyl(.3,.24,.55), mat(0xb8683f), 3.7,.28,-3.3, g); mesh(ball(.5), mat(0x3f8f45), 3.7,.95,-3.3, g); return g; }
+const SETS = {park: park(), mall: mall(), harbour: harbour(), room: room()};
+scene.add(...Object.values(SETS));
 const theBus = bus(); scene.add(theBus); const bird = pigeon(); scene.add(bird); const cv = paper();
 const everyone = []; let NOW = 0;
 async function person(name, sex='male'){ const a = await actor(name, sex); everyone.push(a); return a; }
@@ -149,13 +155,13 @@ function caption(t){ let c = CHUNKS[0]; for(const x of CHUNKS) if(x.start <= t+.
 
 // shots: [[first caption index, shot name], ...]; the last one may be 'loop' (the first picture again)
 const SHOT_LIST = V.shots.map(([i,n]) => [CHUNKS[i].start, n]);
-const bg = {park: sky('#4c8fe0','#ffd9a8'), mall: sky('#efe6d6','#d9cbb2'), harbour: sky('#4c8fe0','#ffd9a8')};
+const bg = {park: sky('#4c8fe0','#ffd9a8'), mall: sky('#efe6d6','#d9cbb2'), room: sky('#e9d8bd','#dcc6a4'), harbour: sky('#4c8fe0','#ffd9a8')};
 function pose(t){ NOW = t; let k = 0; while(k+1 < SHOT_LIST.length && SHOT_LIST[k+1][0] - .06 <= t) k++;
   let [start, name] = SHOT_LIST[k], u = Math.max(0, t - start);
   if(name === 'loop'){ NOW = t - DURATION; u = NOW; name = SHOT_LIST[0][1]; }
   for(const a of everyone) a.g.visible = false; theBus.visible = bird.visible = cv.visible = false;
   const where = (V.sets || {})[name] || V.set;
-  main.visible = where === V.set; for(const [n,g] of Object.entries(extraSets)) g.visible = n === where;
+  for(const [n,g] of Object.entries(SETS)) g.visible = n === where;
   scene.background = bg[where];
   SHOTS[name](u, NOW); scene.updateMatrixWorld(true); cam.updateMatrixWorld(true); return {k, name}; }
 window.frame = n => { const t = n/FPS; pose(t); r.render(scene, cam); out.drawImage(r.domElement, 0, 0, 1080, 1920); caption(t);
