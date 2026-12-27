@@ -1,4 +1,4 @@
-# Post status 2026-12-27T19:13:25+00:00
+# Post status 2026-12-27T19:25:22+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -650,6 +650,8 @@
 | ep24-nuclear | en.youtube | sent |  | 2026-11-13T18:01:59.505Z https://www.youtube.com/shorts/x_OopPVzYJY |
 | ep240-wrongwave | ar.tiktok | scheduled (not re-read) |  | 2026-12-27T19:45:00.000Z |
 | ep240-wrongwave | en.tiktok | scheduled (not re-read) |  | 2026-12-27T19:40:00.000Z |
+| ep241-trip | en.tiktok | scheduled (not re-read) |  | 2026-12-27T22:10:00.000Z |
+| ep242-pulldoor | en.tiktok | scheduled (not re-read) |  | 2026-12-28T00:40:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
 | ep25-carrier | ar.tiktok | sent |  | 2026-11-14T04:01:15.046Z https://www.tiktok.com/@kef.tenbeni/video/7707872083191139598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep25-carrier | ar.youtube | sent |  | 2026-11-13T20:01:50.935Z https://www.youtube.com/shorts/noezcIeSvbc |

@@ -1,4 +1,4 @@
-# Last posting run 2026-12-27T19:05:19+00:00
+# Last posting run 2026-12-27T19:17:17+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -462,18 +462,23 @@
 - ep237-ubend en.youtube: on hold in posts/ep237-ubend.yml
 - ep237-ubend ar.youtube: on hold in posts/ep237-ubend.yml
 - ep240-wrongwave en.youtube: on hold in posts/ep240-wrongwave.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep240-wrongwave-en.mp4; using the raw GitHub link
-- ep240-wrongwave en.tiktok: scheduled (Sun 27 Dec 19:40 UTC) id 6b316262463a1e3678840568, with the AI label
 - ep240-wrongwave ar.youtube: on hold in posts/ep240-wrongwave.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
--   note: GitHub Pages is not serving media/ep240-wrongwave-ar.mp4; using the raw GitHub link
-- ep240-wrongwave ar.tiktok: scheduled (Sun 27 Dec 19:45 UTC) id 6b316355463a1e36788482c0, with the AI label
+- ep241-trip en.youtube: on hold in posts/ep241-trip.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+-   note: GitHub Pages is not serving media/ep241-trip-en.mp4; using the raw GitHub link
+- ep241-trip en.tiktok: scheduled (Sun 27 Dec 22:10 UTC) id 6b316530cd21efd262b38736, with the AI label
+- ep241-trip ar.youtube: on hold in posts/ep241-trip.yml
+- ep241-trip ar.tiktok: on hold in posts/ep241-trip.yml
+- ep242-pulldoor en.youtube: on hold in posts/ep242-pulldoor.yml
+-   note: GitHub Pages is not serving media/ep242-pulldoor-en.mp4; using the raw GitHub link
+- ep242-pulldoor en.tiktok: scheduled (Mon 28 Dec 00:40 UTC) id 6b316621099bea9d0329fa32, with the AI label
+- ep242-pulldoor ar.youtube: on hold in posts/ep242-pulldoor.yml
+- ep242-pulldoor ar.tiktok: on hold in posts/ep242-pulldoor.yml
 - ep238-pencap en.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.youtube: on hold in posts/ep238-pencap.yml
 - ep238-pencap ar.tiktok: on hold in posts/ep238-pencap.yml
 - ep239-tap en.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.youtube: on hold in posts/ep239-tap.yml
 - ep239-tap ar.tiktok: on hold in posts/ep239-tap.yml
-- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: 4 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: nothing to hand over in this run, no Buffer API request
