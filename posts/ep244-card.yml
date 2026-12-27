@@ -5,8 +5,8 @@ video:
   ar: media/ep244-card-ar.mp4
 # Funny 3D week (Build-It), slot B, Mon Dec 28. Made by the thread "Switch Engineer and Kef to funny 3D" (kit/funny3d,
 # PR 156), queued by the hub midday run of Dec 27. Microsoft Rocketbox assets, MIT. No spoken follow line: the video loops;
-# the follow ask is in the caption. Arabic TikTok takes slot A only.
-hold: [en.youtube, ar.youtube, ar.instagram, ar.tiktok]
+# the follow ask is in the caption.
+hold: [en.youtube, ar.youtube, ar.instagram]
 studio: 1
 en:
   at:
@@ -25,6 +25,7 @@ en:
 ar:
   at:
     default: "2026-12-28T15:00:00Z"
+    tiktok: "2026-12-28T15:00:00Z"   # Dec 27: all three go to Arabic TikTok (owner: 3 a day in the new style)
   title: "قلت الحساب علي والبطاقة انرفضت؟ 💳"
   text: |
     قلت الحساب علي والبطاقة انرفضت؟ 💳 وش تسوي؟
