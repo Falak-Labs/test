@@ -22,7 +22,7 @@ srv.listen(0, '127.0.0.1', async () => {
     cp.execFileSync('ffmpeg', ['-v','error','-y','-framerate','1','-i',`${tmp}/s%02d.jpg`,'-vf',`scale=270:-1,tile=6x${Math.ceil(i/6)}`,'-frames:v','1','-q:v','4',`${base}-shots.jpg`]); await b0.close(); }
   else { await b0.close(); const K = Math.min(4, os.cpus().length), N = info.frames;
     await Promise.all([...Array(K).keys()].map(async k => { const [b,p] = await open(), a = Math.floor(N*k/K), z = Math.floor(N*(k+1)/K);
-      const ff = cp.spawn('ffmpeg', ['-v','error','-y','-f','image2pipe','-framerate','30','-i','-','-c:v','libx264','-crf','20','-preset','fast','-pix_fmt','yuv420p', `${base}-part${k}.mp4`], {stdio:['pipe','inherit','inherit']});
+      const ff = cp.spawn('ffmpeg', ['-v','error','-y','-f','image2pipe','-framerate','30','-i','-','-c:v','libx264','-crf','20','-preset','fast', ...(slug.startsWith('long-') ? ['-maxrate','1900k','-bufsize','4M'] : []),'-pix_fmt','yuv420p', `${base}-part${k}.mp4`], {stdio:['pipe','inherit','inherit']});
       for(let n=a;n<z;n++) if(!ff.stdin.write(await jpg(p,n))) await new Promise(r => ff.stdin.once('drain', r));
       ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close(); }));
     fs.writeFileSync(`${base}.txt`, [...Array(K).keys()].map(k => `file '${slug}-${lang}-part${k}.mp4'`).join('\n'));

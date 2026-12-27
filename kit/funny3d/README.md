@@ -23,3 +23,17 @@ Characters and animations are read from `/mnt/project-files/growth/funny3d` (set
 8. Save finals to `/mnt/project-files/growth/funny3d/out/<date>/`, post with the AI label on, and commit the new `videos/` files by pull request.
 
 Sound is a voice plus small synthesised effects (`sfx: [[captionIndex, kind]]`, kinds in `make.py`). No music, no AI pictures or video, no paid assets. Licences: `/mnt/project-files/growth/funny3d/LICENSES.md`.
+
+## One long story (about 5 minutes, one a day for each channel)
+Ahmad's ask of Dec 27 2026. Slots (growth lead): English 5 PM PT (send by 4 PM), Arabic 8 PM PT (send by 7 PM), with title and caption.
+`videos/long-waiter.js` is the model. A new story is only words: `videos/long-<name>.js` calls `story([...])` from `videos/_story.js`
+with one beat per line `[english, arabic, shot, place?]` (the shot words are listed at the top of `_story.js`; places are `room` and `out`).
+Aim for about 950 English words and 650 Arabic words (about 5 minutes). Arabic carries tashkeel. Draw everything; no AI pictures or video.
+
+1. Write the voice texts: `node -e "import('./videos/long-<name>.js').then(m=>require('fs').writeFileSync('videos/long-<name>.text.json',JSON.stringify(m.default.text,null,1)))"`
+2. Record each part (same voices, one take each; the English parts start with `[deadpan] `). A part is at most 1300 characters.
+3. Time the words: `OUT=/tmp/f5 python3 align.py long-<name> en part1.mp3 part2.mp3 ...` (and `ar`). No transcription needed. It writes the joined voice wav.
+4. Check one still per shot first: `OUT=/tmp/f5 python3 make.py long-<name> en /tmp/f5/long-<name>-en-voice.wav --stills`, look at the sheet, fix framing.
+5. Render without `--stills` (run it in the background: it takes well over 10 minutes), then
+   `python3 ../gate/gate.py --project build-it --lang en --min 240 --max 360 <file>.mp4`.
+The file must stay under 95 MB (it goes through GitHub); `run.js` caps the bitrate for `long-` videos.
