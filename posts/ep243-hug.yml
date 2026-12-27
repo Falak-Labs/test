@@ -1,0 +1,36 @@
+episode: 243
+date: 2026-12-27
+video:
+  en: media/ep243-hug-en.mp4
+  ar: media/ep243-hug-ar.mp4
+# Funny 3D week (Build-It), slot A, Mon Dec 28. Made by the thread "Switch Engineer and Kef to funny 3D" (kit/funny3d,
+# PR 156), queued by the hub midday run of Dec 27. Microsoft Rocketbox assets, MIT. No spoken follow line: the video loops;
+# the follow ask is in the caption. Arabic TikTok takes slot A only.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-28T14:00:00Z"
+    tiktok: "2026-12-28T16:00:00Z"
+  title: "Hugged by a total stranger? 🫂"
+  text: |
+    Hugged by a total stranger who says "remember me?" 🫂 What do you do next?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when a stranger hugs you and asks if you remember him."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-28T12:00:00Z"
+    tiktok: "2026-12-28T11:00:00Z"
+  title: "واحد غريب حضنك وقال عرفتني؟ 🫂"
+  text: |
+    واحد غريب حضنك وقال عرفتني؟ 🫂 وش تسوي؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو حضنك واحد ما تعرفه وقال عرفتني."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
