@@ -1,4 +1,4 @@
-# Yallah Say: posts that need another method, checked 2026-12-27T06:10:25+00:00
+# Yallah Say: posts that need another method, checked 2026-12-27T13:45:48+00:00
 
 Buffer did not post these. studio = YouTube Studio in the owner's Chrome (/YOUTUBE_STUDIO_UPLOAD.md); browser = the
 platform's own site in the owner's Chrome. When one of them goes out, note its link in state/youtube.md or here.
