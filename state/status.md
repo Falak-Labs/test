@@ -1,4 +1,4 @@
-# Post status 2026-12-27T19:44:28+00:00
+# Post status 2026-12-27T20:35:09+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -641,7 +641,7 @@
 | ep237-ubend | en.instagram | not created |  |  |
 | ep237-ubend | en.tiktok | scheduled (not re-read) |  | 2026-12-27T16:00:00.000Z |
 | ep238-pencap | en.tiktok | scheduled (not re-read) |  | 2026-12-27T18:30:00.000Z |
-| ep239-tap | en.tiktok | scheduled (not re-read) |  | 2026-12-27T21:00:00.000Z |
+| ep239-tap | en.tiktok | skipped (not re-read) |  | 2026-12-27T21:00:00.000Z |
 | ep24-nuclear | ar.instagram | sent |  | 2026-11-13T17:04:23.508Z https://www.instagram.com/reel/DfsH5d9TrwE/ |
 | ep24-nuclear | ar.tiktok | sent |  | 2026-11-14T06:01:14.337Z https://www.tiktok.com/@kef.tenbeni/video/7707902946935115021?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep24-nuclear | ar.youtube | sent |  | 2026-11-13T17:02:49.559Z https://www.youtube.com/shorts/XyFgXUUBNJo |
@@ -650,11 +650,15 @@
 | ep24-nuclear | en.youtube | sent |  | 2026-11-13T18:01:59.505Z https://www.youtube.com/shorts/x_OopPVzYJY |
 | ep240-wrongwave | ar.tiktok | scheduled (not re-read) |  | 2026-12-27T19:45:00.000Z |
 | ep240-wrongwave | en.tiktok | scheduled (not re-read) |  | 2026-12-27T19:40:00.000Z |
+| ep241-trip | ar.tiktok | scheduled (not re-read) |  | 2026-12-27T23:00:00.000Z |
 | ep241-trip | en.tiktok | scheduled (not re-read) |  | 2026-12-27T22:10:00.000Z |
+| ep242-pulldoor | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T02:00:00.000Z |
 | ep242-pulldoor | en.tiktok | scheduled (not re-read) |  | 2026-12-28T00:40:00.000Z |
 | ep243-hug | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T11:00:00.000Z |
 | ep243-hug | en.tiktok | scheduled (not re-read) |  | 2026-12-28T16:00:00.000Z |
+| ep244-card | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T15:00:00.000Z |
 | ep244-card | en.tiktok | scheduled (not re-read) |  | 2026-12-28T18:30:00.000Z |
+| ep245-car | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T18:00:00.000Z |
 | ep245-car | en.tiktok | scheduled (not re-read) |  | 2026-12-28T21:00:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
 | ep25-carrier | ar.tiktok | sent |  | 2026-11-14T04:01:15.046Z https://www.tiktok.com/@kef.tenbeni/video/7707872083191139598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
