@@ -1,0 +1,130 @@
+{
+ "kind": "situation",
+ "title": "I'm bored.",
+ "open": "quiz",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 19
+ },
+ "word": {
+  "full": "I'm bored.",
+  "parts": [
+   "I'm",
+   "bored."
+  ]
+ },
+ "en": [
+  [
+   "I'm bored.",
+   "A",
+   "fe:sleepy",
+   {
+    "tts": "I'm... bored"
+   }
+  ],
+  [
+   "I'm bored.",
+   "L",
+   "fe:sleepy",
+   {}
+  ],
+  [
+   "I'm bored.",
+   "A",
+   "fe:sleepy",
+   {}
+  ],
+  [
+   "So bored!",
+   "L",
+   "fe:sleepy",
+   {}
+  ],
+  [
+   "Let's go out!",
+   "A",
+   "fe:party",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Mlliti? Bzzaf kayqoulouha ghalat! Chnou s-s7i7?",
+    "مْلِّيتي؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟",
+    "Bored? Many say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "ملّيت؟",
+   "I'm bored."
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha! «boring» ya3ni momill.",
+    "عاوْدها! «boring» يعني مُمِلّ."
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "ملّيت!",
+  "title": "«ملّيت» بالإنجليزية ماشي I'm boring ❌ #19 🇲🇦",
+  "ask": "ماشي I'm boring ❌ شنو الصحيح؟",
+  "o1": "الجّاية رقم عشرين: واش نقدر نْجرّبها؟ تابْعنا!",
+  "endQ": "الجاية #20: واش نقدر نجرّبها؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Zah2an? Aktar en-nas bti7kiha ghalat! Shu es-sa7?",
+    "زَهْقان؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟",
+    "Bored? Most people say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "زهقان؟",
+   "I'm bored."
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra! «boring» ya3ni mumill.",
+    "كمان مَرّة! «boring» يعني مُمِلّ."
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "أنا زهقان!",
+  "title": "«زهقان» بالإنجليزي مش I'm boring ❌ #19 🇵🇸",
+  "ask": "مش I'm boring ❌ شو الصح؟",
+  "o1": "الجّاية رقم عشرين: ممكن أَقيسها؟ تابعونا!",
+  "endQ": "الجاية #20: ممكن أقيسها؟"
+ }
+}
