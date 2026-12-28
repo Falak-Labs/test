@@ -224,6 +224,13 @@ function caption(t){ let c = CHUNKS[0]; for(const x of CHUNKS) if(x.start <= t+.
     out.fillStyle = col; out.fillText(w,x,0); x += (LANG==='ar'?-1:1)*(ws[i]+sp); });
   out.restore(); }
 
+// optional headline, pinned at the top for the whole video (inside x 60-940, y 220-420): headline:'...' in the language block
+function headline(){ if(!V.headline) return; out.save(); out.font = LANG==='ar' ? '800 72px Tajawal' : '800 62px Poppins';
+  out.direction = LANG==='ar'?'rtl':'ltr'; out.textAlign = 'center'; out.textBaseline = 'middle';
+  const w = out.measureText(V.headline).width, sc = Math.min(1, 800/w), bw = w*sc + 64;
+  out.fillStyle = '#fff'; out.shadowColor = 'rgba(0,0,0,.4)'; out.shadowBlur = 14; out.shadowOffsetY = 6;
+  out.beginPath(); out.roundRect(500 - bw/2, 250, bw, 120, 30); out.fill(); out.shadowColor = 'transparent';
+  out.translate(500, LANG==='ar' ? 314 : 312); out.scale(sc, sc); out.fillStyle = '#111016'; out.fillText(V.headline, 0, 0); out.restore(); }
 // shots: [[first caption index, shot name], ...]; the last one may be 'loop' (the first picture again)
 const SHOT_LIST = V.shots.map(([i,n]) => [CHUNKS[i].start, n]);
 const bg = {park: sky('#4c8fe0','#ffd9a8'), mall: sky('#efe6d6','#d9cbb2'), room: sky('#e9d8bd','#dcc6a4'), harbour: sky('#4c8fe0','#ffd9a8')};
@@ -237,13 +244,13 @@ function pose(t){ NOW = t; let k = 0; while(k+1 < SHOT_LIST.length && SHOT_LIST[
   SHOTS[name](u, NOW); scene.updateMatrixWorld(true); cam.updateMatrixWorld(true); return {k, name}; }
 window.frame = n => { const t = n/FPS, at = pose(t); const fast = !LONG && FAST.has(at.name), N = fast ? 3 : 1;
   for(let k=0;k<N;k++){ if(fast) pose(t + (k/(N-1) - .5)/FPS*.6); if(LONG) r.render(scene, cam); else composer.render(); out.globalAlpha = 1/(k+1); out.drawImage(r.domElement, 0, 0, 1080, 1920); }
-  out.globalAlpha = 1; caption(t);
+  out.globalAlpha = 1; caption(t); headline();
   return document.getElementById('o').toDataURL('image/jpeg', .9); };
 // framing check: in the middle of every shot at least one head is on screen, above the captions
 window.info = () => { const bad = []; SHOT_LIST.forEach(([start,name],k) => { const end = k+1 < SHOT_LIST.length ? SHOT_LIST[k+1][0] : DURATION;
     pose((start+end)/2);
-    const seen = everyone.some(a => { if(!a.g.visible) return false; const p = headOf(a).project(cam); const x = (p.x+1)*540, y = (1-p.y)*960; return p.z < 1 && x > 60 && x < 1020 && y > 80 && y < 1230; });
+    const seen = everyone.some(a => { if(!a.g.visible) return false; const p = headOf(a).project(cam); const x = (p.x+1)*540, y = (1-p.y)*960; return p.z < 1 && x > 60 && x < 1020 && y > (V.headline ? 450 : 80) && y < 1230; });
     if(!seen) bad.push(`shot ${k} "${name}" at ${start.toFixed(1)} s: no face in the picture above the captions`); });
   const mids = SHOT_LIST.map(([s],k) => (s + (k+1 < SHOT_LIST.length ? SHOT_LIST[k+1][0] : DURATION))/2);
-  return {duration: DURATION, frames: Math.round(DURATION*FPS), shots: SHOT_LIST.length, bad, mids, sfx: (V.sfx || []).map(([i,k]) => [CHUNKS[i].start, k])}; };
+  return {headline: !!V.headline, duration: DURATION, frames: Math.round(DURATION*FPS), shots: SHOT_LIST.length, bad, mids, sfx: (V.sfx || []).map(([i,k]) => [CHUNKS[i].start, k])}; };
 window.ready = true;
