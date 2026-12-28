@@ -1,0 +1,36 @@
+episode: 249
+date: 2026-12-28
+video:
+  en: media/ep249-earphones-en.mp4
+  ar: media/ep249-earphones-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 28 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot B, Tue Dec 29: test 15, a person on screen says why to follow (tomorrow: you answer his phone call).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-29T16:30:00Z"
+    youtube: "2026-12-29T23:30:00Z"
+    tiktok: "2026-12-29T18:30:00Z"
+  title: "Singing and the earphones weren't in? 🎧"
+  text: |
+    Singing with your eyes closed and your earphones were not connected? 🎧 What do you do next?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when you sang out loud and your earphones were not connected."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-29T15:00:00Z"
+    tiktok: "2026-12-29T15:00:00Z"
+  title: "تغني والسماعة مو شابكة؟ 🎧"
+  text: |
+    تغني بأعلى صوتك والسماعة مو شابكة؟ 🎧 وش تسوي؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو غنيت والسماعة مو شابكة."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

@@ -1,0 +1,35 @@
+episode: 248
+date: 2026-12-28
+video:
+  en: media/ep248-bus-en.mp4
+  ar: media/ep248-bus-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 28 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot A, Tue Dec 29: follow-up of the 'waved back' winner; the control for tests 14 and 15.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-29T14:00:00Z"
+    tiktok: "2026-12-29T16:00:00Z"
+  title: "Waved bye and the bus stopped? 🚌"
+  text: |
+    Waved goodbye to your friend and the bus stopped for you? 🚌 Has this happened to you?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when the bus stops because you waved goodbye."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-29T12:00:00Z"
+    tiktok: "2026-12-29T11:00:00Z"
+  title: "لوحت لصاحبك ووقف لك الباص؟ 🚌"
+  text: |
+    لوحت لصاحبك ووقف لك الباص؟ 🚌 صارت لك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: وش تسوي لو وقف لك الباص وإنت تلوح لصاحبك."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

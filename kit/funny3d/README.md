@@ -22,6 +22,11 @@ Characters and animations are read from `/mnt/project-files/growth/funny3d` (set
 7. **Check**: `python3 ../gate/gate.py --project build-it --lang <en|ar> <file.mp4>` must pass. Look at one frame per second too.
 8. Save finals to `/mnt/project-files/growth/funny3d/out/<date>/`, post with the AI label on, and commit the new `videos/` files by pull request.
 
+## Shorts as one list of lines (`videos/_short.js`, Dec 28)
+`short({en, ar, stage})` takes one list of lines per language (`[text, {shot, sfx, say}]`) and makes the captions (long ones are
+cut), shots, lips and `text` for the voice from it, so nothing is counted by hand. Model: `videos/bus-goodbye.js`. In a long
+story the shot `laugh <who>` shows someone laughing out loud.
+
 ## Talking, faces and moves (Ahmad liked the sample, Dec 27 2026)
 - **Lips:** when a line is something a person on screen says (a quoted line, "ask: why are you late"), call `api.speak(actor, fromCaption, toCaption)` in `stage` (end index not included). English and Arabic. Use it for every quoted line; write scripts with two or three of them, and give each a shot where that face is large. The narrator's voice moves the lips.
 - **Faces:** `happy side shock flat smug duck angry worried`. Blinking is automatic.
