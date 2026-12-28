@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "A bigger size",
+ "word": {
+  "full": "Do you have a bigger size?",
+  "parts": [
+   "Do you have",
+   "a bigger size?"
+  ]
+ },
+ "en": [
+  [
+   "Do you have a bigger size?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Do you have... a bigger... size?"
+   }
+  ],
+  [
+   "Do you have a bigger size?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Do you have a bigger size?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "A bigger size?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, this is a large.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach 3ndkom qyas kber? Kifach tsewwel?",
+    "وَاش عَنْدْكُم قْيَاس كْبَر؟ كِيفَاش تْسَوّل؟",
+    "Do you have a bigger size? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش عندكم قياس كبر؟",
+   "Do you have a bigger size?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش عندكم قياس كبر عافاك؟",
+  "title": "كيفاش تقول «واش عندكم قياس كبر؟» بالإنجليزية؟ #21 🇲🇦",
+  "o1": "الجّاية رقم تنين وعشرين: عندي حجز! تابْعنا!",
+  "endQ": "الجاية #22: عندي حجز"
+ },
+ "pa": {
+  "hook": [
+   [
+    "3andkom ma2as akbar? Kif bitis2al?",
+    "عَنْدْكُم مَقَاس أَكْبَر؟ كِيف بِتْسَأل؟",
+    "Do you have a bigger size? How do you ask?"
+   ]
+  ],
+  "board": [
+   "عندكم مقاس أكبر؟",
+   "Do you have a bigger size?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "عندكم مقاس أكبر لو سمحت؟",
+  "title": "كيف بتحكي «عندكم مقاس أكبر؟» بالإنجليزي؟ #21 🇵🇸",
+  "o1": "الجّاية رقم تنين وعشرين: عندي حجز! تابعونا!",
+  "endQ": "الجاية #22: عندي حجز"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 21
+ }
+}

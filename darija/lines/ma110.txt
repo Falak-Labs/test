@@ -1,0 +1,9 @@
+# Yallah Say, episode 110 (ma): five phrases, quiz, hard word (Can I try this on?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | وَاش نْقْدَر نْجَرّْب هَادِي؟ كِيفَاش تْسَوّل؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها!
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم واحد وعشرين: واش عندكم قياس كبر؟ تابْعنا!

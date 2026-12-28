@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Can I try this on?",
+ "word": {
+  "full": "Can I try this on?",
+  "parts": [
+   "Can I try",
+   "this on?"
+  ]
+ },
+ "en": [
+  [
+   "Can I try this on?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can I... try this... on?"
+   }
+  ],
+  [
+   "Can I try this on?",
+   "L",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I try this on?",
+   "A",
+   "fe:running",
+   {}
+  ],
+  [
+   "Can I try it?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, the fitting room is there.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Wach nqder njerreb hadi? Kifach tsewwel?",
+    "وَاش نْقْدَر نْجَرّْب هَادِي؟ كِيفَاش تْسَوّل؟",
+    "Can I try this on? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش نقدر نجرّب هادي؟",
+   "Can I try this on?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش نقدر نجرّب هادي عافاك؟",
+  "title": "كيفاش تقول «واش نقدر نجرّب هادي؟» بالإنجليزية؟ #20 🇲🇦",
+  "o1": "الجّاية رقم واحد وعشرين: واش عندكم قياس كبر؟ تابْعنا!",
+  "endQ": "الجاية #21: واش عندكم قياس كبر؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Mumkin a2ees had? Kif bitis2al?",
+    "مُمْكِن أَقِيس هَاد؟ كِيف بِتْسَأل؟",
+    "Can I try this on? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن أقيس هاد؟",
+   "Can I try this on?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن أقيس هاد لو سمحت؟",
+  "title": "كيف بتحكي «ممكن أقيس هاد؟» بالإنجليزي؟ #20 🇵🇸",
+  "o1": "الجّاية رقم واحد وعشرين: عندكم مقاس أكبر؟ تابعونا!",
+  "endQ": "الجاية #21: عندكم مقاس أكبر؟"
+ },
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 20
+ }
+}

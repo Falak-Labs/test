@@ -1,0 +1,7 @@
+# Yallah Say, episode 110: the pupils' English lines that both dialects share (hard word: Can I try this on?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Can I... try this... on?
+L | p02k | Can I try this on?
+A | p03k | Can I try this on?
+L | p04k | Can I try it?
+A | p05k | Sure, the fitting room is there.
