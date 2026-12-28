@@ -38,7 +38,7 @@ story the shot `laugh <who>` shows someone laughing out loud.
 Put `headline: 'Waved at a stranger'` in a language block (`en:` and `ar:` each have their own): one short line pinned at the top for the whole video. It makes the video a short one (`make.py` accepts 12 to 20 s; gate with `--min 12 --max 20`). Keep it to about 30 letters so it stays large, and look at the stills: no face may sit behind it.
 
 ## The evening look (Ahmad, Dec 28 2026: "I like the new style, apply it on the new videos")
-- Automatic: outdoor sets (`park`, `harbour`) get the warm evening sky, towers with lit windows, glowing lamps; rooms and the mall keep daylight.
+- Automatic: outdoor sets (`park`, `harbour`) get the warm evening sky, towers with lit windows, glowing lamps; the `mall` and `room` sets get warm indoor lamps, glossy floors and a darker, deeper background.
 - Cars and other shiny props: `api.paint(0xcolour)` for the body, `api.rbox(w,h,d)` for rounded parts (see the sample `growth/funny3d/samples/code/kefa.js`).
 - Motion blur is on shots named `jump`, `runaway`, `chauffeur`; name other fast shots in `fast: [...]` in the language block.
 - A short now renders in about 4 minutes (was 1.3): render in the background if the tool call would time out.
@@ -50,6 +50,8 @@ Sound is a voice plus small synthesised effects (`sfx: [[captionIndex, kind]]`, 
 Ahmad's ask of Dec 27 2026. Slots (growth lead): English 5 PM PT (send by 4 PM), Arabic 8 PM PT (send by 7 PM), with title and caption.
 `videos/long-waiter.js` is the model. A new story is only words: `videos/long-<name>.js` calls `story([...])` from `videos/_story.js`
 with one beat per line `[english, arabic, shot, place?]` (the shot words are listed at the top of `_story.js`; places are `room` and `out`).
+Mouths move when the shot ends with `say=<who>`: `"close B smug say=B"`. `say=B:1` starts at the second ` / ` part, so a narrator's "He says," stays silent.
+Mark every quoted line (at least 10 in a story), in a shot where that face is large.
 Aim for about 950 English words and 650 Arabic words (about 5 minutes). Arabic carries tashkeel. Draw everything; no AI pictures or video.
 
 1. Write the voice texts: `node -e "import('./videos/long-<name>.js').then(m=>require('fs').writeFileSync('videos/long-<name>.text.json',JSON.stringify(m.default.text,null,1)))"`

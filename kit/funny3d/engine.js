@@ -52,9 +52,17 @@ function towers(g){ const win = box(1,1,.06), dummy = new T.Object3D();
   for(let i=0;i<12;i++) tower((i-5.5)*6.3+2, -52-rnd(i)*8, 4, 7+rnd(i*5)*9, i+3);
   for(const [m,list] of sets){ const im = new T.InstancedMesh(win, m, list.length); list.forEach(([x,y,z,w,h],k) => { dummy.position.set(x,y,z); dummy.scale.set(w,h,1); dummy.updateMatrix(); im.setMatrixAt(k, dummy.matrix); }); g.add(im); } }
 // a soft cone of light under a lamp
-function shaft(g,x,z){ const c = document.createElement('canvas'); c.width = 4; c.height = 128; const q = c.getContext('2d'); const l = q.createLinearGradient(0,0,0,128);
+function shaft(g,x,z,k=.16){ const c = document.createElement('canvas'); c.width = 4; c.height = 128; const q = c.getContext('2d'); const l = q.createLinearGradient(0,0,0,128);
   l.addColorStop(0,'rgba(255,214,150,.9)'); l.addColorStop(1,'rgba(255,214,150,0)'); q.fillStyle = l; q.fillRect(0,0,4,128); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace;
-  const o = new T.Mesh(new T.ConeGeometry(.85,3,24,1,true), new T.MeshBasicMaterial({map:t, transparent:true, opacity:.16, blending:T.AdditiveBlending, depthWrite:false, side:T.DoubleSide})); o.position.set(x,1.55,z); g.add(o); }
+  const o = new T.Mesh(new T.ConeGeometry(.85,3,24,1,true), new T.MeshBasicMaterial({map:t, transparent:true, opacity:k, blending:T.AdditiveBlending, depthWrite:false, side:T.DoubleSide})); o.position.set(x,1.55,z); g.add(o); }
+// indoor lamps: a hanging or standing lamp with a soft cone and a warm pool of light on the floor
+const POOL = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const q = c.getContext('2d'); const l = q.createRadialGradient(64,64,0,64,64,64);
+  l.addColorStop(0,'rgba(255,190,110,.55)'); l.addColorStop(1,'rgba(255,190,110,0)'); q.fillStyle = l; q.fillRect(0,0,128,128); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t; })();
+function lamp(g,x,z,y=3.4,cord=2.4){ const dark = mat(0x2a2320, {metalness:.7, roughness:.3});
+  if(cord) mesh(cyl(.012,.012,cord), dark, x,y+.2+cord/2,z, g, false); else mesh(cyl(.025,.035,y), dark, x,y/2,z, g, false);
+  mesh(new T.CylinderGeometry(.1,.3,.28,24,1,true), mat(0x8a5a2c, {metalness:.8, roughness:.25, side:T.DoubleSide}), x,y+.08,z, g, false);
+  mesh(ball(.11), glow(0xffc37a,3.2), x,y-.04,z, g, false); shaft(g,x,z,.05);
+  const p = new T.Mesh(new T.PlaneGeometry(2.6,2.6), new T.MeshBasicMaterial({map:POOL, transparent:true, blending:T.AdditiveBlending, depthWrite:false})); p.rotation.x = -Math.PI/2; p.position.set(x,.012,z); g.add(p); }
 function park(){ const g = new T.Group();
   mesh(box(120,.1,120), mat(0x5e9b4a), 0,-.07,0, g, false);
   for(let x=-3;x<3;x++) for(let z=-30;z<14;z++) mesh(box(.98,.04,.98), mat((x+z&1)?0xd9bd97:0xceb08a), x+.5,-.02,z+.5, g, false);
@@ -67,15 +75,18 @@ function park(){ const g = new T.Group();
   mesh(box(1.8,.08,.5), mat(0x9a6434), -2.45,.48,-1.2, g); mesh(box(1.8,.5,.06), mat(0x9a6434), -2.45,.8,-1.47, g);
   for(const x of [-3.2,-1.7]) mesh(box(.08,.48,.45), mat(0x333a44), x,.24,-1.2, g);
   return g; }
-function mall(){ const g = new T.Group();
-  for(let x=-7;x<7;x++) for(let z=-26;z<14;z++) mesh(box(.995,.04,.995), mat((x+z&1)?0xece3d3:0xdccfba, {roughness:.35}), x+.5,-.02,z+.5, g, false);
+function mall(){ const g = new T.Group(); const floorA = [0xd3c4aa,0xb6a488].map(c => mat(c, {roughness:.16, metalness:.15}));
+  const pane = new T.MeshPhysicalMaterial({color:0xcfe6ff, transparent:true, opacity:.1, roughness:.25, metalness:0});
+  for(let x=-7;x<7;x++) for(let z=-26;z<14;z++) mesh(box(.995,.04,.995), floorA[(x+z&1)?0:1], x+.5,-.02,z+.5, g, false);
   const signs = [['قهوة',0x8a4b2a],['عطور',0x6b3fa0],['أحذية',0x1f6f8b],['جوالات',0xb23a48],['ملابس',0x2f7d4f],['ساعات',0x333a55]];
   const sign = (txt,col) => { const c = document.createElement('canvas'); c.width=512; c.height=128; const q=c.getContext('2d'); q.fillStyle='#'+col.toString(16).padStart(6,'0'); q.fillRect(0,0,512,128);
     q.fillStyle='#fff'; q.font='800 84px Tajawal'; q.textAlign='center'; q.textBaseline='middle'; q.direction='rtl'; q.fillText(txt,256,70); const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace; return new T.MeshBasicMaterial({map:t}); };
   for(const s of [-1,1]) for(let i=0;i<8;i++){ const z=6-i*4, [txt,col]=signs[(i+(s>0?3:0))%6], sh=new T.Group(); sh.position.set(s*4.6,0,z); sh.rotation.y = -s*Math.PI/2; g.add(sh);
-    mesh(box(3.9,4.2,.2), mat(0xf4efe6), 0,2.1,-.15, sh); mesh(box(3.2,2.3,.05), lit(0xffedc4), 0,1.25,0, sh, false); mesh(new T.PlaneGeometry(2.8,.7), sign(txt,col), 0,2.95,.03, sh, false);
+    mesh(box(3.9,4.2,.2), mat(0xf4efe6), 0,2.1,-.15, sh); mesh(box(3.2,2.3,.05), lit(0xe9bd7e), 0,1.25,0, sh, false); mesh(box(3.2,2.3,.01), pane, 0,1.25,.13, sh, false); mesh(box(3.3,.06,.05), glow(0xffc37a,.8), 0,2.47,.14, sh, false); mesh(new T.PlaneGeometry(2.8,.7), sign(txt,col), 0,2.95,.03, sh, false);
     for(let k=-1;k<=1;k++){ mesh(box(.04,2.3,.06), mat(0x55504a), k*1.55,1.25,.02, sh); mesh(box(.45,.5+rnd(i+k*9)*.6,.3), mat(signs[(i+k+7)%6][1]), k*.9+.4,.55,.06, sh); } }
   for(let z=4;z>-26;z-=6) for(const x of [-2,2]) mesh(box(1.1,.05,.5), lit(0xfff7e0), x,4.6,z, g, false);
+  for(const z of [-3.5,-9.5,-15.5,-21.5]) for(const x of [-2.6,2.6]) lamp(g,x,z);
+  for(const z of [-6,-12,-18]) mesh(box(9.4,.22,.3), mat(0x6e5138), 0,5.7,z, g, false);
   for(let i=0;i<9;i++){ mesh(box(1.6,3.6+rnd(i),.3), mat([0xd8c8ae,0xc9b594][i%2]), (i-4)*1.7,1.9,-24, g, false); }
   for(const [x,z] of [[-3.4,-3],[3.4,-7],[-3.4,-11],[3.4,1]]){ mesh(cyl(.35,.28,.6), mat(0xb8683f), x,.3,z, g); mesh(ball(.55), mat(0x3f8f45), x,1,z, g); }
   return g; }
@@ -167,11 +178,17 @@ function face(a, dist=.95, fov=30, side=0, up=.02){ const h = headOf(a); look(h.
 
 // ---------- cast, props, staging ----------
 for(const f of [new FontFace('Poppins','url(/fonts/Poppins-ExtraBold.ttf)',{weight:'800'}), new FontFace('Tajawal','url(/fonts/ar/Tajawal-ExtraBold.ttf)',{weight:'800'})]){ await f.load(); document.fonts.add(f); }
-function room(){ const g = new T.Group();
-  for(let x=-6;x<6;x++) for(let z=-4;z<14;z++) mesh(box(.995,.04,.995), mat((x+z&1)?0xb98a5e:0xac7f55, {roughness:.6}), x+.5,-.02,z+.5, g, false);
-  mesh(box(14,6,.3), mat(0xe9d8bd), 0,3,-4.2, g, false); for(const s of [-1,1]) mesh(box(.3,6,16), mat(0xdcc6a4), s*5.6,3,3.8, g, false);
-  for(const x of [-2.4,2.4]){ mesh(box(1.7,1.6,.08), mat(0x7a5236), x,2.4,-4.02, g, false); mesh(box(1.5,1.4,.06), lit(0xbfe4f5), x,2.4,-3.96, g, false); }
-  mesh(box(1.1,.8,.06), mat(0x35507a), 0,2.8,-4.0, g, false); mesh(box(1.9,.55,.8), mat(0x2f6b58), -3.6,.35,-2.8, g); mesh(box(1.9,.7,.22), mat(0x2f6b58), -3.6,.85,-3.2, g);
+function room(){ const g = new T.Group(); const floorW = [0xa9744a,0x96653f].map(c => mat(c, {roughness:.3, metalness:.1}));
+  for(let x=-6;x<6;x++) for(let z=-4;z<14;z++) mesh(box(.995,.04,.995), floorW[(x+z&1)?0:1], x+.5,-.02,z+.5, g, false);
+  mesh(box(14,6,.3), mat(0xb58a66), 0,3,-4.2, g, false); mesh(box(14,1.05,.08), mat(0x6e4a32, {roughness:.5}), 0,.52,-4.03, g, false); mesh(box(14,.07,.12), mat(0xd9b48a), 0,1.08,-4.02, g, false);
+  for(const x of [-1.15,1.15]){ mesh(ball(.09), glow(0xffc37a,2.6), x,2.2,-3.9, g, false); mesh(cyl(.05,.11,.14), mat(0x8a5a2c, {metalness:.8, roughness:.25}), x,2.08,-3.93, g, false);
+    const h = new T.Mesh(new T.PlaneGeometry(1.7,2.6), new T.MeshBasicMaterial({map:POOL, transparent:true, blending:T.AdditiveBlending, depthWrite:false})); h.position.set(x,2.25,-4.0); g.add(h); }
+  for(const [x,y] of [[-3.9,2.0],[3.6,2.0],[3.6,1.5]]){ mesh(box(1.5,.06,.3), mat(0x5a3a26), x,y,-3.9, g, false);
+    for(let i=0;i<9;i++) mesh(box(.11,.26+rnd(i+x)*.16,.22), mat([0x8c3b32,0x2f6b58,0x35507a,0xd9a441][i%4]), x-.6+i*.15, y+.19, -3.9, g, false); } for(const s of [-1,1]) mesh(box(.3,6,16), mat(0xdcc6a4), s*5.6,3,3.8, g, false);
+  for(const x of [-2.4,2.4]){ mesh(box(1.7,1.6,.08), mat(0x7a5236), x,2.4,-4.02, g, false); mesh(box(1.5,1.4,.06), lit(0xf0925a), x,2.4,-3.96, g, false); mesh(box(.05,1.4,.03), mat(0x7a5236), x,2.4,-3.92, g, false); mesh(box(1.5,.05,.03), mat(0x7a5236), x,2.4,-3.92, g, false); }
+  lamp(g,-1.3,-2.6,3.6,2); lamp(g,1.3,-2.6,3.6,2); lamp(g,3.0,-2.9,1.9,0);
+  mesh(box(14,.16,.06), mat(0x6e4a32), 0,.08,-4.02, g, false); mesh(box(2.8,.02,2), mat(0x8c3b32), 0,.012,-1.6, g, false);
+  mesh(box(.95,.72,.05), mat(0xd9a441, {metalness:.7, roughness:.3}), 0,2.5,-4.02, g, false); mesh(box(.82,.59,.05), mat(0x35507a), 0,2.5,-3.99, g, false); mesh(ball(.13), mat(0xf0b36a), .18,2.58,-3.99, g, false).scale.z = .15; mesh(box(1.9,.55,.8), mat(0x2f6b58), -3.6,.35,-2.8, g); mesh(box(1.9,.7,.22), mat(0x2f6b58), -3.6,.85,-3.2, g);
   mesh(cyl(.3,.24,.55), mat(0xb8683f), 3.7,.28,-3.3, g); mesh(ball(.5), mat(0x3f8f45), 3.7,.95,-3.3, g); return g; }
 const SETS = {park: park(), mall: mall(), harbour: harbour(), room: room()};
 scene.add(...Object.values(SETS));
@@ -183,16 +200,23 @@ U.sunPosition.value.setFromSphericalCoords(1, T.MathUtils.degToRad(87.5), T.Math
 const envScene = new T.Scene(); envScene.add(sky2); const floor = new T.Mesh(new T.PlaneGeometry(2000,2000), new T.MeshBasicMaterial({color:0x6b5a45})); floor.rotation.x = -Math.PI/2; floor.position.y = -2; envScene.add(floor);
 const ENV = new T.PMREMGenerator(r).fromScene(envScene, 0, .1, 2000).texture;
 envScene.remove(sky2); sky2.material.uniforms.showSunDisc && (sky2.material.uniforms.showSunDisc.value = 0); scene.add(sky2);
-// outdoors is the warm evening; rooms and the mall keep their own daylight
+// an indoor mirror: a dim warm box with bright lamp panels, for glossy floors, glass and metal
+const roomEnv = new T.Scene(); roomEnv.add(new T.Mesh(box(20,12,20), new T.MeshBasicMaterial({color:0x4a382a, side:T.BackSide})));
+for(const x of [-5,0,5]) for(const z of [-6,0,6]){ const o = new T.Mesh(box(1.8,.1,1.2), new T.MeshBasicMaterial({color:new T.Color(0xffd9a0).multiplyScalar(5)})); o.position.set(x,5.8,z); roomEnv.add(o); }
+for(const x of [-9.8,9.8]) for(const z of [-6,0,6]){ const o = new T.Mesh(box(.1,3,3), new T.MeshBasicMaterial({color:new T.Color(0xffe3b8).multiplyScalar(2)})); o.position.set(x,-1,z); roomEnv.add(o); }
+const INDOOR = new T.PMREMGenerator(r).fromScene(roomEnv, .02).texture;
+const MALLFOG = new T.Fog(0x8a6648, 12, 46);
+// outdoors is the warm evening; rooms and the mall are lit by warm lamps with a cool rim
 const FOG = new T.Fog(0xc98d7a, 24, 110); sky2.material.fog = false;
 function light(where){ const o = where === 'park' || where === 'harbour'; sky2.visible = o;
-  r.toneMappingExposure = o ? .72 : 1.05; hemi.intensity = o ? 1.3 : 1.35; hemi.color.set(o ? 0xc9c4ff : 0xcfe4ff);
-  sun.color.set(o ? 0xffb468 : 0xffe2b8); sun.intensity = o ? 4.1 : 2.3; sun.position.set(...(o ? [5,4.5,4.5] : [4,7,5])); fill.intensity = o ? 1.1 : .7;
-  scene.fog = o ? FOG : null; }
+  r.toneMappingExposure = o ? .72 : .92; hemi.intensity = o ? 1.3 : 1.05; hemi.color.set(o ? 0xc9c4ff : 0xffe6c8); hemi.groundColor.set(o ? 0x7a6248 : 0x5c3f2c);
+  sun.color.set(o ? 0xffb468 : 0xffdcb6); sun.intensity = o ? 4.1 : 2.5; sun.position.set(...(o ? [5,4.5,4.5] : [3.5,5,4.5])); fill.intensity = o ? 1.1 : 1.0;
+  scene.fog = o ? FOG : where === 'mall' ? MALLFOG : null; }
 // shiny things (car paint, glass, metal) mirror the evening sky
 const paint = (color, o={}) => new T.MeshPhysicalMaterial({color, roughness:.28, metalness:.35, clearcoat:1, clearcoatRoughness:.06, envMap:ENV, envMapIntensity:.6, ...o});
 const rbox = (w,h,d) => new RoundedBoxGeometry(w,h,d,3,Math.min(w,h,d)*.42);
-for(const g of Object.values(SETS)) g.traverse(o => { const m = o.material; if(m && m.isMeshStandardMaterial && m.metalness > .5){ m.envMap = ENV; m.envMapIntensity = .7; } });
+for(const [n,g] of Object.entries(SETS)) g.traverse(o => { const m = o.material, indoor = n === 'mall' || n === 'room';
+  if(m && m.isMeshStandardMaterial && m.metalness > (indoor ? .05 : .5)){ m.envMap = indoor ? INDOOR : ENV; m.envMapIntensity = indoor ? .9 : .7; } });
 const composer = new EffectComposer(r, new T.WebGLRenderTarget(720, 1280, {type:T.HalfFloatType, samples:4}));
 composer.addPass(new RenderPass(scene, cam)); composer.addPass(new UnrealBloomPass(new T.Vector2(720,1280), .28, .45, 1.05)); composer.addPass(new OutputPass());
 // shots that move fast are blurred (a video may name its own in V.fast)
@@ -234,7 +258,7 @@ function headline(){ if(!V.headline) return; out.save(); out.font = LANG==='ar' 
   out.translate(500, LANG==='ar' ? 314 : 312); out.scale(sc, sc); out.fillStyle = '#111016'; out.fillText(V.headline, 0, 0); out.restore(); }
 // shots: [[first caption index, shot name], ...]; the last one may be 'loop' (the first picture again)
 const SHOT_LIST = V.shots.map(([i,n]) => [CHUNKS[i].start, n]);
-const bg = {park: sky('#4c8fe0','#ffd9a8'), mall: sky('#efe6d6','#d9cbb2'), room: sky('#e9d8bd','#dcc6a4'), harbour: sky('#4c8fe0','#ffd9a8')};
+const bg = {park: sky('#4c8fe0','#ffd9a8'), mall: sky('#3a2a22','#b08862'), room: sky('#6e5440','#b99a78'), harbour: sky('#4c8fe0','#ffd9a8')};
 function pose(t){ NOW = t; let k = 0; while(k+1 < SHOT_LIST.length && SHOT_LIST[k+1][0] - .06 <= t) k++;
   let [start, name] = SHOT_LIST[k], u = Math.max(0, t - start);
   if(name === 'loop'){ NOW = t - DURATION; u = NOW; name = SHOT_LIST[0][1]; }
@@ -253,5 +277,5 @@ window.info = () => { const bad = []; SHOT_LIST.forEach(([start,name],k) => { co
     const seen = everyone.some(a => { if(!a.g.visible) return false; const p = headOf(a).project(cam); const x = (p.x+1)*540, y = (1-p.y)*960; return p.z < 1 && x > 60 && x < 1020 && y > (V.headline ? 450 : 80) && y < 1230; });
     if(!seen) bad.push(`shot ${k} "${name}" at ${start.toFixed(1)} s: no face in the picture above the captions`); });
   const mids = SHOT_LIST.map(([s],k) => (s + (k+1 < SHOT_LIST.length ? SHOT_LIST[k+1][0] : DURATION))/2);
-  return {headline: !!V.headline, duration: DURATION, frames: Math.round(DURATION*FPS), shots: SHOT_LIST.length, bad, mids, sfx: (V.sfx || []).map(([i,k]) => [CHUNKS[i].start, k])}; };
+  return {talks: talks.length, headline: !!V.headline, duration: DURATION, frames: Math.round(DURATION*FPS), shots: SHOT_LIST.length, bad, mids, sfx: (V.sfx || []).map(([i,k]) => [CHUNKS[i].start, k])}; };
 window.ready = true;
