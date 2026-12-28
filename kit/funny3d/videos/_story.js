@@ -2,6 +2,7 @@
 // A beat: [english, arabic, shot, place?]. Caption chunks are split by ' / '. A shot is words: "<kind> <args>".
 //   close <who> <face>            face close-up            pair <who> <face> <who> <face>   two people facing each other
 //   solo <who> <clip> <face>      one person, medium       walk <who> <face> | run <who> <face>   coming at the camera
+//   laugh <who>                   one person laughing out loud, close
 //   leave <who>                   walking away             crowd <cheer|stare|laugh|walk|fall|bow|dance> (hero in front)
 //   above <cheer|walk|lie|stare>  high view of everyone    table <who> <face> <who> <face>  at a table with food
 //   counter <who> <face> <who> <face>  across a counter    phone <who> <face>               looking at a phone
@@ -45,6 +46,7 @@ export function story(beats, opt={}){
     const make = (words, k) => { const [kind,...a] = words, s = k%2 ? 1 : -1;   // s mirrors the camera side on every other beat
       return u => { table.visible = counter.visible = false; const push = Math.min(u,4)*.07;
         switch(kind){
+          case 'laugh': { put(P[a[0]],{clip:CLIP.laugh, face:'laugh', t:u+.6}); face(P[a[0]], 1.5-push*.6, 34); break; }
           case 'close': { put(P[a[0]],{ry:.12*s, face:f(a[1])}); face(P[a[0]], 1.2-push*.6, 30, .12*s); break; }
           case 'pair': { put(P[a[0]],{x:-.42, ry:.7, face:f(a[1]), clip:CLIP.talk, off:k}); put(P[a[2]],{x:.42, ry:-.7, face:f(a[3]), off:k*.7});
             look(.25*s, 1.6, 3.5-push, 0, 1.3, 0, 36); break; }

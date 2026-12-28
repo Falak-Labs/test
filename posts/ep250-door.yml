@@ -1,0 +1,33 @@
+episode: 250
+date: 2026-12-28
+video:
+  en: media/ep250-door-en.mp4
+  ar: media/ep250-door-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 28 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot C, Tue Dec 29: test 14, one moment of 12 s with a pinned headline.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-29T19:00:00Z"
+    tiktok: "2026-12-29T21:00:00Z"
+  title: "He held the door from very far 🚪"
+  text: |
+    Someone holds the door for you from very far. Do you jog? 🚪
+  seo: "Funny 3D: someone holds the door for you from very far away."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-29T18:00:00Z"
+    tiktok: "2026-12-29T18:00:00Z"
+  title: "مسك لك الباب وإنت لسا بعيد 🚪"
+  text: |
+    واحد مسك لك الباب وإنت لسا بعيد.. تهرول؟ 🚪
+  seo: "مقطع مضحك ثلاثي الأبعاد: واحد مسك لك الباب وإنت لسا بعيد."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

@@ -1,0 +1,37 @@
+episode: 251
+date: 2026-12-28
+video:
+  en: media/ep251-joke-en.mp4
+  ar: media/ep251-joke-ar.mp4
+# Build-It 3D long story (about 4.5 minutes), Tue Dec 29, hub midday run of Dec 28 (kit/funny3d).
+hold: [en.youtube, ar.youtube]
+long: true
+studio: 1
+en:
+  at:
+    default: "2026-12-30T01:00:00Z"
+    instagram: "2026-12-30T01:00:00Z"
+    tiktok: "2026-12-30T01:00:00Z"
+  title: "You Laughed At A Joke You Didn't Hear. Now You Judge Them All."
+  text: |
+    You did not hear the joke. You laughed anyway. Very loudly.
+    Follow for the next one.
+  seo: "Funny 3D story: you laughed at a joke you did not hear, and now you judge what is funny."
+  tags:
+    tiktok: "#funny #awkward #storytime"
+    instagram: "#funny #awkward #storytime"
+    youtube: "#funny #awkward #storytime"
+ar:
+  at:
+    default: "2026-12-29T17:00:00Z"
+    instagram: "2026-12-29T17:00:00Z"
+    tiktok: "2026-12-29T08:00:00Z"
+  title: "ضحكت على نكتة ما سمعتها.. وصرت الحكم"
+  text: |
+    ما سمعت النكتة.. وضحكت بأعلى صوتك.
+    تابعنا عشان الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: ضحكت على نكتة ما سمعتها وصرت حكم النكت."
+  tags:
+    tiktok: "#قصص #مواقف #ضحك"
+    instagram: "#قصص #مواقف #ضحك"
+    youtube: "#قصص #مواقف #ضحك"

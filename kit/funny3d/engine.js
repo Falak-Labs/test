@@ -138,6 +138,7 @@ function borrowArm(a, clip, t, side){ const c = anims[a.sex][clip], re = ARM(sid
     let ip = interp.get(tr); if(!ip){ ip = tr.createInterpolant(); interp.set(tr, ip); } bone.quaternion.fromArray(ip.evaluate(((t % c.duration)+c.duration)%c.duration)); } }
 const FACE = {
   happy:{AK_44_MouthSmileLeft:1, AK_45_MouthSmileRight:1, AK_07_CheekSquintLeft:.7, AK_08_CheekSquintRight:.7, AK_19_EyeSquintLeft:.5, AK_20_EyeSquintRight:.5, AK_04_BrowOuterUpLeft:.6, AK_05_BrowOuterUpRight:.6, AK_25_JawOpen:.3},
+  laugh:{AK_44_MouthSmileLeft:1, AK_45_MouthSmileRight:1, AK_07_CheekSquintLeft:1, AK_08_CheekSquintRight:1, AK_19_EyeSquintLeft:1, AK_20_EyeSquintRight:1, AK_03_BrowInnerUp:.6, AK_25_JawOpen:.9},
   side:{AK_15_EyeLookOutLeft:1, AK_14_EyeLookInRight:1, AK_02_BrowDownRight:1, AK_04_BrowOuterUpLeft:.8, AK_39_MouthRight:.6, AK_19_EyeSquintLeft:.5},
   shock:{AK_25_JawOpen:.8, AK_03_BrowInnerUp:1, AK_04_BrowOuterUpLeft:1, AK_05_BrowOuterUpRight:1, AK_21_EyeWideLeft:1, AK_22_EyeWideRight:1, AK_46_MouthStretchLeft:.35, AK_47_MouthStretchRight:.35},
   flat:{AK_01_BrowDownLeft:.8, AK_02_BrowDownRight:.8, AK_36_MouthPressLeft:1, AK_37_MouthPressRight:1, AK_19_EyeSquintLeft:.6, AK_20_EyeSquintRight:.6, AK_30_MouthFrownLeft:.5, AK_31_MouthFrownRight:.5},
