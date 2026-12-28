@@ -231,3 +231,9 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-106 Gq12hOX-Il4 (Dec 27 5:00 AM PT), ma-107 4ixjMyX6rvM (10:30 AM), ma-108 5-ZtjPbyULk (1:30 PM).
 - Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-106 3xYw4R8mStQ (Dec 27 3:30 AM PT), pa-107 0h0HWSslKv8 (8:00 AM), pa-108 T_MOfFf-Q84 (11:00 AM).
 - Test 11 openings: 107 quiz (odd), 106 and 108 control (even). 108's card names #19, the first trap of test 13.
+
+## Day 37 — Mon Dec 28 2026 (series #19-#21: I'm bored 109 (first trap of test 13), try this on 110, bigger size 111; Shorts only), uploaded Dec 27 evening PT
+- Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-109 tf6wPrivtHs (Dec 28 5:00 AM PT), ma-110 8zL1o679RUA (10:30 AM), ma-111 wNrJFhrxUQ8 (1:30 PM).
+- Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-109 U9BIpgo89Mw (Dec 28 3:30 AM PT), pa-110 yIqxMGaoDfw (8:00 AM), pa-111 XF36ZH5ROXI (11:00 AM).
+- Quiz opening on all three (rule from 109); the send line is on the closing card. 111's card names #22 "I have a reservation".
+- Hashtags on the 12 Shorts of Day 35 and Day 36 were uploaded spaced out letter by letter (a join on a string in the sheet build); fixed in Studio Dec 27 evening PT. When building a sheet, q['tags']['youtube'] is already a string.
