@@ -4,10 +4,12 @@
    "id": "6b317e40cd21efd262bdb0c6",
    "channel": "6b02882f8541f09ecb5fa9fe",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-28T00:01:35.000Z",
    "planned": "2026-12-27T16:00:00-08:00",
-   "created": "2026-12-27T21:08:15+00:00"
+   "created": "2026-12-27T21:08:15+00:00",
+   "sentAt": "2026-12-28T00:05:25.555Z",
+   "link": "https://tiktok.com/@thedarktoldme/video/7724139059299306765"
   }
  }
 }
