@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-27T22:39:45+00:00
+# Yallah Say Buffer channels, checked 2026-12-28T01:12:15+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -73,7 +73,7 @@
 - chellah-p3-en en.tiktok: sent, sent 2026-12-12T00:06:33.629Z, https://www.tiktok.com/@thedarktoldme/video/7718201770861661453
 - dark3d-whocame-long-en en.tiktok: scheduled, due 2026-12-29T01:02:41.000Z
 - dark3d-whocame-p1-en en.tiktok: sent, sent 2026-12-27T21:06:47.033Z, https://tiktok.com/@thedarktoldme/video/7724092733991816479
-- dark3d-whocame-p2-en en.tiktok: scheduled, due 2026-12-28T00:01:35.000Z
+- dark3d-whocame-p2-en en.tiktok: sent, sent 2026-12-28T00:05:25.555Z, https://tiktok.com/@thedarktoldme/video/7724139059299306765
 - dark3d-whocame-p3-en en.tiktok: scheduled, due 2026-12-28T18:01:30.000Z
 - dark3d-whocame-p4-en en.tiktok: scheduled, due 2026-12-28T21:01:52.000Z
 - dark3d-whocame-p5-en en.tiktok: scheduled, due 2026-12-29T00:00:01.000Z
