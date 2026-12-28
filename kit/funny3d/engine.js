@@ -3,22 +3,30 @@
 import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import * as SU from 'three/addons/utils/SkeletonUtils.js';
+import {Sky} from 'three/addons/objects/Sky.js';
+import {EffectComposer} from 'three/addons/postprocessing/EffectComposer.js';
+import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
+import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
+import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
+import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
 
 const Q = new URLSearchParams(location.search);
 const LANG = Q.get('lang') || 'en', SLUG = Q.get('video'), FPS = 30, SPEED = 1.12;
+// a long story renders without glow, motion blur and the extra smoothing pass, so that 5 minutes stays on schedule
+const LONG = SLUG.startsWith('long-');
 const VIDEO = (await import(`/videos/${SLUG}.js`)).default, V = VIDEO[LANG];
 const WORDS = await (await fetch(`/videos/${SLUG}.words.json`)).json();
 const r = new T.WebGLRenderer({antialias:true, preserveDrawingBuffer:true});
 r.setSize(720, 1280, false); r.shadowMap.enabled = true; r.shadowMap.type = T.PCFSoftShadowMap;
-r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = 1.05;
+r.toneMapping = T.ACESFilmicToneMapping; r.toneMappingExposure = .72;
 const scene = new T.Scene();
-const cam = new T.PerspectiveCamera(40, 9/16, .05, 400);
+const cam = new T.PerspectiveCamera(40, 9/16, .05, 2000);
 const out = document.getElementById('o').getContext('2d');
 
 // ---------- light ----------
 const hemi = new T.HemisphereLight(0xcfe4ff, 0x7a6248, 1.35); scene.add(hemi);
 const sun = new T.DirectionalLight(0xffe2b8, 2.3); sun.position.set(4, 7, 5); sun.castShadow = true;
-sun.shadow.mapSize.set(1024, 1024); Object.assign(sun.shadow.camera, {left:-7, right:7, top:7, bottom:-7}); sun.shadow.bias = -.0005;
+sun.shadow.mapSize.set(1024, 1024); sun.shadow.radius = 3; Object.assign(sun.shadow.camera, {left:-7, right:7, top:7, bottom:-7}); sun.shadow.bias = -.0005;
 scene.add(sun, sun.target);
 const fill = new T.DirectionalLight(0x9fc0ff, .7); fill.position.set(-5, 3, 2); scene.add(fill);
 
@@ -31,15 +39,31 @@ function sky(top, bottom){ const c = document.createElement('canvas'); c.width =
   const l = g.createLinearGradient(0,0,0,256); l.addColorStop(0, top); l.addColorStop(.62, bottom); l.addColorStop(1, bottom); g.fillStyle = l; g.fillRect(0,0,4,256);
   const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace; return t; }
 const rnd = i => (Math.sin(i*127.1+11.7)*43758.5453) % 1 * .5 + .5;
+const glow = (c,k) => new T.MeshStandardMaterial({color:0x222222, emissive:c, emissiveIntensity:k});
+function towers(g){ const win = box(1,1,.06), dummy = new T.Object3D();
+  const sets = [[glow(0xffc36b,1.8), []], [new T.MeshStandardMaterial({color:0x6f8fb0, metalness:.9, roughness:.08}), []]];
+  const walls = [0xc9a27e,0x9fb3c2,0xd9c3a0,0xa99bb8].map(c => new T.MeshStandardMaterial({color:c, roughness:.9}));
+  const glass = new T.MeshStandardMaterial({color:0x35566f, metalness:.85, roughness:.12});
+  const tower = (x,z,w,h,i) => { const isGlass = i%3===1; mesh(new RoundedBoxGeometry(w,h,3,2,.08), isGlass?glass:walls[i%4], x,h/2,z, g, false);
+    mesh(box(w+.2,.18,3.2), walls[(i+1)%4], x,h+.09,z, g, false); mesh(box(w*.4,.6,1), walls[(i+2)%4], x+w*.15,h+.45,z, g, false);
+    const cols = Math.max(2,Math.round(w/.95));
+    for(let a=0;a<cols;a++) for(let b=1.1;b<h-.7;b+=.95) sets[rnd(i*13+a*7+b*3)>.62?0:1][1].push([x-w/2+(a+.5)*w/cols, b, z+1.52, w/cols*.62, .6]); };
+  for(let i=0;i<9;i++) tower((i-4)*5.4, -36, 4.4, 5+rnd(i*3)*5, i);
+  for(let i=0;i<12;i++) tower((i-5.5)*6.3+2, -52-rnd(i)*8, 4, 7+rnd(i*5)*9, i+3);
+  for(const [m,list] of sets){ const im = new T.InstancedMesh(win, m, list.length); list.forEach(([x,y,z,w,h],k) => { dummy.position.set(x,y,z); dummy.scale.set(w,h,1); dummy.updateMatrix(); im.setMatrixAt(k, dummy.matrix); }); g.add(im); } }
+// a soft cone of light under a lamp
+function shaft(g,x,z){ const c = document.createElement('canvas'); c.width = 4; c.height = 128; const q = c.getContext('2d'); const l = q.createLinearGradient(0,0,0,128);
+  l.addColorStop(0,'rgba(255,214,150,.9)'); l.addColorStop(1,'rgba(255,214,150,0)'); q.fillStyle = l; q.fillRect(0,0,4,128); const t = new T.CanvasTexture(c); t.colorSpace = T.SRGBColorSpace;
+  const o = new T.Mesh(new T.ConeGeometry(.85,3,24,1,true), new T.MeshBasicMaterial({map:t, transparent:true, opacity:.16, blending:T.AdditiveBlending, depthWrite:false, side:T.DoubleSide})); o.position.set(x,1.55,z); g.add(o); }
 function park(){ const g = new T.Group();
   mesh(box(120,.1,120), mat(0x5e9b4a), 0,-.07,0, g, false);
   for(let x=-3;x<3;x++) for(let z=-30;z<14;z++) mesh(box(.98,.04,.98), mat((x+z&1)?0xd9bd97:0xceb08a), x+.5,-.02,z+.5, g, false);
   for(const s of [-1,1]) for(let z=-30;z<10;z+=1.1){ mesh(ball(.55), mat(0x3f7d37), s*3.8, .3, z, g).scale.set(1,.85+.2*rnd(z*s),1.1); }
   for(let i=0;i<22;i++){ const s = i%2?1:-1, x = s*(5.2+rnd(i)*3), z = 4-i*1.7; mesh(cyl(.14,.18,1.8), mat(0x6b4a2f), x,.9,z, g);
     for(let k=0;k<3;k++) mesh(ball(.95-k*.15), mat([0x4f9440,0x62a84a,0x77ba52][k]), x+(rnd(i+k)-.5), 2+k*.55, z, g); }
-  for(const [x,z] of [[-2.7,-3],[2.7,-9],[-2.7,-15],[2.7,-21]]){ mesh(cyl(.05,.07,3), mat(0x333a44), x,1.5,z, g); mesh(ball(.2), lit(0xfff1c4), x,3.1,z, g, false); }
-  for(let i=0;i<9;i++){ const x=(i-4)*5.4, h=5+rnd(i*3)*5; mesh(box(4.6,h,3), mat([0xd98e73,0x8fb0c9,0xe6c07b,0xb7a2cf][i%4]), x, h/2, -36, g, false);
-    for(let a=0;a<3;a++) for(let b=1;b<h-1;b+=1.5) mesh(box(.7,.8,.1), lit(rnd(i*7+a+b)>.4?0xffe7a8:0x5a6b86), x-1.4+a*1.4, b, -34.4, g, false); }
+  for(const [x,z] of [[-2.7,-3],[2.7,-9],[-2.7,-15],[2.7,-21]]){ mesh(cyl(.05,.07,3), mat(0x333a44), x,1.5,z, g); mesh(ball(.2), glow(0xffd58a,3.5), x,3.1,z, g, false); }
+  towers(g);
+  for(const [x,z] of [[-2.7,-3],[2.7,-9],[-2.7,-15],[2.7,-21]]) shaft(g,x,z);
   mesh(box(1.8,.08,.5), mat(0x9a6434), -2.45,.48,-1.2, g); mesh(box(1.8,.5,.06), mat(0x9a6434), -2.45,.8,-1.47, g);
   for(const x of [-3.2,-1.7]) mesh(box(.08,.48,.45), mat(0x333a44), x,.24,-1.2, g);
   return g; }
@@ -152,12 +176,32 @@ const SETS = {park: park(), mall: mall(), harbour: harbour(), room: room()};
 scene.add(...Object.values(SETS));
 const theBus = bus(); scene.add(theBus); const bird = pigeon(); scene.add(bird); const cv = paper();
 const everyone = []; let NOW = 0;
+const sky2 = new Sky(); sky2.scale.setScalar(900); const U = sky2.material.uniforms;
+U.turbidity.value = 8; U.rayleigh.value = 3.4; U.mieCoefficient.value = .004; U.mieDirectionalG.value = .8;
+U.sunPosition.value.setFromSphericalCoords(1, T.MathUtils.degToRad(87.5), T.MathUtils.degToRad(152));
+const envScene = new T.Scene(); envScene.add(sky2); const floor = new T.Mesh(new T.PlaneGeometry(2000,2000), new T.MeshBasicMaterial({color:0x6b5a45})); floor.rotation.x = -Math.PI/2; floor.position.y = -2; envScene.add(floor);
+const ENV = new T.PMREMGenerator(r).fromScene(envScene, 0, .1, 2000).texture;
+envScene.remove(sky2); sky2.material.uniforms.showSunDisc && (sky2.material.uniforms.showSunDisc.value = 0); scene.add(sky2);
+// outdoors is the warm evening; rooms and the mall keep their own daylight
+const FOG = new T.Fog(0xc98d7a, 24, 110); sky2.material.fog = false;
+function light(where){ const o = where === 'park' || where === 'harbour'; sky2.visible = o;
+  r.toneMappingExposure = o ? .72 : 1.05; hemi.intensity = o ? 1.3 : 1.35; hemi.color.set(o ? 0xc9c4ff : 0xcfe4ff);
+  sun.color.set(o ? 0xffb468 : 0xffe2b8); sun.intensity = o ? 4.1 : 2.3; sun.position.set(...(o ? [5,4.5,4.5] : [4,7,5])); fill.intensity = o ? 1.1 : .7;
+  scene.fog = o ? FOG : null; }
+// shiny things (car paint, glass, metal) mirror the evening sky
+const paint = (color, o={}) => new T.MeshPhysicalMaterial({color, roughness:.28, metalness:.35, clearcoat:1, clearcoatRoughness:.06, envMap:ENV, envMapIntensity:.6, ...o});
+const rbox = (w,h,d) => new RoundedBoxGeometry(w,h,d,3,Math.min(w,h,d)*.42);
+for(const g of Object.values(SETS)) g.traverse(o => { const m = o.material; if(m && m.isMeshStandardMaterial && m.metalness > .5){ m.envMap = ENV; m.envMapIntensity = .7; } });
+const composer = new EffectComposer(r, new T.WebGLRenderTarget(720, 1280, {type:T.HalfFloatType, samples:4}));
+composer.addPass(new RenderPass(scene, cam)); composer.addPass(new UnrealBloomPass(new T.Vector2(720,1280), .28, .45, 1.05)); composer.addPass(new OutputPass());
+// shots that move fast are blurred (a video may name its own in V.fast)
+const FAST = new Set(['jump','runaway','chauffeur', ...(V.fast || [])]);
 async function person(name, sex='male'){ const a = await actor(name, sex); everyone.push(a); return a; }
 const CROWD = [['Female_Adult_01','female'],['Male_Adult_08','male'],['Business_Female_02','female'],['Construction_Male_07','male'],['Male_Adult_01','male'],['Business_Male_04','male']];
 async function crowdOf(n, extra){ const kinds = extra ? [...CROWD, [extra,'male']] : CROWD, out = [];
   for(let i=0;i<n;i++) out.push(await person(...kinds[i%kinds.length])); return out; }
 const api = {T, V, LANG, scene, look, face, put, person, crowdOf, headOf, handOf, mat, mesh, box, ball, cyl,
-  theBus, bird, cv, speak, now:()=>NOW};
+  theBus, bird, cv, speak, rbox, paint, now:()=>NOW};
 const SHOTS = await VIDEO.stage(api);
 
 // ---------- captions ----------  one chunk per line, the coloured word tagged: 'the {r:wrong} way'
@@ -189,9 +233,11 @@ function pose(t){ NOW = t; let k = 0; while(k+1 < SHOT_LIST.length && SHOT_LIST[
   for(const a of everyone) a.g.visible = false; theBus.visible = bird.visible = cv.visible = false;
   const where = (V.sets || {})[name] || V.set;
   for(const [n,g] of Object.entries(SETS)) g.visible = n === where;
-  scene.background = bg[where];
+  scene.background = bg[where]; light(where);
   SHOTS[name](u, NOW); scene.updateMatrixWorld(true); cam.updateMatrixWorld(true); return {k, name}; }
-window.frame = n => { const t = n/FPS; pose(t); r.render(scene, cam); out.drawImage(r.domElement, 0, 0, 1080, 1920); caption(t);
+window.frame = n => { const t = n/FPS, at = pose(t); const fast = !LONG && FAST.has(at.name), N = fast ? 3 : 1;
+  for(let k=0;k<N;k++){ if(fast) pose(t + (k/(N-1) - .5)/FPS*.6); if(LONG) r.render(scene, cam); else composer.render(); out.globalAlpha = 1/(k+1); out.drawImage(r.domElement, 0, 0, 1080, 1920); }
+  out.globalAlpha = 1; caption(t);
   return document.getElementById('o').toDataURL('image/jpeg', .9); };
 // framing check: in the middle of every shot at least one head is on screen, above the captions
 window.info = () => { const bad = []; SHOT_LIST.forEach(([start,name],k) => { const end = k+1 < SHOT_LIST.length ? SHOT_LIST[k+1][0] : DURATION;

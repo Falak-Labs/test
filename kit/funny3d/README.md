@@ -29,6 +29,13 @@ Characters and animations are read from `/mnt/project-files/growth/funny3d` (set
 - `videos/car.js` predates this: it has no `speak` lines, so do not copy it for these.
 - Long stories (`_story.js`) get the new faces and blinking, not lips.
 
+## The evening look (Ahmad, Dec 28 2026: "I like the new style, apply it on the new videos")
+- Automatic: outdoor sets (`park`, `harbour`) get the warm evening sky, towers with lit windows, glowing lamps; rooms and the mall keep daylight.
+- Cars and other shiny props: `api.paint(0xcolour)` for the body, `api.rbox(w,h,d)` for rounded parts (see the sample `growth/funny3d/samples/code/kefa.js`).
+- Motion blur is on shots named `jump`, `runaway`, `chauffeur`; name other fast shots in `fast: [...]` in the language block.
+- A short now renders in about 4 minutes (was 1.3): render in the background if the tool call would time out.
+- `long-` videos skip glow, blur and extra smoothing on their own.
+
 Sound is a voice plus small synthesised effects (`sfx: [[captionIndex, kind]]`, kinds in `make.py`). No music, no AI pictures or video, no paid assets. Licences: `/mnt/project-files/growth/funny3d/LICENSES.md`.
 
 ## One long story (about 5 minutes, one a day for each channel)
