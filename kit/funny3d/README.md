@@ -29,6 +29,9 @@ Characters and animations are read from `/mnt/project-files/growth/funny3d` (set
 - `videos/car.js` predates this: it has no `speak` lines, so do not copy it for these.
 - Long stories (`_story.js`) get the new faces and blinking, not lips.
 
+## Headline (off by default)
+Put `headline: 'Waved at a stranger'` in a language block (`en:` and `ar:` each have their own): one short line pinned at the top for the whole video. It makes the video a short one (`make.py` accepts 12 to 20 s; gate with `--min 12 --max 20`). Keep it to about 30 letters so it stays large, and look at the stills: no face may sit behind it.
+
 ## The evening look (Ahmad, Dec 28 2026: "I like the new style, apply it on the new videos")
 - Automatic: outdoor sets (`park`, `harbour`) get the warm evening sky, towers with lit windows, glowing lamps; rooms and the mall keep daylight.
 - Cars and other shiny props: `api.paint(0xcolour)` for the body, `api.rbox(w,h,d)` for rounded parts (see the sample `growth/funny3d/samples/code/kefa.js`).
