@@ -1,0 +1,13 @@
+{
+ "targets": {
+  "ar.tiktok": {
+   "id": "6b32db3b342c77b8815923fe",
+   "channel": "6b028c3b8541f09ecb5fd4ae",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-29T17:02:11.000Z",
+   "planned": "2026-12-29T09:00:00-08:00",
+   "created": "2026-12-28T21:57:10+00:00"
+  }
+ }
+}

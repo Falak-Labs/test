@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-28T12:05:07+00:00
+# Yallah Say Buffer channels, checked 2026-12-28T21:57:17+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -71,11 +71,15 @@
 - chellah-p1-en en.tiktok: sent, sent 2026-12-11T17:12:59.690Z, https://www.tiktok.com/@thedarktoldme/video/7718095283871157517
 - chellah-p2-en en.tiktok: sent, sent 2026-12-11T21:04:54.360Z, https://www.tiktok.com/@thedarktoldme/video/7718155063885319437
 - chellah-p3-en en.tiktok: sent, sent 2026-12-12T00:06:33.629Z, https://www.tiktok.com/@thedarktoldme/video/7718201770861661453
+- dark3d-lift-long-en en.tiktok: scheduled, due 2026-12-30T01:01:52.000Z
+- dark3d-lift-p1-en en.tiktok: scheduled, due 2026-12-29T18:00:34.000Z
+- dark3d-lift-p2-en en.tiktok: scheduled, due 2026-12-29T21:00:30.000Z
+- dark3d-lift-p3-en en.tiktok: scheduled, due 2026-12-30T00:02:30.000Z
 - dark3d-whocame-long-en en.tiktok: scheduled, due 2026-12-29T01:02:41.000Z
 - dark3d-whocame-p1-en en.tiktok: sent, sent 2026-12-27T21:06:47.033Z, https://tiktok.com/@thedarktoldme/video/7724092733991816479
 - dark3d-whocame-p2-en en.tiktok: sent, sent 2026-12-28T00:05:25.555Z, https://tiktok.com/@thedarktoldme/video/7724139059299306765
-- dark3d-whocame-p3-en en.tiktok: scheduled, due 2026-12-28T18:01:30.000Z
-- dark3d-whocame-p4-en en.tiktok: scheduled, due 2026-12-28T21:01:52.000Z
+- dark3d-whocame-p3-en en.tiktok: sent, sent 2026-12-28T18:11:53.670Z, https://tiktok.com/@thedarktoldme/video/7724418993808755982
+- dark3d-whocame-p4-en en.tiktok: sent, sent 2026-12-28T21:06:27.461Z, https://tiktok.com/@thedarktoldme/video/7724464005271538974
 - dark3d-whocame-p5-en en.tiktok: scheduled, due 2026-12-29T00:00:01.000Z
 - easternstate-p1-en en.tiktok: sent, sent 2026-12-14T17:13:44.173Z, https://www.tiktok.com/@thedarktoldme/video/7719208765651782942
 - easternstate-p2-en en.tiktok: sent, sent 2026-12-14T21:06:11.349Z, https://www.tiktok.com/@thedarktoldme/video/7719268745985756430
@@ -295,12 +299,16 @@
 - chellah-p2-ar ar.tiktok: sent, sent 2026-12-11T17:35:01.614Z, https://www.tiktok.com/@thedarktoldmear/video/7718100947112693005
 - chellah-p3-ar ar.instagram: sent, sent 2026-12-11T20:07:58.248Z, https://www.instagram.com/reel/Dg0jMPKIaMt/
 - chellah-p3-ar ar.tiktok: sent, sent 2026-12-11T20:07:01.522Z, https://www.tiktok.com/@thedarktoldmear/video/7718140290728496414
-- dark3d-whocame-long-ar ar.tiktok: scheduled, due 2026-12-28T20:00:01.000Z
+- dark3d-lift-long-ar ar.tiktok: scheduled, due 2026-12-29T20:02:30.000Z
+- dark3d-lift-p1-ar ar.tiktok: scheduled, due 2026-12-29T15:01:25.000Z
+- dark3d-lift-p2-ar ar.tiktok: scheduled, due 2026-12-29T17:02:11.000Z
+- dark3d-lift-p3-ar ar.tiktok: scheduled, due 2026-12-29T19:02:23.000Z
+- dark3d-whocame-long-ar ar.tiktok: sent, sent 2026-12-28T20:09:02.495Z, https://tiktok.com/@thedarktoldmear/video/7724449014875213086
 - dark3d-whocame-p1-ar ar.tiktok: sent, sent 2026-12-27T20:55:56.710Z, https://tiktok.com/@thedarktoldmear/video/7724089912051485965
 - dark3d-whocame-p2-ar ar.tiktok: sent, sent 2026-12-27T22:32:02.049Z, https://tiktok.com/@thedarktoldmear/video/7724114981330980109
-- dark3d-whocame-p3-ar ar.tiktok: scheduled, due 2026-12-28T15:00:13.000Z
-- dark3d-whocame-p4-ar ar.tiktok: scheduled, due 2026-12-28T17:01:53.000Z
-- dark3d-whocame-p5-ar ar.tiktok: scheduled, due 2026-12-28T19:00:26.000Z
+- dark3d-whocame-p3-ar ar.tiktok: sent, sent 2026-12-28T15:10:16.751Z, https://tiktok.com/@thedarktoldmear/video/7724372108893048077
+- dark3d-whocame-p4-ar ar.tiktok: sent, sent 2026-12-28T17:16:30.276Z, https://tiktok.com/@thedarktoldmear/video/7724404480602574093
+- dark3d-whocame-p5-ar ar.tiktok: sent, sent 2026-12-28T19:09:13.500Z, https://tiktok.com/@thedarktoldmear/video/7724433524622707981
 - dolls-ar ar.tiktok: sent, sent 2026-12-14T15:11:29.339Z, https://www.tiktok.com/@thedarktoldmear/video/7719177297688841485
 - dunes-ar ar.tiktok: sent, sent 2026-12-17T17:35:37.926Z, https://www.tiktok.com/@thedarktoldmear/video/7720327723763240205
 - ep01-ar-yt ar.youtube: sent, sent 2026-11-24T17:55:20.652Z, https://www.youtube.com/shorts/ss_Dsqc3jFc
