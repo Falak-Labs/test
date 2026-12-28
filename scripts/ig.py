@@ -142,6 +142,41 @@ def publish(ig_id, video_url, caption, cover_ms, tok=None):
     return mid, link
 
 
+def send(ig_id, user, lang, due, slug, ep):
+    """Publish one reel and record it in state/<slug>.json. False when Instagram refused it."""
+    tgt = f"{lang}.instagram"
+    caption = P.caption_for(CFG, ep, lang, "instagram")
+    url = P.media_url(CFG, ep["video"][lang])
+    st = P.load_state(slug)
+    try:
+        mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0), CREDS.token_for(user))
+    except RuntimeError as e:
+        log(f"{slug} {tgt}: FAILED {e}")
+        st["targets"].setdefault(tgt, {}).update({"via": "ig-direct", "lastError": str(e)[:300],
+                                                   "triedAt": NOW.isoformat(timespec="seconds")})
+        P.save_state(slug, st)
+        return False
+    st["targets"][tgt] = {"via": "ig-direct", "service": "instagram", "status": "sent", "media_id": mid,
+                          "link": link, "sentAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
+                          "dueAt": due.isoformat(timespec="seconds")}
+    P.save_state(slug, st)
+    log(f"{slug} {tgt}: sent {link}")
+    return True
+
+
+def rushed(lang):
+    """Reels asked for at once (config.yml ig.now.<lang>: [slugs]) that are not on Instagram yet, in the list's order.
+    They go in one run, a few minutes apart, whatever their own times and the gap."""
+    out = []
+    for slug in (IG.get("now") or {}).get(lang) or []:
+        ep = P.load_yaml(os.path.join(ROOT, "posts", slug + ".yml"))
+        t = P.load_state(slug)["targets"].get(f"{lang}.instagram") or {}
+        if t.get("status") in ("sent", "scheduled", "publishing", "skipped") or t.get("id"):
+            continue
+        out.append((due_of(ep, lang), slug, ep))
+    return out
+
+
 def main():
     if not TOKEN:
         sys.exit("IG_ACCOUNTS holds no token (shape: %s)" % json.dumps(ig_secret.describe(CREDS)))
@@ -173,6 +208,13 @@ def main():
             log(f"{lang}: @{user} not found among the token's accounts")
             fails += 1
             continue
+        now_list = rushed(lang)
+        if now_list:
+            for i, item in enumerate(now_list):
+                if i:
+                    time.sleep(int(IG.get("now_pause_seconds", 180)))
+                fails += not send(ig_id, user, lang, *item)
+            continue                        # nothing else for this account in this run; the gap starts again here
         last = last_direct(lang)
         if last and NOW - last < gap:
             log(f"{lang}: last direct post {last:%H:%MZ}, next after {(last + gap):%H:%MZ}")
@@ -181,25 +223,7 @@ def main():
         log(f"{lang}: {len(todo)} reels due")
         if not todo:
             continue
-        due, slug, ep = todo[0]
-        tgt = f"{lang}.instagram"
-        caption = P.caption_for(CFG, ep, lang, "instagram")
-        url = P.media_url(CFG, ep["video"][lang])
-        st = P.load_state(slug)
-        try:
-            mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0), CREDS.token_for(user))
-        except RuntimeError as e:
-            log(f"{slug} {tgt}: FAILED {e}")
-            st["targets"].setdefault(tgt, {}).update({"via": "ig-direct", "lastError": str(e)[:300],
-                                                       "triedAt": NOW.isoformat(timespec="seconds")})
-            P.save_state(slug, st)
-            fails += 1
-            continue
-        st["targets"][tgt] = {"via": "ig-direct", "service": "instagram", "status": "sent", "media_id": mid,
-                              "link": link, "sentAt": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
-                              "dueAt": due.isoformat(timespec="seconds")}
-        P.save_state(slug, st)
-        log(f"{slug} {tgt}: sent {link}")
+        fails += not send(ig_id, user, lang, *todo[0])
     sys.exit(1 if fails else 0)
 
 

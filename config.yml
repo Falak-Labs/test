@@ -37,6 +37,8 @@ ig:                     # Dec 9 2026 (owner): Instagram is posted straight throu
   business_id: "4319185338171002"     # Ultra Baaz portfolio (app Falak Poster, system user falak-poster)
   version: v24.0
   accounts: {en: congratsengineer, ar: kef.tenbeni}
+  now: {ar: [ep243-hug, ep244-card, ep245-car]}   # Dec 27 2026, 8 PM PT (owner, while his boost of a Kef reel ran:
+                        # "post the new 3 videos in next hour"): posted at once, a few minutes apart, once each.
   gap_minutes: 240      # Dec 25 2026 (growth lead): a reel can go every 2nd turn (turns come every ~131 min), about 5 a day per account.
                         # With 360 a reel went every 3rd turn, 3.3 to 3.6 a day, against 3 new videos a day: after one busy day (Dec 24: six)
                         # the queue ran a day or more behind and could not catch up. The reels' own times still set the pace; the gap only
