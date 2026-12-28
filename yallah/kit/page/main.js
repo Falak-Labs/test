@@ -198,7 +198,7 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     }
     // the phrase in the dialect stays in sight (top right of the card) while the pupil thinks and answers
     const tr = el('g', { id: 'tabR' }, card); el('rect', { id: 'rpR', y: 1136, height: 70, rx: 35, fill: '#FFF1D6', stroke: P.red, 'stroke-width': 3.5 }, tr);
-    PH.forEach((p, k) => { const t = el('text', { id: 'rp' + k, x: 912, y: 1184, 'font-size': 34, 'text-anchor': 'end', fill: P.red }, tr); t.textContent = p.dz.replace(/[.!]$/, ''); RPW[k] = t.getComputedTextLength(); });
+    PH.forEach((p, k) => { const t = el('text', { id: 'rp' + k, x: 912, y: 1184, 'font-size': 34, 'text-anchor': 'end', fill: P.red }, tr); t.textContent = p.dz.replace(/[.!]$/, ''); fit(t, 912 - 30 - (104 + Math.max(TABW.D, TABW.E) + 84)); RPW[k] = t.getComputedTextLength(); });   // a long one shrinks: it must stay clear of the tab and its tick
     el('g', {}, card).innerHTML = badge('vo', '#2BB673', tick);
     // "think first": a question in the dialect and three question marks, while the timer runs out
     const th = E('thk'); arLine(th, { x: 540, y: 1296, 'font-size': 50, fill: P.red }, L.think, 780);
