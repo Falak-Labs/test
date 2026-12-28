@@ -20,6 +20,15 @@
    "mode": "customScheduled",
    "created": "2026-12-27T21:43:09+00:00",
    "moved": "2026-12-27T22:10:54+00:00"
+  },
+  "en.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18089511386738157",
+   "link": "https://www.instagram.com/reel/Dhfi8HrhyED/",
+   "sentAt": "2026-12-28T12:54:37+00:00",
+   "dueAt": "2026-12-28T01:00:00+00:00"
   }
  }
 }
