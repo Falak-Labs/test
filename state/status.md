@@ -1,4 +1,4 @@
-# Post status 2026-12-28T17:34:21+00:00
+# Post status 2026-12-28T19:21:14+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -662,6 +662,7 @@
 | ep242-pulldoor | en.tiktok | sent |  | 2026-12-28T00:40:45.194Z https://tiktok.com/@congratsengineer/video/7724148165431053581 |
 | ep243-hug | ar.instagram | not created |  |  |
 | ep243-hug | ar.tiktok | sent |  | 2026-12-28T11:03:13.704Z https://tiktok.com/@kef.tenbeni/video/7724308241659809037 |
+| ep243-hug | en.instagram | not created |  |  |
 | ep243-hug | en.tiktok | scheduled (not re-read) |  | 2026-12-28T16:00:00.000Z |
 | ep244-card | ar.instagram | not created |  |  |
 | ep244-card | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T15:00:00.000Z |
