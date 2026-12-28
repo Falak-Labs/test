@@ -1,4 +1,4 @@
-# Post status 2026-12-28T20:05:57+00:00
+# Post status 2026-12-28T20:21:53+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -676,12 +676,20 @@
 | ep246-waiter | en.tiktok | sent |  | 2026-12-28T01:02:19.586Z https://tiktok.com/@congratsengineer/video/7724153478901255437 |
 | ep247-name | ar.tiktok | sent |  | 2026-12-28T08:03:01.141Z https://tiktok.com/@kef.tenbeni/video/7724261720952196366 |
 | ep247-name | en.tiktok | scheduled (not re-read) |  | 2026-12-29T01:00:00.000Z |
+| ep248-bus | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T11:00:00.000Z |
+| ep248-bus | en.tiktok | scheduled (not re-read) |  | 2026-12-29T16:00:00.000Z |
+| ep249-earphones | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T15:00:00.000Z |
+| ep249-earphones | en.tiktok | scheduled (not re-read) |  | 2026-12-29T18:30:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
 | ep25-carrier | ar.tiktok | sent |  | 2026-11-14T04:01:15.046Z https://www.tiktok.com/@kef.tenbeni/video/7707872083191139598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep25-carrier | ar.youtube | sent |  | 2026-11-13T20:01:50.935Z https://www.youtube.com/shorts/noezcIeSvbc |
 | ep25-carrier | en.instagram | sent |  | 2026-11-14T01:46:02.256Z https://www.instagram.com/reel/DftDl4ahcN9/ |
 | ep25-carrier | en.tiktok | sent |  | 2026-11-14T00:03:36.104Z https://www.tiktok.com/@congratsengineer/video/7707810577862692110?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep25-carrier | en.youtube | sent |  | 2026-11-14T00:00:56.699Z https://www.youtube.com/shorts/4eLbi6pRaEM |
+| ep250-door | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T18:00:00.000Z |
+| ep250-door | en.tiktok | scheduled (not re-read) |  | 2026-12-29T21:00:00.000Z |
+| ep251-joke | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T08:00:00.000Z |
+| ep251-joke | en.tiktok | scheduled (not re-read) |  | 2026-12-30T01:00:00.000Z |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep26-tower | ar.youtube | sent |  | 2026-11-14T17:01:16.807Z https://www.youtube.com/shorts/CNYFwydnXMo |
