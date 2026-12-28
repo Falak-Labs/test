@@ -22,6 +22,13 @@ Characters and animations are read from `/mnt/project-files/growth/funny3d` (set
 7. **Check**: `python3 ../gate/gate.py --project build-it --lang <en|ar> <file.mp4>` must pass. Look at one frame per second too.
 8. Save finals to `/mnt/project-files/growth/funny3d/out/<date>/`, post with the AI label on, and commit the new `videos/` files by pull request.
 
+## Talking, faces and moves (Ahmad liked the sample, Dec 27 2026)
+- **Lips:** when a line is something a person on screen says (a quoted line, "ask: why are you late"), call `api.speak(actor, fromCaption, toCaption)` in `stage` (end index not included). English and Arabic. Use it for every quoted line; write scripts with two or three of them, and give each a shot where that face is large. The narrator's voice moves the lips.
+- **Faces:** `happy side shock flat smug duck angry worried`. Blinking is automatic.
+- **Moves:** besides the old clips: `gestic_talk_excited_01`, `gestic_talk_nervous_01`, `gestic_talk_neutral_02`, `gestic_talk_relaxed_01`, `idle_angry_01`, `gestic_listen_angry_01`, `gestic_listen_nervous_01`. Change clip and face with the mood of each shot; the listener reacts too.
+- `videos/car.js` predates this: it has no `speak` lines, so do not copy it for these.
+- Long stories (`_story.js`) get the new faces and blinking, not lips.
+
 Sound is a voice plus small synthesised effects (`sfx: [[captionIndex, kind]]`, kinds in `make.py`). No music, no AI pictures or video, no paid assets. Licences: `/mnt/project-files/growth/funny3d/LICENSES.md`.
 
 ## One long story (about 5 minutes, one a day for each channel)

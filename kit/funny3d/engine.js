@@ -80,6 +80,27 @@ for(const k of ['male','female']){ const a = await loader.loadAsync(`/assets/ani
     for(const t of c.tracks) if(/^Bip01\.position$/.test(t.name)){ const v = t.values, n = t.times.length, d = [0,1,2].map(i => v[(n-1)*3+i]-v[i]);
       for(let j=0;j<n;j++) for(let i=0;i<3;i++) v[j*3+i] -= d[i]*t.times[j]/c.duration; }
     anims[k][c.name] = c; } }
+// more Rocketbox motions (ASSETS/more/<m|f>_<name>.glb, MIT)
+const MORE = ['gestic_talk_excited_01','gestic_talk_nervous_01','gestic_talk_neutral_02','gestic_talk_relaxed_01','idle_angry_01','gestic_listen_angry_01','gestic_listen_nervous_01'];
+for(const k of ['male','female']) for(const n of MORE){ const c = (await loader.loadAsync(`/assets/more/${k[0]}_${n}.glb`)).animations[0]; c.name = n;
+  for(const t of c.tracks) if(/^Bip01\.position$/.test(t.name)){ const v = t.values, q = t.times.length, d = [0,1,2].map(i => v[(q-1)*3+i]-v[i]);
+    for(let j=0;j<q;j++) for(let i=0;i<3;i++) v[j*3+i] -= d[i]*t.times[j]/c.duration; }
+  anims[k][n] = c; }
+// ---------- speaking ----------  letters of each spoken word drive the mouth shapes
+const VIS = {};
+for(const [v, letters] of [['10_aa','a h ا أ إ آ ى ة ه ح ع ء \u064E \u064B'],['11_E','e'],['12_I','i y ي ئ \u0650 \u064D'],['13_O','o'],['14_U','u w و ؤ \u064F \u064C'],
+  ['01_PP','m b p م ب'],['02_FF','f v ف'],['03_TH','T ث ذ ظ'],['04_DD','d t د ت ط ض'],['05_KK','k g c q ك ق غ خ'],['06_CH','j C ج ش'],['07_SS','s z x س ز ص'],['08_nn','n l ن ل'],['09_RR','r ر']])
+  for(const l of letters.split(' ')) VIS[l] = v;
+const shapes = w => [...w.toLowerCase().replace(/th/g,'T').replace(/ch|sh/g,'C')].map(c => VIS[c]).filter(Boolean);
+const talks = [];
+function speak(a, from, to){ talks.push({a, from, to}); }
+function mouth(a, t){ const o = {}; let open = 0;
+  for(const k of talks){ if(k.a !== a) continue; for(let c=k.from;c<k.to;c++) for(const [w,s,e] of CHUNKS[c].words){ const s0 = s/SPEED, e0 = Math.max(e/SPEED, s0+.12);
+    if(t < s0-.04 || t > e0+.05) continue; const sh = shapes(w); if(!sh.length) continue; const x = Math.min(sh.length-.001, Math.max(0,(t-s0)/(e0-s0)*sh.length)), i = Math.floor(x), f = x-i;
+    const env = Math.min(1,(t-s0+.04)/.07, (e0+.05-t)/.09); const add = (n,v) => o['AA_VI_'+n] = Math.max(o['AA_VI_'+n]||0, v*env);
+    add(sh[i], 1-.35*f); if(sh[i+1]) add(sh[i+1], .65*f);
+    open = Math.max(open, env*({'10_aa':.55,'13_O':.4,'11_E':.3,'14_U':.16,'01_PP':0}[sh[i]] ?? .16)); } }
+  return {o, open}; }
 const bases = {};
 async function base(n){ return bases[n] ??= (await loader.loadAsync(`/assets/characters/${n}.glb`)).scene; }
 async function actor(name, sex='male'){ const g = SU.clone(await base(name)); const morphs = [], bones = {};
@@ -92,18 +113,24 @@ function borrowArm(a, clip, t, side){ const c = anims[a.sex][clip], re = ARM(sid
   for(const tr of c.tracks) if(re.test(tr.name)){ const bone = a.bones[tr.name.split('.')[0]]; if(!bone) continue;
     let ip = interp.get(tr); if(!ip){ ip = tr.createInterpolant(); interp.set(tr, ip); } bone.quaternion.fromArray(ip.evaluate(((t % c.duration)+c.duration)%c.duration)); } }
 const FACE = {
-  happy:{AK_44_MouthSmileLeft:.9, AK_45_MouthSmileRight:.9, AK_03_BrowInnerUp:.5, AK_25_JawOpen:.25},
-  side:{AK_15_EyeLookOutLeft:1, AK_14_EyeLookInRight:1, AK_02_BrowDownRight:.8},
-  shock:{AK_25_JawOpen:.55, AK_03_BrowInnerUp:1, AK_21_EyeWideLeft:1, AK_22_EyeWideRight:1},
-  flat:{AK_01_BrowDownLeft:.4, AK_02_BrowDownRight:.4, AK_36_MouthPressLeft:.7, AK_37_MouthPressRight:.7},
-  smug:{AK_44_MouthSmileLeft:.8, AK_02_BrowDownRight:.6, AK_05_BrowOuterUpRight:0, AK_04_BrowOuterUpLeft:.9, AK_09_EyeBlinkLeft:.3, AK_10_EyeBlinkRight:.3},
-  duck:{AK_38_MouthPucker:1, AK_03_BrowInnerUp:.8, AK_21_EyeWideLeft:.7, AK_22_EyeWideRight:.7}};
+  happy:{AK_44_MouthSmileLeft:1, AK_45_MouthSmileRight:1, AK_07_CheekSquintLeft:.7, AK_08_CheekSquintRight:.7, AK_19_EyeSquintLeft:.5, AK_20_EyeSquintRight:.5, AK_04_BrowOuterUpLeft:.6, AK_05_BrowOuterUpRight:.6, AK_25_JawOpen:.3},
+  side:{AK_15_EyeLookOutLeft:1, AK_14_EyeLookInRight:1, AK_02_BrowDownRight:1, AK_04_BrowOuterUpLeft:.8, AK_39_MouthRight:.6, AK_19_EyeSquintLeft:.5},
+  shock:{AK_25_JawOpen:.8, AK_03_BrowInnerUp:1, AK_04_BrowOuterUpLeft:1, AK_05_BrowOuterUpRight:1, AK_21_EyeWideLeft:1, AK_22_EyeWideRight:1, AK_46_MouthStretchLeft:.35, AK_47_MouthStretchRight:.35},
+  flat:{AK_01_BrowDownLeft:.8, AK_02_BrowDownRight:.8, AK_36_MouthPressLeft:1, AK_37_MouthPressRight:1, AK_19_EyeSquintLeft:.6, AK_20_EyeSquintRight:.6, AK_30_MouthFrownLeft:.5, AK_31_MouthFrownRight:.5},
+  smug:{AK_44_MouthSmileLeft:1, AK_45_MouthSmileRight:.2, AK_04_BrowOuterUpLeft:1, AK_02_BrowDownRight:.8, AK_09_EyeBlinkLeft:.35, AK_10_EyeBlinkRight:.35, AK_07_CheekSquintLeft:.6},
+  duck:{AK_38_MouthPucker:1, AK_03_BrowInnerUp:1, AK_21_EyeWideLeft:.8, AK_22_EyeWideRight:.8},
+  angry:{AK_01_BrowDownLeft:1, AK_02_BrowDownRight:1, AK_50_NoseSneerLeft:.9, AK_51_NoseSneerRight:.9, AK_21_EyeWideLeft:.6, AK_22_EyeWideRight:.6, AK_30_MouthFrownLeft:.5, AK_31_MouthFrownRight:.5, AK_34_MouthLowerDownLeft:.5, AK_35_MouthLowerDownRight:.5},
+  worried:{AK_03_BrowInnerUp:1, AK_30_MouthFrownLeft:.8, AK_31_MouthFrownRight:.8, AK_21_EyeWideLeft:.5, AK_22_EyeWideRight:.5, AK_46_MouthStretchLeft:.4, AK_47_MouthStretchRight:.4}};
 // put(actor, options): place, pose and give a face. clip time runs on the global clock plus an offset.
 function put(a, o){ a.g.visible = true; a.g.position.set(o.x||0, o.y||0, o.z||0); a.g.rotation.set(o.rx||0, o.ry||0, o.rz||0, 'YXZ'); a.g.scale.setScalar(o.s||1);
   const name = o.clip || 'idle_neutral_01'; const act = a.actions[name] ??= a.mixer.clipAction(anims[a.sex][name]);
   for(const x of Object.values(a.actions)) x.stop(); act.reset().play(); a.mixer.setTime(Math.max(0,(o.t ?? NOW) + (o.off||0)) % anims[a.sex][name].duration);
   if(o.arm) borrowArm(a, o.arm, (o.armT ?? NOW) + (o.off||0), o.side || 'R');
-  const f = FACE[o.face] || {}; for(const m of a.morphs){ m.morphTargetInfluences.fill(0); for(const k in f){ const i = m.morphTargetDictionary[k]; if(i !== undefined) m.morphTargetInfluences[i] = f[k]; } }
+  const f = {...(FACE[o.face] || {})}; const sp = mouth(a, NOW); const talking = Object.keys(sp.o).length > 0;
+  if(talking){ for(const k of Object.keys(f)) if(/Mouth|Jaw/.test(k)) f[k] *= .3; Object.assign(f, sp.o); f.AK_25_JawOpen = sp.open;
+    const h = a.bones.Bip01_Head; h.rotateZ(Math.sin(NOW*9)*.045); h.rotateY(Math.sin(NOW*5.3)*.04); }
+  const ph = (NOW + (a.sex==='male'?a.g.position.x*1.7:0.4)) % 2.6; if(ph > 0 && ph < .16){ const b = Math.sin(ph/.16*Math.PI); f.AK_09_EyeBlinkLeft = Math.max(f.AK_09_EyeBlinkLeft||0,b); f.AK_10_EyeBlinkRight = Math.max(f.AK_10_EyeBlinkRight||0,b); }
+  for(const m of a.morphs){ m.morphTargetInfluences.fill(0); for(const k in f){ const i = m.morphTargetDictionary[k]; if(i !== undefined) m.morphTargetInfluences[i] = f[k]; } }
   a.g.updateMatrixWorld(true); return a; }
 const P = new T.Vector3();
 const headOf = a => a.bones.Bip01_Head.getWorldPosition(new T.Vector3());
@@ -130,7 +157,7 @@ const CROWD = [['Female_Adult_01','female'],['Male_Adult_08','male'],['Business_
 async function crowdOf(n, extra){ const kinds = extra ? [...CROWD, [extra,'male']] : CROWD, out = [];
   for(let i=0;i<n;i++) out.push(await person(...kinds[i%kinds.length])); return out; }
 const api = {T, V, LANG, scene, look, face, put, person, crowdOf, headOf, handOf, mat, mesh, box, ball, cyl,
-  theBus, bird, cv, now:()=>NOW};
+  theBus, bird, cv, speak, now:()=>NOW};
 const SHOTS = await VIDEO.stage(api);
 
 // ---------- captions ----------  one chunk per line, the coloured word tagged: 'the {r:wrong} way'
@@ -140,7 +167,7 @@ const words = WORDS[LANG]; let used = 0;
 const CHUNKS = V.captions.map(line => { const parts = [], re = /\{([rygob]):([^}]*)\}|([^\s{}]+)/g; let m;
   while((m = re.exec(line))) m[1] ? m[2].split(' ').forEach(w => parts.push([w, COL[m[1]]])) : parts.push([m[3], '#fff']);
   if(used >= words.length) throw new Error('captions have more words than the voice: ' + line);
-  const start = words[used][1] / SPEED; used += parts.length; return {start, parts}; });
+  const start = words[used][1] / SPEED, w = words.slice(used, used+parts.length); used += parts.length; return {start, parts, words:w}; });
 if(used !== words.length) throw new Error(`captions have ${used} words, the voice has ${words.length}: they must match one to one`);
 const DURATION = words[words.length-1][2] / SPEED + .1;
 function caption(t){ let c = CHUNKS[0]; for(const x of CHUNKS) if(x.start <= t+.05) c = x;
