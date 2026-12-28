@@ -1,4 +1,4 @@
-# Post status 2026-12-28T20:21:53+00:00
+# Post status 2026-12-28T21:13:36+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -617,7 +617,7 @@
 | ep230-elevator | en.instagram | not created |  |  |
 | ep230-elevator | en.tiktok | sent |  | 2026-12-25T04:31:03.174Z https://tiktok.com/@congratsengineer/video/7723094251793321229 |
 | ep231-manhole | ar.instagram | not created |  |  |
-| ep231-manhole | ar.tiktok | sent |  | 2026-12-25T11:02:31.418Z https://tiktok.com/@kef.tenbeni/video/7723194988711906573 |
+| ep231-manhole | ar.tiktok | sent |  | 2026-12-25T11:02:31.418Z https://www.tiktok.com/@kef.tenbeni/video/7723194988711906573?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep231-manhole | en.instagram | not created |  |  |
 | ep231-manhole | en.tiktok | sent |  | 2026-12-25T16:03:49.210Z https://tiktok.com/@congratsengineer/video/7723272645822795022 |
 | ep232-fuelarrow | ar.instagram | not created |  |  |
@@ -627,7 +627,7 @@
 | ep233-planedoor | en.instagram | not created |  |  |
 | ep233-planedoor | en.tiktok | sent |  | 2026-12-25T21:02:45.342Z https://tiktok.com/@congratsengineer/video/7723349649930718477 |
 | ep234-tyres | ar.instagram | not created |  |  |
-| ep234-tyres | ar.tiktok | sent |  | 2026-12-27T02:31:31.050Z https://tiktok.com/@kef.tenbeni/video/7723805624663936269 |
+| ep234-tyres | ar.tiktok | sent |  | 2026-12-27T02:31:31.050Z https://www.tiktok.com/@kef.tenbeni/video/7723805624663936269?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep234-tyres | en.instagram | not created |  |  |
 | ep234-tyres | en.tiktok | sent |  | 2026-12-26T16:05:57.067Z https://tiktok.com/@congratsengineer/video/7723643940037037325 |
 | ep235-heelock | ar.instagram | not created |  |  |
@@ -637,7 +637,7 @@
 | ep236-flush | en.instagram | not created |  |  |
 | ep236-flush | en.tiktok | sent |  | 2026-12-27T00:31:28.110Z https://tiktok.com/@congratsengineer/video/7723774682872188173 |
 | ep237-ubend | ar.instagram | not created |  |  |
-| ep237-ubend | ar.tiktok | sent |  | 2026-12-27T11:02:44.787Z https://tiktok.com/@kef.tenbeni/video/7723937026122304781 |
+| ep237-ubend | ar.tiktok | sent |  | 2026-12-27T11:02:44.787Z https://www.tiktok.com/@kef.tenbeni/video/7723937026122304781?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep237-ubend | en.instagram | not created |  |  |
 | ep237-ubend | en.tiktok | sent |  | 2026-12-27T16:03:16.098Z https://tiktok.com/@congratsengineer/video/7724014736353807646 |
 | ep238-pencap | en.tiktok | sent |  | 2026-12-27T18:31:25.805Z https://tiktok.com/@congratsengineer/video/7724052995058502925 |
@@ -653,32 +653,32 @@
 | ep240-wrongwave | en.instagram | not created |  |  |
 | ep240-wrongwave | en.tiktok | sent |  | 2026-12-27T19:40:47.594Z https://tiktok.com/@congratsengineer/video/7724070864349646094 |
 | ep241-trip | ar.instagram | not created |  |  |
-| ep241-trip | ar.tiktok | sent |  | 2026-12-27T23:01:32.349Z https://tiktok.com/@kef.tenbeni/video/7724122588477230350 |
+| ep241-trip | ar.tiktok | sent |  | 2026-12-27T23:01:32.349Z https://www.tiktok.com/@kef.tenbeni/video/7724122588477230350?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep241-trip | en.instagram | not created |  |  |
 | ep241-trip | en.tiktok | sent |  | 2026-12-27T22:10:47.572Z https://tiktok.com/@congratsengineer/video/7724109480895515918 |
 | ep242-pulldoor | ar.instagram | not created |  |  |
-| ep242-pulldoor | ar.tiktok | sent |  | 2026-12-28T04:01:32.405Z https://tiktok.com/@kef.tenbeni/video/7724199870516546830 |
+| ep242-pulldoor | ar.tiktok | sent |  | 2026-12-28T04:01:32.405Z https://www.tiktok.com/@kef.tenbeni/video/7724199870516546830?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep242-pulldoor | en.instagram | not created |  |  |
 | ep242-pulldoor | en.tiktok | sent |  | 2026-12-28T00:40:45.194Z https://tiktok.com/@congratsengineer/video/7724148165431053581 |
 | ep243-hug | ar.instagram | not created |  |  |
-| ep243-hug | ar.tiktok | sent |  | 2026-12-28T11:03:13.704Z https://tiktok.com/@kef.tenbeni/video/7724308241659809037 |
+| ep243-hug | ar.tiktok | sent |  | 2026-12-28T11:03:13.704Z https://www.tiktok.com/@kef.tenbeni/video/7724308241659809037?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep243-hug | en.instagram | not created |  |  |
 | ep243-hug | en.tiktok | scheduled (not re-read) |  | 2026-12-28T16:00:00.000Z |
 | ep244-card | ar.instagram | not created |  |  |
-| ep244-card | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T15:00:00.000Z |
+| ep244-card | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-28T15:00:00.000Z |
 | ep244-card | en.tiktok | scheduled (not re-read) |  | 2026-12-28T18:30:00.000Z |
 | ep245-car | ar.instagram | not created |  |  |
-| ep245-car | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T18:00:00.000Z |
+| ep245-car | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-28T18:00:00.000Z |
 | ep245-car | en.tiktok | scheduled (not re-read) |  | 2026-12-28T21:00:00.000Z |
 | ep246-waiter | ar.instagram | not created |  |  |
 | ep246-waiter | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-28T02:00:00.000Z |
 | ep246-waiter | en.instagram | not created |  |  |
 | ep246-waiter | en.tiktok | sent |  | 2026-12-28T01:02:19.586Z https://tiktok.com/@congratsengineer/video/7724153478901255437 |
-| ep247-name | ar.tiktok | sent |  | 2026-12-28T08:03:01.141Z https://tiktok.com/@kef.tenbeni/video/7724261720952196366 |
+| ep247-name | ar.tiktok | sent |  | 2026-12-28T08:03:01.141Z https://www.tiktok.com/@kef.tenbeni/video/7724261720952196366?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep247-name | en.tiktok | scheduled (not re-read) |  | 2026-12-29T01:00:00.000Z |
-| ep248-bus | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T11:00:00.000Z |
+| ep248-bus | ar.tiktok | scheduled |  | 2026-12-29T11:00:00.000Z |
 | ep248-bus | en.tiktok | scheduled (not re-read) |  | 2026-12-29T16:00:00.000Z |
-| ep249-earphones | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T15:00:00.000Z |
+| ep249-earphones | ar.tiktok | scheduled |  | 2026-12-29T15:00:00.000Z |
 | ep249-earphones | en.tiktok | scheduled (not re-read) |  | 2026-12-29T18:30:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
 | ep25-carrier | ar.tiktok | sent |  | 2026-11-14T04:01:15.046Z https://www.tiktok.com/@kef.tenbeni/video/7707872083191139598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -686,9 +686,9 @@
 | ep25-carrier | en.instagram | sent |  | 2026-11-14T01:46:02.256Z https://www.instagram.com/reel/DftDl4ahcN9/ |
 | ep25-carrier | en.tiktok | sent |  | 2026-11-14T00:03:36.104Z https://www.tiktok.com/@congratsengineer/video/7707810577862692110?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep25-carrier | en.youtube | sent |  | 2026-11-14T00:00:56.699Z https://www.youtube.com/shorts/4eLbi6pRaEM |
-| ep250-door | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T18:00:00.000Z |
+| ep250-door | ar.tiktok | scheduled |  | 2026-12-29T18:00:00.000Z |
 | ep250-door | en.tiktok | scheduled (not re-read) |  | 2026-12-29T21:00:00.000Z |
-| ep251-joke | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T08:00:00.000Z |
+| ep251-joke | ar.tiktok | scheduled |  | 2026-12-29T08:00:00.000Z |
 | ep251-joke | en.tiktok | scheduled (not re-read) |  | 2026-12-30T01:00:00.000Z |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |

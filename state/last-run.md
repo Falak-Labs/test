@@ -1,4 +1,4 @@
-# Last posting run 2026-12-28T20:15:31+00:00
+# Last posting run 2026-12-28T21:13:25+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -484,23 +484,12 @@
 - ep245-car en.youtube: on hold in posts/ep245-car.yml
 - ep245-car ar.youtube: on hold in posts/ep245-car.yml
 - ep251-joke en.youtube: on hold in posts/ep251-joke.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep251-joke-en.mp4; using the raw GitHub link
-- ep251-joke en.tiktok: scheduled (Wed 30 Dec 01:00 UTC) id 6b32c45a9efd29bb4737c1e0, with the AI label
 - ep251-joke ar.youtube: on hold in posts/ep251-joke.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
-- ep251-joke ar.tiktok: scheduled (Tue 29 Dec 08:00 UTC) id 6b32c4d6342c77b8814fefda, with the AI label
 - ep248-bus en.youtube: on hold in posts/ep248-bus.yml
-- ep248-bus en.tiktok: scheduled (Tue 29 Dec 16:00 UTC) id 6b32c4d761da62bb5d2f1c35, with the AI label
 - ep248-bus ar.youtube: on hold in posts/ep248-bus.yml
-- ep248-bus ar.tiktok: scheduled (Tue 29 Dec 11:00 UTC) id 6b32c4d9342c77b8814ff01d, with the AI label
 - ep249-earphones en.youtube: on hold in posts/ep249-earphones.yml
-- ep249-earphones en.tiktok: scheduled (Tue 29 Dec 18:30 UTC) id 6b32c4dcb3ada33986848e2e, with the AI label
 - ep249-earphones ar.youtube: on hold in posts/ep249-earphones.yml
-- ep249-earphones ar.tiktok: scheduled (Tue 29 Dec 15:00 UTC) id 6b32c4de9efd29bb473801ff, with the AI label
 - ep250-door en.youtube: on hold in posts/ep250-door.yml
-- ep250-door en.tiktok: scheduled (Tue 29 Dec 21:00 UTC) id 6b32c4df61da62bb5d2f1cf8, with the AI label
 - ep250-door ar.youtube: on hold in posts/ep250-door.yml
-- ep250-door ar.tiktok: scheduled (Tue 29 Dec 18:00 UTC) id 6b32c4e1fc98c371424fa683, with the AI label
-- en: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: nothing to hand over in this run, no Buffer API request
+- ar: nothing to hand over in this run, no Buffer API request
