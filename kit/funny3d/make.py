@@ -20,6 +20,7 @@ run = subprocess.run(['node', os.path.join(HERE, 'run.js'), slug, lang, 'stills'
 if run.returncode: sys.exit('FAIL: the render stopped (see the error above)')
 info = json.load(open(f'{OUT}/{slug}-{lang}.json'))
 for b in info['bad']: print('FAIL  framing: ' + b)
+if slug.startswith('long-') and info['talks'] < 10: print(f"WARN  only {info['talks']} beats have a talking person: add say=<who> to the shots of quoted lines (README, long story)")
 if '--stills' in sys.argv:
     print(f"LOOK  {OUT}/{slug}-{lang}-shots.jpg ({info['shots']} shots, {info['duration']:.1f} s)")
     sys.exit(1 if info['bad'] else 0)
