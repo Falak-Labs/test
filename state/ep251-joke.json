@@ -13,10 +13,11 @@
    "id": "6b32c4d6342c77b8814fefda",
    "channel": "6af2ce9262b70b94b0dedc45",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "skipped",
    "dueAt": "2026-12-29T08:00:00.000Z",
    "mode": "customScheduled",
-   "created": "2026-12-28T20:15:31+00:00"
+   "created": "2026-12-28T20:15:31+00:00",
+   "skipped": "2026-12-28T22:18:19+00:00"
   }
  }
 }
