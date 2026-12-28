@@ -1,4 +1,4 @@
-# Post status 2026-12-28T15:13:02+00:00
+# Post status 2026-12-28T17:34:21+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -669,6 +669,7 @@
 | ep245-car | ar.instagram | not created |  |  |
 | ep245-car | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T18:00:00.000Z |
 | ep245-car | en.tiktok | scheduled (not re-read) |  | 2026-12-28T21:00:00.000Z |
+| ep246-waiter | ar.instagram | not created |  |  |
 | ep246-waiter | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-28T02:00:00.000Z |
 | ep246-waiter | en.instagram | not created |  |  |
 | ep246-waiter | en.tiktok | sent |  | 2026-12-28T01:02:19.586Z https://tiktok.com/@congratsengineer/video/7724153478901255437 |
