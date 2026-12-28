@@ -1,4 +1,4 @@
-# Post status 2026-12-28T03:19:54+00:00
+# Post status 2026-12-28T06:37:41+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -658,10 +658,13 @@
 | ep241-trip | en.tiktok | sent |  | 2026-12-27T22:10:47.572Z https://tiktok.com/@congratsengineer/video/7724109480895515918 |
 | ep242-pulldoor | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T04:00:00.000Z |
 | ep242-pulldoor | en.tiktok | sent |  | 2026-12-28T00:40:45.194Z https://tiktok.com/@congratsengineer/video/7724148165431053581 |
+| ep243-hug | ar.instagram | not created |  |  |
 | ep243-hug | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T11:00:00.000Z |
 | ep243-hug | en.tiktok | scheduled (not re-read) |  | 2026-12-28T16:00:00.000Z |
+| ep244-card | ar.instagram | not created |  |  |
 | ep244-card | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T15:00:00.000Z |
 | ep244-card | en.tiktok | scheduled (not re-read) |  | 2026-12-28T18:30:00.000Z |
+| ep245-car | ar.instagram | not created |  |  |
 | ep245-car | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T18:00:00.000Z |
 | ep245-car | en.tiktok | scheduled (not re-read) |  | 2026-12-28T21:00:00.000Z |
 | ep246-waiter | ar.tiktok | scheduled (not re-read) |  | 2026-12-28T02:00:00.000Z |
