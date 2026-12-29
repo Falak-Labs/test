@@ -18,6 +18,15 @@
    "mode": "customScheduled",
    "created": "2026-12-28T20:15:31+00:00",
    "moved": "2026-12-29T14:19:56+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "17922721500554076",
+   "link": "https://www.instagram.com/reel/DhirEIZh7dr/",
+   "sentAt": "2026-12-29T18:02:07+00:00",
+   "dueAt": "2026-12-29T15:00:00+00:00"
   }
  }
 }
