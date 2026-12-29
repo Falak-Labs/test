@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-28T22:53:42+00:00
+# Yallah Say Buffer channels, checked 2026-12-29T07:33:57+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -75,12 +75,12 @@
 - dark3d-lift-p1-en en.tiktok: scheduled, due 2026-12-29T18:00:34.000Z
 - dark3d-lift-p2-en en.tiktok: scheduled, due 2026-12-29T21:00:30.000Z
 - dark3d-lift-p3-en en.tiktok: scheduled, due 2026-12-30T00:02:30.000Z
-- dark3d-whocame-long-en en.tiktok: scheduled, due 2026-12-29T01:02:41.000Z
+- dark3d-whocame-long-en en.tiktok: sent, sent 2026-12-29T01:06:22.551Z, https://tiktok.com/@thedarktoldme/video/7724525589519994126
 - dark3d-whocame-p1-en en.tiktok: sent, sent 2026-12-27T21:06:47.033Z, https://tiktok.com/@thedarktoldme/video/7724092733991816479
 - dark3d-whocame-p2-en en.tiktok: sent, sent 2026-12-28T00:05:25.555Z, https://tiktok.com/@thedarktoldme/video/7724139059299306765
 - dark3d-whocame-p3-en en.tiktok: sent, sent 2026-12-28T18:11:53.670Z, https://tiktok.com/@thedarktoldme/video/7724418993808755982
 - dark3d-whocame-p4-en en.tiktok: sent, sent 2026-12-28T21:06:27.461Z, https://tiktok.com/@thedarktoldme/video/7724464005271538974
-- dark3d-whocame-p5-en en.tiktok: scheduled, due 2026-12-29T00:00:01.000Z
+- dark3d-whocame-p5-en en.tiktok: sent, sent 2026-12-29T00:06:35.913Z, https://tiktok.com/@thedarktoldme/video/7724510409201306894
 - easternstate-p1-en en.tiktok: sent, sent 2026-12-14T17:13:44.173Z, https://www.tiktok.com/@thedarktoldme/video/7719208765651782942
 - easternstate-p2-en en.tiktok: sent, sent 2026-12-14T21:06:11.349Z, https://www.tiktok.com/@thedarktoldme/video/7719268745985756430
 - easternstate-p3-en en.tiktok: sent, sent 2026-12-15T00:05:33.047Z, https://www.tiktok.com/@thedarktoldme/video/7719314968423746829
