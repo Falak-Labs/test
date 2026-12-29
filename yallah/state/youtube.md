@@ -237,3 +237,7 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-109 U9BIpgo89Mw (Dec 28 3:30 AM PT), pa-110 yIqxMGaoDfw (8:00 AM), pa-111 XF36ZH5ROXI (11:00 AM).
 - Quiz opening on all three (rule from 109); the send line is on the closing card. 111's card names #22 "I have a reservation".
 - Hashtags on the 12 Shorts of Day 35 and Day 36 were uploaded spaced out letter by letter (a join on a string in the sheet build); fixed in Studio Dec 27 evening PT. When building a sheet, q['tags']['youtube'] is already a string.
+
+## Day 38 — Tue Dec 29 2026 (series #22-#24: reservation 112, turn on the light 113 (trap 2 of test 13), some water 114; Shorts only), uploaded Dec 28 evening PT
+- Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-112 99t9CQkVzM8 (Dec 29 5:00 AM PT), ma-113 KXHo0ffy9xA (10:30 AM), ma-114 XbOtHaeUc6c (1:30 PM).
+- Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-112 gPKDKJXqsZo (Dec 29 3:30 AM PT), pa-113 TsdZS1pWWoE (8:00 AM), pa-114 R_c4a1cxV0w (11:00 AM).
