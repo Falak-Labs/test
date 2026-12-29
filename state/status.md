@@ -1,4 +1,4 @@
-# Post status 2026-12-29T17:18:52+00:00
+# Post status 2026-12-29T20:15:54+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -684,6 +684,7 @@
 | ep248-bus | ar.tiktok | sent |  | 2026-12-29T11:03:34.291Z https://tiktok.com/@kef.tenbeni/video/7724679347201723661 |
 | ep248-bus | en.instagram | not created |  |  |
 | ep248-bus | en.tiktok | scheduled (not re-read) |  | 2026-12-29T16:00:00.000Z |
+| ep249-earphones | ar.instagram | not created |  |  |
 | ep249-earphones | ar.tiktok | scheduled (not re-read) |  | 2026-12-30T03:00:00.000Z |
 | ep249-earphones | en.tiktok | scheduled (not re-read) |  | 2026-12-29T18:30:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
