@@ -78,9 +78,10 @@ function park(){ const g = new T.Group();
 function mall(){ const g = new T.Group(); const floorA = [0xd3c4aa,0xb6a488].map(c => mat(c, {roughness:.16, metalness:.15}));
   const pane = new T.MeshPhysicalMaterial({color:0xcfe6ff, transparent:true, opacity:.1, roughness:.25, metalness:0});
   for(let x=-7;x<7;x++) for(let z=-26;z<14;z++) mesh(box(.995,.04,.995), floorA[(x+z&1)?0:1], x+.5,-.02,z+.5, g, false);
-  const signs = [['قهوة',0x8a4b2a],['عطور',0x6b3fa0],['أحذية',0x1f6f8b],['جوالات',0xb23a48],['ملابس',0x2f7d4f],['ساعات',0x333a55]];
+  const signCols = [0x8a4b2a,0x6b3fa0,0x1f6f8b,0xb23a48,0x2f7d4f,0x333a55];   // shop signs speak the video's language
+  const signs = (LANG === 'ar' ? ['قهوة','عطور','أحذية','جوالات','ملابس','ساعات'] : ['COFFEE','PERFUME','SHOES','PHONES','CLOTHES','WATCHES']).map((t,i) => [t, signCols[i]]);
   const sign = (txt,col) => { const c = document.createElement('canvas'); c.width=512; c.height=128; const q=c.getContext('2d'); q.fillStyle='#'+col.toString(16).padStart(6,'0'); q.fillRect(0,0,512,128);
-    q.fillStyle='#fff'; q.font='800 84px Tajawal'; q.textAlign='center'; q.textBaseline='middle'; q.direction='rtl'; q.fillText(txt,256,70); const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace; return new T.MeshBasicMaterial({map:t}); };
+    q.fillStyle='#fff'; q.font = LANG==='ar' ? '800 84px Tajawal' : '800 70px Poppins'; q.textAlign='center'; q.textBaseline='middle'; q.direction = LANG==='ar' ? 'rtl' : 'ltr'; q.fillText(txt,256,70,480); const t=new T.CanvasTexture(c); t.colorSpace=T.SRGBColorSpace; return new T.MeshBasicMaterial({map:t}); };
   for(const s of [-1,1]) for(let i=0;i<8;i++){ const z=6-i*4, [txt,col]=signs[(i+(s>0?3:0))%6], sh=new T.Group(); sh.position.set(s*4.6,0,z); sh.rotation.y = -s*Math.PI/2; g.add(sh);
     mesh(box(3.9,4.2,.2), mat(0xf4efe6), 0,2.1,-.15, sh); mesh(box(3.2,2.3,.05), lit(0xe9bd7e), 0,1.25,0, sh, false); mesh(box(3.2,2.3,.01), pane, 0,1.25,.13, sh, false); mesh(box(3.3,.06,.05), glow(0xffc37a,.8), 0,2.47,.14, sh, false); mesh(new T.PlaneGeometry(2.8,.7), sign(txt,col), 0,2.95,.03, sh, false);
     for(let k=-1;k<=1;k++){ mesh(box(.04,2.3,.06), mat(0x55504a), k*1.55,1.25,.02, sh); mesh(box(.45,.5+rnd(i+k*9)*.6,.3), mat(signs[(i+k+7)%6][1]), k*.9+.4,.55,.06, sh); } }
