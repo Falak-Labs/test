@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Some water, please",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 24
+ },
+ "word": {
+  "full": "Can I have some water, please?",
+  "parts": [
+   "Can I have",
+   "some water, please?"
+  ]
+ },
+ "en": [
+  [
+   "Can I have some water, please?",
+   "A",
+   "fe:speech",
+   {
+    "tts": "Can I have... some water... please?"
+   }
+  ],
+  [
+   "Can I have some water, please?",
+   "L",
+   "fe:tea",
+   {}
+  ],
+  [
+   "Can I have some water, please?",
+   "A",
+   "fe:tea",
+   {}
+  ],
+  [
+   "Some water?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Sure, still or sparkling?",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "3tchan f-l9hwa? Kifach ttleb l-ma?",
+    "عْطْشان فْالقَهْوَة؟ كِيفَاش تْطْلب الما؟",
+    "Thirsty at the café? How do you ask for water?"
+   ]
+  ],
+  "board": [
+   "ممكن شوية د الما؟",
+   "Can I have some water, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "ممكن شوية د الما عافاك؟",
+  "title": "كيفاش تقول «ممكن شوية د الما؟» بالإنجليزية؟ #24 🇲🇦",
+  "o1": "الجّاية رقم خمسة وعشرين: سَلّْفْني عشرين! تابْعنا!",
+  "endQ": "الجاية #25: سلّفني عشرين درهم"
+ },
+ "pa": {
+  "hook": [
+   [
+    "3atshan bel-2ahwe? Kif btutlub mayy?",
+    "عَطْشان بالقَهوة؟ كيف بتُطْلُب مَي؟",
+    "Thirsty at the café? How do you ask for water?"
+   ]
+  ],
+  "board": [
+   "ممكن شوية مي؟",
+   "Can I have some water, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن شوية مي لو سمحت؟",
+  "title": "كيف بتحكي «ممكن شوية مي؟» بالإنجليزي؟ #24 🇵🇸",
+  "o1": "الجّاية رقم خمسة وعشرين: سَلِّفْني عشرين! تابعونا!",
+  "endQ": "الجاية #25: سلّفني عشرين شيكل"
+ }
+}

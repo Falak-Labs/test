@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "I have a reservation",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 22
+ },
+ "word": {
+  "full": "I have a reservation.",
+  "parts": [
+   "I have",
+   "a reservation."
+  ]
+ },
+ "en": [
+  [
+   "I have a reservation.",
+   "A",
+   "fe:calendar",
+   {
+    "tts": "I have... a reservation."
+   }
+  ],
+  [
+   "I have a reservation.",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "I have a reservation.",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "A reservation?",
+   "L",
+   "fe:calendar",
+   {}
+  ],
+  [
+   "What's your name, please?",
+   "A",
+   "fe:speech",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "3ndek réservation f-l-otil? Kifach tgoulha?",
+    "عَنْدَك ريزيرْڤاسْيون فْالأوطيل؟ كِيفَاش تْقولها؟",
+    "You booked a hotel? How do you say it?"
+   ]
+  ],
+  "board": [
+   "عندي ريزيرڤاسيون",
+   "I have a reservation."
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "عندي ريزيرڤاسيون.",
+  "title": "كيفاش تقول «عندي ريزيرڤاسيون» بالإنجليزية؟ #22 🇲🇦",
+  "o1": "الجّاية رقم تلاتة وعشرين: شْعْل الضّو! تابْعنا!",
+  "endQ": "الجاية #23: شعل الضو؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "3andak 7ajz bel-otel? Kif bti7kiha?",
+    "عَنْدَك حَجْز بالأوتيل؟ كيف بتِحْكيها؟",
+    "You booked a hotel? How do you say it?"
+   ]
+  ],
+  "board": [
+   "عندي حجز",
+   "I have a reservation."
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "أنا عندي حجز.",
+  "title": "كيف بتحكي «عندي حجز» بالإنجليزي؟ #22 🇵🇸",
+  "o1": "الجّاية رقم تلاتة وعشرين: ضَوّي الضَّو! تابعونا!",
+  "endQ": "الجاية #23: ضوّي الضو؟"
+ }
+}
