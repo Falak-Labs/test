@@ -1,0 +1,33 @@
+episode: 254
+date: 2026-12-29
+video:
+  en: media/ep254-fullvolume-en.mp4
+  ar: media/ep254-fullvolume-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 29 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot C, Wed Dec 30: test 14, one moment with a pinned headline.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-30T19:00:00Z"
+    tiktok: "2026-12-30T21:00:00Z"
+  title: "Your video played at full volume 📢"
+  text: |
+    Silent waiting room. Your video. Full volume 📢 What do you do?
+  seo: "Funny 3D: a video plays at full volume in a silent waiting room."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-30T18:00:00Z"
+    tiktok: "2026-12-30T11:00:00Z"
+  title: "الفيديو اشتغل على أعلى صوت 📢"
+  text: |
+    صالة هادية والفيديو على الآخر 📢 وش تسوي؟
+  seo: "مقطع مضحك ثلاثي الأبعاد: الفيديو اشتغل بأعلى صوت في صالة الانتظار."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
