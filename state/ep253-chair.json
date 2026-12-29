@@ -1,0 +1,22 @@
+{
+ "targets": {
+  "en.tiktok": {
+   "id": "6b341da02a68e87cc684bf2c",
+   "channel": "6af2d49862b70b94b0df5758",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-30T18:30:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-29T20:45:37+00:00"
+  },
+  "ar.tiktok": {
+   "id": "6b341da2ee76f8b08e242ed3",
+   "channel": "6af2ce9262b70b94b0dedc45",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-30T08:00:00.000Z",
+   "mode": "customScheduled",
+   "created": "2026-12-29T20:45:37+00:00"
+  }
+ }
+}

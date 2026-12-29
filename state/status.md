@@ -1,4 +1,4 @@
-# Post status 2026-12-29T20:15:54+00:00
+# Post status 2026-12-29T20:52:57+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -686,6 +686,7 @@
 | ep248-bus | en.tiktok | scheduled (not re-read) |  | 2026-12-29T16:00:00.000Z |
 | ep249-earphones | ar.instagram | not created |  |  |
 | ep249-earphones | ar.tiktok | scheduled (not re-read) |  | 2026-12-30T03:00:00.000Z |
+| ep249-earphones | en.instagram | not created |  |  |
 | ep249-earphones | en.tiktok | scheduled (not re-read) |  | 2026-12-29T18:30:00.000Z |
 | ep25-carrier | ar.instagram | sent |  | 2026-11-13T20:03:22.764Z https://www.instagram.com/reel/DfscVuNzUR3/ |
 | ep25-carrier | ar.tiktok | sent |  | 2026-11-14T04:01:15.046Z https://www.tiktok.com/@kef.tenbeni/video/7707872083191139598?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -697,6 +698,13 @@
 | ep250-door | en.tiktok | scheduled (not re-read) |  | 2026-12-29T21:00:00.000Z |
 | ep251-joke | ar.tiktok | not listed |  | 2026-12-29T08:00:00.000Z |
 | ep251-joke | en.tiktok | scheduled (not re-read) |  | 2026-12-30T01:00:00.000Z |
+| ep252-howareyou | ar.tiktok | scheduled (not re-read) |  | 2026-12-30T05:00:00.000Z |
+| ep252-howareyou | en.tiktok | scheduled (not re-read) |  | 2026-12-30T16:00:00.000Z |
+| ep253-chair | ar.tiktok | scheduled (not re-read) |  | 2026-12-30T08:00:00.000Z |
+| ep253-chair | en.tiktok | scheduled (not re-read) |  | 2026-12-30T18:30:00.000Z |
+| ep254-fullvolume | ar.tiktok | scheduled (not re-read) |  | 2026-12-30T11:00:00.000Z |
+| ep254-fullvolume | en.tiktok | scheduled (not re-read) |  | 2026-12-30T21:00:00.000Z |
+| ep255-clap | en.tiktok | scheduled (not re-read) |  | 2026-12-31T01:00:00.000Z |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep26-tower | ar.youtube | sent |  | 2026-11-14T17:01:16.807Z https://www.youtube.com/shorts/CNYFwydnXMo |
