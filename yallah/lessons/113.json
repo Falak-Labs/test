@@ -1,0 +1,130 @@
+{
+ "kind": "situation",
+ "title": "Turn on the light",
+ "open": "quiz",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 23
+ },
+ "word": {
+  "full": "Turn on the light, please.",
+  "parts": [
+   "Turn on",
+   "the light, please."
+  ]
+ },
+ "en": [
+  [
+   "Turn on the light, please.",
+   "A",
+   "fe:bulb",
+   {
+    "tts": "Turn on... the light... please."
+   }
+  ],
+  [
+   "Turn on the light, please.",
+   "L",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "Turn on the light, please.",
+   "A",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "The light?",
+   "L",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "Sure, I'll do it.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "D-daw? Bzzaf kayqoulouha ghalat! Chnou s-s7i7?",
+    "الضّو؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟",
+    "The light? Many say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "شعل الضو",
+   "Turn on the light, please."
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha! «turn on» ya3ni ch3el.",
+    "عاوْدها! «turn on» يعني شْعْل."
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "شعل الضو عافاك.",
+  "title": "«شعل الضو» بالإنجليزية ماشي open the light ❌ #23 🇲🇦",
+  "o1": "الجّاية رقم ربعة وعشرين: شْويّة د الما! تابْعنا!",
+  "endQ": "الجاية #24: شوية د الما؟",
+  "ask": "ماشي open the light ❌ شنو الصحيح؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ed-daw? Aktar en-nas bti7kiha ghalat! Shu es-sa7?",
+    "الضَّو؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟",
+    "The light? Most people say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "ضوّي الضو",
+   "Turn on the light, please."
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra! «turn on» ya3ni dawwi.",
+    "كمان مَرّة! «turn on» يعني ضَوّي."
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ضوّي الضو لو سمحت.",
+  "title": "«ضوّي الضو» بالإنجليزي مش open the light ❌ #23 🇵🇸",
+  "o1": "الجّاية رقم أربعة وعشرين: شْوَيّة مَي! تابعونا!",
+  "endQ": "الجاية #24: شوية مي؟",
+  "ask": "مش open the light ❌ شو الصح؟"
+ }
+}
