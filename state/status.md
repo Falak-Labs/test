@@ -1,4 +1,4 @@
-# Post status 2026-12-29T12:18:40+00:00
+# Post status 2026-12-29T12:53:52+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -680,6 +680,7 @@
 | ep247-name | ar.tiktok | sent |  | 2026-12-28T08:03:01.141Z https://www.tiktok.com/@kef.tenbeni/video/7724261720952196366?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep247-name | en.instagram | not created |  |  |
 | ep247-name | en.tiktok | sent |  | 2026-12-29T01:03:21.435Z https://tiktok.com/@congratsengineer/video/7724524963641691406 |
+| ep248-bus | ar.instagram | not created |  |  |
 | ep248-bus | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T11:00:00.000Z |
 | ep248-bus | en.tiktok | scheduled (not re-read) |  | 2026-12-29T16:00:00.000Z |
 | ep249-earphones | ar.tiktok | scheduled (not re-read) |  | 2026-12-29T15:00:00.000Z |
