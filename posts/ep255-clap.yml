@@ -1,0 +1,37 @@
+episode: 255
+date: 2026-12-29
+video:
+  en: media/ep255-clap-en.mp4
+  ar: media/ep255-clap-ar.mp4
+# Build-It 3D long story (about 4.5 minutes), Wed Dec 30, hub midday run of Dec 29 (kit/funny3d).
+hold: [en.youtube, ar.youtube, ar.tiktok]
+long: true
+studio: 1
+en:
+  at:
+    default: "2026-12-31T01:00:00Z"
+    instagram: "2026-12-31T01:00:00Z"
+    tiktok: "2026-12-31T01:00:00Z"
+  title: "You Clapped Alone. Now You Give Speeches For A Living."
+  text: |
+    The speech was not over. You clapped anyway. Very hard.
+    Follow for the next one.
+  seo: "Funny 3D story: you clap alone during a speech and end up speaking for a living."
+  tags:
+    tiktok: "#funny #awkward #storytime"
+    instagram: "#funny #awkward #storytime"
+    youtube: "#funny #awkward #storytime"
+ar:
+  at:
+    default: "2026-12-30T17:00:00Z"
+    instagram: "2026-12-30T17:00:00Z"
+    tiktok: "2026-12-30T08:00:00Z"
+  title: "سقفت لحالك.. وصرت خطيب"
+  text: |
+    الخطاب ما خلص.. وإنت سقفت بكل قوتك.
+    تابعنا عشان الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: سقفت لحالك في نص الخطاب وصرت خطيب."
+  tags:
+    tiktok: "#قصص #مواقف #ضحك"
+    instagram: "#قصص #مواقف #ضحك"
+    youtube: "#قصص #مواقف #ضحك"

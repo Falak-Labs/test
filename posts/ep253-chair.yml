@@ -1,0 +1,36 @@
+episode: 253
+date: 2026-12-29
+video:
+  en: media/ep253-chair-en.mp4
+  ar: media/ep253-chair-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 29 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot B, Wed Dec 30: test 15, a person says why to follow (tomorrow: the automatic door ignores you).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-30T16:30:00Z"
+    youtube: "2026-12-30T23:30:00Z"
+    tiktok: "2026-12-30T18:30:00Z"
+  title: "You sat in his chair ☕"
+  text: |
+    He is back with two coffees and you are in his chair ☕ Do you get up?
+    Follow for the next one.
+  seo: "Funny 3D: what to do when you sat on a chair that was not yours."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-30T15:00:00Z"
+    tiktok: "2026-12-30T08:00:00Z"
+  title: "قعدت على كرسيه ☕"
+  text: |
+    رجع ومعه قهوتين وإنت قاعد على كرسيه ☕ تقوم؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: قعدت على كرسي محجوز."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

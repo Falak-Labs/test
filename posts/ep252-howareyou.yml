@@ -1,0 +1,35 @@
+episode: 252
+date: 2026-12-29
+video:
+  en: media/ep252-howareyou-en.mp4
+  ar: media/ep252-howareyou-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 29 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot A, Wed Dec 30: the phone call promised by ep249. Send line (even day).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-30T14:00:00Z"
+    tiktok: "2026-12-30T16:00:00Z"
+  title: "He asked how are you. He was on the phone 📱"
+  text: |
+    He asked how you are. You answered. He was on the phone 📱 Has this happened to you?
+    Follow for the next one.
+  seo: "Funny 3D: you answered a how are you that was meant for his phone call."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-30T12:00:00Z"
+    tiktok: "2026-12-30T05:00:00Z"
+  title: "قال كيف حالك.. وكان يكلم بالتلفون 📱"
+  text: |
+    قال كيف حالك وإنت رديت.. طلع يكلم بالتلفون 📱 صارت لك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: رديت على واحد كان يكلم بالتلفون."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
