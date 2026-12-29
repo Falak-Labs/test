@@ -17,6 +17,15 @@
    "dueAt": "2026-12-29T11:00:00.000Z",
    "mode": "customScheduled",
    "created": "2026-12-28T20:15:31+00:00"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18581643853079361",
+   "link": "https://www.instagram.com/reel/DhiFA3SK03d/",
+   "sentAt": "2026-12-29T12:29:50+00:00",
+   "dueAt": "2026-12-29T12:00:00+00:00"
   }
  }
 }
