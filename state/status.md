@@ -1,4 +1,4 @@
-# Post status 2026-12-30T06:07:14+00:00
+# Post status 2026-12-30T06:57:22+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -700,6 +700,7 @@
 | ep250-door | en.tiktok | sent |  | 2026-12-29T21:03:41.393Z https://tiktok.com/@congratsengineer/video/7724834268567915789 |
 | ep251-joke | ar.instagram | not created |  |  |
 | ep251-joke | ar.tiktok | not listed |  | 2026-12-29T08:00:00.000Z |
+| ep251-joke | en.instagram | not created |  |  |
 | ep251-joke | en.tiktok | scheduled (not re-read) |  | 2026-12-30T01:00:00.000Z |
 | ep252-howareyou | ar.tiktok | scheduled (not re-read) |  | 2026-12-30T05:00:00.000Z |
 | ep252-howareyou | en.tiktok | scheduled (not re-read) |  | 2026-12-30T16:00:00.000Z |
