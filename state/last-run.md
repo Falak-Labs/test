@@ -1,4 +1,4 @@
-# Last posting run 2026-12-30T20:28:25+00:00
+# Last posting run 2026-12-30T21:51:20+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -507,10 +507,7 @@
 - ep258-wrongname en.youtube: on hold in posts/ep258-wrongname.yml
 - ep258-wrongname ar.youtube: on hold in posts/ep258-wrongname.yml
 - ep259-queue en.youtube: on hold in posts/ep259-queue.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep259-queue-en.mp4; using the raw GitHub link
-- ep259-queue en.tiktok: scheduled (Fri 01 Jan 01:00 UTC) id 6b356a601ce30ac4b71a3523, with the AI label
 - ep259-queue ar.youtube: on hold in posts/ep259-queue.yml
 - ep259-queue ar.tiktok: on hold in posts/ep259-queue.yml
-- en: 20 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: nothing to hand over in this run, no Buffer API request
 - ar: nothing to hand over in this run, no Buffer API request
