@@ -241,3 +241,7 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 ## Day 38 — Tue Dec 29 2026 (series #22-#24: reservation 112, turn on the light 113 (trap 2 of test 13), some water 114; Shorts only), uploaded Dec 28 evening PT
 - Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-112 99t9CQkVzM8 (Dec 29 5:00 AM PT), ma-113 KXHo0ffy9xA (10:30 AM), ma-114 XbOtHaeUc6c (1:30 PM).
 - Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-112 gPKDKJXqsZo (Dec 29 3:30 AM PT), pa-113 TsdZS1pWWoE (8:00 AM), pa-114 R_c4a1cxV0w (11:00 AM).
+
+## Day 39 — Wed Dec 30 2026 (series #25-#27: lend me twenty 115 (trap 3 of test 13), what time do you close 116, charge my phone 117; Shorts only), uploaded Dec 29 evening PT
+- Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-115 S2FVJKTxJpg (Dec 30 5:00 AM PT), ma-116 e-6HIMkUH-g (10:30 AM), ma-117 yUcmy3iKVfs (1:30 PM).
+- Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-115 7fLewA5qDT8 (Dec 30 3:30 AM PT), pa-116 vQKeBf6UUuU (8:00 AM), pa-117 ao8mv9iYuVs (11:00 AM).
