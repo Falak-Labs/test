@@ -233,8 +233,8 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
         c.W = words(g, b.dz.split(' '), Object.assign({}, INK, b.gl ? { cy: 1258, size: 78, min: 58 } : hs ? { cy: 1300, size: 84, min: 62 } : { cy: 1296, size: 94, min: 60 }));
         if (hs && c.W.L.length > 1) { c.W.forEach(it => it.g.remove()); c.W = words(g, b.dz.split(' '), Object.assign({}, INK, { cy: 1306, size: 68, min: 68 })); }
         if (b.gl && c.W.L.length > 1) { c.W.forEach(it => it.g.remove()); c.W = words(g, b.dz.split(' '), Object.assign({}, INK, { cy: 1266, size: 60, min: 60 })); }
-        c.A = arText(g, { x: 540, y: b.gl ? 1410 : 1450, 'font-size': b.gl ? 50 : 60, fill: P.red }, b.ar.split(' ')); fit(c.A[0].parentNode, 780);
-        if (b.gl) { const q = el('text', { x: 540, y: 1474, 'font-size': 37, 'text-anchor': 'middle', fill: P.cobalt }, g); q.textContent = '“' + b.gl + '”'; fit(q, 800); }
+        c.A = arText(g, { x: 540, y: b.gl ? 1362 : 1450, 'font-size': b.gl ? 50 : 60, fill: P.red }, b.ar.split(' ')); fit(c.A[0].parentNode, 780);
+        if (b.gl) { const q = el('text', { x: 540, y: 1424, 'font-size': 46, 'text-anchor': 'middle', fill: P.cobalt }, g); q.textContent = '“' + b.gl + '”'; fit(q, 800); }
       } else {
         const turn = b.id === 'v3';
         c.W = words(g, b.en.split(' '), { cx: 540, cy: turn ? 1330 : 1352, maxW: 800, size: 100, min: 84, fill: P.navy, mark: '#FFD23F', gh: b.shot === 'H' ? 0.07 : 0.2 });
