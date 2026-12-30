@@ -4,10 +4,12 @@
    "id": "6b3436e42a68e87cc68f2b1a",
    "channel": "6b028c3b8541f09ecb5fd4ae",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2026-12-30T20:01:54.000Z",
    "planned": "2026-12-30T12:00:00-08:00",
-   "created": "2026-12-29T22:40:34+00:00"
+   "created": "2026-12-29T22:40:34+00:00",
+   "sentAt": "2026-12-30T20:09:58.224Z",
+   "link": "https://tiktok.com/@thedarktoldmear/video/7725191415495544078"
   }
  }
 }
