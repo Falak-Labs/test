@@ -12,9 +12,13 @@
    "link": "https://www.instagram.com/reel/DhaJYXPM0rP/"
   },
   "ma.tiktok": {
-   "previous_id": "6b2f1d5d6a8dfd2bf7050bad",
-   "previous_error": "spam_risk, 2026-12-26T21:32Z",
-   "service": "tiktok"
+   "id": "6b34ac0f929979eff7a5e1b2",
+   "channel": "6b0259038541f09ecb5d0742",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2026-12-31T07:02:47.000Z",
+   "planned": "2026-12-31T07:00:00+00:00",
+   "created": "2026-12-30T07:00:22+00:00"
   },
   "pa.tiktok": {
    "id": "6b2f1d5d6a8dfd2bf7050bae",
