@@ -1,4 +1,4 @@
-# Post status 2026-12-30T01:52:00+00:00
+# Post status 2026-12-30T06:07:14+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -694,7 +694,9 @@
 | ep25-carrier | en.instagram | sent |  | 2026-11-14T01:46:02.256Z https://www.instagram.com/reel/DftDl4ahcN9/ |
 | ep25-carrier | en.tiktok | sent |  | 2026-11-14T00:03:36.104Z https://www.tiktok.com/@congratsengineer/video/7707810577862692110?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep25-carrier | en.youtube | sent |  | 2026-11-14T00:00:56.699Z https://www.youtube.com/shorts/4eLbi6pRaEM |
+| ep250-door | ar.instagram | not created |  |  |
 | ep250-door | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T03:00:00.000Z |
+| ep250-door | en.instagram | not created |  |  |
 | ep250-door | en.tiktok | sent |  | 2026-12-29T21:03:41.393Z https://tiktok.com/@congratsengineer/video/7724834268567915789 |
 | ep251-joke | ar.instagram | not created |  |  |
 | ep251-joke | ar.tiktok | not listed |  | 2026-12-29T08:00:00.000Z |
