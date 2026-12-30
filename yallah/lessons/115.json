@@ -1,0 +1,130 @@
+{
+ "kind": "situation",
+ "title": "Can you lend me twenty",
+ "open": "quiz",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 25
+ },
+ "word": {
+  "full": "Can you lend me twenty?",
+  "parts": [
+   "Can you",
+   "lend me twenty?"
+  ]
+ },
+ "en": [
+  [
+   "Can you lend me twenty?",
+   "A",
+   "fe:raise",
+   {
+    "tts": "Can you... lend me... twenty?"
+   }
+  ],
+  [
+   "Can you lend me twenty?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Can you lend me twenty?",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Lend you twenty?",
+   "L",
+   "fe:raise",
+   {}
+  ],
+  [
+   "Sure, pay me Friday.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti tsellef? Bzzaf kayqoulouha ghalat! Chnou s-s7i7?",
+    "بْغيتي تْسَلَّف؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟",
+    "Borrowing money? Many say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "سلّفني عشرين درهم",
+   "Can you lend me twenty?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha! «lend» ya3ni sellef.",
+    "عاوْدها! «lend» يعني سَلَّف."
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "سلّفني عشرين درهم عافاك.",
+  "title": "«سلّفني عشرين درهم» بالإنجليزية ماشي borrow me ❌ #25 🇲🇦",
+  "o1": "الجّاية رقم ستة وعشرين: فُوقاش كَتْسَدّو؟ تابْعنا!",
+  "endQ": "الجاية #26: فوقاش كتسدّو؟",
+  "ask": "ماشي borrow me ❌ شنو الصحيح؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Baddak titsallaf? Aktar en-nas bti7kiha ghalat! Shu es-sa7?",
+    "بَدَّك تِتْسَلَّف؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟",
+    "Borrowing money? Most people say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "سلّفني عشرين شيكل",
+   "Can you lend me twenty?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra! «lend» ya3ni sallif.",
+    "كمان مَرّة! «lend» يعني سَلِّف."
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "سلّفني عشرين شيكل لو سمحت.",
+  "title": "«سلّفني عشرين شيكل» بالإنجليزي مش borrow me ❌ #25 🇵🇸",
+  "o1": "الجّاية رقم ستة وعشرين: أَيْمتى بِتْسَكّروا؟ تابعونا!",
+  "endQ": "الجاية #26: أيمتى بتسكّروا؟",
+  "ask": "مش borrow me ❌ شو الصح؟"
+ }
+}

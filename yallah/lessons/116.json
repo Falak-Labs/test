@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "What time do you close",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 26
+ },
+ "word": {
+  "full": "What time do you close?",
+  "parts": [
+   "What time",
+   "do you close?"
+  ]
+ },
+ "en": [
+  [
+   "What time do you close?",
+   "A",
+   "fe:clock",
+   {
+    "tts": "What time... do you... close?"
+   }
+  ],
+  [
+   "What time do you close?",
+   "L",
+   "fe:clock",
+   {}
+  ],
+  [
+   "What time do you close?",
+   "A",
+   "fe:clock",
+   {}
+  ],
+  [
+   "What time?",
+   "L",
+   "fe:clock",
+   {}
+  ],
+  [
+   "We close at ten.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "L-m7ell ghadi ysedd? Kifach tsewwel?",
+    "المْحَلّ غادي يْسَدّ؟ كِيفَاش تْسَوّل؟",
+    "The shop is closing? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فوقاش كتسدّو؟",
+   "What time do you close?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فوقاش كتسدّو عافاك؟",
+  "title": "كيفاش تقول «فوقاش كتسدّو؟» بالإنجليزية؟ #26 🇲🇦",
+  "o1": "الجّاية رقم سبعة وعشرين: فين نْشارْجي التيليفون؟ تابْعنا!",
+  "endQ": "الجاية #27: فين نشارجي التيليفون؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "El-ma7all rah ysakker? Kif btis2al?",
+    "المَحَلّ رَح يْسَكِّر؟ كيف بتِسْأَل؟",
+    "The shop is closing? How do you ask?"
+   ]
+  ],
+  "board": [
+   "أيمتى بتسكّروا؟",
+   "What time do you close?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "أيمتى بتسكّروا لو سمحت؟",
+  "title": "كيف بتحكي «أيمتى بتسكّروا؟» بالإنجليزي؟ #26 🇵🇸",
+  "o1": "الجّاية رقم سبعة وعشرين: وين أَشْحَن تَلَفوني؟ تابعونا!",
+  "endQ": "الجاية #27: وين أشحن تلفوني؟"
+ }
+}

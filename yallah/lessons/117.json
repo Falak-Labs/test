@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Charge my phone",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 27
+ },
+ "word": {
+  "full": "Where can I charge my phone?",
+  "parts": [
+   "Where can I",
+   "charge my phone?"
+  ]
+ },
+ "en": [
+  [
+   "Where can I charge my phone?",
+   "A",
+   "fe:bulb",
+   {
+    "tts": "Where can I... charge... my phone?"
+   }
+  ],
+  [
+   "Where can I charge my phone?",
+   "L",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "Where can I charge my phone?",
+   "A",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "Your phone?",
+   "L",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "There's a plug over here.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Tilifonek ghadi ytfa? Kifach tsewwel?",
+    "تيليفونَك غادي يْطْفا؟ كِيفَاش تْسَوّل؟",
+    "Your phone is dying? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فين نقدر نشارجي التيليفون؟",
+   "Where can I charge my phone?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فين نقدر نشارجي التيليفون عافاك؟",
+  "title": "كيفاش تقول «فين نشارجي التيليفون؟» بالإنجليزية؟ #27 🇲🇦",
+  "o1": "الجّاية رقم تمنية وعشرين: خاصْني طْبيب! تابْعنا!",
+  "endQ": "الجاية #28: خاصني طبيب"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Telefonak rah yitfi? Kif btis2al?",
+    "تَلَفونَك رَح يِطْفي؟ كيف بتِسْأَل؟",
+    "Your phone is dying? How do you ask?"
+   ]
+  ],
+  "board": [
+   "وين بقدر أشحن تلفوني؟",
+   "Where can I charge my phone?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "وين بقدر أشحن تلفوني لو سمحت؟",
+  "title": "كيف بتحكي «وين أشحن تلفوني؟» بالإنجليزي؟ #27 🇵🇸",
+  "o1": "الجّاية رقم تمانية وعشرين: بَدّي دُكْتور! تابعونا!",
+  "endQ": "الجاية #28: بدي دكتور"
+ }
+}
