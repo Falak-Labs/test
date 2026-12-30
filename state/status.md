@@ -1,4 +1,4 @@
-# Post status 2026-12-30T19:04:13+00:00
+# Post status 2026-12-30T20:16:54+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -711,6 +711,12 @@
 | ep254-fullvolume | ar.tiktok | sent |  | 2026-12-30T11:04:09.243Z https://tiktok.com/@kef.tenbeni/video/7725050736425323790 |
 | ep254-fullvolume | en.tiktok | scheduled (not re-read) |  | 2026-12-30T21:00:00.000Z |
 | ep255-clap | en.tiktok | scheduled (not re-read) |  | 2026-12-31T01:00:00.000Z |
+| ep256-taxi | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T05:00:00.000Z |
+| ep256-taxi | en.tiktok | scheduled (not re-read) |  | 2026-12-31T16:00:00.000Z |
+| ep257-autodoor | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T08:00:00.000Z |
+| ep257-autodoor | en.tiktok | scheduled (not re-read) |  | 2026-12-31T18:30:00.000Z |
+| ep258-wrongname | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T11:00:00.000Z |
+| ep258-wrongname | en.tiktok | scheduled (not re-read) |  | 2026-12-31T21:00:00.000Z |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep26-tower | ar.youtube | sent |  | 2026-11-14T17:01:16.807Z https://www.youtube.com/shorts/CNYFwydnXMo |

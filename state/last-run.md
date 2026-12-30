@@ -1,4 +1,4 @@
-# Last posting run 2026-12-30T19:04:11+00:00
+# Last posting run 2026-12-30T20:01:57+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -500,5 +500,22 @@
 - ep255-clap ar.tiktok: on hold in posts/ep255-clap.yml
 - ep254-fullvolume en.youtube: on hold in posts/ep254-fullvolume.yml
 - ep254-fullvolume ar.youtube: on hold in posts/ep254-fullvolume.yml
-- en: nothing to hand over in this run, no Buffer API request
-- ar: nothing to hand over in this run, no Buffer API request
+- ep256-taxi en.youtube: on hold in posts/ep256-taxi.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+-   note: GitHub Pages is not serving media/ep256-taxi-en.mp4; using the raw GitHub link
+- ep256-taxi en.tiktok: scheduled (Thu 31 Dec 16:00 UTC) id 6b35642bbb0f54f22d7c4097, with the AI label
+- ep256-taxi ar.youtube: on hold in posts/ep256-taxi.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+-   note: GitHub Pages is not serving media/ep256-taxi-ar.mp4; using the raw GitHub link
+- ep256-taxi ar.tiktok: scheduled (Thu 31 Dec 05:00 UTC) id 6b35651e2d966fc1e3cd4ccd, with the AI label
+- ep257-autodoor en.youtube: on hold in posts/ep257-autodoor.yml
+-   note: GitHub Pages is not serving media/ep257-autodoor-en.mp4; using the raw GitHub link
+- ep257-autodoor en.tiktok: scheduled (Thu 31 Dec 18:30 UTC) id 6b356610bb0f54f22d7d10bc, with the AI label
+- ep257-autodoor ar.youtube: on hold in posts/ep257-autodoor.yml
+- ep257-autodoor ar.tiktok: scheduled (Thu 31 Dec 08:00 UTC) id 6b3566b3897ea29066b1cf16, with the AI label
+- ep258-wrongname en.youtube: on hold in posts/ep258-wrongname.yml
+- ep258-wrongname en.tiktok: scheduled (Thu 31 Dec 21:00 UTC) id 6b3566b42d966fc1e3ce2ee7, with the AI label
+- ep258-wrongname ar.youtube: on hold in posts/ep258-wrongname.yml
+- ep258-wrongname ar.tiktok: scheduled (Thu 31 Dec 11:00 UTC) id 6b3566b5897ea29066b1cf5e, with the AI label
+- en: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
