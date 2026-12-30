@@ -1,0 +1,38 @@
+episode: 259
+date: 2026-12-30
+video:
+  en: media/ep259-queue-en.mp4
+  ar: media/ep259-queue-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 30 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Build-It 3D long story (about 4.3 minutes), Thu Dec 31: IDEAS row 20.
+hold: [en.youtube, ar.youtube, ar.tiktok]
+long: true
+studio: 1
+en:
+  at:
+    default: "2027-01-01T01:00:00Z"
+    instagram: "2027-01-01T01:00:00Z"
+    tiktok: "2027-01-01T01:00:00Z"
+  title: "You Queued Behind A Man. It Was Not A Queue."
+  text: |
+    He was only reading a sign. You stood behind him anyway.
+    Follow for the next one.
+  seo: "Funny 3D story: you queue behind a man reading a sign and the whole city joins."
+  tags:
+    tiktok: "#funny #awkward #storytime"
+    instagram: "#funny #awkward #storytime"
+    youtube: "#funny #awkward #storytime"
+ar:
+  at:
+    default: "2026-12-31T17:00:00Z"
+    instagram: "2026-12-31T17:00:00Z"
+    tiktok: "2026-12-31T13:00:00Z"
+  title: "وقفت بالطابور.. وما كان طابور"
+  text: |
+    كان بس يقرا لوحة.. وإنت وقفت وراه.
+    تابعنا عشان الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: طابور ورا رجّال يقرا لوحة."
+  tags:
+    tiktok: "#قصص #مواقف #ضحك"
+    instagram: "#قصص #مواقف #ضحك"
+    youtube: "#قصص #مواقف #ضحك"
