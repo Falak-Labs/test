@@ -40,31 +40,31 @@ export default short({
   ["وْمَا تِقْدَر تِمْشِي أَبَد،", {shot:'all'}],
   ["لأَن", {shot:'loop'}]]},
  async stage(api){
-  const {T, V, scene, look, face, put, person, crowdOf, handOf, mat, mesh, box, cyl} = api;
+  const {T, V, scene, look, face, put, person, mat, mesh, box, cyl} = api;
   const H = await person(V.hero), M = await person('Male_Adult_08'), L = await person('Female_Adult_01','female');
-  const P = new T.Vector3(), wood = mat(0x8a5a34), red = mat(0xc0392b);
+  const wood = mat(0x8a5a34), red = mat(0xc0392b);
   const table = new T.Group(); scene.add(table);
   mesh(cyl(.2,.2,.05), wood, 0,.82,.2, table); mesh(cyl(.035,.05,.82), mat(0x333a44), 0,.41,.2, table);
   const chair = x => { const g = new T.Group(); g.position.x = x; scene.add(g); mesh(box(.55,.07,.5), red, 0,.55,0, g); mesh(box(.55,.75,.07), red, 0,.95,-.27, g);
     for(const a of [-.23,.23]) for(const b of [-.2,.2]) mesh(box(.05,.55,.05), mat(0x333a44), a,.27,b, g); mesh(box(.66,.6,.1), red, 0,.3,.27, g); for(const a of [-.33,.33]) mesh(box(.12,.24,.56), red, a,.7,0, g); return g; };
   const mineChair = chair(-.48), otherChair = chair(.5);
-  const cup = () => { const g = new T.Group(); g.scale.setScalar(.75); mesh(cyl(.065,.05,.17), mat(0xffffff, {emissive:0x333333}), 0,0,0, g); mesh(cyl(.07,.07,.03), mat(0x6b4a2f), 0,.095,0, g); scene.add(g); return g; };
-  const c1 = cup(), c2 = cup();
-  const hands = () => { c1.visible = c2.visible = true; c1.position.copy(handOf(M,'R')).add(P.set(0,.04,.04)); c2.position.copy(handOf(M,'L')).add(P.set(0,.04,.04)); };
+  // real cups, in the hands (hold.js)
+  const c1 = api.cup(), c2 = api.cup();
+  const hands = () => api.twoCups(M, c1, c2);
   const clear = () => { table.visible = mineChair.visible = otherChair.visible = true; c1.visible = c2.visible = false; };
   // the hero sits: lowered into the red chair
   const sit = (o={}) => put(H,{x:-.48, y:-.36, z:0, ry:.25, ...o});
   const him = (o={}) => { put(M,{x:.42, z:.1, ry:-.5, clip:'idle_neutral_01', face:'flat', ...o}); hands(); };
   const wide = (u, d=4.3) => look(0, 1.75, d-u*.1, 0, 1.0, 0, 37);
-  const onTable = () => { c1.visible = c2.visible = true; c1.position.set(-.08,.95,.22); c2.position.set(.08,.95,.22); };
+  const onTable = () => { for(const [c,x] of [[c1,-.08],[c2,.08]]){ c.visible = true; c.quaternion.identity(); c.position.set(x,.909,.22); } };
   const shots = {
-   open(u){ clear(); him({x:0, z:0, ry:0, face:'angry'}); table.visible = mineChair.visible = false; look(0, 1.5, 2.1-Math.min(.3,u*.12), 0, 1.3, 0, 38); },
+   open(u){ clear(); table.visible = otherChair.visible = false; sit({face:'shock'}); him({x:.13, z:.55, ry:-.3, face:'angry'}); look(.04, 1.52, 2.66-Math.min(.3,u*.12), -.08, 1.07, 0, 38); },
    chair(u){ clear(); sit({face:'shock'}); look(-.3, 1.55, 3.0-u*.15, -.48, 1.05, 0, 36); },
    both(u){ clear(); sit({face:'worried'}); him({face:'angry'}); wide(u); },
    stare(u){ clear(); sit({clip:'idle_nervous_01', face:'worried'}); him(); wide(u, 4.3); },
    weak(u){ clear(); c1.visible = c2.visible = false; put(H,{clip:'idle_neutral_01', face:'flat'}); face(H, .8-Math.min(.1,u*.3), 28); },
    point(u){ clear(); sit({face:'duck'}); him(); put(L,{x:0, z:-1.0, ry:0, clip:'gestic_presentation_left_01', face:'shock', t:u+.5}); wide(u, 4.3); },
-   take(u){ clear(); sit({clip:'gestic_presentation_left_01', face:'happy', t:u+.5}); him({face:'shock'}); c1.position.copy(handOf(H,'R')).add(P.set(0,.08,.05)); wide(u, 4.3); },
+   take(u){ clear(); him({face:'shock'}); sit({face:'happy'}); api.offer(H, 'R', c1, {x:.08, y:1.2, z:.4}); wide(u, 4.3); },
    sayone(u){ clear(); table.visible = false; put(H,{clip:'idle_neutral_01', face:'happy'}); face(H, 1.1-u*.05, 32, .2); },
    ask(u){ clear(); sit({clip:'gestic_talk_relaxed_01', face:'smug'}); him({face:'side'}); wide(u, 4.3); },
    saytwo(u){ clear(); table.visible = false; put(H,{clip:'idle_neutral_01', face:'smug'}); face(H, 1.15-u*.05, 34, -.2); },

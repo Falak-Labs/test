@@ -34,6 +34,15 @@ story the shot `laugh <who>` shows someone laughing out loud.
 - `videos/car.js` predates this: it has no `speak` lines, so do not copy it for these.
 - Long stories (`_story.js`) get the new faces and blinking, not lips.
 
+## Things people hold (red team, Dec 30: a plain blue slab behind an ear and cups beside wrists read as a broken render)
+A thing a person holds is in the hand and looks like itself. Never put a bare box at `handOf()`. Use `hold.js`
+(already on `api`), and call these AFTER `put()` in the same shot:
+- `api.phone('call'|'video'|'chat', rimColour)` and `api.cup()` make the things (hidden until held).
+- `api.ear(actor, phone, 'L'|'R')` phone at the ear. `api.view(actor, phone, 'R', {x, y, z, to, show})` held in front
+  (`show:true` holds it up, screen to the camera). `api.tap(actor, phone)` the other finger presses it.
+- `api.twoCups(actor, cupR, cupL)` a coffee in each hand. `api.offer(actor, 'R', cup, {x, y, z})` one cup held out.
+Look at the 0.5 s still and every shot with a thing in it: if it floats or covers a caption, fix it before the gate.
+
 ## Headline (off by default)
 Put `headline: 'Waved at a stranger'` in a language block (`en:` and `ar:` each have their own): one short line pinned at the top for the whole video. It makes the video a short one (`make.py` accepts 12 to 20 s; gate with `--min 12 --max 20`). Keep it to about 30 letters so it stays large, and look at the stills: no face may sit behind it.
 

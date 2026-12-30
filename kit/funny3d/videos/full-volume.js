@@ -22,22 +22,22 @@ export default short({
   ["اِرْسِلْهَا لِأَزْعَج وَاحِد،", {say:'H', shot:'send'}],
   ["لأَن", {shot:'loop'}]]},
  async stage(api){
-  const {T, V, scene, look, face, put, person, handOf, mat, mesh, box} = api;
+  const {T, V, scene, look, face, put, person, mat, mesh, box} = api;
   const H = await person(V.hero), M = await person('Male_Adult_08'), L = await person('Female_Adult_01','female'), B = await person('Business_Male_04');
-  const P = new T.Vector3(), red = mat(0xc0392b);
-  const phone = mesh(box(.072,.15,.016), mat(0x15161a, {emissive:0x2a8fd0, emissiveIntensity:1}), 0,0,0, scene);
+  const red = mat(0xc0392b);
+  const phone = api.phone('video');   // a real phone, in the hand (hold.js)
   const chair = new T.Group(); scene.add(chair); mesh(box(.55,.07,.5), red, 0,.55,0, chair); mesh(box(.55,.75,.07), red, 0,.95,-.27, chair);
   mesh(box(.7,.62,.1), red, 0,.31,.27, chair); for(const a of [-.34,.34]) mesh(box(.12,.24,.56), red, a,.72,0, chair);
   for(const a of [-.23,.23]) for(const b of [-.2,.2]) mesh(box(.05,.55,.05), mat(0x333a44), a,.27,b, chair);
   const notes = [0,1,2].map(i => { const g = new T.Group(); mesh(box(.09,.07,.05), mat(0xf5c518, {emissive:0xf5c518, emissiveIntensity:.8}), 0,0,0, g); mesh(box(.015,.2,.015), mat(0xf5c518, {emissive:0xf5c518, emissiveIntensity:.8}), .04,.1,0, g); scene.add(g); return g; });
   const hide = () => { phone.visible = false; chair.visible = false; notes.forEach(n => n.visible = false); };
-  const hold = () => { phone.visible = true; phone.position.copy(handOf(H,'R')).add(P.set(0,.08,.05)); };
+  const hold = () => api.view(H, phone);
   const float = (u, x, y) => notes.forEach((n,i) => { n.visible = true; n.position.set(x + [-.42,.4,.52][i], y + ((u*.6+i*.33)%1)*.5, .25); });
   const others = (f, u=0) => { put(M,{x:-.68, z:-1.3, ry:.5, face:f}); put(L,{x:.68, z:-1.4, ry:-.5, face:f, off:.7}); put(B,{x:.05, z:-1.9, face:f, off:1.3}); };
   const shots = {
-   open(u){ hide(); put(H,{clip:'idle_neutral_01', face:'shock'}); face(H, .95-Math.min(.12,u*.08), 32); },
-   blast(u){ hide(); put(H,{clip:'cell_phone_textmessage', face:'shock', t:u+1}); hold(); float(u, 0, 1.55); look(.25, 1.55, 2.2-u*.1, 0, 1.4, 0, 36); },
-   press(u){ hide(); put(H,{clip:'cell_phone_textmessage', face:'worried', t:u+2}); hold(); others('flat'); look(-.4, 1.65, 3.0-u*.1, 0, 1.25, -.2, 38); },
+   open(u){ hide(); put(H,{clip:'idle_neutral_01', face:'worried'}); api.view(H, phone, 'R', {x:.15, y:1.46, z:.3, to:new T.Vector3(0,1.6,3), show:true}); look(0, 1.62, 1.6-Math.min(.14,u*.09), 0, 1.45, 0, 38); },
+   blast(u){ hide(); put(H,{clip:'cell_phone_textmessage', face:'shock', t:u+1}); hold(); float(u, 0, 1.55); look(.25, 1.55, 2.2-u*.1, 0, 1.3, 0, 36); },
+   press(u){ hide(); put(H,{clip:'cell_phone_textmessage', face:'worried', t:u+2}); hold(); api.tap(H, phone); others('flat'); look(-.4, 1.65, 3.0-u*.1, 0, 1.25, -.2, 38); },
    turn(u){ hide(); put(H,{clip:'idle_nervous_01', face:'worried'}); others('angry'); look(0, 1.75, 3.6-u*.2, 0, 1.3, -.4, 38); },
    all(u){ hide(); put(H,{z:.5, clip:'idle_nervous_01', face:'worried'}); hold(); others('angry', u); float(u, 0, 1.7); look(0, 2.0, 4.4-u*.2, 0, 1.15, -.5, 40); },
    sit(u){ hide(); chair.visible = true; put(H,{y:-.38, clip:'idle_neutral_01', face:'duck'}); others('shock'); look(.5, 1.6, 3.4-u*.15, 0, 1.0, -.2, 38); },

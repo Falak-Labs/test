@@ -9,6 +9,7 @@ import {RenderPass} from 'three/addons/postprocessing/RenderPass.js';
 import {UnrealBloomPass} from 'three/addons/postprocessing/UnrealBloomPass.js';
 import {OutputPass} from 'three/addons/postprocessing/OutputPass.js';
 import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+import {holding} from '/hold.js';
 
 const Q = new URLSearchParams(location.search);
 const LANG = Q.get('lang') || 'en', SLUG = Q.get('video'), FPS = 30, SPEED = 1.12;
@@ -142,7 +143,8 @@ async function base(n){ return bases[n] ??= (await loader.loadAsync(`/assets/cha
 async function actor(name, sex='male'){ const g = SU.clone(await base(name)); const morphs = [], bones = {};
   g.traverse(o => { if(o.isMesh){ o.castShadow = true; o.frustumCulled = false; if(o.morphTargetDictionary) morphs.push(o);
       if(o.material.name.endsWith('glasses')){ o.material.transparent = true; o.material.opacity = .18; } } if(o.name) bones[o.name] = o; });
-  const mixer = new T.AnimationMixer(g); scene.add(g); return {g, sex, mixer, morphs, bones, actions:{}}; }
+  const rest = Object.values(bones).filter(b => /^Bip01_[LR]_(Clavicle|UpperArm|Forearm|Hand|Finger\w*)$/.test(b.name)).map(b => [b, b.quaternion.clone()]);
+  const mixer = new T.AnimationMixer(g); scene.add(g); return {g, sex, mixer, morphs, bones, rest, actions:{}}; }
 const ARM = s => new RegExp(`^Bip01_${s}_(Clavicle|UpperArm|Forearm|Hand|Finger\\w*)\\.quaternion$`);
 const interp = new Map();
 function borrowArm(a, clip, t, side){ const c = anims[a.sex][clip], re = ARM(side);
@@ -161,12 +163,12 @@ const FACE = {
 // put(actor, options): place, pose and give a face. clip time runs on the global clock plus an offset.
 function put(a, o){ a.g.visible = true; a.g.position.set(o.x||0, o.y||0, o.z||0); a.g.rotation.set(o.rx||0, o.ry||0, o.rz||0, 'YXZ'); a.g.scale.setScalar(o.s||1);
   const name = o.clip || 'idle_neutral_01'; const act = a.actions[name] ??= a.mixer.clipAction(anims[a.sex][name]);
-  for(const x of Object.values(a.actions)) x.stop(); act.reset().play(); a.mixer.setTime(Math.max(0,(o.t ?? NOW) + (o.off||0)) % anims[a.sex][name].duration);
+  for(const x of Object.values(a.actions)) x.stop(); for(const [b,q] of a.rest) b.quaternion.copy(q);   /* arms start clean: hold.js may have moved them */ act.reset().play(); a.mixer.setTime(Math.max(0,(o.t ?? NOW) + (o.off||0)) % anims[a.sex][name].duration);
   if(o.arm) borrowArm(a, o.arm, (o.armT ?? NOW) + (o.off||0), o.side || 'R');
   const f = {...(FACE[o.face] || {})}; const sp = mouth(a, NOW); const talking = Object.keys(sp.o).length > 0;
   if(talking){ for(const k of Object.keys(f)) if(/Mouth|Jaw/.test(k)) f[k] *= .3; Object.assign(f, sp.o); f.AK_25_JawOpen = sp.open;
     const h = a.bones.Bip01_Head; h.rotateZ(Math.sin(NOW*9)*.045); h.rotateY(Math.sin(NOW*5.3)*.04); }
-  const ph = (NOW + (a.sex==='male'?a.g.position.x*1.7:0.4)) % 2.6; if(ph > 0 && ph < .16){ const b = Math.sin(ph/.16*Math.PI); f.AK_09_EyeBlinkLeft = Math.max(f.AK_09_EyeBlinkLeft||0,b); f.AK_10_EyeBlinkRight = Math.max(f.AK_10_EyeBlinkRight||0,b); }
+  const ph = (NOW + (a.sex==='male'?a.g.position.x*1.7:0.4)) % 2.6; if(NOW > .5 && ph > 0 && ph < .16){ const b = Math.sin(ph/.16*Math.PI); f.AK_09_EyeBlinkLeft = Math.max(f.AK_09_EyeBlinkLeft||0,b); f.AK_10_EyeBlinkRight = Math.max(f.AK_10_EyeBlinkRight||0,b); }
   for(const m of a.morphs){ m.morphTargetInfluences.fill(0); for(const k in f){ const i = m.morphTargetDictionary[k]; if(i !== undefined) m.morphTargetInfluences[i] = f[k]; } }
   a.g.updateMatrixWorld(true); return a; }
 const P = new T.Vector3();
@@ -227,7 +229,7 @@ const CROWD = [['Female_Adult_01','female'],['Male_Adult_08','male'],['Business_
 async function crowdOf(n, extra){ const kinds = extra ? [...CROWD, [extra,'male']] : CROWD, out = [];
   for(let i=0;i<n;i++) out.push(await person(...kinds[i%kinds.length])); return out; }
 const api = {T, V, LANG, scene, look, face, put, person, crowdOf, headOf, handOf, mat, mesh, box, ball, cyl,
-  theBus, bird, cv, speak, rbox, paint, now:()=>NOW};
+  theBus, bird, cv, speak, rbox, paint, now:()=>NOW, ...holding({scene, mat, mesh, cyl, headOf})};
 const SHOTS = await VIDEO.stage(api);
 
 // ---------- captions ----------  one chunk per line, the coloured word tagged: 'the {r:wrong} way'

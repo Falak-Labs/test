@@ -47,9 +47,10 @@ export function story(beats, opt={}){
     for(let j=0;j<4;j++){ const x=-.6+j*.4; mesh(cyl(.13,.13,.025), mat(0xffffff), x,1.035,.6, table); mesh(cyl(.07,.085,.08), mat(food[j]), x,1.085,.6, table); }
     const counter = new T.Group(); scene.add(counter); mesh(box(2.4,.95,.4), mat(0x6e4a32), 0,.475,.55, counter); mesh(box(2.55,.07,.5), mat(0xe9d9bd), 0,.985,.55, counter);
     const f = s => s === 'none' ? undefined : s;
+    const held = api.phone('chat');   // the phone in a "phone" shot is in the hand (hold.js)
     const lie = (a,o) => put(a,{rx:1.5, y:.14, ...o});
     const make = (words, k) => { const [kind,...a] = words, s = k%2 ? 1 : -1;   // s mirrors the camera side on every other beat
-      return u => { table.visible = counter.visible = false; const push = Math.min(u,4)*.07;
+      return u => { table.visible = counter.visible = held.visible = false; const push = Math.min(u,4)*.07;
         switch(kind){
           case 'laugh': { put(P[a[0]],{clip:CLIP.laugh, face:'laugh', t:u+.6}); face(P[a[0]], 1.5-push*.6, 34); break; }
           case 'close': { put(P[a[0]],{ry:.12*s, face:f(a[1])}); face(P[a[0]], 1.2-push*.6, 30, .12*s); break; }
@@ -60,7 +61,7 @@ export function story(beats, opt={}){
             put(P.N,{x:-1.5, z:-2.6, ry:.7, clip:CLIP.look}); put(P.L,{x:1.6, z:-3, ry:-.7}); look(.4*s, 1.5, 3.6, 0, 1.1, -.4, 40); break; }
           case 'leave': { put(P[a[0]],{ry:Math.PI, z:.8-u*.35, clip:'walk_cool_01', t:u}); put(P.W,{x:-.9, z:-1.2, ry:.3, face:'shock'}); put(P.B,{x:1.0, z:-1.6, ry:-.3, face:'flat'});
             look(.3*s, 1.7, 3.9, 0, 1.15, -.6, 40); break; }
-          case 'phone': { put(P[a[0]],{ry:.2*s, clip:'cell_phone_textmessage', face:f(a[1]), t:u+1}); look(.3*s, 1.55, 2.4-push, 0, 1.28, 0, 36); break; }
+          case 'phone': { put(P[a[0]],{ry:.2*s, clip:'cell_phone_textmessage', face:f(a[1]), t:u+1}); api.view(P[a[0]], held); look(.3*s, 1.55, 2.4-push, 0, 1.28, 0, 36); break; }
           case 'table': case 'counter': { (kind==='table'?table:counter).visible = true;
             put(P[a[0]],{x:-.45, z:0, ry:.45, face:f(a[1]), clip:CLIP.talk, off:k}); put(P[a[2]],{x:.45, z:0, ry:-.45, face:f(a[3]), off:k*.6});
             look(.35*s, 1.95, 3.5-push, 0, 1.18, .2, 36); break; }

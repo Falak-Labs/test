@@ -42,14 +42,11 @@ export default short({
   ["وْأُمَّك ما تْسَكِّر أَبَد،", {shot:'all'}],
   ["لأَن", {shot:'loop'}]]},
  async stage(api){
-  const {T, V, scene, look, face, put, person, handOf, headOf, mat, mesh, box} = api;
+  const {V, look, face, put, person, headOf} = api;
   const H = await person(V.hero), M = await person('Male_Adult_08'), L = await person('Female_Adult_01','female');
-  const phoneMat = mat(0x15161a, {emissive:0x2a6fb0, emissiveIntensity:.8});
-  const hisPhone = mesh(box(.065,.14,.014), phoneMat, 0,0,0, scene), mine = mesh(box(.065,.14,.014), mat(0xc0392b, {emissive:0xc0392b, emissiveIntensity:.4}), 0,0,0, scene);
-  const P = new T.Vector3();
-  const atEar = (a, ph) => { const h = headOf(a), ry = a.g.rotation.y; ph.visible = true;
-    ph.position.copy(h).add(P.set(Math.cos(ry)*.092 + Math.sin(ry)*.02, -.005, -Math.sin(ry)*.092 + Math.cos(ry)*.02)); ph.rotation.set(0, ry+1.15, .3); };
-  const inHand = (a, ph) => { ph.visible = true; ph.position.copy(handOf(a,'R')).add(P.set(0,.07,.04)); ph.rotation.set(0,0,0); };
+  // real phones, in the hand (hold.js)
+  const hisPhone = api.phone('call'), mine = api.phone('chat', 0xe0453a);
+  const atEar = (a, ph, s='L') => api.ear(a, ph, s);
   const hide = () => { hisPhone.visible = mine.visible = false; };
   const him = (o={}) => { put(M,{x:.34, ry:-.55, face:'flat', ...o}); atEar(M, hisPhone); };
   const me = (o={}) => put(H,{x:-.34, ry:.55, ...o});
@@ -60,17 +57,17 @@ export default short({
    tired(u){ hide(); put(M,{face:'flat'}); atEar(M, hisPhone); face(M, 1.0-u*.05, 30, -.15); },
    what(u){ hide(); me({clip:'gestic_talk_nervous_01', face:'worried'}); him(); two(u); },
    see(u){ hide(); put(H,{clip:'idle_neutral_01', face:'shock'}); face(H, .85-Math.min(.15,u*.2), 28); },
-   phone(u){ hide(); put(M,{face:'flat'}); atEar(M, hisPhone); face(M, .7, 28, .2); },
+   phone(u){ hide(); put(M,{face:'flat'}); atEar(M, hisPhone); const h = headOf(M); look(h.x+.22, h.y+.05, h.z+.95-u*.1, h.x+.07, h.y+.01, h.z, 28); },
    stare(u){ hide(); me({clip:'idle_nervous_01', face:'worried'}); him(); two(u, 3.7); },
    weak(u){ hide(); put(H,{clip:'idle_neutral_01', face:'flat'}); face(H, .8-Math.min(.1,u*.3), 28); },
    three(u){ hide(); put(H,{clip:'gestic_presentation_left_01', face:'smug', t:u+.4}); look(0, 1.55, 2.5-u*.15, 0, 1.33, 0, 36); },
    loud(u){ hide(); me({clip:'gestic_talk_excited_01', face:'happy'}); him({face:'angry'}); two(u, 3.4); },
    sayone(u){ hide(); put(H,{clip:'idle_neutral_01', face:'smug'}); face(H, 1.1-u*.05, 32, .2); },
-   mine(u){ hide(); me({clip:'cell_phone_textmessage', face:'smug', t:u+1}); inHand(H, mine); him({face:'side'}); two(u, 3.4); },
-   saytwo(u){ hide(); put(H,{clip:'idle_neutral_01', face:'happy'}); atEar(H, mine); face(H, 1.15-u*.05, 34, -.2); },
-   hand(u){ hide(); me({clip:'gestic_presentation_left_01', face:'happy', t:u+.5}); him({face:'shock'}); inHand(H, mine); two(u, 3.4); },
+   mine(u){ hide(); me({clip:'cell_phone_textmessage', face:'smug', t:u+1}); api.view(H, mine); him({face:'side'}); two(u, 3.4); },
+   saytwo(u){ hide(); put(H,{clip:'idle_neutral_01', face:'happy'}); atEar(H, mine, 'R'); face(H, 1.15-u*.05, 34, -.2); },
+   hand(u){ hide(); him({face:'shock'}); me({face:'happy'}); api.view(H, mine, 'R', {x:.06, y:1.25, z:.47, to:headOf(M)}); two(u, 3.4); },
    saythree(u){ hide(); put(H,{ry:.2, clip:'idle_neutral_01', face:'smug'}); face(H, 1.0-u*.05, 30); },
-   him(u){ hide(); put(M,{x:.1, clip:'gestic_talk_nervous_01', face:'worried'}); atEar(M, hisPhone); mine.visible = true; atEar(M, mine); mine.position.x -= .2;
+   him(u){ hide(); put(M,{x:.1, clip:'gestic_talk_nervous_01', face:'worried'}); atEar(M, hisPhone); atEar(M, mine, 'R');
      put(L,{x:-1.1, z:-.8, ry:.5, clip:'gestic_laugh_loud', face:'happy'}); look(0, 1.65, 3.1-u*.12, -.1, 1.3, -.1, 36); },
    send(u){ hide(); put(H,{clip:'gestic_presentation_left_01', face:'happy', t:u+.4}); face(H, 1.35-Math.min(.2,u*.06), 34); },
    all(u){ hide(); him({face:'worried'}); me({clip:'idle_scratch_head_01', face:'flat'}); put(L,{x:1.35, z:-.7, ry:-.6, clip:'gestic_talk_excited_01', face:'angry'}); two(u, 4.0); }
