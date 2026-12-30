@@ -1,0 +1,7 @@
+# Yallah Say, episode 116: the pupils' English lines that both dialects share (hard word: What time do you close?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | What time... do you... close?
+L | p02k | What time do you close?
+A | p03k | What time do you close?
+L | p04k | What time?
+A | p05k | We close at ten.

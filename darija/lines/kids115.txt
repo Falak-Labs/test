@@ -1,0 +1,7 @@
+# Yallah Say, episode 115: the pupils' English lines that both dialects share (hard word: Can you lend me twenty?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Can you... lend me... twenty?
+L | p02k | Can you lend me twenty?
+A | p03k | Can you lend me twenty?
+L | p04k | Lend you twenty?
+A | p05k | Sure, pay me Friday.
