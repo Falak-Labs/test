@@ -1,4 +1,4 @@
-# Post status 2026-12-30T20:16:54+00:00
+# Post status 2026-12-30T20:32:33+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -717,6 +717,7 @@
 | ep257-autodoor | en.tiktok | scheduled (not re-read) |  | 2026-12-31T18:30:00.000Z |
 | ep258-wrongname | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T11:00:00.000Z |
 | ep258-wrongname | en.tiktok | scheduled (not re-read) |  | 2026-12-31T21:00:00.000Z |
+| ep259-queue | en.tiktok | scheduled (not re-read) |  | 2027-01-01T01:00:00.000Z |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep26-tower | ar.youtube | sent |  | 2026-11-14T17:01:16.807Z https://www.youtube.com/shorts/CNYFwydnXMo |
