@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-29T01:11:52+00:00
+# Yallah Say Buffer channels, checked 2026-12-30T01:11:58+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -36,7 +36,6 @@
 - ep103 ma.instagram: sent, sent 2026-12-26T13:09:44.048Z, https://www.instagram.com/reel/DhabGmjhZG9/
 - ep104 ma.instagram: sent, sent 2026-12-26T18:34:50.007Z, https://www.instagram.com/reel/DhbAeQNuNUC/
 - ep105 ma.instagram: sent, sent 2026-12-26T10:33:40.556Z, https://www.instagram.com/reel/DhaJYXPM0rP/
-- ep105 ma.tiktok: error, due 2026-12-26T21:32:47.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - ep106 ma.instagram: sent, sent 2026-12-27T13:09:18.361Z, https://www.instagram.com/reel/Dhc__2JNvlv/
 - ep107 ma.instagram: sent, sent 2026-12-27T18:34:35.468Z, https://www.instagram.com/reel/DhdlJfczn7U/
 - ep108 ma.instagram: sent, sent 2026-12-27T10:32:41.914Z, https://www.instagram.com/reel/DhcuDR1Bd1-/
@@ -46,7 +45,11 @@
 - ep11 ma.tiktok: sent, sent 2026-11-24T18:33:09.891Z, https://www.tiktok.com/@yallah.say/video/7711807559056870670
 - ep110 ma.instagram: sent, sent 2026-12-28T18:36:43.440Z, https://www.instagram.com/reel/DhgKJzTBXsa/
 - ep111 ma.instagram: sent, sent 2026-12-28T10:34:33.295Z, https://www.instagram.com/reel/DhfTBotCx8S/
-- ep111 ma.tiktok: error, due 2026-12-28T21:31:30.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep111 ma.tiktok: scheduled, due 2026-12-30T07:01:30.000Z
+- ep112 ma.instagram: sent, sent 2026-12-29T13:12:51.722Z, https://www.instagram.com/reel/DhiKAQusoF6/
+- ep113 ma.instagram: sent, sent 2026-12-29T18:37:24.125Z, https://www.instagram.com/reel/Dhiu-ZPqOuq/
+- ep114 ma.instagram: sent, sent 2026-12-29T10:33:32.953Z, https://www.instagram.com/reel/Dhh3vntt_xh/
+- ep114 ma.tiktok: error, due 2026-12-29T21:31:16.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
 - ep12 ma.youtube: sent, sent 2026-11-24T21:31:03.324Z, https://www.youtube.com/shorts/u_GSYQTBjlw
 - ep12 ma.instagram: sent, sent 2026-11-24T21:33:16.573Z, https://www.instagram.com/reel/DgI7ZwfjULc/
 - ep12 ma.tiktok: sent, sent 2026-11-24T21:32:57.170Z, https://www.tiktok.com/@yallah.say/video/7711853703136840973
@@ -279,6 +282,12 @@
 - ep110 pa.instagram: not in Buffer's lists (id 18105710567540621)
 - ep111 pa.tiktok: sent, sent 2026-12-28T19:08:24.257Z, https://tiktok.com/@yallahsaypa/video/7724433472894356749
 - ep111 pa.instagram: not in Buffer's lists (id 18140110009766683)
+- ep112 pa.tiktok: sent, sent 2026-12-29T11:32:50.031Z, https://tiktok.com/@yallahsaypa/video/7724687028146670862
+- ep112 pa.instagram: not in Buffer's lists (id 17907200277416528)
+- ep113 pa.tiktok: sent, sent 2026-12-29T16:11:29.203Z, https://tiktok.com/@yallahsaypa/video/7724758994727767327
+- ep113 pa.instagram: not in Buffer's lists (id 17895652752621238)
+- ep114 pa.tiktok: sent, sent 2026-12-29T19:09:04.114Z, https://tiktok.com/@yallahsaypa/video/7724804771139439885
+- ep114 pa.instagram: not in Buffer's lists (id 18139822018739328)
 - ep12 pa.youtube: sent, sent 2026-11-24T19:05:17.787Z, https://www.youtube.com/shorts/z0hwHje7FwU
 - ep12 pa.instagram: sent, sent 2026-11-24T19:08:28.802Z, https://www.instagram.com/reel/DgIqtaFhYIk/
 - ep12 pa.tiktok: sent, sent 2026-11-24T19:07:45.231Z, https://www.tiktok.com/@yallahsaypa/video/7711816396824530189
