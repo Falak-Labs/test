@@ -10,6 +10,7 @@ studio: 1
 en:
   at:
     default: "2026-12-30T14:00:00Z"
+    instagram: "2026-12-30T14:30:00Z"    # lead, Dec 30: waits for the remade video (the phone prop)
     tiktok: "2026-12-30T16:00:00Z"
   title: "He asked how are you. He was on the phone 📱"
   text: |
@@ -23,6 +24,7 @@ en:
 ar:
   at:
     default: "2026-12-30T12:00:00Z"
+    instagram: "2026-12-30T14:30:00Z"    # lead, Dec 30: waits for the remade video (the phone prop)
     tiktok: "2026-12-30T05:00:00Z"
   title: "قال كيف حالك.. وكان يكلم بالتلفون 📱"
   text: |
