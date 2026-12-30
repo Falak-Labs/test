@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-29T23:54:29+00:00
+# Yallah Say Buffer channels, checked 2026-12-30T07:00:38+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -75,10 +75,10 @@
 - dark3d-knock-p1-en en.tiktok: scheduled, due 2026-12-30T18:01:28.000Z
 - dark3d-knock-p2-en en.tiktok: scheduled, due 2026-12-30T21:00:08.000Z
 - dark3d-knock-p3-en en.tiktok: scheduled, due 2026-12-31T00:00:36.000Z
-- dark3d-lift-long-en en.tiktok: scheduled, due 2026-12-30T01:01:52.000Z
+- dark3d-lift-long-en en.tiktok: sent, sent 2026-12-30T01:07:23.518Z, https://tiktok.com/@thedarktoldme/video/7724896967171624206
 - dark3d-lift-p1-en en.tiktok: sent, sent 2026-12-29T18:13:43.405Z, https://tiktok.com/@thedarktoldme/video/7724790473520401678
 - dark3d-lift-p2-en en.tiktok: sent, sent 2026-12-29T21:06:36.894Z, https://tiktok.com/@thedarktoldme/video/7724835140265856270
-- dark3d-lift-p3-en en.tiktok: scheduled, due 2026-12-30T00:02:30.000Z
+- dark3d-lift-p3-en en.tiktok: sent, sent 2026-12-30T00:10:15.021Z, https://tiktok.com/@thedarktoldme/video/7724881727725915406
 - dark3d-whocame-long-en en.tiktok: sent, sent 2026-12-29T01:06:22.551Z, https://tiktok.com/@thedarktoldme/video/7724525589519994126
 - dark3d-whocame-p1-en en.tiktok: sent, sent 2026-12-27T21:06:47.033Z, https://tiktok.com/@thedarktoldme/video/7724092733991816479
 - dark3d-whocame-p2-en en.tiktok: sent, sent 2026-12-28T00:05:25.555Z, https://tiktok.com/@thedarktoldme/video/7724139059299306765
