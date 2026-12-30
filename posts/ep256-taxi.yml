@@ -1,0 +1,35 @@
+episode: 256
+date: 2026-12-30
+video:
+  en: media/ep256-taxi-en.mp4
+  ar: media/ep256-taxi-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 30 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot A, Thu Dec 31: IDEAS row 27, spoken follow (promises the restaurant).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-31T14:00:00Z"
+    tiktok: "2026-12-31T16:00:00Z"
+  title: "You fixed your hair. The taxi stopped 🚕"
+  text: |
+    One hand in your hair and now you are in a taxi 🚕 Would you just ride?
+    Follow for the next one.
+  seo: "Funny 3D: you fixed your hair and a taxi stopped for you."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-31T12:00:00Z"
+    tiktok: "2026-12-31T05:00:00Z"
+  title: "عدّلت شماغك.. ووقف لك التكسي 🚕"
+  text: |
+    عدّلت شماغك وصرت راكب تكسي 🚕 تنزل ولا تكمّل؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: عدّلت شماغك ووقف لك التكسي."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

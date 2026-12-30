@@ -1,0 +1,36 @@
+episode: 257
+date: 2026-12-30
+video:
+  en: media/ep257-autodoor-en.mp4
+  ar: media/ep257-autodoor-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 30 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot B, Thu Dec 31: IDEAS row 8, the door ep253 promised; spoken follow promises the auction.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-31T16:30:00Z"
+    youtube: "2026-12-31T23:30:00Z"
+    tiktok: "2026-12-31T18:30:00Z"
+  title: "The automatic door did not see you 🚪"
+  text: |
+    The door opens for everyone except you 🚪 Has this happened to you?
+    Follow for the next one.
+  seo: "Funny 3D: the automatic door ignores you."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-31T15:00:00Z"
+    tiktok: "2026-12-31T08:00:00Z"
+  title: "الباب الأوتوماتيك ما شافك 🚪"
+  text: |
+    الباب يفتح للكل إلا إنت 🚪 صارت لك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: الباب الأوتوماتيك ما شافك."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

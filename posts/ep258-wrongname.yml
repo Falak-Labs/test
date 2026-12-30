@@ -1,0 +1,33 @@
+episode: 258
+date: 2026-12-30
+video:
+  en: media/ep258-wrongname-en.mp4
+  ar: media/ep258-wrongname-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 30 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot C, Thu Dec 31: test 14, one moment with a pinned headline (IDEAS row 15).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2026-12-31T19:00:00Z"
+    tiktok: "2026-12-31T21:00:00Z"
+  title: "You answered for the wrong name 🙋"
+  text: |
+    The nurse called someone else and you said here 🙋 What do you do now?
+  seo: "Funny 3D: you answered for a name that was not yours."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2026-12-31T18:00:00Z"
+    tiktok: "2026-12-31T11:00:00Z"
+  title: "قلت نعم على اسم مو اسمك 🙋"
+  text: |
+    نادت على غيرك وإنت قلت نعم 🙋 وش تسوي؟
+  seo: "مقطع مضحك ثلاثي الأبعاد: رديت على اسم مو اسمك."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
