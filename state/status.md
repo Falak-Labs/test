@@ -1,4 +1,4 @@
-# Post status 2026-12-30T21:51:26+00:00
+# Post status 2026-12-30T22:28:33+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -705,19 +705,21 @@
 | ep252-howareyou | ar.instagram | not created |  |  |
 | ep252-howareyou | ar.tiktok | sent |  | 2026-12-30T05:01:29.134Z https://tiktok.com/@kef.tenbeni/video/7724957528408296717 |
 | ep252-howareyou | en.instagram | not created |  |  |
-| ep252-howareyou | en.tiktok | scheduled (not re-read) |  | 2026-12-30T16:00:00.000Z |
+| ep252-howareyou | en.tiktok | sent |  | 2026-12-30T16:05:27.342Z https://tiktok.com/@congratsengineer/video/7725128430475382029 |
+| ep253-chair | ar.instagram | not created |  |  |
 | ep253-chair | ar.tiktok | sent |  | 2026-12-30T08:01:44.868Z https://tiktok.com/@kef.tenbeni/video/7725003986864049421 |
-| ep253-chair | en.tiktok | scheduled (not re-read) |  | 2026-12-30T18:30:00.000Z |
+| ep253-chair | en.instagram | not created |  |  |
+| ep253-chair | en.tiktok | sent |  | 2026-12-30T18:32:19.000Z https://tiktok.com/@congratsengineer/video/7725166410615295246 |
 | ep254-fullvolume | ar.tiktok | sent |  | 2026-12-30T11:04:09.243Z https://tiktok.com/@kef.tenbeni/video/7725050736425323790 |
-| ep254-fullvolume | en.tiktok | scheduled (not re-read) |  | 2026-12-30T21:00:00.000Z |
-| ep255-clap | en.tiktok | scheduled (not re-read) |  | 2026-12-31T01:00:00.000Z |
+| ep254-fullvolume | en.tiktok | sent |  | 2026-12-30T21:03:44.158Z https://tiktok.com/@congratsengineer/video/7725205528502160654 |
+| ep255-clap | en.tiktok | scheduled |  | 2026-12-31T01:00:00.000Z |
 | ep256-taxi | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T05:00:00.000Z |
-| ep256-taxi | en.tiktok | scheduled (not re-read) |  | 2026-12-31T16:00:00.000Z |
+| ep256-taxi | en.tiktok | scheduled |  | 2026-12-31T16:00:00.000Z |
 | ep257-autodoor | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T08:00:00.000Z |
-| ep257-autodoor | en.tiktok | scheduled (not re-read) |  | 2026-12-31T18:30:00.000Z |
+| ep257-autodoor | en.tiktok | scheduled |  | 2026-12-31T18:30:00.000Z |
 | ep258-wrongname | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T11:00:00.000Z |
-| ep258-wrongname | en.tiktok | scheduled (not re-read) |  | 2026-12-31T21:00:00.000Z |
-| ep259-queue | en.tiktok | scheduled (not re-read) |  | 2027-01-01T01:00:00.000Z |
+| ep258-wrongname | en.tiktok | scheduled |  | 2026-12-31T21:00:00.000Z |
+| ep259-queue | en.tiktok | scheduled |  | 2027-01-01T01:00:00.000Z |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep26-tower | ar.youtube | sent |  | 2026-11-14T17:01:16.807Z https://www.youtube.com/shorts/CNYFwydnXMo |
@@ -837,13 +839,13 @@
 | ep45-machupicchu | ar.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-19T23:00:00.000Z |
 | ep45-machupicchu | en.instagram | sent |  | 2026-11-20T02:31:30.495Z https://www.instagram.com/reel/Df8liWLvOKJ/ |
 | ep45-machupicchu | en.tiktok | sent |  | 2026-11-19T05:41:59.472Z https://www.tiktok.com/@congratsengineer/video/7709753097454767374?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep45-machupicchu | en.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-20T02:30:00.000Z |
+| ep45-machupicchu | en.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-21T23:29:20.781Z |
 | ep46-aswan | ar.instagram | sent |  | 2026-11-20T08:02:54.281Z https://www.instagram.com/reel/Df9LZ2lpIyV/ |
 | ep46-aswan | ar.tiktok | sent |  | 2026-11-20T08:01:20.825Z https://www.tiktok.com/@kef.tenbeni/video/7710160167266045198?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep46-aswan | ar.youtube | sent |  | 2026-11-20T08:00:43.207Z https://www.youtube.com/shorts/LEcWHPyyXvQ |
 | ep46-aswan | en.instagram | sent |  | 2026-11-20T14:04:17.474Z https://www.instagram.com/reel/Df90xixhymc/ |
 | ep46-aswan | en.tiktok | sent |  | 2026-11-20T14:05:22.596Z https://www.tiktok.com/@congratsengineer/video/7710254041640553742?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep46-aswan | en.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-20T14:00:00.000Z |
+| ep46-aswan | en.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-21T23:29:00.574Z |
 | ep47-igloo | ar.instagram | sent |  | 2026-11-20T11:02:58.654Z https://www.instagram.com/reel/Df9gEA6tidT/ |
 | ep47-igloo | ar.tiktok | sent |  | 2026-11-20T11:02:37.369Z https://www.tiktok.com/@kef.tenbeni/video/7710207127872097549?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep47-igloo | en.instagram | sent |  | 2026-11-20T16:33:29.870Z https://www.instagram.com/reel/Df-FznpQFmi/ |
@@ -857,7 +859,7 @@
 | ep49-hagiasophia | ar.youtube | sent |  | 2026-11-20T17:02:22.230Z https://www.youtube.com/shorts/CrimuU8-5fE |
 | ep49-hagiasophia | en.instagram | sent |  | 2026-11-20T21:31:35.800Z https://www.instagram.com/reel/Df-oB8wvpG0/ |
 | ep49-hagiasophia | en.tiktok | sent |  | 2026-11-20T21:32:13.490Z https://www.tiktok.com/@congratsengineer/video/7710369180746386702?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
-| ep49-hagiasophia | en.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-20T21:30:00.000Z |
+| ep49-hagiasophia | en.youtube | error | This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for th | 2026-11-21T23:29:28.671Z |
 | ep50-ondol | ar.instagram | sent |  | 2026-11-20T20:03:49.297Z https://www.instagram.com/reel/Df-d6r8PTG_/ |
 | ep50-ondol | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-11-24T01:30:00.000Z |
 | ep50-ondol | en.instagram | sent |  | 2026-11-21T00:03:41.305Z https://www.instagram.com/reel/Df-5X9ysK8Q/ |
