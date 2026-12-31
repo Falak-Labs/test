@@ -1,4 +1,4 @@
-# Post status 2026-12-31T12:19:44+00:00
+# Post status 2026-12-31T14:40:05+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -695,7 +695,7 @@
 | ep25-carrier | en.tiktok | sent |  | 2026-11-14T00:03:36.104Z https://www.tiktok.com/@congratsengineer/video/7707810577862692110?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep25-carrier | en.youtube | sent |  | 2026-11-14T00:00:56.699Z https://www.youtube.com/shorts/4eLbi6pRaEM |
 | ep250-door | ar.instagram | not created |  |  |
-| ep250-door | ar.tiktok | error | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2026-12-31T03:00:00.000Z |
+| ep250-door | ar.tiktok | scheduled (not re-read) |  | 2027-01-01T13:00:00.000Z |
 | ep250-door | en.instagram | not created |  |  |
 | ep250-door | en.tiktok | sent |  | 2026-12-29T21:03:41.393Z https://tiktok.com/@congratsengineer/video/7724834268567915789 |
 | ep251-joke | ar.instagram | not created |  |  |
@@ -717,6 +717,7 @@
 | ep255-clap | ar.instagram | not created |  |  |
 | ep255-clap | en.instagram | not created |  |  |
 | ep255-clap | en.tiktok | sent |  | 2026-12-31T01:04:11.653Z https://tiktok.com/@congratsengineer/video/7725267151354891533 |
+| ep256-taxi | ar.instagram | not created |  |  |
 | ep256-taxi | ar.tiktok | sent |  | 2026-12-31T05:01:22.633Z https://tiktok.com/@kef.tenbeni/video/7725328552572226830 |
 | ep256-taxi | en.tiktok | scheduled (not re-read) |  | 2026-12-31T16:00:00.000Z |
 | ep257-autodoor | ar.tiktok | sent |  | 2026-12-31T08:02:15.819Z https://tiktok.com/@kef.tenbeni/video/7725375113717124365 |
