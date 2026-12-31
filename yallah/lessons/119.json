@@ -1,0 +1,130 @@
+{
+ "kind": "situation",
+ "title": "I agree",
+ "open": "quiz",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 29
+ },
+ "word": {
+  "full": "I agree.",
+  "parts": [
+   "I",
+   "agree."
+  ]
+ },
+ "en": [
+  [
+   "I agree.",
+   "A",
+   "fe:raise",
+   {
+    "tts": "I... agree."
+   }
+  ],
+  [
+   "I agree.",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "I agree.",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "You agree?",
+   "L",
+   "fe:raise",
+   {}
+  ],
+  [
+   "Great, let's do it!",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Mtafeq? Bzzaf kayqoulouha ghalat! Chnou s-s7i7?",
+    "مْتافِق؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟",
+    "Agree? Many say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "أنا متافق",
+   "I agree."
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha! «agree» fi3l, bla «am».",
+    "عاوْدها! «agree» فِعْل، بْلا «am»."
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "أنا متافق معاك.",
+  "title": "«أنا متافق» بالإنجليزية ماشي I'm agree ❌ #29 🇲🇦",
+  "o1": "الجّاية رقم تلاتين: واش الفْطور داخْل فالتَّمَن؟ تابْعنا!",
+  "endQ": "الجاية #30: الفطور داخل فالثمن؟",
+  "ask": "ماشي I'm agree ❌ شنو الصحيح؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Mwafe2? Aktar en-nas bti7kiha ghalat! Shu es-sa7?",
+    "موافِق؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟",
+    "Agree? Most people say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "أنا موافق",
+   "I agree."
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra! «agree» fi3l, bidoun «am».",
+    "كمان مَرّة! «agree» فِعْل، بِدون «am»."
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "أنا موافق معك.",
+  "title": "«أنا موافق» بالإنجليزي مش I'm agree ❌ #29 🇵🇸",
+  "o1": "الجّاية رقم تلاتين: الفُطور مَحْسوب؟ تابعونا!",
+  "endQ": "الجاية #30: الفطور محسوب؟",
+  "ask": "مش I'm agree ❌ شو الصح؟"
+ }
+}

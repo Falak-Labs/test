@@ -1,0 +1,7 @@
+# Yallah Say, episode 118: the pupils' English lines that both dialects share (hard word: I need a doctor.).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | I need... a... doctor.
+L | p02k | I need a doctor.
+A | p03k | I need a doctor.
+L | p04k | A doctor?
+A | p05k | There's a clinic next door.

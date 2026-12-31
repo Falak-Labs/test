@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Is breakfast included",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 30
+ },
+ "word": {
+  "full": "Is breakfast included?",
+  "parts": [
+   "Is breakfast",
+   "included?"
+  ]
+ },
+ "en": [
+  [
+   "Is breakfast included?",
+   "A",
+   "fe:bulb",
+   {
+    "tts": "Is breakfast... included?"
+   }
+  ],
+  [
+   "Is breakfast included?",
+   "L",
+   "fe:clock",
+   {}
+  ],
+  [
+   "Is breakfast included?",
+   "A",
+   "fe:clock",
+   {}
+  ],
+  [
+   "Breakfast?",
+   "L",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "Yes, from seven to ten.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "F-l-otil o-bghiti tferet? Kifach tsewwel?",
+    "فَالأوطيلْ وْبْغيتي تْفْطَر؟ كِيفَاش تْسَوّل؟",
+    "At the hotel and want breakfast? How do you ask?"
+   ]
+  ],
+  "board": [
+   "واش الفطور داخل فالثمن؟",
+   "Is breakfast included?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش الفطور داخل فالثمن عافاك؟",
+  "title": "كيفاش تقول «الفطور داخل فالثمن؟» بالإنجليزية؟ #30 🇲🇦",
+  "o1": "الجّاية رقم واحد وتلاتين: تْقْدَرْ تْعاوَدْ؟ تابْعنا!",
+  "endQ": "الجاية #31: تقدر تعاود؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Bil-otel w-badak tiftar? Kif btis2al?",
+    "بالأوتيل وْبَدَّك تِفْطَر؟ كيف بتِسْأَل؟",
+    "At the hotel and want breakfast? How do you ask?"
+   ]
+  ],
+  "board": [
+   "الفطور محسوب مع السعر؟",
+   "Is breakfast included?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "الفطور محسوب مع السعر لو سمحت؟",
+  "title": "كيف بتحكي «الفطور محسوب؟» بالإنجليزي؟ #30 🇵🇸",
+  "o1": "الجّاية رقم واحد وتلاتين: مُمْكِن تْعيد؟ تابعونا!",
+  "endQ": "الجاية #31: ممكن تعيد؟"
+ }
+}
