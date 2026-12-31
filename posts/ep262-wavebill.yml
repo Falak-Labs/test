@@ -1,0 +1,35 @@
+episode: 262
+date: 2026-12-31
+video:
+  en: media/ep262-wavebill-en.mp4
+  ar: media/ep262-wavebill-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 31 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot A, Fri Jan 1: talking skit, IDEAS row 28; new touch: a money board that jumps with every move.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2027-01-01T14:00:00Z"
+    tiktok: "2027-01-01T16:00:00Z"
+  title: "You waved. Here's your bill. 👋"
+  text: |
+    You waved at a friend and the waiter brought the whole bill 👋 Has this happened to you?
+    Follow for the next one.
+  seo: "Funny 3D skit: you wave at a friend and get the restaurant bill."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2027-01-01T12:00:00Z"
+    tiktok: "2027-01-01T05:00:00Z"
+  title: "لوّحت لخويك، وجاك الحساب 👋"
+  text: |
+    أشّرت لخويك وجاك حساب السفرة كلها 👋 صارت لك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: أشّرت لخويك وجاك الحساب."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

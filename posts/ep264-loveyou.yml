@@ -1,0 +1,35 @@
+episode: 264
+date: 2026-12-31
+video:
+  en: media/ep264-loveyou-en.mp4
+  ar: media/ep264-loveyou-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 31 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot C, Fri Jan 1: talking skit, IDEAS row 39.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2027-01-01T19:00:00Z"
+    tiktok: "2027-01-01T21:00:00Z"
+  title: "He wasn't saying it to you 📞"
+  text: |
+    He said love you, you said it back. He was talking to his mum 📞 Now what?
+    Follow for the next one.
+  seo: "Funny 3D skit: you answer a love you that was meant for his mum."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2027-01-01T18:00:00Z"
+    tiktok: "2027-01-01T11:00:00Z"
+  title: "قال وحشتني، وكان يكلم أمه 📞"
+  text: |
+    رديت على «وحشتني» وطلع يكلم أمه 📞 وش تسوي؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: رديت على كلام كان لأمه."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

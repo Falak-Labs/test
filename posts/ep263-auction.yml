@@ -1,0 +1,36 @@
+episode: 263
+date: 2026-12-31
+video:
+  en: media/ep263-auction-en.mp4
+  ar: media/ep263-auction-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 31 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot B, Fri Jan 1: talking skit, IDEAS row 29.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2027-01-01T16:30:00Z"
+    youtube: "2027-01-01T23:30:00Z"
+    tiktok: "2027-01-01T18:30:00Z"
+  title: "You scratched. The car is yours. 🚗"
+  text: |
+    One head scratch at an auction and you own a wreck 🚗 What would you do?
+    Follow for the next one.
+  seo: "Funny 3D skit: you scratch your head at a car auction."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2027-01-01T15:00:00Z"
+    tiktok: "2027-01-01T08:00:00Z"
+  title: "حكّيت راسك، وصارت السيارة لك 🚗"
+  text: |
+    حكّة وحدة بالمزاد وصارت الخردة لك 🚗 وش تسوي؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: حكّيت راسك بمزاد سيارات."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
