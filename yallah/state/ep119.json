@@ -17,6 +17,15 @@
    "dueAt": "2026-12-31T16:01:20.000Z",
    "planned": "2026-12-31T18:00:00+02:00",
    "created": "2026-12-31T01:50:19+00:00"
+  },
+  "pa.instagram": {
+   "id": "17967807156269394",
+   "service": "instagram",
+   "via": "meta-api",
+   "link": "https://www.instagram.com/reel/Dhnm-ONNDpv/",
+   "planned": "2026-12-31T18:00:00+02:00",
+   "created": "2026-12-31T16:00:42+00:00",
+   "status": "published"
   }
  }
 }
