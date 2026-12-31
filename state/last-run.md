@@ -1,4 +1,4 @@
-# Last posting run 2026-12-31T06:54:43+00:00
+# Last posting run 2026-12-31T09:29:06+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -509,5 +509,13 @@
 - ep259-queue en.youtube: on hold in posts/ep259-queue.yml
 - ep259-queue ar.youtube: on hold in posts/ep259-queue.yml
 - ep259-queue ar.tiktok: on hold in posts/ep259-queue.yml
-- en: nothing to hand over in this run, no Buffer API request
-- ar: nothing to hand over in this run, no Buffer API request
+- ep260-billfight ar.youtube: on hold in posts/ep260-billfight.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+-   note: GitHub Pages is not serving media/ep260-billfight-ar.mp4; using the raw GitHub link
+- ep260-billfight ar.tiktok: scheduled (Thu 31 Dec 13:50 UTC) id 6b362156897ea29066fbb5aa, with the AI label
+- ep261-tipscreen en.youtube: on hold in posts/ep261-tipscreen.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+-   note: GitHub Pages is not serving media/ep261-tipscreen-en.mp4; using the raw GitHub link
+- ep261-tipscreen en.tiktok: scheduled (Thu 31 Dec 23:30 UTC) id 6b362249897ea29066fc0e35, with the AI label
+- en: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 3 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
