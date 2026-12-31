@@ -1,4 +1,4 @@
-# Post status 2026-12-31T18:02:56+00:00
+# Post status 2026-12-31T20:23:16+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -721,6 +721,7 @@
 | ep256-taxi | ar.tiktok | sent |  | 2026-12-31T05:01:22.633Z https://tiktok.com/@kef.tenbeni/video/7725328552572226830 |
 | ep256-taxi | en.instagram | not created |  |  |
 | ep256-taxi | en.tiktok | scheduled (not re-read) |  | 2026-12-31T16:00:00.000Z |
+| ep257-autodoor | ar.instagram | not created |  |  |
 | ep257-autodoor | ar.tiktok | sent |  | 2026-12-31T08:02:15.819Z https://tiktok.com/@kef.tenbeni/video/7725375113717124365 |
 | ep257-autodoor | en.tiktok | scheduled (not re-read) |  | 2026-12-31T18:30:00.000Z |
 | ep258-wrongname | ar.tiktok | sent |  | 2026-12-31T11:02:46.651Z https://tiktok.com/@kef.tenbeni/video/7725421556033211662 |
