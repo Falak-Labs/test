@@ -1,0 +1,38 @@
+episode: 265
+date: 2026-12-31
+video:
+  en: media/ep265-lastpiece-en.mp4
+  ar: media/ep265-lastpiece-ar.mp4
+# Funny 3D (Build-It), hub midday run of Dec 31 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Build-It 3D long story (about 4.3 minutes), Fri Jan 1: IDEAS row 41.
+hold: [en.youtube, ar.youtube, ar.tiktok]
+long: true
+studio: 1
+en:
+  at:
+    default: "2027-01-02T01:00:00Z"
+    instagram: "2027-01-02T01:00:00Z"
+    tiktok: "2027-01-02T01:00:00Z"
+  title: "Who Ate The Last Piece Of Cake?"
+  text: |
+    Dad turns the dinner table into a court. It does not go well for Dad.
+    Follow for the next one.
+  seo: "Funny 3D story: a family court over the last piece of cake."
+  tags:
+    tiktok: "#funny #family #storytime"
+    instagram: "#funny #family #storytime"
+    youtube: "#funny #family #storytime"
+ar:
+  at:
+    default: "2027-01-01T17:00:00Z"
+    instagram: "2027-01-01T17:00:00Z"
+    tiktok: "2027-01-01T13:00:00Z"
+  title: "مين أكل آخر قطعة كنافة؟"
+  text: |
+    أبو سوّى السفرة محكمة.. وطلعت على راسه.
+    تابعنا عشان الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: محكمة عائلية على آخر قطعة كنافة."
+  tags:
+    tiktok: "#قصص #عائلة #ضحك"
+    instagram: "#قصص #عائلة #ضحك"
+    youtube: "#قصص #عائلة #ضحك"
