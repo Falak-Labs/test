@@ -1,0 +1,19 @@
+{
+ "slug": "dark3d-coffee-p2-en",
+ "cover_ms": 1500,
+ "en": {
+  "video": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/dark3d-coffee-p2-en.mp4",
+  "title": "Why is the monster doing our dishes?",
+  "text": "Why is the monster doing our dishes? Comment what you think 👇",
+  "tags": {
+   "instagram": "#horror #scarystories #funny #animation #storytime",
+   "tiktok": "#horror #scarystories #funny #animation #storytime",
+   "youtube": "#horror #scarystories #funny"
+  },
+  "at": "2027-01-01T13:00:00-08:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "ig_direct": true
+ }
+}
