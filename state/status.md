@@ -1,4 +1,4 @@
-# Post status 2026-12-31T03:01:51+00:00
+# Post status 2026-12-31T05:27:15+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -711,7 +711,9 @@
 | ep253-chair | en.instagram | not created |  |  |
 | ep253-chair | en.tiktok | sent |  | 2026-12-30T18:32:19.000Z https://tiktok.com/@congratsengineer/video/7725166410615295246 |
 | ep254-fullvolume | ar.tiktok | sent |  | 2026-12-30T11:04:09.243Z https://tiktok.com/@kef.tenbeni/video/7725050736425323790 |
+| ep254-fullvolume | en.instagram | not created |  |  |
 | ep254-fullvolume | en.tiktok | sent |  | 2026-12-30T21:03:44.158Z https://tiktok.com/@congratsengineer/video/7725205528502160654 |
+| ep255-clap | ar.instagram | not created |  |  |
 | ep255-clap | en.tiktok | scheduled (not re-read) |  | 2026-12-31T01:00:00.000Z |
 | ep256-taxi | ar.tiktok | scheduled (not re-read) |  | 2026-12-31T05:00:00.000Z |
 | ep256-taxi | en.tiktok | scheduled (not re-read) |  | 2026-12-31T16:00:00.000Z |
