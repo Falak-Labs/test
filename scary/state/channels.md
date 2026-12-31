@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-31T17:32:12+00:00
+# Yallah Say Buffer channels, checked 2026-12-31T22:34:17+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -80,8 +80,8 @@
 - dark3d-lift-p2-en en.tiktok: sent, sent 2026-12-29T21:06:36.894Z, https://www.tiktok.com/@thedarktoldme/video/7724835140265856270
 - dark3d-lift-p3-en en.tiktok: sent, sent 2026-12-30T00:10:15.021Z, https://www.tiktok.com/@thedarktoldme/video/7724881727725915406
 - dark3d-neighbour-long-en en.tiktok: scheduled, due 2027-01-01T01:02:31.000Z
-- dark3d-neighbour-p1-en en.tiktok: scheduled, due 2026-12-31T18:01:59.000Z
-- dark3d-neighbour-p2-en en.tiktok: scheduled, due 2026-12-31T21:00:56.000Z
+- dark3d-neighbour-p1-en en.tiktok: sent, sent 2026-12-31T18:13:17.749Z, https://tiktok.com/@thedarktoldme/video/7725532630996782350
+- dark3d-neighbour-p2-en en.tiktok: sent, sent 2026-12-31T21:06:55.731Z, https://tiktok.com/@thedarktoldme/video/7725577365618806030
 - dark3d-neighbour-p3-en en.tiktok: scheduled, due 2027-01-01T00:02:03.000Z
 - dark3d-whocame-long-en en.tiktok: sent, sent 2026-12-29T01:06:22.551Z, https://www.tiktok.com/@thedarktoldme/video/7724525589519994126
 - dark3d-whocame-p1-en en.tiktok: sent, sent 2026-12-27T21:06:47.033Z, https://www.tiktok.com/@thedarktoldme/video/7724092733991816479
@@ -307,6 +307,10 @@
 - chellah-p2-ar ar.tiktok: sent, sent 2026-12-11T17:35:01.614Z, https://www.tiktok.com/@thedarktoldmear/video/7718100947112693005
 - chellah-p3-ar ar.instagram: sent, sent 2026-12-11T20:07:58.248Z, https://www.instagram.com/reel/Dg0jMPKIaMt/
 - chellah-p3-ar ar.tiktok: sent, sent 2026-12-11T20:07:01.522Z, https://www.tiktok.com/@thedarktoldmear/video/7718140290728496414
+- dark3d-coffee-long-ar ar.tiktok: scheduled, due 2027-01-01T20:00:20.000Z
+- dark3d-coffee-p1-ar ar.tiktok: scheduled, due 2027-01-01T15:00:47.000Z
+- dark3d-coffee-p2-ar ar.tiktok: scheduled, due 2027-01-01T17:02:49.000Z
+- dark3d-coffee-p3-ar ar.tiktok: scheduled, due 2027-01-01T19:00:40.000Z
 - dark3d-knock-long-ar ar.tiktok: sent, sent 2026-12-30T20:09:58.224Z, https://tiktok.com/@thedarktoldmear/video/7725191415495544078
 - dark3d-knock-p1-ar ar.tiktok: sent, sent 2026-12-30T15:12:32.109Z, https://www.tiktok.com/@thedarktoldmear/video/7725115012066430222
 - dark3d-knock-p2-ar ar.tiktok: sent, sent 2026-12-30T17:17:19.126Z, https://www.tiktok.com/@thedarktoldmear/video/7725147167358307597
@@ -315,10 +319,10 @@
 - dark3d-lift-p1-ar ar.tiktok: sent, sent 2026-12-29T15:10:51.105Z, https://www.tiktok.com/@thedarktoldmear/video/7724743413127466253
 - dark3d-lift-p2-ar ar.tiktok: sent, sent 2026-12-29T17:16:58.095Z, https://www.tiktok.com/@thedarktoldmear/video/7724775733310016781
 - dark3d-lift-p3-ar ar.tiktok: sent, sent 2026-12-29T19:09:01.725Z, https://www.tiktok.com/@thedarktoldmear/video/7724804814005079310
-- dark3d-neighbour-long-ar ar.tiktok: scheduled, due 2026-12-31T20:02:41.000Z
+- dark3d-neighbour-long-ar ar.tiktok: sent, sent 2026-12-31T20:09:07.369Z, https://tiktok.com/@thedarktoldmear/video/7725562241432440078
 - dark3d-neighbour-p1-ar ar.tiktok: sent, sent 2026-12-31T15:13:43.882Z, https://tiktok.com/@thedarktoldmear/video/7725486341869309198
 - dark3d-neighbour-p2-ar ar.tiktok: sent, sent 2026-12-31T17:16:43.166Z, https://tiktok.com/@thedarktoldmear/video/7725518061217877262
-- dark3d-neighbour-p3-ar ar.tiktok: scheduled, due 2026-12-31T19:02:56.000Z
+- dark3d-neighbour-p3-ar ar.tiktok: sent, sent 2026-12-31T19:09:08.088Z, https://tiktok.com/@thedarktoldmear/video/7725547062422408462
 - dark3d-whocame-long-ar ar.tiktok: sent, sent 2026-12-28T20:09:02.495Z, https://www.tiktok.com/@thedarktoldmear/video/7724449014875213086
 - dark3d-whocame-p1-ar ar.tiktok: sent, sent 2026-12-27T20:55:56.710Z, https://www.tiktok.com/@thedarktoldmear/video/7724089912051485965
 - dark3d-whocame-p2-ar ar.tiktok: sent, sent 2026-12-27T22:32:02.049Z, https://www.tiktok.com/@thedarktoldmear/video/7724114981330980109
