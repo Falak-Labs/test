@@ -1,0 +1,19 @@
+{
+ "slug": "dark3d-coffee-p2-ar",
+ "cover_ms": 1500,
+ "ar": {
+  "video": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/dark3d-coffee-p2-ar.mp4",
+  "title": "ليش العفريت عم يجلي؟",
+  "text": "ليش العفريت عم يجلي؟ اكتبوا رأيكم 👇",
+  "tags": {
+   "instagram": "#رعب #قصص_رعب #سوريا #كوميديا #قصص",
+   "tiktok": "#رعب #قصص_رعب #سوريا #كوميديا #قصص",
+   "youtube": "#رعب #قصص_رعب #سوريا"
+  },
+  "at": "2027-01-01T09:00:00-08:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "ig_direct": true
+ }
+}

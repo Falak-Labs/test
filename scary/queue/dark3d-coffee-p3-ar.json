@@ -1,0 +1,19 @@
+{
+ "slug": "dark3d-coffee-p3-ar",
+ "cover_ms": 1500,
+ "ar": {
+  "video": "https://raw.githubusercontent.com/Falak-Labs/test/main/media/dark3d-coffee-p3-ar.mp4",
+  "title": "ليش أمي ما عم تخليه يروح؟",
+  "text": "ليش أمي ما عم تخليه يروح؟ اكتبوا رأيكم 👇",
+  "tags": {
+   "instagram": "#رعب #قصص_رعب #سوريا #كوميديا #قصص",
+   "tiktok": "#رعب #قصص_رعب #سوريا #كوميديا #قصص",
+   "youtube": "#رعب #قصص_رعب #سوريا"
+  },
+  "at": "2027-01-01T11:00:00-08:00",
+  "platforms": [
+   "tiktok"
+  ],
+  "ig_direct": true
+ }
+}
