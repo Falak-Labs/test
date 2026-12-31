@@ -12,9 +12,13 @@
    "link": "https://www.instagram.com/reel/Dhh3vntt_xh/"
   },
   "ma.tiktok": {
-   "previous_id": "6b3311e3eb7d1987e4d60573",
-   "previous_error": "spam_risk, 2026-12-29T21:31Z",
-   "service": "tiktok"
+   "id": "6b35fd8d0ddb17bb3e47c0df",
+   "channel": "6b0259038541f09ecb5d0742",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2027-01-01T07:01:16.000Z",
+   "planned": "2027-01-01T07:00:00+00:00",
+   "created": "2026-12-31T07:00:23+00:00"
   },
   "pa.tiktok": {
    "id": "6b3311e36e7717854206a2f6",
