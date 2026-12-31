@@ -1,0 +1,21 @@
+episode: 260
+date: 2026-12-31
+video:
+  ar: media/ep260-billfight-ar.mp4
+# Funny 3D talking skit (kit/funny3d, videos/bill-fight.js), the sample Ahmad approved Dec 31, 1:14 AM PT. Extra post.
+hold: [ar.youtube]
+studio: 1
+ar:
+  at:
+    default: "2026-12-31T21:00:00Z"
+    youtube: "2027-01-01T08:00:00Z"
+    tiktok: "2026-12-31T13:50:00Z"
+  title: "حلف يدفع الحساب.. لين شاف الفاتورة 🧾"
+  text: |
+    وإنت مين فيهم؟ اللي يحلف يدفع ولا اللي يستنى غيره 🧾
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: خناقة سعودية على دفع الحساب."
+  tags:
+    tiktok: "#مواقف #كوميديا #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #كوميديا #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #كوميديا #ضحك"

@@ -1,0 +1,21 @@
+episode: 261
+date: 2026-12-31
+video:
+  en: media/ep261-tipscreen-en.mp4
+# Funny 3D talking skit (kit/funny3d, videos/tip-screen.js), the sample Ahmad approved Dec 31, 1:14 AM PT. Extra post.
+hold: [en.youtube]
+studio: 1
+en:
+  at:
+    default: "2026-12-31T21:00:00Z"
+    youtube: "2027-01-02T03:30:00Z"
+    tiktok: "2026-12-31T23:30:00Z"
+  title: "The tip screen turned around 💳"
+  text: |
+    It's just gonna ask you a quick question 💳 What do you press?
+    Follow for the next one.
+  seo: "Funny 3D skit: the tip screen turns around and Kevin has not eaten."
+  tags:
+    tiktok: "#funny #tipping #relatable #3d"
+    instagram: "#funny #tipping #relatable #3d"
+    youtube: "#funny #tipping #relatable"
