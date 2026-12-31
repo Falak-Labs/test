@@ -245,3 +245,8 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 ## Day 39 — Wed Dec 30 2026 (series #25-#27: lend me twenty 115 (trap 3 of test 13), what time do you close 116, charge my phone 117; Shorts only), uploaded Dec 29 evening PT
 - Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-115 S2FVJKTxJpg (Dec 30 5:00 AM PT), ma-116 e-6HIMkUH-g (10:30 AM), ma-117 yUcmy3iKVfs (1:30 PM).
 - Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-115 7fLewA5qDT8 (Dec 30 3:30 AM PT), pa-116 vQKeBf6UUuU (8:00 AM), pa-117 ao8mv9iYuVs (11:00 AM).
+
+## Day 40 — Thu Dec 31 2026 (series #28-#30: need a doctor 118, I agree 119 (trap 4 of test 13), breakfast included 120; Shorts only), uploaded Dec 30 evening PT
+- Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-118 QYRxun5O590 (Dec 31 5:00 AM PT), ma-119 XgQMvXqvEOU (10:30 AM), ma-120 PjDS_o5cTFU (1:30 PM).
+- Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-118 nrTrSH8zzvc (Dec 31 3:30 AM PT), pa-119 yE4mzRs7h50 (8:00 AM), pa-120 B-jC9Zctank (11:00 AM).
+- Chrome drew no frames. The upload window sat at "Creating link..." until the Studio page was also told it is hidden (document.visibilityState = 'hidden' + a visibilitychange event) before desk_fast ran.
