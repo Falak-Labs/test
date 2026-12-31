@@ -46,7 +46,7 @@ wav = f'{OUT}/{slug}-{lang}.wav'
 with wave.open(wav, 'wb') as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(mix,-1,1)*32767).astype(np.int16).tobytes())
 mp4 = f'{OUT}/{slug}-{lang}.mp4'
-sh('ffmpeg','-v','error','-y','-i',f'{OUT}/{slug}-{lang}-silent.mp4','-i',wav,'-c:v','copy','-af','loudnorm=I=-14:TP=-1','-ar','48000','-c:a','aac','-b:a','160k','-shortest',mp4)
+sh('ffmpeg','-v','error','-y','-i',f'{OUT}/{slug}-{lang}-silent.mp4','-i',wav,'-c:v','copy','-af','loudnorm=I=-15:TP=-1.5','-ar','48000','-c:a','aac','-b:a','160k','-shortest',mp4)
 d = info['duration']
 lo, hi = (240, 360) if slug.startswith('long-') else (12, 20) if info.get('headline') else (22, 36)   # long story about 5 minutes; a headline short is 12 to 18 s
 if not lo <= d <= hi: print(f'FAIL  length {d:.1f} s ({lo} to {hi}): change the script')
