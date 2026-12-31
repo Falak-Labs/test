@@ -19,6 +19,15 @@
    "created": "2026-12-30T20:01:57+00:00",
    "link": "https://tiktok.com/@kef.tenbeni/video/7725328552572226830",
    "sentAt": "2026-12-31T05:01:22.633Z"
+  },
+  "ar.instagram": {
+   "via": "ig-direct",
+   "service": "instagram",
+   "status": "sent",
+   "media_id": "18152634589499939",
+   "link": "https://www.instagram.com/reel/DhnOtDVKWRX/",
+   "sentAt": "2026-12-31T12:30:40+00:00",
+   "dueAt": "2026-12-31T12:00:00+00:00"
   }
  }
 }
