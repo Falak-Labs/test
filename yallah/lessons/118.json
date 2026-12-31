@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "I need a doctor",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 28
+ },
+ "word": {
+  "full": "I need a doctor.",
+  "parts": [
+   "I need",
+   "a doctor."
+  ]
+ },
+ "en": [
+  [
+   "I need a doctor.",
+   "A",
+   "fe:raise",
+   {
+    "tts": "I need... a... doctor."
+   }
+  ],
+  [
+   "I need a doctor.",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "I need a doctor.",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "A doctor?",
+   "L",
+   "fe:raise",
+   {}
+  ],
+  [
+   "There's a clinic next door.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Mrid w-ma 3rftich chnou dir? Kifach tgoulha?",
+    "مْريضْ وْما عْرَفْتيشْ شْنو تْدير؟ كِيفَاش تْگولْها؟",
+    "Sick and don't know what to do? How do you say it?"
+   ]
+  ],
+  "board": [
+   "خاصني طبيب",
+   "I need a doctor."
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "خاصني طبيب عافاك.",
+  "title": "كيفاش تقول «خاصني طبيب» بالإنجليزية؟ #28 🇲🇦",
+  "o1": "الجّاية رقم تسعة وعشرين: مْتافِق؟ تابْعنا!",
+  "endQ": "الجاية #29: متافق؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ta3ban w-mish 3aref shu ti3mal? Kif bti7kiha?",
+    "تَعْبان وْمِش عارِف شو تِعْمَل؟ كيف بْتِحْكيها؟",
+    "Unwell and don't know what to do? How do you say it?"
+   ]
+  ],
+  "board": [
+   "بدي دكتور",
+   "I need a doctor."
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "بدي دكتور لو سمحت.",
+  "title": "كيف بتحكي «بدي دكتور» بالإنجليزي؟ #28 🇵🇸",
+  "o1": "الجّاية رقم تسعة وعشرين: موافِق؟ تابعونا!",
+  "endQ": "الجاية #29: موافق؟"
+ }
+}

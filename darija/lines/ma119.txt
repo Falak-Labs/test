@@ -1,0 +1,9 @@
+# Yallah Say, episode 119 (ma): five phrases, quiz, hard word (I agree.) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | مْتافِق؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها! agree فِعْل، بْلا am.
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم تلاتين: واش الفْطور داخْل فالتَّمَن؟ تابْعنا!

@@ -1,0 +1,9 @@
+# Yallah Say, episode 118 (ma): five phrases, quiz, hard word (I need a doctor.) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | مْريضْ وْما عْرَفْتيشْ شْنو تْدير؟ كِيفَاش تْگولْها؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها!
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم تسعة وعشرين: مْتافِق؟ تابْعنا!
