@@ -10,7 +10,10 @@ import requests
 
 API = "https://api.buffer.com"
 CACHE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "state", "buffer-schema.json")
-CACHE_DAYS = 3      # the schema is re-read after this many days (it costs ~15 of the 3,000 monthly API requests)
+# Dec 31 2026: 3 -> 14 days. A re-read costs ~27 requests, and the English account had 359 left for 9 days: with a
+# re-read every 3 days it was on course to end the window with almost none. A query Buffer refuses because its schema
+# changed throws the saved copy away (see q), so the next run reads it again.
+CACHE_DAYS = 14     # the schema is re-read after this many days
 # Nov 28 2026: what each account has left of Buffer's 30-day API allowance, as its last answer said (see save_left).
 QUOTA = os.path.join(os.path.dirname(CACHE), "buffer-quota.json")
 READ_RESERVE = 20   # status and metrics reads skip an account with fewer requests left than this: posts come first
@@ -40,6 +43,20 @@ def _load_cache():
         return d["types"] if age < dt.timedelta(days=CACHE_DAYS) else {}
     except (OSError, ValueError, KeyError, TypeError):
         return {}
+
+
+# what GraphQL says when a query names something the schema no longer has: the saved copy is out of date
+STALE_SCHEMA = re.compile(r"Cannot query field|Unknown (type|argument|field)|is not defined by type|GRAPHQL_VALIDATION_FAILED")
+
+
+def forget_schema():
+    """Date the saved schema back, so that the next run reads it again."""
+    Buffer._schema = None
+    try:
+        with open(CACHE, "w", encoding="utf-8") as f:
+            json.dump({"saved": "2000-01-01T00:00:00+00:00", "types": {}}, f)
+    except OSError:
+        pass
 
 
 def save_left():
@@ -121,7 +138,10 @@ class Buffer:
             r.raise_for_status()
             js = r.json()
             if js.get("errors"):
-                raise BufferError(json.dumps(js["errors"], ensure_ascii=False)[:1200])
+                msg = json.dumps(js["errors"], ensure_ascii=False)
+                if STALE_SCHEMA.search(msg):
+                    forget_schema()
+                raise BufferError(msg[:1200])
             return js["data"]
         raise BufferError("Buffer kept answering 429/5xx")
 
