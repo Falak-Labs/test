@@ -241,7 +241,7 @@ const CHUNKS = V.captions.map(line => { const parts = [], re = /\{([rygob]):([^}
   if(used >= words.length) throw new Error('captions have more words than the voice: ' + line);
   const start = words[used][1] / SPEED, w = words.slice(used, used+parts.length); used += parts.length; return {start, parts, words:w}; });
 if(used !== words.length) throw new Error(`captions have ${used} words, the voice has ${words.length}: they must match one to one`);
-const DURATION = words[words.length-1][2] / SPEED + .1;
+const DURATION = words[words.length-1][2] / SPEED + .1 + (V.tail||0);
 function caption(t){ let c = CHUNKS[0]; for(const x of CHUNKS) if(x.start <= t+.05) c = x;
   out.font = font(); out.direction = LANG==='ar'?'rtl':'ltr'; out.textBaseline = 'alphabetic'; out.lineJoin = 'round';
   const sp = out.measureText(' ').width, ws = c.parts.map(p => out.measureText(p[0]).width), total = ws.reduce((a,b)=>a+b,0) + sp*(ws.length-1);
@@ -260,7 +260,8 @@ function headline(){ if(!V.headline) return; out.save(); out.font = LANG==='ar' 
   out.beginPath(); out.roundRect(500 - bw/2, 250, bw, 120, 30); out.fill(); out.shadowColor = 'transparent';
   out.translate(500, LANG==='ar' ? 314 : 312); out.scale(sc, sc); out.fillStyle = '#111016'; out.fillText(V.headline, 0, 0); out.restore(); }
 // shots: [[first caption index, shot name], ...]; the last one may be 'loop' (the first picture again)
-const SHOT_LIST = V.shots.map(([i,n]) => [CHUNKS[i].start, n]);
+// a third number starts the shot that many seconds early, in the pause before the line (a reaction shot)
+const SHOT_LIST = V.shots.map(([i,n,lead]) => [Math.max(0, CHUNKS[i].start - (lead||0)), n]);
 const bg = {park: sky('#4c8fe0','#ffd9a8'), mall: sky('#3a2a22','#b08862'), room: sky('#6e5440','#b99a78'), harbour: sky('#4c8fe0','#ffd9a8')};
 function pose(t){ NOW = t; let k = 0; while(k+1 < SHOT_LIST.length && SHOT_LIST[k+1][0] - .06 <= t) k++;
   let [start, name] = SHOT_LIST[k], u = Math.max(0, t - start);

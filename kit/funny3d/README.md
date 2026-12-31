@@ -34,6 +34,12 @@ story the shot `laugh <who>` shows someone laughing out loud.
 - `videos/car.js` predates this: it has no `speak` lines, so do not copy it for these.
 - Long stories (`_story.js`) get the new faces and blinking, not lips.
 
+## Skits (Ahmad, Dec 30 2026: funnier, with characters who talk)
+People on screen talk to each other, each with their own voice, no narrator. `videos/_skit.js` (lines: who, text, shot,
+pause, reaction shot), `videos/tip-screen.js` and `videos/bill-fight.js` are the examples. Voice one take per line
+(`python3 skit.py <slug> <lang> --list`), then `python3 skit.py <slug> <lang> take1.mp3 take2.mp3 ...` writes the word
+timings and the voice file for `make.py`. Each language may tell its own joke, in its own video file.
+
 ## Things people hold (red team, Dec 30: a plain blue slab behind an ear and cups beside wrists read as a broken render)
 A thing a person holds is in the hand and looks like itself. Never put a bare box at `handOf()`. Use `hold.js`
 (already on `api`), and call these AFTER `put()` in the same shot:
