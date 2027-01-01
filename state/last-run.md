@@ -1,4 +1,4 @@
-# Last posting run 2027-01-01T20:26:18+00:00
+# Last posting run 2027-01-01T21:10:23+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -521,24 +521,13 @@
 - ep265-lastpiece ar.youtube: on hold in posts/ep265-lastpiece.yml
 - ep265-lastpiece ar.tiktok: on hold in posts/ep265-lastpiece.yml
 - ep266-stretch en.youtube: on hold in posts/ep266-stretch.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep266-stretch-en.mp4; using the raw GitHub link
-- ep266-stretch en.tiktok: scheduled (Sat 02 Jan 16:00 UTC) id 6b380cdf57624d7ef7f2941a, with the AI label
 - ep266-stretch ar.youtube: on hold in posts/ep266-stretch.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
--   note: GitHub Pages is not serving media/ep266-stretch-ar.mp4; using the raw GitHub link
-- ep266-stretch ar.tiktok: scheduled (Sat 02 Jan 05:00 UTC) id 6b380dd357624d7ef7f2f547, with the AI label
 - ep267-wifihours en.youtube: on hold in posts/ep267-wifihours.yml
-- ep267-wifihours en.tiktok: scheduled (Sat 02 Jan 18:30 UTC) id 6b380dfd85d68a419c66eaff, with the AI label
 - ep267-wifihours ar.youtube: on hold in posts/ep267-wifihours.yml
-- ep267-wifihours ar.tiktok: scheduled (Sat 02 Jan 08:00 UTC) id 6b380dff85d68a419c66eb05, with the AI label
 - ep268-newyear en.youtube: on hold in posts/ep268-newyear.yml
-- ep268-newyear en.tiktok: scheduled (Sat 02 Jan 21:00 UTC) id 6b380e005871fb99d59dbec4, with the AI label
 - ep268-newyear ar.youtube: on hold in posts/ep268-newyear.yml
-- ep268-newyear ar.tiktok: scheduled (Sat 02 Jan 11:00 UTC) id 6b380e035491fab35057b729, with the AI label
 - ep269-goodbye en.youtube: on hold in posts/ep269-goodbye.yml
-- ep269-goodbye en.tiktok: scheduled (Sun 03 Jan 01:00 UTC) id 6b380e0685d68a419c66f48f, with the AI label
 - ep269-goodbye ar.youtube: on hold in posts/ep269-goodbye.yml
 - ep269-goodbye ar.tiktok: on hold in posts/ep269-goodbye.yml
-- en: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: nothing to hand over in this run, no Buffer API request
+- ar: nothing to hand over in this run, no Buffer API request
