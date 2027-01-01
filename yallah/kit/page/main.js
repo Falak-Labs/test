@@ -88,7 +88,7 @@ ${lan(0, 'ln1')}${lan(1, 'ln2')}
 <g id="bd"><text x="150" y="556" font-size="44" fill="#FFD45C" opacity=".85">ABC</text>
 <text id="bdn" x="612" y="556" font-size="40" text-anchor="end" fill="#FDFBF3" opacity=".8"></text>
 <path id="bdu" d="M214 790Q262 766 310 790T406 790T502 790T550 784" pathLength="100" stroke-dasharray="100" fill="none" stroke="#FFD45C" stroke-width="7" stroke-linecap="round" opacity=".9"/></g>
-<g id="tW" transform="translate(770,628)">${C.teacher('tT')}</g></g>
+<g id="tW" transform="translate(770,628)">${C.teacher('tT')}</g>${SC.scene ? `<g id="scn" filter="url(#fSh2)">${A.stk3(SC.scene.icon)}</g>` : ''}</g>
 <g id="sK">${img('pKb')}${img('pKg')}
 <g id="kW" transform="translate(540,650) scale(1.12)">${kb.body}${nameBadge('nbA', KIDS[0].name, '#B97A14')}${kg.body}${nameBadge('nbL', KIDS[1].name, '#12807A')}
 <g id="desk"><path d="M-640 388H640V1400H-640Z" fill="url(#gDesk)"/><rect x="-640" y="388" width="1280" height="12" fill="#fff" opacity=".3"/>
@@ -447,12 +447,16 @@ ${lan(2, 'ln3')}${lan(3, 'ln4')}
     const u = (t - sh.a) / (sh.b - sh.a), m = mouthOf(b, t), q = b.p >= 0 && PH[b.p].q, pre = t < b.a - .12;
     tf('sT', zoom(1 + .035 * u + .03 * (1 - eo((t - sh.a) / .24)), 640, 820));
     lanterns(t, ['ln1', 'ln2']);
+    if (SC.scene) {   // the lesson's own object: where the three question marks would be until the answer comes, then down to the street
+      const m = QO.on ? eo(clamp((t - QO.R + .25) / .35)) : 1;
+      tf('scn', ps(lerp(335, 212, m), lerp(772, 1012, m), 1.12 * (t < .35 ? .82 + .18 * back(t / .35) : 1), 6 * Math.sin(t * 2.4)));
+    }
     TBD.forEach(x => show('bd' + x.i, x === b));
     if (b.board && b.en0) {      // shown at once: nothing waits on frame 1 (the quiz opening keeps the English back until its count ends)
       const r = b.qm ? clamp((t - QO.R) / .2) : 1;
       b.bd[0].setAttribute('fill-opacity', 1); b.bq.setAttribute('opacity', r2(r)); tf(b.bq, zoom(1 + .04 * Math.sin(t * 6.5), 335, 780));
       if (b.qm) {
-        op(b.qm, 1 - r);
+        op(b.qm, SC.scene ? 0 : 1 - r);
         Array.from(b.qm.children).forEach((q, k) => { const ph = t * 5.2 - k * .9; tf(q, `translate(${239 + k * 96},${r2(808 - 14 * Math.max(0, Math.sin(ph)))}) rotate(${r2((k - 1) * 8 + 5 * Math.sin(ph))})`); });
       }
     } else if (b.board) {

@@ -364,7 +364,12 @@ if __name__ == "__main__":
     EP, X = me["EP"], me["X"]
     LINES = groups(ep, loc)["own"]
     J = lambda o: json.dumps(o, ensure_ascii=False, separators=(",", ":"))
-    out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', *(['"open":' + J(me["open"]) + ','] if me.get("open") else []), '"word":' + J(WORD) + ',', *(['"hookcard":' + J({"word": EP["hookword"]["word"], "mark": EP["hookword"]["mark"], "q": X["hookq"], "stay": X["stay"]}) + ','] if EP.get("hookword") else []), '"phrases":[',
+    # "ma": {"scene": "fe:<slug>"}: the lesson's own object, big, in the teacher's shots from the first frame (Jan 1 2027)
+    scene = str(X.get("scene") or "")
+    if scene and not (scene.startswith("fe:") and os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "stickers", scene[3:] + ".png"))):
+        print("SCENE skipped: no sticker for", scene)
+        scene = ""
+    out = ['window.SCRIPT={"theme":' + J(loc) + ',"ep":' + J(ep) + ',"L":' + J(L) + ',', '"kids":' + J(me["kids"]) + ',', *(['"open":' + J(me["open"]) + ','] if me.get("open") else []), *(['"scene":' + J({"icon": scene}) + ','] if scene else []), '"word":' + J(WORD) + ',', *(['"hookcard":' + J({"word": EP["hookword"]["word"], "mark": EP["hookword"]["mark"], "q": X["hookq"], "stay": X["stay"]}) + ','] if EP.get("hookword") else []), '"phrases":[',
            *[J({"dz": p[0], "ar": p[1], "en": p[2], "who": p[3], "icon": p[4], **p[5]}) + ("," if i < len(PH) - 1 else "") for i, p in enumerate(PH)], '],', '"beats":[',
            *[J(b) + ("," if i < len(B) - 1 else "") for i, b in enumerate(B)], ']};']
     open(f"{page}/script.js", "w", encoding="utf-8").write("\n".join(out) + "\n")

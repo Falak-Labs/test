@@ -83,73 +83,106 @@ ${dia(0, 0, s * 0.13)}${dia(s, 0, s * 0.13)}${dia(0, s, s * 0.13)}${dia(s, s, s 
     return out;
   }
 
-  // ---- classroom behind the teacher (wide shot)
+  // ---- MOROCCO'S OWN LOOK (Jan 1 2027): a medina street instead of the classroom, so the channel does not look like
+  // Palestine's twin. Same places for the sign (the old board), the teacher, the card and the pupils.
+  const OCHRE = ['#F4C36C', '#DC8F3D'], BLUE = '#1E5AA8', NIGHTBLUE = '#123E77', TRIM = '#FFF8EC';
+  const streetDefs = () => `<linearGradient id="gSkyM" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#79C2F6"/><stop offset="1" stop-color="#DDF2FF"/></linearGradient>
+<linearGradient id="gOchre" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${OCHRE[0]}"/><stop offset="1" stop-color="${OCHRE[1]}"/></linearGradient>
+<linearGradient id="gDoor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2C73C9"/><stop offset="1" stop-color="${NIGHTBLUE}"/></linearGradient>
+<linearGradient id="gSign" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#86281F"/><stop offset="1" stop-color="#4B100C"/></linearGradient>
+<linearGradient id="gRim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE3A0"/><stop offset="1" stop-color="#B9791F"/></linearGradient>`;
+
+  // a keyhole (horseshoe) arch: centre cx, spring line sy, radius r, floor fy
+  const keyhole = (cx, sy, r, fy) => `M${cx - r * 0.86} ${fy}V${sy + r * 0.5}C${cx - r * 1.08} ${sy + r * 0.25} ${cx - r} ${sy - r} ${cx} ${sy - r}C${cx + r} ${sy - r} ${cx + r * 1.08} ${sy + r * 0.25} ${cx + r * 0.86} ${sy + r * 0.5}V${fy}Z`;
+
+  function door(cx, sy, r, fy) {
+    let studs = '';
+    for (let row = 0; row < 4; row++) for (let k = -2; k <= 2; k++) studs += `<circle cx="${cx + k * r * 0.28}" cy="${sy + r * 0.55 + row * (fy - sy - r * 0.7) / 4}" r="7" fill="#F4CE6A"/>`;
+    return `<path d="${keyhole(cx, sy, r + 30, fy)}" fill="${TRIM}"/><path d="${keyhole(cx, sy, r + 14, fy)}" fill="${BLUE}"/>
+<path d="${keyhole(cx, sy, r, fy)}" fill="url(#gDoor)"/><path d="M${cx} ${sy - r}V${fy}" stroke="${NIGHTBLUE}" stroke-width="6"/>${studs}`;
+  }
+
+  function merlons(y) {
+    let m = '';
+    for (let x = -30; x < 1110; x += 92) m += `<path d="M${x} ${y + 40}V${y}H${x + 14}V${y - 22}H${x + 48}V${y}H${x + 62}V${y + 40}Z" fill="url(#gOchre)"/>`;
+    return m;
+  }
+
+  function cobbles(y0) {
+    const tones = ['#D8C6AC', '#C9B497', '#E2D2BA', '#BFA98C'];
+    let s = `<rect x="-60" y="${y0}" width="1200" height="${1990 - y0}" fill="#8E7B64"/>`, y = y0 + 6, row = 0;
+    while (y < 1930) {
+      const h = 40 + row * 7, w = h * 1.75;
+      for (let x = -w + (row % 2 ? w / 2 : 0), k = 0; x < 1100; x += w + 7, k++) s += `<rect x="${f(x)}" y="${f(y)}" width="${f(w)}" height="${h}" rx="${f(h * 0.42)}" fill="${tones[(row * 3 + k * 7) % 4]}"/>`;
+      y += h + 7; row++;
+    }
+    return s;
+  }
+
+  function pot(x, y, k) {
+    let leaves = '';
+    [[-46, -70, -28], [-20, -104, -8], [12, -108, 14], [44, -74, 34], [0, -66, 0]].forEach(p => { leaves += `<ellipse cx="${p[0]}" cy="${p[1]}" rx="17" ry="46" transform="rotate(${p[2]} ${p[0]} ${p[1]})" fill="${p[2] % 2 ? '#3BA36B' : '#2E8B57'}"/>`; });
+    return `<g transform="translate(${x},${y}) scale(${k})">${leaves}<path d="M-52 -34H52L36 62Q0 78 -36 62Z" fill="${P.terra}"/><rect x="-60" y="-48" width="120" height="22" rx="8" fill="${P.terra2}"/>
+<path d="M-40 -4L-24 14L-8 -4L8 14L24 -4L40 14" fill="none" stroke="${TRIM}" stroke-width="6" stroke-linejoin="round"/></g>`;
+  }
+
+  function flowers(x, y, n, spread) {
+    let s = '';
+    for (let i = 0; i < n; i++) {
+      const a = i * 2.39996, r = spread * Math.sqrt((i + 0.5) / n), cx = f(x + r * Math.cos(a)), cy = f(y + r * Math.sin(a) * 0.75);
+      s += `<circle cx="${cx}" cy="${cy}" r="${16 + (i % 3) * 4}" fill="${i % 4 === 0 ? '#2E8B57' : i % 3 ? '#D9367B' : '#F05A9A'}"/>`;
+      if (i % 4) s += `<circle cx="${cx}" cy="${cy}" r="4" fill="#FFE9A6"/>`;
+    }
+    return s;
+  }
+
+  // the hanging shop sign, where the chalkboard was (the renderer writes on it at the same places)
+  function sign(x, y, w, h) {
+    const chain = cx => { let c = `<path d="M${cx} ${y - 170}V${y - 20}" stroke="#7A5A22" stroke-width="7"/>`; for (let i = 0; i < 6; i++) c += `<ellipse cx="${cx}" cy="${y - 156 + i * 26}" rx="9" ry="14" fill="none" stroke="#E0A93E" stroke-width="5"/>`; return c; };
+    const gem = (cx, cy) => `<polygon points="${star(cx, cy, 20, 0)}" fill="url(#gRim)" stroke="#5E3413" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="6" fill="${BLUE}"/>`;
+    return `<g>${chain(x + 60)}${chain(x + w - 60)}
+<rect x="${x - 24}" y="${y - 24}" width="${w + 48}" height="${h + 48}" rx="54" fill="url(#gRim)"/>
+<rect x="${x - 24}" y="${y - 24}" width="${w + 48}" height="${h + 48}" rx="54" fill="none" stroke="#5E3413" stroke-opacity=".5" stroke-width="5"/>
+<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="36" fill="url(#gSign)"/>
+<rect x="${x + 16}" y="${y + 16}" width="${w - 32}" height="${h - 32}" rx="24" fill="none" stroke="#F4CE6A" stroke-opacity=".55" stroke-width="4" stroke-dasharray="2 14" stroke-linecap="round"/>
+${gem(x, y)}${gem(x + w, y)}${gem(x, y + h)}${gem(x + w, y + h)}</g>`;
+  }
+
+  // ---- the street behind the teacher (wide shot)
   A.bgTeacher = function (w, h) {
-    const L = cubic([60, 500], [60, 250], [250, 118], [540, 118], 9), R = cubic([540, 118], [830, 118], [1020, 250], [1020, 500], 9);
-    const lobes = L.concat(R.slice(1)).map(p => `<circle cx="${f(p[0])}" cy="${f(p[1])}" r="33" fill="url(#gWallU)"/>`).join('');
-    const lobeRing = L.concat(R.slice(1)).map(p => `<circle cx="${f(p[0])}" cy="${f(p[1])}" r="39" fill="${P.gold}"/>`).join('');
-    const defs = zellige('zA', 120) + band('bA', 46);
-    const body = `
-<rect width="1080" height="1920" fill="url(#gWallU)"/>
-<path d="M0 0H1080V960H1020V500C1020 250 830 118 540 118C250 118 60 250 60 500V960H0Z" fill="${P.plaster}"/>
-<path d="M0 0H1080V330C1000 170 800 60 540 60C280 60 80 170 0 330Z" fill="${P.plaster2}" opacity=".5"/>
-${lobeRing}${lobes}
-<path d="M60 960V500C60 250 250 118 540 118C830 118 1020 250 1020 500V960Z" fill="url(#gWallU)"/>
-<ellipse cx="170" cy="560" rx="330" ry="380" fill="url(#gPool)"/><ellipse cx="910" cy="560" rx="330" ry="380" fill="url(#gPool)"/>
-<rect x="0" y="486" width="60" height="26" fill="${P.gold}"/><rect x="1020" y="486" width="60" height="26" fill="${P.gold}"/>
-<polygon points="${star(540, 62, 34, 0)}" fill="${P.gold}"/><polygon points="${star(540, 62, 19, 22.5)}" fill="${P.cobalt}"/>
-${board(110, 480, 540, 410)}
-<ellipse cx="716" cy="820" rx="200" ry="330" fill="#5A3A1A" opacity=".16" filter="url(#fSoft)"/>
-<rect x="0" y="950" width="1080" height="8" fill="${P.gold}"/>
-<rect x="0" y="958" width="1080" height="46" fill="url(#bA)"/>
-<rect x="0" y="1004" width="1080" height="8" fill="${P.gold}"/>
-<rect x="0" y="1012" width="1080" height="600" fill="url(#zA)"/>
-<rect x="0" y="1012" width="1080" height="600" fill="#3A1E00" opacity=".1"/>
-<rect x="0" y="1012" width="1080" height="40" fill="#000" opacity=".1"/>
-<rect x="0" y="1596" width="1080" height="34" fill="${P.wood2}"/>
-<rect x="0" y="1630" width="1080" height="290" fill="url(#gFloor)"/>
-<g filter="url(#fSoft)">
-<ellipse cx="392" cy="2010" rx="210" ry="150" fill="#C9482A"/><circle cx="392" cy="1868" r="112" fill="#1F1410"/>
-<ellipse cx="664" cy="2014" rx="210" ry="150" fill="#7559C4"/><circle cx="664" cy="1872" r="108" fill="#2A1712"/><ellipse cx="566" cy="1950" rx="27" ry="64" fill="#2A1712"/><ellipse cx="762" cy="1950" rx="27" ry="64" fill="#2A1712"/>
-<ellipse cx="150" cy="2000" rx="290" ry="190" fill="#D99A2B"/><circle cx="150" cy="1800" r="150" fill="#2B1A12"/>
-<ellipse cx="930" cy="2010" rx="280" ry="190" fill="#1E9B94"/><circle cx="930" cy="1810" r="140" fill="#3A2218"/>
-<circle cx="830" cy="1700" r="62" fill="#3A2218"/><circle cx="1030" cy="1700" r="62" fill="#3A2218"/>
-</g>
+    const body = `<rect width="1080" height="1920" fill="url(#gSkyM)"/>
+${merlons(262)}<rect x="-60" y="296" width="1200" height="716" fill="url(#gOchre)"/>
+<rect x="-60" y="300" width="1200" height="12" fill="#B96F28" opacity=".45"/>
+${door(380, 640, 290, 1012)}
+<path d="${keyhole(930, 520, 92, 660)}" fill="${TRIM}"/><path d="${keyhole(930, 520, 74, 646)}" fill="url(#gDoor)"/>
+<path d="M930 446V646M862 560H998" stroke="${TRIM}" stroke-width="8"/>
+<rect x="828" y="660" width="204" height="24" rx="8" fill="${BLUE}"/>
+${pot(880, 632, 0.5)}${pot(982, 632, 0.5)}
+${flowers(1040, 330, 30, 150)}${flowers(28, 350, 14, 90)}
+<rect x="-60" y="940" width="1200" height="72" fill="${TRIM}"/><rect x="-60" y="940" width="1200" height="14" fill="${BLUE}"/>
+${sign(110, 480, 540, 410)}
+${cobbles(1012)}
+<rect x="-60" y="1012" width="1200" height="34" fill="#000" opacity=".16"/>
+${pot(1012, 1060, 1.15)}
 <rect width="1080" height="1920" fill="url(#gVig)"/>`;
-    return wrap(w, h, defs, body);
+    return wrap(w, h, streetDefs(), body);
   };
 
-  // ---- softly blurred classroom behind the pupils (close-up)
+  // ---- the same street, soft, behind the pupils (close-up)
   A.bgKid = function (w, h, flip) {
-    const defs = zellige('zB', 170) + band('bB', 60);
-    const books = [['#C1272D', 34, 150], ['#1F4BA8', 28, 170], ['#F2B134', 40, 140], ['#1FA79E', 30, 160], ['#7B5CD6', 26, 150], ['#E4572E', 36, 172]];
-    let bx = 58, shelf = '';
-    books.forEach(b => { shelf += `<rect x="${bx}" y="${610 - b[2]}" width="${b[1]}" height="${b[2]}" rx="5" fill="${b[0]}"/>`; bx += b[1] + 6; });
-    bx = 66;
-    books.slice().reverse().forEach(b => { shelf += `<rect x="${bx}" y="${820 - b[2] + 18}" width="${b[1]}" height="${b[2] - 18}" rx="5" fill="${b[0]}"/>`; bx += b[1] + 6; });
+    const carpet = `<g transform="translate(720,360)"><rect x="-14" y="-18" width="318" height="20" rx="8" fill="#7A4520"/>
+<rect width="290" height="460" fill="#B3262C"/><rect x="18" y="18" width="254" height="424" fill="none" stroke="${TRIM}" stroke-width="10"/>
+${[0, 1, 2].map(i => `<polygon points="145,${62 + i * 132} 225,${130 + i * 132} 145,${198 + i * 132} 65,${130 + i * 132}" fill="#F2B134" stroke="${TRIM}" stroke-width="8"/><polygon points="145,${100 + i * 132} 180,${130 + i * 132} 145,${160 + i * 132} 110,${130 + i * 132}" fill="${BLUE}"/>`).join('')}
+${[0, 1, 2, 3, 4, 5, 6, 7].map(i => `<rect x="${12 + i * 36}" y="460" width="8" height="34" fill="${TRIM}"/>`).join('')}</g>`;
     const body = `<g ${flip ? 'transform="translate(1080,0) scale(-1,1)"' : ''}>
-<rect x="-60" y="-60" width="1200" height="2040" fill="url(#gWall)"/>
-<ellipse cx="230" cy="330" rx="420" ry="420" fill="url(#gPool)"/>
-<rect x="30" y="400" width="290" height="440" rx="12" fill="${P.wood2}"/>
-<rect x="46" y="416" width="258" height="196" fill="#5A3216"/><rect x="46" y="628" width="258" height="196" fill="#5A3216"/>
-${shelf}
-<path d="M690 830V430C690 280 990 280 990 430V830Z" fill="${P.wood}"/>
-<path d="M716 806V436C716 316 964 316 964 436V806Z" fill="url(#gSky)"/>
-<circle cx="900" cy="430" r="46" fill="#FFF3B0"/>
-<path d="M790 806V600" stroke="#6B4A2A" stroke-width="16" stroke-linecap="round"/>
-<path d="M790 600C750 560 720 566 706 590M790 600C760 540 740 520 716 520M790 600C800 540 830 520 866 524M790 600C830 566 860 570 880 596M790 600C790 540 800 520 806 500" fill="none" stroke="#2E8B57" stroke-width="15" stroke-linecap="round"/>
-<path d="M840 316V806M716 560H964" stroke="${P.wood}" stroke-width="14"/>
-<line x1="210" y1="-60" x2="210" y2="140" stroke="${P.brass2}" stroke-width="6"/>
-<circle cx="210" cy="250" r="190" fill="url(#gPool)"/>
-<path d="M176 140H244L266 230L236 330H184L154 230Z" fill="#FFD76E" stroke="${P.brass2}" stroke-width="9" stroke-linejoin="round"/>
-<path d="M716 316H964L470 1000H120Z" fill="#fff" opacity=".13"/>
-<rect x="-60" y="866" width="1200" height="10" fill="${P.gold}"/>
-<rect x="-60" y="876" width="1200" height="60" fill="url(#bB)"/>
-<rect x="-60" y="936" width="1200" height="10" fill="${P.gold}"/>
-<rect x="-60" y="946" width="1200" height="1040" fill="url(#zB)"/>
-<rect x="-60" y="946" width="1200" height="1040" fill="#3A1E00" opacity=".12"/>
-</g>`;
-    return wrap(w, h, defs, body);
+<rect x="-60" y="-60" width="1200" height="2040" fill="url(#gOchre)"/>
+<rect x="-60" y="-60" width="1200" height="300" fill="url(#gSkyM)"/>${merlons(228)}
+${door(190, 530, 170, 890)}
+${carpet}
+${flowers(620, 270, 26, 150)}${pot(630, 850, 1.2)}
+<rect x="-60" y="870" width="1200" height="80" fill="${TRIM}"/><rect x="-60" y="870" width="1200" height="16" fill="${BLUE}"/>
+${cobbles(950)}</g>`;
+    return wrap(w, h, streetDefs(), body);
   };
 
   // ---- end card background
