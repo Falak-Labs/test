@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-31T01:11:22+00:00
+# Yallah Say Buffer channels, checked 2027-01-01T01:10:59+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -36,7 +36,7 @@
 - ep103 ma.instagram: sent, sent 2026-12-26T13:09:44.048Z, https://www.instagram.com/reel/DhabGmjhZG9/
 - ep104 ma.instagram: sent, sent 2026-12-26T18:34:50.007Z, https://www.instagram.com/reel/DhbAeQNuNUC/
 - ep105 ma.instagram: sent, sent 2026-12-26T10:33:40.556Z, https://www.instagram.com/reel/DhaJYXPM0rP/
-- ep105 ma.tiktok: scheduled, due 2026-12-31T07:02:47.000Z
+- ep105 ma.tiktok: sent, sent 2026-12-31T07:04:40.707Z, https://tiktok.com/@yallah.say/video/7725360297917091086
 - ep106 ma.instagram: sent, sent 2026-12-27T13:09:18.361Z, https://www.instagram.com/reel/Dhc__2JNvlv/
 - ep107 ma.instagram: sent, sent 2026-12-27T18:34:35.468Z, https://www.instagram.com/reel/DhdlJfczn7U/
 - ep108 ma.instagram: sent, sent 2026-12-27T10:32:41.914Z, https://www.instagram.com/reel/DhcuDR1Bd1-/
@@ -50,13 +50,17 @@
 - ep112 ma.instagram: sent, sent 2026-12-29T13:12:51.722Z, https://www.instagram.com/reel/DhiKAQusoF6/
 - ep113 ma.instagram: sent, sent 2026-12-29T18:37:24.125Z, https://www.instagram.com/reel/Dhiu-ZPqOuq/
 - ep114 ma.instagram: sent, sent 2026-12-29T10:33:32.953Z, https://www.instagram.com/reel/Dhh3vntt_xh/
+- ep114 ma.tiktok: scheduled, due 2027-01-01T07:01:16.000Z
 - ep115 ma.instagram: sent, sent 2026-12-30T13:14:33.162Z, https://www.instagram.com/reel/Dhku2Znq7W_/
 - ep116 ma.instagram: sent, sent 2026-12-30T18:36:47.729Z, https://www.instagram.com/reel/DhlTy9whKQt/
 - ep117 ma.instagram: sent, sent 2026-12-30T10:33:14.151Z, https://www.instagram.com/reel/DhkcghAhbA2/
-- ep117 ma.tiktok: error, due 2026-12-30T21:32:31.000Z, ERROR {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly through TikTok to verify your account is in good standing.', 'rawError': 'Failed to create media container for tiktok: Tiktok update failed to publish: 0: spam_risk (status: FAILED)', 'supportUrl': None}
+- ep118 ma.instagram: sent, sent 2026-12-31T13:15:42.481Z, https://www.instagram.com/reel/DhnToBvQ_OD/
+- ep119 ma.instagram: sent, sent 2026-12-31T18:35:41.339Z, https://www.instagram.com/reel/Dhn4h4kn77C/
 - ep12 ma.youtube: sent, sent 2026-11-24T21:31:03.324Z, https://www.youtube.com/shorts/u_GSYQTBjlw
 - ep12 ma.instagram: sent, sent 2026-11-24T21:33:16.573Z, https://www.instagram.com/reel/DgI7ZwfjULc/
 - ep12 ma.tiktok: sent, sent 2026-11-24T21:32:57.170Z, https://www.tiktok.com/@yallah.say/video/7711853703136840973
+- ep120 ma.instagram: sent, sent 2026-12-31T10:34:27.657Z, https://www.instagram.com/reel/DhnBdA3vtPo/
+- ep120 ma.tiktok: sent, sent 2026-12-31T21:32:26.556Z, https://tiktok.com/@yallah.say/video/7725583962332073229
 - ep13 ma.youtube: sent, sent 2026-11-25T13:06:00.011Z, https://www.youtube.com/shorts/fL5g4qZSENo
 - ep13 ma.instagram: sent, sent 2026-11-25T13:08:38.506Z, https://www.instagram.com/reel/DgKmdgIMT-J/
 - ep13 ma.tiktok: sent, sent 2026-11-25T13:07:07.530Z, https://www.tiktok.com/@yallah.say/video/7712094590630645005
@@ -298,9 +302,15 @@
 - ep116 pa.instagram: not in Buffer's lists (id 18138102769766212)
 - ep117 pa.tiktok: sent, sent 2026-12-30T19:09:33.746Z, https://tiktok.com/@yallahsaypa/video/7725176099067415822
 - ep117 pa.instagram: not in Buffer's lists (id 18103803941465110)
+- ep118 pa.tiktok: sent, sent 2026-12-31T11:33:27.225Z, https://tiktok.com/@yallahsaypa/video/7725429447880477965
+- ep118 pa.instagram: not in Buffer's lists (id 18135012374475820)
+- ep119 pa.tiktok: sent, sent 2026-12-31T16:12:44.616Z, https://tiktok.com/@yallahsaypa/video/7725501546389114126
+- ep119 pa.instagram: not in Buffer's lists (id 17967807156269394)
 - ep12 pa.youtube: sent, sent 2026-11-24T19:05:17.787Z, https://www.youtube.com/shorts/z0hwHje7FwU
 - ep12 pa.instagram: sent, sent 2026-11-24T19:08:28.802Z, https://www.instagram.com/reel/DgIqtaFhYIk/
 - ep12 pa.tiktok: sent, sent 2026-11-24T19:07:45.231Z, https://www.tiktok.com/@yallahsaypa/video/7711816396824530189
+- ep120 pa.tiktok: sent, sent 2026-12-31T19:09:01.120Z, https://tiktok.com/@yallahsaypa/video/7725546989802360078
+- ep120 pa.instagram: not in Buffer's lists (id 18023620712971057)
 - ep13 pa.youtube: sent, sent 2026-11-25T11:31:26.263Z, https://www.youtube.com/shorts/b9H8bFLtLbk
 - ep13 pa.instagram: sent, sent 2026-11-25T11:33:14.564Z, https://www.instagram.com/reel/DgKbi-IImk2/
 - ep13 pa.tiktok: sent, sent 2026-11-25T11:32:13.058Z, https://www.tiktok.com/@yallahsaypa/video/7712070254804929806
