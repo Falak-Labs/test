@@ -1,0 +1,35 @@
+episode: 266
+date: 2027-01-01
+video:
+  en: media/ep266-stretch-en.mp4
+  ar: media/ep266-stretch-ar.mp4
+# Funny 3D (Build-It), hub midday run of Jan 1 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot A, Sat Jan 2: talking skit, IDEAS row 32; follow line promises row 51; new touch: a sign that flips its words on the punchline.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2027-01-02T14:00:00Z"
+    tiktok: "2027-01-02T16:00:00Z"
+  title: "You stretched. Teacher picked you. 🙋"
+  text: |
+    You only wanted to stretch, and now you're solving the board 🙋 Has this happened to you?
+    Follow for the next one.
+  seo: "Funny 3D skit: you stretch in class and the teacher picks you."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2027-01-02T12:00:00Z"
+    tiktok: "2027-01-02T05:00:00Z"
+  title: "تمغّطت.. واختارك المدرّس 🙋"
+  text: |
+    كنت بس تتمغّط وصرت عند السبورة 🙋 صارت لك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: تمغّطت في الفصل واختارك المدرس."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

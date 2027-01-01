@@ -1,0 +1,36 @@
+episode: 267
+date: 2027-01-01
+video:
+  en: media/ep267-wifihours-en.mp4
+  ar: media/ep267-wifihours-ar.mp4
+# Funny 3D (Build-It), hub midday run of Jan 1 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot B, Sat Jan 2: talking skit, IDEAS row 50; follow line promises row 52; new touch: a sign that flips its words on the punchline.
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2027-01-02T16:30:00Z"
+    youtube: "2027-01-02T23:30:00Z"
+    tiktok: "2027-01-02T18:30:00Z"
+  title: "Dad gave the Wi-Fi opening hours 📶"
+  text: |
+    The Wi-Fi now closes at nine, and Dad is the front desk 📶 Would you survive?
+    Follow for the next one.
+  seo: "Funny 3D skit: dad sets family Wi-Fi hours."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2027-01-02T15:00:00Z"
+    tiktok: "2027-01-02T08:00:00Z"
+  title: "أبوي حط للواي فاي دوام 📶"
+  text: |
+    الواي فاي يقفل الساعة تسع وأبوك هو الموظف 📶 بتتحمل؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: أبوك حط للواي فاي دوام."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"

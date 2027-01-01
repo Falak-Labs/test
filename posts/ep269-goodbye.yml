@@ -1,0 +1,38 @@
+episode: 269
+date: 2027-01-01
+video:
+  en: media/ep269-goodbye-en.mp4
+  ar: media/ep269-goodbye-ar.mp4
+# Funny 3D (Build-It), hub midday run of Jan 1 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Build-It 3D long story (about 4.4 minutes), Sat Jan 2: IDEAS row 47.
+hold: [en.youtube, ar.youtube, ar.tiktok]
+long: true
+studio: 1
+en:
+  at:
+    default: "2027-01-03T01:00:00Z"
+    instagram: "2027-01-03T01:00:00Z"
+    tiktok: "2027-01-03T01:00:00Z"
+  title: "The Goodbye That Took Three Hours"
+  text: |
+    Your guest says he should go. He has said it six times. 👋
+    Follow for the next one.
+  seo: "Funny 3D story: a guest who cannot finish saying goodbye."
+  tags:
+    tiktok: "#funny #family #storytime"
+    instagram: "#funny #family #storytime"
+    youtube: "#funny #family #storytime"
+ar:
+  at:
+    default: "2027-01-02T17:00:00Z"
+    instagram: "2027-01-02T17:00:00Z"
+    tiktok: "2027-01-02T13:00:00Z"
+  title: "يلا مع السلامة.. من ثلاث ساعات"
+  text: |
+    الضيف يقول يلا نمشي.. وللحين عند الباب 👋
+    تابعنا عشان الموقف الجاي.
+  seo: "قصة مضحكة ثلاثية الأبعاد: وداع ما يخلص."
+  tags:
+    tiktok: "#قصص #عائلة #ضحك"
+    instagram: "#قصص #عائلة #ضحك"
+    youtube: "#قصص #عائلة #ضحك"
