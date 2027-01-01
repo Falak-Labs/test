@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2027-01-01T22:31:30+00:00
+# Yallah Say Buffer channels, checked 2027-01-01T23:58:42+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
