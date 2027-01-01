@@ -1,0 +1,3778 @@
+{
+"2026-12-09": {
+"_elevenlabs": {
+"first_time_unknown": 416384,
+"used": 416384
+},
+"build-it.ar.instagram": {
+"followers": 80,
+"media_count": 121,
+"recent_views": 7723
+},
+"build-it.ar.youtube": {
+"recent_views": 4896,
+"subscribers": 81
+},
+"build-it.en.instagram": {
+"followers": 214,
+"media_count": 140,
+"recent_views": 2549
+},
+"build-it.en.youtube": {
+"recent_views": 223,
+"subscribers": 69
+},
+"dark-told-me.ar.instagram": {
+"followers": 75,
+"media_count": 67,
+"recent_views": 2373
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 205,
+"subscribers": 8
+},
+"dark-told-me.en.instagram": {
+"followers": 33,
+"media_count": 67,
+"recent_views": 121
+},
+"dark-told-me.en.youtube": {
+"recent_views": 87,
+"subscribers": 20
+},
+"yallah-say.ma.instagram": {
+"followers": 3036,
+"media_count": 57,
+"recent_views": 10551
+},
+"yallah-say.ma.youtube": {
+"recent_views": 1017,
+"subscribers": 52
+},
+"yallah-say.pa.instagram": {
+"followers": 79,
+"media_count": 57,
+"recent_views": 2844
+},
+"yallah-say.pa.youtube": {
+"recent_views": 1074,
+"subscribers": 49
+}
+},
+"2026-12-10": {
+"_elevenlabs": {
+"first": 416384,
+"first_at": "2026-12-10T08:38:48Z",
+"used": 423304,
+"used_at": "2026-12-11T07:49:31Z"
+},
+"build-it.ar.instagram": {
+"followers": 81,
+"media_count": 129,
+"recent_views": 2772,
+"typical": {
+"reels": 151
+}
+},
+"build-it.ar.tiktok": {
+"followers": 331,
+"typical": {
+"videos": 129
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 4526,
+"subscribers": 83,
+"typical": {
+"long": 6,
+"shorts": 544
+}
+},
+"build-it.en.instagram": {
+"followers": 215,
+"media_count": 148,
+"recent_views": 3805,
+"typical": {
+"reels": 244
+}
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 167,
+"subscribers": 69,
+"typical": {
+"long": 0,
+"shorts": 26
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 82,
+"media_count": 70,
+"recent_views": 2622,
+"typical": {
+"reels": 173
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 21,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 43,
+"subscribers": 8,
+"typical": {
+"long": 1,
+"shorts": 1
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 34,
+"media_count": 70,
+"recent_views": 114,
+"typical": {
+"reels": 9
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 17,
+"typical": {
+"videos": 65
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 86,
+"subscribers": 20,
+"typical": {
+"long": 2,
+"shorts": 1
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3040,
+"media_count": 60,
+"recent_views": 9230,
+"typical": {
+"reels": 1204
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2110,
+"typical": {
+"videos": 118
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 792,
+"subscribers": 52,
+"typical": {
+"long": 1,
+"shorts": 2
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 80,
+"media_count": 60,
+"recent_views": 4085,
+"typical": {
+"reels": 148
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 22,
+"typical": {
+"videos": 98
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 133,
+"subscribers": 49,
+"typical": {
+"long": 7,
+"shorts": 3
+}
+}
+},
+"2026-12-11": {
+"_elevenlabs": {
+"first": 423304,
+"first_at": "2026-12-11T08:04:21Z",
+"used": 429402,
+"used_at": "2026-12-12T07:34:14Z"
+},
+"build-it.ar.instagram": {
+"followers": 82,
+"media_count": 139,
+"recent_views": 1529
+},
+"build-it.ar.tiktok": {
+"followers": 332,
+"typical": {
+"videos": 4
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 3708,
+"subscribers": 83
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 158,
+"recent_views": 2865
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1171,
+"typical": {
+"shorts": 20
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 87,
+"media_count": 73,
+"recent_views": 2653,
+"typical": {
+"reels": 170
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 21,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 45,
+"typical": {
+"long": 3,
+"shorts": 2
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 34,
+"media_count": 73,
+"recent_views": 179,
+"typical": {
+"reels": 9
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 17,
+"typical": {
+"videos": 73
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 85,
+"typical": {
+"long": 2
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3054,
+"media_count": 63,
+"recent_views": 10236,
+"typical": {
+"reels": 312
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2108,
+"typical": {
+"videos": 119
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 385,
+"typical": {
+"long": 1,
+"shorts": 3
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 84,
+"media_count": 63,
+"recent_views": 3012,
+"typical": {
+"reels": 146
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 22,
+"typical": {
+"videos": 75
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 135,
+"subscribers": 49,
+"typical": {
+"long": 7,
+"shorts": 2
+}
+}
+},
+"2026-12-12": {
+"_elevenlabs": {
+"first": 429402,
+"first_at": "2026-12-12T08:04:13Z",
+"used": 434615,
+"used_at": "2026-12-13T07:34:15Z"
+},
+"build-it.ar.instagram": {
+"followers": 84,
+"media_count": 149,
+"recent_views": 1431
+},
+"build-it.ar.tiktok": {
+"followers": 333,
+"typical": {
+"videos": 3
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 4985,
+"subscribers": 86,
+"typical": {
+"long": 4,
+"shorts": 213
+}
+},
+"build-it.en.instagram": {
+"followers": 217,
+"media_count": 168,
+"recent_views": 4071
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 2
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1485,
+"typical": {
+"long": 0,
+"shorts": 60
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 111,
+"media_count": 76,
+"recent_views": 6200,
+"typical": {
+"reels": 298
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 24,
+"typical": {
+"videos": 113
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 64,
+"subscribers": 8,
+"typical": {
+"long": 4,
+"shorts": 2
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 35,
+"media_count": 76,
+"recent_views": 372,
+"typical": {
+"reels": 15
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 17,
+"typical": {
+"videos": 62
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 101
+},
+"yallah-say.ma.instagram": {
+"followers": 3052,
+"media_count": 66,
+"recent_views": 9250,
+"typical": {
+"reels": 1252
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2106,
+"typical": {
+"videos": 123
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 974,
+"subscribers": 52,
+"typical": {
+"long": 0,
+"shorts": 2
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 88,
+"media_count": 66,
+"recent_views": 3111,
+"typical": {
+"reels": 153
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 23,
+"typical": {
+"videos": 104
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 2405
+}
+},
+"2026-12-13": {
+"_elevenlabs": {
+"first": 434615,
+"first_at": "2026-12-13T08:04:16Z",
+"used": 440481,
+"used_at": "2026-12-14T07:34:14Z"
+},
+"build-it.ar.instagram": {
+"followers": 87,
+"media_count": 157,
+"recent_views": 2667,
+"typical": {
+"reels": 124
+}
+},
+"build-it.ar.tiktok": {
+"followers": 336
+},
+"build-it.ar.youtube": {
+"recent_views": 7837,
+"subscribers": 89
+},
+"build-it.en.instagram": {
+"followers": 217,
+"media_count": 176,
+"recent_views": 2223,
+"typical": {
+"reels": 216
+}
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1780,
+"subscribers": 75,
+"typical": {
+"long": 0,
+"shorts": 35
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 123,
+"media_count": 78,
+"recent_views": 7476,
+"typical": {
+"reels": 389
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 26,
+"typical": {
+"videos": 114
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 66,
+"typical": {
+"long": 4,
+"shorts": 5
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 36,
+"media_count": 79,
+"recent_views": 476,
+"typical": {
+"reels": 17
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 18,
+"typical": {
+"videos": 69
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 111
+},
+"yallah-say.ma.instagram": {
+"followers": 3083,
+"media_count": 69,
+"recent_views": 10689,
+"typical": {
+"reels": 266
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2106,
+"typical": {
+"videos": 98
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 1586,
+"subscribers": 55
+},
+"yallah-say.pa.instagram": {
+"followers": 108,
+"media_count": 69,
+"recent_views": 5416,
+"typical": {
+"reels": 153
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 26,
+"typical": {
+"videos": 106
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 3442,
+"subscribers": 60,
+"typical": {
+"long": 5,
+"shorts": 3
+}
+}
+},
+"2026-12-14": {
+"_elevenlabs": {
+"first": 440481,
+"first_at": "2026-12-14T08:04:15Z",
+"used": 446240,
+"used_at": "2026-12-15T07:34:25Z"
+},
+"build-it.ar.instagram": {
+"followers": 88,
+"media_count": 167,
+"recent_views": 1589
+},
+"build-it.ar.tiktok": {
+"followers": 338,
+"typical": {
+"videos": 98
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 8827,
+"subscribers": 92,
+"typical": {
+"long": 4
+}
+},
+"build-it.en.instagram": {
+"followers": 217,
+"media_count": 186,
+"recent_views": 2612
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 768,
+"subscribers": 76
+},
+"dark-told-me.ar.instagram": {
+"followers": 127,
+"media_count": 80,
+"recent_views": 7460,
+"typical": {
+"reels": 495
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 26,
+"typical": {
+"videos": 118
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 75,
+"subscribers": 8,
+"typical": {
+"long": 5,
+"shorts": 5
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 38,
+"media_count": 82,
+"recent_views": 644,
+"typical": {
+"reels": 58
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 18,
+"typical": {
+"videos": 56
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 171,
+"typical": {
+"shorts": 3
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3091,
+"media_count": 72,
+"recent_views": 13161,
+"typical": {
+"reels": 1404
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2106,
+"typical": {
+"videos": 98
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 2106,
+"subscribers": 57
+},
+"yallah-say.pa.instagram": {
+"followers": 111,
+"media_count": 72,
+"recent_views": 5446,
+"typical": {
+"reels": 155
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 31,
+"typical": {
+"videos": 80
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 4643,
+"subscribers": 60,
+"typical": {
+"long": 5,
+"shorts": 6
+}
+}
+},
+"2026-12-15": {
+"_elevenlabs": {
+"first": 446240,
+"first_at": "2026-12-15T08:04:14Z",
+"used": 449873,
+"used_at": "2026-12-16T07:34:16Z"
+},
+"build-it.ar.instagram": {
+"followers": 88,
+"media_count": 173,
+"recent_views": 1410,
+"typical": {
+"reels": 121
+}
+},
+"build-it.ar.tiktok": {
+"followers": 342,
+"typical": {
+"videos": 100
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 9879,
+"subscribers": 93,
+"subscribers_at": "2026-12-16T05:34:16Z",
+"typical": {
+"long": 4,
+"shorts": 869
+}
+},
+"build-it.en.instagram": {
+"followers": 218,
+"media_count": 192,
+"recent_views": 1729,
+"typical": {
+"reels": 131
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1642,
+"subscribers": 76,
+"subscribers_at": "2026-12-16T03:04:17Z",
+"typical": {
+"long": 0,
+"shorts": 41
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 129,
+"media_count": 82,
+"recent_views": 7506,
+"typical": {
+"reels": 497
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 28,
+"typical": {
+"videos": 108
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 99,
+"subscribers": 9,
+"subscribers_at": "2026-12-16T03:34:14Z",
+"typical": {
+"long": 7,
+"shorts": 6
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 40,
+"media_count": 85,
+"recent_views": 619,
+"typical": {
+"reels": 46
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 19,
+"typical": {
+"videos": 74
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 164,
+"subscribers": 21,
+"subscribers_at": "2026-12-16T01:34:14Z",
+"typical": {
+"long": 3,
+"shorts": 4
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3104,
+"media_count": 76,
+"recent_views": 11845,
+"typical": {
+"reels": 1402
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2109,
+"typical": {
+"videos": 99
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 2360,
+"subscribers": 57,
+"subscribers_at": "2026-12-16T04:04:14Z",
+"typical": {
+"long": 0,
+"shorts": 57
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 114,
+"media_count": 75,
+"recent_views": 6844,
+"typical": {
+"reels": 620
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 33,
+"typical": {
+"videos": 67
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 5748,
+"subscribers": 64,
+"subscribers_at": "2026-12-16T05:04:24Z",
+"typical": {
+"long": 5,
+"shorts": 418
+}
+}
+},
+"2026-12-16": {
+"_elevenlabs": {
+"first": 449873,
+"first_at": "2026-12-16T08:04:26Z",
+"used": 454084,
+"used_at": "2026-12-17T07:34:14Z"
+},
+"build-it.ar.instagram": {
+"followers": 89,
+"media_count": 174,
+"recent_views": 1419,
+"typical": {
+"reels": 121
+}
+},
+"build-it.ar.tiktok": {
+"followers": 346,
+"typical": {
+"videos": 93
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 9841,
+"subscribers": 93,
+"subscribers_at": "2026-12-16T14:35:56Z",
+"typical": {
+"long": 4,
+"shorts": 854
+}
+},
+"build-it.en.instagram": {
+"followers": 218,
+"media_count": 193,
+"recent_views": 1996,
+"typical": {
+"reels": 133
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 1
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1701,
+"subscribers": 77,
+"subscribers_at": "2026-12-16T15:04:16Z",
+"typical": {
+"long": 0,
+"shorts": 64
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 134,
+"media_count": 86,
+"recent_views": 5017,
+"typical": {
+"reels": 320
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 28,
+"typical": {
+"videos": 81
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 2972,
+"subscribers": 9,
+"subscribers_at": "2026-12-16T15:04:16Z",
+"typical": {
+"long": 10,
+"shorts": 10
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 41,
+"media_count": 89,
+"recent_views": 380,
+"typical": {
+"reels": 20
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 21,
+"typical": {
+"videos": 70
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 193,
+"subscribers": 21,
+"subscribers_at": "2026-12-16T14:35:56Z",
+"typical": {
+"shorts": 4
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3123,
+"media_count": 79,
+"recent_views": 14128,
+"typical": {
+"reels": 1359
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2107,
+"typical": {
+"videos": 99
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 3059,
+"subscribers": 58,
+"subscribers_at": "2026-12-16T15:04:16Z",
+"typical": {
+"shorts": 42
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 116,
+"media_count": 78,
+"recent_views": 7007,
+"typical": {
+"reels": 620
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 36,
+"typical": {
+"videos": 89
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 6031,
+"subscribers": 64,
+"subscribers_at": "2026-12-16T15:40:17Z",
+"typical": {
+"long": 5,
+"shorts": 881
+}
+}
+},
+"2026-12-17": {
+"_elevenlabs": {
+"first": 454084,
+"first_at": "2026-12-17T08:04:15Z",
+"used": 454822,
+"used_at": "2026-12-18T07:34:20Z"
+},
+"build-it.ar.instagram": {
+"followers": 90,
+"media_count": 177,
+"recent_views": 3368,
+"typical": {
+"reels": 135
+}
+},
+"build-it.ar.tiktok": {
+"followers": 350,
+"typical": {
+"videos": 89
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 11992,
+"subscribers": 98,
+"subscribers_at": "2026-12-18T07:34:20Z",
+"typical": {
+"long": 6,
+"shorts": 895
+}
+},
+"build-it.en.instagram": {
+"followers": 217,
+"media_count": 197,
+"recent_views": 1810,
+"typical": {
+"reels": 130
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 137
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1937,
+"subscribers": 76,
+"subscribers_at": "2026-12-18T07:34:20Z",
+"typical": {
+"long": 0,
+"shorts": 61
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 135,
+"media_count": 89,
+"recent_views": 3460,
+"typical": {
+"reels": 160
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 28,
+"typical": {
+"videos": 74
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 5652,
+"subscribers": 21,
+"subscribers_at": "2026-12-18T07:34:20Z",
+"typical": {
+"long": 8,
+"shorts": 29
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 41,
+"media_count": 91,
+"recent_views": 274,
+"typical": {
+"reels": 12
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 21,
+"typical": {
+"videos": 83
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 378,
+"subscribers": 22,
+"subscribers_at": "2026-12-18T07:34:20Z",
+"typical": {
+"long": 3,
+"shorts": 5
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3120,
+"media_count": 82,
+"recent_views": 9985,
+"typical": {
+"reels": 1268
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2104,
+"typical": {
+"videos": 94
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 5892,
+"subscribers": 60,
+"subscribers_at": "2026-12-18T07:34:20Z",
+"typical": {
+"long": 1,
+"shorts": 145
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 122,
+"media_count": 81,
+"recent_views": 5543,
+"typical": {
+"reels": 136
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 37,
+"typical": {
+"videos": 117
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 9241,
+"subscribers": 75,
+"subscribers_at": "2026-12-18T07:34:20Z",
+"typical": {
+"long": 5,
+"shorts": 882
+}
+}
+},
+"2026-12-18": {
+"_elevenlabs": {
+"first": 454822,
+"first_at": "2026-12-18T08:04:23Z",
+"used": 456303,
+"used_at": "2026-12-19T07:34:19Z"
+},
+"build-it.ar.instagram": {
+"followers": 90,
+"media_count": 180,
+"recent_views": 3327,
+"typical": {
+"reels": 142
+}
+},
+"build-it.ar.tiktok": {
+"followers": 352,
+"typical": {
+"videos": 102
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 10240,
+"subscribers": 98,
+"subscribers_at": "2026-12-19T07:34:19Z",
+"typical": {
+"shorts": 991
+}
+},
+"build-it.en.instagram": {
+"followers": 219,
+"media_count": 200,
+"recent_views": 1847,
+"typical": {
+"reels": 131
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 206
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1890,
+"subscribers": 76,
+"subscribers_at": "2026-12-19T07:34:19Z",
+"typical": {
+"long": 0,
+"shorts": 66
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 137,
+"media_count": 92,
+"recent_views": 2203,
+"typical": {
+"reels": 164
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 83
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 8890,
+"subscribers": 35,
+"subscribers_at": "2026-12-19T07:34:19Z",
+"typical": {
+"long": 9,
+"shorts": 651
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 42,
+"media_count": 94,
+"recent_views": 269,
+"typical": {
+"reels": 25
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 22,
+"typical": {
+"videos": 88
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 727,
+"subscribers": 24,
+"subscribers_at": "2026-12-19T06:04:40Z",
+"typical": {
+"long": 3,
+"shorts": 6
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3114,
+"media_count": 85,
+"recent_views": 7520,
+"typical": {
+"reels": 1242
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2104,
+"typical": {
+"videos": 87
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 6336,
+"subscribers": 61,
+"subscribers_at": "2026-12-19T05:04:19Z",
+"typical": {
+"long": 0,
+"shorts": 641
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 124,
+"media_count": 84,
+"recent_views": 2841,
+"typical": {
+"reels": 135
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 39,
+"typical": {
+"videos": 121
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 9564,
+"subscribers": 78,
+"subscribers_at": "2026-12-19T06:04:40Z",
+"typical": {
+"long": 5,
+"shorts": 948
+}
+}
+},
+"2026-12-19": {
+"_elevenlabs": {
+"first": 456303,
+"first_at": "2026-12-19T08:04:20Z",
+"used": 463200,
+"used_at": "2026-12-20T07:34:27Z"
+},
+"build-it.ar.instagram": {
+"followers": 90,
+"media_count": 183,
+"recent_views": 3318,
+"typical": {
+"reels": 143
+}
+},
+"build-it.ar.tiktok": {
+"followers": 352,
+"typical": {
+"videos": 102
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 8038,
+"subscribers": 98,
+"subscribers_at": "2026-12-20T07:34:27Z",
+"typical": {
+"shorts": 918
+}
+},
+"build-it.en.instagram": {
+"followers": 219,
+"media_count": 203,
+"recent_views": 2766,
+"typical": {
+"reels": 124
+}
+},
+"build-it.en.tiktok": {
+"followers": 288,
+"typical": {
+"videos": 211
+}
+},
+"build-it.en.youtube": {
+"recent_views": 1307,
+"subscribers": 77,
+"subscribers_at": "2026-12-20T06:34:19Z",
+"typical": {
+"long": 0,
+"shorts": 69
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 139,
+"media_count": 95,
+"recent_views": 1913,
+"typical": {
+"reels": 160
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 8685,
+"subscribers": 52,
+"subscribers_at": "2026-12-20T06:34:19Z",
+"typical": {
+"long": 9,
+"shorts": 1060
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 42,
+"media_count": 97,
+"recent_views": 228,
+"typical": {
+"reels": 12
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 23,
+"typical": {
+"videos": 122
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 1076,
+"subscribers": 27,
+"subscribers_at": "2026-12-20T06:04:19Z",
+"typical": {
+"long": 3,
+"shorts": 10
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3124,
+"media_count": 88,
+"recent_views": 7589,
+"typical": {
+"reels": 155
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2100,
+"typical": {
+"videos": 91
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 6285,
+"subscribers": 65,
+"subscribers_at": "2026-12-20T05:34:16Z",
+"typical": {
+"long": 0,
+"shorts": 800
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 124,
+"media_count": 87,
+"recent_views": 3880,
+"typical": {
+"reels": 139
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 41,
+"typical": {
+"videos": 94
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 9141,
+"subscribers": 93,
+"subscribers_at": "2026-12-20T05:34:16Z",
+"typical": {
+"long": 5
+}
+}
+},
+"2026-12-20": {
+"_elevenlabs": {
+"first": 463200,
+"first_at": "2026-12-20T08:04:36Z",
+"used": 470848,
+"used_at": "2026-12-21T07:34:22Z"
+},
+"build-it.ar.instagram": {
+"followers": 90,
+"media_count": 187,
+"recent_views": 4651,
+"typical": {
+"reels": 142
+}
+},
+"build-it.ar.tiktok": {
+"followers": 352,
+"typical": {
+"videos": 2
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 6301,
+"subscribers": 102,
+"subscribers_at": "2026-12-21T05:34:17Z",
+"typical": {
+"long": 2,
+"shorts": 764
+}
+},
+"build-it.en.instagram": {
+"followers": 219,
+"media_count": 207,
+"recent_views": 2858,
+"typical": {
+"reels": 128
+}
+},
+"build-it.en.tiktok": {
+"followers": 289,
+"typical": {
+"videos": 159
+}
+},
+"build-it.en.youtube": {
+"recent_views": 3756,
+"subscribers": 79,
+"subscribers_at": "2026-12-21T06:04:20Z",
+"typical": {
+"long": 0,
+"shorts": 84
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 163,
+"media_count": 98,
+"recent_views": 5091,
+"typical": {
+"reels": 199
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 121
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 9527,
+"subscribers": 62,
+"subscribers_at": "2026-12-21T05:34:17Z",
+"typical": {
+"long": 11,
+"shorts": 1238
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 42,
+"media_count": 100,
+"recent_views": 204,
+"typical": {
+"reels": 4
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 23,
+"typical": {
+"videos": 127
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 963,
+"subscribers": 27,
+"subscribers_at": "2026-12-21T06:04:20Z",
+"typical": {
+"long": 4
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3127,
+"media_count": 91,
+"recent_views": 5475,
+"typical": {
+"reels": 182
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2100,
+"typical": {
+"videos": 89
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 5684,
+"subscribers": 73,
+"subscribers_at": "2026-12-21T06:04:20Z",
+"typical": {
+"long": 0,
+"shorts": 884
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 127,
+"media_count": 90,
+"recent_views": 3755,
+"typical": {
+"reels": 145
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 42,
+"typical": {
+"videos": 84
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 7009,
+"subscribers": 96,
+"subscribers_at": "2026-12-21T05:34:17Z",
+"typical": {
+"long": 4,
+"shorts": 953
+}
+}
+},
+"2026-12-21": {
+"_elevenlabs": {
+"first": 470848,
+"first_at": "2026-12-21T08:04:18Z",
+"used": 475280,
+"used_at": "2026-12-22T05:34:20Z"
+},
+"build-it.ar.instagram": {
+"followers": 95,
+"media_count": 190,
+"recent_views": 6269,
+"typical": {
+"reels": 142
+}
+},
+"build-it.ar.tiktok": {
+"followers": 354,
+"typical": {
+"videos": 1
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 10343,
+"subscribers": 104,
+"subscribers_at": "2026-12-22T04:34:20Z",
+"typical": {
+"long": 2,
+"shorts": 785
+}
+},
+"build-it.en.instagram": {
+"followers": 219,
+"media_count": 210,
+"recent_views": 2970,
+"typical": {
+"reels": 132
+}
+},
+"build-it.en.tiktok": {
+"followers": 289,
+"typical": {
+"videos": 160
+}
+},
+"build-it.en.youtube": {
+"recent_views": 5818,
+"subscribers": 80,
+"subscribers_at": "2026-12-22T04:34:20Z",
+"typical": {
+"long": 0,
+"shorts": 408
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 199,
+"media_count": 102,
+"recent_views": 7192,
+"typical": {
+"reels": 313
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 124
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 9790,
+"subscribers": 65,
+"subscribers_at": "2026-12-22T04:34:20Z",
+"typical": {
+"long": 10,
+"shorts": 1183
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 42,
+"media_count": 104,
+"recent_views": 486,
+"typical": {
+"reels": 2
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 128
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 1020,
+"subscribers": 27,
+"subscribers_at": "2026-12-22T05:04:23Z",
+"typical": {
+"long": 4,
+"shorts": 12
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3141,
+"media_count": 94,
+"recent_views": 7889,
+"typical": {
+"reels": 222
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2099,
+"typical": {
+"videos": 89
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 5325,
+"subscribers": 75,
+"subscribers_at": "2026-12-22T04:34:20Z",
+"typical": {
+"long": 0,
+"shorts": 832
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 133,
+"media_count": 93,
+"recent_views": 4967,
+"typical": {
+"reels": 147
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 42,
+"typical": {
+"videos": 84
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 10608,
+"subscribers": 112,
+"subscribers_at": "2026-12-22T05:04:23Z",
+"typical": {
+"long": 4,
+"shorts": 1063
+}
+}
+},
+"2026-12-22": {
+"_elevenlabs": {
+"first": 0,
+"first_at": "2026-12-22T21:17:38Z",
+"reset_today": true,
+"used": 1630,
+"used_at": "2026-12-23T07:34:24Z"
+},
+"build-it.ar.instagram": {
+"followers": 99,
+"media_count": 192,
+"recent_views": 9106,
+"typical": {
+"reels": 152
+}
+},
+"build-it.ar.tiktok": {
+"followers": 354,
+"typical": {
+"videos": 3
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 13002,
+"subscribers": 108,
+"subscribers_at": "2026-12-23T05:04:19Z",
+"typical": {
+"long": 2,
+"shorts": 1045
+}
+},
+"build-it.en.instagram": {
+"followers": 217,
+"media_count": 212,
+"recent_views": 3012,
+"typical": {
+"reels": 140
+}
+},
+"build-it.en.tiktok": {
+"followers": 289,
+"typical": {
+"videos": 181
+}
+},
+"build-it.en.youtube": {
+"recent_views": 7958,
+"subscribers": 81,
+"subscribers_at": "2026-12-23T05:04:19Z",
+"typical": {
+"long": 0,
+"shorts": 650
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 228,
+"media_count": 105,
+"recent_views": 10153,
+"typical": {
+"reels": 727
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 119
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 10921,
+"subscribers": 69,
+"subscribers_at": "2026-12-23T03:34:17Z",
+"typical": {
+"long": 11,
+"shorts": 1160
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 43,
+"media_count": 107,
+"recent_views": 911,
+"typical": {
+"reels": 18
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 116
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 1029,
+"subscribers": 28,
+"subscribers_at": "2026-12-23T07:04:17Z",
+"typical": {
+"long": 5
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3141,
+"media_count": 97,
+"recent_views": 8838,
+"typical": {
+"reels": 1247
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2101,
+"typical": {
+"videos": 89
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 6452,
+"subscribers": 77,
+"subscribers_at": "2026-12-23T04:04:33Z",
+"typical": {
+"long": 0,
+"shorts": 787
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 135,
+"media_count": 96,
+"recent_views": 5306,
+"typical": {
+"reels": 158
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 43,
+"typical": {
+"videos": 84
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 11327,
+"subscribers": 114,
+"subscribers_at": "2026-12-23T07:34:24Z",
+"typical": {
+"long": 5,
+"shorts": 1061
+}
+}
+},
+"2026-12-23": {
+"_elevenlabs": {
+"first": 1630,
+"first_at": "2026-12-23T08:04:43Z",
+"used": 3904,
+"used_at": "2026-12-24T07:54:59Z"
+},
+"build-it.ar.instagram": {
+"followers": 99,
+"media_count": 195,
+"recent_views": 13038,
+"typical": {
+"reels": 1313
+}
+},
+"build-it.ar.tiktok": {
+"followers": 356,
+"typical": {
+"videos": 3
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 15792,
+"subscribers": 113,
+"subscribers_at": "2026-12-24T01:34:21Z",
+"typical": {
+"long": 2,
+"shorts": 1178
+}
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 215,
+"recent_views": 4167,
+"typical": {
+"reels": 135
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 254
+}
+},
+"build-it.en.youtube": {
+"recent_views": 9330,
+"subscribers": 81,
+"subscribers_at": "2026-12-24T05:34:18Z",
+"typical": {
+"long": 1,
+"shorts": 809
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 247,
+"media_count": 106,
+"recent_views": 12275,
+"typical": {
+"reels": 776
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 115
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 11739,
+"subscribers": 71,
+"subscribers_at": "2026-12-24T01:34:21Z",
+"typical": {
+"long": 11,
+"shorts": 1177
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 43,
+"media_count": 108,
+"recent_views": 964,
+"typical": {
+"reels": 115
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 113
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 234,
+"subscribers": 28,
+"subscribers_at": "2026-12-24T05:04:20Z",
+"typical": {
+"long": 5,
+"shorts": 12
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3130,
+"media_count": 97,
+"recent_views": 8976,
+"typical": {
+"reels": 256
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2101,
+"typical": {
+"videos": 89
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 6763,
+"subscribers": 80,
+"subscribers_at": "2026-12-24T05:04:20Z",
+"typical": {
+"long": 0
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 137,
+"media_count": 96,
+"recent_views": 5587,
+"typical": {
+"reels": 197
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 43,
+"typical": {
+"videos": 91
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 10590,
+"subscribers": 116,
+"subscribers_at": "2026-12-24T01:34:21Z",
+"typical": {
+"long": 5,
+"shorts": 1072
+}
+}
+},
+"2026-12-24": {
+"_elevenlabs": {
+"first": 3904,
+"first_at": "2026-12-24T08:04:19Z",
+"used": 7076,
+"used_at": "2026-12-25T07:34:20Z"
+},
+"build-it.ar.instagram": {
+"followers": 100,
+"media_count": 199,
+"recent_views": 14009,
+"typical": {
+"reels": 1404
+}
+},
+"build-it.ar.tiktok": {
+"followers": 356,
+"typical": {
+"videos": 5
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 16972,
+"subscribers": 121,
+"subscribers_at": "2026-12-25T07:04:18Z",
+"typical": {
+"long": 2
+}
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 219,
+"recent_views": 5434,
+"typical": {
+"reels": 163
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 278
+}
+},
+"build-it.en.youtube": {
+"recent_views": 8249,
+"subscribers": 83,
+"subscribers_at": "2026-12-25T07:04:18Z",
+"typical": {
+"long": 1,
+"shorts": 939
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 277,
+"media_count": 109,
+"recent_views": 10120,
+"typical": {
+"reels": 780
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 109
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 12796,
+"subscribers": 79,
+"subscribers_at": "2026-12-25T02:34:20Z",
+"typical": {
+"long": 11,
+"shorts": 1249
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 45,
+"media_count": 109,
+"recent_views": 1106,
+"typical": {
+"reels": 115
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 26,
+"typical": {
+"videos": 115
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 218,
+"subscribers": 28,
+"subscribers_at": "2026-12-25T02:34:20Z",
+"typical": {
+"long": 6
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3151,
+"media_count": 100,
+"recent_views": 10310,
+"typical": {
+"reels": 272
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2102,
+"typical": {
+"videos": 90
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 8485,
+"subscribers": 83,
+"subscribers_at": "2026-12-25T02:34:20Z",
+"typical": {
+"long": 0,
+"shorts": 819
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 138,
+"media_count": 99,
+"recent_views": 4497,
+"typical": {
+"reels": 235
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 44,
+"typical": {
+"videos": 76
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 11831,
+"subscribers": 123,
+"subscribers_at": "2026-12-25T07:04:18Z",
+"typical": {
+"long": 5,
+"shorts": 1074
+}
+}
+},
+"2026-12-25": {
+"_elevenlabs": {
+"first": 7076,
+"first_at": "2026-12-25T08:04:18Z",
+"used": 9162,
+"used_at": "2026-12-26T07:34:18Z"
+},
+"build-it.ar.instagram": {
+"followers": 102,
+"media_count": 203,
+"recent_views": 15526,
+"typical": {
+"reels": 1381
+}
+},
+"build-it.ar.tiktok": {
+"followers": 359,
+"typical": {
+"videos": 21
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 17183,
+"subscribers": 124,
+"subscribers_at": "2026-12-26T03:04:20Z",
+"typical": {
+"long": 3,
+"shorts": 1108
+}
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 223,
+"recent_views": 5631,
+"typical": {
+"reels": 427
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 233
+}
+},
+"build-it.en.youtube": {
+"recent_views": 7650,
+"subscribers": 83,
+"subscribers_at": "2026-12-26T03:04:20Z",
+"typical": {
+"long": 1,
+"shorts": 378
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 274,
+"media_count": 112,
+"recent_views": 6854,
+"typical": {
+"reels": 625
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 100
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 15479,
+"subscribers": 94,
+"subscribers_at": "2026-12-26T04:04:29Z",
+"typical": {
+"long": 11,
+"shorts": 1247
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 45,
+"media_count": 110,
+"recent_views": 1209,
+"typical": {
+"reels": 120
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 26,
+"typical": {
+"videos": 108
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 211,
+"subscribers": 28,
+"subscribers_at": "2026-12-26T03:04:20Z",
+"typical": {
+"long": 7,
+"shorts": 3
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3168,
+"media_count": 103,
+"recent_views": 12525,
+"typical": {
+"reels": 1254
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2104,
+"typical": {
+"videos": 99
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 9449,
+"subscribers": 83,
+"subscribers_at": "2026-12-26T04:34:17Z",
+"typical": {
+"long": 0,
+"shorts": 802
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 143,
+"media_count": 102,
+"recent_views": 4246,
+"typical": {
+"reels": 191
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 44,
+"typical": {
+"videos": 92
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 12374,
+"subscribers": 129,
+"subscribers_at": "2026-12-26T03:04:20Z",
+"typical": {
+"long": 6,
+"shorts": 954
+}
+}
+},
+"2026-12-26": {
+"_elevenlabs": {
+"first": 9162,
+"first_at": "2026-12-26T08:04:20Z",
+"used": 11262,
+"used_at": "2026-12-27T07:34:19Z"
+},
+"build-it.ar.instagram": {
+"followers": 102,
+"media_count": 208,
+"recent_views": 14707,
+"typical": {
+"reels": 1373
+}
+},
+"build-it.ar.tiktok": {
+"followers": 359,
+"typical": {
+"videos": 65
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 20003,
+"subscribers": 127,
+"subscribers_at": "2026-12-27T05:34:18Z",
+"typical": {
+"long": 3,
+"shorts": 1112
+}
+},
+"build-it.en.instagram": {
+"followers": 215,
+"media_count": 226,
+"recent_views": 4238,
+"typical": {
+"reels": 141
+}
+},
+"build-it.en.tiktok": {
+"followers": 290,
+"typical": {
+"videos": 227
+}
+},
+"build-it.en.youtube": {
+"recent_views": 5618,
+"subscribers": 83,
+"subscribers_at": "2026-12-27T02:34:22Z",
+"typical": {
+"long": 1,
+"shorts": 525
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 273,
+"media_count": 115,
+"recent_views": 4978,
+"typical": {
+"reels": 368
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 17259,
+"subscribers": 94,
+"subscribers_at": "2026-12-27T05:34:18Z",
+"typical": {
+"long": 11,
+"shorts": 1166
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 46,
+"media_count": 111,
+"recent_views": 1337,
+"typical": {
+"reels": 122
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 109
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 212,
+"subscribers": 28,
+"subscribers_at": "2026-12-27T05:34:18Z",
+"typical": {
+"long": 7
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3170,
+"media_count": 106,
+"recent_views": 12050,
+"typical": {
+"reels": 1278
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2102,
+"typical": {
+"videos": 99
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 12040,
+"subscribers": 86,
+"subscribers_at": "2026-12-27T03:04:35Z",
+"typical": {
+"long": 0,
+"shorts": 955
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 144,
+"media_count": 105,
+"recent_views": 4482,
+"typical": {
+"reels": 194
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 44,
+"typical": {
+"videos": 86
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 12837,
+"subscribers": 132,
+"subscribers_at": "2026-12-27T02:34:22Z",
+"typical": {
+"long": 6,
+"shorts": 948
+}
+}
+},
+"2026-12-27": {
+"_elevenlabs": {
+"first": 11262,
+"first_at": "2026-12-27T08:04:23Z",
+"used": 32384,
+"used_at": "2026-12-28T07:34:21Z"
+},
+"build-it.ar.instagram": {
+"followers": 153,
+"media_count": 215,
+"recent_views": 28299,
+"typical": {
+"reels": 1378
+}
+},
+"build-it.ar.tiktok": {
+"followers": 360,
+"typical": {
+"videos": 180
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 23366,
+"subscribers": 131,
+"subscribers_at": "2026-12-28T03:34:35Z",
+"typical": {
+"long": 3,
+"shorts": 1114
+}
+},
+"build-it.en.instagram": {
+"followers": 214,
+"media_count": 229,
+"recent_views": 3073,
+"typical": {
+"reels": 157
+}
+},
+"build-it.en.tiktok": {
+"followers": 294,
+"typical": {
+"videos": 138
+}
+},
+"build-it.en.youtube": {
+"recent_views": 6030,
+"subscribers": 84,
+"subscribers_at": "2026-12-28T04:09:31Z",
+"typical": {
+"long": 1,
+"shorts": 272
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 273,
+"media_count": 120,
+"recent_views": 4652,
+"typical": {
+"reels": 58
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 29,
+"typical": {
+"videos": 96
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 16646,
+"subscribers": 98,
+"subscribers_at": "2026-12-28T02:34:39Z",
+"typical": {
+"long": 11,
+"shorts": 1180
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 45,
+"media_count": 113,
+"recent_views": 1247,
+"typical": {
+"reels": 126
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 100
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 208,
+"subscribers": 28,
+"subscribers_at": "2026-12-28T05:34:20Z",
+"typical": {
+"long": 7
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3179,
+"media_count": 109,
+"recent_views": 14700,
+"typical": {
+"reels": 1302
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2101,
+"typical": {
+"videos": 85
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 12730,
+"subscribers": 87,
+"subscribers_at": "2026-12-28T04:34:19Z",
+"typical": {
+"long": 0,
+"shorts": 976
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 151,
+"media_count": 108,
+"recent_views": 6719,
+"typical": {
+"reels": 171
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 44,
+"typical": {
+"videos": 52
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 12934,
+"subscribers": 139,
+"subscribers_at": "2026-12-28T05:04:20Z",
+"typical": {
+"long": 6
+}
+}
+},
+"2026-12-28": {
+"_elevenlabs": {
+"first": 32384,
+"first_at": "2026-12-28T08:04:20Z",
+"used": 55597,
+"used_at": "2026-12-29T07:44:44Z"
+},
+"build-it.ar.instagram": {
+"followers": 359,
+"media_count": 218,
+"recent_views": 29111,
+"typical": {
+"reels": 2079
+}
+},
+"build-it.ar.tiktok": {
+"followers": 362,
+"typical": {
+"videos": 227
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 71080,
+"subscribers": 156,
+"subscribers_at": "2026-12-29T07:04:21Z",
+"typical": {
+"long": 3,
+"shorts": 1431
+}
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 234,
+"recent_views": 7113,
+"typical": {
+"reels": 232
+}
+},
+"build-it.en.tiktok": {
+"followers": 294,
+"typical": {
+"videos": 122
+}
+},
+"build-it.en.youtube": {
+"recent_views": 7474,
+"subscribers": 86,
+"subscribers_at": "2026-12-29T03:04:22Z",
+"typical": {
+"long": 1,
+"shorts": 759
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 280,
+"media_count": 124,
+"recent_views": 9362,
+"typical": {
+"reels": 126
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 31,
+"typical": {
+"videos": 96
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 26988,
+"subscribers": 123,
+"subscribers_at": "2026-12-29T05:34:32Z",
+"typical": {
+"long": 11,
+"shorts": 1203
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 46,
+"media_count": 117,
+"recent_views": 666,
+"typical": {
+"reels": 115
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 46
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 66,
+"subscribers": 28,
+"subscribers_at": "2026-12-29T05:34:32Z",
+"typical": {
+"long": 7,
+"shorts": 1
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3178,
+"media_count": 112,
+"recent_views": 12946,
+"typical": {
+"reels": 1285
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2103,
+"typical": {
+"videos": 98
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 11965,
+"subscribers": 92,
+"subscribers_at": "2026-12-29T03:04:22Z",
+"typical": {
+"long": 0,
+"shorts": 822
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 153,
+"media_count": 111,
+"recent_views": 7286,
+"typical": {
+"reels": 171
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 45,
+"typical": {
+"videos": 38
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 13392,
+"subscribers": 143,
+"subscribers_at": "2026-12-29T05:34:32Z",
+"typical": {
+"long": 6,
+"shorts": 1008
+}
+}
+},
+"2026-12-29": {
+"_elevenlabs": {
+"first": 55597,
+"first_at": "2026-12-29T08:04:43Z",
+"used": 66885,
+"used_at": "2026-12-30T07:34:21Z"
+},
+"build-it.ar.instagram": {
+"followers": 360,
+"media_count": 222,
+"recent_views": 29235,
+"typical": {
+"reels": 2749
+}
+},
+"build-it.ar.tiktok": {
+"followers": 362,
+"typical": {
+"videos": 259
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 124742,
+"subscribers": 175,
+"subscribers_at": "2026-12-30T02:34:18Z",
+"typical": {
+"long": 9,
+"shorts": 5813
+}
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 239,
+"recent_views": 8191,
+"typical": {
+"reels": 577
+}
+},
+"build-it.en.tiktok": {
+"followers": 295,
+"typical": {
+"videos": 145
+}
+},
+"build-it.en.youtube": {
+"recent_views": 8952,
+"subscribers": 89,
+"subscribers_at": "2026-12-30T02:34:18Z",
+"typical": {
+"long": 1,
+"shorts": 899
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 278,
+"media_count": 128,
+"recent_views": 13691,
+"typical": {
+"reels": 1365
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 33,
+"typical": {
+"videos": 101
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 31404,
+"subscribers": 126,
+"subscribers_at": "2026-12-30T02:34:18Z",
+"typical": {
+"long": 16,
+"shorts": 1535
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 46,
+"media_count": 121,
+"recent_views": 463,
+"typical": {
+"reels": 6
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 22
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 13,
+"subscribers": 28,
+"subscribers_at": "2026-12-30T02:34:18Z",
+"typical": {
+"long": 6,
+"shorts": 1
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3178,
+"media_count": 115,
+"recent_views": 11917,
+"typical": {
+"reels": 1259
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2104,
+"typical": {
+"videos": 85
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 11720,
+"subscribers": 94,
+"subscribers_at": "2026-12-30T05:04:18Z",
+"typical": {
+"long": 0,
+"shorts": 804
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 153,
+"media_count": 114,
+"recent_views": 6406,
+"typical": {
+"reels": 173
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 46,
+"typical": {
+"videos": 43
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 13081,
+"subscribers": 152,
+"subscribers_at": "2026-12-30T02:34:18Z",
+"typical": {
+"long": 7,
+"shorts": 1006
+}
+}
+},
+"2026-12-30": {
+"_elevenlabs": {
+"first": 66885,
+"first_at": "2026-12-30T08:04:18Z",
+"used": 84787,
+"used_at": "2026-12-31T07:34:22Z"
+},
+"build-it.ar.instagram": {
+"followers": 360,
+"media_count": 225,
+"recent_views": 16384,
+"typical": {
+"reels": 1822
+}
+},
+"build-it.ar.tiktok": {
+"followers": 365,
+"typical": {
+"videos": 245
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 133220,
+"subscribers": 183,
+"subscribers_at": "2026-12-31T03:34:17Z",
+"typical": {
+"long": 16,
+"shorts": 11446
+}
+},
+"build-it.en.instagram": {
+"followers": 216,
+"media_count": 242,
+"recent_views": 6121,
+"typical": {
+"reels": 504
+}
+},
+"build-it.en.tiktok": {
+"followers": 296,
+"typical": {
+"videos": 138
+}
+},
+"build-it.en.youtube": {
+"recent_views": 8450,
+"subscribers": 88,
+"subscribers_at": "2026-12-31T02:04:20Z",
+"typical": {
+"long": 1,
+"shorts": 1004
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 277,
+"media_count": 132,
+"recent_views": 13948,
+"typical": {
+"reels": 1381
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 33,
+"typical": {
+"videos": 104
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 29162,
+"subscribers": 130,
+"subscribers_at": "2026-12-31T03:04:17Z",
+"typical": {
+"long": 21
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 46,
+"media_count": 125,
+"recent_views": 650,
+"typical": {
+"reels": 6
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 23
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 25,
+"subscribers": 28,
+"subscribers_at": "2026-12-31T03:04:17Z",
+"typical": {
+"long": 7,
+"shorts": 1
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3179,
+"media_count": 118,
+"recent_views": 11528,
+"typical": {
+"reels": 1258
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2104,
+"typical": {
+"videos": 85
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 9167,
+"subscribers": 94,
+"subscribers_at": "2026-12-31T05:34:19Z",
+"typical": {
+"long": 0
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 157,
+"media_count": 117,
+"recent_views": 5434,
+"typical": {
+"reels": 194
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 46,
+"typical": {
+"videos": 63
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 12577,
+"subscribers": 155,
+"subscribers_at": "2026-12-31T02:34:38Z",
+"typical": {
+"long": 7
+}
+}
+},
+"2026-12-31": {
+"_elevenlabs": {
+"first": 84787,
+"first_at": "2026-12-31T08:04:25Z",
+"used": 98714,
+"used_at": "2027-01-01T07:34:18Z"
+},
+"build-it.ar.instagram": {
+"followers": 360,
+"media_count": 230,
+"recent_views": 15751,
+"typical": {
+"reels": 1503
+}
+},
+"build-it.ar.tiktok": {
+"followers": 368,
+"typical": {
+"videos": 245
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 113757,
+"subscribers": 190,
+"subscribers_at": "2027-01-01T05:34:15Z",
+"typical": {
+"long": 23,
+"shorts": 5702
+}
+},
+"build-it.en.instagram": {
+"followers": 219,
+"media_count": 247,
+"recent_views": 4535,
+"typical": {
+"reels": 196
+}
+},
+"build-it.en.tiktok": {
+"followers": 296,
+"typical": {
+"videos": 122
+}
+},
+"build-it.en.youtube": {
+"recent_views": 6987,
+"subscribers": 88,
+"subscribers_at": "2027-01-01T03:04:16Z",
+"typical": {
+"long": 1,
+"shorts": 919
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 280,
+"media_count": 136,
+"recent_views": 12138,
+"typical": {
+"reels": 1500
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 32,
+"typical": {
+"videos": 99
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 12861,
+"subscribers": 132,
+"subscribers_at": "2027-01-01T03:04:16Z",
+"typical": {
+"long": 41,
+"shorts": 1531
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 47,
+"media_count": 129,
+"recent_views": 1066,
+"typical": {
+"reels": 71
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 6
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 34,
+"subscribers": 28,
+"subscribers_at": "2027-01-01T03:04:16Z",
+"typical": {
+"long": 7,
+"shorts": 0
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3174,
+"media_count": 121,
+"recent_views": 9960,
+"typical": {
+"reels": 952
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2103,
+"typical": {
+"videos": 88
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 6695,
+"subscribers": 94,
+"subscribers_at": "2027-01-01T03:04:16Z",
+"typical": {
+"long": 0,
+"shorts": 600
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 158,
+"media_count": 120,
+"recent_views": 2813,
+"typical": {
+"reels": 161
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 51,
+"typical": {
+"videos": 73
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 9638,
+"subscribers": 156,
+"subscribers_at": "2027-01-01T03:34:17Z",
+"typical": {
+"long": 7,
+"shorts": 935
+}
+}
+},
+"2027-01-01": {
+"_alerts": {
+"dark-told-me/ar.instagram/empty_queue": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T20:04:14Z"
+},
+"dark-told-me/ar.tiktok/empty_queue": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T20:34:15Z"
+},
+"yallah-say/ma.instagram/empty_queue": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T18:35:06Z"
+},
+"yallah-say/ma.tiktok/pace_short": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T18:35:06Z"
+},
+"yallah-say/ma.youtube/reach_shorts": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T08:04:14Z"
+},
+"yallah-say/pa.instagram/empty_queue": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T19:04:14Z"
+},
+"yallah-say/pa.tiktok/empty_queue": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T19:34:12Z"
+},
+"yallah-say/pa.youtube/reach_shorts": {
+"seen": "2027-01-01T20:34:15Z",
+"since": "2027-01-01T16:04:14Z"
+}
+},
+"_elevenlabs": {
+"first": 98714,
+"first_at": "2027-01-01T08:04:14Z",
+"used": 110912,
+"used_at": "2027-01-01T20:34:15Z"
+},
+"_tiktok": {
+"congratsengineer": {
+"followers": 296,
+"likes": 2522,
+"seen_at": "2027-01-01T20:34:15Z",
+"videos": [
+{
+"at": "2027-01-01T18:30:44Z",
+"id": "7725908480783060238",
+"title": "One head scratch at an auction and you own a wreck 🚗 What would you do? Follow f",
+"views": 1
+},
+{
+"at": "2027-01-01T16:02:10Z",
+"id": "7725870194546969870",
+"title": "You waved at a friend and the waiter brought the whole bill 👋 Has this happened ",
+"views": 1
+},
+{
+"at": "2027-01-01T01:02:26Z",
+"id": "7725638336626347277",
+"title": "He was only reading a sign. You stood behind him anyway. Follow for the next one",
+"views": 140
+},
+{
+"at": "2026-12-31T23:29:33Z",
+"id": "7725614401918749965",
+"title": "It's just gonna ask you a quick question 💳 What do you press? Follow for the nex",
+"views": 311
+},
+{
+"at": "2026-12-31T21:02:45Z",
+"id": "7725576570114493726",
+"title": "The nurse called someone else and you said here 🙋 What do you do now? #funny #aw",
+"views": 126
+},
+{
+"at": "2026-12-31T18:31:30Z",
+"id": "7725537592325721357",
+"title": "The door opens for everyone except you 🚪 Has this happened to you? Follow for th",
+"views": 102
+},
+{
+"at": "2026-12-31T16:03:14Z",
+"id": "7725499387375357197",
+"title": "One hand in your hair and now you are in a taxi 🚕 Would you just ride? Follow fo",
+"views": 92
+},
+{
+"at": "2026-12-31T01:02:03Z",
+"id": "7725267151354891533",
+"title": "The speech was not over. You clapped anyway. Very hard. Follow for the next one.",
+"views": 134
+},
+{
+"at": "2026-12-30T21:02:55Z",
+"id": "7725205528502160654",
+"title": "Silent waiting room. Your video. Full volume 📢 What do you do? #funny #awkward #",
+"views": 82
+},
+{
+"at": "2026-12-30T18:31:07Z",
+"id": "7725166410615295246",
+"title": "He is back with two coffees and you are in his chair ☕ Do you get up? Follow for",
+"views": 110
+},
+{
+"at": "2025-10-26T02:40:26Z",
+"id": "7565354793754821646"
+}
+]
+},
+"kef.tenbeni": {
+"followers": 369,
+"likes": 1263,
+"seen_at": "2027-01-01T20:34:15Z",
+"videos": [
+{
+"at": "2027-01-01T13:04:47Z",
+"id": "7725824486175460621",
+"title": "واحد مسك لك الباب وإنت لسا بعيد.. تهرول؟ 🚪 #مواقف #احراج #ضحك #ثلاثي_الابعاد",
+"views": 0
+},
+{
+"at": "2027-01-01T11:00:41Z",
+"id": "7725792504901029133",
+"title": "رديت على «وحشتني» وطلع يكلم أمه 📞 وش تسوي؟ تابعنا عشان الموقف الجاي. #مواقف #احر",
+"views": 0
+},
+{
+"at": "2027-01-01T08:00:47Z",
+"id": "7725746145389006111",
+"title": "حكّة وحدة بالمزاد وصارت الخردة لك 🚗 وش تسوي؟ تابعنا عشان الموقف الجاي. #مواقف #ا",
+"views": 257
+},
+{
+"at": "2027-01-01T05:00:26Z",
+"id": "7725699667593284877",
+"title": "أشّرت لخويك وجاك حساب السفرة كلها 👋 صارت لك؟ تابعنا عشان الموقف الجاي. #مواقف #ا",
+"views": 137
+},
+{
+"at": "2027-01-01T03:03:01Z",
+"id": "7725669408529534221",
+"title": "ركبت سيارة مو سيارتك؟ 🚗 وش تسوي؟ تابعنا عشان الموقف الجاي. #مواقف #احراج #ضحك #ث",
+"views": 303
+},
+{
+"at": "2026-12-31T13:49:23Z",
+"id": "7725464891775044877",
+"title": "وإنت مين فيهم؟ اللي يحلف يدفع ولا اللي يستنى غيره 🧾 تابعنا عشان الموقف الجاي. #م",
+"views": 444
+},
+{
+"at": "2026-12-31T11:01:13Z",
+"id": "7725421556033211662",
+"title": "نادت على غيرك وإنت قلت نعم 🙋 وش تسوي؟ #مواقف #احراج #ضحك #ثلاثي_الابعاد",
+"views": 203
+},
+{
+"at": "2026-12-31T08:01:00Z",
+"id": "7725375113717124365",
+"title": "الباب يفتح للكل إلا إنت 🚪 صارت لك؟ تابعنا عشان الموقف الجاي. #مواقف #احراج #ضحك ",
+"views": 287
+},
+{
+"at": "2026-12-31T05:00:19Z",
+"id": "7725328552572226830",
+"title": "عدّلت شماغك وصرت راكب تكسي 🚕 تنزل ولا تكمّل؟ تابعنا عشان الموقف الجاي. #مواقف #ا",
+"views": 257
+},
+{
+"at": "2026-12-30T11:02:15Z",
+"id": "7725050736425323790",
+"title": "صالة هادية والفيديو على الآخر 📢 وش تسوي؟ #مواقف #احراج #ضحك #ثلاثي_الابعاد",
+"views": 203
+},
+{
+"at": "2026-10-11T07:20:33Z",
+"id": "7695306790200214542"
+}
+]
+},
+"thedarktoldme": {
+"followers": 25,
+"likes": 309,
+"seen_at": "2027-01-01T20:34:15Z",
+"videos": [
+{
+"at": "2027-01-01T18:12:36Z",
+"id": "7725903807116266765",
+"title": "Why is the monster scared of my mom? Comment what you think 👇 #horror #scarystor",
+"views": 79
+},
+{
+"at": "2027-01-01T01:05:34Z",
+"id": "7725639145212677390",
+"title": "Why is our neighbour on the news AND in our kitchen? (full story) Comment what y",
+"views": 0
+},
+{
+"at": "2027-01-01T00:07:20Z",
+"id": "7725624138399812878",
+"title": "Why is the TV talking to us? Comment what you think 👇 #horror #scarystories #fun",
+"views": 0
+},
+{
+"at": "2026-12-31T21:05:50Z",
+"id": "7725577365618806030",
+"title": "Why is he wearing Dad's pyjamas? Comment what you think 👇 #horror #scarystories ",
+"views": 84
+},
+{
+"at": "2026-12-31T18:12:15Z",
+"id": "7725532630996782350",
+"title": "Why is our neighbour on the news AND in our kitchen? Comment what you think 👇 #h",
+"views": 1
+},
+{
+"at": "2026-12-31T01:05:06Z",
+"id": "7725267939447901453",
+"title": "In our building, never answer the second knock. Full story. Comment what you thi",
+"views": 37
+},
+{
+"at": "2026-12-31T00:06:48Z",
+"id": "7725252914964417806",
+"title": "Only the real dad knows this. Comment what you think 👇 #horror #scarystories #fu",
+"views": 8
+},
+{
+"at": "2026-12-30T21:05:55Z",
+"id": "7725206300975533325",
+"title": "Two dads, one candle. Comment what you think 👇 #horror #scarystories #funny #ani",
+"views": 2
+},
+{
+"at": "2026-12-30T18:12:29Z",
+"id": "7725161607197625614",
+"title": "In our building, never answer the second knock. Comment what you think 👇 #horror",
+"views": 5
+},
+{
+"at": "2026-12-30T01:05:33Z",
+"id": "7724896967171624206",
+"title": "The floor we don't have. Full story. Comment what you think 👇 #horror #scarystor",
+"views": 30
+},
+{
+"at": "2026-11-22T04:02:09Z",
+"id": "7710841241566725133"
+}
+]
+},
+"thedarktoldmear": {
+"followers": 32,
+"likes": 323,
+"seen_at": "2027-01-01T20:34:15Z",
+"videos": [
+{
+"at": "2027-01-01T20:07:12Z",
+"id": "7725933341047868686",
+"title": "ليش العفريت خايف من أمي؟ القصة كاملة. اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميد",
+"views": 21
+},
+{
+"at": "2027-01-01T19:08:01Z",
+"id": "7725918088184499470",
+"title": "ليش أمي ما عم تخليه يروح؟ اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قصص",
+"views": 84
+},
+{
+"at": "2027-01-01T17:15:13Z",
+"id": "7725889020823178509",
+"title": "ليش العفريت عم يجلي؟ اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قصص",
+"views": 90
+},
+{
+"at": "2027-01-01T15:10:31Z",
+"id": "7725856885139655950",
+"title": "ليش العفريت خايف من أمي؟ اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قصص",
+"views": 104
+},
+{
+"at": "2026-12-31T20:07:09Z",
+"id": "7725562241432440078",
+"title": "ليش جارنا بالأخبار وهو بمطبخنا؟ القصة كاملة. اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا",
+"views": 85
+},
+{
+"at": "2026-12-31T19:08:15Z",
+"id": "7725547062422408462",
+"title": "ليش التلفزيون عم يحكي معنا؟ اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قصص",
+"views": 87
+},
+{
+"at": "2026-12-31T17:15:42Z",
+"id": "7725518061217877262",
+"title": "ليش لابس بيجامة أبوي؟ اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قصص",
+"views": 91
+},
+{
+"at": "2026-12-31T15:12:37Z",
+"id": "7725486341869309198",
+"title": "ليش جارنا بالأخبار وهو بمطبخنا؟ اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قص",
+"views": 104
+},
+{
+"at": "2026-12-30T20:08:09Z",
+"id": "7725191415495544078",
+"title": "ببنايتنا لا تفتح للدقّة التانية. القصة كاملة. اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوري",
+"views": 167
+},
+{
+"at": "2026-12-30T19:08:40Z",
+"id": "7725176086396538126",
+"title": "سؤال ما بيعرفه إلا الأصلي. اكتبوا رأيكم 👇 #رعب #قصص_رعب #سوريا #كوميديا #قصص",
+"views": 89
+},
+{
+"at": "2026-11-22T04:08:03Z",
+"id": "7710842762723066911"
+}
+]
+},
+"yallah.say": {
+"followers": 2104,
+"likes": 3231,
+"seen_at": "2027-01-01T20:34:15Z",
+"videos": [
+{
+"at": "2027-01-01T07:03:29Z",
+"id": "7725731377043328270",
+"title": "💧 كيفاش تقول «ممكن شوية د الما؟» بالإنجليزية؟ #24 Can I have some water, please?",
+"views": 101
+},
+{
+"at": "2026-12-31T21:31:26Z",
+"id": "7725583962332073229",
+"title": "🍳 كيفاش تقول «الفطور داخل فالثمن؟» بالإنجليزية؟ #30 Is breakfast included? = واش",
+"views": 96
+},
+{
+"at": "2026-12-31T07:03:30Z",
+"id": "7725360297917091086",
+"title": "🛏️ كيفاش تقول «واش عندكم غرفة خاوية لليلة؟» بالإنجليزية؟ #15 Do you have a room ",
+"views": 58
+},
+{
+"at": "2026-12-30T07:03:35Z",
+"id": "7724989232753708301",
+"title": "📏 كيفاش تقول «واش عندكم قياس كبر؟» بالإنجليزية؟ #21 Do you have a bigger size? =",
+"views": 85
+},
+{
+"at": "2026-12-27T21:31:38Z",
+"id": "7724099674143034637",
+"title": "📸 كيفاش تقول «واش ممكن تصورنا؟» بالإنجليزية؟ #18 Can you take a photo of us, ple",
+"views": 74
+},
+{
+"at": "2026-12-25T21:32:11Z",
+"id": "7723357643225500941",
+"title": "📱 كيفاش تقول «فين نشري كارط سيم» بالإنجليزية؟ #12 Where can I buy a SIM card? = ",
+"views": 101
+},
+{
+"at": "2026-12-24T21:30:33Z",
+"id": "7722986138780142862",
+"title": "🗣️ كيفاش تقول «هضر بشوية» بالإنجليزية؟ #9 Can you speak more slowly, please? = و",
+"views": 194
+},
+{
+"at": "2026-12-21T21:31:37Z",
+"id": "7721873157711219982",
+"title": "🗺️ كيفاش تقول «تلفت، عاوني» بالإنجليزية؟ #3 I'm lost, can you help me, please? =",
+"views": 236
+},
+{
+"at": "2026-12-20T21:31:52Z",
+"id": "7721502136684547342",
+"title": "الدرس 90 🏠 Visit فيها V ماشي F! كيفاش؟ الكلمة الصعيبة: Visit = زيارة بقا حتى للآ",
+"views": 13
+},
+{
+"at": "2026-12-19T21:31:24Z",
+"id": "7721130933381860621",
+"title": "الدرس 87 💯 Very فيها V ماشي F! كيفاش؟ الكلمة الصعيبة: Very = بزاف بقا حتى للآخر ",
+"views": 98
+},
+{
+"at": "2026-11-23T14:33:02Z",
+"id": "7711374902502165774",
+"title": "الدرس 7 😋 كيفاش تقول راك جيعان بالإنجليزية؟ الكلمة الصعيبة ديال اليوم: Vegetable",
+"views": 52600
+},
+{
+"at": "2026-11-22T06:59:16Z",
+"id": "7710886883647065358",
+"title": "الدرس 2 🤝 كيفاش تعرّف براسك بالإنجليزية؟ Metcharfin = Nice to meet you الكلمة ال",
+"views": 19000
+}
+]
+},
+"yallahsaypa": {
+"followers": 52,
+"likes": 113,
+"seen_at": "2027-01-01T20:34:15Z",
+"videos": [
+{
+"at": "2027-01-01T19:08:05Z",
+"id": "7725918106681347342",
+"title": "💵 كيف بتحكي «ترجّعولي مصاري؟» بالإنجليزي؟ #33 Can I get a refund? = ممكن ترجّعول",
+"views": 74
+},
+{
+"at": "2027-01-01T16:10:19Z",
+"id": "7725872294828051725",
+"title": "⏰ ذكّرني بكرا؟ لا تحكي remember me ❌ #32 Remind me tomorrow. = ذكّرني بكرا لو سم",
+"views": 32
+},
+{
+"at": "2027-01-01T11:31:48Z",
+"id": "7725800524641062158",
+"title": "🔁 كيف بتحكي «ممكن تعيد؟» بالإنجليزي؟ #31 Can you repeat that, please? = ممكن تعي",
+"views": 46
+},
+{
+"at": "2026-12-31T19:07:58Z",
+"id": "7725546989802360078",
+"title": "🍳 كيف بتحكي «الفطور محسوب؟» بالإنجليزي؟ #30 Is breakfast included? = الفطور محسو",
+"views": 66
+},
+{
+"at": "2026-12-31T16:11:37Z",
+"id": "7725501546389114126",
+"title": "🤝 أنا موافق؟ لا تحكي I'm agree ❌ #29 I agree. = أنا موافق معك. ابعتها لصاحبك! ال",
+"views": 238
+},
+{
+"at": "2026-12-31T11:31:50Z",
+"id": "7725429447880477965",
+"title": "🩺 كيف بتحكي «بدي دكتور» بالإنجليزي؟ #28 I need a doctor. = بدي دكتور لو سمحت. تا",
+"views": 50
+},
+{
+"at": "2026-12-30T19:08:43Z",
+"id": "7725176099067415822",
+"title": "🔌 كيف بتحكي «وين أشحن تلفوني؟» بالإنجليزي؟ #27 Where can I charge my phone? = وي",
+"views": 48
+},
+{
+"at": "2026-12-30T16:10:19Z",
+"id": "7725130126714768653",
+"title": "🕙 كيف بتحكي «أيمتى بتسكّروا؟» بالإنجليزي؟ #26 What time do you close? = أيمتى بت",
+"views": 70
+},
+{
+"at": "2026-12-30T11:32:24Z",
+"id": "7725058507094985997",
+"title": "💸 سلّفني عشرين شيكل؟ لا تحكي borrow me ❌ #25 Can you lend me twenty? = سلّفني عش",
+"views": 77
+},
+{
+"at": "2026-12-29T19:07:46Z",
+"id": "7724804771139439885",
+"title": "💧 كيف بتحكي «ممكن شوية مي؟» بالإنجليزي؟ #24 Can I have some water, please? = ممك",
+"views": 100
+},
+{
+"at": "2026-11-19T05:21:57Z",
+"id": "7709748551124059149"
+}
+]
+}
+},
+"build-it.ar.instagram": {
+"followers": 361,
+"media_count": 232,
+"recent_views": 15991,
+"typical": {
+"reels": 1539
+}
+},
+"build-it.ar.tiktok": {
+"followers": 369,
+"typical": {
+"videos": 230
+}
+},
+"build-it.ar.youtube": {
+"recent_views": 58614,
+"subscribers": 205,
+"subscribers_at": "2027-01-01T20:34:15Z",
+"typical": {
+"long": 29,
+"shorts": 5017
+}
+},
+"build-it.en.instagram": {
+"followers": 219,
+"media_count": 249,
+"recent_views": 4336,
+"typical": {
+"reels": 183
+}
+},
+"build-it.en.tiktok": {
+"followers": 296,
+"typical": {
+"videos": 110
+}
+},
+"build-it.en.youtube": {
+"recent_views": 5363,
+"subscribers": 88,
+"subscribers_at": "2027-01-01T20:34:15Z",
+"typical": {
+"long": 1,
+"shorts": 916
+}
+},
+"dark-told-me.ar.instagram": {
+"followers": 280,
+"media_count": 140,
+"recent_views": 12308,
+"typical": {
+"reels": 1305
+}
+},
+"dark-told-me.ar.tiktok": {
+"followers": 32,
+"typical": {
+"videos": 90
+}
+},
+"dark-told-me.ar.youtube": {
+"recent_views": 7015,
+"subscribers": 133,
+"subscribers_at": "2027-01-01T20:34:15Z",
+"typical": {
+"long": 30,
+"shorts": 919
+}
+},
+"dark-told-me.en.instagram": {
+"followers": 47,
+"media_count": 130,
+"recent_views": 1195,
+"typical": {
+"reels": 113
+}
+},
+"dark-told-me.en.tiktok": {
+"followers": 25,
+"typical": {
+"videos": 5
+}
+},
+"dark-told-me.en.youtube": {
+"recent_views": 39,
+"subscribers": 28,
+"subscribers_at": "2027-01-01T20:34:15Z",
+"typical": {
+"long": 7,
+"shorts": 0
+}
+},
+"yallah-say.ma.instagram": {
+"followers": 3179,
+"media_count": 124,
+"recent_views": 10076,
+"typical": {
+"reels": 813
+}
+},
+"yallah-say.ma.tiktok": {
+"followers": 2104,
+"typical": {
+"videos": 97
+}
+},
+"yallah-say.ma.youtube": {
+"recent_views": 4979,
+"subscribers": 94,
+"subscribers_at": "2027-01-01T20:34:15Z",
+"typical": {
+"long": 0,
+"shorts": 216
+}
+},
+"yallah-say.pa.instagram": {
+"followers": 159,
+"media_count": 123,
+"recent_views": 2990,
+"typical": {
+"reels": 168
+}
+},
+"yallah-say.pa.tiktok": {
+"followers": 52,
+"typical": {
+"videos": 66
+}
+},
+"yallah-say.pa.youtube": {
+"recent_views": 6566,
+"subscribers": 156,
+"subscribers_at": "2027-01-01T20:34:15Z",
+"typical": {
+"long": 8,
+"shorts": 373
+}
+}
+}
+}
