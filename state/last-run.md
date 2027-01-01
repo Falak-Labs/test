@@ -1,4 +1,4 @@
-# Last posting run 2026-12-31T20:42:49+00:00
+# Last posting run 2027-01-01T00:18:32+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -512,23 +512,13 @@
 - ep260-billfight ar.youtube: on hold in posts/ep260-billfight.yml
 - ep261-tipscreen en.youtube: on hold in posts/ep261-tipscreen.yml
 - ep262-wavebill en.youtube: on hold in posts/ep262-wavebill.yml
-- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
--   note: GitHub Pages is not serving media/ep262-wavebill-en.mp4; using the raw GitHub link
-- ep262-wavebill en.tiktok: scheduled (Fri 01 Jan 16:00 UTC) id 6b36bf3d57624d7ef7649b83, with the AI label
 - ep262-wavebill ar.youtube: on hold in posts/ep262-wavebill.yml
-- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
-- ep262-wavebill ar.tiktok: scheduled (Fri 01 Jan 05:00 UTC) id 6b36bf8fbb0f54f22d13b7cf, with the AI label
 - ep263-auction en.youtube: on hold in posts/ep263-auction.yml
-- ep263-auction en.tiktok: scheduled (Fri 01 Jan 18:30 UTC) id 6b36bf917dc5efb273df8edb, with the AI label
 - ep263-auction ar.youtube: on hold in posts/ep263-auction.yml
-- ep263-auction ar.tiktok: scheduled (Fri 01 Jan 08:00 UTC) id 6b36bf92bb0f54f22d13b8c4, with the AI label
 - ep264-loveyou en.youtube: on hold in posts/ep264-loveyou.yml
-- ep264-loveyou en.tiktok: scheduled (Fri 01 Jan 21:00 UTC) id 6b36bf94e2ea5b48367f660e, with the AI label
 - ep264-loveyou ar.youtube: on hold in posts/ep264-loveyou.yml
-- ep264-loveyou ar.tiktok: scheduled (Fri 01 Jan 11:00 UTC) id 6b36bf955871fb99d511bcca, with the AI label
 - ep265-lastpiece en.youtube: on hold in posts/ep265-lastpiece.yml
-- ep265-lastpiece en.tiktok: scheduled (Sat 02 Jan 01:00 UTC) id 6b36bf98897ea29066460734, with the AI label
 - ep265-lastpiece ar.youtube: on hold in posts/ep265-lastpiece.yml
 - ep265-lastpiece ar.tiktok: on hold in posts/ep265-lastpiece.yml
-- en: 6 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
-- ar: 5 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- en: nothing to hand over in this run, no Buffer API request
+- ar: nothing to hand over in this run, no Buffer API request
