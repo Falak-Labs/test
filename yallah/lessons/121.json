@@ -1,0 +1,128 @@
+{
+ "kind": "situation",
+ "title": "Can you repeat that",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 31
+ },
+ "word": {
+  "full": "Can you repeat that, please?",
+  "parts": [
+   "Can you",
+   "repeat that,",
+   "please?"
+  ]
+ },
+ "en": [
+  [
+   "Can you repeat that, please?",
+   "A",
+   "fe:raise",
+   {
+    "tts": "Can you... repeat that... please?"
+   }
+  ],
+  [
+   "Can you repeat that, please?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Can you repeat that, please?",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Repeat what?",
+   "L",
+   "fe:raise",
+   {}
+  ],
+  [
+   "Sure, I'll say it slowly.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Ma fhemtich chi haja? Kifach tsewwel?",
+    "ما فْهَمْتيشْ شي حاجة؟ كِيفَاش تْسَوّل؟",
+    "Didn't understand something? How do you ask?"
+   ]
+  ],
+  "board": [
+   "تقدر تعاود؟",
+   "Can you repeat that, please?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "تقدر تعاود عافاك؟",
+  "title": "كيفاش تقول «تقدر تعاود؟» بالإنجليزية؟ #31 🇲🇦",
+  "o1": "الجّاية رقم تنين وتلاتين: فَكّرني غَدّا! تابْعنا!",
+  "endQ": "الجاية #32: فكّرني غدا"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ma fhimt el-7aki? Kif btis2al?",
+    "ما فْهِمْت الحَكي؟ كيف بتِسْأَل؟",
+    "Didn't catch that? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ممكن تعيد؟",
+   "Can you repeat that, please?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن تعيد لو سمحت؟",
+  "title": "كيف بتحكي «ممكن تعيد؟» بالإنجليزي؟ #31 🇵🇸",
+  "o1": "الجّاية رقم تنين وتلاتين: ذَكّرني بُكْرا! تابعونا!",
+  "endQ": "الجاية #32: ذكّرني بكرا"
+ }
+}

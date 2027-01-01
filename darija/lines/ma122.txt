@@ -1,0 +1,9 @@
+# Yallah Say, episode 122 (ma): five phrases, quiz, hard word (Remind me tomorrow.) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | بْغيتي يْفَكْروكْ؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها! remind يعني فَكَّر.
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم تلاتة وتلاتين: تْرَجّعو ليا فْلوسي؟ تابْعنا!
