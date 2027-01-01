@@ -250,3 +250,12 @@ Channels: Yallah Say MA @YallahSayMa (UC_c7QhlukkSAR-qHKeSvkPA), Yallah Say PS @
 - Morocco (Yallah Say 🇲🇦, UC_c7QhlukkSAR-qHKeSvkPA): ma-118 QYRxun5O590 (Dec 31 5:00 AM PT), ma-119 XgQMvXqvEOU (10:30 AM), ma-120 PjDS_o5cTFU (1:30 PM).
 - Palestine (Yallah Say 🇵🇸, UCXJLd8EVa_XOLnQwnfxtoxw): pa-118 nrTrSH8zzvc (Dec 31 3:30 AM PT), pa-119 yE4mzRs7h50 (8:00 AM), pa-120 B-jC9Zctank (11:00 AM).
 - Chrome drew no frames. The upload window sat at "Creating link..." until the Studio page was also told it is hidden (document.visibilityState = 'hidden' + a visibilitychange event) before desk_fast ran.
+
+## Day 41 — Fri Jan 1 2027 (series #31-#33: repeat that, remind me tomorrow [trap], refund)
+Uploaded Thu Dec 31 evening PT with youtube/desk_fast.js (sheet_d41.json). Times PT on Jan 1.
+| | #31 | #32 | #33 |
+|---|---|---|---|
+| ma | nZePB20LlRA 5:00 AM | KLsGcd_sZr8 10:30 AM | c2lsCgB-eHk 1:30 PM |
+| pa | v0rIeMqK-0A 3:30 AM | 3JtbhSoreDk 8:00 AM | GqKMj5NtoAI 11:00 AM |
+
+ma c2lsCgB-eHk first landed at 12:00 AM; fixed on the edit page to 1:30 PM (checked, scheduledTimeSeconds 1798839000).
