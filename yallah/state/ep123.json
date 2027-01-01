@@ -26,6 +26,15 @@
    "dueAt": "2027-01-01T19:02:08.000Z",
    "planned": "2027-01-01T21:00:00+02:00",
    "created": "2027-01-01T01:50:13+00:00"
+  },
+  "pa.instagram": {
+   "id": "18136628327303351",
+   "service": "instagram",
+   "via": "meta-api",
+   "link": "https://www.instagram.com/reel/DhqgOF2Rz5h/",
+   "planned": "2027-01-01T21:00:00+02:00",
+   "created": "2027-01-01T19:00:15+00:00",
+   "status": "published"
   }
  }
 }
