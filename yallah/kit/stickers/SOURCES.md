@@ -11,6 +11,7 @@ Microsoft Fluent Emoji, MIT licence (LICENSE-FluentEmoji.txt), from github.com/m
 | book | assets/Open book/3D/open_book_3d.png |
 | boy | assets/Boy/Default/3D/boy_3d_default.png |
 | bulb | assets/Light bulb/3D/light_bulb_3d.png |
+| bus | assets/Bus/3D/bus_3d.png |
 | cake | assets/Birthday cake/3D/birthday_cake_3d.png |
 | calendar | assets/Calendar/3D/calendar_3d.png |
 | chair | assets/Chair/3D/chair_3d.png |
@@ -33,11 +34,14 @@ Microsoft Fluent Emoji, MIT licence (LICENSE-FluentEmoji.txt), from github.com/m
 | man | assets/Man/Default/3D/man_3d_default.png |
 | mic | assets/Microphone/3D/microphone_3d.png |
 | mirror | assets/Mirror/3D/mirror_3d.png |
+| money | assets/Dollar banknote/3D/dollar_banknote_3d.png |
 | moon | assets/Crescent moon/3D/crescent_moon_3d.png |
 | music | assets/Musical notes/3D/musical_notes_3d.png |
 | party | assets/Party popper/3D/party_popper_3d.png |
 | passport | assets/Passport control/3D/passport_control_3d.png |
+| peanuts | assets/Peanuts/3D/peanuts_3d.png |
 | pencil | assets/Pencil/3D/pencil_3d.png |
+| phone | assets/Mobile phone/3D/mobile_phone_3d.png |
 | pill | assets/Pill/3D/pill_3d.png |
 | pinch | assets/Pinching hand/Default/3D/pinching_hand_3d_default.png |
 | plate | assets/Fork and knife with plate/3D/fork_and_knife_with_plate_3d.png |
@@ -53,6 +57,7 @@ Microsoft Fluent Emoji, MIT licence (LICENSE-FluentEmoji.txt), from github.com/m
 | star | assets/Star/3D/star_3d.png |
 | stop | assets/Stop sign/3D/stop_sign_3d.png |
 | sun | assets/Sun/3D/sun_3d.png |
+| taxi | assets/Taxi/3D/taxi_3d.png |
 | tea | assets/Teacup without handle/3D/teacup_without_handle_3d.png |
 | thermo | assets/Thermometer/3D/thermometer_3d.png |
 | thumbs_up | assets/Thumbs up/Default/3D/thumbs_up_3d_default.png |
