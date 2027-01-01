@@ -1,0 +1,130 @@
+{
+ "kind": "situation",
+ "title": "Remind me tomorrow",
+ "open": "quiz",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 32
+ },
+ "word": {
+  "full": "Remind me tomorrow.",
+  "parts": [
+   "Remind me",
+   "tomorrow."
+  ]
+ },
+ "en": [
+  [
+   "Remind me tomorrow.",
+   "A",
+   "fe:clock",
+   {
+    "tts": "Remind me... tomorrow."
+   }
+  ],
+  [
+   "Remind me tomorrow.",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Remind me tomorrow.",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Remind you?",
+   "L",
+   "fe:clock",
+   {}
+  ],
+  [
+   "No problem, I will.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti yfekrouk? Bzzaf kayqoulouha ghalat! Chnou s-s7i7?",
+    "بْغيتي يْفَكْروكْ؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟",
+    "Want a reminder? Many say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "فكّرني غدا",
+   "Remind me tomorrow."
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha! «remind» ya3ni fekker.",
+    "عاوْدها! «remind» يعني فَكَّر."
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فكّرني غدا عافاك.",
+  "title": "«فكّرني غدا» بالإنجليزية ماشي remember me ❌ #32 🇲🇦",
+  "o1": "الجّاية رقم تلاتة وتلاتين: تْرَجّعو ليا فْلوسي؟ تابْعنا!",
+  "endQ": "الجاية #33: ترجّعو ليا فلوسي؟",
+  "ask": "ماشي remember me ❌ شنو الصحيح؟"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Badak titzakkar? Aktar en-nas bti7kiha ghalat! Shu es-sa7?",
+    "بَدَّك تِتْذَكَّر؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟",
+    "Want a reminder? Most people say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "ذكّرني بكرا",
+   "Remind me tomorrow."
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra! «remind» ya3ni zakkir.",
+    "كمان مَرّة! «remind» يعني ذَكِّر."
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ذكّرني بكرا لو سمحت.",
+  "title": "«ذكّرني بكرا» بالإنجليزي مش remember me ❌ #32 🇵🇸",
+  "o1": "الجّاية رقم تلاتة وتلاتين: تْرَجّعولي مَصاري؟ تابعونا!",
+  "endQ": "الجاية #33: ترجّعولي مصاري؟",
+  "ask": "مش remember me ❌ شو الصح؟"
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "kind": "situation",
+ "title": "Can I get a refund",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 33
+ },
+ "word": {
+  "full": "Can I get a refund?",
+  "parts": [
+   "Can I get",
+   "a refund?"
+  ]
+ },
+ "en": [
+  [
+   "Can I get a refund?",
+   "A",
+   "fe:bulb",
+   {
+    "tts": "Can I get... a refund?"
+   }
+  ],
+  [
+   "Can I get a refund?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Can I get a refund?",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "A refund?",
+   "L",
+   "fe:bulb",
+   {}
+  ],
+  [
+   "Yes, with your receipt.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti trjje3 l-flouss? Kifach tsewwel?",
+    "بْغيتي تْرَجّع الفْلوس؟ كِيفَاش تْسَوّل؟",
+    "Want your money back? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ترجّعو ليا فلوسي؟",
+   "Can I get a refund?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "واش ممكن ترجّعو ليا فلوسي عافاك؟",
+  "title": "كيفاش تقول «ترجّعو ليا فلوسي؟» بالإنجليزية؟ #33 🇲🇦",
+  "o1": "الجّاية رقم ربعة وتلاتين: شْرَحْها ليا! تابْعنا!",
+  "endQ": "الجاية #34: شرحها ليا"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Badak tirja3 masariak? Kif btis2al?",
+    "بَدَّك تْرَجِّع مَصاريك؟ كيف بتِسْأَل؟",
+    "Want your money back? How do you ask?"
+   ]
+  ],
+  "board": [
+   "ترجّعولي مصاري؟",
+   "Can I get a refund?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "ممكن ترجّعولي مصاري لو سمحت؟",
+  "title": "كيف بتحكي «ترجّعولي مصاري؟» بالإنجليزي؟ #33 🇵🇸",
+  "o1": "الجّاية رقم أربعة وتلاتين: اِشْرَحْلي ياها! تابعونا!",
+  "endQ": "الجاية #34: اشرحلي ياها"
+ }
+}
