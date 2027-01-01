@@ -1,4 +1,4 @@
-# Post status 2027-01-01T13:11:39+00:00
+# Post status 2027-01-01T15:27:44+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -730,6 +730,7 @@
 | ep258-wrongname | en.instagram | not created |  |  |
 | ep258-wrongname | en.tiktok | sent |  | 2026-12-31T21:03:53.038Z https://tiktok.com/@congratsengineer/video/7725576570114493726 |
 | ep259-queue | ar.instagram | not created |  |  |
+| ep259-queue | en.instagram | not created |  |  |
 | ep259-queue | en.tiktok | sent |  | 2027-01-01T01:04:26.245Z https://tiktok.com/@congratsengineer/video/7725638336626347277 |
 | ep26-tower | ar.instagram | sent |  | 2026-11-14T17:02:32.371Z https://www.instagram.com/reel/DfusdsmPrCm/ |
 | ep26-tower | ar.tiktok | sent |  | 2026-11-14T22:31:00.016Z https://www.tiktok.com/@kef.tenbeni/video/7708158020064234765?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
