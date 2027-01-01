@@ -1,4 +1,4 @@
-# Post status 2027-01-01T01:33:10+00:00
+# Post status 2027-01-01T05:01:06+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -726,6 +726,7 @@
 | ep257-autodoor | en.instagram | not created |  |  |
 | ep257-autodoor | en.tiktok | sent |  | 2026-12-31T18:32:29.779Z https://tiktok.com/@congratsengineer/video/7725537592325721357 |
 | ep258-wrongname | ar.tiktok | sent |  | 2026-12-31T11:02:46.651Z https://tiktok.com/@kef.tenbeni/video/7725421556033211662 |
+| ep258-wrongname | en.instagram | not created |  |  |
 | ep258-wrongname | en.tiktok | sent |  | 2026-12-31T21:03:53.038Z https://tiktok.com/@congratsengineer/video/7725576570114493726 |
 | ep259-queue | ar.instagram | not created |  |  |
 | ep259-queue | en.tiktok | scheduled (not re-read) |  | 2027-01-01T01:00:00.000Z |
