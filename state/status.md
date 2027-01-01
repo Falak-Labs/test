@@ -1,4 +1,4 @@
-# Post status 2027-01-01T17:42:43+00:00
+# Post status 2027-01-01T20:35:18+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -744,12 +744,20 @@
 | ep261-tipscreen | en.tiktok | sent |  | 2026-12-31T23:31:01.681Z https://tiktok.com/@congratsengineer/video/7725614401918749965 |
 | ep262-wavebill | ar.instagram | not created |  |  |
 | ep262-wavebill | ar.tiktok | sent |  | 2027-01-01T05:01:19.880Z https://tiktok.com/@kef.tenbeni/video/7725699667593284877 |
+| ep262-wavebill | en.instagram | not created |  |  |
 | ep262-wavebill | en.tiktok | scheduled (not re-read) |  | 2027-01-01T16:00:00.000Z |
 | ep263-auction | ar.tiktok | sent |  | 2027-01-01T08:02:00.897Z https://tiktok.com/@kef.tenbeni/video/7725746145389006111 |
 | ep263-auction | en.tiktok | scheduled (not re-read) |  | 2027-01-01T18:30:00.000Z |
 | ep264-loveyou | ar.tiktok | sent |  | 2027-01-01T11:02:29.998Z https://tiktok.com/@kef.tenbeni/video/7725792504901029133 |
 | ep264-loveyou | en.tiktok | scheduled (not re-read) |  | 2027-01-01T21:00:00.000Z |
 | ep265-lastpiece | en.tiktok | scheduled (not re-read) |  | 2027-01-02T01:00:00.000Z |
+| ep266-stretch | ar.tiktok | scheduled (not re-read) |  | 2027-01-02T05:00:00.000Z |
+| ep266-stretch | en.tiktok | scheduled (not re-read) |  | 2027-01-02T16:00:00.000Z |
+| ep267-wifihours | ar.tiktok | scheduled (not re-read) |  | 2027-01-02T08:00:00.000Z |
+| ep267-wifihours | en.tiktok | scheduled (not re-read) |  | 2027-01-02T18:30:00.000Z |
+| ep268-newyear | ar.tiktok | scheduled (not re-read) |  | 2027-01-02T11:00:00.000Z |
+| ep268-newyear | en.tiktok | scheduled (not re-read) |  | 2027-01-02T21:00:00.000Z |
+| ep269-goodbye | en.tiktok | scheduled (not re-read) |  | 2027-01-03T01:00:00.000Z |
 | ep27-tunnel | ar.instagram | sent |  | 2026-11-14T20:02:33.555Z https://www.instagram.com/reel/DfvBDRXIhJT/ |
 | ep27-tunnel | ar.tiktok | sent |  | 2026-11-14T20:02:07.243Z https://www.tiktok.com/@kef.tenbeni/video/7708119675309280526?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep27-tunnel | ar.youtube | sent |  | 2026-11-14T20:00:59.544Z https://www.youtube.com/shorts/HW-kPSLK-yQ |
