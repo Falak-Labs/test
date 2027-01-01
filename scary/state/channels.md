@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2026-12-31T23:55:02+00:00
+# Yallah Say Buffer channels, checked 2027-01-01T07:25:00+00:00
 
 - en: Buffer sees tiktok (thedarktoldme), youtube (The Dark Told Me), instagram (thedarktoldme)
 - en.youtube: will post to The Dark Told Me
@@ -83,10 +83,10 @@
 - dark3d-lift-p1-en en.tiktok: sent, sent 2026-12-29T18:13:43.405Z, https://www.tiktok.com/@thedarktoldme/video/7724790473520401678
 - dark3d-lift-p2-en en.tiktok: sent, sent 2026-12-29T21:06:36.894Z, https://www.tiktok.com/@thedarktoldme/video/7724835140265856270
 - dark3d-lift-p3-en en.tiktok: sent, sent 2026-12-30T00:10:15.021Z, https://www.tiktok.com/@thedarktoldme/video/7724881727725915406
-- dark3d-neighbour-long-en en.tiktok: scheduled, due 2027-01-01T01:02:31.000Z
+- dark3d-neighbour-long-en en.tiktok: sent, sent 2027-01-01T01:07:25.100Z, https://tiktok.com/@thedarktoldme/video/7725639145212677390
 - dark3d-neighbour-p1-en en.tiktok: sent, sent 2026-12-31T18:13:17.749Z, https://tiktok.com/@thedarktoldme/video/7725532630996782350
 - dark3d-neighbour-p2-en en.tiktok: sent, sent 2026-12-31T21:06:55.731Z, https://tiktok.com/@thedarktoldme/video/7725577365618806030
-- dark3d-neighbour-p3-en en.tiktok: scheduled, due 2027-01-01T00:02:03.000Z
+- dark3d-neighbour-p3-en en.tiktok: sent, sent 2027-01-01T00:08:09.236Z, https://tiktok.com/@thedarktoldme/video/7725624138399812878
 - dark3d-rank-bed-en en.tiktok: scheduled, due 2027-01-02T18:02:31.000Z
 - dark3d-whocame-long-en en.tiktok: sent, sent 2026-12-29T01:06:22.551Z, https://www.tiktok.com/@thedarktoldme/video/7724525589519994126
 - dark3d-whocame-p1-en en.tiktok: sent, sent 2026-12-27T21:06:47.033Z, https://www.tiktok.com/@thedarktoldme/video/7724092733991816479
