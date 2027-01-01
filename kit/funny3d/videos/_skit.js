@@ -6,7 +6,8 @@
 //   tag   voice direction for the voice only, such as [deadpan]
 // {y:word} colours a whole word. skit.py reads the same lines to build the voice and the word timings.
 const plain = t => t.replace(/\{[rygob]:([^}]*)\}/g, '$1');
-const caption = t => t.replace(/(?<!\{[rygob])[.,!?:…،؟\u064b-\u0652]/g, '');
+// a colour tag over several words becomes one tag a word, so a caption cut never splits it
+const caption = t => t.replace(/\{([rygob]):([^}]*)\}/g, (m, c, w) => w.split(' ').map(x => `{${c}:${x}}`).join(' ')).replace(/(?<!\{[rygob])[.,!?:…،؟\u064b-\u0652]/g, '');
 const size = c => plain(c).length;
 const cut = c => { const w = c.split(' ');
   if(size(c) <= (/[\u0600-\u06ff]/.test(c) ? 19 : 22) || w.length < 2) return [c];

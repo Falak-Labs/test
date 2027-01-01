@@ -1,0 +1,35 @@
+episode: 268
+date: 2027-01-01
+video:
+  en: media/ep268-newyear-en.mp4
+  ar: media/ep268-newyear-ar.mp4
+# Funny 3D (Build-It), hub midday run of Jan 1 (kit/funny3d). Microsoft Rocketbox assets, MIT.
+# Slot C, Sat Jan 2: talking skit, IDEAS row 48; no spoken follow line (control).
+hold: [en.youtube, ar.youtube, ar.instagram]
+studio: 1
+en:
+  at:
+    default: "2027-01-02T19:00:00Z"
+    tiktok: "2027-01-02T21:00:00Z"
+  title: "New year, new me. For forty seconds 🍕"
+  text: |
+    The new me lasted exactly one treadmill 🍕 How long did yours last?
+    Follow for the next one.
+  seo: "Funny 3D skit: the New Year diet that ends at once."
+  tags:
+    tiktok: "#funny #awkward #relatable #3d"
+    instagram: "#funny #awkward #relatable #3d"
+    youtube: "#funny #awkward #relatable"
+ar:
+  at:
+    default: "2027-01-02T18:00:00Z"
+    tiktok: "2027-01-02T11:00:00Z"
+  title: "من اليوم ريجيم.. يوم واحد 🍗"
+  text: |
+    الإنسان الجديد ما تحمّل الجوع 🍗 كم دام ريجيمك؟
+    تابعنا عشان الموقف الجاي.
+  seo: "مقطع مضحك ثلاثي الأبعاد: ريجيم رأس السنة."
+  tags:
+    tiktok: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    instagram: "#مواقف #احراج #ضحك #ثلاثي_الابعاد"
+    youtube: "#مواقف #احراج #ضحك"
