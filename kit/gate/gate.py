@@ -196,6 +196,7 @@ def main():
         times = [0.1, 1.0, 2.0, dur * 0.25, dur * 0.5, dur * 0.75, max(0, dur - 2.5), max(0, dur - 0.4)]
         out = a.video + '.gate.jpg'
         if sheet(a.video, times, out): print(f'LOOK  {out}  (yellow box = phone safe area; all text must be inside it)')
+        else: warn('Pillow missing: no picture written, check stills by hand')
         if a.project == 'build-it':
             verdict, rows = label_check(a.video)
             if verdict == 'FAIL' or rows:
@@ -212,7 +213,6 @@ def main():
                          '(playbook/build-it.md, rule "WHAT IF OPENS IN ITS OWN PLACE"). Do not send the video as it is')
                 elif place == 'own': ok('a "What if" in its own place (the build draws its own background)')
                 else: warn('no place note in this file (rendered before Dec 26 2026): check on the picture that no scene stands in the workshop')
-        else: warn('Pillow missing: no picture written, check stills by hand')
 
     # 4. title
     if a.title is not None:
