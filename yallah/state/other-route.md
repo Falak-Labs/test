@@ -1,10 +1,9 @@
-# Yallah Say: posts that need another method, checked 2026-12-31T01:11:22+00:00
+# Yallah Say: posts that need another method, checked 2027-01-01T01:10:59+00:00
 
 Buffer did not post these. studio = YouTube Studio in the owner's Chrome (/YOUTUBE_STUDIO_UPLOAD.md); browser = the
 platform's own site in the owner's Chrome. When one of them goes out, note its link in state/youtube.md or here.
 
 - ep10 ma.youtube: Buffer could not publish it: {'message': "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts Next: studio.
-- ep117 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep33 ma.tiktok: Buffer could not publish it: {'message': 'An unknown error has occurred. Please retry the post again, and get in touch if this persists.', 'rawError': 'Failed to create media container for  Next: browser.
 - ep35 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
 - ep37 ma.tiktok: Buffer could not publish it: {'message': 'TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting  Next: browser.
