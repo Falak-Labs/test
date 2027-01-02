@@ -59,7 +59,7 @@ U.up1=async(KEY)=>{ const m=(await U.meta())[KEY]; if(!m) throw new Error('no en
   if(!inp){ const qa=document.querySelector('#upload-icon'); if(vis(qa)){ qa.click(); for(let i=0;i<12&&!(inp=U.picker());i++) await sleep(500); } }
   for(let t=0;t<4&&!inp;t++){ if(!item()){ document.querySelector('ytcp-header button[aria-label="Create"]').click(); await sleep(1800); } const it=item(); if(it){ it.click(); for(let i=0;i<20&&!(inp=U.picker());i++) await sleep(500);} else await sleep(1500); }
   if(!inp) throw new Error('no upload box');
-  const r=await U.get(m.url); const b=await r.blob(); if(r.status!==200||b.size<1e6) throw new Error('file '+r.status+' '+b.size);
+  const r=await U.get(m.url); const b=await r.blob(); if(r.status!==200||b.size<1e5) throw new Error('file '+r.status+' '+b.size);
   const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.mp4',{type:'video/mp4'})); inp.files=dt.files; inp.dispatchEvent(new Event('change',{bubbles:true}));
   return JSON.stringify({key:KEY,size:b.size}); };
 U.thumb=async(KEY)=>{ const m=(await U.meta())[KEY]; const b=await (await U.get(m.thumb)).blob(); const dt=new DataTransfer(); dt.items.add(new File([b],KEY+'.jpg',{type:'image/jpeg'}));
@@ -73,7 +73,8 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); for(let i=
   if(!fresh&&cur!==norm(m.title)) throw new Error('dialog is not '+KEY+': '+cur.slice(0,40));
   const setBox=(sel,txt)=>{ const el=d.querySelector(sel); el.focus(); const s=getSelection(); const r=document.createRange(); r.selectNodeContents(el); s.removeAllRanges(); s.addRange(r); document.execCommand('insertText', false, txt); return el.innerText; };
   if(fresh){ const title=setBox('#title-textarea #textbox', m.title); setBox('#description-textarea #textbox', m.desc);
-  d.querySelector('tp-yt-paper-radio-button[name=VIDEO_MADE_FOR_KIDS_NOT_MFK]').click();
+  const kid=m.kids?'VIDEO_MADE_FOR_KIDS_MFK':'VIDEO_MADE_FOR_KIDS_NOT_MFK';
+  d.querySelector('tp-yt-paper-radio-button[name='+kid+']').click();
   const more=d.querySelector('#toggle-button'); if(more && /more/i.test(more.innerText)) more.click(); await sleep(1500);
   const q=n=>d.querySelector('tp-yt-paper-radio-button[name='+n+']');
   q('VIDEO_PAID_PRODUCT_PLACEMENT_NO').click(); await sleep(300); q('VIDEO_HAS_ALTERED_CONTENT_NO').click(); await sleep(400);
@@ -82,7 +83,8 @@ U.up2=async(KEY)=>{ const m=(await U.meta())[KEY]; await sleep(4000); for(let i=
     const it=Array.from(document.querySelectorAll('tp-yt-paper-item')).filter(vis).find(e=>norm(e.innerText)===m.language); if(it){ it.scrollIntoView({block:'center'}); await sleep(300); it.click(); } await sleep(2000); }
   const st=n=>q(n).getAttribute('aria-checked'); const lang=norm(li.innerText);
   if(errs().length) throw new Error('refused: '+errs().join(' | '));
-  if(title.trim()!==m.title||st('VIDEO_MADE_FOR_KIDS_NOT_MFK')!=='true'||st('VIDEO_HAS_ALTERED_CONTENT_NO')!=='true'||!lang.includes(m.language)) throw new Error('form not as planned: '+lang);
+  const kk=m.kids?'VIDEO_MADE_FOR_KIDS_MFK':'VIDEO_MADE_FOR_KIDS_NOT_MFK';
+  if(title.trim()!==m.title||st(kk)!=='true'||st('VIDEO_HAS_ALTERED_CONTENT_NO')!=='true'||!lang.includes(m.language)) throw new Error('form not as planned: '+lang);
   for(let i=0;i<3;i++){ d.querySelector('#next-button').click(); await sleep(1800); } }
   return U.finish(KEY); };
 U.finish=async(KEY)=>{ const m=(await U.meta())[KEY]; const d=document.querySelector('ytcp-uploads-dialog'); if(!vis(d.querySelector('ytcp-datetime-picker'))){ d.querySelector('#second-container-expand-button').click(); await sleep(1500); }
