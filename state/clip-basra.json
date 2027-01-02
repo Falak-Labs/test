@@ -15,11 +15,12 @@
    "id": "6b38a3e57dc5efb273aab307",
    "channel": "6af2ce9262b70b94b0dedc45",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "skipped",
    "dueAt": "2027-01-05T13:00:00.000Z",
    "mode": "customScheduled",
    "created": "2027-01-02T07:02:35+00:00",
-   "media_tag": "sound-v1"
+   "media_tag": "sound-v1",
+   "skipped": "2027-01-02T15:16:20+00:00"
   }
  }
 }
