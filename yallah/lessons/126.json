@@ -1,0 +1,129 @@
+{
+ "kind": "situation",
+ "title": "Where is the nearest ATM",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 36
+ },
+ "word": {
+  "full": "Where is the nearest ATM?",
+  "parts": [
+   "Where is",
+   "the nearest",
+   "ATM?"
+  ]
+ },
+ "en": [
+  [
+   "Where is the nearest ATM?",
+   "A",
+   "fe:money",
+   {
+    "tts": "Where is... the nearest... ATM?"
+   }
+  ],
+  [
+   "Where is the nearest ATM?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Where is the nearest ATM?",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "The ATM?",
+   "L",
+   "fe:money",
+   {}
+  ],
+  [
+   "Next to the bank.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti l-flouss? Kifach tsewwel?",
+    "بْغيتي الفْلوس؟ كِيفَاش تْسَوّل؟",
+    "Need cash? How do you ask?"
+   ]
+  ],
+  "board": [
+   "فين أقرب كيشي؟",
+   "Where is the nearest ATM?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "فين كاين أقرب كيشي عافاك؟",
+  "title": "كيفاش تقول «فين أقرب كيشي؟» بالإنجليزية؟ #36 🇲🇦",
+  "o1": "الجّاية رقم سَبْعة وتلاتين: طْفي التّلْفازة! تابْعنا!",
+  "endQ": "الجاية #37: طفي التلفازة",
+  "scene": "fe:money"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Badak masari? Kif btis2al?",
+    "بَدَّك مَصاري؟ كيف بتِسْأَل؟",
+    "Need cash? How do you ask?"
+   ]
+  ],
+  "board": [
+   "وين أقرب صرّاف؟",
+   "Where is the nearest ATM?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "وين أقرب صرّاف آلي لو سمحت؟",
+  "title": "كيف بتحكي «وين أقرب صرّاف؟» بالإنجليزي؟ #36 🇵🇸",
+  "o1": "الجّاية رقم سَبْعة وتلاتين: سَكّر التّلْفِزْيون! تابعونا!",
+  "endQ": "الجاية #37: سكّر التلفزيون"
+ }
+}

@@ -1,0 +1,9 @@
+# Yallah Say, episode 125 (ma): five phrases, quiz, hard word (Which bus goes to the centre?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | بْغيتي تْعْرَف الطّوبيس؟ كِيفَاش تْسَوّل؟
+T | p01t | قُول معايا بشْوِيّة:
+T | p02t | دابا بالزّربة!
+T | p03t | عاوْدها!
+T | p04t | مع صْحابك، قول غير:
+T | p05t | غادي يجاوْبك:
+T | o1 | الجّاية رقم سْتّة وتلاتين: فين أقْرَب كيشي؟ تابْعنا!

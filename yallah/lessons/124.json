@@ -1,0 +1,132 @@
+{
+ "kind": "situation",
+ "title": "Can you explain it to me",
+ "open": "quiz",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 34
+ },
+ "word": {
+  "full": "Can you explain it to me?",
+  "parts": [
+   "Can you",
+   "explain it",
+   "to me?"
+  ]
+ },
+ "en": [
+  [
+   "Can you explain it to me?",
+   "A",
+   "fe:confused",
+   {
+    "tts": "Can you... explain it... to me?"
+   }
+  ],
+  [
+   "Can you explain it to me?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Can you explain it to me?",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Explain it?",
+   "L",
+   "fe:confused",
+   {}
+  ],
+  [
+   "Sure, look at this.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Ma fhemtich? Bzzaf kayqoulouha ghalat! Chnou s-s7i7?",
+    "ما فْهَمْتيشْ؟ بْزّاف كَيْقولوها غَلَط! شْنو الصّْحيح؟",
+    "Didn't understand? Many say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "شرحها ليا؟",
+   "Can you explain it to me?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "«explain me» ya3ni chre7ni ana!",
+    "«explain me» يعني شْرَحْني أنا!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "شرحها ليا عافاك.",
+  "title": "«شرحها ليا» بالإنجليزية ماشي explain me ❌ #34 🇲🇦",
+  "o1": "الجّاية رقم خَمْسة وتلاتين: أشْمَن طوبيس للسّنتر! تابْعنا!",
+  "endQ": "الجاية #35: أشمن طوبيس للسنتر؟",
+  "ask": "ماشي explain me ❌ شنو الصحيح؟",
+  "scene": "fe:confused"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Ma fhimt? Aktar en-nas bti7kiha ghalat! Shu es-sa7?",
+    "ما فْهِمْت؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟",
+    "Didn't understand? Most people say it wrong! What's right?"
+   ]
+  ],
+  "board": [
+   "اشرحلي ياها؟",
+   "Can you explain it to me?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "«explain me» ya3ni ishra7ni ana!",
+    "«explain me» يعني اِشْرَحْني أنا!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "اشرحلي ياها لو سمحت.",
+  "title": "«اشرحلي ياها» بالإنجليزي مش explain me ❌ #34 🇵🇸",
+  "o1": "الجّاية رقم خَمْسة وتلاتين: أي باص عالمَرْكَز! تابعونا!",
+  "endQ": "الجاية #35: أي باص عالمركز؟",
+  "ask": "مش explain me ❌ شو الصح؟"
+ }
+}

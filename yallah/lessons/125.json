@@ -1,0 +1,129 @@
+{
+ "kind": "situation",
+ "title": "Which bus goes to the centre",
+ "series": {
+  "name": "How do you say ___ please?",
+  "no": 35
+ },
+ "word": {
+  "full": "Which bus goes to the centre?",
+  "parts": [
+   "Which bus",
+   "goes to",
+   "the centre?"
+  ]
+ },
+ "en": [
+  [
+   "Which bus goes to the centre?",
+   "A",
+   "fe:bus",
+   {
+    "tts": "Which bus... goes to... the centre?"
+   }
+  ],
+  [
+   "Which bus goes to the centre?",
+   "L",
+   "fe:speech",
+   {}
+  ],
+  [
+   "Which bus goes to the centre?",
+   "A",
+   "fe:speech",
+   {}
+  ],
+  [
+   "The centre?",
+   "L",
+   "fe:bus",
+   {}
+  ],
+  [
+   "Number five does.",
+   "A",
+   "fe:thumbs_up",
+   {}
+  ]
+ ],
+ "ma": {
+  "hook": [
+   [
+    "Bghiti t3ref t-toubis? Kifach tsewwel?",
+    "بْغيتي تْعْرَف الطّوبيس؟ كِيفَاش تْسَوّل؟",
+    "Need the right bus? How do you ask?"
+   ]
+  ],
+  "board": [
+   "أشمن طوبيس للسنتر؟",
+   "Which bus goes to the centre?"
+  ],
+  "ph": [
+   [
+    "Goul m3aya b-chwiya:",
+    "قُول معايا بشْوِيّة:"
+   ],
+   [
+    "Daba b-zzerba!",
+    "دابا بالزّربة!"
+   ],
+   [
+    "3awdha!",
+    "عاوْدها!"
+   ],
+   [
+    "M3a s7abk, goul ghir:",
+    "مع صْحابك، قول غير:"
+   ],
+   [
+    "Ghadi yjawbek:",
+    "غادي يجاوْبك:"
+   ]
+  ],
+  "mean": "أشمن طوبيس كيمشي للسنتر؟",
+  "title": "كيفاش تقول «أشمن طوبيس للسنتر؟» بالإنجليزية؟ #35 🇲🇦",
+  "o1": "الجّاية رقم سْتّة وتلاتين: فين أقْرَب كيشي؟ تابْعنا!",
+  "endQ": "الجاية #36: فين أقرب كيشي؟",
+  "scene": "fe:bus"
+ },
+ "pa": {
+  "hook": [
+   [
+    "Badak ta3ref el-bas? Kif btis2al?",
+    "بَدَّك تَعْرِف الباص؟ كيف بتِسْأَل؟",
+    "Need the right bus? How do you ask?"
+   ]
+  ],
+  "board": [
+   "أي باص عالمركز؟",
+   "Which bus goes to the centre?"
+  ],
+  "ph": [
+   [
+    "2ul ma3i shwayy shwayy:",
+    "قول مَعي شْوَيّ شْوَيّ:"
+   ],
+   [
+    "Hassa b-sur3a!",
+    "هَسّا بسُرعة!"
+   ],
+   [
+    "Kamaan marra!",
+    "كمان مَرّة!"
+   ],
+   [
+    "Ma3 shababak, 2ul bas:",
+    "مع شبابَك، قول بَس:"
+   ],
+   [
+    "Rah yruddlak:",
+    "رَح يرُدّلَك:"
+   ]
+  ],
+  "mean": "أي باص بروح عالمركز؟",
+  "title": "كيف بتحكي «أي باص عالمركز؟» بالإنجليزي؟ #35 🇵🇸",
+  "o1": "الجّاية رقم سِتّة وتلاتين: وين أقْرَب صَرّاف؟ تابعونا!",
+  "endQ": "الجاية #36: وين أقرب صرّاف؟"
+ }
+}
