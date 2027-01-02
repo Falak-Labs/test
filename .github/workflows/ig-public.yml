@@ -1,0 +1,64 @@
+name: Instagram public numbers
+# Followers, posts and views of our six Instagram accounts for falaklabs.com/social/ (scripts/ig_public.py).
+# Read-only calls with IG_ACCOUNTS; posts nothing; the token is never printed.
+# The result goes to the branch social-live as a single commit (force-pushed), so main gets no extra commits:
+#   https://raw.githubusercontent.com/Falak-Labs/test/social-live/instagram.json
+# Started every 10 minutes by the hub's clock (hub/clock.json). A run on any other branch reads and prints only.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - "scripts/ig_public.py"
+      - ".github/workflows/ig-public.yml"
+permissions:
+  contents: write
+concurrency:
+  group: ig-public-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4      # only the few small files needed (the full repo is ~6 GB)
+        with:
+          sparse-checkout: |
+            scripts
+            state/ig-accounts.json
+            yallah/config.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet requests
+      - name: The numbers of the run before
+        run: |
+          mkdir -p status/social
+          rc=0; git ls-remote --exit-code --heads origin social-live >/dev/null || rc=$?
+          if [ "$rc" = 0 ]; then
+            git fetch -q --depth=1 origin social-live
+            git show FETCH_HEAD:instagram.json > status/social/instagram.json
+            git show FETCH_HEAD:cache.json > status/social/cache.json
+          elif [ "$rc" != 2 ]; then
+            echo "cannot reach the repository (git ls-remote exit $rc)"; exit 1
+          fi
+      - name: Read Instagram
+        env:
+          IG_ACCOUNTS: ${{ secrets.IG_ACCOUNTS }}
+        run: |
+          python scripts/ig_public.py --selftest
+          python scripts/ig_public.py status/social
+      - name: Publish to branch social-live
+        if: github.ref == 'refs/heads/main'
+        run: |
+          out="$(mktemp -d)"
+          cp status/social/instagram.json status/social/cache.json "$out/"
+          cd "$out"
+          git init -q -b social-live
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add instagram.json cache.json
+          git commit -q -m "instagram numbers $(date -u +%Y-%m-%dT%H:%MZ) [skip ci]"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" social-live
+          echo "published"
