@@ -98,6 +98,26 @@ def media_url(cfg, rel, slug=None, tgt=None):
     return raw
 
 
+def refresh_media(acc, cfg, ep, slug, tgt, platform, video, done, tag):
+    """Hand a post that still waits in Buffer the remade file (editPost; its time and text stay). The link names the
+    commit, so it is a new address and Buffer reads the new file; any failure leaves the post as it was."""
+    url = cfg["raw_base"].rstrip("/").rsplit("/", 1)[0] + "/" + os.environ.get("GITHUB_SHA", "main") + "/" + video
+    try:
+        if requests.head(url, timeout=30).status_code != 200:
+            log(f"{slug} {tgt}: the remade video is not reachable yet; the waiting post is unchanged")
+            return
+        inp = {"id": done["id"], "assets": acc.video_assets(url, platform, ep.get("cover_ms", 0))}
+        if platform == "tiktok" and ep.get("brand_organic"):
+            inp["metadata"] = {"tiktok": {"isBrandOrganic": True}}
+        post = acc.buf.create_post(inp, mutation="editPost")
+        done["media_tag"] = tag
+        done["status"] = post.get("status") or done.get("status")
+        done["dueAt"] = post.get("dueAt") or done.get("dueAt")
+        log(f"{slug} {tgt}: the waiting post now has the remade video (still due {done['dueAt']}, {done['status']})")
+    except (BufferError, requests.RequestException, KeyError, TypeError, StopIteration) as e:
+        log(f"{slug} {tgt}: could not give the waiting post the remade video: {str(e)[:300]}")
+
+
 def parse_utc(s):
     try:
         return dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
@@ -394,6 +414,12 @@ def main():
                 tgt = f"{lang}.{platform}"
                 done = st["targets"].get(tgt, {})
                 if done.get("id"):
+                    tag, due = ep.get("refresh_media"), parse_utc(done.get("dueAt"))
+                    # `refresh_media: <any new word>` in the posts file: the video was remade after it was handed to Buffer
+                    if (tag and done.get("media_tag") != tag and done.get("service") == platform and video
+                            and os.path.exists(os.path.join(ROOT, video)) and done.get("status") not in ("sent", "error")
+                            and due and due > NOW + dt.timedelta(minutes=5) and account(lang)):
+                        refresh_media(account(lang), cfg, ep, slug, tgt, platform, video, done, tag)
                     continue
                 if platform == "instagram" and (cfg.get("ig") or {}).get("direct"):
                     continue                                # Instagram goes straight to Meta (scripts/ig.py), not Buffer
