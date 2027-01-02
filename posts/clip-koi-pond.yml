@@ -1,4 +1,4 @@
-# Falak Labs clip inbox (Ahmad, Jan 1 2027): our own game, a screen recording with no voice (a silent audio track added).
+# Falak Labs clip inbox (Ahmad, Jan 1 2027): our own game, a screen recording with no voice; sound = the game's own effects.
 date: 2027-01-05
 video:
   en: media/clip-koi-pond-en.mp4
@@ -8,6 +8,7 @@ brand_organic: true                # TikTok "Your brand": never post to TikTok w
 ai_label: false                    # screen recording of our own game: no AI picture or voice
 kids: true                         # YouTube: made for kids (the inbox doc says so)
 cover_ms: 6900
+refresh_media: sound-v1             # remade with the game's sounds (Jan 2): waiting TikTok posts get the new file
 en:
   at:
     default: "2027-01-05T21:00:00Z"

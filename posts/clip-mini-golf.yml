@@ -1,4 +1,4 @@
-# Falak Labs clip inbox (Ahmad, Jan 1 2027): our own game, a screen recording with no voice (a silent audio track added).
+# Falak Labs clip inbox (Ahmad, Jan 1 2027): our own game, a screen recording with no voice; sound = the game's own effects.
 date: 2027-01-04
 video:
   en: media/clip-mini-golf-en.mp4
@@ -7,6 +7,7 @@ hold: [en.youtube, ar.youtube]     # YouTube goes up through Studio (youtube/des
 brand_organic: true                # TikTok "Your brand": never post to TikTok without it
 ai_label: false                    # screen recording of our own game: no AI picture or voice
 cover_ms: 8400
+refresh_media: sound-v1             # remade with the game's sounds (Jan 2): waiting TikTok posts get the new file
 en:
   at:
     default: "2027-01-04T21:00:00Z"
