@@ -450,6 +450,10 @@ def main():
                                                    "notifySubscribers": True}}
                 elif platform == "instagram":
                     inp["metadata"] = {"instagram": {"type": acc.reel(), "shouldShareToFeed": True}}
+                if platform == "tiktok" and ep.get("brand_organic"):
+                    # TikTok's "Your brand" disclosure, for posts about our own games (the clip inbox's rule). It is never
+                    # dropped: if Buffer refuses the post with it, the post does not go out without it.
+                    inp.setdefault("metadata", {}).setdefault("tiktok", {})["isBrandOrganic"] = True
                 # the AI label (AI_LABEL above); `ai_label: false` in the posts file turns it off for one episode
                 ai = acc.label_ai(inp, platform) if platform in AI_LABEL and ep.get("ai_label", True) else None
                 try:

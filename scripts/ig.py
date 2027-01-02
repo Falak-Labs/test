@@ -78,7 +78,7 @@ def due_of(ep, lang):
 def last_direct(lang):
     """Latest sentAt of a direct post in this language (from state), or None."""
     best = None
-    for p in glob.glob(os.path.join(ROOT, "state", "ep*.json")):
+    for p in glob.glob(os.path.join(ROOT, "state", "ep*.json")) + glob.glob(os.path.join(ROOT, "state", "clip-*.json")):
         t = json.load(open(p, encoding="utf-8")).get("targets", {}).get(f"{lang}.instagram") or {}
         if t.get("via") == "ig-direct" and t.get("sentAt"):
             s = P.parse_utc(t["sentAt"])
@@ -90,10 +90,11 @@ def pending(lang):
     """(due, slug, ep) of targets not yet on Instagram, oldest first."""
     out = []
     first = int(IG.get("first_episode", 0))
-    for p in glob.glob(os.path.join(ROOT, "posts", "ep*.yml")):
+    # posts/clip-*.yml: our own game clips (the clip inbox); they have no episode number and take the same turns
+    for p in glob.glob(os.path.join(ROOT, "posts", "ep*.yml")) + glob.glob(os.path.join(ROOT, "posts", "clip-*.yml")):
         ep = P.load_yaml(p)
         slug = os.path.basename(p)[:-4]
-        if lang not in ep or int(ep.get("episode") or 0) < first:
+        if lang not in ep or (not slug.startswith("clip-") and int(ep.get("episode") or 0) < first):
             continue
         t = P.load_state(slug)["targets"].get(f"{lang}.instagram") or {}
         if t.get("status") in ("sent", "scheduled", "publishing", "skipped") or t.get("id"):
@@ -107,7 +108,7 @@ def pending(lang):
     return sorted(out, key=lambda x: (x[0], x[1]))
 
 
-def publish(ig_id, video_url, caption, cover_ms, tok=None):
+def publish(ig_id, video_url, caption, cover_ms, tok=None, label=True):
     body = dict(media_type="REELS", video_url=video_url, caption=caption, share_to_feed="true",
                 thumb_offset=str(int(cover_ms or 0)))
     # Instagram's AI label (Meta's is_ai_generated, in the publishing API since June 2026). Since Dec 2 2026 Instagram
@@ -115,7 +116,7 @@ def publish(ig_id, video_url, caption, cover_ms, tok=None):
     # loses recommendations for everything. Every Build-It video has an AI voice, so every reel declares it
     # (config.yml `ig.ai_label: false` turns it off). A refusal of the label must never cost the post: the container
     # is then made once more without it.
-    labelled = bool(IG.get("ai_label", True))
+    labelled = bool(IG.get("ai_label", True)) and label       # a posts file's `ai_label: false` (screen recordings)
     try:
         c = api("POST", f"{ig_id}/media", _token=tok, **body, **({"is_ai_generated": "true"} if labelled else {}))
     except RuntimeError as e:
@@ -149,7 +150,8 @@ def send(ig_id, user, lang, due, slug, ep):
     url = P.media_url(CFG, ep["video"][lang])
     st = P.load_state(slug)
     try:
-        mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0), CREDS.token_for(user))
+        mid, link = publish(ig_id, url, caption, ep.get("cover_ms", 0), CREDS.token_for(user),
+                            label=bool(ep.get("ai_label", True)))
     except RuntimeError as e:
         log(f"{slug} {tgt}: FAILED {e}")
         st["targets"].setdefault(tgt, {}).update({"via": "ig-direct", "lastError": str(e)[:300],

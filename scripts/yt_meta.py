@@ -37,6 +37,8 @@ def entries(slug, cfg=None, langs=None):
             "url": cfg["raw_base"].rstrip("/") + "/" + ep["video"][lang], "channel": channel, "channel_id": cid,
             "language": language, "kind": "build", "title": title, "desc": desc, "date": f"{t:%b} {t.day}, {t.year}",
             "time": f"{t.hour % 12 or 12}:{t.minute:02d} {'AM' if t.hour < 12 else 'PM'}", "utc": when.strftime("%Y-%m-%dT%H:%MZ")}
+        if ep.get("kids"):                          # `kids: true` in the posts file = YouTube "made for kids"
+            out[f"{slug}-{lang}"]["kids"] = True
     return out
 
 
