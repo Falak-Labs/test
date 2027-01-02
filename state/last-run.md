@@ -1,4 +1,4 @@
-# Last posting run 2027-01-02T06:52:32+00:00
+# Last posting run 2027-01-02T07:02:35+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -529,5 +529,30 @@
 - ep269-goodbye en.youtube: on hold in posts/ep269-goodbye.yml
 - ep269-goodbye ar.youtube: on hold in posts/ep269-goodbye.yml
 - ep269-goodbye ar.tiktok: on hold in posts/ep269-goodbye.yml
-- en: nothing to hand over in this run, no Buffer API request
-- ar: nothing to hand over in this run, no Buffer API request
+- clip-tarneeb en.youtube: on hold in posts/clip-tarneeb.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+-   note: GitHub Pages is not serving media/clip-tarneeb-en.mp4; using the raw GitHub link
+- clip-tarneeb en.tiktok: scheduled (Sat 02 Jan 22:30 UTC) id 6b38a1ff5871fb99d5d992b9, WITHOUT the AI label
+- clip-tarneeb ar.youtube: on hold in posts/clip-tarneeb.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+-   note: GitHub Pages is not serving media/clip-tarneeb-ar.mp4; using the raw GitHub link
+- clip-tarneeb ar.tiktok: scheduled (Mon 04 Jan 13:00 UTC) id 6b38a2f24ded4d9c91614410, WITHOUT the AI label
+- clip-basra en.youtube: on hold in posts/clip-basra.yml
+-   note: GitHub Pages is not serving media/clip-basra-en.mp4; using the raw GitHub link
+- clip-basra en.tiktok: scheduled (Sun 03 Jan 22:30 UTC) id 6b38a3e45491fab35094437a, WITHOUT the AI label
+- clip-basra ar.youtube: on hold in posts/clip-basra.yml
+- clip-basra ar.tiktok: scheduled (Tue 05 Jan 13:00 UTC) id 6b38a3e57dc5efb273aab307, WITHOUT the AI label
+- clip-mini-golf en.youtube: on hold in posts/clip-mini-golf.yml
+- clip-mini-golf en.tiktok: scheduled (Mon 04 Jan 22:30 UTC) id 6b38a3e657624d7ef73024db, WITHOUT the AI label
+- clip-mini-golf ar.youtube: on hold in posts/clip-mini-golf.yml
+- clip-mini-golf ar.tiktok: scheduled (Wed 06 Jan 13:00 UTC) id 6b38a3e75491fab3509444eb, WITHOUT the AI label
+- clip-koi-pond en.youtube: on hold in posts/clip-koi-pond.yml
+- clip-koi-pond en.tiktok: scheduled (Tue 05 Jan 22:30 UTC) id 6b38a3e95871fb99d5da4613, WITHOUT the AI label
+- clip-koi-pond ar.youtube: on hold in posts/clip-koi-pond.yml
+- clip-koi-pond ar.tiktok: scheduled (Thu 07 Jan 13:00 UTC) id 6b38a3ea392b2fb2d322c806, WITHOUT the AI label
+- clip-taqueria en.youtube: on hold in posts/clip-taqueria.yml
+- clip-taqueria en.tiktok: scheduled (Wed 06 Jan 22:30 UTC) id 6b38a3eb6f411e80c7e97f5e, WITHOUT the AI label
+- clip-taqueria ar.youtube: on hold in posts/clip-taqueria.yml
+- clip-taqueria ar.tiktok: scheduled (Fri 08 Jan 13:00 UTC) id 6b38a3ec7dc5efb273aab423, WITHOUT the AI label
+- en: 7 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 7 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
