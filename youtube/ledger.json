@@ -497,7 +497,14 @@
   {"key": "ep266-stretch-ar", "id": "d49d9r3xcJM", "channel": "Kef Tenbeni", "at": "2027-01-02T01:50Z"},
   {"key": "ep267-wifihours-ar", "id": "YerMNEOP-bQ", "channel": "Kef Tenbeni", "at": "2027-01-02T01:50Z"},
   {"key": "ep269-goodbye-ar", "id": "hVgQ7uXNA8U", "channel": "Kef Tenbeni", "at": "2027-01-02T01:50Z"},
-  {"key": "ep268-newyear-ar", "id": "-9nX3eSwuOY", "channel": "Kef Tenbeni", "at": "2027-01-02T01:50Z"}
+  {"key": "ep268-newyear-ar", "id": "-9nX3eSwuOY", "channel": "Kef Tenbeni", "at": "2027-01-02T01:50Z"},
+  {"key": "clip-tarneeb-en", "id": "1dxMAdLJThk", "channel": "Congrats Engineer", "at": "2027-01-02T07:07Z"},
+  {"key": "clip-basra-en", "id": "XGfRmpx1V6w", "channel": "Congrats Engineer", "at": "2027-01-02T07:07Z"},
+  {"key": "clip-mini-golf-en", "id": "tkhR_SH6y-8", "channel": "Congrats Engineer", "at": "2027-01-02T07:07Z"},
+  {"key": "clip-koi-pond-en", "id": "tRbsABSJUsw", "channel": "Congrats Engineer", "at": "2027-01-02T07:07Z"},
+  {"key": "clip-taqueria-en", "id": "TIG8KeYlj6g", "channel": "Congrats Engineer", "at": "2027-01-02T07:07Z"},
+  {"key": "clip-tarneeb-ar", "id": "7Q0yzyPl6v8", "channel": "Kef Tenbeni", "at": "2027-01-02T07:16Z"},
+  {"key": "clip-basra-ar", "id": "vE1u9kdBGD8", "channel": "Kef Tenbeni", "at": "2027-01-02T07:16Z"}
  ],
  "refused": [
   {"at": "2026-11-22T05:32Z", "channel": "Congrats Engineer"},
