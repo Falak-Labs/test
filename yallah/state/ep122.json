@@ -4,19 +4,23 @@
    "id": "6b3706571ce30ac4b7c977df",
    "channel": "6b02347bece6dfde5f4e33e8",
    "service": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2027-01-01T18:32:29.000Z",
    "planned": "2027-01-01T18:30:00+00:00",
-   "created": "2027-01-01T01:50:13+00:00"
+   "created": "2027-01-01T01:50:13+00:00",
+   "sentAt": "2027-01-01T18:35:24.524Z",
+   "link": "https://www.instagram.com/reel/DhqdRHNT622/"
   },
   "pa.tiktok": {
    "id": "6b370658392b2fb2d374d79e",
    "channel": "6b0256a78541f09ecb5cf94e",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "dueAt": "2027-01-01T16:00:16.000Z",
    "planned": "2027-01-01T18:00:00+02:00",
-   "created": "2027-01-01T01:50:13+00:00"
+   "created": "2027-01-01T01:50:13+00:00",
+   "sentAt": "2027-01-01T16:11:50.973Z",
+   "link": "https://tiktok.com/@yallahsaypa/video/7725872294828051725"
   },
   "pa.instagram": {
    "id": "18039129443672738",

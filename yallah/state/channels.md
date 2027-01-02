@@ -1,4 +1,4 @@
-# Yallah Say Buffer channels, checked 2027-01-01T01:10:59+00:00
+# Yallah Say Buffer channels, checked 2027-01-02T01:12:15+00:00
 
 - ma: Buffer sees youtube (Yallah Say 🇲🇦), tiktok (yallah.say), instagram (yallahsayma)
 - ma.youtube: will post to Yallah Say 🇲🇦
@@ -50,10 +50,11 @@
 - ep112 ma.instagram: sent, sent 2026-12-29T13:12:51.722Z, https://www.instagram.com/reel/DhiKAQusoF6/
 - ep113 ma.instagram: sent, sent 2026-12-29T18:37:24.125Z, https://www.instagram.com/reel/Dhiu-ZPqOuq/
 - ep114 ma.instagram: sent, sent 2026-12-29T10:33:32.953Z, https://www.instagram.com/reel/Dhh3vntt_xh/
-- ep114 ma.tiktok: scheduled, due 2027-01-01T07:01:16.000Z
+- ep114 ma.tiktok: sent, sent 2027-01-01T07:04:20.914Z, https://tiktok.com/@yallah.say/video/7725731377043328270
 - ep115 ma.instagram: sent, sent 2026-12-30T13:14:33.162Z, https://www.instagram.com/reel/Dhku2Znq7W_/
 - ep116 ma.instagram: sent, sent 2026-12-30T18:36:47.729Z, https://www.instagram.com/reel/DhlTy9whKQt/
 - ep117 ma.instagram: sent, sent 2026-12-30T10:33:14.151Z, https://www.instagram.com/reel/DhkcghAhbA2/
+- ep117 ma.tiktok: scheduled, due 2027-01-02T07:02:31.000Z
 - ep118 ma.instagram: sent, sent 2026-12-31T13:15:42.481Z, https://www.instagram.com/reel/DhnToBvQ_OD/
 - ep119 ma.instagram: sent, sent 2026-12-31T18:35:41.339Z, https://www.instagram.com/reel/Dhn4h4kn77C/
 - ep12 ma.youtube: sent, sent 2026-11-24T21:31:03.324Z, https://www.youtube.com/shorts/u_GSYQTBjlw
@@ -61,6 +62,10 @@
 - ep12 ma.tiktok: sent, sent 2026-11-24T21:32:57.170Z, https://www.tiktok.com/@yallah.say/video/7711853703136840973
 - ep120 ma.instagram: sent, sent 2026-12-31T10:34:27.657Z, https://www.instagram.com/reel/DhnBdA3vtPo/
 - ep120 ma.tiktok: sent, sent 2026-12-31T21:32:26.556Z, https://tiktok.com/@yallah.say/video/7725583962332073229
+- ep121 ma.instagram: sent, sent 2027-01-01T13:14:42.058Z, https://www.instagram.com/reel/Dhp4cwnM1xf/
+- ep122 ma.instagram: sent, sent 2027-01-01T18:35:24.524Z, https://www.instagram.com/reel/DhqdRHNT622/
+- ep123 ma.instagram: sent, sent 2027-01-01T10:34:34.761Z, https://www.instagram.com/reel/DhpmO2xBmBI/
+- ep123 ma.tiktok: sent, sent 2027-01-01T21:32:00.450Z, https://tiktok.com/@yallah.say/video/7725954926320389390
 - ep13 ma.youtube: sent, sent 2026-11-25T13:06:00.011Z, https://www.youtube.com/shorts/fL5g4qZSENo
 - ep13 ma.instagram: sent, sent 2026-11-25T13:08:38.506Z, https://www.instagram.com/reel/DgKmdgIMT-J/
 - ep13 ma.tiktok: sent, sent 2026-11-25T13:07:07.530Z, https://www.tiktok.com/@yallah.say/video/7712094590630645005
@@ -311,6 +316,12 @@
 - ep12 pa.tiktok: sent, sent 2026-11-24T19:07:45.231Z, https://www.tiktok.com/@yallahsaypa/video/7711816396824530189
 - ep120 pa.tiktok: sent, sent 2026-12-31T19:09:01.120Z, https://tiktok.com/@yallahsaypa/video/7725546989802360078
 - ep120 pa.instagram: not in Buffer's lists (id 18023620712971057)
+- ep121 pa.tiktok: sent, sent 2027-01-01T11:33:26.405Z, https://tiktok.com/@yallahsaypa/video/7725800524641062158
+- ep121 pa.instagram: not in Buffer's lists (id 18019054346761721)
+- ep122 pa.tiktok: sent, sent 2027-01-01T16:11:50.973Z, https://tiktok.com/@yallahsaypa/video/7725872294828051725
+- ep122 pa.instagram: not in Buffer's lists (id 18039129443672738)
+- ep123 pa.tiktok: sent, sent 2027-01-01T19:09:04.894Z, https://tiktok.com/@yallahsaypa/video/7725918106681347342
+- ep123 pa.instagram: not in Buffer's lists (id 18136628327303351)
 - ep13 pa.youtube: sent, sent 2026-11-25T11:31:26.263Z, https://www.youtube.com/shorts/b9H8bFLtLbk
 - ep13 pa.instagram: sent, sent 2026-11-25T11:33:14.564Z, https://www.instagram.com/reel/DgKbi-IImk2/
 - ep13 pa.tiktok: sent, sent 2026-11-25T11:32:13.058Z, https://www.tiktok.com/@yallahsaypa/video/7712070254804929806
