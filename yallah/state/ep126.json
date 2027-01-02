@@ -1,0 +1,31 @@
+{
+ "targets": {
+  "ma.instagram": {
+   "id": "6b3855834ded4d9c914375a9",
+   "channel": "6b02347bece6dfde5f4e33e8",
+   "service": "instagram",
+   "status": "scheduled",
+   "dueAt": "2027-01-02T10:32:56.000Z",
+   "planned": "2027-01-02T10:30:00+00:00",
+   "created": "2027-01-02T01:40:15+00:00"
+  },
+  "ma.tiktok": {
+   "id": "6b3855844ded4d9c914375ab",
+   "channel": "6b0259038541f09ecb5d0742",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2027-01-02T21:30:41.000Z",
+   "planned": "2027-01-02T21:30:00+00:00",
+   "created": "2027-01-02T01:40:15+00:00"
+  },
+  "pa.tiktok": {
+   "id": "6b38558585d68a419c860b10",
+   "channel": "6b0256a78541f09ecb5cf94e",
+   "service": "tiktok",
+   "status": "scheduled",
+   "dueAt": "2027-01-02T19:02:44.000Z",
+   "planned": "2027-01-02T21:00:00+02:00",
+   "created": "2027-01-02T01:40:15+00:00"
+  }
+ }
+}
