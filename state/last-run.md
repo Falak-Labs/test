@@ -1,4 +1,4 @@
-# Last posting run 2027-01-02T12:03:23+00:00
+# Last posting run 2027-01-02T12:48:51+00:00
 
 - ep47-igloo en.youtube: on hold in posts/ep47-igloo.yml
 - ep47-igloo ar.youtube: on hold in posts/ep47-igloo.yml
@@ -530,14 +530,26 @@
 - ep269-goodbye ar.youtube: on hold in posts/ep269-goodbye.yml
 - ep269-goodbye ar.tiktok: on hold in posts/ep269-goodbye.yml
 - clip-tarneeb en.youtube: on hold in posts/clip-tarneeb.yml
+- en: Buffer channels: tiktok (congratsengineer), youtube (Congrats Engineer), instagram (congratsengineer)
+- clip-tarneeb en.tiktok: the waiting post now has the remade video (still due 2027-01-02T22:30:00.000Z, scheduled)
 - clip-tarneeb ar.youtube: on hold in posts/clip-tarneeb.yml
+- ar: Buffer channels: tiktok (kef.tenbeni), youtube (Kef Tenbeni), instagram (kef.tenbeni)
+- clip-tarneeb ar.tiktok: the waiting post now has the remade video (still due 2027-01-04T13:00:00.000Z, scheduled)
 - clip-basra en.youtube: on hold in posts/clip-basra.yml
+- clip-basra en.tiktok: the waiting post now has the remade video (still due 2027-01-03T22:30:00.000Z, scheduled)
 - clip-basra ar.youtube: on hold in posts/clip-basra.yml
+- clip-basra ar.tiktok: the waiting post now has the remade video (still due 2027-01-05T13:00:00.000Z, scheduled)
 - clip-mini-golf en.youtube: on hold in posts/clip-mini-golf.yml
+- clip-mini-golf en.tiktok: the waiting post now has the remade video (still due 2027-01-04T22:30:00.000Z, scheduled)
 - clip-mini-golf ar.youtube: on hold in posts/clip-mini-golf.yml
+- clip-mini-golf ar.tiktok: the waiting post now has the remade video (still due 2027-01-06T13:00:00.000Z, scheduled)
 - clip-koi-pond en.youtube: on hold in posts/clip-koi-pond.yml
+- clip-koi-pond en.tiktok: the waiting post now has the remade video (still due 2027-01-05T22:30:00.000Z, scheduled)
 - clip-koi-pond ar.youtube: on hold in posts/clip-koi-pond.yml
+- clip-koi-pond ar.tiktok: the waiting post now has the remade video (still due 2027-01-07T13:00:00.000Z, scheduled)
 - clip-taqueria en.youtube: on hold in posts/clip-taqueria.yml
+- clip-taqueria en.tiktok: the waiting post now has the remade video (still due 2027-01-06T22:30:00.000Z, scheduled)
 - clip-taqueria ar.youtube: on hold in posts/clip-taqueria.yml
-- en: nothing to hand over in this run, no Buffer API request
-- ar: nothing to hand over in this run, no Buffer API request
+- clip-taqueria ar.tiktok: the waiting post now has the remade video (still due 2027-01-08T13:00:00.000Z, scheduled)
+- en: 7 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint
+- ar: 7 Buffer API requests this run; allowance left: buffer-ratelimit-credits=0; buffer-ratelimit-credits-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint-buyCredits-1&apiCredits=buy; buffer-ratelimit-upgrade="15m", "24h", "30d"; buffer-ratelimit-upgrade-link=https://publish.buffer.com/settings/api?cta=publicApi-rateLimit-hint

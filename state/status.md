@@ -1,4 +1,4 @@
-# Post status 2027-01-02T12:03:26+00:00
+# Post status 2027-01-02T12:49:01+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
@@ -767,6 +767,7 @@
 | ep265-lastpiece | ar.instagram | not created |  |  |
 | ep265-lastpiece | en.instagram | not created |  |  |
 | ep265-lastpiece | en.tiktok | sent |  | 2027-01-02T01:03:21.025Z https://tiktok.com/@congratsengineer/video/7726009293559975181 |
+| ep266-stretch | ar.instagram | not created |  |  |
 | ep266-stretch | ar.tiktok | sent |  | 2027-01-02T05:02:35.788Z https://tiktok.com/@kef.tenbeni/video/7726070726075190541 |
 | ep266-stretch | en.tiktok | scheduled (not re-read) |  | 2027-01-02T16:00:00.000Z |
 | ep267-wifihours | ar.tiktok | sent |  | 2027-01-02T08:01:48.591Z https://tiktok.com/@kef.tenbeni/video/7726117135000407309 |

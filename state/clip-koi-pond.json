@@ -7,7 +7,8 @@
    "status": "scheduled",
    "dueAt": "2027-01-05T22:30:00.000Z",
    "mode": "customScheduled",
-   "created": "2027-01-02T07:02:35+00:00"
+   "created": "2027-01-02T07:02:35+00:00",
+   "media_tag": "sound-v1"
   },
   "ar.tiktok": {
    "id": "6b38a3ea392b2fb2d322c806",
@@ -16,7 +17,8 @@
    "status": "scheduled",
    "dueAt": "2027-01-07T13:00:00.000Z",
    "mode": "customScheduled",
-   "created": "2027-01-02T07:02:35+00:00"
+   "created": "2027-01-02T07:02:35+00:00",
+   "media_tag": "sound-v1"
   }
  }
 }
