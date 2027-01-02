@@ -99,6 +99,8 @@ def pending(lang):
         t = P.load_state(slug)["targets"].get(f"{lang}.instagram") or {}
         if t.get("status") in ("sent", "scheduled", "publishing", "skipped") or t.get("id"):
             continue                       # done directly, or still with Buffer (do not double-post)
+        if ep.get("long") and IG.get("skip_long"):
+            continue                       # long stories are not posted as reels (see skip_longs)
         video = (ep.get("video") or {}).get(lang)
         if not video or not os.path.exists(os.path.join(ROOT, video)):
             continue
@@ -166,6 +168,25 @@ def send(ig_id, user, lang, due, slug, ep):
     return True
 
 
+def skip_longs(lang):
+    """config.yml ig.skip_long: a long story that has come due is recorded as skipped, so nothing reads it as missing."""
+    if not IG.get("skip_long"):
+        return
+    for p in glob.glob(os.path.join(ROOT, "posts", "ep*.yml")):
+        ep = P.load_yaml(p)
+        slug = os.path.basename(p)[:-4]
+        if not ep.get("long") or lang not in ep or int(ep.get("episode") or 0) < int(IG.get("first_episode", 0)):
+            continue
+        st = P.load_state(slug)
+        t = st["targets"].get(f"{lang}.instagram") or {}
+        if t.get("status") or t.get("id") or due_of(ep, lang) > NOW:
+            continue
+        st["targets"][f"{lang}.instagram"] = dict(t, service="instagram", status="skipped", via="long story, not a reel",
+                                                  skipped=NOW.isoformat(timespec="seconds"))
+        P.save_state(slug, st)
+        log(f"{slug} {lang}.instagram: long story, not posted as a reel")
+
+
 def rushed(lang):
     """Reels asked for at once (config.yml ig.now.<lang>: [slugs]) that are not on Instagram yet, in the list's order.
     They go in one run, a few minutes apart, whatever their own times and the gap."""
@@ -210,6 +231,7 @@ def main():
             log(f"{lang}: @{user} not found among the token's accounts")
             fails += 1
             continue
+        skip_longs(lang)
         now_list = rushed(lang)
         if now_list:
             for i, item in enumerate(now_list):
