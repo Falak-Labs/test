@@ -1,17 +1,27 @@
-# Post status 2027-01-02T14:26:42+00:00
+# Post status 2027-01-02T15:36:48+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
-| clip-basra | ar.tiktok | scheduled (not re-read) |  | 2027-01-05T13:00:00.000Z |
-| clip-basra | en.tiktok | scheduled (not re-read) |  | 2027-01-03T22:30:00.000Z |
-| clip-koi-pond | ar.tiktok | scheduled (not re-read) |  | 2027-01-07T13:00:00.000Z |
-| clip-koi-pond | en.tiktok | scheduled (not re-read) |  | 2027-01-05T22:30:00.000Z |
-| clip-mini-golf | ar.tiktok | scheduled (not re-read) |  | 2027-01-06T13:00:00.000Z |
-| clip-mini-golf | en.tiktok | scheduled (not re-read) |  | 2027-01-04T22:30:00.000Z |
-| clip-taqueria | ar.tiktok | scheduled (not re-read) |  | 2027-01-08T13:00:00.000Z |
-| clip-taqueria | en.tiktok | scheduled (not re-read) |  | 2027-01-06T22:30:00.000Z |
-| clip-tarneeb | ar.tiktok | scheduled (not re-read) |  | 2027-01-04T13:00:00.000Z |
-| clip-tarneeb | en.tiktok | scheduled (not re-read) |  | 2027-01-02T22:30:00.000Z |
+| clip-basra | ar.instagram | not created |  |  |
+| clip-basra | ar.tiktok | skipped (not re-read) |  | 2027-01-05T13:00:00.000Z |
+| clip-basra | en.instagram | not created |  |  |
+| clip-basra | en.tiktok | skipped (not re-read) |  | 2027-01-03T22:30:00.000Z |
+| clip-koi-pond | ar.instagram | not created |  |  |
+| clip-koi-pond | ar.tiktok | skipped (not re-read) |  | 2027-01-07T13:00:00.000Z |
+| clip-koi-pond | en.instagram | not created |  |  |
+| clip-koi-pond | en.tiktok | skipped (not re-read) |  | 2027-01-05T22:30:00.000Z |
+| clip-mini-golf | ar.instagram | not created |  |  |
+| clip-mini-golf | ar.tiktok | skipped (not re-read) |  | 2027-01-06T13:00:00.000Z |
+| clip-mini-golf | en.instagram | not created |  |  |
+| clip-mini-golf | en.tiktok | skipped (not re-read) |  | 2027-01-04T22:30:00.000Z |
+| clip-taqueria | ar.instagram | not created |  |  |
+| clip-taqueria | ar.tiktok | skipped (not re-read) |  | 2027-01-08T13:00:00.000Z |
+| clip-taqueria | en.instagram | not created |  |  |
+| clip-taqueria | en.tiktok | skipped (not re-read) |  | 2027-01-06T22:30:00.000Z |
+| clip-tarneeb | ar.instagram | not created |  |  |
+| clip-tarneeb | ar.tiktok | skipped (not re-read) |  | 2027-01-04T13:00:00.000Z |
+| clip-tarneeb | en.instagram | not created |  |  |
+| clip-tarneeb | en.tiktok | skipped (not re-read) |  | 2027-01-02T22:30:00.000Z |
 | ep01-elevator | ar.instagram | sent |  | 2026-11-10T08:53:12.726Z https://www.instagram.com/reel/DfjhFe8TNhK/ |
 | ep01-elevator | ar.tiktok | sent |  | 2026-11-10T08:50:56.935Z https://www.tiktok.com/@kef.tenbeni/video/7706462023982255374?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep01-elevator | ar.youtube | sent |  | 2026-11-10T08:50:16.886Z https://www.youtube.com/shorts/Ky48f6b4s24 |
@@ -769,6 +779,7 @@
 | ep265-lastpiece | en.tiktok | sent |  | 2027-01-02T01:03:21.025Z https://tiktok.com/@congratsengineer/video/7726009293559975181 |
 | ep266-stretch | ar.instagram | not created |  |  |
 | ep266-stretch | ar.tiktok | sent |  | 2027-01-02T05:02:35.788Z https://tiktok.com/@kef.tenbeni/video/7726070726075190541 |
+| ep266-stretch | en.instagram | not created |  |  |
 | ep266-stretch | en.tiktok | scheduled (not re-read) |  | 2027-01-02T16:00:00.000Z |
 | ep267-wifihours | ar.tiktok | sent |  | 2027-01-02T08:01:48.591Z https://tiktok.com/@kef.tenbeni/video/7726117135000407309 |
 | ep267-wifihours | en.tiktok | scheduled (not re-read) |  | 2027-01-02T18:30:00.000Z |
