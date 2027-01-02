@@ -1,16 +1,16 @@
-# Post status 2027-01-02T09:38:17+00:00
+# Post status 2027-01-02T12:03:26+00:00
 
 | Episode | Target | Status | Error | When / link |
 |---|---|---|---|---|
-| clip-basra | ar.tiktok | scheduled |  | 2027-01-05T13:00:00.000Z |
+| clip-basra | ar.tiktok | scheduled (not re-read) |  | 2027-01-05T13:00:00.000Z |
 | clip-basra | en.tiktok | scheduled (not re-read) |  | 2027-01-03T22:30:00.000Z |
-| clip-koi-pond | ar.tiktok | scheduled |  | 2027-01-07T13:00:00.000Z |
+| clip-koi-pond | ar.tiktok | scheduled (not re-read) |  | 2027-01-07T13:00:00.000Z |
 | clip-koi-pond | en.tiktok | scheduled (not re-read) |  | 2027-01-05T22:30:00.000Z |
-| clip-mini-golf | ar.tiktok | scheduled |  | 2027-01-06T13:00:00.000Z |
+| clip-mini-golf | ar.tiktok | scheduled (not re-read) |  | 2027-01-06T13:00:00.000Z |
 | clip-mini-golf | en.tiktok | scheduled (not re-read) |  | 2027-01-04T22:30:00.000Z |
-| clip-taqueria | ar.tiktok | scheduled |  | 2027-01-08T13:00:00.000Z |
+| clip-taqueria | ar.tiktok | scheduled (not re-read) |  | 2027-01-08T13:00:00.000Z |
 | clip-taqueria | en.tiktok | scheduled (not re-read) |  | 2027-01-06T22:30:00.000Z |
-| clip-tarneeb | ar.tiktok | scheduled |  | 2027-01-04T13:00:00.000Z |
+| clip-tarneeb | ar.tiktok | scheduled (not re-read) |  | 2027-01-04T13:00:00.000Z |
 | clip-tarneeb | en.tiktok | scheduled (not re-read) |  | 2027-01-02T22:30:00.000Z |
 | ep01-elevator | ar.instagram | sent |  | 2026-11-10T08:53:12.726Z https://www.instagram.com/reel/DfjhFe8TNhK/ |
 | ep01-elevator | ar.tiktok | sent |  | 2026-11-10T08:50:56.935Z https://www.tiktok.com/@kef.tenbeni/video/7706462023982255374?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
@@ -675,7 +675,7 @@
 | ep243-hug | en.instagram | not created |  |  |
 | ep243-hug | en.tiktok | sent |  | 2026-12-28T16:04:40.066Z https://www.tiktok.com/@congratsengineer/video/7724386087858162958?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep244-card | ar.instagram | not created |  |  |
-| ep244-card | ar.tiktok | scheduled | TikTok flagged this post as potential spam and blocked it from publishing. Please review your content and try again. If this persists, try posting directly thro | 2027-01-03T03:00:00.000Z |
+| ep244-card | ar.tiktok | scheduled (not re-read) |  | 2027-01-03T03:00:00.000Z |
 | ep244-card | en.instagram | not created |  |  |
 | ep244-card | en.tiktok | sent |  | 2026-12-28T18:32:53.152Z https://www.tiktok.com/@congratsengineer/video/7724424350337748238?utm_campaign=tt4d_open_api&utm_source=7103819247981182978 |
 | ep245-car | ar.instagram | not created |  |  |
@@ -765,12 +765,13 @@
 | ep264-loveyou | en.instagram | not created |  |  |
 | ep264-loveyou | en.tiktok | sent |  | 2027-01-01T21:04:14.920Z https://tiktok.com/@congratsengineer/video/7725947463231737102 |
 | ep265-lastpiece | ar.instagram | not created |  |  |
+| ep265-lastpiece | en.instagram | not created |  |  |
 | ep265-lastpiece | en.tiktok | sent |  | 2027-01-02T01:03:21.025Z https://tiktok.com/@congratsengineer/video/7726009293559975181 |
 | ep266-stretch | ar.tiktok | sent |  | 2027-01-02T05:02:35.788Z https://tiktok.com/@kef.tenbeni/video/7726070726075190541 |
 | ep266-stretch | en.tiktok | scheduled (not re-read) |  | 2027-01-02T16:00:00.000Z |
 | ep267-wifihours | ar.tiktok | sent |  | 2027-01-02T08:01:48.591Z https://tiktok.com/@kef.tenbeni/video/7726117135000407309 |
 | ep267-wifihours | en.tiktok | scheduled (not re-read) |  | 2027-01-02T18:30:00.000Z |
-| ep268-newyear | ar.tiktok | scheduled |  | 2027-01-02T11:00:00.000Z |
+| ep268-newyear | ar.tiktok | scheduled (not re-read) |  | 2027-01-02T11:00:00.000Z |
 | ep268-newyear | en.tiktok | scheduled (not re-read) |  | 2027-01-02T21:00:00.000Z |
 | ep269-goodbye | en.tiktok | scheduled (not re-read) |  | 2027-01-03T01:00:00.000Z |
 | ep27-tunnel | ar.instagram | sent |  | 2026-11-14T20:02:33.555Z https://www.instagram.com/reel/DfvBDRXIhJT/ |
