@@ -259,3 +259,10 @@ Uploaded Thu Dec 31 evening PT with youtube/desk_fast.js (sheet_d41.json). Times
 | pa | v0rIeMqK-0A 3:30 AM | 3JtbhSoreDk 8:00 AM | GqKMj5NtoAI 11:00 AM |
 
 ma c2lsCgB-eHk first landed at 12:00 AM; fixed on the edit page to 1:30 PM (checked, scheduledTimeSeconds 1798839000).
+
+## Day 42 — Sat Jan 2 2027 (series #34-#36: explain it [trap], which bus, nearest ATM)
+Uploaded Fri Jan 1 evening PT with youtube/desk_fast.js (sheet_d42.json). Times PT on Jan 2.
+| | #34 | #35 | #36 |
+|---|---|---|---|
+| ma | k5AjvkKT_0Y 5:00 AM | PnQDaMYRD70 10:30 AM | V1QmOZZSD_0 1:30 PM |
+| pa | 4UGLAW1_SCc 3:30 AM | lPonIKDgyOI 8:00 AM | h1t1hZFtztg 11:00 AM |
