@@ -25,7 +25,8 @@ sources:
   # reasons: when Buffer refuses a post at its time, scripts/status.py writes "error" into the state file and keeps
   # Buffer's words only in its table, state/status.md. The hub reads the reason there for such a post.
   state:   [{format: targets-json, glob: "state/ep*.json", reasons: state/status.md},
-            {format: targets-json, glob: "state/sm*.json", reasons: state/status.md}]
+            {format: targets-json, glob: "state/sm*.json", reasons: state/status.md},
+            {format: targets-json, glob: "state/clip-*.json", reasons: state/status.md}]
   youtube_ledger: youtube/ledger.json
 workflows: [produce.yml, post.yml, ig.yml, voice.yml, status.yml, media-store-feed.yml]
 # A workflow that only its own run starts again (GitHub's timer does not fire for it dependably), and what stops with

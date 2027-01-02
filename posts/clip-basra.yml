@@ -1,0 +1,25 @@
+# Falak Labs clip inbox (Ahmad, Jan 1 2027): our own game, a screen recording with no voice (a silent audio track added).
+date: 2027-01-03
+video:
+  en: media/clip-basra-en.mp4
+  ar: media/clip-basra-ar.mp4
+hold: [en.youtube, ar.youtube]     # YouTube goes up through Studio (youtube/desk_fast.js)
+brand_organic: true                # TikTok "Your brand": never post to TikTok without it
+ai_label: false                    # screen recording of our own game: no AI picture or voice
+cover_ms: 0
+en:
+  at:
+    default: "2027-01-03T21:00:00Z"
+    tiktok: "2027-01-03T22:30:00Z"
+  title: "Basra! One card clears the tray"
+  text: |
+    One card, empty tray: Basra! Automated demo, sped up.
+  tags: "#games #cardgames #basra"
+ar:
+  at:
+    default: "2027-01-03T20:00:00Z"
+    tiktok: "2027-01-05T13:00:00Z"    # Kef TikTok: one extra a day at most, from Jan 4 (the weekend has retry posts)
+  title: "باصرة! ورقة واحدة تكنس الصينية"
+  text: |
+    ورقة واحدة والصينية فاضية: باصرة! عرض آلي مُسرّع
+  tags: "#ألعاب #باصرة"
