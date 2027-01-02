@@ -4,11 +4,12 @@
    "id": "6b38a3eb6f411e80c7e97f5e",
    "channel": "6af2d49862b70b94b0df5758",
    "service": "tiktok",
-   "status": "scheduled",
+   "status": "skipped",
    "dueAt": "2027-01-06T22:30:00.000Z",
    "mode": "customScheduled",
    "created": "2027-01-02T07:02:35+00:00",
-   "media_tag": "sound-v1"
+   "media_tag": "sound-v1",
+   "skipped": "2027-01-02T15:10:47+00:00"
   },
   "ar.tiktok": {
    "id": "6b38a3ec7dc5efb273aab423",
