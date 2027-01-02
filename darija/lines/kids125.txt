@@ -1,0 +1,7 @@
+# Yallah Say, episode 125: the pupils' English lines that both dialects share (hard word: Which bus goes to the centre?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Which bus... goes to... the centre?
+L | p02k | Which bus goes to the centre?
+A | p03k | Which bus goes to the centre?
+L | p04k | The centre?
+A | p05k | Number five does.

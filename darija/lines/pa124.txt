@@ -1,0 +1,9 @@
+# Yallah Say, episode 124 (pa): five phrases, quiz, hard word (Can you explain it to me?) in a sentence.
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+T | h1 | ما فْهِمْت؟ أكثر الناس بتِحْكيها غَلَط! شو الصَّح؟
+T | p01t | قول مَعي شْوَيّ شْوَيّ:
+T | p02t | هَسّا بسُرعة!
+T | p03t | explain me يعني اِشْرَحْني أنا!
+T | p04t | مع شبابَك، قول بَس:
+T | p05t | رَح يرُدّلَك:
+T | o1 | الجّاية رقم خَمْسة وتلاتين: أي باص عالمَرْكَز! تابعونا!

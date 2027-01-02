@@ -1,0 +1,7 @@
+# Yallah Say, episode 126: the pupils' English lines that both dialects share (hard word: Where is the nearest ATM?).
+# SPEAKER | id | text to say      (T teacher, A Adam, L Lina)
+A | p01k | Where is... the nearest... ATM?
+L | p02k | Where is the nearest ATM?
+A | p03k | Where is the nearest ATM?
+L | p04k | The ATM?
+A | p05k | Next to the bank.
